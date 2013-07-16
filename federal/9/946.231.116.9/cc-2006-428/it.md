@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Ordinanza del 28 giugno 2006 che istituisce provvedimenti nei confronti della Bielorussia"
 lang: "it"
-version: "2013-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20130618/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20130618-it-pdf-a.pdf"
+version: "2013-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20130717/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20130717-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ della Bielorussia
 
 946.231.116.9
 
-del 28 giugno 2006 (Stato 18 giugno 2013)
+del 28 giugno 2006 (Stato 17 luglio 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -191,7 +191,7 @@ di entrata e di transito nonché imprese e organizzazioni interessate dalle sanz
 
 4
 
-Originario all. 1. Non pubblicato nella RU (vedi RU 2013 255 e 2071). È possibile
+Originario all. 1. Non pubblicato nella RU (vedi RU 2013 255 2071 e 2447). È possibile
 ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg
 36, 3003 Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch >
 Temi > Politica economica esterna > Sanzioni / Embarghi.

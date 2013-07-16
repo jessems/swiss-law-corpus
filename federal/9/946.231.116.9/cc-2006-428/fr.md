@@ -4,8 +4,8 @@ sr: "946.231.116.9"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/428"
 title: "Ordonnance du 28 juin 2006 instituant des mesures à l'encontre du Bélarus"
 lang: "fr"
-version: "2013-06-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20130618/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20130618-fr-pdf-a.pdf"
+version: "2013-07-17"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/428/20130717/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-428-20130717-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre du Bélarus
 
 946.231.116.9
 
-du 28 juin 2006 (Etat le 18 juin 2013)
+du 28 juin 2006 (Etat le 17 juillet 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -198,7 +198,7 @@ par les sanctions financières
 
 4
 
-Anciennement annexe 1. Non publiée au RO (voir RO 2013 255 2071). Le texte de
+Anciennement annexe 1. Non publiée au RO (voir RO 2013 255 2071 2447). Le texte de
 l’annexe peut être commandé au SECO, secteur Sanctions, Holzikofenweg 36, 3003 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique extérieure >
 Sanctions/Embargos.
 
