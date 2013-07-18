@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130701-fr-pdf-a.pdf"
+version: "2013-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130719-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er juillet 2013)
+du 16 mai 2007 (Etat le 19 juillet 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -252,10 +252,6 @@ d’estomacs, vessies et boyaux traités destinés à la consommation humaine en
 décision 2005/432/CE, JO L 312 du 30.11.2007, p. 49;
 modifiée en dernier lieu par le règlement (UE) no 519/2013,
 JO L 158 du 10.6.2013, p. 74.
-Décision 2007/453/CE de la Commission du 29 juin 2007
-déterminant le statut au regard de l’ESB des États membres ou
-des pays tiers, ou de leurs régions, en fonction de leur risque
-d’ESB, JO L 172 du 30.6.2007, p. 84;
 
 18
 
@@ -268,7 +264,8 @@ ch. I des O de l’OVF du 29 mars 2012 (RO 2012 1607), du 16 mai 2012 (RO 2012 2
 du 11 juin 2012 (RO 2012 3469), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du
 28 fév. 2013 (RO 2013 801), du 26 mars 2013 (RO 2013 1061), le ch. I al. 1 de l’O de
 l’OVF du 22 avril 2013 (RO 2013 1263), le ch. I des O de l’OVF du 5 juin 2013
-(RO 2013 1755) et du 26 juin 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2129).
+(RO 2013 1755), du 26 juin 2013 (RO 2013 2129) et du 15 juil. 2013, en vigueur depuis
+le 19 juil. 2013 (RO 2013 2343).
 
 Ordonnance sur les contrôles OITE
 
@@ -278,6 +275,10 @@ Catégorie
 
 Texte législatif de l’UE
 
+Décision 2007/453/CE de la Commission du 29 juin 2007
+déterminant le statut au regard de l’ESB des États membres ou
+des pays tiers, ou de leurs régions, en fonction de leur risque
+d’ESB, JO L 172 du 30.6.2007, p. 84;
 modifiée en dernier lieu par le règlement (UE) no 519/2013,
 JO L 158 du 10.6.2013, p. 74.
 Décision 2011/163/UE de la Commission du 16 mars 2011
@@ -338,15 +339,6 @@ JO L 57 du 28.2.2006, p. 19;
 modifiée en dernier lieu par le règlement (UE) no 519/2013,
 JO L 158 du 10.6.2013, p. 74.
 
-6. sperme d’animaux domestiques de l’espèce bovine
-
-Décision d’exécution 2011/630/UE de la Commission du
-20 septembre 2011 relative aux importations dans l’Union de
-sperme d’animaux domestiques de l’espèce bovine, JO L 247
-du 24.9.2011, p. 32;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
-
 5
 
 916.443.106
@@ -357,13 +349,21 @@ Catégorie
 
 Texte législatif de l’UE
 
-7. sperme de porcs
-domestiques
+6. sperme d’animaux domestiques de l’espèce bovine
 
+Décision d’exécution 2011/630/UE de la Commission du
+20 septembre 2011 relative aux importations dans l’Union de
+sperme d’animaux domestiques de l’espèce bovine, JO L 247
+du 24.9.2011, p. 32;
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74.
 Décision d’exécution 2012/137/UE de la Commission du
 1er mars 2012 relative à l’importation dans l’Union de sperme
 d’animaux domestiques de l’espèce porcine, version du
 JO L 64 du 3.3.2012, p. 29.
+
+7. sperme de porcs
+domestiques
 
 8. sperme, ovules et
 embryons d’ovins et de
@@ -421,6 +421,16 @@ JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par le règlement (UE) no 519/2013,
 JO L 158 du 10.6.2013, p. 74.
 
+6
+
+Ordonnance sur les contrôles OITE
+
+916.443.106
+
+Catégorie
+
+Texte législatif de l’UE
+
 12. escargots, cuisses de
 grenouilles, gélatine, miel et
 gelée royale destinés à la
@@ -431,17 +441,6 @@ Décision 2003/812/CE de la Commission du
 l’importation de certains produits destinés à la consommation
 humaine visés par la directive 92/118/CEE du Conseil,
 JO L 305 du 22.11.2003, p. 17;
-
-6
-
-Ordonnance sur les contrôles OITE
-
-Catégorie
-
-916.443.106
-
-Texte législatif de l’UE
-
 modifiée en dernier lieu par la décision 2006/696/CE, JO L 295
 du 25.10.2006, p. 1.
 Décision 2011/163/UE de la Commission du 16 mars 2011
@@ -450,6 +449,7 @@ conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
 modifiée en dernier lieu par le règlement (UE) no 519/2013,
 JO L 158 du 10.6.2013, p. 74.
+
 13. sous-produits animaux
 
 Règlement (CE) no 1069/2009 du Parlement européen et du
@@ -489,19 +489,19 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74..
 
 7
 
 916.443.106
 
-Agriculture
-
 Catégorie
+
+Agriculture
 
 Texte législatif de l’UE
 
+modifiée en dernier lieu par le règlement (UE) no 519/2013,
+JO L 158 du 10.6.2013, p. 74..
 15. poissons, mollusques,
 crustacés d’aquaculture,
 produits de ces animaux et
@@ -1011,14 +1011,13 @@ enveloppes à saucisses
 Règlement (CE) no 999/2001 du Parlement européen et du
 Conseil du 22 mai 2001 fixant les règles pour la prévention, le
 contrôle et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
-modifié en dernier lieu par le règlement (UE) no 517/2013,
-JO L 158 du 10.6.2013, p. 1.
+modifié en dernier lieu par le règlement (UE) no 630/2013,
+JO L 179 du 29.6.2013, p. 60.
 Décision 2003/779/CE de la Commission du 31 octobre 2003
 établissant les conditions sanitaires et la certification vétérinaire requises à l’importation de boyaux d’animaux en
 provenance de pays tiers, JO L 285 du 1.11.2003, p. 38;
 modifiée en dernier lieu par la décision 2004/414/CE,
-JO L 151 du 30.4.2004, p. 65, rectifiée au JO L 208 du
-10.6.2004, p. 56.
+JO L 151 du 30.4.2004, p. 65.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
