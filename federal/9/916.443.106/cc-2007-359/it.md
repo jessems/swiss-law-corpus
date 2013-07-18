@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130701-it-pdf-a.pdf"
+version: "2013-07-19"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130719/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130719-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 1° luglio 2013)
+del 16 maggio 2007 (Stato 19 luglio 2013)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -259,8 +259,8 @@ Aggiornato dai n. I delle O dell’UFV del 29 dic. 2011 (RU 2012 375), del 16 ge
 dell’UFV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), dell’11
 giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 29 nov. 2012 (RU 2012
 6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013 (RU 2013 1061), del 22 apr.
-2013 (RU 2013 1263), del 5 giu. 2013 (RU 2013 1755) e del 26 giu. 2013, in vigore dal
-1° lug. 2013 (RU 2013 2129).
+2013 (RU 2013 1263), del 5 giu. 2013 (RU 2013 1755), del 26 giu. 2013 (RU 2013 2129)
+e del 15 lug. 2013, in vigore dal 19 lug. 2013 (RU 2013 2413).
 
 916.443.106
 
@@ -988,16 +988,15 @@ Regolamento (CE) n. 999/2001 del Parlamento europeo e
 del Consiglio, del 22 maggio 2001, recante disposizioni per la
 prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001,
 pag. 1;
-modificato in ultimo dal regolamento (UE) n. 517/2013, GU L
-158 del 10.6.2013, pag. 1.
+modificato in ultimo dal regolamento (UE) n. 630/2013,
+GU L 179 del 29.6.2013, pag. 60.
 Decisione 2003/779/CE della Commissione, del
 31 ottobre 2003, che stabilisce le norme di polizia sanitaria e
 di certificazione veterinaria per l’importazione di involucri
 di origine animale da paesi terzi, GU L 285 dell’1.11.2003,
 pag. 38;
 modificata in ultimo dalla decisione 2004/414/CE, GU L 151
-del 30.4.2004, pag. 64, rettificata nella GU L 208 del
-10.6.2004, pag. 56.
+del 30.4.2004, pag. 64.
 
 14
 
