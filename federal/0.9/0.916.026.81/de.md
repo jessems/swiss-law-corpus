@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Abkommen vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen (mit Anhängen und Schlussakte)"
 lang: "de"
-version: "2013-02-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20130222/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20130222-de-pdf-a.pdf"
+version: "2013-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20130723/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20130723-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 8. Oktober 19991
 Schweizerische Ratifikationsurkunde hinterlegt am 16. Oktober 2000
 In Kraft getreten am 1. Juni 2002
 
-(Stand am 22. Februar 2013)
+(Stand am 23. Juli 2013)
 
 Die Schweizerische Eidgenossenschaft,
 im Folgenden «Schweiz» genannt, und
@@ -17640,7 +17640,7 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
 
-Sonderbedingungen
+Sonderbedingungen120
 (1) Für den menschlichen Verzehr bestimmte tierische Erzeugnisse, die zwischen
 den Mitgliedstaaten der Europäischen Union und der Schweiz gehandelt werden,
 verkehren ausschliesslich unter denselben Bedingungen wie tierische Erzeugnisse
@@ -17648,12 +17648,116 @@ für den menschlichen Verzehr, die zwischen den Mitgliedstaaten der Europäische
 Union gehandelt werden; dies gilt auch für den Schutz von Tieren zum Zeitpunkt der
 Tötung. Diesen Erzeugnissen müssen gegebenenfalls die Gesundheitsbescheinigungen beigefügt sein, die für den Handel zwischen den Mitgliedstaaten der Europäischen Union vorgeschrieben oder in diesem Anhang festgelegt und im System
 TRACES verfügbar sind.
-(2) Die Referenzlaboratorien der Europäischen Union für Rückstände von Tierarzneimitteln und Kontaminanten in Lebensmitteln tierischen Ursprungs sind folgende:
+(2) Die Schweiz erstellt ein Verzeichnis zugelassener Betriebe im Sinne von Artikel 31 (Eintragung/Zulassung von Betrieben) der Verordnung (EG) Nr. 882/2004.
+(3) Die Schweiz wendet bei Einfuhren die gleichen Bestimmungen an wie diejenigen, die in der Gemeinschaft gelten.
+(4) Die Schweizer Behörden können keinen Gebrauch von der Ausnahme für die
+Untersuchung auf Trichinen machen, die in Artikel 3 Absatz 2 der Verordnung (EG)
+Nr. 2075/2005 vorgesehen ist. Wollen sie dies dennoch tun, teilen die Schweizer
+Behörden der Kommission schriftlich mit, in welchen Regionen das Trichinenrisiko
+bei Hausschweinen offiziell vernachlässigbar gering ist. Die Mitgliedstaaten der
+Gemeinschaft können innerhalb von drei Monaten ab dem Eingang einer solchen
+Notifizierung der Kommission eine schriftliche Stellungnahme übermitteln. Erheben
+die Kommission und die Mitgliedstaaten keine Einwände, so wird die Region als
+Region mit vernachlässigbarem Trichinenrisiko anerkannt und Hausschweine aus
+dieser Region sind von der Untersuchung auf Trichinen zum Zeitpunkt der Schlachtung ausgenommen. Artikel 3 Absatz 3 der Verordnung (EG) Nr. 2075/2005 gilt
+sinngemäss.
+(5) Bei der Trichinenuntersuchung verwendet die Schweiz die in Anhang I Kapitel I
+und II der Verordnung (EG) Nr. 2075/2005 beschriebenen Nachweismethoden. Die
+in Anhang I Kapitel III der Verordnung (EG) Nr. 2075/2005 beschriebene Trichinoskopiemethode findet keine Anwendung.
+(6) Die zuständigen Schweizer Behörden können bei Schlachtkörpern oder Fleisch
+von Hausschweinen, die zur Mast und Schlachtung in kleinen Schlachtbetrieben
+gehalten werden, von der Trichinenuntersuchung absehen.
+Diese Bestimmung gilt bis zum 31. Dezember 2014.
+Gemäss Artikel 8 Absatz 3 der Verordnung des EVD vom 23. November 2005 über
+die Hygiene beim Schlachten (VHyS) (SR 817.190.1) und gemäss Artikel 9 Absatz 8 der Verordnung des EDI vom 23. November 2005 über Lebensmittel tierischer Herkunft (SR 817.022.108) sind die Schlachtkörper oder das Fleisch von
+Hausschweinen, die zur Mast und Schlachtung gehalten werden, sowie die von
+ihnen stammenden Fleischzubereitungen, Fleischerzeugnisse und verarbeiteten
+Fleischerzeugnisse mit dem besonderen Genusstauglichkeitskennzeichen zu versehen, das dem Muster in Anhang 9 letzter Absatz der Verordnung des EVD vom
+120
+
+Berichtigung vom 23. Juli 2013 (AS 2013 2383).
+
+307
+
+0.916.026.81
+
+Landwirtschaft
+
+23. November 2005 über die Hygiene beim Schlachten entspricht. Diese Produkte
+dürfen gemäss Artikel 9a der Verordnung des EDI vom 23. November 2005 über
+Lebensmittel tierischer Herkunft nicht in den Handel zwischen den Mitgliedstaaten
+der Europäischen Union und der Schweiz gelangen.
+(7) Schlachtkörper oder Fleisch von Hausschweinen, die zur Mast und Schlachtung
+gehalten werden, und wofür folgende Herkunft nachgewiesen werden kann:
+–
+
+aus einem Betrieb, der von der zuständigen Behörde der Mitgliedstaaten der
+Gemeinschaft als trichinenfrei anerkannt wurde;
+
+–
+
+aus Regionen, in denen das Trichinenrisiko bei Hausschweinen amtlich als
+vernachlässigbar anerkannt ist;
+
+und wofür gemäss Artikel 3 der Verordnung (EG) Nr. 2075/2005 keine Trichinenuntersuchung durchgeführt wurde, können unter denselben Bedingungen zwischen
+den Mitgliedstaaten der Gemeinschaft und der Schweiz gehandelt werden, wie sie
+für den Handel zwischen den Mitgliedstaaten der Gemeinschaft gelten.
+(8) Nach Artikel 2 der Hygieneverordnung (SR 817.024.1) können die zuständigen
+Schweizer Behörden in besonderen Fällen Anpassungen an die Artikel 8, 10 und 14
+der Hygieneverordnung (SR 817.024.1) vorsehen:
+a)
+
+um den Bedürfnissen von Betrieben in Bergregionen zu entsprechen, die im
+Anhang des Bundesgesetzes vom 21. März 1997 über Investitionshilfe für
+Berggebiete verzeichnet sind.
+Die zuständigen Schweizer Behörden verpflichten sich, der Kommission
+diese Änderungen schriftlich zu melden. Diese Meldung umfasst:
+– eine ausführliche Darstellung der Bestimmungen, die nach Auffassung
+der zuständigen Schweizer Behörden geändert werden müssen und eine
+Beschreibung der Art der geplanten Änderung;
+– eine Beschreibung der betreffenden Lebensmittel und Unternehmen;
+– eine Erläuterung der Gründe für die Anpassung (gegebenenfalls mit einer Zusammenfassung der durchgeführten Risikoanalyse und der Angabe aller Massnahmen, mit denen sichergestellt wird, dass die Anpassung nicht die Ziele der Hygieneverordnung (SR 817.024.1) gefährdet,
+– etwaige andere massgebliche Informationen.
+Die Kommission und die Mitgliedstaaten verfügen über eine Frist von drei
+Monaten ab dem Empfang der Meldung, um schriftliche Bemerkungen zu
+übermitteln. Erforderlichenfalls tritt der Gemischte Veterinärausschuss zusammen;
+
+b)
+
+um der Herstellung von Lebensmitteln gerecht zu werden, die traditionelle
+Merkmale aufweisen.
+Die zuständigen Schweizer Behörden verpflichten sich, der Kommission
+diese Änderungen spätestens zwölf Monate nach der Gewährung der Ausnahmen einzeln oder gesammelt schriftlich zu melden. Jede Meldung umfasst:
+– eine Kurzbeschreibung der geänderten Vorschriften;
+
+308
+
+Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
+
+–
+–
+
+0.916.026.81
+
+eine Beschreibung der betreffenden Lebensmittel und Unternehmen
+und
+etwaige andere massgebliche Informationen.
+
+(9) Die Kommission unterrichtet die Schweiz über die Ausnahmen und Änderungen, die in den Mitgliedstaaten der Gemeinschaft gemäss Artikel 13 der Verordnung
+(EG) Nr. 852/2004, Artikel 10 der Verordnung (EG) Nr. 852/2003, Artikel 13 der
+Verordnung (EG) Nr. 854/2003 und Artikel 7 der Verordnung (EG) Nr. 2074/2005
+angewandt werden.
+(10) Bis die Rechtsvorschriften der Gemeinschaft und der Schweiz im Hinblick auf
+spezifiziertes Risikomaterial angeglichen sind, verpflichtet sich die Schweiz, im
+Wege interner technischer Weisung dafür zu sorgen, dass keine Schlachtkörper von
+weniger als 24 Monate alten Rindern mit Spinalknochen oder daraus hergestellte
+Produkte in den Handel mit den Mitgliedstaaten der Gemeinschaft gelangen.
+(11) Die Referenzlaboratorien der Europäischen Union für Rückstände von Tierarzneimitteln und Kontaminanten in Lebensmitteln tierischen Ursprungs sind folgende:
 a)
 
 Für die in Anhang I Gruppe A Nummern 1, 2, 3 und 4, Gruppe B Nummer 2
 Buchstabe d und Gruppe B Nummer 3 Buchstabe d der Richtlinie
-96/23/EG120 genannten Rückstände:
+96/23/EG121 genannten Rückstände:
 Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
 NL-3720 BA Bilthoven
 Niederlande
@@ -17679,29 +17783,29 @@ Deutschland
 
 d)
 
+121
+
 Für die in Anhang I Gruppe B Nummer 3 Buchstabe c der Richtlinie
 96/23/EG genannten Rückstände:
-Istituto Superiore di Sanità – ISS
-Viale Regina Elena, 299
-I-00161 Rom
-Italien
-
-120
 
 Richtlinie 96/23/EG des Rates vom 29. April 1996 über Kontrollmassnahmen hinsichtlich
 bestimmter Stoffe und ihrer Rückstände in lebenden Tieren und tierischen Erzeugnissen
 und zur Aufhebung der Richtlinien 85/358/EWG und 86/469/EWG und der Entscheidungen 89/187/EWG und 91/664/EWG (ABl. EG L 125 vom 23.5.1996, S. 10).
 
-307
+309
 
 0.916.026.81
 
 Landwirtschaft
 
+Istituto Superiore di Sanità – ISS
+Viale Regina Elena, 299
+I-00161 Rom
+Italien
 Die Schweiz trägt die Kosten, die ihr im Rahmen der sich aus diesen Benennungen
 ergebenden Vorgänge angelastet werden können. Für die Zuständigkeiten und
-Aufgaben dieser Laboratorien gilt die Verordnung (EG) Nr. 882/2004121.
-(3) Bis die Rechtsvorschriften der Europäischen Union und der Schweiz im Hinblick auf Ausfuhren in die Europäische Union angeglichen sind, verpflichtet sich die
+Aufgaben dieser Laboratorien gilt die Verordnung (EG) Nr. 882/2004122.
+(12) Bis die Rechtsvorschriften der Europäischen Union und der Schweiz im Hinblick auf Ausfuhren in die Europäische Union angeglichen sind, verpflichtet sich die
 Schweiz, die nachstehenden Rechtsakte und ihre Durchführungsvorschriften anzuwenden:
 1.
 
@@ -17742,21 +17846,21 @@ Richtlinie 1999/3/EG des Europäischen Parlaments und des Rates vom
 
 Entscheidung 1999/217/EG der Kommission vom 23. Februar 1999 über ein
 Verzeichnis der in oder auf Lebensmitteln verwendeten Aromastoffe, das
-gemäss Verordnung (EG) Nr. 2232/96 des Europäischen Parlaments und des
-Rates vom 28. Oktober 1996 erstellt wurde (ABl. L 84 vom 27.3.1999, S. 1);
 
-121
+122
 
-308
+310
 
-Verordnung (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vom 29.
-April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittelund Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz
-(ABl. L 165 vom 30.4.2004, S. 1).
+Verordnung (EG) Nr. 882/2004 des Europäischen Parlaments und des Rates vom
+29. April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und
+Tierschutz (ABl. L 165 vom 30.4.2004, S. 1).
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
 
+gemäss Verordnung (EG) Nr. 2232/96 des Europäischen Parlaments und des
+Rates vom 28. Oktober 1996 erstellt wurde (ABl. L 84 vom 27.3.1999, S. 1);
 8.
 
 Entscheidung 2002/840/EG der Kommission vom 23. Oktober 2002 zur
@@ -17764,21 +17868,28 @@ Festlegung der Liste der in Drittländern für die Bestrahlung von Lebensmitteln
 
 9.
 
-Verordnung (EG) Nr. 2065/2003 des Europäischen Parlaments und des Rates vom 10. November 2003 über Raucharomen zur tatsächlichen oder beabsichtigten Verwendung in oder auf Lebensmitteln (ABl. L 309 vom
+Verordnung (EG) Nr. 2065/2003 des Europäischen Parlaments und des
+Rates vom 10. November 2003 über Raucharomen zur tatsächlichen oder
+beabsichtigten Verwendung in oder auf Lebensmitteln (ABl. L 309 vom
 26.11.2003, S. 1);
 
 10. Verordnung (EG) Nr. 1881/2006 der Kommission vom 19. Dezember 2006
-zur Festsetzung der Höchstgehalte für bestimmte Kontaminanten in Lebensmitteln (ABl. L 364 vom 20.12.2006, S. 5);
+zur Festsetzung der Höchstgehalte für bestimmte Kontaminanten in
+Lebensmitteln (ABl. L 364 vom 20.12.2006, S. 5);
 11. Verordnung (EG) Nr. 884/2007 der Kommission vom 26. Juli 2007 über
 Dringlichkeitsmassnahmen zur Aussetzung der Verwendung von
 E 128 Rot 2G als Lebensmittelfarbstoff (ABl. L 195 vom 27.7.2007, S. 8);
-12. Verordnung (EG) Nr. 1332/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über Lebensmittelenzyme und zur Änderung
+12. Verordnung (EG) Nr. 1332/2008 des Europäischen Parlaments und des
+Rates vom 16. Dezember 2008 über Lebensmittelenzyme und zur Änderung
 der Richtlinie 83/417/EWG des Rates, der Verordnung (EG) Nr. 1493/1999
 des Rates, der Richtlinie 2000/13/EG, der Richtlinie 2001/112/EG des Rates
 sowie der Verordnung (EG) Nr. 258/97 (ABl. L 354 vom 31.12.2008, S. 7);
-13. Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über Lebensmittelzusatzstoffe (ABl. L 354 vom
-31.12.2008, S. 16);
-14. Verordnung (EG) Nr. 1334/2008 des Europäischen Parlaments und des Rates vom 16. Dezember 2008 über Aromen und bestimmte Lebensmittelzutaten mit Aromaeigenschaften zur Verwendung in und auf Lebensmitteln sowie zur Änderung der Verordnung (EWG) Nr. 1601/91 des Rates, der
+13. Verordnung (EG) Nr. 1333/2008 des Europäischen Parlaments und des
+Rates vom 16. Dezember 2008 über Lebensmittelzusatzstoffe (ABl. L 354
+vom 31.12.2008, S. 16);
+14. Verordnung (EG) Nr. 1334/2008 des Europäischen Parlaments und des
+Rates vom 16. Dezember 2008 über Aromen und bestimmte Lebensmittelzutaten mit Aromaeigenschaften zur Verwendung in und auf Lebensmitteln
+sowie zur Änderung der Verordnung (EWG) Nr. 1601/91 des Rates, der
 Verordnungen (EG) Nr. 2232/96 und (EG) Nr. 110/2008 und der Richtlinie
 2000/13/EG (ABl. L 354 vom 31.12.2008, S. 34);
 15. Richtlinie 2008/128/EG der Kommission vom 22. Dezember 2008 zur Festlegung spezifischer Kriterien für Süssungsmittel, die in Lebensmitteln verwendet werden dürfen (ABl. L 6 vom 10.1.2009, S. 20);
@@ -17792,8 +17903,7 @@ spezifischer Kriterien für Süssungsmittel, die in Lebensmitteln verwendet
 werden dürfen (ABl. L 158 vom 18.6.2008, S. 17);
 18. Richtlinie 2008/84/EG der Kommission vom 27. August 2008 zur Festlegung spezifischer Reinheitskriterien für andere Lebensmittelzusatzstoffe als
 Farbstoffe und Süssungsmittel (ABl. L 253 vom 20.9.2008, S. 1);
-
-309
+311
 
 0.916.026.81
 
@@ -17806,7 +17916,7 @@ Stoffe in Lebensmitteln tierischen Ursprungs, zur Aufhebung der Verordnung (EWG)
 2001/82/EG des Europäischen Parlaments und des Rates und der Verordnung (EG) Nr. 726/2004 des Europäischen Parlaments und des Rates (ABl.
 L 152 vom 16.6.2009, S. 11).
 
-310
+312
 
 0.916.026.81
 
@@ -17835,9 +17945,9 @@ Europäischen Parlaments und des Rates mit Hygienevorschriften für
 nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren (ABl. L 54
 vom 26.2.2011, S. 1)
 
-122
+123
 
-311
+313
 
 Äquivalenz
 Schweiz*
@@ -17847,7 +17957,7 @@ Heute: des EDI (siehe AS 2012 3631).
 Ja, mit
 1. Verordnung vom 23. November 2005 über das Schlachten
 Sonderbedinund die Fleischkontrolle (VSFK; SR 817.190)
-2. Verordnung des EVD122 vom 23. November 2005 über die Hygiene gungen
+2. Verordnung des EVD123 vom 23. November 2005 über die Hygiene gungen
 beim Schlachten (VHyS; SR 817.190.1)
 3. Tierseuchenverordnung vom 27. Juni 1995
 (TSV; SR 916.401)
@@ -17894,7 +18004,7 @@ Kapitel III
 Sobald die Schweiz Vorschriften erlassen hat, die nach Auffassung der Schweiz den
 Gemeinschaftsvorschriftengleichwertig sind, wird diese Frage vom Gemischten
 
-312
+314
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -17903,7 +18013,7 @@ Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 Veterinärausschuss geprüft. Kapitel I dieser Anlage wird umgehend geändert, um
 den Ergebnissen dieser Prüfung Rechnung zu tragen.
 
-313
+315
 
 0.916.026.81
 
@@ -17914,22 +18024,22 @@ Anlage 7
 Zuständige Behörden
 Teil A
 Schweiz
-Das Eidgenössische Volkswirtschaftsdepartement123 und das Eidgenössische Departement des Inneren sind gemeinsam für die Hygiene- und Veterinärkontrollen zuständig. Es gelten folgende Bestimmungen:
+Das Eidgenössische Volkswirtschaftsdepartement124 und das Eidgenössische Departement des Inneren sind gemeinsam für die Hygiene- und Veterinärkontrollen zuständig. Es gelten folgende Bestimmungen:
 –
 
-Ausfuhr in die Gemeinschaft: das Eidgenössische Volkswirtschaftsdepartement124 ist zuständig für die Ausstellung der Veterinärbescheinigungen, mit
+Ausfuhr in die Gemeinschaft: das Eidgenössische Volkswirtschaftsdepartement125 ist zuständig für die Ausstellung der Veterinärbescheinigungen, mit
 denen die Erfüllung der einschlägigen Veterinärbedingungen attestiert wird;
 
 –
 
-Einfuhr von Lebensmitteln tierischen Ursprungs: das Eidgenössische Volkswirtschaftsdepartement125 ist zuständig für die veterinärhygienischen Normen und Vorschriften für Fleisch (einschliesslich Fisch, Krebstiere und
+Einfuhr von Lebensmitteln tierischen Ursprungs: das Eidgenössische Volkswirtschaftsdepartement126 ist zuständig für die veterinärhygienischen Normen und Vorschriften für Fleisch (einschliesslich Fisch, Krebstiere und
 Weichtiere), und Fleischerzeugnisse (einschliesslich Fisch, Krebstiere und
 Weichtiere), während das Eidgenössische Departement des Inneren für
 Milch, Milcherzeugnisse, Eier und Eiprodukte verantwortlich ist;
 
 –
 
-Einfuhr sonstiger tierischer Erzeugnisse: das Eidgenössische Volkswirtschaftsdepartement126 ist zuständig für die veterinärhygienischen Normen
+Einfuhr sonstiger tierischer Erzeugnisse: das Eidgenössische Volkswirtschaftsdepartement127 ist zuständig für die veterinärhygienischen Normen
 und Vorschriften.
 
 Teil B
@@ -17946,12 +18056,12 @@ der Einhaltung der Produktionsbedingungen und insbesondere für die gesetzlich v
 die Europäische Kommission ist zuständig für die allgemeine Koordinierung, die Kontrollen/Prüfungen, die Überwachungssysteme und die gesetzlichen Regelungen, die erforderlich sind, um die einheitliche Anwendung
 der Normen und Vorschriften im Europäischen Binnenmarkt zu gewährleisten.
 
-123
 124
 125
 126
+127
 
-314
+316
 
 Heute: das WBF (siehe AS 2012 3631).
 Heute: das WBF (siehe AS 2012 3631).
@@ -17966,7 +18076,7 @@ Anlage 8
 Anpassung an regionale Bedingungen
 Keine
 
-315
+317
 
 0.916.026.81
 
@@ -18041,7 +18151,7 @@ sollen, muss nicht im Voraus festgelegt werden;
 vorbehaltlich der Bestimmungen über die Informationsfreiheit unterliegt der
 Prüfer der Geheimhaltungspflicht; Interessenskonflikte sind zu vermeiden;
 
-316
+318
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -18097,7 +18207,7 @@ Rechnung zu tragen ist, die für die betreffenden Tiere oder Erzeugnisse von
 Belang sind. Diese Massnahme kann auch eine Prüfung der einschlägigen
 Kontroll- und Bescheinigungsregister und -unterlagen beinhalten.
 
-317
+319
 
 0.916.026.81
 
@@ -18153,7 +18263,7 @@ vermeiden.
 Die geprüfte Stelle erstellt einen Aktionsplan, einschliesslich Zeitplan, zur
 Behebung der beanstandeten Mängel.
 
-318
+320
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -18166,13 +18276,13 @@ Ein Entwurf des Prüfungsberichts wird der geprüften Stelle so bald wie
 möglich übermittelt. Diese wird gebeten, innerhalb eines Monats zu dem
 Entwurf Stellung zu nehmen; die Stellungnahmen werden in den Schlussbericht aufgenommen.
 
-319
+321
 
 0.916.026.81
 
 Landwirtschaft
 
-Anlage 10127
+Anlage 10128
 
 Tierische Erzeugnisse: Grenzkontrollen und Kontrollgebühren
 Kapitel I
@@ -18213,7 +18323,7 @@ von Tieren und Tierprodukten
 über die Ein- und Durchfuhr von
 Tierprodukten aus Drittstaaten im
 Luftverkehr (EDTV; SR 916.443.13)
-4. Verordnung des EVD128 vom
+4. Verordnung des EVD129 vom
 16. Mai 2007 über die Kontrolle der
 Ein- und Durchfuhr von Tieren und
 Tierprodukten (EDAV-Kontrollverordnung; SR 916.443.106)
@@ -18222,15 +18332,15 @@ Tierprodukten (EDAV-Kontrollverordnung; SR 916.443.106)
 für Veterinärwesen (GebV-BVET;
 SR 916.472)
 
-127
+128
 
 Fassung gemäss Art. 2 des Beschlusses Nr. 1/2008 des Gemischten Veterniärausschusses
 vom 23. Dez. 2008 (AS 2009 4875, 2010 65). Bereinigt gemäss Art. 1 der Beschlüsse
 Nr. 1/2010 des Gemischten Veterniärausschusses vom 1. Dez. 2010 (AS 2011 235) und
 Nr. 1/2013 vom 22. Febr. 2013, in Kraft seit 22. Febr. 2013 (AS 2013 1141).
-128 Heute: des EDI (siehe AS 2012 3631).
+129 Heute: des EDI (siehe AS 2012 3631).
 
-320
+322
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -18282,7 +18392,7 @@ Artikel 57
 von Tieren und Tierprodukten
 (EDAV; SR 916.443.10)
 
-321
+323
 
 0.916.026.81
 
@@ -18310,7 +18420,7 @@ Schweiz
 über die Ein- und Durchfuhr von
 Tierprodukten aus Drittstaaten im
 Luftverkehr (EDTV; SR 916.443.13)
-4. Verordnung des EVD129 vom
+4. Verordnung des EVD130 vom
 16. Mai 2007 über die Kontrolle der
 Ein- und Durchfuhr von Tieren und
 Tierprodukten (EDAV-Kontrollverordnung; SR 916.443.106)
@@ -18332,9 +18442,9 @@ Die Anwendung der Artikel 10, 11 und 16 der Richtlinie 89/608/EWG sowie der
 Artikel 9 und 16 der Richtlinie 89/662/EWG fällt in den Zuständigkeitsbereich des
 Gemischten Veterinärausschusses.
 
-129
+130
 
-322
+324
 
 Heute: des EDI (siehe AS 2012 3631).
 
@@ -18389,7 +18499,7 @@ von Tieren und Tierprodukten
 über die Ein- und Durchfuhr von
 Tierprodukten aus Drittstaaten im
 Luftverkehr (EDTV; SR 916.443.13)
-4. Verordnung des EVD130 vom
+4. Verordnung des EVD131 vom
 16. Mai 2007 über die Kontrolle der
 Ein- und Durchfuhr von Tieren und
 Tierprodukten (EDAV-Kontrollverordnung; SR 916.443.106)
@@ -18416,11 +18526,11 @@ Tierschutz (ABl. L 165 vom
 23. November 2005
 30.4.2004, S. 1)
 (LGV; SR 817.02)
-130
+131
 
 Heute: des EDI (siehe AS 2012 3631).
 
-323
+325
 
 0.916.026.81
 
@@ -18466,7 +18576,7 @@ Kommission vom 14. August 2002
 zur Umsetzung der Richtlinie
 96/23/EG des Rates betreffend die
 Durchführung von Analysemethoden
-324
+326
 
 10. Verordnung des EDI vom 26. Juni
 1995 über Fremd- und Inhaltsstoffe
@@ -18518,7 +18628,7 @@ aufgeführten Grenzkontrollstellen.
 2. Für die Zwecke der Anwendung des Artikels 6 der Richtlinie 97/78/EWG sind
 für die Schweiz folgende Grenzkontrollstellen zuständig:
 
-325
+327
 
 0.916.026.81
 
@@ -18593,7 +18703,7 @@ A. Vorschriften im Bereich der öffentlichen Gesundheit
 1. Richtlinie 88/344/EWG des Rates vom 13. Juni 1988 zur Angleichung der
 Rechtsvorschriften der Mitgliedstaaten über Extraktionslösungsmittel, die bei der
 
-326
+328
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -18634,7 +18744,7 @@ mit ionisierenden Strahlen behandelte Lebensmittel und Lebensmittelbestandteile
 vom 13.3.1999, S. 24)
 17. Entscheidung 1999/217/EG der Kommission vom 23. Februar 1999 über ein
 Verzeichnis der in oder auf Lebensmitteln verwendeten Aromastoffe, das gemäss
-327
+329
 
 0.916.026.81
 
@@ -18673,7 +18783,7 @@ Festsetzung der Höchstgehalte für bestimmte Kontaminanten in Lebensmitteln (AB
 L 364 vom 20.12.2006, S. 5)
 28. Verordnung (EG) Nr. 1883/2006 der Kommission vom 19. Dezember 2006 zur
 Festlegung der Probenahmeverfahren und Analysemethoden für die amtliche Kontrolle der Gehalte von Dioxinen und dioxinähnlichen PCB in bestimmten Lebensmitteln (ABl. L 364 vom 20.12.2006, S. 32)
-328
+330
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -18711,7 +18821,7 @@ Hygienevorschriften für Tiere in Aquakultur und Aquakulturerzeugnisse und zur
 Verhütung und Bekämpfung bestimmter Wassertierkrankheiten (ABl. L 328 vom
 24.11.2006, S. 14)
 
-329
+331
 
 0.916.026.81
 
@@ -18755,7 +18865,7 @@ eines Protokolls über Fragen des Veterinärwesens zur Ergänzung des Abkommens
 zwischen der Europäischen Gemeinschaft einerseits und der Regierung von Dänemark und der Landesregierung der Färöer Inseln andererseits (ABl. L 305 vom
 30.11.1999, S. 25)
 
-330
+332
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -18808,7 +18918,7 @@ C.
 Die in Kapitel III Nummer B.2 der vorliegenden Anlage genannten Grenzkontrollstellen der Mitgliedstaaten führen Kontrollen von für die Mitgliedstaaten bestimmten Einfuhren aus Drittländern nach Kapitel III Abschnitt A
 der vorliegenden Anlage durch.
 
-331
+333
 
 0.916.026.81
 D.
@@ -18838,12 +18948,12 @@ Gemeinschaft und der Schweiz werden keine Gebühren erhoben.
 Parlaments und des Rates vom 29. April 2004 über amtliche Kontrollen zur Überprüfung der Einhaltung des Lebensmittel- und Futtermittelrechts sowie der Bestimmungen über Tiergesundheit und Tierschutz (ABl. L 165 vom 30.4.2004, S. 1)
 vorgesehenen Gebühren zu erheben.
 
-332
+334
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
 0.916.026.81
-Anlage 11131
+Anlage 11132
 
 Kontaktstellen
 I. Für die Europäische Union:
@@ -18862,18 +18972,18 @@ Bundesamt für Gesundheit
 Abteilung Lebensmittelsicherheit
 CH-3003 Bern
 
-131
+132
 
 Fassung gemäss Art. 1 des Beschlusses Nr. 1/2010 des Gemischten Veterniärausschusses
 vom 1. Dez. 2010 (AS 2011 235).
 
-333
+335
 
 0.916.026.81
 
 Landwirtschaft
 
-Anhang 12132
+Anhang 12133
 
 Zum Schutz von Ursprungsbezeichnungen und geografischen
 Angaben für Agrarerzeugnisse und Lebensmittel
@@ -18918,9 +19028,9 @@ durch Einlegen eines Einspruchs geltend zu machen, vor allem wenn diese
 Inhaber einer angesehenen, notorisch bekannten oder berühmten Marke sind,
 die es seit langem gibt.
 
-132
+133
 
-334
+336
 
 Eingefügt durch Art. 1 Ziff. 1 des Abk. vom 17. Mai 2011 zwischen der Schweizerischen
 Eidgenossenschaft und der EU zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für Agrarerzeugnisse und Lebensmittel, in Kraft seit 1. Dez. 2011
@@ -18989,7 +19099,7 @@ die betreffende Bezeichnung in Übersetzung, Transliteration oder Transkription 
 die Bezeichnung zusammen mit Ausdrücken wie «Art», «Typ», «Fasson»,
 «Nachahmung», «Verfahren» oder dergleichen verwendet wird.
 
-335
+337
 
 0.916.026.81
 
@@ -19055,7 +19165,7 @@ bestimmter vergleichbarer Erzeugnisse mit Ursprung ausserhalb der Union im
 Gebiet der Schweiz während einer Übergangszeit von fünf Jahren nach Inkrafttreten
 dieses Anhangs nicht entgegen:
 a)
-336
+338
 
 Munster;
 
@@ -19121,7 +19231,7 @@ einer Marke, auf die einer der in Artikel 7 aufgeführten Tatbestände zutrifft,
 in Anlage 1 genannten g.A. von Amts wegen oder auf Antrag der betroffenen Partei
 nach den Rechtsvorschriften jeder Partei abgelehnt oder für ungültig erklärt. Diese
 allgemeine Verpflichtung zielt insbesondere darauf ab, dass der Antrag auf Eintragung einer Marke, auf den der in Artikel 7 Absatz 2 Buchstabe a beschriebene
-337
+339
 
 0.916.026.81
 
@@ -19138,7 +19248,7 @@ Art. 10
 Beziehung zu internationalen Abkommen
 
 Dieser Anhang gilt unbeschadet der Rechte und Pflichten der Parteien nach dem
-Abkommen zur Errichtung der Welthandelsorganisation133 und allen anderen multilateralen Abkommen zum Recht des geistigen Eigentums, bei dem die Schweiz und
+Abkommen zur Errichtung der Welthandelsorganisation134 und allen anderen multilateralen Abkommen zum Recht des geistigen Eigentums, bei dem die Schweiz und
 die Union Vertragsparteien sind.
 Art. 11
 
@@ -19168,9 +19278,9 @@ Massnahmen an der Grenze
 Die Parteien treffen alle erforderlichen Massnahmen, damit ihre jeweiligen Zollbehörden jegliche Erzeugnisse, auf denen der Verdacht haftet, dass sie widerrechtlich
 mit einer durch diesen Anhang geschützten g.A. gekennzeichnet wurden, und die für
 die Einfuhr in das Zollgebiet einer Partei, für die Ausfuhr aus dem Zollgebiet einer
-133
+134
 
-338
+340
 
 SR 0.632.20
 
@@ -19220,7 +19330,7 @@ zwischen den Parteien statt.
 (5) Nicht in diesem Anhang vorgesehene Anwendungsbestimmungen werden
 gegebenenfalls vom Ausschuss beschlossen.
 
-339
+341
 
 0.916.026.81
 Art. 17
@@ -19239,7 +19349,7 @@ zu einem späteren Zeitpunkt gemäss Artikel 16 in Anlage 1 aufgenommen werden.
 dürfen Erzeugnisse, die gemäss den Vorschriften dieses Anhangs hergestellt, bezeichnet und aufgemacht sind, deren Herstellung, Bezeichnung und Aufmachung
 jedoch nach einer Änderung des Anhangs diesen Bestimmungen nicht mehr entspricht, bis zur Erschöpfung der Bestände vermarktet werden.
 
-340
+342
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -19362,7 +19472,7 @@ GUB
 
 Gemäss dem geltenden schweizerischen Recht nach Anlage 2.
 
-341
+343
 
 0.916.026.81
 
@@ -19549,7 +19659,7 @@ g.U.
 
 18
 
-342
+344
 
 Loukoumi Geroskipou
 
@@ -19740,7 +19850,7 @@ Holsteiner Karpfen
 g.g.A.
 
 17
-343
+345
 
 0.916.026.81
 
@@ -19946,7 +20056,7 @@ g.U.
 
 16
 
-344
+346
 
 0.916.026.81
 
@@ -20180,7 +20290,7 @@ g.g.A.
 
 15
 
-345
+347
 
 0.916.026.81
 
@@ -20435,7 +20545,7 @@ g.g.A.
 
 15
 
-346
+348
 
 0.916.026.81
 
@@ -20652,7 +20762,7 @@ g.U.
 
 13
 
-347
+349
 
 0.916.026.81
 
@@ -20842,7 +20952,7 @@ g.g.A.
 
 16
 
-348
+350
 
 0.916.026.81
 
@@ -21025,7 +21135,7 @@ Jamón de Teruel
 g.U.
 
 12
-349
+351
 
 0.916.026.81
 
@@ -21214,7 +21324,7 @@ g.g.A.
 
 16
 
-350
+352
 
 0.916.026.81
 
@@ -21406,7 +21516,7 @@ Sidra de Asturias; Sidra d’Asturies
 g.U.
 
 18
-351
+353
 
 0.916.026.81
 
@@ -21604,7 +21714,7 @@ g.g.A.
 
 16
 
-352
+354
 
 0.916.026.81
 
@@ -21792,7 +21902,7 @@ Chevrotin
 g.U.
 
 13
-353
+355
 
 0.916.026.81
 
@@ -21975,7 +22085,7 @@ g.g.A.
 
 12
 
-354
+356
 
 0.916.026.81
 
@@ -22167,7 +22277,7 @@ g.U.
 
 16
 
-355
+357
 
 0.916.026.81
 
@@ -22359,7 +22469,7 @@ g.U.
 
 11
 
-356
+358
 
 0.916.026.81
 
@@ -22565,7 +22675,7 @@ Volailles du Gers
 g.g.A.
 
 11
-357
+359
 
 0.916.026.81
 
@@ -22748,7 +22858,7 @@ g.U.
 
 16
 
-358
+360
 
 0.916.026.81
 
@@ -22950,7 +23060,7 @@ g.U.
 
 15
 
-359
+361
 
 0.916.026.81
 
@@ -23143,7 +23253,7 @@ g.g.A.
 
 16
 
-360
+362
 
 0.916.026.81
 
@@ -23345,7 +23455,7 @@ Parmigiano Reggiano
 g.U.
 
 13
-361
+363
 
 0.916.026.81
 
@@ -23537,7 +23647,7 @@ g.U.
 
 13
 
-362
+364
 
 0.916.026.81
 
@@ -23734,7 +23844,7 @@ Tuscia
 g.U.
 
 15
-363
+365
 
 0.916.026.81
 
@@ -23914,7 +24024,7 @@ g.U.
 
 16
 
-364
+366
 
 0.916.026.81
 
@@ -24102,7 +24212,7 @@ Borrego do Nordeste Alentejano
 g.g.A.
 
 11
-365
+367
 
 0.916.026.81
 
@@ -24290,7 +24400,7 @@ g.U.
 
 16
 
-366
+368
 
 0.916.026.81
 
@@ -24457,7 +24567,7 @@ Maracujá dos Açores/S. Miguel
 g.U.
 
 16
-367
+369
 
 0.916.026.81
 
@@ -24636,7 +24746,7 @@ g.U.
 
 12
 
-368
+370
 
 0.916.026.81
 
@@ -24824,7 +24934,7 @@ g.U.
 
 13
 
-369
+371
 
 0.916.026.81
 
@@ -25008,7 +25118,7 @@ g.g.A.
 
 2
 
-370
+372
 
 Gemäss den geltenden Rechtsvorschriften der Union nach Anlage 2.
 
@@ -25031,7 +25141,7 @@ Verordnung vom 28. Mai 1997 über den Schutz von Ursprungsbezeichnungen und
 geografischen Angaben für landwirtschaftliche Erzeugnisse und verarbeitete landwirtschaftliche Erzeugnisse, zuletzt geändert auf 1. Januar 2008 (SR 910.12; AS
 2007 6109).
 
-371
+373
 
 0.916.026.81
 
@@ -25070,7 +25180,7 @@ Erklärung der Schweiz zu Grappa,
 Erklärung der Schweiz zur Bezeichnung von Geflügel in Bezug auf die Haltungsform,
 Erklärung zur Teilnahme der Schweiz an den Ausschüssen.
 
-372
+374
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -25090,7 +25200,7 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-373
+375
 
 0.916.026.81
 
@@ -25129,7 +25239,7 @@ Gemeinsame Erklärung zur Verwaltung der Zollkontingente
 für den Fleischsektor durch die Schweiz
 Die Europäische Gemeinschaft und die Schweiz erklären ihre Absicht, insbesondere
 unter Berücksichtigung der WTO-Bestimmungen gemeinsam das Verfahren der
-374
+376
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -25168,7 +25278,7 @@ angewandt wird.
 Um die Ausarbeitung von Rechtsvorschriften voranzubringen, die einen gleichwertigen Schutz gegen die Einschleppung und Verschleppung von Schaderregern der
 Pflanzen und Pflanzenerzeugnisse bewirken, verpflichten sich die Parteien, technische Beratungen zu führen.
 
-375
+377
 
 0.916.026.81
 
@@ -25192,7 +25302,7 @@ Pflanzen, zum Anpflanzen bestimmt, ausgenommen Samen
 
 Beta vulgaris L.
 Humulus lupulus L.
-Prunus L134
+Prunus L135
 1.2
 
 Teile von Pflanzen, ausgenommen Früchte und Samen, jedoch
@@ -25220,9 +25330,9 @@ Pflanzen, ausgenommen Früchte und Samen
 
 Vitis L.
 
-134
+135
 
-376
+378
 
 Vorbehaltlich der erwogenen Sonderbestimmungen zum Schutz vor dem Sharkavirus
 
@@ -25279,7 +25389,7 @@ Pflanzen, zum Anpflanzen bestimmt, ausgenommen Samen
 
 Solanaceae, ausgenommen Pflanzen der Nummer 1.3
 
-377
+379
 
 0.916.026.81
 2.3
@@ -25344,7 +25454,7 @@ Clausena Burm. f.
 Fortunella Swingle
 Murraya König ex L.
 
-378
+380
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -25406,7 +25516,7 @@ Populus L.
 Prunus L. (mit Ursprung in aussereuropäischen Ländern)
 Quercus L.
 
-379
+381
 
 0.916.026.81
 7
@@ -25474,7 +25584,7 @@ ex 4401 21
 4401 30
 ex 4430 20
 
-380
+382
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -25554,7 +25664,7 @@ teilweise bestehend aus den in Buchstabe a genannten Stoffen, oder ganz
 oder teilweise bestehend aus Torf oder einem festen anorganischen Stoff zur
 Erhaltung der Lebensfähigkeit der Pflanzen.
 
-381
+383
 
 0.916.026.81
 
@@ -25622,7 +25732,7 @@ Ausstellung sowie der Kriterien und des Verfahrens betreffend Austauschpässe
 Entscheidung 93/359/EWG der Kommission vom 28. Mai 1993 zur Ermächtigung der Mitgliedstaaten, für Holz von Thuja L. mit Ursprung in den Vereinigten Staaten von Amerika Ausnahmen von bestimmten Vorschriften der
 Richtlinie 77/93/EWG des Rates vorzusehen
 
-382
+384
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -25682,7 +25792,7 @@ vom 29. November 1996
 Richtlinie 93/85/EWG des Rates vom 4. Oktober 1993 zur Bekämpfung der
 bakteriellen Ringfäule der Kartoffel
 
-383
+385
 
 0.916.026.81
 
@@ -25728,7 +25838,7 @@ Richtlinie 98/22/EG der Kommission vom 15. April 1998 mit Mindestanforderungen f
 Drittländern eingeführten Pflanzen, Pflanzenerzeugnissen oder anderen Gegenständen in der Gemeinschaft an anderen Kontrollstellen als denen des
 Bestimmungsorts.
 
-384
+386
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -25778,7 +25888,7 @@ FIN-00501 Helsinki
 Tel.: +358-0-134-211
 Fax: +358-0-13421499
 
-385
+387
 
 0.916.026.81
 Ministère de l’Agriculture, de la Pêche et de l’Alimentation
@@ -25823,7 +25933,7 @@ L-1019 Luxembourg
 Tel.: +352-457172-218
 Fax: +352-457172-340
 
-386
+388
 
 Landwirtschaft
 
@@ -25845,7 +25955,7 @@ UK-York YO1 2PX
 Tel.: +44-1904-455161
 Fax: +44-1904-455163
 
-387
+389
 
 0.916.026.81
 
@@ -25902,7 +26012,7 @@ Schutzgebieten mit besonderen pflanzengesundheitlichen Risiken
 
 Richtlinie 95/66/EG der Kommission vom 14. Dezember 1995 zur Änderung bestimmter Anhänge der Richtlinie 77/93/EWG des Rates über Massnahmen zum Schutz der Gemeinschaft gegen die Einschleppung und Ausbreitung von Schadorganismen der Pflanzen und Pflanzenerzeugnisse
 
-388
+390
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -25956,7 +26066,7 @@ zu diesem Zweck die technischen Hemmnisse im Handel mit diesen Getränken zu
 beseitigen, kommen die Parteien wie folgt überein:
 Die Schweiz verpflichtet sich, ihre einschlägigen Rechtsvorschriften an die entsprechenden Rechtsvorschriften der Gemeinschaft anzugleichen und umgehend die hierfür vorgesehenen Verfahren einzuleiten, um spätestens drei Jahre nach Inkrafttreten
 des Abkommens die Rechtsvorschriften der Schweiz über die Begriffsbestimmung,
-389
+391
 
 0.916.026.81
 
@@ -25995,7 +26105,7 @@ mit lebenden Tieren und tierischen Erzeugnissen
 Um eine geeignete Lösung zu finden, verfolgt die Kommission in Zusammenarbeit
 mit den betreffenden Mitgliedstaaten die Entwicklung der Rinderseuche BSE und
 die Massnahmen genau, welche die Schweiz zu ihrer Bekämpfung erlassen hat. In
-diesem Zusammenhang verpflichtet sich die Schweiz, im Rahmen der Welthandels390
+diesem Zusammenhang verpflichtet sich die Schweiz, im Rahmen der Welthandels392
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
@@ -26037,7 +26147,7 @@ Bezug auf den Schutz der Konsumenten vor Täuschung, den Tierschutz, den Schutz
 von Marken sowie den Schutz vor unlauterem Wettbewerb verfügt.
 Die Schweiz erklärt, dass die bestehenden Rechtsvorschriften in einer Weise angewandt werden, die eine angemessene und objektive Information des Konsumenten
 sicherstellt, um zu gewährleisten, dass Geflügel mit Ursprung in der Schweiz und
-391
+393
 
 0.916.026.81
 
@@ -26071,11 +26181,11 @@ Beratende Ausschüsse über Flugstrecken und die Anwendung der Wettbewerbsregeln
 
 Diese Ausschüsse treten ohne die Vertreter der Schweiz zu Abstimmungen zusammen.
 Was die übrigen Ausschüsse betrifft, die Bereiche behandeln, die unter diese Abkommen fallen und in denen die Schweiz den gemeinschaftlichen Besitzstand übernommen hat oder gleichwertige Rechtsvorschriften anwendet, so wird die Kommission die schweizerischen Sachverständigen gemäss der Regelung des
-Artikels 100 des EWR-Abkommens135 konsultieren.
+Artikels 100 des EWR-Abkommens136 konsultieren.
 
-135
+136
 
-392
+394
 
 BBl 1992 IV 668
 
@@ -26083,7 +26193,7 @@ BBl 1992 IV 668
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Schlussakte zur Änderung vom 23. Dezember 2008136
+Schlussakte zur Änderung vom 23. Dezember 2008137
 
 Die Bevollmächtigten
 der Europäischen Gemeinschaft
@@ -26113,14 +26223,14 @@ Hans Wyss
 
 Paul Van Geldorp
 
-136
+137
 
 Eingefügt durch das Abk. zwischen der Schweizerischen Eidgenossenschaft und
 der Europäischen Gemeinschaft vom 23. Dez. 2008 zur Änderung des Anhangs 11
 dieses Abk., provisorisch angewendet seit 1. Jan. 2009, in Kraft seit 1. Dez. 2009
 (AS 2009 4919, 2010 65).
 
-393
+395
 
 0.916.026.81
 
@@ -26135,13 +26245,13 @@ verbieten, gebührend Rechnung tragen wird und dass sie daher ihre Vorschriften
 über die Einfuhr von Fleisch aus Ländern, in denen die Verwendung von Hormonen
 zur Leistungsförderung bei Tieren nicht verboten ist, erneut prüfen und sich gegebenenfalls den Gemeinschaftsregeln in diesem Bereich anschliessen wird.
 
-394
+396
 
 0.916.026.81
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Schlussakte zur Änderung vom 14. Mai 2009137
+Schlussakte zur Änderung vom 14. Mai 2009138
 
 Die Bevollmächtigten
 der Schweizerischen Eidgenossenschaft
@@ -26182,12 +26292,12 @@ Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen
 Angesichts der Fortentwicklung der Rechtsvorschriften der Vertragsparteien seit der
 Ausarbeitung und Annahme des Abkommens zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens
 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel mit landwirtschaftlichen Erzeugnissen verpflichten sich die
-137
+138
 
 Eingefügt durch das Abk. vom 14. Mai 2009 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft zur Änderung des Abkommens, in Kraft seit
 1. Juni 2009 (AS 2009 4925).
 
-395
+397
 
 0.916.026.81
 
@@ -26225,13 +26335,13 @@ letztendlich zu einer Lösung dieser Frage führen. Angesichts der voraussichtli
 Dauer dieser Verhandlungen und der für die Umsetzung der Ergebnisse erforderlichen Zeit beantragt die Gemeinschaft jedoch, dass die Verfahren zur Verwaltung
 der Zollkontingente der Schweiz einstweilen angepasst werden, um Handelshemmnisse zu begrenzen.
 
-396
+398
 
 0.916.026.81
 
 Handel mit landwirtschaftlichen Erzeugnissen. Abk. mit der EG
 
-Schlussakte zur Änderung vom 17. Mai 2011138
+Schlussakte zur Änderung vom 17. Mai 2011139
 
 Die Bevollmächtigten
 der Schweizerischen Eidgenossenschaft
@@ -26257,13 +26367,13 @@ Johann N. Schneider-Ammann
 Sánder Fazekas
 Dacian Ciolos
 
-138
+139
 
 Eingefügt durch Art. 1 Ziff. 1 des Abk. vom 17. Mai 2011 zwischen der Schweizerischen
 Eidgenossenschaft und der EU zum Schutz von Ursprungsbezeichnungen und geografischen Angaben für Agrarerzeugnisse und Lebensmittel, in Kraft seit 1. Dez. 2011
 (AS 2011 5149).
 
-397
+399
 
 0.916.026.81
 
@@ -26280,4 +26390,4 @@ Fällen informieren die Parteien einander im Voraus.
 Erforderlichenfalls kann der Ausschuss nach den Verfahren des Anhangs 12 Artikel 16 eine Änderung des Artikels 8 zur Klärung der Sonderbestimmungen über
 gleich lautende Bezeichnungen in Erwägung ziehen.
 
-398
+400
