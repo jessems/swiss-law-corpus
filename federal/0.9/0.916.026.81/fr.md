@@ -4,8 +4,8 @@ sr: "0.916.026.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/323"
 title: "Accord du 21 juin 1999 entre la Confédération suisse et la Communauté européenne relatif aux échanges de produits agricoles (avec annexes et acte final)"
 lang: "fr"
-version: "2013-02-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20130222/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20130222-fr-pdf-a.pdf"
+version: "2013-07-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/323/20130723/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-323-20130723-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification déposé par la Suisse le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 22 février 2013)
+(Etat le 23 juillet 2013)
 
 La Confédération suisse,
 ci-après dénommée «la Suisse», et
@@ -17894,7 +17894,7 @@ Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
 
-Conditions spéciales
+Conditions spéciales123
 (1) Les produits animaux destinés à la consommation humaine faisant l’objet
 d’échanges entre les Etats membres de l’Union européenne et la Suisse circulent aux
 seules et mêmes conditions que les produits animaux destinés à la consommation
@@ -17902,12 +17902,118 @@ humaine faisant l’objet d’échanges entre les Etats membres de l’Union eur
 aussi en ce qui concerne la protection des animaux au moment de leur mise à mort.
 Si nécessaire, ces produits sont accompagnés des certificats sanitaires prévus pour
 les échanges entre les Etats membres de l’Union européenne ou définis par la présente annexe et disponibles dans le système TRACES.
-(2) Les laboratoires de référence de l’Union européenne pour les résidus de médicaments vétérinaires et de contaminants dans les denrées alimentaires d’origine
+(2) La Suisse dresse la liste de ses établissements agréés, conformément aux dispositions de l’art. 31 (enregistrement/agrément d’établissements) du règlement (CE)
+no 882/2004.
+(3) Pour ses importations, la Suisse applique les mêmes dispositions que celles
+applicables en la matière au niveau communautaire.
+(4) Les autorités compétentes de la Suisse n’ont pas recours à la dérogation de
+l’examen visant à détecter la présence de Trichinella telle que prévue à l’art. 3, point
+2, du règlement (CE) no 2075/2005. Dans le cas où il serait fait recours à cette dérogation, les autorités compétentes de la Suisse s’engagent à notifier par procédure
+écrite à la Commission la liste des régions où le risque de présence de Trichinella
+chez les porcins domestiques est officiellement reconnu comme négligeable. Les
+Etats Membres de la Communauté disposent d’un délai de trois mois à compter de
+cette notification pour transmettre leurs commentaires par écrit à la Commission. En
+l’absence d’objections de la part de la Commission ou d’un Etat membre, la région
+est reconnue comme région présentant un risque négligeable de présence de Trichinella et les porcins domestiques provenant de cette région sont de l’examen visant à
+détecter la présence de Trichinella lors de l’abattage. Les dispositions de l’art. 3,
+point 3, du règlement (CE) no 2075/2005 s’appliquent alors mutatis mutandis.
+(5) Les méthodes de détection décrites à l’annexe I, chap. I et II du règlement (CE)
+no 2075/2005 sont utilisées en Suisse dans le cadre des examens visant à détecter la
+présence de Trichinella. Par contre, il n’est pas fait recours de la méthode d’examen
+trichinoscopique telle que décrite à l’annexe I, chapitre III du règlement (CE)
+no 2075/2005.
+(6) Les autorités compétentes de la Suisse peuvent déroger à l’examen visant à
+détecter la présence de Trichinella dans les carcasses et viandes de porcins domestiques destinés à l’engraissement et à la boucherie dans les établissements d’abattage
+de faible capacité.
+Cette disposition est applicable jusqu’au 31 décembre 2014.
+En application des dispositions de l’art. 8, al. 3 de l’ordonnance du DFE du
+23 novembre 2005 concernant l’hygiène lors de l’abattage d’animaux (OHyAb;
+RS 817.190.1) et de l’art. 9, al. 8 de l’ordonnance du DFI du 23 novembre 2005 sur
+les denrées alimentaires d’origine animale (RS 817.022.108), ces carcasses et viandes de porcins domestiques destinés à l’engraissement et à la boucherie ainsi que les
+123
+
+Erratum du 23 juil. 2013 (RO 2013 2383).
+
+301
+
+0.916.026.81
+
+Agriculture
+
+préparations de viande, les produits à base de viande et les produits transformés à
+base de viande qui en sont issus portent une estampille de salubrité spéciale conforme au modèle défini à l’annexe 9, dernier alinéa de l’ordonnance du DFE du
+23 novembre 2005 concernant l’hygiène lors de l’abattage d’animaux. Ces produits
+ne peuvent faire l’objet d’échanges avec les Etats membres de l’Union européenne
+conformément aux dispositions de l’art. 9a de l’ordonnance du DFI 23 novembre
+2005 sur les denrées alimentaires d’origine animale.
+(7) Les carcasses et viandes de porcins domestiques destinés à l’engraissement et à
+la boucherie faisant l’objet d’échanges entre les Etats membres de la Communauté et
+la Suisse en provenance:
+–
+
+d’exploitations reconnues indemnes de Trichinella par les autorités compétentes des Etats membres de la Communauté;
+
+–
+
+de régions où le risque de présence de Trichinella chez les porcins domestiques est officiellement reconnu comme négligeable;
+
+pour lesquelles l’examen visant à détecter la présence de Trichinella n’a pas été
+effectué en application des dispositions de l’art. 3 du règlement (CE) no 2075/2005,
+circulent aux seules et même conditions que celles faisant l’objet d’échanges entre
+les Etats membres de la Communauté.
+(8) En application des dispositions de l’art. 2 de l’Ordonnance sur l’hygiène
+(RS 817.024.1), les autorités compétentes de Suisse peuvent prévoir dans des cas
+particuliers des adaptations aux art. 8, 10 et 14 de l’Ordonnance sur l’hygiène
+(RS 817.024.1):
+a)
+
+pour répondre aux besoins des établissements situés dans des régions de
+montagne énumérées à l’annexe de la Loi fédérale du 21 mars 1997 sur
+l’aide aux investissements dans les régions de montagne.
+Les autorités compétentes de la Suisse s’engagent à notifier ces adaptations
+par procédure écrite à la Commission. Cette notification:
+– fournit une description détaillée des dispositions pour lesquelles les autorités compétentes de la Suisse estiment qu’une adaptation est nécessaire et indique la nature de l’adaptation visée;
+– décrit les denrées alimentaires et les établissements concernés;
+– explique les motifs de l’adaptation (y compris, le cas échéant, en fournissant une synthèse de l’analyse des risques réalisée et en indiquant
+toute mesure devant être prise pour faire en sorte que l’adaptation ne
+compromette pas les objectifs de l’Ordonnance sur l’hygiène
+(RS 817.024.1),
+– communique toute autre information pertinente.
+La Commission et les Etats membres disposent d’un délai de trois mois à
+compter de la réception de la notification pour transmettre leurs observations
+écrites. Si nécessaire, le Comité mixte vétérinaire est réuni.
+
+b)
+
+302
+
+pour la fabrication de denrées alimentaires présentant des caractéristiques
+traditionnelles.
+
+Echanges de produits agricoles. Ac. avec la CE
+
+0.916.026.81
+
+Les autorités compétentes de la Suisse s’engagent à notifier ces adaptations
+par procédure écrite à la Commission au plus tard douze mois après l’octroi,
+à titre individuel ou général, des dites dérogations. Chaque notification:
+– décrit brièvement les dispositions qui ont été adaptées;
+– décrit les denrées alimentaires et les établissements concernés, et
+– fournit toute autre information pertinente.
+(9) La Commission informe la Suisse des dérogations et des adaptations appliquées
+dans les Etats membres de la Communauté au titre des art. 13 du règlement (CE)
+no 852/2004, 10 du règlement (CE) no 852/2003, 13 du règlement (CE) no 854/2003
+et 7 du règlement (CE) no 2074/2005.
+(10) Dans l’attente de l’alignement de la législation communautaire et de la législation suisse en ce qui concerne la liste des matériels à risque spécifiés, la Suisse s’est
+engagée, par directive technique interne, à ne pas destiner au commerce avec les
+Etats membres de la Communauté les carcasses des bovins âgés de plus de 24 mois
+contenant de l’os vertébral ainsi que les produits qui en seraient issus.
+(11) Les laboratoires de référence de l’Union européenne pour les résidus de médicaments vétérinaires et de contaminants dans les denrées alimentaires d’origine
 animale sont les suivants:
 a)
 
 Pour les résidus énumérés à l’annexe I, groupe A, 1), 2), 3) et 4), groupe B,
-2) d) et groupe B, 3) d), de la directive 96/23/CE123:
+2) d) et groupe B, 3) d), de la directive 96/23/CE124:
 Rijksinstituut voor Volksgezondheid en Milieu (RIVM)
 NL-3720 BA Bilthoven
 Pays-Bas
@@ -17933,30 +18039,30 @@ Allemagne
 
 d)
 
+124
+
 Pour les résidus énumérés à l’annexe I, groupe B, 3) c), de la directive
 96/23/CE:
-Istituto Superiore di Sanità – ISS
-Viale Regina Elena, 299
-I-00161 Rome
-Italie
-
-123
 
 Directive 96/23/CE du Conseil du 29 avril 1996 relative aux mesures de contrôle à mettre
 en œuvre à l’égard de certaines substances et de leurs résidus dans les animaux vivants et
-leurs produits et abrogeant les directives 85/358/CEE et 86/469/CEE et les décisions
-89/187/CEE et 91/664/CEE (JO L 125 du 23.5.1996, p. 10).
+leurs produits et abrogeant les directives 85/358/CEE et 86/469/CEE et les D 89/187/CEE
+et 91/664/CEE (JO L 125 du 23.5.1996, p. 10).
 
-301
+303
 
 0.916.026.81
 
 Agriculture
 
+Istituto Superiore di Sanità – ISS
+Viale Regina Elena, 299
+I-00161 Rome
+Italie
 La Suisse prend en charge les frais qui lui sont imputables au titre des opérations
 découlant de ces désignations. Les compétences et les tâches de ces laboratoires sont
-celles prévues par le règlement (CE) no 882/2004124.
-(3) Dans l’attente de la reconnaissance de l’alignement de la législation de l’Union
+celles prévues par le règlement (CE) no 882/2004125.
+(12) Dans l’attente de la reconnaissance de l’alignement de la législation de l’Union
 européenne et de la législation suisse, pour les exportations vers l’Union européenne, la Suisse s’assure du respect des actes énoncés ci-après et de leurs textes
 d’application:
 1.
@@ -17983,8 +18089,8 @@ p. 3).
 
 Directive 96/23/CE du Conseil du 29 avril 1996 relative aux mesures de
 contrôle à mettre en œuvre à l’égard de certaines substances et de leurs résidus dans les animaux vivants et leurs produits et abrogeant les directives
-85/358/CEE et 86/469/CEE et les décisions 89/187/CEE et 91/664/CEE (JO
-L 125 du 23.5.1996, p. 10).
+85/358/CEE et 86/469/CEE et les décisions 89/187/CEE et 91/664/CEE
+(JO L 125 du 23.5.1996, p. 10).
 
 5.
 
@@ -18004,36 +18110,37 @@ Décision 1999/217/CE de la Commission du 23 février 1999 portant adoption d’
 denrées alimentaires, établi en application du règlement (CE) no 2232/96 du
 Parlement européen et du Conseil (JO L 84 du 27.3.1999, p. 1).
 
+125
+
+304
+
+R (CE) no 882/2004 du Parlement européen et du Conseil du 29 avril 2004 relatif aux
+contrôles officiels effectués pour s’assurer de la conformité avec la législation sur les aliments pour animaux et les denrées alimentaires et avec les dispositions relatives à la santé
+animale et au bien-être des animaux (JO L 165 du 30.4.2004, p. 1).
+
+Echanges de produits agricoles. Ac. avec la CE
+
+0.916.026.81
+
 8.
 
 Décision de la Commission 2002/840/CE du 23 octobre 2002 portant adoption de la liste des unités agréées dans les pays tiers pour l’irradiation des
 denrées alimentaires (JO L 287 du 25.10.2002, p. 40).
 
-124
-
-302
-
-Règlement (CE) no 882/2004 du Parlement européen et du Conseil du 29 avril 2004
-relatif aux contrôles officiels effectués pour s’assurer de la conformité avec la législation
-sur les aliments pour animaux et les denrées alimentaires et avec les dispositions relatives
-à la santé animale et au bien-être des animaux (JO L 165 du 30.4.2004, p. 1).
-
-Echanges de produits agricoles. Ac. avec la CE
-
 9.
-
-0.916.026.81
 
 Règlement (CE) no 2065/2003 du Parlement européen et du Conseil du
 10 novembre 2003 relatif aux arômes de fumée utilisés ou destinés à être utilisés dans ou sur les denrées alimentaires (JO L 309 du 26.11.2003, p. 1).
 
 10. Règlement (CE) no 1881/2006 de la Commission du 19 décembre 2006 portant fixation de teneurs maximales pour certains contaminants dans les denrées alimentaires (JO L 364 du 20.12.2006, p. 5).
 11. Règlement (CE) no 884/2007 de la Commission du 26 juillet 2007 relatif à
-des mesures d’urgence suspendant l’utilisation du colorant alimentaire Rouge 2G (E 128) (JO L 195 du 27.7.2007, p. 8).
+des mesures d’urgence suspendant l’utilisation du colorant alimentaire
+Rouge 2G (E 128) (JO L 195 du 27.7.2007, p. 8).
 12. Règlement (CE) no 1332/2008 du Parlement européen et du Conseil du
-16 décembre 2008 concernant les enzymes alimentaires et modifiant la directive 83/417/CEE du Conseil, le règlement (CE) no 1493/1999 du Conseil,
-la directive 2000/13/CE, la directive 2001/112/CE du Conseil et le règlement
-(CE) no 258/97 (JO L 354 du 31.12.2008, p. 7).
+16 décembre 2008 concernant les enzymes alimentaires et modifiant la
+directive 83/417/CEE du Conseil, le règlement (CE) no 1493/1999 du
+Conseil, la directive 2000/13/CE, la directive 2001/112/CE du Conseil et le
+règlement (CE) no 258/97 (JO L 354 du 31.12.2008, p. 7).
 13. Règlement (CE) no 1333/2008 du Parlement européen et du Conseil du
 16 décembre 2008 sur les additifs alimentaires (JO L 354 du 31.12.2008,
 p. 16).
@@ -18057,14 +18164,21 @@ que les colorants et les édulcorants (JO L 253 du 20.9.2008, p. 1).
 2009 établissant des procédures communautaires pour la fixation des limites
 de résidus des substances pharmacologiquement actives dans les aliments
 d’origine animale, abrogeant le règlement (CEE) no 2377/90 du Conseil et
-modifiant la directive 2001/82/CE du Parlement européen et du Conseil et le
-règlement (CE) no 726/2004 du Parlement européen et du Conseil (JO L 152
-du 16.6.2009, p. 11).
-303
+305
 
 0.916.026.81
 
 Agriculture
+
+modifiant la directive 2001/82/CE du Parlement européen et du Conseil et le
+règlement (CE) no 726/2004 du Parlement européen et du Conseil (JO L 152
+du 16.6.2009, p. 11).
+
+306
+
+0.916.026.81
+
+Echanges de produits agricoles. Ac. avec la CE
 
 Sous-produits animaux non destinés à la consommation humaine
 
@@ -18074,7 +18188,7 @@ Union européenne*
 
 *
 
-304
+307
 
 Suisse*
 
@@ -18095,7 +18209,7 @@ consommation humaine et portant application de la directive
 97/78/CE du Conseil en ce qui concerne certains échantillons et articles exemptés des contrôles vétérinaires effectués aux frontières en
 vertu de cette directive (JO L 54 du 26.2.2011, p. 1).
 
-125
+126
 
 Equivalence
 
@@ -18104,7 +18218,7 @@ Actuellement DFI (voir RO 2012 3631).
 1. Ordonnance du 23 novembre 2005 concernant l’abattage d’animaux et Oui avec
 conditions
 le contrôle des viandes (OAbCV; RS 817.190);
-2. Ordonnance du DFE125 du 23 novembre 2005 concernant l’hygiène spéciales
+2. Ordonnance du DFE126 du 23 novembre 2005 concernant l’hygiène spéciales
 lors de l’abattage d’animaux (OHyAb; RS 817.190.1);
 3. Ordonnance du 27 juin 1995 sur les épizooties (OFE; RS 916.401);
 4. Ordonnance du 18 avril 2007 concernant l’importation, le transit
@@ -18112,9 +18226,9 @@ et l’exportation d’animaux et de produits animaux
 (OITE; RS 916.443.10);
 5. Ordonnance du 25 mai 2011 concernant l’élimination des sousproduits animaux (OESPA; RS 916.441.22).
 
-Echanges de produits agricoles. Ac. avec la CE
-
 0.916.026.81
+
+Agriculture
 
 Conditions spéciales
 Pour ses importations, la Suisse applique les mêmes dispositions que celles relevant
@@ -18151,27 +18265,26 @@ Aussitôt que la Suisse a adopté une législation qu’elle estime équivalente
 les meilleurs délais, le chapitre I du présent appendice sera complété aux vues des
 résultats de l’examen effectué.
 
-305
+308
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
-
 Appendice 7
 
 Autorités compétentes
 Partie A
 Suisse
 Les compétences en matière de contrôle sanitaire et vétérinaire sont partagées entre
-le Département fédéral de l’économie publique (DFE)126 et le Département fédéral
+le Département fédéral de l’économie publique (DFE)127 et le Département fédéral
 de l’intérieur. Les dispositions suivantes sont applicables:
 –
 
-en ce qui concerne les exportations vers la Communauté, le DFE127 est responsable de la certification sanitaire attestant le respect des normes et exigences vétérinaires établies;
+en ce qui concerne les exportations vers la Communauté, le DFE128 est responsable de la certification sanitaire attestant le respect des normes et exigences vétérinaires établies;
 
 –
 
-en ce qui concerne les importations des denrées alimentaires d’origine animale, le DFE128 est responsable des normes et exigences en matière vétérinaire concernant la viande (y compris les poissons, les crustacés et les mollusques) et les produits carnés (y compris des poissons, de crustacés et de
+en ce qui concerne les importations des denrées alimentaires d’origine animale, le DFE129 est responsable des normes et exigences en matière vétérinaire concernant la viande (y compris les poissons, les crustacés et les mollusques) et les produits carnés (y compris des poissons, de crustacés et de
 mollusques), le département fédéral de l’intérieur pour le lait, les produits
 laitiers, les œufs et les ovoproduits;
 
@@ -18193,29 +18306,29 @@ la Commission européenne est responsable de la coordination générale, des
 inspections/audits des systèmes d’inspection et de l’action législative nécessaire pour garantir une application uniforme des normes et exigences au sein
 du Marché unique européen.
 
-126
+127
 
 Actuellement: Département fédéral de l’économie, de la formation et de la recherche
 (DEFR; voir RO 2012 3631).
-127 Actuellement DEFR (voir RO 2012 3631).
 128 Actuellement DEFR (voir RO 2012 3631).
+129 Actuellement DEFR (voir RO 2012 3631).
 
-306
-
-Echanges de produits agricoles. Ac. avec la CE
-
-0.916.026.81
-Appendice 8
-
-Adaptations aux conditions régionales
-Néant
-
-307
+309
 
 0.916.026.81
 
 Agriculture
 
+Appendice 8
+
+Adaptations aux conditions régionales
+Néant
+
+310
+
+Echanges de produits agricoles. Ac. avec la CE
+
+0.916.026.81
 Appendice 9
 
 Lignes directrices applicables aux procédures d’audit
@@ -18286,12 +18399,11 @@ doivent être évités;
 
 respect des règles d’hygiène et de sécurité du travail, ainsi que des droits de
 l’opérateur.
-
-308
-
-Echanges de produits agricoles. Ac. avec la CE
+311
 
 0.916.026.81
+
+Agriculture
 
 Le présent plan devrait faire l’objet d’un examen préalable avec les représentants de l’audité.
 3
@@ -18347,11 +18459,11 @@ le respect des exigences du secteur industriel ou du pays exportateur dans le
 passé, le volume de production et d’importation ou d’exportation, les modifications de l’infrastructure et la nature des systèmes nationaux d’inspection
 et de certification.
 
-309
+312
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 4.3.2
 
@@ -18400,13 +18512,13 @@ Le projet de rapport de l’audit est transmis à l’audité le plus rapidement
 délai d’un mois; tout commentaire formulé par l’audité est inclus dans le
 rapport final.
 
-310
+313
 
 0.916.026.81
 
-Echanges de produits agricoles. Ac. avec la CE
+Agriculture
 
-Appendice 10129
+Appendice 10130
 
 Produits animaux: contrôles aux frontières et redevances
 Chapitre I
@@ -18442,7 +18554,7 @@ péenne de sécurité des aliments et
 (OITPA; RS 916.443.13);
 fixant des procédures relatives à la
 4.
-Ordonnance du DFE130 du 16 mai
+Ordonnance du DFE131 du 16 mai
 sécurité des denrées alimentaires (JO
 2007 sur le contrôle de l’importation
 L 31 du 1.2.2002, p. 1).
@@ -18453,19 +18565,19 @@ concernant les émoluments perçus
 par l’Office vétérinaire fédéral
 (OEVET; RS 916.472).
 
-129
+130
 
 Nouvelle teneur selon l’art. 2 de la D no 1/2008 du Comité mixte vétérinaire du
 23 déc. 2008, appliqué provisoirement depuis le 1er janv. 2009 (RO 2009 4875, 2010 65).
 Mise à jour selon l’art. 1 des D no 1/2010 du Comité mixte vétérinaire du 1er déc. 2010
 (RO 2011 235) et no 1/2013 du Comité mixte vétérinaire du 22 fév. 2013, en vigueur depuis le 22 fév. 2013 (RO 2013 1141).
-130 Actuellement DFI (voir RO 2012 3631).
+131 Actuellement DFI (voir RO 2012 3631).
 
-311
+314
 
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles. Ac. avec la CE
 
 B. Modalités d’application
 1. La Commission en collaboration avec l’Office vétérinaire fédéral, intègre la
@@ -18512,7 +18624,6 @@ vétérinaire et zootechnique
 2. Directive 89/662/CEE du Conseil
 du 11 décembre 1989 relative aux
 contrôles vétérinaires applicables
-312
 
 2. Ordonnance du 18 avril 2007
 concernant l’importation, le transit
@@ -18521,30 +18632,30 @@ de produits animaux
 (OITE; RS 916.443.10);
 3. Ordonnance du 27 août 2008
 concernant l’importation et le transit
-de produits animaux par voie aérien-
+de produits animaux par voie aérien315
 
 0.916.026.81
+dans les échanges intracommunautaires dans la perspective de la réalisation du marché intérieur
+(JO L 395 du 30.12.1989, p. 13);
+3. Directive 2002/99/CE du Conseil du
+16 décembre 2002 fixant les règles
+de police sanitaire régissant la production, la transformation, la distribution et l’introduction des produits
+d’origine animale destinés à la
+consommation humaine
+(JO L 18 du 23.1.2003, p. 11).
 
-Echanges de produits agricoles. Ac. avec la CE
+Agriculture
 
 ne en provenance de pays tiers
-dans les échanges intracommunautai(OITPA; RS 916.443.13);
-res dans la perspective de la réalisation du marché intérieur
-4. Ordonnance du DFE131 du 16 mai
-(JO L 395 du 30.12.1989, p. 13);
+(OITPA; RS 916.443.13);
+4. Ordonnance du DFE132 du 16 mai
 2007 sur le contrôle de l’importation
 et du transit d’animaux et de produits
-3. Directive 2002/99/CE du Conseil du
-animaux (Ordonnance sur les contrô16 décembre 2002 fixant les règles
-les OITE; RS 916.443.106);
-de police sanitaire régissant la production, la transformation, la distri5. Ordonnance du 18 avril 2007
-bution et l’introduction des produits
+animaux (Ordonnance sur les contrôles OITE; RS 916.443.106);
+5. Ordonnance du 18 avril 2007
 concernant l’importation
-d’origine animale destinés à la
 d’animaux de compagnie
-consommation humaine
 (OIAC; RS 916.443.14);
-(JO L 18 du 23.1.2003, p. 11).
 6. Ordonnance du 30 octobre 1985
 concernant les émoluments perçus
 par l’Office vétérinaire fédéral
@@ -18566,7 +18677,7 @@ A. Législations*
 *
 
 Toute référence à un acte s’entend, sauf indication contraire, comme une référence audit
-acte, tel que modifié en dernier lieu.132
+acte, tel que modifié en dernier lieu.133
 
 Les contrôles relatifs aux importations des pays tiers sont effectués conformément
 aux actes suivants:
@@ -18580,19 +18691,19 @@ fixant les procédures des contrôles
 
 1. Loi du 1er juillet 1966 sur les épizooties (LFE; RS 916.40), et en particulier son art. 57;
 
-131
 132
+133
+
+316
 
 Actuellement DFI (voir RO 2012 3631).
 RO 2010 511
 
-313
-
 0.916.026.81
 
-Communauté
+Echanges de produits agricoles. Ac. avec la CE
 
-Agriculture
+Communauté
 
 Suisse
 
@@ -18640,15 +18751,8 @@ l’assistance mutuelle entre les autorités administratives des Etats membres e
 la bonne application des législations
 vétérinaire et zootechnique
 (JO L 351 du 2.12.1989, p. 34);
-6. Directive 96/22/CE du Conseil
-du 29 avril 1996 concernant
-l’interdiction d’utilisation de certai133
 
-314
-
-Actuellement DFI (voir RO 2012 3631).
-
-4. Ordonnance du DFE133 du 16 mai
+4. Ordonnance du DFE134 du 16 mai
 2007 sur le contrôle de l’importation
 et du transit d’animaux et de produits
 animaux (Ordonnance sur les contrôles OITE; RS 916.443.106).
@@ -18674,13 +18778,17 @@ les denrées alimentaires
 sur les substances étrangères et les
 composants dans les denrées alimentaires (OSEC; RS 817.021.23).
 
+6. Directive 96/22/CE du Conseil
+du 29 avril 1996 concernant
+l’interdiction d’utilisation de certai134
+
+Actuellement DFI (voir RO 2012 3631).
+
+317
+
 0.916.026.81
 
-Echanges de produits agricoles. Ac. avec la CE
-
 Communauté
-
-Suisse
 
 nes substances à effet hormonal ou
 thyréostatique et des substances βagonistes dans les spéculations animales et abrogeant les directives
@@ -18711,11 +18819,15 @@ production, la transformation, la distribution et l’introduction des produits 
 consommation humaine (JO L 18 du
 23.1.2003, p. 11);
 11. Décision 2005/34/CE de la Commission du 11 janvier 2005 établissant des normes harmonisées pour
-les tests de détection de certains rési315
+les tests de détection de certains rési318
+
+Agriculture
+
+Suisse
 
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles. Ac. avec la CE
 
 Communauté
 
@@ -18781,11 +18893,11 @@ La mise en œuvre des contrôles sur place relève du comité mixte vétérinair
 base notamment de l’art. 45 du Règlement (CE) no 882/2004 et de l’art. 57 de la loi
 sur les épizooties.
 
-316
-
-Echanges de produits agricoles. Ac. avec la CE
+319
 
 0.916.026.81
+
+Agriculture
 
 Chapitre IV
 Conditions sanitaires et conditions de contrôle des échanges
@@ -18825,11 +18937,11 @@ des procédures communautaires relatives aux contaminants dans les denrées alim
 10. Directive 95/45/CE de la Commission du 26 juillet 1995 établissant des critères
 de pureté spécifiques pour les colorants pouvant être utilisés dans les denrées alimentaires (JO L 226 du 22.9.1995, p. 1).
 
-317
+320
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 11. Directive 96/22/CE du Conseil du 29 avril 1996 concernant l’interdiction
 d’utilisation de certaines substances à effet hormonal ou thyréostatique et des substances β-agonistes dans les spéculations animales et abrogeant les directives
@@ -18868,11 +18980,11 @@ d’origine animale destinés à la consommation humaine, et modifiant les direc
 89/662/CEE et 92/118/CEE du Conseil ainsi que la décision 95/408/CE du Conseil
 (JO L 157 du 30.4.2004, p. 33).
 
-318
-
-Echanges de produits agricoles. Ac. avec la CE
+321
 
 0.916.026.81
+
+Agriculture
 
 23. Règlement CE) no 853/2004 du Parlement européen et du Conseil du 29 avril
 2004 fixant des règles spécifiques d’hygiène applicables aux denrées alimentaires
@@ -18908,11 +19020,11 @@ alimentaires (JO L 158 du 18.6.2008, p. 17).
 33. Directive 2008/84/CE de la Commission du 27 août 2008 portant établissement
 de critères de pureté spécifiques pour les additifs alimentaires autres que les colorants et les édulcorants (JO L 253 du 20.9.2008, p. 1).
 
-319
+322
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 B. Règles de santé animale
 1. Directive 92/118/CEE du Conseil du 17 décembre 1992 définissant les conditions
@@ -18956,11 +19068,11 @@ mesures sanitaires applicables au commerce d’animaux vivants et de produits an
 protocole sur les questions vétérinaires complémentaire à l’accord sous forme
 d’échange de lettres entre la Communauté économique européenne et la principauté
 d’Andorre (JO L 148 du 6.6.1997, p. 15).
-320
-
-Echanges de produits agricoles. Ac. avec la CE
+323
 
 0.916.026.81
+
+Agriculture
 
 5. Décision 98/258/CE du Conseil du 16 mars 1998 relative à la conclusion de
 l’accord entre la Communauté européenne et les Etats-Unis d’Amérique relatif aux
@@ -19010,11 +19122,12 @@ sont autorisées. Cet engagement s’applique à tous les actes appropriés quel
 L’Office vétérinaire fédéral peut adopter des mesures plus restrictives et
 exiger des garanties supplémentaires. Des consultations se tiendront au sein
 du Comité mixte vétérinaire en vue de rechercher des solutions appropriées.
-321
+
+324
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 L’Office vétérinaire fédéral et les Etats membres de la Communauté se
 notifient mutuellement les conditions spécifiques d’importation établies à titre bilatéral ne faisant pas l’objet d’une harmonisation au niveau communautaire.
@@ -19056,22 +19169,21 @@ Redevances
 règlement (CE) no 882/2004 du Parlement européen et du Conseil du 29 avril 2004
 relatif aux contrôles officiels effectués pour s’assurer de la conformité avec la législation sur les aliments pour animaux et les denrées alimentaires et avec les disposi-
 
-322
-
-Echanges de produits agricoles. Ac. avec la CE
-
-0.916.026.81
-
-tions relatives à la santé animale et au bien-être des animaux (JO L 165 du
-30.4.2004, p. 1).
-
-323
+325
 
 0.916.026.81
 
 Agriculture
 
-Appendice 11134
+tions relatives à la santé animale et au bien-être des animaux (JO L 165 du
+30.4.2004, p. 1).
+
+326
+
+Echanges de produits agricoles. Ac. avec la CE
+
+0.916.026.81
+Appendice 11135
 
 Points de contact
 I. Pour l’Union européenne:
@@ -19090,17 +19202,18 @@ Office fédéral de la santé publique
 Division sécurité alimentaire
 CH-3003 Berne
 
-134
-
-324
+135
 
 Nouvelle teneur selon l’art. 1 de la D no 1/2010 du Comité mixte vétérinaire du
 1er déc. 2010, en vigueur depuis le 1er déc. 2010 (RO 2011 235).
 
-Echanges de produits agricoles. Ac. avec la CE
+327
 
 0.916.026.81
-Annexe 12135
+
+Agriculture
+
+Annexe 12136
 
 Relative à la protection des appellations d’origine
 et des indications géographiques des produits agricoles
@@ -19121,9 +19234,6 @@ Dispositions législatives des Parties
 1. Les législations des Parties relatives à la protection d’IGs sur leur territoire respectif permettent une procédure uniforme de protection qui répond aux objectifs
 communs des Parties.
 2. Ces législations instaurent notamment:
-
-135
-
 –
 
 une procédure administrative permettant la vérification que les IGs correspondent bien à des produits agricoles ou des denrées alimentaires originaires
@@ -19153,17 +19263,20 @@ une procédure préalable à la protection, permettant à toute personne physiqu
 son opposition, notamment si elle est titulaire d’une marque réputée, notoire
 ou renommée et qui existe depuis longtemps.
 
+136
+
+328
+
 Introduite par l’annexe à l’Ac. du 17 mai 2011 entre la Suisse et l’UE relatif à la
 protection des appellations d’origine et des indications géographiques pour les produits
 agricoles et les denrées alimentaires, en vigueur depuis le 1er déc. 2011 (RO 2011 5149
 6075).
 
-325
+Echanges de produits agricoles. Ac. avec la CE
 
-0.916.026.81
 Art. 3
 
-Agriculture
+0.916.026.81
 
 Procédures préalables à la protection au titre de l’accord
 
@@ -19225,11 +19338,11 @@ transcription;
 
 la dénomination utilisée est accompagnée de termes, tels que «genre», «type», «façon», «imitation», «méthode» ou d’autres expressions analogues.
 
-326
-
-Echanges de produits agricoles. Ac. avec la CE
+329
 
 0.916.026.81
+
+Agriculture
 
 4. Les IGs sont également protégées entre autres contre:
 –
@@ -19299,11 +19412,9 @@ c)
 
 Fontina;
 
-327
+330
 
-0.916.026.81
-
-Agriculture
+Echanges de produits agricoles. Ac. avec la CE
 
 d)
 
@@ -19320,6 +19431,8 @@ Reblochon;
 g)
 
 Grana Padano (y compris le terme «Grana» employé tout seul).
+
+0.916.026.81
 
 5. Les IGs homonymes suivantes de la Suisse et de l’Union, figurant à
 l’appendice 1, sont protégées et peuvent coexister:
@@ -19363,11 +19476,11 @@ de bonne foi a été déposée, enregistrée – ou établie par l’usage, si c
 est prévue dans la législation – sur le territoire de la Partie concernée, avant la date
 d’entrée en vigueur de la présente annexe, sans préjudice de l’art. 16, par. 3, peut
 continuer à être utilisée et renouvelée nonobstant la protection d’une IG via cette
-328
-
-Echanges de produits agricoles. Ac. avec la CE
+331
 
 0.916.026.81
+
+Agriculture
 
 annexe, pourvu qu’aucun motif de nullité ou de déchéance, au sens des législations
 des Parties, ne pèse sur ladite marque.
@@ -19376,7 +19489,7 @@ Art. 10
 Relation avec les accords internationaux
 
 La présente annexe s’applique sans préjudice des droits et obligations des Parties en
-vertu de l’accord instituant l’Organisation mondiale du commerce136, ainsi que de
+vertu de l’accord instituant l’Organisation mondiale du commerce137, ainsi que de
 tout autre accord multilatéral relatif au droit de la propriété intellectuelle auquel la
 Suisse et l’Union sont Parties contractantes.
 Art. 11
@@ -19415,15 +19528,15 @@ Coopération bilatérale
 2. Les Parties s’échangent, régulièrement ou à la demande d’une Partie, toute
 information utile au bon fonctionnement de cette annexe, notamment en ce qui
 concerne l’évolution des dispositions législatives et réglementaires des Parties ou de
-136
+137
+
+332
 
 RS 0.632.20
 
-329
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 leurs IGs (modifications des mentions, symboles et logos; modifications substantielles du cahier des charges, radiation, etc).
 3. Les Parties s’informent lorsqu’une d’elles, dans le cadre de négociations avec un
@@ -19464,11 +19577,12 @@ ajoutées ultérieurement à l’appendice 1 selon l’art. 16.
 désignés et présentés conformément à la présente annexe, mais dont la production, la
 désignation, la présentation perdent leur conformité à la suite d’une modification de
 ladite annexe, peut se poursuivre jusqu’à l’épuisement des stocks.
-330
-
-Echanges de produits agricoles. Ac. avec la CE
+333
 
 0.916.026.81
+
+Agriculture
+
 Appendice 1
 
 Listes des IGs respectives faisant l’objet de la protection
@@ -19478,7 +19592,7 @@ Type de produit
 
 Nom
 
-Protection137
+Protection138
 
 Epices:
 Fromages:
@@ -19519,7 +19633,9 @@ et charcuterie:
 Produits de la boulangerie:
 Produits de meunerie:
 
-137
+138
+
+334
 
 Saucisse d’Ajoie
 IGP
@@ -19542,11 +19658,9 @@ AOP
 
 Conformément à la législation suisse en vigueur, comme figurant à l’app. 2.
 
-331
-
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles. Ac. avec la CE
 
 2. Liste des IGs de l’Union
 Les classes de produits figurent à l’annexe II du règlement CE no 1898/2006 (JO L
@@ -19594,13 +19708,11 @@ Pardubický perník
 Pohořelický kapr
 Štramberské uši
 Třeboňský kapr
-138
-
-332
+139
 
 Loukoumi Geroskipou
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 AOP
@@ -19685,9 +19797,9 @@ IGP
 
 Conformément à la législation de l’Union en vigueur, comme figurant à l’app. 2
 
-0.916.026.81
+335
 
-Echanges de produits agricoles. Ac. avec la CE
+0.916.026.81
 
 Nom
 
@@ -19732,10 +19844,13 @@ Schwarzwälder Schinken
 Schwarzwaldforelle
 Spreewälder Gurken
 Spreewälder Meerrettich
+336
+
+Agriculture
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 AOP
@@ -19827,13 +19942,12 @@ IGP
 17
 16
 16
-333
 
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles. Ac. avec la CE
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 Nom
@@ -19955,7 +20069,6 @@ IGP
 Κεράσια τραγανά Ροδοχωρίου
 Κεφαλογραβιέρα
 Κεφαλονιά
-334
 
 12
 12
@@ -19994,12 +20107,13 @@ IGP
 16
 13
 15
+337
 
 0.916.026.81
 
-Echanges de produits agricoles. Ac. avec la CE
+Agriculture
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 Nom
@@ -20133,6 +20247,7 @@ AOP
 Σάμος
 Σαν Μιχάλη
 Σητεία Λασιθίου Κρήτης
+338
 
 15
 16
@@ -20175,17 +20290,16 @@ AOP
 15
 13
 15
-335
 
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 Σταφίδα Ζακύνθου
@@ -20338,11 +20452,9 @@ Alcachofa de Tudela
 Alfajor de Medina Sidonia
 Antequera
 
-336
+339
 
 0.916.026.81
-
-Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
@@ -20391,10 +20503,13 @@ Garbanzo de Fuentesaúco
 Gata-Hurdes
 Guijuelo
 Idiazábal
+340
+
+Agriculture
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 AOP
@@ -20486,9 +20601,10 @@ AOP
 15
 12
 13
-337
 
 0.916.026.81
+
+Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
@@ -20537,13 +20653,10 @@ Pimentón de la Vera
 Pimentón de Murcia
 Pimiento Asado del Bierzo
 Pimiento Riojano
-338
-
-Agriculture
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 AOP
@@ -20635,10 +20748,9 @@ IGP
 18
 16
 16
+341
 
 0.916.026.81
-
-Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
@@ -20687,10 +20799,13 @@ Uva de mesa embolsada
 Kainuun rönttönen
 Lapin Poron liha
 Lapin Puikula
+342
+
+Agriculture
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 AOP
@@ -20784,9 +20899,10 @@ AOP
 24
 11
 16
-339
 
 0.916.026.81
+
+Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
@@ -20835,13 +20951,10 @@ Cantalet
 Chabichou du Poitou
 Chaource
 Chasselas de Moissac
-340
-
-Agriculture
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 AOP
@@ -20931,10 +21044,9 @@ AOP
 13
 13
 16
+343
 
 0.916.026.81
-
-Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
@@ -20983,10 +21095,13 @@ Lingot du Nord
 Livarot
 Mâche nantaise
 Maroilles; Marolles
+344
+
+Agriculture
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 AOP
@@ -21080,9 +21195,10 @@ AOP
 13
 16
 13
-341
 
 0.916.026.81
+
+Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
@@ -21129,13 +21245,9 @@ Porc de Vendée
 Porc du Limousin
 Pouligny-Saint-Pierre
 
-342
-
-Agriculture
-
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 IGP
@@ -21228,9 +21340,9 @@ AOP
 11
 13
 
-0.916.026.81
+345
 
-Echanges de produits agricoles. Ac. avec la CE
+0.916.026.81
 
 Nom
 
@@ -21279,10 +21391,13 @@ Volailles du Gatinais
 Volailles du Gers
 Volailles du Languedoc
 Volailles du Lauragais
+346
+
+Agriculture
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 IGP
@@ -21376,9 +21491,10 @@ IGP
 11
 11
 11
-343
 
 0.916.026.81
+
+Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
@@ -21427,13 +21543,10 @@ Capocollo di Calabria
 Cappero di Pantelleria
 Carciofo di Paestum
 Carciofo Romanesco del Lazio
-344
-
-Agriculture
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 IGP
@@ -21527,10 +21640,9 @@ IGP
 16
 16
 16
+347
 
 0.916.026.81
-
-Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
@@ -21579,10 +21691,13 @@ Gorgonzola
 Grana Padano
 Kiwi Latina
 La Bella della Daunia
+348
+
+Agriculture
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 IGP
@@ -21676,9 +21791,10 @@ AOP
 13
 16
 16
-345
 
 0.916.026.81
+
+Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
@@ -21727,13 +21843,10 @@ Pecorino Sardo
 Pecorino Siciliano
 Pecorino Toscano
 Penisola Sorrentina
-346
-
-Agriculture
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 AOP
@@ -21827,10 +21940,9 @@ AOP
 13
 13
 15
+349
 
 0.916.026.81
-
-Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
@@ -21877,10 +21989,13 @@ Sardegna
 Scalogno di Romagna
 Soppressata di Calabria
 Soprèssa Vicentina
+350
+
+Agriculture
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 IGP
@@ -21974,9 +22089,10 @@ AOP
 16
 12
 12
-347
 
 0.916.026.81
+
+Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
@@ -22025,13 +22141,10 @@ Luxembourg
 Viande de porc, marque nationale
 du Grand-Duché de Luxembourg
 Boeren-Leidse met sleutels
-348
-
-Agriculture
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 IGP
@@ -22121,10 +22234,9 @@ IGP
 AOP
 
 13
+351
 
 0.916.026.81
-
-Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
@@ -22173,10 +22285,13 @@ Butelo de Vinhais; Bucho de
 Vinhais; Chouriço de Ossos de
 Vinhais
 Cabrito da Beira
+352
+
+Agriculture
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 AOP
@@ -22266,9 +22381,10 @@ IGP
 IGP
 
 11
-349
 
 0.916.026.81
+
+Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
@@ -22315,13 +22431,10 @@ Borba
 Chouriço Mouro de Portalegre
 Citrinos do Algarve
 Cordeiro Bragançano
-350
-
-Agriculture
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 IGP
@@ -22413,10 +22526,9 @@ AOP
 12
 16
 11
+353
 
 0.916.026.81
-
-Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
@@ -22465,10 +22577,13 @@ Presunto de Barrancos
 Presunto de Barroso
 Presunto de Campo Maior e Elvas;
 Paleta de Campo Maior e Elvas
+354
+
+Agriculture
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 IGP
@@ -22555,9 +22670,9 @@ IGP
 12
 12
 
-351
-
 0.916.026.81
+
+Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
@@ -22606,13 +22721,10 @@ Dovedale cheese
 Exmoor Blue Cheese
 Gloucestershire cider/perry
 Herefordshire cider/perry
-352
-
-Agriculture
 
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 IGP
@@ -22702,10 +22814,9 @@ IGP
 13
 18
 18
+355
 
 0.916.026.81
-
-Echanges de produits agricoles. Ac. avec la CE
 
 Nom
 
@@ -22736,9 +22847,13 @@ cheese
 Whitstable oysters
 Worcestershire cider/perry
 
+356
+
+Agriculture
+
 Transcription en caractères latins
 
-Protection138 Type de
+Protection139 Type de
 Produit
 
 AOP
@@ -22795,12 +22910,9 @@ IGP
 17
 18
 
-353
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
-
 Appendice 2
 
 Législations des Parties
@@ -22817,11 +22929,11 @@ Législation de la Confédération suisse:
 Ordonnance du 28 mai 1997 concernant la protection des appellations d’origine et
 des indications géographiques des produits agricoles et des produits agricoles transformés, modifiée en dernier lieu le 1er janvier 2008 (RS 910.12, RO 2007 6109).
 
-354
-
-Echanges de produits agricoles. Ac. avec la CE
+357
 
 0.916.026.81
+
+Agriculture
 
 Acte final
 
@@ -22853,11 +22965,11 @@ Ils ont également pris acte des déclarations suivantes annexées au présent a
 Déclaration de la Communauté européenne concernant les préparations dites «fondues»,
 Déclaration de la Suisse concernant la Grappa,
 
-355
+358
 
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles. Ac. avec la CE
 
 Déclaration de la Suisse relative à la dénomination des volailles en ce qui concerne
 le mode d’élevage,
@@ -22876,11 +22988,11 @@ Joseph Deiss
 Joschka Fischer
 Hans van den Broek
 
-356
-
-Echanges de produits agricoles. Ac. avec la CE
+359
 
 0.916.026.81
+
+Agriculture
 
 Déclaration commune sur les Accords bilatéraux
 entre les Etats membres de l’Union européenne et la Suisse
@@ -22916,11 +23028,11 @@ et notamment à la lumière des dispositions de l’OMC, la méthode de gestion 
 Suisse de ses contingents tarifaires dans le secteur de la viande en vue d’aboutir à
 une méthode de gestion moins entravante pour le commerce.
 
-357
+360
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 Déclaration commune relative à la mise en œuvre de l’annexe 4 relative
 au secteur phytosanitaire
@@ -22951,11 +23063,12 @@ l’appendice A de la présente déclaration.
 En vue de favoriser l’établissement de législations conduisant à des résultats équivalents en matière de protection contre l’introduction et la propagation d’organismes
 nuisibles aux végétaux ou produits végétaux, les Parties s’engagent à mener des consultations techniques.
 
-358
-
-Echanges de produits agricoles. Ac. avec la CE
+361
 
 0.916.026.81
+
+Agriculture
+
 Appendice A
 
 Végétaux, produits végétaux et autres objets pour lesquels
@@ -22973,7 +23086,7 @@ Végétaux destinés à la plantation à l’exception des semences
 
 Beta vulgaris L.
 Humulus lupulus L.
-Prunus L.139
+Prunus L.140
 1.2
 
 Parties de végétaux autres que les fruits et les semences,
@@ -23001,15 +23114,15 @@ Végétaux, à l’exception des fruits et des semences
 
 Vitis L.
 
-139
+140
+
+362
 
 Sous réserve des disp. particulières envisagées à l’encontre du virus de la Sharka.
 
-359
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 2
 
@@ -23066,11 +23179,11 @@ Végétaux racinés ou avec un milieu de culture adhérent ou associé
 Araceae
 Marantaceae
 Musaceae
-360
-
-Echanges de produits agricoles. Ac. avec la CE
+363
 
 0.916.026.81
+
+Agriculture
 
 Persea Mill.
 Strelitziaceae
@@ -23128,11 +23241,11 @@ Murraya Koenig ex L.
 Palmae
 Poncirus Raf.
 
-361
+364
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 4
 
@@ -23193,11 +23306,11 @@ Fruits (originaires de pays non européens)
 Annona L.
 Cydonia Mill.
 Diospyros L.
-362
-
-Echanges de produits agricoles. Ac. avec la CE
+365
 
 0.916.026.81
+
+Agriculture
 
 Malus Mill.
 Mangifera L.
@@ -23242,6 +23355,8 @@ ex 4401 21
 4401 30
 ex 4430 20
 
+366
+
 Désignation des marchandises
 
 Bois de chauffage en rondins, bûches, ramilles, fagots, ou sous
@@ -23257,9 +23372,7 @@ Bois bruts, même écorcés, désaubiérés, ou grossièrement équarris:
 agents de conservation
 – de Coniferales originaires de pays non européens
 
-363
-
-0.916.026.81
+Echanges de produits agricoles. Ac. avec la CE
 
 Code NC
 
@@ -23280,7 +23393,7 @@ ex 4415 10
 ex 4415 20
 ex 4416 00
 
-Agriculture
+0.916.026.81
 
 Désignation des marchandises
 
@@ -23333,12 +23446,12 @@ b)
 Terre et milieu de culture adhérent ou associé à des végétaux, constitué en
 tout ou en partie de matières spécifiées au point a) ou constitué en tout ou en
 partie de tourbe ou de tout autre matière inorganique solide destinée à maintenir la vitalité des végétaux.
-
-364
-
-Echanges de produits agricoles. Ac. avec la CE
+367
 
 0.916.026.81
+
+Agriculture
+
 Appendice B
 
 Législations
@@ -23407,11 +23520,11 @@ membres à prévoir des dérogations à certaines dispositions de la directive
 77/93/CEE du Conseil en ce qui concerne le bois de Thuja L., originaire des
 Etats-Unis d’Amérique
 
-365
+368
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 –
 
@@ -23472,11 +23585,11 @@ L.) avec écorce, originaires du Canada ou des Etats-Unis d’Amérique, modifi�
 Directive 93/85/CEE du Conseil du 4 octobre 1993 concernant la lutte contre
 le flétrissement bactérien de la pomme de terre
 
-366
-
-Echanges de produits agricoles. Ac. avec la CE
+369
 
 0.916.026.81
+
+Agriculture
 
 –
 
@@ -23525,12 +23638,11 @@ Directive 98/22/CE de la Commission du 15 avril 1998 fixant les conditions
 minimales pour la réalisation des contrôles phytosanitaires dans la Communauté, à des postes d’inspection autres que ceux situés au lieu de destination,
 de végétaux, produits végétaux ou autres objets en provenance de pays tiers.
 
-367
+370
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
-
 Appendice C
 
 Organismes officiels chargés d’établir le
@@ -23569,12 +23681,9 @@ E - 28002 Madrid
 Tél.: +34-1-3478254
 Fax: +34-1-3478263
 
-368
-
-Echanges de produits agricoles. Ac. avec la CE
+371
 
 0.916.026.81
-
 Ministry of Agriculture and Forestry
 Plant Production Inspection Centre
 Plant Protection Service
@@ -23618,9 +23727,14 @@ S - 551 82 Jönkoping
 Tél.: +46-36-155913
 Fax: +46-36-122522
 
-369
+372
+
+Agriculture
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
+
 Ministère de l’Agriculture
 A.S.T.A.
 16, route d’Esch - BP 1904
@@ -23641,13 +23755,12 @@ UK - York YO1 2PX
 Tél.: +44-1904-455161
 Fax: +44-1904-455163
 
-370
+373
+
+0.916.026.81
 
 Agriculture
 
-Echanges de produits agricoles. Ac. avec la CE
-
-0.916.026.81
 Appendice D
 
 Zones visées à l’art. 4 et exigences particulières y relatives
@@ -23706,11 +23819,11 @@ directive 92/76/CEE reconnaissant des zones protégées, exposées à des danger
 Directive 95/66/CE de la Commission du 14 décembre 1995 modifiant certaines annexes de la directive 77/93/CEE du Conseil concernant les mesures
 de protection contre l’introduction dans la Communauté d’organismes nuisibles aux végétaux et produits végétaux et contre leur propagation à l’intérieur de la Communauté
 
-371
+374
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 –
 
@@ -23762,11 +23875,11 @@ adapter, au plus tard trois ans après l’entrée en vigueur de l’accord, sa 
 relative à la définition, à la désignation et à la présentation des boissons spiritueuses
 et boissons aromatisées à base de vin.
 
-372
-
-Echanges de produits agricoles. Ac. avec la CE
+375
 
 0.916.026.81
+
+Agriculture
 
 Dès l’établissement par la Suisse d’une législation jugée par les deux parties équivalente à la législation communautaire, la Communauté européenne et la Suisse entameront les procédures relatives à l’inclusion dans l’accord agricole d’une annexe
 visant la reconnaissance mutuelle de leur législation en matière de boissons spiritueuses et boissons aromatisées à base de vin.
@@ -23799,11 +23912,11 @@ par la Suisse, afin de trouver une solution appropriée. Dans ces circonstances,
 Suisse s’engage à ne pas entamer des procédures à l’encontre de la Communauté ou
 de ses Etats membres au sein de l’Organisation mondiale du commerce.
 
-373
+376
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 Déclaration commune relative à de futures négociations additionnelles
 La Communauté européenne et la Confédération suisse déclarent leur intention d’engager des négociations en vue de conclure des accords dans les domaines d’intérêt
@@ -23839,11 +23952,11 @@ Elle veille en particulier à empêcher l’utilisation d’indications inexacte
 produits, le mode d’élevage et la dénomination des volailles mises sur le marché
 suisse.
 
-374
-
-Echanges de produits agricoles. Ac. avec la CE
+377
 
 0.916.026.81
+
+Agriculture
 
 Déclaration relative à la participation de la Suisse aux Comités
 Le Conseil convient que les représentants de la Suisse participent en qualité d’observateurs et pour les points qui les concernent aux réunions des comités et groupe
@@ -23871,19 +23984,19 @@ Ces comités se réunissent sans la présence des représentants de la Suisse lo
 votes.
 En ce qui concerne les autres comités traitant des domaines couverts par les présents
 accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit l’applique par équivalence, la Commission consultera les experts de la Suisse selon la
-formule de l’art. 100 de l’accord EEE140.
+formule de l’art. 100 de l’accord EEE141.
 
-140
+141
+
+378
 
 FF 1992 IV 655
 
-375
-
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles. Ac. avec la CE
 
-Acte final de la modification du 23 décembre 2008141
+Acte final de la modification du 23 décembre 2008142
 
 Les plénipotentiaires de
 la Communauté européenne,
@@ -23913,17 +24026,17 @@ Hans Wyss
 
 Paul Van Geldorp
 
-141
-
-376
+142
 
 Introduit par l’Ac. du 23 déc. 2008 entre la Suisse et la CE modifiant
 l’annexe 11 de l’Ac. relatif aux échanges de produits agricoles et en vigueur depuis le
 1er déc. 2009 (RO 2009 4919, 2010 65).
 
-Echanges de produits agricoles. Ac. avec la CE
+379
 
 0.916.026.81
+
+Agriculture
 
 Déclaration de la Suisse
 relative à l’importation de viande ayant fait l’objet d’une utilisation
@@ -23935,13 +24048,13 @@ comme stimulateurs de performance d’animaux et qu’elle réexaminera en cons�
 l’utilisation d’hormones comme stimulateurs de performance d’animaux, et les
 alignera le cas échéant sur les règles communautaires en la matière.
 
-377
+380
 
 0.916.026.81
 
-Agriculture
+Echanges de produits agricoles. Ac. avec la CE
 
-Acte final de la modification du 14 mai 2009142
+Acte final de la modification du 14 mai 2009143
 
 Les représentants
 de la Confédération suisse,
@@ -23975,16 +24088,16 @@ Jacques de Watteville
 
 Milena Vicenová
 
-142
-
-378
+143
 
 Introduit par l’Ac. du 14 mai 2009 entre la Suisse et la CE modifiant l’Ac. relatif aux
 échanges de produits agricoles, en vigueur depuis le 1er juin 2009 (RO 2009 4925).
 
-Echanges de produits agricoles. Ac. avec la CE
+381
 
 0.916.026.81
+
+Agriculture
 
 Déclaration commune
 sur la mise à jour des annexes 7 et 8 de l’accord entre
@@ -24004,11 +24117,11 @@ du 29 avril 2008 portant organisation commune du marché vitivinicole (JO L 148 
 définition, la désignation, la présentation, l’étiquetage et la protection des indications
 géographiques des boissons spiritueuses (JO L 39 du 13.2.2008, p. 16)
 
-379
+382
+
+Echanges de produits agricoles. Ac. avec la CE
 
 0.916.026.81
-
-Agriculture
 
 Déclaration de la Communauté
 sur les méthodes de gestion par la Suisse de ses contingents tarifaires
@@ -24029,13 +24142,13 @@ libéralisation complète des échanges bilatéraux dans le secteur agroalimenta
 libéralisation des échanges, à terme, va résoudre cette question. Compte tenu toutefois de la durée à escompter de ces négociations et leur mise en œuvre, la Communauté demande qu’entre-temps les méthodes de gestion des contingents tarifaires de
 la Suisse soient aménagées de façon à limiter les entraves aux échanges.
 
-380
+383
 
 0.916.026.81
 
-Echanges de produits agricoles. Ac. avec la CE
+Agriculture
 
-Acte final de la modification du 17 mai 2011143
+Acte final de la modification du 17 mai 2011144
 
 Les plénipotentiaires
 de la Confédération suisse,
@@ -24072,16 +24185,10 @@ Si nécessaire et selon les procédures de l’art. 16 de l’annexe 12, le Comi
 considérer une modification de l’art. 8 pour préciser les dispositions spécifiques
 concernant les dénominations homonymes.
 
-143
+144
+
+384
 
 Introduit par l’Ac. du 17 mai 2011 entre la Suisse et l’UE relatif à la protection des
 appellations d’origine et des indications géographiques pour les produits agricoles et les
 denrées alimentaires, en vigueur depuis le 1er déc. 2011 (RO 2011 5149).
-
-381
-
-0.916.026.81
-
-382
-
-Agriculture
