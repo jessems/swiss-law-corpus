@@ -4,8 +4,8 @@ sr: "0.747.331.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615"
 title: "Übereinkommen von 1976 über die Beschränkung der Haftung für Seeforderungen, vom 19. November 1976"
 lang: "de"
-version: "2008-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20080820/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20080820-de-pdf-a.pdf"
+version: "2013-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20130725/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20130725-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 20. März 19872
 Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987
 In Kraft getreten für die Schweiz am 1. April 1988
 
-(Stand am 20. November 2008)
+(Stand am 25. Juli 2013)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in Erkenntnis der Zweckmässigkeit einer vertraglichen Festlegung einheitlicher
@@ -107,17 +107,17 @@ Entschädigungsansprüche geltend gemacht werden. Die in Absatz 1 Buchstaben d, 
 und f angeführten Ansprüche unterliegen jedoch nicht der Haftungsbeschränkung,
 soweit sie ein mit dem Haftpflichtigen vertraglich vereinbartes Entgelt betreffen.
 
-Art. 3
-
-Von der Beschränkung ausgenommene Ansprüche
-
-Dieses Übereinkommen ist nicht anzuwenden auf
 2
 
 Beschränkung der Haftung für Seeforderungen
 
+Art. 3
+
 0.747.331.53
 
+Von der Beschränkung ausgenommene Ansprüche
+
+Dieses Übereinkommen ist nicht anzuwenden auf
 a)
 
 Ansprüche aus Bergung oder Hilfeleistung oder Beitragsleistung zur grossen
@@ -642,7 +642,8 @@ anderen Staaten, die diesem Übereinkommen beitreten, beglaubigte Abschriften de
 
 b)
 
-unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben oder ihm beigetreten sind,
+unterrichtet alle Staaten, die dieses Übereinkommen unterzeichnet haben
+oder ihm beigetreten sind,
 i) von jeder weiteren Unterzeichnung und von jeder Hinterlegung einer
 Urkunde und von jedem dabei gemachten Vorbehalt unter Angabe des
 Zeitpunkts,
@@ -683,7 +684,7 @@ SR 0.120
 
 Schifffahrt
 
-Geltungsbereich am 1. November 20088
+Geltungsbereich am 25. Juli 20138
 Vertragsstaaten
 
 Ratifikation
@@ -694,6 +695,7 @@ Inkrafttreten
 Ägypten
 Albanien
 Algerien
+Antigua und Barbuda
 Äquatorialguinea
 Aserbaidschan
 Australien
@@ -706,7 +708,7 @@ China*
 Hongkong* a
 Cook-Inseln
 Dominica
-Estland
+Estland*
 Frankreich*
 Georgien
 Griechenland
@@ -725,12 +727,10 @@ Luxemburg
 Marshallinseln
 Mauritius
 Mexiko
+Mongolei
 Neuseelandc
-Niederlande*d
 Nigeria
-Norwegen*
-Polen*
-Rumänien
+Niue
 
 30. März
 1988 B
@@ -738,6 +738,8 @@ Rumänien
 2004 B
 4. August
 2004 B
+12. Oktober
+2009 B
 24. April
 1996 B
 16. Juli
@@ -759,6 +761,8 @@ Rumänien
 1. Oktober
 2004
 1. Dezember 2004
+1. Februar
+2010
 1. August
 1996
 1. November 2004
@@ -810,18 +814,13 @@ Rumänien
 17. Dezember 2002 B
 13. Mai
 1994 B
+28. September 2011 B
 14. Februar
 1994 B
-15. Mai
-1990 B
 24. Februar
 2004 B
-30. März
-1984
-28. April
-1986 B
-12. März
-2007 B
+27. Juni
+2012 B
 
 1. Juli
 1997
@@ -829,7 +828,7 @@ Rumänien
 2007
 4. Dezember 2001
 1. Februar
-2002
+2003
 1. Dezember 1986
 1. Juni
 1996
@@ -858,22 +857,22 @@ Rumänien
 1. April
 2003
 1. September 1994
+1. Januar
+2012
 1. Juni
 1994
-1. September 1990
 1. Juni
 2004
-1. Dezember 1986
-1. Dezember 1986
-1. Juli
-2007
+1. Oktober
+2012
 
 8
 
 14
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1988 1615, 1990 1564, 2005 1603, 2007 4773, 2008 4199 und 2013 2491.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 Beschränkung der Haftung für Seeforderungen
 
@@ -886,6 +885,9 @@ Beitritt (B)
 
 Inkrafttreten
 
+Norwegen*
+Polen*
+Rumänien
 Samoa
 Schweiz*
 Sierra Leone
@@ -896,11 +898,18 @@ Syrien
 Tonga
 Trinidad und Tobago
 Türkei
+Tuvalu
 Ungarn
 Vanuatu
 Vereinigte Arabische Emirate
 Zypern
 
+30. März
+1984
+28. April
+1986 B
+12. März
+2007 B
 18. Mai
 2004 B
 15. Dezember 1987 B
@@ -917,12 +926,18 @@ Zypern
 2000 B
 6. März
 1998 B
+12. Januar
+2009 B
 4. Juli
 2008 B
 14. September 1992 B
 19. November 1997 B
 23. Dezember 2005 B
 
+1. Dezember 1986
+1. Dezember 1986
+1. Juli
+2007
 1. September 2004
 1. April
 1988
@@ -939,6 +954,8 @@ Zypern
 2000
 1. Juli
 1998
+1. Mai
+2009
 1. November 2008
 1. Januar
 1993
@@ -953,19 +970,18 @@ a
 
 b
 c
-d
 
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen
-Seeschifffahrtsorganisation (OMI): http://www.imo.org eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
+Seeschifffahrtsorganisation (IMO): www.imo.org eingesehen oder bei der Direktion für
+Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Vom 1. Dez. 1986 bis zum 30. Juni 1997 war das Übereink. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli
 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik
 China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das Übereink. seit
 dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 22.05.1990: Vereinigung der Jemenitischen Arabischen Republik und der Demokratischen Volksrepublik Jemen zur Republik Jemen.
 Gilt nicht für Tokelau.
-Für das Königreich in Europa.
 
 Erklärung der Schweiz
 Der schweizerische Bundesrat erklärt, mit Bezug auf Artikel 8 Absätze 1 und 4 des
