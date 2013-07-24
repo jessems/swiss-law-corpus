@@ -4,8 +4,8 @@ sr: "0.747.331.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615"
 title: "Convenzione del 1976 sulla limitazione della responsabilità in materia di rivendicazioni marittime, del 19 novembre 1976"
 lang: "it"
-version: "2008-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20080820/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20080820-it-pdf-a.pdf"
+version: "2013-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20130725/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20130725-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 20 marzo 19872
 Strumento d’adesione depositato dalla Svizzera il 15 dicembre 1987
 Entrata in vigore per la Svizzera il 1o aprile 1988
 
-(Stato 1° novembre 2008)
+(Stato 25 luglio 2013)
 
 Gli Stati Parti della presente Convenzione,
 Avendo riconosciuto l’opportunità di definire, tramite accordo, alcune norme uniformi relative alla limitazione della responsabilità in materia di rivendicazioni marittime,
@@ -745,7 +745,7 @@ RS 0.120
 
 Navigazione
 
-Campo di applicazione il 1° novembre 20088
+Campo di applicazione il 25 luglio 20138
 Stati partecipanti
 
 Ratifica
@@ -755,6 +755,7 @@ Entrata in vigore
 
 Albania
 Algeria
+Antigua e Barbuda
 Australia
 Azerbaigian
 Bahamas
@@ -771,7 +772,7 @@ Croazia
 Dominica
 Egitto
 Emirati Arabi Uniti
-Estonia
+Estonia*
 Francia*
 Georgia
 Giamaica
@@ -788,16 +789,16 @@ Lituania
 Lussemburgo
 Maurizio
 Messico
+Mongolia
 Nigeria
-Norvegia*
-Nuova Zelandab
-Paesi Bassi*c
-Polonia*
+Niue
 
 7 giugno
 2004 A
 4 agosto
 2004 A
+12 ottobre
+2009 A
 20 febbraio
 1991 A
 16 luglio
@@ -815,6 +816,7 @@ Polonia*
 1° ottobre
 2004
 1° dicembre 2004
+1° febbraio 2010
 1° giugno
 1991
 1° novembre 2004
@@ -850,11 +852,9 @@ Polonia*
 21 novembre
 17 dicembre
 13 maggio
+28 settembre
 24 febbraio
-30 marzo
-14 febbraio
-15 maggio
-28 aprile
+27 giugno
 
 1° luglio
 1997
@@ -870,7 +870,7 @@ Polonia*
 1988
 1° marzo
 1998
-1° febbraio 2002
+1° febbraio 2003
 1° dicembre 1986
 1° giugno
 1996
@@ -896,13 +896,11 @@ Polonia*
 1° aprile
 2003
 1° settembre 1994
+1° gennaio 2012
 1° giugno
 2004
-1° dicembre 1986
-1° giugno
-1994
-1° settembre 1990
-1° dicembre 1986
+1° ottobre
+2012
 
 8
 
@@ -933,14 +931,13 @@ Polonia*
 2005
 2002 A
 1994 A
+2011 A
 2004 A
-1984
-1994 A
-1990 A
-1986 A
+2012 A
 
+RU 1988 1615, 1990 1564, 2005 1603, 2007 4773, 2008 4199 e 2013 2491.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 0.747.331.53
 
@@ -952,19 +949,11 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Norvegia*
+Nuova Zelandab
+Polonia*
 Romania
 Saint Lucia
-
-12 marzo
-20 maggio
-
-2007 A
-2004 A
-
-1° luglio
-2007
-1° settembre 2004
-
 Samoa
 Sierra Leone
 Singapore*
@@ -974,10 +963,16 @@ Svizzera*
 Tonga
 Trinidad e Tobago
 Turchia
+Tuvalu
 Ungheria
 Vanuatu
-Yemend
+Yemenc
 
+30 marzo
+14 febbraio
+28 aprile
+12 marzo
+20 maggio
 18 maggio
 26 luglio
 24 gennaio
@@ -987,10 +982,18 @@ Yemend
 18 settembre
 6 marzo
 6 marzo
+12 gennaio
 4 luglio
 14 settembre
 6 marzo
 
+Entrata in vigore
+
+1984
+1994 A
+1986 A
+2007 A
+2004 A
 2004 A
 2001 A
 2005 A
@@ -1000,10 +1003,18 @@ Yemend
 2003 A
 2000 A
 1998 A
+2009 A
 2008 A
 1992 A
 1979 A
 
+1° dicembre 1986
+1° giugno
+1994
+1° dicembre 1986
+1° luglio
+2007
+1° settembre 2004
 1° settembre 2004
 1° novembre 2001
 1° maggio
@@ -1018,32 +1029,31 @@ Yemend
 2000
 1° luglio
 1998
+1° maggio
+2009
 1° novembre 2008
 1° gennaio 1993
 1° dicembre 1986
 
 *
 
-a
-
-b
-c
-d
-
-Entrata in vigore
-
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni, ad eccezione di quella della Svizzera, non sono pubblicate nella
 RU. I testi inglesi si possono consultare sul sito Internet dell’Organizzazione internazionale
 per la navigazione marittima (IMO): http://www.imo.org/ od ottenere presso la Direzione del
 diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna.
-Dal 1 dic. 1986 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
+a Dal 1 dic. 1986 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata
 una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della
 dichiarazione cinese del 5 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal
 1° lug. 1997.
-Non si applica a Tokelau.
-Per il Regno in Europa.
-22.05.1990: Unificazione della Repubblica araba dello Yemen e della Repubblica democratica popolare dello Yemen che diventano la Repubblica dello Yemen.
+b Non si applica a Tokelau.
+c 22.05.1990: Unificazione della Repubblica araba dello Yemen e della Repubblica democratica popolare dello Yemen che diventano la Repubblica dello Yemen.
+
+15
+
+0.747.331.53
+
+Navigazione
 
 Dichiarazioni della Svizzera
 Il Consiglio federale dichiara, in riferimento all’articolo 8 paragrafi 1 e 4 della
@@ -1055,10 +1065,4 @@ mercato dei cambi di Zurigo. Il controvalore in franchi svizzeri di un DSP è de
 Basandosi su questi valori, la BNS calcola un corso medio in termini DSP che
 pubblicherà nel proprio Bollettino mensile.
 
-15
-
-0.747.331.53
-
 16
-
-Navigazione

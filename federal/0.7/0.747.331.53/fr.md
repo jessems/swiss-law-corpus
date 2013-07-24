@@ -4,8 +4,8 @@ sr: "0.747.331.53"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615"
 title: "Convention de 1976 sur la limitation de la responsabilité en matière de créances maritimes, du 19 novembre 1976"
 lang: "fr"
-version: "2008-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20080820/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20080820-fr-pdf-a.pdf"
+version: "2013-07-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1615_1615_1615/20130725/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-1615_1615_1615-20130725-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 20 mars 19871
 Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 Entrée en vigueur pour la Suisse le 1er avril 1988
 
-(Etat le 1er novembre 2008)
+(Etat le 25 juillet 2013)
 
 Les Etats Parties à la présente Convention,
 ayant reconnu l’utilité de fixer d’un commun accord certaines règles uniformes relatives à la limitation de la responsabilité en matière de créances maritimes;
@@ -78,9 +78,8 @@ de la cargaison, des passagers ou de leurs bagages;
 
 c)
 
-créances pour d’autres préjudices résultant de l’atteinte à tous droits de
-source extracontractuelle, et survenus en relation directe avec l’exploitation
-du navire ou avec des opérations d’assistance ou de sauvetage;
+créances pour d’autres préjudices résultant de l’atteinte à tous droits de source extracontractuelle, et survenus en relation directe avec l’exploitation du
+navire ou avec des opérations d’assistance ou de sauvetage;
 
 d)
 
@@ -191,8 +190,7 @@ pour un navire dont la jauge dépasse le chiffre ci-dessus, au montant
 suivant qui vient s’ajouter au montant indiqué à l’al. i):
 pour chaque tonneau de 501 à 3000 tonneaux, 500 unités de compte;
 pour chaque tonneau de 3001 à 30 000 tonneaux, 333 unités de compte;
-pour chaque tonneau de 30 001 à 70 000 tonneaux, 250 unités de
-compte;
+pour chaque tonneau de 30 001 à 70 000 tonneaux, 250 unités de compte;
 et pour chaque tonneau au-dessus de 70 000 tonneaux, 167 unités de
 compte,
 
@@ -202,8 +200,7 @@ i) à 167 000 unités de compte pour un navire dont la jauge ne dépasse pas
 ii) pour un navire dont la jauge dépasse le chiffre ci-dessus, au montant
 suivant qui vient s’ajouter au montant indiqué à l’al. i):
 pour chaque tonneau de 501 à 30 000 tonneaux, 167 unités de compte;
-pour chaque tonneau de 30 001 à 70 000 tonneaux, 125 unités de
-compte,
+pour chaque tonneau de 30 001 à 70 000 tonneaux, 125 unités de compte,
 et pour chaque tonneau au-dessus de 70 000 tonneaux, 83 unités de
 compte.
 
@@ -440,8 +437,7 @@ dans l’Etat où la saisie a lieu.
 
 3. Les dispositions des par. 1 et 2 ne s’appliquent que si le créancier peut produire
 une créance contre le fonds de limitation devant le tribunal administrant ce fonds et
-si ce dernier est effectivement disponible et librement transférable en ce qui
-concerne cette créance.
+si ce dernier est effectivement disponible et librement transférable en ce qui concerne cette créance.
 
 8
 
@@ -673,10 +669,9 @@ celle-ci prend effet;
 iv) de tout amendement adopté conformément aux art. 20 ou 21;
 v) de toute communication requise par l’un quelconque des articles de la
 présente Convention.
-3. Dès l’entrée en vigueur de la présente Convention, le Secrétaire général en
-adresse une copie certifiée conforme au Secrétariat de l’Organisation des Nations
-Unies en vue de son enregistrement et de sa publication conformément à l’Article
-102 de la Charte des Nations Unies6.
+3. Dès l’entrée en vigueur de la présente Convention, le Secrétaire général en adresse une copie certifiée conforme au Secrétariat de l’Organisation des Nations Unies
+en vue de son enregistrement et de sa publication conformément à l’Article 102 de la
+Charte des Nations Unies6.
 Art. 23
 
 Langues
@@ -697,16 +692,15 @@ RS 0.120
 
 Navigation
 
-Champ d’application le 1er novembre 20087
+Champ d’application le 25 juillet 20137
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Entrée en vigueur
-
 Albanie
 Algérie
+Antigua-et-Barbuda
 Australie
 Azerbaïdjan
 Bahamas
@@ -723,7 +717,7 @@ Dominique
 Egypte
 Emirats arabes unis
 Espagne
-Estonie
+Estonie*
 France*
 Géorgie
 Grèce
@@ -742,38 +736,51 @@ Lituanie
 Luxembourg
 Maurice
 Mexique
-Nigéria
-Norvège*
-Nouvelle-Zélandeb
+Mongolie
 
 7 juin
-2004 A
 4 août
-2004 A
+12 octobre
 20 février
-1991 A
 16 juillet
-2004 A
 7 juin
-1983 A
 6 mai
-1994 A
 15 juin
-1989 A
-1er novembre 1985 A
+1er novembre
 4 juillet
+
+2004 A
+2004 A
+2009 A
+1991 A
+2004 A
+1983 A
+1994 A
+1989 A
+1985 A
 2005 A
 
-1er octobre 2004
-1er décembre 2004
-1991
+1er octobre
+1er décembre
+1er février
 1er juin
-1er novembre 2004
-1er décembre 1986
-1er septembre 1994
-1er octobre 1989
-1er décembre 1986
-1er novembre 2005
+1er novembre
+1er décembre
+1er septembre
+1er octobre
+1er décembre
+1er novembre
+
+2004
+2004
+2010
+1991
+2004
+1986
+1994
+1989
+1986
+2005
 
 5 juin
 23 décembre
@@ -802,63 +809,7 @@ Nouvelle-Zélandeb
 21 novembre
 17 décembre
 13 mai
-24 février
-30 mars
-14 février
-
-1er juillet
-1997
-2006
-1er avril
-1er janvier
-2005
-1er juin
-1993
-4 décembre 2001
-1988
-1er juillet
-1er mars
-1998
-1er décembre 1986
-1er février
-2002
-1er décembre 1986
-1996
-1er juin
-1er novembre 1991
-1er août
-1996
-1er avril
-1998
-1er novembre 2008
-1er juillet
-2007
-1er mars
-1995
-1er décembre 2002
-1er juin
-1998
-1er décembre 2005
-1er juin
-2007
-1er novembre 1999
-1er décembre 1986
-1er juillet
-2004
-1er mars
-2006
-2003
-1er avril
-1er septembre 1994
-1er juin
-2004
-1er décembre 1986
-1er juin
-1994
-
-7
-
-14
+28 septembre
 
 1997
 2005 A
@@ -887,12 +838,75 @@ Nouvelle-Zélandeb
 2005
 2002 A
 1994 A
-2004 A
-1984
-1994 A
+2011 A
 
+1er juillet
+1er avril
+1er janvier
+1er juin
+4 décembre
+1er juillet
+1er mars
+1er décembre
+1er février
+1er décembre
+1er juin
+1er novembre
+1er août
+1er avril
+1er novembre
+1er juillet
+1er mars
+1er décembre
+1er juin
+1er décembre
+1er juin
+1er novembre
+1er décembre
+1er juillet
+1er mars
+1er avril
+1er septembre
+1er janvier
+
+1997
+2006
+2005
+1993
+2001
+1988
+1998
+1986
+2003
+1986
+1996
+1991
+1996
+1998
+2008
+2007
+1995
+2002
+1998
+2005
+2007
+1999
+1986
+2004
+2006
+2003
+1994
+2012
+
+7
+
+14
+
+Entrée en vigueur
+
+RO 1988 1615, 1990 1564, 2005 1603, 2007 4773, 2008 4199, 2013 2491.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 Limitation de la responsabilité en matière de créances maritimes
 
@@ -901,7 +915,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Pays-Basc
+Nigéria
+Nioué
+Norvège*
+Nouvelle-Zélande b
 Pologne*
 Roumanie
 Sainte-Lucie
@@ -913,10 +930,14 @@ Syrie
 Tonga
 Trinité-et-Tobago
 Turquie
+Tuvalu
 Vanuatu
-Yémend
+Yémen c
 
-15 mai
+24 février
+27 juin
+30 mars
+14 février
 28 avril
 12 mars
 20 mai
@@ -928,6 +949,7 @@ Yémend
 18 septembre
 6 mars
 6 mars
+12 janvier
 14 septembre
 6 mars
 
@@ -937,13 +959,15 @@ a
 
 b
 c
-d
 
 0.747.331.53
 
 Entrée en vigueur
 
-1990 A
+2004 A
+2012 A
+1984
+1994 A
 1986 A
 2007 A
 2004 A
@@ -955,31 +979,47 @@ Entrée en vigueur
 2003 A
 2000 A
 1998 A
+2009 A
 1992 A
 1979 A
 
-1er septembre 1990
-1er décembre 1986
-1er juillet
-2007
-1er septembre 2004
-1er septembre 2004
-1er novembre 2001
-1er mai
-2005
-1er avril
-1988
 1er juin
-2006
+1er octobre
+1er décembre
+1er juin
+1er décembre
+1er juillet
+1er septembre
+1er septembre
+1er novembre
+1er mai
+1er avril
+1er juin
 1er janvier
+1er juillet
+1er juillet
+1er mai
+1er janvier
+1er décembre
+
+2004
+2012
+1986
+1994
+1986
+2007
+2004
+2004
+2001
+2005
+1988
+2006
 2004
 2000
-1er juillet
-1er juillet
 1998
-1er janvier
+2009
 1993
-1er décembre 1986
+1986
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
@@ -992,9 +1032,14 @@ la base d’une déclaration d’extension territoriale du Royaume-Uni. A partir
 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 5 juin 1997, la Convention
 est également applicable à la RAS Hong Kong à partir du 1er juillet 1997
 Pas applicable à Tokelau.
-Pour le Royaume en Europe.
 22.05.1990: Unification de la République Arabe du Yémen et la République
 démocratique populaire du Yémen en la République du Yémen.
+
+15
+
+0.747.331.53
+
+Navigation
 
 Déclarations de la Suisse
 Le Conseil fédéral déclare, en se référant à l’art. 8, par. 1 et 4, de la Convention de
@@ -1006,10 +1051,4 @@ international (FMI) le cours moyen du dollar des Etats-Unis d’Amérique sur le
 fondant sur ces valeurs, la BNS calcule un cours moyen du DTS qu’elle publiera
 dans son Bulletin mensuel.
 
-15
-
-0.747.331.53
-
 16
-
-Navigation
