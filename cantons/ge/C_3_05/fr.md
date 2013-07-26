@@ -1,61 +1,110 @@
 ---
 jurisdiction: "GE"
 number: "C 3 05"
-title: "Loi sur l’accès et l’encouragement à la culture"
+title: "Loi sur la culture"
 lang: "fr"
-version: "2010-05-18"
-source: "https://www.lexfind.ch/tolv/172381/fr"
+version: "2013-07-27"
+source: "https://www.lexfind.ch/tolv/172383/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31140"
 format: "pdf"
 ---
 
-Loi sur l’accès et l’encouragement à la culture
-(LAEC)
+Loi sur la culture
+(LCulture)
 
 C 3 05
 
 Tableau historique
-du 20 juin 1996
-(Entrée en vigueur : 17 août 1996)
+du 16 mai 2013
+(Entrée en vigueur : 27 juillet 2013)
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
+
+Chapitre I Dispositions générales
 Art. 1 Généralités
-1 La culture assure la transmission et le renouvellement du patrimoine de la communauté dans sa diversité.
-2 Elle est un laboratoire où s’expriment les valeurs, les modes de vie et de pensée.
-3 Elle est une composante du développement économique et social, du rayonnement et de l’esprit d’ouverture de Genève.
-Art. 2 Principes
-1 L’accès, le plus large possible, à la culture est encouragé.
-2 La liberté d’expression artistique, culturelle et scientifique est garantie.
-3 L’initiative en matière culturelle appartient, en premier lieu, aux particuliers et aux organismes privés et publics qu’il s’agisse d’associations, de groupements, d’entreprises ou de
-fondations.
-4 Les collectivités publiques sont les garantes de la continuité historique et de la vision d’ensemble de la culture genevoise.
-Art. 3 Compétences
-1 Le canton apporte un soutien à la culture pour favoriser son développement.
-2 Il agit, par rapport aux communes et à la Confédération, à titre subsidiaire. Il peut prendre des initiatives, notamment pour des projets culturels d’importance cantonale, intercantonale
-ou internationale.
-Art. 4 Orientations
-La contribution du canton au rayonnement de la culture prend différentes formes, notamment :
-1° l’action permanente auprès des jeunes favorisant l’éveil, l’éducation et la pratique culturels;
-2° la formation, l’aide à la relève et à l’innovation artistiques;
-3° le soutien à des manifestations culturelles contribuant au développement et à la réputation de Genève;
-4° le soutien aux institutions culturelles;
-5° le développement de la création et de la production artistiques en favorisant l’échange, la diffusion et la promotion, en particulier dans l’espace transfrontalier, intercantonal et
-international.
-Art. 5 Moyens
-1 Le canton peut apporter son soutien sous forme d’aides financières ou de services.
-2 Il développe une pratique contractuelle avec les initiateurs de projets culturels et les organismes culturels dans un esprit de partenariat. Le contrat est limité dans le temps et soumis à
-une évaluation périodique. Il peut être renouvelé.
-3 Il peut établir des conventions avec la Ville de Genève, les communes, les cantons et d’autres entités publiques ou privées.
-4 Le développement du mécénat est favorisé par des mesures fiscales incitatives.
-5 La mise en commun de fonds publics et privés est encouragée.
-Art. 6 Evaluation
-1 Les activités auxquelles le canton contribue font l’objet d’une évaluation. Celle-ci est périodique et peut être effectuée par des experts extérieurs.
-2 L’application de la présente loi donne lieu à une évaluation périodique. Celle-ci peut servir à mettre au point des instruments d’analyse culturelle.
-Art. 7 Application
-Le département de l’instruction publique, de la culture et du sport (1) est chargé de l’application de la présente loi.
-Art. 8 Disposition d’exécution
-Le Conseil d’Etat est chargé d’édicter les règlements d’application de la présente loi.
+1 La culture est l’expression des traits intellectuels, artistiques et spirituels d’une société ou d’un groupe social.
+2 Elle est une composante du développement économique et de la cohésion sociale de Genève et de l’agglomération. Elle participe au rayonnement et à l’esprit d’ouverture de Genève.
+Art. 2 Objet de la loi
+La présente loi-cadre a pour objet de définir le rôle et les tâches du canton en matière de politique culturelle.
+Art. 3 Principes
+1 La liberté de création est garantie.
+2 L’initiative en matière culturelle appartient en priorité aux particuliers et aux organismes privés ou publics.
+3 L’accès et la participation aux arts et à la culture sont encouragés pour tous.
+4 La diversité de l’offre culturelle est assurée.
+5 La transmission du patrimoine matériel et immatériel est garantie.
+
+Chapitre II Compétences
+Art. 4 Rôle du canton
+1 En concertation avec les villes et les communes, le canton établit une politique culturelle coordonnée notamment par la répartition des compétences entre les collectivités publiques.
+2 Sur cette base, le canton fixe les grandes orientations et les priorités de sa politique culturelle ainsi que les mesures de financement y relatives, tous les 4 ans, dans le programme de
+législature.
+3 Il instaure, avec la Ville de Genève et les autres communes, la consultation des milieux culturels par le biais du conseil consultatif de la culture prévu au chapitre IV.
+4 Il veille à ce que le principe de concertation énoncé à l’alinéa 1 soit respecté.
+Art. 5 Tâches
+Le canton assume son rôle en accomplissant notamment les tâches suivantes :
+a) soutenir les institutions d’intérêt stratégique;
+b) favoriser la création, particulièrement en soutenant la relève artistique;
+c) favoriser la diffusion des œuvres et le rayonnement des artistes et des institutions, notamment en développant des coopérations régionales et internationales;
+d) veiller au maintien et au développement des formations artistiques de base et professionnelles;
+e) encourager toutes mesures favorisant l’accès à la culture notamment tout au long de la scolarité;
+f) conserver et valoriser le patrimoine matériel et immatériel.
+
+Chapitre III Financement et formes de soutien
+Art. 6 Financement
+Le montant de l’attribution annuelle pour les tâches décrites à l’article 5 est inscrit au budget de l’Etat.
+Art. 7 Formes de soutien
+1 Pour accomplir ses tâches, le canton alloue des subventions conformément à la loi sur les indemnités et les aides financières, du 15 décembre 2005.
+2 Les subventions cantonales sont prioritairement destinées au financement des institutions d’intérêt stratégique.
+3 Le canton peut soutenir les artistes et promouvoir la relève artistique notamment en allouant des bourses, des prix ainsi que des aides à la création ou en mettant à disposition des
+ateliers et résidences d’artistes en Suisse ou à l’étranger.
+4 Le cantonpeut allouer des aides individuelles dans le cadre de l’accès et de l’encouragement à la culture.
+5 Le canton peut commander et acquérir des œuvres, mobiles ou intégrées aux bâtiments et espaces publics, conformément à la loi relative au Fonds cantonal d’art contemporain, du 7
+mai 2010.
+Art. 8 Infrastructures des institutions et lieux culturels
+1 Le canton peut financer les infrastructures des institutions qu’il soutient au sens de la présente loi et peut exceptionnellement participer au financement d’infrastructures d’autres
+institutions culturelles.
+2 Il peut mettre également à disposition des acteurs culturels, à titre gratuit ou onéreux, des lieux de création et de diffusion.
+3 Pour le soutien aux infrastructures, il peut établir un partenariat avec des organismes actifs dans ce domaine.
+Art. 9 Partenariat
+Dans le cadre du financement des projets culturels, le canton encourage la participation financière des personnes physiques et des organismes privés comme des collectivités
+publiques de l’agglomération.
+
+Chapitre IV Conseil consultatif de la culture
+Art. 10 Instauration et mission
+1 Un conseil consultatif de la culture est créé afin de conseiller les collectivités publiques sur les orientations et les priorités de leurs politiques culturelles et de la politique culturelle
+coordonnée sur l’ensemble du territoire cantonal.
+2 Il peut émettre des préavis et des propositions.
+Art. 11 Composition, nomination et fonctionnement
+1 Les membres du conseil consultatif de la culture, dont le président, sont nommés pour la durée de la législature par le Conseil d’Etat en fonction de leurs compétences reconnues
+dans le domaine culturel.
+2 Le conseil consultatif de la culture est composé de 14 membres reconnus pour leurs compétences dans le domaine culturel, soit :
+a) 2 représentantsou suppléants pour le canton désignés par le Conseil d’Etat;
+b) 2 représentants ou suppléants pour la Ville de Genève, qui les désigne;
+c) 2 représentants ou suppléants pour les autres communes désignés par l’Association des communes genevoises (ACG);
+d) 1 personne désignée par le Groupement local de coopération transfrontalière (GLCT) du projet d’agglomération;
+e) 4 représentants des milieux artistiques et culturels sur proposition des associations faîtières;
+f) 3 experts désignés par le Conseil d’Etat après consultation des collectivités publiques.
+3 Les règles de fonctionnement du conseil consultatif de la culture sont fixées dans le règlement d’application de la présente loi.
+
+Chapitre V Prévoyance sociale
+Art. 12 Prévoyance sociale
+1 Lorsque le canton accorde des subventions aux organismes culturels, celles-ci sont conditionnées au fait que les artistes et acteurs culturels engagés par ces derniers bénéficient
+d’une prévoyance sociale adéquate.
+2 Lorsque le canton accorde des aides individuelles aux artistes et acteurs culturels, il s’assure du versement des cotisations sociales. Les montants des aides sont adaptés en
+conséquence.
+
+Chapitre VI Dispositions finales et transitoires
+Art. 13 Rapports d’activité et évaluation
+La dernière année de chaque législature, la politique culturelle cantonale fait l’objet d’un rapport d’activité adressé au Grand Conseil.
+Art. 14 Application
+Le département est chargé de l’application de la présente loi.
+Art. 15 Exécution
+Le Conseil d’Etat est chargé d’édicter le règlement d’application de la présente loi.
+Art. 16 Clause abrogatoire
+La loi sur l’accès et l’encouragement à la culture, du 20 juin 1996, est abrogée.
+Art. 17 Entrée en vigueur
+Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
 RSG
 
@@ -63,19 +112,12 @@ Intitulé
 
 C 3 05
 
-L sur l’accès et l’encouragement à la culture
+L sur la culture
+
+Modification : néant
 
 Date d'adoption
+16.05.2013
 
 Entrée en vigueur
-
-20.06.1996
-
-17.08.1996
-
-18.05.2010
-
-18.05.2010
-
-Modification :
-1. n.t. : rectification selon 7C/1, B 2 05 (7)
+27.07.2013
