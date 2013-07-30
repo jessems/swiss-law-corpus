@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.01"
 title: "Règlement général d'exécution de la loi sur la protection des monuments, de la nature et des sites"
 lang: "fr"
-version: "2012-05-02"
-source: "https://www.lexfind.ch/tolv/172246/fr"
+version: "2013-07-31"
+source: "https://www.lexfind.ch/tolv/172247/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31125"
 format: "pdf"
 ---
@@ -26,13 +26,12 @@ arrête :
 
 Chapitre I Organe d’exécution
 Section 1 Autorité compétente
-Art. 1 (24) Département des constructions et des technologies de l’information
-Le département des constructions et des technologies de l’information (ci‑après : département) est chargé de l’application de la loi sur la protection des monuments, de la nature et des
-sites, du 4 juin 1976 (ci-après : la loi), sous réserve des attributions conférées :
+Art. 1 (26) Département de l’urbanisme
+Le département de l’urbanisme (ci-après : département) est chargé de l’application de la loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976 (ci-après : la loi),
+sous réserve des attributions conférées par le présent règlement :
 a) au département chargé de l’environnement;
 b) au département chargé de la nature et du paysage;
-c) aux personnes chargées de tâches spéciales,
-par le présent règlement.
+c) aux personnes chargées de tâches spéciales.
 Art. 2 (24) Autres départements
 Département chargé de l’environnement
 
@@ -184,8 +183,8 @@ c) l’état de conservation de l’objet de la proposition.
 Art. 22(1) Examen et préavis
 1 La procédure de classement au sens de l’article 12 de la loi est ouverte :
 a) sans autre, lorsqu’il s’agit d’une demande de classement au sens de l’article 10, alinéa 2, de la loi;
-
 b) sur décision du département, lorsque la proposition émane de la commission ou d’une personne n’ayant pas qualité pour déposer une demande. Dans ce dernier cas, la
+
 proposition est soumise préalablement à la commission pour examen.
 2 Dès l’ouverture de la procédure de classement, le département informe personnellement du projet le propriétaire en l’invitant à communiquer ses observations éventuelles dans le
 délai de 30 jours à compter de la réception de l’avis.
@@ -269,8 +268,8 @@ Composition
 3 Le conseil est composé de 7 membres, soit :
 a) 2 membres désignés par chacun des départements;
 b) 3 membres désignés par la commission des monuments, de la nature et des sites.
-
 4 Le conseil, qui désigne son président, s’organise librement.
+
 Art. 38 Comptabilité
 La comptabilité du fonds est tenue par le département.
 Art. 38A(16)Demande de subvention
@@ -406,11 +405,13 @@ Entrée en vigueur
 06.04.2011
 15.11.2011
 25.04.2012
+24.07.2013
 
 18.05.2010
 14.04.2011
 15.11.2011
 02.05.2012
+31.07.2013
 
 Modifications :
 1. n.t. : 5/2d, 21/1 phr. 1, 22-23
@@ -444,3 +445,4 @@ a. : 4/2, 4/5, 8
 23. n.t. : 15
 24. n.t. : rectification selon 7C/1, B 2 05 (1, 2, 31/1)
 25. n. : (d. : 39D/5 >> 39D/6) 39D/5
+26. n.t. : 1
