@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 4 05.11"
 title: "Règlement sur la protection du paysage, des milieux naturels et de la flore"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/178985/fr"
+version: "2013-07-31"
+source: "https://www.lexfind.ch/tolv/178986/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31756"
 format: "pdf"
 ---
@@ -277,13 +277,13 @@ de mise en culture, y compris dans la zone à bâtir.
 4 En principe, les frais de lutte sont à la charge des propriétaires fonciers et des exploitants. Le département peut néanmoins, en fonction de l'historique, des connaissances relatives
 aux néophytes et de l'intérêt des propriétaires, prendre à sa charge tout ou partie des frais de lutte.
 Art. 31 Surveillance
-1 Un groupe d'experts réunissant les partenaires concernés par la problématique des néophytes assiste la direction générale (1) et est notamment constitué par :
-a) 1 représentant de la direction générale de l’agriculture (1);
-b) 1 représentant de la direction générale (1);
-c) 1 représentant de la direction des routes (1) du département de l’urbanisme (3);
+1 Un groupe d'experts réunissant les partenaires concernés par la problématique des néophytes assiste la direction générale et est notamment constitué par :
+a) 1 représentant de la direction générale de l’agriculture;
+b) 1 représentant de la direction générale;
+c) 1 représentant de la direction générale du génie civil;
 d) 1 représentant des Hôpitaux universitaires de Genève;
-e) 1 représentant du Conservatoire et Jardin botaniques de la Ville de Genève;
-f) 1 représentant de l'Ecole d'ingénieurs de Lullier.
+e) 1 représentant des Conservatoire et Jardin botaniques de la Ville de Genève;
+f) 1 représentant de l'Ecole d'ingénieurs de Lullier. (4)
 2 Il a notamment pour tâche :
 a) d'élaborer le plan d'action;
 b) de surveiller l’évolution des stations observées;
@@ -334,3 +334,5 @@ Modifications :
 18.05.2010 18.05.2010
 3. n.t. : rectification selon 7C/1, B 2 05 (2/1, 31/1c)
 03.09.2012 03.09.2012
+4. n.t. : 31/1
+24.07.2013 31.07.2013
