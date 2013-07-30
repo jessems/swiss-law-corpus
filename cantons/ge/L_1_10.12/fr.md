@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 10.12"
 title: "Règlement concernant l’utilisation du domaine public"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/173568/fr"
+version: "2013-07-31"
+source: "https://www.lexfind.ch/tolv/173569/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31249"
 format: "pdf"
 ---
@@ -30,7 +30,8 @@ Art. 1 (2) Octroi des permissions
 1 Toute utilisation du domaine public excédant l’usage commun, au sens des articles 13 de la loi sur le domaine public, du 24 juin 1961, et 56 de la loi sur les routes, du 28 avril 1967,
 doit faire l’objet d’une permission octroyée, sous réserve de celles qui sont de la compétence du Conseil d’Etat, par :
 a) le département de l’urbanisme(10) pour les voies publiques au sens de l’article 4 de la loi sur les routes;
-b) l’autorité communale pour les voies publiques communales au sens de l’article 4 de la loi sur les routes.
+b) l’autorité communale pour les voies publiques communales au sens de l’article 4 de la loi sur les routes;
+c) le département de l’intérieur, de la mobilité et de l’environnement au sens de l’article 2 du présent règlement. (11)
 2 Dans les limites de la loi et le respect des conditions liées à l’octroi de la permission, les particuliers disposent d’un droit à l’utilisation du domaine public excédant l’usage commun
 lorsqu’aucun intérêt prépondérant ne s’y oppose.
 3 Lors de l’octroi de la permission, l’autorité compétente tient compte des intérêts légitimes du requérant, de ceux des autres usagers du domaine public et des voisins, de ceux
@@ -42,7 +43,14 @@ des monuments, de la nature et des sites, du 4 juin 1976;
 b) immeubles situés dans les zones protégées et à protéger mentionnées aux articles 28 et 29 de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin
 1987;
 c) immeubles situés dans les périmètres délimités par les règlements spéciaux au sens de l’article 10 de la loi sur les constructions et les installations diverses, du 14 avril 1988.
-Art. 2 (3)
+Art. 2 (11) Département de l’intérieur, de la mobilité et de l’environnement
+1 Le département de l’intérieur, de la mobilité et de l’environnement est compétent pour traiter :
+a) les demandes d’autorisation pour fouilles et travaux divers sur le domaine public cantonal routier;
+b) les requêtes portant sur la pose de dispositifs de panneaux publicitaires sur le domaine public cantonal;
+c) les requêtes portant sur l’installation de panneaux publicitaires sur des mâts d’éclairage propriété du domaine public cantonal routier.
+2 En complément des compétences du département de l’urbanisme, le département de l’intérieur, de la mobilité et de l’environnement est aussi compétent, s’agissant du domaine
+public cantonal, pour prendre toutes mesures administratives et sanctions et ordonner le recouvrement des frais au sens des articles 77 et suivants de la loi sur les routes, du 28 avril
+1967.
 Art. 3 (2) Requêtes
 1 Toute permission doit faire l’objet d’une requête adressée à l’administration compétente.
 2 Les travaux ou poses d’objets ne peuvent en aucun cas être effectués sans l’octroi de cette permission.
@@ -82,9 +90,10 @@ Chapitre II Utilisation du domaine public(2)
 Section 1 Saillies, enseignes, panneaux et banderoles
 Art. 10 Saillies sur le domaine public (2)
 1 Toutes les saillies sur domaine public sont comptées à partir de la limite de propriété. Le mur de l’immeuble, sis à front de la voie publique, est présumé limite de propriété.
+
 2 La saillie des vitrines ne doit pas excéder 0,30 m à partir de la limite de propriété définie à l’alinéa 1. Cette saillie est fixée dans chaque cas par l’autorité compétente.
 Art. 11(3) Procédés de réclame
-Les procédés de réclame sont régis par la loi sur les procédés de réclame, du 9 juin 2000 et ses dispositions d’exécution.
+Les procédés de réclame sont régis par la loi sur les procédés de réclame, du 9 juin 2000, et ses dispositions d’exécution.
 [Art. 12, 13, 14, 15, 16, 17] (3)
 
 Section 2 Soupiraux, sacs d’eaux pluviales et descentes diverses
@@ -157,12 +166,12 @@ Art. 35(2) Distributeurs de carburant
 Art. 36(2)
 
 Chapitre III Travaux sur ou sous le domaine public
+
 Section 1 Généralités
 Art. 37 Prérogatives des services
 1 Le propriétaire qui construit à front de rue autorise implicitement les services publics à poser contre la face de son immeuble les plaques indicatrices et toutes fixations destinées à
 supporter des installations aériennes de services publics.
 2 La pose de ces divers objets est faite après entente avec le propriétaire.
-
 Art. 38 Mesures de sécurité
 Toute personne qui a obtenu la permission d’exécuter des travaux ou de faire des dépôts sur ou sous le domaine public doit placer un écriteau visible indiquant le nom et l’adresse de
 l’entrepreneur chargé de l’exécution des travaux et responsable, à ce titre, de l’observation des règlements de police et de voirie.
@@ -238,13 +247,13 @@ Art. 50(4) Coordination
 1 Les collectivités, corporations ou établissements de droit public, planifient, coordonnent et gèrent les travaux nécessités par la pose et/ou la réfection des installations et/ou conduites
 souterraines, publiques ou privées.
 2 Ils se réunissent en un collège des partenaires dénommé l’OGETA (Eau, Gaz, Electricité, Télécommunications, Assainissement), dont la présidence est assurée alternativement par
-le directeur de l’aménagement du département de l’intérieur et de la mobilité (8) et par l’ingénieur cantonal du département des constructions et des technologies de l'information (6).
+
+le directeur de l’office de l’urbanisme du département de l’urbanisme et par l’ingénieur cantonal du département de l’intérieur, de la mobilité et de l’environnement.(11)
 3 L’OGETA peut s’adjoindre la collaboration de toute autre entité de droit public ou privé dont les activités, de par leur nature et leur importance, rejoignent celles des partenaires.
 4 L’OGETA crée et organise une commission exécutive de coordination placée sous son contrôle, la commission de coordination des travaux en sous-sols (CCTSS), qui regroupe les
 principaux utilisateurs, publics ou privés, du sous-sol incorporé au domaine public. Cette commission délivre les attestations de demande de coordination.
 5 Une charte, signée par l’ensemble des partenaires, fixe les engagements réciproques et règle le fonctionnement de l’OGETA.
 Art. 51 Panneaux clôturés
-
 1 Dans tous les cas où les circonstances l’imposent, l’autorité compétente exige que l’emplacement soit clôturé au moyen de panneaux pleins ayant au minimum 2,50 m de hauteur.
 2 Sur ces clôtures, l’emploi des procédés de réclame est régi par la loi sur les procédés de réclame, du 9 juin 2000 et ses dispositions d’exécution. (3)
 Art. 52 Remise en état
@@ -321,6 +330,7 @@ Entrée en vigueur
 18.05.2010
 03.11.2010
 03.09.2012
+24.07.2013
 
 15.11.2001
 15.09.2005
@@ -329,6 +339,7 @@ Entrée en vigueur
 18.05.2010
 11.11.2010
 03.09.2012
+31.07.2013
 
 Modifications :
 1. n.t. : dénomination du département (1/1a, 7/1-2, 7/5, 11/2, 40, 48/2, 49/2-3, 50/1, 56/2, 57)
@@ -345,3 +356,4 @@ a. : 2, 12-17
 8. n.t. : rectification selon 7C/1, B 2 05 (7/1, 7/2, 7/5, 32/1, 40, 50/2)
 9. n. : 3°cons., 9A
 10. n.t. : rectification selon 7C/1, B 2 05 (1/1a, 7/1, 7/2, 7/5, 9A, 32/1, 40, 48/2, 49/2, 49/3, 56/2, 57)
+11. n. : 1/1c, 2; n.t. : 50/2
