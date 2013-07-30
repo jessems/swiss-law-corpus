@@ -4,8 +4,8 @@ sr: "0.814.287"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335"
 title: "Convenzione del 29 dicembre 1972 sulla prevenzione dell'inquinamento marino causato dallo scarico di rifiuti ed altre materie (con Allegati e Memorandum)"
 lang: "it"
-version: "2009-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335/20090611/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1335_1335_1335-20090611-it-pdf-a.pdf"
+version: "2013-07-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335/20130731/it/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1335_1335_1335-20130731-it-pdf-a.pdf"
 format: "pdf"
 ---
 

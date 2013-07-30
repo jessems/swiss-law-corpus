@@ -4,8 +4,8 @@ sr: "0.814.287"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335"
 title: "Übereinkommen vom 29. Dezember 1972 über die Verhütung der Meeresverschmutzung durch das Versenken von Abfällen und anderen Stoffen (mit Anlagen und Memorandum)"
 lang: "de"
-version: "2009-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335/20090611/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1335_1335_1335-20090611-de-pdf-a.pdf"
+version: "2013-07-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335/20130731/de/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1335_1335_1335-20130731-de-pdf-a.pdf"
 format: "pdf"
 ---
 

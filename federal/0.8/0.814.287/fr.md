@@ -4,8 +4,8 @@ sr: "0.814.287"
 eli: "https://fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335"
 title: "Convention du 29 décembre 1972 sur la prévention de la pollution des mers résultant de l'immersion de déchets (avec annexes et mémorandum)"
 lang: "fr"
-version: "2009-06-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335/20090611/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1335_1335_1335-20090611-fr-pdf-a.pdf"
+version: "2013-07-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1335_1335_1335/20130731/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1979-1335_1335_1335-20130731-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
