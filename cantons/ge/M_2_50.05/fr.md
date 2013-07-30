@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 50.05"
 title: "Règlement sur la vigne et les vins de Genève"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/179469/fr"
+version: "2013-07-31"
+source: "https://www.lexfind.ch/tolv/179471/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31820"
 format: "pdf"
 ---
@@ -365,11 +365,12 @@ Les vins bénéficiant de la mention AOC Premier cru doivent être issus de vend
 % Brix
 1°
 
-2°
-
 ° Oechslé
 
 vins tranquilles
+
+2°
+
 a)
 
 chasselas et riesling-sylvaner
@@ -471,6 +472,8 @@ Les vins bénéficiant de la mention AOC Genève doivent être issus de vendange
 % Brix
 1°
 
+2°
+
 ° Oechslé
 
 vins tranquilles
@@ -522,8 +525,6 @@ autres cépages rouges
 
 75,0°
 
-2°
-
 vins mousseux
 a)
 
@@ -552,32 +553,33 @@ a)
 
 chasselas et riesling-sylvaner
 
-95 hl/hectare°
+95 hl/hectare
 
 b)
 
 gamay
 
-90 hl/hectare°
+90 hl/hectare
 
 c)
 
 autres cépages blancs et rouges
 
-80 hl/hectare°
+80 hl/hectare
 
 vins mousseux
+
 a)
 
 cépages blancs
 
-112 hl/hectare°
+112 hl/hectare
 
 b)
 
 cépages rouges
 
-96 hl/hectare°
+96 hl/hectare
 
 Titre IV Contrôle de la vendange
 Chapitre I Dispositions générales
@@ -642,7 +644,6 @@ c) étalonner ses réfractomètres;
 d) déterminer le volume des récipients qui seront utilisés pour encaver la vendange et inscrire le résultat sur ces derniers, de manière indélébile.
 
 Chapitre IV Opérations pendant la vendange
-
 Art. 72 Obligations de l'encaveur
 L'encaveur doit :
 a) déterminer la quantité du lot de vendange en kilogrammes;
@@ -662,6 +663,7 @@ b) l'exactitude des mesures de la teneur naturelle en sucre;
 c) le classement qualitatif des moûts;
 d) l'établissement correct des bulletins de contrôle;
 e) la véracité des données figurant sur ledit bulletin.
+
 Art. 74 Arbitrage
 Tout litige entre l'encaveur et l'exploitant relatif à la mesure de la teneur naturelle en sucre est arbitré par le service de la consommation et des affaires vétérinaires, qui rend une
 décision définitive dans un délai maximum d'une demi-journée.
@@ -734,7 +736,6 @@ a) anhydride sulfureux total;
 b) métaux (fer et cuivre);
 c) polyphénols totaux, intensité colorante et anthocyanes;
 d) recherche de l'origine des troubles;
-
 e) mise en culture, comptage des germes totaux;
 f) tests de stabilité;
 g) essais de collage.
@@ -750,6 +751,7 @@ Art. 85 Expertises viticoles
 Les expertises viticoles ont pour but de chiffrer le montant d'un préjudice causé à un vignoble.
 
 Titre VI Economie viti-vinicole
+
 Chapitre I Gestion de la production
 Art. 86 Paiement à la qualité
 Le paiement de la vendange doit être effectué de manière à favoriser sa qualité.
@@ -812,26 +814,19 @@ commission de contre-expertise afin qu'elle procède à une nouvelle dégustatio
 Titre VII Emoluments
 Art. 98 Perception
 La direction générale est autorisée à percevoir des émoluments conformément aux dispositions du présent règlement.
-
 Art. 99 Programme d'analyses de vin
 L'émolument perçu pour les travaux liés au programme d'analyses de vin et aux analyses et prestations complémentaires est fixé forfaitairement, par échantillon déposé à la direction
 générale, à :
 a)
-
-programme complet
-
-8,50 F
-
 b)
-
-programme partiel, par groupe
-
-7F
-
 c)
 
+programme complet
+programme partiel, par groupe
 analyses et prestations complémentaires
 
+8,50 F
+7F
 11 F
 
 Art. 100 Analyses spécifiques
@@ -852,41 +847,35 @@ analyses de reconstitution, par interprétation
 
 Art. 102 Expertises viticoles
 1 Les expertises viticoles font l'objet d'un émolument en fonction du barème suivant :
-a)
-
-si la valeur de l'expertise est inférieure ou égale à 1 000 F
+a) si la valeur de l'expertise est inférieure ou égale
+à 1 000 F
 
 140 F
 
 b)
 
-si la valeur de l'expertise est supérieure à 1 000 F mais inférieure ou égale à 5 000 F
-
 270 F
 
 c)
+d)
 
+si la valeur de l'expertise est supérieure à 1 000 F mais inférieure ou égale à 5 000 F
 si la valeur de l'expertise est supérieure à 5 000 F mais inférieure ou égale à 10 000 F
 
 400 F
-
-d)
+670 F
 
 si la valeur de l'expertise est supérieure à 10 000 F
-
-670 F
 
 2 Les frais extraordinaires occasionnés par une expertise particulièrement complexe peuvent être facturés en sus, au prix coûtant.
 Art. 103 Analyse et examen organoleptique des AOC
 La direction générale perçoit, sous réserve que la prestation ne soit pas autofinancée, l'émolument suivant pour chaque vin dégusté par la commission AOC :
 a)
-
-vin sélectionné
+b)
 
 100 F
 
-b)
-
+vin sélectionné
 demande spontanée de l'encaveur
 
 150 F
@@ -894,94 +883,63 @@ demande spontanée de l'encaveur
 Art. 104 Requête en autorisation de plantation de nouvelles vignes
 La direction générale perçoit les émoluments suivants, fixés en fonction de la surface de plantation requise :
 a)
-
-jusqu'à 10 000 m²
-
-150 F
-
 b)
 
+jusqu'à 10 000 m²
 supérieure à 10 000 m²
 
+150 F
 300 F
 
 Art. 105 Extrait du registre des vignes
 1 La délivrance d'un extrait du registre des vignes donne lieu à la perception d'un émolument de base de 40 F, lorsque celle-ci ne s'inscrit pas dans le cadre du processus du contrôle
 de la vendange.
 2 Un émolument complémentaire est perçu, en fonction de l'objet de la demande :
-a)
-
-parcelle
-
-b)
-
-parcelles d'un exploitant, d'une surface totale :
-
-c)
-
-d)
+a) parcelle
 
 5F
 
+b) parcelles d'un exploitant, d'une surface totale :
 1°
+2°
+3°
 
 inférieure à 5 hectares
-
-10 F
-
-2°
-
 entre 5 et 10 hectares
-
-20 F
-
-3°
-
 supérieure à 10 hectares
 
+10 F
+20 F
 30 F
 
-parcelles d'une commune, d'une surface totale :
+c) parcelles d'une commune, d'une surface totale :
 1°
-
-inférieure à 10 hectares
-
-20 F
-
 2°
-
-entre 10 et 100 hectares
-
-40 F
-
 3°
 
+inférieure à 10 hectares
+entre 10 et 100 hectares
 supérieure à 100 hectares
 
+d) parcelles du canton
+
+20 F
+40 F
 60 F
-
-parcelles du canton
-
 500 F
 
 Art. 106 Impression de plans
 1 L'impression et la délivrance d'un plan donne lieu à la perception d'un émolument en fonction du format requis :
 a)
-
-formats A3 et A4
-
-25 F
-
 b)
-
-formats A1 et A2
-
-35 F
-
 c)
 
+formats A3 et A4
+formats A1 et A2
 format A0
 
+25 F
+35 F
 45 F
 
 2 Pour les impressions spéciales ou en grand nombre, un tarif de 90 F par heure est appliqué.
@@ -997,7 +955,6 @@ Art. 109 Clause abrogatoire
 Le règlement d'application de la loi sur la viticulture, du 25 juillet 2001, ainsi que le règlement sur les vins genevois, du 28 juin 2000, sont abrogés.
 Art. 110 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
-
 Art. 111 Dispositions transitoires
 1 Les cépages à l'essai au sens de l'article 33 sont admis en AOC Premier cru jusqu'au millésime 2011.
 2 Les vins des millésimes 2009 et 2010 issus des aires géographiques de production communales et régionales au sens des articles 58 et 59 peuvent être étiquetés, en remplacement
@@ -1006,6 +963,9 @@ a) les exigences applicables aux vins AOC Genève soient respectées;
 b) la totalité de la production provienne de l'aire géographique considérée.
 3 Les vignes sises sur territoire français qui ne figurent pas dans la zone de production définie à l'article 57A, lettre b, peuvent prétendre à l'AOC Genève jusqu'au millésime 2013 inclus,
 sous réserve qu'elles aient bénéficié antérieurement et légalement d'une appellation d'origine suisse et respectent les exigences y relatives.(2)
+Modification du 24 juillet 2013
+
+4 Jusqu'au 31 décembre 2014, le rendement autorisé des vins mousseux de cépages blancs au sens de l'article 61, chiffre 2, lettre a, est limité à 104 hl/hectare. (4)
 
 RSG
 
@@ -1030,11 +990,14 @@ Entrée en vigueur
 01.08.2010
 
 03.09.2012
+24.07.2013
 
 03.09.2012
+31.07.2013
 
 Modifications :
 1. n. : 4/4, 5/5, 6/4, 7/3; n.t. : 4/1
 2. n. : 4°cons., 57A, 57B, 58/4, 59/5, 61A, 111/3;
 n.t. : 10/1, 10/4, 57, 58/1, 59/1
 3. n.t. : rectification selon 7C/1, B 2 05 (5/1c)
+4. n. : 111/4
