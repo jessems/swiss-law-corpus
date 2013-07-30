@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 05.01"
 title: "Règlement d’application de la loi sur l'inspection et les relations du travail"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/174498/fr"
+version: "2013-07-31"
+source: "https://www.lexfind.ch/tolv/174500/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31332"
 format: "pdf"
 ---
@@ -165,9 +165,9 @@ Art. 21 Travail à domicile
 4 Les décisions prises par l'office en application de la loi fédérale sur le travail à domicile peuvent faire l'objet d'un recours à la chambre administrative de la Cour de justice
 
 (14), dans
+
 les 30 jours à partir de leur notification.
-5 Les décisions prises par la chambre administrative de la Cour de justice (14) en dernière instance cantonale peuvent être déférées à la Commission de recours DFE, conformément à
-l'article 16 LTrD.
+5 (16)
 6 Les litiges relevant du contrat de travail, au sens de l'article 343 CO, sont soumis à la juridiction compétente.
 Art. 22 Sécurité d'installations et d'appareils techniques
 1 Dans le cadre de ses observations, l'office notifie au secrétariat d'Etat à l'économie (ci-après : seco) et aux organes de contrôle compétents, au sens de l'article 12, alinéas 1 et 2, de
@@ -236,22 +236,22 @@ tout document nécessaire à l'exécution de l'enquête.
 3 L'autorité compétente, au sens de l'article 360b, alinéa 5, CO, est la chambre des relations collectives de travail.
 Art. 39(1) Compétences de la commission des mesures d'accompagnement
 1 La commission des mesures d'accompagnement instituée par l'article 23B du règlement d'exécution de la loi sur le service de l'emploi et la location de services, du 14 décembre
-1992, (ci-après : la commission) instruit les plaintes ou questions qui lui sont transmises par le conseil de surveillance.
-2 Le conseil de surveillance peut également déléguer à la commission la compétence de chercher un accord avec les employeurs concernés, conformément à l'article 360 b, alinéa 3,
+1992 (ci-après : la commission), instruit les plaintes ou questions qui lui sont transmises par le conseil de surveillance.
+2 Le conseil de surveillance peut également déléguer à la commission la compétence de chercher un accord avec les employeurs concernés, conformément à l'article 360b, alinéa 3,
 CO.
-3 Si un accord paraît d'emblée exclu ou si la tentative d'accord échoue avant l'écoulement du délai de deux mois, la commission en informe le conseil de surveillance, afin qu'il prenne
-des mesures immédiates.
+3 Si un accord paraît d'emblée exclu ou si la tentative d'accord échoue avant l'écoulement du délai de 2 mois, la commission en informe le conseil de surveillance, afin qu'il prenne des
+mesures immédiates.
 
 Section 2 Conditions de travail et prestations sociales en usage
 Art. 40 Attestation du respect des usages
-1 La durée de validité de l'attestation délivrée par l'office est de trois mois, sous réserve de dispositions légales ou règlementaires prévoyant une durée inférieure. (7)
+1 La durée de validité de l'attestation délivrée par l'office est de 3 mois, sous réserve de dispositions légales ou réglementaires prévoyant une durée inférieure. (7)
 2 L'office peut exonérer certaines entreprises de l'obligation de signer un engagement à respecter les usages, notamment lorsque, à la connaissance de l'office, elles sont liées par une
 convention collective de travail en vigueur à Genève et en respectent les conditions.
 3 Ces entreprises peuvent néanmoins faire l'objet de contrôles en tout temps par les organes compétents.
 Art. 41 Contrôle du respect des usages
 1 L'office effectue un premier contrôle au moment de la signature de l'engagement à respecter les usages. Par la suite, il effectue des contrôles réguliers.
 2 Dans les secteurs couverts par une convention collective étendue, l'office effectue un premier contrôle au moment de la signature de l'engagement à respecter les usages. Il effectue
-au moins un deuxième contrôle dans les douze mois qui suivent. En cas d'accord entre le département et la commission paritaire concernée, ce contrôle et les contrôles ultérieurs sont
+au moins un deuxième contrôle dans les 12 mois qui suivent. En cas d'accord entre le département et la commission paritaire concernée, ce contrôle et les contrôles ultérieurs sont
 effectués par cette dernière sur la base d'un contrat de prestation.
 3 Le contrat de prestation précise notamment le type, la fréquence et les modalités de contrôle ainsi que l'indemnisation prévue.
 Art. 42 Etendue du contrôle
@@ -267,8 +267,8 @@ f) les décomptes de cotisations sociales.
 4 L'office refuse de délivrer l'attestation à l'employeur qui ne fournit pas les pièces dans le délai imparti. (8)
 5 L'office, agissant dans le cadre des contrôles qui relèvent de sa compétence, ou sur requête motivée de la commission paritaire compétente, peut au surplus consulter ou se faire
 remettre toute autre pièce utile, notamment :
-
 a) les documents comptables, tels que le grand livre, les livres annexes, le rapport de l'organe de révision, les bilans signés ainsi que toute pièce probante permettant d'en vérifier
+
 l'exactitude;
 b) les contrats d'assurance;
 c) les déclarations de sinistre. (8)
@@ -352,8 +352,8 @@ travailleurs détachés ainsi que toute pièce probante permettant d'en vérifie
 2 Les compétences respectives des organes de contrôle sont réglées par l'article 42, alinéas 3 et 4.
 
 Chapitre IVA(8) Lutte contre le travail au noir
-
 Art. 56A(8) Exécution des contrôles
+
 Les employeurs, travailleurs et indépendants faisant l'objet d'un contrôle doivent tenir à disposition des personnes qui effectuent les contrôles ou leur fournir, sur demande, tous
 renseignements et toutes pièces utiles à la vérification du respect de leurs obligations.
 2 Par pièces utiles, il faut entendre notamment :
@@ -462,246 +462,153 @@ m2
 
 F
 
-0
-
-à
+0 à
 
 200
 
 80
 
-201
-
-à
+201 à
 
 400
 
 90
 
-401
-
-à
+401 à
 
 800
 
 100
 
-801
-
-à
+801 à
 
 1 200
 
 120
 
-1 201
-
-à
+1 201 à
 
 1 600
 
 140
 
-1 601
-
-à
+1 601 à
 
 2 000
 
 160
 
-2 001
-
-à
+2 001 à
 
 2 400
 
 180
 
-2 401
-
-à
+2 401 à
 
 2 800
 
 200
 
-2 801
-
-à
+2 801 à
 
 3 200
 
 220
 
-3 201
-
-à
+3 201 à
 
 3 600
 
 240
 
-3 601
-
-à
+3 601 à
 
 4 000
 
 260
 
-4 001
-
-à
+4 001 à
 
 4 500
 
 300
 
-4 501
-
-à
+4 501 à
 
 5 200
 
 340
 
-5 201
-
-à
+5 201 à
 
 6 000
 
 380
 
-6 001
-
-à
+6 001 à
 
 6 800
 
 420
 
-6 801
-
-à
+6 801 à
 
 7 600
 
 460
 
-7 601
-
-à
+7 601 à
 
 8 400
 
 500
 
-8 401
-
-à
+8 401 à
 
 9 200
 
 540
 
-9 201
-
-à
-
-10 000
+9 201 à 10 000
 
 580
 
-10 001
-
-à
-
-11 000
+10 001 à 11 000
 
 620
 
-11 001
-
-à
-
-12 000
+11 001 à 12 000
 
 660
 
-12 001
-
-à
-
-13 500
+12 001 à 13 500
 
 710
 
-13 501
-
-à
-
-15 500
+13 501 à 15 500
 
 760
 
-15 501
-
-à
-
-17 000
+15 501 à 17 000
 
 810
 
-17 001
-
-à
-
-19 000
+17 001 à 19 000
 
 860
 
-19 001
-
-à
-
-21 000
+19 001 à 21 000
 
 910
 
-21 001
-
-à
-
-23 000
+21 001 à 23 000
 
 960
 
-23 001
-
-à
-
-25 000
-
-1 000
-
-25 001
-
-à
-
-27 000
-
-1 100
-
-27 001
-
-à
-
-32 000
-
-1 200
-
+23 001 à 25 000 1 000
+25 001 à 27 000 1 100
+27 001 à 32 000 1 200
 dès 32 001
 
 1 300
@@ -722,15 +629,11 @@ F
 
 1 à
 
-20
-
-20
+20 20
 
 21 à
 
-50
-
-40
+50 40
 
 51 à
 
@@ -746,21 +649,15 @@ F
 
 501 à
 
-1 000
-
-120
+1 000 120
 
 1 001 à
 
-2 000
-
-210
+2 000 210
 
 2 001 à
 
-3 000
-
-360
+3 000 360
 
 plus 190 F par tranche de 1 000 heures jusqu'à concurrence d'un maximum de 1 300 F.
 Art. 69(7) Relations du travail
@@ -871,6 +768,7 @@ Entrée en vigueur
 07.12.2010
 01.01.2011
 03.09.2012
+24.07.2013
 
 11.11.2008
 30.07.2009
@@ -879,6 +777,7 @@ Entrée en vigueur
 16.12.2010
 01.01.2011
 03.09.2012
+31.07.2013
 
 Modifications :
 1. n.t. : 38/1a, 39
@@ -898,3 +797,4 @@ a. : 23, 24, 25, 67/4
 13. a. : 10/5, chap. III (d. : chap. IIIA >> chap. III), 29, 30, 31, 32, 33, 34, 35, 70
 14. n.t. : rectification selon 7C/1, B 2 05 (21/4, 21/5)
 15. n.t. : rectification selon 7C/1, B 2 05 (12/1, 12/2, 14/1a, 14/2, 52/b)
+16. a. : 21/5
