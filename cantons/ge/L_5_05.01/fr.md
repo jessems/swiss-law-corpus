@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.01"
 title: "Règlement d’application de la loi sur les constructions et les installations diverses"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/176289/fr"
+version: "2013-07-31"
+source: "https://www.lexfind.ch/tolv/176291/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31498"
 format: "pdf"
 ---
@@ -34,7 +34,7 @@ f) les installations de stockage d’hydrocarbures et liquides assimilés.(67)
 Art. 1A(21) Constructions et installations d’importance secondaire
 1 Sont notamment réputés d’importance secondaire, au sens des articles 2, alinéa 3, et 6, alinéa 1, de la loi sur les
 
-constructions et les installations diverses, du 14 avril 1988 (ci-après : la loi) : (39)
+constructions et les installations diverses, du 14 avril 1988 (ci-après : la loi) :(39)
 a) les murs, clôtures, portails, poulaillers, clapiers, serres;
 b) les constructions dites de peu d’importance, au sens de l’article 3, alinéa 4, du présent règlement;
 c) les places de stationnement;
@@ -46,8 +46,8 @@ g) la démolition d’une construction ou d’une installation d’importance se
 h) les petits bâtiments n’excédant pas 1000 m3 destinés à l’usage personnel du constructeur.
 2 S’il apparaît toutefois, lors de l’examen de la demande ou pendant l’exécution des travaux, que le requérant ne maîtrise
 
-pas suffisamment la conception ou la réalisation de l’ouvrage, le département peut exiger en tout temps le concours d’un
-mandataire professionnellement qualifié.
+pas suffisamment la conception ou la réalisation de l’ouvrage, le département de l’urbanisme (ci-après : département) peut
+exiger en tout temps le concours d’un mandataire professionnellement qualifié.(111)
 Art. 2 Reconstructions et transformations importantes
 Sont réputés reconstructions et transformations importantes tous les travaux intéressant le gros oeuvre, tels que
 l’adjonction d’un nouvel étage, le changement des niveaux des poutraisons et le remplacement ou la modification d’une
@@ -86,8 +86,8 @@ dont l’exploitation est, par genre ou par nature, propre à créer des dégrad
 nuisances qui ne sont pas tolérables pour le voisinage, notamment en raison de la proximité d’habitations.(39)
 2 Tout changement dans le type d’exploitation d’un établissement public, sans modification de sa destination, est également
 soumis à l’article 14, lettre a, de la loi s’il peut en résulter une aggravation des nuisances ou des dégradations visées à
-l’alinéa 1.(39)
 
+l’alinéa 1.(39)
 3 Par établissements publics, il faut entendre des locaux accessibles au public.
 Art. 5 Matériaux de construction
 1 Sont considérés comme matériaux de construction tous les matériaux utilisés pour la fabrication d’éléments de
@@ -162,6 +162,7 @@ dérogation à ce calcul, selon les dispositions du règlement relatif aux place
 juillet 2008 (2 ex.);(98)
 
 l) pour les constructions et les installations visées par l'article 15A, alinéa 3, de la loi d'application de la loi fédérale sur la
+
 protection de l'environnement, du 2 octobre 1997, une attestation substances dangereuses, en 2 exemplaires.(108)
 
 3 Les alinéas 1 et 2 sont applicables, par analogie, à la demande de renseignement. Sont réservées les pièces
@@ -173,12 +174,11 @@ Art. 8(21)
 Art. 9 Demande définitive(21)
 1 La demande définitive doit être adressée au département sur formule officielle, en 5 exemplaires. Dans le but d'accélérer
 l'instruction d'une demande impliquant le recueil de nombreux préavis, le département peut solliciter autant d'exemplaires
-supplémentaires qu'il est nécessaire.(81)
 
+supplémentaires qu'il est nécessaire.(81)
 2 Il y a lieu de joindre les plans et documents suivants :
 
 a) plan d'ensemble de la construction projetée, lequel peut être obtenu soit sur le guichet cartographique du système
-
 d'information du territoire genevois – SITG, soit auprès d'un ingénieur-géomètre officiel (5 ex.);(108)
 b) plan cadastral conforme aux alinéas 2 et 4 de l'article 7 de l'ordonnance fédérale sur la mensuration officielle, du 18
 novembre 1992, obtenu soit sur le guichet cartographique du système d'information du territoire genevois – SITG, soit
@@ -266,11 +266,10 @@ x) pour les constructions et installations consommant de l'énergie, le formulai
 
 annexes;(103)
 y) pour les constructions et installations faisant l'objet d'un concept énergétique au sens de la loi sur l'énergie, du 18
-
 septembre 1986, le concept énergétique;(103)
 z) pour les constructions des entreprises visées par l'article 9 du règlement sur la protection de l'environnement des
-entreprises, du 7 décembre 2010, le formulaire d'auto-évaluation;(106)
 
+entreprises, du 7 décembre 2010, le formulaire d'auto-évaluation;(106)
 aa) pour les constructions et les installations visées par l'article 15A, alinéa 3, de la loi d'application de la loi fédérale sur
 la protection de l'environnement, du 2 octobre 1997, une attestation substances dangereuses, en 2
 exemplaires.(108)
@@ -280,15 +279,12 @@ exemplaires.(108)
 constructions voisines, pour permettre d’apprécier l’intégration du projet dans son contexte.(56)
 4 Pour les établissements dont les constructions et les installations sont soumises à la loi fédérale sur le travail dans
 l’industrie, l’artisanat et le commerce, du 13 mars 1964, ou à la loi fédérale sur l’assurance-accidents, du 20 mars 1981, une
-série complète des documents et plans énumérés à l’alinéa 2 doit porter le visa d’approbation de l’office cantonal de
-l’inspection et des relations du travail (département de l’économie, de l’emploi et des affaires extérieures).(56)
+série complète des documents et plans énumérés à l’alinéa 2, lettres f, k, l et o, doit porter le visa d’examen de l’office
+cantonal de l’inspection et des relations du travail (département de la solidarité et de l’emploi).(111)
 5 Qu'il y ait ou non obligation de construire un abri de protection civile au sens de la législation fédérale, les plans des soussols ou, si la construction n'en comporte pas, ceux du rez-de-chaussée joints à la demande doivent porter le visa
 d'approbation accordé par l’office cantonal de la protection de la population et des affaires militaires.(109)
 
-6 Pour les constructions destinées au logement des travailleurs saisonniers, une série complète des documents et plans
-
-énumérés à l’alinéa 2 doit porter le visa d’approbation accordé par le service du logement (département de l’intérieur, de
-l’agriculture et de l’environnement).(56)
+6 (111)
 
 7 Pour les constructions profondes, à plusieurs étages en sous-sol ou pénétrant de plus de 4 mètres en dessous du niveau
 naturel du terrain, il est exigé un rapport géotechnique précisant :
@@ -419,14 +415,14 @@ désignation.(29)
 4 Toutes les demandes d’autorisation et tous les plans qui y sont joints doivent être datés et signés par le propriétaire de
 
 l’immeuble intéressé ou par un mandataire professionnellement qualifié, conformément à l’article 2, alinéa 3, de la loi.(21)
-Art. 12(18) Servitudes
+Art. 12(111) Servitudes
 Les servitudes de distances et vues droites doivent être énoncées, en principe, dans la forme suivante : « Il est constitué sur
 la parcelle n° ..... (fonds servant) au profit de la parcelle n° ..... (fonds dominant) et au profit de l’Etat de Genève une
 servitude de distance et vue droite. Cette servitude, qui s’exerce sur la zone figurée par ..... au plan ci-annexé, comporte
 l’interdiction de toute construction dans les limites de cette zone, étant entendu qu’en cas de construction à édifier dans
-l’avenir sur la parcelle n° .... (fonds servant) la limite de la zone grevée doit être considérée comme limite de parcelle pour le
-calcul des distances et vues droites exigées par la loi sur les constructions. Cette servitude ne peut être modifiée ou radiée
-sans l’accord du département de l’aménagement, de l’équipement et du logement. » (Voir croquis n° IX).
+l’avenir sur la parcelle n° ..... (fonds servant) la limite de la zone grevée doit être considérée comme limite de parcelle pour
+le calcul des distances et vues droites exigées par la loi sur les constructions. Cette servitude ne peut être modifiée ou radiée
+sans l’accord du département. » (Voir croquis n° IX).
 Art. 13 Enregistrement des demandes
 1 Les demandes ne sont valablement déposées et, partant, l’autorité saisie, que si les prescriptions concernant les
 
@@ -449,24 +445,28 @@ L’exercice de la faculté prévue aux alinéas 4 et 5 de l’article 13 a pour
 réception des documents ou informations complémentaires requis.
 Art. 16 Préavis
 1 Le département sollicite le préavis des autres départements pour les objets entrant dans leurs compétences et
-notamment :(11)
 
-a) du département de l’action sociale et de la santé(62) pour l’aménagement des cliniques, hôpitaux, pensions et
-logements médico-sociaux pour personnes âgées, des pharmacies et drogueries et des locaux destinés à la
-préparation, à la détention ou à la vente de denrées alimentaires;(18)
-
-b) du département de justice, police et sécurité pour tout ce qui a trait aux établissements publics tels que cafés, tearooms, restaurants, pensions, hôtels et salles de spectacles, ainsi que pour les constructions qui peuvent créer un
-danger ou une gêne pour la circulation;
-c) du département de l’intérieur, de l’agriculture et de l’environnement, pour les constructions soumises à l’application
-des prescriptions de protection civile, pour les installations de stockage d’hydrocarbures et liquides assimilés ainsi que
-pour les installations stationnaires visées par le règlement transitoire sur la protection contre le rayonnement non
-ionisant;(77)
-d) du département de l’instruction publique pour l’aménagement de bâtiments et de locaux d’enseignement;
-e) du département chargé des affaires militaires pour l'aménagement des stands de tir;(109)
-
-f) du département de l’économie, de l’emploi et des affaires extérieures pour tout projet de construction en zone
-industrielle, notamment quant à la nature des activités admissibles dans cette zone.(57)
-
+notamment :
+a) du département des affaires régionales, de l’économie et de la santé pour :
+1° l’aménagement des cliniques et hôpitaux, des pharmacies et drogueries ainsi que des locaux destinés à la
+préparation, à la détention ou à la vente de denrées alimentaires,
+2° tout ce qui a trait aux établissements publics tels que cafés, tea-rooms, restaurants, pensions, hôtels et salles
+de spectacles,
+3° tout projet de construction en zone industrielle, notamment quant à la nature des activités admissibles dans
+cette zone;
+b) du département de la solidarité et de l’emploi pour l’aménagement des pensions et logements médico-sociaux pour
+personnes âgées;
+c) du département de l’intérieur, de la mobilité et de l’environnement pour :
+1° les installations de stockage d’hydrocarbures et liquides assimilés ainsi que pour les installations stationnaires
+visées par le règlement sur la protection contre le rayonnement non ionisant des installations stationnaires, du 29
+septembre 1999,
+2° les constructions qui peuvent créer un danger ou une gêne pour la circulation;
+d) du département de l’instruction publique, de la culture et du sport pour :
+1° tout ce qui a trait aux bâtiments ou locaux scolaires pour l'instruction publique et à leurs prolongements
+extérieurs, quelle que soit la nature du projet envisagé,
+2° l'aménagement de bâtiments ou de locaux accueillant des élèves de l'enseignement spécialisé du secteur public;
+e) du département de la sécurité pour les constructions soumises à l’application des prescriptions de protection civile
+ainsi que pour l’aménagement des stands de tir.(111)
 2 Les communes intéressées sont également appelées à donner leur préavis. Celui-ci doit être transmis au département
 dans les 8 jours qui suivent la réception de la demande. Le silence de la commune vaut approbation sans réserve.
 3 Le cas échéant, le département communique aux communes les raisons pour lesquelles il n’est pas donné suite à leur
@@ -524,11 +524,11 @@ conformément aux dispositions de la loi pour chaque zone et le gabarit de toitu
 I, II et III).
 2 En 5e zone, le gabarit est mesuré du niveau indiqué à l'article 20 et jusque au-dessus :
 a) de la faîtière pour les faces-pignons;
+
 b) de la sablière ou du berceau pour les autres faces;
 c) de la dalle brute de couverture du dernier étage lorsqu'il s'agit d'un toit plat.
 Toutefois, lorsque des lucarnes sont ouvertes dans la toiture, la hauteur du gabarit se mesure jusque au-dessus de celles-ci.
 Art. 22 Constructions d’angle
-
 Le gabarit des constructions d’angle est figuré au croquis n° VIII.
 Art. 23 Constructions sur plusieurs rues
 1 La hauteur du gabarit des constructions dont les façades, sans être à angle de rues, bordent des rues d’une largeur
@@ -607,11 +607,10 @@ plan de la façade.
 2 La surface de projection du jour doit être entièrement inscrite dans la base du parallélépipède; la dimension horizontale de
 cette base doit mesurer au minimum 4 m.
 3 La dimension du champ, mesurée perpendiculairement à la façade, est calculée comme la distance entre constructions et
-lui est donc égale.
 
+lui est donc égale.
 Art. 31 Nombre d’occupants
 1 La surface de plancher mise à disposition de tout occupant d’une maison destinée à l’habitation est présumée égale à 20
-
 m2.
 2 Pour les bâtiments et locaux de travail, cette surface de plancher est égale à 10 m2.
 
@@ -691,10 +690,11 @@ Art. 37(104) Attestations de conformité
 
 ci.
 2 Le département peut accepter des attestations partielles pour des parties de constructions ou d’installations achevées.
+
 3 Les constructions ou installations ouvertes au public, mais qui n’atteignent pas les seuils fixés à l’article 38 du présent
 règlement, sont soumises à la procédure de l’article 7, alinéa 1, de la loi.
-Art. 38(104) Permis d’occuper ou d’utiliser
 
+Art. 38(104) Permis d’occuper ou d’utiliser
 1 Sont notamment considérés comme constructions ou installations ouvertes à un large public, au sens de l’article 7, alinéa
 4, de la loi :
 a) les établissements publics, tels que cafés, restaurants, musées, salles de spectacle et de divertissement publics,
@@ -731,8 +731,9 @@ Art. 41 Constructions à proximité des bois
 
 Toutefois, cette distance peut être réduite jusqu’à 10 m si les installations de chauffage sont conçues de façon à éviter tout
 dégagement d’étincelles.
-2 Le département peut autoriser, dans la zone des bois et forêts, de petites constructions provisoires. Toutefois, dans l’aire
-forestière, l’accord du département de l’intérieur, de l’agriculture et de l’environnement est nécessaire.
+2 Le département peut autoriser, dans la zone des bois et forêts, les constructions prévues par la loi sur les forêts, du 20
+mai 1999. Toutefois, dans l'aire forestière, le préavis de l'inspecteur des forêts, du département de l'intérieur, de la mobilité
+et de l'environnement, est nécessaire.(111)
 Art. 42 Alignements
 
 Loi sur les eaux
@@ -771,11 +772,11 @@ Chapitre V Dispositions applicables dans toutes les zones
 Section 1 Dispositions extérieures et de sécurité
 Art. 46(39) Champ d’application
 En application des articles 120 et 121 de la loi, le département peut exiger, si les conditions de sécurité ou de salubrité le
+
 requièrent, qu’une construction ou une installation soit rendue conforme à l’une ou l’autre des dispositions du présent
 chapitre, quelle que soit la date de leur établissement.
 Art. 46A(33) Murs en attente
 1 Les murs en attente ne sont autorisés le long des limites de propriété que si l’angle formé avec la façade principale n’est
-
 pas inférieur à 80° ou supérieur à 100°.
 2 Les murs en attente doivent être convenablement traités.(11)
 
@@ -811,7 +812,9 @@ Art. 49(7) Barres de retenue
 installe :
 a) à proximité immédiate du chéneau, des barres de retenue continues, protégées contre la rouille, dont l’arête
 supérieure doit être distante d’au moins 14 cm de la surface du toit. Les barres doivent avoir un diamètre minimum de
-3/8pouce. Les barres à neige sont également admises comme barres de retenue;
+3/ pouce. Les barres à neige sont également admises comme barres de retenue;
+8
+
 b) en des points appropriés de solides crochets de service de 8 × 25 mm de section au moins, protégés contre la
 rouille, ou des dispositifs semblables auxquels il est possible de fixer des échelles de couvreur ou d’amarrer des cordes
 de sécurité.
@@ -886,7 +889,6 @@ Constructions existantes
 2 Les embrasures en façade (vitrages, cadres de fenêtres, caissons de stores, etc.) donnant sur des locaux chauffés des
 
 constructions existantes doivent être adaptées de manière à offrir un coefficient de transmission thermique k ≤ 3.0 W/m2 ·K
-
 dans un délai de 20 ans dès l’entrée en vigueur de la présente disposition.(69)
 Etanchéité
 
@@ -931,12 +933,14 @@ Art. 62(86) Locaux pour conteneurs et emplacements pour la levée
 1 Les immeubles doivent comporter des locaux à conteneurs. Leurs dimensions doivent permettre un stockage et un tri
 
 sélectif des déchets ménagers adaptés à la taille de l'immeuble et au mode de collecte des déchets choisi par la commune.
-Les communes établissent des directives en accord avec le département de l'intérieur, de l'agriculture et de l'environnement.
+
+Les communes établissent des directives en accord avec le département de l’intérieur, de la mobilité et de
+l’environnement.(111)
+
 2 Lors de la transformation d'un immeuble non doté d'un local à conteneurs, le département peut exiger la création d'un tel
 local lorsque les circonstances le permettent.
 3 Les locaux ainsi que leurs gaines de ventilation doivent avoir une résistance au feu F60 avec porte T30 à fermeture
 automatique.
-
 4 Les locaux doivent être facilement accessibles et exempts de toute marche ou autres obstacles pouvant gêner la
 
 manœuvre des conteneurs. En particulier, toutes les portes situées sur le passage des conteneurs entre le local et la voie
@@ -946,10 +950,11 @@ publique doivent avoir 1 m de passage libre au moins et les couloirs 1,20 m.
 emplacements extérieurs sont aménagés en étroite concertation avec les services de voirie communaux, de manière par
 exemple à ce que les conteneurs ne soient pas exposés aux intempéries et ne soient pas trop visibles depuis le domaine
 public.
-Art. 62A(86) Emplacements extérieurs pour le tri sélectif en cas de transformation ou de réalisation d'ensembles
+Art. 62A(111) Emplacements extérieurs pour le tri sélectif en cas de transformation ou de réalisation
+d'ensembles
 Dans les cas de transformation d'un immeuble non doté d'un local à conteneurs ou lors d'un projet prévoyant la réalisation
 de plusieurs immeubles ou villas, le département peut exiger, sur préavis de la commune et conformément à ses directives
-établies en accord avec le département de l'intérieur, de l'agriculture et de l'environnement, un emplacement extérieur équipé
+établies en accord avec le département de l’intérieur, de la mobilité et de l’environnement, un emplacement extérieur équipé
 des installations permettant le tri sélectif des déchets. Les emplacements extérieurs sont aménagés en étroite concertation
 avec les services de voirie communaux, de manière par exemple à ce que les installations ne soient pas exposées aux
 intempéries et ne soient pas trop visibles depuis le domaine public.
@@ -998,6 +1003,7 @@ prescriptions figurant dans la recommandation SIA 384/2.(41)
 Art. 78(74)
 
 Section 8 Installations de gaz
+
 Art. 79(17) Distribution
 Le gaz doit être distribué, en règle générale, dans toutes les cuisines des grandes maisons destinées à l’habitation et, partout
 où le réseau d’adduction le permet, des petites maisons destinées à l’habitation.
@@ -1005,7 +1011,6 @@ Art. 80(74) Conformité des installations
 Les exigences imposées aux installations de gaz, au montage d’appareils, aux branchements d’immeubles, ainsi qu’aux
 chaufferies sont régies par les directives de la Société suisse de l’industrie du gaz et des eaux (SSIGE), respectivement par
 celles de la Commission fédérale de sécurité au travail (CFST), première et deuxième partie.
-
 [Art. 81, 82, 83, 84, 85, 86, 87](74)
 Art. 88 Installateurs-concessionnaires
 1 Seules ont le droit d’établir, de transformer ou de réparer une installation de gaz les personnes agréées en qualité
@@ -1067,11 +1072,11 @@ industriels de Genève, doivent être déposés dans un coffret à porte métall
 agréée par les Services industriels de Genève, situé à proximité immédiate de l’entrée principale de l’immeuble avec
 inscription « Feu ». Le coffret doit également contenir les clefs d’un type autre que le type « Services industriels », dûment
 étiquetées, des accès aux étages en sous-sol, aux caves et aux combles.
+
 2 Le présent article n’est pas applicable aux villas.
 [Art. 99, 100, 101, 102, 103](74)
 Art. 104(74) Extincteurs
 La pose d’extincteurs peut être exigée dans tous les bâtiments ou locaux offrant un danger d’incendie.
-
 Art. 105(74)
 Art. 105A(24) Accès aux immeubles et aux locaux de service
 1 Les accès aux immeubles, aux locaux contenant les installations électriques générales, aux transformateurs, aux groupes
@@ -1140,6 +1145,7 @@ Art. 106(56)
 [Art. 107, 108, 109, 110, 111, 112, 113, 114](74)
 
 Section 13 Salubrité
+
 Art. 115 Vides d’étages
 1 Les vides d'étage sont régis par les articles 49, 77 et 102 de la loi.(88)
 
@@ -1148,7 +1154,6 @@ Art. 115 Vides d’étages
 
 l'alinéa 1. Toutefois, dans des cas exceptionnels, le département peut autoriser pour des locaux existants des vides d'étage
 de 2,20 m. Demeurent réservées les dispositions en matière de législation sur le travail.(88)
-
 Art. 116(17) Locaux à ventiler
 Doivent être ventilés :
 a) les locaux de travail dépourvus de fenêtres ouvrant directement sur l’extérieur et ceux dans lesquels se dégagent
@@ -1218,6 +1223,7 @@ jouissant d’un jour direct sur l’extérieur.
 leur surface n’excède pas 3 m2, y compris les encombrements.
 Art. 127 W.-C.
 Tous les W.-C. doivent être munis d’un éclairage artificiel.
+
 Art. 128 Eclairage des locaux de travail
 1 Tout local de travail doit être pourvu, d’une part, de jours directs sur l’extérieur dont la surface, mesurée verticalement, ne
 doit en aucun cas être inférieure à 1 m2 et au dixième de la surface du plancher et, d’autre part, d’un éclairage artificiel
@@ -1292,13 +1298,13 @@ W.-C.
 
 b) être pourvus de W.-C. séparés pour hommes et femmes et d’urinoirs en nombre suffisant; il doit y avoir au
 minimum 2 W.-C. pour femmes, 1 W.-C. pour hommes et 3 urinoirs.
+
 [Art. 145, 146, 147, 148, 149, 150](74)
 Art. 151 Aération
 Les établissements, en particulier les salles de spectacle ou de réunion, les salles de cinéma, les cabines de projection, les
 locaux des accumulateurs et tous les locaux dans lesquels se dégagent de la chaleur ou des vapeurs, doivent être ventilés.
 Art. 152(11)
 Art. 153(74)
-
 Art. 154(74) Escaliers
 Tous les escaliers destinés à la circulation du public doivent être munis d’une main courante au moins de chaque côté.
 Art. 155(74) Décors et tentures
@@ -1353,6 +1359,7 @@ c) ateliers de réparation;
 Art. 182(11)
 Art. 183 Remises et granges
 Les locaux tels que remises, fenières ou granges ne peuvent servir de garage pour les autos, les tracteurs ou les motos.
+
 Art. 184(97) Ventilation
 1 La teneur en monoxyde de carbone ne doit pas dépasser les valeurs moyenne (VME) et limite (VLE) d'exposition fixées
 par la SUVA.
@@ -1420,6 +1427,7 @@ c) les installations annexes s’y rapportant.
 à celle, considérée comme principale, d’une autre construction, lorsque seuls les usagers de cette dernière peuvent accéder
 à la station du fait de son aménagement.
 Art. 212 Exigences générales
+
 1 La construction ou la transformation d’une station le long de toute voie publique est subordonnée aux conditions
 
 suivantes :
@@ -1431,11 +1439,10 @@ inférieur à 5;
 c) le nombre minimum de places d’attente est augmenté de 15 au moins, s’il est adjoint à la station une installation de
 lavage automatique;
 d) si des places de stationnement existant sur le domaine public sont supprimées du fait de la construction de la
-
 station, elles doivent être remplacées sur le domaine privé pour l’usage public.
 2 Le département peut déroger à la présente disposition s’il ne s’agit pas d’une route appartenant à l’une des catégories
-
 mentionnées aux articles 213 à 215 et pour autant que la dérogation soit compatible avec les exigences de la circulation.
+
 Art. 213 Routes nationales
 1 La loi fédérale sur les routes nationales, du 8 mars 1960, et ses dispositions d’application demeurent réservées en ce qui
 concerne la construction et la transformation d’une station sise le long d’une route nationale.
@@ -3084,3 +3091,10 @@ a. : 7/2c, 9/2c, 10/2c, 10B/2c
 03.06.2013
 
 03.06.2013
+
+111. n.t. : 1A/2, 9/4, 12, 16/1, 41/2, 62/1, 62A;
+a. : 9/6
+
+24.07.2013
+
+31.07.2013
