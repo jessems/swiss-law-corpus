@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.100"
 title: "Règlement provisoire d'exécution de la loi de santé"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/60484/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60487/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11445"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ provisoire d'exécution de la loi de santé
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé, du 6 février 19951);
@@ -31,18 +31,12 @@ CHAPITRE PREMIER
 
 Organisation
 Départements:
-a) de la santé et
-des affaires
-sociales
+a) des finances et
+de la santé
 
-2)
-
-1
-
-Article premier
-Le Département de la santé et des affaires sociales (ciaprès: le département) est chargé de l'application de la loi de santé, du 6
-3)
-février 1995 , et de ses dispositions d'exécution.
+Article premier2) 1Le Département des finances et de la santé (ci-après: le
+département) est chargé de l'application de la loi de santé, du 6 février 19953),
+et de ses dispositions d'exécution.
 2
 
 Il planifie, coordonne et met en oeuvre la politique sanitaire du canton.
@@ -67,27 +61,26 @@ g) pour exploiter une pharmacie ou une droguerie (art. 109, al. 3)
 
 Il est l'autorité compétente pour délier du secret professionnel les personnes
 qui y sont tenues (art. 63).
-b) de l'éducation,
-de la culture et
-des sports
+b) de l'éducation et Article 1a4)
+de la famille
+compétente
 
-4)
-
-Article 1a Le Département de l'éducation, de la culture et des sports est
-l'autorité compétente pour délivrer l'autorisation requise pour tout
-établissement préparant à une profession du domaine de la santé (art. 76).
+Le Département de l'éducation et de la famille est l'autorité
+pour délivrer l'autorisation requise pour tout établissement
+préparant à une profession du domaine de la santé (art. 76).
 o
 
-FO 1996 N 10
+FO 2010 N
 1)
 RSN 800.1
 2)
-Teneur selon A du 28 août 2002 (FO 2002 N° 65) et A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 28 août 2002 (FO 2002 N° 65). Dans tout le texte, la désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+er
+31), avec effet au 1 août 2013.
 3)
 RSN 800.1
-4)
-Introduit par A du 28 août 2002 (FO 2002 N° 65) et modifié par A du 24 mai 2006 (FO 2006
-N° 39)
 
 1
 
@@ -117,7 +110,7 @@ b) de la formation
 professionnelle
 
 Art. 2a6) 1Le service de la formation professionnelle est l'organe d'exécution
-du Département de l'éducation, de la culture et des sports.
+du Département de l'éducation et de la famille.
 2
 
 Il accomplit les tâches que lui confient la loi et les règlements. Il est chargé de
@@ -162,29 +155,25 @@ nécessaires et procède à toutes investigations utiles.
 
 Si la conciliation n'aboutit pas, l'autorité transmet le dossier au département
 avec son préavis.
-CHAPITRE 2
 
-Obligation de se soumettre à un traitement
-
+4)
 5)
 6)
 
 2
 
+Introduit par A du 28 août 2002 (FO 2002 N° 65)
 Teneur selon A du 28 août 2002 (FO 2002 N° 65) et A du 24 mai 2006 (FO 2006 N° 39)
-Introduit par A du 28 août 2002 (FO 2002 N° 65) et modifié par A du 24 mai 2006 (FO 2006
-N° 39)
+Introduit par A du 28 août 2002 (FO 2002 N° 65)
 
 800.100
+CHAPITRE 2
+
+Obligation de se soumettre à un traitement
 Affections
 mentales
 
-7)
-
-1
-
-Art. 5
-Le traitement et la surveillance des personnes atteintes d'affections
+Art. 57) 1Le traitement et la surveillance des personnes atteintes d'affections
 mentales sont régis par le règlement concernant la protection des patients
 hospitalisés en milieu psychiatrique (RPP), du 19 mai 20048).
 2
@@ -210,17 +199,17 @@ Art. 1011)
 CHAPITRE 5
 
 Dispositions finales
-Abrogation du
-droit antérieur
+Abrogation du droit Art. 11
+antérieur
 
-Art. 11 Sont abrogés:
+Sont abrogés:
+
 a) l'arrêté désignant le département de l'Intérieur comme autorité chargée de
 se prononcer sur la levée du secret professionnel dans les professions
 médicales, du 22 juin 196212);
 b) les articles 25 à 31 et 44 à 47 du règlement sur l'exercice de la
 chiropratique et des professions médicales auxiliaires, du 3 septembre
-13)
-1952 .
+195213).
 
 Autres dispositions Art. 12
 
@@ -228,19 +217,6 @@ Pour le surplus, et dans la mesure où ils n'entrent pas en conflit avec
 les dispositions de la loi de santé et du présent règlement, les arrêtés et
 règlements édictés par le Conseil d'Etat dans le domaine de la santé
 demeurent en vigueur.
-
-Entrée en vigueur
-
-Art. 13
-
-1
-
-Le présent règlement entre en vigueur avec effet au 1er janvier 1996.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
 
 7)
 
@@ -261,3 +237,18 @@ RLN III 144
 RSN 801.20
 
 3
+
+800.100
+Entrée en vigueur
+
+Art. 13
+2
+
+1
+
+Le présent règlement entre en vigueur avec effet au 1er janvier 1996.
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+4
