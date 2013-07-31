@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.200.2"
 title: "Règlement des études et des examens du Conservatoire de musique neuchâtelois"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/63386/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63390/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12078"
 format: "pdf"
 ---
@@ -18,8 +18,9 @@ Règlement
 des études et des examens du Conservatoire de musique
 neuchâtelois1)
 
-Etat en
-août 2012
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire de musique neuchâtelois, du 27 juin 20062);
@@ -140,7 +141,7 @@ secrétariat par écrit au plus tard le 15 juin. A défaut, il est tenu de payer
 l'écolage de l’année scolaire suivante.
 5
 
-Abrogé
+Abrogé.
 
 d) Obligations de
 l'établissement
@@ -159,7 +160,7 @@ l'établissement, l'écolage est réduit dès la première leçon si celle-ci n'
 Dans la mesure du possible, le professeur empêché propose à l'élève de
 remplacer les leçons manquées. A défaut, la direction peut désigner un
 remplaçant que l'élève est tenu d'accepter.
-Assiduité
+
 4)
 
 5)
@@ -171,6 +172,8 @@ Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
 
 451.200.2
+Assiduité
+
 Art. 9 1Les élèves sont tenus de suivre régulièrement les cours et les
 manifestations faisant partie du programme d'études pour lequel ils sont
 inscrits ou que la direction rend obligatoires.
@@ -201,7 +204,7 @@ Elle peut subordonner la reconnaissance d'un titre à la réussite d'un examen
 dont elle détermine le contenu et les modalités.
 Examens
 
-Art. 12 1Les sessions d'examen ont lieu selon un calendrier établi par la
+Art. 12)7 1Les sessions d'examen ont lieu selon un calendrier établi par la
 direction.
 2
 
@@ -227,11 +230,10 @@ La direction décide si et dans quel délai le programme des examens doit lui
 être soumis.
 7
 
-Le Département de l'éducation, de la culture et des sports (ci-après: le
-département) peut déléguer un expert à n'importe quel examen, afin de
-s'assurer que celui-ci se déroule conformément au règlement. Cet expert a une
-voix consultative, à moins qu'il ne fasse partie du jury à un autre titre
-également.
+Le Département de l'éducation et de la famille (ci-après: le département) peut
+déléguer un expert à n'importe quel examen, afin de s'assurer que celui-ci se
+déroule conformément au règlement. Cet expert a une voix consultative, à
+moins qu'il ne fasse partie du jury à un autre titre également.
 Présence de tiers
 aux leçons
 
@@ -244,11 +246,16 @@ particulières
 Art. 14 Pour tenir équitablement compte de circonstances particulières, la
 direction peut déroger aux dispositions du présent règlement après avoir
 consulté le professeur concerné. En cas d'urgence, elle statue seule et informe
-
 6)
+
+7)
 
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et A du 27 juin 2011 (FO 2011 N° 26) avec
 effet au début de l'année scolaire 2011-2012
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 3
 
@@ -262,7 +269,7 @@ Structure et durée
 des leçons
 instrumentales
 
-Art. 157)
+Art. 158)
 
 1
 
@@ -287,7 +294,7 @@ En outre, le Conservatoire organise des classes d'initiation musicale pour les
 jeunes enfants, auxquelles les dispositions suivantes ne s'appliquent pas.
 Cursus +
 
-Art. 15a8) 1Le Conservatoire propose également une voie de formation rapide
+Art. 15a9) 1Le Conservatoire propose également une voie de formation rapide
 intitulée "cursus +", destinée aux jeunes musiciens laissant supposer un
 potentiel important et faisant preuve d'une motivation avérée.
 2
@@ -299,7 +306,7 @@ Conditions
 d'entrée
 a) Classification
 
-Art. 169) 1En règle générale, les élèves débutants commencent leurs études
+Art. 1610) 1En règle générale, les élèves débutants commencent leurs études
 en degré élémentaire. Les élèves très jeunes commencent en degré
 préparatoire.
 2
@@ -323,15 +330,9 @@ certificat de fin d'études non professionnelles ou s'il a réussi un examen
 d'entrée dans une haute école de musique.
 b) Limites d'âge
 
-Art. 1710)
-
-7)
+Art. 1711)
 
 8)
-
-9)
-
-4
 
 1
 
@@ -339,10 +340,14 @@ Les limites d’âge pour être admis sont fixées à:
 
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et A du 27 juin 2011 (FO 2011 N° 26) avec
 effet au début de l'année scolaire 2011-2012
+9)
 Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet au début de l'année scolaire
 2012-2013
+10)
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et teneur selon A du 4 avril 2012 (FO 2012
 N° 15) avec effet au début de l'année scolaire 2012-2013
+
+4
 
 451.200.2
 a) 17 ans en degré élémentaire;
@@ -360,7 +365,7 @@ Il n'y a pas de limite d'âge pour les degrés terminal, supérieur et
 préprofessionnel.
 Limites de temps
 
-Art. 1811) 1La durée maximale des études dans chacun des degrés
+Art. 1812) 1La durée maximale des études dans chacun des degrés
 préparatoire à secondaire II est de trois ans. Si l'élève échoue à un examen de
 passage, il peut effectuer une quatrième année.
 2
@@ -384,7 +389,7 @@ préparatoire, supérieur et en filières de formation aux adultes ne sont pas
 comptées.
 Langage musical
 
-Art. 1912) 1En principe, dès son entrée en degré élémentaire et, au plus tard
+Art. 1913) 1En principe, dès son entrée en degré élémentaire et, au plus tard
 en deuxième année de ce degré, l’élève est tenu de suivre quatre années
 consécutives de cours de langage musical.
 2
@@ -411,15 +416,15 @@ En degré préprofessionnel, le cursus complet de langage musical comprend 6
 semestres de solfège, 4 semestres d'harmonie ainsi qu’un cours de
 déchiffrage de 2 semestres.
 
-10)
+11)
 
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et A du 27 juin 2011 (FO 2011 N° 26) avec
 effet au début de l'année scolaire 2011-2012
-11)
+12)
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19), A du 27 juin 2011 (FO 2011 N° 26) avec
 effet au début de l'année scolaire 2011-2012 et teneur selon A du 4 avril 2012 (FO 2012 N°
 15) avec effet au début de l'année scolaire 2012-2013
-12)
+13)
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et teneur selon A du 4 avril 2012 (FO 2012
 N° 15) avec effet au début de l'année scolaire 2012-2013
 
@@ -438,7 +443,7 @@ Il n’y a pas de langage musical imposé en degré supérieur.
 Examens de
 passage
 
-Art. 2013) 1Le passage d'un degré à un autre se fait sur examen devant un
+Art. 2014) 1Le passage d'un degré à un autre se fait sur examen devant un
 jury composé du professeur d'instrument, du directeur ou de son remplaçant et
 d'un expert, interne ou externe au Conservatoire.
 2
@@ -466,7 +471,7 @@ Certificat d'études
 non
 professionnelles
 
-Art. 2114) 1Au plus tard à la fin de la troisième année en degré terminal,
+Art. 2115) 1Au plus tard à la fin de la troisième année en degré terminal,
 l’élève est soumis à un examen d'instrument devant un jury composé
 conformément à l'article 20, alinéa 3.
 2
@@ -475,9 +480,9 @@ Lorsque l'élève a réussi l'examen final de l'instrument et l'examen final de
 langage musical, il reçoit un certificat d'études non professionnelles.
 3
 
-Abrogé
+Abrogé.
 
-Certificat supérieur Art. 2215) 1L'élève doit se présenter à l'examen intermédiaire au plus tard
+Certificat supérieur Art. 2216) 1L'élève doit se présenter à l'examen intermédiaire au plus tard
 d'études non
 deux ans après son entrée en degré supérieur. Celui-ci se déroule devant un
 professionnelles
@@ -504,9 +509,9 @@ Il n'y a pas de limite d'âge pour l'obtention de ce titre.
 Etudes
 préprofessionnelles
 
-Art. 2316)
+Art. 2317)
 examen.
-13)
+14)
 
 1
 
@@ -514,9 +519,9 @@ A son entrée en degré préprofessionnel, l'élève est soumis à un
 
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et A du 27 juin 2011 (FO 2011 N° 26) avec
 effet au début de l'année scolaire 2011-2012
-14)
-Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
 15)
+Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
+16)
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
 
 6
@@ -541,7 +546,7 @@ Il n'y a pas de limite d'âge pour l'obtention de ce titre.
 
 Notation
 
-Art. 2417) 1Les examens sont réussis ou non réussis, sans qu'il soit délivré de
+Art. 2418) 1Les examens sont réussis ou non réussis, sans qu'il soit délivré de
 note chiffrée (sous réserve de l’alinéa 1bis). Le jury motive oralement sa
 décision. L'élève qui a échoué définitivement peut exiger une motivation écrite.
 1bis
@@ -561,7 +566,7 @@ les félicitations du jury".
 Déroulement des
 examens
 
-Art. 2518) 1Le déroulement des examens de langage musical, intermédiaire et
+Art. 2519) 1Le déroulement des examens de langage musical, intermédiaire et
 de passage est établi par voie de directive.
 2
 
@@ -589,7 +594,7 @@ Filière de
 formation aux
 adultes
 
-Art. 2619) 1L’enseignement de l’instrument
+Art. 2620) 1L’enseignement de l’instrument
 hebdomadaire de 30, 45 ou 60 minutes.
 
 fait
@@ -600,17 +605,17 @@ d'une
 
 leçon
 
-16)
+17)
 
 Teneur selon A du 16 avril 2008 (FO 2008 N° 22) et A du 13 mai 2009 (FO 2009 N° 19)
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19) et teneur selon A du 4 avril 2012 (FO 2012
 N° 15) avec effet au début de l'année scolaire 2012-2013
-18)
-Teneur selon A du 16 avril 2008 (FO 2008 N° 22) et A du 13 mai 2009 (FO 2009 N° 19)
 19)
+Teneur selon A du 16 avril 2008 (FO 2008 N° 22) et A du 13 mai 2009 (FO 2009 N° 19)
+20)
 Teneur selon A du 27 juin 2011 (FO 2011 N° 26) avec effet au début de l'année scolaire
 2011-2012
-17)
+18)
 
 7
 
@@ -641,17 +646,17 @@ a enfreint ses obligations.
 Elle peut prononcer son exclusion lors d'infractions grave ou réitérées, et
 après un avertissement écrit; la mesure est communiquée par écrit à
 l'intéressé avec indication des voies de recours.
-Procédure et voies Art. 2820) Les décisions prises par la direction ou par un jury d'examen en
+Procédure et voies Art. 2821) Les décisions prises par la direction ou par un jury d'examen en
 de recours
 vertu du présent règlement peuvent faire l'objet d'un recours au département,
 
 puis auprès du Tribunal cantonal, conformément à la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 197921).
+juridiction administratives (LPJA), du 27 juin 197922).
 Abrogation et
 entrée en vigueur
 
 Art. 29
-2007
+2007.
 
 1
 
@@ -664,14 +669,16 @@ législation neuchâteloise.
 3
 
 Il abroge le règlement des études et des examens du Conservatoire
-neuchâtelois, du
+neuchâtelois, du 26 juin 200323).
 
-20)
+21)
 
 Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010 N°
 er
 51) avec effet au 1 janvier 2011
-21)
+22)
 RSN 152.130
+23)
+FO 2003 N° 50
 
 8
