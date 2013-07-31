@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.633.10"
 title: "Arrêté créant l'Institut pédagogique neuchâtelois"
 lang: "fr"
-version: "2001-01-01"
-source: "https://www.lexfind.ch/tolv/53544/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/225943/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10077"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ décembre
 
 Arrêté
 créant l'Institut pédagogique neuchâtelois
+
+Etat au
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -35,10 +38,10 @@ créé sous l'appellation de "Institut pédagogique neuchâtelois" (IPN).
 
 Subordination
 
-Art. 2 L'Institut pédagogique neuchâtelois est rattaché au service de la
+Art. 24) L'Institut pédagogique neuchâtelois est rattaché au service de la
 formation des enseignants, de l'enseignement secondaire 2 et de
-l'informatique scolaire du Département de l'instruction publique et des affaires
-culturelles (ci-après le département).
+l'informatique scolaire du Département de l'éducation et de la famille (ci-après
+le département).
 
 Direction
 
@@ -59,12 +62,12 @@ en vigueur le 1er janvier 2001. Il sera publié dans la Feuille officielle et in
 au Recueil de la législation neuchâteloise.
 
 FO 2000 No 99
-1)
-RSN 410.10
-2)
-RSN 415.10
-3)
-RSN 416.633
+1) RSN 410.10
+2) RSN 415.10
+3) RSN 416.633
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 1
 
@@ -72,9 +75,9 @@ RSN 416.633
 Abrogation
 
 Art. 5 Le présent arrêté abroge l'arrêté instituant le site neuchâtelois ECOS
-de la HEP-BEJUNE, du 24 novembre 19994).
+de la HEP-BEJUNE, du 24 novembre 19995).
 
-4)
+5)
 
 2
 
