@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.111"
 title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/112122/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/112127/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20798"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 zum Schulgesetz *
-Vom 7. Juli 1992 (Stand 1. Januar 2013)
+Vom 7. Juli 1992 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Zug,
 in Vollziehung des Schulgesetzes vom 27. September 19901),
@@ -27,8 +27,8 @@ Geltungsbereich
 1
 Diese Verordnung regelt den Vollzug des Schulgesetzes, soweit der Regierungsrat dafür zuständig ist.
 2
-Für die vom Bildungsrat festzulegenden Ausführungsbestimmungen, insbesondere für die Bereiche Promotion und Übertrittsverfahren, gelten die
-entsprechenden Spezialerlasse. *
+Der Bildungsrat erlässt in den vom Gesetz vorgesehenen Fällen, namentlich für die Bereiche Promotion und Übertrittsverfahren, die entsprechenden
+Reglemente. *
 3
 Separate Verordnungen bestehen zudem für die Organisation der kantonalen Schulen.
 § 2
@@ -36,18 +36,16 @@ Bezeichnungen und Begriffe
 1
 Soweit in diesem Erlass nur weibliche oder männliche Bezeichnungen gebraucht werden, gelten sie auch für das andere Geschlecht.
 2
-Unter dem Begriff Eltern sind die oder der Inhaber der elterlichen Sorge
-oder auch Pflegeeltern zu verstehen, soweit die Vertretung der Eltern zur
-Erfüllung ihrer Aufgabe angezeigt ist und keine abweichenden Anordnungen der Inhaber der elterlichen Sorge vorliegen (Art. 300 ZGB2)). *
+Unter dem Begriff Erziehungsberechtigte sind die oder der Inhaber der elterlichen Sorge oder auch Pflegeeltern zu verstehen, soweit die Vertretung
+der Erziehungsberechtigten zur Erfüllung ihrer Aufgabe angezeigt ist und
+keine abweichenden Anordnungen vorliegen (Art. 300 ZGB). *
 3
-Unter dem Begriff Schule sind die Vorschulstufe, die Primarstufe und die
-Sekundarstufe I zu verstehen, sofern nicht ausdrücklich eine Stufe oder eine
-Schulart ausgenommen ist.
+Unter dem Begriff Schule sind die Kindergarten-, Primar- und Sekundarstufe I zu verstehen, sofern nicht ausdrücklich eine Stufe oder eine Schulart
+ausgenommen ist. *
+
 1)
-2)
 
 GS 412.11
-SR 210
 
 GS 24, 55
 
@@ -57,17 +55,17 @@ GS 24, 55
 § 3
 Einschreibung / Anmeldung
 1
-Die Eltern sind verpflichtet, ihre schulpflichtigen Kinder beim Rektorat
-zum Schulbesuch anzumelden bzw. eine Aufschiebung der Schulpflicht
-schriftlich zu beantragen oder den Besuch einer anerkannten Privatschule
-mitzuteilen.
+Die Erziehungsberechtigten sind verpflichtet, ihre schulpflichtigen Kinder
+beim Rektor zum Schulbesuch anzumelden oder den Besuch einer anerkannten Privatschule bzw. eine bewilligte Privatschulung mitzuteilen. *
 2
 Die gemeindliche Einwohnerkontrolle meldet dem Rektorat die Personalien jener Kinder, die im laufenden Jahr schulpflichtig werden, sowie der
 neuzugezogenen schulpflichtigen Kinder.
 3
-Ein Kind, das im Kanton Zug ausserhalb der häuslichen Gemeinschaft seiner Eltern lebt, ist berechtigt, die Schulpflicht ohne Bezahlung eines Schulgeldes an seinem Aufenthaltsort zu erfüllen. Dies gilt auch für den Besuch
-des freiwilligen ersten Kindergartenjahres, sofern die betreffende Gemeinde
-einen zweijährigen Kindergarten anbietet. *
+Als Aufenthaltsort eines Kindes gilt derjenige Ort, an welchem das Kind
+unter der Woche regelmässig bzw. mehrheitlich übernachtet. *
+4
+Der Aufenthaltsort eines Kindes ist auch für den Besuch des freiwilligen
+Kindergartens massgebend, sofern die betreffende Gemeinde diesen anbietet. *
 
 2. Die gemeindlichen Schulen
 § 4
@@ -76,24 +74,27 @@ Aufnahme
 …*
 2
 Die schulpflichtigen und schulberechtigten Kinder werden in den obligatorischen Kindergarten aufgenommen. *
+2a
+Die Aufnahme in den freiwilligen Kindergarten wird von der Gemeinde
+geregelt. *
 3
-Für die Bewilligung eines späteren Schuleintrittes ist die intellektuelle, soziale, psychische und physische Entwicklung des Kindes massgebend. Das
-Vorgehen ist im Einzelfall Folgendes: *
-a) * Die Eltern melden das Kind beim Schulpsychologen und allenfalls
-beim Schularzt an.
-b) * Der Schulpsychologe und allenfalls der Schularzt stellen nach den erforderlichen Abklärungen Antrag an den Rektor.
-c) * Der Rektor entscheidet gestützt auf die Stellungnahmen von Eltern,
-Schulpsychologe und allenfalls des Schularztes.
+…*
+§ 4a *
+Übertritt nach dem obligatorischen Kindergarten
+1
+Die Kindergartenlehrperson führt im obligatorischen Kindergarten mit den
+Erziehungsberechtigten ein Übertrittsgespräch.
+2
+Als Grundlage für dieses Gespräch dienen die Beobachtungs- und Beurteilungsunterlagen.
 § 5
 Schulaustritt
 1
-Die Eltern jener Kinder, die während eines Jahres den Kindergarten und
-während neun Jahren den Unterricht der Primar- und der Sekundarstufe I
-besucht, nicht aber zehn Schulklassen absolviert haben, sind verpflichtet,
-dem Rektorat einen allfälligen Schulaustritt mitzuteilen. *
+Die Erziehungsberechtigten jener Kinder, die während eines Jahres den
+Kindergarten und während neun Jahren den Unterricht der Primar- und der
+Sekundarstufe I besuchen, nicht aber zehn Schulklassen absolviert haben,
+sind verpflichtet, dem Rektor einen allfälligen Schulaustritt mitzuteilen. *
 2
-Ein Austritt vor Erfüllung der Schulpflicht bedarf eines schriftlich begründeten Gesuchs der Eltern. Der Rektor bewilligt die vorzeitige Entlassung
-aus der Schulpflicht, wenn besondere Gründe vorliegen. *
+Ein Austritt vor Erfüllung der Schulpflicht bedarf eines schriftlich begründeten Gesuchs der Erziehungsberechtigten. Der Rektor bewilligt die vorzeitige Entlassung aus der Schulpflicht, wenn besondere Gründe vorliegen. *
 2
 
 412.111
@@ -103,9 +104,9 @@ Der Schulaustritt nach Erfüllung der Schulpflicht hat in der Regel auf
 Ende eines Schuljahres zu erfolgen; eine vorzeitige Entlassung aus der
 Schulpflicht kann nur auf Ende eines Schuljahres bewilligt werden.
 § 6
-Unterrichtszeit
+Unterrichtspflichtpensum *
 1
-Für die Schülerinnen und Schüler der einzelnen Stufen beträgt das wöchentliche Pflichtpensum maximal:
+Für die Schülerinnen und Schüler der einzelnen Stufen beträgt das wöchentliche Pflichtpensum: *
 a) * Kindergarten: 17 Stunden
 b) Primarstufe:
 1. * 1. Schuljahr: 18 Stunden
@@ -127,13 +128,15 @@ c) * Sekundarstufe I:
 3.
 9. Schuljahr: 26 1/4 Stunden
 2
-Im Kindergarten haben die Gemeinden am Vormittag vor Beginn des eigentlichen Unterrichts eine Auffangzeit von 15 Minuten anzubieten. Die
-Auffangzeit ist ein fakultatives Angebot für das Kind; sie ermöglicht ein individuelles Eintreffen sowie selbstständige Tätigkeiten und eine gezielte
-Förderung des einzelnen Kindes durch die Kindergärtnerin.
+Die Auffangzeit im Kindergarten ist ein fakultatives Angebot für das
+Kind. Sie ermöglicht ein individuelles Eintreffen sowie selbstständige Tätigkeiten und eine gezielte Förderung des einzelnen Kindes durch die Kindergartenlehrperson. *
 3
 Im Pflichtpensum nicht berücksichtigt ist der von den anerkannten Kirchen gemäss § 14bis Abs. 1 des Schulgesetzes erteilte Religionsunterricht im
 Umfang von maximal 3/4 – 1 1/2 Stunden vom 2. bis 6. Schuljahr bzw. 3/4
 Stunden vom 7. bis 9. Schuljahr. *
+3a
+Im Pflichtpensum der Kindergarten- und Primarstufe ist die individuelle
+Förderung nicht berücksichtigt. *
 4
 …*
 5
@@ -144,8 +147,7 @@ Stunden vom 7. bis 9. Schuljahr. *
 Kooperative Oberstufe
 1
 Niveaukurse mit zwei unterschiedlichen Leistungsanforderungen werden
-in Mathematik und spätestens ab 2. Semester der 1. Klasse in Französisch
-geführt. Die Gemeinden können zusätzlich in Deutsch Niveaukurse anbieten.
+in Mathematik und in Französisch geführt. Die Gemeinden können zusätzlich Niveaukurse in Deutsch anbieten. *
 
 3
 
@@ -160,26 +162,27 @@ des Schulgesetzes.
 § 8
 Schulversuche
 1
-Sofern aus einem Schulversuch, der vom Kanton veranlasst wird, Mehrkosten für eine Gemeinde entstehen, hat der Kanton diese zu tragen.
+…*
 2
-Wenn eine Gemeinde mit Bewilligung des Regierungsrates einen Schulversuch durchführt, kann sich der Kanton an den Kosten beteiligen, sofern
-der Versuch im kantonalen Interesse liegt.
+…*
 3
 Das Gesuch um Bewilligung eines Schulversuches muss Angaben enthalten über:
 a) die Zielsetzung und die Dauer des Versuchs;
 b) die Abweichungen von gesetzlichen Bestimmungen;
 c) die Begleitung und die Auswertung des Versuchs;
-d) die Information der Eltern und die Zusammenarbeit mit ihnen;
+d) * die Information der Erziehungsberechtigten und die Zusammenarbeit
+mit ihnen;
 e) Kostenvoranschlag;
 f)
 die Bedeutung für den Kanton.
 § 8bis * Schulaufsicht
 1
-Die Schulaufsicht prüft die Einhaltung der gesetzlichen Bestimmungen sowie kantonaler Vorgaben an den gemeindlichen und privaten Schulen und
-beantragt der Direktion für Bildung und Kultur aufgrund der Ergebnisse allenfalls notwendige Massnahmen. Sie
+Die Schulaufsicht prüft die Einhaltung der gesetzlichen Bestimmungen sowie kantonaler Vorgaben an den gemeindlichen und privaten Schulen sowie
+bei Privatschulungen. Sie beantragt der Direktion für Bildung und Kultur
+aufgrund der Ergebnisse allenfalls notwendige Massnahmen. Sie *
 a) prüft insbesondere die Gleichwertigkeit der Angebote der einzelnen
 Schulen;
-b) instruiert Gesuche für die Zulassung von Privatschulen;
+b) * instruiert Gesuche für die Anerkennung von Privatschulen und die Bewilligung von Privatschulung;
 c) überprüft die Lehrberechtigung der Lehrpersonen;
 d) ist kantonale Informationsstelle bei Schuleintritten ausserkantonaler
 oder ausländischer Kinder;
@@ -188,14 +191,15 @@ der Sekundarstufe I und den Wechsel von der 1. Klasse der Sekundarschule ins Gym
 f)
 berät Schulleitungen in Belangen der Schulorganisation sowie der
 Schulgesetzgebung.
-
+2
+Die Schulaufsicht ist berechtigt, die für ihren Tätigkeitsbereich notwendigen Unterlagen von den gemeindlichen und privaten Schulen sowie den Erziehungsberechtigten privat geschulter Kinder einzuverlangen. *
 4
 
 412.111
-2
+3
 
-Die Schulaufsicht ist berechtigt, die für ihren Tätigkeitsbereich notwendigen Unterlagen von den gemeindlichen Schulen sowie den Privatschulen
-einzuverlangen.
+Sie ist ausserdem berechtigt, bei der bewilligten Privatschulung angemeldete Besuche durchzuführen und die jährliche Prüfung, ob die gemäss den
+Lehrplänen vorgeschriebenen Lernziele erreicht werden, anzuordnen. *
 § 8ter *
 Externe Schulevaluation
 1
@@ -240,20 +244,25 @@ Schulen bestellt, abholt und verteilt. *
 § 10
 Elternbeiträge
 1
-Die Gemeinden sind berechtigt, für folgende Aufwendungen von den Eltern Beiträge zu verlangen:
+Die Gemeinden sind berechtigt, von den Erziehungsberechtigten Beiträge
+für folgende Aufwendungen zu verlangen: *
 a) Verpflegungskosten bei Klassenlagern, Arbeits- und Projektwochen
 und Lehrausgängen;
 b) Reise-, Verpflegungs- und Unterkunftskosten bei Schulreisen und freiwilligen Schul- und Klassenlagern, insbesondere auch bei Lagern im
 Rahmen der Sportwoche;
-c) Kosten für die Mittagsverpflegung und Betreuungsangebote;
+c) * …
 d) Schulbus;
 e) zusätzliche Schulangebote gemäss § 19 des Schulgesetzes;
 f)
 Schulzahnarzt-Dienst gemäss § 43 Abs. 1 des Schulgesetzes.
 2
-Die Anschaffung des persönlichen Schul- und Gebrauchsmaterials ist Sache der Eltern.
+Die Anschaffung des persönlichen Schul- und Gebrauchsmaterials ist Sache der Erziehungsberechtigten. *
 3
-Nach Absprache mit den Eltern können für die Herstellung von Gegenständen mit bleibendem Wert Beiträge erhoben werden.
+Nach Absprache mit den Erziehungsberechtigten können für die Herstellung von Gegenständen mit bleibendem Wert Beiträge erhoben werden. *
+§ 10a *
+Administrative Daten
+1
+Administrative Daten von Schülern sind deren Name und Vorname, Geburtsdatum, Adresse, Telefonnummer, bisherige Klasse, bisherige Lehrperson, Staatszugehörigkeit, Muttersprache, Konfession, Inhaberin oder Inhaber der elterlichen Sorge sowie allenfalls Vorname, Name, Adresse und Telefonnummer einer allfälligen Tagesbetreuung.
 
 2bis. Sonderschulung *
 § 11 *
@@ -268,23 +277,21 @@ an das Schulgeld.
 3
 Für Massnahmen der Frühförderung melden die Erziehungsberechtigten
 ihr Kind direkt beim Heilpädagogischen Dienst Zug an.
+
+6
+
+412.111
 § 11bis * Beiträge
 1
 Die Kantons- und Gemeindebeiträge werden in Form von Pauschalen
 gewährt. Die Höhe der Pauschalen und der Zahlungsmodus werden in den
 Leistungsvereinbarungen geregelt. Die Pauschale wird erstmalig vom Regierungsrat festgelegt. Die Direktion für Bildung und Kultur stellt den Gemeinden deren Anteil in Rechnung.
-
-6
-
-412.111
 2
-
-Die Eltern haben pro Kalenderjahr an das Kostgeld einen Beitrag von
-Fr. 2700. – bei internem bzw. Fr. 1000. – bei externem Schulbesuch sowie
-anfällige Nebenkosten zu zahlen. Dieser wird von den Schulen in der Regel
-quartalsweise direkt den Eltern in Rechnung gestellt. Bei Ein- oder Austritten während des Schuljahres reduziert sich der Kostgeldbeitrag anteilsmässig.
+Die Erziehungsberechtigten haben pro Kalenderjahr an das Kostgeld einen
+Beitrag von Fr. 2700. – bei internem bzw. Fr. 1000. – bei externem Schulbesuch sowie anfällige Nebenkosten zu zahlen. Dieser wird von den Schulen in der Regel quartalsweise direkt den Erziehungsberechtigten in Rechnung gestellt. Bei Ein- oder Austritten während des Schuljahres reduziert
+sich der Kostgeldbeitrag anteilsmässig. *
 3
-Erfolgt die Zuweisung in eine Sonderschule direkt durch die Erziehungsberechtigten, jedoch ohne Entscheid durch die Gemeinde und ohne kantonalen Finanzierungsentscheid, entfällt der Kantonsbeitrag.
+Erfolgt die Zuweisung in eine Sonderschule direkt durch die Erziehungsberechtigten, jedoch ohne Entscheid durch die Gemeinde und ohne kantonalen Mitfinanzierungsentscheid, entfällt der Kantonsbeitrag. *
 § 11ter * Zuständige Instanzen
 1
 Die Direktion für Bildung und Kultur bezeichnet jene Sonderschulen, für
@@ -300,6 +307,13 @@ Art. 34 der IVSE eine Kostenrechnung führen;
 b) prüft in Zusammenarbeit mit der Direktion für Bildung und Kultur die
 Betriebsrechnungen dieser Schulen. Sie kann weitere Unterlagen anfordern.
 
+1)
+
+BGS 861.52
+
+7
+
+412.111
 3. Gemeindliche Schuldienste
 3.1. Schularzt-Dienst
 § 12
@@ -309,16 +323,7 @@ Für jede Gemeinde ist vom Gemeinderat ein Schularzt zu bezeichnen, der
 die gemeindlichen Kindergärten und Schulen ärztlich zu betreuen hat.
 2
 Der Schularzt koordiniert seine Tätigkeit mit dem Rektorat. Fachtechnischer Vorgesetzter ist der Kantonsarzt.
-
-1)
-
-BGS 861.52
-
-7
-
-412.111
 3
-
 Er untersteht der amtlichen Schweigepflicht. Die Wahrung des ärztlichen
 Berufsgeheimnisses bleibt in jedem Fall vorbehalten.
 4
@@ -329,12 +334,15 @@ Aufgaben
 Der Schularzt hat folgende Aufgaben:
 a) er berät die Schulbehörden und die Lehrerschaft in allen die Schule
 belangenden Fragen der Gesundheitspflege und der Präventivmedizin;
-b) er überwacht den Gesundheitszustand aller Schüler und untersucht zu
-diesem Zweck die Kindergartenschüler unmittelbar vor der Einschulung und die übrigen Schüler im 4. und 9. Schuljahr. Das Untersuchungsergebnis ist in die ärztliche Schülerkarte einzutragen. Die Gemeinden regeln deren Aufbewahrung. Beim Schulaustritt ist die Karte
-auf Verlangen dem gesetzlichen Vertreter zuzustellen oder zu vernichten;
-c) er orientiert die Eltern über festgestellte Mängel oder Krankheiten, die
-eine ärztliche Behandlung, Überwachung oder weitere Abklärung als
-notwendig erscheinen lassen;
+b) * er überwacht den Gesundheitszustand aller Schüler und untersucht zu
+diesem Zweck die Kindergartenschüler unmittelbar vor dem Übertritt
+in die Primarstufe und die übrigen Schüler im 4. und 9. Schuljahr. Das
+Untersuchungsergebnis ist in die ärztliche Schülerkarte einzutragen.
+Die Gemeinden regeln deren Aufbewahrung. Beim Schulaustritt ist
+die Karte auf Verlangen den Erziehungsberechtigten zuzustellen oder
+zu vernichten;
+c) * er orientiert die Erziehungsberechtigten über festgestellte Mängel oder
+Krankheiten, die eine ärztliche Behandlung, Überwachung oder weitere Abklärung als notwendig erscheinen lassen;
 d) * in besonderen Fällen untersucht er auf Antrag des Schulpsychologischen Dienstes, eines Psychiaters, der Kindes- und Erwachsenenschutzbehörde (KESB), einer Fürsorgeinstitution oder einer Lehrperson einzelne Schüler auch ausserhalb der ordentlichen generellen
 Kontrolle;
 e) er führt Impfungen und ausserordentliche Untersuchungen nach Weisungen der Gesundheitsdirektion durch.
@@ -342,6 +350,9 @@ e) er führt Impfungen und ausserordentliche Untersuchungen nach Weisungen der G
 Der Schularzt erstattet nach Ende eines Schuljahres der gemeindlichen
 Schulbehörde und dem Kantonsarzt zuhanden der Direktion für Bildung
 und Kultur einen Tätigkeitsbericht. *
+8
+
+412.111
 § 14
 Privatschulen
 1
@@ -352,10 +363,15 @@ Diese Schulen bezeichnen ihren Schularzt unter Mitteilung an die Gesundheitsdire
 3
 Der Schularzt erstattet jährlich dem Kantonsarzt zuhanden der Direktion
 für Bildung und Kultur einen Tätigkeitsbericht. *
+§ 14a *
+Privatschulung
+1
+Die Erziehungsberechtigten haben einen Arzt mit den Aufgaben gemäss
+§ 13 Abs. 1 und 2 zu beauftragen.
+2
+Sie teilen der Gesundheitsdirektion und der Direktion für Bildung und
+Kultur mit, welcher Arzt beauftragt ist.
 
-8
-
-412.111
 3.2. Schulzahnarzt-Dienst
 § 15 *
 Organisation
@@ -379,6 +395,10 @@ Die Gemeinden leisten Beiträge, unter Berücksichtigung der finanziellen
 Verhältnisse der Erziehungsberechtigten, für konservierende Behandlungen
 bis zum Abschluss des 9. Schuljahres und für kieferorthopädische Fälle bis
 längstens zwei Jahre nach Abschluss der obligatorischen Schulzeit.
+
+9
+
+412.111
 § 17 *
 
 …
@@ -388,14 +408,10 @@ längstens zwei Jahre nach Abschluss der obligatorischen Schulzeit.
 Schulpsychologischer Dienst
 1
 Der Schulpsychologische Dienst hat folgende Aufgaben:
-a) * Abklärung von schulischen und erzieherischen Fragestellungen bei
-Zuger Schülern während der obligatorischen Schulzeit;
+a) * Abklärung von schulischen Fragestellungen und erzieherischen Fragestellungen im Zusammenhang mit der schulischen Situation bei Zuger
+Schülern während der obligatorischen Schulzeit;
 b) * Abklärung von Lern- und Leistungsproblemen bei Schülern bzw. Lernenden, welche eine Zuger Mittelschule oder ein Brückenangebot besuchen oder über einen vom Amt für Berufsbildung genehmigten
 Lehrvertrag verfügen sowie bei Jugendlichen und jungen Erwachsenen ohne abgeschlossene Erstausbildung mit Wohnort im Kanton Zug;
-
-9
-
-412.111
 c) * Beratung und Begleitung der Erziehungsberechtigten, des Schülers,
 der Lehr- und Fachpersonen sowie der Schulbehörden während der
 obligatorischen Schulzeit;
@@ -411,10 +427,14 @@ b) * bei schulischen Fragestellungen auf der Sekundarstufe II durch den
 zuständigen Rektor oder Schulleiter auf Antrag der Lehrperson, den
 Ausbildungs- oder Berufsberater, den Geschäftsführer oder den Case
 Manager des Bildungsnetzes Zug jeweils nach Rücksprache mit den
-Erziehungsberechtigten bzw. dem volljährigen Schüler oder Lernenden;
-c) * bei erzieherischen Fragestellungen durch die Erziehungsberechtigten.
+Erziehungsberechtigten bzw. dem mündigen Schüler oder Lernenden.
+c) * bei erzieherischen Fragestellungen im Zusammenhang mit der schulischen Situation durch die Erziehungsberechtigten.
 3
 …*
+
+10
+
+412.111
 § 19
 Amt für Berufsberatung
 1
@@ -422,21 +442,17 @@ Das Amt für Berufsberatung ist zuständig für die Information und die persönl
 der Wirtschaftsmittelschule und der Brückenangebote in Hinsicht auf die
 Wahl des Berufs und der Ausbildung. *
 2
-Es unterstützt und koordiniert zudem die Aktivitäten bei der Berufswahlvorbereitung durch Zusammenarbeit mit den Eltern, der Schule und der
-Wirtschaft. *
+Es unterstützt und koordiniert zudem die Aktivitäten bei der Berufswahlvorbereitung durch Zusammenarbeit mit den Erziehungsberechtigten, der
+Schule und der Wirtschaft. *
 3
 Das Amt für Berufsberatung ist zudem zuständig für die Studienberatung
 der Schüler des Gymnasiums der Kantonsschule und des kantonalen Gymnasiums Menzingen. *
 4
-Die Beratungsergebnisse dürfen nur mit ausdrücklicher Zustimmung der
-Ratsuchenden an Dritte weitergegeben werden. *
+…*
 § 20 *
-
-10
 
 …
 
-412.111
 § 21
 Polizeiliche Präventionsmassnahmen
 1
@@ -448,10 +464,15 @@ Didaktisches Zentrum
 1
 Das Didaktische Zentrum ist die kantonale Dokumentations- und Verleihstelle für schulische Medien.
 2
-Es steht allen Lehrpersonen der Schulen im Kanton Zug, den gemeindlichen und kantonalen Erziehungsbehörden, den zugerischen und den an der
-Pädagogischen Hochschule Zentralschweiz Zug Studierenden sowie im
-Rahmen des bestehenden Angebotes auch den Kursleitern der Erwachsenenbildungsinstitutionen im Kanton Zug zur Verfügung. *
+Es steht allen Lehrpersonen der Schulen im Kanton Zug, den gemeindlichen und kantonalen Schulbehörden, den zugerischen und den an der
+Pädagogischen Hochschule Zug Studierenden sowie im Rahmen des bestehenden Angebotes auch den Kursleitern der Erwachsenenbildungsinstitutionen im Kanton Zug zur Verfügung. *
+
+4a Lehrpersonen *
 § 22bis * …
+
+11
+
+412.111
 § 23 *
 Lehrberechtigung
 1
@@ -459,76 +480,82 @@ Wer im Besitz eines anerkannten Lehrdiploms ist, kann ohne zusätzliche
 zugerische Bewilligung an den gemeindlichen Schulen und an den Privatschulen der obligatorischen Schulzeit unterrichten.
 2
 Als anerkannte Lehrdiplome gemäss Abs. 1 gelten die von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren EDK anerkannten
-kantonalen Lehrdiplome für die Vorschul- und die Primarstufe, für die Sekundarstufe I, die Schulische Heilpädagogik und Logopädie und Psychomotoriktherapie sowie die von der EDK anerkannten entsprechenden ausländischen Lehrdiplome.
+kantonalen Lehrdiplome für die Kindergarten-, Primar- und Sekundarstufe
+I, die Schulische Heilpädagogik und Logopädie und Psychomotoriktherapie
+sowie die von der EDK anerkannten entsprechenden ausländischen Lehrdiplome. *
 3
 Als anerkannt gelten zudem die von der Eidgenössischen Hochschule für
 Sport oder früher von der ETH und kantonalen Universitäten erteilten Lehrdiplome für den Turn- und Sportunterricht.
 4
-Die Direktion für Bildung und Kultur führt eine Liste der in der Schweiz
-angebotenen Ausbildungsgänge, die zum Unterrichten eines oder mehrerer
-Fächer an den gemeindlichen und privaten Schulen der Vorschulstufe, Primarstufe und Sekundarstufe I berechtigen.
+…*
 5
-Stehen nicht genügend Bewerbende mit einem entsprechenden Diplom zur
-Verfügung, so erteilt die Direktion für Bildung und Kultur im Einzelfall
-eine befristete Lehrbewilligung.
-11
-
-412.111
+…*
 6
-
-Eine befristete Lehrbewilligung kann verlängert werden, wenn die Gemeinde nachweist, dass in der Zwischenzeit keine geeignete Lehrperson mit
-dem erforderlichen Lehrdiplom gefunden werden konnte oder wenn sich die
-betreffende Lehrperson nachweislich an einer anerkannten Pädagogischen
-Hochschule zur Nachqualifikation angemeldet hat.
+…*
 7
 Für die Zulassung und die Wahl der Lehrer für den Religionsunterricht
 sind die Kirchen zuständig.
+§ 23a *
+Unbefristete Lehrbewilligungen
+1
+Die Direktion für Bildung und Kultur kann unbefristete Lehrbewilligungen
+erteilen an
+a) fachlich geeignete Lehrpersonen mit einem Lehrdiplom derselben
+Schulstufe für den Unterricht zusätzlicher Fächer;
+b) fachlich geeignete Lehrpersonen mit einem Lehrdiplom einer tieferen
+oder höheren Schulstufe für den Unterricht an einer anderen Schulstufe;
+c) fachlich geeignete Lehrpersonen mit einem Lehrdiplom und einer
+Lehrbewilligung eines anderen Kantons für eine bestimmte Schulstufe
+für den Unterricht auf dieser Schulstufe;
+d) an fachlich geeignete Lehrpersonen mit einem ausländischen Lehrdiplom für den Unterricht an einer fremd- oder zweisprachigen Privatschule.
+§ 23b *
+Befristete Lehrbewilligungen
+1
+Stehen nicht genügende Bewerbende mit einem Lehrdiplom zur Verfügung, kann die Direktion für Bildung und Kultur im Einzelfall eine befristete Lehrbewilligung erteilen.
+12
+
+412.111
+2
+
+Die befristete Lehrbewilligung kann verlängert werden, wenn die Gemeinde nachweist, dass in der Zwischenzeit
+a) keine geeignete Lehrperson mit dem erforderlichen Lehrdiplom oder
+einer unbefristeten Lehrbewilligung der Direktion für Bildung und
+Kultur gefunden werden konnte oder
+b) die betreffende Lehrperson an einer Pädagogischen Hochschule für
+die Erlangung des entsprechenden Lehrdiploms angemeldet ist bzw.
+aufgenommen wurde.
 § 23bis * Entzug der Lehrberechtigung
 1
-Die Gemeinden können bei Vorliegen entsprechender Gründe der Direktion für Bildung und Kultur beantragen, einer Lehrperson die Lehrberechtigung für den Unterricht im Kanton Zug zu entziehen.
+…*
 2
-Diese entscheidet über einen allfälligen Entzug und gibt nach Rechtskraft
-ihres Entscheides im Sinne von Art. 12bis der Interkantonalen Vereinbarung
-über die Anerkennung von Ausbildungsabschlüssen1) dem Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
-dazu folgende Personendaten bekannt:
+Die Direktion für Bildung und Kultur gibt nach Rechtskraft ihres Entscheides im Sinne von Art. 12bis der Interkantonalen Vereinbarung über die Anerkennung von Ausbildungsabschlüssen1) dem Generalsekretariat der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren dazu folgende
+Personendaten bekannt: *
 a) Name der Lehrperson
 b) Datum des Lehrdiploms
 c) Daten des Entzugsentscheides
 d) Entzugsbehörde
 e) Dauer des Entzugs.
 
-5. Lehrer
+5. … *
 § 24 *
 Lehrerberatung
 1
 Die Gemeinden sorgen dafür, dass Lehrpersonen während den ersten zwei
 Jahren ihrer Lehrtätigkeit sowie bei einem Stufenwechsel durch erfahrene
-Kollegen in pädagogischer, didaktischer und administrativer Hinsicht beraten und begleitet werden. Das Rektorat ist für die Organisation verantwortlich. Es informiert die Direktion für Bildung und Kultur zu Beginn des
-Schuljahres über die angeordneten Betreuungen.
+Kollegen in pädagogischer, didaktischer und administrativer Hinsicht beraten und begleitet werden. Der Rektor ist für die Organisation verantwortlich. *
 2
 Die weitergehende Lehrerberatung berät die Lehrpersonen bei persönlichen Problemen in fachlichen, didaktischen, pädagogischen und schulorganisatorischen Belangen. Der Kantonsbeitrag beläuft sich auf maximal 50 %
 der Betriebskosten.
-
+§ 25 *
 1)
 
-12
+…
 
 BGS 411.2
 
+13
+
 412.111
-§ 25 *
-Kantonale Lehrerweiterbildungskurse
-1
-Kurse, durch welche schulische Neuerungen eingeführt werden, können in
-der Unterrichtszeit angesetzt werden. Alle übrigen Kurse finden ausserhalb
-der Unterrichtszeit statt.
-2
-Der Kanton trägt die Kosten für die vom Bildungsrat beschlossenen Kurse;
-ein Anspruch auf Spesenentschädigung besteht nicht. Teilnehmerbeiträge
-können erhoben werden für:
-a) Verpflegungs- und Unterkunftskosten;
-b) Kosten für teure Materialien zur Herstellung von Produkten, die in
-den Besitz des Teilnehmers übergehen.
 § 26 *
 Intensivweiterbildung
 1
@@ -552,25 +579,28 @@ Die Einzelheiten sind in einem separaten Reglement1) festgelegt.
 § 27
 Schulkommission
 1
-Die Schulkommission hat eine Schulordnung zu erlassen, worin die Beziehungen zwischen Schülern und Lehrern, zwischen Eltern und Lehrern, die
-Rechte und Pflichten der Schüler, insbesondere bezüglich der Mitgestaltung
-des Unterrichts, sowie die Rechte und Pflichten der Eltern zu regeln sind.
-
-1)
-
-BGS 412.35
-
-13
-
-412.111
+Die Schulkommission erlässt eine Schulordnung. Diese regelt *
+1. * die Zusammenarbeit von Schülern und Lehrern,
+2. * die Zusammenarbeit von Erziehungsberechtigten und Lehrern,
+3. * die Rechte und Pflichten der Schüler, insbesondere bezüglich der Mitgestaltung des Unterrichts sowie
+4. * die Rechte und Pflichten der Erziehungsberechtigten.
 2
-
 Die Schulkommission hat eine Disziplinarordnung zu erlassen, worin die
 möglichen Verstösse, die zuständigen Disziplinarorgane, die Disziplinarmassnahmen, das Disziplinarverfahren sowie die Beschwerdemöglichkeiten
 abschliessend bestimmt sind.
 3
 Die Schulordnung und die Disziplinarordnung bedürfen im Sinne von
-§ 36 Abs. 1 Ziffer 2 des Gemeindegesetzes1) der Genehmigung der Direktion für Bildung und Kultur. *
+§ 36 Abs. 1 Ziffer 2 des Gemeindegesetzes2) der Genehmigung der Direktion für Bildung und Kultur. *
+
+1)
+2)
+
+14
+
+BGS 412.35
+BGS 171.1
+
+412.111
 § 28
 Fachkommissionen
 1
@@ -583,46 +613,18 @@ Die Direktion für Bildung und Kultur kann im Rahmen des Voranschlagskredites f�
 Der Tätigkeitsbereich, die Entschädigung und eine allfällige Unterrichtsentlastung sowie der zeitliche Rahmen dieser Aufträge sind vertraglich zu
 regeln.
 
-7. Schulanlagen
+7. … *
 § 30 *
 
 …
 
 § 31 *
-Beitragsberechtigte Anlagen
-1
-Folgende Schulanlagen sind beitragsberechtigt:
-a) Schulhäuser, Turnhallen, Lernschwimmbecken, Pausen- und Turnplätze, Spielwiesen. Dies gilt auch für Räumlichkeiten der Rektorate und
-Schulhausleitungen sowie maximal zwei Hauswartswohnungen pro
-Schulanlage, sofern sie Bestandteil einer solchen Anlage sind;
-b) Umbauten, die eine verbesserte Nutzung bewirken.
-c) Einbauten und Ersteinrichtungen in Mietliegenschaften, für die vertraglich gesichert ist, dass sie mindestens 20 Jahre für schulische Zwecke zur Verfügung stehen.
-2
-Nicht subventionsberechtigt sind der Bau und Umbau von Schullagerhäusern.
-1)
 
-14
+…
 
-BGS 171.1
+§ 32 *
 
-412.111
-3
-
-Der Erziehungsrat erlässt Grundsätze für die Beitragsberechtigung sowie
-Richtlinien für den Schulhausbau. Diese bedürfen der Genehmigung des
-Regierungsrates.
-4
-Werden subventionierte Anlagen nicht mindestens 20 Jahre für schulische
-oder gemeinnützige Zwecke benützt, so ist die Subvention anteilsmässig der
-Zweckentfremdung zurückzuzahlen.
-§ 32
-Beitragsgewährung
-1
-Der Kantonsbeitrag für den Landerwerb wird unmittelbar nach der Subventionszusicherung, jener für die Baukosten nach der Genehmigung der
-Schlussabrechnung ausbezahlt.
-2
-Die Direktion für Bildung und Kultur kann auf Antrag einer Gemeinde
-und nach einer Stellungnahme der Finanzdirektion nach Massgabe der verfügbaren Mittel Teilzahlungen im Umfang bis zu 90 % der getätigten Ausgaben ausrichten.
+…
 
 8. Weiterführende Schulen
 § 33
@@ -636,23 +638,21 @@ b) * Direktion für Bildung und Kultur: die übrigen weiterführenden Schulen.
 3
 Anspruchsberechtigt sind Absolventen, die gemäss Artikel 23 ff. ZGB im
 Kanton Zug Wohnsitz haben.
+
+15
+
+412.111
 § 34
 Beiträge
 1
 Der Beitrag für eine gleichwertige Ausbildung gemäss § 72 Abs. 4 des
 Schulgesetzes ist so anzusetzen, dass er höchstens dem Schulgeld der Absolventen von vergleichbaren Konkordatsschulen entspricht.
 
-15
-
-412.111
 9. Privatschulen
 § 35
 Kantonsbeiträge
 1
-Der Kantonsbeitrag an die Kosten für Kinder, die von der Gemeinde zur
-Erfüllung der Schulpflicht einer Privatschule zugewiesen werden, richtet
-sich nach den Ansätzen in den regierungsrätlichen Ausführungsbestimmungen zur Einweisung von Kindern und Jugendlichen in Sonderschulen vom
-23. Juni 19981).
+…*
 2
 Privatschulen, die einen Kantonsbeitrag gemäss § 78 Abs. 2 SchulG anbegehren, haben der Direktion für Bildung und Kultur bei Beginn des Schuljahres die Namen der Zuger Schüler mit Angabe ihres Wohnortes bekanntzugeben und die Auswirkungen des Kantonsbeitrages auf das Schulgeld
 nachzuweisen.
@@ -680,14 +680,10 @@ f)
 eine angemessene Eigenleistung erbringt;
 g) in der Regel privatrechtlich organisiert ist;
 
-1)
-
 16
 
-BGS 412.117
-
 412.111
-h) * EduQua zertifiziert ist, sofern der Jahresbeitrag über Fr. 10 000.– beträgt.
+h) * EduQua zertifiziert ist oder über ein geprüftes Qualitätssicherungsprogramm verfügt.
 3
 Nicht unterstützt werden Organisationen,
 a) deren Angebote vorwiegend der Erholung, der körperlichen Ertüchtigung, der Unterhaltung oder der Therapie dienen;
@@ -706,6 +702,7 @@ b) * sie fördert im Sinne ihres Leitbildes Qualität und Stellenwert der Allgem
 c) sie fördert Koordination und Zusammenarbeit in der Weiterbildung;
 d) sie fördert die Information über die Weiterbildung;
 e) sie erarbeitet Kriterien für die Gewährung von Beiträgen;
+e1) * sie prüft das Qualitätssicherungsprogramm von Antrag stellenden Organisationen;
 f)
 sie beantragt der Direktion für Bildung und Kultur die Gewährung von
 Beiträgen.
@@ -723,26 +720,25 @@ Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden folgende
 Erlasse aufgehoben:
 a) die Verordnung II zum Schulgesetz (Schulanlagen und Schulmobiliar)
 vom 28. April 19701);
-b) die Verordnung VIII zum Schulgesetz (Kindergarten) vom 16. August
-19792);
 1)
-2)
 
 GS 19, 739
-GS 21, 315
 
 17
 
 412.111
+b)
 c)
 d)
 e)
 
+die Verordnung VIII zum Schulgesetz (Kindergarten) vom 16. August
+19791);
 das Reglement über den schulärztlichen Dienst an den Schulen im
-Kanton Zug vom 29. März 19661);
-die Verordnung über die Schulzahnpflege und den SchulzahnarztDienst vom 8. Juli 19862);
+Kanton Zug vom 29. März 19662);
+die Verordnung über die Schulzahnpflege und den SchulzahnarztDienst vom 8. Juli 19863);
 die Vollziehungsverordnung betreffend Beiträge an ausserkantonale
-höhere Schulen vom 29. August 19783).
+höhere Schulen vom 29. August 19784).
 
 § 40
 Übergangsbestimmungen
@@ -758,9 +754,11 @@ Diese Verordnung tritt auf den 1. August 1992 in Kraft.
 1)
 2)
 3)
+4)
 
 18
 
+GS 21, 315
 GS 19, 145
 GS 22, 773
 GS 21, 151
@@ -1175,6 +1173,40 @@ Beschluss
 27.11.2012
 27.11.2012
 27.11.2012
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
 
 Inkrafttreten
 01.08.2011
@@ -1182,6 +1214,40 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
 
 Element
 § 18 Abs. 2, c)
@@ -1189,12 +1255,80 @@ Element
 § 2 Abs. 2
 § 13 Abs. 1, d)
 § 18 Abs. 2, b)
+§ 1 Abs. 2
+§ 2 Abs. 2
+§ 2 Abs. 3
+§ 3 Abs. 1
+§ 3 Abs. 3
+§ 3 Abs. 4
+§ 4 Abs. 2a
+§ 4 Abs. 3
+§ 4a
+§ 5 Abs. 1
+§ 5 Abs. 2
+§6
+§ 6 Abs. 1
+§ 6 Abs. 2
+§ 6 Abs. 3a
+§ 7 Abs. 1
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3, d)
+§ 8bis Abs. 1
+§ 8bis Abs. 1, b)
+§ 8bis Abs. 2
+§ 8bis Abs. 3
+§ 10 Abs. 1
+§ 10 Abs. 1, c)
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 10a
+§ 11bis Abs. 2
+§ 11bis Abs. 3
+§ 13 Abs. 1, b)
+§ 13 Abs. 1, c)
+§ 14a
+§ 18 Abs. 1, a)
 
 Änderung
 eingefügt
 aufgehoben
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 
 GS Fundstelle
@@ -1203,8 +1337,195 @@ GS 31, 197
 GS 31, 687
 GS 31, 687
 GS 31, 687
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
 
 21
+
+412.111
+Beschluss
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+
+22
+
+Inkrafttreten
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+
+Element
+§ 18 Abs. 2, b)
+§ 18 Abs. 2, c)
+§ 19 Abs. 2
+§ 19 Abs. 4
+§ 22 Abs. 2
+Titel 4a
+§ 23 Abs. 2
+§ 23 Abs. 4
+§ 23 Abs. 5
+§ 23 Abs. 6
+§ 23a
+§ 23b
+§ 23bis Abs. 1
+§ 23bis Abs. 2
+Titel 5.
+§ 24 Abs. 1
+§ 25
+§ 27 Abs. 1
+§ 27 Abs. 1, 1.
+§ 27 Abs. 1, 2.
+§ 27 Abs. 1, 3.
+§ 27 Abs. 1, 4.
+Titel 7.
+§ 31
+§ 32
+§ 35 Abs. 1
+§ 36 Abs. 2, h)
+§ 37 Abs. 2, e1)
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
 
 412.111
 
@@ -1213,117 +1534,115 @@ Element
 Erlass
 Erlasstitel
 § 1 Abs. 2
+§ 1 Abs. 2
 § 2 Abs. 2
+§ 2 Abs. 2
+§ 2 Abs. 3
+§ 3 Abs. 1
 § 3 Abs. 3
+§ 3 Abs. 3
+§ 3 Abs. 4
 § 4 Abs. 1
 § 4 Abs. 2
+§ 4 Abs. 2a
+§ 4 Abs. 3
 § 4 Abs. 3
 § 4 Abs. 3, a)
 § 4 Abs. 3, b)
 § 4 Abs. 3, c)
+§ 4a
+§ 5 Abs. 1
 § 5 Abs. 1
 § 5 Abs. 2
+§ 5 Abs. 2
+§6
+§ 6 Abs. 1
 § 6 Abs. 1, a)
 § 6 Abs. 1, b), 1.
 § 6 Abs. 1, c)
+§ 6 Abs. 2
 § 6 Abs. 3
+§ 6 Abs. 3a
 § 6 Abs. 4
 § 6 Abs. 5
 § 6 Abs. 6
 §7
-§ 8bis
-§ 8ter
-§ 9 Abs. 1
-§ 9 Abs. 2
-§ 9 Abs. 3
-Titel 2bis.
-§ 11
-§ 11bis
-§ 11ter
-§ 11ter Abs. 2
-§ 13 Abs. 1, d)
-§ 13 Abs. 2
-§ 14 Abs. 3
-§ 15
-§ 15 Abs. 2
-
-22
 
 Beschluss
 07.07.1992
 21.08.2007
 21.08.2007
+09.07.2013
 27.11.2012
+09.07.2013
+09.07.2013
+09.07.2013
+21.08.2007
+09.07.2013
+09.07.2013
+21.08.2007
+21.08.2007
+09.07.2013
+21.08.2007
+09.07.2013
 21.08.2007
 21.08.2007
 21.08.2007
+09.07.2013
 21.08.2007
+09.07.2013
 21.08.2007
-21.08.2007
-21.08.2007
-21.08.2007
-21.08.2007
+09.07.2013
+09.07.2013
+09.07.2013
 11.07.1995
 21.08.2007
 23.11.1999
+09.07.2013
 21.08.2007
+09.07.2013
 11.07.1995
 11.07.1995
 11.07.1995
 31.08.1999
-08.07.2008
-08.07.2008
-15.01.2008
-15.01.2008
-15.01.2008
-15.01.2008
-15.01.2008
-15.01.2008
-15.01.2008
-16.11.2010
-27.11.2012
-21.08.2007
-21.08.2007
-18.09.2001
-19.12.2006
 
 Inkrafttreten
 01.08.1992
 01.08.2007
 01.08.2007
+01.08.2013
 01.01.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2007
+01.08.2013
+01.08.2013
+01.08.2007
+01.08.2007
+01.08.2013
+01.08.2007
+01.08.2013
 01.08.2007
 01.08.2007
 01.08.2007
+01.08.2013
 01.08.2007
+01.08.2013
 01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
+01.08.2013
+01.08.2013
+01.08.2013
 01.08.1995
 01.08.2007
 01.08.2000
+01.08.2013
 01.08.2007
+01.08.2013
 01.08.1995
 01.08.1995
 01.08.1995
 01.08.2000
-01.08.2008
-01.08.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
-01.01.2011
-01.01.2013
-01.08.2007
-01.08.2007
-22.09.2001
-23.12.2006
 
 Änderung
 Erstfassung
@@ -1331,83 +1650,288 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+eingefügt
+geändert
 aufgehoben
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 geändert
 geändert
 geändert
 geändert
 geändert
-geändert
-geändert
+eingefügt
 aufgehoben
 aufgehoben
 aufgehoben
 totalrevidiert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-totalrevidiert
-geändert
 
 GS Fundstelle
 GS 24, 55
 GS 29, 309
 GS 29, 309
+GS 2013/038
 GS 31, 687
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 29, 309
+GS 2013/038
+GS 2013/038
+GS 29, 309
+GS 29, 309
+GS 2013/038
+GS 29, 309
+GS 2013/038
 GS 29, 309
 GS 29, 309
 GS 29, 309
+GS 2013/038
 GS 29, 309
+GS 2013/038
 GS 29, 309
-GS 29, 309
-GS 29, 309
-GS 29, 309
-GS 29, 309
+GS 2013/038
+GS 2013/038
+GS 2013/038
 GS 25, 147
 GS 29, 309
 GS 26, 483
+GS 2013/038
 GS 29, 309
+GS 2013/038
 GS 25, 147
 GS 25, 147
 GS 25, 147
 GS 26, 391
-GS 29, 849
-GS 29, 849
-GS 29, 623
-GS 29, 623
-GS 29, 623
-GS 29, 623
-GS 29, 623
-GS 29, 623
-GS 29, 623
-GS 30, 691
-GS 31, 687
-GS 29, 309
-GS 29, 309
-GS 27, 201
-GS 28, 949
+
+23
 
 412.111
 Element
+§ 7 Abs. 1
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3, d)
+§ 8bis
+§ 8bis Abs. 1
+§ 8bis Abs. 1, b)
+§ 8bis Abs. 2
+§ 8bis Abs. 3
+§ 8ter
+§ 9 Abs. 1
+§ 9 Abs. 2
+§ 9 Abs. 3
+§ 10 Abs. 1
+§ 10 Abs. 1, c)
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 10a
+Titel 2bis.
+§ 11
+§ 11bis
+§ 11bis Abs. 2
+§ 11bis Abs. 3
+§ 11ter
+§ 11ter Abs. 2
+§ 13 Abs. 1, b)
+§ 13 Abs. 1, c)
+§ 13 Abs. 1, d)
+§ 13 Abs. 2
+§ 14 Abs. 3
+§ 14a
+§ 15
+§ 15 Abs. 2
 § 16
 § 17
 § 18 Abs. 1, a)
+§ 18 Abs. 1, a)
 § 18 Abs. 1, b)
 § 18 Abs. 1, c)
+
+24
+
+Beschluss
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+08.07.2008
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+08.07.2008
+15.01.2008
+15.01.2008
+15.01.2008
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+15.01.2008
+15.01.2008
+15.01.2008
+09.07.2013
+09.07.2013
+15.01.2008
+16.11.2010
+09.07.2013
+09.07.2013
+27.11.2012
+21.08.2007
+21.08.2007
+09.07.2013
+18.09.2001
+19.12.2006
+19.12.2006
+19.12.2006
+12.07.2011
+09.07.2013
+12.07.2011
+12.07.2011
+
+Inkrafttreten
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2008
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2008
+01.01.2008
+01.01.2008
+01.01.2008
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.01.2008
+01.01.2008
+01.01.2008
+01.08.2013
+01.08.2013
+01.01.2008
+01.01.2011
+01.08.2013
+01.08.2013
+01.01.2013
+01.08.2007
+01.08.2007
+01.08.2013
+22.09.2001
+23.12.2006
+23.12.2006
+23.12.2006
+01.08.2011
+01.08.2013
+01.08.2011
+01.08.2011
+
+Änderung
+geändert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+eingefügt
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+totalrevidiert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+totalrevidiert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+
+GS Fundstelle
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 29, 849
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 29, 849
+GS 29, 623
+GS 29, 623
+GS 29, 623
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 29, 623
+GS 29, 623
+GS 29, 623
+GS 2013/038
+GS 2013/038
+GS 29, 623
+GS 30, 691
+GS 2013/038
+GS 2013/038
+GS 31, 687
+GS 29, 309
+GS 29, 309
+GS 2013/038
+GS 27, 201
+GS 28, 949
+GS 28, 949
+GS 28, 949
+GS 31, 197
+GS 2013/038
+GS 31, 197
+GS 31, 197
+
+412.111
+Element
 § 18 Abs. 1, d)
 § 18 Abs. 1, e)
 § 18 Abs. 1, f)
@@ -1415,40 +1939,40 @@ Element
 § 18 Abs. 2, a)
 § 18 Abs. 2, b)
 § 18 Abs. 2, b)
+§ 18 Abs. 2, b)
+§ 18 Abs. 2, c)
 § 18 Abs. 2, c)
 § 18 Abs. 3
 § 18 Abs. 3
 § 19 Abs. 1
 § 19 Abs. 2
+§ 19 Abs. 2
 § 19 Abs. 3
+§ 19 Abs. 4
 § 19 Abs. 4
 § 20
 § 21 Abs. 1
 § 21 Abs. 2
 § 22 Abs. 2
+§ 22 Abs. 2
+Titel 4a
 § 22bis
 § 23
+§ 23 Abs. 2
+§ 23 Abs. 4
+§ 23 Abs. 5
+§ 23 Abs. 6
+§ 23a
+§ 23b
 § 23bis
+§ 23bis Abs. 1
+§ 23bis Abs. 2
+Titel 5.
 § 24
+§ 24 Abs. 1
 § 25
-§ 25
-§ 26
-§ 27 Abs. 3
-§ 30
-§ 31
-§ 33 Abs. 2
-§ 33 Abs. 2, a)
-§ 33 Abs. 2, b)
-Titel 10.
-§ 36 Abs. 1
-§ 36 Abs. 2, a)
 
 Beschluss
-19.12.2006
-19.12.2006
-12.07.2011
-12.07.2011
-12.07.2011
 12.07.2011
 12.07.2011
 12.07.2011
@@ -1456,40 +1980,40 @@ Beschluss
 12.07.2011
 12.07.2011
 27.11.2012
+09.07.2013
+12.07.2011
+09.07.2013
+21.08.2007
 12.07.2011
 21.08.2007
-12.07.2011
+21.08.2007
+09.07.2013
 21.08.2007
 21.08.2007
-21.08.2007
-21.08.2007
-21.08.2007
-15.01.2008
-21.08.2007
+09.07.2013
 21.08.2007
 15.01.2008
-15.01.2008
-15.01.2008
-15.01.2008
 21.08.2007
-15.01.2008
-15.01.2008
 21.08.2007
-15.01.2008
-09.07.2002
-15.05.2007
-15.05.2007
-15.05.2007
+09.07.2013
+09.07.2013
 15.01.2008
 15.01.2008
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+15.01.2008
+09.07.2013
+09.07.2013
+09.07.2013
+15.01.2008
+09.07.2013
 21.08.2007
 
 Inkrafttreten
-23.12.2006
-23.12.2006
-01.08.2011
-01.08.2011
-01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
@@ -1497,40 +2021,40 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.01.2013
+01.08.2013
+01.08.2011
+01.08.2013
+01.08.2007
 01.08.2011
 01.08.2007
-01.08.2011
+01.08.2007
+01.08.2013
 01.08.2007
 01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.01.2008
-01.08.2007
+01.08.2013
 01.08.2007
 01.01.2008
-01.01.2008
-01.01.2008
-01.01.2008
 01.08.2007
-01.01.2008
-01.01.2008
 01.08.2007
-01.01.2008
-20.07.2002
-26.05.2007
-26.05.2007
-26.05.2007
+01.08.2013
+01.08.2013
 01.01.2008
 01.01.2008
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.01.2008
+01.08.2013
+01.08.2013
+01.08.2013
+01.01.2008
+01.08.2013
 01.08.2007
 
 Änderung
-totalrevidiert
-aufgehoben
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1538,40 +2062,40 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
 eingefügt
 geändert
-aufgehoben
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
 aufgehoben
-totalrevidiert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
 eingefügt
-totalrevidiert
 aufgehoben
-wieder in Kraft
 totalrevidiert
 geändert
 aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
 totalrevidiert
 geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
+aufgehoben
 
 GS Fundstelle
-GS 28, 949
-GS 28, 949
-GS 31, 197
-GS 31, 197
-GS 31, 197
 GS 31, 197
 GS 31, 197
 GS 31, 197
@@ -1579,70 +2103,190 @@ GS 31, 197
 GS 31, 197
 GS 31, 197
 GS 31, 687
+GS 2013/038
+GS 31, 197
+GS 2013/038
+GS 29, 309
 GS 31, 197
 GS 29, 309
-GS 31, 197
+GS 29, 309
+GS 2013/038
 GS 29, 309
 GS 29, 309
-GS 29, 309
-GS 29, 309
-GS 29, 309
-GS 29, 623
-GS 29, 309
+GS 2013/038
 GS 29, 309
 GS 29, 623
-GS 29, 623
-GS 29, 623
-GS 29, 623
 GS 29, 309
-GS 29, 623
-GS 29, 623
 GS 29, 309
-GS 29, 623
-GS 27, 439
-GS 29, 199
-GS 29, 199
-GS 29, 199
+GS 2013/038
+GS 2013/038
 GS 29, 623
 GS 29, 623
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 29, 623
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 29, 623
+GS 2013/038
 GS 29, 309
 
-23
+25
 
 412.111
 Element
+§ 25
+§ 25
+§ 26
+§ 27 Abs. 1
+§ 27 Abs. 1, 1.
+§ 27 Abs. 1, 2.
+§ 27 Abs. 1, 3.
+§ 27 Abs. 1, 4.
+§ 27 Abs. 3
+Titel 7.
+§ 30
+§ 31
+§ 31
+§ 32
+§ 33 Abs. 2
+§ 33 Abs. 2, a)
+§ 33 Abs. 2, b)
+§ 35 Abs. 1
+Titel 10.
+§ 36 Abs. 1
+§ 36 Abs. 2, a)
+§ 36 Abs. 2, h)
 § 36 Abs. 2, h)
 § 36 Abs. 2, h)
 § 37 Abs. 1
 § 37 Abs. 2, b)
+§ 37 Abs. 2, e1)
 § 38
 
-24
+26
 
 Beschluss
 15.01.2008
+09.07.2013
+15.01.2008
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+09.07.2013
+21.08.2007
+09.07.2013
+15.01.2008
+09.07.2002
+09.07.2013
+09.07.2013
+15.05.2007
+15.05.2007
+15.05.2007
+09.07.2013
+15.01.2008
+15.01.2008
+21.08.2007
+15.01.2008
 09.12.2008
+09.07.2013
 15.01.2008
 15.01.2008
+09.07.2013
 08.04.1997
 
 Inkrafttreten
 01.01.2008
+01.08.2013
+01.01.2008
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2007
+01.08.2013
+01.01.2008
+20.07.2002
+01.08.2013
+01.08.2013
+26.05.2007
+26.05.2007
+26.05.2007
+01.08.2013
+01.01.2008
+01.01.2008
+01.08.2007
+01.01.2008
 01.12.2008
+01.08.2013
 01.01.2008
 01.01.2008
+01.08.2013
 01.01.1998
 
 Änderung
+wieder in Kraft
+aufgehoben
+totalrevidiert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+totalrevidiert
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+aufgehoben
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
 totalrevidiert
 
 GS Fundstelle
 GS 29, 623
+GS 2013/038
+GS 29, 623
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 2013/038
+GS 29, 309
+GS 2013/038
+GS 29, 623
+GS 27, 439
+GS 2013/038
+GS 2013/038
+GS 29, 199
+GS 29, 199
+GS 29, 199
+GS 2013/038
+GS 29, 623
+GS 29, 623
+GS 29, 309
+GS 29, 623
 GS 29, 1033
+GS 2013/038
 GS 29, 623
 GS 29, 623
+GS 2013/038
 GS 25, 563
