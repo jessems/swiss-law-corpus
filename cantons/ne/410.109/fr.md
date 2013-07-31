@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.109"
 title: "Arrêté concernant la mise en place d'une structure de suivi scolaire pour les enfants et adolescents hospitalisés en milieu psychiatrique"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/64258/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64259/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12302"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ milieu psychiatrique
 
 Etat au
 er
-1 août 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
@@ -50,8 +50,8 @@ l'année scolaire en cours.
 Dispositions
 finales
 
-Art. 3 Le Département de l'éducation, de la culture et des sports est
-responsable de son application.
+Art. 33) Le Département de l'éducation et de la famille est responsable de son
+application.
 Art. 4
 
 1
@@ -70,5 +70,10 @@ FO 2011 N 26
 RSN 410.23
 2)
 RSN 410.10
+3)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
