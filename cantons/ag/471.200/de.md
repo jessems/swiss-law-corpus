@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "471.200"
 title: "Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/4645/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/4646/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1291"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über Ausbildungsbeiträge (Stipendiengesetz, StipG)
-Vom 19. September 2006 (Stand 1. Januar 2013)
+Vom 19. September 2006 (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 34 Abs. 4 der Kantonsverfassung,
@@ -373,13 +373,10 @@ Verfügungen und Entscheide des zuständigen Departements unterliegen der Beschw
 
 Gegen Verfügungen und Entscheide des Regierungsrates kann beim Verwaltungsgericht Beschwerde geführt werden.
 
-5. Finanzierung
-§ 26
-Stipendienfonds
-1
-Stipendien und Darlehen werden über den Stipendienfonds finanziert.
-2
-Der Grosse Rat bestimmt alljährlich die Einlagen.
+5. … *
+§ 26 *
+
+…
 
 6. Schluss- und Übergangsbestimmungen
 § 27
@@ -394,20 +391,12 @@ nach neuem Recht behandelt.
 2
 Die Rückzahlung von Darlehen, die nach bisherigem Recht zugesprochen wurden,
 richtet sich nach diesem.
-
-1)
-
-AGS Bd. 7 S. 251; Bd. 8 S. 758; Bd. 12 S. 525; Bd. 13 S. 42
-
-9
-
-471.200
-
 § 29
 Publikation und Inkrafttreten
-1
 Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise
 nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+1
 
 Aarau, 19. September 2006
 
@@ -418,13 +407,15 @@ SCHMID
 
 Datum der Veröffentlichung: 13. November 2006
 Ablauf der Referendumsfrist: 12. Februar 2007
-Inkrafttreten: 1. August 2007 1)
+Inkrafttreten: 1. August 2007 2)
 
 1)
+2)
 
-10
-
+AGS Bd. 7 S. 251; Bd. 8 S. 758; Bd. 12 S. 525; Bd. 13 S. 42
 RRB vom 2. Mai 2007
+
+9
 
 471.200
 
@@ -433,28 +424,38 @@ Beschluss
 06.12.2011
 06.12.2011
 06.12.2011
+05.06.2012
+05.06.2012
+
+10
 
 Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2013
+01.08.2013
 
 Element
 § 5 Abs. 1
 § 5 Abs. 2, lit. b)
 § 5 Abs. 3
+Titel 5.
+§ 26
 
 Änderung
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 AGS 2012/6-3
 AGS 2012/6-3
 AGS 2012/6-3
-
-11
+AGS 2013/1-9
+AGS 2013/1-9
 
 471.200
 
@@ -463,25 +464,35 @@ Element
 § 5 Abs. 1
 § 5 Abs. 2, lit. b)
 § 5 Abs. 3
-
-12
+Titel 5.
+§ 26
 
 Beschluss
 06.12.2011
 06.12.2011
 06.12.2011
+05.06.2012
+05.06.2012
 
 Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2013
+01.08.2013
 
 Änderung
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 AGS 2012/6-3
 AGS 2012/6-3
 AGS 2012/6-3
+AGS 2013/1-9
+AGS 2013/1-9
+
+11
