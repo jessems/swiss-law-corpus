@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.420.11"
 title: "Arrêté concernant l'obtention du brevet d'aptitude pédagogique"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62341/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62344/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11783"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ juillet
 1974
 
 Arrêté
-concernant l'obtention du brevet
-d'aptitude pédagogique
+concernant l'obtention du brevet d'aptitude pédagogique
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'enseignement primaire, du 18 novembre 19081);
@@ -62,10 +62,9 @@ Il reçoit communication d'un plan de préparation.
 Nature des
 exigences
 
-Art. 43) Le plan de préparation est établi par le département de l'éducation, de
-la culture et des sports en fonction des connaissances que le candidat a de
-nos institutions, du plan d'études et de la méthodologie des diverses
-disciplines.
+Art. 43) Le plan de préparation est établi par le Département de l'éducation et
+de la famille en fonction des connaissances que le candidat a de nos
+institutions, du plan d'études et de la méthodologie des diverses disciplines.
 
 RLN V 741
 1)
@@ -73,7 +72,10 @@ RSN 410.10; actuellement L du 28 mars 1984
 2)
 RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
