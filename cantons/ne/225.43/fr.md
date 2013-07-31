@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "225.43"
 title: "Arrêté concernant le contrat-type de travail pour l'agriculture"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/60025/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60027/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11358"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ concernant le contrat-type de travail pour l'agriculture
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 359 ss du code des obligations (CO)2);
@@ -253,8 +253,8 @@ V. Salaire
 Genre et montant
 du salaire
 
-Art. 134) 1Le salaire brut mensuel minimum s'élève à 3000 francs pour les
-employés non qualifiés et à 3300 francs pour les employés détenteurs d'un
+Art. 134) 1Le salaire brut mensuel minimum s'élève à 3.000 francs pour les
+employés non qualifiés et à 3.300 francs pour les employés détenteurs d'un
 CFC.
 2
 
@@ -317,6 +317,14 @@ valable selon les mêmes normes.
 L'indemnité de perte de salaire de l'assurance de perte de gain, qui est
 financée au moins à raison de la moitié par l'employeur, revient à l'employé.
 Dans ce cas, le salaire n'est pas versé.
+
+4)
+
+4
+
+Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
+
+225.43
 Prime
 d'ancienneté
 
@@ -329,20 +337,12 @@ L'employé a droit aux primes d'ancienneté suivantes, après:
 5 années de service
 10 années de service
 15 années de service
-4)
-
-4
+20 années de service
+25 années de service
 
 à un cinquième d'un salaire mensuel;
 à un tiers d'un salaire mensuel;
 à la moitié d'un salaire mensuel;
-
-Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
-
-225.43
-20 années de service
-25 années de service
-
 aux trois-quarts d'un salaire mensuel;
 à un salaire mensuel.
 
@@ -405,10 +405,12 @@ Art. 22 L'employé est tenu d'annoncer à l'employeur, sans délai, une
 éventuelle incapacité de travail. Si elle dure plus de trois jours de travail,
 l'employé est tenu de présenter de sa propre initiative un certificat médical.
 
+5
+
+225.43
 Protection des
 Art. 23 1Les dispositions pour la protection des femmes enceintes et des
-femmes enceintes
-mères qui allaitent selon la loi sur le travail dans l'industrie, l'artisanat et le
+femmes enceintes mères qui allaitent selon la loi sur le travail dans l'industrie, l'artisanat et le
 et des mères qui
 allaitent, protection commerce, du 13 mars 1964, sont applicables.
 des jeunes,
@@ -423,10 +425,6 @@ travail
 sécurité du travail et l'hygiène du travail, les accidents et la prévention contre
 les dommages pouvant mettre en danger la santé et la vie des employés.
 L'employé est tenu de respecter ces mesures et de les soutenir.
-
-5
-
-225.43
 4
 
 L'employeur est tenu de respecter les dispositions des directives relatives à
@@ -479,33 +477,17 @@ Salaire versé en
 
 Art. 26 En 2003, en dérogation de la disposition de l'article 13, alinéa 1, le
 salaire brut mensuel minimum pour un employé non qualifié en première
-année d'emploi se monte à 2925 francs.
+année d'emploi se monte à 2.925 francs.
 
-Remise du contrat- Art. 27
+Remise du contrat- Art. 27 L'employeur doit remettre à chaque employé un exemplaire du
 type de travail
-
-L'employeur doit remettre à chaque employé un exemplaire du
 contrat-type de travail. Il en va de même lors de chaque modification du
+
 contrat-type de travail ou encore en cas de modification des rapports de travail
 relevant des dispositions du CO.
 
-Entrée en vigueur
-
-Art. 287) 1L'arrêté concernant le contrat-type de travail pour l'agriculture, du
-16 janvier 19858), est abrogé.
-2
-
-Le Département de l'économie est chargé de l'application du présent arrêté
-qui sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-3
-
-L'entrée en vigueur est fixée au 1er janvier 2003.
-
 5)
 6)
-7)
-8)
 
 6
 
@@ -513,5 +495,29 @@ er
 
 Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 RS 272
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+225.43
+Entrée en vigueur
+
+Art. 287) 1L'arrêté concernant le contrat-type de travail pour l'agriculture, du
+16 janvier 19858), est abrogé.
+2
+
+Le Département du développement territorial et de l'environnement est chargé
+de l'application du présent arrêté qui sera publié dans la Feuille officielle et
+inséré au Recueil de la législation neuchâteloise.
+3
+
+L'entrée en vigueur est fixée au 1er janvier 2003.
+
+7)
+
+8)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 RLN X 469
+
+7
