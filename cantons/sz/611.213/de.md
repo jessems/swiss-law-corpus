@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.213"
 title: "Weisungen für geleitete Volksschulen"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/85595/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/85597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17404"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Weisungen für geleitete Volksschulen
 
 Der Erziehungsrat des Kantons Schwyz,
 gestützt auf §§ 22, 55 Abs. 2, 63 und 65 der Verordnung über die Volksschule
-vom 19. Oktober 2005,2
+vom 19. Oktober 2005, 2
 
 beschliesst:
 
@@ -69,7 +69,7 @@ durch jährliche Mitarbeitergespräche und Zielvereinbarungen, wobei die Beurtei
 Die Schulleitung des Schulträgers ist mit einem Mitglied im Schulrat in beratender Funktion vertreten und hat in allen das Schulwesen betreffenden Angelegenheiten Antragsrecht.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2014
 
 1
 
@@ -154,7 +154,6 @@ Das Organisationsstatut ist durch das Amt für Volksschulen und Sport zu genehmi
 
 Schulentwicklungsplanung
 
-1
 Die Schule erstellt eine Schulentwicklungsplanung mit einem Leitbild, einem
 Schul- und Jahresprogramm.
 2
@@ -172,6 +171,7 @@ Das Jahresprogramm enthält die pädagogischen und weiteren Aktivitäten
 während des aktuellen Schuljahres.
 5
 Leitbild, Schul- und Jahresprogramm sind durch den Schulrat zu genehmigen.
+1
 
 § 10 6
 
@@ -196,7 +196,7 @@ Das lokale Qualitätskonzept ist durch den Schulrat und durch das Amt für
 Volksschulen und Sport zu genehmigen.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2014
 
 3
 
@@ -213,13 +213,13 @@ Kosten in Anspruch nehmen. Das Amt für Volksschulen und Sport führt eine
 Beraterliste.
 1
 
-§ 12
+§ 12 8
 
 Zeitliche Ressourcen
 
-Für die allgemeinen Schulleitungsaufgaben sind 0.8 bis 1 Lektion Zeitressource pro Regelklasse einzusetzen. Die Pensen im sonderpädagogischen Bereich
-werden mitberücksichtigt: Ein 100-%-Pensum entspricht einer zusätzlichen
-Regelklasse.
+Für die allgemeinen Schulleitungsaufgaben ist eine Lektion Zeitressource pro
+Regelklasse einzusetzen. Die Pensen im sonderpädagogischen Bereich werden
+mitberücksichtigt: Ein 100-%-Pensum entspricht einer zusätzlichen Regelklasse.
 2
 Für die jährlichen Mitarbeitergespräche und Unterrichtsbesuche werden zusätzlich pro Lehr- und Fachperson fünf Jahresarbeitsstunden (= 0.263 % eines
 Vollpensums) eingesetzt.
@@ -244,7 +244,6 @@ V. Übergangs- und Schlussbestimmungen
 
 Steuerung der Einführung
 
-1
 Die Einführung der geleiteten Schule ist als prozesshaftes Weiterentwicklungsprojekt der Schule zu konzipieren und dauert erfahrungsgemäss insgesamt vier
 Jahre.
 2
@@ -253,8 +252,9 @@ Prozessbegleitung und –beratung gewähren.
 3
 Die Schulen haben eine Übergangsfrist bis Ende Schuljahr 2010/11, um alle
 Bestandteile der geleiteten Schule zu planen, zu erarbeiten und umzusetzen.
+1
 
-§ 15 8
+§ 15 9
 
 Projektvereinbarung
 
@@ -276,10 +276,9 @@ zu unterzeichnen und durch das Amt für Volksschulen und Sport zu genehmigen.
 
 Inkrafttreten
 
-Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.9
-Mit ihrem Inkrafttreten werden die Weisungen für die Schulräte der Volksschulen vom 18. Februar 1976,10 die Weisungen für Pilotschulen des abgeschlossenen Projekts „Geleitete Volksschulen im Kanton Schwyz“ vom 4. Februar 200411
-und die Weisungen zur Einführung von Schulleitungen an der Volksschule vom
-31. März 200412 aufgehoben.
+Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft. 10
+Mit ihrem Inkrafttreten werden die Weisungen für die Schulräte der Volksschulen vom 18. Februar 1976, 11 die Weisungen für Pilotschulen des abgeschlossenen Projekts „Geleitete Volksschulen im Kanton Schwyz“ vom 4. Februar
+2004 12 und die Weisungen zur Einführung von Schulleitungen an der Volksschule vom 31. März 2004 13 aufgehoben.
 3
 Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung
 aufgenommen.
@@ -288,7 +287,7 @@ aufgenommen.
 
 1
 
-GS 21-71 mit Änderung vom 2. Juli 2008 (GS 22-23e).
+GS 21-71 mit Änderungen vom 2. Juli 2008 (GS 22-23e) und vom 4. Juli 2012 (GS 23-50).
 SRSZ 611.210.
 3
 Abs. 3 in der Fassung vom 2. Juli 2008.
@@ -301,18 +300,20 @@ Abs. 4 in der Fassung vom 2. Juli 2008.
 7
 Abs. 1 und 2 In der Fassung vom 2. Juli 2008.
 8
-Abs. 3 in der Fassung vom 2. Juli 2008.
+Abs. 1 (erster Satz) in der Fassung 4. Juli 2012.
 9
-1. August 2006 (Abl 2006 1125); Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008
-1512) in Kraft getreten.
+Abs. 3 in der Fassung vom 2. Juli 2008.
 10
-GS 16-751.
+1. August 2006 (Abl 2006 1125); Änderungen vom 2. Juli 2008 sind am 1. Juli 2008 (Abl
+2008 1512) und vom 4. Juli 2012 am 1. August 2013 (Abl 2012 1907) in Kraft getreten.
 11
-Nicht in GS.
+GS 16-751.
 12
+Nicht in GS.
+13
 Nicht in GS.
 2
 
-SRSZ 1.2.2009
+SRSZ 1.2.2014
 
 5
