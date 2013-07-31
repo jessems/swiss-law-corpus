@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.11"
 title: "Gesetz über die kantonalen Schulen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/112741/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/112742/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20879"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Gesetz
 über die kantonalen Schulen
-Vom 27. September 1990 (Stand 1. Januar 2008)
+Vom 27. September 1990 (Stand 1. August 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf die §§ 4 und 41 Bst. b der Kantonsverfassung1),
@@ -29,7 +29,7 @@ Dieses Gesetz gilt für folgende kantonale Schulen:
 a) * Gymnasien
 b) * Wirtschaftsmittelschule
 c) Fachmittelschule
-d) * Brückenangebote
+d) * …
 2
 Für alle Belange, die in diesem Gesetz nicht geregelt sind, findet das
 Schulgesetz vom 27. September 19902) sinngemäss Anwendung.
@@ -42,7 +42,7 @@ Der Regierungsrat beschliesst insbesondere
 a) die Schul- und Leitungsstruktur der einzelnen Schulen;
 b) die Bedingungen und Verfahren für die Anstellung der Lehrer;
 c) das Angebot an Schwerpunkt- und Ergänzungsfächern für die Gymnasien;
-d) die Führung und Zielsetzung von Brückenangeboten.
+d) * …
 
 1)
 2)
@@ -325,21 +325,19 @@ die Berufsmaturität erworben werden.
 
 …
 
-2.4. Brückenangebote *
-§ 28
-Aufgabe
-1
-Die Brückenangebote unterstützen Jugendliche bei ihrem Berufswahlentscheid und bereiten sie auf die Berufsausbildung vor. Sie fördern zusätzlich
-die Integration von ausländischen Jugendlichen. *
-§ 29
-Organisation
-1
-Die Brückenangebote schliessen an die dritte Klasse der Sekundarstufe I
-an. *
-2
-Der Regierungsrat bestimmt, welche Brückenangebote geführt werden. *
-3
-…*
+2.4. … *
+§ 28 *
+
+…
+
+§ 29 *
+
+…
+
+§ 30 *
+
+…
+
 1)
 
 BGS 414.22
@@ -347,10 +345,6 @@ BGS 414.22
 7
 
 414.11
-§ 30 *
-
-…
-
 3. Schlussbestimmungen
 § 31
 Strafbestimmungen
@@ -593,6 +587,11 @@ Beschluss
 03.05.2007
 03.05.2007
 30.08.2007
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
 
 10
 
@@ -607,6 +606,11 @@ Inkrafttreten
 01.08.2007
 01.08.2007
 01.01.2008
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
 
 Element
 § 23
@@ -619,6 +623,11 @@ Titel 2.4.
 § 29 Abs. 3
 § 30
 § 29 Abs. 2
+§ 1 Abs. 1, d)
+§ 2 Abs. 1, d)
+Titel 2.4.
+§ 28
+§ 29
 
 Änderung
 aufgehoben
@@ -631,6 +640,11 @@ geändert
 aufgehoben
 aufgehoben
 geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
 
 GS Fundstelle
 GS 29, 269
@@ -643,6 +657,11 @@ GS 29, 269
 GS 29, 269
 GS 29, 269
 GS 29, 373
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
+GS 2013/046
 
 414.11
 
@@ -652,8 +671,10 @@ Erlass
 § 1 Abs. 1, a)
 § 1 Abs. 1, b)
 § 1 Abs. 1, d)
+§ 1 Abs. 1, d)
 § 1 Abs. 3
 §2
+§ 2 Abs. 1, d)
 §3
 §4
 §5
@@ -682,16 +703,16 @@ Titel 2.
 § 21 Abs. 3
 § 22
 § 23
-§ 24
-Titel 2.3.
 
 Beschluss
 27.09.1990
 03.05.2007
 03.05.2007
 03.05.2007
+23.05.2013
 03.05.2007
 03.05.2007
+23.05.2013
 03.05.2007
 03.05.2007
 03.05.2007
@@ -720,16 +741,16 @@ Beschluss
 03.05.2007
 03.05.2007
 03.05.2007
-03.05.2007
-03.05.2007
 
 Inkrafttreten
 01.08.1991
 01.08.2007
 01.08.2007
 01.08.2007
+01.08.2013
 01.08.2007
 01.08.2007
+01.08.2013
 01.08.2007
 01.08.2007
 01.08.2007
@@ -758,8 +779,6 @@ Inkrafttreten
 01.08.2007
 01.08.2007
 01.08.2007
-01.08.2007
-01.08.2007
 
 Änderung
 Erstfassung
@@ -767,7 +786,9 @@ geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
 totalrevidiert
+aufgehoben
 totalrevidiert
 totalrevidiert
 totalrevidiert
@@ -796,16 +817,16 @@ geändert
 aufgehoben
 aufgehoben
 aufgehoben
-aufgehoben
-eingefügt
 
 GS Fundstelle
 GS 23, 727
 GS 29, 269
 GS 29, 269
 GS 29, 269
+GS 2013/046
 GS 29, 269
 GS 29, 269
+GS 2013/046
 GS 29, 269
 GS 29, 269
 GS 29, 269
@@ -834,18 +855,21 @@ GS 29, 269
 GS 29, 269
 GS 29, 269
 GS 29, 269
-GS 29, 269
-GS 29, 269
 
 11
 
 414.11
 Element
+§ 24
+Titel 2.3.
 § 25
 § 26
 § 27
 Titel 2.4.
+Titel 2.4.
+§ 28
 § 28 Abs. 1
+§ 29
 § 29 Abs. 1
 § 29 Abs. 2
 § 29 Abs. 2
@@ -855,11 +879,16 @@ Titel 2.4.
 12
 
 Beschluss
+03.05.2007
+03.05.2007
 16.12.2004
 16.12.2004
 16.12.2004
 03.05.2007
+23.05.2013
+23.05.2013
 03.05.2007
+23.05.2013
 03.05.2007
 03.05.2007
 30.08.2007
@@ -867,11 +896,16 @@ Beschluss
 03.05.2007
 
 Inkrafttreten
+01.08.2007
+01.08.2007
 26.02.2005
 26.02.2005
 26.02.2005
 01.08.2007
+01.08.2013
+01.08.2013
 01.08.2007
+01.08.2013
 01.08.2007
 01.08.2007
 01.01.2008
@@ -879,11 +913,16 @@ Inkrafttreten
 01.08.2007
 
 Änderung
+aufgehoben
+eingefügt
 totalrevidiert
 totalrevidiert
 aufgehoben
 eingefügt
+aufgehoben
+aufgehoben
 geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -891,11 +930,16 @@ aufgehoben
 aufgehoben
 
 GS Fundstelle
+GS 29, 269
+GS 29, 269
 GS 28, 279
 GS 28, 279
 GS 28, 279
 GS 29, 269
+GS 2013/046
+GS 2013/046
 GS 29, 269
+GS 2013/046
 GS 29, 269
 GS 29, 269
 GS 29, 373
