@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.200"
 title: "Gesetz über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2011-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.200/versions/893/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/422.200/versions/1749/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1323"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Berufs- und Weiterbildung
 
 (GBW)
 
-Vom 06.03.2007 (Stand 01.01.2011)
+Vom 06.03.2007 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -464,7 +464,7 @@ beschliesst:
 
 <sup>5</sup> Der Regierungsrat legt den Umfang und die als beitragsberechtigt anerkannten Ausgaben, das Bewilligungsverfahren und die Auszahlungsmodalitäten fest.
 
-<sup>6</sup> Staatsbeiträge von mehr als Fr. 5 Mio. sind vom Grossen Rat zu beschliessen.
+<sup>6</sup> Der Regierungsrat bewilligt Verpflichtungskredite für Neu- und Umbauten beziehungsweise für Mieten bis zu einer Kreditkompetenzsumme von Fr. 5 Mio. \*
 
 ###### § 55 Gemeindebeitrag
 
@@ -586,9 +586,11 @@ beschliesst:
 
 <sup>1</sup> Für bestehende Bauten von Berufsfachschulen und Lehrwerkstätten sowie für Neubauten, für die vor dem Inkrafttreten dieses Gesetzes ein Beitragsgesuch eingereicht worden ist, wird ein Kantonsbeitrag an die Verzinsung und Amortisation der Gebäuderestschuld bis zur vollständigen Amortisation nach bisherigem Recht bezahlt. Die Gemeindebeiträge für bestehende Bauten von Lehrwerkstätten entfallen.
 
-<sup>2</sup> Beschaffung und Bewirtschaftung der Mittel zur Finanzierung der Berufsfachschulbauten können zentral durch den Kanton erfolgen.
+<sup>1<sup>bis</sup></sup> Die Gebäuderestschuld gemäss Absatz 1 wird mit Inkrafttreten der Änderung vom 5. Juni 2012 durch eine einmalige Überweisung getilgt. Der Kanton kann anstelle der Überweisung bestehende Darlehen übernehmen. \*
 
-<sup>3</sup> Als Basis der Verzinsung nach Absatz 1 gilt § 55 Abs. 2 sinngemäss.
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
 
 <sup>4</sup> Beitragsgesuche, die beim Kanton zwischen dem 1. Januar 2004 und dem Inkrafttreten dieses Gesetzes eingereicht worden sind, erfahren zur Bestimmung der anrechenbaren, zu amortisierenden Restschuld einen Abzug um den kalkulatorischen Bundesbeitrag, der in der Übergangsfrist nicht gewährt wird.
 
@@ -635,6 +637,10 @@ i.V. Ommerli
 | 26.06.2007 | 01.01.2008 | § 50 Abs. 2 | geändert | 2007 S. 333 |
 | 26.06.2007 | 01.01.2008 | § 69 Abs. 1 | geändert | 2007 S. 333 |
 | 16.03.2010 | 01.01.2011 | § 68 Abs. 1 | geändert | 2010/5-03 |
+| 05.06.2012 | 01.08.2013 | § 54 Abs. 6 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 71 Abs. 1<sup>bis</sup> | eingefügt | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 71 Abs. 2 | aufgehoben | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 71 Abs. 3 | aufgehoben | 2013/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -645,8 +651,12 @@ i.V. Ommerli
 | § 49 Abs. 6 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 332 |
 | § 49 Abs. 7 | 26.06.2007 | 01.01.2008 | eingefügt | 2007 S. 332 |
 | § 50 Abs. 2 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 333 |
+| § 54 Abs. 6 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 68 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 69 Abs. 1 | 26.06.2007 | 01.01.2008 | geändert | 2007 S. 333 |
+| § 71 Abs. 1<sup>bis</sup> | 05.06.2012 | 01.08.2013 | eingefügt | 2013/1-09 |
+| § 71 Abs. 2 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
+| § 71 Abs. 3 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 
 [^1]: SR 412.10
 [^2]: SR 412.101
