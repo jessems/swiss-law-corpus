@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2013-05-04"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/1150/show_as_json"
+version: "2013-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.2/versions/1260/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Ämterzuteilung
 
-Vom 9. Dezember 1998 (Stand 4. Mai 2013)
+Vom 9. Dezember 1998 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -45,10 +45,12 @@ beschliesst:
 
 - 1. Direktionssekretariat
 - 2. Amt für gemeindliche Schulen
-- 3. Amt für Mittelschulen
+- 3. \* Amt für Mittelschulen und Pädagogische Hochschule
 - 4. Amt für Berufsberatung
 - 5. Amt für Sport
 - 6. Amt für Kultur
+
+<sup>2</sup> Administrativ zugeteilt ist der Direktion für Bildung und Kultur die Pädagogische Hochschule Zug. \*
 
 ###### § 4 Volkswirtschaftsdirektion
 
@@ -169,6 +171,8 @@ GS 26, 251
 | 08.03.2011 | 01.01.2012 | § 2 Abs. 1, 7. | geändert | GS 31, 71 |
 | 08.03.2011 | 01.01.2012 | § 2 Abs. 1, 8. | aufgehoben | GS 31, 71 |
 | 27.11.2012 | 01.01.2013 | § 2 Abs. 1, 9. | eingefügt | GS 31, 687 |
+| 12.03.2013 | 01.08.2013 | § 3 Abs. 1, 3. | geändert | GS 2013/009 |
+| 12.03.2013 | 01.08.2013 | § 3 Abs. 2 | eingefügt | GS 2013/009 |
 | 30.04.2013 | 04.05.2013 | § 4 Abs. 1, 13. | aufgehoben | GS 2013/014 |
 
 # Änderungstabelle - Nach Artikel
@@ -183,6 +187,8 @@ GS 26, 251
 | § 2 Abs. 1, 8. | 08.03.2011 | 01.01.2012 | aufgehoben | GS 31, 71 |
 | § 2 Abs. 1, 9. | 27.11.2012 | 01.01.2013 | eingefügt | GS 31, 687 |
 | § 3 | 10.07.2007 | 01.08.2007 | totalrevidiert | GS 29, 279 |
+| § 3 Abs. 1, 3. | 12.03.2013 | 01.08.2013 | geändert | GS 2013/009 |
+| § 3 Abs. 2 | 12.03.2013 | 01.08.2013 | eingefügt | GS 2013/009 |
 | § 4 Abs. 1, 5. | 17.12.2002 | 01.01.2003 | geändert | GS 27, 611 |
 | § 4 Abs. 1, 6. | 17.12.2002 | 01.01.2003 | geändert | GS 27, 611 |
 | § 4 Abs. 1, 13. | 08.06.2004 | 01.01.2004 | geändert | GS 28, 107 |
