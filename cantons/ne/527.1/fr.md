@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "527.1"
 title: "Arrêté concernant le service sanitaire coordonné"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53911/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53913/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10138"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Arrêté
 concernant le service sanitaire coordonné
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection civile, du 23 mars 19621);
@@ -65,7 +66,7 @@ SSC
 
 Art. 57) Font partie intégrante du SSC:
 a) les hôpitaux de droit public ou de droit privé;
-
+b) les centres opératoires protégés (ci-après: COP);
 RLN VII 547
 1)
 RS 520.1
@@ -85,7 +86,6 @@ Teneur selon A du 13 mai 1981 (RLN VII 1156)
 1
 
 527.1
-b) les centres opératoires protégés (ci-après: COP);
 c) les installations sanitaires de la protection civile, qui comprennent d'une part
 les postes sanitaires de secours (ci-après: PSS), d'autre part les postes
 sanitaires (ci-après: Po san).
@@ -148,6 +148,11 @@ Art. 1214) Le Conseil d'Etat tranche souverainement les litiges surgissant
 entre les communes à propos de la fixation ou de la répartition de la charge de
 construction et d'entretien.
 
+Organe de
+conduite du SSC
+
+Art. 1315) 1Le service de la santé publique est désigné comme organe de
+conduite en matière de service sanitaire coordonné.
 8)
 
 Teneur selon A du 13 mai 1981 (RLN VII 1156)
@@ -167,11 +172,6 @@ Teneur selon A du 13 mai 1981 (RLN VII 1156)
 2
 
 527.1
-Organe de
-conduite du SSC
-
-Art. 1315) 1Le service de la santé publique est désigné comme organe de
-conduite en matière de service sanitaire coordonné.
 2
 
 Cet organe coordonne l'activité des services sanitaires, notamment dans le
@@ -217,9 +217,9 @@ intercantonale.
 
 Entrée en vigueur
 
-Art. 1921) Le Département de la santé et des affaires sociales et le
-Département de la justice, de la sécurité et des finances sont chargés de
-l'application du présent arrêté.
+Art. 1921) Le Département des finances et de la santé et le Département de la
+justice, de la sécurité et de la culture sont chargés de l'application du présent
+arrêté.
 
 d'Etat
 
@@ -246,7 +246,11 @@ Teneur selon A du 13 mai 1981 (RLN VII 1156)
 20)
 Teneur selon A du 13 mai 1981 (RLN VII 1156)
 21)
-Teneur selon A du 13 mai 1981 (RLN VII 1156) et A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 13 mai 1981 (RLN VII 1156). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 16)
 
 3
