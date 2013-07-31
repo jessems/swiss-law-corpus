@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.102"
 title: "Règlement concernant l'obtention du certificat neuchâtelois de capacité pour chef-fe d'établissement"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/62093/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62094/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11733"
 format: "pdf"
 ---
@@ -20,12 +20,11 @@ capacité pour chef-fe d'établissement1)
 
 Etat au
 er
-1 août 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19782);
-3)
-vu la loi cantonale sur la formation professionnelle, du 23 juin 1981 ;
+vu la loi cantonale sur la formation professionnelle, du 23 juin 19813);
 vu la loi sur les établissements publics (LEP), du 1er février 19934);
 vu le préavis de la commission cantonale de coordination de la formation
 professionnelle;
@@ -38,12 +37,7 @@ arrête:
 I. Dispositions générales
 Bases légales
 
-5)
-
-1
-
-Article premier
-La formation conduisant à l'obtention du certificat
+Article premier5) 1La formation conduisant à l'obtention du certificat
 neuchâtelois de capacité pour chef-fe d'établissement (ci-après: la formation)
 relève de l’article 34 de la loi sur les établissements publics.
 2
@@ -63,12 +57,8 @@ Elle sollicite la collaboration des associations professionnelles intéressées.
 Commission
 
 Art. 37) 1La surveillance de la formation est exercée par une commission
-présidée par le-la chef-fe du Département de l'éducation, de la culture et des
-sports et instituée par le règlement organique de l'ESECO.
-2
+présidée par le-la chef-fe du Département de l'éducation et de la famille (ciaprès: le département) et instituée par le règlement organique de l'ESECO.
 
-La commission approuve les plans de formation et l'organisation des
-procédures de qualification. Elle se prononce sur les dispositions financières.
 1)
 
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
@@ -86,12 +76,19 @@ Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
 Teneur selon A du 11 janvier 1999 (FO 1999 N° 4), A du 24 mai 2006 (FO 2006 N° 39) et A
 du 7 mars 2007 (FO 2007 N° 19)
 7)
-Teneur selon A du 11 janvier 1999 (FO 1999 N° 4), A du 24 mai 2006 (FO 2006 N° 39) et A
-du 7 mars 2007 (FO 2007 N° 19)
+Teneur selon A du 11 janvier 1999 (FO 1999 N° 4) et A du 7 mars 2007 (FO 2007 N° 19).
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 933.102
+2
+
+La commission approuve les plans de formation et l'organisation des
+procédures de qualification. Elle se prononce sur les dispositions financières.
 
 II. Organisation de la formation
 But
@@ -139,12 +136,7 @@ procédures de qualification.
 Déroulement de
 l'enseignement
 
-10)
-
-1
-
-Art. 6
-La formation se déroule sous la forme de cours-blocs que les
+Art. 610) 1La formation se déroule sous la forme de cours-blocs que les
 candidats fréquentent à plein temps selon un découpage hebdomadaire.
 2
 
@@ -152,17 +144,13 @@ Un cycle de formation complète est constitué de la totalité des modules de
 cours et des procédures de qualification nécessaires pour obtenir le certificat.
 3
 
-En principe, un cycle complet de formation s'étend sur une période
-n'excédant pas une année.
+En principe, un cycle complet de formation s'étend sur une période n'excédant
+pas une année.
 4
 
 Les organes directeurs de l'ESECO se réservent la possibilité de différer
 l'ouverture d'un cycle de formation si le nombre de candidats est insuffisant.
-Conditions
-d'admission
 
-Art. 711) 1Pour être admis à suivre la formation, les candidats doivent
-maîtriser la langue française.
 8)
 
 Teneur selon A du 11 janvier 1999 (FO 1999 N° 4) et A du 7 mars 2007 (FO 2007 N° 19)
@@ -170,13 +158,16 @@ Teneur selon A du 6 juin 2001 (FO 2001 N° 42) et A du 7 mars 2007 (FO 2007 N° 
 10)
 Teneur selon A du 6 juin 2001 (FO 2001 N° 42), A du 24 mai 2006 (FO 2006 N° 39) et A du
 7 mars 2007 (FO 2007 N° 19)
-11)
-Teneur selon A du 6 juin 2001 (FO 2001 N° 42) et A du 7 mars 2007 (FO 2007 N° 19)
 9)
 
 2
 
 933.102
+Conditions
+d'admission
+
+Art. 711) 1Pour être admis à suivre la formation, les candidats doivent
+maîtriser la langue française.
 2
 
 En fonction de leurs qualifications antérieures, les candidats peuvent être
@@ -211,12 +202,9 @@ procédure de qualification.
 
 Les procédures de qualification comportent des épreuves écrites et/ou des
 épreuves orales.
-15)
-
 Jury
 
-Art. 10
-Pour chaque module de cours, la commission de surveillance, sur
+Art. 1015) Pour chaque module de cours, la commission de surveillance, sur
 proposition des organes directeurs de l'ESECO, désigne un jury. Celui-ci
 comprend le chargé de cours et deux experts externes.
 
@@ -229,8 +217,8 @@ Procédures de
 qualification
 partielles
 
-Art. 1217) 1Les candidats au bénéfice d'allégement(s) selon les dispositions
-de l'article 7, alinéa 2, du présent règlement ne subissent les procédures de
+Art. 1217) 1Les candidats au bénéfice d'allégement(s) selon les dispositions de
+l'article 7, alinéa 2, du présent règlement ne subissent les procédures de
 qualification que pour les modules qu'ils ont suivis.
 2
 
@@ -243,20 +231,11 @@ notation
 Art. 1318) 1Les résultats obtenus aux épreuves des procédures de
 qualification écrites et/ou orales sont exprimés selon l'échelle fédérale des
 notes:
-6
-5
-4
-3
-2
+6 très bien, qualitativement et quantitativement;
+5 bien, correspondant au but fixé;
+11)
 
-très bien, qualitativement et quantitativement;
-bien, correspondant au but fixé;
-travail satisfaisant aux exigences minimales;
-faible, incomplet;
-très faible;
-
-12)
-
+Teneur selon A du 6 juin 2001 (FO 2001 N° 42) et A du 7 mars 2007 (FO 2007 N° 19)
 Teneur selon A du 6 juin 2001 (FO 2001 N° 42) et A du 24 mai 2006 (FO 2006 N° 39) et A
 du 7 mars 2007 (FO 2007 N° 19)
 13)
@@ -272,11 +251,21 @@ Abrogé par A du 7 mars 2007 (FO 2007 N° 19)
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
 18)
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
+12)
 
 3
 
 933.102
-1 inutilisable ou non exécuté.
+4
+3
+2
+1
+
+travail satisfaisant aux exigences minimales;
+faible, incomplet;
+très faible;
+inutilisable ou non exécuté.
+
 2
 
 Seules les demi-notes sont admises.
@@ -314,9 +303,9 @@ allonger au-delà de douze mois la durée maximale de formation fixée à l'arti
 6 du présent règlement.
 Certificat
 
-Art. 1621) 1Le certificat est établi par le service des formations
-postobligatoires et de l'orientation sur une formule officielle et signé par le-la
-chef-fe du Département de l'éducation, de la culture et des sports.
+Art. 1621) 1Le certificat est établi par le service des formations postobligatoires
+et de l'orientation sur une formule officielle et signé par le-la chef-fe du
+département.
 2
 
 L'attestation prévue à l'article 4, alinéa 1, lettre b, du présent règlement est
@@ -339,10 +328,6 @@ La finance de cours comprend la fourniture du matériel d'enseignement.
 
 La finance doit être payée sitôt après la confirmation de l'inscription, mais au
 plus tard avant l'ouverture du cours.
-5
-
-Les candidats en situation d'échec qui souhaitent suivre à nouveau les cours
-sont redevables d'une finance.
 19)
 
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
@@ -360,6 +345,10 @@ Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
 4
 
 933.102
+5
+
+Les candidats en situation d'échec qui souhaitent suivre à nouveau les cours
+sont redevables d'une finance.
 Finance de
 procédure de
 qualification
@@ -378,15 +367,9 @@ Art. 19 Le certificat est délivré moyennant le versement d'un émolument de
 Couverture
 financière
 
-Art. 20
-La couverture financière des charges d'exploitation entraînées par
+Art. 2024) 1La couverture financière des charges d'exploitation entraînées par
 l'organisation de la formation et des procédures de qualification est assurée
 par:
-
-24)
-
-1
-
 a) les subventions ordinaires éventuelles;
 b) les finances de cours et de procédures de qualification;
 c) les émoluments.
@@ -403,23 +386,20 @@ VI. Dispositions finales
 Voies de recours
 
 Art. 2125) Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours au Département de l'éducation, de la culture et des
-sports, puis auprès du Tribunal cantonal, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 197926).
+faire l'objet d'un recours au département, puis auprès du Tribunal cantonal,
+conformément à la loi sur la procédure et la juridiction administratives (LPJA),
+du 27 juin 197926).
 
 Abrogation
 
 Art. 22 Le règlement concernant l'obtention du certificat neuchâtelois de
-27)
-cafetier, restaurateur et hôtelier, du 28 juin 1993 , est abrogé.
-28)
-
-Art. 22a
-Les candidats qui se sont trouvés en situation d’échec, en
+cafetier, restaurateur et hôtelier, du 28 juin 199327), est abrogé.
+Art. 22a28) Les candidats qui se sont trouvés en situation d’échec, en
 application du règlement du 25 octobre 1995, peuvent faire relever leurs
 acquisitions, conformément à l’article 13, alinéa 4, et éventuellement prétendre
 à la délivrance du certificat, dans la mesure où les branches échouées ne
 figurent plus au plan de formation.
+
 Entrée en vigueur
 
 Art. 23
@@ -437,9 +417,10 @@ Recueil de la législation neuchâteloise.
 
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
 Teneur selon A du 7 mars 2007 (FO 2007 N° 19)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 18 février 2008 (FO 2008 N° 14) et A
+25)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
 er
-du 22 décembre 2010 (FO 2010 N°51) avec effet au 1 janvier 2011
+N°51) avec effet au 1 janvier 2011
 26)
 RSN 152.130
 27)
@@ -447,6 +428,5 @@ FO 1993 N° 50
 28)
 Introduit par A du 7 mars 2007 (FO 2007 N° 19)
 24)
-25)
 
 5
