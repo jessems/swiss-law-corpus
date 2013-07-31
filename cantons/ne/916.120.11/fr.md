@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.11"
 title: "Arrêté sur l'organisation et le fonctionnement d'une commission de dégustation des vins d'appellation d'origine contrôlée (AOC)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/62482/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11809"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ des vins d'appellation d'origine contrôlée (AOC)
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’arrêté concernant les appellations des vins de Neuchâtel, du 4 juillet
@@ -186,8 +186,8 @@ commission AOC.
 3
 
 La décision du service de la consommation et des affaires vétérinaires peut
-faire l'objet d'un recours auprès du Département de l'économie, puis du
-Tribunal cantonal.
+faire l'objet d'un recours auprès du Département du développement territorial
+et de l'environnement (ci-après: le département), puis du Tribunal cantonal.
 4
 
 La loi sur la procédure et la juridiction administratives, du 27 juin 19793), est
@@ -209,8 +209,7 @@ tarifs en vigueur à la station viticole cantonale ou au service de la
 consommation et des affaires vétérinaires.
 Application
 
-Art. 8 Le Département de l’économie est chargé de l'exécution du présent
-arrêté.
+Art. 8 Le département est chargé de l'exécution du présent arrêté.
 
 Entrée en vigueur
 et publication
@@ -232,7 +231,11 @@ neuchâteloise.
 
 Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
 er
-N° 51) avec effet au 1 janvier 2011
+N° 51) avec effet au 1 janvier 2011. Dans tout le texte, la désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 RSN 152.130
 
 3
