@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.110"
 title: "Règlement d'exécution de la législation fédérale et cantonale en matière de licenciements collectifs, de placement public et privé et de location de services"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57253/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57256/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10832"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ de licenciements collectifs, de placement public et
 privé et de location de services (RSE)
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le service de l’emploi et la location de services (LSE), du
@@ -42,9 +43,9 @@ public de l’emploi.
 
 Département
 
-Art. 24) Le Département de l’économie (ci-après: le département) est chargé
-de l’application des dispositions fédérales et cantonales dans les domaines
-visés à l'article premier du présent règlement.
+Art. 24) Le Département de l’économie et de l'action sociale (ci-après: le
+département) est chargé de l’application des dispositions fédérales et
+cantonales dans les domaines visés à l'article premier du présent règlement.
 
 CHAPITRE 2
 Licenciements collectifs
@@ -58,12 +59,10 @@ sens de l’article 335g CO.
 
 Elle reçoit également les observations de la représentation des travailleurs ou,
 à défaut, des travailleurs, au sens de l'article 335g, alinéa 3, CO.
-Information et
-renseignements
 
-Art. 4 1La direction générale informe les autres entités du service de l'emploi
-(ci-après: le service) concernées par les projets de licenciements collectifs.
-FO 2004 No 68
+o
+
+FO 2004 N 68
 1)
 RS 823.11
 2)
@@ -71,11 +70,19 @@ RS 220
 3)
 RSN 813.10
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 813.110
+Information et
+renseignements
+
+Art. 4 1La direction générale informe les autres entités du service de l'emploi
+(ci-après: le service) concernées par les projets de licenciements collectifs.
 2
 
 Elle coordonne l'activité des différentes entités du service afin de tenter de
@@ -153,8 +160,7 @@ RS 823.111
 813.110
 b) délégation à
 Art. 8 1En application de l’article 49, alinéa 3, LEmpl, l’OSur peut déléguer la
-des organismes
-compétence de procéder aux contrôles prévus à l’article 7, alinéa 5, du présent
+des organismes compétence de procéder aux contrôles prévus à l’article 7, alinéa 5, du présent
 indépendants
 règlement à des organismes spécialisés indépendants de l’administration.
 de
