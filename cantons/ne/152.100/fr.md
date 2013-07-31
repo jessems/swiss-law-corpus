@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100"
 title: "Loi sur l'organisation du Conseil d'Etat et de l'administration cantonale"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/58552/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58553/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11072"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ sur l'organisation du Conseil d'Etat et de l'administration
 cantonale (LCE)
 
 Etat au
-28 mai 2013
+er
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et de la commission législative,
@@ -71,7 +72,8 @@ propose de faire au cours de cette législature.
 
 RLN IX 271
 1)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 2)
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
@@ -79,7 +81,8 @@ Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 4)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 
 1
 
@@ -171,12 +174,14 @@ d'exécution sous forme de règlements ou d'arrêtés.
 2
 
 RSN 601
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 
 152.100
 Traités
@@ -244,10 +249,13 @@ g) exerce les autres compétences que lui attribuent les lois.
 
 10)
 
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002 et L du 30
+er
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002 et L du 30
 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 11)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 12)
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
@@ -255,7 +263,8 @@ Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 14)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 
 3
 
@@ -331,16 +340,20 @@ membres au moins sont présents.
 
 15)
 
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 17)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 18)
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 19)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 20)
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
@@ -348,7 +361,8 @@ Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 22)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 16)
 
 4
@@ -362,7 +376,7 @@ présidente ou le président et la chancelière ou le chancelier d'Etat.
 Récusation
 
 Art. 2324) La récusation des membres du Conseil d'Etat est réglée par la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979 25).
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 197925).
 
 Présidence
 
@@ -422,19 +436,22 @@ l'intérieur de son département; le chancelier d'Etat ceux de la chancellerie.
 er
 
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 25)
 RSN 152.130
 26)
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 27)
-Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1er janvier 2002
+er
+Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 28)
 er
 Teneur selon L du 19 juin 2001 (FO 2001 N° 47) avec effet au 1 janvier 2002
 29)
-Introduit par L du 22 février 2011 (RSN 442.20; FO 2011 N° 10) avec effet au 1er janvier
+er
+Introduit par L du 22 février 2011 (RSN 442.20; FO 2011 N° 10) avec effet au 1 janvier
 2012
 30)
 er
@@ -546,16 +563,14 @@ Les départements
 Organisation
 
 Art. 4035)
+1bis
 
 1
 
-L'administration cantonale est divisée en cinq départements:
+L'administration cantonale est divisée en cinq départements.
 
-1. Département de la justice, de la sécurité et des finances (DJSF);
-2. Département de la santé et des affaires sociales (DSAS);
-3. Département de la gestion du territoire (DGT);
-4. Département de l'économie (DEC);
-5. Département de l'éducation, de la culture et des sports (DECS).
+Le Conseil d'Etat arrête leur dénomination.
+
 2
 
 Les départements et la chancellerie se subdivisent en services ou offices.
@@ -620,35 +635,34 @@ départements
 Art. 44 Lorsqu'une affaire relève de plusieurs départements, le chef du
 département qui la traite consulte le chef des autres départements concernés.
 
-Tâches du chef du Art. 45
+Tâches du chef du
 département
 
-Le chef du département a en particulier les tâches suivantes:
-
+Art. 45 Le chef du département a en particulier les tâches suivantes:
 a) il détermine périodiquement les objectifs à atteindre et les tâches à
 accomplir;
 b) il planifie les activités du département;
 c) il prépare le budget du département;
-
+d) il informe le Conseil d'Etat de l'accomplissement des principales tâches du
+département;
+e) il contrôle et coordonne les activités des services et offices qui lui sont
+subordonnés et veille à ce qu'ils collaborent entre eux;
 35)
 
 o
 
 o
 
-Teneur selon L du 2 février 1993 (FO 1993 N 12), L du 6 octobre 1993 (FO 1993 N 80) et L
-o
-du 25 janvier 2005 (FO 2005 N 10) avec effet au 31 mai 2005
+Teneur selon L du 6 octobre 1993 (FO 1993 N 80) et L du 25 janvier 2005 (FO 2005 N 10)
+er
+avec effet au 31 mai 2005 et L du 25 juin 2013 (FO 2013 N° 27) avec effet au 1 août 2013
 36)
-Teneur selon L du 2 février 1993 (FO 1993 No 12)
+o
+Teneur selon L du 2 février 1993 (FO 1993 N 12)
 
 7
 
 152.100
-d) il informe le Conseil d'Etat de l'accomplissement des principales tâches du
-département;
-e) il contrôle et coordonne les activités des services et offices qui lui sont
-subordonnés et veille à ce qu'ils collaborent entre eux;
 f) il revoit périodiquement l'organisation de son département en vue de
 l'adapter aux besoins et aux méthodes nouveaux;
 g) il règle le droit à la signature à l'intérieur du département;
@@ -747,7 +761,7 @@ Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécuti
 
 Loi promulguée par le Conseil d'Etat le 25 mai 1983.
 
-Disposition transitoire à la modification du 2 février 1993 41)
+Disposition transitoire à la modification du 2 février 199341)
 1
 
 La mention du département compétent dans le texte des lois et des décrets
@@ -762,7 +776,8 @@ compétent.
 RSN 152.100
 Abrogé par L du 30 octobre 2012 (RSN 151.10; FO 2012 N° 45) avec effet au 28 mai 2013
 41)
-FO 1993 No 12
+o
+FO 1993 N 12
 40)
 
 9
@@ -799,7 +814,7 @@ Traités .......................................................................
 Finances .................................................................................................
 Exécution ................................................................................................
 Surveillance sur les communes ...............................................................
-Autres compétences ................................................................................
+Autres compétences ...............................................................................
 Pouvoirs exceptionnels en cas de situations extraordinaires ...................
 Force armée ............................................................................................
 
@@ -827,7 +842,7 @@ Secret de fonction .............................................................
 18
 Délégation de compétence ......................................................................
 19
-Délégations du Conseil d'Etat ..................................................................
+Délégations du Conseil d'Etat .................................................................
 20
 Quorum ...................................................................................................
 21
