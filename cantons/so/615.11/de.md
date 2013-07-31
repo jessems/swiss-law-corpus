@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/77043/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/77044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "pdf"
 ---
 
 615.11
 Gebührentarif
-KRB vom 24. Oktober 1979 (Stand 1. Januar 2013)
+KRB vom 24. Oktober 1979 (Stand 1. August 2013)
 
 Der Kantonsrat von Solothurn
 gestützt auf § 371 des Gesetzes über die Einführung des Schweizerischen
@@ -3270,7 +3270,7 @@ Verfahren vor dem Präsidenten
 Verfahren vor der Gesamtkommission5)
 
 50-1'500
-50-6'000
+50-10'000
 
 d) Kantonales Steuergericht
 § 169.6)
@@ -3305,11 +3305,11 @@ ________________
 BGS 125.12.
 § 167 Fassung vom 24. Oktober 1990; GS 91, 788.
 § 168 Fassung vom 29. April 1985; GS 90, 54.
-Festlegung der Maximalgebühr am 4. Dezember 1991; GS 92, 267.
+§ 168 Absatz 2 Fassung vom 12. Dezember 2012.
 § 169 Fassung vom 22. Januar 1986; GS 90, 334.
-§ 169 litera a Fassung vom 4. Dezember 1991.
+§ 169 Buchstabe a Fassung vom 12. Dezember 2012.
 
-50-500
+50-3‘000
 
 615.11
 2. Gemeindesteuerrekurse1)
@@ -3786,4 +3786,5 @@ Inkrafttreten der Änderungen vom:
 1. September 2011;
 - 21. Juni 2011 am 1. Januar 2012;
 - 25. Januar 2012 am 1. Januar 2013;
-- 29. August 2012 am 1. Januar 2013.
+- 29. August 2012 am 1. Januar 2013;
+- 12. Dezember 2012 am 1. August 2013.
