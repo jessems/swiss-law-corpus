@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "521.10"
 title: "Règlement d'exécution de la loi d'application de la législation fédérale sur la protection de la population et sur la protection civile"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/54021/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10159"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ protection de la population et sur la protection civile
 
 Etat au
 er
-1 janvier 2012
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'application de la législation fédérale sur la protection de la population
@@ -33,7 +33,7 @@ CHAPITRE PREMIER
 Autorités
 Département
 
-Article premier Le Département de la justice, de la sécurité et des finances
+Article premier2) Le Département de la justice, de la sécurité et de la culture
 (ci-après: le département) est chargé de la mise en œuvre et de la
 coordination de la politique cantonale en matière de protection de la population
 et en matière de protection civile.
@@ -63,6 +63,20 @@ Art. 4 Est réputé catastrophe tout événement imprévu et subit qui cause ou
 peut causer des dommages et des pertes dont les effets ne peuvent être
 maîtrisés par les moyens usuels à disposition.
 
+o
+
+FO 2005 N 40
+1)
+RSN 521.1
+2)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+
+1
+
+521.10
 b) situations
 extraordinaires
 
@@ -70,15 +84,6 @@ Art. 5 On entend par situation extraordinaire une situation qui découle d'une
 menace ou d'une action illicite mettant en danger la souveraineté, les
 institutions démocratiques ou la survie de tout ou partie de la population.
 
-o
-
-FO 2005 N 40
-1)
-RSN 521.1
-
-1
-
-521.10
 c) état de
 nécessité
 
@@ -96,7 +101,7 @@ a) pour les cas de catastrophe:
 b) pour les situations extraordinaires:
 – un état-major civil de conduite (EMCD).
 
-Bureau permanent Art. 82) Le BPC est composé comme suit:
+Bureau permanent Art. 83) Le BPC est composé comme suit:
 de catastrophe
 a) composition
 – un ou une président-e, en la personne du-de la chef-fe de service;
@@ -127,12 +132,7 @@ Il établit notamment:
 – les plans généraux d'intervention et de secours en cas de catastrophe;
 – les documents concernant l'engagement des services, du matériel et des
 véhicules spécialisés;
-– les cahiers des charges.
-3
-
-Il fonctionne comme commission consultative du service, qui lui soumet les
-mesures préconisées dans le domaine de la protection de la population.
-2)
+3)
 
 2
 
@@ -140,6 +140,11 @@ Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) et A du 22 février 2010 (F
 N° 8)
 
 521.10
+– les cahiers des charges.
+3
+
+Il fonctionne comme commission consultative du service, qui lui soumet les
+mesures préconisées dans le domaine de la protection de la population.
 Etat-major de
 catastrophe
 a) composition
@@ -216,12 +221,13 @@ Art. 14 Les tâches de l'EMCD sont notamment les suivantes:
 participer aux exercices et cours en matière de protection de la
 population;
 2. En situation extraordinaire et de nécessité:
-a) garantir le maintien de l'activité gouvernementale et administrative;
-b) assurer l'information des autorités communales et de la population;
-c) maintenir l'ordre et la tranquillité sur le territoire cantonal;
+
 3
 
 521.10
+a) garantir le maintien de l'activité gouvernementale et administrative;
+b) assurer l'information des autorités communales et de la population;
+c) maintenir l'ordre et la tranquillité sur le territoire cantonal;
 d) assurer l'exécution des mesures de protection civile;
 e) accueillir et assister les réfugiés;
 f) maintenir le service de la santé publique en état de fonctionnement;
@@ -288,6 +294,10 @@ commandant-e respectif-ve.
 S'il apparaît qu'un événement a pris ou peut prendre les proportions d'une
 catastrophe au sens de l'article 4 ci-devant, le ou la responsable du centre
 engagé doit alerter immédiatement l'officier de service de la police cantonale.
+
+4
+
+521.10
 3
 
 Ils requièrent ensemble le déclenchement de tout ou partie d'ORCAN.
@@ -297,9 +307,6 @@ Ils requièrent ensemble le déclenchement de tout ou partie d'ORCAN.
 L'officier de service de la police cantonale alarme immédiatement le ou la
 chef-fe des opérations qui contacte le ou la chef-fe du département, à défaut,
 un autre membre du gouvernement, pour information.
-4
-
-521.10
 b) situations
 extraordinaires
 
@@ -318,7 +325,7 @@ planification, l'instruction et les exercices, sont supportés par l'Etat.
 
 L'article 10 de l'arrêté concernant l'organisation et l'intervention des centres de
 secours intercommunaux et des centres de renfort chimique, du 11 avril
-20013), est réservé.
+20014), est réservé.
 b) interventions
 
 Art. 21 1Les frais occasionnés par chaque intervention ORCAN sont répartis
@@ -330,7 +337,7 @@ Est réservé le droit de recours de l'Etat contre les tiers civilement
 responsables de la catastrophe.
 3
 
-L'article 34 de la loi sur la police du feu, du 7 février 19964), est réservé pour
+L'article 34 de la loi sur la police du feu, du 7 février 19965), est réservé pour
 les sinistres visés par cette loi.
 II. Situations
 extraordinaires
@@ -363,30 +370,31 @@ secours, à savoir:
 –
 –
 –
-–
-
-Domaines
-d'activité
 
 OPC Littoral centre;
 OPC Entre-deux-Lacs;
 OPC Littoral ouest;
 OPC Val-de-Travers;
 OPC Val-de-Ruz;
-OPC Montagnes neuchâteloises.
 
-Art. 25 Les domaines d'activité dévolus à chaque OPC sont l'aide à la
-conduite, la protection et l'assistance, la protection des biens culturels, l'appui
-et la logistique.
-3)
 4)
 
 RSN 174.210
 RSN 861.10
 
+5)
+
 5
 
 521.10
+– OPC Montagnes neuchâteloises.
+Domaines
+d'activité
+
+Art. 25 Les domaines d'activité dévolus à chaque OPC sont l'aide à la
+conduite, la protection et l'assistance, la protection des biens culturels, l'appui
+et la logistique.
+
 Missions
 a) en général
 
@@ -464,15 +472,15 @@ Les commissions de gestion ou les comités directeurs appliquent les
 prescriptions édictées par la Confédération et le canton, en particulier:
 a) ils représentent et administrent l'OPC;
 b) ils établissent les modalités de mise sur pied de l'OPC;
+
+6
+
+521.10
 c) ils proposent à la commune siège de l'OPC, la nomination du ou de la
 commandant-e ainsi que du personnel professionnel nécessaire;
 d) ils établissent et gèrent le budget de l'OPC;
 e) ils approuvent le plan annuel des cours de répétition ainsi que les
 engagements au profit de la collectivité;
-
-6
-
-521.10
 f) ils s'assurent d'une gestion et d'un entretien correct du matériel et des
 installations.
 
@@ -540,6 +548,10 @@ OPC de catégorie 6 ainsi qu'aux commandant-e-s des OPC de catégorie 1 à 5.
 Le grade de premier-lieutenant est attribué aux suppléant-e-s des
 commandant-e-s des OPC de catégorie 1 à 5 ainsi qu'aux chef-fe-s
 coordination d'assistance et chef-fe-s coordination d'appui.
+
+7
+
+521.10
 4
 
 Le grade de sergent est attribué aux caporaux lorsqu'ils-elles sont nommé-e-s
@@ -550,10 +562,6 @@ d'urgence.
 Le grade d'appointé est attribué aux personnes astreintes lorsqu'elles sont
 nommées en tant que spécialistes membres des formations d'intervention en
 cas d'urgence.
-
-7
-
-521.10
 Personnel de
 réserve
 
@@ -624,9 +632,13 @@ travaux de remise
 en état
 a) convocation
 
+8
+
 Art. 43 1Les membres des OPC sont convoqués par le canton pour des
 interventions s'étendant sur le plan cantonal et par l'OPC pour des
 interventions se déployant sur le plan régional ou communal.
+
+521.10
 2
 
 Les convocations pour les interventions au profit de la collectivité doivent
@@ -638,13 +650,10 @@ Le service règle la procédure par voie de directive.
 
 b) frais
 
-8
-
 Art. 44 Les dépenses occasionnées pour une intervention au profit de la
 collectivité ou pour des travaux de remise en état sont, en principe, à la charge
 du demandeur.
 
-521.10
 Jours de service
 
 Art. 45 1Les interventions en cas de catastrophe ou d'urgence et lors
@@ -711,6 +720,10 @@ deux cas, le cours est considéré comme pleinement accompli.
 
 Lorsque le cours de perfectionnement est divisé en jours isolés, il compte 14
 jours qui doivent s'accomplir en une période maximale de 4 ans.
+
+9
+
+521.10
 e) cours de
 répétition
 
@@ -730,12 +743,10 @@ professionnels
 
 Art. 52 Les instructeur-trice-s non professionnel-le-s engagé-e-s par le
 service pour dispenser l'instruction prévue à l'article 46, alinéa 1, du présent
-9
-
-521.10
 règlement accomplissent un service conformément à l'article 37 LPPCi. Dans
 ce cas, ils-elles peuvent être convoqué-e-s chaque année à 14 jours de
 service au plus.
+
 Droit particulier à
 la solde
 
@@ -792,22 +803,23 @@ Il en va de même de toute mesure prescrite qui n'est pas respectée.
 
 Si le délai n'est pas observé, le département fait exécuter, aux frais du
 propriétaire, la mesure ordonnée.
+
+10
+
+521.10
 Restitution des
 subventions en
 cas de
 désaffectation
 
-10
-
 Art. 58 En cas de désaffectation d'un ouvrage de protection (art. 49 LPPCi et
 29 OPCi), le canton exige la restitution des subventions cantonales versées,
 selon les mêmes critères retenus par la Confédération.
 
-521.10
 Section 7: Contribution de remplacement
 Principe
 
-Art. 595) 1Le montant de la contribution de remplacement est de 800 francs
+Art. 596) 1Le montant de la contribution de remplacement est de 800 francs
 par place protégée.
 2La
 
@@ -817,14 +829,14 @@ Obligations du
 canton et des
 communes
 
-Art. 606) 1Le canton est tenu de gérer un compte exclusivement libellé et
+Art. 607) 1Le canton est tenu de gérer un compte exclusivement libellé et
 réservé à l'encaissement des contributions de remplacement.
 2Les
 
 communes doivent obtenir l'autorisation du service avant d'utiliser les
 contributions de remplacement encaissées jusqu'au 31 décembre 2011 selon
 l'article 33 de la loi cantonale.
-Utilisation spéciale Art. 617)
+Utilisation spéciale Art. 618)
 
 Lorsque les exigences mentionnées à l'article 33 de la loi cantonale
 sont satisfaites, le service est compétent pour autoriser les communes à
@@ -853,7 +865,7 @@ temps que la demande de sanction préalable ou définitive.
 Le Conseil communal transmet le dossier au service de l'aménagement du
 territoire ainsi que son préavis, dans les délais et selon la procédure définie
 par le règlement d'exécution de la loi sur les constructions, du 16 octobre
-19968).
+19969).
 3
 
 Le service de l'aménagement du territoire se charge de mettre le dossier en
@@ -863,20 +875,11 @@ circulation auprès du service de la sécurité civile et militaire.
 Le service examine si les plans d'abris sont conformes aux exigences
 requises et préavise le dossier à l'intention du service de l'aménagement du
 territoire.
-Dispense de
-construction
-d'abris et
-contribution de
-remplacement
 
-Art. 64 1La demande de dispense de construction d'abris doit être adressée
-au Conseil communal en même temps que la demande de sanction préalable
-ou définitive.
-
-5)
 6)
 7)
 8)
+9)
 
 er
 
@@ -890,6 +893,15 @@ RSN 720.1
 11
 
 521.10
+Dispense de
+construction
+d'abris et
+contribution de
+remplacement
+
+Art. 64 1La demande de dispense de construction d'abris doit être adressée
+au Conseil communal en même temps que la demande de sanction préalable
+ou définitive.
 2
 
 Le Conseil communal transmet le dossier au service de l'aménagement du
@@ -909,7 +921,7 @@ Communes
 autonomes
 
 Art. 65 Pour les communes qui disposent de moyens de contrôle suffisants
-au sens de la loi cantonale sur les constructions, du 25 mars 19969), leur
+au sens de la loi cantonale sur les constructions, du 25 mars 199610), leur
 service d'urbanisme agit en lieu et place du service de l'aménagement du
 territoire.
 
@@ -917,7 +929,7 @@ Emoluments
 
 Art. 66 1Le service fixe les émoluments dus dans le cas prévu à l'article 64 du
 présent règlement, conformément à l'article 3 de l'arrêté d'exécution de la loi
-concernant les émoluments, du 7 janvier 192110).
+concernant les émoluments, du 7 janvier 192111).
 2
 
 Les contrôles subséquents de conformité des abris privés sont aussi sujets à
@@ -956,10 +968,8 @@ Le solde restant en fin d'année est versé sur un compte de réserve destiné �
 absorber les fluctuations financières annuelles générées par les frais
 d'investissement.
 
-Section 10: Fonctions professionnelles
-
-9)
 10)
+11)
 
 12
 
@@ -967,6 +977,7 @@ RSN 720.0
 RSN 152.150.10
 
 521.10
+Section 10: Fonctions professionnelles
 Principe
 
 Art. 72 En établissant leur budget, les commissions de gestion et les comités
@@ -1007,32 +1018,31 @@ abrogées
 
 Art. 77 Sont abrogés dès l'entrée en vigueur du présent arrêté:
 a) l'arrêté d'application de la loi d'exécution de la législation fédérale sur la
-protection civile, du 22 janvier 199711);
+protection civile, du 22 janvier 199712);
 b) l'arrêté concernant le regroupement des communes et les formations
 d'intervention de la protection civile en cas d'urgence, du 14 décembre
-199812);
+199813);
 c) l'arrêté relatif à la création d'une organisation d'intervention et de conduite
 en cas de catastrophe et dans des situations extraordinaires, du 30
-novembre 199813).
+novembre 199814).
 
 Entrée en vigueur
 et publication
 
-Art. 78 1Le Département de la justice, de la sécurité et des finances est
-chargé de l'application du présent règlement, qui entre en vigueur le 1er juin
-2005.
+Art. 78 1Le département est chargé de l'application du présent règlement, qui
+entre en vigueur le 1er juin 2005.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-11)
+12)
 
 FO 1997 N° 8
 FO 1998 N° 97
-13)
+14)
 FO 1998 N° 93
-12)
+13)
 
 13
 
