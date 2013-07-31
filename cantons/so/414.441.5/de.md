@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.441.5"
 title: "Reglement über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitätsschulen des Kantons Solothurn"
 lang: "de"
-version: "2012-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.441.5/versions/3977/show_as_json"
+version: "2013-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.441.5/versions/4205/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15959"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitä
 
 (Promotionsreglement Maturitätsschulen)
 
-Vom 30.03.1998 (Stand 01.08.2012)
+Vom 30.03.1998 (Stand 01.08.2013)
 
 Das Erziehungs-Departement[^1] des Kantons Solothurn
 
@@ -35,7 +35,7 @@ verfügt:
 
 <sup>1</sup> Gegen Verfügungen auf Grund dieses Reglementes kann innert 10 Tagen beim Departement für Bildung und Kultur Beschwerde eingereicht werden.
 
-# 2. Aufnahme, Wechsel des Maturitätsprofils und einzelner Fächer
+# 2. Aufnahme und Wechsel einzelner Fächer\*
 
 ###### § 4 Zeitpunkt der Aufnahme
 
@@ -83,7 +83,7 @@ verfügt:
 
 <sup>2</sup> Schüler oder Schülerinnen, die in einem anderen Kanton ein Verfahren bestanden haben, das zum Eintritt in die Maturitätsschule berechtigt, werden ohne weiteres Verfahren aufgenommen.\*
 
-<sup>3</sup> Für die Sonderklasse stützt sich die Aufnahme zusätzlich auf einen sportlichen beziehungsweise musischen Leistungsausweis. Über die Aufnahme entscheidet die Schulleitung.\*
+<sup>3</sup> …\*
 
 ###### § 12 Globalurteil
 
@@ -121,13 +121,13 @@ verfügt:
 - a)\* Schüler und Schülerinnen der Sekundarschule E, wenn sie in der Prüfung (vier Teilnoten) und im Globalurteil zusammen mindestens 17 Punkte erreichen oder, sofern ein Globalurteil nicht beigebracht werden kann (§ 12 Abs. 3), 16 Punkte.
 - b)\* …
 
-<sup>2</sup> Die ergänzenden Anforderungen für die Sonderklasse von sportlich oder musisch besonders begabten Schüler und Schülerinnen werden von der Schulleitung geregelt.\*
+<sup>2</sup> …\*
 
 ###### § 18\* Zuständige Instanzen
 
 <sup>1</sup> Bei Aufnahmen aufgrund eines Aufnahmeverfahrens mit Aufnahmeprüfung und Globalurteil entscheidet die Prüfungskonferenz.\*
 
-<sup>2</sup> Über die Aufnahme in die Sonderklasse entscheidet die Schulleitung.
+<sup>2</sup> …\*
 
 ###### § 19\* Form der Aufnahme
 
@@ -137,11 +137,13 @@ verfügt:
 
 <sup>3</sup> …\*
 
-###### § 20\* Wechsel des Maturitätsprofils, des Schwerpunktfachs und des Ergänzungsfachs\*
+###### § 20\* Wechsel des Schwerpunkt- und Ergänzungsfachs\*
 
-<sup>1</sup> Die Schulleitung kann auf Ende des 1. Semesters des 1. Jahres auf schriftliches Gesuch hin einen Profilwechsel bewilligen. Der Gesuchsteller bzw. die Gesuchstellerin verpflichtet sich zur Nacharbeit.
+<sup>1</sup> Die Schulleitung kann auf Ende des ersten Semesters des ersten Jahres auf schriftliches Gesuch hin einen Wechsel des Schwerpunktfachs bewilligen.\*
 
-<sup>2</sup> Innerhalb eines Profils kann die Schulleitung auf schriftliches Gesuch hin auch zu einem späteren Zeitpunkt einen Wechsel des Schwerpunktfaches bewilligen. Der Gesuchsteller oder die Gesuchstellerin verpflichtet sich zur Nacharbeit im neuen Schwerpunktfach.
+<sup>2</sup> Ein Wechsel des Schwerpunktfachs zu einem späteren Zeitpunkt wird nur in Ausnahmefällen bewilligt.\*
+
+<sup>2<sup>bis</sup></sup> Die Gesuchstellenden verpflichten sich zur Nacharbeit im neuen Schwerpunktfach.\*
 
 <sup>3</sup> Das Ergänzungsfach kann nur im Falle einer Repetition neu gewählt werden.\*
 
@@ -193,7 +195,7 @@ verfügt:
 
 ###### § 27 Promotionsfächer
 
-<sup>1</sup> Für die Promotion sind die folgenden Fächer massgebend, soweit sie gemäss dem vom betreffenden Schüler oder von der Schülerin gewählten Maturitätsprofil besucht werden müssen:[^3]\*
+<sup>1</sup> Für die Promotion sind die folgenden Fächer massgebend, soweit sie je nach dem gewählten Schwerpunktfach besucht werden müssen:[^3]\*
 
 - a) Deutsch;
 - b) Französisch oder Italienisch;
@@ -306,7 +308,7 @@ verfügt:
 
 <sup>1</sup> Die Änderungen treten am 1. August 2006 in Kraft. Vorbehalten bleibt das Inkrafttreten der Änderung der Verordnung über die Maturitätsschulen des Kantons Solothurn[^5] und das Inkrafttreten der Änderung der Verordnung über die Erteilung der Maturität an den Maturitätsschulen des Kantons Solothurn (Maturitätsverordnung)[^6].
 
-<sup>2</sup> Die §§ 11 Absatz 3, 17 Absatz 2, 18 Absatz 2, 22<sup>bis</sup> treten am 31. Juli 2013 ausser Kraft, die §§ 22<sup>bis</sup>, 23<sup>bis</sup>, 28<sup>bis</sup>, 32<sup>bis</sup>, 33 Absatz 4 und 39<sup>bis</sup> am 31. Juli 2018.\*
+<sup>2</sup> Die §§ 11 Absatz 3, 17 Absatz 2 und 18 Absatz 2 treten am 31. Juli 2013 ausser Kraft, die §§ 22<sup>bis</sup>, 23<sup>bis</sup>, 28<sup>bis</sup>, 32<sup>bis</sup>, 33 Absatz 4 und 39<sup>bis</sup> am 31. Juli 2018.\*
 
 ###### § 39<sup>ter</sup>\* Übergangsbestimmung
 
@@ -361,6 +363,7 @@ GS 94, 440
 | 21.05.2012 | 01.08.2012 | § 11 Abs. 1 | geändert | GS 2012, 33 |
 | 21.05.2012 | 01.08.2012 | § 11 Abs. 2 | geändert | GS 2012, 33 |
 | 21.05.2012 | 01.08.2012 | § 11 Abs. 3 | geändert | GS 2012, 33 |
+| 21.05.2012 | 01.08.2013 | § 11 Abs. 3 | aufgehoben | GS 2012, 33 |
 | 21.05.2012 | 01.08.2012 | § 12 Abs. 1 | geändert | GS 2012, 33 |
 | 21.05.2012 | 01.08.2012 | § 13 | aufgehoben | GS 2012, 33 |
 | 21.05.2012 | 01.08.2012 | § 14 | Sachüberschrift geändert | GS 2012, 33 |
@@ -375,11 +378,20 @@ GS 94, 440
 | 21.05.2012 | 01.08.2012 | § 16 Abs. 2 | geändert | GS 2012, 33 |
 | 21.05.2012 | 01.08.2012 | § 17 Abs. 1, a) | geändert | GS 2012, 33 |
 | 21.05.2012 | 01.08.2012 | § 17 Abs. 1, b) | aufgehoben | GS 2012, 33 |
+| 21.05.2012 | 01.08.2013 | § 17 Abs. 2 | aufgehoben | GS 2012, 33 |
 | 21.05.2012 | 01.08.2012 | § 18 Abs. 1 | geändert | GS 2012, 33 |
+| 21.05.2012 | 01.08.2013 | § 18 Abs. 2 | aufgehoben | GS 2012, 33 |
 | 21.05.2012 | 01.08.2012 | § 20 | Sachüberschrift geändert | GS 2012, 33 |
 | 21.05.2012 | 01.08.2012 | § 20 Abs. 3 | geändert | GS 2012, 33 |
 | 21.05.2012 | 01.08.2012 | § 39<sup>bis</sup> Abs. 2 | geändert | GS 2012, 33 |
+| 21.05.2012 | 01.08.2013 | § 39<sup>bis</sup> Abs. 2 | geändert | GS 2012, 33 |
 | 21.05.2012 | 01.08.2012 | § 39<sup>ter</sup> | eingefügt | GS 2012, 33 |
+| 01.07.2013 | 01.08.2013 | Titel 2. | geändert | GS 2013, 24 |
+| 01.07.2013 | 01.08.2013 | § 20 | Sachüberschrift geändert | GS 2013, 24 |
+| 01.07.2013 | 01.08.2013 | § 20 Abs. 1 | geändert | GS 2013, 24 |
+| 01.07.2013 | 01.08.2013 | § 20 Abs. 2 | geändert | GS 2013, 24 |
+| 01.07.2013 | 01.08.2013 | § 20 Abs. 2<sup>bis</sup> | eingefügt | GS 2013, 24 |
+| 01.07.2013 | 01.08.2013 | § 27 Abs. 1 | geändert | GS 2013, 24 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -389,6 +401,7 @@ GS 94, 440
 | Erlasstitel | 30.07.2003 | 01.08.2003 | geändert | - |
 | § 2 | 10.12.2001 | 01.08.2002 | aufgehoben | - |
 | § 3 | 10.12.2001 | 01.08.2002 | totalrevidiert | - |
+| Titel 2. | 01.07.2013 | 01.08.2013 | geändert | GS 2013, 24 |
 | § 5 Abs. 1 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
 | § 5 Abs. 2 | 21.05.2012 | 01.08.2012 | eingefügt | GS 2012, 33 |
 | § 6 Abs. 1 | 30.07.2003 | 01.08.2003 | geändert | - |
@@ -399,6 +412,7 @@ GS 94, 440
 | § 11 Abs. 2 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
 | § 11 Abs. 3 | 31.05.2006 | 01.08.2006 | eingefügt | - |
 | § 11 Abs. 3 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
+| § 11 Abs. 3 | 21.05.2012 | 01.08.2013 | aufgehoben | GS 2012, 33 |
 | § 12 Abs. 1 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
 | § 12 Abs. 2 | 10.12.2001 | 01.08.2002 | geändert | - |
 | § 13 | 21.05.2012 | 01.08.2012 | aufgehoben | GS 2012, 33 |
@@ -418,18 +432,25 @@ GS 94, 440
 | § 17 Abs. 1, a) | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
 | § 17 Abs. 1, b) | 21.05.2012 | 01.08.2012 | aufgehoben | GS 2012, 33 |
 | § 17 Abs. 2 | 31.05.2006 | 01.08.2006 | geändert | - |
+| § 17 Abs. 2 | 21.05.2012 | 01.08.2013 | aufgehoben | GS 2012, 33 |
 | § 18 | 31.05.2006 | 01.08.2006 | totalrevidiert | - |
 | § 18 Abs. 1 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
+| § 18 Abs. 2 | 21.05.2012 | 01.08.2013 | aufgehoben | GS 2012, 33 |
 | § 19 | 06.04.2000 | 01.08.2000 | totalrevidiert | - |
 | § 19 Abs. 1 | 30.07.2003 | 01.08.2003 | geändert | - |
 | § 19 Abs. 2 | 30.07.2003 | 01.08.2003 | aufgehoben | - |
 | § 19 Abs. 3 | 30.07.2003 | 01.08.2003 | aufgehoben | - |
 | § 20 | 30.07.2003 | 01.08.2003 | totalrevidiert | - |
 | § 20 | 21.05.2012 | 01.08.2012 | Sachüberschrift geändert | GS 2012, 33 |
+| § 20 | 01.07.2013 | 01.08.2013 | Sachüberschrift geändert | GS 2013, 24 |
+| § 20 Abs. 1 | 01.07.2013 | 01.08.2013 | geändert | GS 2013, 24 |
+| § 20 Abs. 2 | 01.07.2013 | 01.08.2013 | geändert | GS 2013, 24 |
+| § 20 Abs. 2<sup>bis</sup> | 01.07.2013 | 01.08.2013 | eingefügt | GS 2013, 24 |
 | § 20 Abs. 3 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
 | § 22<sup>bis</sup> | 31.05.2006 | 01.08.2006 | eingefügt | - |
 | § 23<sup>bis</sup> | 31.05.2006 | 01.08.2006 | eingefügt | - |
 | § 27 Abs. 1 | 06.04.2000 | 01.08.2000 | geändert | - |
+| § 27 Abs. 1 | 01.07.2013 | 01.08.2013 | geändert | GS 2013, 24 |
 | § 27 Abs. 2 | 06.04.2000 | 01.08.2000 | geändert | - |
 | § 27 Abs. 3 | 10.12.2001 | 01.08.2002 | geändert | - |
 | § 27 Abs. 4 | 30.07.2003 | 01.08.2003 | eingefügt | - |
@@ -441,12 +462,13 @@ GS 94, 440
 | § 37 | 30.07.2003 | 01.08.2003 | totalrevidiert | - |
 | § 39<sup>bis</sup> | 31.05.2006 | 01.08.2006 | eingefügt | - |
 | § 39<sup>bis</sup> Abs. 2 | 21.05.2012 | 01.08.2012 | geändert | GS 2012, 33 |
+| § 39<sup>bis</sup> Abs. 2 | 21.05.2012 | 01.08.2013 | geändert | GS 2012, 33 |
 | § 39<sup>ter</sup> | 21.05.2012 | 01.08.2012 | eingefügt | GS 2012, 33 |
 | § 40 | 30.07.2003 | 01.08.2003 | aufgehoben | - |
 
 [^1]: Ab 1. August 2000 Bezeichnung: Departement für Bildung und Kultur.
 [^2]: BGS 414.111.
-[^3]: Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
+[^3]: Die Aufzählung wurde gemäss RRB Nr. 2010/980 vom 1. Juni 2010 angepasst.
 [^4]: BGS 414.114.
 [^5]: BGS 414.114.
 [^6]: BGS 414.471.11.
