@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.300"
 title: "Verordnung über die Defizitfinanzierung der Institutionen der Berufsbildung und weiterführender Bildungsangebote"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/51589/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/51596/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9773"
 format: "pdf"
 ---
@@ -43,7 +43,7 @@ und Rechnungslegung das harmonisierte Rechnungsmodell der öffentlichen Hand.
 
 1) BR 110.100
 
-01.12.2012
+01.08.2013
 
 1
 
@@ -95,38 +95,47 @@ auch Klassen verwandter Berufe und, beziehungsweise oder, verschiedener Lehrjahr
 3
 Das Amt kann das Führen von Klassen und Gruppen unter zehn Lernenden auf begründetes Gesuch hin bewilligen. Gesuche sind mindestens
 zehn Tage vor Schuljahresbeginn dem Amt einzureichen.
-Art. 9
-Die für die Anrechnung massgebenden Höchstgehälter richten sich nach
-der Funktionseinreihung der kantonalen Personalgesetzgebung und werden in einem Anhang zu dieser Verordnung festgelegt. Im Übrigen gelten
-für die Anrechnung sämtlicher Personalaufwendungen inklusive Sozial1
-
+Art. 9 3)
+1
+Die für die Anrechnung massgebenden Höchstgehälter werden im
+Anhang dieser Verordnung festgelegt. Für die Anrechnung weiterer
+Personalaufwendungen inklusive Sozialleistungen gelten die kantonalen
+personalrechtlichen Bestimmungen sowie die weiteren, auf die Bündner
+Kantonsschule angewandten Regelungen sinngemäss.
 1) Fassung gemäss VO über die Anpassung von regierungsrätlichen Verordnungen
 
 im Zusammenhang mit der Einführung des HRM2; mit RB vom 25. September
 2012 auf den 1. Dezember 2012 in Kraft gesetzt.
 2) BR 710.100, 710.110 und 710.200
+3) Fassung gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
+getreten.
 
 2
 
-01.12.2012
+01.08.2013
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
 
 430.300
 
-leistungen die Bestimmungen der kantonalen Personalverordnung 1) sinngemäss.
-2
+Über die beitragsrechtliche Anerkennung einer subjektiven Höher- oder
+Tiefereinreihung im Sinne der kantonalen Personalgesetzgebung
+entscheidet das Departement auf Antrag der Institution nach Anhörung des
+kantonalen Personalamtes.
+3
 Als Lehrmittel anrechenbar sind die für die Stoffvermittlung eingesetzten
 Unterrichtsmittel, die nicht für die Lernenden bestimmt sind und im
 Eigentum der Bildungsinstitution bleiben.
-3
+4
 Für die Benutzung des Schul- und Unterrichtsraumes schliessen die
 Schulträgerschaften entsprechende Mietverträge ab, sofern die Räumlichkeiten nicht ihr Eigentum sind. Die Mietverträge sind vor dem Abschluss
 dem Departement zur Genehmigung zu unterbreiten. Die genehmigten
 Mietkosten sind anrechenbar.
-4
+5
 Die übrigen anrechenbaren Kosten werden durch das Departement im
 Jahreskontrakt festgehalten.
+2
+
 Art. 10
 Als anrechenbare Erträge gelten Schul- und Studiengelder, Beiträge ande- Anrechenbare
 Erträge
@@ -158,9 +167,7 @@ jeweiligen Ansatz der geltenden interkantonalen Schuldgeldvereinbarungen zuzügl
 3
 Für Ausbildungen, welche keiner interkantonalen Vereinbarung unterstehen, stellt die Schule die anteilmässigen Vollkosten in Rechnung. Sofern
 die Schulgelder von ausserkantonalen Lernenden einen Deckungsbeitrag
-1) BR 170.410
-
-01.12.2012
+01.08.2013
 
 3
 
@@ -227,7 +234,7 @@ Die nachfolgenden Erlasse werden aufgehoben:
 
 4
 
-01.12.2012
+01.08.2013
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
 
@@ -245,7 +252,7 @@ Institutionen der Berufsbildung und weiterführender Bildungsangebote.
 Art. 18
 Diese Verordnung tritt rückwirkend auf den 1. Januar 2008 in Kraft.
 
-01.12.2012
+01.08.2013
 
 Inkrafttreten
 
@@ -264,8 +271,10 @@ Besoldung und
 Pflichtpensen
 
 Art. 1
-1
-Die in diesem Anhang fixierten höchstanrechenbaren anerkennbaren Ansätze für die Besoldung basieren auf dem Gehaltsklassensystem der kantonalen Verwaltung.
+1 1)
+Die in diesem Anhang fixierten höchstanrechenbaren Ansätze für die
+Besoldung basieren auf dem Funktionsklassensystem der kantonalen
+Verwaltung.
 2
 Bei der konkreten Festsetzung der Löhne müssen die Schulträgerschaften gegebenenfalls tiefere ortsübliche Ansätze einhalten.
 3
@@ -276,12 +285,6 @@ II.
 
 Schulgrösse
 
-Kategorien von
-Mitarbeitenden
-und höchstanerkannte Gehälter
-
-6
-
 Allgemeines
 
 Lohnregelung an Brückenangeboten, Berufsfachschulen
@@ -290,193 +293,160 @@ und Gastgewerblicher Fachschule
 Art. 2
 1
 Eine aufgabengerechte und differenzierte Lohnbestimmung ist bei bestimmten Funktionen abhängig von der Schulgrösse. Unterschieden werden:
-a) Kleine Schulen sind solche ohne vollamtliche Schulleitung;
-b) Mittlere Schulen haben eine vollamtliche Schulleitung und erteilen
-gesamthaft weniger als 24 000 Lektionen;
-c) Grosse Schulen erteilen mehr als 24 000 Lektionen.
-2
-Grosse Schulen haben die Möglichkeit, pro 24 000 erteilte Lektionen je
-eine Stellvertretung der Schulleitung zu bestimmen.
-Art. 3
-Folgende Kategorien von Lehrpersonen und Mitarbeitenden werden
-unterschieden sowie die höchstanerkannten Gehälter gemäss Gehaltsklassensystem der kantonalen Verwaltung wie folgt festgesetzt:
-1
+a) 2)Schulen, welche mehr als 24 000 Lektionen erteilen, gelten als
+grosse Schulen. Sie haben die Möglichkeit, pro 24 000 erteilte Lektionen je ein vollamtliches Schulleitungsmitglied zu bestimmen;
+b) 3)Schulen, welche insgesamt weniger als 24 000 Lektionen erteilen,
+haben Anrecht auf eine anteilmässige Schulleitung. Der anrechenbare
+Anteil und die anrechenbare Einreihung werden individuell vom
+Departement festgelegt.
 
-01.12.2012
+1) Fassung gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
+
+getreten.
+2) Fassung gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
+
+getreten.
+3) Fassung gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
+
+getreten.
+
+6
+
+01.08.2013
+
+Defizitfinanzierung an den Institutionen der Berufsbildung
 
 430.300
 
-Defizitfinanzierung an den Institutionen der Berufsbildung
-a)
+c) ... 1)
+2
+... 2)
+Art. 3
+3)Folgende Kategorien von Lehrpersonen und Mitarbeitenden werden Kategorien von
+unterschieden sowie die höchstanerkannten Gehälter gemäss Mitarbeitenden
+und höchstanerFunktionsklassensystem der kantonalen Verwaltung wie folgt festgesetzt: kannte Gehälter
+Funktion
+Funktionsklasse
 
-Hauptamtliche Mitarbeitende
+1
 
-Kategorie
+Rektor/-in, Direktor/-in
+(grosse Schule)
+Schulleitungsmitglied
+(Vizedirektor/-in, Prorektor/-in, Konrektor/-in etc.
+einer grossen Schule)
+BM-Lehrperson
+und Lehrpersonen für Fächer, für welche ein
+Hochschulstudium erforderlich ist
+ABU-Lehrperson
+Berufskundelehrperson IV
+(Höhere Fachprüfung mit eidg. Diplom oder
+Master, mit berufspädagogischer Bildung von 1800
+Lernstunden)
+Berufskundelehrperson III
+(Höhere Fachprüfung mit eidg. dipl. oder Master,
+mit berufspädagogischer Bildung von 300
+Lernstunden)
+Berufskundelehrperson II
+(Höhere Fachschule oder Bachelor, mit berufspädagogischer Bildung von 1800)
+Sportlehrperson
+(Hochschulabschluss als Sportlehrperson)
 
-Funktion/Ausbildung
-
-Schulleitende
-
-von grossen Schulen
-von mittleren Schulen mit einem
-Abschluss als Mittelschullehrperson II
-von mittleren Schulen ohne Abschluss als Mittelschullehrperson II
-mit einem Abschluss als Mittelschullehrperson II
-ohne Abschluss als Mittelschullehrperson II
-mit abgeschlossenem Hochschulstudium, Diplom für das
-höhere Lehramt und mehrjähriger Berufserfahrung
-mit abgeschlossenem Sekundarlehrstudium
-mit eidg. Diplom als Berufsschullehrperson oder vom Bund
-als gleichwertig anerkannte
-Ausbildung; Diplom als Turnund Sportlehrperson I oder II
-mit eidg. Diplom als Berufsschullehrperson EHB
-mit Diplom einer höheren Fachschule oder höhere Fachprüfung
-(Meisterdiplom, etc.); Reallehrdiplom oder Diplom als
-Sportlehrperson ESSM
-mit Spezialausbildung als Berufswahllehrperson beim
-Schweizerischen Verband für
-Berufsberatung (SVB)
-mit einem oder mehreren Fachlehrdiplomen (z.B. Tastaturschreiben), Primarlehrpersonen,
-Handarbeitslehrpersonen u.ä.
-in leitender Stellung im administrativen Schulbereich
-in ausführender Stellung im administrativen Schulbereich
-mit gewerblicher Ausbildung im
-Haus- und Liegenschaftsdienst
-
-Stellvertretende von Schulleitenden grosser Schulen
-
-Mittelschullehrperson II
-
-Mittelschullehrperson I
-Berufsschullehrperson II
-
-Berufsschullehrperson I
-
-Berufswahllehrperson
-
-Fachlehrpersonen
-
-Kaufmännische Kaderfunktionen
-Kaufmännische Funktionen
-Hauswarte und Hauswartinnen
-
-01.12.2012
-
-Lohnklasse
 25
 23
 
-22
-
-23
-22
-21,5
+21
 
 20
-20
 
-+ ½ Funktionsklasse
-18
+1) Aufgehoben gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
 
-18
+getreten.
+2) Aufgehoben gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
 
-17
+getreten.
+3) Fassung gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
 
-13-18
-9-12
-10
+getreten.
+01.08.2013
 
 7
 
 430.300
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
-b)
 
-Nebenamtliche Mitarbeitende
+Berufskundelehrperson I
+19
+(Höhere Fachschule oder Bachelor, mit berufspädagogischer Bildung von 300 Lernstunden)
+Berufswahllehrperson
+(Unterrichtsberechtigung für Sekundarstufe I mit
+Zusatzausbildung als Berufswahlcoach)
+18
+Fachlehrperson II
+(Höhere Fachprüfung mit eidg. Diplom oder
+Unterrichtsberechtigung für Sekundarstufe I)
+Fachlehrperson I
+15
+(Berufsprüfung mit Fachausweis)
+Bei nachstehenden Funktionen ohne Spezifikation oder mit mehreren
+möglichen Funktionsklassen erfolgt die definitive Zuteilung zu einer
+Funktionsklasse aufgrund des Pflichtenheftes nach Rücksprache mit dem
+zuständigen Amt.
+Funktion
+Funktionsklasse
+Höhere Stabsfunktion
+19
+Leiter/-in IT
+18
+Abteilungsleiter/-in Services
+17
+I +D Spezialist/-in II
+15
+(mit Bachelor)
+Personal Sachbearbeiter/-in II
+14
+(mit eidg. Fachausweis)
+Buchhalter/-in
+(mit eidg. Fachausweis)
+I+D Spezialist/-in I
+13
+(mit eidg. Fähigkeitszeugnis)
+Sekretär/-in I - IV
+10 - 13
+Hauswart/-in
+10
+Sekretär/-in, Telefonist/-in
+8/9
+Büro-Assistent/-in
+7/8
+2 1)
+Teilzeitbeschäftigte werden ihrer Funktion gemäss anteilmässig entlöhnt. Für vollamtliche Lehrpersonen von Berufsfachschulen, die ein
+Teilpensum von maximal 30 Prozent an Brückenangeboten erfüllen, sind
+die Ansätze für Lehrpersonen an Berufsfachschulen anrechenbar. Für
+vollamtliche Lehrpersonen von Brückenangeboten, die einzelne
+Unterrichtsfächer an einer Berufsfachschule erteilen, kann durch das
+1) Fassung gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
 
-Kategorie
-
-Funktion/Ausbildung
-
-Entschädigung
-
-Schulleitende kleiner
-Schulen
-
-Lehrpersonen, die nebenamtlich die Schulleitungsfunktion an einer
-kleinen Schule ausüben
-Lehrpersonen mit einer
-unter Artikel 3 litera a
-erwähnten Fachqualifikation, die semesterweise
-und regelmässig Unterricht von mindestens acht
-Wochenlektionen erteilen
-Lehrpersonen mit einer
-unter Artikel 3 litera a
-erwähnten Fachqualifikation, die semesterweise
-und regelmässig weniger
-als acht Wochenlektionen
-Unterricht an der gleichen Schule erteilen oder
-in Abendkursen, in branchenbezogenen Unterrichtsfächern oder als
-Stellvertreter/innen
-einzelne Stunden erteilen.
-Lehrpersonen, die in
-Stellvertretungsfunktion
-während kurzer Zeit
-Unterricht erteilen
-
-Funktionszulage, deren
-Höhe im Schulreglement
-über die Pflichtpensen
-geregelt wird.
-Lohnklasse gemäss Artikel 3 litera a anteilsmässig
-
-Lehrbeauftragte
-
-Nebenamtlehrpersonen
-
-Stellvertretung von Lehrpersonen
-
-Aushilfen im administrativen Bereich
-
-Reinigungspersonal
-
-Kaufmännische Ausbildung oder mehrjährige
-Erfahrung im administrativen Bereich
-Mitarbeitende im Bereich
-Reinigung
-
-Lohnklasse gemäss Artikel 3 litera a, geteilt
-durch Schulwochen und
-Pflichtpensum. Es werden nur die effektiv erteilten Lektionen vergütet. In diesem Ansatz ist
-die Feiertags- und
-Ferienentschädigung enthalten.
-
-Lohnklasse gemäss Artikel 3 litera a Stufe 0, geteilt durch Schulwochen
-und Pflichtpensum. In
-diesem Ansatz ist die
-Feiertags- und Ferienentschädigung enthalten.
-Gehaltsklasse gemäss
-kantonalem Einreihungsplan geteilt durch 2200
-Stunden.
-Gehaltsklasse gemäss
-kantonalem Einreihungsplan geteilt durch 2200
-Stunden.
-
-Das Departement kann auf Antrag der Schulleitung in Ausnahmefällen
-für Lehrpersonen eine besondere Unterrichtsbefähigung als gleichwertig
-zu den oben erwähnten Fachqualifikationen bezeichnen. Es kann auch Nebenamtlehrpersonen mit weniger als acht Wochenlektionen Unterricht als
-Lehrbeauftragte anerkennen.
-
-2
+getreten.
 
 8
 
-01.12.2012
+01.08.2013
+
+Defizitfinanzierung an den Institutionen der Berufsbildung
 
 430.300
 
-Defizitfinanzierung an den Institutionen der Berufsbildung
+Departement eine anteilmässige Einstufung als Lehrperson von
+Berufsfachschulen genehmigt werden.
+3 1)
+Für Lehrpersonen, welche die gesetzlichen Mindestanforderungen
+nicht erfüllen, kann das Departement auf Antrag der Schulleitung in
+Ausnahmefällen eine individuelle Unterrichtsbewilligung erteilen.
+Lehrpersonen mit einer individuellen Unterrichtsbewilligung sind mindestens eine Gehaltsklasse tiefer einzureihen als Lehrpersonen der
+entsprechenden Funktionsklasse, welche alle formalen Anforderungen
+erfüllen.
 
 III.
 
@@ -487,254 +457,159 @@ Art. 4
 Die Löhne im Bereich der Schulleitung, des Unterrichts, des Technolo- Grundsatz
 gie- und Wissenstransfers sowie der anwendungsorientierten Forschung
 und Entwicklung richten sich nach Artikel 5 und Artikel 6.
-2
-Für das Unterricht erteilende Personal an Institutionen der beruflichen
-Weiterbildung und für die übrigen Mitarbeitenden gelten die Lohnkategorien und Lohnklassen gemäss Artikel 3.
+2 2)
+Für das Unterricht erteilende Personal in der beruflichen Weiterbildung und für die übrigen Mitarbeitenden gelten die Lohnkategorien und
+Lohnklassen gemäss Artikel 3. Für Teilzeitbeschäftigte und für Lehrpersonen, welche die gesetzlichen Mindestanforderungen nicht erfüllen,
+gelten die Bestimmungen in Artikel 3 Absatz 2 und 3.
 3
 Zur beruflichen Weiterbildung gehören Vorbereitungskurse auf eidgenössische Berufsprüfungen und höhere Fachprüfungen. Gleichgestellt sind
 Berufsmaturalehrgänge nach der Lehre.
-4
-Bei der Einreihung von hauptamtlichen Mitarbeitenden, die nicht nach
-Artikel 3 eingeteilt werden können, gilt der generelle Einreihungsplan des
-Kantons Graubünden.
+4 3)
+Bei der Einreihung von Mitarbeitenden, die nicht nach Artikel 3 eingeteilt werden können, gilt der generelle Einreihungsplan des Kantons
+Graubünden.
 Art. 5
-1
-Folgende Kategorien von Lehrpersonen werden unterschieden sowie die Höhere
-höchstanerkannten Gehälter gemäss Gehaltsklassensystem der kantonalen Fachschulen
-Verwaltung wie folgt festgesetzt:
-a)
+1 4)
+Folgende Kategorien von Lehrpersonen werden unterschieden sowie Höhere
+die höchstanerkannten Gehälter gemäss Funktionsklassensystem der Fachschulen
+kantonalen Verwaltung wie folgt festgesetzt:
 
-Hauptamtliche Mitarbeitende
+1) Einfügung gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
 
-Kategorie
-Schulleitende
-Stellvertretende des/der
-hauptAmtlichen Schulleitenden
-Dozierende HF
+getreten.
+2) Fassung gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
 
-Mittelschullehrperson II
+getreten.
+3) Fassung gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
 
-Mittelschullehrperson I
+getreten.
+4) Fassung gemäss RB vom 13. August 2013; rückwirkend am 1. August 2013 in
 
-01.12.2012
-
-Funktion/Ausbildung
-
-Lohnklasse
-25
-23
-
-Lehrpersonen mit abgeschlossenem
-Hochschulstudium, didaktischer
-Qualifikation, mehrjähriger Berufserfahrung sowie Führungsverantwortung oder Verantwortung für einen
-Fachbereich
-mit abgeschlossenem Hochschulstudium, Diplom für das höhere
-Lehramt und mehrjähriger Berufserfahrung
-Mit abgeschlossenem Sekundarlehrstudium
-
-22
-
-21,5
-
-20
+Kraft getreten.
+01.08.2013
 
 9
 
 430.300
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
-
-Kategorie
-
-Funktion/Ausbildung
-
-Berufsschullehrperson II
-
-mit eidg. Diplom als Berufsschullehrperson oder vom Bund als gleichwertig anerkannte Ausbildung;
-Diplom als Turn- und Sportlehrperson I oder II
-mit eidg. Diplom als Berufschullehrperson EHB
-mit Diplom einer höheren Fachschule oder höhere Fachprüfung
-(Meisterdiplom etc.); Diplom als
-Reallehrperson oder Diplom als
-Sportlehrperson ESSM
-mit Spezialausbildung als Berufswahllehrperson beim Schweizerischen Verband für Berufsberatung
-(SVB)
-mit einem oder mehreren Fachlehrdiplomen (z.B. Tastaturschreiben),
-Primarlehrpersonen, Handarbeitslehrpersonen u.ä.
-
-Berufsschullehrperson I
-
-Berufswahllehrperson
-
-Fachlehrperson
-
-b)
-
+Bei nachstehenden Funktionen ohne Spezifikation oder mit mehreren
+möglichen Funktionsklassen erfolgt die definitive Zuteilung zu einer
+Funktionsklasse aufgrund des Pflichtenheftes nach Rücksprache mit dem
+zuständigen Amt.
+Funktion
+Funktionsklasse
+Direktor/-in
+25
+Schulleitungsmitglied
+23
+(Mitglied der Geschäftsleitung)
+Verwaltungsdirektor/-in
+(Mitglied Geschäftsleitung)
+Abteilungsleiter/-in
+22
+Dozent/-in III
+(Master (konsekutiv) mit berufspädagogischer und
+didaktischer Bildung von 1 800 Lernstunden)
+Dozent/-in II
+21
+(Bachelor, höhere Fachschule oder höhere
+Fachprüfung mit eidg. Diplom sowie mit
+berufspädagogischer und didaktischer Bildung von
+1 800 Lernstunden)
+Leiter/-in Dienste
+Dozent/-in I
 20
+Bachelor, höhere Fachschule oder höhere
+Fachprüfung mit eidg. Diplom sowie mit
+berufspädagogischer und didaktischer Bildung von
+300 Lernstunden)
+2 1)
+Für vollamtlich Dozierende von höheren Fachschulen, die ein Teilpensum von maximal 30 Prozent in der beruflichen Weiterbildung erfüllen,
+sind die Ansätze für Dozierende der höheren Fachschulen anrechenbar.
+Für vollamtlich Dozierende der Weiterbildungsstufe und der Sekundarstufe II, die einzelne Unterrichtsfächer an einer höheren Fachschule
+erteilen, kann durch das Departement eine anteilmässige Einstufung als
+Dozierende HF genehmigt werden.
+3
+... 2)
+4
+... 3)
 
-+ ½ Funktionsklasse
-18
+1) Fassung gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
 
-18
+getreten.
+2) Aufgehoben gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
 
-17
+getreten.
+3) Aufgehoben gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
 
-Nebenamtliche Mitarbeitende
-
-Kategorie
-
-Funktion/Ausbildung
-
-Entschädigung
-
-Lehrbeauftragte
-
-Lehrpersonen mit einer
-unter Artikel 5 litera a erwähnten Fachqualifikation, die semesterweise
-und regelmässig Unterricht von mindestens acht
-Wochenlektionen an der
-gleichen Schule erteilen
-Lehrpersonen mit eine
-unter Artikel 5 litera a
-erwähnten Fachqualifikation, die semesterweise
-weniger als acht Wochenlektionen Unterricht an
-der gleichen Schule erteilen oder in Abendkursen,
-in branchenbezogenen
-Unterrichtsfächern oder
-als Stellvertreter/innen
-einzelne Stunden erteilen
-
-Lohnklasse gemäss Artikel 5 litera a anteilsmässig
-
-Nebenamtlehrperson
+getreten.
 
 10
 
-Lohnklasse
-
-Lohnklasse gemäss Artikel 5 litera a, geteilt
-durch Schulwochen und
-Pfllichtpensum (Pflichtlektionen für vollamtliche Lehrpersonen). Es
-werden nur die effektiv
-erteilten Lektionen vergütet. In diesem Ansatz
-ist die Feiertags- und Ferienentschädigung enthalten.
-
-01.12.2012
-
-430.300
+01.08.2013
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
 
-Stellvertretung von Lehrpersonen/ Gastreferenten
-
-Lehrpersonen, die in
-Stellvertretungsfunktion
-während kurzer Zeit Unterricht erteilen
-
-Lohnklasse gemäss Artikel 3 oder 5 litera a Stufe
-0, geteilt durch Schulwochen und Pflichtpensum
-(Pflichtlektionen für vollamtliche Lehrpersonen).
-In diesem Ansatz ist die
-Feiertags- und Ferienentschädigung enthalten.
-
-Vollamtlich Dozierenden von höheren Fachschulen, die ein Teilpensum
-von maximal 30 Prozent in der beruflichen Weiterbildung erfüllen, sind
-die Ansätze für Dozierende HF (höhere Fachschulen) anrechenbar. Vollamtlich Dozierenden der Weiterbildungsstufe und der Sekundarstufe II,
-die einzelne Fächer Unterricht an einer höheren Fachschule erteilen, kann
-durch das Departement eine anteilmässige Einstufung als Dozierende HF
-genehmigt werden.
-3
-Nebenamtlehrpersonen höherer Fachschulen, die ein Teilpensum unter
-acht Lektionen in der beruflichen Weiterbildung erfüllen, sind die Ansätze
-für Dozierende der höheren Fachschule anrechenbar.
-4
-Das Departement kann auf Antrag der Schulleitung in Ausnahmefällen
-für Lehrpersonen eine besondere Unterrichtsbefähigung als gleichwertig
-zu den oben erwähnten Fachqualifikationen bezeichnen. Es kann auch Nebenamtlehrpersonen mit weniger als acht Wochenlektionen Unterricht als
-Lehrbeauftragte anerkennen.
-2
+430.300
 
 Art. 6
 1 1)
 Folgende Kategorien von Lehrpersonen und Hochschulpersonal wer- Hochschulen
-den unterschieden sowie die höchstanerkannten Gehälter gemäss Gehaltsklassensystem der kantonalen Verwaltung wie folgt festgesetzt:
-a) Hauptamtliche Mitarbeitende
-ERP-Funktionsgruppe
-Führung
-
-Führung
-Bildung/Instruktion
-
+den unterschieden sowie die höchstanerkannten Gehälter gemäss
+Funktionsklassensystem der kantonalen Verwaltung wie folgt festgesetzt:
+a) 2)Hauptamtliche Mitarbeitende
 Funktion
-Rektor/-in
-Mitglied der Hochschulleitung
-Abteilungsleiter/-in II, Forschungsleiter/-in, Studienleiter/-in II, Institutsleiter/-in
-Studienleiter/-in I, Ressortleiter/-in, Dozent/-in mit Fachführung, Dozent/-in mit
-Wissens- und Technologietransfer
-(WTT), Leiter/-in Fachgruppe, Abteilungsleiter/-in I
-
 Funktionsklasse
+Rektor/-in
 27
+Mitglied der Hochschulleitung
 25
 24
-
+Abteilungsleiter/-in II
+Forschungsleiter/-in
+Studienleiter/-in II
+Institutsleiter/-in
 23
+Studienleiter/-in I
+Ressortleiter/-in
+Dozent/-in mit Fachführung
+Dozent/-in mit Wissens- und Technologietransfer
+(WTT)
+Leiter/-in Fachgruppe
+Abteilungsleiter/-in I
+Dozent/-in
+22
+Wissenschaftl. Mitarbeiter/-in III
+21
+Abteilungsleiter/-in
+20
+Wissenschaftl. Mitarbeiter/-in II
+19
+Leiter/-in Personalwesen
+17
+Projektleiter/-in Zentrale Dienste
+Projektmitarbeiter/-in Zentrale Dienste
+15
+Wissenschaftl. Mitarbeiter/-in I
+Organisationsassistent/-in mit Fachführung
+13
+Organisationsassistent/-in
+12
 
-1) Fassung gemäss RB vom 6. September 2011; rückwirkend auf den 1. September
+1) Fassung gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
 
-2011 in Kraft getreten
-01.12.2012
+getreten.
+2) Fassung gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
+
+getreten.
+01.08.2013
 
 11
 
 430.300
 
 Defizitfinanzierung an den Institutionen der Berufsbildung
-
-ERP-Funktionsgruppe
-
-Führung
-Kaufm./Ökonomie
-Bildung/Instruktion
-Technik/Gewerbe
-
 b)
-
-Dozent/-in
-Wissenschaftl. Mitarbeiter/-in III
-Abteilungsleiter/-in
-Höhere Stabsfunktion, Wissenschaftl.
-Mitarbeiter/-in II
-Abteilungsleiter/-in Services, Leiter/
--in Personalwesen, Projektleiter/-in
-Zentrale Dienste
-Fachlehrperson I, I+D Spezialist/-in II
-Fachlehrperson I, Projektmitarbeiter/-in
-Zentrale Dienste, Wissenschaftl. Mitarbeiter/-in I
-Sachbearbeiter/-in Personalwesen,
-Buchhalter/-in
-Chef-Sekretär/-in I, I+D Spezialist/-in I,
-Organisationsassistent/-in mit Fachführung
-Organisationsassistent/-in
-Sekretär/-in II
-Hauswart/-in
-
-Funktionsklasse
-22
-21
-20
-19
-17
-
-16
-15
-
-14
-13
-
-12
-11
-10
 
 Nebenamtliche Mitarbeitende
 
@@ -743,9 +618,8 @@ Lehrbeauftragte
 
 Nebenamtlehrperson
 
-12
-
-Funktion
+Stellvertretung von
+Lehrpersonen/ Gastrefenten
 
 Funktion/Ausbildung
 Lehrpersonen mit einer unter Artikel 6 litera a erwähnten Fachqualifikation, die
@@ -760,6 +634,8 @@ Wochenlektionen Unterricht
 an der gleichen Schule erteilen oder in Abendkursen, in
 branchenbezogenen Unterrichtsfächern oder als Stellvertreter/innen einzelne
 Stunden erteilen.
+Lehrpersonen, die in Stellvertretungsfunktion während kurzer Zeit Unterricht
+erteilen
 
 Entschädigung
 Lohnklasse gemäss Artikel 6 litera a anteilsmässig
@@ -770,31 +646,23 @@ Pflichtpensum (Pflichtlektionen für vollamtliche Lehrpersonen). Es
 werden nur die effektiv
 erteilten Lektionen vergütet. In diesem Ansatz
 ist die Feiertags- und Ferienentschädigung enthalten.
-
-01.12.2012
-
-Defizitfinanzierung an den Institutionen der Berufsbildung
-
-Stellvertretung von
-Lehrpersonen/ Gastrefenten
-
-Lehrpersonen, die in Stellvertretungsfunktion während kurzer Zeit Unterricht
-erteilen
-
-430.300
-
 Lohnklasse Min. gemäss
-Artikel 3 oder 6 litera a
-(…), geteilt durch Schulwochen und Pflichtpensum (Pflichtlektionen für
-vollamtliche Lehrpersonen). In diesem Ansatz
-ist die Feiertags- und Ferienentschädigung enthalten.
+Artikel 3 oder 6 litera a,
+geteilt durch Schulwochen und Pflichtpensum
+(Pflichtlektionen für vollamtliche Lehrpersonen).
+In diesem Ansatz ist die
+Feiertags- und Ferienentschädigung enthalten.
 
-Vollamtlich Dozierenden von Hochschulen, die ein Teilpensum von
-maximal 30 Prozent an einer höheren Fachschule erfüllen, sind die Ansätze für Dozierende HS (Hochschule) anrechenbar.
+2 1)
+Für vollamtlich Dozierende von Hochschulen, die ein Teilpensum von
+maximal 30 Prozent an einer höheren Fachschule erfüllen, sind die Ansätze für Dozierende von Hochschulen anrechenbar.
 3
 Der Austausch von Dozierenden mit anderen Hochschulen wird auf Antrag durch das Departement geregelt.
-2
 
-01.12.2012
+1) Fassung gemäss RB vom 18. Dezember 2012; am 1. August 2013 in Kraft
 
-13
+getreten.
+
+12
+
+01.08.2013
