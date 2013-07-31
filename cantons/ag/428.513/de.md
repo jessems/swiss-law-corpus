@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "428.513"
 title: "Verordnung über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen, die Sonderschulung sowie die besonderen Förder- und Stützmassnahmen"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/1686/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/428.513/versions/1796/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1242"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die integrative Schulung von Kindern und Jugendlichen mit Be
 
 (V Sonderschulung)
 
-Vom 08.11.2006 (Stand 01.01.2013)
+Vom 08.11.2006 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 9 Abs. 3<sup>bis</sup>, 15 Abs. 5, 28 Abs. 5, 29 Abs. 4, 29a Abs. 1, 58 Abs. 3, 73 Abs. 1, 3 und 4 sowie 91 Abs. 1 des Schulgesetzes vom 17. März 1981[^1] und § 3 Abs. 3 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006[^2],
+gestützt auf die §§ 15 Abs. 6, 28 Abs. 5, 29 Abs. 4, 29a Abs. 1, 58 Abs. 3 sowie 91 Abs. 1 des Schulgesetzes vom 17. März 1981[^1] und § 3 Abs. 3 des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006[^2], \*
 
 beschliesst:
 
@@ -33,7 +33,7 @@ beschliesst:
 
 ###### § 2 Geltungsbereich
 
-<sup>1</sup> Die Bestimmungen zur Sonderschulung, zu den besonderen Förder- und Stützmassnahmen sowie zum Inspektorat gelten
+<sup>1</sup> Die Bestimmungen zur Sonderschulung sowie zu den besonderen Förder- und Stützmassnahmen gelten \*
 
 - a) für Sonderschulen, Ambulatorien und Durchführungsstellen von besonderen Förder- und Stützmassnahmen mit öffentlicher Trägerschaft sowie
 - b) für die vom Kanton anerkannten Sonderschulen, Ambulatorien und Durchführungsstellen mit privater Trägerschaft.
@@ -77,13 +77,13 @@ beschliesst:
 
 <sup>1</sup> Für Kinder und Jugendliche mit einer Intelligenzminderung oder einer sozialen Beeinträchtigung werden bis zu sechs Wochenlektionen Förderunterricht bewilligt. \*
 
-<sup>2</sup> Anstelle einer Wochenlektion Förderunterricht können drei Wochenstunden Assistenz bewilligt werden. Die Gemeinden erhalten vom Kanton pro erteilte Assistenzstunde Fr. 35.–. \*
+<sup>2</sup> Anstelle von Förderunterricht mit schulischer Heilpädagogik kann der Einsatz einer Assistenzperson bewilligt werden. Dabei entspricht der Wert einer Jahreslektion Förderunterricht 110 Arbeitsstunden einer Assistenzperson. \*
 
 <sup>3</sup> Zuständig für die Bewilligung ist das Departement Bildung, Kultur und Sport auf Antrag der Schulpflege am Aufenthaltsort des Kinds oder Jugendlichen.
 
 <sup>4</sup> … \*
 
-<sup>5</sup> Die Schulleitung plant den Förderunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen. Bei Bedarf kann das Inspektorat für den Kindergarten und die Volksschule beigezogen werden. \*
+<sup>5</sup> Die Schulleitung plant den Förderunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen. Bei Bedarf kann das Inspektorat beigezogen werden. \*
 
 <sup>6</sup> Der Förderunterricht wird von Fachpersonen erteilt, die über eine entsprechende Ausbildung verfügen. \*
 
@@ -95,7 +95,7 @@ beschliesst:
 
 <sup>3</sup> … \*
 
-<sup>3<sup>bis</sup></sup> Die Schulleitung plant den Sprachheilunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen. Bei Bedarf kann das Inspektorat für den Kindergarten und die Volksschule beigezogen werden. \*
+<sup>3<sup>bis</sup></sup> Die Schulleitung plant den Sprachheilunterricht in Zusammenarbeit mit den beteiligten Lehrpersonen. Bei Bedarf kann das Inspektorat beigezogen werden. \*
 
 <sup>4</sup> Bezüglich Durchführung des Sprachheilunterrichts und Transportkosten sind die §§ 31 und 36 anwendbar.
 
@@ -207,7 +207,7 @@ beschliesst:
 
 <sup>1</sup> Die Pflichtlektionen für Schülerinnen und Schüler des Regelkindergartens und der Regelklasse gelten für die gleichaltrigen Schülerinnen und Schüler des Sonderkindergartens und der Sonderschule als Richtzahl.
 
-<sup>2</sup> Das wöchentliche Unterrichtspensum ist auf fünf Vormittage und mindestens zwei Nachmittage zu verteilen. Im Übrigen gelten bezüglich Stundenplangestaltung, Unterrichtszeiten und Lektionsdauer grundsätzlich die entsprechenden Bestimmungen der Verordnung über die Volksschule vom 29. April 1985[^4]. Lektionsdauer und Lektionsinhalte können den Bedürfnissen der Schülerinnen und Schüler angepasst werden, wobei das wöchentliche Unterrichtspensum einzuhalten ist.
+<sup>2</sup> Das wöchentliche Unterrichtspensum ist auf fünf Vormittage und mindestens zwei Nachmittage zu verteilen. Im Übrigen gelten bezüglich Stundenplangestaltung, Unterrichtszeiten und Lektionsdauer grundsätzlich die entsprechenden Bestimmungen zur Regelschule. Lektionsdauer und Lektionsinhalte können den Bedürfnissen der Schülerinnen und Schüler angepasst werden, wobei das wöchentliche Unterrichtspensum einzuhalten ist. \*
 
 <sup>3</sup> Die Therapien im Rahmen der Sonderschulung finden während der Unterrichtszeiten statt.
 
@@ -239,7 +239,7 @@ beschliesst:
 - b) heilpädagogische Förderung,
 - c) fachliche Beratung und Anleitung der Eltern.
 
-<sup>2</sup> Die heilpädagogische Früherziehung endet spätestens mit dem Eintritt in die Schule. \*
+<sup>2</sup> Die heilpädagogische Früherziehung endet spätestens zwei Jahre nach der Einschulung. \*
 
 ###### § 24 Sozialberatung für Eltern mit behinderten Säuglingen und Kleinkindern
 
@@ -304,13 +304,13 @@ beschliesst:
 
 ###### § 30 Sprachheilunterricht, Zuweisung und Abklärung
 
-<sup>1</sup> Die Zuweisung zum Sprachheilunterricht erfolgt mit dem Einverständnis der Inhaber der elterlichen Sorge durch die Schulpflege am Schulort beziehungsweise am Aufenthaltsort bei Kindern im Vorschulalter.
+<sup>1</sup> Die Zuweisung zum Sprachheilunterricht erfolgt mit dem Einverständnis der Inhaber der elterlichen Sorge durch die Schulpflege am Schulort. \*
 
 <sup>2</sup> Die Zuweisung zur Logopädie setzt eine Abklärung durch eine Logopädin oder einen Logopäden voraus.
 
 <sup>3</sup> Die Zuweisung zur Legasthenietherapie setzt eine Abklärung durch eine Sprachheilfachperson voraus. \*
 
-<sup>4</sup> Bei allgemeinen Lernstörungen und bei schwerer Störung des Sprechens und der Sprache erfolgen die Abklärungen durch den Schulpsychologischen Dienst. \*
+<sup>4</sup> Bei allgemeinen Lernstörungen und bei schwerer Störung des Sprechens und der Sprache erfolgt eine zusätzliche Beurteilung durch den Schulpsychologischen Dienst. \*
 
 <sup>5</sup> Für Abklärungen, die nicht von einer zuständigen Sprachheilfachperson der Gemeinde beziehungsweise vom Schulpsychologischen Dienst durchgeführt wurden, entfällt jede Leistungspflicht von Kanton und Gemeinden. Das Gleiche gilt für Sprachtherapien, die nicht von der zuständigen Schulpflege angeordnet wurden.
 
@@ -322,7 +322,7 @@ beschliesst:
 
 ###### § 32 Reihenuntersuchungen
 
-<sup>1</sup> Zur Früherkennung von sprachlichen Beeinträchtigungen führen die Gemeinden in den Kindergärten und Schulen bis zum Ende der 1. Klasse Reihenuntersuchungen durch.
+<sup>1</sup> Zur Früherkennung von sprachlichen inklusive schriftsprachlichen Beeinträchtigungen führen die Gemeinden von der Einschulung bis zum Ende der 1. Klasse der Primarschule Reihenuntersuchungen durch. \*
 
 ###### § 33 Pensenpool für den Sprachheilunterricht
 
@@ -368,62 +368,25 @@ beschliesst:
 
 <sup>2</sup> Planung, Umsetzung und Zielerreichung des Unterrichts werden vom Inspektorat mindestens einmal jährlich überprüft. Erweist sich der Unterricht als ungenügend, beantragt die zuständige Inspektorin oder der zuständige Inspektor der Schulpflege die Zuweisung des Kinds oder Jugendlichen in die öffentliche Schule.
 
-# 6. Inspektorat
+# 6. … \*
 
-###### § 38 Organisation
+###### § 38 \* …
 
-<sup>1</sup> Das Inspektorat für die Sonderschulung und die besonderen Förder- und Stützmassnahmen (Inspektorat Sonderschulung) steht unter der Leitung des Departements Bildung, Kultur und Sport.
+###### § 39 \* …
 
-<sup>2</sup> Das Inspektorat Sonderschulung übt die pädagogische und fachliche Aufsicht aus über
+###### § 40 \* …
 
-- a) die Sonderschulung,
-- b) die Angebote der besonderen Förder- und Stützmassnahmen,
-- c) \* die private Schulung von Kindern und Jugendlichen mit Behinderungen.
+###### § 41 \* …
 
-<sup>3</sup> Das Departement Bildung, Kultur und Sport teilt den einzelnen Sonderkindergärten, Sonderschulen, Ambulatorien und Durchführungsstellen sowie beim Sprachheilunterricht den Sprachheilfachpersonen und bei privater Schulung den Eltern oder Lehrpersonen die für sie zuständigen Inspektorinnen und Inspektoren zu.
+###### § 42 \* …
 
-<sup>4</sup> Die pädagogische und fachliche Aufsicht über die integrative Schulung von Kindern und Jugendlichen mit Behinderungen wird vom Inspektorat für den Kindergarten und die Volksschule ausgeübt. \*
-
-###### § 39 Rechte der Inspektorinnen und Inspektoren
-
-<sup>1</sup> Die Inspektorinnen und Inspektoren haben das Recht, unmittelbar von Lehrpersonen, anderen Fachpersonen, Schul- und Einrichtungsleitungen (Leitungen), Schulpflegen, Trägerschaften, Eltern sowie Kindern und Jugendlichen die für ihre Arbeit erforderlichen Auskünfte zu verlangen, Einblick in die einschlägigen Unterlagen zu nehmen und diesbezüglich direkte Weisungen an die betroffenen Personen zu erteilen.
-
-###### § 40 Einzelaufsicht
-
-<sup>1</sup> Schulpflege, Trägerschaft und Leitung können das Inspektorat Sonderschulung um Beaufsichtigung einzelner Lehrpersonen und Fachpersonen ersuchen.
-
-<sup>2</sup> Lehrpersonen und Fachpersonen können von sich aus eine persönliche Einzelaufsicht verlangen.
-
-<sup>3</sup> Die Inspektorinnen und Inspektoren beaufsichtigen die Lehrpersonen und Fachpersonen in fachlicher, didaktischer und pädagogischer Hinsicht.
-
-###### § 41 Massnahmen
-
-<sup>1</sup> Die Inspektorinnen und Inspektoren können
-
-- a) der zuständigen Leitung, Schulpflege, Trägerschaft und dem Departement Bildung, Kultur und Sport Bericht erstatten,
-- b) im Einvernehmen mit der zuständigen Anstellungsinstanz dem Departement Bildung, Kultur und Sport besondere Massnahmen beantragen,
-- c) der zuständigen Anstellungsinstanz Massnahmen im Rahmen der arbeitsrechtlichen Vorgaben bis hin zur Auflösung von Anstellungsverhältnissen empfehlen.
-
-<sup>2</sup> Berichte an die Leitung, die Trägerschaft und an die Behörden sind der betroffenen Person vorgängig zu erläutern.
-
-###### § 42 Beratung der Lehrpersonen und Fachpersonen
-
-<sup>1</sup> Die Inspektorinnen und Inspektoren beraten und unterstützen die Lehrpersonen und die Fachpersonen auf deren Ersuchen hin.
-
-<sup>2</sup> Sie können weitere Fachpersonen beiziehen oder vermitteln.
-
-###### § 43 Beratung der Einrichtungen
-
-<sup>1</sup> Die Inspektorinnen und Inspektoren beraten und unterstützen die Leitungen, Schulpflegen und Trägerschaften
-
-- a) bei der Schul- und Organisationsentwicklung,
-- b) bei der Bewältigung schwieriger Situationen.
+###### § 43 \* …
 
 # 7. Übergangs- und Schlussbestimmungen
 
 ###### § 44 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Sonderschulung vom 2. Mai 1988[^5] ist aufgehoben.
+<sup>1</sup> Die Verordnung über die Sonderschulung vom 2. Mai 1988[^4] ist aufgehoben.
 
 ###### § 45 \* …
 
@@ -515,13 +478,32 @@ Dr. Grünenfelder
 | 27.04.2011 | 01.08.2011 | § 38 Abs. 4 | geändert | 2011/3-22 |
 | 27.04.2011 | 01.08.2011 | § 45 | aufgehoben | 2011/3-22 |
 | 30.05.2012 | 01.01.2013 | § 16 Abs. 2 | geändert | 2012/6-07 |
+| 27.06.2012 | 01.08.2013 | Ingress | geändert | 2012/7-16 |
+| 27.06.2012 | 01.08.2013 | § 2 Abs. 1 | geändert | 2012/7-16 |
+| 27.06.2012 | 01.08.2013 | § 5 Abs. 2 | geändert | 2012/7-16 |
+| 27.06.2012 | 01.08.2013 | § 5 Abs. 5 | geändert | 2012/7-16 |
+| 27.06.2012 | 01.08.2013 | § 6 Abs. 3<sup>bis</sup> | geändert | 2012/7-16 |
+| 27.06.2012 | 01.08.2013 | § 20 Abs. 2 | geändert | 2012/7-16 |
+| 27.06.2012 | 01.08.2013 | § 23 Abs. 2 | geändert | 2012/7-16 |
+| 27.06.2012 | 01.08.2013 | § 30 Abs. 1 | geändert | 2012/7-16 |
+| 27.06.2012 | 01.08.2013 | § 30 Abs. 4 | geändert | 2012/7-16 |
+| 27.06.2012 | 01.08.2013 | § 32 Abs. 1 | geändert | 2012/7-16 |
 | 27.06.2012 | 01.01.2013 | § 36 Abs. 1<sup>bis</sup> | geändert | 2012/7-16 |
+| 27.06.2012 | 01.08.2013 | Titel 6. | aufgehoben | 2012/7-16 |
+| 27.06.2012 | 01.08.2013 | § 38 | aufgehoben | 2012/7-16 |
+| 27.06.2012 | 01.08.2013 | § 39 | aufgehoben | 2012/7-16 |
+| 27.06.2012 | 01.08.2013 | § 40 | aufgehoben | 2012/7-16 |
+| 27.06.2012 | 01.08.2013 | § 41 | aufgehoben | 2012/7-16 |
+| 27.06.2012 | 01.08.2013 | § 42 | aufgehoben | 2012/7-16 |
+| 27.06.2012 | 01.08.2013 | § 43 | aufgehoben | 2012/7-16 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.11.2006 | 01.01.2007 | Erstfassung | 2006 S. 217 |
+| Ingress | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
+| § 2 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 2a | 27.04.2011 | 01.08.2011 | eingefügt | 2011/3-22 |
 | § 3 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 3 Abs. 1, lit. b) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
@@ -535,16 +517,19 @@ Dr. Grünenfelder
 | § 5 | 27.04.2011 | 01.08.2011 | Titel geändert | 2011/3-22 |
 | § 5 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 5 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 5 Abs. 2 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 5 Abs. 4 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 5 Abs. 4 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 | § 5 Abs. 5 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 5 Abs. 5 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 5 Abs. 5 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 5 Abs. 6 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 6 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 6 Abs. 3 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 6 Abs. 3 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 | § 6 Abs. 3<sup>bis</sup> | 07.11.2007 | 01.01.2008 | eingefügt | 2007 S. 475 |
 | § 6 Abs. 3<sup>bis</sup> | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 6 Abs. 3<sup>bis</sup> | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 7 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 7 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 8 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
@@ -566,17 +551,22 @@ Dr. Grünenfelder
 | § 19 Abs. 1 | 19.08.2009 | 01.08.2010 | geändert | 2010 S. 55 |
 | § 19 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 19 Abs. 2 | 19.08.2009 | 01.08.2010 | aufgehoben | 2010 S. 55 |
+| § 20 Abs. 2 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 22 Abs. 1 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
 | § 23 Abs. 1 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
 | § 23 Abs. 2 | 07.11.2007 | 01.01.2008 | geändert | 2007 S. 475 |
+| § 23 Abs. 2 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 26 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 26 Abs. 2 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
 | § 27 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 28 Abs. 2 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 30 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 30 Abs. 3 | 14.03.2007 | 01.05.2007 | geändert | 2007 S. 29 |
 | § 30 Abs. 3 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 30 Abs. 4 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 30 Abs. 4 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 31 Abs. 1 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
+| § 32 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-16 |
 | § 33 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 33 Abs. 2 | 14.03.2007 | 01.05.2007 | geändert | 2007 S. 29 |
 | § 33 Abs. 2 | 27.04.2011 | 01.08.2012 | geändert | 2011/3-22 |
@@ -585,12 +575,18 @@ Dr. Grünenfelder
 | § 36 Abs. 1<sup>bis</sup> | 27.06.2012 | 01.01.2013 | geändert | 2012/7-16 |
 | § 37 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 37 Abs. 1, lit. e) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| Titel 6. | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-16 |
+| § 38 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-16 |
 | § 38 Abs. 2, lit. c) | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 38 Abs. 4 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 39 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-16 |
+| § 40 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-16 |
+| § 41 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-16 |
+| § 42 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-16 |
+| § 43 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-16 |
 | § 45 | 27.04.2011 | 01.08.2011 | aufgehoben | 2011/3-22 |
 
 [^1]: SAR 401.100
 [^2]: SAR 428.500
 [^3]: SAR 421.352
-[^4]: SAR 421.311
-[^5]: AGS Bd. 12 S. 605; 1997 S. 145, 240; 2002 S. 193, 439; 2004 S. 272; 2005 S. 411
+[^4]: AGS Bd. 12 S. 605; 1997 S. 145, 240; 2002 S. 193, 439; 2004 S. 272; 2005 S. 411
