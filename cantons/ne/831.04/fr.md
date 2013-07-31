@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.04"
 title: "Directive aux organismes privés de l'action sociale ambulatoire du canton de Neuchâtel concernant leurs organes de contrôle"
 lang: "fr"
-version: "2013-02-07"
-source: "https://www.lexfind.ch/tolv/64192/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12281"
 format: "pdf"
 ---
@@ -19,11 +19,15 @@ aux organismes privés de l'action sociale ambulatoire du
 canton de Neuchâtel concernant leurs organes de
 contrôle
 
+Etat au
+er
+1 août 2013
+
 La conseillère d'Etat, cheffe du Département de la santé et des affaires
 sociales,
 vu la loi fédérale sur l'agrément et la surveillance des réviseurs (loi sur la
 surveillance de la révision, LSR), du 16 décembre 20051);
-vu la loi sur les subventions, du 1 er février 1999, et son règlement d’exécution
+vu la loi sur les subventions, du 1er février 1999, et son règlement d’exécution
 (RELSub), du 5 février 20032);
 vu la loi sur l’action sociale (LASoc), du 25 juin 1996, et son règlement
 d’exécution, du 27 novembre 19963);
@@ -55,14 +59,9 @@ obligation de contrôle ordinaire prévue par le droit fédéral.
 
 Légalité
 
-Art. 4 1L'organe de révision s'assure du respect des lois en vigueur et de
+Art. 45) 1L'organe de révision s'assure du respect des lois en vigueur et de
 leurs dispositions d'exécution, ainsi que de toutes les directives émises par le
-Département de la santé et des affaires sociales et par le service de l’action
-sociale.
-2
-
-Il contrôle la conformité de l'utilisation des dons, legs et autres fonds avec les
-réglementations y relatives et les règles émises par le service de l’action
+Département de l'économie et de l'action sociale et par le service de l’action
 sociale.
 o
 
@@ -75,10 +74,20 @@ RSN 601.80
 RSN 831.0
 4)
 RS 220
+5)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 831.04
+2
+
+Il contrôle la conformité de l'utilisation des dons, legs et autres fonds avec les
+réglementations y relatives et les règles émises par le service de l’action
+sociale.
 Délai
 
 Art. 5 Les rapports de l'organe de révision sont remis au service de l'action
