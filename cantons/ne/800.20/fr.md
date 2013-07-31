@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.20"
 title: "Règlement concernant les commissions de salubrité publique et la police sanitaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/59248/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226222/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11213"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant les commissions de salubrité publique
 et la police sanitaire
 
 Etat au
-er
-1 janvier 2011
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé, du 6 février 19951);
@@ -38,8 +37,9 @@ Organisation
 
 Article premier6) 1La commission locale de salubrité publique (ci-après: la
 commission) exerce son activité avec le concours des autorités communales,
-sous la surveillance du Département de la santé et des affaires sociales (ciaprès: le département), du service de la santé publique (ci-après: le service) et
-en collaboration avec les services compétents.
+sous la surveillance du Département des finances et de la santé (ci-après: le
+département), du service de la santé publique (ci-après: le service) et en
+collaboration avec les services compétents.
 2
 
 Le département établit des directives d'application.
@@ -63,22 +63,15 @@ l'article 19 de la loi de santé, du 6 février 1995.
 La commission, nommée au début de chaque période administrative, se
 compose d'au moins trois membres dont un conseiller communal qui la
 préside.
-
-o
-
-FO 2001 N 33
-1)
-RSN 800.1
-2)
-RSN 171.1
-3)
-RSN 720.0
-4)
-RSN 933.10
-5)
-RSN 941.01
-6)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+FO 2001 No 33
+1) RSN 800.1
+2) RSN 171.1
+3) RSN 720.0
+4) RSN 933.10
+5) RSN 941.01
+6) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 1
 
@@ -150,7 +143,7 @@ distribution;
 4. déchets ménagers, industriels, d'artisanat, de chantier, agricoles et déchets
 générés par les animaux, cadavres;
 5. lieux de détention et d'élevage d'animaux;
-6. animaux et insectes nuisibles, parasites;
+
 7)
 
 2
@@ -158,6 +151,7 @@ générés par les animaux, cadavres;
 Teneur selon A du 18 juin 2001 (FO 2001 N° 45)
 
 800.20
+6. animaux et insectes nuisibles, parasites;
 7. locaux ou objets nécessitant des opérations de désinfection ou de
 désinfestation;
 8. cimetières;
@@ -220,7 +214,6 @@ Art. 12 Toute personne peut s'adresser à la commission pour lui faire
 constater soit dans un immeuble, soit dans le voisinage de ce dernier un état
 de fait qui lui paraît dangereux pour la santé, la sécurité ou la salubrité
 publique.
-
 8)
 
 Teneur selon A du 18 juin 2001 (FO 2001 N° 45)
@@ -309,14 +302,14 @@ sanitaire.
 
 Dans les cas d'urgence, l'opposition n'a pas d'effet suspensif.
 
-Décision
-
 4
+
+800.20
+Décision
 
 Art. 19 Les oppositions font l'objet d'une décision de la commission,
 susceptible de recours.
 
-800.20
 Contrôle de
 l'exécution
 
@@ -382,11 +375,8 @@ neuchâteloise.
 9)
 
 Teneur selon A du 18 juin 2001 (FO 2001 N° 45), A du 18 février 2008 (FO 2008 N° 14) et A
-er
-du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-10)
-RSN 152.130
-11)
-RLN II 828
+du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
+10) RSN 152.130
+11) RLN II 828
 
 5
