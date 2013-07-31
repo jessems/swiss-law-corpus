@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.633.301"
 title: "Arrêté relatif à la reconnaissance des titres délivrés par la Haute école pédagogique BEJUNE"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/55421/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55423/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10435"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ mars
 2003
 
 Arrêté
-relatif à la reconnaissance des titres délivrés
-par la Haute école pédagogique BEJUNE
+relatif à la reconnaissance des titres délivrés par la Haute
+école pédagogique BEJUNE
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le concordat intercantonal créant une Haute école pédagogique commune
@@ -37,19 +38,24 @@ sont reconnus pour l'enseignement dans le canton de Neuchâtel.
 Art. 2 Les porteurs de tels titres sont autorisés à participer de plein droit aux
 procédures d'offre publique d'emploi relatives à des postes d'enseignement
 dans une école neuchâteloise.
-Art. 33) 1Le Département de l'éducation, de la culture et des sports est chargé
-de l'exécution du présent arrêté qui entre en vigueur immédiatement.
+Art. 33) 1Le Département de l'éducation et de la famille est chargé de
+l'exécution du présent arrêté qui entre en vigueur immédiatement.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 2003 No 24
+o
+
+FO 2003 N 24
 1)
 RSN 410.10
 2)
 RSN 416.633.3
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
