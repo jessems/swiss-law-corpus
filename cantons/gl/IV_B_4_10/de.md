@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/4/10"
 title: "Promotionsreglement für die Unter-, Mittel- und Oberstufe des Gymnasiums der Kantonsschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/35003/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/35004/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7046"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 IV B/4/10
 Promotionsreglement für die Unter-, Mittel- und
 Oberstufe des Gymnasiums der Kantonsschule
-Vom 16. September 1996 (Stand 1. August 2011)
+Vom 16. September 1996 (Stand 1. August 2013)
 
 Der Regierungsrat,
 gestützt auf die Schulordnung der Kantonsschule 1),
@@ -154,7 +154,9 @@ Repetition
 Nicht promovierte Lernende können die vorhergehende Klasse wiederholen und werden dort definitiv aufgenommen.
 2
 Auf der Unterstufe bzw. von der 3. bis 6. Klasse darf höchstens je einmal
-repetiert werden. Das 11. Schuljahr kann nicht dreimal absolviert werden. *
+repetiert werden. Das 11. Schuljahr kann nicht dreimal absolviert werden.
+Provisorisch promovierte Lernende der 1. Klasse, die am Ende des Schuljahres die Promotionsbedingungen nicht erfüllen, dürfen die 1. Klasse nicht
+wiederholen. *
 3
 Eine Wiederholung im Anschluss an eine nicht bestandene Maturitätsprüfung zählt nicht als Repetition im Sinne von Absatz 2.
 4
@@ -180,18 +182,19 @@ Wahlfächerwechsel
 
 Ein Wechsel des Grundlagenfachs Latein zu Englisch kann während der 3.
 und 4. Klasse auf ein schriftliches, begründetes Gesuch hin durch die Schulleitung jeweils auf Ende eines Semesters bewilligt werden.
+
+3
+
+IV B/4/10
 2
+
 Am Ende des ersten Semesters der 4. Klasse kann ein Wechsel des
 Schwerpunktfaches auf ein schriftliches, begründetes Gesuch hin durch die
 Schulleitung bewilligt werden.
 3
 Nach der 4. Klasse ist ein Wechsel des Schwerpunktfachs unzulässig, es
 sei denn, er werde durch eine Repetition erzwungen.
-3
-
-IV B/4/10
 4
-
 Ergänzungs- und Integrationsfach können nur infolge einer Repetition gewechselt werden.
 Art. 10
 
@@ -234,24 +237,28 @@ Rechtsschutz
 Der Rechtsschutz gegen Entscheide, die gestützt auf dieses Reglement
 gefällt wurden, richtet sich nach der Schulordnung der Kantonsschule.
 Art. 14
+1
 
 Inkrafttreten; Aufhebung bisherigen Rechts
 
-1
-
 Dieses Reglement tritt auf den 12. August 1996 in Kraft und ersetzt alle bisher gültigen Vorschriften, insbesondere das Promotionsreglement vom
 14. November 1989 für die Maturitätsabteilungen der Kantonsschule.
+
+4
+
+IV B/4/10
 Art. 15 *
-1
 
 Übergangsbestimmung zur Änderung vom 28. Juni 2011
+
+1
 
 Die Änderung von Artikel 4, 7 und 9 gilt nicht für Lernende, welche im
 Schuljahr 2011/12 die 4. oder 5. Klasse besuchen. Für Lernende, die in eine
 andere Klasse wechseln, gilt das für diese Stufe massgebende Reglement.
 Über die Modalitäten entscheidet die Schulleitung.
 
-4
+5
 
 IV B/4/10
 
@@ -636,7 +643,7 @@ aufgehoben
 
 SBE XI/1 1
 
-5
+6
 
 IV B/4/10
 Beschluss
@@ -759,7 +766,17 @@ totalrevidiert
 
 SBE XII/2 146
 
-6
+04.07.2013
+
+01.08.2013
+
+Art. 7 Abs. 2
+
+geändert
+
+SBE 2013 38
+
+7
 
 IV B/4/10
 
@@ -1144,7 +1161,7 @@ totalrevidiert
 
 SBE VIII/2 87
 
-7
+8
 
 IV B/4/10
 Element
@@ -1227,6 +1244,16 @@ geändert
 
 SBE XII/2 146
 
+Art. 7 Abs. 2
+
+04.07.2013
+
+01.08.2013
+
+geändert
+
+SBE 2013 38
+
 Art. 7 Abs. 4
 
 28.06.2011
@@ -1267,4 +1294,4 @@ totalrevidiert
 
 SBE XII/2 146
 
-8
+9
