@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316.1"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/133365/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/133379/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23768"
 format: "pdf"
 ---
@@ -194,6 +194,12 @@ Kenntnis zu setzen.
 Art. 8
 Die KESB orientiert die zuständige Wohnsitzgemeinde, wenn sie eine minderjährige Person unter
 Vormundschaft stellt oder eine angeordnete Vormundschaft aufhebt.
+5a. Meldung von suchtbedingten Störungen [Eingefügt am 29. 5. 2013]
+Art. 8a [Eingefügt am 29. 5. 2013]
+Die KESB nehmen Meldungen bei Fällen von vorliegenden oder drohenden suchtbedingten Störungen im
+Sinne von Artikel 3c des Bundesgesetzes vom 3. Oktober 1951 über die Betäubungsmittel und die
+psychotropen Stoffe (Betäubungsmittelgesetz, BetmG) [SR 812.121] entgegen und sorgen für die fachlich
+angezeigte Weiterbearbeitung.
 6. Kosten des Massnahmenvollzugs
 Art. 9
 Kostengutsprache
@@ -231,12 +237,12 @@ Die betroffene Person hat sich in dem Umfang an den Kosten für besondere Unters
 Gutachten zu beteiligen, in dem ihr Einkommen und Vermögen die Grenzen übersteigt, welche für die
 Pflicht zur Unterstützung Verwandter gemäss Artikel 328 Absatz 1 ZGB massgebend sind.
 8. Übergangs- und Schlussbestimmungen
+
 Art. 13
 Weitergeltung von Verträgen
 1 Die örtlich zuständige KESB tritt auf den Zeitpunkt des Inkrafttretens dieser Verordnung als
 
 Rechtsnachfolgerin in folgende Verträge der Vormundschaftsbehörden ihres Zuständigkeitsgebiets ein:
-
 a
 
 Leistungsvereinbarungen, mit denen die Vormundschaftsbehörde die Erfüllung von Aufgaben auf
@@ -298,16 +304,18 @@ Gemeinde- und Kirchendirektion (Organisationsverordnung JGK; OrV JGK) [BSG 152.2
 7. Verordnung vom 25. Februar 1942 über den Bezug und die Verrechnung von Gebühren und
 Kosten durch die Verwaltungsbehörden [BSG 154.61]
 8. Verordnung vom 3. Juni 2009 über das Zivilstandswesen [BSG 212.121]
+
 9. Verordnung vom 10. September 1980 über Inkassohilfe und Bevorschussung von
 Unterhaltsbeiträgen für Kinder [BSG 213.221]
 10. Verordnung vom 16. März 2005 über die Vormundschaftspflege in der Burgergemeinde Bern und
 ihren burgerlichen Korporationen [BSG 213.321]
 11. Verordnung vom 18. Oktober 2000 über die Errichtung des Inventars [BSG 214.431.1]
-
 12. Pflegekinderverordnung vom 4. Juli 1979 [BSG 213.223]
 13. Verordnung vom 5. Mai 2004 über den Straf- und Massnahmenvollzug (SMVV) [BSG 341.11]
 14. Verordnung vom 8. Juni 1994 über den schulärztlichen Dienst (SDV) [BSG 430.41]
-15. Verordnung vom 24. März 2010 über die Erziehungsberatung (EBV) [BSG 431.13]
+15. Verordnung vom 24. März 2010 über die Erziehungsberatung (EBV) [Aufgehoben durch
+Volksschulverordnung vom 10. 1. 2013, BSG 432.211.1]
+
 16. Verordnung vom 5. April 2006 über die Ausbildungsbeiträge (ABV) [BSG 438.312]
 17. Verordnung vom 23. Oktober 2002 über die Rechte und Pflichten der Patientinnen und Patienten
 und der Gesundheitsfachpersonen (Patientenrechtsverordnung, PatV) [BSG 811.011]
@@ -323,3 +331,6 @@ Der Staatsschreiber: Nuspliger
 Anhang
 24.10.2012 V
 BAG 12–97, in Kraft am 1. 1. 2013
+Änderungen
+29.5.2013 V
+BAG 13–52, in Kraft am 1. 8. 2013

@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "213.316.1"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/133365/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/133379/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23768"
 format: "pdf"
 ---
@@ -192,10 +192,19 @@ personnel et dans le domaine des finances et de la comptabilité.
 
 commune de tâches dans une convention qui est portée à la connaissance des comités des deux
 directoires et des services compétents de la JCE.
-5. Obligation d'informer
-Art. 8
-Lorsqu'elle place une personne mineure sous tutelle ou lève une tutelle, l'APEA en informe la commune
+5. Obligations d'informer [Teneur du 18. 12. 2013]
+Art. 8 [Teneur du 18. 12. 2013]
+1 Lorsqu'elle place une personne mineure sous tutelle ou lève une tutelle, l'APEA en informe la commune
+
 de domicile compétente.
+2 Elle annonce à l'Office cantonal des mineurs tout enfant que ses parents confient à l'adoption.
+
+5a. Annonce des cas de troubles liés à l'addiction [Introduit le 29. 5. 2013]
+Art. 8a [Introduit le 29. 5. 2013]
+Les APEA réceptionnent les annonces de cas de personnes souffrant de troubles liés à l'addiction ou
+présentant des risques de troubles au sens de l'article 3c de la loi fédérale du 3 octobre 1951 sur les
+stupéfiants et les substances psychotropes (loi sur les stupéfiants, LStup) [RS 812.121] et s'assurent du
+suivi professionnel requis.
 6. Coûts de l'exécution des mesures
 Art. 9
 Garantie de prise en charge des coûts
@@ -231,13 +240,13 @@ Art. 12
 La personne concernée doit participer aux coûts des enquêtes particulières et des expertises à
 concurrence de la part de son revenu et de sa fortune qui dépasse les limites déterminant l'obligation de
 fournir des aliments à ses parents au sens de l'article 328, alinéa 1 CCS.
+
 8. Dispositions transitoires et dispositions finales
 Art. 13
 Validité de contrats
 1 L'APEA compétente à raison du lieu reprend à son compte, en qualité d'ayant cause, les contrats
 
 suivants passés par les autorités tutélaires de son territoire de compétence:
-
 a
 
 conventions de prestations par lesquelles l'autorité tutélaire a délégué l'exécution de tâches
@@ -300,20 +309,20 @@ affaires communales et des affaires ecclésiastiques (Ordonnance d'organisation 
 [RSB 152.221.131]:
 6. Ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale (ordonnance
 sur les émoluments, OEmo) [RSB 154.21]:
+
 7. Ordonnance du 25 février 1942 concernant la perception et la mise en compte d'émoluments et
 de frais par les autorités administratives (OPEA) [RSB 154.61]:
 8. Ordonnance du 3 juin 2009 sur l'état civil (OCEC) [RSB 212.121]:
 9. Ordonnance du 10 septembre 1980 sur l'aide au recouvrement et les avances de contributions
 d'entretien pour enfants [RSB 213.221]:
-
 10. Ordonnance du 16 mars 2005 sur la tutelle dans la commune bourgeoise de Berne et dans ses
 corporations bourgeoises [RSB 213.321]:
 11. Ordonnance du 18 octobre 2000 sur l'établissement d'inventaires [RSB 214.431.1] :
 12. Ordonnance du 4 juillet 1979 réglant le placement d'enfants [RSB 213.223]:
 13. Ordonnance du 5 mai 2004 sur l'exécution des peines et mesures (OEPM) [RSB 341.11]:
 14. Ordonnance du 8 juin 1994 concernant le service médical scolaire (OSMS) [RSB 430.41]:
-15. Ordonnance du 24 mars 2010 sur le service psychologique pour enfants et adolescents (OSPE
-[RSB 431.13]):
+15. Ordonnance du 24 mars 2010 sur le service psychologique pour enfants et adolescents (OSPE)
+[Abrogée par O du 10. 1. 2013 sur l'école obligatoire (OEO); RSB 432.211.1] :
 16. Ordonnance du 5 avril 2006 sur l'octroi de subsides de formation (OSF) [RSB 438.312]:
 17. Ordonnance du 23 octobre 2002 sur les droits et les devoirs des patients et patientes et des
 professionnels et professionnelles de la santé (Ordonnance sur les patients et les professionnels
@@ -330,3 +339,8 @@ le chancelier: Nuspliger
 Appendice
 24.10.2012 O
 ROB 12–97; en vigueur dès le 1. 1. 2013
+Modifications
+29.5.2013 O
+ROB 13–52; en vigueur dès le 1. 8. 2013
+18.12.2013 O
+ROB 14–17 (II.); O réglant le placement d'enfants; en vigueur dès le 1. 3. 2014
