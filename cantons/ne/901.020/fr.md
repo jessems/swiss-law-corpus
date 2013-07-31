@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "901.020"
 title: "Règlement d'application de la loi d'exécution de la loi fédérale sur la politique régionale"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/63947/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63948/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12222"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Règlement
 d'application de la loi d'exécution de la loi fédérale sur la
 politique régionale (RALELPR)
 
+Etat au
+er
+1 août 2013
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'exécution de la loi fédérale sur la politique régionale (LELPR), du 23
 juin 20091);
@@ -28,8 +32,7 @@ Autorités
 compétentes
 1. en général
 
-Article premier 1Le Département de l'économie (ci-après: le département)
-est chargé de l'application de la loi.
+Article premier2) 1Le Département de l'économie et de l'action sociale (ciaprès: le département) est chargé de l'application de la loi.
 2
 
 Le service de l'économie (ci-après: le service) est l'organe d'exécution du
@@ -75,20 +78,26 @@ Art. 5 1L'examen des demandes et l'établissement de préavis sont effectués
 par le service pour les dossiers visés par l'article 4, alinéa 1, et par les
 organismes de développement régional pour les dossiers visés par l'article 4,
 alinéa 2.
-2
-
-Si nécessaire, les communes ou autres entités concernées peuvent être
-consultées.
 
 o
 
 FO 2012 N 48
 1)
 RSN 901.02
+2)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 901.020
+2
+
+Si nécessaire, les communes ou autres entités concernées peuvent être
+consultées.
+
 3. transmission
 
 Art. 6 L'organisme de développement régional remet les demandes d'aides
@@ -116,7 +125,7 @@ recours par voie hiérarchique.
 Abrogation
 
 Art. 11 Le règlement d'application de la loi d'exécution de la loi fédérale sur la
-politique régionale (RALELPR), du 22 septembre 20092), est abrogé.
+politique régionale (RALELPR), du 22 septembre 20093), est abrogé.
 
 Entrée en vigueur
 
@@ -131,8 +140,8 @@ Le présent règlement entre en vigueur le 1er janvier 2013.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2)
+3)
 
 2
 
-RSN 901.020
+FO 2009 N° 38
