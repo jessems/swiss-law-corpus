@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.23"
 title: "Règlement d'exécution de la loi sur l'archivage"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/64456/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64465/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12354"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 d'exécution de la loi sur l'archivage
 
 Etat au
-1er juillet 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'archivage (LArch), du 22 février 20111);
@@ -37,8 +38,8 @@ réserve de règlements particuliers.
 Autorités
 d'exécution
 
-Art. 2 1Le Département de l'éducation, de la culture et des sports est chargé
-de l'application de la LArch et de ses dispositions d'exécution.
+Art. 22) 1Le Département de la justice, de la sécurité et de la culture est
+chargé de l'application de la LArch et de ses dispositions d'exécution.
 2
 
 Celui-ci dispose à cet effet de l'office des archives de l'État (ci-après: l'office).
@@ -65,21 +66,26 @@ loi en application des délais de prescription;
 d) documents corbeille: documents n'ayant pas d'utilité administrative ou
 légale, en particulier:
 1. documents reçus pour information et sans utilité pour l'ouverture d'une
-procédure ou le traitement d'une affaire,
-2. courriers sans importance pour l'activité de l'autorité,
-3. pièces inutiles à la compréhension d'un dossier,
-4. brouillons, notes et copies de travail, après transcription du texte définitif,
-5. doubles de documents conservés,
+procédure ou le traitement d'une affaire;
+2. courriers sans importance pour l'activité de l'autorité;
+3. pièces inutiles à la compréhension d'un dossier;
 o
 
 FO 2013 N 18
 1)
 RSN 442.20
+2)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 442.23
-6. matériel imprimé périmé ou en surnombre;
+4. brouillons, notes et copies de travail, après transcription du texte définitif;
+5. doubles de documents conservés;
+6. matériel imprimé périmé ou en surnombre.
 e) support: élément matériel sur lequel est enregistrée l'information pour
 produire un document et qui sert à la fois à le transmettre et à le conserver.
 2
@@ -145,18 +151,18 @@ gestion des
 documents (art. 6,
 al. 1 et 4 LArch)
 
+2
+
 Art. 6 1Chaque autorité désigne un préposé à la gestion des documents,
 chargé d'appliquer ou de faire appliquer les directives en la matière. Elle en
 communique le nom à l'office et l'informe sans délai de tout changement de
 titulaire.
+
+442.23
 2
 
 Le préposé assure le contact avec l'office, qui lui fournit la formation, les
 conseils et l’appui nécessaires. Il est en particulier chargé de la rédaction et de
-
-2
-
-442.23
 la tenue à jour du plan d'archivage, ainsi que de l'organisation des éliminations
 et des versements.
 3
@@ -214,8 +220,7 @@ fait rapport à la direction de l’autorité concernée, avec ses recommandatio
 au besoin, il en informe l'autorité de surveillance idoine.
 Rappel dans les
 Art. 9 Les autorités cantonales et communales sont tenues de mentionner
-conventions (art. 4
-dans leurs conventions avec des personnes privées qui accomplissent une
+conventions (art. 4 dans leurs conventions avec des personnes privées qui accomplissent une
 LArch, al. 1, chiffre
 tâche de droit public que ces dernières sont soumises à la loi sur l'archivage.
 1, let. e et chiffre
@@ -235,14 +240,14 @@ d'utilité administrative et légale sont échus.
 
 Les documents doivent être proposés au plus tard cinq ans après le terme du
 délai d'utilité administrative et légale mentionné dans le plan d'archivage.
-3
-
-Les documents qui, selon le plan d'archivage, ont une valeur archivistique,
-sont proposés sous la forme d'un bordereau de versement.
 
 3
 
 442.23
+3
+
+Les documents qui, selon le plan d'archivage, ont une valeur archivistique,
+sont proposés sous la forme d'un bordereau de versement.
 4
 
 Les documents qui, selon le plan d'archivage, n'ont pas de valeur
@@ -254,7 +259,7 @@ documents concernés et précisent leurs dates extrêmes. Ils signalent les
 documents contenant des données personnelles ou sensibles ainsi que les
 documents librement accessibles au public selon la convention intercantonale
 relative à la protection des données et à la transparence dans les cantons de
-Neuchâtel et du Jura (CPDT-JUNE), des 8 et 9 mai 20122). Ils sont signés par
+Neuchâtel et du Jura (CPDT-JUNE), des 8 et 9 mai 20123). Ils sont signés par
 la direction de l'autorité.
 Détermination du
 sort final (art. 8 et
@@ -270,7 +275,8 @@ Le Conseil communal base sa décision sur les outils mis à disposition par
 l'office. Il peut, si besoin, solliciter le conseil de l'office.
 Modalités du
 Art. 12 1Seuls sont versés les documents dont le sort final les destine à une
-versement (art. 9 conservation définitive. Le versement pour conservation temporaire de
+versement (art. 9
+conservation définitive. Le versement pour conservation temporaire de
 et art. 12, al. 2, let.
 documents devant être éliminés à terme est exclu.
 b LArch)
@@ -321,17 +327,17 @@ terme ne dispense pas de cette autorisation.
 
 L'office, respectivement le Conseil communal, accorde son autorisation en
 contresignant et renvoyant le bordereau d’élimination à l'autorité.
-5
-
-L'autorité conserve le bordereau d'élimination pour faire preuve de
-l’autorisation et garantir la traçabilité des documents éliminés.
-2)
+3)
 
 4
 
 RSN 150.30
 
 442.23
+5
+
+L'autorité conserve le bordereau d'élimination pour faire preuve de
+l’autorisation et garantir la traçabilité des documents éliminés.
 6
 
 Les documents qui ne sont pas librement accessibles au public au sens de la
@@ -583,9 +589,6 @@ loi, au présent règlement ou au règlement de consultation, peuvent se voir
 interdire par l'office, respectivement par le Conseil communal, l’accès aux
 locaux de consultation.
 
-7
-
-442.23
 CHAPITRE 5
 Utilisation des archives
 Mise en valeur
@@ -593,9 +596,12 @@ Mise en valeur
 
 Art. 26 L'office, respectivement le Conseil communal, veille à la mise en
 valeur des archives dont il a la charge, en particulier par le biais de
+
+7
+
+442.23
 publications, de dossiers documentaires, d'expositions, de visites guidées ou
 d'autres manifestations.
-
 Reproduction par
 des personnes
 privées
@@ -655,8 +661,8 @@ Dispositions finales
 Abrogation
 
 Art. 30 Le présent règlement abroge l'arrêté d'exécution de la loi sur les
-archives de l'Etat, du 2 mai 19903), et l'arrêté sur les versements de documents
-au Service des archives de l'Etat, du 23 mai 20014).
+archives de l'Etat, du 2 mai 19904), et l'arrêté sur les versements de documents
+au Service des archives de l'Etat, du 23 mai 20015).
 
 Entrée en vigueur
 
@@ -668,10 +674,11 @@ Art. 31
 
 fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
-3)
+
 4)
+5)
 
 8
 
-RSN 442.21
-RSN 442.22
+RLN XV 26
+RLN XVII 262
