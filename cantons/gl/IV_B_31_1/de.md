@@ -3,15 +3,15 @@ jurisdiction: "GL"
 number: "IV B/31/1"
 title: "Verordnung über die Volksschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/34204/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/34205/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6925"
 format: "pdf"
 ---
 
 IV B/31/1
 Verordnung über die Volksschule
-Vom 23. Dezember 2009 (Stand 1. August 2011)
+Vom 23. Dezember 2009 (Stand 1. August 2013)
 
 Der Landrat,
 gestützt auf die Artikel 25, 43, 104, 105 und 115 des Gesetzes vom 6. Mai
@@ -92,6 +92,7 @@ Klassengrössen
 Die Klassengrösse beträgt auf den folgenden Stufen
 a.
 im Kindergarten: minimal 16, maximal 24
+a1. * Basisstufe: minimal 20, maximal 26
 b.
 auf der Primarstufe
 1.
@@ -142,6 +143,24 @@ Schulpflicht ganz oder teilweise dispensieren.
 2
 
 IV B/31/1
+Art. 7a *
+
+Basisstufe
+
+1
+
+Die Basisstufe ist ein integratives Organisationsmodell der Eingangsstufe,
+welches den Kindergarten und die ersten beiden Primarschuljahre verbindet.
+2
+Jede Gemeinde entscheidet über die Bildung von Basisstufen auf ihrem
+Gebiet.
+3
+In den Klassen der Basisstufe werden Kinder in der Regel während vier
+Jahren gemeinsam unterrichtet.
+4
+Die Lehrpersonen unterrichten gemeinsam (Teamteaching) und decken
+grundsätzlich die gesamte schulische Förderung der Lernenden ab.
+
 2. Sonderschulung
 2.1. Grundsätze
 Art. 8
@@ -184,7 +203,11 @@ Abklärungsstelle
 
 Die kantonale Abklärungsstelle besteht aus dem schulpsychologischen
 und logopädischen Dienst.
+3
+
+IV B/31/1
 2
+
 Sie erfüllt zusätzliche Beratungsaufgaben und unterstützt die Regelschulen
 bei der Prävention.
 Art. 11
@@ -195,9 +218,6 @@ Aufgaben von Kanton und Gemeinden
 
 Die Gemeinden sind für die Förderangebote gemäss den Artikeln 48-51 Bildungsgesetz und den darauf basierenden Bestimmungen des Regierungsrates verantwortlich, der Kanton ist für den Bereich der verstärkten Massnahmen sowie für die Zeit vor der Einschulung zuständig.
 
-3
-
-IV B/31/1
 2.2. Verfahren bei verstärkten Massnahmen
 Art. 12
 
@@ -237,28 +257,29 @@ Die Zweckmässigkeit der angeordneten Massnahmen ist periodisch zu
 Erweisen sich verstärkte Massnahmen als nicht oder nicht mehr nötig, so
 kann die Fachstelle die Lernenden wieder in die Zuständigkeit der Schulleitung der Regelschule verweisen.
 Art. 15
+1
 
 Wahl der Durchführungsstelle
-
-1
 
 Die Fachstelle weist die Durchführung der Massnahmen einem kantonalen,
 nötigenfalls auch einem ausserkantonalen Kompetenzzentrum dann zu,
 wenn eine integrative Sonderschulungsform nicht genügend wäre oder nur
 mit unverhältnismässigem Aufwand verwirklicht werden könnte.
+4
+
+IV B/31/1
 Art. 16
-1
 
 Massnahmen aus nichtschulischen Gründen
+
+1
 
 Werden schulpflichtige Kinder oder Jugendliche von weiteren Amtsstellen
 aufgrund des Kindes- und Erwachsenenschutzes, jugendstrafrechtlicher
 oder aus anderen nichtschulischen Gründen in einer Institution platziert, so
 richten sich Rechte und Pflichten der Beteiligten sowie die Finanzierung dieser Massnahme nach den dafür anwendbaren spezialgesetzlichen Bestimmungen. Über die allfällige Abgeltung der Kosten der Beschulung einigen
 sich die betroffenen kantonalen Departemente untereinander. *
-4
 
-IV B/31/1
 2.3. Durchführungsstellen
 Art. 17
 
@@ -305,6 +326,10 @@ eines allfälligen Investitionsanteils fest.
 Die notwendigen Transportkosten sind gesondert abzurechnen.
 4
 Der Kanton trägt die Kosten für die Glarner Lernenden. Die Kompetenzzentren beziehen für die weiteren Lernenden bei den dafür zuständigen ausser kantonalen Instanzen Beiträge in mindestens gleicher Höhe.
+
+5
+
+IV B/31/1
 Art. 20
 
 Ausbildung der Lehrpersonen
@@ -325,9 +350,7 @@ Interkantonale Vereinbarungen
 Der Regierungsrat kann interkantonale Verwaltungsvereinbarungen über
 den Zugang zu Sonderschulinstitutionen und die Abgeltung von Leistungen
 abschliessen.
-5
 
-IV B/31/1
 3. Finanzielle Bestimmungen
 Art. 22
 
@@ -360,23 +383,27 @@ Der Kanton entschädigt die Gemeinden für die Durchführung von verstärkten Ma
 Der Umfang der Entschädigung wird zwischen der Fachstelle und der
 Schulleitung der Regelschule mittels Vereinbarung im Einzelfall festgelegt.
 Art. 24
+1
 
 Elternbeiträge für die Sonderschulung
-
-1
 
 An die Kosten von Verpflegung, Betreuung und Unterbringung von Lernenden in Tagessonderschulen oder Internaten haben die Erziehungsberechtigten Pauschalbeiträge zu leisten.
 2
 Der Regierungsrat legt die Höhe der Pauschalen fest.
+6
+
+IV B/31/1
 3
+
 Bei Bedürftigkeit können diese Beiträge vom Departement teilweise oder
 ganz erlassen werden.
 
 4. Rechtsschutz und Schlussbestimmungen
 Art. 25
-1
 
 Rechtsschutz
+
+1
 
 Bei Streitigkeiten aus dem Schulverhältnis, an denen private Schulen mit
 öffentlichem Auftrag beteiligt sind, kann das Departement angerufen werden, welches darüber einen Entscheid trifft.
@@ -384,11 +411,7 @@ Bei Streitigkeiten aus dem Schulverhältnis, an denen private Schulen mit
 Bei Streitigkeiten aus dem Schulverhältnis und aus dem Anstellungsverhältnis von Lehrpersonen, an denen als öffentliche Schulen anerkannte Einrichtungen mit privater Trägerschaft beteiligt sind, entscheidet die oberste
 Schulinstanz als kantonale Schulbehörde im Sinne von Artikel 114 Absatz 3
 des Bildungsgesetzes.
-6
-
-IV B/31/1
 3
-
 Um Übrigen richtet sich der Rechtsschutz gegen Entscheide gestützt auf
 diese Verordnung nach Artikel 114 des Bildungsgesetzes.
 Art. 26
@@ -431,6 +454,26 @@ SBE Fundstelle
 
 24.10.2012
 
+01.08.2013
+
+Art. 6 Abs. 1, a1.
+
+eingefügt
+
+SBE XII/5
+
+24.10.2012
+
+01.08.2013
+
+Art. 7a
+
+eingefügt
+
+SBE XII/5
+
+24.10.2012
+
 01.01.2013
 
 Art. 16 Abs. 1
@@ -453,6 +496,26 @@ Inkrafttreten
 Änderung
 
 SBE Fundstelle
+
+Art. 6 Abs. 1, a1.
+
+24.10.2012
+
+01.08.2013
+
+eingefügt
+
+SBE XII/5
+
+Art. 7a
+
+24.10.2012
+
+01.08.2013
+
+eingefügt
+
+SBE XII/5
 
 Art. 16 Abs. 1
 
