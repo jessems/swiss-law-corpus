@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.601"
 title: "Arrêté d'application de la loi concernant l'élimination des véhicules automobiles"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56480/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56481/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10633"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ d'application de la loi concernant
 l'élimination des véhicules automobiles
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant l'élimination des véhicules automobiles et autres objets
@@ -32,11 +33,10 @@ Autorité
 Article premier2) 1L'application de la loi concernant l'élimination des
 compétente
 véhicules automobiles et autres objets abandonnés, du 18 octobre 19713)
-a) Département de
-(abrégée ci-après: "loi") incombe au Département de la gestion du territoire.
-la gestion du
-territoire
-2
+a) Département du
+développement (abrégée ci-après: "loi") incombe au Département du développement territorial
+territorial et de et de l'environnement (ci-après: le département).
+l'environnement 2
 
 Ce département peut faire appel à la collaboration de services relevant
 d'autres départements, notamment à la collaboration du service cantonal de
@@ -44,14 +44,14 @@ l'aménagement du territoire et à celle de la police cantonale.
 
 b) Communes
 
-Art. 24) 1Il incombe à chaque commune d'organiser un service de surveillance
+Art. 2 1Il incombe à chaque commune d'organiser un service de surveillance
 de son territoire et de faire évacuer tout véhicule automobile ou autre objet
 abandonné sur une place désignée par elle-même ou par l'Etat, cela selon la
 nature de l'objet.
 2
 
-En cas de besoin, le service communal compétent alerte le Département de la
-gestion du territoire pour faire application de l'article 2 de la loi5).
+En cas de besoin, le service communal compétent alerte le département pour
+faire application de l'article 2 de la loi4).
 Véhicules
 automobiles,
 véhicules
@@ -75,12 +75,13 @@ RLN V 592
 1)
 Actuellement L sur l'élimination des véhicules automobiles du 18 octobre 1971 (RSN 761.60)
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 3)
 Actuellement L sur l'élimination des véhicules automobiles du 18 octobre 1971 (RSN 761.60)
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-5)
 Actuellement L sur l'élimination des véhicules automobiles du 18 octobre 1971 (RSN 761.60)
 
 1
@@ -93,7 +94,7 @@ automobiles à des fins commerciales, notamment en vue de leur réparation ou
 stationnement de
 de leur vente, ne peut être ouverte, transformée ou agrandie sans un permis
 véhicules
-6)
+5)
 automobiles à des délivré conformément à la loi sur les constructions, du 12 février 1957 .
 fins commerciales 2
 Ce permis est subordonné aux conditions suivantes:
@@ -117,7 +118,6 @@ vigueur de la loi
 
 stationnement de véhicules automobiles à des fins commerciales et créées
 avant l'entrée en vigueur de la loi.
-
 2
 
 Ces places ne peuvent être transformées ou agrandies en revanche que
@@ -132,7 +132,7 @@ principalement métallique, dont le poids est supérieur à 30 kilos.
 
 Taxe unique
 
-Art. 77) 1Tous les véhicules automobiles immatriculés pour la première fois
+Art. 76) 1Tous les véhicules automobiles immatriculés pour la première fois
 dans le canton sont soumis dès le 1er janvier 1973 au paiement d'une taxe
 unique de 100 francs.
 2
@@ -149,19 +149,19 @@ Pour les autres motocycles (plaques de contrôle blanches).
 Art. 8 Sont abrogés:
 a) l'arrêté concernant le paiement d'une taxe unique pour tous les véhicules
 automobiles immatriculés pour la première fois dans le canton, du 22
-décembre 19728);
+décembre 19727);
 b) l'arrêté soumettant les motocycles immatriculés pour la première fois dans
-le canton au paiement d'une taxe unique, du 29 décembre 19729).
+le canton au paiement d'une taxe unique, du 29 décembre 19728).
 
 Dispositions
 transitoires
 
-Art. 910) Le Département de la gestion du territoire prend d'office toutes
-mesures pour que les places de parc privées, qui sont destinées au
+Art. 9 Le département prend d'office toutes mesures pour que les places de
+parc privées, qui sont destinées au stationnement de véhicules automobiles à
+5)
 6)
 7)
 8)
-9)
 
 2
 
@@ -171,20 +171,14 @@ RLN V 222
 RLN V 237
 
 761.601
-stationnement de véhicules automobiles à des fins commerciales et qui ont été
-ouvertes, transformées ou agrandies avant l'entrée en vigueur du présent
-arrêté, soient conformes aux articles 4 et 5.
+des fins commerciales et qui ont été ouvertes, transformées ou agrandies
+avant l'entrée en vigueur du présent arrêté, soient conformes aux articles 4 et
+5.
 Dispositions
 finales
 
-Art. 1011) Le Département de la gestion du territoire est chargé de
-l'application du présent arrêté qui entre immédiatement en vigueur, sera publié
-dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
-
-10)
-11)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Art. 10 Le département est chargé de l'application du présent arrêté qui entre
+immédiatement en vigueur, sera publié dans la Feuille officielle et inséré au
+Recueil de la législation neuchâteloise.
 
 3
