@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.102"
 title: "Arrêté concernant le champ d'application de la loi sur l'aide financière aux établissements spécialisés pour enfants et adolescents du canton"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56355/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56356/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10606"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ sur l'aide financière aux établissements spécialisés
 pour enfants et adolescents du canton
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide financière aux établissements spécialisés pour enfants et
@@ -38,14 +39,17 @@ l'assistance publique ou à d'autres répondants et
 – le prix de revient reconnu de la journée de pension
 ne peut être accordé qu'aux enfants et adolescents pouvant justifier d'un
 domicile légal ininterrompu dans le canton de deux ans au moins.
-Art. 22) Le Département de la santé et des affaires sociales est chargé de
-l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
-au Recueil de la législation neuchâteloise.
+Art. 22) Le Département de la justice, de la sécurité et de la culture est chargé
+de l'application du présent arrêté qui sera publié dans la Feuille officielle et
+inséré au Recueil de la législation neuchâteloise.
 
 RLN IV 423
 1)
 RSN 832.10
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
