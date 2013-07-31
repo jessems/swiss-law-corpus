@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.11"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen"
 lang: "de"
-version: "2011-04-09"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.11/versions/934/show_as_json"
+version: "2013-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.11/versions/1213/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20854"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zu den Bundesgesetzen über die Berufsbildung und die Fachhoc
 
 (EG Berufsbildung)
 
-Vom 30. August 2001 (Stand 9. April 2011)
+Vom 30. August 2001 (Stand 1. August 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -36,7 +36,7 @@ beschliesst:
 - c) kann den Geltungsbereich dieses Gesetzes auf Berufe ausdehnen, die der Bundesgesetzgebung nicht unterstellt sind;
 - d) \* kann Berufsfachschulen, die nicht in § 3 aufgeführt sind, diesem Gesetz unterstellen;
 - e) kann höhere Bildungsgänge und höhere Bildungseinrichtungen im berufsbildenden Bereich ergänzend zu eidgenössisch geregelten Bildungsgängen anerkennen;
-- f) \* entscheidet über die Angebotsbereiche und die Rahmenbedingungen der vom Kanton geführten oder unterstützten Berufsfachschulen, Höheren Fachschulen und Fachhochschulinstitute;
+- f) \* entscheidet über die Angebotsbereiche und die Rahmenbedingungen der vom Kanton geführten oder unterstützten Berufsfachschulen, Brückenangebote, Höheren Fachschulen und Fachhochschulinstitute;
 - g) entscheidet über die Delegation der Angebotsplanung von Höheren Fachschulen und Fachhochschulinstituten im Kanton Zug an Dritte;
 - h) kann Leistungsaufträge aus der beruflichen Grundausbildung, der tertiären Bildung und der berufsorientierten Weiterbildung an private Bildungsanbietende vergeben;
 - i) kann Investitions- und Betriebsbeiträge an Einrichtungen der Berufsbildung und Beiträge an Lernende für den ausserkantonalen Schulbesuch gewähren;
@@ -59,6 +59,12 @@ beschliesst:
 <sup>1</sup> Der Kanton führt eine Gewerblich-industrielle, eine Kaufmännische und eine Landwirtschaftliche Berufsfachschule.
 
 <sup>2</sup> Diese kantonalen Berufsfachschulen gemäss Abs. 1 oder allenfalls weitere Berufsfachschulen können in eine gemeinsame Führungsstruktur eingebunden werden.
+
+###### § 3a \* Brückenangebote
+
+<sup>1</sup> Der Kanton führt ein Schulisches Brückenangebot, ein Kombiniertes Brückenangebot und ein Integrations-Brückenangebot.
+
+<sup>2</sup> Brückenangebote bereiten Jugendliche nach der obligatorischen Schulzeit auf eine berufliche oder schulische Anschlusslösung vor.
 
 ###### § 4 Höhere Bildungsgänge und Bildungseinrichtungen
 
@@ -136,6 +142,8 @@ GS 27, 219
 | 26.08.2010 | 01.01.2011 | § 9 | aufgehoben | GS 30, 619 |
 | 27.01.2011 | 09.04.2011 | Ingress | geändert | GS 31, 93 |
 | 27.01.2011 | 09.04.2011 | § 4 Abs. 2 | geändert | GS 31, 93 |
+| 23.05.2013 | 01.08.2013 | § 2 Abs. 1, f) | geändert | GS 2013/046 |
+| 23.05.2013 | 01.08.2013 | § 3a | eingefügt | GS 2013/046 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -145,7 +153,9 @@ GS 27, 219
 | Ingress | 27.01.2011 | 09.04.2011 | geändert | GS 31, 93 |
 | § 2 Abs. 1, d) | 30.03.2006 | 01.07.2006 | geändert | GS 28, 697 |
 | § 2 Abs. 1, f) | 30.03.2006 | 01.07.2006 | geändert | GS 28, 697 |
+| § 2 Abs. 1, f) | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
 | § 3 | 30.03.2006 | 01.07.2006 | Titel geändert | GS 28, 697 |
+| § 3a | 23.05.2013 | 01.08.2013 | eingefügt | GS 2013/046 |
 | § 4 Abs. 2 | 30.03.2006 | 01.07.2006 | geändert | GS 28, 697 |
 | § 4 Abs. 2 | 27.01.2011 | 09.04.2011 | geändert | GS 31, 93 |
 | § 5 Abs. 2 | 30.03.2006 | 01.07.2006 | geändert | GS 28, 697 |
