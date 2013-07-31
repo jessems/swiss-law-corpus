@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.23"
 title: "Loi concernant les autorités scolaires"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/53871/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53872/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10129"
 format: "pdf"
 ---
@@ -17,16 +17,14 @@ octobre
 Loi
 concernant les autorités scolaires (LAS)
 
-Etat en
-août 2011
+Etat au
+er
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-1)
-
-vu l'article 27 de la Constitution fédérale ;
+vu l'article 27 de la Constitution fédérale1);
 vu les articles 74 à 79 de la Constitution cantonale2);
-3)
-vu le concordat sur la coordination scolaire, du 29 octobre 1970 ;
+vu le concordat sur la coordination scolaire, du 29 octobre 19703);
 vu la loi sur les communes, du 21 décembre 19644);
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
 du 4 février 19815);
@@ -46,14 +44,13 @@ Autorités
 
 Art. 28) Les autorités chargées des affaires scolaires sont:
 a) au niveau cantonal:
-– le Conseil d'Etat,
-– le Département de l'éducation, de la culture et des sports;
+– le Conseil d'Etat;
+– le Département de l'éducation et de la famille (ci-après: le département);
 b) au niveau communal, intercommunal et régional:
-– le Conseil communal et le Conseil d’établissement scolaire pour les écoles
-communales,
-– le comité scolaire, le comité scolaire régional et le Conseil d'établissement
-scolaire pour les écoles intercommunales ou régionales.
-
+– le Conseil communal et le Conseil d’établissement scolaire pour les
+écoles communales;
+– le comité scolaire, le comité scolaire régional et le Conseil
+d'établissement scolaire pour les écoles intercommunales ou régionales.
 RLN X 53
 1)
 RS 101
@@ -72,17 +69,18 @@ Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'ann�
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
 8)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 25
-juin 2008 (FO 2008 N° 33)
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 25 juin
+2008 (FO 2008 N° 33). La désignation du département a été adaptée en application de
+l'article 2 de la L portant modification de la loi sur l'organisation du Conseil d'Etat et de
+er
+l'administration cantonale, du 25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
 
 1
 
 410.23
 Conseil d'Etat
 
-1
-
-Art. 3 Le Conseil d'Etat exerce la surveillance de l'enseignement, de
+Art. 3 1Le Conseil d'Etat exerce la surveillance de l'enseignement, de
 l'organisation et de la gestion des écoles.
 2
 
@@ -101,8 +99,8 @@ communales;
 b) l'organisation générale des horaires des écoles après consultation des
 autorités communales;
 c) les modalités d'appréciation du travail des élèves;
-d) les conditions de promotion, d'admission, de transfert et de passage au
-sein des écoles;
+d) les conditions de promotion, d'admission, de transfert et de passage au sein
+des écoles;
 e) les mesures collectives d'orientation scolaire destinées à fixer
 l'appartenance des élèves aux sections du cycle 3 de la scolarité
 obligatoire.
@@ -149,6 +147,7 @@ pédagogiques peuvent être entreprises dans les écoles.
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 15 août 2005 et L du 25
 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire 2011-2012
+10)
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
 11)
@@ -156,7 +155,6 @@ Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'ann
 2011-2012
 12)
 Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
-10)
 
 2
 
@@ -217,8 +215,8 @@ nomination et
 compétence
 
 Art. 1215) 1Le mode de nomination du comité scolaire ou du comité scolaire
-régional, sa composition et les incompatibilités qui sont les siennes sont
-définis par la loi sur les communes (LCo).
+régional, sa composition et les incompatibilités qui sont les siennes sont définis
+par la loi sur les communes (LCo).
 
 Voix consultative
 
@@ -226,18 +224,17 @@ Art. 1316) Les directeurs d’écoles et un ou plusieurs délégués du personne
 enseignant du ressort scolaire assistent, avec voix consultative, aux séances
 du comité scolaire ou du comité scolaire régional.
 
+Compétences du
+Conseil communal
+
+Art. 1417) 1Le Conseil communal assume la responsabilité de la gestion de
+l’école publique communale, dans le cadre de la présente loi.
+
 2
 
 Les compétences du comité scolaire et du comité scolaire régional sont celles
 prévues à l’article 14 appliqué par analogie.
 
-Compétences du Art. 1417)
-Conseil communal
-
-1
-
-Le Conseil communal assume la responsabilité de la gestion de
-l’école publique communale, dans le cadre de la présente loi.
 13)
 
 Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
@@ -281,8 +278,7 @@ dans la LCo.
 
 Direction d’école
 
-Art. 16
-Sous réserve de ratification par le Conseil d’Etat, le Conseil
+Art. 1619) Sous réserve de ratification par le Conseil d’Etat, le Conseil
 communal, le comité scolaire ou le comité scolaire régional a la faculté
 d’instituer une direction d’école à laquelle il peut déléguer une partie de ses
 attributions.
@@ -302,7 +298,6 @@ régional engage les directeurs et le personnel enseignant.
 Le Conseil d’établissement scolaire entretient régulièrement des contacts
 avec le Conseil communal, le comité scolaire ou le comité scolaire régional
 afin d’assurer la bonne marche des affaires scolaires.
-19)
 
 2
 
@@ -369,11 +364,9 @@ organiser, conformément à la présente loi, les écoles secondaires.
 Art. 21 Son abrogées, à partir de la mise en vigueur de la loi, toutes
 dispositions contraires, notamment:
 – les articles 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 97, 98 et 99 de la loi
-25)
-sur l'enseignement primaire, du 18 novembre 1908 ;
+sur l'enseignement primaire, du 18 novembre 190825);
 – les articles 4, 5, 6, 7, 8 et 9 de la loi sur l'enseignement secondaire, du 22
-26)
-avril 1919 ;
+avril 191926);
 – la loi sur l'enseignement ménager, du 3 décembre 194227).
 Art. 22
 
@@ -389,13 +382,6 @@ présente loi.
 Loi promulguée par arrêté du 13 décembre 1983.
 L'entrée en vigueur est fixée au 1er janvier 1984.
 
-Dispositions transitoires à la modification législative du 25 juin 200828)
-1
-
-Les commissions scolaires peuvent demeurer en fonction jusqu’à la fin de
-l’année scolaire 2008-2009 dans leur composition et avec leurs compétences
-actuelles.
-
 22)
 
 Teneur selon L du 25 juin 2008 (FO 2008 N° 33)
@@ -410,13 +396,17 @@ RSN 410.10; actuellement L du 28 mars 1984
 RSN 410.131
 27)
 RLN I 784
-28)
-FO 2008 N° 33
 23)
 
 5
 
 410.23
+Dispositions transitoires à la modification législative du 25 juin 200828)
+1
+
+Les commissions scolaires peuvent demeurer en fonction jusqu’à la fin de
+l’année scolaire 2008-2009 dans leur composition et avec leurs compétences
+actuelles.
 2
 
 Elles sont dissoutes de plein droit au plus tard à la fin de l’année scolaire
@@ -432,4 +422,8 @@ Ils doivent être nommés en tous les cas au début de l’année scolaire 20092
 
 Ils entrent en fonction dès qu’ils sont constitués.
 
+28)
+
 6
+
+FO 2008 N° 33
