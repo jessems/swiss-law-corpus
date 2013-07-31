@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.08"
 title: "Arrêté concernant le radon"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63912/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226114/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12213"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Arrêté
 concernant le radon
 
 Etat au
-er
-1 janvier 2011
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 44, alinéa 1 de la loi sur la radioprotection (LRaP), du 22 mars
@@ -41,13 +40,14 @@ Il peut déléguer certaines tâches à une commune qui dispose du personnel et
 du matériel spécialisé nécessaire.
 Département
 
-Art. 2 Le Département de la gestion du territoire (désigné ci-après: le
-Département) est chargé de l'application des dispositions qui incombent au
-canton en vertu du droit fédéral en la matière et du présent arrêté.
+Art. 24) Le Département du développement territorial et de l'environnement
+(ci-après: le département) est chargé de l'application des dispositions qui
+incombent au canton en vertu du droit fédéral en la matière et du présent
+arrêté.
 
 Service
 
-Art. 34) 1Le service de l'énergie et de l'environnement (SENE) est l'organe
+Art. 35) 1Le service de l'énergie et de l'environnement (SENE) est l'organe
 d'exécution du département.
 2
 
@@ -55,11 +55,27 @@ En cas de délégation à une commune, le SENE est l'organe de surveillance et
 peut émettre des directives.
 Voie de recours
 
-Art. 45) Les décisions rendues par le SENE ou le Conseil communal sont
+Art. 46) Les décisions rendues par le SENE ou le Conseil communal sont
 susceptibles de recours au département et celles de ce dernier au Tribunal
 cantonal, conformément aux dispositions de la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 19796).
+juridiction administratives (LPJA), du 27 juin 19797).
 
+FO 2009 No 21
+1) RS 814.50
+2) RS 814.501
+3) RSN 152.100
+4)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
+5) Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+6) Teneur selon A du 22 février 2010 (FO 2010 N° 8) et A du 22 décembre 2010 (FO 2010 N° 51)
+avec effet au 1er janvier 2011
+7) RSN 152.130
+
+1
+
+461.08
 Publication des
 mesures
 
@@ -67,27 +83,6 @@ Art. 5 L'ensemble des mesures de radon est publié et accessible par voie
 électronique, via le guichet cartographique du système d'information du
 territoire neuchâtelois (SITN).
 
-o
-
-FO 2009 N 21
-1)
-RS 814.50
-2)
-RS 814.501
-3)
-RSN 152.100
-4)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
-5)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8) et A du 22 décembre 2010 (FO 2010 N° 51)
-er
-avec effet au 1 janvier 2011
-6)
-RSN 152.130
-
-1
-
-461.08
 Entrée en vigueur
 et publication
 
