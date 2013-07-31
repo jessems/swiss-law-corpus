@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.152"
 title: "Verordnung über die Promotion und die Maturität an den Mittelschulen"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.152/versions/1322/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.152/versions/1740/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1036"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Promotion und die Maturität an den Mittelschulen
 
 (Maturitätsverordnung)
 
-Vom 23.06.1999 (Stand 01.08.2011)
+Vom 23.06.1999 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -243,7 +243,7 @@ beschliesst:
 
 <sup>2</sup> In den prüfungsfreien Fächern entspricht die Maturitätsnote der Zeugnisnote in der letzten Klasse, in der das betreffende Fach unterrichtet wird. \*
 
-<sup>3</sup> In den Grundlagenfächern Chemie und Geografie ist das Mittel der Noten der letzten zwei Klassen, in denen das betreffende Fach unterrichtet wird, massgebend. Bei Schülerinnen und Schülern, welche die 2. Klasse nicht an der Stammschule besucht haben, sind die Noten der 3. Klasse massgebend. Bei Schülerinnen und Schülern, die den Lehrgang für Spitzensportlerinnen beziehungsweise Spitzensportler absolvieren, entsprechen die Maturitätsnoten den Zeugnisnoten der letzten Klasse, in der das betreffende Fach unterrichtet wird. \*
+<sup>3</sup> Im Grundlagenfach Geografie ist das Mittel der Noten der letzten zwei Klassen, in denen das Fach unterrichtet wird, massgebend. Bei Schülerinnen und Schülern, welche die 2. Klasse nicht an der Stammschule besucht haben, ist die Note der 3. Klasse massgebend. Bei Schülerinnen und Schülern, die den Lehrgang für Spitzensportlerinnen beziehungsweise Spitzensportler absolvieren, entspricht die Maturitätsnote der Zeugnisnote der letzten Klasse, in der das Fach unterrichtet wird. \*
 
 <sup>4</sup> Die Bewertung der Maturaarbeit erfolgt aufgrund des Arbeitsprozesses, der schriftlichen oder schriftlich kommentierten Arbeit und ihrer Präsentation. \*
 
@@ -333,6 +333,8 @@ beschliesst:
 
 <sup>7</sup> Studierende, die die Maturität im Schuljahr 2008/2009, 2009/2010 und 2010/2011 nicht bestehen, wiederholen die Maturitätsprüfung nach der Bestehensnorm des bisherigen Rechts mit den sieben Grundlagenfächern, dem Schwerpunktfach, dem Ergänzungsfach und der Maturaarbeit. \*
 
+<sup>8</sup> Bei Schülerinnen und Schülern, die ihre Maturitätsprüfung in den Jahren 2014 bis und mit 2016 beziehungsweise im Lehrgang für Spitzensportlerinnen und Spitzensportler bis und mit 2017 ablegen, richtet sich die Bildung der Maturitätsnote in den Grundlagenfächern Chemie und Geografie nach bisherigem Recht. \*
+
 ###### § 32 Publikation und Inkrafttreten
 
 <sup>1</sup> Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. August 1999 in Kraft.
@@ -419,6 +421,8 @@ Pfirter
 | 20.10.2010 | 01.08.2011 | § 15 Abs. 3 | geändert | 2011/3-14 |
 | 20.10.2010 | 01.08.2011 | § 15 Abs. 4 | geändert | 2011/3-14 |
 | 20.10.2010 | 01.08.2011 | § 15 Abs. 5 | aufgehoben | 2011/3-14 |
+| 11.05.2011 | 01.08.2013 | § 23 Abs. 3 | geändert | 2013/1-05 |
+| 11.05.2011 | 01.08.2013 | § 31 Abs. 8 | eingefügt | 2013/1-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -464,6 +468,7 @@ Pfirter
 | § 23 Abs. 1 | 22.05.2002 | 01.08.2002 | geändert | 2002 S. 173 |
 | § 23 Abs. 2 | 14.05.2008 | 01.08.2008 | geändert | 2008 S. 158 |
 | § 23 Abs. 3 | 19.05.2010 | 01.08.2010 | geändert | 2010 S. 152 |
+| § 23 Abs. 3 | 11.05.2011 | 01.08.2013 | geändert | 2013/1-05 |
 | § 23 Abs. 4 | 14.05.2008 | 01.08.2008 | geändert | 2008 S. 158 |
 | § 23 Abs. 5 | 14.05.2008 | 01.08.2008 | eingefügt | 2008 S. 158 |
 | § 24 | 02.05.2007 | 01.08.2007 | totalrevidiert | 2007 S. 67 |
@@ -488,6 +493,7 @@ Pfirter
 | § 31 Abs. 5 | 14.05.2008 | 01.08.2008 | eingefügt | 2008 S. 158 |
 | § 31 Abs. 6 | 14.05.2008 | 01.08.2008 | eingefügt | 2008 S. 158 |
 | § 31 Abs. 7 | 14.05.2008 | 01.08.2008 | eingefügt | 2008 S. 158 |
+| § 31 Abs. 8 | 11.05.2011 | 01.08.2013 | eingefügt | 2013/1-05 |
 
 [^1]: SAR 423.120
 [^2]: AGS Bd. 9 S. 185, 422, 593; Bd. 11 S. 429, 448; Bd. 13 S. 79; Bd. 14 S. 41; 1995 S. 1
