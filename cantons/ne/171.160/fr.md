@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "171.160"
 title: "Règlement d'application de la loi sur la péréquation financière intercommunale"
 lang: "fr"
-version: "2006-03-22"
-source: "https://www.lexfind.ch/tolv/54852/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54854/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10318"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de la loi sur la péréquation financière intercommunale
 (RALPFI)
 
 Etat au
-22 mars 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 25, 27 et 28 de la loi sur la péréquation financière
@@ -74,7 +75,9 @@ montant figurant au budget de l'Etat de l'année du versement.
 La différence par rapport au montant calculé sur les comptes est reportée sur
 le montant calculé sur le budget de l'année suivante, en adjonction ou en
 déduction.
-FO 2000 No 97
+o
+
+FO 2000 N 97
 1)
 RSN 171.16
 2)
@@ -144,6 +147,7 @@ a) l'indice des ressources fiscales se fonde sur les tableaux de bord de l'impô
 cantonal les plus récents;
 b) l'indice de charge fiscale tient compte des modifications de coefficients
 d'impôt sanctionnées.
+Intérêt moratoire
 
 5)
 6)
@@ -158,8 +162,6 @@ Teneur selon A du 22 mars 2006 (FO 2006 N° 23)
 Teneur selon A du 22 mars 2006 (FO 2006 N° 23)
 
 171.160
-Intérêt moratoire
-
 Art. 89) 1Un intérêt moratoire au taux de 5% est calculé sur tout montant
 impayé dû par les communes au fonds de péréquation, dès le lendemain de
 son échéance.
@@ -185,8 +187,8 @@ Le présent règlement entre en vigueur le 1er janvier 2001.
 
 2
 
-Le Département de la justice, de la sécurité et des finances est chargé de son
-application.
+Le Département des finances et de la santé est chargé de son application.
+
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -197,7 +199,11 @@ neuchâteloise.
 Teneur selon A du 22 mars 2006 (FO 2006 N° 23)
 Introduit par A du 22 mars 2006 (FO 2006 N° 23)
 11)
-Introduit par A du 22 mars 2006 (FO 2006 N° 23)
+Introduit par A du 22 mars 2006 (FO 2006 N° 23). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 10)
 
 3
