@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.541"
 title: "Arrêté concernant l'éducation routière"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62317/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62319/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11777"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Arrêté
 concernant l'éducation routière
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la législation fédérale sur la circulation routière1);
@@ -52,8 +53,8 @@ obligatoire.
 
 Responsabilité
 
-Art. 45) 1Le Département de l'éducation, de la culture et des sports est chargé
-de la responsabilité générale de l'éducation routière.
+Art. 45) 1Le Département de l'éducation et de la famille (ci-après: le
+département) est chargé de la responsabilité générale de l'éducation routière.
 2
 
 A cet effet, il collabore avec:
@@ -65,14 +66,6 @@ A cet effet, il collabore avec:
 
 Il prend les mesures de coordination qui s'imposent.
 
-Commission
-cantonale
-d'éducation
-routière
-
-Art. 5 Au début de chaque période administrative, le Conseil d'Etat nomme la
-commission cantonale d'éducation routière.
-
 RLN VII 1088
 1)
 RS 741
@@ -83,21 +76,31 @@ RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
 4)
 RLN I 694; actuellement L du 22 février 2005 (RSN 414.10)
 5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 410.541
+Commission
+cantonale
+d'éducation
+routière
+
+Art. 5 Au début de chaque période administrative, le Conseil d'Etat nomme la
+commission cantonale d'éducation routière.
+
 Composition
 
-Art. 66)
+Art. 6
 
 1
 
 La commission comprend:
 
-– deux représentants du Département de l'éducation, de la culture et des
-sports, dont l'un assure la présidence;
+– deux représentants du département, dont l'un assure la présidence;
 – les commandants de la gendarmerie et des polices des villes;
 – un représentant du service des automobiles et de la navigation;
 – trois directeurs d'école primaire ou secondaire;
@@ -106,8 +109,8 @@ professionnelles;
 – quatre représentants des associations d'automobilistes.
 2
 
-Le Département de l'éducation, de la culture et des sports assure le
-secrétariat de la commission.
+Le département assure le secrétariat de la commission.
+
 Compétences
 
 Art. 7 1La commission se prononce sur toute question concernant l'éducation
@@ -122,15 +125,14 @@ d'enseignement à utiliser.
 Commission
 technique
 
-Art. 87) Au début de chaque période administrative, le Département de
-l'éducation, de la culture et des sports nomme une commission technique
-relevant de la commission cantonale d'éducation routière.
+Art. 8 Au début de chaque période administrative, le département nomme
+une commission technique relevant de la commission cantonale d'éducation
+routière.
 
 Composition
 
-Art. 98) La commission technique comprend:
-– un représentant du Département de l'éducation, de la culture et des sports
-qui en assure la présidence;
+Art. 9 La commission technique comprend:
+– un représentant du département qui en assure la présidence;
 – les moniteurs d'éducation routière de la gendarmerie et des polices locales
 des villes.
 
@@ -152,21 +154,8 @@ au corps de police dont ils relèvent.
 
 Finances
 
-Art. 139) 1Une rubrique particulière pour l'éducation routière est ouverte au
-budget du Département de l'éducation, de la culture et des sports.
-6)
-7)
-8)
-9)
-
-2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-410.541
+Art. 13 1Une rubrique particulière pour l'éducation routière est ouverte au
+budget du département.
 2
 
 Le montant budgeté sert notamment à financer les frais de campagnes de la
@@ -175,19 +164,25 @@ brigade scolaire de la gendarmerie et les frais généraux de matériel didactiq
 
 Les traitements des moniteurs sont pris en charge par les corps de police
 auxquels ils appartiennent.
+2
+
+410.541
 Application
 
-Art. 1410) Le Département de la justice, de la sécurité et des finances et le
-Département de l'éducation, de la culture et des sports sont chargés de
-l'application du présent arrêté qui entre en vigueur le 1er juillet 1981.
+Art. 146) Le Département de la justice, de la sécurité et de la culture et le
+Département de l'éducation et de la famille sont chargés de l'application du
+présent arrêté qui entre en vigueur le 1er juillet 1981.
 
 Publication
 
 Art. 15 Le présent arrêté sera publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-10)
+6)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 3
