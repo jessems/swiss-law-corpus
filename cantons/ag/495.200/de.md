@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "495.200"
 title: "Kulturgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/495.200/versions/1515/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/495.200/versions/1751/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1425"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kulturgesetz
 
 (KG)
 
-Vom 31.03.2009 (Stand 01.01.2013)
+Vom 31.03.2009 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -148,7 +148,7 @@ beschliesst:
 
 <sup>4</sup> Ein Mitglied kann dem Kuratorium während höchstens drei Amtsperioden angehören.
 
-<sup>5</sup> Das Kuratorium legt dem Regierungsrat jährlich Budget und Jahresbericht mit Jahresrechnung vor.
+<sup>5</sup> … \*
 
 <sup>6</sup> Das Kuratorium organisiert und konstituiert sich im Rahmen von Gesetz und Verordnung selbst.
 
@@ -482,12 +482,14 @@ i.V. Ommerli
 |---|---|---|---|---|
 | 31.03.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 288 |
 | 06.12.2011 | 01.01.2013 | § 46 Abs. 2 | geändert | 2012/5-02 |
+| 05.06.2012 | 01.08.2013 | § 15 Abs. 5 | aufgehoben | 2013/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 31.03.2009 | 01.01.2010 | Erstfassung | 2009 S. 288 |
+| § 15 Abs. 5 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 | § 46 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 
 [^1]: SAR 150.700
