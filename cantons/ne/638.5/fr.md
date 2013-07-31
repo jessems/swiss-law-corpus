@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "638.5"
 title: "Arrêté concernant l'application du dégrèvement pour impôts étrangers prévu dans les conventions conclues par la Confédération en vue d'éviter les doubles impositions"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53653/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/222562/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10093"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ concernant l'application du dégrèvement pour impôts
 Confédération en vue d'éviter les doubles impositions
 
 Etat au
-24 mai 2006
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les conventions internationales conclues par la Confédération en vue
@@ -46,22 +46,18 @@ d'une manière simplifiée, la moitié des sommes ristournées à ce titre est m
 à la charge de la ou des communes qui ont perçu l'impôt.
 Art. 3 Les articles 3 à 6 de l'arrêté d'exécution des prescriptions fédérales sur
 l'impôt anticipé, du 3 février 19675), sont au surplus applicables par analogie.
-Art. 46) Le Département de la justice, de la sécurité et des finances est
-chargé de l'application du présent arrêté, qui sera publié dans la Feuille
-officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 46) Le Département des finances et de la santé est chargé de
+l'application du présent arrêté, qui sera publié dans la Feuille officielle et inséré
+au Recueil de la législation neuchâteloise.
 
 RLN IV 46
-1)
-RS 0.672
-2)
-RS 672.2
-3)
-RLN III 407; actuellement L du 21 mars 2000 (RSN 631.0)
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-5)
-RSN 637.301
-6)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+1) RS 0.672
+2) RS 672.2
+3) RLN III 407; actuellement L du 21 mars 2000 (RSN 631.0)
+4) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+5) RSN 637.301
+6) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 1
