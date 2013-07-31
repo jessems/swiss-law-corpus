@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.633.3"
 title: "Loi sur la Haute école pédagogique (HEP-BEJUNE)"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/60051/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60052/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11361"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur la Haute école pédagogique (HEP-BEJUNE)
 
 Etat au
-31 mai 2005
+er
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu le concordat intercantonal créant une Haute école pédagogique commune
@@ -58,8 +59,8 @@ Art. 32) 1Les écoles publiques neuchâteloises doivent fournir à la Haute éco
 pédagogique un nombre suffisant de formateurs en établissement.
 2
 
-Le Département de l'éducation, de la culture et des sports veille à l'application
-de cette disposition.
+Le Département de l'éducation et de la famille veille à l'application de cette
+disposition.
 Dispositions
 transitoires
 
@@ -71,13 +72,16 @@ Abrogation
 
 Art. 5 La présente loi abroge la loi sur la formation du personnel enseignant,
 du 18 décembre 19853), à l'exception de l'article 25, alinéas 1 et 2.
-FO 2000 No 49
+o
+
+FO 2000 N 49
 1)
 RSN 416.633.2
 2)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-3)
-RLN XI 330
+La désignation du département a été adaptée en application de l'article 2 de la L portant
+modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
+er
+25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
 
 1
 
@@ -100,4 +104,8 @@ L'entrée en vigueur est fixée au jour de la publication dans le Recueil offici
 des lois fédérales du concordat intercantonal créant une Haute école
 pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEPBEJUNE).
 
+3)
+
 2
+
+RLN XI 330
