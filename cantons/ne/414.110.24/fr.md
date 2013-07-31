@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.24"
 title: "Règlement concernant la formation de Designer dipl. ES, orientation Design de produit, spécialisation Objets horlogers"
 lang: "fr"
-version: "2011-11-25"
-source: "https://www.lexfind.ch/tolv/63981/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12228"
 format: "pdf"
 ---
@@ -19,9 +19,11 @@ concernant la formation de Designer dipl. ES, orientation
 Design de produit, spécialisation Objets horlogers
 
 Etat au
-25 novembre 2011
+er
+1 août 2013
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
+Le conseiller d'Etat, cheffe du Département de l'éducation, de la culture et des
+sports de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
 20021);
 vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 20052);
@@ -516,8 +518,7 @@ Voies de recours
 
 Art. 335) 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours, dans les trente jours, en deux exemplaires, auprès du
-Département de l'éducation, de la culture et des sports, puis auprès du
-Tribunal cantonal.
+Département de l'éducation et de la famille, puis auprès du Tribunal cantonal.
 2
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
@@ -537,11 +538,14 @@ systématique de la législation neuchâteloise.
 
 4)
 5)
+
 6)
 
 Teneur selon A du 25 novembre 2011 (FO 2011 N° 48) avec effet immédiat
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+(FO 2013 N° 31), avec effet au 1 août 2013.
 RSN 152.130
 
 7
