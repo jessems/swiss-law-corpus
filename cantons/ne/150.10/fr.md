@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.10"
 title: "Loi sur la responsabilité des collectivités publiques et de leurs agents"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/53770/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53773/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10111"
 format: "pdf"
 ---
@@ -19,9 +19,9 @@ sur la responsabilité
 des collectivités publiques et de leurs agents
 (loi sur la responsabilité) (LResp)
 
-Etat au
+Eat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 10 mai 1989,
@@ -60,13 +60,13 @@ législative ou exécutive.
 
 Droit supplétif
 
-Art. 3 Les dispositions du droit privé fédéral sont applicables à titre de
-droit supplétif.
+Art. 3 Les dispositions du droit privé fédéral sont applicables à titre de droit
+supplétif.
 
 Réserves
 
-Art. 4 Le droit fédéral est réservé, ainsi que les dispositions spéciales du
-droit cantonal en la matière.
+Art. 4 Le droit fédéral est réservé, ainsi que les dispositions spéciales du droit
+cantonal en la matière.
 
 RLN XV 232
 1)
@@ -82,8 +82,8 @@ Section 1: Responsabilité pour acte illicite
 Principe
 
 Art. 5 1La collectivité publique répond du dommage causé sans droit à un
-tiers par ses agents dans l'exercice de leurs fonctions, sans égard à la
-faute de ces derniers.
+tiers par ses agents dans l'exercice de leurs fonctions, sans égard à la faute de
+ces derniers.
 2
 
 Elle ne répond pas des dommages résultant de décisions ou de jugements
@@ -94,22 +94,22 @@ Les décisions et jugements modifiés après recours n'entraînent la
 responsabilité de la collectivité publique que s'ils sont arbitraires.
 Tort moral
 
-Art. 6 Aux conditions prévues par le droit des obligations en matière
-d'actes illicites, une indemnité équitable peut en outre être allouée, en cas
-de faute de l'agent, à titre de réparation morale.
+Art. 6 Aux conditions prévues par le droit des obligations en matière d'actes
+illicites, une indemnité équitable peut en outre être allouée, en cas de faute de
+l'agent, à titre de réparation morale.
 
 Section 2: Responsabilité pour acte licite
 Principe
 
-Art. 7 La collectivité ne répond du dommage résultant des actes licites de
-ses agents que si la loi le prévoit ou si l'équité l'exige.
+Art. 7 La collectivité ne répond du dommage résultant des actes licites de ses
+agents que si la loi le prévoit ou si l'équité l'exige.
 
 Mesures de police
 
-Art. 8 1Lorsqu'un tiers subit des lésions corporelles ou décède à la suite
-de mesures de police destinées à écarter un danger susceptible de troubler
-l'ordre de la sécurité, la collectivité publique répond du dommage dans la
-mesure que justifie l'équité.
+Art. 8 1Lorsqu'un tiers subit des lésions corporelles ou décède à la suite de
+mesures de police destinées à écarter un danger susceptible de troubler l'ordre
+de la sécurité, la collectivité publique répond du dommage dans la mesure que
+justifie l'équité.
 2
 
 L'indemnité est réduite ou supprimée lorsque la victime est elle-même à
@@ -125,45 +125,47 @@ Art. 9 Le lésé n'a aucune action contre l'agent responsable.
 Péremption
 
 Art. 10 La responsabilité de la collectivité publique s'éteint si le lésé ne
-présente pas sa demande d'indemnisation, conformément à l'article 11,
-dans l'année à compter du jour où il a eu connaissance du dommage et de
-la collectivité publique qui en est responsable, en tout cas dans les dix ans
-dès le jour où le fait dommageable s'est produit.
+présente pas sa demande d'indemnisation, conformément à l'article 11, dans
+l'année à compter du jour où il a eu connaissance du dommage et de la
+collectivité publique qui en est responsable, en tout cas dans les dix ans dès le
+jour où le fait dommageable s'est produit.
 
 Demande
 d'indemnisation
 
-Art. 112) 1Les prétentions de tiers contre la collectivité publique doivent
-être adressées par écrit:
-
+Art. 112) 1Les prétentions de tiers contre la collectivité publique doivent être
+adressées par écrit:
+a) au Département des finances et de la santé, s'il s'agit de dommages
+résultant de l'activité d'agents de l'Etat;
+b) à l'organe exécutif des autres collectivités publiques, s'il s'agit de
+dommages résultant de l'activité d'agents rattachés à l'une d'elles.
 2)
 
 2
 
-Teneur selon A du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+La désignation du département a été adaptée en application de l'article 2 de la L portant
+modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
+er
+25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
 
 150.10
-a) au Département de la justice, de la sécurité et des finances, s'il s'agit de
-dommages résultant de l'activité d'agents de l'Etat;
-b) à l'organe exécutif des autres collectivités publiques, s'il s'agit de
-dommages résultant de l'activité d'agents rattachés à l'une d'elles.
 2
 
 Si la collectivité publique conteste les prétentions ou si elle ne prend pas
-position dans les trois mois, le tiers lésé doit introduire action dans un délai
-de six mois sous peine de péremption.
+position dans les trois mois, le tiers lésé doit introduire action dans un délai de
+six mois sous peine de péremption.
 3
 
-Si la collectivité publique entre en pourparlers, le délai de six mois court
-dès sa dernière prise de position.
+Si la collectivité publique entre en pourparlers, le délai de six mois court dès
+sa dernière prise de position.
 
 CHAPITRE 3
 Action récursoire de la collectivité publique
 Action récursoire
 
 Art. 12 La collectivité publique qui a réparé le dommage a une action
-récursoire contre l'agent responsable qui l'a causé intentionnellement ou
-par négligence grave, même après la résiliation des rapports de service.
+récursoire contre l'agent responsable qui l'a causé intentionnellement ou par
+négligence grave, même après la résiliation des rapports de service.
 
 Compétence
 
@@ -172,40 +174,32 @@ concernée.
 
 Péremption
 
-Art. 14 La responsabilité de l'agent s'éteint si la collectivité publique
-n'exerce pas son action dans l'année à compter du jour de la
-reconnaissance ou de la constatation judiciaire de sa responsabilité, mais
-au plus tard dans les dix ans dès le jour où le fait dommageable s'est
-produit.
+Art. 14 La responsabilité de l'agent s'éteint si la collectivité publique n'exerce
+pas son action dans l'année à compter du jour de la reconnaissance ou de la
+constatation judiciaire de sa responsabilité, mais au plus tard dans les dix ans
+dès le jour où le fait dommageable s'est produit.
 
 CHAPITRE 4
 Responsabilité de l'agent envers la collectivité publique
 Responsabilité de
 l'agent
 
-1
-
-Art. 15 L'agent répond du dommage qu'il cause à la collectivité publique
-dans l'exercice de ses fonctions, en raison d'une faute intentionnelle ou
-d'une négligence grave.
+Art. 15 1L'agent répond du dommage qu'il cause à la collectivité publique
+dans l'exercice de ses fonctions, en raison d'une faute intentionnelle ou d'une
+négligence grave.
 2
 
-Lorsque plusieurs agents ont causé ensemble le dommage, ils sont tenus
-de le réparer proportionnellement à leur fautes.
+Lorsque plusieurs agents ont causé ensemble le dommage, ils sont tenus de
+le réparer proportionnellement à leur faute.
 Action
 
-1
-
-Art. 16 L'action est exercée par l'organe exécutif de la collectivité
-publique concernée.
+Art. 16 1L'action est exercée par l'organe exécutif de la collectivité publique
+concernée.
 2
 
 Elle se prescrit et ses modalités sont réglées selon les dispositions du droit
 des obligations en matière d'actes illicites.
 
-3
-
-150.10
 CHAPITRE 5
 Responsabilité primaire de l'agent en vertu du droit fédéral
 Action du lésé
@@ -213,45 +207,49 @@ contre la
 collectivité
 publique
 
-Art. 17 Lorsque l'agent assume en vertu du droit fédéral une
-responsabilité primaire pour les dommages causés à un tiers, le lésé peut
-agir contre la collectivité publique.
+Art. 17 Lorsque l'agent assume en vertu du droit fédéral une responsabilité
+primaire pour les dommages causés à un tiers, le lésé peut agir contre la
+collectivité publique.
 
 Action récursoire
 de la collectivité
 publique
 
-Art. 18 L'action récursoire de la collectivité publique contre l'agent
+Art. 18 L'action récursoire de la collectivité
 responsable est régie par les articles 12 à 14.
 
 Action récursoire
 de l'agent
 
-Art. 19 Lorsque l'agent qui assume une responsabilité primaire en vertu
-du droit fédéral à réparé le dommage causé à un tiers, il dispose d'une
-action récursoire contre la collectivité publique même après la résiliation
-des rapports de service, à moins que le dommage ne résulte d'une faute
-intentionnelle ou d'une négligence grave.
+Art. 19 Lorsque l'agent qui assume une responsabilité primaire en vertu du
+droit fédéral a réparé le dommage causé à un tiers, il dispose d'une action
+récursoire contre la collectivité publique même après la résiliation des rapports
+
+publique
+
+contre
+
+l'agent
+
+3
+
+150.10
+de service, à moins que le dommage ne résulte d'une faute intentionnelle ou
+d'une négligence grave.
 
 Péremption
 
-Art. 20 La responsabilité de la collectivité publique s'éteint si l'agent
-n'exerce pas son action dans l'année à compter du jour de la
-reconnaissance ou de la constatation judiciaire de sa responsabilité, mais
-au plus tard dans les dix ans dès le jour où le fait dommageable s'est
-produit.
+Art. 20 La responsabilité de la collectivité publique s'éteint si l'agent n'exerce
+pas son action dans l'année à compter du jour de la reconnaissance ou de la
+constatation judiciaire de sa responsabilité, mais au plus tard dans les dix ans
+dès le jour où le fait dommageable s'est produit.
 
 CHAPITRE 6
 Compétence et procédure
 Compétence
 
-3)
-
-1
-
-Art. 21
-Les actions fondées sur la présente loi sont de la compétence
-du Tribunal cantonal.
+Art. 213) 1Les actions fondées sur la présente loi sont de la compétence du
+Tribunal cantonal.
 2
 
 Abrogé
@@ -260,9 +258,9 @@ Information et
 intervention de
 l'agent
 
-Art. 22 1L'agent contre lequel une action récursoire d'une collectivité
-publique peut être envisagée est avisé par la collectivité publique aussitôt
-qu'un tiers a émis une prétention contre elle.
+Art. 22 1L'agent contre lequel une action récursoire d'une collectivité publique
+peut être envisagée est avisé par la collectivité publique aussitôt qu'un tiers a
+émis une prétention contre elle.
 2
 
 Il peut intervenir dans le procès ouvert par le tiers contre la collectivité
@@ -273,9 +271,9 @@ collectivité
 publique
 
 Art. 23 1La collectivité publique contre laquelle peut être envisagée une
-action récursoire d'un agent personnellement mis en cause en vertu du
-droit fédéral par un tiers lésé est avisée aussitôt que le tiers a émis une
-prétention contre lui.
+action récursoire d'un agent personnellement mis en cause en vertu du droit
+fédéral par un tiers lésé est avisée aussitôt que le tiers a émis une prétention
+contre lui.
 2
 
 Elle peut intervenir dans le procès ouvert par le tiers contre l'agent.
@@ -283,24 +281,15 @@ Elle peut intervenir dans le procès ouvert par le tiers contre l'agent.
 Obligation de
 diligence
 
-Art. 24 La collectivité publique et l'agent mis en cause sont responsables
-des conséquences dommageables de toute information tardive.
-3)
-
-4
-
-er
-
-Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-
-150.10
+Art. 24 La collectivité publique et l'agent mis en cause sont responsables des
+conséquences dommageables de toute information tardive.
 
 Frais
 
-Art. 25 Lorsqu'un agent est personnellement mis en cause en vertu du
-droit fédéral par un tiers lésé, les frais entraînés par sa défense sont à la
-charge de la collectivité publique dont il relève, à moins qu'il ne réponde
-d'une faute intentionnelle ou d'une négligence grave.
+Art. 25 Lorsqu'un agent est personnellement mis en cause en vertu du droit
+fédéral par un tiers lésé, les frais entraînés par sa défense sont à la charge de
+la collectivité publique dont il relève, à moins qu'il ne réponde d'une faute
+intentionnelle ou d'une négligence grave.
 
 CHAPITRE 7
 Dispositions finales
@@ -313,52 +302,35 @@ cantonale du 22
 mars 1983
 
 Art. 26 La loi sur l'organisation du Conseil d'Etat et de l'administration
-4)
-cantonale, du 22 mars 1983 , est modifiée comme il suit:
+cantonale, du 22 mars 19834), est modifiée comme il suit:
 Art. 465)
+3)
+4)
+5)
+
+4
+
+er
+
+Teneur selon L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+RSN 152.100
+Texte inséré dans ladite loi
+
+150.10
 Art. 276)
 Art. 287)
 
 Section 2: Abrogation du droit antérieur
 Art. 29 Sont abrogés:
-a) la loi sur la responsabilité civile de l'Etat et des communes, du 2
-décembre 19038);
+a) la loi sur la responsabilité civile de l'Etat et des communes, du 2 décembre
+19038);
 b) l'article 34 de la loi concernant le statut général du personnel relevant du
-9)
-budget de l'Etat, du 4 février 1981 ;
+budget de l'Etat, du 4 février 19819);
 c) l'article 35 de la loi d'organisation judiciaire neuchâteloise, du 27 juin
-10)
-1979 ;
-d) l'article 67, alinéa 2, de la loi sur les communes, du 21 décembre
-11)
-1964 ;
+197910);
+d) l'article 67, alinéa 2, de la loi sur les communes, du 21 décembre 196411);
 e) l'article 62 de la loi sur l'assurance des bâtiments, du 19 mai 193012).
 
-4)
-
-RSN 152.100
-Texte inséré dans ladite loi
-6)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-7)
-er
-Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
-8)
-RLN I 106
-9)
-RLN VII 984; actuellement L du 28 juin 1996 (RSN 152.510)
-10)
-RSN 161.1
-11)
-RSN 171.1
-12)
-RLN I 596; actuellement L du 29 avril 2003 (RSN 863.10)
-5)
-
-5
-
-150.10
 Section 3: Dispositions transitoires
 Art. 30 1La présente loi est applicable aux dommages causés avant son
 entrée en vigueur.
@@ -380,11 +352,30 @@ L'approbation de l'article 21 par l'Assemblée fédérale demeure réservée.
 
 3
 
-Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de
-la présente loi. Il fixe la date de son entrée en vigueur.
+Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la
+présente loi. Il fixe la date de son entrée en vigueur.
 
 Loi approuvée par l'Assemblée fédérale le 18 septembre 1990.
 Promulguée par le Conseil d'Etat le 31 octobre 1990.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1991.
 
-6
+6)
+
+er
+
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+er
+Abrogé par L du 27 janvier 2010 (FO 2010 N° 5) avec effet au 1 janvier 2011
+8)
+RLN I 106
+9)
+RLN VII 984; actuellement L du 28 juin 1996 (RSN 152.510)
+10)
+RSN 161.1
+11)
+RSN 171.1
+12)
+RLN I 596; actuellement L du 29 avril 2003 (RSN 863.10)
+7)
+
+5
