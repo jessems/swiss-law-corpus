@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.311"
 title: "Verordnung über den Rechtsdienst des Regierungsrates"
 lang: "de"
-version: "2011-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.311/versions/1285/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.311/versions/1833/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/420"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Rechtsdienst des Regierungsrates
 
-Vom 17.05.1972 (Stand 01.09.2011)
+Vom 17.05.1972 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -94,7 +94,7 @@ beschliesst:
 
 <sup>1</sup> Die endgültige Redaktion der Erwägungen und des Dispositivs besorgt in der Regel der Rechtsdienst des Regierungsrates.
 
-###### § 11a \* Delegierte Entscheide
+###### § 11a \* Delegierte Entscheide und Angelegenheiten \*
 
 <sup>1</sup> Der Rechtsdienst
 
@@ -103,9 +103,10 @@ beschliesst:
 - c) erteilt die Zustimmung zur Wiedererwägung,
 - d) fällt Teil- oder Zwischenentscheide,
 - e) fällt bei Gegenstandslosigkeit des Verfahrens, bei Beschwerderückzug oder bei Abschluss eines Vergleichs den Entscheid und verlegt die Verfahrens- und Parteikosten,
-- f) legt die Höhe der Parteikosten fest.
+- f) \* legt die Höhe der Parteikosten fest,
+- g) \* erstattet Vernehmlassungen an Rechtsmittelinstanzen, wenn er das Beschwerdeverfahren instruiert hat.
 
-<sup>2</sup> In Fällen von Absatz 1 lit. a und d kann er das Geschäft dem Regierungsrat zum Entscheid unterbreiten, wenn es sich um eine Angelegenheit von grundsätzlicher Bedeutung handelt oder die Umstände des Falls es als angezeigt erscheinen lassen.
+<sup>2</sup> In begründeten Einzelfällen, namentlich bei besonderer politischer Tragweite, bei besonderer Bedeutung oder in Fällen mit grosser präjudizierender Wirkung, kann eine Angelegenheit dem Regierungsrat zum Entscheid unterbreitet werden. \*
 
 # 3. Rechtsberatung des Regierungskollegiums
 
@@ -172,6 +173,10 @@ Dr. Hans Suter
 | 18.11.2009 | 01.01.2010 | § 15a | eingefügt | 2009 S. 486 |
 | 25.05.2011 | 01.09.2011 | § 3 Abs. 1 | geändert | 2011/4-02 |
 | 25.05.2011 | 01.09.2011 | § 3 Abs. 2 | geändert | 2011/4-02 |
+| 10.04.2013 | 01.08.2013 | § 11a | Titel geändert | 2013/3-19 |
+| 10.04.2013 | 01.08.2013 | § 11a Abs. 1, lit. f) | geändert | 2013/3-19 |
+| 10.04.2013 | 01.08.2013 | § 11a Abs. 1, lit. g) | eingefügt | 2013/3-19 |
+| 10.04.2013 | 01.08.2013 | § 11a Abs. 2 | geändert | 2013/3-19 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -185,6 +190,10 @@ Dr. Hans Suter
 | § 5 Abs. 2, lit. f) | 18.11.2009 | 01.01.2010 | geändert | 2009 S. 486 |
 | § 7 | 18.11.2009 | 01.01.2010 | totalrevidiert | 2009 S. 486 |
 | § 11a | 18.11.2009 | 01.01.2010 | eingefügt | 2009 S. 486 |
+| § 11a | 10.04.2013 | 01.08.2013 | Titel geändert | 2013/3-19 |
+| § 11a Abs. 1, lit. f) | 10.04.2013 | 01.08.2013 | geändert | 2013/3-19 |
+| § 11a Abs. 1, lit. g) | 10.04.2013 | 01.08.2013 | eingefügt | 2013/3-19 |
+| § 11a Abs. 2 | 10.04.2013 | 01.08.2013 | geändert | 2013/3-19 |
 | § 15a | 18.11.2009 | 01.01.2010 | eingefügt | 2009 S. 486 |
 
 [^1]: SAR 271.200
