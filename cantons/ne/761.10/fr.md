@@ -3,16 +3,14 @@ jurisdiction: "NE"
 number: "761.10"
 title: "Loi d'introduction des prescriptions fédérales sur la circulation routière"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/59861/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59862/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11329"
 format: "pdf"
 ---
 
 761.10
-er
-
-1
+1er
 octobre
 1968
 
@@ -22,7 +20,7 @@ circulation routière (LI-LCR)1)
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -60,7 +58,8 @@ circulation publique sont:
 
 a) Pose
 
-a) pour les routes cantonales: le Département de la gestion du territoire (ciaprès: le département);
+a) pour les routes cantonales: le Département du développement territorial et
+de l'environnement (ci-après: le département);
 b) pour les autres routes: le Conseil communal, sous réserve de l'approbation
 du département.
 2
@@ -72,10 +71,7 @@ circonstances.
 
 L'article 34 de la loi sur l'organisation du Conseil d'Etat, du 23 juin 19243), est
 réservé.
-b) Frais
 
-Art. 3 1Les frais de pose et d'entretien des signaux et des marques
-incombent:
 1)
 
 er
@@ -83,13 +79,20 @@ er
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 RLN IV 92
 2)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+La désignation du département a été adaptée en application de l'article 2 de la L portant
+modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
+er
+25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
 3)
 RSN 152.100; actuellement L du 22 mars 1983
 
 1
 
 761.10
+b) Frais
+
+Art. 3 1Les frais de pose et d'entretien des signaux et des marques
+incombent:
 a) en général: au propriétaire de la route;
 b) pour les sections de routes cantonales sises à l'intérieur d'une
 agglomération, y compris les signaux d'entrée et de sortie de la localité: à la
@@ -125,8 +128,7 @@ personnellement sur ce plan dans la mesure prévue par le droit fédéral.
 
 Le montant de la prime d'assurance est à la charge du cycliste; il est encaissé
 en même temps que l'impôt perçu en vertu de la loi sur la taxe des véhicules
-6)
-automobiles et des cycles, du 3 décembre 1920 .
+automobiles et des cycles, du 3 décembre 19206).
 Entreprises de
 taxis
 
@@ -145,10 +147,6 @@ c) la loi désignant les autorités compétentes pour ordonner les prises de san
 à des conducteurs pris de boisson, du 24 février 1964;
 d) toutes autres dispositions contraires.
 
-Exécution
-
-Art. 10 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
-formalités du référendum, à la promulgation et à l'exécution de la présente loi.
 4)
 
 5)
@@ -167,6 +165,10 @@ RLN IX 30; actuellement L du 6 octobre 1992 (RSN 761.20)
 RSN 735.10
 
 761.10
+Exécution
+
+Art. 10 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
+formalités du référendum, à la promulgation et à l'exécution de la présente loi.
 
 Loi promulguée par le Conseil d'Etat le 22 novembre 1968, avec effet
 immédiat.
