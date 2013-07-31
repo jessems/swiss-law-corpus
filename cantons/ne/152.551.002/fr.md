@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.551.002"
 title: "Arrêté sur l'encouragement à la propriété du logement au moyen des prestations de prévoyance de la Caisse de pensions de l'Etat de Neuchâtel"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59814/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59816/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11323"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ au moyen des prestations de prévoyance
 de la Caisse de pensions de l'Etat de Neuchâtel (AEPL)
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant la Caisse de pensions de l'Etat de Neuchâtel (LCP), du 19
@@ -74,15 +75,16 @@ Art. 3 Les participations autorisées sont:
 a) l'acquisition de parts sociales d'une coopérative de construction et
 d'habitation;
 b) l'acquisition d'actions d'une société anonyme de locataires;
+c) l'octroi de prêts paritaires à un organisme de construction d'utilité publique.
+o
 
-FO 1995 No 98
+FO 1995 N 98
 1)
 RSN 152.551
 
 1
 
 152.551.002
-c) l'octroi de prêts paritaires à un organisme de construction d'utilité publique.
 Propres besoins
 
 Art. 4 1Par propres besoins, on entend l'utilisation par la personne assurée
@@ -154,15 +156,16 @@ La Caisse de pensions atteste, à l'intention de la personne assurée, le
 remboursement du versement anticipé sur le formulaire établi par
 l'Administration fédérale des contributions.
 
-2
-
-152.551.002
 Section 2: Mise en gage
 Limitation
+
+2
 
 Art. 8 1Le droit de la personne assurée âgée de moins de 50 ans de mettre
 en gage un montant maximal à concurrence de la prestation de libre passage
 est limité à la prestation de libre passage au moment de la réalisation du gage.
+
+152.551.002
 2
 
 L'article 5, alinéa 4, s'applique par analogie au droit de la personne assurée
@@ -223,9 +226,6 @@ de la mise en gage de la prestation de libre passage ou de la prestation de
 prévoyance et du montant sur lequel porte cette mise en gage, ainsi que de
 l'octroi d'un versement anticipé et de son montant.
 
-3
-
-152.551.002
 CHAPITRE 3
 Dispositions fiscales
 Obligation
@@ -236,6 +236,9 @@ l'Administration fédérale des contributions, au moyen du formulaire ad hoc, le
 versement anticipé ou la réalisation du gage grevant la prestation de libre
 passage, ainsi que le remboursement dudit versement ou du montant du gage
 réalisé.
+3
+
+152.551.002
 2
 
 Sur demande écrite de la personne assurée, l'Administration fédérale des
@@ -298,21 +301,21 @@ L'alinéa 1 s'applique par analogie aux formes de participation visées à l'art
 Les parts sociales et les certificats de participation similaires doivent être
 déposés auprès de la Caisse de pensions jusqu'au remboursement, jusqu'à la
 survenance du cas de prévoyance ou jusqu'au paiement en espèces.
-4
-
-152.551.002
 Frais de
 l'assurance
 complémentaire
 
+4
+
 Art. 17 Les frais occasionnés par l'assurance complémentaire visée à l'article
 73d, alinéa 4, LCP sont à la charge de la personne assurée.
 
+152.551.002
 CHAPITRE 5
 Dispositions finales
 Exécution
 
-Art. 182) Le Département de la justice, de la sécurité et des finances est
+Art. 182) Le Département de la justice, de la sécurité et de la culture est
 chargé de l'exécution du présent arrêté.
 
 Entrée en vigueur
@@ -331,6 +334,9 @@ neuchâteloise.
 
 2)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 5
