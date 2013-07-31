@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/1020/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/1022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/316"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Einführungsgesetz zum Schweizerischen Zivilgesetzbuch
 und Partnerschaftsgesetz * (EG ZGB)
-Vom 27. März 1911 (Stand 1. Januar 2013)
+Vom 27. März 1911 (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Aargau,
 in Vollziehung des Art. 52 des Schlusstitels des Schweizerischen Zivilgesetzbuches 1),
@@ -262,46 +262,13 @@ zuständig. *
 Die Organe der Stiftungen haben deren Vermögen mit Sorgfalt zu verwalten. Sie
 achten dabei auf Sicherheit, Risikoverteilung, Liquidität und angemessenen Ertrag.
 § 37 *
-1
-Der Regierungsrat bezeichnet die Aufsichtsbehörde über Stiftungen mit Sitz im
-Kanton, die nicht auf dem Gebiet der Personalvorsorge tätig sind.
-2
-Die Aufsichtsbehörden überprüfen insbesondere:
-a)
-Jahresrechnung und Bilanz;
-b)
-Kapitalanlagen;
-c)
-die Leistungen an die Destinatäre;
-d)
-die Besetzung der Stiftungsorgane;
-e)
-Stiftungsurkunden und Reglemente;
-f)
-die Liquidation.
-Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und
-Ermessensüberschreitung gelten als Rechtsverletzung.
-3
-Die Aufsichtsbehörden treffen die zur Behebung festgestellter Mängel erforderlichen Massnahmen.
-4
-Der Regierungsrat erlässt über die Ausübung der Aufsicht eine Verordnung und
-legt im Rahmen der massgebenden Dekrete 1) kostendeckende Gebühren fest.
 
-1)
+…
 
-6
-
-Dekret über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret,
-GGebD) vom 28. Oktober 1975 (SAR 661.710) und Dekret über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 (SAR 661.110).
-
-210.100
 § 38 *
-1
-Der Regierungsrat bezeichnet die Aufsichtsbehörde über Personalvorsorgeeinrichtungen, die von Bundesrechts wegen (Art. 61 Abs. 1 BVG 1), Art. 89bis Abs. 6
-ZGB) der kantonalen Aufsicht unterliegen.
-2
-Der Regierungsrat erlässt über die Ausübung der Aufsicht eine Verordnung und
-legt im Rahmen der massgebenden Dekrete 2) kostendeckende Gebühren fest.
+
+…
+
 § 39 *
 
 …
@@ -322,6 +289,9 @@ Partnerschaftsrecht *
 
 …
 
+6
+
+210.100
 § 42bis * …
 § 42a * …
 § 42b * …
@@ -331,22 +301,12 @@ Partnerschaftsrecht *
 2
 Die Staatsanwaltschaft ist zuständig zur Erhebung von Klagen auf Eheungültigkeit
 von Amtes wegen (106 Abs. 1). *
-1)
-
-2)
-
-Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom
-25. Juni 1982 (SR 831.40)
-Dekret über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret,
-GGebD) vom 28. Oktober 1975 (SAR 661.710) und Dekret über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 (SAR 661.110).
-
-7
-
-210.100
 § 44 *
-1
 Die Gemeinden sorgen dafür, dass sich die Ehegatten bei Eheschwierigkeiten gemeinsam oder einzeln an fachlich ausgewiesene Ehe- oder Familienberatungsstellen
 wenden können; sie arbeiten bei der Erfüllung dieser Aufgabe mit bewährten Beratungsstellen zusammen oder schaffen selber geeignete Stellen.
+
+1
+
 § 45 *
 
 …
@@ -368,7 +328,9 @@ Die Bestimmungen zum Eherecht (§§ 40–44) sind sinngemäss anwendbar.
 § 46 *
 
 …
+7
 
+210.100
 § 47 *
 1
 Zur Aussprechung der Adoption ist der Regierungsrat zuständig (268).
@@ -379,14 +341,11 @@ Er regelt das Verfahren. *
 Zuständige Behörde im Sinne von Art. 316 Abs. 1bis ZGB ist die vom Regierungsrat bezeichnete Verwaltungsstelle.
 2
 Entscheide dieser Behörde können mit Beschwerde beim Verwaltungsgericht angefochten werden.
-
-8
-
-210.100
 § 48a *
-1
 Zuständige Behörde im Sinne von Art. 268c Abs. 3 ZGB ist die vom Regierungsrat
 bezeichnete Verwaltungsstelle.
+1
+
 § 49 *
 1
 Zuständig zur Anfechtung einer Anerkennung (260a) ist der Gemeinderat der Heimat- oder Wohnsitzgemeinde des Anerkennenden.
@@ -414,7 +373,16 @@ letzten Wohnsitzes des verstorbenen Vaters.
 Die Inkassohilfe gemäss Art. 131 Abs. 1 und Art. 290 ZGB richtet sich nach den
 Bestimmungen des Sozialhilfe- und Präventionsgesetzes (SPG) vom 6. März
 2001 1). *
+
+1)
+
+8
+
+SAR 851.200
+
+210.100
 2
+
 Soweit gerichtliche Verfahren eingeleitet werden müssen, fällt die Vertretung
 durch den Gemeinderat, eine von ihm bezeichnete Amtsstelle oder gemeinnützige
 private Institution nicht unter die den Rechtsanwältinnen und Rechtsanwälten vorbehaltene Tätigkeit. *
@@ -429,24 +397,18 @@ wird, und die Fürsorgebehörden zuständig. *
 
 1
 
-1)
-
-SAR 851.200
-
-9
-
-210.100
 § 55b * …
 § 55c * …
 § 55d * …
 § 55e *
-1
 Zuständige Behörde für die Einrichtungen der Heimpflege gemäss Art. 13 Abs. 1
 lit. a der Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977 1) 2) ist das vom Regierungsrat bezeichnete
 Departement.
 2
 Im Übrigen ist der Gemeinderat am Ort der Unterbringung die zuständige Behörde
 für die Bewilligung und die Aufsicht im Pflegekinderwesen (316 Abs. 1). *
+1
+
 § 55f *
 Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über die internationale
 Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und
@@ -456,6 +418,18 @@ Vollstreckungsbehörde gemäss Art. 12 Abs. 1 BG-KKE ist das Departement
 Volkswirtschaft und Inneres.
 1
 
+1)
+2)
+
+3)
+
+SR 211.222.338
+Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+SR 211.222.32
+
+9
+
+210.100
 2.2.3. Familiengemeinschaft
 § 56
 1
@@ -470,20 +444,8 @@ Anzeigen gemäss Art. 333 Abs. 3 ZGB sind bei der zuständigen Kindes- und Erwac
 
 § 58 *
 
-1)
-2)
-
-3)
-
-10
-
 …
 
-SR 211.222.338
-Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
-SR 211.222.32
-
-210.100
 2.3. Der Erwachsenenschutz *
 2.3.1. Organisation *
 § 59 * Kindes- und Erwachsenenschutzbehörde *
@@ -510,26 +472,24 @@ c) * welcher die Person bei Übertragung der Massnahme von einer anderen Kindes-
 …*
 1
 
+10
+
+210.100
 § 60a * Hinterlegung von Vorsorgeauftrag und Patientenverfügung
+1
 Vorsorgeaufträge und Patientenverfügungen können bei der Kindes- und Erwachsenenschutzbehörde am Wohnsitz der betroffenen Person gegen Gebühr hinterlegt
 werden.
 2
 Die Kindes- und Erwachsenenschutzbehörde führt über hinterlegte Vorsorgeaufträge und Patientenverfügungen ein Verzeichnis und bewahrt sie an einem sicheren
 Ort auf.
-1
 
 2.3.1bis. Verfahren *
 § 60b * Einzelzuständigkeiten
 1
 Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident entscheidet in
-Einzelzuständigkeit über vorsorgliche Massnahmen, Auskunftsbegehren (451
-Abs. 2) und Vollstreckungen (450g).
-
-11
-
-210.100
+Einzelzuständigkeit über vorsorgliche Massnahmen, Auskunftsbegehren (451 Abs.
+2) und Vollstreckungen (450g).
 2
-
 In die Einzelzuständigkeit fallen ferner folgende Geschäfte des Kindesschutzes:
 a)
 Genehmigung von Unterhaltsverträgen sowie Neuregelung der elterlichen
@@ -568,7 +528,12 @@ a)
 Überprüfung, Auslegung und Ergänzung des Vorsorgeauftrags und Einweisung der beauftragten Person in ihre Pflichten (363 und 364),
 b)
 Prüfung der Kündigung des Vorsorgeauftrags (367),
+
+11
+
+210.100
 c)
+
 Zustimmung zu Rechtshandlungen des Ehegatten beziehungsweise der eingetragenen Partnerin oder des eingetragenen Partners im Rahmen der ausserordentlichen Vermögensverwaltung (374 Abs. 3),
 d)
 Festlegung der Vertretungsberechtigung bei medizinischen Massnahmen (381
@@ -587,22 +552,12 @@ Einleitung der Übertragung der bestehenden Massnahme an die Behörde des
 neuen Wohnsitzes (442 und 444),
 k)
 Erhebung des Strafantrags (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuchs [StGB] vom 21. Dezember 1937 1)).
-
-1)
-
-12
-
-SR 311.0
-
-210.100
 4
-
 Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident kann die Angelegenheiten gemäss § 60b Abs. 1–3 dem Kollegium zur Beurteilung überweisen, wenn
 es die rechtlichen oder tatbeständlichen Verhältnisse rechtfertigen.
-
 § 60c * Verfahrensart; Fristenstillstand
 Auf alle im Kindes- und Erwachsenenschutzrecht zu entscheidenden Fälle ist das
-summarische Verfahren gemäss den Art. 248 ff. der Schweizerischen Zivilprozessordnung [Zivilprozessordnung, ZPO] vom 19. Dezember 2008 1) anwendbar.
+summarische Verfahren gemäss den Art. 248 ff. der Schweizerischen Zivilprozessordnung [Zivilprozessordnung, ZPO] vom 19. Dezember 2008 2) anwendbar.
 2
 Der Fristenstillstand gemäss den Art. 145 f. ZPO gilt weder in erster noch in zweiter Instanz.
 1
@@ -622,8 +577,18 @@ Verzichten Beigeladene auf eine aktive Teilnahme am Verfahren, tragen sie keine
 Kosten. *
 1
 
+1)
+2)
+
+12
+
+SR 311.0
+SR 272.0
+
+210.100
 § 62
 Parteien *
+1
 Im erstinstanzlichen Verfahren vor der Kindes- und Erwachsenenschutzbehörde
 sind Partei, *
 a) * …
@@ -634,26 +599,17 @@ e) * Dritte, die sich am Verfahren mit eigenen Anträgen beteiligen,
 f) * wer beigeladen ist.
 2
 …*
-1
-
 § 62a * Vertretung
 In erstinstanzlichen Verfahren im Kindes- und Erwachsenenschutzrecht können
 sich die Beteiligten durch Personen nach freier Wahl verbeiständen und, soweit
 nicht persönliches Handeln oder Erscheinen nötig ist, vertreten lassen.
 1
 
-1)
-
-SR 272.0
-
-13
-
-210.100
 § 62b * Verfahrensbeistandschaft
 1
-Die Verfahrensbeiständin oder der Verfahrensbeistand (314abis, 449a, Art. 299
-Abs. 1 ZPO) wird nach dem üblichen Berufsansatz oder, wenn es sich um eine ordentliche Beiständin oder einen ordentlichen Beistand handelt, nach den Regelungen
-über die Entschädigung der Beiständinnen und Beistände entschädigt.
+Die Verfahrensbeiständin oder der Verfahrensbeistand (314abis, 449a,
+Art. 299 Abs. 1 ZPO) wird nach dem üblichen Berufsansatz oder, wenn es sich um
+eine ordentliche Beiständin oder einen ordentlichen Beistand handelt, nach den Regelungen über die Entschädigung der Beiständinnen und Beistände entschädigt.
 2
 Handelt es sich bei der Verfahrensbeiständin oder dem Verfahrensbeistand um eine
 Rechtsanwältin oder einen Rechtsanwalt, kommen die Regelungen über die Entschädigung der Rechtsanwältinnen und Rechtsanwälte zur Anwendung.
@@ -673,7 +629,13 @@ Der Regierungsrat regelt die Einzelheiten durch Verordnung. *
 § 64
 Einbezug der Gemeinde *
 Die Kindes- und Erwachsenenschutzbehörde gibt der Gemeinde vorgängig Gelegenheit zur Stellungnahme, wenn sie durch eine geplante Massnahme in ihren Interessen, insbesondere finanzieller Art, wesentlich berührt werden könnte. Die Gemeinde wird dadurch nicht zur Verfahrenspartei. *
+1
+
+13
+
+210.100
 2
+
 Der Gemeinde ist Akteneinsicht zu gewähren, soweit dies zur Wahrnehmung ihres
 Anhörungsrechts notwendig ist. Die Personen, denen Akteneinsicht gewährt wird,
 unterstehen der Verschwiegenheitspflicht. *
@@ -681,8 +643,6 @@ unterstehen der Verschwiegenheitspflicht. *
 Bei Gefahr im Verzug ist der Gemeinde nachträglich Gelegenheit zur Stellungnahme zu geben. *
 4
 Der Regierungsrat regelt die Einzelheiten durch Verordnung. *
-1
-
 § 64a * Anhörung gemäss Art. 447 ZGB *
 Die betroffene Person wird unter Vorbehalt von Art. 447 Abs. 2 ZGB durch die
 Kindes- und Erwachsenenschutzbehörde oder ein einzelnes Mitglied der Kindesund Erwachsenenschutzbehörde angehört. *
@@ -693,15 +653,11 @@ Kindes- und Erwachsenenschutzbehörde oder ein einzelnes Mitglied der Kindesund 
 Die Kindes- und Erwachsenenschutzbehörde lädt das Kind zur Anhörung ein, orientiert es in altersgerechter Weise über seine Rechte und hört es an.
 2
 Das Kind wird in der Regel durch ein einzelnes Mitglied der Kindes- und Erwachsenenschutzbehörde angehört.
-1
-
-14
-
-210.100
 3
-
 Verzichtet die Kindes- und Erwachsenenschutzbehörde entgegen dem Wunsch des
 Kindes auf die Anhörung, eröffnet sie dies dem urteilsfähigen Kind in einem Entscheid.
+1
+
 § 65
 Protokoll *
 1
@@ -724,31 +680,36 @@ erster und zweiter Instanz in Verfahren auf Erlass ambulanter Massnahmen,
 fürsorgerischer Unterbringungen und Nachbetreuungen sowie in Verfahren
 betreffend die Sterilisation von Personen unter umfassender Beistandschaft
 und von dauernd urteilsunfähigen Personen.
+
+14
+
+210.100
 4
+
 Im Übrigen sind die Bestimmungen der Zivilprozessordnung zu den Kosten anwendbar, insbesondere im Beschwerdeverfahren, für die Parteientschädigung sowie
 die unentgeltliche Rechtspflege.
+
 § 65b * Kosten im Kindesschutzverfahren
 In Kindesschutzverfahren kann in erster Instanz auf die Erhebung von Gerichtskosten verzichtet werden, wenn besondere Umstände es rechtfertigen.
 2
 Besondere Umstände, die den Verzicht auf die Erhebung von Gerichtskosten rechtfertigen, liegen namentlich vor, wenn von der Anordnung einer Massnahme abgesehen wird.
 3
-Keine Gerichtskosten werden erhoben in erster Instanz im Zusammenhang mit Art.
-419 ZGB, es sei denn, das Verfahren ist mutwillig oder leichtfertig veranlasst oder
-dessen Durchführung in rechtlich vorwerfbarer Weise erschwert worden.
+Keine Gerichtskosten werden erhoben in erster Instanz im Zusammenhang mit
+Art. 419 ZGB, es sei denn, das Verfahren ist mutwillig oder leichtfertig veranlasst
+oder dessen Durchführung in rechtlich vorwerfbarer Weise erschwert worden.
 4
 Im Übrigen sind die Bestimmungen der Zivilprozessordnung zu den Kosten anwendbar, insbesondere bei der Kostenverteilung, im Beschwerdeverfahren, für die
 Parteientschädigung sowie die unentgeltliche Rechtspflege.
 1
 
-15
-
-210.100
 § 65c * Mitteilung an Gemeinde und andere Behörden
-1
 Die Kindes- und Erwachsenenschutzbehörde informiert die Wohnsitzgemeinde
 über die Anordnung und Aufhebung von Massnahmen im Kindes- und Erwachsenenschutz, soweit nicht überwiegende Interessen entgegenstehen. Sie informiert
 weitere Amtsstellen und Behörden, soweit dies zur Erfüllung ihrer gesetzlichen
 Aufgaben erforderlich ist.
+
+1
+
 § 65d * Rechtsschutz; Rechtsmittelinstanz
 Das Obergericht (Zivilgericht) beurteilt unter Vorbehalt von § 67q Beschwerden
 gegen Entscheide der Kindes- und Erwachsenenschutzbehörde.
@@ -764,8 +725,13 @@ Berufsbeistände oder geeignete Privatpersonen für die Führung von Beistandsch
 2
 Sie ist verantwortlich für die fachliche Führung, Instruktion und Unterstützung der
 Beiständinnen und Beistände. *
+
+15
+
+210.100
 § 67
 Pflichten der Gemeinden *
+1
 Die Gemeinden sorgen dafür, dass genügend und geeignete Beiständinnen und
 Beistände zur Verfügung stehen. Sie schlagen der Kindes- und Erwachsenenschutzbehörde auf deren Ersuchen hin geeignete Personen vor. *
 2
@@ -784,11 +750,7 @@ sowie den Spesen- und Auslagenersatz. *
 5
 Bei Kindesschutzmassnahmen bevorschusst die Gemeinde die entsprechenden
 Kosten. Sie kann diese von den Eltern im Rahmen ihrer Unterhaltspflicht zurückfordern. *
-1
 
-16
-
-210.100
 2.3.2. Fürsorgerische Unterbringung *
 § 67a * Zuständigkeit bei Zurückbehaltung *
 1
@@ -809,7 +771,11 @@ b) * …
 …*
 1
 
+16
+
+210.100
 § 67c * Zuständigkeit bei ärztlicher Unterbringung *
+1
 Alle kantonalen Amtsärztinnen und Amtsärzte und, wenn Gefahr im Verzug ist,
 die im Kanton niedergelassenen, zur Berufsausübung berechtigten Ärztinnen und
 Ärzte, die Kaderärztinnen und Kaderärzte sowie die Heimärztinnen und Heimärzte
@@ -818,8 +784,6 @@ volljährigen Person für längstens sechs Wochen anordnen (429). *
 2
 Das Gleiche gilt für die fürsorgerische Unterbringung einer minderjährigen Person
 zur Behandlung einer psychischen Störung (314b). *
-1
-
 § 67d * Verfahren bei ärztlicher Unterbringung *
 Je ein Exemplar des ärztlichen Unterbringungsentscheids ist der betroffenen Person, der Einrichtung, der Kindes- und Erwachsenenschutzbehörde sowie gegebenenfalls der Beiständin oder dem Beistand zukommen zu lassen. *
 2
@@ -829,17 +793,12 @@ die Einrichtung den entsprechenden Antrag zusammen mit den Akten der Kindesund E
 Wird innert der sechswöchigen Frist gemäss § 67c eine ärztliche Einweisung oder
 eine Ablehnung der Entlassung durch die Einrichtung in einem gerichtlichen Verfahren materiell überprüft und bestätigt, erübrigt sich ein Unterbringungsentscheid
 der Kindes- und Erwachsenenschutzbehörde gemäss Art. 429 Abs. 2 ZGB. *
-1
-
-17
-
-210.100
 4
-
 Liegt ein gerichtliches Urteil gemäss Absatz 3 vor, ist bis zum Ablauf von sechs
 Wochen ab dem ärztlichen Unterbringungsentscheid die Einrichtung und danach die
 Kindes- und Erwachsenenschutzbehörde für die Entlassung der betroffenen Person
 zuständig. Die betroffene Person wird mit dem gerichtlichen Urteil schriftlich darüber informiert, welche Stelle in welchem Zeitraum für die Behandlung eines Entlassungsgesuchs zuständig ist. *
+1
 
 § 67e * Beizug einer Vertrauensperson *
 Jede in eine Einrichtung eingewiesene Person hat das Recht, eine Vertrauensperson
@@ -852,6 +811,10 @@ aufmerksam zu machen. *
 …
 
 § 67f * …
+
+17
+
+210.100
 § 67g * Einschränkung der Bewegungsfreiheit im Rahmen einer fürsorgerischen
 Unterbringung *
 1
@@ -875,9 +838,6 @@ der Verlegung befugt. *
 Die gesamte Dauer der ärztlichen Einweisung darf sechs Wochen nicht übersteigen. *
 1
 
-18
-
-210.100
 § 67i * Entlassung *
 1
 Ist die Einrichtung nicht selbst für die Entlassung zuständig, erstattet sie der Kindes- und Erwachsenenschutzbehörde unverzüglich Meldung, sobald die Voraussetzungen für die Unterbringung nicht mehr erfüllt sind. *
@@ -892,6 +852,10 @@ ist mit einer Rechtsmittelbelehrung zu versehen. *
 4
 Die für die Entlassung zuständige Stelle hat die Beiständin oder den Beistand
 rechtzeitig über die bevorstehende Entlassung zu orientieren. *
+
+18
+
+210.100
 § 67k * Nachbetreuung im Allgemeinen *
 1
 Bei Rückfallgefahr ist beim Austritt eine Nachbetreuung vorzusehen. Im Rahmen
@@ -915,12 +879,7 @@ fest. *
 Die Nachbetreuung ist auf höchstens sechs Monate zu befristen. Sie fällt spätestens
 mit Ablauf der festgelegten Dauer dahin, wenn keine Anordnung der Kindes- und
 Erwachsenenschutzbehörde vorliegt. *
-
-19
-
-210.100
 3
-
 Die Einrichtung lässt der Kindes- und Erwachsenenschutzbehörde sowie gegebenenfalls der Beiständin oder dem Beistand eine Kopie des Entlassungsentscheids,
 einschliesslich der vorgesehenen Nachbetreuung, zukommen. *
 4
@@ -931,7 +890,12 @@ In Einrichtungen ohne ärztliche Leitung richtet sich die Nachbetreuung nach
 Ist die Kindes- und Erwachsenenschutzbehörde für die Entlassung zuständig, entscheidet sie gestützt auf die ärztliche Beurteilung über die Anordnung der Nachbetreuung. Sie lässt ihren Entscheid gegebenenfalls der Beiständin oder dem Beistand zukommen. *
 2
 Die Nachbetreuung ist auf höchstens zwölf Monate zu befristen. Sie fällt spätestens mit Ablauf der festgelegten Dauer dahin, wenn keine neue Anordnung der Kindes- und Erwachsenenschutzbehörde vorliegt. *
+
+19
+
+210.100
 3
+
 Die Einrichtung lässt der Kindes- und Erwachsenenschutzbehörde ihren begründeten Antrag bezüglich der Entlassung und der Nachbetreuung zukommen. *
 § 67n * Ambulante Massnahmen *
 1
@@ -962,9 +926,6 @@ Die polizeiliche Zuführung ist möglich, falls sie verhältnismässig erscheint
 …*
 1
 
-20
-
-210.100
 § 67q * Beschwerdeverfahren; besondere Bestimmungen bei fürsorgerischer Unterbringung *
 1
 Das Verwaltungsgericht entscheidet als Kollegialgericht über Beschwerden gegen *
@@ -977,9 +938,12 @@ f) * eine Massnahme zur Einschränkung der Bewegungsfreiheit im Rahmen einer
 fürsorgerischen Unterbringung,
 g) * eine angeordnete Nachbetreuung oder ambulante Massnahme,
 h) * die Vollstreckung dieser Massnahmen.
+20
+
+210.100
 2
+
 In sämtlichen Fällen gelangt Art. 450e Abs. 2 ZGB sinngemäss zur Anwendung. *
-3
 Der betroffenen Person ist eine amtliche Rechtsvertretung zu bestellen, wenn sie
 ihre Interessen nicht genügend zu wahren vermag oder andere Umstände dies erfordern. Die Entschädigung der Rechtsvertretung richtet sich nach dem massgebenden
 Tarif und kann von der kostenpflichtigen betroffenen Person zurückgefordert werden. *
@@ -988,6 +952,8 @@ Die schriftliche Eröffnung des Entscheids kann auf die Zustellung des Dispositi
 beschränkt werden mit dem Hinweis, dass der Entscheid rechtskräftig wird, wenn
 innert 30 Tagen keine Partei eine schriftlich begründete Ausfertigung verlangt. Verzichten die Parteien auf eine vollständige Ausfertigung, ist eine kurze Begründung
 in die Akten aufzunehmen. *
+3
+
 § 67r * Kosten *
 Die Kosten einer fürsorgerischen Unterbringung, der stationären oder ambulanten
 Behandlung sowie der Nachbetreuung gehen zu Lasten der betroffenen Person. *
@@ -1002,22 +968,24 @@ getragen. *
 Die Kindes- und Erwachsenenschutzbehörde sorgt für eine effiziente und wirkungsvolle Zusammenarbeit zwischen ihr, den Gemeinden, den mit den Abklärungen betrauten Personen sowie den Beiständinnen und Beiständen. *
 2
 Der Regierungsrat regelt die Einzelheiten durch Verordnung. *
-
-21
-
-210.100
 § 67t * Einschränkung der Bewegungsfreiheit in Wohn- oder Pflegeeinrichtungen
-1
 In Wohn- oder Pflegeeinrichtungen sind Massnahmen zur Einschränkung der Bewegungsfreiheit bei urteilsunfähigen volljährigen Personen von Kaderpersonen primär aus dem ärztlichen oder pflegerischen Bereich anzuordnen (383–385).
 2
 Die Einrichtungen bezeichnen in einem Reglement die Funktionen der für die Anordnung zuständigen Kaderpersonen.
+1
+
 § 67u * Regress
 1
 Hat der Kanton Schadenersatz oder Genugtuung gemäss Art. 454 ZGB geleistet,
 kann er gegen die Mitglieder und Mitarbeitenden der Kindes- und Erwachsenenschutzbehörde sowie die von der Kindes- und Erwachsenenschutzbehörde als
 Beiständinnen und Beistände ernannten Privatpersonen Rückgriff nehmen, wenn
 diese den Schaden vorsätzlich oder grobfahrlässig verursacht haben.
+
+21
+
+210.100
 2
+
 Bei widerrechtlichen Handlungen einer von einer Gemeinde oder einem Gemeindeverband angestellten oder beauftragten Person oder weiteren Stelle kann der Kanton auch dann Rückgriff auf das betroffene Gemeinwesen nehmen, wenn die Person
 oder weitere Stelle kein Verschulden trifft. Der Rückgriff des betroffenen Gemeinwesens auf die Person oder weitere Stelle richtet sich nach kantonalem Haftungsrecht.
 3
@@ -1037,15 +1005,8 @@ Rückgriffsansprüche beim Verwaltungsgericht geltend zu machen.
 3.2. Letztwillige Verfügungen
 § 70 *
 
-1)
-
-22
-
 …
 
-SAR 150.200
-
-210.100
 § 71
 1
 Die Aufbewahrung der letztwilligen Verfügungen und der Erbverträge (504, 505,
@@ -1059,11 +1020,17 @@ Abs. 1) oder zu Protokoll gegeben werden (507 Abs. 2).
 1
 Der Gerichtspräsident ist die zuständige Behörde für alle den Erbgang betreffenden
 Massnahmen unter Vorbehalt der nachfolgenden Bestimmungen.
+
+1)
+
+22
+
+SAR 150.200
+
+210.100
 § 73
-Die Gemeinderäte haben dem Gerichtspräsidenten 1) von denjenigen Erbschaftsfällen Kenntnis zu geben, in denen nach Gesetz von Amtes wegen Massnahmen getroffen werden müssen (553 Abs. 1 und 2, 554 Abs. 1–3, 555, 592).
-
 1
-
+Die Gemeinderäte haben dem Gerichtspräsidenten 1) von denjenigen Erbschaftsfällen Kenntnis zu geben, in denen nach Gesetz von Amtes wegen Massnahmen getroffen werden müssen (553 Abs. 1 und 2, 554 Abs. 1–3, 555, 592).
 § 74
 Die bei Beerbung einer verschollenen Person zu leistende Sicherheit (546, 548
 Abs. 2 und 3) sowie der einer verschwundenen Person anfallende Erbteil (548
@@ -1077,7 +1044,7 @@ einer verschwundenen Person verwaltet, kann die Verschollenerklärung verlangen
 1
 
 § 75
-Die Aufnahme der erbrechtlichen Inventare lässt der Gerichtspräsident 1) in allen
+Die Aufnahme der erbrechtlichen Inventare lässt der Gerichtspräsident 2) in allen
 Fällen (490, 552, 553, 581 und 595) durch den Gemeinderat des Wohnortes vornehmen.
 
 1
@@ -1088,19 +1055,13 @@ Aufnahme und Eröffnung der Inventare erlässt der Regierungsrat eine Verordnung
 
 1
 
-1)
-
-Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
-18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-
-23
-
-210.100
 § 76a *
-1
 Der Grosse Rat legt die Gebühren für die Ausstellung von Erbenverzeichnissen,
 die Aufnahme von Erbschaftsinventaren, die Siegelung von Erbschaften und die
 Verwaltung von Sicherheiten und Erbteilen fest.
+
+1
+
 § 77
 Die Eröffnung der letztwilligen Verfügungen und der Erbverträge (551, 556, 557,
 558) erfolgt durch den Gerichtspräsidenten. *
@@ -1110,8 +1071,20 @@ Ist eine Nacherbeneinsetzung verfügt, ordnet der Gerichtspräsident die Inventu
 
 § 78 *
 
+1)
+
+2)
+
 …
 
+Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
+18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
+Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom
+18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
+
+23
+
+210.100
 3.4. Besondere Streitfälle
 § 79 *
 
@@ -1133,29 +1106,25 @@ sachenrechtliche Bestimmungen
 § 82
 1
 Das öffentliche Gut, das dem Gebrauch von jedermann dient, wie Strassen, öffentliche Plätze, Gewässer, ist entweder Eigentum des Staates oder Eigentum der Gemeinde.
-
-24
-
-210.100
 2
-
 …*
+3
 Der Gebrauch dieses öffentlichen Gutes wird geordnet durch die Gesetze und Erlasse über das Strassenwesen, die Gewässer, die Wasserwerke, die Fischerei und die
 öffentlichen Anlagen.
-3
-
 § 83
 1
 Das zum Vermögen des Staates oder einer Gemeinde gehörende Gut, das nicht zu
 jedermanns Gebrauche dient, wie die öffentlichen Gebäude mit dem dazu gehörenden Grund und Boden sowie das Staats- und Gemeindeland, wird verwaltet und
 benützt gemäss den für das Staatsgut und die Gemeindegüter geltenden Gesetzen
 und Verordnungen.
+
+24
+
+210.100
 § 84
+1
 Der Kultur nicht fähiges Land, wie Felswände und Schutthalden (herrenloses
 Land), gehört unter Vorbehalt anderweitigen Nachweises dem Staat.
-
-1
-
 § 84a *
 1
 Wird ein im Grundbuch eingetragenes Grundstück, das im Kataster der belasteten
@@ -1181,12 +1150,7 @@ Eigentum des Kantons.
 § 88
 1
 Für neue Pflanzungen gelten, gemessen ab Stockmitte, folgende Vorschriften: *
-
-25
-
-210.100
 2
-
 Hochstämmige Bäume, die nicht zu den Obstbäumen gehören, sowie Nuss- und
 Kastanienbäume dürfen nur in einer Entfernung von 6 m, andere Obstbäume nur in
 einer Entfernung von 3 m, Zwergbäume, Zierbäume und Sträucher, die nicht höher
@@ -1201,7 +1165,12 @@ Gegenüber Rebland erhöhen sich diese Entfernungen für Bäume, die nicht Zwerg
 Gegenüber Waldboden beträgt die Entfernung für alle Pflanzungen nur ½ m.
 6
 Gegenüber Grundstücken in der Landwirtschaftszone, die nicht zum Rebland zählen, muss ein Grenzabstand von 60 cm ab Gehölzrand eingehalten werden. *
+
+25
+
+210.100
 § 89 *
+1
 Gegenüber Grundstücken in der Bauzone dürfen Gehölze, die nicht höher sind als
 1,80 m, bis auf 60 cm, ab Stockmitte gemessen, an die Grenze gesetzt und müssen
 so geschnitten werden, dass sie nicht über die Grenze wachsen.
@@ -1210,8 +1179,6 @@ Gegenüber Grundstücken in der Landwirtschaftszone müssen sie einen Grenzabsta
 3
 Mit schriftlicher Zustimmung der betroffenen Eigentümer können die Abstände
 reduziert oder aufgehoben werden.
-1
-
 § 90
 1
 Für die Abstände gegenüber den öffentlichen Strassen, Plätzen und Gewässern
@@ -1231,9 +1198,6 @@ Die im Interesse der Kulturen vorbehaltenen Verbote betreffend Wald und Weide
 2
 Gegen ein erlassenes Verbot kann jederzeit Beschwerde geführt werden.
 
-26
-
-210.100
 4.1.2.5. Heimatschutz
 § 93 *
 
@@ -1247,7 +1211,12 @@ einzelnen zusammenhängenden Teile einen Flächeninhalt von wenigstens 36 Aren
 behalten oder durch Zusammenlegen mit Nachbargrundstücken erhalten. *
 2
 Diese Bestimmung bezieht sich nicht auf Zier- und Pflanzgärten, Rebberge, Hofund Bauplätze und auch nicht auf Teilungen durch Enteignung.
+
+26
+
+210.100
 3
+
 Weitere Ausnahmen kann der Regierungsrat bewilligen, falls gewichtige Gründe
 vorliegen.
 § 95 *
@@ -1278,15 +1247,16 @@ sind nichtig und geben kein Recht auf Eintragung in das Grundbuch.
 § 101 * …
 § 102 * …
 
-27
-
-210.100
 4.1.2.7.2. Betreffend Baugebiet
 § 103 * …
 § 104 * …
 § 105 * …
 § 106 * …
 § 107 * …
+
+27
+
+210.100
 § 108 * …
 § 109 * …
 § 110 * …
@@ -1302,17 +1272,16 @@ sind nichtig und geben kein Recht auf Eintragung in das Grundbuch.
 1
 Zur Auskündigung, Aufbewahrung und Versteigerung gefundener Sachen (720
 und 721) ist die Gemeinde des Fundorts zuständig.
-
-28
-
-210.100
 § 117a *
-1
 Herrenlose Naturkörper und Altertümer von wissenschaftlichem Wert im Eigentum des Kantons können vom zuständigen Departement mit Zustimmung des Regierungsrates ausnahmsweise veräussert werden (724).
 2
 Legalitätsbescheinigungen für Besitzer von Sachen gemäss Absatz 1 werden vom
 zuständigen Departement ausgestellt.
+1
 
+28
+
+210.100
 4.2. Die beschränkten dinglichen Rechte
 4.2.1. Grunddienstbarkeiten
 § 118
@@ -1333,14 +1302,13 @@ Tretrechte können unter allen Umständen gegen Entschädigung abgelöst werden.
 1
 Ein gesetzliches Grundpfandrecht besteht zu Gunsten der Gebäudeversicherungsanstalt auf dem versicherten Gebäude für einen verfallenen und den laufenden Versicherungsbeitrag. Dieses Pfandrecht besteht ohne Eintragung in das Grundbuch und geht allen eingetragenen Belastungen vor.
 § 124 * …
-
-29
-
-210.100
 § 125 * …
 § 126 * …
 § 127 * …
 § 128 * …
+29
+
+210.100
 § 129 * …
 § 130
 1
@@ -1366,13 +1334,13 @@ Gewähr bietet.
 Die Anforderungen an eine ordnungsgemässe Geschäftsführung werden durch
 Verordnung geregelt.
 
-30
-
-210.100
 4.3. Besitz und Grundbuch
 4.3.1. Besitzesklagen
 § 135 * …
 
+30
+
+210.100
 4.3.2. Grundbuch
 4.3.2.1. Organisation
 § 136 *
@@ -1399,12 +1367,12 @@ Rechtsgebiete beziehen, welche für eine fachlich qualifizierte Führung des Gru
 § 139 * …
 § 140 * …
 § 141 * …
+§ 141a *…
+§ 142 * …
 
 31
 
 210.100
-§ 141a *…
-§ 142 * …
 § 143 *
 1
 Der Regierungsrat trifft Anordnungen, damit in den Gemeinden die zur Führung
@@ -3747,6 +3715,8 @@ Beschluss
 06.12.2011
 06.12.2011
 06.12.2011
+15.01.2013
+15.01.2013
 
 Inkrafttreten
 01.01.2013
@@ -3758,6 +3728,8 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2013
+01.08.2013
 
 Element
 Titel 2.3.3.
@@ -3769,6 +3741,8 @@ Titel 2.3.3.
 § 74 Abs. 1
 § 74 Abs. 3
 § 160b
+§ 37
+§ 38
 
 Änderung
 eingefügt
@@ -3780,6 +3754,8 @@ eingefügt
 geändert
 geändert
 eingefügt
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 AGS 2012/6-3
@@ -3791,6 +3767,8 @@ AGS 2012/6-3
 AGS 2012/6-3
 AGS 2012/6-3
 AGS 2012/6-3
+AGS 2013/4-1
+AGS 2013/4-1
 
 45
 
@@ -3853,13 +3831,13 @@ Titel 1.1.2.
 § 35 Abs. 2
 § 36
 § 37
+§ 37
+§ 38
 § 38
 § 39
 § 39
 Titel 2.
 Titel 2.1.
-Titel 2.1.1.
-§ 40
 
 46
 
@@ -3919,13 +3897,13 @@ Beschluss
 23.03.2010
 18.09.1984
 02.07.2002
+15.01.2013
 02.07.2002
+15.01.2013
 25.02.2003
 23.03.2010
 20.03.2007
 20.03.2007
-20.03.2007
-23.03.2010
 
 Inkrafttreten
 01.01.2008
@@ -3983,13 +3961,13 @@ Inkrafttreten
 01.01.2011
 01.05.1985
 01.01.2003
+01.08.2013
 01.01.2003
+01.08.2013
 01.09.2003
 01.01.2011
 01.01.2008
 01.01.2008
-01.01.2008
-01.01.2011
 
 Änderung
 geändert
@@ -4047,13 +4025,13 @@ aufgehoben
 geändert
 totalrevidiert
 totalrevidiert
+aufgehoben
 totalrevidiert
+aufgehoben
 totalrevidiert
 aufgehoben
 geändert
 geändert
-geändert
-aufgehoben
 
 AGS Fundstelle
 AGS 2007 S. 318
@@ -4111,16 +4089,18 @@ AGS 2010/5-7
 AGS 2010/5-7
 AGS Bd. 11 S. 479
 AGS 2002 S. 386
+AGS 2013/4-1
 AGS 2002 S. 386
+AGS 2013/4-1
 AGS 2003 S. 165
 AGS 2010/5-7
 AGS 2007 S. 319
 AGS 2007 S. 319
-AGS 2007 S. 319
-AGS 2010/5-7
 
 210.100
 Element
+Titel 2.1.1.
+§ 40
 § 41
 § 42
 § 42
@@ -4186,10 +4166,10 @@ Titel 2.3.
 Titel 2.3.1.
 Titel 2.3.1.
 § 59
-§ 59
-§ 59 Abs. 1
 
 Beschluss
+20.03.2007
+23.03.2010
 25.02.2003
 23.06.1987
 23.03.2010
@@ -4255,10 +4235,10 @@ Beschluss
 28.10.1980
 06.12.2011
 19.12.1978
-06.12.2011
-06.12.2011
 
 Inkrafttreten
+01.01.2008
+01.01.2011
 01.09.2003
 01.01.1988
 01.01.2011
@@ -4324,10 +4304,10 @@ Inkrafttreten
 01.03.1981
 01.01.2013
 01.07.1981
-01.01.2013
-01.01.2013
 
 Änderung
+geändert
+aufgehoben
 aufgehoben
 totalrevidiert
 aufgehoben
@@ -4393,10 +4373,10 @@ geändert
 eingefügt
 geändert
 totalrevidiert
-Titel geändert
-geändert
 
 AGS Fundstelle
+AGS 2007 S. 319
+AGS 2010/5-7
 AGS 2003 S. 165
 AGS Bd. 12 S. 499
 AGS 2010/5-7
@@ -4462,13 +4442,13 @@ AGS 2012/6-3
 AGS Bd. 10 S. 305
 AGS 2012/6-3
 AGS Bd. 10 S. 201
-AGS 2012/6-3
-AGS 2012/6-3
 
 47
 
 210.100
 Element
+§ 59
+§ 59 Abs. 1
 § 59 Abs. 2
 § 59 Abs. 2
 § 59 Abs. 2
@@ -4534,12 +4514,12 @@ Titel 2.3.1ter.
 § 67 Abs. 4
 § 67 Abs. 5
 Titel 2.3.2.
-Titel 2.3.2.
-§ 67a
 
 48
 
 Beschluss
+06.12.2011
+06.12.2011
 02.07.2002
 23.03.2010
 06.12.2011
@@ -4605,10 +4585,10 @@ Beschluss
 06.12.2011
 06.12.2011
 28.10.1980
-06.12.2011
-28.10.1980
 
 Inkrafttreten
+01.01.2013
+01.01.2013
 01.01.2003
 01.01.2011
 01.01.2013
@@ -4674,10 +4654,10 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.03.1981
-01.01.2013
-01.03.1981
 
 Änderung
+Titel geändert
+geändert
 geändert
 geändert
 geändert
@@ -4742,11 +4722,11 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-geändert
 eingefügt
 
 AGS Fundstelle
+AGS 2012/6-3
+AGS 2012/6-3
 AGS 2002 S. 386
 AGS 2010/5-7
 AGS 2012/6-3
@@ -4812,11 +4792,11 @@ AGS 2012/6-3
 AGS 2012/6-3
 AGS 2012/6-3
 AGS Bd. 10 S. 305
-AGS 2012/6-3
-AGS Bd. 10 S. 305
 
 210.100
 Element
+Titel 2.3.2.
+§ 67a
 § 67a
 § 67a Abs. 1
 § 67a Abs. 2
@@ -4882,10 +4862,10 @@ Element
 § 67n
 § 67n
 § 67n Abs. 1
-§ 67n Abs. 2
-§ 67o
 
 Beschluss
+06.12.2011
+28.10.1980
 06.12.2011
 06.12.2011
 06.12.2011
@@ -4951,10 +4931,10 @@ Beschluss
 28.10.1980
 06.12.2011
 06.12.2011
-06.12.2011
-28.10.1980
 
 Inkrafttreten
+01.01.2013
+01.03.1981
 01.01.2013
 01.01.2013
 01.01.2013
@@ -5020,10 +5000,10 @@ Inkrafttreten
 01.03.1981
 01.01.2013
 01.01.2013
-01.01.2013
-01.03.1981
 
 Änderung
+geändert
+eingefügt
 Titel geändert
 geändert
 eingefügt
@@ -5089,10 +5069,10 @@ eingefügt
 eingefügt
 Titel geändert
 geändert
-geändert
-eingefügt
 
 AGS Fundstelle
+AGS 2012/6-3
+AGS Bd. 10 S. 305
 AGS 2012/6-3
 AGS 2012/6-3
 AGS 2012/6-3
@@ -5158,13 +5138,13 @@ AGS 2012/6-3
 AGS Bd. 10 S. 305
 AGS 2012/6-3
 AGS 2012/6-3
-AGS 2012/6-3
-AGS Bd. 10 S. 305
 
 49
 
 210.100
 Element
+§ 67n Abs. 2
+§ 67o
 § 67o
 § 67o Abs. 1
 § 67p
@@ -5230,12 +5210,12 @@ Titel 2.3.3.
 § 97
 § 98
 § 99
-§ 100
-§ 101
 
 50
 
 Beschluss
+06.12.2011
+28.10.1980
 06.12.2011
 06.12.2011
 28.10.1980
@@ -5301,11 +5281,11 @@ Beschluss
 09.07.1968
 09.07.1968
 09.07.1968
-09.07.1968
-09.07.1968
 
 Inkrafttreten
 01.01.2013
+01.03.1981
+01.01.2013
 01.01.2013
 01.03.1981
 01.01.2013
@@ -5367,13 +5347,13 @@ Inkrafttreten
 01.01.1982
 01.04.1969
 01.01.1982
-01.04.1969
-01.04.1969
 01.04.1969
 01.04.1969
 01.04.1969
 
 Änderung
+geändert
+eingefügt
 Titel geändert
 geändert
 eingefügt
@@ -5435,14 +5415,14 @@ geändert
 aufgehoben
 geändert
 totalrevidiert
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
 
 AGS Fundstelle
+AGS 2012/6-3
+AGS Bd. 10 S. 305
 AGS 2012/6-3
 AGS 2012/6-3
 AGS Bd. 10 S. 305
@@ -5508,11 +5488,11 @@ AGS Bd. 10 S. 496
 AGS Bd. 7 S. 219
 AGS Bd. 7 S. 219
 AGS Bd. 7 S. 219
-AGS Bd. 7 S. 219
-AGS Bd. 7 S. 219
 
 210.100
 Element
+§ 100
+§ 101
 § 102
 § 103
 § 104
@@ -5578,10 +5558,10 @@ Element
 § 151a
 § 151b
 § 152
-§ 157 Abs. 2
-§ 160
 
 Beschluss
+09.07.1968
+09.07.1968
 09.07.1968
 02.02.1971
 02.02.1971
@@ -5647,10 +5627,10 @@ Beschluss
 23.06.1987
 23.06.1987
 02.02.1971
-24.05.2011
-30.08.2011
 
 Inkrafttreten
+01.04.1969
+01.04.1969
 01.04.1969
 01.05.1972
 01.05.1972
@@ -5716,8 +5696,6 @@ Inkrafttreten
 01.01.1988
 01.01.1988
 01.05.1972
-01.01.2012
-01.01.2013
 
 Änderung
 aufgehoben
@@ -5735,6 +5713,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
+aufgehoben
 totalrevidiert
 eingefügt
 aufgehoben
@@ -5783,12 +5763,12 @@ geändert
 totalrevidiert
 aufgehoben
 eingefügt
-eingefügt
-aufgehoben
 eingefügt
 aufgehoben
 
 AGS Fundstelle
+AGS Bd. 7 S. 219
+AGS Bd. 7 S. 219
 AGS Bd. 7 S. 219
 AGS Bd. 8 S. 196
 AGS Bd. 8 S. 196
@@ -5854,13 +5834,13 @@ AGS 2010/5-7
 AGS Bd. 12 S. 499
 AGS Bd. 12 S. 499
 AGS Bd. 8 S. 196
-AGS 2011/6-7
-AGS 2012/4-1
 
 51
 
 210.100
 Element
+§ 157 Abs. 2
+§ 160
 Titel 5.1.3.
 § 160a
 § 160b
@@ -5874,6 +5854,8 @@ Titel 5.2.5.
 52
 
 Beschluss
+24.05.2011
+30.08.2011
 10.03.2009
 10.03.2009
 06.12.2011
@@ -5885,6 +5867,8 @@ Beschluss
 09.03.1999
 
 Inkrafttreten
+01.01.2012
+01.01.2013
 01.01.2010
 01.01.2010
 01.01.2013
@@ -5897,6 +5881,8 @@ Inkrafttreten
 
 Änderung
 eingefügt
+aufgehoben
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -5907,6 +5893,8 @@ geändert
 eingefügt
 
 AGS Fundstelle
+AGS 2011/6-7
+AGS 2012/4-1
 AGS 2009 S. 258
 AGS 2009 S. 258
 AGS 2012/6-3
