@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.4"
 title: "Règlement relatif aux obligations attachées à certaines fonctions de l'administration cantonale"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/54139/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54141/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10177"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ de l'administration cantonale
 
 Etat au
 er
-1 juillet 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -32,13 +32,8 @@ arrête:
 
 Objet
 
-Article premier3) 1Le présent règlement détermine
-particulières liées à l'exercice de certaines fonctions.
-
-les
-
-exigences
-
+Article premier3) 1Le présent règlement détermine les exigences particulières
+liées à l'exercice de certaines fonctions.
 2
 
 Les fonctions concernées figurent dans le tableau annexé.
@@ -60,9 +55,7 @@ Prestation de
 serment
 a) principe
 
-1
-
-Art. 3 Les fonctionnaires exerçant des tâches de police qui peuvent porter
+Art. 3 1Les fonctionnaires exerçant des tâches de police qui peuvent porter
 atteinte à la liberté individuelle et qui sont armés pour leur service sont tenus
 de prêter serment.
 2
@@ -113,13 +106,10 @@ travail, les titulaires de fonctions publiques peuvent être tenus de se domicil
 Certificat médical
 a) exigence
 
-Art. 7 L'exercice de certaines fonctions peut être subordonné à la
+Art. 7 1L'exercice de certaines fonctions peut être subordonné à la
 présentation d'un certificat médical satisfaisant, avant ou pendant les rapports
 de service, notamment lorsqu'un bon état de santé est nécessaire ou lorsque
 existe un risque de contracter une affection d'ordre professionnel.
-
-1
-
 2
 
 L'examen médical s'effectue auprès d'un médecin autorisé à pratiquer dans le
@@ -148,8 +138,8 @@ présentent des risques particuliers dans le cadre où elles s'exercent.
 b) conditions
 
 Art. 10 1Pour pouvoir bénéficier du droit que leur confèrent les articles 40 et
-67 de la loi, les titulaires de fonctions publiques intéressés doivent avoir
-exercé une activité qualifiée de pénible durant les vingt dernières années qui
+67 de la loi, les titulaires de fonctions publiques intéressés doivent avoir exercé
+une activité qualifiée de pénible durant les vingt dernières années qui
 précèdent l'âge de 60 ans.
 2
 
@@ -165,9 +155,7 @@ d'autres tâches pour raisons médicales.
 c) supplément
 temporaire
 
-1
-
-Art. 11 Le supplément temporaire prévu à l'article 67, alinéa 1, de la loi
+Art. 11 1Le supplément temporaire prévu à l'article 67, alinéa 1, de la loi
 correspond au montant de la rente de vieillesse simple auquel l'intéressé
 pourrait prétendre s'il remplissait les conditions d'ouverture du droit à une telle
 rente.
@@ -188,10 +176,10 @@ en vigueur de celui-ci peuvent être mis, à choix, au bénéfice de l'ancien ou
 nouveau droit s'ils ont atteint à cette date l'âge de 60 ans révolus.
 2
 
-Lorsque des fonctions qualifiées de particulièrement pénibles par l'ancien
-droit ne sont plus reconnues comme telles par le présent règlement, leurs
-titulaires conservent les prérogatives de l'ancien droit s'ils ont atteint l'âge de
-55 ans révolus lors de l'entrée en vigueur du nouveau droit.
+Lorsque des fonctions qualifiées de particulièrement pénibles par l'ancien droit
+ne sont plus reconnues comme telles par le présent règlement, leurs titulaires
+conservent les prérogatives de l'ancien droit s'ils ont atteint l'âge de 55 ans
+révolus lors de l'entrée en vigueur du nouveau droit.
 3
 
 Les membres de la police cantonale qui ont exercé une activité considérée
@@ -200,9 +188,7 @@ d'autres tâches conservent les prérogatives de l'ancien droit s'ils ont attein
 l'âge de 45 ans révolus lors de l'entrée en vigueur du nouveau droit.
 Uniforme
 
-1
-
-Art. 13 Les titulaires de fonctions publiques tenus de porter un uniforme de
+Art. 13 1Les titulaires de fonctions publiques tenus de porter un uniforme de
 service le reçoivent gratuitement.
 2
 
@@ -224,15 +210,22 @@ Art. 14 Le présent règlement entre en vigueur le 1er janvier 1997.
 Exécution et
 publication
 
-Art. 15 Le Département des finances et des affaires sociales est chargé de
-l'exécution du présent règlement, qui sera publié dans la Feuille officielle et
-inséré au Recueil de la législation neuchâteloise.
+Art. 154) Le Département de la justice, de la sécurité et de la culture est
+chargé de l'exécution du présent règlement, qui sera publié dans la Feuille
+officielle et inséré au Recueil de la législation neuchâteloise.
+
+4)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 3
 
 152.511.4
 Tableau annexe au règlement relatif aux obligations
-attachées à certaines fonctions de l'administration cantonale4)
+attachées à certaines fonctions de l'administration cantonale5)
 Exigence
 de la
 nationalité
@@ -296,7 +289,7 @@ Service de la santé publique
 Médecin cantonal
 Pharmacien cantonal
 
-4)
+5)
 
 4
 
@@ -407,12 +400,13 @@ Chef du service
 Chef de la section des mesures
 administratives
 
-Service des affaires militaires
+Service des affaires
+militaires
 Chef du service
 Commandant d'arrond. et chef du
 service cantonal de la défense
-Adjoint au chef du service
-cantonal de la défense
+Adjoint au chef du service cantonal
+de la défense
 Chef du bureau des contrôles
 Teneur de contrôle
 Chef de section
@@ -514,8 +508,8 @@ l'environnement
 Chef du service
 Adjoint au chef du service
 
-Service de l'aménagement du
-territoire
+Service de l'aménagement
+du territoire
 Chef du service
 
 Service des mensurations
