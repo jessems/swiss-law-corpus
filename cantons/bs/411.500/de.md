@@ -3,163 +3,155 @@ jurisdiction: "BS"
 number: "411.500"
 title: "Verordnung betreffend die Pflichtlektionenzahl und die Lektionenzuteilung der Lehrpersonen an den vom Kanton geführten Schulen"
 lang: "de"
-version: "2009-08-10"
-source: "https://www.lexfind.ch/tolv/16249/de"
+version: "2013-08-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/411.500/versions/2677/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3777"
-format: "pdf"
+format: "lexwork"
 ---
 
-Pflichtlektionenzahl der Lehrpersonen: V
-
 411.500
 
-Verordnung betreffend die Pflichtlektionenzahl
-und die Lektionenzuteilung der Lehrpersonen an
-den vom Kanton geführten Schulen 1)
-Vom 13. Januar 2004
-Der Regierungsrat des Kantons Basel-Stadt, auf Antrag des Erziehungsrates, gestützt auf §§ 3 und 23 des Personalgesetzes vom 17. November 19992) sowie in Ausführung von § 101 des Schulgesetzes vom
-4. April 19293), beschliesst:
-Geltungsbereich4)
-§ 1.4) Diese Verordnung gilt für die Lehrpersonen an den vom Kanton geführten Schulen.
-2
-Für die Lehrpersonen an den von den Gemeinden geführten Schulen
-legen die Einwohnergemeinden Bettingen und Riehen die Bestimmungen fest. Vorbehalten bleibt § 101 Schulgesetz.
-Pflichtlektionenzahl und Lektionenzuteilung
-§ 1 a.5) Die Festsetzung der Pflichtlektionenzahl von Lehrpersonen,
-deren Pensen aus Unterricht mit verschiedenen Pflichtlektionenansätzen zusammengesetzt sind, sowie die Zuteilung der Lektionen und Fächer für die einzelnen Lehrpersonen im Rahmen des Gesetzes und dieser Verordnung obliegen der Schulleitung.
-2
-Die Schulleitung rechnet Lektionen, die ihre Lehrpersonen an anderen vom Kanton geführten Schulen erteilen, an die Pflichtlektionenzahl an.
-3
-Die Schulleitung ist verpflichtet, jeder Lehrperson rechtzeitig
-Pflichtlektionenzahl und -pensum mitzuteilen.
-4
-Die von der Schulleitung gemäss Abs. 1 festgelegten Pflichtlektionenzahlen sind jeweilen vor Beginn des Schuljahres dem Erziehungsdepartement zur Überprüfung zuzustellen.
-Minus- und Überstunden
-§ 2. Minusstunden sind Jahreslektionen, die entgegen dem vereinbarten Beschäftigungsgrad nicht erteilt werden.
-2
-Überstunden sind Jahreslektionen, die über den vereinbarten Beschäftigungsgrad hinaus erteilt werden.
-3
-Minus- und Überstunden werden eins zu eins angerechnet.
+Verordnung betreffend die Pflichtlektionenzahl und die Lektionenzuteilung der Lehrpersonen an den vom Kanton geführten Schulen \*
 
-1)
+Vom 13. Januar 2004 (Stand 1. August 2013)
 
-Titel geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
-SG 162.100.
-SG 410.100.
-4)
-§ 1 samt Titel eingefügt durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009); dadurch wurde der bisherige § 1 zu § 1a.
-5)
-§ 1a.: Siehe Fussnote 4. Abs. 2 geändert durch RRB vom 4. 8. 2009 (wirksam seit
-10. 8. 2009).
-2)
-3)
+Der Regierungsrat des Kantons Basel-Stadt,
 
-1
-1. 1. 2010 83
+auf Antrag des Erziehungsrates, gestützt auf §§ 3 und 23 des Personalgesetzes vom 17. November 1999[^1] sowie in Ausführung von § 101 des Schulgesetzes vom 4. April 1929[^2],
 
-411.500
+beschliesst:
 
-Schulen: Behörden / Personal
+###### § 1 \* Geltungsbereich
 
-Beschäftigungsgrad
-§ 3. Die Lehrpersonen haben Anspruch auf den vertraglich festgelegten Beschäftigungsgrad. Um diesen garantieren und dennoch die
-Schwankungen bei den Lektionenzuteilungen auffangen zu können,
-können unbefristet angestellte Lehrpersonen dazu verpflichtet werden, während zwei aufeinander folgenden Schuljahren Lektionenzuteilungen zu übernehmen, die maximal um +/– 22/3 (Kindergarten, Primarschule) bzw. +/– 2 (übrige Schulen) Jahreslektionen vom vertraglich
-vereinbarten Beschäftigungsgrad abweichen.
-2
-Die dadurch entstandenen Minus- oder Überstunden sind pro Lehrperson einem durch die Schulleitung einzurichtenden und zu führenden Lektionenkonto zu verbuchen.
-§ 4. Über die genannten Lektionen hinausreichende Abweichungen
-oder eine Fortsetzung der höheren oder der tieferen Beschäftigung
-über zwei Jahre setzen das gegenseitige Einverständnis der Lehrperson
-und der Schulleitung voraus.
-2
-Wird die Abweichung über das Lektionenkonto verbucht, ist sie jederzeit ohne Anpassung des Anstellungsvertrages möglich.
-3
-Soll jedoch vom vertraglich festgehaltenen Lohn abgewichen werden, so bedarf die Lektionenerhöhung oder -senkung einer Vertragsanpassung und hat grundsätzlich unbefristet zu erfolgen.
-4
-In Ausnahmefällen, z.B. bei der Übernahme einer Stellvertretung,
-darf die Abweichung vom vertraglich festgehaltenen Lohn mit einem
-befristeten Vertrag erfolgen. In diesem Fall darf sie maximal zwei Jahre
-dauern.
-5
-Bei Übernahme einer den vereinbarten Beschäftigungsgrad übersteigenden Stellvertretung, welche maximal zwei Monate dauert, ist die
-Auszahlung des zusätzlichen Lohnes im gegenseitigen Einvernehmen
-ohne Vertragsanpassung möglich.
-Lektionenkonto
-§ 5. Die Lektionenkonten werden als Jahres- oder Semesterkonten
-geführt.
-2
-40 Einzellektionen entsprechen einer Jahres-, 20 Einzellektionen
-einer Semesterlektion.
-§ 6. Bei einem Beschäftigungsgrad bis zu 12 Jahreslektionen darf das
-Lektionenkonto einen Positivsaldo von maximal 6 Jahreslektionen aufweisen. Ab einem höheren Beschäftigungsgrad darf der Positivsaldo
-maximal 50% des Beschäftigungsgrades aufweisen.
-2
-Grössere Positivsaldi setzen das gegenseitige Einverständnis der
-Lehrperson und der Schulleitung voraus.
-3
-Der Negativsaldo darf – 22/3 (Kindergarten, Primarschule) bzw.
-–2 (übrige Schulen) Jahreslektionen nicht unterschreiten.
+<sup>1</sup> Diese Verordnung gilt für die Lehrpersonen an den vom Kanton geführten Schulen.
 
-2
+<sup>2</sup> Für die Lehrpersonen an den von den Gemeinden geführten Schulen legen die Einwohnergemeinden Bettingen und Riehen die Bestimmungen fest. Vorbehalten bleibt § 101 Schulgesetz.
 
-Pflichtlektionenzahl der Lehrpersonen: V
+###### § 1a Pflichtlektionenzahl und Lektionenzuteilung \*
 
-411.500
+<sup>1</sup> Die Festsetzung der Pflichtlektionenzahl von Lehrpersonen, deren Pensen aus Unterricht mit verschiedenen Pflichtlektionenansätzen zusammengesetzt sind, sowie die Zuteilung der Lektionen und Fächer für die einzelnen Lehrpersonen im Rahmen des Gesetzes und dieser Verordnung obliegen der Schulleitung.
 
-Lohnzahlung bei vollem Pensum
-§ 7. Die regelmässige Lohnzahlung darf ein volles Pensum nicht
-überschreiten. Zuviel geleistete Lektionen müssen an einer der betroffenen Schulen in Kompensation gegeben werden.
-Umgang mit Minus- und Überstunden aus dem Lektionenkonto
-§ 8. Eine Auszahlung von Überstunden aus dem Lektionenkonto ist
-nur gestattet, wenn eine Kompensation über das Lektionenkonto oder
-über Urlaub nicht möglich ist und den Interessen der Schule nicht zuwiderläuft.
-2
-Die Schulleitung leitet das Auszahlungsbegehren an das Erziehungsdepartement weiter, welches für dessen Bewilligung und Ablehnung
-zuständig ist.
-3
-Falls eine Lehrperson aus dem Schuldienst tritt und das Lektionenkonto einen Minusstand aufweist, hat sie den zu viel bezogenen Lohn
-grundsätzlich zurückzuerstatten. Es ist ihr diesbezüglich eine angemessene Frist zu setzen. Zu viel bezogener Lohn ist dann nicht rückerstattungspflichtig, wenn der Minusstand von der Schulleitung verfügt
-worden ist.
-4
-Falls eine Lehrperson aus dem Schuldienst tritt und das Lektionenkonto einen Plusstand aufweist, wird ihr der geschuldete Lohn ausbezahlt.
-5
-Die Umwandlung von Überstunden aus dem Lektionenkonto in Urlaub kann bei der Schulleitung beantragt werden.
-6
-Das Erziehungsdepartement legt in einer Weisung die näheren Ausführungsbestimmungen fest.
-Altersentlastung
-§ 9. Die Lehrpersonen haben Anspruch auf die Altersentlastung von
-jenem Schuljahr an, vor dessen vom Erziehungsrat festgesetzten Termin sie ihr 55. Altersjahr zurückgelegt haben.6)
-2
-Lehrpersonen, die nach Eintritt der Berechtigung gemäss Abs. 1 ihr
-Anstellungsverhältnis reduzieren, bleibt der Anspruch auf Altersentlastung erhalten.
-Rechtsmittel
-§ 10.7) Gegen Verfügungen der Schulleitung kann nach den Bestimmungen des Organisationsgesetzes an die zuständige Departementsvorsteherin oder den zuständigen Departementsvorsteher rekurriert
-werden.
+<sup>2</sup> Die Schulleitung rechnet Lektionen, die ihre Lehrpersonen an anderen vom Kanton geführten Schulen erteilen, an die Pflichtlektionenzahl an. \*
 
-6)
-7)
+<sup>3</sup> Die Schulleitung ist verpflichtet, jeder Lehrperson rechtzeitig Pflichtlektionenzahl und -pensum mitzuteilen.
 
-§ 9 Abs. 1 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
-§ 10 geändert durch RRB vom 4. 8. 2009 (wirksam seit 10. 8. 2009).
+<sup>4</sup> Die von der Schulleitung gemäss Abs. 1 festgelegten Pflichtlektionenzahlen sind jeweilen vor Beginn des Schuljahres dem Erziehungsdepartement zur Überprüfung zuzustellen.
 
-3
-1. 1. 2010 83
+###### § 2 Minus- und Überstunden
 
-411.500
+<sup>1</sup> Minusstunden sind Jahreslektionen, die entgegen dem vereinbarten Beschäftigungsgrad nicht erteilt werden.
 
-Schulen: Behörden / Personal
+<sup>2</sup> Überstunden sind Jahreslektionen, die über den vereinbarten Beschäftigungsgrad hinaus erteilt werden.
 
-Aufhebung von Erlassen
-§ 11. Auf den Zeitpunkt der Wirksamkeit dieser Verordnung wird die
-Verordnung über die Pflichtstundenzahlen der Lehrer vom 9. März
-1970 aufgehoben.
-Übergangsbestimmung
-§ 12. Für die Umsetzung der §§ 3–8 dieser Verordnung beziehungsweise für die Anpassung der bestehenden unbefristeten Arbeitsverhältnisse gilt eine Übergangsfrist von einem Jahr bis zum 1. August
-2005. Bis zu diesem Zeitpunkt müssen alle Verträge angepasst sein. Für
-die Festlegung des neu zu berechnenden Beschäftigungsgrades ist
-grundsätzlich der Beschäftigungsgrad der letzten vier Jahre massgeblich.
-Diese Verordnung ist zu publizieren; sie wird auf den 1. August 2004
-wirksam.
+<sup>3</sup> Minus- und Überstunden werden eins zu eins angerechnet.
 
-4
+###### § 3 Beschäftigungsgrad
+
+<sup>1</sup> Die Lehrpersonen haben Anspruch auf den vertraglich festgelegten Beschäftigungsgrad. Um diesen garantieren und dennoch die Schwankungen bei den Lektionenzuteilungen auffangen zu können, können unbefristet angestellte Lehrpersonen dazu verpflichtet werden, während zwei aufeinander folgenden Schuljahren Lektionenzuteilungen zu übernehmen, die maximal um +/– 2⅔ (Kindergarten, Primarschule) bzw. +/– 2 (übrige Schulen) Jahreslektionen vom vertraglich vereinbarten Beschäftigungsgrad abweichen.
+
+<sup>2</sup> Die dadurch entstandenen Minus- oder Überstunden sind pro Lehrperson einem durch die Schulleitung einzurichtenden und zu führenden Lektionenkonto zu verbuchen.
+
+###### § 4
+
+<sup>1</sup> Über die genannten Lektionen hinausreichende Abweichungen oder eine Fortsetzung der höheren oder der tieferen Beschäftigung über zwei Jahre setzen das gegenseitige Einverständnis der Lehrperson und der Schulleitung voraus.
+
+<sup>2</sup> Wird die Abweichung über das Lektionenkonto verbucht, ist sie jederzeit ohne Anpassung des Anstellungsvertrages möglich.
+
+<sup>3</sup> Soll jedoch vom vertraglich festgehaltenen Lohn abgewichen werden, so bedarf die Lektionenerhöhung oder -senkung einer Vertragsanpassung und hat grundsätzlich unbefristet zu erfolgen.
+
+<sup>4</sup> In Ausnahmefällen, z.B. bei der Übernahme einer Stellvertretung, darf die Abweichung vom vertraglich festgehaltenen Lohn mit einem befristeten Vertrag erfolgen. In diesem Fall darf sie maximal zwei Jahre dauern.
+
+<sup>5</sup> Bei Übernahme einer den vereinbarten Beschäftigungsgrad übersteigenden Stellvertretung, welche maximal zwei Monate dauert, ist die Auszahlung des zusätzlichen Lohnes im gegenseitigen Einvernehmen ohne Vertragsanpassung möglich.
+
+###### § 5 Lektionenkonto
+
+<sup>1</sup> Die Lektionenkonten werden als Jahres- oder Semesterkonten geführt.
+
+<sup>2</sup> 40 Einzellektionen entsprechen einer Jahres-, 20 Einzellektionen einer Semesterlektion.
+
+###### § 6
+
+<sup>1</sup> Bei einem Beschäftigungsgrad bis zu 12 Jahreslektionen darf das Lektionenkonto einen Positivsaldo von maximal 6 Jahreslektionen aufweisen. Ab einem höheren Beschäftigungsgrad darf der Positivsaldo maximal 50% des Beschäftigungsgrades aufweisen.
+
+<sup>2</sup> Grössere Positivsaldi setzen das gegenseitige Einverständnis der Lehrperson und der Schulleitung voraus.
+
+<sup>3</sup> Der Negativsaldo darf –2⅔ (Kindergarten, Primarschule) bzw. –2 (übrige Schulen) Jahreslektionen nicht unterschreiten.
+
+###### § 7 Lohnzahlung bei vollem Pensum
+
+<sup>1</sup> Die regelmässige Lohnzahlung darf ein volles Pensum nicht überschreiten. Zuviel geleistete Lektionen müssen an einer der betroffenen Schulen in Kompensation gegeben werden.
+
+###### § 8 Umgang mit Minus- und Überstunden aus dem Lektionenkonto
+
+<sup>1</sup> Eine Auszahlung von Überstunden aus dem Lektionenkonto ist nur gestattet, wenn eine Kompensation über das Lektionenkonto oder über Urlaub nicht möglich ist und den Interessen der Schule nicht zuwiderläuft.
+
+<sup>2</sup> Die Schulleitung leitet das Auszahlungsbegehren an das Erziehungsdepartement weiter, welches für dessen Bewilligung und Ablehnung zuständig ist.
+
+<sup>3</sup> Falls eine Lehrperson aus dem Schuldienst tritt und das Lektionenkonto einen Minusstand aufweist, hat sie den zu viel bezogenen Lohn grundsätzlich zurückzuerstatten. Es ist ihr diesbezüglich eine angemessene Frist zu setzen. Zu viel bezogener Lohn ist dann nicht rückerstattungspflichtig, wenn der Minusstand von der Schulleitung verfügt worden ist.
+
+<sup>4</sup> Falls eine Lehrperson aus dem Schuldienst tritt und das Lektionenkonto einen Plusstand aufweist, wird ihr der geschuldete Lohn ausbezahlt.
+
+<sup>5</sup> Die Umwandlung von Überstunden aus dem Lektionenkonto in Urlaub kann bei der Schulleitung beantragt werden.
+
+<sup>6</sup> Das Erziehungsdepartement legt in einer Weisung die näheren Ausführungsbestimmungen fest.
+
+###### § 9 Altersentlastung
+
+<sup>1</sup> Die Lehrpersonen haben Anspruch auf die Altersentlastung von jenem Schuljahr an, vor dessen vom Erziehungsrat festgesetzten Termin sie ihr 55. Altersjahr zurückgelegt haben. \*
+
+<sup>2</sup> Lehrpersonen, die nach Eintritt der Berechtigung gemäss Abs. 1 ihr Anstellungsverhältnis reduzieren, bleibt der Anspruch auf Altersentlastung erhalten.
+
+<sup>3</sup> Anstelle der Altersentlastung gemäss Abs. 1 kann die Schulleitung, sofern es der Schulbetrieb zulässt, den Lehrpersonen einen bezahlten Urlaub im Rahmen des vertraglichen Beschäftigungsgrades gewähren. Der Urlaub dauert ein Semester und muss zwischen dem vollendeten 55. und dem 60. Altersjahr bezogen werden. Der Urlaub ist schriftlich bei der Schulleitung zu beantragen, die dem Zeitpunkt des Urlaubs zustimmen muss. \*
+
+<sup>4</sup> Die Lehrpersonen, welche anstelle der Altersentlastung den Urlaub beanspruchen, haben bei vorzeitiger Pensionierung die bereits bezogene Leistung anteilmässig zurückzuerstatten. \*
+
+<sup>5</sup> Bei Arbeitsunfähigkeit während des Urlaubs nach Abs. 3 entsteht ein Anspruch auf Ersatz der ausfallenden Urlaubstage, sofern die Krankheit oder der Unfall ärztlich bescheinigt wird. Die Krankheit oder der Unfall während des bezahlten Urlaubs ist umgehend zu melden. \*
+
+###### § 10 Rechtsmittel \*
+
+<sup>1</sup> Gegen Verfügungen der Schulleitung kann nach den Bestimmungen des Organisationsgesetzes an die zuständige Departementsvorsteherin oder den zuständigen Departementsvorsteher rekurriert werden.
+
+###### § 11 Aufhebung von Erlassen
+
+<sup>1</sup> Auf den Zeitpunkt der Wirksamkeit dieser Verordnung wird die Verordnung über die Pflichtstundenzahlen der Lehrer vom 9. März 1970 aufgehoben.
+
+###### § 12 Übergangsbestimmung
+
+<sup>1</sup> Für die Umsetzung der §§ 3–8 dieser Verordnung beziehungsweise für die Anpassung der bestehenden unbefristeten Arbeitsverhältnisse gilt eine Übergangsfrist von einem Jahr bis zum 1. August 2005. Bis zu diesem Zeitpunkt müssen alle Verträge angepasst sein. Für die Festlegung des neu zu berechnenden Beschäftigungsgrades ist grundsätzlich der Beschäftigungsgrad der letzten vier Jahre massgeblich.
+
+Diese Verordnung ist zu publizieren; sie wird auf den 1. August 2004 wirksam.
+
+KB 21.01.2004
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 13.01.2004 | 01.08.2004 | Erlass | Erstfassung | KB 21.01.2004 |
+| 04.08.2009 | 10.08.2009 | Erlasstitel | geändert | - |
+| 04.08.2009 | 10.08.2009 | § 1 | eingefügt | - |
+| 04.08.2009 | 10.08.2009 | § 1a | Titel geändert | - |
+| 04.08.2009 | 10.08.2009 | § 1a Abs. 2 | geändert | - |
+| 04.08.2009 | 10.08.2009 | § 9 Abs. 1 | geändert | - |
+| 04.08.2009 | 10.08.2009 | § 10 | Titel geändert | - |
+| 27.08.2013 | 01.08.2013 | § 9 Abs. 3 | eingefügt | - |
+| 27.08.2013 | 01.08.2013 | § 9 Abs. 4 | eingefügt | - |
+| 27.08.2013 | 01.08.2013 | § 9 Abs. 5 | eingefügt | - |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 13.01.2004 | 01.08.2004 | Erstfassung | KB 21.01.2004 |
+| Erlasstitel | 04.08.2009 | 10.08.2009 | geändert | - |
+| § 1 | 04.08.2009 | 10.08.2009 | eingefügt | - |
+| § 1a | 04.08.2009 | 10.08.2009 | Titel geändert | - |
+| § 1a Abs. 2 | 04.08.2009 | 10.08.2009 | geändert | - |
+| § 9 Abs. 1 | 04.08.2009 | 10.08.2009 | geändert | - |
+| § 9 Abs. 3 | 27.08.2013 | 01.08.2013 | eingefügt | - |
+| § 9 Abs. 4 | 27.08.2013 | 01.08.2013 | eingefügt | - |
+| § 9 Abs. 5 | 27.08.2013 | 01.08.2013 | eingefügt | - |
+| § 10 | 04.08.2009 | 10.08.2009 | Titel geändert | - |
+
+[^1]: SG 162.100.
+[^2]: SG 410.100.
