@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.106"
 title: "Arrêté fixant les modalités de subventionnement des dépenses scolaires (scolarité obligatoire)"
 lang: "fr"
-version: "2008-08-18"
-source: "https://www.lexfind.ch/tolv/54441/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54443/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10234"
 format: "pdf"
 ---
@@ -15,24 +15,21 @@ décembre
 2000
 
 Arrêté
-fixant les modalités de subventionnement
-des dépenses scolaires (scolarité obligatoire)
+fixant les modalités de subventionnement des dépenses
+scolaires (scolarité obligatoire)
 
 Etat au
-18 août 2008
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-1)
-
-vu la loi sur l'organisation scolaire, du 28 mars 1984 , révisée les 20 et 21 juin
+vu la loi sur l'organisation scolaire, du 28 mars 19841), révisée les 20 et 21 juin
 2000;
-2)
-vu la loi sur l'éducation physique et les sports, du 27 février 1973 , modifiée le
+vu la loi sur l'éducation physique et les sports, du 27 février 19732), modifiée le
 24 janvier 1983;
 vu la loi donnant compétence au Conseil d'Etat de fixer les modalités de
 paiement des subventions cantonales accordées au titre des constructions
-3)
-scolaires et des installations sportives, du 17 décembre 1985 ;
+scolaires et des installations sportives, du 17 décembre 19853);
 sur la proposition du conseiller d'Etat, chef du Département de l'instruction
 publique et des affaires culturelles,
 arrête:
@@ -53,13 +50,12 @@ Les allocations pour enfants et de formation professionnelle n'entrent pas
 dans le calcul de subventionnement.
 Charges sociales
 
-Art. 3 1Par charges sociales, il faut entendre celles relatives à l'AVS/ALFA,
-au chômage et à l'assurance-accident.
+Art. 3 1Par charges sociales, il faut entendre celles relatives à l'AVS/ALFA, au
+chômage et à l'assurance-accident.
 2
 
-La prise en compte des charges relatives à la Caisse de pensions de l'Etat
-fait l'objet de dispositions particulières.
-
+La prise en compte des charges relatives à la Caisse de pensions de l'Etat fait
+l'objet de dispositions particulières.
 Modalités de
 paiement
 
@@ -68,8 +64,8 @@ sociales additionnelles fait l'objet:
 a) du versement trimestriel d'un acompte provisoire;
 b) d'un ajustement définitif différé établi sur la base des comptes scolaires
 annuels qui doivent être adressés sur formule adéquate au Département de
-l’éducation, de la culture et des sports (ci-après: le département) jusqu'au
-31 mars au plus tard.
+l’éducation et de la famille (ci-après: le département) jusqu'au 31 mars au
+plus tard.
 o
 
 FO 2000 N 99
@@ -80,7 +76,10 @@ RSN 417.10
 3)
 RSN 419.10
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -89,35 +88,33 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 Seuls sont subventionnés les traitements relatifs à des enseignements
 reconnus par le département et dans les limites qu'il fixe.
-
 Primes de fidélité
 
 Art. 5 Les primes de fidélité servies aux membres de la direction et au
-personnel enseignant des établissements d'enseignement public sont
-réparties annuellement au prorata des salaires versés dans chaque commune
-ou école. Elles sont facturées en fin d'année civile après déduction de la
-subvention cantonale.
+personnel enseignant des établissements d'enseignement public sont réparties
+annuellement au prorata des salaires versés dans chaque commune ou école.
+Elles sont facturées en fin d'année civile après déduction de la subvention
+cantonale.
 
 Elèves en écoles
 spécialisées
 
-Art. 5a
+Art. 5a5)
 
 Soutien
 pédagogique
 
-Art. 6
+Art. 66)
 
 Allocations de
 renchérissement
 servies aux
 anciens titulaires
 
-Art. 7 Les allocations de renchérissement servies aux anciens membres de
-la direction et aux anciens membres du personnel enseignant des
-établissements communaux d'enseignement public sont subventionnées en fin
-d'année civile sur la base d'un décompte présenté par la Caisse de pensions
-de l'Etat.
+Art. 7 Les allocations de renchérissement servies aux anciens membres de la
+direction et aux anciens membres du personnel enseignant des établissements
+communaux d'enseignement public sont subventionnées en fin d'année civile
+sur la base d'un décompte présenté par la Caisse de pensions de l'Etat.
 
 Constructions
 scolaires et
@@ -126,11 +123,6 @@ sportives
 
 Art. 8 Les subventions accordées aux communes pour les constructions
 scolaires et les installations sportives sont versées de la manière suivante:
-
-5)
-
-6)
-
 a) dans les deux mois qui suivent la reconnaissance et l'approbation des
 comptes, si le montant de la subvention cantonale est inférieur à 50.000
 francs;
@@ -149,27 +141,13 @@ Location de locaux Art. 97)
 1
 
 Les communes autorisées par le département à louer
-temporairement des locaux à des fins scolaires peuvent être mises au
-bénéfice d'une subvention annuelle dont le montant est arrêté par le Conseil
-d'Etat.
+temporairement des locaux à des fins scolaires peuvent être mises au bénéfice
+d'une subvention annuelle dont le montant est arrêté par le Conseil d'Etat.
 2
 
 Le montant de la subvention annuelle accordée pour la location temporaire de
 locaux à des fins scolaires est calculé en tenant compte du loyer (sans les
 charges) payé par la commune.
-
-5)
-6)
-7)
-
-2
-
-Introduit par A du 20 août 2008 (FO 2008 N° 40) ave c effet rétroactif au 18 août 2008,
-annulé par arrêt du TF du 24 février 2009 en la cause 2C_692/2008
-Abrogé par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-410.106
 Transports
 d'élèves de
 l'enseignement
@@ -179,6 +157,19 @@ Art. 10 1Les frais de transports d'élèves primaires pris en charge par les
 communes sont subventionnés par l'Etat lorsqu'ils découlent des mesures
 d'organisation suivantes:
 a) fermeture d'un collège d'environs;
+5)
+
+6)
+7)
+
+2
+
+Introduit par A du 20 août 2008 (FO 2008 N° 40) avec effet rétroactif au 18 août 2008, annulé
+par arrêt du TF du 24 février 2009 en la cause 2C_692/2008
+Abrogé par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+
+410.106
 b) regroupement intercommunal faisant l'objet d'une convention ou
 fréquentation d'une classe intercommunale du degré primaire (classe
 spéciale);
@@ -189,7 +180,6 @@ autre commune.
 Les dispositions de cet article sont également applicables aux frais de
 transports pris en charge par les communes dans l'organisation de l'école
 enfantine publique.
-
 Matériel général
 d'enseignement
 
@@ -214,7 +204,7 @@ la législation neuchâteloise.
 
 er
 
-Abrogé par A du 27 avril 2005 (FO 2005 N° 33) avec e ffet rétroactif au 1 janvier 2005
+Abrogé par A du 27 avril 2005 (FO 2005 N° 33) avec effet rétroactif au 1 janvier 2005
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 10)
 RLN XI 324
