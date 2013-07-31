@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.331"
 title: "Verordnung über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/1095/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/421.331/versions/1806/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/290"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verordnung<br>über die Förderung von Kindern und Jugendlichen mit besonderen schulischen Bedürfnissen
 
-Vom 28.06.2000 (Stand 01.08.2011)
+Vom 28.06.2000 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 15 Abs. 4 und 91 Abs. 1 des Schulgesetzes vom 17. März 1981[^1] sowie §§ 1 und 2 des Dekrets über die Errichtung von Übergangsklassen vom 19. Dezember 1973[^2],
+gestützt auf die §§ 15 Abs. 6 und 91 Abs. 1 des Schulgesetzes vom 17. März 1981[^1], \*
 
 beschliesst:
 
@@ -53,7 +53,7 @@ beschliesst:
 
 ###### § 5 Werkjahr
 
-<sup>1</sup> Im Werkjahr können Kleinklassenschülerinnen und Kleinklassenschüler ihr 9. obligatorisches Schuljahr absolvieren. Es können auch Realschülerinnen und Realschüler aufgenommen werden.
+<sup>1</sup> Im Werkjahr können Kleinklassenschülerinnen und -schüler ihr 11. obligatorisches Schuljahr absolvieren. Es können auch Realschülerinnen und -schüler aufgenommen werden. \*
 
 <sup>2</sup> Für das Werkjahr erlässt der Regierungsrat einen speziellen Lehrplan.
 
@@ -69,17 +69,19 @@ beschliesst:
 
 ###### § 8 Zuteilung von Ressourcen
 
-<sup>1</sup> Das Departement Bildung, Kultur und Sport bewilligt Pensen für die Einführung einer heilpädagogischen Unterstützung von Regelklassen, wenn:
+<sup>1</sup> Die Pensenzuteilung basiert auf einem Richtwert von wöchentlich 0,15 Lektionen pro Schülerin oder Schüler des Kindergartens sowie der Primar-, Real- und Sekundarschule zur Förderung bei Lernschwierigkeiten. \*
 
-- a) \* die Schule pädagogische Grundsätze zur Integration erarbeitet hat;
-- b) \* die Schule Zeitgefässe zur Förderplanung während der gemeinsamen unterrichtsfreien Arbeitszeit ihrer Lehrpersonen festgelegt hat;
-- c) \* in den betroffenen Regelklassen individualisierende Unterrichtsformen Eingang finden;
-- d) mindestens auf Primarschulstufe ein fortlaufender Regelklassenzug mit heilpädagogischer Unterstützung gewährleistet ist;
-- e) bei paralleler Führung von Regelklassen mit heilpädagogischer Unterstützung und Kleinklassen die vom Kanton zu leistenden Besoldungen nicht höher sind als bei Führung von Regelklassen mit heilpädagogischer Unterstützung allein.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Die Pensenzuteilung basiert auf einem Richtwert von wöchentlich 0,15 Lektionen pro Schülerin oder Schüler der Primar-, Real- und Sekundarschule zur Förderung bei Lernschwierigkeiten. \*
+<sup>3</sup> Bei paralleler Führung von Regelklassen mit heilpädagogischer Unterstützung und Kleinklassen dürfen die vom Kanton zugeteilten Lektionen insgesamt nicht höher sein als bei Führung von Regelklassen mit heilpädagogischer Unterstützung allein. \*
+
+<sup>4</sup> Das Departement Bildung, Kultur und Sport formuliert Standards für die heilpädagogische Unterstützung von Regelklassen. \*
 
 ###### § 9 Lehrplan
 
@@ -99,11 +101,11 @@ beschliesst:
 
 ###### § 12 \* Deutsch im Kindergarten
 
-<sup>1</sup> Für Kindergartenschülerinnen und -schüler, deren Erstsprache nicht Deutsch ist, bewilligt das Departement Bildung, Kultur und Sport den Gemeinden ab 3 Kindern 3 Zusatzstunden, ab 7 Kindern 6 Zusatzstunden und ab 13 Kindern für jeweils 6 weitere Kinder je 2 weitere Zusatzstunden. Ausnahmsweise kann es auf Antrag der Schulpflege auch für weniger als 3 Kinder bis 2 Zusatzstunden bewilligen.
+<sup>1</sup> Für Kindergartenschülerinnen und -schüler, deren Erstsprache nicht Deutsch ist, bewilligt das Departement Bildung, Kultur und Sport den Gemeinden für 3 Kinder 3, für 4 bis 6 Kinder 4, für 7 bis 10 Kinder 6, für 11 bis 13 Kinder 8 Lektionen und für jeweils 3 weitere Kinder je eine zusätzliche Lektion. Ausnahmsweise kann es auf Antrag der Schulpflege auch für weniger als 3 Kinder bis 2 zusätzliche Lektionen bewilligen. \*
 
 ###### § 13 Stützkurse
 
-<sup>1</sup> Schülerinnen und Schüler, deren Erstsprache nicht Deutsch ist, haben in der 1. und 2. Klasse und in Ausnahmefällen in einer höheren Klasse Anspruch auf den Besuch eines Stützkurses von 2 Lektionen pro Woche. Werden nicht mindestens 2 Schülerinnen oder Schüler gemeinsam unterrichtet, besteht nur ein Anspruch auf eine Lektion. \*
+<sup>1</sup> Schülerinnen und Schüler, deren Erstsprache nicht Deutsch ist, haben in der 1. und 2. Klasse der Primarschule und in Ausnahmefällen in einer höheren Klasse Anspruch auf den Besuch eines Stützkurses von 2 Lektionen pro Woche. Werden nicht mindestens 2 Schülerinnen oder Schüler gemeinsam unterrichtet, besteht nur ein Anspruch auf eine Lektion. \*
 
 <sup>2</sup> Das Departement Bildung, Kultur und Sport bewilligt die Stützkurse. In der Regel werden in einem Kurs maximal 6 Schülerinnen und Schüler gemeinsam unterrichtet. Bei der Bildung grösserer Kurse können mehr als 2 Lektionen pro Woche bewilligt werden.
 
@@ -111,7 +113,7 @@ beschliesst:
 
 ###### § 14 Intensivkurse
 
-<sup>1</sup> Schülerinnen und Schüler, die zu Beginn oder während der Schulzeit aus einem fremdsprachigen Land oder Gebiet einreisen, haben Anspruch auf den Besuch eines Deutsch-Intensivkurses von 4 bis 6 Lektionen pro Woche für die Dauer eines Jahres; in Ausnahmefällen kann das Departement Bildung, Kultur und Sport eine Verlängerung dieser Massnahme bewilligen. Werden nicht mindestens 2 Schülerinnen oder Schüler gemeinsam unterrichtet, besteht nur ein Anspruch auf 4 Lektionen.
+<sup>1</sup> Schülerinnen und Schüler, die im Verlauf des 2. Kindergartenjahrs oder später aus einem fremdsprachigen Land oder Gebiet einreisen, haben ab der 1. Klasse der Primarschule Anspruch auf den Besuch eines Deutsch-Intensivkurses von 4 bis 6 Lektionen pro Woche für die Dauer eines Jahres; in Ausnahmefällen kann das Departement Bildung, Kultur und Sport eine Verlängerung dieser Massnahme bewilligen. Werden nicht mindestens 2 Schülerinnen oder Schüler gemeinsam unterrichtet, besteht nur ein Anspruch auf 4 Lektionen. \*
 
 <sup>2</sup> Das Departement Bildung, Kultur und Sport bewilligt die Deutsch-Intensivkurse. In der Regel werden in einem Kurs maximal 6 Schülerinnen und Schüler gemeinsam unterrichtet. Bei der Bildung grösserer Kurse können mehr als 6 Lektionen pro Woche bewilligt werden. In Ausnahmefällen können auch Intensivkurse mit anderem Fächerinhalt bewilligt werden.
 
@@ -119,7 +121,7 @@ beschliesst:
 
 ###### § 15 Einschulungsbegleitung
 
-<sup>1</sup> Schülerinnen und Schülern, die zu Beginn oder während der Schulzeit aus einem fremdsprachigen Land oder Gebiet einreisen und grosse schulische Bildungslücken haben, kann eine Einschulungsbegleitung als Zusatzangebot zum Intensivkurs gewährt werden.
+<sup>1</sup> Schülerinnen und Schülern, die nach Beginn der Primarschule oder später aus einem fremdsprachigen Land oder Gebiet einreisen und grosse schulische Bildungslücken haben, kann eine Einschulungsbegleitung als Zusatzangebot zum Intensivkurs gewährt werden. \*
 
 <sup>2</sup> Das Departement Bildung, Kultur und Sport kann als Einschulungsbegleitung pro Schülerin bzw. Schüler eine Lektion während 12 Schulwochen bewilligen.
 
@@ -212,7 +214,7 @@ beschliesst:
 - b) Bericht einer psychologischen oder medizinischen Fachstelle.
 - c) \* Individuelle Lernvereinbarung.
 
-<sup>3</sup> Für die Dauer eines Schulausschlusses gemäss § 38c lit. f und § 38d des Schulgesetzes vom 17. März 1981[^3] kann das Departement Bildung, Kultur und Sport auf Antrag der Schulpflege und Empfehlung des Inspektorats unterstützende Massnahmen im Einzelfall bis maximal 6 Lektionen pro Woche bewilligen. \*
+<sup>3</sup> Für die Dauer eines Schulausschlusses gemäss § 38c lit. f und § 38d des Schulgesetzes vom 17. März 1981[^2] kann das Departement Bildung, Kultur und Sport auf Antrag der Schulpflege und Empfehlung des Inspektorats unterstützende Massnahmen im Einzelfall bis maximal 6 Lektionen pro Woche bewilligen. \*
 
 ###### § 26a \* Berichterstattung
 
@@ -248,7 +250,7 @@ beschliesst:
 
 ###### § 35 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Kleinklassen (Kleinklassenverordnung) vom 15. März 1995[^4] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Kleinklassen (Kleinklassenverordnung) vom 15. März 1995[^3] wird aufgehoben.
 
 ###### § 36 Inkrafttreten
 
@@ -308,25 +310,53 @@ Pfirter
 | 25.11.2009 | 01.08.2010 | § 8 Abs. 3 | geändert | 2010 S. 73 |
 | 27.04.2011 | 01.08.2011 | § 8 Abs. 3 | geändert | 2011/3-22 |
 | 27.04.2011 | 01.08.2011 | § 9 Abs. 1 | geändert | 2011/3-22 |
+| 27.06.2012 | 01.08.2013 | Ingress | geändert | 2012/7-14 |
+| 27.06.2012 | 01.08.2013 | § 5 Abs. 1 | geändert | 2012/7-14 |
+| 27.06.2012 | 01.08.2013 | § 8 Abs. 1 | geändert | 2012/7-14 |
+| 27.06.2012 | 01.08.2013 | § 8 Abs. 1, lit. a) | aufgehoben | 2012/7-14 |
+| 27.06.2012 | 01.08.2013 | § 8 Abs. 1, lit. b) | aufgehoben | 2012/7-14 |
+| 27.06.2012 | 01.08.2013 | § 8 Abs. 1, lit. c) | aufgehoben | 2012/7-14 |
+| 27.06.2012 | 01.08.2013 | § 8 Abs. 1, lit. d) | aufgehoben | 2012/7-14 |
+| 27.06.2012 | 01.08.2013 | § 8 Abs. 1, lit. e) | aufgehoben | 2012/7-14 |
+| 27.06.2012 | 01.08.2013 | § 8 Abs. 3 | geändert | 2012/7-14 |
+| 27.06.2012 | 01.08.2013 | § 8 Abs. 4 | eingefügt | 2012/7-14 |
+| 27.06.2012 | 01.08.2013 | § 12 Abs. 1 | geändert | 2012/7-14 |
+| 27.06.2012 | 01.08.2013 | § 13 Abs. 1 | geändert | 2012/7-14 |
+| 27.06.2012 | 01.08.2013 | § 14 Abs. 1 | geändert | 2012/7-14 |
+| 27.06.2012 | 01.08.2013 | § 15 Abs. 1 | geändert | 2012/7-14 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 28.06.2000 | 01.10.2000 | Erstfassung | 2000 S. 112 |
+| Ingress | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
+| § 5 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | Titel 2. | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
+| § 8 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 8 Abs. 1, lit. a) | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
+| § 8 Abs. 1, lit. a) | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-14 |
 | § 8 Abs. 1, lit. b) | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
+| § 8 Abs. 1, lit. b) | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-14 |
 | § 8 Abs. 1, lit. c) | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
+| § 8 Abs. 1, lit. c) | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-14 |
+| § 8 Abs. 1, lit. d) | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-14 |
+| § 8 Abs. 1, lit. e) | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-14 |
 | § 8 Abs. 2 | 20.06.2006 | 01.01.2007 | aufgehoben | 2006 S. 137 |
 | § 8 Abs. 3 | 25.11.2009 | 01.08.2010 | geändert | 2010 S. 73 |
 | § 8 Abs. 3 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
+| § 8 Abs. 3 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
+| § 8 Abs. 4 | 27.06.2012 | 01.08.2013 | eingefügt | 2012/7-14 |
 | § 9 Abs. 1 | 27.04.2011 | 01.08.2011 | geändert | 2011/3-22 |
 | § 10 Abs. 1 | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | § 12 | 20.06.2006 | 01.01.2007 | totalrevidiert | 2006 S. 137 |
+| § 12 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 13 Abs. 1 | 11.03.2009 | 01.08.2010 | geändert | 2010 S. 41 |
+| § 13 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 13 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
+| § 14 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 14 Abs. 3 | 20.06.2006 | 01.01.2007 | eingefügt | 2006 S. 137 |
+| § 15 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-14 |
 | § 15 Abs. 3 | 19.06.2002 | 01.08.2002 | geändert | 2002 S. 193 |
 | § 16 Abs. 1 | 20.06.2006 | 01.01.2007 | geändert | 2006 S. 137 |
 | § 16 Abs. 3 | 19.06.2002 | 01.08.2002 | geändert | 2002 S. 193 |
@@ -351,6 +381,5 @@ Pfirter
 | § 34 | 19.08.2009 | 01.08.2010 | aufgehoben | 2010 S. 54 |
 
 [^1]: SAR 401.100
-[^2]: SAR 421.330
-[^3]: SAR 401.100
-[^4]: AGS 1995 S. 36
+[^2]: SAR 401.100
+[^3]: AGS 1995 S. 36
