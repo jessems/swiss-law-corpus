@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "412.11"
 title: "Loi sur l'enseignement et la formation des niveaux secondaire II et tertiaire et sur la formation continue"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/45385/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/45386/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8461"
 format: "pdf"
 ---
@@ -1830,6 +1830,17 @@ L'Etat peut participer également, sur la base de conventions intercantonales
 ou de conventions particulières, aux frais de formation des personnes
 domiciliées dans le Canton à l'extérieur de celui-ci.
 
+4
+
+En l'absence de convention applicable, il peut également participer aux frais
+de formation analogues à ceux prévus par l'alinéa 3 qui sont facturés aux
+personnes en formation pour des formations et des établissements
+reconnus.10)
+
+5
+
+Sous réserve de la législation sur les bourses, les autres frais de formation
+sont à la charge de la personne en formation.10)
 Formation
 continue
 
@@ -1842,9 +1853,9 @@ Subventions
 Art. 117 1 La participation de l'Etat à des mesures organisées par des tiers
 fait l'objet d'une subvention arrêtée par le Gouvernement.
 
-Décret du
-Parlement
+30
 
+412.11
 2
 
 La subvention ne peut excéder la moitié des frais pris en considération.
@@ -1853,12 +1864,12 @@ La subvention ne peut excéder la moitié des frais pris en considération.
 
 Les subventions perçues indûment sont sujettes à restitution.
 
+Décret du
+Parlement
+
 Art. 118 Le Parlement règle, par voie de décret, les modalités du
 financement de l'enseignement et de la formation des niveaux secondaire II et
 tertiaire, ainsi que de la formation continue, découlant de la présente loi.
-30
-
-412.11
 
 Fonds pour la
 formation
@@ -1906,21 +1917,21 @@ civil
 
 Art. 122 1 En cas de litige entre une personne en formation et un prestataire
 privé de la formation professionnelle, le juge civil est compétent.
+
+31
+
+412.11
 2
 
 Le Service de la formation des niveaux secondaire II et tertiaire procède
 préalablement à une tentative de conciliation.
+
 Dispositions
 pénales
 
 Art. 123 1 La poursuite pénale des infractions à la législation fédérale en
 matière de formation professionnelle et à la présente loi incombe aux
 autorités de la justice pénale.
-
-31
-
-412.11
-
 2
 
 Les personnes et autorités chargées d'appliquer la présente loi signalent
@@ -1956,6 +1967,10 @@ année, la première annuité intervenant le 1er août 2009.
 3. Le traitement des maîtres de l'Ecole des métiers de la santé et du social
 qui ne disposent pas des titres pédagogiques requis est réduit de 15 %
 jusqu'à l'obtention desdits titres.
+
+32
+
+412.11
 4. Sous réserve de changement de fonction ou de modification du taux
 d'activité, le salaire nominal acquis à l'entrée en vigueur de la présente loi
 est garanti. Le droit à l'adaptation au renchérissement est également
@@ -1967,11 +1982,6 @@ annuelles de traitement sur la base de l'ancien système est garanti.
 
 Le Gouvernement règle les autres problèmes de transition qui pourraient
 surgir suite à l'entrée en vigueur de la présente loi.
-
-32
-
-412.11
-
 Clause
 abrogatoire
 
@@ -2003,24 +2013,30 @@ REPUBLIQUE ET CANTON DU JURA
 Le président : François-Xavier Boillat
 Le secrétaire : Jean-Claude Montavon
 
+33
+
+412.11
+
 1)
-2)
-3)
-4)
-5)
-6)
-7)
-8)
-9)
 
 RS 412.10
 RS 412.101
+3)
 RS 413.11
+4)
 RSJU 101
+5)
 RSJU 175.1
+6)
 RSJU 173.110
+7)
 Texte inséré dans ledit arrêté
+8)
 RSJU 413.254
+9)
 1er janvier 2009
+10)
+Introduit par le ch. I de la loi du 12 décembre 2012, en vigueur depuis le 1er août 2013
+2)
 
-33
+34
