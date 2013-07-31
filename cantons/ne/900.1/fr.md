@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "900.1"
 title: "Loi sur la promotion de l'économie cantonale"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/62828/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62831/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11921"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur la promotion de l'économie cantonale
 
 Etat au
-31 mai 2005
+er
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -78,7 +79,8 @@ menacées de le perdre à la suite de réformes de structures, de fermeture ou
 de fusions d'entreprises.
 RLN VII 110
 1)
-Introduit par L du 22 juin 1998 (FO 998 No 49)
+o
+Introduit par L du 22 juin 1998 (FO 998 N 49)
 
 1
 
@@ -102,8 +104,7 @@ Dans les cas visés à l'article 2a, le soutien de l'Etat peut revêtir la forme
 prestations à fonds perdus. Le montant des contributions financières est fixé
 en fonction de l'importance du projet pour l'économie cantonale.
 Mesures relatives Art. 53) 1L'Etat peut acquérir la propriété de terrains ou se faire octroyer
-aux terrains et aux
-d'autres droits sur ceux-ci et prendre en charge totalement ou partiellement
+aux terrains et aux d'autres droits sur ceux-ci et prendre en charge totalement ou partiellement
 immeubles à
 usage industriel ou l'équipement de terrains.
 commercial
@@ -152,7 +153,9 @@ intégrée par ordinateur) et conclure un accord dans ce but.
 
 2
 
-Teneur selon L du 19 octobre 1982 et L du 22 juin 1998 (FO 1998 No 49)
+o
+
+Teneur selon L du 19 octobre 1982 et L du 22 juin 1998 (FO 1998 N 49)
 Teneur selon L du 19 octobre 1982
 Introduit par L du 10 octobre 1990 (RLN XV 307)
 
@@ -234,21 +237,27 @@ consultative
 
 Art. 810) 1Il est institué auprès du Conseil d'Etat une commission consultative
 nommée par lui au début de chaque législature. Elle est présidée par le chef
-du Département de l'économie. Pour le surplus, elle se constitue elle-même et
-organise librement ses travaux.
-
+du Département de l'économie et de l'action sociale. Pour le surplus, elle se
+constitue elle-même et organise librement ses travaux.
 5)
 
 Introduit par L du 10 octobre 1990 (RLN XV 307)
-Introduit par L du 22 juin 1998 (FO 1998 No 49)
+o
+Introduit par L du 22 juin 1998 (FO 1998 N 49)
 7)
-Teneur selon L du 22 juin 1998 (FO 1998 No 49)
+o
+Teneur selon L du 22 juin 1998 (FO 1998 N 49)
 8)
-Introduit par L du 22 juin 1998 (FO 1998 No 49)
+o
+Introduit par L du 22 juin 1998 (FO 1998 N 49)
 9)
-Introduit par L du 22 juin 1998 (FO 1998 No 49)
+o
+Introduit par L du 22 juin 1998 (FO 1998 N 49)
 10)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+La désignation du département a été adaptée en application de l'article 2 de la L portant
+modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
+er
+25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
 6)
 
 3
@@ -330,11 +339,14 @@ circonstances le justifient et le permettent.
 11)
 
 Teneur selon L du 3 février 1981 avec effet au 12 août 1981 (RLN VIII 26) et L du 22 mai
-1996 (FO 1996 No 39) avec effet au 1er janvier 1996
+o
+er
+1996 (FO 1996 N 39) avec effet au 1 janvier 1996
 12)
 RLN I 789
 13)
-Teneur selon L du 22 juin 1998 (FO 1998 No 49)
+o
+Teneur selon L du 22 juin 1998 (FO 1998 N 49)
 
 4
 
