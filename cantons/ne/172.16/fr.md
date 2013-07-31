@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "172.16"
 title: "Arrêté adoptant le plan comptable à l'usage des écoles secondaires"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59342/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59343/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11229"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ adoptant le plan comptable
 à l'usage des écoles secondaires
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -39,8 +40,8 @@ dispositions du plan comptable au plus tard lors de l'établissement du budget
 de l'année civile 1992.
 Art. 3 L'arrêté concernant le plan comptable à l'usage des écoles
 secondaires du canton de Neuchâtel, du 8 avril 1975, est abrogé.
-Art. 43) 1Le Département de l'éducation, de la culture et des sports est chargé
-de l'exécution du présent arrêté qui entre en vigueur immédiatement.
+Art. 43) 1Le Département de l'éducation et de la famille est chargé de
+l'exécution du présent arrêté qui entre en vigueur immédiatement.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -52,6 +53,9 @@ RSN 410.10
 2)
 RSN 171.1
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
