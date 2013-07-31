@@ -3,51 +3,47 @@ jurisdiction: "NE"
 number: "152.100.0"
 title: "Arrêté fixant les attributions et l'organisation des départements et de la chancellerie d'Etat"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/60449/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60450/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11437"
 format: "pdf"
 ---
 
 152.100.0
-25
-mai
-2005
+26
+juillet
+2013
 
 Arrêté
 fixant les attributions et l'organisation des départements
-et de la chancellerie d'Etat1)
+et de la chancellerie d'Etat
 
 Etat au
-28 mai 2013
+er
+1 août 2013
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-22 mars 19832);
-sur la proposition de sa présidente,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
+(LCE), du 22 mars 19831);
+sur la proposition de son président,
 arrête:
 
-Dispositions
-générales
-1. Départements
-et chancellerie
+CHAPITRE PREMIER
+Dispositions générales
+Départements et
+chancellerie d'Etat
 
-Article premier
-
-1
-
-L'administration cantonale est divisée en cinq départements:
-
-1. le Département de la justice, de la sécurité et des finances (DJSF);
-2. le Département de la santé et des affaires sociales (DSAS);
-3. le Département de la gestion du territoire (DGT);
-4. le Département de l'économie (DEC);
-5. le Département de l'éducation, de la culture et des sports (DECS).
+Article premier L'administration cantonale est divisée en cinq départements:
+a) le Département des finances et de la santé (DFS);
+b) le Département de la justice, de la sécurité et de la culture (DJSC);
+c) le Département de l'éducation et de la famille (DEF);
+d) le Département du développement territorial et de l'environnement (DDTE);
+e) le Département de l'économie et de l'action sociale (DEAS).
 2
 
 Elle comprend en outre la chancellerie d'Etat.
 
-2. Direction
+Direction
 
 Art. 2
 
@@ -57,18 +53,18 @@ Chaque département est dirigé par un membre du Conseil d'Etat.
 
 2
 
-La chancellerie est dirigée par la chancelière ou le chancelier d'Etat.
+La chancellerie d'Etat est dirigée par la chancelière ou le chancelier d'Etat.
 
-3. Organisation
+Organisation
 
 Art. 3
 
 1
 
-Les départements et la chancellerie disposent:
+Les départements et la chancellerie d'Etat disposent:
 
-a) d'un secrétariat chargé des tâches de coordination, de planification, de
-conseil et d'information;
+a) d'un secrétariat général chargé des tâches de coordination, de planification,
+de conseil et d'information;
 b) des services nécessaires à l'exécution de leurs tâches;
 c) des établissements, institutions et autres organismes qui leur sont
 rattachés.
@@ -76,128 +72,338 @@ rattachés.
 
 Les services peuvent se subdiviser en offices ou autres unités administratives.
 
-Tâches générales Art. 43) Le Département de la justice, de la sécurité et des finances (DJSF)
-des départements assume les tâches dévolues à l'Etat dans les domaines de la justice, de la
-1. Département de
-la justice, de la police, de la sécurité civile et militaire, de l'exécution des peines, des finances,
-sécurité et des des contributions publiques, des services juridiques, de la gestion du
-finances
-personnel, de l'organisation, de l'informatique, de la politique familiale et de
+CHAPITRE 2
+Tâches générales
+Département des
+finances et de la
+santé
 
-l'égalité, ainsi qu'en matière de communes, de caisse de pensions et de
-relations entre les Eglises et l'Etat.
+Art. 4 Le Département des finances et de la santé (DFS) assume les tâches
+dévolues à l’Etat dans les domaines des finances, des contributions publiques,
+de la santé publique, des communes, des relations entre les Eglises et l'Etat,
 
-1)
-
-A suspendu provisoirement par A du 28 mai 2013 (RSN 152.100.3; FO 2013 N° 22) avec
-effet immédiat
 o
-FO 2005 N 40
-2)
+
+FO 2013 N 31
+1)
 RSN 152.100
-3)
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 
 1
 
 152.100.0
-2. Département de Art. 54) Le Département de la santé et des affaires sociales (DSAS) assume
-la santé et des les tâches dévolues à l’Etat dans les domaines de la santé publique, de l’action
-affaires sociales
+ainsi qu'en matière de bâtiments et de logement, d'organisation et
+d'informatique.
+Département de la
+justice, de la
+sécurité et de la
+culture
 
-sociale, de l’assurance-maladie, des mineurs et des tutelles, ainsi que dans
-celui relatif aux établissements spécialisés.
+Art. 5 Le Département de la justice, de la sécurité et de la culture (DJSC)
+assume les tâches dévolues à l'Etat dans les domaines de la justice, de la
+police, de la sécurité civile et militaire, de l'exécution des peines, des
+poursuites et faillites, de la culture et du sport, ainsi qu'en matière de services
+juridiques, de ressources humaines et de caisse de pensions.
 
-3. Département de Art. 65) Le Département de la gestion du territoire (DGT) assume les tâches
-la gestion du
-dévolues à l’Etat dans les domaines du développement durable, des transports
-territoire
+Département de
+Art. 6 Le Département de l'éducation et de la famille (DEF) assume les
+l'éducation et de la tâches dévolues à l'Etat dans les domaines de l'éducation et de la formation,
+famille
 
-et communications, des travaux publics, de l’énergie, de l’aménagement du
-territoire, de la protection de l’environnement, de la nature, des forêts, de la
-faune, ainsi que dans ceux relatifs au cadastre, au registre foncier, aux
-bâtiments et au logement.
+de la protection de l'adulte et de l'enfant, de l'accueil extrafamilial, ainsi qu'en
+matière de politique familiale et d'égalité.
 
-4. Département de Art. 76) Le Département de l’économie (DEC) assume les tâches dévolues à
-l'économie
-l’Etat dans le domaine du développement et de la promotion de l’économie et
+Département du
+développement
+territorial et de
+l'environnement
 
-du tourisme, de la politique régionale et des affaires extérieures, de la
-statistique, de l’emploi et de la lutte contre le chômage, de l’intégration
-professionnelle, des migrations, de l’intégration des étrangers et de la
-prévention du racisme, de la police du commerce et des établissements
-publics, de la protection des travailleurs, des assurances sociales fédérales
-AVS, AI, et APG, des allocations familiales, ainsi que dans ceux relatifs à
-l’agriculture, à la viticulture, à l’approvisionnement économique, à la
-consommation, aux affaires vétérinaires, aux poursuites et faillites et au
-registre du commerce.
-5. Département de Art. 8 Le Département de l'éducation, de la culture et des sports (DECS)
-l'éducation, de assume les tâches dévolues à l'Etat dans les domaines de la formation, de la
-la culture et des
-culture et des sports.
-sports
-Tâches générales
-de la chancellerie
-d'Etat
+Art. 7 Le Département du développement territorial et de l'environnement
+(DDTE) assume les tâches dévolues à l’Etat dans les domaines de
+l’aménagement du territoire, des travaux publics, des transports et
+communications, de l’énergie, de l'agriculture, de la viticulture, du
+développement durable, de la protection de l’environnement, de la nature, des
+forêts, de la faune, de l'approvisionnement économique, ainsi qu'en matière de
+consommation, d'affaires vétérinaires, de cadastre et de registre foncier.
 
-Art. 97) 1La chancellerie d'Etat remplit les fonctions de secrétariat du Grand
-Conseil et du Conseil d'Etat.
+Département de
+l'économie et de
+l'action sociale
+
+Art. 8 Le Département de l’économie et de l'action sociale (DEAS) assume
+les tâches dévolues à l’Etat dans les domaines du développement et de la
+promotion de l’économie et du tourisme, du registre du commerce, de la
+politique régionale, de la statistique, de l’emploi et de la lutte contre le
+chômage, de l’intégration professionnelle, des migrations, de l’intégration des
+étrangers et de la prévention du racisme, de la protection des travailleurs, des
+assurances sociales fédérales AVS, AI et APG, des allocations familiales, ainsi
+qu'en matière d'action sociale et d'assurance-maladie.
+
+Chancellerie d'Etat Art. 9
+
+1
+
+La chancellerie d'Etat remplit les fonctions de secrétariat du Conseil
+
+d'Etat.
 2
 
-Elle assume les tâches dévolues à l'Etat dans le domaine des droits
-politiques, des publications officielles et de l'information.
-3
-
-Abrogé
-
+Elle assume les tâches dévolues à l'Etat dans les domaines des droits
+politiques, des affaires extérieures, des publications officielles, de l'information,
+des achats, de la logistique et des imprimés.
 Règlements
 particuliers
 
-Art. 10 L'organisation de chaque département et de la chancellerie fait l'objet
-de règlements particuliers.
-Art. 118)
+Art. 10 L'organisation de chaque département et de la chancellerie d'Etat fait
+l'objet de règlements particuliers.
 
-Abrogation
+CHAPITRE 3
+Dispositions finales
+Abrogation du droit Art. 11
+en vigueur
 
-Art. 12 L'arrêté fixant les attributions et l'organisation des départements et de
-la chancellerie, du 13 mai 19979), est abrogé.
+Les actes du Conseil d'Etat suivants sont abrogés:
 
-Entrée en vigueur
-
-Art. 13
-
-4)
-5)
-6)
-7)
-8)
-9)
+a) arrêté fixant les attributions et l'organisation des départements et de la
+chancellerie d'Etat, du 25 mai 20052) (RSN 152.100.0);
+b) arrêté fixant provisoirement les attributions et l'organisation
+départements et de la chancellerie d'Etat, du 28 mai 20133);
+2)
 
 2
 
-1
+FO 2005 N° 40
 
-Le présent arrêté entre en vigueur le 31 mai 2005.
-
-Teneur selon A du 6 juin 2005 (FO 2005 N° 43) et A du 22 décembre 2008 (FO 2008 N° 58)
-Teneur selon A du 22 décembre 2008 (F0 2008 N° 58)
-Teneur selon A du 6 juin 2005 (FO 2005 N° 43) et A du 22 décembre 2008 (F0 2008 N° 58)
-Teneur selon A du 20 avril 2011 (F0 2011 N° 17) avec effet immédiat
-er
-Abrogé par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-FO 1997 N° 36
+des
 
 152.100.0
+c) arrêté portant adaptation provisoire de la réglementation cantonale à l'arrêté
+fixant provisoirement les attributions et l'organisation des départements et
+de la chancellerie d'Etat, du 28 mai 20134);
+d) arrêté complémentaire portant adaptation provisoire de la réglementation
+cantonale à l'arrêté fixant provisoirement les attributions et l'organisation
+des départements et de la chancellerie d'Etat, du 17 juin 20135);
+e) règlement d'organisation du Département de la justice, de la sécurité et des
+finances, du 20 février 20066) (RSN 152.100.01);
+f) arrêté instituant le Département de la justice, de la sécurité et des finances
+comme autorité cantonale de surveillance du contrôle des habitants, du 25
+mai 20057) (RSN 152.100.010);
+g) arrêté instituant le Département de la justice, de la sécurité et des finances
+comme autorité cantonale de surveillance de l'état civil, du 25 mai 20058)
+(RSN 152.100.011);
+h) règlement d'organisation du Département de la santé et des affaires
+sociales, du 24 mars 20109) (RSN 152.100.02);
+i) règlement d'organisation du Département de la gestion du territoire, du 8
+mars 200610) (RSN 152.100.03);
+j) arrêté instituant le Département de la gestion du territoire comme autorité
+cantonale de surveillance en matière d'exécution de la législation fédérale
+sur le droit foncier rural, du 25 mai 200511) (RSN 152.100.030);
+k) arrêté instituant le Département de la gestion du territoire comme autorité
+cantonale de surveillance du registre foncier, du 25 mai 200512) (RSN
+152.100.031);
+l) règlement d'organisation du Département de l'économie, du 10 décembre
+200713) (RSN 152.100.04);
+m) arrêté instituant le Département de l'économie comme autorité cantonale
+inférieure de surveillance des offices des poursuites et des faillites, du 25
+mai 200514) (RSN 152.100.040);
+n) arrêté instituant le Département de l'économie comme autorité cantonale de
+surveillance du registre du commerce, du 25 mai 200515) (RSN
+152.100.041);
+o) règlement d'organisation du Département de l'éducation, de la culture et
+des sports, du 18 octobre 200616) (RSN 152.100.05);
+
+3)
+
+FO 2013 N° 22
+FO 2013 N° 22
+5)
+FO 2013 N° 25
+6)
+FO 2006 N° 15
+7)
+FO 2005 N° 40
+8)
+FO 2005 N° 40
+9)
+FO 2010 N° 12
+10)
+FO 2006 N° 19
+11)
+FO 2005 N° 40
+12)
+FO 2005 N° 40
+13)
+FO 2007 N° 96
+14)
+FO 2005 N° 40
+15)
+FO 2005 N° 40
+16)
+FO 2006 N° 80
+4)
+
+3
+
+152.100.0
+p) règlement d'organisation de la chancellerie d'Etat, du 14 février 2007 17)
+(RSN 152.100.06).
+Adaptation du droit Art. 12
+en vigueur
+
+1
+
+Entrée en vigueur
+
+1
+
+Le service juridique de l'Etat est chargé d'adapter, sans procédure
+formelle, les actes du Conseil d'Etat figurant au Recueil systématique de la
+législation neuchâteloise (RSN) à la nouvelle dénomination des départements
+et à leurs nouvelles attributions.
+Art. 13
+
+Le présent arrêté entre en vigueur le 1er août 2013.
+
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-ANNEXE10)
 
-10)
+17)
 
-er
+4
 
-Abrogée par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+FO 2007 N° 14
 
-3
+152.100.0
+ANNEXE
+NOUVELLE STRUCTURE DE L'ADMINISTRATION CANTONALE
+DÈS LE 1ER AOÛT 2013
+Composition des départements et de la chancellerie d'Etat
+Département des finances et de la santé (DFS)
+Secrétariat général
+Office d'organisation
+Service financier
+Office du contentieux général
+Service des contributions
+Office de taxation des personnes physiques
+Office de taxation des personnes physiques indépendantes
+Office de taxation des personnes morales et de révision
+Office de contrôle et des tâches spéciales
+Office des impôts immobiliers et de succession
+Office de l'impôt anticipé
+Office de l'impôt à la source
+Office de perception
+Service de la santé publique
+Office de la surveillance, de la prévention des maladies et de la promotion de la santé
+Office des prestataires ambulatoires
+Office des hôpitaux et des institutions psychiatriques
+Office du maintien à domicile et de l'hébergement
+Service des bâtiments
+Office du logement
+Service informatique de l'Entité neuchâteloise
+Service des communes
+
+Département de la justice, de la sécurité et de la culture (DJSC)
+Secrétariat général
+Service de la justice
+Office cantonal de la population
+Service pénitentiaire
+Office d'application des peines et mesures
+Etablissement d'exécution des peines de Bellevue
+Etablissements pénitentiaires des Montagnes neuchâteloises
+Service de probation
+Service des institutions pour adultes et mineurs
+Service des poursuites et faillites
+Office des poursuites
+Office des faillites
+Police neuchâteloise
+Service de la sécurité civile et militaire
+Service des affaires culturelles
+Office du patrimoine et de l'archéologie
+Office des archives de l'Etat
+Service des sports
+
+5
+
+152.100.0
+Service des ressources humaines
+Service juridique
+
+Département de l'éducation et de la famille (DEF)
+Secrétariat général
+Caisse de remplacement
+Centre d'accompagnement et de prévention pour les professionnels des établissements
+scolaires (CAPPES)
+Office de la politique familiale et de l'égalité
+Service de l'enseignement obligatoire
+Office de la pédagogie et de la scolarité
+Office de l'informatique scolaire et de l'organisation
+Office de l'enseignement spécialisé
+Service des formations postobligatoires et de l'orientation
+Office des lycées
+Office des apprentissages
+Office des hautes écoles et de la recherche
+Office de l'insertion des jeunes de moins de 30 ans en formation professionnelle
+Office cantonal de l'orientation scolaire et professionnelle
+Service de la protection de l'adulte et de la jeunesse
+Office de protection de l'enfant de Neuchâtel
+Office de protection de l'enfant de La Chaux-de-Fonds
+Office de protection de l'adulte de Neuchâtel
+Office de protection de l'adulte de La Chaux-de-Fonds
+Office de l'accueil extrafamilial
+
+Département du développement territorial et de l'environnement (DDTE)
+Secrétariat général
+Service de l'aménagement du territoire
+Service des transports
+Service des ponts et chaussées
+Office des ressources générales
+Office des routes cantonales
+Office de l'entretien
+Service de l'énergie et de l'environnement
+Service de la faune, des forêts et de la nature
+Service de l'agriculture
+Office de l'approvisionnement économique du pays
+Office des améliorations foncières
+Office de l'équipement agricole
+Evologia
+Office des paiements directs
+Office phytosanitaire
+Office des vins et des produits du terroir
+Station viticole et encavage de l'Etat
+Service de la consommation et des affaires vétérinaires
+Service de la géomatique et du registre foncier
+Office du registre foncier du Littoral et du Val-de-Travers
+Office du registre foncier des Montagnes et du Val-de-Ruz
+
+6
+
+152.100.0
+Département de l'économie et de l'action sociale (DEAS)
+Secrétariat général
+Office de conciliation en matière du travail
+Service de l'économie
+Office de promotion économique
+Office du registre du commerce
+Service de l'emploi
+Office de logistique des mesures du marché du travail
+Office des emplois temporaires
+Office régional de placement neuchâtelois
+Office de contrôle
+Office de l'inspection du travail
+Office juridique et de surveillance
+Service des migrations
+Office du séjour et de l'établissement
+Office de la main-d'œuvre
+Office de l'asile en premier accueil
+Office de l'asile en second accueil
+Direction juridique
+Service de la cohésion multiculturelle
+Service de l'action sociale
+Office de l'aide sociale
+Office de recouvrement et d'avances des contributions d'entretien
+Office des bourses
+Office cantonal de l'assurance-maladie
+Service de statistique
+
+7
