@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "171.15"
 title: "Règlement sur les finances et la comptabilité des communes"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/56736/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56737/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10746"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 sur les finances et la comptabilité des communes (RFC)
 
 Etat au
-28 mai 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les communes, du 21 décembre 19641) (Lcom), et notamment les
@@ -47,7 +48,7 @@ Art. 2 Les finances des communes sont gérées conformément aux principes:
 2
 
 Le département chargé de veiller à la gestion financière des communes est le
-Département de la santé et des affaires sociales (ci-après: le département).
+Département des finances et de la santé (ci-après: le département).
 
 a) de la légalité;
 b) de l'équilibre budgétaire;
@@ -71,7 +72,6 @@ des moyens
 
 Art. 5 Les dépenses à engager doivent être nécessaires, supportables et
 effectuées selon un ordre prioritaire.
-
 RLN XVI 37
 1)
 RSN 171.1
@@ -81,8 +81,11 @@ RSN 601.10
 RSN 601
 4)
 o
-Teneur selon A du 4 septembre 1996 (FO 1996 N 66), A du 24 mai 2006 (FO 2006 N° 39) et
-A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat
+Teneur selon A du 4 septembre 1996 (FO 1996 N 66). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 
 1
 
@@ -246,7 +249,9 @@ Art. 275) 1Un budget de fonctionnement présentant un déficit supérieur à la
 limite fixée à l'article 26 ci-devant, peut être refusé par le département.
 5)
 
-Teneur selon A du 4 septembre 1996 (FO 1996 No 66)
+o
+
+Teneur selon A du 4 septembre 1996 (FO 1996 N 66)
 
 3
 
@@ -327,7 +332,8 @@ b) prêts et participations permanentes;
 er
 
 Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 janvier 2001
-Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 er janvier 2001
+er
+Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 janvier 2001
 
 171.15
 c) subventions aux investissements;
@@ -400,7 +406,8 @@ mentionnées en annexe du bilan.
 er
 
 Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 janvier 2001
-Teneur selon A du 31 janvier 1994 (FO 1994 No 10)
+o
+Teneur selon A du 31 janvier 1994 (FO 1994 N 10)
 10)
 o
 Teneur selon A du 31 janvier 1994 (FO 1994 N 10)
@@ -669,7 +676,9 @@ de 1971.
 
 8
 
-Introduit par A du 22 juin 2005 (FO 2005 No 48)
+o
+
+Introduit par A du 22 juin 2005 (FO 2005 N 48)
 
 171.15
 Amortissements
@@ -845,7 +854,9 @@ commune.
 
 10
 
-Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1er janvier 2001
+er
+
+Teneur selon A du 31 mai 2000 (FO 2000 N° 42) avec effet au 1 janvier 2001
 
 171.15
 Placements
@@ -952,7 +963,8 @@ les
 taux
 
 Teneur selon A du 14 février 2001 (FO 2001 N° 14)
-Teneur selon A du 4 septembre 1996 (FO 1996 No 66)
+o
+Teneur selon A du 4 septembre 1996 (FO 1996 N 66)
 
 11
 
@@ -973,11 +985,10 @@ Art. 82 Le crédit budgétaire est une autorisation annuelle de dépense, d'un
 montant déterminé dans le compte de fonctionnement, qui doit reposer sur une
 loi ou une disposition réglementaire.
 
-Dépassement d'un Art. 83
-crédit budgétaire
+Dépassement d'un Art. 83 Les dépassements relativement
+crédit budgétaire doivent être justifiés dans les comptes.
 
-Les dépassements relativement importants de crédits budgétaires
-doivent être justifiés dans les comptes.
+importants de crédits budgétaires
 
 CHAPITRE 4
 Dispositions finales
@@ -1014,10 +1025,10 @@ Disposition transitoire à la modification du 13 juin 2012 (art. 63)25)
 La valeur résiduelle au bilan des installations dans les secteurs de l'eau, du
 gaz, de l'électricité et du chauffage à distance qui ont fait l'objet de crédits
 adoptés par les communes depuis le 1er janvier 2007 doit être amortie selon
-les nouveaux taux d'amortissement applicables dès le 1 er janvier 2012.
+les nouveaux taux d'amortissement applicables dès le 1er janvier 2012.
 2
 
-Les taux d’amortissement des crédits adoptés par les communes avant le 1 er
+Les taux d’amortissement des crédits adoptés par les communes avant le 1er
 janvier 2007 dans les secteurs de l'eau, du gaz, de l'électricité et du chauffage
 à distance demeurent inchangés.
 20)
@@ -1053,7 +1064,7 @@ Emploi économe des moyens .....................................................
 Emploi judicieux des moyens ...........................................................
 Paiement par l'utilisateur ..................................................................
 Rémunération des avantages économiques ....................................
-Non-affectation des impôts principaux ..............................................
+Non-affectation des impôts principaux .............................................
 Comptabilité .....................................................................................
 Types de crédits ...............................................................................
 
@@ -1139,7 +1150,7 @@ Découvert .....................................................................
 Passif ...............................................................................................
 Engagements ...................................................................................
 Engagements envers les financements spéciaux .............................
-Fortune nette ....................................................................................
+Fortune nette ...................................................................................
 Engagements conditionnels .............................................................
 
 34
