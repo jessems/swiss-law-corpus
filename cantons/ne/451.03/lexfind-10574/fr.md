@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.03"
 title: "Règlement du fonds pour l'encouragement des activités culturelles et artistiques"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/56163/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56165/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10574"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ du fonds pour l'encouragement des activités culturelles et
 artistiques
 
 Etat au
-28 mai 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi portant suppression de divers fonds appartenant à l'Etat, du 22 mai
@@ -49,7 +50,7 @@ présentées pour des créations, des actions et des manifestations culturelles
 ponctuelles ou pour l'organisation de manifestations ayant un caractère unique
 ou dont l'inscription budgétaire n'a pu être prévue, doivent être déposées au
 service des affaires culturelles du Département de la justice, de la sécurité et
-des finances (ci-après: le département) avant la date à laquelle l'événement a
+de la culture (ci-après: le département) avant la date à laquelle l'événement a
 lieu.
 
 Requête
@@ -69,12 +70,15 @@ o
 
 FO 1996 N 63
 1)
-FO 1996 No 39
+o
+FO 1996 N 39
 2)
 RSN 451.01
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013
-N° 22) avec effet immédiat
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -270,21 +274,18 @@ janvier 19869).
 Entrée en vigueur
 et publication
 
-Art. 16 Le présent règlement entre en vigueur avec effet au 1 er janvier 1996.
+Art. 16 Le présent règlement entre en vigueur avec effet au 1er janvier 1996.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
 Exécution
 
-Art. 1710) Le Département de l'éducation, de la culture et des sports est
-chargé de l'application du présent règlement.
+Art. 17 Le département est chargé de l'application du présent règlement.
 
 8)
-
-RLN XI 246
-RLN XI 297
-10)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 9)
 
 4
+
+RLN XI 246
+RLN XI 297
