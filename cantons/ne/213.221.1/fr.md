@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "213.221.1"
 title: "Arrêté concernant le recouvrement et l'avance des contributions d'entretien"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/62506/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62508/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11815"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des contributions d'entretien (ARACE)
 
 Etat au
 er
-1 janvier 2009
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le recouvrement et l'avance des contributions d'entretien (LRACE),
@@ -79,7 +79,9 @@ renseigner
 Art. 4 1Le requérant est tenu de fournir toutes pièces utiles, notamment son
 dernier bordereau d'impôt direct ou un certificat de salaire.
 
-FO 1998 No 43
+o
+
+FO 1998 N 43
 1)
 RSN 213.221
 
@@ -100,12 +102,10 @@ avances
 Art. 52) Les avances sont en principe accordées pour les contributions
 d'entretien dues dès le mois au cours duquel la demande est déposée.
 
-Limites de revenus Art. 63) 1Le montant des avances correspond à la somme fixée par la
+Limites de revenus Art. 63) 1Le montant des avances correspond à la somme fixée par la décision
 et montant des
-décision judiciaire, mais au maximum à 450 francs par mois et par contribution,
+judiciaire, mais au maximum à 450 francs par mois et par contribution, lorsque:
 avances
-
-lorsque:
 
 a) le revenu annuel effectif du requérant, tel qu’il ressort du chiffre 6.13
 (colonne revenu) de la déclaration fiscale courante, ne dépasse pas, s’il est
@@ -121,12 +121,12 @@ Le montant des avances correspond à la somme fixée par la décision
 judiciaire, mais au maximum à 200 francs par mois et par contribution, lorsque:
 a) le revenu annuel effectif du requérant, tel qu’il ressort du chiffre 6.13
 (colonne revenu) de la déclaration fiscale courante, ne dépasse pas s’il est
-seul 37.300 francs, ce montant étant augmenté de 8000 francs par enfant à
+seul 37.300 francs, ce montant étant augmenté de 8.000 francs par enfant à
 charge;
 b) le revenu annuel effectif, tel qu’il ressort du chiffre 6.13 (colonne revenu) de
 la déclaration fiscale courante, cumulé à celui de la personne avec laquelle
 il fait ménage commun, ne dépasse pas 53.000 francs, ce montant étant
-augmenté de 8000 francs par enfant à charge.
+augmenté de 8.000 francs par enfant à charge.
 3
 
 Le revenu effectif comprend, dans leur intégralité, toutes les rentes issues des
@@ -149,7 +149,8 @@ l'équivalent d'une rente simple d'orphelin minimale complète.
 Limites de fortune
 
 Art. 74) Des avances ne sont accordées que lorsque:
-
+a) la fortune effective du requérant, telle qu'elle ressort du chiffre 6.13 (colonne
+fortune) de la déclaration fiscale courante, ne dépasse pas 55.000 francs.
 2)
 3)
 
@@ -163,9 +164,7 @@ N° 97) et A du 8 décembre 2008 (FO 2008 N° 56)
 Teneur selon A du 28 novembre 2007 (FO 2007 N° 91), A du 19 décembre 2007 (FO 2007
 N° 97) et A du 8 décembre 2008 (FO 2008 N° 56)
 
-213.221.1
-a) la fortune effective du requérant, telle qu'elle ressort du chiffre 6.13 (colonne
-fortune) de la déclaration fiscale courante, ne dépasse pas 55.000 francs.
+152.510
 Ce montant est doublé lorsque la fortune est représentée en tout ou partie
 par des biens immobiliers habités par le requérant ou des biens
 commerciaux exploités par lui et constituant une source de ses revenus;
@@ -240,35 +239,37 @@ vigueur jusqu'à leur échéance.
 
 L'octroi d'avances en application du nouveau droit n'est examiné que sur
 demande expresse.
-
-5)
-6)
-7)
-
-Teneur selon A du 8 mars 1999 (FO 1999 N° 20)
-Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
-Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
-
-3
-
-213.221.1
 Abrogation
 
 Art. 14 L'arrêté concernant le recouvrement et l'avance des contributions
 d'entretien, du 11 décembre 19968), est abrogé.
+5)
+6)
+7)
+8)
 
+Teneur selon A du 8 mars 1999 (FO 1999 N° 20)
+Teneur selon A du 28 novembre 2007 (FO 2007 N° 91)
+Teneur selon A du 19 décembre 2007 (FO 2007 N° 97)
+o
+FO 1996 N 95
+
+3
+
+213.221.1
 Exécution,
 publication, entrée
 en vigueur
 
-Art. 159) Le Département de la santé et des affaires sociales est chargé de
+Art. 159) Le Département de l'économie et de l'action sociale est chargé de
 l'exécution du présent arrêté, qui entre en vigueur le 1er juillet 1998, sera publié
 dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-8)
 9)
 
 4
 
-FO 1996 No 95
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
