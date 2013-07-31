@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.25"
 title: "Décret concernant l'encouragement de la construction de logements"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/54990/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226253/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10344"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant l'encouragement
 de la construction de logements
 
 Etat au
-er
-1 janvier 2011
+1er août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -35,19 +34,15 @@ sentir.
 2
 
 La participation de l'Etat est couverte par la voie de crédits extraordinaires.
-1
 
-Art. 2 Le Conseil d'Etat répartit les immeubles à construire selon les besoins
+Art. 2 1Le Conseil d'Etat répartit les immeubles à construire selon les besoins
 des différentes communes qui souffrent d'une pénurie de logements.
 2
 
 Seules sont prises en considération les demandes des communes mettant à
 la disposition des constructeurs des terrains à un prix ne dépassant pas 4
-2
-francs le m .
-1
-
-Art. 3 Les travaux de construction sont confiés à forfait à la personne ou au
+francs le m2.
+Art. 3 1Les travaux de construction sont confiés à forfait à la personne ou au
 groupement qui fera les offres les plus avantageuses lors d'un concours
 organisé par le Conseil d'Etat et ouvert à tous, sans acception de domicile.
 2
@@ -71,16 +66,14 @@ Le Conseil d'Etat fixe ensuite:
 a) le montant des loyers;
 
 RLN IV 33
-1)
-Teneur selon D du 21 mars 1972
+1) Teneur selon D du 21 mars 1972
 
 1
 
 841.25
 b) le rendement des futurs immeubles, lequel correspond en principe au total
 représenté par l'intérêt des fonds investis, les charges courantes et les frais
-d'entretien évalués forfaitairement et par un amortissement du prêt de
-l'Etat.
+d'entretien évalués forfaitairement et par un amortissement du prêt de l'Etat.
 2
 
 Si le montant total des loyers ne permet pas d'atteindre le rendement ainsi
@@ -99,7 +92,7 @@ adressent leur demande de prêt à la commune.
 2
 
 Cette requête est transmise par la commune avec son préavis au
-Département de la gestion du territoire (ci-après: le département), qui décide
+Département des finances et de la santé (ci-après: le département), qui décide
 de l'aide de l'Etat.
 3
 
@@ -136,8 +129,10 @@ par la commune.
 
 2
 
-Teneur selon D du 21 mars 1972 et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
-mai 2005
+Teneur selon D du 21 mars 1972. Dans tout le texte, la désignation du département a été
+adaptée en application de l'article 2 de la L portant modification de la loi sur l'organisation du
+Conseil d'Etat et de l'administration cantonale, du 25 juin 2013 (FO 2013 N° 27), avec effet
+au 1er août 2013.
 
 841.25
 3
@@ -163,12 +158,7 @@ par la commune et son montant est restitué à l'Etat sans que, pour autant, le
 revenu des locataires et le loyer puissent dépasser les montants fixés par le
 Conseil d'Etat, cela pendant un délai de 25 ans à compter de la conclusion du
 contrat.
-3)
-
-1
-
-Art. 8
-Les travaux devront débuter dans le délai fixé par le département,
+Art. 83) 1Les travaux devront débuter dans le délai fixé par le département,
 qui pourra disposer des crédits au cas où ce délai ne serait pas respecté.
 2
 
@@ -179,11 +169,9 @@ b) la surveillance et l'observation des conditions auxquelles est subordonné
 l'octroi d'un prêt.
 
 B. Participation à l'action fédérale
-Art. 94) 1L'Etat de Neuchâtel prend part, dans les limites prévues par le
-présent décret, à l'action d'encouragement à la construction de logements
-5)
-instituée par la loi fédérale du 19 mars 1965 et par ses dispositions
-d'exécution.
+Art. 9 1L'Etat de Neuchâtel prend part, dans les limites prévues par le présent
+décret, à l'action d'encouragement à la construction de logements instituée par
+la loi fédérale du 19 mars 19654) et par ses dispositions d'exécution.
 2
 
 Les dépenses résultant de cette participation sont couvertes par les recettes
@@ -191,10 +179,8 @@ courantes.
 3
 
 Une rubrique nouvelle est ouverte à cet effet au budget de l'Etat, chapitre du
-département de la gestion du territoire.
-1
-
-Art. 10 L'aide cantonale consiste dans le versement d'apports annuels à
+département.
+Art. 10 1L'aide cantonale consiste dans le versement d'apports annuels à
 l'intérêt du capital engagé, jusqu'à concurrence du 1% des investissements
 nécessaires à la construction d'appartements d'une ou de deux pièces pour
 personnes âgées ou d'appartements pour invalides, coût du terrain compris.
@@ -202,17 +188,12 @@ personnes âgées ou d'appartements pour invalides, coût du terrain compris.
 
 L'aide cantonale ne peut être allouée que pour une durée maximum de vingt
 ans.
-1
+Art. 11 1L'aide cantonale est subordonnée à la condition que la Confédération
+et la commune fournissent chacune une prestation égale.
 
-Art. 11 L'aide cantonale est subordonnée à la condition que
-Confédération et la commune fournissent chacune une prestation égale.
 3)
 4)
-5)
 
-la
-
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 RS 842
 
@@ -229,9 +210,7 @@ sans que pour autant l'aide cantonale soit diminuée.
 L'aide cantonale est refusée lorsque le projet présenté est d'un coût supérieur
 au coût de la construction dans la région ou lorsque sa réalisation risquerait de
 porter préjudice à un aménagement rationnel du territoire.
-1
-
-Art. 12 Le Conseil d'Etat veille à ce que l'aide cantonale serve à satisfaire
+Art. 12 1Le Conseil d'Etat veille à ce que l'aide cantonale serve à satisfaire
 les besoins les plus urgents.
 2
 
@@ -239,7 +218,7 @@ Cette aide ne peut être accordée à une date postérieure au 31 décembre
 1970, ni entraîner pour l'Etat une dépense supérieure à 2 millions de francs.
 Art. 13 La loi fédérale du 19 mars 1965 et ses dispositions d'exécution sont
 au surplus applicables.
-Art. 146) 1Les demandes d'aide sont présentées par le maître de l'ouvrage au
+Art. 145) 1Les demandes d'aide sont présentées par le maître de l'ouvrage au
 Conseil communal.
 2
 
@@ -249,54 +228,39 @@ d'application de la loi fédérale du 19 mars 1965.
 
 Le Conseil communal transmet le dossier au département, auquel il
 communique en même temps sa décision concernant l'aide communale.
-Art. 157) 1Le département examine le dossier, le fait compléter au besoin par
+Art. 156) 1Le département examine le dossier, le fait compléter au besoin par
 le maître de l'ouvrage ou par la commune, puis le transmet à la Confédération
 avec sa décision.
 2
 
 Un double de la décision du département est communiqué au maître de
 l'ouvrage et à la commune.
-Art. 168) 1Le département est au surplus l'autorité compétente chargée de
+Art. 167) 1Le département est au surplus l'autorité compétente chargée de
 fixer les conditions de l'octroi et du retrait de l'aide cantonale.
 2
 
 Il vérifie notamment les décomptes de construction, approuve le montant des
 loyers et fixe les conditions personnelles et financières auxquelles doivent
 répondre les occupants.
-9)
-
-1
-
-Art. 17
-La procédure est régie par la loi sur la procédure et la juridiction
-10)
-administratives (LPJA), du 27 juin 1979 .
+Art. 178) 1La procédure est régie par la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 19799).
 2
 
 Les décisions du département peuvent faire l'objet d'un recours au Tribunal
 cantonal, conformément à la LPJA.
-11)
-
-1
-
-Art. 18
-Les communes contrôlent les travaux de construction, sous la
+Art. 1810) 1Les communes contrôlent les travaux de construction, sous la
 surveillance du département.
-6)
+5)
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-8)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-9)
-er
-Teneur selon L du 27 juin 1979 avec effet a 1 juillet 1980 (RLN VII 356), L du 25 janvier
+7) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+8) Teneur selon L du 27 juin 1979 avec effet a 1er juillet 1980 (RLN VII 356), L du 25 janvier
 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 2 novembre 2010 (FO 2010 N° 45)
-er
-avec effet au 1 janvier 2011
-10)
-RSN 152.130
-7)
+avec effet au 1er janvier 2011
+9) RSN 152.130
+10) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+6)
 
 4
 
@@ -304,29 +268,25 @@ RSN 152.130
 2
 
 Elles procèdent tous les deux ans à un contrôle de la situation personnelle, du
-revenu et de la fortune des occupants des immeubles mis au bénéfice de
-l'aide des pouvoirs publics et font rapport au département.
+revenu et de la fortune des occupants des immeubles mis au bénéfice de l'aide
+des pouvoirs publics et font rapport au département.
 
 II. Fonds cantonal du logement
-12)
-
-Art. 19 à 27
+Art. 19 à 2711)
 
 III. Dispositions modifiées des cinq décrets concernant l'aide à la
 construction de logements à loyer modeste
 Art. 28 L'article 7 du décret concernant l'aide à la construction de logements
-13)
-à loyer modeste, du 24 mai 1954 , est abrogé et remplacé par la disposition
+à loyer modeste, du 24 mai 195412), est abrogé et remplacé par la disposition
 suivante:
-Art. 714)
+Art. 713)
 Art. 29 Le décret concernant une troisième action d'aide à la construction de
-logements à loyer modeste, du 21 mai 195915), le décret concernant une
+logements à loyer modeste, du 21 mai 195914), le décret concernant une
 quatrième action d'aide à la construction de logements à loyer modeste, du 23
-octobre 196116) et le décret concernant une cinquième action d'aide à la
-17)
-construction de logements à loyer modeste, du 13 avril 1965 , sont tous trois
+octobre 196115) et le décret concernant une cinquième action d'aide à la
+construction de logements à loyer modeste, du 13 avril 196516), sont tous trois
 complétés par un article 8a de la teneur suivante:
-Art. 8a18)
+Art. 8a17)
 
 IV. Dispositions finales
 Art. 30 Le présent décret sera soumis au vote du peuple.
@@ -337,21 +297,13 @@ Décret promulgué par le Conseil d'Etat le 8 mai 1968.
 
 11)
 
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-er
-Abrogés par L du 17 décembre 1985 (RLN XI 392), avec effet au 1 juillet 1986
-13)
+Abrogés par L du 17 décembre 1985 (RLN XI 392), avec effet au 1er juillet 1986
 RSN 841.20
-14)
-Texte inséré dans ledit décret
-15)
-RSN 841.22
-16)
-RSN 841.23
-17)
-RSN 841.24
-18)
-Texte inséré dans lesdits décrets
+13) Texte inséré dans ledit décret
+14) RSN 841.22
+15) RSN 841.23
+16) RSN 841.24
+17) Texte inséré dans lesdits décrets
 12)
 
 5
