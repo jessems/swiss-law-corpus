@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.110"
 title: "Règlement relatif à l'exécution du décret concernant la participation de l'Etat et des communes à la construction de maisons d'habitation"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53171/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226257/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10001"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ concernant la participation de l'Etat et des communes
 à la construction de maisons d'habitation
 
 Etat au
-24 mai 2006
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'arrêté fédéral concernant les mesures destinées à encourager la
@@ -37,9 +37,10 @@ Article premier à 142)
 II. Obligation de rembourser et garantie de cette obligation
 Art. 15 L'obligation de rembourser et la garantie de celle-ci sont réglées par
 les dispositions de l'article 8 de l'arrêté fédéral du 8 octobre 1947.
-Art. 163) 1Avant le paiement de la subvention, le Département de la gestion
-du territoire fait inscrire au registre foncier une réserve de propriété fondée sur
-le droit public, soumettant à une autorisation le transfert de la propriété.
+Art. 163) 1Avant le paiement de la subvention, le Département des finances et
+de la santé (ci-après: le département) fait inscrire au registre foncier une
+réserve de propriété fondée sur le droit public, soumettant à une autorisation le
+transfert de la propriété.
 2
 
 Le coût total net de l'immeuble, subventions déduites, est inscrit après
@@ -54,14 +55,12 @@ III. Dispositions diverses
 Art. 17 Les loyers indiqués dans la promesse de subvention et le rendement
 brut, calculé sur le coût net de l'immeuble, ne peuvent être augmentés sans
 l'assentiment des autorités subventionnantes et de l'Office du contrôle des prix.
-
 RLN II 136
-1)
-RSN 841.11
-2)
-Sans objet
-3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+1) RSN 841.11
+2) Sans objet
+3) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
 
 1
 
@@ -104,13 +103,11 @@ ouvrages subventionnés.
 
 Les poursuites pénales restent réservées.
 
-Art. 235) Le Département de la gestion du territoire est chargé de l'application
-du présent règlement qui déploie ses effets dès le 1er janvier 1948.
+Art. 23 Le département est chargé de l'application du présent règlement qui
+déploie ses effets dès le 1er janvier 1948.
 
 4)
-5)
 
 2
 
 Sans objet
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
