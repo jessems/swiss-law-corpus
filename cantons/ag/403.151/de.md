@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "403.151"
 title: "Verordnung über das Schulgeld"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/1933/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/1935/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/723"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über das Schulgeld
-Vom 16. Dezember 1985 (Stand 1. Januar 2009)
+Vom 16. Dezember 1985 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 52 Abs. 4 und § 91 Abs. 1 des Schulgesetzes vom 17. März 1981 1),
@@ -84,8 +84,7 @@ b)
 Oberstufe der Volksschule
 4.3 Kosteneinheiten
 3bis
-Die Zahl der in Absatz 3 aufgeführten Kosteneinheiten ist anteilmässig zu kürzen, wenn einzelne Schulräume nicht vorhanden oder kleiner sind oder die Voraussetzungen für die Subventionierung gemäss der Verordnung über Errichtung, Benützung und Subventionierung der Schulbauten (Schulbauverordnung) vom
-25. Oktober 1995 1) nicht erfüllen. *
+Die Zahl der in Absatz 3 aufgeführten Kosteneinheiten ist anteilmässig zu kürzen, wenn einzelne Schulräume nicht vorhanden oder kleiner sind oder die Voraussetzungen für die Subventionierung gemäss der Verordnung über Errichtung, Benützung und Subventionierung der Schulbauten (Schulbauverordnung) vom 25. Oktober 1995 1) nicht erfüllen. *
 4
 Die massgebenden Anlagekosten dürfen nicht höher sein als die effektiven Nettoinvestitionsausgaben, erhöht um die Teuerung gemäss Baukostenindex (Wiedererstellungswert).
 1
@@ -111,7 +110,8 @@ Der Betriebskostenanteil berechnet sich aus dem um 10 % für die Standortgunst
 verminderten Nettoaufwand, geteilt durch die Anzahl Schüler aller oder der betreffenden Schulstufen. *
 2
 Der Nettoaufwand setzt sich zusammen aus den Aufwendungen für den Schulbetrieb (einschliesslich Handarbeit und Hauswirtschaft), die Schulanlagen und die
-Schulverwaltung, abzüglich der Staatsbeiträge, der Rückerstattungen und der Elternund anderen Beiträge, jedoch ohne Schulgelder und Benützungsgebühren.
+Schulverwaltung, abzüglich der Kantonsbeiträge, der Rückerstattungen und der
+Eltern- und anderen Beiträge, jedoch ohne Schulgelder und Benützungsgebühren. *
 § 5a *
 Der Gemeindeanteil an den Kosten des Personalaufwands für Lehrpersonen und
 Schulleitungen wird gemäss Gemeindebeteiligungsdekret auf die Schulträger verteilt.
@@ -141,8 +141,7 @@ SAR 617.111
 
 § 7
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1. Januar 1986 in Kraft.
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 1986 in Kraft.
 
 Aarau, den 16. Dezember 1985
 
@@ -170,6 +169,7 @@ Beschluss
 16.11.2005
 16.11.2005
 21.05.2008
+05.12.2012
 
 Inkrafttreten
 01.01.1989
@@ -184,6 +184,7 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2009
+01.08.2013
 
 Element
 § 1 Abs. 3
@@ -198,6 +199,7 @@ Element
 § 1 Abs. 1
 § 5a
 § 6 Abs. 2
+§ 5 Abs. 2
 
 Änderung
 aufgehoben
@@ -211,6 +213,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 AGS Fundstelle
@@ -226,6 +229,7 @@ AGS 1998 S. 155
 AGS 2005 S. 697
 AGS 2005 S. 697
 AGS 2008 S. 463
+AGS 2013/1-17
 
 5
 
@@ -242,6 +246,7 @@ Element
 § 4 Abs. 3bis
 § 4 Abs. 5
 § 5 Abs. 1
+§ 5 Abs. 2
 § 5a
 §6
 § 6 Abs. 2
@@ -258,6 +263,7 @@ Beschluss
 08.04.1998
 26.02.1990
 08.04.1998
+05.12.2012
 16.11.2005
 19.12.1988
 21.05.2008
@@ -272,6 +278,7 @@ Inkrafttreten
 30.06.1998
 01.01.1990
 30.06.1998
+01.08.2013
 01.01.2006
 01.01.1989
 01.01.2009
@@ -285,6 +292,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 geändert
 eingefügt
 totalrevidiert
@@ -300,6 +308,7 @@ AGS 1998 S.155
 AGS 1998 S. 155
 AGS Bd. 13 S. 233
 AGS 1998 S. 155
+AGS 2013/1-17
 AGS 2005 S. 697
 AGS Bd. 12 S. 731
 AGS 2008 S. 463
