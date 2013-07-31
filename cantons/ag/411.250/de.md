@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.250"
 title: "Dekret über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.250/versions/1604/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.250/versions/1742/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>über die Beteiligung der Gemeinden am Personalaufwand der Volksschule
 
 (Gemeindebeteiligungsdekret, GbD)
 
-Vom 22.02.2005 (Stand 01.01.2013)
+Vom 22.02.2005 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -43,7 +43,7 @@ beschliesst:
 - c) \* Sekundarstufe I;
 - d) \* …
 - e) \* …
-- f) \* schulische Heilpädagogik Primarstufe/Einschulungsklasse;
+- f) \* schulische Heilpädagogik Kindergarten/ Primarstufe/ Einschulungsklasse;
 - g) \* Schulleitung.
 
 <sup>2</sup> Der Regierungsrat bestimmt, wie die übrigen Funktionen im Volksschulbereich gemäss Einreihungsplan des Dekrets über die Löhne der Lehrpersonen (Lohndekret Lehrpersonen, LDLP) vom 24. August 2004[^2] den in Absatz 1 genannten Kategorien zuzuordnen sind. Er kann einzelne Funktionen oder den Personalaufwand für spezielle Massnahmen ganz aus den Berechnungen herausnehmen, wenn dies im Gesamtinteresse der Volksschule liegt.
@@ -112,6 +112,7 @@ i.V. Meier
 | 03.05.2011 | 01.08.2011 | § 2 Abs. 1, lit. d) | aufgehoben | 2011/3-24 |
 | 03.05.2011 | 01.08.2011 | § 2 Abs. 1, lit. e) | aufgehoben | 2011/3-24 |
 | 03.05.2011 | 01.08.2011 | § 2 Abs. 1, lit. f) | geändert | 2011/3-24 |
+| 08.11.2011 | 01.08.2013 | § 2 Abs. 1, lit. f) | geändert | 2013/1-06 |
 | 06.12.2011 | 01.01.2013 | § 4 Abs. 2 | geändert | 2012/6-04 |
 
 # Änderungstabelle - Nach Paragraph
@@ -129,6 +130,7 @@ i.V. Meier
 | § 2 Abs. 1, lit. e) | 03.05.2011 | 01.08.2011 | aufgehoben | 2011/3-24 |
 | § 2 Abs. 1, lit. f) | 12.01.2010 | 01.01.2010 | eingefügt | 2010 S.26 |
 | § 2 Abs. 1, lit. f) | 03.05.2011 | 01.08.2011 | geändert | 2011/3-24 |
+| § 2 Abs. 1, lit. f) | 08.11.2011 | 01.08.2013 | geändert | 2013/1-06 |
 | § 2 Abs. 1, lit. g) | 12.01.2010 | 01.01.2010 | eingefügt | 2010 S.26 |
 | § 3 Abs. 1 | 20.05.2008 | 01.01.2006 | aufgehoben | 2008 S.181 |
 | § 4 | 20.11.2007 | 01.01.2008 | totalrevidiert | 2007 S. 540 |
