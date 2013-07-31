@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.17"
 title: "Grossratsbeschluss über den Beitritt des Kantons Bern zur Interkantonalen Fachschulvereinbarung (FSV) vom 27. August 1998"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/112893/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/112900/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20896"
 format: "pdf"
 ---
@@ -67,8 +67,8 @@ instances responsables desdites écoles.
 écoles professionnelles supérieures ou qui prévoient des contributions plus élevées que celles prévues
 dans le présent accord, priment ce dernier.
 Art. 2
-
 Liste des écoles et des cantons débiteurs
+
 1 Les cantons signataires établissent une liste dans laquelle ils indiquent
 
 a
@@ -154,8 +154,8 @@ groupe de travail, les cantons sièges sont tenus de justifier les montants des 
 afférents sont répartis entre les différentes parties.
 Art. 5
 Modalités
-
 1 Les montants sont inscrits dans les listes conformément à l'article 2.
+
 2 Ils sont valables pour une période de deux ans ou jusqu'à la fin de la période pour laquelle le montant
 
 est fixé (art. 16, 2e al.).
@@ -320,4 +320,46 @@ Direction de l'instruction publique du canton de Berne
 Sulgeneckstrasse 70
 3005 Berne
 Elle est également disponible sur Internet:
+www.edk.ch/dyn/14393.php
+19.6.2013 ACE
+ROB 13–58; en vigueur dès le 1. 8. 2013
+La modification du 1er mai 2013 de l'annexe de l'AESS est publiée uniquement sous la forme d'un renvoi.
+Elle peut être obtenue à l'adresse suivante:
+Direction de l'instruction publique du canton de Berne
+Sulgeneckstrasse 70
+3005 Berne
+Elle est également disponible sur Internet:
+
+http://www.edk.ch/dyn/14393.php
+6.11.2013 ACE
+ROB 13–99, en vigueur dès le 1. 8. 2014
+Dispositions transitoires
+2. La Direction de l'instruction publique est habilitée, en vertu des articles 2 et 4 AESS, à définir
+a
+
+les écoles ou filières dans lesquelles le canton admet, en sa qualité de canton où ces
+écoles ont leur siège, les étudiantes et étudiants d'autres cantons,
+
+b
+
+les montants des contributions que devra leur verser le canton de domicile des
+étudiantes et étudiants issus d'autres cantons,
+
+c
+
+les offres que le canton de Berne, en tant que canton de domicile d'étudiants et
+d'étudiantes, a retenues pour ses ressortissants.
+
+3. La Direction de l'instruction publique autorise les dépenses correspondantes.
+4. La Direction de l'instruction publique arrête pour la première fois au 1er août 2014 les décisions
+qui relèvent des chiffres 2 et 3.
+28.3.2014 ACE
+ROB 14–41; en vigueur dès le 1. 8. 2014
+La modification du 28 mars 2014 de l'annexe de l'AESS est publiée uniquement sous la forme d'un renvoi.
+Elle peut être obtenue à l'adresse suivante:
+Direction de l'instruction publique du canton de Berne
+Secrétariat général
+Sulgeneckstrasse 70
+3005 Berne
+Elle est également disponible sur internet à l'adresse suivante:
 www.edk.ch/dyn/14393.php

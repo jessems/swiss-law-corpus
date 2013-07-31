@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.17"
 title: "Grossratsbeschluss über den Beitritt des Kantons Bern zur Interkantonalen Fachschulvereinbarung (FSV) vom 27. August 1998"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/112893/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/112900/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20896"
 format: "pdf"
 ---
@@ -266,8 +266,16 @@ Beschluss der Plenarversammlung EDK vom 27. August
 Das Beitrittsverfahren ist im Gange (Stand: September
 1998)
 Anhang II
-20.1.1999 GRB
+Der Anhang zur Interkantonalen Fachschulvereinbarung (FSV) vom 27. August 1998, inkl. der bisherigen
+Änderungen und der Änderung vom 28. März 2014, wird nur in Form eines Verweises publiziert.
 
+Er kann bei folgender Stelle bezogen werden:
+Erziehungsdirektion des Kantons Bern
+Generalsekretariat Sulgeneckstrasse 70
+3005 Bern
+Er ist auch auf Internet verfügbar unter: www.edk.ch/dyn/14346.php 3.
+Anhang III
+20.1.1999 GRB
 BAG 99–66, in Kraft am 1. 9. 2000
 Änderungen
 28.10.2009 RRB
@@ -306,3 +314,37 @@ Sulgeneckstrasse 70
 3005 Bern
 Sie ist auch auf Internet verfügbar unter:
 www.edk.ch/dyn/14346.php
+19.6.2013 RRB
+BAG 13–58, in Kraft am 1. 8. 2013
+Die Änderung vom 1. Mai 2013 des Anhangs der FSV wird nur in der Form eines Verweises publiziert.
+Sie kann bei folgender Stelle bezogen werden:
+Erziehungsdirektion des Kantons Bern
+Sulgeneckstrasse 70
+3005 Bern
+Sie ist auch auf Internet verfügbar unter:
+www.edk.ch/dyn/14346.php
+6.11.2013 RRB
+
+BAG 13–99, in Kraft am 1. 8. 2014
+Übergangsbestimmungen
+2. Die Erziehungsdirektion wird ermächtigt, gemäss Artikel 2 und 4 FSV festzulegen,
+a
+
+welche Schulen und Studiengänge der Kanton als Standortkanton für den
+interkantonalen Zugang anbietet,
+
+b
+
+welche Beiträge für den Studienbesuch vom Wohnsitzkanton der ausserkantonalen
+Studierenden zu entrichten sind,
+
+c
+
+von welchen Angeboten und zu welchen Bedingungen der Kanton als Wohnsitzkanton
+von Studierenden Gebrauch macht.
+
+3. Die Erziehungsdirektion bewilligt die entsprechenden Ausgaben.
+4. Die Erziehungsdirektion fasst die Beschlüsse gemäss den Ziffern 2 und 3 erstmals auf den 1.
+August 2014.
+28.3.2014 RRB
+BAG 14–41, in Kraft am 1. 8. 2014
