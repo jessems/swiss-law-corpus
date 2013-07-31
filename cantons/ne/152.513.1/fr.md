@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.1"
 title: "Arrêté précisant le statut du personnel enseignant des institutions pour enfants et adolescents"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/58035/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58036/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10981"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ précisant le statut du personnel enseignant
 des institutions pour enfants et adolescents
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
@@ -69,20 +70,31 @@ e) la prise en charge de stagiaires.
 Art. 5 et 63)
 Art. 74) Les tâches complémentaires ressortissant au secteur éducatif des
 institutions relèvent de la compétence du Département de la justice, de la
-sécurité et des finances, par son secrétariat aux maisons d'enfants.
-Art. 85) Le Département de la justice, de la sécurité et des finances et le
-Département de l'éducation, de la culture et des sports sont chargés de
-l'application du présent arrêté qui entre en vigueur avec effet au 1er janvier
-1982.
+sécurité et de la culture, par son service des institutions pour adultes et
+mineurs5) (SIAM).
+Art. 86) Le Département de la justice, de la sécurité et de la culture et le
+Département de l'éducation et de la famille sont chargés de l'application du
+présent arrêté qui entre en vigueur avec effet au 1er janvier 1982.
 Art. 9 Le présent arrêté sera publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
 3)
 4)
+
 5)
+6)
 
 2
 
-Abrogés par A du 18 décembre 1996 (FO 1996 No 97)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+o
+
+Abrogés par A du 18 décembre 1996 (FO 1996 N 97)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+Anciennement: secrétariat aux maisons d'enfants
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
