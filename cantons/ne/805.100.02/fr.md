@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.100.02"
 title: "Arrêté portant sur l'adoption des secteurs de protection des eaux"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/62069/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226224/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11730"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ février
 1996
 
 Arrêté
-portant sur l'adoption des secteurs de protection des eaux
+portant sur l'adoption des secteurs de protection des
+eaux
 
 Etat au
-er
-1 mars 2010
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection des eaux (LEaux), du 24 janvier 19911),
@@ -58,25 +58,25 @@ nouvelle carte des secteurs de protection des eaux.
 Demeurent toutefois réservées les mesures à prendre en application d'un
 règlement de zones S de protection des eaux.
 
-o
-
-FO 1996 N 16
-1)
-RS 814.20
-2)
-RS 814.226.21
-3)
-RSN 805.10
-4)
-RSN 805.100
-5)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+FO 1996 No 16
+1) RS 814.20
+2) RS 814.226.21
+3) RSN 805.10
+4) RSN 805.100
+5) Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 
 1
 
 805.100.02
-Art. 4 Le Département de la gestion du territoire est chargé de l'application
-du présent arrêté qui entre en vigueur immédiatement. Il sera publié dans la
-Feuille officielle et inséré dans le Recueil de la législation neuchâteloise.
+Art. 46) Le Département du développement territorial et de l'environnement
+est chargé de l'application du présent arrêté qui entre en vigueur
+immédiatement. Il sera publié dans la Feuille officielle et inséré dans le Recueil
+de la législation neuchâteloise.
+
+6)
 
 2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
