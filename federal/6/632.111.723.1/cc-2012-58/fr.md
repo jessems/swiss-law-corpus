@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordonnance du DFF du 9 janvier 2012 sur les taux des contributions à l'exportation de produits agricoles de base"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20130701-fr-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20130801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20130801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ de produits agricoles de base
 
 632.111.723.1
 
-du 9 janvier 2012 (Etat le 1er juillet 2013)
+du 9 janvier 2012 (Etat le 1er août 2013)
 
 Le Département fédéral des finances (DFF),
 vu les art. 6, al. 2 à 4, et 7, al. 1, de l’ordonnance du 23 novembre 2011
@@ -154,13 +154,13 @@ MMP
 VMP
 BUT
 
-38.85
-165.55
-549.55
+22.50
+158.40
+533.20
 
-36.80
-136.30
-622.70
+29.10
+145.90
+629.70
 
 0.00
 0.00
@@ -168,9 +168,9 @@ BUT
 
 eUE  cUE  d 
 
-38.85
-165.55
-549.55
+22.50
+158.40
+533.20
 
 e monde  c monde  d 
 Somme
@@ -179,9 +179,9 @@ Suisse – autres pays et
 aide intérieure
 fr./100 kg
 
-36.80
-136.30
-622.70
+29.10
+145.90
+629.70
 
 3. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est inférieur à 1,04:
@@ -219,14 +219,14 @@ par 100 kg
 
 =
 
-532.70
+551.40
 
 =
 
-108.10
+60.10
 
-Mise à jour selon le ch. I des O du DFF du 1er fév. 2013 (RO 2013 437) du 7 juin 2013
-(RO 2013 1637) et du 2 juil. 2013, en vigueur depuis le 1er juil. 2013 (RO 2013 2115).
+Mise à jour selon le ch. I des O du DFF du 7 juin 2013 (RO 2013 1637) et du 7 août 2013,
+en vigueur depuis le 1er août 2013 (RO 2013 2643).
 RS 632.10 annexe
 
 632.111.723.1
@@ -262,11 +262,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-424.90
+484.10
 
 =
 
-103.30
+80.10
 
 4. Les taux suivants sont applicables aux produits de base dont le rapport de la
 graisse du lait en relation avec la protéine du lait est égal ou supérieur à 1,04:
@@ -297,11 +297,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-670.60
+650.80
 
 =
 
-–35.20
+–43.20
 
 Autres exportations7
 
@@ -328,11 +328,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-762.40
+770.60
 
 =
 
-–247.70
+–217.80
 
 5. Les taux des contributions à l’exportation calculés sont réduits du montant des
 aides intérieures et réduits de 10 %.
@@ -378,8 +378,7 @@ B
 Taux des contributions à l’exportation pour les matières
 de base autres que celles du lait
 
-Les taux des contributions à l’exportation pour les produits agricoles de base
-suivants s’élèvent à:
+Les taux des contributions à l’exportation pour les produits agricoles de base suivants s’élèvent à:
 Numéro du tarif des douanes
 
 1101. 0043
@@ -409,24 +408,24 @@ les Etats membres de l’UE
 Pour les exportations
 vers les autres pays
 
-32.10a
-32.10a
-32.10a
-32.10a
-32.10a
-32.10a
-32.10a
-32.10a
+33.80a
+33.80a
+33.80a
+33.80a
+33.80a
+33.80a
+33.80a
+33.80a
 23.05c
 
-33.10b
-33.10b
-33.10b
-33.10b
-33.10b
-33.10b
-33.10b
-33.10b
+33.90b
+33.90b
+33.90b
+33.90b
+33.90b
+33.90b
+33.90b
+33.90b
 23.05c
 
 Le taux des contributions à l’exportation se calcule sur la base de la
