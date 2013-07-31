@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.73"
 title: "Règlement interne de la Haute école de gestion de Neuchâtel"
 lang: "fr"
-version: "2000-10-01"
-source: "https://www.lexfind.ch/tolv/61734/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61736/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11663"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ mars
 
 Règlement interne
 de la Haute école de gestion de Neuchâtel
+
+Etat au
+er
+1 août 2013
 
 Le Département de l'instruction publique et des affaires culturelles de la
 République et Canton de Neuchâtel,
@@ -30,14 +34,14 @@ arrête:
 l. Dispositions générales
 Statut
 
-Article premier La Haute école de gestion (ci-après HEG) est une entité de
-la Haute école neuchâteloise (ci-après HEN), qui s'inscrit dans la Haute école
-spécialisée de Suisse occidentale (ci-après HES-SO).
+Article premier La Haute école de gestion (ci-après: HEG) est une entité de
+la Haute école neuchâteloise (ci-après: HEN), qui s'inscrit dans la Haute école
+spécialisée de Suisse occidentale (ci-après: HES-SO).
 
 Buts
 
 Art. 2 Conformément aux missions conférées aux hautes écoles spécialisées
-(ci-après HES), la HEG a pour but:
+(ci-après: HES), la HEG a pour but:
 a) d'offrir des formations de niveau universitaire à de futurs cadres dans le
 domaine de l'économie et des services, en leur transmettant des savoir,
 savoir-faire et savoir-être fondés scientifiquement, tout en étant proches de
@@ -47,7 +51,7 @@ des possibilités d'élargir et d'actualiser leurs connaissances et
 compétences;
 c) de contribuer à la pérennité et au développement du tissu économique, en
 mettant à la disposition d'entreprises et d'organisations, plus
-particulièrement des petites et moyennes entreprises (ci-après PME) ses
+particulièrement des petites et moyennes entreprises (ci-après: PME) ses
 compétences dans la réalisation de travaux et mandats;
 d) de développer des relations de collaboration avec des institutions de
 formation et de recherche en Suisse et à l'étranger.
@@ -58,7 +62,10 @@ domaine d'activité
 Art. 3 1Les missions de formation, de recherche appliquée et de transfert de
 connaissances de la HEG s'exercent dans le domaine de l'économie et des
 services.
-FO 2001 No 21
+
+o
+
+FO 2001 N 21
 1)
 RS 414.71
 2)
@@ -73,7 +80,7 @@ RSN 416.636.10
 416.73
 2
 
-La mission de formation porte sur les filières d'études HES (ci-après études)
+La mission de formation porte sur les filières d'études HES (ci-après: études)
 ainsi que sur les filières d'études postgrades HES, les cours postgrades et les
 actions de perfectionnement.
 3
@@ -114,7 +121,7 @@ Le Conseil s'organise lui-même.
 
 Renvois à d'autres Art. 6 Chaque filière d'études fait l'objet d'un règlement de promotion et
 règlements et
-d'examens (ci-après règlement de filière), ainsi que de directives d'application.
+d'examens (ci-après: règlement de filière), ainsi que de directives d'application.
 dispositions
 
 lI. Etudes
@@ -243,15 +250,10 @@ dispositions légales en matière de droit d'auteur et de copyright et le cas
 échéant de confidentialité.
 
 Evaluations,
-Art. 16
-examens et crédits
+Art. 16 1Le règlement de filière définit les modalités d'organisation et les
+examens et crédits conditions de réussite des évaluations et examens ainsi que de l'obtention des
 
-1
-
-Le règlement de filière définit les modalités d'organisation et les
-conditions de réussite des évaluations et examens ainsi que de l'obtention des
 crédits.
-
 2
 
 L'accès aux examens est subordonné à la fréquentation des cours et autres
@@ -280,7 +282,6 @@ Etudes postgrades Art. 19
 Les études postgrades constituent des filières complètes
 sanctionnées par un titre officiel et destinées à des porteurs d'un titre délivré
 par une haute école ou une école supérieure.
-
 2
 
 Leurs modalités d'admission, d'organisation, d'examens et de travail de
@@ -325,26 +326,30 @@ compétences de la HES-SO et d'autres institutions comparables.
 V. Dispositions finales
 Recours
 
-Art. 24 1Les décisions prises par la direction peuvent faire l'objet d'un recours
-au comité de direction de la HEN; celles prises par le comité de direction de la
-HEN, d'un recours au Département de l'instruction publique et des affaires
-culturelles.
-2
+Art. 245) 1Les décisions prises par la direction peuvent faire l'objet d'un
+recours au comité de direction de la HEN; celles prises par le comité de
+direction de la HEN, d'un recours au Département de l'éducation et de la
+famille.
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19795), est applicable.
 5)
 
 4
 
-RSN 152.130
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 416.73
+2
+
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
+19796), est applicable.
 Abrogations
 
 Art. 25 Le présent règlement abroge le règlement général et le règlement de
 promotion et d'examens de l'Ecole supérieure de cadres pour l'économie et
-l'administration, du 31 mai 19946).
+l'administration, du 31 mai 19947).
 
 Entrée en vigueur
 
@@ -356,7 +361,9 @@ Il fera l'objet d'une publication dans la Feuille officielle et sera inséré da
 Recueil de la législation neuchâteloise.
 
 6)
+7)
 
+RSN 152.130
 Non publiés
 
 5
