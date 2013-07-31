@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.420.21"
 title: "Arrêté fixant les indemnités de remplacement dans les écoles publiques"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61798/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61800/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11677"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ juin
 1990
 
 Arrêté
-fixant les indemnités de remplacement
-dans les écoles publiques
+fixant les indemnités de remplacement dans les écoles
+publiques
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
@@ -32,15 +33,15 @@ arrête:
 
 Article premier3) Les remplaçants des membres du personnel des écoles
 publiques empêchés de remplir leurs fonctions sont rémunérés sur la base du
-barème arrêté par le Département de l'éducation, de la culture et des sports
-(ci-après: le département).
+barème arrêté par le Département de l'éducation et de la famille (ci-après: le
+département).
 Art. 2 La rémunération fixée comprend le droit aux vacances et le 13e salaire.
 Art. 3 Selon les cas, les organes de paiement des maîtres remplaçants sont
 les suivants:
 Maladie, accident et accouchement
 
-La caisse cantonale de rempla-cement
-du personnel des établisse-ments
+La caisse cantonale de remplacement
+du personnel des établissements
 d'enseignement public
 
 Service militaire, cours de la
@@ -68,14 +69,16 @@ du salaire du maître remplacé.
 
 Art. 4 Lorsque la durée du remplacement excède un mois, le remplaçant est,
 en règle générale, rémunéré conformément aux dispositions de la loi
-
 RLN XV 86
 1)
 RLN VII 984; actuellement L du 28 juin 1995 (RSN 152.510)
 2)
 RSN 410.423.1
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
