@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.121.61"
 title: "Arrêté concernant la prise en charge des frais hospitaliers consécutifs à l'exécution d'une mesure pénale"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59833/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59835/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11326"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant la prise en charge des frais hospitaliers
 consécutifs à l'exécution d'une mesure pénale
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-maladie (LAMal), du 18 mars 19941);
@@ -35,8 +36,8 @@ Article premier Aux conditions prévues par la loi fédérale sur l’assurancem
 prononcées par les autorités judiciaires neuchâteloises sont pris en charge par
 l’assureur-maladie de la personne concernée.
 Art. 2 Lorsque l’assureur-maladie estime que l’hospitalisation ne relève pas
-des prestations obligatoires au sens des articles 24 à 31 LAMal, la question
-est soumise au médecin cantonal qui, après consultation de l’établissement
+des prestations obligatoires au sens des articles 24 à 31 LAMal, la question est
+soumise au médecin cantonal qui, après consultation de l’établissement
 hospitalier et du médecin traitant, émet un préavis.
 Art. 3 1Si le préavis du médecin cantonal rejoint le point de vue de l’assureurmaladie, les frais de pensions sont à la charge de l’autorité tenue à l’aide
 sociale, sous forme d’un prix de pension journalier déterminé, pour chaque
@@ -51,7 +52,9 @@ par la Convention neuchâteloise d’hospitalisation.
 Art. 5 Le présent arrêté entre immédiatement en vigueur et s’applique aux
 cas actuellement pendants.
 
-FO 1998 No 88
+o
+
+FO 1998 N 88
 1)
 RS 832.10
 2)
@@ -62,13 +65,16 @@ RSN 322.0
 1
 
 821.121.61
-Art. 64) Les départements de la santé et des affaires sociales et de la justice,
-de la sécurité et des finances sont chargés de veiller à l’exécution du présent
-arrêté qui sera publié dans la Feuille officielle et inséré au Recueil de la
-législation neuchâteloise.
+Art. 64) Le Département des finances et de la santé et le Département de la
+justice, de la sécurité et de la culture sont chargés de veiller à l’exécution du
+présent arrêté qui sera publié dans la Feuille officielle et inséré au Recueil de
+la législation neuchâteloise.
 
 4)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
