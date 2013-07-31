@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.160.3"
 title: "Arrêté sanctionnant les périmètres des zones sujettes à interdiction"
 lang: "fr"
-version: "2010-08-10"
-source: "https://www.lexfind.ch/tolv/64113/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64115/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12262"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Arrêté
 sanctionnant les périmètres des zones sujettes à
 interdiction
 
+Etat au
+er
+1 août 2013
+
 Le Conseiller d'État, chef du Département de la justice, de la sécurité et des
 finances,
 vu les articles 4 et 5 du concordat instituant des mesures contre la violence
@@ -27,9 +31,9 @@ violence lors de manifestations sportives, du 22 décembre 20092);
 sur la proposition du commandant de la police neuchâteloise;
 arrête:
 
-Article premier Le Département de la justice, de la sécurité et des finances
+Article premier3) Le Département de la justice, de la sécurité et de la culture
 sanctionne les périmètres des zones sujettes à interdiction suivants (selon
-plans joints en annexe)3):
+plans joints en annexe)4):
 
 District de Neuchâtel
 NE1
@@ -62,8 +66,6 @@ NE7
 
 Secteur Planeyse, Colombier
 
-District du Locle
-NE19 Secteur Les Jeanneret
 o
 
 FO 2010 N 33
@@ -72,8 +74,13 @@ RSN 561.160.0
 2)
 
 RSN 561.160
-
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO
+er
+2013 N° 31), avec effet au 1 août 2013.
 3)
+
+4)
 
 Les plans peuvent être consultés sur la page Internet du site de l’Etat de
 Neuchâtel à l’adresse suivante:
@@ -83,6 +90,8 @@ http://www.ne.ch/neat/site/jsp/rubrique/rubrique.jsp?StyleType=bleu&DocId=293
 1
 
 561.160.3
+District du Locle
+NE19 Secteur Les Jeanneret
 NE8
 
 Secteur Le Communal
