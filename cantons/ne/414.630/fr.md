@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.630"
 title: "Arrêté relatif à la fréquentation par les maîtres d'apprentissage des cours de formation organisés par le canton"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56608/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56610/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10687"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ relatif à la fréquentation par les maîtres d'apprentissage
 des cours de formation organisés par le canton
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781)
@@ -41,9 +42,9 @@ d'apprentissage.
 Animateurs
 
 Art. 33) 1Les animateurs des cours de formation pour maîtres
-d'apprentissage, désignés par le Département de l'éducation, de la culture et
-des sports (ci-après: le département), ont droit à une indemnité forfaitaire
-maximale de 200 francs par demi-journée.
+d'apprentissage, désignés par le Département de l'éducation et de la famille
+(ci-après: le département), ont droit à une indemnité forfaitaire maximale de
+200 francs par demi-journée.
 2
 
 Lorsqu'un animateur est appelé à fonctionner moins de quatre périodes par
@@ -71,19 +72,23 @@ Art. 5 1Lorsque les cours ont lieu dans une localité autre que celle de
 domicile ou de travail, l'animateur a droit, en plus de son indemnité, à:
 a) une indemnité de déplacement égale au prix d'un billet de 2e classe des
 entreprises de transports publics;
-b) une indemnité kilométrique fixée à l'article 6 du règlement transitoire
-concernant les indemnités versées aux titulaires de fonctions publiques, du
+
 FO 2001 N° 28
 1)
 RS 412.10
 2)
 RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 414.630
+b) une indemnité kilométrique fixée à l'article 6 du règlement transitoire
+concernant les indemnités versées aux titulaires de fonctions publiques, du
 18 décembre 19964), s'il réside dans une localité mal desservie par les
 transports publics;
 c) une indemnité de 25 francs pour chaque repas effectivement pris hors de
@@ -105,8 +110,8 @@ objet.
 Dispositions
 finales
 
-Art. 76) 1Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté qui entre en vigueur le 1er mai 2001.
+Art. 7 1Le département est chargé de l'application du présent arrêté qui entre
+en vigueur le 1er mai 2001.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -114,10 +119,8 @@ neuchâteloise.
 
 4)
 5)
-6)
 
 2
 
 RSN 152.511.2
 FO 1994 N° 64
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
