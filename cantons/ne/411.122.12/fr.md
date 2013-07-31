@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.122.12"
 title: "Règlement des cours de langue de vacances du Lycée Jean-Piaget"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/63643/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63646/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12143"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ octobre
 Règlement
 des cours de langue de vacances du
 Lycée Jean-Piaget
+
+Etat au
+er
+1 août 2013
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -68,11 +72,10 @@ premières semaines de vacances scolaires.
 
 Les leçons ont lieu chaque matin, du lundi au vendredi, à raison de trois
 périodes par matinée.
-Activités annexes
 
-Art. 5 1Des excursions, activités culturelles ou sportives sont organisées
-chaque après-midi.
-FO 2008 No 28
+o
+
+FO 2008 N 28
 1)
 RSN 411.11
 2)
@@ -81,6 +84,10 @@ RSN 411.122
 1
 
 411.122.12
+Activités annexes
+
+Art. 5 1Des excursions, activités culturelles ou sportives sont organisées
+chaque après-midi.
 2
 
 Chaque élève est libre de s'y inscrire.
@@ -212,13 +219,13 @@ CHAPITRE 6
 Dispositions finales
 Recours
 
-Art. 15 1Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
-des sports (DECS), dans un délai de 20 jours.
+Art. 153) 1Les décisions rendues en application du présent règlement peuvent
+faire l'objet d'un recours auprès du Département de l'éducation et de la famille,
+dans un délai de 20 jours.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19793), s'applique pour le surplus.
+19794), s'applique pour le surplus.
 Entrée en vigueur
 
 Art. 16
@@ -234,6 +241,12 @@ neuchâteloise.
 
 3)
 
+4)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 RSN 152.130
 
 3
