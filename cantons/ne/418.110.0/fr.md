@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "418.110.0"
 title: "Arrêté relatif aux montants déterminants pour l'octroi d'aides à la formation"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/56282/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56284/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10595"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ juillet
 Arrêté
 relatif aux montants déterminants pour l'octroi d'aides à la
 formation (ALAF)
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur les aides à la formation, du 19 février 20131);
@@ -92,12 +96,20 @@ Maximum des frais Art. 6 Le forfait annuel maximal pouvant être retenu par l'Of
 de formation (art. frais de formation est de 4.000 francs.
 44, al. 2 RLAF)
 
-Art. 7 1Le présent arrêté entre en vigueur en même temps que le règlement
+Art. 75) 1Le présent arrêté entre en vigueur en même temps que le règlement
 d’application de la loi sur les aides à la formation et du décret sur le fonds pour
 l'encouragement des études et de la formation professionnelle. Il est publié
 dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 2
 
-Le Département de l'économie est chargé de son application.
+Le Département de l'économie et de l'action sociale est chargé de son
+application.
+
+5)
 
 2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
