@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "502"
 title: "Verordnung zum Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/53383/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53385/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10039"
 format: "pdf"
 ---
@@ -12,78 +12,75 @@ format: "pdf"
 Nr. 502
 Verordnung
 zum Gesetz über die Gymnasialbildung
-vom 19. Juni 2001* (Stand 1. August 2012)
+(GymBV)
+vom 19. Juni 2001 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom
-12. Februar 2001 1,
+gestützt auf § 25 Unterabsatz a des Gesetzes über die Gymnasialbildung vom 12. Februar 20011,
 auf Antrag des Bildungsdepartementes,
 beschliesst:
 
-I. Schulorganisatorische Bestimmungen
-§1
+1 Schulorganisatorische Bestimmungen
+§ 1*
 
 Standorte der Kantonsschulen
-
-1
-
-Der Kanton führt Gymnasien an folgenden Standorten:
-Kantonsschule Beromünster
-Langzeitgymnasium
-Kantonsschule Alpenquai, Luzern
-Langzeitgymnasium/Sport- und
-Musikgymnasium
-Kantonsschule Musegg, Luzern
-Kurzzeitgymnasium
-Kantonsschule Reussbühl, Luzern
-Langzeitgymnasium/Kurzzeitgymnasium
+Der Kanton führt Gymnasien an folgenden Standorten: *
+a.
+Kantonsschule Beromünster: Langzeitgymnasium
+b.
+Kantonsschule Alpenquai, Luzern: Langzeitgymnasium / Sport- und Musikgymnasium
+c.
+Kantonsschule Musegg, Luzern: Kurzzeitgymnasium
+d.
+Kantonsschule Reussbühl, Luzern: Langzeitgymnasium / Kurzzeitgymnasium /
 Maturitätsschule für Erwachsene
-Kantonsschule Schüpfheim
-Kurzzeitgymnasium/Gymnasium Plus
-Kantonsschule Seetal, Baldegg
-Langzeitgymnasium/Kurzzeitgymnasium
-Kantonsschule Sursee
-Langzeitgymnasium/Kurzzeitgymnasium
-Kantonsschule Willisau
-Langzeitgymnasium/Kurzzeitgymnasium 2
-
-* G 2001 170; Abkürzung GymBV
-1
-SRL Nr. 501
+e.
+Kantonsschule Schüpfheim: Kurzzeitgymnasium / Gymnasium Plus
+f.
+Kantonsschule Seetal, Baldegg: Langzeitgymnasium / Kurzzeitgymnasium
+g.
+Kantonsschule Sursee: Langzeitgymnasium / Kurzzeitgymnasium
+h.
+Kantonsschule Willisau: Langzeitgymnasium / Kurzzeitgymnasium
 2
-Fassung gemäss Änderung vom 3. Juli 2012, in Kraft seit dem 1. August 2012 (G 2012 180).
+Die Lernenden haben beim Übertritt aus der Volksschule ins Gymnasium die Möglichkeit zur freien Wahl des Schulstandortes. Ein Schulwechsel ist möglich im Zusammenhang mit der Wahl des Schwerpunktfachs, wenn das gewünschte Schwerpunktfach
+an der besuchten Schule nicht angeboten wird.
+1
+
+1
+
+*
+
+SRL Nr. 501
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 2001 170
 
 2
 
 Nr. 502
 
-2
-Die Lernenden haben beim Übertritt aus der Volksschule ins Gymnasium die Möglichkeit zur freien Wahl des Schulstandortes. Ein Schulwechsel ist möglich im Zusammenhang mit der Wahl des Schwerpunktfachs, wenn das gewünschte Schwerpunktfach an
-der besuchten Schule nicht angeboten wird.
 3
 
-Vorbehalten bleiben in begründeten Fällen Schulortszuweisungen durch die Dienststelle Gymnasialbildung. 3
-
+Vorbehalten bleiben in begründeten Fällen Schulortszuweisungen durch die Dienststelle Gymnasialbildung.
 4
 
-Die einzelnen Kantonsschulen sind Abteilungen der Dienststelle Gymnasialbildung. 4
+Die einzelnen Kantonsschulen sind Abteilungen der Dienststelle Gymnasialbildung.
 
-§2
+§ 2
 
 Ausbildungsgänge
-
+Langzeitgymnasium, Kurzzeitgymnasium und Maturitätsschule führen zur schweizerisch anerkannten Maturität.
 1
 
-Langzeitgymnasium, Kurzzeitgymnasium und Maturitätsschule führen zur schweizerisch anerkannten Maturität.
 2
 
-Die Maturitätsprüfungen richten sich nach dem Reglement über die Maturitätsprüfungen im Kanton Luzern vom 15. April 2008 5. 6
+Die Maturitätsprüfungen richten sich nach dem Reglement über die Maturitätsprüfungen im Kanton Luzern vom 15. April 20082. *
 
-§3
+§ 3
 
 Wochenstundentafel und Lehrplan
-Der Regierungsrat legt die Rahmenvorgaben für die Wochenstundentafel und die
-Lehrpläne fest.
+Der Regierungsrat legt die Rahmenvorgaben für die Wochenstundentafel und die Lehrpläne fest.
 1
 
 2
@@ -95,7 +92,7 @@ Er erlässt für jede Schule eine Wochenstundentafel und einen Lehrplan.
 Die Wochenstundentafel enthält die Jahresstundendotation der Grundlagenfächer, der
 Zusatzfächer, der Schwerpunktfächer, der Ergänzungsfächer, der allfälligen Integrationsfächer, der Maturaarbeit und der Poolstunden.
 
-§ 47
+§ 4*
 
 Grundlagen- und Zusatzfächer
 Grundlagenfächer sind Deutsch, Französisch oder Italienisch, Englisch oder Latein
@@ -103,41 +100,36 @@ oder Griechisch, Mathematik, Biologie, Physik, Chemie, Geschichte, Geografie, Ph
 1
 
 2
-Zusatzfächer sind Wirtschaft und Recht, Informatik, Turnen und Sport, Religionskunde
-und Ethik, Latein, Naturlehre, Tastaturschreiben, Technisches Gestalten, Hauswirtschaft, die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der
-Wochenstundentafel genehmigt worden sind.
 
+Zusatzfächer sind Wirtschaft und Recht, Informatik, Turnen und Sport, Religionskunde
+und Ethik, Latein, Naturlehre, Tastaturschreiben, Technisches Gestalten, Hauswirtschaft,
+die Klassenstunde sowie weitere schulinterne Fächer, die im Rahmen der Wochenstundentafel genehmigt worden sind.
+
+§ 5
+
+Schwerpunkt- und Ergänzungsfächer
+
+Die Dienststelle Gymnasialbildung3 legt auf Antrag jeder Schulleitung für jede Schule
+die Schwerpunkt- und die Ergänzungsfächer fest.
+1
+
+2
+
+Mit der Wahl des Schwerpunkt- und des Ergänzungsfachs verleihen die Lernenden ihrer Ausbildung am Gymnasium den Bildungsschwerpunkt. Ein Wechsel des Schwerpunkt- und/oder des Ergänzungsfachs ist im Ausnahmefall auf begründetes Gesuch hin
+möglich. *
+2
 3
-Gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13), wurden die
-Absätze 1 und 3 neu gefasst sowie Absatz 4 eingefügt.
-4
-Gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13), wurden die
-Absätze 1 und 3 neu gefasst sowie Absatz 4 eingefügt.
-5
+
 SRL Nr. 506. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
-6
-Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-7
-Fassung gemäss Änderung vom 15. April 2008, in Kraft seit dem 1. August 2008 (G 2008 162).
+Gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13), wurde in
+den §§ 5, 9, 12, 39 und 50 die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle
+Gymnasialbildung» ersetzt.
 
 Nr. 502
 
-§5
-
 3
-Schwerpunkt- und Ergänzungsfächer
 
-1
-
-Die Dienststelle Gymnasialbildung 8 legt auf Antrag jeder Schulleitung für jede Schule
-die Schwerpunkt- und die Ergänzungsfächer fest.
-2
-
-Mit der Wahl des Schwerpunkt- und des Ergänzungsfachs verleihen die Lernenden
-ihrer Ausbildung am Gymnasium den Bildungsschwerpunkt. Ein Wechsel des Schwerpunkt- und/oder des Ergänzungsfachs ist im Ausnahmefall auf begründetes Gesuch hin
-möglich. 9
-
-§6
+§ 6
 
 Integrationsfächer und Poolstunden
 Integrationsfächer sind Lernbereiche, die nicht als eigentliches Fach, sondern integriert
@@ -146,23 +138,23 @@ in einem oder mehreren Fächern angeboten werden.
 
 2
 
-Poolstunden sind Zeitgefässe innerhalb der Wochenstundentafel, die nicht einem
-bestimmten Fach zugeschrieben sind.
+Poolstunden sind Zeitgefässe innerhalb der Wochenstundentafel, die nicht einem bestimmten Fach zugeschrieben sind.
 
-§7
+§ 7
 1
 
 Freifächer
-
 Neben den obligatorischen Fächern können Freifächer angeboten werden.
 
 2
+
 Die Schulleitung entscheidet, welche Fächer angeboten werden und ab welcher Klasse
 sie besucht werden können.
 3
 
 Bei der Festlegung des Angebots werden die finanziellen und die räumlichen Möglichkeiten der Schule und die Bedürfnisse der Lernenden berücksichtigt.
 4
+
 Die Lernenden dürfen mit Ausnahme des Instrumentalunterrichts in der Regel nur dann
 Freifächer belegen, wenn sie im letzten Zeugnis einen Durchschnitt von mindestens 4,2
 gemäss § 34 erreicht haben. Über Ausnahmen entscheidet die Schulleitung.
@@ -170,46 +162,27 @@ gemäss § 34 erreicht haben. Über Ausnahmen entscheidet die Schulleitung.
 
 Die Leistungsbeurteilung in Freifächern kann im Zeugnis aufgeführt werden.
 
-§8
+§ 8
 
 Instrumentalunterricht
-
-1
-
 Für Studierende mit Musik als Maturafach (Grundlagenfach, Schwerpunktfach oder
 Ergänzungsfach) ist der Unterricht in einem Instrument oder in Sologesang obligatorisch. Zudem sind diese Studierenden verpflichtet, in einem ihrem Ausbildungsstand
-entsprechenden Ensemble, Chor oder Orchester der Gymnasien mitzuwirken. Die Schulleitung kann das Mitwirken in einem Ensemble einer Musikschule als Erfüllung des
-Ensemble-Obligatoriums anerkennen. 10
-
-8
-Gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13), wurde in
-den §§ 5, 9, 12, 39 und 50 die Bezeichnung «Bildungs- und Kulturdepartement» durch «Dienststelle
-Gymnasialbildung» ersetzt.
-9
-Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
-10
-Fassung gemäss Änderung vom 3. Juli 2012, in Kraft seit dem 1. August 2012 (G 2012 180).
-
-4
-
-Nr. 502
+entsprechenden Ensemble, Chor oder Orchester der Gymnasien mitzuwirken. Die Schulleitung kann das Mitwirken in einem Ensemble einer Musikschule als Erfüllung des Ensemble-Obligatoriums anerkennen. *
+1
 
 2
 
 Die Schulleitung kann Studierende auf begründetes Gesuch hin vom Instrumental- oder
 vom Gesangsunterricht dispensieren.
-
 3
 
-Der Instrumental- oder der Gesangsunterricht kann an den Gymnasien des Kantons
-Luzern, an den kommunalen Musikschulen oder an der Hochschule Luzern – Musik
-belegt werden. 11
-
+Der Instrumental- oder der Gesangsunterricht kann an den Gymnasien des Kantons Luzern, an den kommunalen Musikschulen oder an der Hochschule Luzern – Musik belegt
+werden. *
 4
 
-Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten. 12
+Die Lektionen im Einzelunterricht dauern in der Regel 40 Minuten. *
 
-§9
+§ 9
 1
 2
 
@@ -217,83 +190,83 @@ Klassenbestände
 Die Klassenbestände betragen mindestens 14 Lernende und höchstens 24 Lernende.
 Die Dienststelle Gymnasialbildung kann Ausnahmen bewilligen.
 
-II. Organe
-1. Dienststelle Gymnasialbildung 13
-§ 9a 14
-Die Dienststelle Gymnasialbildung ist die zuständige Dienststelle gemäss § 26a des
-Gesetzes über die Gymnasialbildung vom 12. Februar 2001 15.
+4
 
-2. Schulkommission
+Nr. 502
+
+2 Organe
+2.1 Dienststelle Gymnasialbildung *
+§ 9a *
+1
+
+Die Dienststelle Gymnasialbildung ist die zuständige Dienststelle gemäss § 26a des
+Gesetzes über die Gymnasialbildung vom 12. Februar 20014.
+
+2.2 Schulkommission
 § 10
 
 Wahl und Zusammensetzung
-
+Der Regierungsrat wählt für jede Kantonsschule eine Schulkommission von mindestens fünf Mitgliedern für eine Amtszeit von vier Jahren. Er bestimmt den Präsidenten
+bzw. die Präsidentin. Im Übrigen konstituiert und organisiert sich die Kommission selber.
 1
 
-Der Regierungsrat wählt für jede Kantonsschule eine Schulkommission von mindestens fünf Mitgliedern für eine Amtszeit von vier Jahren. Er bestimmt den Präsidenten
-bzw. die Präsidentin. Im Übrigen konstituiert und organisiert sich die Kommission
-selber.
+Das Bildungs- und Kulturdepartement5 erstellt ein Anforderungsprofil für die Mitglieder der Schulkommission.
 2
 
-Das Bildungs- und Kulturdepartement 16 erstellt ein Anforderungsprofil für die Mitglieder der Schulkommission.
+3
 
-11
+In der Regel nehmen die Schulleitung und, sofern dies von der Schulkommission angeordnet wurde, eine Vertretung der Lehrpersonen mit beratender Stimme an den Sitzungen der Schulkommission teil. *
 
-Fassung gemäss Änderung vom 3. Juli 2012, in Kraft seit dem 1. August 2012 (G 2012 180).
-Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
-14
-Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
-15
+§ 11 *
+
+Aufgaben
+Die Schulkommission
+a.
+überprüft die Umsetzung der kantonalen Strategie sowie des Konzeptes für die
+Qualitätssicherung und -entwicklung an der Schule,
+b.
+sorgt im Rahmen der kantonalen Mittelschulpolitik zusammen mit der Schulleitung für die Verankerung der Schule in der Region,
+c.
+arbeitet mit der Schulleitung zusammen und wird von ihr regelmässig über das
+Angebot, die Organisation und den Schulbetrieb informiert,
+d.
+pflegt den Kontakt zu den Lehrpersonen,
+e.
+gibt sich ein Geschäftsreglement.
+2
+Die Entschädigung für die Kommissionstätigkeit richtet sich nach der Besoldungsverordnung für das Staatspersonal vom 24. September 20026.
+1
+
+4
+5
+
+6
+
 SRL Nr. 501
-12
-13
+Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
+(G 2003 89), wurde in den §§ 1, 5, 9, 10, 12, 13, 39 und 50 die Bezeichnung «Bildungsdepartement» durch «Bildungs- und Kulturdepartement» ersetzt.
+SRL Nr. 73a
 
 Nr. 502
 
 5
 
-3
-In der Regel nehmen die Schulleitung und, sofern dies von der Schulkommission angeordnet wurde, eine Vertretung der Lehrpersonen mit beratender Stimme an den Sitzungen der Schulkommission teil. 17
-
-§ 11 18
-
-Aufgaben
-
-1
-
-Die Schulkommission
-a. überprüft die Umsetzung der kantonalen Strategie sowie des Konzeptes für die
-Qualitätssicherung und -entwicklung an der Schule,
-b. sorgt im Rahmen der kantonalen Mittelschulpolitik zusammen mit der Schulleitung
-für die Verankerung der Schule in der Region,
-c. arbeitet mit der Schulleitung zusammen und wird von ihr regelmässig über das
-Angebot, die Organisation und den Schulbetrieb informiert,
-d. pflegt den Kontakt zu den Lehrpersonen,
-e. gibt sich ein Geschäftsreglement.
-
-2
-Die Entschädigung für die Kommissionstätigkeit richtet sich nach der Besoldungsverordnung für das Staatspersonal vom 24. September 2002 19.
-
 § 12
 
 Qualifizierung
-
-1
-
 Neumitglieder werden durch die Dienststelle Gymnasialbildung in ihre Aufgabe eingeführt.
+1
 
 2
 
-Die Dienststelle Gymnasialbildung sorgt für ein bedarfsgerechtes Weiterbildungsangebot für Schulkommissionsmitglieder. 20
+Die Dienststelle Gymnasialbildung sorgt für ein bedarfsgerechtes Weiterbildungsangebot für Schulkommissionsmitglieder. *
 
-§ 13 21
+§ 13 *
 
 Präsidentenkonferenz
-
+Die Präsidentinnen und Präsidenten der Schulkommissionen bilden die Präsidentenkonferenz.
 1
 
-Die Präsidentinnen und Präsidenten der Schulkommissionen bilden die Präsidentenkonferenz.
 2
 
 Diese berät das Bildungs- und Kulturdepartement sowie die Dienststelle Gymnasialbildung in Fragen der Strategie der kantonalen Mittelschulpolitik.
@@ -305,51 +278,40 @@ gymnasialen Fragen.
 
 Die Präsidentenkonferenz wird von der Dienststelle Gymnasialbildung geleitet.
 
-16
-
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde in den §§ 1, 5, 9, 10, 12, 13, 39 und 50 die Bezeichnung «Bildungsdepartement»
-durch «Bildungs- und Kulturdepartement» ersetzt.
-17
-Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
-18
-Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
-19
-SRL Nr. 73a
-20
-Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
-21
-Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
-
-6
-
-Nr. 502
-
-3. Schulleitung, Schulkonferenz und Klassenkonferenz
+2.3 Schulleitung, Schulkonferenz und Klassenkonferenz
 § 14
 
 Schulleitung
 Die Schulleitung
-a. entscheidet im Rahmen des Einigungsverfahrens über den Übertritt von der Volksschule in das Gymnasium,
-b. entscheidet über die Aufnahme von ausserkantonalen Lernenden, von Lernenden aus
-nichtgymnasialen Mittelschulen und aus Privatschulen sowie von Gästen und Hospitierenden,
-c. entscheidet über Gesuche um den Wechsel eines Schwerpunkt- oder eines Ergänzungsfachs,
-d. entscheidet über die Gewährung von Förderangeboten,
-e. entscheidet in allen übrigen Fragen des Angebots, der Organisation und des
+a.
+entscheidet im Rahmen des Einigungsverfahrens über den Übertritt von der Volksschule in das Gymnasium,
+b.
+entscheidet über die Aufnahme von ausserkantonalen Lernenden, von Lernenden
+aus nichtgymnasialen Mittelschulen und aus Privatschulen sowie von Gästen und
+Hospitierenden,
+c.
+entscheidet über Gesuche um den Wechsel eines Schwerpunkt- oder eines Ergänzungsfachs,
+d.
+entscheidet über die Gewährung von Förderangeboten,
+e.
+entscheidet in allen übrigen Fragen des Angebots, der Organisation und des
 Betriebs, soweit die Entscheidungskompetenz nicht einer andern Stelle zugeordnet
 ist.
+1
 
 § 15
 1
+2
 
 Schulkonferenz
-
 Die Schulkonferenz besteht aus allen Lehrpersonen der Schule.
-
-2
 
 Sie berät die Schulleitung in der pädagogischen und betrieblichen Leitung, Führung
 und Entwicklung der Schule.
+
+6
+
+Nr. 502
 
 § 16
 1
@@ -359,8 +321,8 @@ Klassenkonferenz
 Die Klassenkonferenz besteht aus allen Fachlehrpersonen einer Klasse.
 Sie legt die Zeugniseinträge fest und entscheidet über die Promotion der Lernenden.
 
-III. Aufnahme
-1. Langzeit- und Kurzzeitgymnasien
+3 Aufnahme
+3.1 Langzeit- und Kurzzeitgymnasien
 § 17
 1
 
@@ -368,20 +330,17 @@ Grundsatz
 Die Aufnahme an ein Gymnasium ist auf Beginn eines Schuljahres möglich.
 
 2
+
 Während eines Schuljahres werden Lernende nur aufgenommen, wenn besondere
 Gründe vorliegen.
 
-Nr. 502
+§ 18 *
 
-§ 18 22
-
-7
 Übertritt aus der Volksschule
-
+Für die Aufnahme in ein Langzeit- oder Kurzzeitgymnasium gelten die Bestimmungen
+der Verordnung über die Übertrittsverfahren in der Volksschule vom 15. Mai 2007 7.
 1
 
-Für die Aufnahme in ein Langzeit- oder Kurzzeitgymnasium gelten die Bestimmungen
-der Verordnung über die Übertrittsverfahren in der Volksschule vom 15. Mai 2007 23.
 2
 
 Der Übertritt von der Sekundarschule in die 2. oder 3. Klasse eines Langzeitgymnasiums ist in begründeten Fällen möglich. Die Schulleitung entscheidet aufgrund eines
@@ -391,22 +350,27 @@ und/oder eine schulpsychologische Eignungsabklärung anordnen.
 § 19
 
 Übertritt aus anderen Schulen
-Wer von einem Gymnasium des Kantons Luzern in den gleichen Ausbildungsgang
-eines anderen Gymnasiums des Kantons Luzern übertritt, behält den bisherigen
-Promotionsstatus.
+Wer von einem Gymnasium des Kantons Luzern in den gleichen Ausbildungsgang eines anderen Gymnasiums des Kantons Luzern übertritt, behält den bisherigen Promotionsstatus.
 1
 
 2
 
-Der Übertritt von einem Langzeitgymnasium des Kantons Luzern in ein Kurzzeitgymnasium des Kantons Luzern ist in begründeten Fällen möglich. Voraussetzung ist in
-jedem Fall die Promotion an der bisherigen Schule. Die Schulleitung entscheidet über
-die Aufnahme.
+Der Übertritt von einem Langzeitgymnasium des Kantons Luzern in ein Kurzzeitgymnasium des Kantons Luzern ist in begründeten Fällen möglich. Voraussetzung ist in jedem Fall die Promotion an der bisherigen Schule. Die Schulleitung entscheidet über die
+Aufnahme.
 3
 
 Die Aufnahme von Lernenden aus nichtgymnasialen Mittelschulen, ausserkantonalen
 Gymnasien und Privatschulen ist möglich. Die Schulleitung entscheidet aufgrund eines
 Aufnahmegesprächs und der vorliegenden Zeugnisse. Sie kann eine Aufnahmeprüfung
-und/oder eine schulpsychologische Eignungsabklärung anordnen. 24
+und/oder eine schulpsychologische Eignungsabklärung anordnen. *
+
+7
+
+SRL Nr. 405b
+
+Nr. 502
+
+7
 
 § 20
 1
@@ -415,166 +379,141 @@ Probezeit
 Die Aufnahme gemäss § 19 Absatz 3 erfolgt probeweise.
 
 2
+
 Am Ende des Schuljahres entscheidet die Klassenkonferenz über die Promotion oder
 die Entlassung. In begründeten Fällen ist die Versetzung in eine tiefere Klasse möglich,
-sofern dafür eine schulpsychologische Empfehlung vorliegt. 25
+sofern dafür eine schulpsychologische Empfehlung vorliegt. *
 3
+
 Definitiv aufgenommen wird, wer die Voraussetzungen der Promotion gemäss § 33
-oder § 33a erfüllt. 26
+oder § 33a erfüllt. *
 4
 
 Bei einem Eintritt im zweiten Semester kann die Klassenkonferenz die Probezeit um
 ein Jahr verlängern, wenn begründete Aussicht besteht, dass die oder der Lernende sich
-die fehlenden Kenntnisse noch aneignen wird. 27
+die fehlenden Kenntnisse noch aneignen wird. *
 
-22
+§ 21
 
-Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
-SRL Nr. 405b
-Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
-25
-Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-26
-Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-27
-Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-23
-24
+Gäste
+Als Gäste für höchstens ein Jahr können in Gymnasien aufgenommen werden:
+a.
+Lernende, die im Grossen und Ganzen die Voraussetzungen für den Eintritt in eine
+bestimmte Klasse erfüllen, in einzelnen Fächern aber noch nicht den Stand der
+Klasse erreicht haben,
+b.
+fremdsprachige Lernende, die wegen sprachlicher Schwierigkeiten noch nicht den
+gesamten Unterricht besuchen können,
+c.
+Lernende, die aus gesundheitlichen Gründen vorübergehend nicht sämtliche Unterrichtsfächer besuchen können,
+d.
+Lernende, die im Rahmen des Studierendenaustauschs ein Gymnasium besuchen
+möchten.
+2
+Lernende, welche die Aufnahmeprüfung nicht bestanden haben oder im Verlauf eines
+ordentlichen Übertrittsverfahrens abgewiesen wurden, können nicht als Gäste aufgenommen werden.
+1
+
+3
+
+Über die Aufnahme und eine allfällige Wegweisung von Gästen entscheidet die Schulleitung.
+4
+
+Die Schulleitung kann Gäste als ordentliche Lernende aufnehmen, sofern sie die Promotionsbedingungen gemäss § 33 oder § 33a erfüllen. *
+
+§ 22
+
+Hospitierende
+Die Schulleitung kann Kandidatinnen und Kandidaten, die ein begründetes Interesse
+und genügende Vorkenntnisse nachweisen, den Besuch einzelner Fächer in Klassen der
+Oberstufe des Langzeitgymnasiums sowie in Klassen des Kurzzeitgymnasiums gestatten.
+1
 
 8
 
 Nr. 502
 
-§ 21
-
-Gäste
-
-1
-
-Als Gäste für höchstens ein Jahr können in Gymnasien aufgenommen werden:
-a. Lernende, die im Grossen und Ganzen die Voraussetzungen für den Eintritt in eine
-bestimmte Klasse erfüllen, in einzelnen Fächern aber noch nicht den Stand der Klasse erreicht haben,
-b. fremdsprachige Lernende, die wegen sprachlicher Schwierigkeiten noch nicht den
-gesamten Unterricht besuchen können,
-c. Lernende, die aus gesundheitlichen Gründen vorübergehend nicht sämtliche Unterrichtsfächer besuchen können,
-d. Lernende, die im Rahmen des Studierendenaustauschs ein Gymnasium besuchen
-möchten.
-2
-Lernende, welche die Aufnahmeprüfung nicht bestanden haben oder im Verlauf eines
-ordentlichen Übertrittsverfahrens abgewiesen wurden, können nicht als Gäste aufgenommen werden.
-3
-Über die Aufnahme und eine allfällige Wegweisung von Gästen entscheidet die Schulleitung.
-4
-
-Die Schulleitung kann Gäste als ordentliche Lernende aufnehmen, sofern sie die Promotionsbedingungen gemäss § 33 oder § 33a erfüllen. 28
-
-§ 22
-
-Hospitierende
-
-Die Schulleitung kann Kandidatinnen und Kandidaten, die ein begründetes Interesse und
-genügende Vorkenntnisse nachweisen, den Besuch einzelner Fächer in Klassen der
-Oberstufe des Langzeitgymnasiums sowie in Klassen des Kurzzeitgymnasiums
-gestatten.
-
-2. Maturitätsschule für Erwachsene
+3.2 Maturitätsschule für Erwachsene
 § 23
 
 Aufnahme in den Vorkurs
-
-1
-
 Für die Aufnahme in den Vorkurs müssen folgende Voraussetzungen erfüllt sein:
-a. Vollendung des zwanzigsten Altersjahres spätestens am 31. Dezember vor dem
+a.
+Vollendung des zwanzigsten Altersjahres spätestens am 31. Dezember vor dem
 Eintritt,
-b. abgeschlossene Berufslehre oder mindestens dreijährige Berufstätigkeit beziehungsweise Arbeit im Haushalt.
-
+b.
+abgeschlossene Berufslehre oder mindestens dreijährige Berufstätigkeit beziehungsweise Arbeit im Haushalt.
 2
-
 Die Altersgrenze kann in Ausnahmefällen um höchstens ein Jahr herabgesetzt werden.
+1
 
 3
 
 Über die Aufnahme führt die Schulleitung mit den Interessentinnen und Interessenten
 bei Bedarf ein Gespräch.
-28
-
-Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-
-Nr. 502
 
 § 24
 
-9
 Aufnahme in das erste Semester
-
-1
-
 Für die definitive Aufnahme in das erste Semester müssen folgende Voraussetzungen
 erfüllt sein:
-a. Besuch des Vorkurses,
-b. in den Fächern des Vorkurses ein Zeugnisdurchschnitt von mindestens 4,3 und
+a.
+Besuch des Vorkurses,
+b.
+in den Fächern des Vorkurses ein Zeugnisdurchschnitt von mindestens 4,3 und
 höchstens ein Mangelpunkt.
 2
-
 Über die Aufnahme entscheidet die Klassenkonferenz.
+1
 
 § 25
 
 Eintritt ohne Vorkurs
 Der Eintritt ohne Vorkurs ist bis zum dritten Semester jeweils auf Beginn eines Semesters möglich, sofern die Voraussetzungen nach § 23 erfüllt sind.
-
 1
 
 2
+
 Die Fachlehrpersonen und die Schulleitung legen die Aufnahmebedingungen entsprechend den Vorkenntnissen der Interessentinnen und Interessenten fest.
 3
 
 Die Schulleitung entscheidet aufgrund einer individuellen Abklärung über die Aufnahme.
 
-IV. Zeugnisse und Notengebung
+4 Zeugnisse und Notengebung
 § 26
 1
+2
 
 Zeugnisse der Langzeit- und Kurzzeitgymnasien
+Die Lernenden erhalten am Ende jeden Semesters ein Zeugnis. *
 
-Die Lernenden erhalten am Ende jeden Semesters ein Zeugnis. 29
-
-2
 Das Zeugnis enthält Leistungsnoten, allfällige Lernberichte, die Beurteilung des
 Arbeitsverhaltens und des Verhaltens in der Gemeinschaft, Absenzen sowie Beschlüsse
 und allfällige Bemerkungen der Klassenkonferenz.
+
+Nr. 502
+
+9
+
 3
-Massgebend für die Promotion ist das Zeugnis am Ende jedes Schuljahres. Das Zeugnis am Ende des ersten Semesters jedes Schuljahres hat nur informativen Charakter. 30
+
+Massgebend für die Promotion ist das Zeugnis am Ende jedes Schuljahres. Das Zeugnis am Ende des ersten Semesters jedes Schuljahres hat nur informativen Charakter. *
 4
 
-In den Promotionsfächern gelten die Noten im Jahreszeugnis als Jahresnoten, unabhängig davon, ob sie ein Semester oder ein Jahr unterrichtet wurden. 31
+In den Promotionsfächern gelten die Noten im Jahreszeugnis als Jahresnoten, unabhängig davon, ob sie ein Semester oder ein Jahr unterrichtet wurden. *
 
 § 27
 
 Zeugnisse der Maturitätsschule für Erwachsene
-
+Am Ende des Vorkurses sowie am Ende des zweiten, des vierten und des sechsten Semesters erhalten die Lernenden ein Zeugnis.
 1
 
-Am Ende des Vorkurses sowie am Ende des zweiten, des vierten und des sechsten
-Semesters erhalten die Lernenden ein Zeugnis.
 2
 
 Das Zeugnis enthält die Leistungsnoten, allfällige Lernberichte sowie Beschlüsse und
 allfällige Bemerkungen der Klassenkonferenz.
-29
-30
-31
-
-Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-Fassung gemäss Änderung vom 19. Januar 2010, in Kraft seit dem 1. August 2010 (G 2010 15).
-Eingefügt durch Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-
-10
-
-Nr. 502
-
 3
+
 Am Ende des ersten, des dritten und des fünften Semesters wird von den Lernenden
 und von den Lehrpersonen ein Zwischenbericht erstellt.
 
@@ -585,16 +524,25 @@ Leistungsbeurteilung
 Die Leistungsbeurteilung orientiert sich an den Lehrplänen und an den Lernzielen.
 
 2
-Die Leistungen werden mit den folgenden ganzen und den dazwischenliegenden
-halben Noten bewertet:
-6 = sehr gut
-3 = ungenügend
-5 = gut
-2 = schwach
-4 = genügend
-1 = sehr schwach
-3
 
+Die Leistungen werden mit den folgenden ganzen und den dazwischenliegenden halben Noten bewertet:
+Note
+
+Bedeutung
+
+6
+sehr gut
+5
+gut
+4
+genügend
+3
+ungenügend
+2
+schwach
+1
+sehr schwach
+3
 Aus der Differenz zwischen der Note 4 und tieferen Werten ergeben sich ganze und
 halbe Mangelpunkte.
 4
@@ -609,58 +557,65 @@ Die Schulleitung entscheidet über die Ergänzung der Noten mit Lernberichten.
 § 29
 
 Verhaltensbeurteilungen
-
 Das Arbeitsverhalten und das Verhalten in der Gemeinschaft werden mit den folgenden
 ganzen Noten beurteilt:
-I = gut
-II = mangelhaft
-III = ungenügend.
+1
+
+Note
+
+Bedeutung
+
+I
+II
+III
+
+gut
+mangelhaft
+ungenügend
+
+10
+
+Nr. 502
 
 § 30
 
 Festlegung der Noten
-
-1
-
 Die Zeugnisnoten werden von den Fachlehrpersonen gestützt auf die Lernkontrollen
 erteilt.
+1
+
 2
 
 Die Zeugnisnoten an Langzeit- und Kurzzeitgymnasien setzen sich aus der Bewertung
-von mindestens zwei schriftlichen oder gleichwertig dokumentierten Arbeiten je Semester zusammen. Die Schulleitung kann Ausnahmen vorsehen. 32
-
+von mindestens zwei schriftlichen oder gleichwertig dokumentierten Arbeiten je Semester zusammen. Die Schulleitung kann Ausnahmen vorsehen. *
 3
 
 Die Zeugnisnoten an der Maturitätsschule für Erwachsene setzen sich aus mindestens
 vier Einzelnoten, im Vorkurs aus mindestens zwei Einzelnoten, zusammen.
 4
+
 Liegen wichtige Gründe wie Krankheit, Unfall oder begründete Ortsabwesenheit über
 längere Zeit vor, kann die Schulleitung auf die Notengebung ganz oder teilweise verzichten.
 
-32
+§ 31 *
 
-Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-
-Nr. 502
-
-§ 31 33
-
-11
 Zwischenberichte
-
 Sofern die Promotion von Lernenden eines Langzeit- oder Kurzzeitgymnasiums gefährdet oder deren Verhalten ungenügend ist, kann die Schule während des Schuljahres
 mündliche oder schriftliche Zwischenberichte abgeben.
+1
 
-V. Promotion
+5 Promotion
 § 32
 
 Promotionsfächer
-
 Promotionsfächer sind:
-a. die in der Wochenstundentafel aufgeführten Grundlagenfächer sowie das Schwerpunkt- und das Ergänzungsfach,
-b. alle Zusatzfächer mit Ausnahme der Klassenstunde.
+a.
+die in der Wochenstundentafel aufgeführten Grundlagenfächer sowie das Schwerpunkt- und das Ergänzungsfach,
+b.
+alle Zusatzfächer mit Ausnahme der Klassenstunde.
+1
 
-§ 33 34
+§ 33 *
 
 Promotion an Langzeit- und Kurzzeitgymnasien
 An den Langzeit- und Kurzzeitgymnasien entscheidet die Klassenkonferenz am Ende
@@ -668,20 +623,25 @@ des Schuljahres über die Promotion der Lernenden in das nächste Schuljahr.
 1
 
 2
-Bei schuljahrübergreifenden Auszeiten entscheidet die Klassenkonferenz über die
-Promotion nach der Rückkehr der Lernenden auf der Basis der Noten aus den beiden
-Teil-Schuljahren.
+
+Bei schuljahrübergreifenden Auszeiten entscheidet die Klassenkonferenz über die Promotion nach der Rückkehr der Lernenden auf der Basis der Noten aus den beiden TeilSchuljahren.
 3
+
 Lernende werden promoviert, wenn ihr Jahreszeugnis
-a. einen Durchschnitt gemäss § 34 Absatz 1 von mindestens 4,00 und in den Promotionsfächern gemäss § 34 Absatz 2 höchstens eineinhalb Mangelpunkte oder
-b. einen Durchschnitt von mindestens 4,30 und höchstens zwei Mangelpunkte aufweist.
+a.
+einen Durchschnitt gemäss § 34 Absatz 1 von mindestens 4,00 und in den Promotionsfächern gemäss § 34 Absatz 2 höchstens eineinhalb Mangelpunkte oder
+b.
+einen Durchschnitt von mindestens 4,30 und höchstens zwei Mangelpunkte aufweist.
+
+Nr. 502
+
+11
+
 4
 
-Von den Bestimmungen über die Wirkung der Einzelnoten können Ausnahmen
-gemacht werden, wenn schwere gesundheitliche Störungen oder andere triftige Gründe
-ungenügende Leistungen in einzelnen Fächern milder beurteilen lassen.
+Von den Bestimmungen über die Wirkung der Einzelnoten können Ausnahmen gemacht werden, wenn schwere gesundheitliche Störungen oder andere triftige Gründe ungenügende Leistungen in einzelnen Fächern milder beurteilen lassen.
 
-§ 33a 35
+§ 33a *
 
 Promotion an der Maturitätsschule für Erwachsene
 An der Maturitätsschule für Erwachsene entscheidet die Klassenkonferenz am Ende
@@ -693,23 +653,11 @@ Schuljahr.
 
 Lernende werden promoviert, wenn in ihrem Jahreszeugnis die doppelte Summe ihrer
 Mangelpunkte nicht grösser ist als die einfache Summe ihrer Pluspunkte.
-33
-34
-35
-
-Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-Eingefügt durch Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-
-12
-
-Nr. 502
-
 3
-Von den Bestimmungen über die Wirkung der Einzelnoten können Ausnahmen
-gemacht werden, wenn schwere gesundheitliche Störungen oder andere triftige Gründe
-ungenügende Leistungen in einzelnen Fächern milder beurteilen lassen.
+
+Von den Bestimmungen über die Wirkung der Einzelnoten können Ausnahmen gemacht werden, wenn schwere gesundheitliche Störungen oder andere triftige Gründe ungenügende Leistungen in einzelnen Fächern milder beurteilen lassen.
 4
+
 Die Promotion kann Lernenden verweigert werden, wenn sie mehr als einen Sechstel
 der erteilten Unterrichtsstunden nicht besucht haben.
 
@@ -717,7 +665,6 @@ der erteilten Unterrichtsstunden nicht besucht haben.
 1
 
 Notendurchschnitt und Mangelpunkte
-
 Für den Durchschnitt im Zeugnis zählen sämtliche Promotionsfächer gemäss § 32.
 
 2
@@ -725,8 +672,19 @@ Für den Durchschnitt im Zeugnis zählen sämtliche Promotionsfächer gemäss §
 Für die Berechnung der Mangelpunkte zählen sämtliche Promotionsfächer gemäss § 32
 mit Ausnahme von Tastaturschreiben, Technischem Gestalten und Hauswirtschaft.
 
-§§ 35–37 36
-§ 38 37
+§ 35 *
+
+…
+
+§ 36 *
+
+…
+
+§ 37 *
+
+…
+
+§ 38 *
 
 Wiederholung von Schuljahren
 Lernende, welche die Promotionsbedingungen nicht erfüllen, haben das Schuljahr zu
@@ -740,49 +698,44 @@ Lernende dürfen in der Regel nur einmal ein Schuljahr wiederholen. Eine zweite 
 
 Eine Wiederholung des ersten Schuljahres an Langzeit- und Kurzzeitgymnasien ist in
 der Regel nicht möglich.
-
 4
+5
 
 Das gleiche Schuljahr kann nur einmal wiederholt werden.
 
-5
-
 Für Lernende, welche die Maturitätsprüfung nicht bestanden haben, gelten die Absätze
 2 und 4 nicht.
+
+12
+
+Nr. 502
+
 6
 
 An der Maturitätsschule für Erwachsene können der Vorkurs sowie ein weiteres Schuljahr wiederholt werden.
 
-VI. Betriebliche Bestimmungen
+6 Betriebliche Bestimmungen
 § 39
 
 Lehrmittel und Schulmaterial
-
+Lehrmittel wie Bücher und Kopien, die zum Erreichen der Lernziele während der obligatorischen Schulzeit notwendig sind, sind unentgeltlich.
 1
 
-Lehrmittel wie Bücher und Kopien, die zum Erreichen der Lernziele während der obligatorischen Schulzeit notwendig sind, sind unentgeltlich.
 2
+
+Für Lehrmittel in der nachobligatorischen Schulzeit kommen die Lernenden selber auf.
+Umfasst ein Lehrmittel sowohl Schulstoff der obligatorischen als auch der nachobligatorischen Schulzeit, haben die Lernenden für den nachobligatorischen Teil aufzukommen.
+Verlassen Lernende die Kantonsschule vor oder mit Ablauf der obligatorischen Schulzeit, erhalten sie die Kosten für den nachobligatorischen Teil gegen Rückgabe des Lehrmittels rückerstattet. *
+3
 
 Für das Schulmaterial kommen die Lernenden selber auf. Die Dienststelle Gymnasialbildung legt einen Höchstbetrag fest.
-36
-37
-
-Aufgehoben durch Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-Fassung gemäss Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-
-Nr. 502
 
 § 40
-
-13
-Prüfungen
-
 1
-
-Die Lernenden haben die von den Lehrpersonen angeordneten Prüfungen abzulegen.
-
 2
 
+Prüfungen
+Die Lernenden haben die von den Lehrpersonen angeordneten Prüfungen abzulegen.
 Lernende, die Unregelmässigkeiten begehen, können disziplinarisch bestraft werden.
 
 § 41
@@ -793,19 +746,14 @@ Die Lernenden einer Schule oder einer Abteilung können eine Organisation bilden
 
 2
 
-Die Beziehung zwischen der Organisation und der Schulleitung ist in Statuten zu
-regeln. Die Statuten sind von der Schulkommission zu genehmigen.
+Die Beziehung zwischen der Organisation und der Schulleitung ist in Statuten zu regeln. Die Statuten sind von der Schulkommission zu genehmigen.
 
 § 42
-
-Urlaub
-
 1
-
-Die Schulleitung kann Lernenden auf begründetes Gesuch hin Urlaub erteilen.
-
 2
 
+Urlaub
+Die Schulleitung kann Lernenden auf begründetes Gesuch hin Urlaub erteilen.
 Die Schulleitung regelt das Nähere in Richtlinien.
 
 § 43
@@ -819,85 +767,79 @@ Fächer dispensieren.
 
 Die Schulleitung regelt das Nähere in Richtlinien.
 
+Nr. 502
+
+13
+
 § 44
 
 Absenzen
-
+Lernende, die dem Unterricht ferngeblieben sind, ohne vorher Urlaub oder Dispens erhalten zu haben, haben nachträglich eine schriftliche Entschuldigung vorzuweisen. Die
+Schulleitung regelt das Nähere in Richtlinien.
 1
 
-Lernende, die dem Unterricht ferngeblieben sind, ohne vorher Urlaub oder Dispens
-erhalten zu haben, haben nachträglich eine schriftliche Entschuldigung vorzuweisen. Die
-Schulleitung regelt das Nähere in Richtlinien.
 2
 
 Lernende, die dem Unterricht unbegründet fernbleiben, können disziplinarisch bestraft
 werden.
-
 3
 
-Die Absenzen an Langzeit- und Kurzzeitgymnasien werden jeweils Ende Semester
-abgerechnet und im Jahreszeugnis semesterweise ausgewiesen. 38
+Die Absenzen an Langzeit- und Kurzzeitgymnasien werden jeweils Ende Semester abgerechnet und im Jahreszeugnis semesterweise ausgewiesen. *
 
-§ 44a 39
+§ 44a *
 
 Ausschluss aus der Maturitätsschule für Erwachsene
-
 Lernende, welche ihren Zahlungspflichten trotz Mahnung nicht nachkommen, können
 von der Maturitätsschule für Erwachsene ausgeschlossen werden.
+1
 
 § 45
 1
 
 Austritt aus der Schule
-
 Schulaustritte sind der Schulleitung schriftlich mitzuteilen.
 
-38
-39
-
-Eingefügt durch Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-Eingefügt durch Änderung vom 27. Oktober 2009, in Kraft seit dem 1. August 2010 (G 2009 341).
-
-14
-
-Nr. 502
-
 2
+
 Lernende, die während der obligatorischen Schulpflicht austreten oder austreten müssen, haben ihre Schulpflicht in einer anderen Schule zu erfüllen.
 
-§ 45a 40
+§ 45a *
 
 Sicherheit beim Schwimmen und Baden
 Bei den Langzeit- und den Kurzzeitgymnasien muss das Schwimmen und Baden im
 schulischen Rahmen, insbesondere während des Schwimmunterrichts, auf Schulreisen,
 Ausflügen und Anlässen jeder Art, von mindestens einer erwachsenen Person überwacht
-werden, die über ein Brevet im Rettungsschwimmen der Schweizerischen Lebensrettungs-Gesellschaft (SLRG) verfügt, dessen letzte Erneuerung im Rahmen eines
-Weiterbildungskurses nicht mehr als vier Jahre zurückliegt.
-
-§ 45b 41
-
-Betriebliche Sicherheit
-
+werden, die über ein Brevet im Rettungsschwimmen der Schweizerischen Lebensrettungs-Gesellschaft (SLRG) verfügt, dessen letzte Erneuerung im Rahmen eines Weiterbildungskurses nicht mehr als vier Jahre zurückliegt.
 1
 
+§ 45b *
+
+Betriebliche Sicherheit
 Die Schulleitung ist während der Unterrichtszeit für die betriebliche Sicherheit innerhalb der Schulanlage verantwortlich.
+1
+
 2
 
-... 42
+... *
 
 3
 
-... 43
+... *
 
-VII. Erziehungsberechtigte
+14
+
+Nr. 502
+
+7 Erziehungsberechtigte
 § 46
 
 Information und Mitwirkung
-Die Erziehungsberechtigten haben Anspruch auf Auskunft über den Leistungsstand
-und das Verhalten ihres unmündigen Kindes.
+Die Erziehungsberechtigten haben Anspruch auf Auskunft über den Leistungsstand und
+das Verhalten ihres unmündigen Kindes.
 1
 
 2
+
 An den offiziellen Besuchstagen können Erziehungsberechtigte und andere Interessierte in den Schulbetrieb Einsicht nehmen. Schulbesuche ausserhalb der Besuchstage sind
 nach vorheriger Absprache mit der Schulleitung möglich.
 3
@@ -905,58 +847,54 @@ nach vorheriger Absprache mit der Schulleitung möglich.
 Die Erziehungsberechtigten können mit der Schulleitung und den Lehrpersonen Schulprobleme, Erziehungsfragen und die Berufswahl ihres unmündigen Kindes besprechen
 und Anregungen unterbreiten.
 
-40
-
-Fassung gemäss Änderung vom 3. Juli 2012, in Kraft seit dem 1. August 2012 (G 2012 180).
-Eingefügt durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
-Aufgehoben durch V zum G über die Videoüberwachung vom 27. September 2011, in Kraft seit dem
-1. Januar 2012 (G 2011 276).
-43
-Aufgehoben durch V zum G über die Videoüberwachung vom 27. September 2011, in Kraft seit dem
-1. Januar 2012 (G 2011 276).
-41
-42
-
-Nr. 502
-
-15
-
-VIII. Disziplinarordnung
+8 Disziplinarordnung
 § 47
 
 Disziplinartatbestand
-
 Gegen Lernende, die gegen Bestimmungen dieser Verordnung oder anderer gestützt
 darauf erlassener Regelungen sowie gegen Anordnungen der zuständigen Organe oder
 Lehrpersonen verstossen, können Disziplinarmassnahmen verfügt werden.
+1
 
 § 48
 
 Disziplinarmassnahmen
-
-1
-
 Es können folgende Disziplinarmassnahmen verfügt werden:
-a. Verweis (mündlich oder schriftlich),
-b. Wegweisung von der Unterrichtstunde,
-c. Zusatzarbeit (Erfüllen besonderer Aufgaben während der Freizeit, in der Schule oder
-zu Hause),
-d. Wegweisung vom Unterricht für mehrere Tage oder Wochen,
-e. Androhung des Ausschlusses aus der Schule (Ultimatum),
-f. Ausschluss aus der Schule mit oder ohne Eintrag im Zeugnis.
+a.
+Verweis (mündlich oder schriftlich),
+b.
+Wegweisung von der Unterrichtstunde,
+c.
+Zusatzarbeit (Erfüllen besonderer Aufgaben während der Freizeit, in der Schule
+oder zu Hause),
+d.
+Wegweisung vom Unterricht für mehrere Tage oder Wochen,
+e.
+Androhung des Ausschlusses aus der Schule (Ultimatum),
+f.
+Ausschluss aus der Schule mit oder ohne Eintrag im Zeugnis.
 2
 Schulausschlussgründe sind hauptsächlich:
-a. der dauernde schädliche Einfluss auf andere Lernende,
-b. schwere oder wiederholte Verstösse gegen die Rechtsordnung oder gegen die Disziplinarordnung,
-c. eine erhebliche Schädigung des Ansehens der Schule.
+a.
+der dauernde schädliche Einfluss auf andere Lernende,
+b.
+schwere oder wiederholte Verstösse gegen die Rechtsordnung oder gegen die Disziplinarordnung,
+c.
+eine erhebliche Schädigung des Ansehens der Schule.
 3
-
 Lernende, welche die obligatorische Schulpflicht noch nicht erfüllt haben, werden in
 der Regel nicht ausgeschlossen.
+1
+
 4
+
 Der oder dem betroffenen Lernenden ist vor Anordnung einer Disziplinarmassnahme
 das rechtliche Gehör zu gewähren. Bei Disziplinarmassnahmen gemäss Absatz 1d–f sind
 die Erziehungsberechtigten unmündiger Lernender ebenfalls anzuhören.
+
+Nr. 502
+
+15
 
 § 49
 
@@ -969,107 +907,92 @@ und Zusatzarbeiten zu verfügen.
 
 Der Schulleitung stehen alle Disziplinarkompetenzen zu.
 
-16
-
-Nr. 502
-
-IX. Private Anbieterinnen
+9 Private Anbieterinnen
 § 50
 
 Staatliche Anerkennung von Maturitätsdiplomen
-
-1
-
 Für die staatliche Anerkennung von Maturitätsdiplomen privater Anbieterinnen wird
 vorausgesetzt, dass
-a. die Trägerschaft der Privatschule die für die staatliche Anerkennung notwendige
+a.
+die Trägerschaft der Privatschule die für die staatliche Anerkennung notwendige
 Vertrauenswürdigkeit besitzt,
-b. die an der Privatschule unterrichtenden Lehrpersonen eine gleichwertige Ausbildung
-vorweisen können wie die der öffentlichen Schulen,
-c. der Lehrplan den kantonalen Vorschriften entspricht und
-d. die Privatschule mindestens zwei Jahrgänge von Lernenden erfolgreich auf die eidgenössischen Maturitätsprüfungen vorbereitet hat 44.
+b.
+die an der Privatschule unterrichtenden Lehrpersonen eine gleichwertige Ausbildung vorweisen können wie die der öffentlichen Schulen,
+c.
+der Lehrplan den kantonalen Vorschriften entspricht und
+d. * die Privatschule mindestens zwei Jahrgänge von Lernenden erfolgreich auf die
+eidgenössischen Maturitätsprüfungen vorbereitet hat.
 2
-
-… 45
+…*
+1
 
 3
 
-Die Dienststelle Gymnasialbildung prüft, ob das für die Kantonsschulen vorgeschriebene Lernziel durch den Unterricht der privaten Anbieterinnen erreicht wird. Bei ungenügendem Unterricht wird die staatliche Anerkennung entzogen. Zudem kann die Einweisung der Lernenden, die sich noch in der obligatorischen Schulzeit befinden, in eine
-öffentliche Schule verfügt werden.
+Die Dienststelle Gymnasialbildung prüft, ob das für die Kantonsschulen vorgeschriebene Lernziel durch den Unterricht der privaten Anbieterinnen erreicht wird. Bei ungenügendem Unterricht wird die staatliche Anerkennung entzogen. Zudem kann die Einweisung der Lernenden, die sich noch in der obligatorischen Schulzeit befinden, in eine öffentliche Schule verfügt werden.
 
 § 51
 1
 
 Beiträge an private Anbieterinnen
-
 Der Kanton kann Privatschulen auf Gesuch hin Beiträge ausrichten.
 
 2
 
 Die jährlichen Kantonsbeiträge an Privatschulen werden durch den Regierungsrat im
 Rahmen des Voranschlags festgelegt.
-
 3
-Beiträge können gewährt werden, wenn die Privatschule
-a. einem öffentlichen Bedürfnis entspricht und die Kantonsschulen entlastet,
-b. den Leistungsauftrag erfüllt,
-c. während mindestens vier Jahren nach Erteilen des Leistungsauftrags erfolgreich tätig
-war.
-4
 
+Beiträge können gewährt werden, wenn die Privatschule
+a.
+einem öffentlichen Bedürfnis entspricht und die Kantonsschulen entlastet,
+b.
+den Leistungsauftrag erfüllt,
+c.
+während mindestens vier Jahren nach Erteilen des Leistungsauftrags erfolgreich
+tätig war.
+4
 Gemeindebeiträge an Privatschulen für Lernende während der obligatorischen Schulzeit sind erst bei der Ausrichtung von Beiträgen des Kantons geschuldet.
 
-44
-
-Gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13), wurden der
-Unterabsatz d eingefügt und Absatz 2 aufgehoben.
-Gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13), wurden der
-Unterabsatz d eingefügt und Absatz 2 aufgehoben.
-
-45
+16
 
 Nr. 502
 
-17
-
-X. Förderangebote
+10 Förderangebote
 § 52
 
 Organisation
+Die Organisation der Förderangebote liegt bei der einzelnen Schule. Die Förderangebote können bei Bedarf kantonal koordiniert werden.
+1
 
-Die Organisation der Förderangebote liegt bei der einzelnen Schule. Die Förderangebote
-können bei Bedarf kantonal koordiniert werden.
-
-1. Förderung von Lernenden mit besonderen Begabungen
+10.1 Förderung von Lernenden mit besonderen
+Begabungen
 § 53
 
 Zweck
-
+Die Schule sorgt dafür, dass Lernende mit besonderen Fähigkeiten oder besonders hoher Leistungsbereitschaft frühzeitig erkannt und entsprechend gefördert werden.
 1
-
-Die Schule sorgt dafür, dass Lernende mit besonderen Fähigkeiten oder besonders
-hoher Leistungsbereitschaft frühzeitig erkannt und entsprechend gefördert werden.
 
 2
 
-Angebote zur Begabungsförderung zielen auf eine optimale Förderung der Begabungen
-und auf die Vermeidung von Fehlentwicklungen.
+Angebote zur Begabungsförderung zielen auf eine optimale Förderung der Begabungen und auf die Vermeidung von Fehlentwicklungen.
 
 § 54
 
 Angebote zur Begabungsförderung
-
-1
-
 Im Rahmen der Begabungsförderung sind folgende drei Angebotsformen möglich:
-a. die Förderung im Rahmen des Unterrichts in den Regelklassen,
-b. die Förderung durch Anreicherung der Unterrichtsangebote,
-c. die Förderung durch Beschleunigung.
+a.
+die Förderung im Rahmen des Unterrichts in den Regelklassen,
+b.
+die Förderung durch Anreicherung der Unterrichtsangebote,
+c.
+die Förderung durch Beschleunigung.
 2
-
 Die Förderung im Rahmen des Unterrichts in Regelklassen bedeutet insbesondere eine
 Differenzierung im Unterricht.
+1
+
 3
+
 Zur Förderung durch Anreicherung der Unterrichtsangebote gehört unter anderem der
 Besuch von speziell organisierten Fächer- oder Projektangeboten, die den Interessen und
 Fähigkeiten der Lernenden Rechnung tragen.
@@ -1078,37 +1001,38 @@ Fähigkeiten der Lernenden Rechnung tragen.
 Die Förderung durch Beschleunigung kann den frühzeitigen Eintritt in das Gymnasium, das Überspringen einer Klasse oder den Unterricht in einer höheren Klasse in einem
 oder in mehreren Fächern bedeuten.
 
-2. Förderung von Lernenden mit schulischen Defiziten
+Nr. 502
+
+17
+
+10.2 Förderung von Lernenden mit schulischen Defiziten
 § 55
 
 Angebote
-Die Schule sorgt dafür, dass Lernende mit schulischen Defiziten aufgrund unterschiedlicher Vorbildung oder fremdsprachige Lernende im Verlauf der 1. Klasse des Langund Kurzzeitgymnasiums in einzelnen Fächern über eine bestimmte Zeit gefördert werden können.
+Die Schule sorgt dafür, dass Lernende mit schulischen Defiziten aufgrund unterschiedlicher Vorbildung oder fremdsprachige Lernende im Verlauf der 1. Klasse des Lang- und
+Kurzzeitgymnasiums in einzelnen Fächern über eine bestimmte Zeit gefördert werden
+können.
 1
-
-18
-
-Nr. 502
 
 2
 
 Bei fremdsprachigen Lernenden, die in eine höhere Klasse des Langzeit- oder Kurzzeitgymnasiums eintreten, entscheidet die Schulleitung über die notwendigen Fördermassnahmen.
 
-3. Schuldienste
-§ 56 46
+10.3 Schuldienste
+§ 56 *
 
 Schulberatung
-
 Die Inanspruchnahme der kantonalen Schulberatung richtet sich nach der Verordnung
-über die Schuldienste vom 21. Dezember 1999 47.
+über die Schuldienste vom 21. Dezember 19998.
+1
 
-XI. Schlussbestimmungen
+11 Schlussbestimmungen
 § 57
 
 Rechtsmittel
-
+Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Gymnasialbildung 9 und des Gesetzes über die Verwaltungsrechtspflege10 schriftlich und begründet Beschwerde geführt werden.
 1
 
-Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Gymnasialbildung 48 und des Gesetzes über die Verwaltungsrechtspflege 49 schriftlich und begründet Beschwerde geführt werden.
 2
 
 Die Beschwerdefrist beträgt 20 Tage.
@@ -1116,53 +1040,515 @@ Die Beschwerdefrist beträgt 20 Tage.
 § 58
 
 Aufhebung von Erlassen und Bestimmungen
-
 Folgende Erlasse und Bestimmungen werden aufgehoben:
-a. Aufnahme- und Promotionsreglement der Gymnasien des Kantons Luzern vom
-1. Juli 1998 50,
-b. Schulordnung für die Luzerner Kantonsschulen vom 24. Oktober 1973 51,
-c. Aufnahme- und Promotionsreglement der Maturitätsschule für Erwachsene vom
-7. Januar 1999 52,
-d. Reglement über die Freifächer an den Gymnasien des Kantons Luzern vom
-5. November 1998 53,
-e. Reglement für die Aufsichtskommissionen der Kantonsschulen und der Seminare
-vom 24. Februar 1972 54, soweit es die Kantonsschulen betrifft.
-46
+a.
+Aufnahme- und Promotionsreglement der Gymnasien des Kantons Luzern vom
+1. Juli 199811,
+b.
+Schulordnung für die Luzerner Kantonsschulen vom 24. Oktober 197312,
+1
 
-Fassung gemäss Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
+8
+9
+10
+11
+12
+
 SRL Nr. 408
-48
 SRL Nr. 501
-49
 SRL Nr. 40
-50
 G 1998 205 (SRL Nr. 505)
-51
 V XVIII 727 (SRL Nr. 508)
-52
+
+18
+
+Nr. 502
+
+c.
+
+Aufnahme- und Promotionsreglement der Maturitätsschule für Erwachsene vom
+7. Januar 199913,
+Reglement über die Freifächer an den Gymnasien des Kantons Luzern vom 5. November 199814,
+Reglement für die Aufsichtskommissionen der Kantonsschulen und der Seminare
+vom 24. Februar 197215, soweit es die Kantonsschulen betrifft.
+
+d.
+e.
+
+§ 58a *
+
+…
+
+§ 59
+1
+
+13
+14
+15
+
+Inkrafttreten
+Die Verordnung tritt am 1. August 2001 in Kraft. Sie ist zu veröffentlichen.
+
 G 1999 5 (SRL Nr. 510)
-53
 G 1998 431 (SRL Nr. 508a)
-54
 G 1997 332 (SRL Nr. 504)
-47
 
 Nr. 502
 
 19
 
-§ 58a 55
-§ 59
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+§1
+§ 1 Abs. 1
+§ 2 Abs. 2
+§4
+§ 5 Abs. 2
+§ 8 Abs. 1
+§ 8 Abs. 3
+§ 8 Abs. 4
+Titel 2.1
+§ 9a
+§ 10 Abs. 3
+§ 11
+§ 12 Abs. 2
+§ 13
+§ 18
+§ 19 Abs. 3
+§ 20 Abs. 2
+§ 20 Abs. 3
+§ 20 Abs. 4
+§ 21 Abs. 4
+§ 26 Abs. 1
+§ 26 Abs. 3
+§ 26 Abs. 4
+§ 30 Abs. 2
+§ 31
+§ 33
+§ 33a
+§ 35
+§ 36
+§ 37
+§ 38
+§ 39 Abs. 2
+§ 44 Abs. 3
+§ 44a
+§ 45a
+§ 45b
+§ 45b Abs. 2
+§ 45b Abs. 3
+§ 50 Abs. 1, d.
+§ 50 Abs. 2
+§ 56
+§ 58a
+
+Beschlussdatum
+19.06.2001
+15.01.2008
+03.07.2012
+27.10.2009
+15.04.2008
+15.01.2008
+03.07.2012
+03.07.2012
+27.10.2009
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+19.01.2010
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+18.12.2012
+27.10.2009
+27.10.2009
+03.07.2012
+15.01.2008
+27.09.2011
+27.09.2011
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
 
 Inkrafttreten
+01.08.2001
+20.01.2008
+01.08.2012
+01.08.2010
+01.08.2008
+20.01.2008
+01.08.2012
+01.08.2012
+01.08.2010
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2013
+01.08.2010
+01.08.2010
+01.08.2012
+20.01.2008
+01.01.2012
+01.01.2012
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
 
-Die Verordnung tritt am 1. August 2001 in Kraft. Sie ist zu veröffentlichen.
+Änderung
+Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+eingefügt
+aufgehoben
+geändert
+aufgehoben
 
-Luzern, 19. Juni 2001
-Im Namen des Regierungsrates
-Der Schultheiss: Anton Schwingruber
-Der Staatsschreiber: Viktor Baumeler
+Fundstelle G
+G 2001 170
+G 2008 13
+G 2012 180
+G 2009 341
+G 2008 162
+G 2008 13
+G 2012 180
+G 2012 180
+G 2009 341
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2010 15
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2012 419
+G 2009 341
+G 2009 341
+G 2012 180
+G 2008 13
+G 2011 276
+G 2011 276
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
 
-55
+20
 
-Aufgehoben durch Änderung vom 15. Januar 2008, in Kraft seit dem 20. Januar 2008 (G 2008 13).
+Nr. 502
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+19.06.2001
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+15.01.2008
+15.04.2008
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+27.10.2009
+19.01.2010
+27.09.2011
+27.09.2011
+03.07.2012
+03.07.2012
+03.07.2012
+03.07.2012
+18.12.2012
+
+Inkrafttreten
+01.08.2001
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+20.01.2008
+01.08.2008
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.01.2012
+01.01.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2013
+
+Element
+Erlass
+§1
+§ 5 Abs. 2
+Titel 2.1
+§ 9a
+§ 10 Abs. 3
+§ 11
+§ 12 Abs. 2
+§ 13
+§ 18
+§ 19 Abs. 3
+§ 45b
+§ 50 Abs. 1, d.
+§ 50 Abs. 2
+§ 56
+§ 58a
+§4
+§ 2 Abs. 2
+§ 8 Abs. 4
+§ 20 Abs. 2
+§ 20 Abs. 3
+§ 20 Abs. 4
+§ 21 Abs. 4
+§ 26 Abs. 1
+§ 26 Abs. 4
+§ 30 Abs. 2
+§ 31
+§ 33
+§ 33a
+§ 35
+§ 36
+§ 37
+§ 38
+§ 44 Abs. 3
+§ 44a
+§ 26 Abs. 3
+§ 45b Abs. 2
+§ 45b Abs. 3
+§ 1 Abs. 1
+§ 8 Abs. 1
+§ 8 Abs. 3
+§ 45a
+§ 39 Abs. 2
+
+Änderung
+Erstfassung
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+eingefügt
+
+Fundstelle G
+G 2001 170
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 13
+G 2008 162
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2009 341
+G 2010 15
+G 2011 276
+G 2011 276
+G 2012 180
+G 2012 180
+G 2012 180
+G 2012 180
+G 2012 419
