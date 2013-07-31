@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "864.202"
 title: "Arrêté concernant l'assurance en faveur de personnes non incorporées dans les corps de sapeurs-pompiers et qui sont requises lors d'un incendie"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60911/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60912/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11528"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ non incorporées dans les corps de sapeurs-pompiers
 et qui sont requises lors d'un incendie
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le fonds cantonal des sapeurs-pompiers, du 26 avril 19001);
@@ -64,11 +65,15 @@ Teneur selon A du 19 mai 1972
 1
 
 864.202
-Art. 44) Le Département de la gestion du territoire est chargé de l'exécution
-du présent arrêté, qui sera inséré au Recueil de la législation neuchâteloise.
+Art. 44) Le Département de la justice, de la sécurité et de la culture est chargé
+de l'exécution du présent arrêté, qui sera inséré au Recueil de la législation
+neuchâteloise.
 
 4)
 
 2
 
-Teneur selon A du 25 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
