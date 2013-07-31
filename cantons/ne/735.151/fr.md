@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "735.151"
 title: "Règlement d'exécution de la loi d'introduction de la législation fédérale sur les routes nationales"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/54879/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54880/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10322"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ sur les routes nationales
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 61 de la loi fédérale sur les routes nationales, du 8 mars 19601);
@@ -32,9 +32,7 @@ arrête:
 
 1. Conseil d'Etat
 
-3)
-
-Article premier Outre les compétences qui lui sont attribuées, par la loi, le
+Article premier3) Outre les compétences qui lui sont attribuées, par la loi, le
 Conseil d'Etat exerce les attributions suivantes:
 a) il statue sur les oppositions consécutives à la mise à l'enquête publique des
 projets définitifs;
@@ -43,15 +41,12 @@ nationales et des mesures permettant l'utilisation rationnelle du sol;
 c) il adjuge les travaux de construction des routes nationales dès que le
 montant de l'adjonction atteint 500.000 francs.
 
-2. Département
-Art. 1a4) 1Sous
-de la gestion du
-Conseil d'Etat,
-territoire
+2. Département du Art. 1a4) 1Sous réserve des compétences des autorités fédérales et du
+développement Conseil d'Etat, le Département du développement territorial et de
+territorial et de
+l'environnement l'environnement (ci-après: le département) est chargé d'appliquer la législation
 
-réserve des compétences des autorités fédérales et du
-le Département de la gestion du territoire est chargé
-d'appliquer la législation sur les routes nationales.
+sur les routes nationales.
 2
 
 Il exerce notamment les attributions suivantes:
@@ -64,8 +59,6 @@ d) il statue sur les demandes de construire ou de transformer un bâtiment
 entre deux alignements;
 e) il entreprend toutes démarches utiles en vue de l'acquisition du terrain
 nécessaire à l'établissement des routes nationales;
-f) il adjuge les travaux de construction des routes nationales lorsque le
-montant de l'adjudication est inférieur à 500.000 francs;
 RLN IV 227
 1)
 RS 725.11
@@ -74,12 +67,17 @@ RSN 735.15
 3)
 Teneur selon A du 27 juin 1980 (RLN VII 699)
 4)
-Introduit par A du 27 juin 1980 (RLN VII 699), modifié par A du 15 janvier 1986 (RLN XI 301)
-et A du 24 mai 2006 (FO 2006 N° 39)
+Introduit par A du 27 juin 1980 (RLN VII 699), modifié par A du 15 janvier 1986 (RLN XI 301).
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 735.151
+f) il adjuge les travaux de construction des routes nationales lorsque le
+montant de l'adjudication est inférieur à 500.000 francs;
 g) il surveille les travaux;
 h) il accorde les autorisations nécessaires pour la
 l'agrandissement et l'exploitation des installations annexes;
@@ -101,27 +99,26 @@ remembrement
 
 Art. 25) 1S'il paraît opportun d'ouvrir une procédure de remembrement en vue
 d'obtenir les terrains nécessaires pour la construction d'une route nationale, le
-Département de la gestion du territoire saisit le Conseil d'Etat qui statue.
+département saisit le Conseil d'Etat qui statue.
 2
 
-Si l'ouverture d'une procédure de cette nature est décidée, le Département de
-l'économie, agissant par l'intermédiaire de l’office des améliorations foncières,
-prend les mesures prévues par la législation fédérale et cantonale sur les
-améliorations foncières.
+Si l'ouverture d'une procédure de cette nature est décidée, le département,
+agissant par l'intermédiaire de l’office des améliorations foncières, prend les
+mesures prévues par la législation fédérale et cantonale sur les améliorations
+foncières.
 3
 
-La procédure est menée d'entente avec le Département de la gestion du
-territoire, agissant par l'intermédiaire du service cantonal des ponts et
+La procédure est menée d'entente avec le service cantonal des ponts et
 chaussées.
 4. Service
 cantonal des
 ponts et
 chaussées
 
-Art. 36) 1Le service cantonal des ponts et chaussées prépare les projets
+Art. 3 1Le service cantonal des ponts et chaussées prépare les projets
 généraux et les projets définitifs de routes nationales, à l'intention du
-Département de la gestion du territoire et en collaboration avec les services
-fédéraux et cantonaux intéressés.
+département et en collaboration avec les services fédéraux et cantonaux
+intéressés.
 2
 
 Il procède à l'exécution des travaux de construction.
@@ -132,9 +129,9 @@ Il assure l'entretien des routes nationales et le service des installations
 techniques et annexes.
 5. Recours
 
-Art. 47) Les décisions prises par le Département de la gestion du territoire
-peuvent faire l'objet d'un recours au Tribunal cantonal, conformément à la loi
-sur la procédure et la juridiction administratives.
+Art. 46) Les décisions prises par le département peuvent faire l'objet d'un
+recours au Tribunal cantonal, conformément à la loi sur la procédure et la
+juridiction administratives.
 
 6. Entrée en
 vigueur et
@@ -150,13 +147,15 @@ législation neuchâteloise.
 Règlement approuvé par le Conseil fédéral le 30 avril 1969.
 
 5)
+
 6)
-7)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 27 juin 1980 (RLN VII 699), A du 24 mai 2006 (FO 2006 N° 39) et A du
+Nouvelle teneur en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
 er
-22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+1 août 2013.
+Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 22 décembre 2010 (FO 2010 N° 51)
+er
+avec effet au 1 janvier 2011
