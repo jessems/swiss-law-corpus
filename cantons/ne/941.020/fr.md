@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.020"
 title: "Arrêté d'application de la loi sur le dimanche et les jours fériés"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/52969/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/52971/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9963"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ novembre
 1992
 
 Arrêté
-d'application de la loi sur le dimanche et
-les jours fériés
+d'application de la loi sur le dimanche et les jours fériés
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le dimanche et les jours fériés, du 30 septembre 19911);
@@ -30,9 +30,9 @@ arrête:
 Autorité
 compétente
 
-Article premier2) 1Le Département de l’économie est chargé de l'application
-de la loi sur le dimanche et les jours fériées, du 30 septembre 19913), et de ses
-dispositions d'exécution.
+Article premier2) 1Le Département de l’économie et de l'action sociale est
+chargé de l'application de la loi sur le dimanche et les jours fériées, du 30
+septembre 19913), et de ses dispositions d'exécution.
 
 Jours fériés
 
@@ -67,7 +67,10 @@ RLN XVI 545
 1)
 RSN 941.02
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 3)
 RSN 941.02
 4)
