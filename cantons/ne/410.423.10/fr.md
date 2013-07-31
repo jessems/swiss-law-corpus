@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.423.10"
 title: "Règlement d'exécution de la loi sur la Caisse cantonale de remplacement du personnel des établissements d'enseignement public"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/60395/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60397/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11429"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ personnel des établissements d'enseignement public
 
 Etat au
 er
-1 janvier 2008
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la Caisse cantonale de remplacement du personnel des
@@ -92,9 +92,9 @@ caisse aux échéances suivantes:
 –
 –
 
-31 mars
-30 juin
-30 septembre
+31 mars;
+30 juin;
+30 septembre;
 31 décembre.
 
 III. Prestations
@@ -197,8 +197,9 @@ membres du
 comité
 
 Art. 107) Au début de chaque période administrative, le Département de
-l'éducation, de la culture et des sports invite les associations professionnelles
-à désigner leurs représentants au comité, selon la répartition suivante:
+l'éducation et de la famille (ci-après: le département) invite les associations
+professionnelles à désigner leurs représentants au comité, selon la répartition
+suivante:
 – Syndicat autonome d'enseignants – Société pédagogique neuchâteloise
 (SAE-SPN): 2 délégués
 – Syndicat
@@ -227,40 +228,48 @@ délégué.
 Organisation du
 comité
 
-Art. 118) 1Le comité est présidé par le chef du Département de l'éducation, de
-la culture et des sports.
+Art. 11
+
+1
+
+Le comité est présidé par le chef du département.
+
 2
 
 Le secrétariat est assuré par l'administration de la caisse.
 
 Administration
 
-Art. 129) Le Conseil d'Etat désigne, au sein du Département de l'éducation,
-de la culture et des sports, deux fonctionnaires chargés de l'administration de
-la caisse, le premier en qualité d'administrateur, le second en tant que
-suppléant de l'administrateur.
+Art. 12 Le Conseil d'Etat désigne, au sein du département, deux
+fonctionnaires chargés de l'administration de la caisse, le premier en qualité
+d'administrateur, le second en tant que suppléant de l'administrateur.
 
 Représentation
 
-Art. 1310) La caisse est valablement engagée:
-a) par la signature individuelle du chef du Département de la justice, de la
-sécurité et des finances, du directeur du service financier ou de son adjoint,
-lorsqu'il s'agit de la gestion des capitaux de la caisse;
-b) par la signature collective à deux du président du comité et de
-l'administrateur de la caisse ou de son remplaçant dans les autres cas.
+Art. 138) La caisse est valablement engagée:
+a) par la signature individuelle du chef du Département des finances et de la
+santé, du directeur du service financier ou de son adjoint, lorsqu'il s'agit de
+la gestion des capitaux de la caisse;
+
 7)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-9)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-10)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 8)
+
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 3
 
 410.423.10
+b) par la signature collective à deux du président du comité et de
+l'administrateur de la caisse ou de son remplaçant dans les autres cas.
+
 V. Fonds de secours
 Fortune du fonds
 
@@ -302,7 +311,7 @@ Est réservé le délai de prescription plus long des lois pénales.
 Prestations de
 tiers
 
-Art. 1811) 1En cas d'accidents, les indemnités journalières versées par la
+Art. 189) 1En cas d'accidents, les indemnités journalières versées par la
 compagnie d'assurance de l'employeur du titulaire reviennent dans tous les
 cas à la Caisse de remplacement qui couvre elle-même les frais de
 remplacement du titulaire en vertu de l'article 5 du présent règlement.
@@ -317,22 +326,22 @@ VII. Dispositions finales
 Entrée en vigueur
 
 Art. 19 Le présent règlement entre en vigueur avec effet au 1er avril 1987. Il
-abroge le règlement du 14 juillet 198212).
+abroge le règlement du 14 juillet 198210).
 
 Exécution et
 publication
 
-Art. 2013) Le Départements de l'éducation, de la culture et des sports et le
-Département de la justice, de la sécurité et des finances sont chargés de
-l'application du présent règlement qui sera publié dans la Feuille officielle et
-inséré au Recueil de la législation neuchâteloise.
+Art. 20 Le Département de l'éducation et de la famille et le Département des
+finances et de la santé sont chargés de l'application du présent règlement qui
+sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
-11)
-
-Teneur selon A du 11 octobre 2005 (FO 2005 N° 79) avec effet rétroactif au 1er juillet 2005
-RLN VIII 402
-13)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-12)
+9)
+10)
 
 4
+
+er
+
+Teneur selon A du 11 octobre 2005 (FO 2005 N° 79) avec effet rétroactif au 1 juillet 2005
+RLN VIII 402
