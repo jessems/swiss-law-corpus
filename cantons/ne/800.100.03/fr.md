@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "800.100.03"
 title: "Directive aux organes de contrôle des institutions du secteur neuchâtelois de la santé publique"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/55356/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55358/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10420"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ décembre
 Directive
 aux organes de contrôle des institutions du secteur
 neuchâtelois de la santé publique
+
+Etat au
+er
+1 août 2013
 
 La conseillère d'Etat, cheffe du Département de la santé et des affaires
 sociales,
@@ -54,19 +58,14 @@ Les dispositions des articles 4 à 9 de la présente directive s’appliquent m�
 en cas de contrôle restreint.
 Légalité
 
-Art. 4 1L'organe de révision s'assure du respect des lois en vigueur et de
+Art. 45) 1L'organe de révision s'assure du respect des lois en vigueur et de
 leurs dispositions d'exécution, ainsi que de toutes les directives émises par le
-département de la santé et des affaires sociales.
+département en charge de la santé.
 2
 
 Il contrôle la conformité de l'utilisation des dons, legs et autres fonds avec les
 réglementations y relatives et les règles émises par le service de la santé
 publique.
-Plans comptables
-officiels
-
-Art. 5 L'organe de révision vérifie l'application des plans comptables officiels
-et s'assure que la comptabilité couvre une année civile.
 
 o
 
@@ -79,10 +78,21 @@ RSN 601.8
 RSN 800.1
 4)
 RSN 601.80
+5)
+Nouvelle teneur en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 
 1
 
 800.100.03
+Plans comptables
+officiels
+
+Art. 5 L'organe de révision vérifie l'application des plans comptables officiels
+et s'assure que la comptabilité couvre une année civile.
+
 Cahier des
 charges minimum
 a) bilan
@@ -140,21 +150,21 @@ la santé publique.
 
 Pour les établissements médico-sociaux, l'organe de révision annexe à son
 rapport l'onglet "financement" du fichier excel appelé "classeur-résidants".
+
+2
+
+800.100.03
 4
 
 L'organe de révision relève dans son rapport l'intégralité des revenus des
 (co)propriétaires, exploitants et directeurs provenant notamment de salaires,
 prestations en nature, revenus locatifs, intérêts sur apports et dividendes.
-
-2
-
-800.100.03
 Art. 10 En cas de non-respect de la présente directive, le rapport de révision
 présenté peut être refusé.
 Abrogation
 
 Art. 11 La directive aux organes de contrôle des institutions du secteur
-neuchâtelois de la santé publique, du 3 octobre 20085), est abrogée.
+neuchâtelois de la santé publique, du 3 octobre 20086), est abrogée.
 Art. 12 1La présente directive entre en vigueur avec effet rétroactif au 1er
 janvier 2011 et s'applique dès la révision des comptes 2011.
 2
@@ -162,7 +172,7 @@ janvier 2011 et s'applique dès la révision des comptes 2011.
 Elle sera publiée dans la Feuille officielle et insérée au Recueil de la
 législation neuchâteloise.
 
-5)
+6)
 
 FO 2009 N° 13
 
