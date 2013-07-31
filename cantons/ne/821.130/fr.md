@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.130"
 title: "Arrêté approuvant la règle d'interprétation No 1 de la convention tarifaire suisse entre le CAMS et l'ASI concernant les prestations de soins ambulatoires et à domicile"
 lang: "fr"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/58043/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58044/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10983"
 format: "pdf"
 ---
@@ -19,6 +19,10 @@ approuvant la règle d'interprétation No 1
 de la convention tarifaire suisse entre le CAMS
 et l'ASI concernant les prestations de soins
 ambulatoires et à domicile
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 25, alinéa 2, chiffre 3, 35, alinéa 2, lettre e, 43 et 46 de la loi sur
@@ -51,15 +55,24 @@ section Neuchâtel-Jura, fixant la durée de base pour toutes les prestations, l
 procédure de contrôle et la valeur tarifaire du point, est approuvée.
 Art. 2 Le présent arrêté entre en vigueur le 1er janvier 1998.
 
-FO 1997 No 99
+o
+
+FO 1997 N 99
 1)
 RS 832.10
 
 1
 
 821.130
-Art. 3 Le Département de la justice, de la santé et de la sécurité est chargé
-de l'application du présent arrêté qui sera publié dans la Feuille officielle et
-inséré au Recueil de la législation neuchâteloise.
+Art. 32) Le Département des finances et de la santé est chargé de
+l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
+au Recueil de la législation neuchâteloise.
+
+2)
 
 2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
