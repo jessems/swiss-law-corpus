@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.71"
 title: "Règlement interne de l'Ecole d'ingénieurs du canton de Neuchâtel"
 lang: "fr"
-version: "2000-10-01"
-source: "https://www.lexfind.ch/tolv/58709/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58711/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11099"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ mars
 
 Règlement interne
 de l'Ecole d'ingénieurs du canton de Neuchâtel
+
+Etat au
+er
+1 août 2013
 
 Le Département de l'instruction publique et des affaires culturelles de la
 République et Canton de Neuchâtel,
@@ -53,15 +57,16 @@ d) de développer des relations de collaboration avec des institutions de
 formation et de recherche en Suisse et à l'étranger.
 
 Missions et
-Art. 3
-domaines d'activité
+domaines
+d'activité
 
-1
-
-Les missions de formation, de recherche appliquée et de transfert de
+Art. 3 1Les missions de formation, de recherche appliquée et de transfert de
 connaissances de l'EICN s'exercent dans les domaines liés aux filières
+reconnues, en particulier dans les spécialisations identifiées par les
+orientations définies dans les plans d'études.
+o
 
-FO 2001 No 21
+FO 2001 N 21
 1)
 RS 414.71
 2)
@@ -74,8 +79,6 @@ RSN 416.636.10
 1
 
 416.71
-reconnues, en particulier dans les spécialisations identifiées par les
-orientations définies dans les plans d'études.
 2
 
 La mission de formation porte sur les filières d'études HES (ci-après études),
@@ -124,10 +127,12 @@ Il est présidé par le directeur.
 
 Le Conseil s'organise lui-même.
 
-Renvois à d'autres
+Renvois à d'autres Art. 6
 dispositions
 
-Art. 6 1Chaque filière est décrite dans un plan d'études qui fait partie
+1
+
+Chaque filière est décrite dans un plan d'études qui fait partie
 intégrante du présent règlement.
 2
 
@@ -152,14 +157,13 @@ exmatriculation
 
 Art. 8 1L'immatriculation intervient au terme de la procédure d'admission et
 après paiement de la première finance de cours.
-
-2
-
-416.71
 2
 
 L'étudiant est exmatriculé après la réussite des études.
 
+2
+
+416.71
 3
 
 En cas d'interruption des études, l'exmatriculation intervient au terme du
@@ -237,21 +241,18 @@ dispositions légales en matière de droit d'auteur et de copyright et le cas
 échéant de confidentialité.
 
 Evaluations,
-Art. 14
-examens et crédits
+Art. 14 1L'évaluation des connaissances repose
+examens et crédits complété pour certains modules par des examens.
 
-1
+sur un contrôle continu
 
-L'évaluation des connaissances repose sur un contrôle continu
-complété pour certains modules par des examens.
-
-3
-
-416.71
 2
 
 En principe, un module ne peut être répété qu'une fois.
 
+3
+
+416.71
 3
 
 Pour les examens il est fait appel à des experts externes. L'étudiant est invité
@@ -303,13 +304,11 @@ Etudes postgrades Art. 17
 Les études postgrades constituent des filières complètes
 sanctionnées par un titre officiel et sont destinées à des porteurs d'un titre
 délivré par une haute école ou une école supérieure.
-
 2
 
 Leurs modalités d'admission, d'organisation, d'examens et de travail de
 diplôme sont établies par analogie avec les études au sens du chapitre II du
 présent règlement.
-
 Cours postgrades
 
 Art. 18 1Les cours postgrades sont destinés à des porteurs d'un titre délivré
@@ -332,8 +331,7 @@ lV. Recherche appliquée et développement
 Activités
 
 Art. 20 1Les activités de Ra&D consistent en mandats et travaux effectués
-pour le compte de tiers ou en collaboration avec d'autres centres de
-recherche.
+pour le compte de tiers ou en collaboration avec d'autres centres de recherche.
 2
 
 Les travaux sont effectués par des membres du personnel d'enseignement et
@@ -351,29 +349,27 @@ projet donne une information au coordinateur du centre de compétences HESSO auq
 Centres de
 compétences
 
-Art. 21 L'EICN s'associe et participe aux activités des centres
+Art. 21 L'EICN s'associe et participe aux activités des centres de
 compétences de la HES-SO et d'autres institutions comparables.
-
-de
 
 V. Dispositions finales
 Recours
 
-Art. 22 1Les décisions prises par la direction peuvent faire l'objet d'un recours
-au comité de direction de la HEN; celles prises par le comité de direction de la
-HEN, d'un recours au Département de l'instruction publique et des affaires
-culturelles.
+Art. 225) 1Les décisions prises par la direction peuvent faire l'objet d'un
+recours au comité de direction de la HEN; celles prises par le comité de
+direction de la HEN, d'un recours au Département de l'éducation et de la
+famille.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19795) est applicable.
+19796), est applicable.
 Abrogations
 
 Art. 23 Le présent règlement abroge le règlement d'application des examens
-de l'Ecole d'ingénieurs ETS, du 5 décembre 19886), le règlement interne de
-l'Ecole technique supérieure du canton de Neuchâtel, du 11 avril 19727), et
+de l'Ecole d'ingénieurs ETS, du 5 décembre 19887), le règlement interne de
+l'Ecole technique supérieure du canton de Neuchâtel, du 11 avril 19728), et
 l'arrêté sur les attributions du bureau de l'Ecole technique supérieure, du 10
-janvier 19728).
+janvier 19729).
 
 Entrée en vigueur
 
@@ -385,10 +381,16 @@ Il fera l'objet d'une publication dans la Feuille officielle et sera inséré da
 Recueil de la législation neuchâteloise.
 
 5)
+
 6)
 7)
 8)
+9)
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 RSN 152.130
 RLN XIV 39
 Non publié
