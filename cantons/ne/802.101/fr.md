@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.101"
 title: "Arrêté désignant les établissements hospitaliers au sens de la loi sur l'aide hospitalière"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53538/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53540/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10075"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ désignant les établissements hospitaliers
 au sens de la loi sur l'aide hospitalière
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide hospitalière, du 22 novembre 19671);
@@ -55,14 +56,19 @@ Hôpital de la Béroche, Saint-Aubin;
 – en qualité d'hôpital de dégagement, au sens du chiffre 3 de l'article 6, LAH:
 – Clinique la Rochelle, Vaumarcus.
 Art. 2 Le présent arrêté entre immédiatement en vigueur.
-Art. 32) Le Département de la santé et des affaires sociales est chargé de
-veiller à l'application du présent arrêté qui sera inséré au Recueil de la
-législation neuchâteloise.
+Art. 32) Le Département des finances et de la santé est chargé de veiller à
+l'application du présent arrêté qui sera inséré au Recueil de la législation
+neuchâteloise.
 
-FO 1993 No 96
+o
+
+FO 1993 N 96
 1)
 RLN III 869; actuellement L du 25 mars 1996 (RSN 802.10)
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
