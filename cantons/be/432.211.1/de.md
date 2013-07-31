@@ -3,702 +3,735 @@ jurisdiction: "BE"
 number: "432.211.1"
 title: "Volksschulverordnung"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/115918/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/115934/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21193"
 format: "pdf"
 ---
 
+1
+
 432.211.1
-28. Mai 2008
 
 Volksschulverordnung (VSV)
+vom 10.01.2013 (Stand 01.08.2013)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf die Artikel 10 Absatz 5, 12 Absatz 1,15, 19, 25 Absatz 2, 26 Absätze 3 und 4, 27 Absatz 5, 46
-Absatz 3, 47 Absätze 2 und 3, 48 Absatz 3, 49a Absatz 6, 49e Absatz 2, 49f Absatz 1 und 74 des
-Volksschulgesetzes vom 19. März 1992 (VSG [BSG 432.210]),
+gestützt auf die Artikel 12 Absätze 1 und 2, Artikel 12a Absatz 2, 25 Absatz 3,
+26 Absätze 3 und 4, 27 Absatz 6, 46 Absatz 4, 46a Absatz 3, 47 Absätze 3 und
+4, 48 Absatz 3, 49a Absatz 6, 49e Absatz 2, 49f Absatz 1, 58 Absatz 7, 61 Absatz 7 Buchstaben a und c und 74 des Volksschulgesetzes vom 19. März 1992
+(VSG)1), Artikel 8 des Gesetzes vom 29. Januar 2008 betreffend den Beitritt zur
+Interkantonalen Vereinbarung für Schulen mit spezifisch-strukturierten Angeboten für Hochbegabte2) und Artikel 78 Absatz 1 des Gesetzes vom 26. März
+2002 über die Steuerung von Finanzen und Leistungen (FLG) 3),
 auf Antrag der Erziehungsdirektion,
 beschliesst:
-1. Gegenstand
+
+1 Gegenstand
 Art. 1
+1
 Diese Verordnung regelt
 a
-
-den obligatorischen und fakultativen Unterricht an der Volksschule,
-
 b
-
-den Schulwechsel von Schülerinnen und Schülern,
-
 c
-
-die Organisation und die Führung der Schule,
-
 d
-
-die Schulanlagen,
-
 e
-
-die Beiträge für Schülertransportkosten,
-
 f
-
-die kantonale Schule französischer Sprache,
-
 g
-
-Steuerung, Zuständigkeiten und Aufsicht,
-
 h
-
-die Gesundheits- und Beratungsdienste und
-
 i
+k
+l
+m
+n
+1)
 
+den Eintritt in den Kindergarten,
+das reduzierte Pensum im ersten Kindergartenjahr,
+den Schulwechsel von Schülerinnen und Schülern,
+die Patientenschule im Inselspital,
+die Organisation und die Führung der Volksschule,
+die Schulanlagen,
+die Beiträge für Schülertransport- und Schulsozialarbeitskosten,
+die kantonale Schule französischer Sprache,
+die Steuerung, Zuständigkeiten und Information,
+den interkantonalen Volksschulbesuch,
+den Besuch eines privaten Ausbildungsgangs für Hochbegabte,
+die Erziehungsberatung und
 die Privatschulen.
 
-2. Obligatorischer und fakultativer Unterricht
+BSG 432.210
+BSG 439.38
+3)
+BSG 620.0
+* Änderungstabellen am Schluss des Erlasses
+13-9
+2)
+
+432.211.1
+
+2
+
+2 Eintritt in den Kindergarten
 Art. 2
-Obligatorischer Unterricht
-1 Im deutschsprachigen Kantonsteil werden die folgenden obligatorischen Fächer unterrichtet:
+1
+Die Eltern melden ihr Kind für den Besuch des Kindergartens bis zum amtlich
+publizierten Termin der zuständigen Behörde an.
+2
 
-a
+Wollen die Eltern ihr Kind ein Jahr später in den Kindergarten eintreten lassen, melden sie dies der zuständigen Behörde bei der Anmeldung. Die Schulleitung bietet den Eltern ein vorgängiges Gespräch an.
 
-Mensch/Gesellschaft/Religion/Ethik
--
-
-b
-
-c
-
-d
-
-Natur-Mensch-Mitwelt
-
-Sprache/Kommunikation
--
-
-Deutsch
-
--
-
-Französisch
-
--
-
-Englisch (Sekundarschülerinnen und -schüler)
-
--
-
-Englisch oder Italienisch (Sekundarschülerinnen und -schüler).
-
-Natur/Umwelt/Technik/Wirtschaft/Hauswirtschaft/Mathematik
--
-
-Natur-Mensch-Mitwelt
-
--
-
-Mathematik
-
-Gestalten/Handarbeiten/Werken/Musik/Sport
--
-
-Gestalten
-
--
-
-Musik
-
--
-
-Sport
-
-2 Im französischsprachigen Kantonsteil werden die folgenden obligatorischen Fächer unterrichtet:
-
-a
-
-b
-
-c
-
-d
-
-e
-
-f
-
-Kunst und Gestalten
--
-
-Technisches Gestalten
-
--
-
-Textiles Gestalten / Handwerkliches Arbeiten
-
--
-
-Kunst
-
--
-
-Musik
-
-Körper und Bewegung
--
-
-Sport
-
--
-
-Hauswirtschaft
-
-Allgemeinbildender Unterricht
--
-
-Allgemeinbildung
-
--
-
-Projektarbeit
-
--
-
-Grundlagen Informatik
-
-Sprachen und Kommunikation
--
-
-Französisch
-
--
-
-Deutsch
-
--
-
-Englisch
-
--
-
-Latein (Sekundarschülerinnen und -schüler)
-
-Mathematik und Naturwissenschaften
--
-
-Mathematik
-
--
-
-Um- und Mitwelt
-
--
-
-Natur
-
--
-
-Biologie und Chemie, praktische Physikübungen (Sekundarschülerinnen und -schüler)
-
-Mensch und Gesellschaft
--
-
-Geschichte
-
--
-
-Geografie / Wirtschaft
-
--
-
-Religionsgeschichte / Ethik.
-
-3 Zum obligatorischen Unterricht gehören auch die im Lehrplan umschriebenen zusätzlichen Aufgaben
-
-und fächerübergreifenden Inhalte.
-4 Der Lehrplan regelt das Nähere.
-
+3 Reduziertes Pensum im ersten Kindergartenjahr
 Art. 3
-Fakultativer Unterricht
-1 An der Volksschule kann im Rahmen der Richtlinien für die Schülerzahlen folgender für die
+1
+Die Eltern sind berechtigt, ihr Kind während des ersten Kindergartenjahres
+den Kindergarten mit einem reduzierten Pensum besuchen zu lassen.
+2
 
-Schülerinnen und Schüler fakultativer Unterricht angeboten werden:
-a
+Das Pensum kann höchstens um einen Drittel der angebotenen Unterrichtszeit reduziert werden.
+3
 
-Primarstufe im deutschsprachigen Kantonsteil:
--
+Wollen die Eltern ihr Kind während des ersten Kindergartenjahres den Kindergarten mit einem reduzierten Pensum besuchen lassen, melden sie dies der
+zuständigen Behörde bei der Anmeldung.
+4
 
-Musik
+Die Schulleitung entscheidet über die Organisation und die Umsetzung des
+reduzierten Pensums im ersten Kindergartenjahr.
 
--
-
-Weitere Angebote der Schule
-
-b
-
-c
-
-d
-
-Primarstufe im französischsprachigen Kantonsteil:
--
-
-Projekte und Gestalten
-
--
-
-Schweizerdeutsch
-
--
-
-Weitere Angebote der Schule
-
-Sekundarstufe I im deutschsprachigen Kantonsteil nach den Möglichkeiten der Schule:
--
-
-Sekundarstufe I im deutschsprachigen Kantonsteil nach den Möglichkeiten der Schule:
-
--
-
-Mittelschulvorbereitung (Sekundarschülerinnen und -schüler)
-
--
-
-Englisch
-
--
-
-Italienisch
-
--
-
-Latein (Sekundarschülerinnen und -schüler)
-
--
-
-Weitere Angebote der Schule
-
-Sekundarstufe I im französischsprachigen Kantonsteil nach den Möglichkeiten der Schule:
--
-
-Projekte und Gestalten
-
--
-
-Vorbereitung auf die Berufslehre und die Schulen der Sekundarstufe II
-
--
-
-Vorbereitung auf die Berufslehre und die Schulen der Sekundarstufe II
-
--
-
-Altgriechisch
-
--
-
-Italienisch
-
--
-
-Schweizerdeutsch
-
--
-
-Weitere Angebote der Schule.
-
-2 Der Lehrplan regelt das Nähere.
-
-3. Schulwechsel von Schülerinnen und Schülern
+4 Schulwechsel von Schülerinnen und Schülern
 Art. 4
 Öffentliche bernische Schulen
-Schülerinnen und Schüler aus öffentlichen bernischen Schulen werden bei einem Schulwechsel durch die
-Schulleitung gemäss ihrer bisherigen Zuordnung einer entsprechenden Klasse oder dem entsprechenden
-Niveau zugewiesen.
+1
+Schülerinnen und Schüler aus öffentlichen bernischen Volksschulen werden
+bei einem Schulwechsel durch die Schulleitung gemäss ihrer bisherigen Zuordnung einer entsprechenden Klasse oder dem entsprechenden Niveau zugewiesen.
 Art. 5
 Öffentliche nichtbernische Schulen
-Schülerinnen und Schüler aus öffentlichen nichtbernischen Schulen werden bei einem Schulwechsel
-durch die Schulleitung nach Anhören der abgebenden Lehrerschaft und der Eltern gemäss ihrer bisherigen
-Zuordnung provisorisch einer entsprechenden Klasse oder dem entsprechenden Niveau zugewiesen.
-Nach einer Probezeit von mindestens einem Semester entscheidet die Schulleitung über die definitive
-Zuweisung.
+1
+Schülerinnen und Schüler aus öffentlichen nichtbernischen Volksschulen werden bei einem Schulwechsel durch die Schulleitung nach Anhören der abgebenden Lehrerschaft und der Eltern gemäss ihrer bisherigen Zuordnung provisorisch einer entsprechenden Klasse oder dem entsprechenden Niveau zugewiesen. Nach einer Probezeit von mindestens einem Semester entscheidet die
+Schulleitung über die definitive Zuweisung.
+
+3
+
+432.211.1
+
 Art. 6
 Privatschulen
-1 Schülerinnen und Schüler aus Privatschulen, die in eine Primarklasse übertreten wollen, werden durch
+1
+Schülerinnen und Schüler aus Privatschulen, die in eine Primarklasse übertreten wollen, werden durch die Schulleitung nach Anhören der abgebenden
+Lehrerschaft und der Eltern entsprechend dem Alter sowie dem bisher besuchten Schuljahr provisorisch einer entsprechenden Klasse zugewiesen. Nach einer Probezeit von mindestens einem Semester entscheidet die Schulleitung
+über die definitive Zuweisung.
+2
 
-die Schulleitung nach Anhören der abgebenden Lehrerschaft und der Eltern entsprechend dem Alter sowie
-dem bisher besuchten Schuljahr provisorisch einer entsprechenden Klasse zugewiesen. Nach einer
-Probezeit von mindestens einem Semester entscheidet die Schulleitung über die definitive Zuweisung.
-2 Schülerinnen und Schüler aus Privatschulen, die in eine Sekundarklasse übertreten wollen, haben ein
+Schülerinnen und Schüler aus Privatschulen, die in eine Sekundarklasse
+übertreten wollen, haben ein ihrer Situation angepasstes Übertrittsverfahren zu
+bestehen. Nach einer Probezeit von mindestens einem Semester entscheidet
+die Schulleitung über die definitive Zuweisung.
 
-ihrer Situation angepasstes Übertrittsverfahren zu bestehen. Nach einer Probezeit von mindestens einem
-Semester entscheidet die Schulleitung über die definitive Zuweisung.
-4. Organisation und Führung der Schule
-
+5 Patientenschule im Inselspital
 Art. 7
-1 Die Gemeinden regeln die Organisation, die Aufgaben und die Befugnisse im Volksschulwesen.
-2 Sie regeln insbesondere
+1
+Die Erziehungsdirektion führt die Patientenschule im Inselspital.
+2
+
+Die Patientenschule sorgt dafür, dass den hospitalisierten Kindern ein den besonderen Verhältnissen angepasster Unterricht zuteil wird.
+3
+
+Die Erziehungsdirektion und das Inselspital regeln die organisatorischen,
+betrieblichen und finanziellen Verpflichtungen des Kantons und des Inselspitals
+durch Vertrag.
+
+6 Organisation und Führung der Schule
+Art. 8
+1
+Die Gemeinden regeln die Organisation, die Aufgaben und die Befugnisse im
+Volksschulwesen.
+2
 
 a
-
-die Teilnahme der Schulleitung an den Sitzungen der Schulkommission,
-
 b
 
+Sie regeln insbesondere
+die Teilnahme der Schulleitung an den Sitzungen der Schulkommission,
 die Mitwirkung und Information der Schulleitung und der Lehrkräfte.
 
-5. Schulanlagen
-Art. 8
-Benutzung
-1 Das Hausrecht über Schulanlagen wird durch die Schulkommission ausgeübt. Die Schulkommission
-
-beaufsichtigt die Schul- und Schulsportanlagen sowie deren Ausrüstung. Sie hat darauf zu achten, dass
-die schulische Benützung Vorrang hat.
-2 Die Sportanlagen und die nötigen Geräte sind auch den Kindergärten, den Tagesschulen und den
-
-Schulen der Sekundarstufe II sowie ausserhalb der Unterrichtszeit grundsätzlich auch der Öffentlichkeit
-zur Verfügung zu stellen.
-3 Die Schulkommission entscheidet über die schulfremde Benützung der Schulanlagen, wobei die im
-
-Interesse des Schulbetriebs nötigen Benützungsbeschränkungen zu umschreiben sind.
-4 Für vom Kanton anerkannte Weiterbildung für die Lehrkräfte sind subventionierte Schulräume und –
-
-anlagen grundsätzlich unentgeltlich zur Verfügung zu stellen.
+7 Schulanlagen
 Art. 9
-Minimalvorschriften für Schul- und Sportanlagen
-1 Die Minimalfläche beträgt für
+Benutzung
+1
+Das Hausrecht über die Schulanlagen wird durch die Gemeinde ausgeübt.
+Die Gemeinde beaufsichtigt die Schul- und Schulsportanlagen sowie deren
+Ausrüstung. Sie achtet darauf, dass die schulische Benützung Vorrang hat.
 
-a
+432.211.1
 
-einen Kindergartenraum pro Klasse 75 m2,
+4
 
-b
+2
 
-einen Unterrichtsraum pro Regelklasse und besondere Klasse 64 m2,
+Die Sportanlagen und die nötigen Geräte sind auch den Tagesschulen und
+den Schulen der Sekundarstufe II sowie ausserhalb der Unterrichtszeit grundsätzlich auch der Öffentlichkeit zur Verfügung zu stellen.
+3
 
-c
+Die Gemeinde entscheidet über die schulfremde Benützung der Schulanlagen, wobei die im Interesse des Schulbetriebs nötigen Benützungsbeschränkungen zu umschreiben sind.
+4
 
-einen Unterrichtsraum in den Bereichen Gestalten, Natur-Mensch- Mitwelt und für die
-Bibliothek/Mediathek 64 m2,
-
-d
-
-für eine Sporthalle 288 m2.
-
-2 Das Amt für Kindergarten, Volksschule und Beratung kann in begründeten Fällen Abweichungen von
-
-diesen Minimalvorschriften bewilligen.
-6. Beiträge für Schülertransportkosten
+Für vom Kanton anerkannte Weiterbildung für die Lehrkräfte sind subventionierte Schulräume und -anlagen grundsätzlich unentgeltlich zur Verfügung zu
+stellen.
 Art. 10
-Beitragsberechtigung
-1 Der Kanton kann den Gemeinden für Schülertransportkosten Beiträge ausrichten, sofern die Gemeinden
-
-nachweisen können, dass der Schulweg für mehr als zehn Prozent der Schülerinnen und Schüler
-unzumutbar ist.
-2 Als Schulweg gilt der Weg vom Aufenthaltsort einer Schülerin oder eines Schülers bis zum
-
-Hauptschulort.
-3 Als Hauptschulort gilt der Schulstandort, der innerhalb oder ausserhalb der Gemeinde am nächsten zum
-
-Aufenthaltsort einer Schülerin oder eines Schülers liegt.
-4 Nicht als Schulweg gelten die während der Unterrichtszeit zurückzulegenden Wege der Schülerinnen
-
-und Schüler zwischen zwei verschiedenen Schulstandorten.
-5 Ist der Schulweg einer Schülerin oder eines Schülers innerhalb einer Schulwoche teilweise zumutbar, ist
-
-nur der unzumutbare Anteil in die Berechnung nach Absatz 1 mit einzubeziehen.
-6 Die Beurteilung der topographischen Verhältnisse und der Siedlungsstruktur einer Gemeinde erfolgt
-
-sinngemäss nach Artikel 12 und 13 der Verordnung vom 22. August 2001 über den Finanz- und
-Lastenausgleich (FILAV [BSG 631.111]).
-Art. 11
-
-Beitragsbemessung
-Zur Bemessung der Beiträge werden nur die unzumutbaren Schulwege der Schülerinnen und Schüler
-einer Gemeinde berücksichtigt.
-Art. 12
-Beitragsperiode
-Als Beitragsperiode gilt das Schuljahr.
-Art. 13
-Beitragsansätze
-1 Im Rahmen der Bandbreite gemäss Artikel 49a Absatz 2 VSG betragen die Beitragsansätze bei
-
+Minimalvorschriften für Schul- und Sportanlagen
+1
+Die Minimalfläche beträgt für
 a
-
-Benutzung des öffentlichen Verkehrs einen Franken pro Kind und Tag an dem der öffentliche
-Verkehr benutzt werden kann,
-
 b
-
-Benutzung von privaten Verkehrsmitteln 150 Franken jährlich pro Kilometer Entfernung einer
-Schülerin oder eines Schülers vom Hauptschulort gemäss Artikel 10 Absatz 3.
-
-2 Können sowohl öffentliche wie auch private Verkehrsträger benutzt werden, erfolgt die
-
-Beitragsbemessung ausschliesslich nach dem Ansatz von Absatz 1 Buchstabe a.
-Art. 14
-Gesuchsverfahren
-1 Die Gemeinden haben das Gesuch spätestens zwei Monate nach Abschluss des Schuljahrs beim Amt
-
-für Kindergarten, Volksschule und Beratung einzureichen.
-2 Die Beiträge für Schülertransportkosten werden in der Regel bis Ende des Kalenderjahrs ausbezahlt, in
-
-dem das Schuljahr zu Ende gegangen ist.
-7. Kantonale Schule französischer Sprache
-Art. 15
-Aufnahmekriterien
-Sind in der kantonalen Schule französischer Sprache nicht genügend Plätze vorhanden, werden die freien
-Plätze prioritär wie folgt vergeben an die
-a
-
-Kinder der französisch-, italienisch- oder romanischsprachigen Angestellten der
-Kantonsverwaltung und der Bundesverwaltung,
-
-b
-
-Kinder der französisch-, italienisch- oder romanischsprachigen Angestellten von Organisationen
-im Interesse des Bundes,
-
 c
 
-Kinder, die ihre Schulpflicht in französischer Sprache begonnen haben, und
+einen Kindergartenraum pro Klasse: 75 m2,
+einen Unterrichtsraum pro Regelklasse und besondere Klasse: 64 m2,
+einen Unterrichtsraum in den Bereichen Gestalten, Natur-Mensch-Mitwelt
+und für die Bibliothek/Mediathek: 64 m2,
+d
+für eine Sporthalle: 288 m2.
+2
+Das Amt für Kindergarten, Volksschule und Beratung kann in begründeten
+Fällen Abweichungen von diesen Minimalvorschriften bewilligen.
 
+8 Beiträge für Schülertransport- und Schulsozialarbeitskosten
+8.1 Beiträge für Schülertransportkosten
+Art. 11
+Beitragsberechtigung
+1
+Der Kanton kann den Gemeinden Beiträge für Schülertransportkosten ausrichten, sofern die Gemeinden nachweisen können, dass der Schulweg für
+mehr als zehn Prozent der Schülerinnen und Schüler unzumutbar ist.
+2
+
+Als Schulweg gilt der Weg vom Aufenthaltsort einer Schülerin oder eines
+Schülers bis zum Hauptschulort.
+3
+
+Als Hauptschulort gilt der Schulstandort, der innerhalb oder ausserhalb der
+Gemeinde am nächsten zum Aufenthaltsort einer Schülerin oder eines Schülers liegt.
+4
+
+Nicht als Schulweg gelten die während der Unterrichtszeit zurückzulegenden
+Wege der Schülerinnen und Schüler zwischen zwei verschiedenen Schulstandorten.
+
+5
+
+432.211.1
+
+5
+
+Ist der Schulweg einer Schülerin oder eines Schülers innerhalb einer Schulwoche teilweise zumutbar, ist nur der unzumutbare Anteil in die Berechnung
+nach Absatz 1 mit einzubeziehen.
+6
+
+Die Beurteilung der topographischen Verhältnisse und der Siedlungsstruktur
+einer Gemeinde erfolgt sinngemäss nach Artikel 12 und 13 der Verordnung
+vom 22. August 2001 über den Finanz- und Lastenausgleich (FILAV 1)).
+Art. 12
+Beitragsbemessung
+1
+Zur Bemessung der Beiträge werden nur die unzumutbaren Schulwege der
+Schülerinnen und Schüler einer Gemeinde berücksichtigt.
+Art. 13
+Beitragsperiode
+1
+Als Beitragsperiode gilt das Schuljahr.
+Art. 14
+Beitragsansätze
+1
+Im Rahmen der Bandbreite gemäss Artikel 49a Absatz 2 VSG betragen die
+Beitragsansätze bei
+a
+
+Benutzung des öffentlichen Verkehrs einen Franken pro Kind und Tag an
+dem der öffentliche Verkehr benutzt werden kann,
+b
+Benutzung von privaten Verkehrsmitteln 150 Franken jährlich pro Kilometer Entfernung einer Schülerin oder eines Schülers vom Hauptschulort gemäss Artikel 11 Absatz 3.
+2
+Können sowohl öffentliche wie auch private Verkehrsträger benutzt werden,
+erfolgt die Beitragsbemessung ausschliesslich nach dem Ansatz von Absatz 1
+Buchstabe a.
+Art. 15
+Gesuch, Auszahlung der Beiträge
+1
+Die Gemeinden haben das Gesuch für das abgeschlossene Schuljahr bis am
+30. September beim Amt für Kindergarten, Volksschule und Beratung einzureichen. Verspätet eingereichte Gesuche können nicht mehr berücksichtigt werden.
+2
+
+Die Beiträge für Schülertransportkosten werden in der Regel bis Ende des
+Kalenderjahres ausbezahlt, in dem das Schuljahr zu Ende gegangen ist.
+
+1)
+
+BSG 631.111
+
+432.211.1
+
+6
+
+8.2 Beiträge für Schulsozialarbeitskosten
+Art. 16
+Beitragsberechtigung
+1
+Der Kanton richtet den Gemeinden Beiträge an die Schulsozialarbeitskosten
+aus, sofern diese den Nachweis erbringen über
+a
+b
+c
+d
+e
+
+die Einrichtung eines Angebotes von Schulsozialarbeit für die Schule und
+die Schülerinnen und Schüler bei sozialen Problemstellungen,
+einen direkten Zugang zur Schulsozialarbeit für die Schülerinnen und
+Schüler, für die Lehrkräfte und weitere schulische Betreuungspersonen
+sowie für die Eltern,
+die erforderliche Qualifikation für die in der Schulsozialarbeit eingesetzten
+Personen,
+einen Beschäftigungsgrad von mindestens 20 Prozent, und
+die Gewährleistung der Zusammenarbeit der Schulsozialarbeit mit weiteren Institutionen und Behörden im Schul-, Sozial-, Gesundheits- und Beratungsbereich.
+
+Art. 17
+Beitragsbemessung
+1
+Der Beitrag bemisst sich nach der Anzahl der Schülerinnen und Schüler mit
+direktem Zugang zum Angebot der Schulsozialarbeit der Gemeinde.
+2
+
+Die Ermittlung der Anzahl Schülerinnen und Schüler erfolgt aufgrund der Basis zur Erfassung der Schülerzahlen vom 15. September des Vorjahres.
+Art. 18
+Beitragsperiode
+1
+Als Beitragsperiode gilt das Schuljahr.
+Art. 19
+Beitragsansatz
+1
+Für jede Schülerin und jeden Schüler mit direktem Zugang zur Schulsozialarbeit wird ein Beitrag von 16 Franken gewährt.
+2
+
+Übersteigt der nach Absatz 1 errechnete Beitrag 10 Prozent der effektiven
+Lohnkosten, hat die Gemeinde lediglich Anspruch auf einen Beitrag von 10
+Prozent der effektiven Lohnkosten.
+3
+
+Die Erziehungsdirektion kann den Beitrag nach Absatz 1 im Umfang der vom
+Regierungsrat für das Kantonspersonal beschlossenen Anhebung der Gehälter
+anpassen.
+
+7
+
+432.211.1
+
+Art. 20
+Gesuch, Auszahlung der Beiträge
+1
+Die Gemeinden haben das Gesuch für das abgeschlossene Schuljahr bis 30.
+September beim Amt für Kindergarten, Volksschule und Beratung einzureichen.
+Verspätet eingereichte Gesuche können nicht mehr berücksichtigt werden.
+2
+
+Die Beiträge für Schulsozialarbeitskosten werden in der Regel bis Ende des
+Kalenderjahres ausbezahlt, in dem das Schuljahr zu Ende gegangen ist.
+
+9 Kantonale Schule französischer Sprache
+Art. 21
+Aufnahmekriterien
+1
+Sind in der kantonalen Schule französischer Sprache nicht genügend Plätze
+vorhanden, werden die freien Plätze nach der folgenden Prioritätenordnung
+vergeben:
+a
+b
+c
 d
 
-Kinder von französisch-, italienisch- oder romanischsprachigen Eltern.
+an Kinder französisch-, italienisch- oder romanischsprachiger Angestellten
+der Kantonsverwaltung und der Bundesverwaltung,
+an Kinder französisch-, italienisch- oder romanischsprachiger Angestellten
+von Organisationen im Interesse des Bundes,
+an Kinder, die ihre Schulpflicht in französischer Sprache begonnen haben,
+und
+an Kinder französisch-, italienisch- oder romanischsprachiger Eltern.
 
-Art. 16
+Art. 22
 Organisation
-1 Die Schulkommission ist für die strategischen und die Schulleitung für die operativen Aufgaben
+1
+Die Schulkommission ist für die strategischen und die Schulleitung für die
+operativen Aufgaben zuständig.
+2
 
-zuständig.
-2 Dem regionalen Schulinspektorat des französischen Kantonsteils obliegen die Beratung und der Vollzug
-
-der Qualitätssicherung der kantonalen Schule französischer Sprache.
-Art. 17
+Dem regionalen Schulinspektorat des französischen Kantonsteils obliegen die
+Beratung und der Vollzug der Qualitätssicherung der kantonalen Schule französischer Sprache.
+Art. 23
 Schulreglement
+1
 Das Schulreglement regelt insbesondere
 a
+b
+c
+d
+e
+f
+g
 
 die Organisationsstruktur,
-
-b
-
 die ergänzenden Schulangebote, insbesondere die Tagesschulangebote,
-
-c
-
 die Einsetzung beratender Organe,
-
-d
-
 die Arbeitsweise der Schulkommission,
-
-e
-
 Aufgaben, Kompetenzen und Zusammensetzung der Schulleitung,
-
-f
-
-Aufgaben und Kompetenzen der Lehrkräfte und des administrativen und technischen Personals,
-
-g
-
+Aufgaben und Kompetenzen der Lehrkräfte und des administrativen und
+technischen Personals,
 die Lehrerkonferenzen,
 
+432.211.1
 h
-
-Mitwirkung und die Information der Lehrkräfte,
-
 i
-
-die Grundzüge der Hausordnung,
-
-j
-
-die Mitsprache der Lehrkräfte und der Schülerinnen und Schüler,
-
 k
-
-die Elternvertretung,
-
 l
-
-die Benutzung der Schulanlagen für schulfremde Zwecke,
-
-m die Umsetzung von Qualitätsmanagement und Qualitätsentwicklung und
+m
 n
+o
 
+8
+
+die Mitwirkung und die Information der Lehrkräfte,
+die Grundzüge der Hausordnung,
+die Mitsprache der Lehrkräfte und der Schülerinnen und Schüler,
+die Elternvertretung,
+die Benutzung der Schulanlagen für schulfremde Zwecke,
+die Umsetzung von Qualitätsmanagement und Qualitätsentwicklung und
 den Erlass weiterer schulinterner Reglemente.
 
-Art. 18
-Schulkommission
-1 Die Schulkommission besteht aus sieben Mitgliedern, wovon zwei vom Bund ernannt werden. Die
-
-übrigen Mitglieder werden durch die Erziehungsdirektion ernannt.
-2 Die Schulkommission konstituiert sich selbst. Sie bestimmt das Präsidium und das Vizepräsidium.
-3 Die Schulleitung nimmt mit beratender Stimme und mit Antragsrecht an den Sitzungen der
-
-Schulkommission teil.
-Art. 19
-Schulleitung
-Die Schulleitung stellt die Lehrkräfte an.
-8. Steuerung, Zuständigkeiten und Aufsicht
-8.1 Steuerung
-Art. 20
-Berichterstattung der Gemeinde
-1 Die Gemeinden erstatten dem Kanton mindestens alle drei Jahre strukturiert Bericht über die
-
-Ergebnisprüfung und die getroffenen Massnahmen.
-2 Der Kanton stellt den Gemeinden Instrumente für die Ergebnisprüfung zur Verfügung.
-3 Er bestimmt Schwerpunkte für die Berichterstattung.
-
-Art. 21
-Aus- und Weiterbildung der Gemeindeorgane
-Das Amt für Kindergarten, Volksschule und Beratung sorgt für die Aus- und Weiterbildung der
-Schulkommissionsmitglieder.
-8.2 Aufsicht über die Sonderschulen und Heime
-Art. 22
-Die regionalen Schulinspektorate beraten und nehmen die Aufsicht über die vom Kanton geführten oder
-zugelassenen Sonderschulen und Heime im pädagogischen Bereich wahr, an denen auf Volksschulstufe
-unterrichtet wird.
-8.3 Erziehungsdirektion
-Art. 23
-Direktionsverordnungen
-
-Die Erziehungsdirektion regelt durch Direktionsverordnung:
-a
-
-die Lehrpläne (Art. 12 Abs. 1 VSG),
-
-b
-
-die Schülerbeurteilung (Art. 25 Abs. 2 VSG),
-
-c
-
-das Übertrittsverfahren und die Schullaufbahnentscheide (Art. 26 Abs. 3 und 4 VSG),
-
-d
-
-die Absenzen und Dispensationen (Art. 27 Abs. 5 VSG),
-
-e
-
-die Zusammenarbeitsformen (Art. 46 Abs. 3 VSG),
-
-f
-
-die Rahmenbestimmungen über Klassen- und Lektionenzahlen (Art. 47 Abs. 2 VSG),
-
-g
-
-die Richtlinien für die Schülerzahlen (Art. 47 Abs. 3 VSG).
-
 Art. 24
-Verfügungsbefugnisse, zuständige Stelle
-1 Das Amt für Kindergarten, Volksschule und Beratung ist die zuständige Stelle der Erziehungsdirektion
+Schulkommission
+1
+Die Schulkommission besteht aus sieben Mitgliedern, wovon zwei vom Bund
+ernannt werden. Die übrigen Mitglieder werden durch die Erziehungsdirektion
+ernannt.
+2
 
-für
+Die Schulkommission konstituiert sich selbst. Sie bestimmt das Präsidium und
+das Vizepräsidium.
+3
+
+Die Schulleitung nimmt mit beratender Stimme und mit Antragsrecht an den
+Sitzungen der Schulkommission teil.
+
+10 Steuerung, Zuständigkeiten und Information
+10.1 Steuerung
+Art. 25
+Berichterstattung der Gemeinde
+1
+Die Gemeinden erstatten dem Kanton mindestens alle drei Jahre strukturiert
+Bericht über die Ergebnisprüfung und die getroffenen Massnahmen gemäss
+Art. 51 VSG.
+2
+
+Der Kanton stellt den Gemeinden Instrumente für die Ergebnisprüfung zur
+Verfügung.
+3
+
+Er bestimmt Schwerpunkte für die Berichterstattung.
+
+Art. 26
+Aus- und Weiterbildung der Gemeindeorgane
+1
+Das Amt für Kindergarten, Volksschule und Beratung sorgt für die Aus- und
+Weiterbildung der Schulkommissionsmitglieder.
+
+9
+
+432.211.1
+
+10.2 Erziehungsdirektion
+Art. 27
+Direktionsverordnungen
+1
+Die Erziehungsdirektion regelt durch Direktionsverordnung
 a
-
-die Zuweisung zum Sekundarschulunterricht oder die Einführung eines entsprechenden
-Unterrichtsangebots (Art. 7 Abs. 3 VSG),
-
 b
-
-den Entscheid über das zur Verfügung stellen von Schulräumen für kirchlichen Unterricht (Art. 16
-Abs.3 VSG),
-
 c
-
-die Genehmigung der Beschlüsse gemäss Artikel 47 Absatz 1 VSG (Art. 47 Abs. 2 VSG),
-
 d
-
-die Einführung und Aufhebung von Niveauunterricht (Art. 47 Abs. 5 VSG),
-
 e
-
-den Erlass von Verfügungen über die Erhöhung der Beiträge und die Ausweitung des Kreises der
-berechtigten Gemeinden (Art. 49a Abs. 3 VSG),
-
 f
+g
+h
 
-die Erhebung und Analyse des Bedarfs an Ausbildungsplätzen (Art. 49i Abs. 1 VSG),
+die Lehrpläne für die deutschsprachigen Volksschulen (Art. 12 Abs. 1 und
+2 VSG),
+die notwendigen zusätzlichen Lehrplanteile für die französischsprachigen
+Volksschulen (Art. 12a Abs. 2 VSG),
+die Laufbahn (Art. 25 Abs. 3 VSG),
+das Übertrittsverfahren und die Schullaufbahnentscheide (Art. 26 Abs. 3
+und 4 VSG),
+die Absenzen und Dispensationen (Art. 27 Abs. 6 VSG),
+die Zusammenarbeitsformen (Art. 46 Abs. 4 VSG),
+die Rahmenbestimmungen über Klassen- und Lektionenzahlen (Art. 47
+Abs. 3 VSG),
+die Richtlinien für die Schülerzahlen (Art. 47 Abs. 4 VSG).
 
+Art. 28
+Finanzierung des Publikationsorgans
+1
+Die Erziehungsdirektion bewilligt die notwendigen Ausgaben zur Finanzierung
+des Publikationsorgans abschliessend.
+Art. 29
+Verfügungsbefugnisse, zuständige Stelle
+1
+Das Amt für Kindergarten, Volksschule und Beratung ist die zuständige Stelle
+der Erziehungsdirektion für
+a
+b
+c
+d
+e
+f
 g
 
-den Abschluss der Leistungsvereinbarung mit der kantonalen Schule französischer Sprache (Art.
-49k Abs. 1 VSG),
+die Zuweisung zum Sekundarschulunterricht oder die Einführung eines
+entsprechenden Unterrichtsangebots (Art. 7 Abs. 3 VSG),
+die Entscheide über eine andere Ordnung des kirchlichen Unterrichts und
+über das Zurverfügungstellen von Schulräumen für kirchlichen Unterricht
+(Art. 16 Abs. 2 und 3 VSG),
+die Verfügung des einzelnen Beitrags an die Kosten der Gemeinden für
+die Schulsozialarbeit im Rahmen der bewilligten Mittel (Art. 20a Abs. 4
+VSG),
+die Genehmigung der Basisstufe und des cycle élémentaire (Art. 46a Abs.
+2 VSG),
+die Genehmigung der Beschlüsse gemäss Artikel 47 Absatz 1 VSG (Art.
+47 Abs. 3 VSG),
+die Einführung und Aufhebung von Niveauunterricht (Art. 47 Abs. 6 VSG),
+den Erlass von Verfügungen über die Erhöhung der Beiträge und die Ausweitung des Kreises der berechtigten Gemeinden (Art. 49a Abs. 3 VSG),
+
+432.211.1
+
+10
 
 h
 
-den Vollzug der Volksschulgesetzgebung (Art. 53 VSG),
-
+die Erhebung und Analyse des Bedarfs an Ausbildungsplätzen (Art. 49i
+Abs. 1 VSG),
 i
+den Abschluss der Leistungsvereinbarung mit der kantonalen Schule französischer Sprache (Art. 49k Abs. 1 VSG),
+k
+den Vollzug der Volksschulgesetzgebung (Art. 53 VSG),
+l
+unter Vorbehalt von Absatz 4 die Bewilligung des Besuchs eines ausserkantonalen Volksschulangebots und die Leistung einer Kostengutsprache
+für die Schulgeldbeiträge (Art. 58 Abs. 2 VSG),
+m unter Vorbehalt von Absatz 4 die Bewilligung des Besuchs eines Volksschulangebots von Schülerinnen und Schülern mit zivilrechtlichem Wohnsitz ausserhalb des Kantons (Art. 58 Abs. 3 VSG),
+n
+die Aufsicht über die Privatschulen (Art. 66b Abs. 1 VSG),
+o
+den Abschluss der Leistungsverträge mit den beitragsberechtigten Privatschulen (Art. 67a Abs. 1 VSG),
+p
+unter Vorbehalt von Absatz 4 die Bewilligung des Besuchs eines privaten
+Ausbildungsgangs für Hochbegabte im Kanton durch bernische Schülerinnen und Schüler.
+2
+Die französischsprachige Abteilung des Amtes für Kindergarten, Volksschule
+und Beratung nimmt die Zuständigkeiten gemäss Absatz 1 für den französischsprachigen Kantonsteil wahr.
+3
 
-den Abschluss der Leistungsverträge mit den beitragsberechtigten Privatschulen (Art. 67a Abs. 1
-VSG.
+Die regionalen Schulinspektorate sind die zuständigen Stellen der Erziehungsdirektion für
+a
+b
 
-2 Die französischsprachige Abteilung des Amtes für Kindergarten, Volksschule und Beratung nimmt die
+die Einführung und Aufhebung von Förderunterricht (Art. 47 Abs. 6 VSG),
+die Bewilligung von Privatunterricht (Art. 71 VSG).
+4
+Die Abteilung Mittelschulen des Mittelschul- und Berufsbildungsamts ist Bewilligungsbehörde für bernische Schülerinnen und Schüler, die einen dem gymnasialen Unterricht im 9. Schuljahr entsprechenden ausserkantonalen öffentlichen
+Ausbildungsgang oder einen ausserkantonalen oder innerkantonalen öffentlichen oder privaten Ausbildungsgang für Hochbegabte besuchen wollen.
 
-Zuständigkeiten gemäss Absatz 1 für den Berner Jura wahr.
-3 Die regionalen Schulinspektorate sind die zuständigen Stellen der Erziehungsdirektion für
+11 Interkantonaler Volksschulbesuch
+Art. 30
+1
+Die begründeten Gesuche für den Besuch eines ausserkantonalen Volksschulangebots durch bernische Schülerinnen und Schüler oder für den Besuch
+eines bernischen Volksschulangebots durch Schülerinnen und Schüler mit zivilrechtlichem Wohnsitz ausserhalb des Kantons sind 60 Tage vor Beginn des
+Schulbesuchs der zuständigen Stelle nach Artikel 29 einzureichen.
+
+11
+
+432.211.1
+
+12 Besuch eines öffentlichen oder eines privaten
+Ausbildungsgangs für Hochbegabte
+Art. 31
+1
+Die begründeten Gesuche für den Besuch eines privaten Ausbildungsgangs
+für Hochbegabte im Kanton durch bernische Schülerinnen und Schüler sind 60
+Tage vor Beginn des Schulbesuchs der zuständigen Stelle nach Artikel 29 einzureichen.
+
+13 Erziehungsberatung
+Art. 32
+Aufgaben
+1
+Die Erziehungsberatung stellt die kinder- und jugendpsychologische sowie die
+schulpsychologische Versorgung der Kinder und Jugendlichen bis zum ersten
+Abschluss auf der Sekundarstufe II sicher.
+2
 
 a
 
-die Einführung und Aufhebung von Förderunterricht (Art. 47 Abs. 5 VSG),
-
 b
+c
 
-die Bewilligung von Privatunterricht (Art. 71 VSG).
+Die Aufgaben umfassen insbesondere
+Abklärungen, Beurteilungen, Beratungen, Begleitungen und psychotherapeutische Behandlungen von Kindern und Jugendlichen unter Einbezug
+ihres erzieherischen und institutionellen Umfelds sowie Beratungen und
+Begleitungen von Eltern, Lehrkräften, weiteren Erziehungspersonen und
+Behörden,
+Informations- und Expertentätigkeit,
+Ausbildung in Erziehungsberatung-Schulpsychologie.
 
-9. Gesundheits- und Beratungsdienste
-Art. 25
-Schulärztlicher und – zahnärztlicher Dienst
-Die Schulkommission sorgt für die Durchführung der schulärztlichen und schulzahnärztlichen
-Untersuchungen.
-Art. 26
-Beratung
-Wenn bei Schülerinnen und Schülern besondere schulische, familiäre oder persönliche Schwierigkeiten
-auftreten, ist der Rat der Erziehungsberatung, des kinder- und jugendpsychiatrischen Dienstes oder einer
-anderen Beratungsstelle einzuholen.
-10. Privatschulen
-Art. 27
+Art. 33
+
+Zusammenarbeit mit dem Kinder- und Jugendpsychiatrischen
+Dienst
+1
+Die Erziehungsberatungsstellen arbeiten partnerschaftlich mit dem Kinderund Jugendpsychiatrischen Dienst (KJPD) zusammen.
+Art. 34
+Unentgeltlichkeit
+1
+Dienstleistungen gemäss Artikel 32 Absatz 2 Buchstabe a sind unentgeltlich.
+2
+
+Abklärungen, Beurteilungen und Behandlungen von Kindern und Jugendlichen durch den KJPD sind entsprechend den Tarifverträgen mit den Krankenkassen grundsätzlich kostenpflichtig. Für Abklärungen bis zu vier Konsultationen oder bis zu acht abrechenbaren Stunden trägt der Kanton einen allfälligen
+Selbstbehalt.
+
+432.211.1
+
+12
+
+Art. 35
+
+Voraussetzungen für die Anstellung als Erziehungsberaterinnen
+und Erziehungsberater
+1
+Voraussetzung für die Anstellung als Erziehungsberaterin oder Erziehungsberater ist ein kantonalbernisches Diplom in Erziehungsberatung-Schulpsychologie oder eine gleichwertige Ausbildung.
+2
+
+Die Gleichwertigkeit von Ausbildungen wird von der Ausbildungskommission
+für Erziehungsberatung-Schulpsychologie beurteilt.
+
+14 Privatschulen
+Art. 36
 Schülerverzeichnis
-
-Die nach VSG zuständige Schulkommission hat die Pflicht, ein Verzeichnis der die Privatschulen
-besuchenden Schülerinnen und Schüler zu führen und die Erfüllung der Schulpflicht zu überwachen.
-Art. 28
+1
+Die nach VSG zuständige Schulkommission hat die Pflicht, ein Verzeichnis
+der die Privatschulen besuchenden Schülerinnen und Schüler zu führen und
+die Erfüllung der Schulpflicht zu überwachen.
+Art. 37
 Gewährung von Beiträgen
-Eine nachhaltige Nachfrage für die Gewährung von Beiträgen liegt vor, wenn die Privatschule von
-mindestens 100 Schülerinnen und Schülern besucht und seit mindestens 20 Jahren geführt wird.
-Art. 29
+1
+Eine nachhaltige Nachfrage für die Gewährung von Beiträgen liegt vor, wenn
+die Privatschule von mindestens 100 Schülerinnen und Schülern besucht und
+seit mindestens 20 Jahren geführt wird.
+
+15 Übergangs- und Schlussbestimmungen
+Art. 38
 Änderung von Erlassen
+1
 Folgende Erlasse werden geändert:
-1. Verordnung vom 27. November 2002 über die Organisation und die Aufgaben der
-Erziehungsdirektion (Organisationsverordnung ERZ, OrV ERZ; [BSG 152.221.181])
-2. Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte (LAV [BSG 430.251.0])
-3. Verordnung vom 19. September 2007 über die besonderen Massnahmen im Kindergarten und in
-der Volksschule (BMV [BSG 432.211.1])
-11. Übergangs- und Schlussbestimmungen
-Art. 30
+1.
+2.
+3.
+4.
+5.
+
+1)
+2)
+3)
+4)
+5)
+
+Verordnung vom 27. November 2002 über die Organisation und die Aufgaben der Erziehungsdirektion (Organisationsverordnung ERZ, OrV
+ERZ1)):
+Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte (LAV 2)):
+Verordnung vom 19. September 2007 über die besonderen Massnahmen
+im Kindergarten und in der Volksschule (BMV3)):
+Mittelschulverordnung vom 7. November 2007 (MiSV4)):
+Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerV5)):
+
+BSG 152.221.181
+BSG 430.251.0
+BSG 432.271.1
+BSG 433.121
+BSG 435.111
+
+13
+
+432.211.1
+
+6.
+
+Verordnung vom 13. April 2005 über die deutschsprachige Pädagogische
+Hochschule (PHV6)):
+
+Art. 39
 Aufhebung von Erlassen
+1
 Folgende Erlasse werden aufgehoben:
-1. Verordnung über die Organisation der kantonalen französischsprachigen Schule in Bern (BSG
-430.102.111),
-2. Verordnung vom 29. November 1995 über das Schulinspektorat (BSG 430.141.1),
-3. Volksschulverordnung vom 4. August 1993 (VSV) (BSG 432.211.1).
-Art. 31
+1.
+2.
+3.
+4.
+
+Schulgeldverordnung vom 25. Juni 2008 (SGV) (BSG 430.171.1),
+Verordnung vom 24. März 2010 über die Erziehungsberatung (EBV) (BSG
+431.13),
+Kindergartenverordnung vom 30. Januar 1985 (KGV) (BSG 432.111),
+Volksschulverordnung vom 28. Mai 2008 (VSV) (BSG 432.211.1).
+
+Art. 40
 Inkrafttreten
-Diese Verordnung tritt am 1. August 2008 in Kraft.
-Bern, 28. Mai 2008
+1
+Diese Verordnung tritt am 1. August 2013 in Kraft.
+
+Bern, 10. Januar 2013
+
+6)
+
+BSG 436.911
+
 Im Namen des Regierungsrates
-Der Präsident: Gasche
+Der Präsident: Rickenbacher
 Der Staatsschreiber: Nuspliger
-Anhang
-28.5.2008 V
-BAG 08–63, in Kraft am 1. 8. 2008
+
+432.211.1
+
+14
+
+Änderungstabelle - nach Beschluss
+Beschluss
+10.01.2013
+
+Inkrafttreten
+01.08.2013
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+13-9
+
+15
+
+432.211.1
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+10.01.2013
+
+Inkrafttreten
+01.08.2013
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+13-9
