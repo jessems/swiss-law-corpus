@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "804.02"
 title: "Arrêté concernant les essais cliniques"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57099/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57101/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10811"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Arrêté
 concernant les essais cliniques
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la Convention intercantonale, du 3 juin 19711), sur le contrôle des
@@ -61,7 +62,6 @@ essai clinique.
 Tout essai clinique doit être approuvé par un comité d'éthique de la recherche
 compétent.
 3
-
 Tout essai clinique qui n'est pas obligatoirement notifié à l'OICM doit être
 notifié à l'autorité compétente.
 4
@@ -69,7 +69,9 @@ notifié à l'autorité compétente.
 La poursuite d'un essai clinique qui ne répond pas aux exigences du présent
 arrêté est interdite.
 
-FO 1995 No 52
+o
+
+FO 1995 N 52
 1)
 RS 812.101
 2)
@@ -81,7 +83,7 @@ RSN 800.1
 Autorités
 compétentes
 
-Art. 33) 1Le Département de la santé et des affaires sociales (ci-après: le
+Art. 33) 1Le Département des finances et de la santé (ci-après: le
 département) par l'intermédiaire du service de la santé publique (ci-après: le
 service) pourvoit à l'exécution du présent arrêté.
 2
@@ -136,7 +138,6 @@ Sanctions
 Art. 7 1L'investigateur qui ne respecte pas les présentes dispositions est
 passible des sanctions prévues par la législation sanitaire.
 2
-
 Le service dénonce au ministère public toute infraction dont il a connaissance.
 
 Entrée en vigueur
@@ -153,9 +154,13 @@ Le présent arrêté sera publié dans la Feuille officielle et inséré au Recu
 la législation neuchâteloise.
 
 3)
+
 4)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 RSN 152.130
