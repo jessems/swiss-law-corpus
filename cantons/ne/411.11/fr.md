@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.11"
 title: "Règlement général des lycées cantonaux"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/56336/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56338/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10602"
 format: "pdf"
 ---
@@ -18,16 +18,14 @@ Règlement
 général des lycées cantonaux
 
 Etat au
-er
-1 août 2011
+en août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
 vu la loi sur l'enseignement secondaire supérieur, du 19 décembre 19841);
 vu la réglementation de reconnaissance des certificats de maturités cantonaux
 de la Conférence suisse des directeurs cantonaux de l'instruction publique, du
-2)
-16 janvier 1995 ;
+16 janvier 19952);
 vu l’ordonnance fédérale de reconnaissance des certificats de maturités
 cantonaux, du 15 février 19953);
 vu la loi sur le statut de la fonction publique, du 28 juin 19954);
@@ -52,10 +50,10 @@ formation des Montagnes neuchâteloises.
 2
 
 Conformément à l'article 5 de l'ordonnance fédérale de reconnaissance des
-certificats de maturités cantonaux (ci-après: ORRM), l'objectif général
-poursuivi par ces écoles est de donner aux élèves la maturité requise pour
-entreprendre des études supérieures et de les préparer à assumer des
-responsabilités au sein de la société.
+certificats de maturités cantonaux (ci-après: ORRM), l'objectif général poursuivi
+par ces écoles est de donner aux élèves la maturité requise pour entreprendre
+des études supérieures et de les préparer à assumer des responsabilités au
+sein de la société.
 
 o
 
@@ -74,17 +72,15 @@ RSN 152.510
 411.11
 Organisation
 
-1
-
-Art. 2 Chacune des écoles assure l'enseignement des disciplines
+Art. 2 1Chacune des écoles assure l'enseignement des disciplines
 fondamentales prévues par l'ORRM; elles se répartissent les options
 spécifiques et les options complémentaires en fonction des besoins et selon
 leurs possibilités.
 2
 
 Les lycées proposent une offre suffisamment diversifiée d'options et entre eux
-garantissent aux élèves de toutes les régions du canton les mêmes
-possibilités de formation.
+garantissent aux élèves de toutes les régions du canton les mêmes possibilités
+de formation.
 Durée des études
 
 Art. 3
@@ -101,12 +97,7 @@ dispensés dans les lycées.
 Règlements
 particuliers
 
-5)
-
-1
-
-Art. 4
-Un règlement des études (admission, promotion et examens) unique
+Art. 45) 1Un règlement des études (admission, promotion et examens) unique
 est édité par le Conseil d'Etat et est applicable aux trois lycées.
 2
 
@@ -114,8 +105,8 @@ Chaque lycée est soumis à un règlement interne.
 
 3
 
-Les règlements internes sont édictés par le Département de l'éducation, de la
-culture et des sports (ci-après: le département).
+Les règlements internes sont édictés par le Département de l'éducation et de
+la famille (ci-après: le département).
 
 CHAPITRE 2
 Autorités de surveillance
@@ -149,16 +140,19 @@ Organisation
 
 Art. 87) 1La commission cantonale est présidée par le conseiller d'Etat, chef
 du département.
-2
 
-Font en outre partie de la commission cantonale, avec voix consultative, un
-représentant du service des formations postobligatoires et de l'orientation (ci5)
+5)
+
 6)
+
 7)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
 2010-2011
 Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
@@ -166,7 +160,10 @@ er
 2010-2011 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 
 411.11
-après: SFPO), un directeur de chacun des lycées, un représentant des écoles
+2
+
+Font en outre partie de la commission cantonale, avec voix consultative, un
+représentant du service des formations postobligatoires et de l'orientation (ciaprès: SFPO), un directeur de chacun des lycées, un représentant des écoles
 professionnelles et un représentant du corps enseignant par lycée. Ces
 derniers n'assistent pas aux débats concernant les préavis de nomination.
 3
@@ -198,12 +195,7 @@ d'enseignement, de règlement des études.
 Commissions de
 lycée
 
-8)
-
-1
-
-Art. 11
-Au début de chaque période législative, le Conseil d'Etat institue
+Art. 118) 1Au début de chaque période législative, le Conseil d'Etat institue
 une commission consultative par lycée, dites commission du Lycée Denis-deRougemont, commission du Lycée Jean-Piaget, commission du Lycée BlaiseCendrars et désignées ci-après commissions de lycée.
 2
 
@@ -229,34 +221,28 @@ Le procès-verbal des séances est tenu par le secrétariat du directeur du
 lycée.
 4
 
-Les commissions de lycée siègent séparément et tiennent séance chaque
-fois que les circonstances l'exigent, mais au moins une fois par an avant la
-réunion de la commission cantonale.
-Compétences des
-commissions de
-lycée
+Les commissions de lycée siègent séparément et tiennent séance chaque fois
+que les circonstances l'exigent, mais au moins une fois par an avant la réunion
+de la commission cantonale.
 
-10)
-
-1
-
-Art. 13
-Les commissions de lycée préparent les préavis de nomination des
-directeurs à l'intention de la commission cantonale. Elles donnent leurs préavis
 8)
 
-Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
-2010-2011
 9)
+
 Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
 2010-2011
-10)
 Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
 2010-2011
 
 3
 
 411.11
+Compétences des
+commissions de
+lycée
+
+Art. 1310) 1Les commissions de lycée préparent les préavis de nomination des
+directeurs à l'intention de la commission cantonale. Elles donnent leurs préavis
 à l'intention du département en ce qui concerne la nomination et la ratification
 de nominations des enseignants. Le suivi de l'information touchant les
 engagements d'enseignants et les offres publiques d'emploi sont
@@ -311,14 +297,72 @@ b) il organise les sessions d'examens pour l'obtention des certificats de
 maturité;
 c) il veille au contrôle de la fréquentation des cours et au maintien de l'ordre et
 de la discipline;
+
+10)
+
+4
+
+Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet au début de l'année scolaire
+2010-2011
+
+411.11
 d) il dirige les services et assure la gestion des ressources humaines mises à
 disposition;
 e) il est responsable de la conservation des locaux et du matériel;
 f) il présente chaque année un projet de budget et un rapport de gestion.
+Désignation de
+l'administratrice
+générale ou de
+l'administrateur
+général
 
-4
+Art. 17a11) Les directeurs des lycées, ainsi qu'une représentante ou un
+représentant de la direction du SFPO, désignent l'administratrice générale ou
+l'administrateur général des lycées.
 
-411.11
+Compétences de
+l'administratrice
+générale ou de
+l'administrateur
+général
+
+Art. 17b12) 1L'administratrice générale ou
+notamment les tâches et fonctions suivantes:
+
+l'administrateur
+
+général
+
+a
+
+a) faire le lien, pour les tâches qui sont les siennes, entre les lycées, le SFPO,
+le département, les services centraux de l'Etat et autres autorités;
+b) prendre en charge la planification et la conduite de la gestion financière des
+lycées;
+c) assumer la gestion administrative des dossiers des enseignants;
+d) gérer les procédures liées aux ressources humaines administratives;
+e) veiller au respect des procédures administratives, à la mise en place et au
+suivi du système de contrôle interne (SCI) dans les domaines qui sont les
+siens;
+f) mettre en place des processus communs et des conditions cadre
+d'enseignement (matériel, locaux, traitement du personnel) communes aux
+trois lycées.
+2
+
+Le Conseil d'Etat nomme l'administratrice générale ou l'administrateur
+général.
+Comité de
+coordination
+administrative des
+lycées
+
+Art. 17c13) 1Les directeurs ainsi que l'administratrice générale ou
+l'administrateur général des lycées se réunissent au sein du comité de
+coordination administrative des lycées.
+2
+
+Ce comité a pour but de coordonner les tâches administratives communes
+aux lycées.
 Conseil du lycée
 
 Art. 18 1Dans chaque lycée, les maîtres nommés et les maîtres engagés
@@ -333,16 +377,23 @@ Bureau du conseil
 Art. 19 Dans chaque lycée existe un bureau du conseil chargé de préparer
 les séances du conseil. Il est composé des membres de la direction et de
 représentants du corps enseignant des écoles concernées; le règlement
+11)
+
+Introduit par A du 30 septembre 2013 (FO 2013 N° 40) avec effet à la rentrée scolaire 20132014
+12)
+Introduit par A du 30 septembre 2013 (FO 2013 N° 40) avec effet à la rentrée scolaire 20132014
+13)
+Introduit par A du 30 septembre 2013 (FO 2013 N° 40) avec effet à la rentrée scolaire 20132014
+
+5
+
+411.11
 interne précise le nombre des membres, le mode de désignation et le
 fonctionnement de cet organe.
-
 Organisation
 
-Art. 20 Le conseil se réunit sur convocation de son président ou à la
+Art. 20 1Le conseil se réunit sur convocation de son président ou à la
 demande écrite des 10% de ses membres au moins.
-
-1
-
 2
 
 Les convocations sont faites par écrit dix jours au moins avant la séance, les
@@ -391,17 +442,8 @@ CHAPITRE 5
 Corps enseignant
 Corps enseignant
 
-Art. 2511) 1Le corps enseignant de chaque école se compose de maîtres
+Art. 2514) 1Le corps enseignant de chaque école se compose de maîtres
 nommés dans un lycée pour un poste complet ou partiel ainsi que de maîtres
-11)
-
-er
-
-Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 janvier 2005
-
-5
-
-411.11
 engagés selon les procédures de la loi sur le statut de la fonction publique et
 de ses règlements d'application.
 2
@@ -415,11 +457,19 @@ Les maîtres peuvent être chargés de mandats particuliers.
 
 Devoirs généraux
 
-1
-
-Art. 26 L'enseignement doit être donné aussi objectivement que possible et
+Art. 26 1L'enseignement doit être donné aussi objectivement que possible et
 dans le respect des institutions et de la personnalité de l'élève. Les élèves sont
 traités avec équité.
+
+14)
+
+6
+
+er
+
+Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 janvier 2005
+
+411.11
 2
 
 Les maîtres assurent un enseignement de qualité et exercent sur leurs élèves
@@ -476,10 +526,6 @@ Le recours au département est réservé.
 Art. 33 1La commission de lycée est compétente pour prononcer, sur préavis
 du directeur, l'exclusion définitive du lycée. Elle statue après que l'intéressé
 (ou son représentant légal) a été entendu.
-
-6
-
-411.11
 2
 
 Le recours au département est réservé.
@@ -498,6 +544,9 @@ Ecolages
 Art. 35 1Les élèves et auditeurs domiciliés dans le canton ne paient pas
 d'écolage. Il en va de même pour les élèves d'un autre canton ou d'un autre
 pays qui participent à un échange patronné par un organisme reconnu.
+7
+
+411.11
 2
 
 Les élèves et auditeurs domiciliés dans un autre canton ou à l'étranger paient
@@ -544,4 +593,4 @@ Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 Toutes les dispositions réglementaires antérieures et contraires concernant
 les gymnases cantonaux seront abrogées lors de son entrée en vigueur.
 
-7
+8
