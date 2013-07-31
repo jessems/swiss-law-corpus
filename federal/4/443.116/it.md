@@ -4,8 +4,8 @@ sr: "443.116"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/654"
 title: "Ordinanza del DFI del 30 settembre 2004 concernente il Premio del cinema svizzero"
 lang: "it"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/654/20041001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-654-20041001-it-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/654/20130801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-654-20130801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,9 +14,9 @@ concernente il Premio del cinema svizzero
 
 443.116
 
-del 30 settembre 2004 (Stato 12 ottobre 2004)
+del 30 settembre 2004 (Stato 1° agosto 2013)
 
-Il Dipartimento federale dell’interno,
+Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 8 e 26 capoverso 2 della legge del 14 dicembre 20011 sul cinema
 (LCin),
 ordina:
@@ -65,7 +65,7 @@ Art. 3
 
 Bando di concorso
 
-1 L’Ufficio federale della cultura (Ufficio) mette a concorso ogni anno un Premio del
+1 L’Ufficio federale della cultura (UFC) mette a concorso ogni anno un Premio del
 
 cinema svizzero.
 
@@ -100,7 +100,7 @@ l’ammontare dei premi destinati ai vincitori.
 
 3 Il bando di concorso è pubblicato nel Ciné-Bulletin (Rivista svizzera dei profes-
 
-sionisti del cinema e dell’audiovisivo) e sul sito internet dell’Ufficio.
+sionisti del cinema e dell’audiovisivo) e sul sito internet dell’UFC.
 
 Sezione 3: Condizioni di partecipazione
 Art. 4
@@ -130,82 +130,92 @@ permesso di domicilio o di un permesso di soggiorno.
 
 nei quali sono fornite le prestazioni degli interpreti.
 
-Sezione 4: Commissione di nomina e giuria
+Sezione 4:2 Commissione di nomina
 Art. 6
 
-Commissione di nomina
+Composizione e nomina
 
-1 La Commissione di nomina (Commissione) è composta di nove periti che, per la
+1 La Commissione di nomina (Commissione) è composta di cinque periti che, per la
 
 loro funzione, hanno una visione d’insieme della produzione cinematografica svizzera.
-2 Le istituzioni che partecipano all’organizzazione del Premio del cinema svizzero
-sono consultate per la scelta dei periti.
-3 I membri della Commissione sono nominati per un anno. Il loro mandato può essere
+2 I membri della Commissione sono nominati dal Dipartimento federale dell’interno
 
-riconfermato.
+ogni volta che viene bandito il Premio del cinema svizzero. Il loro mandato è rinnovabile.
+2
 
 2
 
-Premio del cinema svizzero
+Nuovo testo giusta il n. I dell’O del DFI del 30 lug. 2013, in vigore dal 1° ago. 2013
+(RU 2013 3545).
+
+Premio del cinema svizzero. O del DFI
 
 443.116
 
-4 Un rappresentante dell’Ufficio partecipa alle sedute della Commissione. Assume la
+3 Non possono essere nominate persone che partecipano a un film candidato al Premio
 
-presidenza e il suo voto è decisivo.
-5 La segreteria della Commissione è assunta dall’Ufficio.
+del cinema svizzero o che potrebbero avere una prevenzione per altre ragioni.
+4 Le istituzioni che partecipano all’organizzazione del Premio del cinema svizzero
+
+sono consultate per la scelta dei periti.
+Art. 6a
+
+Modalità di lavoro e segreteria
+
+1 I membri della Commissione svolgono la loro attività a titolo onorifico.
+2 Un rappresentante dell’UFC partecipa alle sedute della Commissione e le dirige. In
+
+caso di parità di voti, il suo voto è decisivo.
+3 La segreteria della Commissione è assunta dall’UFC.
 
 Art. 7
-
-Giuria
-
-1 È istituita una giuria. Essa è composta di sette membri, dei quali uno assume la
-
-presidenza.
-2 Le istituzioni che partecipano all’organizzazione del Premio del cinema svizzero
-
-sono consultate per la scelta dei membri della giuria.
-3 I membri della giuria sono nominati per un anno.
-4 La segreteria della giuria è assunta dall’Ufficio.
+Abrogato
 
 Sezione 5: Procedura
 Art. 8
 
 Selezione dei nominati
 
-1 L’Ufficio allestisce l’elenco dei film e delle persone che adempiono le condizioni di
+1 L’UFC allestisce l’elenco dei film e delle persone che adempiono le condizioni di
 
 partecipazione.
 2 L’elenco è sottoposto alla Commissione.
-3 La Commissione presenta per scritto all’Ufficio le sue proposte di nomina.
+3 La Commissione presenta per scritto all’UFC le sue proposte di nomina.
 4 La Commissione si riunisce per selezionare le persone e i film nominati nelle cate-
 
 gorie di premio previste dal bando di concorso.
 5 La Commissione decide a maggioranza dei suoi membri.
-6 Le persone e i film nominati sono sottoposti alla giuria per la designazione dei vinci-
+6 Le persone e i film nominati sono sottoposti all’UFC per la designazione dei vin-
 
-tori.
-Art. 9
+citori.3
+Art. 94
 
 Designazione dei vincitori
 
-1 La giuria si riunisce per visionare i film nominati nonché i film per i quali è stato
+1 L’UFC designa un vincitore per ogni categoria di premio prevista dal bando di
 
-nominato un interprete.
-2 La giuria designa obbligatoriamente un vincitore per ogni categoria di premio
+concorso.
+2 Può far capo alla consulenza di organizzazioni e persone idonee a tale scopo (art. 57
 
-prevista dal bando di concorso.
-Art. 10
+della L del 21 mar. 19975 sull’organizzazione del Governo e dell’Amministrazione).
 
-Decisioni
+3
+4
+5
 
-La giuria decide a maggioranza dei suoi membri.
+Nuovo testo giusta il n. I dell’O del DFI del 30 lug. 2013, in vigore dal 1° ago. 2013
+(RU 2013 3545).
+Nuovo testo giusta il n. I dell’O del DFI del 30 lug. 2013, in vigore dal 1° ago. 2013
+(RU 2013 3545).
+RS 172.010
 
 3
 
 443.116
 
 Cinematografia
+
+Art. 106
 
 Sezione 6: Premi attribuiti ai film
 Art. 11
@@ -216,4 +226,9 @@ Sezione 7: Entrata in vigore
 Art. 12
 La presente ordinanza entra in vigore il 1° ottobre 2004.
 
+6
+
 4
+
+Abrogato dal n. I dell’O del DFI del 30 lug. 2013, con effetto dal 1° ago. 2013
+(RU 2013 3545).

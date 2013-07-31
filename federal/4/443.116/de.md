@@ -4,8 +4,8 @@ sr: "443.116"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/654"
 title: "Verordnung des EDI vom 30. September 2004 über den Schweizer Filmpreis"
 lang: "de"
-version: "2004-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/654/20041001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-654-20041001-de-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/654/20130801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-654-20130801-de-pdf-a-1.pdf"
 format: "pdf"
 ---
 
@@ -14,9 +14,9 @@ Verordnung des EDI
 
 443.116
 
-vom 30. September 2004 (Stand am 12. Oktober 2004)
+vom 30. September 2004 (Stand am 1. August 2013)
 
-Das Eidgenössische Departement des Innern,
+Das Eidgenössische Departement des Innern (EDI),
 gestützt auf die Artikel 8 und 26 Absatz 2 des Filmgesetzes
 vom 14. Dezember 20011 (FiG),
 verordnet:
@@ -61,9 +61,7 @@ Art. 3
 
 Ausschreibung
 
-1 Das Bundesamt für Kultur (Bundesamt) schreibt jährlich einen Schweizer Film-
-
-preis aus.
+1 Das Bundesamt für Kultur (BAK) schreibt jährlich einen Schweizer Filmpreis aus.
 
 AS 2004 4345
 1
@@ -95,7 +93,7 @@ die Preissummen für die Gewinner.
 
 3 Die Ausschreibung wird im Ciné-Bulletin (Zeitschrift der Schweizer Film- und
 
-Audiovisionsbranche) und auf der Internetseite des Bundesamtes publiziert.
+Audiovisionsbranche) und auf der Internetseite des BAK publiziert.
 
 3. Abschnitt: Zulassungsbedingungen
 Art. 4
@@ -126,84 +124,82 @@ lassungs- oder Aufenthaltsbewilligung.
 
 spielleistungen ausgezeichnet werden können.
 
-4. Abschnitt: Nominierungskommission und Jury
+4. Abschnitt:2 Nominierungskommission
 Art. 6
 
-Nominierungskommission
+Zusammensetzung und Wahl
 
-1 Die Nominierungskommission (Kommission) besteht aus neun Expertinnen und
+1 Die Nominierungskommission (Kommission) besteht aus fünf Expertinnen und
 
-Experten, die auf Grund ihrer Funktion einen Gesamtüberblick über die schweizerische Filmproduktion haben.
-2 Die an der Organisation des Schweizer Filmpreises mitwirkenden Institutionen
+Experten, die aufgrund ihrer Funktion einen Gesamtüberblick über die schweizerische Filmproduktion haben.
+2 Die Mitglieder der Kommission werden vom Eidgenössischen Departement des
 
-werden bei der Wahl der Expertinnen und Experten angehört.
-3 Die Mitglieder der Kommission werden für ein Jahr gewählt. Sie sind wieder
-
-wählbar.
+Innern für jede Ausschreibung des Filmpreises neu gewählt. Sie sind wiederwählbar.
 2
 
-Schweizer Filmpreis
+2
+
+Fassung gemäss Ziff. I der V des EDI vom 30. Juli 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 3545).
+
+Schweizer Filmpreis. V des EDI
 
 443.116
 
-4 Eine Vertreterin oder ein Vertreter des Bundesamtes nimmt an den Sitzungen der
+3 Nicht wählbar sind Personen, die an einem für den Filmpreis angemeldeten Film
 
-Kommission teil. Sie oder er gibt den Stichentscheid bei Stimmengleichheit und hat
-den Vorsitz inne.
-5 Das Sekretariat der Kommission wird vom Bundesamt geführt.
+beteiligt sind oder aus anderen Gründen befangen sein könnten.
+4 Die an der Organisation des Schweizer Filmpreises mitwirkenden Institutionen
+werden bei der Wahl der Expertinnen und Experten angehört.
+Art. 6a
+Arbeitsweise und Sekretariat
+1 Die Mitglieder der Kommission verrichten ihre Tätigkeit ehrenamtlich.
+2 Eine Vertreterin oder ein Vertreter des BAK nimmt an den Sitzungen der Kommis-
+
+sion teil und leitet sie. Sie oder er gibt den Stichentscheid bei Stimmengleichheit.
+3 Das Sekretariat der Kommission wird vom BAK geführt.
 
 Art. 7
-
-Jury
-
-1 Es wird eine Jury eingesetzt. Sie besteht aus sieben Mitgliedern; eines davon ist die
-
-Präsidentin oder der Präsident.
-2 Die an der Organisation des Schweizer Filmpreises mitwirkenden Institutionen
-
-werden bei der Wahl der Jurymitglieder angehört.
-3 Die Mitglieder der Jury werden für ein Jahr gewählt.
-4 Das Sekretariat der Jury wird vom Bundesamt geführt.
+Aufgehoben
 
 5. Abschnitt: Verfahren
 Art. 8
-
 Selektion der nominierten Filme und Personen
-
-1 Das Bundesamt stellt die Liste der Filme und Personen zusammen, welche die
-
-Zulassungsbedingungen erfüllen.
+1 Das BAK stellt die Liste der Filme und Personen zusammen, welche die Zulassungsbedingungen erfüllen.
 2 Die Liste wird der Kommission unterbreitet.
-3 Die Kommission legt dem Bundesamt schriftlich ihre Nominierungsvorschläge
-
-vor.
-4 Die Kommission tritt zusammen, um in den ausgeschriebenen Kategorien Perso-
-
-nen und Filme zur Nominierung auszuwählen.
+3 Die Kommission legt dem BAK schriftlich ihre Nominierungsvorschläge vor.
+4 Die Kommission tritt zusammen, um in den ausgeschriebenen Kategorien Personen und Filme zur Nominierung auszuwählen.
 5 Die Kommission fällt Mehrheitsbeschlüsse.
-6 Die nominierten Personen und Filme werden der Jury zur Wahl der Gewinner
+6 Die nominierten Personen und Filme werden dem BAK zur Wahl der Gewinner
 
-unterbreitet.
-Art. 9
+unterbreitet.3
+Art. 94
 
 Wahl der Gewinner
 
-1 Die Jury trifft sich zur Visionierung der nominierten Filme sowie der Filme, in
+1 Das BAK wählt für jede ausgeschriebene Kategorie einen Gewinner.
+2 Es kann sich dabei durch geeignete Personen oder Organisationen beraten lassen
 
-welchen eine Schauspielerin oder ein Schauspieler nominiert wurde.
-2 Die Jury muss für jede ausgeschriebene Kategorie einen Gewinner wählen.
+(Art. 57 des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März
+19975).
 
-Art. 10
+3
+4
+5
 
-Beschlussfassung
-
-Die Jury fällt Mehrheitsbeschlüsse.
+Fassung gemäss Ziff. I der V des EDI vom 30. Juli 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 3545).
+Fassung gemäss Ziff. I der V des EDI vom 30. Juli 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 3545).
+SR 172.010
 
 3
 
 443.116
 
 Filmwesen
+
+Art. 106
 
 6. Abschnitt: Ausgezeichnete Filme
 Art. 11
@@ -214,4 +210,9 @@ Preise je zur Hälfte an die Produktion und an die Regie ausbezahlt.
 Art. 12
 Diese Verordnung tritt am 1. Oktober 2004 in Kraft.
 
+6
+
 4
+
+Aufgehoben durch Ziff. I der V des EDI vom 30. Juli 2013, mit Wirkung seit
+1. Aug. 2013 (AS 2013 3545).
