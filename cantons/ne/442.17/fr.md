@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.17"
 title: "Arrêté concernant l'établissement d'une statistique cantonale des logements vacants"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/55192/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55193/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10392"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ avril
 1994
 
 Arrêté
-concernant l'établissement
-d'une statistique cantonale des logements vacants
+concernant l'établissement d'une statistique cantonale des
+logements vacants
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 6a de la loi sur l'aide au logement, du 17 décembre 19851);
@@ -70,7 +71,9 @@ Sont tenues de fournir les renseignements requis:
 a) toute personne, physique ou morale, propriétaire d'immeubles sis sur le
 territoire du canton et comprenant au moins un logement au sens de l'article
 3 ci-devant, ou son représentant;
-FO 1994 No 31
+o
+
+FO 1994 N 31
 1)
 RSN 841.0
 2)
@@ -192,13 +195,16 @@ sera puni de l'amende jusqu'à 5000 francs.
 
 Disposition finale
 
-Art. 143) Les Départements de l'économie et de la gestion du territoire sont
-chargés de l'exécution du présent arrêté, qui entre en vigueur immédiatement,
-sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Art. 143) Le Département de l'économie et de l'action sociale et le
+Département des finances et de la santé sont chargés de l'exécution du
+présent arrêté, qui entre en vigueur immédiatement, sera publié dans la Feuille
+officielle et inséré au Recueil de la législation neuchâteloise.
 
 3)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 3
