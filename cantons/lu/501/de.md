@@ -3,756 +3,469 @@ jurisdiction: "LU"
 number: "501"
 title: "Gesetz über die Gymnasialbildung"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/53413/de"
+version: "2013-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/501/versions/2836/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10045"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 501
-Gesetz
-über die Gymnasialbildung
-vom 12. Februar 2001* (Stand 1. Januar 2011)
+501
+
+Gesetz<br>über die Gymnasialbildung
+
+(GymBG)
+
+vom 12.02.2001 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Luzern,
-nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997 1,
+
+nach Einsicht in die Botschaft des Regierungsrates vom 21. November 1997[^1],
+
 beschliesst:
 
-I. Allgemeines
-§1
-Geltungsbereich
-Das Gesetz regelt die Bildung an den Gymnasien auf der Sekundarstufe I und II sowie
-die Förderangebote und die schulischen Dienste in diesem Bereich.
-§ 22
+# 1 Allgemeines
 
-Schema
-Die Gymnasialbildung ist wie folgt in das Bildungswesen eingebettet:
+###### § 1 Geltungsbereich
 
-* K 2001 367 und G 2001 153; Abkürzung GymBG
-1
-GR 1997 1383
-2
-Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+<sup>1</sup> Das Gesetz regelt die Bildung an den Gymnasien auf der Sekundarstufe I und II sowie die Förderangebote und die schulischen Dienste in diesem Bereich.
 
-2
+###### § 2 \* Schema
 
-Nr. 501
+<sup>1</sup> Die Gymnasialbildung ist wie folgt in das Bildungswesen eingebettet:
 
-II. Bildungsziele
-§3
+Grafik gemäss Anhang 1
 
-Allgemeines Bildungsziel
-Ziel der Bildung ist die dauernde, gezielte und systematische Förderung des Wissens,
-des Könnens, der ethisch und religiös begründeten Werthaltungen, der Gemeinschaftsfähigkeit, der Lernfähigkeit und der Lernbereitschaft des Einzelnen im Hinblick auf eine
-sinnvolle Bewältigung und Gestaltung des Lebens.
-1
+# 2 Bildungsziele
 
-2
+###### § 3 Allgemeines Bildungsziel
 
-Bildung fördert die Reflexions-, Handlungs- und Entwicklungsfähigkeit der einzelnen
-Menschen, ihrer Gemeinschaften und der Gesellschaft.
+<sup>1</sup> Ziel der Bildung ist die dauernde, gezielte und systematische Förderung des Wissens, des Könnens, der ethisch und religiös begründeten Werthaltungen, der Gemeinschaftsfähigkeit, der Lernfähigkeit und der Lernbereitschaft des Einzelnen im Hinblick auf eine sinnvolle Bewältigung und Gestaltung des Lebens.
 
-3
+<sup>2</sup> Bildung fördert die Reflexions-, Handlungs- und Entwicklungsfähigkeit der einzelnen Menschen, ihrer Gemeinschaften und der Gesellschaft.
 
-Sie befähigt Menschen, Leistungen zu erbringen, das gesellschaftliche, kulturelle und
-wirtschaftliche Leben mitzugestalten und sich darin zu bewähren.
+<sup>3</sup> Sie befähigt Menschen, Leistungen zu erbringen, Eigenverantwortung zu übernehmen, das gesellschaftliche, kulturelle und wirtschaftliche Leben mitzugestalten und sich darin zu bewähren. \*
 
-§4
+###### § 4 Ziele des Gymnasiums
 
-Ziele des Gymnasiums
-Das Gymnasium vermittelt eine vertiefte Allgemeinbildung und bereitet auf das Studium an einer universitären oder pädagogischen Hochschule vor.
+<sup>1</sup> Das Gymnasium vermittelt eine vertiefte Allgemeinbildung und bereitet auf das Studium an einer universitären oder pädagogischen Hochschule vor.
 
-1
+<sup>2</sup> Im Gymnasium sollen die Lernenden
 
-2
+- a. durch die Entwicklung und Förderung der intellektuellen, emotionalen und körperlichen Kräfte zu ganzheitlichen Persönlichkeiten wachsen,
+- b. darauf vorbereitet werden, die Aufgaben, die sich ihnen während der Ausbildung, in der späteren beruflichen Tätigkeit sowie in Staat und Gesellschaft stellen, eigenständig und verantwortungsbewusst zu bewältigen,
+- c. durch die vertiefte Auseinandersetzung mit der Kultur und der Geschichte der eigenen Um- und Mitwelt dazu befähigt werden, die Zukunft verantwortungsbewusst zu gestalten sowie Vertrautem und Fremdem offen zu begegnen.
 
-Im Gymnasium sollen die Lernenden
-a. durch die Entwicklung und Förderung der intellektuellen, emotionalen und körperlichen Kräfte zu ganzheitlichen Persönlichkeiten wachsen,
-b. darauf vorbereitet werden, die Aufgaben, die sich ihnen während der Ausbildung, in
-der späteren beruflichen Tätigkeit sowie in Staat und Gesellschaft stellen, eigenständig und verantwortungsbewusst zu bewältigen,
+<sup>3</sup> Das Gymnasium verfolgt die Zielsetzungen der Maturitätsanerkennungsbestimmungen des Bundes und der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren sowie der schweizerischen Rahmenlehrpläne.
 
-Nr. 501
+# 3 Gliederung der Gymnasialbildung
 
-3
+###### § 5 Übersicht
 
-c. durch die vertiefte Auseinandersetzung mit der Kultur und der Geschichte der eigenen Um- und Mitwelt dazu befähigt werden, die Zukunft verantwortungsbewusst zu
-gestalten sowie Vertrautem und Fremdem offen zu begegnen.
-3
-Das Gymnasium verfolgt die Zielsetzungen der Maturitätsanerkennungsbestimmungen
-des Bundes und der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
-sowie der schweizerischen Rahmenlehrpläne.
+<sup>1</sup> Die Gymnasialbildung gliedert sich wie folgt:
 
-III. Gliederung der Gymnasialbildung
-§5
-1
+Grafik gemäss Anhang 2
 
-Übersicht
-Die Gymnasialbildung gliedert sich wie folgt:
+<sup>2</sup> Die ersten drei Schuljahre des Langzeitgymnasiums sind Teil der obligatorischen Schulzeit.
 
-2
-Die ersten drei Schuljahre des Langzeitgymnasiums sind Teil der obligatorischen
-Schulzeit.
-3
+<sup>3</sup> Der Wechsel aus der Sekundarschule in das Kurzzeitgymnasium ist gewährleistet.
 
-Der Wechsel aus der Sekundarschule in das Kurzzeitgymnasium ist gewährleistet.
+<sup>4</sup> Der Übertritt an das vierjährige Kurzzeitgymnasium erfolgt im Anschluss an die 2. oder 3. Sekundarklasse.
 
-4
+###### § 6 Förderangebote
 
-Der Übertritt an das vierjährige Kurzzeitgymnasium erfolgt im Anschluss an die 2.
-oder 3. Sekundarklasse.
+<sup>1</sup> Die Förderangebote dienen der bestmöglichen Ausbildung der Lernenden, die
 
-§6
+- a. weitergehend gefördert werden können oder
+- b. wegen unterschiedlicher Vorbildung dem Unterricht nicht zu folgen vermögen.
 
-Förderangebote
-Die Förderangebote dienen der bestmöglichen Ausbildung der Lernenden, die
-a. weitergehend gefördert werden können oder
-b. wegen unterschiedlicher Vorbildung dem Unterricht nicht zu folgen vermögen.
-1
+<sup>2</sup> Der Regierungsrat regelt die Förderangebote in einer Verordnung.
 
-2
+###### § 7 Schulische Dienste
 
-Der Regierungsrat regelt die Förderangebote in einer Verordnung.
+<sup>1</sup> Die folgenden schulischen Dienste stehen den Lernenden bei Bedarf zur Verfügung:
 
-4
+- a. \* Schulberatung,
+- b. \* schulärztliche und schulzahnärztliche Dienste (mit Prophylaxe),
+- c. Berufs- und Studienberatung.
 
-Nr. 501
+<sup>2</sup> Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen des Gesundheitsgesetzes vom 13. September 2005[^2]. Der Regierungsrat regelt soweit nötig die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen. \*
 
-§7
+# 4 Lernende
 
-Schulische Dienste
-Die folgenden schulischen Dienste stehen den Lernenden bei Bedarf zur Verfügung:
-a. Schulberatung, 3
-b. schulärztliche und schulzahnärztliche Dienste (mit Prophylaxe), 4
-c. Berufs- und Studienberatung.
-1
+###### § 8 Begriff
 
-2
-Für die schulärztlichen und die schulzahnärztlichen Dienste gelten die Bestimmungen
-des Gesundheitsgesetzes vom 13. September 2005 5. Der Regierungsrat regelt soweit nötig die anderen schulischen Dienste in einer Verordnung, insbesondere die Möglichkeit
-der Durchführung von Untersuchungen, Behandlungen und vorbeugenden Massnahmen. 6
+<sup>1</sup> Lernende sind Jugendliche und Erwachsene, die sich auf die gymnasiale Maturität vorbereiten.
 
-IV. Lernende
-§8
+<sup>2</sup> Sie erfüllen das Anforderungsprofil des Gymnasiums und verfügen über eine überdurchschnittliche und auf Selbständigkeit beruhende Lernbereitschaft, die es ihnen erlaubt, die Bildungsziele des Gymnasiums zu erreichen.
 
-Begriff
-Lernende sind Jugendliche und Erwachsene, die sich auf die gymnasiale Maturität vorbereiten.
-1
+###### § 9 Zulassung zur Gymnasialbildung
 
-2
+<sup>1</sup> Lernende, die dem vom Regierungsrat erlassenen Anforderungsprofil für das Gymnasium genügen, werden in das Gymnasium aufgenommen.
 
-Sie erfüllen das Anforderungsprofil des Gymnasiums und verfügen über eine überdurchschnittliche und auf Selbständigkeit beruhende Lernbereitschaft, die es ihnen erlaubt, die Bildungsziele des Gymnasiums zu erreichen.
+<sup>2</sup> Der Regierungsrat regelt die Zulassungsbedingungen in Reglementen.
 
-§9
+###### § 10 Unterricht und Erziehung
 
-Zulassung zur Gymnasialbildung
-Lernende, die dem vom Regierungsrat erlassenen Anforderungsprofil für das Gymnasium genügen, werden in das Gymnasium aufgenommen.
-1
+<sup>1</sup> Unterricht und Erziehung
 
-2
+- a. erfolgen ganzheitlich auf der Grundlage des aktuellen Wissensstandes und in Anwendung der Rahmenlehrpläne,
+- b. orientieren sich an zeitgemässen und stufengerechten Unterrichts- und Lernformen und
+- c. sind auf die Entwicklung einer eigenständigen Persönlichkeit ausgerichtet.
 
-Der Regierungsrat regelt die Zulassungsbedingungen in Reglementen.
+<sup>2</sup> Die Lernenden haben
 
-§ 10
+- a. den Unterricht und die obligatorisch erklärten Schulveranstaltungen zu besuchen,
+- b. angemessene Verantwortung für den eigenen Lernprozess und Mitverantwortung für denjenigen der Lerngemeinschaft zu tragen,
+- c. die Anordnungen von Lehrpersonen und Schulbehörden zu befolgen und die Schul- und Hausordnung einzuhalten.
 
-Unterricht und Erziehung
-Unterricht und Erziehung
-a. erfolgen ganzheitlich auf der Grundlage des aktuellen Wissensstandes und in Anwendung der Rahmenlehrpläne,
-b. orientieren sich an zeitgemässen und stufengerechten Unterrichts- und Lernformen
-und
-c. sind auf die Entwicklung einer eigenständigen Persönlichkeit ausgerichtet.
-1
+<sup>3</sup> Der Regierungsrat regelt die Ausbildungsgänge und die Einzelheiten des Schulbesuchs in Reglementen.
 
-3
+###### § 11 Beurteilung und Beratung
 
-Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
-Fassung gemäss Gesundheitsgesetz vom 13. September 2005, in Kraft seit dem 1. Januar 2008
-(G 2005 445).
-5
-SRL Nr. 800
-6
-Fassung gemäss Gesundheitsgesetz vom 13. September 2005, in Kraft seit dem 1. Januar 2008
-(G 2005 445).
-4
+<sup>1</sup> Die Leistungen und das Verhalten der Lernenden werden regelmässig und nachvollziehbar beurteilt.
 
-Nr. 501
+<sup>2</sup> Die Lernenden können sich in Fragen des Lernens beraten lassen.
 
-5
+<sup>3</sup> Der Regierungsrat regelt die Art der Beurteilungen und deren schulische Folgen sowie die Beratungsangebote in Reglementen.
 
-2
-Die Lernenden haben
-a. den Unterricht und die obligatorisch erklärten Schulveranstaltungen zu besuchen,
-b. angemessene Verantwortung für den eigenen Lernprozess und Mitverantwortung für
-denjenigen der Lerngemeinschaft zu tragen,
-c. die Anordnungen von Lehrpersonen und Schulbehörden zu befolgen und die Schulund Hausordnung einzuhalten.
-3
+###### § 12 Information und Mitwirkung
 
-Der Regierungsrat regelt die Ausbildungsgänge und die Einzelheiten des Schulbesuchs
-in Reglementen.
+<sup>1</sup> Die Lernenden sind über schulische Fragen angemessen zu informieren.
 
-§ 11
+<sup>2</sup> Sie wirken im Rahmen der Rechtsordnung bei der Gestaltung der Schule mit.
 
-Beurteilung und Beratung
-Die Leistungen und das Verhalten der Lernenden werden regelmässig und nachvollziehbar beurteilt.
-1
+<sup>3</sup> Der Regierungsrat regelt die Mitwirkung der Lernenden in einem Reglement.
 
-2
+# 5 Erziehungsberechtigte
 
-Die Lernenden können sich in Fragen des Lernens beraten lassen.
+###### § 13 Begriff
 
-3
+<sup>1</sup> Erziehungsberechtigte sind Eltern und andere Personen, die nach Massgabe des Schweizerischen Zivilgesetzbuches berechtigt sind, Kinder bei Entscheiden in schulischen Belangen zu vertreten.
 
-Der Regierungsrat regelt die Art der Beurteilungen und deren schulische Folgen sowie
-die Beratungsangebote in Reglementen.
+###### § 14 Information und Mitwirkung
 
-§ 12
-1
+<sup>1</sup> Die Erziehungsberechtigten werden ihrer Verantwortlichkeit gemäss regelmässig über die schulischen Belange orientiert.
 
-Information und Mitwirkung
-Die Lernenden sind über schulische Fragen angemessen zu informieren.
+<sup>2</sup> Sie sind für den regelmässigen Besuch des Unterrichts und der Schulveranstaltungen der ihnen anvertrauten minderjährigen Lernenden verantwortlich und tragen die Folgen von Widerhandlungen.
 
-2
+<sup>3</sup> Sie arbeiten bei der Ausbildung und Erziehung der Lernenden ihrer Verantwortlichkeit gemäss mit den Lehrpersonen und der Schulleitung zusammen, haben im Rahmen der Rechtsordnung das Recht, den Unterricht und die Schulveranstaltungen ihrer Kinder zu besuchen und können im Rahmen des Leitbildes der Schule und der Schulordnung bei der Gestaltung der Schule mitwirken.
 
-Sie wirken im Rahmen der Rechtsordnung bei der Gestaltung der Schule mit.
+<sup>4</sup> Der Regierungsrat regelt die Mitwirkung in Reglementen.
 
-3
+# 6 Lehrpersonen und Fachpersonen der schulischen Dienste
 
-Der Regierungsrat regelt die Mitwirkung der Lernenden in einem Reglement.
+###### § 15 Begriffe und beruflicher Auftrag
 
-V. Erziehungsberechtigte
-§ 13
-Begriff
-Erziehungsberechtigte sind Eltern und andere Personen, die nach Massgabe des Schweizerischen Zivilgesetzbuches berechtigt sind, Kinder bei Entscheiden in schulischen Belangen zu vertreten.
-§ 14
+<sup>1</sup> Lehrpersonen sind alle, die am beruflichen Auftrag mitwirken und somit Aufgaben in den Bereichen Unterricht und Erziehung, Gestaltung und Weiterentwicklung der Schule sowie Evaluation und Fortbildung wahrzunehmen haben.
 
-Information und Mitwirkung
-Die Erziehungsberechtigten werden ihrer Verantwortlichkeit gemäss regelmässig über
-die schulischen Belange orientiert.
-1
+<sup>2</sup> Fachpersonen der schulischen Dienste sind alle, die im Rahmen der schulischen Dienste am beruflichen Auftrag mit sinngemäss den gleichen Aufgabenbereichen wie die Lehrpersonen mitwirken.
 
-2
+<sup>3</sup> Die Lehrpersonen und die Fachpersonen der schulischen Dienste verfügen über die menschlichen Eigenschaften und eine abgeschlossene Ausbildung, die sie zur Erfüllung des Bildungs- und Erziehungsauftrags des Gymnasiums befähigen.
 
-Sie sind für den regelmässigen Besuch des Unterrichts und der Schulveranstaltungen
-der ihnen anvertrauten minderjährigen Lernenden verantwortlich und tragen die Folgen
-von Widerhandlungen.
+###### § 16 Unterricht und Erziehung
 
-6
+<sup>1</sup> Die Lehrpersonen gestalten einen fachlich, methodisch und didaktisch guten Unterricht, der den Erfordernissen der Bildungsziele, der Rahmenlehrpläne und der Lernprozesse entspricht.
 
-Nr. 501
+<sup>2</sup> Unterrichten umfasst das Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts.
 
-3
-Sie arbeiten bei der Ausbildung und Erziehung der Lernenden ihrer Verantwortlichkeit
-gemäss mit den Lehrpersonen und der Schulleitung zusammen, haben im Rahmen der
-Rechtsordnung das Recht, den Unterricht und die Schulveranstaltungen ihrer Kinder zu
-besuchen und können im Rahmen des Leitbildes der Schule und der Schulordnung bei
-der Gestaltung der Schule mitwirken.
-4
+<sup>3</sup> Die Lehrpersonen beraten die Lernenden im Rahmen ihrer Möglichkeiten bei schulischen und persönlichen Fragen und stehen den Erziehungsberechtigten für Auskünfte und Beratung zur Verfügung.
 
-Der Regierungsrat regelt die Mitwirkung in Reglementen.
+<sup>4</sup> Sie begleiten die Lernenden als Einzelpersonen und als Lerngemeinschaften während der Ausbildung.
 
-VI. Lehrpersonen und Fachpersonen
-der schulischen Dienste
-§ 15
+<sup>5</sup> Sie sind befugt, gegenüber Lernenden disziplinarische Massnahmen zu ergreifen.
 
-Begriffe und beruflicher Auftrag
-Lehrpersonen sind alle, die am beruflichen Auftrag mitwirken und somit Aufgaben in
-den Bereichen Unterricht und Erziehung, Gestaltung und Weiterentwicklung der Schule
-sowie Evaluation und Fortbildung wahrzunehmen haben.
-1
+<sup>6</sup> Sie geniessen bei der Ausübung ihrer Tätigkeit Lehrfreiheit im Rahmen des Leitbilds und des Leistungsauftrags der Schule, der Lehrpläne sowie des ihnen zugewiesenen Tätigkeitsgebiets.
 
-2
-Fachpersonen der schulischen Dienste sind alle, die im Rahmen der schulischen Dienste am beruflichen Auftrag mit sinngemäss den gleichen Aufgabenbereichen wie die
-Lehrpersonen mitwirken.
-3
+###### § 17 Gestaltung und Weiterentwicklung der Schule
 
-Die Lehrpersonen und die Fachpersonen der schulischen Dienste verfügen über die
-menschlichen Eigenschaften und eine abgeschlossene Ausbildung, die sie zur Erfüllung
-des Bildungs- und Erziehungsauftrags des Gymnasiums befähigen.
+<sup>1</sup> Die Schulleitung und die Lehrpersonen gestalten und organisieren miteinander die gesamte Schule und beteiligen sich an besonderen Schulveranstaltungen.
 
-§ 16
+<sup>2</sup> Sie wirken in den Organen der Schule, denen sie angehören oder in die sie gewählt wurden, mit.
 
-Unterricht und Erziehung
-Die Lehrpersonen gestalten einen fachlich, methodisch und didaktisch guten Unterricht, der den Erfordernissen der Bildungsziele, der Rahmenlehrpläne und der Lernprozesse entspricht.
-1
+<sup>3</sup> Sie wirken bei der Entwicklung und Evaluation der Schule mit und übernehmen für diese besondere Aufgaben.
 
-2
+###### § 18 Evaluation und Weiterbildung
 
-Unterrichten umfasst das Planen, Vorbereiten, Organisieren, Durchführen und Auswerten des Unterrichts.
-3
+<sup>1</sup> Die Lehrpersonen evaluieren regelmässig ihre Arbeit an der Schule.
 
-Die Lehrpersonen beraten die Lernenden im Rahmen ihrer Möglichkeiten bei schulischen und persönlichen Fragen und stehen den Erziehungsberechtigten für Auskünfte
-und Beratung zur Verfügung.
+<sup>2</sup> Sie haben im Rahmen der Rechtsordnung das Recht und die Pflicht, sich regelmässig in allen Tätigkeitsgebieten weiterzubilden, damit sie den Anforderungen des beruflichen Auftrags genügen.
 
-4
-Sie begleiten die Lernenden als Einzelpersonen und als Lerngemeinschaften während
-der Ausbildung.
-5
-6
+<sup>3</sup> Sie können sich in beruflichen Belangen durch Fachleute beraten lassen.
 
-Sie sind befugt, gegenüber Lernenden disziplinarische Massnahmen zu ergreifen.
+<sup>4</sup> Der Regierungsrat regelt die berufliche Beratung und Weiterbildung der Lehrpersonen in einer Verordnung.
 
-Sie geniessen bei der Ausübung ihrer Tätigkeit Lehrfreiheit im Rahmen des Leitbilds
-und des Leistungsauftrags der Schule, der Lehrpläne sowie des ihnen zugewiesenen Tätigkeitsgebiets.
+###### § 19 Beurteilung
 
-Nr. 501
+<sup>1</sup> Die Lehrpersonen werden in ihren Tätigkeiten ganzheitlich beurteilt.
 
-7
+<sup>2</sup> Sie wirken bei der Beurteilung mit.
 
-§ 17
+###### § 20 Zusammenarbeit
 
-Gestaltung und Weiterentwicklung der Schule
-Die Schulleitung und die Lehrpersonen gestalten und organisieren miteinander die gesamte Schule und beteiligen sich an besonderen Schulveranstaltungen.
+<sup>1</sup> Die Lehrpersonen arbeiten mit den Lernenden, den Erziehungsberechtigten, den andern Lehrpersonen, der Schulleitung, den schulischen Diensten sowie den Behörden und Amtsstellen zusammen.
 
-1
+<sup>2</sup> Die Fachpersonen der schulischen Dienste haben sinngemäss dieselben Rechte und Pflichten der Zusammenarbeit wie die Lehrpersonen.
 
-2
+# 7 Organisation
 
-Sie wirken in den Organen der Schule, denen sie angehören oder in die sie gewählt
-wurden, mit.
-3
-Sie wirken bei der Entwicklung und Evaluation der Schule mit und übernehmen für
-diese besondere Aufgaben.
+###### § 21 Trägerschaft des Kantons
 
-§ 18
-1
+<sup>1</sup> Das Angebot des Kantons in der Gymnasialbildung umfasst die Kantonsschulen und eine Maturitätsschule für Erwachsene sowie die Schulberatung und die Berufs-, Studien- und Laufbahnberatung. \*
 
-Evaluation und Weiterbildung
-Die Lehrpersonen evaluieren regelmässig ihre Arbeit an der Schule.
+<sup>2</sup> Der Kantonsrat[^3] errichtet durch Dekret neue Kantonsschulen und Maturitätsschulen für Erwachsene und hebt bestehende durch Dekret auf.
 
-2
+###### § 22 Aufgaben des Kantons
 
-Sie haben im Rahmen der Rechtsordnung das Recht und die Pflicht, sich regelmässig
-in allen Tätigkeitsgebieten weiterzubilden, damit sie den Anforderungen des beruflichen
-Auftrags genügen.
-3
+<sup>1</sup> Der Kanton erstellt, betreibt und unterhält die Bauten mit den notwendigen Spezialräumen sowie den Einrichtungen für einen zeitgemässen und stufengerechten Unterricht.
 
-Sie können sich in beruflichen Belangen durch Fachleute beraten lassen.
+<sup>2</sup> Er sorgt für angemessene Aufenthalts- und Verpflegungsmöglichkeiten.
 
-4
+<sup>3</sup> Er kann sich an Trägerschaften für Verpflegungs- und Wohnmöglichkeiten beteiligen und studentische Verpflegungs- und Wohnmöglichkeiten finanziell unterstützen.
 
-Der Regierungsrat regelt die berufliche Beratung und Weiterbildung der Lehrpersonen
-in einer Verordnung.
+###### § 23 Leistungsaufträge
 
-§ 19
+<sup>1</sup> Die Leistungsaufträge umschreiben für alle Angebote der Gymnasialbildung die zu erbringenden Leistungen und die damit verbundenen finanziellen Mittel sowie die Verantwortlichkeiten, die Mitwirkungs- und die Kontrollrechte der Trägerschaft.
 
-Beurteilung
+<sup>2</sup> Das Bildungs- und Kulturdepartement legt die Leistungsaufträge im Bereich des kantonalen Angebots der Gymnasialbildung fest. Diese sind vom Regierungsrat zu genehmigen. \*
 
-1
+<sup>3</sup> Der Regierungsrat regelt die Leistungsaufträge der Schulen der Gymnasialbildung mit privater oder gemischter Trägerschaft in Vereinbarungen mit der Trägerschaft, soweit diese staatlich anerkannte Maturitätsdiplome abgeben oder durch den Staat finanziell unterstützt werden.
 
-Die Lehrpersonen werden in ihren Tätigkeiten ganzheitlich beurteilt.
+<sup>4</sup> Die Leistungsaufträge berücksichtigen die regionalen und überregionalen Bedürfnisse und Angebote.
 
-2
+###### § 24 Kantonsschulen als pädagogische Organisation
 
-Sie wirken bei der Beurteilung mit.
+<sup>1</sup> Eine Kantonsschule als pädagogische Organisation ist eine geleitete, pädagogische und betriebliche Handlungseinheit, die im Wesentlichen die Schulleitung, die Lehrpersonen, die Lernenden und das Betriebspersonal umfasst.
 
-§ 20
+<sup>2</sup> Jede Kantonsschule gibt sich ein Leitbild und nimmt ihre Aufgaben nach Massgabe dieses Gesetzes wahr.
 
-Zusammenarbeit
-Die Lehrpersonen arbeiten mit den Lernenden, den Erziehungsberechtigten, den andern
-Lehrpersonen, der Schulleitung, den schulischen Diensten sowie den Behörden und
-Amtsstellen zusammen.
-1
+# 8 Organe
 
-2
+###### § 25 Regierungsrat
 
-Die Fachpersonen der schulischen Dienste haben sinngemäss dieselben Rechte und
-Pflichten der Zusammenarbeit wie die Lehrpersonen.
+<sup>1</sup> Der Regierungsrat
 
-8
+- a. erlässt die zum Vollzug dieses Gesetzes erforderlichen Regelungen,
+- b. regelt das Angebot, die Ausbildungsgänge und die allgemeine Organisation der Kantonsschulen sowie die Grundsätze für den Schulbetrieb,
+- c. strukturiert das Schulsystem gestützt auf die Ergebnisse der gesamtschweizerischen und der regionalen Schulkoordination,
+- d. \* …
+- e. \* …
+- f. bewilligt zeitlich und örtlich beschränkte Schulversuche und legt allenfalls notwendige Abweichungen von diesem Gesetz und seinen Folgeerlassen in Versuchsanordnungen fest.
+- g. \* wählt für jede Kantonsschule eine Schulkommission,
+- h. legt für die Klassenorganisation Mindest- und Höchstzahlen fest.
 
-Nr. 501
+###### § 26 \* Bildungs- und Kulturdepartement
 
-VII. Organisation
-§ 21
+<sup>1</sup> Das Bildungs- und Kulturdepartement
 
-Trägerschaft des Kantons
-Das Angebot des Kantons in der Gymnasialbildung umfasst die Kantonsschulen und
-eine Maturitätsschule für Erwachsene sowie die Schulberatung und die Berufs-, Studienund Laufbahnberatung. 7
-1
+- a. ist dafür verantwortlich, dass die Kantonsschulen ihre Ziele erreichen,
+- b. ist verantwortlich für die Weiterentwicklung der Gymnasialbildung und deren Anpassung an neue Anforderungen,
+- c. legt die Rahmenbedingungen für die Sicherung und Entwicklung der Schulqualität fest,
+- d. ordnet aufsichtsrechtliche Massnahmen an,
+- e. berät den Regierungsrat in allen Fragen der Gymnasialbildung.
 
-2
+###### § 26a \* Zuständige Dienststelle
 
-Der Kantonsrat 8 errichtet durch Dekret neue Kantonsschulen und Maturitätsschulen für
-Erwachsene und hebt bestehende durch Dekret auf.
+<sup>1</sup> Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle
 
-§ 22
+- a. ist zuständig für alle Vollzugsmassnahmen, die durch Gesetz oder Verordnung nicht anderen Organen übertragen sind,
+- b. sorgt für die Erbringung des kantonalen Angebots in der Gymnasialbildung,
+- c. betreibt schulübergreifende Entwicklungsmassnahmen,
+- d. leitet schulübergreifende Massnahmen für die Qualitätssicherung und -entwicklung ein, insbesondere die externe Evaluation der einzelnen Schulen,
+- e. sorgt für die Erbringung des kantonalen Weiterbildungsangebots für die Lehrpersonen,
+- f. berät das Bildungs- und Kulturdepartement in allen Fragen der Gymnasialbildung,
+- g. informiert die Öffentlichkeit über das kantonale Gymnasialangebot,
+- h. nimmt bei Bedarf Schulortszuweisungen vor,
+- i. wählt auf Antrag der Schulkommission eine Schulleitung.
 
-Aufgaben des Kantons
-Der Kanton erstellt, betreibt und unterhält die Bauten mit den notwendigen Spezialräumen sowie den Einrichtungen für einen zeitgemässen und stufengerechten Unterricht.
-1
+<sup>2</sup> Sie arbeitet mit den Schulleitungen und den Schulkommissionen zusammen.
 
-2
+###### § 27 Schulkommission
 
-Er sorgt für angemessene Aufenthalts- und Verpflegungsmöglichkeiten.
+<sup>1</sup> Jede Kantonsschule hat eine Schulkommission.
 
-3
+<sup>2</sup> Die Schulkommission
 
-Er kann sich an Trägerschaften für Verpflegungs- und Wohnmöglichkeiten beteiligen
-und studentische Verpflegungs- und Wohnmöglichkeiten finanziell unterstützen.
+- a. begleitet und unterstützt die Kantonsschule und deren Leitung in der Wahrnehmung ihrer Aufgaben,
+- b. überprüft im Auftrag des Bildungs- und Kulturdepartementes[^4] die Tätigkeit der Schulleitung, die Qualität der Aufgabenerfüllung und die Zusammenarbeit an der Schule,
+- c. genehmigt das Leitbild der Kantonsschule,
+- d. wählt die Lehrpersonen auf Antrag der Schulleitung,
+- e. prüft Anliegen der Schule und der Behörden und berät beide,
+- f. erstattet dem Bildungs- und Kulturdepartement periodisch Bericht,
+- g. sorgt für ihre Aus- und Weiterbildung.
 
-§ 23
+<sup>3</sup> In der Regel nimmt die Schulleitung mit beratender Stimme an den Sitzungen der Schulkommission teil.
 
-Leistungsaufträge
-Die Leistungsaufträge umschreiben für alle Angebote der Gymnasialbildung die zu
-erbringenden Leistungen und die damit verbundenen finanziellen Mittel sowie die Verantwortlichkeiten, die Mitwirkungs- und die Kontrollrechte der Trägerschaft.
-1
+<sup>4</sup> Die Aufgaben und Zuständigkeiten der Schulkommission und des Schulkommissionspräsidiums werden vom Regierungsrat in einer Verordnung geregelt.
 
-2
+###### § 28 Schulleitung
 
-Das Bildungs- und Kulturdepartement legt die Leistungsaufträge im Bereich des kantonalen Angebots der Gymnasialbildung fest. Diese sind vom Regierungsrat zu genehmigen. 9
+<sup>1</sup> Jede Kantonsschule hat eine Schulleitung, die für die pädagogische und betriebliche Leitung, Führung und Entwicklung der Schule im Rahmen der Gesetzgebung, des Leitbilds und des Leistungsauftrags verantwortlich ist.
 
-3
-Der Regierungsrat regelt die Leistungsaufträge der Schulen der Gymnasialbildung mit
-privater oder gemischter Trägerschaft in Vereinbarungen mit der Trägerschaft, soweit
-diese staatlich anerkannte Maturitätsdiplome abgeben oder durch den Staat finanziell
-unterstützt werden.
-4
+<sup>2</sup> Die Schulleitung
 
-Die Leistungsaufträge berücksichtigen die regionalen und überregionalen Bedürfnisse
-und Angebote.
+- a. legt die Angebote und die Organisation der Schule im Rahmen der kantonalen Vorgaben fest und fördert deren Entwicklung,
+- b. fördert die Zusammenarbeit und koordiniert die Tätigkeiten in der Schule,
+- c. unterstützt im Rahmen ihrer Möglichkeiten die Lernenden und die Lehrpersonen in schulischen und persönlichen Belangen und stellt die Beratung der Erziehungsberechtigten in Fragen der Ausbildung und Erziehung sicher,
+- d. informiert innerhalb der Schule und betreibt Öffentlichkeitsarbeit,
+- e. sorgt für die Durchführung der internen Evaluation sowohl der Unterrichtstätigkeit als auch der übrigen Schulveranstaltungen,
+- f. ist verantwortlich für die Beurteilung der Lehrpersonen,
+- g. \* berät die Schulkommission in sämtlichen Belangen der Schule,
+- h. vertritt die Schule gegen aussen,
+- i. bildet sich aus und weiter,
+- k. erstattet der Schulkommission periodisch Bericht.
 
-7
+<sup>3</sup> Die Schulleitung bezieht bei ihrer Aufgabenerfüllung die an der Schule beteiligten Personen, Gremien und Behörden angemessen mit ein.
 
-Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
-Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
-9
-Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
-8
+###### § 29 \* …
 
-Nr. 501
+# 9 Private Anbieterinnen
 
-9
+###### § 30 Begriff
 
-§ 24
+<sup>1</sup> Private Anbieterinnen sind Schulen und Institutionen mit einer privaten Trägerschaft.
 
-Kantonsschulen als pädagogische Organisation
-Eine Kantonsschule als pädagogische Organisation ist eine geleitete, pädagogische und
-betriebliche Handlungseinheit, die im Wesentlichen die Schulleitung, die Lehrpersonen,
-die Lernenden und das Betriebspersonal umfasst.
-1
+###### § 31 Grundsätze
 
-2
+<sup>1</sup> Der Kanton kann im Rahmen der finanziellen Möglichkeiten private Anbieterinnen unterstützen, sich an privaten Trägerschaften beteiligen oder privaten Anbieterinnen Aufgaben übertragen.
 
-Jede Kantonsschule gibt sich ein Leitbild und nimmt ihre Aufgaben nach Massgabe
-dieses Gesetzes wahr.
+<sup>2</sup> Der Kanton kann Maturitätsdiplome von Schulen privater Anbieterinnen anerkennen.
 
-VIII. Organe
-§ 25
+###### § 32 Pflichten
 
-Regierungsrat
-Der Regierungsrat
-a. erlässt die zum Vollzug dieses Gesetzes erforderlichen Regelungen,
-b. regelt das Angebot, die Ausbildungsgänge und die allgemeine Organisation der
-Kantonsschulen sowie die Grundsätze für den Schulbetrieb,
-c. strukturiert das Schulsystem gestützt auf die Ergebnisse der gesamtschweizerischen
-und der regionalen Schulkoordination,
-d. … 10
-e. … 11
-f. bewilligt zeitlich und örtlich beschränkte Schulversuche und legt allenfalls notwendige Abweichungen von diesem Gesetz und seinen Folgeerlassen in Versuchsanordnungen fest.
-g. wählt für jede Kantonsschule eine Schulkommission, 12
-h. legt für die Klassenorganisation Mindest- und Höchstzahlen fest.
+<sup>1</sup> Private Anbieterinnen haben, sofern sie staatlich anerkannte Maturitätsdiplome abgeben oder durch den Staat finanziell unterstützt werden, den vom Kanton festgelegten Leistungsauftrag zu erfüllen.
 
-§ 2613
+<sup>2</sup> Der Kanton kann bei finanzieller Unterstützung oder staatlicher Beteiligung
 
-Bildungs- und Kulturdepartement
-Das Bildungs- und Kulturdepartement
-a. ist dafür verantwortlich, dass die Kantonsschulen ihre Ziele erreichen,
-b. ist verantwortlich für die Weiterentwicklung der Gymnasialbildung und deren Anpassung an neue Anforderungen,
-c. legt die Rahmenbedingungen für die Sicherung und Entwicklung der Schulqualität
-fest,
-d. ordnet aufsichtsrechtliche Massnahmen an,
-e. berät den Regierungsrat in allen Fragen der Gymnasialbildung.
-10
-Gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3), wurden
-die Unterabsätze d und e aufgehoben und der Unterabsatz g neu gefasst.
-11
-Gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3), wurden
-die Unterabsätze d und e aufgehoben und der Unterabsatz g neu gefasst.
-12
-Gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3), wurden
-die Unterabsätze d und e aufgehoben und der Unterabsatz g neu gefasst.
-13
-Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
+- a. eine angemessene Vertretung in den Trägerschaftsorganen beanspruchen,
+- b. die Trägerschaft zur Beteiligung an der staatlichen Planung und Weiterentwicklung der Gymnasialbildung verpflichten.
 
-10
+# 10 Finanzen
 
-Nr. 501
+###### § 33 Kostentragung
 
-§ 26a14
+<sup>1</sup> Die Betriebskosten der Kantonsschulen trägt der Kanton, soweit nicht andere Kostenträger Beiträge entrichten.
 
-Zuständige Dienststelle
-Die vom Regierungsrat in der Verordnung als zuständig bezeichnete Dienststelle
-a. ist zuständig für alle Vollzugsmassnahmen, die durch Gesetz oder Verordnung nicht
-anderen Organen übertragen sind,
-b. sorgt für die Erbringung des kantonalen Angebots in der Gymnasialbildung,
-c. betreibt schulübergreifende Entwicklungsmassnahmen,
-d. leitet schulübergreifende Massnahmen für die Qualitätssicherung und -entwicklung
-ein, insbesondere die externe Evaluation der einzelnen Schulen,
-e. sorgt für die Erbringung des kantonalen Weiterbildungsangebots für die Lehrpersonen,
-f. berät das Bildungs- und Kulturdepartement in allen Fragen der Gymnasialbildung,
-g. informiert die Öffentlichkeit über das kantonale Gymnasialangebot,
-h. nimmt bei Bedarf Schulortszuweisungen vor,
-i. wählt auf Antrag der Schulkommission eine Schulleitung.
-1
+<sup>2</sup> Die Betriebskosten werden unter Einbezug der Investitionskosten nach einer einheitlichen Betriebsrechnung ermittelt.
 
-2
+###### § 34 Schulgelder
 
-Sie arbeitet mit den Schulleitungen und den Schulkommissionen zusammen.
+<sup>1</sup> Lernende an Kantonsschulen mit Wohnsitz im Kanton Luzern entrichten nach Erfüllen der obligatorischen Schulzeit Schulgelder für den Regelunterricht.
 
-§ 27
-1
+<sup>2</sup> Lernende an Kantonsschulen mit Wohnsitz ausserhalb des Kantons Luzern und Lernende an der Maturitätsschule für Erwachsene entrichten Schulgelder.
 
-Schulkommission
-Jede Kantonsschule hat eine Schulkommission.
+<sup>3</sup> Für fakultative Unterrichtsangebote können Schulgelder erhoben werden.
 
-2
+<sup>4</sup> Der Regierungsrat legt die Schulgelder in einer Verordnung fest.
 
-Die Schulkommission
-a. begleitet und unterstützt die Kantonsschule und deren Leitung in der Wahrnehmung
-ihrer Aufgaben,
-b. überprüft im Auftrag des Bildungs- und Kulturdepartementes 15 die Tätigkeit der
-Schulleitung, die Qualität der Aufgabenerfüllung und die Zusammenarbeit an der
-Schule,
-c. genehmigt das Leitbild der Kantonsschule,
-d. wählt die Lehrpersonen auf Antrag der Schulleitung,
-e. prüft Anliegen der Schule und der Behörden und berät beide,
-f. erstattet dem Bildungs- und Kulturdepartement 16 periodisch Bericht,
-g. sorgt für ihre Aus- und Weiterbildung.
-3
+###### § 35 Gebühren
 
-In der Regel nimmt die Schulleitung mit beratender Stimme an den Sitzungen der
-Schulkommission teil.
-4
+<sup>1</sup> Die Lernenden entrichten Gebühren für Prüfungen und Diplome sowie für die Benützung schulischer Dienste und besonderer Einrichtungen der Schule.
 
-Die Aufgaben und Zuständigkeiten der Schulkommission und des Schulkommissionspräsidiums werden vom Regierungsrat in einer Verordnung geregelt.
+<sup>2</sup> Der Regierungsrat legt die Arten und die Höhe der Gebühren in einer Verordnung fest.
 
-14
+###### § 36 Gemeindebeiträge
 
-Eingefügt durch Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
-Departementsbezeichnung in den §§ 27, 29 und 39 gemäss Änderung des Organisationsgesetzes
-vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
-16
-Departementsbezeichnung in den §§ 27, 29 und 39 gemäss Änderung des Organisationsgesetzes
-vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
-15
+<sup>1</sup> Die Gemeinden leisten an die Betriebskosten der Kantonsschulen und der privaten Gymnasien einen Beitrag pro Lernende und Lernenden während der obligatorischen Schulzeit.
 
-Nr. 501
+<sup>2</sup> Der Regierungsrat legt die Höhe in einer Verordnung fest.
 
-11
+###### § 37 Kantonsbeiträge
 
-§ 28
+<sup>1</sup> Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein Angebot der Gymnasialbildung erbringen.
 
-Schulleitung
-Jede Kantonsschule hat eine Schulleitung, die für die pädagogische und betriebliche
-Leitung, Führung und Entwicklung der Schule im Rahmen der Gesetzgebung, des Leitbilds und des Leistungsauftrags verantwortlich ist.
-1
+<sup>2</sup> Er kann Beiträge an private Anbieterinnen ausrichten.
 
-2
+<sup>3</sup> Der Regierungsrat regelt das Nähere in einer Verordnung.
 
-Die Schulleitung
-a. legt die Angebote und die Organisation der Schule im Rahmen der kantonalen Vorgaben fest und fördert deren Entwicklung,
-b. fördert die Zusammenarbeit und koordiniert die Tätigkeiten in der Schule,
-c. unterstützt im Rahmen ihrer Möglichkeiten die Lernenden und die Lehrpersonen in
-schulischen und persönlichen Belangen und stellt die Beratung der Erziehungsberechtigten in Fragen der Ausbildung und Erziehung sicher,
-d. informiert innerhalb der Schule und betreibt Öffentlichkeitsarbeit,
-e. sorgt für die Durchführung der internen Evaluation sowohl der Unterrichtstätigkeit
-als auch der übrigen Schulveranstaltungen,
-f. ist verantwortlich für die Beurteilung der Lehrpersonen,
-g. berät die Schulkommission in sämtlichen Belangen der Schule, 17
-h. vertritt die Schule gegen aussen,
-i. bildet sich aus und weiter,
-k. erstattet der Schulkommission periodisch Bericht.
-3
+# 11 Disziplinar- und Rechtsmittelbestimmungen
 
-Die Schulleitung bezieht bei ihrer Aufgabenerfüllung die an der Schule beteiligten Personen, Gremien und Behörden angemessen mit ein.
+###### § 38 Disziplinarbestimmungen
 
-§ 2918
+<sup>1</sup> Der Regierungsrat erlässt eine Disziplinarordnung für die Kantonsschulen.
 
-IX. Private Anbieterinnen
-§ 30
-Begriff
-Private Anbieterinnen sind Schulen und Institutionen mit einer privaten Trägerschaft.
-§ 31
+<sup>2</sup> Er kann darin Disziplinarmassnahmen bis zum Ausschluss aus der Kantonsschule vorsehen.
 
-Grundsätze
-Der Kanton kann im Rahmen der finanziellen Möglichkeiten private Anbieterinnen unterstützen, sich an privaten Trägerschaften beteiligen oder privaten Anbieterinnen Aufgaben übertragen.
-1
+###### § 39 Rechtsmittel
 
-2
+<sup>1</sup> Gegen Entscheide der Lehrpersonen, der Schulleitung und der Schulkommission kann innert 20 Tagen Verwaltungsbeschwerde beim Bildungs- und Kulturdepartement geführt werden.
 
-Der Kanton kann Maturitätsdiplome von Schulen privater Anbieterinnen anerkennen.
+<sup>2</sup> Gegen Entscheide des Bildungs- und Kulturdepartementes ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege[^5] nicht ausschliesst.
 
-17
+<sup>3</sup> Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege[^6].
 
-Fassung gemäss Änderung vom 6. November 2007, in Kraft seit dem 20. Januar 2008 (G 2008 3).
-Aufgehoben durch Gesetz über die Aufhebung der Kommission für Erziehungs- und Bildungsfragen
-vom 10. Mai 2010, in Kraft seit dem 1. Januar 2011 (G 2010 188).
-18
+# 12 Schlussbestimmungen
 
-12
+###### § 40 Aufhebung des Erziehungsgesetzes
 
-Nr. 501
+<sup>1</sup> Die §§ 48–54, 55, 121 und 141 Absatz 2 des Erziehungsgesetzes vom 28. Oktober 1953[^7] werden aufgehoben.
 
-§ 32
+<sup>2</sup> Die §§ 1–5, 64–66, 126, 127, 146, 147, 147bis, 149, 150bis, 151, 152, 154 und 155 des Erziehungsgesetzes werden aufgehoben, soweit sie die gymnasiale Bildung betreffen.
 
-Pflichten
-Private Anbieterinnen haben, sofern sie staatlich anerkannte Maturitätsdiplome abgeben oder durch den Staat finanziell unterstützt werden, den vom Kanton festgelegten
-Leistungsauftrag zu erfüllen.
-1
+<sup>3</sup> Besondere Bestimmungen in den übrigen Bereichsgesetzen bleiben vorbehalten.
 
-2
+###### § 41 Übergangsbestimmungen
 
-Der Kanton kann bei finanzieller Unterstützung oder staatlicher Beteiligung
-a. eine angemessene Vertretung in den Trägerschaftsorganen beanspruchen,
-b. die Trägerschaft zur Beteiligung an der staatlichen Planung und Weiterentwicklung
-der Gymnasialbildung verpflichten.
+<sup>1</sup> Insoweit und solange neue Vollzugsverordnungen und Reglemente nicht erlassen sind, gelten die bisherigen Erlasse als Vollzugsbestimmungen, sofern sie diesem Gesetz nicht widersprechen.
 
-X. Finanzen
-§ 33
+###### § 42 Inkrafttreten
 
-Kostentragung
-Die Betriebskosten der Kantonsschulen trägt der Kanton, soweit nicht andere Kostenträger Beiträge entrichten.
+<sup>1</sup> Das Gesetz unterliegt dem fakultativen Referendum.[^8]
 
-1
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^9]
 
-2
-Die Betriebskosten werden unter Einbezug der Investitionskosten nach einer einheitlichen Betriebsrechnung ermittelt.
+K 2001 367 | G 2001 153
 
-§ 34
+# Anhänge
 
-Schulgelder
-Lernende an Kantonsschulen mit Wohnsitz im Kanton Luzern entrichten nach Erfüllen
-der obligatorischen Schulzeit Schulgelder für den Regelunterricht.
-1
+- [Anhang 1: Grafik § 2](https://srl.lu.ch/api/annex_document_dictionaries/243)
+- [Anhang 2: Grafik § 5](https://srl.lu.ch/api/annex_document_dictionaries/244)
 
-2
+# Änderungstabelle - nach Paragraf
 
-Lernende an Kantonsschulen mit Wohnsitz ausserhalb des Kantons Luzern und Lernende an der Maturitätsschule für Erwachsene entrichten Schulgelder.
-3
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 12.02.2001 | 01.08.2001 | Erstfassung | K 2001 367 \| G 2001 153 |
+| § 2 | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
+| § 3 Abs. 3 | 10.12.2012 | 01.08.2013 | geändert | G 2013 133 |
+| § 7 Abs. 1, a. | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
+| § 7 Abs. 1, b. | 13.09.2005 | 01.01.2008 | geändert | G 2005 445 |
+| § 7 Abs. 2 | 13.09.2005 | 01.01.2008 | geändert | G 2005 445 |
+| § 21 Abs. 1 | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
+| § 23 Abs. 2 | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
+| § 25 Abs. 1, d. | 06.11.2007 | 20.01.2008 | aufgehoben | G 2008 3 |
+| § 25 Abs. 1, e. | 06.11.2007 | 20.01.2008 | aufgehoben | G 2008 3 |
+| § 25 Abs. 1, g. | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
+| § 26 | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
+| § 26a | 06.11.2007 | 20.01.2008 | eingefügt | G 2008 3 |
+| § 28 Abs. 2, g. | 06.11.2007 | 20.01.2008 | geändert | G 2008 3 |
+| § 29 | 10.05.2010 | 01.01.2011 | aufgehoben | G 2010 188 |
 
-Für fakultative Unterrichtsangebote können Schulgelder erhoben werden.
+# Änderungstabelle - nach Beschlussdatum
 
-4
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 12.02.2001 | 01.08.2001 | Erlass | Erstfassung | K 2001 367 \| G 2001 153 |
+| 13.09.2005 | 01.01.2008 | § 7 Abs. 1, b. | geändert | G 2005 445 |
+| 13.09.2005 | 01.01.2008 | § 7 Abs. 2 | geändert | G 2005 445 |
+| 06.11.2007 | 20.01.2008 | § 2 | geändert | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 7 Abs. 1, a. | geändert | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 21 Abs. 1 | geändert | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 23 Abs. 2 | geändert | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 25 Abs. 1, d. | aufgehoben | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 25 Abs. 1, e. | aufgehoben | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 25 Abs. 1, g. | geändert | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 26 | geändert | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 26a | eingefügt | G 2008 3 |
+| 06.11.2007 | 20.01.2008 | § 28 Abs. 2, g. | geändert | G 2008 3 |
+| 10.05.2010 | 01.01.2011 | § 29 | aufgehoben | G 2010 188 |
+| 10.12.2012 | 01.08.2013 | § 3 Abs. 3 | geändert | G 2013 133 |
 
-Der Regierungsrat legt die Schulgelder in einer Verordnung fest.
-
-§ 35
-
-Gebühren
-Die Lernenden entrichten Gebühren für Prüfungen und Diplome sowie für die Benützung schulischer Dienste und besonderer Einrichtungen der Schule.
-1
-
-2
-
-Der Regierungsrat legt die Arten und die Höhe der Gebühren in einer Verordnung fest.
-
-§ 36
-
-Gemeindebeiträge
-Die Gemeinden leisten an die Betriebskosten der Kantonsschulen und der privaten
-Gymnasien einen Beitrag pro Lernende und Lernenden während der obligatorischen
-Schulzeit.
-1
-
-2
-
-Der Regierungsrat legt die Höhe in einer Verordnung fest.
-
-Nr. 501
-
-13
-
-§ 37
-
-Kantonsbeiträge
-Der Kanton leistet Beiträge an Trägerschaften, die im Auftrag des Kantons ein Angebot der Gymnasialbildung erbringen.
-1
-
-2
-
-Er kann Beiträge an private Anbieterinnen ausrichten.
-
-3
-
-Der Regierungsrat regelt das Nähere in einer Verordnung.
-
-XI. Disziplinar- und Rechtsmittelbestimmungen
-§ 38
-1
-
-Disziplinarbestimmungen
-Der Regierungsrat erlässt eine Disziplinarordnung für die Kantonsschulen.
-
-2
-
-Er kann darin Disziplinarmassnahmen bis zum Ausschluss aus der Kantonsschule vorsehen.
-
-§ 39
-
-Rechtsmittel
-Gegen Entscheide der Lehrpersonen, der Schulleitung und der Schulkommission kann
-innert 20 Tagen Verwaltungsbeschwerde beim Bildungs- und Kulturdepartement geführt
-werden.
-1
-
-2
-
-Gegen Entscheide des Bildungs- und Kulturdepartementes ist die Verwaltungsgerichtsbeschwerde zulässig, soweit sie das Gesetz über die Verwaltungsrechtspflege 19
-nicht ausschliesst.
-
-3
-
-Das Verfahren richtet sich nach den Bestimmungen des Gesetzes über die Verwaltungsrechtspflege 20.
-
-XII. Schlussbestimmungen
-§ 40
-
-Aufhebung des Erziehungsgesetzes
-Die §§ 48–54, 55, 121 und 141 Absatz 2 des Erziehungsgesetzes vom 28. Oktober
-195321 werden aufgehoben.
-1
-
-2
-
-Die §§ 1–5, 64–66, 126, 127, 146, 147, 147bis, 149, 150bis, 151, 152, 154 und 155 des
-Erziehungsgesetzes werden aufgehoben, soweit sie die gymnasiale Bildung betreffen.
-
-3
-
-Besondere Bestimmungen in den übrigen Bereichsgesetzen bleiben vorbehalten.
-
-19
-20
-21
-
-SRL Nr. 40
-SRL Nr. 40
-G XIV 361 (SRL Nr. 400)
-
-14
-
-Nr. 501
-
-§ 41
-Übergangsbestimmungen
-Insoweit und solange neue Vollzugsverordnungen und Reglemente nicht erlassen sind,
-gelten die bisherigen Erlasse als Vollzugsbestimmungen, sofern sie diesem Gesetz nicht
-widersprechen.
-§ 42
-1
-2
-
-Inkrafttreten
-Das Gesetz unterliegt dem fakultativen Referendum. 22
-Der Regierungsrat bestimmt das Inkrafttreten. 23
-
-Luzern, 12. Februar 2001
-Im Namen des Grossen Rates
-Der Präsident: Hans Walthert
-Der Staatsschreiber: Viktor Baumeler
-
-22
-
-Die Referendumsfrist lief am 18. April 2001 unbenützt ab (K 2001 1031).
-Der Regierungsrat setzte das Gesetz am 19. Juni 2001 auf den 1. August 2001 in Kraft
-(K 2001 1649).
-23
+[^1]: GR 1997 1383
+[^2]: SRL Nr. 800
+[^3]: Gemäss Änderung vom 28. April 2008, in Kraft seit dem 1. August 2008 (G 2008 256), wurde die Bezeichnung «Grosser Rat» durch «Kantonsrat» ersetzt.
+[^4]: Departementsbezeichnung in den §§ 27, 29 und 39 gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003 (G 2003 89).
+[^5]: SRL Nr. 40
+[^6]: SRL Nr. 40
+[^7]: G XIV 361 (SRL Nr. 400)
+[^8]: Die Referendumsfrist lief am 18. April 2001 unbenützt ab (K 2001 1031).
+[^9]: Der Regierungsrat setzte das Gesetz am 19. Juni 2001 auf den 1. August 2001 in Kraft (K 2001 1649).
