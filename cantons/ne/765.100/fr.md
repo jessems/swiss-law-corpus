@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "765.100"
 title: "Règlement concernant l'octroi d'autorisations cantonales pour le transport des voyageurs"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/61620/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226182/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11644"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ concernant l'octroi d'autorisations cantonales pour le
 transport des voyageurs (RATV)
 
 Etat au
-er
-1 janvier 2011
+1er août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le transport de voyageurs (LTV), du 20 mars 20091);
@@ -42,9 +41,10 @@ Autorités
 compétentes:
 a) Département
 
-Art. 2 1Le Département de la gestion du territoire (DGT) exerce la
-surveillance sur le transport des voyageurs pour autant qu'elle ne relève pas
-de la législation sur la circulation routière ou sur la navigation intérieure.
+Art. 24) 1Le Département du développement territorial et de l'environnement
+(ci-après: le département) exerce la surveillance sur le transport des
+voyageurs pour autant qu'elle ne relève pas de la législation sur la circulation
+routière ou sur la navigation intérieure.
 2
 
 Il donne le préavis du canton lorsqu'il est consulté par la Confédération, si
@@ -60,7 +60,7 @@ Il veille à l'exécution du présent règlement; il peut notamment établir des
 directives.
 b) Service
 
-Art. 34) 1Le service des transports (SCTR) est l'organe d'exécution du
+Art. 35) 1Le service des transports (SCTR) est l'organe d'exécution du
 département.
 2
 
@@ -70,19 +70,14 @@ département.
 
 Il tient à jour le registre des autorisations cantonales et peut procéder à la
 publication de données.
-
-o
-
-FO 2010 N
-1)
-RS 745.1
-2)
-RS 745.11
-3)
-RSN 765.1
-4)
-er
-Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011
+FO 2010 No 21
+1) RS 745.1
+2) RS 745.11
+3) RSN 765.1
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
+5) Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 er janvier 2011
 
 1
 
@@ -115,7 +110,7 @@ Lors de l'octroi, il est également tenu compte de la coordination avec les
 lignes de transports publics existantes.
 Demandes
 
-Art. 65) 1Les demandes d'octroi, de renouvellement, de transfert ou de
+Art. 66) 1Les demandes d'octroi, de renouvellement, de transfert ou de
 modification d'autorisations doivent être adressées au SCTR au plus tard trois
 mois avant la date prévue pour le début des courses.
 2
@@ -145,13 +140,11 @@ sont pris en compte;
 l) comprendre l'autorisation délivrée en application de l'article 4;
 m) comprendre une attestation de l'autorité communale autorisant l'utilisation
 de point d'arrêts sur le domaine public;
-5)
+6)
 
 2
 
-er
-
-Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011
+Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 er janvier 2011
 
 765.100
 n) indiquer, pour les demandes de transport par automobiles, la désignation
@@ -199,7 +192,7 @@ intérieure.
 Obligations de
 renseigner
 
-Art. 126) A la demande du SCTR, le requérant ou le bénéficiaire d'une
+Art. 127) A la demande du SCTR, le requérant ou le bénéficiaire d'une
 autorisation est tenu de lui fournir tout document ou renseignement utile.
 
 Emoluments
@@ -222,19 +215,18 @@ transitoire
 Art. 15 Il sera statué sur les demandes en cours au moment de l'entrée en
 vigueur du présent règlement conformément aux dispositions de ce dernier.
 
-Abrogation
+7)
 
-6)
-
-er
-
-Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 janvier 2011
+Teneur selon A du 2 février 2011 (FO 2011 N° 5) avec effet rétroactif au 1 er janvier 2011
 
 3
 
 765.100
+Abrogation
+
 Art. 16 Le règlement concernant l'octroi d'autorisations cantonales pour le
-transport de voyageurs (RATV), du 31 mars 19997), est abrogé.
+transport de voyageurs (RATV), du 31 mars 19998), est abrogé.
+
 Entrée en vigueur
 et publication
 
@@ -249,7 +241,7 @@ Le présent règlement entre en vigueur le 1er juin 2010.
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-7)
+8)
 
 4
 
