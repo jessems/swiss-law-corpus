@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "823.201.2"
 title: "Règlement concernant le subventionnement de l'assurance perte de gain pour chômeurs et bénéficiaires de mesures d’intégration professionnelle"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/188620/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/188621/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32642"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ bénéficiaires de mesures d’intégration professionnelle1)
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le marché du travail, le service de l'emploi, l'assurancechômage et les mesures de crise (LEmpl), du 30 septembre 19962);
@@ -30,21 +30,20 @@ publique,
 arrête:
 But
 
-Article premier3) Le présent règlement a pour but d'encourager les
-chômeurs et les bénéficiaires de mesures d’intégration professionnelle à
-s'assurer pour la perte de gain en cas de maladie en instaurant une
-participation de l'Etat au paiement des primes par le versement de subsides.
+Article premier3) Le présent règlement a pour but d'encourager les chômeurs
+et les bénéficiaires de mesures d’intégration professionnelle à s'assurer pour la
+perte de gain en cas de maladie en instaurant une participation de l'Etat au
+paiement des primes par le versement de subsides.
 
 Bénéficiaires
 
-Art. 2 Pour pouvoir bénéficier d'un subside, les personnes doivent remplir
+Art. 24) Pour pouvoir bénéficier d'un subside, les personnes doivent remplir
 les conditions suivantes:
 a) bénéficier d'indemnités de chômage au sens de la loi fédérale sur
 l'assurance-chômage obligatoire et l'indemnité en cas d'insolvabilité (LACI),
-5)
-du 25 juin 1982 , ou d'un emploi temporaire ou d'un premier emploi au
-sens de la législation fédérale ou cantonale relative aux mesures
-d’intégration professionnelle,
+du 25 juin 19825), ou d'un emploi temporaire ou d'un premier emploi au sens
+de la législation fédérale ou cantonale relative aux mesures d’intégration
+professionnelle,
 b) avoir 45 ans révolus ou plus;
 c) remplir les conditions de fortune au sens de l'article 3,
 d) être domicilié dans le canton de Neuchâtel, et
@@ -63,14 +62,11 @@ pour chaque membre de la famille du requérant.
 2
 La fortune déterminante se compose de la fortune effective telle qu'elle
 ressort de la dernière taxation fiscale. L'immeuble ou partie d'immeuble
-
-4)
-
 1)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 o
-FO 1999 N 1
+FO 2010 N
 2)
 RSN 813.10
 3)
@@ -98,10 +94,10 @@ fiscale et le dépôt de la requête, il lui appartient d'en apporter la preuve.
 Montant des
 subsides
 
-Art. 47) Le Département de l'économie (ci-après: le département) détermine
-le montant des subsides en favorisant les personnes dont le gain assuré ou le
-salaire perçu dans le cadre des mesures d’intégration professionnelle est
-modeste.
+Art. 47) Le Département de l'économie et de l'action sociale (ci-après: le
+département) détermine le montant des subsides en favorisant les personnes
+dont le gain assuré ou le salaire perçu dans le cadre des mesures d’intégration
+professionnelle est modeste.
 
 Procédure
 
@@ -123,7 +119,9 @@ Versement
 Art. 6 La CCNAC verse les subsides
 justification du paiement des primes.
 
-aux bénéficiaires
+aux
+
+bénéficiaires
 
 moyennant
 
@@ -140,8 +138,7 @@ Tribunal cantonal.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-10)
-1979 , est applicable.
+197910), est applicable.
 Abrogation
 
 Art. 9 Le règlement concernant l'assurance perte de gain pour chômeurs et
@@ -157,8 +154,13 @@ inséré au Recueil de la législation neuchâteloise.
 
 7)
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+8)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+9)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 18 février 2008 (FO 2008 N° 14) et A
 er
 du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
@@ -169,7 +171,5 @@ o
 FO 1997 N 22
 12)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-8)
-9)
 
 2
