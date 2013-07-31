@@ -1,19 +1,21 @@
 ---
 jurisdiction: "TG"
 number: "814.20"
-title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 24. Januar 1991"
+title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/814.20/versions/530/show_as_json"
+version: "2013-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/814.20/versions/2249/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18322"
 format: "lexwork"
 ---
 
 814.20
 
-Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 24. Januar 1991
+Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer
 
-vom 05.03.1997 (Stand 01.01.2013)
+(EG GSchG)
+
+vom 05.03.1997 (Stand 01.08.2013)
 
 # 1. Allgemeines
 
@@ -35,9 +37,9 @@ vom 05.03.1997 (Stand 01.01.2013)
 
 <sup>2</sup> Die Gemeinden führen die unmittelbare Aufsicht über den Gewässerschutz, soweit das kantonale Recht bestimmte Aufgaben nicht anderen Stellen überträgt.
 
-###### § 4 Zutrittsrecht
+###### § 4 \* Zutrittsrecht
 
-<sup>1</sup> Die Organe des Kantons und der Gemeinden sowie von ihnen beauftragte Dritte haben für die Durchführung von Kontrollen das Zutrittsrecht zu den Abwasserreinigungsanlagen.
+<sup>1</sup> Die Organe des Kantons und der Gemeinden sowie von ihnen beauftragte Dritte haben für die Durchführung von Kontrollen das Zutrittsrecht zu den gewässerschutztechnischen Anlagen.
 
 # 2. Aufgaben der Gemeinden
 
@@ -47,9 +49,9 @@ vom 05.03.1997 (Stand 01.01.2013)
 
 <sup>2</sup> Der Kanton kann Richtlinien erlassen oder Richtlinien von Fachverbänden verbindlich erklären.
 
-###### § 6 Öffentliche Kanalisationen und Abwasserreinigungsanlagen
+###### § 6 Öffentliche Kanalisationen und zentrale Abwasserreinigungsanlagen \*
 
-<sup>1</sup> Bau und Betrieb von öffentlichen Kanalisationen und Abwasserreinigungsanlagen sind Sache der Gemeinden. Diese können sich zu Zweckverbänden zusammenschliessen oder die Aufgaben an Dritte übertragen. Die Übertragung bedarf der Zustimmung des Departementes.
+<sup>1</sup> Bau und Betrieb von öffentlichen Kanalisationen und zentralen Abwasserreinigungsanlagen sind Sache der Gemeinden. Diese können sich zu Zweckverbänden zusammenschliessen oder die Aufgaben an Dritte übertragen. Die Übertragung bedarf der Zustimmung des Departements. \*
 
 <sup>2</sup> Die Reinigung in gemeinsamen Anlagen ist anzustreben, soweit dies ökologisch und wirtschaftlich sinnvoll ist.
 
@@ -59,21 +61,33 @@ vom 05.03.1997 (Stand 01.01.2013)
 
 # 3. Verfahren
 
-###### § 8 Bewilligungen
+###### § 8 \* Bewilligungen
 
 <sup>1</sup> Einer Bewilligung des Kantons bedürfen:
 
-- 1. Die Errichtung, Änderung oder Erweiterung der öffentlichen sowie der vom Regierungsrat bezeichneten privaten Anlagen zur Behandlung von Abwasser;
-- 2. die Errichtung, Änderung oder Erweiterung von Anlagen mit wassergefährdenden Flüssigkeiten;
-- 3. die Errichtung, Änderung oder Erweiterung von Lagereinrichtungen für Hofdünger;
-- 4. Bohrungen oder Grabungen zur Erkundung des Untergrundes oder zur Nutzung der Erdwärme;
-- 5. der Abbau von Bodenschätzen;
-- 6. das Einleiten von Abwasser in ein Gewässer;
-- 7. das Einleiten von Abwasser aus Gewerbe- oder Industriebetrieben in Schmutzwasserkanalisationen.
+- 1. die Erstellung, Änderung oder Erweiterung der öffentlichen sowie der vom Regierungsrat bezeichneten privaten Anlagen zur Behandlung von Abwasser;
+- 2. die Erstellung und die Änderung von Lageranlagen für wassergefährdende Flüssigkeiten in Grundwasserschutzzonen und -arealen mit einem Nutzvolumen von mehr als 450 Litern;
+- 3. die Erstellung und die Änderung von Lageranlagen für wassergefährdende Flüssigkeiten, die in kleinen Mengen Wasser verunreinigen können, mit einem Nutzvolumen von mehr als 2'000 Litern je Lagerbehälter in besonders gefährdeten Bereichen;
+- 4. die Erstellung und die Änderung von Lageranlagen für wassergefährdende Flüssigkeiten, die in kleinen Mengen Wasser verunreinigen können, mit einem Nutzvolumen von mehr als 5'000 Litern je Lagerbehälter ausserhalb besonders gefährdeter Bereiche;
+- 5. die Erstellung und die Änderung von Umschlagplätzen für wassergefährdende Flüssigkeiten in besonders gefährdeten Bereichen;
+- 6. die Erstellung und die Änderung von Lageranlagen und Transportleitungen für Hof- und Recyclingdünger;
+- 7. Bohrungen oder Grabungen zur Erkundung des Untergrundes oder zur Nutzung der Erdwärme;
+- 8. der Abbau von Bodenschätzen;
+- 9. das Einleiten von verschmutztem Abwasser in ein Gewässer;
+- 10. das Einleiten von nicht verschmutztem Abwasser in ein Gewässer, soweit es nicht in einer vom Kanton genehmigten kommunalen Entwässerungsplanung ausgewiesen ist;
+- 11. das Einleiten von Abwasser aus Gewerbe- oder Industriebetrieben in Schmutzwasserkanalisationen;
+- 12. Düngerabnahmeverträge;
+- 13. das Versickernlassen von behandeltem verschmutztem Abwasser;
+- 14. der Untertagebau in besonders gefährdeten Bereichen;
+- 15. Anlagen in besonders gefährdeten Bereichen, die Deckschichten oder Grundwasserstauer verletzen;
+- 16. Grundwassernutzungen (einschliesslich Nutzungen zu Heiz- und Kühlzwecken) in besonders gefährdeten Bereichen;
+- 17. dauernde Entwässerungen und Bewässerungen in besonders gefährdeten Bereichen;
+- 18. Freilegungen des Grundwasserspiegels in besonders gefährdeten Bereichen;
+- 19. Mietverträge für Hofdüngerlager.
 
-<sup>2</sup> Der Kanton kann Anordnungen betreffend die Versickerung von Abwasser erlassen.
+<sup>2</sup> Eine Bewilligung nach § 8 Abs. 1 Ziff. 19 wird erteilt, wenn die Lagereinrichtung für Hofdünger die Vorgaben des Bundes hinsichtlich der Dichtigkeit, der Funktionstüchtigkeit sowie des ordnungsgemässen Betriebs erfüllt.
 
-<sup>3</sup> Bewilligungen können mit Auflagen oder Bedingungen verknüpft werden. Verlangt werden kann insbesondere der Nachweis genügender Deckung für die Kosten von Gewässerverunreinigungen, die von der Anlage oder deren Betrieb ausgehen können.
+<sup>3</sup> Der Kanton kann Betriebe von der Bewilligungspflicht gemäss § 8 Abs. 1 Ziff. 12 befreien, wenn die Hofdüngerflüsse mit dem Internetprogramm HODUFLU des Bundesamtes für Landwirtschaft lückenlos erfasst werden.
 
 ###### § 9 Öffentliche Auflage, Einsprache
 
@@ -81,7 +95,21 @@ vom 05.03.1997 (Stand 01.01.2013)
 
 <sup>2</sup> Vor der Planauflage sind bei Grundwasserschutzzonen oder -arealen die betroffenen Grundeigentümer anzuhören.
 
-<sup>3</sup> Wer ein schutzwürdiges Interesse hat, kann während der Auflagefrist Einsprache erheben. Einsprachen gegen Pläne des Kantons sind an die zuständige kantonale Behörde zu richten. Das Verfahren richtet sich im Übrigen nach den §§ 29 bis 31 des Planungs- und Baugesetzes[^2]. \*
+<sup>3</sup> Wer ein schutzwürdiges Interesse hat, kann während der Auflagefrist Einsprache erheben. Einsprachen gegen Pläne des Kantons sind an die zuständige kantonale Behörde zu richten. Das Verfahren richtet sich im Übrigen nach § 29 bis § 31 des Planungs- und Baugesetzes (PBG)[^2]. \*
+
+###### § 9a \* Inkraftsetzung
+
+<sup>1</sup> Die für den Erlass zuständige Behörde beschliesst den Zeitpunkt des Inkrafttretens der Pläne und Vorschriften nach diesem Gesetz.
+
+###### § 9b \* Meldepflicht
+
+<sup>1</sup> Anlagen mit wassergefährdenden Flüssigkeiten, die nach § 8 Abs. 1 nicht bewilligungspflichtig sind, müssen dem Kanton von den Inhabern gemeldet werden.
+
+<sup>2</sup> Die Ausserbetriebsetzung von bewilligungs- und meldepflichtigen Anlagen mit wassergefährdenden Flüssigkeiten muss dem Kanton von den Inhabern gemeldet werden.
+
+<sup>3</sup> Nicht meldepflichtig sind Anlagen ausserhalb von Grundwasserschutzzonen und -arealen mit einem Fassungsvolumen von weniger als 450 Litern.
+
+<sup>4</sup> Wer eine Gewässerverunreinigung verursacht, muss der Kantonspolizei unverzüglich Meldung erstatten.
 
 # 4. Finanzierung
 
@@ -125,13 +153,13 @@ vom 05.03.1997 (Stand 01.01.2013)
 
 ###### § 16 Strafbestimmung
 
-<sup>1</sup> Wer vorsätzlich gegen die Bewilligungspflicht nach § 8 Absatz 1 oder die Meldepflicht nach § 17 verstösst, wird mit Haft oder Busse bis Fr. 20 000.– bestraft.
+<sup>1</sup> Wer vorsätzlich gegen die Bewilligungspflicht nach § 8 Abs. 1 oder die Meldepflicht nach § 9b Abs. 4 verstösst, wird mit Busse bis Fr. 20'000 bestraft. \*
 
-<sup>2</sup> Handelt die Täterschaft fahrlässig, ist die Strafe Busse bis zu Fr. 10 000.–.
+<sup>2</sup> Handelt die Täterschaft fahrlässig, ist die Strafe Busse bis zu Fr. 10'000.
 
-###### § 17 Meldepflicht
+###### § 17 Strafverfolgung \*
 
-<sup>1</sup> Wer eine Gewässerverunreinigung verursacht, muss der Kantonspolizei unverzüglich Meldung erstatten.
+<sup>1</sup> Das Departement und die Gemeinden können im Strafverfahren Parteirechte ausüben. \*
 
 ###### § 18 Fristen
 
@@ -145,6 +173,8 @@ vom 05.03.1997 (Stand 01.01.2013)
 ###### § 19 Beiträge des Kantons
 
 <sup>1</sup> An die Kosten der Gemeinden für die Erstellung des Generellen Entwässerungsplans bezahlt der Kanton Beiträge von 25 %, sofern der Plan innert fünf Jahren seit Inkraftsetzung dieses Gesetzes zur Genehmigung eingereicht wird.
+
+###### § 19a …
 
 ###### § 20 Aufhebung bisherigen Rechtes
 
@@ -161,13 +191,22 @@ ABl. 51/2007
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 05.03.1997 | 01.10.1997 | Erstfassung | ABl. 51/2007 |
+| § 4 | 27.03.2013 | 01.08.2013 | geändert | 14/2013 |
+| § 6 | 27.03.2013 | 01.08.2013 | Titel geändert | 14/2013 |
+| § 6 Abs. 1 | 27.03.2013 | 01.08.2013 | geändert | 14/2013 |
 | § 7 | 16.08.2006 | 01.01.2007 | geändert | 34/2006 |
+| § 8 | 27.03.2013 | 01.08.2013 | geändert | 14/2013 |
 | § 9 Abs. 1 | 21.11.2001 | 01.04.2002 | geändert | 48/2001 |
 | § 9 Abs. 3 | 21.12.2011 | 01.01.2013 | geändert | 1/2012 |
+| § 9a | 27.03.2013 | 01.08.2013 | eingefügt | 14/2013 |
+| § 9b | 27.03.2013 | 01.08.2013 | eingefügt | 14/2013 |
 | § 11 | 21.11.2001 | 01.04.2002 | geändert | 48/2001 |
 | § 11 Abs. 1 | 16.08.2006 | 01.01.2007 | geändert | 34/2006 |
 | § 13 | 21.11.2001 | 01.04.2002 | geändert | 48/2001 |
+| § 16 Abs. 1 | 27.03.2013 | 01.08.2013 | geändert | 14/2013 |
+| § 17 | 27.03.2013 | 01.08.2013 | Titel geändert | 14/2013 |
+| § 17 Abs. 1 | 27.03.2013 | 01.08.2013 | geändert | 14/2013 |
 
 [^1]: SR 814.20
-[^2]: 700
+[^2]: RB 700
 [^3]: In Kraft gesetzt auf den 1. Oktober 1997.
