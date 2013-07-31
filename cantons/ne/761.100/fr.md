@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.100"
 title: "Arrêté d'exécution de la loi d'introduction des prescriptions fédérales sur la circulation routière"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/61376/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61377/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11599"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des prescriptions fédérales sur la circulation routière
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la législation fédérale sur la circulation routière1);
@@ -34,12 +34,7 @@ arrête:
 a) Conseils
 communaux
 
-3)
-
-1
-
-Article premier
-Les Conseils communaux peuvent interdire, restreindre et
+Article premier3) 1Les Conseils communaux peuvent interdire, restreindre et
 régler la circulation sur toutes les routes sises à l'intérieur de l'agglomération
 communale, sous réserve de l'approbation du service des ponts et chaussées.
 2
@@ -72,6 +67,9 @@ chaussées
 Art. 35) 1Le service des ponts et chaussées applique la législation fédérale
 relative à la publicité sur les voies publiques ou à leurs abords, ainsi qu'au
 placement des signaux et à l'apposition des marques concernant la circulation.
+2
+
+L'article premier, alinéa 2, demeure réservé.
 
 RLN IV 229
 1)
@@ -91,10 +89,6 @@ Teneur selon A du 10 mai 1989 (RLN XIV 229)
 1
 
 761.100
-2
-
-L'article premier, alinéa 2, demeure réservé.
-
 c) Service
 cantonal des
 automobiles
@@ -114,23 +108,23 @@ conduire;
 d) délivrer et retirer les permis d'élève-conducteur, les permis de conduire et
 les permis de moniteur de conduite, conformément aux décisions prises par
 la commission administrative du service cantonal des automobiles, le cas
-échéant, par le Département de la gestion du territoire ou le Tribunal
-cantonal;
+échéant, par le Département du développement territorial et de
+l'environnement (ci-après: le département) ou le Tribunal cantonal;
 e) interdire pour cause d'incapacité la conduite d'un cycle ou d'un autre
 véhicule pour lequel aucun permis de conduire n'est exigé, conformément
 aux décisions prises par la commission administrative du service cantonal
-des automobiles, par le Département de la gestion du territoire ou le
-Tribunal cantonal, sous réserve de l'article 5 du présent arrêté;
+des automobiles, par le département ou le Tribunal cantonal, sous réserve
+de l'article 5 du présent arrêté;
 f) faire subir un examen aux cyclistes dont les aptitudes suscitent des doutes;
 g) autoriser l'utilisation d'un véhicule automobile de remplacement en se
 servant des plaques de contrôle du véhicule remplacé;
-h) soumettre aux règles de la responsabilité civile prévues par la législation
-sur la circulation routière et à l'assurance obligatoire un véhicule ou une
+h) soumettre aux règles de la responsabilité civile prévues par la législation sur
+la circulation routière et à l'assurance obligatoire un véhicule ou une
 entreprise de la branche automobile;
 i) autoriser l'organisation d'une manifestation sportive automobile ou cycliste
 sur la voie publique;
-j) autoriser l'organisation des courses d'essais dans lesquelles les règles de
-la circulation ou les prescriptions relatives aux véhicules ne peuvent être
+j) autoriser l'organisation des courses d'essais dans lesquelles les règles de la
+circulation ou les prescriptions relatives aux véhicules ne peuvent être
 observées.
 2
 
@@ -160,9 +154,13 @@ provisoire ou définitive de ce service.
 
 2
 
-Teneur selon A du 10 mai 1989 (RLN XIV 229) et A du 24 mai 2006 (FO 2006 N° 39), A du
+Teneur selon A du 10 mai 1989 (RLN XIV 229) et A du 22 décembre 2010 (FO 2010 N°51)
 er
-22 décembre 2010 (FO 2010 N°51) avec effet au 1 janvier 2011
+avec effet au 1 janvier 2011. Dans tout le texte, la désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 24 mai 2006 (FO 2006 N° 39)
 
 761.100
@@ -171,16 +169,10 @@ distinctifs et
 plaques de
 contrôle
 
-8)
-
-1
-
-Art. 6
-Les signes distinctifs ou plaques de contrôle pour cycles et
+Art. 68) 1Les signes distinctifs ou plaques de contrôle pour cycles et
 cyclomoteurs sont délivrés moyennant paiement:
 a) de l'impôt prévu par la loi sur la taxe des véhicules automobiles, des
-9)
-remorques, des cycles et des bateaux, du 8 octobre 1973 ;
+remorques, des cycles et des bateaux, du 8 octobre 19739);
 b) d'un émolument de 1 à 3 francs;
 c) de la prime d'assurance responsabilité civile pour autant que le véhicule ne
 soit pas déjà assuré.
@@ -195,12 +187,7 @@ voies publiques
 ou à leurs
 abords
 
-10)
-
-1
-
-Art. 7
-Tout projet d'installation publicitaire sur les voies publiques ou à
+Art. 710) 1Tout projet d'installation publicitaire sur les voies publiques ou à
 leurs abords est soumis à l'approbation de l'autorité communale compétente.
 2
 
@@ -235,9 +222,8 @@ matière
 
 Art. 811) Les décisions prises par le service cantonal des automobiles, par le
 service des ponts et chaussées et par les Conseils communaux peuvent faire
-l'objet de recours au Département de la gestion du territoire, puis au Tribunal
-cantonal, conformément à la loi sur la procédure et la juridiction
-administratives.
+l'objet de recours au département, puis au Tribunal cantonal, conformément à
+la loi sur la procédure et la juridiction administratives.
 
 5. Clause
 abrogatoire
@@ -248,6 +234,7 @@ b) l'arrêté fixant les émoluments perçus par le service des automobiles, du 
 décembre 1967;
 c) l'arrêté habilitant la police à interdire la conduite d'un cycle, d'un
 cyclomoteur ou d'un véhicule agricole, du 23 janvier 1968;
+d) toutes autres dispositions contraires.
 8)
 
 Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 24 mai 2006 (FO 2006 N° 39)
@@ -255,25 +242,19 @@ RLN V 452; actuellement L du 6 octobre 1992 (RSN 761.20)
 10)
 Teneur selon A du 10 mai 2000 (FO 2000 N° 37)
 11)
-Teneur selon A du 27 juin 1980 (RLN VII 699), A du 24 mai 2006 (FO 2006 N° 39) et A du
+Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 22 décembre 2010 (FO 2010 N° 51)
 er
-22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+avec effet au 1 janvier 2011
 9)
 
 3
 
 761.100
-d) toutes autres dispositions contraires.
 6. Exécution et
 publication
 
-Art. 1012) Le Département de la gestion du territoire est chargé de
-l'application du présent arrêté qui entre immédiatement en vigueur, fera l'objet
-d'un avis dans la Feuille officielle et sera inséré au Recueil de la législation
-neuchâteloise.
-
-12)
-
 4
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Art. 10 Le département est chargé de l'application du présent arrêté qui entre
+immédiatement en vigueur, fera l'objet d'un avis dans la Feuille officielle et
+sera inséré au Recueil de la législation neuchâteloise.
