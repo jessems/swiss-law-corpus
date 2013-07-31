@@ -3,147 +3,119 @@ jurisdiction: "LU"
 number: "91"
 title: "Verordnung über Vergütungen im Bildungswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/57419/de"
+version: "2013-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/91/versions/2267/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10867"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 91
-Verordnung
-über Vergütungen im Bildungswesen
-vom 4. Dezember 2001* (Stand 1. Januar 2013)
+91
+
+Verordnung<br>über Vergütungen im Bildungswesen
+
+vom 04.12.2001 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 1 Absatz 3 und 38 Absatz 1 des Personalgesetzes vom 26. Juni
-2001 1, 2
-auf Antrag des Bildungsdepartementes,
+
+gestützt auf die §§ 1 Absatz 3 und 38 Absatz 1 des Personalgesetzes vom 26. Juni 2001[^1],
+
+auf Antrag des Bildungsdepartementes, \*
+
 beschliesst:
 
-I. Geltungsbereich
-§ 13
-Die Verordnung regelt die Vergütungen an die Mitglieder des Universitätsrates sowie
-die Entschädigungen bei Diplom- und Zertifikatsprüfungen und für Expertentätigkeit.
+# 1 Geltungsbereich
 
-II. Vergütungen
-§ 24
+###### § 1 \*
 
-* G 2001 422
-1
-SRL Nr. 51
-2
-Fassung des Ingresses gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004
-(G 2003 408).
-3
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 347).
-4
-Aufgehoben durch Änderung vom 1. Oktober 2010, in Kraft seit dem 1. Januar 2011 (G 2010 240).
+<sup>1</sup> Die Verordnung regelt die Vergütungen an die Mitglieder des Universitätsrates und des Rates der pädagogischen Hochschule (PH-Rat) sowie die Entschädigungen bei Diplom- und Zertifikatsprüfungen und für Expertentätigkeit.
 
-2
+# 2 Vergütungen
 
-Nr. 91
+###### § 2 \* …
 
-§3
+###### § 3 \* Universitätsrat und PH-Rat
 
-Universitätsrat
+<sup>1</sup> Die Mitglieder des Universitätsrates und des PH-Rates werden pro Kalenderjahr pauschal mit 5000 Franken inklusive Spesen entschädigt.
 
-Die Mitglieder des Universitätsrates werden pro Kalenderjahr mit pauschal 5000 Franken inklusive Spesen entschädigt.
+###### § 4 \* …
 
-§ 45
-§ 56
+###### § 5 \* Diplomprüfungen, Expertentätigkeit
 
-Diplomprüfungen, Expertentätigkeit
+<sup>1</sup> Im Zusammenhang mit Diplom- und Zertifikatsprüfungen sowie Expertentätigkeit werden folgende Vergütungen ausgerichtet:
 
-1
+- a. Expertinnen und Experten: pro Stunde Fr. 50.–
+- b. Examinatorinnen und Examinatoren, Korrektorinnen und Korrektoren: pro Stunde Fr. 40.–
 
-Im Zusammenhang mit Diplom- und Zertifikatsprüfungen sowie Expertentätigkeit
-werden folgende Vergütungen ausgerichtet:
-– Expertinnen und Experten
-pro Stunde
-Fr. 50.–
-– Examinatorinnen und Examinatoren,
-pro Stunde
-Fr. 40.–
-Korrektorinnen und Korrektoren
+<sup>2</sup> In der beruflichen Grundbildung beträgt der Stundenansatz für Expertentätigkeiten im Zusammenhang mit dem betrieblichen Qualifikationsverfahren sowie für Betriebsexpertinnen und -experten 50 Franken. \*
 
-2
+<sup>3</sup> ... \*
 
-In der beruflichen Grundbildung beträgt der Stundenansatz für Expertentätigkeiten im
-Zusammenhang mit dem betrieblichen Qualifikationsverfahren sowie für Betriebsexpertinnen und -experten 50 Franken. 7
-3
+<sup>4</sup> Mitglieder der Schulleitung und Lehrpersonen im Haupt- oder Vollamt beziehen für ihre Mitarbeit an Aufnahme-, Diplom- und anderen Prüfungen ihrer Schule keine Vergütungen.
 
-... 8
+###### § 6 Spesenersatz
 
-4
+<sup>1</sup> Der Spesenersatz richtet sich nach der Besoldungsverordnung für das Staatspersonal[^2].
 
-Mitglieder der Schulleitung und Lehrpersonen im Haupt- oder Vollamt beziehen für
-ihre Mitarbeit an Aufnahme-, Diplom- und anderen Prüfungen ihrer Schule keine Vergütungen.
+###### § 7 \* Abrechnung
 
-§6
+<sup>1</sup> Die Vergütungen sind dem Bildungs- und Kulturdepartement semesterweise in Rechnung zu stellen. Prüfungsentschädigungen nach § 5 sind nach Abschluss der Prüfung und nach Überweisung der Prüfungs- und Diplomgebühren geltend zu machen.
 
-Spesenersatz
+<sup>2</sup> Alle Guthaben aus zu vergütenden Tätigkeiten sind spätestens bis zum 20. Dezember des laufenden Jahres abzurechnen.
 
-Der Spesenersatz richtet sich nach der Besoldungsverordnung für das Staatspersonal 9.
+# 3 … \*
 
-§ 7 10
+###### § 8 \* …
 
-Abrechnung
-Die Vergütungen sind dem Bildungs- und Kulturdepartement semesterweise in Rechnung zu stellen. Prüfungsentschädigungen nach § 5 sind nach Abschluss der Prüfung
-und nach Überweisung der Prüfungs- und Diplomgebühren geltend zu machen.
+###### § 9 \* …
 
-1
+# 4 Schlussbestimmungen
 
-2
+###### § 10 Aufhebung bisherigen Rechts
 
-Alle Guthaben aus zu vergütenden Tätigkeiten sind spätestens bis zum 20. Dezember
-des laufenden Jahres abzurechnen.
+<sup>1</sup> Die Verordnung über Vergütungen im Erziehungswesen vom 9. Mai 1986[^3] wird aufgehoben.
 
-5
+###### § 11 Inkrafttreten
 
-Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 347).
-Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 408).
-Fassung gemäss Änderung vom 3. April 2012, rückwirkend in Kraft seit dem 1. Februar 2012
-(G 2012 97).
-8
-Aufgehoben durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 6).
-9
-SRL Nr. 73a
-10
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 347).
-6
-7
+<sup>1</sup> Die Verordnung tritt rückwirkend auf den 1. Dezember 2000 in Kraft. Sie ist zu veröffentlichen.
 
-Nr. 91
+G 2001 422
 
-3
+# Änderungstabelle - nach Paragraf
 
-… 11
-§§ 8–9 12
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 04.12.2001 | 01.12.2000 | Erstfassung | G 2001 422 |
+| Ingress | 16.12.2003 | 01.01.2004 | geändert | G 2003 408 |
+| § 1 | 02.07.2013 | 01.08.2013 | geändert | G 2013 293 |
+| § 2 | 01.10.2010 | 01.01.2011 | aufgehoben | G 2010 240 |
+| § 3 | 02.07.2013 | 01.08.2013 | geändert | G 2013 293 |
+| § 4 | 04.12.2012 | 01.01.2013 | aufgehoben | G 2012 347 |
+| § 5 | 16.12.2003 | 01.01.2004 | geändert | G 2003 408 |
+| § 5 Abs. 2 | 03.04.2012 | 01.02.2012 | geändert | G 2012 97 |
+| § 5 Abs. 3 | 17.01.2012 | 01.02.2012 | aufgehoben | G 2012 6 |
+| § 7 | 04.12.2012 | 01.01.2013 | geändert | G 2012 347 |
+| Titel 3 | 16.12.2003 | 01.01.2004 | aufgehoben | G 2003 408 |
+| § 8 | 16.12.2003 | 01.01.2004 | aufgehoben | G 2003 408 |
+| § 9 | 16.12.2003 | 01.01.2004 | aufgehoben | G 2003 408 |
 
-IV. Schlussbestimmungen
-§ 10
+# Änderungstabelle - nach Beschlussdatum
 
-Aufhebung bisherigen Rechts
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 04.12.2001 | 01.12.2000 | Erlass | Erstfassung | G 2001 422 |
+| 16.12.2003 | 01.01.2004 | Ingress | geändert | G 2003 408 |
+| 16.12.2003 | 01.01.2004 | § 5 | geändert | G 2003 408 |
+| 16.12.2003 | 01.01.2004 | Titel 3 | aufgehoben | G 2003 408 |
+| 16.12.2003 | 01.01.2004 | § 8 | aufgehoben | G 2003 408 |
+| 16.12.2003 | 01.01.2004 | § 9 | aufgehoben | G 2003 408 |
+| 01.10.2010 | 01.01.2011 | § 2 | aufgehoben | G 2010 240 |
+| 17.01.2012 | 01.02.2012 | § 5 Abs. 3 | aufgehoben | G 2012 6 |
+| 03.04.2012 | 01.02.2012 | § 5 Abs. 2 | geändert | G 2012 97 |
+| 04.12.2012 | 01.01.2013 | § 4 | aufgehoben | G 2012 347 |
+| 04.12.2012 | 01.01.2013 | § 7 | geändert | G 2012 347 |
+| 02.07.2013 | 01.08.2013 | § 1 | geändert | G 2013 293 |
+| 02.07.2013 | 01.08.2013 | § 3 | geändert | G 2013 293 |
 
-Die Verordnung über Vergütungen im Erziehungswesen vom 9. Mai 1986 13 wird aufgehoben.
-
-§ 11
-
-Inkrafttreten
-
-Die Verordnung tritt rückwirkend auf den 1. Dezember 2000 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 4. Dezember 2001
-Im Namen des Regierungsrates
-Der Schultheiss: Anton Schwingruber
-Der Staatsschreiber: Viktor Baumeler
-
-11
-
-Der Zwischentitel «III. Sonderregelungen» und die §§ 8–9 wurden durch Änderung vom 16. Dezember
-2003, in Kraft seit dem 1. Januar 2004 (G 2003 408), aufgehoben.
-Der Zwischentitel «III. Sonderregelungen» und die §§ 8–9 wurden durch Änderung vom 16. Dezember
-2003, in Kraft seit dem 1. Januar 2004 (G 2003 408), aufgehoben.
-13
-G 1986 56 (SRL Nr. 91)
-12
+[^1]: SRL Nr. 51
+[^2]: SRL Nr. 73a
+[^3]: G 1986 56 (SRL Nr. 91)
