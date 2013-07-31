@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.2"
 title: "Règlement concernant la filière maturité professionnelle CFC/MPC de commerce modèle 3 + 1 en école à plein temps"
 lang: "fr"
-version: "2012-02-08"
-source: "https://www.lexfind.ch/tolv/64236/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64237/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12297"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant la filière maturité professionnelle CFC/MPC de
 commerce modèle 3 + 1 en école à plein temps
 
 Etat au
-8 février 2012
+er
+1 août 2013
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -208,8 +209,23 @@ de formation est possible.
 2
 
 Des passerelles entre les différentes formations sont possibles, pour autant
-qu'elles respectent les directives du département et du service des formations
-postobligatoires et de l'orientation (ci-après: le service).
+qu'elles respectent les directives du Département de l'éducation et de la famille
+(ci-après: le département) et du service des formations postobligatoires et de
+l'orientation (ci-après: le service).
+
+10)
+
+er
+
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011.
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+
+3
+
+414.110.15.2
 3
 
 Tout passage doit recevoir l'aval de la direction. La mise à niveau que le
@@ -219,15 +235,6 @@ formation.
 
 Un passage dans le cadre de la formation professionnelle nécessite l'accord
 du service.
-10)
-
-er
-
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
-
-3
-
-414.110.15.2
 CHAPITRE 2
 Droits et obligations des élèves
 Contrat de
@@ -303,6 +310,9 @@ satisfaisant aux exigences minimales.
 
 Toutes les matières font l'objet de notes, sauf l'éducation physique et sportive
 qui peut être appréciée par une mention (insuffisant, suffisant, bien, très bien).
+4
+
+414.110.15.2
 Bulletin semestriel
 
 Art. 16
@@ -316,9 +326,6 @@ Un bulletin semestriel est délivré au terme de chaque semestre.
 Il contient:
 
 a) les moyennes semestrielles de branche;
-4
-
-414.110.15.2
 b) les moyennes générales semestrielles;
 c) les observations éventuelles à valeur promotionnelle ou indicative;
 d) la décision de promotion.
@@ -386,11 +393,6 @@ b) branches MPC:
 – français;
 – allemand ou italien;
 – anglais;
-– économie politique / économie d'entreprise / droit (EED);
-– histoire et institutions politiques;
-– mathématiques.
-– spécifiques:
-– gestion financière;
 11)
 
 Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
@@ -398,6 +400,11 @@ Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
 5
 
 414.110.15.2
+– économie politique / économie d'entreprise / droit (EED);
+– histoire et institutions politiques;
+– mathématiques.
+– spécifiques:
+– gestion financière;
 – géographie socio-économique.
 – complémentaires:
 – sciences expérimentales;
@@ -460,13 +467,6 @@ une fois.
 
 La répétition d'une classe peut être refusée lorsque l'échec est dû à des
 absences fréquentes et/ou injustifiées ou à des résultats très nettement
-insuffisants. La direction, sur préavis du conseil de classe, se prononce sur
-chaque cas.
-3
-
-L'année scolaire interrompue avant le 31 décembre n'est pas considérée
-comme un échec. Au cours du cursus, une seule interruption des études avant
-le 31 décembre est possible.
 
 12)
 
@@ -475,6 +475,13 @@ le 31 décembre est possible.
 Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
 
 414.110.15.2
+insuffisants. La direction, sur préavis du conseil de classe, se prononce sur
+chaque cas.
+3
+
+L'année scolaire interrompue avant le 31 décembre n'est pas considérée
+comme un échec. Au cours du cursus, une seule interruption des études avant
+le 31 décembre est possible.
 Exclusion de la
 filière
 
@@ -539,19 +546,19 @@ longue durée.
 Directive
 
 Art. 36 Le service fixe par une directive les modalités d'organisation du stage.
+
+7
+
+414.110.15.2
 CHAPITRE 6
 Conditions d'obtention du CFC de commerce et du certificat de maturité
 commerciale
-
 Disciplines prises
 en considération
 
 Art. 37 Pour l'obtention du CFC/MPC de commerce sont pris en compte les
 résultats suivants:
 
-7
-
-414.110.15.2
 a) partie pratique intégrée/CFC:
 - branche 1
 
@@ -632,6 +639,8 @@ c) branches MPC:
 
 Note d'école
 
+8
+
 - français
 
 examen écrit et oral et note d'école
@@ -674,6 +683,8 @@ examen écrit et oral
 
 Art. 38 1La note d'école CFC correspond à la moyenne des moyennes
 annuelles des deux dernières années enseignées dans chaque branche.
+
+414.110.15.2
 2
 
 Elle est arrondie au dixième.
@@ -686,9 +697,6 @@ enseignés dans chaque branche.
 
 Elle est arrondie au demi ou à l'entier.
 
-8
-
-414.110.15.2
 Note d'examen
 
 Art. 39
@@ -778,8 +786,11 @@ b) partie scolaire/CFC:
 ICA
 
 moyenne arrondie au dixième de la note
-d'examen et d'école
 
+9
+
+414.110.15.2
+d'examen et d'école
 - branche 2
 
 E&S1
@@ -805,9 +816,6 @@ français
 moyenne arrondie au dixième de la note
 d'examen et d'école
 
-9
-
-414.110.15.2
 - branche 6
 
 allemand ou
@@ -899,14 +907,15 @@ a) pour la partie pratique intégrée:
 – avoir une moyenne générale de 4.0 au moins;
 – avoir une seule insuffisance, mais pas inférieure à 3.0.
 b) pour la partie scolaire:
+
+10
+
+414.110.15.2
 – avoir une moyenne générale de 4.0 au moins;
 – la somme des écarts entre les notes de branche insuffisantes et la note
 4.0 est inférieure ou égale à 2.0;
 – ne pas avoir plus de deux moyennes de branche insuffisantes.
 
-10
-
-414.110.15.2
 Moyenne générale Art. 45
 du certificat de
 maturité
@@ -983,6 +992,10 @@ L'examen final MPC ne peut être répété qu'une seule fois.
 
 Toutes les branches sont réexaminées à l'exception de celles pour lesquelles
 la note est suffisante.
+
+11
+
+414.110.15.2
 3
 
 Si une personne suit l'enseignement pendant au moins deux semestres en
@@ -997,10 +1010,6 @@ n'est pas prise en compte.
 
 Lorsque l'examen doit être répété dans les branches du domaine
 complémentaire, un examen doit être passé. Seule la note d'examen compte.
-
-11
-
-414.110.15.2
 Diplôme
 international de
 langue
@@ -1014,9 +1023,8 @@ Dispositions finales
 Recours
 
 Art. 52 Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de l'éducation de la culture et
-des sports, selon la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 197913).
+faire l'objet d'un recours auprès du département, selon la loi sur la procédure
+et la juridiction administratives (LPJA), du 27 juin 197913).
 
 Entrée en vigueur
 
