@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.112"
 title: "Reglement über die Notengebung und die Promotion an den gymnasialen Maturitätsschulen"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/82417/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/82418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16717"
 format: "pdf-layout"
 ---
@@ -138,33 +138,37 @@ Es steht den einzelnen Schulen frei, innerhalb einer Zeugnisperiode nach einer a
 
 <sup>2</sup> Ist eine solche Konferenz der Lehrpersonen aus organisatorischen Gründen nicht möglich, so kann eine Kommission der Schulleitung die Entscheide treffen.
 
-###### § 10 Arbeits- und Sozialverhalten
+###### § 10[^9] Arbeits- und Sozialverhalten
 
-<sup>1</sup> Arbeits- und Sozialverhalten werden beurteilt. Bei ungenügendem Arbeits- oder Sozialverhalten werden von der Schulleitung Massnahmen ergriffen.
+<sup>1</sup> Das Arbeits- und das Sozialverhalten werden in den Semesterzeugnissen fächerbezogen beurteilt.
 
-<sup>2</sup> Solche Massnahmen müssen schriftlich begründet werden. Sie können im Zeugnis vermerkt werden.
+<sup>2</sup> Die Beurteilung ist nicht promotionswirksam.
 
-###### § 11[^9] Verfahren / Rechtsmittel
+<sup>3</sup> Bei mehrheitlich ungenügendem Arbeits- oder Sozialverhalten können von der Schulleitung Massnahmen ergriffen werden. Diese müssen schriftlich begründet werden. Sie können im Zeugnis vermerkt werden.
+
+###### § 11[^10] Verfahren / Rechtsmittel
 
 <sup>1</sup> Verfügungen werden von der Schulleitung erlassen und den Betroffenen schriftlich mitgeteilt.
 
 <sup>2</sup> Sie können nach den Bestimmungen über die Verwaltungsrechtspflege beim Regierungsrat angefochten werden (§ 39 der Verordnung über die Mittelschulen).
 
-###### § 12[^10] Übergangsbestimmungen
+###### § 12[^11] Übergangsbestimmungen
 
-<sup>1</sup> Diese Weisungen finden auf Schüler der Maturitätsschulen, die den Ausbildungsgang vor dem Schuljahr 2008/09 begonnen haben, keine Anwendung. Für sie gelten die Weisungen in der Fassung vor der Änderung vom 14. Februar 2008.
+# [^1] Diese Weisungen finden auf Schüler der Maturitätsschulen, die den Ausbil-
+
+dungsgang vor dem Schuljahr 2008/09 begonnen haben, keine Anwendung. Für sie gelten die Weisungen in der Fassung vor der Änderung vom 14. Februar 2008.
 
 <sup>2</sup> Vorbehalten bleibt eine Rückversetzung wegen Nichtpromotion (gemäss § 6 Abs. 1, Bst. b, Abs. 2, 3 und 5) in eine tiefere Klasse, für die die neuen Weisungen Gültigkeit haben.
 
 ###### § 13 Inkraftsetzung
 
-<sup>1</sup> Diese Weisungen treten auf den 1. August 1998 in Kraft.[^11]
+<sup>1</sup> Diese Weisungen treten auf den 1. August 1998 in Kraft.[^12]
 
 <sup>2</sup> Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Die Weisungen über die Notengebung und Promotion an den Mittelschulen im Kanton Schwyz vom 13. Februar 1980[^12] werden auf Ende Schuljahr 2000/01 aufgehoben.
+<sup>3</sup> Die Weisungen über die Notengebung und Promotion an den Mittelschulen im Kanton Schwyz vom 13. Februar 1980[^13] werden auf Ende Schuljahr 2000/01 aufgehoben.
 
-[^1]: GS 19-216 mit Änderungen vom 25. Mai 2000 (GS 19-613), vom 25. Oktober 2001 (GS 20-164), vom 14. Februar 2008 (GS 22-12) und vom 26. November 2009 (GS 22-83).
+[^1]: GS 19-216 mit Änderungen vom 25. Mai 2000 (GS 19-613), vom 25. Oktober 2001 (GS 20-164), vom 14. Februar 2008 (GS 22-12), vom 26. November 2009 (GS 22-83) und vom 30. November 2012 (GS 23-71).
 [^2]: Titel in der Fassung vom 26. November 2009.
 [^3]: SRSZ 623.110.
 [^4]: Fassung vom 26. November 2009.
@@ -172,7 +176,8 @@ Es steht den einzelnen Schulen frei, innerhalb einer Zeugnisperiode nach einer a
 [^6]: Fassung vom 25. Oktober 2001; Bst. a in der Fassung vom 14. Februar 2008.
 [^7]: Abs. 4 in der Fassung vom 26. November 2009.
 [^8]: Abs. 1 in der Fassung vom 14. November 2009 und Abs. 2 in der Fassung vom 14. Februar 2008.
-[^9]: Abs. 2 in der Fassung vom 26. November 2009.
-[^10]: Fassung vom 14. Februar 2008 (Abs. 2 neu).
-[^11]: Änderungen vom 25. Mai 2000 (Abl 2000 960) und vom 25. Oktober 2001 (Abl 2001 1836) sind sofort, vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1272) und vom 26. November 2009 am 1. Februar 2010 (Abl 2869) in Kraft getreten.
-[^12]: GS 17-211.
+[^9]: Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 30. November 2012.
+[^10]: Abs. 2 in der Fassung vom 26. November 2009.
+[^11]: Fassung vom 14. Februar 2008 (Abs. 2 neu).
+[^12]: Änderungen vom 25. Mai 2000 (Abl 2000 960) und vom 25. Oktober 2001 (Abl 2001 1836) sind sofort, vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1272), vom 26. November 2009 am 1. Februar 2010 (Abl 2869) und vom 30. November 2012 am 1. August 2013 (Abl 2013 82) in Kraft getreten.
+[^13]: GS 17-211.
