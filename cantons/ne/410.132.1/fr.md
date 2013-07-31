@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.132.1"
 title: "Arrêté concernant les grilles horaires de la maturité gymnasiale"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/62852/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62853/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11929"
 format: "pdf"
 ---
@@ -18,18 +18,18 @@ Arrêté
 concernant les grilles horaires de la maturité gymnasiale
 
 Etat au
-1er août 2012
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret du Grand Conseil, du 9 avril 1997;
-1)
-vu le règlement général des lycées cantonaux, du 13 mai 1997 ;
+vu le règlement général des lycées cantonaux, du 13 mai 19971);
 vu le règlement des études des lycées cantonaux (admission, promotion et
-examens, du 3 mai 1997 2);
+examens, du 3 mai 19972);
 vu l'ordonnance fédérale de reconnaissance des certificats de maturités
-cantonaux, du 15 février 1995, modifié le 27 juin 2007 3);
-vu le règlement de reconnaissance des certificats de maturités cantonaux de
-la Conférence suisse des directeurs cantonaux de l'instruction publique, du 16
+cantonaux, du 15 février 1995, modifié le 27 juin 20073);
+vu le règlement de reconnaissance des certificats de maturités cantonaux de la
+Conférence suisse des directeurs cantonaux de l'instruction publique, du 16
 janvier 1995, modifié le 14 juin 2007;
 vu la loi sur l'enseignement secondaire supérieur, du 19 décembre 19844);
 sur la proposition de la conseillère d'Etat, cheffe du Département de
@@ -37,25 +37,22 @@ l'éducation, de la culture et des sports,
 arrête:
 
 Article premier La grille cadre unique des lycées cantonaux est adoptée
-ainsi que les grilles des lycées Denis-de-Rougemont, Blaise-Cendrars et
-Jean-Piaget.
+ainsi que les grilles des lycées Denis-de-Rougemont, Blaise-Cendrars et JeanPiaget.
 Art. 2 Les grilles ainsi que le commentaire explicatif font partie du présent
 arrêté et lui sont annexés.
 Art. 35) Les nouvelles grilles horaires sont introduites au début de l'année
 scolaire 2008–2009 aux degrés 11 et 12 de la scolarité. Elles entrent
 progressivement en vigueur les années suivantes.
-Art. 4 1Le présent arrêté abroge l'arrêté concernant les grilles horaires de la
-6)
-nouvelle maturité gymnasiale, du 2 juillet 1997 .
+Art. 46) 1Le présent arrêté abroge l'arrêté concernant les grilles horaires de la
+nouvelle maturité gymnasiale, du 2 juillet 19977).
 2
 
-Le Département de l'éducation, de la culture et des sports est chargé de
-l'application du présent arrêté.
-3
+Le Département de l'éducation et de la famille est chargé de l'application du
+présent arrêté.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-FO 2008 No 21
+o
+
+FO 2008 N 21
 1)
 RSN 411.11
 2)
@@ -68,18 +65,32 @@ RSN 410.131
 er
 Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
 6)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+7)
 FO 1997 N° 36
 
 1
 
 410.132.1
+3
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+2
+
+410.132.1
+
 ANNEXE
 
-GRILLES HORAIRES DES LYCEES NEUCHATELOIS7)
+GRILLES HORAIRES DES LYCEES NEUCHATELOIS8)
 Commentaires et explications
 1. Les grilles horaires des trois Lycées cantonaux s'inscrivent dans une grille
-cadre unique (GCU) destinée à garantir la cohérence et l'harmonisation
-des cursus prévus dans chacun des établissements.
+cadre unique (GCU) destinée à garantir la cohérence et l'harmonisation des
+cursus prévus dans chacun des établissements.
 2. Conformément à l'ORM, ces grilles portent sur les quatre années de
 programme qui précèdent la maturité gymnasiale (degré 11, intégré à
 l'Ecole secondaire, et degrés 12, 13, 14 subséquents). La grille cadre
@@ -105,25 +116,24 @@ d'économie familiale (degré 11) et telle ou telle discipline propre au Lycée.
 Conformément à la réglementation suisse, la même discipline ne peut être
 retenue à la fois comme option spécifique et comme option
 complémentaire. De même, une langue étudiée comme DF ne peut être
-choisie en OS. Le choix de la musique ou des arts visuels comme OS
-exclut celui du sport comme OC.
+choisie en OS. Le choix de la musique ou des arts visuels comme OS exclut
+celui du sport comme OC.
 5. Le canton de Neuchâtel a élaboré une offre de formation qui prend
 largement en compte les possibilités prévues par la nouvelle maturité
-suisse. Dans la plupart des cas, il est possible de choisir entre deux
-niveaux de mathématiques (niveau 1 / niveau 2 (Math M+)). Le tableau qui
-suit résume les choix possibles et les moments auxquels ils interviennent.
+suisse. Dans la plupart des cas, il est possible de choisir entre deux niveaux
+de mathématiques (niveau 1 / niveau 2 (Math M+)). Le tableau qui suit
+résume les choix possibles et les moments auxquels ils interviennent.
 
-7)
-
-2
+8)
 
 Teneur selon A du 25 janvier 2010 (FO 2010 N° 4) avec effet au début de l'année scolaire
 er
-2010 – 2011, A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
-et A du 17 octobre 2012 (FO 2012 N° 42) avec effet au début de l'année scolaire 2012-2013
+2010 – 2011, A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011 et
+A du 17 octobre 2012 (FO 2012 N° 42) avec effet au début de l'année scolaire 2012-2013
+
+3
 
 410.132.1
-
 11 Disciplines
 fondamentales (DF)
 
@@ -228,11 +238,10 @@ italien, maths et OS, un cinquième examen est imposé, au choix de l'élève,
 soit en troisième langue (italien, ou anglais, ou grec), soit dans l'OC
 retenue.
 
-3
+4
 
 410.132.1
-
-GRILLE CADRE UNIQUE (GCU)8)
+GRILLE CADRE UNIQUE (GCU)9)
 POUR LES LYCEES CANTONAUX NEUCHATELOIS
 
 GROUPES DE BRANCHES
@@ -241,8 +250,8 @@ GROUPES DE BRANCHES
 4
 
 Français
-Allemand ou
-Italien
+Allemand
+ou Italien
 Anglais ou
 italien ou
 grec
@@ -288,10 +297,12 @@ HUMAINES
 11
 
 ARTS
-OPTION
-SPECIFIQUE^^
 
 12
+
+OPTION
+SPECIFIQUE^
+^
 
 13
 
@@ -338,10 +349,6 @@ OUI
 
 19
 
-OUI
-
-14
-
 o
 
 o
@@ -352,46 +359,45 @@ o
 
 4 (3 )
 
-3
+OUI
+
+14
 
 3
 
 3
 
-3 (4 )
+3
+
+3 (4oo)
 
 A
 choix
 
 12
-oo
-(13 )
+(13oo)
 
 4/
 5
 
 4/
-'
-5 (6 )
+5 (6')
 
 4/
 5
 
 4/
-'
-6 (5 )
+6 (5')
 
 OUI
 
 16 / 21
 
 2
-'
-2 (3 )
+2 (3')
 
 2
-'
-2 (0 )
+2 (0')
 
 (2*)
 
@@ -408,27 +414,25 @@ OUI
 (3*)
 
 2
-o
-(3 )
+(3o)
 
 7.5
 4.5
 
 2 (0')
 
-0 (2' )
+0 (2'o)
+
+2
+
+2
 
 3
 
 3
-
-oo
 
 5
-'
-5 (4 )
-
-o
+5 (4')
 
 2
 2
@@ -436,8 +440,13 @@ o
 1/
 1
 
-2
+3040
 
+2535
+
+1020
+
+2
 6
 *
 
@@ -450,8 +459,7 @@ o
 4/
 
 4 (6 )/
-*
-4 (5 )/
+4 (5*)/
 
 4~
 
@@ -459,11 +467,30 @@ o
 
 4 (3*)
 
-4 (6 )
+4 (6*)
 
 2
 
 2
+
+(0.5o)
+
+1
+(0.5o)
+
+1
+
+2 (3'')
+
+2
+
+2
+
+8 (9'')
+
+0 (1*)
+
+1 (0*)
 
 Education
 2
@@ -475,13 +502,10 @@ Economie
 familiale
 TOTAL ELEVE
 
-2535
-
-1020
+%
+RRM
 
 OUI
-
-*
 
 5-10
 
@@ -492,44 +516,9 @@ OUI
 A
 choix
 
-15-25
-
 4
 
-(0.5 )
-
-1
-o
-(0.5 )
-
-1
-
-2 (3 )
-
-2
-
-2
-
-8 (9 )
-
-0 (1*)
-
-1 (0*)
-
-''
-
-3040
-
-2
-
-2
-
-o
-
-%
-RRM
-
-''
+1525
 
 1
 2
@@ -546,9 +535,7 @@ oo
 ^^
 ~
 
-8)
-
-4
+9)
 
 LBC uniquement
 LBC math M uniquement
@@ -561,11 +548,14 @@ Pour le degré 11, la liste des OS est donnée en page 3
 Sauf pour l'option spécifique Sciences expérimentales: 3 heures
 
 Teneur selon A du 25 janvier 2010 (FO 2010 N° 4) avec effet au début de l'année scolaire
-2010 – 2011, A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 er août 2011
-et A du 17 octobre 2012 (FO 2012 N° 42) avec effet au début de l'année scolaire 2012 2013
+er
+2010 – 2011, A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011 et
+A du 17 octobre 2012 (FO 2012 N° 42) avec effet au début de l'année scolaire 2012 - 2013
+
+5
 
 410.132.1
-GRILLE HORAIRE du LYCEE BLAISE–CENDRARS9)
+GRILLE HORAIRE du LYCEE BLAISE–CENDRARS10)
 
 GROUPES DE BRANCHES
 
@@ -651,8 +641,8 @@ MATHEMATIQUES
 
 4
 
-Maths M / Math.
-M+
+Maths M /
+Math. M+
 
 &
 
@@ -727,13 +717,15 @@ maturité
 
 DISCIPLINES
 CANTONALES
+
 TOTAL ELEVE
 
 3
 
 Education
 Physique
-"Réserve" Ecole
+"Réserve"
+Ecole
 Economie
 familiale
 Math M
@@ -849,7 +841,9 @@ Légendes:
 ^^
 ~
 
-9)
+10)
+
+6
 
 Math M +
 Au degré 11, seul l'allemand est enseigné en tant que deuxième langue (L2) et l'anglais en tant que
@@ -861,11 +855,9 @@ Teneur selon A du 25 janvier 2010 (FO 2010 N° 4) avec effet au début de l'ann�
 2010 – 2011 et A du 17 octobre 2012 (FO 2012 N° 42) avec effet au début de l'année
 scolaire 2012 - 2013
 
-5
-
 410.132.1
 
-GRILLE HORAIRE du LYCEE DENIS–DE–ROUGEMONT 10)
+GRILLE HORAIRE du LYCEE DENIS–DE–ROUGEMONT11)
 
 GROUPES DE BRANCHES
 
@@ -915,7 +907,8 @@ OUI
 
 3
 
-A choix
+A
+choix
 
 12
 
@@ -1025,8 +1018,7 @@ Anc.*)/
 Langues
 modernes
 Sciences exp./
-**
-Mus./(Eco. )
+Mus./(Eco.**)
 
 14
 
@@ -1138,7 +1130,8 @@ OUI
 17 /
 16
 
-A choix
+A
+choix
 
 1
 
@@ -1176,9 +1169,8 @@ Légendes:
 ^
 ^^
 ~
-10)
 
-6
+11)
 
 Math M +
 OS langues anciennes au degré 11 uniquement
@@ -1192,9 +1184,10 @@ Teneur selon A du 25 janvier 2010 (FO 2010 N° 4) avec effet au début de l'ann�
 2010 – 2011 et A du 17 octobre 2012 (FO 2012 N° 42) avec effet au début de l'année
 scolaire 2012 - 2013
 
-410.132.1
+7
 
-GRILLE HORAIRE du LYCEE JEAN–PIAGET11)
+410.132.1
+GRILLE HORAIRE du LYCEE JEAN–PIAGET12)
 
 GROUPES DE BRANCHES
 
@@ -1230,6 +1223,9 @@ OUI
 
 Allemand ou
 Italien
+Anglais ou
+Italien ou
+Grec*
 
 4
 
@@ -1244,23 +1240,18 @@ OUI
 14
 
 4
-3
 
 A
 choix
 
 13
 
-3
-
-Anglais ou
-Italien ou
-Grec*
-
 4
 (5)
 
 LANGUES^
+
+3
 
 MATHEMATIQUES
 
@@ -1327,17 +1318,8 @@ MATURITE
 
 15
 
-SCIENCES
-HUMAINES
-
-TOTAL
-ELEVE
-
 4
 (6)
-
-4
-(5)
 
 2
 
@@ -1466,25 +1448,6 @@ familiale
 4
 (5)
 
-2
-
-Education
-physique
-DISCIPLINES
-CANTONALES
-
-3
-3*
-
-3
-
-6
-
-3
-
-% selon
-choix
-
 1
 
 2
@@ -1493,13 +1456,9 @@ choix
 
 Math M, 3 langue DF italien ou anglais
 
-e
-
 131
 
-e
-
-Math M, 3 langue DF grec*
+Math M, 3e langue DF grec*
 
 130
 
@@ -1507,20 +1466,53 @@ Math M+ ()
 
 +5
 
+e
+
+TOTAL
+ELEVE
+
+3
+
+4
+(5)
+
+2
+
+Education
+physique
+DISCIPLINES
+CANTONALES
+
+3
+
+3*
+
+3
+
+6
+
+SCIENCES
+HUMAINES
+
+3
+
+%
+selon
+choix
+
 Légendes:
 () Math M+
 *
 Grec
-^
-Au degré 11, seul l'allemand est enseigné en tant que deuxième langue (L2) et l'anglais en tant que
+^ Au degré 11, seul l'allemand est enseigné en tant que deuxième langue (L2) et l'anglais en tant que
 troisième langue (L3)
 ^^ Pour le degré 11, la liste des OS est donnée en page 3
 ~ Sauf pour l'option spécifique Sciences expérimentales: 3 heures
 
-11)
+12)
+
+8
 
 Teneur selon A du 25 janvier 2010 (FO 2010 N° 4) avec effet au début de l'année scolaire
 2010 - 2011 et A du 17 octobre 2012 (FO 2012 N° 42) avec effet au début de l'année
 scolaire 2012 - 2013
-
-7
