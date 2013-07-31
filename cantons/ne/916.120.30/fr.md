@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.30"
 title: "Arrêté fixant les degrés limites de la vendange"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/54867/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54869/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10320"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ juin
 
 Arrêté
 fixant les degrés limites de la vendange
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'arrêté concernant les appellations d'origine contrôlée des vins de
@@ -94,7 +98,9 @@ cépages rouges
 55.1° Oe
 58.5° Oe
 
-FO 2008 No 32
+o
+
+FO 2008 N 32
 1)
 RSN 916.120.1
 2)
@@ -119,8 +125,8 @@ Il est interdit de reclasser en mousseux une vendange déclassée.
 
 Art. 3 L'arrêté fixant les degrés limites de la vendange, du 28 juin 20043), est
 abrogé.
-Art. 4 Le Département de l'économie est chargé de l'exécution du présent
-arrêté.
+Art. 44) Le Département du développement territorial et de l'environnement
+est chargé de l'exécution du présent arrêté.
 Art. 5
 
 1
@@ -133,7 +139,12 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 3)
+4)
 
 2
 
 FO 2004 N° 50
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
