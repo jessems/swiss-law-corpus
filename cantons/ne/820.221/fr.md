@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.221"
 title: "Règlement d'exécution de la loi sur les mesures en faveur des invalides"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/56136/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56140/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10571"
 format: "pdf"
 ---
@@ -19,12 +19,10 @@ de la loi sur les mesures en faveur des invalides
 
 Etat au
 er
-1 juillet 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-1)
-
-vu la loi sur les mesures en faveur des invalides, du 11 décembre 1972 ;
+vu la loi sur les mesures en faveur des invalides, du 11 décembre 19721);
 sur la proposition du conseiller d'Etat, chef des départements de Justice et de
 l'Economie publique,
 arrête:
@@ -36,11 +34,9 @@ autant qu'ils aient été désignés et reconnus par le Conseil d'Etat:
 a) les établissements spécialisés pour enfants, adolescents et adultes;
 b) les ateliers d'occupation et centres de réadaptation pour invalides;
 c) les homes et foyers pour invalides, pour autant qu'ils ne soient pas soumis
-3)
-à la loi sur l'aide aux institutions de santé (LAIS), du 25 mars 1996 , ou à la
+à la loi sur l'aide aux institutions de santé (LAIS), du 25 mars 19963), ou à la
 loi sur les établissements spécialisés pour personnes âgées (LESPA), du
-4)
-21 mars 1972 .
+21 mars 19724).
 Principes
 
 Art. 2 Des subventions d'exploitation complémentaires à celles de
@@ -70,11 +66,9 @@ RSN 832.30
 1
 
 820.221
-5)
-
 Reconnaissance
 
-Art. 3 La décision de reconnaissance est rendue par le Conseil d’Etat, sur
+Art. 35) La décision de reconnaissance est rendue par le Conseil d’Etat, sur
 requête de l’établissement, après enquête du service le service des institutions
 pour adultes et mineurs (ci-après: SIAM).
 
@@ -86,31 +80,28 @@ homes pour invalides est fixée:
 a) conformément à la loi et au présent règlement, s'il s'agit de frais de
 construction, d'agrandissement ou de rénovation;
 b) conformément à la loi, au présent règlement et aux directives du
-Département de la santé et des affaires sociales (ci-après: département),
-s'il s'agit de frais d'exploitation.
-7)
+Département de la justice, de la sécurité et de la culture (ci-après: le
+département), s'il s'agit de frais d'exploitation.
 
 Ecoles
 spécialisées
 
-Art. 4a Pour les écoles spécialisées transférées au Département de
-l’éducation, de la culture et des sports, à savoir le Centre pédagogique de
-Malvilliers, le secteur «enfance et adolescence» du Centre régional
-d’apprentissages spécialisés Berne, Jura, Neuchâtel (CERAS) et le secteur
-«enfance et adolescence» de la fondation Les Perce-Neige, l’autorité de
-référence dans le cadre de l’application du présent règlement est l’office de
-l’enseignement spécialisé.
+Art. 4a7) Pour les écoles spécialisées transférées au Département de
+l’éducation et de la famille, à savoir le Centre pédagogique de Malvilliers, le
+secteur «enfance et adolescence» du Centre régional d’apprentissages
+spécialisés Berne, Jura, Neuchâtel (CERAS) et le secteur «enfance et
+adolescence» de la fondation Les Perce-Neige, l’autorité de référence dans le
+cadre de l’application du présent règlement est l’office de l’enseignement
+spécialisé.
 
 Promotion et
 soutien aux
 professions du
 domaine social
 
-Art. 4b8) Le département soutient financièrement, sous forme d'indemnités
-au sens de l'article 3, alinéa 1, lettre a de la loi sur les subventions (LSub), du
-er
-9)
-1 février 1999 , l'organisation neuchâteloise du monde du travail santé-social
+Art. 4b8) Le département soutient financièrement, sous forme d'indemnités au
+sens de l'article 3, alinéa 1, lettre a de la loi sur les subventions (LSub), du 1er
+février 19999), l'organisation neuchâteloise du monde du travail santé-social
 (OrTra santé-social), en vue de promouvoir et de soutenir les professions du
 domaine social
 
@@ -121,28 +112,27 @@ Directeur
 
 Art. 510) 1Le directeur doit posséder la formation, l'expérience et les aptitudes
 nécessaires à la bonne marche de l'établissement. Il doit être muni:
-a) du titre requis par la législation cantonale en matière d'enseignement
-public, si l'établissement dispense à ses pensionnaires un enseignement
-assimilé à l'enseignement qu'ils recevraient dans une école publique;
+a) du titre requis par la législation cantonale en matière d'enseignement public,
+si l'établissement dispense à ses pensionnaires un enseignement assimilé à
+l'enseignement qu'ils recevraient dans une école publique;
 b) du diplôme d'éducateur spécialisé ou du brevet
 l'établissement ne dispense pas ledit enseignement.
+
+5)
 
 d'instituteur,
 
 si
 
-2
-
-En cas de nécessité, le SIAM peut déroger exceptionnellement aux
-dispositions du présent article; il peut subordonner sa décision à
-
-5)
-
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
 er
 et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 6)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N° 61)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88) et A du 15 août 2007 (FO 2007 N°
+61). Dans tout le texte, la désignation du département a été adaptée en application de
+l'article 12 de l'A fixant les attributions et l'organisation des départements et de la
+er
+chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 7)
 Introduit par R du 19 décembre 2007 (RSN 410.131.6; FO 2007 N° 97)
 8)
@@ -158,6 +148,10 @@ et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 2
 
 820.221
+2
+
+En cas de nécessité, le SIAM peut déroger exceptionnellement aux
+dispositions du présent article; il peut subordonner sa décision à
 l'accomplissement de certaines conditions, notamment à la fréquentation de
 cours.
 Enseignants
@@ -169,14 +163,8 @@ législation cantonale en matière d'enseignement public.
 
 Educateurs
 
-Art. 7
-Les personnes chargées de l'éducation des enfants ou des
+Art. 711) 1Les personnes chargées de l'éducation des enfants ou des
 adolescents doivent avoir la formation et les aptitudes nécessaires.
-
-11)
-
-1
-
 2
 
 Sont considérés comme possédant la formation nécessaire:
@@ -189,12 +177,7 @@ socio-professionnel ou d'une formation reconnue équivalente par le SIAM,
 après consultation des organismes paritaires concernés.
 
 B. Des homes pour invalides
-12)
-
-1
-
-Art. 8
-La direction ainsi que le personnel éducatif et d'encadrement
+Art. 812) 1La direction ainsi que le personnel éducatif et d'encadrement
 doivent posséder la formation, l'expérience et les aptitudes nécessaires à la
 bonne marche de tels homes.
 2
@@ -217,12 +200,6 @@ Sont notamment pris en considération:
 formation reconnue;
 – les maîtrises fédérales et les certificats fédéraux de capacité (CFC).
 
-D. Dispositions communes
-Engagement
-a) personnel
-
-Art. 1013)
-
 11)
 
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
@@ -232,24 +209,26 @@ et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
 er
 et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
-13)
-Abrogé par A du 20 février 2006 (FO 2006 N° 15)
 
 3
 
 820.221
-14)
+D. Dispositions communes
+Engagement
+a) personnel
+
+Art. 1013)
 
 b) stagiaires
 
-Art. 11
+Art. 1114)
 
 Secret de fonction
 
 Art. 12 1Il est interdit aux personnes travaillant, à quelque titre que ce soit,
 dans un établissement de divulguer des faits dont elles ont eu connaissance
-dans l'exercice de leurs fonctions et qui doivent rester secrets en raison de
-leur nature, des circonstances ou d'instructions spéciales.
+dans l'exercice de leurs fonctions et qui doivent rester secrets en raison de leur
+nature, des circonstances ou d'instructions spéciales.
 2
 
 Il est également interdit, dans les mêmes limites, de communiquer à un tiers
@@ -299,48 +278,40 @@ d) un rapport d'activité.
 
 Un exemplaire de ces documents doit être adressé au SIAM.
 
+13)
+
+Abrogé par A du 20 février 2006 (FO 2006 N° 15)
+Abrogé par A du 20 février 2006 (FO 2006 N° 15)
+15)
+Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
+er
+et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+14)
+
+4
+
+820.221
 3
 
 La comptabilité doit être tenue régulièrement à jour et adaptée à la nature, à
 l'importance de l'établissement et, pour les ateliers d'occupation, à l'étendue
 des affaires.
 
-14)
-15)
-
-4
-
-Abrogé par A du 20 février 2006 (FO 2006 N° 15)
-Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
-er
-et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
-
-820.221
 B. Etablissements spécialisés pour enfants et adolescents, homes pour
 invalides et centres de réadaptation
 Obligation de
 renseigner
 
-16)
-
-1
-
-Art. 15
-Les établissements ou homes sont tenus de fournir en tout temps
+Art. 1516) 1Les établissements ou homes sont tenus de fournir en tout temps
 au SIAM tous renseignements et tous documents sur leur activité, leur
 personnel et leurs pensionnaires.
 2
 
-Ils doivent informer le SIAM de tout changement apporté à leurs statuts, à
-leur organisation ou à leur activité.
+Ils doivent informer le SIAM de tout changement apporté à leurs statuts, à leur
+organisation ou à leur activité.
 
 C. Ateliers d'occupation
-17)
-
-1
-
-Art. 16
-Le SIAM doit pouvoir, en tout temps, examiner le fonctionnement
+Art. 1617) 1Le SIAM doit pouvoir, en tout temps, examiner le fonctionnement
 des ateliers d'occupation. Sur demande, les directions sont tenues de fournir
 en tout temps renseignements, rapports et dossiers.
 2
@@ -360,28 +331,23 @@ Participation aux frais d'exploitation
 A. Pour les établissements spécialisés pour enfants et adolescents
 Montant
 
-18)
-
-Art. 17
-Les frais d'exploitation pris en charge par l'Etat représentent la
+Art. 1718) Les frais d'exploitation pris en charge par l'Etat représentent la
 différence entre:
 – la part du prix de pension facturée aux parents, subsidiairement à
 l'assistance publique ou à d'autres répondants, fixée en fonction des
-prescriptions de l'Office fédéral des assurances sociales et, pour les
-rentiers AI dès 18 ans, en fonction de leurs ressources par décision du
-SIAM, sur la base des dispositions édictées par le département,
+prescriptions de l'Office fédéral des assurances sociales et, pour les rentiers
+AI dès 18 ans, en fonction de leurs ressources par décision du SIAM, sur la
+base des dispositions édictées par le département,
 et
 – l'excédent de dépenses calculé conformément aux articles 23 à 27 du
 présent règlement, après déduction des subventions de l'assuranceinvalidité à l'exploitation.
 
-B. Pour les centres de réadaptation
-Art. 1819) Les frais d'exploitation pris en charge par l'Etat représentent
-l'excédent de dépenses calculé conformément aux articles 23 à 27 du présent
 16)
 
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
 er
 et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+17)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
 er
 et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
@@ -389,13 +355,13 @@ et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
 er
 et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
-19)
-Teneur selon A du 15 août 2007 (FO 2007 N° 61)
-17)
 
 5
 
 820.221
+B. Pour les centres de réadaptation
+Art. 1819) Les frais d'exploitation pris en charge par l'Etat représentent
+l'excédent de dépenses calculé conformément aux articles 23 à 27 du présent
 règlement, après déduction des subventions de l'assurance-invalidité à
 l'exploitation.
 
@@ -414,19 +380,13 @@ Art. 20 Le subside d'exploitation est versé pour chaque pensionnaire jusqu'à
 l'âge légal AVS au plus tard.
 
 D. Pour les ateliers d'occupation
-21)
-
-Art. 21
-Les frais d'exploitation pris en charge par l'Etat représentent
+Art. 2121) Les frais d'exploitation pris en charge par l'Etat représentent
 l'excédent de dépenses calculé conformément aux articles 23 à 27 du présent
 règlement, après déduction des subventions de l'assurance-invalidité à
 l'exploitation.
 
 E. Dispositions communes
-22)
-
-Art. 22
-Si une personne morale ou une corporation de droit public exploite
+Art. 2222) Si une personne morale ou une corporation de droit public exploite
 plusieurs établissements, la participation de l'Etat fait l'objet d'un calcul spécial
 pour chacun d'eux.
 Charges prises en
@@ -440,13 +400,10 @@ soient couvertes par l'établissement lui-même ou par un fonds qui en dépend.
 Sont notamment pris en considération:
 
 a) les salaires versés au personnel:
-– en totalité, s'ils sont fixés par l'Etat ou en fonction d'une convention
-collective de travail dûment approuvée par lui;
-– jusqu'à concurrence de la rétribution accordée par l'Etat, à qualification
-égales, à son personnel pour les mêmes fonctions, dans les autres cas;
 
-20)
+19)
 
+Teneur selon A du 15 août 2007 (FO 2007 N° 61)
 Teneur selon A du 9 novembre 1994 (FO 1994 N° 88), A du 15 août 2007 (FO 2007 N° 61)
 er
 et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
@@ -458,10 +415,15 @@ Teneur selon A du 15 août 2007 (FO 2007 N° 61)
 Teneur selon A du 3 septembre 1997 (FO 1997 N° 68), A du 15 août 2007 (FO 2007 N° 61)
 er
 et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+20)
 
 6
 
 820.221
+– en totalité, s'ils sont fixés par l'Etat ou en fonction d'une convention
+collective de travail dûment approuvée par lui;
+– jusqu'à concurrence de la rétribution accordée par l'Etat, à qualification
+égales, à son personnel pour les mêmes fonctions, dans les autres cas;
 b) les prestations ordinaires versées à des institutions d'assurance ou de
 prévoyance en faveur du personnel, mais au maximum jusqu'à concurrence
 du 20% des salaires pris en considération; exceptionnellement, le SIAM
@@ -495,22 +457,20 @@ ans par exemple), ou être activés au bilan dans la mesure où ils entraînent
 une plus value des bâtiments;
 j) les frais d'aménagements extérieurs des bâtiments, dans la mesure où ils
 n'ont pas un caractère luxueux;
-k) l'amortissement des véhicules à moteur jusqu'à concurrence de 20% de
-leur prix d'acquisition, déduction faite des subventions fédérales ou
-cantonales éventuelles, des dons et du montant de reprise des anciens
-véhicules.
+k) l'amortissement des véhicules à moteur jusqu'à concurrence de 20% de leur
+prix d'acquisition, déduction faite des subventions fédérales ou cantonales
+éventuelles, des dons et du montant de reprise des anciens véhicules.
 Demeurent réservés les cas spéciaux qui sont négociés avec le SIAM;
 l) l'amortissement des biens mobiliers autres que les véhicules à moteur
 jusqu'à concurrence de 10% de la valeur résiduelle au bilan, sous réserve
 des dispositions prévues à la lettre h, deuxième tiret.
 Pour les ateliers d'occupation à vocation industrielle, cet amortissement
 peut être pris en considération jusqu'à concurrence de 20% de la valeur
-résiduelle au bilan, le SIAM étant toutefois autorisé à déroger à cette norme
-en cas de nécessité;
-
 7
 
 820.221
+résiduelle au bilan, le SIAM étant toutefois autorisé à déroger à cette norme
+en cas de nécessité;
 m) les frais d'acquisition de biens immobiliers autres que les véhicules à
 moteur, dans la mesure où ils n'ont pas entraîné une augmentation de la
 valeur au bilan;
@@ -524,8 +484,8 @@ considération
 
 Art. 24 Ne sont pas pris en considération:
 a) les dépenses occasionnées par la participation de la direction et du
-personnel à des congrès professionnels en Suisse ou à l'étranger, ainsi
-qu'à des manifestations similaires;
+personnel à des congrès professionnels en Suisse ou à l'étranger, ainsi qu'à
+des manifestations similaires;
 b) les sommes versées aux pensionnaires à titre d'argent de poche;
 c) la valeur des cadeaux faits au personnel, aux stagiaires ou à des
 pensionnaires;
@@ -541,12 +501,8 @@ j) les sommes dont est débité le compte d'exploitation pour la constitution de
 fonds de réserve, en dehors des cas prévus à l'article 26 du présent
 règlement.
 
-Recettes prises en Art. 25
+Recettes prises en Art. 25 1En principe, toutes les recettes sont prises en considération, qu'elles
 considération
-
-1
-
-En principe, toutes les recettes sont prises en considération, qu'elles
 soient réalisées par l'établissement lui-même ou par un fonds qui en dépend.
 2
 
@@ -580,10 +536,10 @@ tiers et affectés à des buts déterminés;
 c) le produit des collectes et autres recettes de même nature;
 d) les dons et legs.
 Art. 27 Les charges et recettes des exploitations agricoles annexes ne sont
-prises en considération, dans la mesure prévue aux articles 23 à 26, que si
-ces exploitations servent principalement à l'approvisionnement de
-l'établissement ou si elles revêtent une grande importance pour l'application de
-mesures éducatives ou pédagogiques.
+prises en considération, dans la mesure prévue aux articles 23 à 26, que si ces
+exploitations servent principalement à l'approvisionnement de l'établissement
+ou si elles revêtent une grande importance pour l'application de mesures
+éducatives ou pédagogiques.
 
 TITRE VI
 Procédure
@@ -638,11 +594,11 @@ TITRE VII
 Octroi de subsides en cas de placement dans des établissements
 ou ateliers, homes, sis hors du canton, d'enfants, d'adolescents,
 d'invalides adultes domiciliés dans le canton
-Art. 3129) 1Les placements hors du canton dans un établissement ou un
-home d’enfants, d’adolescents ou d’adultes invalides domiciliés dans le
-canton, ou la fréquentation d’ateliers d’occupation hors du canton par ces
-mêmes personnes sont régis par la convention intercantonale relative aux
-institutions sociales (CIIS), du 13 décembre 2002.
+Art. 3129) 1Les placements hors du canton dans un établissement ou un home
+d’enfants, d’adolescents ou d’adultes invalides domiciliés dans le canton, ou la
+fréquentation d’ateliers d’occupation hors du canton par ces mêmes personnes
+sont régis par la convention intercantonale relative aux institutions sociales
+(CIIS), du 13 décembre 2002.
 2
 
 Dans de tels cas, le subside cantonal est versé conformément aux articles 17
@@ -741,12 +697,7 @@ applicable aux demandes de subventions relatives à l'exercice 1988.
 
 Il abroge le règlement d'exécution de la loi sur les mesures en faveur des
 invalides, du 30 avril 197431).
-32)
-
-1
-
-Art. 37
-Le département est chargé de veiller à l'exécution du présent
+Art. 3732) 1Le département est chargé de veiller à l'exécution du présent
 règlement.
 2
 
