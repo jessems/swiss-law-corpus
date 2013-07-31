@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.125.26"
 title: "Arrêté approuvant l'accord sur l'application de la convention de physiothérapie par le Centre IMC, à La Chaux- de-Fonds"
 lang: "fr"
-version: "1992-10-21"
-source: "https://www.lexfind.ch/tolv/53217/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10007"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ octobre
 Arrêté
 approuvant l'accord sur l'application de la convention
 de physiothérapie par le Centre IMC, à La Chaux-de-Fonds
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 22quater, alinéa 5, de la loi fédérale sur l'assurance maladie
@@ -36,15 +40,21 @@ Article premier L'accord sur l'application de la convention de physiothérapie
 par le Centre IMC, à La Chaux-de-Fonds, conclu le 1er septembre 1992 entre
 la Fédération neuchâteloise des physiothérapeutes, la Fédération
 neuchâteloise des caisses-maladie et ledit Centre, fixant les modalités, le tarif
-et le prix du point à 2 fr. 10 avec effet au 1er juillet 1992, est approuvé.
-Art. 2 Le département de l'Intérieur est chargé de l'application du présent
-arrêté qui sera publié dans la Feuille officielle et inséré au Recueil de la
-législation neuchâteloise.
+et le prix du point à 2 francs et 10 centimes avec effet au 1er juillet 1992, est
+approuvé.
+Art. 23) Le Département des finances et de la santé est chargé de
+l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
+au Recueil de la législation neuchâteloise.
 
 RLN XVI 528
 1)
 RS 832.10
 2)
 RLN VII 1170; actuellement A du 8 avril 1998 (RSN 821.125.21)
+3)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
