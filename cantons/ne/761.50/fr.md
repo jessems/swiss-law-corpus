@@ -3,215 +3,131 @@ jurisdiction: "NE"
 number: "761.50"
 title: "Arrêté concernant les pistes et la pratique du motocross"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/53273/fr"
+version: "2013-08-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/761.50.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10018"
-format: "pdf"
+format: "portal-html"
 ---
 
-761.50
-28
-septembre
-1979
+28 septembre 1979
 
-Arrêté
-concernant les pistes et la pratique du motocross
+Arrêté<br>concernant les pistes et la pratique du motocross
 
-Etat au
-er
-1 janvier 2011
+[^1]
+
+Etat au<br>1<sup>er</sup> août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu les articles 52 et 72 de la loi sur la circulation routière, du 19 décembre
-19581);
-vu les articles 94 et 95 de l'ordonnance sur la circulation routière, du 13
-novembre 19622);
-vu l'article premier de la loi d'introduction des prescriptions fédérales sur la
-circulation routière, du 1er octobre 19683);
-sur la proposition du conseiller d'Etat, chef du département des Travaux
-publics,
+
+vu les articles 52 et 72 de la loi sur la circulation routière, du 19 décembre 1958[^2];
+
+vu les articles 94 et 95 de l'ordonnance sur la circulation routière, du 13 novembre 1962[^3];
+
+vu l'article premier de la loi d'introduction des prescriptions fédérales sur la circulation routière, du 1<sup>er</sup> octobre 1968[^4];
+
+sur la proposition du conseiller d'Etat, chef du département des Travaux publics,
+
 arrête:
 
-Définition
+###### Article premier Définition
 
-Article premier Le motocross consiste à circuler à motocyclette, en circuit,
-sur un terrain accidenté et aménagé, mettant en jeu l'habilité du conducteur.
+Le motocross consiste à circuler à motocyclette, en circuit, sur un terrain accidenté et aménagé, mettant en jeu l'habilité du conducteur.
 
-Piste
+###### Art. 2[^5] Piste
 
-Art. 2
-Une piste de motocross ne peut être aménagée qu'aux endroits
-autorisés par le Département de la gestion du territoire.
+<sup>1</sup> Une piste de motocross ne peut être aménagée qu'aux endroits autorisés par le Département du développement territorial et de l'environnement (ci-après: le département).
 
-4)
+<sup>2</sup> La pratique du motocross est interdite en dehors des pistes autorisées.
 
-1
+###### Art. 3 Autorisation – a) Demande
 
-2
+<sup>1</sup> La demande d'autorisation peut être présentée par un particulier ou par un club sportif, au département, service des automobiles et de la navigation.
 
-La pratique du motocross est interdite en dehors des pistes autorisées.
+<sup>2</sup> Elle doit être accompagnée:
 
-Autorisation
-a) Demande
+- d'une déclaration du propriétaire du terrain, attestant qu'il consent à la création et à l'exploitation de la piste;
+- d'un plan au 1:100 avec indication des numéros d'articles du cadastre.
 
-Art. 35) 1La demande d'autorisation peut être présentée par un particulier ou
-par un club sportif, au Département de la gestion du territoire, service des
-automobiles et de la navigation.
-2
+###### Art. 4 b) Procédure
 
-Elle doit être accompagnée:
+<sup>1</sup> Après réception de la demande d'autorisation, le service des automobiles et de la navigation:
 
-– d'une déclaration du propriétaire du terrain, attestant qu'il consent à la
-création et à l'exploitation de la piste;
-– d'un plan au 1:100 avec indication des numéros d'articles du cadastre.
-b) Procédure
+- requiert les informations complémentaires qui peuvent être utiles à l'examen du projet;
+- procède à une vision des lieux;
+- invite le Conseil communal de la localité où se trouve la piste à donner son préavis, après avoir mis le projet à l'enquête. Le département statue sur les oppositions éventuelles.
 
-Art. 46) 1Après réception de la demande d'autorisation, le service des
-automobiles et de la navigation:
-– requiert les informations complémentaires qui peuvent être utiles à
-l'examen du projet;
-– procède à une vision des lieux;
+<sup>2</sup> Si besoin est, le service des automobiles et de la navigation sollicite la collaboration de la police cantonale.
 
-RLN VII 446
-1)
-RS 741.01
-2)
-RS 741.11
-3)
-RSN 761.10
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-6)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+<sup>3</sup> Lorsque le dossier est complet, le service des automobiles et de la navigation le soumet à la commission administrative pour décision.
 
-1
+###### Art. 5 c) Conditions
 
-761.50
-– invite le Conseil communal de la localité où se trouve la piste à donner son
-préavis, après avoir mis le projet à l'enquête. Le Département de la gestion
-du territoire statue sur les oppositions éventuelles.
-2
+<sup>1</sup> L'autorisation ne peut être accordée que si les conditions suivantes sont satisfaites:
 
-Si besoin est, le service des automobiles et de la navigation sollicite la
-collaboration de la police cantonale.
-3
+- a) les courses ne causent pas un bruit excessif;
+- b) elles ne provoquent pas d'autres nuisances ou de risques de pollution des eaux;
+- c) la piste est entourée d'une clôture empêchant l'accès du terrain au public.
 
-Lorsque le dossier est complet, le service des automobiles et de la navigation
-le soumet à la commission administrative pour décision.
-c) Conditions
+<sup>2</sup> La commission peut subordonner l'autorisation à d'autres conditions qu'elle juge nécessaires.
 
-Art. 5 1L'autorisation ne peut être accordée que si les conditions suivantes
-sont satisfaites:
-a) les courses ne causent pas un bruit excessif;
-b) elles ne provoquent pas d'autres nuisances ou de risques de pollution des
-eaux;
-c) la piste est entourée d'une clôture empêchant l'accès du terrain au public.
-2
+###### Art. 6 d) Durée
 
-La commission peut subordonner l'autorisation à d'autres conditions qu'elle
-juge nécessaires.
-d) Durée
+L'autorisation est annuelle. Sur demande, elle peut être renouvelée d'année en année.
 
-Art. 6 L'autorisation est annuelle. Sur demande, elle peut être renouvelée
-d'année en année.
+###### Art. 7 e) Emolument
 
-e) Emolument
+<sup>1</sup> L'autorisation est soumise au paiement d'un émolument de 50 francs à 200 francs.
 
-Art. 7 L'autorisation est soumise au paiement d'un émolument de 50 francs
-à 200 francs.
+<sup>2</sup> En cas de simple renouvellement, l'émolument ne dépassera pas 50 francs.
 
-1
+###### Art. 8 Piste existante
 
-2
+Toute piste existant au jour d'entrée en vigueur du présent arrêté est soumise à autorisation dans les trois mois.
 
-En cas de simple renouvellement, l'émolument ne dépassera pas 50 francs.
+###### Art. 9 Conducteurs
 
-Piste existante
+<sup>1</sup> Les conducteurs pratiquant le motocross doivent:
 
-Art. 8 Toute piste existant au jour d'entrée en vigueur du présent arrêté est
-soumise à autorisation dans les trois mois.
+- a) être titulaires du permis de conduire de la catégorie A ou A 1;
+- b) être au bénéfice d'une assurance contre les accidents survenus dans l'exercice de ce sport.
 
-Conducteurs
+<sup>2</sup> Les personnes qui ont sollicité l'autorisation d'utiliser une piste sont responsables de contrôler ces deux exigences lorsqu'elles la mettent à disposition de conducteurs.
 
-Art. 9
+###### Art. 10 Motocycles
 
-1
+Les motocycles utilisés pour l'entraînement ou les compétitions ne peuvent pas être utilisés sur la voie publique s'ils ne répondent pas aux prescriptions fédérales.
 
-Les conducteurs pratiquant le motocross doivent:
+###### Art. 11 Manifestations sportives ou entraînement
 
-a) être titulaires du permis de conduire de la catégorie A ou A 1;
-b) être au bénéfice d'une assurance contre les accidents survenus dans
-l'exercice de ce sport.
-2
+Les manifestations sportives ou entraînement de motocross ayant un caractère public sont soumis aux dispositions de la législation fédérale sur la circulation routière (art. 52 LCR).
 
-Les personnes qui ont sollicité l'autorisation d'utiliser une piste sont
-responsables de contrôler ces deux exigences lorsqu'elles la mettent à
-disposition de conducteurs.
-Motocycles
+###### Art. 12 Pénalités
 
-Art. 10 Les motocycles utilisés pour l'entraînement ou les compétitions ne
-peuvent pas être utilisés sur la voie publique s'ils ne répondent pas aux
-prescriptions fédérales.
+<sup>1</sup> Toute contravention au présent arrêté ainsi qu'à ses règlements d'application est punissables d'une amende de 2000 francs au plus, sans préjudice des peines plus sévères que le contrevenant peut encourir en vertu des lois pénales.
 
-Manifestations
-sportives ou
-entraînement
+<sup>2</sup> En cas de récidive, la peine est l'amende ou les arrêts.
 
-Art. 11 Les manifestations sportives ou entraînement de motocross ayant un
-caractère public sont soumis aux dispositions de la législation fédérale sur la
-circulation routière (art. 52 LCR).
+###### Art. 13 Abus
 
-Pénalités
+<sup>1</sup> En cas d'abus, la fermeture d'une piste peut être ordonnée pour une durée limitée ou indéterminée.
 
-Art. 12 Toute contravention au présent arrêté ainsi qu'à ses règlements
-d'application est punissables d'une amende de 2000 francs au plus, sans
+<sup>2</sup> S'il y a récidive, l'utilisation de la piste peut être interdite à titre définitif.
 
-2
+###### Art. 14[^6] Recours
 
-1
+Les décisions prises par la commission peuvent faire l'objet d'un recours au département, puis au Tribunal cantonal, conformément à la loi sur la procédure et la juridiction administratives.
 
-761.50
-préjudice des peines plus sévères que le contrevenant peut encourir en vertu
-des lois pénales.
-2
+###### Art. 15 Entrée en vigueur
 
-En cas de récidive, la peine est l'amende ou les arrêts.
+Le département est chargé de l'application du présent arrêté qui entre immédiatement en vigueur.
 
-Abus
+###### Art. 16 Publication
 
-1
+Le présent arrêté sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Art. 13 En cas d'abus, la fermeture d'une piste peut être ordonnée pour une
-durée limitée ou indéterminée.
-2
-
-S'il y a récidive, l'utilisation de la piste peut être interdite à titre définitif.
-
-Recours
-
-Art. 147) Les décisions prises par la commission peuvent faire l'objet d'un
-recours au Département de la gestion du territoire, puis au Tribunal cantonal,
-conformément à la loi sur la procédure et la juridiction administratives.
-
-Entrée en vigueur
-
-Art. 158) Le Département de la gestion du territoire est chargé de l'application
-du présent arrêté qui entre immédiatement en vigueur.
-
-Publication
-
-Art. 16 Le présent arrêté sera publié dans la Feuille officielle et inséré au
-Recueil de la législation neuchâteloise.
-
-7)
-
-8)
-
-Teneur selon A du 27 juin 1980 (RLN VII 699), A du 24 mai 2006 (FO 2006 N° 39) et A du
-er
-22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-3
+[^1]: RLN VII 446
+[^2]: RS 741.01
+[^3]: RS 741.11
+[^4]: RSN 761.10
+[^5]: Dans tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1<sup>er</sup> août 2013.
+[^6]: Teneur selon A du 27 juin 1980 (RLN VII 699) et A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1<sup>er</sup> janvier 2011
