@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.246.1"
 title: "Arrêté concernant le déploiement du réseau pédagogique neuchâtelois dans les écoles"
 lang: "fr"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/64129/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64130/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12266"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ novembre
 Arrêté
 concernant le déploiement du réseau pédagogique
 neuchâtelois dans les écoles
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret portant octroi d'un crédit d'impulsion de 11.900.000 francs en
@@ -47,14 +51,11 @@ pédagogique neuchâtelois secondaire 2 (ci-après: le réseau RPN2).
 Champ
 d'application
 
-Art. 2 Les établissements concernés par cet arrêté sont:
+Art. 2)5 Les établissements concernés par cet arrêté sont:
 a) Réseau RPN
 – les écoles publiques relevant du service de l'enseignement obligatoire;
 – les écoles spécialisées;
 – les institutions avec classes internes;
-– les entités ayant reçu l'autorisation du Département de l'éducation, de la
-culture et des sports du canton de Neuchâtel (ci-après: le département)
-de se connecter au réseau RPN.
 
 o
 
@@ -67,10 +68,18 @@ RSN 410.10
 RSN 410.131
 4)
 RSN 414.110.01
+5)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 410.246.1
+– les entités ayant reçu l'autorisation du Département de l'éducation et de
+la famille du canton de Neuchâtel (ci-après: le département) de se
+connecter au réseau RPN.
 b) Réseau RPN 2
 – les lycées cantonaux: Lycée Blaise-Cendrars, Lycée Jean-Piaget et
 Lycée Denis-de-Rougemont;
@@ -140,18 +149,17 @@ CHAPITRE 2
 Déploiement du réseau RPN dans les écoles neuchâteloises
 Ecole enfantine
 
+2
+
 Art. 7 Seuls les réseaux filaires (réseau utilisant comme support des câbles
 métalliques ou des fibres optiques) sont autorisés dans les classes des écoles
 enfantines.
 
+410.246.1
 Ecole primaire
 
 Art. 8 1Seuls les réseaux filaires sont autorisés dans les classes des écoles
 primaires.
-
-2
-
-410.246.1
 2
 
 Les espaces partagés peuvent être équipés de réseaux sans fil pour autant
@@ -222,17 +230,16 @@ Entrée en vigueur
 Art. 13 Le présent arrêté entre en vigueur dès sa ratification par le Conseil
 d'Etat.
 
-Exécution
-
-Art. 14 Le Département de l'éducation, de la culture et des sports est chargé
-de l’application du présent arrêté.
-
 3
 
 410.246.1
-Publication
+Exécution
 
-4
+Art. 14 Le département est chargé de l’application du présent arrêté.
+
+Publication
 
 Art. 15 Le présent arrêté sera publié dans la Feuille officielle et inséré au
 Recueil systématique de la législation neuchâteloise.
+
+4
