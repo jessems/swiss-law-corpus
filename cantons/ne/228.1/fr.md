@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "228.1"
 title: "Arrêté concernant l'organisation du registre du commerce"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/55052/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55054/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10359"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'organisation du registre du commerce
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 927 du code des obligations1);
@@ -37,21 +37,8 @@ centralisée pour l'ensemble du canton.
 
 Il est tenu conformément aux dispositions du droit fédéral.
 
-Art. 25) 1Le Département
-surveillance.
-
-de
-
-l’économie
-
-est
-
-l'autorité
-
-cantonale
-
-de
-
+Art. 25) 1Le Département de l’économie et de l'action sociale est l'autorité
+cantonale de surveillance.
 2
 
 Ses décisions peuvent faire l'objet d'un recours au Tribunal cantonal.
@@ -69,7 +56,9 @@ Il en assure la consultation.
 Art. 5 Le préposé au registre du commerce est compétent pour prononcer les
 amendes d'ordre prévues à l'article 943 du code des obligations.
 
-FO 2001996 N° 51
+o
+
+FO 1996 N 51
 1)
 RS 220
 2)
@@ -81,9 +70,12 @@ RSN 152.100
 5)
 er
 o
-Teneur selon A du 1 juillet 1998 (FO 1998 N 50), A du 24 mai 2006 (FO 2006 N° 39) et A
+Teneur selon A du 1 juillet 1998 (FO 1998 N 50) et A du 22 décembre 2010 (FO 2010 N°
 er
-du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+51) avec effet au 1 janvier 2011. La désignation du département a été adaptée en
+application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de
+er
+la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 6)
 er
 Teneur selon A du 28 janvier 2008 (FO 2008 N° 9) avec effet rétroactif au 1 janvier 2008
