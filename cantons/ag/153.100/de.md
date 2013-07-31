@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/3087/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/3089/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Organisation des Regierungsrates und der
 kantonalen Verwaltung (Organisationsgesetz)
-Vom 26. März 1985 (Stand 1. Januar 2013)
+Vom 26. März 1985 (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 94 Abs. 1 der Kantonsverfassung,
@@ -168,6 +168,13 @@ Der Regierungsrat überwacht die Erfüllung solcher Aufgaben mittels Kontrolle d
 Leistungsvereinbarung, mittels Beteiligung oder durch andere geeignete Massnahmen. Er stellt den Rechtsschutz sicher.
 1
 
+§ 9a * Eingehen von Beteiligungen
+Der Regierungsrat beschliesst das Eingehen einer Beteiligung des Kantons an Unternehmungen zur Erfüllung öffentlicher Aufgaben. Finanzzuständigkeiten des
+Grossen Rates sowie spezialgesetzliche Bestimmungen bleiben vorbehalten.
+2
+Der Regierungsrat erlässt Richtlinien zur Steuerung und Kontrolle der Beteiligungen.
+1
+
 § 10
 Internationale und interkantonale Verträge
 Der Regierungsrat handelt die internationalen und interkantonalen Verträge aus
@@ -188,19 +195,6 @@ Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Arch
 
 1
 
-§ 13
-Vollzug und Rechtspflege
-Der Regierungsrat erledigt jene Geschäfte selber, die auf Grund von Verfassung
-und Gesetz oder wegen ihrer Bedeutung nicht nachgeordneten Stellen zugewiesen
-werden können.
-2
-Er überträgt den Departementen durch Verordnung jene Aufgaben, die diese allein
-erfüllen können. Der Weiterzug mittels Verwaltungsbeschwerde bleibt vorbehalten.
-3
-Der Regierungsrat stellt die Befolgung von § 90 Abs. 5 der Kantonsverfassung
-sicher und regelt den Erlass von Richtlinien und Weisungen. *
-1
-
 1)
 2)
 
@@ -210,8 +204,19 @@ Submissionsdekret (SubmD) vom 26. November 1996 (SAR 150.910)
 SAR 150.700
 
 153.100
+§ 13
+Vollzug und Rechtspflege
+1
+Der Regierungsrat erledigt jene Geschäfte selber, die auf Grund von Verfassung
+und Gesetz oder wegen ihrer Bedeutung nicht nachgeordneten Stellen zugewiesen
+werden können.
+2
+Er überträgt den Departementen durch Verordnung jene Aufgaben, die diese allein
+erfüllen können. Der Weiterzug mittels Verwaltungsbeschwerde bleibt vorbehalten.
+3
+Der Regierungsrat stellt die Befolgung von § 90 Abs. 5 der Kantonsverfassung
+sicher und regelt den Erlass von Richtlinien und Weisungen. *
 4
-
 Bearbeitung, Archivierung und Schutz von Akten und Daten der kantonalen Verwaltung erfolgen nach den Vorschriften des Gesetzes über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen (IDAG). *
 
 1.2. Der Regierungsrat als Kollegium
@@ -250,15 +255,17 @@ Um gültig verhandeln zu können, müssen wenigstens drei Mitglieder des Regieru
 Jedes anwesende Mitglied ist zur Stimmabgabe verpflichtet.
 3
 Der Regierungsrat entscheidet mit Stimmenmehrheit.
-4
-Bei Stimmengleichheit zählt die Stimme des Vorsitzenden doppelt.
-5
-Für das Zurückkommen auf einen Beschluss ist die Zustimmung von mindestens
-drei Mitgliedern erforderlich.
 
 5
 
 153.100
+4
+
+Bei Stimmengleichheit zählt die Stimme des Vorsitzenden doppelt.
+Für das Zurückkommen auf einen Beschluss ist die Zustimmung von mindestens
+drei Mitgliedern erforderlich.
+5
+
 § 19
 Ausstand
 1
@@ -298,9 +305,6 @@ Der Rechtsdienst des Regierungsrates wird vom Rechtskonsulenten geleitet und ist
 administrativ der Staatskanzlei unterstellt.
 2
 Der Rechtskonsulent ist der Berater des Regierungsrates in Rechtsfragen. Er bereitet für den Regierungsrat die Beschwerdenerledigung vor und prüft die Regierungsgeschäfte in rechtlicher Hinsicht.
-3
-Der Rechtsdienst instruiert Beschwerden gegen Entscheide der Departemente. *
-
 1)
 
 6
@@ -308,11 +312,16 @@ Der Rechtsdienst instruiert Beschwerden gegen Entscheide der Departemente. *
 SAR 271.200
 
 153.100
+3
+
+Der Rechtsdienst instruiert Beschwerden gegen Entscheide der Departemente. *
+
 § 24
 Weitere Stabsstellen
-1
 Der Regierungsrat kann unter dem Vorbehalt der Budgethoheit des Grossen Rates
 weitere Stabsstellen schaffen; er regelt deren Unterstellung.
+
+1
 
 3. Die Departemente
 § 25 * Gliederung
@@ -353,18 +362,14 @@ seinem Departement.
 
 1
 
-§ 30 * Generalsekretariate
-Die allgemeinen Geschäfte eines Departements werden durch dessen Generalsekretariat geführt.
-
-1
-
 7
 
 153.100
+§ 30 * Generalsekretariate
+1
+Die allgemeinen Geschäfte eines Departements werden durch dessen Generalsekretariat geführt.
 2
-
 Das Generalsekretariat steht unter der Leitung des Generalsekretärs oder der Generalsekretärin, der oder die als Stabschef oder Stabschefin bei der Führung mitwirkt.
-
 § 31 * Vertretung und Kompetenzaufteilung
 Der Vorsteher oder die Vorsteherin des Departements und der Generalsekretär oder
 die Generalsekretärin unterzeichnen die Verfügungen und Entscheide des Departements.
@@ -665,6 +670,7 @@ Inkrafttreten
 24.05.2011
 07.06.2011
 06.12.2011
+05.06.2012
 
 01.07.2011
 01.07.2011
@@ -673,6 +679,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2013
+01.08.2013
 
 12
 
@@ -715,6 +722,7 @@ Element
 § 38 Abs. 1
 § 2a
 § 7 Abs. 1
+§ 9a
 
 Änderung
 eingefügt
@@ -787,6 +795,7 @@ eingefügt
 geändert
 eingefügt
 geändert
+eingefügt
 
 AGS 2011/3-4
 AGS 2011/3-4
@@ -795,6 +804,7 @@ AGS 2011/6-5
 AGS 2011/6-8
 AGS 2011/6-11
 AGS 2012/5-2
+AGS 2013/1-9
 
 153.100
 
@@ -810,6 +820,7 @@ Element
 §7
 § 7 Abs. 1
 §9
+§ 9a
 § 11
 § 12
 § 13 Abs. 3
@@ -850,6 +861,7 @@ Beschluss
 11.01.2005
 06.12.2011
 16.09.1997
+05.06.2012
 11.01.2005
 24.10.2006
 11.01.2005
@@ -877,6 +889,7 @@ Inkrafttreten
 01.08.2005
 01.01.2013
 01.01.1998
+01.08.2013
 01.08.2005
 01.07.2008
 01.08.2005
@@ -904,6 +917,7 @@ eingefügt
 totalrevidiert
 geändert
 totalrevidiert
+eingefügt
 aufgehoben
 totalrevidiert
 geändert
@@ -931,6 +945,7 @@ AGS 2007 S. 174
 AGS 2005 S. 226
 AGS 2012/5-2
 AGS 1997 S. 346
+AGS 2013/1-9
 AGS 2005 S. 226
 AGS 2008 S. 66
 AGS 2005 S. 226
