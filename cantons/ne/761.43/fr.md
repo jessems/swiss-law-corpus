@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.43"
 title: "Arrêté concernant les émoluments perçus par le service cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/56513/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56515/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10648"
 format: "pdf"
 ---
@@ -19,13 +19,14 @@ concernant les émoluments perçus par le service cantonal
 des automobiles et de la navigation
 
 Etat au
-1er janvier 2013
+er
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la circulation routière (LCR), du 19 décembre 1958 1);
+vu la loi fédérale sur la circulation routière (LCR), du 19 décembre 19581);
 vu la loi d'introduction des prescriptions fédérales sur la circulation routière, du
 1er octobre 19682);
-vu la loi fédérale sur la navigation intérieure (LNI), du 3 octobre 1975 3);
+vu la loi fédérale sur la navigation intérieure (LNI), du 3 octobre 19753);
 vu la loi d'introduction de la législation fédérale en matière de navigation
 intérieure, du 14 octobre 19864);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
@@ -51,7 +52,7 @@ de nom
 Examen théorique complémentaire
 - catégories C-C1-D-D1-TPP .............................................
 Examen théorique assisté des catégories
-- toutes catégories, sauf M.................................................
+- toutes catégories, sauf M .................................................
 - M .....................................................................................
 Examen pratique, catégories
 -A
@@ -158,7 +159,7 @@ conducteur handicapé, etc .................................................
 70.à 500.-
 
 Test d'aptitude sur demande du conducteur ou exigé par
-le service (examen spécial)................................................
+le service (examen spécial) ...............................................
 
 180.-
 
@@ -217,7 +218,7 @@ Permis de circulation, toutes catégories, sauf pour
 cyclomoteurs
 - Établissement ..................................................................
 - Duplicata, changement de nom, d'assurance, reprise
-plaques interchangeables, etc .........................................
+plaques interchangeables, etc.........................................
 
 3.2.
 3.3.
@@ -356,7 +357,7 @@ Contrôle ou visa pour authentification de documents
 Attribution de plaques professionnelles
 - Nouveau dossier..............................................................
 - Enquête partielle pour changement de situation et
-demande d'attribution supplémentaire .............................
+demande d'attribution supplémentaire.............................
 Autres expertises, contrôles, enquêtes, renseignements,
 étude de dossier, non mentionnés expressément. Selon
 
@@ -377,14 +378,14 @@ Plaques de contrôle (réfléchissantes)
 
 6.1.
 
-Plaques de contrôle, en prêt, la paire .................................
+Plaques de contrôle, en prêt, la paire.................................
 Les plaques ne sont échangées que par paire, sauf pour
 les véhicules qui ne doivent être munis que d'une seule
 plaque
 
 6.2.
 
-Plaque de contrôle, en prêt, la plaque ................................
+Plaque de contrôle, en prêt, la plaque................................
 
 30.-
 
@@ -403,7 +404,7 @@ Reprise des plaques
 
 6.5.
 
-Prolongation du stockage des plaques, par année .............
+Prolongation du stockage des plaques, par année.............
 
 30.-
 
@@ -901,13 +902,13 @@ Déplacement:
 15.2.
 
 Service de police, remorquage, renflouage, recherches et
-travaux divers, selon matériel engagé, par heure ...............
+travaux divers, selon matériel engagé, par heure...............
 
 150.- à 500.-
 
 15.3.
 
-Personnel, par heure et par homme ...................................
+Personnel, par heure et par homme...................................
 
 180.-
 
@@ -1014,7 +1015,9 @@ législation fédérale, de l'article 16a de la loi sur la taxe des véhicules
 
 8
 
-Teneur selon A du 5 décembre 2011 (FO 2011 n° 49) avec effet au 1er janvier 2012
+er
+
+Teneur selon A du 5 décembre 2011 (FO 2011 n° 49) avec effet au 1 janvier 2012
 
 761.43
 automobiles, des remorques et des bateaux concernant la mise aux enchères
@@ -1064,7 +1067,9 @@ paiement de l'émolument de la prestation.
 
 7)
 
-Teneur selon A du 5 décembre 211 (FO 2011 N° 49) avec effet au 1er janvier 2012
+er
+
+Teneur selon A du 5 décembre 211 (FO 2011 N° 49) avec effet au 1 janvier 2012
 
 9
 
@@ -1075,15 +1080,21 @@ Art. 12 Sont abrogés:
 - l'arrêté concernant les émoluments perçus par le service cantonal des
 automobiles et de la navigation, du 2 avril 20038);
 - toutes autres dispositions contraires.
-Art. 13 Le Département de la gestion du territoire est chargé de l'application
-du présent arrêté qui entre en vigueur le 1 er septembre 2010.
+Art. 139) Le Département du développement territorial et de l'environnement
+est chargé de l'application du présent arrêté qui entre en vigueur le 1er
+septembre 2010.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
 8)
+9)
 
 10
 
 FO 2003 N° 28
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
