@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.1"
 title: "Arrêté concernant la réorganisation et la gestion des achats effectués par les unités de l’administration cantonale et les entités autonomes"
 lang: "fr"
-version: "2012-04-04"
-source: "https://www.lexfind.ch/tolv/64039/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64040/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12241"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ effectués par les unités de l’administration cantonale et
 les entités autonomes (arrêté sur les achats)
 
 Etat au
-4 avril 2012
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -53,8 +54,8 @@ Art. 32) 1Il est créé une commission de la coordination des achats (ci-après 
 commission).
 2
 
-La commission est présidée par la cheffe ou le chef du Département de la
-justice, de la sécurité et des finances.
+La commission est présidée par la cheffe ou le chef du Département des
+finances et de la santé.
 3
 
 Elle est composée:
@@ -63,10 +64,6 @@ a) de la cheffe ou du chef de l'office d'organisation;
 b) de la cheffe ou du chef du service d'achat, de logistique et des imprimés;
 c) de la cheffe ou du chef du service financier;
 d) de la coordinatrice ou du coordinateur des achats.
-4
-
-A la demande de la présidente ou du président, d’autres personnes peuvent
-être conviées, en fonction des besoins, à participer à cette commission.
 
 o
 
@@ -74,11 +71,19 @@ FO 2010 N 11
 1)
 RSN 152.100
 2)
-Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
+Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat. La désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+er
+31), avec effet au 1 août 2013.
 
 1
 
 152.100.1
+4
+
+A la demande de la présidente ou du président, d’autres personnes peuvent
+être conviées, en fonction des besoins, à participer à cette commission.
 5
 
 Le service d'achat, de logistique et des imprimés assume le secrétariat de la
@@ -152,8 +157,6 @@ Objectifs
 Art. 8 Les objectifs principaux à atteindre sont:
 a) assurer la transparence des achats;
 b) respecter la législation sur les marchés publics;
-c) baisser les coûts d'achats en préservant une qualité de service;
-d) privilégier les fournisseurs orientés sur le développement durable.
 3)
 4)
 
@@ -163,6 +166,8 @@ Teneur selon A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
 Introduit par A du 4 avril 2012 (FO 2012 N° 15) avec effet immédiat
 
 152.100.1
+c) baisser les coûts d'achats en préservant une qualité de service;
+d) privilégier les fournisseurs orientés sur le développement durable.
 Règles de gestion
 
 Art. 95) Le service d'achat, de logistique et des imprimés fixe dans une
