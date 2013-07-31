@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.012.1"
 title: "Arrêté désignant l'autorité compétente en matière de crédit à la consommation"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56742/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226297/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10748"
 format: "pdf"
 ---
@@ -15,11 +15,11 @@ janvier
 2004
 
 Arrêté
-désignant l'autorité compétente
-en matière de crédit à la consommation
+désignant l'autorité compétente en matière de crédit à la
+consommation
 
 Etat au
-24 mai 2006
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le crédit à la consommation (LCC), du 23 mars 20011);
@@ -34,21 +34,21 @@ arrête:
 Autorisation
 
 Article premier 1L'octroi de crédits à la consommation et le courtage en
-crédit sont soumis à l'autorisation du service du commerce et des patentes
-(SCCP), conformément à la législation fédérale.
+crédit sont soumis à l'autorisation du service de la consommation et des
+affaires vétérinaires4), conformément à la législation fédérale.
 2
 
 Il est chargé de son application.
 
 Exécution
 
-Art. 24) Le Département de l'économie est chargé de l'exécution du présent
-arrêté.
+Art. 25) Le Département du développement territorial et de l'environnement
+est chargé de l'exécution du présent arrêté.
 
 Abrogation
 
 Art. 3 Les articles 12 à 12c du règlement d'exécution de la loi sur la police du
-commerce, du 4 novembre 19925), sont abrogés.
+commerce, du 4 novembre 19926), sont abrogés.
 
 Entrée en vigueur
 et publication
@@ -65,15 +65,13 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 FO 2004 No 2
-1)
-RS 221.214.1
-2)
-RS 221.214.11
-3)
-RSN 152.100
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-5)
-RSN 941.010
+1) RS 221.214.1
+2) RS 221.214.11
+3) RSN 152.100
+4) Anciennement service du commerce et des patentes
+5) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
+6) RSN 941.010
 
 1
