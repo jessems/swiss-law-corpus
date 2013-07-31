@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.111"
 title: "Vollzugsverordnung zur Personal- und Besoldungsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/83028/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/83030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16814"
 format: "pdf"
 ---
@@ -60,12 +60,11 @@ II. Organisation
 
 Anstellungsbehörde
 
+1
 Anstellungsbehörde sind:
 a) der Regierungsrat bei Führungskräften I und II gemäss Einreihungsplan;
 
-1
-
-SRSZ 1.2.2013
+SRSZ 1.2.2014
 
 1
 
@@ -132,6 +131,7 @@ e) die Beförderungen, die nicht dem Regierungsrat vorbehalten sind.
 
 Finanzdepartement
 
+1
 Das Finanzdepartement bearbeitet die allgemeinen Personalfragen des Kantons.
 2
 Seine Aufgaben sind insbesondere:
@@ -139,7 +139,6 @@ a) die Entwicklung von personalpolitischen Grundsätzen;
 b) die Vorbereitung der Gesetzgebung im Personalbereich;
 c) die Vorbereitung von personalrechtlichen Erlassen und Weisungen des Regierungsrates;
 d) die Zusammenarbeit mit den Personalorganisationen der Verwaltung.
-1
 
 §8
 
@@ -174,7 +173,6 @@ sind.
 
 b) Mitberichte
 
-1
 Das Personalamt wirkt auf einen rechtsgleichen Vollzug der Personalvorschriften hin.
 2
 Die Anstellungsbehörden holen vor folgenden personalrechtlichen Entscheiden
@@ -182,8 +180,9 @@ den Mitbericht des Personalamtes ein:
 a) Schaffung neuer Stellen;
 b) Begründung, Änderung und Beendigung von Arbeitsverhältnissen;
 c) Erst- und Neueinreihung in den Lohnklassen und Beförderung in den Lohnstufen und Bandbreitenbereichen;
+1
 
-SRSZ 1.2.2013
+SRSZ 1.2.2014
 
 3
 
@@ -232,6 +231,7 @@ Der Regierungsrat regelt die Einzelheiten.
 
 Wahl der persönlichen Arbeitszeit
 
+1
 Die Mitarbeiterinnen und Mitarbeiter wählen ihre Arbeitszeit im Rahmen der
 allgemeinen täglichen Arbeitszeit.
 2
@@ -239,7 +239,6 @@ Die Wahlfreiheit wird durch folgende Bestimmungen eingeschränkt:
 a) die Arbeitszeit muss die gesamte Blockzeit umfassen;
 b) die Mittagspause beträgt mindestens 30 Minuten;
 c) betriebsnotwendige Regelungen bleiben vorbehalten.
-1
 
 § 14
 
@@ -259,6 +258,7 @@ Nachmittag des 31. Dezembers.
 
 Unregelmässige Arbeitszeit
 
+1
 Für Mitarbeiterinnen und Mitarbeiter, die aus dienstlichen Gründen unregelmässige Arbeitszeit zu leisten haben, gelten die §§ 12 bis 14 nicht.
 2
 Die persönliche Arbeitszeit dieser Mitarbeiterinnen und Mitarbeiter richtet sich
@@ -266,7 +266,6 @@ nach den Einsatzplänen. Sie haben Anspruch auf regelmässige Freitage, insbeson
 3
 Die jährliche Soll-Arbeitszeit ist auch für die Mitarbeiterinnen und Mitarbeiter
 mit unregelmässiger Arbeitszeit massgebend.
-1
 
 § 16
 
@@ -284,6 +283,7 @@ den ihrem Beschäftigungsgrad entsprechenden Teil der jährlichen SollArbeitszei
 Überstunden
 a) Grundsätze
 
+1
 Als Überstunden zählt die Arbeitszeit, die auf schriftliche Anordnung der oder
 des Vorgesetzten über die persönliche Arbeitsverpflichtung hinaus geleistet wird.
 2
@@ -291,7 +291,6 @@ Die Überstunden sind durch Freizeit im gleichen Ausmass auszugleichen,
 sobald es aus betrieblichen Gründen möglich ist.
 3
 Ist eine Kompensation innerhalb eines Jahres aus betrieblichen Gründen ausgeschlossen, entscheidet die Departementsvorsteherin oder der Departementsvorsteher über einen späteren Ausgleich oder über die Vergütung. Bei den Gerichten entscheidet darüber die Gerichtspräsidentin oder der Gerichtspräsident.
-1
 
 § 18
 
@@ -304,7 +303,7 @@ Lohnklassen 23 bis 29 eingereiht sind, haben einen Kompensations- oder Vergütun
 Arbeitszeitkontrolle
 
 Der Regierungsrat erteilt Weisung über die Arbeitszeitkontrolle.
-SRSZ 1.2.2013
+SRSZ 1.2.2014
 
 5
 
@@ -372,7 +371,6 @@ Regierungsrat den Anspruch kürzen.
 e) Unfallversicherung
 
 Die Mitarbeiterinnen und Mitarbeiter werden nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG) 3 gegen Berufs- und Nichtberufsunfälle und gegen Berufskrankheiten versichert.
-
 1
 
 6
@@ -433,12 +431,11 @@ Ferienanspruchs im nächsten Kalenderjahr.
 
 b) nicht bezogene Ferien
 
+1
 Ein Ferienanspruch bis zu fünf Arbeitstagen darf auf das folgende Kalenderjahr
 übertragen werden. Weiter gehende Übertragungen sind nur aus wichtigen Gründen und mit Bewilligung der Departementsvorsteherin oder des Departementsvorstehers zulässig. Bei den Gerichten entscheidet darüber die Gerichtspräsidentin oder der Gerichtspräsident.
 
-1
-
-SRSZ 1.2.2013
+SRSZ 1.2.2014
 
 7
 
@@ -480,6 +477,7 @@ Bei unbesoldetem Urlaub entfällt der Besoldungsanspruch während des Urlaubs.
 
 Kurzurlaub
 
+1
 In folgenden Fällen wird den Mitarbeiterinnen und Mitarbeitern ein besoldeter
 Kurzurlaub gewährt:
 a) Eigene Trauung oder Eintragung der Partnerschaft
@@ -504,7 +502,6 @@ für höchstens 3 Tage einen besoldeten Kurzurlaub bewilligen.
 In besonderen Fällen, namentlich bei Naturereignissen, kann der Regierungsrat
 einem bestimmten Personenkreis für die erforderliche Dauer einen Kurzurlaub
 bewilligen.
-1
 
 8
 
@@ -572,18 +569,17 @@ Die Mitarbeiterin hat nach der Niederkunft Anspruch auf einen Mutterschaftsurlau
 80 % der Besoldung.
 1
 
-SRSZ 1.2.2013
+SRSZ 1.2.2014
 
 9
 
 145.111
+2
 Dauert das Arbeitsverhältnis zum Zeitpunkt der Niederkunft schon mindestens
 zwei Jahre, hat die Mitarbeiterin Anspruch auf einen Mutterschaftsurlaub von 16
 Wochen, wobei mindestens 14 Wochen nach der Niederkunft bezogen werden
 müssen. Die Mitarbeiterin hat während des Mutterschaftsurlaubs Anspruch auf
 100% der Besoldung.
-
-2
 
 § 38
 
@@ -598,6 +594,7 @@ Für die Bewilligung ist die Anstellungsbehörde zuständig.
 
 Erwerbsersatz
 
+1
 Der Erwerbsersatz während eines besoldeten Urlaubs und für Dienstleistungen
 im Sinne von § 33 an arbeitsfreien Tagen fällt dem Kanton zu. Verdienen die
 Mitarbeiterinnen und Mitarbeiter beim Kanton nur einen Teil ihres Erwerbseinkommens, hat der Kanton einen anteilmässigen Anspruch auf den Erwerbsersatz.
@@ -605,7 +602,6 @@ Mitarbeiterinnen und Mitarbeiter beim Kanton nur einen Teil ihres Erwerbseinkomm
 Der Erwerbsersatz während eines unbesoldeten Urlaubs verbleibt den Mitarbeiterinnen und Mitarbeitern.
 3
 Die Mitarbeiterinnen und Mitarbeiter haben die Meldekarte für den Erwerbsersatz unverzüglich dem Personalamt einzureichen.
-1
 
 VI. Aus- und Weiterbildung
 § 40
@@ -637,10 +633,9 @@ werden. Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf Auslagenund Spes
 
 c) Externe Aus- oder Weiterbildung
 
+1
 Die Mitarbeiterinnen und Mitarbeiter können für Kurse oder Lehrgänge, die
 nicht durch den Kanton selber oder in Zusammenarbeit mit anderen Kantonen
-
-1
 
 10
 
@@ -702,7 +697,7 @@ Besteht die Nebenbeschäftigung in der Ausübung eines öffentlichen Amtes,
 kann die Mitarbeiterin oder der Mitarbeiter pro Kalenderjahr höchstens 15 Arbeitstage als besoldeten Urlaub beanspruchen.
 1
 
-SRSZ 1.2.2013
+SRSZ 1.2.2014
 
 11
 
@@ -844,7 +839,7 @@ Gesetz über die Familienzulagen 5 überein. Der Anspruch, der Unterhaltsbeiträ
 voraussetzt, entsteht nur, wenn diese insgesamt mindestens Fr. 6000.-- pro
 Kalenderjahr betragen.
 
-SRSZ 1.2.2013
+SRSZ 1.2.2014
 
 13
 
@@ -968,7 +963,7 @@ Die Vergütung für den Pikettdienst wird für die Personalgruppen mit unregelm�
 Verbesserungsvorschläge
 
 Trägt der Vorschlag eines Mitarbeiters oder einer Mitarbeiterin zu einer wesentlichen Verbesserung der Organisation oder des Arbeitsablaufs bei, kann der Regierungsrat ihm oder ihr eine angemessene Vergütung zusprechen.
-SRSZ 1.2.2013
+SRSZ 1.2.2014
 
 15
 
@@ -1002,13 +997,13 @@ Mitarbeiterinnen und Mitarbeiter, die während mindestens der halben Normalarbei
 
 b) Verwendung von Privatfahrzeugen
 
+1
 Ist die Benützung der öffentlichen Verkehrsmittel für eine Dienstfahrt im Einzelfall nicht möglich oder unwirtschaftlich, können die Mitarbeiterinnen und
 Mitarbeiter ein Privatfahrzeug verwenden.
 2
 Für die regelmässige Benützung eines Privatfahrzeuges für Dienstfahrten ist
 eine Bewilligung der Departementsvorsteherin oder des Departementsvorstehers
 erforderlich. Sie wird erteilt, wenn die Aufgabenerfüllung die regelmässige Benützung des Privatfahrzeuges bedingt.
-1
 
 § 70
 
@@ -1083,7 +1078,7 @@ Bei der Festsetzung der Höhe der Büroentschädigung sind die zeitliche Dauer
 und Häufigkeit der Benützung des privaten Arbeitsraumes und die Nachteile zu
 berücksichtigen, die durch den Publikumsverkehr in der eigenen Wohnung entstehen.
 
-SRSZ 1.2.2013
+SRSZ 1.2.2014
 
 17
 
@@ -1112,8 +1107,8 @@ Berufsschulen vom 4. Juli 2000: 8
 Stellenplan
 In Bezug auf den Stellenplan gelten die Bestimmungen der Personal- und Besoldungsverordnung und der Vollzugsverordnung über die Personal- und Besoldungsverordnung.
 Abs. 2 wird aufgehoben.
-§5
 Anstellungsbehörde
+§5
 In den Berufsfachschulen richtet sich die Zuständigkeit zur Anstellung nach
 der Verordnung über Berufsbildung, Berufsberatung und Weiterbildung. 9
 2
@@ -1145,6 +1140,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft. 12
 Sie wird zusammen mit dem Einreihungsplan im Anhang im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
+
 1
 2
 
@@ -1159,7 +1155,7 @@ K11
 
 Technik und Handwerk
 
-Erziehung und Soziales
+Bildung und Soziales
 
 Gerichte, Justiz und
 Polizei
@@ -1196,6 +1192,8 @@ Führungskraft I
 
 Führungskraft I
 
+Rektor
+
 Richter
 Führungskraft I
 
@@ -1218,9 +1216,8 @@ Führungskraft II
 
 Führungskraft II
 
-Rektor
-
-Führungskraft II
+Rektor, Schulleitungsmit- Führungskraft II
+glieder
 
 K05
 
@@ -1228,9 +1225,8 @@ Führungskraft II
 
 Führungskraft II
 
-Rektor
-
-Führungskraft II
+Rektor, Schulleitungsmit- Führungskraft II
+glieder
 
 K04
 
@@ -1271,7 +1267,7 @@ Führungskraft III
 
 Führungskraft III
 
-SRSZ 1.2.2013
+SRSZ 1.2.2014
 
 19
 
@@ -1322,6 +1318,8 @@ Chefrevisor
 
 Techn. Fachspezialist
 
+Hochschuldozent
+
 Staatsanwalt
 
 24
@@ -1333,6 +1331,8 @@ Sachbearbeiter
 Techn. Spezialist
 Wissenschaftlicher
 Sachbearbeiter
+
+Hochschuldozent
 
 Staatsanwalt
 Gerichtsschreiber
@@ -1346,6 +1346,8 @@ Sachbearbeiter
 Techn. Spezialist
 Wissenschaftlicher
 Sachbearbeiter
+
+Hochschuldozent
 
 Staatsanwalt
 Gerichtsschreiber
@@ -1364,6 +1366,10 @@ Techn. Spezialist
 Mittelschullehrer
 Psychologe
 Schulinspektor
+Hochschuldozent
+
+Staatsanwalt
+Gerichtsschreiber
 
 21
 
@@ -1381,6 +1387,7 @@ Berufsschullehrer/Berater
 Psychologe
 Schulinspektor
 Internatserzieher
+Hochschuldozent
 
 20
 
@@ -1400,6 +1407,8 @@ Berufsschullehrer/Berater
 Psychologe
 Schulinspektor
 Internatserzieher
+Hochschuldozent
+Lehrassistent
 
 19
 
@@ -1415,7 +1424,18 @@ Sachbearbeiter I
 Berufsschullehrer/Berater
 Schulinspektor
 Berufsberater
+Lehrassistent
+Wissenschaftlicher
+Mitarbeiter I
 
+20
+
+Bildung und Soziales
+
+Gerichte, Justiz und
+Polizei
+
+145.111
 18
 
 Ressortleiter
@@ -1432,18 +1452,10 @@ Ressortleiter
 Berufsschullehrer/Berater Polizei-Sachbearbeiter I
 Berufsberater
 Therapeut
+Lehrassistent
+Wissenschaftlicher
+Mitarbeiter I
 
-20
-
-Erziehung und Soziales
-
-Gerichte, Justiz und
-Polizei
-
-Staatsanwalt
-Gerichtsschreiber
-
-145.111
 17
 
 Ressortleiter
@@ -1462,6 +1474,9 @@ Ressortleiter
 Berufsschullehrer/Berater Polizei-Sachbearbeiter I
 Therapeut
 Sozialarbeiter
+Lehrassistent
+Wissenschaftlicher
+Mitarbeiter I
 
 16
 
@@ -1482,6 +1497,8 @@ Ressortleiter
 Berufsschullehrer/Berater Polizei-Sachbearbeiter I
 Therapeut
 Sozialarbeiter
+Wissenschaftlicher
+Mitarbeiter II
 
 15
 
@@ -1503,6 +1520,8 @@ Berufsschullehrer/Berater Ressortleiter
 Therapeut
 Polizei-Sachbearbeiter I
 Sozialarbeiter
+Wissenschaftlicher
+Mitarbeiter II
 
 14
 
@@ -1512,12 +1531,16 @@ Einschätzer II
 Rechnungsführer II
 
 Ressortleiter
-Sozialarbeiter
-Techn. Sachbearbeiter III Gesundheitsschwester
+Techn. Sachbearbeiter III
 Laborant I
 Spezialhandwerker
 Revierförster
 Küchenchef
+
+Sozialarbeiter
+Gesundheitsschwester
+Wissenschaftlicher
+Mitarbeiter II
 
 Gruppenleiter
 Polizei-Sachbearbeiter II
@@ -1530,11 +1553,15 @@ Einschätzer II
 Rechnungsführer II
 
 Gruppenleiter
-Sozialarbeiter
-Techn. Sachbearbeiter III Gesundheitsschwester
+Techn. Sachbearbeiter III
 Laborant I
 Spezialhandwerker
 Küchenchef
+
+Sozialarbeiter
+Gesundheitsschwester
+Wissenschaftlicher
+Mitarbeiter II
 
 Gruppenleiter
 Polizei-Sachbearbeiter II
@@ -1547,7 +1574,8 @@ Einschätzungs-Assistent
 RechnungsführerAssistent
 
 Gruppenleiter
-Techn. Sachbearbeiter III
+Wissenschaftlicher
+Techn. Sachbearbeiter III Mitarbeiter III
 Laborant II
 Handwerker
 StrassenunterhaltsVorarbeiter
@@ -1556,8 +1584,14 @@ Küchenchef
 Hauswirtschaftl. Betriebsleiter
 Haus-/Anlagewart
 
+SRSZ 1.2.2014
+
 Gruppenleiter
 Polizei-Sachbearbeiter II
+
+21
+
+145.111
 
 11
 
@@ -1567,7 +1601,9 @@ Einschätzungs-Assistent
 RechnungsführerAssistent
 
 Gruppenleiter
+Wissenschaftlicher
 Techn. Angestellter
+Mitarbeiter III
 Laborant II
 Handwerker
 StrassenunterhaltsVorarbeiter
@@ -1579,22 +1615,15 @@ Haus-/Anlagewart
 Gruppenleiter
 Polizei-Sachbearbeiter II
 
-SRSZ 1.2.2013
-
-21
-
-145.111
-10
-
-22
-
 Gruppenleiter
 Verwaltungsangestellter
 Einschätzungs-Assistent
 RechnungsführerAssistent
 
 Gruppenleiter
+Wissenschaftlicher
 Techn. Angestellter
+Mitarbeiter III
 Laborant II
 Handwerker
 StrassenunterhaltsVorarbeiter
@@ -1604,6 +1633,8 @@ Wildhüter
 Hauswirtschaftl. Betriebsleiter
 Haus-/Anlagewart
 Equipenchef
+
+Polizei-Anwärter
 
 9
 
@@ -1644,6 +1675,15 @@ Forst-/Landwirtschaftl.
 Angestellter
 Hauswirtschaftl. Angestellter
 
+10
+
+22
+
+Wissenschaftlicher
+Mitarbeiter III
+
+145.111
+
 6
 
 Büro-Angestellter
@@ -1666,9 +1706,6 @@ Forst-/Landwirtschaftl.
 Gehilfe
 Hauswirtschaftl. Angestellter
 
-Polizei-Anwärter
-
-145.111
 4
 
 Bürohilfe
@@ -1714,8 +1751,7 @@ Gehilfe
 Hauswirtschaftl. Gehilfe
 
 1
-GS 21-155 mit Änderungen vom 19. Februar 2008 (GS 22-1), vom 26. Mai 2010 (GS 22-104)
-und vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69d).
+GS 21-155 mit Änderungen vom 19. Februar 2008 (GS 22-1), vom 26. Mai 2010 (GS 22104), vom 22. August 2012 (Personalreglement der Pädagogischen Hochschule Schwyz, GS 2353a) und vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69d).
 2
 SRSZ 145.110.
 3
@@ -1730,21 +1766,26 @@ GS 19-624.
 GS 18-175.
 8
 SRSZ 145.112; GS 19-624.
+
+SRSZ 1.2.2014
+
+23
+
+145.111
 9
+
 SRSZ 622.110.
-10
 SRSZ 614.211; GS 21-76.
 11
 SRSZ 582.312; GS 19-270.
 12
 Abl 2007 2387. Änderungen vom 19. Februar 2008 sind am 1. Januar 2008, vom 26. Mai
-2010 am 1. Januar 2011 (Abl 2010 1222) und vom 26. März 2013 am 1. Januar 2013 (Abl
-2013 812) in Kraft getreten.
+2010 am 1. Januar 2011 (Abl 2010 1222), vom 26. März 2013 am 1. Januar 2013 (Abl 2013
+812) und vom 22. August 2012 am 1. August 2013 (Abl 2012 2123) in Kraft getreten.
 13
-Fassung vom 26. Mai 2010.
+Fassung vom 26. März 2013.
 14
-Fassung vom 26. Mai 2010.
+Fassung vom 26. März 2013.
+10
 
-SRSZ 1.2.2013
-
-23
+24
