@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "843.101"
 title: "Règlement d'exécution du décret concernant l'encouragement à la transformation et à la modernisation de logements anciens"
 lang: "fr"
-version: "1978-05-12"
-source: "https://www.lexfind.ch/tolv/61952/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/225955/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11708"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Règlement d'exécution
 du décret concernant l'encouragement
 à la transformation et à la modernisation
 de logements anciens
+
+Etat au
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret concernant l'encouragement à la transformation et à la
@@ -64,8 +67,7 @@ c) descriptif des travaux;
 d) devis détaillé avec récapitulation;
 
 RLN VI 430
-1)
-RSN 843.10
+1) RSN 843.10
 
 1
 
@@ -98,7 +100,7 @@ information écrite au requérant.
 Commission
 consultative
 
-Art. 5 1La commission se réunit sur convocation du président ou du viceprésident. Elle examine les dossiers qui lui soumet l'Intendance et peut
+Art. 52) 1La commission se réunit sur convocation du président ou du viceprésident. Elle examine les dossiers qui lui soumet l'Intendance et peut
 demander tout complément qu'elle juge utile.
 2
 
@@ -108,11 +110,11 @@ départage.
 3
 
 Après examen du dossier de chaque demande, la commission arrête la
-proposition destinée au chef du département des Travaux publics.
+proposition destinée au chef du Département des finances et de la santé (ciaprès: le département)
 Décision
 
-Art. 6 1Le dossier et la proposition de la commission sont aussitôt transmis
-au chef du département des Travaux publics.
+Art. 6 1Le dossier et la proposition de la commission sont aussitôt transmis au
+chef du département.
 2
 
 Sa décision est communiquée au requérant. En cas de refus, elle est motivée
@@ -134,22 +136,24 @@ neuchâteloise pour des immeubles locatifs.
 
 L'intérêt est pris en charge dès que les travaux sont terminés.
 
+2)
+
+2
+
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
+
+843.101
 Modalités de
 paiement
 
-Art. 82) 1La part d'intérêts pris en charge par les pouvoirs publics est versée
+Art. 83) 1La part d'intérêts pris en charge par les pouvoirs publics est versée
 par semestre ou par année au propriétaire de l'immeuble.
 2
 
 Elle est calculée sur la base du taux fixé par la banque.
 
-2)
-
-2
-
-Teneur selon A du 12 mai 1978
-
-843.101
 3
 
 A cet effet, l'intendance des bâtiments donne les instructions au service
@@ -157,8 +161,8 @@ financier de l'Etat pour le paiement des parts d'intérêts.
 Surveillance
 
 Art. 9 1Les loyers des logements transformés sont soumis à la surveillance
-du département des Travaux publics jusqu'à extinction du prêt qui devra être
-entièrement amorti au plus tard après 25 ans.
+du département jusqu'à extinction du prêt qui devra être entièrement amorti au
+plus tard après 25 ans.
 2
 
 Les loyers ne peuvent pas être augmentés sans autorisation du département.
@@ -168,21 +172,22 @@ Renonciation
 Art. 10 Si un propriétaire renonce à l'aide accordée par les pouvoirs publics,
 la procédure prévue par la législation instituant des mesures contre les abus
 dans le secteur locatif est applicable.
-Art. 10a3) Le présent règlement est également applicable à la deuxième
+Art. 10a4) Le présent règlement est également applicable à la deuxième
 action prévue par le décret concernant l'encouragement à la transformation et
-à la modernisation de logements anciens, du 17 octobre 19774).
+à la modernisation de logements anciens, du 17 octobre 19775).
 
 Exécution et
 publication
 
-Art. 11 Le département des Travaux publics est chargé de l'application du
-présent règlement qui entre immédiatement en vigueur; il fera l'objet d'un avis
-dans la Feuille officielle et sera inséré au Recueil de la législation
-neuchâteloise.
+Art. 11 Le département est chargé de l'application du présent règlement qui
+entre immédiatement en vigueur; il fera l'objet d'un avis dans la Feuille officielle
+et sera inséré au Recueil de la législation neuchâteloise.
 
 3)
 4)
+5)
 
+Teneur selon A du 12 mai 1978
 Introduit par A du 12 mai 1978
 RSN 843.11
 
