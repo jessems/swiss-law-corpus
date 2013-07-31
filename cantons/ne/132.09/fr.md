@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.09"
 title: "Arrêté d'application de la législation fédérale sur l'asile"
 lang: "fr"
-version: "2012-02-15"
-source: "https://www.lexfind.ch/tolv/62746/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62748/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11885"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Arrêté
 d'application de la législation fédérale sur l'asile (ALAsi)
 
 Etat au
-15 février 2012
+er
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 12 de la Constitution fédérale1), du 18 avril 1999;
@@ -99,8 +100,8 @@ CHAPITRE 3
 Autorités et organes d'exécution
 Département
 
-Art. 5 1Le département de l'économie (ci-après: le département) est chargé
-de l'exécution du présent arrêté.
+Art. 58) 1Le Département de l'économie et de l'action sociale (ci-après: le
+département) est chargé de l'exécution du présent arrêté.
 2
 
 Il est notamment compétent pour:
@@ -136,11 +137,17 @@ d'une admission provisoire (permis F);
 g) gérer, dans les limites du présent arrêté, la provision résultant de l'excédent
 éventuel de recettes lié aux forfaits versés par la Confédération dans le
 domaine de l'asile;
-h) conclure des contrats de prestations avec l'Office fédéral des migrations.
+8)
 
 2
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013
+
 132.09
+h) conclure des contrats de prestations avec l'Office fédéral des migrations.
 Service
 
 Art. 6 Le service des migrations (ci-après: le service) est chargé notamment:
@@ -196,14 +203,14 @@ Art. 8 Après leur attribution au canton de Neuchâtel et dès leur sortie du
 centre fédéral d'enregistrement et de procédure, les titulaires de permis N, F
 ou S se présentent personnellement au service.
 
+3
+
+132.09
 Permis
 
 Art. 9 Le service établit les permis N, F ou S sous forme de livret et les remet
 à leurs titulaires.
 
-3
-
-132.09
 Données
 biométriques
 manquantes
@@ -279,12 +286,12 @@ Délai d'attente
 
 Art. 19 L'autorisation ne peut être délivrée qu'après un délai de carence de
 trois mois, dès le dépôt de la demande d'asile, pour les requérants d'asile
-(permis N) et, dès leur entrée en Suisse, pour les personnes à protéger sans
-autorisation de séjour (permis S).
 
 4
 
 132.09
+(permis N) et, dès leur entrée en Suisse, pour les personnes à protéger sans
+autorisation de séjour (permis S).
 Obligations de
 l'employeur
 a) autorisation
@@ -329,13 +336,13 @@ matérielles ou sociales ou ne peut subvenir à son entretien, d'une manière
 suffisante ou à temps, par ses propres moyens.
 b) subsidiarité
 
-Art. 25 Les prestations d’assistance sont accordées dans la mesure où la personne dans le
+Art. 25 Les prestations d’assistance sont accordées dans la mesure où la
+personne dans le besoin ne peut faire valoir ou obtenir une prestation
+découlant d’une obligation d’entretien en application du code civil suisse, de la
+loi fédérale sur le partenariat enregistré entre personnes du même sexe
+(LPart), du 18 juin 20049), ou d’autres prestations légales, au sens de l’article 6
+de la loi sur l'action sociale (LASoc), du 25 juin 199610).
 
-besoin ne peut faire valoir ou obtenir une prestation découlant d’une obligation
-d’entretien en application du code civil suisse, de la loi fédérale sur le
-partenariat enregistré entre personnes du même sexe (LPart), du 18 juin
-20048), ou d’autres prestations légales, au sens de l’article 6 de la loi sur
-l'action sociale (LASoc), du 25 juin 19969).
 Normes
 
 Art. 26 Le Conseil d'Etat fixe les normes d'aide sociale et les normes d’aide
@@ -354,13 +361,8 @@ spontanément et sans retard, au service tout changement dans sa situation
 pouvant entraîner la modification de l'aide, notamment les changements liés à
 ses revenus ou aux éléments de sa fortune.
 
-Loi sur l’action
-sociale
-
-Art. 29 La loi sur l’action sociale s’applique à titre supplétif.
-
-8)
 9)
+10)
 
 RS 211.231
 RSN 831.0
@@ -368,6 +370,11 @@ RSN 831.0
 5
 
 132.09
+Loi sur l’action
+sociale
+
+Art. 29 La loi sur l’action sociale s’applique à titre supplétif.
+
 Section 2: Aide sociale en matière d’asile
 Définition
 
@@ -510,14 +517,16 @@ lesquelles le département a signé une convention.
 A défaut de convention, le service affilie les titulaires de permis N, F ou S et
 les bénéficiaires de l'aide d'urgence auprès d'un ou de plusieurs assureurs
 autorisés à pratiquer dans le canton au sens de l'article 13 LAMal.
+
+7
+
+132.09
 Modalités
 
 Art. 44 Le département fixe, par voie de directive, les modalités d'affiliation et
 de répartition des titulaires de permis N, F ou S et des bénéficiaires de l'aide
 d'urgence, et le choix du montant de la franchise.
-7
 
-132.09
 Prise en charge
 des coûts
 médicaux
@@ -586,16 +595,16 @@ engendre la conclusion d'une convention avec les personnes bénéficiaires.
 
 Le service peut également financer des projets personnels de formation.
 
+8
+
+132.09
 Mandats de
 prestations
-
-8
 
 Art. 52 Le service peut conclure des mandats de prestations ou des
 conventions avec les organisateurs de programmes de formation ou
 d'occupation.
 
-132.09
 CHAPITRE 11
 Provision
 Principe
@@ -657,12 +666,11 @@ neuchâteloise
 
 Art. 59 Le service peut communiquer en ligne à la police neuchâteloise les
 données suivantes: le nom, le prénom, la date de naissance et le sexe de la
-personne concernée, le type de son statut, ainsi que, le cas échéant, la date
-de l'entrée en force de la décision en matière d'asile.
-
 9
 
 132.09
+personne concernée, le type de son statut, ainsi que, le cas échéant, la date
+de l'entrée en force de la décision en matière d'asile.
 Droit d'accès
 
 Art. 60 Le droit d'accès est régi par la législation en matière de protection des
