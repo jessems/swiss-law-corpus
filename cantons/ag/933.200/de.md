@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.200"
 title: "Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.200/versions/1602/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/933.200/versions/1763/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1424"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender S
 
 (Jagdgesetz des Kantons Aargau, AJSG)
 
-Vom 24.02.2009 (Stand 01.01.2013)
+Vom 24.02.2009 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -290,7 +290,7 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat erlässt nach Anhörung der betroffenen Verbände und Gemeinden Ausführungs- und Vollzugsbestimmungen zu diesem Gesetz und zum eidgenössischen Jagdrecht.
 
-<sup>2</sup> Er ist im Rahmen der bewilligten Globalkredite und beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss Art. 11 beziehungsweise 13 JSG.
+<sup>2</sup> Er ist im Rahmen der beschlossenen Budgetmittel und Verpflichtungskredite sowie der beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss Art. 11 beziehungsweise 13 JSG. \*
 
 ###### § 29 Zuständiges Departement
 
@@ -400,6 +400,7 @@ i.V. Ommerli
 |---|---|---|---|---|
 | 24.02.2009 | 01.01.2010 | Erlass | Erstfassung | 2009 S. 221 |
 | 06.12.2011 | 01.01.2013 | § 8 Abs. 2, lit. a) | geändert | 2012/6-03 |
+| 05.06.2012 | 01.08.2013 | § 28 Abs. 2 | geändert | 2013/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -407,6 +408,7 @@ i.V. Ommerli
 |---|---|---|---|---|
 | Erlass | 24.02.2009 | 01.01.2010 | Erstfassung | 2009 S. 221 |
 | § 8 Abs. 2, lit. a) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| § 28 Abs. 2 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 
 [^1]: SR 922.0
 [^2]: SAR 271.200
