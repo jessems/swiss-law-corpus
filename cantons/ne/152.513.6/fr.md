@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.6"
 title: "Arrêté concernant la couverture du risque accident non professionnel pour le personnel des établissements d'enseignement public"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53705/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53707/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10099"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ non professionnel pour le personnel
 des établissements d'enseignement public
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-accidents (LAA), du 20 mars 19811);
@@ -103,12 +104,15 @@ Art. 2 Le subventionnement, par l'Etat, des cotisations versées par les
 communes en matière d'assurance-accidents non professionnels, pour le
 personnel enseignant communal, interviendra selon les critères cités à l'article
 premier, lettre a, du présent arrêté.
-Art. 35) Le Département de l'éducation, de la culture et des sports et le
-Département de la justice, de la sécurité et des finances sont chargés de
-l'application du présent arrêté qui entrera en vigueur le 1er janvier 1984.
+Art. 35) Le Département de l'éducation et de la famille et le Département de la
+justice, de la sécurité et de la culture sont chargés de l'application du présent
+arrêté qui entrera en vigueur le 1er janvier 1984.
 
 5)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
