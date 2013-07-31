@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "843.11"
 title: "Décret concernant l'encouragement à la transformation et à la modernisation de logements anciens (deuxième action)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/62760/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/225884/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11892"
 format: "pdf"
 ---
@@ -20,8 +20,7 @@ et à la modernisation de logements anciens
 (deuxième action)
 
 Etat au
-er
-1 janvier 2011
+1er août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat
@@ -38,9 +37,7 @@ Cette deuxième action a également pour but de maintenir les loyers à un
 montant raisonnable.
 Crédit
 
-1
-
-Art. 2 Pour cette deuxième action, qui fait suite à celle du décret du 23
+Art. 2 1Pour cette deuxième action, qui fait suite à celle du décret du 23
 février 19761), l'Etat met à disposition un crédit de 180.000 francs par an,
 inscrit au budget.
 2
@@ -50,9 +47,7 @@ mais seules les demandes d'aide présentées dans les cinq ans qui suivent
 l'entrée en vigueur du présent décret seront prises en considération.
 Participations
 
-1
-
-Art. 3 La participation de l'Etat correspond au tiers de l'intérêt du capital
+Art. 3 1La participation de l'Etat correspond au tiers de l'intérêt du capital
 investi.
 2
 
@@ -68,9 +63,7 @@ L'action ne peut avoir lieu qu'avec l'accord des trois parties.
 
 Transformations
 
-1
-
-Art. 4 Les transformations doivent répondre aux critères d'hygiène et de
+Art. 4 1Les transformations doivent répondre aux critères d'hygiène et de
 confort d'aujourd'hui. En revanche, l'entretien des immeubles est exclu de
 l'action. Les travaux devront commencer dans le délai fixé par la commission
 et seront achevés dans un temps convenable.
@@ -84,15 +77,12 @@ montant si les circonstances l'exigent.
 Lorsque les travaux de rénovation sont effectués dans des bâtiments qui font
 partie d'un ensemble architectural digne de protection, au sens de l'article 70,
 RLN VI 755
-1)
-RSN 843.10
+1) RSN 843.10
 
 1
 
 843.11
-2)
-
-alinéa 3, de la loi sur les constructions du 12 février 1957 , le coût maximum
+alinéa 3, de la loi sur les constructions du 12 février 19572), le coût maximum
 par logement pourra s'élever à 60.000 francs si l'augmentation du coût est due
 à cette protection.
 Maisons locatives
@@ -124,10 +114,10 @@ Art. 83) 1Le Conseil d'Etat édicte les règlements nécessaires à l'applicatio
 présent décret.
 2
 
-Le Département de la gestion du territoire (ci-après: le département) exerce
-les attributions conférées par les règlements. Il statue sur les demandes
-d'aide. Il peut fonder une décision de refus en raison notamment de l'état
-antérieur d'entretien du bâtiment ou de la situation financière des propriétaires.
+Le Département des finances et de la santé (ci-après: le département) exerce
+les attributions conférées par les règlements. Il statue sur les demandes d'aide.
+Il peut fonder une décision de refus en raison notamment de l'état antérieur
+d'entretien du bâtiment ou de la situation financière des propriétaires.
 Commission
 consultative
 
@@ -138,8 +128,7 @@ travaux de la commission par deux représentants.
 Recours
 
 Art. 104) 1La procédure est régie par la loi sur la procédure et la juridiction
-5).
-administratives (LPJA), du 27 juin 1979
+administratives (LPJA), du 27 juin 19795).
 2
 
 Les décisions du département peuvent faire l'objet d'un recours au Tribunal
@@ -153,6 +142,7 @@ Décret promulgué par le Conseil d'Etat le 6 décembre 1977.
 
 2)
 3)
+
 4)
 
 5)
@@ -160,10 +150,10 @@ Décret promulgué par le Conseil d'Etat le 6 décembre 1977.
 2
 
 RLN II 638; actuellement L du 25 mars 1996 (RSN 720.0)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-er
-Teneur selon L du 27 juin 1979, avec effet au 1 juillet 1980 (RLN VII 356), L du 25 janvier
+La désignation du département a été adaptée en application de l'article 2 de la L portant
+modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
+25 juin 2013 (FO 2013 N° 27), avec effet au 1er août 2013.
+Teneur selon L du 27 juin 1979, avec effet au 1er juillet 1980 (RLN VII 356), L du 25 janvier
 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 2 novembre 2010 (FO 2010 N° 45)
-er
-avec effet au 1 janvier 2011
+avec effet au 1er janvier 2011
 RSN 152.130
