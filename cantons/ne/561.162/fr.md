@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.162"
 title: "Arrêté concernant le périmètre des zones sujettes à interdiction"
 lang: "fr"
-version: "2007-07-04"
-source: "https://www.lexfind.ch/tolv/63918/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63922/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12214"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ juillet
 
 Arrêté
 concernant le périmètre des zones sujettes à interdiction
+
+Etat au
+er
+1 août 2013
 
 Le Département de la justice, de la sécurité et des finances de la République
 et Canton de Neuchâtel,
@@ -29,9 +33,9 @@ de manifestations sportives, du 19 février 20073);
 sur la proposition du Commandant de la police cantonale neuchâteloise;
 arrête:
 
-Article premier Le Département de la justice, de la sécurité et des finances
+Article premier4) Le Département de la justice, de la sécurité et de la culture
 sanctionne les périmètres des zones sujettes à interdiction suivants (selon
-plans joints en annexe)4):
+plans joints en annexe)5):
 District de Neuchâtel
 101 Secteur Maladière
 102 Secteur Patinoires du Littoral
@@ -44,8 +48,6 @@ District de Boudry
 202 Secteur Colombier Planeyse.
 District du Locle
 501 Secteur Jeanneret
-502 Secteur Communal
-
 o
 
 FO 2007 N 50
@@ -56,12 +58,18 @@ RS 120.2
 3)
 RSN 561.160
 4)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+5)
 Plans publiés sur le site de la police cantonale neuchâteloise, rubrique "périmètres
 d'interdiction"
 
 1
 
 561.162
+502 Secteur Communal
 504 Secteur Ville Le Locle:
 – Hôtel-de-Ville
 – Place du Marché
