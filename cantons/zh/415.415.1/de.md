@@ -1,466 +1,414 @@
 ---
 jurisdiction: "ZH"
 number: "415.415.1"
-title: "Rahmenordnung für das Studium in den Bachelor- und Master- Studiengängen an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
+title: "Rahmenverordnung über den Bachelor- und Masterstudiengang sowie die Nebenfachstudienprogramme an der Rechtswissenschaftlichen Fakultät der Universität Zürich"
 lang: "de"
-version: "2007-08-15"
-source: "https://zh.odat.ch/cc/415.415.1-058.html"
+version: "2013-08-01"
+source: "https://zh.odat.ch/cc/415.415.1-081.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23345"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Rahmenordnung für das Studium in den Bachelor- und Master-Studiengängen an der Rechtswissenschaftlichen Fakultät der Universität Zürich
+Rahmenverordnung über den Bachelor- und Masterstudiengang sowie die Nebenfachstudienprogramme an der Rechtswissenschaftlichen Fakultät der Universität Zürich
 
-(vom 24. Oktober 2005)[^1]
+(vom 20. August 2012)[^1][^2]
 
 Der Universitätsrat beschliesst:
 
-# 1. Teil: Allgemeine Bestimmungen
-
-## 1. Abschnitt: Grundlagen
+# A. Einleitung
 
 ###### § 1 Regelungsbereich
 
-<sup>1</sup> Diese Rahmenordnung regelt den Bachelor-Studiengang und die Master-Studiengänge an der Rechtswissenschaftlichen Fakultät der Universität Zürich.
+<sup>1</sup> Diese Rahmenverordnung regelt den Bachelorstudiengang und den Masterstudiengang sowie die Nebenfachstudienprogramme an der Rechtswissenschaftlichen Fakultät der Universität Zürich (Fakultät).
 
-<sup>2</sup> Spezielle Regelungen aus bilateralen Vereinbarungen mit anderen Rechtsfakultäten betreffend Master-Studiengänge bleiben vorbehalten.
+<sup>2</sup> Die Rahmenverordnung gilt sinngemäss für Mobilitätsstudierende aus dem Inland und aus dem Ausland sowie für Studierende besonderer Lehrveranstaltungsprogramme der Fakultät, unter Vorbehalt besonderer Regelungen in den Studienordnungen.
 
-###### § 2 Studienordnungen
+<sup>3</sup> Studiengänge, welche die Fakultät gestützt auf bilaterale Vereinbarungen mit Partneruniversitäten anbietet, werden in einer separaten Rahmenverordnung geregelt.
 
-Die Fakultät erlässt Studienordnungen, in denen die Anforderungen für die einzelnen Studiengänge sowie die Modalitäten der Prüfungen und weiteren Leistungsnachweise geregelt werden.
+###### § 2 Ergänzende Bestimmungen
 
-###### § 3 Ergänzende Bestimmungen und Entscheide
+<sup>1</sup> Ergänzend gilt die Vereinbarung zwischen den schweizerischen Rechtsfakultäten über die gegenseitige Anerkennung und Anrechnung von Leistungsnachweisen sowie die Zulassung zum Master und zum Doktorat.
 
-<sup>1</sup> Über Fragen, die in dieser Rahmenordnung und in den Studienordnungen nicht geregelt sind, beschliesst die Fakultätsversammlung.
+<sup>2</sup> Die Fakultätsversammlung erlässt Studienordnungen.
 
-<sup>2</sup> Die Dekanin oder der Dekan entscheidet im Einzelfall.
+<sup>3</sup> Über Fragen, die in dieser Rahmenverordnung und in den Studienordnungen nicht geregelt sind, beschliesst die Fakultätsversammlung.
 
-## 2. Abschnitt: Module und Kreditpunkte
+<sup>4</sup> Die Dekanin oder der Dekan entscheidet im Einzelfall.
 
-###### § 4 Studienbeginn
+# B. Allgemeines zum Studium
 
-Das Lehrangebot ist auf den Studienbeginn im Wintersemester ausgerichtet.
+###### § 3 Studienangebot
 
-###### § 5 Module
+<sup>1</sup> Die Fakultät bietet einen Bachelorstudiengang und einen Masterstudiengang an.
 
-<sup>1</sup> Ein Modul kann aus einer einzelnen oder mehreren Lehrveranstaltungen bestehen.
+<sup>2</sup> Der Masterstudiengang kann entweder ohne oder mit einem der folgenden Schwerpunkte abgelegt werden:
 
-<sup>2</sup> Module erstrecken sich in der Regel über ein oder zwei Semester.
+- a. Rechtspraxis,
+- b. Wirtschaftsrecht,
+- c. Öffentliches Recht.
 
-<sup>3</sup> Die Zulassung zu einem Modul kann von der Erfüllung von Vorbedingungen abhängig gemacht werden.
+<sup>3</sup> Für Studierende anderer Fakultäten der Universität Zürich bietet die Fakultät auf Bachelorstufe und auf Masterstufe Nebenfachstudienprogramme an.
 
-###### § 6[^2] Modultypen
+###### § 4 Regelcurriculum
 
-Es wird unterschieden zwischen
+<sup>1</sup> Die Studienordnungen legen für den Bachelorstudiengang und den Masterstudiengang sowie für die Nebenfachstudienprogramme unter Angabe einer Richtstudienzeit Regelcurricula fest.
 
-- Pflichtmodul: Modul, das für alle Studierenden eines Studiengangs obligatorisch ist.
-- Wahlpflichtmodul: Modul, das aus einer vorgegebenen Liste (Wahlpflichtpool) auszuwählen ist.
-- Wahlmodul: Modul, das aus dem gesamten Angebot der Universität frei wählbar ist.
+<sup>2</sup> Das Regelcurriculum ermöglicht Vollzeitstudierenden den Erwerb von mindestens 30 ECTS Credits pro Semester.
 
-###### § 7 Modulverantwortliche
+###### § 5 Zulassung
 
-<sup>1</sup> Modulverantwortliche können Fakultätsmitglieder (ordentliche und ausserordentliche Professorinnen und Professoren sowie Assistenzprofessorinnen und -professoren und SNF-Förderungsprofessorinnen und -professoren), Titularprofessorinnen und -professoren sowie Privatdozentinnen und Privatdozenten der Fakultät sein, bei fakultätsfremden Fächern entsprechende Personen anderer Fakultäten.
-
-<sup>2</sup> Die Modulverantwortlichen können durch Lehrbeauftragte unterstützt werden.
-
-<sup>3</sup> Jede Dozentin und jeder Dozent ist für den Inhalt ihrer bzw. seiner Lehrveranstaltung und für den Leistungsnachweis des Moduls verantwortlich.
-
-<sup>4</sup> Besteht ein Modul aus mehreren Lehrveranstaltungen, bestimmen die beteiligten Dozentinnen und Dozenten die oder den Modulverantwortliche(n).
-
-###### § 8 Belegung von Modulen
-
-<sup>1</sup> Studierende sind im Rahmen der Vorschriften der Studienordnung frei, wie viele und welche Module sie pro Semester belegen.
-
-<sup>2</sup> § 5 Abs. 3 bleibt vorbehalten.
-
-###### § 9 Kreditpunktesystem
-
-<sup>1</sup> Alle Studienleistungen werden nach dem Europäischen Kreditpunktesystem (European-Credit-Transfer-System [ECTS]) berechnet.
-
-<sup>2</sup> Im Rahmen eines Vollzeit-Studiums sind pro Semester durchschnittlich 30 Kreditpunkte zu erwerben.
-
-<sup>3</sup> Ein Kreditpunkt entspricht einer durchschnittlichen studentischen Arbeitsleistung von 30 Stunden.
-
-<sup>4</sup> Die Studienordnung legt für jedes Modul die Anzahl Kreditpunkte fest.
-
-###### § 10 Vergabe von Kreditpunkten und Noten
-
-Für jedes Modul werden auf Grund eines als genügend bewerteten Leistungsnachweises eine festgelegte Anzahl von Kreditpunkten und in der Regel eine Note vergeben.
-
-###### § 11 Regelcurriculum
-
-<sup>1</sup> Die Studienordnung legt für den Bachelor-Studiengang und die Master-Studiengänge unter Angabe einer Richtstudienzeit Regelcurricula fest.
-
-<sup>2</sup> Das Regelcurriculum ermöglicht Vollzeit-Studierenden den Erwerb von mindestens 30 Kreditpunkten pro Semester.
-
-###### § 12 Beschränkte Anrechnungsdauer von Kreditpunkten
-
-Erworbene Kreditpunkte können während zehn Jahren ab dem Semester des Erwerbs an den Bachelor- bzw. Master-Abschluss angerechnet werden.
-
-###### § 13 Anrechnung andernorts erworbener Kreditpunkte
-
-<sup>1</sup> An anderen Rechtsfakultäten erworbene Kreditpunkte werden anerkannt.
-
-<sup>2</sup> Sind die anzuerkennenden Module jenen an der Rechtswissenschaftlichen Fakultät der Universität Zürich gleichwertig, so erfolgt eine vollständige Anrechnung.
-
-<sup>3</sup> Entsprechen die anzuerkennenden Module jenen an der Rechtswissenschaftlichen Fakultät der Universität Zürich nur teilweise, so erfolgt eine teilweise Anrechnung im Rahmen der Gleichwertigkeit.
-
-<sup>4</sup> Über die Anrechnung entscheidet die Dekanin oder der Dekan.
-
-<sup>5</sup> §§ 12 und 32 gelten auch in diesen Fällen.
-
-###### § 14 Fakultätsfremde Module
-
-Fakultätsfremde Module werden als Wahlmodule angerechnet.
-
-# 2. Teil: Studiengänge
-
-## 1. Abschnitt: Bachelor
-
-###### § 15 Bachelorgrad
-
-<sup>1</sup> Die Fakultät verleiht für einen erfolgreich absolvierten Bachelor-Studiengang den akademischen Grad eines Bachelor of Law (BLaw).
-
-<sup>2</sup> Die Studienordnung regelt die Einzelheiten.
-
-<sup>3</sup> Der Titel wird mit dem Zusatz «Universität Zürich (UZH)» bzw. «University of Zurich (UZH)» gekennzeichnet.
-
-###### § 16 Inhalt des Bachelor-Studiengangs
-
-Im Bachelor-Studiengang werden den Studierenden Grundlagenwissen und die Fähigkeit zu wissenschaftlichem Denken sowie zur praktischen juristischen Tätigkeit vermittelt.
-
-###### § 17 Zulassung zum Bachelor-Studiengang
-
-<sup>1</sup> Für die Zulassung zum Bachelor-Studiengang ist das Reglement über die Zulassung zum Studium an der Universität Zürich (RZS)[^3] massgebend.
-
-<sup>2</sup> § 49 Abs. 3 bleibt vorbehalten.
-
-###### § 18 Strukturierung des Bachelor-Studiengangs
-
-Der Bachelor-Studiengang setzt sich aus Pflicht-, Wahlpflicht- und Wahlmodulen zusammen und ist in zwei Stufen gegliedert:
-
-- Assessmentstufe (60 Kreditpunkte),
-- Aufbaustufe (120 Kreditpunkte).
-
-###### § 19 Verleihung des Bachelorgrades
-
-Der Bachelorgrad wird verliehen, wenn nach Massgabe der Studienordnung 180 Kreditpunkte erworben worden sind, davon mindestens 90 an der Universität Zürich.
-
-## 2. Abschnitt: Master
-
-###### § 20 Mastergrad
-
-<sup>1</sup> Die Fakultät verleiht für einen erfolgreich absolvierten Master-Studiengang den akademischen Grad eines Master of Law (MLaw).
-
-<sup>2</sup> Gestützt auf bilaterale Vereinbarungen können die Fakultät und die Partnerfakultät für einen Master-Studiengang je einen oder einen gemeinsamen Mastertitel verleihen (Doppelmaster oder gemeinsamer Master).
-
-<sup>3</sup> Der Master of Law kann entweder ohne oder mit einer der folgenden Spezifikationen abgelegt werden:[^2]
-
-- Rechtspraxis (Legal Practice),
-- Wirtschaftsrecht (Business Law),
-- Recht und Staat (Public Law).
-
-<sup>4</sup> Alle Titel werden mit dem Zusatz «Universität Zürich (UZH)» bzw. «University of Zurich (UZH)» gekennzeichnet.
-
-###### § 21 Inhalt der Master-Studiengänge
-
-In den Master-Studiengängen werden den Studierenden eine vertiefte wissenschaftliche Bildung und die Fähigkeit zum selbstständigen wissenschaftlichen und praktischen Arbeiten vermittelt.
-
-###### § 22 Zulassung zu den Master-Studiengängen
-
-<sup>1</sup> Die folgenden akademischen Abschlüsse erlauben eine Zulassung ohne weitere Auflagen zum Master-Studiengang ohne Spezifikation:
-
-- ein Bachelor-Abschluss der Rechtswissenschaftlichen Fakultät der Universität Zürich,
-- entsprechende Abschlüsse von in- und ausländischen Rechtsfakultäten, die von der Fakultät generell oder durch die Dekanin oder den Dekan im Einzelfall anerkannt worden sind.
-
-<sup>2</sup> Die Studienordnungen können die Zulassung zu den Master-Studiengängen mit Spezifikation und/oder deren Abschluss von besonderen Qualifikationen abhängig machen.
-
-<sup>3</sup> Die Überprüfung der Abschlüsse gemäss Abs. 1 und 2 erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien der Schweizerischen Universitätskonferenz[^4].
-
-###### § 23 Weitere Zulassungsmöglichkeiten zu den Master-Studiengängen
-
-<sup>1</sup> Die Fakultät legt die Kriterien für die Anerkennung von nichtjuristischen Hochschulabschlüssen für die Zulassung zu den Master-Studiengängen fest.
-
-<sup>2</sup> Sie verlangt in der Regel zusätzliche Leistungsnachweise.
-
-###### § 24 Strukturierung der Master-Studiengänge
-
-Die Master-Studiengänge setzen sich in der Regel aus Wahlpflicht- und Wahlmodulen, ausnahmsweise auch aus Pflichtmodulen zusammen.
-
-###### § 25 Verleihung des Mastergrades
-
-<sup>1</sup> Der Mastergrad wird verliehen, wenn nach Massgabe der Studienordnung 90 Kreditpunkte erworben worden sind, davon mindestens 60 an der Universität Zürich.
-
-<sup>2</sup> Der Doppelmaster oder der gemeinsame Master wird verliehen, wenn insgesamt 90 oder 120 Kreditpunkte erworben worden sind, mindestens je 30 bzw. je 54 an der Universität Zürich und an der auswärtigen Rechtsfakultät.[^2]
-
-# 3. Teil: Prüfungen und andere Leistungsnachweise
-
-## 1. Abschnitt: Allgemeine Bestimmungen
-
-###### § 26 Leistungsnachweise
-
-<sup>1</sup> Kreditpunkte werden auf Grund eines als genügend bewerteten Leistungsnachweises vergeben.
-
-<sup>2</sup> Leistungsnachweise sind insbesondere
-
-- a. Modulprüfungen (schriftliche und mündliche Prüfungen über den Stoff eines Moduls),
-- b. andere Leistungsnachweise, wie
-  - Fallbearbeitungen,
-  - Seminararbeiten,
-  - Referate,
-  - weitere Leistungen, z. B. im Rahmen eines Moot Court oder einer E-Learning-Veranstaltung.
-
-<sup>3</sup> Die Zahl der für die einzelnen Kategorien von Leistungsnachweisen zu vergebenden Kreditpunkte wird in den Studienordnungen festgelegt.
-
-<sup>4</sup> Die Anforderungen an genügende Leistungsnachweise werden durch Fakultätsbeschluss geregelt, sofern sie sich nicht aus der Rahmenordnung ergeben.
-
-###### § 27 Information der Studierenden
-
-<sup>1</sup> Die Lernziele, die zu erwerbende Anzahl Kreditpunkte sowie Art, Form und Umfang der Leistungsüberprüfung für die Module werden in der Studienordnung oder im kommentierten Vorlesungsverzeichnis des betreffenden Semesters veröffentlicht.
-
-<sup>2</sup> Zeitpunkt und Ort der Prüfungen werden im Lauf des Semesters in geeigneter Form durch das Dekanat bekannt gegeben.
-
-<sup>3</sup> Für andere Leistungsnachweise setzt die oder der Modulverantwortliche die Fristen und Termine fest und informiert die Studierenden rechtzeitig darüber.
-
-###### § 28 An- und Abmeldung
-
-<sup>1</sup> Für jedes Modul ist eine Einschreibung erforderlich. Diese beinhaltet auch die Anmeldung für den Leistungsnachweis.
-
-<sup>2</sup> Für einzelne Module, insbesondere Seminare, kann ein früherer als der allgemein gültige Anmeldetermin festgesetzt werden.
-
-<sup>3</sup> Die Termine für die An- bzw. Abmeldung werden rechtzeitig in geeigneter Form veröffentlicht. Die An- und Abmeldefristen und -termine sind verbindlich. Fristen werden auf schriftliches Gesuch hin erstreckt oder wiederhergestellt, sofern zwingende, unvorhersehbare und unabwendbare Gründe, insbesondere Erkrankung, nachgewiesen sind.
-
-<sup>4</sup> Die nachträgliche Annullierung einer erfolgten Anmeldung ist nur beim Vorliegen zwingender, unvorhersehbarer und unabwendbarer Gründe, insbesondere bei Erkrankung, möglich. Entsprechende Nachweise, insbesondere ärztliche Zeugnisse, sind unverzüglich einzureichen.
-
-###### § 29 Benotung
-
-<sup>1</sup> Die Benotung der Leistungen erfolgt auf einer Skala von 6 bis 1. Halbe Noten sind zulässig.
-
-<sup>2</sup> Die Noten haben folgende Bedeutung:<sup>6</sup> vorzüglich
-
-- 3.5 und 3 ungenügend
-- 5.5 sehr gut
-- 2.5 und 2 schlecht <sup>5</sup> gut
-- 1.5 und 1 sehr schlecht
-- 4.5 recht <sup>4</sup> genügend
-
-###### § 30 Erteilung von Kreditpunkten
-
-<sup>1</sup> Kreditpunkte werden erteilt, wenn die Leistung mindestens mit der Note 4 oder als bestanden bewertet wird.
-
-<sup>2</sup> Kreditpunkte zu einem Modul werden entweder vollständig oder gar nicht vergeben.
-
-<sup>3</sup> Wer die Kriterien für den Leistungsnachweis eines Moduls wegen ungenügender Leistung nicht erfüllt, hat nicht bestanden. Dasselbe gilt bei Fernbleiben oder Abbruch, falls keine Gründe gemäss § 28 Abs. 3 und 4 nachgewiesen werden.
-
-###### § 31 Kreditpunkte für gleiche oder ähnliche Module
-
-<sup>1</sup> Wurde ein Modul erfolgreich absolviert, so können für das gleiche oder ein inhaltlich ähnliches Modul keine weiteren Kreditpunkte angerechnet werden.
-
-<sup>2</sup> In Zweifelsfällen entscheidet die Dekanin oder der Dekan.
-
-###### § 32[^2] Wiederholung und Substitution
-
-<sup>1</sup> Bestandene Modulprüfungen gemäss § 26 Abs. 2 lit. a können nicht wiederholt werden.
-
-<sup>2</sup> Jeder als ungenügend bewertete Leistungsnachweis gilt als Fehlversuch.
-
-<sup>3</sup> Nicht bestandene Modulprüfungen können unter Einhaltung der Anzahl zulässiger Fehlversuche höchstens zweimal wiederholt werden.
-
-<sup>4</sup> Nicht bestandene Wahlpflichtmodule können unter Einhaltung der Anzahl zulässiger Fehlversuche durch andere Module des gleichen Wahlpflichtpools substituiert werden.
-
-<sup>5</sup> Nicht bestandene Wahlmodule können unter Einhaltung der Anzahl zulässiger Fehlversuche durch andere Wahlmodule substituiert werden.
-
-<sup>6</sup> Andere Leistungsnachweise gemäss § 26 Abs. 2 lit. b können nur substituiert werden. Substitution ist unter Einhaltung der Anzahl zulässiger Fehlversuche uneingeschränkt möglich.
-
-<sup>7</sup> Die Anzahl der erlaubten Fehlversuche in der Assessment- und Aufbaustufe sowie in den Masterstudiengängen wird in den Studienordnungen festgelegt. Sie entspricht der Anzahl Modulprüfungen gemäss § 26 Abs. 2 lit. a der betreffenden Stufe.
-
-<sup>8</sup> Fehlversuche bei Wahlmodulen aus nicht juristischen Fakultäten sowie Fallbearbeitungen werden bei der Berechnung der Anzahl zulässiger Fehlversuche nicht berücksichtigt.
-
-###### § 33 Überzählige Kreditpunkte
-
-<sup>1</sup> Für die Ermittlung des Gesamtergebnisses (Bachelor- oder Masternote) werden überzählige Module bzw. Kreditpunkte nicht berücksichtigt.
-
-<sup>2</sup> Massgebend sind die zuerst absolvierten Module.
-
-<sup>3</sup> Bei Modulen, die im gleichen Semester abgelegt wurden, fallen jene mit den schlechteren Noten als überzählig weg. Wiederholungsprüfungen werden auf jeden Fall berücksichtigt.
-
-## 2. Abschnitt: Modulprüfungen
-
-###### § 34 Organisation
-
-<sup>1</sup> Die Organisation der Modulprüfungen obliegt dem Dekanat.
-
-<sup>2</sup> Die Modulprüfungen werden unter der Leitung der Modulverantwortlichen durchgeführt.
-
-###### § 35 Beisitz
-
-Bei mündlichen Prüfungen ist eine Beisitzerin oder ein Beisitzer anwesend, die oder der mindestens einen akademischen Abschluss auf Stufe Lizenziat oder Master besitzt.
-
-###### § 36[^2] Dauer
-
-Die Dauer der Modulprüfungen wird in den entsprechenden Studienordnungen geregelt.
-
-###### § 37 Prüfungstermine
-
-<sup>1</sup> Modulprüfungen finden innerhalb von jährlich zwei Prüfungsperioden statt.
-
-<sup>2</sup> Die Fakultät legt die Termine fest.
-
-<sup>3</sup> Für einzelne Module, insbesondere Blockkurse, sind zeitliche Ausnahmen möglich.
-
-###### § 38[^2] Verfahren bei Misserfolg
-
-Wer eine Modulprüfung nicht bestanden hat, kann den Termin für die Wiederholungs- oder Substitutionsprüfung wählen und muss sich dafür selbst anmelden.
-
-###### § 39[^2] Assessmentprüfungen im Besonderen
-
-<sup>1</sup> Die Modulprüfungen der Assessmentstufe können nur im Block absolviert werden.
-
-<sup>2</sup> Sie müssen vor dem Eintritt in die Aufbaustufe abgelegt werden.
-
-<sup>3</sup> Das Studium kann fortgesetzt, aber nicht abgeschlossen werden, bevor nicht bestandene Assessmentprüfungen erfolgreich wiederholt oder substituiert worden sind.
-
-## 3. Abschnitt: Andere Leistungsnachweise
-
-###### § 40 Zuständigkeit
-
-Die Modulverantwortlichen sind zuständig für die Leistungsnachweise bei Modulen, für die keine Modulprüfungen durchgeführt werden.
-
-###### § 41 Nachbesserung und Wiederholung
-
-<sup>1</sup> Die Modulverantwortlichen legen fest, ob und unter welchen Bedingungen nicht erfüllte Leistungsnachweise innerhalb einer festgelegten Frist einmalig überarbeitet werden können.
-
-<sup>2</sup> Bei ungenügenden Leistungsnachweisen gilt § 32.[^2]
-
-###### § 42 Fallbearbeitungen
-
-<sup>1</sup> Im Bachelor-Studiengang sind drei als genügend bewertete Fallbearbeitungen vorzulegen.
-
-<sup>2</sup> Die Bewertungen der Fallbearbeitungen werden für die Bachelornote nicht berücksichtigt.
-
-###### § 43 Bachelorarbeiten
-
-<sup>1</sup> Im Bachelor-Studiengang sind zwei als genügend bewertete Seminararbeiten (Bachelorarbeiten) vorzulegen.
-
-<sup>2</sup> Die Noten der Bachelorarbeiten werden für die Bachelornote berücksichtigt.
-
-###### § 44 Masterarbeit
-
-<sup>1</sup> In den Master-Studiengängen sind entweder eine oder mehrere als genügend bewertete schriftliche Arbeiten (Seminararbeiten, Leistungen im Rahmen von Moot Courts usw.) im Umfang von insgesamt 30 Kreditpunkten zu verfassen. Sie bilden die Masterarbeit.
-
-<sup>2</sup> Die Noten der Masterarbeit werden für die Masternote berücksichtigt.
-
-## 4. Abschnitt: Unlauteres Verhalten bei der Erbringung von Leistungsnachweisen
-
-###### § 45 Verwendung unerlaubter Hilfsmittel
-
-<sup>1</sup> Werden anlässlich der Erbringung eines Leistungsnachweises unerlaubte Hilfsmittel mitgenommen oder verwendet oder werden sonstige Unredlichkeiten begangen, so wird der betroffene Leistungsnachweis als nicht bestanden erklärt.
-
-<sup>2</sup> Die Einleitung eines Disziplinarverfahrens bleibt vorbehalten.
-
-###### § 46 Entzug bereits verliehener Titel
-
-Wird ein derartiges Verhalten nachträglich aufgedeckt, so kann die Fakultät einen bereits verliehenen Titel entziehen.
-
-## 5. Abschnitt: Prüfungsergebnisse
-
-###### § 47 Validierung
-
-<sup>1</sup> Die Modulverantwortlichen melden die Ergebnisse der Leistungsnachweise dem Dekanat.
-
-<sup>2</sup> Die Erteilung des Bachelor- bzw. des Mastergrades sowie endgültige Abweisungen erfolgen durch Beschluss der Fakultätsversammlung.
-
-<sup>3</sup> Der Beschluss der Fakultätsversammlung unterliegt dem Rekurs.[^5]
-
-###### § 48 Mitteilung der Studienresultate und Einsprache
-
-<sup>1</sup> Die Studierenden erhalten einmal pro Semester eine Aufstellung über die bisher erworbenen Kreditpunkte und die erzielten Noten (Kreditpunktejournal, Transcript of records).
-
-<sup>2</sup> Die Mitteilung unterliegt bezüglich der neuen Leistungsnachweise der Einsprache an den Fakultätsvorstand. Die Einsprache ist innert 30 Tagen dem Dekanat einzureichen.6
-
-<sup>3</sup> Der Einspracheentscheid des Fakultätsvorstands unterliegt dem Rekurs.
-
-###### § 49[^2] Endgültige Abweisung
-
-<sup>1</sup> Wer bei einem Pflichtmodul die zweite Wiederholungsprüfung nicht besteht oder wer die gestützt auf § 32 Abs. 7 zulässige Anzahl Fehlversuche überschreitet, wird endgültig abgewiesen.
+<sup>1</sup> Für die Zulassung zu den Studiengängen ist die Verordnung über die Zulassung zum Studium an der Universität Zürich (VZS)[^3] massgebend.
 
 <sup>2</sup> Wer an der Rechtswissenschaftlichen Fakultät der Universität Zürich oder an einer anderen schweizerischen Rechtsfakultät endgültig abgewiesen worden ist, wird nicht mehr zum Studium der Rechtswissenschaft zugelassen.
 
-<sup>3</sup> Vorbehalten bleibt eine allenfalls abweichende Regelung in einer Vereinbarung zwischen den schweizerischen Rechtsfakultäten.
+###### § 6 Sprache der Lehrveranstaltungen
 
-<sup>4</sup> Bei endgültigen Abweisungen von ausländischen Rechtsfakultäten entscheidet die Dekanin oder der Dekan.
+Die Lehrveranstaltungen finden mehrheitlich in deutscher Sprache statt. Einzelne Veranstaltungen können in anderen Sprachen abgehalten werden.
 
-# 4. Teil: Diplome
+# C. ECTS Credits und Module
 
-## 1. Abschnitt: Verfahren
+###### § 7 European Credit Transfer and Accumulation System
 
-###### § 50 Verleihung
+<sup>1</sup> Der Umfang der Studienleistungen wird mit dem Europäischen Kreditpunktesystem (European Credit Transfer and Accumulation System, ECTS) bemessen.
 
-Der Bachelor- bzw. Mastergrad wird auf Antrag durch die Fakultätsversammlung verliehen, wenn alle Bedingungen gemäss Rahmen- und Studienordnung erfüllt sind.
+<sup>2</sup> ECTS Credits werden nur für bestandene Module vergeben.
 
-###### § 51 Benotung
+<sup>3</sup> Die ECTS Credits für ein Modul werden vollständig vergeben; eine anteilige Vergabe ist nicht möglich.
 
-<sup>1</sup> Der Abschluss wird mit einer Note (Bachelor- oder Masternote) bewertet.
+<sup>4</sup> Im Rahmen eines Vollzeitstudiums sind pro Semester durchschnittlich 30 ECTS Credits zu erwerben.
 
-<sup>2</sup> Diese ist das nach Kreditpunkten gewichtete Mittel der in den benoteten Modulen des Bachelor- bzw. Master-Studiengangs erworbenen Noten.
+<sup>5</sup> Ein ECTS Credit entspricht einer studentischen Arbeitsleistung von durchschnittlich 30 Stunden.
 
-<sup>3</sup> Es wird das entsprechende Äquivalent der ECTS-Notenskala ausgewiesen.
+<sup>6</sup> In den Studienordnungen wird für die Pflicht- und Wahlpflichtmodule die Anzahl der zu erwerbenden ECTS Credits festgelegt.
 
-###### § 52 Prädikate
+###### § 8 Module
 
-Vorzügliche und sehr gute Gesamtleistungen beim Bachelor und beim Master werden wie folgt mit einem Prädikat umschrieben: über 5.5–6 summa cum laude über 5–5.5 magna cum laude
+<sup>1</sup> Die Lerninhalte werden in inhaltlich und zeitlich kohärente Lerneinheiten (Module) gegliedert.
 
-## 2. Abschnitt: Diplomurkunden
+<sup>2</sup> Ein Modul kann aus einer oder mehreren Lehrveranstaltungen bestehen und erstreckt sich über ein oder zwei Semester.
 
-###### § 53 Sprache und Unterschriften
+<sup>3</sup> Die Zulassung zu einem Modul kann von der Erfüllung von Voraussetzungen abhängig gemacht werden.
 
-<sup>1</sup> Die Diplomurkunden werden in deutscher und in englischer Sprache abgefasst, auf Verlangen auch in einer anderen Landessprache.
+<sup>4</sup> Für das Bestehen eines Moduls muss ein erfolgreicher Leistungsnachweis erbracht werden. Ein Leistungsnachweis ist erfolgreich erbracht, wenn er mindestens mit der Note 4,0 benotet oder mit «bestanden» bewertet worden ist.
 
-<sup>2</sup> Sie tragen die Unterschriften der Dekanin bzw. des Dekans und der Rektorin bzw. des Rektors sowie die Siegel der Universität und der Fakultät.
+<sup>5</sup> Ein bestandenes Modul kann nicht wiederholt werden.
 
-###### § 54[^2] Inhalt
+###### § 9 Modultypen
 
-Die Diplomurkunden enthalten die Bachelornote bzw. die Masternote sowie gegebenenfalls das Prädikat.
+Es wird unterschieden zwischen:
 
-###### § 55 Diplomzusatz und Notenblatt
+- a. Pflichtmodulen, die für alle Studierenden eines Studiengangs obligatorisch sind,
+- b. Wahlpflichtmodulen, die aus einer vorgegebenen Liste (Wahlpflichtpool) eines Fachbereichs auszuwählen sind,
+- c. Wahlpflichtmodulen, die aus einer vorgegebenen Liste (Wahlpflichtpool) von schriftlichen Arbeiten (Fallbearbeitungen, Bachelor- oder Masterarbeiten) auszuwählen sind,
+- d. Wahlmodulen, die aus dem gesamten Angebot der Universität Zürich frei wählbar sind.
 
-<sup>1</sup> Zu jedem Diplom werden ein Diplomzusatz mit Angaben über den Studiengang (Diploma Supplement) sowie ein Notenblatt (Academic Record) ausgestellt.[^2]
+###### § 10 An- und Abmeldung
 
-<sup>2</sup> Das Notenblatt enthält die Liste sämtlicher im betreffenden Studiengang absolvierten Module sowie Bewertung und Titel der benoteten schriftlichen Arbeiten. Bei Leistungsnachweisen, die nicht an der Universität Zürich erworben worden sind, wird zusätzlich angegeben, an welcher Universität die Leistungsüberprüfung stattgefunden hat.
+<sup>1</sup> Für jedes Modul ist eine fristgerechte Anmeldung erforderlich. Diese beinhaltet auch die Anmeldung für den Leistungsnachweis.
 
-# 5. Teil: Übergangs- und Schlussbestimmungen
+<sup>2</sup> Die An- und Abmeldefristen und -termine sind verbindlich.
 
-###### § 56 Inkrafttreten
+<sup>3</sup> Nicht fristgerechte An- bzw. Abmeldungen werden nur beim Vorliegen wichtiger und belegbarer Gründe berücksichtigt. Entsprechende Anträge sind an das Dekanat zu richten.
 
-<sup>1</sup> Die vorliegende Rahmenordnung tritt am 1. September 2006 (Beginn Wintersemester 2006/07) in Kraft.
+<sup>4</sup> Für einzelne Module, insbesondere Seminare, kann ein früherer als der allgemein gültige Anmeldetermin festgesetzt werden.
 
-<sup>2</sup> Auf den gleichen Zeitpunkt wird die Promotionsordnung vom 30. August 1994[^6] aufgehoben. Davon ausgenommen sind die Bestimmungen über das Doktorat. Vorbehalten bleibt überdies § 57.
+###### § 11 Anerkennung und Anrechnung von ECTS Credits
 
-<sup>3</sup> Die Änderungen der Rahmenordnung vom 25. Juni 2007 treten auf den 15. August 2007 in Kraft.[^5]
+<sup>1</sup> ECTS Credits, die an anderen Universitäten oder Fachhochschulen erworben worden sind, werden anerkannt und angerechnet, soweit der Leistungsnachweis sowie das entsprechende Modul gleichwertig sind oder das Modul als Wahlmodul integrierbar ist.
 
-<sup>4</sup> Sie gelten auch für Studierende, welche im Studienjahr 2006/2007 in den Bachelor-Studiengang eingeschrieben waren, in Bezug auf die noch nicht abgelegten Prüfungen.[^5]
+<sup>2</sup> Der Fakultätsvorstand erlässt Ausführungsbestimmungen über die Anerkennung und Anrechnung bereits erworbener ECTS Credits.
 
-###### § 57 Prüfungen nach alter Ordnung
+<sup>3</sup> Erworbene ECTS Credits können während zehn Jahren ab dem Semester des Erwerbs an den Bachelor- bzw. Masterabschluss angerechnet werden.
 
-<sup>1</sup> Soweit Prüfungen nach diesem Datum noch nach alter Ordnung stattfinden, sind die Bestimmungen der Promotionsordnung vom 30. August 1994[^6] auf sie anwendbar.
+# D. Bachelorstudiengang
 
-<sup>2</sup> Der erste Teil der Lizenziatsprüfung nach alter Ordnung findet letztmals nach dem Sommersemester 2008 statt. Die Klausuren des Lizenziats II nach alter Ordnung finden letztmals nach dem Wintersemester 2010/11 statt. Mündliche Lizenziatsprüfungen nach alter Ordnung finden letztmals im Sommersemester 2012 statt.
+###### § 12 Studienziele
 
-<sup>3</sup> In begründeten Fällen können diese Fristen erstreckt werden.
+Der Bachelorstudiengang vermittelt den Studierenden Grundlagenwissen und die Fähigkeit zu methodisch-wissenschaftlichem Denken.
 
-###### § 58 Wechsel zur neuen Ordnung
+###### § 13 Aufbau des Bachelorstudiengangs
 
-<sup>1</sup> Studierende, welche vor dem Wintersemester 2006/07 ihr Rechtsstudium in Zürich begonnen haben, können in den Bachelor-Studiengang übertreten.
+<sup>1</sup> Für den Bachelorabschluss müssen insgesamt 180 ECTS Credits erworben werden. Bei einem Vollzeitstudium entspricht dies einer Studiendauer von sechs Semestern.
 
-<sup>2</sup> Bisherige Studienleistungen werden unter Vorbehalt von § 12 wie folgt angerechnet:[^2]
+<sup>2</sup> Der Bachelorstudiengang setzt sich aus Pflicht-, Wahlpflicht- und Wahlmodulen zusammen und ist in zwei Stufen gegliedert:
 
-- Wer den ersten Teil der Lizenziatsprüfung noch nicht abgelegt oder einmal nicht bestanden hat, kann ohne weitere Auflagen in die Assessmentstufe wechseln. Maximal eine genügende Fallbearbeitung oder eine Semesterklausur nach alter Ordnung wird als eine Fallbearbeitung im Sinne von § 26 Abs. 2 lit. b angerechnet. Weitere Anrechnungen sind ausgeschlossen.
-- Wer den ersten Teil der Lizenziatsprüfung bestanden hat, kann prüfungsfrei in die Bachelor-Aufbaustufe (3. Semester) wechseln. Maximal zwei genügende Fallbearbeitungen oder eine Semesterklausur und eine Fallbearbeitung, welche nach dem Lizenziat I verfasst worden sind, werden als zwei Fallbearbeitungen im Sinne von § 26 Abs. 2 lit. b angerechnet. Seminararbeiten werden als Bachelorarbeiten angerechnet.
+- a. Assessmentstufe (60 ECTS Credits, zwei Semester),
+- b. Aufbaustufe (120 ECTS Credits, vier Semester).
 
-[^1]: OS 61, 85.
-[^2]: Fassung gemäss URB vom 25. Juni 2007 (OS 62, 238). In Kraft seit 15. August 2007.
+<sup>3</sup> Das Lehrangebot des Bachelorstudiums ist auf den Studienbeginn im Herbstsemester ausgerichtet.
+
+<sup>4</sup> Im Rahmen des Bachelorstudiengangs ist eine mindestens mit der Note 4,0 bewertete Bachelorarbeit zu verfassen.
+
+###### § 14 Prüfungsmodalitäten der Assessmentstufe
+
+Die Prüfungen der Assessmentstufe werden im Block, d.h. während der gleichen Prüfungsperiode, absolviert.
+
+###### § 15 Übergang in die Aufbaustufe
+
+Studierende, die alle Module der Assessmentstufe bis auf eines erfolgreich absolviert haben, können bereits Module der Aufbaustufe buchen. Bis zum Bestehen des letzten Assessmentmoduls können jedoch nur Module im Umfang von maximal 18 ECTS Credits gebucht werden.
+
+###### § 16 Verleihung des Bachelorgrades
+
+Der Bachelorgrad wird verliehen, wenn nach Massgabe der Studienordnung 180 ECTS Credits erworben worden sind, davon mindestens 90 ECTS Credits an der Universität Zürich.
+
+###### § 17 Titel
+
+<sup>1</sup> Die Fakultät verleiht für ein erfolgreich absolviertes Bachelorstudium den akademischen Titel «Bachelor of Law UZH».
+
+<sup>2</sup> Der Titel «Bachelor of Law» wird mit «BLaw» abgekürzt.
+
+# E. Masterstudiengang
+
+###### § 18 Studienziele
+
+Der Masterstudiengang vermittelt den Studierenden vertiefte rechtswissenschaftliche Bildung und die Fähigkeit zum selbstständigen wissenschaftlichen und praktischen Arbeiten.
+
+###### § 19 Zulassung zum Masterstudiengang
+
+<sup>1</sup> Die folgenden akademischen Abschlüsse erlauben die Zulassung ohne Bedingungen und Auflagen zum Masterstudium ohne oder mit den Schwerpunkten Rechtspraxis bzw. Öffentliches Recht:
+
+- a. Bachelor of Law der Universität Zürich,
+- b. Bachelor of Law einer schweizerischen universitären Hochschule.
+
+<sup>2</sup> Für das Masterstudium mit Schwerpunkt Wirtschaftsrecht gelten zusätzliche Bedingungen und Auflagen.
+
+<sup>3</sup> Studierende mit einem ausländischen Bachelor of Law oder einem gleichwertigen Abschluss einer staatlich anerkannten und akkreditierten Universität können mit Bedingungen bzw. Auflagen im Umfang von maximal 60 ECTS Credits zur Mastervorbereitungsphase bzw. zum Masterstudium zugelassen werden.
+
+<sup>4</sup> Studierende mit einem Bachelorabschluss einer anderen Studienrichtung werden nicht zum Masterstudiengang, sondern zum Bachelorstudiengang zugelassen. Erbrachte Leistungen werden nach Massgabe der gemäss § 11 Abs. 2 erlassenen Ausführungsbestimmungen angerechnet.
+
+<sup>5</sup> Die Überprüfung der Abschlüsse für die Zulassung zum Masterstudium erfolgt nach Massgabe von Art. 3 der Bologna-Richtlinien der Schweizerischen Universitätskonferenz.
+
+###### § 20 Übergang von Bachelor- in Masterstufe
+
+Studierende des Bachelor of Law der Rechtswissenschaftlichen Fakultät der Universität Zürich haben die Möglichkeit, Mastermodule im Umfang von maximal 30 ECTS Credits zu buchen, wenn ihnen für den Bachelorabschluss nicht mehr als 18 ECTS Credits fehlen.
+
+###### § 21 Aufbau des Masterstudiengangs
+
+<sup>1</sup> Für den Masterabschluss müssen insgesamt 90 ECTS Credits erworben werden. Bei einem Vollzeitstudium entspricht dies einer Studiendauer von drei Semestern.
+
+<sup>2</sup> Der Masterstudiengang setzt sich in der Regel aus Wahlpflicht- und Wahlmodulen zusammen.
+
+<sup>3</sup> Im Rahmen des Masterstudiengangs sind entweder eine oder mehrere mindestens mit der Note 4,0 bewertete Masterarbeiten (schriftliche Arbeiten, Leistungen im Rahmen von Moot Courts usw.) im Umfang von insgesamt 18 ECTS Credits zu verfassen.
+
+###### § 22 Verleihung des Mastergrades
+
+Der Mastergrad wird verliehen, wenn allfällige Auflagen erfüllt und nach Massgabe der Studienordnung 90 ECTS Credits erworben worden sind, davon mindestens 60 ECTS Credits an der Universität Zürich.
+
+###### § 23 Titel
+
+<sup>1</sup> Die Fakultät verleiht für ein erfolgreich absolviertes Masterstudium den akademischen Titel «Master of Law UZH».
+
+<sup>2</sup> Der Titel «Master of Law» wird mit «MLaw» abgekürzt.
+
+# F. Nebenfachstudienprogramme
+
+###### § 24 Zulassung
+
+Die Zulassung zu einem Nebenfachstudienprogramm richtet sich nach den Regelungen derjenigen Fakultät, an der das Hauptfachstudium absolviert wird. Die Fakultätsversammlung kann weitere Zulassungsvoraussetzungen festlegen.
+
+###### § 25 Endgültige Abweisung
+
+Wer bei einem Pflichtmodul die Wiederholungsprüfung nicht besteht oder wer die gesamthaft zulässige Anzahl Fehlversuche überschreitet, wird von den Nebenfachstudienprogrammen sowie vom Studium der Rechtswissenschaft endgültig abgewiesen.
+
+# G. Leistungsnachweise
+
+###### § 26 Arten und Organisation der Leistungsnachweise
+
+<sup>1</sup> Leistungsnachweise werden insbesondere erbracht durch:
+
+- a. mündliche oder schriftliche Prüfungen,
+- b. schriftliche Arbeiten (Fallbearbeitungen, Bachelorarbeiten, Masterarbeiten),
+- c. Referate,
+- d. Leistungen im Rahmen eines Moot Court oder einer E-Learning-Veranstaltung.
+
+<sup>2</sup> Die Organisation der Prüfungen obliegt dem Dekanat.
+
+<sup>3</sup> Bei mündlichen Prüfungen ist eine Beisitzerin oder ein Beisitzer anwesend, die oder der über mindestens einen akademischen rechtswissenschaftlichen Abschluss auf Stufe Lizenziat oder Master verfügt.
+
+<sup>4</sup> Die Dauer der Prüfungen wird in den Studienordnungen geregelt.
+
+###### § 27 Sprache
+
+Leistungsnachweise sind grundsätzlich in der Sprache zu erbringen, in der das betreffende Modul angeboten wird.
+
+###### § 28 Verhinderung, Abbruch, unentschuldigtes Fernbleiben
+
+<sup>1</sup> Tritt vor Beginn oder während der Durchführung eines Leistungsnachweises ein zwingender, unvorhersehbarer und unabwendbarer Verhinderungsgrund ein, ist dem Dekanat unverzüglich, spätestens fünf Arbeitstage nach Eintreten des Verhinderungsgrundes, ein schriftliches, begründetes und mit entsprechendem Nachweis (insbesondere ärztlichem Zeugnis) versehenes Abmeldegesuch einzureichen.
+
+<sup>2</sup> Erbringt eine Kandidatin oder ein Kandidat einen Leistungsnachweis unentschuldigt nicht, gilt dieser als nicht bestanden.
+
+<sup>3</sup> Nach Durchführung des Leistungsnachweises ist die Berufung auf bekannte oder erkennbare Probleme, die eine leistungsbeeinträchtigende Wirkung hatten oder haben konnten, ausgeschlossen.
+
+###### § 29 Ausgleichende Massnahmen
+
+Kandidatinnen und Kandidaten mit Behinderungen oder chronischen Krankheiten können bei Leistungsnachweisen bis fünf Tage vor Ablauf der Stornierungsfrist beim Dekanat ein Gesuch um ausgleichende Massnahmen stellen.
+
+###### § 30 Leistungsbewertung
+
+<sup>1</sup> Leistungsnachweise werden benotet oder mit «bestanden»/ «nicht bestanden» bewertet.
+
+<sup>2</sup> Die Benotung der Leistungen erfolgt auf einer Skala von 6,0 bis 1,0. Halbe Noten sind zulässig. Noten unter 4,0 stehen für ungenügende Leistungen.
+
+| 3 6,0 | Die Noten haben folgende Bedeutung: vorzüglich |
+|---|---|
+| 5,5 | sehr gut |
+| 5,0 | gut |
+| 4,5 | recht |
+| 4,0 | genügend |
+| 3,5 und 3 | ungenügend |
+| 2,5 und 2 | schlecht |
+| 1,5 und 1 | sehr schlecht |
+
+###### § 31 Wiederholung von Leistungsnachweisen der Assessmentstufe
+
+<sup>1</sup> Nicht erfolgreich erbrachte Leistungsnachweise der Assessmentstufe können, unter Vorbehalt von Abs. 3, einmal wiederholt werden.
+
+<sup>2</sup> Die Wiederholungsprüfungen sind im Block, d. h. während der gleichen Prüfungsperiode, zu absolvieren.
+
+<sup>3</sup> Die Fallbearbeitung der Assessmentstufe kann beliebig oft wiederholt werden.
+
+###### § 32 Wiederholung von Leistungsnachweisen der Aufbaustufe
+
+<sup>1</sup> In der Aufbaustufe des Bachelorstudiengangs sind sechs Fehlversuche gestattet.
+
+<sup>2</sup> Jeder nicht erfolgreich erbrachte Leistungsnachweis gilt als Fehlversuch. Diese Regel findet keine Anwendung auf Fallbearbeitungen im Rahmen von Modulen gemäss § 9 lit. c und auf fakultätsfremde Wahlmodule.
+
+<sup>3</sup> Nicht erfolgreich erbrachte Leistungsnachweise der Aufbaustufe können, unter Vorbehalt von Abs. 4, zweimal wiederholt werden.
+
+<sup>4</sup> Nicht erfolgreich erbrachte Leistungsnachweise für Wahlpflichtmodule gemäss § 9 lit. c können beliebig oft durch andere Leistungsnachweise gleicher Art ersetzt werden.
+
+<sup>5</sup> Nicht bestandene Wahlpflicht- bzw. Wahlmodule können durch andere Module des gleichen Wahlpflichtpools bzw. andere Wahlmodule ersetzt werden.
+
+###### § 33 Wiederholung von Leistungsnachweisen des Masterstudiengangs
+
+<sup>1</sup> Im Masterstudiengang sind Fehlversuche im Umfang von 30 ECTS Credits gestattet.
+
+<sup>2</sup> Jeder nicht erfolgreich erbrachte Leistungsnachweis gilt als Fehlversuch. Diese Regel findet keine Anwendung auf Masterarbeiten und auf fakultätsfremde Wahlmodule.
+
+<sup>3</sup> Nicht erfolgreich erbrachte Leistungsnachweise des Masterstudiengangs können, unter Vorbehalt von Abs. 4, einmal wiederholt werden.
+
+<sup>4</sup> Nicht erfolgreich erbrachte Leistungsnachweise für Wahlpflichtmodule gemäss § 9 lit. c können beliebig oft durch andere Leistungsnachweise gleicher Art ersetzt werden.
+
+<sup>5</sup> Nicht bestandene Wahlpflicht- bzw. Wahlmodule können durch andere Module des gleichen Wahlpflichtpools bzw. andere Wahlmodule ersetzt werden.
+
+###### § 34 Nachbesserung von Bachelor- und Masterarbeiten
+
+<sup>1</sup> Die Dozentin oder der Dozent legt fest, ob und unter welchen Bedingungen ungenügende Bachelorarbeiten bzw. Masterarbeiten innerhalb einer festgelegten Frist einmalig überarbeitet werden können.
+
+<sup>2</sup> Eine Bachelorarbeit, die auch nach einer allfälligen Nachbesserung nicht als genügend bewertet wird, gilt als Fehlversuch.
+
+###### § 35 Verfahren bei Misserfolg
+
+Wer einen Leistungsnachweis nicht erfolgreich erbracht hat, kann den Termin für die Wiederholung wählen und muss sich dafür selbst anmelden.
+
+###### § 36 Unlauteres Verhalten bei der Erbringung von Leistungsnachweisen
+
+<sup>1</sup> Wer anlässlich der Erbringung eines Leistungsnachweises unerlaubte Hilfsmittel mit sich führt, verwendet oder sonstige Unredlichkeiten begeht, hat den entsprechenden Leistungsnachweis nicht erfolgreich erbracht. Dies gilt als Fehlversuch.
+
+<sup>2</sup> Die Einleitung eines Disziplinarverfahrens bleibt vorbehalten.
+
+<sup>3</sup> Stellt sich nach Verleihung eines akademischen Grades heraus, dass ein unlauteres Verhalten im Sinne von Abs. 1 vorliegt, wird dieser durch die Fakultätsversammlung aberkannt; allfällige Urkunden werden eingezogen.
+
+###### § 37 Leistungsausweis
+
+Die Studierenden erhalten nach jedem Semester, in dem sie Leistungsnachweise erbracht haben, eine Aufstellung über die bisher erworbenen ECTS Credits, die erzielten Noten sowie die nicht bestandenen Module (Leistungsausweis, Transcript of Records).
+
+###### § 38 Endgültige Abweisung
+
+<sup>1</sup> Wer bei den nur einmalig wiederholbaren Modulen der Assessmentstufe die Wiederholungsprüfung nicht besteht, wird endgültig abgewiesen.
+
+<sup>2</sup> Wer in der Aufbaustufe bei einem Pflichtmodul die zweite Wiederholungsprüfung nicht besteht oder die gesamthaft zulässige Anzahl Fehlversuche überschreitet, wird endgültig abgewiesen.
+
+<sup>3</sup> Wer im Masterstudiengang bei einem Pflichtmodul die Wiederholungsprüfung nicht besteht oder den zulässigen Umfang Fehlversuche überschreitet, wird endgültig abgewiesen.
+
+<sup>4</sup> Wer die Anforderungen eines Wahlpflichtpools nicht mehr erfüllen kann, wird endgültig abgewiesen.
+
+<sup>5</sup> Die endgültige Abweisung erfolgt durch Beschluss der Fakultätsversammlung.
+
+# H. Studienabschluss
+
+###### § 39 Verleihung des Grades
+
+Bachelor- und Mastergrad werden auf Antrag der oder des Studierenden durch die Dekanin oder den Dekan im Namen der Fakultät verliehen.
+
+###### § 40 Abschlussnote und Prädikate
+
+<sup>1</sup> Mit dem Abschluss wird eine Bachelor- bzw. Masternote vergeben. Diese ist das nach ECTS Credits gewichtete Mittel aller an den Bachelor- bzw. Masterabschluss angerechneten und benoteten Module.
+
+<sup>2</sup> Die Berechnung des Notendurchschnitts erfolgt exakt, das Ergebnis wird auf eine Nachkommastelle gerundet.
+
+<sup>3</sup> Für vorzügliche und sehr gute Gesamtleistungen werden folgende Prädikate verliehen:
+
+- a. ab 5,5: summa cum laude,
+- b. ab 5,0: magna cum laude.
+
+###### § 41 Anrechnung von Modulen an den Studienabschluss
+
+<sup>1</sup> Für die Anrechnung werden die absolvierten Module grundsätzlich in chronologisch aufsteigender Reihenfolge berücksichtigt.
+
+<sup>2</sup> Wenn nicht alle Module berücksichtigt werden können, werden bei Modulen, die im gleichen Semester absolviert wurden, die von den Studierenden bezeichneten Module an den Studienabschluss angerechnet.
+
+<sup>3</sup> Überzählige Module sind Module, die gemäss der jeweiligen Studienordnung für die Erreichung der für den Studienabschluss in dem jeweiligen Studienprogramm notwendigen ECTS Credits nicht erforderlich sind.
+
+<sup>4</sup> Überzählige Module werden im Academic Record als «nicht an den Studienabschluss angerechnete Leistungen» ausgewiesen und nicht für den Bachelor- bzw. Masterabschluss berücksichtigt.
+
+###### § 42 Dokumente
+
+Die Absolventinnen und Absolventen eines Studiengangs erhalten folgende Dokumente:
+
+- a. die Diplomurkunde,
+- b. das Diploma Supplement,
+- c. den Academic Record.
+
+###### § 43 Diplomurkunde
+
+<sup>1</sup> Die Diplomurkunde enthält die Bachelor- oder Masternote sowie gegebenenfalls den Schwerpunkt gemäss § 3 Abs. 2 und das Prädikat.
+
+<sup>2</sup> Sie trägt die Unterschriften der Dekanin bzw. des Dekans und der Rektorin bzw. des Rektors sowie die Siegel von Universität und Fakultät.
+
+<sup>3</sup> Sie wird in deutscher Sprache ausgefertigt. Mit der Urkunde wird eine englische Übersetzung ausgehändigt.
+
+###### § 44 Diploma Supplement
+
+Zu jeder Diplomurkunde wird ein Diploma Supplement in deutscher Sprache mit englischer Übersetzung ausgestellt.
+
+###### § 45 Academic Record (Abschlusszeugnis)
+
+<sup>1</sup> Der Academic Record (das Abschlusszeugnis) wird in deutscher Sprache ausgestellt. Er enthält eine Auflistung sämtlicher erfolgreich absolvierter Module sowie die Bachelor- bzw. Masternote und gegebenenfalls das Prädikat.
+
+<sup>2</sup> Bei Leistungsnachweisen, die nicht an der Universität Zürich erworben worden sind, wird zusätzlich angegeben, an welcher Universität die Leistungsüberprüfung stattgefunden hat.
+
+# I. Rechtsschutz
+
+###### § 46 Rechtsmittel
+
+<sup>1</sup> Die neu ausgewiesenen Studienleistungen des Leistungsausweises und Anrechnungsentscheide unterliegen der Einsprache an den Fakultätsvorstand. Die Einsprache ist innert 30 Tagen nach Eröffnung des Leistungsausweises schriftlich beim Fakultätsvorstand einzureichen. Sie muss einen Antrag und dessen Begründung enthalten.
+
+<sup>2</sup> Der Fakultätsvorstand entscheidet, soweit erforderlich, nach Einholen einer Stellungnahme der Examinatorin bzw. des Examinators.
+
+<sup>3</sup> Die Leistungsbewertung wird auf Rechtsverletzungen und Verletzungen von Verfahrensvorschriften überprüft. Die Rüge der Unangemessenheit ist ausgeschlossen.
+
+<sup>4</sup> Entscheide des Fakultätsvorstands und der Beschluss der Fakultätsversammlung über die endgültige Abweisung unterliegen dem Rekurs an die Rekurskommission der Zürcher Hochschulen gemäss § 46 des Universitätsgesetzes[^4] und §§ 19 ff. des Verwaltungsrechtspflegegesetzes[^5].
+
+# J. Schlussbestimmungen
+
+###### § 47 Übergangsbestimmungen
+
+<sup>1</sup> Für Studierende, die den Bachelorstudiengang, den Masterstudiengang oder Recht als Nebenfach an der Rechtswissenschaftlichen Fakultät der Universität Zürich vor dem Inkrafttreten dieser Rahmenverordnung begonnen, aber nicht abgeschlossen haben und nicht endgültig abgewiesen wurden, gelten folgende Übergangsbestimmungen:
+
+- 1. Mit Beginn des Herbstsemesters 2013 erfolgt ein Wechsel in den entsprechenden Studiengang bzw. das entsprechende Studienprogramm nach neuer Ordnung. Der Wechsel steht unter dem Vorbehalt, dass keine endgültige Abweisung aufgrund bis und mit Frühjahrssemester 2013 nicht bestandener Leistungsnachweise erfolgt.
+- 2. Ab Herbstsemester 2013 werden keine Wiederholungen von Leistungsnachweisen nach alter Ordnung durchgeführt.
+- 3. Bereits erfolgreich erbrachte Studienleistungen werden beim Übertritt in den neuen Studiengang bzw. das neue Studienprogramm angerechnet.
+- 4. In einem Studiengang bzw. einem Studienprogramm nach alter Ordnung bestandene Module können im Studiengang bzw. im Studienprogramm nach neuer Ordnung nicht nochmals absolviert werden.
+- 5. Die Fakultätsversammlung regelt, welche Module des Studiengangs bzw. des Studienprogramms nach neuer Ordnung unter Berücksichtigung der bereits erbrachten Leistungen nicht mehr absolviert werden können. Darüber hinaus besteht auf Bachelorstufe Wahlfreiheit bezüglich der restlichen für den Abschluss erforderlichen Module. Die Blockpflicht gemäss § 14 und § 31 Abs. 2 gilt auch in diesem Fall.
+- 6. Für den Bachelorabschluss können fakultätsfremde Module im Umfang von maximal 6 ECTS Credits sowie maximal drei Fallbearbeitungen und zwei Bachelorarbeiten angerechnet werden.
+- 7. Die im Rahmen des Bachelorstudiengangs sowie der Nebenfachstudienprogramme auf Bachelorstufe nach alter Ordnung erlangten Fehlversuche werden nach dem Wechsel nicht mehr berücksichtigt.
+
+<sup>2</sup> Diese Übergangsbestimmungen für den Wechsel vom alten in den neuen Studiengang gelten bis und mit Frühjahrssemester 2018. Ab Herbstsemester 2018 können die Studiengänge bzw. Studienprogramme nur noch nach Massgabe der neuen Studienordnungen abgeschlossen werden.
+
+[^1]: OS 67, 515; Begründung siehe ABl 2012-09-07.
+[^2]: Inkrafttreten: 1. August 2013.
 [^3]: LS 415.31.
-[^4]: SR 414.205.1.
-[^5]: Eingefügt durch URB vom 25. Juni 2007 (OS 62, 238). In Kraft seit 15. August 2007.
-[^6]: LS 415.413.
+[^4]: LS 415.11.
+[^5]: LS 175.2.
