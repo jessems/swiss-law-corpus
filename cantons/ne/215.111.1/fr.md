@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.111.1"
 title: "Arrêté d'exécution de la loi d'introduction de la loi fédérale sur le droit foncier rural"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/54075/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54077/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10166"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ d'exécution de la loi d'introduction de la loi fédérale
 sur le droit foncier rural (AELILDFR)
 
 Etat au
-28 mai 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'introduction de la loi fédérale sur le droit foncier rural, du 4 octobre
@@ -43,8 +44,8 @@ La commission peut déléguer ses compétences à trois membres au moins
 pour examiner certaines affaires.
 4
 
-Le secrétariat de la commission est assumé par le Département de
-l'économie.
+Le secrétariat de la commission est assumé par le Département du
+développement territorial et de l'environnement.
 b) tâches du
 président
 
@@ -82,35 +83,35 @@ La commission statue à la majorité des membres présents.
 
 Le président ne vote pas, mais il départage en cas d'égalité des voix.
 
-e) information
+o
 
-FO 1993 No 98
+FO 1993 N 98
 1)
 RSN 215.111
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 215.111.1
-1
+e) information
 
-Art. 5 Celui qui requiert une autorisation est tenu de délivrer à la
-commission une liste des tiers auxquels la décision doit être communiquée
-selon l'article 83 de la loi sur le droit foncier rural, du 4 octobre 1991 3).
+Art. 5 1Celui qui requiert une autorisation est tenu de délivrer à la commission
+une liste des tiers auxquels la décision doit être communiquée selon l'article 83
+de la loi sur le droit foncier rural, du 4 octobre 19913).
 2
 
 La commission peut exiger que la liste soit authentifiée par un notaire.
 
 f) indemnité
 
-4)1
-
-Art. 6
-Les membres reçoivent les indemnités de présence et de
-déplacement prévues par l'arrêté concernant les indemnités de présence et
-de déplacement des membres des commissions administratives,
-consultatives, d'examens ou d'experts, du 26 décembre 1972.
+Art. 6 4)1Les membres reçoivent les indemnités de présence et de
+déplacement prévues par l'arrêté concernant les indemnités de présence et de
+déplacement des membres des commissions administratives, consultatives,
+d'examens ou d'experts, du 26 décembre 1972.
 2
 
 Pour les décisions prises par voie de circulation, l'indemnité est égale au tiers
@@ -118,15 +119,15 @@ de l'indemnité de présence.
 Autorité de
 surveillance
 
-Art. 75) Le Département de la justice, de la sécurité et des finances est
-l'autorité de surveillance prévue à l'article 4 de la loi.
+Art. 75) Le Département du développement territorial et de l'environnement
+est l'autorité de surveillance prévue à l'article 4 de la loi.
 
 Syndicats d'alpage Art. 86)
 
 1
 
-Les syndicats d'alpage qui ne sont pas inscrits d'office sur la liste
-des bénéficiaires du droit de préemption doivent présenter une requête au
+Les syndicats d'alpage qui ne sont pas inscrits d'office sur la liste des
+bénéficiaires du droit de préemption doivent présenter une requête au
 Département de l'économie et établir qu'ils remplissent les conditions prévues
 à l'article 9, alinéa 2, lettre a, de la loi.
 2
@@ -137,14 +138,14 @@ leur requête.
 
 Les syndicats qui cessent de remplir les conditions légales sont rayés de la
 liste, avec effet à la date de la notification d'un avis préalable les informant de
-l'intention du Département de l'économie de prendre cette décision et leur
-donnant le droit d'être entendus et d'administrer des preuves.
+l'intention du Département du développement territorial et de l'environnement
+de prendre cette décision et leur donnant le droit d'être entendus et
+d'administrer des preuves.
 Modification du
 droit en vigueur
 
 Art. 9 L'article 34 du règlement d'application de la loi sur les améliorations
-7)
-foncières, du 15 juillet 1981 , est abrogé et remplacé par la disposition
+foncières, du 15 juillet 19817), est abrogé et remplacé par la disposition
 suivante:
 Art. 348)
 
@@ -152,21 +153,23 @@ Abrogation
 
 Art. 10 Sont abrogés:
 a) l'arrêté d'exécution de la loi d'introduction de la loi fédérale sur le maintien
-de la propriété foncière rurale, du 27 février 1953 9);
+de la propriété foncière rurale, du 27 février 19539);
 b) l'arrêté d'exécution des prescriptions fédérales et cantonales sur le
-10)
-désendettement des domaines agricoles, du 3 avril 1959 .
-
-Disposition finale
-
+désendettement des domaines agricoles, du 3 avril 195910).
 3)
 
 RS 211.412.11
 Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
 5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 6)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 7)
 RLN VIII 10; actuellement R du 19 janvier 2000 (RSN 913.10)
 8)
@@ -180,16 +183,18 @@ RLN II 783
 2
 
 215.111.1
+Disposition finale
+
+Art. 1111) Le Département du développement territorial et de l'environnement
+est chargé de l'application du présent arrêté, qui entre en vigueur le 1er janvier
+1994, sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
 11)
 
-Art. 11
-Le Département de l'économie est chargé de l'application du
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
-présent arrêté, qui entre en vigueur le 1 janvier 1994, sera publié dans la
-Feuille officielle et inséré au Recueil de la législation neuchâteloise.
-
-11)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 3
