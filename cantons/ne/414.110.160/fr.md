@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.160"
 title: "Règlement de la filière de formation post-diplôme ES Formation à la direction d'institution de l'enfance"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/64295/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64296/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12310"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ août
 2011
 
 Règlement
-de la filière de formation post-diplôme ES
-Formation à la direction d'institution de l'enfance
+de la filière de formation post-diplôme ES Formation à la
+direction d'institution de l'enfance
 
-Etat en
-août 2011
+Etat au
+er
+1 août 2013
 
 Le conseiller d'Etat chef du Département de l'éducation de la culture et des
 sports,
@@ -395,10 +396,10 @@ TITRE VIII
 Dispositions finales
 Voies de recours
 
-Art. 27 1Les décisions prises en application du présent règlement peuvent
+Art. 274) 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours, en deux exemplaires, dans un délai de 30 jours,
-auprès du Département de l'éducation, de la culture et des sports, puis auprès
-du Tribunal cantonal, cour de droit public.
+auprès du Département de l'éducation et de la famille, puis auprès du Tribunal
+cantonal, Cour de droit public.
 2
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
@@ -406,7 +407,7 @@ conclusions et les moyens de preuve éventuels.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19794), s'applique pour le surplus.
+19795), s'applique pour le surplus.
 Entrée en vigueur
 
 Art. 28 1Le présent règlement entre en vigueur dès la rentrée scolaire 20112012 et s'applique à toutes les volées ayant suivi la procédure de certification
@@ -418,6 +419,12 @@ systématique de la législation neuchâteloise.
 
 4)
 
+5)
+
 6
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 RSN 152.130
