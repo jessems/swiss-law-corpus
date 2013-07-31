@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.10"
 title: "Règlement d'exécution de la loi cantonale sur l'énergie"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/59645/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59647/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11290"
 format: "pdf"
 ---
@@ -19,10 +19,10 @@ d'exécution de la loi cantonale sur l'énergie (RELCEn)
 
 Etat au
 er
-1 janvier 2013
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur l'énergie (LEn), du 26 juin 19981), et son ordonnance
+vu la loi fédérale sur l'énergie (LEn), du 26 juin 1998 1), et son ordonnance
 (OEne), du 7 décembre 19982);
 vu la loi cantonale sur l'énergie (LCEn), du 18 juin 20013);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
@@ -35,13 +35,13 @@ Autorités
 d'exécution:
 a) Département
 
-Article premier Le Département de la gestion du territoire (ci-après: le
-département) est chargé de l'application de la loi cantonale sur l'énergie
-(LCEn), du 18 juin 2001, et du présent règlement.
+Article premier4) Le Département du développement territorial et de
+l'environnement (ci-après: le département) est chargé de l'application de la loi
+cantonale sur l'énergie (LCEn), du 18 juin 2001, et du présent règlement.
 
 b) Services
 
-Art. 24) 1Le service de l'énergie et de l'environnement (ci-après: le service) est
+Art. 25) 1Le service de l'énergie et de l'environnement (ci-après: le service) est
 l'organe d'exécution du département.
 2
 
@@ -53,7 +53,7 @@ Abrogé.
 
 c) Communes
 
-Art. 35) 1Sur proposition du département, le Conseil d'Etat peut déléguer aux
+Art. 36) 1Sur proposition du département, le Conseil d'Etat peut déléguer aux
 communes qui disposent de moyens de contrôle suffisants certaines
 compétences du service.
 2
@@ -80,8 +80,13 @@ RS 730.01
 3)
 RSN 740.1
 4)
-Teneur selon A du 22 février 2010 (FO 2010 N°8)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 5)
+Teneur selon A du 22 février 2010 (FO 2010 N°8)
+6)
 er
 er
 Teneur selon A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
@@ -99,7 +104,7 @@ Champ
 d'application
 a) En général
 
-Art. 56)
+Art. 57)
 
 1
 
@@ -137,7 +142,7 @@ b) aux constructions rarement utilisées.
 
 Définitions
 
-Art. 87) 1Sous réserve de l'alinéa 2, les définitions sont celles de l’article 1
+Art. 88) 1Sous réserve de l'alinéa 2, les définitions sont celles de l’article 1
 OEne, ainsi que celles figurant au chapitre 1 de la norme SIA 380/1.
 2
 
@@ -151,10 +156,8 @@ les choses des effets extérieurs, notamment atmosphériques. Répondent
 stationnent au même endroit pendant une durée prolongée.
 b) Installation / aménagement: équipements ou surfaces aménagées, mis en
 place durablement et s’appuyant sur le sol, mais ne constituant pas un
-bâtiment, comme par exemple: réverbères, rampes, places de parc, terrains
-de sport, champs de tir, téléphériques, etc.
-6)
 7)
+8)
 
 2
 
@@ -169,6 +172,8 @@ avec effet au 1 janvier 2010 et A du 1 octobre 2012 (FO 2012 N° 40) avec effet 
 janvier 2013
 
 740.10
+bâtiment, comme par exemple: réverbères, rampes, places de parc, terrains
+de sport, champs de tir, téléphériques, etc.
 c) Equipements/installations du bâtiment: dispositifs en rapport avec un
 bâtiment ou une installation et qui sont liés de façon significative à la
 consommation d’énergie, comme par exemple: chaudière, monobloc de
@@ -201,7 +206,7 @@ l) Norme SN EN 13201: il est fait référence à l’édition en vigueur de la n
 "Eclairage des routes" de l’Association suisse de normalisation (SNV).
 Coûts externes
 
-Art. 8a8) 1Lors d’études de variantes mettant en comparaison différents
+Art. 8a9) 1Lors d’études de variantes mettant en comparaison différents
 systèmes énergétiques, les calculs de rentabilité doivent inclure les coûts
 externes de l’énergie.
 2
@@ -215,17 +220,14 @@ bâtiment", doit être appliquée.
 Etat de la
 technique
 
-Art. 99) 1Les mesures prescrites en vertu du présent règlement doivent être
+Art. 910) 1Les mesures prescrites en vertu du présent règlement doivent être
 appliquées et exécutées conformément à l'état de la technique.
 2
 
 Sauf règle expresse contraire, l'état de la technique correspond aux
 performances requises et aux méthodes de calcul des normes et
-recommandations en vigueur émises par les associations professionnelles, la
-Conférence des directeurs cantonaux de l’énergie (EnDK) ou la Conférence
-des services cantonaux de l’énergie (EnFK).
-8)
 9)
+10)
 
 er
 
@@ -238,6 +240,9 @@ Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
 3
 
 740.10
+recommandations en vigueur émises par les associations professionnelles, la
+Conférence des directeurs cantonaux de l’énergie (EnDK) ou la Conférence
+des services cantonaux de l’énergie (EnFK).
 3
 
 Le service met à disposition
@@ -269,7 +274,7 @@ d'électricité et
 couplages
 chaleur-force
 
-Art. 1010) 1 La construction ou la transformation d'une installation productrice
+Art. 1011) 1 La construction ou la transformation d'une installation productrice
 d'électricité, alimentée aux combustibles fossiles ou utilisant des énergies
 renouvelables, est soumise à autorisation du service. Font exception les
 installations suivantes à condition qu'elles soient conçues et réalisées selon
@@ -312,7 +317,7 @@ conformément à l'état de la technique.
 
 Les centrales à cycle combiné ne sont pas soumises au présent article.
 
-10)
+11)
 
 4
 
@@ -326,7 +331,7 @@ Teneur selon A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
 CHAPITRE 3
 Isolation thermique des constructions
 Exigences et
-Art. 1111) 1Excepté pour les locaux frigorifiques, les serres et les halles
+Art. 1112) 1Excepté pour les locaux frigorifiques, les serres et les halles
 justification
 gonflables, les exigences requises en matière d’isolation thermique des
 concernant la
@@ -377,7 +382,7 @@ la valeur limite requise lors d'une précédente autorisation de construire.
 Les bâtiments à construire sont soumis en outre aux exigences du chapitre 4
 du présent règlement.
 
-11)
+12)
 
 Teneur selon A du 21 novembre 2007 (FO 2007 N° 89), A du 16 mars 2009 (FO 2009 N° 11)
 er
@@ -395,7 +400,7 @@ concernant la
 protection
 thermique en été
 
-Art. 11a12)
+Art. 11a13)
 
 1
 
@@ -414,7 +419,7 @@ solaire sont celles fixées par l'état de la technique.
 Dispenses et
 allègement
 
-Art. 1213) 1Un allègement des exigences de l’article 11 en matière d’isolation
+Art. 1214) 1Un allègement des exigences de l’article 11 en matière d’isolation
 thermique en hiver est possible pour:
 a) les bâtiments chauffés à moins de 10°C de manière active, excepté les
 chambres froides;
@@ -441,14 +446,14 @@ c) des projets pour lesquels il est établi, sur la base d'une procédure de cal
 reconnue, qu'il n'y aura pas une consommation accrue d'énergie.
 Dérogation
 
-Art. 1314) Les constructions érigées ou utilisées chaque année durant une
+Art. 1315) Les constructions érigées ou utilisées chaque année durant une
 période saisonnière peuvent, sur demande dûment motivée, faire l’objet d’une
 dérogation si le respect des exigences s’avère disproportionné.
 
 Locaux
 frigorifiques
 
-Art. 1415) 1Dans les locaux frigorifiques maintenus à une température
+Art. 1416) 1Dans les locaux frigorifiques maintenus à une température
 inférieure à 8°C, l’apport de chaleur moyen à travers les éléments constituant
 l’enveloppe du local ne doit pas dépasser 5 W/m2 par zone de température.
 Pour le calcul, on se fondera, d’une part, sur la température de conception du
@@ -457,7 +462,7 @@ a) dans les locaux chauffés: température de consigne pour le chauffage;
 b) vers l’extérieur: 20°C;
 c) vers le terrain ou les locaux non chauffés: 10°C.
 
-12)
+13)
 
 er
 
@@ -467,13 +472,13 @@ er
 Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010 et A du 1
 er
 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-14)
-er
-Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
 15)
 er
 Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
-13)
+16)
+er
+Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
+14)
 
 6
 
@@ -487,7 +492,7 @@ Serres et halles
 gonflables
 chauffées
 
-Art. 1516) 1Les serres artisanales et agricoles dans lesquelles la reproduction,
+Art. 1517) 1Les serres artisanales et agricoles dans lesquelles la reproduction,
 la production et la commercialisation de plantes imposent des conditions de
 croissance bien définies sont soumises aux exigences requises dans la
 recommandation de la Conférence des services cantonaux de l’énergie
@@ -510,13 +515,13 @@ Confort thermique
 et mesures de
 protection
 
-Art. 1717) Les performances requises par la norme SIA 180, Isolation
+Art. 1718) Les performances requises par la norme SIA 180, Isolation
 thermique et protection contre l'humidité dans les bâtiments" doivent être
 respectées. Ces performances s'appliquent en particulier aux domaines de
 l'étanchéité de l'enveloppe du bâtiment et des méthodes d'aération.
 
 Part maximale
-Art. 1818) 1Les bâtiments à construire et les extensions (surélévations,
+Art. 1819) 1Les bâtiments à construire et les extensions (surélévations,
 d'énergies non
 annexes, etc.) doivent être construits et équipés aux conditions cumulatives
 renouvelables et
@@ -545,7 +550,7 @@ dépasser 1000 m2.
 Les exigences du chapitre 3 du présent règlement restent cependant
 applicables.
 
-16)
+17)
 
 er
 
@@ -553,16 +558,16 @@ Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
 er
 er
 Teneur selon A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-18)
+19)
 er
 er
 Teneur selon A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-17)
+18)
 
 7
 
 740.10
-Principes de calcul Art. 2019)
+Principes de calcul Art. 2020)
 
 1
 
@@ -582,7 +587,7 @@ de vue de l’hygiène doit être garanti.
 L’électricité est pondérée d’un facteur 2.
 
 Utilisation active
-Art. 2120) Les bâtiments à construire ou ceux considérés comme tels doivent
+Art. 2121) Les bâtiments à construire ou ceux considérés comme tels doivent
 de l'énergie solaire être équipés de capteurs solaires thermiques couvrant plus de 50% des
 a) Principe
 
@@ -593,7 +598,7 @@ chaleur.
 
 b) Calcul
 
-Art. 21a21) 1La surface de l’installation solaire est à déterminer par calcul,
+Art. 21a22) 1La surface de l’installation solaire est à déterminer par calcul,
 l’électricité produite par une installation photovoltaïque étant pondérée d’un
 facteur de 2.
 2
@@ -612,7 +617,7 @@ installation solaire thermique et de 6 m2 pour une installation photovoltaïque 
 surface de l'installation solaire correspond à une surface nette).
 c) Dérogation
 
-Art. 21b22) Dans le cas où la construction ne peut pas être équipée de
+Art. 21b23) Dans le cas où la construction ne peut pas être équipée de
 capteurs solaires, le service peut accorder une dérogation si:
 a) la part maximale d’énergies non renouvelables est respectée par la
 production de chaleur et;
@@ -620,7 +625,7 @@ b) des mesures compensatoires, correspondant à la majorité des besoins en
 eau chaude sanitaire définis à l'article 20, alinéa 1, sont mises en œuvre sur
 l’enveloppe du bâtiment.
 
-19)
+20)
 
 er
 
@@ -631,15 +636,15 @@ er
 er
 avec effet au 1 janvier 2010 et A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1
 janvier 2013
-21)
-er
-er
-Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
 22)
 er
 er
 Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-20)
+23)
+er
+er
+Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
+21)
 
 8
 
@@ -650,7 +655,7 @@ d’énergies nonrenouvelables à
 l’aide de solutions
 standard
 
-Art. 21c23) L’exigence requise à l’article 18, alinéa 1, lettre a) est considérée
+Art. 21c24) L’exigence requise à l’article 18, alinéa 1, lettre a) est considérée
 comme satisfaite si l’une des solutions standard ci-dessous est exécutée dans
 les règles de l’art:
 1. Isolation thermique renforcée:
@@ -700,7 +705,7 @@ consommations recueillies préalablement.
 
 Les installations doivent être mises en service et réglées selon les règles de
 l'art et dotées d'un dossier d'exploitation spécifique à l'installation.
-23)
+24)
 
 er
 
@@ -718,7 +723,7 @@ peut demander d'examiner le protocole établi à ce moment-là.
 Production de
 chaleur
 
-Art. 2324) 1Les exigences requises en matière de pertes par effluents gazeux
+Art. 2325) 1Les exigences requises en matière de pertes par effluents gazeux
 sont fixées par les dispositions de la législation sur la protection de l'air
 (OPair).
 2
@@ -747,7 +752,7 @@ Chauffage de
 résidences
 secondaires
 
-Art. 23a25) 1Dans les habitations individuelles neuves qui seront occupées de
+Art. 23a26) 1Dans les habitations individuelles neuves qui seront occupées de
 manière intermittente, au moins deux niveaux de température ambiante
 doivent pouvoir être réglés à distance.
 2
@@ -764,7 +769,7 @@ Chauffe-eau et
 accumulateur de
 chaleur
 
-Art. 23b26) 1L'isolation thermique des chauffe-eau ainsi que celle des
+Art. 23b27) 1L'isolation thermique des chauffe-eau ainsi que celle des
 accumulateurs d'eau chaude sanitaire et de chaleur pour lesquels aucune
 exigence légale n'existe au niveau fédéral doit respecter les épaisseurs
 indiquées dans l'annexe 5.
@@ -781,15 +786,15 @@ sanitaire n’est autorisé dans les habitations que si:
 a) pendant la période de chauffe, l’eau chaude sanitaire est chauffée ou
 préchauffée avec le générateur de chaleur pour le chauffage, ou si
 
-24)
+25)
 
 Teneur selon A du 21 novembre 2007 (FO 2007 N° 89) et A du 16 mars 2009 (FO 2009 N°
 er
 11) avec effet au 1 janvier 2010
-25)
+26)
 er
 Introduit par A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
-26)
+27)
 er
 Introduit par A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010 et modifié par
 er
@@ -813,7 +818,7 @@ chauffage au
 mazout dans les
 bâtiments neufs
 
-Art. 23c27) Les chauffages au mazout dans les bâtiments neufs sont autorisés
+Art. 23c28) Les chauffages au mazout dans les bâtiments neufs sont autorisés
 par le service, pour autant que:
 a) l'article 21 du présent règlement soit respecté et;
 b) la justification d’une isolation thermique suffisante définie selon la norme
@@ -823,7 +828,7 @@ Distribution et
 émission de
 chaleur
 
-Art. 2428) 1Les systèmes d’émission de chaleur neufs ou mis à neuf doivent
+Art. 2429) 1Les systèmes d’émission de chaleur neufs ou mis à neuf doivent
 être dimensionnés et exploités de manière à ce que les températures de
 départ ne dépassent pas 50°C lorsque la température extérieure atteint la
 valeur servant au dimensionnement; pour les chauffages au sol, ce seuil est de
@@ -859,8 +864,8 @@ l’isolation thermique sera augmentée proportionnellement.
 
 Lors du remplacement d’une chaudière ou d’un chauffe-eau, les conduites
 existantes non isolées et accessibles doivent être isolées conformément aux
-27)
 28)
+29)
 
 er
 
@@ -897,7 +902,7 @@ en température uniquement à l'aide de rubans chauffants autorégulants
 asservis à une horloge ou à l'aide d'une pompe de circulation asservie à une
 horloge et un thermostat de commande.
 Utilisation des
-Art. 2529) La chaleur extraite d'un processus et les rejets de chaleur, en
+Art. 2530) La chaleur extraite d'un processus et les rejets de chaleur, en
 extraits et rejets de particulier ceux provenant de la production de froid et de processus artisanaux
 chaleur
 
@@ -908,7 +913,7 @@ requiert pas d’investissement disproportionné.
 Installations de
 ventilation
 
-Art. 2630) 1Les installations de ventilation avec air neuf et air rejeté doivent
+Art. 2631) 1Les installations de ventilation avec air neuf et air rejeté doivent
 être munies de récupérateurs ayant un indice de récupération de chaleur
 correspondant à l’état de la technique.
 2
@@ -953,8 +958,8 @@ c) si l'installation fonctionne moins de 1000 heures par année.
 Les installations de ventilation desservant des locaux ou des groupes de
 locaux aux affectations sensiblement différentes doivent être équipées de
 dispositifs permettant une exploitation différenciée.
-29)
 30)
+31)
 
 12
 
@@ -987,7 +992,7 @@ Refroidissement,
 humidification et
 déshumidification
 
-Art. 2731) 1Le montage de nouvelles installations ou le remplacement
+Art. 2732) 1Le montage de nouvelles installations ou le remplacement
 d’installations existantes de refroidissement et/ou d’humidification,
 respectivement de déshumidification, est toujours admis dès l’instant où la
 puissance électrique nécessaire au transport et au traitement des fluides, y
@@ -1015,7 +1020,7 @@ début des travaux.
 
 Le présent article ne s’applique qu’aux locaux dans lesquels séjournent des
 personnes.
-Chauffage de plein Art. 2832) 1Les chauffages de plein air (terrasses, rampes, chenaux, estrades,
+Chauffage de plein Art. 2833) 1Les chauffages de plein air (terrasses, rampes, chenaux, estrades,
 air
 etc.) doivent être exclusivement alimentés par des énergies renouvelables ou
 
@@ -1031,7 +1036,7 @@ b) des travaux de construction (mise sous toit) ou des mesures d’exploitation
 disproportionnés, et
 c) le chauffage de plein air est équipé d’un réglage thermique et
 hygrométrique.
-31)
+32)
 
 er
 
@@ -1040,7 +1045,7 @@ er
 Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010 et A du 1
 er
 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-32)
+33)
 er
 Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010 et A du 17
 mars 2010 (FO 2010 N° 11)
@@ -1058,7 +1063,7 @@ Chauffage
 électrique des
 locaux
 
-Art. 2933) 1Le montage de nouveaux chauffages électriques à résistance pour
+Art. 2934) 1Le montage de nouveaux chauffages électriques à résistance pour
 le chauffage principal ou d'appoint des bâtiments est interdit. Est considéré
 comme chauffage d’appoint toute installation visant à compléter un chauffage
 principal insuffisant pour couvrir la totalité du besoin de puissance.
@@ -1092,7 +1097,7 @@ Remplacement de
 chauffages
 électriques
 
-Art. 29a34) 1Il est interdit de remplacer un chauffage électrique à résistance
+Art. 29a35) 1Il est interdit de remplacer un chauffage électrique à résistance
 alimentant un système de distribution de chaleur par eau par un chauffage
 électrique fixe à résistance.
 2
@@ -1103,7 +1108,7 @@ installation au plus tard le 1er janvier 2030.
 dans les grands
 bâtiments
 
-Art. 3035) 1Dans les bâtiments à construire, les transformations ou les
+Art. 3036) 1Dans les bâtiments à construire, les transformations ou les
 changements d’affectation d’une surface de référence énergétique (AE) de plus
 de 1.000 m2, le respect des valeurs limites des besoins d’électricité annuels
 pour l’éclairage E’Li, et la ventilation E’V ou la ventilation/climatisation E’VCH,
@@ -1121,7 +1126,7 @@ Ventilation: s'il est démontré que la valeur limite de la puissance spécifiqu
 pour la ventilation pV est respectée, on peut renoncer à justifier le respect de
 la valeur limite de la consommation annuelle d'électricité pour la ventilation. On
 
-33)
+34)
 
 er
 
@@ -1130,11 +1135,11 @@ er
 Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010 et A du 1
 er
 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-34)
+35)
 er
 er
 Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-35)
+36)
 Teneur selon A du 21 novembre 2007 (FO 2007 N° 89), A du 16 mars 2009 (FO 2009 N° 11)
 er
 er
@@ -1157,13 +1162,13 @@ annuelle d'électricité pour la ventilation et la climatisation.
 Éclairage public
 existant
 
-Art. 30a36) Les réseaux d’éclairage public sont caractérisés par leur
+Art. 30a37) Les réseaux d’éclairage public sont caractérisés par leur
 consommation spécifique d’énergie en kWh par an et mètre courant.
 
 Nouvel éclairage
 public
 
-Art. 30b37) Les nouvelles installations d’éclairage ainsi que les installations
+Art. 30b38) Les nouvelles installations d’éclairage ainsi que les installations
 renouvelées doivent être conçues et réalisées selon l’état de la technique,
 notamment selon la norme suisse SN EN 13201 et les recommandations sur
 l’énergie dans l’éclairage public de l’association suisse pour l’éclairage. Les
@@ -1173,7 +1178,7 @@ dépassées.
 Éclairage public
 existant
 
-Art. 30c38) 1Sur demande du service, les propriétaires des réseaux
+Art. 30c39) 1Sur demande du service, les propriétaires des réseaux
 d’éclairage public lui communiquent leur consommation spécifique d’énergie et
 les types de luminaires utilisés.
 2
@@ -1185,7 +1190,7 @@ dans des délais raisonnables, permettant d’atteindre les valeurs cibles.
 publicitaire ou
 privé
 
-Art. 30d39) Les communes peuvent introduire, dans leurs règlement des
+Art. 30d40) Les communes peuvent introduire, dans leurs règlement des
 constructions (art. 25, al. 1, let. g LConstr.), les exigences à respecter en
 matière d'illumination de façades, de vitrines et de terrains de sport,
 d'enseignes et de réclames lumineuses, ainsi que pour tout autre éclairage
@@ -1196,7 +1201,7 @@ CHAPITRE 6
 Décompte individuel des frais de chauffage et d'eau chaude
 Equipement
 
-Art. 3140) 1Les bâtiments neufs et groupes de bâtiments neufs alimentés par
+Art. 3141) 1Les bâtiments neufs et groupes de bâtiments neufs alimentés par
 une production de chaleur centralisée, comportant au moins cinq unités
 d'occupation, doivent être équipés des appareils requis pour l'établissement du
 décompte individuel des frais de chauffage, respectivement d'eau chaude
@@ -1207,17 +1212,13 @@ Dans le cas de surfaces chauffantes, l'élément de construction séparant le
 système d'émission de chaleur de l'unité d'occupation adjacente doit présenter
 un coefficient de transmission de chaleur inférieur à 0,7 W/m2K.
 
-36)
+37)
 
 er
 
 er
 
 Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-er
-er
-Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-38)
 er
 er
 Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
@@ -1227,14 +1228,18 @@ er
 Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
 40)
 er
+er
+Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
+41)
+er
 Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
-37)
+38)
 
 15
 
 740.10
 Obligation
-Art. 31a41) 1En cas de remplacement complet du système de chauffage dans
+Art. 31a42) 1En cas de remplacement complet du système de chauffage dans
 d’équipement pour un bâtiment existant disposant d’une centrale de chauffe pour cinq unités
 les rénovations
 d’occupation ou plus, il faut équiper le bâtiment des appareils requis pour
@@ -1252,7 +1257,7 @@ chauffage par bâtiment doivent être installés lorsque plus de 75% de
 l'enveloppe d’un ou de plusieurs bâtiments est rénovée.
 Décompte
 
-Art. 3242) 1Dans les bâtiments ou groupes de bâtiments équipés, les frais de
+Art. 3243) 1Dans les bâtiments ou groupes de bâtiments équipés, les frais de
 chauffage et d'eau chaude sanitaire doivent faire l'objet de décomptes se
 fondant en majeure partie sur la consommation mesurée pour chaque unité
 d'occupation.
@@ -1273,7 +1278,7 @@ plausible, tandis que les autres unités continueront d'avoir leurs décomptes
 calculés sur la base de leurs consommations mesurées.
 Dispenses
 
-Art. 3343) Sont dispensés de l’obligation d’équiper et d’effectuer les
+Art. 3344) Sont dispensés de l’obligation d’équiper et d’effectuer les
 décomptes individuels de chauffage et d'eau chaude sanitaire les bâtiments et
 groupes de bâtiments:
 a) dont la puissance spécifique installée pour la production de chaleur (eau
@@ -1283,36 +1288,36 @@ b) qui remplissent les conditions du standard MINERGIE.
 c) Abrogée;
 d) Abrogée.
 
-CHAPITRE 6A44)
+CHAPITRE 6A45)
 Certificat énergétique des bâtiments
 a) Principe
 
-Art. 33a45) 1La classe énergétique d'un bâtiment est établie, soit à l'aide du
+Art. 33a46) 1La classe énergétique d'un bâtiment est établie, soit à l'aide du
 certificat énergétique cantonal des bâtiments (CECB®), soit à l'aide de
 Display®.
 2
 
 Le CECB® doit être établi par un expert agréé par la EnFK.
 
-41)
+42)
 
 er
 
 Introduit par A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
 er
 Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
-43)
-er
-Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
 44)
 er
-er
-Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
+Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
 45)
 er
 er
 Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-42)
+46)
+er
+er
+Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
+43)
 
 16
 
@@ -1323,7 +1328,7 @@ Display® doit être établi par un expert agréé par Display®.
 
 b) Établissement
 
-Art. 33b46) 1Les propriétaires doivent déterminer avant le 1er janvier 2018 les
+Art. 33b47) 1Les propriétaires doivent déterminer avant le 1er janvier 2018 les
 performances énergétiques des bâtiments suivants pour lesquels un permis de
 construire a été délivré avant le 1er janvier 1990:
 a) les bâtiments dont la surface de référence énergétique totale dépasse les
@@ -1337,20 +1342,20 @@ l’article 39, alinéa 2 de la loi, que pour les catégories d’ouvrages I, II
 définis au sens de la norme SIA 380/1
 c) Frais
 
-Art. 33c47) Les frais de détermination des performances énergétiques des
+Art. 33c48) Les frais de détermination des performances énergétiques des
 bâtiments sont à la charge des propriétaires
 
 d) Recommandations
 d’assainissement
 
-Art. 33d48) Lorsqu'il apparaît que la classe d'efficacité d'un bâtiment soumis à
+Art. 33d49) Lorsqu'il apparaît que la classe d'efficacité d'un bâtiment soumis à
 l'article 33b est égale ou inférieure à E, le service adresse à son propriétaire
 une liste de recommandations visant à ce que le bâtiment soit assaini de
 manière à gagner au moins une classe d'efficacité.
 
 e) Communication
 
-Art. 33e49) Pour les bâtiments du secteur public d’une surface de référence
+Art. 33e50) Pour les bâtiments du secteur public d’une surface de référence
 énergétique (AE) de plus de 1000 m2, soumis à l'article 33b, le CECB® ou
 Display® doit être affiché de manière visible pour le public.
 
@@ -1380,17 +1385,13 @@ En particulier, le bois sera envisagé en première priorité dans les installat
 de chauffage de puissance supérieure à 100 kW, situées dans des zones non
 desservies par des réseaux de gaz naturel ou de chaleur à distance.
 
-46)
+47)
 
 er
 
 er
 
 Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-er
-er
-Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-48)
 er
 er
 Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
@@ -1398,7 +1399,11 @@ Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
 er
 er
 Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-47)
+50)
+er
+er
+Introduit par A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
+48)
 
 17
 
@@ -1408,7 +1413,7 @@ construits ou
 subventionnés par
 le canton
 
-Art. 3650) 1Les bâtiments publics à construire par le canton ou ceux
+Art. 3651) 1Les bâtiments publics à construire par le canton ou ceux
 considérés comme tels doivent satisfaire au standard MINERGIE-P®.
 2
 
@@ -1424,7 +1429,7 @@ Les exceptions font l'objet d'une décision du Conseil d'Etat.
 Autres bâtiments
 publics neufs
 
-Art. 3751) 1Les bâtiments publics neufs appartenant aux communes ou à
+Art. 3752) 1Les bâtiments publics neufs appartenant aux communes ou à
 d'autres collectivités publiques et ne grevant pas le budget de l'Etat, doivent
 être construits et équipés de manière à répondre à l'article 21 du présent
 règlement et soit, satisfaire au standard MINERGIE®, soit atteindre pour
@@ -1433,7 +1438,7 @@ l'enveloppe thermique du bâtiment les valeurs cibles selon la norme SIA 380/1.
 
 Abrogé.
 
-Assainissement de Art. 3852) 1L’assainissement de bâtiments publics existants appartenant au
+Assainissement de Art. 3853) 1L’assainissement de bâtiments publics existants appartenant au
 bâtiments publics canton, ou de leurs installations, doit satisfaire au standard MINERGIE® en
 ou subventionnés
 tenant compte des principes énoncés à l'article 3 de la loi.
@@ -1458,7 +1463,7 @@ Les exceptions font l'objet d'une décision du Conseil d'Etat.
 Autres bâtiments
 publics assainis
 
-Art. 38a53) Les bâtiments publics assainis appartenant aux communes ou à
+Art. 38a54) Les bâtiments publics assainis appartenant aux communes ou à
 d'autres collectivités publiques et ne grevant pas le budget de l'Etat doivent
 l'être selon les principes de l'article 34 en tenant compte des principes de
 l'article 3 de la loi.
@@ -1475,17 +1480,13 @@ chauffent sont soumises à l'autorisation du service.
 Un bassin de moins de 8 m3 de contenance n'est pas considéré comme une
 piscine.
 
-50)
+51)
 
 er
 
 er
 
 Teneur selon A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-er
-er
-Teneur selon A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-52)
 er
 er
 Teneur selon A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
@@ -1493,7 +1494,11 @@ Teneur selon A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
 er
 er
 Teneur selon A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-51)
+54)
+er
+er
+Teneur selon A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
+52)
 
 18
 
@@ -1510,7 +1515,7 @@ récupérateur de chaleur.
 2. Pour piscines à
 l'air libre
 
-Art. 4154) 1La construction et l'assainissement de piscines à l’air libre
+Art. 4155) 1La construction et l'assainissement de piscines à l’air libre
 chauffées, ainsi que le renouvellement et la transformation d’envergure des
 installations qui les chauffent, ne sont admis que si elles sont chauffées
 intégralement par des énergies renouvelables ou des rejets de chaleur
@@ -1539,7 +1544,7 @@ CHAPITRE 9
 Gros consommateurs
 Principes
 
-Art. 4355) 1Le département peut exiger de chaque consommateur final,
+Art. 4356) 1Le département peut exiger de chaque consommateur final,
 localisé sur un site, qui a une consommation annuelle de chaleur supérieure à
 5 GWh ou une consommation annuelle d'électricité supérieure à 0,5 GWh (ciaprès: gros consommateur), qu'il l'analyse et qu'il prenne des mesures
 raisonnables visant à l'optimiser.
@@ -1558,7 +1563,7 @@ d’inconvénients majeurs au niveau de l’exploitation.
 Travail par
 objectifs
 
-Art. 4456) 1L'article précédent ne s'applique pas aux gros consommateurs qui
+Art. 4457) 1L'article précédent ne s'applique pas aux gros consommateurs qui
 s'engagent, de façon individuelle ou au sein d'un groupe, à atteindre un objectif
 d'évolution de leur consommation spécifique fixé par le Conseil d'Etat.
 2
@@ -1567,7 +1572,7 @@ Dans ce cas, le département passe avec les gros consommateurs des
 conventions individuelles ou collectives dans lesquelles sont fixés des objectifs
 de consommation à moyen et long termes. A cet effet, on prendra en compte
 l’efficacité avec laquelle l’énergie est utilisée au moment de la fixation des
-54)
+55)
 
 er
 
@@ -1576,10 +1581,10 @@ er
 Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010 et A du 1
 er
 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-55)
+56)
 er
 Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
-56)
+57)
 er
 Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010 et A du 17
 mars 2010 (FO 2010 N° 11)
@@ -1633,7 +1638,7 @@ leurs membres.
 Futurs gros
 consommateurs
 
-Art. 45a57) 1Lorsqu’il apparaît, dans le cadre d’une demande de permis de
+Art. 45a58) 1Lorsqu’il apparaît, dans le cadre d’une demande de permis de
 construire pour un bâtiment neuf, que l’occupant du site concerné deviendra
 un futur gros consommateur, le requérant peut être mis au bénéfice de l’article
 44. Dans ce cas, toutes les dispositions projetées allant au-delà du minimum
@@ -1644,7 +1649,7 @@ adapter à la baisse l’objectif d’évolution fixé par le Conseil d’Etat.
 La convention doit être établie dans un délai de 18 mois après l’octroi du
 permis de construire.
 
-57)
+58)
 
 20
 
@@ -1674,7 +1679,7 @@ Procédure et surveillance
 Dossier de
 demande
 
-Art. 4758) 1Tout projet énergétiquement significatif doit faire l'objet d'un
+Art. 4759) 1Tout projet énergétiquement significatif doit faire l'objet d'un
 dossier énergétique prouvant qu'il a été élaboré de manière à garantir une
 utilisation économe et rationnelle de l'énergie, dans le respect des exigences
 légales.
@@ -1733,7 +1738,7 @@ garantir une utilisation économe et rationnelle de l'énergie sont respectées.
 
 A défaut et s'il ne fait pas l'objet d'une dérogation, le projet est refusé.
 
-58)
+59)
 
 er
 
@@ -1746,7 +1751,7 @@ Teneur selon A du 1 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
 740.10
 Dérogations
 
-Art. 5159) 1Si des conditions extraordinaires rendent excessif le respect des
+Art. 5160) 1Si des conditions extraordinaires rendent excessif le respect des
 dispositions du présent règlement, le service peut accorder des dérogations
 aux diverses exigences dans la mesure où l’intérêt public ne s'y oppose pas.
 2
@@ -1768,7 +1773,7 @@ rentabilité prenant en compte les coûts externes de l'énergie.
 Attestation
 d’exécution
 
-Art. 51a60) 1Au terme des travaux et avant l'occupation ou respectivement la
+Art. 51a61) 1Au terme des travaux et avant l'occupation ou respectivement la
 mise en service de l’objet, le maître de l'ouvrage doit fournir à l'autorité
 compétente une attestation confirmant que l’exécution est conforme au projet
 accepté.
@@ -1815,21 +1820,21 @@ obligatoire à un
 chauffage à
 distance
 
-Art. 54a61) 1Lors de la définition d'une zone d'énergie de réseau, la commune
+Art. 54a62) 1Lors de la définition d'une zone d'énergie de réseau, la commune
 fait approuver par le département le tarif de vente de la chaleur facturé aux
 clients qui auront l'obligation de se raccorder au sens de l'article 20 de la loi.
 
-59)
+60)
 
 er
 
 Teneur selon A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010 et A du 1
 er
 octobre 2012 (FO 2012 N° 40) avec effet au 1 janvier 2013
-60)
+61)
 er
 Introduit par A du 16 mars 2009 (FO 2009 N° 11) avec effet au 1 janvier 2010
-61)
+62)
 er
 er
 Introduit par A du 1 octobre 2012(FO 2012 N° 40) avec effet au 1 janvier 2013
@@ -1850,7 +1855,7 @@ Fonds cantonal de l'énergie
 Délégation de
 compétences
 
-Art. 5562) La compétence du Conseil d'Etat de décider de l'utilisation du fonds
+Art. 5563) La compétence du Conseil d'Etat de décider de l'utilisation du fonds
 cantonal de l'énergie est déléguée:
 a) au service pour les dépenses inférieures à 100.000 francs;
 b) au département pour les dépenses supérieures.
@@ -1860,25 +1865,25 @@ Dispositions finales
 Abrogation du
 droit antérieur
 
-Art. 5663)
+Art. 5664)
 
 1
 
 Sont abrogés dès l'entrée en vigueur du présent règlement:
 
 a) l'arrêté concernant l'utilisation rationnelle de l'énergie dans le bâtiment
-(AURE), du 23 décembre 199664);
+(AURE), du 23 décembre 199665);
 b) l'arrêté concernant le décompte individuel des frais de chauffage (DIFC) et
-d'eau chaude (DIFEC) dans les bâtiments neufs, du 15 mai 199565);
-c) l'arrêté concernant les piscines chauffées (APIC), du 14 décembre 199866);
+d'eau chaude (DIFEC) dans les bâtiments neufs, du 15 mai 199566);
+c) l'arrêté concernant les piscines chauffées (APIC), du 14 décembre 199867);
 d) l'arrêté concernant le chauffage électrique des locaux (ACEL), du 14
-décembre 199867);
+décembre 199868);
 e) l'arrêté concernant les installations utilisant de l'énergie renouvelable, du 9
-septembre 198168);
+septembre 198169);
 f) l'arrêté concernant l'utilisation des énergies renouvelables dans les
 bâtiments appartenant au canton et aux communes, du 23 décembre
-199669).
-g) l’arrêté concernant les coûts externes de l’énergie ACEE du 11 juin 200370).
+199670).
+g) l’arrêté concernant les coûts externes de l’énergie ACEE du 11 juin 200371).
 Entrée en vigueur
 
 Art. 57 1Le présent règlement entre en vigueur le 1er janvier 2003, sous
@@ -1892,40 +1897,36 @@ Les articles 18 à 21 entrent en vigueur le 1er janvier 2004.
 Le présent règlement fera l'objet d'une publication dans la Feuille officielle et
 sera inséré au Recueil de la législation neuchâteloise.
 
-62)
+63)
 
 Teneur selon A du 17 mars 2010 (FO 2010 N° 11)
 er
 er
 Teneur selon A du 1 octobre 2012(FO 2012 N° 40) avec effet au 1 janvier 2013
-64)
-FO 1997 N° 1
 65)
-FO 1995 N° 38
+FO 1997 N° 1
 66)
-FO 1998 N° 97
+FO 1995 N° 38
 67)
 FO 1998 N° 97
 68)
-RLN VIII 64
+FO 1998 N° 97
 69)
-FO 1997 N° 1
+RLN VIII 64
 70)
+FO 1997 N° 1
+71)
 RSN 740.104
-63)
+64)
 
 23
 
 740.10
-ANNEXES71)
+ANNEXES72)
 Annexe 1 (art. 10, al.2)
 Usage de l'énergie dans les installations productrices d'électricité alimentées
 aux combustibles fossiles (CCF)
-th
-
-+
-
-él
+th + él
 
 80%
 
@@ -1936,18 +1937,13 @@ Domaine
 interdit
 60%
 
-él
-
+él
 33%
 
 55%
 
 Annexe 2 (art.11, al. 2)
-Valeurs limites des coefficients de transmission thermique U,
-
-et
-
-pour les bâtiments à construire
+Valeurs limites des coefficients de transmission thermique U,  et  pour les bâtiments à construire
 
 Valeurs limites Uli en
 Valeurs limites Uli en
@@ -2014,7 +2010,7 @@ caissons de stores
 0,50
 0,50
 
-71)
+72)
 
 24
 
@@ -2023,7 +2019,7 @@ er
 11) avec effet au 1 janvier 2010
 
 740.10
-Coefficient linéique de transmission thermique
+Coefficient linéique de transmission thermique 
 Type 1:
 Type 2:
 Type 3:
@@ -2036,7 +2032,7 @@ interruption de l'enveloppe isolante vers les
 arêtes horizontales ou verticales
 appui de fenêtre contre mur
 
-Coefficient ponctuel de transmission thermique
+Coefficient ponctuel de transmission thermique 
 élément ponctuel traversant l’isolation thermique
 
 valeurs limites
@@ -2128,7 +2124,7 @@ changements d’affectation
 Qh,li0
 MJ/m2
 
-Qh,li
+Qh,li
 MJ/m2
 
 I
@@ -2239,20 +2235,13 @@ chaleur
 Epaisseur de l'isolation
 thermique
 
-Capacité en litres
-si
-
-> 0.03 W/mK jusqu'à
-W/mK
-
 Epaisseur de l'isolation
 thermique
 
-0.05
+si  > 0.03 W/mK jusqu'à   0.05
+W/mK
 
-si
-
-0.03 W/mK
+si   0.03 W/mK
 
 jusqu'à 400 litres
 
@@ -2272,6 +2261,8 @@ supérieur à 2.000 litres
 
 120 mm
 
+Capacité en litres
+
 Annexe 6 (art. 24 al.2 et 4)
 Epaisseur de l'isolation thermique des conduites de chauffage et d'eau chaude sanitaire
 Diamètre de la conduite
@@ -2284,7 +2275,10 @@ Epaisseur de l'isolation
 
 [pouce]
 
-si
+si  > 0.03 W/mKjusqu'à  
+0.05 W/mK
+
+si   0.03 W/mK
 
 10 - 15
 
@@ -2333,13 +2327,6 @@ si
 120 mm
 
 80 mm
-
-> 0.03 W/mKjusqu'à
-0.05 W/mK
-
-si
-
-0.03 W/mK
 
 Annexe 7 (art. 24 al.5)
 Coefficient linéique de transmission de chaleur pour les conduites enterrées en W/mK
