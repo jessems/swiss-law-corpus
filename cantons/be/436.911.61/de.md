@@ -1,0 +1,29 @@
+---
+jurisdiction: "BE"
+number: "436.911.61"
+title: "Studienreglement für das Masterstudium Stufenerweiterung Sekundarstufe I"
+lang: "de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/133621/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23826"
+format: "pdf"
+---
+
+436.911.61
+2. Dezember 2011
+
+Studienreglement
+für das Masterstudium Stufenerweiterung Sekundarstufe I
+Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes in der Bernischen Amtlichen
+Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
+Der Erlass kann bei folgender Stelle bezogen werden:
+PH Bern
+Rektorat
+Fabrikstrasse 2
+3012 Bern
+Anhang
+2.12.2011 R
+BAG 13–45, in Kraft am 1. 8. 2011
+Änderungen
+11.6.2013 R
+BAG 13–56, in Kraft am 1. 8. 2013
