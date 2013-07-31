@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.91"
 title: "Gesetz über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/113637/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/113641/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20969"
 format: "pdf"
 ---
@@ -73,8 +73,8 @@ Art. 5
 Tâches fondamentales
 1 La Haute école pédagogique a pour tâche première d'assurer la formation de base et la formation
 
-continue du corps enseignant des degrés préscolaire et primaire, des cycles secondaires I et II ainsi que la
-formation à l'enseignement spécialisé.
+continue du corps enseignant des degrés préscolaire, primaire et secondaires I et II [Teneur du 21. 3. 2012]
+ainsi que la formation à l'enseignement spécialisé.
 2 Elle inculque des compétences techniques, pédagogiques, didactiques ainsi qu'un savoir-faire en
 
 matière de conseil et d'appréciation. Elle développe les connaissances interdisciplinaires, l'esprit critique,
@@ -85,8 +85,8 @@ proposant des filières d'études orientées vers la pratique.
 milieux scientifiques et la pratique et intègre les résultats à l'enseignement.
 4 Elle garantit aux professionnels les cours de préparation nécessaires aux formations de base,
 
-notamment les cours de préparation aux formations de base pour l'enseignement aux degrés préscolaire
-et primaire et au cycle secondaire I. Le Conseil-exécutif règle les modalités de détail par voie
+notamment les cours de préparation aux formations de base pour l'enseignement aux degrés préscolaire,
+primaire et secondaire I [Teneur du 21. 3. 2012] . Le Conseil-exécutif règle les modalités de détail par voie
 d'ordonnance.
 5 Elle fournit des prestations de services dans le domaine des médias didactiques.
 6 Elle fournit des prestations de services et propose des cours de formation continue à des tiers.
@@ -1256,3 +1256,5 @@ Articles 3, 5, 18, 19, 22, 27a, 29, 30, 31a, 36, 37, alinéa 1, lettre c, 39, al
 55, 55a, 56, 60, 62, 66, 71.
 2. Les autres dispositions modifiées entreront en vigueur à une date ultérieure sur la base d'un
 arrêté séparé.
+21.3.2012 L
+ROB 12–61 (II.); L sur l'école obligatoire (LEO); en vigueur dès le 1. 8. 2013
