@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "214.101"
 title: "Règlement d'exécution de la loi sur le traitement des actes à cause de mort et actes similaires"
 lang: "fr"
-version: "2012-10-17"
-source: "https://www.lexfind.ch/tolv/64150/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64152/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12272"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ d'exécution de la loi sur le traitement des actes à cause de
 mort et actes similaires (RE-LACDM)
 
 Etat au
-17 octobre 2012
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le traitement des actes à cause de mort et actes similaires
@@ -32,7 +33,7 @@ CHAPITRE PREMIER
 Organisation
 Département
 
-Article premier Le Département de la justice, de la sécurité et des finances
+Article premier2) Le Département de la justice, de la sécurité et de la culture
 (ci-après: le département) est chargé de l'application de la LACDM.
 
 Service
@@ -61,23 +62,28 @@ Traitement des
 données
 personnelles
 
-Art. 52) Sont autorisés à traiter des données personnelles en lien avec la
+Art. 53) Sont autorisés à traiter des données personnelles en lien avec la
 LACDM ou à communiquer des données sous forme électronique:
 a) les communes;
-b) l'office des impôts immobiliers et de succession;
-c) le service des contributions;
-d) l'office des poursuites;
 o
 
 FO 2010 N 51
 1)
 RSN 214.10
 2)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+3)
 Teneur selon A du 17 octobre 2012 (FO 2012 N° 42) avec effet immédiat
 
 1
 
 214.101
+b) l'office des impôts immobiliers et de succession;
+c) le service des contributions;
+d) l'office des poursuites;
 e) l'office des faillites;
 f) le service informatique de l'entité neuchâteloise;
 g) le greffe du tribunal civil.
@@ -86,15 +92,15 @@ Maître des fichiers
 Art. 6 Le département est le maître des fichiers
 l'accomplissement des tâches découlant de la LACDM.
 
-constitués
-
-pour
-
 Renvoi
 
 Art. 7 Les dispositions législatives et réglementaires relatives au guichet
 sécurisé unique (GSU) règlent au surplus les autorisations d'accès et les
 modalités d'établissement et d'exécution des fichiers.
+
+constitués
+
+pour
 
 CHAPITRE 4
 Répertoire des actes à cause de mort
@@ -117,7 +123,7 @@ Art. 9
 
 1
 
-Le présent règlement entre en vigueur le 1 er janvier 2011.
+Le présent règlement entre en vigueur le 1er janvier 2011.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
