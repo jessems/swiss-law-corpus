@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.111"
 title: "Verordnung über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.111/versions/1625/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.111/versions/1778/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/679"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Vollzug von Strafen und Massnahmen
 
 (Strafvollzugsverordnung, SMV)
 
-Vom 09.07.2003 (Stand 01.01.2013)
+Vom 09.07.2003 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -138,7 +138,7 @@ beschliesst:
 
 ###### § 15 \* 5. Weitere Vollzugsanstalten
 
-<sup>1</sup> Das Departement Volkswirtschaft und Inneres entscheidet über den Fortbestand, Um- und Ausbau bestehender und die Schaffung neuer Einrichtungen für den Vollzug aller Arten von freiheitsentziehenden Sanktionen. Die Zuständigkeit des Grossen Rats gemäss § 16 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung sowie die Kompetenzordnung des Finanzhaushaltsrechts bleiben vorbehalten. \*
+<sup>1</sup> Das Departement Volkswirtschaft und Inneres entscheidet über den Fortbestand, Um- und Ausbau bestehender und die Schaffung neuer Einrichtungen für den Vollzug aller Arten von freiheitsentziehenden Sanktionen. Die Zuständigkeit des Grossen Rats gemäss § 16 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung sowie die Kompetenzordnung gemäss den Vorschriften über die Steuerung von Aufgaben und Finanzen bleiben vorbehalten. \*
 
 ###### § 16 \* 6. Psychiatrische Klinik Königsfelden und andere Massnahmenvollzugsanstalten
 
@@ -1142,6 +1142,7 @@ Pfirter
 | 27.06.2012 | 01.01.2013 | § 6 | Titel geändert | 2012/5-09 |
 | 27.06.2012 | 01.01.2013 | § 6 Abs. 1 | geändert | 2012/5-09 |
 | 27.06.2012 | 01.01.2013 | § 88 Abs. 1 | geändert | 2012/5-09 |
+| 05.12.2012 | 01.08.2013 | § 15 Abs. 1 | geändert | 2013/1-17 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1189,6 +1190,7 @@ Pfirter
 | § 14 Abs. 3 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
 | § 15 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 362 |
 | § 15 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
+| § 15 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 16 | 22.11.2006 | 01.01.2007 | totalrevidiert | 2006 S. 338 |
 | § 17 Abs. 1 | 22.11.2006 | 01.01.2007 | geändert | 2006 S. 339 |
 | § 17 Abs. 1 | 23.06.2010 | 01.01.2011 | geändert | 2010/5-12 |
