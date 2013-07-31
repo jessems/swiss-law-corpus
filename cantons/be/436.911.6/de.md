@@ -1,0 +1,37 @@
+---
+jurisdiction: "BE"
+number: "436.911.6"
+title: "Studienreglement für das Bachelor- und Masterstudium Sekundarstufe I"
+lang: "de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/133631/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/23829"
+format: "pdf"
+---
+
+436.911.6
+14. September 2005
+
+Studienreglement für das Bachelor- und Masterstudium
+Sekundarstufe I [Titel Fassung vom 5. 6. 2012]
+Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes in der Bernischen Amtlichen
+Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
+Der Erlass kann bei folgender Stelle bezogen werden:
+PH Bern
+Rektorat
+Fabrikstrasse 2
+3012 Bern
+Anhang
+14.9.2005 R
+BAG 05–116, in Kraft am 1. 9. 2005
+Änderungen
+19.9.2006 R
+BAG 07–3, in Kraft am 1. 9. 2006
+16.5.2007 R
+BAG 07–63, in Kraft am 1. 6. 2007
+7.8.2008 R
+BAG 08–83, in Kraft am 1. 8. 2008
+5.6.2012 R
+BAG 12–55, in Kraft am 1. 8. 2012
+11.6.2013 R
+BAG 13–55, in Kraft am 1. 8. 2013
