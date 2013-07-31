@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.100"
 title: "Arrêté adoptant le tableau des fonctions des différents services de l'administration cantonale"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60382/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60383/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11426"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ adoptant le tableau des fonctions des différents services
 de l'administration cantonale
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -55,13 +56,10 @@ Art. 3 Les suppléments actuels de traitement sont intégrés dans les nouvelles
 classes de traitement.
 Art. 4 L'arrêté adoptant le tableau des fonctions des différents services de
 l'administration cantonale, du 10 décembre 2003, est abrogé3).
-Art. 54)
 
-1
+o
 
-Le présent arrêté entre immédiatement en vigueur.
-
-FO 2005 No 31
+FO 2005 N 31
 1)
 RSN 152.510
 2)
@@ -71,10 +69,16 @@ FO 2003 N° 96
 
 1
 
-152.511.100
+152.51.100
+Art. 54)
+
+1
+
+Le présent arrêté entre immédiatement en vigueur.
+
 2
 
-Le Département de la justice, de la sécurité et des finances est chargé de
+Le Département de la justice, de la sécurité et de la culture est chargé de
 l'exécution du présent arrêté, qui sera publié dans la Feuille officielle et inséré
 au Recueil de la législation neuchâteloise.
 
@@ -82,4 +86,7 @@ au Recueil de la législation neuchâteloise.
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
