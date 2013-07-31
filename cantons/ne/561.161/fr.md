@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.161"
 title: "Arrêté relatif à la facturation des frais de sécurité publique des manifestations sportives exposées à la violence"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63680/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12153"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des manifestations sportives exposées à la violence
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale instituant des mesures visant au maintien de la sûreté
@@ -121,8 +121,8 @@ d) voies de
 recours
 
 Art. 86) 1Les factures établies en vertu du présent arrêté peuvent faire l'objet
-d'un recours auprès du Département de la justice, de la sécurité et des
-finances (ci-après: le département).
+d'un recours auprès du Département de la justice, de la sécurité et de la
+culture (ci-après: le département).
 2
 
 Les décisions du département peuvent faire l'objet d'un recours au Tribunal
@@ -147,11 +147,16 @@ neuchâteloise.
 
 5)
 6)
+
 7)
 
 2
 
 RS 281.1
 er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011. La
+désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 RSN 152.130
