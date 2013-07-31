@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.515.4"
 title: "Arrêté concernant une généralisation au niveau cantonal du projet pilote de remédier à une non-promotion au niveau secondaire 1"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/64109/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64110/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12260"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ secondaire 1
 
 Etat au
 er
-1 juillet 2011
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire (LOS), du 28 mars 19841);
@@ -78,12 +78,12 @@ RSN 410.515.1
 410.515.4
 Durée du projet
 
-Art. 5 1Le présent projet pilote est entré en vigueur dès l'année scolaire 20102011. Il se poursuit pour une seconde année à la rentrée scolaire 2011-2012.
+Art. 5)4 1Le présent projet pilote est entré en vigueur dès l'année scolaire
+2010-2011. Il se poursuit pour une seconde année à la rentrée scolaire 20112012.
 2
 
-Au terme de cette période, le Département de l'éducation, de la culture et des
-sports (ci-après: le département) procèdera à une évaluation puis, cas
-échéant, à une généralisation du processus.
+Au terme de cette période, le Département de l'éducation et de la famille (ciaprès: le département) procèdera à une évaluation puis, cas échéant, à une
+généralisation du processus.
 
 TITRE II
 Application du projet
@@ -137,19 +137,24 @@ TITRE III
 Aspects financiers
 Coûts
 
-2
-
 Art. 11 Les coûts occasionnés par la rédaction des tests seront à la charge
 de l'Etat et ceux des cours de soutien et de suivi scolaire seront répartis entre
 L'Etat et les communes, selon la clef de répartition en vigueur.
+4)
+
+2
+
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 410.515.4
 TITRE IV
 Dispositions finales
 Application
 
-Art. 12 Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté.
+Art. 12 Le département est chargé de l'application du présent arrêté.
 
 Publication et
 entrée en vigueur
