@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121.1"
 title: "Mittelschuldirektionsverordnung"
 lang: "de"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/131773/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/131795/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23441"
 format: "pdf"
 ---
@@ -383,9 +383,11 @@ französischsprachigen Kantonsteil
 Art. 24
 Beurteilung und Schullaufbahnentscheide im 8. und 9. Schuljahr
 Die Beurteilung und die Schullaufbahnentscheide im 8. und 9. Schuljahr sind in der Direktionsverordnung
-vom 7. Mai 2002 über die Beurteilung und Schullaufbahnentscheide in der Volksschule (DVBS) [BSG
-432.213.11] geregelt und definieren für die «sections préparant aux écoles de maturité (section p)» die
-Aufnahme in den gymnasialen Bildungsgang auf Beginn des 9. Schuljahrs.
+vom 7. Mai 2002 über die Beurteilung und Schullaufbahnentscheide in der Volksschule (DVBS)
+[Aufgehoben durch DirektionsV vom 14. 5. 2013 über die Beurteilung und Schullaufbahnentscheide in der
+Volksschule, BSG 432.213.11] geregelt und definieren für die «sections préparant aux écoles de maturité
+
+(section p)» die Aufnahme in den gymnasialen Bildungsgang auf Beginn des 9. Schuljahrs.
 Art. 25
 Übertritte aus dem 9. Schuljahr von öffentlichen Schulen des Kantons Bern 1. Übertrittsverfahren,
 Anmeldung
@@ -512,12 +514,7 @@ Schuljahrs prüfungsfrei aufgenommen.
 
 prüfungsfrei aufgenommen, sofern der Abschluss von der Schweizerischen Konferenz der kantonalen
 Erziehungsdirektoren (EDK) anerkannt ist.
-3 Schülerinnen und Schüler einer vom Bundesamt für Berufsbildung und Technologie (BBT) anerkannten
-
-Handelsmittelschule werden auf Beginn des 11. Schuljahrs prüfungsfrei aufgenommen, wenn die Schule
-bestätigt, dass die Leistungen vorbehältlich des Praktikums und der Berufsmaturitätsarbeit für die
-Ausstellung des Berufsmaturitätsausweises ausreichend sind.
-
+3 ... [Aufgehoben am 18. 6. 2013]
 4 Inhaberinnen und Inhaber von andern Mittelschulabschlüssen werden auf Beginn des 11. Schuljahrs
 
 prüfungsfrei aufgenommen, wenn [Einleitungssatz Fassung vom 28. 6. 2010]
@@ -594,7 +591,6 @@ Zulassungsbeschränkungen
 1 Im Falle von Zulassungsbeschränkungen für die Aufnahme in Bildungsgänge, die zu einer
 
 zweisprachigen Maturität führen, sind folgende Kriterien massgebend:
-
 a
 
 im deutschsprachigen Kantonsteil der höhere Durchschnitt der für die Promotion massgebenden
@@ -690,9 +686,9 @@ Ergänzungsfach.
 2 Im ersten Semester des letzten Ausbildungsjahrs ist auch die Note für die Maturaarbeit für die Promotion
 
 massgebend.
-
 Art. 41
 Promotionsbedingungen
+
 1 Ein Zeugnis ist genügend, wenn von den für die Promotion massgebenden Noten
 
 a
@@ -765,11 +761,11 @@ Nichtpromotion
 
 ausgeschlossen. Sie können die Ausbildung im entsprechenden ordentlichen gymnasialen Bildungsgang
 fortsetzen.
-
 2 Die Schulleitung kann eine Wiederholung im besonderen Bildungsgang bewilligen. wenn die
 
 Nichtpromotion auf wichtige unterrichtsfremde Gründe wie längere Krankheit oder besondere persönliche
 Umstände oder auf andere Gründe als auf die Zweisprachigkeit des Bildungsgangs zurückzuführen ist.
+
 2.2.3 Bildungsgänge, die besondere Begabungen unterstützen
 Art. 46
 Promotionsbedingungen
@@ -834,6 +830,7 @@ Bildungsgang weiterhin gewährt, wenn die Bestimmungen von Artikel 46 bis 49 sin
 2 In ordentlichen Bildungsgängen müssen bei einer Verlängerung der nachobligatorischen Ausbildung auf
 
 mehr als drei Schuljahre zur Förderung besonderer Begabungen nicht in jedem Semester alle gemäss
+
 Lektionentafel für die Promotion massgebenden Zeugnisnoten gesetzt werden.
 3 In ordentlichen Bildungsgängen kann bei Schülerinnen und Schülern mit besonderen Begabungen im 9.
 
@@ -895,6 +892,7 @@ Arbeit in wesentlichen Bereichen erweitert und wiederum präsentiert haben.
 
 weiteren Maturitätsprüfung unter Aufsicht des Kantons zugelassen.
 Art. 57
+
 Umfang der Prüfung
 1 Die Prüfung soll ermitteln, ob die Kandidatinnen und Kandidaten die allgemeine Hochschulreife (Art. 5
 
@@ -956,6 +954,7 @@ Prüfungszeit zusätzlich zu prüfen.
 
 einem Beschwerdefall dargelegt werden kann.
 Art. 63
+
 Sonderregelungen
 1 Die Präsidentin oder der Präsident der KMK kann Sonderregelungen für die Prüfung einzelner
 
@@ -1025,11 +1024,11 @@ Rechtsmittelbelehrung.
 Art. 68
 Maturitätsausweis
 1 Die Schule stellt den Maturitätsausweis nach Artikel 20 MAR aus.
-
 2 Der Maturitätsausweis wird von der Erziehungsdirektorin oder dem Erziehungsdirektor, von der
 
 Präsidentin oder dem Präsidenten der KMK sowie von dem Schulleitungsmitglied, welches die Schule
 gegen aussen vertritt, als Rektorin oder Rektor unterschrieben.
+
 3 Er enthält bei Schülerinnen und Schülern, die einen gymnasialen Bildungsgang mit besonderen
 
 Aufgaben abschliessen, eine entsprechende Bemerkung.
@@ -1098,11 +1097,11 @@ der Qualität der Auseinandersetzung mit dem Berufsfeld im Rahmen des Berufswahl
 
 den Besuch des gymnasialen Unterrichts im 9. Schuljahr (Anhang 2).
 Art. 73
-
 3. Empfehlungsentscheid aufgrund der Beurteilung
 1 Die Schulleitung der abgebenden Schule fällt auf Antrag der Klassenlehrkraft am Ende des ersten
 
 Semesters des 9. Schuljahrs den Empfehlungsentscheid und eröffnet diesen den Eltern mit einer
+
 Verfügung.
 2 Erfolgt keine Empfehlung für eine prüfungsfreie Aufnahme, können die Eltern die Schülerin oder den
 
@@ -1161,9 +1160,9 @@ einer Prüfung.
 2 Die Eltern melden Schülerinnen und Schüler, die einen Fachmittelschulbildungsgang besuchen wollen,
 
 bis Ende Januar auf besonderem Formular bei ihrer Schulleitung an.
-
 Art. 80
 2. Beurteilung
+
 1 Die Beurteilung erfolgt auf Sekundarschulniveau in den Fächern Französisch, Deutsch und Mathematik.
 2 Schülerinnen und Schüler werden aufgrund der Beurteilung aufgenommen, wenn sie im
 
@@ -1240,6 +1239,7 @@ Art. 86
 
 Kantone wird die entsprechende Empfehlung der bisher besuchten Schule oder ein entsprechendes
 Prüfungsresultat übernommen.
+
 2 Die Aufnahme erfolgt gemäss Artikel 7 Absatz 1 provisorisch und sofern freie Plätze vorhanden sind.
 
 Regionale Schulabkommen bleiben vorbehalten.
@@ -1315,10 +1315,10 @@ vergleichbarer Dauer.
 2 Für das Berufsfeld Soziale Arbeit muss das Praktikum direkten Kontakt zu betreuenden Personen
 
 sicherstellen und mindestens zwölf Wochen dauern.
-
 3 Für andere Berufsfelder entspricht das Praktikum mindestens den Minimalanforderungen gemäss dem
 
 EDK-Anerkennungsreglement.
+
 4 Über die Anerkennung des Praktikums entscheidet die Schulleitung der Fachmittelschule.
 
 3.2 Promotionen
@@ -1404,6 +1404,7 @@ nach Artikel 46 bis 49.
 
 Schuljahre zur Förderung besonderer Begabungen nicht in jedem Semester alle gemäss Lektionentafel für
 die Promotion massgebenden Zeugnisnoten gesetzt werden.
+
 3 Die detaillierten Promotionsbestimmungen sind vorgängig in einer Vereinbarung zwischen der Schülerin
 
 oder dem Schüler beziehungsweise den Eltern und der Schulleitung schriftlich festzuhalten.
@@ -1470,8 +1471,8 @@ bisherigen Absatz 4]
 
 3.3 Fachmittelschulausweis- und Fachmaturitätsprüfungen
 Art. 98
-
 Zeitpunkt der Prüfungen
+
 Die Präsidentin oder der Präsident der Kantonalen Prüfungskommission Fachmittelschulen (KPFMS)
 bestimmt im Einvernehmen mit den Schulleitungen den Zeitpunkt der Prüfungen und den Prüfungsplan.
 3.3.1 Fachmittelschulausweisprüfungen
@@ -1634,6 +1635,7 @@ Mittel aller zum FMS-Ausweisfach gehörenden massgebenden Zeugnisnoten des letzt
 2 An Mittelschulen privater Anbieter mit anerkanntem Fachmittelschulabschluss legt die Schulleitung die
 
 Erfahrungsnoten vor Beginn der Prüfungen durch Verfügung fest.
+
 3 Die Prüfungsnote ist das ungerundete arithmetische Mittel der schriftlichen und mündlichen
 
 Prüfungsnote eines Faches.
@@ -1697,7 +1699,6 @@ Art. 114
 3.3.2 Fachmaturitätsprüfungen
 Art. 115
 Anmeldung
-
 1 Die Anmeldung zur Fachmaturitätsprüfung erfolgt spätestens ein Jahr nach Beginn des
 
 Fachmaturitätsmoduls.
@@ -3513,3 +3514,6 @@ BAG 09–16, in Kraft am 1. 3. 2009
 BAG 10–59, in Kraft am 1. 8. 2010
 28.11.2011 DV
 BAG 12–5, in Kraft am 1. 1. 2012 bzw. 1. 4. 2012 (Art. 123a und Art. 125 Absatz 1)
+
+18.6.2013 DV
+über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 13–57 (II.), in Kraft am 1. 8. 2013
