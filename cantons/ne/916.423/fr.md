@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.423"
 title: "Règlement concernant la police sanitaire des abeilles"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/56923/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56924/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10777"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 concernant la police sanitaire des abeilles
 
 Etat au
-28 mai 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les mesures à prendre pour combattre les épizooties, du
@@ -31,9 +32,9 @@ arrête:
 
 I. Organisation
 Article premier3) La lutte contre les maladies des abeilles soumises à
-déclaration obligatoire est organisée par le Département de la gestion du
-territoire (ci-après: le département) et le service de la consommation et des
-affaires vétérinaires (ci-après: le service).
+déclaration obligatoire est organisée par le Département du développement
+territorial et de l'environnement (ci-après: le département) et le service de la
+consommation et des affaires vétérinaires (ci-après: le service).
 Art. 2 Un inspecteur cantonal des ruchers et un adjoint secondent le
 vétérinaire cantonal dans la lutte contre les maladies des abeilles.
 Art. 34) Le territoire du canton est divisé en cercles d'inspection des ruchers.
@@ -48,18 +49,21 @@ Ils peuvent remplir leurs fonctions jusqu'à l'âge de 65 ans révolus.
 
 Art. 66) 1Le service et l'inspecteur cantonal des ruchers organisent en
 collaboration avec la section apicole les cours d'instruction et de
-perfectionnement des inspecteurs des ruchers et de leurs suppléants,
 RLN IV 428
 1)
 RS 916.40
 2)
 RS 916.401
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 17 novembre 2010 (FO 2010 N°
-46) avec effet au 1er janvier 2011 et A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet
-immédiat
+er
+Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 janvier 2011. La
+désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 4)
-Teneur selon A du 3 juillet 1996 (FO 1996 No 50)
+o
+Teneur selon A du 3 juillet 1996 (FO 1996 N 50)
 5)
 Teneur selon R du 31 mars 1999 (FO 1999 N° 27)
 6)
@@ -71,6 +75,7 @@ er
 1
 
 916.423
+perfectionnement des inspecteurs des ruchers et de leurs suppléants,
 conformément à l'article 310, alinéa 1, de l'ordonnance sur les épizooties
 (OFE), du 27 juin 19957).
 2
@@ -95,7 +100,7 @@ son représentant alors qu'il a été régulièrement convoqué, une nouvelle vi
 aura lieu aux frais de l'apiculteur.
 Art. 98) Un numéro d'ordre sera attribué à chaque rucher. L'apiculteur doit le
 faire figurer bien en vue; le service pourra disposer des ruchers sans numéro.
-Art. 10 Les ruchers seront recensés le 1 er novembre de chaque année. A
+Art. 10 Les ruchers seront recensés le 1er novembre de chaque année. A
 cette date, les apiculteurs doivent déclarer leur cheptel à l'inspecteur du cercle.
 
 II. Mesures de lutte
@@ -119,7 +124,8 @@ pas être laissés à portée des abeilles.
 2
 
 RS 916.401
-Teneur selon A du 3 juillet 1996 (FO 1996 No 50)
+o
+Teneur selon A du 3 juillet 1996 (FO 1996 N 50)
 
 916.423
 Art. 17 1L'emploi d'antibiotiques et de sulfamidés doit être préalablement
@@ -180,7 +186,8 @@ Abrogé par R du 31 mars 1999 (FO 1999 N° 27)
 o
 Teneur selon A du 3 juillet 1996 (FO 1996 N 50)
 14)
-Teneur selon A du 3 juillet 1996 (FO 1996 No 50)
+o
+Teneur selon A du 3 juillet 1996 (FO 1996 N 50)
 10)
 
 3
@@ -196,7 +203,7 @@ mesures édictées par les circonstances aux frais du propriétaire.
 
 V. Dispositions pénales et finales
 Art. 27 Celui qui enfreint les dispositions du présent règlement sera puni
-conformément aux articles 47 à 52 de la loi fédérale sur les épizooties, du 1 er
+conformément aux articles 47 à 52 de la loi fédérale sur les épizooties, du 1er
 juillet 1966.
 Art. 28 Le présent règlement abroge le règlement d'application de la loi
 cantonale concernant la lutte contre les maladies des abeilles, du 11 février
