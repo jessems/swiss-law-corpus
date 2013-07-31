@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "153.100"
 title: "Gesetz über die Organisation des Regierungsrates und der kantonalen Verwaltung"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/1847/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/153.100/versions/1848/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/966"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation des Regierungsrates und der kantonalen Verwaltu
 
 (Organisationsgesetz)
 
-Vom 26.03.1985 (Stand 01.01.2013)
+Vom 26.03.1985 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -116,6 +116,12 @@ beschliesst:
 <sup>1</sup> Der Regierungsrat kann Teile des Vollzugs öffentlicher Aufgaben an Dritte übertragen. Soweit die Vorschriften über das Submissionsverfahren[^1] nicht zur Anwendung kommen, gelten die entsprechenden Bestimmungen über die Arbeits- und Umweltschutzbedingungen sinngemäss.
 
 <sup>2</sup> Der Regierungsrat überwacht die Erfüllung solcher Aufgaben mittels Kontrolle der Leistungsvereinbarung, mittels Beteiligung oder durch andere geeignete Massnahmen. Er stellt den Rechtsschutz sicher.
+
+###### § 9a \* Eingehen von Beteiligungen
+
+<sup>1</sup> Der Regierungsrat beschliesst das Eingehen einer Beteiligung des Kantons an Unternehmungen zur Erfüllung öffentlicher Aufgaben. Finanzzuständigkeiten des Grossen Rates sowie spezialgesetzliche Bestimmungen bleiben vorbehalten.
+
+<sup>2</sup> Der Regierungsrat erlässt Richtlinien zur Steuerung und Kontrolle der Beteiligungen.
 
 ###### § 10 Internationale und interkantonale Verträge
 
@@ -423,6 +429,7 @@ Bd. 11 S. 565
 | 24.05.2011 | 01.01.2012 | § 38 Abs. 1 | geändert | 2011/6-08 |
 | 07.06.2011 | 01.01.2012 | § 2a | eingefügt | 2011/6-11 |
 | 06.12.2011 | 01.01.2013 | § 7 Abs. 1 | geändert | 2012/5-02 |
+| 05.06.2012 | 01.08.2013 | § 9a | eingefügt | 2013/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -439,6 +446,7 @@ Bd. 11 S. 565
 | § 7 | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 226 |
 | § 7 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 9 | 16.09.1997 | 01.01.1998 | totalrevidiert | 1997 S. 346 |
+| § 9a | 05.06.2012 | 01.08.2013 | eingefügt | 2013/1-09 |
 | § 11 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 226 |
 | § 12 | 24.10.2006 | 01.07.2008 | totalrevidiert | 2008 S. 66 |
 | § 13 Abs. 3 | 11.01.2005 | 01.08.2005 | geändert | 2005 S. 226 |
