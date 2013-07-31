@@ -1,86 +1,116 @@
 ---
 jurisdiction: "NE"
 number: "701.011"
-title: "Arrêté concernant l'adoption du plan directeur cantonal de l'aménagement du territoire et les modifications apportées ultérieurement à ce plan"
+title: "Arrêté concernant l'adoption du plan directeur cantonal de l'aménagement du territoire"
 lang: "fr"
-version: "2007-07-04"
-source: "https://www.lexfind.ch/tolv/54067/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226158/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10165"
 format: "pdf"
 ---
 
 701.011
-26
-août
-1987
+22
+juin
+2011
 
 Arrêté
-concernant l'adoption du plan directeur cantonal
-de l'aménagement du territoire et les modifications
-apportées ultérieurement à ce plan
+concernant l'adoption du plan directeur cantonal de
+l'aménagement du territoire
 
-Etat au
-4 juillet 2007
-
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu les articles 6 à 12 de la loi fédérale sur l'aménagement du territoire (LAT),
 du 22 juin 19791);
-vu les articles 3 à 9 de l'ordonnance fédérale sur l'aménagement du territoire
-(OAT), du 26 mars 19862);
-vu les articles 9, 11 et 12 de la loi cantonale sur l'aménagement du territoire
-(LCAT), du 24 juin 19863);
-sur la proposition du conseiller d'Etat, chef du département de l'Agriculture,
+vu les articles 4 à 13 de l'ordonnance sur l'aménagement du territoire (OAT),
+du 28 juin 20002);
+vu les articles 13, 15, 18 et suivants de la loi cantonale sur l'aménagement du
+territoire (LCAT), du 2 octobre 19913);
+sur la proposition du conseiller d'Etat, chef du Département de la gestion du
+territoire,
 arrête:
 
-Article premier
-est adopté.
-
-1
-
-Le plan directeur cantonal de l'aménagement du territoire
-
+Article premier 1Le plan directeur cantonal de l'aménagement du territoire
+(ci-après : plan directeur cantonal) est adopté.
 2
 
 Il sera soumis à l'approbation du Conseil fédéral.
 
-Art. 24) Le Département de la gestion du territoire est chargé de la gestion du
-plan directeur cantonal.
-Art. 35) 1Les modifications importantes du plan directeur cantonal feront l'objet
-d'arrêtés du Conseil d'Etat.
+Art. 2 Sont abrogés à partir de l'entrée en vigueur du présent arrêté:
+1. l'arrêté concernant l'adoption du plan directeur cantonal de l'aménagement
+du territoire et les modifications apportées ultérieurement à ce plan, du 26
+août 19874);
+2. l'arrêté concernant la modification du plan directeur cantonal de
+l'aménagement du territoire, du 2 octobre 19895);
+3. l'arrêté concernant la deuxième modification du plan directeur cantonal de
+l'aménagement du territoire, du 16 août 19916);
+4. l'arrêté concernant la modification du plan directeur cantonal de
+l'aménagement du territoire, du 23 juin 19937);
+5. l'arrêté concernant la modification du plan directeur cantonal de
+l'aménagement du territoire, du 8 avril 19988);
+6. l'arrêté complétant le plan directeur cantonal de l'aménagement du territoire
+par la fiche de coordination "Planification cantonale pour l'implantation d'un
+
+FO 2011 No 26
+1) RS 700
+2) RS 700.1
+3) RSN 701.0
+4) RLN XIII 296
+5) RLN XIV 317
+6) RLN XIV 16
+7) FO 1993 N° 49
+8) FO 1998 N° 28
+
+1
+
+701.011
+relais routier à proximité de la jonction autoroutière de Perreux (A5 TreytelAreuse)", du 29 août 20019);
+7. l'arrêté complétant le plan directeur cantonal de l'aménagement du territoire
+par la fiche de coordination "Planification cantonale pour l'implantation de
+deux parcs d'éoliennes en vue de la production d'énergie électrique", du 29
+août 200110);
+8. l'arrêté modifiant le plan directeur cantonal de l'aménagement du territoire,
+du 25 mai 200511);
+9. l'arrêté complétant le plan directeur cantonal de l'aménagement du territoire
+par la fiche de coordination "Zone de maintien de l'habitat rural", du 25 mai
+200512);
+10.l'arrêté complétant le plan directeur cantonal de l'aménagement du territoire
+par la fiche de coordination "Identification, protection et mise en valeur du
+tissu urbain horloger des villes de La Chaux-de-Fonds et du Locle, inscrit
+sur la liste du patrimoine mondial de l'UNESCO", du 10 mars 200813).
+Art. 314) Le Département du développement territorial et de l'environnement
+(ci-après: le département) est chargé de la gestion du plan directeur cantonal.
+Art. 4 1Les modifications importantes du plan directeur cantonal feront l'objet
+d'arrêtés du Conseil d'État et seront soumises à l'approbation du Conseil
+fédéral.
 2
 
 Les modifications mineures du plan directeur cantonal feront l'objet de
 décisions du Département de la gestion du territoire, qui informera les autorités
 concernées.
-Art. 4 Des propositions de modification du plan directeur cantonal peuvent
+Art. 5 Des propositions de modification du plan directeur cantonal peuvent
 être formulées par les départements de l'administration cantonale, les Conseils
 communaux et les autres organismes qui exercent des activités ayant des
 effets sur l'organisation du territoire.
-
-RLN XIII 296
-1)
-RS 700
-2)
-RS 700.1
-3)
-RSN 701.0; actuellement L du 2 octobre 1991
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N°39) et A du 4 juillet 2007 (FO 2007 N° 50)
-5)
-Teneur selon A du 24 mai 2006 (FO 2006 N°39) et A du 4 juillet 2007 (FO 2007 N° 50)
-
-1
-
-701.011
-Art. 56) 1Le Département de la gestion du territoire est chargé de l'application
-du présent arrêté qui entre immédiatement en vigueur.
+Art. 6 1Le Département est chargé de l'exécution du présent arrêté qui entre
+immédiatement en vigueur.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+Arrêté approuvé par le Conseil fédéral le 26 juin 2013.
+Le plan directeur cantonal est publié sur le site Internet de l'Etat à
+l'adresse suivante:
+http://www.ne.ch/neat/site/jsp/rubrique/rubrique.jsp?CatId=7000
+9)
 
-6)
+FO 2001 N° 65
+FO 2001 N° 65
+11) FO 2005 N° 40
+12) FO 2005 N° 40
+13) FO 2008 N° 17
+14) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
+10)
 
 2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N°39) et A du 4 juillet 2007 (FO 2007 N° 50)
