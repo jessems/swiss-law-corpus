@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "415.312"
 title: "Règlement général concernant les brevets spéciaux pour l'enseignement des activités manuelles sur bois, cartonnage, vannerie, métal (AMB) et des activités manuelles sur textiles (AMT)"
 lang: "fr"
-version: "1989-04-01"
-source: "https://www.lexfind.ch/tolv/61777/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61781/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11671"
 format: "pdf"
 ---
@@ -15,10 +15,14 @@ mars
 1989
 
 Règlement
-général concernant les brevets spéciaux
-pour l'enseignement des activités manuelles
-sur bois, cartonnage, vannerie, métal (AMB) et
-des activités manuelles sur textiles (AMT)
+général concernant les brevets spéciaux pour
+l'enseignement des activités manuelles sur bois,
+cartonnage, vannerie, métal (AMB) et des activités
+manuelles sur textiles (AMT)
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -47,9 +51,9 @@ b) une seconde année de formation spécifique et pédagogique.
 
 Organisation
 
-Art. 3 1Le département de l'Instruction publique (ci-après: le département) est
-chargé d'organiser la formation des candidats aux brevets de maître AMB et
-de maître AMT.
+Art. 34) 1Le Département de l'éducation et de la famille (ci-après: le
+département) est chargé d'organiser la formation des candidats aux brevets de
+maître AMB et de maître AMT.
 2
 
 Il ouvre des cycles de formation en fonction des besoins de l'enseignement.
@@ -63,10 +67,7 @@ générales
 
 Art. 4 1Les candidats doivent être légalement domiciliés dans le canton de
 Neuchâtel depuis trois années complètes au terme du délai d'inscription.
-2
 
-Les personnes qui ne remplissent pas la condition fixée à l'alinéa précédent
-peuvent néanmoins présenter leur candidature si elles ont achevé avec succès
 RLN XIV 116
 1)
 RSN 410.10
@@ -74,10 +75,19 @@ RSN 410.10
 RLN XI 330; actuellement L du 21 juin 2000 (RSN 416.633.3)
 3)
 FO 153, N° 76
+4)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 415.312
+2
+
+Les personnes qui ne remplissent pas la condition fixée à l'alinéa précédent
+peuvent néanmoins présenter leur candidature si elles ont achevé avec succès
 leur formation professionnelle ou des études d'enseignement secondaire
 supérieur dans une école publique du canton.
 Titre admis
@@ -135,13 +145,13 @@ Dispositions
 finales
 
 Art. 10 1Le présent règlement entrera en vigueur le 1er avril 1989. Il abroge
-l'arrêté du 5 octobre 19874).
+l'arrêté du 5 octobre 19875).
 2
 
 Le présent règlement sera publié dans la Feuille officielle et inséré au Recueil
 de la législation neuchâteloise.
 
-4)
+5)
 
 2
 
