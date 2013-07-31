@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.350"
 title: "Arrêté concernant les expériences pédagogiques dans les écoles publiques"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62373/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62375/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11789"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les expériences pédagogiques
 dans les écoles publiques
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'enseignement primaire, du 18 novembre 19081);
@@ -38,8 +39,8 @@ arrête:
 Définition
 
 Article premier 1Le présent arrêté a pour but d'encourager l'innovation
-pédagogique, sous forme d'expériences, dans la mesure où elle est
-compatible avec les intérêts de l'élève.
+pédagogique, sous forme d'expériences, dans la mesure où elle est compatible
+avec les intérêts de l'élève.
 2
 
 Est considéré comme expérience pédagogique, au sens du présent arrêté,
@@ -56,15 +57,10 @@ A cet effet, il énonce la procédure que les autorités scolaires doivent suivr
 pour obtenir l'autorisation d'organiser de telles expériences.
 Initiative
 
-Art. 35) L'initiative peut émaner du Département de l'éducation, de la culture
-et des sports (ci-après: le département), de commissions scolaires, de
-directions d'école ou de membres du corps enseignant.
+Art. 35) L'initiative peut émaner du Département de l'éducation et de la famille
+(ci-après: le département), de commissions scolaires, de directions d'école ou
+de membres du corps enseignant.
 
-Cadre des
-expériences
-
-Art. 4 1Les expériences doivent être organisées dans le cadre général de la
-législation scolaire en vigueur.
 RLN V 521
 1)
 RSN 410.10; actuellement L du 28 mars 1984
@@ -75,11 +71,19 @@ RLN I 694; actuellement L du 22 février 2005 (RSN 414.10)
 4)
 RSN 410.180
 5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 410.350
+Cadre des
+expériences
+
+Art. 4 1Les expériences doivent être organisées dans le cadre général de la
+législation scolaire en vigueur.
 2
 
 Elles ne doivent pas mettre en cause les mesures de coordination scolaire sur
@@ -131,9 +135,9 @@ Art. 99) 1A la fin de l'année scolaire ou plus tôt s'il l'estime nécessaire,
 l'organe de contrôle désigné rend compte au département du déroulement de
 l'expérience et présente ses conclusions.
 2
-
 La commission scolaire est dans tous les cas informée des conclusions du
 rapport, au sujet duquel elle peut se prononcer.
+
 Intervention
 financière
 
