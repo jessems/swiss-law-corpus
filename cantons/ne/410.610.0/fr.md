@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.610.0"
 title: "Arrêté concernant les écolages perçus pour la fréquentation du Séminaire pédagogique de l'enseignement secondaire"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56272/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56274/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10592"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les écolages perçus pour la fréquentation
 du Séminaire pédagogique de l'enseignement secondaire
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -47,13 +48,13 @@ Art. 24)
 
 Le tarif des écolages annuels est le suivant:
 
-– stagiaires domiciliés dans un autre canton ........................
+– stagiaires domiciliés dans un autre canton .......................
 
 Fr.
 
 5.500.–
 
-– stagiaires domiciliés à l'étranger ........................................
+– stagiaires domiciliés à l'étranger .......................................
 
 Fr.
 
@@ -70,12 +71,13 @@ ayant obtenu leur licence à l'Université de Neuchâtel .......
 Les montants arrêtés ci-devant seront modifiés lorsque l'indice suisse des prix
 à la consommation établi par le Département fédéral de l'économie aura varié
 de 10 points par rapport à l'indice de fin août 1996.
-Art. 35) Le Département de l'éducation, de la culture et des sports (ci-après:
-le département) statue sur les cas spéciaux.
+Art. 35) Le Département de l'éducation et de la famille (ci-après: le
+département) statue sur les cas spéciaux.
 Art. 46) 1Le département est chargé de l'application du présent arrêté qui
 abroge celui, du 25 octobre 1995.
+o
 
-FO 1999 No 49
+FO 1999 N 49
 1)
 RSN 410.10
 2)
@@ -85,9 +87,10 @@ RSN 416.612
 4)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-6)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -100,4 +103,8 @@ neuchâteloise.
 
 L'entrée en vigueur porte effet au début de l'année scolaire 1998/1999.
 
+6)
+
 2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
