@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.131"
 title: "Weisungen über das sonderpädagogische Angebot"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/85415/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/85417/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17368"
 format: "pdf-layout"
 ---
@@ -51,7 +51,7 @@ beschliesst:
 
 <sup>2</sup> Die Förderung erfolgt in Zusammenarbeit zwischen der Klassenlehrperson und der Fachperson für integrative Förderung.
 
-###### § 4 Formen und Massnahmen
+###### § 4[^6] Formen und Massnahmen
 
 <sup>1</sup> Die integrative Förderung wird mit folgenden Formen umgesetzt:
 
@@ -64,9 +64,9 @@ beschliesst:
 - a) Beratung der Lehrpersonen und der Erziehungsberechtigten durch die Fachperson für integrative Förderung zu Fragen der Entwicklung und des Lernens;
 - b) Anpassung der Lernziele für Schülerinnen und Schüler, falls die Vorgaben des Lehrplans trotz individueller Förderung über längere Zeit nicht erreicht werden können.
 
-<sup>3</sup> Die Fördermassnahmen werden in Zusammenarbeit zwischen der Klassenlehrperson und der Fachperson für integrative Förderung geplant und durchgeführt. Der Klassenlehrperson kann für den regelmässigen Austausch ein Besprechungspensum im Umfang von maximal 0.5 Wochenlektionen aus dem Schulbetriebspool zur Verfügung gestellt werden.
+<sup>3</sup> Die Fördermassnahmen werden in Zusammenarbeit zwischen der Klassenlehrperson und der Fachperson für integrative Förderung geplant und durchgeführt. Die Klassenlehrperson erhält für den regelmässigen Austausch ein Besprechungspensum im Umfang von 0.5 Wochenlektionen aus dem Schulbetriebspool.
 
-###### § 5[^6] Förderbedürfnis
+###### § 5[^7] Förderbedürfnis
 
 <sup>1</sup> Grundlage für die Ermittlung der besonderen Förderbedürfnisse einer Schülerin oder eines Schülers bildet die förderdiagnostische Planung durch die Klassenlehrperson und die Fachperson für integrative Förderung.
 
@@ -74,9 +74,9 @@ beschliesst:
 
 <sup>3</sup> Die Zuweisung zur integrativen Förderung erfolgt durch die Schulleitung gemäss Vollzugsverordnung zur Verordnung über die Volksschule. Sie entscheidet im gleichen Verfahren über die Entlassung. Die Fachperson für integrative Förderung sowie die Abteilung Schulpsychologie können beigezogen werden.
 
-###### § 6 Aufgaben der Beteiligten
+###### § 6[^8] Aufgaben der Beteiligten
 
-<sup>1</sup> Der Klassenlehrperson obliegen folgende Aufgaben:
+<sup>1</sup> Der Fachperson für integrative Förderung obliegen folgende Aufgaben:
 
 - − Zusammenarbeit mit der Fachperson;
 - − Verantwortung für die Förderplanung;
@@ -85,7 +85,7 @@ beschliesst:
 - − Beantragung von angepassten Lernzielen mit Notenbefreiung in Zusammenarbeit mit der Fachperson an die Schulaufsicht und Information an die Schulleitung;
 - − Orientierung der Erziehungsberechtigten über die längerfristigen Konsequenzen einer Notenbefreiung.
 
-<sup>2</sup> Der Fachperson für integrierte Förderung obliegen folgende Aufgaben:
+<sup>2</sup> Der Fachperson für integrative Förderung obliegen folgende Aufgaben:
 
 - − Zusammenarbeit mit der Klassenlehrperson;
 - − Ganzheitliche Erfassung, Unterstützung und Förderung der einzelnen Schülerinnen und Schüler;
@@ -104,7 +104,7 @@ beschliesst:
 
 <sup>3</sup> Den Erziehungsberechtigten entstehen für die Therapie ihres Kindes keine Kosten.
 
-###### § 8[^7] Abklärung
+###### § 8[^9] Abklärung
 
 <sup>1</sup> Die Anmeldung des Kindes für eine psychomotorische Abklärung erfolgt durch die Erziehungsberechtigten, die Klassenlehrperson, die Abteilung Schulpsychologie oder einen Arzt oder eine Ärztin an die Schulleitung. Diese leitet das angemeldete Kind zur weiteren Abklärung an die zuständige Psychomotorikstelle weiter.
 
@@ -121,7 +121,7 @@ Der Fachperson für Psychomotorik obliegen folgende Aufgaben:
 
 # IV. Besondere Klassen
 
-###### § 10[^8] Grundsätze
+###### § 10[^10] Grundsätze
 
 <sup>1</sup> Schülerinnen und Schüler mit besonderen pädagogischen Bedürfnissen, die dem Unterricht in der Regelklasse nicht zu folgen vermögen oder diesen übermässig belasten, können in besonderen Klassen mit kleiner Schülerzahl gefördert werden.
 
@@ -147,23 +147,23 @@ Die Kleinklasse für Schülerinnen und Schüler mit Lern- und Leistungsschwierig
 
 Die Kleinklasse zur Förderung von Schülerinnen und Schülern mit Verhaltensauffälligkeiten nimmt dem Alter entsprechend begabte Lernende mit Verhaltensschwierigkeiten auf, die den Unterricht in der Regelklasse durch ihr Verhalten unzumutbar belasten. Der Unterricht orientiert sich am Lehrplan der Regelklasse. Der Besuch ist in der Regel vorübergehend, Ziel ist die Reintegration in die Regelklasse.
 
-###### § 14 c) Kleinklasse zur Förderung und Integration von fremdsprachigen Schülerinnen und Schüler
+###### § 14[^11] c) Kleinklasse zur Förderung und Integration von fremdsprachigen Schülerinnen und Schüler
 
-Die Kleinklasse zur Förderung und Integration fremdsprachiger Schülerinnen und Schüler nimmt Lernende der Primarschule auf, die aus einem fremdsprachigen Gebiet kommen und über keine oder ungenügende Deutschkenntnisse verfügen. Der Unterricht orientiert sich am Lehrplan der Regelklasse. Die sprachliche und kulturelle Integration steht im Vordergrund. Es wird ein möglichst schneller Übertritt in die Regelklasse angestrebt.
+Die Kleinklasse zur Förderung und Integration fremdsprachiger Schülerinnen und Schüler nimmt Lernende auf, die aus einem fremdsprachigen Gebiet kommen und über keine oder ungenügende Deutschkenntnisse verfügen. Der Unterricht orientiert sich am Lehrplan der Regelklasse. Die sprachliche und kulturelle Integration steht im Vordergrund. Es wird ein möglichst schneller Übertritt in die Regelklasse angestrebt.
 
-###### § 15[^9] d) Unterrichtszeit
+###### § 15[^12] d) Unterrichtszeit
 
 <sup>1</sup> Für die Kleinklassen der Primarstufe ist die Lektionentafel der entsprechenden Primarklassen wegleitend. Verbindlich gültig ist die Anzahl Lektionen je Klasse und Woche.
 
 <sup>2</sup> Für die Werkschule bzw. Stammklasse C auf der Sekundarstufe I gilt die folgende Lektionentafel:
 
-| Klassen des 7.-9. Schuljahres |  | Minimum | Maximum |
+| 1.-3. Klasse der Sekundarstufe I |  | Minimum | Maximum |
 |---|---|---|---|
 | Sprachen | Deutsch, Französisch, Englisch | 6 | 9 |
 | Mathematik | Mathematik | 6 | 9 |
 | Mensch und Umwelt | Lebenskunde, Klassenlehrerstunde, Naturlehre, Geografie/Geschichte, Tastaturschreiben/Informatik | 7 | 11 |
 | Musik, Gestalten und Sport | Musik, Bildnerisches und Technisches Gestalten, Hauswirtschaft, Turnen und Sport | 8 | 12 |
-|  | Total Lektionen | 32 – 34 |  |
+|  | Total Lektionen | 32-34 |  |
 
 <sup>3</sup> Englisch und/oder Französisch werden nach den Voraussetzungen der Schülerinnen und Schüler individuell angepasst unterrichtet.
 
@@ -189,20 +189,23 @@ Die Schulträger erstellen das Konzept zur Förderung von Schülerinnen und Sch�
 
 ###### § 19 Inkrafttreten
 
-<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^10]
+<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^13]
 
-<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen über die Führung von Hilfsschulen vom 26. Januar 1978[^11] und die Rahmenbedingungen für die Heilpädagogische Schülerhilfe (Erziehungsratsbeschluss Nr. 25 vom 18. April 2002) aufgehoben.
+<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen über die Führung von Hilfsschulen vom 26. Januar 1978[^14] und die Rahmenbedingungen für die Heilpädagogische Schülerhilfe (Erziehungsratsbeschluss Nr. 25 vom 18. April 2002) aufgehoben.
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-84 mit Änderungen vom 2. Juli 2008 (GS 22-23a) und vom 25. Februar 2010 (GS 22-98).
+[^1]: GS 21-84 mit Änderungen vom 2. Juli 2008 (GS 22-23a), vom 25. Februar 2010 (GS 22-98) und vom 4. Juli 2012 (GS 23-51).
 [^2]: SRSZ 611.210.
 [^3]: SRSZ 611.211.
 [^4]: Abs. 2 in der Fassung vom 2. Juli 2008.
 [^5]: Abs. 3 und 4 (neu) in der Fassung vom 25. Februar 2010.
-[^6]: Abs. 2 und 3 in der Fassung vom 2. Juli 2008.
-[^7]: Abs. 1 in der Fassung vom 2. Juli 2008.
-[^8]: Abs. 3 in der Fassung vom 2. Juli 2008.
-[^9]: Abs. 4 in der Fassung vom 2. Juli 2008.
-[^10]: 1. August 2006 (Abl 2006 1227); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008 1512) und vom 25. Februar 2010 am 1. April 2010 (Abl 2010 754).
-[^11]: GS 17-17.
+[^6]: Abs. 3 in der Fassung vom 4. Juli 2012.
+[^7]: Abs. 2 und 3 in der Fassung vom 2. Juli 2008.
+[^8]: Abs. 2 (erster Satz) in der Fassung vom 4. Juli 2012.
+[^9]: Abs. 1 in der Fassung vom 2. Juli 2008.
+[^10]: Abs. 3 in der Fassung vom 2. Juli 2008.
+[^11]: Fassung vom 4. Juli 2012.
+[^12]: Abs. 2 in der Fassung vom 4. Juli 2012; Abs. 4 in der Fassung vom 2. Juli 2008.
+[^13]: 1. August 2006 (Abl 2006 1227); Änderungen vom 2. Juli 2008 sind am 1. Juli 2008 (Abl 2008 1512), vom 25. Februar 2010 am 1. April 2010 (Abl 2010 754) und vom 4. Juli 2012 am 1. August 2013 (Abl 2012 1908) in Kraft getreten.
+[^14]: GS 17-17.
