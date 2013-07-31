@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.13"
 title: "Règlement d'exécution de l'ordonnance fédérale sur la qualité écologique (OQE)"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/54635/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54639/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10271"
 format: "pdf"
 ---
@@ -18,38 +18,39 @@ Règlement d'exécution
 de l'ordonnance fédérale sur la qualité écologique (OQE)
 
 Etat au
-28 mai 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'agriculture (LAgr), du 29 avril 19981);
 vu l'ordonnance sur les paiements directs versés dans l'agriculture (OPD), du 7
 décembre 19982);
-vu l'ordonnance sur la qualité écologique (OQE), du 4 avril 2001 3);
+vu l'ordonnance sur la qualité écologique (OQE), du 4 avril 20013);
 vu la loi fédérale sur la protection de la nature et du paysage (LPN), du
 1er juillet 19664);
-vu la loi sur la promotion de l'agriculture, du 23 juin 1997 5);
-vu la loi sur la protection de la nature (LCPN), du 22 juin 1994 6);
+vu la loi sur la promotion de l'agriculture, du 23 juin 19975);
+vu la loi sur la protection de la nature (LCPN), du 22 juin 19946);
 sur la proposition des conseillers d'Etat, chefs des Départements de
 l'économie publique et de la gestion du territoire,
 arrête:
 
 CHAPITRE PREMIER
 Autorités compétentes
-Départements
+Département
 
-Article premier7) 1Le Département de la gestion du territoire est chargé de
-l'exécution de l'OQE pour tout ce qui a trait aux modalités de versement des
-contributions à la qualité écologique et à l’obtention d’aides financières de la
-Confédération.
+Article premier7) 1Le Département du développement territorial et de
+l'environnement (ci-après: le département) est chargé de l'exécution de l'OQE
+pour tout ce qui a trait aux modalités de versement des contributions à la
+qualité écologique et à l’obtention d’aides financières de la Confédération.
 2
 
-Sauf disposition contraire du présent règlement, le Département de la gestion
-du territoire est chargé de toutes les autres tâches d'exécution de l'OQE.
+Sauf disposition contraire du présent règlement, le département est chargé de
+toutes les autres tâches d'exécution de l'OQE.
 Service de
 l’agriculture
 
 Art. 28) 1Le service de l’agriculture (ci-après: SAGR) est l'organe d'exécution
-du Département de la gestion du territoire.
+du département.
 2
 
 Par l’intermédiaire de son office des paiements directs (ci-après: OPDI), il a
@@ -74,11 +75,12 @@ RSN 910.1
 6)
 RSN 461.10
 7)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013
-N° 22) avec effet immédiat
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 8)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39), du 12 novembre 2008 (FO 2008 N°52) et
-A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 
 1
 
@@ -93,7 +95,7 @@ et de la nature
 
 Art. 39) 1Le service de la faune, des forêts et de la nature, par l'intermédiaire
 de sa section nature (ci-après: la section nature) est l'organe d'exécution du
-Département de la gestion du territoire.
+département.
 2
 
 Il exerce toutes les tâches qui ne sont pas expressément réservées à d'autres
@@ -163,8 +165,7 @@ et A du 22 février 2010 (FO 2010 N° 8)
 
 A l'exception du chef de la section nature et du chef de l'OPDI, qui en font
 partie d'office, les membres de la commission sont nommés pour une durée de
-quatre ans par le Conseil d'Etat, sur proposition des chefs des Départements
-de la gestion du territoire et de l'économie.
+quatre ans par le Conseil d'Etat, sur proposition du chef du département.
 3
 
 La commission peut en outre s'adjoindre la collaboration de spécialistes
@@ -225,6 +226,7 @@ Art. 1115) 1Le SAGR détermine sur la base des critères qualité si les surface
 proposées peuvent être approuvées pour une durée d'utilisation de six ans et
 si le requérant a droit à la contribution requise. Le cas échéant, il fixe le
 montant de celle-ci.
+
 12)
 
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
@@ -241,7 +243,7 @@ Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 2
 
 Cette décision est rendue selon la procédure fixée par le règlement général
-d'exécution de la loi sur la promotion de l'agriculture, du 17 décembre 1997 16),
+d'exécution de la loi sur la promotion de l'agriculture, du 17 décembre 199716),
 pour les décisions relatives aux contributions prévues par le droit fédéral.
 
 Section 2: Contrôles
@@ -297,13 +299,10 @@ a) préaviser à l'intention du porteur de projet le périmètre et les objectif
 provisoires du réseau proposés par celui-ci;
 b) consulter si nécessaire d'autres services de l'Etat pendant la procédure
 d'approbation;
-c) transmettre le projet définitif au Département de la gestion du territoire, avec
-son préavis.
+c) transmettre le projet définitif au département, avec son préavis.
+
 c) approbation
 
-Art. 17 Lorsqu'il correspond aux critères définis par le Conseil d'Etat, le projet
-de réseau est approuvé par le Département de la gestion du territoire, pour
-une durée d'utilisation de six ans.
 16)
 
 RSN 910.10
@@ -319,6 +318,9 @@ Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 4
 
 461.13
+Art. 17 Lorsqu'il correspond aux critères définis par le Conseil d'Etat, le projet
+de réseau est approuvé par le département, pour une durée d'utilisation de six
+ans.
 Versement des
 contributions
 a) demande
@@ -381,16 +383,7 @@ fonctionnement du réseau.
 Le cas échéant, le rapport précise que les partenaires du réseau entendent
 conserver ce dernier pour une nouvelle période de six ans et propose
 d'éventuelles adaptations du projet.
-b) conservation du Art. 2527) 1Si les partenaires demandent à conserver
-réseau
-Département de la gestion du territoire statue sur leur requête.
 
-le réseau, le
-
-2
-
-Au préalable, la section nature peut charger un expert de contrôler le
-fonctionnement du réseau.
 21)
 
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
@@ -403,13 +396,22 @@ Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 26)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-27)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 22)
 
 5
 
 461.13
+b) conservation du Art. 2527) 1Si les partenaires demandent
+réseau
+département statue sur leur requête.
+
+à conserver le réseau, le
+
+2
+
+Au préalable, la section nature peut charger un expert de contrôler le
+fonctionnement du réseau.
+
 CHAPITRE 5
 Règles communes pour les expertises relatives à la qualité
 biologique et aux réseaux écologiques
@@ -473,6 +475,18 @@ b) réseaux
 
 Art. 3229) 1L'Etat peut également subventionner sous forme d'aide financière
 les coûts d'élaboration et de mise en place de réseaux servant de référence ou
+
+27)
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+29)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+28)
+
+6
+
+461.13
 comprenant des secteurs particulièrement sensibles du point de vue de la
 protection de la nature et du paysage.
 2
@@ -483,16 +497,6 @@ La subvention pourra couvrir la totalité du coût des opérations précitées.
 
 La demande de subvention, accompagnée d'un devis, doit être adressée à la
 section nature.
-
-28)
-29)
-
-6
-
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-
-461.13
 c) octroi des
 subventions
 
@@ -505,7 +509,7 @@ Les subventions cantonales sont versées à fonds perdus.
 2
 
 Les subventions autres que la part cantonale sont allouées par décision du
-Département de la gestion du territoire.
+département.
 Limites
 
 Art. 34 La part cantonale et les autres subventions cantonales sont versées
@@ -521,9 +525,9 @@ sur la promotion de l’agriculture.
 
 Recours
 
-Art. 3631) Les décisions du Département de la gestion du territoire peuvent
-faire l’objet d’un recours auprès du Tribunal cantonal, conformément à la loi
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979 32).
+Art. 3631) Les décisions du département peuvent faire l’objet d’un recours
+auprès du Tribunal cantonal, conformément à la loi sur la procédure et la
+juridiction administratives (LPJA), du 27 juin 197932).
 
 Renvoi aux règles
 ordinaires
