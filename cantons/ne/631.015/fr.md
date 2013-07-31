@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.015"
 title: "Arrêté portant application provisoire de l'article 11, alinéa 1, de la loi fédérale sur l'harmonisation des impôts directs des cantons et des communes (LHID)"
 lang: "fr"
-version: "2006-03-15"
-source: "https://www.lexfind.ch/tolv/62908/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226151/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11953"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Arrêté
 portant application provisoire de l'article 11, alinéa 1,
 de la loi fédérale sur l'harmonisation des impôts directs
 des cantons et des communes (LHID)
+
+Etat au
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les arrêts du Tribunal fédéral, du 26 octobre 2005;
@@ -62,12 +65,9 @@ même réduction d'impôt que les époux taxés conjointement; il ne peut
 prétendre bénéficier de surcroît de la déduction, même partielle, pour
 famille monoparentale, selon l'article 39, alinéa 1, lettre d, LCdir;
 FO 2006 No 21
-1)
-RSN 631.0
-2)
-RS 642.14
-3)
-RSN 631.01
+1) RSN 631.0
+2) RS 642.14
+3) RSN 631.01
 
 1
 
@@ -81,16 +81,21 @@ concerne la répartition de la déduction pour enfants entre les deux parents.
 Entrée en vigueur
 et publication
 
-Art. 4 1Le présent arrêté entre en vigueur le 1er janvier 2006 et échoit le
+Art. 44) 1Le présent arrêté entre en vigueur le 1er janvier 2006 et échoit le
 31 décembre 2007.
 2
 
 Il est applicable à la taxation des périodes fiscales 2005 et 2006.
 
+Le Département des finances et de la santé est chargé de veiller à l’exécution
+du présent arrêté qui sera publié dans la Feuille officielle et inséré au Recueil
+de la législation neuchâteloise.
 3
 
-Le Département de la justice, de la sécurité et des finances est chargé de
-veiller à l’exécution du présent arrêté qui sera publié dans la Feuille officielle et
-inséré au Recueil de la législation neuchâteloise.
+4)
 
 2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
