@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.010"
 title: "Arrêté fixant les taux d'intérêts pour la perception de l'impôt cantonal direct, de l'impôt communal direct et de leurs contributions annexes"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/57023/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57024/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10794"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ de l'impôt cantonal direct, de l'impôt communal direct
 et de leurs contributions annexes
 
 Etat au
-1er janvier 2009
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -77,7 +78,9 @@ Art. 4 1Le taux de l’intérêt sur les montants d’impôt restitués prévu �
 Le taux d’intérêt s’applique, durant l’année civile concernée, à toutes les
 créances des contribuables.
 
-FO 2005 No 100
+o
+
+FO 2005 N 100
 1)
 RSN 631.0
 2)
@@ -109,14 +112,14 @@ précédents.
 Département
 compétent
 
-Art. 7 Le Département de la justice, de la sécurité et des finances est chargé
-de veiller à l'exécution du présent arrêté.
+Art. 74) Le Département des finances et de la santé est chargé de veiller à
+l'exécution du présent arrêté.
 
 Abrogation
 
 Art. 8 L’arrêté fixant les taux d’intérêts pour la perception de l’impôt cantonal
 direct, de l’impôt communal direct et de leurs contributions annexes, du 12
-février 20034), est abrogé.
+février 20035), est abrogé.
 
 Dispositions
 transitoires
@@ -147,14 +150,20 @@ Le présent arrêté entre en vigueur le 1er janvier 2006.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Disposition transitoire à la modification du 20 août 20085)
+Disposition transitoire à la modification du 20 août 20086)
 La présente modification est applicable aux créances fiscales qui deviennent
 définitives et exécutoires après son entrée en vigueur.
 
 4)
+
 5)
+6)
 
 2
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 FO 2003 N° 14
 A du 20 août 2008 (FO 2008 N° 40) avec effet rétroactif au 10 juin 2008
