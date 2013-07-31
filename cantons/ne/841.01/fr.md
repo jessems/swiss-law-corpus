@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.01"
 title: "Règlement d'exécution de la loi sur l'aide au logement"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61352/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226247/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11594"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur l'aide au logement (RAL)
 
 Etat au
-24 mai 2006
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide au logement, du 17 décembre 19851), abrégée ci-après LAL;
@@ -28,7 +28,7 @@ Département
 compétent
 
 Article premier2) 1Le département compétent, au sens de l'article 31 LAL, est
-le Département de la gestion du territoire (ci-après: le département).
+le Département des finances et de la santé (ci-après: le département).
 2
 
 Il exerce les attributions que lui confèrent la LAL et ses dispositions
@@ -69,26 +69,24 @@ qualité
 Art. 75) 1Pour les critères de prix et qualité, au sens de l'article 9 LAL, sont
 déterminantes les dispositions fédérales en matière d'encouragement à la
 construction et à l'accession à la propriété de logements.
-2
-
-Les limites de coûts prises en considération lors de la présentation du dossier
-sont celles d'une qualité "suffisant" au sens de l'ordonnance en vigueur du
 
 RLN XII 39
-1)
-RSN 841.0
-2)
-Teneur selon A du 31 janvier 1994 (FO 1994 N° 10) et A du 24 mai 2006 (FO 2006 N° 39)
-3)
-Teneur selon A du 26 avril 2004 (FO 2004 N° 34)
-4)
-Abrogé par A du 31 janvier 1994 (FO 1994 N° 10)
-5)
-Teneur selon A du 29 mars 1989 (RLN XIV 161)
+1) RSN 841.0
+2) Teneur selon A du 31 janvier 1994 (FO 1994 N° 10). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+1er août 2013.
+3) Teneur selon A du 26 avril 2004 (FO 2004 N° 34)
+4) Abrogé par A du 31 janvier 1994 (FO 1994 N° 10)
+5) Teneur selon A du 29 mars 1989 (RLN XIV 161)
 
 1
 
 841.01
+2
+
+Les limites de coûts prises en considération lors de la présentation du dossier
+sont celles d'une qualité "suffisant" au sens de l'ordonnance en vigueur du
 Département fédéral de l'économie publique concernant le coût de
 construction des nouveaux logements.
 3
@@ -118,7 +116,7 @@ condition modeste
 Art. 107) 1Sont considérées comme personnes de condition modeste, au sens
 de l'article 20 LAL, celles dont le revenu et la fortune, calculés conformément
 aux articles 11 et 12 du présent règlement, ne sont pas supérieurs:
-a) revenu: à 50.000 francs, cette limite étant relevée de 2500 francs pour
+a) revenu: à 50.000 francs, cette limite étant relevée de 2.500 francs pour
 chaque enfant;
 b) fortune: à 144.000 francs, cette limite étant relevée de 16.900 francs pour
 chaque enfant.
@@ -149,7 +147,6 @@ b) 0,6% du coût d'acquisition ou de revient déterminé par la loi cantonale po
 les revenus de 40.001 à 45.000 francs;
 c) 0,4% du coût d'acquisition ou de revient déterminé par la loi cantonale pour
 les revenus de 45.001 à 50.000 francs.
-
 6)
 7)
 
@@ -243,8 +240,7 @@ l'appartement.
 
 Teneur selon A du 29 mars 1989 (RLN XIV 161)
 Teneur selon A du 29 mars 1989 (RLN XIV 161)
-10)
-Teneur selon A du 31 janvier 1994 (FO 1994 N° 10)
+10) Teneur selon A du 31 janvier 1994 (FO 1994 N° 10)
 9)
 
 3
