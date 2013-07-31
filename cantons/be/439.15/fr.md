@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15"
 title: "Regierungsratsbeschluss über die Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/113039/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/113042/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20914"
 format: "pdf"
 ---
@@ -258,8 +258,8 @@ La présidente: Barbara Egger-Jenzer
 Le chancelier: Kurt Nuspliger
 Annexes I et II
 Les annexes I et II à la Convention entre Berne, Jura et Neuchâtel sur les contributions des cantons aux
-frais d'enseignement du 6 mai 2009 (Convention BEJUNE), y compris ses modifications du 24 mai 2012,
-sont publiées uniquement sous la forme d'un renvoi. [Teneur du 24. 5. 2012]
+frais d'enseignement du 6 mai 2009 (Convention BEJUNE), y compris ses modifications du 1er août 2013,
+sont publiées uniquement sous la forme d'un renvoi. [Teneur du 1. 8. 2013]
 Elles peuvent être obtenues à l'adresse suivante:
 Direction de l'instruction publique du canton de Berne
 Secrétariat général
@@ -268,7 +268,9 @@ Sulgeneckstrasse 70
 Appendice
 6.5.2009 ACE
 ROB 09–52; en vigueur dès le 1. 8. 2009
-Modification
+Modifications
 24.5.2012 ACE
 
 ROB 12–49; en vigueur dès le 1. 8. 2012
+1.8.2013 ACE
+ROB 13–67; en vigueur dès le 1. 8. 2013
