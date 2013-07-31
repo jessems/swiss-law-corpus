@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.18"
 title: "Règlement concernant la filière d'assistante et assistant en gestion"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/63600/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63603/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12136"
 format: "pdf"
 ---
@@ -17,8 +17,9 @@ novembre
 Règlement
 concernant la filière d'assistante et assistant en gestion1)
 
-Etat en
-août 2009
+Etat au
+er
+1 août 2013
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -99,14 +100,12 @@ Art. 57) 1La formation porte sur deux semestres à plein temps, le premier en
 
 Les cours commencent au début de l'année scolaire et se terminent à la fin du
 mois de janvier.
-
 3
 
 Le semestre en entreprise ne peut débuter qu'après le semestre en école. Il
 appartient à l'élève de trouver un lieu de stage répondant aux exigences de la
 formation d'assistante et assistant en gestion. Elle-il soumettra son choix à la
 direction de l'école.
-
 Disciplines
 enseignées
 
@@ -151,7 +150,6 @@ Dans les disciplines qui font l'objet d'un examen écrit (bureautiqueinformatiqu
 poids. La moyenne des deux notes est arrondie à la demie ou à l'entier à partir
 de 0.25 ou 0.75, de telle façon que, sur l'ensemble des disciplines d'examen,
 le total des gains n'excède pas un quart de point.
-
 4
 
 Dans les disciplines ne faisant pas l'objet d'un examen, la note semestrielle
@@ -186,13 +184,11 @@ Art. 911) 1La fréquentation des leçons est obligatoire conformément à l'hora
 En cas d'absences non justifiées, l'étudiant-e encourt les sanctions prévues
 par le présent règlement. La qualité de la fréquentation fait l'objet d'une
 mention dans le certificat.
-
 3
 
 La direction peut, en cas de présence trop irrégulière, exiger la production
 d'un certificat médical ou, à défaut, prononcer des sanctions allant jusqu'à
 l'exclusion.
-
 Discipline
 
 Art. 1012) Les élèves suivant la filière de formation d'assistante et assistant en
@@ -205,13 +201,12 @@ Examens
 
 Art. 1114) 1A la fin du premier semestre, les candidats doivent passer un
 examen écrit dans les branches suivantes:
-– Gestion.............................................................. 4 h 00
+– Gestion .............................................................. 4 h 00
 – Bureautique-informatique .................................. 4 h 00
 2
 
 Une note semestrielle inférieure à 3.0 ne permet pas de se présenter aux
 examens écrits et entraîne l'échec de la formation.
-
 Stage et travail de
 stage
 
@@ -226,7 +221,6 @@ a) le 15 juin pour les élèves débutant leur stage dès le 1er février (à la
 premier semestre en école à plein temps);
 b) à la fin du stage en entreprise pour les élèves débutant leur stage à une
 autre date.
-
 3
 
 Le travail de stage est évalué par un jury composé du mentor et d'une experte
@@ -292,14 +286,13 @@ d'assistante et assistant en gestion.
 
 Ils ne peuvent cependant obtenir cette attestation que s'ils se sont présentés
 aux examens finaux.
-
 Délivrance du titre
 
-Art. 1619) 1Le titre est délivré par le Département de l'éducation, de la culture
-et des sports.
+Art. 1619) 1Le titre est délivré par le Département de l'éducation et de la
+famille (ci-après: le département).
 2
 
-Il est signé par le chef du Département et la direction de l'école.
+Il est signé par le chef du département et la direction de l'école.
 
 CHAPITRE 7
 Ecolages et autres frais
@@ -307,10 +300,6 @@ Principe
 
 Art. 1720) 1Les élèves domiciliés dans le canton ne paient pas d'écolage, sous
 réserve de l'article 19 ci-dessous.
-2
-
-La gratuité est étendue aux élèves qui ont été fiscalement imposés dans le
-canton durant les deux années précédant l'entrée en formation.
 
 16)
 
@@ -319,7 +308,11 @@ Teneur selon A du 10 août 2009 (FO 2009 N° 33)
 18)
 Teneur selon A du 10 août 2009 (FO 2009 N° 33)
 19)
-Teneur selon A du 10 août 2009 (FO 2009 N° 33)
+Teneur selon A du 10 août 2009 (FO 2009 N° 33). Dans tout le texte, la désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+er
+31), avec effet au 1 août 2013.
 20)
 Teneur selon A du 10 août 2009 (FO 2009 N° 33)
 17)
@@ -327,6 +320,10 @@ Teneur selon A du 10 août 2009 (FO 2009 N° 33)
 4
 
 414.110.18
+2
+
+La gratuité est étendue aux élèves qui ont été fiscalement imposés dans le
+canton durant les deux années précédant l'entrée en formation.
 Ecolage
 
 Art. 1821) Les élèves domiciliés dans un autre canton, voire à l'étranger, sont
@@ -342,7 +339,6 @@ tenus d'acquitter une taxe fixée à CHF 500.-.
 
 Pour les élèves domiciliés hors canton ou à l'étranger, cette taxe est due en
 plus de l'écolage mentionné à l'article 18.
-
 Auditeurs
 
 Art. 20 Les auditeurs sont tenus d'acquitter un écolage.
@@ -389,7 +385,6 @@ montant des
 Les montants arrêtés ci-devant seront modifiés lorsque l'indice suisse des prix
 à la consommation établi par le Département fédéral de l'économie aura varié
 de 10 points par rapport à l'indice de fin août 2007.
-
 Taxe forfaitaire
 
 Art. 2224) 1Une taxe forfaitaire annuelle (fixée selon arrêté concernant les
@@ -399,7 +394,6 @@ manifestations culturelles, à des frais de photocopies ou de matériel scolaire
 
 Cette taxe est facturée lors de l'inscription au cours d'assistante et assistant
 en gestion.
-
 3
 
 En cas de retrait avant le début du cours, elle n'est pas remboursée.
@@ -409,10 +403,8 @@ Dispositions finales
 Recours
 
 Art. 23 Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
-des sports, Château, 2001 Neuchâtel, selon la loi sur la procédure et la
-juridiction administratives (LPJA), du 27 juin 197925).
-
+faire l'objet d'un recours auprès du département, selon la loi sur la procédure
+et la juridiction administratives (LPJA), du 27 juin 197925).
 21)
 
 Teneur selon A du 10 août 2009 (FO 2009 N° 33)
