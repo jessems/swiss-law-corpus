@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.101"
 title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur les allocations familiales"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/57372/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57373/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10857"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de la loi d'introduction de la loi fédérale
 sur les allocations familiales (RELILAFam)
 
 Etat au
-1er janvier 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20061);
@@ -34,13 +35,14 @@ CHAPITRE PREMIER
 Organisation
 Département
 
-Article premier Le Département de l'économie est chargé de l'application de
-la législation fédérale et cantonale en matière d'allocations familiales.
+Article premier4) Le Département de l'économie et de l'action sociale est
+chargé de l'application de la législation fédérale et cantonale en matière
+d'allocations familiales.
 
 Autorité de
 surveillance
 
-Art. 24) L'office juridique et de surveillance, rattaché au service de l'emploi,
+Art. 25) L'office juridique et de surveillance, rattaché au service de l'emploi,
 est chargé de la surveillance des caisses d'allocations familiales déployant une
 activité dans le canton (art. 11 LILAFam).
 
@@ -69,7 +71,13 @@ RS 836.21
 3)
 RSN 822.10
 4)
-Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1er janvier 2013
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+5)
+er
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
 
 1
 
@@ -80,7 +88,7 @@ Section 1: Reconnaissance et annonce
 Reconnaissance
 a) demande
 
-Art. 55) 1Les caisses de compensation pour allocations familiales au sens de
+Art. 56) 1Les caisses de compensation pour allocations familiales au sens de
 l'article 14, lettre a, LAFam qui souhaitent exercer une activité sur le territoire
 du canton doivent déposer une demande auprès de l'autorité de surveillance
 en vue de leur reconnaissance.
@@ -135,7 +143,7 @@ Contrôle des
 employeurs et des
 indépendants
 
-Art. 96) 1Le contrôle des employeurs et des indépendants porte sur le
+Art. 97) 1Le contrôle des employeurs et des indépendants porte sur le
 prélèvement des cotisations.
 2
 
@@ -143,15 +151,16 @@ Les caisses de compensation pour allocations familiales au sens de l'article
 14, lettre a, LAFam, demandent à la caisse de compensation AVS auprès de
 laquelle l'employeur ou l'indépendant est affilié le résultat du contrôle de celuici.
 
-5)
 6)
+7)
 
 2
 
 er
 
 Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
-Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1er janvier 2013
+er
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
 
 822.101
 3
@@ -184,7 +193,7 @@ changements ayant une influence sur leur activité.
 Délai pour remise
 des rapports
 
-Art. 117) Les caisses de compensation pour allocations familiales doivent
+Art. 118) Les caisses de compensation pour allocations familiales doivent
 fournir à l'autorité de surveillance jusqu'au 31 juillet de chaque année le
 rapport de gestion et le rapport de clôture des comptes établi par l'organe de
 révision.
@@ -202,7 +211,7 @@ statistique sur les allocations familiales au sens de l'article 20 OAFam.
 
 Emoluments
 
-Art. 138) Le montant des émoluments fait l'objet d'un arrêté spécial.
+Art. 139) Le montant des émoluments fait l'objet d'un arrêté spécial.
 
 Excédent
 
@@ -215,22 +224,23 @@ caisses.
 Section 4: Affiliation et perception des cotisations
 Fichier
 
-Art. 159) 1Les caisses de compensation pour allocations familiales ont
+Art. 1510) 1Les caisses de compensation pour allocations familiales ont
 l'obligation de tenir un fichier des employeurs et des indépendants affiliés.
 2
 
 Elles transmettent à la Caisse cantonale de compensation toutes les
 modifications se rapportant à l'affiliation et à la radiation.
-7)
 8)
+
+er
+
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+er
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+10)
+er
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
 9)
-
-er
-
-Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
-er
-Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
-Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1er janvier 2013
 
 3
 
@@ -245,13 +255,13 @@ de compensation pour allocations familiales.
 Changement de
 caisse
 
-Art. 1710) Tout employeur ou indépendant affilié à une caisse de
+Art. 1711) Tout employeur ou indépendant affilié à une caisse de
 compensation pour allocations familiales peut en démissionner pour la fin
 d'une année civile moyennant préavis donné par écrit jusqu'au 31 août.
 
 Décomptes
 
-Art. 1811) Si un employeur ou un indépendant ne remet pas, dans le délai fixé
+Art. 1812) Si un employeur ou un indépendant ne remet pas, dans le délai fixé
 par la réglementation de la caisse, ses décomptes à la caisse de
 compensation pour allocations familiales à laquelle il est affilié, celle-ci
 applique par analogie la législation en matière d'AVS.
@@ -261,10 +271,10 @@ Dispositions finales
 Abrogation
 
 Art. 19 Le règlement d'exécution de la loi sur les allocations familiales et de
-maternité, du 10 décembre 199712), le règlement des commissions d'arbitrage
+maternité, du 10 décembre 199713), le règlement des commissions d'arbitrage
 instituées par les caisses de compensation pour allocations familiales, du 20
-juin 198313), et le règlement concernant les allocations familiales en faveur des
-travailleurs indépendants de l'agriculture, du 17 décembre 1997 14), sont
+juin 198314), et le règlement concernant les allocations familiales en faveur des
+travailleurs indépendants de l'agriculture, du 17 décembre 199715), sont
 abrogés.
 
 Entrée en vigueur
@@ -274,25 +284,26 @@ Art. 20
 
 1
 
-Le présent règlement entrera en vigueur le 1 er janvier 2009.
+Le présent règlement entrera en vigueur le 1er janvier 2009.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-10)
+11)
 
 er
 
 Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
-Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1er janvier 2013
-12)
-FO 1997 N° 96
+er
+Modifié par A du 12 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
 13)
-RLN IX 287
+FO 1997 N° 96
 14)
+RLN IX 287
+15)
 FO 1997 N° 98
-11)
+12)
 
 4
