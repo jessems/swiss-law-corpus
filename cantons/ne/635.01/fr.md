@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "635.01"
 title: "Arrêté d'exécution de la loi concernant la perception de droits de mutation sur les transferts immobiliers"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56460/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56463/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10628"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant la perception de droits de mutation
 sur les transferts immobiliers
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant la perception de droits de mutation sur les transferts
@@ -31,10 +32,10 @@ Autorités
 d'exécution
 a) département
 
-Article premier2) 1Le département de la justice, de la sécurité et des
-Finances est chargé de l'application de la loi concernant la perception de droits
-de mutation sur les transferts immobiliers, du 20 novembre 1991, et de ses
-dispositions d'exécution.
+Article premier2) 1Le Département des finances et de la santé est chargé de
+l'application de la loi concernant la perception de droits de mutation sur les
+transferts immobiliers, du 20 novembre 1991, et de ses dispositions
+d'exécution.
 2
 
 Il est compétent pour:
@@ -68,16 +69,21 @@ transfert total ou partiel ultérieur, les lods sont perçus dans la mesure où 
 exigible:
 a) soit l'impôt direct cantonal sur les bénéfices de liquidation en vertu de
 l'article 66 de la loi sur les contributions directes, du 9 juin 19644);
+o
 
-FO 1993 No 15
+FO 1993 N 15
 1)
 RSN 635.0
 2)
-Teneur selon A du 1er novembre 2000 (FO 2000 N° 85) et A du 24 mai 2006 (FO 2006 N° 39)
+er
+Teneur selon A du 1 novembre 2000 (FO 2000 N° 85). La désignation du département a
+été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 3)
-Teneur selon A du 1er novembre 2000 (FO 2000 N° 85)
-4)
-RSN 631.0
+er
+Teneur selon A du 1 novembre 2000 (FO 2000 N° 85)
 
 1
 
@@ -139,21 +145,21 @@ par lesquels les communes acquièrent certains immeubles destinés à être
 affectés à un but d'utilité publique, du 1er octobre 19659);
 c) l'arrêté déterminant la manière de calculer le délai de huit jours prévu à la
 règle 74 du code des lods, du 7 juillet 193110);
+4)
 5)
-
-RSN 632.0
-Teneur selon A du 10 mai 2000 (FO 2000 N° 37)
-7)
-RSN 633.3
-8)
-RLN I 50
-9)
-RLN III 606
-10)
-RLN I 614
 6)
+7)
+8)
+9)
 
 2
+
+RSN 631.0
+RSN 632.0
+Teneur selon A du 10 mai 2000 (FO 2000 N° 37)
+RSN 633.3
+RLN I 50
+RLN III 606
 
 635.01
 d) l'arrêté concernant les délais d'envoi des relations de mutations
@@ -173,10 +179,12 @@ Le présent arrêté entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-11)
-12)
+10)
 
+RLN I 614
 RLN I 592
+12)
 RLN VIII 177
+11)
 
 3
