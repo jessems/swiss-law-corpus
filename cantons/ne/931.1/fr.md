@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "931.1"
 title: "Loi sur les mines et les carrières"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/59440/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59442/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11251"
 format: "pdf"
 ---
@@ -19,12 +19,10 @@ sur les mines et les carrières (LMiCa)1)
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
-2)
-
-vu l'article 664 du code civil suisse ;
+vu l'article 664 du code civil suisse2);
 sur la proposition du Conseil d'Etat,
 décrète:
 
@@ -42,8 +40,8 @@ sources d'eau salée, d'eau thermale et minérale;
 5. matières rares et précieuses.
 Art. 2 Toute personne, fût-ce même le propriétaire du terrain, qui se propose
 de faire la recherche de mines doit, pour être au bénéfice des dispositions des
-articles 8 et 9 ci-après, avoir obtenu préalablement du Conseil d'Etat un
-permis de recherches.
+articles 8 et 9 ci-après, avoir obtenu préalablement du Conseil d'Etat un permis
+de recherches.
 Art. 3 1Le permis de recherches est accordé pour une ou plusieurs
 substances; il n'en peut être délivré plusieurs simultanément pour la même
 substance dans le même périmètre.
@@ -57,19 +55,20 @@ suivant les circonstances.
 Il fixe les conditions à observer par le porteur du permis et l'astreint, en
 particulier, à fournir, avant le commencement de chaque exploration, les
 sûretés nécessaires pour la réparation du dommage qui serait causé au
-
+propriétaire du sol. A défaut d'une entente amiable entre les intéressés, la loi
+sur l'expropriation pour cause d'utilité publique3) est applicable.
 1)
 
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45)
 RLN I 641
 2)
 RS 210
+3)
+RSN 710; actuellement L du 26 janvier 1987
 
 1
 
 931.1
-propriétaire du sol. A défaut d'une entente amiable entre les intéressés, la loi
-sur l'expropriation pour cause d'utilité publique3) est applicable.
 Art. 4 Le permis de recherches ne donne pas, sans le consentement formel
 du propriétaire, le droit de faire des travaux d'exploration dans les enclos
 murés, cours ou jardins attenant aux habitations, ni dans d'autres terrains lui
@@ -83,14 +82,13 @@ Il peut être retiré si l'explorateur n'observe pas les conditions qui ont ét�
 fixées.
 Art. 6 Le permis ne peut être transféré sans l'autorisation du Conseil d'Etat.
 Art. 74) 1Afin de constater sa découverte, l'inventeur dépose au Département
-de la gestion du territoire (ci-après: le département) un échantillon de la
-substance, avec l'indication du lieu où elle a été trouvée.
+du développement territorial et de l'environnement (ci-après: le département)
+un échantillon de la substance, avec l'indication du lieu où elle a été trouvée.
 2
 
 La découverte date du jour de ce dépôt.
-1
 
-Art. 8 La préférence pour la concession d'une mine appartient au porteur du
+Art. 8 1La préférence pour la concession d'une mine appartient au porteur du
 permis qui a fait constater sa découverte.
 2
 
@@ -104,34 +102,33 @@ Art. 9 1Le droit de préférence consiste dans le droit d'obtenir, à conditions
 Il se converti en un droit à une indemnité réglée par le Grand Conseil et
 comprenant, outre le remboursement des frais des recherches, une équitable
 rémunération, si l'Etat entend se réserver l'exploitation de la mine ou s'il la
-concède à des tiers qui consentiraient des conditions plus avantageuses.
-Dans ce dernier cas, l'indemnité est due par le concessionnaire.
+concède à des tiers qui consentiraient des conditions plus avantageuses. Dans
+ce dernier cas, l'indemnité est due par le concessionnaire.
 Art. 10 Toute demande de concession de mines doit être adressée au
 Conseil d'Etat.
 Art. 11 Le demandeur de concession doit justifier des facultés nécessaires
 pour entreprendre et conduire les travaux, ainsi que pour satisfaire aux
 redevances et indemnités qui lui seront imposées par l'acte de concession.
-5)
-
-1
-
-Art. 12
-La demande demeure déposée, avec toutes les pièces, pendant au
+Art. 125) 1La demande demeure déposée, avec toutes les pièces, pendant au
 moins soixante jours au département, où chacun pourra en prendre
 connaissance.
-3)
-4)
-
-2
-
-RSN 710; actuellement L du 26 janvier 1987
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-
-931.1
 2
 
 Ce dépôt est publié par trois insertions dans la Feuille officielle.
 
+4)
+
+5)
+
+2
+
+La désignation du département a été adaptée en application de l'article 2 de la L portant
+modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
+er
+25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+
+931.1
 3
 
 Ceux qui se croiraient fondés à s'opposer à la demande de concession
@@ -177,18 +174,14 @@ une distance horizontale de moins de 50 mètres des voies de communication,
 cours d'eau et bâtiments, avant que les fonctionnaires chargés de l'inspection
 des mines aient prescrit les mesures qui pourraient être nécessaires pour
 prévenir tout dommage.
-
-5)
-
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-
-3
-
-931.1
 Art. 21 Le Conseil d'Etat a toujours le droit d'interdire l'exploitation dans les
 parties de la mine où elle ne pourrait se faire sans compromettre la sécurité
 publique, la sûreté des ouvriers, la conservation des voies de communication,
 la solidité des bâtiments, l'usage des sources nécessaires à l'alimentation des
+
+3
+
+931.1
 villes, villages, hameaux et établissements publics, ou la conservation de la
 mine elle-même.
 Art. 22 1Lorsque l'exploitation normale de la mine ne compromettrait que
@@ -206,8 +199,8 @@ causé directement ou indirectement par les travaux auxquels l'autorise
 l'exploitation régulière de la mine.
 Art. 24 1Dans le cas de mines voisines, un des concessionnaires peut être
 autorisé par le Conseil d'Etat , à défaut d'entente entre les intéressés, et ceuxci entendus, à exécuter dans les autres mines tous les travaux de secours,
-distincts de ceux desdites mines, destinés à faciliter l'aérage, l'épuisement et
-le sortage.
+distincts de ceux desdites mines, destinés à faciliter l'aérage, l'épuisement et le
+sortage.
 2
 
 Ces travaux sont considérés comme des dépendances de la mine pour le
@@ -237,11 +230,12 @@ justifie que son inaction a été causée par des circonstances de force majeure
 Art. 27 La déchéance de la concession sera prononcée par le Grand Conseil
 si le concessionnaire contrevient gravement aux prescriptions de la présente
 loi ou aux clauses de la concession.
+Art. 28 1La concession s'éteint par l'expiration du temps pour lequel elle a été
+accordée. Elle peut être renouvelée.
+
 4
 
 931.1
-Art. 28 1La concession s'éteint par l'expiration du temps pour lequel elle a été
-accordée. Elle peut être renouvelée.
 2
 
 Le renouvellement de la concession a lieu suivant la procédure fixée pour
@@ -263,9 +257,7 @@ Le département sera informé chaque fois qu'une trouvaille de ce genre aura
 
 TITRE II
 Des carrières en galerie
-7)
-
-Art. 30 Les matériaux qui ne sont pas compris dans la régale des mines
+Art. 307) Les matériaux qui ne sont pas compris dans la régale des mines
 appartiennent au propriétaire du sol et peuvent être exploités librement par luimême ou de son consentement, sous réserve des dispositions de la loi sur
 l'extraction de matériaux, du 31 janvier 1991.
 Art. 31 1Nul ne peut entreprendre l'exploitation de carrière en galerie sans en
@@ -293,24 +285,26 @@ au-delà du périmètre qu'ils ont le droit d'exploiter.
 
 Le département fait dresser et tenir constamment à jour, aux frais des
 propriétaires, un plan de chacune des exploitations.
+Art. 339) Les propriétaires de carrières en galerie sont tenus de prendre
+toutes les mesures de sécurité prescrites par le département et, s'ils tardent ou
 
 6)
 7)
 8)
+9)
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 Teneur selon L du 31 janvier 1991 (RLN XVI 3)
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+er
+Teneur selon L du 27 juin 1979, avec effet au 1 juillet 1980 (RLN VI 356) et L du 25 janvier
+2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 
 5
 
 931.1
-9)
-
-Art. 33 Les propriétaires de carrières en galerie sont tenus de prendre
-toutes les mesures de sécurité prescrites par le département et, s'ils tardent
-ou se refusent à les exécuter, le département pourra leur interdire l'exploitation
-et faire faire à leur frais les travaux nécessaires.
+se refusent à les exécuter, le département pourra leur interdire l'exploitation et
+faire faire à leur frais les travaux nécessaires.
 Art. 34 Les dispositions des articles 20, 21, 24 et 25 sont applicables par
 analogie aux carrières en galerie.
 
@@ -331,13 +325,8 @@ formalités du référendum, à la promulgation et à l'exécution de la présen
 
 Loi promulguée par le Conseil d'Etat le 9 juillet 1935, avec effet immédiat.
 
-9)
-
-er
-
-Teneur selon L du 27 juin 1979, avec effet au 1 juillet 1980 (RLN VI 356) et L du 25 janvier
-2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 10)
-Teneur selon L du 20 mars 1972 et L du 2 novembre 2010 (FO 2010 N° 45)
 
 6
+
+Teneur selon L du 20 mars 1972 et L du 2 novembre 2010 (FO 2010 N° 45)
