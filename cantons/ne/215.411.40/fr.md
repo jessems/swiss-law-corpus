@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.40"
 title: "Règlement concernant la tenue du registre foncier par traitement informatique"
 lang: "fr"
-version: "2008-03-05"
-source: "https://www.lexfind.ch/tolv/60240/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60243/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11397"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant la tenue du registre foncier
 par traitement informatique
 
 Etat au
-5 mars 2008
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 949a du code civil suisse et 52, titre final, CC1);
@@ -57,22 +58,14 @@ L’article 10 est réservé.
 Compétences
 a) du Département
 
-Art. 34) Le Département de la gestion du territoire (ci-après: le département)
-décide la tenue du registre foncier par traitement informatique, pourvoit à
-l’exécution du présent règlement et en surveille l’application.
+Art. 34) Le Département du développement territorial et de l'environnement
+(ci-après: le département) décide la tenue du registre foncier par traitement
+informatique, pourvoit à l’exécution du présent règlement et en surveille
+l’application.
 
-b) service de la
-géomatique et
-du registre
-foncier
+o
 
-Art. 45) 1Le service de la géomatique et du registre foncier (ci-après: le
-service) est l’organe d’exécution du département.
-2
-
-Il surveille les travaux préparatoires permettant la tenue du registre foncier par
-traitement informatique et sa gestion. Il avise l’office fédéral chargé du droit du
-FO 1996 No 51
+FO 1996 N 51
 1)
 RS 210
 2)
@@ -80,20 +73,35 @@ RS 211.432.1
 3)
 RSN 211.1
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-5)
-Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 215.411.40
-registre foncier et du droit foncier des modifications importantes du système
-ainsi que de l’état d’avancement des travaux.
+b) service de la
+géomatique et
+du registre
+foncier
+
+Art. 45) 1Le service de la géomatique et du registre foncier (ci-après: le
+service) est l’organe d’exécution du département.
+
 c) conservateur
 
 Art. 5 1Le conservateur du registre foncier du district intéressé dirige les
 travaux permettant la tenue du registre foncier par traitement informatique ainsi
 que sa gestion.
+
+2
+
+Il surveille les travaux préparatoires permettant la tenue du registre foncier par
+traitement informatique et sa gestion. Il avise l’office fédéral chargé du droit du
+registre foncier et du droit foncier des modifications importantes du système
+ainsi que de l’état d’avancement des travaux.
+
 2
 
 Il se conforme aux instructions du service.
@@ -144,6 +152,14 @@ b) pour le registre foncier fédéral:
 – au journal;
 – au grand livre;
 – aux registres accessoires.
+
+5)
+
+2
+
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+
+215.411.40
 Mode de saisie
 
 Art. 9 1Les données sont saisies telles qu’elles figurent dans les registres en
@@ -154,9 +170,6 @@ pas à la consistance du droit lui-même.
 
 Les cas spéciaux sont soumis à l’appréciation du service.
 
-2
-
-215.411.40
 Délai pour épurer
 les droits saisis
 
@@ -224,6 +237,13 @@ Art. 16 Faute de réclamation écrite, les intéressés sont réputés reconnaî
 que la saisie des données est exacte, complète et matériellement conforme
 aux anciens supports du registre foncier.
 
+6)
+
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+
+3
+
+215.411.40
 Gestion
 informatique
 
@@ -236,16 +256,10 @@ Information
 
 Art. 18 Lorsque le registre foncier est géré définitivement par traitement
 informatique, conformément à l’article 17, le conservateur informe le service.
-6)
-
-Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
-
-3
-
-215.411.40
 Celui-ci informe ensuite le département, l’Office fédéral chargé du droit du
 registre foncier et du droit foncier, la commune et le service des mensurations
 cadastrales.
+
 Procédure en cas
 de réclamation
 
@@ -279,7 +293,6 @@ Autorité de recours Art. 21
 Les décisions prises par le conservateur en application du présent
 règlement peuvent faire l’objet d’un recours auprès du département, dans un
 délai de 30 jours.
-
 2
 
 La loi sur la procédure et la juridiction administratives est applicable.
@@ -316,15 +329,15 @@ juge
 
 Art. 24 La compétence que la loi attribue au juge civil est réservée.
 
+4
+
+215.411.40
 CHAPITRE 4
 Conservation des anciens supports
 Art. 25 Les registres et documents ayant servi de base à la saisie des
 données sont conservés aux archives du registre foncier, conformément aux
 instructions du service. Ils sont au surplus microfilmés.
 
-4
-
-215.411.40
 TITRE III
 CHAPITRE PREMIER
 Gestion du registre foncier tenu par traitement informatique
@@ -390,6 +403,13 @@ l’inscription au journal.
 
 Les données du grand livre qui doivent être saisies, modifiées, rectifiées ou
 radiées sur la base d’une inscription faite au journal doivent pouvoir être
+7)
+
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
+
+5
+
+215.411.40
 modifiées à volonté au cours de la procédure de traitement, sans que l’état des
 données actuelles du grand livre en soit affecté.
 3
@@ -400,14 +420,6 @@ données du grand livre.
 
 Si cette indication fait ressortir le stade auquel se trouve cette procédure, elle
 équivaut à une mention (art. 24 et 24a ORF).
-
-7)
-
-Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
-
-5
-
-215.411.40
 Validation
 
 Art. 31 Le conservateur met fin à la procédure de traitement par une
@@ -483,17 +495,10 @@ données
 
 Les sauvegardes de la base de données du registre foncier doivent
 être faites chaque jour.
-
 2
 
 Tous les mois, une sauvegarde sera placée dans un autre bâtiment que celui
 où se trouve le serveur de données.
-3
-
-Un système de journalisation des transactions doit être activé au niveau de la
-base de données de façon à ce qu’une perte éventuelle des données ne
-dépasse pas les opérations d’une journée.
-
 8)
 9)
 
@@ -503,6 +508,12 @@ Teneur selon A du 11 novembre 1998 (FO 1998 N° 88)
 Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
 
 215.411.40
+3
+
+Un système de journalisation des transactions doit être activé au niveau de la
+base de données de façon à ce qu’une perte éventuelle des données ne
+dépasse pas les opérations d’une journée.
+
 CHAPITRE 2
 Droits d’accès
 Droits d'accès
@@ -551,8 +562,7 @@ Les études comprenant plusieurs officiers publics doivent être en possession
 d’autant d’accès qu’il y a de notaires.
 d) contrôle des
 Art. 40 1Le conservateur contrôle tous les deux mois l’ensemble des
-interrogations et
-interrogations. Lorsqu’il constate un abus commis par l’utilisateur, il informe le
+interrogations et interrogations. Lorsqu’il constate un abus commis par l’utilisateur, il informe le
 retrait du droit
 service qui entend l’intéressé.
 d’accès
@@ -574,11 +584,6 @@ au moyen de clés informatiques.
 
 L’identification n’a lieu qu’au moyen de ces clés. Seul l’utilisateur qui les utilise
 obtient un accès aux données.
-3
-
-La clé informatique consiste en un mot de passe, une carte magnétique ou
-tout autre moyen technique permettant à l’utilisateur l’accès direct sur le
-système informatique.
 
 10)
 11)
@@ -589,6 +594,11 @@ Abrogé par A du 16 février 2005 (FO 2005 N° 15)
 7
 
 215.411.40
+3
+
+La clé informatique consiste en un mot de passe, une carte magnétique ou
+tout autre moyen technique permettant à l’utilisateur l’accès direct sur le
+système informatique.
 f) conditions
 d’utilisation de
 l’accès direct
@@ -673,24 +683,23 @@ les conditions d’utilisation de la consultation par accès direct, ainsi que l
 instructions destinées aux utilisateurs. Toutes modifications seront
 communiquées par écrit ou de toute autre manière adéquate.
 
+8
+
 2
 
 Il n’assure aucune garantie pour l’exactitude et l’intégralité des
 communications délivrées par les automates, les terminaux et autres systèmes
 informatiques (appareils téléphoniques compris).
 
+215.411.40
 2
 
-Si l’utilisateur conteste la modification, il adresse au service, dans les 30
-jours, une opposition écrite et motivée. Le service statue.
+Si l’utilisateur conteste la modification, il adresse au service, dans les 30 jours,
+une opposition écrite et motivée. Le service statue.
 3
 
 Cependant, et dans tous les cas, ces modifications seront définitivement
 acceptées à la première utilisation qui suit leur communication.
-
-8
-
-215.411.40
 l) fin du service
 de consultation
 
@@ -752,15 +761,6 @@ Art. 55 L’article 113 du règlement sur le registre foncier, du 25 septembre
 191115), est complété par l’article 113ter suivant:
 Art. 113ter16)
 
-Dispositions
-finales
-
-Art. 56 1Le présent règlement entre en vigueur dès son approbation par la
-Confédération.
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
 12)
 
 Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
@@ -776,6 +776,19 @@ Texte inséré dans ledit R
 9
 
 215.411.40
+Dispositions
+finales
+
+Art. 56 1Le présent règlement entre en vigueur dès son approbation par la
+Confédération.
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+10
+
+215.411.40
 TABLE DES MATIERES
 
 Règlement concernant la tenue du registre foncier par traitement
@@ -785,12 +798,12 @@ Article
 TITRE PREMIER
 CHAPITRE PREMIER
 But, champ d’application et dispositions organiques
-But ........................................................................................................
-Champ d’application .............................................................................
-Compétences .......................................................................................
-a) du Département ...............................................................................
-b) service du registre foncier ................................................................
-c) conservateur ....................................................................................
+But ......................................................................................................
+Champ d’application ............................................................................
+Compétences ......................................................................................
+a) du Département ..............................................................................
+b) service du registre foncier ...............................................................
+c) conservateur ...................................................................................
 
 1
 2
@@ -800,20 +813,20 @@ c) conservateur ................................................................
 5
 
 CHAPITRE 2
-Principes .............................................................................................
+Principes ............................................................................................
 
 6
 
 TITRE II
 CHAPITRE PREMIER
 Saisie des données
-a) Travaux préparatoires ......................................................................
-b) Saisie des données .........................................................................
-Mode de saisie .....................................................................................
-Délai pour épurer les droits saisis ........................................................
-Inscription d’institutions de l’ancien droit ..............................................
-Contrôle de la saisie .............................................................................
-Validation de la saisie ...........................................................................
+a) Travaux préparatoires ....................................................................
+b) Saisie des données ........................................................................
+Mode de saisie ....................................................................................
+Délai pour épurer les droits saisis .......................................................
+Inscription d’institutions de l’ancien droit .............................................
+Contrôle de la saisie ............................................................................
+Validation de la saisie .........................................................................
 
 7
 8
@@ -825,14 +838,14 @@ Validation de la saisie ........................................................
 
 CHAPITRE 2
 Enquête, effets de l’enquête entrée en vigueur, réclamations
-a) Mise à l’enquête ...............................................................................
-b) Procédure ........................................................................................
-Copie ....................................................................................................
-Effets de la mise à l’enquête ................................................................
-Gestion informatique ............................................................................
-Information ............................................................................................
-Procédure en cas de réclamation .........................................................
-Etendue de la gestion informatique ......................................................
+a) Mise à l’enquête .............................................................................
+b) Procédure .......................................................................................
+Copie ..................................................................................................
+Effets de la mise à l’enquête ...............................................................
+Gestion informatique ...........................................................................
+Information ..........................................................................................
+Procédure en cas de réclamation ........................................................
+Etendue de la gestion informatique .....................................................
 
 14
 14
@@ -845,9 +858,9 @@ Etendue de la gestion informatique .............................................
 
 CHAPITRE 3
 Des recours
-Autorité de recours ...............................................................................
-Instruction des recours .........................................................................
-Mention du recours ...............................................................................
+Autorité de recours ..............................................................................
+Instruction des recours ........................................................................
+Mention du recours .............................................................................
 Compétence du juge
 
 21
@@ -856,28 +869,28 @@ Compétence du juge
 24
 
 CHAPITRE 4
-Conservation des anciens supports .................................................
-
-10
+Conservation des anciens supports ................................................
 
 25
+
+11
 
 215.411.40
 TITRE III
 CHAPITRE PREMIER
 Gestion du registre foncier tenu par traitement informatique
-Droit applicable .....................................................................................
-Journal ..................................................................................................
+Droit applicable ...................................................................................
+Journal ................................................................................................
 Immatriculation des immeubles et des parts de copropriété ................
 Réquisitions et attestations d’inscription ..............................................
-Procédure de traitement .......................................................................
-Validation ..............................................................................................
-Enregistrement des données définitives ...............................................
+Procédure de traitement ......................................................................
+Validation ............................................................................................
+Enregistrement des données définitives ..............................................
 Registres accessoires et autres registres ............................................
-Extrait ...................................................................................................
-Sécurité des données ...........................................................................
-a) principe ............................................................................................
-b) sauvegarde des données ................................................................
+Extrait .................................................................................................
+Sécurité des données .........................................................................
+a) principe ...........................................................................................
+b) sauvegarde des données ...............................................................
 
 26
 27
@@ -894,21 +907,21 @@ b) sauvegarde des données .....................................................
 
 CHAPITRE 2
 Droits d’accès
-Accès aux données ..............................................................................
-a) principes ..........................................................................................
-b) titulaires d’un droit d’accès aux données .........................................
-c) modalités d’accès ............................................................................
+Accès aux données .............................................................................
+a) principes .........................................................................................
+b) titulaires d’un droit d’accès aux données ........................................
+c) modalités d’accès ...........................................................................
 d) contrôle des interrogations et retrait du droit d’accès ......................
-e) identification de l’utilisateur ..............................................................
+e) identification de l’utilisateur .............................................................
 f) conditions d’utilisation de l’accès direct aux données .....................
-g) heures d’accès aux données ...........................................................
-h) devoirs de diligence de l’utilisateur ..................................................
-i) blocage de l’accès aux données ......................................................
+g) heures d’accès aux données ..........................................................
+h) devoirs de diligence de l’utilisateur .................................................
+i) blocage de l’accès aux données .....................................................
 j) erreurs de transmissions, dérangements techniques, pannes et
-interventions illicites ou abusives .....................................................
-k) modifications des conditions ............................................................
-l) fin du service de consultation ..........................................................
-m) recours .............................................................................................
+interventions illicites ou abusives ....................................................
+k) modifications des conditions ...........................................................
+l) fin du service de consultation .........................................................
+m) recours ...........................................................................................
 
 37
 37
@@ -927,16 +940,18 @@ m) recours .....................................................................
 
 TITRE IV
 Autres dispositions
-Emoluments ..........................................................................................
-Dispositions pénales ............................................................................
-Dispositions transitoires .......................................................................
-a) cédules hypothécaires .....................................................................
+Emoluments ........................................................................................
+Dispositions pénales ...........................................................................
+Dispositions transitoires ......................................................................
+a) cédules hypothécaires ....................................................................
 b) mise à l’enquête simultanément avec l’introduction du registre
 foncier fédéral ou l’immatriculation du nouvel état d’un
-remaniement parcellaire ..................................................................
-Accès direct aux données ....................................................................
-Modification du droit antérieur ..............................................................
-Dispositions finales ...............................................................................
+remaniement parcellaire .................................................................
+Accès direct aux données ...................................................................
+Modification du droit antérieur .............................................................
+Dispositions finales .............................................................................
+
+12
 
 50
 51
@@ -946,5 +961,3 @@ Dispositions finales ...........................................................
 54
 55
 56
-
-11
