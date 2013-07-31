@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.561"
 title: "Règlement concernant les vacances dans les écoles primaires, secondaires et professionnelles"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/52954/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/52955/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9959"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les vacances dans les écoles primaires,
 secondaires et professionnelles
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'enseignement primaire, du 18 novembre 19081);
@@ -79,7 +80,7 @@ f) dans les écoles de travaux féminins
 
 Art. 3 1Ne sont pas comptés comme jours de vacances au sens de l'article 2
 les jours de congé ci-après:
-a) les cinq jours fériés légaux outre les dimanches, savoir: le 1er janvier (ou, si
+a) les cinq jours fériés légaux outre les dimanches, savoir: le 1 er janvier (ou, si
 celui-ci est un dimanche, le 2 janvier), le 1er mars, le Vendredi-Saint,
 l'Ascension et Noël;
 b) cinq autres jours au maximum à choisir par l'autorité scolaire compétente
@@ -109,8 +110,8 @@ a) le matin ou le jour de repos suivant la course scolaire annuelle;
 b) le matin de la journée consacrée à leur assemblée annuelle par les
 associations professionnelles du corps enseignant;
 c) les jours des conférences officielles organisées par le Département de
-l'éducation, de la culture et des sports (ci-après: le département) et
-auxquelles les membres du corps enseignant sont tenus d'assister.
+l'éducation et de la famille (ci-après: le département) et auxquelles les
+membres du corps enseignant sont tenus d'assister.
 Art. 5 Les jours de congé accordés par l'autorité scolaire compétente en sus
 des normes énoncées aux articles 3 et 4 sont inclus dans le décompte des
 jours de vacances.
@@ -138,11 +139,15 @@ porte effet dès l'année scolaire 1959–1960 et sera inséré au Recueil de la
 législation neuchâteloise.
 
 4)
+
 5)
 6)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
