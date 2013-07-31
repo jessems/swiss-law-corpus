@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.100"
 title: "Volksschulgesetz"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/131043/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/131047/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23298"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ Grundlage zu lebenslangem Lernen.
 die öffentliche Volksschule zu besuchen.
 Schulpflicht
 
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 1
 
@@ -127,7 +127,7 @@ der Städte dies erfordern.
 nen und Schüler Schulen mit Bildungsschwerpunkten oder Rahmen- Schulen
 bedingungen bewilligen, die von der Gesetzgebung abweichen.
 
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 3
 
@@ -220,7 +220,7 @@ der Volksschule sowie einer Vertreterin oder einem Vertreter des Lehrmittelverla
 § 23. Die Lehrperson hat das Recht, im Rahmen des Lehrplans, Gestaltung
 der obligatorischen Lehrmittel, des Schulprogramms und der Beschlüsse des Unterrichts
 der Schulkonferenz den Unterricht frei zu gestalten.
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 5
 
@@ -318,7 +318,7 @@ und Schüler durch die Förder- und Regellehrpersonen.
 Schülern mit spezifischen pädagogischen Bedürfnissen.
 4 Aufnahmeunterricht ist der Unterricht für Fremdsprachige, die
 keine Aufnahmeklassen besuchen. Er dient dem Erwerb und der Förderung der deutschen Sprache.
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 7
 
@@ -417,7 +417,7 @@ selbst.
 3 Sie ist verantwortlich für die Planung und Durchführung des
 Unterrichts. Für die Erreichung der Lernziele gemäss Lehrplan sind
 die Schule und insbesondere die Lehrpersonen verantwortlich.
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 9
 
@@ -487,17 +487,13 @@ verantwortlich.
 für Schulbeurteilung. Die Fachstelle ist fachlich unabhängig.
 4 Der Regierungsrat ernennt die Mitglieder der Fachstelle. Diese
 müssen neben der fachlichen Befähigung insbesondere auch Kenntnisse des Zürcher Bildungswesens aufweisen.
-§ 48.18 1 Die Fachstelle für Schulbeurteilung überprüft mindestens Beurteilung
-alle vier Jahre die Qualität der Schulen in pädagogischer und organisa- der Schulen
-torischer Hinsicht. Sie erstattet der Schule und der Schulpflege Bericht
-und schlägt Massnahmen zur Qualitätssicherung vor.
+§ 48.39 1 Die Fachstelle für Schulbeurteilung überprüft mindestens Beurteilung von
+alle fünf Jahre die Qualität der Schulen in pädagogischer und organisa- Schulen
+torischer Hinsicht. Sie erstattet der Schule und der Schulpflege Bericht.
 2 Die Fachstelle kann auch auf Gesuch der Gemeinde tätig werden.
-3 Werden Qualitätsmängel festgestellt, ordnet die Schulpflege die
-notwendigen Massnahmen an. Die Schulen können dazu Vorschläge
-machen. Die Schulpflege informiert die Fachstelle über die getroffenen
-Massnahmen.
-4 Werden Qualitätsmängel nicht behoben, orientiert die Fachstelle
-die zuständige Behörde.
+3 Werden wesentliche Qualitätsmängel festgestellt, ordnet die Schulpflege die notwendigen Massnahmen an. Die Schulen können dazu
+Vorschläge machen. Die Schulpflege informiert die Fachstelle über die
+getroffenen Massnahmen.
 § 49.18 Die Fachstelle erstattet dem Regierungsrat jährlich einen Gesamtbericht
 Gesamtbericht über den Stand der Schulen.
 
@@ -506,7 +502,8 @@ A. Schülerinnen und Schüler
 § 50. 1 Der Schulbetrieb orientiert sich am Wohl der Schülerinnen Grundsätze
 und Schüler.
 2 Die Schülerinnen und Schüler erfüllen ihre Pflichten und beteiligen sich aktiv am Schulbetrieb.
-1. 7. 13 - 81
+
+1. 10. 13 - 82
 
 11
 
@@ -593,7 +590,7 @@ Pflichten verantwortlich.
 Elternbildungskursen.
 2 Bei Eltern, die ihren Elternpflichten gemäss § 57 nicht oder ungenügend nachkommen, kann die Schulpflege den Besuch eines Elternbildungskurses anordnen.
 3 Die Kurskosten sind im Rahmen des Kostendeckungs- und Äquivalenzprinzips von den Eltern zu tragen.
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 13
 
@@ -690,7 +687,7 @@ sikschulen, sofern diese die vom Regierungsrat erlassenen Bedingun- Musikschulen
 gen und Auflagen erfüllen. Der Kanton entrichtet seine Beiträge als
 Schülerpauschalen.
 
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 15
 
@@ -779,7 +776,7 @@ der öffentlichen Volksschule.
 2 Die Direktion kann Privatschulen, die den Lehrplan nur teilweise
 erfüllen, bewilligen, wenn dort vorwiegend in einer Fremdsprache unterrichtet wird. Sie legt die Voraussetzungen für die Aufnahme von Schülerinnen und Schülern fest.
 
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 17
 
@@ -870,7 +867,7 @@ Sorge zusteht, bzw. die Erziehungsberechtigten.
 Schulen:
 Die von der Schulpflege bezeichneten Organisationseinheiten mit einer Schulleitung.
 
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 19
 
@@ -959,7 +956,7 @@ deren Geltungsdauer mit Inkrafttreten des Bundesbeschlusses vom
 sicher, dass die bisherigen Leistungen der Invalidenversicherung im
 Sinne von Art. 197 Ziff. 2 BV15 gewährleistet werden.
 
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 21
 
@@ -1048,6 +1045,8 @@ Kraft seit 1. August 2012.
 Kraft seit 1. Mai 2013.
 38 Fassung gemäss G vom 1. Oktober 2012 (OS 68, 230; ABl 2010, 2987). In Kraft
 seit 1. Mai 2013.
-1. 7. 13 - 81
+39 Fassung gemäss G vom 27. August 2012 (OS 68, 247; ABl 2012, 1110). In Kraft
+seit 1. August 2013. Übergangsordnung siehe LS 412.100.3.
+1. 10. 13 - 82
 
 23
