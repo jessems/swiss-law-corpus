@@ -1,23 +1,25 @@
 ---
 jurisdiction: "AG"
 number: "210.120"
-title: "Gebührenordnung BVSA"
+title: "Gebührenordnung der BVG- und Stiftungsaufsicht Aargau"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.120/versions/1535/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.120/versions/1853/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1614"
 format: "lexwork"
 ---
 
 210.120
 
-Gebührenordnung BVSA
+Gebührenordnung der BVG- und Stiftungsaufsicht Aargau \*
 
-Vom 11.06.2012 (Stand 01.01.2013)
+(Gebührenordnung BVSA)
+
+Vom 11.06.2012 (Stand 01.08.2013)
 
 Der Verwaltungsrat der BVG- und Stiftungsaufsicht Aargau (BVSA),
 
-gestützt auf § 4 Abs. 3 lit. f der Übergangsverordnung zur BVG- und Stiftungsaufsicht im Kanton Aargau vom 29. Juni 2011[^1],
+gestützt auf § 4 Abs. 3 lit. f des Gesetzes über die BVG- und Stiftungsaufsicht (G-BVSA) vom 15. Januar 2013[^1], \*
 
 beschliesst:
 
@@ -53,6 +55,10 @@ beschliesst:
 | über 5'000'000'000.– | 13'500.– |
 
 <sup>2</sup> Als Bruttovermögen gilt die Bilanzsumme. Bei Vorsorgeeinrichtungen mit Versicherungsverträgen werden die Rückkaufswerte zur Bilanzsumme hinzugerechnet.
+
+<sup>3</sup> Für die Prüfung von Sammel- und Gemeinschaftseinrichtungen wird eine Zusatzgebühr zur jährlichen Aufsichtsgebühr gemäss Absatz 1 im Umfang von Fr. 2'000.– erhoben. \*
+
+<sup>4</sup> Als Sammel- oder Gemeinschaftseinrichtung gelten Vorsorgeeinrichtungen, denen gemäss Art. 56 Abs. 3 Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge (BVG) vom 25. Juni 1982[^2] mehrere wirtschaftlich oder finanziell nicht eng miteinander verbundene Arbeitgebende oder mehrere Verbände angeschlossen sind. Massgeblich sind die Formulierung in der Stiftungsurkunde respektive die tatsächlichen Verhältnisse. \*
 
 ###### § 3 Jährliche Aufsichtsgebühr für klassische Stiftungen
 
@@ -106,7 +112,7 @@ beschliesst:
 
 ###### § 7 Übergangsbestimmung
 
-<sup>1</sup> Gebühren für Prüfungen, Verfügungen und Dienstleistungen, die bis 10 Tage nach Publikation des vorliegenden Erlasses im amtlichen Publikationsorgan bei der BVSA anbegehrt wurden oder die eine Handlung der BVSA bis zum selben Zeitpunkt ausgelöst haben, werden ungeachtet des Zeitpunkts ihrer Erledigung durch die BVSA gemäss der Verordnung über die Stiftungsaufsicht vom 25. März 1985[^2] beziehungsweise gemäss der Verordnung über die berufliche Vorsorge vom 19. Dezember 1983[^3] erhoben.
+<sup>1</sup> Gebühren für Prüfungen, Verfügungen und Dienstleistungen, die bis 10 Tage nach Publikation des vorliegenden Erlasses im amtlichen Publikationsorgan bei der BVSA anbegehrt wurden oder die eine Handlung der BVSA bis zum selben Zeitpunkt ausgelöst haben, werden ungeachtet des Zeitpunkts ihrer Erledigung durch die BVSA gemäss der Verordnung über die Stiftungsaufsicht vom 25. März 1985[^3] beziehungsweise gemäss der Verordnung über die berufliche Vorsorge vom 19. Dezember 1983[^4] erhoben.
 
 ###### § 8 Inkrafttreten
 
@@ -129,13 +135,22 @@ Giger
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 11.06.2012 | 01.01.2013 | Erlass | Erstfassung | 2012/5-06 |
+| 22.04.2013 | 01.08.2013 | Erlasstitel | geändert | 2013/4-04 |
+| 22.04.2013 | 01.08.2013 | Ingress | geändert | 2013/4-04 |
+| 22.04.2013 | 01.08.2013 | § 2 Abs. 3 | eingefügt | 2013/4-04 |
+| 22.04.2013 | 01.08.2013 | § 2 Abs. 4 | eingefügt | 2013/4-04 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 11.06.2012 | 01.01.2013 | Erstfassung | 2012/5-06 |
+| Erlasstitel | 22.04.2013 | 01.08.2013 | geändert | 2013/4-04 |
+| Ingress | 22.04.2013 | 01.08.2013 | geändert | 2013/4-04 |
+| § 2 Abs. 3 | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-04 |
+| § 2 Abs. 4 | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-04 |
 
-[^1]: SAR 210.117
-[^2]: SAR 210.113
-[^3]: SAR 833.311
+[^1]: SAR 210.700
+[^2]: SR 831.40
+[^3]: SAR 210.113
+[^4]: SAR 833.311
