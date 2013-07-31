@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.135"
 title: "Aufnahmereglement für die Fachmittelschule"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.135/versions/3537/show_as_json"
+version: "2013-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.135/versions/4015/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15472"
 format: "lexwork"
 ---
@@ -13,135 +13,169 @@ format: "lexwork"
 
 Aufnahmereglement für die Fachmittelschule
 
-Vom 15.03.2005 (Stand 01.01.2009)
+Vom 07.09.2012 (Stand 01.08.2013)
 
 Das Departement für Bildung und Kultur
 
-verfügt:
+gestützt auf § 9 Absatz 3 des Mittelschulgesetzes vom 29. Juni 2005[^1] und § 2 der Verordnung über die Fachmittelschule (Fachmittelschulverordnung) vom 18. Mai 2004[^2]
 
-# 1. Allgemeine Bestimmungen
+beschliesst:
 
-###### § 1 Geltungsbereich des Reglements
+# 1. Allgemeines
 
-<sup>1</sup> Das Reglement gilt für die kantonale Fachmittelschule.
+###### § 1 Geltungsbereich
 
-###### § 2 Rechtsmittel
+<sup>1</sup> Dieses Reglement regelt die Bedingungen und das Verfahren für die Aufnahme in die Fachmittelschule.
 
-<sup>1</sup> Gegen Verfügungen auf Grund dieses Reglementes kann innert 10 Tagen beim Departement für Bildung und Kultur Beschwerde eingereicht werden.\*
+###### § 2 Schulversuche
 
-###### § 3 Abweichungen vom Reglement
+<sup>1</sup> Das Departement kann im Rahmen von befristeten Schulversuchen von den Bestimmungen dieses Reglements abweichen.
 
-<sup>1</sup> Im Rahmen von Schulversuchen kann in Absprache mit dem Departement für Bildung und Kultur von diesem Reglement abgewichen werden.
+# 2. Ordentliche Aufnahmen
 
-# 2. Aufnahmeverfahren
-
-## 2.1. Ordentliche Aufnahmen
-
-###### § 4 Grundsatz
-
-<sup>1</sup> Alle Kandidaten und Kandidatinnen haben eine Aufnahmeprüfung abzulegen. Vorbehalten bleibt § 13.
-
-<sup>2</sup> Die Prüfungsanforderungen richten sich nach den Lernzielen der 3. Klasse der Bezirksschule des Kantons Solothurn.
-
-###### § 5 Zulassungsbedingungen zum Aufnahmeverfahren
-
-<sup>1</sup> Zur Aufnahmeprüfung wird zugelassen, wer zum Zeitpunkt des Aufnahmeverfahrens das 9. Schuljahr absolviert oder absolviert hat.
-
-<sup>2</sup> Der Eintritt in die Fachmittelschule hat in der Regel spätestens zwei Jahre nach Abschluss der obligatorischen Schulzeit zu erfolgen. Der Schulleiter bzw. die Schulleiterin der Fachmittelschule kann Ausnahmen bewilligen.
-
-<sup>3</sup> Bis zu der in der Ausschreibung angegebenen Frist muss eine formgerechte Anmeldung gemäss Vorgaben der Fachmittelschule eingereicht werden.
-
-###### § 6 Information für die Anmeldung zum Aufnahmeverfahren
+###### § 3 Anmeldung und Eintritt
 
 <sup>1</sup> Die Frist und die Bedingungen für die Anmeldung zum Aufnahmeverfahren werden im Amtsblatt und in den Tageszeitungen bekanntgegeben.
 
-###### § 7 Aufnahmeverfahren
+<sup>2</sup> Anmelden kann sich, wer das 11. Schuljahr absolviert oder absolviert hat.
 
-<sup>1</sup> Die Fachmittelschule und die Berufsmaturitätsschule des Kantons Solothurn führen dasselbe Aufnahmeverfahren durch. Das Bestehen der Aufnahmeprüfung in die Fachmittelschule berechtigt grundsätzlich nur zur Aufnahme in diese Schule. Vorbehalten bleibt § 10, Absatz 3.
+<sup>3</sup> Der Eintritt ist in der Regel bis spätestens zwei Jahre nach Ende der obligatorischen Schulzeit möglich. Die Abteilungsleitung der Fachmittelschule kann Ausnahmen bewilligen.
 
-<sup>2</sup> Das Aufnahmeverfahren für die Fachmittelschule wird im Monat März durchgeführt.
+###### § 4 Aufnahme ohne Prüfung
 
-<sup>3</sup> Das Aufnahmeverfahren besteht aus einer schriftlichen Prüfung und einer Empfehlung der abgebenden Schule oder des letzten Tätigkeitsorts. Die Schulleitung kann in Ausnahmefällen ein Aufnahmegespräch durchführen.
+<sup>1</sup> Schüler und Schülerinnen der Sekundarschule E, welche im Zeugnis des ersten Semesters des dritten Sekundarschuljahres die Promotionsbedingungen erfüllen und in den Fächern Deutsch, Fremdsprachen (ungerundeter Durchschnitt aus Französisch und Englisch) und Mathematik (doppelt gezählt) einen Notendurchschnitt von mindestens 4.70 aufweisen, werden prüfungsfrei aufgenommen.
 
-###### § 8 Prüfungsfächer
+<sup>2</sup> Die Aufnahme erfolgt definitiv.
 
-<sup>1</sup> Prüfungsfächer sind Deutsch, Französisch und Mathematik (Algebra und Arithmetik).
+###### § 5 Aufnahme mit Prüfung
 
-###### § 9 Aufnahmeentscheid
+<sup>1</sup> Schüler und Schülerinnen, welche die Voraussetzungen für eine prüfungsfreie Aufnahme nicht erfüllen, haben eine Aufnahmeprüfung abzulegen.
 
-<sup>1</sup> Über die Aufnahme entscheidet die Konferenz der Mitglieder der Korrekturteams unter dem Vorsitz des Schulleiters bzw. der Schulleiterin der Fachmittelschule.
+<sup>2</sup> Die Aufnahmeprüfung wird im Frühling durchgeführt.
 
-<sup>2</sup> Der Schulleiter bzw. die Schulleiterin der Fachmittelschule eröffnet den Kandidaten bzw. den Kandidatinnen oder deren gesetzlichen Vertretung den Prüfungsentscheid mit Rechtsmittelbelehrung schriftlich.
+###### § 6 Prüfungsfächer und -anforderungen
 
-###### § 10 Geltungsbereich des bestandenen Aufnahmeverfahrens
+<sup>1</sup> Prüfungsfächer sind Deutsch, Fremdsprachen (Französisch und Englisch) und Mathematik.
 
-<sup>1</sup> Die Zulassung zu der Fachmittelschule erfolgt grundsätzlich über das bestandene Aufnahmeverfahren. Vorbehalten bleibt § 13.
+<sup>2</sup> Die Prüfungsanforderungen richten sich nach den Lernzielen der dritten Klasse der Sekundarschule E.
 
-<sup>2</sup> Jede Aufnahme in die kantonale Fachmittelschule ist definitiv.
+###### § 7 Empfehlung der bisherigen Schule
 
-<sup>3</sup> Ein Wechsel von der Fachmittelschule zur Berufsmaturitätsschule und umgekehrt ist in begründeten Fällen möglich.
+<sup>1</sup> Die bisherige Schule bewertet die Eignung der Schülerin oder des Schülers anhand von vorgegebenen Kriterien mit den Punktzahlen 1 (empfohlen) und 0 (nicht empfohlen).
 
-###### § 11 Wiederholung
+###### § 8 Aufnahmeentscheid
 
-<sup>1</sup> Es kann im gleichen Jahr nur eine Aufnahmeprüfung absolviert werden, entweder für die Fachmittelschule oder für die Berufsmaturitätsschule.
+<sup>1</sup> Aufgenommen wird, wer an der Prüfung in den Fächern Deutsch, Fremdsprachen (ungerundeter Durchschnitt aus Französisch und Englisch) und Mathematik (doppelt gezählt) zusammen mit der Empfehlung der bisherigen Schule mindestens 16 Punkte erreicht.
 
-<sup>2</sup> Das Aufnahmeverfahren in die Fachmittelschule kann einmal wiederholt werden. Dies ist frühestens nach einem Jahr möglich.
+<sup>2</sup> Über die Prüfungsergebnisse entscheidet die Konferenz der Mitglieder der Korrekturteams unter dem Vorsitz der Abteilungsleitung der Fachmittelschule.
 
-<sup>3</sup> Ein bestandenes Aufnahmeverfahren in die Fachmittelschule bleibt für das nachfolgende Schuljahr gültig, bei späterem Eintritt muss das Aufnahmeverfahren neu absolviert werden.
+<sup>3</sup> Die Abteilungsleitung der Fachmittelschule eröffnet den Schülern und Schülerinnen oder deren gesetzlichen Vertretung den Aufnahmeentscheid schriftlich.
 
-###### § 12 Zuständigkeiten für das Aufnahmeverfahren
+<sup>4</sup> Die Aufnahme erfolgt definitiv.
 
-<sup>1</sup> Das Aufnahmeverfahren für die Fachmittelschule wird gemeinsam mit dem Aufnahmeverfahren für die Berufsmaturitätsschule erarbeitet, ausgewertet und weiterentwickelt. Die Durchführung der Aufnahmeverfahren erfolgt jedoch zeitlich getrennt.
+###### § 9 Wiederholung
 
-<sup>2</sup> Das gemeinsame Aufnahmeverfahren steht unter der Leitung eines Organisationsteams, das aus je einer Vertretung der Fachmittelschule und der Berufsschule besteht. Die Vertretungen der beiden Schulen sind für die Information der Schüler und Schülerinnen, ihrer gesetzlichen Vertretung sowie der abgebenden Schulen sowie für die Planung, Organisation, Durchführung und Auswertung des Aufnahmeverfahrens verantwortlich.
+<sup>1</sup> Die Aufnahmeprüfung kann einmal wiederholt werden. Dies ist frühestens nach einem Jahr möglich.
 
-<sup>3</sup> Das Organisationsteam erlässt in Absprache mit dem Amt für Mittel- und Hochschulen sowie mit dem Amt für Berufsbildung und Berufsberatung Weisungen über den Prüfungsstoff und den Prüfungsablauf.
+###### § 10 Gültigkeit der bestandenen Prüfung
 
-<sup>4</sup> Für die Erstellung der Prüfungen ist für jedes Prüfungsfach ein Erstellungsteam verantwortlich. Die Erstellungsteams bestehen aus je zwei Vertretungen der Fachmittelschule, der Berufsmaturitätsschule und einer Vertretung der Bezirksschule. Die Erstellungsteams konstituieren sich selbst.
+<sup>1</sup> Eine bestandene Aufnahmeprüfung bleibt für das nachfolgende Schuljahr gültig, bei späterem Eintritt muss die Aufnahmeprüfung neu absolviert werden.
 
-<sup>5</sup> Für die Korrekturen der Prüfungen werden pro Fach mehrere Korrekturteams gebildet. Es ist ein kleiner Anteil Lehrpersonen aus den Bezirksschulen mit einzubeziehen. Die Berufsmaturitätsschule beziehungsweise die Fachmittelschule ist bei der Korrektur so mit einzubeziehen, dass bei beiden Prüfungen das gleiche Beurteilungsniveau sichergestellt ist. Die Korrekturteams stehen unter der Leitung des Präsidenten bzw. der Präsidentin des Erstellungsteams des jeweiligen Faches.
+###### § 11 Zusammenarbeit
 
-<sup>6</sup> Bei Uneinigkeiten in den Erstellungs- oder den Korrekturteams entscheidet der Präsident bzw. die Präsidentin des Erstellungsteams. Bei Uneinigkeiten im Organisationsteam entscheiden die beiden zuständigen Ämter gemeinsam.
+<sup>1</sup> Die Fachmittelschule koordiniert das Aufnahmeverfahren zeitlich mit der Berufsmaturitätsschule.
 
-## 2.2. Ausserordentliche Aufnahmen
+<sup>2</sup> Die Fachmittelschule erarbeitet gemeinsam mit der Berufsmaturitätsschule die Aufnahmeprüfung, wertet sie aus und entwickelt sie weiter.
 
-###### § 13 Ausserordentliche Aufnahme
+<sup>3</sup> Der Aufnahmeentscheid berechtigt grundsätzlich nur zur Aufnahme in die Fachmittelschule.
 
-<sup>1</sup> Als ausserordentliche Aufnahme gilt:
+<sup>4</sup> Es kann im gleichen Jahr nur eine Aufnahmeprüfung absolviert werden, entweder für die Fachmittelschule oder die Berufsmaturitätsschule.
 
-- a) Aufnahme ohne Prüfungsverfahren (siehe Absatz 2);
-- b) Aufnahme in ein höheres Semester (siehe Absatz 3);
-- c) Übertritt aus einer anderen schweizerischen oder ausländischen Schule der Sekundarstufe II;
-- d) Aufnahme während des Schuljahres.
+###### § 12 Zuständigkeiten
 
-<sup>2</sup> Ohne Prüfungsverfahren wird in die Fachmittelschule aufgenommen, wer die Bedingungen für die Aufnahme in eine andere öffentliche Mittelschule (z.B. Berufsmaturitätsschule, Handelsmittelschule, Maturitätsschule) erfüllt hat.
+<sup>1</sup> Das Amt übt die Aufsicht über das Aufnahmeverfahren aus.
 
-<sup>3</sup> Wer in ein höheres Semester der Fachmittelschule eintreten will, hat den Nachweis über einen genügenden Wissensstand zu erbringen. Es kann eine Prüfung durchgeführt werden. Der Schulleiter bzw. die Schulleiterin der Fachmittelschule regelt die Einzelheiten und entscheidet über die Aufnahme.
+<sup>2</sup> Für die Durchführung der Aufnahmeprüfung sind folgende Teams zu bilden:
 
-<sup>4</sup> Während des Schuljahres werden Bewerber bzw. Bewerberinnen nur aufgenommen, wenn besondere Gründe vorliegen. Der Schulleiter bzw. die Schulleiterin der Fachmittelschule regelt die Einzelheiten und entscheidet über die Aufnahme.
+- a) ein Team für die Leitung der Aufnahmeprüfung (Organisationsteam);
+- b) ein Team pro Prüfungsfach für die Erstellung der Prüfungsarbeiten (Erstellungsteams);
+- c) ein Team oder mehrere Teams pro Prüfungsfach für die Korrektur der Prüfungsarbeiten (Korrekturteams).
 
-<sup>5</sup> Jede ausserordentliche Aufnahme erfolgt definitiv.
+<sup>3</sup> Das Amt entscheidet bei Uneinigkeit im Organisationsteam.
 
-# 3. Übergangs- und Schlussbestimmungen
+<sup>4</sup> Die Leitung des Organisationsteams entscheidet bei Uneinigkeit in den Erstellungs- oder den Korrekturteams.
 
-###### § 14 Inkraftsetzung
+###### § 13 Organisationsteam
 
-<sup>1</sup> Dieses Reglement tritt auf den 15. März 2005 in Kraft.
+<sup>1</sup> Das Organisationsteam besteht aus je einer Vertretung der Fachmittelschule Olten und Solothurn sowie der Berufsmaturitätsschule.
 
-Publiziert im Amtsblatt vom 26. März 2005.
+<sup>2</sup> Es trägt die Gesamtverantwortung für das Aufnahmeverfahren und ist für die Information der Schüler und Schülerinnen, ihrer gesetzlichen Vertretung und der abgebenden Schulen sowie für die Planung, Organisation, Durchführung und Auswertung der Aufnahmeprüfung zuständig.
 
-GS 100, 95
+<sup>3</sup> Das Organisationsteam erlässt in Absprache mit dem Amt Weisungen über den Prüfungsstoff und den Prüfungsablauf.
+
+###### § 14 Erstellungsteams
+
+<sup>1</sup> Die Erstellungsteams bestehen aus je zwei Vertretungen der Fachmittelschule, der Berufsmaturitätsschule und der Sekundarschule E. Die Erstellungsteams konstituieren sich selbst und bestimmen ihre Leitung.
+
+###### § 15 Korrekturteams
+
+<sup>1</sup> Die Korrekturteams bestehen hauptsächlich aus Lehrpersonen der Fachmittelschule und werden durch Lehrpersonen der Sekundarschule E ergänzt.
+
+<sup>2</sup> Die Berufsmaturitätsschule beziehungsweise die Fachmittelschule ist bei der Korrektur so mit einzubeziehen, dass bei beiden Prüfungen das gleiche Beurteilungsniveau sichergestellt ist.
+
+<sup>3</sup> Die Korrekturteams unterstehen der Leitung des Erstellungsteams des jeweiligen Faches.
+
+# 3. Ausserordentliche Aufnahmen
+
+###### § 16 Übertritt aus schweizerischen Mittelschulen
+
+<sup>1</sup> Wer bei der Anmeldung das Verfahren für die Aufnahme in eine schweizerische Mittelschule bestanden hat oder wer in einer schweizerischen Mittelschule definitiv promoviert ist, wird ohne weiteres Verfahren in die Fachmittelschule aufgenommen.
+
+###### § 17 Übertritt aus anderen schweizerischen oder ausländischen Schulen der Sekundarstufe II
+
+<sup>1</sup> Aus einer anderen schweizerischen oder ausländischen Schule der Sekundarstufe II wird aufgenommen, wer die Aufnahmebedingungen erfüllt. Es kann eine Prüfung durchgeführt werden.
+
+<sup>2</sup> Die Abteilungsleitung der Fachmittelschule legt die individuellen Bedingungen fest und entscheidet über die Aufnahme.
+
+###### § 18 Aufnahme in ein höheres Semester
+
+<sup>1</sup> Wer in ein höheres Semester der Fachmittelschule eintreten will, hat den Nachweis für einen genügenden Wissensstand zu erbringen. Es kann eine Prüfung durchgeführt werden.
+
+<sup>2</sup> Die Abteilungsleitung der Fachmittelschule legt die individuellen Bedingungen fest und entscheidet über die Aufnahme.
+
+###### § 19 Aufnahme während des Schuljahres
+
+<sup>1</sup> Während des Schuljahres werden Schüler und Schülerinnen nur aufgenommen, wenn besondere Gründe vorliegen.
+
+<sup>2</sup> Die Abteilungsleitung legt die individuellen Bedingungen fest und entscheidet über die Aufnahme.
+
+###### § 20 Form der ausserordentlichen Aufnahme
+
+<sup>1</sup> Jede ausserordentliche Aufnahme erfolgt definitiv.
+
+# 4. Rechtspflege
+
+###### § 21 Rechtsmittel
+
+<sup>1</sup> Gegen Verfügungen auf Grund dieses Reglements kann innert 10 Tagen beim Departement für Bildung und Kultur Beschwerde eingereicht werden.
+
+Inkrafttreten am 1. August 2013.
+
+Publiziert im Amtsblatt vom 14. September 2012.
+
+GS 2012, 64
 
 # \* Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| 15.03.2005 | 15.03.2005 | Erlass | Erstfassung | GS 100, 95 |
-| 11.03.2009 | 01.01.2009 | § 2 Abs. 1 | geändert | - |
+| 07.09.2012 | 01.08.2013 | Erlass | Erstfassung | GS 2012, 64 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
-| Erlass | 15.03.2005 | 15.03.2005 | Erstfassung | GS 100, 95 |
-| § 2 Abs. 1 | 11.03.2009 | 01.01.2009 | geändert | - |
+| Erlass | 07.09.2012 | 01.08.2013 | Erstfassung | GS 2012, 64 |
+
+[^1]: BGS 414.11.
+[^2]: BGS 414.132.
