@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.121"
 title: "Règlement interne du Lycée Blaise-Cendrars, La Chaux-de-Fonds"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/58754/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58755/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11107"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement interne
 du Lycée Blaise-Cendrars, La Chaux-de-Fonds
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 (Tous les termes masculins désignant une fonction s'entendent également au
 féminin)
@@ -65,7 +66,9 @@ d) il sanctionne les modalités d'application des règlements et les fait consig
 au recueil de procédure internes;
 e) il se prononce sur la nature et les formes de la participation des élèves à la
 vie de l'école;
-FO 1999 No 36
+o
+
+FO 1999 N 36
 
 1
 
@@ -180,8 +183,7 @@ liaison désigne les représentants des élèves à la
 Ecole et parents
 
 Art. 12 La liaison entre l'école et les parents est assurée par les contacts
-personnels et par les réunions de parents organisées régulièrement par
-l'école.
+personnels et par les réunions de parents organisées régulièrement par l'école.
 
 Sociétés et
 activités diverses
@@ -207,6 +209,7 @@ ponctualité est une exigence.
 
 Des manifestations scolaires telles que journées hors cadre, conférences,
 récitals, spectacles, concerts, visites, séminaires, cérémonies peuvent être
+
 3
 
 411.121
@@ -291,8 +294,8 @@ c) par la commission du lycée:
 Recours
 
 Art. 211) Toute décision relative à la suspension ou à l'exclusion peut faire
-l'objet d'un recours dans les vingt jours auprès du Département de l'éducation,
-de la culture et des sports.
+l'objet d'un recours dans les vingt jours auprès du Département de l'éducation
+et de la famille.
 
 G. Dispositions finales
 Art. 22 Le présent règlement entre en vigueur le 16 août 1999. Il fera l'objet
@@ -304,6 +307,9 @@ culturelles le 17 février 1999.
 
 1)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 5
