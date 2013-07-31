@@ -3,165 +3,97 @@ jurisdiction: "NE"
 number: "224.30"
 title: "Arrêté d'exécution de la loi d'introduction de la loi fédérale sur le bail à ferme agricole"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/57735/fr"
+version: "2013-08-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/224.30.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10928"
-format: "pdf"
+format: "portal-html"
 ---
 
-224.30
-8
-décembre
-1986
+8 décembre 1986
 
-Arrêté
-d'exécution de la loi d'introduction de la loi fédérale
+Arrêté d'exécution de la loi d'introduction de la loi fédérale
+
 sur le bail à ferme agricole
 
-Etat au
-28 mai 2013
+[^1]
+
+Etat au 1<sup>er</sup> août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi d'introduction de la loi fédérale sur le bail à ferme agricole, du 14
-octobre 19861);
+
+vu la loi d'introduction de la loi fédérale sur le bail à ferme agricole, du 14 octobre 1986[^2];
+
 sur la proposition du conseiller d'Etat, chef du département de l'Agriculture,
+
 arrête:
 
-Département de
-l'économie
+###### Article premier[^3] Département de l'économie
 
-Article premier2) Le Département de la gestion du territoire est l'autorité
-administrative compétente au sens de l'article 10 de la loi.
+Le Département du développement territorial et de l'environnement est l'autorité administrative compétente au sens de l'article 10 de la loi.
 
-Autorité
-d'opposition
-a) composition
+###### Art. 2 Autorité d'opposition – a) composition
 
-Art. 2 La commission prévue à l'article 11 de la loi se compose de neuf
-membres.
+<sup>1</sup> La commission prévue à l'article 11 de la loi se compose de neuf membres.
 
-1
+<sup>2</sup> Le Conseil d'Etat nomme le président.
 
-2
+<sup>3</sup> La commission choisit le vice-président parmi ses membres.
 
-Le Conseil d'Etat nomme le président.
+<sup>4</sup> La commission peut constituer dans son sein une ou plusieurs sous-commissions, composées de trois membres au moins, permanentes ou occasionnelles, pour examiner certaines affaires.
 
-3
+<sup>5</sup> Le président ou le vice-président en font d'office partie.
 
-La commission choisit le vice-président parmi ses membres.
+<sup>6</sup> Les sous-commissions ont les compétences de l'autorité d'opposition.
 
-4
+<sup>7</sup> La commission dispose d'un secrétariat qui est confié à la chambre neuchâteloise d'agriculture et de viticulture.
 
-La commission peut constituer dans son sein une ou plusieurs souscommissions, composées de trois membres au moins, permanentes ou
-occasionnelles, pour examiner certaines affaires.
-5
+###### Art. 3 b) tâches du président
 
-Le président ou le vice-président en font d'office partie.
+<sup>1</sup> Le président, le cas échéant le vice-président, prend toutes les mesures qu'il juge utiles pour que les tâches confiées par la loi à l'autorité d'opposition soient exécutées.
 
-6
+<sup>2</sup> En particulier, il convoque la commission, au moins une fois par an, les sous-commissions, s'occupe de l'instruction des cas, fait circuler les dossiers entre les membres et ordonne qu'une décision soit prise, si nécessaire, par voie de circulation.
 
-Les sous-commissions ont les compétences de l'autorité d'opposition.
+###### Art. 4 c) délibérations et décisions
 
-7
+<sup>1</sup> Les délibérations sont dirigées par le président ou par le vice-président.
 
-La commission dispose d'un secrétariat qui est confié à la chambre
-neuchâteloise d'agriculture et de viticulture.
-b) tâches du
-président
+<sup>2</sup> Cinq membres au moins doivent être présents pour que la commission puisse délibérer et statuer valablement.
 
-Art. 3 1Le président, le cas échéant le vice-président, prend toutes les
-mesures qu'il juge utiles pour que les tâches confiées par la loi à l'autorité
-d'opposition soient exécutées.
-2
+<sup>3</sup> Le quorum est de trois membres au moins pour les sous-commissions.
 
-En particulier, il convoque la commission, au moins une fois par an, les souscommissions, s'occupe de l'instruction des cas, fait circuler les dossiers entre
-les membres et ordonne qu'une décision soit prise, si nécessaire, par voie de
-circulation.
-c) délibérations et
-décisions
+<sup>4</sup> La commission et les sous-commissions statuent sur l'opportunité de faire opposition à la majorité des membres présents.
 
-Art. 4 1Les délibérations sont dirigées par le président ou par le viceprésident.
+<sup>5</sup> Le président ou le vice-président ne vote pas, mais il départage en cas d'égalité des voix.
 
-RLN XII 184
-1)
-RSN 224.3
-2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2012
-N° 22) avec effet immédiat
+###### Art. 5[^4] d) indemnités
 
-1
+<sup>1</sup> Les membres reçoivent les indemnités de présence et de déplacement prévues par l'arrêté concernant les indemnités de présence et de déplacement des membres des commissions administratives, consultatives, d'examens ou d'experts, du 26 décembre 1972.
 
-224.30
-2
+<sup>2</sup> Pour les décisions prises par voie de circulation, l'indemnité est égale au tiers de l'indemnité de présence.
 
-Cinq membres au moins doivent être présents pour que la commission
-puisse délibérer et statuer valablement.
-3
+###### Art. 6 e) frais de secrétariat
 
-Le quorum est de trois membres au moins pour les sous-commissions.
+<sup>1</sup> Les frais de secrétariat sont à la charge de l'Etat et versées sous la forme d'une indemnité annuelle forfaitaire de cinq mille francs.
 
-4
+<sup>2</sup> Cette indemnité est adaptée à l'indice suisse des prix à la consommation établi par le Département fédéral de l'économie publique le 1<sup>er</sup> janvier de l'année suivant celle où cet indice a varié de cinq points ou davantage après le 31 décembre 1988.
 
-La commission et les sous-commissions statuent sur l'opportunité de faire
-opposition à la majorité des membres présents.
-5
+<sup>3</sup> Le montant auquel on aboutit ainsi est arrondi au franc supérieur ou inférieur le plus proche.
 
-Le président ou le vice-président ne vote pas, mais il départage en cas
-d'égalité des voix.
-d) indemnités
+###### Art. 7 à 14[^5]
 
-Art. 53) 1Les membres reçoivent les indemnités de présence et de
-déplacement prévues par l'arrêté concernant les indemnités de présence et
-de déplacement des membres des commissions administratives,
-consultatives, d'examens ou d'experts, du 26 décembre 1972.
-2
+###### Art. 15 Abrogation
 
-Pour les décisions prises par voie de circulation, l'indemnité est égale au tiers
-de l'indemnité de présence.
-e) frais de
-secrétariat
+L'arrêté d'exécution de l'ordonnance concernant le contrôle des fermages agricoles, du 12 janvier 1954[^6], est abrogé.
 
-Art. 6 1Les frais de secrétariat sont à la charge de l'Etat et versées sous la
-forme d'une indemnité annuelle forfaitaire de cinq mille francs.
-2
+###### Art. 16 Entrée en vigueur
 
-Cette indemnité est adaptée à l'indice suisse des prix à la consommation
-établi par le Département fédéral de l'économie publique le 1 er janvier de
-l'année suivant celle où cet indice a varié de cinq points ou davantage après
-le 31 décembre 1988.
-3
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> janvier 1987.
 
-Le montant auquel on aboutit ainsi est arrondi au franc supérieur ou inférieur
-le plus proche.
-Art. 7 à 14
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-4)
-
-Abrogation
-
-Art. 15 L'arrêté d'exécution de l'ordonnance concernant le contrôle des
-fermages agricoles, du 12 janvier 1954 5), est abrogé.
-
-Entrée en vigueur
-
-Art. 16
-
-1
-
-Le présent arrêté entre en vigueur le 1 er janvier 1987.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-3)
-4)
-5)
-
-2
-
-Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
-er
-Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-RLN II 512
+[^1]: RLN XII 184
+[^2]: RSN 224.3
+[^3]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1<sup>er</sup> août 2013.
+[^4]: Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
+[^5]: Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1<sup>er</sup> janvier 2011
+[^6]: RLN II 512
