@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.301"
 title: "Règlement d'application de la loi sur la protection des biens culturels"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/58891/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58894/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11144"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ août
 
 Règlement d'application
 de la loi sur la protection des biens culturels
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la protection des biens culturels, du 29 mars 19951);
@@ -54,8 +58,7 @@ ruines, fontaines, bassins;
 – boiseries, revêtements de sol, plafonds, toiles peintes, tapisseries, papiers
 peints, peintures murales, vitraux, cheminées, poêles, portes et fenêtres,
 cages d'escalier, devantures, huisseries, ferblanteries ornementales,
-œuvres et décorations fixes ou mobiles, peintes, sculptées, gravées ou
-façonnées selon toutes techniques.
+
 o
 
 FO 1995 N 67
@@ -68,6 +71,8 @@ Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 ju
 1
 
 461.301
+œuvres et décorations fixes ou mobiles, peintes, sculptées, gravées ou
+façonnées selon toutes techniques.
 Parcs, jardins, vignes et grèves aménagées
 – mur de clôture de parc, de jardin, de pâturage, de vigne et de grève
 aménagée, de terrasse, constructions, dépendances, décorations et
@@ -86,7 +91,7 @@ cantonale des
 biens culturels
 
 Art. 33) En plus des membres nommés par le Conseil d'Etat, le Département
-de l'éducation, de la culture et des sports (ci-après: le département) désigne
+de la justice, de la sécurité et de la culture (ci-après: le département) désigne
 les fonctionnaires appelés à collaborer aux travaux de la commission, avec
 voix consultative.
 
@@ -128,16 +133,18 @@ conservateur cantonal du patrimoine:
 a) établit, en collaboration avec la section Archéologie (ci-après: le SAR), le
 recensement des biens culturels énoncés à l'article 12, lettre a, de la loi et
 rédige une brève documentation sur chaque objet.
-Ce recensement est notamment fondé sur:
-– abrogé;
 3)
+
 4)
 5)
 6)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 er
 Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
 er
@@ -146,6 +153,8 @@ er
 Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
 
 461.301
+Ce recensement est notamment fondé sur:
+– abrogé;
 – le recensement architectural du canton de Neuchâtel (RACN) et les
 plans de site communaux;
 – la carte archéologique du canton;
@@ -185,8 +194,6 @@ intéressés de l'Etat et les organismes privés;
 j) assure l'information du public concernant la protection des biens culturels
 sur les modes et les techniques de conservation ainsi que de restauration
 des biens culturels;
-k) veille à ce que les auteurs de publications utilisant des documents de
-l'OPAN/CP en indiquent la source et en déposent un exemplaire à l'office.
 
 7)
 
@@ -195,6 +202,8 @@ RS 700
 3
 
 461.301
+k) veille à ce que les auteurs de publications utilisant des documents de
+l'OPAN/CP en indiquent la source et en déposent un exemplaire à l'office.
 Echelle de valeur
 
 Art. 78) La valeur culturelle des objets mis sous protection correspond à trois
@@ -268,9 +277,6 @@ usuellement labourés ne doivent pas être touchées. Des travaux tels que
 labours profonds, drainages ou pose de canalisation doivent être évités dans
 toute la mesure du possible. Ils doivent faire l'objet d'une annonce préalable à
 l'OPAN/SA.
-Si, par suite de cause majeure, le site est touché, ce dernier devra
-préalablement faire l'objet d'une fouille de sauvetage.
-
 8)
 
 er
@@ -286,6 +292,8 @@ Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 ju
 4
 
 461.301
+Si, par suite de cause majeure, le site est touché, ce dernier devra
+préalablement faire l'objet d'une fouille de sauvetage.
 2
 
 Pour les sites de la catégorie 2, la destruction ne peut être acceptée sans la
@@ -357,8 +365,6 @@ notre région, ou par des acteurs de notre région.
 
 Le Laténium recueille le mobilier archéologique issu de fouilles cantonales,
 dès lors que les sections responsables CP et SA en ont achevé l'étude. Il peut
-recevoir ou acquérir des objets, des documents ou des collections utiles à la
-mise en valeur de l'archéologie et de l'histoire régionales.
 
 11)
 12)
@@ -372,6 +378,9 @@ Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 ju
 5
 
 461.301
+recevoir ou acquérir des objets, des documents ou des collections utiles à la
+mise en valeur de l'archéologie et de l'histoire régionales.
+
 CHAPITRE 3
 Subventions au titre de la protection des monuments historiques
 Champ
@@ -422,9 +431,6 @@ Durant la phase de l'avant-projet, l'OPAN/CP peut procéder à des
 investigations archéologiques, à des sondages picturaux et à des
 recherches historiques en vue d'améliorer la connaissance du bâtiment si la
 valeur de l'objet et la nature des travaux le justifient.
-Les requérants doivent présenter les demandes de permis de construire
-conformément à la loi sur les constructions (LC).
-3. Troisième phase: projet
 13)
 14)
 
@@ -437,6 +443,9 @@ er
 Teneur selon A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
 
 461.301
+Les requérants doivent présenter les demandes de permis de construire
+conformément à la loi sur les constructions (LC).
+3. Troisième phase: projet
 Le dossier du projet déposé au SPMS contient:
 – les plans détaillés;
 – les devis détaillés et le tableau récapitulatif des devis classés selon les
@@ -591,10 +600,8 @@ conservation et de la restauration des monuments historiques, des sites
 construits et des objets classés relèvent de la compétence du Conseil d'Etat.
 2
 
-Les subventions ne dépassant pas 5000 francs sont de la compétence du
+Les subventions ne dépassant pas 5.000 francs sont de la compétence du
 département.
-Modalités de
-paiement
 
 18)
 19)
@@ -608,9 +615,13 @@ er
 Introduit par A du 4 juillet 2012 (FO 2012 N° 27) avec effet rétroactif au 1 juillet 2012
 
 461.301
+Modalités de
+paiement
+
 Art. 2620) Les subventions accordées aux communes et aux propriétaires
 privés peuvent être versées en plusieurs annuités, dans le cadre des crédits
 budgétaires disponibles.
+
 Versement
 d'acomptes
 
@@ -652,9 +663,8 @@ culturels, du 30 août 1995".
 Entrée en vigueur,
 publication
 
-Art. 3125) 1Le Département de l'éducation, de la culture et des sports est
-chargé de l'application du présent règlement qui entre en vigueur le 1er
-septembre 1995.
+Art. 31 1Le département est chargé de l'application du présent règlement qui
+entre en vigueur le 1er septembre 1995.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -673,8 +683,6 @@ RLN III 515
 FO 1993 N° 101
 24)
 RSN 461.301.2
-25)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 21)
 
 9
