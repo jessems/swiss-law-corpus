@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "503.3"
 title: "Décret concernant les sociétés de tir"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/58619/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226122/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11083"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Décret
 concernant les sociétés de tir
 
 Etat au
-31 mai 2005
+1er août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 124 de la loi fédérale sur l'organisation militaire, du 12 avril 19071);
@@ -43,9 +43,23 @@ tir doit verser à ses sections un subside pour chaque tireur domicilié dans le
 canton ayant exécuté le tir obligatoire.
 Art. 33) Les statuts de la société cantonale neuchâteloise de tir et de ses
 sections, ainsi que toute modification subséquente auxdits statuts, doivent être
-sanctionnés par le Département de la justice, de la sécurité et des finances (ciaprès: le département).
+sanctionnés par le Département de la justice, de la sécurité et de la culture (ciaprès: le département).
 Art. 44) Le montant de cette subvention est inscrit au budget du département.
 Art. 5 Le présent décret abroge celui du 16 décembre 19635).
+
+RLN XII 23
+1) RS 510.10
+2) RS 512.31
+3) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. La
+désignation du département a été adaptée en application de l'article 2 de la L portant
+modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
+25 juin 2013 (FO 2013 N° 27), avec effet au 1er août 2013.
+4) Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+5) RLN III 368
+
+1
+
+503.3
 Art. 6
 
 1
@@ -57,21 +71,6 @@ Le présent décret est soumis au référendum facultatif.
 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, à sa promulgation et à
 son exécution.
 
-RLN XII 23
-1)
-RS 510.10
-2)
-RS 512.31
-3)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-4)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-5)
-RLN III 368
-
-1
-
-503.3
 Décret promulgué par le Conseil d'Etat le 27 août 1986.
 L'entrée en vigueur est fixée avec effet au 1er janvier 1987.
 
