@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.4"
 title: "Arrêté relatif à l'inventaire annuel des stocks de vins dans les encavages neuchâtelois"
 lang: "fr"
-version: "2009-07-01"
-source: "https://www.lexfind.ch/tolv/59114/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59116/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11187"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ dans les encavages neuchâtelois
 
 Etat au
 er
-1 juillet 2009
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'ordonnance sur le contrôle du commerce des vins, du 28 mai 19971);
@@ -44,7 +44,6 @@ le produit est mis en vente avec une telle indication.
 
 L'inventaire doit être établi chaque année au 31 décembre, signé et envoyé à
 l'autorité de contrôle le 15 janvier suivant au plus tard.
-
 3
 
 Pour les vignerons-encaveurs définis à l'article 5, lettre b, de l'ordonnance
@@ -60,7 +59,6 @@ consommation et des affaires vétérinaires.
 
 Pour les autres producteurs, l'autorité de contrôle est la direction du Contrôle
 suisse du commerce des vins.
-
 Statistique
 cantonale
 a) principe
@@ -72,7 +70,6 @@ décembre de chaque année.
 
 Ils remplissent à cet effet un document ad hoc fourni par le service de la
 consommation et des affaires vétérinaires.
-
 3
 
 Le document, dûment rempli, est renvoyé au service de la consommation et
@@ -95,7 +92,6 @@ Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
 Cette déclaration des stocks ne remplace pas l'inventaire légal pour les
 producteurs soumis au contrôle du Contrôle suisse du commerce des vins
 conformément à l'article 4 de l'ordonnance fédérale.
-
 b) utilisation de la
 statistique
 cantonale
@@ -106,13 +102,11 @@ statistique globale qu'il transmet à l'Office fédéral de l'agriculture (OFAG)
 
 Il transmet également un état des stocks au secrétariat de l'interprofession
 viti-vinicole neuchâteloise (IVN).
-
 3
 
 Les informations transmises à l'OFAG et à l'IVN ne comprennent que les
 quantités totales des vins disponibles au 31 décembre de chaque année dans
 le canton. Aucune donnée personnelle n'y est attachée.
-
 Abrogation
 
 Art. 5 L'arrêté relatif au relevé annuel des stocks de vins dans les encavages
@@ -122,13 +116,8 @@ Exécution, entrée
 en vigueur et
 publication
 
-Art. 66)
-arrêté.
-
-1
-
-Le Département de l'économie est chargé de l'exécution du présent
-
+Art. 66) 1Le Département du développement territorial et de l'environnement
+est chargé de l'exécution du présent arrêté.
 2
 
 Il entre immédiatement en vigueur, sera publié dans la Feuille officielle et
@@ -142,4 +131,7 @@ inséré au Recueil de la législation neuchâteloise.
 
 Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
 FO 1998 N° 95
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
