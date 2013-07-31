@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "861.102"
 title: "Règlement concernant le service de ramonage"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/53230/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53232/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10012"
 format: "pdf"
 ---
@@ -19,15 +19,12 @@ concernant le service de ramonage (RSR)
 
 Etat au
 er
-1 mars 2010
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-1)
-
-vu la loi sur la police du feu (LPF), du 7 février 1996 ;
+vu la loi sur la police du feu (LPF), du 7 février 19961);
 vu le règlement d'application de la loi sur la police du feu (RALPF), du 24 juin
-2)
-1996 ;
+19962);
 sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
 santé et de la sécurité,
 arrête:
@@ -36,18 +33,15 @@ CHAPITRE PREMIER
 Autorités de surveillance et d'organisation
 Département
 
-Article premier3) 1Le Département de la justice, de la sécurité et des
-finances (le département) est chargé de la surveillance du service de
-ramonage.
+Article premier3) 1Le Département de la justice, de la sécurité et de la culture
+(le département) est chargé de la surveillance du service de ramonage.
 2
 
 Il établit un tarif cantonal pour le service de ramonage; ce tarif est annexé au
 présent règlement.
 Communes
 
-1
-
-Art. 2 Chaque commune est tenue d'organiser un service régulier de
+Art. 2 1Chaque commune est tenue d'organiser un service régulier de
 ramonage. Ce service est confié par convention à un maître ramoneur porteur
 de l'autorisation prévue à l'article 12 du présent règlement.
 2
@@ -58,9 +52,7 @@ articles 20 et suivants LPF.
 Renseignements
 et conseils
 
-4)
-
-Art. 3 Chaque fois qu'elle le juge nécessaire, l'autorité communale peut
+Art. 34) Chaque fois qu'elle le juge nécessaire, l'autorité communale peut
 demander renseignements et conseils:
 a) au service de la sécurité civile et militaire, chargé de la surveillance de
 l'application du tarif pour le service de ramonage;
@@ -77,7 +69,10 @@ RSN 861.10
 2)
 RSN 861.100
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 4)
 Teneur selon A du 22 décembre 2004 (FO 2004 N° 101) et A du 22 février 2010 (FO 2010
 N° 8)
@@ -85,7 +80,6 @@ N° 8)
 1
 
 861.102
-
 CHAPITRE 2
 Annonce, contrôles, ramonage obligatoire et fréquence5)
 Annonce
@@ -120,25 +114,20 @@ demander au maître ramoneur de procéder au contrôle de conformité des
 conduits de fumée lorsque ces derniers sont encore visibles.
 2
 
-A défaut, l'autorité communale fera procéder au démontage des doublages
-ou autres revêtements, aux frais de l'installateur.
+A défaut, l'autorité communale fera procéder au démontage des doublages ou
+autres revêtements, aux frais de l'installateur.
 c) frais
 
-9)
-
-1
-
-Art. 4c
-Les frais de contrôle, d’un montant forfaitaire de 150 francs pour le
+Art. 4c9) 1Les frais de contrôle, d’un montant forfaitaire de 150 francs pour le
 contrôle initial, sont à la charge de l’installateur qui peut les répercuter sur le
 propriétaire; ce dernier est toutefois solidairement responsable du paiement
 desdits frais.
 2
 
 Si la non-conformité des conduits de fumée, constatée lors du contrôle initial,
-nécessite un ou des contrôles supplémentaires, les frais en résultant sont
-alors calculés au temps effectif (TEF), en appliquant, par analogie, le tarif
-cantonal pour le service de ramonage annexé au présent règlement.
+nécessite un ou des contrôles supplémentaires, les frais en résultant sont alors
+calculés au temps effectif (TEF), en appliquant, par analogie, le tarif cantonal
+pour le service de ramonage annexé au présent règlement.
 d) attestation
 
 Art. 4d10) A l'issue du contrôle, le maître ramoneur adressera une attestation
@@ -146,8 +135,7 @@ de conformité à l'autorité communale.
 
 2. Mise en service
 
-Art. 4e
-Après leur construction et avant d'être utilisés, les conduits doivent,
+Art. 4e11) Après leur construction et avant d'être utilisés, les conduits doivent,
 si nécessaire, être nettoyés.
 
 Contrôle et
@@ -156,13 +144,11 @@ nettoyage
 Art. 512) 1Tout propriétaire ou locataire a l'obligation de faire contrôler et, si
 nécessaire, nettoyer les installations de chauffage, appareils de chauffage et
 conduits de fumée de son bâtiment ou de son appartement.
-
-11)
-
 5)
 
 Teneur selon A du 22 décembre 2004 (FO 2004 N° 101)
 Teneur selon A du 22 décembre 2004 (FO 2004 N° 101)
+7)
 Introduit par A du 22 décembre 2004 (FO 2004 N° 101)
 8)
 Introduit par A du 22 décembre 2004 (FO 2004 N° 101)
@@ -172,8 +158,9 @@ Introduit par A du 22 décembre 2004 (FO 2004 N° 101)
 Introduit par A du 22 décembre 2004 (FO 2004 N° 101)
 11)
 Introduit par A du 22 décembre 2004 (FO 2004 N° 101)
+12)
+Teneur selon A du 22 décembre 2004 (FO 2004 N° 101)
 6)
-7)
 
 2
 
@@ -198,12 +185,13 @@ Demeurent réservées les dispositions en matière de protection de
 l'environnement qui concernent le contrôle périodique des installations de
 chauffage à air pulsé et atmosphériques de puissance inférieure à 900 kW.
 Nombre minimal
-Art. 613) 1Les délais de nettoyage indiqués ci-après se fondent sur un
 de contrôles ou de
-fonctionnement non perturbé de l'installation de chauffage, avec un temps
 nettoyages
-d'exploitation normal.
 a) principe
+
+Art. 613) 1Les délais de nettoyage indiqués ci-après se fondent sur un
+fonctionnement non perturbé de l'installation de chauffage, avec un temps
+d'exploitation normal.
 2
 
 En cas d'encrassement supérieur ou inférieur à la normale ou pour des
@@ -226,7 +214,7 @@ b) avec régulation des gaz de combustion ....................... 2 fois par an
 c) d'appoint (cheminée de salon, fourneaux-cheminées,
 foispulsé
 par an70 kW
-etc.) .............................................................................. à1air
+etc.)............................................................................... à1air
 ou, en cas d'exploitation purement occasionnelle,
 d'entente avec le propriétaire du bâtiment, son
 représentant ou l'exploitant. A défaut d'entente et sur
@@ -238,10 +226,8 @@ b) avec brûleur atmosphérique,
 1 fois tous les
 contrôle par brossage .................................................. 2 ans
 
-12)
 13)
 
-Teneur selon A du 22 décembre 2004 (FO 2004 N° 101)
 Teneur selon A du 22 décembre 2004 (FO 2004 N° 101)
 
 3
@@ -266,16 +252,10 @@ chauffage
 professionnelles et
 industrielles
 
-Art. 815) 1Sont
-considérées
-comme
-installations
-de
-chauffage
-professionnelles et industrielles, les installations qui ne tombent pas dans les
-catégories de l'article 6, telles que fumoirs, chaudrons de fromagerie, fours à
-pâtisserie, chaudières à vapeur, étuves à émailler, installations de séchage,
-etc.
+Art. 815) 1Sont considérées comme installations de chauffage professionnelles
+et industrielles, les installations qui ne tombent pas dans les catégories de
+l'article 6, telles que fumoirs, chaudrons de fromagerie, fours à pâtisserie,
+chaudières à vapeur, étuves à émailler, installations de séchage, etc.
 2
 
 Les intervalles de contrôle et de nettoyage doivent être fixés d'entente avec la
@@ -288,9 +268,7 @@ Installations
 temporaires ou
 supprimées
 
-1
-
-Art. 9 Lorsque des installations de chauffage sont mises hors service
+Art. 9 1Lorsque des installations de chauffage sont mises hors service
 temporairement, définitivement ou démontées, le maître ramoneur est tenu de
 s'assurer de l'obturation et de l'étanchéité des raccordements supprimés. Au
 besoin, la cheminée sera ramonée.
@@ -350,8 +328,8 @@ maîtrise fédérale.
 Convention
 
 Art. 1317) 1Le service de ramonage s'effectue après qu'une convention a été
-passée entre l'autorité communale et le maître ramoneur. Cette convention
-doit être approuvée par le département.
+passée entre l'autorité communale et le maître ramoneur. Cette convention doit
+être approuvée par le département.
 2
 
 Par convention l'autorité communale peut également confier au maître
@@ -419,13 +397,9 @@ Teneur selon A du 22 décembre 2004 (FO 2004 N° 101)
 Conformément à l'article 9, alinéa 2, LPF, les maîtres ramoneurs sont tenus
 d'organiser entre eux un service de piquet. Le plan du service de piquet est
 communiqué aux centrales d'alarme des sapeurs-pompiers.
-Collaboration des Art. 19
-maîtres ramoneurs
+Collaboration des Art. 19 1Sur demande de l'autorité communale, le maître ramoneur
+maîtres ramoneurs accompagne la commission de police du feu chargée de l'inspection des
 
-1
-
-Sur demande de l'autorité communale, le maître ramoneur
-accompagne la commission de police du feu chargée de l'inspection des
 bâtiments.
 2
 
@@ -541,10 +515,10 @@ moyenne du temps nécessaire pour le nettoyage d'une installation dont
 l'encrassement est normal; conseils, facturation/encaissement,
 contrôles/rapports de la police du feu sont compris dans le TIM.
 Exception: lorsque, pour des raisons imputables à l'installation, le
-dépassement du TIM est de plus 20% vers le haut ou de moins 20%
-vers le bas, mais d'une durée de dix minutes au minimum, le prix se
-calcule en référence au TEF. Si l'exécutant est un AP1ère ou AP2e, le TIM
-reste applicable même en cas de dépassement.
+dépassement du TIM est de plus 20% vers le haut ou de moins 20% vers
+le bas, mais d'une durée de dix minutes au minimum, le prix se calcule
+en référence au TEF. Si l'exécutant est un AP1ère ou AP2e, le TIM reste
+applicable même en cas de dépassement.
 f) Le TEF comprend le temps effectif du nettoyage par personne travaillant
 dans
 l'objet,
@@ -554,9 +528,9 @@ de
 chauffage;
 conseils,
 facturation/encaissement, contrôles/rapports de la police du feu sont
-compris dans le TEF. Le prix du ramonage se fera selon le TEF pour
-tout ce qui n'est pas calculé selon le TIM, pour tout ce qui ne figure pas
-dans le tarif, ou pour toute intervention particulière (tel que le nettoyage
+compris dans le TEF. Le prix du ramonage se fera selon le TEF pour tout
+ce qui n'est pas calculé selon le TIM, pour tout ce qui ne figure pas dans
+le tarif, ou pour toute intervention particulière (tel que le nettoyage
 alcalin) ou supplémentaire demandée expressément par le client.
 g) La TB sert à couvrir la partie des coûts qui ne peut être imputée
 directement à chaque objet, soit les déplacements, les avis de passage,
@@ -771,6 +745,7 @@ Dès 10.1 kW (8601 cal/h), 1 brûleur
 Majoration pour le démontage et le
 montage du dispositif d'allumage électrique
 Pulseur d'air nécessaire à la combustion
+
 10
 
 20' TIM
@@ -786,7 +761,6 @@ Pulseur d'air nécessaire à la combustion
 12.00
 
 861.102
-
 7. Cheminées de salon, fumoirs, chambresfumoirs et installations similaires
 
 TEF
@@ -833,10 +807,11 @@ Fr.
 12.00
 TEF
 
-9. Installations de chauffage à gaz
 Installations et conduits de fumée; contrôle par brossage
 
 TEF
+
+9. Installations de chauffage à gaz
 
 10. Installations industrielles
 Installations dans des exploitations artisanales, industrielles
