@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.107"
 title: "Arrêté sur les opérations mécaniques lourdes dans les milieux naturels"
 lang: "fr"
-version: "2010-05-12"
-source: "https://www.lexfind.ch/tolv/61645/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61649/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11649"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ avril
 2005
 
 Arrêté
-sur les opérations mécaniques lourdes
-dans les milieux naturels
+sur les opérations mécaniques lourdes dans les milieux
+naturels
 
 Etat au
-12 mai 2010
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de la nature (LPN), du 1er juillet 19661);
@@ -45,17 +46,14 @@ girobroyage (ci-après: opérations mécaniques).
 Autorisation
 
 Art. 26) 1Les opérations mécaniques sont soumises à autorisation du
-Département de la gestion du territoire (ci-après: le département):
+Département du développement territorial et de l'environnement (ci-après: le
+département):
 a) dans les pâturages situés en zone de montagne et en zone d'estivage;
 b) dans les sites naturels et paysagers d'importance nationale désignés par le
 Conseil fédéral (inventaire IFP);
 c) dans les périmètres figurant dans les données de base de l'inventaire
 fédéral des prairies et pâturages secs d'importance nationale, mais non
 retenus dans ledit inventaire;
-d) dans les périmètres figurant à l'inventaire des biotopes, objets géologiques
-et sites naturels d'importance régionale que l'Etat entend mettre sous
-protection;;
-e) abrogée
 
 o
 
@@ -71,11 +69,19 @@ RSN 910.1
 5)
 RSN 921.10
 6)
-Teneur selon A du 12 mai 2010 (FO 2010 N° 20)
+Teneur selon A du 12 mai 2010 (FO 2010 N° 20). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 
 1
 
 461.107
+d) dans les périmètres figurant à l'inventaire des biotopes, objets géologiques
+et sites naturels d'importance régionale que l'Etat entend mettre sous
+protection;
+e) abrogée.
 2
 
 L'autorisation est accordée si aucun intérêt public prépondérant lié à la
@@ -131,6 +137,16 @@ Sauf justification particulière et sous réserve des autres dispositions
 applicables, le département se prononce sur les demandes d'autorisation dans
 un délai de 30 jours dès réception de la requête dûment motivée, et dans un
 délai de 60 jours sur les demandes de dérogation.
+
+7)
+8)
+
+2
+
+Teneur selon A du 12 mai 2010 (FO 2010 N° 20)
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52
+
+461.107
 Exécution, entrée
 en vigueur et
 publication
@@ -142,10 +158,4 @@ immédiatement en vigueur.
 L'arrêté sera publié dans la Feuille officielle et inséré au Recueil de la
 législation neuchâteloise.
 
-7)
-8)
-
-2
-
-Teneur selon A du 12 mai 2010 (FO 2010 N° 20)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52
+3
