@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "804.30"
 title: "Règlement d'application de la loi fédérale sur les stupéfiants"
 lang: "fr"
-version: "2004-03-29"
-source: "https://www.lexfind.ch/tolv/62772/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62774/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11899"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement d'application
 de la loi fédérale sur les stupéfiants
 
 Etat au
-29 mars 2004
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les stupéfiants et les substances psychotropes (LStup),
@@ -42,8 +43,8 @@ Organes d'application
 Autorités
 cantonales
 
-Article premier Le Département de la justice, de la santé et de la sécurité
-ainsi que le Département des finances et des affaires sociales sont chargés de
+Article premier6) Le Département de la justice, de la sécurité et de la culture
+ainsi que le Département des finances et de la santé sont chargés de
 l'application de la loi fédérale sur les stupéfiants, du 3 octobre 1951, et de ses
 ordonnances d'exécution.
 
@@ -65,20 +66,27 @@ RSN 832.10
 RSN 820.22
 5)
 RSN 354.1
+6)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 804.30
 TITRE II
-Département de la justice, de la santé et de la sécurité
+Département de la justice, de la sécurité et de la culture
 CHAPITRE PREMIER
 Organisation et compétences
-Département de la Art. 3 1Le Département de la justice, de la santé et de la sécurité (ci-après: le
-justice, de la santé DJSS) exerce les attributions qui lui sont conférées par l'article 8, alinéas 1 et
-et de la sécurité
+Département de la
+justice, de la
+sécurité et de la
+culture
 
-2, de la loi de santé.
-
+Art. 3 1Le Département de la justice, de la sécurité et de la culture (ci-après:
+le DJSC) exerce les attributions qui lui sont conférées par l'article 8, alinéas 1
+et 2, de la loi de santé.
 2
 
 Il délivre les autorisations prévues aux articles 4 et 14 LStup.
@@ -92,7 +100,7 @@ Service de la
 santé publique
 
 Art. 4 1Le service de la santé publique (ci-après: le service) est l'organe
-d'exécution du DJSS au sens de l'article 8, alinéa 3, de la loi de santé.
+d'exécution du DJSC au sens de l'article 8, alinéa 3, de la loi de santé.
 2
 
 Il est l'autorité compétente pour exécuter toutes les tâches prévues par la
@@ -124,9 +132,9 @@ Art. 6 Le service des automobiles et de la navigation est compétent pour la
 délivrance ou le retrait du permis d'élève conducteur ou du permis de conduire
 pour les personnes qui, du fait de leur dépendance pathologique, pourraient
 constituer un danger pour la sécurité routière selon l'article 14, alinéa 2, lettre
-c, et 16, alinéa 1, LCR6).
+c, et 16, alinéa 1, LCR7).
 
-6)
+7)
 
 2
 
@@ -147,7 +155,7 @@ Prescriptions
 
 Art. 8 1Les médecins, médecins-dentistes et médecins-vétérinaires doivent
 prescrire les stupéfiants conformément aux articles 41 à 43 de l'ordonnance
-sur les stupéfiants et les substances psychotropes (OStup), du 29 mai 19967),
+sur les stupéfiants et les substances psychotropes (OStup), du 29 mai 19968),
 en utilisant exclusivement les formules d'ordonnance officielles.
 2
 
@@ -196,7 +204,7 @@ Justificatifs
 Art. 12 1Les hôpitaux ainsi que les établissements spécialisés au sens des
 articles 78, lettres b et c, de la loi de santé, et 1 et 2 du règlement d'exécution
 de la loi sur l'aide financière aux établissements spécialisés pour enfants et
-7)
+8)
 
 RS 812.121.1
 
@@ -292,15 +300,15 @@ Art. 19 Le service édicte des directives fixant les conditions et les modalité
 d'application relatives aux traitements de substitution.
 
 TITRE III
-Département des finances et des affaires sociales
+Département des finances et de la santé
 CHAPITRE PREMIER
 Compétences
 Département des
-finances et des
-affaires sociales
+finances et de la
+santé
 
-Art. 208) Le Département des finances et des affaires sociales (ci-après: le
-DFAS) est l'autorité compétente pour:
+Art. 209) Le Département des finances et de la santé (ci-après: le DFS) est
+l'autorité compétente pour:
 a) approuver et financer l'organisation et le programme d'activité des
 institutions de traitement et d'assistance conformément aux articles 15 et
 15a LStup;
@@ -313,7 +321,7 @@ CHAPITRE 2
 Commission cantonale addictions
 Composition
 
-Art. 219) 1Le Conseil d'Etat nomme au début de chaque période législative
+Art. 2110) 1Le Conseil d'Etat nomme au début de chaque période législative
 une commission cantonale addictions (ci-après: commission addictions),
 composée de vingt-cinq membres au maximum, comprenant les représentants
 des divers secteurs concernés par les aspects préventifs, sociaux, curatifs et
@@ -323,26 +331,24 @@ psychotropes.
 
 Son président est nommé par le Conseil d'Etat.
 
+9)
+10)
+
+Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
+Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
+
+5
+
+804.30
 Réunions et
 convocations
 
-Art. 2210)
+Art. 2211)
 
 1
 
 La commission addictions se réunit, en principe, six fois par an.
 
-8)
-
-Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
-Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
-10)
-Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
-9)
-
-5
-
-804.30
 2
 
 Elle est également convoquée par son président chaque fois que les
@@ -350,7 +356,7 @@ circonstances l'exigent ou lorsque deux tiers de ses membres en font la
 demande.
 Organisation
 
-Art. 2311) 1La commission addictions désigne un bureau de cinq à sept
+Art. 2312) 1La commission addictions désigne un bureau de cinq à sept
 membres choisis en son sein, dont elle détermine les compétences.
 2
 
@@ -358,7 +364,7 @@ Elle peut également créer des groupes de travail pour l'étude de questions
 particulières et au besoin faire appel à des personnes extérieures.
 Compétences
 
-Art. 2412) 1La commission addictions est consultée sur les mesures propres à
+Art. 2413) 1La commission addictions est consultée sur les mesures propres à
 assurer l'application et la coordination entre les différentes instances ou entités
 concernées par les problèmes d'addictions, ainsi que par la politique cantonale
 en la matière.
@@ -379,7 +385,7 @@ législatifs en matière d'addictions.
 3
 
 La commission addictions rend compte de ses travaux et soumet ses préavis
-au chef du DFAS.
+au chef du DFS.
 
 TITRE IV
 Dispositions pénales et finales
@@ -395,33 +401,33 @@ Le service peut requérir le jugement complet.
 Emoluments
 
 Art. 26 Les émoluments perçus en vertu de la LStup sont fixés par l'arrêté
-d'exécution de la loi concernant les émoluments, du 10 novembre 192013).
+d'exécution de la loi concernant les émoluments, du 10 novembre 192014).
 
 Contraventions
 
 Art. 27 Les infractions au présent règlement sont punies des arrêts ou de
 l'amende conformément à l'article 22 LStup.
 
-Abrogation
-
-Art. 28 Le présent règlement abroge le règlement d'application de la loi
-fédérale sur les stupéfiants, du 6 novembre 198514), ainsi que les directives du
-
 11)
 
 Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
 Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
 13)
-RSN 152.150.10
+Teneur selon A du 29 mars 2004 (FO 2004 N° 26)
 14)
-RLN XI 260
+RSN 152.150.10
 12)
 
 6
 
 804.30
-12 mai 198915) concernant la dispensation de la méthadone dans le traitement
+Abrogation
+
+Art. 28 Le présent règlement abroge le règlement d'application de la loi
+fédérale sur les stupéfiants, du 6 novembre 198515), ainsi que les directives du
+12 mai 198916) concernant la dispensation de la méthadone dans le traitement
 des personnes dépendantes de la drogue.
+
 Entrée en vigueur
 et publication
 
@@ -437,7 +443,9 @@ Il sera publié dans la feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 15)
+16)
 
+RLN XI 260
 Non publié
 
 7
