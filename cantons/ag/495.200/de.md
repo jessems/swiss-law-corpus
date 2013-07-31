@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "495.200"
 title: "Kulturgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/5334/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/5335/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1425"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 495.200
 
 Kulturgesetz (KG)
-Vom 31. März 2009 (Stand 1. Januar 2013)
+Vom 31. März 2009 (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 36 und 82 Abs. 1 lit. f der Kantonsverfassung,
@@ -196,8 +196,7 @@ Präsidenten. Die Wahl erfolgt auf eine Amtsdauer von vier Jahren.
 4
 Ein Mitglied kann dem Kuratorium während höchstens drei Amtsperioden angehören.
 5
-Das Kuratorium legt dem Regierungsrat jährlich Budget und Jahresbericht mit
-Jahresrechnung vor.
+…*
 6
 Das Kuratorium organisiert und konstituiert sich im Rahmen von Gesetz und Verordnung selbst.
 § 16
@@ -632,8 +631,8 @@ endgültig zuständig für den Abschluss der Verträge.
 § 52
 Programmvereinbarungen mit dem Bund
 Der Regierungsrat ist im Rahmen der bewilligten Mittel und beschlossenen Ziele
-endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss Art.
-13 des Bundesgesetzes über den Natur- und Heimatschutz (NHG) vom 1. Juli
+endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss
+Art. 13 des Bundesgesetzes über den Natur- und Heimatschutz (NHG) vom 1. Juli
 1966 1).
 
 1
@@ -698,37 +697,47 @@ RRB vom 4. November 2009
 Änderungstabelle - Nach Beschluss
 Beschluss
 06.12.2011
+05.06.2012
 
 14
 
 Inkrafttreten
 01.01.2013
+01.08.2013
 
 Element
 § 46 Abs. 2
+§ 15 Abs. 5
 
 Änderung
 geändert
+aufgehoben
 
 AGS Fundstelle
 AGS 2012/5-2
+AGS 2013/1-9
 
 495.200
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 15 Abs. 5
 § 46 Abs. 2
 
 Beschluss
+05.06.2012
 06.12.2011
 
 Inkrafttreten
+01.08.2013
 01.01.2013
 
 Änderung
+aufgehoben
 geändert
 
 AGS Fundstelle
+AGS 2013/1-9
 AGS 2012/5-2
 
 15
