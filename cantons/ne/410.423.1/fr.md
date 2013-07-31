@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.423.1"
 title: "Loi sur la Caisse cantonale de remplacement du personnel des établissements d'enseignement public"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/56882/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56883/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10766"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des établissements d'enseignement public (LCCRP)1)
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -91,9 +91,7 @@ c) les dons, legs et recettes diverses.
 Cotisations des
 membres
 
-1
-
-Art. 7 La cotisation annuelle de chaque membre est fixée par le Conseil
+Art. 7 1La cotisation annuelle de chaque membre est fixée par le Conseil
 d'Etat, sur préavis du comité.
 2
 
@@ -125,9 +123,7 @@ CHAPITRE 4
 Prestations de la caisse
 Indemnités
 
-1
-
-Art. 10 La Caisse cantonale de remplacement paie l'intégralité des
+Art. 10 1La Caisse cantonale de remplacement paie l'intégralité des
 indemnités découlant du remplacement de l'un de ses membres:
 a) pour cause de maladie ou d'accident;
 b) pour cause de grossesse ou d'accouchement.
@@ -155,8 +151,8 @@ Sont toutefois libérées d'une telle obligation les personnes dont l'absence
 n'excède pas trois jours.
 3
 
-S'il y a lieu, le règlement peut soumettre à d'autres conditions encore le droit
-à des indemnités de remplacement.
+S'il y a lieu, le règlement peut soumettre à d'autres conditions encore le droit à
+des indemnités de remplacement.
 2)
 
 2
@@ -176,11 +172,9 @@ responsable des dommages.
 
 CHAPITRE 5
 Administration de la caisse
-Haute surveillance Art. 14
+Haute surveillance
 
-1
-
-Le Conseil d'Etat exerce la haute surveillance de la Caisse cantonale
+Art. 14 1Le Conseil d'Etat exerce la haute surveillance de la Caisse cantonale
 de remplacement.
 2
 
@@ -193,16 +187,12 @@ Art. 15 Les organes de la caisse sont:
 
 Comité
 
-Art. 16
-Le comité se compose de 17 membres, désignés au début de
+Art. 163) 1Le comité se compose de 17 membres, désignés au début de
 chaque période législative, savoir:
 
 a) le comité;
 b) la commission du fonds de secours;
 c) la commission de vérification des comptes.
-3)
-
-1
 
 1. un président et deux membres nommés par le Conseil d'Etat en qualité de
 représentants de l'Etat;
@@ -223,16 +213,13 @@ Outre les préavis qui lui sont réservés par les articles 7 et 11, il donne so
 opinion sur les questions de principe soulevées par l'application de la présente
 loi et de son règlement et sur tout projet de modification.
 3
-
 Il adopte les comptes de la caisse et adresse chaque année au Conseil d'Etat
 un rapport sur son activité ainsi que sur l'état et la marche de la caisse; un
 exemplaire de ce rapport est remis aux conseils communaux et aux membres
 de la caisse.
-1
-
-Art. 18 Le comité se réunit sur convocation de son président chaque fois
-que les besoins l'exigent ou à la demande de quatre de ses membres, mais
-une fois par année au moins.
+Art. 18 1Le comité se réunit sur convocation de son président chaque fois que
+les besoins l'exigent ou à la demande de quatre de ses membres, mais une
+fois par année au moins.
 2
 
 Le comité prend ses décisions à la majorité des voix des membres présents.
@@ -256,16 +243,16 @@ délégués au comité; elle est nommée par le Conseil d'Etat au début de chaq
 période législative.
 2
 
-La commission procède à la vérification des comptes à la fin de chaque
-année civile; elle fait rapport au comité.
+La commission procède à la vérification des comptes à la fin de chaque année
+civile; elle fait rapport au comité.
 Administration
 
 Art. 204) 1L'administration de la caisse est confiée au Département de
-l'éducation, de la culture et des sports.
+l'éducation et de la famille.
 2
 
-Le département statue d'une manière générale sur toutes les questions qui
-ne sont pas expressément dévolues à une autre autorité.
+Le département statue d'une manière générale sur toutes les questions qui ne
+sont pas expressément dévolues à une autre autorité.
 3
 
 Il exécute les décisions du Conseil d'Etat, du comité et tient, par exercices
@@ -283,15 +270,15 @@ Gérance des
 capitaux
 
 Art. 225) 1Le placement et la gérance des capitaux de la caisse incombent au
-Département de la justice, de la sécurité et des finances.
+Département des finances et de la santé.
 2
 
 Les capitaux sont placés en valeurs de tout repos agréées par le Conseil
 d'Etat.
 Frais
 
-Art. 23 Les frais d'administration, de gérance des capitaux et de contrôle
-sont à la charge de la caisse.
+Art. 23 Les frais d'administration, de gérance des capitaux et de contrôle sont
+à la charge de la caisse.
 
 CHAPITRE 6
 Recours contre les décisions de l'administration de la caisse
@@ -308,12 +295,10 @@ secours
 
 Art. 25 1Il est créé, au sein de la Caisse cantonale de remplacement, un
 fonds de secours destiné à venir en aide, par l'octroi de subsides ou de prêts,
-aux membres de la caisse qui, par suite de maladie ou d'accident, sont
-tombés ou risquent de tomber dans la gêne.
-
 4)
 
 5)
+
 6)
 
 7)
@@ -323,8 +308,16 @@ tombés ou risquent de tomber dans la gêne.
 er
 
 Teneur selon L du 27 juin 1979, avec effet au 1 juillet 1980 (RLN VII 356) et L du 25 janvier
-2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+2005 (FO 2005 N° 10) avec effet au 31 mai 2005. La désignation du département a été
+adaptée en application de l'article 2 de la L portant modification de la loi sur l'organisation du
+Conseil d'Etat et de l'administration cantonale, du 25 juin 2013 (FO 2013 N° 27), avec effet
+er
+au 1 août 2013.
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. La
+désignation du département a été adaptée en application de l'article 2 de la L portant
+modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
+er
+25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
 er
 Teneur selon L du 27 juin 1979, avec effet au 1 juillet 1980 (RLN VII 356) et L du 27 janvier
 er
@@ -332,6 +325,8 @@ er
 RSN 152.130
 
 410.423.1
+aux membres de la caisse qui, par suite de maladie ou d'accident, sont tombés
+ou risquent de tomber dans la gêne.
 2
 
 Le fonds est constitué au moyen d'un versement initial et peut, en cas de
@@ -343,18 +338,17 @@ fonds de secours
 Art. 268) 1Une commission désignée par le comité de la caisse sur des bases
 paritaires statue sur l'attribution des subsides et des prêts.
 2
-
 L'administration de la caisse renseigne le comité, lors de la reddition des
 comptes annuels, sur l'utilisation du fonds de secours durant l'exercice écoulé.
 
 CHAPITRE 8
 Dispositions transitoires
 Dissolution des
-Art. 27 La Caisse cantonale de remplacement du corps enseignant primaire
 anciennes caisses
-et la Caisse cantonale de remplacement du personnel des établissements
 de remplacement
 
+Art. 27 La Caisse cantonale de remplacement du corps enseignant primaire
+et la Caisse cantonale de remplacement du personnel des établissements
 d'enseignement secondaire, professionnel et supérieur, actuellement fondées
 sur les articles 107 de la loi sur l'enseignement primaire et 63 de la loi sur
 l'enseignement secondaire, sont dissoutes.
@@ -370,8 +364,8 @@ Le Conseil d'Etat règle les modalités de ce transfert, après avoir consulté 
 comités des anciennes caisses.
 3
 
-Une part des capitaux fixée à 200.000 francs est affectée au fonds de
-secours prévu à l'article 25.
+Une part des capitaux fixée à 200.000 francs est affectée au fonds de secours
+prévu à l'article 25.
 Abrogation de
 textes légaux
 
