@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/131619/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/131633/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -1572,12 +1572,12 @@ Folgende Erlasse werden geändert:
 Erziehungsdirektion (Organisationsverordnung ERZ, OrV ERZ) [BSG 152.221.181]
 2. Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung
 (Gebührenverordnung; GebV) [BSG 154.21]
-3. Schulgeldverordnung vom 23. Mai 2001 (SGV) [Aufgehoben durch Schulgeldverordnung vom 25. 6.
-2008, BSG 430.171.1]
+3. Schulgeldverordnung vom 23. Mai 2001 (SGV) [Aufgehoben, jetzt Volksschulverordnung vom 10. 1.
+2013; BSG 432.211.1]
 
 4. Verordnung vom 28. März 2007 über die Anstellung der Lehrkräfte (LAV) [BSG 430.251.0]
-5. Volksschulverordnung vom 4. August 1993 (VSV) [Aufgehoben durch Volksschulverordnung vom
-28. 5. 2008, BSG 432.211.1]
+5. Volksschulverordnung vom 4. August 1993 (VSV) [Aufgehoben, jetzt Volksschulverordnung vom 10.
+1. 2013; BSG 432.211.1]
 
 6. Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die
 Berufsberatung (BerV) [BSG 435.111]
