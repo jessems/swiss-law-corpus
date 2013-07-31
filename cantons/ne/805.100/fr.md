@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.100"
 title: "Règlement d'exécution de la loi sur la protection des eaux"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/59565/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59566/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11275"
 format: "pdf"
 ---
@@ -19,13 +19,12 @@ de la loi sur la protection des eaux (RLCPE)
 
 Etat au
 er
-1 mars 2010
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection des eaux contre la pollution, du 8 octobre
 19711), et ses ordonnances d'application;
-2)
-vu la loi sur la protection des eaux, du 15 octobre 1984 ;
+vu la loi sur la protection des eaux, du 15 octobre 19842);
 sur la proposition du conseiller d'Etat, chef du département des Travaux
 publics,
 arrête:
@@ -36,9 +35,9 @@ Section 1: Compétences
 Exécution
 a) département
 
-Article premier3) 1Le Département de la gestion du territoire (ci-après: le
-département) est chargé de veiller à l'application de la législation fédérale et
-cantonale sur la protection des eaux.
+Article premier3) 1Le Département du développement territorial et de
+l'environnement (ci-après: le département) est chargé de veiller à l'application
+de la législation fédérale et cantonale sur la protection des eaux.
 2
 
 Il a notamment pour tâche de:
@@ -65,17 +64,17 @@ RS 814.20
 2)
 RSN 805.10
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 805.100
-4) 1
 b) service de
-Art. 2
-Le service de l'énergie et de l'environnement (ci-après: le service)
-l'énergie et de
-est l'organe d'exécution du département.
+Art. 24) 1Le service de l'énergie et de l'environnement (ci-après: le service) est
+l'énergie et de l'organe d'exécution du département.
 l'environnement
 2
 
@@ -93,12 +92,7 @@ eaux;
 e) veiller à l'exécution des tâches confiées aux communes.
 c) communes
 
-5)
-
-1
-
-Art. 3
-Les communes assurent sur leur territoire la police de la protection
+Art. 35) 1Les communes assurent sur leur territoire la police de la protection
 des eaux et informent le service des mesures prises en cas d'infractions. Cas
 échéant, le service en informe le service de l’agriculture (SAGR).
 2
@@ -156,8 +150,8 @@ b) communes
 Art. 5 Les communes, sous réserve de l'approbation du département,
 statuent sur les demandes d'autorisation dans les domaines suivants:
 a) déversement des eaux usées dans une canalisation;
-b) construction, transformation de bâtiments et d'installations dans le
-périmètre du plan directeur des égouts et hors de celui-ci;
+b) construction, transformation de bâtiments et d'installations dans le périmètre
+du plan directeur des égouts et hors de celui-ci;
 c) construction, transformation et agrandissement des installations
 d'entreposage, ainsi que des installations servant au transvasement et au
 traitement des matières qui peuvent altérer les eaux.
@@ -203,6 +197,7 @@ substitution
 Art. 9 En cas d'inexécution totale ou partielle de mesures de protection des
 eaux, le département ou la commune peut ordonner, après sommation restée
 sans effet, l'exécution aux frais de ceux qui en avaient la charge.
+
 3
 
 805.100
@@ -258,9 +253,7 @@ b) les zones S et les périmètres de protection des eaux souterraines;
 c) les captages et émergences d'eaux souterraines.
 Zones S
 
-1
-
-Art. 14 Dans un délai de cinq ans dès l'entrée en vigueur du présent
+Art. 14 1Dans un délai de cinq ans dès l'entrée en vigueur du présent
 règlement, les propriétaires de captages publics (communes ou services
 publics d'approvisionnement en eau) délimitent les zones S de protection des
 eaux souterraines sur la base d'examens hydrogéologiques.
@@ -288,6 +281,7 @@ eaux souterraines
 Art. 15 1Le service détermine les périmètres de protection des eaux
 souterraines encore inexploitées qui jouent un rôle important pour l'utilisation
 future ou pour un éventuel enrichissement des nappes souterraines.
+
 6)
 
 4
@@ -320,8 +314,8 @@ procédure en vue de l'établissement d'une zone de protection.
 4
 
 Durant la procédure d'établissement d'une zone de protection, il ne peut être
-pris, dans les zones concernées, aucune mesure qui puisse entraver ou
-rendre plus onéreuse sa réalisation ou diminuer son efficacité.
+pris, dans les zones concernées, aucune mesure qui puisse entraver ou rendre
+plus onéreuse sa réalisation ou diminuer son efficacité.
 Régions
 particulièrement
 menacées
@@ -346,9 +340,7 @@ Dans toute la mesure du possible, le système séparatif doit être préféré a
 système unitaire.
 Contenu
 
-1
-
-Art. 19 La zone d'urbanisation délimitée sur les plans de zones est
+Art. 19 1La zone d'urbanisation délimitée sur les plans de zones est
 déterminante pour fixer le périmètre du plan directeur des égouts.
 2
 
@@ -377,9 +369,7 @@ Elimination des eaux usées
 Section 1: Ouvrages d'évacuation et d'épuration publics
 Principes
 
-1
-
-Art. 21 Les communes établissent des réseaux de canalisations publiques
+Art. 21 1Les communes établissent des réseaux de canalisations publiques
 conformément au plan directeur des égouts sanctionné par le Conseil d'Etat.
 2
 
@@ -389,8 +379,8 @@ communaux servant à l'évacuation et à l'épuration des eaux usées.
 
 A l'intérieur d'un périmètre de construction, dans des cas particuliers et
 exceptionnellement, des installations privées d'épuration peuvent être
-construites et exploitées par les intéressés sous la surveillance de la
-commune et sur autorisation du Conseil d'Etat.
+construites et exploitées par les intéressés sous la surveillance de la commune
+et sur autorisation du Conseil d'Etat.
 Droits de passage
 
 Art. 22 1Par décision du Conseil d'Etat, les communes peuvent être tenues
@@ -418,9 +408,7 @@ adjacentes.
 Collecteurs de
 décharge
 
-1
-
-Art. 24 L'évacuation des eaux de décharge provenant des déversoirs
+Art. 24 1L'évacuation des eaux de décharge provenant des déversoirs
 d'orage n'est autorisée que par l'intermédiaire des collecteurs d'eaux pluviales.
 2
 
@@ -442,8 +430,8 @@ Elles sont fixées en fonction de l'eau consommée ou des factures d'eau.
 3
 
 Une part de la taxe, qui ne doit en principe pas dépasser le montant
-nécessaire à la couverture des charges financières, peut toutefois être fixée
-en fonction d'autres critères agréés par le service.
+nécessaire à la couverture des charges financières, peut toutefois être fixée en
+fonction d'autres critères agréés par le service.
 4
 
 Parmi ces critères, sont admis en particulier la surface des logements, le taux
@@ -457,20 +445,15 @@ immeubles.
 
 er
 
-Introduit par A du 28 juin 2000 (FO 2000 N° 50) avec effet au 1 janvier 2001; teneur selon
+Introduit par A du 28 juin 2000 (FO 2000 N° 50) avec effet au 1 janvier 2001; teneur selon A
 er
-A du 21 septembre 2005 (FO 2005 No 74) avec effet au 1 janvier 2006
+du 21 septembre 2005 (FO 2005 No 74) avec effet au 1 janvier 2006
 
 805.100
 b) évacuation des
 eaux claires
 
-8)
-
-1
-
-Art. 24b
-En vertu de l’article 10, alinéa 2, lettre a, du présent règlement,
+Art. 24b8) 1En vertu de l’article 10, alinéa 2, lettre a, du présent règlement,
 l’évacuation des eaux claires est financée, en principe, par l’impôt.
 2
 
@@ -510,9 +493,7 @@ particulières imposées par la commune avec l'approbation du département.
 Obligation
 d'équiper
 
-1
-
-Art. 26 Dans le périmètre directeur des égouts, tout bâtiment est pourvu des
+Art. 26 1Dans le périmètre directeur des égouts, tout bâtiment est pourvu des
 conduites et ouvrages nécessaires à l'évacuation des eaux usées,
 conformément au plan directeur des égouts.
 2
@@ -673,20 +654,18 @@ la formation professionnelle voulue.
 Section 5: Droit à l'égout nécessaire
 Domaine privé
 
-1
-
-Art. 40 Le droit à l'égout nécessaire, qui relie un bâtiment à l'égout
-collecteur en passant par les biens-fonds d'autrui, est régi par les dispositions
-du code civil.
+Art. 40 1Le droit à l'égout nécessaire, qui relie un bâtiment à l'égout collecteur
+en passant par les biens-fonds d'autrui, est régi par les dispositions du code
+civil.
 2
 
 La servitude fait l'objet d'une inscription au registre foncier et sa constitution
 est communiquée à la commune.
 Domaine public
 
-Art. 41 Le passage par les biens-fonds du domaine public est franc et
-aucune collectivité publique ne peut exiger plus que les frais de pose et de
-remise en état des lieux.
+Art. 41 Le passage par les biens-fonds du domaine public est franc et aucune
+collectivité publique ne peut exiger plus que les frais de pose et de remise en
+état des lieux.
 
 9
 
@@ -707,9 +686,7 @@ Les exigences de capacité sont fixées par le SAGR.
 
 Silos
 
-1
-
-Art. 43 Tous les silos doivent faire l'objet d'une demande de permis de
+Art. 43 1Tous les silos doivent faire l'objet d'une demande de permis de
 construire.
 2
 
@@ -717,8 +694,8 @@ Exceptionnellement, les silos provisoires peuvent être autorisés par la
 commune sur préavis du service.
 3
 
-Les eaux résiduaires et les jus de silos à fourrage vert sont recueillis dans
-des fosses à purin ou des fosses intermédiaires étanches et évacués selon les
+Les eaux résiduaires et les jus de silos à fourrage vert sont recueillis dans des
+fosses à purin ou des fosses intermédiaires étanches et évacués selon les
 directives édictées par le département.
 Utilisation des
 engrais de ferme
@@ -752,9 +729,8 @@ eaux (par exemple sur des sols inclinés ou en présence de drainages peu
 profonds) est interdit;
 c) l'épandage doit être restreint à un minimum dans l'attente de meilleures
 conditions;
-3
+d) le volume de lisier répandu ne doit pas être supérieur à 10 m3 à l'hectare;
 
-d) le volume de lisier répandu ne doit pas être supérieur à 10 m à l'hectare;
 9)
 
 Teneur selon A du 15 septembre 2008 (FO 2008 N° 44)
@@ -788,17 +764,12 @@ protection des eaux, du 20 février 198512);
 – l'arrêté concernant la révision périodique des réservoirs d'hydrocarbures et
 autres liquides toxiques, du 21 janvier 196613);
 – les articles 1 à 10, 36 à 76, 87 et 88 du règlement de la police sanitaire des
-14)
-eaux, du 24 mars 1959 ;
-15)
+eaux, du 24 mars 195914);
+– l'arrêté concernant le plan directeur des égouts, du 28 novembre 195815).
 
-– l'arrêté concernant le plan directeur des égouts, du 28 novembre 1958 .
 Entrée en vigueur
 
-16)
-
-Art. 49
-Le département est chargé de l'application du présent arrêté qui
+Art. 4916) Le département est chargé de l'application du présent arrêté qui
 entre immédiatement en vigueur. Il sera publié dans la Feuille officielle et
 inséré au Recueil de la législation neuchâteloise.
 
