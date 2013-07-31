@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.112"
 title: "Verordnung über die politischen Rechte"
 lang: "de"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/128905/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/128917/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22962"
 format: "pdf"
 ---
@@ -334,7 +334,8 @@ Dieses öffnet es, lässt die darin enthaltenen Stimm- oder Wahlzettel abstempel
 [Fassung vom 15. 9. 2004]
 4 Die Behandlung der brieflich abgegebenen Stimmen gemäss den Absätzen 2 und 3 kann ab dem ersten
 
-Tag der Urnenöffnung erfolgen. [Eingefügt am 16. 12. 1992]
+Tag der Urnenöffnung erfolgen. Liegen besondere Umstände vor, kann der Regierungsrat besondere
+Regeln über die Behandlung der brieflich abgegebenen Stimmen festlegen. [Fassung vom 3. 7. 2013]
 5 Die Gemeinden mit über 1000 Stimmberechtigten können an Stelle der Stempelung ein gleichwertiges
 
 maschinelles Verfahren der amtlichen Kennzeichnung verwenden. [Fassung vom 14. 9. 2005]
@@ -385,8 +386,8 @@ unterliegt der Geheimhaltungspflicht.
 
 4. Ermittlung der Ergebnisse
 Art. 33
-Allgemeines
 
+Allgemeines
 1 Die Ergebnisse der Volksabstimmungen und -wahlen im Abstimmungskreis werden vom
 
 Stimmausschuss ermittelt.
@@ -442,7 +443,6 @@ aufbewahrt. Unregelmässigkeiten sind unverzüglich der Staatskanzlei zu melden.
 4 Das Protokoll muss getrennt nach eidgenössischen und kantonalen Abstimmungen oder Wahlen
 
 enthalten:
-
 a
 
 die Zahl der Stimmberechtigten gemäss Stimmregister,
@@ -524,8 +524,8 @@ Abstimmungsergebnisse.
 
 Gemeinderat zurück. Die Staatskanzlei kann, wenn sie es als geboten erachtet, die Stimm- und Wahlzettel
 eines Abstimmungskreises nachzählen und mangelhafte Protokolle selber berichtigen. Sie kann dazu
-Vertreter der Gemeinde beiziehen. Die Kosten der Nachzählung können, wenn diese zu einer Berichtigung
 
+Vertreter der Gemeinde beiziehen. Die Kosten der Nachzählung können, wenn diese zu einer Berichtigung
 führt, der Gemeinde auferlegt werden.
 3 Gestützt auf die Bereinigung und Zusammenstellung der Protokolle erstattet die Staatskanzlei dem
 
@@ -746,3 +746,6 @@ BAG 08–122, in Kraft am 1. 1. 2009
 BAG 09–115, in Kraft am 1. 1. 2010
 25.8.2010 V
 Gemeindeverordnung, BAG 10–68 (II.), in Kraft am 1. 11. 2010
+3.7.2013 V
+BAG 13–59, in Kraft am 1. 8. 2013
+Die Bundeskanzlei hat der Verordnungsänderung am 23. Juli 2013 die Genehmigung erteilt. [BAG 13–63]
