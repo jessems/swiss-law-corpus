@@ -1,25 +1,25 @@
 ---
 jurisdiction: "AG"
 number: "611.113"
-title: "Verordnung über die Verwendung der Anteile des Kantons Aargau am Reingewinn der Sport-Toto-Gesellschaft"
+title: "Verordnung über die Verwendung der Mittel des Swisslos-Sportfonds"
 lang: "de"
-version: "2005-09-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.113/versions/650/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.113/versions/1784/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/632"
 format: "lexwork"
 ---
 
 611.113
 
-Verordnung<br>über die Verwendung der Anteile des Kantons Aargau am Reingewinn der Sport-Toto-Gesellschaft
+Verordnung<br>über die Verwendung der Mittel des Swisslos-Sportfonds \*
 
-(Sport-Toto-Verordnung)
+(Swisslos-Sportfonds-Verordnung)
 
-Vom 07.07.1993 (Stand 01.09.2005)
+Vom 07.07.1993 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 17 Abs. 2 des Dekrets über die Rechnungslegung und Vermögensverwaltung (DRV) vom 11. Januar 2005[^1], \*
+gestützt auf § 33 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (DAF) vom 5. Juni 2012[^1], \*
 
 beschliesst:
 
@@ -178,11 +178,11 @@ beschliesst:
 
 ###### § 23 Entschädigung
 
-<sup>1</sup> Die Mitglieder der Sport-Kommission erhalten zu Lasten des Sport-Toto-Fonds Sitzungsgelder und Reiseentschädigungen nach Massgabe der entsprechenden kantonalen Bestimmungen.
+<sup>1</sup> Die Mitglieder der Sport-Kommission erhalten zu Lasten des Swisslos-Sportfonds Sitzungsgelder und Reiseentschädigungen gemäss den entsprechenden kantonalen Bestimmungen. \*
 
 ###### § 23a \* Verzinsung des Fondsbestandes; Verwaltungskosten
 
-<sup>1</sup> Der einen Sockelbetrag von 10 Mio. Franken im Jahresdurchschnitt überschiessende Betrag wird gemäss § 13 Abs. 2 der Verordnung über die Verwaltung des Vermögens (VVV) vom 29. Juni 2005[^4] verzinst. Die Verwaltungskosten sind mit dem Sockelbetrag abgegolten. \*
+<sup>1</sup> Der einen Sockelbetrag von 10 Mio. Franken im Jahresdurchschnitt überschiessende Betrag wird gemäss § 28 Abs. 2 der Verordnung über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (VAF) vom 5. Dezember 2012[^4] verzinst. Die Verwaltungskosten sind mit dem Sockelbetrag abgegolten. \*
 
 # 3. Schluss- und Übergangsbestimmungen
 
@@ -245,13 +245,19 @@ Bd. 14 S. 445
 | 10.08.2005 | 01.09.2005 | § 21 Abs. 1 | geändert | 2005 S. 422 |
 | 10.08.2005 | 01.09.2005 | § 22 | totalrevidiert | 2005 S. 422 |
 | 10.08.2005 | 01.09.2005 | § 24 Abs. 1 | geändert | 2005 S. 422 |
+| 05.12.2012 | 01.08.2013 | Erlasstitel | geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | Ingress | geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | § 23 Abs. 1 | geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | § 23a Abs. 1 | geändert | 2013/1-17 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.07.1993 | 01.09.1993 | Erstfassung | Bd. 14 S. 445 |
+| Erlasstitel | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | Ingress | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 344 |
+| Ingress | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 5 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 421 |
 | § 9 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 422 |
 | § 14 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 422 |
@@ -260,14 +266,16 @@ Bd. 14 S. 445
 | § 21 | 10.08.2005 | 01.09.2005 | Titel geändert | 2005 S. 422 |
 | § 21 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 422 |
 | § 22 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 422 |
+| § 23 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 23a | 06.08.1997 | 01.01.1997 | eingefügt | 1997 S. 238 |
 | § 23a Abs. 1 | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 344 |
+| § 23a Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 24 Abs. 1 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 422 |
 
-[^1]: SAR 612.110
+[^1]: SAR 612.310
 [^2]: SR 415.0
 [^3]: SR 415.0
-[^4]: SAR 612.115
+[^4]: SAR 612.311
 [^5]: Nicht in der AGS publiziert.
 [^6]: Nicht in der AGS publiziert.
 [^7]: Nicht in der AGS publiziert.
