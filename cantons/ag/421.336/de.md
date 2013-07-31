@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.336"
 title: "Verordnung über die Schülerzahlen der Abteilungen und die Zuteilung der Lektionen an der Volksschule und an Kindergärten"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/4101/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/4103/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1189"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Schülerzahlen der Abteilungen und die Zuteilung
 der Lektionen an der Volksschule und an Kindergärten *
-Vom 12. Januar 2005 (Stand 1. August 2012)
+Vom 12. Januar 2005 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 14 Abs. 1 und 91 Abs. 1 des Schulgesetzes vom 17. März
@@ -195,44 +195,14 @@ Anhang 4
 
 1
 
+§ 7a *
+
+…
+
+§ 7b * …
 3
 
 421.336
-§ 7a * Übergangsregelung: Kindergarten
-1
-Gemeinden, die aufgrund der veränderten Schülerzahlenvorgaben gemäss dieser
-Verordnung per Beginn des Schuljahrs 2006/07 das Pensum ihrer Kindergartenlehrpersonen anpassen müssten, wird eine Übergangsfrist von einem Jahr zur Anpassung der Schülerzahlen eingeräumt. Bei baulichen Folgen wird diese Frist um ein
-weiteres Jahr erstreckt.
-§ 7b * Übergangsregelung; Zusatzlektionen 1)
-Das Departement Bildung, Kultur und Sport teilt die vom Grossen Rat beschlossenen finanziellen Mittel für Zusatzlektionen den Schulen auf deren Ersuchen nach
-Massgabe folgender Faktoren zu:
-a)
-Anteil der Schülerinnen und Schüler ohne schweizerisches, deutsches, liechtensteinisches oder österreichisches Bürgerrecht mit Wohnsitz in der Gemeinde, gemessen am Gesamtbestand der Schülerinnen und Schüler mit Wohnsitz
-am gleichen Ort,
-b)
-Anteil der Sozialhilfe beziehenden Kinder im Alter zwischen fünf und vierzehn Jahren mit Wohnsitz in der Gemeinde, gemessen am Gesamtbestand der
-Bevölkerung der entsprechenden Altersklasse mit Wohnsitz am gleichen Ort
-(Sozialhilfequote),
-c)
-Anteil der Einkommensschwachen, d.h. Anteil der Steuerpflichtigen der Gemeinden, die im untersten Viertel der kantonalen Einkommensverteilung
-(steuerbares Einkommen insgesamt) liegen, gemessen am Gesamtbestand der
-Bevölkerung mit Wohnsitz am gleichen Ort.
-2
-Das Departement Bildung, Kultur und Sport kann den Schulen gestatten, maximal
-die Hälfte des Gegenwerts der zugesprochenen Zusatzlektionen anderweitig einzusetzen, soweit die Verwendung dieser Mittel unmittelbar der Prävention und der
-Bearbeitung schwieriger Schulsituationen dient.
-3
-Es kann die Zuteilung der Zusatzlektionen an Bedingungen und Auflagen knüpfen.
-1
-
-1)
-
-4
-
-Befristet bis 31. Juli 2013
-
-421.336
-
 § 8
 Inkrafttreten; Aufhebung bisherigen Rechts
 1
@@ -253,9 +223,9 @@ DR. GRÜNENFELDER
 
 1)
 
-AGS Bd. 11 S. 452; 1995 S. 57
+4
 
-5
+AGS Bd. 11 S. 452; 1995 S. 57
 
 421.336
 
@@ -270,8 +240,8 @@ Beschluss
 23.04.2008
 23.04.2008
 06.04.2011
-
-6
+27.06.2012
+27.06.2012
 
 Inkrafttreten
 01.08.2006
@@ -283,6 +253,8 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 01.08.2011
+01.08.2013
+01.08.2013
 
 Element
 Erlasstitel
@@ -293,6 +265,8 @@ Erlasstitel
 § 7a
 § 4 Abs. 1, lit. 1., a)
 § 4a
+§ 7b
+§ 7a
 § 7b
 
 Änderung
@@ -305,6 +279,8 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
 
 AGS Fundstelle
 AGS 2006 S. 30
@@ -316,6 +292,10 @@ AGS 2006 S. 30
 AGS 2008 S. 121
 AGS 2008 S. 121
 AGS 2011/3-20
+AGS 2013/1-14
+AGS 2013/1-14
+
+5
 
 421.336
 
@@ -329,7 +309,11 @@ Erlasstitel
 § 6 Abs. 1
 § 7 Abs. 1, lit. d)
 § 7a
+§ 7a
 § 7b
+§ 7b
+
+6
 
 Beschluss
 15.02.2006
@@ -340,7 +324,9 @@ Beschluss
 15.02.2006
 15.02.2006
 15.02.2006
+27.06.2012
 06.04.2011
+27.06.2012
 
 Inkrafttreten
 01.08.2006
@@ -351,7 +337,9 @@ Inkrafttreten
 01.08.2006
 01.08.2006
 01.08.2006
+01.08.2013
 01.08.2011
+01.08.2013
 
 Änderung
 geändert
@@ -362,7 +350,9 @@ geändert
 geändert
 eingefügt
 eingefügt
+aufgehoben
 eingefügt
+aufgehoben
 
 AGS Fundstelle
 AGS 2006 S. 30
@@ -373,9 +363,9 @@ AGS 2006 S. 30
 AGS 2006 S. 30
 AGS 2006 S. 30
 AGS 2006 S. 30
+AGS 2013/1-14
 AGS 2011/3-20
-
-7
+AGS 2013/1-14
 
 421.336
 Anhang 1 *
@@ -740,70 +730,6 @@ Entlastung von 60 Stunden pro Schuljahr enthalten (siehe § 38b Abs. 1 VALL).
 *
 
 Anhang 3 zur Verordnung über die Schülerzahlen der Abteilungen und die Zuteilung der
-Lektionen an der Volksschule und an Kindergärten vom 12. Januar 2005 (SAR 421.336)
-
-1
-
-2
-
-421.336
-Anhang 4 *
-
-Schülerzahlen und Zuteilung von Lektionen (Stunden) am
-Kindergarten
-mit Blockzeiten
-Schülerzahl
-27
-26
-25
-24
-23
-22
-21
-20
-19
-18
-17
-16
-15
-14
-13
-12
-11
-10
-9
-8
-7
-6
-5
-1)
-2)
-
-ohne Blockzeiten
-
-Anzahl Lektionen (volle Stunden) 1)
-29 2)
-33
-
-2)
-
-29 2)
-25
-25
-
-20
-
-20
-
-Empfang und Verabschiedung eingeschlossen
-Zusatzstunden sind in Grossgruppen einzusetzen
-
-In den Zuteilungen der Tabelle ist eine Lektion für die Klassenlehrperson als Teil der
-Entlastung von 60 Stunden pro Schuljahr enthalten (siehe § 38b Abs. 1 VALL).
-
-*
-
-Anhang 4 zur Verordnung über die Schülerzahlen der Abteilungen und die Zuteilung der
 Lektionen an der Volksschule und an Kindergärten vom 12. Januar 2005 (SAR 421.336)
 
 1
