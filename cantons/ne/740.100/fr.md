@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.100"
 title: "Arrêté concernant les subventions sur l'énergie"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/59092/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59095/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11183"
 format: "pdf"
 ---
@@ -18,12 +18,13 @@ Arrêté
 concernant les subventions sur l'énergie
 
 Etat au
-1er juin 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 7, alinéa 2, lettre g, 28 et 51 de la loi cantonale sur l'énergie
 (LCEn), du 18 juin 20011);
-vu la loi sur les subventions, du 1 er février 19992), et son règlement d'exécution,
+vu la loi sur les subventions, du 1er février 19992), et son règlement d'exécution,
 du 5 février 20033);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
@@ -83,7 +84,9 @@ des réseaux de chaleur à distance valorisant des rejets thermiques.
 Les sociétés détenues en majorité par des communes ont les mêmes droits
 aux subventions que celles-ci.
 
-FO 2004 No 68
+o
+
+FO 2004 N 68
 1)
 RSN 740.1
 2)
@@ -108,7 +111,8 @@ subventionnés
 Art. 36) Peuvent bénéficier de subventions:
 a) les installations de chauffage au bois à alimentation automatique assurant
 la base des besoins en chaleur avec réseau de chaleur à distance;
-abis) les réseaux de chaleur à distance assurant la base des besoins en
+abis)
+les réseaux de chaleur à distance assurant la base des besoins en
 chaleur par la valorisation de rejets thermiques
 b) les installations de chauffage au bois à alimentation automatique assurant
 la base des besoins en chaleur, sans réseau de chaleur à distance, dans
@@ -149,7 +153,7 @@ Les conditions détaillées figurent sur les formulaires de requête édités pa
 service cantonal de l’énergie et de l’environnement (ci-après: le service).
 4
 
-Les subventions octroyées pour les labels MINERGIE ® ne peuvent pas être
+Les subventions octroyées pour les labels MINERGIE® ne peuvent pas être
 cumulées avec celles liées aux installations techniques nécessaires à
 l'obtention du label.
 Tarifs
@@ -245,7 +249,7 @@ particulières et peut refuser la subvention.
 
 Si une nouvelle installation de chauffage au bois ou de capteurs solaires
 thermiques est prévue dans un bâtiment existant particulièrement mal isolé, le
-service peut refuser la subvention. La classe énergétique du CECB ® relative à
+service peut refuser la subvention. La classe énergétique du CECB® relative à
 l'enveloppe du bâtiment est déterminante.
 Délais
 
@@ -286,7 +290,8 @@ Teneur selon A du 20 décembre 2006 (FO 2006 N° 98) et A du 14 mai 2013 (FO 201
 er
 20) avec effet au 1 juin 2013
 Teneur selon A du 11 février 2009 (FO 2009 N°6) et A du 17 février 2010 (FO 2010 N° 7)
-avec effet rétroactif au 1er janvier 2010
+er
+avec effet rétroactif au 1 janvier 2010
 
 3
 
@@ -346,8 +351,8 @@ Tant que les autorisations nécessaires n'auront pas été délivrées par les
 autorités compétentes, les versements ne seront pas effectués.
 Exécution
 
-Art. 11 Le Département de la gestion du territoire est chargé de l'exécution
-du présent arrêté.
+Art. 1110) Le Département du développement territorial et de l'environnement
+est chargé de l'exécution du présent arrêté.
 
 Entrée en vigueur
 et publication
@@ -356,49 +361,55 @@ Art. 12
 
 1
 
-Le présent arrêté entre en vigueur le 1 er septembre 2004.
+Le présent arrêté entre en vigueur le 1er septembre 2004.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-Disposition transitoire à la modification du 20 décembre 200610)
+Disposition transitoire à la modification du 20 décembre 200611)
 Les demandes de subvention déjà enregistrées par le service, avant la date
 d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
 droit.
 
-Disposition transitoire à la modification du 28 novembre 200711)
-Les demandes de subventions déjà enregistrées par le service, avant la date
-d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
-droit.
 10)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 11)
+FO 2006 N° 98
 
 4
 
-FO 2006 N° 98
-FO 2007 N° 91
-
 740.100
-Disposition transitoire à la modification du 15 décembre 200812)
+Disposition transitoire à la modification du 28 novembre 200712)
+Les demandes de subventions déjà enregistrées par le service, avant la date
+d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
+droit.
+
+Disposition transitoire à la modification du 15 décembre 200813)
 Les demandes de subvention déjà enregistrées par le service, avant la date
 d’entrée en vigueur du présent arrêté, sont traitées conformément à l’ancien
 droit.
 
-Disposition transitoire à la modification du 11 février 200913)
-Les demandes de subvention déjà enregistrées par le service, avant le 1 er
+Disposition transitoire à la modification du 11 février 200914)
+Les demandes de subvention déjà enregistrées par le service, avant le 1er
 janvier 2009, sont traitées conformément à l'ancien droit.
 
-Disposition transitoire à la modification du 14 mai 201314)
-L'obligation d'établir un CECB ® pour obtenir une subvention entrera en vigueur
+Disposition transitoire à la modification du 14 mai 201315)
+L'obligation d'établir un CECB® pour obtenir une subvention entrera en vigueur
 trois mois après l'entrée en vigueur de la modification du 14 mai 2013.
 
 12)
 
+FO 2007 N° 91
 FO 2008 N° 57
-FO 2009 N°6
 14)
+FO 2009 N°6
+15)
 FO 2013 N° 20
 13)
 
@@ -438,25 +449,25 @@ MINERGIE-P
 ou
 - Villa jumelée ou en chaînette:
 2
-
-50 francs/m SRE
-max. 180 m2 par unité d’habitation
-
 ®
-
+50 francs/m SRE
 MINERGIE-A
+2
+max.
+180
+m
+par unité d’habitation
 avec l'exigence
 primaire identique
+- Habitat collectif:
 ®
-à MINERGIE-P
-
--
-
-Habitat collectif:
 2
+à MINERGIE-P
 50 francs/m SRE
-max. 130 m2 par logement
-max. 800 m2 par immeuble
+2
+max. 130 m par logement
+2
+max. 800 m par immeuble
 ®
 
 MINERGIE-A
@@ -468,15 +479,18 @@ Villa individuelle:
 -
 
 Villa jumelée ou en chaînette:
-75 francs/m2 SRE
+2
+75 francs/m SRE
 2
 max. 180 m par unité d’habitation
 
 -
 
 Habitat collectif:
-75 francs/m2 SRE
-max. 130 m2 par logement
+2
+75 francs/m SRE
+2
+max. 130 m par logement
 2
 max. 800 m par immeuble
 
@@ -493,41 +507,45 @@ Construction
 existante
 modernisée avec
 label:
+MINERGIE
 
 ®
 
 MINERGIE
 -
 
-Villa individuelle: 40 francs/m2 SRE
+®
+2
+
+Villa individuelle: 40 francs/m SRE
 2
 max. 200 m
 
 - Villa jumelée ou en chaînette: 40
-
-®
-
-MINERGIE
-
 2
 
 francs/m SRE
-max. 180 m2 par unité d’habitation
+2
+max. 180 m par unité d’habitation
+
+ou
+®
+
+MINERGIE-P
+
+-
 
 ou
 
 2
 
+Habitat collectif: 40 francs/m SRE
+2
+max. 130 m par logement
+2
+max. 800 m par immeuble
+
 ®
-
--
-
-®
-
-MINERGIE-P
-
-MINERGIE-P
-ou
 
 MINERGIE-A
 avec l'exigence
@@ -535,12 +553,10 @@ primaire identique
 ®
 à MINERGIE-P
 
-Habitat collectif: 40 francs/m SRE
-2
-max. 130 m par logement
-2
-max. 800 m par immeuble
 ®
+
+MINERGIE-P
+
 2
 
 -
@@ -552,7 +568,8 @@ max. 200 m
 -
 
 Villa jumelée ou en chaînette: 60
-francs/m2 SRE
+2
+francs/m SRE
 2
 max. 180 m par unité d’habitation
 
@@ -569,22 +586,32 @@ max. 800 m par immeuble
 ®
 
 MINERGIE-A
+
+2
+
 -
 
-Villa individuelle : 85 francs/m2 SRE
-max. 200 m2
+Villa individuelle : 85 francs/m SRE
+2
+max. 200 m
 
 -
 
 Villa jumelée ou en chaînette : 85
-francs/m2 SRE
-max. 180 m2 par unité d’habitation
+2
+francs/m SRE
+2
+max. 180 m par unité d’habitation
 
 -
 
-Habitat collectif : 85 francs/m2 SRE
-max. 130 m2 par logement
-max. 800 m2 par immeuble
+Habitat collectif : 85 francs/m SRE
+2
+max. 130 m par logement
+2
+max. 800 m par immeuble
+
+2
 
 Cette subvention cantonale s’additionne
 à celle du Programme national
@@ -597,13 +624,16 @@ thermiques
 
 Sur des bâtiments
 existants:
-- si CECB®12)
-classe E13) ou
+®12)
+
+- si CECB
+13)
+classe E ou
 meilleure
 ou
-®
-
 - si MINERGIE
+
+®
 
 Essai de
 performance selon
@@ -633,14 +663,17 @@ francs
 Habitat collectif (le forfait est le
 minimum)
 Capteurs tubulaires: 750 francs +
-150 francs/m 2
+2
+150 francs/m
 Capteurs plats vitrés: 500 francs +
 2
 100 francs/m
 Capteurs plats non vitrés, sélectifs:
 2
 500 francs + 75 francs/m
-Max. 7 m2 par unité d’habitation
+2
+
+Max. 7 m par unité d’habitation
 
 12)
 13)
@@ -676,7 +709,9 @@ Garantie de
 performance
 SuisseEnergie
 
-- si CECB®12)
+®12)
+
+- si CECB
 13)
 classe F ou
 meilleure
@@ -700,19 +735,19 @@ postérieur à 1980
 
 -
 
-max. 70 W/m2 SRE pour bâtiment
+max. 70 W/m SRE pour bâtiment
 antérieur à 1980
 
 ou
+- si MINERGIE
+
+®
+
+2
 
 2
 
 Puissance nominale de 70 à 500 kW:
-
-®
-
-- si MINERGIE
-
 -
 
 ou
@@ -835,9 +870,10 @@ sondes géothermiques
 pour les entreprises de
 forage
 
-max. 50 W/m2 SRE pour bâtiment
-postérieur à 1980
 2
+
+max. 50 W/m SRE pour bâtiment
+postérieur à 1980
 
 Garantie de
 performance
@@ -853,6 +889,8 @@ expert agréé
 (catégories I, II,
 III et IV selon SIA
 380/1)
+
+2
 
 max. 70 W/m SRE pour bâtiment
 antérieur à 1980
