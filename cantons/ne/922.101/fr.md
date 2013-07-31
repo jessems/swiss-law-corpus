@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "922.101"
 title: "Règlement d'exécution de la loi sur la faune sauvage"
 lang: "fr"
-version: "2013-04-24"
-source: "https://www.lexfind.ch/tolv/54472/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54473/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10237"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement d'exécution
 de la loi sur la faune sauvage (RLFS)
 
 Etat au
-24 avril 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la faune sauvage, du 7 février 19951);
@@ -30,9 +31,9 @@ CHAPITRE PREMIER
 Organisation
 Département
 
-Article premier 1Le Département de la gestion du territoire (ci-après: le
-département) est chargé de l'application de la loi sur la faune sauvage, du 7
-février 1995, et de ses dispositions d'exécution.
+Article premier2) 1Le Département du développement territorial et de
+l'environnement (ci-après: le département) est chargé de l'application de la loi
+sur la faune sauvage, du 7 février 1995, et de ses dispositions d'exécution.
 2
 
 Il est l'autorité compétente pour:
@@ -50,7 +51,7 @@ pâturages, aux cultures et aux animaux de rente par les différentes espèces d
 gibier, ainsi que par le lynx et le castor (art. 55 à 57).
 Service
 
-Art. 22) 1Le service de la faune, des forêts et de la nature, par sa section
+Art. 23) 1Le service de la faune, des forêts et de la nature, par sa section
 faune (ci-après: le service), est l’organe d’exécution du département.
 2
 
@@ -63,21 +64,27 @@ et d'élimination des animaux sauvages qui causent des dommages dans les
 bâtiments (art. 51) ou à proximité (art. 52);
 b) fixer les conditions des lâchers destinés à renforcer ou à recréer les
 populations animales menacées ou disparues (art. 11);
-c) prendre les mesures nécessaires pour empêcher la propagation et la
-multiplication des animaux énumérés à l'article 8, alinéa 1, de l'ordonnance
 o
 
 FO 1996 N 91
 1)
 RSN 922.10
 2)
-Teneur selon A du 12 novembre 2008 (FO 2008 No 52)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+3)
+o
+Teneur selon A du 12 novembre 2008 (FO 2008 N 52)
 
 1
 
 922.101
+c) prendre les mesures nécessaires pour empêcher la propagation et la
+multiplication des animaux énumérés à l'article 8, alinéa 1, de l'ordonnance
 sur la chasse et la protection des mammifères et oiseaux sauvages, du 29
-février 19883), et qui seraient retournés à l'état sauvage (art. 12, al. 2);
+février 19884), et qui seraient retournés à l'état sauvage (art. 12, al. 2);
 d) enregistrer les demandes de naturalisation d'animaux protégés (art. 20);
 e) requérir le juge pénal de fixer le montant des dommages-intérêts dus à
 l'Etat pour le gibier et les animaux protégés tués de manière illicite (art. 74);
@@ -104,7 +111,7 @@ l'exécution de leur tâche, ils sont autorisés à se munir d'une arme de chass
 3
 
 Ils sont soumis aux dispositions du règlement sur l'usage des armes par la
-police, du 5 décembre 19884).
+police, du 5 décembre 19885).
 Gardes-faune
 auxiliaires
 a) nomination
@@ -139,7 +146,7 @@ Les fonctions de garde-faune auxiliaire prennent fin d'office le 31 décembre
 de l'année au cours de laquelle l'intéressé atteint l'âge de 70 ans révolus.
 c) statut
 
-Art. 65) 1Les
+Art. 66) 1Les
 département.
 
 gardes-faune
@@ -163,17 +170,19 @@ En cas de maladie, d'accident, de service militaire ou d'autre empêchement
 majeur d'une durée de plus d'un mois, ils doivent en informer immédiatement
 le service.
 
-3)
 4)
 5)
+6)
 
 2
 
 RS 922.01
 RSN 561.100
-Teneur selon A du 12 novembre 2008 (FO 2008 No 52)
+o
+Teneur selon A du 12 novembre 2008 (FO 2008 N 52)
 
 922.101
+
 d) légitimation
 
 Art. 7 Durant leur service, les gardes-faune auxiliaires doivent être en
@@ -192,7 +201,7 @@ Ils ne portent pas d'arme en tournée d'observation.
 bb) usage de
 l'arme
 
-Art. 96) 1Sous réserve de l’exécution de tâches spéciales confiées par le chef
+Art. 97) 1Sous réserve de l’exécution de tâches spéciales confiées par le chef
 de la section faune, les gardes-faune auxiliaires ne peuvent faire usage de leur
 arme qu’en cas de légitime défense, ou pour achever un animal blessé ou
 malade.
@@ -203,12 +212,12 @@ Ils ne peuvent tirer de nuit qu’avec l’autorisation du chef de la section fa
 f) rapport
 mensuel
 
-Art. 107) Les gardes-faune auxiliaires adressent chaque mois au chef de la
+Art. 108) Les gardes-faune auxiliaires adressent chaque mois au chef de la
 section faune un rapport sur leur activité.
 
 g) indemnisation
 
-Art. 10a8) Des travaux exécutés par des gardes-faune auxiliaires peuvent être
+Art. 10a9) Des travaux exécutés par des gardes-faune auxiliaires peuvent être
 indemnisés aux conditions cumulatives suivantes:
 a) ces travaux ont été expressément commandés par le chef de la section
 faune;
@@ -238,15 +247,18 @@ questions particulières. Elle peut aussi recourir à la collaboration de tiers.
 La commission se réunit en fonction des besoins, mais au moins une fois l'an
 sur convocation de son président.
 
-6)
 7)
 8)
+9)
 
-Teneur selon A du 12 novembre 2008 (FO 2008 No 52)
+o
+
+Teneur selon A du 12 novembre 2008 (FO 2008 N 52)
 o
 Teneur selon A du 12 novembre 2008 (FO 2008 N 52)
 Introduit par A du 29 octobre 2003 (FO 2003 N° 84) et modifié par A du 12 novembre 2008
-(FO 2008 No 52)
+o
+(FO 2008 N 52)
 
 3
 
@@ -349,7 +361,7 @@ Section 4 : Dommage causés par la faune
 Annonce
 immédiate
 
-Art. 219) 1Pour être indemnisés aux conditions prévues par les articles 55 et
+Art. 2110) 1Pour être indemnisés aux conditions prévues par les articles 55 et
 56 de la loi, les dommages causés à la forêt, aux pâturages, aux cultures et
 aux animaux de rente par les différentes espèces de gibier, ainsi que par le
 lynx et le castor, doivent être annoncés par écrit au service dès leur
@@ -361,7 +373,7 @@ l’avoir rempli, daté et signé, l’adresse à l’expert désigné.
 Instruction de la
 demande
 
-Art. 2210) 1Le chef de la section faune fait immédiatement constater et estimer
+Art. 2211) 1Le chef de la section faune fait immédiatement constater et estimer
 les dégâts par un des experts désignés par le département.
 2
 
@@ -384,7 +396,7 @@ Il transmet ensuite le dossier au département avec ses propositions.
 Montant de
 l'indemnité
 
-Art. 2311) 1L'indemnité, qui ne dépasse pas 90% du dommage, est fixée selon
+Art. 2312) 1L'indemnité, qui ne dépasse pas 90% du dommage, est fixée selon
 un barème adopté par le département, après consultation du service de
 l'agriculture.
 2
@@ -394,14 +406,16 @@ Elle est réduite ou supprimée:
 a) aux conditions prévues par l'article 56 de la loi;
 b) dans la mesure où l'avis tardif des dommages empêche le service soit
 d'ordonner les mesures de prévention ou de contrôle nécessaires en vue
-9)
+10)
 
-Teneur selon A du 20 février 2006 (FO 2006 No 15)
+o
+
+Teneur selon A du 20 février 2006 (FO 2006 N 15)
 Teneur selon A du 20 février 2006 (FO 2006 N° 15), A du 12 novembre 2008 (FO 2008 N°
 52) et A du 24 avril 2013 (FO 2013 N° 17) avec effet immédiat
-11)
+12)
 Teneur selon A du 20 février 2006 (FO 2006 N° 15) et R du 22 juin 2009 (FO 2009 N° 25)
-10)
+11)
 
 5
 
@@ -414,7 +428,7 @@ restitué; la poursuite pénale est réservée.
 Versement de
 l’indemnité.
 
-Art. 23a12) 1En cas d’indemnisation de travaux de remise en état, l’indemnité
+Art. 23a13) 1En cas d’indemnisation de travaux de remise en état, l’indemnité
 n’est versée qu’après que le service a reçu du lésé le formulaire, daté et signé,
 attestant que ces travaux ont été exécutés. Toutefois, le lésé peut renoncer à
 exécuter ces travaux et être indemnisé uniquement sur les dommages
@@ -425,7 +439,7 @@ Sous réserve du premier alinéa, l’indemnité est versée au plus tard à la 
 l’année civile au cours de laquelle le dommage a été constaté.
 Frais
 
-Art. 2413)
+Art. 2414)
 
 1
 
@@ -445,7 +459,7 @@ Indemnités
 versées aux
 experts
 
-Art. 2514) 1Pour leur vacation, les experts mandatés par le service reçoivent
+Art. 2515) 1Pour leur vacation, les experts mandatés par le service reçoivent
 une indemnité identique à celle versée aux membres du Grand Conseil.
 2
 
@@ -474,18 +488,22 @@ contre les espèces d'animaux sauvages qui causent des dommages
 importants (art. 54), qui sont du ressort du département, le service est autorisé
 à accomplir tous les actes nécessités par la gestion ordinaire de la faune.
 
-Animaux tués sans Art. 28 1Le gibier et les animaux protégés tués sans autorisation sont acquis
+Animaux tués sans Art. 28
 autorisation
+
+1
+
+Le gibier et les animaux protégés tués sans autorisation sont acquis
 à l'Etat. Il en est de même des animaux blessés qui doivent être abattus.
 
-12)
+13)
 
 Introduit par A du 20 février 2006 (FO 2006 N° 15)
 o
 Teneur selon A du 7 mai 2003 (FO 2003 N 36)
-14)
+15)
 Teneur selon A du 29 octobre 2003 (FO 2003 N° 84)
-13)
+14)
 
 6
 
@@ -524,9 +542,9 @@ Abrogation
 
 Art. 31 Sont abrogés:
 a) le règlement d'exécution de la loi cantonale sur la chasse, du 6 juillet
-197915);
+197916);
 b) l'arrêté concernant la durée journalière de la chasse et de la pêche en cas
-d'introduction de l'heure d'été en Suisse, du 23 décembre 1981 16).
+d'introduction de l'heure d'été en Suisse, du 23 décembre 198117).
 
 Entrée en vigueur
 
@@ -534,15 +552,15 @@ Art. 32
 
 1
 
-Le présent règlement entre en vigueur le 1 er janvier 1997.
+Le présent règlement entre en vigueur le 1er janvier 1997.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-15)
 16)
+17)
 
 RLN VII 400
 RLN VIII 141
