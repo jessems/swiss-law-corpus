@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.250"
 title: "Dekret über die Beteiligung der Gemeinden am Personalaufwand der Volksschulen und Kindergärten"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/61/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Dekret
 über die Beteiligung der Gemeinden am Personalaufwand
 der Volksschulen und Kindergärten *
 (Gemeindebeteiligungsdekret, GbD)
-Vom 22. Februar 2005 (Stand 1. Januar 2013)
+Vom 22. Februar 2005 (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 66 Abs. 2 und 3 des Schulgesetzes vom 17. März 1981 1),
@@ -59,7 +59,7 @@ Primarschule;
 c) * Sekundarstufe I;
 d) * …
 e) * …
-f) * schulische Heilpädagogik Primarstufe/Einschulungsklasse;
+f) * schulische Heilpädagogik Kindergarten/ Primarstufe/ Einschulungsklasse;
 g) * Schulleitung.
 2
 Der Regierungsrat bestimmt, wie die übrigen Funktionen im Volksschulbereich
@@ -153,6 +153,7 @@ Beschluss
 03.05.2011
 03.05.2011
 03.05.2011
+08.11.2011
 06.12.2011
 
 4
@@ -173,6 +174,7 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
+01.08.2013
 01.01.2013
 
 Element
@@ -190,6 +192,7 @@ Erlasstitel
 § 2 Abs. 1, lit. c)
 § 2 Abs. 1, lit. d)
 § 2 Abs. 1, lit. e)
+§ 2 Abs. 1, lit. f)
 § 2 Abs. 1, lit. f)
 § 4 Abs. 2
 
@@ -210,6 +213,7 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
 
 AGS Fundstelle
 AGS 2007 S. 540
@@ -227,6 +231,7 @@ AGS 2011/3-24
 AGS 2011/3-24
 AGS 2011/3-24
 AGS 2011/3-24
+AGS 2013/1-6
 AGS 2012/6-4
 
 411.250
@@ -241,6 +246,7 @@ Erlasstitel
 § 2 Abs. 1, lit. c)
 § 2 Abs. 1, lit. d)
 § 2 Abs. 1, lit. e)
+§ 2 Abs. 1, lit. f)
 § 2 Abs. 1, lit. f)
 § 2 Abs. 1, lit. f)
 § 2 Abs. 1, lit. g)
@@ -261,6 +267,7 @@ Beschluss
 03.05.2011
 12.01.2010
 03.05.2011
+08.11.2011
 12.01.2010
 20.05.2008
 20.11.2007
@@ -279,6 +286,7 @@ Inkrafttreten
 01.08.2011
 01.01.2010
 01.08.2011
+01.08.2013
 01.01.2010
 01.01.2006
 01.01.2008
@@ -296,6 +304,7 @@ geändert
 aufgehoben
 aufgehoben
 eingefügt
+geändert
 geändert
 eingefügt
 aufgehoben
@@ -315,6 +324,7 @@ AGS 2011/3-24
 AGS 2011/3-24
 AGS 2010 S.26
 AGS 2011/3-24
+AGS 2013/1-6
 AGS 2010 S.26
 AGS 2008 S.181
 AGS 2007 S. 540
