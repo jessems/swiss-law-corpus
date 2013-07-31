@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "735.170"
 title: "Règlement de la loi concernant l'entretien des routes nationales"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/63421/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63424/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12086"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Règlement
 de la loi concernant l'entretien des routes nationales
 (RLERN)
 
+Etat au
+er
+1 août 2013
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant l’entretien des routes nationales (LERN), du 6 novembre
 20071);
@@ -28,13 +32,13 @@ arrête:
 Statut et siège du
 CNERN
 
-Article premier 1Le centre neuchâtelois d’entretien des routes nationales
+Article premier2) 1Le centre neuchâtelois d’entretien des routes nationales
 (CNERN) est un établissement de droit public autonome, sans personnalité
 juridique, et financièrement indépendant.
 2
 
-Il relève du Département de la gestion du territoire (ci-après: le département).
-
+Il relève du Département du développement territorial et de l'environnement
+(ci-après: le département).
 3
 
 Il a son siège à Boudry.
@@ -79,18 +83,25 @@ Direction
 
 Art. 4 1Le CNERN est placé sous la direction d’un chef d’exploitation, nommé
 par le Conseil d’Etat.
+o
+
+FO 2007 N 97
+1)
+RSN 735.17
+2)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+
+1
+
+735.170
 2
 
 Sous réserve d’approbation par le département, le chef d’exploitation choisit
 les membres du groupe de direction, constitué de collaborateurs spécialisés,
 parmi lesquels il désigne son remplaçant.
-FO 2007 No 97
-1)
-RSN 735.17
-
-1
-
-735.170
 Organisation
 
 Art. 5 Le CNERN comprend:
@@ -170,17 +181,18 @@ et électromécaniques.
 
 Ils peuvent, selon leur spécialité, être affectés à d’autres tâches, notamment
 administratives ou comptables.
-Matériel et
-véhicules
 
 2
+
+735.170
+Matériel et
+véhicules
 
 Art. 12 Le matériel et les véhicules qui ont été acquis pour l’entretien des
 routes nationales, par l’Etat et subventionnés par la Confédération, peuvent
 notamment être acquis ou loués par le CNERN, selon les modalités à définir
 entre les parties.
 
-735.170
 Fonds de réserve
 
 Art. 13 1Les recettes et les dépenses devant être équilibrées, un fonds de
