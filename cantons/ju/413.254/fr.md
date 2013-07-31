@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "413.254"
 title: "Ordonnance sur les conditions d’engagement et de rémunération des maîtres du Centre jurassien d'enseignement et de formation"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/48981/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/48983/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9245"
 format: "pdf"
 ---
@@ -114,15 +114,14 @@ supérieure spécialisée est de vingt-trois leçons de 45 minutes.13)
 Leçons
 supplémentaires
 
-Art. 3019) 1 Le directeur de division peut, d'entente avec le maître
-permanent de branches générales ou de branches techniques
-assumant un horaire complet, attribuer à celui-ci jusqu'à deux leçons
+Art. 3019)21) 1 Le directeur de division peut, d'entente avec l'enseignant
+assumant un horaire complet, attribuer à celui-ci jusqu'à quatre leçons
 hebdomadaires supplémentaires.
 2
 
-L'accord du Service de la formation des niveaux secondaire II et
-tertiaire doit être requis pour attribuer un nombre de leçons
-supplémentaires dépassant cette limite.
+L'accord du Centre jurassien d'enseignement et de formation doit être
+requis pour attribuer un nombre de leçons supplémentaires dépassant
+cette limite.
 Allégement
 partiel pour
 raison d'âge
@@ -565,6 +564,9 @@ personnel de l'Etat, en vigueur depuis le 1er janvier 2012
 20)
 Abrogé(e)s par l'article 179 de l’ordonnance du 29 novembre 2011 sur le personnel
 de l'Etat, en vigueur depuis le 1er janvier 2012
+21)
+Nouvelle teneur selon le ch. l de l’ordonnance du 2 juillet 2013, en vigueur depuis
+le 1er août 2013
 2)
 
 8
