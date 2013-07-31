@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.526"
 title: "Arrêté d'exécution d'une loi et d'ordonnances fédérales sur la protection des utilisateurs d'appareils et des travailleurs"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/58205/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58206/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11010"
 format: "pdf"
 ---
@@ -20,15 +20,13 @@ protection des utilisateurs d'appareils et des travailleurs
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la sécurité d'installations et d'appareils techniques, du 19 mars
-1)
-1976 ;
+19761);
 vu l'ordonnance fédérale concernant l'établissement et l'exploitation des
-2)
-générateurs de vapeur et des récipients de vapeur, du 9 avril 1925 ;
+générateurs de vapeur et des récipients de vapeur, du 9 avril 19252);
 vu l'ordonnance fédérale concernant l'acétylène, l'oxygène et le carbure de
 calcium, du 28 février 19503);
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
@@ -40,25 +38,22 @@ sur la proposition du conseiller d'Etat, chef du département de l'Economie
 publique,
 arrête:
 
-Article premier5) 1Le Département de l'économie (ci-après: le département)
-est chargé de veiller à l'application de la loi fédérale sur la sécurité
-d'installations et d'appareils techniques, du 19 mars 19766).
+Article premier5) 1Le Département de l'économie et de l'action sociale (ciaprès: le département) est chargé de veiller à l'application de la loi fédérale sur
+la sécurité d'installations et d'appareils techniques, du 19 mars 19766).
 2
 
 Le département est l'autorité cantonale chargée de l'exécution de
 l'ordonnance fédérale concernant l'acétylène, l'oxygène et le carbure de
-7)
-calcium, du 28 février 1950 .
+calcium, du 28 février 19507).
 Art. 28) Pour l'accomplissement de sa tâche, le département dispose du
 service de l'inspection et de la santé au travail, qui prend les décisions et
 exerce les contrôles voulus par la législation fédérale.
-9)
-
-Art. 3 Sont exercées par le service de l'inspection et de la santé au travail
+Art. 39) Sont exercées par le service de l'inspection et de la santé au travail
 les attributions données au département par le règlement concernant
 l'établissement et l'exploitation des générateurs de vapeur et des récipients de
-vapeur utilisés dans des entreprises non assujetties à la législation fédérale,
-RLN IX 325
+o
+
+FO 2010 N
 1)
 RS 819.1
 2)
@@ -68,7 +63,10 @@ RS 832.312.3
 4)
 RSN 152.100
 5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 6)
 RS 819.1
 7)
@@ -81,21 +79,15 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 1
 
 821.526
-10)
-
-du 18 août 1925 et par l'arrêté d'exécution de l'ordonnance du Conseil
+vapeur utilisés dans des entreprises non assujetties à la législation fédérale,
+du 18 août 192510) et par l'arrêté d'exécution de l'ordonnance du Conseil
 fédéral, du 9 avril 1925, concernant l'établissement et l'exploitation des
-11)
-générateurs de vapeur et de récipients de vapeur, du 18 août 1925 .
-12)
-
-Art. 4
-Les décisions du service de l'inspection et de la santé au travail
+générateurs de vapeur et de récipients de vapeur, du 18 août 192511).
+Art. 412) Les décisions du service de l'inspection et de la santé au travail
 peuvent faire l'objet d'un recours au département, puis au Tribunal cantonal,
 conformément à la loi sur l'organisation du Conseil d'Etat et de l'administration
 cantonale, du 22 mars 1983, et à la loi sur la procédure et la juridiction
-13)
-administratives, du 27 juin 1979 .
+administratives, du 27 juin 197913).
 Art. 5
 
 1
