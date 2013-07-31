@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.412"
 title: "Reglement über die Notengebung und die Promotion an den Fachmittelschulen"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/83209/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/83215/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16849"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Reglement über die Notengebung und die Promotion an den Fachmittelschulen 1 2
 (Vom 3. Juli 2002)
 
 Der Erziehungsrat des Kantons Schwyz, 3
-gestützt auf § 13 der Verordnung über die Mittelschulen vom 20. Mai 2009, 4
+gestützt auf § 13 des Mittelschulgesetzes vom 20. Mai 2009, 4
 
 beschliesst:
 
@@ -55,13 +55,12 @@ die Bestimmungen des Reglements über die Abschlussprüfungen an den Fachmittels
 
 Massgebliche Fächer
 
+1
 Massgeblich für die Promotion sind an den Fachmittelschulen folgende Fächer,
 sofern sie in der betreffenden Zeugnisperiode nach dem vom Erziehungsrat
 genehmigten Schullehrplan unterrichtet wurden.
 
-1
-
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 1
 
@@ -128,6 +127,7 @@ des Reglements über die Abschlussprüfungen an den Fachmittelschulen) wird in
 Form einer eigenen Fachnote benotet und bewertet. Diese Note wird im ersten
 Semester des dritten Ausbildungsjahres ins Semesterzeugnis eingetragen und
 für die Promotion berücksichtigt.
+
 2
 
 §58
@@ -161,7 +161,7 @@ Fachmittelschule kann nicht repetiert werden.
 In die letzte Klasse des FMS-Lehrganges eintreten und nach dem ersten Halbjahreszeugnis in ihr verbleiben, dürfen nur definitiv promovierte Schülerinnen.
 1
 
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 3
 
@@ -193,54 +193,57 @@ Provisorium versetzen können.
 
 Befugnisse der Lehrpersonenkonferenz
 
-1
-Die Konferenz der Lehrpersonen der betreffenden Schülerin kann in besonderen Fällen zu deren Gunsten von den Bestimmungen der §§ 6 und 7 dieses
-Reglements abweichen. Solche Gründe sind u.a. Gesundheitszustand, Anschluss-Schwierigkeiten beim Übertritt aus fremden Schulen.
+Die Konferenz der Lehrpersonen der betreffenden Schülerin kann in besonderen
+Fällen zu deren Gunsten von den Bestimmungen der §§ 6 und 7 dieses Reglements abweichen. Solche Gründe sind u.a. Gesundheitszustand, AnschlussSchwierigkeiten beim Übertritt aus fremden Schulen.
 2
 Ist eine solche Konferenz der Lehrpersonen aus organisatorischen Gründen
 nicht möglich, so kann eine Kommission der Schulleitung die Entscheide treffen.
-
-§ 10
-
-Arbeits- und Sozialverhalten
-
-Arbeits- und Sozialverhalten werden beurteilt. Bei ungenügenden Arbeits- oder
-Sozialverhalten werden von der Schulleitung Massnahmen ergriffen.
-2
-Solche Massnahmen müssen schriftlich begründet werden. Sie können im
-Zeugnis vermerkt werden.
 1
 
+§ 10 11
+Arbeits- und Sozialverhalten
+1
+Das Arbeits- und das Sozialverhalten werden in den Semesterzeugnissen fächerbezogen beurteilt.
+2
+Die Beurteilung ist nicht promotionswirksam.
+3
+Bei mehrheitlich ungenügendem Arbeits- oder Sozialverhalten können von der
+Schulleitung Massnahmen ergriffen werden. Diese müssen schriftlich begründet
+werden. Sie können im Zeugnis vermerkt werden.
 § 11
 
 Verfahren / Rechtsmittel
 
-Verfügungen werden von der Schulleitung erlassen und den Betroffenen
-schriftlich mitgeteilt.
-2
-Sie können innert 20 Tagen nach deren Zustellung nach den Vorschriften der
-Verwaltungsrechtspflege schriftlich und begründet beim Regierungsrat angefochten werden.
+Verfügungen werden von der Schulleitung erlassen und den Betroffenen schriftlich mitgeteilt.
+
 1
 
 4
 
 624.412
+Sie können innert 20 Tagen nach deren Zustellung nach den Vorschriften der
+Verwaltungsrechtspflege schriftlich und begründet beim Regierungsrat angefochten werden.
+2
+
 § 12
 1
 2
 
 Inkraftsetzung
 
-Dieses Reglement tritt auf den 1. August 2002 11 in Kraft.
+Dieses Reglement tritt auf den 1. August 2002 12 in Kraft.
 Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-Übergangsbestimmung zur Änderung vom 23. Februar 2012 12
+Übergangsbestimmung zur Änderung vom 23. Februar 2012 13
 Die Änderung vom 23. Februar 2012 findet auf Schülerinnen und Schüler, die
 vor dem Schuljahr 2012/2013 in die Fachmittelschule eingetreten sind, keine
 Anwendung.
 
+1
 GS 20-245 mit Änderungen vom 18. Februar 2005 (GS 21-11), vom 11. September 2009
-(Änderung erziehungsrätliche Weisungen, GS 22-75d) und 23. Februar 2012 (GS 23-28).
+(Änderung erziehungsrätliche Weisungen, GS 22-75d), 23. Februar 2012 (GS 23-28) und vom 30.
+November 2012 (GS 23-70).
+2
 Titel in der Fassung vom 11. September 2009.
 3
 Ingress in der Fassung vom 11. September 2009.
@@ -260,15 +263,15 @@ Abs. 4 und 5 in der Fassung vom 11. September 2009.
 10
 Abs. 1 in der Fassung vom 11. September 2009.
 11
-Abl 2002 1289. Inkrafttreten der Änderungen: vom 18. Februar 2005 am 1. August 2005
-(Abl 2005 347), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200) und vom 23.
-Februar 2012 am 1. August 2012 (Abl 2012 781).
+Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 30. November 2012.
 12
+Abl 2002 1289. Inkrafttreten der Änderungen: vom 18. Februar 2005 am 1. August 2005 (Abl
+2005 347), vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200), vom 23. Februar
+2012 am 1. August 2012 (Abl 2012 781) und vom 30. November 2012 am 1. August 2013 (Abl
+2013 83).
+13
 Neu eingefügt am 23. Februar 2012.
-1
 
-2
-
-SRSZ 1.2.2013
+SRSZ 1.1.2015
 
 5
