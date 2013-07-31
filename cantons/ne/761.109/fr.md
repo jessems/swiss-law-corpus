@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.109"
 title: "Arrêté concernant la perception d'émoluments lors de la procédure d'autorisation de pose de réclames routières sur les voies publiques ou à leurs abords, ainsi que le placement de signaux ou d'apposition de marques de fonds privé"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/55408/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55410/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10433"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ ou d'apposition de marques de fonds privé
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la législation sur la circulation routière1);
@@ -33,12 +33,10 @@ sur la proposition du conseiller d'Etat, chef du département des Travaux
 publics,
 arrête:
 
-3)
-
 Service des ponts
 et chaussées
 
-Article premier Lors de l’octroi d’une autorisation de pose de réclames
+Article premier3) Lors de l’octroi d’une autorisation de pose de réclames
 routières sur les voies publiques ou à leurs abords ainsi que lors de l’octroi
 d’une autorisation ou d’une approbation de placement de signaux ou
 d’apposition de marques sur fonds privés, le service des ponts et chaussées
@@ -61,10 +59,10 @@ francs et 200 francs, à la charge du requérant.
 Recours
 
 Art. 35) Les décisions prises par le service des ponts et chaussées et par les
-Conseils communaux peuvent faire l'objet de recours au Département de la
-gestion du territoire, puis au Tribunal cantonal, conformément à la loi sur la
-procédure et la juridiction administratives.
-
+Conseils communaux peuvent faire l'objet de recours au Département du
+développement territorial et de l'environnement (ci-après: le département), puis
+au Tribunal cantonal, conformément à la loi sur la procédure et la juridiction
+administratives.
 RLN XIII 242
 1)
 RS 741
@@ -75,9 +73,12 @@ Teneur selon A du 21 décembre 2005 (FO 2005 N° 100)
 4)
 Teneur selon A du 10 mai 1989 (RLN XIV 230)
 5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
 er
-N° 51) avec effet au 1 janvier 2011
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011. Dans
+tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A
+fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26
+er
+juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -85,20 +86,11 @@ N° 51) avec effet au 1 janvier 2011
 Exécution et
 publication
 
-6)
-
-1
-
-Art. 4
-Le Département de la gestion du territoire est chargé de l'application
-du présent arrêté qui entre immédiatement en vigueur.
+Art. 4 1Le département est chargé de l'application du présent arrêté qui entre
+immédiatement en vigueur.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-6)
-
 2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
