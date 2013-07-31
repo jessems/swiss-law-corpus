@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "822.301"
-title: "Règlement fixant l'organisation et les attributions de la commission de gestion de la Caisse cantonale de compensation"
+title: "Règlement fixant l'organisation et les attributions de la commission de gestion de la Caisse cantonale de compensation --> 820.105"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/63864/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63866/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12202"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ août
 Règlement
 fixant l'organisation et les attributions de la commission
 de gestion de la Caisse cantonale de compensation
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'application de la loi fédérale sur l'assurance-vieillesse et survivants
@@ -34,9 +38,9 @@ compensation (ci-après: caisse).
 
 Composition
 
-Art. 2 1La commission de gestion se compose de dix à douze membres
+Art. 23) 1La commission de gestion se compose de dix à douze membres
 désignés par le Conseil d’Etat au début de chaque législature, sur proposition
-du Département de l'économie (ci-après: département).
+du Département de l'économie et de l'action sociale (ci-après: département).
 2
 
 Le Conseil d’Etat veille à ce que les principaux milieux intéressés soient
@@ -60,19 +64,27 @@ contribution aux frais d’administration et sur l’exécution de travaux en fa
 de tiers;
 c) s’informe périodiquement sur la marche des services et l’avancement du
 travail;
-d) conseille la direction de la caisse sur l’utilisation des fonds propres et sur
-l’acquisition des moyens techniques de gestion;
-e) donne un préavis au département en ce qui concerne la nomination du
-directeur;
-FO 2008 No 41
+
+o
+
+FO 2008 N 41
 1)
 RSN 820.10
 2)
 RSN 822.30
+3)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 822.301
+d) conseille la direction de la caisse sur l’utilisation des fonds propres et sur
+l’acquisition des moyens techniques de gestion;
+e) donne un préavis au département en ce qui concerne la nomination du
+directeur;
 f) entend sur demande le personnel ou ses représentants, se fait renseigner
 périodiquement sur la politique des ressources humaines, en particulier les
 nominations et les promotions;
@@ -138,28 +150,26 @@ Indemnisation
 Art. 11 1Les membres de la commission de gestion sont indemnisés
 conformément à l'arrêté concernant les indemnités de présence et de
 déplacement des membres des commissions administratives, consultatives,
-d'examens ou d'experts, du 26 décembre 19723).
+d'examens ou d'experts, du 26 décembre 19724).
 
 Financement
 
 Art. 12
+4)
+
+2
 
 1
 
 Le financement de la commission est assuré par la caisse.
 
+RSN 152.72
+
+822.301
 2
 
 Le financement de rapports d'experts au sens de l'article 10 doit être
 approuvé, pour chaque mandat, par la caisse.
-
-3)
-
-2
-
-RSN 152.72
-
-822.301
 Approbation
 fédérale
 
