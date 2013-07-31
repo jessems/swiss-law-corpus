@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.213"
 title: "Weisungen für geleitete Volksschulen"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/85595/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/85597/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17404"
 format: "pdf-layout"
 ---
@@ -141,9 +141,9 @@ Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen 
 
 <sup>2</sup> Die Schulen können eine externe Prozessbegleitung und –beratung auf eigene Kosten in Anspruch nehmen. Das Amt für Volksschulen und Sport führt eine Beraterliste.
 
-###### § 12 Zeitliche Ressourcen
+###### § 12[^8] Zeitliche Ressourcen
 
-<sup>1</sup> Für die allgemeinen Schulleitungsaufgaben sind 0.8 bis 1 Lektion Zeitressource pro Regelklasse einzusetzen. Die Pensen im sonderpädagogischen Bereich werden mitberücksichtigt: Ein 100-%-Pensum entspricht einer zusätzlichen Regelklasse.
+<sup>1</sup> Für die allgemeinen Schulleitungsaufgaben ist eine Lektion Zeitressource pro Regelklasse einzusetzen. Die Pensen im sonderpädagogischen Bereich werden mitberücksichtigt: Ein 100-%-Pensum entspricht einer zusätzlichen Regelklasse.
 
 <sup>2</sup> Für die jährlichen Mitarbeitergespräche und Unterrichtsbesuche werden zusätzlich pro Lehr- und Fachperson fünf Jahresarbeitsstunden (= 0.263 % eines Vollpensums) eingesetzt.
 
@@ -165,7 +165,7 @@ Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen 
 
 <sup>3</sup> Die Schulen haben eine Übergangsfrist bis Ende Schuljahr 2010/11, um alle Bestandteile der geleiteten Schule zu planen, zu erarbeiten und umzusetzen.
 
-###### § 15[^8] Projektvereinbarung
+###### § 15[^9] Projektvereinbarung
 
 <sup>1</sup> Die Schule regelt die Einführung der geleiteten Schule mit einer Projektvereinbarung, dabei sind die kantonalen Stellen beizuziehen.
 
@@ -175,21 +175,22 @@ Durch die Einrichtung einer Schulleitung und eines Qualitätsmanagements sollen 
 
 ###### § 16 Inkrafttreten
 
-<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^9]
+<sup>1</sup> Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.[^10]
 
-<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen für die Schulräte der Volksschulen vom 18. Februar 1976,[^10] die Weisungen für Pilotschulen des abgeschlossenen Projekts „Geleitete Volksschulen im Kanton Schwyz“ vom 4. Februar 2004[^11] und die Weisungen zur Einführung von Schulleitungen an der Volksschule vom 31. März 2004[^12] aufgehoben.
+<sup>2</sup> Mit ihrem Inkrafttreten werden die Weisungen für die Schulräte der Volksschulen vom 18. Februar 1976,[^11] die Weisungen für Pilotschulen des abgeschlossenen Projekts „Geleitete Volksschulen im Kanton Schwyz“ vom 4. Februar 2004[^12] und die Weisungen zur Einführung von Schulleitungen an der Volksschule vom 31. März 2004[^13] aufgehoben.
 
 <sup>3</sup> Die Weisungen werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-71 mit Änderung vom 2. Juli 2008 (GS 22-23e).
+[^1]: GS 21-71 mit Änderungen vom 2. Juli 2008 (GS 22-23e) und vom 4. Juli 2012 (GS 23-50).
 [^2]: SRSZ 611.210.
 [^3]: Abs. 3 in der Fassung vom 2. Juli 2008.
 [^4]: Abs. 2 in der Fassung vom 2. Juli 2008.
 [^5]: Abs. 4 in der Fassung vom 2. Juli 2008.
 [^6]: Abs. 4 in der Fassung vom 2. Juli 2008.
 [^7]: Abs. 1 und 2 In der Fassung vom 2. Juli 2008.
-[^8]: Abs. 3 in der Fassung vom 2. Juli 2008.
-[^9]: 1. August 2006 (Abl 2006 1125); Änderung vom 2. Juli 2008 ist am 1. Juli 2008 (Abl 2008 1512) in Kraft getreten.
-[^10]: GS 16-751.
-[^11]: Nicht in GS.
+[^8]: Abs. 1 (erster Satz) in der Fassung 4. Juli 2012.
+[^9]: Abs. 3 in der Fassung vom 2. Juli 2008.
+[^10]: 1. August 2006 (Abl 2006 1125); Änderungen vom 2. Juli 2008 sind am 1. Juli 2008 (Abl 2008 1512) und vom 4. Juli 2012 am 1. August 2013 (Abl 2012 1907) in Kraft getreten.
+[^11]: GS 16-751.
 [^12]: Nicht in GS.
+[^13]: Nicht in GS.
