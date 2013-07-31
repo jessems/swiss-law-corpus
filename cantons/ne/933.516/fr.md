@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.516"
 title: "Arrêté concernant la répartition de la part des bénéfices de la Loterie Romande en faveur du sport"
 lang: "fr"
-version: "2012-08-31"
-source: "https://www.lexfind.ch/tolv/64355/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64357/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12332"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ août
 Arrêté
 concernant la répartition de la part des bénéfices de la
 Loterie Romande en faveur du sport (ARLoS)
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les loteries et les paris professionnels, du 8 juin 19231);
@@ -58,9 +62,6 @@ Art. 2 1Les bénéfices ont pour but de soutenir les associations, clubs et
 sociétés sportives qui favorisent le développement sportif de la jeunesse et du
 sport populaire dans toute sa diversité, ainsi que les communes dans le cadre
 de leurs installations sportives.
-2
-
-Ils peuvent également être utilisés pour:
 o
 
 FO 2012 N 34
@@ -74,6 +75,10 @@ RSN 417.10
 1
 
 933.516
+2
+
+Ils peuvent également être utilisés pour:
+
 a) le financement des installations et du matériel sportifs;
 b) l'octroi de soutiens financiers ponctuels en faveur du soutien individuel pour
 sportive et sportif.
@@ -146,7 +151,6 @@ sportives et l'achat de matériel sportif;
 c) les soutiens financiers pour l'organisation de manifestations sportives;
 d) les garanties de déficit limitées pour l'organisation de compétitions sportives
 d'envergure qui se déroulent dans le canton;
-
 2
 
 933.516
@@ -268,9 +272,9 @@ Romande en faveur du sport
 Nomination et
 organisation
 
-Art. 20 1La commission et sa présidente ou son président sont nommés par
-le Conseil d'Etat, sur proposition de la cheffe ou du chef du Département de
-l'éducation, de la culture et des sports.
+Art. 204) 1La commission et sa présidente ou son président sont nommés par
+le Conseil d'Etat, sur proposition de la cheffe ou du chef du Département de la
+justice, de la sécurité et de la culture (ci-après: le département).
 2
 
 Les membres de la commission et son président ne peuvent pas siéger plus
@@ -279,14 +283,20 @@ de douze ans au sein de la commission.
 
 Le service cantonal des sports (ci-après: le service) peut assumer le
 secrétariat de la commission et sa comptabilité.
+4)
+
+4
+
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+
+933.516
 4
 
 La commission et son secrétariat règlent les modalités de leur collaboration et
 le mode de calcul de la rémunération du secrétariat par convention.
-
-4
-
-933.516
 5
 
 La commission est engagée valablement par la signature à deux de ses
@@ -343,6 +353,9 @@ concernant les indemnités de présence et de déplacement des membres des
 commissions administratives, consultatives, d'examens ou d'experts, du 26
 décembre 1972.
 
+5
+
+933.516
 CHAPITRE 5
 Alimentation et gestion
 Sortie des
@@ -351,9 +364,6 @@ comptes de l'Etat
 Art. 25 1Le fonds des sports (ci-après: le fonds) est sorti des comptes de
 l'Etat, valeur au 31 août 2012, dès l'entrée en vigueur du présent arrêté et sa
 gestion est confiée à la commission.
-5
-
-933.516
 2
 
 L'intégralité de la fortune du fonds est versée sur un compte bancaire ouvert
@@ -403,13 +413,19 @@ Un fonds de roulement correspondant à une année de don peut être admis.
 
 Abrogation
 
-Art. 31 Le règlement du fonds des sports, du 19 avril 20064), est abrogé.
+Art. 31 Le règlement du fonds des sports, du 19 avril 20065), est abrogé.
 
 Application
 
-Art. 32 Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté.
+Art. 32 Le département est chargé de l'application du présent arrêté.
 
+5)
+
+6
+
+FO 2006 N° 30
+
+933.516
 Entrée en vigueur
 
 Art. 33
@@ -423,8 +439,4 @@ Le présent arrêté entre en vigueur le 31 août 2012.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
-
-6
-
-FO 2006 N° 30
+7
