@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "951.2"
 title: "Arrêté d'exécution de l'arrêté fédéral urgent concernant l'octroi de contributions visant à encourager les investissements publics"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60577/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226303/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11465"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ avril
 1993
 
 Arrêté
-d'exécution de l'arrêté fédéral urgent
-concernant l'octroi de contributions
-visant à encourager les investissements publics
+d'exécution de l'arrêté fédéral urgent concernant l'octroi
+de contributions visant à encourager les investissements
+publics
 
 Etat au
-24 mai 2006
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 8 de l'arrêté fédéral urgent concernant l'octroi de contributions visant
@@ -30,10 +30,10 @@ vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale,
 sur la proposition du conseiller d'Etat, chef du département des Finances,
 arrête:
 
-Article premier3) 1Le Département de la justice, de la sécurité et des
-finances (ci-après: le département) est chargé de l'exécution de l'arrêté fédéral
-concernant l'octroi de contributions visant à encourager les investissements
-publics, du 19 mars 1993.
+Article premier3) 1Le Département des finances et de la santé (ci-après: le
+département) est chargé de l'exécution de l'arrêté fédéral concernant l'octroi de
+contributions visant à encourager les investissements publics, du 19 mars
+1993.
 2
 
 Le service des bâtiments (ci-après: le service) est désigné comme service
@@ -51,11 +51,10 @@ Art. 4 Le présent arrêté entre en vigueur immédiatement. Il sera publié dan
 la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
 FO 1993 No 32
-1)
-RS 951.54
-2)
-RSN 152.100
-3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+1) RS 951.54
+2) RSN 152.100
+3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 1
