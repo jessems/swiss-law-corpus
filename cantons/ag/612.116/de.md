@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.116"
 title: "Verordnung über die Liegenschaften des Kantons"
 lang: "de"
-version: "2006-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.116/versions/463/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.116/versions/1789/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1099"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Verordnung<br>über die Liegenschaften des Kantons
 
 (Liegenschaftsverordnung)
 
-Vom 17.08.2005 (Stand 01.01.2006)
+Vom 17.08.2005 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 27 Abs. 2 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^1] sowie §§ 11 Abs. 5 und 22 Abs. 2 des Dekretes über die Rechnungslegung und Vermögensverwaltung (DRV) vom 11. Januar 2005[^2]
+gestützt auf § 27 Abs. 2 des Gesetzes über die Organisation des Regierungsrates und der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985[^1] sowie die §§ 27 Abs. 4 und 37 Abs. 2 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (DAF) vom 5. Juni 2012[^2], \*
 
 beschliesst:
 
@@ -75,7 +75,7 @@ beschliesst:
 
 ###### § 7 Liegenschaften des Verwaltungsvermögens
 
-<sup>1</sup> Bei Liegenschaften des Verwaltungsvermögens entscheiden im Rahmen des bewilligten Globalbudgets beziehungsweise der bewilligten Jahrestranche des Globalkredits über Kauf, Verkauf, Tausch, Erwerb und Gewährung eines Baurechts sowie über die Errichtung von Grunddienstbarkeiten
+<sup>1</sup> Bei Liegenschaften des Verwaltungsvermögens entscheiden im Rahmen von beschlossenen Verpflichtungskrediten und beschlossenen Budgetmitteln über Kauf, Verkauf, Tausch, Erwerb und Gewährung eines Baurechts sowie über die Errichtung von Grunddienstbarkeiten \*
 
 - a) bei aus Mitteln der Strassenrechnung finanzierten Liegenschaften bis zum Betrag von 1 Mio. Franken das Departement Bau, Verkehr und Umwelt,
 - b) bei den übrigen Liegenschaften bis zum Betrag von 1 Mio. Franken das Departement Finanzen und Ressourcen mit Zustimmung des Bedürfnisdepartements,
@@ -183,15 +183,19 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 17.08.2005 | 01.01.2006 | Erlass | Erstfassung | 2005 S. 630 |
+| 05.12.2012 | 01.08.2013 | Ingress | geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | § 7 Abs. 1 | geändert | 2013/1-17 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.08.2005 | 01.01.2006 | Erstfassung | 2005 S. 630 |
+| Ingress | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 7 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 
 [^1]: SAR 153.100
-[^2]: SAR 612.110
+[^2]: SAR 612.310
 [^3]: SAR 331.200
 [^4]: SAR 331.211
 [^5]: SR 220
