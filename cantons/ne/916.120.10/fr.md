@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.10"
 title: "Arrêté relatif à la tenue du registre des vignes pour la gestion des droits de production"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/57935/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226269/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10963"
 format: "pdf"
 ---
@@ -19,13 +19,11 @@ relatif à la tenue du registre des vignes
 pour la gestion des droits de production
 
 Etat au
-er
-1 janvier 2011
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la viticulture, du 30 juin 19761);
-2)
-vu le règlement d'exécution de la loi sur la viticulture, du 6 janvier 1984 ;
+vu le règlement d'exécution de la loi sur la viticulture, du 6 janvier 19842);
 vu l'arrêté concernant les appellations des vins de Neuchâtel, du 31 mars
 19933);
 vu le préavis du comité interprofessionnel viti-vinicole;
@@ -60,21 +58,13 @@ Art. 36) Le service de l'agriculture tient à jour le registre des vignes et adr
 à chaque exploitant, dans le courant du mois de juillet, un document qui
 mentionne:
 – ses droits de production pour chaque cépage;
-o
-
-FO 1997 N 72
-1)
-RSN 916.120
-2)
-RSN 916.120.0
-3)
-RSN 916.120.1
-4)
-Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
-5)
-Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
-6)
-Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
+FO 1997 No 72
+1) RSN 916.120
+2) RSN 916.120.0
+3) RSN 916.120.1
+4) Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
+5) Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
+6) Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
 
 1
 
@@ -87,30 +77,27 @@ registre des vignes.
 2
 
 Après deux ans de jachère, une vigne perd son droit de production.
-8)
 
-Art. 5 Les décisions du service de l'agriculture peuvent faire l'objet d'un
-recours auprès du Département de l'économie, puis au Tribunal cantonal,
+Art. 58) Les décisions du service de l'agriculture peuvent faire l'objet d'un
+recours auprès du Département du développement territorial et de
+l'environnement (ci-après: le département), puis au Tribunal cantonal,
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-9)
-du 27 juin 1979 .
-10)
-
-Art. 6
-Le Département de l'économie est chargé de l'exécution du présent
-arrêté, qui entre immédiatement en vigueur, sera publié dans la Feuille
-officielle et inséré au Recueil de la législation neuchâteloise.
+du 27 juin 19799).
+Art. 6 Le département est chargé de l'exécution du présent arrêté, qui entre
+immédiatement en vigueur, sera publié dans la Feuille officielle et inséré au
+Recueil de la législation neuchâteloise.
 
 7)
-
-Teneur selon A du 27 septembre 2004 (FO 2004 N° 76)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39), R du 22 juin 2009 (FO 2009 N° 25) et A du
-er
-22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-9)
-RSN 152.130
-10)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 8)
 
+9)
+
 2
+
+Teneur selon A du 27 septembre 2004 (FO 2004 N° 76)
+Teneur selon R du 22 juin 2009 (FO 2009 N° 25) et A du 22 décembre 2010 (FO 2010 N°
+51) avec effet au 1er janvier 2011. Dans tout le texte, la désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+1er août 2013.
+RSN 152.130
