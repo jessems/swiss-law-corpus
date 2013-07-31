@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "921.101.2"
 title: "Arrêté concernant les crédits d'investissement octroyés par la Confédération en application de la loi fédérale sur les forêts"
 lang: "fr"
-version: "2008-11-12"
-source: "https://www.lexfind.ch/tolv/55654/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/225891/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10486"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ octroyés par la Confédération en application
 de la loi fédérale sur les forêts
 
 Etat au
-12 novembre 2008
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 40 et 41 de la loi fédérale sur les forêts, du 4 octobre 19911);
@@ -48,12 +48,12 @@ c) des entreprises forestières.
 
 Il n'existe cependant aucun droit direct à l'octroi de crédits d'investissement.
 
-Art. 3 Le Département de la gestion du territoire décide de l'octroi des crédits
-selon les principes énoncés aux articles 60 à 64 de l'ordonnance fédérale sur
-les forêts, du 30 novembre 19923). Il peut exiger des garanties.
-Art. 44) 1Le service de la faune, des forêts et de la nature examine les
-requêtes et les transmet au Département de la gestion du territoire avec son
-préavis.
+Art. 33) Le Département du développement territorial et de l'environnement
+(ci-après: le département) décide de l'octroi des crédits selon les principes
+énoncés aux articles 60 à 64 de l'ordonnance fédérale sur les forêts, du 30
+novembre 19924). Il peut exiger des garanties.
+Art. 45) 1Le service de la faune, des forêts et de la nature examine les
+requêtes et les transmet au département avec son préavis.
 2
 
 Il assure le suivi des crédits de la Confédération conformément aux directives
@@ -61,24 +61,23 @@ de la Direction fédérale des forêts et prépare les contrats avec les bénéf
 en fixant les garanties à fournir.
 
 FO 2000 No 33
-1)
-RS 921.0
-2)
-RS 921.01
-3)
-RS 921.01
-4)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+1) RS 921.0
+2) RS 921.01
+3) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
+4) RS 921.01
+5) Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 
 1
 
-921.101.2
+821.101.2
 Art. 5 Au cas où les crédits fédéraux ne permettent pas de satisfaire toutes
 les demandes, la préférence est donnée aux investissements qui produisent
 une amélioration importante et durable dans les structures forestières d'une
 région.
-Art. 6 Le Département de la gestion du territoire est chargé de l'exécution du
-présent arrêté qui entre en vigueur immédiatement, sera publié dans la Feuille
-officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 6 Le département est chargé de l'exécution du présent arrêté qui entre
+en vigueur immédiatement, sera publié dans la Feuille officielle et inséré au
+Recueil de la législation neuchâteloise.
 
 2
