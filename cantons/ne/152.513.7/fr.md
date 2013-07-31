@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.7"
 title: "Arrêté concernant le statut des enseignants porteurs d'un titre HES reconnu"
 lang: "fr"
-version: "2008-08-20"
-source: "https://www.lexfind.ch/tolv/55107/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55108/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10374"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant le statut des enseignants porteurs
 d'un titre HES reconnu
 
 Etat au
-20 août 2008
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 2 de la loi fédérale sur les hautes écoles spécialisées (LHES), du 6
@@ -54,7 +55,9 @@ Art. 2 Pour les détenteurs d'un titre HES, le titre pédagogique requis pour la
 nomination à un poste de directeur ou de membre du personnel enseignant,
 pour l'enseignement secondaire, degrés 1 et 2, est:
 – le diplôme délivré par la HEP-BEJUNE (+7 à +12);
-FO 2002 No 40
+o
+
+FO 2002 N 40
 1)
 RS 414.71
 2)
@@ -99,8 +102,8 @@ Le présent arrêté entre en vigueur à la rentrée scolaire d'août 2002.
 
 Son application ne peut donner droit à une quelconque rétroactivité.
 
-Art. 510) 1Le Département de l’éducation, de la culture et des sports est
-chargé de l'application du présent arrêté.
+Art. 510) 1Le Département de l’éducation et de la famille est chargé de
+l'application du présent arrêté.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -112,4 +115,7 @@ neuchâteloise.
 2
 
 Teneur selon A du 20 août 2008 (FO 2008 N° 40)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
