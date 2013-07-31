@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.125.91"
 title: "Arrêté fixant les tarifs de l'Office médico-pédagogique pour les assurés des caisses d'assurance-maladie reconnues"
 lang: "fr"
-version: "1992-01-15"
-source: "https://www.lexfind.ch/tolv/59368/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59370/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11235"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Arrêté
 fixant les tarifs de l'Office médico-pédagogique
 pour les assurés des caisses d'assurance-maladie
 reconnues
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 22quater, alinéa 5, de la loi fédérale sur l'assurance-maladie du 13
@@ -37,14 +41,19 @@ janvier 1992, est approuvé.
 Art. 2 Le présent arrêté abroge et remplace à cette date celui du 26
 novembre 19902) approuvant le tarif des prestations valable dès le 1er janvier
 1991.
-Art. 3 Le département de l'Intérieur est chargé de l'application du présent
-arrêté qui sera publié dans la Feuille officielle et inséré au Recueil de la
-législation neuchâteloise.
+Art. 33) Le Département des finances et de la santé est chargé de
+l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
+au Recueil de la législation neuchâteloise.
 
 RLN XVI 217
 1)
 RS 832.10
 2)
 RLN XV 264
+3)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
