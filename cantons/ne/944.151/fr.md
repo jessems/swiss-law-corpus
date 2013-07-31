@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "944.151"
 title: "Règlement d'application de la loi fédérale sur les armes, les accessoires d'armes et les munitions (LArm)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/57858/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10950"
 format: "pdf"
 ---
@@ -15,26 +15,23 @@ décembre
 1998
 
 Règlement d'application
-de la loi fédérale sur les armes,
-les accessoires d'armes et les munitions (LArm)
+de la loi fédérale sur les armes, les accessoires d'armes et
+les munitions (LArm)
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les armes, les accessoires d'armes et les munitions
-1)
-(LArm), du 20 juin 1997 ;
+(LArm), du 20 juin 19971);
 vu l'ordonnance sur les armes (OArm), du 21 septembre 19982);
 vu le règlement d'examen pour la patente de commerce d'armes, du 21
 septembre 19983);
 vu l'ordonnance sur les exigences minimales relatives aux locaux
-4)
-commerciaux servant au commerce d'armes, du 21 septembre 1998 ;
+commerciaux servant au commerce d'armes, du 21 septembre 19984);
 vu le règlement d'examen pour le permis de port d'armes, du 21 septembre
-5)
-1998 ;
+19985);
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
 22 mars 19836);
 sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
@@ -62,13 +59,9 @@ pour la patente de commerce d'armes et ceux compétents pour l'organisation
 des examens pour le permis de port d'armes.
 Département
 
-7)
-
-1
-
-Art. 2
-Le Département de la justice, de la sécurité et des finances (ciaprès: le département) est chargé de l'application du droit fédéral et cantonal
-en matière d'armes, d'accessoires d'armes et de munitions.
+Art. 27) 1Le Département de la justice, de la sécurité et de la culture (ci-après:
+le département) est chargé de l'application du droit fédéral et cantonal en
+matière d'armes, d'accessoires d'armes et de munitions.
 
 o
 
@@ -86,7 +79,10 @@ RS 514.544.3
 6)
 RSN 152.100
 7)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -147,22 +143,11 @@ Abrogation
 Art. 6 L'arrêté concernant les armes et munition, du 8 octobre 199010), est
 abrogé.
 
-Entrée en vigueur
-et publication
-
-Art. 7
-
 8)
 
-1
-
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010 N°
 er
-
-Le présent règlement entre en vigueur avec effet au 1 janvier 1999.
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
-er
-N° 51) avec effet au 1 janvier 2011
+51) avec effet au 1 janvier 2011
 9)
 RSN 152.130
 10)
@@ -171,6 +156,15 @@ RSN 944.151
 2
 
 944.151
+Entrée en vigueur
+et publication
+
+Art. 7
+
+1
+
+Le présent règlement entre en vigueur avec effet au 1er janvier 1999.
+
 2
 
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
