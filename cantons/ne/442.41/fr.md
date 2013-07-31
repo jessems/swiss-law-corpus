@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.41"
 title: "Loi concernant l'aide à la lecture publique et aux bibliothèques"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/54431/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54432/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10232"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ décembre
 1981
 
 Loi
-concernant l'aide à la lecture publique
-et aux bibliothèques
+concernant l'aide à la lecture publique et aux
+bibliothèques
 
 Etat au
-31 mai 2005
+er
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -42,7 +43,7 @@ Il reconnaît le rôle spécifique des bibliothèques des villes de Neuchâtel e
 La Chaux-de-Fonds dans la vie culturelle et scientifique du canton.
 3
 
-Il agit par le Département de l'éducation, de la culture et des sports.
+Il agit par le Département de la justice, de la sécurité et de la culture.
 
 CHAPITRE 2
 Lecture publique
@@ -70,6 +71,18 @@ financement dudit service.
 
 CHAPITRE 3
 Bibliothèques urbaines
+
+RLN VIII 221
+1)
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. La
+désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+
+1
+
+442.41
 Rôle spécifique
 
 Art. 4 1Les bibliothèques des villes de Neuchâtel et de La Chaux-de-Fonds,
@@ -79,13 +92,6 @@ conservent et mettent en valeur les archives intellectuelles du canton.
 
 Elles répondent aux besoins des établissements d'enseignement supérieur.
 
-RLN VIII 221
-1)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-
-1
-
-442.41
 3
 
 L'Etat crée à cet effet une commission cantonale, dont la composition et les
@@ -129,7 +135,7 @@ La présente loi est soumise au vote du peuple.
 Le Conseil d'Etat pourvoit, s'il y a lieu, à la promulgation et à l'exécution de la
 présente loi et fixe la date de son entrée en vigueur.
 
-Loi promulguée par le Conseil d'Etat le 22 mars 1982, avec effet au 1er janvier
+Loi promulguée par le Conseil d'Etat le 22 mars 1982, avec effet au 1 er janvier
 1983.
 
 2
