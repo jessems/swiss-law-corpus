@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "419.11"
 title: "Arrêté concernant l’implantation et la construction des bâtiments scolaires communaux et des installations sportives"
 lang: "fr"
-version: "2006-04-19"
-source: "https://www.lexfind.ch/tolv/53927/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53928/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10140"
 format: "pdf"
 ---
@@ -15,9 +15,12 @@ avril
 2006
 
 Arrêté
-concernant l’implantation et la construction
-des bâtiments scolaires communaux et
-des installations sportives
+concernant l’implantation et la construction des bâtiments
+scolaires communaux et des installations sportives
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’école enfantine, du 17 octobre 19831);
@@ -57,23 +60,29 @@ Procédure à suivre en matière d’implantation, construction et
 Section 1: Première phase, étude préliminaire
 Information
 
-Art. 3 Les autorités communales et scolaires qui entreprennent une étude
+Art. 34) Les autorités communales et scolaires qui entreprennent une étude
 préliminaire de besoins en matière de constructions scolaires ou d’installations
-de sport portant sur l’implantation, la construction, l’aménagement, l’extension,
-FO 2006 No 30
+o
+
+FO 2006 N 30
 1)
 RSN 401.1
 2)
 RSN 410.10
 3)
 RSN 417.10
+4)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 419.11
+de sport portant sur l’implantation, la construction, l’aménagement, l’extension,
 la transformation ou l’équipement de celles-ci en informent immédiatement le
-Département de l’éducation, de la culture et des sports (ci-après: le
-département).
+Département de l’éducation et de la famille (ci-après: le département).
 Prononcé du
 Conseil d’Etat
 
@@ -127,7 +136,7 @@ b) concours
 
 Art. 9 En cas de concours d’études ou de concours portant sur les études et
 la réalisation au sens de l’article 15 de la loi cantonale sur les marchés publics,
-du 23 mars 19994), le jury comprend au moins un membre de la commission.
+du 23 mars 19995), le jury comprend au moins un membre de la commission.
 
 3. Prononcé du
 département
@@ -146,7 +155,7 @@ Art. 11
 Le dossier du projet présenté au département contient:
 
 a) un descriptif des travaux;
-4)
+5)
 
 2
 
@@ -230,7 +239,7 @@ ou la réduction des subventions cantonales, le cas échéant l’obligation de
 restituer tout ou partie de celles-ci.
 2
 
-Les articles 30 et suivants de la loi sur les subventions, du 1er février 19995),
+Les articles 30 et suivants de la loi sur les subventions, du 1er février 19996),
 sont réservés.
 
 CHAPITRE 4
@@ -249,14 +258,14 @@ Art. 18
 
 Sont notamment représentés dans cette commission:
 
-a) le Département de l’éducation, de la culture et des sports;
-b) le Département de la justice, de la sécurité et des finances;
+a) le Département de l’éducation et de la famille;
+b) le Département des finances et de la santé;
 c) des personnes spécialement compétentes en matière de constructions
 scolaires et d’installations sportives.
 2
 
-Le secrétariat de la commission est assuré par le Département de l’éducation,
-de la culture et des sports.
+Le secrétariat de la commission est assuré par le département.
+
 Compétences
 
 Art. 19 1La commission a pour tâche d’examiner les projets relatifs à des
@@ -282,7 +291,7 @@ Abrogation
 
 Art. 20 1Le présent arrêté abroge l’arrêté concernant l’implantation et la
 construction des bâtiments scolaires communaux et des installations sportives,
-du 3 avril 19966).
+du 3 avril 19967).
 2
 
 Il s’applique, en principe avec effet rétroactif, aux projets de constructions qui
@@ -291,14 +300,14 @@ subventions.
 Entrée en vigueur
 et publication
 
-Art. 21 1Le Département de l’éducation, de la culture et des sports est chargé
-de l’application du présent arrêté qui entre en vigueur immédiatement.
+Art. 21 1Le département est chargé de l’application du présent arrêté qui
+entre en vigueur immédiatement.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-5)
 6)
+7)
 
 4
 
