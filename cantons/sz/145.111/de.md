@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "145.111"
 title: "Vollzugsverordnung zur Personal- und Besoldungsverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/83028/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/83030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16814"
 format: "pdf-layout"
 ---
@@ -699,112 +699,105 @@ Abs. 2 wird aufgehoben.
 
 Kaderlohnsystem[^13]
 
-Kader- Allgemeine Verwaltung Technik und Handwerk Erziehung und Soziales Gerichte, Justiz und
-
-| lohnklasse |  |  | Polizei |
-|---|---|---|---|
-| K11 Staatsschreiber |  |  | Kantons- und Verwal- |
-| Führungskraft I | Führungskraft I |  | tungsgerichtspräsident Führungskraft I |
-| K10 Führungskraft I | Führungskraft I |  | Führungskraft I |
-| K09 Führungskraft I | Führungskraft I |  | Gerichtspräsident Richter Führungskraft I |
-| K08 Führungskraft I | Führungskraft I |  | Richter Führungskraft I |
-| K07 Führungskraft I | Führungskraft I | Rektor | Führungskraft I |
-| Führungskraft II | Führungskraft II |  | Führungskraft II |
-| K06 Führungskraft II | Führungskraft II | Rektor | Führungskraft II |
-| K05 Führungskraft II | Führungskraft II | Rektor | Führungskraft II |
-| K04 Führungskraft II | Führungskraft II | Schulleitungsmitglieder | Führungskraft II |
-| Führungskraft III | Führungskraft III |  | Führungskraft III |
-| K03 Führungskraft III | Führungskraft III | Schulleitungsmitglieder | Führungskraft III |
-| K02 Führungskraft III | Führungskraft III |  | Führungskraft III |
-| K01 Führungskraft III | Führungskraft III |  | Führungskraft III |
-
-Allgemeines Lohnsystem[^14]
-
-Lohn- Allgemeine Verwaltung Technik und Handwerk Erziehung und Soziales Gerichte, Justiz und
-
-| klasse |  | Polizei |
+| Kader- Allgemeine Verwaltung | Technik und Handwerk | Bildung und Soziales Gerichte, Justiz und |
 |---|---|---|
+| lohnklasse |  | Polizei |
+| K11 Staatsschreiber |  | Kantons- und Verwal- |
+| Führungskraft I | Führungskraft I | tungsgerichtspräsident Führungskraft I |
+| K10 Führungskraft I | Führungskraft I | Führungskraft I |
+| K09 Führungskraft I | Führungskraft I | Gerichtspräsident Richter Führungskraft I |
+| K08 Führungskraft I | Führungskraft I | Rektor Richter Führungskraft I |
+| K07 Führungskraft I | Führungskraft I | Rektor Führungskraft I |
+| Führungskraft II | Führungskraft II | Führungskraft II |
+| K06 Führungskraft II | Führungskraft II | Rektor, Schulleitungsmit- Führungskraft II glieder |
+| K05 Führungskraft II | Führungskraft II | Rektor, Schulleitungsmit- Führungskraft II glieder |
+| K04 Führungskraft II | Führungskraft II | Schulleitungsmitglieder Führungskraft II |
+| Führungskraft III | Führungskraft III | Führungskraft III |
+| K03 Führungskraft III | Führungskraft III | Schulleitungsmitglieder Führungskraft III |
+| K02 Führungskraft III | Führungskraft III | Führungskraft III |
+| K01 Führungskraft III | Führungskraft III | Führungskraft III |
+| Allgemeines Lohnsystem[^14] |  |  |
+| Lohn- Allgemeine Verwaltung | Technik und Handwerk | Bildung und Soziales Gerichte, Justiz und |
+| klasse |  | Polizei |
 | 29 Wiss. Fachspezialist | Techn. Fachspezialist |  |
 | 28 Wiss. Fachspezialist | Techn. Fachspezialist |  |
 | 27 Wiss. Fachspezialist | Techn. Fachspezialist | Richter Leitender Staatsanwalt |
 | 26 Wiss. Fachspezialist | Techn. Fachspezialist | Richter Leitender Staatsanwalt |
-| 25 Wissenschaftlicher | Techn. Fachspezialist | Staatsanwalt |
+| 25 Wissenschaftlicher | Techn. Fachspezialist | Hochschuldozent Staatsanwalt |
 | Sachbearbeiter Chefrevisor |  |  |
-| 24 Chefrevisor | Techn. Spezialist | Staatsanwalt |
+| 24 Chefrevisor | Techn. Spezialist | Hochschuldozent Staatsanwalt |
 | Wissenschaftlicher | Wissenschaftlicher | Gerichtsschreiber |
 | Sachbearbeiter | Sachbearbeiter |  |
-| 23 Chefrevisor | Techn. Spezialist | Staatsanwalt |
+| 23 Chefrevisor | Techn. Spezialist | Hochschuldozent Staatsanwalt |
 | Wissenschaftlicher | Wissenschaftlicher | Gerichtsschreiber |
 | Sachbearbeiter | Sachbearbeiter |  |
 | 22 Wissenschaftlicher | Wissenschaftlicher | Mittelschullehrer Staatsanwalt |
 | Sachbearbeiter | Sachbearbeiter | Psychologe Gerichtsschreiber |
 | Revisor | Techn. Spezialist | Schulinspektor |
-| Verwalter |  |  |
+| Verwalter |  | Hochschuldozent |
 | 21 Wissenschaftlicher | Wissenschaftlicher | Mittelschullehrer |
 | Sachbearbeiter | Sachbearbeiter | Berufsschullehrer/Berater |
 | Revisor | Techn. Spezialist | Psychologe |
-| Verwalter |  | Schulinspektor Internatserzieher |
+| Verwalter |  | Schulinspektor Internatserzieher Hochschuldozent |
 | 20 Wissenschaftlicher | Wissenschaftlicher | Mittelschullehrer |
 | Sachbearbeiter | Sachbearbeiter | Berufsschullehrer/Berater |
 | Sachbearbeiter I | Techn. Sachbearbeiter I | Psychologe |
 | Revisor |  | Schulinspektor |
 | Verwalter |  | Internatserzieher |
-| Rechnungsführer I |  |  |
+| Rechnungsführer I |  | Hochschuldozent Lehrassistent |
 | 19 Sachbearbeiter I | Techn. Sachbearbeiter I Mittelschullehrer | Sachbearbeiter I |
 | Einschätzer I |  | Berufsschullehrer/Berater |
 | Verwalter |  | Schulinspektor |
-| Rechnungsführer I |  | Berufsberater |
+| Rechnungsführer I |  | Berufsberater Lehrassistent Wissenschaftlicher Mitarbeiter I |
 | 18 Ressortleiter | Ressortleiter | Mittelschullehrer Ressortleiter |
 | Sachbearbeiter I | Techn. Sachbearbeiter I | Berufsschullehrer/Berater Polizei-Sachbearbeiter I |
 | Einschätzer I | Chef Laborant | Berufsberater |
-| Rechnungsführer I |  | Therapeut |
+| Rechnungsführer I |  | Therapeut Lehrassistent Wissenschaftlicher Mitarbeiter I |
 | 17 Ressortleiter | Ressortleiter | Mittelschullehrer Ressortleiter |
 | Sachbearbeiter II | Techn. Sachbearbeiter II | Berufsschullehrer/Berater Polizei-Sachbearbeiter I |
 | Einschätzer I | Chef Laborant | Therapeut |
-| Rechnungsführer I | Meister Strassenmeister | Sozialarbeiter |
+| Rechnungsführer I | Meister Strassenmeister | Sozialarbeiter Lehrassistent Wissenschaftlicher Mitarbeiter I |
 | 16 Ressortleiter | Ressortleiter | Mittelschullehrer Ressortleiter |
 | Sachbearbeiter II | Techn. Sachbearbeiter II | Berufsschullehrer/Berater Polizei-Sachbearbeiter I |
 | Einschätzer II | Chef Laborant | Therapeut |
-| Rechnungsführer II | Meister Strassenmeister Revierförster | Sozialarbeiter |
+| Rechnungsführer II | Meister Strassenmeister Revierförster | Sozialarbeiter Wissenschaftlicher Mitarbeiter II |
 | 15 Ressortleiter | Ressortleiter | Berufsschullehrer/Berater Ressortleiter |
 | Sachbearbeiter II | Techn. Sachbearbeiter II | Therapeut Polizei-Sachbearbeiter I |
 | Einschätzer II | Laborant I | Sozialarbeiter |
-| Rechnungsführer II | Meister Spezialhandwerker Strassenmeister Revierförster Küchenchef |  |
-
-| 14 Ressortleiter | Ressortleiter Sozialarbeiter | Gruppenleiter |
-|---|---|---|
-| Sachbearbeiter III | Techn. Sachbearbeiter III Gesundheitsschwester | Polizei-Sachbearbeiter II |
-| Einschätzer II | Laborant I |  |
-| Rechnungsführer II | Spezialhandwerker Revierförster Küchenchef |  |
-| 13 Gruppenleiter | Gruppenleiter Sozialarbeiter | Gruppenleiter |
-| Sachbearbeiter III | Techn. Sachbearbeiter III Gesundheitsschwester | Polizei-Sachbearbeiter II |
-| Einschätzer II | Laborant I |  |
-| Rechnungsführer II | Spezialhandwerker Küchenchef |  |
-| 12 Gruppenleiter | Gruppenleiter | Gruppenleiter |
-| Sachbearbeiter III | Techn. Sachbearbeiter III | Polizei-Sachbearbeiter II |
+| Rechnungsführer II | Meister Spezialhandwerker Strassenmeister Revierförster Küchenchef | Wissenschaftlicher Mitarbeiter II |
+| 14 Ressortleiter | Ressortleiter | Sozialarbeiter Gruppenleiter |
+| Sachbearbeiter III |  | Techn. Sachbearbeiter III Gesundheitsschwester Polizei-Sachbearbeiter II |
+| Einschätzer II | Laborant I | Wissenschaftlicher |
+| Rechnungsführer II | Spezialhandwerker Revierförster Küchenchef | Mitarbeiter II |
+| 13 Gruppenleiter | Gruppenleiter | Sozialarbeiter Gruppenleiter |
+| Sachbearbeiter III |  | Techn. Sachbearbeiter III Gesundheitsschwester Polizei-Sachbearbeiter II |
+| Einschätzer II | Laborant I | Wissenschaftlicher |
+| Rechnungsführer II | Spezialhandwerker Küchenchef | Mitarbeiter II |
+| 12 Gruppenleiter | Gruppenleiter | Wissenschaftlicher Gruppenleiter |
+| Sachbearbeiter III | Techn. Sachbearbeiter III Mitarbeiter III | Polizei-Sachbearbeiter II |
 | Einschätzungs-Assistent | Laborant II |  |
 | Rechnungsführer- | Handwerker |  |
 | Assistent | Strassenunterhalts-Vorarbeiter Forstwart Küchenchef Hauswirtschaftl. Betriebsleiter Haus-/Anlagewart |  |
 
-| 11 Gruppenleiter | Gruppenleiter | Gruppenleiter |
+| 11 Gruppenleiter | Gruppenleiter | Wissenschaftlicher | Gruppenleiter |
+|---|---|---|---|
+| Verwaltungsangestellter | Techn. Angestellter | Mitarbeiter III | Polizei-Sachbearbeiter II |
+| Einschätzungs-Assistent | Laborant II |  |  |
+| Rechnungsführer- | Handwerker |  |  |
+| Assistent | Strassenunterhalts-Vorarbeiter Strassenunterhalts-Angestellter Forstwart Hauswirtschaftl. Betriebsleiter Haus-/Anlagewart |  |  |
+
+| 10 Gruppenleiter | Gruppenleiter | Wissenschaftlicher | Polizei-Anwärter |
+|---|---|---|---|
+| Verwaltungsangestellter | Techn. Angestellter | Mitarbeiter III |  |
+| Einschätzungs-Assistent | Laborant II |  |  |
+| Rechnungsführer- | Handwerker |  |  |
+| Assistent | Strassenunterhalts-Vorarbeiter Strassenunterhalts-Angestellter Forstwart Wildhüter Hauswirtschaftl. Betriebsleiter Haus-/Anlagewart Equipenchef |  |  |
+
+| 9 Verwaltungsangestellter | Techn. Angestellter | Wissenschaftlicher |
 |---|---|---|
-| Verwaltungsangestellter | Techn. Angestellter | Polizei-Sachbearbeiter II |
-| Einschätzungs-Assistent | Laborant II |  |
-| Rechnungsführer- | Handwerker |  |
-| Assistent | Strassenunterhalts-Vorarbeiter Strassenunterhalts-Angestellter Forstwart Hauswirtschaftl. Betriebsleiter Haus-/Anlagewart |  |
-
-| 10 Gruppenleiter | Gruppenleiter | Polizei-Anwärter |
-|---|---|---|
-| Verwaltungsangestellter | Techn. Angestellter |  |
-| Einschätzungs-Assistent | Laborant II |  |
-| Rechnungsführer- | Handwerker |  |
-| Assistent | Strassenunterhalts-Vorarbeiter Strassenunterhalts-Angestellter Forstwart Wildhüter Hauswirtschaftl. Betriebsleiter Haus-/Anlagewart Equipenchef |  |
-
-9 Verwaltungsangestellter Techn. Angestellter Einschätzungs-Assistent Betriebsangestellter
-
-| Rechnungsführer- | Strassenunterhalts- |
-|---|---|
-| Assistent | Angestellter Wildhüter Forst-/Landwirtschaftl. Angestellter Haus-/Anlagewart Equipenchef |
+| Einschätzungs-Assistent | Betriebsangestellter | Mitarbeiter III |
+| Rechnungsführer- | Strassenunterhalts- |  |
+| Assistent | Angestellter Wildhüter Forst-/Landwirtschaftl. Angestellter Haus-/Anlagewart Equipenchef |  |
 
 8 Verwaltungsangestellter Techn. Angestellter Betriebsangestellter Strassenunterhalts-Angestellter Wildhüter Forst-/Landwirtschaftl.
 
@@ -831,7 +824,7 @@ Angestellter Equipenchef Hauswirtschaftl. Angestellter
 | 1 Bürohilfe | Techn. Gehilfe Betriebsgehilfe Baugehilfe Forst-/Landwirtschaftl. Gehilfe Hauswirtschaftl. Gehilfe |
 |---|---|
 
-[^1]: GS 21-155 mit Änderungen vom 19. Februar 2008 (GS 22-1), vom 26. Mai 2010 (GS 22-104) und vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69d).
+[^1]: GS 21-155 mit Änderungen vom 19. Februar 2008 (GS 22-1), vom 26. Mai 2010 (GS 22-104), vom 22. August 2012 (Personalreglement der Pädagogischen Hochschule Schwyz, GS 23-53a) und vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69d).
 [^2]: SRSZ 145.110.
 [^3]: SR 832.20.
 [^4]: Bst. g in der Fassung vom 26. März 2013.
@@ -842,6 +835,6 @@ Angestellter Equipenchef Hauswirtschaftl. Angestellter
 [^9]: SRSZ 622.110.
 [^10]: SRSZ 614.211; GS 21-76.
 [^11]: SRSZ 582.312; GS 19-270.
-[^12]: Abl 2007 2387. Änderungen vom 19. Februar 2008 sind am 1. Januar 2008, vom 26. Mai 2010 am 1. Januar 2011 (Abl 2010 1222) und vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812) in Kraft getreten.
-[^13]: Fassung vom 26. Mai 2010.
-[^14]: Fassung vom 26. Mai 2010.
+[^12]: Abl 2007 2387. Änderungen vom 19. Februar 2008 sind am 1. Januar 2008, vom 26. Mai 2010 am 1. Januar 2011 (Abl 2010 1222), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812) und vom 22. August 2012 am 1. August 2013 (Abl 2012 2123) in Kraft getreten.
+[^13]: Fassung vom 26. März 2013.
+[^14]: Fassung vom 26. März 2013.
