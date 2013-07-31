@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.05"
 title: "Arrêté concernant le tarif des émoluments perçus par le service de l'énergie et de l'environnement en matière de protection de l'environnement"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/55606/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55607/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10479"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ novembre
 1994
 
 Arrêté
-concernant le tarif des émoluments perçus par
-le service de l'énergie et de l'environnement en matière de
-protection de l'environnement1)
+concernant le tarif des émoluments perçus par le service
+de l'énergie et de l'environnement en matière de protection
+de l'environnement1)
 
 Etat au
 er
-1 mars 2010
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 2 et 48 de la loi fédérale sur la protection de l'environnement, du
@@ -29,8 +29,7 @@ vu les articles 2 et 48 de la loi fédérale sur la protection de l'environnemen
 vu les articles 45 et 54 de la loi fédérale sur la protection des eaux, du 24
 janvier 19913);
 vu l'article 14 de la loi cantonale sur la protection des eaux, du 15 octobre
-4)
-1984 ;
+19844);
 vu l'article 32 de la loi cantonale concernant le traitement des déchets, du 13
 octobre 19865);
 vu l'article 2 de la loi cantonale concernant les émoluments, du 10 novembre
@@ -50,9 +49,9 @@ présent règlement.
 
 Débiteur
 
-Art. 28) L'émolument est dû par la personne physique ou morale qui
-demande ou provoque une prestation du SENE, le cas échéant et
-subsidiairement, par la commune concernée.
+Art. 28) L'émolument est dû par la personne physique ou morale qui demande
+ou provoque une prestation du SENE, le cas échéant et subsidiairement, par la
+commune concernée.
 
 Exonération ou
 réduction
@@ -175,9 +174,7 @@ c) Autres
 Emoluments
 forfaitaires
 
-13)
-
-Art. 11
+Art. 1113)
 
 par page
 par page
@@ -241,7 +238,7 @@ véhicules immatriculés hors canton .................
 d) la prise en charge de véhicules abandonnés
 devant une place de dépôt officielle en dehors
 des heures d'ouverture:
-– véhicule immatriculé dans la canton: ..........
+– véhicule immatriculé dans la canton: ...........
 – véhicule immatriculé hors canton: ...............
 2
 
@@ -257,14 +254,20 @@ la protection de l'environnement, du 18 septembre 198514), est abrogé.
 
 Entrée en vigueur
 
-Art. 13 Le Département de la gestion du territoire est chargé de l'application
-du présent arrêté qui entre en vigueur immédiatement. Il sera publié dans la
-Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 1315) Le Département du développement territorial et de l'environnement
+est chargé de l'application du présent arrêté qui entre en vigueur
+immédiatement. Il sera publié dans la Feuille officielle et inséré au Recueil de
+la législation neuchâteloise.
 
 13)
-14)
 
 Teneur selon A du 20 avril 2005 (FO 2005 N° 31)
 RLN XI 210
+15)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+14)
 
 3
