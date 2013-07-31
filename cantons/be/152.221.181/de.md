@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "de"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/126845/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/126862/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -283,7 +283,11 @@ führt die Erziehungsberatung, [Fassung vom 5. 3. 2008]
 
 f
 
-beaufsichtigt den gymnasialen Unterricht im 9. Schuljahr.
+beaufsichtigt den gymnasialen Unterricht im 9. Schuljahr,
+
+g
+
+führt die Patientenschule im Inselspital. [Eingefügt am 10. 1. 2013]
 
 2 Es betreut die Leistungsvereinbarung mit der kantonalen Schule französischer Sprache. [Fassung vom 28. 5. 2008]
 3 Das Schulinspektorat und die Erziehungsberatung sind regional organisiert. [Eingefügt am 28. 5. 2008]
@@ -456,12 +460,14 @@ Folgende Erlasse werden geändert:
 153.011.1]
 
 3. Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung (Gebührenverordnung, GebV) [BSG 154.21]
-4. Verordnung vom 6. Juli 1988 über die Förderung der Schul- und der Gemeindebibliotheken [BSG 421.224]
 
-5. Verordnung vom 29. Juni 1994 über die Organisation der kantonalen französischsprachigen Schule in Bern [ [Aufgehoben du
-28. 5. 2008, BSG 432.211.1]]
+4. Verordnung vom 6. Juli 1988 über die Förderung der Schul- und der Gemeindebibliotheken [Aufgehoben durch Kantonale Kultu
+11. 2013, BSG 423.411.1]
 
-6. Schulgeldverordnung vom 23. Mai 2001 (SGV) [ [Aufgehoben durch Schulgeldverordnung vom 25. 6. 2008, BSG 430.171.1]
+5. Verordnung vom 29. Juni 1994 über die Organisation der kantonalen französischsprachigen Schule in Bern [Aufgehoben, jetz
+1. 2013; BSG 432.211.1]
+
+6. Schulgeldverordnung vom 23. Mai 2001 (SGV) [Aufgehoben, jetzt Volksschulverordnung vom 10. 1. 2013; BSG 432.211.1]
 
 7. Verordnung vom 16. September 1992 über die Ausbildung, Prüfung und Diplomierung von Handelslehrerinnen und Handelsle
 politicarum) [Aufgehoben durch V vom 13. 4. 2005 über die deutschsprachige Pädagogische Hochschule, BSG 436.911]
@@ -479,11 +485,10 @@ Lehrkräfte, BSG 430.251.0; BAG 05-61]
 11. Verordnung vom 7. Januar 1976 über die Kommissionen und die Zentralstelle für die Lehrerinnen- und Lehrerfortbildung
 2005 über die deutschsprachige Pädagogische Hochschule, BSG 436.911]
 
-12. Kindergartenverordnung vom 30. Januar 1985 (KGV) [BSG 432.111]
-13. Volksschulverordnung vom 4. August 1993 (VSV) [Aufgehoben durch Volksschulverordnung vom 28. 5. 2008, BSG 432.211.1]
+12. Kindergartenverordnung vom 30. Januar 1985 (KGV) [Aufgehoben durch Volksschulverordnung vom 10. 1. 2013, BSG 432.211.1
+13. Volksschulverordnung vom 4. August 1993 (VSV) [Aufgehoben, jetzt Volksschulverordnung vom 10. 1. 2013; BSG 432.211.1]
 
 14. Maturitätsschulverordnung vom 27. November 1996 (MaSV) [Aufgehoben durch Mittelschulverordnung vom 7. 11. 2007, BSG 43
-
 15. Diplommittelschulverordnung vom 19. September 1990 [Aufgehoben; jetzt Mittelschulverordnung vom 7. 11. 2007, BSG 433.121]
 
 16. Verordnung vom 19. August 1992 über die Förderung der Erwachsenenbildung (EFV) [Aufgehoben durch V vom 9. 11. 2005 üb
@@ -569,3 +574,5 @@ BAG 08–122, in Kraft am 1. 1. 2009
 über die Anstellung der Lehrkräfte, BAG 10–27 (II.), in Kraft am 1. 8. 2010
 25.5.2011 V
 BAG 11–53, in Kraft am 1. 6. 2011
+10.1.2013 V
+Volksschulverordnung, BAG 13–9 (Art. 38), in Kraft am 1. 8. 2013
