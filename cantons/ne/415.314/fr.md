@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "415.314"
 title: "Arrêté concernant la formation des enseignants d'information-communication et administration (ICA)"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/60546/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60547/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11456"
 format: "pdf"
 ---
@@ -17,13 +17,13 @@ août
 Arrêté
 concernant la formation des enseignants d'informationcommunication et administration (ICA)1)
 
-Etat en
-août 2011
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'enseignement secondaire supérieur, du 19 décembre 19842);
-3)
-vu la loi sur la formation professionnelle, du 23 juin 1981 ;
+vu la loi sur la formation professionnelle, du 23 juin 19813);
 vu la loi sur la formation du personnel enseignant, du 18 décembre 19854);
 sur la proposition du conseiller d'Etat, chef du Département de l'instruction
 publique et des affaires culturelles,
@@ -41,21 +41,14 @@ l'Institut fédéral des hautes études en formation professionnelle (IFFP).
 Cette formation débouche sur l'obtention du diplôme d'enseignant ou
 d'enseignante de la formation professionnelle reconnu par l'Office fédéral de la
 formation professionnelle et de la technologie.
-6)
-
-Art. 2
-
-Les voies de formation possibles sont:
-
+Art. 26) Les voies de formation possibles sont:
 1. Formation préalable
 a) avoir une expérience professionnelle d'au minimum deux années dans le
 domaine;
 b) et avoir:
 - soit une maturité professionnelle commerciale et un brevet fédéral
 d'assistant ou d'assistante de direction;
-- soit une maturité académique (règlement sur la reconnaissance des
-certificats de maturité gymnasiale) et le certificat cantonal d'assistant ou
-d'assistante en gestion;
+
 1)
 
 Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
@@ -73,15 +66,21 @@ Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année
 2011-2012
 6)
 Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
-2011-2012
+2011-2012. La désignation du département a été adaptée en application de l'article 12 de l'A
+fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26
+er
+juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 415.314
+- soit une maturité académique (règlement sur la reconnaissance des
+certificats de maturité gymnasiale) et le certificat cantonal d'assistant ou
+d'assistante en gestion;
 - soit un bachelor HES en économie;
 - soit toute autre formation professionnelle reconnue équivalente dans le
-domaine par le Département de l'éducation, de la culture et des sports
-(ci-après: le département).
+domaine par le Département de l'éducation et de la famille (ci-après: le
+département).
 2. Qualification professionnelle spécialisée
 a) le certificat JOB ict User Certificate U-CH (troisième niveau);
 b) toute formation professionnelle reconnue équivalente dans le domaine par
@@ -105,9 +104,7 @@ répartis de la façon suivante:
 
 Seuls sont subventionnés les frais de formation des maîtres dont l'inscription
 aura été acceptée par le département, sur proposition des écoles concernées.
-9)
-
-Art. 6 La classe de traitement des candidats ayant obtenu le diplôme
+Art. 69) La classe de traitement des candidats ayant obtenu le diplôme
 d'enseignant ou d'enseignante de la formation professionnelle de l'IFFP est
 définie conformément à la législation cantonale en vigueur.
 Art. 710) 1Les enseignants nommés, habilités à former jusqu'à ce jour, restent
@@ -126,14 +123,11 @@ Le département est chargé de l'application du présent arrêté.
 
 Le présent arrêté est publié dans la Feuille officielle et inséré au Recueil de la
 législation neuchâteloise.
-3
-
-Il entre en vigueur immédiatement.
-
 7)
 
 Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
 2011-2012
+8)
 er
 Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 janvier 2005
 9)
@@ -142,6 +136,12 @@ Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année
 10)
 Teneur selon A du 15 juin 2011 (FO 2011 N° 24) avec effet au début de l'année scolaire
 2011-2012
-8)
 
 2
+
+415.314
+3
+
+Il entre en vigueur immédiatement.
+
+3
