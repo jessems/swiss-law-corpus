@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.101.01"
 title: "Règlement général d'organisation de l'Université"
 lang: "fr"
-version: "2005-10-01"
-source: "https://www.lexfind.ch/tolv/57836/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57838/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10946"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ octobre
 Règlement
 général d'organisation de l'Université (RGOU)
 
+Etat au
+er
+1 août 2013
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'Université (LU), du 5 novembre 20021);
 sur la proposition de la conseillère d'Etat, cheffe du Département de
@@ -27,8 +31,8 @@ TITRE PREMIER
 Dispositions générales
 Objet
 
-Article premier 1En application de la loi sur l'Université (LU), du 5 novembre
-2002, le présent règlement a pour objet de fixer les règles générales
+Article premier2) 1En application de la loi sur l'Université (LU), du 5
+novembre 2002, le présent règlement a pour objet de fixer les règles générales
 applicables à l'organisation et au fonctionnement de l'Université qui relèvent de
 la compétence du Conseil d'Etat.
 2
@@ -38,8 +42,7 @@ Il règle en particulier:
 a) l'organisation et le fonctionnement des différentes autorités centrales de
 l'Université au sens des articles 15 et suivants LU, ainsi que les relations de
 ces autorités entre elles, d'une part, et avec les autorités cantonales de
-surveillance, notamment le Département de l'éducation, de la culture et des
-sports (ci-après: le département), d'autre part;
+surveillance, notamment le Département de l'éducation et de la famille (ciaprès: le département), d'autre part;
 b) l'organisation et le fonctionnement des facultés, ainsi que leurs relations
 avec les autorités centrales de l'Université.
 3
@@ -62,18 +65,26 @@ requise par la LU ou le présent règlement (art. 4 et 82 LU).
 En règle générale, les règlements internes de l'Université relèvent de la
 compétence des organes habilités à cet effet par la LU ou par le présent
 règlement.
+
+o
+
+FO 2005 N 80
+1)
+RSN 416.10
+2)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+
+1
+
+416.101.01
 4
 
 A défaut de règle relative à la compétence d'adopter un règlement déterminé,
 il appartient à la rectrice ou au recteur d'en décider, en vertu de sa
 compétence subsidiaire générale (art. 21, al. 3 in fine, LU).
-FO 2005 No 80
-1)
-RSN 416.10
-
-1
-
-416.101.01
 Participation et
 consultation
 
@@ -144,6 +155,9 @@ ses membres au moins sont présents.
 
 Il prend ses décisions à la majorité des voix des membres présents.
 
+2
+
+416.101.01
 5
 
 Conformément à l'article 16, alinéa 3, LU, la voix de la rectrice ou du recteur
@@ -152,9 +166,6 @@ est prépondérante en cas d'égalité.
 
 Les décisions prises par le rectorat font l'objet d'un procès-verbal de décision.
 
-2
-
-416.101.01
 Publicité et devoir
 de réserve
 
@@ -221,12 +232,12 @@ g) la réglementation en matière disciplinaire applicable au corps professoral,
 aux collaborateurs et collaboratrices de l'enseignement et de la recherche,
 ainsi qu'aux étudiants et étudiantes;
 h) les fonds de tiers;
-i) la politique d'information de l'Université à l'égard de l'extérieur, en particulier
-des médias.
 
 3
 
 416.101.01
+i) la politique d'information de l'Université à l'égard de l'extérieur, en particulier
+des médias.
 Relations de la
 rectrice ou du
 recteur et du
@@ -294,14 +305,14 @@ le président du Conseil, en particulier s'agissant:
 a) de la préparation et de l'établissement de l'ordre du jour du Conseil;
 b) de l'examen de toute question qui relève de la compétence du Conseil et de
 toute question que la présidente ou le président du Conseil lui soumet.
-5
-
-Pour le reste, le Conseil définit lui-même les compétences et les règles de
-fonctionnement du bureau.
 
 4
 
 416.101.01
+5
+
+Pour le reste, le Conseil définit lui-même les compétences et les règles de
+fonctionnement du bureau.
 Commission de
 sélection de la
 rectrice ou du
@@ -379,15 +390,15 @@ soient équitablement représentées.
 
 Il en définit les compétences et les règles de fonctionnement.
 
+5
+
+416.101.01
 Secrétariat
 
 Art. 19 Le rectorat met à disposition du Conseil les moyens nécessaires à
 son secrétariat.
-
-5
-
-416.101.01
 C. Fonctionnement
+
 Séances
 a) convocation et
 ordre du jour
@@ -403,7 +414,6 @@ extraordinaire, si la rectrice ou le recteur le demande.
 
 Une séance extraordinaire est également convoquée sur demande écrite de
 quatre membres du Conseil au moins.
-
 4
 
 Sauf cas d'urgence, la convocation est adressée aux membres du Conseil au
@@ -475,18 +485,17 @@ de cette dernière et de l'extérieur.
 Section 3: Compétences et relations avec les autres autorités
 Compétences
 
+6
+
 Art. 23 Les compétences du Conseil sont fixées par l'article 28 LU.
 
+416.101.01
 Politique générale
 de l’Université
 
 Art. 24 1Le Conseil se prononce sur la politique générale de l’Université au
 sens de l’article 28, alinéa 1, lettre e, LU, lors de l'examen des documents
 suivants:
-
-6
-
-416.101.01
 a) le rapport annuel d'activité au Conseil d'Etat dans lequel le rectorat expose
 la politique générale qu'il mène dans les domaines visés par l'article 17,
 alinéa 1, LU;
@@ -523,7 +532,6 @@ bureau
 
 Le Sénat peut se doter d'une vice-présidente ou d'un vice-président,
 ainsi que d'un bureau, chargés d'assister la présidente ou le président.
-
 2
 
 Le cas échéant, le bureau est composé, en sus de la présidente ou du
@@ -590,8 +598,7 @@ Une adjonction ultérieure à l'ordre du jour ou une modification de celui-ci ne
 sont possibles qu'en séance, avec l'assentiment de l'unanimité des membres
 présents.
 b) participation de Art. 31
-la rectrice ou du
-Sénat.
+la rectrice ou du Sénat.
 recteur
 
 1
@@ -881,6 +888,7 @@ nécessitées par la procédure simplifiée à sa commission de sélection (art.
 11
 
 416.101.01
+
 B. Procédure de nomination et de reconduction du mandat des autres
 membres du rectorat
 Nomination des
@@ -964,8 +972,7 @@ D. Rapport d'activité du rectorat et suivi de la réalisation du mandat
 d'objectifs
 Exécution du
 Art. 52 1Conformément à l'article 17, alinéa 3, LU, le rectorat est responsable
-mandat d'objectifs
-de l'exécution du mandat d'objectifs passé avec le Conseil d'Etat.
+mandat d'objectifs de l'exécution du mandat d'objectifs passé avec le Conseil d'Etat.
 et rapport d'activité
 2
 
@@ -1226,10 +1233,7 @@ sous l’empire de l’ancienne loi.
 
 Abrogation du droit Art. 68 1Le présent règlement abroge les titres II (art. 29 et 30) et III (art. 31 à
 en vigueur
-34) du règlement général de l'Université (RGU), du 10 septembre 19972)
-
-.
-
+34) du règlement général de l'Université (RGU), du 10 septembre 19973).
 2
 
 Dans la mesure où il n'est pas rendu caduc par le présent règlement, le titre
@@ -1249,7 +1253,7 @@ Art. 69 1Le présent règlement entre en vigueur avec effet rétroactif au
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2)
+3)
 
 16
 
