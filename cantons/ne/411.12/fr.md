@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.12"
 title: "Arrêté de ratification des trois règlements internes des lycées cantonaux"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60879/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60883/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11520"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ avril
 1999
 
 Arrêté
-de ratification des trois règlements internes
-des lycées cantonaux
+de ratification des trois règlements internes des lycées
+cantonaux
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’enseignement secondaire supérieur, du 19 décembre 19841);
@@ -28,7 +29,7 @@ secondaire et prévoyant l’institution des lycées cantonaux à la rentrée d�
 1999;
 vu le règlement des enseignants, du 3 juillet 19962);
 vu le règlement général des lycées cantonaux, du 13 mai 19973);
-vu la séance de la commission du Lycée Denis-de-Rougemeont, du 27 octobre
+vu la séance de la commission du Lycée Denis-de-Rougemont, du 27 octobre
 1997, de la commission du Lycée Blaise-Cendrars, du 28 octobre 1997, et de
 la commission du Lycée Jean-Piaget, du 13 novembre 1997;
 vu la séance de la commission cantonale des lycées, du 17 février 1999;
@@ -42,14 +43,16 @@ Art. 2 Les trois règlements internes susmentionnés font partie du présent
 arrêté et lui sont annexés.
 Art. 3 Les trois règlements internes entrent en vigueur au début de l’année
 scolaire 1999–2000.
-Art. 44) 1Le Département de l’éducation, de la culture et des sports est chargé
-de l’application du présent arrêté.
+Art. 44) 1Le Département de l’éducation et de la famille est chargé de
+l’application du présent arrêté.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 1999 No 34
+o
+
+FO 1999 N 34
 1)
 RSN 410.131
 2)
@@ -57,6 +60,9 @@ FO 1996 N° 50; actuellement R du 21 décembre 2005 (RSN 152.513)
 3)
 RSN 411.11
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
