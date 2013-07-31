@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.125.12"
 title: "Arrêté approuvant l'accord tarifaire entre la Fédération neuchâteloise des assureurs-maladie (FNAM) et l'Association neuchâteloise des chiropraticiens (ANC), fixant la valeur du point pour les prestations chiropratiques"
 lang: "fr"
-version: "1998-09-02"
-source: "https://www.lexfind.ch/tolv/58956/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58958/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11162"
 format: "pdf"
 ---
@@ -21,6 +21,10 @@ la Fédération neuchâteloise des assureurs-maladie
 (ANC),
 fixant la valeur du point pour les prestations
 chiropratiques
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 46 de la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars
@@ -39,17 +43,24 @@ Article premier L'accord tarifaire conclu entre la Fédération neuchâteloise
 des assureurs-maladie et l'Association neuchâteloise des chiropraticiens
 (ANC), intitulé avenant à la convention conclue entre le Concordat des
 assureurs-maladie suisses et l'Association suisse des chiropraticiens, fixant la
-valeur du point à 4 fr.25 dès le 1er janvier 1998, est approuvé.
+valeur du point à 4 francs et 25 centimes dès le 1er janvier 1998, est approuvé.
 Art. 2 Cet accord tarifaire annule et remplace l'accord précédent approuvé
 par l'arrêté du Conseil d'Etat, du 18 mai 19872).
-Art. 3 Le Département de la justice, de la santé et de la sécurité est chargé
-de l'application du présent arrêté qui sera publié dans la Feuille officielle et
-inséré au Recueil de la législation neuchâteloise.
+Art. 33) Le Département des finances et de la santé est chargé de
+l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
+au Recueil de la législation neuchâteloise.
 
-FO 1998 No 68
+o
+
+FO 1998 N 68
 1)
 RS 832.10
 2)
 RLN XII 363
+3)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
