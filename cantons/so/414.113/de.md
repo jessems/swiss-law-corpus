@@ -3,20 +3,20 @@ jurisdiction: "SO"
 number: "414.113"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/79324/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/79325/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15979"
 format: "pdf"
 ---
 
 414.113
 Mittelschulverordnung*
-Vom 10. Dezember 2001 (Stand 1. August 2012)
+Vom 10. Dezember 2001 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf die §§ 3 und 29 Absatz 2 des Gesetzes über die Kantonsschule
 Solothurn vom 29. August 1909 1), § 3 des Gesetzes über die Kantonsschule
-Olten vom 26. Mai 1963 2) und § 14 des Gesetzes über die Organisation des
+Olten vom 26. Mai 19632) und § 14 des Gesetzes über die Organisation des
 Regierungsrates und der Verwaltung (Regierungs- und Verwaltungsorganisationsgesetz RVOG) vom 7. Februar 19993)
 beschliesst:
 
@@ -27,19 +27,18 @@ Organe
 Die Mittelschulen in Solothurn und Olten (Kantonsschule Solothurn beziehungsweise Kantonsschule Olten) bilden je eine selbständige Schule mit
 eigener Leitungsstruktur.
 2
-Mit der Leitung werden in jeder Schule beauftragt:
+Mit der Leitung werden beauftragt:*
 a)*
-das Rektorat;
-b)
-die Schulleitung;
+die Rektorate;
+b)* die Schulleitungen;
 c)*
 die Abteilungsleitungen;
 d)
 die Lehrer- und Lehrerinnenkonferenzen;
-e)
-die Maturitätskommission;
+e)*
+die Maturitätskommission.
 f)*
-die Fachmittelschulkommission.
+…
 3
 Zur übergeordneten Führung und Koordination der Mittelschulen wird
 eine Mittelschulkonferenz eingesetzt.
@@ -155,7 +154,7 @@ der Schüler und Schülerinnen bilden die Gesamtkonferenz.
 2
 Die Gesamtkonferenz wird vom Rektor oder von der Rektorin geleitet.
 3
-Sie kann zu gesamtschulischen Fragen der Pädagogik sowie der Schulent wicklung und Schulführung Stellung nehmen.
+Sie kann zu gesamtschulischen Fragen der Pädagogik sowie der Schulentwicklung und Schulführung Stellung nehmen.
 § 7ter* Abteilungskonferenz
 1
 Die an einer Abteilung tätigen Lehrpersonen bilden die Abteilungskonferenz.
@@ -192,9 +191,12 @@ Die Fachschaftskonferenz kann zu fachspezifischen Fragen Stellung nehmen.
 § 9
 Maturitätskommission*
 1
-Der Regierungsrat wählt die Mitglieder der Maturitätskommission. Sie
-setzt sich aus maximal neun Mitgliedern zusammen, die in der Regel Fachexperte oder Fachexpertin in einem Unterrichtsfach sind. Der Rektor oder
-die Rektorin gehört ihr von Amtes wegen an.*
+Der Regierungsrat wählt die Mitglieder der Maturitätskommission, bestehend aus:*
+a)*
+höchstens 16 Fachexperten oder Fachexpertinnen, die als Ressortleitende ein oder mehrere Unterrichtsfächer betreuen;
+b)* den Rektoraten (von Amtes wegen);
+c)*
+einer Vertretung des Amtes (von Amtes wegen).
 2
 Die Amtsdauer der Mitglieder beträgt vier Jahre.*
 3
@@ -208,56 +210,59 @@ Aufgaben und Befugnisse der Maturitätskommission
 1
 Die Maturitätskommission hat insbesondere folgende Aufgaben und Befugnisse:
 a)*
-Sie übt zusammen mit den Fachexperten und Fachexpertinnen die
-Aufsicht über den Unterricht und die Maturitätsprüfungen aus;
+Sie übt zusammen mit weiteren Fachexperten und Fachexpertinnen
+die Aufsicht über die Maturitätsprüfungen aus;
 b)*
-sie setzt die Ergebnisse der Maturitätsprüfungen fest und entscheidet über die Erteilung der Maturität;
+sie setzt die Ergebnisse der Maturitätsprüfungen fest und entscheidet über die Erteilung der Maturität; sie kann dafür Ausschüsse bil den;
 c)*
 sie beurteilt die Lehrgänge mit Blick auf die in den Lehrplänen festgelegten Anforderungen und wertet die ihr von den Fachexperten
-und Fachexpertinnen zukommenden Rückmeldungen über Quervergleiche der Unterrichts- und Prüfungsqualität aus;
+und Fachexpertinnen zukommenden Rückmeldungen über die Prüfungsqualität aus;
 d)*
-sie arbeitet mit der Maturitätskommission der anderen kantonalen
-Mittelschule zusammen, um vergleichbare Qualitätsanforderungen
-sicherzustellen.
+sie stellt vergleichbare Qualitätsanforderungen an beiden Mittelschulen sicher;
+e)*
+sie teilt die Ressorts zu.
 2
 Das Departement kann der Maturitätskommission grundsätzliche Fragen
 aus dem Mittelschulbereich zur Stellungnahme unterbreiten.*
-§ 11
-Fachexperten oder Fachexpertinnen
+§ 10bis* Aufgaben der Ressortleitenden der Maturitätskommission
 1
-Die Schulleitung setzt die zur Wahrnehmung der betreffenden Aufgaben
-erforderliche Anzahl Fachexperten oder Fachexpertinnen ein.
+Die Ressortleitenden der Maturitätskommission sind insbesondere zuständig für
+a)
+die Sicherstellung eines einheitlichen Prüfungsniveaus und Prüfungsverfahrens an den einzelnen Schulen nach den Vorgaben des Departementes;
+b)
+die Genehmigung der Aufgaben für die schriftlichen Prüfungen;
+c)
+die Berichterstattung über den Verlauf der Prüfungen zu Handen
+der Maturitätskommission.
+§ 11
+Weitere Fachexperten und Fachexpertinnen*
+1
+Die Schulleitung setzt zur Unterstützung weitere Fachexperten und Fachexpertinnen ein.*
 2
-Die Fachexperten oder Fachexpertinnen eines Faches bilden für das betreffende Fach eine Expertengruppe. Diese versammelt sich periodisch zur
-Koordination von Fragen im Zusammenhang mit den Prüfungsinhalten
-und dem Prüfungsverfahren.
+Diese versammeln sich periodisch mit der Ressortleitung zur Koordination
+von Fragen im Zusammenhang mit den Prüfungsinhalten und dem Prüfungsverfahren.*
 § 12*
 
-Aufgaben und Befugnisse der Fachexperten oder
-Fachexpertinnen
+Aufgaben und Befugnisse der weiteren Fachexperten und
+Fachexpertinnen*
 1
-Zu den Aufgaben und Befugnissen der Fachexperten oder Fachexpertinnen gehören namentlich:
-a)
-Sie genehmigen im Rahmen der Expertengruppe auf Vorschlag der
-Fachlehrpersonen die Aufgaben für die schriftlichen und die Themen für die mündlichen Maturitätsprüfungen beziehungsweise für
-die Abschlussprüfungen der Fachmittelschule.
-b)
-Sie beurteilen mit den prüfenden Fachlehrpersonen zu Handen der
-Maturitätskommission beziehungsweise der Fachmittelschulkommission die Leistungen der schriftlichen und mündlichen Maturitätsprüfungen beziehungsweise der Abschlussprüfungen und Fachmaturitätsprüfungen der Fachmittelschule.
-c)
-Sie besuchen den Unterricht und beraten und unterstützen die Lehrpersonen.
-d)
-Sie stellen durch Quervergleiche die Qualität des Unterrichts sowie
-der Maturitätsprüfungen beziehungsweise der Prüfungen der Fachmittelschulen sicher.
-
+Die weiteren Fachexperten und Fachexpertinnen haben insbesondere folgende Aufgaben und Befugnisse:*
+a)*
+Sie genehmigen auf Vorschlag der Fachlehrpersonen die Themen für
+die mündlichen und mündlich-praktischen Maturitätsprüfungen;
+b)*
+sie beurteilen mit den prüfenden Fachlehrpersonen zu Handen der
+Maturitätskommission die Leistungen an den mündlichen Maturitätsprüfungen;
+c)*
+sie besuchen den Unterricht und beraten und unterstützen die Lehrpersonen.
+d)*
+…
+§ 13*
 4
 
+…
+
 414.113
-§ 13* Aufsicht über die Fachmittelschule
-1
-Für die Zusammensetzung der Fachmittelschulkommission und deren Aufgaben sowie für das Prüfungswesen wird auf die entsprechenden Vollzugsverordnungen verwiesen (BGS Nr. noch nicht bekannt): Verordnung über
-die Erteilung des Fachmittelschulausweises an kantonalen Fachmittelschulen (Prüfungsverordnung für die Abschlussprüfung der Fachmittelschule
-FMS) und (BGS Nr. noch nicht bekannt), Verordnung über die Fachmittelschule des Kantons Solothurn (Fachmittelschulverordnung).
 § 14
 Mittelschulkonferenz
 1
@@ -299,17 +304,28 @@ a)
 Die Verordnung über die Pflichtstundenzahl und Honorierung der
 Schulleitungen der Kantonsschulen Solothurn und Olten vom
 19. Juni 19701).
-
+b)
+Das Reglement des Erziehungsdepartementes über die Anrechnung
+und Entschädigung von zusätzlichen Arbeiten der Lehrkräfte an den
+Kantonsschulen vom 13. Juli 19762).
+c)
+Der Regierungsratsbeschluss betreffend Neuordnung der Leitung
+der Kantonsschulen vom 19. Mai 19643).
+d)
+Der Regierungsratsbeschluss betreffend Organisation der Kantonsschule Olten vom 28. März 19694).
 1)
+2)
+3)
+4)
 
 BGS 126.515.823.
+BGS 126.515.824.21.
+BGS 414.211.
+BGS 414.211.11.
 
 5
 
 414.113
-b)
-c)
-d)
 e)
 f)
 g)
@@ -324,7 +340,10 @@ o)
 p)
 q)
 r)
-
+s)
+t)
+u)
+v)
 1)
 2)
 3)
@@ -342,39 +361,37 @@ r)
 15)
 16)
 17)
+18)
 
 6
 
-Das Reglement des Erziehungsdepartementes über die Anrechnung
-und Entschädigung von zusätzlichen Arbeiten der Lehrkräfte an den
-Kantonsschulen vom 13. Juli 19761).
+Der Regierungsratsbeschluss betreffend Schaffung eines dritten Rektorates an der Kantonsschule Olten vom 22. Januar 1975 1).
 Der Regierungsratsbeschluss betreffend Neuordnung der Leitung
-der Kantonsschulen vom 19. Mai 19642).
-Der Regierungsratsbeschluss betreffend Organisation der Kantonsschule Olten vom 28. März 19693).
-Der Regierungsratsbeschluss betreffend Schaffung eines dritten Rektorates an der Kantonsschule Olten vom 22. Januar 1975 4).
-Der Regierungsratsbeschluss betreffend Neuordnung der Leitung
-der Mittelschulen im Kanton Solothurn vom 19. Juni 1970 5).
+der Mittelschulen im Kanton Solothurn vom 19. Juni 1970 2).
 Der Regierungsratsbeschluss betreffend Pflichtenheft für den Präsidenten der Rektorenkonferenz der Kantonsschule Solothurn vom
-13. März 19646).
-Der Regierungsratsbeschluss betreffend Pflichtenheft für die Rektoren der Kantonsschule Solothurn vom 13. März 1964 7).
-Der Regierungsratsbeschluss betreffend Pflichtenheft für die Rektoren der Kantonsschule Olten vom 1. Mai 19648).
-Das Reglement des Erziehungs-Departementes betreffend Stellenbeschreibung für die Prorektoren der Mittelschulen vom 1. Juli 1970 9).
-Die Verordnung über Zuständigkeit zur Einsetzung von Stellvertretern an den Kantonsschulen vom 14. Januar 1977 10).
+13. März 19643).
+Der Regierungsratsbeschluss betreffend Pflichtenheft für die Rektoren der Kantonsschule Solothurn vom 13. März 1964 4).
+Der Regierungsratsbeschluss betreffend Pflichtenheft für die Rektoren der Kantonsschule Olten vom 1. Mai 1964 5).
+Das Reglement des Erziehungs-Departementes betreffend Stellenbeschreibung für die Prorektoren der Mittelschulen vom 1. Juli 1970 6).
+Die Verordnung über Zuständigkeit zur Einsetzung von Stellvertretern an den Kantonsschulen vom 14. Januar 1977 7).
 Die Verordnung über die Erteilung der Maturität vom 22. Dezember
-198711).
+19878).
 Die Verordnung über Schulreisen an der Kantonsschule Solothurn
-vom 22. März 197712).
-Die Stundentafel für die Handelsschule Solothurn vom 1. Juli 1994 13).
-Die Stundentafel für die Handelsschule Olten vom 1. Juli 1994 14).
+vom 22. März 19779).
+Die Stundentafel für die Handelsschule Solothurn vom 1. Juli 1994 10).
+Die Stundentafel für die Handelsschule Olten vom 1. Juli 1994 11).
 Die Stundentafel für das Wirtschaftsgymnasium Solothurn vom 1.
-Juli 199415).
+Juli 199412).
 Die Stundentafel für das Wirtschaftsgymnasium Olten vom 1. Juli
-199416).
+199413).
 Die Stundentafel für die Oberrealschule Solothurn vom 1. Juli
+199414).
+Die Stundentafel für die Oberrealschule Olten vom 1. Juli 1994 15).
+Die Stundentafel für die Diplommittelschule Solothurn vom 1. Juli
+199416).
+Die Stundentafel für die Diplommittelschule Olten vom 1. Juli
 199417).
-BGS 126.515.824.21.
-BGS 414.211.
-BGS 414.211.11.
+Die Stundentafel für die Verkehrsschule Olten vom 26. Juni 1995 18).
 BGS 414.211.12.
 BGS 414.212.
 BGS 414.215.1.
@@ -389,25 +406,20 @@ BGS 414.611.1.
 BGS 414.611.2.
 BGS 414.611.3.
 BGS 414.612.
+BGS 414.612.1.
+BGS 414.613.
+BGS 414.613.1.
+BGS 414.614.2.
 
 414.113
-s)
-t)
-u)
-v)
 w)
 x)
 y)
 
-Die Stundentafel für die Oberrealschule Olten vom 1. Juli 1994 18).
-Die Stundentafel für die Diplommittelschule Solothurn vom 1. Juli
-19942).
-Die Stundentafel für die Diplommittelschule Olten vom 1. Juli 1994 3).
-Die Stundentafel für die Verkehrsschule Olten vom 26. Juni 1995 4).
 Die Stundentafel für das Arbeitslehrerinnenseminar Solothurn vom
-1. Juli 19945).
-Die Stundentafel für das Gymnasium Solothurn vom 1. Juli 1994 6).
-Die Stundentafel für das Gymnasium Olten vom 1. Juli 1994 7).
+1. Juli 19941).
+Die Stundentafel für das Gymnasium Solothurn vom 1. Juli 1994 2).
+Die Stundentafel für das Gymnasium Olten vom 1. Juli 1994 3).
 
 § 19
 Änderung bestehender Erlasse
@@ -421,18 +433,10 @@ bleibt das Einspruchsrecht des Kantonsrates.
 Die Einspruchsfrist ist am 21. Februar 2002 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 1. März 2002.
 
-18)
+1)
 2)
 3)
-4)
-5)
-6)
-7)
 
-BGS 414.612.1.
-BGS 414.613.
-BGS 414.613.1.
-BGS 414.614.2.
 BGS 414.617.
 BGS 414.619.
 BGS 414.619.1.
@@ -748,6 +752,22 @@ Element
 06.09.2011
 06.09.2011
 06.09.2011
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
 
 01.08.2012
 01.08.2012
@@ -764,6 +784,22 @@ Element
 01.08.2012
 01.08.2012
 01.08.2012
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
 
 § 9 Abs. 1
 § 9 Abs. 2
@@ -780,6 +816,40 @@ Element
 Titel 2.
 § 17bis
 § 17ter
+§ 1 Abs. 2
+§ 1 Abs. 2, a)
+§ 1 Abs. 2, b)
+§ 1 Abs. 2, e)
+§ 1 Abs. 2, f)
+§ 9 Abs. 1
+§ 9 Abs. 1, a)
+§ 9 Abs. 1, b)
+§ 9 Abs. 1, c)
+§ 10 Abs. 1, a)
+§ 10 Abs. 1, b)
+§ 10 Abs. 1, c)
+§ 10 Abs. 1, d)
+§ 10 Abs. 1, e)
+§ 10bis
+§ 11
+
+25.02.2013
+25.02.2013
+25.02.2013
+
+01.08.2013
+01.08.2013
+01.08.2013
+
+§ 11 Abs. 1
+§ 11 Abs. 2
+§ 12
+
+25.02.2013
+
+01.08.2013
+
+§ 12 Abs. 1
 
 Änderung
 eingefügt
@@ -814,6 +884,28 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Sachüberschrift
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
 
 GS Fundstelle
 GS 2011, 42
@@ -847,17 +939,80 @@ GS 2011, 42
 GS 2011, 42
 GS 2011, 42
 GS 2011, 42
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
 
 9
+
+414.113
+Beschluss
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
+
+10
+
+Inkrafttreten
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+
+Element
+§ 12 Abs. 1, a)
+§ 12 Abs. 1, b)
+§ 12 Abs. 1, c)
+§ 12 Abs. 1, d)
+§ 13
+
+Änderung
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+
+GS Fundstelle
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
 
 414.113
 * Änderungstabelle - Nach Artikel
 Element
 Erlasstitel
 Titel 1.
+§ 1 Abs. 2
 § 1 Abs. 2, a)
 § 1 Abs. 2, a)
+§ 1 Abs. 2, a)
+§ 1 Abs. 2, b)
 § 1 Abs. 2, c)
+§ 1 Abs. 2, e)
+§ 1 Abs. 2, f)
 § 1 Abs. 2, f)
 §2
 §2
@@ -865,20 +1020,30 @@ Titel 1.
 Beschluss
 25.04.2006
 25.04.2006
+25.02.2013
 25.04.2006
 06.09.2011
+25.02.2013
+25.02.2013
 06.09.2011
+25.02.2013
 18.05.2004
+25.02.2013
 25.04.2006
 06.09.2011
 
 Inkrafttreten
 01.01.2007
 01.01.2007
+01.08.2013
 01.01.2007
 01.08.2012
+01.08.2013
+01.08.2013
 01.08.2012
+01.08.2013
 01.08.2004
+01.08.2013
 01.01.2007
 01.08.2012
 
@@ -976,10 +1141,6 @@ Inkrafttreten
 § 7 Abs. 1, d)
 § 7 Abs. 1, e)
 § 7 Abs. 2
-§ 7 Abs. 3
-§ 7 Abs. 4
-§ 7 Abs. 5
-§ 7 Abs. 6
 
 06.09.2011
 06.09.2011
@@ -988,10 +1149,6 @@ Inkrafttreten
 06.09.2011
 06.09.2011
 06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-25.04.2006
 
 01.08.2012
 01.08.2012
@@ -1000,12 +1157,6 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.01.2007
-
-10
 
 Änderung
 geändert
@@ -1014,6 +1165,11 @@ geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 totalrevidiert
 Sachüberschrift
 geändert
@@ -1053,12 +1209,15 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
 
 GS Fundstelle
+GS 2013, 5
+GS 2011, 42
+GS 2013, 5
+GS 2013, 5
+GS 2011, 42
+GS 2013, 5
+GS 2013, 5
 GS 2011, 42
 GS 2011, 42
 GS 2011, 42
@@ -1091,15 +1250,15 @@ GS 2011, 42
 GS 2011, 42
 GS 2011, 42
 GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
--
+
+11
 
 414.113
 Element
+§ 7 Abs. 3
+§ 7 Abs. 4
+§ 7 Abs. 5
+§ 7 Abs. 6
 § 7 Abs. 6
 § 7bis
 § 7ter
@@ -1113,6 +1272,10 @@ Beschluss
 06.09.2011
 06.09.2011
 06.09.2011
+25.04.2006
+06.09.2011
+06.09.2011
+06.09.2011
 06.09.2011
 06.09.2011
 06.09.2011
@@ -1123,6 +1286,10 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.01.2007
+01.08.2012
+01.08.2012
+01.08.2012
 01.08.2012
 01.08.2012
 01.08.2012
@@ -1131,14 +1298,88 @@ Inkrafttreten
 
 § 9 Abs. 1
 § 9 Abs. 1
+§ 9 Abs. 1
+§ 9 Abs. 1, a)
+§ 9 Abs. 1, b)
+§ 9 Abs. 1, c)
 § 9 Abs. 2
 § 9 Abs. 3
 § 10 Abs. 1, a)
+§ 10 Abs. 1, a)
+§ 10 Abs. 1, b)
 § 10 Abs. 1, b)
 § 10 Abs. 1, c)
+§ 10 Abs. 1, c)
 § 10 Abs. 1, d)
+§ 10 Abs. 1, d)
+§ 10 Abs. 1, e)
 § 10 Abs. 2
+§ 10bis
+§ 11
+
+25.04.2006
+06.09.2011
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
+06.09.2011
+06.09.2011
+06.09.2011
+25.02.2013
+06.09.2011
+25.02.2013
+06.09.2011
+25.02.2013
+06.09.2011
+25.02.2013
+25.02.2013
+06.09.2011
+25.02.2013
+25.02.2013
+
+01.01.2007
+01.08.2012
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2012
+01.08.2012
+01.08.2012
+01.08.2013
+01.08.2012
+01.08.2013
+01.08.2012
+01.08.2013
+01.08.2012
+01.08.2013
+01.08.2013
+01.08.2012
+01.08.2013
+01.08.2013
+
+§ 11 Abs. 1
+§ 11 Abs. 2
 § 12
+§ 12
+
+25.02.2013
+25.02.2013
+18.05.2004
+25.02.2013
+
+01.08.2013
+01.08.2013
+01.08.2004
+01.08.2013
+
+§ 12 Abs. 1
+§ 12 Abs. 1, a)
+§ 12 Abs. 1, b)
+§ 12 Abs. 1, c)
+§ 12 Abs. 1, d)
+§ 13
 § 13
 § 14 Abs. 1
 § 14 Abs. 1
@@ -1147,23 +1388,14 @@ Inkrafttreten
 § 17
 Titel 2.
 Titel 2.
-§ 17bis
-§ 17bis
-§ 17ter
-§ 17ter
-Titel 3.
 
-25.04.2006
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
-06.09.2011
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
+25.02.2013
 18.05.2004
-18.05.2004
+25.02.2013
 25.04.2006
 06.09.2011
 06.09.2011
@@ -1171,23 +1403,14 @@ Titel 3.
 06.09.2011
 25.04.2006
 06.09.2011
-25.04.2006
-06.09.2011
-25.04.2006
-06.09.2011
-25.04.2006
 
-01.01.2007
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
-01.08.2012
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
 01.08.2004
-01.08.2004
+01.08.2013
 01.01.2007
 01.08.2012
 01.08.2012
@@ -1195,13 +1418,14 @@ Titel 3.
 01.08.2012
 01.01.2007
 01.08.2012
-01.01.2007
-01.08.2012
-01.01.2007
-01.08.2012
-01.01.2007
+
+12
 
 Änderung
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
 aufgehoben
 eingefügt
 eingefügt
@@ -1214,14 +1438,36 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+eingefügt
+Sachüberschrift
 geändert
 geändert
 geändert
 totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 totalrevidiert
+aufgehoben
 geändert
 geändert
 geändert
@@ -1229,11 +1475,6 @@ geändert
 aufgehoben
 eingefügt
 aufgehoben
-eingefügt
-aufgehoben
-eingefügt
-aufgehoben
-eingefügt
 
 GS Fundstelle
 GS 2011, 42
@@ -1248,17 +1489,71 @@ GS 2011, 42
 GS 2011, 42
 GS 2011, 42
 GS 2011, 42
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2011, 42
+GS 2011, 42
+GS 2011, 42
+GS 2013, 5
+GS 2011, 42
+GS 2013, 5
+GS 2011, 42
+GS 2013, 5
+GS 2011, 42
+GS 2013, 5
+GS 2013, 5
+GS 2011, 42
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
+GS 2013, 5
 GS 2011, 42
 GS 2011, 42
 GS 2011, 42
 GS 2011, 42
 GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
-GS 2011, 42
+
+414.113
+Element
+§ 17bis
+§ 17bis
+§ 17ter
+§ 17ter
+Titel 3.
+
+Beschluss
+25.04.2006
+06.09.2011
+25.04.2006
+06.09.2011
+25.04.2006
+
+Inkrafttreten
+01.01.2007
+01.08.2012
+01.01.2007
+01.08.2012
+01.01.2007
+
+Änderung
+eingefügt
+aufgehoben
+eingefügt
+aufgehoben
+eingefügt
+
+GS Fundstelle
 GS 2011, 42
 GS 2011, 42
 -
 
-11
+13
