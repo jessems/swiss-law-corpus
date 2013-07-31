@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.3"
 title: "Arrêté concernant la décoration artistique de bâtiments officiels"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60192/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60194/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11387"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant la décoration artistique
 de bâtiments officiels
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 considérant qu'il y a lieu de favoriser la décoration artistique lors des travaux
@@ -53,25 +54,28 @@ le canton.
 Art. 6 Les communes et les institutions et établissements de droit public
 contrôlés par l'Etat sont invités à adopter des dispositions analogues à celles
 du présent arrêté pour les travaux qu'ils entreprendront.
-
+Art. 7 Le présent arrêté entre immédiatement en vigueur. Il ne porte pas effet
+sur les travaux en cours à ce jour dont les comptes ne sont pas encore
 RLN VII 93
 
 1
 
 720.3
-Art. 7 Le présent arrêté entre immédiatement en vigueur. Il ne porte pas effet
-sur les travaux en cours à ce jour dont les comptes ne sont pas encore
 bouclés. Il sera inséré au Recueil de la législation neuchâteloise et publié dans
 la Feuille officielle.
 Art. 81) Le présent arrêté abroge l'arrêté concernant la décoration artistique
-des bâtiments de l'Etat, du 8 novembre 19572). Le Département de l'éducation,
-de la culture et des sports et le Département de la gestion du territoire sont
-chargés de son application.
+des bâtiments de l'Etat, du 8 novembre 19572). Le Département de la justice,
+de la sécurité et de la culture et le Département du développement territorial et
+de l'environnement sont chargés
 
 1)
+
 2)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 RLN II 670
