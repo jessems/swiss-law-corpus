@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "110.000"
 title: "Verfassung des Kantons Aargau"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/1721/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/110.000/versions/2635/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/25"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Aargau
 
-Vom 25.06.1980 (Stand 01.01.2013)
+Vom 25.06.1980 (Stand 01.08.2013)
 
 Das Aargauer Volk,
 
@@ -97,7 +97,7 @@ gibt sich nachstehende Verfassung:
 
 <sup>1</sup> Die Religionsgemeinschaften sind frei in der Gestaltung ihrer Lehre, ihrer Organisation und ihres Kultes.
 
-<sup>2</sup> Die Religionsgemeinschaften dürften den öffentlichen Frieden unter den Angehörigen verschiedener Religionsgemeinschaften und die Rechte der Bürger nicht beeinträchtigen.
+<sup>2</sup> Die Religionsgemeinschaften dürfen den öffentlichen Frieden unter den Angehörigen verschiedener Religionsgemeinschaften und die Rechte der Bürger nicht beeinträchtigen.[^1]
 
 ###### § 13 d) Meinungs- und Informationsfreiheit
 
@@ -214,17 +214,17 @@ gibt sich nachstehende Verfassung:
 
 <sup>3</sup> Das Schulwesen wird durch Gesetz geordnet.
 
-###### § 29 \* Volksschulen, Kindergärten, Sonderschulen, Heime
+###### § 29 \* Volksschulen, Sonderschulen, Heime \*
 
-<sup>1</sup> Träger des obligatorischen Volksschulunterrichts und der Kindergärten sind die Gemeinden oder die Gemeindeverbände.
+<sup>1</sup> Träger des obligatorischen Volksschulunterrichts sind die Gemeinden oder die Gemeindeverbände. \*
 
-<sup>2</sup> Der Kanton unterstützt die Gemeinden und die Gemeindeverbände bei der Erfüllung dieser Aufgaben, insbesondere durch die Entlöhnung der Lehrpersonen und Mitglieder der Schulleitungen an den Volksschulen und Kindergärten.
+<sup>2</sup> Der Kanton unterstützt die Gemeinden und die Gemeindeverbände bei der Erfüllung dieser Aufgaben, insbesondere durch die Entlöhnung der Lehrpersonen und Mitglieder der Schulleitungen an den Volksschulen. \*
 
-<sup>3</sup> Die Gemeinden und Gemeindeverbände beteiligen sich am Personalaufwand der Volksschulen und Kindergärten. Das Gesetz legt den Rahmen der Beteiligung fest.
+<sup>3</sup> Die Gemeinden und Gemeindeverbände beteiligen sich am Personalaufwand der Volksschulen. Das Gesetz legt den Rahmen der Beteiligung fest. \*
 
 <sup>4</sup> Der Kanton unterstützt oder führt Sonderschulen und Heime.
 
-<sup>5</sup> Er beaufsichtigt die Volksschulen und Kindergärten sowie die Sonderschulen und Heime.
+<sup>5</sup> Er beaufsichtigt die Volksschulen sowie die Sonderschulen und Heime. \*
 
 ###### § 30 c) Mittelschulen, Berufs- und Weiterbildung
 
@@ -259,7 +259,7 @@ gibt sich nachstehende Verfassung:
 
 <sup>1</sup> Der Unterricht an öffentlichen Schulen und Bildungsanstalten ist für Kantonseinwohnerinnen und Kantonseinwohner unentgeltlich. Ausnahmen bestimmt das Gesetz. \*
 
-<sup>2</sup> Jedem Kind ist Gelegenheit zu geben, den Kindergarten während wenigstens eines Jahres unentgeltlich zu besuchen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Für Kinder, die wegen der Lage ihres Wohnortes oder aus sozialen Gründen oder wegen Behinderung benachteiligt sind, sorgen die Träger der Schulen für ausgleichende Massnahmen.
 
@@ -1010,9 +1010,9 @@ gibt sich nachstehende Verfassung:
 
 ###### § 126 Inkrafttreten
 
-<sup>1</sup> Diese Verfassung tritt auf den 1. Januar des der Gewährleistung durch die Bundesversammlung folgenden Jahres in Kraft[^1].
+<sup>1</sup> Diese Verfassung tritt auf den 1. Januar des der Gewährleistung durch die Bundesversammlung folgenden Jahres in Kraft[^2].
 
-<sup>2</sup> Auf diesen Zeitpunkt ist die Staatsverfassung vom 23. April 1885 des Kantons Aargau[^2] aufgehoben.
+<sup>2</sup> Auf diesen Zeitpunkt ist die Staatsverfassung vom 23. April 1885 des Kantons Aargau[^3] aufgehoben.
 
 ###### § 126a \* Personen- und Funktionsbezeichnungen
 
@@ -1171,6 +1171,12 @@ Bd. 10 S. 561
 | 03.05.2011 | 01.01.2012 | § 132 Abs. 4 | eingefügt | 2011/6-03 |
 | 03.05.2011 | 01.01.2012 | § 132 Abs. 5 | eingefügt | 2011/6-03 |
 | 19.06.2011 | 23.09.2012 | § 55 Abs. 1, lit. g) | eingefügt | 2012/7-07 |
+| 08.11.2011 | 01.08.2013 | § 29 | Titel geändert | 2012/7-03 |
+| 08.11.2011 | 01.08.2013 | § 29 Abs. 1 | geändert | 2012/7-03 |
+| 08.11.2011 | 01.08.2013 | § 29 Abs. 2 | geändert | 2012/7-03 |
+| 08.11.2011 | 01.08.2013 | § 29 Abs. 3 | geändert | 2012/7-03 |
+| 08.11.2011 | 01.08.2013 | § 29 Abs. 5 | geändert | 2012/7-03 |
+| 08.11.2011 | 01.08.2013 | § 34 Abs. 2 | aufgehoben | 2012/7-03 |
 | 06.12.2011 | 01.01.2013 | § 59 Abs. 1 | geändert | 2012/6-02 |
 | 06.12.2011 | 01.01.2013 | § 61 Abs. 1, lit. e) | geändert | 2012/6-01 |
 | 06.12.2011 | 01.01.2013 | § 61 Abs. 1, lit. f) | geändert | 2012/6-01 |
@@ -1208,7 +1214,13 @@ Bd. 10 S. 561
 | Erlass | 25.06.1980 | 01.01.1982 | Erstfassung | Bd. 10 S. 561 |
 | § 20 Abs. 1 | 04.02.2007 | 01.03.2011 | geändert | 2011/1-02 |
 | § 29 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 552 |
+| § 29 | 08.11.2011 | 01.08.2013 | Titel geändert | 2012/7-03 |
+| § 29 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-03 |
+| § 29 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-03 |
+| § 29 Abs. 3 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-03 |
+| § 29 Abs. 5 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-03 |
 | § 34 Abs. 1 | 21.03.1995 | 14.04.1997 | geändert | 1997 S. 105 |
+| § 34 Abs. 2 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-03 |
 | § 38<sup>bis</sup> | 16.03.1999 | 01.10.2002 | eingefügt | 2002 S. 197 |
 | § 42 Abs. 5 | 06.06.1993 | 04.10.1994 | eingefügt | Bd. 14 S. 647 |
 | § 50 Abs. 2<sup>bis</sup> | 04.12.2007 | 01.09.2008 | geändert | 2008 S. 203 |
@@ -1306,5 +1318,6 @@ Bd. 10 S. 561
 | § 132 Abs. 5 | 03.05.2011 | 01.01.2012 | eingefügt | 2011/6-03 |
 | § 132 Abs. 5 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-01 |
 
-[^1]: Inkrafttreten: 1. Januar 1982
-[^2]: AGS Bd. 1 S. 1; Bd. 5 S. 325; Bd. 7 S. 107, 197, 681, 804; Bd. 9 S. 248, 487; Bd. 10 S. 167
+[^1]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+[^2]: Inkrafttreten: 1. Januar 1982
+[^3]: AGS Bd. 1 S. 1; Bd. 5 S. 325; Bd. 7 S. 107, 197, 681, 804; Bd. 9 S. 248, 487; Bd. 10 S. 167
