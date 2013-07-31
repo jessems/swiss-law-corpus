@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.71"
 title: "Arrêté concernant le registre de la profession et l'exécution des commandes de l'Etat et des communes"
 lang: "fr"
-version: "1967-05-12"
-source: "https://www.lexfind.ch/tolv/54323/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54326/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10211"
 format: "pdf"
 ---
@@ -15,8 +15,12 @@ juin
 1954
 
 Arrêté
-concernant le registre de la profession et l'exécution
-des commandes de l'Etat et des communes
+concernant le registre de la profession et l'exécution des
+commandes de l'Etat et des communes
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 42 à 44 de la loi fédérale, du 26 juin 1930, sur la formation
@@ -48,7 +52,8 @@ Art. 4 1Peuvent également être inscrites au registre de la profession les
 personnes remplissant les conditions des articles 2, lettres b à d, et 3,
 auxquelles est confiée la direction technique ou professionnelle d'entreprises
 et qui engagent ces dernières par leur signature. L'office cantonal du travail
-
+peut déroger à cette disposition sur demande motivée des organisations
+professionnelles intéressées.
 RLN II 535
 1)
 Actuellement LF du 19 avril 1978 (RS 412.10)
@@ -60,8 +65,6 @@ Actuellement L du 22 février 2005 (RSN 414.10)
 1
 
 414.71
-peut déroger à cette disposition sur demande motivée des organisations
-professionnelles intéressées.
 2
 
 Si une personne cesse d'engager l'entreprise qu'elle représente, elle doit être
@@ -122,10 +125,10 @@ Teneur selon A du 12 mai 1967
 
 414.71
 Art. 95) Les décisions de l'office cantonal du travail peuvent être attaquées
-par voie de recours au département de l'Industrie, dans un délai de trente jours
-dès la publication de ces décisions dans la Feuille officielle cantonale par les
-personnes qui en font l'objet ou par les associations professionnelles ou
-interprofessionnelles intéressées.
+par voie de recours au Département de l'économie et de l'action sociale (ciaprès: le département), dans un délai de trente jours dès la publication de ces
+décisions dans la Feuille officielle cantonale par les personnes qui en font
+l'objet ou par les associations professionnelles ou interprofessionnelles
+intéressées.
 Art. 10 Un émolument de 10 francs est perçu pour chaque inscription dans le
 registre de la profession. Cet émolument est versé au fonds cantonal des
 apprentissages.
@@ -134,12 +137,16 @@ Art. 12 Sont abrogés dès l'entrée en vigueur du présent arrêté:
 – l'arrêté concernant le registre de la profession, du 2 décembre 1938;
 – l'arrêté concernant l'exécution de travaux et de commandes pour le compte
 de l'Etat et des communes, du 7 février 1941.
-Art. 13 Le département de l'Industrie est chargé de l'exécution du présent
-arrêté, qui entre immédiatement en vigueur et sera inséré au Recueil de la
-législation neuchâteloise.
+Art. 13 Le département est chargé de l'exécution du présent arrêté, qui entre
+immédiatement en vigueur et sera inséré au Recueil de la législation
+neuchâteloise.
 
 5)
 
-Teneur selon A du 10 mai 1960
+Teneur selon A du 10 mai 1960. Dans tout le texte, la désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 
 3
