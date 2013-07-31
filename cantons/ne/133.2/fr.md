@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "133.2"
 title: "Arrêté d'application de la législation fédérale en matière d'établissement des documents d'identité"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60802/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60804/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11508"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ d'application de la législation fédérale
 en matière d'établissement des documents d'identité
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’article 4, alinéa 1, et l’article 5, alinéa 1, de la loi fédérale sur les
@@ -77,7 +78,9 @@ La répartition des émoluments lors de prestations fournies par l’office de l
 population et des migrations du canton de Berne est déterminée selon la
 convention passée avec ce canton.
 
-FO 2002 No 95
+o
+
+FO 2002 N 95
 1)
 RS 143.1
 2)
@@ -120,7 +123,6 @@ montants à percevoir sont trop peu importants compte tenu des frais
 administratifs engendrés, il peut choisir une facturation trimestrielle ou
 semestrielle.
 2
-
 La commune doit s’acquitter du montant dans les 30 jours. Elle signale dans
 un délai de cinq jours à l’office cantonal toute donnée erronée. Les
 rectifications sont portées dans le décompte du mois suivant.
@@ -151,9 +153,25 @@ d’application de l’ordonnance fédérale relative à la carte d’identité 
 
 Exécution
 
-Art. 96) Le Département de la justice, de la sécurité et des finances est
-chargé de l’exécution du présent arrêté.
+Art. 96) Le Département de la justice, de la sécurité et de la culture est chargé
+de l’exécution du présent arrêté.
 
+3)
+4)
+5)
+6)
+
+2
+
+RLN VIII 237
+FO 1999 N° 73
+FO 1999 N° 22
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+
+133.2
 Entrée en vigueur
 
 Art. 10
@@ -166,14 +184,5 @@ Le présent arrêté entre en vigueur le 1er janvier 2003.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-3)
-4)
-5)
-6)
 
-2
-
-RLN VIII 237
-FO 1999 N° 73
-FO 1999 N° 22
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+3
