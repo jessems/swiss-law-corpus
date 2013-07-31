@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "910.200"
 title: "Landwirtschaftsgesetz des Kantons Aargau"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/6021/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/6023/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1584"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 910.200
 
 Landwirtschaftsgesetz des Kantons Aargau (LwG AG)
-Vom 13. Dezember 2011 (Stand 1. Januar 2013)
+Vom 13. Dezember 2011 (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 178 des Bundesgesetzes über die Landwirtschaft (Landwirtschaftsgesetz, LwG) vom 29. April 1998 1) sowie auf § 51 Abs. 1 lit. a der Kantonsverfassung,
@@ -396,10 +396,9 @@ beteiligt ist, zu unterstützen.
 
 3.5. Kantonale Investitionshilfen
 § 33
-Kantonaler Agrarfonds
+Darlehen Landwirtschaft *
 1
-Aus dem kantonalen Agrarfonds können zinslose oder zinsgünstige Darlehen als
-Investitionshilfen an Eigentümerinnen und Eigentümer oder Pächterinnen und Pächter landwirtschaftlicher Betriebe gewährt werden.
+Es können zinslose oder zinsgünstige Darlehen als Investitionshilfen an Eigentümerinnen und Eigentümer oder Pächterinnen und Pächter landwirtschaftlicher Betriebe gewährt werden. *
 2
 Die Darlehen dienen insbesondere der Verbesserung der Betriebsverhältnisse, der
 Förderung der überbetrieblichen Zusammenarbeit, der Förderung innovativer Projekte der produzierenden Landwirtschaft, der Förderung ökologischer, tier- und gewässerschützerischer Massnahmen sowie der Nutzbarmachung hofeigener erneuerbarer Energiequellen.
@@ -407,22 +406,29 @@ Förderung der überbetrieblichen Zusammenarbeit, der Förderung innovativer Pro
 Die Darlehen können unabhängig oder ergänzend zu den Investitionskrediten des
 Bundes oder zu Beiträgen von Bund und Kanton gesprochen werden.
 4
-Der Agrarfonds kann durch Einlagen beziehungsweise durch rückzahlbare Darlehen des Kantons bis zu einer Höhe von 40 Millionen Franken geäufnet werden.
+Der Kanton kann durch Einlagen beziehungsweise durch rückzahlbare Darlehen
+den gesamten Darlehensbestand bis zu einer Höhe von Fr. 40 Mio. erhöhen. *
 5
+Für die mit dem Budget beschlossenen aber im Rechnungsjahr nicht benötigten
+Mittel werden Rücklagen gemäss § 15 Abs. 2 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012 1) gebildet. *
+6
 Der Regierungsrat regelt Voraussetzungen, Einsatzmöglichkeiten und Verwaltung
-des kantonalen Agrarfonds durch Verordnung.
+der Darlehen an die Landwirtschaft durch Verordnung. *
 
+1)
+
+SAR 612.300
+
+9
+
+910.200
 4. Produktion, Absatz und Innovation
 § 34
 Grundsätze
 1
 Die Produzentinnen und Produzenten sowie deren Organisationen sind in erster
 Linie selbst für Produktion und Absatz verantwortlich.
-9
-
-910.200
 2
-
 Der Kanton unterstützt unter Berücksichtigung erbrachter Eigenleistungen Anstrengungen zur Selbsthilfe.
 3
 Der Regierungsrat regelt Verfahren, Voraussetzungen und Beitragshöhe für die
@@ -470,17 +476,17 @@ nach Absprache mit dem Kanton unabhängig davon oder in Ergänzung dazu eigene
 Massnahmen ergreifen.
 2
 Der Regierungsrat errichtet gestützt auf das Bundesrecht den kantonalen Pflanzenschutzdienst und legt dessen Aufgaben durch Verordnung fest.
-3
-Er bestimmt die kantonalen Massnahmen; insbesondere kann er die Bekämpfung
-von besonders gefährlichen Schadorganismen für obligatorisch erklären. Im Weiteren regelt er die Finanzierung und legt die vom Kanton zu leistenden Abfindungen
-durch Verordnung fest.
 1
 
 10
 
 910.200
-4
+3
 
+Er bestimmt die kantonalen Massnahmen; insbesondere kann er die Bekämpfung
+von besonders gefährlichen Schadorganismen für obligatorisch erklären. Im Weiteren regelt er die Finanzierung und legt die vom Kanton zu leistenden Abfindungen
+durch Verordnung fest.
+4
 Die Gemeinden beteiligen sich am Vollzug der kantonalen Massnahmen auf ihrem
 Gebiet.
 5
@@ -525,7 +531,6 @@ besonderer Weise Rücksicht nehmen.
 3
 Die besonderen Anforderungen oder Leistungen, die Auflagen und die Höhe der
 Abgeltung sind in einem mehrjährigen Vertrag festzulegen.
-
 11
 
 910.200
@@ -756,6 +761,11 @@ Beschluss
 06.12.2011
 06.12.2011
 06.12.2011
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
 
 Inkrafttreten
 01.01.2013
@@ -763,6 +773,11 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
 
 Element
 § 11 Abs. 2
@@ -770,6 +785,11 @@ Element
 § 59 Abs. 1
 § 59 Abs. 1bis
 § 60
+§ 33
+§ 33 Abs. 1
+§ 33 Abs. 4
+§ 33 Abs. 5
+§ 33 Abs. 6
 
 Änderung
 geändert
@@ -777,6 +797,11 @@ geändert
 geändert
 eingefügt
 aufgehoben
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2012/5-2
@@ -784,6 +809,11 @@ AGS 2012/5-2
 AGS 2012/5-2
 AGS 2012/5-2
 AGS 2012/5-2
+AGS 2013/1-9
+AGS 2013/1-9
+AGS 2013/1-9
+AGS 2013/1-9
+AGS 2013/1-9
 
 17
 
@@ -793,6 +823,11 @@ AGS 2012/5-2
 Element
 § 11 Abs. 2
 § 20 Abs. 1
+§ 33
+§ 33 Abs. 1
+§ 33 Abs. 4
+§ 33 Abs. 5
+§ 33 Abs. 6
 § 59 Abs. 1
 § 59 Abs. 1bis
 § 60
@@ -802,6 +837,11 @@ Element
 Beschluss
 06.12.2011
 06.12.2011
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
+05.06.2012
 06.12.2011
 06.12.2011
 06.12.2011
@@ -809,6 +849,11 @@ Beschluss
 Inkrafttreten
 01.01.2013
 01.01.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -816,6 +861,11 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 eingefügt
 aufgehoben
@@ -823,6 +873,11 @@ aufgehoben
 AGS Fundstelle
 AGS 2012/5-2
 AGS 2012/5-2
+AGS 2013/1-9
+AGS 2013/1-9
+AGS 2013/1-9
+AGS 2013/1-9
+AGS 2013/1-9
 AGS 2012/5-2
 AGS 2012/5-2
 AGS 2012/5-2
