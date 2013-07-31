@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.246"
 title: "Règlement concernant l'utilisation du crédit d'impulsion en faveur de l'intégration des technologies de l'information et de la communication dans les écoles neuchâteloises"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/61826/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61828/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11682"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ de l'intégration des technologies de l'information et de
 la communication dans les écoles neuchâteloises
 
 Etat au
-1er janvier 2008
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le rapport du Conseil d'Etat au Grand Conseil à l'appui d'un projet de décret
@@ -51,8 +52,8 @@ Art. 21) 1Les établissements raccordés au RPN sont:
 classes des établissements pour enfants et pour adolescents.
 2
 
-Le Département de l'éducation, de la culture et des sports (ci-après: le
-département) statue sur le raccordement d'autres établissements.
+Le Département de l'éducation et de la famille (ci-après: le département)
+statue sur le raccordement d'autres établissements.
 3
 
 Les établissements scolaires bénéficiaires du crédit d'impulsion sont:
@@ -66,17 +67,23 @@ normes
 Art. 3 1Le département, s'appuyant sur les standards techniques retenus par
 l'entité neuchâteloise, définit les normes applicables aux réseaux, aux
 matériels et aux logiciels qui équipent les postes reliés au RPN.
-2
 
-Sauf exception dûment répertoriée par le département, seules les installations
-respectant ces normes techniques peuvent être connectées au RPN.
-FO 2003 No 52
+o
+
+FO 2003 N 52
 1)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 410.246
+2
+
+Sauf exception dûment répertoriée par le département, seules les installations
+respectant ces normes techniques peuvent être connectées au RPN.
 Connexion au
 réseau
 
@@ -146,8 +153,6 @@ Maintenance
 Art. 10 Le département prend à sa charge:
 a) le suivi des contrats d’achat et de garantie avec les fournisseurs de
 matériels et de logiciels informatiques;
-b) la maintenance du matériel informatique installé dans le cadre du crédit
-d'impulsion durant une période de 4 ans;
 
 2)
 3)
@@ -158,6 +163,8 @@ Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 
 410.246
+b) la maintenance du matériel informatique installé dans le cadre du crédit
+d'impulsion durant une période de 4 ans;
 c) la maintenance et le développement technologique du RPN ainsi que les
 prestations qui lui sont liées.
 Formation du
@@ -210,6 +217,7 @@ La redevance est fixée à 44 francs par élève et par année.
 Le département peut adapter ce montant aux coûts effectifs de l’informatique
 scolaire. L’adaptation s’applique alors uniformément à toutes les écoles
 concernées du canton.
+
 Sécurité du réseau Art. 144) Afin de protéger les usagers et les composants du réseau
 et protection des
 pédagogique et de garantir la sécurité et l'intégrité des données qui y sont
@@ -226,7 +234,6 @@ l’environnement scolaire;
 c) rédiger des consignes internes à l'attention du corps enseignant afin de
 garder la confidentialité des informations personnelles des enseignants et
 des élèves (noms d'utilisateurs, mots de passe, etc.);
-
 4)
 
 Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
