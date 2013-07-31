@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.421.1"
 title: "Arrêté concernant les émoluments du service de la géomatique et du registre foncier (domaine de la géomatique)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/59468/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59471/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11255"
 format: "pdf"
 ---
@@ -20,12 +20,11 @@ et du registre foncier (domaine de la géomatique)1)
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la mensuration officielle (LCMO), du 5 septembre
-2)
-1995 ;
+19952);
 vu le règlement d’exécution de la loi cantonale sur la mensuration officielle
 (RLCMO), du 18 décembre 19953);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
@@ -63,8 +62,8 @@ fichiers numériques ne sont pas immédiats.
 Contestation
 
 Art. 46) Toute décision prise en application du présent arrêté peut faire l'objet
-d'un recours au Département de la gestion du territoire, puis au Tribunal
-cantonal, conformément à la loi sur l'organisation du Conseil d'Etat et de
+d'un recours au Département du développement territorial et de
+
 1)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 6 mai 2009 (FO 2009 N° 18)
@@ -80,13 +79,16 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 6 mai 2009 (FO 2009 N° 1
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
 6)
 er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011. La
+désignation du département a été adaptée en application de l'article 12 de l'A fixant les
 
 1
 
 215.421.1
-l'administration cantonale, du 22 mars 1983 et à la loi sur la procédure et la
-juridiction administratives, du 27 juin 1979.
+l'environnement, puis au Tribunal cantonal, conformément à la loi sur
+l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
+1983 et à la loi sur la procédure et la juridiction administratives, du 27 juin
+1979.
 
 CHAPITRE 2
 Emoluments pour la mise à jour
@@ -118,8 +120,8 @@ a) Supplément de
 pente
 
 Art. 7 1L'ensemble des émoluments des travaux de terrain, matérialisation
-incluse, peut être majoré d'un supplément de pente équivalent en pourcent à
-la pente (10% de pente du terrain = 10% de supplément).
+incluse, peut être majoré d'un supplément de pente équivalent en pourcent à la
+pente (10% de pente du terrain = 10% de supplément).
 2
 
 Le supplément est appliqué uniquement lorsque la pente du secteur concerné
@@ -145,21 +147,7 @@ monte à:
 10%
 20%
 
-Coordination avec
-les autres
-dispositions
-législatives et
-réglementaires
-
-........................................................... pour difficulté moyenne
-........................................................... pour difficulté importante
-
-Art. 108) Pour les prestations de coordination avec les autres dispositions
-législatives ou réglementaires, un émolument de 30 à 120 francs (TVA non
-comprise) peut être perçu suivant la nature de l’affaire.
-
 7)
-8)
 
 2
 
@@ -168,10 +156,25 @@ comprise) peut être perçu suivant la nature de l’affaire.
 ........................................................... pour difficulté importante
 ........................................................... pour difficulté très importante
 
+........................................................... pour difficulté moyenne
+........................................................... pour difficulté importante
+
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
-Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
 
 215.421.1
+Coordination avec
+les autres
+dispositions
+législatives et
+réglementaires
+
+Art. 108) Pour les prestations de coordination avec les autres dispositions
+législatives ou réglementaires, un émolument de 30 à 120 francs (TVA non
+comprise) peut être perçu suivant la nature de l’affaire.
+
 Facteur correctif
 
 Art. 11 1Un facteur correctif est appliqué pour les bâtiments selon le tableau
@@ -249,12 +252,7 @@ concernant les bâtiments.
 Propriété par
 étages
 
-9)
-
-1
-
-Art. 12
-Les émoluments suivants sont appliqués pour l’examen des
+Art. 129) 1Les émoluments suivants sont appliqués pour l’examen des
 dossiers des plans de répartition des unités juridiques des propriétés par
 étages (TVA non comprise):
 Fr.
@@ -276,30 +274,33 @@ CHAPITRE 3
 Emoluments selon le temps consacré
 Prestations
 
-10)
-
-Art. 13
-Les prestations selon le temps consacré sont facturées aux prix
+Art. 1310) Les prestations selon le temps consacré sont facturées aux prix
 horaire suivants (TVA non comprise):
 Fr.
 
-Géomètre cantonal ........................................................................... 165. –
-Ingénieur en géomatique .................................................................. 145. –
-Technicien en géomatique ................................................................ 120. –
+Géomètre cantonal ...........................................................................
+Ingénieur en géomatique ..................................................................
+Technicien en géomatique ................................................................
 Géomaticien ......................................................................................
-95. –
 Collaborateur technique ....................................................................
-85. –
 Personnel de secrétariat ...................................................................
-85. –
 Aide-géomètre ..................................................................................
+
+165. –
+145. –
+120. –
+95. –
+85. –
+85. –
 85. –
 
-9)
-10)
+8)
 
 Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
+Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
+10)
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
+9)
 
 3
 
@@ -385,7 +386,9 @@ Par photocopie A4 ..............................................................
 Par photocopie A3 .........................................................................
 Par reprographie A4 .......................................................................
 Par reprographie A3 .......................................................................
-Par reprographie plan entier ..........................................................
+Par reprographie plan entier ...........................................................
+d) Données du
+SITN
 
 1.–
 2.–
@@ -393,8 +396,8 @@ Par reprographie plan entier ...................................................
 4.–
 10.–
 
-d) Données du
-SITN
+Art. 17a16) 1Les émoluments suivants sont dus pour la fourniture de plans
+issus des données du SITN (TVA non comprise):
 
 11)
 
@@ -406,18 +409,13 @@ Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
 15)
 Teneur selon A du 28 novembre 2001 (FO 2001 N° 91)
+16)
+Introduit selon A du 6 mai 2009 (FO 2009 N° 18)
 12)
 
 4
 
 215.421.1
-16)
-
-1
-
-Art. 17a
-Les émoluments suivants sont dus pour la fourniture de plans
-issus des données du SITN (TVA non comprise):
 
 25.—
 3.—
@@ -497,32 +495,20 @@ vectorisées de la mensuration officielle provenant aussi bien de nouvelle
 mensuration, de renouvellement ou de digitalisation qualifiée sont les suivants
 sous réserve des alinéas 2 et 3:
 
-16)
-
-Introduit selon A du 6 mai 2009 (FO 2009 N° 18)
-Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
-18)
-Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
-19)
-Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
-17)
-
-5
-
-215.421.1
-
 Utilisateurs occasionnels
+
+Part aux frais
+d’investissement
 
 Emoluments de diffusion par hectare (TVA non comprise)
 Zones agricoles et
 Zones agricoles et
-Zones construites et
-forestières situées
+Zones construites et forestières situées en
 forestières situées
 zones à bâtir
-en dehors de la
+dehors de la région
 dans la région de
-région de montagne
+de montagne
 montagne
 
 I
@@ -530,9 +516,6 @@ I
 II
 
 III
-
-Part aux frais
-d’investissement
 
 34,80
 
@@ -542,6 +525,17 @@ d’investissement
 
 Part aux frais de
 fonctionnement
+17)
+
+Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
+Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
+19)
+Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
+18)
+
+5
+
+215.421.1
 informatique et
 d’entretien de l’œuvre
 cadastrale
@@ -560,18 +554,18 @@ Total par ha
 
 2,20
 
-Utilisateurs permanents
-
 Emoluments de diffusion par hectare (TVA non comprise)
-Zones agricoles et
-Zones agricoles et
 Zones construites et
-forestières situées
-forestières situées
 zones à bâtir
-en dehors de la
+
+Zones agricoles et
+forestières situées en
+dehors de la région
+de montagne
+
+Zones agricoles et
+forestières situées
 dans la région de
-région de montagne
 montagne
 
 I
@@ -610,6 +604,8 @@ Total par ha
 
 6,10
 
+Utilisateurs permanents
+
 2
 
 Pour la numérisation préalable, la participation de la commune aux frais
@@ -624,32 +620,19 @@ b) Mise à jour
 
 Art. 2020) Les émoluments annuels de mise à jour des données pour les
 utilisateurs permanents correspondent à la part des frais de fonctionnement
-informatique et d’entretien de l’oeuvre cadastrale, respectivement à 5 francs,
+informatique et d’entretien de l’œuvre cadastrale, respectivement à 5 francs,
 0 fr. 10 et 0 fr. 10 par hectare selon les types de zones (TVA non comprise).
 
 Division par
 couches
 d'information
 
-Art. 21
-Les données
+Art. 2121) 1Les données
 d’information suivantes:
-
-21)
-
-20)
-21)
-
-6
-
-1
 
 peuvent
 
 être
-
-Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
-Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
 
 acquises
 
@@ -659,7 +642,6 @@ les
 
 couches
 
-215.421.1
 Code
 
 Couches d’information
@@ -685,12 +667,21 @@ ALT
 
 Altimétrie ........................................................................................«0%
 
-Coûts
-
 2
+
+Coûts
 
 La couche "Points fixes" est obligatoire et représente une contribution de
 base.
+20)
+21)
+
+6
+
+Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
+Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
+
+215.421.1
 Emolument de
 diffusion du plan
 d'ensemble sous
@@ -720,8 +711,7 @@ Frs 100.- par km2
 
 Grille altimétrique MNT ou MNS .............. 40.–/km
 Grilles altimétriques MNT et MNS ............ 60.–/km2
-2
-Ombrage MNT ou MNS ........................... 20.–/km
+Ombrage MNT ou MNS ........................... 20.–/km2
 Ombrages MNT et MNS .......................... 30.–/km2
 Courbes de niveau................................... 40.–/km2
 Autre équidistance sur demande.
@@ -731,15 +721,13 @@ Autre équidistance sur demande.
 
 20.–/km
 30.–/km2
-2
-10.–/km
+10.–/km2
 15.–/km2
 20.–/km2
 
 10.–/km2
 15.–/km2
-2
-5.–/km
+5.–/km2
 7.5/km2
 10.–/km2
 
@@ -749,9 +737,7 @@ Photo aérienne orthorectifiée ImageOne .............................
 Photo aérienne non rectifiée ................................................
 Autre résolution sur demande.
 
-2
-
-20.–/km
+20.–/km2
 10.–/km2
 
 2
@@ -773,19 +759,7 @@ La diffusion des données dans le cadre de mandats cantonaux est gratuite.
 Frais de mise à
 disposition
 
-22)
-23)
-
-Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
-Introduit selon A du 6 mai 2009 (FO 2009 N° 18)
-
-7
-
-215.421.1
-24)
-
-Art. 23
-Les frais de mise à disposition sont facturés selon le temps
+Art. 2324) Les frais de mise à disposition sont facturés selon le temps
 consacré et pour les fournitures, selon les frais effectifs. Un montant minimum
 de 50 francs sera perçu.
 
@@ -804,21 +778,27 @@ Art. 25
 
 Le présent arrêté entrera en vigueur le 1er janvier 1996.
 
+22)
+
+Teneur selon A du 28 novembre 2001 (FO 2001 N° 91) et A du 6 mai 2009 (FO 2009 N° 18)
+Introduit selon A du 6 mai 2009 (FO 2009 N° 18)
+24)
+Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
+25)
+RLN VI 306
+23)
+
+7
+
+215.421.1
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-24)
-25)
-
 8
 
-Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
-RLN VI 306
-
 215.421.1
-
 ANNEXE
 
 Tableau des émoluments perçus pour la mise à jour par le
@@ -834,55 +814,20 @@ Mensura-tion
 complètement
 numérique
 
-Mutation de limite
-
+MANDAT
+MANDAT
+MANDAT
 MANDAT
 
 388.00
-
-440.00
-
-1.2
-
-Mutation de bâtiment
-
-MANDAT
-
 128.00
-
-178.00
-
-1.3
-
-Mutation d’élément de situation
-
-MANDAT
-
 164.00
-
-221.00
-
-1.4
-
-Rétablissement
-
-MANDAT
-
 196.00
 
+440.00
+178.00
+221.00
 207.00
-
-2.
-
-TRAVAUX DE TERRAIN
-
-2.1
-2.11
-2.12
-2.13
-2.14
-2.15
-2.16
 
 PFP
 PFP
@@ -908,8 +853,8 @@ PFP
 2.110
 2.111
 2.112
+2.2
 
-Points fixes planimétriques
 Recherche / Signalisation
 Recherche avec moyens aux. / Signalisation
 Rétablissement avec instrument
@@ -925,6 +870,7 @@ Dét. altimétrique par nivel. trigonométrique
 Reconnaissance et mesures / nouveau point
 Mesures sur point de rattachement
 Mesures de repérage excentrique
+Points limites
 
 PFP
 PFP
@@ -956,7 +902,6 @@ PFP
 80.00
 60.00
 
-2.2
 2.21
 2.22
 2.23
@@ -966,8 +911,8 @@ PFP
 2.27
 2.28
 2.29
+2.3
 
-Points limites
 Recherche
 Recherche avec moyens auxiliaires
 Rétablissement PL
@@ -977,6 +922,7 @@ Implantation avec conditions
 Implantation d’après éléments calculés
 Détermination de limite à l’int. De bâtiments
 Levé de PL et PLX
+Situation
 
 PL
 PL
@@ -1008,11 +954,9 @@ PL/PLX
 80.00
 20.00
 
-2.3
 2.31
 2.32
 
-Situation
 Levé/mesurage de points de situation
 Levé double de points de situation
 
@@ -1030,21 +974,28 @@ PT
 TRAVAUX DE MATERIALISATION
 
 3.1
-3.11
-3.12
 
 Types standards
+
+3.11
+3.12
+3.13
+
 Pose d’une nouvelle borne
 Redressement et calage d’une borne
+Surélévation d’une borne existante
 
+PCE
 PCE
 PCE
 
 84.00
 40.00
+105.00
 
 84.00
 40.00
+105.00
 
 N°
 
@@ -1055,6 +1006,29 @@ Position
 MANDAT
 
 1.1
+1.2
+1.3
+1.4
+
+Mutation de limite
+Mutation de bâtiment
+Mutation d’élément de situation
+Rétablissement
+
+2.
+
+TRAVAUX DE TERRAIN
+
+2.1
+
+Points fixes planimétriques
+
+2.11
+2.12
+2.13
+2.14
+2.15
+2.16
 
 26)
 
@@ -1063,74 +1037,67 @@ Teneur selon A du 6 mai 2009 (FO 2009 N° 18)
 9
 
 215.421.1
-3.13
 3.14
 3.15
 3.16
 3.17
+3.2
 
-Surélévation d’une borne existante
 Abaissement d’une borne existante
 Percement d’un trou et peinture sur borne
 Pose d’une cheville avec tampon
 Scellement d’une cheville avec ciment
+Types complémentaires
 
 PCE
 PCE
 PCE
 PCE
-PCE
 
-105.00
 105.00
 12.00
 19.00
 32.00
 
 105.00
-105.00
 12.00
 19.00
 32.00
 
-3.2
 3.21
 3.22
 3.23
 3.24
+3.3
+3.4
 
-Types complémentaires
 Bétonnage d’une borne
 Pose d’un regard en fonte
 Découpe et rhabillage de revêtement
 Extraction de pierres ou rocher
-
-PCE
-PCE
-PCE
-PCE
-
-62.00
-52.00
-109.00
-62.00
-
-62.00
-52.00
-109.00
-62.00
-
-3.3
-
 Matériel, fournitures
+Matérialisation différée
 
-3.4
+PCE
+PCE
+PCE
+PCE
+
+62.00
+52.00
+109.00
+62.00
+
+62.00
+52.00
+109.00
+62.00
+
 3.41
 3.42
 3.43
 3.44
 
-Matérialisation différée
 De 1 à 5 points
 De 6 à 10 points
 De 11 à 15 points
@@ -1156,11 +1123,13 @@ PCE
 TRAVAUX DE BUREAU
 
 4.1
+
+Points fixes planimétriques
+
 4.11
 4.12
 4.13
 
-Points fixes planimétriques
 Calcul d’orientation de direction
 Calcul des altitudes
 Mise à jour fichiers/plans: PFP en vigueur
@@ -1173,6 +1142,7 @@ Dét. de nouv. PFP3 sans matérialisation
 Etablissement de fiche signalétique
 Mise à jour des plans: PFP supprimés
 – autres plans: PFP supprimés
+Points limites
 
 PFP
 PFP
@@ -1212,26 +1182,6 @@ PFP
 73.00
 26.00
 4.00
-
-Points limites
-Calcul d’éléments d’implantation
-Mise à jour fichiers/plans; rétablissement
-– autres plans
-Calcul d’un levé contrôlé
-Calcul d’un point aligné ou sur un cercle
-Calcul avec condition
-Calcul selon projet
-Ajustage pour digitalisation
-Dét. de coordonnées par digitalisation
-Calcul d’élément d’implantation
-Contrôle après matérialisation
-Calcul de rayon de cercle
-Calcul de point auxiliaire
-Mise à jour des plans: nouveaux PL
-– autres plans
-Radiation de coordonnées de PL
-Mise à jour des plans: PL supprimés
-– autres plans
 
 PL
 PL
@@ -1290,18 +1240,47 @@ PL
 23.00
 9.00
 
+4.3
+
+Calcul d’éléments d’implantation
+Mise à jour fichiers/plans; rétablissement
+– autres plans
+Calcul d’un levé contrôlé
+Calcul d’un point aligné ou sur un cercle
+Calcul avec condition
+Calcul selon projet
+Ajustage pour digitalisation
+Dét. de coordonnées par digitalisation
+Calcul d’élément d’implantation
+Contrôle après matérialisation
+Calcul de rayon de cercle
+Calcul de point auxiliaire
+Mise à jour des plans: nouveaux PL
+– autres plans
+Radiation de coordonnées de PL
+Mise à jour des plans: PL supprimés
+– autres plans
 Situation (y . c. bâtiments)
+
+4.31
+4.32
+4.33
+
 Calcul de points de situation
 Calcul de points de situation contrôlés
+Calcul lié à conditions géométriques
 
 PT
 PT
+PT
 
+–
 –
 –
 
 6.00
 10.00
+6.00
 
 4.14
 4.15
@@ -1325,23 +1304,14 @@ PT
 4.213
 4.214
 4.215
-4.3
-4.31
-4.32
 
 10
 
 215.421.1
-Calcul lié à conditions géométriques
-Ajustage pour digitalisation
-Dét. de coordonnées par digitalisation
-Mise à jour des plans: nouvelle situation
-– autres plans
-Radiation de coordonnées de points de sit.
-Mise à jour des plans: situation supprimée
-– autres plans
+4.34
+4.35
+4.36
 
-PT
 PLAN
 PT
 PT
@@ -1350,7 +1320,6 @@ PT
 PT
 PT
 
-–
 20.00
 0.80
 12.00
@@ -1359,7 +1328,6 @@ PT
 13.00
 4.00
 
-6.00
 20.00
 0.80
 6.00
@@ -1369,12 +1337,21 @@ PT
 4.00
 
 4.4
+
+Ajustage pour digitalisation
+Dét. de coordonnées par digitalisation
+Mise à jour des plans: nouvelle situation
+– autres plans
+Radiation de coordonnées de points de sit.
+Mise à jour des plans: situation supprimée
+– autres plans
+Surfaces
+
 4.41
 4.42
 4.43
 4.44
 
-Surfaces
 Calcul de surf./mise à jour fich. et tabl. mut.
 Calcul des surfaces partielles
 Calcul de surf. de nature/mise à jour fich.
@@ -1410,10 +1387,6 @@ HEURE
 
 32.00
 
-4.33
-4.34
-4.35
-4.36
 4.37
 4.38
 
