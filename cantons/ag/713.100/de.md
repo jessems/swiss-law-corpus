@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.100"
 title: "Gesetz über Raumentwicklung und Bauwesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/1563/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/713.100/versions/1757/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/471"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Raumentwicklung und Bauwesen[^1] \*
 
 (Baugesetz, BauG)
 
-Vom 19.01.1993 (Stand 01.01.2013)
+Vom 19.01.1993 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -80,7 +80,7 @@ beschliesst:
 
 ###### § 7a \* Programm- bzw. Leistungsvereinbarungen mit dem Bund
 
-<sup>1</sup> Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und beschlossenen Ziele endgültig zuständig für den Abschluss von Programm- beziehungsweise Leistungsvereinbarungen gemäss Art. 18d des Bundesgesetzes über den Natur- und Heimatschutz (NHG) vom 1. Juli 1966[^3], Art. 8 des Bundesgesetzes über den Wasserbau vom 21. Juni 1991[^4], Art. 49a des Bundesgesetzes über die Nationalstrassen (NSG) vom 8. März 1960[^5], Art. 50 Abs. 1 lit. b des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 1983[^6] und Art. 61 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom 24. Januar 1991[^7].
+<sup>1</sup> Der Regierungsrat ist im Rahmen der beschlossenen Budgetmittel und Verpflichtungskredite sowie der beschlossenen Ziele endgültig zuständig für den Abschluss von Programm- beziehungsweise Leistungsvereinbarungen gemäss Art. 18d des Bundesgesetzes über den Natur- und Heimatschutz (NHG) vom 1. Juli 1966[^3], Art. 8 des Bundesgesetzes über den Wasserbau vom 21. Juni 1991[^4], Art. 49a des Bundesgesetzes über die Nationalstrassen (NSG) vom 8. März 1960[^5], Art. 50 Abs. 1 lit. b des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 1983[^6] und Art. 61 des Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom 24. Januar 1991[^7]. \*
 
 # 2. Die Raumentwicklung
 
@@ -1771,6 +1771,7 @@ Bd. 14 S. 309
 | 13.12.2011 | 01.08.2012 | § 72 Abs. 1, lit. e) | eingefügt | 2012/4-03 |
 | 13.12.2011 | 01.08.2012 | § 72 Abs. 3 | aufgehoben | 2012/4-03 |
 | 17.01.2012 | 01.09.2012 | § 61 Abs. 1 | geändert | 2012/5-03 |
+| 05.06.2012 | 01.08.2013 | § 7a Abs. 1 | geändert | 2013/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1789,6 +1790,7 @@ Bd. 14 S. 309
 | § 6 Abs. 1, lit. b) | 10.03.2009 | 01.01.2010 | geändert | 2009 S. 237 |
 | § 6 Abs. 2 | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
 | § 7a | 26.06.2007 | 01.01.2008 | eingefügt | 2007 S. 334 |
+| § 7a Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 9 Abs. 2 | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
 | § 9 Abs. 3 | 10.03.2009 | 01.01.2010 | aufgehoben | 2009 S. 237 |
 | § 10 | 10.03.2009 | 01.01.2010 | Titel geändert | 2009 S. 237 |
