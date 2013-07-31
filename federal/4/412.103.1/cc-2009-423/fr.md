@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/423"
 title: "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)"
 short: "OMPr"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20130101-fr-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20130801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20130801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la maturité professionnelle fédérale
 412.103.1
 
 (OMPr)
-du 24 juin 2009 (Etat le 1er janvier 2013)
+du 24 juin 2009 (Etat le 1er août 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 25, al. 5, de la loi fédérale du 13 décembre 2002 sur la formation
@@ -909,23 +909,23 @@ Abrogation et modification du droit en vigueur
 1 L’ordonnance du 30 novembre 1998 sur la maturité professionnelle5 est abrogée.
 2 …6
 
-Art. 36
+Art. 367
 
 Dispositions transitoires
 
 1 L’ancien droit s’applique aux candidats qui ont commencé la formation menant à
 
-la maturité professionnelle avant le 1er janvier 2014.7
+la maturité professionnelle avant le 1er janvier 2015.
 2 La répétition de l’examen de maturité professionnelle aux conditions de l’ancien
 
-droit a lieu pour la dernière fois en 2018.
+droit a lieu pour la dernière fois en 2019.
 3 Le plan d’études cadre est édicté le 31 décembre 2012 au plus tard.
 4 Les prescriptions cantonales sont adaptées à la présente ordonnance le 31 décem-
 
-bre 2012 au plus tard.
+bre 2014 au plus tard.
 5 Les plans d’études des filières de formation reconnues sont adaptés à la présente
 
-ordonnance le 31 décembre 2013 au plus tard.
+ordonnance le 31 décembre 2014 au plus tard.
 Art. 37
 
 Entrée en vigueur
@@ -940,4 +940,5 @@ La présente ordonnance entre en vigueur le 1er août 2009.
 
 [RO 1999 1367, 2004 5041]
 La mod. peut être consultées au RO 2009 3447.
-RO 2009 4703
+Nouvelle teneur selon le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 1er août 2013
+(RO 2013 2315).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/423"
 title: "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)"
 short: "BMV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20130101-de-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20130801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20130801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 412.103.1
 
 (Berufsmaturitätsverordnung, BMV)
-vom 24. Juni 2009 (Stand am 1. Januar 2013)
+vom 24. Juni 2009 (Stand am 1. August 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 Absatz 5 des Berufsbildungsgesetzes vom
@@ -860,30 +860,32 @@ Aufhebung und Änderung bisherigen Rechts
 1 Die Berufsmaturitätsverordnung vom 30. November 19985 wird aufgehoben.
 2 …6
 
-Art. 36
+Art. 367
 
 Übergangsbestimmungen
 
 1 Für
 
-Berufsmaturandinnen und Berufsmaturanden, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2014 begonnen haben, gilt das bisherige Recht.
+Berufsmaturandinnen und Berufsmaturanden, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2015 begonnen haben, gilt das bisherige Recht.
 
-2 Die Wiederholung der Berufsmaturitätsprüfung findet letztmals 2018 nach bishe-
+2 Die Wiederholung der Berufsmaturitätsprüfung findet letztmals 2019 nach bishe-
 
 rigem Recht statt.
 3 Der Rahmenlehrplan wird bis zum 31. Dezember 2012 erlassen.
 4 Die kantonalen Vorschriften werden dieser Verordnung bis zum 31. Dezember
 
-2012 angepasst.
-5 Die Lehrpläne für anerkannte Bildungsgänge werden bis zum 31. Dezember 2013
+2014 angepasst.
+5 Die Lehrpläne für anerkannte Bildungsgänge werden bis zum 31. Dezember 2014
 
 angepasst.
-
 5
 6
+7
 
 [AS 1999 1367, 2004 5041]
 Die Änderung kann unter AS 2009 3447 konsultiert werden.
+Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2315).
 
 11
 
