@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.112"
 title: "Reglement zum Schulgesetz"
 lang: "de"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/108862/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/108872/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20475"
 format: "pdf"
 ---
@@ -15,19 +15,17 @@ Kanton Zug
 
 Reglement
 zum Schulgesetz *
-Vom 10. Juni 1992 (Stand 1. August 2008)
+Vom 10. Juni 1992 (Stand 1. August 2013)
 
 Der Bildungsrat des Kantons Zug,
-gestützt auf § 14, § 65 Abs. 3 Bst. f und § 75 Abs. 1 des Schulgesetzes vom
-27. September 19901) und § 5 Abs. 1 des Gesetzes über die kantonalen
-Schulen vom 27. September 19902), *
+gestützt auf § 65 Abs. 3a des Schulgesetzes vom 27. September 19901), *
 beschliesst:
 
 1. Allgemeine Bestimmungen
 § 1
 Geltungsbereich
 1
-Dieses Reglement enthält die Ausführungsbestimmungen zum Schulgesetz, soweit sie vom Bildungsrat zu erlassen sind. *
+Dieses Reglement enthält besondere Bestimmungen zum Schulgesetz, soweit sie vom Bildungsrat zu erlassen sind. *
 2
 In speziellen Erlassen geregelt sind die Bereiche Promotion an den öffentlichen Schulen und Übertrittsverfahren. *
 § 2
@@ -40,24 +38,21 @@ Wo dieser Erlass für Personen und Funktionsträger männliche oder weibliche Be
 Lehrpläne
 1
 Die Lehrpläne dienen den Lehrpersonen als Grundlage für den Unterricht.
-
+2
+Die in den Lehrplänen umschriebenen Grobziele sind verbindlich. Sie bestimmen, welche Kenntnisse, Fertigkeiten, Einstellungen und Verhaltensweisen der Schüler bei der Arbeit in einem Themenkreis erwerben soll.
+3
+Lehrpläne werden in der Regel vor ihrer Einführung erprobt und der Lehrerschaft und den Schulbehörden vorgestellt.
 1)
-2)
 
 BGS 412.11
-BGS 414.11
 
 GS 24, 71
 
 1
 
 412.112
-2
-
-Die in den Lehrplänen umschriebenen Grobziele sind verbindlich. Sie bestimmen, welche Kenntnisse, Fertigkeiten, Einstellungen und Verhaltensweisen der Schüler bei der Arbeit in einem Themenkreis erwerben soll.
-3
-Lehrpläne werden in der Regel vor ihrer Einführung erprobt und der Lehrerschaft und den Schulbehörden vorgestellt.
 4
+
 Die Stundentafel ist Grundlage für die Verteilung der Unterrichtszeit auf
 die einzelnen Fächer und Fächergruppen. Fächerübergreifender Unterricht,
 Projekt- und Blockunterricht sind möglich. *
@@ -71,25 +66,26 @@ Zur Bewilligung anderer Organisationsformen im Sinne von § 32 des
 Schulgesetzes hat der Gemeinderat der Direktion für Bildung und Kultur ein
 begründetes Gesuch einzureichen und das beantragte Modell zu beschreiben. *
 § 4
-Unterrichtszeiten
+Unterrichts- und Blockzeiten *
 1
 Die Ansetzung der Unterrichtszeiten und die Regelung der Pausendauer
 sind Sache der Gemeinden.
 2
-Die Stundenpläne der Vorschul- und der Primarstufe sind so zu gestalten,
-dass alle Schüler der Primarstufe einer Gemeinde an fünf Vormittagen während mindestens drei Stunden (vier Zeiteinheiten zu 45 Minuten exkl. Pausen) gleichzeitig den Unterricht besuchen oder sich in der Obhut der Schule
-befinden. *
+Die Stundenpläne der Primarstufe sind so zu gestalten, dass alle Schüler
+der Primarstufe einer Gemeinde an fünf Vormittagen während mindestens
+drei Stunden (vier Zeiteinheiten zu 45 Minuten exkl. Pausen) gleichzeitig
+den Unterricht besuchen oder sich in der Obhut der Schule befinden. *
 3
-Im Jahreskurs vor dem Übertritt in die Primarstufe gilt für den Kindergarten an mindestens vier Vormittagen eine minimale Unterrichtsdauer von
-drei Stunden (exkl. Auffangzeit). *
+Im obligatorischen Kindergarten gilt an mindestens vier Vormittagen eine
+minimale Unterrichtsdauer von drei Stunden (exkl. Auffangzeit). *
 4
 Bei unvorhergesehener Abwesenheit einer Lehrperson darf die Klasse
 nicht nach Hause entlassen werden; sie ist in der Schule zu betreuen. *
 
+3. … *
+
 2
 
-412.112
-3. … *
 § 5*
 
 …
@@ -98,6 +94,37 @@ nicht nach Hause entlassen werden; sie ist in der Schule zu betreuen. *
 
 …
 
+412.112
+3a Besondere Förderung *
+§ 6a *
+Lernzielanpassungen
+1
+Lernzielanpassungen sind Massnahmen der besonderen Förderung.
+2
+Vorübergehende Lernzielanpassungen in einem oder mehreren Fächern
+können in der Regel für maximal zwei Jahre angeordnet werden, dies
+a) als Folge eines besonderen Ereignisses;
+b) bei Schülern mit ungenügenden Deutschkenntnissen;
+c) bei Schülern mit fehlendem Fremdsprachenunterricht vor der Wohnsitznahme im Kanton Zug.
+3
+Überdauernde Lernzielanpassungen in einem oder mehreren Fächern können angeordnet werden, wenn die Lernziele deutlich nicht erreicht werden
+und die mutmassliche Leistungsentwicklung zeigt, dass dies auch künftig
+der Fall sein wird.
+4
+In Ausnahmefällen ist im Zusammenhang mit überdauernden Lernzielanpassungen eine Dispensation von einem oder mehreren Fächern möglich.
+§ 6b *
+Laufbahnbestimmende Massnahmen
+1
+Laufbahnbestimmende Massnahmen sind die überdauernden Lernzielanpassungen in mehreren Fächern oder die Zuweisung in eine Kleinklasse für
+besondere Förderung.
+§ 6c *
+Schulisches Standortgespräch
+1
+Bei Schülern mit besonderer Förderung finden regelmässig schulische
+Standortgespräche mit allen Beteiligten statt.
+2
+Förderziele, Massnahmen, Zuständigkeiten sowie die Dauer bis zur Überprüfung werden protokolliert.
+
 4. Hausaufgaben
 § 7
 Grundsatz
@@ -105,7 +132,11 @@ Grundsatz
 Die Hausaufgaben dienen dazu,
 a) die in der Schule erworbenen Kenntnisse zu festigen;
 b) die Schüler durch persönliches Beobachten und angemessene Materialbeschaffung für den Unterricht zu interessieren;
-c) den Eltern einen Einblick in die schulische Arbeit der Kinder zu ermöglichen.
+c) * den Erziehungsberechtigten einen Einblick in die schulische Arbeit
+der Kinder zu ermöglichen.
+3
+
+412.112
 § 8
 Umfang
 1
@@ -127,9 +158,6 @@ e) während den Schulferien;
 f)
 bis und mit 4. Primarklasse von Mittwoch auf den Donnerstag.
 
-3
-
-412.112
 5. Schuldienste
 § 9
 Verkehrsinstruktion
@@ -142,6 +170,9 @@ Pro Schuljahr hat die Verkehrsinstruktion im Kindergarten und in der Primarstufe
 …
 
 6. … *
+
+4
+
 § 11 *
 
 …
@@ -150,6 +181,7 @@ Pro Schuljahr hat die Verkehrsinstruktion im Kindergarten und in der Primarstufe
 
 …
 
+412.112
 7. Planungs- und Kontrollaufgaben des Lehrers
 § 13
 1
@@ -159,44 +191,14 @@ in Trimester- oder Wochenplänen zu erfolgen.
 Die tägliche Kurzvorbereitung ist im Unterrichtsheft festzuhalten. Jeder
 Lehrer hat Notentabellen oder Beobachtungsunterlagen und eine Absenzenkontrolle, der Klassenlehrer zudem eine Schulchronik zu führen. Die Notentabellen sind von den Gemeinden zu archivieren.
 
-8. Lehrerweiterbildung *
-§ 14
-Inhalt
-1
-Die Lehrerweiterbildung dient der Förderung der Selbst-, Sach- und Sozialkompetenz des Lehrers und unterstützt die Weiterentwicklung der Schule. *
-2
-Sie beinhaltet insbesondere folgende Bereiche:
-a) Entwicklung und Förderung des Schülers;
-b) Persönlichkeit der Lehrperson;
-c) Gestaltung des Unterrichts;
-4
+8. … *
+§ 14 *
 
-412.112
-d)
-e)
-f)
-g)
-h)
-i)
+…
 
-Arbeit mit Lehrplänen und Lehrmitteln;
-Weiterentwicklung der Schule;
-Reflexion der Berufsarbeit;
-Förderung der Zusammenarbeit mit Eltern, Kollegen und Behörden;
-Qualifizierung für besondere Funktionen;
-Schule und Gesellschaft als soziales System.
+§ 15 *
 
-§ 15
-Kantonale Kurse
-1
-Die kantonalen Kurse werden vom Bildungsrat festgelegt. *
-2
-Antragsberechtigt sind:
-a) die Lehrerfortbildungskommission, welche die Begehren der Lehrerschaft und der Lehrergrundausbildung berücksichtigt;
-b) Schulbehörden;
-c) Projektleiter und Fachbeauftragte.
-3
-Die Einzelheiten der Organisation werden in erziehungsrätlichen Weisungen geregelt.
+…
 
 9. Konferenzen
 § 16
@@ -247,9 +249,9 @@ Die Entschädigung für die Konferenzen richtet sich nach separaten Beschlüssen
 
 …
 
-12. Privatschulen
+12. Privatschulen und Privatschulung *
 § 24 *
-Kantonale Anerkennung
+Privatschulen *
 1
 Die Direktion für Bildung und Kultur anerkennt Privatschulen, die den
 Unterricht der obligatorischen Schulzeit anbieten, wenn sie folgende Voraussetzungen erfüllen:
@@ -266,13 +268,35 @@ gemacht werden.
 
 412.112
 § 25
-Primar- und Sekundarstufe I
+Abgabe zugerische Zeugnisse *
 1
 Der Bildungsrat kann Privatschulen die Abgabe der zugerischen Zeugnisse
-bewilligen, wenn sie die zugerischen Lehrpläne verwenden, die gleiche Stufenbezeichnung benützen und nur Schüler aufnehmen, die auch an den öffentlich-rechtlichen Schulen diesen Stufen zugewiesen würden. *
+bewilligen, wenn sie die zugerischen Lehrpläne verwenden, die gleiche Stufenbezeichnung benützen und nur Schüler aufnehmen, die auch an den öffentlich-rechtlichen Schulen den entsprechenden Schularten zugewiesen
+würden. *
 2
 …*
+§ 25a *
+Privatschulung
+1
+Die Direktion für Bildung und Kultur bewilligt Privatschulung während
+der obligatorischen Schulzeit, wenn folgende Voraussetzungen erfüllt sind:
+a) der Besuch einer öffentlich-rechtlichen oder privaten Schule ist nicht
+möglich;
+b) Zielerreichung gemäss Lehrplänen der Bildungsdirektorenkonferenz
+Zentralschweiz bzw. des Herkunftslandes;
+c) Zustimmung zur jährlichen Prüfung durch die Schulaufsicht, ob die
+gemäss den Lehrplänen vorgeschriebenen Lernziele erreicht werden;
+d) Unterrichtserteilung durch Lehrpersonen mit einem von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren anerkannten
+Lehrdiplom oder einer Lehrbewilligung der Direktion für Bildung und
+Kultur;
+e) Gewähr, dass die Schüler weder psychologisch noch religiös abhängig
+gemacht werden;
+f)
+Nachweis über die Gewährleistung der sozialen Integration der Kinder.
 
+7
+
+412.112
 13. Schlussbestimmungen
 § 26
 Aufgehobene Erlasse
@@ -295,12 +319,12 @@ Dieses Reglement tritt am 1. August 1992 in Kraft. *
 3)
 4)
 
+8
+
 GS 19, 721
 GS 20, 233
 GS 21, 119
 nicht in GS
-
-7
 
 412.112
 
@@ -341,8 +365,7 @@ Beschluss
 19.06.2008
 19.06.2008
 19.06.2008
-
-8
+08.07.2013
 
 Inkrafttreten
 01.08.1992
@@ -380,6 +403,7 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 01.08.2008
+01.08.2013
 
 Element
 Erlass
@@ -417,6 +441,7 @@ Titel 10.
 § 19
 § 20
 § 21
+Ingress
 
 Änderung
 Erstfassung
@@ -454,6 +479,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 24, 71
@@ -491,6 +517,107 @@ GS 29, 821
 GS 29, 821
 GS 29, 821
 GS 29, 821
+GS 2013/041
+
+9
+
+412.112
+Beschluss
+08.07.2013
+08.07.2013
+08.07.2013
+08.07.2013
+08.07.2013
+08.07.2013
+08.07.2013
+08.07.2013
+08.07.2013
+08.07.2013
+08.07.2013
+08.07.2013
+08.07.2013
+08.07.2013
+08.07.2013
+08.07.2013
+08.07.2013
+
+10
+
+Inkrafttreten
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+
+Element
+§ 1 Abs. 1
+§4
+§ 4 Abs. 2
+§ 4 Abs. 3
+Titel 3a
+§ 6a
+§ 6b
+§ 6c
+§ 7 Abs. 1, c)
+Titel 8.
+§ 14
+§ 15
+Titel 12.
+§ 24
+§ 25
+§ 25 Abs. 1
+§ 25a
+
+Änderung
+geändert
+Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+Titel geändert
+Titel geändert
+geändert
+eingefügt
+
+GS Fundstelle
+GS 2013/041
+GS 2013/041
+GS 2013/041
+GS 2013/041
+GS 2013/041
+GS 2013/041
+GS 2013/041
+GS 2013/041
+GS 2013/041
+GS 2013/041
+GS 2013/041
+GS 2013/041
+GS 2013/041
+GS 2013/041
+GS 2013/041
+GS 2013/041
+GS 2013/041
 
 412.112
 
@@ -499,73 +626,75 @@ Element
 Erlass
 Erlasstitel
 Ingress
+Ingress
+§ 1 Abs. 1
 § 1 Abs. 1
 § 1 Abs. 2
 § 3 Abs. 4
 § 3 Abs. 5
 § 3bis Abs. 1
+§4
 § 4 Abs. 2
+§ 4 Abs. 2
+§ 4 Abs. 3
 § 4 Abs. 3
 § 4 Abs. 4
 Titel 3.
 §5
 §6
+Titel 3a
+§ 6a
+§ 6b
+§ 6c
+§ 7 Abs. 1, c)
 § 8 Abs. 3, c)
 § 10
 Titel 6.
 § 11
 § 12
 Titel 8.
+Titel 8.
+§ 14
 § 14 Abs. 1
+§ 15
 § 15 Abs. 1
 § 16 Abs. 1
-§ 17
-Titel 10.
-§ 19
-§ 20
-§ 21
-Titel 11.
-§ 22
-§ 23
-§ 24
-§ 25 Abs. 1
-§ 25 Abs. 2
-§ 27 Abs. 1
 
 Beschluss
 10.06.1992
 09.07.2007
 09.07.2007
+08.07.2013
+09.07.2007
+08.07.2013
+09.07.2007
+27.03.1995
 09.07.2007
 09.07.2007
+08.07.2013
+09.07.2007
+08.07.2013
+09.07.2007
+08.07.2013
+09.07.2007
+09.07.2007
+09.07.2007
+09.07.2007
+08.07.2013
+08.07.2013
+08.07.2013
+08.07.2013
+08.07.2013
 27.03.1995
 09.07.2007
 09.07.2007
 09.07.2007
 09.07.2007
 09.07.2007
+08.07.2013
+08.07.2013
 09.07.2007
-09.07.2007
-09.07.2007
-27.03.1995
-09.07.2007
-09.07.2007
-09.07.2007
-09.07.2007
-09.07.2007
-09.07.2007
-09.07.2007
-09.07.2007
-09.07.2007
-19.06.2008
-19.06.2008
-19.06.2008
-19.06.2008
-09.07.2007
-09.07.2007
-09.07.2007
-09.07.2007
-09.07.2007
+08.07.2013
 09.07.2007
 09.07.2007
 
@@ -573,36 +702,37 @@ Inkrafttreten
 01.08.1992
 01.08.2007
 01.08.2007
+01.08.2013
+01.08.2007
+01.08.2013
+01.08.2007
+01.08.1995
 01.08.2007
 01.08.2007
+01.08.2013
+01.08.2007
+01.08.2013
+01.08.2007
+01.08.2013
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
 01.08.1995
 01.08.2007
 01.08.2007
 01.08.2007
 01.08.2007
 01.08.2007
+01.08.2013
+01.08.2013
 01.08.2007
-01.08.2007
-01.08.2007
-01.08.1995
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2008
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
-01.08.2007
+01.08.2013
 01.08.2007
 01.08.2007
 
@@ -617,67 +747,167 @@ geändert
 geändert
 geändert
 geändert
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
+Titel geändert
 geändert
 geändert
 geändert
 geändert
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
 geändert
 aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
 geändert
 
 GS Fundstelle
 GS 24, 71
 GS 29, 283
 GS 29, 283
+GS 2013/041
+GS 29, 283
+GS 2013/041
+GS 29, 283
+GS 25, 157
 GS 29, 283
 GS 29, 283
+GS 2013/041
+GS 29, 283
+GS 2013/041
+GS 29, 283
+GS 2013/041
+GS 29, 283
+GS 29, 283
+GS 29, 283
+GS 29, 283
+GS 2013/041
+GS 2013/041
+GS 2013/041
+GS 2013/041
+GS 2013/041
 GS 25, 157
 GS 29, 283
 GS 29, 283
 GS 29, 283
 GS 29, 283
 GS 29, 283
+GS 2013/041
+GS 2013/041
 GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 25, 157
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 29, 821
-GS 29, 821
-GS 29, 821
-GS 29, 821
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 29, 283
-GS 29, 283
+GS 2013/041
 GS 29, 283
 GS 29, 283
 
-9
+11
+
+412.112
+Element
+§ 17
+Titel 10.
+§ 19
+§ 20
+§ 21
+Titel 11.
+§ 22
+§ 23
+Titel 12.
+§ 24
+§ 24
+§ 25
+§ 25 Abs. 1
+§ 25 Abs. 1
+§ 25 Abs. 2
+§ 25a
+§ 27 Abs. 1
+
+12
+
+Beschluss
+09.07.2007
+19.06.2008
+19.06.2008
+19.06.2008
+19.06.2008
+09.07.2007
+09.07.2007
+09.07.2007
+08.07.2013
+09.07.2007
+08.07.2013
+08.07.2013
+09.07.2007
+08.07.2013
+09.07.2007
+08.07.2013
+09.07.2007
+
+Inkrafttreten
+01.08.2007
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2008
+01.08.2007
+01.08.2007
+01.08.2007
+01.08.2013
+01.08.2007
+01.08.2013
+01.08.2013
+01.08.2007
+01.08.2013
+01.08.2007
+01.08.2013
+01.08.2007
+
+Änderung
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+totalrevidiert
+Titel geändert
+Titel geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+geändert
+
+GS Fundstelle
+GS 29, 283
+GS 29, 821
+GS 29, 821
+GS 29, 821
+GS 29, 821
+GS 29, 283
+GS 29, 283
+GS 29, 283
+GS 2013/041
+GS 29, 283
+GS 2013/041
+GS 2013/041
+GS 29, 283
+GS 2013/041
+GS 29, 283
+GS 2013/041
+GS 29, 283
