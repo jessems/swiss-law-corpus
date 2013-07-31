@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.101"
 title: "Règlement général de l'Université"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/188569/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/188570/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32628"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ général de l'Université (RGU)
 
 Etat au
 er
-1 août 2008
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'Université, du 26 juin 19961);
@@ -61,15 +61,20 @@ faculté.
 D'autres enseignements peuvent être dispensés, destinés à compléter la
 formation des étudiants sans être validés par des examens.
 
-FO 1997 No 70
+o
+
+FO 1997 N 70
 1)
 RSN 416.10
 2)
-Abrogé par A du 20 août 2008 (FO 2008 N° 40) avec effet rétroactif au 1er août 2008
+er
+Abrogé par A du 20 août 2008 (FO 2008 N° 40) avec effet rétroactif au 1 août 2008
 3)
-Abrogés par A du 20 août 2008 (FO 2008 N° 40) avec effet rétroactif au 1er août 2008
+er
+Abrogés par A du 20 août 2008 (FO 2008 N° 40) avec effet rétroactif au 1 août 2008
 4)
-Abrogé par A du 20 août 2008 (FO 2008 N° 40) avec effet rétroactif au 1er août 2008
+er
+Abrogé par A du 20 août 2008 (FO 2008 N° 40) avec effet rétroactif au 1 août 2008
 
 1
 
@@ -155,8 +160,8 @@ secrétariat de la faculté.
 Délégué de l'Etat
 
 Art. 195) Conformément à l'article 8 de la loi sur l'Université, le Département
-de l'éducation, de la culture et des sports peut déléguer aux examens un
-représentant qui est chargé d'en contrôler la régularité.
+de l'éducation et de la famille peut déléguer aux examens un représentant qui
+est chargé d'en contrôler la régularité.
 
 Notes
 
@@ -167,20 +172,25 @@ représente une prestation insuffisante.
 
 Les conditions de réussite sont réglées par les règlements d'examens dans le
 cadre de séries groupées, d'examens isolés ou d'acquisition de crédits.
-Résultats
 
-Art. 21
 5)
 
 2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+
+416.101
+Résultats
+
+Art. 21
 
 1
 
 Les résultats sont communiqués au candidat au terme de la session.
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-416.101
 2
 
 Chaque candidat reçoit communication de ses résultats sous forme d'un
@@ -241,9 +251,9 @@ CHAPITRE 5
 Finance d'inscription
 Taxes
 
-Art. 26 1L'étudiant régulier, gradué ou auditeur s'acquitte, au début de
-chaque année académique, d'une finance d'inscription dont le montant est fixé
-par le Conseil d'Etat.
+Art. 26 1L'étudiant régulier, gradué ou auditeur s'acquitte, au début de chaque
+année académique, d'une finance d'inscription dont le montant est fixé par le
+Conseil d'Etat.
 2
 
 La finance d'inscription comprend:
@@ -259,7 +269,6 @@ Réduction
 
 Art. 27 1En cas d'immatriculation au semestre d'été, seule la moitié de la
 finance d'inscription est perçue pour la fin de l'année universitaire en cours.
-
 3
 
 416.101
@@ -305,6 +314,9 @@ Recueil de la législation neuchâteloise.
 
 4
 
-Abrogés par R du 11 octobre 2005 (FO 2005 n° 80) avec effet rétroactif au 1er octobre 2005
-Abrogés par R du 11 octobre 2005 (FO 2005 n° 80) avec effet rétroactif au 1er octobre 2005
+er
+
+Abrogés par R du 11 octobre 2005 (FO 2005 n° 80) avec effet rétroactif au 1 octobre 2005
+er
+Abrogés par R du 11 octobre 2005 (FO 2005 n° 80) avec effet rétroactif au 1 octobre 2005
 RLN III 556
