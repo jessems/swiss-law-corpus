@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121"
 title: "Mittelschulverordnung"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/131619/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/131633/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23415"
 format: "pdf"
 ---
@@ -46,16 +46,16 @@ générale.
 
 cantonale de maturité et de la Commission cantonale d'examen pour les écoles de culture générale
 Art. 3
-Collaboration entre le cycle secondaire II et le cycle tertiaire
-1 Les écoles moyennes cantonales d’une part, l’Université de Berne, la Haute école spécialisée bernoise
+Collaboration entre le degré secondaire II et le degré tertiaire [Teneur du 10. 1. 2013]
+1 Les écoles moyennes cantonales d'une part, l'Université de Berne, la Haute école spécialisée bernoise
 
-et la Haute école pédagogique germanophone, d’autre part, sont tenues de collaborer.
-2 La Direction de l’instruction publique institue une Commission gymnase – haute école qui traite
+et la Haute école pédagogique germanophone, d'autre part, sont tenues de collaborer.
+2 La Direction de l'instruction publique institue une Commission gymnase – haute école qui traite
 
 notamment des questions suivantes:
 a
 
-normes de qualité pour la maturité gymnasiale et le titre de fin d’études de culture générale ainsi
+normes de qualité pour la maturité gymnasiale et le titre de fin d'études de culture générale ainsi
 que leur évaluation permanente;
 
 b
@@ -125,11 +125,12 @@ Adoption des plans d’études
 privées délivrant un certificat de maturité reconnu.
 Art. 7
 Collaboration entre le secondaire I et le secondaire II
-Les gymnases cantonaux veillent à partager leurs expériences avec les écoles du cycle secondaire I dans
-leur zone de recrutement, notamment en ce qui concerne
+Les gymnases cantonaux veillent à partager leurs expériences avec les écoles du degré secondaire I
+[Teneur du 10. 1. 2013] dans leur zone de recrutement, notamment en ce qui concerne
+
 a
 
-la procédure d’admission,
+la procédure d'admission,
 
 b
 
@@ -195,22 +196,22 @@ Composition, organisation
 
 a
 
-des experts principaux et des expertes principales des disciplines d’examen et
+des experts principaux et des expertes principales des disciplines d'examen et
 
 b
 
-d’autres membres, en particulier pour les contacts avec d’autres formations du cycle secondaire
-II et avec des filières de hautes écoles ne comprenant pas les disciplines de maturité
-correspondantes.
+d'autres membres, en particulier pour les contacts avec d'autres formations du degré secondaire
+II [Teneur du 10. 1. 2013] et avec des filières de hautes écoles ne comprenant pas les disciplines
+de maturité correspondantes.
 
-2 La Direction de l’instruction publique nomme les membres et désigne le président ou la présidente. Au
+2 La Direction de l'instruction publique nomme les membres et désigne le président ou la présidente. Au
 
 surplus, la commission se constitue elle-même.
-3 Un représentant ou une représentante de l’Office de l’enseignement secondaire du 2e degré et de la
+3 Un représentant ou une représentante de l'Office de l'enseignement secondaire du 2e degré et de la
 
 formation professionnelle et de la Conférence des directions de gymnase prennent part aux séances de la
 CCM avec voix consultative.
-4 L’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle assure le
+4 L'Office de l'enseignement secondaire du 2e degré et de la formation professionnelle assure le
 
 secrétariat.
 Art. 14
@@ -484,8 +485,8 @@ examens de maturité spécialisée par voie d’ordonnance. [Teneur du 7. 5. 200
 de maturité spécialisée s’appliquent également aux formations dispensées par des institutions privées
 délivrant des titres de fin d’études d’école de culture générale reconnus. [Teneur du 7. 5. 2008]
 4. Autres formations générales débouchant sur des titres de fin d'études reconnus d'enseignement
-général du cycle secondaire II et formations spéciales préparant à l'entrée dans des filières de
-hautes écoles déterminées
+général du degré secondaire II [Teneur du 10. 1. 2013] et formations spéciales préparant à l'entrée
+dans des filières de hautes écoles déterminées
 Art. 29
 Passerelle maturité professionnelle – Université
 1 La passerelle maturité professionnelle – Université est proposée aux titulaires de certificats de maturité
@@ -653,32 +654,32 @@ conférences des directions de gymnase régionales.
 l’Office de l’enseignement secondaire du 2e degré et de la formation professionnelle.
 Art. 41
 2. Tâches
-1 La Conférence des directions de gymnase conseille l’Office de l’enseignement secondaire du 2e degré
+1 La Conférence des directions de gymnase conseille l'Office de l'enseignement secondaire du 2e degré
 
 et de la formation professionnelle
 a
 
-sur les questions d’ordre général concernant les gymnases et les formations gymnasiales et
+sur les questions d'ordre général concernant les gymnases et les formations gymnasiales et
 
 b
 
-sur les questions relatives aux plans d’études et aux moyens d’enseignement.
+sur les questions relatives aux plans d'études et aux moyens d'enseignement.
 
 2 La Conférence des directions de gymnase
 
 a
 
-pourvoit à l’organisation de la procédure d’admission,
+pourvoit à l'organisation de la procédure d'admission,
 
 b
 
-pourvoit à une mise en oeuvre uniforme des plans d’études cantonaux et en propose des
+pourvoit à une mise en oeuvre uniforme des plans d'études cantonaux et en propose des
 modifications,
 
 c
 
-propose à la Direction de l’instruction publique l’emploi obligatoire de moyens d’enseignement
-pour l’enseignement gymnasial de 9e année dans la partie germanophone du canton,
+propose à la Direction de l'instruction publique l'emploi obligatoire de moyens d'enseignement
+pour l'enseignement gymnasial de 9e année dans la partie germanophone du canton,
 
 d
 
@@ -686,14 +687,14 @@ soutient la coordination générale dans le domaine des formations gymnasiales,
 
 e
 
-soigne les relations avec la commission cantonale de maturité et avec les représentants du cycle
-secondaire I et
+soigne les relations avec la commission cantonale de maturité et avec les représentants du
+degré secondaire I [Teneur du 10. 1. 2013] et
 
 f
 
-représente les intérêts des écoles envers la Direction de l’instruction publique.
+représente les intérêts des écoles envers la Direction de l'instruction publique.
 
-3 Elle peut faire des propositions à l’Office de l’enseignement secondaire du 2e degré et de la formation
+3 Elle peut faire des propositions à l'Office de l'enseignement secondaire du 2e degré et de la formation
 
 professionnelle.
 Art. 42
@@ -1624,22 +1625,22 @@ termine conformément à ce droit, examen final et répétitions d’examens com
 
 délivrant un titre de fin d’études reconnu.
 Art. 93
-Modification d’actes législatifs
+Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-1. Ordonnance du 27 novembre 2002 sur l’organisation et les tâches de la Direction de l’instruction
-publique (Ordonnance d’organisation INS, OO INS): [RSB 152.221.181]
-2. Ordonnance du 22 février 1995 fixant les émoluments de l’administration cantonale (Ordonnance
+1. Ordonnance du 27 novembre 2002 sur l'organisation et les tâches de la Direction de l'instruction
+publique (Ordonnance d'organisation INS, OO INS): [RSB 152.221.181]
+2. Ordonnance du 22 février 1995 fixant les émoluments de l'administration cantonale (Ordonnance
 sur les émoluments; OEmo): [RSB 154.21]
-3. Ordonnance du 23 mai 2001 sur les écolages (OE): [Abrogée par O du 25. 6. 2008 sur les écolages
-(OE); RSB 430.171.1]
+3. Ordonnance du 23 mai 2001 sur les écolages (OE): [Abrogée, actuellement O du 10. 1. 2013 sur
+l'école obligatoire (OEO); RSB 432.211.1]
 
 4. Ordonnance du 28 mars 2007 sur le statut du corps enseignant (OSE): [RSB 430.251.0]
-5. Ordonnance du 4 août 1993 sur l’école obligatoire (OEO): [Abrogée par O du 28. 5. 2008 sur l'école
-obligatoire (OEO); RSB 432.211.1]
+5. Ordonnance du 4 août 1993 sur l'école obligatoire (OEO): [Abrogée, actuellement O du 10. 1. 2013
+sur l'école obligatoire (OEO); RSB 432.211.1]
 
 6. Ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et
-l’orientation professionnelle (OFOP): [RSB 435.111]
-7. Ordonnance du 5 avril 2006 sur l’octroi de subsides de formation (OSF): [RSB 438.312]
+l'orientation professionnelle (OFOP): [RSB 435.111]
+7. Ordonnance du 5 avril 2006 sur l'octroi de subsides de formation (OSF): [RSB 438.312]
 Art. 94
 Abrogation d’actes législatifs
 Les actes législatifs suivants sont abrogés:
@@ -1868,3 +1869,5 @@ Commission cantonale d'examen pour les écoles de culture générale commencée 
 2011 est prolongée jusqu'au 31 décembre 2015.
 2. Les changements nécessités par la présente modification dans la composition de la Commission
 cantonale d'examen pour les écoles de culture générale sont effectués le 1er janvier 2012.
+10.1.2013 O
+ROB 13–9 (art. 38); O sur l'école obligatoire (OEO); en vigueur dès le 1. 8. 2013
