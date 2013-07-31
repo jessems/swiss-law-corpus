@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.212"
 title: "Spitalverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.212/versions/1217/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/331.212/versions/1834/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1548"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Spitalverordnung
 
 (SpiV)
 
-Vom 02.11.2011 (Stand 01.01.2012)
+Vom 02.11.2011 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -91,7 +91,7 @@ beschliesst:
 
 ###### § 9 Grundsätze
 
-<sup>1</sup> Tarifverträge werden vom Regierungsrat jeweils für ein Kalenderjahr genehmigt.
+<sup>1</sup> Tarifverträge werden jeweils für ein Kalenderjahr genehmigt. \*
 
 <sup>2</sup> Sämtliche Regelungen zwischen den Tarifparteien, die direkt oder indirekt tarifwirksam sind, bedürfen einer Genehmigung.
 
@@ -171,19 +171,21 @@ Dr. Peter Grünenfelder
 
 # Anhänge
 
-- [Anhang 01: Anhang 1](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/2944)
+- [Anhang 01: Anhang 1](https://gesetzessammlungen.ag.ch/api/annex_document_dictionaries/6466)
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 02.11.2011 | 01.01.2012 | Erlass | Erstfassung | 2011/6-17 |
+| 10.04.2013 | 01.08.2013 | § 9 Abs. 1 | geändert | 2013/3-19 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 02.11.2011 | 01.01.2012 | Erstfassung | 2011/6-17 |
+| § 9 Abs. 1 | 10.04.2013 | 01.08.2013 | geändert | 2013/3-19 |
 
 [^1]: SAR 331.200
 [^2]: SAR 153.100
