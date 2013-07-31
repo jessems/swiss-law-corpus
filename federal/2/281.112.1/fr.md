@@ -4,8 +4,8 @@ sr: "281.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/101"
 title: "Ordonnance du DFJP du 9 février 2011 concernant la communication électronique dans le domaine des poursuites"
 lang: "fr"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20110901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20110901-fr-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20130801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20130801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance du DFJP
 concernant la communication électronique
 dans le domaine des poursuites pour dettes et des faillites
-du 9 février 2011 (Etat le 1er septembre 2011)
+du 9 février 2011 (Etat le 1er août 2013)
 
 Le Département fédéral de justice et police (DFJP),
 vu l’art. 14, al. 1 et 2, de l’ordonnance du 18 juin 2010 sur la communication
@@ -118,41 +118,65 @@ réseau e-LP.
 
 2 La norme de communication e-LP comprend:
 
-3
-4
-5
-
-2
-
 a.
 
-le modèle de données e-LP 1.1.a3;
+le modèle de données (schéma XML) e-LP, version 2.0 de mai 20133;
 
 b.
 
-les manuels d’utilisation d’e-LP suivants4:
-1. White Book, version 1.1a de juin 2011,
-2. Orange Book, version de juin 2011,
-3. Blue Book, version 1.1a de juin 2011, y compris les appendices 1 (version 1.1a de juin 2011) et 2 (version 1.1a de juin 2011),
-4. Red Book, version de juin 2011.5
+le Blue Book, version 2.0 de mai 2013, y compris les appendices 1 (version
+2.0 de mai 2013) et 2 (version 2.0 de mai 2013)4.5
 
+3 Les explications et recommandations relatives à la norme e-LP figurent dans les
+
+manuels d’utilisation suivants6:
+a.
+3
+4
+5
+6
+
+2
+
+le White Book de mai 2013;
 Le modèle de données est publié sur Internet à l’adresse www.e-lp.ch.
+Le Blue Book et ses appendices sont publiés sur Internet à l’adresse wwww.e-lp.ch.
+Nouvelle teneur selon le ch. I de l’O du DFJP du 2 juil. 2013, en vigueur depuis le
+1er août 2013 (RO 2013 2391).
 Les manuels d’utilisation sont publiés sur Internet à l’adresse www.e-lp.ch.
-Nouvelle teneur selon le ch. I de l’O du DFJP du 16 août 2011, en vigueur depuis le
-1er sept. 2011 (RO 2011 3791).
 
 Communication électronique
 
+b.
+
+le Orange Book de mai 2013;
+
+c.
+
+le Red Book de mai 2013.7
+
 281.112.1
 
-Section 3
-Communication du nombre de réquisitions de poursuite transmises
+Section 38
+Communication du nombre de réquisitions transmises
 par le réseau e-LP
 Art. 6
-Les offices des poursuites communiquent à la fin de chaque trimestre à l’Office
-fédéral de la justice ou au service mandaté par ce dernier le nombre de réquisitions
-de poursuite qui ont été établies selon la norme e-LP ou transmises par le réseau
-e-LP.
+1 Les offices des poursuites communiquent à la fin de chaque trimestre à l’Office
+
+fédéral de la justice ou au service mandaté par ce dernier:
+a.
+
+le nombre de réquisitions de poursuite établies selon la norme e-LP;
+
+b.
+
+le nombre de demandes d’extraits du registre des poursuites établies selon la
+norme e-LP.
+
+2 Lorsque l’Office fédéral de la justice ou le service mandaté par ce dernier en font
+
+la demande par voie électronique, ils leur communiquent les données statistiques
+visées au chap. 9 du Blue Book. La demande précise la période à laquelle les données doivent se rapporter.
 
 Section 4
 
@@ -173,29 +197,88 @@ Exclusion
 L’Office fédéral de la justice peut exclure du réseau e-LP les créanciers qui enfreignent les obligations définies dans la présente ordonnance ou qui n’acquittent pas
 dans les délais les émoluments dus pour l’utilisation du réseau.
 
+7
+8
+
+Introduit par le ch. I de l’O du DFJP du 2 juil. 2013, en vigueur depuis le
+1er août 2013 (RO 2013 2391).
+Nouvelle teneur selon le ch. I de l’O du DFJP du 2 juil. 2013, en vigueur depuis le
+1er août 2013 (RO 2013 2391).
+
+3
+
+281.112.1
+
+Poursuite pour dettes et faillite
+
 Section 5
 
 Dispositions finales
 
 Art. 9
 
-Disposition transitoire
+Disposition transitoire de la version du 9 février 20119
 
 Jusqu’au 31 décembre 2012 au plus tard, l’autorité de surveillance cantonale peut
 autoriser les offices des poursuites qui ne disposent pas, au moment de l’entrée en
 vigueur de la présente ordonnance, d’un logiciel compatible avec la norme e-LP, à
 confier à un autre office, avec le consentement de ce dernier, l’envoi et la réception
 conforme à la norme e-LP de leurs messages.
+Art. 9a10
+
+Disposition transitoire de la modification du 2 juillet 2013
+
+1 Les offices des poursuites ont jusqu’au 31 décembre 2013 pour adapter leur logi-
+
+ciel à la norme e-LP visée à l’art. 5, al. 2.
+2 Si un office des poursuites ne peut adapter son logiciel dans ce délai, il peut
+
+demander au service chargé de la haute surveillance en matière de LP de l’Office
+fédéral de la justice une prolongation au 30 juin 2014.
+3 Il doit motiver sa demande et y joindre un plan de mise en œuvre contraignant
+
+approuvé par l’autorité cantonale de surveillance.
+4 Tant que son logiciel n’est pas adapté, l’office des poursuites communique le
+
+nombre des réquisitions de poursuite au sens de l’art. 6, al. 1, let. a, au moyen du
+formulaire publié sur www.e-lp.ch.
+5 Les offices des poursuites restent tenus de traiter les actes et les demandes reçus
+
+par e-LP selon la norme e-LP 1.1a. Celle-ci comprend:
+a.
+
+le modèle de données e-LP, version 1.1.a de juin 201111;
+
+b.
+
+le Blue Book, version 1.1a de juin 2011, y compris les appendices 1 (version 1.1a de juin 2011) et 2 (version 1.1a de juin 2011)12;
+
+c.
+
+le document «Einschränkungen bei der Entwicklung von Gläubigersoftware
+für eSchKG» du 12 juin 201213.
+
+6 Seuls les créanciers qui participaient au réseau e-LP avant le 30 juin 2013 peuvent
+
+utiliser la norme e-LP 1.1a.
 Art. 10
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er mars 2011.
 
-3
-
-281.112.1
+9
+10
+11
+12
+13
 
 4
 
-Poursuite pour dettes et faillite
+Nouvelle teneur selon le ch. I de l’O du DFJP du 2 juil. 2013, en vigueur depuis le
+1er août 2013 (RO 2013 2391).
+Introduit par le ch. I de l’O du DFJP du 2 juil. 2013, en vigueur depuis le
+1er août 2013 (RO 2013 2391).
+Le modèle de données est publié sur Internet à l’adresse www.e-lp.ch.
+Les manuels d’utilisation sont publiés sur Internet à l’adresse www.e-lp.ch.
+Le document est publié sur Internet à l’adresse www.e-lp.ch.

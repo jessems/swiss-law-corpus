@@ -4,8 +4,8 @@ sr: "281.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/101"
 title: "Verordnung des EJPD vom 9. Februar 2011 über die elektronische Übermittlung im Betreibungswesen"
 lang: "de"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20110901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20110901-de-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20130801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20130801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ im Bereich Schuldbetreibung und Konkurs
 
 281.112.1
 
-vom 9. Februar 2011 (Stand am 1. September 2011)
+vom 9. Februar 2011 (Stand am 1. August 2013)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 gestützt auf Artikel 14 Absätze 1 und 2 der Verordnung vom 18. Juni 20101
@@ -117,41 +117,66 @@ c.
 Datenübermittlung: Grundlagen zur technischen Einbindung in den
 eSchKG-Verbund.
 
-2 Der verbindliche eSchKG-Standard setzt sich zusammen aus
+2 Der verbindliche eSchKG-Standard setzt sich zusammen aus:
+
+a.
+
+dem XML-Schema für eSchKG, Version 2.0 vom Mai 20133;
+
+b.
+
+dem Blue Book, Version 2.0 vom Mai 2013, inkl. Appendices 1 (Version 2.0
+vom Mai 2013) und 2 (Version 2.0 vom Mai 2013)4.5
+
+3 Erläuterungen
+
+und Empfehlungen zum Standard sind in den folgenden Handbüchern6 enthalten:
 
 3
 4
 5
+6
 
 2
 
-a.
-
-dem Datenmodell eSchKG 1.1a3;
-
-b.
-
-den folgenden Handbüchern zu eSchKG4:
-1. White Book, Version 1.1a vom Juni 2011,
-2. Orange Book, Version vom Juni 2011,
-3. Blue Book, Version 1.1a vom Juni 2011, inkl. Appendices 1 (Version 1.1a vom Juni 2011) und 2 (Version 1.1a vom Juni 2011),
-4. Red Book, Version vom Juni 2011.5
-
-Das Datenmodell wird auf www.eschkg.ch veröffentlicht.
+Das XML-Schema wird auf www.eschkg.ch veröffentlicht.
+Das Blue Book (inkl. Appendices) wird auf www.eschkg.ch veröffentlicht.
+Fassung gemäss Ziff. I der V des EJPD vom 2. Juli 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2391).
 Die Handbücher werden auf www.eschkg.ch veröffentlicht.
-Fassung gemäss Ziff. I der V des EJPD vom 16. Aug. 2011, in Kraft seit 1. Sept. 2011
-(AS 2011 3791).
 
 Elektronische Übermittlung
 
+a.
+
+White Book vom Mai 2013;
+
+b.
+
+Orange Book vom Mai 2013;
+
+c.
+
+Red Book vom Mai 2013.7
+
 281.112.1
 
-3. Abschnitt:
-Meldung der Anzahl Betreibungsbegehren im eSchKG-Verbund
+3. Abschnitt:8 Meldung der Anzahl Begehren im eSchKG-Verbund
 Art. 6
-Die Betreibungsämter melden dem Bundesamt für Justiz oder einer von ihm beauftragten Stelle jeweils per Quartalsende die Zahl der Betreibungsbegehren, die
-gemäss dem eSchKG-Standard beziehungsweise im eSchKG-Verbund eingereicht
-worden sind.
+1 Die Betreibungsämter melden dem Bundesamt für Justiz oder einer von ihm beauftragten Stelle jeweils per Quartalsende die Zahl der nach dem eSchKG-Standard
+eingereichten:
+
+a.
+
+Betreibungsbegehren;
+
+b.
+
+Begehren um einen Auszug aus dem Betreibungsregister.
+
+2 Sie übermitteln dem Bundesamt für Justiz oder der beauftragten Stelle zudem auf
+
+deren elektronische Anfrage hin die statistischen Daten nach dem Blue Book, Kapitel 9. Die Anfrage bezeichnet die betreffende Periode und die zu liefernden Daten.
 
 4. Abschnitt: Teilnahme am eSchKG-Verbund
 Art. 7
@@ -172,25 +197,86 @@ Gläubigerinnen und Gläubiger, die gegen die in dieser Verordnung aufgestellten
 Pflichten verstossen oder bei der Bezahlung der mit der Nutzung des eSchKGVerbundes zusammenhängenden Gebühren in Verzug sind, können vom Bundesamt
 für Justiz aus dem eSchKG-Verbund ausgeschlossen werden.
 
+7
+8
+
+Eingefügt durch Ziff. I der V des EJPD vom 2. Juli 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2391).
+Fassung gemäss Ziff. I der V des EJPD vom 2. Juli 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2391).
+
+3
+
+281.112.1
+
+Schuldbetreibung und Konkurs
+
 5. Abschnitt: Schlussbestimmungen
 Art. 9
 
-Übergangsbestimmung
+Übergangsbestimmung zur Fassung vom 9. Februar 20119
 
 Verfügt ein Betreibungsamt zum Zeitpunkt des Inkrafttretens dieser Verordnung
 über keine eSchKG-fähige Software, so kann mit Zustimmung der kantonalen Aufsichtsbehörde bis längstens 31. Dezember 2012 ein anderes Amt, sofern sich dieses
 einverstanden erklärt, damit beauftragt werden, den standardkonformen Empfang
 und Versand von eSchKG-Meldungen stellvertretend zu vollziehen.
+Art. 9a10
+
+Übergangsbestimmung zur Änderung vom 2. Juli 2013
+
+1 Die Betreibungsämter passen ihre Software bis zum 31. Dezember 2013 an den
+
+verbindlichen eSchKG-Standard gemäss Artikel 5 Absatz 2 an.
+2 Ist es einem Betreibungsamt nicht möglich, seine Software rechtzeitig anzupassen,
+
+so kann es bei der Oberaufsicht für Schuldbetreibung und Konkurs des Bundesamts
+für Justiz ein Gesuch um Fristverlängerung bis längstens 30. Juni 2014 stellen.
+3 Dem begründeten Gesuch ist eine von der kantonalen Aufsichtsbehörde geneh-
+
+migte verbindliche Einführungsplanung beizulegen.
+4 Bis
+
+ein Betreibungsamt seine Software angepasst hat, meldet es die Zahl der
+Betreibungsbegehren gemäss Artikel 6 Absatz 1 Buchstabe a mittels des auf
+www.eschkg.ch veröffentlichten Formulars.
+
+5 Die Betreibungsämter sind weiterhin verpflichtet, Eingaben gemäss eSchKG-Stan-
+
+dard 1.1a zu verarbeiten und zu beantworten. Dieser setzt sich zusammen aus:
+a.
+
+dem Datenmodell eSchKG, Version 1.1a vom Juni 201111;
+
+b.
+
+dem Blue Book, Version 1.1a vom Juni 2011, inkl. Appendices 1 (Version
+1.1a vom Juni 2011) und 2 (Version 1.1a vom Juni 2011)12;
+
+c.
+
+dem Dokument Einschränkungen bei der Entwicklung von Gläubigersoftware für eSchKG vom 12. Juni 201213.
+
+6 Der eSchKG-Standard 1.1a darf nur von Gläubigern verwendet werden, die vor
+
+dem 30. Juni 2013 in den eSchKG-Verbund aufgenommen wurden.
 Art. 10
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. März 2011 in Kraft.
 
-3
-
-281.112.1
+9
+10
+11
+12
+13
 
 4
 
-Schuldbetreibung und Konkurs
+Fassung gemäss Ziff. I der V des EJPD vom 2. Juli 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2391).
+Eingefügt durch Ziff. I der V des EJPD vom 2. Juli 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2391).
+Das Datenmodell wird auf www.eschkg.ch veröffentlicht.
+Die Handbücher werden auf www.eschkg.ch veröffentlicht.
+Das Dokument wird auf www.eschkg.ch veröffentlicht.

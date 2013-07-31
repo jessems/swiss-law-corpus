@@ -4,8 +4,8 @@ sr: "281.112.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/101"
 title: "Ordinanza del DFGP del 9 febbraio 2011 sulla comunicazione per via elettronica nel settore esecuzione"
 lang: "it"
-version: "2011-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20110901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20110901-it-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/101/20130801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-101-20130801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ nel settore esecuzione e fallimento
 
 281.112.1
 
-del 9 febbraio 2011 (Stato 1° settembre 2011)
+del 9 febbraio 2011 (Stato 1° agosto 2013)
 
 Il Dipartimento federale di giustizia e polizia (DFGP),
 visto l’articolo 14 cpv. 1 e 2 dell’ordinanza del 18 giugno 20101 sulla
@@ -109,38 +109,65 @@ trasmissione dei dati: requisiti tecnici per collegarsi al gruppo e-LEF.
 
 2 Lo standard e-LEF obbligatorio è composto:
 
-3
-4
-5
-
-2
-
 a.
 
-del modello di dati e-LEF 1.1a3;
+dello schema XML per e-LEF, versione 2.0 del maggio 20133;
 
 b.
 
-dei seguenti manuali tecnici sulla e-LEF4:
-1. White Book, versione 1.1a del giugno 2011,
-2. Orange Book, versione del giugno 2011,
-3. Blue Book, versione 1.1a del giugno 2011, incluse le appendici 1 (versione 1.1a del giugno 2011) e 2 (versione 1.1a del giugno 2011),
-4. Red Book, versione del giugno 2011.5
+del Blue Book, versione 2.0 del maggio 2013, incluse le appendici 1 (versione 2.0 del maggio 2013) e 2 (versione 2.0 del maggio 2013)4.5
 
-Il modello di dati è pubblicato su www.eschkg.ch.
+3 Le spiegazioni e le raccomandazioni relative allo standard figurano nei seguenti
+
+manuali6:
+a.
+
+3
+4
+5
+6
+
+2
+
+White Book del maggio 2013;
+
+Lo schema XMLè pubblicato su www.eschkg.ch.
+Il Blue Book e le sue appendici sono pubblicati su www.eschkg.ch.
+Nuovo testo giusta il n. I dell’O del DFGP del 2 lug. 2013, in vigore dal 1° ago 2013
+(RU 2013 2391).
 I manuali sono pubblicati su www.eschkg.ch.
-Nuovo testo giusta il n. I dell'O del DFGP del 16 ago. 2011, in vigore dal 1° set. 2011
-(RU 2011 3791).
 
 Comunicazione per via elettronica
 
+b.
+
+Orange Book del maggio 2013;
+
+c.
+
+Red Book del maggio 2013.7
+
 281.112.1
 
-Sezione 3:
-Comunicazione del numero di domande d’esecuzione trasmesse
-nel gruppo e-LEF
+Sezione 3:8
+Comunicazione del numero di domande trasmesse nel gruppo e-LEF
 Art. 6
-Gli uffici di esecuzione comunicano ogni fine trimestre all’Ufficio federale di giustizia o a un ufficio da esso incaricato il numero delle domande di esecuzione presentate conformemente allo standard e-LEF o nel gruppo e-LEF.
+1 Gli uffici di esecuzione comunicano ogni fine trimestre all’Ufficio federale di
+
+giustizia o a un ufficio da esso incaricato:
+a.
+
+il numero delle domande di esecuzione presentate conformemente allo standard e-LEF;
+
+b.
+
+il numero delle domande di estratto del registro esecuzione e fallimenti
+presentate conformemente allo standard e-LEF.
+
+2 Dietro richiesta elettronica, comunicano inoltre all’Ufficio federale di giustizia o a
+
+un ufficio da esso incaricato i dati statistici secondo il Blue Book, capitolo 9. La
+richiesta precisa il periodo di riferimento e i dati da fornire.
 
 Sezione 4: Partecipazione al gruppo e-LEF
 Art. 7
@@ -159,24 +186,84 @@ L’UFG può escludere dal gruppo e-LEF i creditori che non rispettano gli obbli
 sanciti dalla presente ordinanza o che non pagano gli emolumenti dovuti per la
 partecipazione al gruppo e-LEF.
 
+7
+8
+
+Introdotto dal n. I dell’O del DFGP del 2 lug. 2013, in vigore dal 1° ago 2013
+(RU 2013 2391).
+Nuovo testo giusta il n. I dell’O del DFGP del 2 lug. 2013, in vigore dal 1° ago 2013
+(RU 2013 2391).
+
+3
+
+281.112.1
+
+Esecuzione e fallimento
+
 Sezione 5: Disposizioni finali
 Art. 9
 
-Disposizione transitoria
+Disposizione transitoria concernente la versione del 9 febbraio 20119
 
 Se un ufficio di esecuzione non dispone di un software compatibile con e-LEF, fino
 al 31 dicembre 2012 e con il consenso delle autorità cantonali di vigilanza è possibile incaricare un altro ufficio, purché questo si dichiari d’accordo, della ricezione e
 dell’invio conformi agli standard di comunicazione e-LEF.
+Art. 9a10
+
+Disposizione transitoria concernente la modifica del 2 luglio 2013
+
+1 Gli uffici di esecuzione adeguano i loro programmi allo standard e-LEF obbliga-
+
+torio secondo l’articolo 5 capoverso 2 entro il 31 dicembre 2013.
+2 Se un ufficio di esecuzione non è in grado di adeguare per tempo i propri pro-
+
+grammi può chiedere all’alta vigilanza in materia di esecuzione e fallimento
+dell’Ufficio federale di giustizia una proroga fino al 30 giugno 2014.
+3 Alla
+
+domanda motivata deve essere allegato un calendario vincolante per
+l’introduzione, approvato dall’autorità cantonale di vigilanza.
+
+4 Finché non ha adeguato i propri programmi, un ufficio d’esecuzione comunica il
+
+numero di domande di esecuzione conformemente all’articolo 6 capoverso 1 lettera a mediante il modulo pubblicato su www.eschkg.ch.
+5 Gli uffici di esecuzione continuano a essere tenuti a trattare e a rispondere alle
+
+richieste conformemente allo standard e-LEF 1.1a. Quest’ultimo è composto:
+a.
+
+del modello di dati e-LEF, versione 1.1a del giugno 201111;
+
+b.
+
+del Blue Book, versione 1.1a del giugno 2011, incluse le appendici 1 (versione 1.1a del giugno 2011) e 2 (versione 1.1a del giugno 2011)12;
+
+c.
+
+del documento «Einschränkungen bei der Entwicklung von Gläubigersoftware für eSchKG» del 12 giugno 201213.
+
+6 Lo
+
+standard e-LEF 1.1a può essere utilizzato soltanto da creditori inclusi nel
+gruppo e-LEF prima del 30 giugno 2013.
 Art. 10
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° marzo 2011.
 
-3
-
-281.112.1
+9
+10
+11
+12
+13
 
 4
 
-Esecuzione e fallimento
+Nuovo testo giusta il n. I dell’O del DFGP del 2 lug. 2013, in vigore dal 1° ago 2013
+(RU 2013 2391).
+Introdotto dal n. I dell’O del DFGP del 2 lug. 2013, in vigore dal 1° ago 2013
+(RU 2013 2391).
+Il modello di dati è pubblicato su www.eschkg.ch.
+I manuali sono pubblicati su www.eschkg.ch.
+Il documento è pubblicato su www.eschkg.ch.
