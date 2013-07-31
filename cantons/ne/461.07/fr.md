@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.07"
 title: "Arrêté concernant l'utilisation en forêt de produits de traitement des plantes et d'engrais et l'octroi du permis \"forêt\""
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/61857/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11689"
 format: "pdf"
 ---
@@ -20,14 +20,13 @@ des plantes et d'engrais et l'octroi du permis "forêt"
 
 Etat au
 er
-1 mars 2010
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de l'environnement, du 7 octobre 19831);
 vu l'ordonnance sur les substances dangereuses pour l'environnement, du 9
 juin 19862);
-3)
-vu l'ordonnance sur les forêts, du 30 novembre 1992 ;
+vu l'ordonnance sur les forêts, du 30 novembre 19923);
 vu l'ordonnance relative au permis pour l'utilisation de produits de traitement
 des plantes dans l'économie forestière, du 17 mai 19914);
 vu l'arrêté d'exécution de l'ordonnance fédérale sur les substances
@@ -92,10 +91,10 @@ pâturages boisés.
 Traitement des
 bois
 
-Art. 3 Sous réserve des restrictions légales, l'autorisation de traitement des
+Art. 37) Sous réserve des restrictions légales, l'autorisation de traitement des
 bois abattus est accordée par l'ingénieur forestier d'arrondissement compétent
-sur la base d'une demande d'autorisation présentée par le garde forestier,
-chef de cantonnement, pour les forêts publiques, et par le propriétaire ou son
+sur la base d'une demande d'autorisation présentée par le garde forestier, chef
+de cantonnement, pour les forêts publiques, et par le propriétaire ou son
 représentant pour les forêts privées.
 
 Cicatrisants,
@@ -103,42 +102,35 @@ phéromones et
 substances
 répulsives
 
-Art. 4 Sous réserve des restrictions légales, l'utilisation en forêt de
+Art. 48) Sous réserve des restrictions légales, l'utilisation en forêt de
 cicatrisants, de phéromones et de substances répulsives contre le gibier fait
 l'objet d'une autorisation globale délivrée par l'ingénieur forestier
 d'arrondissement compétent.
 
 Décision
 
-Art. 5 L'ingénieur d'arrondissement fonde sa décision sur les indications
-relatives à la protection des eaux fournies par le SENE, puis au fur et à
-mesure de leur disponibilité, sur les documents officiels concernant la
-protection des eaux. Il fonde également sa décision sur les directives du
-service de la faune, des forêts et de la nature.
+Art. 59) L'ingénieur d'arrondissement fonde sa décision sur les indications
+relatives à la protection des eaux fournies par le SENE, puis au fur et à mesure
+de leur disponibilité, sur les documents officiels concernant la protection des
+eaux. Il fonde également sa décision sur les directives du service de la faune,
+des forêts et de la nature.
 
-7)
+Autres substances
 
-8)
-
-9)
-
-Autres substances Art. 610)
-
-L'utilisation en forêt ou en pépinière d'engrais ou de produits pour le
+Art. 610) L'utilisation en forêt ou en pépinière d'engrais ou de produits pour le
 traitement des plantes autres que ceux servant au traitement des bois abattus
 et autres que les cicatrisants, phéromones et substances répulsives contre le
-gibier est interdite. Elle peut toutefois, dans les cas fixés dans l'ordonnance
-sur les forêts, faire l'objet d'une autorisation exceptionnelle délivrée par le
-service de la faune, des forêts et de la nature. L'utilisation des rodenticides est
+gibier est interdite. Elle peut toutefois, dans les cas fixés dans l'ordonnance sur
+les forêts, faire l'objet d'une autorisation exceptionnelle délivrée par le service
+de la faune, des forêts et de la nature. L'utilisation des rodenticides est
 soumise à une autorisation délivrée par le SENE.
-11)
 
 Collège d'experts
 
-Art. 7
-Le collège des experts à l'examen en vue de l'obtention du permis
+Art. 711) Le collège des experts à l'examen en vue de l'obtention du permis
 "forêt" est désigné au début de chaque période administrative par le
-Département de la gestion du territoire.
+Département du développement territorial et de l'environnement (ci-après: le
+département).
 
 Cours
 
@@ -151,7 +143,6 @@ finales
 
 Art. 9 Il est perçu un émolument de 100 francs pour le cours, l'examen et le
 permis.
-
 7)
 
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
@@ -163,7 +154,11 @@ Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 22 février 2010 (FO
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 22 février 2010 (FO 2010 N°
 8)
 11)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8). Dans tout le texte, la désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+er
+31), avec effet au 1 août 2013.
 12)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 22 février 2010 (FO 2010 N°
 8)
@@ -172,13 +167,8 @@ Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 22 février 2010 (FO
 2
 
 461.07
-13)
-
-1
-
-Art. 10
-Le Département de la gestion du territoire est chargé de
-l'application du présent arrêté qui entre immédiatement en vigueur.
+Art. 1013) 1Le département est chargé de l'application du présent arrêté qui
+entre immédiatement en vigueur.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
