@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.002"
 title: "Arrêté sur l'organisation de la réforme de l'Etat"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/62893/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62894/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11949"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'organisation de la réforme de l'Etat
 
 Etat au
 er
-1 janvier 2008
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les finances, du 21 octobre 19801);
@@ -61,7 +61,9 @@ b) les départements et leurs services;
 c) les services centraux de l'Etat;
 d) la Conférence des secrétaires généraux.
 
-FO 2006 No 19
+o
+
+FO 2006 N 19
 1)
 RSN 601
 2)
@@ -196,8 +198,8 @@ Les secrétaires généraux-ales veillent à ce que tel soit le cas.
 
 Application
 
-Art. 11 Le Département de la justice, de la sécurité et des finances est
-chargé de l'application du présent arrêté.
+Art. 119) Le Département des finances et de la santé est chargé de
+l'application du présent arrêté.
 
 Entrée en vigueur
 et publication
@@ -212,5 +214,11 @@ Le présent arrêté entre en vigueur immédiatement.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+9)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 3
