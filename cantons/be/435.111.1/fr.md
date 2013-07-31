@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/114941/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/114952/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -452,11 +452,11 @@ conditions de promotion.
 Art. 28
 
 Admissions extraordinaires
-1 Pour autant que des places soient encore libres dans une classe d’ESC, la direction de l’école peut
+1 Lorsque les candidats et les candidates proviennent d'autres filières du cycle secondaire II, la direction
 
-décider d’admettre sans examen des candidats et des candidates provenant d’une autre filière du cycle
-secondaire II.
-2 L’admission est provisoire pour un semestre.
+de l'école tient compte de leur formation préparatoire pour statuer sur leur admission dans une classe
+d'ESC, pour autant que des places soient libres. [Teneur du 18. 6. 2013]
+2 L'admission est provisoire pour un semestre.
 
 2.4.2 Promotions
 Art. 29 [Teneur du 27. 5. 2011]
@@ -488,7 +488,8 @@ Promotion
 L'élève est admis au semestre suivant si les conditions suivantes sont réunies: [Teneur du 27. 5. 2011]
 a
 
-la moyenne de toutes les notes comptant pour la promotion est d'au moins 4,0,
+la moyenne, arrondie à une décimale, de toutes les notes comptant pour la promotion est d'au
+moins 4,0, [Teneur du 18. 6. 2013]
 
 b
 
@@ -514,8 +515,8 @@ pas prise en compte. [Teneur du 27. 5. 2011]
 
 2.4.3 Examen de diplôme [Introduit le 15. 1. 2008]
 Art. 33a [Introduit le 15. 1. 2008]
-Dispositions générales
 
+Dispositions générales
 1 La formation de trois ans en école supérieure de commerce est sanctionnée par un examen de diplôme.
 2 Les dispositions relatives aux branches d’examen et à la durée des examens dans les divers
 
@@ -574,9 +575,174 @@ Quiconque ne réussit pas l’examen peut en règle générale le répéter une 
 Art. 33i [Introduit le 15. 1. 2008]
 Diplôme d’école supérieure de commerce
 Quiconque a réussi l’examen de diplôme reçoit le diplôme d’école supérieure de commerce. Celui-ci est
-signé par le chef ou la cheffe de l’Office de l’enseignement secondaire du 2e degré et de la formation
 
+signé par le chef ou la cheffe de l’Office de l’enseignement secondaire du 2e degré et de la formation
 professionnelle et par le président ou la présidente de la commission d’examen ou du conseil d’école.
+2.4a Ecoles moyennes d'informatique [Introduit le 18. 6. 2013]
+Art. 33k [Introduit le 18. 6. 2013]
+Admission
+1 Est admis dans une école moyenne d'informatique quiconque, à la fin du premier semestre de 9e année,
+
+a
+
+suit l'enseignement gymnasial de 9e année et produit bulletin suffisant ou
+
+b
+
+est jugé apte par l'autorité compétente de la scolarité obligatoire, en ce qui concerne les
+compétences (niveau «école secondaire») et l'attitude face au travail et à l'apprentissage en
+allemand, en français, en mathématiques et dans la discipline «Natur – Mensch – Mitwelt», à
+suivre l'enseignement dans l'école, l'évaluation se faisant au sens des dispositions régissant la
+recommandation pour la fréquentation de l'enseignement gymnasial de 9e année figurant dans la
+législation sur les écoles moyennes et
+
+c
+
+a réussi l'examen d'aptitude.
+
+2 Quiconque ne remplit pas les conditions énoncées à l'alinéa 1 doit passer un examen d'admission et un
+
+examen d'aptitude.
+3 La procédure de recommandation visée à l'alinéa 1, lettre b s'applique aux élèves des écoles privées
+
+pour autant qu'au moment de l'inscription, ils aient fréquenté l'école concernée depuis trois semestres au
+moins.
+Art. 33l [Introduit le 18. 6. 2013]
+Limites d'âge
+Sont admis dans une école moyenne d'informatique les candidats et les candidates qui n'ont pas encore
+18 ans révolus le 30 avril de l'année durant laquelle ils ou elles souhaitent être admis dans la première
+année de formation de l'école moyenne d'informatique.
+Art. 33m [Introduit le 18. 6. 2013]
+Examen d'aptitude
+1 L'examen d'aptitude comprend une épreuve écrite dans les domaines des mathématiques, de la
+
+logique, des applications informatiques et de la perception de l'espace, et dure 30 à 60 minutes.
+2 L'examen d'aptitude est réussi si le candidat ou la candidate obtient au moins la note 4,0.
+
+Art. 33n [Introduit le 18. 6. 2013]
+Examen d'admission
+1 L'examen d'admission comprend une épreuve écrite dans chacune des disciplines suivantes:
+
+a
+
+allemand (60 à 120 minutes),
+
+b
+
+français (45 à 90 minutes),
+
+c
+
+mathématiques (45 à 90 minutes),
+
+d
+
+anglais (45 à 90 minutes).
+
+2 L'examen d'admission est réussi si la moyenne de toutes les notes d'examen s'élève au moins à 4,0 et
+
+si le candidat ou la candidate a obtenu au plus une note insuffisante.
+3 La pondération des notes est régie par les dispositions relatives à l'admission dans une école de
+
+maturité professionnelle commerciale.
+Art. 33o [Introduit le 18. 6. 2013]
+Programmes d'examen
+Les programmes concernant l'examen d'admission et l'examen d'aptitude se fondent sur le niveau «école
+secondaire » du plan d'études pour le degré secondaire I et sont publiés au début de l'année scolaire dans
+la Feuille officielle scolaire.
+Art. 33p [Introduit le 18. 6. 2013]
+
+Admission
+1 La direction d'école statue sur l'admission et notifie sa décision en joignant le relevé des notes et en
+
+indiquant les voies de droit.
+2 La décision d'admission autorise à suivre les cours dans l'année scolaire qui suit.
+3 L'admission est provisoire pour un semestre.
+4 Si les candidats et les candidates remplissant les conditions d'admission sont plus nombreux que les
+
+places d'accueil, l'admission est effectuée en fonction du résultat à l'examen d'aptitude.
+Art. 33q [Introduit le 18. 6. 2013]
+Décision à la fin du semestre probatoire
+1 Est définitivement admis quiconque remplit les conditions de promotion prévues à l'article 33r à la fin du
+
+semestre probatoire.
+2 Si les conditions de promotion ne sont pas remplies, l'exclusion est prononcée.
+3 Dans des cas motivés, la direction d'école peut prolonger l'admission provisoire d'un semestre.
+
+Art. 33r [Introduit le 18. 6. 2013]
+Promotion
+1 Les disciplines suivantes sont pertinentes pour la promotion:
+
+a
+
+allemand,
+
+b
+
+français,
+
+c
+
+anglais,
+
+d
+
+finances et comptabilité,
+
+e
+
+économie et droit,
+
+f
+
+informatique,
+
+g
+
+mathématiques,
+
+h
+
+histoire,
+
+i
+
+sciences expérimentales.
+
+2 L'élève est admis au semestre suivant si les conditions ci-après sont réunies:
+
+a
+
+la moyenne de toutes les notes comptant pour la promotion est d'au moins 4,0, la note de la
+discipline informatique comptant double;
+
+b
+
+le nombre de notes de branche insuffisantes ne dépasse pas deux, et
+
+c
+
+l'écart entre les notes de branche insuffisantes et la note 4,0 ne dépasse pas 2,0 au total.
+
+Art. 33s [Introduit le 18. 6. 2013]
+Promotion provisoire, non-promotion, répétition et exclusion
+1 Quiconque ne remplit pas les conditions de promotion à la fin du semestre est promu provisoirement.
+
+Une telle promotion est possible pour la dernière fois au plus tard six mois avant la fin de la formation.
+2 Quiconque ne remplit pas les conditions de promotion n'est pas promu et doit répéter les deux derniers
+
+semestres. Une prolongation de l'admission provisoire visée à l'article 33q, alinéa 3 n'est pas prise en
+compte.
+3 Durant la formation, une seule année scolaire peut être répétée.
+4 Quiconque ne remplit pas une nouvelle fois les conditions de promotion est exclu des cours.
+5 Dans des cas motivés, la direction d'école peut autoriser des exceptions aux alinéas 2 à 4.
+
+Art. 33t [Introduit le 18. 6. 2013]
+Procédure de qualification et examen de maturité professionnelle
+La procédure de qualification pour l'obtention du certificat fédéral de capacité
+d'informaticien/informaticienne avec orientation «développement d'applications» ainsi que les examens de
+
+maturité professionnelle sont régis par les dispositions déterminantes de la Confédération et du canton.
 2.5 Procédure d'admission dans les écoles de métiers
 Art. 34
 1 Est admis dans une école de métiers dans la limite des places disponibles quiconque
@@ -598,20 +764,21 @@ Direction de l'instruction publique. [Introduit le 15. 1. 2008]
 2.6 Maturité professionnelle (MP)
 2.6.1 Admission dans une filière de maturité professionnelle en cours d'apprentissage (EMP 1)
 Art. 35
-Admission sans examen et examen d’aptitude
+Admission sans examen et examen d'aptitude
 1 Est admis sans examen dans une EMP 1 quiconque, à la fin du premier semestre de 9e année,
 
 a
 
-dans la partie germanophone du canton, suit l’enseignement gymnasial,
+dans la partie germanophone du canton, suit l'enseignement gymnasial et produit un bulletin
+suffisant, [Teneur du 18. 6. 2013]
 
 b
 
 dans la partie germanophone du canton est jugé apte, en ce qui concerne les compétences
-(niveau «école secondaire») et l’attitude face au travail et à l’apprentissage en allemand, en
-français, en mathématiques et dans la discipline Natur–Mensch–Mitwelt, à suivre l’enseignement
-en EMP, l’évaluation se faisant au sens des dispositions régissant la recommandation pour la
-fréquentation de l’enseignement gymnasial de 9e année figurant dans la législation sur les écoles
+(niveau «école secondaire») et l'attitude face au travail et à l'apprentissage en allemand, en
+français, en mathématiques et dans la discipline Natur–Mensch–Mitwelt, à suivre l'enseignement
+en EMP, l'évaluation se faisant au sens des dispositions régissant la recommandation pour la
+fréquentation de l'enseignement gymnasial de 9e année figurant dans la législation sur les écoles
 moyennes, [Teneur du 27. 5. 2008]
 
 c
@@ -623,10 +790,10 @@ dans la partie francophone du canton, fréquente une «section préparant aux é
 
 candidat ou de la candidate à suivre l'enseignement en EMP 1 et notifie son appréciation sous forme de
 décision.
-3 Si le candidat ou la candidate n’est pas admise sans examen, le représentant légal ou la représentante
+3 Si le candidat ou la candidate n'est pas admise sans examen, le représentant légal ou la représentante
 
-légale peut l’inscrire à l’examen d’admission en EMP 1.
-4 L’accès à l’EMP à orientation artistique suppose la réussite d’un examen d’aptitude.
+légale peut l'inscrire à l'examen d'admission en EMP 1.
+4 L'accès à l'EMP à orientation artistique suppose la réussite d'un examen d'aptitude.
 
 Art. 36
 Admission sans examen pour les élèves issus d’écoles privées
@@ -825,8 +992,9 @@ ainsi que dans la branche «économie et société 1» (gestion financière).
 
 lieu et place des notes de bulletin du deuxième semestre. La direction de l'établissement statue sur la
 procédure.
-3 Le nombre de notes de branche dont la moyenne est insuffisante ne peut dépasser deux.
+3 Le nombre de notes de branche dont la moyenne, arrondie à une décimale, est insuffisante ne peut
 
+dépasser deux. [Teneur du 18. 6. 2013]
 Art. 44
 Admissions extraordinaires
 1 Lorsque les candidats et candidates proviennent d’autres filières du cycle secondaire II, la direction de
@@ -874,8 +1042,8 @@ Autres types de maturité professionnelle
 1 Est admis sans examen quiconque a suivi avec succès le cours de culture générale étendue et
 
 commence l’école de maturité professionnelle au plus tard dans les trois années qui suivent ce cours et
-quiconque est admis sans examen dans une EMP 2 commerciale.
 
+quiconque est admis sans examen dans une EMP 2 commerciale.
 2 L’admission en EMP 2 dans une autre orientation suppose la réussite d’un examen d’admission dans
 
 les disciplines suivantes, avec la pondération suivante: [Alinéa 2 selon teneur du 15. 1. 2008]
@@ -997,21 +1165,21 @@ temps partiel à partir du second semestre.
 branches. Le fait de ne pas remplir cette condition revient à ne pas remplir les conditions de promotion. La
 direction de l’école statue sur les exceptions.
 2.6.4 Examen de maturité professionnelle (EMP)
-Art. 52
 
+Art. 52
 Admission
-1 Est admis à l’examen de maturité professionnelle quiconque
+1 Est admis à l'examen de maturité professionnelle quiconque
 
 a
 
-assiste à au moins 80 pour cent des cours en EMP 2 dans chacune des branches jusqu’à
-l’établissement du bulletin et [Teneur du 6. 3. 2007]
+assiste à au moins 80 pour cent des cours en EMP 2 dans chacune des disciplines jusqu'à la fin
+de l'attribution des notes et [Teneur du 18. 6. 2013]
 
 b
 
 a rendu un travail interdisciplinaire centré sur un projet (TIP) acceptable et dans les délais.
 
-2 La direction d’école décide. Elle peut autoriser des exceptions pour de justes motifs.
+2 La direction d'école décide. Elle peut autoriser des exceptions pour de justes motifs.
 
 Art. 53 [Teneur du 15. 1. 2008]
 Branches et durée des examens
@@ -1038,12 +1206,10 @@ note d’examen.
 dixième de point. Pour les branches sans examen, la note d’école est considérée comme note de branche.
 Art. 56
 Note du TIP
-1 La note du TIP constitue une partie de la note de bulletin dans au moins l’une des branches concernées
+1 La note du TIP constitue une partie de la note de bulletin dans au moins l'une des branches concernées
 
-au semestre durant lequel le TIP est terminé. Pour la maturité professionnelle commerciale, la moyenne
-arithmétique de la note du TIP et de la note d’école de la branche complémentaire forme la note de
-maturité professionnelle de la branche complémentaire. [Teneur du 6. 3. 2007]
-2 La direction d’école décide dans quelles branches le TIP est pris en compte et selon quelle pondération.
+au semestre durant lequel le TIP est terminé. [Teneur du 18. 6. 2013]
+2 La direction d'école décide dans quelles branches le TIP est pris en compte et selon quelle pondération.
 
 [Teneur du 6. 3. 2007]
 3 La note du TIP figure dans le certificat de maturité professionnelle.
@@ -1550,67 +1716,37 @@ l’expérimentation de nouvelles formes d’apprentissage.
 
 4. Orientation professionnelle et personnelle [Teneur du 27. 5. 2011]
 Art. 82
-Offre de base
-Les prestations de l'orientation professionnelle et personnelle relevant de l'offre de base visée à l'article
-111, alinéa 1 OFOP sont notamment [Teneur du 27. 5. 2011]
-a
-
-la conception et l'adaptation de moyens d'information sur tous les domaines de formation,
-destinés aux centres d'orientation professionnelle et personnelle [Teneur du 27. 5. 2011] ainsi qu'à
-Internet;
-
-b
-
-l'organisation et la conduite de manifestations d'information pour les jeunes et les adultes, en
-collaboration avec les écoles, les entreprises formatrices et les organisations du monde du
-travail,
-
-c
-
-le conseil individuel avant et pendant une formation au cycle secondaire II et lors du passage de
-la formation initiale à la vie active,
-
-d
-
-le conseil individuel après une formation initiale en vue d'une réorientation, à raison de deux
-séances maximum par année, et
-
-e
-
-le conseil et le soutien de personnes dans des conditions économiques difficiles, éprouvant des
-difficultés particulières à s'insérer dans la vie professionnelle.
-
-Art. 83
+... [Abrogé le 18. 6. 2013]
+Art. 83 [Teneur du 18. 6. 2013]
 Offre élargie
-L'offre élargie de l'orientation professionnelle et personnelle au sens de l'article 112, alinéa 1 OFOP
-comprend [Teneur du 27. 5. 2011]
+L'offre élargie de l'orientation professionnelle et personnelle au sens de l'article 112 OFOP comprend en
+particulier
+
 a
 
-des cours sur la recherche d'emploi, la présentation d'une candidature, la reconversion
-professionnelle, la planification de carrière des adultes ainsi que sur le bilan de compétences, les
-assessments, l'analyse de potentiel, etc.;
+les conseils personnalisés destinés aux adultes, excepté:
+1. les entretiens brefs dans les infothèques,
+2. les prestations de conseil avant et pendant une première formation au degré secondaire
+II,
+3. les prestations de conseil avant et pendant une première formation tertiaire à plein
+temps jusqu'à l'âge de 26 ans révolus,
+4. les prestations de conseil destinées à des personnes se trouvant dans des conditions
+économiques difficiles;
 
 b
 
-des activités de conseil destinées à insérer des personnes sans emploi dans le marché du travail
-qui sont adressées par les offices régionaux de placement (ORP) ainsi que les activités de
-conseil destinées à d'autres groupes de personnes provenant d'autres institutions avec
-lesquelles des accords contractuels ont été passés;
+les prestations de conseil élargies destinées aux adolescents et adolescentes et aux adultes,
+comme les conseils méthodologiques, le coaching, les analyses de potentiels, les évaluations, à
+l'exclusion des prestations du Case management Formation professionnelle;
 
 c
 
-des prestations de conseil élargies, en cas de difficultés, de conflits et de crises dans la formation
-et l'activité professionnelle (p. ex. conseils méthodologiques, coaching, etc.);
+les conseils à des groupes de personnes adressées par les offices régionaux de placement
+(ORP) ou par d'autres institutions avec lesquelles des accords contractuels ont été passés;
 
 d
 
-l'élaboration de moyens d'information pour l'orientation professionnelle et personnelle [Teneur du
-27. 5. 2011] sur mandat de tiers, et
-
-e
-
-d'autres prestations telles que cours et ateliers ne relevant pas de l'offre de base, en accord avec
-le Service cantonal de l'orientation professionnelle (SCOP).
+d'autres prestations pour le compte de tiers.
 
 5. Délégation à des prestataires privés
 5.1 Procédure d'appel d'offres
@@ -1639,7 +1775,6 @@ Art. 86
 Contrats de bail
 Les charges locatives sont considérées comme des frais d'exploitation. Pour qu'elles soient reconnues
 comme telles, les documents suivants doivent être fournis: [Teneur du 27. 5. 2011]
-
 a
 
 projet du contrat de bail,
@@ -1665,6 +1800,7 @@ f
 nombre de mètres carrés et indication des hauteurs sous plafond pour chaque pièce.
 
 Art. 87
+
 Frais du corps enseignant
 1 Les frais ne sont pris en compte que dans le cadre des tarifs cantonaux.
 2 Lors d’un congé de formation rémunéré, les frais ne sont pas pris en compte.
@@ -1699,8 +1835,8 @@ particularités locales peuvent être prises en compte. [Teneur du 27. 5. 2011]
 
 6.3 Emoluments dans la formation professionnelle supérieure
 Art. 90
-1 L’émolument semestriel est compris entre 600 et 3000 francs, conformément à la loi.
-2 L’émolument prélevé pour les différentes formations est fixé selon les critères suivants: [Teneur du 15. 1.
+1 L'émolument semestriel est compris entre 600 et 3000 francs, conformément à la loi.
+2 L'émolument prélevé pour les différentes formations est fixé selon les critères suivants: [Teneur du 15. 1.
 
 2008]
 
@@ -1718,12 +1854,12 @@ la demande dans le monde du travail et
 
 d
 
-les dispositions prises en matière d’émoluments par d’autres cantons et prestataires privés pour
+les dispositions prises en matière d'émoluments par d'autres cantons et prestataires privés pour
 des formations comparables.
 
-3 L’émolument semestriel est constitué d’un forfait (part de frais fixes) de 600 francs et d’une contribution
+3 L'émolument semestriel est constitué d'un forfait (part de frais fixes) de 600 francs et d'une contribution
 
-par leçon conforme à l’échelonnement suivant: [Introduit le 15. 1. 2008]
+par leçon conforme à l'échelonnement suivant: [Introduit le 15. 1. 2008]
 a
 
 économie II
@@ -1739,7 +1875,7 @@ b
 c
 
 technique II et formation
-d’adultes
+d'adultes
 
 10.–
 
@@ -1765,14 +1901,17 @@ techniciens paysagistes
 
 g
 
-santé
+... [Abrogée le 18. 6. 2013]
 
-0.–
+4 Pour les formations modulaires, l'émolument semestriel est constitué d'un forfait (part de frais fixes) de 1
 
-4 Pour les formations modulaires, l’émolument semestriel est constitué d’un forfait (part de frais fixes) de 1
+franc 20 par leçon et d'une contribution par leçon correspondant aux montants indiqués aux lettres a à f de
 
-franc 20 par leçon et d’une contribution par leçon correspondant aux montants indiqués aux lettres a à f de
-l’alinéa 3. [Introduit le 15. 1. 2008]
+l'alinéa 3. [Introduit le 15. 1. 2008]
+5 Le montant des émoluments semestriels au Berner Bildungszentrum Pflege et au Zentrum für
+
+medizinische Bildung (medi) pour les formations des écoles supérieures et des filières d'études postgrades
+est régi par la législation sur les hautes écoles spécialisées. [Introduit le 18. 6. 2013]
 6.4 Indemnités
 Art. 91
 1. Membres de la CEC et spécialistes de la pratique professionnelle
@@ -1792,23 +1931,31 @@ francs l’heure. Le temps de déplacement est pris en compte.
 
 Art. 93
 3. Examens de MP
-1 L’indemnité versée aux experts et expertes de MP se monte à 12 francs pour un examen écrit de deux
+1 L'indemnité versée aux experts et expertes de MP se monte à 12 francs pour un examen écrit de deux
 
 heures, à 18 francs pour un examen de trois heures et à 24 francs pour un examen de quatre heures. Le
 montant versé équivaut à huit examens au moins.
-2 L’indemnité versée aux experts et expertes de MP se monte à 15 francs par candidat ou candidate pour
+2 L'indemnité versée aux experts et expertes de MP se monte à 15 francs par candidat ou candidate pour
 
 les examens oraux de toutes les branches. Le montant versé équivaut au moins à huit examens par demijournée ou à douze examens par jour.
-3 Le remboursement des frais est soumis aux dispositions applicables au personnel du canton.
-4 Si des experts principaux et des expertes principal es sont enseignants ou enseignantes à la Haute
+3 L'indemnité versée aux experts et expertes de MP pour leur participation à la séance finale ou à des
+
+discussions est de 15 francs, pour autant qu'ils aient participé aux examens le même jour et qu'ils
+perçoivent une indemnité pour leur participation. Dans les autres cas, les experts et les expertes sont
+indemnisés conformément à l'ordonnance concernant les indemnités journalières et de déplacement des
+membres des commissions cantonales.
+4 Le remboursement des frais est soumis aux dispositions applicables au personnel du canton. [Anciens
+
+alinéas 3 à 5]
+5 Si des experts principaux et des expertes principal es sont enseignants ou enseignantes à la Haute
 
 école spécialisée bernoise, ils sont indemnisés par celle-ci. Les autres experts principaux et expertes
-principales reçoivent un montant forfaitaire conforme à l’indemnité versée par la Haute école spécialisée
-bernoise.
-5 Lors des visites d’examens, les membres de la CCMP ainsi que les experts principaux et les expertes
+principales reçoivent un montant forfaitaire conforme à l'indemnité versée par la Haute école spécialisée
+bernoise. [Anciens alinéas 3 à 5]
+6 Lors des visites d'examens, les membres de la CCMP ainsi que les experts principaux et les expertes
 
 principales de MP sont indemnisés selon les dispositions cantonales relatives aux indemnités journalières
-et de déplacement des membres des commissions cantonales.
+et de déplacement des membres des commissions cantonales. [Anciens alinéas 3 à 5]
 Art. 94
 4. Corps enseignant
 1 La collaboration des enseignants et des enseignantes en tant qu’examinateurs et examinatrices ou en
@@ -1819,9 +1966,9 @@ de leur mandat.
 
 ordinaire, ses heures de travail supplémentaires sont prises en compte dans le relevé individuel des
 heures d’enseignement conformément aux dispositions de la législation sur le statut du corps enseignant,
-
 pour autant qu’un tel relevé soit tenu.
 Art. 95
+
 5. Autres indemnités
 Les indemnités suivantes sont également versées:
 a
@@ -1884,3 +2031,47 @@ continuent leur formation selon le nouveau droit. Les modules de formation manqu
 être rattrapés.
 3. Les élèves de la dernière volée ayant débuté la formation selon l'ancien droit qui échouent à
 l'examen de diplôme répètent cet examen selon l'ancien droit.
+18.6.2013 OD
+ROB 13–57; en vigueur dès le 1. 8. 2013
+Dispositions transitoires
+
+1. Est admis sans examen dans une EMP 2 commerciale au 1er août 2013
+a
+
+quiconque obtient une moyenne d'au moins 4,8 dans le bulletin de 5e semestre d'une
+école professionnelle en allemand, français et anglais ainsi qu'en économie et société
+(compte double), et n'a aucune note insuffisante dans ces branches;
+
+b
+
+quiconque obtient une moyenne d'au moins 4,8 dans le bulletin de 5e semestre d'une
+école supérieure de commerce avec filière de diplôme en allemand, français, anglais,
+comptabilité et sciences économiques (droit, économie d'entreprise, économie publique)
+et n'a aucune note insuffisante dans ces branches.
+
+2. Les heures de cours dispensées en 2014 seront subventionnées comme suit:
+2.1 formations visées à l'article 76, alinéa 1: à concurrence de 225 francs,
+2.2 formations visées à l'article 76, alinéa 2: à concurrence de 195 francs,
+2.3 formations visées à l'article 77, alinéa 2:
+a
+
+avec un animateur ou une animatrice de cours et au moins huit participants et
+participantes: à concurrence de 65 francs,
+
+b
+
+avec deux animateurs ou animatrices et au moins 16 participants et participantes: à
+concurrence de 115 francs,
+
+c
+
+avec trois animateurs ou animatrices et au moins 24 participants et participantes: à
+concurrence de 165 francs.
+
+Entrée en vigueur
+1. La présente modification entre en vigueur le 1er août 2013 sous réserve des chiffres 2 à 5.
+2. L'abrogation de la sous-section 2.4.3 et des articles 33a à 33i entre en vigueur le 1er août 2014.
+3. L'abrogation de l'article 60 entre en vigueur le 1er août 2018.
+4. Les modifications de l'article 46, alinéa 1 et de l'article 62, alinéas 1 et 2 entrent en vigueur le 1er
+août 2014.
+5. Les modifications des articles 74, 76, 77, 81 et 81a entrent en vigueur le 1er janvier 2014.
