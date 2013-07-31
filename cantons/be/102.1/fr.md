@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.1"
 title: "Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/130042/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/130046/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23121"
 format: "pdf"
 ---
@@ -618,6 +618,27 @@ Validité
 Dans le cadre de l’examen de la validité de l’initiative (art.59 de la Constitution cantonale), le Grand
 Conseil invalide une initiative régionale si son sujet n’est pas lié à l’identité ou à la spécificité linguistique
 ou culturelle du Jura bernois.
+9a. Avenir institutionnel de la région interjurassienne [Introduit le 28. 1. 2013]
+Art. 58a [Introduit le 28. 1. 2013]
+Votation sur l'avenir institutionnel de la région interjurassienne
+1 Les citoyens et citoyennes de la région administrative du Jura bernois décident en votation populaire
+
+régionale s'ils veulent charger le Conseil-exécutif d'engager la procédure nécessaire à la création d'un
+nouveau canton couvrant les territoires du Jura bernois et de la République et Canton du Jura.
+2 Le corps électoral est composé des citoyens et des citoyennes disposant du droit de vote en matière
+
+cantonale qui sont domiciliés dans la région administrative du Jura bernois et, pour les Suisses et les
+Suissesses de l'étranger, dont la commune de vote, au sens de l'article 5 de la loi fédérale du 19
+décembre 1975 sur les droits politiques des Suisses de l'étranger [RS 161.5], se situe dans ladite région.
+Art. 58b [Introduit le 28. 1. 2013]
+Organisation de la votation
+1 Le Conseil-exécutif organise la votation populaire régionale.
+2 Il adopte le message sur la votation qui accompagne le matériel de vote.
+
+Art. 58c [Introduit le 28. 1. 2013]
+Droit applicable
+Les dispositions de la législation sur les droits politiques concernant les votations cantonales s'appliquent
+par analogie à la votation régionale.
 10. Conférence des maires du Jura bernois et du district bilingue de Bienne (CM)
 Art. 59
 Constitution
@@ -633,6 +654,7 @@ Tâches
 1 La Conférence des maires assure la liaison entre les communes adhérentes d’une part, et le Conseil du
 
 Jura bernois et le Conseil des affaires francophones du district bilingue de Bienne d’autre part.
+
 2 Elle peut s’attribuer d’autres tâches, notamment le développement de la collaboration entre les
 
 communes et l’organisation de l’information mutuelle des communes.
@@ -655,7 +677,6 @@ Conférence régionale
 administratives du Jura bernois et du Seeland selon les dispositions de la loi du 16 mars 1998 sur les
 communes (LCo) [RSB 170.11], la Conférence des maires peut, par voie d'arrêté, se constituer en une
 sous-conférence pour accomplir les tâches prévues à l'article 60.
-
 2 Le transfert d'autres tâches est régi par les dispositions de la loi sur les communes.
 3 Pour le surplus, les articles 137 ss LCo sont applicables à la sous-conférence.
 
@@ -694,6 +715,7 @@ Conseil-exécutif en matière d'autorisation de dépenses ni la somme des presta
 zone de diffusion concernée.
 Art. 66
 Procédure
+
 1 Le diffuseur qui requiert une aide financière du canton présente une demande auprès de la Chancellerie
 
 d’Etat.
@@ -743,6 +765,7 @@ population francophone du district de Bienne (loi sur la participation politique
 abrogée.
 Art. 73
 Entrée en vigueur
+
 La présente loi entre en vigueur le 1er janvier 2006.
 Berne, le 13 septembre 2004
 Au nom du Grand Conseil,
@@ -760,3 +783,5 @@ ROB 07–103 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2008
 ROB 12–83 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2013
 12.6.2012 L
 ROB 12–91 (art. 43); L sur l'encouragement des activités culturelles (LEAC); en vigueur dès le 1. 1. 2013
+28.1.2013 L
+ROB 13–46; en vigueur dès le 1. 8. 2013
