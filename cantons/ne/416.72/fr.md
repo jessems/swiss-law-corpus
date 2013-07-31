@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.72"
 title: "Règlement interne de la Haute école d'arts appliqués du canton de Neuchâtel"
 lang: "fr"
-version: "2000-10-01"
-source: "https://www.lexfind.ch/tolv/53284/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226100/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10023"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ mars
 
 Règlement interne
 de la Haute école d'arts appliqués du canton de Neuchâtel
+
+Etat au
+1er août 2013
 
 Le Département de l'instruction publique et des affaires culturelles de la
 République et Canton de Neuchâtel,
@@ -31,14 +34,14 @@ l. Dispositions générales
 Statut
 
 Article premier La Haute école d'arts appliqués du canton de Neuchâtel
-(Ecole supérieure d'arts appliqués) (ci-après HEAA) est une entité de la Haute
-école neuchâteloise (ci-après HEN), qui s'inscrit dans la Haute école
-spécialisée de Suisse occidentale (ci-après HES-SO).
+(Ecole supérieure d'arts appliqués) (ci-après: HEAA) est une entité de la Haute
+école neuchâteloise (ci-après: HEN), qui s'inscrit dans la Haute école
+spécialisée de Suisse occidentale (ci-après: HES-SO).
 
 Buts
 
 Art. 2 Conformément aux missions conférées aux hautes écoles spécialisées
-(ci-après HES), la HEAA (ESAA) a pour but:
+(ci-après: HES), la HEAA (ESAA) a pour but:
 a) d'offrir des formations de niveau universitaire à de futurs cadres de
 l'économie dans les domaines des arts appliqués, en leur transmettant des
 savoir, savoir-faire et savoir-être fondés sur des connaissances artistiques
@@ -53,19 +56,6 @@ dans la réalisation de travaux de recherche appliquée et de mandats;
 d) de développer des relations de collaboration avec des institutions de
 formation et de recherche en Suisse et à l'étranger.
 
-FO 2001 No 21
-1)
-RS 414.71
-2)
-RSN 416.634.1
-3)
-RSN 416.636
-4)
-RSN 416.636.10
-
-1
-
-416.72
 Missions et
 domaines
 d'activité
@@ -73,9 +63,18 @@ d'activité
 Art. 3 1Les missions de formation, de recherche appliquée et de transfert de
 connaissances de la HEAA s'exercent dans les domaines du design industriel
 et de produits et de la conservation-restauration.
+FO 2001 No 21
+1) RS 414.71
+2) RSN 416.634.1
+3) RSN 416.636
+4) RSN 416.636.10
+
+1
+
+416.72
 2
 
-La mission de formation porte sur les filières d'études HES (ci-après études),
+La mission de formation porte sur les filières d'études HES (ci-après: études),
 ainsi que sur les filières d'études postgrades HES, les cours postgrades HES
 et les actions de perfectionnement.
 3
@@ -117,14 +116,9 @@ Il est présidé par le directeur.
 
 Le Conseil s'organise lui-même.
 
-Renvois à d'autres Art. 6
+Renvois à d'autres Art. 6 1Chaque filière d'études fait l'objet d'un règlement de promotion et
 dispositions
-
-1
-
-Chaque filière d'études fait l'objet d'un règlement de promotion et
-d'examen (ci-après règlement de filière).
-
+d'examen (ci-après: règlement de filière).
 2
 
 L'organisation et les plans d'études sont décrits dans des documents ad hoc.
@@ -253,7 +247,6 @@ Etudes postgrades Art. 16
 Les études postgrades constituent des filières complètes
 sanctionnées par un titre officiel et sont destinées à des porteurs d'un titre
 délivré par une haute école ou une école supérieure.
-
 2
 
 Leurs modalités d'admission, d'organisation, d'examens et de travail de
@@ -298,17 +291,14 @@ compétences de la HES-SO et d'autres institutions comparables.
 V. Dispositions finales
 Recours
 
-Art. 21 1Les décisions prises par la direction peuvent faire l'objet d'un recours
-au comité de direction de la HEN; celles prises par le comité de direction de la
-HEN, d'un recours au Département de l'instruction publique et des affaires
-culturelles.
+Art. 215) 1Les décisions prises par la direction peuvent faire l'objet d'un
+recours au comité de direction de la HEN; celles prises par le comité de
+direction de la HEN, d'un recours au Département l'éducation et de la famille.
 2
-)
 
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
+19796), est applicable.
 Entrée en vigueur
-
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19795
-, est applicable.
 
 Art. 22 1Le présent règlement entre en vigueur au début de l'année
 académique 2000-2001.
@@ -316,9 +306,13 @@ académique 2000-2001.
 
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré dans le
 Recueil de la législation neuchâteloise.
-
 5)
+
+6)
 
 4
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
 RSN 152.130
