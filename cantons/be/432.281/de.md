@@ -3,600 +3,777 @@ jurisdiction: "BE"
 number: "432.281"
 title: "Verordnung über die sonderpädagogischen Massnahmen"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/130963/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/130972/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23284"
 format: "pdf"
 ---
 
+1
+
 432.281
-8. Mai 2013
 
 Verordnung
 über die sonderpädagogischen Massnahmen
 (Sonderpädagogikverordnung, SPMV)
+vom 08.05.2013 (Stand 01.08.2013)
+
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 66a Absatz 2, Artikel 74b Absatz 3 und Artikel 84 des Gesetzes vom 11. Juni 2001
-über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG) [BSG 860.1] sowie Artikel 19 des
-Volksschulgesetzes vom 19. März 1992 (VSG) [BSG 432.210],
+gestützt auf Artikel 66a Absatz 2, Artikel 74b Absatz 3 und Artikel 84 des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG) 1)
+sowie Artikel 19 des Volksschulgesetzes vom 19. März 1992 (VSG) 2),
 auf Antrag der Gesundheits- und Fürsorgedirektion,
 beschliesst:
-1. Allgemeines
+
+1 Allgemeines
 Art. 1
 Geltungsbereich
+1
 Diese Verordnung regelt
 a
-
-die sonderpädagogischen Massnahmen für Kinder und Jugendliche mit einem
-behinderungsbedingten oder sonstigem besonderen Bildungsbedarf bis maximal zum 20.
-Lebensjahr,
-
 b
-
-die Entschädigung der Kosten für stationäre Unterbringungen, Transporte und Verpflegung, die
-im Zusammenhang mit sonderpädagogischen Massnahmen oder behinderungsbedingt mit dem
-Besuch der Volksschule entstehen, sowie
 
 c
 
+die sonderpädagogischen Massnahmen für Kinder und Jugendliche mit
+einem behinderungsbedingten oder sonstigem besonderen Bildungsbedarf bis maximal zum 20. Lebensjahr,
+die Entschädigung der Kosten für stationäre Unterbringungen, Transporte
+und Verpflegung, die im Zusammenhang mit sonderpädagogischen Massnahmen oder behinderungsbedingt mit dem Besuch der Volksschule entstehen, sowie
 die Bewilligungspflicht und die Aufsicht bezüglich Sonderschulen.
 
 Art. 2
 Subsidiarität
-Beiträge und Entschädigungen gemäss dieser Verordnung werden nur gewährt, wenn und soweit nicht
-die Betroffenen selbst oder Dritte dafür aufkommen müssen.
-2. Sonderpädagogische Massnahmen
+1
+Beiträge und Entschädigungen gemäss dieser Verordnung werden nur
+gewährt, wenn und soweit nicht die Betroffenen selbst oder Dritte dafür aufkommen müssen.
+
+1)
+
+BSG 860.1
+BSG 432.210
+* Änderungstabellen am Schluss des Erlasses
+13-42
+2)
+
+432.281
+
+2
+
+2 Sonderpädagogische Massnahmen
 2.1 Allgemeines
 Art. 3
 Massnahmen
-1 Als sonderpädagogische Massnahmen im Sinne dieser Verordnung gelten
-
+1
+Als sonderpädagogische Massnahmen im Sinne dieser Verordnung gelten
 a
+b
+c
 
 die Sonderschulung,
-
-b
-
 die heilpädagogische Unterstützung sowie
-
-c
-
 die pädagogisch-therapeutischen Massnahmen.
-
-2 Die sonderpädagogischen Massnahmen sind unentgeltlich.
-
+2
+Die sonderpädagogischen Massnahmen sind unentgeltlich.
 Art. 4
 Voraussetzungen
-Sonderpädagogische Massnahmen werden Kindern und Jugendlichen auf Gesuch hin gewährt, sofern ein
-behinderungsbedingter oder sonstiger besonderer Bildungsbedarf besteht und die Voraussetzungen der
-einzelnen Massnahmen erfüllt sind.
-
+1
+Sonderpädagogische Massnahmen werden Kindern und Jugendlichen auf
+Gesuch hin gewährt, sofern ein behinderungsbedingter oder sonstiger besonderer Bildungsbedarf besteht und die Voraussetzungen der einzelnen Massnahmen erfüllt sind.
 Art. 5
 Bedarf
-1 Ein behinderungsbedingter oder sonstiger besonderer Bildungsbedarf besteht bei Kindern und
-
-Jugendlichen
+1
+Ein behinderungsbedingter oder sonstiger besonderer Bildungsbedarf besteht
+bei Kindern und Jugendlichen
 a
 
-im Vorschulalter, wenn festgestellt wird, dass ihre Bildungsmöglichkeiten beeinträchtigt sind oder
-sie dem Unterricht in der Volksschule ohne spezifische Unterstützung nicht werden folgen
-können,
-
+im Vorschulalter, wenn festgestellt wird, dass ihre Bildungsmöglichkeiten
+beeinträchtigt sind oder sie dem Unterricht in der Volksschule ohne spezifische Unterstützung nicht werden folgen können,
 b
-
-im Volksschulalter, wenn sie infolge einer Beeinträchtigung der Bildungsmöglichkeiten nicht in
-Klassen der Volksschule geschult werden können oder ohne spezifische Unterstützung dem
-Unterricht in Volksschulen nicht folgen können,
-
+im Volksschulalter, wenn sie infolge einer Beeinträchtigung der Bildungsmöglichkeiten nicht in Klassen der Volksschule geschult werden können
+oder ohne spezifische Unterstützung dem Unterricht in Volksschulen nicht
+folgen können,
 c
-
-nach dem Volksschulalter bis maximal zum 20. Lebensjahr, wenn für die schulische oder
-berufliche Integration Logopädie, Psychomotorik oder Sonderschulung notwendig ist.
-
-2 Ein behinderungsbedingter Bedarf besteht insbesondere bei
-
+nach dem Volksschulalter bis maximal zum 20. Lebensjahr, wenn für die
+schulische oder berufliche Integration Logopädie, Psychomotorik oder
+Sonderschulung notwendig ist.
+2
+Ein behinderungsbedingter Bedarf besteht insbesondere bei
 a
+b
+c
 
 Kindern und Jugendlichen mit einer Intelligenzminderung bei einem Intelligenzquotienten bis 75,
+blinden und sehbehinderten Kindern und Jugendlichen mit einer korrigierten Sehschärfe von weniger als 0,3 bei beidäugigem Sehen,
+gehörlosen und hörbehinderten Kindern und Jugendliche mit einem mittleren Hörverlust des besseren Ohrs im Reintonaudiogramm von mindestens 30 dB oder einem äquivalenten Hörverlust im Sprachaudiogramm,
 
-b
+3
 
-blinden und sehbehinderten Kindern und Jugendlichen mit einer korrigierten Sehschärfe von
-weniger als 0,3 bei beidäugigem Sehen,
-
-c
-
-gehörlosen und hörbehinderten Kindern und Jugendliche mit einem mittleren Hörverlust des
-besseren Ohrs im Reintonaudiogramm von mindestens 30 dB oder einem äquivalenten
-Hörverlust im Sprachaudiogramm,
+432.281
 
 d
 
-Kindern und Jugendlichen mit einer schweren Körperbehinderung oder schweren Störungen in
-den Bereichen der Körperwahrnehmung und Motorik,
-
+Kindern und Jugendlichen mit einer schweren Körperbehinderung oder
+schweren Störungen in den Bereichen der Körperwahrnehmung und
+Motorik,
 e
-
 sprachbehinderten Kindern und Jugendlichen mit schweren Sprachstörungen,
-
 f
-
 Kindern und Jugendlichen mit schweren Verhaltensstörungen,
-
 g
-
-Kindern und Jugendlichen, bei denen die für die einzelnen Gesundheitsschäden erforderlichen
-Voraussetzungen nach den Buchstaben a bis f nicht vollumfänglich erfüllt sind, die aber infolge
-der Kumulation von Gesundheitsschäden dem Unterricht in der Volksschule nicht zu folgen
-vermögen.
-
-3 Ein sonstiger besonderer Bildungsbedarf besteht insbesondere dann, wenn die Bildungsmöglichkeiten
-
-infolge des persönlichen Umfelds beeinträchtigt sind.
+Kindern und Jugendlichen, bei denen die für die einzelnen Gesundheitsschäden erforderlichen Voraussetzungen nach den Buchstaben a bis f
+nicht vollumfänglich erfüllt sind, die aber infolge der Kumulation von Gesundheitsschäden dem Unterricht in der Volksschule nicht zu folgen vermögen.
+3
+Ein sonstiger besonderer Bildungsbedarf besteht insbesondere dann, wenn
+die Bildungsmöglichkeiten infolge des persönlichen Umfelds beeinträchtigt
+sind.
 Art. 6
+
 Interkantonales Verhältnis
 1. Allgemeines
-1 Die Übernahme der Kosten für sonderpädagogische Massnahmen von Kindern und Jugendlichen in
+1
+Die Übernahme der Kosten für sonderpädagogische Massnahmen von Kindern und Jugendlichen in einer ausserkantonalen Institution bestimmt sich
+nach der Interkantonalen Vereinbarung vom 20. September 2002 für Soziale
+Einrichtungen (IVSE)1).
+2
 
-einer ausserkantonalen Institution bestimmt sich nach der Interkantonalen Vereinbarung vom 20.
-September 2002 für Soziale Einrichtungen (IVSE) [BSG 862.71].
-2 Ist der andere Kanton dieser Vereinbarung nicht beigetreten, erfolgt die Abgeltung gemäss
-
-Vereinbarung mit dem anderen Kanton.
+Ist der andere Kanton dieser Vereinbarung nicht beigetreten, erfolgt die Abgeltung gemäss Vereinbarung mit dem anderen Kanton.
 Art. 7
 2. Kostenübernahmegarantie
-1 Die Erteilung einer Kostenübernahmegarantie gemäss IVSE oder bilateraler Vereinbarung an eine
+1
+Die Erteilung einer Kostenübernahmegarantie gemäss IVSE oder bilateraler
+Vereinbarung an eine Institution eines anderen Kantons erfolgt durch das Alters- und Behindertenamt (ALBA) der Gesundheits- und Fürsorgedirektion.
+2
 
-Institution eines anderen Kantons erfolgt durch das Alters- und Behindertenamt (ALBA) der Gesundheitsund Fürsorgedirektion.
-2 Sie setzt einen positiven Entscheid des ALBA über den Anspruch auf eine sonderpädagogische
+Sie setzt einen positiven Entscheid des ALBA über den Anspruch auf eine
+sonderpädagogische Massnahme gemäss dieser Verordnung voraus.
 
-Massnahme gemäss dieser Verordnung voraus.
 2.2 Sonderschulung
 2.2.1 Allgemeines
 Art. 8
 Grundsatz
+1
+Sonderschulung findet separativ in einer Sonderschule oder im Einzelfall integrativ in einer öffentlichen Volksschule statt.
+1)
 
-1 Sonderschulung findet separativ in einer Sonderschule oder im Einzelfall integrativ in einer öffentlichen
+BSG 862.71
 
-Volksschule statt.
-2 Sie setzt während der Volksschulzeit die Bewilligung einer anderweitigen Schulung gemäss Artikel 18
+432.281
 
-Absatz 2 VSG voraus.
-3 Das ALBA steuert und finanziert die Sonderschulen durch Leistungsvertrag.
+4
+
+2
+
+Sie setzt während der Volksschulzeit die Bewilligung einer anderweitigen
+Schulung gemäss Artikel 18 Absatz 2 VSG voraus.
+3
+
+Das ALBA steuert und finanziert die Sonderschulen durch Leistungsvertrag.
 
 Art. 9
 Lernziele und Förderplanung
-1 Die Ziele des Sonderschulunterrichts orientieren sich an denjenigen der Volksschule.
-2 Die Sonderschulen definieren die individuellen Lern- und Leistungsziele der Schülerinnen und Schüler in
+1
+Die Ziele des Sonderschulunterrichts orientieren sich an denjenigen der
+Volksschule.
+2
 
-einer Förderplanung und berücksichtigen dabei deren Entwicklungsstand, die spezifischen
-Behinderungen, die kognitiven, sozialen und emotionalen Fähigkeiten und Möglichkeiten sowie die
-Lernbedingungen.
-3 Sie erstellen für die Eltern mindestens einmal jährlich einen Beurteilungsbericht über die Schülerinnen
+Die Sonderschulen definieren die individuellen Lern- und Leistungsziele der
+Schülerinnen und Schüler in einer Förderplanung und berücksichtigen dabei
+deren Entwicklungsstand, die spezifischen Behinderungen, die kognitiven, sozialen und emotionalen Fähigkeiten und Möglichkeiten sowie die Lernbedingungen.
+3
 
-und Schüler und bieten einmal jährlich ein Elterngespräch an.
+Sie erstellen für die Eltern mindestens einmal jährlich einen Beurteilungsbericht über die Schülerinnen und Schüler und bieten einmal jährlich ein Elterngespräch an.
+
 2.2.2 Separative Sonderschulung
 Art. 10
 Allgemeines
-1 Eine separative Sonderschulung bedarf einer auf Gesuch hin erteilten Bewilligung des ALBA.
-2 Sie muss in einer dem Bedarf der Sonderschülerin oder des Sonderschülers entsprechenden
+1
+Eine separative Sonderschulung bedarf einer auf Gesuch hin erteilten Bewilligung des ALBA.
+2
 
-Sonderschule durchgeführt werden.
-3 Sie findet grundsätzlich im Volksschulalter statt.
-4 Sie kann bis maximal zum 20. Lebensjahr dauern, wenn damit die beruflichen Integrationsmöglichkeiten
+Sie muss in einer dem Bedarf der Sonderschülerin oder des Sonderschülers
+entsprechenden Sonderschule durchgeführt werden.
+3
 
-verbessert werden oder, wenn eine berufliche Integration voraussichtlich nicht möglich ist, solange der
-Übertritt in eine Institution für erwachsene Menschen mit Behinderungen nicht erfolgen kann.
+Sie findet grundsätzlich im Volksschulalter statt.
+
+4
+
+Sie kann bis maximal zum 20. Lebensjahr dauern, wenn damit die beruflichen
+Integrationsmöglichkeiten verbessert werden oder, wenn eine berufliche Integration voraussichtlich nicht möglich ist, solange der Übertritt in eine Institution
+für erwachsene Menschen mit Behinderungen nicht erfolgen kann.
 Art. 11
+
 Schul- und Unterrichtsorganisation
 1. Gliederung
-1 Die Gliederung der separativen Sonderschulung entspricht derjenigen gemäss
+1
+Die Gliederung der separativen Sonderschulung entspricht derjenigen gemäss Volksschulgesetzgebung, wenn der Sonderschulunterricht deren Lehrpläne vollständig umsetzt.
+2
 
-Volksschulgesetzgebung, wenn der Sonderschulunterricht deren Lehrpläne vollständig umsetzt.
-2 Wenn sich der Unterricht am Lehrplan lediglich orientiert, dienen die Vorgaben der
+Wenn sich der Unterricht am Lehrplan lediglich orientiert, dienen die Vorgaben der Volksschulgesetzgebung als Richtwerte, von denen im Einzelfall abgewichen werden kann.
 
-Volksschulgesetzgebung als Richtwerte, von denen im Einzelfall abgewichen werden kann.
+5
+
+432.281
+
 Art. 12
 2. Schuljahr
-1 Das Schuljahr beginnt administrativ am 1. August.
-2 Die Sonderschulung findet während 38 oder 39 Wochen pro Schuljahr statt.
+1
+Das Schuljahr beginnt administrativ am 1. August.
+2
+
+Die Sonderschulung findet während 38 oder 39 Wochen pro Schuljahr statt.
 
 Art. 13
 3. Blockzeiten
-Die Sonderschulen haben ein Blockzeitmodell, das nach Möglichkeit demjenigen der öffentlichen
-Volksschule am Standort entspricht.
+1
+Die Sonderschulen haben ein Blockzeitmodell, das nach Möglichkeit demjenigen der öffentlichen Volksschule am Standort entspricht.
 Art. 14
 4. Weitere Vorschriften
-Die Gesundheits- und Fürsorgedirektion kann durch Verordnung Vorschriften über den Umfang der
-Lektionen, die Klassen- und die Gruppengrössen im Unterricht erlassen.
+1
+Die Gesundheits- und Fürsorgedirektion kann durch Verordnung Vorschriften
+über den Umfang der Lektionen, die Klassen- und die Gruppengrössen im Unterricht erlassen.
+
 2.2.3 Integrative Sonderschulung
 Art. 15
-
 Allgemeines
-1 Kinder und Jugendliche mit einer Intelligenzminderung können unter bestimmten Voraussetzungen
+1
+Kinder und Jugendliche mit einer Intelligenzminderung können unter bestimmten Voraussetzungen integrativ in öffentlichen Volksschulen unterrichtet
+werden.
+2
 
-integrativ in öffentlichen Volksschulen unterrichtet werden.
-2 Die Voraussetzungen und die Bewilligung richten sich nach den Bestimmungen der Verordnung vom 19.
+Die Voraussetzungen und die Bewilligung richten sich nach den Bestimmungen der Verordnung vom 19. September 2007 über die besonderen Massnahmen im Kindergarten und in der Volksschule (BMV) 1).
+3
 
-September 2007 über die besonderen Massnahmen im Kindergarten und in der Volksschule (BMV) [BSG
-432.271.1 ].
-3 Die Kinder und Jugendlichen sind Sonderschülerinnen und Sonderschüler derjenigen Sonderschule, die
-
-für die Durchführung der heilpädagogischen Unterstützung verantwortlich ist.
+Die Kinder und Jugendlichen sind Sonderschülerinnen und Sonderschüler
+derjenigen Sonderschule, die für die Durchführung der heilpädagogischen Unterstützung verantwortlich ist.
 Art. 16
 Unterrichtsbesuch
-1 Die integrative Sonderschulung erfolgt am Aufenthaltsort des Kindes oder des oder der Jugendlichen.
-2 Das Kind oder die oder der Jugendliche besucht in der Regel den Unterricht der Klasse, in welcher die
+1
+Die integrative Sonderschulung erfolgt am Aufenthaltsort des Kindes oder des
+oder der Jugendlichen.
+2
 
-integrative Sonderschulung stattfindet.
+Das Kind oder die oder der Jugendliche besucht in der Regel den Unterricht
+der Klasse, in welcher die integrative Sonderschulung stattfindet.
 Art. 17
+
 Heilpädagogische Unterstützung
 1. Finanzierung
-1 Das ALBA finanziert die für die integrative Sonderschulung erforderlichen heilpädagogischen
+1
+Das ALBA finanziert die für die integrative Sonderschulung erforderlichen
+heilpädagogischen Unterstützungsleistungen.
+1)
 
-Unterstützungsleistungen.
-2 Es beauftragt durch Leistungsvertrag Sonderschulen mit der Erbringung der heilpädagogischen
+BSG 432.271.1
 
-Unterstützung und gewährt diesen die erforderlichen Lektionen in Form von Kontingenten.
+432.281
+
+6
+
+2
+
+Es beauftragt durch Leistungsvertrag Sonderschulen mit der Erbringung der
+heilpädagogischen Unterstützung und gewährt diesen die erforderlichen Lektionen in Form von Kontingenten.
 Art. 18
 2. Erbringung
-1 Sonderschulen erbringen die bedarfsgerechte heilpädagogische Unterstützung auf Anfrage des
+1
+Sonderschulen erbringen die bedarfsgerechte heilpädagogische Unterstützung auf Anfrage des zuständigen Schulinspektorats.
+2
 
-zuständigen Schulinspektorats.
-2 Grundsätzlich werden maximal sechs Lektionen pro Woche erbracht.
+Grundsätzlich werden maximal sechs Lektionen pro Woche erbracht.
 
-2.3 Heilpädagogische Unterstützung für Schülerinnen und Schüler privater Volksschulen
+2.3 Heilpädagogische Unterstützung für Schülerinnen und Schüler
+privater Volksschulen
 Art. 19
 Voraussetzung
-1 Das ALBA gewährt Kindern und Jugendlichen mit einer Intelligenzminderung auf Gesuch hin Beiträge
-
-für heilpädagogische Unterstützungslektionen in privaten Volksschulen, wenn
+1
+Das ALBA gewährt Kindern und Jugendlichen mit einer Intelligenzminderung
+auf Gesuch hin Beiträge für heilpädagogische Unterstützungslektionen in privaten Volksschulen, wenn
 a
-
-ein Bedarf an Sonderschulung ausgewiesen ist,
-
 b
 
+ein Bedarf an Sonderschulung ausgewiesen ist,
 die Schulung an der betreffenden privaten Volksschule dem Bildungsbedarf entspricht und
-
 c
+die private Volksschule die heilpädagogische Unterstützung durch eine
+über die erforderliche, von der Schweizerischen Konferenz der kantonalen
+Erziehungsdirektoren (EDK) anerkannte Ausbildung verfügende Lehrperson sicherstellt.
+2
+Bezüglich der maximalen Anzahl an Unterstützungslektionen gilt Artikel 18
+Absatz 2.
+3
 
-die private Volksschule die heilpädagogische Unterstützung durch eine über die erforderliche,
-von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) anerkannte
-Ausbildung verfügende Lehrperson sicherstellt.
+Der Beitrag pro Lektion wird vom ALBA festgelegt und direkt der Schule ausgerichtet.
+4
 
-2 Bezüglich der maximalen Anzahl an Unterstützungslektionen gilt Artikel 18 Absatz 2.
-3 Der Beitrag pro Lektion wird vom ALBA festgelegt und direkt der Schule ausgerichtet.
-4 Er entspricht den effektiven Gehaltskosten der privaten Volksschule für die durchführende Lehrkraft,
+Er entspricht den effektiven Gehaltskosten der privaten Volksschule für die
+durchführende Lehrkraft, maximal jedoch den Lohnkosten, die den Ansätzen
+gemäss der Lehreranstellungsgesetzgebung entsprechen.
 
-maximal jedoch den Lohnkosten, die den Ansätzen gemäss der Lehreranstellungsgesetzgebung
-entsprechen.
 2.4 Pädagogisch-therapeutische Massnahmen
 Art. 20
 Allgemeines
-Als pädagogisch-therapeutische Massnahmen im Sinne dieser Verordnung gelten
+1
+Als pädagogisch-therapeutische Massnahmen im Sinne dieser Verordnung
+gelten
 a
-
-die heilpädagogische Früherziehung,
-
 b
 
+die heilpädagogische Früherziehung,
 die Logopädie,
 
+7
 c
 
+432.281
 die Psychomotorik.
 
 Art. 21
 Voraussetzung
-Das ALBA gewährt Kindern und Jugendlichen auf Gesuch hin Entschädigungen für pädagogischtherapeutische Massnahmen, wenn die leistungserbringende Person über die erforderliche, von der EDK
-anerkannte Ausbildung verfügt.
+1
+Das ALBA gewährt Kindern und Jugendlichen auf Gesuch hin Entschädigungen für pädagogisch-therapeutische Massnahmen, wenn die leistungserbringende Person über die erforderliche, von der EDK anerkannte Ausbildung verfügt.
 Art. 22
 Durchführung
-1 Die Durchführung der pädagogisch-therapeutischen Massnahmen hat sich nach den Qualitätsrichtlinien
+1
+Die Durchführung der pädagogisch-therapeutischen Massnahmen hat sich
+nach den Qualitätsrichtlinien der entsprechenden Berufsverbände zu richten.
+2
 
-der entsprechenden Berufsverbände zu richten.
-2 Die Gesundheits- und Fürsorgedirektion kann durch Verordnung weitergehende Vorschriften zur
-
-Durchführung und Qualität erlassen.
+Die Gesundheits- und Fürsorgedirektion kann durch Verordnung weitergehende Vorschriften zur Durchführung und Qualität erlassen.
 Art. 23
 Heilpädagogische Früherziehung
-1 Die heilpädagogische Früherziehung findet in der Regel bis zum Eintritt in die Primarstufe statt.
-2 In begründeten Fällen kann sie maximal bis zum Ende des ersten Jahres der Primarstufe durchgeführt
+1
+Die heilpädagogische Früherziehung findet in der Regel bis zum Eintritt in die
+Primarstufe statt.
+2
 
-werden.
+In begründeten Fällen kann sie maximal bis zum Ende des ersten Jahres der
+Primarstufe durchgeführt werden.
 Art. 24
 Logopädie und Psychomotorik
-1 Die Kosten für Logopädie und Psychomotorik werden übernommen, soweit die Massnahmen notwendig
-
-sind, um
+1
+Die Kosten für Logopädie und Psychomotorik werden übernommen, soweit
+die Massnahmen notwendig sind, um
 a
 
-im Vorschulalter in Fällen gemäss Artikel 5 Absatz 2 Buchstaben d und e auf den Besuch des
-Volksschul- oder Sonderschulunterrichts vorzubereiten,
-
+im Vorschulalter in Fällen gemäss Artikel 5 Absatz 2 Buchstaben d und e
+auf den Besuch des Volksschul- oder Sonderschulunterrichts vorzubereiten,
 b
-
 im Volksschulalter die Teilnahme am Sonderschulunterricht zu ermöglichen,
-
 c
-
-im Volksschulalter in Fällen gemäss Artikel 5 Absatz 2 Buchstaben d und e die Teilnahme am
-Volksschulunterricht zu ermöglichen,
-
+im Volksschulalter in Fällen gemäss Artikel 5 Absatz 2 Buchstaben d und
+e die Teilnahme am Volksschulunterricht zu ermöglichen,
 d
+nach dem Volksschulalter bis maximal zum 20. Lebensjahr die schulische
+oder berufliche Integration zu ermöglichen.
+2
+In Sonderschulen sind Logopädie und Psychomotorik Bestandteil des
+Sonderschulangebots.
+3
 
-nach dem Volksschulalter bis maximal zum 20. Lebensjahr die schulische oder berufliche
-Integration zu ermöglichen.
+Nach dem Volksschulalter ist grundsätzlich ein enger sachlicher und zeitlicher
+Zusammenhang mit einer während der Schulzeit durchgeführten logopädischen oder psychomotorischen Massnahme erforderlich.
 
-2 In Sonderschulen sind Logopädie und Psychomotorik Bestandteil des Sonderschulangebots.
-3 Nach dem Volksschulalter ist grundsätzlich ein enger sachlicher und zeitlicher Zusammenhang mit einer
+432.281
 
-während der Schulzeit durchgeführten logopädischen oder psychomotorischen Massnahme erforderlich.
+8
+
 Art. 25
+
 Finanzierung
 1. Grundsatz
-1 Die Entschädigungen des ALBA für pädagogisch-therapeutische Massnahmen werden grundsätzlich
+1
+Die Entschädigungen des ALBA für pädagogisch-therapeutische Massnahmen werden grundsätzlich nach Tarifen bemessen und direkt an die Leistungserbringerinnen und Leistungserbringer ausbezahlt.
+2
 
-nach Tarifen bemessen und direkt an die Leistungserbringerinnen und Leistungserbringer ausbezahlt.
-2 Die Leistungen des Früherziehungsdienstes des Kantons Bern werden vom ALBA durch
+Die Leistungen des Früherziehungsdienstes des Kantons Bern werden vom
+ALBA durch Leistungsvertrag gesteuert und finanziert.
+3
 
-Leistungsvertrag gesteuert und finanziert.
-3 Logopädie und Psychomotorik für Sonderschülerinnen und Sonderschüler werden vom ALBA durch
-
-Leistungsvertrag mit den Sonderschulen finanziert.
+Logopädie und Psychomotorik für Sonderschülerinnen und Sonderschüler
+werden vom ALBA durch Leistungsvertrag mit den Sonderschulen finanziert.
 Art. 26
 2. Vereinbarungen
-1 Die Gesundheits- und Fürsorgedirektion vereinbart mit den Berufsverbänden der Therapeutinnen und
+1
+Die Gesundheits- und Fürsorgedirektion vereinbart mit den Berufsverbänden
+der Therapeutinnen und Therapeuten die Tarife für die Entschädigung der
+pädagogisch-therapeutischen Massnahmen.
+2
 
-Therapeuten die Tarife für die Entschädigung der pädagogisch-therapeutischen Massnahmen.
+Nichtverbandsmitglieder, die pädagogisch-therapeutische Massnahmen erbringen, können maximal zu diesem Tarif abrechnen.
+3
 
-2 Nichtverbandsmitglieder, die pädagogisch-therapeutische Massnahmen erbringen, können maximal zu
+Es können Zeittarife, Einzelleistungstarife oder Pauschaltarife vereinbart werden, und es ist auf eine betriebswirtschaftliche Bemessung, effiziente Durchführung und sachgerechte Struktur zu achten.
+4
 
-diesem Tarif abrechnen.
-3 Es können Zeittarife, Einzelleistungstarife oder Pauschaltarife vereinbart werden, und es ist auf eine
-
-betriebswirtschaftliche Bemessung, effiziente Durchführung und sachgerechte Struktur zu achten.
-4 Kommt keine Einigung zustande, gelten weiterhin die bestehenden Tarifverträge.
-
+Kommt keine Einigung zustande, gelten weiterhin die bestehenden Tarifverträge.
 Art. 27
 3. Kostentragung durch Berechtigte
-Die Berechtigten haben die Kosten für unentschuldbar versäumte Sitzungen selbst zu tragen.
-3. Stationäre Unterbringung
+1
+Die Berechtigten haben die Kosten für unentschuldbar versäumte Sitzungen
+selbst zu tragen.
+
+3 Stationäre Unterbringung
 Art. 28
 Grundsatz
-1 Das ALBA bewilligt Kindern und Jugendlichen auf Gesuch hin die stationäre Unterbringung in einem
+1
+Das ALBA bewilligt Kindern und Jugendlichen auf Gesuch hin die stationäre
+Unterbringung in einem Sonderschulheim, wenn diese aufgrund der Sonderschulung erforderlich ist.
+2
 
-Sonderschulheim, wenn diese aufgrund der Sonderschulung erforderlich ist.
-2 Es gewährt Kindern und Jugendlichen auf Gesuch hin Beiträge an eine stationäre Unterbringung, wenn
+Es gewährt Kindern und Jugendlichen auf Gesuch hin Beiträge an eine stationäre Unterbringung, wenn eine solche aufgrund einer Sonderschulung erforderlich ist oder dafür aufgrund des Volksschulbesuchs ein behinderungsbedingter Bedarf besteht und sie ausserhalb eines Sonderschulheims erfolgt.
 
-eine solche aufgrund einer Sonderschulung erforderlich ist oder dafür aufgrund des Volksschulbesuchs ein
-behinderungsbedingter Bedarf besteht und sie ausserhalb eines Sonderschulheims erfolgt.
-3 Beiträge werden insbesondere dann gewährt, wenn behinderungsbedingt
+9
+3
 
 a
-
-die tägliche Bewältigung des Wegs zur nächstgelegenen geeigneten Volks- oder Sonderschule
-unzumutbar ist oder
-
 b
 
-im Rahmen einer separativen Sonderschulung eine umfassende Pflege oder Betreuung
-notwendig ist.
+432.281
+Beiträge werden insbesondere dann gewährt, wenn behinderungsbedingt
+die tägliche Bewältigung des Wegs zur nächstgelegenen geeigneten
+Volks- oder Sonderschule unzumutbar ist oder
+im Rahmen einer separativen Sonderschulung eine umfassende Pflege
+oder Betreuung notwendig ist.
 
 Art. 29
 Sonderschulheime
-1 Beiträge an eine stationäre Unterbringung in einem Sonderschulheim setzen grundsätzlich den Besuch
+1
+Beiträge an eine stationäre Unterbringung in einem Sonderschulheim setzen
+grundsätzlich den Besuch der entsprechenden Sonderschule voraus.
+2
 
-der entsprechenden Sonderschule voraus.
-2 Eine zur Gewährleistung des Übertritts von der Sonderschule in die Volksschule weiterhin erforderliche
-
-Unterbringung in einem Sonderschulheim bedarf einer auf Gesuch hin erteilten Bewilligung des ALBA und
-darf maximal ein Jahr dauern.
+Eine zur Gewährleistung des Übertritts von der Sonderschule in die Volksschule weiterhin erforderliche Unterbringung in einem Sonderschulheim bedarf
+einer auf Gesuch hin erteilten Bewilligung des ALBA und darf maximal ein Jahr
+dauern.
 Art. 30
 Aufenthaltszeit
-1 Eine stationäre Unterbringung erfolgt teil- oder vollzeitlich während der Schultage; ausnahmsweise ist
+1
+Eine stationäre Unterbringung erfolgt teil- oder vollzeitlich während der Schultage; ausnahmsweise ist sie auch an Wochenenden oder in den Ferien möglich.
+2
 
-sie auch an Wochenenden oder in den Ferien möglich.
-2 Der Bedarf an der stationären Unterbringung wird durch das ALBA regelmässig überprüft.
-
+Der Bedarf an der stationären Unterbringung wird durch das ALBA regelmässig überprüft.
 Art. 31
 Finanzierung
-1 Das ALBA finanziert stationäre Unterbringungen in Sonderschulheimen durch Leistungsvertrag, wobei
+1
+Das ALBA finanziert stationäre Unterbringungen in Sonderschulheimen durch
+Leistungsvertrag, wobei die Sonderschulheime bei den Eltern einen Kostgeldbeitrag erheben.
+2
 
-die Sonderschulheime bei den Eltern einen Kostgeldbeitrag erheben.
-2 In den übrigen Fällen gewährt das ALBA den Kindern und Jugendlichen einen Beitrag von 56 Franken
+In den übrigen Fällen gewährt das ALBA den Kindern und Jugendlichen einen
+Beitrag von 56 Franken pro Übernachtung und zahlt diesen den Stellen, welche die Kinder und Jugendlichen unterbringen, direkt aus.
 
-pro Übernachtung und zahlt diesen den Stellen, welche die Kinder und Jugendlichen unterbringen, direkt
-aus.
-4. Transportkosten
+4 Transportkosten
 Art. 32
 Grundsatz
-1 Das ALBA gewährt Kindern und Jugendlichen auf Gesuch hin Beiträge für Transportkosten, die
-
+1
+Das ALBA gewährt Kindern und Jugendlichen auf Gesuch hin Beiträge für
+Transportkosten, die
 a
-
-aufgrund bewilligter sonderpädagogischer Massnahmen oder
-
 b
 
+aufgrund bewilligter sonderpädagogischer Massnahmen oder
 behinderungsbedingt aufgrund des Besuchs der Volksschule entstehen.
+2
+Die Beiträge werden bis maximal zwei Jahre nach Entstehung der Kosten
+übernommen.
 
-2 Die Beiträge werden bis maximal zwei Jahre nach Entstehung der Kosten übernommen.
+432.281
+
+10
 
 Art. 33
 Kostenübernahme
-1 Das ALBA übernimmt die Kosten, die den Preisen der öffentlichen Transportmittel für Fahrten auf dem
+1
+Das ALBA übernimmt die Kosten, die den Preisen der öffentlichen Transportmittel für Fahrten auf dem direkten Weg entsprechen.
+2
 
-direkten Weg entsprechen.
-2 Kann der Weg zu einer Sonderschule nicht mit öffentlichen Transportmitteln zurückgelegt werden, so
+Kann der Weg zu einer Sonderschule nicht mit öffentlichen Transportmitteln
+zurückgelegt werden, so werden die Kosten der von der Sonderschule organisierten Transporte entschädigt.
+3
 
-werden die Kosten der von der Sonderschule organisierten Transporte entschädigt.
-3 Beiträge für Transporte durch anderweitige Private werden bewilligt, wenn diese notwendig sind.
-
+Beiträge für Transporte durch anderweitige Private werden bewilligt, wenn
+diese notwendig sind.
 Art. 34
 Begleitperson
+1
 Zusätzlich werden auch die Fahrauslagen für eine unerlässliche Begleitperson vergütet.
 Art. 35
 Standort
-Vergütet werden die Kosten höchstens bis zur nächstgelegenen geeigneten Durchführungsstelle.
+1
+Vergütet werden die Kosten höchstens bis zur nächstgelegenen geeigneten
+Durchführungsstelle.
 Art. 36
 Kilometerentschädigungen
-1 Die Entschädigung von durch Sonderschulen oder Private durchgeführten Transporten erfolgt nach
+1
+Die Entschädigung von durch Sonderschulen oder Private durchgeführten
+Transporten erfolgt nach Kilometertarifen.
+2
 
-Kilometertarifen.
-2 Die Gesundheits- und Fürsorgedirektion legt die Kilometertarife durch Verordnung fest.
-3 Die Kilometertarife für von Angehörigen durchgeführte Transporte dürfen die vom Regierungsrat
+Die Gesundheits- und Fürsorgedirektion legt die Kilometertarife durch Verordnung fest.
+3
 
-gemäss Artikel 113 Absatz 2 der Personalverordnung vom 18. Mai 2005 (PV) [BSG 153.011.1]
-festgesetzten Kilometerentschädigungen für Dienstfahrten mit privaten Motorfahrzeugen nicht
-überschreiten.
-5. Kosten für Verpflegung und Betreuung
+Die Kilometertarife für von Angehörigen durchgeführte Transporte dürfen die
+vom Regierungsrat gemäss Artikel 113 Absatz 2 der Personalverordnung vom
+18. Mai 2005 (PV)1) festgesetzten Kilometerentschädigungen für Dienstfahrten
+mit privaten Motorfahrzeugen nicht überschreiten.
+
+5 Kosten für Verpflegung und Betreuung
 Art. 37
 Grundsatz
-1 Das ALBA gewährt Kindern und Jugendlichen auf Gesuch hin Beiträge an die Verpflegungs- und
+1
+Das ALBA gewährt Kindern und Jugendlichen auf Gesuch hin Beiträge an die
+Verpflegungs- und Betreuungskosten, wenn an ganztägigen Schultagen in
+Sonderschulen oder behinderungsbedingt in Volksschulen eine auswärtige Mittagsverpflegung notwendig ist.
 
-Betreuungskosten, wenn an ganztägigen Schultagen in Sonderschulen oder behinderungsbedingt in
-Volksschulen eine auswärtige Mittagsverpflegung notwendig ist.
-2 Erfolgt die Mittagsverpflegung und -betreuung durch die besuchte Sonderschule, so sind diese für
+1)
 
-Schülerinnen und Schüler an ganztägigen Schultagen integrierter Bestandteil der separativen
-Sonderschulung und bedürfen keines Gesuchs.
+BSG 153.011.1
+
+11
+
+432.281
+
+2
+
+Erfolgt die Mittagsverpflegung und -betreuung durch die besuchte Sonderschule, so sind diese für Schülerinnen und Schüler an ganztägigen Schultagen
+integrierter Bestandteil der separativen Sonderschulung und bedürfen keines
+Gesuchs.
 Art. 38
 Finanzierung
-1 Das ALBA finanziert die Kosten für die Verpflegung und Betreuung in Sonderschulen durch
+1
+Das ALBA finanziert die Kosten für die Verpflegung und Betreuung in Sonderschulen durch Leistungsvertrag, wobei die Sonderschulen von den Eltern einen
+Kostgeldbeitrag erheben.
+2
 
-Leistungsvertrag, wobei die Sonderschulen von den Eltern einen Kostgeldbeitrag erheben.
-2 In den übrigen Fällen gewährt das ALBA den Kindern und Jugendlichen einen Beitrag von sieben
+In den übrigen Fällen gewährt das ALBA den Kindern und Jugendlichen einen
+Beitrag von sieben Franken pro Mittagessen und zahlt diesen den Stellen, welche die Kinder und Jugendlichen verpflegen und betreuen, direkt aus.
 
-Franken pro Mittagessen und zahlt diesen den Stellen, welche die Kinder und Jugendlichen verpflegen
-und betreuen, direkt aus.
-6. Verfahren
+6 Verfahren
 Art. 39
 Gesuch
-1 Das Verfahren zur Gewährung von Beiträgen oder Entschädigungen oder zur Bewilligung von
+1
+Das Verfahren zur Gewährung von Beiträgen oder Entschädigungen oder zur
+Bewilligung von Massnahmen wird auf Gesuch hin und in Ausnahmefällen von
+Amtes wegen eröffnet.
+2
 
-Massnahmen wird auf Gesuch hin und in Ausnahmefällen von Amtes wegen eröffnet.
+Die Berechtigten haben die Gesuche beim ALBA auf dem amtlichen Formular
+einzureichen, das im Internet abrufbar ist.
+3
 
-2 Die Berechtigten haben die Gesuche beim ALBA auf dem amtlichen Formular einzureichen, das im
-
-Internet abrufbar ist.
-3 Berichte von bereits konsultierten Ärztinnen und Ärzten, Therapeutinnen und Therapeuten sowie
-
-Fachstellen oder anderen Fachpersonen sind dem Gesuch beizulegen, soweit sie mit diesem in
-Zusammenhang stehen.
+Berichte von bereits konsultierten Ärztinnen und Ärzten, Therapeutinnen und
+Therapeuten sowie Fachstellen oder anderen Fachpersonen sind dem Gesuch
+beizulegen, soweit sie mit diesem in Zusammenhang stehen.
 Art. 40
 Rückwirkung
-1 Der Anspruch auf Leistungen entsteht zum Zeitpunkt der Gesuchseinreichung.
-2 Beiträge für separative Sonderschulungen und damit zusammenhängende Leistungen können in
+1
+Der Anspruch auf Leistungen entsteht zum Zeitpunkt der Gesuchseinreichung.
+2
 
-Ausnahmefällen rückwirkend auf den Beginn des bei Gesuchseinreichung laufenden Schuljahres gewährt
-werden.
+Beiträge für separative Sonderschulungen und damit zusammenhängende
+Leistungen können in Ausnahmefällen rückwirkend auf den Beginn des bei Gesuchseinreichung laufenden Schuljahres gewährt werden.
 Art. 41
+
 Abklärung
 1. Allgemein
-1 Das ALBA prüft, ob die Anspruchsvoraussetzungen erfüllt sind.
-2 Es achtet dabei auf die Unabhängigkeit der den Bedarf abklärenden Stellen gegenüber den
+1
+Das ALBA prüft, ob die Anspruchsvoraussetzungen erfüllt sind.
+2
 
-Durchführungsstellen.
+Es achtet dabei auf die Unabhängigkeit der den Bedarf abklärenden Stellen
+gegenüber den Durchführungsstellen.
+
+432.281
+
+12
+
 Art. 42
 2. Standardisiertes Abklärungsverfahren
-Für die Beurteilung von Gesuchen betreffend die Bewilligung einer separativen Sonderschulung und die
-Gewährung von heilpädagogischer Unterstützung in privaten Volksschulen muss ein Abklärungsbericht der
-kantonalen Erziehungsberatung, des Kinder- und Jugendpsychiatrischen Dienstes oder einer anderen
-geeigneten Fachstelle vorliegen.
+1
+Für die Beurteilung von Gesuchen betreffend die Bewilligung einer separativen Sonderschulung und die Gewährung von heilpädagogischer Unterstützung
+in privaten Volksschulen muss ein Abklärungsbericht der kantonalen Erziehungsberatung, des Kinder- und Jugendpsychiatrischen Dienstes oder einer
+anderen geeigneten Fachstelle vorliegen.
 Art. 43
 Entscheid
-1 Das ALBA trifft und eröffnet seine Entscheide grundsätzlich durch Verfügung.
-2 Begünstigende Entscheide können auch in anderer Form getroffen und eröffnet werden, auf Verlangen
+1
+Das ALBA trifft und eröffnet seine Entscheide grundsätzlich durch Verfügung.
+2
 
-ist jedoch auch für diese Entscheide eine Verfügung zu erlassen.
+Begünstigende Entscheide können auch in anderer Form getroffen und eröffnet werden, auf Verlangen ist jedoch auch für diese Entscheide eine Verfügung
+zu erlassen.
 Art. 44
 Verfahrenskosten
+1
 Das Verfahren ist kostenlos.
-7. Bewilligungspflicht und Aufsicht bezüglich Sonderschulen
+
+7 Bewilligungspflicht und Aufsicht bezüglich Sonderschulen
 7.1 Bewilligungspflicht
 Art. 45
 Grundsatz
-1 Das ALBA erteilt Betriebsbewilligungen für Sonderschulen.
-2 Zu den schulischen Aspekten hört es vorgängig das Amt für Kindergarten, Volksschule und Beratung
+1
+Das ALBA erteilt Betriebsbewilligungen für Sonderschulen.
+2
 
-der Erziehungsdirektion an.
+Zu den schulischen Aspekten hört es vorgängig das Amt für Kindergarten,
+Volksschule und Beratung der Erziehungsdirektion an.
 Art. 46
 Gesuch
-1 Das Verfahren auf Erteilung einer Betriebsbewilligung für Sonderschulen wird auf Gesuch hin eröffnet.
-2 Die Gesuche sind von den Institutionen in zwei Exemplaren auf dem amtlichen Formular einzureichen.
+1
+Das Verfahren auf Erteilung einer Betriebsbewilligung für Sonderschulen wird
+auf Gesuch hin eröffnet.
+2
 
+Die Gesuche sind von den Institutionen in zwei Exemplaren auf dem amtlichen Formular einzureichen.
 Art. 47
 Voraussetzungen
+1
+Die Schulleitung muss über die für ihre Tätigkeit erforderliche, von der EDK
+anerkannte oder vom ALBA als ausreichend qualifizierte Ausbildung verfügen.
 
-1 Die Schulleitung muss über die für ihre Tätigkeit erforderliche, von der EDK anerkannte oder vom ALBA
+13
 
-als ausreichend qualifizierte Ausbildung verfügen.
-2 Personen, die mit der Schulung, Erziehung sowie der Durchführung pädagogisch-therapeutischer
+432.281
 
-Massnahmen betraut sind, sowie die medizinischen Hilfspersonen müssen über die für ihre Tätigkeit
-erforderliche, von der EDK beziehungsweise dem Bundesamt für Berufsbildung und Technologie
-anerkannte Ausbildung verfügen.
-3 Die ärztliche und die zahnärztliche Überwachung müssen sichergestellt sein, und soweit es die Art der
+2
 
-Behinderung erfordert, sind Fachärztinnen oder Fachärzte beizuziehen.
-4 Die Schule muss über eine Schulordnung verfügen, in der insbesondere die Absenzen und
+Personen, die mit der Schulung, Erziehung sowie der Durchführung
+pädagogisch-therapeutischer Massnahmen betraut sind, sowie die medizinischen Hilfspersonen müssen über die für ihre Tätigkeit erforderliche, von der
+EDK beziehungsweise dem Bundesamt für Berufsbildung und Technologie anerkannte Ausbildung verfügen.
+3
 
-Dispensationen analog der Volksschulgesetzgebung geregelt sind.
+Die ärztliche und die zahnärztliche Überwachung müssen sichergestellt sein,
+und soweit es die Art der Behinderung erfordert, sind Fachärztinnen oder
+Fachärzte beizuziehen.
+4
+
+Die Schule muss über eine Schulordnung verfügen, in der insbesondere die
+Absenzen und Dispensationen analog der Volksschulgesetzgebung geregelt
+sind.
 Art. 48
 Änderungen
-Die bewilligten Sonderschulen haben wesentliche Änderungen im Betrieb, insbesondere Wechsel in der
-Schulleitung oder wesentliche Änderungen in der Schulorganisation, vorgängig dem ALBA mitzuteilen.
+1
+Die bewilligten Sonderschulen haben wesentliche Änderungen im Betrieb,
+insbesondere Wechsel in der Schulleitung oder wesentliche Änderungen in der
+Schulorganisation, vorgängig dem ALBA mitzuteilen.
+
 7.2 Aufsicht
 Art. 49
 Aufsichtsorgan
-1 Das ALBA übt die Aufsicht über die Sonderschulen aus.
-2 In Fragen der schulischen Aufsicht zieht es das Amt für Kindergarten, Volksschule und Beratung der
+1
+Das ALBA übt die Aufsicht über die Sonderschulen aus.
+2
 
-Erziehungsdirektion bei.
+In Fragen der schulischen Aufsicht zieht es das Amt für Kindergarten, Volksschule und Beratung der Erziehungsdirektion bei.
 Art. 50
 Kontrollen
-1 Das ALBA überprüft mittels periodischer Kontrollbesuche die Einhaltung der gesetzlichen Vorschriften
+1
+Das ALBA überprüft mittels periodischer Kontrollbesuche die Einhaltung der
+gesetzlichen Vorschriften und der Bewilligungsauflagen.
+2
 
-und der Bewilligungsauflagen.
-2 Es kann Berichte einholen und Kontrollen durch Fachleute anordnen.
+Es kann Berichte einholen und Kontrollen durch Fachleute anordnen.
 
-8. Übergangsbestimmungen
+8 Übergangsbestimmungen
 Art. 51
 Vor dem 1. August 2013 eintreffende Gesuche
-Das ALBA kann bereits ab Inkrafttreten dieses Artikels Verfügungen betreffend die Gewährung von
-Beiträgen oder Entschädigungen und betreffend die Bewilligung von Massnahmen (Art. 39) mit
-Rechtswirkung ab Inkrafttreten dieser Verordnung erlassen.
+1
+Das ALBA kann bereits ab Inkrafttreten dieses Artikels Verfügungen betreffend die Gewährung von Beiträgen oder Entschädigungen und betreffend die
+Bewilligung von Massnahmen (Art. 39) mit Rechtswirkung ab Inkrafttreten dieser Verordnung erlassen.
+
+432.281
+
+14
+
 Art. 52
 Umsetzung in den Sonderschulen
-Die Sonderschulen haben die Vorgaben gemäss Artikel 11 ff. bis spätestens am 1. August 2015
-umzusetzen.
+1
+Die Sonderschulen haben die Vorgaben gemäss Artikel 11 ff. bis spätestens
+am 1. August 2015 umzusetzen.
 Art. 53
 Ausgleich der Lastenverschiebungen
-Der Ausgleich der Lastenverschiebungen aufgrund der Wirkungen dieser Verordnung erfolgt gemäss
-Artikel 29b des Gesetzes vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG) [BSG
-631.1].
-9. Schlussbestimmungen
+1
+Der Ausgleich der Lastenverschiebungen aufgrund der Wirkungen dieser Verordnung erfolgt gemäss Artikel 29b des Gesetzes vom 27. November 2000
+über den Finanz- und Lastenausgleich (FILAG)1).
+
+9 Schlussbestimmungen
 Art. 54
 Änderung von Erlassen
+1
 Folgende Erlasse werden geändert:
+1.
+2.
 
-1. Verordnung vom 19. September 2007 über die besonderen Massnahmen im Kindergarten und in
-der Volksschule (BMV) [BSG 432.271.1]
-2. Verordnung vom 8. Februar 2006 über die kantonalen pädagogischen und sozialpädagogischen
-Institutionen der Gesundheits- und Fürsorgedirektion (PSIV) [BSG 862.61]
+Verordnung vom 19. September 2007 über die besonderen Massnahmen
+im Kindergarten und in der Volksschule (BMV)2)
+Verordnung vom 8. Februar 2006 über die kantonalen pädagogischen und
+sozialpädagogischen Institutionen der Gesundheits- und Fürsorgedirektion (PSIV)3)
+
 Art. 55
 Inkrafttreten
-1 Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. August 2013 in Kraft.
-2 Artikel 51 tritt am 1. Juni 2013 in Kraft.
-3 Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993
+1
+Diese Verordnung tritt unter Vorbehalt von Absatz 2 am 1. August 2013 in
+Kraft.
+2
 
-(PuG) [BSG 103.1] amtlich zu veröffentlichen (ausserordentliche Veröffentlichung).
+Artikel 51 tritt am 1. Juni 2013 in Kraft.
+
+3
+
+Diese Verordnung ist in Anwendung der Artikel 7 und 8 des Publikationsgesetzes vom 18. Januar 1993 (PuG) 4) amtlich zu veröffentlichen (ausserordentliche
+Veröffentlichung).
+
 Bern, 8. Mai 2013
+
+1)
+2)
+3)
+4)
+
+BSG 631.1
+BSG 432.271.1
+BSG 862.61
+BSG 103.1
+
 Im Namen des Regierungsrates
 Der Präsident: Rickenbacher
 Der Staatsschreiber: Nuspliger
-Anhang
-8.5.2013 V
-BAG 13–42, in Kraft am 1. 8. 2013 bzw. 1. 6. 2013 (Art. 51)
+
+15
+
+432.281
+
+Änderungstabelle - nach Beschluss
+Beschluss
+08.05.2013
+
+Inkrafttreten
+01.06.2013
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+13-42
+
+432.281
+
+16
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+08.05.2013
+
+Inkrafttreten
+01.06.2013
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+13-42
