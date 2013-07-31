@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.02"
 title: "Règlement d'exécution de la loi cantonale sur l'aménagement du territoire"
 lang: "fr"
-version: "2011-06-08"
-source: "https://www.lexfind.ch/tolv/56696/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56698/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10728"
 format: "pdf"
 ---
@@ -19,12 +19,12 @@ d'exécution de la loi cantonale sur l'aménagement du
 territoire (RELCAT)
 
 Etat au
-8 juin 2011
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur l'aménagement du territoire (LCAT), du 2 octobre
-1)
-1991 ;
+19911);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
 arrête:
@@ -34,22 +34,22 @@ Autorités compétentes
 Départements
 a) principe
 
-Article premier 1Le Département de la gestion du territoire (ci-après: le
-département) est chargé de l'application de la loi cantonale sur l'aménagement
-du territoire (LCAT), du 2 octobre 1991.
+Article premier2) 1Le Département du développement territorial et de
+l'environnement (ci-après: le département) est chargé de l'application de la loi
+cantonale sur l'aménagement du territoire (LCAT), du 2 octobre 1991.
 2
 
 Il peut notamment établir des directives.
 
 b) réserve
 
-Art. 22) Le Département de l'économie et le service de l'agriculture sont
-chargés de l'application des articles 73 à 75 du règlement.
+Art. 23) Le département et le service de l'agriculture sont chargés de
+l'application des articles 73 à 75 du règlement.
 
 Services
 a) principe
 
-Art. 33) 1Le service de l'aménagement du territoire (ci-après: le service) est
+Art. 34) 1Le service de l'aménagement du territoire (ci-après: le service) est
 l'organe d'exécution du département.
 2
 
@@ -71,15 +71,19 @@ communiquée au service.
 
 Le département est l'autorité compétente pour appliquer l'article 10, alinéa 2,
 LCAT.
-
 o
 
-FO 1996 N 79
+FO 2010 N
 1)
 RSN 701.0
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et R du 22 juin 2009 (FO 2009 N°25)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 3)
+Teneur selon R du 22 juin 2009 (FO 2009 N°25)
+4)
 Teneur selon R du 22 juin 2009 (FO 2009 N° 25) et A du 22 février 2010 (FO 2010 N° 8)
 
 1
@@ -97,8 +101,8 @@ Le projet de plan de mutation est mis à l'enquête publique.
 
 2
 
-L'avis est publié deux fois dans la Feuille officielle et dans les journaux
-locaux, selon l'usage.
+L'avis est publié deux fois dans la Feuille officielle et dans les journaux locaux,
+selon l'usage.
 3
 
 Il indique:
@@ -112,8 +116,8 @@ Art. 7 1Le délai d'opposition est de vingt jours dès la première publication
 dans la Feuille officielle.
 2
 
-Ont, en particulier, qualité pour s'opposer au projet les titulaires de droits
-réels restreints.
+Ont, en particulier, qualité pour s'opposer au projet les titulaires de droits réels
+restreints.
 3
 
 L'opposition, dûment motivée, doit être envoyée au Conseil communal.
@@ -125,11 +129,8 @@ auprès de l'administration communale jusqu'à l'expiration du délai d'oppositi
 
 Décision
 
-Art. 9 Dans la décision de rectification de limites, le Conseil communal se
+Art. 9 1Dans la décision de rectification de limites, le Conseil communal se
 prononce sur les oppositions.
-
-1
-
 2
 
 La décision est notifiée aux propriétaires concernés et aux opposants.
@@ -174,10 +175,8 @@ ou lorsque l'aménagement remonte à de nombreuses années.
 Surface
 constructible
 
-1
-
-Art. 13 La surface constructible d'un bien-fonds correspond à sa surface
-sise en zone d'urbanisation.
+Art. 13 1La surface constructible d'un bien-fonds correspond à sa surface sise
+en zone d'urbanisation.
 2
 N'entrent pas en considération:
 a) les surfaces des rues, des accès et des trottoirs destinés au trafic public,
@@ -190,8 +189,8 @@ indice d'utilisation du sol ou d'un taux d'occupation du sol.
 3
 
 Les zones non constructibles prévues par un plan spécial ou un plan de
-quartier lors d'un regroupement des constructions au sens des articles 68 et
-80 LCAT peuvent être prises en considération.
+quartier lors d'un regroupement des constructions au sens des articles 68 et 80
+LCAT peuvent être prises en considération.
 
 Taux d'occupation
 du sol
@@ -208,15 +207,11 @@ Les garages et locaux enterrés (trois faces et toiture sous terre) n'entrent pa
 dans le calcul du taux d'occupation du sol.
 Densité
 
-Art. 15 1La densité est le rapport entre le volume apparent des bâtiments et
-la surface constructible d'un bien-fonds.
+Art. 15 1La densité est le rapport entre le volume apparent des bâtiments et la
+surface constructible d'un bien-fonds.
 2
 
-3
-
-2
-
-Elle s'exprime en m /m .
+Elle s'exprime en m3/m2.
 
 3
 
@@ -254,17 +249,15 @@ d'un bien-fonds.
 Il est exprimé en pour-cent.
 
 Section 2: Gabarits (art. 59, al. 1, lettre c, LCAT)
-4)
-
 Objectif
 
-Art. 18 Les gabarits ont pour objectif de fixer les distances entre les
+Art. 185) Les gabarits ont pour objectif de fixer les distances entre les
 bâtiments en fonction de leur hauteur, de façon à assurer à chacun l'espace,
 l'ensoleillement et la lumière nécessaires.
 
 Définition
 
-Art. 195)
+Art. 196)
 
 1
 
@@ -285,11 +278,11 @@ cône.
 Champ
 d'application
 
-Art. 206) Les gabarits sont applicables aux bâtiments, qu'ils soient ou non
+Art. 207) Les gabarits sont applicables aux bâtiments, qu'ils soient ou non
 habitables, ainsi qu'aux murs de soutènement.
-4)
 5)
 6)
+7)
 
 4
 
@@ -299,26 +292,28 @@ Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 
 701.02
 Principes
-Art. 217) Les gabarits doivent être appliqués de façon à éviter des inégalités
 a) terrains inclinés
-entre les terrains inclinés et les terrains horizontaux.
 et horizontaux
+
+Art. 218) Les gabarits doivent être appliqués de façon à éviter des inégalités
+entre les terrains inclinés et les terrains horizontaux.
+
 b) bâtiments en
 ordre contigu
 
-Art. 228) Pour l'application des gabarits, les bâtiments en ordre contigu sont
+Art. 229) Pour l'application des gabarits, les bâtiments en ordre contigu sont
 considérés comme formant une seule construction.
 
 c) implantation
 obligatoire
 
-Art. 239) Lorsqu'un plan d'affectation impose une implantation ou une bande
+Art. 2310) Lorsqu'un plan d'affectation impose une implantation ou une bande
 d'implantation, les gabarits ne s'appliquent pas dans la direction concernée.
 
 d) croisement de
 gabarits
 
-Art. 2410) Les traces des gabarits de deux bâtiments ne doivent pas se
+Art. 2411) Les traces des gabarits de deux bâtiments ne doivent pas se
 croiser, même si ceux-ci sont situés sur une même parcelle.
 
 Application des
@@ -327,33 +322,32 @@ a) direction
 générale
 d'application
 
-Art. 2511) En l'absence de dispositions communales, les gabarits s'appliquent
+Art. 2512) En l'absence de dispositions communales, les gabarits s'appliquent
 pour chaque façade en fonction des points cardinaux.
+
+b) terrains inclinés
+vers le sud
+
+Art. 2613) 1En terrain incliné vers le sud et sur les rues en pente, les gabarits
+s'appliquent sur les façades ouest, nord et est, jusqu'au droit de la façade sud.
+
 2
 
 Les gabarits s'appliquent perpendiculairement aux façades.
 
-b) terrains inclinés Art. 2612)
-vers le sud
-
-1
-
-En terrain incliné vers le sud et sur les rues en pente, les gabarits
-s'appliquent sur les façades ouest, nord et est, jusqu'au droit de la façade sud.
 2
 
 Pour tracer le gabarit sud, on projette le terrain sur un plan horizontal dont le
-niveau est situé à la cote moyenne du pied de la façade sud sur terrain
-naturel.
-c) terrains inclinés Art. 2713)
+niveau est situé à la cote moyenne du pied de la façade sud sur terrain naturel.
+c) terrains inclinés
 différemment
 
-Les principes définis à l'article 26 s'appliquent par analogie, selon la
+Art. 2714) Les principes définis à l'article 26 s'appliquent par analogie, selon la
 direction de la façade principale.
 
 d) attache du plan
 
-Art. 2814)
+Art. 2815)
 
 1
 
@@ -376,17 +370,19 @@ Si le bâtiment est prévu sur une place, l'autorité communale donnera un
 alignement fictif correspondant à l'axe des rues conduisant à cette place.
 e) degrés
 
-Art. 2915)
+Art. 2916)
 
 1
 
 Le degré des gabarits est de 30°, 45°, 60° ou 75°.
 
-7)
+2
+
+L'inclinaison ne peut excéder 60° dans la direction donnée par la façade
+principale.
+8)
 
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-9)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 10)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
@@ -400,27 +396,25 @@ Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 15)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-8)
+16)
+Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
+9)
 
 5
 
 701.02
-2
-
-L'inclinaison ne peut excéder 60° dans la direction donnée par la façade
-principale.
 f) application au
 haut des
 bâtiments
 
-Art. 3016) Les gabarits s'attachent:
+Art. 3017) Les gabarits s'attachent:
 – pour les immeubles à toitures en pente, à la corniche et pour les toitures à
 la mansarde ou les retraits, à l'intersection des combles supérieurs avec la
 façade;
 – pour les bâtiments à toits plats, au dernier élément plein de la construction,
 y compris les parapets pleins.
 
-Règles applicables Art. 3117) 1Les gabarits, déterminés depuis la limite de la propriété ou l'axe
+Règles applicables Art. 3118) 1Les gabarits, déterminés depuis la limite de la propriété ou l'axe
 en fonction de la
 d'une rue sont, pour les bâtiments orientés au sud, les suivants:
 hauteur de
@@ -466,27 +460,22 @@ bâtiments
 d'exploitation en
 zone agricole
 
-18)
-
-1
-
-Art. 32
-En zone agricole, pour les bâtiments d'exploitation agricole, le
+Art. 3219) 1En zone agricole, pour les bâtiments d'exploitation agricole, le
 gabarit est de 75° de tous côtés.
 2
 
 Le gabarit de la zone adjacente s'applique en bordure de la zone
 d'urbanisation.
 
-Règles applicables Art. 3319) 1En présence d'un plan d'alignement, les
+Règles applicables Art. 3320) 1En présence d'un plan d'alignement, les
 en fonction de la
 s'appliquent:
 hauteur de
 corniche (gabarits Hauteur de corniche
 légaux) en
-présence d'un
-– égale ou inférieure à 20 m .........................................
-plan d'alignement – supérieure à 20 m .....................................................
+présence d'un plan – égale ou inférieure à 20 m .........................................
+d'alignement
+– supérieure à 20 m ......................................................
 
 gabarits suivants
 Degré du gabarit
@@ -506,7 +495,7 @@ a) direction
 générale
 applicable
 
-Art. 3420) 1Pour les bâtiments de moins de 20 m de hauteur de corniche, les
+Art. 3421) 1Pour les bâtiments de moins de 20 m de hauteur de corniche, les
 communes peuvent fixer, dans leurs plans d'affectation, pour l'ensemble de
 leur territoire, par zones ou par quartiers, une direction générale d'application
 des gabarits.
@@ -519,38 +508,35 @@ cardinaux.
 
 Abrogé
 
-16)
+b) degrés
+
+Art. 3522) Pour les bâtiments de moins de 20 m de hauteur de corniche, les
+communes peuvent fixer, pour l'ensemble de leur territoire, par zone ou par
+17)
 
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-18)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 19)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 20)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-17)
+21)
+Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
+22)
+Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
+18)
 
 6
 
 701.02
-21)
-
-b) degrés
-
-Art. 35
-Pour les bâtiments de moins de 20 m de hauteur de corniche, les
-communes peuvent fixer, pour l'ensemble de leur territoire, par zone ou par
 quartier, le degré des gabarits dans les limites de l'article 29 (degrés des
 gabarits) et en dérogation aux articles 31 et 33 (règles applicables en fonction
 de la hauteur de corniche).
-
-Représentation
-sur les plans
+Représentation sur Art. 3623) 1Le report en plan des gabarits d'une construction se calcule
+les plans
+trigonométriquement en divisant la hauteur de corniche par la tangente de
 a) en plan
 
-Art. 3622) 1Le report en plan des gabarits d'une construction se calcule
-trigonométriquement en divisant la hauteur de corniche par la tangente de
 l'angle égal au degré des gabarits:
 –
 –
@@ -570,17 +556,15 @@ Pour les bâtiments à pignons, les gabarits doivent envelopper cet élément.
 b) en coupe ou en
 élévation
 
-Art. 3723) En coupe ou en élévation, le gabarit, représenté linéairement, est
+Art. 3724) En coupe ou en élévation, le gabarit, représenté linéairement, est
 l'une des lignes de plus grande pente du gabarit total.
 Schémas articles 18 à 37
 
-21)
+23)
+24)
 
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
 Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-23)
-Teneur selon A du 30 mars 2009 (FO 2009 N° 13)
-22)
 
 7
 
@@ -636,9 +620,8 @@ Les distances entre bâtiments sont déterminées par les gabarits.
 
 3
 
-Dans les zones d'ordre non contigu, les habitations jumelées et les
-habitations individuelles groupées ainsi que les maisons-terrasses sont
-admises.
+Dans les zones d'ordre non contigu, les habitations jumelées et les habitations
+individuelles groupées ainsi que les maisons-terrasses sont admises.
 
 Ordre presque
 contigu
@@ -661,9 +644,7 @@ individuel)
 
 14
 
-1
-
-Art. 42 Sont considérées comme habitations individuelles des constructions
+Art. 42 1Sont considérées comme habitations individuelles des constructions
 comportant au maximum trois logements.
 
 701.02
@@ -683,7 +664,7 @@ bande continues, comprenant au minimum quatre unités.
 
 Maisons-terrasses
 
-Art. 4424) Sont considérées comme maisons en terrasses des habitations
+Art. 4425) Sont considérées comme maisons en terrasses des habitations
 superposées mais décalées les unes par rapport aux autres selon un angle
 parallèle (ou proche) de celui de la pente du terrain naturel, ce décalage
 permettant de doter chaque niveau d'une terrasse ouverte aménagée sur la
@@ -714,8 +695,8 @@ d'altitude maximum.
 3
 
 Les hauteurs de corniche et au faîte se mesurent par rapport au terrain
-naturel. Le terrain aménagé est considéré comme naturel aux conditions
-fixées à l'article 12.
+naturel. Le terrain aménagé est considéré comme naturel aux conditions fixées
+à l'article 12.
 Hauteur moyenne
 
 Art. 47 1La hauteur de corniche est une hauteur moyenne qui se mesure aux
@@ -729,19 +710,17 @@ définition de l'article 50.
 Si la construction comporte deux ou plusieurs corps contigus nettement
 distincts, la hauteur moyenne sera calculée pour chaque élément.
 Hauteur de
-Art. 48 1La hauteur de corniche se mesure à l'intersection
 corniche
-rampant de la toiture avec le plan de la façade considérée.
 a) toiture en pente
 
-du plan du
-
+Art. 48 1La hauteur de corniche se mesure à l'intersection du plan du rampant
+de la toiture avec le plan de la façade considérée.
 2
 
 Dans les cas de toits à la mansarde et de retrait, on prendra l'intersection des
 combles supérieurs avec la façade.
 
-24)
+25)
 
 Teneur selon A du 5 juillet 2006 (FO 2006 N° 51)
 
@@ -760,11 +739,11 @@ communale.
 
 Hauteur au faîte
 
-Art. 5025) Sauf cas particuliers, la hauteur au faîte se mesure à l'intersection
+Art. 5026) Sauf cas particuliers, la hauteur au faîte se mesure à l'intersection
 de la ligne du faîte avec le plan de la façade considérée.
 Exemples de cas particuliers
 
-25)
+26)
 
 16
 
@@ -831,9 +810,7 @@ Dérogations aux plans d'alignement
 Section 1: Plans d'alignement communaux
 Procédure
 
-1
-
-Art. 58 La demande de dérogation aux plans d'alignement communaux,
+Art. 58 1La demande de dérogation aux plans d'alignement communaux,
 écrite et motivée, est adressée au Conseil communal en même temps que la
 demande de sanction préalable ou définitive.
 2
@@ -885,12 +862,11 @@ Art. 63 1Les plans d'affectation sont établis sur la base des plans cadastraux
 Les plans de quartier et de lotissement sont établis en règle générale à
 l'échelle 1:500.
 
-CHAPITRE 8
-Zone réservée et interdiction de bâtir
-
 18
 
 701.02
+CHAPITRE 8
+Zone réservée et interdiction de bâtir
 Zone réservée
 
 Art. 64 La création d'une zone réservée au sens de l'article 57 LCAT suit la
@@ -898,11 +874,8 @@ procédure relative aux plans d'aménagement. Il n'est toutefois pas nécessaire
 que le plan soit signé par une personne autorisée.
 
 Interdiction
-Art. 65
-temporaire de bâtir
-
-Le Conseil communal est l'autorité compétente pour prononcer une
-interdiction temporaire de bâtir selon l'article 48 LCAT.
+Art. 65 Le Conseil communal est l'autorité compétente pour prononcer une
+temporaire de bâtir interdiction temporaire de bâtir selon l'article 48 LCAT.
 
 CHAPITRE 9
 Plans de quartier
@@ -917,8 +890,8 @@ grand volume bâtissable selon le plan de quartier.
 
 Exigibilité
 
-Art. 67 1La participation des propriétaires aux frais est exigible dès l'entrée
-en force du plan de quartier. La commune peut demander des avances en
+Art. 67 1La participation des propriétaires aux frais est exigible dès l'entrée en
+force du plan de quartier. La commune peut demander des avances en
 proportion des travaux entrepris ou, dans des cas particuliers, différer la
 perception de la participation aux frais.
 
@@ -952,23 +925,12 @@ Intérêt moratoire
 
 3
 
-Equipement de la
-zone
-d'urbanisation
-
-Art. 69 1La zone d'urbanisation est équipée en fonction du principe de
-l'utilisation mesurée du sol.
-
 Les contributions qui ne sont pas payées à l'échéance du délai de paiement
 ou qui sont différées sont soumises à un intérêt moratoire dont le taux est celui
 fixé par le règlement d'exécution de la loi sur les contributions directes, du 30
-novembre 196526).
+novembre 196527).
 
-2
-
-Les voies d'accès sont aménagées de manière à tenir compte:
-
-26)
+27)
 
 er
 
@@ -977,6 +939,16 @@ RLN III 612; actuellement R du 1 novembre 2000 (RSN 631.01)
 19
 
 701.02
+Equipement de la
+zone
+d'urbanisation
+
+Art. 69 1La zone d'urbanisation est équipée en fonction du principe de
+l'utilisation mesurée du sol.
+2
+
+Les voies d'accès sont aménagées de manière à tenir compte:
+
 a) de la sécurité de tous les usagers;
 b) de la lutte contre le bruit et la pollution de l'air;
 c) des particularités du site et de la topographie;
@@ -1004,14 +976,14 @@ CHAPITRE 11
 Taxes d'administration
 Département
 
-Art. 7127) Les décisions du département font l'objet d'une taxe
+Art. 7128) Les décisions du département font l'objet d'une taxe
 d'administration d'un montant de 100 à 3000 francs à charge du requérant.
 
 Préavis du
 département
 a) principe
 
-Art. 71a28) 1Le préavis du département concernant des plans spéciaux ou des
+Art. 71a29) 1Le préavis du département concernant des plans spéciaux ou des
 plans de quartier fait l'objet d'une taxe d'administration à charge de la
 commune, d'un montant maximum de 5000 francs.
 2
@@ -1021,7 +993,7 @@ La commune peut reporter la taxe d'administration sur les propriétaires.
 b) plans de
 quartier
 
-Art. 71b29) 1La taxe d'administration est calculée à raison d'une taxe de base
+Art. 71b30) 1La taxe d'administration est calculée à raison d'une taxe de base
 d'un montant de 500 francs par dossier et de 0,40 franc par m2 de surface
 constructible comprise dans le plan de quartier.
 2
@@ -1036,38 +1008,33 @@ Pour toute prestation supplémentaire par rapport à celles définies à l'alin�
 une taxe d'administration complémentaire est due selon le temps consacré,
 aux 80% du tarif "honoraires des bureaux d'études" prévu par le service des
 ponts et chaussées pour l'année en cours.
-c) plans spéciaux
 
-Art. 71c30) 1La taxe d'administration est calculée à raison d'une taxe de base
-d'un montant de 500 francs par dossier à laquelle s'ajoute un montant
-correspondant à:
-27)
+28)
 
 Teneur selon A du 20 février 2006 (FO 2006 N° 15) et A du 24 mai 2006 (FO 2006 N° 39)
-Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO
-2006 N° 39)
+Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO 2006
+N° 39)
+30)
+Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO 2006
+N° 39)
 29)
-Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO
-2006 N° 39)
-28)
 
 20
 
 701.02
-2
+c) plans spéciaux
 
-a) 0,80 franc par m de surface de vente, pour les centres d'achats jusqu'à
+Art. 71c31) 1La taxe d'administration est calculée à raison d'une taxe de base
+d'un montant de 500 francs par dossier à laquelle s'ajoute un montant
+correspondant à:
+a) 0,80 franc par m2 de surface de vente, pour les centres d'achats jusqu'à
 2499 m2 de surface de vente;
-2
-
-b) 1 franc par m de surface de vente, pour les centres d'achats de plus de
+b) 1 franc par m2 de surface de vente, pour les centres d'achats de plus de
 2500 m2 de surface de vente;
 c) 100 francs par boxe de chevaux, pour les plans spéciaux concernant des
 manèges;
 d) 5‰ des garanties déposées, pour les plans d'extraction;
-2
-
-e) 0,40 franc par m de surface constructible, pour tous les autres plans
+e) 0,40 franc par m2 de surface constructible, pour tous les autres plans
 spéciaux.
 2
 
@@ -1086,10 +1053,10 @@ plans de
 quartier et de
 plans spéciaux
 
-Art. 71d31) En cas de modification d'un plan de quartier ou d'un plan spécial,
+Art. 71d32) En cas de modification d'un plan de quartier ou d'un plan spécial,
 la taxe d'administration est calculée selon le temps consacré, aux 80% du tarif
-"honoraires des bureaux d'études" prévu par le service des ponts et
-chaussées pour l'année en cours.
+"honoraires des bureaux d'études" prévu par le service des ponts et chaussées
+pour l'année en cours.
 
 CHAPITRE 12
 Fonds cantonal d'aménagement du territoire
@@ -1102,9 +1069,9 @@ Expropriation
 matérielle
 a) principe
 
-Art. 72a32) 1Les dépenses imposées aux communes dans le cadre des
-procédures d'expropriation matérielle, au sens des articles 38, 39 et 41, lettre
-a LCAT, peuvent être prises en charge lorsque:
+Art. 72a33) 1Les dépenses imposées aux communes dans le cadre des
+procédures d'expropriation matérielle, au sens des articles 38, 39 et 41, lettre a
+LCAT, peuvent être prises en charge lorsque:
 a) la demande d'indemnité pour expropriation matérielle adressée à la
 commune a été transmise au Conseil d'Etat dès réception;
 b) la demande ne concerne pas des parcelles pour lesquelles l'Etat avait exclu
@@ -1115,25 +1082,23 @@ dépend:
 a) de la capacité économique des communes et de la péréquation financière;
 b) du dimensionnement de la zone à bâtir de la commune;
 c) de la politique cantonale en matière de développement territorial.
-
-30)
-
-Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO
-2006 N° 39)
 31)
-Introduit par A du 20 février 2006 (FO 2006 N° 15)
+
+Introduit par A du 20 février 2006 (FO 2006 N° 15) et modifié par A du 24 mai 2006 (FO 2006
+N° 39)
 32)
+Introduit par A du 20 février 2006 (FO 2006 N° 15)
+33)
 er
 Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
 
 21
 
 701.02
+
 b) procédure
 
-33)
-
-Art. 72b 1Les demandes de subvention doivent être adressées au service
+Art. 72b34) 1Les demandes de subvention doivent être adressées au service
 dès réception de la demande d'indemnité.
 2Si
 
@@ -1150,7 +1115,7 @@ Conditions de
 l'aide
 a) quant à l'objet
 
-Art. 7334) 1Les intérêts peuvent être pris en charge, au sens de l'article 41,
+Art. 7335) 1Les intérêts peuvent être pris en charge, au sens de l'article 41,
 lettre b, LCAT, lorsque:
 a) l'achat de biens-fonds, situés dans le rayon usuel d'exploitation, permet de
 consolider l'entreprise agricole, sans compromettre les objectifs du droit
@@ -1177,8 +1142,7 @@ l'emprunt
 
 Art. 74 1La part des emprunts pouvant bénéficier d'une prise en charge
 d'intérêts est celle dépassant la charge maximale, au sens de l'article 73 de la
-35)
-loi fédérale sur le droit foncier rural, du 4 octobre 1991 , jusqu'à concurrence
+loi fédérale sur le droit foncier rural, du 4 octobre 199136), jusqu'à concurrence
 de la moitié du prix d'acquisition admis aux termes de l'article 7.2., lettre b, du
 règlement.
 2
@@ -1202,8 +1166,7 @@ En cas d'amélioration sensible de la situation financière du bénéficiaire, l
 peut être dénoncée prématurément et des intérêts aux taux usuels peuvent lui
 être réclamés en tout ou partie pour la durée pendant laquelle il a bénéficié de
 l'aide.
-
-33)
+34)
 
 er
 
@@ -1211,37 +1174,35 @@ Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 20
 Teneur selon R du 22 juin 2009 (FO 2009 N°25), A du 15 décembre 2010 (FO 2010 N° 50)
 er
 avec effet au 1 janvier 2011 et A du 8 juin 2011 (FO 2011 N° 23) avec effet au 8 juin 2011
-35)
+36)
 RS 211.412.11
-34)
+35)
 
 22
 
 701.02
 Gestion
 
-Art. 7636) Le fonds est géré par le service.
+Art. 7637) Le fonds est géré par le service.
 2
 
 La fortune du fonds est administrée par le service financier.
 
-Subventionnement Art. 7737) Les
+Subventionnement Art. 7738) Les
 études relatives aux plans directeurs régionaux,
 des mesures
 intercommunaux
 ou de communes fusionnées peuvent faire l'objet d'une
 d'aménagement
-subvention jusqu'à 50% des frais engagés par les communes, mais au
+subvention
+jusqu'à
+50% des frais engagés par les communes, mais au
 communales
 a) plans directeurs maximum 50.000 francs par projet.
 b) plans
-Art. 77a38)
-d'aménagement
+Art. 77a39) 1Pour autant qu'elles aient été précédées d'une planification
+d'aménagement directrice régionale, intercommunale ou de communes fusionnées, les études
 
-1
-
-Pour autant qu'elles aient été précédées d'une planification
-directrice régionale, intercommunale ou de communes fusionnées, les études
 relatives aux plans d'aménagement communaux, intercommunaux ou
 régionaux peuvent faire l'objet d'une subvention.
 2
@@ -1255,7 +1216,7 @@ Dans les cas exceptionnels, comme en cas de fusion de communes, l'aide
 peut être portée à 50.000 francs.
 c) procédure
 
-Art. 7839) 1Les demandes de subvention pour les cas visés aux articles 77 et
+Art. 7840) 1Les demandes de subvention pour les cas visés aux articles 77 et
 77a doivent être adressées au service accompagnées d'un budget et d'une
 pré-étude effectuée par un mandataire professionnel qualifié avant le début
 des études proprement dites.
@@ -1274,7 +1235,7 @@ d) modalités de
 versement de la
 subvention
 
-Art. 78a40) 1Les montants arrêtés par le Conseil d'Etat sont versés
+Art. 78a41) 1Les montants arrêtés par le Conseil d'Etat sont versés
 uniquement sur présentation des factures acquittées par le requérant de la
 subvention et après la sanction du Conseil d'Etat.
 2
@@ -1284,34 +1245,34 @@ notamment le délai dans lequel la révision du plan d'aménagement doit lui êt
 soumise pour sanction. Le non respect du délai fixé par le Conseil d'Etat peut
 entraîner la révocation de la subvention.
 
-36)
+37)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 15 décembre 2010 (FO 2010 N°
 er
 50) avec effet au 1 janvier 2011
-37)
-er
-Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
 38)
 er
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
 39)
 er
-Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
 40)
+er
+Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+41)
 er
 Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
 
 23
 
 701.02
-Subventionnement Art. 78b41) 1Les concours, au sens de l'article 15 de la loi cantonale sur les
+Subventionnement Art. 78b42) 1Les concours, au sens de l'article 15 de la loi cantonale sur les
 des concours et
 marchés publics, du 23 mars 1999, ainsi que les mandats d'études parallèles
 des mandats
 d'études parallèles peuvent faire l'objet d'une subvention jusqu'à 30% des frais engagés, mais au
-a) principe
 maximum de 50.000 francs par projet, s'ils poursuivent un objectif de
+a) principe
 
 valorisation de l'espace urbain.
 2Dans des cas exceptionnels, l'aide peut faire l'objet d'un accord et être plus
@@ -1319,7 +1280,7 @@ valorisation de l'espace urbain.
 élevée.
 b) procédure
 
-Art. 78c42) 1Les montants arrêtés par le Conseil d'Etat sont versés
+Art. 78c43) 1Les montants arrêtés par le Conseil d'Etat sont versés
 uniquement sur présentation des factures acquittées par le requérant de la
 subvention et après la remise du rapport final du jury ou de la commission
 d'experts.
@@ -1340,15 +1301,11 @@ Disposition
 abrogée
 
 Art. 80 Le règlement d'exécution de la loi cantonale sur l'aménagement du
-er
-43)
-territoire (RELCAT), du 1 avril 1992 , est abrogé.
+territoire (RELCAT), du 1er avril 199244), est abrogé.
 
 Entrée en vigueur
 
 Art. 81
-
-1
 
 aux
 
@@ -1356,32 +1313,32 @@ plans
 
 d'affectation
 
-er
+1
 
-Le présent règlement entre en vigueur le 1 janvier 1997.
+Le présent règlement entre en vigueur le 1er janvier 1997.
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise
 
-Disposition transitoire à la modification du 30 mars 200944)
+Disposition transitoire à la modification du 30 mars 200945)
 La hauteur au faîte du règlement d'exécution de la loi cantonale sur
 l'aménagement du territoire du 16 octobre 1996 reste applicable aux plans de
 quartier et plans spéciaux entrés en vigueur avant l'adoption du présent arrêté.
 
-41)
-
-er
-
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-er
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
-43)
-RLN XVI 314
-44)
-FO 2009 N° 13
 42)
+
+er
+
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+er
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 janvier 2011
+44)
+RLN XVI 314
+45)
+FO 2009 N° 13
+43)
 
 24
 
@@ -1431,9 +1388,9 @@ Section 1: Degré d'utilisation des terrains (art. 59, al. 1, lettre b, et
 al. 2, lettre a, LCAT)
 Degré d'utilisation des terrains ...............................................................
 Calcul des dimensions des constructions ...............................................
-Terrain naturel .......................................................................................
-Surface constructible .............................................................................
-Taux d'occupation du sol .......................................................................
+Terrain naturel ........................................................................................
+Surface constructible ..............................................................................
+Taux d'occupation du sol ........................................................................
 Densité ...................................................................................................
 Indice d'utilisation du sol ........................................................................
 Indice d'espaces verts ............................................................................
@@ -1448,7 +1405,7 @@ Indice d'espaces verts .........................................................
 17
 
 Section 2: Gabarits (art. 59, al. 1, lettre c, LCAT)
-Objectif ..................................................................................................
+Objectif ...................................................................................................
 Définition ................................................................................................
 Champ d'application ...............................................................................
 Principes ................................................................................................
@@ -1489,12 +1446,12 @@ Règles particulières applicables aux bâtiments d'exploitation en zone
 agricole ..................................................................................................
 Règles applicables en fonction de la hauteur de corniche (gabarits
 légaux) en présence d'un plan d'alignement ..........................................
-Réserve en faveur des plans d'affectation communaux .........................
+Réserve en faveur des plans d'affectation communaux ..........................
 a) direction générale applicable .............................................................
 b) degrés ...............................................................................................
 Représentation sur les plans ..................................................................
 a) en plan ..............................................................................................
-b) en coupe ou en élévation ..................................................................
+b) en coupe ou en élévation ...................................................................
 
 31
 32
@@ -1558,7 +1515,7 @@ Constructions et installations hors de la zone d'urbanisation
 Procédure ..............................................................................................
 Préavis ...................................................................................................
 Décisions ...............................................................................................
-Procédure simplifiée ..............................................................................
+Procédure simplifiée ...............................................................................
 Formulaires officiels ...............................................................................
 
 53
@@ -1578,6 +1535,7 @@ Convention de précarité ......................................................
 
 Section 2: Plans d'alignement cantonaux
 Procédure ..............................................................................................
+
 26
 
 60
@@ -1602,7 +1560,7 @@ Plans cadastraux ...............................................................
 CHAPITRE 8
 Zone réservée et interdiction de bâtir
 Zone réservée ........................................................................................
-Interdiction temporaire de bâtir ..............................................................
+Interdiction temporaire de bâtir ...............................................................
 
 64
 65
@@ -1611,7 +1569,7 @@ CHAPITRE 9
 Plans de quartier
 Répartition des frais d'élaboration des plans de quartier ........................
 Exigibilité ................................................................................................
-Intérêt moratoire ....................................................................................
+Intérêt moratoire .....................................................................................
 
 66
 67
@@ -1620,8 +1578,8 @@ Intérêt moratoire ............................................................
 CHAPITRE 10
 Equipement, contributions et taxes
 Contributions ..........................................................................................
-Intérêt moratoire ....................................................................................
-Equipement de la zone d'urbanisation ...................................................
+Intérêt moratoire .....................................................................................
+Equipement de la zone d'urbanisation ....................................................
 Largeur des chaussées ..........................................................................
 
 68
@@ -1650,13 +1608,13 @@ Participation ..................................................................
 Expropriation matérielle ..........................................................................
 a) principe...............................................................................................
 b) procédure ...........................................................................................
-Prise en charge d'intérêts ......................................................................
+Prise en charge d'intérêts .......................................................................
 Conditions de l'aide ................................................................................
 a) quant à l'objet ....................................................................................
 b) quant à l'emprunt ...............................................................................
 Fin de l'aide ............................................................................................
 Gestion ..................................................................................................
-Subventionnement des mesures d'aménagement communales ............
+Subventionnement des mesures d'aménagement communales .............
 a) plan directeur .....................................................................................
 b) plans d'aménagement ........................................................................
 c) procédure ..........................................................................................
@@ -1675,6 +1633,7 @@ c) procédure ..................................................................
 77
 77a
 78
+
 27
 
 701.02
@@ -1682,7 +1641,7 @@ d) modalités de versement de la subvention ....................................
 
 78a
 
-Subventionnement des concours et des mandats d'études parallèles ....
+Subventionnement des concours et des mandats d'études parallèles .....
 a) principe...............................................................................................
 
 78b
