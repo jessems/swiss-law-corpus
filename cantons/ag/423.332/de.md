@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/5680/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/5681/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Fachmittelschule (V FMS)
-Vom 19. Mai 2010 (Stand 1. Januar 2012)
+Vom 19. Mai 2010 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 12 und 17 des Dekrets über die Mittelschulen (Mittelschuldekret)
@@ -55,8 +55,8 @@ Promotionsentscheide dienen der Zuordnung der Schülerinnen und Schüler in diej
 Schülerinnen und Schüler, die den schulischen Anforderungen nicht zu genügen
 vermögen.
 2
-Promotionsentscheide werden am Ende der Probezeit und am Ende des 1. und 2.
-Schuljahrs getroffen. Beurteilungsperiode ist die Probezeit beziehungsweise das
+Promotionsentscheide werden am Ende der Probezeit und am Ende des 1. und
+2. Schuljahrs getroffen. Beurteilungsperiode ist die Probezeit beziehungsweise das
 jeweils vorangegangene Schuljahr.
 3
 Die Promotionskonferenz setzt die Noten fest und trifft die Promotionsentscheide.
@@ -241,10 +241,8 @@ ein Mitglied des Erziehungsrats, welches den Vorsitz innehat,
 b)
 sechs Vertreterinnen beziehungsweise Vertreter der Höheren Fachschulen und
 von Fachhochschulen,
-c)
-je das Mitglied der Schulleitungen der Neuen Kantonsschule Aarau und der
-Kantonsschule Wettingen, welches für die administrative Geschäftsführung
-der Fachmittelschule zuständig ist, mit beratender Stimme.
+c) * je ein Mitglied der Schulleitungen der Neuen Kantonsschule Aarau und der
+Kantonsschulen Wettingen und Wohlen, welches für die administrative Geschäftsführung der Fachmittelschule zuständig ist, mit beratender Stimme.
 2
 Die Prüfungskommission ist insbesondere zuständig für
 a)
@@ -391,25 +389,31 @@ der die Prüfung abgelegt wird.
 
 § 28
 Fachmaturitätsarbeit
-Bezüglich Ziel, Thema, Dauer, Umfang, Betreuung, Bewertung, mündliche Präsentation, Nachholtermin und unredliche Handlungen gelten die jeweils aktuellen
-Richtlinien für die Umsetzung der Fachmaturität im Berufsfeld Pädagogik der
-Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
+Die Schülerinnen und Schüler müssen während des Lehrgangs alleine oder in einer
+Gruppe eine grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit
+erstellen und mündlich präsentieren. *
+2
+Bezüglich Ziel und Bewertung gelten die jeweils aktuellen Richtlinien über die
+zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik des Vorstands der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren
+(EDK). *
 1
 
 § 29
 Prüfungsziel, Inhalte und Anforderungen
-1
 Die Schülerinnen und Schüler haben sich durch die Fachmaturitätsprüfung Pädagogik über die von der Schule vermittelten Kenntnisse und von den Pädagogischen
 Hochschulen geforderte allgemeine Bildung und Reife sowie geforderten Fähigkeiten für die Studiengänge Vorschul- und Unterstufe sowie Primarstufe auszuweisen.
 2
-Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
+…*
 3
 Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen den
 Lehrplanzielen.
+1
+
 § 30
 Fremdsprachen
-Wer im Fach Französisch oder Englisch ein international anerkanntes Sprachzertifikat auf mindestens Niveau B2 erfolgreich abgeschlossen hat, wird auf Gesuch hin
-von der Schulleitung vom Unterricht und von der Fachmaturitätsprüfung dispensiert.
+Wer im Fach Französisch oder Englisch ein international anerkanntes Sprachzertifikat auf mindestens Niveau B2 GER 1) erfolgreich abgeschlossen hat, wird auf
+Gesuch hin von der Schulleitung vom Unterricht und von der Fachmaturitätsprüfung
+dispensiert. *
 2
 Anstelle der Prüfungsnoten werden in den Fremdsprachen die Ergebnisse der internationalen Prüfungen gemäss der jeweils aktuellen Evaluationstabelle der Aidemémoire IV der Eidgenössischen Berufsmaturitätskommission berücksichtigt.
 1
@@ -424,25 +428,34 @@ b)
 Französisch oder Englisch,
 c)
 Mathematik,
-d)
-Biologie,
-e)
-Chemie oder Physik,
-f)
-Geschichte,
-g)
-Geografie.
-2
-Die Prüfungsfächer Deutsch und Französisch oder Englisch werden schriftlich und
-mündlich geprüft. Die übrigen Prüfungsfächer werden mündlich geprüft.
+d) * Naturwissenschaften, bestehend aus Biologie, Chemie und Physik,
+
+1)
 
 8
 
-423.332
-3
+Gemeinsamer Europäischer Referenzrahmen
 
-Die schriftlichen Prüfungen dauern drei Stunden. Die übrigen Prüfungen dauern
-15 Minuten
+423.332
+e) * Geistes- und Sozialwissenschaften, bestehend aus Geschichte und Geografie.
+f) * …
+g) * …
+2
+…*
+3
+…*
+§ 31a * Art und Dauer der Prüfungen
+Die Fächer Deutsch, Französisch oder Englisch sowie Mathematik werden folgendermassen geprüft:
+a)
+Deutsch schriftlich 180 Minuten und mündlich 15 Minuten,
+b)
+Französisch oder Englisch schriftlich 120 Minuten und mündlich 15 Minuten,
+c)
+Mathematik schriftlich 120 Minuten und mündlich 15 Minuten.
+2
+Die Fächer Biologie, Chemie, Physik, Geschichte und Geografie werden je
+15 Minuten mündlich geprüft.
+1
 
 § 32
 Notengebung
@@ -464,13 +477,11 @@ bei der ungültig erklärten Prüfung um den ersten Versuch gehandelt hat.
 Auf Gesuch kann der Fachmaturitätslehrgang wiederholt werden.
 § 34
 Fachmaturitätsnoten
-Die Fachmaturitätsnote in den Fächern Deutsch, Französisch oder Englisch entspricht dem gerundeten arithmetischen Mittel der jeweiligen schriftlichen und
-mündlichen Prüfungsnoten. Im Fach Mathematik entspricht die Fachmaturitätsnote
-der schriftlichen Prüfungsnote.
+Die Fachmaturitätsnote in den Fächern Deutsch, Französisch oder Englisch sowie
+Mathematik entspricht dem gerundeten arithmetischen Mittel der jeweiligen schriftlichen und mündlichen Prüfungsnoten. *
 2
 Die Fachmaturitätsnote im Fach Naturwissenschaften entspricht dem gerundeten
-arithmetischen Mittel der Prüfungsnoten in den Fächern Biologie und Chemie oder
-Physik.
+arithmetischen Mittel der Prüfungsnoten in den Fächern Biologie, Chemie und Physik. *
 3
 Die Fachmaturitätsnote im Fach Geistes- und Sozialwissenschaften entspricht dem
 gerundeten arithmetischen Mittel der Prüfungsnoten in den Fächern Geschichte und
@@ -480,22 +491,20 @@ Die Fachmaturitätsnoten werden auf halbe oder ganze Noten gerundet. Bei einem
 exakten Viertelswert wird auf die nächsthöhere halbe oder ganze Note gerundet.
 1
 
+9
+
+423.332
 § 35
 Antrag
+1
 Die Prüfungskommission FMS setzt die Fachmaturitätsnoten fest und stellt dem
 Departement Bildung, Kultur und Sport Antrag auf Bestehen beziehungsweise
 Nichtbestehen der Fachmaturität.
 2
 Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet mit dem
 Hinweis, dass sie die Möglichkeit einer Stellungnahme an das Departement haben.
-1
-
-9
-
-423.332
 § 36
 Bestehensnorm
-1
 Die Fachmaturität ist bestanden, wenn
 a)
 das arithmetische Mittel der fünf Fachmaturitätsnoten sowie der Fachmaturitätsarbeit mindestens 4 beträgt,
@@ -504,10 +513,12 @@ nicht mehr als zwei Fachmaturitätsnoten unter 4 erzielt wurden und
 c)
 die Summe der Notenabweichung von 4 nach unten nicht mehr als einen
 Punkt beträgt.
+
+1
+
 § 37
 Wiederholung bei Nichtbestehen, Dispensation
-Schülerinnen und Schüler, welche die Fachmaturität im ersten Versuch nicht bestehen, müssen bei einem zweiten Versuch den Fachmaturitätslehrgang und die
-Fachmaturitätsprüfung wiederholen.
+Schülerinnen und Schüler, welche die Fachmaturität im ersten Versuch nicht bestehen, können die Prüfungen einmal am nächsten Prüfungstermin wiederholen. *
 2
 Sie können sich vom Unterrichtsbesuch und der Prüfung in denjenigen Fächern
 dispensieren lassen, in welchen sie beim ersten Versuch mindestens die Note 5 erzielt haben. Diese Noten zählen auch beim zweiten Versuch.
@@ -528,6 +539,9 @@ Bewertung mit den Prädikaten «sehr gut», «gut», «genügend» oder «nicht 
 Schülerinnen und Schüler können ein mit dem Prädikat «ungenügend» bewertetes
 Praktikum einmal wiederholen.
 
+10
+
+423.332
 5.2.2. Fachmaturitätsarbeit
 § 39
 Fachmaturitätsarbeit
@@ -535,12 +549,7 @@ Fachmaturitätsarbeit
 Die Schülerinnen und Schüler müssen wahlweise alleine oder in einer Gruppe eine
 grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit erstellen,
 mündlich präsentieren und anschliessend an die Präsentation ein Fachgespräch führen. Vorbehalten bleibt Absatz 2. *
-
-10
-
-423.332
 2
-
 Bei Absolvierung des Fachmaturitätslehrgangs Kommunikation (Schwerpunkt
 Angewandte Linguistik) muss die Fachmaturitätsarbeit in einer Zweitsprache verfasst und präsentiert werden. Bei Absolvierung des Fachmaturitätslehrgangs Gestaltung muss die Fachmaturitätsarbeit alleine verfasst und präsentiert werden. *
 3
@@ -552,8 +561,8 @@ steht und zwischen der Fachmittelschule, dem Praktikumsbetrieb oder der Höheren
 Fachschule Gesundheit und Soziales Aarau respektive der Schule für Gestaltung
 Aargau und der Schülerin beziehungsweise dem Schüler vereinbart wurde. *
 2
-Die Fachmaturitätsarbeit ist persönlich zu verfassen. Ist dies nachgewiesenermassen nicht der Fall, wird die Fachmaturitätsarbeit auf Antrag der Prüfungskommission FMS durch das Departement Bildung, Kultur und Sport als ungültig und die
-Fachmaturität als nicht bestanden erklärt.
+Die Fachmaturitätsarbeit ist persönlich zu verfassen. Ist dies nachgewiesenermassen nicht der Fall, wird die Fachmaturitätsarbeit auf Antrag der Prüfungskommission FMS durch das Departement Bildung, Kultur und Sport als ungültig
+und die Fachmaturität als nicht bestanden erklärt.
 3
 Die Fachmaturitätsarbeit kann im darauffolgenden Schuljahr einmal wiederholt
 werden.
@@ -574,17 +583,16 @@ Wird die Fachmaturitätsarbeit nach der Nachbesserung erneut mit einer ungenüge
 gestattet.
 1
 
+11
+
+423.332
 5.2.3. Bestehen
 § 42
 Antrag
 1
 Die Prüfungskommission FMS stellt dem Departement Bildung, Kultur und Sport
 Antrag auf Bestehen beziehungsweise Nichtbestehen der Fachmaturität.
-11
-
-423.332
 2
-
 Anträge auf Nichtbestehen werden den Betroffenen schriftlich eröffnet mit dem
 Hinweis, dass sie die Möglichkeit einer Stellungnahme an das Departement haben.
 § 43
@@ -626,22 +634,22 @@ d) * die Angabe der Zeit, während der die Absolventin beziehungsweise der Absol
 Fachmaturitätslehrgang Pädagogik beziehungsweise das gestalterische Propädeutikum absolviert hat,
 e)
 die Bewertung des Praktikums, sofern es absolviert wurde,
+1
+
+12
+
+423.332
 f)
-das Thema und die Bewertung der Fachmaturitätsarbeit,
 g)
+
+das Thema und die Bewertung der Fachmaturitätsarbeit,
 die Abschlussnoten der Abschlussfächer gemäss § 19 sowie das Thema und
 die Bewertung der selbstständigen Arbeit gemäss § 18,
 h)
 den Ort, das Datum und die Unterschrift der Vorsteherin beziehungsweise des
 Vorstehers des Departements und der Rektorin beziehungsweise des Rektors
 der Schule.
-1
-
-12
-
-423.332
 3
-
 Das Fachmaturitätszeugnis einer Absolventin beziehungsweise eines Absolventen
 des Fachmaturitätslehrgangs Pädagogik enthält zusätzlich zu den vorerwähnten Angaben die
 a)
@@ -650,13 +658,16 @@ b)
 Auflistung der besuchten Fächer, die nicht geprüft wurden.
 
 6. Übergangs- und Schlussbestimmungen *
-§ 45a * Übergangsbestimmung
+§ 45a * Übergangsbestimmungen *
 1
 Schülerinnen und Schüler, die ihre Ausbildung vor dem oder im Schuljahr 2010/11
 begonnen haben, können am Ende des Schuljahrs 2012/13 in die 3. Klasse des
 Gymnasiums übertreten, wenn sie in den Abschlussfächern einen Notendurchschnitt
 von mindestens 4,5 erreichen. Repetentinnen beziehungsweise Repetenten müssen
 am Ende des Schuljahrs 2013/14 in den vorerwähnten Fächern jedoch einen Notendurchschnitt von mindestens 5 erreichen, um in die 3. Klasse des Gymnasiums übertreten zu können.
+2
+Schülerinnen und Schüler, welche die Fachmaturität Pädagogik im Schuljahr
+2012/13 nicht bestehen, wiederholen den Fachmaturitätslehrgang und die Fachmaturitätsprüfung nach bisherigem Recht. *
 § 46
 Publikation und Inkrafttreten
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. August 2010 in Kraft.
@@ -688,6 +699,23 @@ Beschluss
 11.05.2011
 02.11.2011
 02.11.2011
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
 
 14
 
@@ -703,6 +731,23 @@ Inkrafttreten
 01.08.2011
 01.01.2012
 01.01.2012
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
 
 Element
 Titel 5.2.
@@ -716,6 +761,23 @@ Titel 5.2.
 § 24 Abs. 1
 Titel 6.
 § 45a
+§ 17 Abs. 1, lit. c)
+§ 28 Abs. 1
+§ 28 Abs. 2
+§ 29 Abs. 2
+§ 30 Abs. 1
+§ 31 Abs. 1, lit. d)
+§ 31 Abs. 1, lit. e)
+§ 31 Abs. 1, lit. f)
+§ 31 Abs. 1, lit. g)
+§ 31 Abs. 2
+§ 31 Abs. 3
+§ 31a
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 37 Abs. 1
+§ 45a
+§ 45a Abs. 2
 
 Änderung
 geändert
@@ -728,6 +790,23 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+Titel geändert
 eingefügt
 
 AGS Fundstelle
@@ -742,12 +821,44 @@ AGS 2011/2-3
 AGS 2011/3-33
 AGS 2011/6-19
 AGS 2011/6-19
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
 
 423.332
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 17 Abs. 1, lit. c)
 § 24 Abs. 1
+§ 28 Abs. 1
+§ 28 Abs. 2
+§ 29 Abs. 2
+§ 30 Abs. 1
+§ 31 Abs. 1, lit. d)
+§ 31 Abs. 1, lit. e)
+§ 31 Abs. 1, lit. f)
+§ 31 Abs. 1, lit. g)
+§ 31 Abs. 2
+§ 31 Abs. 3
+§ 31a
+§ 34 Abs. 1
+§ 34 Abs. 2
+§ 37 Abs. 1
 Titel 5.2.
 § 39 Abs. 1
 § 39 Abs. 2
@@ -758,9 +869,26 @@ Titel 5.2.
 § 45 Abs. 2, lit. d)
 Titel 6.
 § 45a
+§ 45a
+§ 45a Abs. 2
 
 Beschluss
+27.03.2013
 11.05.2011
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
+27.03.2013
 02.03.2011
 02.03.2011
 02.03.2011
@@ -771,9 +899,26 @@ Beschluss
 02.03.2011
 02.11.2011
 02.11.2011
+27.03.2013
+27.03.2013
 
 Inkrafttreten
+01.08.2013
 01.08.2011
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
 01.05.2011
 01.05.2011
 01.05.2011
@@ -784,11 +929,28 @@ Inkrafttreten
 01.05.2011
 01.01.2012
 01.01.2012
+01.08.2013
+01.08.2013
 
 Änderung
 geändert
 geändert
 geändert
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 eingefügt
 geändert
@@ -796,10 +958,27 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
+Titel geändert
 eingefügt
 
 AGS Fundstelle
+AGS 2013/3-15
 AGS 2011/3-33
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
+AGS 2013/3-15
 AGS 2011/2-3
 AGS 2011/2-3
 AGS 2011/2-3
@@ -810,5 +989,7 @@ AGS 2011/2-3
 AGS 2011/2-3
 AGS 2011/6-19
 AGS 2011/6-19
+AGS 2013/3-15
+AGS 2013/3-15
 
 15
