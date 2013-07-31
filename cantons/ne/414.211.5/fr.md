@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.211.5"
 title: "Règlement de l'Ecole supérieure du canton de Neuchâtel (ESNE)"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/63710/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63712/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12160"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de l'Ecole supérieure du canton de Neuchâtel (ESNE)
 
 Etat au
 er
-1 août 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -40,7 +40,7 @@ Dispositions générales
 Champ
 d'application
 
-Article premier 1Le présent règlement s'applique à l'ensemble des cursus
+Article premier6) 1Le présent règlement s'applique à l'ensemble des cursus
 d'études du domaine tertiaire B conduisant à un diplôme ou post-diplôme de
 niveau école supérieure (ci-après: ES).
 2
@@ -50,9 +50,8 @@ et règle leur intégration au sein des écoles respectives des établissements 
 formation professionnelle.
 3
 
-Le Département de l'éducation, de la culture et des sports (ci-après: DECS)
-est compétent pour élaborer les règlements propres à chaque cursus de
-formation.
+Le Département de l'éducation et de la famille est compétent pour élaborer les
+règlements propres à chaque cursus de formation.
 
 TITRE II
 Structure de l'Ecole supérieure du canton de Neuchâtel
@@ -62,7 +61,6 @@ Art. 2 L'Ecole supérieure du canton de Neuchâtel (ci-après: ESNE) regroupe
 l'ensemble des formations offertes sur la base de l'ordonnance du DFE
 concernant les conditions minimales de reconnaissance des filières de
 formation et des études post-diplômes des écoles supérieures.
-
 o
 
 FO 2008 N 33
@@ -76,6 +74,11 @@ RS 412.101.61
 RSN 414.10
 5)
 RSN 414.110
+6)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -102,7 +105,7 @@ TITRE III
 Comité directeur
 Composition
 
-Art. 56)
+Art. 57)
 
 1
 
@@ -147,8 +150,7 @@ procédures de qualification et à la coordination dans les différents cursus;
 g) étudier et s'assurer de la mise en œuvre de toutes les mesures qui
 permettront d'optimiser l'offre cantonale aux plans structurel, opérationnel et
 financier;
-
-6)
+7)
 
 2
 
