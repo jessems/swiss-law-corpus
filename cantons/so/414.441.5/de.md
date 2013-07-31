@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.441.5"
 title: "Reglement über Aufnahme, Zeugnisse, Promotion und Entlassung für die Maturitätsschulen des Kantons Solothurn"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/79245/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/79250/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15959"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Promotion und Entlassung für die
 Maturitätsschulen des Kantons
 Solothurn* (Promotionsreglement
 Maturitätsschulen)
-Vom 30. März 1998 (Stand 1. August 2012)
+Vom 30. März 1998 (Stand 1. August 2013)
 
 Das Erziehungs-Departement1) des Kantons Solothurn
 gestützt auf § 12 Absatz 1 des Gesetzes über die Kantonsschule Solothurn
@@ -37,13 +37,11 @@ Rechtsmittel
 Gegen Verfügungen auf Grund dieses Reglementes kann innert 10 Tagen
 beim Departement für Bildung und Kultur Beschwerde eingereicht werden.
 
-2. Aufnahme, Wechsel des Maturitätsprofils
-und einzelner Fächer
+2. Aufnahme und Wechsel einzelner Fächer*
 § 4
 Zeitpunkt der Aufnahme
 1
-Neue Schüler und Schülerinnen werden in der Regel auf Beginn des
-Schuljahres aufgenommen.
+Neue Schüler und Schülerinnen werden in der Regel auf Beginn des Schuljahres aufgenommen.
 2
 Frist und Bedingungen für die Anmeldung werden jeweils im Amtsblatt
 und in den Tageszeitungen bekanntgegeben.
@@ -90,7 +88,7 @@ Die Schulleitungen sind verantwortlich, dass die Eltern und die vorbereitenden S
 § 9
 Aufnahme in eine höhere Klasse
 1
-Jede Aufnahme in eine höhere Klasse erfolgt provisorisch für ein Semester. Für Nacharbeit in einzelnen Fächern kann den Schülern und Schülerin nen in besonderen Fällen eine längere Frist eingeräumt werden.
+Jede Aufnahme in eine höhere Klasse erfolgt provisorisch für ein Semester. Für Nacharbeit in einzelnen Fächern kann den Schülern und Schülerinnen in besonderen Fällen eine längere Frist eingeräumt werden.
 2
 Schüler oder Schülerinnen einer auswärtigen eidgenössisch oder kantonal
 anerkannten Schule können in der Regel nur in die Klasse eintreten, in der
@@ -121,8 +119,7 @@ Aufnahmeverfahren mit Prüfung und Globalurteil.*
 Schüler oder Schülerinnen, die in einem anderen Kanton ein Verfahren
 bestanden haben, das zum Eintritt in die Maturitätsschule berechtigt, werden ohne weiteres Verfahren aufgenommen.*
 3
-Für die Sonderklasse stützt sich die Aufnahme zusätzlich auf einen sportlichen beziehungsweise musischen Leistungsausweis. Über die Aufnahme
-entscheidet die Schulleitung.*
+…*
 2
 
 § 12
@@ -172,17 +169,17 @@ Punkte erreichen oder, sofern ein Globalurteil nicht beigebracht
 werden kann (§ 12 Abs. 3), 16 Punkte.
 b)* …
 2
-Die ergänzenden Anforderungen für die Sonderklasse von sportlich oder
-musisch besonders begabten Schüler und Schülerinnen werden von der
-Schulleitung geregelt.*
-3
-
-414.441.5
+…*
 § 18* Zuständige Instanzen
 1
 Bei Aufnahmen aufgrund eines Aufnahmeverfahrens mit Aufnahmeprüfung und Globalurteil entscheidet die Prüfungskonferenz.*
+3
+
+414.441.5
 2
-Über die Aufnahme in die Sonderklasse entscheidet die Schulleitung.
+
+…*
+
 § 19* Form der Aufnahme
 1
 Die Aufnahme in die Maturitätsschule erfolgt definitiv.*
@@ -190,17 +187,15 @@ Die Aufnahme in die Maturitätsschule erfolgt definitiv.*
 …*
 3
 …*
-§ 20*
-
-Wechsel des Maturitätsprofils, des Schwerpunktfachs und des Ergänzungsfachs*
+§ 20* Wechsel des Schwerpunkt- und Ergänzungsfachs*
 1
-Die Schulleitung kann auf Ende des 1. Semesters des 1. Jahres auf schriftliches Gesuch hin einen Profilwechsel bewilligen. Der Gesuchsteller bzw. die
-Gesuchstellerin verpflichtet sich zur Nacharbeit.
+Die Schulleitung kann auf Ende des ersten Semesters des ersten Jahres
+auf schriftliches Gesuch hin einen Wechsel des Schwerpunktfachs bewilligen.*
 2
-Innerhalb eines Profils kann die Schulleitung auf schriftliches Gesuch hin
-auch zu einem späteren Zeitpunkt einen Wechsel des Schwerpunktfaches
-bewilligen. Der Gesuchsteller oder die Gesuchstellerin verpflichtet sich zur
-Nacharbeit im neuen Schwerpunktfach.
+Ein Wechsel des Schwerpunktfachs zu einem späteren Zeitpunkt wird nur
+in Ausnahmefällen bewilligt.*
+2bis
+Die Gesuchstellenden verpflichten sich zur Nacharbeit im neuen Schwerpunktfach.*
 3
 Das Ergänzungsfach kann nur im Falle einer Repetition neu gewählt werden.*
 
@@ -231,10 +226,6 @@ erteilt.
 Zeugnisse werden im ersten und zweiten Jahr des Ausbildungsgangs am
 Ende jeden Semesters, im dritten, vierten und fünften Jahr am Ende des
 Schuljahrs erteilt.
-
-4
-
-414.441.5
 § 23
 Zwischenberichte während des Semesters
 1
@@ -242,6 +233,9 @@ Geben Leistungen, Lernverhalten und Arbeitshaltung von Schülern und
 Schülerinnen zu Beanstandungen Anlass oder befinden sie sich im Provisorium, so werden die Schüler und Schülerinnen, von unmündigen Schülern
 und Schülerinnen auch deren Erziehungsberechtigte, wie folgt schriftlich
 benachrichtigt: Im ersten und zweiten Jahr nach der 1. Hälfte des Semesters, im dritten und vierten Jahr nach dem 1. Semester.
+4
+
+414.441.5
 § 23bis* Zwischenberichte während des Semesters Sonderklassen
 1
 Geben Leistungen, Lernverhalten und Arbeitshaltung von Schülern und
@@ -270,15 +264,11 @@ für eine Gruppenarbeit Noten zu erteilen, so müssen die Beurteilungskriterien 
 Nachprüfungen
 1
 Verpasste Klausuren, Hausarbeiten, Gruppenarbeiten und mündliche Leistungen müssen in der von der Lehrkraft gewählten Form nachgeholt werden. Für eine versäumte Nachprüfung wird die Note 1 gesetzt. Nachprüfungen dürfen nicht zu einer Bevorzugung führen.
-
-5
-
-414.441.5
 § 27
 Promotionsfächer
 1
-Für die Promotion sind die folgenden Fächer massgebend, soweit sie gemäss dem vom betreffenden Schüler oder von der Schülerin gewählten
-Maturitätsprofil besucht werden müssen:1)*
+Für die Promotion sind die folgenden Fächer massgebend, soweit sie je
+nach dem gewählten Schwerpunktfach besucht werden müssen: 1)*
 a)
 Deutsch;
 b)
@@ -293,6 +283,13 @@ f)
 Chemie;
 g)
 Biologie;
+1)
+
+Die Aufzählung wurde gemäss RRB Nr. 2010/980 vom 1. Juni 2010 angepasst.
+
+5
+
+414.441.5
 h)
 Geschichte;
 i)
@@ -339,14 +336,6 @@ c)
 3. Jahr: Ende des Schuljahrs;
 d)
 4. Jahr: Ende des Schuljahrs.
-
-1)
-
-6
-
-Die Aufzählung wurde gemäss RRB 2010/980 vom 1. Juni 2010 angepasst.
-
-414.441.5
 § 29
 Promotionsbedingungen
 1
@@ -356,7 +345,8 @@ a)
 Die doppelte Summe aller Notenabweichungen von 4 nach unten
 darf nicht grösser sein als die Summe aller Notenabweichungen von
 4 nach oben.
-b)* Die Summe der 5 tiefsten Noten muss mindestens 19 Punkte ergeben.
+b)*
+Die Summe der 5 tiefsten Noten muss mindestens 19 Punkte ergeben.
 c)
 Die Summe aller Abweichungen von 4 nach unten darf höchstens 2,5
 Punkte betragen.
@@ -364,6 +354,10 @@ Punkte betragen.
 Definitive Beförderung
 1
 Schüler und Schülerinnen, die beim Zeugnistermin die Promotionsbedingungen erfüllen, werden definitiv befördert. Zeugnisvermerk: definitiv.
+
+6
+
+414.441.5
 § 31
 Versetzung ins Provisorium und Zurückversetzung
 1
@@ -401,10 +395,6 @@ Härtefälle
 1
 Die Klassenkonferenz kann in Härtefällen zugunsten des Schülers oder
 der Schülerin von den Regelungen in den §§ 29 - 33 abweichen.
-
-7
-
-414.441.5
 § 35
 Besuch von Freifächern
 1
@@ -418,10 +408,14 @@ Zuständigkeit
 1
 Für die Festsetzung der Zeugnisnoten und die Beschlüsse in Promotionsfragen ist die Klassenkonferenz zuständig. Sie kann auf Antrag der Schulleitung und nach Anhörung der zuständigen Fachlehrkraft Änderungen
 vornehmen.
+
+7
+
+414.441.5
 § 37* Hospitanten und Hospitantinnen
 1
 Schüler und Schülerinnen, die mangels genügender Leistungen die Schule
-verlassen müssen, können bei der Schulleitung um ein Hospitium von maximal einem Semester Dauer nachsuchen. Die Schulleitung entscheidet über
+verlassen müssen, können bei der Schulleitung um ein Hospitium von maxi mal einem Semester Dauer nachsuchen. Die Schulleitung entscheidet über
 das Gesuch und regelt die Einzelheiten.
 § 38
 Regelung bei Beurlaubungen
@@ -448,22 +442,10 @@ vom 30. Juni 19971) beginnen.
 Die Änderungen treten am 1. August 2006 in Kraft. Vorbehalten bleibt
 das Inkrafttreten der Änderung der Verordnung über die Maturitätsschulen des Kantons Solothurn2) und das Inkrafttreten der Änderung der Verordnung über die Erteilung der Maturität an den Maturitätsschulen des
 Kantons Solothurn (Maturitätsverordnung)3).
-1)
-2)
-3)
-
-8
-
-BGS 414.114.
-BGS 414.114.
-BGS 414.471.11.
-
-414.441.5
-Die §§ 11 Absatz 3, 17 Absatz 2, 18 Absatz 2, 22 bis treten am 31. Juli 2013
-ausser Kraft, die §§ 22bis, 23bis, 28bis, 32bis, 33 Absatz 4 und 39 bis am 31. Juli
-2018.*
 2
-
+Die §§ 11 Absatz 3, 17 Absatz 2 und 18 Absatz 2 treten am 31. Juli 2013
+ausser Kraft, die §§ 22 bis, 23bis, 28bis, 32bis, 33 Absatz 4 und 39 bis am 31. Juli
+2018.*
 § 39ter* Übergangsbestimmung
 1
 Für Schüler und Schülerinnen des Untergymnasiums und der Bezirksschule
@@ -474,7 +456,15 @@ gilt im Schuljahr 2012/2013 noch das bisherige Recht.
 
 Publiziert im Amtsblatt vom 11. April 1998.
 
-9
+1)
+2)
+3)
+
+8
+
+BGS 414.114.
+BGS 414.114.
+BGS 414.471.11.
 
 414.441.5
 * Änderungstabelle - Nach Beschluss
@@ -520,6 +510,7 @@ Beschluss
 21.05.2012
 21.05.2012
 21.05.2012
+21.05.2012
 
 Inkrafttreten
 01.08.2000
@@ -560,6 +551,7 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.08.2013
 01.08.2012
 01.08.2012
 01.08.2012
@@ -603,6 +595,7 @@ Erlasstitel
 § 11 Abs. 1
 § 11 Abs. 2
 § 11 Abs. 3
+§ 11 Abs. 3
 § 12 Abs. 1
 § 13
 § 14
@@ -628,8 +621,6 @@ Erlasstitel
 § 14 Abs. 1, d)
 § 15
 
-10
-
 Änderung
 totalrevidiert
 geändert
@@ -669,6 +660,7 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 aufgehoben
 Sachüberschrift
@@ -697,9 +689,14 @@ GS 2012, 33
 GS 2012, 33
 GS 2012, 33
 GS 2012, 33
+GS 2012, 33
+
+9
 
 414.441.5
 Beschluss
+21.05.2012
+21.05.2012
 21.05.2012
 21.05.2012
 21.05.2012
@@ -714,7 +711,9 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.08.2013
 01.08.2012
+01.08.2013
 01.08.2012
 
 Element
@@ -723,20 +722,48 @@ Element
 § 16 Abs. 2
 § 17 Abs. 1, a)
 § 17 Abs. 1, b)
+§ 17 Abs. 2
 § 18 Abs. 1
+§ 18 Abs. 2
 § 20
 
 21.05.2012
 21.05.2012
 21.05.2012
+21.05.2012
+01.07.2013
+01.07.2013
 
 01.08.2012
 01.08.2012
+01.08.2013
 01.08.2012
+01.08.2013
+01.08.2013
 
 § 20 Abs. 3
 § 39bis Abs. 2
+§ 39bis Abs. 2
 § 39ter
+Titel 2.
+§ 20
+
+01.07.2013
+01.07.2013
+01.07.2013
+01.07.2013
+
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+
+§ 20 Abs. 1
+§ 20 Abs. 2
+§ 20 Abs. 2bis
+§ 27 Abs. 1
+
+10
 
 Änderung
 geändert
@@ -744,12 +771,22 @@ geändert
 geändert
 geändert
 aufgehoben
+aufgehoben
+geändert
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+eingefügt
 geändert
 Sachüberschrift
 geändert
 geändert
 geändert
 eingefügt
+geändert
 
 GS Fundstelle
 GS 2012, 33
@@ -762,8 +799,15 @@ GS 2012, 33
 GS 2012, 33
 GS 2012, 33
 GS 2012, 33
-
-11
+GS 2012, 33
+GS 2012, 33
+GS 2012, 33
+GS 2013, 24
+GS 2013, 24
+GS 2013, 24
+GS 2013, 24
+GS 2013, 24
+GS 2013, 24
 
 414.441.5
 * Änderungstabelle - Nach Artikel
@@ -771,6 +815,7 @@ Element
 Erlasstitel
 §2
 §3
+Titel 2.
 § 5 Abs. 1
 § 5 Abs. 2
 § 6 Abs. 1
@@ -779,6 +824,7 @@ Erlasstitel
 § 9 Abs. 3
 § 11 Abs. 1
 § 11 Abs. 2
+§ 11 Abs. 3
 § 11 Abs. 3
 § 11 Abs. 3
 § 12 Abs. 1
@@ -790,6 +836,7 @@ Beschluss
 30.07.2003
 10.12.2001
 10.12.2001
+01.07.2013
 21.05.2012
 21.05.2012
 30.07.2003
@@ -801,6 +848,7 @@ Beschluss
 31.05.2006
 21.05.2012
 21.05.2012
+21.05.2012
 10.12.2001
 21.05.2012
 21.05.2012
@@ -809,6 +857,7 @@ Inkrafttreten
 01.08.2003
 01.08.2002
 01.08.2002
+01.08.2013
 01.08.2012
 01.08.2012
 01.08.2003
@@ -819,6 +868,7 @@ Inkrafttreten
 01.08.2012
 01.08.2006
 01.08.2012
+01.08.2013
 01.08.2012
 01.08.2002
 01.08.2012
@@ -860,8 +910,10 @@ Inkrafttreten
 § 17 Abs. 1, a)
 § 17 Abs. 1, b)
 § 17 Abs. 2
+§ 17 Abs. 2
 § 18
 § 18 Abs. 1
+§ 18 Abs. 2
 § 19
 § 19 Abs. 1
 § 19 Abs. 2
@@ -875,7 +927,9 @@ Inkrafttreten
 21.05.2012
 21.05.2012
 31.05.2006
+21.05.2012
 31.05.2006
+21.05.2012
 21.05.2012
 06.04.2000
 30.07.2003
@@ -890,8 +944,10 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2006
+01.08.2013
 01.08.2006
 01.08.2012
+01.08.2013
 01.08.2000
 01.08.2003
 01.08.2003
@@ -899,34 +955,24 @@ Inkrafttreten
 01.08.2003
 01.08.2012
 
-§ 20 Abs. 3
-§ 22bis
-§ 23bis
-§ 27 Abs. 1
-§ 27 Abs. 2
-§ 27 Abs. 3
+§ 20
 
-21.05.2012
-31.05.2006
-31.05.2006
-06.04.2000
-06.04.2000
-10.12.2001
+01.07.2013
 
-01.08.2012
-01.08.2006
-01.08.2006
-01.08.2000
-01.08.2000
-01.08.2002
+01.08.2013
 
-12
+§ 20 Abs. 1
+
+01.07.2013
+
+01.08.2013
 
 Änderung
 geändert
 aufgehoben
 totalrevidiert
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -936,6 +982,7 @@ geändert
 geändert
 eingefügt
 geändert
+aufgehoben
 geändert
 geändert
 aufgehoben
@@ -957,8 +1004,10 @@ geändert
 geändert
 aufgehoben
 geändert
+aufgehoben
 totalrevidiert
 geändert
+aufgehoben
 totalrevidiert
 geändert
 aufgehoben
@@ -966,14 +1015,12 @@ aufgehoben
 totalrevidiert
 Sachüberschrift
 geändert
-geändert
-eingefügt
-eingefügt
-geändert
+Sachüberschrift
 geändert
 geändert
 
 GS Fundstelle
+GS 2013, 24
 GS 2012, 33
 GS 2012, 33
 GS 2012, 33
@@ -997,10 +1044,24 @@ GS 2012, 33
 GS 2012, 33
 GS 2012, 33
 GS 2012, 33
--
+GS 2012, 33
+GS 2012, 33
+GS 2013, 24
+GS 2013, 24
+
+11
 
 414.441.5
 Element
+§ 20 Abs. 2
+§ 20 Abs. 2bis
+§ 20 Abs. 3
+§ 22bis
+§ 23bis
+§ 27 Abs. 1
+§ 27 Abs. 1
+§ 27 Abs. 2
+§ 27 Abs. 3
 § 27 Abs. 4
 § 28bis
 § 29 Abs. 1, b)
@@ -1010,10 +1071,22 @@ Element
 § 37
 § 39bis
 § 39bis Abs. 2
+§ 39bis Abs. 2
 § 39ter
 § 40
 
+12
+
 Beschluss
+01.07.2013
+01.07.2013
+21.05.2012
+31.05.2006
+31.05.2006
+06.04.2000
+01.07.2013
+06.04.2000
+10.12.2001
 30.07.2003
 31.05.2006
 30.07.2003
@@ -1022,11 +1095,21 @@ Beschluss
 31.05.2006
 30.07.2003
 31.05.2006
+21.05.2012
 21.05.2012
 21.05.2012
 30.07.2003
 
 Inkrafttreten
+01.08.2013
+01.08.2013
+01.08.2012
+01.08.2006
+01.08.2006
+01.08.2000
+01.08.2013
+01.08.2000
+01.08.2002
 01.08.2003
 01.08.2006
 01.08.2003
@@ -1036,10 +1119,20 @@ Inkrafttreten
 01.08.2003
 01.08.2006
 01.08.2012
+01.08.2013
 01.08.2012
 01.08.2003
 
 Änderung
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
 eingefügt
 eingefügt
 geändert
@@ -1049,12 +1142,16 @@ eingefügt
 totalrevidiert
 eingefügt
 geändert
+geändert
 eingefügt
 aufgehoben
 
 GS Fundstelle
+GS 2013, 24
+GS 2013, 24
+GS 2012, 33
+GS 2013, 24
+GS 2012, 33
 GS 2012, 33
 GS 2012, 33
 -
-
-13
