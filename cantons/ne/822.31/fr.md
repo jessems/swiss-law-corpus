@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "822.31"
 title: "Règlement de la Caisse cantonale de compensation pour allocations familiales"
 lang: "fr"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/54460/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54462/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10236"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ septembre
 Règlement
 de la Caisse cantonale de compensation pour allocations
 familiales
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les allocations familiales (LAFam), du 24 mars 20061);
@@ -31,44 +35,34 @@ arrête:
 
 Organisation
 
-Article premier 1La Caisse cantonale de compensation pour allocations
+Article premier5) 1La Caisse cantonale de compensation pour allocations
 familiales (ci-après: la caisse), au sens de l'article 20 LILAFam, est placée
 sous la surveillance du Conseil d'Etat, au nom duquel agit le Département de
-l'économie (ci-après: le département).
+l'économie et de l'action sociale (ci-après: le département).
 2
 
 La gestion de la caisse est assurée par la Caisse cantonale neuchâteloise de
 compensation.
-
 Tâches
 
-Art. 2 1La caisse contrôle l'affiliation de tous les employeurs assujettis à la
+Art. 26) 1La caisse contrôle l'affiliation de tous les employeurs assujettis à la
 LAFam et tient le fichier des affiliés. Elle procède à l'affiliation d'office des
 employeurs qui ne sont affiliés à aucune caisse.
 2
 
-Elle perçoit les cotisations dues par les employeurs affiliés.
-
+Elle perçoit les cotisations dues par les employeurs et les indépendants
+affiliés.
 3
 
 Elle assure le service régulier des allocations familiales aux salariés des
-employeurs affiliés et aux personnes sans activité lucrative soumises à la
-LILAFam.
-
+employeurs affiliés, aux indépendants affiliés et aux personnes sans activité
+lucrative soumises à la LILAFam.
 Commission
 consultative
 a) composition
 
 Art. 3 1Le Conseil d'Etat désigne au début de chaque législature les membres
 d'une commission consultative de la caisse sur proposition du département.
-2
-
-La commission se compose de dix à douze membres représentant les
-principaux milieux intéressés. Elle est présidée par le chef du département.
-Pour le surplus, elle se constitue elle-même.
-3
-
-Le secrétariat de la commission est assuré par la caisse.
 
 o
 
@@ -81,10 +75,27 @@ RS 836.21
 RSN 822.10
 4)
 RSN 822.101
+5)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+6)
+er
+Teneur selon A du 7 juillet 2014 (FO 2014 N° 27) avec effet rétroactif au 1 janvier 2013
 
 1
 
 822.31
+2
+
+La commission se compose de dix à douze membres représentant les
+principaux milieux intéressés. Elle est présidée par le chef du département.
+Pour le surplus, elle se constitue elle-même.
+3
+
+Le secrétariat de la commission est assuré par la caisse.
+
 b) tâches
 
 Art. 4 1La commission traite des questions relatives à la gestion de la caisse;
@@ -94,7 +105,6 @@ direction de la caisse.
 
 Elle donne son préavis, à l'intention du Conseil d'Etat, sur le taux de cotisation
 et sur toutes les modifications projetées du présent règlement.
-
 c) organisation
 
 Art. 5 1La commission se réunit, sur convocation du président, lorsque les
@@ -115,8 +125,8 @@ c) les employeurs assujettis à la LAFam qui ne sont affiliés à aucune caisse.
 
 Instructions
 
-Art. 7 Les employeurs affiliés ont l'obligation de se conformer aux instructions
-de la caisse.
+Art. 77) Les employeurs et les indépendants affiliés ont l'obligation de se
+conformer aux instructions de la caisse.
 
 Taux de cotisation
 
@@ -137,13 +147,11 @@ Ils répondent envers la caisse du versement des allocations familiales.
 
 La caisse ne répond pas des allocations familiales versées à tort par les
 employeurs affiliés.
-
 4
 
 Dans les limites de la législation, la caisse peut se substituer aux employeurs
 affiliés pour le versement des allocations familiales, soit à leur demande
 justifiée, soit d'office lorsque les circonstances l'exigent.
-
 Rapport de
 l'organe de
 révision
@@ -158,6 +166,15 @@ exemplaires. La caisse fait parvenir au président de la commission
 consultative, à l'intention de celle-ci, un exemplaire de chaque rapport de
 révision; elle y joint ses observations s'il y a lieu.
 
+7)
+
+2
+
+er
+
+Teneur selon A du 7 juillet 2014 (FO 2014 N° 27) avec effet rétroactif au 1 janvier 2013
+
+822.31
 Contrôle des
 employeurs
 
@@ -170,13 +187,10 @@ Rapport de gestion Art. 12
 Pour chaque exercice, la caisse établit un rapport de gestion qui est
 remis à la commission consultative et au chef du département.
 
-2
-
-822.31
 Abrogation
 
 Art. 13 Le règlement de la Caisse cantonale de compensation pour
-allocations familiales, du 21 décembre 19885), est abrogé.
+allocations familiales, du 21 décembre 19888), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -192,7 +206,7 @@ Le présent règlement entre en vigueur le 1er octobre 2009.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
+8)
 
 RLN XIV 59
 
