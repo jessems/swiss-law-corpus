@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "125.12"
 title: "Gesetz über die Gerichtsorganisation"
 lang: "de"
-version: "2013-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/4166/show_as_json"
+version: "2013-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/125.12/versions/4172/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15531"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über die Gerichtsorganisation
 
 (GO)
 
-Vom 13.03.1977 (Stand 01.05.2013)
+Vom 13.03.1977 (Stand 01.08.2013)
 
 Der Kantonsrat von Solothurn
 
@@ -133,11 +133,11 @@ beschliesst:
 
 ###### § 13 1. Bestand, Wahlart und Stellvertretung
 
-<sup>1</sup> Für jede Amtei wird ein Amtsgericht bestellt, das aus einem Präsidenten und 4 Mitgliedern besteht. Dem Gericht werden 4 Ersatzrichter beigegeben.\*
+<sup>1</sup> Für jede Amtei wird ein Amtsgericht bestellt, das aus einem Präsidenten und 2 Mitgliedern besteht. Dem Gericht werden 2 Ersatzrichter beigegeben.\*
 
-<sup>2</sup> Die Stimmberechtigten jeder Amtei wählen 4 Amtsrichter und 4 Ersatzrichter.\*
+<sup>2</sup> Die Stimmberechtigten jeder Amtei wählen 2 Amtsrichter und 2 Ersatzrichter.\*
 
-<sup>3</sup> Der Kantonsrat kann für Amteien mit besonders grosser Geschäftslast beschliessen, dass 8 Amtsrichter zu wählen sind.\*
+<sup>3</sup> Der Kantonsrat kann für Amteien mit besonders grosser Geschäftslast beschliessen, dass 4 Amtsrichter zu wählen sind.\*
 
 <sup>4</sup> Ausserordentliche Ersatzrichter sind die Friedensrichter der Gemeinden der betreffenden Amtei.\*
 
@@ -398,7 +398,7 @@ beschliesst:
 
 <sup>1</sup> Das Verwaltungsgericht beurteilt Beschwerden gegen Verfügungen und Entscheide in Verwaltungssachen von Behörden des Kantons und der Gemeinden, gegen die kein anderes ordentliches kantonales Rechtsmittel oder die Beschwerde an das Bundesverwaltungsgericht vorgesehen ist und die nicht von einem anderen oberen Gericht ausgehen.
 
-<sup>2</sup> Es beurteilt auch Beschwerden gegen Verfügungen und Entscheide der Kantonalen Schätzungskommission; vorbehalten bleibt § 59 Absatz 1 litera c.
+<sup>2</sup> Es beurteilt auch Beschwerden gegen Verfügungen und Entscheide der Kantonalen Schätzungskommission und ihres Präsidenten.\*
 
 <sup>3</sup> In Wahl- und Abstimmungsbelangen kann nach Massgabe des Gesetzes über die politischen Rechte[^8] Beschwerde beim Verwaltungsgericht geführt werden.
 
@@ -468,11 +468,11 @@ beschliesst:
 
 ###### § 55 1. Bestand, Wahlart, Stellvertretung und Beschlussfähigkeit
 
-<sup>1</sup> Das Kantonale Steuergericht besteht aus 7 Mitgliedern und 3 Ersatzrichtern.
+<sup>1</sup> Das Kantonale Steuergericht besteht aus 5 Mitgliedern und 5 Ersatzrichtern.\*
 
-<sup>2</sup> Der Kantonsrat wählt den Präsidenten, den Vizepräsidenten, die übrigen Mitglieder und die Ersatzrichter.
+<sup>2</sup> Der Kantonsrat wählt die Mitglieder und die Ersatzrichter. Er wählt den Präsidenten und den Vizepräsidenten aus der Mitte der Mitglieder.\*
 
-<sup>3</sup> Das Steuergericht ist beschlussfähig, wenn unter Einrechnung allfällig aufgebotener Ersatzrichter 5 Mitglieder anwesend sind.
+<sup>3</sup> Das Steuergericht tagt in Dreierbesetzung, zur Beurteilung grundsätzlicher Rechtsfragen in Fünferbesetzung.\*
 
 ###### § 56 2. Kompetenzen
 
@@ -499,7 +499,9 @@ beschliesst:
 
 <sup>1</sup> Die Kantonale Schätzungskommission besteht aus 3 Mitgliedern und 3 Ersatzmitgliedern.
 
-<sup>2</sup> Der Kantonsrat wählt den Präsidenten, die übrigen Mitglieder und die Ersatzmitglieder.
+<sup>2</sup> Der Kantonsrat wählt die Mitglieder und die Ersatzmitglieder. Er wählt den Präsidenten und den Vizepräsidenten aus der Mitte der Mitglieder.\*
+
+<sup>3</sup> Die Schätzungskommission tagt in Dreierbesetzung.\*
 
 ###### § 59 2. Kompetenzen
 
@@ -511,7 +513,7 @@ beschliesst:
 - d) Ersatz- und Ausgleichsabgaben nach § 5 des Waldgesetzes vom 29. Januar 1995[^12];
 - e) weitere durch Gesetz oder Beschluss des Kantonsrates bezeichnete Gegenstände.
 
-<sup>2</sup> Der Präsident beurteilt als Einzelrichter Streitfälle bis zu einem Streitwert von 3000 Franken.
+<sup>2</sup> Der Präsident beurteilt als Einzelrichter Streitfälle bis zu einem Streitwert von 6000 Franken.\*
 
 ## 3.16. …\*
 
@@ -834,7 +836,7 @@ Die Gerichtsverwaltungskommission trägt die Verantwortung für die Gerichtsverw
 
 <sup>2</sup> Die Nebenbeschäftigung darf die Erfüllung der Amtspflichten, die Unabhängigkeit und das Ansehen des Gerichts nicht beeinträchtigten. Ausgeschlossen ist insbesondere die berufsmässige Vertretung Dritter vor Gericht.
 
-<sup>3</sup> Nebenamtliche Richter an kantonalen Gerichten dürfen vor demjenigen Gericht, an welchem sie richterlich tätig sind, keine Dritten vertreten.
+<sup>3</sup> Nebenamtliche Richter an kantonalen Gerichten dürfen vor demjenigen Gericht, an welchem sie richterlich tätig sind, keine Dritten vertreten. Richter am Kantonalen Steuergericht dürfen zudem keine Dritten in Einsprache- und Rechtsmittelverfahren vor den Veranlagungsbehörden und dem Kantonalen Steueramt vertreten.\*
 
 # 9. Ausstandsbestimmungen
 
@@ -1303,6 +1305,9 @@ GS 87, 195
 | 10.03.2010 | 01.01.2011 | § 12 Abs. 1, d) | aufgehoben | - |
 | 10.03.2010 | 01.01.2011 | § 12 Abs. 2 | geändert | - |
 | 10.03.2010 | 01.01.2011 | § 12 Abs. 3 | aufgehoben | - |
+| 10.03.2010 | 01.08.2013 | § 13 Abs. 1 | geändert | GS 105, 37 |
+| 10.03.2010 | 01.08.2013 | § 13 Abs. 2 | geändert | GS 105, 37 |
+| 10.03.2010 | 01.08.2013 | § 13 Abs. 3 | geändert | GS 105, 37 |
 | 10.03.2010 | 01.01.2011 | § 15 Abs. 2 | aufgehoben | - |
 | 10.03.2010 | 01.01.2011 | Titel 3.5. | aufgehoben | - |
 | 10.03.2010 | 01.01.2011 | § 16 | aufgehoben | - |
@@ -1352,7 +1357,15 @@ GS 87, 195
 | 22.03.2011 | 01.09.2011 | § 60<sup>quater</sup> Abs. 1, g) | eingefügt | GS 9, 2011 |
 | 24.08.2011 | 01.01.2012 | § 30 Abs. 1, f) | eingefügt | GS 2011, 19 |
 | 25.01.2012 | 01.01.2013 | § 92 Abs. 1, f) | geändert | GS 2012, 8 |
+| 12.12.2012 | 01.08.2013 | § 49 Abs. 2 | geändert | GS 2012, 84 |
+| 12.12.2012 | 01.08.2013 | § 55 Abs. 1 | geändert | GS 2012, 84 |
+| 12.12.2012 | 01.08.2013 | § 55 Abs. 2 | geändert | GS 2012, 84 |
+| 12.12.2012 | 01.08.2013 | § 55 Abs. 3 | geändert | GS 2012, 84 |
+| 12.12.2012 | 01.08.2013 | § 58 Abs. 2 | geändert | GS 2012, 84 |
+| 12.12.2012 | 01.08.2013 | § 58 Abs. 3 | eingefügt | GS 2012, 84 |
 | 12.12.2012 | 01.05.2013 | § 59 Abs. 1, c) | aufgehoben | GS 2012, 84 |
+| 12.12.2012 | 01.08.2013 | § 59 Abs. 2 | geändert | GS 2012, 84 |
+| 12.12.2012 | 01.08.2013 | § 91<sup>bis</sup> Abs. 3 | geändert | GS 2012, 84 |
 | 12.12.2012 | 01.05.2013 | § 122<sup>quater</sup> | eingefügt | GS 2012, 84 |
 
 # \* Änderungstabelle - Nach Artikel
@@ -1381,8 +1394,11 @@ GS 87, 195
 | § 12 Abs. 2 | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 12 Abs. 3 | 10.03.2010 | 01.01.2011 | aufgehoben | - |
 | § 13 Abs. 1 | 05.11.2003 | 01.08.2005 | geändert | - |
+| § 13 Abs. 1 | 10.03.2010 | 01.08.2013 | geändert | GS 105, 37 |
 | § 13 Abs. 2 | 05.11.2003 | 01.08.2005 | geändert | - |
+| § 13 Abs. 2 | 10.03.2010 | 01.08.2013 | geändert | GS 105, 37 |
 | § 13 Abs. 3 | 06.12.2006 | 01.05.2007 | geändert | - |
+| § 13 Abs. 3 | 10.03.2010 | 01.08.2013 | geändert | GS 105, 37 |
 | § 13 Abs. 4 | 06.12.2006 | 01.05.2007 | geändert | - |
 | § 14 | 12.06.1994 | 01.08.1994 | totalrevidiert | - |
 | § 15 Abs. 1 | 16.05.2006 | 01.01.2007 | geändert | - |
@@ -1451,6 +1467,7 @@ GS 87, 195
 | § 48 Abs. 1, b) | 08.11.2000 | 01.08.2001 | geändert | - |
 | § 48 Abs. 1, b<sup>bis</sup>) | 04.03.2009 | 01.01.2010 | eingefügt | - |
 | § 49 | 29.10.2008 | 01.01.2009 | totalrevidiert | - |
+| § 49 Abs. 2 | 12.12.2012 | 01.08.2013 | geändert | GS 2012, 84 |
 | § 50 | 29.10.2008 | 01.01.2009 | totalrevidiert | - |
 | § 50 Abs. 4 | 04.11.2009 | 01.03.2010 | geändert | - |
 | § 51 | 29.10.2008 | 01.01.2009 | aufgehoben | - |
@@ -1464,12 +1481,18 @@ GS 87, 195
 | § 54<sup>bis</sup> | 12.06.1994 | 01.08.1994 | totalrevidiert | - |
 | § 54<sup>bis</sup> Abs. 1, a) | 12.06.1994 | 01.08.1994 | geändert | - |
 | § 54<sup>ter</sup> | 28.06.1987 | 01.01.1988 | eingefügt | - |
+| § 55 Abs. 1 | 12.12.2012 | 01.08.2013 | geändert | GS 2012, 84 |
+| § 55 Abs. 2 | 12.12.2012 | 01.08.2013 | geändert | GS 2012, 84 |
+| § 55 Abs. 3 | 12.12.2012 | 01.08.2013 | geändert | GS 2012, 84 |
 | § 56 Abs. 1 | 01.12.1985 | 01.01.1986 | geändert | - |
 | § 56 Abs. 1, d) | 01.12.1985 | 01.01.1986 | aufgehoben | - |
 | § 56 Abs. 2 | 05.04.1981 | 01.01.1982 | aufgehoben | - |
 | § 57 | 24.09.1989 | 01.01.1990 | totalrevidiert | - |
+| § 58 Abs. 2 | 12.12.2012 | 01.08.2013 | geändert | GS 2012, 84 |
+| § 58 Abs. 3 | 12.12.2012 | 01.08.2013 | eingefügt | GS 2012, 84 |
 | § 59 Abs. 1 | 04.05.1997 | 01.07.1997 | geändert | - |
 | § 59 Abs. 1, c) | 12.12.2012 | 01.05.2013 | aufgehoben | GS 2012, 84 |
+| § 59 Abs. 2 | 12.12.2012 | 01.08.2013 | geändert | GS 2012, 84 |
 | Titel 3.16. | 23.06.2004 | 01.08.2005 | aufgehoben | - |
 | § 59<sup>bis</sup> | 23.06.2004 | 01.08.2005 | totalrevidiert | - |
 | § 59<sup>ter</sup> | 23.06.2004 | 01.08.2005 | aufgehoben | - |
@@ -1552,6 +1575,7 @@ GS 87, 195
 | § 91 Abs. 3 | 16.05.2006 | 01.01.2007 | eingefügt | - |
 | Titel 8<sup>bis</sup>. | 23.06.2004 | 01.08.2005 | eingefügt | - |
 | § 91<sup>bis</sup> | 23.06.2004 | 01.08.2005 | eingefügt | - |
+| § 91<sup>bis</sup> Abs. 3 | 12.12.2012 | 01.08.2013 | geändert | GS 2012, 84 |
 | Titel 9.1. | 10.03.2010 | 01.01.2011 | geändert | - |
 | § 91<sup>ter</sup> | 10.03.2010 | 01.01.2011 | eingefügt | - |
 | Titel 9.2. | 10.03.2010 | 01.01.2011 | eingefügt | - |
