@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.71"
 title: "Règlement d’exécution de la loi sur la prostitution et la pornographie"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/63004/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63005/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11981"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ juin
 Règlement d’exécution
 de la loi sur la prostitution et la pornographie (ReLProst)
 
+Etat au
+er
+1 août 2013
+
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur la prostitution et la pornographie (LProst), du 29 juin 20051);
 sur la proposition du conseiller d'Etat, chef du Département de l'économie,
@@ -26,9 +30,8 @@ CHAPITRE PREMIER
 Organisation
 Département
 
-Article premier Le Département de l'économie (ci-après: le département) est
-chargé de l'application de la loi sur la prostitution et la pornographie (LProst),
-du 29 juin 2005, et de ses dispositions d'application.
+Article premier2) Le Département de l'économie et de l'action sociale (ciaprès: le département) est chargé de l'application de la loi sur la prostitution et
+la pornographie (LProst), du 29 juin 2005, et de ses dispositions d'application.
 
 Office
 
@@ -53,7 +56,7 @@ f) services compétents des villes.
 Ses membres sont indemnisés conformément à l'arrêté concernant les
 indemnités de présence et de déplacement des membres des commissions
 administratives, consultatives, d'examens ou d'experts, du 26 décembre
-19722), qui s’applique par analogie.
+19723), qui s’applique par analogie.
 3
 
 Elle peut faire appel à des représentants d'autres services ou entités
@@ -63,19 +66,27 @@ particulières.
 
 Art. 4 1La cellule de coordination est présidée par le chef de l’office et son
 secrétariat est assuré par l’office.
-2
 
-Elle se réunit aussi souvent que nécessaire, mais au moins deux fois par
-année.
-FO 2006 No 48
+o
+
+FO 2006 N 48
 1)
 RSN 941.70
 2)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+3)
 RSN 152.72
 
 1
 
 941.71
+2
+
+Elle se réunit aussi souvent que nécessaire, mais au moins deux fois par
+année.
 3
 
 Elle peut délibérer indépendamment du nombre de personnes présentes.
