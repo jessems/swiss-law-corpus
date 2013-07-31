@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15.1"
 title: "Règlement concernant la filière maturité professionnelle CFC/MPC de commerce modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2012-02-08"
-source: "https://www.lexfind.ch/tolv/64266/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64268/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12304"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant la filière maturité professionnelle CFC/MPC de
 commerce modèle i (intégré) en école à plein temps
 
 Etat au
-8 février 2012
+er
+1 août 2013
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -136,17 +137,14 @@ formation est possible.
 2
 
 Des passerelles entre les différentes formations sont possibles, pour autant
-qu'elles respectent les directives du département et du service des formations
-postobligatoires et de l'orientation (ci-après: le service).
+qu'elles respectent les directives du Département de l'éducation et de la famille
+(ci-après: le département) et du service des formations postobligatoires et de
+l'orientation (ci-après: le service).
 3
 
 Tout passage doit recevoir l'aval de la direction et du service. La mise à
 niveau que le transfert implique est placée sous la responsabilité de la
 personne en formation.
-4
-
-Un passage dans le cadre de la formation professionnelle nécessite l'accord
-du service.
 
 7)
 
@@ -154,9 +152,18 @@ du service.
 
 er
 
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011.
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 414.110.15.1
+4
+
+Un passage dans le cadre de la formation professionnelle nécessite l'accord
+du service.
+
 CHAPITRE 2
 Droits et obligations des élèves
 Contrat de
@@ -239,16 +246,15 @@ Art. 14
 1
 
 Un bulletin semestriel est délivré au terme de chaque semestre.
+3
 
+414.110.15.1
 2
 
 Il contient:
 
 a) les moyennes semestrielles de branche;
 b) les moyennes générales semestrielles;
-3
-
-414.110.15.1
 c) les observations éventuelles à valeur promotionnelle ou indicative;
 d) la décision de promotion.
 Note semestrielle
@@ -312,13 +318,13 @@ b) branches MPC:
 – anglais;
 – économie politique / économie d'entreprise / droit (EED);
 – histoire et institutions politiques;
-– mathématiques.
-– spécifiques:
-– gestion financière;
 
 4
 
 414.110.15.1
+– mathématiques.
+– spécifiques:
+– gestion financière;
 – géographie socio-économique.
 – complémentaires:
 – sciences expérimentales;
@@ -383,12 +389,7 @@ année
 Art. 25 1La répétition d'une année ne peut intervenir qu'une seule fois durant
 le cursus de formation, à l'exception de l'année terminale qui peut être répétée
 une fois.
-2
 
-La répétition d'une classe peut être refusée lorsque l'échec est dû à des
-absences fréquentes et/ou injustifiées ou à des résultats très nettement
-insuffisants. La direction, sur préavis du conseil de classe, se prononce sur
-chaque cas.
 8)
 
 Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
@@ -396,6 +397,12 @@ Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
 5
 
 414.110.15.1
+2
+
+La répétition d'une classe peut être refusée lorsque l'échec est dû à des
+absences fréquentes et/ou injustifiées ou à des résultats très nettement
+insuffisants. La direction, sur préavis du conseil de classe, se prononce sur
+chaque cas.
 3
 
 L'année scolaire interrompue avant le 31 décembre n'est pas considérée
@@ -965,9 +972,8 @@ Dispositions finales
 Recours
 
 Art. 48 Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de l'éducation de la culture et
-des sports, selon la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 19799).
+faire l'objet d'un recours auprès du département, selon la loi sur la procédure
+et la juridiction administratives (LPJA), du 27 juin 19799).
 
 Entrée en vigueur
 
