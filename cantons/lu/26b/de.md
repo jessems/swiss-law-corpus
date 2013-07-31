@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "26b"
 title: "Verordnung über die Informatiksicherheit"
 lang: "de"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/62248/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62250/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11763"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 26b
 Verordnung
 über die Informatiksicherheit
-vom 2. Februar 2010* (Stand 1. März 2012)
+vom 2. Februar 2010* (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 19 Absatz 3 des Informatikgesetzes vom 7. März 2005 1 und § 7 Absatz 2
@@ -39,8 +39,11 @@ Sie bezweckt eine geordnete, wirksame und wirtschaftliche Informatiksicherheit.
 
 Geltungsbereich
 Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich kantonaler Schulen) und für die Gerichte.
-
 1
+
+2
+
+Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Sta-
 
 * G 2010 21
 1
@@ -52,13 +55,7 @@ SRL Nr. 38
 
 Nr. 26b
 
-2
-
-Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung, die Luzerner Pensionskasse, die Lustat Statistik
-Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital,
-Luzerner Psychiatrie), die im Rahmen eines Konkordats geführten Hochschulen und
-Fachhochschulen sowie die Universität.
-
+tistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern und die Universität. 3
 3
 
 Sie gilt jedoch auch für die in Absatz 2 genannten sowie für weitere Stellen und Körperschaften, soweit diese Informatikmittel des Kantons Luzern benutzen.
@@ -67,28 +64,27 @@ II. Allgemeine Bestimmungen
 §3
 
 Begriffe
-
+Der Begriff «Informatikmittel» richtet sich nach dem Informatikgesetz vom 7. März
+2005 4.
 1
 
-Der Begriff «Informatikmittel» richtet sich nach dem Informatikgesetz vom 7. März
-2005 3.
 2
 
 Die Begriffe «Personendaten», «besonders schützenswerte Personendaten», «Inhaber
 einer Datensammlung», «Bearbeiten von Personendaten» sowie «Organ» richten sich
-nach dem Datenschutzgesetz vom 2. Juli 1990 4.
+nach dem Datenschutzgesetz vom 2. Juli 1990 5.
+
 3
 
 Der Begriff «Informationen» richtet sich nach der Verordnung über die Benutzung von
-Informatikmitteln am Arbeitsplatz vom 10. Dezember 2002 5.
+Informatikmitteln am Arbeitsplatz vom 10. Dezember 2002 6.
 
 §4
 
 Zuständigkeit
-
+Inhaber einer Datensammlung und Betreiber einer zentralen Datenbank sind verpflichtet, Informatikmittel gegen Verlust und unerwünschte Einwirkungen zu sichern und Personendaten vor unbefugtem Zugriff und unbefugter Bearbeitung zu schützen.
 1
 
-Inhaber einer Datensammlung und Betreiber einer zentralen Datenbank sind verpflichtet, Informatikmittel gegen Verlust und unerwünschte Einwirkungen zu sichern und Personendaten vor unbefugtem Zugriff und unbefugter Bearbeitung zu schützen.
 2
 
 Die Organe sind in ihrem Zuständigkeitsbereich verantwortlich für
@@ -101,8 +97,10 @@ e. die Kontrolle der Informatiksicherheit.
 
 3
 
+Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 266).
 SRL Nr. 26. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 SRL Nr. 38. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+6
 SRL Nr. 26c (bis 28. Februar 2009 Nr. 38c). Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 4
 5
@@ -262,7 +260,6 @@ Datenaustausch
 
 Der Austausch von Informationen zwischen sämtlichen Kommunikationseinrichtungen
 hat nach einem fest geregelten, sicheren Verfahren zu erfolgen.
-
 2
 
 Es sind geeignete Schutzmassnahmen zu ergreifen, um unbefugten Zugriff, Missbrauch
@@ -383,15 +380,15 @@ V. Schlussbestimmungen
 Aufhebung bisherigen Recht
 
 Die Verordnung über die Sicherheitsgrundsätze und das Bewilligungsverfahren
-im Bereich des elektronischen Datenaustausches vom 23. April 1996 6 wird aufgehoben.
+im Bereich des elektronischen Datenaustausches vom 23. April 1996 7 wird aufgehoben.
 
-§ 22 7
+§ 22 8
 
 Übergangsbestimmung
 Die Bestimmung der Schutzziele, die Klassifizierung von Informationen und Informatikmitteln und die Erstellung eines Massnahmenplans haben bis 28. Februar 2013 zu erfolgen.
 
-6
 7
+8
 
 G 1996 65 (SRL Nr. 39b)
 Fassung gemäss Änderung vom 17. Januar 2012, in Kraft seit dem 1. März 2012 (G 2012 3).
