@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.612"
 title: "Arrêté concernant le remboursement des contributions communales en matière d'enseignement"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53040/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53042/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9975"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant le remboursement des contributions
 communales en matière d'enseignement
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -56,8 +57,8 @@ général.
 Dispositions
 finales
 
-Art. 35) 1Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté.
+Art. 35) 1Le Département de l'éducation et de la famille est chargé de
+l'application du présent arrêté.
 2
 
 L'entrée en vigueur porte effet au début de l'année scolaire 1992–1993.
@@ -75,6 +76,10 @@ RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
 4)
 Teneur selon A du 16 mars 1992 (RLN XVI 275)
 5)
-Teneur selon A du 16 mars 1992 (RLN XVI 275) et A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 16 mars 1992 (RLN XVI 275). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 
 1
