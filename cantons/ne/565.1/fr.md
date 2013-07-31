@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "565.1"
 title: "Loi sur les sépultures (inhumation gratuite)"
 lang: "fr"
-version: "2007-09-01"
-source: "https://www.lexfind.ch/tolv/60203/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60204/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11389"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur les sépultures (inhumation gratuite)
 
 Etat au
 er
-1 septembre 2007
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat et d'une commission spéciale,
@@ -63,11 +63,11 @@ des édifices publics est déterminée, dans chaque cas, par le Conseil d'Etat.
 On choisira autant que possible pour lieux de sépulture les terrains élevés
 exposés à l'action des vents et offrant un sol suffisamment perméable.
 Art. 5 Le Conseil d'Etat peut ordonner la fermeture d'un cimetière trop
-rapproché des habitations ou dont l'existence serait reconnue dangereuse
-pour la salubrité publique.
-Art. 6 1Les cimetières doivent avoir une étendue assez considérable pour
-que la réouverture des fosses en vue de nouvelles sépultures n'ait lieu
-qu'après un délai de trente ans au moins.
+rapproché des habitations ou dont l'existence serait reconnue dangereuse pour
+la salubrité publique.
+Art. 6 1Les cimetières doivent avoir une étendue assez considérable pour que
+la réouverture des fosses en vue de nouvelles sépultures n'ait lieu qu'après un
+délai de trente ans au moins.
 2
 
 Les communes sont tenues de pourvoir à leur bon entretien.
@@ -127,15 +127,15 @@ peut édicter des dispositions visant à assurer une utilisation équilibrée de
 quartiers situés dans les divers cimetières concernés.
 4
 
-Les finances d'inhumation liées aux inhumations au sens de l'alinéa
-précédent sont facturées aux communes de domicile des défunts, qui doivent
-prendre à leur charge l'équivalent de la finance d'inhumation fixée
-conformément à l'arrêté concernant l'application du dernier alinéa de l'article
-11 de la loi sur les sépultures, du 12 avril 1995, et peuvent réclamer le solde à
-qui de droit.
+Les finances d'inhumation liées aux inhumations au sens de l'alinéa précédent
+sont facturées aux communes de domicile des défunts, qui doivent prendre à
+leur charge l'équivalent de la finance d'inhumation fixée conformément à
+l'arrêté concernant l'application du dernier alinéa de l'article 11 de la loi sur les
+sépultures, du 12 avril 1995, et peuvent réclamer le solde à qui de droit.
 Art. 12 Le service des inhumations est gratuit; les frais en sont supportés par
 la caisse communale, sous réserve toutefois de ce qui est prévu à l'article ciaprès.
 Art. 13
+
 1)
 
 2
@@ -202,13 +202,16 @@ L'autorité communale peut autoriser l'inhumation après l'expiration du délai
 dans d'autres cas exceptionnels et à la demande écrite et motivée du médecin.
 
 2)
+
 3)
 4)
 
-Teneur selon L du 18 décembre 1952 et L du 20 février 2007 (RSN 561.1) avec effet au 1er
+Teneur selon L du 18 décembre 1952 et L du 20 février 2007 (RSN 561.1) avec effet au 1
 septembre 2007
 Abrogés par D du 16 novembre 1909
 Teneur selon L du 24 juin 2003 (FO 2003 N° 49)
+
+er
 
 3
 
@@ -274,8 +277,8 @@ c) le numéro d'ordre;
 d) le numéro du piquet fixé sur la fosse.
 2
 
-Ce registre est soumis à la fin de chaque année pour visa au Département de
-la santé et des affaires sociales (ci-après: le département).
+Ce registre est soumis à la fin de chaque année pour visa au Département
+des finances et de la santé (ci-après: le département).
 Art. 297) Sauf et réservé les autorisations spéciales que pourra délivrer le
 département pour les corps transportés de l'étranger et inhumés dans le
 canton, les autorités de police communales ne doivent pas autoriser des
@@ -305,23 +308,31 @@ Art. 349) L'incinération ne peut avoir lieu qu'après la production des pièces
 suivantes:
 a) une déclaration signée, soit du défunt attestant sa volonté d'être incinéré,
 soit des plus proches parents ou, à défaut, de deux personnes dignes de
-foi, âgées de plus de seize ans, témoignant que le défunt en a exprimé le
-désir en leur présence. Pour le mineur âgé de moins de seize ans, une
-demande des parents ou du tuteur tient lieu de déclaration. La preuve de la
 6)
+
 7)
 8)
 9)
 
-Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1er janvier 1991 et
-L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+er
+
+Teneur selon L du 25 juin 1990 (RLN XV 145) avec effet au 1 janvier 1991 et
+L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. La désignation du
+département a été adaptée en application de l'article 2 de la L portant modification de la loi
+sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 25 juin 2013 (FO
+er
+2013 N° 27), avec effet au 1 août 2013.
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-Teneur selon L du 27 juin 1979, avec effet au 1er juillet 1980 (RLN VII 356)
+er
+Teneur selon L du 27 juin 1979, avec effet au 1 juillet 1980 (RLN VII 356)
 Teneur selon L du 21 mai 1964
 
 5
 
 565.1
+foi, âgées de plus de seize ans, témoignant que le défunt en a exprimé le
+désir en leur présence. Pour le mineur âgé de moins de seize ans, une
+demande des parents ou du tuteur tient lieu de déclaration. La preuve de la
 volonté du défunt peut aussi être faite par la production de pièces
 établissant qu'il a fait acte d'adhésion aux statuts d'une société de
 crémation et qu'il en était encore membre au moment de son décès;
@@ -333,11 +344,11 @@ communale et doit être constatée par un procès-verbal.
 Art. 3610) Les cendres sont déposées dans un lieu de sépulture régulièrement
 établi. Elles peuvent aussi être déposées dans un columbarium ou remises
 aux familles qui en font la demande.
-Art. 37 Si l'incinération doit être faite dans une autre commune que celle où
-le décès a eu lieu ou hors du canton, l'autorité du lieu de décès ne donnera
-son autorisation que sous la condition que la réception du corps et son
-incinération soient constatées par un procès-verbal dont une expédition devra
-lui être transmise.
+Art. 37 Si l'incinération doit être faite dans une autre commune que celle où le
+décès a eu lieu ou hors du canton, l'autorité du lieu de décès ne donnera son
+autorisation que sous la condition que la réception du corps et son incinération
+soient constatées par un procès-verbal dont une expédition devra lui être
+transmise.
 Art. 38 La date de l'incinération est réputée celle de l'inhumation pour tous
 les effets prévus par la loi civile.
 Art. 39 Les frais de sépulture par le mode de l'incinération sont à la charge
@@ -359,8 +370,6 @@ depuis le décès et sur la présentation d'un laissez-passer délivré par le
 département.
 Art. 4112) Si le corps doit être transporté hors de Suisse, un laissez-passer
 pourra être délivré par le département s'il est justifié que toutes les conditions
-et précautions prescrites par le règlement fédéral concernant le transport des
-cadavres, du 6 octobre 1891, ont été strictement observées.
 
 10)
 
@@ -375,6 +384,8 @@ Teneur selon L du 21 mai 1964 et L du 25 janvier 2005 (FO 2005 N° 10) avec effe
 6
 
 565.1
+et précautions prescrites par le règlement fédéral concernant le transport des
+cadavres, du 6 octobre 1891, ont été strictement observées.
 Art. 4213) 1Aucune exhumation ne peut avoir lieu, que le corps soit destiné à
 être transporté dans une autre localité du canton ou hors du canton, sans une
 autorisation du département.
@@ -414,13 +425,14 @@ délai du référendum.
 
 Loi promulguée par le Conseil d'Etat le 11 septembre 1894, avec effet au 1er
 janvier 1895.
-
 13)
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 20
-février 2007 (RSN 561.1) avec effet au 1er septembre 2007
+er
+février 2007 (RSN 561.1) avec effet au 1 septembre 2007
 14)
-Abrogés par le code pénal neuchâtelois, avec effet au 1er janvier 1942 (RSN 312.0)
+er
+Abrogés par le code pénal neuchâtelois, avec effet au 1 janvier 1942 (RSN 312.0)
 15)
 Teneur selon D du 16 novembre 1909
 
