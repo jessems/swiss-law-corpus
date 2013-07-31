@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.292"
 title: "Règlement concernant la filière ES de droguiste"
 lang: "fr"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/64134/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64138/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12268"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la filière ES de droguiste
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -79,9 +79,7 @@ RSN 414.211.5
 Autorité de
 surveillance
 
-Art. 3 Les compétences du Département de l'éducation, de la culture et des
-sports (ci-après: le département) en tant qu'autorité de surveillance sont
-réservées.
+Art. 35) Les compétences du Département de l'éducation et de la famille (ciaprès: le département) en tant qu'autorité de surveillance sont réservées.
 
 Commission
 d'école
@@ -149,13 +147,20 @@ prépondérante.
 5
 
 Les décisions de la commission d'école sont consignées dans un procèsverbal.
+5)
+
+2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+
+414.292
 6
 
 Le président ou la présidente et un membre ayant droit de vote ont signature
 collective à deux.
-2
-
-414.292
 Commission
 d'examen
 
@@ -294,11 +299,10 @@ assume la présidence.
 
 D'autres personnes peuvent être invitées.
 
-4
-
-414.292
 Tâches et
 organisation
+
+4
 
 Art. 14
 
@@ -307,6 +311,8 @@ Art. 14
 La conférence des enseignants a les fonctions suivantes:
 
 – échange d'informations entre enseignants et direction d'école;
+
+414.292
 – consultation sur des questions relatives à l'école, aux étudiants et aux
 intérêts professionnels des enseignants;
 – droit de consultation et de proposition à la commission d'école sur des
@@ -373,10 +379,6 @@ examens oraux sont évalués par une enseignante ou un enseignant et une
 experte ou un expert par branche d'examen. Ils consignent leurs conclusions
 par écrit et peuvent participer, sur demande, à la commission d'examen
 correspondante.
-
-5
-
-414.292
 Devoir de
 discrétion et
 récusation
@@ -387,11 +389,14 @@ le corps enseignant sont tenus par le devoir de discrétion.
 
 Les enseignants et experts ne peuvent examiner un étudiant ou une étudiante
 lorsqu'il y a présomption de partialité, notamment:
+5
+
+414.292
 – s'il y a mariage, partenariat enregistré ou concubinage;
 – parenté en ligne directe, par alliance ou en ligne collatérale jusqu'au 3e
 degré inclus;
 – toute autre raison, telle qu'une amitié particulière, un rapport d'obligation ou
-de dépendance particulie.
+de dépendance particulier.
 3
 
 Les étudiants doivent communiquer leurs éventuelles demandes de
@@ -441,13 +446,13 @@ effectuée dans une droguerie suisse (à plein temps);
 b) un certificat fédéral de capacité d'assistante ou d'assistant en pharmacie et
 qui peuvent justifier d'une expérience professionnelle de trois ans, dont au
 moins deux années effectuées dans une droguerie suisse (à plein temps);
+c) un certificat d'école de culture générale et qui peuvent justifier d'une
+expérience professionnelle de trois ans, dont au moins deux années
+effectuées dans une droguerie suisse (à plein temps);
 
 6
 
 414.292
-c) un certificat d'école de culture générale et qui peuvent justifier d'une
-expérience professionnelle de trois ans, dont au moins deux années
-effectuées dans une droguerie suisse (à plein temps);
 d) un certificat d'école de culture générale avec maturité spécialisée et qui
 peuvent justifier d'une expérience professionnelle de deux ans dans une
 droguerie suisse (à plein temps);
@@ -527,13 +532,14 @@ L'examen est réputé réussi si:
 supérieure ou égale à 4.0;
 – il n'y a pas plus de deux notes de branches inférieures à 4.0;
 – aucune note inférieure à 3.0 n'a été attribuée dans aucune branche.
-7
-
-414.292
 2
 
 Chaque candidate ou candidat reçoit un certificat d'examen mentionnant les
 notes obtenues dans chaque branche.
+
+7
+
+414.292
 Répétition de
 l'examen
 d'admission
@@ -606,15 +612,15 @@ français.
 
 Les enseignants sont tenus de rédiger tous les travaux en français et en
 allemand, tant durant l'année scolaire que lors des examens.
-
-8
-
-414.292
 Absence et
 désistement
 
+8
+
 Art. 33 1Les absences en raison de maladie, d'accident, de service militaire
 ou tout autre motif impératif doivent être communiquées à la direction et être
+
+414.292
 justifiées par un document officiel (par exemple: certificat médical ou ordre de
 marche).
 2
@@ -666,10 +672,13 @@ Les notes égales ou supérieures à 4 traduisent des résultats suffisants, les
 notes inférieures à 4 des résultats insuffisants. Excepté les demi-notes, les
 notes intermédiaires ne sont pas admises.
 
-Evaluations durant Art. 38 1Les notes d'année correspondent à la moyenne des notes des
+Evaluations durant Art. 38
 l'année
-épreuves et/ou travaux de la première ou de la deuxième année d'études,
 
+1
+
+Les notes d'année correspondent à la moyenne des notes des
+épreuves et/ou travaux de la première ou de la deuxième année d'études,
 arrondie à la première décimale.
 2
 
@@ -688,13 +697,14 @@ Notes d'examen
 Art. 39 Les notes d'examen correspondent à la moyenne des épreuves
 d'examen, arrondie à la première décimale.
 
-9
-
-414.292
 Promotion
 
 Art. 40 1La note de promotion correspond à la moyenne des notes obtenues
 pendant l'année et des notes d'examen, arrondie à la première décimale.
+
+9
+
+414.292
 2
 
 Elle n'est pas prise en considération pour le calcul des notes de branche.
@@ -765,15 +775,16 @@ Sur demande de la direction, la commission peut admettre certaines
 exceptions.
 Travail de diplôme
 
-10
-
 Art. 47 Le travail de diplôme fait l'objet de directives particulières.
 
-414.292
 Inscription
 
 Art. 48 1Les étudiants s'inscrivent à l'examen concerné en s'acquittant du
 paiement de la taxe d'examen dans le délai fixé.
+
+10
+
+414.292
 2
 
 En effectuant le paiement, les étudiants acceptent le règlement de l'examen
@@ -844,14 +855,14 @@ l'année
 Art. 53 1Au début de la nouvelle année d'études, les étudiants non promus
 doivent confirmer par écrit s'ils souhaitent conserver les notes obtenues durant
 l'année écoulée.
-
-11
-
-414.292
 2
 
 Les étudiants qui ne conservent pas leurs notes doivent suivre la totalité des
 cours.
+
+11
+
+414.292
 3
 
 Pour les étudiants qui conservent leurs notes, la fréquentation des cours est
@@ -922,10 +933,11 @@ b) les bases de calcul des notes attribuées par branche;
 c) les procès-verbaux de la commission d'examen;
 d) les formulaires de notes et les copies des bulletins de notes;
 e) les éventuels documents de recours;
+f) tout autre document important, tel que certificat médical, ordre de marche.
+
 12
 
 414.292
-f) tout autre document important, tel que certificat médical, ordre de marche.
 3
 
 Les candidats ont le droit de consulter leurs épreuves d'examen après
@@ -943,15 +955,15 @@ commission d'école.
 
 Les décisions prises par la commission d'école peuvent faire l'objet d'un
 recours, en deux exemplaires, dans les 30 jours au département, puis auprès
-du Tribunal administratif.
+du Tribunal administratif6).
 3
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
 conclusions et les moyens de preuve éventuels.
 4
 
-La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 1979,
-s'applique pour le surplus.
+La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
+19797), s'applique pour le surplus.
 Abrogation
 
 Art. 61 Le présent règlement abroge:
@@ -972,5 +984,11 @@ Le présent règlement entre en vigueur à la rentrée scolaire 2010-
 
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
+
+6)
+7)
+
+Actuellement: Tribunal cantonal
+RSN 152.130
 
 13
