@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261"
 title: "Gesetz über die Bernische Lehrerversicherungskasse"
 lang: "fr"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/116354/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/116364/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21240"
 format: "pdf"
 ---
@@ -13,9 +13,9 @@ format: "pdf"
 14 décembre 2004
 
 Loi
-sur la Caisse d’assurance du corps enseignant bernois (LCACEB)
+sur la Caisse d'assurance du corps enseignant bernois (LCACEB)
 Le Grand Conseil du canton de Berne,
-en exécution de l’article 50 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse,
+en exécution de l'article 50 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse,
 survivants et invalidité (LPP) [RS 831.40],
 sur proposition du Conseil-exécutif,
 arrête:
@@ -92,7 +92,7 @@ montant des rentes vieillesse, survivants et invalidité de l'assurance-vieilles
 
 d’occupation.
 2.2 Prestations de prévoyance
-2.2.1 Vue d’ensemble des prestations
+2.2.1 Vue d'ensemble des prestations
 Art. 8
 1 Conformément à la présente loi, la CACEB fournit les prestations suivantes:
 
@@ -255,14 +255,14 @@ renchérissement, si le taux de couverture atteint au moins 100 pour cent et si 
 pour fluctuation de cours nécessaires. L’article 36, alinéa 1 LPP [RS 831.40] est réservé.
 Art. 15
 Droit à une rente spéciale
-1 Si à la suite d’une réorganisation une personne assurée est licenciée sans faute de sa part, elle peut se
+1 Si à la suite d'une réorganisation une personne assurée est licenciée sans faute de sa part, elle peut se
 
-prévaloir d’un droit à une rente en vertu de la législation sur le statut du corps enseignant et celle sur le
+prévaloir d'un droit à une rente en vertu de la législation sur le statut du corps enseignant et celle sur le
 personnel. Si une rente de raccordement lui a été versée, elle ne doit pas la rembourser.
 2 L'employeur prend à sa charge les frais supplémentaires qui en résultent pour la CACEB. Les dépenses
 
-sont soumises à la répartition des charges pour les salaires du corps enseignant, pour autant qu’elles aient
-été occasionnées par une réorganisation à l’école enfantine ou à l’école obligatoire.
+sont soumises à la répartition des charges pour les salaires du corps enseignant, pour autant qu'elles aient
+été occasionnées par une réorganisation à l'école obligatoire [Teneur du 21. 3. 2012] .
 Art. 16
 Prestation en capital
 1 Si la rente de vieillesse et d’invalidité est inférieure à dix pour cent, la rente de conjoint à six pour cent
@@ -359,7 +359,7 @@ Cotisations volontaires pour le financement de la rente de raccordement
 1 Les employeurs peuvent verser des cotisations pour finances les rentes de raccordement.
 2 Le règlement de prévoyance fixe les modalités de détail.
 
-3. Mise en œuvre de la prévoyance professionnelle par la Caisse d’assurance du corps enseignant
+3. Mise en œuvre de la prévoyance professionnelle par la Caisse d'assurance du corps enseignant
 bernois
 3.1 Tâche, statut juridique et siège
 Art. 25
@@ -518,7 +518,7 @@ consultation du dossier, l’obligation de garder le secret ainsi que l’entrai
 les cas prévus par la LPP et par analogie pour le traitement de données personnelles destinées à d’autres
 assurances prévues par la présente loi.
 
-3.6 Fortune, financement et maintien de l’équilibre financier
+3.6 Fortune, financement et maintien de l'équilibre financier
 Art. 37
 Fortune
 La fortune est alimentée par les cotisations des assurés, du canton et des institutions affiliées, par les
@@ -765,9 +765,10 @@ D’ici à l’entrée en vigueur de la présente loi, le Conseil-exécutif ains
 commission administrative en exercice prennent les arrêtés nécessaires et édicte les règlements prévus
 par la présente loi.
 Art. 56
-Modification d’actes législatifs
+Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
-1. Loi du 30 juin 1993 sur la Caisse de pension bernoise (LCPB) [RSB 153.41]:
+1. Loi du 30 juin 1993 sur la Caisse de pension bernoise (LCPB) [Abrogée par L du 18. 5. 2014 sur
+les caisses de pension cantonales (LCPC); RSB 153.41]:
 2. Loi du 20 janvier 1993 sur le statut du corps enseignant (LSE) [RSB 430.250]:
 Art. 57
 Abrogation d’un acte législatif
@@ -781,10 +782,13 @@ Au nom du Grand Conseil,
 le président: Dätwyler
 le vice-chancelier: Krähenbühl
 ACE no 1357 du 27 avril 2005:
-1. la loi du 14 décembre 2004 sur la Caisse d’assurance du corps enseignant bernois entre en
+1. la loi du 14 décembre 2004 sur la Caisse d'assurance du corps enseignant bernois entre en
 vigueur le 1er juin 2005, sous réserve du chiffre 2.
-2. L’article 56, chiffre 1 entre en vigueur le 1er janvier 2007.
+2. L'article 56, chiffre 1 entre en vigueur le 1er janvier 2007.
 Appendice
 14.12.2004 L
 
 ROB 05–29; en vigueur dès le 1. 6. 2005
+Modification
+21.3.2012 L
+ROB 12–61 (II.); L sur l'école obligatoire (LEO); en vigueur dès le 1. 8. 2013
