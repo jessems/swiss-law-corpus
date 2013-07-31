@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.700"
 title: "Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.700/versions/1503/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/150.700/versions/1745/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Information der Öffentlichkeit, den Datenschutz und das Arc
 
 (IDAG)
 
-Vom 24.10.2006 (Stand 01.01.2013)
+Vom 24.10.2006 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -361,17 +361,7 @@ ist unabhängig von einer Interessenabwägung ausgeschlossen.
 
 <sup>2</sup> Die beauftragte Person für Öffentlichkeit und Datenschutz sowie allfällige von ihr zur Aufgabenerfüllung beigezogene Dritte unterliegen für Tatsachen, von denen sie anlässlich ihrer Tätigkeit Kenntnis erhalten, dem Amtsgeheimnis.
 
-###### § 34 Haushaltsführung
-
-<sup>1</sup> Die Steuerung und Haushaltsführung der beauftragten Person für Öffentlichkeit und Datenschutz richtet sich nach den Vorschriften des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005[^3].
-
-<sup>2</sup> Die beauftragte Person für Öffentlichkeit und Datenschutz erstellt für die in diesem Gesetz festgelegten Aufgaben den Aufgaben- und Finanzplan, den Entwurf des Budgets und den Jahresbericht.
-
-<sup>3</sup> Die beauftragte Person für Öffentlichkeit und Datenschutz übermittelt dem Regierungsrat ihren Aufgaben- und Finanzplan, den Entwurf ihres Budgets und ihren Jahresbericht.
-
-<sup>4</sup> Der Regierungsrat leitet diese unverändert dem Grossen Rat weiter; er kann Bemerkungen und abweichende Anträge formulieren.
-
-<sup>5</sup> Im Aufgabenbereich der beauftragten Person darf die Wirkungssteuerung beziehungsweise die Leistungssteuerung die Unabhängigkeit nicht beeinträchtigen.
+###### § 34 \* …
 
 ## 4.2. Verfahren
 
@@ -397,7 +387,7 @@ ist unabhängig von einer Interessenabwägung ausgeschlossen.
 
 ###### § 39 Verfahrensgrundsatz; Rechtsschutz
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, richten sich das Verfahren und der Rechtsschutz nach dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^4].
+<sup>1</sup> Soweit dieses Gesetz nichts anderes bestimmt, richten sich das Verfahren und der Rechtsschutz nach dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^3].
 
 <sup>2</sup> Gegen letztinstanzliche Verfügungen und Entscheide der Verwaltungsbehörden kann Beschwerde beim Verwaltungsgericht erhoben werden.
 
@@ -414,11 +404,11 @@ ist unabhängig von einer Interessenabwägung ausgeschlossen.
 - a) aufwendigen Verfahren, wie bei komplizierten Verhältnissen oder bei umfangreichen Anonymisierungen von Dokumenten,
 - b) der Erstellung von Kopien für Gesuchstellende.
 
-<sup>3</sup> Die Höhe der Gebühr richtet sich nach dem Dekret über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^5]; der Regierungsrat regelt die Einzelheiten durch Verordnung. Die Gemeinden regeln Gebührenpflicht und -höhe selbst.
+<sup>3</sup> Die Höhe der Gebühr richtet sich nach dem Dekret über die durch den Staat zu beziehenden Gebühren vom 23. November 1977[^4]; der Regierungsrat regelt die Einzelheiten durch Verordnung. Die Gemeinden regeln Gebührenpflicht und -höhe selbst.
 
 <sup>4</sup> Im Schlichtungsverfahren vor der beauftragten Person für Öffentlichkeit und Datenschutz werden keine Verfahrenskosten erhoben und keine Parteikosten ersetzt.
 
-<sup>5</sup> Im Übrigen gelten die Kostenbestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^6]. \*
+<sup>5</sup> Im Übrigen gelten die Kostenbestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968[^5]. \*
 
 ## 4.3. Strafbestimmungen
 
@@ -430,7 +420,7 @@ ist unabhängig von einer Interessenabwägung ausgeschlossen.
 
 <sup>3</sup> Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung.
 
-<sup>4</sup> Im Übrigen gelten die Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^7].
+<sup>4</sup> Im Übrigen gelten die Bestimmungen des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937[^6].
 
 ###### § 42 Strafverfahren
 
@@ -512,7 +502,7 @@ Schmid
 
 *Ablauf der Referendumsfrist: 26. Februar 2007*
 
-*Inkrafttreten: 1. Juli 2008*[^8]
+*Inkrafttreten: 1. Juli 2008*[^7]
 
 2008 S. 47
 
@@ -528,6 +518,7 @@ Schmid
 | 06.12.2011 | 01.01.2013 | § 2 Abs. 2 | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 2 Abs. 2<sup>bis</sup> | eingefügt | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 39 Abs. 3 | geändert | 2012/5-02 |
+| 05.06.2012 | 01.08.2013 | § 34 | aufgehoben | 2013/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -536,6 +527,7 @@ Schmid
 | Erlass | 24.10.2006 | 01.07.2008 | Erstfassung | 2008 S. 47 |
 | § 2 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 2 Abs. 2<sup>bis</sup> | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
+| § 34 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 | § 39 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 40 Abs. 5 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
 | § 42 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-03 |
@@ -544,9 +536,8 @@ Schmid
 
 [^1]: SR 235.1
 [^2]: SAR 165.100
-[^3]: SAR 612.100
-[^4]: Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtfpflegegesetz, VRPG) vom 4. Dezember 2007, SAR 271.200
-[^5]: SAR 661.110
-[^6]: Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, SAR 271.200
-[^7]: SR 311.0
-[^8]: RRB vom 26. September 2007
+[^3]: Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, SAR 271.200
+[^4]: SAR 661.110
+[^5]: Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007, SAR 271.200
+[^6]: SR 311.0
+[^7]: RRB vom 26. September 2007
