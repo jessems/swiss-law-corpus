@@ -3,522 +3,380 @@ jurisdiction: "SZ"
 number: "145.112"
 title: "Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsfachschulen"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/82156/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/82159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16669"
 format: "pdf"
 ---
 
 145.112
-Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen 1
-(Vom 4. Juli 2000)
+Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und
+Berufsfachschulen 1
+(Vom 25. September 2012)
 
 Der Regierungsrat des Kantons Schwyz,
-gestützt auf §§ 21 Buchstabe h, 23 Abs. 3, 32 Abs. 2 Buchstabe d, 33, 44, 51
-Abs. 2, 55, 60 Buchstabe a und 67 Abs. 3 der Personal- und Besoldungsverordnung vom 26. Juni 19912 sowie auf § 22 Abs. 2 der Verordnung über die
-Berufsbildung und Berufsberatung vom 19. Mai 1983,3
+gestützt auf §§ 21h, 23 Abs. 3, 32 Abs. 2 Bst. d, 40, 44 und 67 Abs. 3 der
+Personal- und Besoldungsverordnung vom 26. Juni 1991 2 sowie auf § 46 Abs. 3
+der Verordnung über die Berufsbildung, Berufsberatung und Weiterbildung vom
+17. Mai 2006 3 und § 25 Abs. 2 der Verordnung über die Mittelschulen vom
+20. Mai 2009 4,
 
 beschliesst:
 I. Allgemeine Bestimmungen
 §1
 
-Persönlicher Geltungsbereich
+Geltungsbereich
 
-Dieses Reglement gilt für Lehrpersonen, die an den kantonalen Mittelschulen,
-an den Berufsschulen und an der Landwirtschaftlichen Schule Unterricht erteilen.
+1
+Dieses Reglement gilt für alle Lehrpersonen, die an den kantonalen Mittel- und
+Berufsfachschulen Unterricht erteilen.
+2
+Das Arbeitsverhältnis und die Besoldung der Lehrpersonen richten sich grundsätzlich nach der Personal- und Besoldungsverordnung und den entsprechenden
+Ausführungserlassen.
+3
+In Abweichung davon enthält dieses Reglement Bestimmungen über die spezielle Beschaffenheit des Arbeitsverhältnisses der Lehrpersonen.
+
 §2
 
-Sachlicher Geltungsbereich
+Sprachliche Gleichbehandlung
 
-Das Arbeitsverhältnis und die Besoldung der Lehrpersonen richten sich grundsätzlich nach der Personal- und Besoldungsverordnung sowie nach der Vollzugsverordnung zur Personal- und Besoldungsverordnung.
-2
-In Abweichung davon enthält dieses Reglement Bestimmungen über die spezielle Beschaffenheit des Arbeitsverhältnisses, über die wöchentliche Normalarbeitszeit und über die Ferien.
-1
-
-§3
-
-Gleichstellung
-
-Begriffe wie Lehrer, Stellvertreter oder Rektor beziehen sich in gleicher Weise
-auf Männer und Frauen.
-
+In dieser Verordnung enthaltene Personenbezeichnungen beziehen sich auf
+beide Geschlechter.
 II. Arbeitsverhältnisse
-§44
+§3
 
 Stellenplan
 
-In Bezug auf den Stellenplan gelten die Bestimmungen der Personal- und Besoldungsverordnung und der Vollzugsverordnung über die Personal- und Besoldungsverordnung.
-SRSZ 1.2.2008
-
-1
-
-145.112
-§55
+Für den Stellenplan gelten die Bestimmungen der Personal- und Besoldungsverordnung und der entsprechenden Ausführungserlasse.
+§4
 
 Anstellungsbehörde
 
+Die Zuständigkeit der Anstellung richtet sich:
+a) in den Berufsfachschulen nach der Verordnung über die Berufsbildung,
+Berufsberatung und Weiterbildung;
+b) in den Mittelschulen nach der Verordnung über die Mittelschulen.
+
 1
-In den Berufsfachschulen richtet sich die Zuständigkeit zur Anstellung nach
-der Verordnung über Berufsbildung, Berufsberatung und Weiterbildung.6
-2
-In den Mittelschulen stellt der Regierungsrat den Rektor an. Die übrigen Mitglieder der Schulleitung bestimmt der Regierungsrat auf Vorschlag des Rektors.
-Der Rektor stellt die Lehrpersonen und die übrigen Mitarbeitenden im Rahmen
-der kantonalen Vorschriften an.
 
-§6
+SRSZ 1.2.2014
 
-Stellvertreter
+1
 
-Stellvertreter übernehmen aushilfsweise das Unterrichtspensum von beurlaubten
-Lehrpersonen und werden von der Schulleitung befristet angestellt.
-§7
+§5
 
 Probeverhältnis
 
-Es gibt keine Probezeit.
-§8
+Das erste Semester des unbefristeten Arbeitsverhältnisses gilt als Probezeit.
+Bei Eintritt während eines Semesters legt die Anstellungsbehörde die Probezeit
+fest.
+3
+Während der Probezeit beträgt die Kündigungsfrist beidseitig zwei Monate auf
+das Ende des Semesters.
+1
+2
+
+§6
 
 Kündigung
 
-1
-Das unbefristete Arbeitsverhältnis kann seitens der Lehrpersonen und der
-Anstellungsbehörde mit einer Kündigungsfrist von drei Monaten auf das Ende
-des jeweiligen Semesters schriftlich gekündigt werden.
+Die Anstellungsbehörde und die Lehrperson können das unbefristete Arbeitsverhältnis mit einer Kündigungsfrist von drei Monaten auf das Ende des jeweiligen Semesters schriftlich kündigen.
 2
 Das befristete Arbeitsverhältnis endigt ohne Kündigung durch Ablauf der Vertragsdauer.
+1
 
-§9
+§7
 
 Pensionierung
 
-Das unbefristete Arbeitsverhältnis von Lehrpersonen endet ohne Kündigung am
-letzten Tag des jeweiligen Semesters nach Erreichen der Altersgrenze.
+Das unbefristete Arbeitsverhältnis endigt ohne Kündigung am letzten Tag des
+jeweiligen Semesters, in welchem die Lehrperson die Altersgrenze erreicht.
+
 III. Beruflicher Auftrag, Pflichten und Rechte
-§ 10
+§8
 
 Beruflicher Auftrag
 
 Die Lehrpersonen erfüllen im Regelfall einen dreiteiligen beruflichen Auftrag:
 a) Unterricht, einschliesslich Vor- und Nachbereiten des Unterrichts, Beratung
-und Betreuung einzelner Schülerinnen und Schüler sowie Zusammenarbeit
-mit allen an der Ausbildung Beteiligten;
+und Betreuung einzelner Schüler sowie Zusammenarbeit mit allen an der
+Ausbildung Beteiligten;
 b) Mitarbeit in der Schule, einschliesslich Mitbeteiligung an Schulaktivitäten,
 in Fach- und Arbeitsgruppen sowie an der Schulentwicklung;
 c) Erhaltung und Förderung der eigenen, berufsbezogenen Kompetenzen, einschliesslich Fort- und Weiterbildung.
-§ 11
+§9
 
 Reduzierter beruflicher Auftrag
 
+1
 Lehrpersonen, die ein Pensum von weniger als neun Lektionen pro Woche
 unterrichten oder die ausschliesslich Weiterbildungskurse für die Bevölkerung
-1
+erteilen, erfüllen einen reduzierten beruflichen Auftrag. Sie sind von der Mitarbeit in der Schule nach § 8 Bst. b dispensiert.
+2
+Der reduzierte berufliche Auftrag wird bei der Lohneinweisung berücksichtigt.
+3
+Unterrichtet eine Lehrperson an mehreren Schulen im Kanton, kann das Pensum zusammengezählt werden. Die Rektoren bestimmen nach Absprache, wo
+der Hauptteil der Mitarbeit in der Schule gemäss § 8 Bst. b zu erbringen ist.
 
 2
 
 145.112
-erteilen, erfüllen einen reduzierten beruflichen Auftrag. Sie sind von der Mitarbeit in der Schule nach § 10 Bst. b dispensiert.
-2
-Der reduzierte berufliche Auftrag wird bei der Lohneinweisung berücksichtigt.
-3
-Unterrichtet eine Lehrperson an mehreren Schulen im Kanton, kann das Pensum zusammengezählt werden. Die Rektoren regeln, wo der Hauptteil der Mitarbeit in der Schule gemäss § 10 Bst. b zu erbringen ist.
-§ 12
+§ 10
 
 Unterrichtsverpflichtung
 
 Das Vollpensum der Unterrichtsverpflichtung an Mittelschulen beträgt:
-a) 23 Lektionen pro Woche im Regelfall;
-b) 25 Lektionen pro Woche für Lehrer für Bildnerisches Gestalten, Lehrer für
-Technisches Gestalten, Turnlehrer sowie Musiklehrer mit wenigstens acht
-Klassenlektionen;
-c) 27 Lektionen pro Woche für Fachlehrer von Schreibfächern und Bürotechnik;
-d) 29 Lektionen pro Woche für Instrumentallehrer.
+a)
+23 Lektionen pro Woche im Regelfall;
+b)
+25 Lektionen pro Woche für Lehrpersonen in den Fächern Bildnerisches
+Gestalten, Sport, Musik;
+c)
+29 Lektionen pro Woche für Instrumentallehrpersonen.
 2
-Das Vollpensum der Unterrichtsverpflichtung an Berufsschulen beträgt:
-a) 25 Lektionen pro Woche an kaufmännischen Berufsschulen;
-b) 26 Lektionen pro Woche an gewerblichen Berufsschulen.
+Das Vollpensum der Unterrichtsverpflichtung an Berufsfachschulen beträgt für
+alle Lehrpersonen 25 Lektionen pro Woche.
 3
 Eine Lektion dauert in der Regel 45 Minuten.
+4
+Das Bildungsdepartement regelt die Handhabung von ausfallenden Lektionen
+während der Unterrichtswochen in einer Weisung.
 1
 
-§ 13
-
-Einsatz an mehreren Schulen
-
-In besonderen Fällen kann der Regierungsrat Lehrpersonen zum Einsatz in mehreren Schulen im Kanton verpflichten.
-§ 14
+§ 11
 
 Prüfungen
 
-1
-Die Mitwirkung bei Aufnahme- und Abschlussprüfungen zählt zur Unterrichtsverpflichtung gemäss § 12 und wird nicht speziell entschädigt.
+Die Mitwirkung bei Aufnahme- und Abschlussprüfungen zählt zur Unterrichtsverpflichtung gemäss § 10 und wird nicht speziell entschädigt.
 2
 Ausnahmen regelt der Regierungsrat.
-
-§ 15
-
-Rektoren und Prorektoren
-
-Rektoren und Prorektoren erfüllen grundsätzlich eine Unterrichtsverpflichtung.
-Der Regierungsrat setzt nach der Bedeutung und Beanspruchung durch ihre
-Führungsaufgabe die wöchentliche Unterrichtsverpflichtung fest.
 1
-2
 
-§ 16
+§ 12
+
+Schulleitung
+
+Lehrpersonen, die Schulleitungsaufgaben übernehmen, welche weniger als 50
+Prozent betragen, werden für diese Führungstätigkeit um eine Lohnklasse höher
+eingereiht als für die Lehrtätigkeit.
+§ 13
 
 Altersentlastung
 
-Die Unterrichtsverpflichtung für Lehrpersonen an Mittel- und Berufsschulen gemäss § 12 wird ab erfülltem 60. Altersjahr im Sinne einer Entlastung um drei
-Lektionen pro Woche reduziert.
-SRSZ 1.2.2008
-
+Die wöchentliche Unterrichtsverpflichtung für Lehrpersonen an Mittel- und
+Berufsfachschulen wird im Sinne einer Entlastung reduziert:
+a)
+um eine Lektion ab dem 58. Altersjahr;
+b)
+um zwei Lektionen ab dem 60. Altersjahr;
+c)
+um drei Lektionen ab dem 62. Altersjahr.
+2
+Für Lehrpersonen, die im Teilpensum unterrichten, wird die Unterrichtsverpflichtung anteilmässig reduziert.
 3
+Der Entlastungsanspruch entsteht mit Beginn des Schuljahres, in welchem die
+jeweilige Altersgrenze erreicht wird.
+1
 
-145.112
-§ 17
-
-Ausnahme
-
-Die Lehrpersonen an der Landwirtschaftlichen Schule leisten die gleiche wöchentliche Normalarbeitszeit und haben den gleichen Ferienanspruch wie die
-Mitarbeiter der Verwaltung.
-§ 18
+§ 14
 
 Zusätzliche Unterrichtsverpflichtung
 
 1
-Ausnahmsweise darf der Rektor denjenigen Lehrpersonen, die ein Pensum von
-100 Prozent unterrichten, eine zusätzliche Unterrichtsverpflichtung übertragen.
-Als zusätzliche Unterrichtsverpflichtung gelten Lektionen, die während mindestens einem Semester über die vertraglich abgemachte Unterrichtsverpflichtung hinaus erteilt werden.
+Ausnahmsweise kann der Rektor der Lehrperson, die ein Vollpensum unterrichtet, eine zusätzliche Unterrichtsverpflichtung übertragen.
 2
+Als zusätzliche Unterrichtsverpflichtung gelten Lektionen, die während mindestens einem Semester über die vertraglich abgemachte Unterrichtsverpflichtung
+hinaus erteilt werden.
+3
 Eine zusätzliche Unterrichtsverpflichtung ist grundsätzlich in einem folgenden
 Semester oder Schuljahr zu kompensieren. Ist eine Kompensation ausgeschlossen, erfolgt eine Entschädigung im Verhältnis zum Vollpensum.
 
-§ 19
+SRSZ 1.2.2014
+
+3
+
+§ 15
 
 Einzellektionen
 
+1
 Lehrpersonen können vom Rektor verpflichtet werden, vorübergehend eine
 Stellvertretung zu übernehmen und Einzellektionen zu erteilen.
 2
 Über die ordentliche Unterrichtsverpflichtung hinausgehende, effektiv erteilte
 Einzellektionen werden zu je 1/40 der anteilmässigen Besoldung für eine Jahreslektion entschädigt.
-1
 
-§ 20
+§ 16
 
-Entschädigung für besondere Funktionen oder Aufgaben
+Entschädigung für besondere Funktionen und Aufgaben
 
-1
-Der Regierungsrat setzt die Entlastung für besondere Funktionen fest. Zudem
-legt er die Pensenpauschalen an den einzelnen Schulen fest. Die Verantwortung
-für die Verwendung der Pensenpauschalen sowie die Rechenschaftspflicht darüber liegt bei den Rektoren.
+Lehrpersonen, die ausserhalb ihres beruflichen Auftrages gemäss § 8 eine
+Kommissionstätigkeit im Auftrag der Schule oder des Kantons wahrnehmen,
+werden nach der Verordnung über die Entschädigung der nebenamtlichen Richtern, Erziehungsräte und ausserparlamentarischen Kommissionsmitgliedern vom
+29. Oktober 1997 5 entschädigt.
 2
-Lehrpersonen, die neben ihrem beruflichen Auftrag gemäss § 10 zusätzliche
-besondere Aufgaben im Dienst der Schule übernehmen, werden dafür je nach
-Art der Aufgabe entweder durch eine Reduktion ihrer wöchentlichen Unterrichtsverpflichtung entlastet oder nach dem in der Personal- und Besoldungsverordnung vorgesehenen Überstundenansatz entschädigt.
+Der Regierungsrat erlässt Richtlinien über die Entschädigung und die Festsetzung von Entlastungen für Lehrpersonen, die neben ihrem beruflichen Auftrag
+gemäss § 8 zusätzliche besondere Funktionen oder Aufgaben im Dienst der
+Schule übernehmen.
+1
 
-§ 21
+§ 17
 
 Arbeitsfreie Tage
 
-Arbeitsfrei sind die vom Kanton festgesetzten öffentlichen Ruhetage.
-§ 22
+Es gelten die vom Kanton festgesetzten arbeitsfreien Tage.
+§ 18
 
 Ferien
 
-Der Ferienanspruch richtet sich nach den Schulferien.
-4
+Die Ferien richten sich nach den Schulferien.
+Die Lehrpersonen können während eines Teils der Schulferien zur Weiterbildung oder zur Teilnahme an Schulkonferenzen verpflichtet werden.
 
-145.112
-§ 22a 7
+1
+2
+
+§ 19
 
 Mutterschaftsurlaub
 
 Mutterschaftsurlaub, der in die Schulferien fällt, kann nicht zusätzlich bezogen
 werden.
+§ 20
+
+Langzeitweiterbildung
+
+Eine besoldete Langzeitweiterbildung kann bewilligt werden, wenn eine Lehrperson seit mindestens zehn Jahren ununterbrochen an einer der kantonalen
+Mittel- oder Berufsfachschulen mit einem durchschnittlichen Pensum von mindestens 50% unterrichtet hat und höchstens 58 Jahre alt ist.
+2
+Der Vorsteher des Bildungsdepartements entscheidet über die besoldete Langzeitweiterbildung. Es besteht kein Anspruch auf Langzeitweiterbildung.
+3
+Der Regierungsrat erlässt Richtlinien über die Langzeitweiterbildung.
+1
+
+4
+
+145.112
 IV. Besoldung
-§ 23
+§ 21
 
 Einreihung und Besoldung
 
-Die Lehrpersonen werden nach Massgabe der Richtpositionen im Anhang
-dieses Reglementes eingereiht und anteilmässig zum Vollpensum besoldet.
-2
-Anwärter auf eine Stelle als Lehrpersonen an Berufsschulen, die noch eine
-Ausbildung absolvieren müssen, können während der Ausbildung reduziert besoldet werden.
-1
+Die Lehrpersonen werden nach Massgabe der Richtpositionen im Anhang dieses
+Reglements eingereiht und anteilmässig zum Vollpensum besoldet.
+§ 22
 
-§ 24
-
-Lehrpersonen mit befristetem Arbeitsverhältnis und Stellvertreter
+Befristetes Arbeitsverhältnis und Stellvertretungen
 
 Der Jahreslohn bei Lehrpersonen mit befristetem Arbeitsverhältnis wird in zwölf
 gleichen Teilbeträgen ausbezahlt.
 2
-Die Lehrpersonen mit befristetem Arbeitsverhältnis an der Landwirtschaftlichen Schule werden pro erteilte Lektion mit 1/1040 des Jahreslohnes der entsprechenden Lohnklasse besoldet.
-3
-Die Stellvertreter werden im Umfang der effektiv erteilten Einzellektionen zu je
-1/40 der anteilmässigen Besoldung für eine Jahreslektion besoldet.
+Die Stellvertretungen werden im Umfang der effektiv erteilten Einzellektionen
+zu je 1/40 der anteilmässigen Besoldung für eine Jahreslektion besoldet.
+1
+
+§ 23
+
+Dienstaltersgeschenk
+
+Das Dienstaltersgeschenk kann nicht in Form eines besoldeten Urlaubs bezogen
+werden.
+V. Übergangs- und Schlussbestimmungen
+§ 24
+
+Übergangsbestimmung
+
+Für Lehrpersonen, die eine Altersentlastung nach bisherigem Reglement erhalten, gilt diese Regelung weiter.
+2
+Lehrpersonen, die innerhalb der ersten zwei Jahre seit Inkrafttreten des neuen
+Reglements eine Altersentlastung nach bisherigem Reglement erhalten würden,
+können wählen, nach welcher Regelung die Altersentlastung gewährt wird.
 1
 
 § 25
 
-Dienstaltersgeschenk
-
-Das Dienstaltersgeschenk kann ganz oder teilweise in einen besoldeten Urlaub
-umgewandelt werden. Ein entsprechendes Gesuch ist dem Rektor einzureichen.
-§ 26 8
-V. Übergangs- und Schlussbestimmungen
-§ 27
-
 Aufhebung bisherigen Rechts
 
-Mit Inkrafttreten dieses Reglementes wird das Personal- und Besoldungsreglement für die Lehrkräfte an Mittel- und Berufsschulen vom 7. Juli 19929 aufgehoben.
-§ 28
+Mit Inkrafttreten dieses Reglements wird das Personal- und Besoldungsreglement für die Lehrpersonen an Mittel- und Berufsschulen vom 4. Juli 2000 6
+aufgehoben.
+§ 26
 1
 2
 
 Inkrafttreten, Veröffentlichung
 
-Dieses Reglement tritt am 1. August 2000 in Kraft.10
+Dieses Reglement tritt am 1. August 2013 in Kraft. 7
 Es wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-SRSZ 1.2.2008
+SRSZ 1.2.2014
 
 5
 
-145.112
-Anhang: Umschreibung der Richtpositionen
-A. Richtpositionen der Lehrpersonen mit vollem beruflichem Auftrag gemäss
-§ 10 an Mittelschulen
+Anhang: Richtpositionen der Lehrpersonen an Mittel- und Berufsfachschulen
+Tiefere Einreihung in den Lohnklassen
+Für alle Richtpositionen gilt:
+−
+Fehlt der verlangte (Fach)Ausbildungsabschluss oder die didaktische
+Ausbildung, erfolgt die Einreihung eine Lohnklasse tiefer.
+−
+Fehlen beide Voraussetzungen, erfolgt die Einreihung um zwei Lohnklassen tiefer.
+−
+Die fehlende Ausbildung muss innert nützlicher Frist nachgeholt werden.
+A. Lehrpersonen mit vollem beruflichem Auftrag gemäss § 8
 Lohnklasse 22
 −
-
 −
 
-−
-−
-
-Lehrer mit einem Gymnasial- oder Handelslehrerdiplom, einem EDK-anerkannten
-Lehrdiplom für Maturitätsschulen oder einer abgeschlossener Hochschulausbildung (Doktorat, Lizentiat, Diplom, abgeschlossene Fachhochschulausbildung) in
-Verbindung mit einer pädagogischen Zusatzausbildung für die Sekundarstufe II,
-Lehrer für Musik, Bildnerisches Gestalten und Technisches Gestalten mit abgeschlossener Tertiärausbildung (Hochschule oder vergleichbares Ausbildungsinstitut) in Verbindung mit einer pädagogischen Zusatzausbildung für die Sekundarstufe II,
-Seminarlehrer mit mehreren anerkannten Lehrdiplomen (z.B. Diplom für die
-Primarstufe und die Sekundarstufe I) und langjähriger Lehrtätigkeit in der Lehrerbildung,
-Lehrer für Turnen (Turnlehrer II) mit der Qualifikation zur Erteilung eines zusätzlichen Faches an der Mittelschule.
+Lehrpersonen an Mittelschulen mit einem Masterabschluss einer Universität oder einer Fachhochschule und einer didaktischen Ausbildung,
+die zum Unterricht an der Mittelschule befähigt
+Lehrpersonen an Berufsfachschulen mit einem Masterabschluss einer
+Universität oder einer Fachhochschule und einer didaktischen Ausbildung, die zum Unterricht an der Berufsmittelschule befähigt
 
 Lohnklasse 21
 −
 −
-−
 
-Lehrer, die nicht sämtliche Ausbildungsbedingungen für die Lohnklasse 22 erfüllen,
-Lehrer für Turnen (Turnlehrer II) ohne die Qualifikation zur Erteilung eines zusätzlichen Faches an der Mittelschule,
-Lehrer mit abgeschlossener Ausbildung für die Sekundarstufe I und längerer
-Berufserfahrung (Richtmass: 10 Jahre).
+Lehrpersonen an Mittel- oder Berufsfachschulen mit einem Bachelorabschluss einer Universität oder einer Fachhochschule und einer didaktischen Ausbildung
+Lehrpersonen an Berufsfachschulen mit einem eidg. Diplom als Berufsschullehrperson (1800 Lernstunden)
 
 Lohnklasse 20
 −
-−
-−
 
-Lehrer für Maschinenschreiben, Bürotechnik und dergleichen mit entsprechender
-Ausbildung,
-Lehrer, die vor einem in Lohnklasse 22 definierten Ausbildungsabschluss stehen
-(Richtmass: 1 Jahr),
-Primarlehrer mit anerkanntem Lehrdiplom und längerer Berufserfahrung (Richtmass: 10 Jahre).
+Lehrpersonen an Berufsfachschulen mit einem Abschluss einer Höheren Fachschule oder einer abgeschlossenen Berufs- bzw. Meisterprüfung und einer didaktischen Ausbildung
 
 Lohnklasse 19
 −
 
-Primarlehrer mit anerkanntem Lehrdiplom.
-
-Lohnklasse 18 - 17
-−
-
-Alle anderen Lehrer, nach Stand ihrer Ausbildung und Berufserfahrung.
-
-B. Richtpositionen der Lehrpersonen mit reduziertem beruflichen Auftrag gemäss § 11 und der Stellvertreter an Mittelschulen
-Die Richtpositionen sind grundsätzlich eine Lohnklasse tiefer als die in Punkt A.
-definierten Richtpositionen.
-6
-
-145.112
-C. Richtpositionen der Lehrpersonen mit vollem beruflichen Auftrag gemäss
-§ 10 an Berufsschulen
-
-Kaufmännische Berufsschulen
-Lohnklasse 21
-−
-−
-−
-−
-
-Lehrer mit abgeschlossener Hochschulausbildung (z.B. Sprachlehrer, Handelslehrer, Informatiker) oder gleichwertiger Ausbildung gemäss eidgenössischer Verordnung über die Berufsbildung (BBV),
-Lehrer mit abgeschlossener Fachhochschulausbildung und pädagogischer Ausbildung (Nachdiplomstudium),
-Turnlehrer II mit der Qualifikation zur Erteilung eines zusätzlichen Faches an der
-Berufsschule,
-Sekundarlehrer mit anerkannter Zusatzausbildung für die Sekundarstufe II (Nachdiplomstudium).
-
-Lohnklasse 20 11
-–
-
-–
-–
-–
-–
-–
-
-Lehrer ohne die erforderliche Hochschulausbildung und ohne gleichwertige Ausbildung gemäss eidgenössischer Verordnung über die Berufsbildung (BBV), jedoch
-mit anerkannter pädagogischer und fachlicher Ausbildung,
-Turnlehrer II ohne die Qualifikation zur Erteilung eines zusätzlichen Faches an
-der Berufsschule,
-Turnlehrer I sowie Turnlehrer mit Abschluss Fachhochschule oder Turn- und
-Sportschule Magglingen
-Lehrpersonen mit abgeschlossener Ausbildung für die Sekundarstufe I,
-Berufsleute mit Diplom einer höheren Fachprüfung und mehrjähriger Berufserfahrung sowie anerkannter pädagogischer Ausbildung.
-Lehrpersonen mit abgeschlossener Fachausbildung während der berufsbegleitenden berufspädagogischen Ausbildung
-
-Lohnklasse 19
-−
-−
-
-Berufsleute ohne Diplom einer höheren Fachprüfung, jedoch mit anerkannter
-pädagogischer und fachlicher Ausbildung,
-Primarlehrer mit anerkanntem Lehrdiplom.
-
-Lohnklasse 18 - 17
-−
-
-Alle anderen Lehrer, welche die Ausbildungsbedingungen für die Lohnklassen 21
-bis 19 nicht erfüllen, nach Stand ihrer Ausbildung und Berufserfahrung.
-
-Gewerbliche Berufsschulen
-Lohnklasse 21
-−
-−
-−
-
-Lehrer mit Abschluss eines Ausbildungsganges am Schweizerischen Institut für
-Berufspädagogik (SIBP-Diplom) oder gleichwertiger Ausbildung gemäss eidgenössischer Verordnung über die Berufsbildung (BBV),
-Lehrer mit abgeschlossener Hochschul- oder Fachhochschulausbildung und
-anerkannter pädagogischer Ausbildung,
-Turnlehrer II mit der Qualifikation zur Erteilung eines zusätzlichen Faches an der
-Berufsschule.
-
-SRSZ 1.2.2008
-
-7
-
-145.112
-Lohnklasse 20 12
-–
-
-–
-–
-–
-–
-–
-
-Lehrer ohne SIBP-Diplom und ohne gleichwertige Ausbildung gemäss Art. 30 der
-Verordnung über Berufsbildung (BBV), jedoch mit anerkannter pädagogischer und
-fachlicher Ausbildung,
-Berufsleute mit Diplom einer höheren Fachprüfung und mehrjähriger Berufserfahrung sowie anerkannter pädagogischer Ausbildung,
-Turnlehrer II ohne die Qualifikation zur Erteilung weiterer Fächer an der Berufsschule,
-Turnlehrer I sowie Turnlehrer mit Abschluss Fachhochschule oder Turn- und
-Sportschule Magglingen,
-Lehrpersonen mit abgeschlossener Ausbildung für die Sekundarstufe I,
-Lehrpersonen mit abgeschlossener Fachausbildung während der berufsbegleitenden berufspädagogischen Ausbildung (SIBP, IleB).
-
-Lohnklasse 19
-−
-
-Berufsleute ohne Diplom einer höheren Fachprüfung jedoch mit anerkannter
-pädagogischer und fachlicher Ausbildung.
-
-Lohnklasse 18 - 17
-−
-
-Alle anderen Lehrer, welche die Ausbildungsbedingungen für die Lohnklassen 21
-bis 19 nicht erfüllen, nach Stand ihrer Ausbildung und Berufserfahrung.
-
-Landwirtschaftliche Schule
-Lohnklasse 21
-−
-
-Lehrer mit abgeschlossener Hochschulausbildung und der erforderlichen Lehrbefähigung.
-
-Lohnklasse 20
-−
-−
-−
-
-Lehrer mit Fachhochschulabschluss,
-Lehrpersonen mit abgeschlossener Ausbildung für die Sekundarstufe I,
-Turnlehrer II.
-
-Lohnklasse 19 13
-–
-–
-–
-–
-–
-
-Reallehrer,
-Handarbeitslehrerinnen und Hauswirtschaftslehrerinnen,
-Berufsleute mit Meisterdiplom und mehrjähriger Berufserfahrung,
-Berufsleute mit langjähriger, selbstständiger Berufstätigkeit und Unterrichtserfahrung,
-Turnlehrer I sowie Turnlehrer mit Abschluss Fachhochschule oder Turn- und
-Sportschule Magglingen.
+Lehrpersonen an Berufsfachschulen mit einem Berufsabschluss und
+einer didaktischen Ausbildung
 
 Lohnklasse 18
 −
-8
 
-Alle anderen Lehrer.
+6
+
+Lehrpersonen an Berufsfachschulen mit einem Berufsabschluss ohne
+didaktische Ausbildung
 
 145.112
-D. Richtpositionen der Lehrpersonen mit reduziertem beruflichen Auftrag gemäss § 11 und der Stellvertreter an Berufsschulen
-
-Kaufmännische, Gewerbliche und Landwirtschaftliche Berufsschulen
-Lohnklassen 20 - 16
-Die Richtpositionen sind grundsätzlich eine Lohnklasse tiefer als die unter Punkt C.
-definierten Richtpositionen.
-
-Lohnklasse 15
-−
-
-Lehrer für den Praxisunterricht an der Landwirtschaftlichen Schule.
-
+B. Lehrpersonen mit reduziertem beruflichem Auftrag gemäss § 9 sowie Stellvertretungen an Mittel- und Berufsfachschulen
+Die Richtpositionen sind eine Lohnklasse tiefer als die in Punkt A definierten
+Richtpositionen.
 1
-GS 19-624 mit Änderungen vom 22. Januar 2002 (GS 20-197), vom 14. Dezember 2004 (GS
-20-606), vom 7. November 2006 (GS 21-94a) und vom 4. Dezember 2007 (VVzPBV, GS 21155b).
-2
+
+GS 23-54.
 SRSZ 145.110.
 3
 SRSZ 622.110.
 4
-Fassung vom 4. Dezember 2007; Abs. 2 aufgehoben.
+SRSZ 623.110.
 5
-Fassung vom 4. Dezember 2007; Abs. 2 neu.
+SRSZ 140.520.
 6
-SRSZ 622.110.
+GS 19-624.
 7
-Neu eingefügt am 7. November 2006.
-8
-Aufgehoben am 14. Dezember 2004.
-9
-GS 18-249.
-10
-Änderungen vom 22. Januar 2002 sind am 1. August 2001 (Abl 2002 212), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 7. November 2006 am 1. Januar 2007 (Abl
-2006 1995) und vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2387) in Kraft getreten.
-11
-Fassung vom 22. Januar 2002.
-12
-Fassung vom 22. Januar 2002.
-13
-Fassung vom 22. Januar 2002.
+Abl 2012 2534.
+2
 
-SRSZ 1.2.2008
+SRSZ 1.2.2014
 
-9
+7
