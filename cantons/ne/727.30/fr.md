@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "727.30"
 title: "Arrêté temporaire portant sur la mise à disposition d'une aire de transit aux gens du voyage"
 lang: "fr"
-version: "2013-03-25"
-source: "https://www.lexfind.ch/tolv/64443/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64445/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12352"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Arrêté
 temporaire portant sur la mise à disposition d'une aire de
 transit aux gens du voyage
 
+Etat au
+er
+1 août 2013
+
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu les articles 667 et suivants, 926 du code civil suisse1);
 vu l’article 492 et suivants du code des obligations2);
@@ -28,7 +32,7 @@ vu la loi fédérale sur la protection de l’environnement6);
 vu la loi fédérale sur les forêts (LFo)7);
 vu l'article 74 let. f de la Constitution de la République et canton de Neuchâtel
 (Cst.NE)8);
-vu la loi concernant le traitement des déchets (LTD) du 3 octobre 1983 9);
+vu la loi concernant le traitement des déchets (LTD) du 3 octobre 19839);
 vu la loi sur l’utilisation du domaine public (LUDP) du 25 mars 199610);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
@@ -43,8 +47,8 @@ Fontaines.
 
 Période
 
-Art. 2 L’aire de transit est ouverte du 31 mars au 1 er novembre. Une
-fermeture temporaire peut être ordonnée pour des manifestations particulières .
+Art. 2 L’aire de transit est ouverte du 31 mars au 1er novembre. Une
+fermeture temporaire peut être ordonnée pour des manifestations particulières.
 
 Durée du séjour
 
@@ -119,7 +123,7 @@ Art. 8 1Les gens du voyage répondent des dégâts et des salissures qu’ils
 causent sur et aux alentours immédiats du bien-fonds.
 2
 
-On entend par alentours immédiats du bien-fonds, un rayon de 200 m, y
+On entend par alentours immédiats du bien-fonds, un rayon de 200 mètres, y
 compris la zone de La Vue-des-Alpes.
 Frais de remise en Art. 9
 état
@@ -129,11 +133,11 @@ charge des gens du voyage.
 
 Séquestre
 
-Art. 10 Sur proposition de la police neuchâteloise et du service des ponts et
-chaussées, le chef du Département de la gestion du territoire peut demander
-le séquestre provisoire de biens appartenant aux gens du voyage, si le
-paiement des frais de nettoyage et de réparation des dégâts paraît compromis
-ou incertain.
+Art. 1011) Sur proposition de la police neuchâteloise et du service des ponts
+et chaussées, le chef du Département du développement territorial et de
+l'environnement peut demander le séquestre provisoire de biens appartenant
+aux gens du voyage, si le paiement des frais de nettoyage et de réparation des
+dégâts paraît compromis ou incertain.
 
 Disposition pénale
 
@@ -153,4 +157,11 @@ Art. 12 1Le présent arrêté entre immédiatement en vigueur et a effet jusqu�
 Il sera publié dans la Feuille Officielle et inséré au recueil de la législation
 neuchâteloise.
 
+11)
+
 2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
