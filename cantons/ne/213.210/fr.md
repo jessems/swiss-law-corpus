@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "213.210"
 title: "Arrêté concernant l'établissement de profils d'ADN visant à déterminer la filiation hors procédure (tests de paternité)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/58534/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58535/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11067"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ visant à déterminer la filiation hors procédure
 (tests de paternité)
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 119, alinéa 2, lettre f, de la Constitution fédérale de la Confédération
@@ -59,10 +60,10 @@ génétiques
 
 Art. 27) 1Seuls les laboratoires autorisés au sens des articles 77 et suivants
 de la loi de santé peuvent effectuer les analyses génétiques ayant pour but de
-déterminer la filiation hors procédure. Ils doivent en informer le Département
-de la santé et des affaires sociales.
 
-FO 2003 No 8
+o
+
+FO 2003 N 8
 1)
 RS 101
 2)
@@ -76,11 +77,16 @@ RSN 800.1
 6)
 RSN 800.100.01
 7)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 213.210
+déterminer la filiation hors procédure. Ils doivent en informer le Département
+des finances et de la santé.
 2
 
 L'échantillon biologique doit être prélevé par un médecin autorisé à exercer.
@@ -88,9 +94,9 @@ L'échantillon biologique doit être prélevé par un médecin autorisé à exer
 Autorité de
 surveillance
 
-Art. 38) Conformément aux articles 81 de la loi de santé et 2, alinéa 1, du
+Art. 3 Conformément aux articles 81 de la loi de santé et 2, alinéa 1, du
 règlement sur l'autorisation d'exploitation et la surveillance des institutions, le
-Département de la santé et des affaires sociales est autorité de surveillance. Il
+Département des finances et de la santé est autorité de surveillance. Il
 dispose, pour l'exécution de ses tâches, du service de la santé publique.
 
 Obligations du
@@ -156,14 +162,10 @@ Le prélèvement de l'échantillon biologique doit être effectué par la même
 personne que celle ayant procédé à l'identification.
 Traçabilité
 
-Art. 10 La traçabilité des échantillons biologiques et des données s'y
-rapportant doit être assurée.
-
-8)
-
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Art. 10 La traçabilité des échantillons biologiques et des données s'y
+rapportant doit être assurée.
 
 213.210
 Communication
