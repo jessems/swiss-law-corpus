@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.02"
 title: "Arrêté fixant provisoirement des conditions pour le calcul des subsides d'exploitations accordés par l'Etat"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/188647/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/188648/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32648"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ fixant provisoirement des conditions pour
 le calcul des subsides d'exploitations accordés par l'Etat
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 10 de la loi sur les finances, du 21 octobre 19801);
@@ -52,9 +53,10 @@ d'exploitation accordés par l'Etat, du 7 janvier 19945), sont en outre
 applicables.
 Art. 2 L'arrêté fixant des conditions pour le versement des subsides
 d'exploitation, du 19 août 19926), est abrogé.
-Art. 37) Le Département de la justice, de la sécurité et des finances est
-chargé de l'exécution du présent arrêté, qui est applicable avec effet au
-FO 1994 No 3
+
+o
+
+FO 1994 N 3
 1)
 RSN 601
 2)
@@ -67,13 +69,19 @@ FO 1993 N° 92
 RSN 601.01
 6)
 RLN XVI 490
-7)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
 601.02
-1er janvier 1994, sera publié dans la Feuille officielle et inséré au Recueil de la
-législation neuchâteloise.
+Art. 37) Le Département des finances et de la santé est chargé de l'exécution
+du présent arrêté, qui est applicable avec effet au 1er janvier 1994, sera publié
+dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+7)
 
 2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
