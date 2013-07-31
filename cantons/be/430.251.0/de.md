@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.251.0"
 title: "Verordnung über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/116709/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/116738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21258"
 format: "pdf"
 ---
@@ -81,18 +81,24 @@ Die Regelungen für Lehrkräfte gelten unter Vorbehalt abweichender Bestimmungen
 Personen gemäss Artikel 2 Absatz 2 LAG.
 2. Anstellungsverhältnis
 2.1 Entstehung und Dauer des Anstellungsverhältnisses
-Art. 5 [Fassung vom 7. 11. 2007]
+Art. 5 [Fassung vom 10. 1. 2013]
 Anstellungsbehörde
-1 Anstellungsbehörde für die Lehrkräfte und die Schulleitungen an den Kindergärten und Volksschulen ist
+1 Anstellungsbehörde für die Lehrkräfte und die Schulleitungen an den Volksschulen ist die Behörde nach
 
-die Behörde nach Artikel 7 Absatz 2 LAG.
-2 Das Mittelschul- und Berufsbildungsamt stellt an kantonalen Schulen der Sekundarstufe II und an den
+Artikel 7 Absatz 2 LAG.
+2 Das Amt für Kindergarten, Volksschule und Beratung stellt an der Patientenschule im Inselspital die
+
+Schulleitung an.
+3 Die Schulleitungen der kantonalen Schule französischer Sprache und der Patientenschule im Inselspital
+
+stellen ihre jeweiligen Lehrkräfte an.
+4 Das Mittelschul- und Berufsbildungsamt stellt an kantonalen Schulen der Sekundarstufe II und an den
 
 höheren Fachschulen die gesamtverantwortlichen Schulleitungsmitglieder an.
-3 Die Schulleitungen von kantonalen Schulen der Sekundarstufe II und der höheren Fachschulen stellen
+5 Die Schulleitungen von kantonalen Schulen der Sekundarstufe II und der höheren Fachschulen stellen
 
 die weiteren Schulleitungsmitglieder und die Lehrkräfte an.
-4 An subventionierten Schulen, die nach dem Gesetz vom 14. Juni 2005 über die Berufsbildung, die
+6 An subventionierten Schulen, die nach dem Gesetz vom 14. Juni 2005 über die Berufsbildung, die
 
 Weiterbildung und die Berufsberatung (BerG [BSG 435.11])
 geführt werden,
@@ -104,7 +110,7 @@ b
 
 stellt die Schulleitung die Lehrkräfte an.
 
-5 Das zuständige Amt der Erziehungsdirektion stellt jene Lehrkräfte befristet an, die eine Aufgabe im
+7 Das zuständige Amt der Erziehungsdirektion stellt jene Lehrkräfte befristet an, die eine Aufgabe im
 
 Rahmen von schulbezogenen Projekten übernehmen.
 Art. 6
@@ -152,12 +158,12 @@ b
 a
 
 die Abteilung Pädagogische Hochschulen des Amtes für Hochschulen für im deutschsprachigen
-Kantonsteil unterrichtende Lehrkräfte der Volksschule und des Kindergartens,
+Kantonsteil unterrichtende Lehrkräfte der Volksschule [Fassung vom 10. 1. 2013] ,
 
 b
 
 die französischsprachige Abteilung des Amtes für Hochschulen für im französischsprachigen
-Kantonsteil unterrichtende Lehrkräfte der Volksschule und des Kindergartens,
+Kantonsteil unterrichtende Lehrkräfte der Volksschule [Fassung vom 10. 1. 2013] ,
 
 c
 
@@ -226,7 +232,8 @@ Meldung
 
 a
 
-für die Volksschule und den Kindergarten dem Amt für Kindergarten, Volksschule und Beratung,
+für die Volksschule [Fassung vom 10. 1. 2013] dem Amt für Kindergarten, Volksschule und
+Beratung,
 
 b
 
@@ -295,6 +302,7 @@ Geltungsbereich des Lehreranstellungsgesetzes liegenden Institution oder innerha
 Kantonsverwaltung.
 Art. 18
 Flankierende Massnahmen
+
 1 Die Stellenvermittlung kann im Einvernehmen mit dem zuständigen Amt zur Erhöhung der
 
 Arbeitsmarktfähigkeit auf Gesuch der von der Reorganisation betroffenen Lehrkraft hin die ganze oder
@@ -363,7 +371,6 @@ den gemäss Artikel 19 Absatz 2 zuständigen Anstellungsbehörden.
 Art. 25
 Artikel 16 StvV kommt ergänzend zur Anwendung.
 3. Gehaltssystem
-
 3.1 Grundsätzliches
 Art. 26
 Gehalts- und Vorstufen
@@ -492,6 +499,7 @@ Gehaltsfortzahlung
 
 Lehrkräfte nach Artikel 52 der Personalverordnung vom 18. Mai 2005 (PV [BSG 153.011.1]). [Fassung vom
 15. 10. 2008]
+
 2 ... [Aufgehoben am 15. 10. 2008]
 3 ... [Aufgehoben am 15. 10. 2008]
 4 Stellvertreterinnen und Stellvertretern, deren Anstellungsverhältnis für mehr als drei Monate
@@ -502,7 +510,6 @@ jedoch bis zum Ende der Anstellung.
 
 worden ist, wird das volle Gehalt nach Eintritt der Arbeitsunfähigkeit für weitere 20 Arbeitstage
 ausgerichtet.
-
 6 Vorbehalten bleibt die Einstellung und Rückforderung des Gehalts, wenn eine Lehrkraft sich weigert,
 
 sich durch eine Vertrauensärztin oder einen Vertrauensarzt untersuchen zu lassen, oder wenn sie die
@@ -553,13 +560,13 @@ von elf Arbeitstagen oder einem entsprechenden Entgelt.
 
 Jahreslektionenzahl des zum Zeitpunkt der Anspruchsberechtigung geltenden Beschäftigungsgrads. Eine
 teilweise Umwandlung in das entsprechende Entgelt erfolgt im Verhältnis zu 1/24 der Jahreslektionen.
+
 Art. 38
 Ergänzendes Recht
 Für Familienzulagen [Fassung vom 17. 9. 2008] und für Betreuungszulagen sowie für Treueprämien gelten
 die Bestimmungen der Personalgesetzgebung.
 4.2 Entschädigung für Fahrkosten und andere Spesen
 Art. 39
-
 Die Erziehungsdirektion regelt die Entschädigung von Fahrkosten und anderen Spesen durch
 Verordnung.
 5. Arbeitszeit und Beschäftigungsgrad
@@ -610,6 +617,7 @@ verursacht worden sind.
 6 Die Erziehungsdirektion regelt das Nähere durch Verordnung.
 
 Art. 44
+
 3. Versuche
 1 Die Erziehungsdirektion kann Abweichungen von Artikel 42 und 47 bewilligen, wenn der
 
@@ -618,21 +626,20 @@ Beschäftigungsgrad versuchsweise durch alternative Modelle festgelegt wird.
 
 Art. 45
 Abgeltung für Klassenlehrkräfte
+1 Die Tätigkeit als Klassenlehrkraft der Volksschule wird mit einer Lektion pro Woche abgegolten.
 
-1 Die Tätigkeit als Klassenlehrkraft der Volksschule und des Kindergartens wird mit einer Lektion pro
-
-Woche abgegolten.
+[Fassung vom 10. 1. 2013]
 2 Für Lehrkräfte der Schulen der Sekundarstufe II und der höheren Fachschulen gilt die besondere
 
 Gesetzgebung.
 Art. 45a [Eingefügt am 19. 9. 2007]
 Abgeltung für Lehrkräfte
-1 Den Lehrkräften der Volksschule und des Kindergartens, die wegen besonderer Massnahmen nach der
+1 Den Lehrkräften der Volksschule, die wegen besonderer Massnahmen nach der Verordnung vom 19.
 
-Verordnung vom 19. September 2007 über die besonderen Massnahmen im Kindergarten und in der
-Volksschule (BMV) [BSG 432.271.1] durch Gespräche mit Fachpersonen oder durch Anfahrtszeiten wegen
-der verschiedenen Einsatzorte ausserordentlich belastet sind, wird dieser Aufwand mit je höchstens zwei
-Lektionen pro Woche abgegolten.
+September 2007 über die besonderen Massnahmen in der Volksschule (BMV [BSG 432.271.1]) durch
+Gespräche mit Fachpersonen oder durch Anfahrtszeiten wegen der verschiedenen Einsatzorte
+ausserordentlich belastet sind, wird dieser Aufwand mit je höchstens zwei Lektionen pro Woche
+abgegolten. [Fassung vom 10. 1. 2013]
 2 Die Schulinspektorinnen und Schulinspektoren entscheiden über die ausserordentliche Belastung und
 
 die Höhe der Abgeltung.
@@ -723,9 +730,9 @@ können andere bezahlte Urlaube bewilligen, wenn diese im Interesse der Schule l
 fest, wer die Stellvertretungskosten trägt.
 Art. 50
 Einsätze im überwiegenden Interesse der Schule
-1 Lehrkräfte der Volksschule und des Kindergartens können im Rahmen der schulinternen Möglichkeiten
+1 Lehrkräfte der Volksschule [Fassung vom 10. 1. 2013] können im Rahmen der schulinternen
 
-für Einsätze beurlaubt werden, die im überwiegenden Interesse der Schule liegen.
+Möglichkeiten für Einsätze beurlaubt werden, die im überwiegenden Interesse der Schule liegen.
 2 Über eine solche Beurlaubung entscheidet die zuständige Stelle der Gemeinde, welche die
 
 Stellvertretungskosten zu tragen hat. Bewilligte Beurlaubungen sind der zuständigen
@@ -750,6 +757,7 @@ Persönlichkeit und leiten sie zu verantwortungsbewusstem und selbstständigem H
 
 Vorgaben, des Leitbilds sowie der Qualitätsvorgaben der Schule.
 Art. 53
+
 Unterrichten
 1 Das Unterrichten umfasst insbesondere das Planen, Vorbereiten, Organisieren, Durchführen und
 
@@ -757,7 +765,6 @@ Auswerten des Unterrichts.
 2 Die Lehrkräfte gestalten den Unterricht so, dass die Lernziele erreicht und Lernprozesse ermöglicht
 
 werden.
-
 3 Sie beurteilen die Schülerinnen und Schüler sowie die Lernenden. Die Beurteilung dient der Analyse,
 
 der Diagnose, der Förderung des Lernens und der Selektion.
@@ -808,13 +815,13 @@ Art. 59
 Lehrkräfte bilden sich zur Erhaltung und Erweiterung ihrer fachlichen, pädagogischen, psychologischen,
 methodisch-didaktischen und persönlichen Kompetenzen, zur Verbesserung der Zusammenarbeit im
 Team und zur Weiterentwicklung der Schule als Organisation weiter.
+
 6.4 Zeitaufwand
 Art. 60
 Anteil an der Jahresarbeitszeit
 1 Für das Unterrichten, das Erziehen, das Beraten und das Begleiten sind rund 85 Prozent und für die
 
 Mitarbeit und die Zusammenarbeit rund 12 Prozent der Jahresarbeitszeit einzusetzen.
-
 2 Für die Weiterbildung sind rund drei Prozent der Jahresarbeitszeit einzusetzen. Die Schulleitung kann
 
 die Lehrkräfte zur Weiterbildung in diesem Rahmen verpflichten.
@@ -878,6 +885,7 @@ die Arbeitsbedingungen und das Arbeitsklima an der Schule.
 Art. 65
 Dokumentation und Ablage der Ergebnisse
 Das Ergebnis der Zielüberprüfung sowie die neu vereinbarten Ziele und Massnahmen werden schriftlich
+
 festgehalten, von den am Gespräch beteiligten Personen im Sinne der Kenntnisnahme unterzeichnet und
 im Personaldossier abgelegt.
 Art. 66
@@ -891,8 +899,8 @@ ist.
 
 a
 
-für Lehrkräfte und Schulleitungen der Volksschule und des Kindergartens durch die
-Schulkommission,
+für Lehrkräfte und Schulleitungen der Volksschule durch die Schulkommission, [Fassung vom 10.
+1. 2013]
 
 b
 
@@ -918,13 +926,13 @@ Nachweis der Weiterbildung
 1 Die Lehrkräfte sind verpflichtet, ihre Weiterbildung gegenüber der Schulleitung nachzuweisen.
 2 Die Schulleitung informiert die Anstellungsbehörde und das Schulinspektorat auf Verlangen über die
 
-Weiterbildung der Lehrkräfte der Volksschule und des Kindergartens.
+Weiterbildung der Lehrkräfte der Volksschule. [Fassung vom 10. 1. 2013]
 Art. 70
 Bewilligungspflicht
 1 Die Lehrkräfte müssen für Weiterbildungsveranstaltungen, die während der Unterrichtszeit besucht
 
 werden, ein Urlaubsgesuch bei der Schulleitung einreichen.
-2 Für Lehrkräfte der Volksschule und des Kindergartens dürfen pro Jahr Urlaube gemäss Absatz 1 für
+2 Für Lehrkräfte der Volksschule [Fassung vom 10. 1. 2013] dürfen pro Jahr Urlaube gemäss Absatz 1 für
 
 insgesamt höchstens sechs Arbeitstage gewährt werden.
 3 Für Weiterbildungsveranstaltungen gemäss Absatz 1, die von der Erziehungsdirektion als obligatorisch
@@ -939,13 +947,13 @@ Weiterbildungsveranstaltungen.
 2 Er übernimmt allfällige Stellvertretungskosten für Lehrkräfte, die an einer als obligatorisch erklärten
 
 Veranstaltung teilnehmen.
+
 3 Für Lehrkräfte, die als Leiterinnen und Leiter einer als obligatorisch erklärten
 
 Weiterbildungsveranstaltung tätig sind, übernimmt der Kanton grundsätzlich die allfälligen
 Stellvertretungskosten. Erhalten sie für die Veranstaltungsleitung ein Honorar, so haben sie die
 Stellvertretungskosten bis höchstens zur Hälfte des erhaltenen Honorars zurückzuerstatten.
 Art. 72
-
 Übrige Weiterbildungsveranstaltungen
 1 Für die übrigen Weiterbildungsveranstaltungen kann der Kanton je nach Massgabe des dienstlichen
 
@@ -1009,13 +1017,12 @@ Bewilligung oder Ablehnung der Gesuche
 1 Die Kommission für Bildungsurlaube für den deutschsprachigen Kantonsteil beantragt dem Amt für
 
 Kindergarten, Volksschule und Beratung die Bewilligung oder Ablehnung der Gesuche um
-Bildungsurlaube von im deutschsprachigen Kantonsteil unterrichtenden Lehrkräften der Volksschule und
-der Kindergärten. [Fassung vom 3. 3. 2010]
+Bildungsurlaube von im deutschsprachigen Kantonsteil unterrichtenden Lehrkräften der Volksschule.
+[Fassung vom 10. 1. 2013]
 2 Die zuständige Abteilung des Mittelschul- und Berufsbildungsamtes verfügt die Bewilligung oder
 
 Ablehnung der Gesuche um Bildungsurlaube von Lehrkräften der Sekundarstufe II und der höheren
 Fachschulen, die im deutschsprachigen Kantonsteil unterrichten.
-
 3 Die Kommission für Bildungsurlaube für den französischsprachigen Kantonsteil beantragt der
 
 französischsprachigen Abteilung des Amtes für Kindergarten, Volksschule und Beratung [Fassung vom 3.
@@ -1038,7 +1045,7 @@ Stellvertretung
 1 Eine qualifizierte Stellvertretung muss sichergestellt sein.
 2 Die Stellvertretungskosten für Lehrkräfte, denen ein Bildungsurlaub gewährt worden ist, unterliegen der
 
-Lastenverteilung, soweit die Aufwendungen durch Lehrkräfte der Volksschule oder des Kindergartens
+Lastenverteilung, soweit die Aufwendungen durch Lehrkräfte der Volksschule [Fassung vom 10. 1. 2013]
 verursacht werden.
 Art. 79
 Verpflichtung zum Schuldienst
@@ -1152,13 +1159,13 @@ eine geregelte und sorgfältige Erfüllung des Berufsauftrags beeinträchtigen.
 2 Eine Beeinträchtigung liegt insbesondere vor, wenn ein Interessenkonflikt besteht oder die Lehrkraft
 
 dauernd oder erheblich beansprucht wird. Untersagt sind ebenfalls Nebenbeschäftigungen, die mit der
+
 Tätigkeit als Lehrkraft nicht vereinbar sind.
 3 Die Lehrkräfte sind verpflichtet, der Anstellungsbehörde alle entschädigten Nebenbeschäftigungen zu
 
 melden sowie über Tatsachen zu informieren, welche eine Bewilligungspflicht begründen können. Einer
 gesetzlichen Schweigepflicht unterliegende oder besonders schützenswerte Daten sind nicht
 offenzulegen.
-
 Art. 86
 Bewilligungspflicht
 1 Meldepflichtige Nebenbeschäftigungen müssen durch die Anstellungsbehörde bewilligt werden.
@@ -1226,7 +1233,7 @@ des Berufsauftrags nach Artikel 17 LAG sind.
 
 a
 
-die Volksschule und den Kindergarten in Anhang 4 und
+für die Volksschule in Anhang 4 und [Fassung vom 10. 1. 2013]
 
 b
 
@@ -1236,16 +1243,15 @@ Art. 91
 Schulleitungspool
 1 Für die Erfüllung der Schulleitungsaufgaben besteht ein Schulleitungspool in
 
-Beschäftigungsgradprozenten. Für die Leitung des Spezialunterrichts der Volksschule und des
-
-Kindergartens besteht ein separater Pool.
+Beschäftigungsgradprozenten. Für die Leitung des Spezialunterrichts der Volksschule [Fassung vom 10. 1.
+2013] besteht ein separater Pool.
 2 Die Berechnungsgrundlagen für den Schulleitungspool und für den Pool für die Leitung des
 
 Spezialunterrichts sowie die Grundsätze zur Nutzung und Verteilung der den Pools zugewiesenen
 Ressourcen werden festgelegt
 a
 
-für die Volksschule und den Kindergarten in Anhang 4 und
+für die Volksschule in Anhang 4 und [Fassung vom 10. 1. 2013]
 
 b
 
@@ -1264,7 +1270,7 @@ Schulpool in Beschäftigungsgradprozenten.
 zugewiesenen Ressourcen werden festgelegt
 a
 
-für die Volksschule und den Kindergarten in Anhang 4 und
+für die Volksschule in Anhang 4 und [Fassung vom 10. 1. 2013]
 
 b
 
@@ -1278,7 +1284,7 @@ Informatikpool
 
 a
 
-für die Volksschule und den Kindergarten in Beschäftigungsgradprozenten und
+für die Volksschule in Beschäftigungsgradprozenten und [Fassung vom 10. 1. 2013]
 
 b
 
@@ -1290,7 +1296,7 @@ Beschäftigungsgradprozenten.
 zugewiesenen Ressourcen werden festgelegt
 a
 
-für die Volksschule und den Kindergarten in Anhang 4 und
+für die Volksschule in Anhang 4 und [Fassung vom 10. 1. 2013]
 
 b
 
@@ -1304,7 +1310,7 @@ Für Aufgaben, die nicht dem Schulleitungspool, dem Schulpool oder dem Informati
 werden können, kann zeitlich befristet ein Sonderpool in Beschäftigungsgradprozenten bewilligt werden
 a
 
-für die Volksschule und den Kindergarten durch die Erziehungsdirektion,
+für die Volksschule durch die Erziehungsdirektion, [Fassung vom 10. 1. 2013]
 
 b
 
@@ -1317,6 +1323,7 @@ Art. 95
 
 zuständige Amt der Erziehungsdirektion ordnet nicht erwähnte Schulleitungsfunktionen und Funktionen in
 besonderen Verhältnissen zu.
+
 2 Bei komplexen Strukturen in den Schulen der Sekundarstufe II und in den höheren Fachschulen kann
 
 das Mittelschul- und Berufsbildungsamt die Schulleitungsfunktionen eine Gehaltsklasse höher einstufen.
@@ -1324,7 +1331,6 @@ das Mittelschul- und Berufsbildungsamt die Schulleitungsfunktionen eine Gehaltsk
 
 Gehaltsklasse und die gleichen Vor- und Gehaltsstufen, die für sie als Lehrkraft gelten. Sind Lehrkräfte für
 ihre Lehrtätigkeit in verschiedene Gehaltsklassen eingestuft, gilt die höhere Gehaltsklasse.
-
 4 Für Personen, die nicht über eine Lehrbefähigung der betreffenden Stufe verfügen und eine Funktion in
 
 der Schulleitung oder in der Schuladministration einer Schule der Sekundarstufe II oder einer höheren
@@ -1385,7 +1391,6 @@ b
 ihr Abzug vom Grundgehalt gemäss Anhang 1 mit Inkrafttreten dieser Verordnung ändert.
 
 Art. 102
-
 Vorstufenabzug bei Schulleitungsfunktionen
 Der Abzug von zehn Prozent vom Grundgehalt bei Stelleninhaberinnen und Stelleninhabern von
 Schulleitungsfunktionen gemäss Anhang 2 Buchstabe a, die keine anerkannte Ausbildung für
@@ -1399,9 +1404,10 @@ Art. 104
 Folgende Erlasse werden geändert:
 1. Verordnung vom 27. November 2002 über die Organisation und die Aufgaben der
 Erziehungsdirektion (Organisationsverordnung ERZ, OrV ERZ [BSG 152.221.181]):
-2. Kindergartenverordnung vom 30. Januar 1985 (KGV [BSG 432.111]):
-3. Volksschulverordnung vom 4. August 1993 (VSV [Aufgehoben durch Volksschulverordnung vom 28.
-5. 2008, BSG 432.211.1]):
+2. Kindergartenverordnung vom 30. Januar 1985 (KGV) [Aufgehoben durch Volksschulverordnung
+vom 10. 1. 2013, BSG 432.211.1]:
+3. Volksschulverordnung vom 4. August 1993 (VSV [Aufgehoben, jetzt Volksschulverordnung vom 10.
+1. 2013; BSG 432.211.1]):
 4. Maturitätsschulverordnung vom 27. November 1996 (MaSV [Aufgehoben durch
 Mittelschulverordnung vom 7. 11. 2007, BSG 433.121]):
 5. Verordnung vom 9. November 2005 über die Berufsbildung, die Weiterbildung und die
@@ -1427,7 +1433,6 @@ Anhang 2
 Zu Artikel 95 Absatz 1
 Einstufung der Schulleitungsfunktion in Gehaltsklassen
 a) Schulleitung (Gesamtverantwortung) [Fassung vom 3. 3. 2010]
-
 Schultyp
 
 Gehaltsklasse
@@ -1490,9 +1495,6 @@ Schulleitungen vorausgesetzt. Bei fehlender
 Ausbildung erfolgt ein Abzug von 10 Prozent.]
 
 Kindergarten [In Schulen mit einer Kombination
-
-12
-
 Primarstufe/Sekundarstufe I und
 Kindergarten/Primarstufe/ Sekundarstufe I erfolgt die
 Einreihung der Schulleitungsmitglieder in die
@@ -1504,6 +1506,8 @@ Amt für Kindergarten, Volksschule und Beratung der
 Erziehungsdirektion anerkannten Ausbildung für
 Schulleitungen vorausgesetzt. Bei fehlender
 Ausbildung erfolgt ein Abzug von 10 Prozent.]
+
+12
 
 b) Weitere Schulleitungsfunktionen
 Schultyp
@@ -1644,6 +1648,13 @@ Schuljahr, Vorlehren
 
 2.8571
 
+Berufsvorbereitendes
+Schuljahr (praktischer
+Unterricht)
+
+Lektionendauer
+= 60 Minuten
+
 38
 
 36
@@ -1679,13 +1690,6 @@ Schuljahr, Vorlehren
 41,5
 
 2.4096
-
-Berufsvorbereitendes
-Schuljahr (praktischer
-Unterricht)
-
-Lektionendauer
-= 60 Minuten
 
 32
 
@@ -1854,6 +1858,7 @@ Anhang 3B
 Zu Artikel 42 Absatz 2
 Unterrichtsdauer im Rahmen der Jahresarbeitszeit und einer Lektionendauer von 45 Minuten
 (Höhere Berufsbildung und Weiterbildung)
+
 Schultyp
 
 Anzahl Schulwochen
@@ -1945,6 +1950,7 @@ Schulleitungspools geleitet werden.
 1.2 Mithilfe der Ressourcen des Schulleitungspools sind die individuellen Aufgaben und
 Verantwortungsbereiche der Schulleitung zu erfüllen. Die Schulkommission umschreibt die
 Einzelheiten in einer Stellenbeschreibung.
+
 1.3 Der Schulleitungspool wird in Beschäftigungsgradprozenten festgelegt. Die Berechnung der
 Grösse des Schulleitungspools erfolgt anhand folgender Formel:
 Schulleitungspool in Beschäftigungsgradprozenten
@@ -1974,9 +1980,9 @@ August gemeldeten Werte der Pensenmeldung.
 Die Formel bezieht sich auf 39 Schulwochen pro Jahr. Das Amt für Kindergarten, Volksschule
 und Beratung gibt den Umrechnungsfaktor zur Berechnung der Grösse des Schulleitungspools
 bei einer anderen Anzahl Schulwochen pro Jahr vor.
+
 1.4 Das Amt für Kindergarten, Volksschule und Beratung kann den Schulleitungspool bei
 zweisprachigen Schulen durch eine Erhöhung des Faktors a um 0,03 vergrössern.
-
 1.5 Die Schulkommission entscheidet auf Antrag der Schulleitung über die Aufteilung der zur
 Verfügung stehenden Ressourcen auf die einzelnen Schulleitungsmitglieder. Die
 Schulkommission kann dem Schulleitungspool zugewiesene Beschäftigungsgradprozente auf
@@ -2009,6 +2015,7 @@ Anzahl Lehrkräfte für Spezialunterricht gemäss Pensenmeldung
 2.5 Den näheren Ablauf bezüglich Freigabe und Beanspruchung der Beschäftigungsgradprozente
 des Leitungspools Spezialunterricht legt das Amt für Kindergarten, Volksschule und Beratung
 fest.
+
 3. Ressourcen für Spezialaufgaben
 3.1
 
@@ -2088,6 +2095,7 @@ Volksschulverordnung, BAG 08–63 (Art. 29), in Kraft am 1. 8. 2008
 Personalverordnung, BAG 08–114 (II.), in Kraft am 1. 1. 2009
 8.4.2009 V
 über die Berufsbildung, die Weiterbildung und die Berufsberatung, BAG 09–46 (II.), in Kraft am 1. 7. 2009
+
 bzw. 1. 8. 2009 (Anhang 1)
 3.3.2010 V
 BAG 10–27, in Kraft am 1. 8. 2010
@@ -2114,3 +2122,5 @@ Betreuung, Erziehung und Bildung im Sinne von Artikel 30 angerechnet werden kann
 BAG 12–18, in Kraft am 1. 8. 2012
 17.10.2012 V
 Personalverordnung , BAG 12–93 (II.), in Kraft am 1. 1. 2013
+10.1.2013 V
+Volksschulverordnung, BAG 13–9 (Art. 38), in Kraft am 1. 8. 2013
