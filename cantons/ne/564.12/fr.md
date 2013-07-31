@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "564.12"
 title: "Arrêté sur l'usage des cloches dans les cérémonies funèbres"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61727/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/225890/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11661"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Arrêté
 sur l'usage des cloches dans les cérémonies funèbres
 
 Etat au
-24 mai 2006
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 entendu un rapport du département des Cultes, exposant que des plaintes se
@@ -56,22 +56,22 @@ la famille du défunt n'ait expressément manifesté le désir que les cloches n
 soient pas sonnées pour son inhumation.
 
 RLN I 55
-1)
-RS 101
-2)
-Actuellement L sur l'usage des cloches par les Eglises et les associations religieuses, du 20
+1) RS 101
+2) Actuellement L sur l'usage des cloches par les Eglises et les associations religieuses, du 20
 octobre 1951 (RSN 564.1)
-3)
-RSN 171.1
+3) RSN 171.1
 
 1
 
 564.12
-Art. 34) Le Département de la justice, de la sécurité et des finances est
-chargé de surveiller l'exécution du présent arrêté.
+Art. 34) Le Département des finances et de la santé est chargé de surveiller
+l'exécution du présent arrêté.
 
 4)
 
 2
 
-Teneur selon A du 8 octobre 1990 (RLN XV 184) et A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 8 octobre 1990 (RLN XV 184). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+1er août 2013.
