@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.110"
 title: "Arrêté concernant l’octroi des facilités de stationnement pour les véhicules des personnes à mobilité réduite"
 lang: "fr"
-version: "2006-07-01"
-source: "https://www.lexfind.ch/tolv/55495/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226177/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10457"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ mai
 Arrêté
 concernant l’octroi des facilités de stationnement
 pour les véhicules des personnes à mobilité réduite
+
+Etat au
+1er août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l'article 20a de l'ordonnance fédérale sur les règles de la circulation routière,
@@ -42,9 +45,10 @@ compétente.
 
 Recours
 
-Art. 2 Les décisions prises par l'autorité compétente peuvent faire l'objet d'un
-recours auprès du Département de la gestion du territoire, conformément à la
-loi sur la procédure et la juridiction administratives, du 27 juin 19793).
+Art. 23) Les décisions prises par l'autorité compétente peuvent faire l'objet
+d'un recours auprès du Département du développement territorial et de
+l'environnement, conformément à la loi sur la procédure et la juridiction
+administratives, du 27 juin 19794).
 
 Entrée en vigueur
 
@@ -59,20 +63,26 @@ abrogation
 Art. 4 1Les cartes d'autorisation pour personnes handicapées délivrées selon
 l'ancien droit peuvent être utilisées jusqu'à l'échéance de leur validité, mais
 jusqu'à fin 2007 au plus tard.
+
+FO 2006 No 38
+1) RS 741.11
+2) RS 741.21
+3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
+4) RSN 152.130
+
+1
+
+761.110
 2
 
 Le présent arrêté abroge l'arrêté concernant l'octroi des facilités de
 stationnement pour les véhicules d'infirmes moteurs et pour les véhicules de
-médecins, du 5 décembre 19884).
+médecins, du 5 décembre 19885).
 
-FO 2006 No 38
-1)
-RS 741.11
-2)
-RS 741.21
-3)
-RSN 152.130
-4)
+5)
+
+2
+
 RLN XIV 34
-
-1
