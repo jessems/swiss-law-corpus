@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.31"
 title: "Gesetz über das Dienstverhältnis und die Besoldung der Lehrpersonen an den gemeindlichen Schulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/108031/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/108043/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20400"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Gesetz
 über das Dienstverhältnis und die Besoldung der
 Lehrpersonen an den gemeindlichen Schulen *
 (Lehrpersonalgesetz)
-Vom 21. Oktober 1976 (Stand 1. August 2010)
+Vom 21. Oktober 1976 (Stand 1. August 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -26,8 +26,9 @@ beschliesst:
 1. Allgemeine Bestimmungen
 § 1*
 1
-Dieses Gesetz regelt die Rahmenbedingungen für die Anstellung der gemeindlichen Schulleitungen und Lehrpersonen sowie die Kantonsbeiträge
-anderen Besoldungen.
+Dieses Gesetz regelt die Rahmenbedingungen für die Anstellung der
+gemeindlichen Schulleitungen und Lehrpersonen sowie die Kantonsbeiträge
+an deren Besoldungen.
 2
 …*
 § 2*
@@ -156,9 +157,9 @@ Heilpädagogik, Kleinklassenlehrdiplom oder Sonderschullehrdiplom: Klassen 13 �
 e) Logopädinnen und Logopäden sowie Psychomotoriktherapeutinnen und -therapeuten mit Diplom in Logopädie bzw. Psychomotoriktherapie oder Bachelor für Logopädie bzw. Psychomotoriktherapie: Klassen 13 – 16 plus Zulage
 Sekundarstufe I
 a) Lehrpersonen mit Sekundarlehrdiplom phil. I oder phil. II, Masterabschluss für die Sekundarstufe I, Diplom für die kooperative
-Oberstufe, Diplom für die Realschule, Diplom für die Werkschule, Diplom für Schulische Heilpädagogik, Masterabschluss
-für Schulische Heilpädagogik oder Sonderschullehrdiplom:
-Klassen 15 – 18
+Oberstufe, Diplom für die Realschule, Diplom für die Werkschule, Diplom für Schulische Heilpädagogik, Masterabschluss für
+Schulische Heilpädagogik oder Sonderschullehrdiplom: Klassen
+15 – 18
 
 412.31
 b)
@@ -171,7 +172,7 @@ c) Fachlehrpersonen mit einem Diplom für eines oder mehrere der
 nachstehenden Fächer aber ohne Sekundarlehrdiplom phil. I
 oder II oder ohne Masterabschluss einer Pädagogischen Hochschule: Turnen, Werken, Bildnerisches Gestalten, Musik, Textiles Werken, Hauswirtschaft, Sprachen, Informatik, Maschinenschreiben: Klassen 14 – 17
 D. Schulleitungsfunktionen
-a) Schulhausleiterinnen und -leiter: Klassen 17 – 20
+a) * Schulleiterinnen und -leiter: Klassen 17 – 20
 b) Prorektorinnen und Prorektoren: Klassen 18 – 21
 c) Rektorinnen und Rektoren: Klassen 19 – 22
 3
@@ -206,7 +207,8 @@ Bei unbezahltem Urlaub, Krankheit oder Unfall von mehr als einem halben Jahr wir
 Bei guter Leistung, Fähigkeit und Eignung erfolgt der Aufstieg in die höhere Gehaltsklasse zu Beginn jenes Kalenderjahres, in welchem das 3., 12.
 und 24. Dienstjahr erfüllt wird. Beim Klassenaufstieg nach dem 3. und 12.
 Dienstjahr wird die Zahl der angerechneten Stufen um eine reduziert. Mitglieder der Schulleitung werden bezüglich der Schulleitungsfunktion nach
-den Bestimmungen des kantonalen Personalgesetzes befördert. Bei ungenügender Leistung, Fähigkeit oder Eignung kann der Klassenaufstieg hinausgeschoben oder verweigert werden. Vor dieser Massnahme ist das rechtliche Gehör zu gewähren. Die Massnahme ist zu begründen. *
+den Bestimmungen des kantonalen Personalgesetzes befördert. Bei ungenügender Leistung, Fähigkeit oder Eignung kann der Klassenaufstieg hinausgeschoben oder verweigert werden. Vor dieser Massnahme ist das rechtliche
+Gehör zu gewähren. Die Massnahme ist zu begründen. *
 § 6bis *
 1
 Wird eine Lehrperson oder eine Schulleiterin bzw. ein Schulleiter für mehr
@@ -242,8 +244,10 @@ Unterrichtszeit anrechnen. *
 412.31
 5
 
-Die Direktion für Bildung und Kultur kann in Absprache mit den gemeindlichen Schulbehörden Lehrpersonen für die Übernahme von Aufgaben im Auftrag und auf Kosten des Kantons vom Unterricht entlasten. Für
-eine Freistellung vom Unterricht von 45 Minuten während eines Schuljahres sind 50 Jahresarbeitsstunden zu leisten.
+Die Direktion für Bildung und Kultur kann in Absprache mit den gemeindlichen Schulbehörden Lehrpersonen für die Übernahme von Aufgaben im
+Auftrag und auf Kosten des Kantons vom Unterricht entlasten. Für eine
+Freistellung vom Unterricht von 45 Minuten während eines Schuljahres
+sind 50 Jahresarbeitsstunden zu leisten.
 § 7*
 1
 Die Einwohnergemeinden haben die Lehrpersonen der Musikschulen mindestens in nachstehende Besoldungsklassen einzureihen:
@@ -328,8 +332,7 @@ Das Anfangsgehalt der Musikschullehrpersonen gilt bis Ende jenes Kalenderjahres,
 3
 Der Gehaltsanstieg innerhalb der Gehaltsklasse des Anfangsgehalts erfolgt
 entsprechend den Altersjahren der betreffenden Lehrperson in weiteren einjährigen Stufen. Der Aufstieg in die nächst höhere Besoldungsklasse erfolgt
-in jenem Kalenderjahr, in welchem die Lehrperson das 34., 44., bzw. 54.
-Altersjahr erfüllt.
+in jenem Kalenderjahr, in welchem die Lehrperson das 34., 44., bzw. 54. Altersjahr erfüllt.
 § 8*
 1
 Die Lehrpersonen der gemeindlichen Musikschulen haben Anspruch auf
@@ -338,7 +341,8 @@ a) bei Instrumentalunterricht: 29 Lektionen zu 60 Minuten
 b) bei der musikalischen Grundschulung: 29 Lektionen zu 45 Minuten
 2
 Bei der Unterrichtszeit für die Lehrpersonen, die musikalische Grundschulung erteilen, ist berücksichtigt, dass sie im Sinne von § 4 dieses Gesetzes
-zur Mitwirkung bei der Gestaltung und Weiterentwicklung der Schule sowie für gemeindliche und schulhausinterne Weiterbildung beigezogen werden.
+zur Mitwirkung bei der Gestaltung und Weiterentwicklung der Schule sowie
+für gemeindliche und schulhausinterne Weiterbildung beigezogen werden.
 
 8
 
@@ -656,22 +660,27 @@ GS 29, 693
 Beschluss
 31.01.2008
 06.05.2010
+23.05.2013
 
 Inkrafttreten
 01.01.2008
 01.08.2010
+01.08.2013
 
 Element
 § 21bis
 § 6ter Abs. 4
+§ 6 Abs. 2, D., a)
 
 Änderung
 totalrevidiert
+geändert
 geändert
 
 GS Fundstelle
 GS 29, 693
 GS 30, 531
+GS 2013/046
 
 13
 
@@ -692,6 +701,7 @@ Erlasstitel
 § 5ter
 § 6 Abs. 1
 § 6 Abs. 2
+§ 6 Abs. 2, D., a)
 § 6 Abs. 3
 § 6 Abs. 5
 § 6 Abs. 6
@@ -714,7 +724,6 @@ Erlasstitel
 § 17
 § 17 Abs. 1, a)
 § 18
-§ 19
 
 14
 
@@ -732,6 +741,7 @@ Beschluss
 30.08.2007
 03.05.2007
 31.01.2008
+23.05.2013
 31.01.2008
 31.01.2008
 01.09.1994
@@ -754,7 +764,6 @@ Beschluss
 01.09.1994
 17.12.1998
 31.01.2008
-30.08.2007
 
 Inkrafttreten
 01.01.1977
@@ -770,6 +779,7 @@ Inkrafttreten
 01.01.2008
 01.08.2007
 01.01.2008
+01.08.2013
 01.01.2008
 01.01.2008
 01.01.1995
@@ -792,7 +802,6 @@ Inkrafttreten
 01.01.1995
 01.08.2000
 01.01.2008
-01.01.2008
 
 Änderung
 Erstfassung
@@ -808,6 +817,7 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -830,7 +840,6 @@ aufgehoben
 totalrevidiert
 geändert
 totalrevidiert
-aufgehoben
 
 GS Fundstelle
 GS 20, 739
@@ -846,6 +855,7 @@ GS 29, 373
 GS 29, 373
 GS 29, 267
 GS 29, 693
+GS 2013/046
 GS 29, 693
 GS 29, 693
 GS 24, 535
@@ -868,26 +878,30 @@ GS 29, 373
 GS 24, 535
 GS 26, 305
 GS 29, 693
-GS 29, 373
 
 412.31
 Element
+§ 19
 § 20
 § 21bis
 
 Beschluss
+30.08.2007
 30.08.2007
 31.01.2008
 
 Inkrafttreten
 01.01.2008
 01.01.2008
+01.01.2008
 
 Änderung
+aufgehoben
 aufgehoben
 totalrevidiert
 
 GS Fundstelle
+GS 29, 373
 GS 29, 373
 GS 29, 693
 
