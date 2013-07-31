@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.116"
 title: "Verordnung über die Liegenschaften des Kantons"
 lang: "de"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/3703/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/3704/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1099"
 format: "pdf"
 ---
@@ -14,13 +14,13 @@ format: "pdf"
 Verordnung
 über die Liegenschaften des Kantons
 (Liegenschaftsverordnung)
-Vom 17. August 2005 (Stand 1. Januar 2006)
+Vom 17. August 2005 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 27 Abs. 2 des Gesetzes über die Organisation des Regierungsrates und
-der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 1) sowie §§ 11
-Abs. 5 und 22 Abs. 2 des Dekretes über die Rechnungslegung und
-Vermögensverwaltung (DRV) vom 11. Januar 2005 2)
+der kantonalen Verwaltung (Organisationsgesetz) vom 26. März 1985 1) sowie die
+§§ 27 Abs. 4 und 37 Abs. 2 des Dekrets über die wirkungsorientierte Steuerung von
+Aufgaben und Finanzen (DAF) vom 5. Juni 2012 2), *
 beschliesst:
 
 1. Allgemeines
@@ -35,8 +35,8 @@ Für die Liegenschaften der Kantonsspitäler gelten das Spitalgesetz (SpiG) vom
 § 2
 Zuständigkeit und Zusammenarbeit
 1
-Für Planung, Bau und Verwaltung der Liegenschaften, für das Portfoliomanagement sowie für die Anmietung weiterer Objekte ist das Departement
-Finanzen und Ressourcen zuständig.
+Für Planung, Bau und Verwaltung der Liegenschaften, für das Portfoliomanagement sowie für die Anmietung weiterer Objekte ist das Departement Finanzen und
+Ressourcen zuständig.
 
 1)
 2)
@@ -44,10 +44,11 @@ Finanzen und Ressourcen zuständig.
 4)
 
 SAR 153.100
-SAR 612.110
+SAR 612.310
 SAR 331.200
 SAR 331.211
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2005 S. 630
 
 1
@@ -55,39 +56,29 @@ AGS 2005 S. 630
 612.116
 2
 
-Ausgenommen sind die aus Mitteln der Strassenrechnung finanzierten
-Liegenschaften, für welche das Departement Bau, Verkehr und Umwelt zuständig
-ist. Es beauftragt das Departement Finanzen und Ressourcen mit der Verwaltung
-(§§ 9 bis 11). Die Einzelheiten werden in einer Leistungsvereinbarung festgelegt.
+Ausgenommen sind die aus Mitteln der Strassenrechnung finanzierten Liegenschaften, für welche das Departement Bau, Verkehr und Umwelt zuständig ist. Es
+beauftragt das Departement Finanzen und Ressourcen mit der Verwaltung (§§ 9 bis
+11). Die Einzelheiten werden in einer Leistungsvereinbarung festgelegt.
 3
-Das Departement Finanzen und Ressourcen und die Bedürfnisdepartemente
-arbeiten insbesondere im Planungs- und Budgetierungsprozess, beim Abschluss von
-Leistungsvereinbarungen sowie bei der Einholung von Beiträgen Dritter zusammen.
+Das Departement Finanzen und Ressourcen und die Bedürfnisdepartemente arbeiten insbesondere im Planungs- und Budgetierungsprozess, beim Abschluss von Leistungsvereinbarungen sowie bei der Einholung von Beiträgen Dritter zusammen.
 4
-Mit dem Begriff Bedürfnisdepartemente sind in dieser Verordnung die
-Departemente, die Staatskanzlei sowie auch der Grosse Rat und die Gerichte
-gemeint, welche die Liegenschaften benutzen.
+Mit dem Begriff Bedürfnisdepartemente sind in dieser Verordnung die Departemente, die Staatskanzlei sowie auch der Grosse Rat und die Gerichte gemeint, welche die Liegenschaften benutzen.
 
 2. Planung und Bau
 § 3
 Raumbedarf
 1
-Über den Raumbedarf entscheidet der Regierungsrat auf Antrag des
-Bedürfnisdepartements.
+Über den Raumbedarf entscheidet der Regierungsrat auf Antrag des Bedürfnisdepartements.
 2
 Das Departement Finanzen und Ressourcen stellt die liegenschaftsfachlichen
 Grundlagen und die Beratung der Bedürfnisdepartemente sicher.
 § 4
 Investitions- und Unterhaltsplanung
 Das Departement Finanzen und Ressourcen führt eine langfristige Investitions- und
-Unterhaltsplanung, welche jährlich aktualisiert und als Grundlage mit dem
-Aufgaben- und Finanzplan dem Regierungsrat zur Genehmigung vorgelegt wird.
-Mit dieser Planung werden auch die Prioritäten bei Investitionen und im baulichen
-Unterhalt festgelegt.
+Unterhaltsplanung, welche jährlich aktualisiert und als Grundlage mit dem Aufgaben- und Finanzplan dem Regierungsrat zur Genehmigung vorgelegt wird. Mit dieser Planung werden auch die Prioritäten bei Investitionen und im baulichen Unterhalt festgelegt.
 2
-Zeichnen sich wesentliche Abweichungen von der Investitions- und
-Unterhaltsplanung ab, unterbreitet das Departement Finanzen und Ressourcen dem
-Regierungsrat Bericht und Antrag.
+Zeichnen sich wesentliche Abweichungen von der Investitions- und Unterhaltsplanung ab, unterbreitet das Departement Finanzen und Ressourcen dem Regierungsrat
+Bericht und Antrag.
 1
 
 § 5
@@ -101,49 +92,39 @@ Baubeiträge Dritter gehen zu Gunsten der Baukredite.
 2
 
 612.116
-
 3. Kauf, Tausch, Verkauf, Baurechte und Grunddienstbarkeiten
 § 6
 Liegenschaften des Finanzvermögens
 1
 Bei Liegenschaften des Finanzvermögens entscheidet über Kauf, Verkauf, Tausch,
-Erwerb und Gewährung eines Baurechts sowie über die Errichtung von
-Grunddienstbarkeiten
+Erwerb und Gewährung eines Baurechts sowie über die Errichtung von Grunddienstbarkeiten
 a)
 bei aus Mitteln der Strassenrechnung finanzierten Liegenschaften bis zum
 Betrag von 1 Mio. Franken das Departement Bau, Verkehr und Umwelt,
 b)
-bei den übrigen Liegenschaften bis zum Betrag von 1 Mio. Franken das
-Departement Finanzen und Ressourcen,
+bei den übrigen Liegenschaften bis zum Betrag von 1 Mio. Franken das Departement Finanzen und Ressourcen,
 c)
 bei höheren Beträgen der Regierungsrat.
 2
 Mit dem Abschluss, der Änderung und der Auflösung der Verträge sowie mit der
-Anmeldung im Grundbuch ist das Departement Bau, Verkehr und Umwelt zu
-beauftragen. Anmerkungen und Vormerkungen sowie ähnliche Geschäfte von
-geringer Bedeutung kann das Departement Finanzen und Ressourcen selber
-erledigen.
+Anmeldung im Grundbuch ist das Departement Bau, Verkehr und Umwelt zu beauftragen. Anmerkungen und Vormerkungen sowie ähnliche Geschäfte von geringer
+Bedeutung kann das Departement Finanzen und Ressourcen selber erledigen.
 § 7
 Liegenschaften des Verwaltungsvermögens
-Bei Liegenschaften des Verwaltungsvermögens entscheiden im Rahmen des
-bewilligten Globalbudgets beziehungsweise der bewilligten Jahrestranche des
-Globalkredits über Kauf, Verkauf, Tausch, Erwerb und Gewährung eines Baurechts
-sowie über die Errichtung von Grunddienstbarkeiten
+Bei Liegenschaften des Verwaltungsvermögens entscheiden im Rahmen von beschlossenen Verpflichtungskrediten und beschlossenen Budgetmitteln über Kauf,
+Verkauf, Tausch, Erwerb und Gewährung eines Baurechts sowie über die Errichtung
+von Grunddienstbarkeiten *
 a)
 bei aus Mitteln der Strassenrechnung finanzierten Liegenschaften bis zum
 Betrag von 1 Mio. Franken das Departement Bau, Verkehr und Umwelt,
 b)
-bei den übrigen Liegenschaften bis zum Betrag von 1 Mio. Franken das
-Departement Finanzen und Ressourcen mit Zustimmung des
-Bedürfnisdepartements,
+bei den übrigen Liegenschaften bis zum Betrag von 1 Mio. Franken das Departement Finanzen und Ressourcen mit Zustimmung des Bedürfnisdepartements,
 c)
 bei höheren Beträgen sowie bei Differenzen der Regierungsrat.
 2
 Mit dem Abschluss, der Änderung und der Auflösung der Verträge sowie mit der
-Anmeldung im Grundbuch ist das Departement Bau, Verkehr und Umwelt zu
-beauftragen. Anmerkungen und Vormerkungen sowie ähnliche Geschäfte von
-geringer Bedeutung kann das Departement Finanzen und Ressourcen selber
-erledigen.
+Anmeldung im Grundbuch ist das Departement Bau, Verkehr und Umwelt zu beauftragen. Anmerkungen und Vormerkungen sowie ähnliche Geschäfte von geringer
+Bedeutung kann das Departement Finanzen und Ressourcen selber erledigen.
 1
 
 4. Anmietung von Objekten
@@ -151,16 +132,16 @@ erledigen.
 Zuständigkeit
 1
 Über die Anmietung von Objekten entscheidet im Rahmen der bewilligten Kredite
-das Departement Finanzen und Ressourcen mit Zustimmung des
-Bedürfnisdepartements. Bei Differenzen entscheidet der Regierungsrat.
+das Departement Finanzen und Ressourcen mit Zustimmung des Bedürfnisdepartements. Bei Differenzen entscheidet der Regierungsrat.
+2
+Abschluss, Änderung und Auflösung sämtlicher Mietverträge erfolgen durch das
+Departement Finanzen und Ressourcen.
+
 3
 
 612.116
-2
-
-Abschluss, Änderung und Auflösung sämtlicher Mietverträge erfolgen durch das
-Departement Finanzen und Ressourcen.
 3
+
 Ausgenommen sind die Mietverträge für die Asylbewerberunterkünfte, für welche
 das Departement Gesundheit und Soziales zuständig ist.
 
@@ -168,31 +149,24 @@ das Departement Gesundheit und Soziales zuständig ist.
 § 9
 Administrative Verwaltung
 1
-Das Departement Finanzen und Ressourcen regelt die Einzelheiten mit dem
-Bedürfnisdepartement in einer Leistungsvereinbarung. Mit verwaltungsexternen
-Benutzerinnen und Benutzern sowie mit selbständigen Staatsanstalten schliesst das
+Das Departement Finanzen und Ressourcen regelt die Einzelheiten mit dem Bedürfnisdepartement in einer Leistungsvereinbarung. Mit verwaltungsexternen Benutzerinnen und Benutzern sowie mit selbständigen Staatsanstalten schliesst das
 Departement Finanzen und Ressourcen Miet- oder Pachtverträge ab.
 2
-Für die zeitlich begrenzte entgeltliche Abgabe zur Benutzung sind die
-Bedürfnisdepartemente beziehungsweise die von ihnen ermächtigten Stellen
-zuständig.
+Für die zeitlich begrenzte entgeltliche Abgabe zur Benutzung sind die Bedürfnisdepartemente beziehungsweise die von ihnen ermächtigten Stellen zuständig.
 3
-In begründeten Fällen kann der Regierungsrat das Bedürfnisdepartement zur
-Weitervermietung oder Verpachtung von Objekten ermächtigen. Die Miet- und
-Pachtzinsen sind zu Gunsten des Liegenschaftsunterhalts zu verbuchen.
+In begründeten Fällen kann der Regierungsrat das Bedürfnisdepartement zur Weitervermietung oder Verpachtung von Objekten ermächtigen. Die Miet- und Pachtzinsen sind zu Gunsten des Liegenschaftsunterhalts zu verbuchen.
 § 10
 Baulicher Unterhalt
-1
 Das Departement Finanzen und Ressourcen besorgt den baulichen Unterhalt. Bei
-Liegenschaften des Verwaltungsvermögens ist die Zustimmung des
-Bedürfnisdepartements einzuholen; bei Differenzen entscheidet der Regierungsrat.
+Liegenschaften des Verwaltungsvermögens ist die Zustimmung des Bedürfnisdepartements einzuholen; bei Differenzen entscheidet der Regierungsrat.
 2
 Das Departement Finanzen und Ressourcen kann die Ausführung des baulichen
 Unterhalts im Einzelfall an das Bedürfnisdepartement oder an Dritte delegieren. Die
-liegenschaftsfachliche Aufsicht sowie Budgetierung und Zahlungsvollzug
-verbleiben beim Departement Finanzen und Ressourcen.
+liegenschaftsfachliche Aufsicht sowie Budgetierung und Zahlungsvollzug verbleiben beim Departement Finanzen und Ressourcen.
 3
 Die Einzelheiten werden in der Leistungsvereinbarung gemäss § 9 festgelegt.
+1
+
 § 11
 Betrieb
 Der Betrieb umfasst jene Leistungen, welche gemäss Art. 257a und 257b OR 1) mit
@@ -201,10 +175,12 @@ den Nebenkosten abgegolten werden.
 Grundsätzlich ist der Betrieb Sache des Bedürfnisdepartements.
 3
 Bei den kantonseigenen Bauten und den Mietobjekten der Zentralverwaltung sowie
-der Bezirksstellen übernimmt das Departement Finanzen und Ressourcen den
-Betrieb beziehungsweise die Nebenkosten. Bei Mietobjekten der übrigen
-Verwaltung übernimmt das Departement Finanzen und Ressourcen die
-Nebenkosten, falls solche im Mietvertrag vereinbart wurden.
+der Bezirksstellen übernimmt das Departement Finanzen und Ressourcen den Betrieb beziehungsweise die Nebenkosten. Bei Mietobjekten der übrigen Verwaltung
+übernimmt das Departement Finanzen und Ressourcen die Nebenkosten, falls solche
+im Mietvertrag vereinbart wurden.
+4
+Parkanlagen, die einer besonderen Pflege bedürfen, welche das normale Mass des
+Gebäudeumschwungs überschreitet, kann das Departement Finanzen und Ressourcen zu Pflege und Unterhalt ohne Verrechnung übernehmen. Bei Differenzen entscheidet der Regierungsrat.
 1
 
 1)
@@ -214,27 +190,20 @@ Nebenkosten, falls solche im Mietvertrag vereinbart wurden.
 SR 220
 
 612.116
-4
-
-Parkanlagen, die einer besonderen Pflege bedürfen, welche das normale Mass des
-Gebäudeumschwungs überschreitet, kann das Departement Finanzen und
-Ressourcen zu Pflege und Unterhalt ohne Verrechnung übernehmen. Bei
-Differenzen entscheidet der Regierungsrat.
 5
+
 Die Einzelheiten werden in der Leistungsvereinbarung gemäss § 9 festgelegt.
+
 § 12
 Benutzeraufgaben
 Mit der Benutzung der Liegenschaft zusammenhängende Aufgaben, welche nicht
 als Betrieb gelten, sind grundsätzlich Sache des Bedürfnisdepartements.
 2
 Das Departement Finanzen und Ressourcen übernimmt ohne Verrechnung die
-Gebäudereinigung für die Zentralverwaltung sowie die Entsorgung für die
-Zentralverwaltung und für die Bezirksstellen; der Regierungsrat erlässt Weisungen
-über den Umfang der Gebäudereinigung und Entsorgung.
+Gebäudereinigung für die Zentralverwaltung sowie die Entsorgung für die Zentralverwaltung und für die Bezirksstellen; der Regierungsrat erlässt Weisungen über den
+Umfang der Gebäudereinigung und Entsorgung.
 3
-Das Departement Finanzen und Ressourcen kann vom Bedürfnisdepartement
-weitere Aufgaben im Zusammenhang mit Liegenschaften gegen Verrechnung der
-Vollkosten übernehmen.
+Das Departement Finanzen und Ressourcen kann vom Bedürfnisdepartement weitere Aufgaben im Zusammenhang mit Liegenschaften gegen Verrechnung der Vollkosten übernehmen.
 4
 Die Einzelheiten werden in der Leistungsvereinbarung gemäss § 9 festgelegt.
 1
@@ -243,8 +212,7 @@ Die Einzelheiten werden in der Leistungsvereinbarung gemäss § 9 festgelegt.
 Betriebseinrichtung und Ausstattung
 Bei Neubau und Neuzumietung erfolgt die Erstausstattung (inklusive Mobiliar) im
 Rahmen des Baukredits durch das Departement Finanzen und Ressourcen. Nach der
-Übergabe an die Benutzerinnen und Benutzer erfolgen Unterhalt und
-Ersatzanschaffungen durch das Bedürfnisdepartement.
+Übergabe an die Benutzerinnen und Benutzer erfolgen Unterhalt und Ersatzanschaffungen durch das Bedürfnisdepartement.
 2
 Das Departement Finanzen und Ressourcen schliesst mit Mobiliarlieferfirmen
 Rahmenverträge ab, welche den Bedürfnisdepartementen günstige Konditionen
@@ -275,14 +243,13 @@ Mietzins, bei Mietobjekten der effektiv bezahlte Mietzins, sowie die Nebenkosten
 § 15
 Änderung bisherigen Rechts
 1
-Die Verordnung über die Verwaltung und Benützung der Klosterkirche
-Königsfelden vom 6. Juli 1987 1) wird wie folgt geändert:
+Die Verordnung über die Verwaltung und Benützung der Klosterkirche Königsfelden vom 6. Juli 1987 1) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 16
 Inkrafttreten
+Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2006 in Kraft.
+
 1
-Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
-1. Januar 2006 in Kraft.
 
 Aarau, 17. August 2005
 
@@ -297,3 +264,53 @@ DR. GRÜNENFELDER
 6
 
 AGS 1996 S. 210 (SAR 495.331)
+
+612.116
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+05.12.2012
+05.12.2012
+
+Inkrafttreten
+01.08.2013
+01.08.2013
+
+Element
+Ingress
+§ 7 Abs. 1
+
+Änderung
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2013/1-17
+AGS 2013/1-17
+
+7
+
+612.116
+
+Änderungstabelle - Nach Paragraph
+Element
+Ingress
+§ 7 Abs. 1
+
+8
+
+Beschluss
+05.12.2012
+05.12.2012
+
+Inkrafttreten
+01.08.2013
+01.08.2013
+
+Änderung
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2013/1-17
+AGS 2013/1-17
