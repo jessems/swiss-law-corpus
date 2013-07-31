@@ -3,116 +3,79 @@ jurisdiction: "NE"
 number: "805.302"
 title: "Arrêté sur les sites pollués"
 lang: "fr"
-version: "2009-02-11"
-source: "https://www.lexfind.ch/tolv/63875/fr"
+version: "2013-08-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/805.302.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12205"
-format: "pdf"
+format: "portal-html"
 ---
 
-805.302
-11
-février
-2009
+11 février 2009
 
-Arrêté
-sur les sites pollués (AsiPol)
+Arrêté sur les sites pollués (AsiPol)
+
+[^1]
+
+Etat au 1<sup>er</sup> août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la protection de l‘environnement (LPE), du 7 octobre 19831);
-vu l'ordonnance sur l’assainissement des sites pollués (OSites), du 26 août
-19982);
-vu l'ordonnance relative à la taxe pour l’assainissement des sites contaminés
-(OTAS), du 26 septembre 20083);
-vu la loi cantonale concernant le traitement des déchets, du 13 octobre 19864);
-vu la loi sur les subventions, du 1er février 19995);
-sur la proposition du conseiller d'Etat, chef du Département de la gestion du
-territoire,
+
+vu la loi sur la protection de l‘environnement (LPE), du 7 octobre 1983[^2];
+
+vu l'ordonnance sur l’assainissement des sites pollués (OSites), du 26 août 1998[^3];
+
+vu l'ordonnance relative à la taxe pour l’assainissement des sites contaminés (OTAS), du 26 septembre 2008[^4];
+
+vu la loi cantonale concernant le traitement des déchets, du 13 octobre 1986[^5];
+
+vu la loi sur les subventions, du 1er février 1999[^6];
+
+sur la proposition du conseiller d'Etat, chef du Département de la gestion du territoire,
+
 arrête:
 
-Département
+###### Article premier[^7] Département
 
-Article premier 1Le Département de la gestion du territoire (ci-après: le
-département) est chargé de l'application de la législation fédérale dans le
-domaine des sites pollués.
-2
+<sup>1</sup> Le Département du développement territorial et de l'environnement (ci-après: le département) est chargé de l'application de la législation fédérale dans le domaine des sites pollués.
 
-Il peut émettre des directives.
+<sup>2</sup> Il peut émettre des directives.
 
-Service
+###### Art. 2 Service
 
-Art. 2 1 Le service de la protection de l’environnement (ci-après: le service)
-est l'organe d'exécution du département.
-2
+<sup>1</sup> Le service de la protection de l’environnement (ci-après: le service) est l'organe d'exécution du département.
 
-Sauf disposition contraire, il est l'autorité compétente en matière de sites
-pollués et a notamment pour tâches de:
-a) communiquer les données inscrites au cadastre aux détenteurs des sites
-pollués et tenir à jour le cadastre des sites pollués par les déchets;
-b) demander et évaluer les mesures d'investigation, de surveillance ou
-d'assainissement nécessaires et valider leurs conclusions, dans le cas de
-découverte de pollutions ou pour les cas recensés dans le cadastre
-neuchâtelois des sites pollués (CANEPO);
-c) veiller à la coordination des mesures dans le domaine des autorisations de
-construire;
-d) conseiller les instances et personnes concernées;
-e) veiller au respect des directives techniques publiées par la Confédération;
-f) examiner et se déterminer sur la participation financière aux mesures sur la
-base des dispositions légales fédérales, cantonales et d'une planification
-financière;
-o
+<sup>2</sup> Sauf disposition contraire, il est l'autorité compétente en matière de sites pollués et a notamment pour tâches de:
 
-FO 2009 N 6
-1
-RS 814.01
-2
-RS 814.680
-3
-RS 814.681
-4
-RSN 805.30
-5
-RSN 601.8
+- a) communiquer les données inscrites au cadastre aux détenteurs des sites pollués et tenir à jour le cadastre des sites pollués par les déchets;
+- b) demander et évaluer les mesures d'investigation, de surveillance ou d'assainissement nécessaires et valider leurs conclusions, dans le cas de découverte de pollutions ou pour les cas recensés dans le cadastre neuchâtelois des sites pollués (canepo);
+- c) veiller à la coordination des mesures dans le domaine des autorisations de construire;
+- d) conseiller les instances et personnes concernées;
+- e) veiller au respect des directives techniques publiées par la Confédération;
+- f) examiner et se déterminer sur la participation financière aux mesures sur la base des dispositions légales fédérales, cantonales et d'une planification financière;
+- g) rendre les décisions en matière de répartition des coûts d'assainissement, au sens du droit fédéral.
 
-1
+###### Art. 3 Participation financière
 
-805.302
-g) rendre les décisions en matière de répartition des coûts d'assainissement,
-au sens du droit fédéral.
-Participation
-financière
+<sup>1</sup> Sur la base de critères techniques et financiers, le service évalue les mesures qui bénéficient d'une participation financière du canton. Les prestations de tiers ayant trait à ces mesures doivent en principe avoir fait l'objet de plusieurs offres.
 
-Art. 3 1Sur la base de critères techniques et financiers, le service évalue les
-mesures qui bénéficient d'une participation financière du canton. Les
-prestations de tiers ayant trait à ces mesures doivent en principe avoir fait
-l'objet de plusieurs offres.
-2
+<sup>2</sup> Les projets d'investigation et d'assainissement doivent préalablement être soumis au service, même lorsqu'ils émanent d'initiatives privées*.*
 
-Les projets d'investigation et d'assainissement doivent préalablement être
-soumis au service, même lorsqu'ils émanent d'initiatives privées.
-Emoluments
+###### Art. 4 Emoluments
 
-Art. 4 1Le service peut percevoir des émoluments, notamment pour les
-demandes de renseignements et d'autres prestations dans le domaine des
-sites pollués.
-2
+<sup>1</sup> Le service peut percevoir des émoluments, notamment pour les demandes de renseignements et d'autres prestations dans le domaine des sites pollués.
 
-L'arrêté concernant le tarif des émoluments perçus par le service de la
-protection de l'environnement, du 21 novembre 19946), est applicable.
-Entrée en vigueur
+<sup>2</sup> L'arrêté concernant le tarif des émoluments perçus par le service de la protection de l'environnement, du 21 novembre 1994[^8], est applicable.
 
-Art. 5
+###### Art. 5 Entrée en vigueur
 
-1
+<sup>1</sup> Le présent arrêté entre immédiatement en vigueur.
 
-Le présent arrêté entre immédiatement en vigueur.
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-6
-
-2
-
-RSN 461.05
+[^1]: FO 2009 No 6
+[^2]: RS 814.01
+[^3]: RS 814.680
+[^4]: RS 814.681
+[^5]: RSN 805.30
+[^6]: RSN 601.8
+[^7]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1<sup>er</sup> août 2013.
+[^8]: RSN 461.05
