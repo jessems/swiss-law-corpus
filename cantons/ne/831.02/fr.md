@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.02"
 title: "Arrêté fixant les normes pour le calcul de l'aide matérielle"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/56752/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56754/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10749"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ fixant les normes pour le calcul de l'aide matérielle
 
 Etat au
 er
-1 janvier 2012
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 38 de la loi sur l'action sociale (LASoc), du 25 juin 19961);
@@ -627,7 +627,7 @@ Art. 26 Le présent arrêté entre en vigueur le 1er janvier 1999.
 
 Publication
 
-Art. 2722) Le Département de la santé et des affaires sociales est chargé de
+Art. 2722) Le Département de l'économie et de l'action sociale est chargé de
 l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
 au Recueil de la législation neuchâteloise.
 
@@ -637,6 +637,10 @@ au Recueil de la législation neuchâteloise.
 o
 
 FO 1996 N 91
-Teneur selon A du 31 octobre 2005 (FO 2005 N° 85)
+Teneur selon A du 31 octobre 2005 (FO 2005 N° 85). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 
 7
