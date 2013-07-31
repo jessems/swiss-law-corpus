@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.420.12"
 title: "Arrêté concernant l'enseignement à temps partiel au cours des sept premières années de la scolarité obligatoire"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/55224/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55225/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10397"
 format: "pdf"
 ---
@@ -20,12 +20,11 @@ sept premières années de la scolarité obligatoire1)
 
 Etat au
 er
-1 août 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
-2)
-du 4 février 1981 , et son règlement d'application pour le personnel des
+du 4 février 19812), et son règlement d'application pour le personnel des
 établissements d'enseignement public, du 14 juillet 19823);
 sur la proposition du conseiller d'Etat, chef du département de l'Instruction
 publique,
@@ -49,14 +48,11 @@ instituée.
 
 CHAPITRE 2
 Procédure d'engagement
-5)
-
 Bénéficiaires
 
-Art. 2 Peut solliciter un enseignement à temps partiel toute personne
+Art. 25) Peut solliciter un enseignement à temps partiel toute personne
 porteuse des titres exigés par la loi sur l'organisation scolaire (LOS), du 28
-6)
-mars 1984 .
+mars 19846).
 
 Décision de
 l'autorité
@@ -117,14 +113,9 @@ CHAPITRE 4
 Statut des enseignants à temps partiel
 Période d'essai
 
-8)
-
-1
-
-Art. 6
-Dans une première phase, l'engagement des enseignants à temps
-partiel est temporaire et s'effectue pour la durée d'une année scolaire
-complète considérée comme période d'essai.
+Art. 68) 1Dans une première phase, l'engagement des enseignants à temps
+partiel est temporaire et s'effectue pour la durée d'une année scolaire complète
+considérée comme période d'essai.
 2
 
 Cette période d'essai peut être prolongée pour une année scolaire
@@ -142,12 +133,10 @@ procéder à la nomination de chacun des deux enseignants à un poste partiel.
 
 Dans le cas contraire, chacun des deux enseignants retrouve son statut
 antérieur, sous réserve des postes à disposition.
-9)
-
 Changement de
 statut
 
-Art. 8 Dès que leur titularisation à temps partiel est intervenue, les
+Art. 89) Dès que leur titularisation à temps partiel est intervenue, les
 enseignants intéressés ne peuvent revenir à une activité à temps complet que
 si un poste devient vacant dans leur cercle scolaire ou, le cas échéant, en
 présentant leur candidature dans un autre cercle scolaire.
@@ -167,6 +156,7 @@ Statut financier
 Art. 10 Les conditions légales et réglementaires concernant le statut, la
 caisse de pensions et la caisse de remplacement sont applicables au
 personnel enseignant à temps partiel.
+
 8)
 9)
 
@@ -179,34 +169,32 @@ er
 Teneur selon A du 6 juillet 2011 (FO 2011 N° 27) avec effet au 1 août 2011
 
 410.420.12
-
 CHAPITRE 5
 Dispositions finales et transitoires
 Entrée en vigueur
 
 Art. 11 Le présent arrêté entre en vigueur le 20 août 1990. Il abroge et
 remplace l'arrêté concernant l'enseignement à mi-temps, du 19 décembre
-10)
-1983 .
+198310).
 
 Application
 
-Art. 12
-Le Département de l'éducation, de la culture et des sports est
-chargé de son application. Les enseignants nommés à mi-temps demeurent
-au bénéfice de la situation acquise.
+Art. 1211) Le Département de l'éducation et de la famille est chargé de son
+application. Les enseignants nommés à mi-temps demeurent au bénéfice de la
+situation acquise.
 
 Publication
 
 Art. 13 Le présent arrêté sera publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-11)
-
 10)
 11)
 
 RLN X 71
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 3
