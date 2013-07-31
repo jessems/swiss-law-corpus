@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.100"
 title: "Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.100/versions/1524/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/931.100/versions/1762/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/72"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Waldgesetz des Kantons Aargau
 
 (AWaG)
 
-Vom 01.07.1997 (Stand 01.01.2013)
+Vom 01.07.1997 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -106,7 +106,7 @@ beschliesst:
 
 <sup>4</sup> Das Departement kann von der pflichtigen Person eine Sicherheitsleistung verlangen.
 
-<sup>5</sup> Der Kanton verwendet die Ausgleichsabgaben für Leistungen gemäss § 25.
+<sup>5</sup> … \*
 
 ###### § 9 Ausführungsbestimmungen
 
@@ -258,7 +258,7 @@ beschliesst:
 
 ###### § 26a \* Programmvereinbarungen mit dem Bund
 
-<sup>1</sup> Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss Art. 36–38 des Bundesgesetzes über den Wald (Waldgesetz, WaG) vom 4. Oktober 1991[^3].
+<sup>1</sup> Der Regierungsrat ist im Rahmen der beschlossenen Budgetmittel und Verpflichtungskredite sowie der beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss Art. 36–38 des Bundesgesetzes über den Wald (Waldgesetz, WaG) vom 4. Oktober 1991[^3]. \*
 
 # 5. Organisation und Verfahren
 
@@ -436,6 +436,8 @@ i.V. Meier
 | 24.05.2011 | 01.01.2012 | § 39 Abs. 3 | geändert | 2011/6-07 |
 | 06.12.2011 | 01.01.2013 | § 8 Abs. 3 | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 33 Abs. 2 | geändert | 2012/5-02 |
+| 05.06.2012 | 01.08.2013 | § 8 Abs. 5 | aufgehoben | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 26a Abs. 1 | geändert | 2013/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -443,8 +445,10 @@ i.V. Meier
 |---|---|---|---|---|
 | Erlass | 01.07.1997 | 01.03.1999 | Erstfassung | 1999 S. 1 |
 | § 8 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 8 Abs. 5 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 | § 26 Abs. 1 | 24.05.2011 | 01.01.2012 | geändert | 2011/6-07 |
 | § 26a | 26.06.2007 | 01.01.2008 | eingefügt | 2007 S. 337 |
+| § 26a Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 30 Abs. 2 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 226 |
 | § 30 Abs. 3 | 11.01.2005 | 01.08.2005 | aufgehoben | 2005 S. 226 |
 | § 33 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
