@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.521"
 title: "Arrêté définissant les modalités d'appréciation du travail des élèves et les critères de promotion dans l'enseignement primaire"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60704/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60706/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11490"
 format: "pdf"
 ---
@@ -15,12 +15,13 @@ février
 2005
 
 Arrêté
-définissant les modalités d'appréciation
-du travail des élèves et les critères de promotion
-dans l'enseignement primaire
+définissant les modalités d'appréciation du travail des
+élèves et les critères de promotion dans l'enseignement
+primaire
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation scolaire, du 28 mars 19841);
@@ -62,8 +63,9 @@ lettres ou de commentaires.
 2
 
 Les codes A, B, C et D ont les significations suivantes:
+o
 
-FO 2005 No 15
+FO 2005 N 15
 1)
 RSN 410.10
 2)
@@ -115,8 +117,8 @@ En 3e année, l’allemand fait l’objet d’un commentaire.
 Epreuves
 cantonales
 
-Art. 56) En fin d’année scolaire, le Département de l’éducation, de la culture et
-des sports (ci-après: le département) organise:
+Art. 56) En fin d’année scolaire, le Département de l’éducation et de la famille
+(ci-après: le département) organise:
 a) des épreuves de référence pour les élèves de tous les degrés qui servent à
 mesurer l’acquisition des objectifs du programme;
 b) des épreuves d’évaluation des connaissances pour les élèves de 3e et de 5e
@@ -161,12 +163,14 @@ Au terme des cycles, il certifie la promotion ou la non-promotion de l’élève
 
 Une rubrique est ouverte aux enseignants des cours de langue et de culture
 d’origine.
-
 6)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 410.521
 Séance des
@@ -224,7 +228,6 @@ La promotion de 5e année à l’école secondaire est soumise à l’obtention 
 code A, B ou C dans sept disciplines au moins parmi les huit disciplines
 évaluées par un code. Le code D en français ou en mathématiques entraîne la
 non-promotion.
-
 3
 
 Sont réservés les cas particuliers.
