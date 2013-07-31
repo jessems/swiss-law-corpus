@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.471.12"
 title: "Reglement über die Fachmaturitäten"
 lang: "de"
-version: "2010-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.471.12/versions/3516/show_as_json"
+version: "2013-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.471.12/versions/4054/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16388"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Fachmaturitäten
 
-Vom 26.06.2007 (Stand 01.08.2010)
+Vom 26.06.2007 (Stand 01.08.2013)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
 
@@ -108,7 +108,7 @@ verfügt:
 <sup>2</sup> Der Unterricht dauert ein Semester und umfasst:
 
 - a) Deutsch (2 Wochenlektionen);
-- b) Französisch (4 Wochenlektionen, davon 2 in Halbklassenunterricht);
+- b)\* Französisch oder Englisch (4 Wochenlektionen);
 - c) Mathematik (3 Wochenlektionen);
 - d) Biologie (2 Wochenlektionen);
 - e) Chemie (2 Wochenlektionen);
@@ -117,6 +117,12 @@ verfügt:
 - h) Geografie (2 Wochenlektionen).
 
 <sup>3</sup> Ergänzend vertiefen und erweitern die Schüler und Schülerinnen den Unterricht in Absprache mit den Fachlehrpersonen selbstständig.
+
+###### § 13<sup>bis</sup>\* Befreiung vom Unterricht und von der Prüfung
+
+<sup>1</sup> Wer in Französisch oder in Englisch ein international anerkanntes Sprachenzertifikat auf mindestens Niveau B2 des Gemeinsamen Europäischen Referenzrahmens (GER) erworben hat, kann vom Unterricht und von der Prüfung befreit werden. Die im Zertifikat nachgewiesenen Leistungen werden in die Prüfungsnote umgerechnet.
+
+<sup>2</sup> Das Aide-mémoire IV der Eidgenössischen Berufsmaturitätskommission EBMK (Stand 19. November 2009) Empfehlung an die Schulen betreffend den Einbezug externer Sprachdiplome in den Berufsmaturitätsabschluss findet Anwendung[^2].
 
 ###### § 14 Fachmaturitätsarbeit
 
@@ -140,35 +146,36 @@ verfügt:
 
 <sup>2</sup> Es werden geprüft:
 
-- a) Deutsch: schriftlich (3 Stunden) und mündlich (15 Minuten);
-- b) Französisch: schriftlich (2 ½ Stunden) und mündlich (15 Minuten);
-- c) Mathematik: schriftlich (3 Stunden);
+- a)\* Deutsch: schriftlich (180 Minuten) und mündlich (15 Minuten);
+- b)\* Französisch oder Englisch: schriftlich (120 Minuten) und mündlich (15 Minuten);
+- c)\* Mathematik: schriftlich (120 Minuten) und mündlich (15 Minuten);
 - d) Naturwissenschaften:
-  -  Biologie: mündlich (15 Minuten);
-  -  Chemie und Physik: mündlich (15 Minuten);
+  -  Biologie: schriftlich (60 Minuten) oder mündlich (15 Minuten);
+  -  Chemie: schriftlich (60 Minuten) oder mündlich (15 Minuten);
+  -  Physik: schriftlich (60 Minuten) oder mündlich (15 Minuten);
 - e) Geistes- und Sozialwissenschaften:
-  -  Geschichte: mündlich (15 Minuten);
-  -  Geografie: mündlich (15 Minuten).
+  -  Geschichte: schriftlich (60 Minuten) oder mündlich (15 Minuten);
+  -  Geografie: schriftlich (60 Minuten) oder mündlich (15 Minuten).
 
-<sup>3</sup> Von den Prüfungen in Französisch kann dispensiert werden, wer ein international anerkanntes Sprachenzertifikat Niveau B2 erworben hat. Das Zertifikat wird entsprechend in die Prüfungsnote umgerechnet.
+<sup>3</sup> Die Abteilungsleitung der Fachmittelschule bestimmt die Form der Prüfungen in den Naturwissenschaften und in den Geistes- und Sozialwissenschaften.\*
 
-###### § 17 Prüfungsnoten
+###### § 17 Bewertung der Prüfung\*
 
-<sup>1</sup> In Deutsch und Französisch zählen die schriftliche und die mündliche Prüfung je zur Hälfte. In den Natur- sowie den Geistes- und Sozialwissenschaften zählen die Teilnoten je zur Hälfte.
+<sup>1</sup> Die Noten der fünf Prüfungsfächer setzen sich aus den Teilnoten der einzelnen Prüfungen zusammen. Sie werden auf ganze oder halbe Noten gerundet.\*
 
-###### § 18 Abschluss
+###### § 18 Bestehen der Prüfung\*
 
 <sup>1</sup> Die Fachmaturität wird erteilt, wenn
 
-- a) der Durchschnitt aller fünf Prüfungsnoten und der Gesamtnote für die Fachmaturitätsarbeit mindestens 4 beträgt;
-- b) höchstens zwei dieser Noten ungenügend sind;
+- a)\* der Durchschnitt aller fünf Noten der Prüfungsfächer und der Gesamtnote für die Fachmaturitätsarbeit mindestens 4 beträgt;
+- b)\* höchstens zwei Noten der Prüfungsfächer ungenügend sind;
 - c) die Summe der Notenabweichungen von 4 nach unten nicht mehr als 1 beträgt.
 
-###### § 19 Wiederholung der Prüfungen
+###### § 19 Wiederholung der Prüfung\*
 
-<sup>1</sup> Wer die Abschlussprüfungen nicht bestanden hat oder ausgeschlossen worden ist, kann sie einmal am nächsten Prüfungstermin wiederholen.
+<sup>1</sup> Wer die Fachmaturitätsprüfung nicht bestanden hat, kann sie einmal an der nächsten Prüfungssession wiederholen.\*
 
-<sup>2</sup> In diesem Fall wird die Prüfung in den Fächern abgelegt, in denen keine genügende Prüfungsnote erreicht wurde.
+<sup>2</sup> Die Wiederholung umfasst sämtliche Prüfungsfächer, in denen keine genügende Prüfungsnote erreicht wurde.\*
 
 # 4. Kosten
 
@@ -212,6 +219,25 @@ GS 102, 166
 | 30.03.2010 | 01.08.2010 | § 11 Abs. 1 | geändert | - |
 | 30.03.2010 | 01.08.2010 | § 12 Abs. 4 | geändert | - |
 | 30.03.2010 | 01.08.2010 | § 15 Abs. 4 | geändert | - |
+| 19.11.2012 | 01.08.2013 | § 13 Abs. 2, b) | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 13<sup>bis</sup> | eingefügt | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 2, a) | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 2, b) | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 2, c) | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 2, d), 1. | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 2, d), 2. | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 2, d), 3. | eingefügt | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 2, e), 1. | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 2, e), 2. | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 16 Abs. 3 | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 17 | Sachüberschrift geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 17 Abs. 1 | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 18 | Sachüberschrift geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 18 Abs. 1, a) | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 18 Abs. 1, b) | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 19 | Sachüberschrift geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 19 Abs. 1 | geändert | GS 2012, 77 |
+| 19.11.2012 | 01.08.2013 | § 19 Abs. 2 | geändert | GS 2012, 77 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -221,7 +247,27 @@ GS 102, 166
 | § 9 | 30.03.2010 | 01.08.2010 | totalrevidiert | - |
 | § 11 Abs. 1 | 30.03.2010 | 01.08.2010 | geändert | - |
 | § 12 Abs. 4 | 30.03.2010 | 01.08.2010 | geändert | - |
+| § 13 Abs. 2, b) | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 13<sup>bis</sup> | 19.11.2012 | 01.08.2013 | eingefügt | GS 2012, 77 |
 | § 15 Abs. 4 | 30.03.2010 | 01.08.2010 | geändert | - |
+| § 16 Abs. 2, a) | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 16 Abs. 2, b) | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 16 Abs. 2, c) | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 16 Abs. 2, d), 1. | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 16 Abs. 2, d), 2. | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 16 Abs. 2, d), 3. | 19.11.2012 | 01.08.2013 | eingefügt | GS 2012, 77 |
+| § 16 Abs. 2, e), 1. | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 16 Abs. 2, e), 2. | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 16 Abs. 3 | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 17 | 19.11.2012 | 01.08.2013 | Sachüberschrift geändert | GS 2012, 77 |
+| § 17 Abs. 1 | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 18 | 19.11.2012 | 01.08.2013 | Sachüberschrift geändert | GS 2012, 77 |
+| § 18 Abs. 1, a) | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 18 Abs. 1, b) | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 19 | 19.11.2012 | 01.08.2013 | Sachüberschrift geändert | GS 2012, 77 |
+| § 19 Abs. 1 | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
+| § 19 Abs. 2 | 19.11.2012 | 01.08.2013 | geändert | GS 2012, 77 |
 | § 22 Abs. 3 | 11.03.2009 | 01.01.2009 | aufgehoben | - |
 
 [^1]: BGS 414.11.
+[^2]: Die Empfehlung kann unter folgender Adresse eingesehen werden: www.bbt.admin.ch.
