@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.221.0"
 title: "Règlement organique du Centre cantonal de formation professionnelle des métiers du bâtiment (CPMB)"
 lang: "fr"
-version: "2007-08-20"
-source: "https://www.lexfind.ch/tolv/62671/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62672/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11865"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ août
 Règlement organique
 du Centre cantonal de formation professionnelle
 des métiers du bâtiment (CPMB)
+
+Etat au
+er
+1 août 2013
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -60,7 +64,9 @@ Art. 3 La direction est composée:
 – d'un directeur;
 – d'un sous-directeur;
 – d'un administrateur.
-FO 2008 No 28
+o
+
+FO 2008 N 28
 1)
 RSN 414.10
 2)
@@ -110,18 +116,17 @@ A. La direction
 Compétences du
 directeur
 
-Art. 6 1Le directeur est responsable de la bonne marche du CPMB au sens
+Art. 65) 1Le directeur est responsable de la bonne marche du CPMB au sens
 des articles 61 de la loi cantonale sur la formation professionnelle et 82 du
 règlement d'application de la loi sur la formation professionnelle.
 2
 
-Il édicte notamment un règlement interne approuvé par le département.
-
+Il édicte notamment un règlement interne approuvé par le Département de
+l'éducation et de la famille (ci-après: le département).
 3
 
 Il est responsable de la gestion financière. Chaque année, il met à disposition
-du Département de l'éducation, de la culture et des sports un rapport sur la
-gestion du CPMB et un projet de budget.
+du département un rapport sur la gestion du CPMB et un projet de budget.
 Compétences du
 sous-directeur
 
@@ -156,14 +161,20 @@ direction
 Art. 9 1Le conseil de direction regroupe le directeur, le sous-directeur et
 l'administrateur. Il se réunit et s'informe régulièrement en vue d'assurer la
 bonne coordination au sein de l'établissement.
+5)
+
+2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+
+414.221.0
 2
 
 Il définit les orientations principales en terme de pédagogie, d'investissement
 ou de projets particuliers.
-
-2
-
-414.221.0
 Compétences des
 maîtres principaux
 
@@ -231,10 +242,6 @@ l'artisanat
 Art. 14 1Le centre peut mettre à disposition ses locaux et installations pour
 les cours facultatifs de tous genres organisés dans le cadre de l'industrie et de
 l'artisanat.
-2
-
-Une participation aux charges d'exploitation peut être demandée. Les
-matières à transformer sont facturées au prix de revient.
 
 2. Sans lien avec
 l'industrie et
@@ -244,13 +251,19 @@ Art. 15 La mise à disposition des locaux et installations en faveur de
 particuliers ou d'autres associations se fait moyennant une indemnité pour la
 location des locaux.
 
+2
+
+Une participation aux charges d'exploitation peut être demandée. Les
+matières à transformer sont facturées au prix de revient.
+
+3
+
+414.221.0
 Cafétéria
 
 Art. 16 L'exploitation de la cafétéria peut être confiée à une entreprise privée
 par le biais d'un contrat de droit privé.
-3
 
-414.221.0
 Convention
 particulière
 
@@ -268,19 +281,19 @@ délai auprès du Tribunal administratif.
 2
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19795), s'applique pour le surplus.
+19796), s'applique pour le surplus.
 Abrogation
 
 Art. 19 Le présent règlement abroge le règlement du Centre cantonal de
 formation professionnelle des métiers du bâtiment, à Colombier, du 29 mai
-19856).
+19857).
 
 Entrée en vigueur
 
 Art. 20 Le présent règlement entre en vigueur le 20 août 2007.
 
-5)
 6)
+7)
 
 4
 
