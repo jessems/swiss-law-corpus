@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.18"
 title: "Arrêté concernant l'établissement d'une statistique cantonale des locaux industriels ou commerciaux vacants"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53350/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53351/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10036"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ mars
 1999
 
 Arrêté
-concernant l'établissement d'une statistique cantonale
-des locaux industriels ou commerciaux vacants
+concernant l'établissement d'une statistique cantonale des
+locaux industriels ou commerciaux vacants
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 7b de la loi sur la promotion de l'économie cantonale, du 10 octobre
@@ -66,17 +67,17 @@ la statistique cantonale des locaux industriels ou commerciaux vacants.
 
 Il élabore des instructions à l'intention des communes et des personnes
 tenues de fournir les renseignements.
+Obligation de
+renseigner
+o
 
-FO 1999 No 22
+FO 1999 N 22
 1)
 RSN 900.1
 
 1
 
 442.18
-Obligation de
-renseigner
-
 Art. 4 1Les documents d'enquête doivent être remplis de façon complète et
 véridique, puis retournés à l'office compétent.
 2
@@ -151,6 +152,7 @@ activité économique, industrielle ou artisanale.
 2
 
 442.18
+
 Frais
 
 Art. 10 1Le canton prend à sa charge les frais occasionnés par l'organisation
@@ -175,14 +177,17 @@ locaux industriels et commerciaux vacants, du 20 avril 19942), est abrogé.
 
 Disposition finale
 
-Art. 133) Le Département de l'économie est chargé de l'exécution du présent
-arrêté, qui entre en vigueur immédiatement, sera publié dans la Feuille
-officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 133) Le Département de l'économie et de l'action sociale est chargé de
+l'exécution du présent arrêté, qui entre en vigueur immédiatement, sera publié
+dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
 2)
 3)
 
 FO 1994 N° 31
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 3
