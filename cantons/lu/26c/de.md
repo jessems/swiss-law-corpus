@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "26c"
 title: "Verordnung über die Benutzung von Informatikmitteln am Arbeitsplatz"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/62269/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62272/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11766"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 26c
 Verordnung
 über die Benutzung von Informatikmitteln
 am Arbeitsplatz
-vom 10. Dezember 2002* (Stand 1. Juni 2013)
+vom 10. Dezember 2002* (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 20 des Informatikgesetzes vom 7. März 2005 1 sowie § 81 des Personalgesetzes vom 26. Juni 2001 2, 3
@@ -57,11 +57,9 @@ Nr. 26c
 Funktionsfähigkeit, die Vertraulichkeit und die Verfügbarkeit der Informatikmittel betroffen sind, unterstehen ihr auch die Behördenmitglieder. 4
 2
 
-Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die im Rahmen eines Konkordats geführten Hochschulen und
-Fachhochschulen sowie die Universität. 5
+Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern und die Universität. 5
 
 3
-
 Sie gilt jedoch auch für die in Absatz 2 genannten sowie für weitere Stellen und Körperschaften, soweit sie Informatikmittel des Kantons Luzern benutzen.
 
 §3
@@ -83,23 +81,20 @@ II. Grundsätze
 §4
 
 Persönliche Verantwortung
-
-1
-
 Alle Anwenderinnen und Anwender sind für die Verwendung der Informatikmittel im
 Rahmen der geltenden Rechtsordnung und dieser Verordnung persönlich verantwortlich.
-2
+1
 
+2
 Insbesondere sind sie dafür verantwortlich, dass an ihrem Arbeitsplatz und in ihrem
 Zuständigkeitsbereich die entsprechenden Vorgaben zur Gewährleistung von Datenschutz und Datensicherheit befolgt werden. 9
 3
-
 Die Sicherheitsanforderungen richten sich nach der Verordnung über die Informatiksicherheit vom 2. Februar 2010 10. 11
 
 4
 
 Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).
-Fassung gemäss Änderung vom 2. Februar 2010, in Kraft seit dem 1. März 2010 (G 2010 29).
+Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 266).
 6
 SRL Nr. 26
 7
@@ -260,7 +255,6 @@ speziell autorisierten Systemverantwortlichen durchgeführt und streng vertrauli
 2
 
 Die Protokolldaten sind in anonymisierter Form auszuwerten. Rückschlüsse auf bestimmte Anwenderinnen und Anwender dürfen nicht möglich sein.
-
 3
 Werden Störungen festgestellt, welche die technische Sicherheit, die Funktionsfähigkeit, die Vertraulichkeit oder die Verfügbarkeit der Informatikmittel ernsthaft gefährden,
 dürfen die Protokolldaten ausnahmsweise personenbezogen ausgewertet werden, sofern
@@ -300,8 +294,10 @@ Vollzug
 Für die Überprüfung des Vollzugs dieser Verordnung mittels Auswertung der Protokolldaten sind die Departementssekretärinnen und -sekretäre, der Staatsschreiber oder
 die Staatsschreiberin und der Präsident oder die Präsidentin des Kantonsgerichtes zuständig. 23
 2
+
 Die gemäss Absatz 1 zuständige Behörde kann beim Leiter oder der Leiterin der
 Dienststelle Informatik mittels der in § 9 erwähnten Protokolldaten anonyme Plausibilitätskontrollen (Stichproben) über eine jeweils beschränkte Benutzungsdauer durchführen lassen, um den Vollzug dieser Verordnung zu überprüfen.
+
 3
 
 Besteht begründeter Verdacht auf Missbrauch von Informatikmitteln, kann die gemäss
