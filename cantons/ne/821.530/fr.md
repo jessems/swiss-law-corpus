@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.530"
 title: "Règlement relatif au permis de conducteur de machines de travail (permis de machiniste)"
 lang: "fr"
-version: "2009-05-20"
-source: "https://www.lexfind.ch/tolv/63924/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63925/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12215"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Règlement
 relatif au permis de conducteur de machines de travail
 (permis de machiniste)
 
+Etat au
+er
+1 août 2013
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le permis de conducteur de machines de travail (permis de
 machiniste), du 30 septembre 20081);
@@ -27,19 +31,17 @@ arrête:
 Autorités
 compétentes
 
-Article premier 1Le Département de l'économie est chargé de l'application de
-la législation relative aux permis de machinistes.
+Article premier2) 1Le Département de l'économie et de l'action sociale (ciaprès: le département) est chargé de l'application de la législation relative aux
+permis de machinistes.
 2
 
 L'office de surveillance, d'inspection et santé au travail (ci-après: OSIS) est
 l'organe d'exécution du département.
-
 3
 
 La commission paritaire neuchâteloise de formation pour machinistes et
 grutiers (ci-après: commission paritaire de formation) effectue les tâches qui lui
 sont confiées par le présent règlement.
-
 Machines
 concernées
 
@@ -58,26 +60,29 @@ définie dans le permis).
 
 La circulation avec de tels engins et machines sur la voie publique relève de
 la législation fédérale sur la circulation routière.
-
 3
 
 Les modalités relatives aux permis de la catégorie grues (K) sont réglées par
 la législation fédérale applicable en la matière.
-
-Permis
-
-Art. 3 1L'octroi du permis pour les conducteurs de machines de travail
-dépend de la réussite d'examens théoriques et/ou pratiques.
 
 o
 
 FO 2009 N 21
 1)
 RSN 821.53
+2)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 821.530
+Permis
+
+Art. 3 1L'octroi du permis pour les conducteurs de machines de travail
+dépend de la réussite d'examens théoriques et/ou pratiques.
 2
 
 La commission paritaire de formation statue sur les demandes de
@@ -101,12 +106,10 @@ d) être assuré contre les accidents.
 Seuls les candidats titulaires d'un permis de conduire exigé par la législation
 fédérale sur la circulation routière sont autorisés à déplacer une machine de
 travail sur la voie publique; ils sont alors soumis à cette législation.
-
 3
 
 Le permis d'élève machiniste est délivré par la commission paritaire de
 formation.
-
 4
 
 La durée du permis d'élève machiniste est fixée à une année. Sur demande
@@ -117,7 +120,6 @@ machiniste ne peut participer aux cours pour des raisons d'effectifs ou
 lorsqu'un cours ou un examen ne peut être mis sur pied pour d'autres motifs, la
 commission paritaire de formation peut exceptionnellement prolonger la
 validité du permis au-delà de vingt-quatre mois.
-
 Permis de
 machiniste
 
@@ -147,14 +149,14 @@ a) un cours de formation de base de 24 périodes, suivi d'un test;
 b) un cours de perfectionnement, d'au minimum 70 périodes pour les
 catégories M2, M3, M4 et M7, et 40 périodes pour catégories M5 et M6,
 suivi d'un examen théorique.
-2
-
-Le titulaire d'un permis de machiniste souhaitant obtenir un autre permis
-adresse une demande à la commission paritaire de formation qui statue.
 
 2
 
 821.530
+2
+
+Le titulaire d'un permis de machiniste souhaitant obtenir un autre permis
+adresse une demande à la commission paritaire de formation qui statue.
 Formation pratique Art. 7
 
 1
@@ -172,7 +174,6 @@ son entreprise.
 L'entreprise doit être équipée de machines en bon état de fonctionnement et
 correspondant à l'option de permis pour laquelle le candidat s'est inscrit aux
 cours et examens.
-
 Examens
 
 Art. 8 1Les examens se déroulent conformément au Règlement d'examen
@@ -184,7 +185,6 @@ UNIA et du Syndicat interprofessionnel SYNA.
 Le permis d'élève machiniste et le permis de machiniste peuvent être obtenus
 même si le candidat n'est pas au bénéfice d'un permis de conduire au sens de
 la législation fédérale sur la circulation routière.
-
 Organes de
 contrôle
 
@@ -195,12 +195,10 @@ communales peuvent en tout temps exiger la présentation du permis.
 
 Les personnes contrôlées qui ne sont pas en règle font l'objet d'une
 dénonciation à l'OSIS.
-
 3
 
 En cas d'infraction grave aux règles de sécurité, les organes de contrôle
 peuvent saisir le permis immédiatement et le remettre en dépôt à l'OSIS.
-
 Sanctions
 administratives
 
@@ -226,19 +224,15 @@ Art. 11 1Les décisions de la commission paritaire de formation peuvent faire
 l'objet d'un recours auprès de la commission de surveillance instaurée par le
 Règlement d'examen pour machinistes (no 50142) de la Société suisse des
 entrepreneurs, du Syndicat UNIA et du Syndicat interprofessionnel SYNA.
-2
-
-Les décisions de l'OSIS peuvent faire l'objet d'un recours auprès du
-Département de l'économie dans un délai de 30 jours. La loi sur la procédure
-et la juridiction administratives, du 27 juin 19792), est applicable.
-
-2)
-
-RSN 152.130
 
 3
 
 821.530
+2
+
+Les décisions de l'OSIS peuvent faire l'objet d'un recours auprès du
+département dans un délai de 30 jours. La loi sur la procédure et la juridiction
+administratives, du 27 juin 19793), est applicable.
 Disposition
 transitoire
 
@@ -259,23 +253,26 @@ b) 31 décembre 2010 pour les autres candidats.
 
 L'expérience professionnelle doit être attestée par l'employeur. La commission
 paritaire de formation statue.
-
 4
 
 Le candidat doit suivre la formation conformément à l'article 6, alinéa 1,
 lettre b.
-
 Entrée en vigueur
 et publication
 
 Art. 13
-2
 
 1
 
 Le présent règlement entre en vigueur immédiatement.
 
+2
+
 Il sera publié dans la Feuille officielle et inséré dans le Recueil de la législation
 neuchâteloise.
 
+3)
+
 4
+
+RSN 152.130
