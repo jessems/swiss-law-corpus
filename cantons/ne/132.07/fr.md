@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.07"
 title: "Arrêté concernant les émoluments perçus en application de la loi fédérale sur les étrangers"
 lang: "fr"
-version: "2011-03-16"
-source: "https://www.lexfind.ch/tolv/55716/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55718/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10497"
 format: "pdf"
 ---
@@ -18,8 +18,9 @@ Arrêté
 concernant les émoluments perçus en application de la loi
 fédérale sur les étrangers (Aem-LEtr)
 
-Etat au
-16 mars 2011
+Etar au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’Accord du 21 juin 1999 entre la Confédération suisse, d’une part, et
@@ -427,13 +428,13 @@ application de la loi sur les étrangers est applicable.
 
 Exécution
 
-Art. 13 Le Département de l'économie est chargé de l'exécution du présent
-arrêté.
+Art. 1317) Le Département de l'économie et de l'action sociale est chargé de
+l'exécution du présent arrêté.
 
 Abrogation
 
 Art. 14 L'arrêté fixant les taxes perçues en matière de police des étrangers,
-du 18 décembre 200217), est abrogé.
+du 18 décembre 200218), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -452,6 +453,11 @@ neuchâteloise.
 
 17)
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+18)
 FO 2002 N° 97
 
 5
