@@ -1,27 +1,23 @@
 ---
 jurisdiction: "NE"
 number: "152.511.16"
-title: "Arrêté fixant la rémunération des personnes ayant l’obligation légale ou réglementaire d’effectuer un stage dans le cadre de leurs études"
+title: "Arrêté relatif à la rémunération des étudiants ayant l'obligation légale ou réglementaire d'effectuer un stage dans le cadre de leur formation"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/60174/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60179/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11385"
 format: "pdf"
 ---
 
 152.511.16
-10
-mai
-2006
+23
+octobre
+2013
 
 Arrêté
-fixant la rémunération des personnes
-ayant l’obligation légale ou réglementaire
-d’effectuer un stage dans le cadre de leurs études
-
-Etat au
-er
-1 janvier 2011
+relatif à la rémunération des étudiants ayant l'obligation
+légale ou réglementaire d'effectuer un stage dans le cadre
+de leur formation
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique (LSt), du 28 juin 19951);
@@ -30,76 +26,82 @@ publique (RSt), du 9 mars 20052);
 vu le règlement concernant les traitements de la fonction publique (RTFP), du
 9 mars 20053);
 sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
-sécurité et des finances,
+sécurité et de la culture,
 arrête:
 
-Article premier4) La rémunération mensuelle (base 2011) des stagiaires de
-l'administration cantonale est la suivante:
-a) stagiaires préparant une maturité professionnelle ou un
-diplôme d’assistant en gestion ............................................
+Article premier Seuls peuvent être rémunérés les stages obligatoires
+effectués dans le cadre d'une formation dont le titre est délivré par l'Etat, sauf
+exception expressément mentionnées.
+2Les
 
-Fr. 1'355.–
-
-b) stagiaires des HES du domaine social ou stagiaire titulaire
-d’un bachelor préparant un brevet d’avocat, etc. .................
-
-Fr. 1'460.–
-
-c) stagiaires titulaires d’un master préparant un brevet
-d’avocat, un diplôme postgrade, etc. ..................................
-
-Fr. 1'770.–
-
-Art. 25) 1Sauf exception mentionnée à l’article premier, seuls peuvent être
-rémunérés les stages obligatoires effectués dans le cadre d'une formation dont
-le titre est délivré par l'Etat.
-2
-
-Les stages préparatoires d'information ou de sensibilisation ne sont pas
+stages préparatoires d'information ou de sensibilisation ne sont pas
 rémunérés.
-Art. 3 Les salaires seront adaptés à l'IPC lorsque le renchérissement
-mensuel net dépasse Fr. 50.–.
-Art. 4 Les stagiaires n'ont pas droit à un treizième salaire.
-Art. 5
+Art. 2 La rémunération mensuelle brute (base 2013) des stagiaires de
+l'administration cantonale est la suivante:
+a) stagiaires préparant une maturité
+professionnelle (3ème année)
+
+............................................ Fr. 1.210.–
+
+b) stagiaires préparant une maturité
+professionnelle (4ème année) ou
+un diplôme d’assistant en gestion
+
+............................................ Fr. 1.355.–
+
+c) stagiaires des HES du domaine
+social ou stagiaire titulaire d’un
+bachelor préparant un brevet
+d’avocat, etc.
+
+............................................ Fr. 1.460.–
+
+d) stagiaires titulaires d’un master
+préparant un brevet d’avocat, un
+diplôme postgrade, etc.
+
+........................................... Fr. 1.770.–-
+
+Art. 3
 
 1
 
-Le présent arrêté entre en vigueur le 1er juillet 2006.
+Les stagiaires n'ont pas droit à un treizième salaire.
+
+2
+
+Les salaires seront adaptés à l'IPC lorsque le renchérissement mensuel
+dépasse Fr. 50.–.
 o
 
-FO 2006 N 36
+FO 2013 N 43
 1)
 RSN 152.510
 2)
 RSN 152.511
 3)
 RSN 152.511.10
-4)
-Teneur selon A du 17 mars 2010 (FO 2010 N° 11) et A du 2 février 2011 (FO 2011 N° 5)
-er
-avec effet rétroactif au 1 janvier 2011
-5)
-Teneur selon A du 17 mars 2010 (FO 2010 N° 11)
 
 1
 
 152.511.16
-2
 
-Il abroge l'arrêté concernant la rémunération des personnes effectuant un
-stage auprès d'un magistrat ou dans l'administration après des études
-universitaires, du 13 mai 19986).
-3
+Art. 4
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+1Le présent arrêté entre en vigueur le 1er août 2013.
+
+2Il abroge l'arrêté fixant la rémunération des personnes ayant l’obligation légale
+
+ou réglementaire d’effectuer un stage dans le cadre de leurs études, du 10 mai
+20064).
+3Il sera publié
+
 neuchâteloise.
-Disposition transitoire à la modification du 17 mars 2010
-La rémunération des stagiaires engagés avant l'entrée en vigueur de la
-modification du 17 mars 2010 est régie par l'ancien droit, sauf si le nouveau
-droit leur est plus favorable.
 
-6)
+4)
 
 2
 
-FO 1998 N° 37
+FO 2006 N° 36
+
+dans la Feuille officielle et inséré au Recueil de la législation
