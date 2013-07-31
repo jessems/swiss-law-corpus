@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "401.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/1679/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/401.100/versions/1812/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/45"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 17.03.1981 (Stand 01.01.2013)
+Vom 17.03.1981 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -37,7 +37,7 @@ beschliesst:
 
 <sup>1</sup> Das Schulgesetz regelt das Bildungswesen in den öffentlichen Schulen sowie die Aufsicht über die Privatschulen und die private Schulung, soweit schulpflichtige Kinder unterrichtet werden. \*
 
-<sup>2</sup> Die Zusammenarbeit mit andern Kantonen, insbesondere die interkantonale Angleichung von Schuleintrittsalter und Schuljahresbeginn sind durch Gesetz zu regeln.
+<sup>2</sup> … \*
 
 ###### § 1a \* Funktions-, Berufs- und Personenbezeichnungen
 
@@ -47,8 +47,8 @@ beschliesst:
 
 <sup>1</sup> Als öffentliche Schulen unterstehen diesem Gesetz:
 
-- a) Kindergarten,
-- b) Volksschule,
+- a) \* …
+- b) \* Volksschule, bestehend aus Kindergarten, Primarschule und Oberstufe,
 - c) Mittelschulen,
 - d) \* …
 
@@ -66,17 +66,17 @@ beschliesst:
 
 ###### § 4 \* Schulpflicht
 
-<sup>1</sup> Alle Kinder und Jugendlichen mit Aufenthalt im Kanton unterstehen der Schulpflicht. Sie dauert 9 Jahre oder bis zum erfolgreichen früheren Abschluss einer Grundausbildung an der Volksschule, längstens jedoch bis zur Vollendung des 16. Altersjahres.
+<sup>1</sup> Alle Kinder und Jugendlichen mit Aufenthalt im Kanton unterstehen der Schulpflicht. Sie beginnt mit dem Eintritt in den Kindergarten und dauert elf Jahre oder bis zum erfolgreichen früheren Abschluss einer Grundausbildung an der Volksschule, längstens jedoch bis zur Vollendung des 16. Altersjahrs. \*
 
-<sup>2</sup> Kinder, die bis zum 30. April das sechste Altersjahr vollendet haben, werden auf Beginn des nächsten Schuljahres schulpflichtig. Bei mangelnder Schulreife wird der Beginn der Schulpflicht um ein Jahr hinausgeschoben.
+<sup>2</sup> Stichtag für den Eintritt in den Kindergarten auf den Beginn des kommenden Schuljahrs ist der 31. Juli desjenigen Jahrs, an dem das Kind sein viertes Altersjahr vollendet hat. \*
 
 <sup>3</sup> Aus wichtigen Gründen kann das Departement Bildung, Kultur und Sport ein Kind auf Gesuch der Inhaber der elterlichen Sorge vorübergehend von der Schulpflicht entbinden oder vorzeitig daraus entlassen. \*
 
 <sup>4</sup> Die Schulpflicht kann auch im Rahmen einer Privatschule oder einer privaten Schulung erfüllt werden. Der Regierungsrat regelt hinsichtlich des Unterrichts der schulpflichtigen Kinder die Meldepflicht der Inhaber der elterlichen Sorge gegenüber der zuständigen Schulpflege. \*
 
-###### § 5 \* Einschulung
+###### § 5 \* Hinausschieben der Schulpflicht \*
 
-<sup>1</sup> Die Einschulung erfolgt mit Beginn der Schulpflicht. Ist ein Kind zu Beginn eines früheren Schuljahrs schulreif, wird die Einschulung auf Antrag der Inhaber der elterlichen Sorge entsprechend vorgezogen.
+<sup>1</sup> Die Schulpflege kann auf Gesuch der Eltern den späteren Eintritt in den Kindergarten gestatten. \*
 
 ###### § 6 Unentgeltlicher Schulort Volksschule \*
 
@@ -92,7 +92,7 @@ beschliesst:
 
 <sup>2</sup> Den Rahmen für vier weitere Ferienwochen setzt der Schulrat des Bezirks nach Anhören der Schulpflegen fest.
 
-<sup>3</sup> Im Kindergarten und in der Volksschule dauert der Unterricht von Montag bis Freitag, soweit nicht die Gemeinden beziehungsweise die Gemeindeverbände den Unterricht auf Montag bis Samstag festlegen. An den kantonalen Schulen werden die Unterrichtstage vom Regierungsrat festgelegt. \*
+<sup>3</sup> In der Volksschule dauert der Unterricht von Montag bis Freitag. An den kantonalen Schulen werden die Unterrichtstage vom Regierungsrat festgelegt. \*
 
 <sup>4</sup> Über die Einführung von Unterricht mit Blockzeiten und von Tagesschulen entscheiden die Schulträger. Der Besuch der Tagesschulen ist freiwillig. \*
 
@@ -104,23 +104,9 @@ beschliesst:
 
 # 2. Schulen
 
-## 2.1. Kindergarten
+## 2.1. … \*
 
-###### § 9 Aufgaben, Aufsicht
-
-<sup>1</sup> Der Kindergarten unterstützt die Eltern bei der Erziehung der vorschulpflichtigen Kinder. Er fördert das Kind auf spielerische Art in seiner Entwicklung und hilft ihm, schulreif und gemeinschaftsfähig zu werden. Er nimmt den Schulunterricht nicht vorweg.
-
-<sup>2</sup> Der Kindergarten umfasst das letzte oder die beiden letzten Jahre vor Beginn der Schulpflicht; der Besuch ist freiwillig und dauert bis zum Schuleintritt.
-
-<sup>3</sup> Jedem Kind ist Gelegenheit zu geben, den Kindergarten während wenigstens eines Jahres zu besuchen.
-
-<sup>3<sup>bis</sup></sup> Kinder mit Behinderungen können im Regelkindergarten gefördert werden, sofern deren Besuch mit geeigneter Unterstützung möglich und vertretbar ist. Der Regierungsrat regelt die Einzelheiten, insbesondere den Rahmen der Unterstützung. \*
-
-<sup>4</sup> Eine Kindergartenabteilung darf auf die Dauer 24 Kinder nicht übersteigen.
-
-<sup>5</sup> … \*
-
-<sup>6</sup> Die öffentlichen und privaten Kindergärten stehen unter staatlicher Aufsicht.
+###### § 9 \* …
 
 ## 2.2. Volksschule
 
@@ -128,7 +114,9 @@ beschliesst:
 
 ###### § 10 Aufgaben
 
-<sup>1</sup> Die Volksschule unternimmt alles, damit das Kind gesund heranwachsen kann. Sie fördert jeden einzelnen Schüler und legt dabei gleiches Gewicht auf die Entwicklung seines Geistes, seines Gemütes und seiner körperlichen Fähigkeiten. Sie vermittelt dem Schüler die Grundausbildung.
+<sup>1</sup> Die Volksschule vermittelt allen Schülerinnen und Schülern eine Grundausbildung. \*
+
+<sup>2</sup> Sie legt die Basis für ein von gegenseitiger Achtung geprägtes Zusammenleben. Sie fördert die geistigen, emotionalen, körperlichen und sozialen Fähigkeiten und Begabungen jedes einzelnen Kinds, unabhängig von seinem sozialen, kulturellen und religiösen Hintergrund. \*
 
 ###### § 11 Gliederung
 
@@ -138,13 +126,15 @@ beschliesst:
 
 <sup>1</sup> Aufbau und Gestaltung des Unterrichts sowie die Zahl der vorgeschriebenen und der freiwilligen Wochenstunden nehmen Rücksicht auf den Entwicklungsstand des Schülers; die Anforderungen richten sich nach der Vorbildung und dem Aufnahmevermögen der Altersstufe.
 
-<sup>2</sup> Mädchen und Knaben steht das gleiche Fächerangebot offen; sie werden mit gleicher Pflicht- und mit gleicher Höchstzahl von Wochenstunden unterrichtet.
+<sup>2</sup> … \*
 
 ###### § 13 Lehrplan
 
-<sup>1</sup> Der Lehrplan enthält die Fächergruppen: Deutsch, Fremdsprachen, Realien, Mathematik, Gestalten, Hauswirtschaft, Ethik und Religionen, Musik sowie Bewegung und Sport. \*
+<sup>1</sup> Der Lehrplan enthält die Bereiche Sprachen, Mathematik und Naturwissenschaften, Sozial- und Geisteswissenschaften (inklusive Ethik und Religionen), Musik, Kunst und Gestaltung, Bewegung und Gesundheit. \*
 
-<sup>2</sup> Die einzelnen Unterrichtsfächer, die Zahl der Unterrichtslektionen und ihre Dauer sowie die Lernziele und die Stoffauswahl werden nach Anhören des Erziehungsrates durch den Regierungsrat festgelegt.
+<sup>2</sup> Der Regierungsrat regelt für Primarschule und Oberstufe die einzelnen Unterrichtsbereiche, die Zahl der Unterrichtslektionen und ihre Dauer, die Lernziele und die Stoffauswahl sowie die Anforderungen an die Schülerinnen und Schüler bezüglich ihrer Selbst- und Sozialkompetenzen durch Verordnung. Er beachtet dabei die interkantonale Harmonisierung der Lehrpläne. \*
+
+<sup>3</sup> Er regelt für den Kindergarten die Unterrichtsdauer sowie die Richtziele der Selbst-, Sozial- und Sachkompetenzen durch Verordnung. \*
 
 ###### § 13a \* Laufbahnentscheide
 
@@ -162,17 +152,29 @@ beschliesst:
 
 <sup>3</sup> Das Departement Bildung, Kultur und Sport verteilt die Ressourcen für die Einschulungsklassen, Kleinklassen, Werkjahre, Berufswahljahre sowie Integrations- und Berufsfindungsklassen der Volksschule aufgrund der durch den Regierungsrat definierten Zuteilungskriterien. Diese umfassen insbesondere die pädagogischen Kriterien, die regionale Verteilung der schulischen Angebote und die finanziellen Ressourcen. \*
 
+###### § 14a \* Ressourcenzuteilung
+
+<sup>1</sup> Die Ressourcenzuteilung erfolgt im Rahmen der vom Grossen Rat im Budget für die Schulen festgelegten Mittel.
+
+<sup>2</sup> Sie bemisst sich nach den Stundentafeln und den pädagogischen Bedürfnissen der jeweiligen Schulstufen und Schultypen, der besonderen Belastungssituation von Lehrpersonen und Schulleitungen sowie den sozioökonomischen Strukturen der Schulträger.
+
+<sup>3</sup> Der Regierungsrat regelt die Kriterien für die Zuteilung und Verwendung der Ressourcen durch Verordnung. Er legt die Voraussetzungen für den Einsatz von Assistenzen sowie für den Anspruch der Gemeinden mit erheblicher sozialer Belastung auf Zusatzlektionen fest.
+
+<sup>4</sup> Das zuständige Departement kann die Schulträger zur Bildung regionaler Angebote verpflichten, wenn dies für eine pädagogisch sinnvolle und wirtschaftlich effiziente Schulorganisation angezeigt ist, namentlich für Abteilungen mit kritischer Schülerzahlgrösse.
+
 ###### § 15 \* Besondere schulische Bedürfnisse
 
-<sup>1</sup> Für neu schulpflichtige Kinder, die den Anforderungen einer 1. Primarklasse voraussichtlich noch nicht zu genügen vermögen und für die ein Unterricht im Sinne von Absatz 2 oder eine Sonderschulung nicht angezeigt ist, sind Einschulungsklassen zu bilden.
+<sup>1</sup> Für Kinder, die den Anforderungen einer 1. Primarklasse voraussichtlich noch nicht zu genügen vermögen und für die ein Unterricht gemäss Absatz 2 oder eine Sonderschulung nicht angezeigt ist, sind Einschulungsklassen zu bilden. \*
 
-<sup>2</sup> Schülerinnen und Schüler, die insbesondere infolge von Lernschwierigkeiten dem ordentlichen Unterricht nicht zu folgen vermögen und für die eine Sonderschulung nicht angezeigt ist, sind in Kleinklassen oder mit heilpädagogischer Unterstützung in tragfähigen Regelklassen zu fördern. \*
+<sup>2</sup> Schülerinnen und Schüler, die insbesondere infolge von Lernschwierigkeiten dem ordentlichen Unterricht nicht zu folgen vermögen und für die eine Sonderschulung nicht angezeigt ist, sind im Kindergarten mit heilpädagogischer Unterstützung und an Primarschule und Oberstufe in Kleinklassen oder mit heilpädagogischer Unterstützung in tragfähigen Regelklassen zu fördern. \*
 
-<sup>3</sup> Schüler, die infolge ihrer Fremdsprachigkeit dem ordentlichen Unterricht nicht zu folgen vermögen und für die keine andere Massnahme angezeigt ist, sind mit geeigneter Unterstützung in Regelklassen zu fördern.
+<sup>3</sup> Schülerinnen und Schüler, die infolge ihrer Fremdsprachigkeit dem ordentlichen Unterricht nicht zu folgen vermögen und für die keine andere Massnahme angezeigt ist, sind mit geeigneter Unterstützung in Regelklassen zu fördern. \*
 
-<sup>4</sup> Schüler mit besonderen Begabungen, die durch den ordentlichen Unterricht nicht genügend gefördert werden können und für die das Überspringen von Klassen nicht angezeigt ist, können in der Regelklasse mit geeigneter Unterstützung gefördert werden. Der Regierungsrat regelt die Einzelheiten.
+<sup>4</sup> Schülerinnen und Schüler mit besonderen Begabungen, die durch den ordentlichen Unterricht nicht genügend gefördert werden können und für die das Überspringen von Klassen oder eine andere Massnahme nicht angezeigt ist, sind in der Regelklasse mit geeigneter Unterstützung zu fördern. \*
 
-<sup>5</sup> Schülerinnen und Schüler mit Behinderungen, für die der Besuch des Unterrichts mit geeigneter Unterstützung möglich und vertretbar ist, können in Regel-, Einschulungs- oder Kleinklassen gefördert werden. Der Regierungsrat regelt die Einzelheiten, insbesondere den Rahmen der Unterstützung. \*
+<sup>5</sup> Schülerinnen und Schüler mit Behinderungen, für die der Besuch des Unterrichts mit geeigneter Unterstützung möglich und vertretbar ist, können im Kindergarten, in tragfähigen Regel-, Einschulungs- oder Kleinklassen gefördert werden. \*
+
+<sup>6</sup> Der Regierungsrat regelt die Einzelheiten, insbesondere die Ressourcenzuteilung und die Modalitäten der Unterstützung durch Verordnung. \*
 
 ###### § 16 Lehrmittel
 
@@ -182,9 +184,9 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat legt die obligatorischen Lehrmittel fest. \*
 
-###### § 17 Musikalische Grundschulung; Aufgabenhilfe
+###### § 17 Besondere Einrichtungen \*
 
-<sup>1</sup> Über den lehrplanmässigen Unterricht hinaus können die Gemeinden für die Musikalische Grundschulung und die Aufgabenhilfe besondere Einrichtungen führen.
+<sup>1</sup> Über den lehrplanmässigen Unterricht hinaus können die Gemeinden besondere Einrichtungen für den Instrumental- und Gesangsunterricht sowie für schulunterstützende Angebote wie namentlich die Aufgabenhilfe führen. \*
 
 ###### § 18 \* …
 
@@ -192,19 +194,29 @@ beschliesst:
 
 <sup>1</sup> Die Schulpflege bestimmt für jede Abteilung einen hauptverantwortlichen Klassenlehrer.
 
+### 2.2.1<sup>bis</sup>. Kindergarten \*
+
+###### § 18b \* Bildungsziel
+
+<sup>1</sup> Der Kindergarten fördert die Entwicklung der Wahrnehmungs-, Ausdrucks- und Gemeinschaftsfähigkeit des Kinds. Er schafft die Voraussetzungen für das schulische Lernen.
+
+###### § 18c \* Schulführung
+
+<sup>1</sup> Der Kindergarten wird mit Abteilungen mit jeweils zwei Schuljahrgängen geführt.
+
 ### 2.2.2. Primarschule
 
 ###### § 19 Bildungsziel
 
-<sup>1</sup> Die Primarschule fördert das sprachliche Ausdrucksvermögen und die gestalterischen Fähigkeiten des Kindes. Sie macht es schrittweise mit Anforderungen der Schule vertraut und schafft Grundlagen für Urteilsfähigkeit sowie für selbstständiges Denken und Handeln.
+<sup>1</sup> Die Primarschule baut auf dem Kindergarten auf. Sie vermittelt die Grundlagen für Lesen, Schreiben, Rechnen und weitere elementare Bereiche des Wissens und Könnens und schafft eine Basis für Urteilsfähigkeit und selbstständiges Denken und Handeln. \*
 
-###### § 20 \* Lehrpersonen; Niveauunterricht
+###### § 20 \* Schulführung \*
 
-<sup>1</sup> Der Unterricht einer Abteilung ist in der Regel einer einzigen Lehrperson anvertraut; in begründeten Fällen kann das Departement Bildung, Kultur und Sport Ausnahmen bewilligen.
+<sup>1</sup> Die Primarschule wird mit ein- oder mehrklassigen Abteilungen geführt. \*
 
-<sup>2</sup> Eine Aufteilung der Schülerinnen und Schüler in verschiedene Abteilungen aufgrund ihrer Leistung ist nicht statthaft. Die Schülerinnen und Schüler können jedoch innerhalb der Abteilung individuell gefördert werden. Die individuelle Förderung muss im Rahmen der bewilligten Lektionen und unter Berücksichtigung der Stundentafel erfolgen.
+<sup>2</sup> Eine Aufteilung der Schülerinnen und Schüler in verschiedene Abteilungen aufgrund ihrer Leistung ist nicht statthaft. Die Schülerinnen und Schüler werden jedoch innerhalb der Abteilung individuell gefördert. Die individuelle Förderung muss im Rahmen der bewilligten Lektionen und unter Berücksichtigung der Stundentafel erfolgen. \*
 
-<sup>3</sup> Textiles Werken und Musikalische Grundschulung werden von Fachlehrpersonen oder Fächergruppenlehrpersonen erteilt.
+<sup>3</sup> … \*
 
 ### 2.2.3. Oberstufe
 
@@ -276,7 +288,7 @@ beschliesst:
 
 <sup>2</sup> Die Sonderschulung umfasst Unterricht, Erziehung, Betreuung, therapeutische Massnahmen, Verpflegung, notwendige Transporte sowie Unterkunft bei Schulung in einer stationären Einrichtung.
 
-<sup>3</sup> Die Sonderschulung beginnt in der Regel frühestens mit dem 5. Altersjahr des Kindes im Sonderkindergarten, spätestens mit Beginn der Schulpflicht in der Sonderschule und endet frühestens mit Beendigung der Schulpflicht, spätestens mit dem vollendeten 20. Altersjahr. In pädagogisch oder medizinisch besonders begründeten Fällen kann das Departement Bildung, Kultur und Sport Ausnahmen bewilligen.
+<sup>3</sup> Die Sonderschulung beginnt mit der Schulpflicht und hört frühestens mit deren Beendigung auf, spätestens mit dem vollendeten 20. Altersjahr. In pädagogisch oder medizinisch besonders begründeten Fällen kann das zuständige Departement Ausnahmen bewilligen. \*
 
 <sup>4</sup> Die Sonderschulen können für Schülerinnen und Schüler ab dem 16. Altersjahr anstelle des Sonderschulunterrichts Sonderwerkunterricht anbieten.
 
@@ -288,7 +300,7 @@ beschliesst:
 
 <sup>1</sup> Bei Kleinkindern mit Entwicklungsauffälligkeiten können zur Vorbereitung auf den Kindergarten und die Schule pädagogisch-therapeutische Massnahmen durchgeführt werden. Dazu gehört insbesondere die heilpädagogische Früherziehung.
 
-<sup>2</sup> Für Kinder und Jugendliche mit Schwierigkeiten im Bereich der Wahrnehmung, Sprache oder Bewegung werden pädagogisch-therapeutische Massnahmen angeboten. Dazu gehören insbesondere der Sprachheilunterricht und die Psychomotorik-Therapie. Diese Massnahmen erfolgen zusätzlich zum Unterricht im Kindergarten und in der Volksschule, können aber bereits früher eingesetzt werden.
+<sup>2</sup> Für Kinder und Jugendliche mit Schwierigkeiten im Bereich der Wahrnehmung, Sprache oder Bewegung werden pädagogisch-therapeutische Massnahmen angeboten. Dazu gehören insbesondere der Sprachheilunterricht und die Psychomotorik-Therapie. Diese Massnahmen erfolgen zusätzlich zum Unterricht in der Volksschule, können aber bereits früher eingesetzt werden. \*
 
 <sup>3</sup> Für Schülerinnen und Schüler mit Behinderungen, die im Regelkindergarten, in Regel-, Einschulungs- oder Kleinklassen gefördert werden, stehen Beratungs- und Unterstützungsangebote zur Verfügung.
 
@@ -514,9 +526,9 @@ beschliesst:
 
 ###### § 52 Grundsatz
 
-<sup>1</sup> Die Gemeinden sind verpflichtet, die Kindergärten und die Volksschule einschliesslich der Sonderschulen selbst zu führen oder sich an einer entsprechenden Kreisschule zu beteiligen, beziehungsweise das Schulgeld für Kinder mit Aufenthalt auf ihrem Gebiet zu übernehmen.
+<sup>1</sup> Die Gemeinden sind verpflichtet, die Volksschule einschliesslich der Sonderschulen selbst zu führen oder sich an einer entsprechenden Kreisschule zu beteiligen beziehungsweise das Schulgeld für Kinder mit Aufenthalt auf ihrem Gebiet zu übernehmen. \*
 
-<sup>2</sup> Die Errichtung neuer Schulen und Abteilungen bedarf der Zustimmung des Erziehungsdepartementes[^9]; es kann nach Anhören von Gemeinderat und Schulpflege die Errichtung neuer und die Aufhebung bisheriger Abteilungen anordnen.
+<sup>2</sup> Die Errichtung neuer Schulen und Abteilungen bedarf der Zustimmung des zuständigen Departements; es kann nach Anhören von Gemeinderat und Schulpflege die Errichtung neuer und die Aufhebung bisheriger Abteilungen anordnen. \*
 
 <sup>3</sup> Gemeinden und Gemeindeverbände, die einen Kindergarten, eine Einschulungsklasse, eine Kleinklasse, eine unterstützte Regelklasse, eine Schule der Oberstufe oder eine Sonderschule führen, sind im Rahmen der zulässigen Schülerzahlen der Abteilungen verpflichtet, Kinder aus anderen Gemeinden, in denen keine solchen Schulen bestehen, unter den gleichen Voraussetzungen aufzunehmen wie Kinder mit Aufenthalt in der Gemeinde selbst. \*
 
@@ -528,7 +540,7 @@ beschliesst:
 
 ###### § 53 Schulbauten, Schuleinrichtungen
 
-<sup>1</sup> Die Gemeinden beschaffen und unterhalten die für die Kindergärten und die Volksschule erforderlichen Schullokale, Turn- und Spielplätze.
+<sup>1</sup> Die Gemeinden beschaffen und unterhalten die für die Volksschule erforderlichen Schullokale, Turn- und Spielplätze. \*
 
 <sup>2</sup> Sie beschaffen und unterhalten das Mobiliar, die Schuleinrichtungen und die Lehrmittel.
 
@@ -542,15 +554,7 @@ beschliesst:
 
 <sup>5</sup> Die Gemeinden stellen die Schulanlagen und -einrichtungen der Erwachsenenbildung zur Verfügung, sofern diese auf gemeinnütziger Grundlage erfolgt.
 
-###### § 54 Zuständigkeiten des Stimmbürgers; Gemeinden
-
-<sup>1</sup> Die Stimmbürger der Gemeinde wählen die Schulpflege.
-
-<sup>2</sup> Sie entscheiden über Schulbauten und Errichtung neuer Schulen und Abteilungen unter Vorbehalt der Genehmigung durch den Regierungsrat, beziehungsweise durch das Erziehungsdepartement[^10].
-
-<sup>2<sup>bis</sup></sup> Sie entscheiden über den Samstag als zusätzlichen Unterrichtstag, die Führung von Tagesschulen sowie die generelle Einführung von Blockzeiten. \*
-
-<sup>3</sup> Sie beschliessen in allen Angelegenheiten ihrer Schulen, die über die Befugnisse von Gemeinderat und Schulpflege hinausgehen.
+###### § 54 \* …
 
 ###### § 55 \* Zuständigkeiten des Stimmbürgers; Kreisschulen
 
@@ -564,13 +568,9 @@ beschliesst:
 
 <sup>2</sup> Der Kreisschulverband übernimmt für seine Schulen die Rechte und Pflichten der beteiligten Gemeinden.
 
-<sup>3</sup> Für die Errichtung und die Organisation des Kreisschulverbandes gelten sinngemäss die einschlägigen Bestimmungen des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^11]. Die Kreisschulpflege tritt an die Stelle des Vorstandes oder sie bildet ein zusätzliches Organ.
+<sup>3</sup> Für die Errichtung und die Organisation des Kreisschulverbandes gelten sinngemäss die einschlägigen Bestimmungen des Gesetzes über die Einwohnergemeinden (Gemeindegesetz) vom 19. Dezember 1978[^9]. Die Kreisschulpflege tritt an die Stelle des Vorstandes oder sie bildet ein zusätzliches Organ.
 
-###### § 56a \* Bezirksschulen
-
-<sup>1</sup> Gemeinden mit Bezirksschulen arbeiten zusammen, namentlich wenn die Abteilungen die durch den Regierungsrat festgelegten Mindestschülerzahlen nicht erreichen.
-
-<sup>2</sup> Der Regierungsrat legt nach Anhörung der betroffenen Gemeinden fest, welche Bezirksschulen zielgerichtet auf einen lehrplangerechten und wirtschaftlichen Schulbetrieb zusammenarbeiten.
+###### § 56a \* …
 
 ###### § 57 \* Oberstufenzentren
 
@@ -594,7 +594,7 @@ beschliesst:
 
 ###### § 58 \* Bewilligung; Nachweis des genügenden Unterrichts
 
-<sup>1</sup> Privatschulen, in denen Kinder ihre Schulpflicht erfüllen, bedürfen der Bewilligung des Erziehungsrats. Die Bewilligung von Sonderschulen richtet sich nach den Bestimmungen des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006[^12]. \*
+<sup>1</sup> Privatschulen, in denen Kinder ihre Schulpflicht erfüllen, bedürfen der Bewilligung des Erziehungsrats. Die Bewilligung von Sonderschulen richtet sich nach den Bestimmungen des Gesetzes über die Einrichtungen für Menschen mit besonderen Betreuungsbedürfnissen (Betreuungsgesetz) vom 2. Mai 2006[^10]. \*
 
 <sup>2</sup> Der Regierungsrat legt zur Sicherung einer den öffentlichen Schulen gleichwertigen Ausbildung die Bewilligungsvoraussetzungen fest. Die jeweilige Trägerschaft einer Privatschule muss vertrauenswürdig sein und Gewähr dafür bieten, dass die Schülerinnen und Schüler nicht Einflüssen ausgesetzt werden, die denjenigen Zielen der öffentlichen Schulen zuwiderlaufen, die sich aus der Präambel dieses Gesetzes ergeben.
 
@@ -606,9 +606,9 @@ beschliesst:
 
 <sup>2</sup> Bestehen begründete Zweifel, ob die Bewilligungsvoraussetzungen weiterhin erfüllt werden, kann die Bewilligungsbehörde Anordnungen zur Klärung und Behebung von Missständen treffen. Sind die Bewilligungsvoraussetzungen nicht mehr oder nicht mehr vollständig erfüllt, kann die Bewilligungsbehörde die notwendigen Massnahmen treffen und allenfalls die Bewilligung entziehen.
 
-###### § 58b \* Instrumentalunterricht an der Oberstufe, Therapien und Schuldienste
+###### § 58b \* Instrumentalunterricht, Therapien und Schuldienste \*
 
-<sup>1</sup> Schulpflichtige Kinder, die ihren Wohnsitz im Kanton Aargau haben und eine Privatschule besuchen oder privat geschult werden, haben zu den gleichen Bedingungen Zugang zum Instrumentalunterricht an der Oberstufe sowie zu den Therapien und Schuldiensten wie die Kinder an den öffentlichen Schulen.
+<sup>1</sup> Schulpflichtige Kinder, die ihren Wohnsitz im Kanton Aargau haben und eine Privatschule besuchen oder privat geschult werden, haben zu den gleichen Bedingungen Zugang zum Instrumentalunterricht sowie zu den Therapien und Schuldiensten wie die Kinder an den öffentlichen Schulen. \*
 
 ###### § 58c \* Lehrpersonen an Privatschulen; Weiterbildung
 
@@ -670,15 +670,15 @@ beschliesst:
 
 ###### § 66 \* Personalaufwand
 
-<sup>1</sup> Die Beteiligung der Gemeinden und Gemeindeverbände am Personalaufwand der Volksschulen und Kindergärten bemisst sich nach den von ihnen beanspruchten Stellen und liegt bei höchstens 35 % dieses Aufwands.
+<sup>1</sup> Die Beteiligung der Gemeinden und Gemeindeverbände am Personalaufwand der Volksschulen bemisst sich nach den von ihnen beanspruchten Stellen und liegt bei höchstens 35 % dieses Aufwands. \*
 
 <sup>2</sup> Der Grosse Rat legt die Zusammensetzung des Personalaufwands, die Berechnung sowie den Prozentsatz der Beteiligung gemäss Absatz 1 fest.
 
-<sup>3</sup> Bei Versetzungen in den vorzeitigen Ruhestand gemäss § 2 Abs. 2 des Dekrets über die Versetzung von Mitarbeitenden in den vorzeitigen Ruhestand zur Umsetzung von Stellenkürzungen vom 23. November 2004[^13] können die betreffenden Gemeinden an den Kosten beteiligt werden. Der Umfang bemisst sich am Prozentsatz, gemäss Absatz 2.
+<sup>3</sup> Bei Versetzungen in den vorzeitigen Ruhestand gemäss § 2 Abs. 2 des Dekrets über die Versetzung von Mitarbeitenden in den vorzeitigen Ruhestand zur Umsetzung von Stellenkürzungen vom 23. November 2004[^11] können die betreffenden Gemeinden an den Kosten beteiligt werden. Der Umfang bemisst sich am Prozentsatz, gemäss Absatz 2.
 
 <sup>4</sup> Der Kanton kann sich am Personalaufwand der Gemeinden oder Gemeindeverbände für weitere durch die Gesetzgebung vorgesehene Funktionen beteiligen. Der Grosse Rat regelt durch Dekret die Einzelheiten.
 
-<sup>5</sup> Der Kanton zahlt die Löhne der Lehrpersonen und Mitglieder der Schulleitungen an den von den Gemeinden und Gemeindeverbänden geführten Volksschulen und Kindergärten aus.
+<sup>5</sup> Der Kanton zahlt die Löhne der Lehrpersonen und Mitglieder der Schulleitungen an den von den Gemeinden und Gemeindeverbänden geführten Volksschulen aus. \*
 
 ###### § 67 \* …
 
@@ -722,7 +722,7 @@ beschliesst:
 
 ###### § 71 \* Aufgaben
 
-<sup>1</sup> Die Schulpflege ist verantwortlich für die Führung des Kindergartens sowie der Volksschule und beaufsichtigt die private Schulung. Sie trifft alle Entscheidungen, die mit einem ordentlichen Rechtsmittel angefochten werden können. \*
+<sup>1</sup> Die Schulpflege ist verantwortlich für die Führung der Volksschule und beaufsichtigt die private Schulung. Sie trifft alle Entscheidungen, die mit einem ordentlichen Rechtsmittel angefochten werden können. \*
 
 <sup>2</sup> Die Schulleitung führt die Schule operativ und entlastet die Schulpflege. Sie nimmt die interne Qualitätssicherung und -entwicklung wahr und ist der Schulpflege unterstellt.
 
@@ -734,15 +734,15 @@ beschliesst:
 
 ###### § 73 Laufbahnentscheide \*
 
-<sup>1</sup> Die Schulpflege entscheidet über die Einschulung von Schülerinnen und Schülern, die Aufnahme, die Zuweisung in Abteilungen und die Zuweisung in Sonderkindergärten und Sonderschulen. \*
+<sup>1</sup> Die Schulpflege trifft alle Laufbahnentscheide, wenn sich die Eltern der Beurteilung der beteiligten Lehrpersonen nicht anschliessen können. \*
 
-<sup>2</sup> Die Schulpflege entscheidet über die Zuweisung der Schülerinnen und Schüler in Stufen, Typen und in die Kleinklasse sowie über die Beförderung und Versetzung, wenn sich die Inhaber der elterlichen Sorge der Beurteilung der Schule nicht anschliessen können. \*
+<sup>2</sup> Die Schulpflege entscheidet über die Zuweisung von Kindern und Jugendlichen mit Behinderungen oder erheblichen sozialen Beeinträchtigungen in Regelklassen oder in die Sonderschulung. \*
 
-<sup>2<sup>bis</sup></sup> Tritt ein Kind in eine öffentliche Schule über, nachdem es eine Privatschule besuchte oder privat geschult wurde, kann die zuständige Schulpflege eine Prüfung zur Beurteilung des Leistungsstands anordnen. \*
+<sup>2<sup>bis</sup></sup> Liegt beim Übertritt von einer staatlich anerkannten Privatschule in die öffentliche Schule eine entsprechende Empfehlung vor, wird die Schülerin oder der Schüler ohne weiteren Entscheid der Schulpflege aufgenommen. \*
 
-<sup>3</sup> Mit dem Einverständnis der Inhaber der elterlichen Sorge sind vor einer Zuweisung in einen Sonderkindergarten oder in eine Sonderschule und in Zweifelsfällen vor einer vorzeitigen Einschulung, einem Hinausschieben der Schulpflicht, einem Überspringen von Klassen sowie einer Zuweisung in eine Kleinklasse die zuständigen Schuldienste beizuziehen. \*
+<sup>3</sup> … \*
 
-<sup>4</sup> Bei Schülerinnen und Schülern in Sonderkindergärten und Sonderschulen ist auf Antrag der Inhaber der elterlichen Sorge oder der Schulleitung die Notwendigkeit der Sonderschulung rechtzeitig vor Ende des Schuljahrs zu überprüfen. \*
+<sup>4</sup> … \*
 
 <sup>5</sup> … \*
 
@@ -772,7 +772,7 @@ beschliesst:
 
 ###### § 77 Aufgaben
 
-<sup>1</sup> Der Schulrat des Bezirks überwacht die Kindergärten und die Volksschulen; er begutachtet die Errichtung neuer Schulen, nimmt Stellung zur Schulplanung und fördert die Zusammenarbeit der Gemeinden.
+<sup>1</sup> Der Schulrat des Bezirks überwacht die Volksschule; er begutachtet die Errichtung neuer Schulen, nimmt Stellung zur Schulplanung und fördert die Zusammenarbeit der Gemeinden. \*
 
 <sup>2</sup> Er behebt Anstände zwischen Schulbehörden und Lehrern und überwacht den Vollzug der Weisungen höherer Instanzen.
 
@@ -786,7 +786,7 @@ beschliesst:
 
 ###### § 79 Zusammensetzung und Wahl
 
-<sup>1</sup> Der Erziehungsrat besteht aus 11 Mitgliedern; den Vorsitz führt der Vorsteher des Erziehungsdepartementes[^14]; die übrigen Mitglieder werden vom Grossen Rat gewählt, 4 Mitglieder auf Vorschlag der Kantonalkonferenz.
+<sup>1</sup> Der Erziehungsrat besteht aus 11 Mitgliedern; den Vorsitz führt der Vorsteher des Erziehungsdepartementes[^12]; die übrigen Mitglieder werden vom Grossen Rat gewählt, 4 Mitglieder auf Vorschlag der Kantonalkonferenz.
 
 ###### § 80 Aufgaben
 
@@ -814,15 +814,15 @@ beschliesst:
 
 <sup>1</sup> Gegen Entscheide des Erziehungsrats kann innert 30 Tagen von der Zustellung an Beschwerde beim Regierungsrat geführt werden.
 
-## 7.4. Erziehungsdepartement[^15]
+## 7.4. Erziehungsdepartement[^13]
 
 ###### § 86 Aufgaben
 
-<sup>1</sup> Das Schul- und Bildungswesen des Kantons untersteht der Leitung des Erziehungsdepartementes[^16]. Es ist in allen Fragen zuständig, deren Behandlung nicht dem Regierungsrat, dem Erziehungsrat oder einer anderen Instanz durch Gesetz übertragen ist.
+<sup>1</sup> Das Schul- und Bildungswesen des Kantons untersteht der Leitung des Erziehungsdepartementes[^14]. Es ist in allen Fragen zuständig, deren Behandlung nicht dem Regierungsrat, dem Erziehungsrat oder einer anderen Instanz durch Gesetz übertragen ist.
 
 ###### § 86a \* Berichterstattung
 
-<sup>1</sup> Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Anzahl besetzter Stellen des dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002[^17] unterstellten Personals per Stichtag 1. November.
+<sup>1</sup> Der Regierungsrat erstattet dem Grossen Rat jährlich Bericht über die Anzahl besetzter Stellen des dem Gesetz über die Anstellung von Lehrpersonen (GAL) vom 17. Dezember 2002[^15] unterstellten Personals per Stichtag 1. November.
 
 ###### § 87 \* …
 
@@ -840,9 +840,9 @@ beschliesst:
 
 ###### § 89 Zuständigkeit
 
-<sup>1</sup> Der Grosse Rat ist zuständig, ein freiwilliges 10. Schuljahr an der Volksschule einzuführen.
+<sup>1</sup> … \*
 
-<sup>2</sup> Er kann Schulversuche anordnen und dafür den Rahmen festlegen.
+<sup>2</sup> Der Grosse Rat kann Schulversuche anordnen und dafür den Rahmen festlegen. \*
 
 <sup>3</sup> Er ist endgültig zuständig für Ausgabenbeschlüsse über die Errichtung, die Erweiterung und die Aufhebung der Mittelschulen in Aarau, Baden, Stein, Wettingen, Wohlen und Zofingen.
 
@@ -852,25 +852,25 @@ beschliesst:
 
 ###### § 90 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Durch dieses Gesetz werden alle ihm widersprechenden Vorschriften aufgehoben, insbesondere das Schulgesetz vom 20. November 1940[^18] und das Gesetz über den Ausschluss der Jesuitenzöglinge von der Maturitäts- und Staatsprüfung vom 18. Dezember 1845[^19].
+<sup>1</sup> Durch dieses Gesetz werden alle ihm widersprechenden Vorschriften aufgehoben, insbesondere das Schulgesetz vom 20. November 1940[^16] und das Gesetz über den Ausschluss der Jesuitenzöglinge von der Maturitäts- und Staatsprüfung vom 18. Dezember 1845[^17].
 
-###### § 90a \* Hängige Verfahren der Änderung vom 1. März 2005
+###### § 90a \* …
 
-<sup>1</sup> Die beim Inkrafttreten dieser Änderung bereits angehobenen Verfahren werden nach bisherigem Recht zu Ende geführt. Für Verfügungen und Entscheide, die nach Inkrafttreten dieser Änderung eröffnet werden, bestimmt sich der Rechtsmittelweg und das Verfahren in der Rechtsmittelinstanz nach neuem Recht.
+###### § 90b \* …
 
-###### § 90b \* Senkung der Mitgliederzahl des Schulrats des Bezirks
+###### § 90c \* Einschulung
 
-<sup>1</sup> Nach Inkrafttreten dieser Änderung kann die Anzahl der Mitglieder des Schulrats des Bezirks während der laufenden Amtsperiode auf 9 respektive 7 Personen gesenkt werden.
+<sup>1</sup> Der Gemeinderat entscheidet auf Antrag der Schulpflege über eine Staffelung der Verschiebung des Einschulungsstichtags gemäss § 4 Abs. 2. Die Verschiebung muss spätestens bis zum Schuljahresbeginn 2018/19 vollzogen sein.
 
 ###### § 91 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz ist in der Gesetzessammlung zu publizieren. Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens; er ist mit dem Vollzug beauftragt.
 
-<sup>2</sup> Bis zum Erlass der Gesetzgebung gemäss § 69 Abs. 3 und Abs. 4 der Kantonsverfassung gelten für das Wahlverfahren der Lehrkräfte an öffentlichen Schulen die Bestimmungen des Schulgesetzes vom 20. November 1940[^20]. Der Regierungsrat setzt die §§ 42 und 43 dieses Gesetzes gesondert in Kraft.
+<sup>2</sup> … \*
 
-<sup>3</sup> Kindergärtnerinnen, Hauptlehrer der Volksschule, Hauptlehrer im Vollamt und im Teilamt der Mittelschulen und Lehrerbildungsanstalten, die zum Zeitpunkt des Inkrafttretens dieses Gesetzes im Amte sind, gelten bis zum Beginn der einheitlichen Amtsdauer als gewählt.
+<sup>3</sup> … \*
 
-<sup>4</sup> Die Einführung des 9. Pflichtschuljahres hat innert 5 Jahren nach Inkrafttreten dieses Gesetzes zu erfolgen.
+<sup>4</sup> … \*
 
 Aarau, den 17. März 1981
 
@@ -884,7 +884,7 @@ Sieber
 
 *Angenommen in der Volksabstimmung vom 27. September 1981.*
 
-*Inkrafttreten: 1. April 1982*[^21]*; §§ 42 und 43: 1. August 1984*[^22]
+*Inkrafttreten: 1. April 1982*[^18]*; §§ 42 und 43: 1. August 1984*[^19]
 
 Bd. 10 S. 529
 
@@ -1039,7 +1039,66 @@ Bd. 10 S. 529
 | 16.03.2010 | 01.01.2011 | § 51a | eingefügt | 2010/5-3, AGS 2010/5-4 |
 | 16.03.2010 | 01.01.2011 | § 75 Abs. 1 | geändert | 2010/5-3, AGS 2010/5-4 |
 | 16.03.2010 | 01.01.2011 | § 77 Abs. 3 | geändert | 2010/5-3, AGS 2010/5-4 |
+| 08.11.2011 | 01.08.2013 | § 1 Abs. 2 | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 2 Abs. 1, lit. a) | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 2 Abs. 1, lit. b) | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 4 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 4 Abs. 2 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 5 | Titel geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 5 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 7 Abs. 3 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | Titel 2.1. | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 9 | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 10 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 10 Abs. 2 | eingefügt | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 12 Abs. 2 | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 13 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 13 Abs. 2 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 13 Abs. 3 | eingefügt | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 14a | eingefügt | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 15 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 15 Abs. 2 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 15 Abs. 3 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 15 Abs. 4 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 15 Abs. 5 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 15 Abs. 6 | eingefügt | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 17 | Titel geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 17 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | Titel 2.2.1<sup>bis</sup>. | eingefügt | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 18b | eingefügt | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 18c | eingefügt | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 19 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 20 | Titel geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 20 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 20 Abs. 2 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 20 Abs. 3 | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 28 Abs. 3 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 29 Abs. 2 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 52 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 52 Abs. 2 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 53 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 54 | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 56a | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 58b | Titel geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 58b Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 66 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 66 Abs. 5 | geändert | 2012/7-04 |
 | 08.11.2011 | 01.01.2013 | § 67a | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 71 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 73 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 73 Abs. 2 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 73 Abs. 2<sup>bis</sup> | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 73 Abs. 3 | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 73 Abs. 4 | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 77 Abs. 1 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 89 Abs. 1 | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 89 Abs. 2 | geändert | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 90a | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 90b | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 90c | eingefügt | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 91 Abs. 2 | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 91 Abs. 3 | aufgehoben | 2012/7-04 |
+| 08.11.2011 | 01.08.2013 | § 91 Abs. 4 | aufgehoben | 2012/7-04 |
 | 06.12.2011 | 01.01.2013 | § 37 Abs. 3 | geändert | 2012/6-03 |
 | 06.12.2011 | 01.01.2013 | § 38d Abs. 2 | geändert | 2012/6-03 |
 
@@ -1050,34 +1109,67 @@ Bd. 10 S. 529
 | Erlass | 17.03.1981 | 01.04.1982 | Erstfassung | Bd. 10 S. 529 |
 | Ingress | 31.03.2009 | 01.01.2010 | geändert | 2009 S. 303 |
 | § 1 Abs. 1 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
+| § 1 Abs. 2 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 1a | 17.03.1998 | 01.08.1998 | eingefügt | 1998 S. 175 |
+| § 2 Abs. 1, lit. a) | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
+| § 2 Abs. 1, lit. b) | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 2 Abs. 1, lit. d) | 03.07.2007 | 01.01.2008 | aufgehoben | 2007 S. 361 |
 | § 3 Abs. 3 | 22.06.2004 | 01.08.2005 | geändert | 2005 S. 193 |
 | § 3 Abs. 4 | 22.06.2004 | 01.08.2005 | eingefügt | 2005 S. 193 |
 | § 4 | 17.03.1998 | 01.08.1998 | totalrevidiert | 1998 S. 175 |
+| § 4 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 4 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 4 Abs. 3 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 4 Abs. 4 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 5 | 01.03.2005 | 01.08.2005 | totalrevidiert | 2005 S. 254 |
+| § 5 | 08.11.2011 | 01.08.2013 | Titel geändert | 2012/7-04 |
+| § 5 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 6 | 17.03.1998 | 01.08.1998 | Titel geändert | 1998 S. 175 |
 | § 6 Abs. 2 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
 | § 7 Abs. 1 | 17.12.2002 | 01.01.2005 | geändert | 2004 S. 155 |
 | § 7 Abs. 3 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
+| § 7 Abs. 3 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 7 Abs. 4 | 17.03.1998 | 01.08.1998 | eingefügt | 1998 S. 175 |
 | § 7 Abs. 5 | 17.03.1998 | 01.08.1998 | eingefügt | 1998 S. 175 |
+| Titel 2.1. | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
+| § 9 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 9 Abs. 3<sup>bis</sup> | 02.05.2006 | 01.01.2007 | eingefügt | 2006 S. 131 |
 | § 9 Abs. 5 | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 567 |
+| § 10 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 10 Abs. 2 | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
 | § 11 Abs. 1 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
+| § 12 Abs. 2 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 13 Abs. 1 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
+| § 13 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 13 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 13 Abs. 3 | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
 | § 13a | 04.12.2007 | 01.08.2010 | eingefügt | 2010 S. 39 |
 | § 14 Abs. 1 | 11.01.2000 | 01.01.2003 | geändert | 2002 S. 329 |
 | § 14 Abs. 3 | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
+| § 14a | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
 | § 15 | 17.03.1998 | 01.10.2000 | totalrevidiert | 1998 S. 175, 2000 S. 111 |
+| § 15 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 15 Abs. 2 | 02.05.2006 | 01.01.2007 | geändert | 2006 S. 131 |
+| § 15 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 15 Abs. 3 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 15 Abs. 4 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 15 Abs. 5 | 02.05.2006 | 01.01.2007 | eingefügt | 2006 S. 131 |
+| § 15 Abs. 5 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 15 Abs. 6 | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
 | § 16 Abs. 3 | 02.07.2002 | 01.01.2003 | eingefügt | 2002 S. 390 |
+| § 17 | 08.11.2011 | 01.08.2013 | Titel geändert | 2012/7-04 |
+| § 17 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 18 | 17.03.1998 | 01.08.1998 | aufgehoben | 1998 S. 175 |
 | § 18a | 11.01.2000 | 01.01.2003 | eingefügt | 2002 S. 329 |
+| Titel 2.2.1<sup>bis</sup>. | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
+| § 18b | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
+| § 18c | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
+| § 19 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 20 | 01.03.2005 | 01.08.2005 | totalrevidiert | 2005 S. 254 |
+| § 20 | 08.11.2011 | 01.08.2013 | Titel geändert | 2012/7-04 |
+| § 20 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 20 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 20 Abs. 3 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 22 | 11.01.2000 | 01.01.2003 | totalrevidiert | 2002 S. 329 |
 | § 22 Abs. 3 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 23 Abs. 1 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
@@ -1089,8 +1181,10 @@ Bd. 10 S. 529
 | § 27a | 17.03.1998 | 01.08.1998 | eingefügt | 1998 S. 175 |
 | § 27a Abs. 4 | 11.01.2000 | 01.01.2003 | aufgehoben | 2002 S. 329 |
 | § 28 | 02.05.2006 | 01.01.2007 | totalrevidiert | 2006 S. 131 |
+| § 28 Abs. 3 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | Titel 2.3. | 02.05.2006 | 01.01.2007 | geändert | 2006 S. 132 |
 | § 29 | 02.05.2006 | 01.01.2007 | totalrevidiert | 2006 S. 132 |
+| § 29 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 29a | 02.05.2006 | 01.01.2007 | eingefügt | 2006 S. 132 |
 | Titel 2.5. | 03.07.2007 | 01.01.2008 | aufgehoben | 2007 S. 361 |
 | § 34 | 03.07.2007 | 01.01.2008 | aufgehoben | 2007 S. 361 |
@@ -1133,14 +1227,19 @@ Bd. 10 S. 529
 | § 50b | 04.12.2007 | 01.08.2008 | aufgehoben | 2008 S. 92 |
 | § 51 | 17.12.2002 | 01.01.2005 | Titel geändert | 2004 S. 156 |
 | § 51a | 16.03.2010 | 01.01.2011 | eingefügt | 2010/5-3, AGS 2010/5-4 |
+| § 52 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 52 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 52 Abs. 3 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
 | § 52 Abs. 4 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
 | § 52 Abs. 5 | 17.03.1998 | 01.08.1998 | geändert | 1998 S. 175 |
+| § 53 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 54 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 54 Abs. 2<sup>bis</sup> | 17.03.1998 | 01.08.1998 | eingefügt | 1998 S. 175 |
 | § 55 | 11.01.2000 | 01.01.2003 | totalrevidiert | 2002 S. 329 |
 | Titel 4.1.3. | 11.01.2000 | 01.01.2003 | geändert | 2002 S. 329 |
 | § 56 | 11.01.2000 | 01.01.2003 | totalrevidiert | 2002 S. 329 |
 | § 56a | 22.06.2004 | 01.03.2005 | totalrevidiert | 2005 S. 66 |
+| § 56a | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 57 | 11.01.2000 | 01.01.2003 | totalrevidiert | 2002 S. 329 |
 | § 57 Abs. 4 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 57 Abs. 5 | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
@@ -1151,6 +1250,8 @@ Bd. 10 S. 529
 | § 58 Abs. 1 | 02.05.2006 | 01.01.2007 | geändert | 2006 S. 132 |
 | § 58a | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 58b | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
+| § 58b | 08.11.2011 | 01.08.2013 | Titel geändert | 2012/7-04 |
+| § 58b Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 58c | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 60 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 567 |
 | § 60a | 22.02.2005 | 01.01.2006 | eingefügt | 2005 S. 567 |
@@ -1158,6 +1259,8 @@ Bd. 10 S. 529
 | § 61a | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
 | § 65 | 11.01.2000 | 01.01.2003 | totalrevidiert | 2002 S. 329 |
 | § 66 | 22.02.2005 | 01.01.2006 | totalrevidiert | 2005 S. 568 |
+| § 66 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
+| § 66 Abs. 5 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 67 | 22.02.2005 | 01.01.2006 | aufgehoben | 2005 S. 568 |
 | § 67a | 11.01.2000 | 01.01.2003 | eingefügt | 2002 S. 329 |
 | § 67a | 08.11.2011 | 01.01.2013 | aufgehoben | 2012/7-04 |
@@ -1171,18 +1274,25 @@ Bd. 10 S. 529
 | § 70 Abs. 1 | 11.01.2000 | 01.01.2003 | geändert | 2002 S. 329 |
 | § 71 | 17.12.2002 | 01.01.2005 | totalrevidiert | 2004 S. 157 |
 | § 71 Abs. 1 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
+| § 71 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 73 | 01.03.2005 | 01.08.2005 | Titel geändert | 2005 S. 254 |
 | § 73 Abs. 1 | 02.05.2006 | 01.01.2007 | geändert | 2006 S. 133 |
+| § 73 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 73 Abs. 2 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
+| § 73 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 73 Abs. 2<sup>bis</sup> | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
+| § 73 Abs. 2<sup>bis</sup> | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 73 Abs. 3 | 02.05.2006 | 01.01.2007 | geändert | 2006 S. 133 |
+| § 73 Abs. 3 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 73 Abs. 4 | 02.05.2006 | 01.01.2007 | geändert | 2006 S. 133 |
+| § 73 Abs. 4 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 73 Abs. 5 | 01.03.2005 | 01.08.2005 | aufgehoben | 2005 S. 254 |
 | § 73a | 17.12.2002 | 01.01.2005 | eingefügt | 2004 S. 157 |
 | § 75 Abs. 1 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-3, AGS 2010/5-4 |
 | § 76 Abs. 1 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
 | § 76 Abs. 2 | 07.03.2000 | 01.07.2000 | aufgehoben | 2000 S. 89 |
 | § 76 Abs. 3 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
+| § 77 Abs. 1 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 77 Abs. 3 | 18.03.2008 | 01.01.2009 | geändert | 2008 S. 416 |
 | § 77 Abs. 3 | 16.03.2010 | 01.01.2011 | geändert | 2010/5-3, AGS 2010/5-4 |
 | § 78 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 363 |
@@ -1194,9 +1304,17 @@ Bd. 10 S. 529
 | § 86a | 11.01.2005 | 01.08.2005 | totalrevidiert | 2005 S. 230 |
 | § 87 | 04.12.2007 | 01.01.2009 | aufgehoben | 2008 S. 363 |
 | § 88 Abs. 1 | 01.03.2005 | 01.08.2005 | geändert | 2005 S. 254 |
+| § 89 Abs. 1 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
+| § 89 Abs. 2 | 08.11.2011 | 01.08.2013 | geändert | 2012/7-04 |
 | § 89 Abs. 4 | 09.03.1999 | 01.08.1999 | geändert | 1999 S. 119 |
 | § 90a | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
+| § 90a | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 | § 90b | 01.03.2005 | 01.08.2005 | eingefügt | 2005 S. 254 |
+| § 90b | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
+| § 90c | 08.11.2011 | 01.08.2013 | eingefügt | 2012/7-04 |
+| § 91 Abs. 2 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
+| § 91 Abs. 3 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
+| § 91 Abs. 4 | 08.11.2011 | 01.08.2013 | aufgehoben | 2012/7-04 |
 
 [^1]: Vorzeitige Inkraftsetzung auf den 1. Dezember 2003 mit RRB vom 15. Oktober 2003 (AGS 2003 S. 250).
 [^2]: Heute: Departement Bildung, Kultur und Sport
@@ -1206,17 +1324,14 @@ Bd. 10 S. 529
 [^6]: Heute: Departement Bildung, Kultur und Sport
 [^7]: Heute: Departement Bildung, Kultur und Sport
 [^8]: SAR 400.700
-[^9]: Heute: Departement Bildung, Kultur und Sport
-[^10]: Heute: Departement Bildung, Kultur und Sport
-[^11]: SAR 171.100
-[^12]: SAR 428.500
-[^13]: AGS 2004 S. 352; aufgehoben (AGS 2004 S. 354)
+[^9]: SAR 171.100
+[^10]: SAR 428.500
+[^11]: AGS 2004 S. 352; aufgehoben (AGS 2004 S. 354)
+[^12]: Heute: Departement Bildung, Kultur und Sport
+[^13]: Heute: Departement Bildung, Kultur und Sport
 [^14]: Heute: Departement Bildung, Kultur und Sport
-[^15]: Heute: Departement Bildung, Kultur und Sport
-[^16]: Heute: Departement Bildung, Kultur und Sport
-[^17]: SAR 411.200
-[^18]: AGS Bd. 3 S. 47; Bd. 7 S. 122; Bd. 8 S. 366; Bd. 10 S. 65
-[^19]: AGS Bd. 1 S. 87
-[^20]: AGS Bd. 3 S. 47; Bd. 7 S. 122; Bd. 8 S. 366; Bd. 10 S. 65
-[^21]: RRB vom 7. Dezember 1981 (AGS Bd. 10 S. 553).
-[^22]: RRB vom 25. Juni 1984 (AGS Bd. 11 S. 335).
+[^15]: SAR 411.200
+[^16]: AGS Bd. 3 S. 47; Bd. 7 S. 122; Bd. 8 S. 366; Bd. 10 S. 65
+[^17]: AGS Bd. 1 S. 87
+[^18]: RRB vom 7. Dezember 1981 (AGS Bd. 10 S. 553).
+[^19]: RRB vom 25. Juni 1984 (AGS Bd. 11 S. 335).
