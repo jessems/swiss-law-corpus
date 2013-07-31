@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "414.113"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2012-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.113/versions/3884/show_as_json"
+version: "2013-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.113/versions/4174/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15979"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Mittelschulverordnung\*
 
-Vom 10.12.2001 (Stand 01.08.2012)
+Vom 10.12.2001 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -27,14 +27,14 @@ beschliesst:
 
 <sup>1</sup> Die Mittelschulen in Solothurn und Olten (Kantonsschule Solothurn beziehungsweise Kantonsschule Olten) bilden je eine selbständige Schule mit eigener Leitungsstruktur.
 
-<sup>2</sup> Mit der Leitung werden in jeder Schule beauftragt:
+<sup>2</sup> Mit der Leitung werden beauftragt:\*
 
-- a)\* das Rektorat;
-- b) die Schulleitung;
+- a)\* die Rektorate;
+- b)\* die Schulleitungen;
 - c)\* die Abteilungsleitungen;
 - d) die Lehrer- und Lehrerinnenkonferenzen;
-- e) die Maturitätskommission;
-- f)\* die Fachmittelschulkommission.
+- e)\* die Maturitätskommission.
+- f)\* …
 
 <sup>3</sup> Zur übergeordneten Führung und Koordination der Mittelschulen wird eine Mittelschulkonferenz eingesetzt.
 
@@ -148,7 +148,11 @@ beschliesst:
 
 ###### § 9 Maturitätskommission\*
 
-<sup>1</sup> Der Regierungsrat wählt die Mitglieder der Maturitätskommission. Sie setzt sich aus maximal neun Mitgliedern zusammen, die in der Regel Fachexperte oder Fachexpertin in einem Unterrichtsfach sind. Der Rektor oder die Rektorin gehört ihr von Amtes wegen an.\*
+<sup>1</sup> Der Regierungsrat wählt die Mitglieder der Maturitätskommission, bestehend aus:\*
+
+- a)\* höchstens 16 Fachexperten oder Fachexpertinnen, die als Ressortleitende ein oder mehrere Unterrichtsfächer betreuen;
+- b)\* den Rektoraten (von Amtes wegen);
+- c)\* einer Vertretung des Amtes (von Amtes wegen).
 
 <sup>2</sup> Die Amtsdauer der Mitglieder beträgt vier Jahre.\*
 
@@ -158,31 +162,38 @@ beschliesst:
 
 <sup>1</sup> Die Maturitätskommission hat insbesondere folgende Aufgaben und Befugnisse:
 
-- a)\* Sie übt zusammen mit den Fachexperten und Fachexpertinnen die Aufsicht über den Unterricht und die Maturitätsprüfungen aus;
-- b)\* sie setzt die Ergebnisse der Maturitätsprüfungen fest und entscheidet über die Erteilung der Maturität;
-- c)\* sie beurteilt die Lehrgänge mit Blick auf die in den Lehrplänen festgelegten Anforderungen und wertet die ihr von den Fachexperten und Fachexpertinnen zukommenden Rückmeldungen über Quervergleiche der Unterrichts- und Prüfungsqualität aus;
-- d)\* sie arbeitet mit der Maturitätskommission der anderen kantonalen Mittelschule zusammen, um vergleichbare Qualitätsanforderungen sicherzustellen.
+- a)\* Sie übt zusammen mit weiteren Fachexperten und Fachexpertinnen die Aufsicht über die Maturitätsprüfungen aus;
+- b)\* sie setzt die Ergebnisse der Maturitätsprüfungen fest und entscheidet über die Erteilung der Maturität; sie kann dafür Ausschüsse bilden;
+- c)\* sie beurteilt die Lehrgänge mit Blick auf die in den Lehrplänen festgelegten Anforderungen und wertet die ihr von den Fachexperten und Fachexpertinnen zukommenden Rückmeldungen über die Prüfungsqualität aus;
+- d)\* sie stellt vergleichbare Qualitätsanforderungen an beiden Mittelschulen sicher;
+- e)\* sie teilt die Ressorts zu.
 
 <sup>2</sup> Das Departement kann der Maturitätskommission grundsätzliche Fragen aus dem Mittelschulbereich zur Stellungnahme unterbreiten.\*
 
-###### § 11 Fachexperten oder Fachexpertinnen
+###### § 10<sup>bis</sup>\* Aufgaben der Ressortleitenden der Maturitätskommission
 
-<sup>1</sup> Die Schulleitung setzt die zur Wahrnehmung der betreffenden Aufgaben erforderliche Anzahl Fachexperten oder Fachexpertinnen ein.
+<sup>1</sup> Die Ressortleitenden der Maturitätskommission sind insbesondere zuständig für
 
-<sup>2</sup> Die Fachexperten oder Fachexpertinnen eines Faches bilden für das betreffende Fach eine Expertengruppe. Diese versammelt sich periodisch zur Koordination von Fragen im Zusammenhang mit den Prüfungsinhalten und dem Prüfungsverfahren.
+- a) die Sicherstellung eines einheitlichen Prüfungsniveaus und Prüfungsverfahrens an den einzelnen Schulen nach den Vorgaben des Departementes;
+- b) die Genehmigung der Aufgaben für die schriftlichen Prüfungen;
+- c) die Berichterstattung über den Verlauf der Prüfungen zu Handen der Maturitätskommission.
 
-###### § 12\* Aufgaben und Befugnisse der Fachexperten oder Fachexpertinnen
+###### § 11 Weitere Fachexperten und Fachexpertinnen\*
 
-<sup>1</sup> Zu den Aufgaben und Befugnissen der Fachexperten oder Fachexpertinnen gehören namentlich:
+<sup>1</sup> Die Schulleitung setzt zur Unterstützung weitere Fachexperten und Fachexpertinnen ein.\*
 
-- a) Sie genehmigen im Rahmen der Expertengruppe auf Vorschlag der Fachlehrpersonen die Aufgaben für die schriftlichen und die Themen für die mündlichen Maturitätsprüfungen beziehungsweise für die Abschlussprüfungen der Fachmittelschule.
-- b) Sie beurteilen mit den prüfenden Fachlehrpersonen zu Handen der Maturitätskommission beziehungsweise der Fachmittelschulkommission die Leistungen der schriftlichen und mündlichen Maturitätsprüfungen beziehungsweise der Abschlussprüfungen und Fachmaturitätsprüfungen der Fachmittelschule.
-- c) Sie besuchen den Unterricht und beraten und unterstützen die Lehrpersonen.
-- d) Sie stellen durch Quervergleiche die Qualität des Unterrichts sowie der Maturitätsprüfungen beziehungsweise der Prüfungen der Fachmittelschulen sicher.
+<sup>2</sup> Diese versammeln sich periodisch mit der Ressortleitung zur Koordination von Fragen im Zusammenhang mit den Prüfungsinhalten und dem Prüfungsverfahren.\*
 
-###### § 13\* Aufsicht über die Fachmittelschule
+###### § 12\* Aufgaben und Befugnisse der weiteren Fachexperten und Fachexpertinnen\*
 
-<sup>1</sup> Für die Zusammensetzung der Fachmittelschulkommission und deren Aufgaben sowie für das Prüfungswesen wird auf die entsprechenden Vollzugsverordnungen verwiesen (BGS Nr. noch nicht bekannt): Verordnung über die Erteilung des Fachmittelschulausweises an kantonalen Fachmittelschulen (Prüfungsverordnung für die Abschlussprüfung der Fachmittelschule FMS) und (BGS Nr. noch nicht bekannt), Verordnung über die Fachmittelschule des Kantons Solothurn (Fachmittelschulverordnung).
+<sup>1</sup> Die weiteren Fachexperten und Fachexpertinnen haben insbesondere folgende Aufgaben und Befugnisse:\*
+
+- a)\* Sie genehmigen auf Vorschlag der Fachlehrpersonen die Themen für die mündlichen und mündlich-praktischen Maturitätsprüfungen;
+- b)\* sie beurteilen mit den prüfenden Fachlehrpersonen zu Handen der Maturitätskommission die Leistungen an den mündlichen Maturitätsprüfungen;
+- c)\* sie besuchen den Unterricht und beraten und unterstützen die Lehrpersonen.
+- d)\* …
+
+###### § 13\* …
 
 ###### § 14 Mittelschulkonferenz
 
@@ -339,6 +350,31 @@ GS 96, 243
 | 06.09.2011 | 01.08.2012 | Titel 2. | aufgehoben | GS 2011, 42 |
 | 06.09.2011 | 01.08.2012 | § 17<sup>bis</sup> | aufgehoben | GS 2011, 42 |
 | 06.09.2011 | 01.08.2012 | § 17<sup>ter</sup> | aufgehoben | GS 2011, 42 |
+| 25.02.2013 | 01.08.2013 | § 1 Abs. 2 | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 1 Abs. 2, a) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 1 Abs. 2, b) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 1 Abs. 2, e) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 1 Abs. 2, f) | aufgehoben | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 9 Abs. 1 | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 9 Abs. 1, a) | eingefügt | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 9 Abs. 1, b) | eingefügt | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 9 Abs. 1, c) | eingefügt | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 10 Abs. 1, a) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 10 Abs. 1, b) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 10 Abs. 1, c) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 10 Abs. 1, d) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 10 Abs. 1, e) | eingefügt | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 10<sup>bis</sup> | eingefügt | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 11 | Sachüberschrift geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 11 Abs. 1 | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 11 Abs. 2 | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 12 | Sachüberschrift geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 12 Abs. 1 | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 12 Abs. 1, a) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 12 Abs. 1, b) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 12 Abs. 1, c) | geändert | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 12 Abs. 1, d) | aufgehoben | GS 2013, 5 |
+| 25.02.2013 | 01.08.2013 | § 13 | aufgehoben | GS 2013, 5 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -347,10 +383,15 @@ GS 96, 243
 | Erlass | 10.12.2001 | 01.08.2002 | Erstfassung | GS 96, 243 |
 | Erlasstitel | 25.04.2006 | 01.01.2007 | geändert | - |
 | Titel 1. | 25.04.2006 | 01.01.2007 | eingefügt | - |
+| § 1 Abs. 2 | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
 | § 1 Abs. 2, a) | 25.04.2006 | 01.01.2007 | geändert | - |
 | § 1 Abs. 2, a) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 1 Abs. 2, a) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 1 Abs. 2, b) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
 | § 1 Abs. 2, c) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 1 Abs. 2, e) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
 | § 1 Abs. 2, f) | 18.05.2004 | 01.08.2004 | geändert | - |
+| § 1 Abs. 2, f) | 25.02.2013 | 01.08.2013 | aufgehoben | GS 2013, 5 |
 | § 2 | 25.04.2006 | 01.01.2007 | totalrevidiert | - |
 | § 2 | 06.09.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 42 |
 | § 2 Abs. 1 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
@@ -400,15 +441,35 @@ GS 96, 243
 | § 9 | 06.09.2011 | 01.08.2012 | Sachüberschrift geändert | GS 2011, 42 |
 | § 9 Abs. 1 | 25.04.2006 | 01.01.2007 | geändert | - |
 | § 9 Abs. 1 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 9 Abs. 1 | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 9 Abs. 1, a) | 25.02.2013 | 01.08.2013 | eingefügt | GS 2013, 5 |
+| § 9 Abs. 1, b) | 25.02.2013 | 01.08.2013 | eingefügt | GS 2013, 5 |
+| § 9 Abs. 1, c) | 25.02.2013 | 01.08.2013 | eingefügt | GS 2013, 5 |
 | § 9 Abs. 2 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
 | § 9 Abs. 3 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
 | § 10 Abs. 1, a) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 10 Abs. 1, a) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
 | § 10 Abs. 1, b) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 10 Abs. 1, b) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
 | § 10 Abs. 1, c) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 10 Abs. 1, c) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
 | § 10 Abs. 1, d) | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 10 Abs. 1, d) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 10 Abs. 1, e) | 25.02.2013 | 01.08.2013 | eingefügt | GS 2013, 5 |
 | § 10 Abs. 2 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
+| § 10<sup>bis</sup> | 25.02.2013 | 01.08.2013 | eingefügt | GS 2013, 5 |
+| § 11 | 25.02.2013 | 01.08.2013 | Sachüberschrift geändert | GS 2013, 5 |
+| § 11 Abs. 1 | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 11 Abs. 2 | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
 | § 12 | 18.05.2004 | 01.08.2004 | totalrevidiert | - |
+| § 12 | 25.02.2013 | 01.08.2013 | Sachüberschrift geändert | GS 2013, 5 |
+| § 12 Abs. 1 | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 12 Abs. 1, a) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 12 Abs. 1, b) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 12 Abs. 1, c) | 25.02.2013 | 01.08.2013 | geändert | GS 2013, 5 |
+| § 12 Abs. 1, d) | 25.02.2013 | 01.08.2013 | aufgehoben | GS 2013, 5 |
 | § 13 | 18.05.2004 | 01.08.2004 | totalrevidiert | - |
+| § 13 | 25.02.2013 | 01.08.2013 | aufgehoben | GS 2013, 5 |
 | § 14 Abs. 1 | 25.04.2006 | 01.01.2007 | geändert | - |
 | § 14 Abs. 1 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
 | § 14 Abs. 3 | 06.09.2011 | 01.08.2012 | geändert | GS 2011, 42 |
