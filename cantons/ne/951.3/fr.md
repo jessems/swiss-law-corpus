@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "951.3"
 title: "Arrêté d'exécution de l'arrêté fédéral urgent concernant le maintien de la qualité des infrastructures publiques (arrêté sur les aides à l'investissement)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60199/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226304/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11388"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ mai
 1997
 
 Arrêté d'exécution
-de l'arrêté fédéral urgent concernant le maintien
-de la qualité des infrastructures publiques
-(arrêté sur les aides à l'investissement)
+de l'arrêté fédéral urgent concernant le maintien de la
+qualité des infrastructures publiques (arrêté sur les aides
+à l'investissement)
 
 Etat au
-24 mai 2006
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 8 de l'arrêté fédéral sur le maintien de la qualité des infrastructures
@@ -31,10 +31,9 @@ sur la proposition du conseiller d'Etat, chef du Département des finances et
 des affaires sociales,
 arrête:
 
-Article premier3) 1Le Département de la justice, de la sécurité et des
-finances (ci-après: le département) est chargé de l'exécution de l'arrêté fédéral
-concernant le maintien de la qualité des infrastructures publiques, du 30 avril
-1997.
+Article premier3) 1Le Département des finances et de la santé (ci-après: le
+département) est chargé de l'exécution de l'arrêté fédéral concernant le
+maintien de la qualité des infrastructures publiques, du 30 avril 1997.
 2
 
 Le service des bâtiments (ci-après: le service) est désigné comme service
@@ -54,11 +53,10 @@ Art. 5 Le présent arrêté entre en vigueur immédiatement. Il sera publié dan
 la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
 FO 1997 No 36
-1)
-RS 951.940
-2)
-RSN 152.100
-3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+1) RS 951.940
+2) RSN 152.100
+3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 1
