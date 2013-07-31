@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/4/10"
 title: "Promotionsreglement für die Unter-, Mittel- und Oberstufe des Gymnasiums der Kantonsschule"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/10/versions/1027/show_as_json"
+version: "2013-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/4/10/versions/1284/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7046"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ IV B/4/10
 
 Promotionsreglement für die Unter-, Mittel- und Oberstufe des Gymnasiums der Kantonsschule
 
-Vom 16.09.1996 (Stand 01.08.2011)
+Vom 16.09.1996 (Stand 01.08.2013)
 
 Der Regierungsrat,
 
@@ -102,7 +102,7 @@ erlässt folgendes Reglement:
 
 <sup>1</sup> Nicht promovierte Lernende können die vorhergehende Klasse wiederholen und werden dort definitiv aufgenommen.
 
-<sup>2</sup> Auf der Unterstufe bzw. von der 3. bis 6. Klasse darf höchstens je einmal repetiert werden. Das 11. Schuljahr kann nicht dreimal absolviert werden. \*
+<sup>2</sup> Auf der Unterstufe bzw. von der 3. bis 6. Klasse darf höchstens je einmal repetiert werden. Das 11. Schuljahr kann nicht dreimal absolviert werden. Provisorisch promovierte Lernende der 1. Klasse, die am Ende des Schuljahres die Promotionsbedingungen nicht erfüllen, dürfen die 1. Klasse nicht wiederholen. \*
 
 <sup>3</sup> Eine Wiederholung im Anschluss an eine nicht bestandene Maturitätsprüfung zählt nicht als Repetition im Sinne von Absatz 2.
 
@@ -213,6 +213,7 @@ SBE VI/4 303
 | 28.06.2011 | 01.08.2011 | Art. 7 Abs. 2 | geändert | SBE XII/2 146 |
 | 28.06.2011 | 01.08.2011 | Art. 7 Abs. 4 | geändert | SBE XII/2 146 |
 | 28.06.2011 | 01.08.2011 | Art. 15 | totalrevidiert | SBE XII/2 146 |
+| 04.07.2013 | 01.08.2013 | Art. 7 Abs. 2 | geändert | SBE 2013 38 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -263,6 +264,7 @@ SBE VI/4 303
 | Art. 6 Abs. 5 | 03.07.2008 | 11.08.2008 | aufgehoben | SBE XI/1 1 |
 | Art. 7 | 15.05.2001 | 14.08.2001 | totalrevidiert | SBE VIII/2 87 |
 | Art. 7 Abs. 2 | 28.06.2011 | 01.08.2011 | geändert | SBE XII/2 146 |
+| Art. 7 Abs. 2 | 04.07.2013 | 01.08.2013 | geändert | SBE 2013 38 |
 | Art. 7 Abs. 4 | 28.06.2011 | 01.08.2011 | geändert | SBE XII/2 146 |
 | Art. 15 | 15.05.2001 | 14.08.2011 | aufgehoben | SBE VIII/2 87 |
 | Art. 15 | 03.07.2008 | 11.08.2008 | eingefügt | SBE XI/1 1 |
