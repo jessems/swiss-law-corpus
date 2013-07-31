@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.2"
 title: "Règlement concernant les indemnités versées aux titulaires de fonctions publiques"
 lang: "fr"
-version: "2011-10-01"
-source: "https://www.lexfind.ch/tolv/61962/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61964/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11709"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ aux titulaires de fonctions publiques
 
 Etat au
 er
-1 octobre 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -96,7 +96,7 @@ remboursés.
 
 Le service des ressources humaines définit les modalités de ce
 remboursement par directives, lesquelles doivent être approuvées par le
-Département de la justice, de la sécurité et des finances.
+Département de la justice, de la sécurité et de la culture.
 b) utilisation des
 transports
 publics
@@ -154,6 +154,16 @@ Les décomptes des frais de déplacement doivent être remis à la cheffe ou au
 chef de service dans les trois mois à compter du déplacement, sous peine de
 perte du droit au remboursement.
 
+3)
+
+2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+
+152.511.2
 CHAPITRE 2
 Dispositions concernant les enseignant-e-s
 Frais non
@@ -161,15 +171,6 @@ remboursables
 
 Art. 94)
 
-3)
-4)
-
-2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
-
-152.511.2
 Cours de
 formation continue
 a) obligatoires
@@ -184,9 +185,11 @@ bb)dont les frais
 sont
 remboursés
 
-Art. 127)
+Art. 12
 
 Art. 116)
+
+7)
 
 TITRE II
 Autres indemnités
@@ -231,6 +234,22 @@ Aucune indemnité n'est versée si le changement de lieu de travail est la
 conséquence d'un déplacement pour justes motifs au sens de l'article 48,
 alinéa 4, de la loi sur le statut de la fonction publique, du 28 juin 1995.
 
+4)
+5)
+6)
+7)
+8)
+
+Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
+Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
+Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
+Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
+er
+Introduit par A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au 1 janvier 2005
+
+3
+
+152.511.2
 CHAPITRE 2
 Service de la faune, des forêts et de la nature9)
 Utilisation de
@@ -240,22 +259,6 @@ a) régulière
 Art. 16 1En sus des indemnités prévues à l'article 5, les ingénieures et
 ingénieurs forestiers d'arrondissement ainsi que les forestières et les forestiers
 de cantonnement appelé-e-s à se déplacer fréquemment dans le terrain avec
-5)
-6)
-7)
-8)
-9)
-
-Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
-Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
-Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
-er
-Introduit par A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au 1 janvier 2005
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-
-3
-
-152.511.2
 leur véhicule privé reçoivent une indemnité de 1200 francs par année, figurant
 au bordereau des frais de déplacement.
 2
@@ -305,17 +308,10 @@ Limitation
 
 Art. 2112)
 
-CHAPITRE 5
-Service pénitentiaire
-Uniforme
+9)
 
-Art. 22 Le personnel en uniforme des établissements de détention a droit à
-une indemnité de 80 francs par an pour l'entretien de son uniforme.
-
-10)
-
+Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 er
-
 Teneur selon A du 9 mars 2005 (FO 2005 N° 20) avec effet rétroactif au 1 janvier 2005 et A
 er
 du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1 octobre 2011
@@ -323,10 +319,18 @@ du 6 septembre 2011 (FO 2011 N° 36) avec effet au 1 octobre 2011
 Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
 12)
 Abrogé par R du 21 décembre 2005 (FO 2005 N° 100)
+10)
 
 4
 
 152.511.2
+CHAPITRE 5
+Service pénitentiaire
+Uniforme
+
+Art. 22 Le personnel en uniforme des établissements de détention a droit à
+une indemnité de 80 francs par an pour l'entretien de son uniforme.
+
 CHAPITRE 6
 Service des mensurations cadastrales
 Equipement
