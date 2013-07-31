@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.100.2"
 title: "Arrêté concernant les impressions par les unités de l’administration cantonale"
 lang: "fr"
-version: "2012-04-04"
-source: "https://www.lexfind.ch/tolv/64064/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64065/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12246"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les impressions par les unités de
 l’administration cantonale
 
 Etat au
-4 avril 2012
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
