@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.11"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen"
 lang: "de"
-version: "2011-04-09"
-source: "https://www.lexfind.ch/tolv/112561/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/112567/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20854"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ Kanton Zug
 Einführungsgesetz zu den Bundesgesetzen über die
 Berufsbildung und die Fachhochschulen
 (EG Berufsbildung)
-Vom 30. August 2001 (Stand 9. April 2011)
+Vom 30. August 2001 (Stand 1. August 2013)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf Art. 66 des Bundesgesetzes über die Berufsbildung vom
-13. Dezember 20021), auf Art. 1a des Bundesgesetzes über die Fachhochschulen vom 6. Oktober 19952) sowie auf § 41 Bst. b der Kantonsverfassung3), *
+gestützt auf Art. 66 des Bundesgesetzes über die Berufsbildung vom 13. Dezember 20021), auf Art. 1a des Bundesgesetzes über die Fachhochschulen
+vom 6. Oktober 19952) sowie auf § 41 Bst. b der Kantonsverfassung3), *
 beschliesst:
 § 1
 Zweck
@@ -36,6 +36,7 @@ Der Regierungsrat
 a) genehmigt Änderungen von interkantonalen Konkordaten im Bereich
 der Berufsbildung und der Fachhochschulen, soweit sie nicht rechtsetzenden Charakter haben;
 b) kann interkantonalen Schulvereinbarungen im Bereich der Berufsbildung beitreten, soweit sie nicht rechtsetzenden Charakter haben;
+
 1)
 2)
 3)
@@ -56,22 +57,20 @@ der Bundesgesetzgebung nicht unterstellt sind;
 d) * kann Berufsfachschulen, die nicht in § 3 aufgeführt sind, diesem Gesetz unterstellen;
 e) kann höhere Bildungsgänge und höhere Bildungseinrichtungen im berufsbildenden Bereich ergänzend zu eidgenössisch geregelten Bildungsgängen anerkennen;
 f) * entscheidet über die Angebotsbereiche und die Rahmenbedingungen
-der vom Kanton geführten oder unterstützten Berufsfachschulen, Höheren Fachschulen und Fachhochschulinstitute;
+der vom Kanton geführten oder unterstützten Berufsfachschulen,
+Brückenangebote, Höheren Fachschulen und Fachhochschulinstitute;
 g) entscheidet über die Delegation der Angebotsplanung von Höheren
 Fachschulen und Fachhochschulinstituten im Kanton Zug an Dritte;
-h) kann Leistungsaufträge aus der beruflichen Grundausbildung, der tertiären Bildung und der berufsorientierten Weiterbildung an private
-Bildungsanbietende vergeben;
+h) kann Leistungsaufträge aus der beruflichen Grundausbildung, der tertiären Bildung und der berufsorientierten Weiterbildung an private Bildungsanbietende vergeben;
 i)
 kann Investitions- und Betriebsbeiträge an Einrichtungen der Berufsbildung und Beiträge an Lernende für den ausserkantonalen Schulbesuch gewähren;
 j)
-kann staatliche Beiträge an Weiterbildungsanbietende oder die
-Zusammenarbeit mit diesen von einer Akkreditierung bzw. Zertifizierung abhängig machen.
+kann staatliche Beiträge an Weiterbildungsanbietende oder die Zusammenarbeit mit diesen von einer Akkreditierung bzw. Zertifizierung abhängig machen.
 2
 Das Amt für Berufsbildung
 a) vollzieht die eidgenössische und kantonale Gesetzgebung. Es ist die
 zuständige Behörde gemäss eidgenössischer Berufsbildungsgesetzgebung und bearbeitet alle Aufgaben, soweit keine andere Behörde bestimmt ist;
-b) trifft Massnahmen für ein quantitativ und qualitativ ausgewogenes
-Angebot an Ausbildungsplätzen der beruflichen Grundausbildung;
+b) trifft Massnahmen für ein quantitativ und qualitativ ausgewogenes Angebot an Ausbildungsplätzen der beruflichen Grundausbildung;
 c) koordiniert die berufsorientierten Bildungsangebote in den nachobligatorischen Bildungsbereichen.
 3
 Das Amt für Berufsberatung
@@ -91,6 +90,14 @@ eine Landwirtschaftliche Berufsfachschule.
 
 Diese kantonalen Berufsfachschulen gemäss Abs. 1 oder allenfalls weitere
 Berufsfachschulen können in eine gemeinsame Führungsstruktur eingebunden werden.
+§ 3a *
+Brückenangebote
+1
+Der Kanton führt ein Schulisches Brückenangebot, ein Kombiniertes
+Brückenangebot und ein Integrations-Brückenangebot.
+2
+Brückenangebote bereiten Jugendliche nach der obligatorischen Schulzeit
+auf eine berufliche oder schulische Anschlusslösung vor.
 § 4
 Höhere Bildungsgänge und Bildungseinrichtungen
 1
@@ -122,7 +129,16 @@ Kantonsbeiträge
 Der Kanton trägt zusammen mit dem Bund die Kosten für den schulischen
 Teil der beruflichen Grundausbildung. § 7 Abs. 3 des Gesetzes über die
 kantonalen Schulen1) findet sinngemäss Anwendung.
+
+1)
+
+414.11
+
+3
+
+413.11
 2
+
 Er unterstützt zusammen mit dem Bund die ausseruniversitäre tertiäre Bildung analog der Ausbildung von Studierenden an Hochschulen.
 3
 Er kann ausserordentlicherweise Beiträge an Kurse im quartären Bereich
@@ -132,13 +148,6 @@ Er kann Investitions- und Betriebsbeiträge an die von ihm anerkannten
 Einrichtungen gewähren.
 5
 …*
-1)
-
-414.11
-
-3
-
-413.11
 § 7*
 Rechtspflege - Einsprache
 1
@@ -169,18 +178,10 @@ a) das Einführungsgesetz zum Bundesgesetz über die Berufsbildung vom
 b) der Kantonsratsbeschluss betreffend Führung einer Höheren Kaufmännischen Gesamtschule vom 19. Dezember 19962);
 c) der Kantonsratsbeschluss betreffend Beteiligung des Kantons am Institut für Finanzdienstleistungen Zug vom 28. November 19963);
 d) Kantonsratsbeschluss betreffend Beteiligung des Kantons an der Zuger Techniker- und Informatikschule vom 19. Dezember 19914);
-e) Kantonsratsbeschluss betreffend Führung einer Schreiner-Technikerschule in Zug vom 31. Mai 19905).
-§ 11
-Inkrafttreten
-1
-Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
-Kantonsverfassung. Es tritt am 1. Januar 2002 in Kraft.
-
 1)
 2)
 3)
 4)
-5)
 
 4
 
@@ -188,7 +189,23 @@ GS 22, 779
 GS 25, 509
 GS 25, 525
 GS 23, 915
+
+413.11
+e)
+
+Kantonsratsbeschluss betreffend Führung einer Schreiner-Technikerschule in Zug vom 31. Mai 19905).
+
+§ 11
+Inkrafttreten
+1
+Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
+Kantonsverfassung. Es tritt am 1. Januar 2002 in Kraft.
+
+5)
+
 GS 24, 780
+
+5
 
 413.11
 
@@ -206,6 +223,10 @@ Beschluss
 26.08.2010
 27.01.2011
 27.01.2011
+23.05.2013
+23.05.2013
+
+6
 
 Inkrafttreten
 01.01.2002
@@ -220,6 +241,8 @@ Inkrafttreten
 01.01.2011
 09.04.2011
 09.04.2011
+01.08.2013
+01.08.2013
 
 Element
 Erlass
@@ -234,6 +257,8 @@ Erlass
 §9
 Ingress
 § 4 Abs. 2
+§ 2 Abs. 1, f)
+§ 3a
 
 Änderung
 Erstfassung
@@ -248,6 +273,8 @@ totalrevidiert
 aufgehoben
 geändert
 geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 27, 219
@@ -262,8 +289,8 @@ GS 29, 933
 GS 30, 619
 GS 31, 93
 GS 31, 93
-
-5
+GS 2013/046
+GS 2013/046
 
 413.11
 
@@ -273,7 +300,9 @@ Erlass
 Ingress
 § 2 Abs. 1, d)
 § 2 Abs. 1, f)
+§ 2 Abs. 1, f)
 §3
+§ 3a
 § 4 Abs. 2
 § 4 Abs. 2
 § 5 Abs. 2
@@ -282,14 +311,14 @@ Ingress
 §8
 §9
 
-6
-
 Beschluss
 30.08.2001
 27.01.2011
 30.03.2006
 30.03.2006
+23.05.2013
 30.03.2006
+23.05.2013
 30.03.2006
 27.01.2011
 30.03.2006
@@ -303,7 +332,9 @@ Inkrafttreten
 09.04.2011
 01.07.2006
 01.07.2006
+01.08.2013
 01.07.2006
+01.08.2013
 01.07.2006
 09.04.2011
 01.07.2006
@@ -317,7 +348,9 @@ Erstfassung
 geändert
 geändert
 geändert
+geändert
 Titel geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -331,7 +364,9 @@ GS 27, 219
 GS 31, 93
 GS 28, 697
 GS 28, 697
+GS 2013/046
 GS 28, 697
+GS 2013/046
 GS 28, 697
 GS 31, 93
 GS 28, 697
@@ -339,3 +374,5 @@ GS 28, 415
 GS 29, 933
 GS 29, 933
 GS 30, 619
+
+7
