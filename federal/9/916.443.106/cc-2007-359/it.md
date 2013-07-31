@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130719/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130719-it-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 19 luglio 2013)
+del 16 maggio 2007 (Stato 1° agosto 2013)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -259,8 +259,9 @@ Aggiornato dai n. I delle O dell’UFV del 29 dic. 2011 (RU 2012 375), del 16 ge
 dell’UFV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), dell’11
 giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 29 nov. 2012 (RU 2012
 6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013 (RU 2013 1061), del 22 apr.
-2013 (RU 2013 1263), del 5 giu. 2013 (RU 2013 1755), del 26 giu. 2013 (RU 2013 2129)
-e del 15 lug. 2013, in vigore dal 19 lug. 2013 (RU 2013 2413).
+2013 (RU 2013 1263), del 5 giu. 2013 (RU 2013 1755), del 26 giu. 2013 (RU 2013
+2129), del 15 lug. 2013 (RU 2013 2413) e del 15 lug. 2013, in vigore dal 1° ago. 2013
+(RU 2013 2343).
 
 916.443.106
 
@@ -329,8 +330,8 @@ le disposizioni per la certificazione veterinaria relative
 all’importazione di embrioni di bovini nella Comunità e
 che abroga la decisione 2005/217/CE, GU L 57 del 28.2.2006,
 pag. 19;
-modificata in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+modificata in ultimo dalla decisione di esecuzione
+2013/309/UE, GU L 172 del 25.6.2013, pag. 32.
 
 5
 
@@ -816,8 +817,8 @@ le disposizioni per la certificazione veterinaria relative
 all’importazione di embrioni di bovini nella Comunità e
 che abroga la decisione 2005/217/CE, GU L 57 del 28.2.2006,
 pag. 19;
-modificata in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+modificata in ultimo dalla decisione di esecuzione
+2013/309/UE, GU L 172 del 25.6.2013, pag. 32.
 
 9. sperma di animali domestici della specie bovina
 

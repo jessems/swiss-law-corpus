@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130719/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130719-fr-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 19 juillet 2013)
+du 16 mai 2007 (Etat le 1er août 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -264,8 +264,8 @@ ch. I des O de l’OVF du 29 mars 2012 (RO 2012 1607), du 16 mai 2012 (RO 2012 2
 du 11 juin 2012 (RO 2012 3469), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du
 28 fév. 2013 (RO 2013 801), du 26 mars 2013 (RO 2013 1061), le ch. I al. 1 de l’O de
 l’OVF du 22 avril 2013 (RO 2013 1263), le ch. I des O de l’OVF du 5 juin 2013
-(RO 2013 1755), du 26 juin 2013 (RO 2013 2129) et du 15 juil. 2013, en vigueur depuis
-le 19 juil. 2013 (RO 2013 2343).
+(RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2413) et du
+15 juil. 2013, en vigueur depuis le 1er août 2013 (RO 2013 2343).
 
 Ordonnance sur les contrôles OITE
 
@@ -336,8 +336,8 @@ Décision 2006/168/CE de la Commission du 4 janvier 2006
 vétérinaire relatives à l’importation dans la Communauté
 d’embryons de bovin et abrogeant la décision 2005/217/CE,
 JO L 57 du 28.2.2006, p. 19;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/309/UE, JO L 172 du 25.6.2013, p. 32.
 
 5
 
@@ -813,15 +813,16 @@ en Suisse, JO L 166 du 27.6.2009, p. 74;
 modifiée en dernier lieu par la décision d’exécution
 2012/248/UE, JO L 123 du 9.5.2012, p. 42.
 
-8. embryons de bovin
+8. embryons d’animaux
+de l’espèce bovine
 
 Décision 2006/168/CE de la Commission du 4 janvier 2006
 établissant les conditions de police sanitaire et la certification
 vétérinaire relatives à l’importation dans la Communauté
 d’embryons de bovin et abrogeant la décision 2005/217/CE,
 JO L 57 du 28.2.2006, p. 19;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/309/UE, JO L 172 du 25.6.2013, p. 32.
 
 9. sperme d’animaux
 domestiques de l’espèce
