@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "415.101"
 title: "Règlement d'application de la loi sur l'enseignement pédagogique"
 lang: "fr"
-version: "1949-08-15"
-source: "https://www.lexfind.ch/tolv/53532/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53533/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10073"
 format: "pdf"
 ---
@@ -17,23 +17,27 @@ novembre
 Règlement d'application
 de la loi sur l'enseignement pédagogique
 
+Etat au
+er
+1 août 2013
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'enseignement pédagogique, du 2 juin 19481);
 sur la proposition du conseiller d'Etat, chef du département de l'Instruction
 publique,
 arrête:
 
-Article premier (loi art. 3) 1Le Conseil d'Etat nomme au début de chaque
+Article premier2) (loi art. 3) 1Le Conseil d'Etat nomme au début de chaque
 législature la commission consultative des études pédagogiques, composée de
 onze membres.
 2
 
-La commission, présidée par le chef du département de l'Instruction publique,
-comprend trois membres choisis parmi le personnel, les inspecteurs et
-directeurs de l'enseignement primaire, un membre du corps enseignant des
-sections pédagogiques, un membre représentant la faculté des lettres de
-l'Université et cinq membres choisis en dehors du personnel des
-établissements scolaires.
+La commission, présidée par le chef du Département de l'éducation et de la
+famille (ci-après: le département), comprend trois membres choisis parmi le
+personnel, les inspecteurs et directeurs de l'enseignement primaire, un
+membre du corps enseignant des sections pédagogiques, un membre
+représentant la faculté des lettres de l'Université et cinq membres choisis en
+dehors du personnel des établissements scolaires.
 3
 
 Le directeur du Gymnase cantonal, le directeur des études pédagogiques de
@@ -71,6 +75,11 @@ art. 34).
 RLN II 156
 1)
 RLN II 141; actuellement L du 21 juin 2000 (RSN 416.633.3)
+2)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -96,8 +105,7 @@ Le règlement du Gymnase cantonal est établi par le Conseil d'Etat. Les
 règlements du Gymnase pédagogique de Fleurier et du Gymnase communal
 de La Chaux-de-Fonds doivent être ratifiés par le Conseil d'Etat.
 Art. 5 (loi art. 8 et 9) Les sections pédagogiques sont tenues d'appliquer le
-programme établi par le département de l'Instruction publique avec
-l'approbation du Conseil d'Etat.
+programme établi par le département avec l'approbation du Conseil d'Etat.
 Art. 6 Les conditions de promotion des élèves en deuxième et troisième
 années sont déterminées par le règlement de chaque établissement.
 
@@ -106,11 +114,11 @@ Art. 7 Les directeurs organisent chaque année les examens de baccalauréat
 qui comportent des épreuves écrites, orales et pratiques. Ces épreuves
 doivent tenir compte autant de la maturité d'esprit des candidats et de leur
 faculté de jugement que de l'étendue de leur savoir.
-Art. 8 Avec l'autorisation du département de l'Instruction publique, un
-candidat empêché pour des raisons majeures de subir les examens
-réglementaires peut être examiné en dehors de la session.
-Art. 9 Le département de l'Instruction publique peut déléguer des experts aux
-examens organisés dans les sections pédagogiques.
+Art. 8 Avec l'autorisation du département, un candidat empêché pour des
+raisons majeures de subir les examens réglementaires peut être examiné en
+dehors de la session.
+Art. 9 Le département peut déléguer des experts aux examens organisés
+dans les sections pédagogiques.
 Art. 10 1Les épreuves écrites sont: 1. composition française; 2. allemand
 (thème et version); 3. mathématiques; 4. selon l'option: physique, anglais ou
 italien.
@@ -173,8 +181,7 @@ partie et dirige les interrogations.
 2
 
 La composition des jurys et les horaires d'examens devront être
-communiqués au département de l'Instruction publique.
-
+communiqués au département.
 3
 
 Les jurys utilisent l'échelle d'appréciation prévue à l'article 15. L'appréciation
@@ -196,6 +203,7 @@ pour un demi, celles atteignant trois quarts sont comptées pour un entier.
 
 Le candidat qui obtient une moyenne générale inférieure à 4, ou deux notes 3,
 ou une note inférieure à 3, n'est pas admis aux examens oraux.
+
 3
 
 415.101
@@ -227,8 +235,7 @@ inférieure à 3, le candidat aura échoué.
 Art. 23 Nul ne peut se présenter plus de trois fois aux examens de
 baccalauréat. Le troisième échec est définitif.
 Art. 24 Les baccalauréats pédagogiques sont signés par le chef du
-département de l'Instruction publique et par le directeur de la section
-pédagogique.
+département et par le directeur de la section pédagogique.
 
 Ecole normale
 Art. 25 Les dispositions d'application concernant l'Ecole normale feront l'objet
@@ -239,16 +246,15 @@ Art. 26 La loi sur l'enseignement pédagogique entrera en vigueur dès l'année
 scolaire 1949–1950.
 Art. 27 1Les élèves entrés dans une école normale au printemps 1946
 subiront les examens pour l'obtention du brevet de connaissances au
-printemps 1949. Les conditions d'examens seront arrêtées par le département
-de l'Instruction publique.
+printemps 1949. Les conditions d'examens seront arrêtées par le département.
+2
+
+Les élèves qui échoueront aux examens du printemps 1949 subiront un
+nouvel examen organisé par le département.
 
 4
 
 415.101
-2
-
-Les élèves qui échoueront aux examens du printemps 1949 subiront un
-nouvel examen organisé par le département de l'Instruction publique.
 Art. 28 1Les candidats désignés à l'article précédent devront, après
 l'obtention du brevet de connaissances, accomplir un stage de formation
 professionnelle de six mois.
