@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.127.10"
 title: "Arrêté approuvant l'avenant N° 4 modifiant la convention neuchâteloise d'hospitalisation"
 lang: "fr"
-version: "1996-01-01"
-source: "https://www.lexfind.ch/tolv/57338/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57340/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10849"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ janvier
 Arrêté
 approuvant l'avenant N° 4 modifiant
 la convention neuchâteloise d'hospitalisation
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941),
@@ -38,14 +42,21 @@ neuchâteloise d'hospitalisation, du 1er janvier 1994, portant:
 – modification à ses articles 5, 21, 26 et 38;
 est approuvé.
 Art. 2 Le présent arrêté prend effet au 1er janvier 1996.
-Art. 3 Le Département de la justice, de la santé et de la sécurité est chargé
-de l'application du présent arrêté qui sera publié dans la Feuille officielle et
-inséré au Recueil de la législation neuchâteloise.
+Art. 33) Le Département des finances et de la santé est chargé de
+l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
+au Recueil de la législation neuchâteloise.
 
-FO 1996 No 4
+o
+
+FO 1996 N 4
 1)
 RS 832.10
 2
 FO 1994 N° 15; actuellement A du 30 juin 1998 (RSN 821.127)
+3)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
