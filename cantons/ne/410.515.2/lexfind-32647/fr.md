@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.515.2"
 title: "Arrêté concernant les classes de transition"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/188644/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/188645/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32647"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Arrêté
 concernant les classes de transition
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -62,9 +63,6 @@ Art. 5 Les classes de transition ont un effectif de 10 élèves au moins.
 Art. 6 Les maîtres enseignant en classe
 instituteurs/trices de l'enseignement secondaire.
 
-1)
-2)
-
 de
 
 transition
@@ -73,27 +71,34 @@ sont
 
 des
 
-RLN XV 317; RSN 410.10
+Art. 73) 1Le présent arrêté abroge celui concernant les classes de transition,
+du 15 novembre 19894).
+RLN XV 317
+1)
+RSN 410.10
+2)
 RLN XIII 4; actuellement R du 9 février 2001 (RSN 410.515.1)
 
 1
 
 410.515.2
-Art. 73) 1Le présent arrêté abroge celui concernant les classes de transition,
-du 15 novembre 19894).
 2
 
-Le Département de l'éducation, de la culture et des sports est chargé de
-l'application du présent arrêté qui entre immédiatement en vigueur.
+Le Département de l'éducation et de la famille est chargé de l'application du
+présent arrêté qui entre immédiatement en vigueur.
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
 3)
+
 4)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 RLN XIV 353
