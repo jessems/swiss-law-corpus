@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "910.200"
 title: "Landwirtschaftsgesetz des Kantons Aargau"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/910.200/versions/1523/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/910.200/versions/1761/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1584"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Landwirtschaftsgesetz des Kantons Aargau
 
 (LwG AG)
 
-Vom 13.12.2011 (Stand 01.01.2013)
+Vom 13.12.2011 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -273,17 +273,19 @@ beschliesst:
 
 ## 3.5. Kantonale Investitionshilfen
 
-###### § 33 Kantonaler Agrarfonds
+###### § 33 Darlehen Landwirtschaft \*
 
-<sup>1</sup> Aus dem kantonalen Agrarfonds können zinslose oder zinsgünstige Darlehen als Investitionshilfen an Eigentümerinnen und Eigentümer oder Pächterinnen und Pächter landwirtschaftlicher Betriebe gewährt werden.
+<sup>1</sup> Es können zinslose oder zinsgünstige Darlehen als Investitionshilfen an Eigentümerinnen und Eigentümer oder Pächterinnen und Pächter landwirtschaftlicher Betriebe gewährt werden. \*
 
 <sup>2</sup> Die Darlehen dienen insbesondere der Verbesserung der Betriebsverhältnisse, der Förderung der überbetrieblichen Zusammenarbeit, der Förderung innovativer Projekte der produzierenden Landwirtschaft, der Förderung ökologischer, tier- und gewässerschützerischer Massnahmen sowie der Nutzbarmachung hofeigener erneuerbarer Energiequellen.
 
 <sup>3</sup> Die Darlehen können unabhängig oder ergänzend zu den Investitionskrediten des Bundes oder zu Beiträgen von Bund und Kanton gesprochen werden.
 
-<sup>4</sup> Der Agrarfonds kann durch Einlagen beziehungsweise durch rückzahlbare Darlehen des Kantons bis zu einer Höhe von 40 Millionen Franken geäufnet werden.
+<sup>4</sup> Der Kanton kann durch Einlagen beziehungsweise durch rückzahlbare Darlehen den gesamten Darlehensbestand bis zu einer Höhe von Fr. 40 Mio. erhöhen. \*
 
-<sup>5</sup> Der Regierungsrat regelt Voraussetzungen, Einsatzmöglichkeiten und Verwaltung des kantonalen Agrarfonds durch Verordnung.
+<sup>5</sup> Für die mit dem Budget beschlossenen aber im Rechnungsjahr nicht benötigten Mittel werden Rücklagen gemäss § 15 Abs. 2 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^6] gebildet. \*
+
+<sup>6</sup> Der Regierungsrat regelt Voraussetzungen, Einsatzmöglichkeiten und Verwaltung der Darlehen an die Landwirtschaft durch Verordnung. \*
 
 # 4. Produktion, Absatz und Innovation
 
@@ -398,7 +400,7 @@ beschliesst:
 
 ###### § 48 Ausführungsbestimmungen
 
-<sup>1</sup> Der Regierungsrat erlässt die Ausführungsbestimmungen zu den Bundesgesetzen über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991[^6] sowie über die landwirtschaftliche Pacht (LPG) vom 4. Oktober 1985[^7] durch Verordnung.
+<sup>1</sup> Der Regierungsrat erlässt die Ausführungsbestimmungen zu den Bundesgesetzen über das bäuerliche Bodenrecht (BGBB) vom 4. Oktober 1991[^7] sowie über die landwirtschaftliche Pacht (LPG) vom 4. Oktober 1985[^8] durch Verordnung.
 
 ###### § 49 Duldungspflicht
 
@@ -440,7 +442,7 @@ beschliesst:
 
 ###### § 55 Betriebsstrukturdaten
 
-<sup>1</sup> Im Rahmen der jährlichen Betriebsstrukturdatenerhebung in der Landwirtschaft unterstützen die Gemeinden den Kanton bei der Erhebung der Daten gemäss der Verordnung über die Erhebung und Bearbeitung von landwirtschaftlichen Daten (Landwirtschaftliche Datenverordnung) vom 7. Dezember 1998[^8]. Dazu bezeichnen sie einzeln oder gemeinsam eine Erhebungsstelle.
+<sup>1</sup> Im Rahmen der jährlichen Betriebsstrukturdatenerhebung in der Landwirtschaft unterstützen die Gemeinden den Kanton bei der Erhebung der Daten gemäss der Verordnung über die Erhebung und Bearbeitung von landwirtschaftlichen Daten (Landwirtschaftliche Datenverordnung) vom 7. Dezember 1998[^9]. Dazu bezeichnen sie einzeln oder gemeinsam eine Erhebungsstelle.
 
 <sup>2</sup> Bewirtschafterinnen und Bewirtschafter landwirtschaftlicher Nutzflächen sowie Halterinnen und Halter landwirtschaftlicher Nutztiere sind verpflichtet, die für den Vollzug erforderlichen Daten zu liefern.
 
@@ -508,6 +510,11 @@ Schmid
 | 06.12.2011 | 01.01.2013 | § 59 Abs. 1 | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 59 Abs. 1<sup>bis</sup> | eingefügt | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 60 | aufgehoben | 2012/5-02 |
+| 05.06.2012 | 01.08.2013 | § 33 | Titel geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 33 Abs. 1 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 33 Abs. 4 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 33 Abs. 5 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 33 Abs. 6 | eingefügt | 2013/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -516,6 +523,11 @@ Schmid
 | Erlass | 13.12.2011 | 01.08.2012 | Erstfassung | 2012/4-03 |
 | § 11 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 20 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 33 | 05.06.2012 | 01.08.2013 | Titel geändert | 2013/1-09 |
+| § 33 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 33 Abs. 4 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 33 Abs. 5 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 33 Abs. 6 | 05.06.2012 | 01.08.2013 | eingefügt | 2013/1-09 |
 | § 59 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 59 Abs. 1<sup>bis</sup> | 06.12.2011 | 01.01.2013 | eingefügt | 2012/5-02 |
 | § 60 | 06.12.2011 | 01.01.2013 | aufgehoben | 2012/5-02 |
@@ -525,6 +537,7 @@ Schmid
 [^3]: SR 913.1
 [^4]: SAR 713.100
 [^5]: SR 210
-[^6]: SR 211.412.11
-[^7]: SR 221.213.2
-[^8]: SR 919.117.71
+[^6]: SAR 612.300
+[^7]: SR 211.412.11
+[^8]: SR 221.213.2
+[^9]: SR 919.117.71
