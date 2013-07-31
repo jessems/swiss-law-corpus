@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII E/21/3"
 title: "Gesetz über die öffentliche Sozialhilfe"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/36717/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/36720/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7309"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VIII E/21/3
 Gesetz über die öffentliche Sozialhilfe
 (Sozialhilfegesetz)
-Vom 7. Mai 1995 (Stand 1. Januar 2013)
+Vom 7. Mai 1995 (Stand 1. August 2013)
 
 Die Landsgemeinde,
 gestützt auf Artikel 29 der Kantonsverfassung1),
@@ -590,35 +590,34 @@ Grundsatz
 
 1
 
-Der Kanton fördert und koordiniert die Jugend- und Familienhilfe.
-2
 Der Kanton hat Kindern und Jugendlichen, für deren Unterhalt weder Eltern
 noch unterstützungspflichtige Verwandte aufzukommen vermögen, eine ihren Bedürfnissen angepasste Pflege und Erziehung sowie eine ihren Fähigkeiten entsprechende Förderung und Ausbildung zu ermöglichen. *
-Art. 35 *
-
-Beratung
-
-1
-
-Die zuständigen Sozialhilfestellen informieren und beraten Behörden und
-Privatpersonen in Fragen der Jugend- und Familienhilfe.
 2
-Sie arbeiten dabei mit den öffentlichen und privaten Institutionen der Jugend- und Familienhilfe zusammen.
-3
-Sie sind berechtigt und verpflichtet, bei Feststellung von Gefährdungen
-des Kindswohles bei der zuständigen Amtsstelle Anzeige zu erstatten.
-Art. 36 *
+Er fördert und koordiniert die weitere Jugend- und Familienhilfe. *
+Art. 35 *
 1
 
-Inkassohilfe; Bevorschussung
+Leistungen, Zusammenarbeit *
 
-Der Kanton führt eine Stelle für Alimenteninkasso und Alimentenbevorschussung. *
+Die zuständigen Sozialhilfestellen beraten, begleiten und unterstützen in
+Fragen der Jugend- und Familienhilfe, namentlich auch im Bereich Schulsozialarbeit. *
+2
+Sie arbeiten mit den öffentlichen und privaten Institutionen der Jugendund Familienhilfe und den Schulen zusammen. Der Kanton kann solche gemeinnützigen Organisationen unterstützen. *
+3
+Die zuständigen Sozialhilfestellen sind berechtigt und verpflichtet, bei
+Feststellung von Gefährdungen des Kindswohles bei der zuständigen Amtsstelle Anzeige zu erstatten. *
 
 10
 
 VIII E/21/3
-2
+Art. 36 *
 
+Inkassohilfe; Bevorschussung
+
+1
+
+Der Kanton führt eine Stelle für Alimenteninkasso und Alimentenbevorschussung. *
+2
 Diese Stelle leistet auf Gesuch hin bei der Vollstreckung des Unterhaltsanspruches in geeigneter Weise Inkassohilfe (Art. 131 Abs. 1 und 290 ZGB).
 3
 Sie richtet auf begründetes Gesuch hin der erziehungsberechtigten Person
@@ -627,15 +626,13 @@ beide ihrer Unterhaltspflicht nicht nachkommen (Art. 293 Abs. 2 ZGB). *
 4
 Der Landrat erlässt eine Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen1). Er regelt insbesondere Gegenstand, Umfang, Voraussetzungen, Verfahren, Kostentragung und Gebührenerhebung.
 Art. 37
-
-Ausserschulische Jugendarbeit, ergänzende Jugend- und Familienhilfe
-
 1
-
-Der Kanton kann die ausserschulische Jugendarbeit sowie die ergänzende
-Jugend- und Familienhilfe gemeinnütziger, privater oder öffentlicher Organisationen unterstützen.
 2
-Eine Beitragsgewährung setzt voraus, dass die betreffenden Organisationen angemessene Eigenleistungen erbringen und nicht wesentliche anderweitige Unterstützungen erhalten.
+
+Offene Jugendarbeit *
+
+Offene Jugendarbeit ist Aufgabe der Gemeinden. *
+…… *
 
 4.2. Betagten- und Behindertenhilfe
 Art. 38
@@ -656,7 +653,10 @@ Aufgaben des Kantons; Kantonsbeiträge an Behinderteneinrichtungen
 1
 
 Der Kanton koordiniert die kommunale Aufgabenerfüllung in der Betagtenund in der Behindertenhilfe.
-
+2
+Der Regierungsrat gewährt anerkannten öffentlichen oder privaten Institutionen mit gemeinnützigem Charakter an Neubauten, wesentliche Erweiterungsbauten und Umbauten von Behinderteneinrichtungen, die nach früherem Recht von der eidgenössischen Invalidenversicherung als beitragsberechtigt anerkannt waren, Beiträge oder zinslose Darlehen. Sie betragen
+30 Prozent der anerkannten Kosten, die nach Abzug der vom Kanton zu
+übernehmenden bisherigen Bundessubventionen (Art. 59 Abs. 4) und allfälligen anderen kantonalen Subventionen verbleiben. *
 1)
 
 GS VIII E/21/10
@@ -664,12 +664,8 @@ GS VIII E/21/10
 11
 
 VIII E/21/3
-2
-
-Der Regierungsrat gewährt anerkannten öffentlichen oder privaten Institutionen mit gemeinnützigem Charakter an Neubauten, wesentliche Erweiterungsbauten und Umbauten von Behinderteneinrichtungen, die nach früherem Recht von der eidgenössischen Invalidenversicherung als beitragsberechtigt anerkannt waren, Beiträge oder zinslose Darlehen. Sie betragen
-30 Prozent der anerkannten Kosten, die nach Abzug der vom Kanton zu
-übernehmenden bisherigen Bundessubventionen (Art. 59 Abs. 4) und allfälligen anderen kantonalen Subventionen verbleiben. *
 3
+
 Der Regierungsrat gewährt im Weiteren an wesentliche Betriebseinrichtungen, die nicht im Rahmen von grösseren Neubau-, Erweiterungs- oder Umbauprojekten gemäss Absatz 2 dieses Artikels beschafft werden, Beiträge
 von 20 Prozent der anerkannten Kosten. *
 4
@@ -705,20 +701,21 @@ Der Regierungsrat wird ermächtigt Leistungsvereinbarungen abzuschliessen.
 Er kann die Voraussetzungen für den Abschluss solcher Verträge regeln
 und namentlich Vorschriften über die Rechnungslegung erlassen.
 
-12
-
-VIII E/21/3
 4.3. Suchthilfe
 Art. 40 *
+1
 
 Wirtschaftliche Hilfe
-
-1
 
 Der Kanton sorgt für rasche und genügende Sozialhilfe für suchtgefährdete
 und suchtkranke Hilfesuchende und ihre Angehörigen. Er kann mit aussen
 stehenden Beratungsstellen zusammenarbeiten.
+
+12
+
+VIII E/21/3
 2
+
 Der Kanton trägt die Kosten für anerkannte ambulante und stationäre Entzugsbehandlungen, Entzugstherapien und Nachbehandlungen, soweit sie
 von den Suchterkrankten nicht selber getragen werden können.
 Art. 41
@@ -760,10 +757,6 @@ und weitere stationäre Einrichtungen für Erwachsene zuständig.
 2
 Die Aufsicht über Kinder- und Jugendheime richtet sich nach der eidge nössischen Verordnung über die Aufnahme von Kindern zur Pflege und zur
 Adoption, der kantonalen Gesundheitsgesetzgebung und Artikel 45.
-
-13
-
-VIII E/21/3
 Art. 44
 
 Betriebsbewilligung
@@ -777,7 +770,11 @@ Der Regierungsrat regelt das Bewilligungsverfahren.
 3
 Das Departement erteilt und entzieht Betriebsbewilligungen und übt die
 Aufsicht aus, sofern keine andere Stelle dafür zuständig ist.
+13
+
+VIII E/21/3
 4
+
 Die Erteilung der Bewilligung kann mit Auflagen und Weisungen verbunden
 werden.
 Art. 45
@@ -823,11 +820,8 @@ Staatsangehörigen ohne Niederlassungsbewilligung. Vorbehalten bleiben
 die speziellen Bestimmungen des Bundes für die Unterstützung von Asylsuchenden und Flüchtlingen.
 Art. 50 *
 
-14
-
 ……
 
-VIII E/21/3
 Art. 51
 
 Verträge mit stationären Einrichtungen
@@ -840,6 +834,9 @@ Kanton Glarus Wohnsitz haben, abschliessen. Ausserdem kann er Vereinbarungen üb
 Der Regierungsrat kann diese Beitragsgewährungen von Bedingungen und
 Auflagen, wie insbesondere der Einräumung eines angemessenen Mitspracherechts, abhängig machen.
 
+14
+
+VIII E/21/3
 8. Verfahren und Rechtsschutz *
 Art. 52
 
@@ -890,11 +887,7 @@ Aufhebung bisherigen Rechts
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden alle damit im
 Widerspruch stehenden Bestimmungen des kantonalen Rechts aufgehoben,
 insbesondere das Gesetz vom 1. Mai 1966 über die öffentliche Fürsorge.
-15
-
-VIII E/21/3
 2
-
 Die folgenden Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch1) werden aufgehoben: Artikel 50 Absatz 3, Artikel 50a und Artikel 53b.
 Art. 57 *
 
@@ -904,6 +897,13 @@ Art. 58 *
 
 ……
 
+1)
+
+GS III B/1/1
+
+15
+
+VIII E/21/3
 Art. 59
 
 Übergangsrecht
@@ -940,16 +940,7 @@ alle Rechte und Pflichten ein, soweit diese nicht einem Dritten zustehen
 oder von einem Dritten zu erfüllen sind. Insbesondere bleiben die Verpflichtungen der Orts- und Schulgemeinden aus der gegenseitigen Unterstützungspflicht und aus der Pflicht zur teilweisen Übernahme eines Defizits der
 Fürsorgegemeinde für das Amtsjahr 2007 vorbehalten.
 3
-Die Bestimmungen des Gemeindegesetzes 2) über die Vereinigung von Gemeinden sind sinngemäss anwendbar.
-1)
-2)
-
-16
-
-GS III B/1/1
-GS II E/2
-
-VIII E/21/3
+Die Bestimmungen des Gemeindegesetzes 1) über die Vereinigung von Gemeinden sind sinngemäss anwendbar.
 Art. 61 *
 
 ……
@@ -966,6 +957,13 @@ Art. 64 *
 
 ……
 
+1)
+
+16
+
+GS II E/2
+
+VIII E/21/3
 Art. 65 *
 
 Aufgaben und Zuständigkeiten der Ortsgemeinden
@@ -976,9 +974,7 @@ Alle Zuständigkeiten und Aufgaben, die von den Fürsorgegemeinden wahr
 genommen wurden, aber nicht zur öffentlichen Sozialhilfe gehören und somit gemäss Artikel 29 Absatz 1 Kantonsverfassung auf den 1. Januar 2008
 nicht auf den Kanton übergehen, sind von den Ortsgemeinden zu übernehmen.
 2
-Aufgaben und Zuständigkeiten gemäss Absatz 1 sind namentlich die Trägerschaft von Heimen wie Alters- und Pflegeheimen, Beiträge an Jugendtreffs, das Eigentum an unselbstständigen Fonds, welche durch Zuwendungen von Drittpersonen geäufnet worden sind, sowie die Verwaltung von
-Grabfonds. Die zuständigen Stellen der Orts- und der Fürsorgegemeinden
-regeln diesen Übergang frühzeitig. Er kann vor dem 31. Dezember 2007 erfolgen.
+Aufgaben und Zuständigkeiten gemäss Absatz 1 sind namentlich die Trägerschaft von Heimen wie Alters- und Pflegeheimen, Beiträge an Jugendtreffs, das Eigentum an unselbstständigen Fonds, welche durch Zuwendungen von Drittpersonen geäufnet worden sind, sowie die Verwaltung von Grabfonds. Die zuständigen Stellen der Orts- und der Fürsorgegemeinden regeln diesen Übergang frühzeitig. Er kann vor dem 31. Dezember 2007 erfolgen.
 3
 Nicht unter Absatz 2 fallen Fonds, die aus Mitteln der Fürsorgegemeinde
 geäufnet worden sind. Diese fallen als Bestandteile des Fürsorgevermögens
@@ -2002,6 +1998,96 @@ aufgehoben
 
 SBE XII/4 283
 
+06.05.2012
+
+01.08.2013
+
+Art. 34 Abs. 1
+
+geändert
+
+SBE XII/4 287
+
+06.05.2012
+
+01.08.2013
+
+Art. 34 Abs. 2
+
+geändert
+
+SBE XII/4 287
+
+06.05.2012
+
+01.08.2013
+
+Art. 35
+
+Sachüberschrift geänd.
+
+SBE XII/4 287
+
+06.05.2012
+
+01.08.2013
+
+Art. 35 Abs. 1
+
+geändert
+
+SBE XII/4 287
+
+06.05.2012
+
+01.08.2013
+
+Art. 35 Abs. 2
+
+geändert
+
+SBE XII/4 287
+
+06.05.2012
+
+01.08.2013
+
+Art. 35 Abs. 3
+
+geändert
+
+SBE XII/4 287
+
+06.05.2012
+
+01.08.2013
+
+Art. 37
+
+Sachüberschrift geänd.
+
+SBE XII/4 287
+
+06.05.2012
+
+01.08.2013
+
+Art. 37 Abs. 1
+
+geändert
+
+SBE XII/4 287
+
+06.05.2012
+
+01.08.2013
+
+Art. 37 Abs. 2
+
+aufgehoben
+
+SBE XII/4 287
+
 20
 
 VIII E/21/3
@@ -2480,6 +2566,16 @@ totalrevidiert
 
 SBE X/5 294
 
+Art. 34 Abs. 1
+
+06.05.2012
+
+01.08.2013
+
+geändert
+
+SBE XII/4 287
+
 Art. 34 Abs. 2
 
 06.05.2012
@@ -2489,6 +2585,16 @@ Art. 34 Abs. 2
 geändert
 
 SBE XII/4 283
+
+Art. 34 Abs. 2
+
+06.05.2012
+
+01.08.2013
+
+geändert
+
+SBE XII/4 287
 
 Art. 35
 
@@ -2509,6 +2615,46 @@ Art. 35
 totalrevidiert
 
 SBE XII/4 283
+
+Art. 35
+
+06.05.2012
+
+01.08.2013
+
+Sachüberschrift geänd.
+
+SBE XII/4 287
+
+Art. 35 Abs. 1
+
+06.05.2012
+
+01.08.2013
+
+geändert
+
+SBE XII/4 287
+
+Art. 35 Abs. 2
+
+06.05.2012
+
+01.08.2013
+
+geändert
+
+SBE XII/4 287
+
+Art. 35 Abs. 3
+
+06.05.2012
+
+01.08.2013
+
+geändert
+
+SBE XII/4 287
 
 Art. 36
 
@@ -2559,6 +2705,36 @@ Art. 36 Abs. 3
 geändert
 
 SBE VII/9 482
+
+Art. 37
+
+06.05.2012
+
+01.08.2013
+
+Sachüberschrift geänd.
+
+SBE XII/4 287
+
+Art. 37 Abs. 1
+
+06.05.2012
+
+01.08.2013
+
+geändert
+
+SBE XII/4 287
+
+Art. 37 Abs. 2
+
+06.05.2012
+
+01.08.2013
+
+aufgehoben
+
+SBE XII/4 287
 
 Art. 39
 
@@ -2720,6 +2896,19 @@ aufgehoben
 
 SBE X/5 294
 
+22
+
+VIII E/21/3
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+SBE Fundstelle
+
 Art. 48 Abs. 2
 
 04.05.2003
@@ -2809,19 +2998,6 @@ Art. 54 Abs. 1
 geändert
 
 SBE VII/9 482
-
-22
-
-VIII E/21/3
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-SBE Fundstelle
 
 Art. 54a
 
