@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.250.3"
 title: "Règlement de filière de la formation d'aide soignant et aide soignante en cours d'emploi"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/62170/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62172/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11751"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ en cours d'emploi
 
 Etat au
 er
-1 août 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -377,7 +377,7 @@ combler ou les surmonter.
 
 L'évaluation sommative, dont les modalités d'application sont précisées dans
 un document spécifique transmis à l'apprenant-e au début de sa formation,
-vérifie, par le biais d'examens, l'atteinte des objectifs de formation de la 2 e
+vérifie, par le biais d'examens, l'atteinte des objectifs de formation de la 2e
 période de formation et en fin de formation.
 Système
 d'évaluation
@@ -599,8 +599,8 @@ Recours
 
 Art. 4349) Les décisions du service des formations postobligatoires et de
 l'orientation et celles des directions d'école peuvent faire l'objet d'un recours au
-Département de l'éducation, de la culture et des sports, puis auprès du
-Tribunal administratif, conformément à la loi sur la procédure et la juridiction
+Département de l'éducation et de la famille, puis auprès du Tribunal
+administratif, conformément à la loi sur la procédure et la juridiction
 administratives (LPJA), du 27 juin 197950).
 
 Entrée en vigueur
@@ -624,7 +624,11 @@ Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1
 er
 2010, A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011 et A du 26
 er
-octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011. La désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+er
+31), avec effet au 1 août 2013.
 50)
 RSN 152.130
 47)
