@@ -3,20 +3,24 @@ jurisdiction: "NE"
 number: "861.106"
 title: "Arrêté concernant les mesures temporaires à prendre en cas de sécheresse pour prévenir les incendies"
 lang: "fr"
-version: "2007-09-26"
-source: "https://www.lexfind.ch/tolv/63263/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63265/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12057"
 format: "pdf"
 ---
 
 861.106
-26
+
 septembre
 2007
 
 Arrêté
 concernant les mesures temporaires à prendre
 en cas de sécheresse pour prévenir les incendies
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 5, alinéa 1, lettre b, et 69, alinéa 2, de la Constitution de la
@@ -42,7 +46,7 @@ d’incendie en période de sécheresse.
 Autorités
 compétentes
 
-Art. 2 1Le Département de la justice, de la sécurité et des finances (ci-après:
+Art. 25) 1Le Département de la justice, de la sécurité et de la culture (ci-après:
 le département) est chargé de l’exécution du présent arrêté.
 2
 
@@ -60,12 +64,9 @@ Art. 3 En fonction de la durée et de l’importance de la sécheresse et du
 niveau de risque d’incendie, les mesures sont prises sous forme, notamment,
 d’informations, de recommandations, d’incitations et d’interdictions.
 
-Seuils d’alarme
+o
 
-Art. 4 1En cas de mesures de prévention contre l’incendie en période de
-sécheresse prises dans d’autres cantons, dont la topographie et le climat sont
-analogues à ceux du canton de Neuchâtel ou dans lesquels des incendies ont
-FO 2007 No 73
+FO 2007 N 73
 1)
 RSN 101
 2)
@@ -74,10 +75,20 @@ RSN 521.1
 RSN 861.10
 4)
 RSN 921.1
+5)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 861.106
+Seuils d’alarme
+
+Art. 4 1En cas de mesures de prévention contre l’incendie en période de
+sécheresse prises dans d’autres cantons, dont la topographie et le climat sont
+analogues à ceux du canton de Neuchâtel ou dans lesquels des incendies ont
 effectivement eu lieu, le SSCM analyse la situation en continu et consulte les
 autres services cantonaux intéressés.
 2
