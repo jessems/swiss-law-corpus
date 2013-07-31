@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.420.2"
 title: "Règlement concernant les équipes d'intervention en cas d'épizooties hautement contagieuses"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/62861/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226273/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11935"
 format: "pdf"
 ---
@@ -19,11 +19,11 @@ concernant les équipes d'intervention
 en cas d'épizooties hautement contagieuses
 
 Etat au
-28 mai 2013
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur les épizooties (LFE), du 1 er juillet 19661);
-vu l'ordonnance sur les épizooties (OFE), du 27 juin 1995 2);
+vu la loi sur les épizooties (LFE), du 1er juillet 19661);
+vu l'ordonnance sur les épizooties (OFE), du 27 juin 19952);
 vu le préavis du vétérinaire cantonal;
 sur la proposition du conseiller d'Etat, chef du Département de l'économie
 publique,
@@ -39,25 +39,29 @@ hautement contagieuse.
 
 CHAPITRE 2
 Organisation
-3)
-
 Département
 
-Art. 2 Le Département de la gestion du territoire (ci-après: le département)
-est l'autorité de surveillance des équipes d'intervention.
+Art. 23) Le Département du développement territorial et de l'environnement
+(ci-après: le département) est l'autorité de surveillance des équipes
+d'intervention.
 
 Vétérinaire
 cantonal
 
-Art. 3 Les équipes d'intervention sont placées sous la direction du
-vétérinaire cantonal.
+Art. 3 Les équipes d'intervention sont placées sous la direction du vétérinaire
+cantonal.
 
 Equipes
 d'intervention
 1. Nombre
 
-Art. 4 1Pour l'ensemble du canton, deux équipes d'intervention sont mises
-sur pied.
+Art. 4
+pied.
+
+1
+
+Pour l'ensemble du canton, deux équipes d'intervention sont mises sur
+
 2
 
 En cas de besoin, il peut être fait appel à des équipes d'autres cantons.
@@ -67,18 +71,13 @@ En cas de besoin, il peut être fait appel à des équipes d'autres cantons.
 Art. 54) 1Les membres des équipes peuvent remplir leurs fonctions dès l'âge
 de 18 ans et jusqu'à l'âge de 65 ans révolus pour autant que leur forme
 physique et leur santé le permettent.
-o
-
-FO 1996 N 97
-1)
-RS 916.40
-2)
-RS 916.401
-3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013
-N° 22) avec effet immédiat
-4)
-Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
+FO 1996 No 97
+1) RS 916.40
+2) RS 916.401
+3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
+4) Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
 
 1
 
@@ -135,9 +134,7 @@ auxiliaires. Ils sont fournis:
 – à défaut, par la collectivité publique compétente.
 Equipement
 
-1
-
-Art. 7 Le service est chargé d'acquérir l'équipement
+Art. 7 1Le service est chargé d'acquérir l'équipement
 conformément aux directives de l'Office vétérinaire fédéral.
 
 d'intervention,
@@ -151,25 +148,12 @@ CHAPITRE 3
 Compétences
 Fondements
 
-Art. 8 En cas
-compétences:
+Art. 8 En cas d'épizootie hautement contagieuse, les tâches et compétences:
 –
 –
 –
 –
 –
-
-d'épizootie
-
-hautement
-
-contagieuse,
-
-les
-
-tâches
-
-et
 
 du vétérinaire cantonal;
 des vétérinaires officiels;
@@ -186,12 +170,11 @@ Organisation
 
 2
 
-916.420.2
-1
-
-Art. 9 Le vétérinaire cantonal organise, en collaboration avec les chefs
+Art. 9 1Le vétérinaire cantonal organise, en collaboration avec les chefs
 d'équipe, des cours d'instruction et des exercices pratiques destinés aux
 membres des équipes d'intervention et aux vétérinaires officiels.
+
+916.420.2
 2
 
 Il peut collaborer avec les services vétérinaires d'autres cantons.
@@ -229,10 +212,8 @@ En cas d'épizootie
 et d'exercices
 pratiques
 
-1
-
-Art. 13 En cas d'épizootie hautement contagieuse, les membres des
-équipes d'intervention doivent être immédiatement mobilisables, sur ordre du
+Art. 13 1En cas d'épizootie hautement contagieuse, les membres des équipes
+d'intervention doivent être immédiatement mobilisables, sur ordre du
 vétérinaire cantonal, et se tenir à la disposition de ce dernier, sauf en cas de
 maladie, accident ou autre empêchement majeur.
 2
@@ -242,8 +223,7 @@ lors de la formation selon le chapitre 4.
 3
 
 Les employeurs des membres des équipes d'intervention ne peuvent pas
-s'opposer à la mobilisation de ces derniers, sauf pour raison de force
-majeure.
+s'opposer à la mobilisation de ces derniers, sauf pour raison de force majeure.
 
 CHAPITRE 6
 Intervention
@@ -262,24 +242,17 @@ hautement contagieuse ne doit avoir aucun contact avec des exploitations
 possédant des espèces réceptives pendant les 3 jours qui suivent
 l'intervention.
 
-3
-
-916.420.2
 CHAPITRE 7
 Indemnisation
 En général
 
-Art. 15
-suit:
-
-5)
-
-Les membres de l'équipe d'intervention sont indemnisés comme
-
+Art. 155) Les membres de l'équipe d'intervention sont indemnisés comme suit:
 1. Vacations pour les travaux indemnisés en fonction du temps:
 – chef d'équipe ....................................................
-– autres membres de l'équipe .............................
+– autres membres de l'équipe ..............................
 – auxiliaires .........................................................
+
+5)
 
 Fr.
 Fr.
@@ -289,6 +262,11 @@ Fr.
 35.– / par heure
 25.– / par heure
 
+Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
+
+3
+
+916.420.2
 2. Cours de formation et exercices:
 – par journée ..................................................................
 – par demi-journée .........................................................
@@ -302,18 +280,17 @@ Fr.
 y compris frais de déplacement.
 Vétérinaire officiel
 
-Art. 16 Le vétérinaire officiel requis en cas d'épizootie hautement
-contagieuse est rémunéré conformément à l'arrêté fixant le tarif des
-indemnités versées aux vétérinaires requis pour la lutte contre les épizooties,
-du 4 mars 19916).
+Art. 16 Le vétérinaire officiel requis en cas d'épizootie hautement contagieuse
+est rémunéré conformément à l'arrêté fixant le tarif des indemnités versées aux
+vétérinaires requis pour la lutte contre les épizooties, du 4 mars 19916).
 
 Perte de gain
 
-Art. 17 Les employeurs des membres salariés de l'équipe d'intervention
+Art. 177) Les employeurs des membres salariés de l'équipe d'intervention
 ainsi que les membres indépendants peuvent adresser une demande
-d'indemnité compensatoire au service, qui en arrêtera le montant en
-appliquant par analogie la loi fédérale sur les allocations pour perte de gain
-en cas de service et de maternité (LAPG), du 25 septembre 1952 8).
+d'indemnité compensatoire au service, qui en arrêtera le montant en appliquant
+par analogie la loi fédérale sur les allocations pour perte de gain en cas de
+service et de maternité (LAPG), du 25 septembre 19528).
 
 Absence de
 rémunération
@@ -321,9 +298,6 @@ rémunération
 Art. 189) 1Le détenteur des animaux sous séquestre, son personnel et le
 personnel mis à disposition par la collectivité publique concernée ne sont pas
 rémunérés pour leur aide.
-
-7)
-
 2
 
 Les titulaires de fonction publique ne sont pas rémunérés spécialement pour
@@ -343,21 +317,6 @@ Exécution
 Art. 20 Le vétérinaire cantonal est autorisé à prendre d'urgence les mesures
 qu'il jugera utiles, en vue de l'exécution du présent arrêté.
 
-5)
-6)
-7)
-8)
-9)
-
-4
-
-Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
-RSN 916.421.32; actuellement A du 21 octobre 1998 (FO 1998 N° 82)
-Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
-RS 834.1
-Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
-
-916.420.2
 Entrée en vigueur
 
 Art. 21
@@ -371,4 +330,14 @@ Le présent arrêté entre en vigueur immédiatement.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5
+6)
+7)
+8)
+9)
+
+4
+
+RSN 916.421.32; actuellement A du 21 octobre 1998 (FO 1998 N° 82)
+Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
+RS 834.1
+Teneur selon A du 17 novembre 2010 (FO 2010 N° 46) avec effet au 1 er janvier 2011
