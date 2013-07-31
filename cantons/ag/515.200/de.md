@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "515.200"
 title: "Gesetz über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/515.200/versions/713/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/515.200/versions/1752/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1247"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Bevölkerungsschutz und den Zivilschutz im Kanton Aargau
 
 (Bevölkerungs- und Zivilschutzgesetz Aargau, BZG-AG)
 
-Vom 04.07.2006 (Stand 01.01.2009)
+Vom 04.07.2006 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -68,7 +68,7 @@ beschliesst:
 
 <sup>4</sup> Er regelt die Zusammenarbeit mit Bund, Gemeinden, den anderen Kantonen und dem grenznahen Ausland. Er kann zu diesem Zwecke internationale oder interkantonale Verträge abschliessen. Die Genehmigung des Grossen Rats gemäss § 82 Abs. 1 lit. a der Kantonsverfassung entfällt.
 
-<sup>5</sup> Der Regierungsrat ist bei Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten befugt, alle für die Hilfeleistung erforderlichen materiellen Mittel einzusetzen sowie die finanziellen Mittel für Sofortmassnahmen zur Hilfeleistung bereitzustellen.
+<sup>5</sup> Der Regierungsrat ist bei Katastrophen, Notlagen, schweren Mangellagen und bewaffneten Konflikten befugt, alle für die Hilfeleistung erforderlichen materiellen Mittel einzusetzen sowie die finanziellen Mittel für dringende Massnahmen zur Hilfeleistung bereitzustellen. Er gibt dazu Budgetmittel und Verpflichtungskredite vorzeitig frei. \*
 
 <sup>6</sup> Bei bewaffneten Konflikten vollzieht der Regierungsrat die Aufträge des Bundes und erlässt die entsprechenden Regelungen.
 
@@ -457,12 +457,14 @@ Schmid
 | 04.07.2006 | 01.01.2007 | Erlass | Erstfassung | 2006 S. 150 |
 | 04.12.2007 | 01.01.2009 | § 48 | totalrevidiert | 2008 S. 366 |
 | 04.12.2007 | 01.01.2009 | § 50 | totalrevidiert | 2008 S. 366 |
+| 05.06.2012 | 01.08.2013 | § 3 Abs. 5 | geändert | 2013/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.07.2006 | 01.01.2007 | Erstfassung | 2006 S. 150 |
+| § 3 Abs. 5 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 48 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 366 |
 | § 50 | 04.12.2007 | 01.01.2009 | totalrevidiert | 2008 S. 366 |
 
