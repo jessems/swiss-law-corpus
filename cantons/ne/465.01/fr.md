@@ -3,111 +3,71 @@ jurisdiction: "NE"
 number: "465.01"
 title: "Règlement d'application de la loi d'introduction de la législation fédérale sur la protection des animaux"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/59956/fr"
+version: "2013-08-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/465.01.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11352"
-format: "pdf"
+format: "portal-html"
 ---
 
-465.01
-20
-juin
-2012
+20 juin 2012
 
-Règlement
-d'application de la loi d'introduction de la législation
-fédérale sur la protection des animaux (RELILPA)
+Règlement d'application de la loi d'introduction de la législation fédérale sur la protection des animaux (RELILPA)
 
-Etat au
-er
-1 juin 2012
+[^1]
+
+Etat au 1<sup>er</sup> août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi d'introduction de la législation fédérale sur la protection des animaux
-(LILPA), du 24 janvier 20121);
+
+vu la loi d'introduction de la législation fédérale sur la protection des animaux (LILPA), du 24 janvier 2012[^2];
+
 sur la proposition du conseiller d'Etat, chef du Département de l'économie,
+
 arrête:
 
-Département
+###### Article premier[^3] Département
 
-Article premier Le Département de l'économie (ci-après: le département) est
-chargé de l'application de la loi.
+Le Département du développement territorial et de l'environnement (ci-après: le département) est chargé de l'application de la loi.
 
-Service
+###### Art. 2 Service
 
-Art. 2 Le service de la consommation et des affaires vétérinaires (ci-après: le
-service) est l'organe d'exécution du département.
+Le service de la consommation et des affaires vétérinaires (ci-après: le service) est l'organe d'exécution du département.
 
-Vétérinaire
-cantonal
+###### Art. 3 Vétérinaire cantonal
 
-Art. 3 1Le vétérinaire cantonal est chargé d'exécuter et d'ordonner les
-mesures prévues dans les législations fédérale et cantonale sur la protection
-des animaux.
-2
+<sup>1</sup> Le vétérinaire cantonal est chargé d'exécuter et d'ordonner les mesures prévues dans les législations fédérale et cantonale sur la protection des animaux.
 
-Il dispose des agents de la protection des animaux.
+<sup>2</sup> Il dispose des agents de la protection des animaux.
 
-Agents
+###### Art. 4 Agents
 
-Art. 4 1Les agents de la protection des animaux sont les vétérinaires officiels,
-les gardes-faune permanents ou auxiliaires, les assistants officiels et les
-suppléants de toutes ces personnes.
-2
+<sup>1</sup> Les agents de la protection des animaux sont les vétérinaires officiels, les gardes-faune permanents ou auxiliaires, les assistants officiels et les suppléants de toutes ces personnes.
 
-Dans leurs activités, ils ont les attributions d'agents de la police judiciaire.
+<sup>2</sup> Dans leurs activités, ils ont les attributions d'agents de la police judiciaire.
 
-3
+<sup>3</sup> L'activité des agents consiste à seconder le vétérinaire cantonal et à exécuter les tâches qu'il leur confie.
 
-L'activité des agents consiste à seconder le vétérinaire cantonal et à exécuter
-les tâches qu'il leur confie.
-4
+<sup>4</sup> Lorsque les agents constatent des cas de mauvais traitement envers les animaux ou des infractions à la législation sur la matière ou ont des soupçons à cet égard, ils en informent le vétérinaire cantonal qui peut leur demander d'établir un rapport à ce sujet.
 
-Lorsque les agents constatent des cas de mauvais traitement envers les
-animaux ou des infractions à la législation sur la matière ou ont des soupçons
-à cet égard, ils en informent le vétérinaire cantonal qui peut leur demander
-d'établir un rapport à ce sujet.
-Communes
+###### Art. 5 Communes
 
-Art. 5 Les communes collaborent avec le vétérinaire cantonal et ses agents
-dans l'exercice de leur tâche.
+Les communes collaborent avec le vétérinaire cantonal et ses agents dans l'exercice de leur tâche.
 
-Police
-neuchâteloise
+###### Art. 6 Police neuchâteloise
 
-Art. 6 La police neuchâteloise doit, lorsqu'elle en est requise, seconder le
-vétérinaire cantonal et ses agents dans l'exercice de leur fonction.
+La police neuchâteloise doit, lorsqu'elle en est requise, seconder le vétérinaire cantonal et ses agents dans l'exercice de leur fonction.
 
-o
+###### Art. 7 Abrogation
 
-FO 2012 N 25
-1)
-RSN 465.0
+Le règlement d'application de la loi sur la protection des animaux, du 3 décembre 1984[^4], est abrogé.
 
-1
+###### Art. 8 Entrée en vigueur et publication
 
-465.01
-Abrogation
+<sup>1</sup> Le présent règlement entre en vigueur avec effet au 1<sup>er</sup> juin 2012.
 
-Art. 7 Le règlement d'application de la loi sur la protection des animaux, du
-3 décembre 19842), est abrogé.
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Entrée en vigueur
-et publication
-
-Art. 8
-
-1
-
-Le présent règlement entre en vigueur avec effet au 1er juin 2012.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-2)
-
-2
-
-RLN X 416
+[^1]: FO 2012 No 25
+[^2]: RSN 465.0
+[^3]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1<sup>er</sup> août 2013.
+[^4]: RLN X 416
