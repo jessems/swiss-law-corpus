@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "922.105"
 title: "Barème pour le calcul de l'indemnité due par l'Etat en cas de dommages causés aux cultures et aux pâturages par certaines espèces de gibier"
 lang: "fr"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/60538/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226287/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11455"
 format: "pdf"
 ---
@@ -18,6 +18,9 @@ Barème
 pour le calcul de l'indemnité due par l'Etat en cas de
 dommages causés aux cultures et aux pâturages par
 certaines espèces de gibier
+
+Etat au
+1er août 2013
 
 Le Département de la gestion du territoire de la République et Canton de
 Neuchâtel,
@@ -43,16 +46,14 @@ Dommages
 Art. 2 1Les dommages causés par le gibier aux cultures avant la récolte, à un
 causés à certaines moment où il n'est plus possible de procéder à un nouvel ensemencement,
 cultures
-sont indemnisés de la manière suivante, en cas de perte totale (en francs par
-a) lorsqu'un
-are):
-nouvel
-ensemence40.–
-ment n'est plus Froment
+a) lorsqu'un nouvel sont indemnisés de la manière suivante, en cas de perte totale (en francs par
+ensemencement
+n'est plus
 possible
-Seigle d’automne
-36.–
 
+are):
+Froment
+Seigle d’automne
 Triticale
 Orge d’automne
 Orge de printemps
@@ -67,6 +68,8 @@ Colza
 Soja, tournesol
 Pois, féverole
 
+40.–
+36.–
 30.–
 30.–
 24.–
@@ -80,32 +83,29 @@ Pois, féverole
 22.–
 21.–
 
-2
-
-Si le dommage est partiel, l'indemnité est réduite en proportion.
-o
-
-FO 2010 N 13
-1)
-RSN 922.101
-2)
-RS 922.0
+FO 2010 No 13
+1) RSN 922.101
+2) RS 922.0
 
 1
 
 922.105
-b) lorsqu'un
-Art. 3 1Les dommages causés par le gibier aux cultures après le semis, à un
-nouvel
-moment où il est encore possible de procéder à un nouvel ensemencement,
-ensemencement est encore sont indemnisés de la manière suivante:
+2
+
+Si le dommage est partiel, l'indemnité est réduite en proportion.
+
+b) lorsqu'un nouvel
+ensemencement
+est encore
 possible
 
+Art. 3 1Les dommages causés par le gibier aux cultures après le semis, à un
+moment où il est encore possible de procéder à un nouvel ensemencement,
+sont indemnisés de la manière suivante:
 a) remboursement du prix d'achat des nouvelles semences: 10.– par kg ou
 300.– par ha;
 b) remboursement des frais de mise en place d'une nouvelle culture à raison
 de:
-
 – Fr. 300.– par hectare pour la préparation d'un lit de semences et le semis
 à l'aide d'un tracteur;
 – Fr. 30.– l'heure si ces travaux doivent se faire manuellement.
@@ -197,16 +197,16 @@ conformément aux articles 2 à 4 du présent barème, est net.
 
 Autres dommages
 
-Art. 8 Les autres dommages causés aux cultures par le gibier sont
+Art. 84) Les autres dommages causés aux cultures par le gibier sont
 indemnisés jusqu'à concurrence du 90% de leur montant selon les critères
-fixés de cas en cas par le Département de la gestion du territoire, après
-consultation du service de l'agriculture.
+fixés de cas en cas par le Département du développement territorial et de
+l'environnement, après consultation du service de l'agriculture.
 
 Abrogation du droit Art. 9 Le barème du Département de la gestion du territoire pour le calcul de
 antérieur
 l'indemnité due par l'Etat en cas de dommages causés aux cultures et aux
 
-pâturages par certaines espèces de gibier, du 5 mai 19974), est abrogé, ainsi
+pâturages par certaines espèces de gibier, du 5 mai 19975), est abrogé, ainsi
 que les arrêtés portant révision de ce barème, des 12 mai 1998, 28 avril 2003
 et 20 février 2006.
 Art. 10 Tous les paiements aux agriculteurs seront effectués en fin d'année
@@ -229,7 +229,12 @@ neuchâteloise.
 3)
 4)
 
+5)
+
 RS 910.13
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
 FO 1997 N° 34
 
 3
