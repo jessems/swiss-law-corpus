@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.150.10"
 title: "Arrêté d'exécution de la loi du 10 novembre 1920 concernant les émoluments"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/53805/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53806/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10118"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de la loi du 10 novembre 1920 concernant
 les émoluments
 
 Etat au
-1er janvier 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 arrête:
@@ -104,7 +105,7 @@ Retrait d'une autorisation .............................................
 2.000.–
 1.000.–
 
-3. Commerce des agents thérapeutiques / dispositifs médicaux 3)
+3. Commerce des agents thérapeutiques / dispositifs médicaux3)
 Autorisation d'ouvrir et exploiter, y compris le
 renouvellement
 – une pharmacie publique, une pharmacie d'hôpital ...
@@ -172,7 +173,7 @@ Teneur selon A du 2 mai 2012 (FO 2012 N° 18) avec effet immédiat
 250.–
 
 152.150.10
-5. Interruption de grossesse 4)
+5. Interruption de grossesse4)
 6.5)
 c) Police du commerce
 1. Commerce des vins
@@ -256,7 +257,7 @@ loi sur les améliorations structurelles dans l'agriculture (LASA), du 10
 novembre 1999, un émolument de 120 francs est perçu.
 Art. 1b9) 1Les décisions formatrices ou de constatation rendues en application
 de l'article 10, alinéa 1, lettres a, b et d, de la loi d'introduction de la loi fédérale
-sur le bail à ferme agricole, du 14 octobre 1986 10), sont soumises à un
+sur le bail à ferme agricole, du 14 octobre 198610), sont soumises à un
 émolument de 50 francs; celles rendues en application des lettres c, e et f, à
 un émolument de 120 francs.
 2
@@ -598,8 +599,6 @@ L'office du contentieux général peut percevoir les émoluments par avance.
 
 Les émoluments liés au recouvrement sont assimilés à un titre exécutoire au
 sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et faillite.
-Art. 219) Les divers émoluments perçus par les départements sont fixés
-comme suit:
 
 16)
 
@@ -610,11 +609,14 @@ o
 Teneur selon A du 12 décembre 1994 (FO 1994 N 97) et A du 13 décembre 2006 (FO 2006
 N° 96)
 18)
-Introduit par A du 16 janvier 2013 (FO 2013 N° 3) avec effet rétroactif au 1er janvier 2013
+er
+Introduit par A du 16 janvier 2013 (FO 2013 N° 3) avec effet rétroactif au 1 janvier 2013
 
 6
 
 152.150.10
+Art. 219) Les divers émoluments perçus par les départements sont fixés
+comme suit:
 a) 20)
 b) taxes et émoluments perçus en application de la loi sur la police cantonale,
 du 23 mars 1988, et du règlement d'exécution de ladite loi, du 19 avril 1989:
@@ -657,20 +659,24 @@ Prestations dans le domaine de la circulation routière
 Tarif de 250 francs par heure / homme:
 – plan d'accident à l'échelle (Autocad), par tranche de 50 points ou moins.
 Tarif de 100 francs par prestation:
-– accident de la circulation (par véhicule ou piéton en cause);
-– utilisation d'un éthylomètre ou d'un test de dépistage de la drogue et des
-médicaments avec résultat positif;
-– ivresse au volant sans accident
+
 19)
 
-Teneur selon A du 25 août 2004 (FO 2004 N° 67), A du 24 mai 2006 (FO 2006 N° 39) et A
-du 15 novembre 2006 (FO 2006 N° 88)
+Teneur selon A du 25 août 2004 (FO 2004 N° 67) et A du 15 novembre 2006 (FO 2006 N°
+88). La désignation du département a été adaptée en application de l'article 12 de l'A fixant
+les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet
+er
+2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 20)
 Abrogé par R du 4 novembre 1992 (RLN XVI 551)
 
 7
 
 152.150.10
+– accident de la circulation (par véhicule ou piéton en cause);
+– utilisation d'un éthylomètre ou d'un test de dépistage de la drogue et des
+médicaments avec résultat positif;
+– ivresse au volant sans accident
 Tarif de 50 francs par prestation:
 – arrangement lors d'un accident;
 – utilisation d'une balance pour poids lourds, en cas de surcharge, (sauf si
@@ -717,13 +723,13 @@ Utilisation de véhicules au profit de tiers
 Tarif de 50 francs par prestation:
 – taxe de base pour une automobile.
 Tarif de 20 francs par prestation:
-– taxe de base pour une moto.
-Tarif de 2 francs par kilomètre:
-– utilisation d'une automobile.
 
 8
 
 152.150.10
+– taxe de base pour une moto.
+Tarif de 2 francs par kilomètre:
+– utilisation d'une automobile.
 Tarif de 1 fr.50 par kilomètre:
 – utilisation d'une moto;
 – utilisation d'une automobile ou d'une moto pour des engagements à
@@ -736,8 +742,8 @@ seront facturés à 80 francs (homme/heure) et 1 fr. 50 par véhicule engagé
 et par km parcouru.
 2
 
-Les taxes et émoluments ci-devant sont versés au Département de la justice,
-de la sécurité et des finances, service de la comptabilité.
+Les taxes et émoluments ci-devant sont versés au Département des finances
+et de la santé, service de la comptabilité.
 3
 
 L'établissement de forfaits autres que ceux prévus ci-devant est de la
@@ -765,10 +771,7 @@ particulièrement important.
 Art. 3a25) Lorsqu'un émolument comprend un minimum et un maximum, il est
 fixé dans chaque cas selon les instructions émises par le département
 compétent.
-Art. 3b26) Pour toutes les décisions prises par la police cantonale en tant
-qu’autorité compétente au sens de la LArm, de l’OArm et de son arrêté
-d’exécution, les émoluments suivants seront perçus:
-a) décision de séquestre provisoire, selon l’OArm (annexe 1,
+
 21)
 
 Abrogé par A du 4 juillet 1983 (RLN IX 322)
@@ -780,13 +783,15 @@ Teneur selon A du 11 décembre 1989 (RLN XIV 381) et A du 8 septembre 2004 (FO 2
 71)
 25)
 Introduit par A du 30 décembre 1977 (RLN VI 824)
-26)
-Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
 22)
 
 9
 
 152.150.10
+Art. 3b26) Pour toutes les décisions prises par la police cantonale en tant
+qu’autorité compétente au sens de la LArm, de l’OArm et de son arrêté
+d’exécution, les émoluments suivants seront perçus:
+a) décision de séquestre provisoire, selon l’OArm (annexe 1,
 let. j) ........................................................................................
 b) décision de séquestre définitif et frais de mise en vente /
 de destruction .........................................................................
@@ -826,20 +831,14 @@ diverses attestations ..........................................................
 
 Art. 3g31)
 Avis au plaignant .........................................................................
-
-30 francs
-
 Art. 432)
 Art. 4a33)
-Art. 5 Sont abrogées toutes dispositions contraires au présent arrêté,
-notamment:
-1. le tableau annexé au règlement d’exécution, du 17 mai 1901, de la loi sur
-l’exercice des professions ambulantes, du 24 janvier 1888
-2. l'arrêté du 18 janvier 1907 fixant la taxe à percevoir pour les
-cinématographes et trottoirs roulants;
-27)
+
+26)
 
 Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
+Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
+28)
 Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
 29)
 Introduit par A du 15 novembre 2006 (RSN 2006 N° 88)
@@ -852,11 +851,19 @@ o
 Abrogé par A du 13 décembre 1993 (FO 1993 N 98)
 33)
 Abrogé par A du 4 mars 1985 (RLN XI 15)
-28)
+27)
 
 10
 
+30 francs
+
 152.150.10
+Art. 5 Sont abrogées toutes dispositions contraires au présent arrêté,
+notamment:
+1. le tableau annexé au règlement d’exécution, du 17 mai 1901, de la loi sur
+l’exercice des professions ambulantes, du 24 janvier 1888
+2. l'arrêté du 18 janvier 1907 fixant la taxe à percevoir pour les
+cinématographes et trottoirs roulants;
 3. l'arrêté du 29 janvier 1909 fixant le tarif des émoluments à percevoir pour
 les autorisations de loteries et de tombolas;
 4. l'arrêté du 12 mai 1916 concernant les émoluments de chancellerie, de
@@ -878,8 +885,8 @@ Art. 6 Le présent arrêté entrera en vigueur le 15 janvier 1921.
 
 Disposition transitoire à la modification du 11 avril 198434)
 Le présent arrêté entre en vigueur:
-– dans les cas des articles 1 et 3, le 1 er janvier 1984;
-– dans le cas de l'article 2, le 1 er mai 1984.
+– dans les cas des articles 1 et 3, le 1er janvier 1984;
+– dans le cas de l'article 2, le 1er mai 1984.
 
 34)
 
