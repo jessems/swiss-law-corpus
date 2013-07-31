@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.250.6"
 title: "Règlement de la filière de formation ES en éducation de l'enfance"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/56407/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56409/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10615"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la filière de formation ES en éducation de l'enfance
 
 Etat au
 er
-1 août 2011
+1 août 2013
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -232,7 +232,6 @@ Teneur selon A du 15 juin 2010 (FO 2010 N° 26)
 3
 
 414.250.6
-
 Pratique
 professionnelle
 
@@ -300,6 +299,7 @@ Un module est réussi si les conditions cumulatives suivantes sont remplies:
 a) la note finale du module est égale ou supérieure à 4.0;
 b) le taux de présence de l'étudiant-e doit être égal ou supérieur à 80% du
 temps effectif.
+
 7)
 8)
 9)
@@ -331,15 +331,15 @@ l'étudiant-e de la formation.
 
 CHAPITRE PREMIER10)
 Evaluation de la pratique professionnelle
-Art. 23a11)
 Evaluation
 
-Les résultats obtenus dans la pratique professionnelle (stages/emploi) sont
-sanctionnés par des notes (1 à 6) selon les critères d'évaluation définis par
-l'école.
-Art. 23b12)
+Art. 23a11) Les résultats obtenus dans la pratique professionnelle
+(stages/emploi) sont sanctionnés par des notes (1 à 6) selon les critères
+d'évaluation définis par l'école.
 
 Validation
+
+Art. 23b12)
 
 1
 
@@ -386,6 +386,12 @@ Directives
 
 Art. 27 L'école adopte les directives relatives à l'élaboration du travail de
 diplôme.
+
+Directeur-trice du
+travail de diplôme
+
+Art. 28 L'étudiant-e est accompagné-e par un-e directeur-trice de travail de
+diplôme pour alimenter sa démarche scientifique et réflexive.
 10)
 
 Introduit par A du 15 juin 2010 (FO 2010 N° 26)
@@ -399,12 +405,6 @@ Introduit par A du 15 juin 2010 (FO 2010 N° 26)
 5
 
 414.250.6
-Directeur-trice du
-travail de diplôme
-
-Art. 28 L'étudiant-e est accompagné-e par un-e directeur-trice de travail de
-diplôme pour alimenter sa démarche scientifique et réflexive.
-
 Soutenance
 
 Art. 29 1En fin de 3e année, l'étudiant-e présente son travail à un jury
@@ -471,21 +471,23 @@ professionnel
 
 Art. 3517) En fin de formation, l'étudiant-e est soumis-e à un entretien
 professionnel où sont examinées ses compétences professionnelles.
+2
+
+Il-elle est admis-e à l'entretien professionnel si l'activité professionnelle (selon
+l'art. 33) est acquise.
 14)
 
 Introduit par A du 15 juin 2010 (FO 2010 N° 26)
 Introduit par A du 15 juin 2010 (FO 2010 N° 26)
 16)
 Introduit par A du 15 juin 2010 (FO 2010 N° 26)
+17)
+Introduit par A du 15 juin 2010 (FO 2010 N°26)
 15)
 
 6
 
 414.250.6
-2
-
-Il-elle est admis-e à l'entretien professionnel si l'activité professionnelle (selon
-l'art. 33) est acquise.
 Forme de
 l'entretien
 
@@ -551,10 +553,6 @@ Art. 43 En cas d'arrêt définitif de la formation, soit par décision de l'étu
 ou par celle de l'école, l'étudiant-e ne peut pas demander à l'école le
 remboursement des frais mentionnés à l'article 42.
 
-17)
-
-Introduit par A du 15 juin 2010 (FO 2010 N°26)
-
 7
 
 414.250.6
@@ -588,9 +586,9 @@ TITRE IX
 Dispositions finales
 Voies de recours
 
-Art. 48 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
-des sports, puis auprès du Tribunal administratif.
+Art. 4818) 1Les décisions prises en application du présent règlement peuvent
+faire l'objet d'un recours auprès du Département de l'éducation et de la famille,
+puis auprès du Tribunal administratif.
 2
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
@@ -598,7 +596,7 @@ conclusions et les moyens de preuve éventuels.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197918), s'applique pour le surplus.
+197919), s'applique pour le surplus.
 Abrogation
 
 Art. 49
@@ -608,9 +606,9 @@ Art. 49
 Le présent règlement abroge:
 
 – le règlement de la filière de formation ES en cours d'emploi d'éducateur et
-éducatrice de l'enfance, du 25 mai 200519);
+éducatrice de l'enfance, du 25 mai 200520);
 – le règlement de la filière de la formation ES à plein temps d'éducateur et
-éducatrice de l'enfance, du 25 mai 200520).
+éducatrice de l'enfance, du 25 mai 200521).
 Entrée en vigueur
 
 Art. 50 1Le présent règlement entre en vigueur dès la rentrée scolaire 20082009 et s'applique:
@@ -628,10 +626,15 @@ législation neuchâteloise.
 
 18)
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+19)
 RSN 152.130
-FO 2005 N° 40
 20)
 FO 2005 N° 40
-19)
+21)
+FO 2005 N° 40
 
 8
