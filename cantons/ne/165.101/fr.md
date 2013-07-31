@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "165.101"
 title: "Règlement d'exécution de la loi sur la profession d'avocat ou d'avocate"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/56380/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56382/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10609"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ d'avocate (RLAv)
 
 Etat au
 er
-1 juillet 2012
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la libre circulation des avocats (loi sur les avocats, LLCA),
@@ -34,7 +34,7 @@ CHAPITRE PREMIER
 Organisation
 Département
 
-Article premier3) Le Département de la justice, de la sécurité et des finances
+Article premier3) Le Département de la justice, de la sécurité et de la culture
 (ci-après: le département) est l'autorité compétente pour assurer les tâches
 dévolues à l'Etat par la loi sur la profession d'avocat ou d'avocate (LAv), du 19
 juin 2002, et ses dispositions d'exécution.
@@ -74,7 +74,10 @@ RS 935.61
 2)
 RSN 165.10
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 4)
 RSN 152.72
 
