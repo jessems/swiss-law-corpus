@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.03"
 title: "Arrêté fixant les normes pour le calcul de l'aide matérielle versée aux requérants d'asile et personnes admises provisoirement"
 lang: "fr"
-version: "2007-02-01"
-source: "https://www.lexfind.ch/tolv/53718/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53719/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10103"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Arrêté
 fixant les normes pour le calcul de l'aide matérielle
 versée aux requérants d'asile
 et personnes admises provisoirement
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'action sociale (LASoc), du 25 juin 19961);
@@ -33,13 +37,14 @@ matérielle versée aux requérants d'asile et personnes admises provisoirement.
 
 Prestations versées dans les centres de premier accueil
 Entretien du
-1er accueil
+er
+1 accueil
 
 Art. 2 1Les montants forfaitaires mensuels pour l'entretien des personnes
 hébergées en centre de premier accueil sont de:
 Fr.
 a) pour une personne majeure ou un mineur non accompagné dès
-15 ans ..........................................................................................
+15 ans ........................................................................................
 b) pour une personne de 1 an à 17 ans révolus ..............................
 c) pour une personne dès la naissance jusqu'à 12 mois révolus ....
 
@@ -54,13 +59,14 @@ et de 15 francs par participation aux nettoyages spécifiques.
 
 Prestations versées aux personnes vivant en appartement
 Entretien du
-2e accueil
+e
+2 accueil
 
 Art. 3 1Les montants forfaitaires mensuels pour l'entretien des personnes
 hébergées en deuxième accueil en appartement sont de:
 Fr.
 a) pour une personne majeure ou un mineur non accompagné dès
-15 ans ..........................................................................................
+15 ans ........................................................................................
 b) pour une personne de 12 ans à 17 ans révolus ..........................
 c) pour une personne placée, de 16 ans à 17 ans révolus ..............
 
@@ -76,7 +82,9 @@ e) pour une personne dès la naissance jusqu'à 12 mois révolus ....
 
 320.—
 
-FO 2007 No 9
+o
+
+FO 2007 N 9
 1)
 RSN 831.0
 2)
@@ -100,7 +108,7 @@ mensuel pour l'entretien, les bénéficiaires reçoivent un montant forfaitaire 
 semaine de:
 Fr.
 a) pour une personne majeure ou un mineur non accompagné dès
-15 ans ..........................................................................................
+15 ans ........................................................................................
 b) pour une personne de 12 ans à 17 ans révolus ..........................
 c) pour une personne dès la naissance jusqu'à 11 ans révolus ......
 
@@ -145,12 +153,17 @@ Art. 8 Le présent arrêté entre en vigueur le 1er février 2007.
 Exécution et
 publication
 
-Art. 9 Le Département de l'économie est chargé de l'application du présent
-arrêté qui sera publié dans la Feuille officielle et inséré au Recueil de la
-législation neuchâteloise.
+Art. 94) Le Département de l'économie et de l'action sociale est chargé de
+l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
+au Recueil de la législation neuchâteloise.
 
 3)
+4)
 
 2
 
 FO 2006 N° 4
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
