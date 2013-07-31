@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.15"
 title: "Arrêté concernant le recensement cantonal annuel de la population"
 lang: "fr"
-version: "2012-03-01"
-source: "https://www.lexfind.ch/tolv/62840/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62841/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11926"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ population
 
 Etat au
 er
-1 mars 2012
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'harmonisation des registres des habitants et d'autres
@@ -187,13 +187,13 @@ l'homologation du Conseil d'Etat, pour autant qu'elles mentionnent qu'il s'agit
 de chiffres provisoires.
 Exécution
 
-Art. 7 Le Département de l'économie est chargé de veiller à l'application du
-présent arrêté.
+Art. 77) Le Département de l'économie et de l'action sociale est chargé de
+veiller à l'application du présent arrêté.
 
 Abrogation
 
 Art. 8 L'arrêté concernant le recensement cantonal annuel de la population,
-du 25 novembre 1992)7, est abrogé.
+du 25 novembre 19928), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -211,6 +211,12 @@ neuchâteloise.
 
 7)
 
+8)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 RLN XVI 598
 
 3
