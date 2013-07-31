@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "821.125.44"
-title: "Arrêté approuvant l'avenant N° 4 réglant l'application du nouveau tarif des analyses"
+title: "Arrêté approuvant l'avenant N°4 réglant l'application du nouveau tarif des analyses"
 lang: "fr"
-version: "1986-09-17"
-source: "https://www.lexfind.ch/tolv/62112/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62114/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11741"
 format: "pdf"
 ---
@@ -15,8 +15,12 @@ septembre
 1986
 
 Arrêté
-approuvant l'avenant N° 4 réglant l'application
+approuvant l'avenant N°4 réglant l'application
 du nouveau tarif des analyses
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la lettre de la Fédération cantonale neuchâteloise des sociétés de secours
@@ -48,12 +52,16 @@ Neuchâtel, réglant l'application du nouveau tarif des analyses pour:
 – les suppléments pour urgences sur prescription spéciale du médecin, et
 – du tiers-garant,
 est approuvé.
-Art. 2 Le département de l'Intérieur est chargé de l'application du présent
-arrêté qui sera publié dans la Feuille officielle et inséré au Recueil de la
-législation neuchâteloise.
-
+Art. 22) Le Département des finances et de la santé est chargé de
+l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
+au Recueil de la législation neuchâteloise.
 RLN XII 85
 1)
 RS 832.10
+2)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
