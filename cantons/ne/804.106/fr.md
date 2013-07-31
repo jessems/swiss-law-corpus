@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "804.106"
 title: "Arrêté sur l'interdiction de certains médicaments amaigrissants"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62270/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62271/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11767"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Arrêté
 sur l'interdiction de certains médicaments amaigrissants
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police sanitaire, du 17 novembre 19591);
@@ -46,8 +47,8 @@ Sont également interdites:
 destinées à des traitements amaigrissants.
 Art. 2 Les infractions à l'article premier ci-devant sont passibles des peines
 prévues à l'article 31 du code pénal neuchâtelois.
-Art. 34) 1Le Département de la santé et des affaires sociales est chargé de
-l'exécution du présent arrêté qui entre immédiatement en vigueur.
+Art. 34) 1Le Département des finances et de la santé est chargé de l'exécution
+du présent arrêté qui entre immédiatement en vigueur.
 2
 
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de la
@@ -61,6 +62,9 @@ RLN X 126; actuellement R du 18 octobre 2006 (RSN 804.10)
 3)
 RS 812.101
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
