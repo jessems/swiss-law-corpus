@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "740.100"
 title: "Gesetz über die Geoinformation im Kanton Aargau"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/5922/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/5924/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1557"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 740.100
 
 Gesetz
-über die Geoinformation im Kanton Aargau
-(Kantonales Geoinformationsgesetz, KGeoIG)
-Vom 24. Mai 2011 (Stand 1. Januar 2012)
+über die Geoinformation im Kanton Aargau (Kantonales
+Geoinformationsgesetz, KGeoIG)
+Vom 24. Mai 2011 (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 47 Abs. 2 und 78 Abs. 1 der Kantonsverfassung sowie Art. 46
@@ -46,6 +46,7 @@ Behörden des Kantons ausgetauscht werden.
 
 SR 510.62
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2011/6-8
 
 1
@@ -259,9 +260,8 @@ b)
 Informationen über Änderungen von öffentlich-rechtlichen Eigentumsbeschränkungen, die mit dem Inhalt des Katasters verknüpft werden.
 § 18
 Programmvereinbarung
-Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und beschlossenen
-Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen mit dem
-Bund betreffend den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen.
+Der Regierungsrat ist im Rahmen der beschlossenen Budgetmittel und Verpflichtungskredite sowie der beschlossenen Ziele endgültig zuständig für den Abschluss
+von Programmvereinbarungen mit dem Bund betreffend den Kataster der öffentlichrechtlichen Eigentumsbeschränkungen. *
 
 1
 
@@ -361,9 +361,8 @@ durch Verordnung.
 
 § 24
 Programmvereinbarung
-Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und beschlossenen
-Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen mit dem
-Bund betreffend die amtliche Vermessung.
+Der Regierungsrat ist im Rahmen der beschlossenen Budgetmittel und Verpflichtungskredite sowie der beschlossenen Ziele endgültig zuständig für den Abschluss
+von Programmvereinbarungen mit dem Bund betreffend die amtliche Vermessung. *
 
 1
 
@@ -488,3 +487,53 @@ Inkrafttreten (mit Ausnahme der §§ 16–18): 1. Januar 2012 1)
 RRB vom 16. November 2011
 
 9
+
+740.100
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+05.06.2012
+05.06.2012
+
+10
+
+Inkrafttreten
+01.08.2013
+01.08.2013
+
+Element
+§ 18 Abs. 1
+§ 24 Abs. 1
+
+Änderung
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2013/1-9
+AGS 2013/1-9
+
+740.100
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 18 Abs. 1
+§ 24 Abs. 1
+
+Beschluss
+05.06.2012
+05.06.2012
+
+Inkrafttreten
+01.08.2013
+01.08.2013
+
+Änderung
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2013/1-9
+AGS 2013/1-9
+
+11
