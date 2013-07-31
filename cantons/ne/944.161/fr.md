@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "944.161"
 title: "Règlement concernant les substances explosibles"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/58153/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58155/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11002"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les substances explosibles
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les substances explosibles (loi sur les explosifs), du 25
@@ -44,23 +44,18 @@ Commerce des matières explosibles et des engins pyrotechniques
 Autorité
 compétente
 
-6)
-
-1
-
-Article premier
-La police cantonale est l'autorité compétente pour délivrer,
-refuser ou retirer l'autorisation de faire le commerce de matières explosibles
-ou d'engins pyrotechniques à des fins professionnelles.
+Article premier6) 1La police cantonale est l'autorité compétente pour délivrer,
+refuser ou retirer l'autorisation de faire le commerce de matières explosibles ou
+d'engins pyrotechniques à des fins professionnelles.
 2
 
-Le service du commerce et des patentes (SCP) est l'autorité compétente pour
-refuser, délivrer ou retirer l'autorisation de faire le commerce d'engins
-pyrotechniques de divertissement, en particulier les pièces d'artifices; il agit en
-collaboration avec la police cantonale.
+Le service de la consommation et des affaires vétérinaires7) (ci-après: SCAV)
+est l'autorité compétente pour refuser, délivrer ou retirer l'autorisation de faire
+le commerce d'engins pyrotechniques de divertissement, en particulier les
+pièces d'artifices; il agit en collaboration avec la police cantonale.
 Poudre de guerre
 
-Art. 27)
+Art. 28)
 
 1
 
@@ -84,14 +79,15 @@ RSN 861.100
 6)
 Teneur selon A du 26 juin 2002 (FO 2002 N° 48)
 7)
+Anciennement service du commerce et des patentes
+8)
 Teneur selon A du 26 juin 2002 (FO 2002 N° 48)
 
 1
 
 944.161
-b) d'utiliser exceptionnellement de la poudre de guerre pour la
-commémoration d'événements historiques ou à l'occasion de
-manifestations analogues.
+b) d'utiliser exceptionnellement de la poudre de guerre pour la commémoration
+d'événements historiques ou à l'occasion de manifestations analogues.
 2
 
 En cas de besoin, il peut subordonner la délivrance de l'autorisation prévue à
@@ -100,12 +96,12 @@ responsabilité civile et contre les accidents; il en fixe le montant et les
 modalités d'exécution.
 Procédure
 
-Art. 38) 1Il appartient à la police cantonale de recevoir, de la personne ou de
+Art. 39) 1Il appartient à la police cantonale de recevoir, de la personne ou de
 l'entreprise voulant utiliser elle-même des matières explosives qu'elle a
 fabriquées ou importées, les indications prévues par le droit fédéral.
 2
 
-Il appartient au SCP de recevoir, de la personne ou de l'entreprise voulant
+Il appartient au SCAV de recevoir, de la personne ou de l'entreprise voulant
 vendre des engins pyrotechniques de divertissement, en particulier les pièces
 d'artifices, les indications prévues par le droit fédéral.
 3
@@ -118,7 +114,7 @@ procédure est également appliquée en cas de retrait de l'autorisation.
 Permis
 d'acquisition
 
-Art. 49) 1Le permis d'acquérir des matières explosives ou des engins
+Art. 410) 1Le permis d'acquérir des matières explosives ou des engins
 pyrotechniques destinés à des fins professionnelles est délivré par le
 commandant de la police cantonale ou l'un de ses subordonnés auquel il a
 délégué ses compétences.
@@ -132,18 +128,13 @@ L'article 6 est réservé.
 
 Permis d'emploi
 
-10)
-
-1
-
-Art. 5
-L'attestation que doit fournir sur ses antécédents tout candidat à
+Art. 511) 1L'attestation que doit fournir sur ses antécédents tout candidat à
 l'obtention d'un permis d'emploi est délivrée par la police cantonale.
 2
 
 Si l'organisation des examens que doivent subir les candidats à un permis
 d'emploi est confiée au canton de Neuchâtel, le Département de la justice, de
-la sécurité et des finances prend les mesures qui s'imposent.
+la sécurité et de la culture prend les mesures qui s'imposent.
 3
 
 Dans les cas prévus par le droit fédéral, la police cantonale est compétente
@@ -155,17 +146,21 @@ Engins pyrotechniques de divertissement
 Section 1: Vente
 Vente
 
-Art. 611) 1Conformément à l'article 7 et à l'annexe 1, chiffre 1, de l'ordonnance
+Art. 612) 1Conformément à l'article 7 et à l'annexe 1, chiffre 1, de l'ordonnance
 sur les explosifs, les engins pyrotechniques de divertissement, en particulier
-8)
+9)
 
 Teneur selon A du 26 juin 2002 (FO 2002 N° 48)
 Teneur selon A du 26 juin 2002 (FO 2002 N° 48)
-10)
-Teneur selon A du 26 juin 2002 (FO 2002 N° 48) et A du 24 mai 2006 (FO 2006 N° 39)
 11)
+Teneur selon A du 26 juin 2002 (FO 2002 N° 48). Dans tout le texte, la désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+er
+31), avec effet au 1 août 2013.
+12)
 Teneur selon A du 26 juin 2002 (FO 2002 N° 48)
-9)
+10)
 
 2
 
@@ -186,7 +181,7 @@ de 3 mm.
 Vente à des
 mineurs
 
-Art. 812) 1Les engins des catégories III et IV ne peuvent être vendus à des
+Art. 813) 1Les engins des catégories III et IV ne peuvent être vendus à des
 personnes mineures.
 2
 
@@ -199,22 +194,16 @@ légalement acheter.
 Locaux de vente
 
 Art. 9 La vente des engins est interdite:
-2
-
-a) dans les magasins dont la surface de vente est supérieure à 600 m ;
+a) dans les magasins dont la surface de vente est supérieure à 600 m2;
 b) dans les magasins dont les locaux de vente se répartissent sur plusieurs
 étages et qui communiquent entre eux;
 c) dans les magasins dont les locaux sont situés en sous-sol;
 d) dans les centres commerciaux.
+
 Entreposage de la
 marchandise
 
-13)
-
-1
-
-Art. 9a
-L'entreposage des engins est autorisé, pour une période
+Art. 9a14) 1L'entreposage des engins est autorisé, pour une période
 n'excédant pas un mois, aux conditions suivantes:
 a) à l'intérieur:
 au maximum 300 kg, poids brut, dans un local F-90/T-30, à l'écart d'autres
@@ -238,8 +227,8 @@ Les engins doivent, dans la mesure du possible, être conservés dans leurs
 emballages d'expédition ou d'assortiment. Les emballages et les récipients
 renfermant des engins pyrotechniques seront aménagés et marqués de
 manière que soit exclue toute mise en danger des personnes et des biens.
-12)
 13)
+14)
 
 Teneur selon A du 26 juin 2002 (FO 2002 N° 48)
 Introduit par A du 26 juin 2002 (FO 2002 N° 48)
@@ -257,14 +246,14 @@ Les articles 89 et 90 de l'ordonnance sur les explosifs demeurent réservés.
 
 Vente à l'extérieur
 
-Art. 1014) 1En cas de vente sur des étalages installés à l'extérieur, les
+Art. 1015) 1En cas de vente sur des étalages installés à l'extérieur, les
 précautions suivantes doivent être adoptées:
 a) le poids des engins exposés à la vente ne peut excéder le besoin journalier
 prévisible mais au plus 300 kg poids brut;
 b) l'éventaire doit être protégé du rayonnement solaire. Les engins exposés
 doivent être protégés par une paroi de verre ou conditionnés dans des
-emballages du genre "blister". Toutes les mèches doivent être munies
-d'une protection;
+emballages du genre "blister". Toutes les mèches doivent être munies d'une
+protection;
 c) le point de vente doit être desservi par une personne compétente;
 d) la vente des engins est interdite aux entrées et sorties ainsi qu'aux
 passages qui peuvent servir de voie de secours. A ces endroits, des stands
@@ -282,11 +271,7 @@ Section 2: Manifestations et utilisation
 Manifestations
 publiques
 
-1
-
-er
-
-Art. 11 Lors de manifestations publiques, telles que la fête nationale du 1
+Art. 11 1Lors de manifestations publiques, telles que la fête nationale du 1er
 août, l'utilisation d'engins, destinée à créer un spectacle à l'intention du public,
 est soumise à une autorisation préalable de l'autorité communale compétente.
 2
@@ -302,39 +287,37 @@ contrat d'assurance en responsabilité civile et contre les accidents.
 Manifestations
 privées
 
-Art. 1215) L'article 11 du présent règlement est applicable à l'utilisation
+Art. 1216) L'article 11 du présent règlement est applicable à l'utilisation
 d'engins lors de manifestions privées, organisées à d'autres occasions que la
 fête nationale du 1er août ou la nuit du 31 décembre au 1er janvier.
 
 Fête nationale
 
-Art. 1316) Lors de la fête nationale du 1er août et durant la nuit du 31
-décembre au 1er janvier, l'utilisation d'engins autorisés par des particuliers
-n'est pas soumise à autorisation.
+Art. 1317) Lors de la fête nationale du 1er août et durant la nuit du 31
+décembre au 1er janvier, l'utilisation d'engins autorisés par des particuliers n'est
+pas soumise à autorisation.
 
 Utilisation
 
-14)
+Art. 14 1Lors de l'utilisation d'engins autorisés, chacun est tenu de prendre
+les mesures élémentaires en vue de prévenir tout risque d'incendie ou
+15)
 
 Teneur selon A du 26 juin 2002 (FO 2002 N° 48)
 Teneur selon A du 6 décembre 2000 (FO 2000 N° 95)
-16)
+17)
 Teneur selon A du 6 décembre 2000 (FO 2000 N° 95)
-15)
+16)
 
 4
 
 944.161
-1
-
-Art. 14 Lors de l'utilisation d'engins autorisés, chacun est tenu de prendre
-les mesures élémentaires en vue de prévenir tout risque d'incendie ou
 d'explosion, notamment en se conformant aux instructions accompagnant
 ceux-ci, ainsi que celles nécessaires à la sécurité des personnes et des biens.
 2
 
-Il est interdit d'utiliser des engins à l'intérieur ou depuis des bâtiments, près
-de ces derniers ou à proximité de matières combustibles.
+Il est interdit d'utiliser des engins à l'intérieur ou depuis des bâtiments, près de
+ces derniers ou à proximité de matières combustibles.
 
 CHAPITRE 3
 Surveillance, séquestre, confiscation et destruction
@@ -373,43 +356,43 @@ CHAPITRE 4
 Dispositions générales
 Délégation
 
-Art. 17 Le Conseil d'Etat peut déléguer aux communes, avec leur accord,
-tout ou partie des tâches incombant à la police cantonale, à condition qu'elles
+Art. 17 Le Conseil d'Etat peut déléguer aux communes, avec leur accord, tout
+ou partie des tâches incombant à la police cantonale, à condition qu'elles
 disposent d'un corps de police, doté de personnel formé et spécialisé en
 matière de substances explosibles.
 
 Emoluments
 
 Art. 18 Les émoluments dus lors de l'octroi des autorisations et lors des
-contrôles spéciaux sont fixés et perçus par l'autorité compétente, dans le
-cadre prévu par le droit fédéral.
+contrôles spéciaux sont fixés et perçus par l'autorité compétente, dans le cadre
+prévu par le droit fédéral.
 
 Recours
 
-Art. 1917) Les décisions du SCP sont susceptibles d'un recours au
-Département de l'économie, celles de la police cantonale et de l'autorité
-communale compétente au Département de la justice, de la sécurité et des
-finances et celles des départements au Tribunal cantonal, conformément à la
-loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 197918).
-17)
+Art. 1918) Les décisions du SCAV sont susceptibles d'un recours au
+Département du développement territorial et de l'environnement, celles de la
+police cantonale et de l'autorité communale compétente au Département de la
+justice, de la sécurité et de la culture et celles des départements au Tribunal
+cantonal, conformément à la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 197919).
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
-er
-N° 51) avec effet au 1 janvier 2011
+Autres dispositions
+applicables
 18)
+19)
+
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 RSN 152.130
 
 5
 
 944.161
-Autres dispositions Art. 20
-applicables
-
-Le présent règlement s'applique sans préjudice des autres
+Art. 20 Le présent règlement s'applique sans préjudice des autres
 dispositions de droit fédéral et cantonal, notamment en matière de commerce
 des toxiques, des armes et des munitions, de la police du feu et des
 constructions.
-
 Contraventions
 
 Art. 21 1Les infractions aux dispositions du présent arrêté sont punies des
@@ -424,9 +407,9 @@ CHAPITRE 4
 Dispositions finales
 Exécution
 
-Art. 2219) Le Département de la justice, de la sécurité et des finances, ainsi
-que le Département de l'économie sont chargés de l'application du présent
-règlement.
+Art. 22 Le Département de la justice, de la sécurité et de la culture, ainsi que
+le Département du développement territorial et de l'environnement sont
+chargés de l'application du présent règlement.
 
 Abrogation
 
@@ -439,9 +422,9 @@ et publication
 Art. 24
 1997.
 
-les
-
 1
+
+les
 
 substances
 
@@ -449,19 +432,15 @@ explosibles,
 
 du
 
-er
-
-Le présent règlement entre en vigueur avec effet au 1 décembre
+Le présent règlement entre en vigueur avec effet au 1er décembre
 
 2
 
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-19)
 20)
 
 6
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 RLN X 496
