@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/786"
 title: "Ordonnance du 26 octobre 2011 concernant la protection des données personnelles du personnel de la Confédération (OPDC)"
 short: "OPDC"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20130701-fr-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20130801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20130801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ personnelles du personnel de la Confédération
 172.220.111.4
 
 (OPDC)
-du 26 octobre 2011 (Etat le 1er juillet 2013)
+du 26 octobre 2011 (Etat le 1er août 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 27, al. 2, 27a, al. 6, 27c, al. 7, 27d, al. 6, et 28, al. 1quater,
@@ -507,9 +507,9 @@ Groupement Défense
 1 Le Département fédéral de la défense, de la protection de la population et des
 
 sports exploite son propre système d’information concernant les dossiers du personnel du Groupement Défense.
-2 Ce système est régi par les art. 34a à 34f de l’ordonnance du 16 décembre 2009 sur
+2 Ce système est régi par les art. 72g à 72gsexies de l’ordonnance du 16 décembre
+2009 sur les systèmes d’information de l’armée.9
 
-les systèmes d’information de l’armée9.
 Art. 31
 
 Données contenues dans BV PLUS
@@ -557,7 +557,8 @@ dossier un accès temporaire à leurs données dans E-Dossier BV.
 
 8
 
-RS 510.911
+Nouvelle teneur selon le ch. III de l’O du 26 juin 2013, en vigueur depuis le 1er août 2013
+(RO 2013 2209).
 
 Protection des données personnelles
 
