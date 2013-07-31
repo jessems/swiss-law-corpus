@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.100"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.100/versions/1803/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.100/versions/1849/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/316"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Zivilgesetzbuch und Partnerschaftsgesetz 
 
 (EG ZGB)
 
-Vom 27.03.1911 (Stand 01.01.2013)
+Vom 27.03.1911 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -185,30 +185,9 @@ beschliesst:
 
 <sup>1</sup> Die Organe der Stiftungen haben deren Vermögen mit Sorgfalt zu verwalten. Sie achten dabei auf Sicherheit, Risikoverteilung, Liquidität und angemessenen Ertrag.
 
-###### § 37 \*
+###### § 37 \* …
 
-<sup>1</sup> Der Regierungsrat bezeichnet die Aufsichtsbehörde über Stiftungen mit Sitz im Kanton, die nicht auf dem Gebiet der Personalvorsorge tätig sind.
-
-<sup>2</sup> Die Aufsichtsbehörden überprüfen insbesondere:
-
-- a) Jahresrechnung und Bilanz;
-- b) Kapitalanlagen;
-- c) die Leistungen an die Destinatäre;
-- d) die Besetzung der Stiftungsorgane;
-- e) Stiftungsurkunden und Reglemente;
-- f) die Liquidation.
-
-Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Ermessensüberschreitung gelten als Rechtsverletzung.
-
-<sup>3</sup> Die Aufsichtsbehörden treffen die zur Behebung festgestellter Mängel erforderlichen Massnahmen.
-
-<sup>4</sup> Der Regierungsrat erlässt über die Ausübung der Aufsicht eine Verordnung und legt im Rahmen der massgebenden Dekrete[^4] kostendeckende Gebühren fest.
-
-###### § 38 \*
-
-<sup>1</sup> Der Regierungsrat bezeichnet die Aufsichtsbehörde über Personalvorsorgeeinrichtungen, die von Bundesrechts wegen (Art. 61 Abs. 1 BVG[^5], Art. 89bis Abs. 6 ZGB) der kantonalen Aufsicht unterliegen.
-
-<sup>2</sup> Der Regierungsrat erlässt über die Ausübung der Aufsicht eine Verordnung und legt im Rahmen der massgebenden Dekrete[^6] kostendeckende Gebühren fest.
+###### § 38 \* …
 
 ###### § 39 \* …
 
@@ -296,7 +275,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 54
 
-<sup>1</sup> Die Inkassohilfe gemäss Art. 131 Abs. 1 und Art. 290 ZGB richtet sich nach den Bestimmungen des Sozialhilfe- und Präventionsgesetzes (SPG) vom 6. März 2001[^7]. \*
+<sup>1</sup> Die Inkassohilfe gemäss Art. 131 Abs. 1 und Art. 290 ZGB richtet sich nach den Bestimmungen des Sozialhilfe- und Präventionsgesetzes (SPG) vom 6. März 2001[^4]. \*
 
 <sup>2</sup> Soweit gerichtliche Verfahren eingeleitet werden müssen, fällt die Vertretung durch den Gemeinderat, eine von ihm bezeichnete Amtsstelle oder gemeinnützige private Institution nicht unter die den Rechtsanwältinnen und Rechtsanwälten vorbehaltene Tätigkeit. \*
 
@@ -314,13 +293,13 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 55e \*
 
-<sup>1</sup> Zuständige Behörde für die Einrichtungen der Heimpflege gemäss Art. 13 Abs. 1 lit. a der Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^8][^9] ist das vom Regierungsrat bezeichnete Departement.
+<sup>1</sup> Zuständige Behörde für die Einrichtungen der Heimpflege gemäss Art. 13 Abs. 1 lit. a der Verordnung über die Aufnahme von Pflegekindern (Pflegekinderverordnung, PAVO) vom 19. Oktober 1977[^5][^6] ist das vom Regierungsrat bezeichnete Departement.
 
 <sup>2</sup> Im Übrigen ist der Gemeinderat am Ort der Unterbringung die zuständige Behörde für die Bewilligung und die Aufsicht im Pflegekinderwesen (316 Abs. 1). \*
 
 ###### § 55f \*
 
-<sup>1</sup> Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über die internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007[^10] ist das Departement Volkswirtschaft und Inneres.
+<sup>1</sup> Zentrale Behörde gemäss Art. 2 Abs. 1 des Bundesgesetzes über die internationale Kindesentführung und die Haager Übereinkommen zum Schutz von Kindern und Erwachsenen (BG-KKE) vom 21. Dezember 2007[^7] ist das Departement Volkswirtschaft und Inneres.
 
 <sup>2</sup> Vollstreckungsbehörde gemäss Art. 12 Abs. 1 BG-KKE ist das Departement Volkswirtschaft und Inneres.
 
@@ -403,13 +382,13 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 - g) Entbindung von der Pflicht zur Ablage des Schlussberichts und der Schlussrechnung (425 Abs. 1 Satz 2),
 - h) Antragstellung auf Anordnung eines Erbschaftsinventars (553 Abs. 1),
 - i) Einleitung der Übertragung der bestehenden Massnahme an die Behörde des neuen Wohnsitzes (442 und 444),
-- k) Erhebung des Strafantrags (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuchs [StGB] vom 21. Dezember 1937[^11]).
+- k) Erhebung des Strafantrags (Art. 30 Abs. 2 des Schweizerischen Strafgesetzbuchs [StGB] vom 21. Dezember 1937[^8]).
 
 <sup>4</sup> Die Bezirksgerichtspräsidentin oder der Bezirksgerichtspräsident kann die Angelegenheiten gemäss § 60b Abs. 1–3 dem Kollegium zur Beurteilung überweisen, wenn es die rechtlichen oder tatbeständlichen Verhältnisse rechtfertigen.
 
 ###### § 60c \* Verfahrensart; Fristenstillstand
 
-<sup>1</sup> Auf alle im Kindes- und Erwachsenenschutzrecht zu entscheidenden Fälle ist das summarische Verfahren gemäss den Art. 248 ff. der Schweizerischen Zivilprozessordnung [Zivilprozessordnung, ZPO] vom 19. Dezember 2008[^12] anwendbar.
+<sup>1</sup> Auf alle im Kindes- und Erwachsenenschutzrecht zu entscheidenden Fälle ist das summarische Verfahren gemäss den Art. 248 ff. der Schweizerischen Zivilprozessordnung [Zivilprozessordnung, ZPO] vom 19. Dezember 2008[^9] anwendbar.
 
 <sup>2</sup> Der Fristenstillstand gemäss den Art. 145 f. ZPO gilt weder in erster noch in zweiter Instanz.
 
@@ -692,7 +671,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 <sup>2</sup> Bei widerrechtlichen Handlungen einer von einer Gemeinde oder einem Gemeindeverband angestellten oder beauftragten Person oder weiteren Stelle kann der Kanton auch dann Rückgriff auf das betroffene Gemeinwesen nehmen, wenn die Person oder weitere Stelle kein Verschulden trifft. Der Rückgriff des betroffenen Gemeinwesens auf die Person oder weitere Stelle richtet sich nach kantonalem Haftungsrecht.
 
-<sup>3</sup> Unter Vorbehalt von § 17 des Haftungsgesetzes (HG) vom 24. März 2009[^13] sind Rückgriffsansprüche beim Verwaltungsgericht geltend zu machen.
+<sup>3</sup> Unter Vorbehalt von § 17 des Haftungsgesetzes (HG) vom 24. März 2009[^10] sind Rückgriffsansprüche beim Verwaltungsgericht geltend zu machen.
 
 # 3. Ausführungsvorschriften zum Erbrecht
 
@@ -718,7 +697,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 73
 
-<sup>1</sup> Die Gemeinderäte haben dem Gerichtspräsidenten[^14] von denjenigen Erbschaftsfällen Kenntnis zu geben, in denen nach Gesetz von Amtes wegen Massnahmen getroffen werden müssen (553 Abs. 1 und 2, 554 Abs. 1–3, 555, 592).
+<sup>1</sup> Die Gemeinderäte haben dem Gerichtspräsidenten[^11] von denjenigen Erbschaftsfällen Kenntnis zu geben, in denen nach Gesetz von Amtes wegen Massnahmen getroffen werden müssen (553 Abs. 1 und 2, 554 Abs. 1–3, 555, 592).
 
 ###### § 74
 
@@ -730,7 +709,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 75
 
-<sup>1</sup> Die Aufnahme der erbrechtlichen Inventare lässt der Gerichtspräsident[^15] in allen Fällen (490, 552, 553, 581 und 595) durch den Gemeinderat des Wohnortes vornehmen.
+<sup>1</sup> Die Aufnahme der erbrechtlichen Inventare lässt der Gerichtspräsident[^12] in allen Fällen (490, 552, 553, 581 und 595) durch den Gemeinderat des Wohnortes vornehmen.
 
 ###### § 76
 
@@ -1048,7 +1027,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 149 \*
 
-<sup>1</sup> Zuständige Behörde zur Entgegennahme von Erklärungen gemäss Art. 8b des Schlusstitels zum Zivilgesetzbuch ist das Departement des Innern[^16].
+<sup>1</sup> Zuständige Behörde zur Entgegennahme von Erklärungen gemäss Art. 8b des Schlusstitels zum Zivilgesetzbuch ist das Departement des Innern[^13].
 
 ###### § 150 \* …
 
@@ -1096,7 +1075,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 <sup>1</sup> Die Grundbuchverwalter sind dem Staat verantwortlich für die Führung der Interimregister, die Durchführung der Bereinigung und die Anlegung des Grundbuches. Ihre Haftung ist dieselbe wie nachher für die Führung des Grundbuches (955 Abs. 2).
 
-<sup>2</sup> Das Rückgriffsrecht für Schadenfälle, die vor Inkrafttreten des Haftungsgesetzes (HG)[^17] vom 24. März 2009 eingetreten sind, richtet sich nach den §§ 12 ff. HG. \*
+<sup>2</sup> Das Rückgriffsrecht für Schadenfälle, die vor Inkrafttreten des Haftungsgesetzes (HG)[^14] vom 24. März 2009 eingetreten sind, richtet sich nach den §§ 12 ff. HG. \*
 
 ###### § 158
 
@@ -1130,7 +1109,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 161a \*
 
-<sup>1</sup> Das Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember 1984[^18] wird wie folgt geändert:
+<sup>1</sup> Das Zivilrechtspflegegesetz (Zivilprozessordnung, ZPO) vom 18. Dezember 1984[^15] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1160,7 +1139,7 @@ Sie beschränken sich dabei auf eine Rechtskontrolle; Ermessensmissbrauch und Er
 
 ###### § 165a \*
 
-<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Obligationenrecht vom 27. Dezember 1911[^19] wird wie folgt geändert:
+<sup>1</sup> Das Einführungsgesetz zum Schweizerischen Obligationenrecht vom 27. Dezember 1911[^16] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -1626,6 +1605,8 @@ Bd. 1 S. 603
 | 06.12.2011 | 01.01.2013 | § 74 Abs. 1 | geändert | 2012/6-03 |
 | 06.12.2011 | 01.01.2013 | § 74 Abs. 3 | geändert | 2012/6-03 |
 | 06.12.2011 | 01.01.2013 | § 160b | eingefügt | 2012/6-03 |
+| 15.01.2013 | 01.08.2013 | § 37 | aufgehoben | 2013/4-01 |
+| 15.01.2013 | 01.08.2013 | § 38 | aufgehoben | 2013/4-01 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -1687,7 +1668,9 @@ Bd. 1 S. 603
 | § 35 Abs. 2 | 23.03.2010 | 01.01.2011 | geändert | 2010/5-07 |
 | § 36 | 18.09.1984 | 01.05.1985 | totalrevidiert | Bd. 11 S. 479 |
 | § 37 | 02.07.2002 | 01.01.2003 | totalrevidiert | 2002 S. 386 |
+| § 37 | 15.01.2013 | 01.08.2013 | aufgehoben | 2013/4-01 |
 | § 38 | 02.07.2002 | 01.01.2003 | totalrevidiert | 2002 S. 386 |
+| § 38 | 15.01.2013 | 01.08.2013 | aufgehoben | 2013/4-01 |
 | § 39 | 25.02.2003 | 01.09.2003 | totalrevidiert | 2003 S. 165 |
 | § 39 | 23.03.2010 | 01.01.2011 | aufgehoben | 2010/5-07 |
 | Titel 2. | 20.03.2007 | 01.01.2008 | geändert | 2007 S. 319 |
@@ -2042,19 +2025,16 @@ Bd. 1 S. 603
 [^1]: SR 210. Die eingeklammerten Ziffern sind Artikel des Schweizerischen Zivilgesetzbuches, wenn keine andere Bezeichnung dabei enthalten ist.
 [^2]: SAR 531.200
 [^3]: SAR 171.100
-[^4]: Dekret über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 (SAR 661.710) und Dekret über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 (SAR 661.110).
-[^5]: Bundesgesetz über die berufliche Alters-, Hinterlassenen- und Invalidenvorsorge vom 25. Juni 1982 (SR 831.40)
-[^6]: Dekret über Gebühren für Amtshandlungen der Gemeinden (Gemeindegebührendekret, GGebD) vom 28. Oktober 1975 (SAR 661.710) und Dekret über die durch den Staat zu beziehenden Gebühren vom 23. November 1977 (SAR 661.110).
-[^7]: SAR 851.200
-[^8]: SR 211.222.338
-[^9]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
-[^10]: SR 211.222.32
-[^11]: SR 311.0
-[^12]: SR 272.0
-[^13]: SAR 150.200
-[^14]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-[^15]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
-[^16]: Heute: Departement Volkswirtschaft und Inneres
-[^17]: SAR 150.200
-[^18]: AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378 (SAR 221.100)
-[^19]: AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387 (SAR 210.200)
+[^4]: SAR 851.200
+[^5]: SR 211.222.338
+[^6]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
+[^7]: SR 211.222.32
+[^8]: SR 311.0
+[^9]: SR 272.0
+[^10]: SAR 150.200
+[^11]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
+[^12]: Begriff gemäss § 445 des Zivilrechtspflegegesetzes (Zivilprozessordnung, ZPO) vom 18. Dezember 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 12 S. 390).
+[^13]: Heute: Departement Volkswirtschaft und Inneres
+[^14]: SAR 150.200
+[^15]: AGS Bd. 12 S. 293, 503; Bd. 14 S. 371; 1997 S. 95, 357; 1999 S. 355; 2002 S. 378 (SAR 221.100)
+[^16]: AGS Bd. 1 S. 662; Bd. 6 S. 276, 353; Bd. 10 S. 107; Bd. 12 S. 393; 2002 S. 387 (SAR 210.200)
