@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.106"
 title: "Directive aux organes de révision des institutions subventionnées par le Service des institutions pour adultes et mineurs"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/63801/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63803/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12184"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ par le Service des institutions pour adultes et mineurs
 
 Etat au
 er
-1 janvier 2012
+1 août 2013
 
 La conseillère d'Etat, cheffe du Département de la santé et des affaires
 sociales,
@@ -83,15 +83,15 @@ RSN 601.80
 832.106
 Légalité
 
-Art. 4
+Art. 48)
 
 1
 
 L'organe de révision s'assure du respect:
 
 a) des lois en vigueur et de leurs dispositions d'exécution, ainsi que de toutes
-les directives émises par le département de la santé et des affaires sociales
-(ci-après: DSAS) ou le SIAM;
+les directives émises par le Département de la justice, de la sécurité et de la
+culture (ci-après: le département) ou le SIAM;
 b) des statuts et des décisions prises par les organes compétents de
 l'institution, conformément à sa forme juridique.
 2
@@ -136,9 +136,9 @@ en vigueur, la correspondance des salaires versés avec ceux portés en
 comptes, et en examinant les dossiers individuels;
 c) dans les comptes de revenus, en examinant notamment les bases de
 facturation, l'intégralité et le respect des tarifs facturés aux répondants du
-canton et hors canton, selon les directives du DSAS, les circulaires et les
-décisions du SIAM, ainsi que le rendement adéquat du patrimoine et de la
-trésorerie.
+canton et hors canton, selon les directives du département, les circulaires et
+les décisions du SIAM, ainsi que le rendement adéquat du patrimoine et de
+la trésorerie.
 c) autres contrôles Art. 8
 
 L'organe de révision:
@@ -148,12 +148,19 @@ a) examine le fonctionnement du système de contrôle interne de l'institution
 b) s'assure des compétences en matière de décisions financières et
 administratives, et de l'introduction de la signature collective auprès de tous
 les établissements financiers;
+8)
+
+2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+
+832.106
 c) examine l'informatique de gestion;
 d) vérifie la correspondance de la dotation en personnel au budget et dans les
 comptes;
-2
-
-832.106
 e) analyse la justification des écarts par rapport au budget;
 f) vérifie que les placements de ressortissants de cantons tiers fassent l'objet
 d'une garantie financière en bonne et due forme avalisée par le canton de
@@ -214,7 +221,7 @@ Abrogation
 
 Art. 13 La présente directive abroge et remplace la directive aux organes de
 contrôle des institutions dépendantes du service des établissements
-spécialisés, du 10 janvier 20118).
+spécialisés, du 10 janvier 20119).
 
 Entrée en vigueur
 
@@ -225,7 +232,7 @@ s'applique dès la révision des comptes 2011.
 Elle sera publiée dans la Feuille officielle et insérée au Recueil de la
 législation neuchâteloise.
 
-8)
+9)
 
 4
 
