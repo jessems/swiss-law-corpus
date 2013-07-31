@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "141.112"
 title: "Verordnung über die politischen Rechte"
 lang: "fr"
-version: "2010-11-01"
-source: "https://www.lexfind.ch/tolv/128905/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/128917/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22962"
 format: "pdf"
 ---
@@ -327,13 +327,14 @@ Traitement des bulletins transmis par correspondance [Teneur du 17. 4. 1991]
 
 carte porte la signature de l'électeur ou de l'électrice. [Teneur du 12. 10. 1994]
 
-3 Les cartes de légitimation valables sont jointes aux autres cartes rentrées. L’enveloppe-réponse ou
+3 Les cartes de légitimation valables sont jointes aux autres cartes rentrées. L'enveloppe-réponse ou
 
-l’enveloppe de vote est remise à un autre membre du bureau. Celui-ci l’ouvre, fait timbrer les bulletins de
-vote ou les bulletins électoraux qu’elle contient et les dépose dans l’urne. [Teneur du 15. 9. 2004]
-4 Les bulletins déposés par correspondance peuvent être traités conformément aux 2e et 3e alinéas à
+l'enveloppe de vote est remise à un autre membre du bureau. Celui-ci l'ouvre, fait timbrer les bulletins de
+vote ou les bulletins électoraux qu'elle contient et les dépose dans l'urne. [Teneur du 15. 9. 2004]
+4 Les bulletins déposés par correspondance peuvent être traités conformément aux alinéas 2 et 3 à partir
 
-partir du premier jour du scrutin. [Introduit le 16. 12. 1992]
+du premier jour du scrutin. En cas de circonstances particulières, le Conseil-exécutif peut fixer des règles
+spéciales concernant le traitement des bulletins déposés par correspondance. [Teneur du 3. 7. 2013]
 5 Les communes de plus de 1000 électeurs peuvent recourir, en lieu et place de l'apposition du timbre
 
 officiel, à un procédé de marquage automatique équivalent. [Teneur du 14. 9. 2005]
@@ -387,6 +388,7 @@ Généralités
 
 dans un local approprié de la circonscription; il procède au dépouillement aussi rapidement que possible et
 sans interruption.
+
 3 Le dépouillement se déroule en public. Cependant les spectateurs ne peuvent pas y participer ni
 
 perturber en aucune façon le travail.
@@ -737,3 +739,6 @@ Communication
 En raison d'une erreur dans le document fourni à l'imprimerie par la Chancellerie d'Etat, l'article 52 fait
 défaut dans la modification du 14 octobre 2009 de l'ordonnance sur les droits politiques publiée dans le
 ROB 09–115. (ROB 10–116)
+3.7.2013 O
+ROB 13–59; en vigueur dès le 1. 8. 2013
+La Chancellerie fédérale a approuvé cette modification d'ordonnance le 23 juillet 2013 [ROB 13–63]
