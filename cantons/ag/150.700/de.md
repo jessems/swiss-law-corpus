@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "150.700"
 title: "Gesetz über die Information der Öffentlichkeit, den Datenschutz und das Archivwesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/5052/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/5053/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1371"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über die Information der Öffentlichkeit, den Datenschutz
 und das Archivwesen (IDAG)
-Vom 24. Oktober 2006 (Stand 1. Januar 2013)
+Vom 24. Oktober 2006 (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 72 Abs. 3 und 78 Abs. 1 der Kantonsverfassung,
@@ -101,9 +101,6 @@ Aufbewahren, Verwenden, Umarbeiten, Bekanntgeben oder Vernichten von
 Personendaten,
 h)
 Bekanntgeben: Das Zugänglichmachen von Personendaten, wie das Einsichtgewähren, Weitergeben oder Veröffentlichen,
-i)
-Datensammlung: Jeder Bestand von Personendaten, der so aufgebaut ist, dass
-die Daten nach der betroffenen Person erschliessbar sind,
 1
 
 1)
@@ -113,10 +110,13 @@ die Daten nach der betroffenen Person erschliessbar sind,
 SR 235.1
 
 150.700
+i)
 k)
 
 l)
 
+Datensammlung: Jeder Bestand von Personendaten, der so aufgebaut ist, dass
+die Daten nach der betroffenen Person erschliessbar sind,
 Besonders schützenswerte Personendaten: Daten, bei denen aufgrund ihrer
 Bedeutung, des Zusammenhangs, Zwecks oder der Art der Bearbeitung, der
 Datenkategorie oder anderer Umstände eine besondere Gefahr einer Persönlichkeitsverletzung besteht,
@@ -573,27 +573,13 @@ Rechenschaft über ihre Tätigkeit ab und berichtet über wichtige Feststellunge
 Die beauftragte Person für Öffentlichkeit und Datenschutz sowie allfällige von ihr
 zur Aufgabenerfüllung beigezogene Dritte unterliegen für Tatsachen, von denen sie
 anlässlich ihrer Tätigkeit Kenntnis erhalten, dem Amtsgeheimnis.
+§ 34 *
+
+…
 
 11
 
 150.700
-§ 34
-Haushaltsführung
-1
-Die Steuerung und Haushaltsführung der beauftragten Person für Öffentlichkeit
-und Datenschutz richtet sich nach den Vorschriften des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005 1).
-2
-Die beauftragte Person für Öffentlichkeit und Datenschutz erstellt für die in diesem
-Gesetz festgelegten Aufgaben den Aufgaben- und Finanzplan, den Entwurf des
-Budgets und den Jahresbericht.
-3
-Die beauftragte Person für Öffentlichkeit und Datenschutz übermittelt dem Regierungsrat ihren Aufgaben- und Finanzplan, den Entwurf ihres Budgets und ihren
-Jahresbericht.
-4
-Der Regierungsrat leitet diese unverändert dem Grossen Rat weiter; er kann Bemerkungen und abweichende Anträge formulieren.
-5
-Im Aufgabenbereich der beauftragten Person darf die Wirkungssteuerung beziehungsweise die Leistungssteuerung die Unabhängigkeit nicht beeinträchtigen.
-
 4.2. Verfahren
 § 35
 Gesuch
@@ -616,18 +602,13 @@ Schlichtung erzielt, gibt die beauftragte Person für Öffentlichkeit und Datens
 eine schriftliche Empfehlung ab.
 1
 
-1)
-
-12
-
-SAR 612.100
-
-150.700
 § 38
 Verfügung
-1
 Entspricht die Behörde dem Gesuch nicht vollumfänglich, verlangt es die Gesuchstellerin oder der Gesuchsteller oder werden Dritte mit schutzwürdigen Interessen
 beschwert, erlässt sie eine begründete Verfügung mit Rechtsmittelbelehrung.
+
+1
+
 § 39
 Verfahrensgrundsatz; Rechtsschutz
 1
@@ -640,8 +621,17 @@ kann Beschwerde beim Verwaltungsgericht erhoben werden.
 Gesuche an das Obergericht und Beschwerden gegen Entscheide der unteren richterlichen Behörden werden durch die Justizleitung beurteilt. *
 4
 Werden in der Beschwerde weitere Rechtsverletzungen geltend gemacht, entscheidet das in der Hauptsache zuständige Gericht.
+1)
+
+12
+
+Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
+vom 4. Dezember 2007, SAR 271.200
+
+150.700
 § 40
 Kosten und Gebühren
+1
 Für Auskunft, Akteneinsicht und Datensperrung werden grundsätzlich keine Gebühren erhoben.
 2
 Eine angemessene Gebühr kann erhoben werden bei
@@ -651,30 +641,14 @@ b)
 der Erstellung von Kopien für Gesuchstellende.
 3
 Die Höhe der Gebühr richtet sich nach dem Dekret über die durch den Staat zu
-beziehenden Gebühren vom 23. November 1977 2); der Regierungsrat regelt die
+beziehenden Gebühren vom 23. November 1977 1); der Regierungsrat regelt die
 Einzelheiten durch Verordnung. Die Gemeinden regeln Gebührenpflicht und -höhe
 selbst.
 4
 Im Schlichtungsverfahren vor der beauftragten Person für Öffentlichkeit und Datenschutz werden keine Verfahrenskosten erhoben und keine Parteikosten ersetzt.
 5
-Im Übrigen gelten die Kostenbestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli
-1968 3). *
-1
+Im Übrigen gelten die Kostenbestimmungen des Gesetzes über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 9. Juli 1968 2). *
 
-1)
-
-2)
-3)
-
-Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtfpflegegesetz, VRPG)
-vom 4. Dezember 2007, SAR 271.200
-SAR 661.110
-Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
-vom 4. Dezember 2007, SAR 271.200
-
-13
-
-150.700
 4.3. Strafbestimmungen
 § 41
 Verwaltungsstrafe
@@ -689,12 +663,25 @@ Höchstbetrag nicht gebunden.
 Strafbar ist die vorsätzliche oder fahrlässige Widerhandlung.
 4
 Im Übrigen gelten die Bestimmungen des Schweizerischen Strafgesetzbuches vom
-21. Dezember 1937 1).
+21. Dezember 1937 3).
 § 42
 Strafverfahren
 1
 Verfolgung und Beurteilung der Widerhandlungen richten sich nach den Vorschriften des Strafprozessrechts. *
 
+1)
+2)
+
+3)
+
+SAR 661.110
+Heute: Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG)
+vom 4. Dezember 2007, SAR 271.200
+SR 311.0
+
+13
+
+150.700
 5. Archivwesen
 § 43
 Grundsatz
@@ -713,13 +700,6 @@ Das Staatsarchiv sorgt für die fachgerechte Aufbewahrung, Erschliessung und
 Vermittlung der Dokumente. Es berät die öffentlichen Organe in Archivfragen. Kantonale Archive stehen unter Aufsicht des Staatsarchivs.
 1
 
-1)
-
-14
-
-SR 311.0
-
-150.700
 § 45
 
 Anbietepflicht
@@ -748,7 +728,12 @@ Benutzungsrecht; Schutzfristen
 Die im Staatsarchiv aufbewahrten Dokumente sind nach Ablauf einer Schutzfrist
 von 30 Jahren seit ihrer Erstellung der Öffentlichkeit zugänglich zu machen, soweit
 sie nicht bereits vor ihrer Archivierung öffentlich zugänglich waren.
+
+14
+
+150.700
 2
+
 Dokumente, die besonders schützenswerte Personendaten oder Persönlichkeitsprofile enthalten, dürfen erst 10 Jahre nach dem Tod der Betroffenen öffentlich zugänglich gemacht werden. Ist das Todesdatum nicht bekannt, endet die
 Schutzfrist 100 Jahre nach der Geburt; ist auch dieses Datum nicht bekannt, 80 Jahre
 nach Abschluss der Unterlagen.
@@ -768,11 +753,7 @@ Das Staatsarchiv kann, auf begründetes Gesuch hin, vor Ablauf der Schutzfristen
 die Einsichtnahme in Dokumente bewilligen, wenn überwiegende öffentliche oder
 private Interessen vorliegen. Das öffentliche Organ, das die Unterlage abgeliefert
 hatte, ist vorher anzuhören.
-15
-
-150.700
 2
-
 In Fällen gemäss § 46 Abs. 2 sind die Bestimmungen über den Datenschutz gemäss den §§ 8 ff. zu beachten.
 3
 Zu Forschungs- und statistischen Zwecken kann das Staatsarchiv die Einsichtnahme unter Beachtung von § 19 vor Ablauf der Schutzfristen bewilligen.
@@ -785,8 +766,14 @@ Dieses Gesetz ist nach unbenütztem Ablauf der Referendumsfrist beziehungsweise
 nach Annahme durch das Volk in der Gesetzessammlung zu publizieren. Es wird
 nach Annahme der Verfassungsänderung vom 24. Oktober 2006 durch das Volk
 vom Regierungsrat in Kraft gesetzt.
+
+15
+
+150.700
+
 § 50
 Übergangsfristen
+1
 Zur Anpassung oder zum Erlass gesetzlicher Grundlagen für die Bearbeitung von
 besonders schützenswerten Personendaten gilt eine Übergangsfrist von fünf Jahren
 seit Inkrafttreten dieses Gesetzes.
@@ -796,7 +783,6 @@ Anlagen muss innert drei Jahren nach Inkrafttreten dieses Gesetzes eingeholt wer
 3
 Register von Personendatensammlungen, welche den Anforderungen gemäss § 22
 nicht entsprechen, sind innert drei Jahren nach Inkrafttreten dieses Gesetzes anzupassen.
-1
 
 Aarau, 24. Oktober 2006
 
@@ -826,6 +812,7 @@ Beschluss
 06.12.2011
 06.12.2011
 06.12.2011
+05.06.2012
 
 Inkrafttreten
 01.01.2011
@@ -835,6 +822,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2013
 
 Element
 § 40 Abs. 5
@@ -844,6 +832,7 @@ Element
 § 2 Abs. 2
 § 2 Abs. 2bis
 § 39 Abs. 3
+§ 34
 
 Änderung
 geändert
@@ -853,6 +842,7 @@ geändert
 geändert
 eingefügt
 geändert
+aufgehoben
 
 AGS Fundstelle
 AGS 2010/5-3
@@ -862,6 +852,7 @@ AGS 2010/5-3
 AGS 2012/5-2
 AGS 2012/5-2
 AGS 2012/5-2
+AGS 2013/1-9
 
 17
 
@@ -871,6 +862,7 @@ AGS 2012/5-2
 Element
 § 2 Abs. 2
 § 2 Abs. 2bis
+§ 34
 § 39 Abs. 3
 § 40 Abs. 5
 § 42 Abs. 1
@@ -882,6 +874,7 @@ Element
 Beschluss
 06.12.2011
 06.12.2011
+05.06.2012
 06.12.2011
 16.03.2010
 16.03.2010
@@ -891,6 +884,7 @@ Beschluss
 Inkrafttreten
 01.01.2013
 01.01.2013
+01.08.2013
 01.01.2013
 01.01.2011
 01.01.2011
@@ -900,6 +894,7 @@ Inkrafttreten
 Änderung
 geändert
 eingefügt
+aufgehoben
 geändert
 geändert
 geändert
@@ -909,6 +904,7 @@ geändert
 AGS Fundstelle
 AGS 2012/5-2
 AGS 2012/5-2
+AGS 2013/1-9
 AGS 2012/5-2
 AGS 2010/5-3
 AGS 2010/5-3
