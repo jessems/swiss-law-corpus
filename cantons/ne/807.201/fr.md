@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "807.201"
 title: "Règlement sur les vaccinations et les revaccinations"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56239/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56241/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10587"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 sur les vaccinations et les revaccinations
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les vaccinations, du 28 février 19611);
@@ -108,10 +109,6 @@ Art. 1715)
 Art. 1816) 1En cas de danger d'épidémie susceptible d'être combattu par un
 vaccin approprié et éprouvé, le Conseil d'Etat peut, sur préavis de la
 commission de santé et par arrêté, en ordonner la vaccination obligatoire.
-2
-
-Les vaccins sont fournis gratuitement aux médecins vaccinateurs.
-
 6)
 
 Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
@@ -133,32 +130,36 @@ Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
 15)
 Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
 16)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 7)
 
 2
 
 807.201
+2
+
+Les vaccins sont fournis gratuitement aux médecins vaccinateurs.
+
 3
 
 Les honoraires des médecins vaccinateurs et leur paiement sont fixés par des
-"Instructions" données par le Département de la santé et des affaires sociales.
+"Instructions" données par le Département des finances et de la santé (ciaprès: le département).
 Art. 1917)
 Art. 20 Les infractions aux dispositions du présent règlement sont passibles
 des peines prévues à l'article 31 du code pénal neuchâtelois18).
 Art. 21 Le règlement sur les vaccinations et revaccinations antivarioliques et
 antidiphtériques, du 26 mars 1957, est abrogé.
-Art. 2219) Le Département de la santé et des affaires sociales est chargé de
-veiller à l'exécution du présent règlement qui entre immédiatement en vigueur,
-sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Art. 22 Le département est chargé de veiller à l'exécution du présent
+règlement qui entre immédiatement en vigueur, sera publié dans la Feuille
+officielle et inséré au Recueil de la législation neuchâteloise.
 
 17)
+18)
 
 Abrogé par A du 24 mai 2006 (FO 2006 N° 39)
 RSN 312.0
-19)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-18)
 
 3
