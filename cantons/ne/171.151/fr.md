@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "171.151"
 title: "Directives aux organes de révision des comptes communaux"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60993/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/225922/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11540"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Directives
 aux organes de révision des comptes communaux
 
 Etat au
-24 mai 2006
+1er août 2013
 
 Le Département des finances et des affaires sociales de la République et
 Canton de Neuchâtel,
@@ -64,14 +64,10 @@ modernes de révision:
 a) de l'exactitude de la comptabilité, de la concordance des écritures avec les
 pièces justificatives et de l'authenticité de ces dernières;
 FO 1995 No 88
-1)
-RS 220
-2)
-RS 221.302
-3)
-RSN 171.1
-4)
-RSN 171.15
+1) RS 220
+2) RS 221.302
+3) RSN 171.1
+4) RSN 171.15
 
 1
 
@@ -196,22 +192,24 @@ b) de manière condensée, la liste des vérifications et sondages effectués
 (références alphabétiques des contribuables ou abonnés, par exemple);
 c) les faiblesses constatées et les recommandations susceptibles d'y
 remédier;
-d) les commentaires relatifs aux variations significatives entre l'exercice
-contrôlé et l'exercice précédent, constatées sur les rubriques importantes
-du compte de fonctionnement, du compte des investissements et du bilan;
+
 5)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 3
 
 171.151
+d) les commentaires relatifs aux variations significatives entre l'exercice
+contrôlé et l'exercice précédent, constatées sur les rubriques importantes
+du compte de fonctionnement, du compte des investissements et du bilan;
 e) les conclusions.
 2
 
 Le rapport est adressé au Conseil communal ou au comité du syndicat
-intercommunal ainsi qu'au Département de la justice, de la sécurité et des
-finances.
+intercommunal ainsi qu'au Département des finances et de la santé.
 Entrée en vigueur
 
 Art. 10 1Les présentes directives entreront en vigueur dès la période
