@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.125.61"
 title: "Arrêté approuvant l'avenant N° 2 à la convention conclue entre la section neuchâteloise de l'Association des infirmières et infirmiers diplômés et la Fédération cantonale neuchâteloise des sociétés de secours mutuels"
 lang: "fr"
-version: "1992-02-12"
-source: "https://www.lexfind.ch/tolv/57971/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57972/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10970"
 format: "pdf"
 ---
@@ -20,6 +20,10 @@ conclue entre la section neuchâteloise de l'Association
 des infirmières et infirmiers diplômés et
 la Fédération cantonale neuchâteloise
 des sociétés de secours mutuels
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu al loi fédérale sur l'assurance-maladie (LAMA), du 13 juin 19111);
@@ -40,8 +44,8 @@ compensation (CCNC), la Fédération neuchâteloise des caisses-maladie
 (FNCM) et la Société neuchâteloise de médecine (SNM), déterminant la prise
 en charge financière par les caisses–maladie de l'aide et des soins
 ambulatoires et à domicile, donnés à leurs assurés par le personnel des
-services d'aide et de soins à domicile et par les infirmières indépendantes
-dans le canton de Neuchâtel, du 1er juillet 1991;
+services d'aide et de soins à domicile et par les infirmières indépendantes dans
+le canton de Neuchâtel, du 1er juillet 1991;
 considérant dès lors que la convention conclue le 14 décembre 1984 entre
 l'ASI et la FNCM ne s'appliquant plus qu'aux prestation des infirmières et
 infirmiers diplômés travaillant dans les secteurs simples des homes
@@ -53,6 +57,8 @@ vu le préavis du service de la santé publique;
 sur la proposition du conseiller d'Etat, chef du département de l'Intérieur,
 arrête:
 
+Article premier L'Avenant No 2 modifiant la convention, du 14 décembre
+1984, conclue entre l'Association suisse des infirmières et infirmiers diplômés
 RLN XVI 259
 1)
 RS 832.10
@@ -64,8 +70,6 @@ RLN XVI 23; actuellement A du 27 janvier 1999 (RSN 821.129)
 1
 
 821.125.61
-Article premier L'Avenant No 2 modifiant la convention, du 14 décembre
-1984, conclue entre l'Association suisse des infirmières et infirmiers diplômés
 (ASI) et la Fédération neuchâteloise des caisses-maladie (FNCM), et
 abrogeant les annexes ainsi que l'Avenant No 1 à ladite convention, est
 approuvé.
@@ -73,14 +77,19 @@ Art. 2 Le présent arrêté abroge:
 – celui du 19 juin 19894), approuvant les tarifs des soins infirmiers;
 – l'article 2 de l'arrêté du 4 février 19855), approuvant l'Avenant No 1 à la
 convention du 14 décembre 1984, conclue entre l'ASI et la FCNM.
-Art. 3 Le département de l'Intérieur est chargé de l'application du présent
-arrêté qui sera publié dans la Feuille officielle et inséré au Recueil de la
-législation neuchâteloise.
+Art. 36) Le Département des finances et de la santé est chargé de
+l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
+au Recueil de la législation neuchâteloise.
 
 4)
 5)
+6)
 
 2
 
 RLN XIV 259
 RSN 821.125.60
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
