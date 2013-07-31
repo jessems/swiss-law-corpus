@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.332"
 title: "Verordnung über die Fachmittelschule"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/1325/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/423.332/versions/1842/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1496"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Fachmittelschule
 
 (V FMS)
 
-Vom 19.05.2010 (Stand 01.01.2012)
+Vom 19.05.2010 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -158,7 +158,7 @@ beschliesst:
 
 - a) ein Mitglied des Erziehungsrats, welches den Vorsitz innehat,
 - b) sechs Vertreterinnen beziehungsweise Vertreter der Höheren Fachschulen und von Fachhochschulen,
-- c) je das Mitglied der Schulleitungen der Neuen Kantonsschule Aarau und der Kantonsschule Wettingen, welches für die administrative Geschäftsführung der Fachmittelschule zuständig ist, mit beratender Stimme.
+- c) \* je ein Mitglied der Schulleitungen der Neuen Kantonsschule Aarau und der Kantonsschulen Wettingen und Wohlen, welches für die administrative Geschäftsführung der Fachmittelschule zuständig ist, mit beratender Stimme.
 
 <sup>2</sup> Die Prüfungskommission ist insbesondere zuständig für
 
@@ -254,19 +254,21 @@ beschliesst:
 
 ###### § 28 Fachmaturitätsarbeit
 
-<sup>1</sup> Bezüglich Ziel, Thema, Dauer, Umfang, Betreuung, Bewertung, mündliche Präsentation, Nachholtermin und unredliche Handlungen gelten die jeweils aktuellen Richtlinien für die Umsetzung der Fachmaturität im Berufsfeld Pädagogik der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK).
+<sup>1</sup> Die Schülerinnen und Schüler müssen während des Lehrgangs alleine oder in einer Gruppe eine grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit erstellen und mündlich präsentieren. \*
+
+<sup>2</sup> Bezüglich Ziel und Bewertung gelten die jeweils aktuellen Richtlinien über die zusätzlichen Leistungen für die Fachmaturität im Berufsfeld Pädagogik des Vorstands der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK). \*
 
 ###### § 29 Prüfungsziel, Inhalte und Anforderungen
 
 <sup>1</sup> Die Schülerinnen und Schüler haben sich durch die Fachmaturitätsprüfung Pädagogik über die von der Schule vermittelten Kenntnisse und von den Pädagogischen Hochschulen geforderte allgemeine Bildung und Reife sowie geforderten Fähigkeiten für die Studiengänge Vorschul- und Unterstufe sowie Primarstufe auszuweisen.
 
-<sup>2</sup> Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
+<sup>2</sup> … \*
 
 <sup>3</sup> Inhalte und Anforderungen in den einzelnen Prüfungsfächern entsprechen den Lehrplanzielen.
 
 ###### § 30 Fremdsprachen
 
-<sup>1</sup> Wer im Fach Französisch oder Englisch ein international anerkanntes Sprachzertifikat auf mindestens Niveau B2 erfolgreich abgeschlossen hat, wird auf Gesuch hin von der Schulleitung vom Unterricht und von der Fachmaturitätsprüfung dispensiert.
+<sup>1</sup> Wer im Fach Französisch oder Englisch ein international anerkanntes Sprachzertifikat auf mindestens Niveau B2 GER[^2] erfolgreich abgeschlossen hat, wird auf Gesuch hin von der Schulleitung vom Unterricht und von der Fachmaturitätsprüfung dispensiert. \*
 
 <sup>2</sup> Anstelle der Prüfungsnoten werden in den Fremdsprachen die Ergebnisse der internationalen Prüfungen gemäss der jeweils aktuellen Evaluationstabelle der Aide-mémoire IV der Eidgenössischen Berufsmaturitätskommission berücksichtigt.
 
@@ -277,14 +279,24 @@ beschliesst:
 - a) Deutsch,
 - b) Französisch oder Englisch,
 - c) Mathematik,
-- d) Biologie,
-- e) Chemie oder Physik,
-- f) Geschichte,
-- g) Geografie.
+- d) \* Naturwissenschaften, bestehend aus Biologie, Chemie und Physik,
+- e) \* Geistes- und Sozialwissenschaften, bestehend aus Geschichte und Geografie.
+- f) \* …
+- g) \* …
 
-<sup>2</sup> Die Prüfungsfächer Deutsch und Französisch oder Englisch werden schriftlich und mündlich geprüft. Die übrigen Prüfungsfächer werden mündlich geprüft.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die schriftlichen Prüfungen dauern drei Stunden. Die übrigen Prüfungen dauern 15 Minuten
+<sup>3</sup> … \*
+
+###### § 31a \* Art und Dauer der Prüfungen
+
+<sup>1</sup> Die Fächer Deutsch, Französisch oder Englisch sowie Mathematik werden folgendermassen geprüft:
+
+- a) Deutsch schriftlich 180 Minuten und mündlich 15 Minuten,
+- b) Französisch oder Englisch schriftlich 120 Minuten und mündlich 15 Minuten,
+- c) Mathematik schriftlich 120 Minuten und mündlich 15 Minuten.
+
+<sup>2</sup> Die Fächer Biologie, Chemie, Physik, Geschichte und Geografie werden je 15 Minuten mündlich geprüft.
 
 ###### § 32 Notengebung
 
@@ -300,9 +312,9 @@ beschliesst:
 
 ###### § 34 Fachmaturitätsnoten
 
-<sup>1</sup> Die Fachmaturitätsnote in den Fächern Deutsch, Französisch oder Englisch entspricht dem gerundeten arithmetischen Mittel der jeweiligen schriftlichen und mündlichen Prüfungsnoten. Im Fach Mathematik entspricht die Fachmaturitätsnote der schriftlichen Prüfungsnote.
+<sup>1</sup> Die Fachmaturitätsnote in den Fächern Deutsch, Französisch oder Englisch sowie Mathematik entspricht dem gerundeten arithmetischen Mittel der jeweiligen schriftlichen und mündlichen Prüfungsnoten. \*
 
-<sup>2</sup> Die Fachmaturitätsnote im Fach Naturwissenschaften entspricht dem gerundeten arithmetischen Mittel der Prüfungsnoten in den Fächern Biologie und Chemie oder Physik.
+<sup>2</sup> Die Fachmaturitätsnote im Fach Naturwissenschaften entspricht dem gerundeten arithmetischen Mittel der Prüfungsnoten in den Fächern Biologie, Chemie und Physik. \*
 
 <sup>3</sup> Die Fachmaturitätsnote im Fach Geistes- und Sozialwissenschaften entspricht dem gerundeten arithmetischen Mittel der Prüfungsnoten in den Fächern Geschichte und Geografie.
 
@@ -324,7 +336,7 @@ beschliesst:
 
 ###### § 37 Wiederholung bei Nichtbestehen, Dispensation
 
-<sup>1</sup> Schülerinnen und Schüler, welche die Fachmaturität im ersten Versuch nicht bestehen, müssen bei einem zweiten Versuch den Fachmaturitätslehrgang und die Fachmaturitätsprüfung wiederholen.
+<sup>1</sup> Schülerinnen und Schüler, welche die Fachmaturität im ersten Versuch nicht bestehen, können die Prüfungen einmal am nächsten Prüfungstermin wiederholen. \*
 
 <sup>2</sup> Sie können sich vom Unterrichtsbesuch und der Prüfung in denjenigen Fächern dispensieren lassen, in welchen sie beim ersten Versuch mindestens die Note 5 erzielt haben. Diese Noten zählen auch beim zweiten Versuch.
 
@@ -414,9 +426,11 @@ beschliesst:
 
 # 6. Übergangs- und Schlussbestimmungen \*
 
-###### § 45a \* Übergangsbestimmung
+###### § 45a \* Übergangsbestimmungen \*
 
 <sup>1</sup> Schülerinnen und Schüler, die ihre Ausbildung vor dem oder im Schuljahr 2010/11 begonnen haben, können am Ende des Schuljahrs 2012/13 in die 3. Klasse des Gymnasiums übertreten, wenn sie in den Abschlussfächern einen Notendurchschnitt von mindestens 4,5 erreichen. Repetentinnen beziehungsweise Repetenten müssen am Ende des Schuljahrs 2013/14 in den vorerwähnten Fächern jedoch einen Notendurchschnitt von mindestens 5 erreichen, um in die 3. Klasse des Gymnasiums übertreten zu können.
+
+<sup>2</sup> Schülerinnen und Schüler, welche die Fachmaturität Pädagogik im Schuljahr 2012/13 nicht bestehen, wiederholen den Fachmaturitätslehrgang und die Fachmaturitätsprüfung nach bisherigem Recht. \*
 
 ###### § 46 Publikation und Inkrafttreten
 
@@ -452,13 +466,45 @@ Dr. Grünenfelder
 | 11.05.2011 | 01.08.2011 | § 24 Abs. 1 | geändert | 2011/3-33 |
 | 02.11.2011 | 01.01.2012 | Titel 6. | geändert | 2011/6-19 |
 | 02.11.2011 | 01.01.2012 | § 45a | eingefügt | 2011/6-19 |
+| 27.03.2013 | 01.08.2013 | § 17 Abs. 1, lit. c) | geändert | 2013/3-15 |
+| 27.03.2013 | 01.08.2013 | § 28 Abs. 1 | geändert | 2013/3-15 |
+| 27.03.2013 | 01.08.2013 | § 28 Abs. 2 | eingefügt | 2013/3-15 |
+| 27.03.2013 | 01.08.2013 | § 29 Abs. 2 | aufgehoben | 2013/3-15 |
+| 27.03.2013 | 01.08.2013 | § 30 Abs. 1 | geändert | 2013/3-15 |
+| 27.03.2013 | 01.08.2013 | § 31 Abs. 1, lit. d) | geändert | 2013/3-15 |
+| 27.03.2013 | 01.08.2013 | § 31 Abs. 1, lit. e) | geändert | 2013/3-15 |
+| 27.03.2013 | 01.08.2013 | § 31 Abs. 1, lit. f) | aufgehoben | 2013/3-15 |
+| 27.03.2013 | 01.08.2013 | § 31 Abs. 1, lit. g) | aufgehoben | 2013/3-15 |
+| 27.03.2013 | 01.08.2013 | § 31 Abs. 2 | aufgehoben | 2013/3-15 |
+| 27.03.2013 | 01.08.2013 | § 31 Abs. 3 | aufgehoben | 2013/3-15 |
+| 27.03.2013 | 01.08.2013 | § 31a | eingefügt | 2013/3-15 |
+| 27.03.2013 | 01.08.2013 | § 34 Abs. 1 | geändert | 2013/3-15 |
+| 27.03.2013 | 01.08.2013 | § 34 Abs. 2 | geändert | 2013/3-15 |
+| 27.03.2013 | 01.08.2013 | § 37 Abs. 1 | geändert | 2013/3-15 |
+| 27.03.2013 | 01.08.2013 | § 45a | Titel geändert | 2013/3-15 |
+| 27.03.2013 | 01.08.2013 | § 45a Abs. 2 | eingefügt | 2013/3-15 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.05.2010 | 01.08.2010 | Erstfassung | 2010 S. 166 |
+| § 17 Abs. 1, lit. c) | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
 | § 24 Abs. 1 | 11.05.2011 | 01.08.2011 | geändert | 2011/3-33 |
+| § 28 Abs. 1 | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
+| § 28 Abs. 2 | 27.03.2013 | 01.08.2013 | eingefügt | 2013/3-15 |
+| § 29 Abs. 2 | 27.03.2013 | 01.08.2013 | aufgehoben | 2013/3-15 |
+| § 30 Abs. 1 | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
+| § 31 Abs. 1, lit. d) | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
+| § 31 Abs. 1, lit. e) | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
+| § 31 Abs. 1, lit. f) | 27.03.2013 | 01.08.2013 | aufgehoben | 2013/3-15 |
+| § 31 Abs. 1, lit. g) | 27.03.2013 | 01.08.2013 | aufgehoben | 2013/3-15 |
+| § 31 Abs. 2 | 27.03.2013 | 01.08.2013 | aufgehoben | 2013/3-15 |
+| § 31 Abs. 3 | 27.03.2013 | 01.08.2013 | aufgehoben | 2013/3-15 |
+| § 31a | 27.03.2013 | 01.08.2013 | eingefügt | 2013/3-15 |
+| § 34 Abs. 1 | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
+| § 34 Abs. 2 | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
+| § 37 Abs. 1 | 27.03.2013 | 01.08.2013 | geändert | 2013/3-15 |
 | Titel 5.2. | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 | § 39 Abs. 1 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 | § 39 Abs. 2 | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
@@ -469,5 +515,8 @@ Dr. Grünenfelder
 | § 45 Abs. 2, lit. d) | 02.03.2011 | 01.05.2011 | geändert | 2011/2-03 |
 | Titel 6. | 02.11.2011 | 01.01.2012 | geändert | 2011/6-19 |
 | § 45a | 02.11.2011 | 01.01.2012 | eingefügt | 2011/6-19 |
+| § 45a | 27.03.2013 | 01.08.2013 | Titel geändert | 2013/3-15 |
+| § 45a Abs. 2 | 27.03.2013 | 01.08.2013 | eingefügt | 2013/3-15 |
 
 [^1]: SAR 423.120
+[^2]: Gemeinsamer Europäischer Referenzrahmen
