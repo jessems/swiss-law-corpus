@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "807.301"
 title: "Règlement concernant la protection des patients hospitalisés en milieu psychiatrique"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59851/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226213/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11328"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant la protection des patients hospitalisés
 en milieu psychiatrique (RPP)
 
 Etat au
-24 mai 2006
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé, du 6 février 19951);
@@ -72,12 +72,9 @@ La commission est composée de trois membres soit:
 – un magistrat ou un juriste;
 – un représentant des patients.
 FO 2004 No 39
-1)
-RSN 800.1
-2)
-RSN 800.100.01
-3)
-RSN 213.32
+1) RSN 800.1
+2) RSN 800.100.01
+3) RSN 213.32
 
 1
 
@@ -272,8 +269,8 @@ La décision est notifiée au patient et à l'institution.
 3
 
 La décision rendue par la commission peut faire l'objet d'un recours auprès du
-Département de la santé et des affaires sociales. Le recours est ouvert au seul
-patient, à l'exclusion de l'institution.
+Département des finances et de la santé. Le recours est ouvert au seul patient,
+à l'exclusion de l'institution.
 
 CHAPITRE 4
 Admissions et sorties
@@ -314,7 +311,9 @@ un certificat médical d'admission.
 
 4
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 807.301
 Section 2: Types d'admission
