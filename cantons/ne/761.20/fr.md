@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "761.20"
 title: "Loi sur la taxe des véhicules automobiles, des remorques et des bateaux"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/56078/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56079/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10562"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ sur la taxe des véhicules automobiles, des remorques et
 des bateaux (LTVRB)1)
 
 Etat au
-1er janvier 2012
+er
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 19 août 1992,
@@ -63,18 +64,20 @@ pour ses déplacements.
 L'exonération est subordonnée aux conditions suivantes:
 a) le bénéficiaire doit produire une attestation de la Caisse cantonale
 neuchâteloise de compensation (secrétariat AI);
-
 1)
 
 er
 
 Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
-FO 2010 No
+RLN XVI 588
 2)
 er
-Teneur selon L du 26 juin 1995 (FO 1995 N° 51) avec effet au 1 janvier 1996, L du 4
-novembre 2003 (FO 2003 N° 87) et L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31
-mai 2005
+Teneur selon L du 26 juin 1995 (FO 1995 N° 51) avec effet au 1 janvier 1996 et L du 4
+novembre 2003 (FO 2003 N° 87). La désignation du département a été adaptée en
+application de l'article 2 de la L portant modification de la loi sur l'organisation du Conseil
+er
+d'Etat et de l'administration cantonale, du 25 juin 2013 (FO 2013 N° 27), avec effet au 1
+août 2013.
 
 1
 
@@ -99,11 +102,11 @@ Les véhicules hybrides et bivalents ne sont pas mis au bénéfice de l'alinéa 
 
 5
 
-Le Département de la gestion du territoire a la faculté d'exonérer de tout ou
-partie de la taxe, notamment les véhicules affectés uniquement à des service
-gratuits d'utilité publique et, dans des cas exceptionnels, de mettre des
-détenteurs de véhicules au bénéfice d'une réduction de taxe, notamment pour
-des motifs humanitaires.
+Le Département du développement territorial et de l'environnement (ci-après:
+le département) a la faculté d'exonérer de tout ou partie de la taxe, notamment
+les véhicules affectés uniquement à des service gratuits d'utilité publique et,
+dans des cas exceptionnels, de mettre des détenteurs de véhicules au
+bénéfice d'une réduction de taxe, notamment pour des motifs humanitaires.
 6
 
 Les dispositions du droit international concernant les privilèges et immunités
@@ -200,7 +203,7 @@ moteur:
 
 – jusqu'à 3500 kg de poids total ....................................................
 168.50
-– plus de 3500 kg de poids total ...................................................337.—
+– plus de 3500 kg de poids total ....................................................337.—
 1.6.
 
 Machines de travail:
@@ -322,21 +325,21 @@ un motocycle ...................................................................
 Remorques dont la carrosserie sert de local (atelier):
 – jusqu'à 2500 kg de poids total ....................................................152.—
 – de 2501 à 5000 kg de poids total ...............................................304.—
-– plus de 5000 kg de poids total ...................................................608.—
+– plus de 5000 kg de poids total ....................................................608.—
 
 5.4.
 
 Caravanes et semi-caravanes:
 – jusqu'à 2000 kg de poids total ....................................................123.—
 – de 2001 à 3500 kg de poids total ...............................................246.—
-– plus de 3500 kg de poids total ...................................................369.—
+– plus de 3500 kg de poids total ....................................................369.—
 
 5.5.
 
 Remorques pour engins de sport:
 – jusqu'à 2000 kg de poids total ....................................................123.—
 – de 2001 à 3500 kg de poids total ...............................................246.—
-– plus de 3500 kg de poids total ...................................................369.—
+– plus de 3500 kg de poids total ....................................................369.—
 
 5.6.
 
@@ -467,7 +470,8 @@ supplémentaire égal au montant de cette taxe.
 Abrogé par L du 26 mars 1996 (FO 1996 N° 26)
 Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
 Teneur selon L du 31 octobre 2006 (FO 2006 N° 85) et L du 2 novembre 2010 (FO 2010 N°
-45) avec effet au 1er janvier 2011
+er
+45) avec effet au 1 janvier 2011
 
 5
 
@@ -538,13 +542,16 @@ Usage exclusif des Art. 16d14)
 plaques de
 contrôle.
 contrôle
+
 9)
 
 1
 
 L'autorité peut limiter le droit à l'usage exclusif des plaques de
 
-Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1er septembre 2007, L du 2
+er
+
+Teneur selon L du 20 février 2007 (RSN 561.1) avec effet au 1 septembre 2007, L du 2
 er
 décembre 2008 (FO 2008 N° 56), modification temporaire du 1 janvier 2009 au 31
 décembre 2011 et L du 2 décembre 2009 (FO 2009 N° 49)
@@ -552,7 +559,8 @@ décembre 2011 et L du 2 décembre 2009 (FO 2009 N° 49)
 er
 Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 janvier 2008
 11)
-Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
+er
+Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 janvier 2008
 12)
 er
 Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 janvier 2008
@@ -560,7 +568,8 @@ Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 janvier 2008
 er
 Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 janvier 2008
 14)
-Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1er janvier 2008
+er
+Introduit par L du 26 juin 2007 (FO 2007 N° 49) avec effet au 1 janvier 2008
 
 6
 
@@ -606,7 +615,9 @@ Art. 1816) Le montant annuel de la taxe est le suivant:
 Fr.
 
 1. Bateaux à rames .......................................................................
-2. Bateaux à voiles d'une surface vélique de 15 m2 au maximum
+2
+
+2. Bateaux à voiles d'une surface vélique de 15 m au maximum
 – supplément pour chaque m2 de surface vélique entier ou
 entamé, en plus ....................................................................
 3. Bateaux à moteur
@@ -653,7 +664,7 @@ Teneur selon L du 2 décembre 2003 (FO 2003 N° 95)
 761.20
 3. Perception
 
-Art. 19 1La taxe est payable le 1 er mars ou, en cas d'assujettissement à partir
+Art. 19 1La taxe est payable le 1er mars ou, en cas d'assujettissement à partir
 d'une date ultérieure, le jour de la délivrance du permis de navigation ou de
 l'autorisation provisoire de naviguer.
 2
@@ -712,19 +723,20 @@ La présente loi est soumise au référendum facultatif.
 
 2
 
-La date de son entrée en vigueur est fixée avec effet au 1 er janvier 1993.
+La date de son entrée en vigueur est fixée avec effet au 1er janvier 1993.
 
 3
 
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
 
-Promulguée par le Conseil d'Etat le 25 novembre 1992, avec effet au 1 er
+Promulguée par le Conseil d'Etat le 25 novembre 1992, avec effet au 1er
 janvier 1993.
-
+Disposition finale à la modification du 28 mars 199524)
 17)
 
 Teneur selon L du 26 mars 1996 (FO 1996 N° 26)
-Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+er
+Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 19)
 er
 Introduit par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
@@ -736,16 +748,11 @@ Teneur selon L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 22)
 RLN IX 30
 23)
-Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
+er
+Abrogé par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
+24)
+er
+Abrogée par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011
 18)
 
 8
-
-761.20
-Disposition finale à la modification du 28 mars 199524)
-
-24)
-
-Abrogée par L du 2 novembre 2010 (FO 2010 N° 45) avec effet au 1 er janvier 2011
-
-9
