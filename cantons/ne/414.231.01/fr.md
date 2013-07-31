@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.231.01"
 title: "Règlement d'organisation du Centre neuchâtelois d'intégration professionnelle (CNIP)"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/57333/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/230195/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10846"
 format: "pdf"
 ---
@@ -12,14 +12,14 @@ format: "pdf"
 414.231.01
 15
 janvier
-2011
+2010
 
 Règlement
 d'organisation du Centre neuchâtelois d'intégration
 professionnelle (CNIP)
 
 Etat au
-28 mai 2013
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Centre neuchâtelois d’intégration professionnelle (LCNIP), du
@@ -53,8 +53,8 @@ socioprofessionnel nécessaire au maintien de l'employabilité sur le marché
 du travail;
 c) le secteur production industrielle, dont le but est de développer les
 compétences acquises dans un cadre organisé de manière professionnelle;
-d) le secteur administratif, dont le but est d’organiser l'ensemble des
-ressources nécessaires à l’activité du centre.
+d) le secteur administratif, dont le but est d’organiser l'ensemble des ressources
+nécessaires à l’activité du centre.
 2
 
 Chaque secteur est placé sous la conduite d'un responsable nommé par le
@@ -73,13 +73,9 @@ Le directeur du CNIP s'appuie sur un comité de direction qu'il préside.
 Le comité de direction est composé des responsables des secteurs principaux
 d’activités énumérés à l'article 2, alinéa 1.
 
-o
-
-FO 2010 N 3
-1)
-RSN 414.231.0
-2)
-RSN 414.10
+FO 2010 No 3
+1) RSN 414.231.0
+2) RSN 414.10
 
 1
 
@@ -88,21 +84,21 @@ CHAPITRE 3
 Organisation et compétence
 Le département
 
-Art. 4 Le Département de l'économie est le département désigné par le
-Conseil d'Etat pour exercer la surveillance du CNIP.
+Art. 43) Le Département de l'économie et de l'action sociale est le département
+désigné par le Conseil d'Etat pour exercer la surveillance du CNIP.
 
 Directeur
 
-Art. 5 Le directeur exerce les compétences qui sont dévolues au Conseil
-d’Etat par la loi sur le statut de la fonction publique (LSt), du 28 juin 1995 3), et
-par ses dispositions d’exécution, sous réserve des compétences du Conseil.
+Art. 5 Le directeur exerce les compétences qui sont dévolues au Conseil d’Etat
+par la loi sur le statut de la fonction publique (LSt), du 28 juin 19954), et par ses
+dispositions d’exécution, sous réserve des compétences du Conseil.
 
 CHAPITRE 4
 Le Conseil
 Organisation
 
-Art. 64) 1Le Conseil se réunit aussi souvent qu'il le juge nécessaire pour
-assurer la bonne marche du CNIP mais au minimum deux fois par année.
+Art. 65) 1Le Conseil se réunit aussi souvent qu'il le juge nécessaire pour assurer
+la bonne marche du CNIP mais au minimum deux fois par année.
 2
 
 Il désigne en son sein un président, un vice-président et un secrétaire qui
@@ -111,17 +107,17 @@ Attributions
 
 Art. 7 Comme organe supérieur du CNIP, le Conseil a notamment les
 attributions suivantes:
-a) veiller au respect, par le CNIP, des objectifs fixés par le contrat de
-prestations passé avec l'Etat;
+a) veiller au respect, par le CNIP, des objectifs fixés par le contrat de prestations
+passé avec l'Etat;
 b) approuver le budget et les comptes du CNIP;
 c) approuver les règlements internes du CNIP;
 d) fixer l'organisation générale du CNIP;
-e) régler, dans le cadre des prescriptions sur le statut de la fonction publique
-et après avoir consulté le personnel, les conditions générales d'engagement
-et de rémunération du personnel;
+e) régler, dans le cadre des prescriptions sur le statut de la fonction publique et
+après avoir consulté le personnel, les conditions générales d'engagement et
+de rémunération du personnel;
 f) proposer l'engagement du directeur;
-g) approuver les engagements par le directeur des responsables de secteurs
-et octroyer les droits de signature;
+g) approuver les engagements par le directeur des responsables de secteurs et
+octroyer les droits de signature;
 h) exercer la surveillance sur le directeur;
 i) fixer les principes de la comptabilité et du contrôle financier ainsi que choisir
 le cadre de référence.
@@ -129,25 +125,30 @@ le cadre de référence.
 Réunions et
 décisions
 
-Art. 8 Le Conseil est convoqué par son président ou son vice-président. Il
-peut l'être également à la demande motivée par écrit de 3 de ses membres.
+Art. 8 Le Conseil est convoqué par son président ou son vice-président. Il peut
+l'être également à la demande motivée par écrit de 3 de ses membres.
 Art. 9 1Le Conseil est habilité à décider lorsque la majorité absolue de ses
 membres sont présents.
-2
-
-Il prend ses décisions et procède aux nominations à la majorité des voix
-émises. En cas d’égalité des voix, celle du président est prépondérante et, en
-cas de nomination, il est procédé par tirage au sort.
 
 3)
+
 4)
+5)
 
 2
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
 RSN 152.510
 Teneur selon A du 29 août 2012 (FO 2012 N° 35) avec effet immédiat
 
 414.231.01
+2
+
+Il prend ses décisions et procède aux nominations à la majorité des voix émises.
+En cas d’égalité des voix, celle du président est prépondérante et, en cas de
+nomination, il est procédé par tirage au sort.
 3
 
 A la requête du président ou du vice-président, les décisions du Conseil
@@ -159,8 +160,8 @@ Art. 10 1Les décisions mais également les délibérations et les nominations
 sont consignées dans un procès-verbal.
 2
 
-Il mentionne les membres présents et est signé par le président et le
-secrétaire.
+Il mentionne les membres présents et est signé par le président et le secrétaire.
+
 Droit aux
 renseignements et
 à la consultation
@@ -174,19 +175,18 @@ renseignements des autres membres ainsi que du directeur.
 3
 
 En dehors des séances, chaque membre du Conseil peut exiger du directeur
-des renseignements sur la marche du CNIP et, avec l’autorisation du
-président, sur des affaires déterminées.
+des renseignements sur la marche du CNIP et, avec l’autorisation du président,
+sur des affaires déterminées.
 Indemnités
 
-Art. 125) 1Pour leur activité, les membres du Conseil reçoivent les indemnités
+Art. 126) 1Pour leur activité, les membres du Conseil reçoivent les indemnités
 de présence et de déplacement prévues par l'arrêté concernant les indemnités
-de présence et de déplacement des membres des commissions
-administratives, consultatives, d'examens ou d'experts, du 26 décembre
-19726).
+de présence et de déplacement des membres des commissions administratives,
+consultatives, d'examens ou d'experts, du 26 décembre 19727).
 2
 
-Le président et le vice-président reçoivent un supplément annuel fixe
-déterminé comme suit:
+Le président et le vice-président reçoivent un supplément annuel fixe déterminé
+comme suit:
 - Supplément annuel fixe du ou de la président-e
 
 3.000.-
@@ -198,13 +198,13 @@ déterminé comme suit:
 CHAPITRE 5
 Dispositions transitoires et finales
 Art. 13 Le règlement du Centre neuchâtelois d'intégration professionnelle
-(CNIP), du 4 juillet 19947) est abrogé.
+(CNIP), du 4 juillet 19948) est abrogé.
 Voies de recours
 
-Art. 148) Toute décision prise par le directeur en application du présent
+Art. 149) Toute décision prise par le directeur en application du présent
 règlement concernant la situation d’un collaborateur peut faire l’objet d’un
 recours au Conseil, puis au Tribunal cantonal, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 1979 9).
+procédure et la juridiction administratives (LPJA), du 27 juin 197910).
 
 Dispositions
 transitoires
@@ -212,20 +212,14 @@ transitoires
 Art. 15 Dès l’entrée en vigueur du présent arrêté, les rapports de service
 existants se poursuivent conformément au nouveau droit.
 
-5)
-
 6)
-7)
-8)
-9)
 
-Teneur selon A du 12 décembre (FO 2012 N° 50) avec effet au 1er janvier 2013 et A du 14
-mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
-RSN 151.10
-FO 1994 N° 52
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-RSN 152.130
+Teneur selon A du 12 décembre (FO 2012 N° 50) avec effet au 1 er janvier 2013 et A du 14 mai
+2013 (FO 2013 N° 20) avec effet au 28 mai 2013
+7) RSN 151.10
+8) FO 1994 N° 52
+9) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 er janvier 2011
+10) RSN 152.130
 
 3
 
@@ -239,7 +233,7 @@ Art. 16
 
 1
 
-Le présent arrêté entre en vigueur avec effet rétroactif au 1 er janvier
+Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
