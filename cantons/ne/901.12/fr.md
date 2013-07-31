@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "901.12"
 title: "Arrêté fixant la procédure de désignation de l'organe de contrôle dans le cadre de l'aide en matière d'investissements dans les régions de montagne"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61288/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61289/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11583"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ de contrôle dans le cadre de l'aide en matière
 d'investissements dans les régions de montagne
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'aide en matière d'investissements dans les régions de
@@ -52,13 +53,15 @@ d'aide aux régions de montagne (participation au financement
 complémentaire).
 Art. 45) Le service de la promotion économique est chargé de la coordination
 avec la Centrale fédérale pour le développement économique régional. Il
+établit, à l'intention des services cantonaux désignés comme organe de
 RLN VIII 314
 1)
 RS 901.1
 2)
 RS 901.11
 3)
-RLN VIII 150; actuellement L du 1er février 1999 (RSN 901.1)
+er
+RLN VIII 150; actuellement L du 1 février 1999 (RSN 901.1)
 4)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 5)
@@ -67,15 +70,17 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 1
 
 901.12
-établit, à l'intention des services cantonaux désignés comme organe de
 contrôle, des directives leur permettant d'exécuter leur tâche conformément
 aux recommandations de la Confédération.
-Art. 56) Le Département de l'économie est chargé de veiller à l'exécution du
-présent arrêté qui sera publié dans la Feuille officielle et inséré au Recueil de
-la législation neuchâteloise.
+Art. 56) Le Département de l'économie et de l'action sociale est chargé de
+veiller à l'exécution du présent arrêté qui sera publié dans la Feuille officielle et
+inséré au Recueil de la législation neuchâteloise.
 
 6)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
