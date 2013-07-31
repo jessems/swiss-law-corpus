@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.102"
 title: "Arrêté réglant les modalités de validation et de rémunération du service de piquet dans l'administration cantonale"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/64084/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64085/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12252"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ service de piquet dans l'administration cantonale
 
 Etat au
 er
-1 janvier 2012
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -119,7 +119,7 @@ conjointement responsables pour toutes demandes liées au présent arrêté.
 
 Entrée en vigueur
 
-Art. 7
+Art. 74)
 2010.
 
 1
@@ -132,10 +132,17 @@ Il sera publié dans la feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 3
 
-Le Département de la justice, de la sécurité et des finances est chargé de
+Le Département de la justice, de la sécurité et de la culture est chargé de
 l'application du présent arrêté.
 
+4)
+
 2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 152.511.102
 ANNEXE
