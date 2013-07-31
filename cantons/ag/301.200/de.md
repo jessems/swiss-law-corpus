@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.200"
 title: "Pflegegesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.200/versions/1673/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/301.200/versions/1747/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1319"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Pflegegesetz
 
 (PflG)
 
-Vom 26.06.2007 (Stand 01.01.2013)
+Vom 26.06.2007 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -355,7 +355,7 @@ beschliesst:
 
 ###### § 20 Übergangsrecht
 
-<sup>1</sup> Die vom Kanton gestützt auf die Bestimmungen des Gesetzes über den Bau, Ausbau und Betrieb sowie die Finanzierung der Spitäler und Krankenheime (Spitalgesetz) vom 19. Oktober 1971[^5] für die Krankenheime eingegangenen Bauschulden werden durch diesen amortisiert und verzinst.
+<sup>1</sup> Die vom Kanton gestützt auf die Bestimmungen des Gesetzes über den Bau, Ausbau und Betrieb sowie die Finanzierung der Spitäler und Krankenheime (Spitalgesetz) vom 19. Oktober 1971[^5] für die Krankenheime eingegangenen Bauschulden werden bei Inkrafttreten dieses Gesetzes vom Kanton durch eine einmalige Amortisation getilgt. \*
 
 <sup>2</sup> Für die im Zeitpunkt des Inkrafttretens dieses Gesetzes von der zuständigen kantonalen Behörde zur Projektierung freigegebenen Bauvorhaben werden die Beiträge nach dem Spitalgesetz vom 19. Oktober 1971 ausgerichtet. Der Beitrag verfällt, wenn der Baubeginn nicht innert 4 Jahren seit der Freigabe zur Projektierung durch die zuständige kantonale Behörde erfolgt ist.
 
@@ -458,6 +458,7 @@ i.V. Ommerli
 | 28.06.2011 | 01.01.2013 | Titel 4. | geändert | 2012/7-01 |
 | 28.06.2011 | 01.01.2013 | § 19a | eingefügt | 2012/7-01 |
 | 28.06.2011 | 01.01.2013 | § 22a | eingefügt | 2012/7-01 |
+| 05.06.2012 | 01.08.2013 | § 20 Abs. 1 | geändert | 2013/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -509,12 +510,13 @@ i.V. Ommerli
 | § 17 Abs. 7 | 28.06.2011 | 01.01.2013 | eingefügt | 2012/7-01 |
 | Titel 4. | 28.06.2011 | 01.01.2013 | geändert | 2012/7-01 |
 | § 19a | 28.06.2011 | 01.01.2013 | eingefügt | 2012/7-01 |
+| § 20 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 | § 22a | 28.06.2011 | 01.01.2013 | eingefügt | 2012/7-01 |
 
 [^1]: SR 832.10
 [^2]: SR 220
 [^3]: SR 830.1
 [^4]: SAR 271.200
-[^5]: SAR 331.100
+[^5]: AGS Bd. 7 S. 719; aufgehoben (AGS 2007 S. 356)
 [^6]: SR 831.10
 [^7]: RRB vom 14. November 2007
