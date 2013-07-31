@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.111"
 title: "Verordnung über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/1766/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/1768/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/679"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über den Vollzug von Strafen und Massnahmen
 (Strafvollzugsverordnung, SMV)
-Vom 9. Juli 2003 (Stand 1. Januar 2013)
+Vom 9. Juli 2003 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 9 des Gesetzes über die Organisation des Regierungsrates und der
@@ -214,7 +214,8 @@ verantwortlich, namentlich für die Sicherheit und für den richtigen Vollzug. E
 
 § 15 * 5. Weitere Vollzugsanstalten
 Das Departement Volkswirtschaft und Inneres entscheidet über den Fortbestand,
-Um- und Ausbau bestehender und die Schaffung neuer Einrichtungen für den Vollzug aller Arten von freiheitsentziehenden Sanktionen. Die Zuständigkeit des Grossen Rats gemäss § 16 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung sowie die Kompetenzordnung des Finanzhaushaltsrechts bleiben vorbehalten. *
+Um- und Ausbau bestehender und die Schaffung neuer Einrichtungen für den Vollzug aller Arten von freiheitsentziehenden Sanktionen. Die Zuständigkeit des Grossen Rats gemäss § 16 des Einführungsgesetzes zur Schweizerischen Strafprozessordnung sowie die Kompetenzordnung gemäss den Vorschriften über die Steuerung
+von Aufgaben und Finanzen bleiben vorbehalten. *
 
 1
 
@@ -436,9 +437,8 @@ Der tageweise Vollzug hat innerhalb einer Zeitspanne von sechs Monaten zu erfolg
 1
 24 Stunden Inhaftierung entsprechen einem Vollzugstag.
 § 36 * 5. Gesuch und Entscheid
-Das Gesuch, die Strafe im tageweisen Vollzug zu verbüssen, ist innerhalb von 20
-Tagen nach der Ankündigung des Strafvollzugs schriftlich bei der Vollzugsbehörde
-einzureichen.
+Das Gesuch, die Strafe im tageweisen Vollzug zu verbüssen, ist innerhalb von
+20 Tagen nach der Ankündigung des Strafvollzugs schriftlich bei der Vollzugsbehörde einzureichen.
 2
 Die Vollzugsbehörde entscheidet schriftlich über das Gesuch und legt die Vollzugsmodalitäten sowie den zu zahlenden Vollzugskostenvorschuss und die Behandlungsgebühr fest.
 3
@@ -1031,10 +1031,8 @@ Die Disziplinargewalt gegenüber Gefangenen in den Bezirksgefängnissen obliegt
 dem Amt für Justizvollzug. *
 2
 Gefangene in der Justizvollzugsanstalt Lenzburg und Insassen des Jugendheims
-Aarburg sowie anderer anerkannter Einrichtungen des Jugendstraf- und
--massnahmenvollzugs unterliegen der Disziplinargewalt der Direktorin oder des
-Direktors. Sie oder er kann die Disziplinargewalt an Mitarbeitende delegieren. Von
-der Delegation ausgenommen ist die Arreststrafe. *
+Aarburg sowie anderer anerkannter Einrichtungen des Jugendstraf- und -massnahmenvollzugs unterliegen der Disziplinargewalt der Direktorin oder des Direktors. Sie oder er kann die Disziplinargewalt an Mitarbeitende delegieren. Von der
+Delegation ausgenommen ist die Arreststrafe. *
 1
 
 21
@@ -2475,6 +2473,7 @@ Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
+05.12.2012
 
 Inkrafttreten
 01.01.2011
@@ -2503,6 +2502,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2013
 
 Element
 § 69 Abs. 1
@@ -2531,6 +2531,7 @@ Element
 §6
 § 6 Abs. 1
 § 88 Abs. 1
+§ 15 Abs. 1
 
 Änderung
 geändert
@@ -2557,6 +2558,7 @@ eingefügt
 aufgehoben
 geändert
 Titel geändert
+geändert
 geändert
 geändert
 
@@ -2587,6 +2589,7 @@ AGS 2012/6-7
 AGS 2012/5-9
 AGS 2012/5-9
 AGS 2012/5-9
+AGS 2013/1-17
 
 33
 
@@ -2635,6 +2638,7 @@ Ingress
 § 14 Abs. 3
 § 15
 § 15 Abs. 1
+§ 15 Abs. 1
 § 16
 § 17 Abs. 1
 § 17 Abs. 1
@@ -2655,7 +2659,6 @@ Titel 5.1.
 § 23 Abs. 1
 § 23 Abs. 2
 § 23 Abs. 2
-§ 23 Abs. 3
 
 34
 
@@ -2701,6 +2704,7 @@ Beschluss
 23.06.2010
 10.08.2005
 23.06.2010
+05.12.2012
 22.11.2006
 22.11.2006
 23.06.2010
@@ -2721,7 +2725,6 @@ Beschluss
 22.11.2006
 10.08.2005
 23.06.2010
-22.11.2006
 
 Inkrafttreten
 01.01.2009
@@ -2765,6 +2768,7 @@ Inkrafttreten
 01.01.2011
 01.09.2005
 01.01.2011
+01.08.2013
 01.01.2007
 01.01.2007
 01.01.2011
@@ -2785,7 +2789,6 @@ Inkrafttreten
 01.01.2007
 01.09.2005
 01.01.2011
-01.01.2007
 
 Änderung
 geändert
@@ -2829,6 +2832,7 @@ geändert
 geändert
 totalrevidiert
 geändert
+geändert
 totalrevidiert
 geändert
 geändert
@@ -2846,7 +2850,6 @@ geändert
 aufgehoben
 aufgehoben
 Titel geändert
-geändert
 geändert
 geändert
 geändert
@@ -2893,6 +2896,7 @@ AGS 2005 S. 361
 AGS 2010/5-12
 AGS 2005 S. 362
 AGS 2010/5-12
+AGS 2013/1-17
 AGS 2006 S. 338
 AGS 2006 S. 339
 AGS 2010/5-12
@@ -2913,10 +2917,10 @@ AGS 2006 S. 339
 AGS 2006 S. 339
 AGS 2005 S. 362
 AGS 2010/5-12
-AGS 2006 S. 339
 
 253.111
 Element
+§ 23 Abs. 3
 § 24 Abs. 1
 § 24 Abs. 2
 § 25
@@ -2983,7 +2987,6 @@ Titel 5bis.4.
 § 52 Abs. 1
 § 52 Abs. 1, lit. b)
 § 52 Abs. 2
-§ 53 Abs. 1
 
 Beschluss
 22.11.2006
@@ -2992,6 +2995,7 @@ Beschluss
 22.11.2006
 22.11.2006
 22.11.2006
+22.11.2006
 23.06.2010
 22.11.2006
 23.06.2010
@@ -3052,7 +3056,6 @@ Beschluss
 22.11.2006
 22.11.2006
 22.11.2006
-10.08.2005
 
 Inkrafttreten
 01.01.2007
@@ -3061,6 +3064,7 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
+01.01.2007
 01.01.2011
 01.01.2007
 01.01.2011
@@ -3121,9 +3125,9 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2007
-01.09.2005
 
 Änderung
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -3186,7 +3190,6 @@ geändert
 geändert
 geändert
 aufgehoben
-geändert
 geändert
 geändert
 geändert
@@ -3195,6 +3198,7 @@ geändert
 AGS Fundstelle
 AGS 2006 S. 339
 AGS 2006 S. 339
+AGS 2006 S. 339
 AGS 2006 S. 340
 AGS 2006 S. 340
 AGS 2006 S. 340
@@ -3259,12 +3263,12 @@ AGS 2006 S. 344
 AGS 2006 S. 344
 AGS 2006 S. 344
 AGS 2006 S. 344
-AGS 2005 S. 363
 
 35
 
 253.111
 Element
+§ 53 Abs. 1
 § 53 Abs. 4
 § 53 Abs. 5
 § 55
@@ -3331,11 +3335,11 @@ Titel 10.
 § 88 Abs. 2
 § 89
 § 89 Abs. 1
-§ 90
 
 36
 
 Beschluss
+10.08.2005
 22.11.2006
 22.11.2006
 22.11.2006
@@ -3402,9 +3406,9 @@ Beschluss
 23.06.2010
 22.11.2006
 23.06.2010
-22.11.2006
 
 Inkrafttreten
+01.09.2005
 01.01.2007
 01.01.2007
 01.01.2007
@@ -3471,9 +3475,9 @@ Inkrafttreten
 01.01.2011
 01.01.2007
 01.01.2011
-01.01.2007
 
 Änderung
+geändert
 eingefügt
 eingefügt
 totalrevidiert
@@ -3540,9 +3544,9 @@ geändert
 geändert
 totalrevidiert
 geändert
-totalrevidiert
 
 AGS Fundstelle
+AGS 2005 S. 363
 AGS 2006 S. 345
 AGS 2006 S. 345
 AGS 2006 S. 345
@@ -3609,10 +3613,10 @@ AGS 2006 S. 350
 AGS 2010/5-12
 AGS 2006 S. 351
 AGS 2010/5-12
-AGS 2006 S. 351
 
 253.111
 Element
+§ 90
 § 90 Abs. 1
 § 91
 § 92
@@ -3641,6 +3645,7 @@ Element
 § 103 Abs. 3
 
 Beschluss
+22.11.2006
 23.06.2010
 22.11.2006
 10.08.2005
@@ -3669,6 +3674,7 @@ Beschluss
 23.06.2010
 
 Inkrafttreten
+01.01.2007
 01.01.2011
 01.01.2007
 01.09.2005
@@ -3697,6 +3703,7 @@ Inkrafttreten
 01.01.2011
 
 Änderung
+totalrevidiert
 geändert
 aufgehoben
 totalrevidiert
@@ -3725,6 +3732,7 @@ eingefügt
 eingefügt
 
 AGS Fundstelle
+AGS 2006 S. 351
 AGS 2010/5-12
 AGS 2006 S. 351
 AGS 2005 S. 366
