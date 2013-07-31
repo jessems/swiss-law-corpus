@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/131526/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/131530/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -84,12 +84,15 @@ linguistiques.
 
 Art. 4
 Notions
-1 Les écoles moyennes au sens de la présente loi sont des établissements d’enseignement général du
+1 Les écoles moyennes au sens de la présente loi sont des établissements d'enseignement général du
 
-cycle secondaire II et comprennent les gymnases et les écoles de culture générale.
+degré secondaire II [Teneur du 21. 3. 2012] et comprennent les gymnases et les écoles de culture
+générale.
 
-2 Le cycle secondaire II désigne le degré de formation qui suit la scolarité obligatoire.
-3 Le degré tertiaire désigne le degré de formation qui suit le cycle secondaire II.
+2 Le degré secondaire II [Teneur du 21. 3. 2012] désigne le degré de formation qui suit la scolarité
+
+obligatoire.
+3 Le degré tertiaire désigne le degré de formation qui suit le degré secondaire II [Teneur du 21. 3. 2012] .
 
 Art. 5
 Collaboration
@@ -115,12 +118,12 @@ peut proposer des formations en école de culture générale;
 
 d
 
-peut proposer d’autres formations générales débouchant sur des diplômes d’enseignement
-général du cycle secondaire II reconnus;
+peut proposer d'autres formations générales débouchant sur des diplômes d'enseignement
+général du degré secondaire II [Teneur du 21. 3. 2012] reconnus;
 
 e
 
-peut proposer des formations spéciales préparant à l’entrée dans des filières de hautes écoles
+peut proposer des formations spéciales préparant à l'entrée dans des filières de hautes écoles
 déterminées.
 
 2.2 Formations gymnasiales
@@ -170,8 +173,8 @@ ou être spécifiquement axées sur les besoins des adultes.
 2 Elles peuvent satisfaire d’autres besoins de formation particuliers.
 
 Art. 9
-Durée
 
+Durée
 1 Les formations gymnasiales conduisant à la maturité durent quatre ans.
 2 Elles commencent
 
@@ -235,7 +238,6 @@ Restrictions d’admission
 1 Le Conseil-exécutif peut fixer des restrictions d’admission pour les formations gymnasiales à vocation
 
 particulière.
-
 2 La fixation de restrictions d’admission présuppose que des mesures appropriées aient été prises pour
 
 éviter les restrictions et
@@ -293,6 +295,7 @@ spécialisée ou en école supérieure.
 
 subséquentes du degré tertiaire et mettent l’accent sur l’application des connaissances dans les champs
 professionnels proposés.
+
 3 Elles développent
 
 a
@@ -367,8 +370,8 @@ b
 les moyens financiers du canton ne permettent pas d’améliorer la capacité d’admission.
 
 Art. 28
-2. Aptitudes
 
+2. Aptitudes
 1 En cas de restrictions d’admission, les candidats et les candidates à la formation en école de culture
 
 générale sont sélectionnés en fonction de leurs aptitudes.
@@ -405,32 +408,33 @@ spécialisée et en assure la qualité.
 d’ordonnance.
 5 La Direction de l’instruction publique nomme les membres.
 
-2.4 Autres formations générales débouchant sur des diplômes d'enseignement général du cycle
-secondaire II reconnus et formations spéciales préparant à l'entrée dans des filières de hautes
-écoles déterminées
+2.4 Autres formations générales débouchant sur des diplômes d'enseignement général du degré
+secondaire II [Teneur du 21. 3. 2012] reconnus et formations spéciales préparant à l'entrée dans des
+filières de hautes écoles déterminées
 Art. 32
-1 Les autres formations générales débouchant sur des diplômes d’enseignement général du cycle
+1 Les autres formations générales débouchant sur des diplômes d'enseignement général du degré
 
-secondaire II reconnus sont régies par les prescriptions fédérales ou intercantonales y afférentes. Elles
-débouchent sur des certificats reconnus aux niveaux fédéral ou intercantonal.
-2 Les formations spéciales préparant à l’entrée dans des filières de hautes écoles déterminées sont régies
+secondaire II [Teneur du 21. 3. 2012] reconnus sont régies par les prescriptions fédérales ou
+intercantonales y afférentes. Elles débouchent sur des certificats reconnus aux niveaux fédéral ou
+intercantonal.
+2 Les formations spéciales préparant à l'entrée dans des filières de hautes écoles déterminées sont régies
 
 le cas échéant par les prescriptions fédérales, intercantonales ou cantonales.
-3 L’admission et la compétence d’édicter les plans d’études sont régies par analogie par les dispositions
+3 L'admission et la compétence d'édicter les plans d'études sont régies par analogie par les dispositions
 
 relatives aux formations gymnasiales.
-4 Le Conseil-exécutif règle ces formations et les examens finaux par voie d’ordonnance. Il peut déléguer
+4 Le Conseil-exécutif règle ces formations et les examens finaux par voie d'ordonnance. Il peut déléguer
 
-partiellement ou totalement cette compétence à la Direction de l’instruction publique.
+partiellement ou totalement cette compétence à la Direction de l'instruction publique.
 2.5 Ecoles moyennes cantonales
 Art. 33
 Organisation
 1 Le canton gère des gymnases.
 2 Il peut gérer des écoles de culture générale ou des sections d’école de culture générale.
+
 3 Le Conseil-exécutif règle les principes de l’organisation des écoles moyennes par voie d’ordonnance. Il
 
 veille à laisser une autonomie appropriée à ces écoles.
-
 4 L’organisation détaillée des écoles moyennes ainsi que les tâches et les attributions des organes
 
 scolaires sont réglées dans les règlements d’école.
@@ -500,8 +504,8 @@ l’organisation de l’école.
 Art. 38
 Corps enseignant
 Par l’enseignement qu’il dispense, le corps enseignant assume une responsabilité déterminante dans
-l’accomplissement de la vocation des formations.
 
+l’accomplissement de la vocation des formations.
 Art. 39
 Statut du corps enseignant
 1 Le statut du corps enseignant et des personnes qui assument une fonction dans la direction d’école,
@@ -558,9 +562,9 @@ Exemption de l'obligation de dénoncer [Teneur du 11. 6. 2009]
 Pour autant que le bien des élèves l'exige, les services de conseil, les services de santé, le corps
 enseignant et leurs autorités de surveillance sont exemptés de l'obligation de dénoncer à l'autorité de
 poursuite pénale compétente les crimes poursuivis d'office conformément à l'article 48 de la loi du 11 juin
+
 2009 portant introduction du code de procédure civile, du code de procédure pénale et de la loi sur la
 procédure pénale applicable aux mineurs (LiCPM) [RSB 271.1].
-
 Art. 46
 Parents
 1. Enseignement gymnasial de 9e année
@@ -581,16 +585,16 @@ scolaire.
 personnes désignées dans le Code civil suisse [RS 210] et conformément à ses dispositions.
 3. Reconnaissance de diplômes délivrés par des institutions privées
 Art. 48
-1 Le service compétent de la Direction de l’instruction publique reconnaît des diplômes de fin d’études
+1 Le service compétent de la Direction de l'instruction publique reconnaît des diplômes de fin d'études
 
 gymnasiales délivrés par des institutions privées, si les formations
 a
 
-accomplissent leur vocation et d’éventuelles vocations particulières;
+accomplissent leur vocation et d'éventuelles vocations particulières;
 
 b
 
-respectent le plan d’études cantonal;
+respectent le plan d'études cantonal;
 
 c
 
@@ -606,20 +610,20 @@ e
 se terminent par des examens de maturité se déroulant sous la responsabilité de la Commission
 cantonale de maturité et selon les dispositions cantonales.
 
-2 En ce qui concerne l’enseignement gymnasial de 9e année, la reconnaissance de diplômes de fin
+2 En ce qui concerne l'enseignement gymnasial de 9e année, la reconnaissance de diplômes de fin
 
-d’études gymnasiales a valeur d’autorisation de gestion d’une école privée au sens de la législation sur
-l’école obligatoire.
-3 Le service compétent de la Direction de l’instruction publique reconnaît des diplômes de fin d’études en
+d'études gymnasiales a valeur d'autorisation de gestion d'une école privée au sens de la législation sur
+l'école obligatoire.
+3 Le service compétent de la Direction de l'instruction publique reconnaît des diplômes de fin d'études en
 
 école de culture générale délivrés par des institutions privées, si les formations
 a
 
-accomplissent leur vocation et d’éventuelles autres vocations particulières;
+accomplissent leur vocation et d'éventuelles autres vocations particulières;
 
 b
 
-respectent le plan d’études cantonal;
+respectent le plan d'études cantonal;
 
 c
 
@@ -632,14 +636,14 @@ respectent les dispositions intercantonales sur la reconnaissance des certificat
 
 e
 
-se terminent par des examens de certificat d’école de culture générale ou des examens de
-maturité spécialisée se déroulant sous la responsabilité de la Commission cantonale d’examen
+se terminent par des examens de certificat d'école de culture générale ou des examens de
+maturité spécialisée se déroulant sous la responsabilité de la Commission cantonale d'examen
 pour les écoles de maturité et selon les dispositions cantonales.
 
-4 Le service compétent de la Direction de l’instruction publique peut reconnaître des diplômes
+4 Le service compétent de la Direction de l'instruction publique peut reconnaître des diplômes
 
-sanctionnant des formations générales du cycle secondaire II dispensées par des institutions privées si les
-formations
+sanctionnant des formations générales du degré secondaire II [Teneur du 21. 3. 2012] dispensées par des
+institutions privées si les formations
 a
 
 respectent les droits fondamentaux des élèves;
@@ -650,10 +654,10 @@ respectent les dispositions suisses ou intercantonales et
 
 c
 
-se terminent par des examens se déroulant sous la responsabilité d’une commission cantonale
-et conformément aux dispositions cantonales.
+se terminent par des examens se déroulant sous la responsabilité d'une commission cantonale et
+conformément aux dispositions cantonales.
 
-5 Le Conseil-exécutif règle la reconnaissance par voie d’ordonnance.
+5 Le Conseil-exécutif règle la reconnaissance par voie d'ordonnance.
 
 4. Octroi de subventions
 Art. 49
@@ -674,19 +678,19 @@ formation, il peut être dérogé à ce taux maximal.
 
 Art. 50
 Autres subventions
-1 Le canton peut verser des subventions pour des formations spéciales d’institutions privées qui préparent
+1 Le canton peut verser des subventions pour des formations spéciales d'institutions privées qui préparent
 
 à des filières de hautes écoles déterminées, pour autant que les prescriptions cantonales soient
 respectées.
-2 Le canton peut soutenir par le biais de subventions d’autres formations générales du cycle secondaire II,
+2 Le canton peut soutenir par le biais de subventions d'autres formations générales du degré secondaire II
 
-pour autant qu’elles contribuent à accroître le potentiel économique du canton et qu’elles permettent
-d’accéder à un diplôme reconnu au niveau international.
-3 Le canton peut soutenir par le biais de subventions d’autres efforts en faveur de la formation tels que
+[Teneur du 21. 3. 2012] I, pour autant qu'elles contribuent à accroître le potentiel économique du canton et
+qu'elles permettent d'accéder à un diplôme reconnu au niveau international.
+3 Le canton peut soutenir par le biais de subventions d'autres efforts en faveur de la formation tels que
 
 des projets-pilotes, des mesures visant à développer la formation et la qualité, des manifestations
-spéciales s’inscrivant dans le cadre du plan d’études, des manifestations culturelles organisées par et pour
-les écoles ainsi que l’information et la documentation.
+spéciales s'inscrivant dans le cadre du plan d'études, des manifestations culturelles organisées par et pour
+les écoles ainsi que l'information et la documentation.
 Art. 51
 Compétence en matière d’autorisation de dépenses
 Les subventions et les charges liées à leur affectation sont du ressort de l’organe compétent selon la
@@ -711,11 +715,11 @@ planification.
 3 La Direction de l’instruction publique veille à une utilisation ciblée des ressources disponibles et à une
 
 offre de formations qui réponde aux besoins, dans le cadre des directives stratégiques du Conseilexécutif.
+
 4 Le service compétent de la Direction de l’instruction publique contrôle régulièrement la qualité des
 
 formations.
 Art. 54
-
 Formations
 1 Le Conseil-exécutif statue sur l’éventail de formations à proposer. Il statue en particulier sur
 
@@ -769,10 +773,10 @@ Art. 61
 Taxes
 1. Enseignement gymnasial de 9e année
 L’enseignement gymnasial de 9e année est gratuit.
+
 Art. 62
 2. A partir de la 10e année scolaire
 1 L’enseignement à partir de la 10e année scolaire est gratuit. L’alinéa 2 est réservé.
-
 2 Un écolage couvrant au plus 50 pour cent des coûts peut être prélevé pour
 
 a
@@ -836,10 +840,10 @@ Art. 66
 Conventions scolaires intercantonales sur les écolages
 Le Conseil-exécutif est habilité à conclure des conventions sur les contributions aux écolages avec
 d’autres cantons.
+
 8. Protection des données et voies de droit
 Art. 67
 Protection des données
-
 1 Le Conseil-exécutif règle par voie d’ordonnance le traitement et la communication dans les écoles de
 
 données personnelles qui ne sont pas particulièrement dignes de protection.
@@ -850,18 +854,17 @@ Art. 68
 Voies de droit
 1 Les décisions qui sont rendues en vertu de la présente loi sont susceptibles de recours devant la
 
-Direction de l’instruction publique. L’alinéa 4 est réservé.
-2 Les décisions et les décisions sur recours de la Direction de l’instruction publique peuvent être
+Direction de l'instruction publique. L'alinéa 4 est réservé.
+2 Les décisions et les décisions sur recours de la Direction de l'instruction publique peuvent être
 
 attaquées conformément aux dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction
 administratives (LPJA) [RSB 155.21].
-3 Les recours en contestation de notes de bulletin et de résultats d’examen ne sont examinés qu’au
+3 Les recours en contestation de notes de bulletin et de résultats d'examen ne sont examinés qu'au
 
 regard des violations du droit.
-4 Si l’enseignement gymnasial de 9e année est dispensé dans un établissement communal de la scolarité
+4 Les décisions rendues en vertu de la présente loi par des autorités communales sont susceptibles de
 
-obligatoire, les dispositions relatives aux voies de droit de la législation sur l’école obligatoire sont
-applicables.
+recours conformément aux dispositions de la législation sur l'école obligatoire. [Teneur du 21. 3. 2012]
 9. Exécution
 Art. 69
 Conseil-exécutif
@@ -906,8 +909,8 @@ Art. 72
 Procédures pendantes
 Les procédures pendantes sont réglées par l’autorité compétente en vertu de l’ancien droit. Les voies de
 droit sont régies par l’ancien droit.
-Art. 73
 
+Art. 73
 Commissions
 Les commissions constituées en vertu de l’ancien droit restent en exercice jusqu’à la fin de la période de
 fonction et accomplissent les nouvelles tâches qui leur sont attribuées dès l’entrée en vigueur de la
@@ -951,3 +954,5 @@ de la loi sur la procédure pénale applicable aux mineurs (LiCPM); en vigueur d
 1.2.2011 L
 ROB 11–105 (II.); L sur la péréquation financière et la compensation des charges (LPFC); en vigueur dès
 le 1. 8. 2012 [ACE no 2206 du 21.12.2011 – ROB 12–11]
+21.3.2012 L
+ROB 12–61 (II.); L sur l'école obligatoire (LEO); en vigueur dès le 1. 8. 2013

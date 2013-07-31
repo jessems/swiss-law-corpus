@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.12"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/131526/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/131530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23395"
 format: "pdf"
 ---
@@ -845,9 +845,11 @@ Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]) 
 3 Beschwerden gegen Zeugnisnoten und Prüfungsergebnisse werden nur auf Rechtsverletzungen hin
 
 überprüft.
-4 Wird der gymnasiale Unterricht im 9. Schuljahr an kommunalen Volksschulen angeboten, gelten die
+4 Gegen Verfügungen, die gestützt auf dieses Gesetz von kommunalen Behörden erlassen werden, kann
 
-Rechtspflegebestimmungen der Volksschulgesetzgebung.
+Beschwerde gemäss den Bestimmungen der Volksschulgesetzgebung geführt werden. [Fassung vom 21.
+3. 2012]
+
 9. Vollzug
 Art. 69
 Regierungsrat
@@ -907,8 +909,8 @@ SStG; BSG 102.1)
 3. Volksschulgesetz vom 19. März 1992 (VSG; BSG 432.210)
 4. Gesetz vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung
 (BerG; BSG 435.11)
-5. Gesetz vom 19. Juni 2003 über die Berner Fachhochschule (FaG; BSG 435.411)
 
+5. Gesetz vom 19. Juni 2003 über die Berner Fachhochschule (FaG; BSG 435.411)
 6. Gesetz vom 5. September 1996 über die Universität (Universitätsgesetz, UniG; BSG 436.11)
 7. Gesetz vom 8. September 2004 über die deutschsprachige Pädagogische Hochschule (PHG;
 BSG 436.91)
@@ -941,3 +943,5 @@ zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnu
 
 1.2.2012 G
 über den Kindes- und Erwachsenenschutz, BAG 12 –47 (Art. 84), in Kraft am 1. 1. 2013
+21.3.2012 G
+Volksschulgesetz, BAG 12–61 (II.), in Kraft am 1. 8. 2013
