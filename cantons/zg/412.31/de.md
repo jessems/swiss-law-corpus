@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.31"
 title: "Gesetz über das Dienstverhältnis und die Besoldung der Lehrpersonen an den gemeindlichen Schulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.31/versions/931/show_as_json"
+version: "2013-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.31/versions/1293/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20400"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Dienstverhältnis und die Besoldung der Lehrpersonen an den 
 
 (Lehrpersonalgesetz)
 
-Vom 21. Oktober 1976 (Stand 1. August 2010)
+Vom 21. Oktober 1976 (Stand 1. August 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 \*
 
-<sup>1</sup> Dieses Gesetz regelt die Rahmenbedingungen für die Anstellung der gemeindlichen Schulleitungen und Lehrpersonen sowie die Kantonsbeiträge anderen Besoldungen.
+<sup>1</sup> Dieses Gesetz regelt die Rahmenbedingungen für die Anstellung der gemeindlichen Schulleitungen und Lehrpersonen sowie die Kantonsbeiträge an deren Besoldungen.
 
 <sup>2</sup> … \*
 
@@ -102,7 +102,7 @@ beschliesst:
   -  Schulische Heilpädagoginnen und -pädagogen, Sonderschullehrpersonen sowie Lehrpersonen der Werkschule mit Lehrdiplom in Schulischer Heilpädagogik und Sekundarlehrdiplom, Masterabschluss für Schulische Heilpädagogik und Sekundarlehrdiplom, Sonderschullehrdiplom und Sekundarlehrdiplom oder Werkschullehrdiplom und Sekundarlehrdiplom: Klassen 15 – 18 plus Zulage
   -  Fachlehrpersonen mit einem Diplom für eines oder mehrere der nachstehenden Fächer aber ohne Sekundarlehrdiplom phil. I oder II oder ohne Masterabschluss einer Pädagogischen Hochschule: Turnen, Werken, Bildnerisches Gestalten, Musik, Textiles Werken, Hauswirtschaft, Sprachen, Informatik, Maschinenschreiben: Klassen 14 – 17
 - D. Schulleitungsfunktionen
-  -  Schulhausleiterinnen und -leiter: Klassen 17 – 20
+  -  Schulleiterinnen und -leiter: Klassen 17 – 20
   -  Prorektorinnen und Prorektoren: Klassen 18 – 21
   -  Rektorinnen und Rektoren: Klassen 19 – 22
 
@@ -312,6 +312,7 @@ GS 20, 739
 | 31.01.2008 | 01.01.2008 | § 18 | totalrevidiert | GS 29, 693 |
 | 31.01.2008 | 01.01.2008 | § 21<sup>bis</sup> | totalrevidiert | GS 29, 693 |
 | 06.05.2010 | 01.08.2010 | § 6<sup>ter</sup> Abs. 4 | geändert | GS 30, 531 |
+| 23.05.2013 | 01.08.2013 | § 6 Abs. 2, D., a) | geändert | GS 2013/046 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -330,6 +331,7 @@ GS 20, 739
 | § 5<sup>ter</sup> | 30.08.2007 | 01.01.2008 | aufgehoben | GS 29, 373 |
 | § 6 Abs. 1 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 267 |
 | § 6 Abs. 2 | 31.01.2008 | 01.01.2008 | geändert | GS 29, 693 |
+| § 6 Abs. 2, D., a) | 23.05.2013 | 01.08.2013 | geändert | GS 2013/046 |
 | § 6 Abs. 3 | 31.01.2008 | 01.01.2008 | aufgehoben | GS 29, 693 |
 | § 6 Abs. 5 | 31.01.2008 | 01.01.2008 | geändert | GS 29, 693 |
 | § 6 Abs. 6 | 01.09.1994 | 01.01.1995 | geändert | GS 24, 535 |
