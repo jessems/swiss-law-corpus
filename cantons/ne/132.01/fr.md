@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.01"
 title: "Règlement d'exécution de la loi sur l'harmonisation des registres officiels de personnes et le contrôle des habitants"
 lang: "fr"
-version: "2010-06-15"
-source: "https://www.lexfind.ch/tolv/61141/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61142/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11560"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Règlement
 d'exécution de la loi sur l'harmonisation des registres
 officiels de personnes et le contrôle des habitants
 (RHRCH)
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'harmonisation des registres des habitants et d'autres
@@ -37,18 +41,19 @@ Harmonisation des registres
 Section première: autorités compétentes
 Département
 
-Article premier 1Le Département de l'économie (abrégé ci-après: DEC) est
-le département compétent en matière d'harmonisation des registres officiels de
-personnes.
+Article premier4) 1Le Département de l'économie et de l'action sociale
+(abrégé ci-après: DEAS) est le département compétent en matière
+d'harmonisation des registres officiels de personnes.
 2
 
 Il en est l'autorité de surveillance.
 
 Service et office
 
-Art. 2 Le DEC exerce ses tâches par l'intermédiaire du service de l'économie
-dont l'organe d'exécution est l'office cantonal de la statistique (abrégé ci-après:
-STAT) qui veille à la bonne exécution de l'harmonisation des registres.
+Art. 2 Le DEAS exerce ses tâches par l'intermédiaire du service de
+l'économie dont l'organe d'exécution est l'office cantonal de la statistique
+(abrégé ci-après: STAT) qui veille à la bonne exécution de l'harmonisation des
+registres.
 
 Service
 informatique
@@ -59,9 +64,6 @@ SIEN), se charge des tâches informatiques et techniques.
 Registres
 
 Art. 4 En collaboration avec le SIEN, sont tenus sous forme électronique:
-a) le registre des habitants;
-b) le registre des électeurs.
-
 o
 
 FO 2010 N 22
@@ -71,10 +73,17 @@ RS 431.02
 RS 431.021
 3)
 RSN 132.0
+4)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013
 
 1
 
 132.01
+a) le registre des habitants;
+b) le registre des électeurs.
 Communes:
 1. Registres
 
@@ -138,11 +147,14 @@ habitants.
 Section 3: numéro de bâtiment et de logement
 Principe
 
+2
+
 Art. 11 Dans le cadre de l'harmonisation des registres, un numéro de
 bâtiment (identificateur fédéral de bâtiment, EGID) et un numéro de logement
 (identificateur fédéral de logement, EWID) sont attribués, par le service
 communal, à chaque personne inscrite dans le registre des habitants.
 
+132.01
 Logement
 
 Art. 12 1Chaque logement doit pouvoir être aisément identifié sans
@@ -151,9 +163,6 @@ Art. 12 1Chaque logement doit pouvoir être aisément identifié sans
 
 A cette fin et en cas de nécessité, l'accès au logement doit être assuré.
 
-2
-
-132.01
 3
 
 Dans les bâtiments complexes, les communes peuvent choisir de numéroter
@@ -182,8 +191,8 @@ systématiquement à disposition de l'administration cantonale au travers de la
 BDP, aux fins de gestion administrative ou dans un but statistique.
 2
 
-Sur la proposition du STAT, en collaboration avec le SIEN, le DEC établit des
-directives concernant la procédure de consultation, la transmission et
+Sur la proposition du STAT, en collaboration avec le SIEN, le DEAS établit
+des directives concernant la procédure de consultation, la transmission et
 l'utilisation réciproques des données entre l'Etat et les communes.
 2. des registres
 des habitants
@@ -199,7 +208,7 @@ Contrôle des habitants
 Section première: autorités compétentes
 Département
 
-Art. 16 1Le Département de la justice, de la sécurité et des finances (DJSF)
+Art. 165) 1Le Département de la justice, de la sécurité et de la culture (DJSC)
 est le département compétent en matière de contrôle des habitants.
 2
 
@@ -207,13 +216,23 @@ Il en est l'autorité de surveillance.
 
 Service et office
 
-Art. 17 1Le DJSF exerce ses tâches par l'intermédiaire du service de la
+Art. 17 1Le DJSC exerce ses tâches par l'intermédiaire du service de la
 justice dont l'organe d'exécution est l'office cantonal de la population (désigné
 ci-après: OCPO).
 2
 
-Outre les attributions qui sont conférées par la loi et le DJSF, l'OCPO:
+Outre les attributions qui sont conférées par la loi et le DJSC, l'OCPO:
 
+5)
+
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013
+
+3
+
+132.01
 a) veille à ce que les dispositions sur le contrôle des habitants soient
 appliquées de façon uniforme par les personnes préposées au contrôle des
 habitants;
@@ -222,10 +241,6 @@ c) élabore les directives nécessaires et les fait appliquer;
 d) établit, après consultation des personnes préposées au contrôle des
 habitants, les formulaires-type concernant, notamment, l'attestation de
 domicile, l'attestation de séjour et la déclaration de domicile;
-
-3
-
-132.01
 e) assure la formation des personnes préposées au contrôle des habitants et
 de leurs suppléants.
 
@@ -265,16 +280,15 @@ En outre, elle peut contenir les renseignements suivants:
 a) la langue maternelle;
 b) la filiation complète;
 c) la profession;
+4
+
+132.01
 d) le nom et l'adresse de l'employeur et, pour les personnes indépendantes, le
 lieu de travail;
 e) les autres nationalités;
 f) les relations familles (liens avec le conjoint ou les enfants mineurs);
 g) le représentant légal éventuel;
 h) les noms usuels ou de célibataire.
-
-4
-
-132.01
 3
 
 En cas de séjour (art. 44, al. 3 LHRCH), chaque personne de nationalité
@@ -357,15 +371,14 @@ Contenu
 Art. 22 1En plus des renseignements figurant dans la déclaration d'arrivée, le
 registre communal des habitants doit contenir les informations à caractère
 technique suivantes:
+5
+
+132.01
 a) les numéros d'identification individuels (numéro de personnes, NAVS13);
 b) le genre de papiers déposés;
 c) le type d'autorisation de séjour (pour les personnes de nationalité
 étrangère);
 d) les relations "ménage" (personnes vivant dans le même logement);
-
-5
-
-132.01
 e) l'adresse par les numéros EGID, EWID, administratifs ou autres du bâtiment
 et du logement;
 f) les autres types d'adresses (autres lieux de séjour éventuels, domicile
@@ -411,7 +424,7 @@ Dispositions finales
 Abrogation
 
 Art. 25 Le règlement d'exécution de la loi sur le contrôle des habitants
-(RLCdH), du 23 décembre 19984), est abrogé.
+(RLCdH), du 23 décembre 19986), est abrogé.
 
 Entrée en vigueur
 et publication
@@ -427,7 +440,7 @@ Le présent règlement entre en vigueur le 15 juin 2010.
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-4)
+6)
 
 6
 
