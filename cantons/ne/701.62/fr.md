@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.62"
 title: "Arrêté concernant l'adoption du plan directeur cantonal des chemins pour piétons et des chemins de randonnée pédestre"
 lang: "fr"
-version: "2007-07-04"
-source: "https://www.lexfind.ch/tolv/53339/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/225868/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10034"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ des chemins pour piétons et des chemins de randonnée
 pédestre
 
 Etat au
-4 juillet 2007
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les chemins pour piétons et les chemins de randonnée
@@ -32,22 +32,22 @@ arrête:
 
 Article premier Le plan directeur cantonal des chemins pour piétons et des
 chemins de randonnée pédestre est adopté.
-Art. 23) Le Département de la gestion du territoire est chargé de sa gestion.
-Art. 34) 1Le Département de la gestion du territoire est chargé de l'application
-du présent arrêté qui entre immédiatement en vigueur.
+Art. 23) Le Département du développement territorial et de l'environnement
+(ci-après: le département) est chargé de sa gestion.
+Art. 34) 1Le département est chargé de l'application du présent arrêté qui
+entre immédiatement en vigueur.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-RLN XVI 11
-1)
-RS 704
-2)
-RSN 701.6
-3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 4 juillet 2007 (FO 2007 N° 50)
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 4 juillet 2007 (FO 2007 N° 50)
+FO 2010 No
+1) RS 704
+2) RSN 701.6
+3) Teneur selon A du 4 juillet 2007 (FO 2007 N° 50). Dans tout le texte, la désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+31), avec effet au 1er août 2013.
+4) Teneur selon A du 4 juillet 2007 (FO 2007 N° 50)
 
 1
