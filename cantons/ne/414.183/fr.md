@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.183"
 title: "Règlement concernant la formation pour adultes de mécapraticien-mécapraticienne et opérateur-opératrice selon un système modulaire"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/62636/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62639/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11852"
 format: "pdf"
 ---
@@ -15,13 +15,12 @@ juin
 2007
 
 Règlement
-concernant la formation pour adultes de
-mécapraticien-mécapraticienne et opérateur-opératrice
-selon un système modulaire
+concernant la formation pour adultes de mécapraticienmécapraticienne et opérateur-opératrice selon un système
+modulaire
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -394,17 +393,17 @@ d'examen
 
 Art. 14 Les examens portent sur les branches suivantes:
 Dans le cadre du Niveau de base (module):
-a) Travaux pratiques
+a) Travaux pratiques;
 b) Connaissances professionnelles.
 Pour les niveaux I et II, chaque module de pratique se termine par un examen.
 Les détails sont définis dans une directive séparée.
 Dans le cadre du Niveau I:
-a) Travaux pratiques (examens des différents modules)
-b) Connaissances professionnelles (examen de module)
+a) Travaux pratiques (examens des différents modules);
+b) Connaissances professionnelles (examen de module);
 c) Culture générale (examen de module).
 Dans le cadre du Niveau II:
-a) Travaux pratiques (examens des différents modules + TPI)
-b) Connaissances professionnelles (examen de module)
+a) Travaux pratiques (examens des différents modules + TPI);
+b) Connaissances professionnelles (examen de module);
 c) Culture générale (examen de module).
 
 Matière d'examen
@@ -486,10 +485,10 @@ examens théoriques et pratiques de fin de module sont précisés dans des
 directives.
 2
 
-Une note globale exprime le résultat de l'examen de fin de module ; elle se
+Une note globale exprime le résultat de l'examen de fin de module; elle se
 calcule d'après les notes de branches suivantes:
-a) Travaux pratiques (compte double)
-b) Enseignement professionnel (moyenne des notes d'école)
+a) Travaux pratiques (compte double);
+b) Enseignement professionnel (moyenne des notes d'école);
 c) Connaissances professionnelles.
 3
 
@@ -546,7 +545,7 @@ Enseignement professionnel
 (moyenne des notes d'école)
 La note globale correspond à la somme des notes de
 Culture générale
-branches, divisées par 2; elle est arrondie à la première
+branches, divisée par 2; elle est arrondie à la première
 décimale. L'examen est réussi si la note globale est égale
 ou supérieure à 4,0
 Module de "Culture générale 1 (CG1)"
@@ -642,9 +641,8 @@ document séparé indiquant la filière choisie.
 Voies de droit
 
 Art. 223) Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours au Département de l'éducation, de la culture et des
-sports, puis auprès du Tribunal cantonal, conformément à la loi sur la
-procédure et la juridiction administratives (LPJA), du 27 juin 19794).
+faire l'objet d'un recours au Département de l'éducation et de la famille (ciaprès: le département), puis auprès du Tribunal cantonal, conformément à la
+loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19794).
 
 TITRE III
 Dispositions finales
@@ -679,8 +677,7 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 3
 
-Le Département de l'éducation, de la culture et des sports est chargé de
-l'application du présent règlement.
+Le département est chargé de l'application du présent règlement.
 
 3)
 
@@ -689,7 +686,11 @@ l'application du présent règlement.
 
 Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
 er
-N°51) avec effet au 1 janvier 2011
+N°51) avec effet au 1 janvier 2011. Dans tout le texte, la désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 RSN 152.130
 FO 2003 N° 45
 
