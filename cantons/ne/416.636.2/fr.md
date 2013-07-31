@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.636.2"
 title: "Règlement des membres de la direction et du personnel d'enseignement et de recherche de la Haute école neuchâteloise (HEN)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61656/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/225844/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11650"
 format: "pdf"
 ---
@@ -16,11 +16,11 @@ septembre
 
 Règlement
 des membres de la direction et du personnel
-d'enseignement et de recherche
-de la Haute école neuchâteloise (HEN)
+d'enseignement et de recherche de la Haute école
+neuchâteloise (HEN)
 
 Etat au
-24 mai 2006
+25 mai 2021
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les hautes écoles spécialisées, du 6 octobre 19951);
@@ -55,33 +55,28 @@ fonction.
 2
 
 Les descriptions de fonction sont soumises à l'approbation du Département
-de l'éducation, de la culture et des sports et des intéressés.
+de la formation, de la digitalisation et des sports et des intéressés.
 Notions
 
 Art. 38) Le personnel d'enseignement et de recherche comprend:
-I. Le corps professoral
-a) les professeurs;
 FO 2000 No 71
-1)
-RS 414.71
-2)
-RSN 416.634
-3)
-RSN 416.634.1
-4)
-RSN 416.636
-5)
-RSN 416.636.10
-6)
-RSN 152.510
-7)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-8)
-Teneur selon D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
+1) RS 414.71
+2) RSN 416.634
+3) RSN 416.634.1
+4) RSN 416.636
+5) RSN 416.636.10
+6) RSN 152.510
+7) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
+(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation
+des départements et de la chancellerie d'État, du 25 mai 2021 (FO 2021 N° 21), avec effet
+immédiat.
 
 1
 
 416.636.2
+I. Le corps professoral
+a) les professeurs;
 b) les chargés de cours;
 c) les professeurs invités.
 II. Le corps intermédiaire
@@ -98,8 +93,7 @@ membres de la direction et au personnel d'enseignement et de recherche de la
 HEN.
 2
 
-Les conditions-cadres de la Haute école spécialisée de Suisse occidentale
-(ci-après: HES-SO) prévalent.
+Les conditions-cadres de la Haute école spécialisée de Suisse occidentale (ciaprès: HES-SO) prévalent.
 lI. Création des rapports de service
 Autorité de
 nomination
@@ -117,7 +111,6 @@ Conditions d'accès Art. 7
 
 L'accès à un poste d'enseignement est subordonné à l'acquisition des
 titres didactiques requis.
-
 2
 
 En l'absence des titres d'enseignement requis, il peut être dérogé au principe
@@ -145,20 +138,21 @@ corps professoral pour évaluer la proportion envisagée des différentes tâche
 et missions, à savoir:
 a) les tâches courantes d'enseignement;
 b) les tâches spéciales d'enseignement;
-c) les tâches de recherche appliquée et développement et de transfert de
-technologie;
-d) les missions particulières.
-9)
 
+8)
+
+Teneur selon D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
 Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
-11)
-RSN 152.511.10
-10)
+10) Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
+11) RSN 152.511.10
+9)
 
 2
 
 416.636.2
+c) les tâches de recherche appliquée et développement et de transfert de
+technologie;
+d) les missions particulières.
 3
 
 Pour les besoins de l'organisation de l'école, un dépassement de la charge
@@ -206,8 +200,8 @@ l'étranger
 Art. 13 La compétence de statuer pour chaque cas de déplacement à
 l'étranger, en vertu de l'article 26, alinéa 3, du règlement général d'application
 de la loi sur le statut de la fonction publique, du 15 janvier 1996, est attribuée:
-a) au chef du service de la formation professionnelle pour les déplacements
-des membres de la direction;
+a) au chef du service des formations postobligatoires et de l’orientation pour
+les déplacements des membres de la direction;
 b) à la direction de l'école concernée pour le personnel.
 
 Corps
@@ -237,23 +231,23 @@ Si une invention, un dessin ou un modèle industriel est d'une réelle
 importance économique, son auteur a droit à une rétribution spéciale qui sera
 mesurée équitablement, en tenant compte notamment de la collaboration
 d'autres personnes et de l'usage qui a pu être fait des installations des écoles.
-lV. Dispositions finales
-Abrogations
-
-Art. 1612)
-12)
-
-Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
 
 3
 
 416.636.2
+lV. Dispositions finales
+Abrogations
+
+Art. 1612)
+
 Entrée en vigueur
 
 Art. 1713)
 
+12)
 13)
 
 4
 
+Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1 er août 2004
 Abrogé par D du 28 janvier 2004 (FO 2004 N° 10) avec effet au 1er août 2004
