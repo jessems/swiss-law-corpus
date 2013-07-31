@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "422.211"
 title: "Verordnung über die Berufs- und Weiterbildung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/4815/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/4817/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1326"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Berufs- und Weiterbildung (VBW)
-Vom 7. November 2007 (Stand 1. Januar 2013)
+Vom 7. November 2007 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 4 Abs. 3, 5 Abs. 3, 9 Abs. 3, 10 Abs. 1, 11 Abs. 3, 16 Abs. 2 und
@@ -53,7 +53,6 @@ AGS 2007 S. 397
 422.211
 § 2
 Aufgaben der Berufsbildungskommission
-1
 Die Berufsbildungskommission berät das Departement Bildung, Kultur und Sport
 in strategischen Fragen der Berufsbildung, namentlich betreffend Berufsvorbereitung, berufliche Grundbildung inklusive Berufsmaturität, höhere Berufsbildung
 und Weiterbildung.
@@ -71,6 +70,8 @@ kantonale Projekte der beruflichen Bildung samt ihren Schnittstellen zur
 Volksschule und zu weiterführenden Bildungsgängen,
 e)
 weitere Fragen, die ihr von den Kommissionsmitgliedern oder vom Departement Bildung, Kultur und Sport unterbreitet werden.
+1
+
 § 3
 Rahmenvertrag
 Der Rahmenvertrag wird in der Regel auf 4 Jahre abgeschlossen und jeweils
@@ -83,13 +84,12 @@ Die Kündigungsmodalitäten werden in den Rahmenverträgen geregelt.
 
 § 4
 Leistungsvertrag
+1
 Der jährliche Leistungsvertrag wird während der Laufzeit des Rahmenvertrags in
 der Regel 3 Monate vor Vertragsablauf erneuert.
 2
 Der Leistungsvertrag beinhaltet messbare Leistungsziele, die in der Regel aus den
 Entwicklungszielen im Rahmenvertrag abgeleitet werden.
-1
-
 § 5
 Controlling
 Die Vertragsparteien überprüfen mindestens einmal jährlich gemeinsam den Erfüllungsgrad des Leistungsvertrags und stellen die Auswirkungen auf den Leistungsvertrag des Folgejahrs fest.
@@ -106,9 +106,9 @@ GBW nach.
 422.211
 § 7
 Rechnungslegung
-1
 Die Leistungserbringer führen eine aussagekräftige Rechnungslegung als Grundlage für die Berechnung, Überwachung und Abrechnung des Beitrags im Rahmen des
 Leistungsvertrags sowie für die betriebswirtschaftliche Führung.
+1
 
 2. Berufliche Grundbildung
 2.1. Bildung in beruflicher Praxis
@@ -119,6 +119,7 @@ Die Abteilung Berufsbildung und Mittelschule kann die Bewilligungen befristen
 oder mit Bedingungen oder Auflagen verbinden.
 § 9
 Aufsicht
+1
 Die Aufsicht wird namentlich wahrgenommen durch
 a)
 Betriebsbesuche,
@@ -130,17 +131,15 @@ d)
 Auswertung der Ergebnisse der Qualifikationsverfahren.
 2
 Die Anbietenden der Bildung in beruflicher Praxis haben dem Berufsbildungsinspektorat und den von diesem beigezogenen Fachpersonen die erforderlichen Auskünfte zu erteilen und den Besuch der Lernorte zuzulassen.
-1
-
 § 10
 Anordnung von qualitätssichernden Massnahmen
+1
 Die Abteilung Berufsbildung und Mittelschule kann einen Anbietenden der Bildung in beruflicher Praxis, dessen Bildungsangebot mangelhaft ist, zum Einsatz
 qualitätssichernder Instrumente verpflichten oder selber qualitätssichernde Massnahmen anordnen. Die entstehenden Kosten können dem Anbietenden der Bildung
 in beruflicher Praxis auferlegt werden.
 2
 Ist der Erfolg der beruflichen Grundbildung wegen mangelnder Leistungen der
 oder des Lernenden in Frage gestellt, ordnen der Anbietende der Bildung in beruflicher Praxis und die Berufsfachschule die notwendigen Massnahmen an. Die Abteilung Berufsbildung und Mittelschule ist darüber zu informieren.
-1
 
 3
 
@@ -163,6 +162,7 @@ Für die Bildung der Abteilungen ist die Anzahl Lernende in der zweiten Schulwoc
 Schuljahrs unverändert.
 § 13
 Informationsveranstaltungen
+1
 Die Abteilung Berufsbildung und Mittelschule kann Informationsveranstaltungen
 für Lehrpersonen der Grundbildung und der Vorbereitung auf die Grundbildung
 obligatorisch erklären.
@@ -171,15 +171,12 @@ Die Schulleitungen sind verpflichtet, ihre Lehrpersonen an obligatorisch erklär
 Veranstaltungen teilnehmen zu lassen.
 3
 Die Kosten für Organisation und Durchführung der obligatorisch erklärten Veranstaltungen trägt der Kanton.
-1
-
 § 14
 Mitsprache der Lernenden
+1
 Das Organisationsstatut regelt die Mitsprache der Lernenden.
 2
 Zur Wahrnehmung der Mitsprache können sich die Lernenden organisieren.
-1
-
 § 15
 Schulabsenzen
 Als Entschuldigungsgründe für Schulversäumnisse gelten insbesondere:
@@ -191,7 +188,6 @@ c)
 Erfüllung gesetzlicher Pflichten,
 d)
 auswärtige Arbeit, wenn zufolge der Entfernung des Arbeitsorts der Schulbesuch nicht zugemutet werden kann, jedoch höchstens während zwei Schultagen pro Semester.
-
 1
 
 1)
@@ -208,11 +204,11 @@ Arbeitsbelastung im Betrieb ist kein Grund für eine Schulabsenz.
 Der Besuch der Pflichtfächer an den Berufsfachschulen und der Besuch der überbetrieblichen Kurse und vergleichbarer dritter Lernorte ist obligatorisch. Die Organisationen der Arbeitswelt legen Zeitpunkt und Dauer von überbetrieblichen Kursen
 und vergleichbaren dritten Lernorten unter Berücksichtigung der bundesrechtlichen
 Vorgaben und in Abstimmung mit den übrigen Lernorten fest.
-
 3
 
 § 16
 Disziplinarmassnahmen
+1
 Neben den in § 22 GBW geregelten Disziplinarmassnahmen stehen der Schulleitung folgende Disziplinarbefugnisse zu:
 a)
 schriftlicher Verweis,
@@ -232,7 +228,6 @@ Die begründete Wegweisung von einzelnen Unterrichtslektionen durch die Lehrpers
 3
 Bussengelder sind für Veranstaltungen von Lernenden oder gemeinnützige Zwecke
 zu verwenden.
-1
 
 2.2.2. Nicht vom Kanton geführte öffentliche Berufsfachschulen
 § 17
@@ -259,7 +254,6 @@ Sitzungen des Schulvorstands mit beratender Stimme teil.
 422.211
 § 19
 Aufgaben des Schulvorstands
-1
 Neben den Aufgaben gemäss § 17 GBW ist der Schulvorstand zuständig für
 a)
 den Erlass ergänzender Vorschriften über Organisation und Betrieb der Schule, namentlich das Absenzen- und Urlaubswesen,
@@ -275,21 +269,22 @@ Der Schulvorstand kann die Kompetenzen des Personalwesens ganz oder teilweise
 an die Schulleitung delegieren.
 3
 Die Schulleitung ist in jedem Fall vor allen Personalentscheiden anzuhören.
+1
+
 § 20
 Schulleitung
+1
 Die Berufsfachschule steht unter der Leitung einer Rektorin beziehungsweise eines
 Rektors.
 2
 Die Aufgaben und Befugnisse der Rektorin beziehungsweise des Rektors sowie
 der weiteren Mitglieder der Schulleitung werden vom Schulvorstand festgelegt.
-1
-
 § 21
 Lehrpersonenkonferenz
-1
 Die Lehrpersonen jeder Berufsfachschule bilden eine Konferenz.
 2
 Das Organisationsstatut regelt Organisation, Aufgaben und Befugnisse der Lehrpersonenkonferenz sowie Art der Vertretung im Schulvorstand.
+1
 
 2.2.3. Schulübergreifende Sitzungen und Konferenzen
 § 22
@@ -337,32 +332,29 @@ Anpassung der Ausbildung
 Bei Vorliegen wichtiger Gründe kann die Abteilung Berufsbildung und Mittelschule nach Anhörung der lernenden Person und der Anbietenden der Bildung in beruflicher Praxis die Ausbildungszeit verkürzen oder verlängern.
 § 27
 Fachpersonen für fachkundige individuelle Begleitung
+1
 Jede Berufsfachschule stellt für die fachkundige individuelle Begleitung (FIB)
 ihren Lernenden eine oder mehrere Fachpersonen zur Verfügung.
 2
 Die Berufsfachschulen sorgen dafür, dass die für die FIB zuständigen Fachpersonen über ausreichende Qualifikationen verfügen.
-1
-
 § 28
 Situationsanalyse
+1
 Die für die FIB zuständigen Fachpersonen erstellen auf Anfrage der einzelnen
 Lernenden, eines Anbietenden der Bildung in beruflicher Praxis, einer Lehrperson
 oder einer erziehungsberechtigten Person unentgeltlich eine erste allgemeine Situationsanalyse.
-
-1
 
 7
 
 422.211
 § 29
-
-FIB bei beruflicher Grundbildung
-mit Berufsattest
-1
+FIB bei beruflicher Grundbildung mit Berufsattest
 Nach Erstellung der Situationsanalyse können Lernende in der zweijährigen beruflichen Grundbildung mit Berufsattest unentgeltliche FIB beanspruchen.
 2
 Die Begleitung umfasst alle Lernorte und auch das Umfeld der Lernenden, soweit
 diese mit der Ausbildung zusammenhängt.
+1
+
 § 30
 Durchführung der FIB und anderer Angebote
 Die für die FIB zuständige Fachperson bietet ihrer Kompetenz entsprechend fachkundige individuelle Begleitung an.
@@ -377,15 +369,16 @@ hin. *
 
 § 31
 FIB ausserhalb der beruflichen Grundbildung mit Berufsattest
+1
 Beanspruchen Lernende ausserhalb der zweijährigen beruflichen Grundbildung mit
 Berufsattest Leistungen im Sinne von § 30 dieser Verordnung, müssen sie allfällige
 Kosten übernehmen.
-1
-
 § 32
 Qualitätssicherung
-1
 Für die Qualitätssicherung im Bereich der FIB ist die Schulleitung zuständig.
+
+1
+
 § 33
 Schulärztlicher Dienst
 Die Aufgaben des schulärztlichen Dienstes richten sich sinngemäss nach
@@ -433,6 +426,7 @@ Stillschweigen zu wahren.
 
 § 36
 Nichterscheinen zur Prüfung und unredliches Verhalten
+1
 Das Qualifikationsverfahren gilt in folgenden Fällen als nicht bestanden
 a)
 unentschuldigtes Nichterscheinen zur Prüfung,
@@ -447,7 +441,6 @@ weitere Vorgehen.
 3
 Das gesamte Qualifikationsverfahren kann frühestens beim nächsten ordentlichen
 Prüfungstermin wiederholt werden.
-1
 
 9
 
@@ -460,30 +453,28 @@ Quellen überprüfen. Die anonymisierten Abschlussarbeiten können dazu vervielf
 zum direkten Vergleich mit einer Arbeit ihrer Lernenden herausgegeben werden.
 § 38
 Information der Kandidatinnen und Kandidaten
-1
 Die Kandidatinnen und Kandidaten sind vor Beginn des Qualifikationsverfahrens
 durch die Berufsfachschule schriftlich auf die Folgen des unentschuldigten Nichterscheinens zur Prüfung und des unredlichen Verhaltens aufmerksam zu machen.
+
+1
+
 § 39
 Prüfungslokale
 Die subventionierten Räumlichkeiten und Einrichtungen von Institutionen der
 Berufsbildung sind für die Durchführung der Qualifikationsverfahren und Schlussfeiern sowie für die Ausstellung der Prüfungsarbeiten unentgeltlich zur Verfügung
 zu stellen.
-
 1
 
 § 40
 Überwachung
+1
 Die Prüfungsleitungen und Berufinspektorinnen beziehungsweise Berufsinspektoren haben Zutritt zu den Prüfungen.
 2
 Aus wichtigen Gründen, namentlich bei Befangenheit, kann die Abteilung für Berufsbildung und Mittelschule Expertinnen und Experten vom Einsatz bei den Qualifikationsverfahren ausschliessen.
-1
-
 § 41
 Instruktionskurse für Expertinnen und Experten
-Die Abteilung Berufsbildung und Mittelschule ordnet Instruktionskurse für Expertinnen und Experten an.
-
 1
-
+Die Abteilung Berufsbildung und Mittelschule ordnet Instruktionskurse für Expertinnen und Experten an.
 § 42
 Qualifikationsentscheid
 Die mit der Durchführung des Qualifikationsverfahrens Beauftragten melden alle
@@ -525,8 +516,8 @@ Die Abteilung Berufsbildung und Mittelschule stellt die Ausweise in der Regel de
 Anbietenden der Bildung in beruflicher Praxis zu.
 § 45
 Diplome an höheren Fachschulen
-Das Diplom wird von der Schule ausgestellt und von der Schulleiterin beziehungsweise dem Schulleiter sowie bei kantonalen Schulen von der Vorsteherin beziehungsweise dem Vorsteher des Departements Bildung, Kultur und Sport unterzeichnet.
 1
+Das Diplom wird von der Schule ausgestellt und von der Schulleiterin beziehungsweise dem Schulleiter sowie bei kantonalen Schulen von der Vorsteherin beziehungsweise dem Vorsteher des Departements Bildung, Kultur und Sport unterzeichnet.
 
 11
 
@@ -574,14 +565,12 @@ Erfolgt der Rückzug der Anmeldung vor Schulbeginn unter Beilage eines amtlich
 genehmigten Lehrvertrags oder einer Aufnahmebestätigung einer weiterführenden
 Schule, wird die Hälfte der Gebühr für das Aufnahmeverfahren in der Höhe von
 Fr. 150.– von der Kantonalen Schule für Berufsbildung zurück erstattet.
-
 1
 
 § 48
 Auslagen
 Berufslernende und Studierende haben die Auslagen, namentlich für Unterrichtsmaterial, Drucksachen, Modellmaterial, Lager, Projektwochen, Exkursionen und
 Transportkosten, selber zu tragen.
-
 1
 
 12
@@ -620,6 +609,7 @@ nach Absatz 1 und 2 ermittelte Pflichtlektionenzahl durch die Anzahl Jahre der g
 
 § 52
 Berufliche Grundbildung mit Berufsattest
+1
 Abteilungen in der beruflichen Grundbildung mit Berufsattest dürfen nicht weniger
 als 6 Lernende und nicht mehr als 18 Lernende aufweisen. Die Abteilung wird erst
 ab einer Anzahl von 19 Lernenden geteilt. Ausnahmen bewilligt die Abteilung Berufsbildung und Mittelschule.
@@ -629,7 +619,6 @@ Die Pflichtlektionenpauschale wird bei Abteilungen mit 6–12 Lernenden um
 16–18 Lernenden um 50 % erhöht.
 3
 Der massgebende Zeitpunkt für die Abteilungsbildung bestimmt sich nach § 12.
-1
 
 13
 
@@ -652,7 +641,7 @@ der Vorbereitung auf die berufliche Grundbildung an einer nach § 15 GBW bezeich
 § 55
 Wohnsitz und Lehrort
 1
-Massgebend ist im innerkantonalen Verhältnis der zivilrechtliche und iminterkantonalen Verhältnis der stipendienrechtliche Wohnsitz. *
+Massgebend ist im innerkantonalen Verhältnis der zivilrechtliche und im interkantonalen Verhältnis der stipendienrechtliche Wohnsitz. *
 2
 Als Lehrort gilt jene Gemeinde, in der die Betriebsstätte liegt, welche die Lernenden mindestens während der Hälfte eines Lehrjahrs beschäftigt. Bei kürzerer Beschäftigungsdauer gilt der Sitz des Unternehmens als Lehrort.
 3
@@ -671,11 +660,11 @@ der zweiten Schulwoche.
 Die Gemeindebeiträge werden drei Monate nach Schulbeginn zur Zahlung fällig.
 § 57
 Rechnungsstellung durch die kantonale Schule für Berufsbildung
-1
 Die Gemeindebeiträge werden für jedes Semester in Rechnung gestellt.
 2
 Massgebender Stichtag für die Bestimmung der Wohnsitzgemeinde ist der Montag
 der zweiten Schulwoche jedes Semesters.
+1
 
 14
 
@@ -684,31 +673,27 @@ der zweiten Schulwoche jedes Semesters.
 
 Die Gemeindebeiträge werden drei Monate nach Semesterbeginn zur Zahlung
 fällig.
-
 § 58
 Einsichtsrecht
+1
 Die Gemeinden sind befugt, Einsicht in die Voranschläge und Rechnungen der
 nach § 15 GBW bezeichneten Berufsfachschulen zu nehmen.
-
-1
-
 § 59
 Erziehungsheime und Anstalten
+1
 Erziehungsheime und Anstalten übernehmen für ihre Berufslernenden bei innerkantonalem Schulbesuch die Gemeindebeiträge der besuchten Schule und bei ausserkantonalem Schulbesuch die Beiträge gemäss den interkantonalen Vereinbarungen 1).
 2
 Bei externem Schulbesuch der einzelnen Berufslernenden entrichtet der Kanton
 den Erziehungsheimen und Anstalten einen Pauschalbeitrag in der Höhe des Gemeindebeitrags für kantonale Angebote.
-1
-
 § 60
 Kantonale Angebote
+1
 Der Gemeindebeitrag für kantonale Angebote berechnet sich nach § 49 Abs. 6 und
 7 GBW. Er beträgt per 30. Juni 2007 Fr. 4'821.–.
 
-1
-
 4.2.4. Lehrwerkstätten, überbetriebliche Kurse und vergleichbare
-Angebote, Kurse zur Bildung von Berufsbildungsverantwortlichen
+Angebote, Kurse zur Bildung von
+Berufsbildungsverantwortlichen
 § 61
 Lehrwerkstätten
 1
@@ -792,34 +777,30 @@ das jeweilige Jahr Ausnahmen von der gemäss § 64 Abs. 2 errechneten Pauschale
 bewilligen.
 § 66
 Innerkantonale schulische Qualifikationsverfahren
+1
 Externe Expertinnen und Experten werden für ihre Mitwirkung bei schulischen
 Qualifikationsverfahren nach § 64 entschädigt, soweit sie nicht im Rahmen des Berufsauftrags und Pensums zur Mitwirkung verpflichtet sind.
-
-1
-
 § 67
 Ausserkantonale Qualifikationsverfahren
+1
 Werden Kandidatinnen und Kandidaten anderen Kantonen zugewiesen, richten
 sich die Entschädigungen nach den Bestimmungen dieser Kantone.
 2
 Für interkantonal ausgearbeitete Prüfungen und Prüfungsmodule kann der Kanton
 anteilsmässig Kostenbeiträge leisten.
-1
-
 § 68
 Abrechnungsmodus bei Qualifikationsverfahren
+1
 Die mit der Durchführung der Qualifikationsverfahren Beauftragten erstellen die
 Abrechnung.
 2
 Die Abteilung Berufsbildung und Mittelschule prüft die Abrechnung und überweist
 den Rechnungsbetrag.
-1
-
 § 69
 
 Zwischen- und Sonderprüfungen sowie Validierung nicht formal erworbener Bildung *
 1
-Vorbereitung, Durchführung und Nachbearbeitung von Zwischen- undSonderprüfungen sowie die Validierung nicht formal erworbener Bildungwerden nach folgenden Ansätzen vergütet: *
+Vorbereitung, Durchführung und Nachbearbeitung von Zwischen- und Sonderprüfungen sowie die Validierung nicht formal erworbener Bildungwerden nach folgenden Ansätzen vergütet: *
 a)
 pauschal Fr. 320.– für den ganzen Tag,
 b)
@@ -915,22 +896,21 @@ Belegen die Berufsfachschulen die Bauten nur teilweise, werden die Baukosten
 anteilsmässig angerechnet.
 § 73
 Kosteneinheiten (KE)
+1
 Bei Neu- und Umbauten wird die Höhe der als beitragsberechtigt anerkannten
 Ausgaben durch Kosteneinheiten bestimmt.
 2
 Die massgebenden Kosteneinheiten sind im Anhang geregelt. Der Wert einer Kosteneinheit beträgt Fr. 450'000.–. Erhöht oder senkt sich der Zürcher Baukostenindex
 (Stand per 1. April 2007 = 106.2 Punkte, Basis April 2005 = 100 Punkte) um jeweils
 10 Punkte, erhöht oder senkt sich der Wert der Kosteneinheit um jeweils 10 %.
-1
-
 § 74
 Minergie-Standard
+1
 Der Wert der Kosteneinheiten basiert auf dem Minergie-Standard.
 2
 Wird auf den Minergie-Standard verzichtet, reduziert sich der Wert einer Kosteneinheit um 6 %.
 3
 Er erhöht sich bei Berücksichtigung des Standards Minergie-P um 7 %.
-1
 
 19
 
@@ -959,16 +939,15 @@ ein Gesuch um Zusicherung des Kantonsbeitrags zu stellen.
 Das Gesuch hat den Bedürfnisnachweis und den Entwurf des Mietvertrags zu enthalten.
 § 77
 Anrechenbare Mietzinse
-Anrechenbar sind 90 % der marktüblichen Nettomietzinse.
-
 1
+Anrechenbar sind 90 % der marktüblichen Nettomietzinse.
 
 4.3.3. Zweckentfremdung
 § 78
 Erlös bei Zweckentfremdung
 1
-Die Abteilung Berufsbildung und Mittelschule kann Staatsbeiträge zurückfordern,
-wenn Berufsfachschulbauten vor Ablauf von 25 Jahren dauernd ihrem Zweck entfremdet werden. Der zurückzuzahlende Beitrag reduziert sich pro Jahr seit Inbetriebnahme der Baute um je 4 %.
+Die Abteilung Berufsbildung und Mittelschule kann Kantonsbeiträge zurückfordern, wenn Berufsfachschulbauten vor Ablauf von 25 Jahren dauernd ihrem Zweck
+entfremdet werden. Der zurückzuzahlende Beitrag reduziert sich pro Jahr seit Inbetriebnahme der Baute um je 4 %. *
 
 4.4. Höhere Berufsbildung
 § 79
@@ -1065,6 +1044,7 @@ Beschluss
 14.03.2012
 07.11.2012
 07.11.2012
+05.12.2012
 
 Inkrafttreten
 01.08.2010
@@ -1087,6 +1067,7 @@ Inkrafttreten
 01.08.2012
 01.01.2013
 01.01.2013
+01.08.2013
 
 Element
 § 23
@@ -1109,6 +1090,7 @@ Titel 4.2.6.
 § 79 Abs. 1
 § 46 Abs. 1, lit. f)
 § 46 Abs. 1, lit. i)
+§ 78 Abs. 1
 
 Änderung
 totalrevidiert
@@ -1131,6 +1113,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 
 AGS Fundstelle
 AGS 2010 S. 89
@@ -1153,6 +1136,7 @@ AGS 2012/3-9
 AGS 2012/3-9
 AGS 2012/7-29
 AGS 2012/7-29
+AGS 2013/1-17
 
 23
 
@@ -1179,6 +1163,7 @@ Element
 § 69 Abs. 2
 Titel 4.2.6.
 § 70a
+§ 78 Abs. 1
 § 79 Abs. 1
 
 24
@@ -1203,6 +1188,7 @@ Beschluss
 19.05.2010
 19.05.2010
 19.05.2010
+05.12.2012
 14.03.2012
 
 Inkrafttreten
@@ -1225,6 +1211,7 @@ Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2010
+01.08.2013
 01.08.2012
 
 Änderung
@@ -1248,6 +1235,7 @@ geändert
 eingefügt
 eingefügt
 geändert
+geändert
 
 AGS Fundstelle
 AGS 2010 S. 89
@@ -1269,6 +1257,7 @@ AGS 2010 S. 89
 AGS 2010 S. 89
 AGS 2010 S. 89
 AGS 2010 S. 89
+AGS 2013/1-17
 AGS 2012/3-9
 
 422.211
