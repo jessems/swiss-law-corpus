@@ -1,19 +1,23 @@
 ---
 jurisdiction: "TG"
 number: "142.15"
-title: "Gesetz über das Einwohnerregister"
+title: "Gesetz über das Einwohnerregister sowie kantonale Register"
 lang: "de"
-version: "2009-08-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/142.15/versions/373/show_as_json"
+version: "2013-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/142.15/versions/2440/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18258"
 format: "lexwork"
 ---
 
 142.15
 
-Gesetz über das Einwohnerregister
+Gesetz über das Einwohnerregister sowie kantonale Register \*
 
-vom 25.02.2009 (Stand 01.08.2009)
+(ErG)
+
+vom 25.02.2009 (Stand 01.08.2013)
+
+# 1. Einwohnerregister \*
 
 ###### § 1 Einwohneramt, Einwohnerregister
 
@@ -21,7 +25,9 @@ vom 25.02.2009 (Stand 01.08.2009)
 
 <sup>2</sup> Das Einwohneramt führt das Einwohnerregister gemäss Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister (Registerharmonisierungsgesetz)[^1].
 
-<sup>3</sup> Das Einwohnerregister dient zugleich als Stimmregister.
+<sup>3</sup> Der Regierungsrat kann die Führung zusätzlicher Merkmale festlegen, die zur Erfüllung kantonaler Aufgaben notwendig sind. \*
+
+<sup>4</sup> Das Einwohnerregister dient zugleich als Stimmregister. \*
 
 ###### § 2 Kantonale Aufsicht
 
@@ -88,6 +94,8 @@ vom 25.02.2009 (Stand 01.08.2009)
 
 <sup>2</sup> Der Kanton kann die Daten für amtliche und statistische Zwecke nutzen und eine elektronische Plattform errichten.
 
+<sup>3</sup> Die Gemeinden verarbeiten Meldungen, welche die Einwohnerregister betreffen, und senden die Mutationen anschliessend an die kantonale Fachstelle. \*
+
 ###### § 11 Datenaustausch
 
 <sup>1</sup> Die Gemeinden tauschen die Daten bei Weg- oder Zuzügen von Einwohnerinnen und Einwohnern gemäss den Vorgaben des Bundes aus.
@@ -105,6 +113,50 @@ vom 25.02.2009 (Stand 01.08.2009)
 <sup>1</sup> Der Regierungsrat erlässt Bestimmungen zur Einführung der administrativen Wohnungsnummerierung.
 
 <sup>2</sup> Die Gemeinden können zusätzlich die physische Wohnungsnummerierung einführen.
+
+# 2. Kantonale Register \*
+
+###### § 13a \* Registerführung
+
+<sup>1</sup> Der Kanton führt ein Personenregister und Objektregister.
+
+###### § 13b \* Inhalt
+
+<sup>1</sup> Im kantonalen Personenregister werden Daten von natürlichen und juristischen Personen mit persönlicher oder wirtschaftlicher Zugehörigkeit zum Kanton Thurgau geführt.
+
+<sup>2</sup> Kantonale Objektregister beinhalten insbesondere Grundstücke, Strassen, Gebäude und Wohnungen.
+
+<sup>3</sup> Der Regierungsrat kann ergänzende Vorgaben erlassen.
+
+###### § 13c \* Zugriff
+
+<sup>1</sup> Der Regierungsrat regelt den Zugriff auf die Register und die Mutationsmeldungen und bezeichnet die berechtigten Stellen.
+
+<sup>2</sup> Amtliche Stellen haben lediglich auf die für die Erfüllung ihrer dienstlichen Aufgaben erforderlichen Daten Zugriff.
+
+<sup>3</sup> Besonders schützenswerte Personendaten dürfen nur abgerufen werden, soweit eine gesetzliche Grundlage dies erlaubt.
+
+<sup>4</sup> Die zuständige kantonale Dienststelle für Statistik darf alle, auch besonders schützenswerte Personendaten für statistische Zwecke nutzen, wenn die Voraussetzungen der datenschutzrechtlichen Bestimmungen eingehalten sind.
+
+###### § 13d \* Verknüpfung mit Drittregistern, Identifikator
+
+<sup>1</sup> Daten aus den einzelnen Registern dürfen im Rahmen der datenschutzrechtlichen Bestimmungen miteinander verknüpft werden.
+
+<sup>2</sup> Zur Verknüpfung mit Drittregistern kann im kantonalen Personenregister der Personen- oder Objektidentifikator des Drittregisters als technisches Hilfsmittel geführt und der entsprechenden AHV-Versichertennummer zugeordnet werden.
+
+<sup>3</sup> Die AHV-Versichertennummer darf nur für diejenigen Stellen sichtbar sein, die zu ihrer Nutzung gesetzlich berechtigt sind.
+
+###### § 13e \* Zuständigkeit
+
+<sup>1</sup> Der Regierungsrat bezeichnet die für die Registerführung zuständigen Stellen.
+
+<sup>2</sup> Er regelt deren Betrieb und Aufgaben.
+
+###### § 13f \* Vollzug
+
+<sup>1</sup> Der Regierungsrat regelt die technischen Voraussetzungen bezüglich Datenhaltung in den Gemeinden und erlässt Vorschriften für die Übermittlung der Daten an den Kanton.
+
+<sup>2</sup> Vor dem Erlass der Ausführungsbestimmungen hört der Regierungsrat die Gemeinden an.
 
 ###### § 14 Strafbestimmung
 
@@ -125,7 +177,19 @@ ABl. 10/2009
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 25.02.2009 | 01.08.2009 | Erstfassung | ABl. 10/2009 |
+| Erlasstitel | 09.01.2013 | 01.08.2013 | geändert | 3/2013 |
+| Titel 1. | 09.01.2013 | 01.08.2013 | eingefügt | 3/2013 |
+| § 1 Abs. 3 | 09.01.2013 | 01.08.2013 | geändert | 3/2013 |
+| § 1 Abs. 4 | 09.01.2013 | 01.08.2013 | eingefügt | 3/2013 |
+| § 10 Abs. 3 | 09.01.2013 | 01.08.2013 | eingefügt | 3/2013 |
+| Titel 2. | 09.01.2013 | 01.08.2013 | eingefügt | 3/2013 |
+| § 13a | 09.01.2013 | 01.08.2013 | eingefügt | 3/2013 |
+| § 13b | 09.01.2013 | 01.08.2013 | eingefügt | 3/2013 |
+| § 13c | 09.01.2013 | 01.08.2013 | eingefügt | 3/2013 |
+| § 13d | 09.01.2013 | 01.08.2013 | eingefügt | 3/2013 |
+| § 13e | 09.01.2013 | 01.08.2013 | eingefügt | 3/2013 |
+| § 13f | 09.01.2013 | 01.08.2013 | eingefügt | 3/2013 |
 
 [^1]: SR 431.02
-[^2]: 170.7
+[^2]: RB 170.7
 [^3]: In Kraft getreten auf den 1. August 2009.
