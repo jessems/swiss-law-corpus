@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.221.181"
 title: "Verordnung über die Organisation und die Aufgaben der Erziehungsdirektion"
 lang: "fr"
-version: "2011-06-01"
-source: "https://www.lexfind.ch/tolv/126845/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/126862/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22656"
 format: "pdf"
 ---
@@ -35,7 +35,7 @@ Secrétariat général et offices
 figurant à l'annexe I:
 a
 
-Office de l’enseignement préscolaire et obligatoire, du conseil et de l’orientation (OECO), [Teneur
+Office de l'enseignement préscolaire et obligatoire, du conseil et de l'orientation (OECO), [Teneur
 du 30. 6. 2004]
 
 b
@@ -322,7 +322,11 @@ dirige les services psychologiques pour enfants, [Teneur du 5. 3. 2008]
 
 f
 
-surveille l'enseignement gymnasial de 9e année.
+surveille l'enseignement gymnasial de 9e année,
+
+g
+
+assure la gestion de l'école pour enfants hospitalisés de l'Hôpital de l'Ile. [Introduite le 10. 1. 2013]
 
 2 Il administre la convention de prestations conclue avec l'Ecole cantonale de langue française. [Teneur
 
@@ -375,9 +379,9 @@ f
 
 institutions qui proposent principalement un enseignement général au degré secondaire II ou des offres
 dans le domaine de la formation professionnelle initiale, de la formation professionnelle supérieure ou de
+
 la formation continue, ainsi qu'avec la branche générale de la Swiss Jazz School et assure le controlling.
 [Teneur du 25. 5. 2011]
-
 3 ... [Abrogé le 30. 6. 2004]
 
 Art. 12
@@ -527,11 +531,13 @@ Ordonnance du 22 février 1995 fixant les émoluments de l'administration canton
 sur les émoluments; OEmo) [RSB 154.21]
 
 4. Ordonnance du 6 juillet 1988 concernant l'encouragement des bibliothèques scolaires et des
-bibliothèques communales [RSB 421.224]
+bibliothèques communales [Abrogée par O du 13. 11. 2013 sur l'encouragement des activités
+culturelles (OEAC); RSB 423.411.1]
+
 5. Ordonnance du 29 juin 1994 concernant l'organisation de l'Ecole cantonale de langue française
-de Berne [Abrogée par O du 28. 5. 2008 sur l'école obligatoire (OEO); RSB 432.211.1]
-6. Ordonnance du 23 mai 2001 sur les écolages [Abrogée par O du 25. 6. 2008 sur les écolages (OE);
-RSB 430.171.1]
+de Berne [Abrogée, actuellement O du 10. 1. 2013 sur l'école obligatoire (OEO); RSB 432.211.1]
+6. Ordonnance du 23 mai 2001 sur les écolages [Abrogée, actuellement O du 10. 1. 2013 sur l'école
+obligatoire (OEO); RSB 432.211.1]
 
 7. Ordonnance du 16 septembre 1992 concernant la formation, les examens et le diplôme des
 maîtres et maîtresses de branches économiques (magister rerum politicarum) [Abrogée par O du
@@ -543,6 +549,7 @@ cantonales [Abrogée par O du 30. 6. 2004 sur l'organisation et les tâches de l
 publique; RSB 152.221.181; ROB 04–55]
 
 9. Ne concerne que le texte allemand
+
 10. Ordonnance du 20 décembre 1973 concernant le perfectionnement du corps enseignant
 [Abrogée par modification du 15. 6. 2005 de l'O sur le statut du personnel enseignant (OSE), RSB
 430.251.0; ROB 05–61]
@@ -551,11 +558,11 @@ publique; RSB 152.221.181; ROB 04–55]
 corps enseignant et les centres de perfectionnement [Abrogée par O du 13. 4. 2005 sur la Haute
 école pédagogique germanophone (OHEP), RSB 436.911]
 
-12. Ordonnance du 30 janvier 1985 sur les jardins d'enfants [Titre modifié le 22. 10. 2008, ROB 08–
-117; RSB 432.111]
-
-13. Ordonnance du 4 août 1993 sur l'école obligatoire (OEO) [Abrogée par O du 28. 5. 2008 sur l'école
+12. Ordonnance du 30 janvier 1985 sur les jardins d'enfants [Abrogée par O du 10. 1. 2013 sur l'école
 obligatoire (OEO); RSB 432.211.1]
+
+13. Ordonnance du 4 août 1993 sur l'école obligatoire (OEO) [Abrogée, actuellement O du 10. 1. 2013
+sur l'école obligatoire (OEO); RSB 432.211.1]
 
 14. Ordonnance du 27 novembre 1996 sur les écoles de maturité (OEMa) [Abrogée par O du 7. 11.
 2007 sur les écoles moyennes (OEM); RSB 433.121]
@@ -649,3 +656,5 @@ administratives; en vigueur dès le 1. 1. 2009
 ROB 10–27 (II.); O sur le statut du corps enseignant (OSE); en vigueur dès le 1. 8. 2010
 25.5.2011 O
 ROB 11–53; en vigueur dès le 1. 6. 2011
+10.1.2013 O
+ROB 13–9 (art. 38); O sur l'école obligatoire (OEO); en vigueur dès le 1. 8. 2013
