@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "441.2"
 title: "Arrêté concernant le règlement pour chronomètres de marine à quartz"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/58951/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58952/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11160"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ septembre
 1984
 
 Arrêté
-concernant le règlement pour chronomètres de marine
-à quartz
+concernant le règlement pour chronomètres de marine à
+quartz
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret concernant l'Observatoire cantonal, du 25 février 19691);
@@ -419,10 +420,10 @@ compétence de la direction de l'Observatoire.
 Art. 42) Dispositions finales:
 4.1.
 
-Le Département de l'économie est chargé de l'exécution du présent
-arrêté qui entre immédiatement en vigueur, fera l'objet d'un avis dans
-la Feuille officielle et sera inséré au Recueil de la législation
-neuchâteloise.
+Le Département de l'économie et de l'action sociale est chargé de
+l'exécution du présent arrêté qui entre immédiatement en vigueur, fera
+l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de la
+législation neuchâteloise.
 
 4.2.
 
@@ -434,4 +435,7 @@ l'Observatoire.
 
 4
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
