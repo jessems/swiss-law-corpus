@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.21"
 title: "Besondere Bauverordnung I"
 lang: "de"
-version: "2013-06-01"
-source: "https://zh.odat.ch/cc/700.21-081.html"
+version: "2013-08-01"
+source: "https://zh.odat.ch/cc/700.21-082.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22549"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -426,7 +426,7 @@ Als Freiluftbäder gelten Wasserbecken mit einem Inhalt von mehr als 8 m³.
 <sup>2</sup> Der Bau neuer sowie der Ersatz und die Änderung bestehender Heizungen im Freien kann für den Betrieb mit nicht erneuerbaren Energien bewilligt werden, wenn
 
 - a. die Sicherheit von Personen, Tieren und Sachen oder der Schutz von technischen Einrichtungen den Betrieb einer Heizung im Freien mit nicht erneuerbaren Energien erfordert,
-- b. bauliche Massnahmen (z.B. Überdachungen) und betriebliche Massnahmen (z.B. Schneeräumungen) nicht ausführbar oder unverhältnismässig sind und
+- b. bauliche Massnahmen (z. B. Überdachungen) und betriebliche Massnahmen (z.B. Schneeräumungen) nicht ausführbar oder unverhältnismässig sind und
 - c. die Heizung im Freien mit einer temperatur- und feuchteabhängigen Regelung ausgerüstet ist.
 
 ###### § 47[^31]
@@ -455,7 +455,7 @@ Die Baudirektion kann bestimmte Arten von bestehenden Lüftungsanlagen, bei dene
 
 ###### § 49 Vollzug und Übergangsbestimmungen
 
-Der Vollzug dieser Bestimmungen richtet sich nach §§ 309ff. PBG. Die Übergangsbestimmungen gemäss §§ 353 ff. PBG sind sinngemäss anwendbar.
+Der Vollzug dieser Bestimmungen richtet sich nach §§ 309 ff. PBG. Die Übergangsbestimmungen gemäss §§ 353 ff. PBG sind sinngemäss anwendbar.
 
 # IX. Teil: Schlussbestimmungen[^33]
 
@@ -518,7 +518,7 @@ Feuerungen mit einer Leistung von 350 kW bis 1000 kW, die bis 31. Dezember 2004 
 | 2.62<sup>[^44]</sup> | Verwertungsregel für die Entsorgung von belasteten Bauabfällen im Kanton Zürich, Ausgabe Mai 2005 |
 | 2.7<sup>[^45]</sup> | Abwasserentsorgung |
 | 2.71<sup>[^45]</sup> | Empfehlung SIA 431, Ausgabe 1997, Entwässerung von Baustellen (Norm SN 509 431) |
-| 2.72<sup>[^46]</sup> | Norm VSA/SSIV, Planung und Erstellung von Anlagen für die Liegenschaftsentwässerung, Ausgabe 2002 (Norm SN 592 000) |
+| 2.72<sup>[^46]</sup> | Norm VSA/suissetec, Anlagen für die Liegenschaftsentwässerung – Planung und Ausführung, Ausgabe 2012 (Norm SN 592 000) |
 | 2.73<sup>[^47]</sup> | Richtlinie VSA, Regenwasserentsorgung, Ausgabe 2002, mit Update 2008 |
 | 2.8<sup>[^48]</sup> | Luftreinhaltung |
 | 2.81<sup>[^48]</sup> | Richtlinie des Bundesamtes für Umwelt, Wald und Landschaft, Luftreinhaltung auf Baustellen, Baurichtlinie Luft, Ausgabe 2002 |
@@ -550,19 +550,19 @@ Der privaten Kontrolle werden hinsichtlich Projekt und Ausführung unterstellt:
   - 3.4.2 [^9] (im Fachbereich Beleuchtungsanlagen)
 - a. [^1] die Bestimmungen über Beleuchtungsanlagen (§§ 29 Abs. 1 und 45 Abs. 3 sowie Anhang Ziff. 1.2);
   - 3.5 . . .[^51]
-  - 3.6 [^46] (im Fachbereich Industrieabwasser und Industrieabfall)
-- a. die Bestimmungen über Behandlung und Ableitung von Industrieabwasser (Art. 7 und 12 Gewässerschutzgesetz[^52], Art. 6 f. Gewässerschutzverordnung[^53] sowie Anhang Ziff. 2.4.1 BVV),
+  - 3.6 [^52] (im Fachbereich Industrieabwasser und Industrieabfall)
+- a. [^46] die Bestimmungen über Behandlung und Ableitung von Industrieabwasser (Art. 7 und 12 Gewässerschutzgesetz[^53], Art. 6 und 7 Gewässerschutzverordnung[^54] sowie Anhang Ziff. 2.4 BVV),
 - b. die Bestimmungen über Entstehung, Lagerung und Entsorgung von Abfällen (Art. 30 ff. Umweltschutzgesetz[^13] sowie Anhang Ziff. 5.5 BVV);
 - 3.7 [^46] (im Fachbereich Löschwasserrückhaltung und Güterumschlagplätze)
-  - a. die Bestimmungen über die Löschwasserrückhaltung (Art. 16 Gewässerschutzverordnung[^53] sowie Anhang Ziff. 2.4.3 BVV),
-- b. die Bestimmungen über Absicherung von Güterumschlagplätzen (Art. 16 Gewässerschutzverordnung[^53] sowie Anhang Ziff. 2.4.2 BVV);
+  - a. die Bestimmungen über die Löschwasserrückhaltung (Art. 16 Gewässerschutzverordnung[^54] sowie Anhang Ziff. 2.4 BVV),
+- b. die Bestimmungen über Absicherung von Güterumschlagplätzen (Art. 16 Gewässerschutzverordnung[^54] sowie Anhang Ziff. 2.4 BVV);
 - 3.8 [^46] (im Fachbereich Lager- und Betriebsanlagen sowie Gebindelager)
-  - a. die Bestimmungen über Lager- und Betriebsanlagen sowie Gebindelager mit wassergefährdenden Flüssigkeiten (Art. 22 ff. Gewässerschutzgesetz[^52] sowie Anhang Ziff. 2.8 BVV);
-- 3.9 [^46] (im Fachbereich Liegenschaftsentwässerung bei Industrie und Gewerbe)
-  - a. die Bestimmungen über Liegenschaftsentwässerung bei Industrie und Gewerbe (Art. 7 Gewässerschutzgesetz[^52] und Anhang Ziff. 2.1 und 2.2 BVV);
+  - a. die Bestimmungen über Lager- und Betriebsanlagen sowie Gebindelager mit wassergefährdenden Flüssigkeiten (Art. 22 ff. Gewässerschutzgesetz[^53] sowie Anhang Ziff. 2.5 BVV);
+- 3.9 [^52] (im Fachbereich Liegenschaftsentwässerung bei Industrie und Gewerbe)
+  - a. die Bestimmungen über Liegenschaftsentwässerung bei Industrie und Gewerbe (Art. 7 Gewässerschutzgesetz[^53] und Anhang Ziff. 2.1 und 2.2 BVV);
 - 3.10 [^44] (Fachbereich Entsorgung beim Bauen auf belasteten Standorten)
-  - a. die Bestimmungen über die Vermeidung und Entsorgung von Abfällen sowie über die Behandlung und Verwertung bestimmter Abfälle (Art. 30 ff. Umweltschutzgesetz vom 7. Oktober 1983[^13], Art. 3 Abs. 7, Art. 9 f., Art. 12 Abs. 3, Anhang 1 und 3 Technische Verordnung über Abfälle vom 10. Dezember 1990[^54], Art. 4 ff. und Anhang 1 Verordnung über den Verkehr mit Abfällen vom 22. Juni 2005[^55], Art. 15 Abs. 2 und 3 sowie Art. 52 Abs. 1 Freisetzungsverordnung vom 10. September 2008[^56], § 1 Abs. 2 Abfallgesetz vom 25. September 1994[^57]),
-- b. die Bestimmungen über Erstellung und Änderungen von Bauten und Anlagen auf belasteten Standorten (Art. 3, 5 und 24 Altlasten-Verordnung vom 26. August 1998[^58], § 236 Abs. 1 PBG[^3] sowie Anhang Ziff. 1.7 Bauverfahrensverordnung vom 3. Dezember 1997[^49]).
+  - a. die Bestimmungen über die Vermeidung und Entsorgung von Abfällen sowie über die Behandlung und Verwertung bestimmter Abfälle (Art. 30 ff. Umweltschutzgesetz vom 7. Oktober 1983[^13], Art. 3 Abs. 7, Art. 9 f., Art. 12 Abs. 3, Anhang 1 und 3 Technische Verordnung über Abfälle vom 10. Dezember 1990[^55], Art. 4 ff. und Anhang 1 Verordnung über den Verkehr mit Abfällen vom 22. Juni 2005[^56], Art. 15 Abs. 2 und 3 sowie Art. 52 Abs. 1 Freisetzungsverordnung vom 10. September 2008[^57], § 1 Abs. 2 Abfallgesetz vom 25. September 1994[^58]),
+- b. die Bestimmungen über Erstellung und Änderungen von Bauten und Anlagen auf belasteten Standorten (Art. 3, 5 und 24 Altlasten-Verordnung vom 26. August 1998[^59], § 236 Abs. 1 PBG[^3] sowie Anhang Ziff. 1.7 Bauverfahrensverordnung vom 3. Dezember 1997[^49]).
 
 [^1]: Fassung gemäss RRB vom 27. Februar 2013 (OS 68, 192; ABl 2013-03-08). In Kraft seit 1. Juni 2013.
 [^2]: OS 48, 184.
@@ -609,19 +609,20 @@ Der privaten Kontrolle werden hinsichtlich Projekt und Ausführung unterstellt:
 [^43]: Eingefügt durch RRB vom 6. Dezember 1995 (OS 53, 307). In Kraft seit 1. Januar 1996.
 [^44]: Eingefügt durch RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
 [^45]: Eingefügt durch RRB vom 2. Juli 1997 (OS 54, 132). In Kraft seit 1. August 1997.
-[^46]: Eingefügt durch RRB vom 30. März 2005 (OS 60, 132). In Kraft seit 1. Juli 2005.
+[^46]: Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 236; ABl 2013-06-07). In Kraft seit 1. August 2013.
 [^47]: Fassung gemäss RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
 [^48]: Eingefügt durch RRB vom 30. Juni 2004 (OS 59, 177). In Kraft seit 1. Juli 2004.
 [^49]: LS 700.6.
 [^50]: SR 730.01.
 [^51]: Aufgehoben durch RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
-[^52]: SR 814.20.
-[^53]: SR 814.201.
-[^54]: SR 814.600.
-[^55]: SR 814.610.
-[^56]: SR 814.911.
-[^57]: LS 712.1.
-[^58]: SR 814.680.
-[^59]: Fassung gemäss RRB vom 6. November 1985 (OS 49, 553). In Kraft seit 1. Juli 1986 (OS 49, 557).
-[^60]: Eingefügt durch RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober 1997.
-[^61]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 450; ABl 2007, 1999). In Kraft seit 1. Januar 2008.
+[^52]: Eingefügt durch RRB vom 30. März 2005 (OS 60, 132). In Kraft seit 1. Juli 2005.
+[^53]: SR 814.20.
+[^54]: SR 814.201.
+[^55]: SR 814.600.
+[^56]: SR 814.610.
+[^57]: SR 814.911.
+[^58]: LS 712.1.
+[^59]: SR 814.680.
+[^60]: Fassung gemäss RRB vom 6. November 1985 (OS 49, 553). In Kraft seit 1. Juli 1986 (OS 49, 557).
+[^61]: Eingefügt durch RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober 1997.
+[^62]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 450; ABl 2007, 1999). In Kraft seit 1. Januar 2008.
