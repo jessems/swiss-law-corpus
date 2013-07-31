@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.14"
 title: "Règlement organique du Centre interrégional de formation des Montagnes neuchâteloises (CIFOM)"
 lang: "fr"
-version: "2010-09-29"
-source: "https://www.lexfind.ch/tolv/63648/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63649/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12144"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ septembre
 2007
 
 Règlement organique
-du Centre interrégional de formation
-des Montagnes neuchâteloises (CIFOM)
+du Centre interrégional de formation des Montagnes
+neuchâteloises (CIFOM)
 
 Etat au
-29 septembre 2010
+er
+1 août 2013
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -311,8 +312,8 @@ l'objet d'un recours auprès de la direction générale dans un délai de 30 jou
 2
 
 Les décisions rendues par la direction générale peuvent faire l'objet d'un
-recours auprès du Département de l'éducation, de la culture et des sports dans
-un délai de 30 jours.
+recours auprès du Département de l'éducation et de la famille dans un délai de
+30 jours.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
@@ -325,9 +326,14 @@ Entrée en vigueur
 Art. 20 Le présent règlement entre en vigueur à la rentrée scolaire 20072008.
 
 5)
+
 6)
 
 4
 
-Teneur selon A du 29 septembre 2010 (FO 2010 N° 40)
+Teneur selon A du 29 septembre 2010 (FO 2010 N° 40). La désignation du département a
+été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 RSN 152.130
