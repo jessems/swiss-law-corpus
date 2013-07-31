@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.2"
 title: "Verordnung über die Ämterzuteilung"
 lang: "de"
-version: "2013-05-04"
-source: "https://www.lexfind.ch/tolv/108350/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/108354/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20426"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über die Ämterzuteilung
-Vom 9. Dezember 1998 (Stand 4. Mai 2013)
+Vom 9. Dezember 1998 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 3 Abs. 5 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 19981),
@@ -48,8 +48,7 @@ Die Direktion für Bildung und Kultur gliedert sich in folgende Ämter:
 Direktionssekretariat
 2.
 Amt für gemeindliche Schulen
-3.
-Amt für Mittelschulen
+3. * Amt für Mittelschulen und Pädagogische Hochschule
 4.
 Amt für Berufsberatung
 1)
@@ -62,11 +61,12 @@ GS 26, 251
 
 153.2
 5.
-6.
-
 Amt für Sport
+6.
 Amt für Kultur
-
+2
+Administrativ zugeteilt ist der Direktion für Bildung und Kultur die
+Pädagogische Hochschule Zug. *
 § 4
 Volkswirtschaftsdirektion
 1
@@ -117,14 +117,15 @@ Direktionssekretariat
 2. * Polizei
 3. * Amt für Migration
 4. * Vollzugs- und Bewährungsdienst
+
+2
+
+153.2
 5. * Strafanstalt
 6.
 Amt für Feuerschutz
 7.
 Strassenverkehrsamt
-2
-
-153.2
 8. * Amt für Zivilschutz und Militär
 9. * …
 2
@@ -176,7 +177,6 @@ Staatsarchiv
 Inkrafttreten
 1
 Diese Verordnung tritt gleichzeitig mit dem Organisationsgesetz am 1. Januar 1999 in Kraft.
-
 3
 
 153.2
@@ -209,6 +209,8 @@ Beschluss
 08.03.2011
 08.03.2011
 27.11.2012
+12.03.2013
+12.03.2013
 30.04.2013
 
 4
@@ -240,6 +242,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2013
+01.08.2013
+01.08.2013
 04.05.2013
 
 Element
@@ -269,6 +273,8 @@ Erlass
 § 2 Abs. 1, 7.
 § 2 Abs. 1, 8.
 § 2 Abs. 1, 9.
+§ 3 Abs. 1, 3.
+§ 3 Abs. 2
 § 4 Abs. 1, 13.
 
 Änderung
@@ -297,6 +303,8 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+eingefügt
+geändert
 eingefügt
 aufgehoben
 
@@ -327,6 +335,8 @@ GS 30, 795
 GS 31, 71
 GS 31, 71
 GS 31, 687
+GS 2013/009
+GS 2013/009
 GS 2013/014
 
 153.2
@@ -341,6 +351,8 @@ Erlass
 § 2 Abs. 1, 8.
 § 2 Abs. 1, 9.
 §3
+§ 3 Abs. 1, 3.
+§ 3 Abs. 2
 § 4 Abs. 1, 5.
 § 4 Abs. 1, 6.
 § 4 Abs. 1, 13.
@@ -370,6 +382,8 @@ Beschluss
 08.03.2011
 27.11.2012
 10.07.2007
+12.03.2013
+12.03.2013
 17.12.2002
 17.12.2002
 08.06.2004
@@ -399,6 +413,8 @@ Inkrafttreten
 01.01.2012
 01.01.2013
 01.08.2007
+01.08.2013
+01.08.2013
 01.01.2003
 01.01.2003
 01.01.2004
@@ -429,6 +445,8 @@ aufgehoben
 eingefügt
 totalrevidiert
 geändert
+eingefügt
+geändert
 geändert
 geändert
 aufgehoben
@@ -457,6 +475,8 @@ GS 31, 71
 GS 31, 71
 GS 31, 687
 GS 29, 279
+GS 2013/009
+GS 2013/009
 GS 27, 611
 GS 27, 611
 GS 28, 107
