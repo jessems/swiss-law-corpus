@@ -3,241 +3,144 @@ jurisdiction: "NE"
 number: "916.310.0"
 title: "Règlement concernant la production animale"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/60292/fr"
+version: "2013-08-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/916.310.0.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11406"
-format: "pdf"
+format: "portal-html"
 ---
 
-916.310.0
-22
-juin
-2009
+22 juin 2009
 
-Règlement
-concernant la production animale
+Règlement concernant la production animale
 
-Etat au
-28 mai 2013
+[^1]
+
+Etat au 1<sup>er</sup> août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la promotion de l'agriculture (LPAgr), du 28 janvier 2009 1);
+
+vu la loi sur la promotion de l'agriculture (LPAgr), du 28 janvier 2009[^2];
+
 sur la proposition du conseiller d'Etat, chef du Département de l'économie,
+
 arrête:
 
-CHAPITRE PREMIER
-Autorités compétentes
-Département
+# chapitre premier Autorités compétentes
 
-Article premier2) 1Le Département de la gestion du territoire (ci-après: le
-département) est chargé de l'exécution du présent règlement.
-2
+###### Article premier[^3] Département
 
-Il fixe:
+<sup>1</sup> Le Département du développement territorial et de l'environnement (ci-après: le département) est chargé de l'exécution du présent règlement.
 
-a) les contributions versées aux éleveurs qui placent leur bétail sur les
-marchés publics organisés;
-b) les contributions versées pour l'amélioration du bétail.
-3
+<sup>2</sup> Il fixe:
 
-Il édicte les dispositions d'exécution nécessaires.
+- a) les contributions versées aux éleveurs qui placent leur bétail sur les marchés publics organisés;
+- b) les contributions versées pour l'amélioration du bétail.
 
-Service
+<sup>3</sup> Il édicte les dispositions d'exécution nécessaires.
 
-Art. 2 Le service de l'agriculture (ci-après: le service) est l'organe d'exécution
-du département.
+###### Art. 2 Service
 
-CHAPITRE 2
-Organisation des marchés publics pour le bétail de boucherie
-Organisation
+Le service de l'agriculture (ci-après: le service) est l'organe d'exécution du département.
 
-Art. 3 1L'organisation des marchés publics destinés au placement du bétail
-de boucherie est confiée à la Chambre neuchâteloise d'agriculture et de
-viticulture (ci-après: la CNAV).
-2
+# chapitre 2 Organisation des marchés publics pour le bétail de boucherie
 
-Le département en règle les modalités par convention.
+###### Art. 3 Organisation
 
-Admission du
-bétail
+<sup>1</sup> L'organisation des marchés publics destinés au placement du bétail de boucherie est confiée à la Chambre neuchâteloise d'agriculture et de viticulture (ci-après: la CNAV).
 
-Art. 4 1Sont admis sur le marché les vaches, taureaux, bœufs, génisses,
-animaux de renouvellement et le jeune bétail destinés à la boucherie (ci-après:
-le bétail), qui ont été gardés au moins quatre mois dans l'entreprise agricole du
-vendeur et qui sont âgés de cinq mois au minimum.
-2
+<sup>2</sup> Le département en règle les modalités par convention.
 
-Si les circonstances le justifient, la CNAV peut autoriser l'admission de bétail
-ayant été gardé moins longtemps. Elle en informe le service.
+###### Art. 4 Admission du bétail
 
-o
+<sup>1</sup> Sont admis sur le marché les vaches, taureaux, bœufs, génisses, animaux de renouvellement et le jeune bétail destinés à la boucherie (ci-après: le bétail), qui ont été gardés au moins quatre mois dans l'entreprise agricole du vendeur et qui sont âgés de cinq mois au minimum.
 
-FO 2009 N 25
-1)
-RSN 910.1
-2)
-Teneur selon A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat
+<sup>2</sup> Si les circonstances le justifient, la CNAV peut autoriser l'admission de bétail ayant été gardé moins longtemps. Elle en informe le service.
 
-1
+###### Art. 5 Contribution pour la vente de l'animal – 1. principes
 
-916.310.0
-Contribution pour
-la vente de
-l'animal
-1. principes
+<sup>1</sup> Une contribution est accordée au vendeur qui exploite une entreprise agricole, à l'année, dans le canton et qui présente du bétail provenant de cette entreprise sur le marché, à condition que l'animal soit destiné à l'abattage.
 
-Art. 5 1Une contribution est accordée au vendeur qui exploite une entreprise
-agricole, à l'année, dans le canton et qui présente du bétail provenant de cette
-entreprise sur le marché, à condition que l'animal soit destiné à l'abattage.
-2
+<sup>2</sup> L'abattage doit intervenir dans un délai de six mois au maximum après le marché. La preuve de l'abattage peut être requise avant le paiement de la contribution.
 
-L'abattage doit intervenir dans un délai de six mois au maximum après le
-marché. La preuve de l'abattage peut être requise avant le paiement de la
-contribution.
-3
+<sup>3</sup> La contribution dépend de l'estimation de l'animal selon les classes de charnure (CHTAX) établie par Proviande.
 
-La contribution dépend de l'estimation de l'animal selon les classes de
-charnure (CHTAX) établie par Proviande.
-2. conditions
-particulières
+###### Art. 6 2. conditions particulières
 
-Art. 6 1Seul un animal par année et par entreprise agricole peut bénéficier de
-la contribution s'il est repris par le vendeur à des fins d'usage personnel.
-2
+<sup>1</sup> Seul un animal par année et par entreprise agricole peut bénéficier de la contribution s'il est repris par le vendeur à des fins d'usage personnel.
 
-Aucune contribution n'est versée pour du bétail malade ou accidenté.
+<sup>2</sup> Aucune contribution n'est versée pour du bétail malade ou accidenté.
 
-3. montant
+###### Art. 7 3. montant
 
-Art. 7
-–
-–
-–
-–
-–
+<sup>1</sup> La contribution s'élève au maximum à:
 
-1
+| – classe C ........................................................................ | Fr. 160.— |
+|---|---|
+| – classe H ........................................................................ | Fr. 140.— |
+| – classe T ........................................................................ | Fr. 120.— |
+| – classe A ........................................................................ | Fr. 100.— |
+| – classe X ........................................................................ | Fr. 80.— |
 
-La contribution s'élève au maximum à:
+<sup>2</sup> Si le crédit budgétaire ne suffit pas, toutes les contributions sont réduites proportionnellement, en fonction du nombre d'animaux admis donnant droit à une contribution.
 
-classe C ....................................................................
-classe H ....................................................................
-classe T .....................................................................
-classe A ....................................................................
-classe X ....................................................................
+###### Art. 8 Contribution pour les frais de transport
 
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
+<sup>1</sup> Le vendeur qui transporte du bétail destiné au marché depuis son entreprise agricole dans le canton a droit à une contribution pour les frais de transport s'élevant à 30 francs par animal, mais au maximum à 60 francs par marché.
 
-160.—
-140.—
-120.—
-100.—
-80.—
+<sup>2</sup> Cette contribution n'est pas versée aux vendeurs dont l'entreprise agricole se trouve sur le territoire des communes des Ponts-de-Martel et de Brot-Plamboz.
 
-2
+###### Art. 9 Cas particulier
 
-Si le crédit budgétaire ne suffit pas, toutes les contributions sont réduites
-proportionnellement, en fonction du nombre d'animaux admis donnant droit à
-une contribution.
-Contribution pour
-les frais de
-transport
+Le vendeur qui dispose d'une entreprise agricole dans le canton et qui présente du bétail sur des marchés publics organisés par des cantons limitrophes et agréés par le service a droit à la contribution pour la vente de l'animal, à l'exclusion de celle qui concerne les frais de transport.
 
-Art. 8 1Le vendeur qui transporte du bétail destiné au marché depuis son
-entreprise agricole dans le canton a droit à une contribution pour les frais de
-transport s'élevant à 30 francs par animal, mais au maximum à 60 francs par
-marché.
-2
+###### Art. 10 Paiement
 
-Cette contribution n'est pas versée aux vendeurs dont l'entreprise agricole se
-trouve sur le territoire des communes des Ponts-de-Martel et de Brot-Plamboz.
-Cas particulier
+Les contributions sont versées par la CNAV après le dernier marché de l'année.
 
-Art. 9 Le vendeur qui dispose d'une entreprise agricole dans le canton et qui
-présente du bétail sur des marchés publics organisés par des cantons
-limitrophes et agréés par le service a droit à la contribution pour la vente de
-l'animal, à l'exclusion de celle qui concerne les frais de transport.
+###### Art. 11 Restitution des contributions indûment touchées
 
-Paiement
+<sup>1</sup> Les contributions indûment touchées doivent être restituées.
 
-Art. 10 Les contributions sont versées par la CNAV après le dernier marché
-de l'année.
+<sup>2</sup> Le droit de demander la restitution se prescrit par un an à compter du jour où l'autorité a eu connaissance du fait, mais au plus tard cinq ans après le paiement de la contribution.
 
-Restitution des
-Art. 11 1Les contributions indûment touchées doivent être restituées.
-contributions
-2
-indûment touchées Le droit de demander la restitution se prescrit par un an à compter du jour où
+###### Art. 12 Emoluments
 
-l'autorité a eu connaissance du fait, mais au plus tard cinq ans après le
-paiement de la contribution.
-Emoluments
+L'admission du bétail sur les marchés publics est soumise à émoluments.
 
-2
+# chapitre 3 Mesures d'encouragement
 
-Art. 12 L'admission du bétail sur les marchés publics est soumise à
-émoluments.
+###### Art. 13 Promotion de l'élevage
 
-916.310.0
-CHAPITRE 3
-Mesures d'encouragement
-Promotion de
-l'élevage
+Le service peut soutenir par des contributions à fonds perdus les organisations d'élevage caprin, ovin et chevalin dans leurs actions de promotion, mais au maximum à hauteur de 15.000 francs par année.
 
-Art. 13 Le service peut soutenir par des contributions à fonds perdus les
-organisations d'élevage caprin, ovin et chevalin dans leurs actions de
-promotion, mais au maximum à hauteur de 15.000 francs par année.
+###### Art. 14 Expositions et marchés
 
-Expositions et
-marchés
+Le service peut soutenir financièrement des marchés et expositions de bétail qui se déroulent dans le canton ou auxquels participent des éleveurs neuchâtelois, mais au maximum à hauteur de 12.000 francs par année.
 
-Art. 14 Le service peut soutenir financièrement des marchés et expositions
-de bétail qui se déroulent dans le canton ou auxquels participent des éleveurs
-neuchâtelois, mais au maximum à hauteur de 12.000 francs par année.
+# chapitre 4 Mesures de sécurité pour les taureaux
 
-CHAPITRE 4
-Mesures de sécurité pour les taureaux
-Obligation
+###### Art. 15 Obligation
 
-Art. 15 Tous les taureaux âgés d'une année et plus qui sont conduits sur un
-marché, un concours ou une exposition de bétail, ou toute autre manifestation
-analogue, doivent être pourvus d'un anneau traversant la cloison nasale ou
-d'un autre dispositif de sécurité.
+Tous les taureaux âgés d'une année et plus qui sont conduits sur un marché, un concours ou une exposition de bétail, ou toute autre manifestation analogue, doivent être pourvus d'un anneau traversant la cloison nasale ou d'un autre dispositif de sécurité.
 
-Sanction
+###### Art. 16 Sanction
 
-Art. 16 Les propriétaires de ces animaux qui ne se conforment pas à cette
-disposition peuvent être exclus de la manifestation prévue.
+Les propriétaires de ces animaux qui ne se conforment pas à cette disposition peuvent être exclus de la manifestation prévue.
 
-CHAPITRE 5
-Dispositions finales
-Abrogation du droit Art. 17 Le règlement concernant la production animale, du 17 décembre
-en vigueur
-19973), et le règlement relatif aux concours et aux expertises du gros et menu
+# Chapitre 5 Dispositions finales
 
-bétail, du 30 mars 19984), sont abrogés.
-Entrée en vigueur
-et publication
+###### Art. 17 Abrogation du droit en vigueur
 
-Art. 18
+Le règlement concernant la production animale, du 17 décembre 1997[^4], et le règlement relatif aux concours et aux expertises du gros et menu bétail, du 30 mars 1998[^5], sont abrogés.
 
-1
+###### Art. 18 Entrée en vigueur et publication
 
-Le présent règlement entre en vigueur le 1 er juillet 2009.
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> juillet 2009.
 
-2
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-3)
-4)
-
-FO 1997 N° 98
-FO 1998 N° 26
-
-3
+[^1]: FO 2009 No 25
+[^2]: RSN 910.1
+[^3]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1<sup>er</sup> août 2013.
+[^4]: FO 1997 N° 98
+[^5]: FO 1998 N° 26
