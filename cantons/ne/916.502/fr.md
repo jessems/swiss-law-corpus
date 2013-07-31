@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.502"
 title: "Règlement d'exécution des dispositions portant adhésion du canton de Neuchâtel à la convention intercantonale sur le commerce du bétail du 13 septembre 1943 (concordat sur le commerce du bétail)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57713/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57715/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10925"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ commerce du bétail du 13 septembre 1943
 (concordat sur le commerce du bétail)1)
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les ordonnances du Conseil fédéral et du Département fédéral de
@@ -69,11 +70,12 @@ Teneur selon A du 19 mars 1948 (RLN V 3)
 916.502
 Art. 44) Toute personne domiciliée dans le canton désirant exercer le
 commerce du bétail doit se pourvoir d'une carte de légitimation avec
-photographie délivrée par le Département de l'économie. Cette carte est
-personnelle. Le titulaire est tenu d'en être porteur et de la présenter à toute
-réquisition des organes de contrôle. La durée de sa validité est limitée à
-l'année civile dans laquelle elle est délivrée. Dans la règle, le montant payé ne
-pourra être remboursé.
+photographie délivrée par le Département du développement territorial et de
+l'environnement (ci-après: le département). Cette carte est personnelle. Le
+titulaire est tenu d'en être porteur et de la présenter à toute réquisition des
+organes de contrôle. La durée de sa validité est limitée à l'année civile dans
+laquelle elle est délivrée. Dans la règle, le montant payé ne pourra être
+remboursé.
 Art. 5 1Le marchand de bétail qui sollicite une patente doit remplir les
 conditions énumérées au paragraphe 8 de la "convention".
 2
@@ -102,25 +104,26 @@ commis des contraventions répétées aux prescriptions relatives à la police d
 
 Le recours au Conseil d'Etat est réservé conformément au paragraphe 12 de
 la "convention".
-Art. 106) Chaque titulaire d'une patente doit fournir une caution dont le
-montant est fixé par le Département de l'économie conformément aux
-décisions de la conférence des cantons signataires de la "convention". Cette
-caution est destinée à garantir les prétentions émises contre le titulaire de la
-patente, ses employés, mandataires et courtiers, comme cela est prévu au
-paragraphe 13 de la "convention".
-Art. 117) Les marchands et courtiers qui ont leur domicile ou leur principal
+Art. 10 Chaque titulaire d'une patente doit fournir une caution dont le montant
+est fixé par le département conformément aux décisions de la conférence des
+cantons signataires de la "convention". Cette caution est destinée à garantir
+les prétentions émises contre le titulaire de la patente, ses employés,
+mandataires et courtiers, comme cela est prévu au paragraphe 13 de la
+"convention".
+Art. 116) Les marchands et courtiers qui ont leur domicile ou leur principal
 siège d'affaires dans le canton de Neuchâtel payent les taxes suivantes:
-
 4)
+
 5)
 6)
-7)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 Teneur selon A du 27 juin 1980 (RLN VII 699)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 15 février 1984 (RLN X 145)
 
 916.502
@@ -129,97 +132,94 @@ Patente principale
 Fr.
 
 a) pour le commerce des chevaux, des mulets, des ânes ou du gros
-bétail (bétail bovin âgé de plus de six mois) ...............................
+bétail (bétail bovin âgé de plus de six mois) ..............................
 
 200.–
 
 b) pour le commerce du petit bétail (veaux jusqu'à l'âge de six mois,
-moutons, chèvres et porcs) ........................................................
+moutons, chèvres et porcs) .......................................................
 
 100.–
 
 Patente accessoire ou de courtier
 a) pour le commerce des chevaux, des mulets, des ânes ou du gros
-bétail (bétail bovin âgé de plus de six mois) ...............................
+bétail (bétail bovin âgé de plus de six mois) ..............................
 
 100.–
 
 b) pour le commerce du petit bétail (veaux jusqu'à l'âge de six mois,
-moutons, chèvres et porcs) ........................................................
+moutons, chèvres et porcs) .......................................................
 
 50.–
 
-2. Taxe de chancellerie ...................................................................
+2. Taxe de chancellerie .................................................................
 
 20.–
 
 3. Taxes proportionnelles
-a) par cheval, mulet, âne ............................................................
+a) par cheval, mulet, âne ...........................................................
 
 5.–
 
 b) par tête de bétail bovin de rente et d'élevage
-(dès l'âge de six mois) ............................................................
+(dès l'âge de six mois) ..........................................................
 
 2.–
 
 c) par tête de bétail bovin de boucherie
-(dès l'âge de six mois) ............................................................
+(dès l'âge de six mois) ..........................................................
 
 1.–
 
 d) par veau d'élevage ou destiné à l'engrais
-(jusqu'à six mois) ...................................................................
+(jusqu'à six mois) .................................................................
 
 1.–
 
-e) par veau de boucherie (jusqu'à six mois) ...............................
+e) par veau de boucherie (jusqu'à six mois) ..............................
 
 0,50
 
-f) par mouton, chèvre ................................................................
+f) par mouton, chèvre ...............................................................
 
 1.–
 
-g) par porc ..................................................................................
+g) par porc ................................................................................
 
 0,50
 
 Art. 12 Le marchand de bétail faisant le commerce de plus d'une catégorie
 d'animaux ne paie qu'une seule taxe, soit la plus élevée.
-Art. 138)
+Art. 137)
 Art. 14 La patente prise ou annulée dans le cours d'un trimestre est payée
 pour la durée entière de ce trimestre.
 Art. 15 Le prix de la patente délivrée aux personnes qui importent du bétail
 étranger est fixé par trimestre échu, suivant les taxes prévues à l'article 11 du
 présent règlement.
-Art. 169) 1Chaque titulaire de patente doit tenir un contrôle exact et
+Art. 16 1Chaque titulaire de patente doit tenir un contrôle exact et
 constamment à jour de ses opérations (entrées et sorties du bétail), y compris
 celles de ses courtiers, sur le registre officiel ("Etat du trafic du bétail") qui lui
-est délivré. Ce registre doit être produit à toute réquisition du Département de
-l'économie et ce dernier peut, en tout temps, en ordonner l'inspection.
-
-8)
-9)
-
-Abrogé par A du 15 février 1984 (RLN X 145)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-3
-
-916.502
+est délivré. Ce registre doit être produit à toute réquisition du département et
+ce dernier peut, en tout temps, en ordonner l'inspection.
 2
 
 Il est en outre dans l'obligation de tenir une comptabilité de ses achats et de
 ses ventes.
-Art. 1710) Le marchand de bétail doit utilise le registre officiel pour chaque
+7)
+
+Abrogé par A du 15 février 1984 (RLN X 145)
+
+3
+
+916.502
+Art. 17 Le marchand de bétail doit utilise le registre officiel pour chaque
 patente dont il est titulaire. Il y inscrit chaque jour tous ses achats et toutes ses
 ventes, y compris ceux de ses courtiers en suivant la numérotation et en
-observant rigoureusement toutes les prescriptions édictées par le Département
-de l'économie.
-Art. 1811) Les registres remplis dans le courant de l'année sont clôturés, datés
-et signés, puis déposés immédiatement au Département de l'économie, après
-contrôle par le vétérinaire cantonal.
+observant rigoureusement toutes les prescriptions édictées par le
+département.
+Art. 18 Les registres remplis dans le courant de l'année sont clôturés, datés
+et signés, puis déposés immédiatement au département, après contrôle par le
+vétérinaire cantonal.
 Art. 19 1Le porteur de la patente doit payer le solde du droit proportionnel
 avant le 1er avril de l'année qui suit celle pour laquelle la patente a été utilisée.
 2
@@ -229,7 +229,7 @@ dernière.
 Art. 20 1Celui qui se livre au commerce du bétail sans avoir obtenu au
 préalable une patente ou qui exerce une partie de ce commerce autre que
 celle spécifiée dans la patente dont il est muni, est passible d'une amende de
-50 francs à 1000 francs.
+50 francs à 1.000 francs.
 2
 
 Toute autres infractions au présent règlement ou aux ordonnances et
@@ -244,28 +244,15 @@ Art. 21 1Toutes les publications concernant l'exercice du commerce du bétail
 sont faites dans la Feuille officielle et dans le bulletin de l'office vétérinaire
 fédéral.
 2
-
 Tout détenteur d'une patente de commerce de bétail est tenu de s'abonner au
 Bulletin de l'office vétérinaire fédéral.
-Art. 2212) Le présent règlement abroge celui du 16 décembre 1941 sur le
-même objet; il entrera en vigueur le 1er janvier 1944; le Département de
-l'économie est chargé de veiller à son exécution.
+Art. 22 Le présent règlement abroge celui du 16 décembre 1941 sur le même
+objet; il entrera en vigueur le 1er janvier 1944; le département est chargé de
+veiller à son exécution.
 Art. 23 Le vétérinaire cantonal, les inspecteurs du bétail, les inspecteurs des
 viandes et les agents de la police cantonale exercent la surveillance du
 commerce du bétail.
-
-10)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-12)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-11)
-
-4
-
-916.502
-Disposition finale à la modification du 15 février 198413)
+Disposition finale à la modification du 15 février 19848)
 1
 
 Le présent arrêté, à l'exception de l'article 11, chiffre 3 nouveau, entre en
@@ -274,8 +261,8 @@ vigueur rétroactivement le 1er janvier 1984.
 
 L'article 11, chiffre 3 nouveau, entre en vigueur le 1er juillet 1984.
 
-13)
+8)
+
+4
 
 RLN X 145
-
-5
