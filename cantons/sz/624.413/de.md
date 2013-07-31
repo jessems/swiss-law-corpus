@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.413"
 title: "Reglement über die Abschlussprüfungen an den Fachmittelschulen"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/85174/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/85178/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17276"
 format: "pdf-layout"
 ---
@@ -41,9 +41,19 @@ Die an den Fachmittelschulen im Kanton Schwyz ausgestellten Abschlusszeugnisse w
 
 ###### § 4[^5] Berufsfelder / Lernbereiche
 
-<sup>1</sup> An den Fachmittelschulen können folgende Berufsfelder angeboten werden:  Pädagogik  Gesundheit  Soziales  Gestaltung und Kunst
+<sup>1</sup> An den Fachmittelschulen können folgende Berufsfelder angeboten werden:
 
-<sup>2</sup> Die massgeblichen allgemeinbildenden und berufsfeldspezifischen Fächer sind gemäss Rahmenlehrplan der EDK in folgende Lernbereiche unterteilt:  Sprachen und Kommunikation  Mathematik und Naturwissenschaften  Sozialwissenschaften  Musische Aktivitäten und Sport
+- − Pädagogik
+- − Gesundheit
+- − Soziales
+- − Gestaltung und Kunst
+
+<sup>2</sup> Die massgeblichen allgemeinbildenden und berufsfeldspezifischen Fächer sind gemäss Rahmenlehrplan der EDK in folgende Lernbereiche unterteilt:
+
+- − Sprachen und Kommunikation
+- − Mathematik und Naturwissenschaften
+- − Sozialwissenschaften
+- − Musische Aktivitäten und Sport
 
 # II. Fachmittelschulausweis
 
@@ -217,7 +227,12 @@ Die zusätzliche Ausbildung zum Erwerb der Fachmaturität Pädagogik dauert ein 
 
 Für den Erwerb der Fachmaturität Pädagogik sind die Leistungen in folgenden Fächern oder Fachbereichen massgebend:
 
-- a) Fächer  Deutsch  Französisch oder Englisch  Mathematik  Naturwissenschaften (Biologie, Chemie, Physik)  Geistes- und Sozialwissenschaften (Geschichte, Geografie)
+- a) Fächer
+  - − Deutsch
+  - − Französisch oder Englisch
+  - − Mathematik
+  - − Naturwissenschaften (Biologie, Chemie, Physik)
+  - − Geistes- und Sozialwissenschaften (Geschichte, Geografie)
 - b) Fachmaturitätsarbeit
 
 ###### § 21[^11] Fachmaturitätsarbeit
@@ -230,17 +245,17 @@ Für den Erwerb der Fachmaturität Pädagogik sind die Leistungen in folgenden F
 
 Zur Fachmaturitätsprüfung wird zugelassen, wer den einsemestrigen Fachmaturitätslehrgang absolviert und die Fachmaturitätsarbeit mindestens mit der Note 4 abgeschlossen hat.
 
-###### § 23 Prüfungsfächer
+###### § 23[^12] Prüfungsfächer
 
 <sup>1</sup> Geprüft wird in folgenden Fächern:
 
 - 1. Deutsch: schriftlich und mündlich
-- 2. Englisch oder Französisch: Prüfung im Rahmen eines externen Sprachzertifikats; mindestens Niveau B 2 \*)
-- 3. Mathematik: schriftlich
-- 4. Naturwissenschaften: Biologie, Chemie, Physik: schriftlich
+- 2. Englisch oder Französisch: Prüfung im Rahmen eines externen Sprachzertifikats; mindestens Niveau B2 \*)
+- 3. Mathematik: schriftlich und mündlich
+- 4. Naturwissenschaften: Biologie, Chemie und Physik: schriftlich
 - 5. Geistes- und Sozialwissenschaften: Geschichte und Geografie: mündlich
 
-<sup>2</sup> Die Dauer der schriftlichen Prüfungen beträgt 180 Minuten.
+<sup>2</sup> Die Dauer der schriftlichen Prüfungen beträgt in der Regel 180 Minuten, im Fach Mathematik beträgt sie 120 Minuten.
 
 <sup>3</sup> Die Dauer der mündlichen Prüfungen beträgt 15 Minuten pro Einzelfach.
 
@@ -270,15 +285,15 @@ Die Fachmaturität wird erteilt, wenn alle der nachfolgenden Bedingungen erfüll
 
 <sup>3</sup> Für die mündlichen Abschlussprüfungen werden Dozierende von Pädagogischen Hochschulen beigezogen.
 
-# V. Fachmaturitäten Gesundheit / Soziale Arbeit[^12]
+# V. Fachmaturitäten Gesundheit / Soziale Arbeit[^13]
 
-###### § 27[^13] Grundsatz
+###### § 27[^14] Grundsatz
 
 <sup>1</sup> Die Fachmaturitäten Gesundheit und Soziale Arbeit schaffen die Voraussetzungen für Studien an Fachhochschulen, namentlich für Studiengänge in den Bereichen Gesundheitswesen und Soziale Arbeit.
 
 <sup>2</sup> Zum Lehrgang wird zugelassen, wer einen Fachmittelschulausweis im entsprechenden Berufsfeld vorweist.
 
-###### § 28[^14] Inhalt
+###### § 28[^15] Inhalt
 
 <sup>1</sup> Die Ausbildung zum Erwerb der Fachmaturität Gesundheit oder Soziale Arbeit umfasst einen begleiteten, strukturierten und ausgewerteten Einsatz in einer Institution des gewählten Berufsfelds.
 
@@ -286,52 +301,56 @@ Die Fachmaturität wird erteilt, wenn alle der nachfolgenden Bedingungen erfüll
 
 <sup>3</sup> Der Einsatz wird von der Fachmittelschule unter Beizug des Praktikumsbetriebs bewertet.
 
-###### § 29[^15] Fachmaturitätsarbeit
+###### § 29[^16] Fachmaturitätsarbeit
 
 <sup>1</sup> Die Arbeit befasst sich mit einem Thema aus dem Bereich der praktischen Leistungen.
 
 <sup>2</sup> Die Note der Fachmaturitätsarbeit und die mündliche Präsentation zählen zu je 50%.
 
-###### § 30[^16] Bestehensnormen
+###### § 30[^17] Bestehensnormen
 
 <sup>1</sup> Die Fachmaturität wird erteilt, wenn die beiden Bedingungen erfüllt sind:
 
 - a) Das Praktikum an einer berufsfeldspezifischen Institution ist mit dem Prädikat "erfüllt" abgeschlossen, und
 - b) die Fachmaturitätsarbeit ist mindestens mit der Gesamtnote 4.0 bewertet.
 
-###### § 31[^17] Wiederholung der Fachmaturität
+###### § 31[^18] Wiederholung der Fachmaturität
 
 Wer den Fachmaturitätsabschluss nicht bestanden hat, kann ihn einmal wiederholen. Es werden diejenigen Teile wiederholt, in denen nach § 30 eine ungenügende Leistung erzielt worden ist.
 
-###### § 32[^18] Expertenwesen
+###### § 32[^19] Expertenwesen
 
 Als Experten werden vom Erziehungsrat gewählte Mitglieder der Maturitätskommission beigezogen. Sie wohnen der Präsentation der Fachmaturitätsarbeiten bei und sorgen für deren ordnungsgemässen Ablauf.
 
-# VI. Schlussbestimmungen[^19]
+# VI. Schlussbestimmungen[^20]
 
-###### § 33[^20] Ergänzendes Recht
+###### § 33[^21] Ergänzendes Recht
 
 <sup>1</sup> Für die Abschlussprüfungen an den Fachmittelschulen finden im Übrigen die Bestimmungen des Reglements über die Maturitätsprüfungen sinngemäss Anwendung.
 
 <sup>2</sup> Für die Fachmaturität Pädagogik gelten ergänzend die Richtlinien für die Umsetzung der Fachmaturität im Berufsfeld Pädagogik der EDK vom 30. April 2007.
 
-###### § 34[^21] Rechtsmittel
+###### § 34[^22] Rechtsmittel
 
-Streitigkeiten, die sich aus der Anwendung dieses Reglements ergeben, werden vom Regierungsrat nach den Vorschriften der Verordnung über die Verwaltungsrechtspflege[^22] beurteilt.
+Streitigkeiten, die sich aus der Anwendung dieses Reglements ergeben, werden vom Regierungsrat nach den Vorschriften des Verwaltungsrechtspflegegesetzes[^23] beurteilt.
 
-###### § 35[^23] Inkrafttreten
+###### § 35[^24] Inkrafttreten
 
-<sup>1</sup> Das Reglement tritt auf den 1. Oktober 2008[^24] in Kraft und findet erstmals Anwendung auf die Abschlussprüfungen für die Fachmaturität im Januar 2009.
+<sup>1</sup> Das Reglement tritt auf den 1. Oktober 2008[^25] in Kraft und findet erstmals Anwendung auf die Abschlussprüfungen für die Fachmaturität im Januar 2009.
 
-<sup>2</sup> Mit dem Inkrafttreten wird das Reglement über die Abschlussprüfungen an den Fachmittelschulen vom 16. September 2004[^25] aufgehoben.
+<sup>2</sup> Mit dem Inkrafttreten wird das Reglement über die Abschlussprüfungen an den Fachmittelschulen vom 16. September 2004[^26] aufgehoben.
 
 <sup>3</sup> Das Reglement wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-## Übergangsbestimmung zur Änderung vom 23. Februar 2012[^26]
+## Übergangsbestimmung zur Änderung vom 23. Februar 2012[^27]
 
 Die Änderung vom 23. Februar 2012 findet auf Schülerinnen und Schüler, die vor dem Schuljahr 2012/2013 in die Fachmittelschule eingetreten sind, keine Anwendung. Für diese Schülerinnen und Schüler gelten bezüglich der Fachmaturitäten Gesundheit und Soziale Arbeit die vom Erziehungsrat genehmigten Rahmenvorgaben der Schule.
 
-[^1]: GS 22-32 mit Änderungen vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75e) und vom 23. Februar 2012 (GS 23- 27).
+## Übergangsbestimmung zur Änderung vom 28. März 2013[^28]
+
+Die Änderung vom 28. März 2013 findet auf Schülerinnen und Schüler, die vor Beginn des Schuljahres 2013/2014 die Fachmaturitätsprüfung im Berufsfeld Pädagogik absolvieren, keine Anwendung. Bei einem allfälligen Nichtbestehen der Fachmaturitätsprüfung gilt für diese Schülerinnen und Schüler bei der Wiederholung der Prüfung die bisherige Regelung.
+
+[^1]: GS 22-32 mit Änderungen vom 11. September 2009 (Änderung erziehungsrätliche Weisungen, GS 22-75e), vom 23. Februar 2012 (GS 23- 27) und vom 28. März 2013 (GS 23-87).
 [^2]: Ingress in der Fassung vom 11. September 2009.
 [^3]: SRSZ 623.110.
 [^4]: Abs. 3 in der Fassung vom 23. Februar 2012.
@@ -342,18 +361,20 @@ Die Änderung vom 23. Februar 2012 findet auf Schülerinnen und Schüler, die vo
 [^9]: Fassung vom 23. Februar 2012.
 [^10]: Überschrift, Bst. c und h in der Fassung vom 23. Februar 2012.
 [^11]: Abs. 2 und 3 aufgehoben am 23. Februar 2012; bisheriger Abs. 4. wird zu Abs. 2.
-[^12]: Neu eingefügt am 23. Februar 2012.
-[^13]: Fassung vom 23. Februar 2012.
+[^12]: Abs. 1 und 2 in der Fassung vom 28. März 2013.
+[^13]: Neu eingefügt am 23. Februar 2012.
 [^14]: Fassung vom 23. Februar 2012.
 [^15]: Fassung vom 23. Februar 2012.
-[^16]: Neu eingefügt am 23. Februar 2012.
+[^16]: Fassung vom 23. Februar 2012.
 [^17]: Neu eingefügt am 23. Februar 2012.
 [^18]: Neu eingefügt am 23. Februar 2012.
-[^19]: Fassung vom 23. Februar 2012.
-[^20]: Bisheriger § 27 wird in der Fassung vom 23. Februar 2012 zu § 33.
-[^21]: Bisheriger § 28 wird in der Fassung vom 23. Februar 2012 zu § 34.
-[^22]: SRSZ 234.110.
-[^23]: Bisheriger § 29 wird in der Fassung vom 23. Februar 2012 zu § 35.
-[^24]: Abl 2008 2140. Inkrafttreten der Änderungen: vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200) und vom 23. Februar 2012 am 1. August 2012 (Abl 2012 779).
-[^25]: GS 20-586.
-[^26]: Neu eingefügt am 23. Februar 2012.
+[^19]: Neu eingefügt am 23. Februar 2012.
+[^20]: Fassung vom 23. Februar 2012.
+[^21]: Bisheriger § 27 wird in der Fassung vom 23. Februar 2012 zu § 33.
+[^22]: Bisheriger § 28 wird in der Fassung vom 23. Februar 2012 zu § 34.
+[^23]: SRSZ 234.110.
+[^24]: Bisheriger § 29 wird in der Fassung vom 23. Februar 2012 zu § 35.
+[^25]: Abl 2008 2140. Änderungen: vom 11. September 2009 am 1. Oktober 2009 (Abl 2009 2200), vom 23. Februar 2012 am 1. August 2012 (Abl 2012 779) und vom 28. März 2013 am 1. August 2013 (Abl 2013 1187).
+[^26]: GS 20-586.
+[^27]: Neu eingefügt am 23. Februar 2012.
+[^28]: Neu eingefügt am 28. März 2013.
