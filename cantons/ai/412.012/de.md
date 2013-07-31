@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "412.012"
 title: "Landesschulkommissionsbeschluss zur Gymnasialverordnung"
 lang: "de"
-version: "2011-06-22"
-source: "https://www.lexfind.ch/tolv/5561/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/5562/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1475"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 1
 
 412.012
@@ -60,9 +60,9 @@ Art. 3
 Schulstunden, welche infolge einer Fortbildungsveranstaltung von einer Lehrperson nicht gehalten werden können, sollen wenn immer möglich von einer anderen
 Lehrperson übernommen werden, worauf ein Stundenabtausch zu erfolgen hat.
 1 Mit Revisionen vom 22. August 2007, 28. November 2007, 27. August 2008, 17. Dezember 2008,
-18. März 2009, 28. Oktober 2009, 13. Januar 2010, 30. März 2010 und 22. Juni 2011.
+18. März 2009, 28. Oktober 2009, 13. Januar 2010, 30. März 2010, 22. Juni 2011 und 20. Juni 2012.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 
 412.012
 
@@ -121,7 +121,7 @@ der Grundsatzentscheid über einen beantragten Urlaub zu fällen; spätestens ei
 halbes Jahr vor Antritt des Urlaubs muss der Landesschulkommission das konkrete
 Programm vorliegen. Es hat zu enthalten:
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 3
 
 a)
@@ -184,7 +184,7 @@ b) Aussage über das Erreichen der Ziele des Urlaubes;
 c) zu erwartende Auswirkungen auf die eigene Schulpraxis;
 d) allfällige Lehren und Konsequenzen für Urlaube weiterer Lehrpersonen.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 
 412.012
 
@@ -235,7 +235,7 @@ in die 3. Gymnasialklasse anmelden.
 1 Abgeändert (Abs. 1) durch LdsKB vom 28. November 2007 und 13. Januar 2010 (Inkrafttreten:
 1. August 2010).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 5
 
 412.012
@@ -288,7 +288,7 @@ Schüler, welche von einem Gymnasium mit eidg. anerkannter Maturität ans Gymnas
 2 Abgeändert durch LdsKB vom 28. November 2007. Abgeändert durch LdsKB vom 17. Dezember
 2008 (Inkrafttreten: 1. Januar 2009).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 
 412.012
 
@@ -340,7 +340,7 @@ Als Entschuldigungen gelten:
 a) Unfall oder Krankheit. Im Zweifelsfall kann ein ärztliches Zeugnis verlangt werden.
 b) Von der Schulleitung erteilte Sonderbewilligungen.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 7
 
 412.012
@@ -400,7 +400,7 @@ Klassenlehrpersonen ab.
 
 Über unentschuldigte Absenzen sind umgehend die jeweiligen Klassenlehrpersonen wie auch die Schulleitung zu orientieren.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 
 412.012
 
@@ -460,7 +460,7 @@ Die ganzen Noten haben folgende Bedeutung:
 4 genügend
 1 Eingefügt durch LdsKB vom 22. Juni 2011.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 9
 
 412.012
@@ -519,7 +519,7 @@ gemäss den Bestimmungen dieses Beschlusses die Promotionsordnung.
 1Eingefügt durch LdsKB vom 28. Oktober 2009 (Inkrafttreten: 1. Februar 2010). Neue Fassung durch
 LdsKB vom 30. März 2010.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 
 412.012
 
@@ -572,7 +572,7 @@ c) Ebenso wird nicht promoviert, wer einen Notendurchschnitt, bei dem die ungen�
 ergänzt und Abs. 3 angefügt) durch LdsKB vom 18. März 2009 (Inkrafttreten: 1. August 2009).
 2 Abgeändert (Abs. 1) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 11
 
 412.012
@@ -627,7 +627,7 @@ werden. Die Landesschulkommission entscheidet in der Sache neu.
 
 1 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 
 412.012
 
@@ -636,7 +636,7 @@ Gesetzessammlung Appenzell I. Rh. – Juni 2011
 VII. Maturitätsordnung
 
 A. Behörden
-Art. 43
+Art. 431
 1
 
 Die Landesschulkommission setzt eine kantonale Maturitätskommission ein.
@@ -652,8 +652,8 @@ Die Landesschulkommission bezeichnet den Präsidenten; im Übrigen konstituiert
 sich die Kommission selbst.
 4
 
-Die Amtsdauer beträgt vier Jahre; die Mitglieder sind wieder wählbar.
-
+Die Amtsdauer, beginnend am 1. August und endend am 31. Juli, beträgt ein Jahr;
+die Mitglieder sind wieder wählbar.
 5
 
 Die Kommission ist als Gesamtkommission bei Anwesenheit von mindestens fünf
@@ -689,7 +689,9 @@ die Mitglieder der Landesschulkommission
 die Mitglieder der schweizerischen Maturitätskommission
 die Lehrpersonen des Gymnasiums.
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+1 Abgeändert (Abs. 4) durch LdsKB vom 20. Juni 2012 (Inkrafttreten: 1. August 2013)
+
+Gesetzessammlung Appenzell I. Rh. – August 2013
 13
 
 412.012
@@ -734,14 +736,14 @@ Das Zulassungsgesuch soll Auskunft geben über Namen, Vornamen, Heimatort
 (für Ausländer: Staatsangehörigkeit und Geburtsort), Wohnort, Geburtsdatum, bis1 Abs. 2 aufgehoben, nachfolgende Absätze nachgerückt durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 2 Abs. 5 aufgehoben durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 
 412.012
 
 14
 
-herigen Schulbesuch mit Angabe der Zeit, während derer der Inhaber als regelmässiger Schüler das Gymnasium St. Antonius Appenzell besucht hat; die Angabe
-des Schwerpunktfaches, des Ergänzungsfaches und des frei gewählten Maturitätsprüfungsfaches sowie das in Aussicht genommene Berufsstudium.
+herigen Schulbesuch mit Angabe der Zeit, während derer der Inhaber als regelmässiger Schüler das Gymnasium St. Antonius Appenzell besucht hat; die Angabe des
+Schwerpunktfaches, des Ergänzungsfaches und des frei gewählten Maturitätsprüfungsfaches sowie das in Aussicht genommene Berufsstudium.
 3
 
 Mit dem Gesuch haben die Kandidaten die Prüfungsgebühr zu bezahlen. Sie kann
@@ -790,7 +792,7 @@ e) frei gewähltes Prüfungsfach (gemäss Art. 14 lit. e MAR).
 1 Abs. 2 und 3 abgeändert, Abs. 5 und 6 aufgehoben durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 2 Abgeändert durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 15
 
 412.012
@@ -862,7 +864,7 @@ Die Maturitätsnoten werden gesetzt:
 1 Abgeändert (Abs. 3) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 2 Abgeändert (Abs. 2) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 
 412.012
 
@@ -910,7 +912,7 @@ vom 16. Januar/15. Februar 1995»;
 3 Abgeändert (Abs. 2) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 4 Abgeändert (lit. f und g) durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 17
 
 c)
@@ -966,7 +968,7 @@ Die Neuerung gemäss Beschluss der Landesschulkommission vom 27. August
 2008 gilt erstmals für die Maturaprüfung im Schuljahr 2011/12.
 1 Eingefügt durch LdsKB vom 27. August 2008 (Inkrafttreten: 1. August 2008).
 
-Gesetzessammlung Appenzell I. Rh. – Juni 2011
+Gesetzessammlung Appenzell I. Rh. – August 2013
 
 412.012
 
