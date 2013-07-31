@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411"
 title: "Règlement sur le registre foncier"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/57031/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10796"
 format: "pdf"
 ---
@@ -18,15 +18,13 @@ Règlement
 sur le registre foncier (RRF)1)
 
 Etat au
-5 mars 2008
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-2)
-
-vu les articles 953 du code civil suisse et 52 du titre final ;
+vu les articles 953 du code civil suisse et 52 du titre final2);
 vu l'article 104 de la loi cantonale concernant l'introduction du code civil suisse,
-3)
-du 22 mars 1910 .
+du 22 mars 19103).
 arrête:
 
 TITRE PREMIER
@@ -47,19 +45,8 @@ surveillance
 
 CHAPITRE PREMIER
 Organisation des bureaux du registre foncier
-4)
-
-Article premier Le canton de Neuchâtel
-arrondissements du registre foncier, à savoir:
-
-est
-
-divisé
-
-en
-
-deux
-
+Article premier4) Le canton de Neuchâtel est divisé en deux arrondissements
+du registre foncier, à savoir:
 a) l'arrondissement du Littoral et du Val-de-Travers comprenant les districts de
 Neuchâtel, de Boudry et du Val-de-Travers;
 b) l'arrondissement des Montagnes et du Val-de-Ruz comprenant les districts
@@ -70,16 +57,10 @@ Chaque arrondissement est pourvu d'un office du registre foncier dirigé par le
 conservateur du registre foncier.
 Art. 25)
 Art. 36)
-7)
-
-1
-
-Art. 4
-L'autorité de surveillance est le Département de la gestion du
-territoire (ci-après: le département). Il exerce cette surveillance par
-l'intermédiaire du service de la géomatique et du registre foncier. Le service
-veille spécialement à ce que les registres et répertoires soient constamment
-tenus à jour et à la bonne conservation des pièces justificatives,
+Art. 47) 1L'autorité de surveillance est le Département du développement
+territorial et de l'environnement (ci-après: le département). Il exerce cette
+surveillance par l'intermédiaire du service de la géomatique et du registre
+foncier. Le service veille spécialement à ce que les registres et répertoires
 1)
 
 er
@@ -101,14 +82,19 @@ Abrogé par A du 15 août 2001 (FO 2001 N°61)
 Abrogé par R du 14 juillet 1982 (RLN VIII 345)
 7)
 o
-Teneur selon A du 22 décembre 1993 (FO 1993 N 101), A du 24 mai 2006 (FO 2006 N° 39)
-et A du 5 mars 2008 (FO 2008 N° 16)
+Teneur selon A du 22 décembre 1993 (FO 1993 N 101) et A du 5 mars 2008 (FO 2008 N°
+16). La désignation du département a été adaptée en application de l'article 12 de l'A fixant
+les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet
+er
+2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 215.411
-conformément aux prescriptions légales. Il instruit les recours adressés à
-l'autorité de surveillance, il accomplit les tâches que lui confie le département.
+soient constamment tenus à jour et à la bonne conservation des pièces
+justificatives, conformément aux prescriptions légales. Il instruit les recours
+adressés à l'autorité de surveillance, il accomplit les tâches que lui confie le
+département.
 2
 
 Il exécute, dans les syndicats d'améliorations foncières, les tâches en relation
@@ -206,7 +192,8 @@ b) pour le district:
 1. le journal;
 2. le registre des gages immobiliers;
 3. les répertoires du cadastre et des gages immobiliers;
-
+4. le dossier des pièces justificatives (copies authentiques des actes,
+demandes d'extraits, réquisitions, etc.).
 12)
 
 Abrogés par R du 19 février 1974 (RLN V 574)
@@ -222,9 +209,6 @@ Abrogés par R du 19 février 1974 (RLN V 574)
 3
 
 215.411
-4. le dossier des pièces justificatives (copies authentiques des actes,
-demandes d'extraits, réquisitions, etc.).
-
 CHAPITRE 2
 Livre-casier ou grand-livre
 Art. 26 1Le livre-casier ou grand-livre, dans lequel sont immatriculés tous les
@@ -237,8 +221,8 @@ Un chapitre y est ouvert à chaque immeuble formant un article du cadastre,
 suivant une série ininterrompue.
 Art. 27 Chaque chapitre du livre-casier ou article du registre foncier
 comprend quatre rubriques: la première, intitulée "propriété", mentionne les
-numéros du volume et du folio du registre du cadastre dans lequel les droits
-de propriété de l'immeuble sont inscrits;
+numéros du volume et du folio du registre du cadastre dans lequel les droits de
+propriété de l'immeuble sont inscrits;
 la seconde, intitulée "servitudes et charges foncières", mentionne les numéros
 du volume et du folio du registre du cadastre dans lequel les servitudes et
 charges foncières de l'immeuble sont inscrites;
@@ -252,8 +236,8 @@ donc composé dans le canton de Neuchâtel:
 d'une part, du livre-casier, du registre du cadastre et du registre des gages
 immobiliers, qui font ensemble fonction de grand-livre dans le sens de l'article
 942 du code civil suisse;
-d'autre part, les livres accessoires, soit du journal, des répertoires et des
-plans, ainsi que des annexes et pièces justificatives de tous ces documents.
+d'autre part, les livres accessoires, soit du journal, des répertoires et des plans,
+ainsi que des annexes et pièces justificatives de tous ces documents.
 
 CHAPITRE 3
 Plans
@@ -270,10 +254,7 @@ situation juridique des immeubles (anciens et nouveaux).
 Abrogés par R du 19 février 1974 (RLN V 574)
 
 215.411
-18)
-
-Art. 37 à 39
-
+Art. 37 à 3918)
 Art. 40 Lorsque, ensuite de modification d'un immeuble, il est établi un plan
 de division ou un plan modificatif, celui-ci reste déposé au bureau du registre
 foncier.
@@ -425,10 +406,7 @@ répertoire alphabétique des propriétaires des fonds grevés.
 
 CHAPITRE 8
 Dossiers des pièces justificatives
-22)
-
-Art. 52
-Le service de la géomatique et du registre foncier arrête le mode de
+Art. 5222) Le service de la géomatique et du registre foncier arrête le mode de
 classement des réquisitions et des pièces justificatives.
 
 TITRE III
@@ -437,8 +415,8 @@ CHAPITRE PREMIER
 Dispositions générales et levé du plan
 Art. 5323)
 Art. 54 Dès que les plans cadastraux d'une commune auront été renouvelés,
-le formulaire du registre foncier, tel que celui-ci est prévu par les articles 942
-et suivants du code civil, sera introduit dans cette commune et toutes les
+le formulaire du registre foncier, tel que celui-ci est prévu par les articles 942 et
+suivants du code civil, sera introduit dans cette commune et toutes les
 inscriptions auront lieu conformément aux prescriptions fédérales sur le
 registre foncier.
 Art. 55 à 8524)
@@ -460,8 +438,8 @@ Abrogés par R du 19 février 1974 (RLN V 574)
 TITRE IV
 Immatriculation des immeubles
 Art. 86 Les immeubles qui ne sont pas propriété privée et ceux qui servent à
-l'usage public ne sont immatriculés au registre foncier que lorsqu'il existe à
-leur égard des droits réels à inscrire.
+l'usage public ne sont immatriculés au registre foncier que lorsqu'il existe à leur
+égard des droits réels à inscrire.
 Art. 87 Les immeubles compris dans les inventaires de l'Etat et des
 communes, tels que temples, maisons d'école, cimetières, etc., sont
 considérés comme propriété privée et sont immatriculés au registre foncier.
@@ -490,13 +468,12 @@ Au surplus, les dispositions de l'article 9 de l'ordonnance fédérale sur le
 registre foncier sont applicables.
 5
 
-L'immatriculation des mines a lieu conformément à l'article 10 de
-l'ordonnance fédérale sur le registre foncier.
-Art. 88a25) 1A moins qu'il ne s'agisse de propriété par étages,
-l'immatriculation comme immeubles des parts de copropriété est facultative, le
-bien-fonds pouvant figurer au registre du cadastre dans un chapitre ouvert aux
-noms des propriétaires, avec indication de leurs parts et du rapport de
-copropriété.
+L'immatriculation des mines a lieu conformément à l'article 10 de l'ordonnance
+fédérale sur le registre foncier.
+Art. 88a25) 1A moins qu'il ne s'agisse de propriété par étages, l'immatriculation
+comme immeubles des parts de copropriété est facultative, le bien-fonds
+pouvant figurer au registre du cadastre dans un chapitre ouvert aux noms des
+propriétaires, avec indication de leurs parts et du rapport de copropriété.
 2
 
 Jusqu'à l'introduction du formulaire fédéral du registre foncier,
@@ -508,6 +485,7 @@ fraction correspondant à la part;
 et de l'inscription à ce chapitre de la part de copropriété constituée en
 immeuble, sous son numéro d'article spécial et avec l'état descriptif de la
 part si la clarté et la précision des inscriptions l'exigent.
+
 25)
 
 8
@@ -523,12 +501,7 @@ du propriétaire étant toutefois remplacé dans l'intitulé du chapitre par les
 numéros des articles sous lesquels les parts de copropriété sont
 immatriculées, en énonçant les fractions correspondant à ces parts et en
 indiquant qu'il s'agit d'une copropriété.
-26)
-
-1
-
-Art. 88b
-L'immatriculation des parts de copropriété constituées en
+Art. 88b26) 1L'immatriculation des parts de copropriété constituées en
 "propriété par étages" est obligatoire, sous réserve des dispositions relatives à
 l'inscription de propriétés par étages régies par l'ancien droit cantonal.
 2
@@ -571,6 +544,7 @@ en pour-mille;
 c) la propriété par étages (PPE).
 Art. 88c27) 1L'acte juridique présenté pour l'immatriculation des parts de
 copropriété ordinaire et des parts de copropriété constituées en propriété par
+
 26)
 27)
 
@@ -580,15 +554,15 @@ Introduit par A du 6 juillet 1965
 9
 
 215.411
-étages doit contenir les numéros d'articles ou de feuillets attribués aux parts
-ou aux étages par le géomètre cantonal.
+étages doit contenir les numéros d'articles ou de feuillets attribués aux parts ou
+aux étages par le géomètre cantonal.
 2
 
 S'il s'agit d'un testament, ces numéros doivent figurer dans un document
 signé par les parties intéressées.
-Art. 88d28) 1Les articles 33b et 33c de l'ordonnance sur le registre foncier
-sont applicables par analogie tant que le formulaire fédéral du registre foncier
-n'est pas introduit.
+Art. 88d28) 1Les articles 33b et 33c de l'ordonnance sur le registre foncier sont
+applicables par analogie tant que le formulaire fédéral du registre foncier n'est
+pas introduit.
 2
 
 Le géomètre cantonal délivre l'attestation officielle prévue par ces
@@ -613,12 +587,11 @@ Si l'achèvement du bâtiment ne lui a pas été communiqué dans les formes
 prévues à l'article 33c, alinéa 3, de l'ordonnance sur le registre foncier, le
 conservateur somme les copropriétaires de le faire dans un délai de trente
 jours au moins. Le conservateur peut prolonger le délai pour de justes motifs.
-S'il y a un administrateur de la communauté, la sommation peut lui être
-notifiée valablement, conformément à l'article 712t du code civil.
-L'administrateur a qualité pour signer la communication au nom des
-copropriétaires. Le plan doit être signé par lui et par tous les copropriétaires
-dont les locaux ont subi une modification par rapport au plan de répartition
-déposé antérieurement.
+S'il y a un administrateur de la communauté, la sommation peut lui être notifiée
+valablement, conformément à l'article 712t du code civil. L'administrateur a
+qualité pour signer la communication au nom des copropriétaires. Le plan doit
+être signé par lui et par tous les copropriétaires dont les locaux ont subi une
+modification par rapport au plan de répartition déposé antérieurement.
 4
 
 Faute par l'administrateur ou par les copropriétaires de satisfaire à la
@@ -640,6 +613,10 @@ autres formant un tout et disposant d'un accès propre, il en informe
 l'administrateur de la communauté, ou à défaut les copropriétaires de
 l'immeuble, et les somme de faire rectifier l'inscription dans un délai de trente
 jours au moins.
+2
+
+A défaut, il ouvre la procédure prévue à l'article 88e, alinéas 4 et 5.
+
 28)
 
 Introduit par A du 6 juillet 1965
@@ -651,10 +628,6 @@ Introduit par A du 6 juillet 1965
 10
 
 215.411
-2
-
-A défaut, il ouvre la procédure prévue à l'article 88e, alinéas 4 et 5.
-
 3
 
 Le juge peut accorder aux intéressés un délai pour la transformation des
@@ -677,12 +650,12 @@ indications de ceux-ci figureront au grand-livre.
 TITRE V
 Dispositions de la loi et actes en vertu desquels s'opère
 l'inscription au registre foncier
-Art. 90 Les dispositions de la loi, en vertu et en conformité desquelles
-s'opère l'inscription ou l'annotation au registre foncier, sont renfermées dans le
-code civil.
+Art. 90 Les dispositions de la loi, en vertu et en conformité desquelles s'opère
+l'inscription ou l'annotation au registre foncier, sont renfermées dans le code
+civil.
 Art. 91 1Sous réserve des exceptions prévues par le code civil et par
-l'ordonnance fédérale sur le registre foncier, le conservateur du registre
-foncier ne peut y opérer d'inscriptions que sur réquisition.
+l'ordonnance fédérale sur le registre foncier, le conservateur du registre foncier
+ne peut y opérer d'inscriptions que sur réquisition.
 2
 
 La réquisition d'inscription de cédules hypothécaires ou de lettres de rente au
@@ -694,17 +667,14 @@ de l'inscription.
 Art. 93 Le conservateur doit se faire produire les actes d'état civil des
 nouveaux propriétaires d'immeubles ou de droits immobiliers, lorsque la
 réquisition n'est pas basée sur un acte authentique.
-31)
-
-Art. 94
-
-Les justifications à produire pour l'inscription de la propriété sont:
-
+Art. 9431) Les justifications à produire pour l'inscription de la propriété sont:
 1. En cas de convention, une copie authentique de l'acte qui la constate (code
 civil, art. 657).
 2. En cas de succession (code civil, art. 560 et 656, al. 2):
 a) lorsque l'inscription est requise par les héritiers légaux ou institués, un
 certificat d'hérédité délivré par un notaire;
+b) lorsque l'inscription est requise par un légataire, une copie de la
+disposition pour cause de mort au sens de l'article 558 du code civil.
 
 31)
 
@@ -715,8 +685,6 @@ N° 51) avec effet au 1 janvier 2011
 11
 
 215.411
-b) lorsque l'inscription est requise par un légataire, une copie de la
-disposition pour cause de mort au sens de l'article 558 du code civil.
 3. En cas de partage de succession, une déclaration écrite constatant le
 consentement unanime des héritiers ou un acte de partage dressé en la
 forme authentique.
@@ -730,17 +698,14 @@ l'inscription.
 7. En cas d'expropriation, le titre prévu par la législation dont il est fait
 application, soit en cas de doute un certificat constatant le paiement, le
 dépôt ou la garantie de l'indemnité.
-32)
-
-Art. 94a
-Lorsqu'il a été fait application de règlements communaux édictés
+Art. 94a32) Lorsqu'il a été fait application de règlements communaux édictés
 conformément à l'article 38, lettre a, de la loi sur les constructions, du 26 mars
-1912, la stipulation d'actes authentiques n'est pas exigée (art. 664, al. 3,
-CCS). Les mutations cadastrales nécessaires sont opérées par le
-conservateur du registre foncier, sur réquisition du géomètre cantonal, au vu
-de plans signés par le Conseil communal. Il est procédé d'office, par le
-conservateur du registre foncier, à la radiation des hypothèques portant sur les
-parcelles d'immeubles incorporées au domaine public.
+1912, la stipulation d'actes authentiques n'est pas exigée (art. 664, al. 3, CCS).
+Les mutations cadastrales nécessaires sont opérées par le conservateur du
+registre foncier, sur réquisition du géomètre cantonal, au vu de plans signés
+par le Conseil communal. Il est procédé d'office, par le conservateur du
+registre foncier, à la radiation des hypothèques portant sur les parcelles
+d'immeubles incorporées au domaine public.
 Art. 95 1Les justifications à produire pour l'inscription des servitudes, des
 charges foncières, de l'usufruit, d'un droit d'usage et d'habitation sont les
 mêmes que celles énumérées à l'article précédent.
@@ -770,6 +735,8 @@ propriétaire, ainsi qu'une réquisition signée par notaire (art. 91 du présen
 règlement);
 c) en cas d'hypothèques légales (code civil, art. 837):
 1. Par le vendeur, l'acte authentique de vente.
+2. Par le cohéritier ou l'indivis, l'acte de partage ou une déclaration des
+intéressés fixant les créances résultant du partage.
 32)
 
 12
@@ -777,8 +744,6 @@ c) en cas d'hypothèques légales (code civil, art. 837):
 Introduit par A du 10 décembre 1920
 
 215.411
-2. Par le cohéritier ou l'indivis, l'acte de partage ou une déclaration des
-intéressés fixant les créances résultant du partage.
 3. Par un artisan ou un entrepreneur, la reconnaissance par le propriétaire,
 ou, à défaut, par le juge, du montant de la créance garantie par gage ou
 une autorisation d'inscription par le propriétaire.
@@ -815,9 +780,8 @@ d'inscription fait l'objet d'un acte authentique distinct porté au pied de la
 déclaration.
 Art. 9834) La réquisition d'inscription est adressée au conservateur du registre
 foncier du district dans lequel sont situés les immeubles désignés dans l'acte.
-Art. 9935) 1Le notaire qui a stipulé l'acte requiert l'inscription au registre
-foncier dans les dix jours à compter de celui où les conditions de l'acte le
-permettent.
+Art. 9935) 1Le notaire qui a stipulé l'acte requiert l'inscription au registre foncier
+dans les dix jours à compter de celui où les conditions de l'acte le permettent.
 2
 
 Sur demande motivée, le département peut accorder exceptionnellement la
@@ -833,6 +797,7 @@ attestation de l'inscription.
 
 Demeurent réservées les dispositions de l'article 115 concernant la cédule
 hypothécaire ou la lettre de rente résultant d'un contrat.
+
 33)
 
 Teneur selon R du 22 décembre 1997 (RSN 166.101)
@@ -870,10 +835,8 @@ par transcription intégrale de l'extrait du registre foncier qui s'y rapporte e
 2
 
 Il contient également le tableau de report des servitudes modifié ou non.
-39)
 
-Art. 99d
-L'acte authentique relatif à un immeuble mentionne le titre de
+Art. 99d39) L'acte authentique relatif à un immeuble mentionne le titre de
 propriété du propriétaire actuel dudit immeuble, tel qu'il résulte de l'extrait du
 registre foncier qui s'y rapporte.
 Art. 10040) 1La réquisition d'inscription des actes sous seing privé incombe
@@ -890,15 +853,14 @@ du registre foncier fédéral.
 
 Sont en outre réservées les dispositions des articles 965 et 966 du code civil
 concernant la légitimation du requérant.
-41)
-
-Art. 101
-Les plans de mutation (division, suppression, réunion, etc.), les
+Art. 10141) Les plans de mutation (division, suppression, réunion, etc.), les
 tableaux de mutation (balances) et les feuilles de légende établis par le service
 des mensurations cadastrales, ainsi que les tableaux de report des servitudes,
 qui sont déposés au registre foncier pour inscription, doivent être signés par
 tous les propriétaires concernés et, s'ils accompagnent un acte authentique,
 par le notaire.
+Art. 10242) 1L'acte authentique qui fait état d'un plan de mutation contient
+nécessairement:
 
 37)
 
@@ -910,18 +872,13 @@ Teneur selon R du 22 décembre 1997 (RSN 166.101)
 Teneur selon R du 22 décembre 1997 (RSN 166.101)
 41)
 Teneur selon R du 22 décembre 1997 (RSN 166.101)
+42)
+Teneur selon R du 22 décembre 1997 (RSN 166.101)
 38)
 
 14
 
 215.411
-42)
-
-1
-
-Art. 102
-L'acte authentique qui fait état d'un plan de mutation contient
-nécessairement:
 a) la description intégrale résultant des extraits du registre foncier de tous les
 immeubles concernés par le plan de mutation;
 b) la description intégrale de tous les nouveaux immeubles résultant du plan
@@ -943,9 +900,7 @@ en être donné acte au requérant qui en fait la demande.
 
 CHAPITRE 2
 Inscription des actes
-1
-
-Art. 104 Le conservateur doit procéder le plus tôt possible, après la
+Art. 104 1Le conservateur doit procéder le plus tôt possible, après la
 réquisition qui lui en a été faite, à l'inscription dans le livre-casier, sur la base
 des copies authentiques des actes et autres pièces justificatives produites et
 inscrites au journal.
@@ -976,33 +931,24 @@ mention:
 
 Puis l'article aliéné est transcrit à la suite du chapitre du nouveau propriétaire,
 s'il en a déjà un au cadastre; sinon, il lui en est ouvert un.
-
-42)
-
-Teneur selon R du 22 décembre 1997 (RSN 166.101)
-
-15
-
-215.411
-1
-
-Art. 106 Lorsqu'un article du cadastre est divisé, ou lorsque plusieurs
+Art. 106 1Lorsqu'un article du cadastre est divisé, ou lorsque plusieurs
 articles sont réunis en un seul, le conservateur immatricule les nouveaux
 articles sur la production d'un plan signé par le géomètre cantonal ou son
 adjoint et indiquant la surface et la contenance des anciennes et nouvelles
 parcelles, les nouvelles limites et désignations cadastrales.
+15
+
+215.411
 2
 
 Au surplus, les dispositions de l'article 123 sont applicables.
 
 Art. 107 Lorsqu'une subdivision a été fractionnée au plan à raison de la
 nature différente de ses parties, chacune de celles-ci est désignée au cadastre
-immédiatement après la mention des limites de l'immeuble et avant
-l'inscription des servitudes et autres droits. La contenance de chaque
-subdivision est portée dans les colonnes des surfaces.
-1
-
-Art. 108 Le conservateur du registre foncier porte les servitudes et charges
+immédiatement après la mention des limites de l'immeuble et avant l'inscription
+des servitudes et autres droits. La contenance de chaque subdivision est
+portée dans les colonnes des surfaces.
+Art. 108 1Le conservateur du registre foncier porte les servitudes et charges
 foncières ainsi que les mentions (code civil, art. 644, 645, 805, 946) dont on lui
 demande l'inscription au registre du cadastre, à la suite de la désignation de
 l'immeuble.
@@ -1037,9 +983,6 @@ l'ordonnance fédérale sur le registre foncier seront portées sur le livre du
 cadastre; celles visées aux articles 40 à 52 le seront au registre des gages
 immobiliers.
 
-16
-
-215.411
 TITRE VII
 Annotation
 Art. 112 1Les annotations sont faites en conformité des dispositions de
@@ -1049,6 +992,9 @@ l'ordonnance fédérale sur le registre foncier.
 Jusqu'à l'introduction du formulaire fédéral du registre foncier, les annotations
 sont portées au livre-casier dans la colonne qui leur est réservée.
 
+16
+
+215.411
 TITRE VIII
 Mentions
 Art. 113 1Les mentions sont faites en conformité des dispositions de
@@ -1072,10 +1018,7 @@ l'immeuble.
 
 Toutefois, la date du début des travaux, prévue à l'article 841, alinéa 3, du
 code civil, n'est pas portée au registre du cadastre, mais mentionnée au livrecasier, dans la colonne des gages immobiliers.
-43)
-
-Art. 113a
-Le nom et l'adresse de l'administrateur d'une communauté de
+Art. 113a43) Le nom et l'adresse de l'administrateur d'une communauté de
 propriétaires par étages (art. 712m, ch. 2, CC) sont inscrits dans le dossier
 spécial de l'immeuble (art. 43a, al. 4), lorsque l'ayant droit en fait la demande
 en justifiant de son droit.
@@ -1084,8 +1027,8 @@ que cela est constaté par la mensuration officielle, le service des mensuration
 cadastrales en requiert la mention.
 2
 
-En cas de modifications ultérieures des limites ou de la construction
-empiétant sur le fonds voisin, la mention est radiée d’office.
+En cas de modifications ultérieures des limites ou de la construction empiétant
+sur le fonds voisin, la mention est radiée d’office.
 
 TITRE IX
 Cédules hypothécaires
@@ -1093,17 +1036,6 @@ Lettres de rente et titres hypothécaires
 Art. 114 Les dispositions relatives à la délivrance des cédules hypothécaires,
 des lettres de rente et des titres hypothécaires font l'objet des articles 53 à 60
 de l'ordonnance fédérale sur le registre foncier.
-
-43)
-44)
-
-Introduit par A du 6 juillet 1965
-o
-Introduit par R du 8 juillet 1996 (FO 1996 N 51)
-
-17
-
-215.411
 Art. 11545) 1Si la cédule hypothécaire ou la lettre de rente résulte d'un contrat,
 il est procédé conformément aux articles 97 et suivants du présent règlement.
 2
@@ -1112,10 +1044,20 @@ L'expédition authentique de l'acte est incorporée au registre des gages
 immobiliers; puis le conservateur dresse le titre conformément aux articles 856
 et 857 du code civil et atteste, au pied de l'expédition, la date à laquelle le titre
 a été délivré à la partie intéressée.
-46)
 
-Art. 116
-Si la cédule hypothécaire ou la lettre de rente est émise au porteur
+43)
+
+Introduit par A du 6 juillet 1965
+o
+Introduit par R du 8 juillet 1996 (FO 1996 N 51)
+45)
+Teneur selon R du 22 décembre 1997 (RSN 166.101)
+44)
+
+17
+
+215.411
+Art. 11646) Si la cédule hypothécaire ou la lettre de rente est émise au porteur
 ou au nom du propriétaire lui-même, c'est-à-dire sans contrat, le conservateur,
 au vu d'une déclaration du propriétaire, accompagnée de la réquisition d'un
 notaire, qu'il porte au journal, dresse le titre, le signe avec le juge du Tribunal
@@ -1130,14 +1072,13 @@ Cancellation des titres
 Art. 117 Les modifications et radiations, ainsi que la cancellation des titres,
 sont faites en conformité des dispositions de l'ordonnance fédérale sur le
 registre foncier.
-Art. 118 Lorsqu'un droit de gage antérieur est éteint sans être
-immédiatement remplacé par un autre droit de gage pour la somme totale
-primitive et sans que les créanciers postérieurs bénéficient du rang devenu
-libre, le conservateur doit, après avoir procédé à la radiation, faire figurer au
-livre-casier, à l'encre rouge, au-dessus de l'ancienne inscription, la mention
-"case libre".
-Art. 119 Lorsque le créancier s'est réservé le droit de profiter des cases
-libres et que la ou les créances antérieures sont remboursées et radiées, le
+Art. 118 Lorsqu'un droit de gage antérieur est éteint sans être immédiatement
+remplacé par un autre droit de gage pour la somme totale primitive et sans que
+les créanciers postérieurs bénéficient du rang devenu libre, le conservateur
+doit, après avoir procédé à la radiation, faire figurer au livre-casier, à l'encre
+rouge, au-dessus de l'ancienne inscription, la mention "case libre".
+Art. 119 Lorsque le créancier s'est réservé le droit de profiter des cases libres
+et que la ou les créances antérieures sont remboursées et radiées, le
 conservateur porte à l'encre rouge, au livre-casier et au registre des gages
 immobiliers, l'indication du nouveau rang, en lieu et place de l'ancien.
 Art. 120 1Les radiations, après avoir été portées au journal, sont opérées à
@@ -1151,16 +1092,6 @@ authentique de l'acte.
 Art. 121 1En cas de transfert d'immeubles, l'article du cadastre est radié
 d'office par le conservateur, au chapitre de l'ancien propriétaire, puis porté au
 chapitre de l'acquéreur.
-45)
-46)
-
-18
-
-Teneur selon R du 22 décembre 1997 (RSN 166.101)
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-
-215.411
 2
 
 Dans le cas prévu à l'article 143 de la loi fédérale sur la poursuite, l'immeuble
@@ -1172,6 +1103,15 @@ La radiation au livre-casier et au registre du cadastre des bâtiments détruits
 totalement par l'incendie ou démolis s'opère d'office par le conservateur, sur
 présentation d'une déclaration de la chambre d'assurance contre l'incendie.
 
+46)
+
+18
+
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+
+215.411
 TITRE XI
 Observations concernant les inscriptions des gages immobiliers
 Art. 122 Les dispositions des articles 83 et 84 de l'ordonnance fédérale sur le
@@ -1190,9 +1130,7 @@ mention du numéro de l'article primitif dont ces nouveaux articles proviennent.
 En cas de réunion de plusieurs immeubles, les anciens articles disparaissent
 pour n'en former qu'un seul nouveau, avec mention du numéro des articles
 primitifs dont il est formé.
-1
-
-Art. 124 Les inscriptions de servitudes foncières constituées à la charge ou
+Art. 124 1Les inscriptions de servitudes foncières constituées à la charge ou
 en faveur du fonds divisé doivent, en principe, être reportées sur tous les
 nouveaux articles.
 2
@@ -1216,10 +1154,6 @@ des gages immobiliers sur tous les articles nouveaux. Si ceux-ci appartiennent
 créance est répartie conformément à la convention intervenue entre les
 intéressés ou, à défaut de convention, par le conservateur,
 proportionnellement à la valeur estimative des divers articles.
-
-19
-
-215.411
 2
 
 Le conservateur est tenu de communiquer immédiatement cette répartition
@@ -1232,6 +1166,10 @@ Cette répartition doit être mentionnée sur les titres.
 Art. 126 1En cas de division d'un immeuble grevé d'une charge foncière, la
 valeur de la charge et les prestations divisibles sont également réparties selon
 les prescriptions de l'article 125.
+
+19
+
+215.411
 2
 
 Si la prestation n'est pas divisible, la charge grève l'article ayant la plus
@@ -1247,9 +1185,7 @@ besoin, des références sont établies entre ces annotations.
 
 Les mentions sont reportées selon leur contenu aux articles auxquels elles se
 rapportent.
-1
-
-Art. 128 La réunion, en un seul article, sous un nouveau numéro, de
+Art. 128 1La réunion, en un seul article, sous un nouveau numéro, de
 plusieurs articles appartenant à un même propriétaire ne peut être portée au
 livre-casier et au registre du cadastre que lorsqu'il n'y a pas de gages
 immobiliers ou de charges foncières à reporter des anciens articles à l'article
@@ -1279,10 +1215,6 @@ des gages immobiliers est devenu sans objet par suite de vente, de division,
 de remboursement de la créance ou de tout autre motif, il est biffé
 diagonalement à l'encre rouge, avec indication de la cause, de la date et des
 références nécessaires.
-
-20
-
-215.411
 Art. 132 Les prescriptions de l'ordonnance fédérale sur le registre foncier,
 relatives à la division et à la réunion des immeubles, ainsi qu'au report des
 inscriptions ne figurant pas au présent titre, ne seront applicables qu'après
@@ -1292,15 +1224,13 @@ TITRE XIII
 Rectifications
 Art. 133 Les rectifications sont faites en conformité des dispositions de
 l'ordonnance fédérale sur le registre foncier.
+20
+
+215.411
 Art. 13447)
-48)
-
-1
-
-Art. 134a
-Le juge compétent au sens des articles 976, alinéas 2 et 3, et
-977, alinéa 1, du code civil suisse, et 98, alinéa 4, de l'ordonnance fédérale
-sur le registre foncier, est le juge du Tribunal civil.
+Art. 134a48) 1Le juge compétent au sens des articles 976, alinéas 2 et 3, et
+977, alinéa 1, du code civil suisse, et 98, alinéa 4, de l'ordonnance fédérale sur
+le registre foncier, est le juge du Tribunal civil.
 2
 
 La procédure est régie par le code de procédure civile (CPC), du 19
@@ -1326,10 +1256,9 @@ Le registre foncier est public.
 2
 
 Toute personne qui justifie y avoir intérêt peut consulter, au bureau du
-conservateur, les plans et le registre foncier, en présence d'un fonctionnaire
-du bureau, et se faire délivrer des extraits des registres du cadastre, des
-gages immobiliers et des pièces justificatives, certifiés conformes par le
-conservateur.
+conservateur, les plans et le registre foncier, en présence d'un fonctionnaire du
+bureau, et se faire délivrer des extraits des registres du cadastre, des gages
+immobiliers et des pièces justificatives, certifiés conformes par le conservateur.
 3
 
 Lorsqu'il en est requis, le conservateur doit également délivrer des
@@ -1341,20 +1270,6 @@ Les extraits concernant des parts de copropriété ou des étages ou des droits
 distincts et permanents indiquent en outre, lorsque des chapitres spéciaux ont
 été ouverts au livre-casier, les droits et les charges de rang préférable inscrits
 au chapitre de l'immeuble commun ou grevé.
-
-47)
-
-Abrogé par R du 19 février 1974 (RLN V 574)
-Introduit par A du 6 juillet 1965 et modifié par A du 22 décembre 2010 (FO 2010 N° 51) avec
-er
-effet au 1 janvier 2011
-49)
-Teneur selon A du 6 juillet 1965
-48)
-
-21
-
-215.411
 5
 
 Si une procédure de sommation ou de rectification est ouverte au moment de
@@ -1369,9 +1284,22 @@ lui délivre l'extrait qu'après s'être assuré de son identité.
 Les tarifs des émoluments dus pour la délivrance des extraits et des
 attestations sont fixés par un arrêté du Conseil d'Etat et soumis à la sanction
 du Conseil fédéral.
-Art. 137 1Les extraits des registres du cadastre, des gages immobiliers et
-des pièces justificatives sont délivrés suivant des formulaires officiels arrêtés
-par le Conseil d'Etat. Ils sont datés et signés par le conservateur.
+Art. 137 1Les extraits des registres du cadastre, des gages immobiliers et des
+pièces justificatives sont délivrés suivant des formulaires officiels arrêtés par le
+Conseil d'Etat. Ils sont datés et signés par le conservateur.
+47)
+
+Abrogé par R du 19 février 1974 (RLN V 574)
+Introduit par A du 6 juillet 1965 et modifié par A du 22 décembre 2010 (FO 2010 N° 51) avec
+er
+effet au 1 janvier 2011
+49)
+Teneur selon A du 6 juillet 1965
+48)
+
+21
+
+215.411
 2
 
 Ces formulaires doivent aussi être utilisés pour les avis adressés aux
@@ -1405,8 +1333,8 @@ un registre de la correspondance.
 2
 
 Jusqu'à l'introduction du formulaire fédéral du registre foncier, le registre des
-gages immobiliers tient lieu du registre des créanciers prévu dans
-l'ordonnance fédérale.
+gages immobiliers tient lieu du registre des créanciers prévu dans l'ordonnance
+fédérale.
 3
 
 Dans les cas prévus à l'article 66 de ladite ordonnance, les noms des
@@ -1416,9 +1344,6 @@ Art. 140 Les prescriptions relatives à la tenue du registre des propriétaires 
 à la conservation des divers registres et des actes servant de base aux
 inscriptions sont contenues dans l'ordonnance fédérale sur le registre foncier.
 
-22
-
-215.411
 TITRE XVI
 Dispositions pénales
 Art. 14150)
@@ -1427,57 +1352,46 @@ TITRE XVII
 Dispositions finales et transitoires
 Art. 142 Le présent règlement entrera en vigueur le 1er janvier 1912. Dès
 cette date, la constitution des droits réels ne s'opérera que par l'inscription de
-ces droits au livre-casier et aux registres du cadastre et des gages
-immobiliers.
+ces droits au livre-casier et aux registres du cadastre et des gages immobiliers.
 Art. 14351) Jusqu'à la nouvelle mensuration du sol neuchâtelois, le registre
 foncier est constitué comme il est dit à l'article 28.
+
+50)
+51)
+
+22
+
+Abrogé par R du 19 février 1974 (RLN V 574)
+Teneur selon R du 12 février 1963
+
+215.411
 Art. 144 Les inscriptions faites au livre-casier, aux registres du cadastre et
 des gages immobiliers produisent les effets attachés par le code civil à
 l'inscription au registre foncier.
 Art. 145 Les reconnaissances de précarité (reversaux) ne pourront plus être
 inscrites au registre foncier à partir du 1er janvier 1912. Toutes les mentions de
-er
-reversaux portées au registre du cadastre seront radiées d'office dès le 1
+reversaux portées au registre du cadastre seront radiées d'office dès le 1er
 janvier 1917.
 Art. 146 1Les servitudes de passage à pied et à char, de canaux et conduits
 d'eau, qui jusqu'ici n'étaient figurées qu'au plan par des lignes pointillées,
 seront inscrites d'office au registre du cadastre, tant au fonds dominant qu'au
-er
-fonds servant, avant le 1 janvier 1912, par les soins du géomètre cantonal et
+fonds servant, avant le 1er janvier 1912, par les soins du géomètre cantonal et
 sous la forme sommaire suivante:
 "passage", "canal", "conduit d'eau" selon plan cadastral.
 2
 
-A partir du 1er janvier 1912, ces servitudes seront inscrites au livre-casier et
-au registre du cadastre au moment de leur constitution et figurées, en outre,
-au plan.
+A partir du 1er janvier 1912, ces servitudes seront inscrites au livre-casier et au
+registre du cadastre au moment de leur constitution et figurées, en outre, au
+plan.
 Art. 14752) La transformation des inscriptions de propriétés par étages
 soumises à l'ancien droit cantonal n'est obligatoire que lors de l'introduction du
 formulaire fédéral du registre foncier. Toutefois, chaque indivis peut la
 demander en tout temps. La conversion a lieu conformément au règlement
 concernant l'introduction du registre foncier fédéral.
-53)
-
-1
-
-Art. 148
-Les inscriptions supplétives de la propriété par étages faites en
+Art. 14853) 1Les inscriptions supplétives de la propriété par étages faites en
 l'une des formes admises par le code civil suisse avant sa révision (par
 exemple copropriété assortie de servitudes personnelles transmissibles)
 peuvent être transformées en tout temps en une propriété par étages du code
-50)
-
-Abrogé par R du 19 février 1974 (RLN V 574)
-Teneur selon R du 12 février 1963
-52)
-Introduit par A du 6 juillet 1965
-53)
-Introduit par A du 6 juillet 1965
-51)
-
-23
-
-215.411
 civil suisse par une convention unanime des ayants droit faite en la forme
 authentique.
 2
@@ -1490,12 +1404,20 @@ sociétés anonymes d'actionnaires-locataires.
 
 Règlement sanctionné par le Conseil fédéral le 24 octobre 1911.
 
-24
+52)
+53)
+
+Introduit par A du 6 juillet 1965
+Introduit par A du 6 juillet 1965
+
+23
 
 215.411
 REGLEMENT SUR LE REGISTRE FONCIER
 TABLE DES MATIERES
 Articles
+
+24
 
 TITRE I
 
@@ -1509,7 +1431,7 @@ Organisation des bureaux du registre foncier ............................
 
 CHAPITRE 2
 
-Conservateur du registre foncier ...............................................
+Conservateur du registre foncier ................................................
 7 à 10
 
 CHAPITRE 3
@@ -1533,7 +1455,7 @@ Registre foncier
 
 CHAPITRE 1
 
-Dispositions générales ..............................................................
+Dispositions générales ...............................................................
 24 à 25
 
 CHAPITRE 2
@@ -1553,7 +1475,7 @@ Journal ........................................................................
 
 CHAPITRE 5
 
-Registre du cadastre .................................................................
+Registre du cadastre ..................................................................
 45 à 47
 
 CHAPITRE 6
@@ -1563,7 +1485,7 @@ Registre des gages immobiliers .................................................
 CHAPITRE 7
 
 Répertoire des registres du cadastre et des
-gages immobiliers .....................................................................
+gages immobiliers ......................................................................
 50 à 51
 
 CHAPITRE 8
@@ -1583,15 +1505,15 @@ Dispositions générales et levé du plan ......................................
 
 TITRE IV
 
-86 à 89
 Immatriculation des immeubles .............................................
+86 à 89
 
 TITRE V
 
 Dispositions de la loi et actes en vertu
 desquels s'opère l'inscription au registre
-90 à 96
 foncier ......................................................................................
+90 à 96
 
 TITRE VI
 
@@ -1610,64 +1532,62 @@ Inscription des actes ..........................................................
 
 TITRE VII
 
-112
 Annotation ...............................................................................
+112
 
 TITRE VIII
 
+Mentions ...................................................................................
 113 à 113b
-Mentions ..................................................................................
 
 TITRE IX
 
 Cédules hypothécaires
-114 à 116
 Lettres de rente et titres hypothécaires .................................
+114 à 116
 
 TITRE X
 
 Modifications et radiations
-117 à 121
 Cancellation des titres ............................................................
+117 à 121
 
 TITRE XI
 
 Observations concernant les inscriptions
+des gages immobiliers ............................................................
 122
-25
 
 215.411
-des gages immobiliers ............................................................
-
-26
-
 TITRE XII
 
 Division et réunion des immeubles
+Report des inscriptions ...........................................................
 123 à 132
-Report des inscriptions ..........................................................
 
 TITRE XIII
 
-133 à 134a
 Rectifications ...........................................................................
+133 à 134a
 
 TITRE XIV
 
-135
 Recours ....................................................................................
+135
 
 TITRE XV
 
-136 à 140
 Extraits et registres .................................................................
+136 à 140
 
 TITRE XVI
 
-141
 Dispositions pénales ...............................................................
+141
 
 TITRE XVII
 
-142 à 148
 Dispositions finales et transitoires ........................................
+142 à 148
+
+25
