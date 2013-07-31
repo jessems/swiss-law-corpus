@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "910.10"
 title: "Règlement général d'exécution de la loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/54050/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54051/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10162"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ général d'exécution de la loi sur la promotion de
 l'agriculture (RELPAgr)
 
 Etat au
-28 mai 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la promotion de l'agriculture (LPAgr), du 28 janvier 20091);
@@ -30,10 +31,10 @@ CHAPITRE PREMIER
 Organisation
 Département
 
-Article premier2) Le Département de la gestion du territoire (ci-après: le
-département) est chargé de l'application de la loi sur la promotion de
-l'agriculture (LPAgr), du 28 janvier 2009, ainsi que de ses dispositions
-d'exécution.
+Article premier2) Le Département du développement territorial et de
+l'environnement (ci-après: le département) est chargé de l'application de la loi
+sur la promotion de l'agriculture (LPAgr), du 28 janvier 2009, ainsi que de ses
+dispositions d'exécution.
 
 Services
 1. de l'agriculture
@@ -61,14 +62,16 @@ c) office de l'équipement agricole
 fermes;
 – gestion du crédit agricole et de l’aide aux exploitations paysannes;
 d) office des paiements directs
-
 o
 
 FO 2009 N 25
 1)
 RSN 910.1
 2)
-Teneur selon A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -200,7 +203,7 @@ Commission
 foncière agricole
 
 Art. 10 La commission foncière agricole instituée par la loi d'introduction de la
-loi fédérale sur le droit foncier rural, du 4 octobre 1993 3), est l'autorité
+loi fédérale sur le droit foncier rural, du 4 octobre 19933), est l'autorité
 compétente pour l'octroi de crédits d'investissements, d'aides aux exploitations
 paysannes et des autres mesures d'accompagnement social au sens de
 l'ordonnance sur les améliorations structurelles dans l'agriculture (OAS), du 7
@@ -877,10 +880,11 @@ Les appels faits au fonds en une année ne doivent pas avoir pour effet de
 réduire son capital de plus de la moitié.
 8)
 
-Modifié par A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
+Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
 RSN 152.150.10
 10)
-Teneur selon A du 2 février (FO 2011 N° 5) avec effet au 1 er février 2011
+er
+Teneur selon A du 2 février (FO 2011 N° 5) avec effet au 1 février 2011
 9)
 
 11
@@ -912,7 +916,7 @@ Art. 62
 
 1
 
-Le présent règlement entre en vigueur le 1 er juillet 2009.
+Le présent règlement entre en vigueur le 1er juillet 2009.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
@@ -945,7 +949,7 @@ Abrogé
 Règlement d'exécution de la loi sur les améliorations structurelles
 dans l'agriculture (RELASA), du 19 janvier 200017)
 Art. 2, note marginale et alinéa 118)
-Art. 17, al. 1, chiffre 2, chiffre 8 (nouveau), al. 2 et 3, al. 4 (nouveau) 19)
+Art. 17, al. 1, chiffre 2, chiffre 8 (nouveau), al. 2 et 3, al. 4 (nouveau)19)
 Art. 18, al. 2 (nouveau)20)
 Art. 37, al. 1 et 321)
 Art. 38, al. 122)
@@ -953,10 +957,13 @@ Art. 39, al. 123)
 Art. 4324)
 Art. 44, note marginale et alinéa 125)
 Art. 4826)
+Art. 52, al. 1 et 2, al. 4 (nouveau)27)
 
 11)
 
-FO 1997 No 98
+o
+
+FO 1997 N 98
 FO 1996 N° 46
 13)
 RSN 916.421
@@ -991,7 +998,6 @@ Texte inséré dans ledit R
 13
 
 910.10
-Art. 52, al. 1 et 2, al. 4 (nouveau)27)
 Art. 53, al. 1, al. 2 (nouveau)28)
 Art. 54, al. 2 à 4, al. 5 (nouveau)29)
 Art. 56
