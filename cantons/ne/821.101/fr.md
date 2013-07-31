@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.101"
 title: "Règlement d'application de la loi d'introduction de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2013-06-17"
-source: "https://www.lexfind.ch/tolv/54789/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54791/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10311"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de la loi d'introduction
 de la loi fédérale sur l'assurance-maladie (RALILAMal)
 
 Etat au
-17 juin 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -31,20 +32,20 @@ arrête:
 CHAPITRE PREMIER
 Organisation
 Département de
-l'économie
+l'économie et de
+l'action sociale
 
-Article premier4) 1Le Département de l'économie (ci-après: le département)
-est chargé de l’application de la législation fédérale et cantonale en matière
-d’assurance-maladie obligatoire des soins.
+Article premier4) 1Le Département de l'économie et de l'action sociale (ciaprès: le département) est chargé de l’application de la législation fédérale et
+cantonale en matière d’assurance-maladie obligatoire des soins.
 2
 
 Il veille notamment à ce que les personnes soumises à l’assurance obligatoire
 soient affiliées auprès d’un assureur et pourvoit à la réduction des primes par
 les subsides des pouvoirs publics.
-Service de
+Office de
 l'assurancemaladie
 
-Art. 2 1Le service de l’assurance-maladie (ci-après: le SAM) est l’autorité
+Art. 25) 1L'office de l’assurance-maladie (ci-après: l'office) est l’autorité
 d’exécution du département.
 2
 
@@ -53,20 +54,19 @@ administratifs cantonaux et communaux se conforment aux dispositions
 légales fédérales et cantonales. Il édicte à cet effet les directives nécessaires.
 3
 
-Le SAM peut procéder à toutes investigations utiles aux fins d’établir la
+L'office peut procéder à toutes investigations utiles aux fins d’établir la
 soumission à l’obligation d’assurance ou la justification de la classification. Les
 services de l’administration cantonale, les services communaux, les
-employeurs, les assureurs et les assurés sont tenus de fournir au SAM tous
+employeurs, les assureurs et les assurés sont tenus de fournir à l'office tous
 les renseignements utiles à l’exécution de ses tâches ou propres à justifier une
 révision de la classification.
 4
 
-Le SAM évalue chaque année les incidences financières des normes de
+L'office évalue chaque année les incidences financières des normes de
 classification. Il compare les normes de classification avec celles d’autres
 régimes sociaux et rédige tous rapports utiles à l’intention du chef du
 département. Il donne son préavis au chef du département et à la commission
 de l’assurance-maladie.
-
 o
 
 FO 1996 N 10
@@ -79,6 +79,8 @@ RSN 821.10
 4)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 29 novembre 2006 (FO 2006 N° 92)
 et A provisoire du 17 juin 2013 (FO 2013 N° 25) avec effet immédiat
+5)
+Anciennement le service de l'assurance-maladie
 
 1
 
@@ -86,7 +88,7 @@ et A provisoire du 17 juin 2013 (FO 2013 N° 25) avec effet immédiat
 Service de l'action
 sociale
 
-Art. 35) Le service de l'action sociale est l'autorité compétente d'aide sociale
+Art. 36) Le service de l'action sociale est l'autorité compétente d'aide sociale
 au sens de l'article 90, alinéa 3, OAMal.
 
 Service de l'asile
@@ -94,7 +96,7 @@ et des réfugiés
 a) en matière
 d'affiliation
 
-Art. 3a6) 1Le SAM affilie, au besoin, les personnes concernées, soumises à la
+Art. 3a7) 1L'office affilie, au besoin, les personnes concernées, soumises à la
 loi fédérale sur l'asile, du 26 juin 1998, sur demande du service de l'asile et
 des réfugiés (ci-après: SAR).
 2
@@ -115,22 +117,22 @@ b) en matière de
 réduction des
 primes
 
-Art. 3b7) 1Le SAM peut, avec l'accord du département, déléguer au SAR la
+Art. 3b8) 1L'office peut, avec l'accord du département, déléguer au SAR la
 compétence de réduire les primes des personnes concernées, soumises à la
 loi fédérale sur l'asile, dans la mesure où leurs primes ne sont pas à la charge
 de la Confédération.
 2
 
-Le SAM édicte les instructions nécessaires et veille à leur application.
+L'office édicte les instructions nécessaires et veille à leur application.
 
 3
 
-Le coût de la réduction des primes est pris en charge par le budget du SAM.
+Le coût de la réduction des primes est pris en charge par le budget de l'office.
 
 Service de la
 santé publique
 
-Art. 48) Le service de la santé publique est l'autorité compétente pour
+Art. 49) Le service de la santé publique est l'autorité compétente pour
 enregistrer la récusation des fournisseurs de prestations au sens de l'article
 44, alinéa 2, LAMal ainsi que pour recevoir et traiter les demandes de garantie
 de paiement pour les traitements extracantonaux selon l'article 41, alinéa 3,
@@ -139,7 +141,7 @@ LAMal.
 Commission de
 l'assurancemaladie
 
-Art. 59) 1La commission de l'assurance-maladie est une commission
+Art. 510) 1La commission de l'assurance-maladie est une commission
 consultative, nommée au début de chaque période législative par le Conseil
 d'Etat.
 2
@@ -147,21 +149,15 @@ d'Etat.
 Elle est composée:
 
 a) du conseiller ou de la conseillère d'Etat, chef-fe du département;
-b) du directeur ou de la directrice du SAM;
-c) de l'adjoint-e au directeur ou à la directrice du SAM;
+b) du directeur ou de la directrice de l'office;
+c) de l'adjoint-e au directeur ou à la directrice de l'office;
 d) d'un-e représentant-e du service juridique de l'Etat;
 e) du ou de la chef-fe du service de la santé publique;
 f) du ou de la chef-fe du service de l'action sociale;
 g) d'un-e représentant-e
 compensation;
 
-5)
 6)
-7)
-8)
-9)
-
-2
 
 de
 
@@ -171,9 +167,15 @@ Caisse
 
 Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
 Introduit par A du 21 janvier 2004 (FO 2004 N° 7)
+8)
 Introduit par A du 21 janvier 2004 (FO 2004 N° 7)
+9)
 Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
+10)
 Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
+7)
+
+2
 
 cantonale
 
@@ -187,7 +189,7 @@ i) de trois personnes au plus disposant de connaissances spécifiques en
 matière d'assurance-maladie.
 3
 
-La commission examine les rapports du SAM et préavise sur toute question
+La commission examine les rapports de l'office et préavise sur toute question
 relative à l’application ou la modification de la LILAMal ou de ses dispositions
 d’exécution.
 4
@@ -196,7 +198,7 @@ La commission peut requérir l'avis de tiers.
 
 5
 
-Le secrétariat de la commission est assumé par le SAM.
+Le secrétariat de la commission est assumé par l'office
 
 Assureurs
 
@@ -218,11 +220,11 @@ Art. 7 1Les assureurs peuvent adhérer, collectivement ou individuellement, à
 la convention d’application de la législation cantonale.
 2
 
-La demande d’adhésion peut être déposée en tout temps auprès du SAM.
+La demande d’adhésion peut être déposée en tout temps auprès de l'office.
 
 3
 
-Le SAM fixe les conditions préalables, techniques et, le cas échéant,
+L'office fixe les conditions préalables, techniques et, le cas échéant,
 financières, ainsi que la date de l’adhésion en tenant compte des travaux
 d’actualisation du fichier.
 4
@@ -244,7 +246,7 @@ d’une année, moyennant un préavis d’une année au moins. Il est tenu
 d’informer ses assurés des conséquences de la dénonciation.
 2
 
-Le retrait est adressé par écrit au SAM, accompagné d’un exemplaire de
+Le retrait est adressé par écrit à l'office, accompagné d’un exemplaire de
 l’information destinée aux assurés.
 d) exclusion
 
@@ -255,8 +257,8 @@ nécessaire, avec effet immédiat.
 2
 
 L’assureur exclu est soumis aux règles applicables aux assureurs non
-conventionnés. Le SAM informe tous les assurés concernés des
-conséquences de l’exclusion.
+conventionnés. L'office informe tous les assurés concernés des conséquences
+de l’exclusion.
 
 3
 
@@ -269,10 +271,9 @@ soumises à
 l'obligation
 d'assurance
 
-Art. 11 1Le SAM veille à ce que les personnes soumises à la loi soient
-affiliées auprès d’un assureur autorisé au sens de l’article 6 du présent
-règlement. Il les invite, au besoin, à justifier de leur affiliation dans un délai de
-20 jours.
+Art. 11 1L'office veille à ce que les personnes soumises à la loi soient affiliées
+auprès d’un assureur autorisé au sens de l’article 6 du présent règlement. Il les
+invite, au besoin, à justifier de leur affiliation dans un délai de 20 jours.
 2
 
 Constitue la preuve d’une affiliation, tout document émis par un assureur
@@ -287,7 +288,7 @@ l'assurance
 suisse sur
 requête
 
-Art. 12 1Les assureurs communiquent au SAM les admissions et démissions
+Art. 12 1Les assureurs communiquent à l'office les admissions et démissions
 des personnes soumises à l’assurance sur requête au sens des articles 3 et 6,
 alinéa 1, OAMal.
 2
@@ -307,12 +308,12 @@ OAMal, sont tenues de l’annoncer à leur assureur.
 d) personnes
 exclues
 
-Art. 1410)
+Art. 1411)
 
 Affiliation d'office
 a) décision
 
-Art. 15 1Le SAM prononce d’office l’affiliation lorsque celle-ci n’est pas
+Art. 15 1L'office prononce d’office l’affiliation lorsque celle-ci n’est pas
 prouvée dans le délai prévu à l'article 11 du présent règlement et fixe la date à
 laquelle elle prend effet.
 
@@ -340,18 +341,18 @@ Art. 16
 
 1
 
-Le SAM annule l'affiliation d'office si elle se révèle injustifiée.
+L'office annule l'affiliation d'office si elle se révèle injustifiée.
 
 2
 
 L’assuré peut être condamné à des frais administratifs équitables pour avoir
-négligé ou refusé de fournir au SAM les documents permettant d’éviter
+négligé ou refusé de fournir à l'office les documents permettant d’éviter
 l’affiliation d’office.
 3
 
 L'assureur d'office est également autorisé à percevoir des frais.
 
-10)
+11)
 
 4
 
@@ -359,7 +360,7 @@ Abrogé par A du 21 janvier 2004 (FO 2004 N° 7)
 
 821.101
 Obligations des
-Art. 1711) 1Les employeurs sont tenus d’assurer les travailleurs étrangers dont
+Art. 1712) 1Les employeurs sont tenus d’assurer les travailleurs étrangers dont
 employeurs
 l’activité dépendante relève d’une autorisation de séjour de moins de trois
 a) travailleurs au
@@ -377,7 +378,7 @@ défaut d’affiliation et du paiement des primes.
 4
 
 Le service des étrangers attire l'attention des employeurs sur leurs obligations
-et communique au SAM copie de toutes les autorisations de séjours délivrées.
+et communique à l'office copie de toutes les autorisations de séjours délivrées.
 b) requérants
 d'asile,
 personnes
@@ -389,14 +390,14 @@ possédant pas
 d'autorisation
 de séjour
 
-Art. 1812) 1Pour les personnes concernées, soumises à la loi fédérale sur
+Art. 1813) 1Pour les personnes concernées, soumises à la loi fédérale sur
 l'asile, l'employeur est tenu de prélever le montant des primes, de la franchise
 et de la quote-part sur le salaire de l’assuré et de les verser à l’assureur.
 
 Obligations des
 assureurs sociaux
 
-Art. 18a13) L'assurance sociale ou la caisse de chômage qui verse à une
+Art. 18a14) L'assurance sociale ou la caisse de chômage qui verse à une
 personne concernée, soumise à la loi fédérale sur l'asile, des indemnités
 destinées à compenser un salaire est tenue, sous réserve des dispositions de
 la législation fédérale sur l'assurance-chômage obligatoire et l'indemnité en
@@ -410,7 +411,7 @@ a) lors de
 l'affiliation
 initiale
 
-Art. 19 1Le SAM veille au respect des dispositions fédérales quant au délai
+Art. 19 1L'office veille au respect des dispositions fédérales quant au délai
 d’affiliation.
 
 2
@@ -428,7 +429,7 @@ Il corrige, au besoin, la date d’affiliation communiquée par l’assureur.
 3
 
 Lorsque plusieurs assureurs annoncent simultanément ou successivement
-une affiliation, le SAM invite l’assuré à se déterminer clairement dans un délai
+une affiliation, l'office invite l’assuré à se déterminer clairement dans un délai
 de 20 jours. A défaut, il choisit l’assureur.
 4
 
@@ -439,8 +440,8 @@ changement
 d'assureur
 conventionné
 
-Art. 20 1Le SAM veille à ce que le changement d’assureur n’entraîne ni
-double affiliation, ni interruption.
+Art. 20 1L'office veille à ce que le changement d’assureur n’entraîne ni double
+affiliation, ni interruption.
 
 Suspension de
 l'affiliation
@@ -448,21 +449,21 @@ l'affiliation
 Art. 21 1Lorsqu’une personne soumise à l’assurance obligatoire des soins
 disparaît du canton, son affiliation est suspendue, le cas échéant jusqu’à son
 retour, mais au plus pendant une période de 24 mois dès l’enregistrement de
-la suspension par le SAM.
+la suspension par l'office.
 
 2
 
 Lorsque les dates de démission et d’admission ne concordent pas, il avance
 ou reporte la date du changement d’assureur.
 
-11)
+12)
 
 Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
 Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
-13)
+14)
 Introduit par A du 17 décembre 1997 (FO 1997 N° 98) et teneur selon A du
 21 janvier 2004 (FO 2004 N° 7)
-12)
+13)
 
 5
 
@@ -481,13 +482,13 @@ l'obligation
 d'assurance
 a) principe
 
-Art. 2214) Les personnes assurées à l'étranger peuvent être dispensées, en
+Art. 2215) Les personnes assurées à l'étranger peuvent être dispensées, en
 application des articles 2 et 6 OAMal, de l'obligation d'assurance suisse,
 lorsqu'elles bénéficient d'une couverture étrangère équivalente.
 
 b) conditions
 
-Art. 2315) 1La demande de dispense est adressée au SAM, accompagnée
+Art. 2316) 1La demande de dispense est adressée à l'office, accompagnée
 d’une formule officielle éditée par ce service, établissant que le requérant
 bénéficie auprès d’un assureur étranger d’une couverture garantissant:
 a) la prise en charge totale des frais d’hospitalisation en division commune des
@@ -511,11 +512,11 @@ présent règlement.
 
 d) durée
 
-Art. 2516) 1Lorsque les conditions d’octroi sont remplies, le SAM délivre une
+Art. 2517) 1Lorsque les conditions d’octroi sont remplies, l'office délivre une
 dispense qui en précise la durée de validité.
 2
 
-A l’échéance de la dispense, le SAM examine si les conditions d’octroi d’une
+A l’échéance de la dispense, l'office examine si les conditions d’octroi d’une
 nouvelle dispense sont remplies.
 Séjour temporaire
 
@@ -534,16 +535,16 @@ des assureurs
 a) assureurs
 conventionnés
 
-Art. 2817) 1Les assureurs conventionnés annoncent immédiatement au SAM
+Art. 2818) 1Les assureurs conventionnés annoncent immédiatement à l'office
 toute admission et démission d’assurés, le type de couverture de l’assuré et sa
 modification.
-14)
+15)
 
 Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
 Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
-16)
+17)
 Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
-15)
+16)
 
 6
 
@@ -551,16 +552,16 @@ Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
 2
 
 Conformément à l’article 90, alinéa 3 in fine, OAMal, les assureurs
-conventionnés communiquent au SAM les actes de défaut de biens délivrés
+conventionnés communiquent à l'office les actes de défaut de biens délivrés
 contre leurs assurés en vue du remboursement de leurs créances.
 3
 
-Le SAM fixe les modalités et le contenu des communications.
+L'office fixe les modalités et le contenu des communications.
 
 b) assureurs non
 conventionnés
 
-Art. 29 Les assureurs non conventionnés transmettent au SAM copie de
+Art. 29 Les assureurs non conventionnés transmettent à l'office copie de
 toutes les décisions prononçant l’exclusion d’un assuré soumis à l’assurance
 obligatoire au sens de dispositions fédérales.
 
@@ -572,20 +573,20 @@ Art. 30
 
 1
 
-Le SAM tient le fichier cantonal des affiliations et des classifications.
+L'office tient le fichier cantonal des affiliations et des classifications.
 
 2
 
 A l’égard des assureurs conventionnés et des personnes soumises à
-l’obligation d’assurance, les données du fichier du SAM font foi.
+l’obligation d’assurance, les données du fichier de l'office font foi.
 3
 
-Le SAM communique aux assureurs conventionnés toutes les mutations utiles
+L'office communique aux assureurs conventionnés toutes les mutations utiles
 à l’exécution de leurs tâches.
 4
 
 Les assureurs non conventionnés n’ont accès aux données du fichier que sur
-demande individuelle motivée. Le SAM peut exiger l’avance des frais
+demande individuelle motivée. L'office peut exiger l’avance des frais
 administratifs.
 
 CHAPITRE 3
@@ -598,7 +599,7 @@ Art. 31 Les normes de classification sont arrêtées chaque année par le
 Conseil d’Etat.
 
 Classification
-Art. 3218) 1Sur demande des autorités cantonales et communales
+Art. 3219) 1Sur demande des autorités cantonales et communales
 spéciale
 compétentes au sens de la législation sur l'action sociale, ainsi que des
 a) personnes
@@ -611,7 +612,7 @@ fixé pour cette catégorie d'assurés, selon les modalités arrêtées par le C
 d'Etat.
 2
 
-La demande est adressée au SAM sur une formule officielle, éditée par lui
+La demande est adressée à l'office sur une formule officielle, éditée par lui
 après consultation du service de l’action sociale.
 3
 
@@ -624,8 +625,8 @@ En règle générale, le début et la fin des subsides doivent correspondre au
 début et à la fin de l’aide sociale matérielle. Le département peut prévoir des
 exceptions.
 
-17)
 18)
+19)
 
 Teneur selon A du 26 avril 2004 (FO 2004 N° 34)
 Teneur selon A du 10 novembre 1999 (FO 1999 N° 89) et A du 26 avril 2004 (FO 2004 N°
@@ -635,14 +636,14 @@ Teneur selon A du 10 novembre 1999 (FO 1999 N° 89) et A du 26 avril 2004 (FO 20
 
 821.101
 b) personnes
-Art. 3319) 1Les personnes bénéficiaires de prestations complémentaires à
+Art. 3320) 1Les personnes bénéficiaires de prestations complémentaires à
 bénéficiaires de l'AVS/AI sont classifiées d'office dans la catégorie des bénéficiaires dont la
 prestations
 prime est subventionnée intégralement jusqu'à concurrence du montant fixé
 complémentaires à l'AVS/AI chaque année par le Département fédéral de l'intérieur.
 2
 
-La Caisse cantonale neuchâteloise de compensation communique au SAM
+La Caisse cantonale neuchâteloise de compensation communique à l'office
 toutes ses décisions d’octroi, de modification ou de suppression de prestations
 complémentaires.
 3
@@ -654,26 +655,26 @@ courant.
 4
 
 Lorsque les prestations complémentaires sont supprimées avec un effet
-rétroactif supérieur à l’exercice en cours, le SAM réclame directement à
-l’assuré les primes des exercices précédents.
+rétroactif supérieur à l’exercice en cours, l'office réclame directement à l’assuré
+les primes des exercices précédents.
 c) personnes de
 condition
 indépendante
 
-Art. 33a20) 1Les assurés de condition indépendante au sens du recensement
+Art. 33a21) 1Les assurés de condition indépendante au sens du recensement
 fiscal perçoivent un subside chaque année sur demande conformément à
 l'article 17, alinéa 1, 2e phrase, LILAMal.
 2
 
-Le SAM informe les assurés de condition indépendante lorsque leur revenu
+L'office informe les assurés de condition indépendante lorsque leur revenu
 déterminant s'inscrit dans les normes de classification donnant accès à un
 subside.
 3
 
 Pour pouvoir obtenir un subside, les assurés doivent déposer une demande
-formelle auprès du SAM dans un délai de 3 mois dès la communication prévue
-à l’alinéa 2. La date de réception de la demande est déterminante. Les articles
-34a à 34c sont applicables pour le surplus.
+formelle auprès de l'office dans un délai de 3 mois dès la communication
+prévue à l’alinéa 2. La date de réception de la demande est déterminante. Les
+articles 34a à 34c sont applicables pour le surplus.
 4
 
 La classification de l’assuré qui n’agit pas dans le délai prévu à l’alinéa 3,
@@ -688,7 +689,7 @@ a) taxation
 ordinaire;
 principe
 
-Art. 3421) La décision de taxation ordinaire de l'année courante est
+Art. 3422) La décision de taxation ordinaire de l'année courante est
 déterminante pour l'établissement de la classification annuelle. Est réputée
 ordinaire la décision de taxation portant sur une période annuelle de 360 jours.
 L'article 34c est réservé.
@@ -696,7 +697,7 @@ L'article 34c est réservé.
 b) date d'effet de
 la classification
 
-Art. 34a22) 1Lorsque la taxation fiscale de l'année courante a été déposée par
+Art. 34a23) 1Lorsque la taxation fiscale de l'année courante a été déposée par
 l'assuré dans le délai ordinaire prescrit par le service compétent pour la
 taxation, la classification prend effet au 1er janvier de l'année courante si elle
 est en sa faveur, au 1er du mois suivant si elle est en sa défaveur.
@@ -711,15 +712,15 @@ de l'assuré, au 1er avril si elle est en sa défaveur.
 Lorsque l'assuré bénéficiaire n'a pas déposé sa déclaration fiscale de l'année
 courante dans le délai ordinaire imparti par le service compétent pour la
 taxation sans avoir obtenu de ce service un délai supplémentaire, il est
-19)
+20)
 
 Teneur selon A du 10 novembre 1999 (FO 1999 N° 89)
 Introduit par A du 29 novembre 2006 (FO 2006 N° 92)
-21)
-Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
 22)
+Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
+23)
 Introduit par A du 21 janvier 2004 (FO 2004 N° 7)
-20)
+21)
 
 8
 
@@ -740,7 +741,7 @@ c) absence de
 taxation
 ordinaire
 
-Art. 34b23) 1L'assuré qui ne fait pas l'objet d'une taxation ordinaire peut
+Art. 34b24) 1L'assuré qui ne fait pas l'objet d'une taxation ordinaire peut
 demander la révision de sa classification selon la procédure prévue pour la
 classification intermédiaire au sens de l'article 18 LILAMal.
 2
@@ -754,19 +755,19 @@ La nouvelle taxation peut prendre effet au 1er janvier de l'année précédente 
 l'assuré établit que le retard ne lui est pas imputable.
 d) autre taxation
 
-Art. 34c24) Toute décision de taxation d'office ou de taxation prorata temporis
+Art. 34c25) Toute décision de taxation d'office ou de taxation prorata temporis
 entraîne la classification dans le groupe des assurés non bénéficiaires.
 L'assuré est reclassifié, à sa demande selon la procédure prévue pour la
 classification intermédiaire au sens de l'article 18 LILAMal.
 
 e) opposition
 
-Art. 3525)
+Art. 3526)
 
 Classification
 familiale
 
-Art. 3626) 1La classification familiale au sens de l’article 20 LILAMal comprend
+Art. 3627) 1La classification familiale au sens de l’article 20 LILAMal comprend
 les conjoints, ou le détenteur de l’autorité parentale (famille monoparentale),
 ainsi que les enfants mineurs à charge qui résident au domicile familial.
 2
@@ -785,19 +786,19 @@ familiale au sens de l’article 36 du présent règlement.
 2
 
 Les assurés majeurs classifiés en communauté domestique sont tenus
-conjointement de signaler sans délai au SAM toute modification de la
+conjointement de signaler sans délai à l'office toute modification de la
 composition de la communauté domestique et/ou des revenus et fortunes de
-ses membres. Le SAM informe les assurés de cette obligation.
+ses membres. L'office informe les assurés de cette obligation.
 
-23)
+24)
 
 Introduit par A du 21 janvier 2004 (FO 2004 N° 7) et teneur selon A du 26 avril 2004 (FO
 2004 N° 34)
-24)
-Introduit par A du 21 janvier 2004 (FO 2004 N° 7)
 25)
-Abrogé par A du 26 avril 2004 (FO 2004 N° 34)
+Introduit par A du 21 janvier 2004 (FO 2004 N° 7)
 26)
+Abrogé par A du 26 avril 2004 (FO 2004 N° 34)
+27)
 Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
 
 9
@@ -814,20 +815,20 @@ règlement; ils sont classifiés d’office dans la catégorie des personnes "no
 bénéficiaires".
 2
 
-Sur demande, le SAM révise la classification selon les règles de la
+Sur demande, l'office révise la classification selon les règles de la
 classification intermédiaire. La nouvelle classification est, en principe, valable
 jusqu’au terme de l’année courante.
 Classification
 personnelle des
 mineurs
 
-Art. 3927) Exceptionnellement, lorsque les circonstances le justifient, le SAM
+Art. 3928) Exceptionnellement, lorsque les circonstances le justifient, l'office
 peut, même en l’absence de revenu, classifier l’enfant mineur pour lui-même,
 notamment en raison d’un placement ou lorsque l’enfant est pourvu d’un
 tuteur.
 
 Personnes en
-Art. 4028) 1Si l’assuré majeur n’a pas encore de formation, ses père et mère
+Art. 4029) 1Si l’assuré majeur n’a pas encore de formation, ses père et mère
 formation initiale
 doivent, dans la mesure où les circonstances permettent de l’exiger d’eux,
 a) Jeunes adultes
@@ -835,15 +836,15 @@ subvenir à son entretien jusqu’à ce qu’il ait acquis une telle formation, 
 en formation
 âgés de 19 à 25 autant qu’elle soit achevée dans les délais normaux.
 ans et adultes 2
-L’assuré majeur est classifié personnellement, sur sa demande écrite. Le
+L’assuré majeur est classifié personnellement, sur sa demande écrite. L'office
 en formation
 dès 26 ans
-SAM peut procéder à une classification d'office lorsqu'il constate que les
+peut procéder à une classification d'office lorsqu'il constate que les conditions
 
-conditions sont réunies.
+sont réunies.
 3
 
-Le SAM apprécie la situation en tenant compte de l’ensemble des
+L'office apprécie la situation en tenant compte de l’ensemble des
 circonstances, notamment des revenus et fortunes de l’assuré majeur et de
 ses parents.
 4
@@ -861,15 +862,15 @@ mineurs, le supplément correspond à celui prévu pour l'enfant suivant.
 Lorsque l’assuré majeur dépend principalement d'un parent divorcé ou séparé
 en fait ou en droit, le revenu déterminant du parent-soutien comprend
 notamment la contribution du parent débiteur d'un entretien au sens de l'article
-277, alinéa 2, CCS. La créance peut faire l'objet d'une évaluation par le SAM.
+277, alinéa 2, CCS. La créance peut faire l'objet d'une évaluation par l'office.
 7
 
 Lorsque l’assuré majeur ne dépend, de manière prépondérante, d'aucun de
-ses parents, le SAM calcule le revenu déterminant propre de l’assuré majeur
-en intégrant le 15% de chaque revenu déterminant de ses parents. Sont
-réservés les cas où les contributions de chacun des parents ont été fixées par
-décision judiciaire correspondant manifestement aux capacités contributives
-actuelles des intéressés.
+ses parents, l'office calcule le revenu déterminant propre de l’assuré majeur en
+intégrant le 15% de chaque revenu déterminant de ses parents. Sont réservés
+les cas où les contributions de chacun des parents ont été fixées par décision
+judiciaire correspondant manifestement aux capacités contributives actuelles
+des intéressés.
 8
 
 Les cas de rigueur sont réservés.
@@ -877,17 +878,17 @@ Les cas de rigueur sont réservés.
 b) Procédure
 d'octroi
 
-Art. 4129) 1Le subside peut être demandé, pour l'année courante, jusqu'au 31
-décembre de chaque année. La date de la réception de la demande par le
-SAM est déterminante.
-27)
+Art. 4130) 1Le subside peut être demandé, pour l'année courante, jusqu'au 31
+décembre de chaque année. La date de la réception de la demande par l'office
+est déterminante.
+28)
 
 Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
 Teneur selon A du 21 janvier 2004 (FO 2004 N° 7) et A du 29 novembre 2006 (FO 2006 N°
 92)
-29)
+30)
 Teneur selon A du 29 novembre 2006 (FO 2006 N° 92)
-28)
+29)
 
 10
 
@@ -899,13 +900,13 @@ au 1er janvier de l'année courante jusqu’au terme de l'année civile courante
 Sont réservés l'interruption ou la fin de la formation en cours d'année.
 3
 
-Le SAM peut accorder le subside pour une durée plus longue lorsque la
+L'office peut accorder le subside pour une durée plus longue lorsque la
 formation s'étend sur plusieurs années.
 Personnes
 reprenant une
 formation
 
-Art. 4230) 1L’assuré majeur, au bénéfice d’une formation appropriée, qui
+Art. 4231) 1L’assuré majeur, au bénéfice d’une formation appropriée, qui
 reprend ou poursuit ses études ou une nouvelle formation, n’a pas droit au
 subside.
 2
@@ -915,14 +916,14 @@ arrêté par le Conseil d'Etat.
 Classification
 extraordinaire
 
-Art. 43 Le SAM, peut, sur demande, accorder des subsides extraordinaires,
+Art. 43 L'office, peut, sur demande, accorder des subsides extraordinaires,
 indépendamment du revenu déterminant. Il en fixe le début, la fin et, le cas
 échéant, les éventuelles conditions de restitution.
 
 Classification
 intermédiaire
 
-Art. 4431) La classification initiale ou annuelle peut sur demande être révisée
+Art. 4432) La classification initiale ou annuelle peut sur demande être révisée
 au cours de l'année lorsque:
 a) l’assuré prend ou reprend domicile dans le canton;
 b) la situation familiale de l’assuré se modifie;
@@ -945,8 +946,8 @@ a) des assurés de
 condition
 indépendante
 
-Art. 4532) 1Pour les assurés de condition indépendante au sens de la
-législation fiscale, le SAM peut procéder à une classification provisoire:
+Art. 4533) 1Pour les assurés de condition indépendante au sens de la
+législation fiscale, l'office peut procéder à une classification provisoire:
 a) lorsque les données déterminantes d'une décision de taxation fiscale
 définitive de l'année courante ne sont pas disponibles sans faute de
 l'assuré,
@@ -960,16 +961,16 @@ sont connues.
 3
 
 Les assurés au bénéfice d'une classification provisoire sont tenus d'informer
-le SAM à réception de leur notification de taxation fiscale définitive remplaçant
+l'office à réception de leur notification de taxation fiscale définitive remplaçant
 la taxation fiscale provisoire.
 
-30)
+31)
 
 Teneur selon A du 29 novembre 2006 (FO 2006 N° 92)
 Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
-32)
+33)
 Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
-31)
+32)
 
 11
 
@@ -977,8 +978,8 @@ Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
 b) des autres
 assurés
 
-Art. 45a33) 1Pour les assurés, notamment de condition dépendante au sens
-de la législation fiscale, le SAM peut exceptionnellement procéder à une
+Art. 45a34) 1Pour les assurés, notamment de condition dépendante au sens
+de la législation fiscale, l'office peut exceptionnellement procéder à une
 classification provisoire lorsque les éléments nécessaires au calcul du revenu
 déterminant font momentanément défaut.
 2
@@ -989,12 +990,12 @@ connus.
 3
 
 Les assurés au bénéfice d'une classification provisoire sont tenus d'informer
-le SAM dès qu'ils ont connaissance des éléments utiles.
+l'office dès qu'ils ont connaissance des éléments utiles.
 Classification
 d'office par le
 service
 
-Art. 4634) Le service peut, en tout temps, procéder au réexamen de la
+Art. 4635) Le service peut, en tout temps, procéder au réexamen de la
 classification lorsque les circonstances le justifient.
 
 Séjour temporaire Art. 47 Les assurés qui séjournent dans le canton à des fins d’études ou de
@@ -1019,7 +1020,7 @@ canton ou à l’étranger est supprimé avec effet à la fin du mois du départ
 annoncé par l’administration communale.
 2
 
-Sur demande adressée au SAM dans les 3 mois dès le transfert du domicile
+Sur demande adressée à l'office dans les 3 mois dès le transfert du domicile
 dans un autre canton, le subside peut être prolongé jusqu’à la fin de l’année en
 cours. Est applicable, par analogie, la procédure prévue pour la classification
 intermédiaire.
@@ -1030,7 +1031,7 @@ attestation de l’organe de réduction des primes de son nouveau canton de
 domicile certifiant que le droit cantonal exclut une révision en cours d’année.
 Effet du subside
 
-Art. 49a35) 1L'assuré non bénéficiaire peut revendiquer le subside rétroactif au
+Art. 49a36) 1L'assuré non bénéficiaire peut revendiquer le subside rétroactif au
 1er janvier de l'année au cours de laquelle il a quitté le canton sur la base de la
 taxation fiscale postnumerando de son nouveau canton de domicile.
 2
@@ -1040,19 +1041,19 @@ taxation à l'intéressé.
 Information aux
 bénéficiaires
 
-Art. 50 1Le SAM attire l’attention de tous les bénéficiaires de subside sur leur
+Art. 50 1L'office attire l’attention de tous les bénéficiaires de subside sur leur
 obligation d’informer en cas de modification de la situation personnelle ou
 familiale ainsi que de revenus et de fortune susceptibles d’influencer la
 classification.
 
-33)
+34)
 
 Introduit par A du 21 janvier 2004 (FO 2004 N° 7)
 Teneur selon A du 21 janvier 2004 (FO 2004 N° 7)
-35)
+36)
 Introduit par A du 29 novembre 2000 (FO 2000 N° 93) et teneur selon A du
 21 janvier 2004 (FO 2004 N° 7)
-34)
+35)
 
 12
 
@@ -1063,25 +1064,25 @@ Il informe les bénéficiaires des conséquences de l’inobservation de l’obl
 d’informer.
 3
 
-Doivent notamment être portés à la connaissance du SAM, les modifications
+Doivent notamment être portés à la connaissance de l'office, les modifications
 de la composition familiale et tous les éléments financiers nouveaux par
 rapport à ceux existants au moment de la classification parmi les bénéficiaires
 de subside.
 4
 
 L’inobservation de l’obligation de renseigner peut entraîner la modification ou
-la suppression du subside. Le SAM en fixe, le cas échéant, l’effet rétroactif.
+la suppression du subside. L'office en fixe, le cas échéant, l’effet rétroactif.
 
 Section 2: Restitution de subsides indûment perçus
 Décision de
 restitution
 
-Art. 50a36)
+Art. 50a37)
 perçus.
 
 1
 
-Le SAM exige de l'assuré la restitution des subsides indûment
+L'office exige de l'assuré la restitution des subsides indûment
 
 2
 
@@ -1089,11 +1090,11 @@ L'étendue de l'obligation de restituer est fixée par une décision.
 
 3
 
-Le SAM indique la possibilité d'une remise dans la décision de restitution.
+L'office indique la possibilité d'une remise dans la décision de restitution.
 
 Remise
 
-Art. 50b37) 1La restitution entière ou partielle des subsides alloués indûment
+Art. 50b38) 1La restitution entière ou partielle des subsides alloués indûment
 ne peut être exigée si l'assuré se trouve dans une situation difficile et s'il était
 de bonne foi lorsqu'il les a perçus.
 2
@@ -1102,7 +1103,7 @@ Est déterminant, pour apprécier s'il y a une situation difficile, le moment o�
 décision de restitution est exécutoire.
 3
 
-La demande de remise doit être adressée par écrit auprès du SAM. Elle doit
+La demande de remise doit être adressée par écrit auprès de l'office. Elle doit
 être motivée, accompagnée des pièces nécessaires et déposée au plus tard
 dans les trente jours à compter de l'entrée en force de la décision de
 restitution.
@@ -1112,7 +1113,7 @@ La remise fait l'objet d'une décision.
 
 Situation difficile
 
-Art. 50c38) 1Il y a situation difficile lorsque les dépenses reconnues selon
+Art. 50c39) 1Il y a situation difficile lorsque les dépenses reconnues selon
 l'alinéa 2 sont supérieures aux revenus déterminants calculés selon l'alinéa 3.
 2
 
@@ -1134,13 +1135,13 @@ d) comme dépenses forfaitaires supplémentaires:
 Fr.
 8.000.–
 
-36)
+37)
 
 Introduit par A du 21 janvier 2004 (FO 2004 N° 7)
 Introduit par A du 21 janvier 2004 (FO 2004 N° 7)
-38)
+39)
 Introduit par A du 21 janvier 2004 (FO 2004 N° 7)
-37)
+38)
 
 13
 
@@ -1167,7 +1168,7 @@ Etablissement des
 décomptes avec
 les assureurs
 
-Art. 51 1Le SAM établit annuellement la liste des bénéficiaires de subsides et
+Art. 51 1L'office établit annuellement la liste des bénéficiaires de subsides et
 la transmet aux assureurs pour vérification.
 2
 
@@ -1175,14 +1176,14 @@ Il peut prendre en considération les listes établies par les assureurs.
 
 3
 
-Après contrôle, le SAM établit un décompte définitif par assureur et décide du
+Après contrôle, l'office établit un décompte définitif par assureur et décide du
 règlement des soldes.
 Versement des
 subsides aux
 assureurs
 conventionnés
 
-Art. 52 1En cours d’année, le SAM verse aux assureurs conventionnés des
+Art. 52 1En cours d’année, l'office verse aux assureurs conventionnés des
 acomptes sur la base de prévisions budgétaires.
 
 Répercussion des
@@ -1192,7 +1193,7 @@ l'assurance
 obligatoire des
 soins
 
-Art. 52a39) 1Les assureurs répercutent les subsides exclusivement sur les
+Art. 52a40) 1Les assureurs répercutent les subsides exclusivement sur les
 primes de l'assurance obligatoire des soins des assurés bénéficiaires.
 
 2
@@ -1214,12 +1215,12 @@ Versement direct
 des subsides aux
 assurés
 
-Art. 52b40) 1En cas de circonstances extraordinaires, notamment en cas
-d'effet rétroactif d'un subside ou en cas de changement d'assureur, le SAM
-peut verser le subside directement à l'assuré.
+Art. 52b41) 1En cas de circonstances extraordinaires, notamment en cas
+d'effet rétroactif d'un subside ou en cas de changement d'assureur, l'office peut
+verser le subside directement à l'assuré.
 2
 
-Le SAM s'assure préalablement que l'assuré n'est pas en demeure pour la
+L'office s'assure préalablement que l'assuré n'est pas en demeure pour la
 période concernée.
 Versement des
 subsides aux
@@ -1233,17 +1234,17 @@ non conventionnés sont versés aux assurés directement, dans la règle, en fin
 d’année.
 2
 
-Le SAM peut verser des acomptes aux assurés en cours d’année.
+L'office peut verser des acomptes aux assurés en cours d’année.
 
 3
 
 L’assuré est tenu de fournir, à l’appui de sa demande une attestation de
 l’assureur certifiant l’affiliation sans interruption pour la période subsidiée.
-39)
+40)
 
 Introduit par A du 17 décembre 1997 (FO 1997 N° 98) et teneur selon A du
 21 janvier 2004 (FO 2004 N° 7)
-40)
+41)
 Introduit par A du 21 janvier 2004 (FO 2004 N° 7)
 
 14
@@ -1259,7 +1260,7 @@ de l’année courante.
 Comptes des
 assureurs
 
-Art. 5541)
+Art. 5542)
 
 Primes de
 référence pour le
@@ -1299,14 +1300,14 @@ celles de tiers.
 Demeure de
 l'assuré
 
-Art. 5942) 1Conformément à l’article 90, alinéa 3 in fine, OAMal, les assureurs
+Art. 5943) 1Conformément à l’article 90, alinéa 3 in fine, OAMal, les assureurs
 conventionnés et les assureurs non conventionnés transmettent préalablement
-au SAM les dossiers d’assurés pour lesquels un acte de défaut de biens a été
+à l'office les dossiers d’assurés pour lesquels un acte de défaut de biens a été
 délivré. L’obligation d’information de l’autorité compétente d’aide sociale est
 réputée effectuée par cette transmission.
 2
 
-Lorsque le SAM refuse, en tout ou partie, la prise en charge de l’arriéré, il
+Lorsque l'office refuse, en tout ou partie, la prise en charge de l’arriéré, il
 soumet le dossier au service de l’assistance.
 3
 
@@ -1319,7 +1320,7 @@ L’article 21 du présent règlement est réservé.
 Remboursement
 du contentieux
 
-Art. 6043) 1Dans les limites permises par le droit fédéral, les primes,
+Art. 6044) 1Dans les limites permises par le droit fédéral, les primes,
 participations, intérêts moratoires et frais de poursuite irrécouvrables sont
 remboursés aux assureurs conventionnés.
 2
@@ -1327,14 +1328,14 @@ remboursés aux assureurs conventionnés.
 La créance de l’assureur conventionné est établie par l’acte de défaut de
 biens délivré par les organes compétents au sens de la législation sur
 l’exécution forcée.
-41)
+42)
 
 Abrogé par A du 21 janvier 2004 (FO 2004 N° 7)
 Teneur selon A du 26 avril 2004 (FO 2004 N° 34)
-43)
+44)
 Teneur selon A du 11 janvier 1999 (FO 1999 N° 4) et A du 21 janvier 2004
 (FO 2004 N° 7)
-42)
+43)
 
 15
 
@@ -1345,7 +1346,7 @@ Le remboursement intervient lorsque l’assureur a fait preuve de la diligence
 dont les modalités sont fixées par le département.
 4
 
-En cas d’insolvabilité notoire de l’assuré, le SAM peut dispenser l’assureur de
+En cas d’insolvabilité notoire de l’assuré, l'office peut dispenser l’assureur de
 la procédure d’exécution forcée.
 Subrogation
 
@@ -1360,25 +1361,25 @@ abrogées
 Art. 62 Sont abrogés dès l’entrée en vigueur du présent règlement:
 a) le règlement d’exécution de la loi sur l’assurance-maladie obligatoire pour la
 couverture des frais médicaux et pharmaceutiques (RAMO), du 22 octobre
-198644);
+198645);
 b) l’arrêté fixant les modalités de la prise en charge des hospitalisations
 ordonnées en application de l’article 50 du règlement d’exécution de la loi
 sur l’assurance-maladie obligatoire pour la couverture des frais médicaux et
-pharmaceutiques (LAMO), du 13 février 199145);
+pharmaceutiques (LAMO), du 13 février 199146);
 c) l’arrêté fixant les normes de classification et le montant des subsides des
 bénéficiaires de la loi sur l’assurance-maladie obligatoire pour la couverture
-des frais médicaux et pharmaceutiques (LAMO), du 13 mars 199546);
+des frais médicaux et pharmaceutiques (LAMO), du 13 mars 199547);
 d) l’arrêté fixant en application de l’article 22, alinéa 2, LAMA, les limites de
 revenu et de fortune déterminant le cercle des assurés dans une situation
-très aisée, du 23 mars 199247);
+très aisée, du 23 mars 199248);
 e) le règlement d’exécution de la loi sur l’assurance-maladie des personnes
-âgées, du 12 novembre 198648);
+âgées, du 12 novembre 198649);
 f) l'arrêté fixant les normes de classification et le montant des cotisations des
 assurés soumis à la loi sur l'assurance-maladie des personnes âgées
-(LAMPA), du 13 mars 199549);
+(LAMPA), du 13 mars 199550);
 g) l’arrêté fixant l’indemnité forfaitaire destinée à couvrir les frais
 d’administration des caisses-maladie pratiquant l’assurance-maladie des
-personnes âgées, du 19 février 199250).
+personnes âgées, du 19 février 199251).
 
 Entrée en vigueur
 
@@ -1393,21 +1394,21 @@ Le présent règlement entre en vigueur avec effet au 1er janvier 1996.
 Il sera publié dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
 
-44)
+45)
 
 RLN III 93
 RLN XV 366
-46)
-FO 1995 N° 21
 47)
-RLN XVI 281
-48)
-RLN XII 135
-49)
 FO 1995 N° 21
+48)
+RLN XVI 281
+49)
+RLN XII 135
 50)
+FO 1995 N° 21
+51)
 RLN XVI 265
-45)
+46)
 
 16
 
@@ -1417,7 +1418,7 @@ Règlement d'application de la loi d'introduction de la loi fédérale
 sur l'assurance-maladie (RALILAMal)
 Articles
 CHAPITRE PREMIER – Organisation
-Département des finances et des affaires sociales .....................
+Département de l'économie et de l'action sociale ........................
 Service de l'assurance-maladie ...................................................
 Service de l'action sociale ............................................................
 Service de l'asile et des réfugiés
