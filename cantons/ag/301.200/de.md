@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "301.200"
 title: "Pflegegesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/4772/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/4773/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1319"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 301.200
 
 Pflegegesetz (PflG)
-Vom 26. Juni 2007 (Stand 1. Januar 2013)
+Vom 26. Juni 2007 (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 41 der Kantonsverfassung,
@@ -558,7 +558,7 @@ SAR 271.200
 Übergangsrecht
 1
 Die vom Kanton gestützt auf die Bestimmungen des Gesetzes über den Bau, Ausbau und Betrieb sowie die Finanzierung der Spitäler und Krankenheime (Spitalgesetz) vom 19. Oktober 1971 1) für die Krankenheime eingegangenen Bauschulden
-werden durch diesen amortisiert und verzinst.
+werden bei Inkrafttreten dieses Gesetzes vom Kanton durch eine einmalige Amortisation getilgt. *
 2
 Für die im Zeitpunkt des Inkrafttretens dieses Gesetzes von der zuständigen kantonalen Behörde zur Projektierung freigegebenen Bauvorhaben werden die Beiträge
 nach dem Spitalgesetz vom 19. Oktober 1971 ausgerichtet. Der Beitrag verfällt,
@@ -570,7 +570,6 @@ unterliegen, haben innert 1 Jahr seit Inkrafttreten dieses Gesetzes ein Gesuch u
 Bewilligungserteilung einzureichen.
 § 21
 NFA; Beiträge gemäss Art. 101bis AHVG
-1
 Die Gemeinden übernehmen für jene Leistungen, die zum Mindestangebot gemäss
 § 12 gehören, die bisher vom Bund an Leistungserbringer dieses Gesetzes ausgerichteten Beiträge gemäss Art. 101bis des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946 2), soweit sie mit diesen eine
 Leistungsvereinbarung abschliessen.
@@ -583,6 +582,8 @@ Für die Dauer von 3 Jahren ab Inkrafttreten dieses Gesetzes übernimmt der Kant
 für jene Leistungen, die nicht zum Mindestangebot gemäss § 12 gehören, die bisher
 vom Bund an Leistungserbringer dieses Gesetzes ausgerichteten Beiträge gemäss
 Art. 101bis AHVG.
+1
+
 § 22
 Auswirkungen der NFA
 Die finanziellen Auswirkungen der Neugestaltung des Finanzausgleichs und der
@@ -594,7 +595,7 @@ Aufgabenteilung zwischen Bund und Kantonen (NFA) im Anwendungsbereich dieses Ges
 
 12
 
-SAR 331.100
+AGS Bd. 7 S. 719; aufgehoben (AGS 2007 S. 356)
 SR 831.10
 
 301.200
@@ -687,6 +688,7 @@ Beschluss
 28.06.2011
 28.06.2011
 28.06.2011
+05.06.2012
 
 14
 
@@ -737,6 +739,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2013
 
 Element
 § 1 Abs. 2
@@ -785,6 +788,7 @@ Element
 Titel 4.
 § 19a
 § 22a
+§ 20 Abs. 1
 
 Änderung
 geändert
@@ -833,6 +837,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+geändert
 
 AGS Fundstelle
 AGS 2012/7-1
@@ -881,6 +886,7 @@ AGS 2012/7-1
 AGS 2012/7-1
 AGS 2012/7-1
 AGS 2012/7-1
+AGS 2013/1-9
 
 301.200
 
@@ -931,6 +937,7 @@ Element
 § 17 Abs. 7
 Titel 4.
 § 19a
+§ 20 Abs. 1
 § 22a
 
 Beschluss
@@ -979,6 +986,7 @@ Beschluss
 28.06.2011
 28.06.2011
 28.06.2011
+05.06.2012
 28.06.2011
 
 Inkrafttreten
@@ -1027,6 +1035,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2013
 01.01.2013
 
 Änderung
@@ -1075,6 +1084,7 @@ eingefügt
 eingefügt
 geändert
 eingefügt
+geändert
 eingefügt
 
 AGS Fundstelle
@@ -1123,6 +1133,7 @@ AGS 2012/7-1
 AGS 2012/7-1
 AGS 2012/7-1
 AGS 2012/7-1
+AGS 2013/1-9
 AGS 2012/7-1
 
 15
