@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.301.3"
 title: "Arrêté concernant les boues de dépotoirs de routes"
 lang: "fr"
-version: "2007-02-07"
-source: "https://www.lexfind.ch/tolv/63153/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63154/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12022"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ février
 
 Arrêté
 concernant les boues de dépotoirs de routes
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de l’environnement (LPE), du 7 octobre
@@ -39,10 +43,11 @@ Tout dépôt de boues non traitées est interdit.
 
 Traitement
 
-Art. 2 1Le traitement peut être réalisé par séparation des fractions, liquide et
+Art. 26) 1Le traitement peut être réalisé par séparation des fractions, liquide et
 solide, au moyen de bennes filtrantes, fixes ou mobiles, ou par d’autres
-systèmes approuvés par le Département de la gestion du territoire (DGT) ou
-par l’autorité cantonale compétente du lieu de situation.
+systèmes approuvés par le Département du développement territorial et de
+l'environnement (ci-après: le département) ou par l’autorité cantonale
+compétente du lieu de situation.
 2
 
 Après traitement, la fraction liquide doit être acheminée à l’une des stations
@@ -59,14 +64,9 @@ pour y être recyclée.
 
 Cette usine procède à l’élimination de la fraction qui ne peut être recyclée.
 
-Installation de
-traitement
+o
 
-Art. 3 Les propriétaires de routes peuvent acheminer leurs boues pour être
-traitées dans les installations de Plaines-Roches, sur le territoire de la
-commune de Neuchâtel.
-
-FO 2007 No 12
+FO 2007 N 12
 1)
 RS 814.01
 2)
@@ -77,14 +77,30 @@ RS 814.610
 RSN 805.30
 5)
 RSN 805.301
+6)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 805.301.3
+Installation de
+traitement
+
+Art. 3 Les propriétaires de routes peuvent acheminer leurs boues pour être
+traitées dans les installations de Plaines-Roches, sur le territoire de la
+commune de Neuchâtel.
+
 Exécution
 
-Art. 4 1Le Département de la gestion du territoire est chargé de l’exécution du
-présent arrêté.
+Art. 4
+
+1
+
+Le département est chargé de l’exécution du présent arrêté.
+
 2
 
 Il peut édicter des directives.
