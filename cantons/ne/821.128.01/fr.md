@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.128.01"
 title: "Arrêté fixant la liste des hôpitaux sis en dehors du canton de Neuchâtel"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/58074/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58075/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10992"
 format: "pdf"
 ---
@@ -18,15 +18,19 @@ Arrêté
 fixant la liste des hôpitaux sis en dehors du canton de
 Neuchâtel
 
+Etat au
+er
+1 août 2013
+
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
 vu l'ordonnance fédérale sur l'assurance-maladie (OAMal), du 27 juin 19952),
 en particulier ses articles 58a à 58e;
-vu la loi de santé (LS), du 6 février 1995)3;
+vu la loi de santé (LS), du 6 février 19953);
 vu l'arrêté fixant la liste des conditions à remplir par un hôpital pour pouvoir
 figurer sur la liste hospitalière cantonale 2012-2014, du 6 septembre 2011;
 vu la Convention intercantonale relative à la médecine hautement spécialisée
-(CIMHS), du 14 mars 2008)4;
+(CIMHS), du 14 mars 20084);
 vu le préavis du Conseil des hôpitaux, du 6 décembre 2011;
 sur la proposition de la conseillère d'Etat, cheffe du Département de la santé et
 des affaires sociales,
@@ -104,8 +108,8 @@ Art. 4 Tout recours contre le présent arrêté est dépourvu d’effet suspensi
 
 Exécution
 
-Art. 5 Le Département de la santé et des affaires sociales est chargé de
-veiller à l'exécution du présent arrêté.
+Art. 55) Le Département des finances et de la santé est chargé de veiller à
+l'exécution du présent arrêté.
 
 Abrogation du droit Art. 6
 antérieur
@@ -126,19 +130,26 @@ Il est valable jusqu'au 31 décembre 2014.
 
 Publication
 
-2
-
 Art. 8 Le présent arrêté est publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
+5)
+
+2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+
 821.128.01
-Annexe5)
+Annexe6)
 Liste par spécialité FMH des prestations médicales non disponibles dans
 le canton de Neuchâtel
 
 Spécialité FMH
 
-5)
+6)
 
 Prestations non disponibles dans le
 canton de Neuchâtel
