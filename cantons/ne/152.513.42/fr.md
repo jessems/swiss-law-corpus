@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.42"
 title: "Arrêté concernant les assistants techniques des écoles professionnelles"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/61195/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61196/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11571"
 format: "pdf"
 ---
@@ -18,20 +18,17 @@ Arrêté
 concernant les assistants techniques
 des écoles professionnelles
 
-Etat en
-août 2009
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-1)
-
-vu la loi sur la formation professionnelle, du 23 juin 1981 ;
-2)
-vu la loi sur le statut de la fonction publique, du 28 juin 1995 ;
+vu la loi sur la formation professionnelle, du 23 juin 19811);
+vu la loi sur le statut de la fonction publique, du 28 juin 19952);
 vu le règlement général d'application de la loi sur le statut de la fonction
 publique, du 15 janvier 19963);
 vu le règlement concernant les traitements de la fonction publique, du
-4)
-18 décembre 1996 ;
+18 décembre 19964);
 vu le préavis de la conférence des directeurs des écoles professionnelles, du 4
 décembre 1997;
 sur la proposition du conseiller d'Etat, chef du Département de l'instruction
@@ -72,9 +69,9 @@ RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
 2)
 RSN 152.510
 3)
-FO 1996 N° 5; actuellement R du 9 mars 2005 (RSN 15 2.511)
+FO 1996 N° 5; actuellement R du 9 mars 2005 (RSN 152.511)
 4)
-FO 1996 N° 97; actuellement R du 9 mars 2005 (RSN 1 52.511.10)
+FO 1996 N° 97; actuellement R du 9 mars 2005 (RSN 152.511.10)
 5)
 Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
 6)
@@ -91,19 +88,13 @@ particulières
 Art. 37) Dans le cadre de leur fonction, les assistants techniques et les
 assistants techniques senior peuvent également être chargés des activités
 suivantes:
-a) donner au maximum l'équivalent de 240 périodes annuelles
-d'enseignement dans la mesure où ils disposent de la formation
-pédagogique exigée;
+a) donner au maximum l'équivalent de 240 périodes annuelles d'enseignement
+dans la mesure où ils disposent de la formation pédagogique exigée;
 b) participer à des activités parascolaires.
 
 Nature du contrat
 
-8)
-
-1
-
-Les assistants techniques junior et les assistants techniques sont
-Art. 4
+Art. 48) 1Les assistants techniques junior et les assistants techniques sont
 engagés sur la base d'un contrat de droit privé de durée déterminée.
 2
 
@@ -135,12 +126,10 @@ Les assistants techniques sont engagés pour une année scolaire.
 
 L'engagement peut être reconduit jusqu'à concurrence d'une durée de deux
 ans.
-
 3
 
 Exceptionnellement, il peut être admis, avec l'accord du département, une
 année supplémentaire de fonction.
-
 4
 
 Les assistants techniques doivent être informés trois mois à l'avance lorsque
@@ -157,7 +146,6 @@ pour une durée indéterminée.
 
 Ils sont alors nommés conformément aux dispositions de la loi sur le statut de
 la fonction publique.
-
 Nature de la
 fonction
 
@@ -171,7 +159,11 @@ Leur activité est définie par une spécification de fonction.
 
 Ils ne peuvent avoir, en dehors de l'école, des activités lucratives sans être au
 bénéfice d'une autorisation du département.
+Traitement
 
+Art. 712) Les assistants techniques sont mis au bénéfice des classes de
+traitement prévues à l'article 10 du règlement concernant les traitements de la
+fonction publique, soit:
 7)
 
 Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
@@ -182,20 +174,16 @@ Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en a
 Introduit par A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
 11)
 Introduit par A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
+12)
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
 8)
 
 2
 
 152.513.42
-Traitement
-
-Art. 712) Les assistants techniques sont mis au bénéfice des classes de
-traitement prévues à l'article 10 du règlement concernant les traitements de la
-fonction publique, soit:
 a) assistants techniques junior: 17a-16a-15a;
 b) assistants techniques: 13a-12a-11a;
 c) assistants techniques senior: 12a-11a-10a.
-
 Vacances
 
 Art. 8 Les assistants techniques ont droit à six semaines de vacances par
@@ -209,12 +197,10 @@ l'Etat, dans les limites fixées par la loi cantonale.
 
 Les assistants techniques et senior font d'office partie de la Caisse cantonale
 de remplacement du personnel des établissements d'enseignement public.
-
 3
 
 Ils sont assurés contre les accidents professionnels et non-professionnels
 conformément aux dispositions légales en vigueur.
-
 Résiliation
 anticipée du
 contrat de droit
@@ -225,20 +211,19 @@ Art. 1014) Si des circonstances particulières le justifient, l'engagement peut
 
 Publication
 
-15)
-Le Département de l'éducation, de la culture et des sports est
-Art. 11
-chargé de l'application du présent règlement, qui sera publié dans la Feuille
-officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 1115) Le Département de l'éducation et de la famille est chargé de
+l'application du présent règlement, qui sera publié dans la Feuille officielle et
+inséré au Recueil de la législation neuchâteloise.
 
-12)
-
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
-14)
-Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
-15)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 13)
+
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
+Teneur selon A du 16 décembre 2009 (FO 2009 N° 50) avec effet rétroactif en août 2009
+15)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+14)
 
 3
