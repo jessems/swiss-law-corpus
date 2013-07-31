@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.125.250"
 title: "Arrêté approuvant l'avenant N° 10 à la convention conclue entre la Fédération des physiothérapeutes et la FNCM"
 lang: "fr"
-version: "1995-08-16"
-source: "https://www.lexfind.ch/tolv/60470/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60472/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11442"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Arrêté
 approuvant l'avenant N° 10 à la convention
 conclue entre la Fédération
 des physiothérapeutes et la FNCM
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 22quater, alinéa 5, de la loi fédérale sur l'assurance-maladie
@@ -37,13 +41,20 @@ entre la Fédération suisse des physiothérapeutes, sous-section de Neuchâtel,
 et la Fédération neuchâteloise des caisses-maladie, du 13 février 1981,
 précisant en leur forme rédactionnelle les traitements de drainage lymphatique,
 est approuvé.
-Art. 2 Le Département de la justice, de la santé et de la sécurité est chargé
-de l'application du présent arrêté qui sera publié dans la Feuille officielle.
+Art. 23) Le Département des finances et de la santé est chargé de
+l'application du présent arrêté qui sera publié dans la Feuille officielle.
 
-FO 1995 No 63
+o
+
+FO 1995 N 63
 1)
 RS 832.10
 2)
 RLN VII 1170; actuellement A du 8 avril 1998 (RSN 821.125.21)
+3)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
