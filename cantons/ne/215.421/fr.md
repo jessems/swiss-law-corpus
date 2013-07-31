@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.421"
 title: "Règlement d'exécution de la loi cantonale sur la mensuration officielle"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54298/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54300/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10208"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement d'exécution
 de la loi cantonale sur la mensuration officielle (RLCMO)
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la mensuration officielle (LCMO), du 5 septembre
@@ -31,9 +32,10 @@ CHAPITRE PREMIER
 Organisation
 Département
 
-Article premier2) 1Le Département de la gestion du territoire (ci-après: le
-département) est chargé de l’application de la loi cantonale sur la mensuration
-officielle (LCMO), du 5 septembre 19953), et de ses dispositions d’exécution.
+Article premier2) 1Le Département du développement territorial et de
+l'environnement (ci-après: le département) est chargé de l’application de la loi
+cantonale sur la mensuration officielle (LCMO), du 5 septembre 19953), et de
+ses dispositions d’exécution.
 2
 
 Il est l’autorité cantonale compétente en matière de mensuration officielle.
@@ -66,12 +68,34 @@ Art. 34) 1Le département décide de l’utilisation du fonds des mensurations
 officielles dans le cadre fixé par l’article 10 LCMO.
 2
 
-Pour le surplus, le fonds est géré par le Département de la justice, de la
-sécurité et des finances.
+Pour le surplus, le fonds est géré par le Département des finances et de la
+santé.
 3
 
 Le résumé de ses comptes est publié chaque année en annexe du compte
 général de l’Etat.
+
+o
+
+FO 1995 N 98
+1)
+RSN 215.420
+2)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+3)
+RSN 215.420
+4)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+
+1
+
+215.421
 Système
 d'information du
 territoire
@@ -79,22 +103,9 @@ territoire
 Art. 4 La participation de l’Etat à la réalisation d’un système d’information du
 territoire neuchâtelois, ainsi que les attributions, l’organisation et le
 fonctionnement de ses organes, sont réglés par l’arrêté concernant la
-
-FO 1995 No 98
-1)
-RSN 215.420
-2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-3)
-RSN 215.420
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-1
-
-215.421
 réalisation d’un Système d’information du territoire neuchâtelois (SITN), du 16
 octobre 1991.
+
 Données
 géoréférencées
 d'intérêt général
@@ -217,13 +228,11 @@ parcelle.
 
 Les bâtiments sont, en raison de leur configuration plus ou moins compliquée,
 assimilés à un certain nombre de points limites, mais au minimum à 3 points.
-Remise des copies Art. 14
+Remise des copies Art. 14 Le service remet gratuitement une copie des nouveaux plans à l’office
 de plans
-
-Le service remet gratuitement une copie des nouveaux plans à l’office
 du registre foncier concerné et à la commune.
-Section 3: Mise à jour
 
+Section 3: Mise à jour
 Principe
 
 Art. 15 Tous les objets de la mensuration officielle sont mis à jour de manière
@@ -256,8 +265,8 @@ intéressés en cas d’exécution d’office.
 Mise à jour
 périodique
 
-Art. 17 1Les objets qui ne sont pas soumis à la mise à jour permanente ou
-qui ne sont pas appréhendés par elle, sont mis à jour périodiquement.
+Art. 17 1Les objets qui ne sont pas soumis à la mise à jour permanente ou qui
+ne sont pas appréhendés par elle, sont mis à jour périodiquement.
 2
 
 En règle générale, le cycle de mise à jour ne doit pas dépasser dix ans.
@@ -408,7 +417,7 @@ Le présent règlement entre en vigueur le 1er janvier 1996.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+neuchâteloise
 
 5)
 6)
