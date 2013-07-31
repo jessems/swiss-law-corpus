@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.322"
 title: "Règlement général des établissements cantonaux pour personnes âgées"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/55700/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226244/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10494"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ des établissements cantonaux
 pour personnes âgées
 
 Etat au
-24 mai 2006
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret concernant la création d'une Fondation des établissements
@@ -32,20 +32,20 @@ sur la proposition du conseiller d'Etat, chef du département de l'Intérieur,
 arrête:
 
 I. Personnel
-Article premier5) Sous réserve de la ratification du Département de la santé
-et des affaires sociales, la commission chargée de l'administration de la
-Fondation des établissements cantonaux pour personnes âgées (ci-après: la
-fondation) fixe:
+Article premier5) Sous réserve de la ratification du Département des finances
+et de la santé (ci-après: le département), la commission chargée de
+l'administration de la Fondation des établissements cantonaux pour personnes
+âgées (ci-après: la fondation) fixe:
 – sur préavis du comité directeur de la fondation (ci-après: le comité), le
 nombre des employés nécessaires à la bonne marche de son
 administration et de chaque établissement pris en charge par la fondation;
 – le traitement et le statut des employés susmentionnés, en se référant aux
 conditions générales de travail de l'Association neuchâteloise des
 établissements et maisons pour personnes âgées (ANEMPA).
-Art. 26) 1Le secrétaire-comptable de la fondation et les directeurs ou
-directrices de chaque établissement sont engagés et licenciés par la
-commission, qui arrête leur traitement et leur statut, sous réserve de la
-ratification du Département de la santé et des affaires sociales.
+Art. 2 1Le secrétaire-comptable de la fondation et les directeurs ou directrices
+de chaque établissement sont engagés et licenciés par la commission, qui
+arrête leur traitement et leur statut, sous réserve de la ratification du
+département.
 2
 
 Les employés supérieurs sont engagés et licenciés par le directeur ou la
@@ -56,18 +56,13 @@ Les autres employés sont engagés et licenciés par le secrétaire-comptable, l
 directeur ou la directrice.
 
 RLN XVI 244
-1)
-RSN 832.32
-2)
-RLN XVI 329; actuellement A du 11 mai 2001 (RSN 832.321)
-3)
-RSN 832.30
-4)
-RLN V 672; actuellement R du 21 août 2002 (RSN 832.301)
-5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-6)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+1) RSN 832.32
+2) RLN XVI 329; actuellement A du 11 mai 2001 (RSN 832.321)
+3) RSN 832.30
+4) RLN V 672; actuellement R du 21 août 2002 (RSN 832.301)
+5) Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1er août 2013.
 
 1
 
@@ -117,27 +112,21 @@ pensionnaire dans l'établissement.
 Les cas d'urgence sont réservés. Dans de telles circonstances, la procédure
 d'admission décrite aux articles 6 et 7, alinéa 1, est réglée après coup, mais
 dans les meilleurs délais.
-Art. 87) 1Les prix de pension sont fixés conformément aux dispositions de la
-loi sur les établissements spécialisés pour personnes âgées (LESPA), du 21
-mars 1972 et de son règlement d'exécution (RE/LESPA), du 28 mai 1974,
-articles 12 et 13. Les cas d'espèce sont examinés conformément à la décision
-du Département de la santé et des affaires sociales, du 31 mai 1988, fixant les
-directives au service cantonal de la santé publique pour le traitement des
-dossiers de fiches de situation et le calcul de la réduction des prix de pension
-
-7)
-
-2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-832.322
-à accorder aux pensionnaires des homes et institutions dépendant du champ
-d'application de la LESPA.
+Art. 8 1Les prix de pension sont fixés conformément aux dispositions de la loi
+sur les établissements spécialisés pour personnes âgées (LESPA), du 21 mars
+1972 et de son règlement d'exécution (RE/LESPA), du 28 mai 1974, articles 12
+et 13. Les cas d'espèce sont examinés conformément à la décision du
+département, du 31 mai 1988, fixant les directives au service cantonal de la
+santé publique pour le traitement des dossiers de fiches de situation et le
+calcul de la réduction des prix de pension à accorder aux pensionnaires des
+homes et institutions dépendant du champ d'application de la LESPA.
 2
 
 Dans les établissements de la fondation, les prix de pension comprennent
 l'entretien complet, les soins médicaux courants, l'entretien de la garde-robe et
+2
+
+832.322
 les divers, à l'exclusion des frais extraordinaires, notamment ceux
 d'hospitalisation, de constitution d'une garde-robe, lunettes, dentiste, pédicure,
 coiffeur, etc. et, dans les homes simples de la fondation, des frais médicaux
@@ -150,18 +139,18 @@ personnelles, fixé selon les critères appliqués par le service cantonal de la
 santé publique et ressortissant au régime des PC/AVS/AI. En cas de besoin, le
 directeur ou la directrice facture ce minimum aux tiers garantissant le paiement
 de la pension.
-Art. 98) 1Le prix de pension est dû même si le pensionnaire séjourne
+Art. 9 1Le prix de pension est dû même si le pensionnaire séjourne
 momentanément en dehors de l'établissement.
 2
 
 En cas de transfert dans un établissement hospitalier, il est dû un droit de
 garde du lit, dont le montant est fixé par la commission selon les normes
-prescrites par le Département de la santé et des affaires sociales.
+prescrites par le département.
 3
 
-Un établissement n'est pas tenu de réserver le lit d'un pensionnaire
-séjournant d'une manière ininterrompue pendant plus de 60 jours dans un
-établissement hospitalier.
+Un établissement n'est pas tenu de réserver le lit d'un pensionnaire séjournant
+d'une manière ininterrompue pendant plus de 60 jours dans un établissement
+hospitalier.
 Art. 10
 
 1
@@ -194,16 +183,12 @@ Art. 13 Le directeur ou la directrice peut allouer une modeste rétribution, en
 espèces ou en nature, aux pensionnaires qui rendent régulièrement des
 services en collaborant, dans la mesure de leurs forces et suivant leurs
 aptitudes, aux travaux de l'établissement dans lequel ils sont logés.
-
-8)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Art. 14 Les pensionnaires sont soumis régulièrement à un examen
+radiologique des poumons.
 
 3
 
 832.322
-Art. 14 Les pensionnaires sont soumis régulièrement à un examen
-radiologique des poumons.
 Art. 15 1Les pensionnaires sont tenus de se conformer strictement aux
 dispositions des règlements en vigueur et aux ordres du directeur ou de la
 directrice.
@@ -233,7 +218,7 @@ Art. 19 La loi sur les établissements spécialisés pour personnes âgées, du 
 mars 1972, et ses dispositions d'application sont au surplus applicables.
 
 V. Dispositions finales
-Art. 20 Ce règlement abroge celui du 29 août 19909).
+Art. 20 Ce règlement abroge celui du 29 août 19906).
 Art. 21
 
 1
@@ -245,7 +230,7 @@ Le présent règlement entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-9)
+6)
 
 4
 
