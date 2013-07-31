@@ -3,112 +3,73 @@ jurisdiction: "NE"
 number: "701.60"
 title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62276/fr"
+version: "2013-08-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/701.60.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11768"
-format: "pdf"
+format: "portal-html"
 ---
 
-701.60
-19
-juin
-1989
+19 juin 1989
 
-Règlement d'exécution
-de la loi d'introduction de la loi fédérale
+Règlement d'exécution de la loi d'introduction de la loi fédérale
+
 sur les chemins pour piétons et les chemins
+
 de randonnée pédestre
 
-Etat au
-24 mai 2006
+[^1]
+
+Etat au 1<sup>er</sup> août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi d'introduction de la loi fédérale sur les chemins pour piétons et les
-chemins de randonnée pédestre, du 25 janvier 19891);
-sur la proposition du conseiller d'Etat, chef des départements des Travaux
-publics et de l'Agriculture,
+
+vu la loi d'introduction de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, du 25 janvier 1989[^2];
+
+sur la proposition du conseiller d'Etat, chef des départements des Travaux publics et de l'Agriculture,
+
 arrête:
 
-Compétences
+###### Article premier[^3] Compétences
 
-Article premier2) Le Département de la gestion du territoire est chargé de
-l'application de la loi d'introduction de la loi fédérale sur les chemins pour
-piétons et les chemins de randonnée pédestre.
+Le Département du développement territorial et de l'environnement (ci-après: le département) est chargé de l'application de la loi d'introduction de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre.
 
-Service de
-l’aménagement du
-territoire
+###### Art. 2[^4] Service de l’aménagement du territoire
 
-Art. 23) 1Le service de l’aménagement du territoire assure le rôle de service
-technique pour l'application des articles 7 à 16 et 22 de la loi.
+<sup>1</sup> Le service de l’aménagement du territoire assure le rôle de service technique pour l'application des articles 7 à 16 et 22 de la loi.
 
-Service des ponts
-et chaussées
+###### Art. 3[^5] Service des ponts et chaussées
 
-Art. 34) 1Le service des ponts et chaussées assure le rôle de service
-technique pour l'application des articles 17 à 21 de la loi.
+<sup>1</sup> Le service des ponts et chaussées assure le rôle de service technique pour l'application des articles 17 à 21 de la loi.
 
-Organisations
-privées
-spécialisées
+###### Art. 4 Organisations privées spécialisées
 
-Art. 4 Les tâches confiées aux organisations privées spécialisées font l'objet
-de conventions.
+Les tâches confiées aux organisations privées spécialisées font l'objet de conventions.
 
-Délai
-d'établissement
-des plans
+###### Art. 5 Délai d'établissement des plans
 
-Art. 5 1Le plan directeur cantonal est établi jusqu'au 31 décembre 1989,
-conformément à l'article 15 LCPR.
-2
+<sup>1</sup> Le plan directeur cantonal est établi jusqu'au 31 décembre 1989, conformément à l'article 15 LCPR.
 
-Le plan du réseau des chemins de randonnée pédestre est établi jusqu'au 31
-décembre 1991.
-3
+<sup>2</sup> Le plan du réseau des chemins de randonnée pédestre est établi jusqu'au 31 décembre 1991.
 
-Le plan directeur communal et le plan du réseau communal des chemins pour
-piétons sont établis jusqu'au 31 décembre 1992.
-Mesures
-transitoires
+<sup>3</sup> Le plan directeur communal et le plan du réseau communal des chemins pour piétons sont établis jusqu'au 31 décembre 1992.
 
-Art. 6 La carte d'excursion pédestre éditée en 1987 par l'Association
-neuchâteloise du tourisme pédestre vaut en tant que plan directeur provisoire
-des chemins de randonnée pédestre jusqu'à l'adoption du plan directeur
-cantonal.
+###### Art. 6 Mesures transitoires
 
-RLN XIV 279
-1)
-RSN 701.6
-2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La carte d'excursion pédestre éditée en 1987 par l'Association neuchâteloise du tourisme pédestre vaut en tant que plan directeur provisoire des chemins de randonnée pédestre jusqu'à l'adoption du plan directeur cantonal.
 
-1
+###### Art. 7 Dispositions abrogées
 
-701.60
-Dispositions
-abrogées
+L'arrêté instituant des mesures transitoires d'application de la loi fédérale sur les chemins pour piétons et les chemins de randonnée pédestre, du 30 mars 1988[^6], est abrogé.
 
-Art. 7 L'arrêté instituant des mesures transitoires d'application de la loi
-fédérale sur les chemins pour piétons et les chemins de randonnée pédestre,
-du 30 mars 19885), est abrogé.
+###### Art. 8 Exécution – Entrée en vigueur
 
-Exécution
-Entrée en vigueur
+<sup>1</sup> Le département est chargé de l'exécution du présent règlement qui entre immédiatement en vigueur.
 
-Art. 8 1Les départements des Travaux publics et de l'Agriculture sont chargés
-de l'exécution du présent règlement qui entre immédiatement en vigueur.
-2
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-5)
-
-2
-
-RLN XIII 313
+[^1]: RLN XIV 279
+[^2]: RSN 701.6
+[^3]: Dans tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1<sup>er</sup> août 2013.
+[^4]: Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+[^5]: Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+[^6]: RLN XIII 313
