@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "542.1"
 title: "Arrêté sur l'approvisionnement économique du pays"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/56218/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56220/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10582"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Arrêté
 sur l'approvisionnement économique du pays
 
 Etat au
-28 mai 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'approvisionnement économique du pays (LAP), du 8
@@ -241,8 +242,8 @@ Art. 13, al. 210)
 Exécution et
 entrée en vigueur
 
-Art. 1911) Le Département de l’économie est chargé de l’exécution du présent
-arrêté qui entre en vigueur le 1 er janvier 2003.
+Art. 1911) Le Département de l’économie et de l'action sociale est chargé de
+l’exécution du présent arrêté qui entre en vigueur le 1er janvier 2003.
 
 Publication
 
@@ -254,7 +255,10 @@ Recueil systématique de la législation neuchâteloise.
 RSN 561.20
 Texte inséré dans ledit A
 11)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 10)
 
 4
