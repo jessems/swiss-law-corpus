@@ -3,102 +3,62 @@ jurisdiction: "NE"
 number: "727.01"
 title: "Règlement d'exécution de la loi sur l'utilisation du domaine public"
 lang: "fr"
-version: "2007-07-01"
-source: "https://www.lexfind.ch/tolv/59518/fr"
+version: "2013-08-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/727.01.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11265"
-format: "pdf"
+format: "portal-html"
 ---
 
-727.01
-23
-avril
-2007
+23 avril 2007
 
-Règlement d'exécution
-de la loi sur l'utilisation du domaine public
+Règlement d'exécution de la loi sur l'utilisation du domaine public
+
+[^1]
+
+Etat au 1<sup>er</sup> août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'utilisation du domaine public, du 25 mars 19961);
-vu la loi sur les routes et voies publiques, du 21 août 18492);
-sur la proposition du conseiller d'Etat, chef du Département de la gestion du
-territoire,
+
+vu la loi sur l'utilisation du domaine public, du 25 mars 1996[^2];
+
+vu la loi sur les routes et voies publiques, du 21 août 1849[^3];
+
+sur la proposition du conseiller d'Etat, chef du Département de la gestion du territoire,
+
 arrête:
 
-Autorité
-compétente
+###### Article premier[^4] Autorité compétente
 
-Article premier 1Le Département de la gestion du territoire est l'autorité
-compétente pour se prononcer sur les demandes d'utilisation temporaire du
-domaine public cantonal.
-2
+<sup>1</sup> Le Département du développement territorial et de l'environnement est l'autorité compétente pour se prononcer sur les demandes d'utilisation temporaire du domaine public cantonal.
 
-Le service des ponts et chaussées est chargé de la perception des taxes
-d'utilisation temporaire du domaine public cantonal.
-Taxe d'utilisation
-temporaire du
-domaine public
-cantonal
+<sup>2</sup> Le service des ponts et chaussées est chargé de la perception des taxes d'utilisation temporaire du domaine public cantonal.
 
-Art. 2 Sous réserve de l'article 3 ci-après, l'utilisation temporaire du domaine
-public cantonal fait l'objet d'un émolument de 0,80 franc par mètre carré et par
-jour lorsqu'il y a occupation sans gêne manifeste pour les autres usagers du
-domaine public et de 1,50 francs par mètre carré et par jour dans les autres
-cas.
+###### Art. 2 Taxe d'utilisation temporaire du domaine public cantonal
 
-Permis de fouille
+Sous réserve de l'article 3 ci-après, l'utilisation temporaire du domaine public cantonal fait l'objet d'un émolument de 0,80 franc par mètre carré et par jour lorsqu'il y a occupation sans gêne manifeste pour les autres usagers du domaine public et de 1,50 francs par mètre carré et par jour dans les autres cas.
 
-Art. 3 Lors de l'octroi d'un permis de fouille sur le domaine public cantonal, le
-service des ponts et chaussées perçoit un émolument de décision et de
-contrôle, à la charge du requérant, fixé comme suit :
-– Taxe de base .......................................................................
+###### Art. 3 Permis de fouille
 
-Fr. 150.–
+Lors de l'octroi d'un permis de fouille sur le domaine public cantonal, le service des ponts et chaussées perçoit un émolument de décision et de contrôle, à la charge du requérant, fixé comme suit :
 
-– Fouille effectuée dans du revêtement superficiel
-(gravillonnage ou coulis bitumineux) ...................................
+| – Taxe de base ........................................................................ |  | Fr. | 150.– |
+|---|---|---|---|
+| – Fouille effectuée dans du revêtement superficiel (gravillonnage ou coulis bitumineux) .................................... | m<sup>2</sup> | Fr. | 10.– |
+| – Fouille effectuée dans un revêtement en béton, enrobé bitumineux ou tapis posé depuis deux ans ou plus ............. | m<sup>2</sup> | Fr. | 15.– |
+| – Fouille effectuée dans un tapis posé depuis moins de <br> deux ans ................................................................................ | m<sup>2</sup> | Fr. | 30.– |
 
-m2 Fr.
+###### Art. 4 Abrogation du droit antérieur
 
-10.–
+Le règlement d'exécution de la loi sur l'utilisation du domaine public, du 22 août 2001[^5], est abrogé.
 
-– Fouille effectuée dans un revêtement en béton, enrobé
-bitumineux ou tapis posé depuis deux ans ou plus .............
+###### Art. 5 Entrée en vigueur
 
-m2 Fr.
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> juillet 2007
 
-15.–
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-– Fouille effectuée dans un tapis posé depuis moins de
-deux ans ..............................................................................
-
-m2 Fr.
-
-30.–
-
-Abrogation du droit Art. 4
-antérieur
-
-Le règlement d'exécution de la loi sur l'utilisation du domaine public, du
-22 août 20013), est abrogé
-
-Entrée en vigueur
-
-Art. 5
-
-1
-
-Le présent règlement entre en vigueur le 1er juillet 2007
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-FO 2007 No 31
-1)
-RSN 727.0
-2)
-RSN 735.10
-3)
-FO 2001 N° 63
-
-1
+[^1]: FO 2007 No 31
+[^2]: RSN 727.0
+[^3]: RSN 735.10
+[^4]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1<sup>er</sup> août 2013.
+[^5]: FO 2001 N° 63
