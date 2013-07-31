@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.201"
 title: "Règlement concernant la protection des végétaux"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/58193/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226271/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11007"
 format: "pdf"
 ---
@@ -18,8 +18,7 @@ Règlement
 concernant la protection des végétaux
 
 Etat au
-er
-1 janvier 2011
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 20, 22 et 23 de la loi sur la promotion de l'agriculture, du 23 juin
@@ -33,70 +32,57 @@ Dispositions générales
 Autorité
 compétente
 
-Article premier2) L'office phytosanitaire du service de l'agriculture assume
-les tâches et prend les décisions que le droit fédéral réserve au service
+Article premier2) L'office phytosanitaire du service de l'agriculture assume les
+tâches et prend les décisions que le droit fédéral réserve au service
 phytosanitaire cantonal.
 
 Voies de droit
 
-Art. 2
-Les décisions de l'office phytosanitaire peuvent faire l'objet d'un
-recours au Département de l'économie, puis au Tribunal cantonal,
-conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 19794).
+Art. 23) 1Les décisions de l'office phytosanitaire peuvent faire l'objet d'un
+recours au Département du développement territorial et de l'environnement,
+puis au Tribunal cantonal, conformément à la loi sur la procédure et la
+juridiction administratives (LPJA), du 27 juin 19794).
 2
 Les arrêts rendus par le Tribunal cantonal en matière d'indemnités (art. 6 à 9)
 sont sans appel.
 
-3)
-
-1
-
 CHAPITRE 2
 Lutte contre les maladies et les ravageurs présentant un danger
 général pour les végétaux
-1
-
 Compétence
 
-Art. 3 Les mesures prescrites par le droit fédéral en vue de protéger les
+Art. 3 1Les mesures prescrites par le droit fédéral en vue de protéger les
 cultures contre les maladies et les ravageurs présentant un danger général
 sont du ressort de l'office phytosanitaire.
 2
 Les dispositions particulières de la loi sur la viticulture, du 30 juin 19765), et de
 son règlement d'exécution, du 8 janvier 19846), sont réservées.
 
-Mesures de
-détection
-
-Art. 4 1L'office phytosanitaire est habilité à prendre toutes les mesures utiles
-prescrites par le droit fédéral pour détecter une contamination ou une
-o
-
-FO 1997 N 98
-1)
-RSN 910.1
-2)
-Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
-3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
-er
-N° 51) avec effet au 1 janvier 2011
-4)
-RSN 152.130
-5)
-RSN 916.120
-6)
-RSN 916.120.0
+FO 1997 No 98
+1) RSN 910.1
+2) Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
+3) Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011. La
+désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
+4) RSN 152.130
+5) RSN 916.120
+6) RSN 916.120.0
 
 1
 
 916.201
-infection, notamment par des contrôles, des enquêtes, des prises
-d'échantillons et des mises sous séquestre.
+Mesures de
+détection
+
+Art. 4 1L'office phytosanitaire est habilité à prendre toutes les mesures utiles
+prescrites par le droit fédéral pour détecter une contamination ou une infection,
+notamment par des contrôles, des enquêtes, des prises d'échantillons et des
+mises sous séquestre.
 2
-Les plantes-hôtes ne peuvent être mises dans le commerce qu'après avoir
-été libérées par l'office phytosanitaire.
+Les plantes-hôtes ne peuvent être mises dans le commerce qu'après avoir été
+libérées par l'office phytosanitaire.
+
 Frais
 
 Art. 5 1Sous réserve de la participation de la Confédération, les frais des
@@ -112,14 +98,14 @@ dommages
 a) demande
 
 Art. 6 Les demandes d'indemnité prévues par le droit fédéral pour couvrir les
-dommages résultant des mesures de lutte contre les maladies et les
-ravageurs présentant un danger général pour les végétaux doivent être
-adressées à l'office phytosanitaire sitôt les dommages constatés, mais au plus
-tard un an après l'exécution de la mesure en cause.
+dommages résultant des mesures de lutte contre les maladies et les ravageurs
+présentant un danger général pour les végétaux doivent être adressées à
+l'office phytosanitaire sitôt les dommages constatés, mais au plus tard un an
+après l'exécution de la mesure en cause.
 
 b) instruction
 
-Art. 7 Dès qu'il est saisi de la demande, l'office phytosanitaire procède aux
+Art. 7 1Dès qu'il est saisi de la demande, l'office phytosanitaire procède aux
 investigations nécessaires.
 2
 Il requiert au besoin l'avis d'un expert.
@@ -132,8 +118,6 @@ fédérales.
 d) frais
 
 Art. 9 La procédure est gratuite.
-
-1
 
 CHAPITRE 3
 Lutte contre les taupes et les campagnols terrestres
@@ -149,16 +133,13 @@ qui en résultent ne prennent un caractère envahissant ou calamiteux.
 Information et
 surveillance
 
-Art. 11 L'office phytosanitaire informe les exploitants sur les moyens de lutte
+Art. 11 1L'office phytosanitaire informe les exploitants sur les moyens de lutte
 préventive contre le développement des populations de taupes et de
 campagnols terrestres.
-
-1
-
-2
-
 Il surveille l'évolution de ces populations et les moyens mis en œuvre pour les
 combattre.
+2
+
 Recours aux
 Art. 12
 moyens chimiques
@@ -168,22 +149,19 @@ effet limité pour prévenir les dommages aux herbages et que le
 développement des campagnols terrestres prend un caractère envahissant ou
 calamiteux, le recours aux moyens chimiques est autorisé.
 
+2
+
+916.201
 Régime de
 l'autorisation
 a) octroi
 
-2
-
 Art. 13 1L'office phytosanitaire délivre les autorisations pour la lutte contre les
 campagnols terrestres à l'aide d'appâts dans les prairies et les pâturages.
-
-916.201
 2
-
 Il procède préalablement à une estimation de la densité des campagnols.
-Cette densité ne doit pas excéder 150 campagnols par hectare.
-
 3
+Cette densité ne doit pas excéder 150 campagnols par hectare.
 
 b) conditions
 
@@ -199,29 +177,25 @@ respectées.
 
 Frais
 
-Art. 16 Les frais résultant de la lutte contre les taupes et les campagnols
+Art. 16 1Les frais résultant de la lutte contre les taupes et les campagnols
 terrestres sont à la charge des communes.
 2
 Celles-ci peuvent prévoir une participation des propriétaires intéressés jusqu'à
 50% des dépenses engagées.
 
-1
-
 CHAPITRE 4
 Dispositions finales
-Abrogation du
-droit antérieur
+Abrogation du droit Art. 17
+antérieur
 
-Art. 17 Sont abrogés:
+Sont abrogés:
+
 a) l'arrêté concernant les frais résultant de la lutte contre les taupes et les
 campagnols terrestres, du 7 septembre 19837);
 b) l'arrêté concernant la lutte contre le pou de San José, le feu bactérien et les
-viroses des arbres fruitiers présentant un danger général, du 11 août
-8)
-1982 ;
+viroses des arbres fruitiers présentant un danger général, du 11 août 19828);
 c) l'arrêté concernant la destruction des hannetons et des vers blancs, du 3
 avril 19519).
-
 Entrée en vigueur
 
 Art. 18 1Le présent règlement entre en vigueur le 1er janvier 1998.
