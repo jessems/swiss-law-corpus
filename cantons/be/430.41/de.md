@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.41"
 title: "Verordnung über den schulärztlichen Dienst"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/116056/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/116060/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21211"
 format: "pdf"
 ---
@@ -15,18 +15,14 @@ format: "pdf"
 Verordnung
 über den schulärztlichen Dienst (SDV)
 Der Regierungsrat des Kantons Bern,
-gestützt auf Artikel 16 des Kindergartengesetzes vom 23. November 1983 [BSG 432.11], Artikel 59 Absatz
-2 des Volksschulgesetzes vom 19. März 1992 (VSG) [BSG 432.210], Artikel 18 Absatz 2 des Gesetzes
-vom 12. September 1995 über die Maturitätsschulen (MaSG) [Aufgehoben durch Mittelschulgesetz vom 27.
-3. 2007, BSG 433.12], Artikel 12 Absatz 1 des Diplommittelschulgesetzes vom 17. Februar 1986
-[Aufgehoben durch Mittelschulgesetz vom 27. 3. 2007, BSG 433.12] , Artikel 59 Absatz 1 des Gesetzes vom 14.
-Juni 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerG) [BSG 435.11], Artikel 6
-und 19 des Bundesgesetzes vom 13. Juni 1928 betreffend Massnahmen gegen Tuberkulose
-(Epidemiengesetz) [SR 818.102], Artikel 11 des Bundesgesetzes vom 18. Dezember 1970 über die
-Bekämpfung übertragbarer Krankheiten des Menschen [SR 818.101], Artikel 6 und 47 der Verordnung vom
-22. Mai 1979 über den Vollzug der eidgenössischen Epidemien- und Tuberkulosegesetzgebung [BSG
-815.122]sowie Artikel 4 Absatz 1 des Gesundheitsgesetzes vom 2. Dezember 1984 (GesG) [BSG 811.01],
-[Ingress Fassung vom 9. 11. 2005]
+gestützt auf Artikel 59 Absatz 2 des Volksschulgesetzes vom 19. März 1992 (VSG) [BSG 432.210], Artikel
+69 des Mittelschulgesetzes vom 27. März 2007 (MiSG) [BSG 433.12], Artikel 59 Absatz 1 des Gesetzes
+vom 14. Juni 2005 über die Berufsbildung, die Weiterbildung und die Berufsberatung (BerG) [BSG 435.11],
+Artikel 11 und 38 Absatz 2 des Bundesgesetzes vom 18. Dezember 1970 über die Bekämpfung
+übertragbarer Krankheiten des Menschen (Epidemiengesetz) [SR 818.101], Artikel 6 und 19 des
+Bundesgesetzes vom 13. Juni 1928 betreffend Massnahmen gegen die Tuberkulose [SR 818.102] sowie
+Artikel 4a Absatz 1 des Gesundheitsgesetzes vom 2. Dezember 1984 (GesG) [BSG 811.01], [Fassung vom
+22. 5. 2013]
 
 auf Antrag der Gesundheits- und Fürsorgedirektion sowie der Erziehungsdirektion,
 beschliesst:
@@ -37,11 +33,11 @@ Anwendungsbereich
 
 a
 
-Kindergärten,
+... [Aufgehoben am 22. 5. 2013]
 
 b
 
-öffentliche und private Schulen und Institutionen der Volksschulstufe,
+öffentliche und private Volksschulen, [Fassung vom 22. 5. 2013]
 
 c
 
@@ -83,62 +79,49 @@ welche an einer Schule oder Institution im Sinne von Artikel 1 den ordentlichen 
 2 Dieser Verordnung nicht unterstellt sind diejenigen, welche Fort-, Weiterbildungs- und Abendkurse
 
 besuchen.
-Art. 3
+Art. 3 [Fassung vom 22. 5. 2013]
 Schulbehörde
-1 Als Schulbehörde gilt:
+1 Als Schulbehörde gilt
 
 a
 
-für Kindergärten die Kindergartenkommission,
+für öffentliche und private Volksschulen das von der Gemeinde als zuständig bezeichnete Organ,
 
 b
 
-für öffentliche und private Schulen und Institutionen der Volksschulstufe die Schulkommission,
-[Fassung vom 9. 11. 2005]
+für kantonale Maturitätsschulen, kantonale Fachmittelschulen mit Fachmaturität und dem BerG
+unterstellte Berufsfachschulen die Schulleitung,
 
 c
 
-für kantonale Maturitätsschulen, kantonale Fachmittelschulen mit Fachmaturität und dem BerG
-unterstellte Berufsfachschulen die Schulleitung, [Fassung vom 9. 11. 2005]
-
-d
-
 für übrige Schulen oder Institutionen im Sinne von Artikel 1 das zuständige leitende Organ.
-[Fassung vom 9. 11. 2005]
 
-2 Die Gemeinden und Gemeindeverbände können nach Anhören der Schulkommission in ihren
-
-Reglementen die nach dieser Verordnung der Schulkommission obliegenden Aufgaben einem anderen
-Gemeindeorgan übertragen, welches dann als Schulbehörde gilt.
 II. Einrichtung und Aufgaben des schulärztlichen Dienstes
 1. Allgemeines
-Art. 4
-Träger und zuständiges Organ
-1 Die Schulbehörde organisiert und überwacht den schulärztlichen Dienst für jede Schule oder Institution
-
+Art. 4 [Fassung vom 22. 5. 2013]
+Aufgaben der Schulbehörde
+Die Schulbehörde organisiert und überwacht den schulärztlichen Dienst für jede Schule oder Institution
 gemäss dieser Verordnung.
-2 Die in Artikel 1 erwähnten Schulen und Institutionen können sich vertraglich gegen angemessene
-
-Kostenbeteiligung dem schulärztlichen Dienst einer Gemeinde anschliessen.
-Art. 5
-Aufgaben
+Art. 5 [Fassung vom 22. 5. 2013]
+Aufgaben des schulärztlichen Dienstes
 1 Der schulärztliche Dienst überwacht die gesundheitlichen Verhältnisse in den Schulen und Institutionen,
 
-insbesondere den Gesundheitszustand der Schülerinnen und Schüler, der Lehrkräfte und des
-Verwaltungs-, Pflege- und Dienstpersonals.
+insbesondere den Gesundheitszustand der Schülerinnen und Schüler.
 2 Ihm obliegen ferner folgende Aufgaben:
 
 a
 
 Er veranlasst die vorgeschriebenen oder durch die Umstände gebotenen Vorbeugungs- und
-Bekämpfungsmassnahmen gegen übertragbare und andere Krankheiten, Unfälle sowie
-Gesundheitsschäden, insbesondere auch arbeitsbedingte Schäden;
+Bekämpfungsmassnahmen gegen
+1. übertragbare Krankheiten, unter Einschluss von Impfaktionen,
+2. andere Krankheiten,
+3. Unfälle und Gesundheitsschäden, insbesondere arbeitsbedingte Schäden;
 
 b
 
-er berät die Schülerinnen und Schüler, die Eltern, die Kindergärtnerinnen und Kindergärtner, die
-Lehrkräfte, die Schulleitung, die Schulbehörde und die Lehrbetriebe in Fragen der
-Gesundheitserziehung, der Sozial- und Präventivmedizin sowie der Arbeitsmedizin;
+er berät die Schülerinnen und Schüler, die Eltern, die Lehrkräfte der Volksschule, die
+Schulleitung, die Schulbehörde und die Lehrbetriebe in Fragen der Gesundheitserziehung, der
+Sozial- und Präventivmedizin sowie der Arbeitsmedizin;
 
 c
 
@@ -159,7 +142,8 @@ Kindsmisshandlung ist die Zustimmung nicht erforderlich; [Fassung vom 29. 5. 199
 
 f
 
-er kann an Veranstaltungen zu Gesundheitsfragen mitwirken;
+er kann an Veranstaltungen zu Gesundheitsfragen und in Projekten der Volksschule zur
+Förderung der Gesundheit mitwirken;
 
 g
 
@@ -172,12 +156,9 @@ er setzt sich dafür ein, dass Schulanlagen, Heime, Kindergärten und Lehrbetrie
 Anforderungen der (Arbeits-)Hygiene entsprechen und ihre Benützerinnen und Benützer keinen
 schädlichen Umwelteinflüssen ausgesetzt werden.
 
-3 Bei der Planung von Schulanlagen, Heimen und Kindergärten ist der schulärztliche Dienst anzuhören.
-
 Art. 6
 Zusammenarbeit mit anderen Einrichtungen
 Die Gemeinden und die Schulbehörden sorgen für die erforderliche Zusammenarbeit zwischen dem
-
 schulärztlichen Dienst und den übrigen Einrichtungen des Gesundheits- und Erziehungswesens.
 2. Untersuchungen
 Art. 7
@@ -189,13 +170,14 @@ Obligatorische Untersuchung
 vom 23. 10. 2002] zu unterziehen.
 2 Ausgenommen sind Schülerinnen und Schüler, die vorgängig eine ärztliche Bestätigung über die
 
-entsprechende, auf ihre Kosten durchgeführte Untersuchung vorlegen. [Fassung vom 23. 10. 2002]
-3 Mit Ausnahme der Kindergärten wird bei einer Ausbildungsdauer von einem Jahr oder weniger keine
+entsprechende, auf ihre Kosten durchgeführte Untersuchung vorlegen. [ Fassung vom 23. 10. 2002]
+3 Bei einer Ausbildungsdauer von einem Jahr oder weniger wird keine Untersuchung durchgeführt.
 
-Untersuchung durchgeführt.
-4 Das Lehrpersonal meldet neueintretende Schülerinnen und Schüler dem schulärztlichen Dienst. Dieser
+[Fassung vom 22. 5. 2013]
+4 Die Schulbehörde [Fassung vom 22. 5. 2013] meldet neueintretende Schülerinnen und Schüler dem
 
-holt die fehlende Untersuchung nach, wenn keine Bestätigung gemäss Absatz 2 vorgelegt wird.
+schulärztlichen Dienst. Dieser holt die fehlende Untersuchung nach, wenn keine Bestätigung gemäss
+Absatz 2 vorgelegt wird.
 Art. 9
 Freiwillige Untersuchung, Beratung
 Auf Wunsch der Schülerin oder des Schülers, der gesetzlichen Vertreterin oder des gesetzlichen
@@ -203,9 +185,10 @@ Vertreters kann der schulärztliche Dienst anlässlich der obligatorischen Unter
 Untersuchungen durchführen sowie beraten.
 Art. 10
 Erste Untersuchung
-1 Die Kinder werden im Kindergartenjahr vor Schuleintritt oder im Laufe des ersten Schulquartals, wenn
+1 Die Kinder werden im ersten Semester des zweiten Kindergartenjahres erstmals untersucht; Kinder, die
 
-sie keinen Kindergarten besucht haben, untersucht.
+das zweite Kindergartenjahr nicht besuchen, werden im ersten Semester des ersten Primarschuljahres
+untersucht. [Fassung vom 22. 5. 2013]
 2 Die Untersuchung umfasst namentlich
 
 a
@@ -223,11 +206,16 @@ Untersuchung der Augen und des Gehörs (mit Audiometrie),
 
 d
 
-Beurteilung der Schulbereitschaft in Zusammenarbeit mit Eltern, Lehr- und Fachkräften.
+Erfassung schulrelevanter Beeinträchtigungen, insbesondere hinsichtlich Motorik, Sprache und
+Entwicklung, [Fassung vom 22. 5. 2013]
+
+e
+
+Messung der Grösse und des Gewichts. [Eingefügt am 22. 5. 2013]
 
 Art. 11
 Zweite Untersuchung
-1 Die zweite Untersuchung findet im vierten Schuljahr statt.
+1 Die zweite Untersuchung findet im vierten Schuljahr der Primarstufe statt. [Fassung vom 22. 5. 2013]
 2 Sie umfasst namentlich
 
 a
@@ -245,17 +233,24 @@ Untersuchung der Augen und des Gehörs (mit Audiometrie),
 
 d
 
-Untersuchung der Wirbelsäule im Hinblick auf Rückenanomalien, insbesondere idiopathische
-Skoliose.
+Untersuchung des Bewegungsapparats, insbesondere hinsichtlich Skoliose, Beckentiefstand und
+Haltung, [Fassung vom 22. 5. 2013]
+
+e
+
+Messung der Grösse und des Gewichts. [Eingefügt am 22. 5. 2013]
 
 Art. 12
 Dritte Untersuchung
-1 Die dritte Untersuchung findet im achten Schuljahr statt.
+1 Die dritte Untersuchung findet im zweiten Semester des zweiten Schuljahres der Sekundarstufe I statt.
+
+[Fassung vom 22. 5. 2013]
 2 Sie umfasst namentlich
 
 a
 
-Erhebung einer Anamnese anhand eines von den Jugendlichen ausgefüllten Fragebogens,
+Gespräch mit der oder dem Jugendlichen über Gesundheitsfragen und -verhalten anhand eines
+von den Jugendlichen ausgefüllten Fragebogens, [Fassung vom 22. 5. 2013]
 
 b
 
@@ -270,6 +265,10 @@ Untersuchung der Augen und des Gehörs (mit Audiometrie),
 d
 
 Messung des Blutdrucks im Hinblick auf hohen Blutdruck.
+
+e
+
+Messung der Grösse und des Gewichts. [Eingefügt am 22. 5. 2013]
 
 Art. 13
 Freiwillige Untersuchung [Fassung vom 25. 10. 2000]
@@ -305,16 +304,11 @@ Füsse, das Nervensystem und die Haut umfassen.
 4 ... [Aufgehoben am 23. 10. 2002]
 
 Art. 14
-Weitere Untersuchungen
-1 Untersuchungen auf Tuberkulose erfolgen gemäss Weisungen der Gesundheits- und Fürsorgedirektion.
-2 Die Gesundheits- und Fürsorgedirektion kann gezielte arbeitsmedizinische Untersuchungen der
-
-Lehrtöchter und Lehrlinge anordnen, bei denen begründeter Verdacht gesundheitsgefährdender Tätigkeit
-besteht.
+... [Aufgehoben am 22. 5. 2013]
 Art. 15
 Mitwirkung der Schulorgane und Lehrbetriebe
 1 Die Untersuchungen gemäss Artikel 8 bis 14 können während der Schul- oder Arbeitszeit stattfinden.
-2 Die Schul- und Heimleitung, die Kindergärtnerinnen und Kindergärtner, die Lehrkräfte und die
+2 Die Schul- und Heimleitung, die Lehrkräfte der Volksschule [Fassung vom 22. 5. 2013] und die
 
 Lehrbetriebe sind verpflichtet, den schulärztlichen Dienst bei der Vorbereitung und Durchführung der
 Untersuchungen zu unterstützen und den Schülerinnen und Schülern die erforderliche Zeit freizugeben.
@@ -335,10 +329,10 @@ durch den schulärztlichen Dienst empfohlen.
 3 Die Lehrkräfte und die Lehrbetriebe sollen auf Verlangen der betroffenen Person, ihrer gesetzlichen
 
 Vertreterin oder ihres gesetzlichen Vertreters und des schulärztlichen Dienstes die Durchführung der
-
 Behandlung unterstützen.
 Art. 17
 Allgemeine Schutzmassnahmen
+
 1 Erweisen sich Massnahmen zum Schutz der Schülerinnen und Schüler und weiterer an der Schule
 
 tätiger Personen als notwendig, teilt die Schulärztin oder der Schularzt dies der Schulbehörde mit, unter
@@ -363,14 +357,13 @@ behandelnden Arztes nicht durchsetzen, ist das Kantonsarztamt zu benachrichtigen
 III. Organisation
 Art. 19
 Schulärztin, Schularzt
-1. Ernennung und Amtsdauer
-1 Die Schulbehörde ernennt eine oder mehrere Schulärztinnen bzw. einen oder mehrere Schulärzte im
+1. Beauftragung oder Anstellung durch die Schulbehörde [Fassung vom 22. 5. 2013]
+1 Die Schulbehörde bestimmt eine bzw. einen oder mehrere Schulärztinnen und Schulärzte, die im Besitz
 
-Haupt- oder Nebenamt, die im Besitz einer Berufsausübungsbewilligung für den Kanton Bern sind.
+einer Berufsausübungsbewilligung für den Kanton Bern sind. [Fassung vom 22. 5. 2013]
 2 Sie meldet die Namen der Schulärztinnen und Schulärzte der Gesundheits- und Fürsorgedirektion.
-3 Wenn das Gemeindereglement oder der Arbeitsvertrag nichts anderes bestimmt, entspricht die
+3 ... [Aufgehoben am 22. 5. 2013]
 
-Amtsdauer der Schulärztinnen und Schulärzte jener der Schulbehörden.
 Art. 20
 2. Stellung
 1 Die Schulärztinnen und Schulärzte sind von der Schulbehörde beizuziehen und anzuhören, sobald
@@ -394,11 +387,11 @@ teilzunehmen.
 
 teilzunehmen. [Fassung vom 29. 10. 1997]
 Art. 23
-
 Institutionen
 Die Gesundheits- und Fürsorgedirektion kann öffentliche oder private Institutionen mit Aufgaben zur
 Bekämpfung übertragbarer Krankheiten betrauen.
 Art. 24
+
 Berufsgeheimnis
 1 Die im schulärztlichen Dienst tätigen Personen haben das Berufsgeheimnis auch gegenüber der
 
@@ -454,14 +447,13 @@ vom 9. 11. 2005] die Oberaufsicht über den schulärztlichen Dienst.
 
 Art. 29
 Kommission
-1 Der Regierungsrat bestellt als beratendes Organ eine der Gesundheits- und Fürsorgedirektion
+1 Die Gesundheits- und Fürsorgedirektion bestellt in Absprache mit der Erziehungsdirektion eine ihr
 
-unterstellte kantonale Kommission für den schulärztlichen Dienst von fünf bis sieben Mitgliedern, in der die
-Erziehungsdirektion vertreten sein muss.
+unterstellte kantonale Kommission für den schulärztlichen Dienst als beratendes Organ, die fünf bis sieben
+Mitglieder umfasst und in der die Erziehungsdirektion vertreten sein muss. [Fassung vom 22. 5. 2013]
 2 Die Kommission begutachtet Fragen des schulärztlichen Dienstes, die ihr von den Aufsichtsorganen
 
 (Artikel 28) unterbreitet werden.
-
 3 Sie kann von sich aus der zuständigen Direktion Massnahmen vorschlagen.
 
 IV. Rechtspflege
@@ -511,10 +503,10 @@ Der Präsident:Annoni
 Der Staatsschreiber:Nuspliger
 Anhang 1 [Eingefügt am 28. 5. 2003]
 zu Artikel 31
-
 Nebenamtlichen Schulärztinnen und Schulärzten werden für ihre Verrichtungen gemäss folgenden
 Taxpunkten (TP) entschädigt:
 Taxpunkte
+
 1.
 
 2.
@@ -698,3 +690,5 @@ BAG 05–21, in Kraft am 1. 11. 2004
 1. 2006
 24.10.2012 V
 über den Kindes- und Erwachsenenschutz , BAG 12–97 (Art. 15), in Kraft am 1. 1. 2013
+22.5.2013 V
+BAG 13–51, in Kraft am 1. 8. 2013
