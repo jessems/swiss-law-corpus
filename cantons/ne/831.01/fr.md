@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.01"
 title: "Règlement d'exécution de la loi sur l'action sociale"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/57118/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57120/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10816"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement d'exécution
 de la loi sur l'action sociale
 
 Etat au
-28 mai 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la compétence en matière d'assistance des personnes
@@ -31,9 +32,8 @@ Organisation
 Section 1: Autorités cantonales
 Département
 
-Article premier3) Le Département de l'économie (ci-après: le département)
-est chargé de l'application de la loi sur l'action sociale (LASoc), du 25 juin
-1996, et de ses dispositions d'exécution.
+Article premier3) Le Département de l'économie et de l'action sociale (ciaprès: le département) est chargé de l'application de la loi sur l'action sociale
+(LASoc), du 25 juin 1996, et de ses dispositions d'exécution.
 
 Service
 
@@ -57,13 +57,6 @@ Il accomplit les autres tâches que lui confient la loi et le présent règlemen
 notamment en matière de remboursement des prestations d'aide matérielle
 (art. 48, lettre a, LASoc) et de contrat d'insertion.
 
-Section 2: Services sociaux
-Regroupement de
-communes
-
-Art. 2a5) 1Les communes qui se regroupent précisent leurs règles de
-fonctionnement et définissent les compétences respectives du service social et
-de la commission sociale ou du comité s'il y a un syndicat.
 o
 
 FO 1996 N 91
@@ -72,18 +65,26 @@ RS 851.1
 2)
 RSN 831.0
 3)
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006 et
-A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat
+er
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006. La
+désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 4)
 er
 Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-5)
-er
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
 
 1
 
 831.01
+Section 2: Services sociaux
+Regroupement de
+communes
+
+Art. 2a5) 1Les communes qui se regroupent précisent leurs règles de
+fonctionnement et définissent les compétences respectives du service social et
+de la commission sociale ou du comité s'il y a un syndicat.
 2
 
 Celles qui se regroupent par le biais de syndicats intercommunaux
@@ -131,12 +132,13 @@ financière, de l'octroi d'une aide limitée et soumettent leur décision à l'a
 d'aide sociale pour ratification.
 
 Section 3 : Coordination de l'action sociale
-Coordination inter- Art. 4 La coordination interdépartementale est assurée par le service en
-départementale
-collaboration avec un groupe de travail composé de représentants des
+Coordination interdépartementale
 
+Art. 4 La coordination interdépartementale est assurée par le service en
+collaboration avec un groupe de travail composé de représentants des
 services de l'administration cantonale concernés par la politique sociale de
 l'Etat.
+
 Groupe de travail
 a) organisation
 
@@ -146,6 +148,22 @@ chaque période administrative.
 
 Il est présidé par le chef du service et son secrétariat est assuré par le
 service.
+
+5)
+6)
+7)
+
+2
+
+er
+
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+er
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+er
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+
+831.01
 b) attributions
 
 Art. 6
@@ -158,17 +176,6 @@ a) d'évaluer les effets des mesures sociales propres à chaque secteur sur la
 politique sociale de l'Etat;
 b) de proposer les adaptations nécessaires pour atteindre les buts de la
 coordination interdépartementale définis à l'article 17 LASoc.
-6)
-7)
-
-2
-
-er
-
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006
-
-831.01
 2
 
 Il est consulté sur les projets de lois, de règlements et des principaux arrêtés
@@ -224,6 +231,15 @@ promesses ou octroi de prestations.
 Sont réservées les dispositions relatives au séjour et à l'établissement des
 étrangers.
 
+8)
+
+er
+
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+
+3
+
+831.01
 CHAPITRE 3
 Contrat d'insertion
 Section 1: Projet et contrat9)
@@ -236,17 +252,6 @@ contrat au bénéficiaire, lorsqu'un projet d'insertion correspond à ses besoin
 
 Le bénéficiaire de l'aide sociale peut demander sa participation à un
 programme d'insertion, le cas échéant proposer lui-même un projet.
-8)
-9)
-
-er
-
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006
-
-3
-
-831.01
 Définition du projet Art. 11
 
 1
@@ -315,6 +320,22 @@ moins tous les trois mois.
 S'il apparaît que le contrat ou certaines de ses clauses ne sont pas ou plus
 adaptés aux circonstances, les parties peuvent, d'un commun accord,
 procéder à leur révision.
+
+9)
+
+er
+
+Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+er
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+11)
+er
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+10)
+
+4
+
+831.01
 Devoir
 d'information
 
@@ -330,21 +351,7 @@ En cas de contestation sur le principe, le contenu ou la résiliation du contrat
 d'insertion, l'autorité d'aide sociale informe l'intéressé qu'il peut s'adresser au
 service.
 
-10)
-
-er
-
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-12)
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006
-11)
-
-4
-
-831.01
-Section 2: Financement et collaboration 13)
+Section 2: Financement et collaboration13)
 Financement des
 programmes
 
@@ -394,6 +401,37 @@ non neuchâteloise.
 
 Dans les autres cas, le décompte doit être présenté dans les soixante jours
 qui suivent la fin de chaque semestre.
+
+12)
+
+er
+
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+er
+Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+14)
+er
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+15)
+er
+Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+16)
+er
+Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+17)
+er
+Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+18)
+er
+Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+19)
+er
+Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+13)
+
+5
+
+831.01
 Frais de personnel Art. 24a20)
 
 1
@@ -404,33 +442,6 @@ décompte provisoire des frais de personnel engagés pour l'année en cours.
 
 Elle adresse au service au cours du premier trimestre de l'année suivante le
 décompte définitif.
-
-13)
-
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006
-er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-15)
-er
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-16)
-er
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-17)
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006
-18)
-er
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-19)
-er
-Abrogé par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-20)
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 er janvier 2006
-14)
-
-5
-
-831.01
 Dotation en
 personnel
 
@@ -480,11 +491,9 @@ la répartition de ces charges (art. 64ss LASoc).
 Le décompte global comprend également le montant de l'ajustement calculé
 sur la base du décompte définitif adressé par l'autorité d'aide sociale (art. 24a,
 al. 2).
-Cession des droits Art. 26
+Cession des droits
 
-1
-
-Lorsqu'une aide matérielle est accordée à titre d'avance sur des
+Art. 26 1Lorsqu'une aide matérielle est accordée à titre d'avance sur des
 prestations d'assurances sociales, l'autorité d'aide sociale introduit une
 demande de versement de rente en sa faveur.
 2
@@ -492,6 +501,28 @@ demande de versement de rente en sa faveur.
 Lorsque l'aide est accordée par suite d'un événement engageant la
 responsabilité d'un tiers, le bénéficiaire cède ses droits à l'autorité d'aide
 sociale, à concurrence des prestations reçues.
+
+20)
+
+er
+
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+er
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+22)
+er
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+23)
+er
+Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+24)
+er
+Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
+21)
+
+6
+
+831.01
 Intérêt
 
 Art. 27 Lorsque l'aide matérielle a été obtenue indûment, l'intérêt de la dette
@@ -502,22 +533,6 @@ insaisissabilité
 
 Art. 28 Les prestations d'aide matérielle sont incessibles et insaisissables.
 
-21)
-
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1er janvier 2006
-er
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-23)
-er
-Teneur selon A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-24)
-er
-Introduit par A du 22 mars 2006 (FO 2006 N° 23) avec effet rétroactif au 1 janvier 2006
-22)
-
-6
-
-831.01
 CHAPITRE 5
 Conflits entre communes (art. 72 LASoc)
 Procédure
@@ -547,7 +562,7 @@ Art. 31
 
 1
 
-Le présent règlement entre en vigueur le 1 er janvier 1997.
+Le présent règlement entre en vigueur le 1er janvier 1997.
 
 2
 
