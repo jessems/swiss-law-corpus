@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "637.501"
 title: "Arrêté d'exécution des prescriptions fédérales sur la taxe d'exemption de l'obligation de servir"
 lang: "fr"
-version: "2013-06-10"
-source: "https://www.lexfind.ch/tolv/60527/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60528/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11453"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Arrêté
 d'exécution des prescriptions fédérales sur la taxe
 d'exemption de l'obligation de servir (TEO)
 
+Etat au
+er
+1 août 2013
+
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la taxe d'exemption de l'obligation de servir (LTEO), du 12
 juin 19591);
@@ -29,9 +33,9 @@ sur la proposition du conseiller d'Etat, chef du Département de la justice, de 
 sécurité, et des finances;
 arrête :
 
-Article premier Toutes les opérations relatives à la taxe d'exemption de
+Article premier4) Toutes les opérations relatives à la taxe d'exemption de
 l'obligation de servir sont effectuées sous la direction et la surveillance du chef
-ou de la cheffe du Département de la justice, de la sécurité et des finances.
+ou de la cheffe du Département de la justice, de la sécurité et de la culture (ciaprès: le département).
 Art. 2 1Le service de la sécurité civile et militaire est désigné comme
 administration cantonale de la taxe d'exemption de l'obligation de servir.
 2Ses tâches et ses compétences sont fixées par la législation fédérale et par le
@@ -47,10 +51,6 @@ Art. 5 1Le service des contributions tient ses dossiers fiscaux cantonaux et
 fédéraux à la disposition des autorités de la taxe d'exemption de l'obligation de
 servir.
 2Il leur communique d'office:
-
-a) toutes les informations nécessaires à la taxation y compris toutes les
-modifications d'une taxation.
-
 o
 
 FO 2013 N 24
@@ -60,10 +60,17 @@ RS 661
 RS 661.1
 3)
 RSN 637.50
+4)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2103 N° 31) avec effet au 1 août 2013
 
 1
 
 637.501
+a) toutes les informations nécessaires à la taxation y compris toutes les
+modifications d'une taxation;
 b) toute imposition d'une prestation en capital traitée de manière séparée (art.
 10 OTEO).
 3Il leur
@@ -84,7 +91,7 @@ interjetés en vertu de la législation fédérale en matière de taxe d'exempti
 l'obligation de servir.
 Art. 9 La procédure de recours pour les décisions sur réclamation est
 déterminée par la législation fédérale et subsidiairement, par la loi cantonale
-sur la procédure et la juridiction administratives (LPJA), du 27 juin 19794) (art.
+sur la procédure et la juridiction administratives (LPJA), du 27 juin 19795) (art.
 31 LTEO).
 Art. 10 L'administration cantonale de la taxe d'exemption de l'obligation de
 servir est chargée des opérations de recouvrement de la taxe.
@@ -105,18 +112,16 @@ contributions.
 La décision sur les demandes de remise de l'administration cantonale de la
 taxe d'exemption de l'obligation de servir peut faire l'objet d'un recours au
 département, puis à la Cour de droit public du Tribunal cantonal,
-conformément à la loi sur l'organisation du Conseil d'État et de l'administration
-cantonale (LCE), du 22 mars 19835) et à la loi sur la procédure et la juridiction
-administratives (LPJA), du 27 juin 1979.
-4)
+conformément à la loi sur l'organisation du Conseil d'Etat et de l'administration
 5)
 
 2
 
 RSN 152.130
-RSN 152.100
 
 637.501
+cantonale (LCE), du 22 mars 19836) et à la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 1979.
 3
 
 Seule une décision de taxation définitive d'un montant supérieur à 100 francs
@@ -154,14 +159,26 @@ d'investigation attribués aux autorités de taxation.
 
 jugé par un tribunal, l'administration cantonale de la taxe d'exemption de
 l'obligation de servir transmet le dossier au tribunal de police compétent en
-vertu des dispositions de la loi d'organisation judiciaire (OJN)6) et avertit le
+vertu des dispositions de la loi d'organisation judiciaire (OJN)7) et avertit le
 ministère public dont sauf décision contraire de ce dernier, elle prend part aux
 débats. Le prononcé administratif tient lieu d'acte d'accusation au sens de
-l'article 324 de procédure pénale suisse (CPP), du 5 octobre 2007.
+l'article 324 de procédure pénale suisse (CPP), du 5 octobre 20078).
 Art. 16 1Sous réserve des dispositions de l'article 55, alinéa 2, OTEO,
 l'administration cantonale de la taxe d'exemption de l'obligation de servir peut
 ouvrir simultanément une procédure en rappel de taxe et une procédure
 pénale.
+
+6)
+7)
+8)
+
+RSN 152.100
+RSN 161.1
+RS 312.0
+
+3
+
+637.501
 2Cette
 
 administration soumet à l'approbation du chef ou de la cheffe du
@@ -171,13 +188,6 @@ qu'elle prend en vertu des articles 15 et 16.
 4Cette administration peut également prononcer une amende maximum de 200
 
 francs si, intentionnellement ou par négligence, l'assujetti ne se conforme pas,
-6)
-
-RSN 161.1
-
-3
-
-637.501
 malgré sommation, à une disposition de la LTEO ou OTEO ou encore à une
 décision qui lui a été notifiée sur la base des dispositions légales (art. 43 LTEO
 et 56 OTEO).
@@ -186,7 +196,7 @@ servir procède au règlement des comptes entre la Confédération et le canton
 (art. 45 LTEO).
 Art. 18 Les motifs et la procédure de récusation sont déterminés par la LPJA.
 Art. 19 L'arrêté d'exécution des prescriptions fédérales sur
-d'exemption de l'obligation de servir, du 23 avril 20037), est abrogé.
+d'exemption de l'obligation de servir, du 23 avril 20039), est abrogé.
 Art. 20
 
 neuchâteloise.
@@ -199,7 +209,7 @@ taxe
 
 2Il sera publié
 
-7)
+9)
 
 la
 
