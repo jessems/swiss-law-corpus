@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "400.10"
 title: "Règlement général sur l'accueil des enfants"
 lang: "fr"
-version: "2013-06-17"
-source: "https://www.lexfind.ch/tolv/53682/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53684/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10098"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 général sur l'accueil des enfants (REGAE)
 
 Etat au
-17 juin 2013
+er
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’article 316 du code civil suisse (CC), du 10 décembre 19071);
@@ -45,9 +46,9 @@ Autorités
 compétentes:
 1. Département
 
-Art. 26) Le Département de la justice, de la sécurité et des finances exerce la
-surveillance générale en matière de protection d'enfants pris en charge hors du
-milieu familial.
+Art. 26) Le Département de l'éducation et de la famille exerce la surveillance
+générale en matière de protection d'enfants pris en charge hors du milieu
+familial.
 
 2. Service
 
@@ -55,10 +56,6 @@ Art. 3 1Le service de protection de l'adulte et de la jeunesse (ci-après: le
 service) est l'organe d'exécution du département.
 2Il est aussi autorité compétente au sens de l'OPEE.
 3Il soutient et conseille les structures d'accueil extrafamilial.
-
-Définitions
-
-Art. 4 On entend par:
 
 o
 
@@ -75,11 +72,18 @@ RSN 152.150
 RSN 400.1
 6)
 Teneur selon A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat et A
-provisoire du 17 juin 2013 (FO 2013 N° 25) avec effet immédiat
+provisoire du 17 juin 2013 (FO 2013 N° 25) avec effet immédiat. La désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+er
+31), avec effet au 1 août 2013.
 
 1
 
 400.10
+Définitions
+
+Art. 4 On entend par:
 a) parents nourriciers: personnes qui offrent des places d'accueil avec
 hébergement chez elles, contre rémunération ou non;
 b) parents d'accueil de jour: personnes qui offrent des places d'accueil de jour
@@ -129,7 +133,6 @@ chrétiennes de jeunes gens, organisations de vacances et de camps,
 mouvements de jeunesse des églises reconnues, clubs sportifs et culturels,
 groupements musicaux, ainsi que celles qui sont réservées exclusivement
 aux membres d’une association.
-
 7)
 8)
 
