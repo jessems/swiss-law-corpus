@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.283"
 title: "Règlement de la filière ES de technicien et de technicienne en analyses biomédicales"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/55943/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55945/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10534"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ mars
 Règlement
 de la filière ES de technicien et de technicienne en
 analyses biomédicales
+
+Etat au
+er
+1 août 2013
 
 Le Département de l'éducation, de la culture et des sports de la République et
 Canton de Neuchâtel,
@@ -124,7 +128,6 @@ En cas d'absence prolongée dont la durée a une incidence sur les études
 et/ou les stages, la direction de la filière décide s'il y a lieu de compenser
 totalement ou partiellement. L'avis du médecin de l'école peut en outre être
 requis.
-
 Stages et
 vacances
 
@@ -134,7 +137,6 @@ précise l'organisation de l'année (vacances scolaires et congés).
 
 En fonction des contraintes liées aux exigences légales, des périodes de
 cours ou de stages peuvent être fixées durant les vacances scolaires.
-
 Arrêt des études
 
 Art. 10 1Un étudiant ou une étudiante qui renonce à poursuivre ses études
@@ -143,7 +145,6 @@ doit en aviser la direction au préalable et par écrit.
 
 Une absence de plus de quinze jours sans explication est assimilée à une
 décision d'arrêt.
-
 Instructions
 complémentaires
 
@@ -164,7 +165,6 @@ de la profession.
 
 Demeurent réservés les cas de maladie ou d'accident grave attestés par un
 certificat médical.
-
 Règlement général Art. 13
 du CPLN
 Littoral
@@ -189,7 +189,6 @@ Le cursus de formation comprend 5400 heures.
 Conformément à la législation, les titulaires d'un CFC de laborantin ou de
 laborantine (orientation biologie) peuvent prétendre à une formation réduite
 d'une durée totale de 3600 heures.
-
 3
 
 La durée totale de la formation ne peut excéder cinq ans.
@@ -209,7 +208,6 @@ professionnelle en entreprise et d'enseignement à l'école.
 
 Le passage d'une phase à l'autre est conditionné par un examen
 promotionnel.
-
 Mode de formation Art. 16
 
 1
@@ -217,12 +215,10 @@ Mode de formation Art. 16
 L'enseignement est organisé en modules. Chaque module est décrit
 par un référentiel précisant ses objectifs, son contenu et son mode
 d'évaluation.
-
 2
 
 La proportion des composantes scolaires, de pratique professionnelle et de
 "Training et Transfert" est fixée par le plan d'études cadre (PEC).
-
 Plan de formation
 
 Art. 17 1La dotation horaire des différents modules ainsi que leur articulation
@@ -231,7 +227,6 @@ durant la formation sont décrites dans le plan de formation de la filière.
 
 Le plan de formation précise également le rôle de chaque module dans la
 procédure de qualification (promotionnel, pré-requis ou final).
-
 Stages
 
 Art. 18 1Les stages de pratique professionnelle font partie intégrante du
@@ -245,7 +240,6 @@ Chaque stage est considéré comme un module indépendant.
 
 Les rapports entre l'école et les établissements d'accueil des stagiaires sont
 fixés par une convention qui précise les responsabilités des partenaires.
-
 4
 
 Le lieu et l'ordre des stages pour chaque étudiant ou chaque étudiante sont
@@ -366,7 +360,6 @@ deux examinateurs.
 Les qualifications peuvent être vérifiées au moyen d'épreuves théoriques
 et/ou pratiques, sous forme écrite et/ou orale. Dans certaines conditions, elles
 peuvent également être validées par un rapport.
-
 5
 
 L'absence à une session d'examen équivaut à un échec. Demeurent réservés
@@ -392,7 +385,6 @@ aux directives établies par la direction de la filière.
 
 Le travail de diplôme est réussi si la note obtenue est supérieure ou égale à
 4.0.
-
 3
 
 Un travail insuffisant doit être complété ou refait dans un délai d'une année.
@@ -415,7 +407,6 @@ L'entretien est réussi si la note obtenue est supérieure ou égale à 4.0.
 
 En cas d'échec, les étudiants sont convoqués pour un nouvel entretien dans
 un délai d'une année.
-
 4
 
 Un deuxième échec entraîne l'exclusion de la formation.
@@ -508,26 +499,32 @@ TITRE IX
 Dispositions finales
 Voies de recours
 
-Art. 39 1Les décisions prises en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
-des sports, puis auprès du Tribunal administratif.
+Art. 395) 1Les décisions prises en application du présent règlement peuvent
+faire l'objet d'un recours auprès du Département de l'éducation et de la famille,
+puis auprès du Tribunal administratif.
 2
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
 conclusions et les moyens de preuve éventuels.
 
+5)
+
 6
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 414.283
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19795), s'applique pour le surplus.
-
+19796), s'applique pour le surplus.
 Abrogation
 
 Art. 40 Le présent règlement abroge et remplace le règlement général de
-l'Ecole cantonale de laborantines et laborantins médicaux, du 28 mai 20016) et
+l'Ecole cantonale de laborantines et laborantins médicaux, du 28 mai 20017) et
 l'arrêté portant modification du règlement général de l'Ecole cantonale de
 laborantines et laborantins médicaux, du 11 mai 2005.
 
@@ -542,14 +539,13 @@ redoublement ou d'arrivées de l'extérieur.
 
 Les étudiants qui n'entrent pas dans ces catégories restent soumis aux
 anciens règlements.
-
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-5)
 6)
+7)
 
 RSN 152.130
 FO 2001 N° 39
