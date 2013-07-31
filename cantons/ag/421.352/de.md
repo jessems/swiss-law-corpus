@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "421.352"
 title: "Verordnung über die Laufbahnentscheide an der Volksschule"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/5701/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/5703/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1500"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Laufbahnentscheide an der Volksschule
 (Promotionsverordnung)
-Vom 19. August 2009 (Stand 1. August 2012)
+Vom 19. August 2009 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 13a des Schulgesetzes vom 17. März 1981 1),
@@ -26,8 +26,10 @@ beschliesst:
 Beurteilungsarten
 a) Lernbericht
 1
-Die verantwortliche Lehrperson stellt jeder Schülerin und jedem Schüler am Ende
-der 1. Klasse der Primarschule, am Ende des 1. und 2. Schuljahrs der Einschulungsklasse sowie eines jeden Schuljahrs der übrigen Angebote für Kinder und Jugendliche mit besonderen schulischen Bedürfnissen einen Lernbericht aus.
+Die verantwortliche Lehrperson stellt jeder Schülerin und jedem Schüler jeweils
+am Ende des 1. und 2. Kindergartenjahrs, der 1. Klasse der Primarschule, des 1. und
+2. Schuljahrs der Einschulungsklasse sowie eines jeden Schuljahrs der übrigen Angebote für Kinder und Jugendliche mit besonderen schulischen Bedürfnissen einen
+Lernbericht aus. *
 2
 Der Lernbericht enthält eine in Worte gefasste Gesamtbeurteilung über die Leistungsentwicklung sowie über Stärken und Schwächen in der Sachkompetenz. *
 § 2
@@ -53,11 +55,11 @@ AGS 2010 S. 43
 § 3
 c) Zwischenbericht
 1
-Die verantwortliche Lehrperson stellt jeder Schülerin und jedem Schüler am Ende
-jedes ersten Schulhalbjahrs einen Zwischenbericht aus. Auf ausdrücklichen Wunsch
-der Schülerin, des Schülers oder der Eltern oder wenn bedeutende Veränderungen in
-der Sach-, Sozial- oder Selbstkompetenz der Schülerin beziehungsweise des Schülers zu verzeichnen sind, stellt die verantwortliche Lehrperson auch am Ende des
-Schuljahrs einen solchen Bericht aus. *
+Die verantwortliche Lehrperson stellt jeder Schülerin und jedem Schüler ab dem
+1. Kindergartenjahr am Ende jedes ersten Schulhalbjahrs einen Zwischenbericht aus.
+Auf ausdrücklichen Wunsch der Schülerin, des Schülers oder der Eltern oder wenn
+bedeutende Veränderungen in der Sach-, Sozial- oder Selbstkompetenz der Schülerin beziehungsweise des Schülers zu verzeichnen sind, stellt die verantwortliche
+Lehrperson auch am Ende des Schuljahrs einen solchen Bericht aus. *
 2
 Der Zwischenbericht enthält eine in Worte gefasste Gesamtbeurteilung über die
 Leistungsentwicklung sowie über Stärken und Schwächen in der Selbst- und Sozialkompetenz. Die Sachkompetenz wird bei denjenigen Schülerinnen und Schülern, die
@@ -65,7 +67,7 @@ ein Zeugnis erhalten, mit Noten zu den einzelnen Fächern beurteilt. Im Anhang 1
 festgelegt, in welchen Fächern gemäss den Anhängen 2–5 zusätzlich eine Leistungsbeurteilung in Worten erfolgt. Bei denjenigen Schülerinnen und Schülern, die
 einen Lernbericht erhalten, erfolgt die Beurteilung der Sachkompetenz in Worten.
 3
-Zwischenberichte sind nicht beschwerdefähig.
+…*
 § 4
 Form der Beurteilungsdokumente
 Das Departement Bildung, Kultur und Sport macht verbindliche Vorgaben zur
@@ -98,9 +100,8 @@ Sicht nachzeichnen, in ihr Beurteilungsdossier geben.
 § 6
 Freiwillige Repetition und freiwilliger Übertritt
 1
-Die freiwillige Repetition einer Klasse und der freiwillige Übertritt in einen Schultypus, der geringere Anforderungen an die Sachkompetenz der Schülerinnen und
-Schüler stellt, sind auf begründetes Gesuch hin mit Bewilligung der Schulpflege
-ausnahmsweise zulässig bei
+Die freiwillige Repetition eines Kindergartenjahrs oder einer Klasse und der freiwillige Übertritt in einen Schultypus, der geringere Anforderungen an die Sachkompetenz der Schülerinnen und Schüler stellt, sind auf begründetes Gesuch hin mit
+Bewilligung der Schulpflege ausnahmsweise zulässig bei *
 a)
 unregelmässigem Bildungsgang,
 b)
@@ -112,31 +113,31 @@ beziehungsweise beim betroffenen Schüler die Entwicklung beeinträchtigt
 und zu einem Leistungseinbruch geführt haben.
 § 7
 Überspringen
-Die Schulpflege kann Schülerinnen und Schülern, denen eine besondere Begabung
-zu attestieren ist, auf Gesuch der Eltern das Überspringen einer Klasse gestatten.
-
 1
+Die Schulpflege kann sehr leistungsfähigen Schülerinnen und Schülern auf Gesuch
+der Eltern das Überspringen eines Kindergartenjahrs oder einer Klasse gestatten. *
 
-2. Einschulung und Zuweisung bei Eintritt während der
-obligatorischen Schuljahre
+2. Kindergarten und Zuweisung bei Eintritt während der
+obligatorischen Schuljahre *
 § 8
-Einschulung
+Übertritt in die Primarschule *
 1
-Erachtet die verantwortliche Kindergartenlehrperson das Kind aufgrund eines Beurteilungsdossiers im 2. Schulhalbjahr des der Schulpflicht vorangehenden Kindergartenjahrs als schulfähig, empfiehlt sie es je nach Entwicklungsstand für die Einschulung in die 1. Klasse der Primarschule oder in die Einschulungsklasse.
+Die verantwortliche Kindergartenlehrperson gibt im 2. Halbjahr des 2. Kindergartenjahrs aufgrund des Beurteilungsdossiers und je nach Entwicklungsstand des
+Kinds eine Empfehlung für den Übertritt in die 1. Klasse der Primarschule oder in
+die Einschulungsklasse ab. *
 2
-Erachtet die verantwortliche Kindergartenlehrperson das Kind bereits früher als
-schulfähig oder ergibt sich dies aus einem schulpsychologischen Gutachten, kann
-die Schulpflege eine vorzeitige Einschulung in die 1. oder sogar 2. Klasse der Primarschule gestatten.
+…*
 3
-Bedarf das Kind im 2. Schulhalbjahr des der Schulpflicht vorangehenden Kindergartenjahrs einer besonderen schulischen Förderung, empfiehlt es die verantwortliche Kindergartenlehrperson für eine heilpädagogische Förderung im Rahmen der
-integrativen Schulung oder für die Einschulung in die Kleinklasse. Soweit die Eltern
-zustimmen, ist vorab eine Abklärung durch einen psychologischen oder psychiatrischen Schuldienst in die Wege zu leiten.
+Bedarf das Kind im 2. Schulhalbjahr des 2. Kindergartenjahrs einer besonderen
+schulischen Förderung, empfiehlt es die verantwortliche Kindergartenlehrperson für
+eine heilpädagogische Förderung im Rahmen der integrativen Schulung oder für die
+Einschulung in die Kleinklasse. *
 § 9
 Verfahren
-Im Zeitraum Februar bis April findet ein Einschulungsgespräch zwischen der verantwortlichen Kindergartenlehrperson und den Eltern statt. Auf Wunsch der Eltern
-ist dabei auch das Kind anzuhören.
+Im Zeitraum Februar bis April findet ein Übertrittsgespräch zwischen der verantwortlichen Kindergartenlehrperson und den Eltern statt. Auf Wunsch der Eltern ist
+dabei auch das Kind anzuhören. *
 2
-Kommt keine Einigung über die Einschulung zustande, entscheidet die Schulpflege.
+Kommt keine Einigung über den Übertritt zustande, entscheidet die Schulpflege. *
 1
 
 3
@@ -496,6 +497,18 @@ Beschluss
 27.04.2011
 27.04.2011
 27.04.2011
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
 
 12
 
@@ -507,6 +520,18 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
 
 Element
 § 1 Abs. 2
@@ -516,6 +541,18 @@ Element
 § 29
 § 29 Abs. 1
 § 29 Abs. 2
+§ 1 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 3
+§ 6 Abs. 1
+§ 7 Abs. 1
+Titel 2.
+§8
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 9 Abs. 1
+§ 9 Abs. 2
 
 Änderung
 geändert
@@ -523,6 +560,18 @@ geändert
 eingefügt
 Titel geändert
 Titel geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
 geändert
 geändert
 
@@ -534,13 +583,37 @@ AGS 2011/3-22
 AGS 2011/3-22
 AGS 2011/3-22
 AGS 2011/3-22
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
 
 421.352
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 1 Abs. 1
 § 1 Abs. 2
 § 3 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 3
+§ 6 Abs. 1
+§ 7 Abs. 1
+Titel 2.
+§8
+§ 8 Abs. 1
+§ 8 Abs. 2
+§ 8 Abs. 3
+§ 9 Abs. 1
+§ 9 Abs. 2
 § 24 Abs. 1bis
 § 25
 § 29
@@ -548,8 +621,20 @@ Element
 § 29 Abs. 2
 
 Beschluss
+27.06.2012
 22.12.2010
 22.12.2010
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
+27.06.2012
 22.12.2010
 27.04.2011
 27.04.2011
@@ -557,8 +642,20 @@ Beschluss
 27.04.2011
 
 Inkrafttreten
+01.08.2013
 01.03.2011
 01.03.2011
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
 01.03.2011
 01.08.2011
 01.08.2011
@@ -568,6 +665,18 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+geändert
 eingefügt
 Titel geändert
 Titel geändert
@@ -575,8 +684,20 @@ geändert
 geändert
 
 AGS Fundstelle
+AGS 2012/7-15
 AGS 2011/1-4
 AGS 2011/1-4
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
+AGS 2012/7-15
 AGS 2011/1-4
 AGS 2011/3-22
 AGS 2011/3-22
