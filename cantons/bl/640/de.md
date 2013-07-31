@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "640"
 title: "Bildungsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/7653/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/7654/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2094"
 format: "pdf"
 ---
@@ -267,9 +267,9 @@ Die Verordnung legt die in der Zuständigkeit des Kantons stehenden Kostenbeitr�
 
 § 11
 Klassengrössen
-1
-Die öffentlichen Schulen des Kantons und der Einwohnergemeinden haben bei
-der Klassenbildung folgende Richt- und Höchstzahlen pro Klasse einzuhalten:
+1 1
+Die öffentlichen Schulen des Kantons und der Einwohnergemeinden haben
+bei der Klassenbildung folgende Richt- und Höchstzahlen pro Klasse einzuhalten:
 Richtzahl Höchstzahl
 
 a.
@@ -278,14 +278,14 @@ c.
 
 d.
 e.
-f.1
+f.
 
 Kindergarten
 Primarschule
 Sekundarschule
 – Anforderungsniveau A
 – Anforderungsniveau E und P
-Kleinklassen/Einführungsklassen
+Kleinklassen / Einführungsklassen
 Berufsfachschule
 Gymnasium, Berufsvorbereitende Schule BVS 2 und
 Fachmittelschule
@@ -299,9 +299,9 @@ Fachmittelschule
 24
 
 24
-26
+24
 20
-26
+24
 13
 
 2
@@ -315,6 +315,9 @@ Primarklasse führen, wenn diese mindestens 8 Schülerinnen und Schüler aufweis
 4
 Im Kindergarten und in der Primarschule können Mehrjahrgangsklassen geführt
 werden.
+4bis
+Im Kindergarten, in der Primar- und der Sekundarschule kann eine bestehende Klasse nur aufgelöst werden, wenn sie in der Regelklasse weniger als 15 und
+in der Kleinklasse weniger als 6 Schülerinnen und Schüler aufweist.2
 5
 Das Nähere regelt die Verordnung.
 § 12
@@ -322,18 +325,14 @@ Unterrichtszeiten
 Der Unterricht im Kindergarten und in der Primarschule findet von Montag bis
 Freitag in Blöcken zu je vier Stunden am Vormittag statt. Ergänzend zu diesen
 umfassenden Blockzeiten ist Unterricht am Nachmittag möglich.
+
+1
+
+1
 2
-In der Sekundarschule umfasst der vormittägliche Unterricht von Montag bis
-Freitag mindestens vier Lektionen. Der Unterricht am Nachmittag darf vier
-Lektionen nicht übersteigen.
-3
-Für den Kindergarten und die Primarschule können die Einwohnergemeinden
 
-1
-
-1
-
-Fassung vom 9. Dezember 2009 (GS 37.52), in Kraft seit 1. August 2010.
+Fassung vom 20. September 2012 (GS 38.33), in Kraft seit 1. August 2013.
+Ergänzung vom 20. September 2012 (GS 38.34), in Kraft seit 1. August 2013.
 
 91 - 1.9.2013
 
@@ -341,6 +340,13 @@ Fassung vom 9. Dezember 2009 (GS 37.52), in Kraft seit 1. August 2010.
 
 640
 
+2
+
+In der Sekundarschule umfasst der vormittägliche Unterricht von Montag bis
+Freitag mindestens vier Lektionen. Der Unterricht am Nachmittag darf vier
+Lektionen nicht übersteigen.
+3
+Für den Kindergarten und die Primarschule können die Einwohnergemeinden
 in einem Gemeindereglement von den umfassenden Blockzeiten abweichende
 Unterrichtszeiten festlegen.
 4
@@ -377,7 +383,6 @@ b. sie regeln die W ahl der Schulräte;
 c. sie errichten, unterhalten und finanzieren die Schulbauten und Schuleinrichtungen;
 d. sie kommen für das Schulmaterial auf;
 e. sie tragen die Lohnkosten aller Mitarbeiterinnen und Mitarbeiter der Schulen;
-f. sie regeln die Anstellungsbedingungen der nicht unterrichtenden Mitarbeiterinnen und Mitarbeiter der Schulen;
 
 1
 
@@ -387,12 +392,15 @@ Fassung vom 9. Dezember 2009 (GS 37.52), in Kraft seit 1. August 2010.
 
 640
 
-g.
+f.
 
+sie regeln die Anstellungsbedingungen der nicht unterrichtenden Mitarbeiterinnen und Mitarbeiter der Schulen;
 sie bieten bei Bedarf eine Verpflegungsmöglichkeit über die Mittagszeit an.
 Sie haben diesbezüglich alle drei Jahre eine Bedarfsabklärung durchzuführen. Das Nähere regelt die Verordnung;
 sie stellen ihren Schülerinnen und Schülern Bibliotheken oder Mediotheken
 zur Verfügung.
+
+g.
 
 h.
 
@@ -733,6 +741,7 @@ mit einer besonderen musischen oder sportlichen Leistungsfähigkeit die vom
 Bund vorgegebene Ausbildungszeit im Lehrbetrieb und an der Berufsfachschule
 im gegenseitigen Einvernehmen und mit Zustimmung der zuständigen Stelle des
 Kantons verlängern.
+
 III.5
 
 Ausbildung in Überbetrieblichen Kursen
@@ -1718,6 +1727,7 @@ Berufsbildung unterstellt sind, ganz oder teilweise den Bestimmungen dieses
 Gesetzes unterstellen;
 f. er erlässt die Verordnungen über die einzelnen Schularten und über die
 Beurteilung, die Beförderung und die Übertritte der Schülerinnen und Schüler.
+
 § 89
 Landrat
 Der Landrat hat insbesondere folgende Aufgaben:
@@ -1731,11 +1741,6 @@ d.1 er legt die Schulkreise und die Schulstandorte der Sekundarschule fest2 ;
 e. er legt die Schulorte der vom Kanton geführten Schulen der Sekundarstufe
 II fest und beschliesst über deren Angebote der Speziellen Förderung;
 
-Fünfter Teil: Disziplinar- und Beschwerdewesen
-§ 90
-Ordnungswidriges Verhalten von Schülerinnen und Schülern
-1
-Versäumen Schülerinnen und Schüler unentschuldigt den Unterricht oder
 1
 2
 
@@ -1746,6 +1751,11 @@ GS 37.174, SGS 642.1
 
 640
 
+Fünfter Teil: Disziplinar- und Beschwerdewesen
+§ 90
+Ordnungswidriges Verhalten von Schülerinnen und Schülern
+1
+Versäumen Schülerinnen und Schüler unentschuldigt den Unterricht oder
 verstossen sie vorsätzlich oder fahrlässig gegen Ordnung und Disziplin, ergreifen
 die Lehrerinnen und Lehrer, bei schweren Verstössen die Schulleitung, Massnahmen.
 2
@@ -1789,11 +1799,6 @@ des Kantons und der Einwohnergemeinden gehen zulasten der Trägerschaft.
 Lehrmittel, Schulmaterialien, Unterrichtshilfen
 1
 Der Kanton trägt die Kosten der vom Bildungsrat beschlossenen Lehrmittel.
-2
-Die Trägerschaft übernimmt bis zum Abschluss der Sekundarstufe II die Kosten
-der übrigen Lehrmittel sowie von Schulmaterialien und Unterrichtshilfen, soweit
-diese nicht den Erziehungsberechtigten bzw. den Schülerinnen und Schülern
-überbunden werden.
 1
 2
 
@@ -1806,8 +1811,13 @@ Ergänzung vom 10. Januar 2008 (GS 36.555), rückwirkend in Kraft seit 1. Januar
 
 640
 
-3
+2
 
+Die Trägerschaft übernimmt bis zum Abschluss der Sekundarstufe II die Kosten
+der übrigen Lehrmittel sowie von Schulmaterialien und Unterrichtshilfen, soweit
+diese nicht den Erziehungsberechtigten bzw. den Schülerinnen und Schülern
+überbunden werden.
+3
 In der beruflichen Grundbildung wird die Übernahme dieser Kosten im Lehrvertrag geregelt.
 § 94
 Fortbildung
@@ -1848,10 +1858,6 @@ Der Kanton leistet Beiträge:
 a. an die Einrichtungen und Veranstaltungen der Berufsbildung, welche sich
 nach der Beitragsgewährung des Bundes richten. Vorbehalten bleiben Vereinbarungen mit Firmen und privatrechtlichen Organisationen;
 b. an die Prüfungskosten bei Zwischen- und Lehrabschlussprüfungen;
-c. an die Kosten von Überbetrieblichen Kursen durch Pro-Kopf- und KurstagBeiträge gemäss den im Anhang der Interkantonalen Berufsfachschulvereinbarung definierten Ansätzen;
-d. an die Kosten für Baselbieter Lernende, deren Kurszentrum sich im Kanton
-Basel-Landschaft befindet, darüber hinaus durch einen Zuschlag von 100
-Prozent auf die unter c. genannten Ansätze.
 
 1
 
@@ -1865,6 +1871,10 @@ Fassung vom 11. September 2008 (GS 36.848), rückwirkend in Kraft seit 1. Januar
 
 640
 
+c. an die Kosten von Überbetrieblichen Kursen durch Pro-Kopf- und KurstagBeiträge gemäss den im Anhang der Interkantonalen Berufsfachschulvereinbarung definierten Ansätzen;
+d. an die Kosten für Baselbieter Lernende, deren Kurszentrum sich im Kanton
+Basel-Landschaft befindet, darüber hinaus durch einen Zuschlag von 100
+Prozent auf die unter c. genannten Ansätze.
 2
 
 Der Kanton kann zudem Beiträge leisten:
@@ -1872,12 +1882,13 @@ a. an die Kosten für die Erstellung und den baulichen Unterhalt von Kurszentren
 b. an die Kosten von Einrichtungen und ausserordentlichen Anschaffungen;
 c. an die Kosten für Massnahmen, die der Qualitätssicherung und -entwicklung
 der Ausbildung dienen.
-3
 
+3
 Der Kanton kann weitere Beiträge an Firmen und privatrechtliche Organisationen für die Führung von berufsvorbereitenden Angeboten, Lehrwerkstätten,
 beruflichen Grundschulen, Lehrlingsheimen und Fort- und W eiterbildungsveranstaltungen sowie an interkantonale Einrichtungen und Veranstaltungen ausrichten.
 4
 Das Nähere regelt die Verordnung.
+
 § 99
 Beiträge an Sonderschulbauten
 Der Kanton kann Beiträge an die Schulbaukosten von nichtstaatlichen Sonderschulen leisten.
@@ -1901,8 +1912,16 @@ Privatschule zeitlich begrenzte Beiträge in Form von zinslosen Darlehen gewähr
 4
 Das Nähere regelt die Verordnung.
 
+1
+
+Fassung vom 11. September 2008 (GS 36.873), in Kraft seit 1. August 2009.
+
+91 - 1.9.2013
+
+32
 C.
 
+640
 Schulbauten und -anlagen
 
 § 101
@@ -1911,18 +1930,7 @@ Aufgaben der Trägerschaft
 Die Schulbauten und -anlagen der öffentlichen Schulen des Kantons und der
 Einwohnergemeinden stehen in der Regel im Eigentum der Trägerschaft. Sie
 werden von dieser erstellt, finanziert und unterhalten.
-1
-
-Fassung vom 11. September 2008 (GS 36.873), in Kraft seit 1. August 2009.
-
-91 - 1.9.2013
-
-32
-
-640
-
 2
-
 Der Kanton und die Einwohnergemeinden stimmen sich in Schulraumfragen
 gegenseitig ab und stellen einander freien Schulraum gegen angemessenes
 Entgelt zur Verfügung.
@@ -1946,7 +1954,6 @@ a. bei vollzeitlicher Nutzung: Mietwert, Belegungsquotient und Zustandsquotient;
 b. bei teilzeitlicher Nutzung: Mietwert, Mietflächenquotient, Belegungsquotient,
 Raumqualitätsfaktor sowie Zustandsquotient.
 2
-
 Bei Vertragsverlängerung, spätestens jedoch nach 5 Jahren, erfolgt eine
 Anpassung an die Teuerung im Umfang von 80 Prozent des veränderten Landesindexes für Konsumentenpreise.
 3
@@ -1954,27 +1961,19 @@ Die Korrektur des Zustandsquotienten erfolgt bei Vertragsverlängerung, spätest
 4
 Die Berechnung des Mietzinses für Aussensportanlagen erfolgt pauschal auf
 der Basis eines Drittels der jährlichen Betriebskosten.
+
 § 102b 3 Ausserschulische Nutzung
 1
 Der Kanton verlangt von den Gemeinden für ausserschulische Nutzungen der
 Schulanlagen eine nicht kostendeckende Gebühr.
 2
 Die Verordnung regelt die Modalitäten, die Gebührenhöhe sowie die Ausnahmen.
-§ 102c 4 Bewirtschaftung
-Der Kanton kann den Standortgemeinden die Bewirtschaftung der Sekundarschulanlagen mit einer Leistungsvereinbarung übertragen.
-§ 102d5 Erwerb von Schulbauten
-1
-Der Begriff Schulbauten umfasst die Sachwertkategorien Land, Gebäude,
-Umgebung, Betriebseinrichtung und Betriebsinventar.
+
 1
 2
 3
-4
-5
 
 Fassung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
-Ergänzung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
-Ergänzung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
 Ergänzung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
 Ergänzung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
 
@@ -1982,8 +1981,14 @@ Ergänzung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
 
 640
 
-2
+§ 102c 1 Bewirtschaftung
+Der Kanton kann den Standortgemeinden die Bewirtschaftung der Sekundarschulanlagen mit einer Leistungsvereinbarung übertragen.
 
+§ 102d2 Erwerb von Schulbauten
+1
+Der Begriff Schulbauten umfasst die Sachwertkategorien Land, Gebäude,
+Umgebung, Betriebseinrichtung und Betriebsinventar.
+2
 Beim Erwerb von Schulbauten zu Eigentum sowie bei der Entflechtung der
 Eigentumsverhältnisse gehen Land, Gebäude und Umgebung in das Eigentum
 einer Hand über.
@@ -1994,7 +1999,8 @@ besteht gegenseitig ein zeitlich unbefristetes Rückkaufsrecht. Der Erwerbspreis
 richtet sich nach § 102e.
 4
 Das Nähere regelt die Verordnung.
-§ 102e 1
+
+§ 102e 3
 Berechnungsgrundlagen für den Erwerbspreis
 Zur W ertermittlung der Sachwertkategorien gelangen folgende Grundsätze zur
 Anwendung:
@@ -2009,6 +2015,20 @@ e. der W ert des Betriebsinventars ergibt sich aus den Anschaffungskosten der
 dazugehörigen Gegenstände in gebrauchstauglichem Zustand abzüglich der
 ordentlichen Altersentwertung.
 
+1
+2
+3
+
+Ergänzung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
+Ergänzung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
+Ergänzung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
+
+91 - 1.9.2013
+
+34
+
+640
+
 Siebter Teil: Schlussbestimmungen
 A.
 
@@ -2017,31 +2037,13 @@ A.
 § 103
 Änderung des Personalgesetzes
 Das Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des
-Kantons (Personalgesetz) vom 25. September 1997 2 wird wie folgt geändert: ...3
+Kantons (Personalgesetz) vom 25. September 1997 1 wird wie folgt geändert: ...2
 § 104
 Änderung des Verwaltungsverfahrensgesetzes
-Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 4 wird wie folgt geändert: ...5
-1
-2
-3
-4
-5
-
-Ergänzung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
-GS 32.1008, SGS 150
-GS 34.666
-GS 29.677, SGS 175
-GS 34.666
-
-91 - 1.9.2013
-
-34
-
-640
-
+Das Verwaltungsverfahrensgesetz vom 13. Juni 1988 3 wird wie folgt geändert: ...4
 § 105
 Änderung des Gemeindegesetzes
-Das Gesetz über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) vom 28. Mai 1970 1 wird wie folgt geändert: ...2
+Das Gesetz über die Organisation und die Verwaltung der Gemeinden (Gemeindegesetz) vom 28. Mai 1970 5 wird wie folgt geändert: ...6
 
 B.
 
@@ -2050,25 +2052,40 @@ Aufhebung bisherigen Rechts
 § 106
 Aufhebung von Gesetzen
 Es werden folgende Gesetze aufgehoben:
-a. Schulgesetz vom 26. April 1979 3 ;
-b. Gesetz über die Berufsbildung vom 10. Juni 1985 4 ;
-c. Gesetz über die Beteiligung an der Universität Basel vom 19. Januar 1976 5 ;
-d. Dekret zum Schulgesetz vom 3. Dezember 1979 6 .
+a. Schulgesetz vom 26. April 1979 7 ;
+b. Gesetz über die Berufsbildung vom 10. Juni 1985 8 ;
+c. Gesetz über die Beteiligung an der Universität Basel vom 19. Januar 1976 9 ;
+d. Dekret zum Schulgesetz vom 3. Dezember 1979 10 .
 
 C.
+I.11
 
 Übergangsbestimmungen
-
-I.7
-
 Allgemeines
 
-§ 107 8
+§ 107 12
 Schulpflicht
 Für Schülerinnen und Schüler, welche vor der Einführung der neuen sechsten
+1 GS 32.1008, SGS 150
+2 GS 34.666
+3 GS 29.677, SGS 175
+4 GS 34.666
+5 GS 24.293, SGS 180
+6 GS 34.666
+7 GS 27.169, SGS 640
+8 GS 29.124, SGS 681
+9 GS 26.112, SGS 664
+10 GS 27.245, SGS 640.1
+11 Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
+12 Fassung vom 17. Juni 2010 (GS 37.628), in Kraft seit 1. Januar 2012.
+
+35
+
+640
+
 Primarschulklasse bereits den Kindergarten, die Primarschule oder die Sekundarschule besuchen, dauert die Schulpflicht 10 Jahre und endet in der Regel mit
 dem Abschluss der Sekundarstufe I.
-§ 107a9
+§ 107a1
 
 Verschiebung des Eintrittsalters Primarschule Kindergarten
 gemäss § 22 Absatz 1 Bildungsgesetz
@@ -2077,33 +2094,7 @@ Vorschriften über die gestaffelte Verschiebung des Stichtages für die Einschul
 § 108
 Klassengrössen
 Klassen, welche schon in den Schuljahren vor Inkrafttreten des Bildungsgesetzes bestanden haben, können bis zu ihrer ordentlichen Auflösung gemäss den
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-
-GS 24.293, SGS 180
-GS 34.666
-GS 27.169, SGS 640
-GS 29.124, SGS 681
-GS 26.112, SGS 664
-GS 27.245, SGS 640.1
-Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
-Fassung vom 17. Juni 2010 (GS 37.628), in Kraft seit 1. Januar 2012.
-Ergänzung vom 17. Juni 2010 (GS 37.628), in Kraft seit 1. Januar 2012.
-
-35
-
-640
-
-Richt- und Höchstzahlen von § 22 des Schulgesetzes vom 26. April 1979 1
-weitergeführt werden.
+Richt- und Höchstzahlen von § 22 des Schulgesetzes vom 26. April 1979 2 weitergeführt werden.
 § 109
 Unterrichtszeiten
 1
@@ -2114,7 +2105,7 @@ von § 12 Absatz 1 abweichende Unterrichtszeiten festlegen wollen, haben innert
 der gleichen Frist das dafür gemäss § 12 Absatz 3 erforderliche Gemeindereglement zu erlassen.
 3
 Das Nähere regelt die Verordnung.
-§ 110 2
+§ 110 3
 § 111
 Schulräte
 1
@@ -2128,8 +2119,24 @@ Amtsperiode der Schulräte beginnt am 1. August 2004.
 Die bisherigen Sekundarschulpflegen sind nach Inkrafttreten des Bildungsgesetzes als Schulräte für die aus den bisherigen Real- und Sekundarschulen
 neu gebildeten Sekundarschulen zuständig.
 4
-Die gemäss Schulgesetz vom 26. April 1979 3 ausschliesslich für Realschulen
+Die gemäss Schulgesetz vom 26. April 1979 4 ausschliesslich für Realschulen
 zuständigen Schulpflegen werden mit Inkrafttreten des Bildungsgesetzes aufgelöst.
+1
+2
+3
+4
+
+Ergänzung vom 17. Juni 2010 (GS 37.628), in Kraft seit 1. Januar 2012.
+GS 27.169, SGS 640
+Aufgehoben am 21. Juni 2007 (GS 37.7), mit Wirkung ab 1. Januar 2010.
+GS 27.169, SGS 640
+
+91 - 1.9.2013
+
+36
+
+640
+
 § 112
 Bildungsrat
 1
@@ -2138,34 +2145,16 @@ Die Amtszeit des Erziehungsrates und des Berufsbildungsrates läuft am 31. Juli
 2
 Die 1. Amtsperiode des Bildungsrates beginnt am 1. August 2003.
 
-II.4
+II.1
 
 Schulbauten
 
-§ 112a5
+§ 112a2
 
 Übergang des Eigentums an den Schulbauten von Gesetzes
 wegen
 1
 Nutzen, Unterhalt, Kosten und Gefahr der nachfolgend aufgeführten Schulbauten gehen am 1. August 2011 von den Standortgemeinden an den Kanton über:
-1
-2
-3
-4
-5
-
-GS 27.169, SGS 640
-Aufgehoben am 21. Juni 2007 (GS 37.7), mit Wirkung ab 1. Januar 2010.
-GS 27.169, SGS 640
-Fassung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
-Fassung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
-
-91 - 1.9.2013
-
-36
-
-640
-
 a. Aesch, Schulanlage Neumatt;
 b. Allschwil, Schulanlagen Letten und Breite;
 c. Arlesheim, Schulanlage Gerenmatt;
@@ -2195,6 +2184,16 @@ Regierungsrat die Verfügungen bis am 31. August 2011.
 Kann nicht oder nicht rechtzeitig vor dem 31. August 2011 eine Einigung
 erreicht werden, erlässt der Regierungsrat die Verfügung bis spätestens am 15.
 Dezember 2011.
+1
+2
+
+Fassung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
+Fassung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
+
+37
+
+640
+
 § 112b1 Verfügung
 Die Verfügung regelt insbesondere den Gegenstand und den Erwerbspreis.
 2
@@ -2206,93 +2205,34 @@ Die rechtskräftige Verfügung ist der Rechtstitel für die grundbuchliche Umset
 1
 
 § 112c 2 Erwerbspreis
+1
 Der Erwerbspreis richtet sich nach den in §§ 102d und 102e festgelegten
 Grundsätzen und Berechnungsgrundlagen.
 2
 Bei Eigentumsentflechtungen von Schulbauten, für welche der Kanton in der
-
-1
-
-1
-2
-
-Fassung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
-Fassung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
-
-37
-
-640
-
 Vergangenheit Annuitäten entrichtet hat, werden bei der Wertermittlung einerseits Unterhaltsrückstände durch eine ausserordentliche Altersentwertung,
 andererseits Unterhaltsvorsprünge durch entsprechende Gutschrift in angemessener Höhe berücksichtigt.
-§ 112d1
+§ 112d3
 
-III.2
+III.4
 
 Annuität
 
-§ 112e3
+§ 112e5
 Auszahlung
 Die Auszahlung der Annuitäten erfolgt letztmals am 31. Juli 2011 für sieben
 Monate.
 
-IV.4
+IV.6
 
 Unterhaltsbeiträge
 
-§§ 112f - 112h5
-§ 112i6
+§§ 112f - 112h7
+§ 112i8
 Auszahlung
 Die Auszahlung der bisherigen Unterhaltsbeiträge erfolgt letztmals am 31. Juli
 2011 für sieben Monate.
-§ 112k7
-
-V.8
-
-Miete
-
-§ 112l9
-§ 112m 10 Auszahlung
-Die Auszahlung des bisherigen Mietzinses erfolgt letztmals am 31. Juli 2011 für
-sieben Monate.
-
-1 Aufgehoben am 10. Februar 2011 (GS 37.505), mit Wirkung ab 1. August 2011.
-2 Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
-3 Fassung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
-4 Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
-5 Aufgehoben am 10. Februar 2011 (GS 37.505), mit Wirkung ab 1. August 2011.
-6 Fassung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
-7 Aufgehoben am 10. Februar 2011 (GS 37.505), mit Wirkung ab 1. August 2011.
-8 Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
-9 Aufgehoben am 10. Februar 2011 (GS 37.505), mit Wirkung ab 1. August 2011.
-10 Fassung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
-
-91 - 1.9.2013
-
-38
-
-640
-
-§ 112n1
-
-VI.2
-
-Rückerstattung
-
-§ 112o3
-§ 112p4 Rückerstattung der Einwohnergemeinden
-Die bisherige Rückerstattung wird letztmals am 31. Juli 2011 für sieben Monate
-fällig.
-§ 112q5
-
-D. 6
-
-Inkrafttreten
-
-§ 113
-Inkrafttreten
-Das Gesetz tritt mit Beginn des Schuljahres 2003/04 7 in Kraft.
-
+§ 112k9
 1
 2
 3
@@ -2300,14 +2240,63 @@ Das Gesetz tritt mit Beginn des Schuljahres 2003/04 7 in Kraft.
 5
 6
 7
+8
+9
 
+Fassung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
+Fassung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
 Aufgehoben am 10. Februar 2011 (GS 37.505), mit Wirkung ab 1. August 2011.
+Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
+Fassung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
 Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
 Aufgehoben am 10. Februar 2011 (GS 37.505), mit Wirkung ab 1. August 2011.
 Fassung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
 Aufgehoben am 10. Februar 2011 (GS 37.505), mit Wirkung ab 1. August 2011.
-Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
-1. August 2003
+
+91 - 1.9.2013
+
+38
+
+640
+
+V.1
+
+Miete
+
+§ 112l2
+§ 112m 3 Auszahlung
+Die Auszahlung des bisherigen Mietzinses erfolgt letztmals am 31. Juli 2011 für
+sieben Monate.
+§ 112n4
+
+VI.5
+
+Rückerstattung
+
+§ 112o6
+§ 112p7 Rückerstattung der Einwohnergemeinden
+Die bisherige Rückerstattung wird letztmals am 31. Juli 2011 für sieben Monate
+fällig.
+§ 112q8
+
+D. 9
+
+Inkrafttreten
+
+§ 113
+Inkrafttreten
+Das Gesetz tritt mit Beginn des Schuljahres 2003/04 10 in Kraft.
+
+1 Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
+2 Aufgehoben am 10. Februar 2011 (GS 37.505), mit Wirkung ab 1. August 2011.
+3 Fassung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
+4 Aufgehoben am 10. Februar 2011 (GS 37.505), mit Wirkung ab 1. August 2011.
+5 Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
+6 Aufgehoben am 10. Februar 2011 (GS 37.505), mit Wirkung ab 1. August 2011.
+7 Fassung vom 10. Februar 2011 (GS 37.505), in Kraft seit 1. August 2011.
+8 Aufgehoben am 10. Februar 2011 (GS 37.505), mit Wirkung ab 1. August 2011.
+9 Ergänzung vom 14. Dezember 2005 (GS 35.901), rückwirkend in Kraft seit 1. August 2003.
+10 1. August 2003
 
 Vademekum
 Erlasstitel
@@ -2340,6 +2329,22 @@ GS-Nr.
 In Kraft seit
 
 Bemerkungen
+
+20.09.2012
+
+38.44
+
+01.08.2013
+
+wg. Schulklassen erhalten
+
+20.09.2012
+
+38.33
+
+01.08.2013
+
+wg. Senkung Höchstzahlen
 
 08.03.2012
 
@@ -2448,6 +2453,10 @@ Dezember 2009
 
 01.01.2007
 
+40
+
+640
+
 14.12.2005
 
 35.901
@@ -2460,13 +2469,10 @@ Dezember 2009
 
 01.01.2005
 
-rückwirkend in Kraft
-
-40
-
 05.06.2003
 
-640
 34.1134
 
 01.08.2003
+
+rückwirkend in Kraft
