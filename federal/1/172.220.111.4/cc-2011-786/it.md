@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/786"
 title: "Ordinanza del 26 ottobre 2011 sulla protezione dei dati personali del personale federale (OPDPers)"
 short: "OPDPers"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20130701-it-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20130801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20130801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ del personale federale
 172.220.111.4
 
 (OPDPers)
-del 26 ottobre 2011 (Stato 1° luglio 2013)
+del 26 ottobre 2011 (Stato 1° agosto 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 27 capoverso 2, 27a capoverso 6, 27c capoverso 7, 27d capoverso 6
@@ -482,9 +482,11 @@ dell’Aggruppamento Difesa
 
 sport gestisce un proprio sistema d’informazione per gli atti del personale
 dell’Aggruppamento Difesa.
-2 Questo sistema è disciplinato negli articoli 34a–34f dell’ordinanza del 16 dicembre
+2 Questo
 
-20099 sui sistemi d’informazione militari.
+sistema è disciplinato negli articoli 72g–72gsexies dell’ordinanza del
+16 dicembre 20099 sui sistemi d’informazione militari.10
+
 Art. 31
 
 Dati ripresi da BV PLUS
@@ -521,12 +523,14 @@ li del trattamento dei dati gestiti da quest’ultimo nel campo di loro pertinen
 salva la responsabilità dei dipartimenti per i propri centri di prestazione di servizi in
 materia di personale. I servizi responsabili badano all’esattezza dei dati.
 3 L’UFIT è responsabile della gestione tecnica del sistema atti del personale BV.
-
 9
+10
 
 8
 
 RS 510.911
+Nuovo testo giusta il n. III dell’O del 26 giu. 2013, in vigore dal 1° ago. 2013
+(RU 2013 2209).
 
 Protezione dei dati personali
 
@@ -539,7 +543,7 @@ Diritto d’accesso
 I servizi del personale consentono un accesso limitato nel tempo ai dati del sistema
 atti del personale BV agli impiegati che chiedono di consultare i propri atti.
 
-Capitolo 5:10
+Capitolo 5:11
 Fascicoli della Consulenza sociale del personale
 dell’Amministrazione federale
 Sezione 1: Disposizioni generali
@@ -573,7 +577,7 @@ consigliare e sostenere nell’ambito della gestione dei redditi e della regolaz
 b.
 
 decidere in merito alle domande di prestazioni previste dall’ordinanza del
-18 dicembre 200211 concernente il fondo di soccorso del personale federale;
+18 dicembre 200212 concernente il fondo di soccorso del personale federale;
 
 c.
 
@@ -587,8 +591,8 @@ vate presso l’UFPER per dieci anni dopo la conclusione dell’attribuzione dei
 di custodirli. I dati considerati senza valore archivistico dall’Archivio federale sono
 distrutti.
 
-10
 11
+12
 
 Nuovo testo giusta il n. I dall’O del 7 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1617).
@@ -631,7 +635,7 @@ Responsabilità
 
 CSPers.
 
-Capitolo 6:12 Dati relativi alla salute
+Capitolo 6:13 Dati relativi alla salute
 Sezione 1: Disposizioni generali
 Art. 37
 
@@ -652,7 +656,7 @@ Comunicazione di dati a terzi
 
 comunicate al servizio del personale. Il contenuto dei documenti medici è comunicato al servizio del personale o a terzi soltanto se l’impiegato ha dato previamente il
 suo consenso scritto.
-12
+13
 
 10
 
@@ -733,10 +737,10 @@ Abrogazione e modifica del diritto vigente
 
 1 L’ordinanza
 
-del 3 luglio 200113 concernente la protezione dei dati personali
+del 3 luglio 200114 concernente la protezione dei dati personali
 nell’Amministrazione federale è abrogata.
 
-2 ... 14
+2 ... 15
 
 Art. 43
 
@@ -744,8 +748,8 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2012.
 
-13
 14
+15
 
 12
 
@@ -756,7 +760,7 @@ La mod. può essere consultata alla RU 2011 5589.
 
 Protezione dei dati personali
 
-Allegato 115
+Allegato 116
 (art. 8 e 10 cpv. 4)
 
 BV PLUS
@@ -806,7 +810,7 @@ Approvazione
 
 Servizio tecnico
 
-15
+16
 
 13
 
@@ -1914,7 +1918,7 @@ Determinate categorie di personale
 
 Personale federale
 
-Allegato 416
+Allegato 417
 (art. 36)
 
 Dati dei fascicoli della CSPers
@@ -1975,7 +1979,7 @@ Attribuzione dei fondi per l’integrazione professionale
 
 Domanda al fondo di soccorso del personale federale
 
-16
+17
 
 22
 
@@ -1985,7 +1989,7 @@ Introdotto dal n. II cpv. 2 dall’O del 7 giu. 2013, in vigore dal 1° lug. 201
 Protezione dei dati personali
 
 172.220.111.4
-Allegato 517
+Allegato 518
 (art. 37)
 
 Dati dei documenti medici
@@ -2042,7 +2046,7 @@ Diagnosi
 
 Idoneità medica
 
-17
+18
 
 Introdotto dal n. II cpv. 2 dall’O del 7 giu. 2013, in vigore dal 1° lug. 2013
 (RU 2013 1617).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/786"
 title: "Verordnung vom 26. Oktober 2011 über den Schutz von Personendaten des Bundespersonals (BPDV)"
 short: "BPDV"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20130701-de-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/786/20130801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-786-20130801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ des Bundespersonals
 172.220.111.4
 
 (BPDV)
-vom 26. Oktober 2011 (Stand am 1. Januar 2012)
+vom 26. Oktober 2011 (Stand am 1. August 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 27 Absatz 2, 27a Absatz 6, 27c Absatz 7, 27d Absatz 6 und
@@ -461,9 +461,9 @@ Verteidigung
 1 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
 
 betreibt ein eigenes Informationssystem für die Personaldossiers der Gruppe Verteidigung.
-2 Dieses System wird in den Artikeln 34a–34f der Verordnung vom 16. Dezember
+2 Dieses System wird in den Artikeln 72g–72gsexies der Verordnung vom 6. Dezem-
 
-20099 über die militärischen Informationssysteme geregelt.
+ber 2009 über die militärischen Informationssysteme geregelt.9
 Art. 31
 
 Daten aus BV PLUS
@@ -514,7 +514,8 @@ BV.
 
 8
 
-SR 510.911
+Fassung gemäss Ziff. III der V vom 26. Juni 2013, in Kraft seit 1. Aug. 2013
+(AS 2013 2209).
 
 Schutz von Personendaten
 
@@ -796,8 +797,6 @@ Technischer Betrieb
 
 14
 
-Vorgesetzte
-
 3
 A
 S
@@ -812,8 +811,6 @@ S
 S
 S
 S
-
-Mitarbeitende
 
 3
 A
@@ -832,15 +829,13 @@ S
 
 Finanzdienste
 
-S
-
 Personaldienste
-
-S
 
 Fachdienstleistungszentren
 
-BIT-CCSAP (Support pflegen)
+S
+
+Vorgesetzte
 
 M2)
 6
@@ -860,6 +855,11 @@ M2)
 
 Revisoren
 
+EFK
+
+BIT-CCSAP (Support pflegen)
+
+S
 M1)
 5
 A
@@ -876,7 +876,7 @@ M1)
 M1)
 M1)
 
-EFK
+Mitarbeitende
 
 Nur via Portal
 Nur sichten
