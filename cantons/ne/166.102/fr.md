@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "166.102"
 title: "Règlement sur la formation des stagiaires notaires"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/57551/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57552/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10893"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ décembre
 Règlement
 sur la formation des stagiaires notaires
 
+Etat au
+er
+1 août 2013
+
 Le Conseil notarial,
 vu l'article 13 de la loi sur le notariat, du 26 août 19961);
 vu le préavis de la commission d'examen des notaires, du 25 février 2005;
@@ -26,11 +30,11 @@ Délégué à la
 formation des
 stagiaires notaires
 
-Article premier 1Le Conseil notarial désigne l'un de ses membres comme
+Article premier2) 1Le Conseil notarial désigne l'un de ses membres comme
 délégué à la formation des stagiaires notaires.
 2
 
-Le délégué reçoit du Département de la justice, de la sécurité et des finances
+Le délégué reçoit du Département de la justice, de la sécurité et de la culture
 (ci-après: le département) une copie de l'autorisation d'admission au stage
 délivrée à chaque stagiaire, au sens de l'article 8 de la loi sur le notariat, du 26
 août 1996.
@@ -73,15 +77,22 @@ notaires;
 c) les conférences et cours mis sur pied par:
 – la Chambre des notaires neuchâtelois (seule ou en collaboration avec la
 faculté de droit de l'Université de Neuchâtel);
-– l'Institut de consultation notariale (ICONE);
-– le Conseil notarial.
-FO 2006 No 7
+o
+
+FO 2006 N 7
 1)
 RSN 166.10
+2)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 166.102
+– l'Institut de consultation notariale (ICONE);
+– le Conseil notarial.
 2
 
 Il appartient au stagiaire de s'y inscrire.
@@ -91,7 +102,7 @@ de la formation
 
 Art. 5 Lorsqu'il s'inscrit à l'examen, le stagiaire présente au département, en
 sus des documents mentionnés à l'article 15, alinéa 3, du règlement
-d'exécution de la loi sur le notariat, du 22 décembre 19972), ceux établissant
+d'exécution de la loi sur le notariat, du 22 décembre 19973), ceux établissant
 qu'il a suivi régulièrement la formation ci-dessus.
 
 Coût de la
@@ -106,8 +117,12 @@ francs par stagiaire. Cette somme est versée au Conseil notarial, qui l'affecte
 la couverture des frais de formation.
 Approbation
 
-Art. 7 1Le présent règlement doit être approuvé par le Département de la
-justice, de la sécurité et des finances.
+Art. 7
+
+1
+
+Le présent règlement doit être approuvé par le département.
+
 2
 
 Il doit également être approuvé par la Chambre des notaires neuchâtelois.
@@ -126,7 +141,7 @@ Le présent règlement entre en vigueur le 1er janvier 2006.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-2)
+3)
 
 2
 
