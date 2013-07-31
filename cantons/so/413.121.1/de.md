@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.121.1"
 title: "Vollzugsverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/413.121.1/versions/3992/show_as_json"
+version: "2013-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/413.121.1/versions/4194/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15287"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Volksschulgesetz
 
-Vom 05.05.1970 (Stand 01.08.2012)
+Vom 05.05.1970 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -443,6 +443,12 @@ beschliesst:
 
 ###### § 49\* …
 
+###### § 49<sup>bis</sup>\* Talentförderklassen G § 36
+
+<sup>1</sup> Das Department bewilligt die Führung von Talentförderklassen für musisch und sportlich hochbegabte Schüler und entscheidet über die Standorte dieser Klassen.
+
+<sup>2</sup> Es legt die Voraussetzungen für die Zulassung von Schülern in die Talentförderklassen fest.
+
 ###### § 50\* …
 
 # 4. Schulgemeinden und Schulkreise
@@ -461,7 +467,7 @@ beschliesst:
 
 <sup>3</sup> Stichtag für die Ermittlung der Schülerzahl ist der 15. November.\*
 
-<sup>4</sup> Das Schulgeld für die Sekundarschule P richtet sich nach § 54.\*
+<sup>4</sup> Das Schulgeld für die Sekundarschule P richtet sich nach § 54, dasjenige für Talentförderklassen nach § 54<sup>bis</sup>.\*
 
 ###### § 53\* Subventionsberechtigte Schulgeldanteile\*
 
@@ -493,6 +499,12 @@ beschliesst:
 
 <sup>3</sup> Das Schulgeld wird nach Massgabe der Verordnung über die Gemeindebeiträge an die Kosten der progymnasialen und gymnasialen Ausbildung während der obligatorischen Schulzeit vom 6. Juni 2006[^7] subventioniert.\*
 
+###### § 54<sup>bis</sup>\* Schulgeld für Talentförderklassen
+
+<sup>1</sup> Das Schulgeld für Talentförderklassen deckt den Betriebs- und Besoldungskostenanteil pro Schüler ab.
+
+<sup>2</sup> Das Schulgeld pro Schüler entspricht dem Schulgeldansatz 'Angebote für besonders Begabte' des Regionalen Schulabkommens über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich (RSA 2009) vom 23. November 2007[^8].
+
 ###### § 55 Ausbildungskosten von Kindern in Heimen
 
 <sup>1</sup> An die Ausbildungskosten von Kindern und Jugendlichen, die aus einem Heim oder aus einer Anstalt die öffentliche Schule am Aufenthaltsort besuchen, haben die entlasteten Schulgemeinden Beiträge nach den §§ 52 und 53 zu leisten.
@@ -519,8 +531,8 @@ beschliesst:
 
 <sup>3</sup> Die Höhe des subventionsberechtigten Schulgeldes richtet sich:\*
 
-- a) für innerkantonale Schulbesuche: nach § 53;
-- b)\* für ausserkantonale Schulbesuche: nach dem Regionalen Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich (RSA 2009) vom 23. November 2007[^8].
+- a)\* für innerkantonale Schulbesuche: grundsätzlich nach § 53;
+- b)\* für den Besuch von innerkantonalen Talentförderklassen und für ausserkantonale Schulbesuche: nach dem Regionalen Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich (RSA 2009) vom 23. November 2007[^9].
 
 ###### § 57 Unkostenbeitrag aus besonderen Gründen. 1. Voraussetzungen G §§ 46 ff.
 
@@ -1011,6 +1023,11 @@ GS 85, 46
 | 29.11.2011 | 01.08.2012 | § 30 | aufgehoben | GS 2011, 62 |
 | 29.11.2011 | 01.08.2012 | § 35<sup>ter</sup> Abs. 2, b) | geändert | GS 2011, 62 |
 | 29.11.2011 | 01.08.2012 | § 49 | aufgehoben | GS 2011, 62 |
+| 14.05.2013 | 01.08.2013 | § 49<sup>bis</sup> | eingefügt | GS 2013, 14 |
+| 14.05.2013 | 01.08.2013 | § 52 Abs. 4 | geändert | GS 2013, 14 |
+| 14.05.2013 | 01.08.2013 | § 54<sup>bis</sup> | eingefügt | GS 2013, 14 |
+| 14.05.2013 | 01.08.2013 | § 56<sup>bis</sup> Abs. 3, a) | geändert | GS 2013, 14 |
+| 14.05.2013 | 01.08.2013 | § 56<sup>bis</sup> Abs. 3, b) | geändert | GS 2013, 14 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1180,6 +1197,7 @@ GS 85, 46
 | § 47 | 03.05.2011 | 01.08.2011 | aufgehoben | GS 2011, 13 |
 | § 48 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
 | § 49 | 29.11.2011 | 01.08.2012 | aufgehoben | GS 2011, 62 |
+| § 49<sup>bis</sup> | 14.05.2013 | 01.08.2013 | eingefügt | GS 2013, 14 |
 | § 50 | 04.04.2006 | 01.08.2006 | aufgehoben | - |
 | § 51 | 04.04.2006 | 01.08.2006 | totalrevidiert | - |
 | § 51 | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
@@ -1191,6 +1209,7 @@ GS 85, 46
 | § 52 Abs. 2 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 52 Abs. 3 | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
 | § 52 Abs. 4 | 03.05.2011 | 01.08.2011 | eingefügt | GS 2011, 13 |
+| § 52 Abs. 4 | 14.05.2013 | 01.08.2013 | geändert | GS 2013, 14 |
 | § 53 | 18.10.1983 | 16.04.1985 | totalrevidiert | - |
 | § 53 | 03.05.2011 | 01.08.2011 | Sachüberschrift geändert | GS 2011, 13 |
 | § 53 Abs. 1 | 04.04.2006 | 01.08.2006 | geändert | - |
@@ -1215,10 +1234,13 @@ GS 85, 46
 | § 54 Abs. 1 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 54 Abs. 2 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
 | § 54 Abs. 3 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
+| § 54<sup>bis</sup> | 14.05.2013 | 01.08.2013 | eingefügt | GS 2013, 14 |
 | § 56 | 18.12.2007 | 01.01.2008 | totalrevidiert | - |
 | § 56<sup>bis</sup> | 18.12.2007 | 01.01.2009 | totalrevidiert | - |
 | § 56<sup>bis</sup> Abs. 3 | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
+| § 56<sup>bis</sup> Abs. 3, a) | 14.05.2013 | 01.08.2013 | geändert | GS 2013, 14 |
 | § 56<sup>bis</sup> Abs. 3, b) | 03.05.2011 | 01.08.2011 | geändert | GS 2011, 13 |
+| § 56<sup>bis</sup> Abs. 3, b) | 14.05.2013 | 01.08.2013 | geändert | GS 2013, 14 |
 | § 57 Abs. 1 | 18.10.1983 | 16.04.1985 | geändert | - |
 | § 57 Abs. 3 | 30.10.1973 | 02.11.1973 | geändert | - |
 | § 59 | 18.12.2007 | 01.01.2009 | totalrevidiert | - |
@@ -1292,3 +1314,4 @@ GS 85, 46
 [^6]: BGS 411.241.
 [^7]: BGS 413.614.
 [^8]: BGS 411.241.
+[^9]: BGS 411.241.
