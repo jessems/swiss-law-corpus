@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.02"
 title: "Arrêté relatif au subventionnement des cours interentreprises dans le canton et hors du canton"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/57620/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57621/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10906"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ dans le canton et hors du canton
 
 Etat au
 er
-1 août 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle, du 22 février 20051);
@@ -156,11 +156,6 @@ Abrogation
 Art. 14 Le présent arrêté abroge l'arrêté relatif au subventionnement des
 cours interentreprises du secteur commercial, du 3 novembre 20035).
 
-Entrée en vigueur
-
-Art. 15 Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté qui entre en vigueur au 1er janvier 2008.
-
 3)
 
 4)
@@ -178,7 +173,18 @@ Teneur selon A du 29 mars 2010 (FO 2010 N° 13) avec effet rétroactif au 1 janv
 FO 2003 N° 9
 
 414.110.02
+Entrée en vigueur
+
+Art. 156) Le Département de l'éducation et de la famille est chargé de
+l'application du présent arrêté qui entre en vigueur au 1er janvier 2008.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+6)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 3
