@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.108"
 title: "Studienreglement der nebenberuflichen Studiengänge für die Lehrtätigkeit an den Schulen der Sekundarstufe I und der allgemeinen Sekundarstufe II (Maturitätsschulen) der Pädagogischen Hochschule Wallis"
 lang: "fr"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/99300/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/99303/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19425"
 format: "pdf"
 ---
@@ -41,10 +41,14 @@ Champ d'application
 1
 Le présent règlement fixe les dispositions relatives à l'organisation des études
 et aux modalités d'évaluation et de certification des connaissances dans les
-filières de la formation professionnelle du Master pour l'enseignement dans
-les écoles du secondaire du degré I, du Diplôme pour l'enseignement dans les
-écoles du secondaire du degré I et les écoles de maturité et du Diplôme pour
-l'enseignement dans les écoles de maturité de la HEP-VS.
+filières de la formation professionnelle du diplôme d'enseignement pour le
+degré secondaire I, du diplôme d'enseignement pour le degré secondaire I et
+les écoles de maturité et du diplôme d'enseignement pour les écoles de
+maturité de la HEP-VS. 2
+1bis
+Les écoles de maturité comprennent les écoles du secondaire II général, à
+savoir les collèges cantonaux, les écoles de commerce à plein temps, de
+culture générale ainsi que les écoles préprofessionnelles. 2
 2
 Les modalités d'application sont précisées dans les directives des filières.
 Art. 2
@@ -55,17 +59,18 @@ Art. 3
 Durée de la formation
 1
 La formation à temps partiel dure au minimum six semestres pour les filières
-du Master pour l'enseignement dans les écoles du secondaire du degré I et
-pour le Diplôme pour l'enseignement dans les écoles du secondaire du degré I
-et les écoles de maturité et quatre semestres pour la filière du Diplôme pour
-l'enseignement dans les écoles de maturité.
+du diplôme d'enseignement pour le degré secondaire I et pour le diplôme
 
 419.108
--2La formation peut être prolongée de deux semestres au maximum.
+-2d'enseignement pour le degré secondaire I et les écoles de maturité et quatre
+semestres pour la filière du diplôme d'enseignement pour les écoles de
+maturité. 2
+2
+La formation peut être prolongée de deux semestres au maximum. Un
+dépassement de cette durée entraîne l'échec définitif. 2
 3
 La direction HEP-VS statue sur les demandes de prolongation ou de
-réduction particulières.1
-2
+réduction particulières. 1
 
 Section 2:
 
@@ -86,56 +91,39 @@ HEP-VS.
 3
 L'étudiant est tenu de communiquer à la HEP-VS son statut au début de
 chaque semestre de la formation.
-Art. 5
+Art. 5 2
 Commission d'admission
 La Commission d'admission statue sur le dossier de chaque candidat et
 prononce:
 a) l'admission sans réserve;
 b) l'admission sous réserve de l'obtention du titre prérequis de la formation
 scientifique pour la date indiquée par la HEP-VS;
-c) l'admission différée et le report de l'entrée en formation;
-d) la non admission.
-Art. 6
-Admission différée et report de la formation
-1
-L'admission différée et le report de la formation existent lorsque le nombre
-de candidatures dépasse les capacités d'accueil de la HEP-VS.2
-2
-Le candidat au bénéfice d'une décision de report peut être ultérieurement
-réadmis sans réserve dans le cas où des places se libèrent avant le début de la
-formation.
-3 3
-...
-Art. 7
+c) la non-admission.
+Art. 6 1, 2
+Abrogé
+Art. 7 2
 
-Admission dans la filière Master pour l'enseignement dans les
-écoles du secondaire du degré I
+Admission dans la filière du diplôme d'enseignement pour le degré
+secondaire I
 1
-Pour être admis dans la filière Master pour l'enseignement dans les écoles du
-secondaire du degré I, le candidat à une formation mono-disciplinaire doit être
-titulaire d'un bachelor qui comptabilise au minimum 110 crédits ECTS dans
-une discipline enseignable.
+Pour être admis dans la filière du diplôme d'enseignement pour le degré
+secondaire I, le candidat à une formation monodisciplinaire doit être titulaire
+d'un bachelor qui comptabilise au minimum 110 crédits ECTS dans une
+discipline enseignable. 2
 2
 Dans le cas d'une formation bi-disciplinaire, le bachelor doit comptabiliser au
 minimum 100 crédits ECTS cumulés dans deux disciplines enseignables.
 Dans ce cas, chaque discipline doit comptabiliser au minimum 20 crédits
 ECTS.
-1
-
-Nouvelle teneur selon le ch. I de la modification du 12 mai 2010, en vigueur à partir du 1er août 2010 (BO No
-20/2010)
-2
-Nouvelle teneur selon le ch. I de la modification du 12 mai 2010, en vigueur à partir du 1er août 2010 (BO No
-20/2010)
-3
-Abrogé par le ch. I de la modification du 12 mai 2010, en vigueur à partir du 1er août 2010 (BO No 20/2010)
 
 419.108
 -3Art. 8
 
-Admission dans les filières du Diplôme pour l'enseignement dans
-les écoles du secondaire du degré I et les écoles de maturité et du
-Diplôme pour l'enseignement dans les écoles de maturité4
+1, 2
+
+Admission dans les filières du diplôme d'enseignement pour le
+degré secondaire I et les écoles de maturité et du diplôme
+d'enseignement pour les écoles de maturité
 1
 En vue de l'obtention d'un diplôme d'enseignement mono-disciplinaire, la
 discipline enseignable doit comptabiliser 90 crédits ECTS dont 30 crédits
@@ -150,21 +138,19 @@ Art. 9
 Les branches enseignables
 1
 Les branches enseignables suivantes sont offertes comme spécialisation
-didactique dans la filière du Master pour l'enseignement dans les écoles du
-secondaire du degré I: français (langue 1); français (langue 2); allemand
-(langue 1); allemand (langue 2); anglais; histoire; histoire et sciences des
-religions; géographie; mathématiques; biologie; chimie; physique;
-informatique; éducation physique; arts visuels; éducation musicale.
+didactique dans la filière du diplôme d'enseignement pour le degré secondaire
+I: français (langue 1); français (langue 2); allemand (langue 1); allemand
+(langue 2); anglais; histoire; religions; géographie; mathématiques; biologie;
+chimie; physique; informatique; sport; arts visuels; musique. 2
 2
 Les branches enseignables suivantes sont offertes comme spécialisation
-didactique dans les filières du Diplôme pour l'enseignement dans les écoles du
-secondaire du degré I et les écoles de maturité et du diplôme pour
-l'enseignement dans les écoles de maturité :français (langue 1); français
-(langue 2); allemand (langue 1); allemand (langue 2); anglais; espagnol;
-italien; latin; grec ancien; histoire; histoire et sciences des religions; histoire
-de l'art; géographie; mathématiques; biologie; chimie; physique; informatique;
-économie et droit; philosophie; pédagogie/psychologie; éducation physique;
-arts visuels; éducation musicale.
+didactique dans les filières du diplôme d'enseignement pour le degré
+secondaire I et les écoles de maturité et du diplôme d'enseignement pour les
+écoles de maturité:français (langue 1); français (langue 2); allemand (langue
+1); allemand (langue 2); anglais; espagnol; italien; latin; grec; histoire;
+religions; géographie; mathématiques; biologie; chimie; physique;
+informatique; économie et droit; philosophie; pédagogie/psychologie; sport;
+arts visuels; musique. 2
 3
 D'autres disciplines peuvent être reconnues comme branches enseignables
 par le DECS sans permettre l'obtention d'une reconnaissance intercantonale.
@@ -174,9 +160,9 @@ modifier cette liste.
 Art. 10
 Formation combinée et polyvalence dans l'employabilité
 1
-Le Diplôme pour l'enseignement dans les écoles du secondaire du degré I et
-les écoles de maturité développe les compétences professionnelles requises
-par les deux degrés aux niveaux pédagogique, didactique et pratique.
+Le diplôme d'enseignement pour le degré secondaire I et les écoles de
+maturité développe les compétences professionnelles requises par les deux
+degrés aux niveaux pédagogique, didactique et pratique. 2
 2
 En fonction des disciplines figurant sur le titre prérequis de la formation
 universitaire ou polytechnique, la partie relative aux écoles du secondaire du
@@ -188,19 +174,16 @@ Titres universitaires et polytechniques particuliers
 Les titres universitaires et polytechniques délivrés antérieurement au système
 des crédits ECTS sont examinés par la Commission d'admission qui statue sur
 les équivalences.
-4
-
-Nouvelle teneur selon le ch. I de la modification du 12 mai 2010, en vigueur à partir du 1er août 2010 (BO No
-20/2010)
+2
+La reconnaissance de titres académiques étrangers par la HEP-VS se fonde
+sur les recommandations de la Conférence des recteurs des Universités suisses
 
 419.108
--4Les titres délivrés par une haute école étrangère sont à soumettre à expertise
-auprès de la Conférence suisse des directeurs de l'instruction publique (CDIP)
-qui statue sur les équivalences.
-3
-La commission cantonale des équivalences statue sur les cas particuliers.5
-2
+-42
 
+(CRUS).
+3
+La commission cantonale des équivalences statue sur les cas particuliers. 1
 Art. 12
 Compétences langagières dans les langues d'enseignement.
 1
@@ -212,7 +195,8 @@ En principe, l'étudiant doit être en mesure de suivre les enseignements des
 différents domaines de formation dans les deux langues cantonales.
 3
 Le niveau de compétences attendu est le B2 tel que prévu dans le portfolio
-européen des langues.
+européen des langues. La direction de la HEP-VS peut faire évaluer ce niveau
+de compétences attendu. 2
 4
 L'étudiant optant pour une discipline enseignable correspondant à une langue
 vivante doit avoir les compétences langagières tant expressives que réceptives
@@ -225,6 +209,7 @@ Organisation des études
 
 Art. 13
 Dispositif général de formation
+1
 Le plan d'études s'organise en domaines de formation composés de modules
 de trois types:
 a) des modules organisés en présentiel en principe sur l'un des sites de la
@@ -234,18 +219,29 @@ en présentiel en principe sur l'un des sites de la HEP-VS et de la formation
 à distance réalisée à l'aide d'une plate-forme virtuelle de travail;
 c) des modules organisés sous forme de stages en principe dans les
 établissements valaisans.
-Art. 14
-Equivalences pour des modules du plan d'études
-1
-La direction HEP-VS statue sur les demandes de reconnaissance
-d'équivalences liées à des modules du plan d'études.
 2
-Les demandes doivent être déposées conformément à la procédure décrite et
-aux délais donnés par la direction HEP-VS.
+Chaque module est rattaché à des crédits ECTS. Un crédit ECTS correspond
+à une prestation d'études qui peut être effectuée en 30 heures de travail
+environ. 2
+Art. 14 2
+1
+
+Prise en compte des études déjà effectuées
+
+L'étudiant peut présenter auprès de la direction HEP-VS une demande de
+prise en compte des études déjà effectuées. 2
+2
+En règle générale, la prise en compte des études déjà effectuées se fonde sur
+les normes de la CDIP en la matière. 2
 3
-Les descriptifs des modules servent de références dans le traitement des
-demandes d'équivalences.
-Art. 15
+La direction HEP-VS statue sur les demandes de prise en compte des études
+déjà effectuées. 2
+4
+Les demandes doivent être déposées conformément à la procédure décrite et
+aux délais donnés par la direction HEP-VS. 2
+
+419.108
+-5Art. 15
 
 Organisation particulière du domaine de formation «Introduction
 aux études et à la profession»
@@ -256,13 +252,7 @@ a) le démarrage de la formation par une présentation des différents dispositi
 de formation et une préparation à leur intégration;
 b) la connaissance du système scolaire que les étudiants intégreront (entre
 autres dans la formation de terrain) et le cadre institutionnel y relatif;
-5
-
-Nouvelle teneur selon le ch. I de la modification du 12 mai 2010, en vigueur à partir du 1er août 2010 (BO No
-20/2010)
-
-419.108
--5c) les débuts de la pratique enseignante.
+c) les débuts de la pratique enseignante.
 2
 Le module de ce domaine de formation est organisé conjointement par la
 HEP-VS et les services employeurs valaisans pour tous les candidats admis
@@ -273,11 +263,11 @@ Art. 16
 Organisation particulière des domaines de formation
 1
 Certains modules peuvent intervenir dans le cadre de collaboration entre
-hautes écoles pédagogiques ou d'autres instituts de formation.
+hautes écoles. 2
 2
-Les modules confiés à d'autres instituts de formation peuvent être organisés
-dans leurs infrastructures et peuvent être anticipés ou retardés par rapport au
-plan d'étude valaisan.6
+Les modules confiés à d'autres hautes écoles peuvent être organisés dans
+leurs infrastructures et peuvent être anticipés ou retardés par rapport au plan
+d'études de la HEP-VS. 1,2
 
 Section 4:
 
@@ -291,12 +281,12 @@ fixées par la HEP-VS; ce document qui précise notamment les modalités
 d'évaluation et de validation, est communiqué aux étudiants au début du
 semestre.
 2
-Pour les semestres 1 à 5 pour la filière du Master pour l'enseignement dans
-les écoles du secondaire du degré I, respectivement 1 à 3 pour les filières du
-Diplôme pour l'enseignement dans les écoles du secondaire du degré I et les
-écoles de maturité et du Diplôme pour l'enseignement dans les écoles de
-maturité, chaque module est évalué au plus tard durant la session d'examen
-qui suit le semestre auquel le module est administrativement rattaché.
+Pour les semestres 1 à 5 pour la filière du diplôme d'enseignement pour le
+degré secondaire I, respectivement 1 à 3 pour les filières du diplôme
+d'enseignement pour le degré secondaire I et les écoles de maturité et du
+diplôme d'enseignement pour les écoles de maturité, chaque module est évalué
+au plus tard durant la session d'examen qui suit le semestre auquel le module
+est administrativement rattaché. 2
 3
 La direction de la HEP-VS fixe les délais d'obtention des crédits des modules
 des semestres 5 (remédiation) et 6, respectivement 3 (remédiation) et 4.
@@ -311,7 +301,10 @@ Art. 19
 Exclusion des filières
 L'étudiant est exclu de la filière dans les cas suivants:
 a) échec définitif à un module du plan d'études;
-b) non-obtention des crédits nécessaires exigés dans le plan d'études.
+b) non-obtention des crédits nécessaires exigés dans le plan d'études;
+
+419.108
+-6c) dépassement du nombre maximal de semestres. 2
 
 Section 5:
 
@@ -321,25 +314,13 @@ Art. 20
 Admission
 1
 L'inscription à l'évaluation finale est de la responsabilité de l'étudiant selon la
-procédure et les délais définis par la direction de la HEP-VS.7
-2 8
-...
-6
-
-Nouvelle teneur selon le ch. I de la modification du 12 mai 2010, en vigueur à partir du 1er août 2010 (BO No
-20/2010)
-7
-Nouvelle teneur selon le ch. I de la modification du 12 mai 2010, en vigueur à partir du 1er août 2010 (BO No
-20/2010)
-8
-Abrogé par le ch. I de la modification du 12 mai 2010, en vigueur à partir du 1er août 2010 (BO No 20/2010)
-
-419.108
--6L'étudiant qui souhaite différer la passation de l'une ou l'autre des parties de
+procédure et les délais définis par la direction de la HEP-VS. 1
+2
+Abrogé 1
+3
+L'étudiant qui souhaite différer la passation de l'une ou l'autre des parties de
 l'évaluation finale doit en faire la demande par courrier recommandé à la
 direction de la HEP-VS dans les délais impartis par celle-ci.
-3
-
 Art. 21
 L'examen de terrain
 1
@@ -360,10 +341,12 @@ La commission d'experts de la soutenance du bilan de compétences est
 composée de deux formateurs HEP qui statuent à l'unanimité.
 Art. 23
 La soutenance d'un mémoire professionnel
-Le jury est composé de:
-a) un directeur du mémoire, qui en assume la présidence;
-b) un expert de la HEP-VS;
-c) un lecteur externe.
+1
+Le jury est composé du directeur du mémoire, qui en assume la présidence,
+et d'un lecteur externe. 2
+2
+Les membres du jury statuent à l'unanimité. Dans le cas contraire, l'avis du
+lecteur externe est prépondérant. 2
 
 Section 6:
 
@@ -371,15 +354,20 @@ Etudiants
 
 Art. 24
 Devoirs
-Les manquements aux réglementations et directives de la HEP-VS peuvent en
-fonction de leur gravité aller de l'avertissement à l'exclusion.
+1
+Les manquements aux réglementations et directives de la HEP-VS peuvent
+en fonction de leur gravité aller de l'avertissement à l'exclusion.
+2
+En cas de fraude ou de tentative de fraude et en cas de plagiat, l'étudiant se
+voit attribuer la qualification «F» à l'évaluation du cours ou du stage. 2
 Art. 25
 Communications internes
 1
 Les communications internes tant administratives que pédagogiques se font
 prioritairement par voie électronique.
-2
-Seuls les documents à caractère officiel sont transmis par courrier postal.
+
+419.108
+-7Seuls les documents à caractère officiel sont transmis par courrier postal.
 3
 L'étudiant est tenu d'utiliser l'adresse électronique que lui fournit la HEP-VS
 pour toutes communications internes à la formation; il se doit de consulter
@@ -390,20 +378,19 @@ Le dispositif général de formation faisant appel de façon régulière aux
 technologies de l'information et de la communication électroniques, l'étudiant
 est tenu de disposer du matériel technique requis par ce dispositif et de signer
 la «charte informatique».
+2
+
 Art. 26
 Ecolage et immatriculation
 1
 L'écolage/immatriculation semestrielle s'élève à 500 francs.
-
-419.108
--7Les frais de matériel s'élèvent semestriellement à 100 francs.
+2
+Les frais de matériel s'élèvent semestriellement à 100 francs.
 3
 Ces sommes sont facturées semestriellement à l'étudiant par la HEP-VS.
 4
 Le non-paiement des factures dans les délais impartis sans motifs justifiés
 peut entraîner la suspension du droit à la fréquentation de la formation.
-2
-
 Art. 27
 
 Interruption définitive ou provisoire de la formation pour motifs
@@ -439,4 +426,23 @@ Ainsi adopté en Conseil d'Etat à Sion, le 24 juin 2009.
 Le président du Conseil d'Etat: Claude Roch
 Le chancelier d'Etat: Henri v. Roten
 
+419.108
+-8Intitulé et modifications
+1
+
+Modification du 12.05.2010
+2
+Modification du 29.05.2013
+
 Powered by TCPDF (www.tcpdf.org)
+
+Publication
+RO/VS 2009,280
+BO No 20/2010
+BO No 24/2013
+
+Entrée en
+vigueur
+1.08.2009
+1.08.2010
+1.08.2013
