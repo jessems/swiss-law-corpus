@@ -1,0 +1,826 @@
+---
+jurisdiction: "AG"
+number: "612.300"
+title: "Gesetz über die wirkungsorientierte Steuerung von Aufgaben und Finanzen"
+lang: "de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/6355/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/1677"
+format: "pdf"
+---
+
+612.300
+
+Gesetz
+über die wirkungsorientierte Steuerung von Aufgaben und
+Finanzen (GAF)
+Vom 5. Juni 2012 (Stand 1. August 2013)
+
+Der Grosse Rat des Kantons Aargau,
+gestützt auf die §§ 86 Abs. 1, 94 Abs. 1, 97 Abs. 1 und 117 Abs. 1 der Kantonsverfassung,
+beschliesst:
+
+1. Einleitung
+§ 1
+Gegenstand und Geltungsbereich
+1
+Dieses Gesetz regelt die Planung, Steuerung und Berichterstattung der Aufgabenerfüllung und Finanzen, die Verpflichtungskredite und Finanzreferenden sowie die
+Grundsätze der Rechnungslegung und des Rechnungswesens.
+2
+Es gilt für den Grossen Rat, den Regierungsrat und die Gerichte mit ihren jeweiligen Verwaltungen sowie die Finanzkontrolle und die beauftragte Person für Öffentlichkeit und Datenschutz.
+3
+Vom Geltungsbereich dieses Gesetzes ausgenommen sind die selbständigen Anstalten.
+§ 2
+Grundsätze der Aufgabenerfüllung
+1
+Die Steuerung der Aufgabenerfüllung erfolgt zusammen mit der Festlegung der
+Finanzen. Aufgaben und Finanzen sind miteinander zu verknüpfen.
+2
+Die zur Erfüllung der Aufgaben erbrachten Leistungen (Geld-, Sach- oder Dienstleistungen) sind auf ihre Wirksamkeit und Wirtschaftlichkeit zu überprüfen. Die
+Aufgaben sind mit dem besten Kosten-Nutzen-Verhältnis zu erfüllen.
+3
+Aufgaben sind auf ihre Notwendigkeit und Tragbarkeit zu prüfen. Neue Aufgaben
+sind nach Massgabe ihrer Wichtigkeit und Dringlichkeit sowie unter Berücksichtigung der wirtschaftlichen, sozialen und ökologischen Entwicklung anzugehen.
+* Änderungstabellen am Schluss des Erlasses
+AGS 2013/1-9
+
+1
+
+612.300
+§ 3
+Ziele der Aufgaben- und Finanzpolitik
+1
+Bei der Sicherstellung der Aufgabenerfüllung sind längerfristig folgende finanzpolitischen Ziele zu berücksichtigen:
+a)
+eine stabile und wenn möglich sinkende Staatsquote,
+b)
+eine stabile und wenn möglich sinkende Steuerquote,
+c)
+eine auf Dauer ausgeglichene Finanzierungsrechnung,
+d)
+das Abtragen der Verpflichtungen,
+e)
+das Abtragen der bisherigen Fehlbeträge der Finanzierungsrechnung,
+f)
+der Ausgleich von konjunkturellen Schwankungen im Finanzhaushalt.
+2
+Im Aufgaben- und Finanzplan sowie im Jahresbericht mit Jahresrechnung wird
+über das Erreichen dieser Ziele Rechenschaft abgelegt. Bei Abweichungen sind
+Massnahmen zu ergreifen.
+§ 4
+Verursacherfinanzierung und Vorteilsabgeltung
+Verursachende und Nutzniessende besonderer Leistungen des Staats haben in der
+Regel die zumutbaren Kosten zu tragen.
+2
+Besondere wirtschaftliche Vorteile aus öffentlichen Einrichtungen oder Anordnungen sind abzugelten.
+3
+Voraussetzungen und Ausmass von Verursacherfinanzierungen und Vorteilsabgeltungen werden durch Gesetz oder bei Gebühren gemäss § 82 Abs. 1 lit. f der Kantonsverfassung durch Dekret bestimmt.
+1
+
+§ 5
+Grundsätze der Aufgabenteilung
+1
+Öffentliche Aufgaben sind nach dem Grundsatz der Subsidiarität jenem Gemeinwesen zuzuordnen, das sie am besten erfüllen kann. Verbundaufgaben sind nur dann
+zu führen, wenn eine vollständige Zuordnung der Aufgabe oder von Teilaufgaben
+nicht möglich ist.
+2
+Die Finanzierung erfolgt durch das für die Ausgestaltung der Aufgabe und deren
+Vollzug zuständige Gemeinwesen. Bei Verbundaufgaben wird die Finanzierung im
+Ausmass der Entscheid- und Vollzugskompetenz zwischen den Gemeinwesen aufgeteilt.
+3
+Aufgabenverschiebungen zwischen den Gemeinwesen erfolgen in der Regel unter
+Ausgleich der finanziellen Auswirkungen.
+§ 6
+Voraussetzungen der Aufwandtätigung
+Ein zu tätigender Aufwand bedarf folgender Voraussetzungen:
+a)
+Rechtsgrundlage,
+b)
+Finanzielle Mittel des Budgets (Budgetmittel),
+c)
+Verpflichtungskredit, wenn gemäss den §§ 24 ff. notwendig,
+d)
+Ausgabenkompetenz gemäss den §§ 30 ff.,
+e)
+Höherverschuldungskompetenz, wenn gemäss § 33 notwendig.
+
+1
+
+2
+
+612.300
+2. Planung und Steuerung
+2.1. Entwicklungsleitbild und Planungsberichte
+§ 7
+Entwicklungsleitbild
+1
+Der Regierungsrat legt zu Beginn der Legislaturperiode das Entwicklungsleitbild
+mit folgendem Inhalt fest:
+a)
+auf rund 10 Jahre ausgerichtete Entwicklungsszenarien des Kantons,
+b)
+politische Ausrichtungen und Strategien.
+2
+Der Regierungsrat bringt dem Grossen Rat das Entwicklungsleitbild zur Kenntnis.
+§ 8
+Planungsberichte
+Der Regierungsrat kann dem Grossen Rat Planungsberichte zu neuen oder wesentlichen Veränderungen von kantonalen Aufgaben zur Genehmigung unterbreiten. Der
+Grosse Rat kann Änderungen verlangen.
+2
+Der Grosse Rat kann Planungsberichte verlangen.
+3
+Der Planungsbericht legt die strategischen Ausrichtungen fest, soweit diese in der
+Kompetenz des Grossen Rats liegen.
+4
+Er enthält folgende Angaben:
+a)
+Notwendigkeit und Ziele der Veränderungen,
+b)
+Organisation und Standard der Aufgabenerfüllung,
+c)
+zu schaffende oder zu ändernde Rechtsgrundlagen,
+d)
+zu schaffende oder zu ändernde Aufgabenbereiche oder Leistungsgruppen,
+e)
+notwendige Ressourcen,
+f)
+das weitere Vorgehen.
+5
+Die Beschlüsse des Grossen Rats wirken als Richtlinie, von der nur in begründeten
+Fällen abgewichen werden darf.
+1
+
+2.2. Aufgaben- und Finanzplan
+§ 9
+Steuerungsebenen
+1
+Die staatlichen Aufgaben sind in Aufgabenbereichen zusammengefasst. Die Aufgabenbereiche sind in Leistungsgruppen unterteilt.
+2
+Der Grosse Rat steuert die Aufgabenbereiche auf Antrag des Büros des Grossen
+Rats, des Regierungsrats, der Justizleitung, der Finanzkontrolle und der beauftragten
+Person für Öffentlichkeit und Datenschutz. Er weist sie dem Büro des Grossen Rats,
+dem Regierungsrat, der Justizleitung, der beauftragten Person für Öffentlichkeit und
+Datenschutz oder der Finanzkontrolle zum Vollzug zu.
+3
+Die für einen Aufgabenbereich zuständige Instanz legt mit dem Aufgaben- und
+Finanzplan die Leistungsgruppen fest.
+3
+
+612.300
+4
+
+Der Grosse Rat legt die Aufgabenbereiche durch Dekret fest und weist sie dem
+Büro des Grossen Rats, dem Regierungsrat beziehungsweise der Justizleitung zum
+Vollzug zu. Die Finanzkontrolle und die beauftragte Person für Öffentlichkeit und
+Datenschutz bilden je einen eigenen Aufgabenbereich.
+
+§ 10
+Prozess der Steuerung
+Der Regierungsrat, das Büro des Grossen Rats, die Justizleitung, die Finanzkontrolle und die beauftragte Person für Öffentlichkeit und Datenschutz erarbeiten jährlich für die ihnen zugewiesenen Aufgabenbereiche den Aufgaben- und Finanzplan.
+2
+Der Regierungsrat koordiniert das Verfahren und unterbreitet den Aufgaben- und
+Finanzplan dem Grossen Rat.
+3
+Der Regierungsrat leitet dabei die Pläne der ihm nicht zugewiesenen Aufgabenbereiche unverändert dem Grossen Rat weiter. Er kann Bemerkungen und abweichende Anträge formulieren.
+4
+Im Aufgabenbereich der Gerichte darf die Steuerung durch den Grossen Rat die
+richterliche Unabhängigkeit nicht beeinträchtigen.
+5
+Im Aufgabenbereich der beauftragten Person für Öffentlichkeit und Datenschutz
+darf die Steuerung durch den Grossen Rat die Unabhängigkeit nicht beeinträchtigen.
+6
+Die zuständigen Instanzen legen nach Massgabe der Aufgabenbereiche die Pläne
+und Berichte der Leistungsgruppen fest.
+1
+
+§ 11
+Aufgaben- und Finanzplan
+Der Aufgaben- und Finanzplan setzt sich aus den Aufgabenbereichsplänen zusammen. Ein Aufgabenbereichsplan umfasst das Budgetjahr und drei Planjahre mit
+den aufgabenseitigen und finanziellen Steuergrössen sowie weiteren Angaben.
+2
+Die aufgabenseitigen Steuergrössen pro Steuerungsebene sind
+a)
+Entwicklungsschwerpunkte,
+b)
+Wirkungsziele beziehungsweise Leistungsziele.
+3
+Die finanziellen Steuergrössen pro Steuerungsebene sind
+a)
+das Globalbudget mit dem leistungsabhängigen Aufwand und Ertrag in der
+Erfolgsrechnung,
+b)
+der leistungsunabhängige Aufwand und Ertrag in der Erfolgsrechnung,
+c)
+die Investitionsrechnung.
+4
+Der Grosse Rat legt die Definitionen und Abgrenzungen der finanziellen Steuergrössen durch Dekret fest.
+5
+Ein Aufgabenbereichsplan beinhaltet als weitere Angaben zur Information die
+Umfeldentwicklung, den Stellenplan und den Personalaufwand sowie Details zu den
+Finanzen.
+1
+
+4
+
+612.300
+§ 12
+Planjahre
+1
+Der Grosse Rat genehmigt die Planjahre. Dabei kann er Änderungen vornehmen
+und für den nächsten Aufgaben- und Finanzplan eigene Vorstellungen formulieren.
+2
+Die Planjahre gelten für den nächsten Aufgaben- und Finanzplan als Richtlinie.
+§ 13
+Budget
+Der Grosse Rat beschliesst das Budget, das aus den aufgabenseitigen und den finanziellen Steuergrössen im Budgetjahr besteht. Bei den finanziellen Steuergrössen
+beschliesst er jeweils den Saldo. Nicht geplanter Ertrag darf nur zur Finanzierung
+des dafür notwendigen Aufwands verwendet werden.
+2
+Der Grosse Rat beschliesst die durchschnittliche prozentuale Veränderung der
+Löhne, die Höhe des Steuerfusses und die Aufnahme fremder Gelder.
+3
+Mit dem Budgetbeschluss ermächtigt der Grosse Rat die zuständigen Instanzen, die
+Erfolgs- beziehungsweise Investitionsrechnung bis zum beschlossenen Betrag zu
+belasten, oder er verpflichtet sie, einen Ertragsüberschuss zu erzielen.
+4
+Solange der Grosse Rat das Budget nicht beschlossen hat, können der Regierungsrat, das Büro des Grossen Rats, die Justizleitung, die Finanzkontrolle und die beauftragte Person für Öffentlichkeit und Datenschutz unter Vorbehalt von § 33 Abs. 3
+den für die Leistungserbringung unerlässlichen Aufwand tätigen.
+1
+
+§ 14
+Kompensation und Verschiebung
+1
+Zur Erfüllung der Aufgaben kann das beschlossene Budget pro einzelne finanzielle
+Steuergrösse innerhalb eines Aufgabenbereichs kompensiert werden. Davon ausgenommen ist die Kompensation von Verpflichtungskrediten im Globalbudget und
+umgekehrt.
+2
+Im beschlossenen Budget kann der Regierungsrat aufwandseitige Globalbudgets
+und Investitionen von gesamthaft Fr. 10 Mio. und je Aufgabenbereich maximal
+Fr. 5 Mio. zwischen den ihm zugewiesenen Aufgabenbereichen verschieben. Verschiebungen zwischen den Steuergrössen sind nicht zulässig.
+§ 15
+Übertragung und Rücklagen
+Nicht verwendete Teile der Investitionsrechnung und nicht verwendete Teile von
+bewilligten Verpflichtungskrediten im Globalbudget können auf das folgende Budgetjahr übertragen werden.
+2
+Der Grosse Rat legt jene Aufgabenbereiche fest, in denen aus zweckgebundenen
+Ertragsüberschüssen Rücklagen gebildet werden können.
+1
+
+5
+
+612.300
+§ 16
+Nachtragskredit und Anpassung Steuergrössen
+1
+Zeichnet sich ab, dass in einem Aufgabenbereich die beschlossenen Budgetmittel
+des Globalbudgets oder der Investitionsrechnung zur Zielerreichung nicht ausreichen, ist rechtzeitig eine Anpassung der aufgabenseitigen Steuergrössen oder ein
+Nachtragskredit zu beantragen. Der Grosse Rat regelt das Verfahren durch Dekret.
+2
+Reicht der leistungsunabhängige Aufwand und Ertrag zur Aufgabenerfüllung nicht
+aus, ist kein Nachtragskredit zu beantragen.
+§ 17
+Zuständigkeit bei dringenden Massnahmen
+Der Regierungsrat kann notwendige Budgetmittel und Verpflichtungskredite für
+Massnahmen, die keinen Aufschub ertragen, vorzeitig freigeben. Er holt vorgängig,
+wenn zeitlich möglich, die Ermächtigung des zuständigen Organs des Grossen Rats
+ein.
+2
+Der Regierungsrat unterbreitet vorzeitig freigegebene Budgetmittel und Verpflichtungskredite dem Grossen Rat zur nachträglichen Bewilligung.
+1
+
+2.3. Jahresbericht mit Jahresrechnung
+§ 18
+Prozess und Steuerungsebenen
+1
+Der Regierungsrat, das Büro des Grossen Rats, die Justizleitung, die Finanzkontrolle und die beauftragte Person für Öffentlichkeit und Datenschutz erarbeiten für
+die ihnen zugewiesenen Aufgabenbereiche den Jahresbericht. Der Regierungsrat
+koordiniert das Verfahren und unterbreitet den Jahresbericht zusammen mit der
+Jahresrechnung dem Grossen Rat zur Genehmigung.
+2
+Für die Steuerungsebenen und den Prozess der Steuerung kommen sinngemäss die
+§§ 9 und 10 zur Anwendung.
+§ 19
+Jahresbericht mit Jahresrechnung
+Der Jahresbericht setzt sich zusammen aus den Berichten zu den Aufgabenbereichen. Ein Aufgabenbereichsbericht umfasst die gleichen Steuergrössen wie der Aufgaben- und Finanzplan sowie weitere Angaben.
+2
+Ein Aufgabenbereichsbericht beinhaltet:
+a)
+Stand der Steuergrössen,
+b)
+wesentliche Abweichungen zum Budget mit Begründung,
+c)
+Stellenbestand, Personalaufwand und Kennzahlen zum Personalbereich als
+weitere Angaben zur Information.
+1
+
+6
+
+612.300
+3
+
+Die Jahresrechnung umfasst:
+a)
+Bilanz,
+b)
+Erfolgsrechnung,
+c)
+Investitionsrechnung,
+d)
+Finanzierungsrechnung,
+e)
+Eigenkapitalnachweis,
+f)
+Geldflussrechnung,
+g)
+Anhang.
+
+2.4. Schuldenbremse
+§ 20
+Schuldenbremse
+1
+Massgeblich für die Schuldenbremse ist die Finanzierungsrechnung. Der Grosse
+Rat regelt die Einzelheiten der Finanzierungsrechnung durch Dekret. Bei der Finanzierungsrechnung werden Darlehen und Beteiligungen nicht eingerechnet.
+2
+Ergibt sich mit Abschluss der Jahresrechnung ein Fehlbetrag der Finanzierungsrechnung, sind Budgetjahr und Planjahre ab dem übernächsten Jahr so auszugestalten, dass der Fehlbetrag in Raten von mindestens 20 % vom ursprünglichen Betrag
+abgetragen wird.
+3
+Wenn die Wirtschaftsentwicklung im Budgetjahr oder im Jahr davor rezessiv ist,
+kann mit Beschluss des Grossen Rats über das Budget die Abtragung ausgesetzt
+werden, wobei sich die Abtragungsdauer um die entsprechende Anzahl Jahre verlängert.
+4
+Die Wirtschaftsentwicklung ist rezessiv, wenn die reale Wirtschaftsentwicklung
+bei null Prozent oder tiefer liegt.
+5
+Der Grosse Rat kann das Budget, das zu einem Fehlbetrag der Finanzierungsrechnung führt, nur mit absoluter Mehrheit aller Mitglieder beschliessen.
+§ 21
+Ausgleichsreserve
+1
+Die Ausgleichsreserve dient zum Ausgleich von Fehlbeträgen der Finanzierungsrechnung bei konjunkturellen Schwankungen.
+2
+Der Grosse Rat entscheidet über Äufnung oder Auflösung der Ausgleichsreserve.
+
+7
+
+612.300
+3. Verpflichtungskredit und Finanzreferenden
+3.1. Allgemeines
+§ 22
+Einheit des Zwecks
+1
+In einem Verpflichtungskredit und zur Festlegung der Ausgabenkompetenz gemäss
+§ 31 wird jener Aufwand zusammengerechnet, der sich gegenseitig bedingt oder
+einem bestimmten Zweck dient.
+§ 23
+Einmaliger und wiederkehrender Aufwand
+1
+Einmaliger Aufwand wird in einem bestimmten Zeitraum getätigt. Im Zeitpunkt
+der Beschlussfassung steht die Gesamtsumme fest.
+2
+Wiederkehrender Aufwand wird unbefristet getätigt. Im Zeitpunkt der Beschlussfassung steht die jährliche Höhe fest.
+
+3.2. Verpflichtungs- und Zusatzkredit
+§ 24
+Verpflichtungskredit
+1
+Mehrjährige finanzielle Verpflichtungen werden in einem Verpflichtungskredit
+geführt. Mit dem Verpflichtungskredit wird ein Vorhaben genehmigt und die mehrjährige Bindung von Finanzen aufgezeigt.
+2
+Ein Verpflichtungskredit ist insbesondere auch notwendig für
+a)
+die Zusicherung von Beiträgen, die erst in einem späteren Rechnungsjahr
+ausgerichtet werden,
+b)
+mehrjährige Pilotvorhaben für neue staatliche Leistungsangebote und Projektstellen,
+c)
+Bürgschaften und Garantien.
+3
+Ein Verpflichtungskredit für gebundenen jährlich wiederkehrenden Aufwand gemäss § 30 Abs. 3 ist nur notwendig, wenn dieser in Verbindung mit einem Verpflichtungskredit für einen einmaligen Aufwand anfällt.
+4
+Kein Verpflichtungskredit ist notwendig, wenn der Aufwand gesetzlich bestimmt
+ist.
+§ 25
+Formen der Verpflichtungskredite
+Verpflichtungskredite werden als Objekt- oder als Rahmenkredit beschlossen.
+2
+Der Objektkredit gibt die Ermächtigung, für ein Einzelvorhaben bis zum bewilligten Betrag Verpflichtungen einzugehen.
+1
+
+8
+
+612.300
+3
+
+Der Rahmenkredit gibt die Ermächtigung, für mehrere in einem Programm zusammengefasste Einzelvorhaben bis zum bewilligten Betrag Verpflichtungen einzugehen.
+
+§ 26
+Berechnung von Verpflichtungskrediten
+Bei der Berechnung der Höhe von Verpflichtungskrediten wird nur der Aufwand
+berücksichtigt.
+2
+Einmaliger und wiederkehrender Aufwand werden im Beschluss zum Verpflichtungskredit separat ausgewiesen.
+3
+Der Grosse Rat erlässt die Bestimmungen über Form und Inhalt von Verpflichtungskrediten durch Dekret.
+1
+
+§ 27
+Berechnung der Kreditkompetenzsumme
+1
+Für die Festlegung der Zuständigkeit bei der Bewilligung von Verpflichtungskrediten wird die Kreditkompetenzsumme berechnet.
+2
+Neuer jährlich wiederkehrender Aufwand eines Verpflichtungskredits wird mit
+dem Faktor 10 multipliziert und ergibt zusammen mit dem einmaligen Aufwand des
+Verpflichtungskredits die Kreditkompetenzsumme.
+§ 28
+Zuständigkeiten und Abrechnung
+Verpflichtungskredite sind ab einer Kreditkompetenzsumme von Fr. 250'000.–
+nötig.
+2
+Der Regierungsrat beschliesst Verpflichtungskredite in seinen Aufgabenbereichen
+bis zu einer Kreditkompetenzsumme von Fr. 2 Mio., wenn gesetzlich nichts anderes
+bestimmt ist.
+3
+Die Justizleitung beschliesst Verpflichtungskredite in ihrem Aufgabenbereich bis
+zu einer Kreditkompetenzsumme von Fr. 750'000.–, wenn gesetzlich nichts anderes
+bestimmt ist.
+4
+Das Büro des Grossen Rats beschliesst Verpflichtungskredite in seinem Aufgabenbereich bis zu einer Kreditkompetenzsumme von Fr. 500'000.–, wenn gesetzlich
+nichts anderes bestimmt ist.
+5
+Der Grosse Rat beschliesst die übrigen Verpflichtungskredite. Verpflichtungskredite ab einer Kreditkompetenzsumme von Fr. 5 Mio. werden dem Grossen Rat mit
+separater Botschaft unterbreitet, wenn gesetzlich nichts anderes bestimmt ist.
+6
+Der Regierungsrat leitet die Anträge des Büros des Grossen Rats, der Justizleitung,
+der Finanzkontrolle und der beauftragten Person für Öffentlichkeit und Datenschutz
+unverändert weiter. Er kann Bemerkungen und abweichende Anträge formulieren.
+7
+Die Abrechnung eines Verpflichtungskredits wird derselben Instanz zur Kenntnis
+gebracht, die den Verpflichtungskredit beschlossen hat, und zwar in der Regel zusammen mit der Jahresrechnung.
+1
+
+9
+
+612.300
+§ 29
+Zusatzkredit
+1
+Zeigt sich, dass der bewilligte Verpflichtungskredit nicht ausreicht, ist ein Zusatzkredit zu beantragen.
+2
+Für Mehraufwand muss kein Zusatzkredit angefordert werden, falls die Kreditbewilligung eine Anpassungsklausel enthält.
+3
+Bereits bewilligte Verpflichtungskredite in der Kompetenz des Regierungsrats, bei
+denen durch den Zusatzkredit die Kreditkompetenzsumme von Fr. 2,2 Mio. überschritten wird, sind dem Grossen Rat zur Bewilligung zu unterbreiten.
+4
+Bereits bewilligte Verpflichtungskredite in der Kompetenz der Justizleitung, bei
+denen durch den Zusatzkredit die Kreditkompetenzsumme von Fr. 825'000.– überschritten wird, sind dem Grossen Rat zur Bewilligung zu unterbreiten.
+5
+Bereits bewilligte Verpflichtungskredite in der Kompetenz des Büros des Grossen
+Rats, bei denen durch den Zusatzkredit die Kreditkompetenzsumme von
+Fr. 550'000.– überschritten wird, sind dem Grossen Rat zur Bewilligung zu unterbreiten.
+6
+Bereits bewilligte Verpflichtungskredite, bei denen durch den Zusatzkredit die
+Kreditkompetenzsumme von Fr. 5,5 Mio. überschritten wird, sind dem Grossen Rat
+mit separater Botschaft zu unterbreiten.
+
+3.3. Ausgabenreferendum
+§ 30
+Ausgabe
+1
+Als Ausgabe gilt die Verwendung von Finanzvermögen zur Erfüllung öffentlicher
+Zwecke.
+2
+Eine Ausgabe gilt als neu, wenn in Bezug auf den damit verfolgten Zweck, den
+Umfang, den Zeitpunkt der Vornahme oder andere wesentliche Modalitäten eine
+verhältnismässig grosse Handlungsfreiheit besteht.
+3
+Gebunden ist eine Ausgabe, wenn sie nicht neu ist.
+§ 31
+Verfahren des Ausgabenreferendums
+Neue einmalige Ausgaben über Fr. 5 Mio. respektive neue jährlich wiederkehrende
+Ausgaben über Fr. 0.5 Mio., die gemäss § 63 Abs. 1 lit. d der Kantonsverfassung
+dem fakultativen Referendum unterliegen, beschliesst der Grosse Rat aufgrund einer
+besonderen Vorlage.
+2
+Massgebend für die Unterstellung eines Vorhabens unter das Ausgabenreferendum
+ist der Betrag der Nettobelastung des Kantons nach Abzug der im Zeitpunkt der
+Beschlussfassung feststehenden Leistungen Dritter. Fallen bei einem Vorhaben einmalige und wiederkehrende Ausgaben an, werden die wiederkehrenden mit dem
+Faktor 10 multipliziert und zu den einmaligen Ausgaben gezählt.
+1
+
+10
+
+612.300
+3
+
+Fallen bei Vorhaben, die dem Ausgabenreferendum unterlagen, zusätzliche Nettoausgaben an, sind diese wiederum dem Ausgabenreferendum zu unterstellen, wenn
+noch eine Entscheidungsfreiheit zur Vornahme oder Unterlassung des zusätzlichen
+Aufwands besteht.
+4
+Über Vorhaben mit neuen Ausgaben, die der Grosse Rat beschlossen hat, wird eine
+Abrechnung erstellt. Diese wird mit dem Jahresbericht mit Jahresrechnung ausgewiesen.
+§ 32
+Ausgabenbremse
+Neue Ausgaben, die dem Ausgabenreferendum unterstehen, unterliegen der Zustimmung der absoluten Mehrheit aller Mitglieder des Grossen Rats.
+
+1
+
+3.4. Höherverschuldungsreferendum
+§ 33
+Höherverschuldungsreferendum
+1
+Folgende Beschlüsse, die zu einer Höherverschuldung des Kantons führen, unterliegen gemäss § 63 Abs. 1 lit. e der Kantonsverfassung der Volksabstimmung:
+a)
+Beschlüsse des Grossen Rats zum Budget; der bewilligte Betrag passt sich
+dem Ergebnis der Jahresrechnung an,
+b)
+Beschlüsse über Darlehensgewährungen.
+2
+Vom Höherverschuldungsreferendum ausgenommen sind
+a)
+die unterjährige kurzfristige Finanzierung von Liquiditätsengpässen,
+b)
+Beschlüsse über dringende Massnahmen gemäss § 17.
+3
+Bis zum Inkrafttreten des Höherverschuldungsbeschlusses sind der Regierungsrat,
+das Büro des Grossen Rats, die Justizleitung, die Finanzkontrolle und die beauftragte Person für Öffentlichkeit und Datenschutz ermächtigt, in ihren Aufgabenbereichen jenen Aufwand zu tätigen und jene Verpflichtungen einzugehen, die ohne Höherverschuldung des Kantons finanziert werden können.
+4
+Lehnt das Volk eine Aufnahme fremder Gelder ab, ist ein Budget zu erstellen, das
+ohne Höherverschuldung des Kantons auskommt.
+
+4. Rechnungslegung und Rechnungswesen
+4.1. Allgemeines
+§ 34
+Grundsätze
+1
+Die Rechnungslegung orientiert sich an einem möglichst umfassenden, die tatsächlichen Verhältnisse wiedergebenden Bild der Vermögens-, Finanz- und Ertragslage
+des Kantons.
+
+11
+
+612.300
+2
+
+Der Kanton beachtet bei Aufbau und Führung der Rechnungslegung die anerkannten Grundsätze der öffentlichen und kaufmännischen Buchführung:
+a)
+Bruttodarstellung,
+b)
+Periodenabgrenzung,
+c)
+Fortführung,
+d)
+Wesentlichkeit,
+e)
+Verständlichkeit,
+f)
+Zuverlässigkeit,
+g)
+Vergleichbarkeit,
+h)
+Stetigkeit.
+
+§ 35
+Aufwand und Ertrag
+Als Aufwand gilt der gesamte Wertverzehr innerhalb einer bestimmten Periode.
+2
+Als Ertrag gilt der gesamte Wertzuwachs innerhalb einer bestimmten Periode.
+3
+Der Grosse Rat legt die Grundsätze von Aufwand und Ertrag innerhalb der Erfolgs- und Investitionsrechnung durch Dekret fest.
+1
+
+§ 36
+Organisation und Zuständigkeiten
+Der Grosse Rat regelt durch Dekret
+a)
+das anzuwendende Rechnungsmodell mit den Anlagekategorien und Abschreibungsdauern sowie die Grundzüge des Rechnungswesens,
+b)
+die Anlagetätigkeit des Kantons,
+c)
+die Verwaltung beziehungsweise Veräusserung des Vermögens.
+2
+Der Regierungsrat regelt die Organisation des Rechnungswesens durch Verordnung und erlässt für sämtliche Aufgabenbereiche Richtlinien zur Ausgestaltung der
+Rechnungslegung, des Rechnungswesens und den dazu verwendeten Informatikmitteln. Er hört vorgängig das Büro des Grossen Rats, die Justizleitung, die Finanzkontrolle und die beauftragte Person für Öffentlichkeit und Datenschutz an.
+1
+
+§ 37
+Spezialfinanzierungen
+1
+In einer Spezialfinanzierung sind Mittel zur Erfüllung bestimmter öffentlicher
+Aufgaben zweckgebunden. Die Errichtung einer Spezialfinanzierung bedarf einer
+gesetzlichen Grundlage. Spezialfinanzierungen werden in getrennten Rechnungen
+geführt und in der Regel unter dem leistungsunabhängigen Aufwand und Ertrag
+dargestellt.
+2
+Eine Spezialfinanzierung darf sich verschulden, wenn dafür eine gesetzliche
+Grundlage besteht.
+3
+Spezialfinanzierungen werden nicht verzinst. Ausnahmen bedürfen einer gesetzlichen Grundlage.
+4
+Swisslos-Fonds und Swisslos-Sportfonds werden als Spezialfinanzierungen geführt.
+
+12
+
+612.300
+4.2. Bewertung
+§ 38
+Finanzvermögen
+1
+Das Finanzvermögen umfasst jene Vermögenswerte, die ohne Beeinträchtigung
+der öffentlichen Aufgabenerfüllung veräussert werden können.
+2
+Das Finanzvermögen wird bei Erstzugang zum Anschaffungswert bewertet. Folgebewertungen erfolgen grundsätzlich zum Verkehrswert.
+3
+Das Finanzvermögen wird grundsätzlich jährlich neu bewertet. Sachanlagen des
+Finanzvermögens werden alle fünf Jahre neu bewertet. Ist bei einer Anlage eine
+dauerhafte Wertminderung absehbar, wird deren Buchwert berichtigt.
+4
+Bei der Übertragung von Teilen des Finanzvermögens ins Verwaltungsvermögen
+gilt der Buchwert als Anschaffungswert. Sind seit der letzten Bewertung wesentliche
+Wertänderungen eingetreten, ist eine Neubewertung vor der Übertragung vorzunehmen.
+§ 39
+Verwaltungsvermögen
+1
+Das Verwaltungsvermögen umfasst jene Vermögenswerte, die der öffentlichen
+Aufgabenerfüllung dienen.
+2
+Immobilien und Mobilien des Verwaltungsvermögens werden bei Erstzugang zum
+Anschaffungswert bewertet. Darlehen und Beteiligungen werden zum Nominalwert
+bewertet.
+3
+Immobilien und Mobilien des Verwaltungsvermögens werden grundsätzlich über
+ihre Nutzungsdauer linear abgeschrieben. Ist bei einem Vermögensteil eine dauerhafte Wertminderung absehbar, wird deren Buchwert berichtigt.
+§ 40
+Fremdkapital
+Fremdkapital wird zum Nominalwert bewertet.
+
+1
+
+§ 41
+Wesentlichkeitsgrenze
+Die Wesentlichkeitsgrenze bezieht sich auf ein einzelnes Geschäftsereignis. Ereignisse gleicher Art innerhalb eines Aufgabenbereichs werden zur Bestimmung der
+Wesentlichkeit zusammengerechnet.
+2
+Investitionsvorhaben über Fr. 250'000.– werden in der Investitionsrechnung geführt.
+3
+Rückstellungen, Eventualverpflichtungen und -guthaben sowie Vorfälle nach dem
+Bilanzstichtag über Fr. 250'000.– werden ausgewiesen.
+4
+Rechnungsabgrenzungen werden in der Erfolgs- und der Investitionsrechnung
+vorgenommen. Personalaufwand sowie Finanzaufwand und -ertrag werden immer
+vollständig abgegrenzt.
+1
+
+13
+
+612.300
+5. Führungsunterstützung
+§ 42
+Controlling
+1
+Das Controlling umfasst die Abstimmung von Zielen und Tätigkeiten mit den Finanzen, die Planung der Massnahmen sowie die Steuerung und Durchführung von
+periodischen Wirkungsprüfungen.
+2
+Die Steuerungsinstanzen stellen ein stufengerechtes Controlling sicher. Der Regierungsrat regelt die Ausführung nach Anhörung des Büros des Grossen Rats, der
+Justizleitung, der Finanzkontrolle und der beauftragten Person für Öffentlichkeit und
+Datenschutz durch Verordnung.
+§ 43
+Management-Informations-System
+Es wird ein Management-Informations-System betrieben, das die Steuerungsprozesse aller Steuerungsinstanzen unterstützt.
+2
+Der Grosse Rat regelt Art und Umfang des Systems durch Dekret.
+3
+Der Regierungsrat gewährt den Mitgliedern des Grossen Rats die volle Information zu den im Aufgaben- und Finanzplan sowie im Jahresbericht mit Jahresrechnung
+als verbindlich gesetzten Daten.
+1
+
+§ 44
+Kosten- und Leistungsrechnung
+1
+Der Regierungsrat regelt die Grundsätze zur Bildung von Kostenstellen und Kostenträgern sowie die Kostenstufen durch Verordnung; er nimmt dabei Rücksicht auf
+die Steuerungsbedürfnisse der Justizleitung, des Büros des Grossen Rats, der Finanzkontrolle und der beauftragten Person für Öffentlichkeit und Datenschutz.
+2
+Insbesondere wird eine vollständige Kosten- und Leistungsrechnung geführt bei
+a)
+Verrechnung gegenüber Spezialfinanzierungen,
+b)
+Kausalabgaben (Beiträge, Gebühren, Ersatzabgaben).
+§ 45
+Risiko-Minimierung und internes Kontrollsystem
+Der Regierungsrat erlässt notwendige Massnahmen, um
+a)
+das Vermögen des Kantons zu schützen,
+b)
+die zweckmässige Verwendung der Mittel nach den Grundsätzen der Gesetzmässigkeit, Dringlichkeit und Sparsamkeit zu gewährleisten,
+c)
+Fehler und Unzulänglichkeiten bei der Rechnungsführung zu verhindern,
+d)
+die Ordnungsmässigkeit der Rechnungslegung sicherzustellen.
+2
+Er berücksichtigt dabei die Risikolage und ein ausgewogenes Kosten-NutzenVerhältnis.
+3
+Der Regierungsrat trifft geeignete Massnahmen, damit langfristig den Kanton gefährdende Entwicklungen frühzeitig erkannt werden.
+1
+
+14
+
+612.300
+4
+
+Der Regierungsrat kann für alle Aufgabenbereiche Vorgaben zur Führung der Risiko-Minimierung und des internen Kontrollsystems erlassen. Er hört vorgängig das
+Büro des Grossen Rats, die Justizleitung, die Finanzkontrolle und die beauftragte
+Person für Öffentlichkeit und Datenschutz an.
+§ 46
+Leistungen des Kantons zu Gunsten anderer Gemeinwesen
+1
+Der Regierungsrat kann den Departementen und der Staatskanzlei ausnahmsweise
+die Bewilligung erteilen, Leistungen ausserhalb ihres rechtlich verankerten Auftrags
+zu Gunsten anderer Gemeinwesen zu erbringen. Solche Leistungen sind nur zulässig, wenn sie dazu beitragen, die rechtlich notwendigen Leistungen kostengünstiger
+zu erbringen.
+2
+Für die Leistungen sind kostendeckende Entgelte zu verlangen. Besondere Risiken
+sind abzugelten.
+§ 47
+Erprobung neuer Formen
+Zur Erprobung neuer Formen der staatlichen Leistungserbringung oder ihrer Steuerung können Pilotvorhaben durchgeführt werden.
+2
+Soweit die Kompetenzen des Regierungsrats dafür nicht ausreichen, legt der Grosse Rat durch befristete Gesetze oder Dekrete die inhaltlichen Ziele, die Rahmenbedingungen, die Dauer und seine Mitwirkung fest.
+1
+
+6. Übergangs- und Schlussbestimmungen
+§ 48
+Neubewertung
+1
+Die Neubewertungen zum Zeitpunkt des Inkrafttretens dieses Gesetzes werden
+durch Dekret geregelt.
+§ 49
+Kredite
+1
+Altrechtliche Verpflichtungs- und Globalkredite werden den zuständigen Instanzen
+als Sammelvorlage zur Kenntnis gebracht und in neurechtliche Verpflichtungskredite überführt.
+§ 50
+Jahresbericht und Jahresrechnung
+1
+Der Regierungsrat, das Büro des Grossen Rats, die Justizleitung, die Finanzkontrolle sowie die beauftragte Person für Öffentlichkeit und Datenschutz erstellen den
+Jahresbericht und die Jahresrechnung in jenem Jahr, in dem dieses Gesetz in Kraft
+tritt, nach bisherigem Recht.
+2
+Dem Grossen Rat wird zusammen mit dem letzten nach bisherigem Recht erstellten Jahresbericht mit Jahresrechnung ein Bilanzanpassungsbericht vorgelegt.
+
+15
+
+612.300
+§ 51
+Bisherige Fehlbeträge
+1
+Zum Zeitpunkt des Inkrafttretens dieses Gesetzes entsprechen die bisherigen Fehlbeträge dem Stand der Bilanzfehlbeträge gemäss § 43 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen vom 11. Januar 2005 1).
+2
+Die bisherigen Fehlbeträge werden jährlich mindestens im Umfang eines gleich
+bleibenden Prozentsatzes des Restbestands abgetragen. Der Regierungsrat legt diesen Prozentsatz bei Inkrafttreten dieses Gesetzes so fest, dass er im ersten Jahr
+Fr. 11 Mio. entspricht.
+3
+Bei rezessiver Wirtschaftsentwicklung gemäss § 20 Abs. 4 kann der Grosse Rat die
+Abtragung aussetzen.
+§ 52
+Stand der Finanzierungsrechnungen der Spezialfinanzierungen
+Zum Zeitpunkt des Inkrafttretens dieses Gesetzes entspricht der Stand der Spezialfinanzierungen der Höhe der Verpflichtungen der Spezialfinanzierungen zugunsten
+der ordentlichen Rechnung respektive der Verpflichtungen der ordentlichen Rechnung zugunsten der Spezialfinanzierungen gemäss bisheriger Rechnungslegung.
+1
+
+§ 53
+Anfangsbestand der Ausgleichsreserve
+1
+Zum Zeitpunkt des Inkrafttretens dieses Gesetzes entspricht die Ausgleichsreserve
+der Höhe der Bilanzausgleichsreserve gemäss bisheriger Rechnungslegung.
+§ 54
+Abtragung von Bilanzfehlbeträgen gemäss bisherigem Recht
+Besteht zum Zeitpunkt des Inkrafttretens dieses Gesetzes ein Abschreibungsbedarf
+von Bilanzfehlbeträgen gemäss § 27 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen vom 11. Januar 2005, wird der entsprechende
+Betrag in den bisherigen Fehlbeträgen der Finanzierungsrechnung gemäss § 51
+Abs. 1 nicht berücksichtigt und ab Inkrafttreten dieses Gesetzes gemäss § 20 Abs. 2
+abgetragen.
+
+1
+
+1)
+
+16
+
+SAR 612.100
+
+612.300
+
+§ 55
+Inkrafttreten
+1
+Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+Aarau, 5. Juni 2012
+
+Präsidentin des Grossen Rats
+SCHOLL-DEBRUNNER
+Protokollführer
+SCHMID
+
+Datum der Veröffentlichung: 14. September 2012
+Ablauf der Referendumsfrist: 13. Dezember 2012
+Inkrafttreten: 1. August 2013
+
+17
