@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.23"
 title: "Règlement des études des personnes en formation au CIFOM-ET (admission, promotion, procédure de qualification)"
 lang: "fr"
-version: "2012-02-16"
-source: "https://www.lexfind.ch/tolv/63953/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63955/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12224"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ des études des personnes en formation au CIFOM-ET
 (admission, promotion, procédure de qualification)
 
 Etat au
-16 février 2012
+er
+1 août 2013
 
 Le Département de l'éducation, de la culture et des sports de la République et
 Canton de Neuchâtel,
@@ -121,7 +122,6 @@ présent règlement doivent passer un examen d'admission.
 L'examen d'admission porte sur l'évaluation des connaissances générales
 nécessaires pour l'apprentissage envisagé. Il peut être complété par des
 épreuves d'aptitudes, tant intellectuelles que manuelles.
-
 Capacité d'accueil
 
 Art. 8 Si le nombre de candidats remplissant les conditions d'admission ne
@@ -147,12 +147,11 @@ règlement sont remplies.
 Si, au terme de la période probatoire, la personne en formation ne remplit pas
 les conditions de promotion prévues à l'article 22 du présent règlement, la
 direction de l'ET statue sur la poursuite de l'apprentissage en prenant en
-
 7)
 
 2
 
-Teneur selon A du 16 février 2012 (FO 2012 N° 8) av ec effet immédiat
+Teneur selon A du 16 février 2012 (FO 2012 N° 8) avec effet immédiat
 
 414.110.23
 considération le préavis du conseil des maîtres, ainsi que les notes obtenues
@@ -190,7 +189,6 @@ de
 Le représentant légal de la personne en formation appuie de son mieux l'ET
 dans sa tâche et favorise la bonne entente entre celle-ci et la personne en
 formation.
-
 Fréquentation
 
 Art. 13 1La personne en formation a l'obligation de suivre tous les cours
@@ -222,13 +220,11 @@ astreintes à une épreuve de rattrapage qui peut se dérouler en dehors de
 l'horaire régulier des cours. Pour toute absence injustifiée à une évaluation
 annoncée, la note de 1.0 sera attribuée. Cette note sera remplacée par la note
 de l'évaluation de rattrapage.
-
 3
 
 En cas d'absences trop fréquentes aux épreuves d'évaluation, les
 enseignants en informent la direction de l'ET qui adressera un avertissement
 aux intéressés et, en cas de récidive, prononcera leur exclusion.
-
 Notation
 
 Art. 16 1Les résultats obtenus aux épreuves écrites ou orales et à des
@@ -276,7 +272,6 @@ du travail de chaque personne en formation. Cette appréciation est
 communiquée par écrit:
 – à la personne en formation si elle est majeure;
 – à son représentant légal si elle est mineure.
-
 3
 
 Si la personne en formation se trouve en formation alternée école-entreprise,
@@ -295,13 +290,11 @@ l'objet d'une moyenne semestrielle et annuelle.
 
 La moyenne semestrielle de branche est calculée sur un minimum de deux
 notes.
-
 3
 
 La moyenne annuelle de branche est calculée sur l'ensemble des notes de
 l'année qui doivent être au nombre de cinq au minimum, trois si la branche
 n'est enseignée que sur un semestre.
-
 Moyenne générale Art. 21
 
 Une moyenne générale est calculée sur la base des moyennes
@@ -336,7 +329,6 @@ du présent règlement.
 La promotion devient définitive si la personne en formation satisfait aux
 conditions de promotion au terme du premier semestre de l'année dans
 laquelle elle a été admise conditionnellement.
-
 3
 
 Si les conditions de promotion ne sont pas remplies au terme de ce premier
@@ -373,7 +365,6 @@ Les conditions de réussite sont fixées par les ordonnances de formation
 Une personne en formation qui ne dépose pas de travail personnel
 d'approfondissement dans les délais fixés n'est pas admise à l'examen final de
 culture générale. Elle ne peut donc obtenir de CFC.
-
 4
 
 Pour qu'un travail personnel d'approfondissement soit considéré comme
@@ -433,26 +424,24 @@ c) la moyenne des notes semestrielles de pratique à partir du premier
 semestre doit être de 5.0 au moins.
 2
 
-Abrogé
+Abrogé.
 
 TITRE VI
 Dispositions finales
 Voies de recours
 
-Art. 31 1Les décisions prises en application du présent règlement, hormis
+Art. 319) 1Les décisions prises en application du présent règlement, hormis
 celles relatives à l'examen de fin de formation, peuvent faire l'objet d'un
 recours auprès de la direction générale du CIFOM, Serre 62, 2300 La Chauxde-Fonds.
 2
 
 Les décisions prises dans le cadre de l'examen de fin de formation peuvent
-faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
-des sports, Château, 2001 Neuchâtel.
+faire l'objet d'un recours auprès du Département de l'éducation et de la famille.
 3
 
 Le recours doit être adressé par écrit, dans les trente jours dès la réception de
 la décision, selon la loi sur la procédure et la juridiction administratives, du 27
-juin 19799).
-
+juin 197910).
 Abrogation
 
 Art. 32 Le présent règlement abroge le règlement des études relatif à la
@@ -475,9 +464,14 @@ Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil systématique de la législation neuchâteloise.
 
 8)
+
+Teneur selon A du 10 décembre 2009 (FO 2009 N°50)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+10)
+RSN 152.130
 9)
 
 6
-
-Teneur selon A du 10 décembre 2009 (FO 2009 N°50)
-RSN 152.130
