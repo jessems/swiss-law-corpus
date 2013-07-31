@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "721.8"
 title: "Wassernutzungsgesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/86154/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/86159/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17524"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 721.8
 
 Wassernutzungsgesetz
-vom 25. August 1999 (Stand 1. Januar 2013)
+vom 25. August 1999 (Stand 1. August 2013)
 
 1. Allgemeine Bestimmungen
 § 1
@@ -25,12 +25,13 @@ die Grundwasservorkommen mit einer mittleren Ergiebigkeit von gesamthaft
 das als See-, Fluss- oder Bachquelle natürlich zu Tage tretende Grundwasser,
 wenn dieses ein stehendes oder fliessendes Oberflächengewässer mit ständiger
 Wasserführung und einem festen Gerinne bildet oder massgeblich speist. Die
-Speisung gilt als massgeblich, wenn diese allein ein Oberflächengewässer bilden würde und eine mittlere Ergiebigkeit von gesamthaft über über 300 Litern
-pro Minute aufweist;
+Speisung gilt als massgeblich, wenn diese allein ein Oberflächengewässer bilden würde und eine mittlere Ergiebigkeit von gesamthaft über 300 Litern pro
+Minute aufweist;
 3.
 die offenen und eingedolten Oberflächengewässer, soweit an ihnen oder an
 Teilen von ihnen nicht Privateigentum nachgewiesen wird. In Leitungen oder
 Kanälen abgeleitetes Wasser bleibt öffentliches Wasser.
+4. * das Tiefenwasser.
 2 Das öffentliche Wasser steht unter der Hoheit des Kantons. Die Nutzung steht dem
 Kanton zu.
 3 An öffentlichem Wasser können keine dinglichen Rechte ersessen werden.
@@ -75,14 +76,15 @@ Konzessions- und Bewilligungspflicht
 einer Konzession oder einer Bewilligung des Kantons.
 2 Der Regierungsrat legt fest, welche Nutzungen einer Konzession und welche einer
 Bewilligung bedürfen.
-3 Auf Erteilung einer Konzession oder Bewilligung zur Nutzung öffentlichen Wassers besteht kein Rechtsanspruch.
+3 Auf Erteilung einer Konzession oder Bewilligung zur Nutzung öffentlichen
+Wassers besteht kein Rechtsanspruch.
 § 5
 Inhalt der Konzession oder Bewilligung
 1 Die Konzession oder Bewilligung bestimmt mindestens Umfang, Art und Dauer
 des Nutzungsrechtes, allfällige Auflagen und Bedingungen sowie die Verhältnisse
 und Verpflichtungen bei deren Beendigung.
-2 Der Mindestinhalt von Konzessionen zur Wasserkraftnutzung richtet sich nach
-dem Bundesgesetz über die Nutzbarmachung der Wasserkräfte 1).
+2 Der Mindestinhalt von Konzessionen zur Wasserkraftnutzung richtet sich nach dem
+Bundesgesetz über die Nutzbarmachung der Wasserkräfte 1).
 
 1)
 
@@ -97,7 +99,8 @@ Wassernutzungsgesetz (WNG)
 § 6
 Geltungsdauer
 1 Die Geltungsdauer richtet sich insbesondere nach dem öffentlichen Interesse an der
-Nutzung, ihrer voraussichtlichen Unbedenklichkeit innerhalb des wasserwirtschaftlichen Systems sowie nach dem Stand der Technik der Anlage und einer wirtschaft lich vertretbaren Amortisationsdauer.
+Nutzung, ihrer voraussichtlichen Unbedenklichkeit innerhalb des wasserwirtschaftlichen Systems sowie nach dem Stand der Technik der Anlage und einer wirtschaftlich
+vertretbaren Amortisationsdauer.
 § 7
 Erneuerung oder Änderung
 1 Für die Erneuerung oder die wesentliche Änderung einer Konzession oder Bewilligung gelten die Bestimmungen über die erstmalige Erteilung des Rechtes.
@@ -129,7 +132,7 @@ die Kosten der Wiederherstellung des Gewässerzustandes im Falle des Widerrufs o
 die Deckung allfälliger Kosten zur Behebung von Schäden, die der Bau, Bestand oder Betrieb einer Anlage verursachen könnte.
 § 11
 Gemeinsame Nutzungen für Bewässerungen
-1 Nutzen mehrere Berechtigte in einem hydrologisch klar umgrenzten Raum öffentli ches Wasser für Bewässerungen, kann die Konzessionsbehörde verlangen, dass sich
+1 Nutzen mehrere Berechtigte in einem hydrologisch klar umgrenzten Raum öffentliches Wasser für Bewässerungen, kann die Konzessionsbehörde verlangen, dass sich
 die Konzessionsnehmer vertraglich oder in einer Körperschaft zusammenschliessen.
 
 3
@@ -144,8 +147,7 @@ Der Regierungsrat kann Mindestinhalte festlegen.
 
 § 12
 Wasserknappheit
-1 Bei Wasserknappheit kann der Kanton die notwendigen Anordnungen erlassen.
-Dabei können bestehende Nutzungsrechte entschädigungslos beschränkt werden.
+1 Bei Wasserknappheit kann der Kanton die notwendigen Anordnungen erlassen. Dabei können bestehende Nutzungsrechte entschädigungslos beschränkt werden.
 2 Rechtsmittel gegen solche Anordnungen haben keine aufschiebende Wirkung. Die
 Rechtsmittelinstanz kann auf Gesuch die aufschiebende Wirkung erteilen, sofern die
 privaten Interessen offensichtlich überwiegen.
@@ -156,8 +158,7 @@ privaten Interessen offensichtlich überwiegen.
 1 Unter Vorbehalt der Absätze 3 und 4 legt die Gemeindebehörde am Ort der gelegenen Sache auf Anordnung der zuständigen Behörde Konzessions- oder Bewilligungsgesuche während mindestens 20 Tagen öffentlich auf und macht die Planauflage bekannt.
 2 Soweit möglich visiert der Gesuchsteller das Vorhaben während der Dauer der
 Planauflage.
-3 Ein Konzessions- oder Bewilligungsgesuch wird ohne Durchführung eines Auflage- und Einspracheverfahrens abgewiesen, wenn das Vorhaben offensichtlich gegen
-die öffentlichen Interessen verstösst.
+3 Ein Konzessions- oder Bewilligungsgesuch wird ohne Durchführung eines Auflage- und Einspracheverfahrens abgewiesen, wenn das Vorhaben offensichtlich gegen die öffentlichen Interessen verstösst.
 4 Von der öffentlichen Auflage kann abgesehen werden, wenn ein Vorhaben von untergeordneter Bedeutung ist und Interessen Dritter offensichtlich nicht berührt.
 § 14
 Einsprache
@@ -230,8 +231,7 @@ Verleihungsgebühren
 1 Für die Verleihung von Nutzungsrechten an öffentlichem Wasser erhebt die Konzessions- oder Bewilligungsbehörde für jedes volle Jahr der konzessionierten oder
 bewilligten Nutzungsdauer folgende Gebühren:
 1
-Fr. –.20 pro l/min konzessionierter Entnahmemenge für die Nutzung als
-Trink- oder Brauchwasser;
+Fr. –.20 pro l/min konzessionierter Entnahmemenge für die Nutzung als Trinkoder Brauchwasser;
 2.
 Fr. –.10 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung bis und
 mit 150 kW und Fr. –.30 pro kW Bruttoleistung bei einer rechnerischen Bruttoleistung von mehr als 150 kW für Wasserkraftnutzungen;
@@ -278,7 +278,8 @@ die Verordnung diese Aufgabe nicht anderen Stellen überträgt.
 
 § 21
 Weitere Trägerschaften
-1 Die Aufgaben der Gemeinden gemäss § 20 Absatz 1, 2 und 3 können durch Vertrag anderen öffentlich-rechtlichen Körperschaften oder privaten Unternehmen übertragen werden. Die Verträge bedürfen der Genehmigung des Departementes.
+1 Die Aufgaben der Gemeinden gemäss § 20 Absatz 1, 2 und 3 können durch Vertrag
+anderen öffentlich-rechtlichen Körperschaften oder privaten Unternehmen übertragen werden. Die Verträge bedürfen der Genehmigung des Departementes.
 2 Mit der Genehmigung können privaten Unternehmen hoheitliche Befugnisse übertragen werden.
 § 22
 Aufgaben des Kantons
@@ -297,8 +298,7 @@ zur Verfügung steht und der öffentlichen Wasserversorgung kein unzumutbarer
 Nachteil entsteht.
 § 24
 Finanzierung
-1 Die Wasserversorgung hat selbsttragend zu sein. Zur Finanzierung erheben die
-Träger der Wasserversorgungen Beiträge und Gebühren.
+1 Die Wasserversorgung hat selbsttragend zu sein. Zur Finanzierung erheben die Trä ger der Wasserversorgungen Beiträge und Gebühren.
 
 7
 
@@ -323,14 +323,14 @@ Auffüllungen von Gewässergebiet;
 Materialentnahmen.
 § 26
 Materialentnahme
-1 Das Recht, Material wie Sand, Kies oder Steine aus den öffentlichen Oberflächen gewässern zur Verwertung zu entnehmen, steht dem Kanton zu.
+1 Das Recht, Material wie Sand, Kies oder Steine aus den öffentlichen Oberflächengewässern zur Verwertung zu entnehmen, steht dem Kanton zu.
 2 Er kann verfügbares Material aus Oberflächengewässern verkaufen. Dabei gelten
 die Vorschriften des Kantons über das öffentliche Beschaffungswesen für Bauaufträge sinngemäss. Für die Bestimmung der anwendbaren Schwellenwerte sind die
 Marktpreise der zu entnehmenden Materialart massgebend.
 § 27
 Neues Land und öffentlicher Grund
 1 Neu gewonnenes Land bleibt im Eigentum des Kantons.
-2 Soweit die Landgewinnung überwiegend im Interesse der Standortgemeinde erfolgte, ist die entsprechende Fläche der Gemeinde unter Wahrung allfälliger gesamtkantonaler Interessen zu Eigentum zu übertragen. Die Gemeinde trägt die Kosten
+2 Soweit die Landgewinnung überwiegend im Interesse der Standortgemeinde erfolgte, ist die entsprechende Fläche der Gemeinde unter Wahrung allfälliger gesamt kantonaler Interessen zu Eigentum zu übertragen. Die Gemeinde trägt die Kosten
 der Übertragung.
 3 Die durch Bauten und Anlagen beanspruchten Oberflächengewässer bleiben öffentlich.
 
@@ -368,7 +368,7 @@ Konzeptes gemäss § 28 in der Regel nur an Gemeinden erteilt.
 Reglemente privater Konzessionsnehmer
 1 Private Konzessionsnehmer, welche Liegeplätze weitervergeben, haben ein Reglement über die Liegeplatzbenutzung und die Gebührenerhebung zu erstellen, das vom
 Konzessionsgeber zu genehmigen ist.
-2 Die Gebührenhöhe muss in einem angemessenen Verhältnis zu dem für die Erstellung und den Betrieb der konzessionierten Anlagen erforderlichen Aufwand stehen.
+2 Die Gebührenhöhe muss in einem angemessenen Verhältnis zu dem für die Erstel lung und den Betrieb der konzessionierten Anlagen erforderlichen Aufwand stehen.
 
 5. Straf-, Übergangs- und Schlussbestimmungen
 § 31
@@ -424,18 +424,28 @@ Wassernutzungsgesetz (WNG)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+§ 1 Abs. 1, 4.
 § 15 Abs. 2, 4.
 
 Beschluss
+25.08.1999
+27.03.2013
 21.12.2011
 
 Inkrafttreten
+01.01.2000
+01.08.2013
 01.01.2013
 
 Änderung
+Erstfassung
+eingefügt
 geändert
 
 Amtsblatt
+ABl. 35/1999
+14/2013
 1/2012
 
 11
