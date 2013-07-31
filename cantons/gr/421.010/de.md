@@ -1,643 +1,885 @@
 ---
 jurisdiction: "GR"
 number: "421.010"
-title: "Vollziehungsverordnung zum Schulgesetz"
+title: "Verordnung zum Schulgesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/47700/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/47706/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
 
 421.010
 
-Vollziehungsverordnung zum Schulgesetz
-1)Gestützt auf Art. 57 des Gesetzes für die Volksschulen des Kantons
-Graubünden (Schulgesetz) 2)
+Verordnung zum Schulgesetz (Schulverordnung)
+Vom 25. September 2012 (Stand 1. August 2013)
 
-vom Grossen Rat erlassen am 31. Mai 1961 3)
+Gestützt auf Art. 45 Abs. 1 der Kantonsverfassung1) und Art. 97 des Gesetzes für die
+Volksschulen des Kantons Graubünden (Schulgesetz) 2)
+von der Regierung erlassen am 25. September 2012
 
-I.
-
-.... 4)
-
-Art.
-
-1 5)
-
-II.
-
-Schulpflicht
-
-Art. 2 6)
+1. Schulträgerschaften
+Art. 1
+Pflicht zur Aufnahme
 1
-Jedes im Kanton wohnhafte bildungsfähige Kind, das bis zum 31. De- Schuleintritt
-zember das siebte Altersjahr erfüllt haben wird, ist mit Beginn des Schuljahres zum Besuch der Primarschule verpflichtet.
+Jede Schulträgerschaft ist verpflichtet, Schülerinnen und Schüler aus benachbarten
+Gemeinden ohne entsprechende öffentliche Angebote zum Schulbesuch aufzunehmen, sofern die Infrastruktur und genügend Lehrpersonen vorhanden sind.
+Art. 2
+Schulgeld
+1
+Das Schulgeld und die Transportkosten bei vertraglicher Zusammenarbeit gemäss
+Artikel 5 des Schulgesetzes übernimmt die Wohngemeinde, sofern die Schulträgerschaft keine andere Regelung trifft. Eine Kostenbeteiligung der Erziehungsberechtigten ist nicht zulässig.
 2
-Der Schulrat kann die Bewilligung zum vorzeitigen Schuleintritt auf Gesuch hin erteilen, wenn ein ärztliches oder ein schulpsychologisches Gutachten bescheinigen, dass das Kind körperlich und geistig gut entwickelt
-ist und gegen eine Zulassung zur Schule keine Bedenken bestehen.
+Das Schulgeld umfasst maximal die Vollkosten pro Schülerin und Schüler der entsprechenden Stufe.
 3
-Der Schulrat kann Kinder nach Anhören der Erziehungsberechtigten in
-der Schulpflicht zurückstellen, wenn ein ärztliches oder ein schulpsychologisches Gutachten bescheinigen, dass das Kind ungenügend entwickelt
-ist und eine sofortige Sonderschulung nicht in Betracht fällt.
+In Streitfällen entscheidet das Departement über Zuweisung und Schulgeld.
+Art. 3
+Zusammenarbeit mit privaten Schulträgerschaften
+1
+Verträge zwischen privaten und öffentlichen Schulträgerschaften bedürfen der Bewilligung durch das Departement.
 
-1) Fassung gemäss GRB vom 27. März 2000; B vom 14. Dezember 1999, 413;
+1)
+2)
 
-GRP 1999/2000, 939
-2) BR 421.000
-3) B vom 26. September 1960, 125; GRP 1960, 477, 480 (erste Lesung), 1961,
+BR 110.100
+BR 421.000
 
-169, 207 (zweite Lesung)
-4) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-5) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-6) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-
-01.08.2012
+* Änderungstabellen am Schluss des Erlasses
 
 1
 
 421.010
+2. Schul- und Bildungsangebote
+2.1. SCHULSTUFEN
+Art. 4
+Eintritt und Besuch Kindergartenstufe
+1
+Der Eintritt in die Kindergartenstufe erfolgt auf Beginn des Schuljahres. Der Kin dergarten ist regelmässig zu besuchen.
+Art. 5
+Modelle Sekundarstufe I
+1
+Die Bildung von Niveauklassen auf der Sekundarstufe I ist anzustreben.
+2
+Die Schulträgerschaft der Sekundarstufe I kann die Real- und Sekundarschule nach
+verschiedenen kooperativen Modellen führen.
+3
+Das Departement erlässt Richtlinien zu Organisation und Durchlässigkeit.
 
-Vorzeitige
-Entlassung
-a) bei Übertritt in
-eine andere
-Schule
-
-b) bei Antritt
-einer Berufslehre
-oder Anlehre
-
-c) weitere
-Ausnahmen
-
-Überspringen
-einer Klasse
-
-Vollziehungsverordnung zum Schulgesetz
-
-Art.
-
-3 1)
-
-Art.
-
-4 2)
-
-Art.
-
-5 3)
-
+2.2. SCHULPFLICHT, SCHULORT UND UNENTGELTLICHKEIT
 Art. 6
-Der Schulrat kann Schülerinnen und Schüler, die beabsichtigen, in eine
-andere Schule einzutreten, auf Gesuch hin vor Ende des Schuljahres entlassen. Die Entlassung erfolgt auf Beginn des Schuljahres der Schule hin,
-in die die Schülerin oder der Schüler eintreten will.
-Art. 7 4)
-Der Schulrat kann Schülerinnen und Schüler, die eine Berufslehre oder
-eine Anlehre beginnen, auf Gesuch hin und unter Vorweisung des vom
-kantonalen Amt für Berufsbildung genehmigten Lehrvertrages vor Ende
-des Schuljahres entlassen, wenn nachgewiesen wird, dass die Lehre nach
-Abschluss des Schuljahres nicht mehr oder nicht ohne wesentlichen Nachteil für die Schülerin oder den Schüler angetreten werden könnte. Die Entlassung erfolgt zwei Wochen vor Beginn der Lehre, frühestens am 1. April. Der Schulrat teilt den Beschluss unverzüglich dem zuständigen Schulinspektorat mit.
-Art. 8 5)
+Schulbesuch in einer anderen Schulträgerschaft
 1
-Der Schulrat kann Schülerinnen und Schüler auf Antrag des Schulinspektorates vor Ende des letzten Schuljahres entlassen, wenn dies aus erzieherischen Gründen notwendig ist und die Schülerin oder der Schüler in
-der Schule nicht mehr gefördert werden könnte. Der Schulrat holt die erforderlichen Fachgutachten ein.
+Auf Gesuch der Erziehungsberechtigten kann ein Kind in begründeten Fällen in die
+Schule einer anderen Schulträgerschaft aufgenommen werden. Deren Schulrat entscheidet über die Aufnahme sowie über das Schulgeld mit dem Einverständnis der
+abgebenden Schulträgerschaft.
 2
-Der Schulrat kann auf Antrag des Schulinspektorates weitere Ausnahmen
-bewilligen, sofern nachgewiesen wird, dass der vorzeitige Schulaustritt
-für die weitere Ausbildung der Schülerin oder des Schülers unerlässlich
-ist.
-Art. 9 6)
-Der Schulrat kann auf Gesuch hin einem Schüler oder einer Schülerin
-das Überspringen einer Klasse gestatten, wenn dies in deren Interesse ge1
-
-1) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-2) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-3) Aufhebung gemäss GRB vom 27. September 1983; siehe FN zu Art. 2
-4) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-5) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-6) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-
+Das Schulgeld und die allfälligen Transportkosten entrichtet in der Regel die abge bende Schulträgerschaft. Die Erziehungsberechtigten haben das Schulgeld und die
+allfälligen Transportkosten zu bezahlen, sofern der Schulbesuch in der anderen
+Schulträgerschaft vorwiegend aus Gründen erfolgt, die in ihren oder des Kindes persönlichen Interessen liegen.
+Art. 7
+Vorverlegung und Aufschub Eintritt in Kindergarten
+1
+Schulträgerschaften können auch Kinder in die Kindergartenstufe aufnehmen, die
+bis zum 31. Dezember des laufenden Kalenderjahres das vierte Altersjahr erfüllen.
 2
-
-01.08.2012
-
-Vollziehungsverordnung zum Schulgesetz
+Der Schulrat kann den Besuch des Kindergartens nach Anhören der Erziehungsberechtigten um ein Jahr aufschieben, sofern ein schulpsychologisches Gutachten bescheinigt, dass die Voraussetzungen für den Kindergarteneintritt gemäss
+Entwicklungsstand nicht erfüllt sind und eine Sonderschulung ausser Betracht fällt.
+Art. 8
+Vorverlegung und Aufschub Eintritt in Primarstufe
+1
+Der Schulrat kann die Bewilligung zum vorzeitigen Schuleintritt auf Gesuch hin
+erteilen, sofern ein schulpsychologisches Gutachten vorliegt und gegen eine Zulassung zur Schule keine Bedenken bestehen.
+2
 
 421.010
-
-boten ist und das Schulinspektorat dies nach Durchführung einer Prüfung
-beantragt.
 2
-Der Schulrat entlässt Schüler und Schülerinnen in diesem Fall nach Absolvierung der letzten Klasse aus der Schule, auch wenn diese noch nicht
-neun Schuljahre absolviert haben.
-Art. 10 1)
+
+Der Schulrat kann Kinder nach Anhören der Erziehungsberechtigten in der Schulpflicht zurückstellen, sofern ein schulpsychologisches Gutachten bescheinigt, dass
+die Voraussetzungen für den Schuleintritt gemäss Entwicklungsstand nicht erfüllt
+sind und eine Sonderschulung ausser Betracht fällt.
+Art. 9
+Nachobligatorischer Schulbesuch
 1
-Wer ein Kind privat unterrichten lässt, hat dies dem zuständigen Schulrat Privatunterricht,
-sowie dem Departement zu melden und diesem zugleich die Fähigkeits- Privatschulen
-ausweise der unterrichtenden Lehrpersonen vorzulegen.
+Schülerinnen und Schülern, welche die neunjährige Schulpflicht erfüllt, die Sekundarstufe I aber noch nicht abgeschlossen haben, kann der Schulrat auf Gesuch der
+Erziehungsberechtigten den Besuch weiterer Schuljahre bewilligen.
 2
-Wer eine Privatschule führt, hat dies dem Departement zu melden und
-diesem die Ausweise aller Lehrpersonen jeweils bei deren Anstellung vorzulegen.
-3
-Die Lehrpersonen, die Privatunterricht erteilen oder an einer Privatschule unterrichten, müssen die gesetzlichen Wählbarkeitsvoraussetzungen erfüllen und den Unterricht nach dem Lehrplan erteilen.
-4
-Privatunterricht und Privatschulen unterstehen der Aufsicht des Schulinspektorates.
-Art.
-
-11 2)
-
-Art. 12 3)
-Das Gesuch um Zulassung zur Schule in einer andern Gemeinde ist an Schulbesuch in
-andern
-deren Schulrat zu richten. Dieser entscheidet über Aufnahme nach Anhö- einer
-Gemeinde
-ren des Schulrates der Wohngemeinde und setzt im Benehmen mit ihm ein
-allfälliges Schulgeld fest. Dieses entrichtet die Wohngemeinde.
-2
-Das Schulgeld haben die Erziehungsberechtigten zu entrichten, sofern
-der Schulbesuch in der andern Gemeinde aus Gründen erfolgt, die in ihren
-oder des Kindes persönlichen Verhältnissen liegen.
+Wer trotz Mahnung und Orientierung der Erziehungsberechtigten mangelnden Arbeitseinsatz zeigt oder sich nicht an die Schulordnung hält, kann vom Schulrat ausgeschlossen werden.
+Art. 10
+Vorzeitige Entlassung
 1
-
-III.
-
-Schulführung
-
-Art. 13 4)
-1
-Über die Herausgabe eines neuen, die Neubearbeitung eines alten oder Lehrmittel
-die Übersetzung eines Lehrmittels beschliesst die Regierung. Die zuständige Kommission berät das Departement.
+Auf Gesuch der Erziehungsberechtigten kann der Schulrat eine Entlassung aus der
+Schulpflicht frühestens nach acht obligatorischen Schuljahren beschliessen, sofern
+eine andere schulische oder eine ausserschulische Ausbildung gewährleistet ist.
 2
-Die unveränderte Neuauflage von Lehrmitteln verfügt das Departement.
+Das Amt entscheidet über weitere Ausnahmen und erlässt Vollzugsbestimmungen
+zu Zeitpunkt und Verfahren einer vorzeitigen Entlassung.
+Art. 11
+Transport Schülerinnen und Schüler
+1
+Verhältnisse, die den Transport der Schülerinnen und Schüler erfordern, liegen vor,
+wenn diesen nicht zugemutet werden kann, die Schule zu Fuss zu erreichen, insbe sondere wenn:
+a)
+der Weg besonders lang oder gefährlich ist;
+b)
+eine Behinderung vorliegt, welche die Bewältigung des Weges ohne Transport
+erheblich beeinträchtigt.
 
-1) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-2) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-3) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-4) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-
-01.08.2012
+2.3. PRIVATSCHULEN UND PRIVATUNTERRICHT
+Art. 12
+Unterrichtsberechtigung
+1
+Lehrpersonen an Privatschulen und für den Privatunterricht müssen die gleichen
+Voraussetzungen für die Unterrichtsberechtigung erfüllen wie Lehrpersonen der öffentlichen Volksschule.
+Art. 13
+Massnahmen bei ungenügenden Voraussetzungen
+1
+Wenn der Privatunterricht oder der Unterricht an Privatschulen den gesetzlichen
+und lehrplanmässigen Anforderungen oder den Auflagen nicht entspricht, kann das
+Departement den Übertritt in die öffentliche Schule verfügen.
 
 3
 
 421.010
+2
 
-Vollziehungsverordnung zum Schulgesetz
+Die Regierung kann die Schliessung von Privatschulen verfügen, sofern diese die
+gesetzlichen Bestimmungen oder Auflagen nicht erfüllen.
 
-Das Departement setzt die Entschädigungen für Autorinnen und Autoren,
-Übersetzerinnen und Übersetzer sowie für Illustratorinnen und Illustratoren fest. Das Departement bestimmt den Abgabepreis der Lehrmittel.
-
-3
-
-Zeugnis
-
+3. Organisation der Schule
+3.1. FÜHRUNG UND ORGANISATION
 Art. 14
-Das Zeugnis kann in Worten oder Zahlen ausgedrückt werden. 1) Darüber entscheidet der Schulrat.
-2
-Das Departement kann ein bestimmtes Zeugnisheft für alle öffentlichen
-Schulen obligatorisch erklären.
+Genehmigung Schulordnung
 1
-
-IV.
-Unterrichtsfächer
-Primarschule 4)
-
-.... 2)
-
-Art. 15 3)
-1 5)
-Pflichtfächer sind: Religion, die von der Schulträgerschaft festgelegte
-Kantonssprache als Erstsprache, eine zweite Kantonssprache, Englisch,
-Mathematik, Sachunterricht/Heimatkunde, Geschichte, Geographie,
-Naturkunde, Zeichnen und Gestalten, Schreiben, Singen und Musik,
-Sporterziehung, Handarbeit (Handarbeit textil und Werken).
+Die Schulordnung bedarf zu ihrer Gültigkeit der Genehmigung durch das Departement.
+Art. 15
+Mindestvoraussetzungen an Schulleitungen
+1
+Schulleitungen erfüllen die Mindestvoraussetzungen, wenn:
+a)
+den Schulleitungspersonen die operative Führung der Schule in den Bereichen
+Pädagogik und Sonderpädagogik, Personal, Organisation, Administration und
+Finanzen übertragen wird und die entsprechenden Aufgaben in einem Pflichtenheft festgehalten sind;
+b)
+die Schulleitungspersonen über Berufserfahrung im pädagogischen Bereich
+sowie über eine Zusatzausbildung im Schulleitungsbereich verfügen. Das Amt
+entscheidet über die Äquivalenz von ausserschulischen Berufserfahrungen
+und Ausbildungen;
+c)
+das Beschäftigungspensum einer Schulleitungsperson für die Aufgabenerfüllung mindestens 20 Stellenprozent beträgt. Für die Berechnung des minimalen
+Beschäftigungspensums gelten die Bestimmungen der kantonalen Personalgesetzgebung;
+d)
+die Vorgaben des Departements bezüglich Schnittstellen zu den kantonalen Instanzen eingehalten werden.
+Art. 16
+Pflichten der Schulleitungen
+1
+Das Amt kann Veranstaltungen und Weiterbildungskurse für Schulleitungen obligatorisch erklären.
 2
-Die Anliegen der Gesundheits-, Umwelt- und Verkehrserziehung sind in
-fächerübergreifender Weise in alle Unterrichtsfächer, vor allem in den
-Sprach-, Sach- und Heimatkundeunterricht sowie in die Sporterziehung
-einzubeziehen.
-3
-Wird in einer Primarschule aufgrund von Artikel 25 des Schulgesetzes 6)
-ausnahmsweise eine Oberstufe geführt, so gilt Artikel 16bis der Vollziehungsverordnung sinngemäss.
-
-1) Vgl. dazu Art. 20 des Schulgesetzes, BR 421.000
-2) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-3) Fassung gemäss GRB vom 7. Oktober 1996; B vom 7. Mai 1996, 267; GRP
-
-1996/97, 321
-4) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-5) Fassung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007, 525;
-
-GRP vom 22. April 2008, 625; mit RB vom 27. März 2012 auf den 1. August
-2012 in Kraft gesetzt.
-6) BR 421.000
+Die Schulleitungen sind gegenüber dem Amt auskunftspflichtig.
+Art. 17
+Gemeinsame Schulleitungen
+1
+Für Schulleitungen, die für verschiedene Schulträgerschaften tätig sind, ist vertraglich eine gemeinsame und einheitliche Arbeitszeit- und Kompetenzregelung festzuschreiben.
 
 4
-
-01.08.2012
-
-Vollziehungsverordnung zum Schulgesetz
 
 421.010
-
-Art. 15bis 1)
-1 3)
-Der Italienischunterricht beginnt in der 3. Primar- und in der Regel in Fremdsprachen in
-deutschder 3. Kleinklasse.
-sprachigen
-2 4)
-Der Romanischunterricht beginnt in der Regel in der 1. Primar- bezie- Primarschulen
-beziehungsweise in der 1. Kleinklasse; er muss aber spätestens ab der 3. und
-Kleinklassen 2)
-Primar- und in der Regel ab der 3. Kleinklasse angeboten werden.
-3 5)
-Werden in einer Schulträgerschaft Romanisch oder Italienisch als
-Wahlpflichtfächer angeboten, so entscheiden die Erziehungsberechtigten,
-in welcher der beiden Sprachen ihre Kinder zu unterrichten sind. In
-begründeten Fällen kann die Schulträgerschaft auf Gesuch der gesetzlichen Vertreter hin Umteilungen bewilligen. Abteilungen mit weniger als
-fünf Schülerinnen und Schülern dürfen nur in Ausnahmefällen und mit
-Bewilligung der Regierung geführt werden.
-4
-In deutschsprachigen Primarschulen und Kleinklassen in mehrheitlich
-romanischsprachigen Kreisen kann der Kanton die Einführung und Erteilung des romanischen Sprachunterrichtes im Sinne einer Begegnungs- und
-Nachbarsprache durch entsprechende Beratung fördern.
-5 6)
-Der Englischunterricht beginnt in der 5. Primar- und in der Regel in
-der 5. Kleinklasse.
-Art. 15ter 7)
+Art. 18
+Erhebung statistischer Daten
 1
-Der Deutschunterricht beginnt in der 3. Primar- und in der Regel in der Fremdsprachen in
-romanisch3. Kleinklasse.
-sprachigen
-Primarschulen
-und Kleinklassen
+Die Schulträgerschaften sind verpflichtet, statistische Daten gemäss den Vorgaben
+des Departements zu erheben.
 
-1) Einfügung gemäss GRB vom 7. Oktober 1996; siehe FN zu Art. 15
-2) Fassung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007, 525;
-
-GRP vom 22. April 2008, 625; mit RB vom 13. April 2010 auf den 1. August
-2010 in Kraft gesetzt.
-3) Fassung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007, 525;
-GRP vom 22. April 2008, 625; mit RB vom 13. April 2010 auf den 1. August
-2010 in Kraft gesetzt.
-4) Fassung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007, 525;
-GRP vom 22. April 2008, 625; mit RB vom 13. April 2010 auf den 1. August
-2010 in Kraft gesetzt.
-5) Fassung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007, 525;
-GRP vom 22. April 2008, 625; mit RB vom 13. April 2010 auf den 1. August
-2010 in Kraft gesetzt.
-6) Einfügung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007,
-525; GRP vom 22. April 2008, 625; mit RB vom 27. März 2012 auf den 1.
-August 2012 in Kraft gesetzt.
-7) Einfügung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007,
-525; GRP vom 22. April 2008, 625; mit RB vom 13. April 2010 auf den 1.
-August 2010 in Kraft gesetzt.
-01.08.2012
+3.2. SCHULBETRIEB
+Art. 19
+Maximale Abteilungsgrössen
+1
+Eine Kindergartenabteilung darf in der Regel nicht mehr als 20 Kinder zählen.
+2
+Eine Primarschulabteilung darf in der Regel nicht mehr zählen als:
+a)
+24 Schülerinnen und Schüler bei einer einklassigen Abteilung;
+b)
+20 Schülerinnen und Schüler bei einer zweiklassigen Abteilung;
+c)
+18 Schülerinnen und Schüler bei einer dreiklassigen Abteilung;
+d)
+16 Schülerinnen und Schüler bei einer vierklassigen Abteilung;
+e)
+14 Schülerinnen und Schüler bei einer fünf- oder sechsklassigen Abteilung.
+3
+Eine Sekundarschulabteilung darf in der Regel nicht mehr zählen als:
+a)
+22 Schülerinnen und Schüler bei einer einklassigen Abteilung;
+b)
+18 Schülerinnen und Schüler bei einer zwei- oder dreiklassigen Abteilung.
+4
+Eine Realschulabteilung darf in der Regel nicht mehr zählen als:
+a)
+20 Schülerinnen und Schüler bei einer einklassigen Abteilung;
+b)
+16 Schülerinnen und Schüler bei einer zwei- oder dreiklassigen Abteilung.
+5
+Eine Handarbeits- und Hauswirtschaftsabteilung darf in der Regel nicht mehr zählen als:
+a)
+14 Schülerinnen und Schüler bei einer einklassigen Abteilung;
+b)
+12 Schülerinnen und Schüler bei einer mehrklassigen Abteilung.
+Art. 20
+Minimale Abteilungsgrössen
+1
+Die Abteilungen dürfen in der Regel die folgenden Minimalzahlen nicht unterschreiten:
+a)
+Kindergarten: 5 Kinder
+b)
+Primarschule: 5 Schülerinnen und Schüler
+c)
+Realschule: 7 Schülerinnen und Schüler
+d)
+Sekundarschule: 10 Schülerinnen und Schüler
+2
+Die Sekundarstufe I muss gesamthaft mindestens 17 Schülerinnen und Schüler umfassen.
 
 5
 
 421.010
+Art. 21
 
-Vollziehungsverordnung zum Schulgesetz
-
-2 1)
-Der Englischunterricht beginnt in der 5. Primar- und in der Regel in
-der 5. Kleinklasse.
-
-Art. 15quater 2)
-Fremdsprachen in 1 Der Deutschunterricht beginnt in der 3. Primar- und in der Regel in der
-italienisch3. Kleinklasse.
-sprachigen
-2 3)
-Primarschulen
-Der Englischunterricht beginnt in der 5. Primar- und in der Regel in
-und Kleinklassen
-der 5. Kleinklasse.
-
-V.
-Unterrichtsfächer
-Kleinklasse
-
-Art. 16 5)
+Anpassung der minimalen und maximalen Abteilungsgrössen, Ausnahmen
 1
-.... 6)
+Wenn fremdsprachige, behinderte oder anderweitig intensiv förderbedürftige Schülerinnen und Schüler in eine Abteilung aufgenommen werden, ist die höchstzulässige Schülerzahl angemessen zu reduzieren. Das Departement erlässt Richtlinien zum
+Vollzug.
 2
-Die Bestimmungen über die Unterrichtsfächer an der Primarschule und
-an der Realschule gelten sinngemäss.
-
-VI.
-Unterrichtsfächer
-Realschule
-
-.... 4)
-
-.... 7)
-
-Art. 16bis 8)
+Das Departement kann auf Antrag der Schulträgerschaft eine befristete Bewilli gung erteilen zur vorübergehenden Abweichung von der minimalen beziehungsweise maximalen Anzahl Schülerinnen und Schüler pro Abteilung.
+Art. 22
+Besondere Schulanlässe
 1
-Pflichtfächer in deutsch-, romanisch- und italienischsprachigen Schulen
-sind: Deutsch, Romanisch und Italienisch als jeweilige Erstsprache, eine
-zusätzliche, von der Trägerschaft festgelegte Kantonssprache als Zweitsprache, Englisch, Mathematik (Arithmetik, Algebra, Geometrie), Mensch
-und Umwelt (Religion 9), Naturlehre, Geographie, Geschichte/Staats- und
-Wirtschaftskunde, Hauswirtschaft), Bildnerisches Gestalten, Handarbeit
-
-1) Einfügung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007,
-
-525; GRP vom 22. April 2008, 625; mit RB vom 27. März 2012 auf den 1.
-August 2012 in Kraft gesetzt.
-2) Einfügung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007,
-525; GRP vom 22. April 2008, 625; mit RB vom 13. April 2010 auf den 1.
-August 2010 in Kraft gesetzt.
-3) Einfügung gemäss GRB vom 22. April 2008; 8; B vom 27. November 2007,
-525; GRP vom 22. April 2008, 625; mit RB vom 27. März 2012 auf den 1.
-August 2012 in Kraft gesetzt.
-4) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-5) Fassung gemäss GRB vom 5. Oktober 2000; B vom 29. Mai 2000, 319; GRP
-2000/2001, 349
-6) Aufgehoben gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
-7) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-8) Fassung gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
-9) Nunmehr Religionsunterricht sowie Religionskunde und Ethik
+Die Schulträgerschaft kann besondere Schulanlässe an freien Nachmittagen oder
+Samstagen obligatorisch erklären.
+Art. 23
+Lektionen pro Halbtag Primarstufe
+1
+Je Halbtag sind auf der Primarstufe in der Regel höchstens vier Lektionen zulässig.
+2
+Zwischen den Lektionen ist eine Pause von mindestens fünf Minuten vorzusehen.
+Art. 24
+Blockzeit
+1
+Während der Blockzeit findet grundsätzlich Unterricht statt. Zudem kann die
+Blockzeit auch mit unterrichtsnahen Angeboten wie Aufgabenhilfe, musikalischer
+Grundausbildung oder zusätzlichen Sportlektionen belegt werden.
+2
+Die Durchführung von unterrichtsnahen Angeboten kann auch qualifizierten Privaten übertragen werden.
+3
+Das Departement kann Richtlinien zur Qualitätssicherung erlassen.
+Art. 25
+Urlaubstage
+1
+Die von der Schulträgerschaft gewährten Urlaubstage für Schülerinnen und Schüler
+können auch in Form von Einzellektionen bewilligt werden. Der Gesamtumfang
+darf 15 Schultage oder das Dreifache der wöchentlichen Lektionendotation der entsprechenden Schulstufe nicht überschreiten.
 
 6
 
-01.08.2012
-
-Vollziehungsverordnung zum Schulgesetz
-
 421.010
+3.3. LERNINHALTE, LEHRPLAN UND LEHRMITTEL
+Art. 26
 
-(Handarbeit textil oder Werken), Singen und Musik, Sporterziehung,
-Grundlagen der Informatik.
+Unterrichtsfächer
+1. Primarstufe
+1
+Pflichtfächer in der Primarstufe sind: die Schulsprache als Erstsprache, eine zusätzliche Kantonssprache als Zweitsprache, Englisch, Mathematik, Sachunterricht/Heimatkunde, Geschichte, Geographie, Naturkunde, Religion, Zeichnen und Gestalten,
+Schreiben, Singen und Musik, Sporterziehung, Handarbeit (Handarbeit textil und
+Werken).
 2
-.... 1)
+Fächerübergreifende Anliegen und Kompetenzen wie Gesundheits-, Umwelt- und
+Verkehrserziehung sind in die verschiedenen Unterrichtsfächer einzubeziehen.
+Art. 27
+2. Sekundarstufe I
+1
+Pflichtfächer in der Sekundarstufe I sind: die Schulsprache als Erstsprache, eine
+zusätzliche Kantonssprache als Zweitsprache, Englisch, Mathematik (Arithmetik,
+Algebra, Geometrie), Mensch und Umwelt (Religion, Religionskunde und Ethik,
+Naturlehre, Geographie, Geschichte/ Staats- und Wirtschaftskunde, Hauswirtschaft),
+Bildnerisches Gestalten, Handarbeit (Handarbeit textil und Werken), Singen und
+Musik, Sporterziehung, Grundlagen der Informatik.
+2
+Als Wahlpflichtfächer und Wahlfächer können bei einer Beteiligung von mindestens fünf Schülerinnen und Schülern und bei Verfügbarkeit der erforderlichen Lehrpersonen erteilt werden: Lern- und Arbeitstechnik, Chor/Orchester, weitere Fremdsprachen (Italienisch, Romanisch, Französisch), Geometrisches Zeichnen, Handarbeit (Handarbeit textil und Werken), Hauswirtschaft, Tastaturschreiben, Mathematisches Praktikum, Natur- und Heimatkundliches Praktikum, Technisches Praktikum,
+Theater/Darstellendes Spiel/Tanz, Sporterziehung, Wirtschaftskunde.
 3
-.... 2)
+Landessprachen, welche nicht als Pflichtfächer aufgeführt sind, müssen unabhängig von der Anzahl Teilnehmenden als Wahlfächer angeboten werden, wobei Teile
+davon auch als Kompaktwochen in den Sprachregionen absolviert werden können.
 4
-Als Wahlpflichtfächer und Wahlfächer können bei einer Beteiligung von
-mindestens 5 Schülerinnen und Schülern und bei Verfügbarkeit der erforderlichen Lehrpersonen erteilt werden: Lern- und Arbeitstechnik,
-Chor/Orchester, weitere Fremdsprachen (Italienisch, Romanisch, Französisch), Geometrisches Zeichnen, Handarbeit (Handarbeit textil oder Werken), Hauswirtschaft, Tastaturschreiben, Mathematisches Praktikum, Natur- und Heimatkundliches Praktikum, Technisches Praktikum, Theater/Darstellendes Spiel/Tanz, Sporterziehung, Wirtschaftskunde.
+Fächerübergreifende Anliegen und Kompetenzen wie Gesundheits-, Umwelt-, Medien- und Verkehrserziehung sowie solche der Berufswahlvorbereitung sind in die
+verschiedenen Unterrichtsfächer einzubeziehen.
 5
-Für diejenigen Landessprachen, welche nicht als Pflichtfächer angeboten
-werden, sind unabhängig von der Teilnehmerzahl geeignete Sprachkurse
-anzubieten. Diese Sprachkurse können als Wahlfächer durchgeführt werden, welche im Rahmen der Lehrerbesoldungsverordnung zu subventionieren sind. Werden die Sprachkurse ganz oder teilweise in Form von Intensivkursen ausserhalb des ordentlichen Schulprogramms angeboten, gewährt der Kanton im Rahmen der Kompetenzen gemäss Kantonsverfassung Beiträge.
-6 3)
-Die Anliegen der Gesundheits-, Umwelt-, Medien- und Verkehrserziehung sowie der Berufswahlvorbereitung sind in fächerübergreifender
-Weise in alle Unterrichtsfächer, vor allem in den Sprachunterricht, in den
-Bereich Mensch und Umwelt sowie in die Sporterziehung einzubeziehen.
-7 4)
-Die Regierung erlässt Regelungen über Abwahlmöglichkeiten.
-
-VII.
-
-.... 5)
-
-Art.
-
-17 6)
-
-Art.
-
-18 7)
-
-1) Aufgehoben gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
-2) Aufgehoben gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
-3) Neue Absatznummerierung gemäss GRB vom 5. Oktober 2000; siehe FN zu
-
-Art. 16
-4) Einfügung gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
-5) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-6) Aufhebung gemäss GRB vom 27. September 1983; siehe FN zu Art. 2
-7) Aufhebung gemäss GRB vom 17. Mai 1977; B vom 14. März 1977, 54; GRP
-
-1977/78, 102, 115
-01.08.2012
+Das Departement erlässt Richtlinien über Abwahlmöglichkeiten.
+Art. 28
+Zweisprachig geführte Schulen und Klassen
+1
+In zwei Kantonssprachen geführte Schulen und Klassen werden gestützt auf ein
+Gesuch und ein entsprechendes Konzept von der Regierung bewilligt.
+Art. 29
+Lehrmittel
+1
+Über die Herausgabe oder Neubearbeitung eines Lehrmittels beschliesst die Regierung.
 
 7
 
 421.010
-
-Unterrichtsfächer
-Sekundarschule
-
-Vollziehungsverordnung zum Schulgesetz
-
-Art. 19 1)
-1
-Pflichtfächer in deutsch-, romanisch- und italienischsprachigen Schulen
-sind: Deutsch, Romanisch und Italienisch als jeweilige Erstsprache, eine
-zusätzliche, von der Trägerschaft festgelegte Kantonssprache als Zweitsprache, Englisch, Mathematik (Arithmetik, Algebra, Geometrie), Mensch
-und Umwelt (Religion 2), Naturlehre, Geographie, Geschichte/Staats- und
-Wirtschaftskunde, Hauswirtschaft), Bildnerisches Gestalten, Handarbeit
-(Handarbeit textil oder Werken), Singen und Musik, Sporterziehung,
-Grundlagen der Informatik.
 2
-.... 3)
+
+Für Lehrmittel, welche voraussichtlich von weniger als 500 Schülerinnen und
+Schülern benutzt werden, können kostengünstigere Lösungen realisiert werden.
 3
-Als Wahlpflichtfächer und Wahlfächer können bei einer Beteiligung von
-mindestens 5 Schülerinnen und Schülern und bei Verfügbarkeit der erforderlichen Lehrpersonen erteilt werden: Lern- und Arbeitstechnik,
-Chor/Orchester, weitere Fremdsprachen (Italienisch, Romanisch, Französisch), Geometrisches Zeichnen, Handarbeit (Handarbeit textil oder Werken), Hauswirtschaft, Tastaturschreiben, Mathematisches Praktikum, Natur- und Heimatkundliches Praktikum, Technisches Praktikum, Theater/Darstellendes Spiel/Tanz, Sporterziehung, Wirtschaftskunde.
+Die unveränderte Neuauflage von Lehrmitteln verfügt das Amt.
 4
-Für diejenigen Landessprachen, welche nicht als Pflichtfächer angeboten
-werden, sind unabhängig von der Teilnehmerzahl geeignete Sprachkurse
-anzubieten. Diese Sprachkurse können als Wahlfächer durchgeführt werden, welche im Rahmen der Lehrerbesoldungsverordnung zu subventionieren sind. Werden die Sprachkurse ganz oder teilweise in Form von Intensivkursen ausserhalb des ordentlichen Schulprogramms angeboten, gewährt der Kanton im Rahmen der Kompetenzen gemäss Kantonsverfassung Beiträge.
-5 4)
-Die Anliegen der Gesundheits-, Umwelt-, Medien- und Verkehrserziehung sowie der Berufswahlvorbereitung sind in fächerübergreifender
-Weise in alle Unterrichtsfächer, vor allem in den Sprachunterricht, in den
-Bereich Mensch und Umwelt sowie in die Sporterziehung einzubeziehen.
-6 5)
-Die Regierung erlässt Regelungen über Abwahlmöglichkeiten.
+Das Amt bestimmt den Abgabepreis der Lehrmittel.
 
-1) Fassung gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
-2) Nunmehr Religionsunterricht sowie Religionskunde und Ethik
-3) Aufgehoben gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
-4) Neue Absatznummerierung gemäss GRB vom 5. Oktober 2000; siehe FN zu
+3.4. ERGÄNZENDE ANGEBOTE
+Art. 30
 
-Art. 16
-5) Einfügung gemäss GRB vom 5. Oktober 2000; siehe FN zu Art. 16
+Talschaftssekundarschulen
+1. Aufbau
+1
+Die Talschaftssekundarschule umfasst höchstens drei auf der 6. Primarklasse aufbauende Klassen. Die 3. Klasse kann nach den Bestimmungen des Bundes für Maturitätsschulen geführt werden.
+Art. 31
+2. Anerkennung
+1
+Die Regierung entscheidet über die Anerkennung einer Sekundarschule als Talschaftssekundarschule, sofern das Bedürfnis nachgewiesen wird.
+2
+Die Regierung erteilt und entzieht der Talschaftssekundarschule die Bewilligung
+zur Führung der 3. Klasse nach den Bestimmungen des Bundes für Maturitätsschulen.
+Art. 32
+3. Lehrplan
+1
+Grundsätzlich gelten Lehrplan und Lektionentafel der Sekundarschule. Abweichungen, welche durch den Unterricht in den besonderen Fächern bedingt sind, sind
+in einem Konzept darzustellen und bedürfen der Genehmigung des Departements.
+2
+Das Amt kann Schülerinnen und Schüler, welche besondere Fächer belegen, vom
+Besuch einzelner Fächer des ordentlichen Sekundarschullehrplans dispensieren.
+3
+Wird die 3. Klasse nach den Bestimmungen des Bundes für Maturitätsschulen geführt, gelangen Lehrplan und Lektionentafel der Kantonsschule sinngemäss zur Anwendung.
+Art. 33
+4. Qualitätssicherung
+1
+Wird eine Klasse nach den Bestimmungen des Bundes für Maturitätsschulen geführt, sind folgende Auflagen zur Sicherung der Ausbildungsqualität zu erfüllen:
+a)
+Die Lehrpersonen besuchen Weiterbildungsveranstaltungen für Bündner Mittelschullehrpersonen entsprechend den Bedingungen für private Mittelschulen;
+b)
+Die Schülerinnen und Schüler sind so vorzubereiten, dass sie am Ende der
+3. Klasse in der Regel ohne Wiederholung eines Schuljahres in eine Bündner
+Mittelschule eintreten können;
 
 8
 
-01.08.2012
-
-Vollziehungsverordnung zum Schulgesetz
-
 421.010
+c)
 
-VIII. Lehrpersonen der öffentlichen Schulen 1)
-Art. 20 2)
-Die Gemeinde, die Anspruch auf den Kantonsbeitrag an die Stellvertre- Stellvertretung
-tungskosten erhebt, hat dem Departement die entsprechenden Bescheinigungen einzureichen.
-Art. 21 3)
+Die Absolventinnen und Absolventen einer 3. Klasse haben in der Regel vor
+ihrem Eintritt in die 4. Klasse einer Bündner Mittelschule einen vom Departement zu bestimmenden Intensivsprachkurs Deutsch zu besuchen. Der Kanton
+übernimmt die Kurskosten.
+
+Art. 34
+Talentklassen
 1
-Das Departement kann Fortbildungskurse und Arbeitstagungen für Lehr- Fortbildung
-personen durchführen und die Teilnahme obligatorisch erklären. Es kann
-auch die Teilnahme an Kursen und Arbeitstagungen, die von Fachorganisationen durchgeführt werden, obligatorisch erklären.
+Die Aufnahme von Schülerinnen und Schülern in eine Talentklasse ist an Voraussetzungen geknüpft, welche vom Departement bestimmt werden.
 2
-Die Regierung kann bei obligatorisch erklärten Kursen für die fortzubildenden Lehrpersonen Pensenreduktionen von höchstens zwei Lektionen
-während der Kursdauer anordnen. Die Pensenreduktion bewirkt keine
-Kürzung des Kantonsbeitrages an die Trägerschaft.
+Talentklassen können nur auf der Sekundarstufe I geführt werden.
+Art. 35
+Zusätzliche Angebote für Fremdsprachige
+1
+Die Schulträgerschaften bieten Förderunterricht für fremdsprachige Schülerinnen
+und Schüler an. Bei Bedarf bilden sie Einschulungsklassen für fremdsprachige
+Schülerinnen und Schüler.
+2
+Der Förderunterricht für Fremdsprachige findet in der Regel während der ordentlichen Unterrichtszeit statt.
+3
+Der Unterricht ist in ganzen oder halben Einheiten zu erteilen.
+Art. 36
 
-IX.
+Besondere Förderung ausländischer Kinder in ihrer Sprache und
+Kultur
+1
+Kindern nichtschweizerischer Nationalität, die durch ihre Konsulate auf eigene
+Kosten in der Sprache, Geschichte und Kultur ihres Landes unterrichtet werden, ist
+nach Möglichkeit die notwendige Zeit auch während des üblichen Unterrichts einzuräumen.
+2
+Die Schulträgerschaften stellen dazu Unterrichtslokalitäten unentgeltlich zur Verfügung.
+Art. 37
+Time-out-Angebote
+1
+Time-out-Angebote sind von den Schulträgerschaften als separat geführte Abteilungen einzurichten.
+2
+Time-out-Angebote dienen der vorübergehenden Beschulung sowie der Beobachtung und Persönlichkeitsförderung verhaltensauffälliger Schülerinnen und Schüler.
+3
+Der Aufenthalt darf nur in begründeten Ausnahmefällen drei Monate übersteigen.
+4
+Es ist nach Möglichkeit der Lernstoff der Regelklasse zu vermitteln. Die Reintegration in die Regelklasse ist anzustreben.
 
-Pflichten der Gemeinde und Finanzierung
-
-Art. 22 4)
-Der Kanton subventioniert je nach Finanzkraft der Gemeinde 20 Prozent, Kantonsbeiträge
-Besoldung der
-28 Prozent, 37 Prozent, 46 Prozent oder 55 Prozent der Beträge nach Ab- a)
-Lehrpersonen
-schnitt II der Verordnung über die Besoldung der Volksschullehrpersonen
-und der Kindergartenlehrpersonen im Kanton Graubünden.
-Art. 23 5)
-1 7)
-Für die Ermittlung der kantonalen Besoldungbeiträge an die Gemein- Berechnung für
-deverbände und Kreise wird die Finanzkraft der beteiligten Gemeinden Gemeindeverbände und
-proportional zur Einwohnerzahl gewichtet.
-Kreise 6)
-2 8)
-Für die Berechnung des Mischsatzes wird eine Gemeinde auch dann
-berücksichtigt, wenn sie, ohne Mitglied des Gemeindeverbandes oder
-Kreises zu sein, mindestens eine Schülerin oder einen Schüler pro Jahr
-von ihm unterrichten lässt.
-
-1) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-2) Fassung gemäss GRB vom 27. September 1983; siehe FN zu Art. 2
-3) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-4) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-5) Fassung gemäss AGS 1990, 2411
-6) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-7) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-8) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-
-01.08.2012
-
+3.5. PROMOTION UND ÜBERTRITT
+Art. 38
+Promotion, Grundsätze
+1
+Promotionsentscheide sind primär auf die Lernförderung ausgerichtet.
 9
 
 421.010
-
-Vollziehungsverordnung zum Schulgesetz
-
-Als Grundlage für die Einwohnerzahl der Gemeinden dient die letzte
-verfügbare eidgenössische Statistik des jährlichen Bevölkerungsstandes
-(ESPOP).
-4 1)
-Die statistischen Grundlagen für die Ermittlung der für die Gemeindeverbände oder Kreise massgebenden Beitragssätze werden alle 2 Jahre
-überprüft.
-3
-
-f) an die
-Lehrmittel
-
-k) an die Fortund Weiterbildung
-
-Art.
-
-24 2)
-
-Art.
-
-25 3)
-
-Art.
-
-26 4)
-
-Art.
-
-27 5)
-
-Art. 28
-Den für die Herausgabe der Lehrmittel erforderlichen Kredit bestimmt der
-Grosse Rat im Voranschlag.
-Art
-
-29 6)
-
-Art.
-
-30 7)
-
-Art.
-
-31 8)
-
-Art. 32
-1 9)
-Den Kredit für die Fort- und Weiterbildung der Lehrpersonen setzt der
-der Grosse Rat im Voranschlag fest.
 2
-... 10)
 
-1) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-2) Aufhebung gemäss AGS 1990, 2411
-3) Aufhebung gemäss GRB vom 7. Oktober 1996; siehe FN zu Art. 15
-4) Aufhebung gemäss AGS 1990, 2411
-5) Aufhebung gemäss AGS 1990, 2411
-6) Aufhebung gemäss GRB vom 27. Mai 1977; B vom 14. März 1977, 54, GRB
-
-1977/78, 102, 115
-7) Fassung bzw. Aufhebung gemäss AGS 1990, 2411
-8) Aufgehoben durch GRB vom 27. September 1983; siehe FN zu Art. 2
-9) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-10) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
+In einer ganzheitlichen Beurteilung von Schülerinnen und Schülern sind im Hinblick auf eine Promotion auch Faktoren wie Fremdsprachigkeit sowie körperlicher
+und geistiger Entwicklungsstand angemessen zu berücksichtigen.
+3
+Erziehungsberechtigte sowie Schülerinnen und Schüler werden in die Beurteilungs- und Entscheidungsprozesse stufengerecht mit einbezogen.
+Art. 39
+Gefährdete Promotion
+1
+Ist die Promotion gefährdet, orientiert die Klassenlehrperson die Erziehungsberechtigten spätestens zwölf Wochen vor Schuljahresende schriftlich.
+Art. 40
+Nichtpromotion
+1
+Für Schülerinnen und Schüler, die dem Unterricht gemäss Lehrplan nicht zu folgen
+vermögen und das Lehr- und Lernziel einer Klasse nicht erreichen, kann am Ende
+des Schuljahres eine Nichtpromotion ausgesprochen werden.
+2
+Der Entscheid betreffend Nichtpromotion wird den Erziehungsberechtigten zusammen mit der Rechtsmittelbelehrung spätestens 20 Tage vor Schuljahresende von der
+zuständigen Klassenlehrperson schriftlich mitgeteilt.
+Art. 41
+Fortsetzung des Schuljahres in unterer Klasse
+1
+Bei Überforderung einer Schülerin oder eines Schülers kann der Schulrat im Einverständnis mit den Erziehungsberechtigten und der Klassenlehrperson ausnahmsweise während des ersten Semesters eine Versetzung in die untere Klasse beschliessen.
+Art. 42
+Überspringen einer Klasse
+1
+Auf Grund eines Berichts der Klassenlehrperson zu Leistung und Entwicklungsstand einer Schülerin oder eines Schülers kann der Schulrat das Gesuch der Erziehungsberechtigten zum Überspringen einer Klasse bewilligen. Bei Unklarheiten
+oder wenn unter den Beteiligten keine Einigung zu erzielen ist, kann der Schulpsychologische Dienst beigezogen werden.
+Art. 43
+Übertrittsverfahren
+1
+Das Übertrittsverfahren soll grundsätzlich ohne Prüfung erfolgen und eine eignungsgerechte Zuweisung der Schülerinnen und Schüler in die Real- oder Sekundarschule gewährleisten.
+2
+Das Amt erlässt Richtlinien zum Übertrittsverfahren.
 
 10
 
-01.08.2012
+421.010
+3.6. SONDERPÄDAGOGISCHE MASSNAHMEN
+Art. 44
+Schulungs- und Förderangebote
+1
+Die Integrative Förderung umfasst die Förderung als Prävention, die Förderung
+ohne Lernzielanpassung und die Förderung mit Lernzielanpassung.
+2
+Die pädagogisch-therapeutischen Massnahmen umfassen Logopädie und Psychomotorik-Therapie.
+3
+Der Unterricht im Rahmen der Sonderschulung umfasst die Förderung und Schulung von Kindern und Jugendlichen, die dem Unterricht in der Regelschule trotz der
+niederschwelligen Massnahmen mittel- und langfristig nicht zu folgen vermögen.
+4
+Die dazugehörende Betreuung umfasst die Tagesstrukturangebote, den stationären
+Aufenthalt und die Pflege in Institutionen der Sonderschulung. Sie kann sich auch
+auf die Betreuung während Wochenenden oder Ferien erstrecken.
+5
+Die Massnahmen bei hohem Förderbedarf umfassen die Heilpädagogische Früherziehung, die Logopädie im Frühbereich und nach Erfüllung der obligatorischen
+Schulpflicht, die Audiopädagogik sowie die Massnahmen bei Sehschädigung.
+6
+Die stationäre Betreuung für Kinder mit erheblichen Behinderungen vor Eintritt in
+den Kindergarten umfasst die Tagesstrukturangebote, den Aufenthalt und die Pflege.
+Art. 45
+Schulungs- und Förderformen
+1
+Als integrativ gilt jene Schulungs- und Förderform, bei der der Hauptteil des Unterrichts in der Regelklasse stattfindet.
+2
+Als teilintegrativ gilt jene Schulungs- und Förderform, bei der einzelne Einheiten
+des Unterrichts in Form von Gruppen- oder Einzelunterricht ausserhalb der Regelklasse stattfinden.
+3
+Als separativ gilt jene Schulungs- und Förderform, bei der der Hauptteil des Unterrichts ausserhalb der Regelklasse stattfindet.
+Art. 46
 
-Vollziehungsverordnung zum Schulgesetz
+Gewährleistung des niederschwelligen sonderpädagogischen Angebots
+1
+Zur Gewährleistung der niederschwelligen Massnahmen, insbesondere der Förderung der Prävention, sind die Schulträgerschaften gehalten, auf Kindergarten- und
+Primarstufe pro Abteilung während mindestens zwei Unterrichtseinheiten pro Woche
+eine heilpädagogische Fachperson in der Klasse einzusetzen.
+Art. 47
 
-Art.
+Verfahren sonderpädagogische Massnahmen
+1. Im Allgemeinen
+1
+Der Entscheid über die Durchführung von sonderpädagogischen Massnahmen hat
+unter Beachtung des Wohles und der Entwicklungsmöglichkeiten der Schülerin oder
+des Schülers sowie unter Berücksichtigung des schulischen Umfeldes und der Schulorganisation zu erfolgen.
+11
+
+421.010
+2
+
+Die Zweckmässigkeit der angeordneten Massnahmen ist periodisch zu überprüfen
+und diese sind gegebenenfalls zu ändern oder zu beenden.
+3
+Die Erziehungsberechtigten sind in das Entscheidungsverfahren betreffend die
+sonderpädagogischen Massnahmen einzubeziehen.
+Art. 48
+2. Im niederschwelligen Bereich
+1
+Die Abklärung durch die vom Departement anerkannten Fachstellen im niederschwelligen Bereich erfolgt, wenn:
+a)
+Unklarheiten bestehen oder unter den Beteiligten keine Einigung über die
+Durchführung sonderpädagogischer Massnahmen erzielt werden kann;
+b)
+eine Anpassung der Lernziele vorgenommen werden soll;
+c)
+pädagogisch-therapeutische Massnahmen angezeigt sind.
+2
+Für die Befreiung von Schülerinnen und Schülern von einzelnen Fächern bedarf es
+der Bewilligung des Amtes.
+Art. 49
+3. Im hochschwelligen Bereich
+1
+Die sonderpädagogischen Massnahmen im hochschwelligen Bereich werden durch
+das Amt sichergestellt.
+2
+Die Anordnung hochschwelliger sonderpädagogischer Massnahmen setzt eine Abklärung durch die Fachstellen des Amtes oder vom Amt beauftragten Dritten voraus.
+Die Anmeldung zur Abklärung hat durch die Erziehungsberechtigten zu erfolgen.
+Art. 50
+Leistungsaufträge
+1
+Leistungsaufträge an Institutionen der Sonderschulung erstrecken sich in der Regel
+über vier Jahre. Sie regeln insbesondere die Art, die Qualität und die Quantität des
+Angebotes, die Qualifikationen des Personals, die Überprüfung der in Rechnung gestellten Leistungen und die Grundsätze der Leistungsabgeltung.
+Art. 51
+Schülerinnen und Schüler mit besonderen Begabungen
+1
+Bei Bedarf richten Schulträgerschaften spezielle Angebote für Schülerinnen und
+Schüler mit besonderen Begabungen ein. Damit können auch Dritte beauftragt werden.
+2
+Kindern, welche derartige Angebote besuchen, ist nach Möglichkeit die notwendige Zeit auch während des üblichen Unterrichts einzuräumen.
+3
+Von den Erziehungsberechtigten können angemessene Beiträge erhoben werden.
+
+12
+
+421.010
+3.7. VERSICHERUNG
+Art. 52
+Unfallversicherung
+1
+Die Schülerinnen und Schüler sind gegen Unfälle in der Schule, bei Schulanlässen
+und auf dem Schulweg für folgende Mindestleistungen zu versichern:
+a)
+Todesfall: Fr. 10 000
+b)
+Invalidität: Fr. 150 000, 350 Prozent kumulativ
+Art. 53
+Haftpflichtversicherung
+1
+Die Garantiesumme für Personen- und Sachschäden zusammen hat mindestens
+5 Mio. Franken je Schadenereignis zu betragen.
+
+4. Die Schülerinnen und Schüler
+Art. 54
+Schulausschluss
+1
+Der Schulrat hat vor dem Entscheid eines Schulausschlusses den Erziehungsberechtigten Gelegenheit zur schriftlichen oder mündlichen Stellungnahme zu
+geben. Er kann darauf verzichten, wenn sofortiges Handeln notwendig ist.
+
+5. Die Lehrpersonen
+5.1. ANSTELLUNG UND PFLICHTEN
+Art. 55
+Unterrichtsberechtigung
+1
+Als Lehrperson ist wählbar, wer einen Fähigkeitsausweis besitzt, welcher dem entsprechenden von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren (EDK) erlassenen Ausbildungsreglement entspricht.
+2
+Bei ausländischen Fähigkeitsausweisen ist dem Amt die Äquivalenzprüfung der
+EDK einzureichen.
+Art. 56
+Obligatorische Weiterbildungskurse
+1
+Das Amt kann Weiterbildungskurse und Arbeitstagungen für Lehrpersonen durchführen und die Teilnahme obligatorisch erklären. Es kann auch die Teilnahme an
+Kursen und Arbeitstagungen obligatorisch erklären, die von Fachorganisationen
+durchgeführt werden.
+
+13
+
+421.010
+Art. 57
+Freiwillige Weiterbildungskurse
+1
+Freiwillige Weiterbildungskurse finden in der schul- beziehungsweise kindergartenfreien Zeit statt.
+Art. 58
+Weiterbildungsurlaub
+1
+Der Weiterbildungsurlaub ist an die Bedingung geknüpft, dass die Lehrperson während ihrer bisherigen Tätigkeit auf freiwilliger Basis Weiterbildungskurse besuchte,
+die insgesamt mindestens halb so lange wie der beantragte Urlaub dauerten.
+2
+Der Schulbetrieb darf durch den Urlaub nicht beeinträchtigt werden.
+Art. 59
+Altersentlastung
+1
+Lehrpersonen mit einem Vollpensum wird ab dem 55. Altersjahr eine Altersentlastung von zwei Unterrichtseinheiten und ab dem 60. Altersjahr von drei Unterrichtseinheiten pro Woche gewährt. Die Altersentlastung wird ab Beginn des
+Schuljahres gewährt, in dem die Lehrperson das 55. beziehungsweise 60. Altersjahr
+erfüllt.
+2
+Die Altersentlastung gilt auch für Lehrpersonen, die bei mehreren Schulträgerschaften angestellt sind.
+Art. 60
+Auflösung Arbeitsverhältnis
+1
+Die ordentliche Auflösung des Anstellungsverhältnisses hat auf Ende des Schuljahres zu erfolgen. Sie ist der Lehrperson beziehungsweise der Schulträgerschaft bis
+Ende März schriftlich mitzuteilen.
+
+5.2. BESOLDUNG
+Art. 61
+Mindestlohnstufenanstieg
+1
+Nach dem Einstiegslohn folgen 21 jährliche Lohnstufen. Die ersten drei Lohnstufen betragen je 4, die nächsten neun je 3, die nächsten sechs je 2 und die letzten drei
+je 1 Prozent der ersten Lohnstufe.
+2
+Die Schulträgerschaften können auch eine Regelung betreffend Lohnentwicklung
+analog dem kantonalen Personalrecht festlegen.
+
+14
+
+421.010
+6. Finanzierung der Schulen
+6.1. GRUNDSATZ
+Art. 62
+Finanzkraftsätze
+1
+Für die Ermittlung der Kantonsbeiträge an Gemeindeverbände wird die Finanzkraft
+der beteiligten Gemeinden proportional zur Einwohnerzahl gewichtet.
+2
+Als Grundlage für die Einwohnerzahl der Gemeinden dient die letzte ver fügbare
+eidgenössische Statistik des jährlichen Bevölkerungsstandes (STATPOP).
+3
+Die statistischen Grundlagen für die Ermittlung der für die Gemeindeverbände
+massgebenden Beitragssätze werden alle zwei Jahre aktualisiert.
+
+6.2. BEITRÄGE DES KANTONS UND DER
+SCHULTRÄGERSCHAFTEN
+Art. 63
+Überweisung Regelschulpauschalen
+1
+Der Kanton überweist die Regelschulpauschalen den Schulträgerschaften pro
+Schuljahr mit mindestens einer Akontozahlung und einer Schlusszahlung. Massgebend sind die Schülerinnen und Schüler, welche die Schulträgerschaften am Stichtag
+der Schülerzahlerhebung unterrichten.
+Art. 64
+Schulleitungspauschale
+1
+Beitragsberechtigt für das folgende Schuljahr sind Schulträgerschaften, die bis zum
+31. Juli eine Schulleitung eingerichtet haben.
+2
+Die Schulträgerschaften sind verpflichtet, Änderungen, die für die Beitragsberechtigung von Bedeutung sind, sowie personelle Änderungen in den Schulleitungen innerhalb von 20 Tagen dem Amt zu melden.
+3
+Die Beiträge an die regionalen Schulleitungen werden den einzelnen Schulträgerschaften gemäss deren Schülerzahl ausgerichtet.
+Art. 65
+
+Zusatzpauschale für Kleinschulen
+1. Abgelegene Standorte
+1
+Der Standort ist der Ort, an dem die Mehrheit der wöchentlichen Lektionen einer
+Abteilung unterrichtet wird.
+2
+Ein Standort gilt als abgelegen, wenn:
+a)
+er sich ausserhalb eines geschlossenen Siedlungsgebietes oder in peripherer
+Lage befindet und sich in angemessener Nähe kein anderer Standort mit der
+gleichen Schulsprache und -stufe befindet;
+
+15
+
+421.010
+b)
+
+oder das Einzugsgebiet sehr weitläufig ist und die Mehrheit der Schülerinnen
+und Schüler einen langen Schulweg hat.
+3
+Das Departement erstellt jährlich eine Liste der Schulträgerschaften mit abgelege nen Standorten. Für die Erstellung der Liste gilt die Situation Stand Oktober des
+Vorjahres.
+Art. 66
+2. Berechnung
+1
+Die Ausgangssätze der Zusatzpauschalen für Kleinschulen betragen maximal für
+die Primarstufe 12 000 Franken und für die Sekundarstufe I 3000 Franken. Massgebend ist die Gesamtschülerzahl pro Standort.
+2
+Das Produkt aus der Schülerzahl multipliziert mit dem jeweiligen Ausgangssatz gemäss Absatz 1 reduziert sich linear mit der Schülerzahl auf null Franken bei 66
+Schülerinnen und Schülern.
+Art. 67
+Zusatzpauschale für Talschaftssekundarschulen
+1
+Anrechenbar als Zusatzpauschalen für Talschaftssekundarschulen sind ausschliesslich die tatsächlich erteilten Lektionen.
+Art. 68
+Gemeinde- und Elternbeiträge Sonderschulung
+1
+Die Kostenbeteiligung der Schulträgerschaften beträgt 21 Franken pro Kalendertag. Die Kostenbeteiligung der Erziehungsberechtigten für die Verpflegung
+und Betreuung beträgt bei interner Sonderschulung 10 Franken und bei externer
+Sonderschulung 5 Franken pro Aufenthaltstag.
+Art. 69
+
+Beiträge bei obligatorischer Weiterbildung und Weiterbildungsurlaub
+1. Grundsatz
+1
+An folgende Aufwendungen für die obligatorische Weiterbildung und den Weiterbildungsurlaub leistet der Kanton Beiträge:
+a)
+Kurskosten;
+b)
+Kosten für die Stellvertretung.
+2
+Die Ausgangssätze zur Berechnung der Beiträge an die Kosten für die Stellvertretungen entsprechen 138 Prozent der Anfangsbesoldung einer Lehrperson der entsprechenden Lehrpersonenkategorie. Sie sind mit dem Prozentsatz der Finanzkraftklasse der Gemeinde zu multiplizieren.
+3
+Die Schulträgerschaften kommen für folgende Kosten auf:
+a)
+Entlöhnung der Lehrperson und der Stellvertretung;
+b)
+Reisekosten sowie Kosten für die auswärtige Unterkunft und Verpflegung gemäss einem vom Departement festzulegenden Ansatz.
+4
+Bei der obligatorischen Weiterbildung übernimmt der Kanton zusätzlich die Kosten
+für Kursunterlagen.
+16
+
+421.010
+5
+
+Obligatorische Weiterbildungskurse fallen in der Regel mindestens zur Hälfte in
+die unterrichtsfreie Zeit. Die Dauer der Stellvertretung wird durch das Departement
+festgelegt.
+Art. 70
+2. Voraussetzungen für Beitragsausrichtung
+1
+Das Amt kann die Ausrichtung der Beiträge vom erfolgreichen Abschluss der Weiterbildung abhängig machen.
+Art. 71
+Beiträge an Transportkosten
+1
+Der Kanton beteiligt sich an den Transportkosten für den Schulweg. Nicht anrechenbar sind die Transportkosten für Wege während der Schulzeit zwischen verschiedenen Schulstandorten.
+
+7. Instanzen
+Art. 72
+Inspektorat, Aufgaben
+1
+Das Inspektorat hat insbesondere folgende Aufgaben:
+a)
+Überprüfung der Umsetzung und der Einhaltung der kantonalen Vorschriften
+und Qualitätsstandards durch die Schulträgerschaften;
+b)
+periodische Evaluation der Volksschulen;
+c)
+Beratung von Lehrpersonen, Schulleitungen und kommunalen Schulbehörden
+in Fragen des Unterrichts, der Schulplanung, der Weiterbildung und des Konfliktmanagements.
+2
+Das Amt erlässt Richtlinien über die Organisation, Pflichten und Aufgaben und teilt
+das Kantonsgebiet unter Berücksichtigung der Sprachregionen in Inspektoratsbezirke ein.
+Art. 73
+Schulpsychologischer Dienst, Aufgaben
+1
+Der Schulpsychologische Dienst berät und unterstützt Kinder und Jugendliche, Eltern, Lehrpersonen, Schulleitungen, kommunale Schulbehörden und Institutionen
+der Kinder- und Jugendhilfe bei der Bewältigung von Schul-, Entwicklungs- und Erziehungsproblemen.
+2
+Der Schulpsychologische Dienst führt Abklärungen und Beratungen durch bei
+Lern-, Leistungs-, Verhaltens- und Entwicklungsschwierigkeiten sowie bei Fragen
+der Bildungslaufbahn von Kindern und Jugendlichen.
+3
+Neben der Hilfe im Einzelfall wirkt der Schulpsychologische Dienst mit bei der
+Prävention von Schul-, Entwicklungs- und Erziehungsproblemen.
+4
+Das Amt erlässt Richtlinien über die Organisation, Pflichten und Aufgaben des
+Schulpsychologischen Dienstes und teilt das Kantonsgebiet in Beratungsregionen
+ein.
+
+17
+
+421.010
+8. Schlussbestimmungen
+Art. 74
+Aufhebung bisherigen Rechts
+1
+Mit dem Inkrafttreten dieser Verordnung werden folgende Erlasse aufgehoben:
+a)
+Verordnung betreffend Aufnahme von vierjährigen Kindern in den Kindergarten vom 19. März 1996;
+b)
+Regierungsbeschluss über die Wählbarkeit von Kindergärtnerinnen vom
+8. März 1994;
+c)
+Verordnung über die Kindergartenaufsicht im Kanton Graubünden vom
+27. Oktober 1998;
+d)
+Verordnung über die Förderung von Kindern mit Behinderungen in den Kindergärten des Kantons Graubünden vom 2. Juli 1996;
+e)
+Verordnung über Versicherungsleistungen für Kindergärtnerinnen und Kinder
+im Kindergarten vom 29. Juni 1996;
+f)
+Verordnung für die Führung und Organisation der Volksschul-Oberstufe vom
+27. Oktober 1998;
+g)
+Verordnung zur Organisation von Kleinklassen vom 6. März 2001;
+h)
+Verordnung über Beitragsleistungen für Schulleitungen (Schulleitungsverordnung) vom 9. Februar 2009;
+i)
+Verordnung über die Wählbarkeit von Lehrpersonen für Kleinklassen, Realschulen und Sekundarschulen sowie von Fachlehrpersonen vom 15. Mai 2001;
+j)
+Ausführungsbestimmungen über die Bewilligung und Subventionierung von
+Fortbildungsurlauben der Volksschullehrer vom 19. März 1991;
+k)
+Verordnung über die Promotion an den Volksschulen des Kantons Graubünden
+(Promotionsverordnung) vom 15. Mai 2001;
+l)
+Verordnung über das Übertrittsverfahren in die Volksschul-Oberstufe (Übertrittsverordnung) vom 17. Juni 1996;
+m) Verordnung über die Subventionierung von Schul- und Schulsportanlagen
+(Schulbauverordnung) vom 29. Juni 2010;
+n)
+Verordnung über die Fort- und Weiterbildung von Lehrpersonen der Volksschule und des Kindergartens vom 27. Oktober 1998;
+o)
+Verordnung über die Schulaufsicht im Kanton Graubünden vom 27. Oktober
+1998;
+p)
+Verordnung über die Versicherungsleistungen für die Schülerinnen und Schüler und für die Lehrpersonen vom 20. Mai 1975;
+q)
+Verordnung über die sprachliche Förderung fremdsprachiger Kinder in den
+Kindergärten und Volksschulen des Kantons Graubünden vom 25. Juni 1996;
+r)
+Verordnung über die Sonderschulung vom 27. November 2007.
+2
+Verweisen geltende Erlasse auf Bestimmungen, die durch diese Verordnung ersetzt
+werden, finden die entsprechenden Bestimmungen dieser Verordnung Anwendung.
+Art. 75
+Inkrafttreten
+1
+Diese Verordnung tritt auf den 1. August 2013 in Kraft.
+
+18
 
 421.010
 
-33 1)
+Änderungstabelle - Nach Beschluss
+Beschluss
+25.09.2012
 
-Art. 34
-1 2)
-Der Beitrag an die Transportkosten nach Artikel 54 Absatz 1 Ziffer 9 m) an die
-des Gesetzes beträgt 20–55 Prozent der anrechenbaren Kosten im Rahmen Transportkosten
-des vom Grossen Rat bewilligten Voranschlages.
-2
-.... 3)
-3
-.... 4)
+Inkrafttreten
+01.08.2013
 
-X.
+Element
+Erlass
 
-Schluss- und Übergangsbestimmungen
+Änderung
+Erstfassung
 
-Art. 35
-Diese Verordnung tritt gleichzeitig mit dem Gesetz in Kraft. 5)
-Art.
+AGS Fundstelle
+-
 
-36 6)
+19
 
-Art.
+421.010
 
-37 7)
+Änderungstabelle - Nach Artikel
+Element
+Erlass
 
-In-Kraft-Treten
+20
 
-1) Aufhebung gemäss AGS 1990, 2411
-2) Fassung gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-3) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-4) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-5) Inkraftsetzung gemäss Art. 79 des Schulgesetzes auf den 1. Juli 1962; die Revi-
+Beschluss
+25.09.2012
 
-sion vom 27. September 1983 wurde von der Regierung mit Beschluss vom 5.
-März 1984 auf das Schuljahr 1984/85 in Kraft gesetzt; die Revision vom 26.
-November 1986 wurde mit RB vom 21. April 1987 auf das Schuljahr 1988/89
-in Kraft gesetzt; die Revision vom 29. September 1992 wurde mit RB vom 17.
-August 1993 auf das Schuljahr 1993/94 in Kraft gesetzt die Revision vom 7.
-Oktober 1996 wurde mit RB vom 28. April 1997 auf den 1. August 1997 in
-Kraft gesetzt, ausgenommen die Einführung der Zweitsprache Italienisch in
-deutschsprachigen Primarschulen und Kleinklassen gemäss Art. 15, Art. 16 und
-Art. 15 bis , die auf 1. August 1999 in Kraft treten; die Revision vom 27. März
-2000 wurde mit RB vom 20. Februar 2001 auf den 1. August 2001 in Kraft gesetzt; die Revision vom 5. Oktober 2000 tritt auf den 1. August 2002 in Kraft.
-6) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-7) Aufgehoben gemäss GRB vom 27. März 2000, siehe FN zum Ingress
-01.08.2012
+Inkrafttreten
+01.08.2013
 
-11
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-

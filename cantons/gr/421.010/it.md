@@ -1,654 +1,898 @@
 ---
 jurisdiction: "GR"
 number: "421.010"
-title: "Vollziehungsverordnung zum Schulgesetz"
+title: "Verordnung zum Schulgesetz"
 lang: "it"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/47700/it"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/47706/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8976"
 format: "pdf"
 ---
 
 421.010
 
-Ordinanza d'esecuzione della legge scolastica
-emanata dal Gran Consiglio il 31 maggio 1961 1)
-2)in virtù dell'articolo 57 della legge per le scuole popolari del Cantone
-dei Grigioni (legge scolastica) 3)
+Ordinanza relativa alla legge scolastica
+del 25 settembre 2012 (stato 1 agosto 2013)
 
-I.
+emanata dal Governo il 25 settembre 2012
+visti l'art. 45 cpv. 1 della Costituzione cantonale 1) e l'art. 97 della legge per le scuole
+popolari del Cantone dei Grigioni (legge scolastica)2)
 
-.... 4)
-
-Art.
-
-1 5)
-
-II.
-
-Obbligo scolastico
-
-Art. 2 6)
+1. Enti scolastici
+Art. 1
+Obbligo di ammissione
 1
-Ogni ragazza o ragazzo suscettibile d'istruzione e residente nel Cantone, Ammissione alla
-che entro il 31 dicembre avrà compiuto i sette anni, con l'inizio dell'anno scuola
-scolastico è obbligata rispettivamente obbligato a frequentare la scuola elementare.
+Ogni ente scolastico è tenuto ad ammettere alla frequenza della scuola allievi di comuni limitrofi privi di una corrispondente offerta pubblica, se sono disponibili
+l'infrastruttura e un numero sufficiente di insegnanti.
+Art. 2
+Tassa scolastica
+1
+La tassa scolastica e costi di trasporto in caso di collaborazione su base contrattuale
+conformemente all'articolo 5 della legge scolastica sono assunti dal comune di domicilio, se l'ente scolastico non ha adottato una regolamentazione diversa. Non è ammessa una partecipazione ai costi dei titolari dell'autorità parentale.
 2
-Il consiglio scolastico può, su domanda, rilasciare l'autorizzazione
-d'ammissione anticipata alla scuola, se una perizia medica o psicoscolastica attesta che la ragazza o il ragazzo è ben sviluppata rispettivamente sviluppato fisicamente e intellettualmente e non esistono dubbi circa un'ammissione alla scuola.
+La tassa scolastica ammonta al massimo ai costi complessivi per allievo del corrispondente grado.
 3
-Il consiglio scolastico può, dopo aver ascoltato coloro che esercitano
-l'autorità parentale, rinviare l'inizio dell'obbligo scolastico, se una perizia
-medica o psicoscolastica attesta che la ragazza o il ragazzo non è sufficientemente sviluppata rispettivamente sviluppato e se non entra in linea
-di conto un'immediata educazione speciale.
+In caso di controversie, il Dipartimento decide in merito all'assegnazione e alla tassa scolastica.
+Art. 3
+Collaborazione con enti scolastici privati
+1
+I contratti tra enti scolastici privati e pubblici necessitano dell'autorizzazione del
+Dipartimento.
 
-1) M del 26 set. 1960, 125; PGC 1960, 477, 480 (prima lettura), 1961, 169, 207
+1)
+2)
 
-(seconda lettura)
-2) Testo giusta DGC del 27 mar. 2000; M del 14 dic. 1999, 413; PGC 1999/2000,
+CSC 110.100
+CSC 421.000
 
-939
-3) CSC 421.000
-4) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-5) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-6) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-
-1.8.2012
+* Tabelle con le modifiche in fondo all'atto normativo
 
 1
 
 421.010
+2. Offerte scolastiche e di formazione
+2.1. GRADI SCOLASTICI
+Art. 4
+Ammissione e frequenza della scuola dell'infanzia
+1
+L'ammissione alla scuola dell'infanzia avviene per l'inizio dell'anno scolastico. La
+scuola dell'infanzia va frequentata regolarmente.
+Art. 5
+Modelli del grado secondario I
+1
+Nel grado secondario I si deve mirare alla formazione di classi a livelli.
+2
+L'ente scolastico del grado secondario I può gestire la scuola di avviamento pratico
+e la scuola secondaria secondo diversi modelli cooperativi.
+3
+Il Dipartimento emana direttive relative all'organizzazione e alla permeabilità.
 
-Licenziamento
-anticipato
-a) Per il
-passaggio ad
-un'altra scuola
-
-b) Per l'inizio di
-un tirocinio o di
-una formazione
-empirica
-
-c) Altre eccezioni
-
-Ordinanza d'esecuzione della legge scolastica
-
-Art.
-
-3 1)
-
-Art.
-
-4 2)
-
-Art.
-
-5 3)
-
+2.2. OBBLIGO SCOLASTICO, LUOGO DI FREQUENZA DELLA
+SCUOLA E CARATTERE GRATUITO
 Art. 6
-Su domanda il consiglio scolastico può licenziare prima della fine dell'anno scolastico scolare rispettivamente scolari che hanno l'intenzione di passare ad un'altra scuola. Il licenziamento avviene per l'inizio dell'anno scolastico della scuola che la scolara rispettivamente lo scolaro intende frequentare.
-Art. 7 4)
-Su domanda o presentazione del contratto di tirocinio approvato dall'Ufficio cantonale della formazione professionale il consiglio scolastico può
-licenziare prima della fine dell'anno scolastico scolare rispettivamente
-scolari che iniziano un tirocinio o una formazione empirica, se viene
-comprovato che, una volta conclusosi l'anno scolastico, l'inizio del tirocinio non sarebbe più possibile senza considerevoli svantaggi per la scolara
-rispettivamente lo scolaro. Il licenziamento avviene due settimane prima
-dell'inizio del tirocinio, al più presto il 1° aprile. Il consiglio scolastico
-comunica immediatamente la decisione al competente ispettorato scolastico.
-Art. 8 5)
+Frequenza della scuola presso un altro ente scolastico
 1
-Il consiglio scolastico può, su proposta dell'ispettorato scolastico, licenziare allieve o allievi prima della fine dell'anno scolastico, se ciò risulta
-necessario per ragioni educative e se l'allieva rispettivamente l'allievo non
-potrebbe più trarre profitto dalla frequenza della scuola. Il consiglio scolastico dispone le necessarie perizie specialistiche.
+Su richiesta dei titolari dell'autorità parentale, in casi motivati un bambino può essere ammesso nella scuola di un altro ente scolastico. Il consiglio scolastico di
+quest'ultimo decide in merito all'ammissione e alla tassa scolastica, con il consenso
+dell'ente scolastico di origine.
 2
-Su proposta dell'ispettorato scolastico il consiglio scolastico può autorizzare altre eccezioni, se viene comprovato che il licenziamento anticipato è
-indispensabile per l'ulteriore formazione della scolara rispettivamente dello scolaro.
-
-1) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-2) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-3) Abrogazione giusta DGC del 27 set. 1983; vedi nota all'art. 2
-4) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-5) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+La tassa scolastica e gli eventuali costi di trasporto vengono di norma assunti
+dall'ente scolastico di origine. Se la scuola viene frequentata presso un altro ente
+scolastico prevalentemente per motivi che rientrano nell'interesse personale dei titolari dell'autorità parentale o del bambino, la tassa scolastica e gli eventuali costi di
+trasporto devono essere pagati dai titolari dell'autorità parentale.
+Art. 7
+Anticipazione e differimento dell'accesso alla scuola dell'infanzia
+1
+Gli enti scolastici possono ammettere alla scuola dell'infanzia anche bambini che
+compiranno il quarto anno d'età entro il 31 dicembre dell'anno civile in corso.
+2
+Dopo aver sentito i titolari dell'autorità parentale, il consiglio scolastico può differi re di un anno la frequenza della scuola dell'infanzia, se una perizia psicoscolastica
+attesta che secondo lo stato di sviluppo le condizioni per un accesso alla scuola
+dell'infanzia non sono soddisfatte e che un'istruzione scolastica speciale non entra in
+considerazione.
 
 2
-
-1.8.2012
-
-Ordinanza d'esecuzione della legge scolastica
 
 421.010
-
-Art. 9 1)
+Art. 8
+Anticipazione e differimento dell'accesso al grado elementare
 1
-Su domanda il consiglio scolastico può permettere ad un'allieva o un al- Salto di una
-lievo il salto di una classe, se ciò appare indicato nell'interesse dell'allieva classe
-rispettivamente dell'allievo e viene proposto dall'ispettorato scolastico dopo l'effettuazione di un esame.
+Su richiesta, il consiglio scolastico può rilasciare l'autorizzazione per l'accesso anticipato alla scuola, se è data una perizia psicoscolastica e se non esistono dubbi ri guardo a un'ammissione alla scuola.
 2
-In tal caso il consiglio scolastico licenzia le allieve e gli allievi alla fine
-dell'ultima classe, anche se esse rispettivamente essi non hanno ancora
-frequentato nove anni di scuola.
-Art. 10 2)
+Dopo aver sentito i detentori dell'autorità parentale, il consiglio scolastico può dif ferire l'inizio dell'obbligo scolastico, se una perizia psicoscolastica attesta che secondo lo stato di sviluppo le condizioni per un accesso alla scuola non sono soddisfatte
+e che un'istruzione scolastica speciale non entra in considerazione.
+Art. 9
+Frequenza scolastica postobbligatoria
 1
-Chi fa istruire privatamente una ragazza o un ragazzo deve informare il Insegnamento
-scuole
-competente consiglio scolastico nonché il Dipartimento e nel contempo privato,
-private
-presentare a quest'ultimo gli attestati d'idoneità delle e degli insegnanti.
+Su domanda dei titolari dell'autorità parentale, il consiglio scolastico può autorizzare gli allievi che hanno completato i nove anni di scuola dell'obbligo, ma che non
+hanno ancora concluso il grado secondario I a frequentare altri anni di scuola.
 2
-Chi dirige una scuola privata deve notificarlo al Dipartimento e a
-quest'ultimo presentare gli attestati di tutte le insegnanti e tutti gli insegnanti all'atto della loro assunzione.
-3
-Le docenti e i docenti, che impartiscono un insegnamento privato o che
-insegnano presso una scuola privata, devono soddisfare i requisiti di eleggibilità e impartire l'istruzione secondo il programma d'insegnamento.
-4
-L'insegnamento privato e le scuole private soggiacciono alla vigilanza
-dell'ispettorato scolastico.
-Art.
-
-11 3)
-
-Art. 12 4)
+Il consiglio scolastico può escludere gli allievi che, nonostante siano stati diffidati e
+i rispettivi titolari dell'autorità parentale informati, mostrano un impegno insufficien te o non si attengono al regolamento della scuola.
+Art. 10
+Proscioglimento anticipato
 1
-La domanda per l'ammissione alla scuola di un altro comune va indiriz- Frequenza della
-in un altro
-zata al consiglio scolastico di tale comune. Esso decide, dopo aver consul- scuola
-comune
-tato il consiglio scolastico del comune di residenza, circa l'ammissione e
-fissa, d'intesa con suddetto consiglio, un'eventuale tassa scolastica. Tale
-tassa viene versata dal comune di residenza.
+Su richiesta dei titolari dell'autorità parentale, il consiglio scolastico può decidere
+un proscioglimento anticipato dall'obbligo scolastico al più presto dopo otto anni di
+scuola obbligatoria, se è garantita un'altra formazione scolastica o extrascolastica.
 2
-La tassa scolastica è a carico di quanti esercitano l'autorità parentale, se
-la frequenza della scuola sita nell'altro comune avviene per ragioni personali di loro stessi o della ragazza rispettivamente del ragazzo.
+L'Ufficio decide in merito a ulteriori eccezioni ed emana disposizioni d'esecuzione
+relative al momento e alla procedura da seguire in caso di proscioglimento anticipato.
+Art. 11
+Trasporto degli allievi
+1
+Le condizioni che richiedono il trasporto degli allievi sono date se dagli allievi non
+si può pretendere che raggiungano la scuola a piedi, in particolare se:
+a)
+la strada è particolarmente lunga o pericolosa;
+b)
+vi è un handicap che pregiudica in misura considerevole la possibilità di per correre la strada senza un mezzo di trasporto.
 
-1) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-2) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-3) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-4) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-
-1.8.2012
+2.3. SCUOLE PRIVATE E INSEGNAMENTO PRIVATO
+Art. 12
+Autorizzazione all'insegnamento
+1
+Gli insegnanti di scuole private e quelli che impartiscono insegnamento privato devono soddisfare le stesse condizioni valide per gli insegnanti della scuola popolare
+pubblica.
 
 3
 
 421.010
-
-Ordinanza d'esecuzione della legge scolastica
-
-III.
-Testi didattici
-
-Pagella
-
-Art. 13 1)
+Art. 13
+Misure in caso di requisiti insufficienti
 1
-Il Governo decide in merito all'edizione di un nuovo testo didattico, alla
-rielaborazione di uno già esistente o alla traduzione di un testo didattico.
-La competente Commissione dei testi didattici consiglia il Dipartimento.
+Se l'insegnamento privato o l'insegnamento presso scuole private non corrisponde
+ai requisiti legali e del programma didattico oppure non rispetta le condizioni, il Dipartimento può decidere il passaggio alla scuola pubblica.
 2
-La riedizione immutata di testi didattici viene decisa dal Dipartimento.
-3
-Il Dipartimento stabilisce le indennità delle autrici e degli autori, delle
-traduttrici e dei traduttori come pure delle illustratrici e degli illustratori. Il
-Dipartimento fissa il prezzo di vendita dei testi didattici.
+Il Governo può decidere la chiusura di scuole private se queste non soddisfano le
+disposizioni legali o le condizioni poste.
+
+3. Organizzazione della scuola
+3.1. CONDUZIONE E ORGANIZZAZIONE
 Art. 14
-Le valutazioni nella pagella possono essere espresse in parole o in cifre. 2) La decisione al riguardo spetta al consiglio scolastico.
-2
-Il Dipartimento può dichiarare obbligatorio per tutte le scuole pubbliche
-un modello di pagella.
+Approvazione del regolamento della scuola
 1
-
-IV.
-Materie
-d'insegnamento
-alla scuola
-elementare 5)
-
-Organizzazione dell'insegnamento
-
-.... 3)
-
-Art. 15 4)
-1 6)
-Sono materie obbligatorie: la religione, la lingua cantonale stabilita
-dall'ente scolastico quale prima lingua, una seconda lingua cantonale, l'inglese, la matematica, lo studio dell'ambiente locale, la storia, la geografia,
-le scienze naturali, il disegno e l'espressione creativa, la calligrafia, il canto e la musica, l'educazione fisica, le attività manuali e tessili.
+Per essere valido, il regolamento della scuola deve essere approvato dal Dipartimento.
+Art. 15
+Condizioni minime per le direzioni scolastiche
+1
+Le direzioni scolastiche soddisfano le condizioni minime se:
+a)
+ai membri della direzione scolastica viene delegata la gestione operativa della
+scuola nei settori della pedagogia e della pedagogia specializzata, del personale, dell'organizzazione, dell'amministrazione e delle finanze e se i rispettivi
+compiti sono stabiliti in un mansionario;
+b)
+i membri della direzione scolastica dispongono di esperienza professionale nel
+settore della pedagogia e di una formazione complementare nel settore della
+direzione di scuole. L'Ufficio decide in merito all'equivalenza di esperienze
+professionali e formazioni extrascolastiche;
+c)
+il volume d'impiego che un direttore scolastico dedica all'adempimento dei
+suoi compiti è almeno del 20 per cento. Per il calcolo del volume d'impiego
+minimo fanno stato le disposizioni della legislazione cantonale sul personale;
+d)
+sono osservate le direttive del Dipartimento concernenti i contatti con le autorità cantonali.
+Art. 16
+Obblighi delle direzioni scolastiche
+1
+L'Ufficio può dichiarare obbligatori manifestazioni e corsi di perfezionamento per
+direzioni scolastiche.
 2
-Gli intenti educativi relativi all'igiene e alla salute, all'ambiente e all'educazione stradale devono essere inglobati a titolo interdisciplinare in tutte
-le materie, soprattutto nell'insegnamento delle lingue, dello studio
-dell'ambiente come pure nell'educazione fisica.
-3
-Se in una scuola elementare in base all'articolo 25 della legge scolastica 7) viene gestito eccezionalmente un grado superiore, fa stato per analogia l'articolo 16bis dell'ordinanza d'esecuzione.
-
-1) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-2) Cfr. l'art. 20 legge scolastica, CSC 421.000
-3) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-4) Testo giusta DGC del 7 ott. 1996; M del 7 mag. 1996, 267; PGC 1996/97, 321
-5) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-6) Testo giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525; PGC
-
-del 22 aprile 2008, 625; posto in vigore il 1° agosto 2012 con DG del 27 marzo
-2012
-7) CSC 421.000
-
+Le direzioni scolastiche sono tenute a fornire informazioni all'Ufficio.
+Art. 17
+Direzioni scolastiche comuni
+1
+Per le direzioni scolastiche attive per diversi enti scolastici va stabilita contrattualmente una regolamentazione comune e unitaria dell'orario di lavoro e delle competenze.
 4
-
-1.8.2012
-
-Ordinanza d'esecuzione della legge scolastica
 
 421.010
+Art. 18
+Rilevamento di dati statistici
+1
+Gli enti scolastici sono tenuti a rilevare dati statistici secondo le direttive del Dipartimento.
 
-Art. 15bis 1)
-1 3)
-L'insegnamento dell'italiano inizia nella 3a classe elementare e di re- Lingue straniere
-nelle scuole
-gola nella 3a classe ridotta.
-elementari e nelle
-2 4)
-L'insegnamento del romancio inizia di regola nella 1a classe elemen- classi ridotte di
-a
-tare rispettivamente nella 1 classe ridotta; tale insegnamento dev'essere lingua tedesca 2)
-però offerto al più tardi a partire dalla 3a classe elementare e di regola dalla 3a classe ridotta.
-3 5)
-Se un ente scolastico offre quali materie d'opzione obbligatoria il romancio o l'italiano, spetta a quanti esercitano l'autorità parentale decidere
-in quale delle due lingue debba essere impartito l'insegnamento ai propri
-figli. Su richiesta delle rispettivamente dei rappresentanti legali, l'ente
-scolastico può autorizzare, in casi motivati, altre assegnazioni. Sezioni
-con meno di cinque scolare o scolari possono essere gestite solo in casi
-eccezionali e con il permesso del Governo.
+3.2. ATTIVITÀ SCOLASTICA
+Art. 19
+Grandezze massime delle sezioni
+1
+Una sezione di scuola dell'infanzia non può di norma contare più di 20 bambini.
+2
+Una sezione di scuola elementare non può di norma contare più di:
+a)
+24 allievi in una sezione monoclasse;
+b)
+20 allievi in una sezione di due classi;
+c)
+18 allievi in una sezione di tre classi;
+d)
+16 allievi in una sezione di quattro classi;
+e)
+14 allievi in una sezione di cinque o sei classi.
+3
+Una sezione di scuola secondaria non può di norma contare più di:
+a)
+22 allievi in una sezione monoclasse;
+b)
+18 allievi in una sezione di due o tre classi.
 4
-Nelle scuole elementari e nelle classi ridotte di lingua tedesca site in circoli in cui la maggioranza della popolazione parla romancio il Cantone
-può promuovere, tramite una consulenza in materia, l'introduzione e l'insegnamento della lingua romancia a titolo di lingua d'incontro e del vicino.
-5 6)
-L'insegnamento dell'inglese inizia nella 5a classe elementare e di regola nella 5a classe ridotta.
+Una sezione di scuola di avviamento pratico non può di norma contare più di:
+a)
+20 allievi in una sezione monoclasse;
+b)
+16 allievi in una sezione di due o tre classi.
+5
+Una sezione di attività artigianali e tessili e di economia domestica non può di norma contare più di:
+a)
+14 allievi in una sezione monoclasse;
+b)
+12 allievi in una sezione pluriclasse.
+Art. 20
+Grandezze minime delle sezioni
+1
+Le sezioni non possono di norma essere più piccole di:
+a)
+Scuola dell'infanzia: 5 bambini
+b)
+Scuola elementare: 5 allievi
+c)
+Scuola di avviamento pratico: 7 allievi
+d)
+Scuola secondaria: 10 allievi
+2
+Il grado secondario I deve contare complessivamente almeno 17 allievi.
+Art. 21
 
-1) Introduzione giusta DGC del 7 ott. 1996; vedi nota all'art. 15
-2) Testo giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525; PGC
-
-del 22 aprile 2008; 625; posto in vigore il 1° agosto 2010con DG del 13 aprile
-2010
-3) Testo giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525; PGC
-del 22 aprile 2008; 625; posto in vigore il 1° agosto 2010con DG del 13 aprile
-2010
-4) Testo giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525; PGC
-del 22 aprile 2008; 625; posto in vigore il 1° agosto 2010con DG del 13 aprile
-2010
-5) Testo giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525; PGC
-del 22 aprile 2008; 625; posto in vigore il 1° agosto 2010con DG del 13 aprile
-2010
-6) Introduzione giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525;
-PGC del 22 aprile 2008, 625; posta in vigore il 1° agosto 2012 con DG del 27
-marzo 2012
-1.8.2012
-
+Adeguamento delle grandezze minime e massime delle sezioni, eccezioni
+1
+Se in una sezione vengono accolti allievi alloglotti, disabili o in altro modo forte mente bisognosi di sostegno, il numero di allievi massimo ammesso va adeguatamente ridotto. Il Dipartimento emana direttive per l'esecuzione.
+2
+Su richiesta dell'ente scolastico, il Dipartimento può rilasciare un'autorizzazione limitata nel tempo per divergere dal numero minimo o massimo di allievi per sezione.
 5
 
 421.010
-
-Lingue straniere
-nelle scuole
-elementari e nelle
-classi ridotte di
-lingua romancia
-
-Lingue straniere
-nelle scuole
-elementari e nelle
-classi ridotte di
-lingua italiana
-
-Ordinanza d'esecuzione della legge scolastica
-
-Art. 15ter 1)
+Art. 22
+Eventi scolastici particolari
 1
-L'insegnamento del tedesco inizia nella 3a classe elementare e di regola
-nella 3a classe ridotta.
-2 2)
-L'insegnamento dell'inglese inizia nella 5a classe elementare e di regola nella 5a classe ridotta.
-Art. 15quater 3)
+L'ente scolastico può dichiarare obbligatori particolari eventi scolastici durante pomeriggi liberi o di sabato.
+Art. 23
+Lezioni per mezza giornata nel grado elementare
 1
-L'insegnamento del tedesco inizia nella 3a classe elementare e di regola
-nella 3a classe ridotta.
-2 4)
-L'insegnamento dell'inglese inizia nella 5a classe elementare e di regola nella 5a classe ridotta.
-
-V.
-
-.... 5)
-
-Art. 16 6)
-1
-Materie
-.... 7)
-d'insegnamento
+Nel grado elementare sono ammesse di regola al massimo quattro lezioni per mezza giornata.
 2
-nelle classi ridotte Valgono per analogia le disposizioni sulle materie d'insegnamento per la
-scuola elementare e per la scuola di avviamento pratico.
+Tra le lezioni va prevista una pausa di almeno cinque minuti.
+Art. 24
+Orario fisso
+1
+Durante l'orario fisso si tengono di principio delle lezioni. Inoltre, nell'orario fisso
+possono essere inserite anche altre offerte con collegamento diretto con l'insegna mento quali aiuto nei compiti, formazione musicale di base o lezioni supplementari
+di educazione fisica.
+2
+Lo svolgimento delle offerte con collegamento diretto con l'insegnamento può anche essere delegato a privati qualificati.
+3
+Il Dipartimento può emanare direttive per garantire la qualità.
+Art. 25
+Giorni di congedo
+1
+I giorni di congedo concessi dall'ente scolastico agli allievi possono essere autorizzati anche sotto forma di singole lezioni. L'entità totale non può superare i 15 giorni
+di scuola oppure il triplo del numero di ore settimanali del corrispondente grado scolastico.
 
-1) Introduzione giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525;
+3.3. CONTENUTI, PROGRAMMA DIDATTICO E TESTI
+DIDATTICI
+Art. 26
 
-PGC del 22 aprile 2008; 625; posta in vigore il 1° agosto 2010 con DG del 13
-aprile 2010
-2) Introduzione giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525;
-PGC del 22 aprile 2008, 625; posta in vigore il 1° agosto 2012 con DG del 27
-marzo 2012
-3) Introduzione giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525;
-PGC del 22 aprile 2008; 625; posta in vigore il 1° agosto 2010 con DG del 13
-aprile 2010
-4) Introduzione giusta DGC del 22 aprile 2008; 8; M del 27 novembre 2007, 525;
-PGC del 22 aprile 2008, 625; posta in vigore il 1° agosto 2012 con DG del 27
-marzo 2012
-5) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-6) Testo giusta DGC del 5 ott. 2000; M del 29 mag. 2000, 319; PGC 2000/2001,
-349
-7) Abrogazione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
+Materie d'insegnamento
+1. Grado elementare
+1
+Sono materie obbligatorie nel grado elementare: lingua scolastica quale prima lingua, un'altra lingua cantonale quale lingua seconda, inglese, matematica, insegna mento oggettivo/studio dell'ambiente locale, storia, geografia, scienze naturali, religione, disegno ed espressione creativa, calligrafia, canto e musica, ginnastica, attività manuali (tessili o artigianali).
+2
+Le esigenze e le competenze interdisciplinari quali igiene e salute, educazione ambientale ed educazione stradale vanno integrate nelle diverse materie d'insegnamento.
 
 6
 
-1.8.2012
-
-Ordinanza d'esecuzione della legge scolastica
-
-VI.
-
 421.010
-
-.... 1)
-
-Art. 16bis 2)
+Art. 27
+2. Grado secondario I
 1
-Nelle scuole di lingua tedesca, romancia e italiana sono materie obbliga- Materie
-torie: il tedesco, il romancio e l'italiano quali rispettive prime lingue, d'insegnamento
-alla scuola di
-un'ulteriore lingua cantonale stabilita dall'ente responsabile della scuola avviamento
-3)
-quale lingua seconda, l'inglese, la matematica (aritmetica, algebra, geome- pratico
-4), scienze naturali, geografia, stotria), uomo e ambiente (religione
-ria/civica e attività commerciali, economia domestica), l'educazione figurativa, le attività manuali (tessili o artigianali), il canto e la musica, l'educazione fisica, l'informatica di base.
+Sono materie obbligatorie nel grado secondario I: lingua scolastica quale prima lingua, un'ulteriore lingua cantonale quale lingua seconda, inglese, matematica (aritmetica, algebra, geometria), uomo e ambiente (religione, scienza delle religioni ed etica, scienze naturali, geografia, storia/civica e nozioni commerciali, economia dome stica), educazione figurativa, attività manuali (tessili o artigianali), canto e musica,
+educazione fisica, informatica di base.
 2
-.... 5)
+Se vi partecipano almeno cinque allievi e vi sono i necessari insegnanti possono essere impartite quali materie d'opzione obbligatoria e materie opzionali: metodi di
+studio e di lavoro, coro/orchestra, altre lingue straniere (italiano, romancio,
+francese), disegno tecnico, attività manuali (tessili o artigianali), economia domestica, dattilografia, esercitazioni matematiche, esercitazioni scientifiche, esercitazioni
+tecniche, teatro e danza, educazione fisica, nozioni commerciali.
 3
-.... 6)
-4 7)
-Se vi partecipano almeno cinque scolare o scolari e vi sono le necessarie insegnanti rispettivamente i necessari insegnanti possono essere impartite quali materie d'opzione obbligatoria e materie opzionali: metodi di
-studio e di lavoro, coro/orchestra, altre lingue straniere (italiano, romancio, francese), il disegno tecnico, le attività manuali (tessili o artigianali),
-l'economia domestica, la dattilografia, le esercitazioni matematiche, le esercitazioni scientifiche, le esercitazioni tecniche, teatro e danza, l'educazione fisica, nozioni commerciali.
+Le lingue nazionali non indicate quali materie obbligatorie devono essere proposte
+quali materie opzionali indipendentemente dal numero di partecipanti; parti di questo insegnamento possono anche essere svolte quali settimane intensive nelle regioni
+linguistiche.
+4
+Le esigenze e le competenze interdisciplinari quali igiene e salute, educazione ambientale, mediatica e stradale, nonché quelle legate alla preparazione alla scelta professionale vanno integrate nelle diverse materie d'insegnamento.
 5
-Per le lingue nazionali che non vengono offerte quali materie obbligatorie, sono da offrire corsi di lingua adeguati indipendentemente dal numero
-di partecipanti. Questi corsi di lingua possono essere svolti quali materie
-opzionali che sono da sovvenzionare nei limiti dell'ordinanza sullo stipendio degli insegnanti. Se i corsi di lingua vengono integralmente o parzialmente offerti sotto forma di corsi intensivi al di fuori del programma ordinario della scuola, il Cantone concede contributi nel limite delle sue competenze giusta la Costituzione cantonale.
-6 8)
-Gli intenti educativi relativi all'igiene e alla salute, all'ambiente, ai
-mass-media e all'educazione stradale nonché la preparazione della scelta
-della professione devono essere inglobati a titolo interdisciplinare in tutte
-le materie d'insegnamento, soprattutto nell'insegnamento delle lingue, nel
-settore uomo e ambiente, nonché nell'educazione fisica.
-1) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-2) Testo giusta DGC del 5 ott. 2000; vedi nota all'art. 16
-3) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-4) Ora insegnamento della religione, nonché scienza delle religioni ed etica
-5) Abrogazione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
-6) Abrogazione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
-7) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-8) Nuova numerazione dei capoversi giusta DGC del 5 ott. 2000; vedi nota all'art.
+Il Dipartimento emana direttive sulle possibilità di rinunciare a determinate mate rie.
+Art. 28
+Scuole e classi bilingui
+1
+Il Governo autorizza sulla base di una domanda e di un corrispondente piano scuole e classi gestite in due lingue cantonali.
+Art. 29
+Materiale didattico
+1
+Il Governo decide in merito all'edizione o alla rielaborazione di materiale didattico.
+2
+Per il materiale didattico che sarà presumibilmente utilizzato da meno di 500 allie vi possono essere realizzate soluzioni più economiche.
+3
+La riedizione senza modifiche di materiale didattico viene decisa dall'Ufficio.
+4
+L'Ufficio fissa il prezzo di vendita del materiale didattico.
 
-16
-1.8.2012
+3.4. OFFERTE COMPLEMENTARI
+Art. 30
 
+Scuole secondarie di valle
+1. Organizzazione
+1
+La scuola secondaria di valle comprende al massimo tre classi basate sulla 6a clas se elementare. La 3a classe può essere gestita secondo le disposizioni della Confede razione per le scuole di maturità.
 7
 
 421.010
-
-Ordinanza d'esecuzione della legge scolastica
-7 1)
-
-Il Governo emana regolamentazioni sulle possibilità di rinunciare a determinate materie.
-
-Materie
-d'insegnamento
-alla scuola
-secondaria 6)
-
-VII.
-
-.... 2)
-
-Art.
-
-17 3)
-
-Art.
-
-18 4)
-
-Art. 19 5)
+Art. 31
+2. Riconoscimento
 1
-Nelle scuole di lingua tedesca, romancia e italiana sono materie obbligatorie: il tedesco, il romancio e l'italiano quali rispettive prime lingue,
-un'ulteriore lingua cantonale stabilita dall'ente responsabile della scuola
-quale lingua seconda, l'inglese, la matematica (aritmetica, algebra, geometria), uomo e ambiente (religione 7), scienze naturali, geografia, storia/civica e attività commerciali, economia domestica), l'educazione figurativa, le attività manuali (tessili o artigianali), il canto e la musica, l'educazione fisica, l'informatica di base.
+Il Governo decide in merito al riconoscimento di una scuola secondaria quale scuola secondaria di valle, se viene dimostrato il bisogno.
 2
-.... 8)
-3 9)
-Se vi partecipano almeno cinque scolare o scolari e vi sono le necessarie insegnanti rispettivamente i necessari insegnanti possono essere impartite quali materie d'opzione obbligatoria e materie opzionali: metodi di
-studio e di lavoro, coro/orchestra, altre lingue straniere (inglese, romancio,
-italiano, francese), il disegno tecnico, le attività manuali (tessili o artigianali), l'economia domestica, la dattilografia, le esercitazioni matematiche,
-le esercitazioni scientifiche, le esercitazioni tecniche, teatro e danza, l'educazione fisica, nozioni commerciali.
-4
-Per le lingue nazionali che non vengono offerte quali materie obbligatorie, sono da offrire corsi di lingua adeguati indipendentemente dal numero
-di partecipanti. Questi corsi di lingua possono essere svolti quali materie
-opzionali che sono da sovvenzionare nei limiti dell'ordinanza sullo stipendio degli insegnanti. Se i corsi di lingua vengono integralmente o parzialmente offerti sotto forma di corsi intensivi al di fuori del programma ordi1) Introduzione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
-2) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-3) Abrogazione giusta DGC del 27 set. 1983; vedi nota all'art. 2
-4) Abrogazione giusta DGC del 17 mag. 1977; M del 14 mar. 1977, 54; PGC
-
-1977/78, 102, 115
-5) Testo giusta DGC del 5 ott. 2000; vedi nota all'art. 16
-6) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-7) Ora insegnamento della religione, nonché scienza delle religioni ed etica
-8) Abrogazione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
-9) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-
+Il Governo rilascia e ritira alla scuola secondaria di valle l'autorizzazione alla ge stione della 3a classe secondo le disposizioni della Confederazione per le scuole di
+maturità.
+Art. 32
+3. Programma didattico
+1
+Fanno stato in linea di principio il programma didattico e la griglia oraria della
+scuola secondaria. Le divergenze causate dall'insegnamento delle materie speciali
+devono essere presentate in un piano e richiedono l'approvazione del Dipartimento.
+2
+L'Ufficio può dispensare dalla frequenza di singole materie del programma didattico ordinario della scuola secondaria allievi iscritti a materie particolari.
+3
+Se la 3a classe viene gestita secondo le disposizioni della Confederazione per le
+scuole di maturità, vengono applicati per analogia il programma didattico e la griglia
+oraria della Scuola cantonale.
+Art. 33
+4. Garanzia della qualità
+1
+Se una classe viene gestita secondo le disposizioni della Confederazione per le
+scuole di maturità, devono essere adempite le seguenti condizioni per garantire la
+qualità della formazione:
+a)
+gli insegnanti frequentano attività di perfezionamento professionale per insegnanti di scuola media grigionesi secondo le condizioni valide per le scuole
+medie private;
+b)
+gli allievi devono essere preparati in modo che, alla fine della 3a classe, possano di regola accedere a una scuola media grigionese senza dover ripetere un
+anno scolastico;
+c)
+prima di accedere alla 4a classe di una scuola media grigionese, coloro che
+hanno assolto la 3a classe devono frequentare di regola un corso intensivo di
+tedesco da stabilirsi da parte del Dipartimento. Il Cantone si assume i costi del
+corso.
+Art. 34
+Classi per ragazzi dotati di particolari talenti
+1
+L'ammissione di allievi a una classe per allievi dotati di particolari talenti è vincolata a condizioni stabilite dal Dipartimento.
+2
+Le classi per allievi dotati di particolari talenti possono essere gestite solo nel grado
+secondario I.
+Art. 35
+Offerte complementari per alloglotti
+1
+Gli enti scolastici offrono un insegnamento di sostegno per allievi alloglotti.
+All'occorrenza formano classi di inserimento per allievi alloglotti.
 8
 
-1.8.2012
-
-Ordinanza d'esecuzione della legge scolastica
-
 421.010
-
-nario della scuola, il Cantone concede contributi nel limite delle sue competenze giusta la Costituzione cantonale.
-5 1)
-Gli intenti educativi relativi all'igiene e alla salute, all'ambiente, ai
-mass-media e all'educazione stradale nonché la preparazione alla scelta
-della professione devono essere inglobati a titolo interdisciplinare in tutte
-le materie d'insegnamento, soprattutto nell'insegnamento delle lingue, nel
-settore uomo e ambiente, nonché nell'educazione fisica.
-6 2)
-Il Governo emana regolamentazioni sulle possibilità di rinunciare a dedeterminate materie.
-
-VIII. Insegnanti delle scuole pubbliche 3)
-Art. 20 4)
-Se un comune pretende il sussidio cantonale alle spese di supplenza, deve Supplenze
-inviare al Dipartimento le relative comprove.
-Art. 21 5)
-1
-Il Dipartimento può organizzare corsi di formazione supplementare non- Formazione
-ché giornate di studio per insegnanti e dichiararne obbligatoria la parteci- supplementare
-pazione. Esso può dichiarare obbligatoria anche la partecipazione a corsi e
-giornate di studio svolti da organizzazioni professionali.
 2
-Nel caso di corsi dichiarati obbligatori per gli insegnanti in fase di perfezionamento il Governo può disporre riduzioni dell'orario di lavoro per un
-massimo di due lezioni durante la durata dei corsi. La riduzione dell'orario
-di lavoro non comporta una riduzione del sussidio cantonale all'ente responsabile.
 
-IX.
+L'insegnamento di sostegno per allievi alloglotti si tiene di norma durante l'orario
+delle lezioni ordinario.
+3
+L'insegnamento va impartito per unità intera o per mezza unità.
+Art. 36
 
-Doveri dei comuni e finanziamento
+Promovimento speciale di bambini stranieri nella loro lingua e cultura
+1
+Ai bambini che non sono di nazionalità svizzera ai quali viene impartito un insegnamento di lingua, storia e cultura del loro Paese da parte e a spese del loro conso lato, deve per quanto possibile essere concesso il tempo necessario anche durante le
+lezioni ordinarie.
+2
+Gli enti scolastici mettono gratuitamente a disposizione le aule a questo scopo.
+Art. 37
+Offerte time-out
+1
+Le offerte time-out vanno allestite dagli enti scolastici quali sezioni gestite separa tamente.
+2
+Le offerte time-out servono all'istruzione scolastica temporanea, nonché all'osservazione e alla promozione della personalità di allievi che presentano disturbi comportamentali.
+3
+La permanenza può superare i tre mesi solo in casi eccezionali motivati.
+4
+Per quanto possibile, vanno trasmessi gli stessi contenuti d'insegnamento della
+classe regolare. Si deve mirare al reintegro nella classe regolare.
 
-Art. 22 6)
-Il Cantone sovvenziona, a seconda della capacità finanziaria dei comuni, Sussidi cantonali
-Stipendio del
-il 20 percento, il 28 percento, il 37 percento, il 46 percento o il 55 percen- a)
-corpo insegnante
-to degli importi giusta il capitolo II dell'ordinanza sullo stipendio degli insegnanti delle scuole popolari e delle educatrici di scuola dell'infanzia nel
-Cantone dei Grigioni.
-1) Nuova numerazione dei capoversi giusta DGC del 5 ott. 2000; vedi nota all'art.
-
-16
-2) Introduzione giusta DGC del 5 ott. 2000; vedi nota all'art. 16
-3) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-4) Testo giusta DGC del 27 set. 1983; vedi nota all'art. 2
-5) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-6) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-
-1.8.2012
+3.5. PROMOZIONE E PASSAGGIO
+Art. 38
+Promozione, principi
+1
+Le decisioni di promozione sono orientate in primo luogo alla promozione
+dell'apprendimento.
+2
+In una valutazione globale degli allievi, in vista della promozione si devono tenere
+adeguatamente in considerazione anche fattori quali la lingua straniera e lo stadio di
+sviluppo fisico e psichico.
+3
+I titolari dell'autorità parentale così come gli allievi vengono coinvolti nei processi
+di valutazione e di decisione in modo adeguato al grado.
+Art. 39
+Promozione minacciata
+1
+Se la promozione è minacciata, l'insegnante di classe informa i titolari dell'autorità
+parentale almeno dodici settimane prima della fine dell'anno scolastico.
 
 9
 
 421.010
+Art. 40
+Mancata promozione
+1
+Per allievi che non riescono a seguire le lezioni secondo il programma didattico e
+che non raggiungono l'obiettivo di insegnamento e apprendimento di una classe, alla
+fine dell'anno può essere decisa una mancata promozione.
+2
+La decisione relativa alla mancata promozione deve essere comunicata per iscritto
+dal competente insegnante di classe ai titolari dell'autorità parentale, al più tardi 20
+giorni prima dalla fine dell'anno scolastico, con indicazione dei rimedi giuridici.
+Art. 41
+Continuazione dell'anno scolastico in una classe inferiore
+1
+Se il livello richiesto risulta evidentemente troppo elevato per un allievo, il consi glio scolastico, con il consenso dei titolari dell'autorità parentale e dell'insegnante di
+classe, può eccezionalmente decidere nel corso del primo semestre un passaggio alla
+classe inferiore.
+Art. 42
+Salto di una classe
+1
+Sulla base di un rapporto dell'insegnante di classe relativo alle prestazioni e allo
+stato di sviluppo di un allievo, il consiglio scolastico può autorizzare la richiesta dei
+titolari dell'autorità parentale per il salto di una classe. In caso di dubbi o se gli inte ressati non riescono ad accordarsi, si può fare capo al Servizio psicologico scolastico.
+Art. 43
+Procedura di passaggio
+1
+La procedura di passaggio deve avvenire in linea di massima senza esame e deve
+garantire un'assegnazione degli allievi alla scuola di avviamento pratico o alla scuola
+secondaria in base all'idoneità.
+2
+L'Ufficio emana direttive sulla procedura di passaggio.
 
-Calcolo per
-corporazioni di
-comuni e
-circoli 2)
-
-f) Per i testi
-didattici
-
-Ordinanza d'esecuzione della legge scolastica
-
-Art. 23 1)
-1 3)
-Per la determinazione dei sussidi cantonali allo stipendio, da versare
-alle corporazioni di comuni e ai circoli a sostegno dello stipendio del corpo insegnante, viene ponderata la capacità finanziaria dei comuni interessati in proporzione al numero dei loro abitanti.
-2 4)
-Per il computo dell'indice misto si tiene conto di un comune anche
-quando manda alla scuola della corporazione di comuni o del circolo almeno un'alunna rispettivamente un alunno all'anno, pur non essendone
-membro.
+3.6. PROVVEDIMENTI DI PEDAGOGIA SPECIALIZZATA
+Art. 44
+Offerte di istruzione e di sostegno
+1
+Il sostegno integrativo comprende il sostegno quale prevenzione, il sostegno senza
+adeguamento degli obiettivi d'apprendimento e il sostegno con adeguamento degli
+obiettivi d'apprendimento.
+2
+I provvedimenti pedagogico-terapeutici comprendono la logopedia e la terapia psicomotoria.
 3
-Il numero degli abitanti si basa sulla più recente statistica federale della
-popolazione annuale (ESPOP).
-4 5)
-Le basi statistiche per la determinazione delle aliquote di sussidio determinanti per le corporazioni di comuni o per i circoli vengono riesaminate ogni due anni.
-Art.
-
-24 6)
-
-Art.
-
-25 7)
-
-Art.
-
-26 8)
-
-Art.
-
-27 9)
-
-Art. 28
-Il credito necessario per l'edizione dei testi didattici è fissato dal Gran
-Consiglio nel preventivo cantonale.
-
-1) Testo giusta AGS 1990, 2411
-2) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-3) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-4) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-5) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-6) Abrogazione giusta AGS 1990, 2411
-7) Abrogazione giusta DGC del 7 ott. 1996; vedi nota all'art. 15
-8) Abrogazione giusta AGS 1990, 2411
-9) Abrogazione giusta AGS 1990, 2411
+L'insegnamento nel quadro dell'istruzione scolastica speciale comprende il sostegno e l'istruzione a bambini e adolescenti che, nonostante i provvedimenti a bassa
+soglia, non sono in grado di seguire a medio e lungo termine le lezioni nella scuola
+regolare.
 
 10
 
-1.8.2012
-
-Ordinanza d'esecuzione della legge scolastica
-
-Art
-
-29 1)
-
-Art.
-
-30 2)
-
-Art.
-
-31 3)
-
 421.010
+4
 
-Art. 32
-1 4)
-Il Gran Consiglio stabilisce nel preventivo il credito per l'aggiorna- k) per l'aggiornamento e il perfemento e il perfezionamento del corpo insegnante.
-zionamento
-5)
+La corrispondente assistenza comprende le offerte di strutture diurne, l'assistenza
+stazionaria e la cura in istituzioni per l'istruzione scolastica speciale. Essa si può
+estendere anche all'assistenza durante i fine settimana o le vacanze.
+5
+Le misure in caso di elevato bisogno di sostegno comprendono l'educazione speciale precoce, la logopedia nella prima infanzia e dopo l'adempimento dell'obbligo scolastico, l'audiopedagogia e le misure in caso di danni alla vista.
+6
+L'assistenza stazionaria per bambini con handicap importanti prima dell'ammissione alla scuola dell'infanzia comprende le offerte di strutture diurne, l'assistenza stazionaria e la cura.
+Art. 45
+Forme di istruzione e di sostegno
+1
+È considerata integrativa ogni forma di istruzione e di sostegno nella quale la parte
+principale dell'insegnamento si svolge nella classe regolare.
 2
-...
-Art.
-
-33 6)
-
-Art. 34
-1 7)
-Il sussidio per le spese di trasporto giusta l'articolo 54 capoverso 1 m) Per le spese di
-numero 9 della legge ammonta al 20-55 percento delle spese computabili trasporto
-nei limiti del preventivo approvato dal Gran Consiglio.
-2
-.... 8)
+Sono considerate parzialmente integrative le forme di istruzione e di sostegno nelle
+quali singole unità d'insegnamento si svolgono fuori della classe regolare in forma di
+lezioni di gruppo o individuali.
 3
-.... 9)
+È considerata separativa ogni forma di istruzione e di sostegno nella quale la parte
+principale delle lezioni si svolge fuori della classe regolare.
+Art. 46
+Garanzia dell'offerta di pedagogia specializzata a bassa soglia
+1
+Allo scopo di garantire i provvedimenti a bassa soglia, in particolare la promozione
+della prevenzione, gli enti scolastici sono tenuti a impiegare in classe, a livello di
+scuola dell'infanzia e di scuola elementare, un pedagogista specializzato per almeno
+due unità d'insegnamento settimanali per sezione.
+Art. 47
 
-1) Abrogazione giusta DGC del 27 mag. 1977; M del 14 mar. 1977, 54, DGC
-
-1977/78, 102, 115
-2) Testo risp. abrogazione giusta AGS 1990, 2411
-3) Abrogazione con DGC del 27 set. 1983; vedi nota all'art. 2
-4) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-5) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-6) Abrogazione giusta AGS 1990, 2411
-7) Testo giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-8) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-9) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-
-1.8.2012
-
+Procedura per provvedimenti di pedagogia specializzata
+1. In generale
+1
+La decisione riguardo allo svolgimento di provvedimenti di pedagogia specializzata deve avvenire nel rispetto del benessere e delle possibilità di sviluppo dell'allievo,
+nonché in considerazione dell'ambiente scolastico e dell'organizzazione della scuola.
+2
+Va verificata periodicamente l'opportunità dei provvedimenti ordinati, che se necessario vanno modificati o terminati.
+3
+I titolari dell'autorità parentale vanno coinvolti nel processo decisionale concernente i provvedimenti di pedagogia specializzata.
+Art. 48
+2. Nel settore a bassa soglia
+1
+L'accertamento da parte dei servizi riconosciuti dal Dipartimento nel settore a bassa
+soglia avviene se:
+a)
+vi sono dubbi o se gli interessati non riescono ad accordarsi circa lo svolgi mento di provvedimenti di pedagogia specializzata;
+b)
+si deve procedere a un adeguamento degli obiettivi di apprendimento;
 11
 
 421.010
+c)
+sono indicati provvedimenti pedagogico-terapeutici.
+2
+Per l'esonero di allievi da singole materie è necessaria l'autorizzazione dell'Ufficio.
+Art. 49
+3. Nel settore ad alta soglia
+1
+I provvedimenti di pedagogia specializzata nel settore ad alta soglia vengono ga rantiti dall'Ufficio.
+2
+La disposizione di provvedimenti di pedagogia specializzata ad alta soglia presuppone un accertamento da parte dei servizi dell'Ufficio oppure di terzi incaricati
+dall'Ufficio. L'annuncio per l'accertamento deve avvenire da parte dei titolari
+dell'autorità parentale.
+Art. 50
+Mandati di prestazioni
+1
+I mandati di prestazioni a istituzioni per l'istruzione scolastica speciale hanno di
+norma una validità di quattro anni. Essi disciplinano in particolare il tipo, la qualità e
+la quantità dell'offerta, le qualifiche del personale, la verifica delle prestazioni fatturate e i principi per l'indennizzo delle prestazioni.
+Art. 51
+Allievi dotati di particolari talenti
+1
+All'occorrenza, gli enti scolastici organizzano offerte particolari per allievi dotati di
+particolari talenti. Questo compito può anche essere delegato a terzi.
+2
+Per quanto possibile, ai bambini che frequentano simili offerte deve essere concesso il tempo necessario anche durante le lezioni ordinarie.
+3
+Possono essere riscossi contributi adeguati dai titolari dell'autorità parentale.
 
-Ordinanza d'esecuzione della legge scolastica
-
-X.
-Entrata in vigore
-
-Disposizioni finali e transitorie
-
-Art. 35
-La presente ordinanza entra in vigore unitamente alla legge. 1)
-Art.
-
-36 2)
-
-Art.
-
-37 3)
-
-1) Entrata in vigore il 1° lug. 1962 giusta l'art. 79 legge scolastica; la revisione del
-
-27 set. 1983 è stata dichiarata in vigore dal Governo con decreto del 5 mar.
-1984 per l’anno scolastico 1984/85; la revisione del 26 nov. 1986 è stata dichiarata in vigore dal Governo con decreto del 21 apr. 1987 per l’anno scolastico
-1988/89; la revisione del 29 set. 1992 è stata dichiarata in vigore con DG 17 ago. 1993 per l’anno scolastico 1993/94; la revisione del 7 ott. 1996 è stata posta
-in vigore con DG del 28 apr. 1987 per il 1° ago. 1997, eccettuata l’introduzione
-dell’italiano quale seconda lingua nelle scuole elementari e nelle classi ridotte
-germanofone giusta l’art. 15, 16 e 15 bism che entrano in vigore il 1° ago 1999;
-la revisione del 27 mar. 2000 è stata posta in vigore con DG del 20 feb. 2001
-per il 1° ago. 2001; la revisione del 5 ott. 2000 entra in vigore per il 1° ago 2002
-2) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
-3) Abrogazione giusta DGC del 27 mar. 2000, vedi nota all'ingresso
+3.7. ASSICURAZIONE
+Art. 52
+Assicurazione contro gli infortuni
+1
+Gli allievi devono essere assicurati contro gli infortuni a scuola, durante manifestazioni scolastiche e sul tragitto casa – scuola per le seguenti prestazioni minime:
+a)
+Decesso fr. 10 000
+b)
+Invalidità fr. 150 000, 350 per cento cumulativo
+Art. 53
+Assicurazione responsabilità civile
+1
+La somma di garanzia per danni a persone e danni materiali deve ammontare complessivamente almeno a 5 milioni di franchi per sinistro.
 
 12
 
-1.8.2012
+421.010
+4. Allievi
+Art. 54
+Espulsione dalla scuola
+1
+Prima di decidere un'espulsione dalla scuola, il consiglio scolastico deve concedere
+ai titolari dell'autorità parentale la possibilità di prendere posizione per iscritto od
+oralmente. Vi si può rinunciare se è necessario un intervento immediato.
+
+5. Insegnanti
+5.1. ASSUNZIONE E DOVERI
+Art. 55
+Diritto all'insegnamento
+1
+Può essere nominato insegnante chi è in possesso di un certificato di capacità conforme al regolamento sulla formazione emanato dalla Conferenza svizzera dei direttori cantonali della pubblica educazione (CDPE).
+2
+In caso di certificati di capacità esteri, va presentata all'Ufficio la verifica dell'equi valenza della CDPE.
+Art. 56
+Corsi di perfezionamento professionale obbligatori
+1
+L'Ufficio può organizzare corsi di perfezionamento professionale e seminari per insegnanti e dichiararne obbligatoria la partecipazione. Può anche dichiarare obbligatoria la partecipazione a corsi e seminari proposti da organizzazioni professionali.
+Art. 57
+Corsi di perfezionamento facoltativi
+1
+I corsi di perfezionamento professionale facoltativi si svolgono fuori dall'orario di
+scuola o di scuola dell'infanzia.
+Art. 58
+Congedo di perfezionamento
+1
+Il congedo di perfezionamento è vincolato alla condizione che, durante l'attività
+svolta finora, l'insegnante abbia frequentato corsi di perfezionamento professionale
+facoltativi per una durata complessiva pari almeno alla metà del congedo richiesto.
+2
+L'attività scolastica non deve essere pregiudicata dal congedo.
+Art. 59
+Sgravio per anzianità
+1
+Agli insegnanti assunti a tempo pieno viene concesso uno sgravio per anzianità di
+due unità d'insegnamento settimanali a partire dal 55° anno d'età e di tre unità d'insegnamento settimanali a partire dal 60° anno d'età. Lo sgravio per anzianità viene
+concesso dall'inizio dell'anno scolastico in cui l'insegnante compie 55 rispettivamen te 60 anni.
+13
+
+421.010
+2
+
+Lo sgravio per anzianità vale anche per gli insegnanti impiegati presso diversi enti
+scolastici.
+Art. 60
+Risoluzione del rapporto di lavoro
+1
+La risoluzione ordinaria del rapporto di lavoro deve avvenire per la fine dell'anno
+scolastico. Essa va comunicata per iscritto all'insegnante, rispettivamente all'ente
+scolastico entro la fine del mese di marzo.
+
+5.2. STIPENDIO
+Art. 61
+Scatto minimo per anzianità di servizio
+1
+Allo stipendio iniziale seguono 21 scatti annuali per anzianità di servizio. I primi
+tre scatti per anzianità di servizio ammontano ciascuno al 4 per cento, i successivi
+nove ciascuno al 3 per cento, i successivi sei ciascuno al 2 per cento e gli ultimi tre
+ciascuno all'1 per cento dello stipendio iniziale.
+2
+Gli enti scolastici possono anche stabilire per lo sviluppo degli stipendi una regolamentazione analoga a quella del diritto cantonale sul personale.
+
+6. Finanziamento delle scuole
+6.1. PRINCIPIO
+Art. 62
+Indici di capacità finanziaria
+1
+Per la determinazione dei sussidi cantonali alle corporazioni di comuni viene ponderata la capacità finanziaria dei comuni interessati in proporzione al numero dei
+loro abitanti.
+2
+Quale base per il numero di abitanti dei comuni vale l'ultima statistica federale dello stato annuale della popolazione (STATPOP) disponibile.
+3
+Le basi statistiche per la determinazione delle aliquote di sussidio determinanti per
+le corporazioni di comuni vengono aggiornate ogni due anni.
+
+6.2. CONTRIBUTI DEL CANTONE E DEGLI ENTI SCOLASTICI
+Art. 63
+Versamento delle forfetarie per la scuola regolare
+1
+Il Cantone versa agli enti scolastici le forfetarie per la scuola regolare per anno sco lastico con almeno un pagamento in acconto e un pagamento a saldo. È determinante
+il numero di allievi che gli enti scolastici contano il giorno di riferimento del censi mento degli allievi.
+14
+
+421.010
+Art. 64
+Forfetaria per direzioni scolastiche
+1
+Hanno diritto a contributi per l'anno scolastico successivo gli enti scolastici che
+hanno istituito una direzione scolastica entro il 31 luglio.
+2
+Gli enti scolastici sono tenuti a notificare all'Ufficio entro 20 giorni i cambiamenti
+rilevanti per il diritto a sussidi, nonché i cambiamenti di personale all'interno delle
+direzioni scolastiche.
+3
+I contributi alle direzioni scolastiche regionali vengono versati ai singoli enti scolastici in ragione del rispettivo numero di allievi.
+Art. 65
+
+Forfetaria supplementare per piccole scuole
+1. Ubicazioni discoste
+1
+L'ubicazione è il luogo nel quale viene impartita la maggior parte delle lezioni settimanali di una sezione.
+2
+Un'ubicazione è considerata discosta se:
+a)
+si trova al di fuori di un insediamento chiuso oppure in zona periferica e se a
+una distanza adeguata non si trova un'altra ubicazione con la stessa lingua scolastica e lo stesso grado scolastico;
+b)
+oppure se il comprensorio è molto vasto e la maggior parte degli allievi deve
+coprire un lungo tragitto per raggiungere la scuola.
+3
+Il Dipartimento allestisce annualmente un elenco degli enti scolastici con ubicazioni discoste. Per l'allestimento dell'elenco fa stato la situazione a ottobre dell'anno
+precedente.
+Art. 66
+2. Calcolo
+1
+Le aliquote di base delle forfetarie supplementari per le piccole scuole ammontano
+per il grado elementare al massimo a 12 000 franchi e per il grado secondario I al
+massimo a 3000 franchi. È determinante il numero complessivo di allievi per ubicazione.
+2
+Il prodotto risultante dalla moltiplicazione del numero di allievi per la rispettiva
+aliquota di base conformemente al capoverso 1 si riduce in modo lineare con
+l'aumento del numero di allievi fino a raggiungere zero franchi con 66 allievi.
+Art. 67
+Forfetaria supplementare per scuole secondarie di valle
+1
+Quali forfetarie supplementari per scuole secondarie di valle sono computabili
+esclusivamente le lezioni effettivamente impartite.
+
+15
+
+421.010
+Art. 68
+
+Contributi del comune e dei genitori per l'istruzione scolastica speciale
+1
+La partecipazione ai costi degli enti scolastici ammonta a 21 franchi per giorno di
+calendario. La partecipazione ai costi dei titolari dell'autorità parentale per il vitto e
+l'assistenza ammonta in caso di istruzione scolastica speciale in internato a 10 franchi e in caso di istruzione scolastica speciale in esternato a 5 franchi per giorno di
+permanenza.
+Art. 69
+
+Contributi in caso di perfezionamento professionale obbligatorio e di
+congedo di perfezionamento
+1. Principio
+1
+Il Cantone versa contributi per le seguenti spese di perfezionamento professionale
+obbligatorio e di congedo di perfezionamento:
+a)
+costi per i corsi;
+b)
+costi per la supplenza.
+2
+Le aliquote di base per il calcolo dei contributi ai costi per le supplenze corrispon dono al 138 per cento dello stipendio iniziale di un insegnante della categoria corri spondente. Esse vanno moltiplicate per la percentuale della classe di capacità finan ziaria del comune.
+3
+Gli enti scolastici si assumono le seguenti spese:
+a)
+retribuzione dell'insegnante e del supplente;
+b)
+spese di viaggio, nonché spese per alloggio e vitto fuori casa, secondo un'ali quota stabilita dal Dipartimento.
+4
+In caso di perfezionamento professionale obbligatorio, il Cantone si assume in ag giunta i costi del materiale per il corso.
+5
+Di norma, i corsi di perfezionamento obbligatori si svolgono almeno per metà fuori
+dall'orario scolastico. La durata della supplenza viene fissata dal Dipartimento.
+Art. 70
+2. Condizioni per il versamento dei contributi
+1
+L'Ufficio può vincolare il versamento dei contributi alla positiva conclusione del
+perfezionamento professionale.
+Art. 71
+Contributi ai costi di trasporto
+1
+Il Cantone partecipa ai costi di trasporto per il tragitto casa – scuola. Non sono
+computabili i costi di trasporto per coprire il tragitto tra diverse ubicazioni scolastiche durante l'orario scolastico.
+
+16
+
+421.010
+7. Autorità
+Art. 72
+Ispettorato, compiti
+1
+L'Ispettorato ha in particolare i seguenti compiti:
+a)
+verificare l'attuazione e il rispetto delle prescrizioni e degli standard di qualità
+cantonali da parte degli enti scolastici;
+b)
+valutazione periodica delle scuole popolari;
+c)
+consulenza a insegnati, direzioni scolastiche e autorità scolastiche comunali in
+questioni relative all'insegnamento, alla pianificazione scolastica, al perfezionamento professionale e alla gestione dei conflitti.
+2
+L'Ufficio emana direttive sull'organizzazione, i doveri e i compiti e suddivide il territorio cantonale in circondari d'ispezione, tenendo conto delle regioni linguistiche.
+Art. 73
+Servizio psicologico scolastico, compiti
+1
+Il Servizio psicologico scolastico consiglia e sostiene bambini e adolescenti, genitori, insegnanti, direzioni scolastiche, autorità scolastiche comunali e istituzioni di
+aiuto per bambini e adolescenti nell'affrontare problemi scolastici, evolutivi ed educativi.
+2
+Il Servizio psicologico scolastico svolge accertamenti e consulenze in caso di difficoltà di apprendimento, di prestazione, di comportamento o di sviluppo, nonché in
+caso di domande relative al percorso formativo di bambini e adolescenti.
+3
+Oltre ad aiutare nel singolo caso, il Servizio psicologico scolastico partecipa alla
+prevenzione di problemi scolastici, evolutivi ed educativi.
+4
+L'Ufficio emana direttive sull'organizzazione, i doveri e i compiti del Servizio psicologico scolastico e suddivide il territorio cantonale in regioni di consulenza.
+
+8. Disposizioni finali
+Art. 74
+Abrogazione del diritto previgente
+1
+Con l'entrata in vigore della presente ordinanza sono abrogati gli atti normativi seguenti:
+a)
+ordinanza concernente l'accoglienza di bambini di quattro anni nelle scuole
+dell'infanzia del 19 marzo 1996;
+b)
+decreto governativo sull'eleggibilità delle educatrici di scuola dell'infanzia
+dell'8 marzo 1994;
+c)
+ordinanza sulle ispezioni nelle scuole dell'infanzia nel Cantone dei Grigioni
+del 27 ottobre 1998;
+d)
+ordinanza sulla promozione di bambini portatori di handicap nelle scuole
+dell'infanzia del Cantone dei Grigioni del 2 luglio 1996;
+e)
+ordinanza sulle prestazioni assicurative per educatrici e bambini della scuola
+dell'infanzia del 29 giugno 1996;
+17
+
+421.010
+f)
+
+ordinanza per la gestione e l'organizzazione del grado superiore della scuola
+popolare del 27 ottobre 1998;
+g)
+ordinanza per l'organizzazione di classi ridotte del 6 marzo 2001;
+h)
+ordinanza concernente i sussidi per direzioni scolastiche (ordinanza sulle direzioni scolastiche) del 9 febbraio 2009;
+i)
+ordinanza sull'eleggibilità di personale insegnante di classe ridotta, scuola di
+avviamento pratico, scuola secondaria e di materie specifiche del 15 maggio
+2001;
+j)
+disposizioni di attuazione concernenti la concessione e il sussidiamento dei
+congedi ai fini della formazione permanente dei maestri delle scuole popolari
+del 19 marzo 1991;
+k)
+ordinanza sulla promozione nelle scuole popolari del Cantone dei Grigioni
+(ordinanza sulla promozione) del 15 maggio 2001;
+l)
+ordinanza sulla procedura di passaggio alla scuola popolare di grado superiore
+(ordinanza sul passaggio) del 17 giugno 1996;
+m) ordinanza sul sovvenzionamento di edifici e impianti sportivi scolastici (ordinanza sulle costruzioni scolastiche) del 29 giugno 2010;
+n)
+ordinanza sul perfezionamento e l'aggiornamento permanente del personale
+insegnante della scuola popolare e della scuola dell'infanzia del 27 ottobre
+1998;
+o)
+ordinanza sulle ispezioni scolastiche nel Cantone dei Grigioni del 27 ottobre
+1998;
+p)
+ordinanza sulle prestazioni assicurative per scolare e scolari e per il personale
+insegnante del 20 maggio 1975;
+q)
+ordinanza sul promovimento linguistico di bambini alloglotti nelle scuole
+dell'infanzia e nelle scuole popolari del Cantone dei Grigioni del 25 giugno
+1996;
+r)
+ordinanza sull'istruzione scolastica speciale del 27 novembre 2007.
+2
+Se atti normativi vigenti rimandano a disposizioni che vengono sostituite dalla presente ordinanza, trovano applicazione le corrispondenti disposizioni della presente
+ordinanza.
+Art. 75
+Entrata in vigore
+1
+La presente ordinanza entra in vigore il 1° agosto 2013.
+
+18
+
+421.010
+
+Tabella modifiche - Secondo decisione
+Decisione
+25.09.2012
+
+Entrata in vigore
+01.08.2013
+
+Elemento
+atto normativo
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
+
+19
+
+421.010
+
+Tabella modifiche - Secondo articolo
+Elemento
+atto normativo
+
+20
+
+Decisione
+25.09.2012
+
+Entrata in vigore
+01.08.2013
+
+Cambiamento
+prima versione
+
+Rimando AGS
+-
