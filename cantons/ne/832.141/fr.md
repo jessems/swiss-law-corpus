@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.141"
 title: "Arrêté approuvant la convention collective neuchâteloise de travail pour le personnel éducatif et socio-professionnel et ses avenants Nos 2, 3, 4 et 5"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57069/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57071/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10802"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ de travail pour le personnel éducatif et
 socio-professionnel et ses avenants Nos 2, 3, 4 et 5
 
 Etat au
-24 mai 2006
+e
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide financière aux établissements spécialisés, du 22 novembre
@@ -67,9 +68,10 @@ RSN 820.221
 832.141
 l'éducation spécialisée, des 4 juillet 19785), 2 juillet 19866) et 11 janvier 19847),
 qui sont abrogés.
-Art. 58) Le Département de la santé et des affaires sociales est chargé de
-l'application du présent arrêté qui entre en vigueur immédiatement, sera publié
-dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 58) Le Département de la justice, de la sécurité et de la culture est chargé
+de l'application du présent arrêté qui entre en vigueur immédiatement, sera
+publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
 5)
 6)
@@ -81,4 +83,7 @@ dans la Feuille officielle et inséré au Recueil de la législation neuchâtelo
 RLN VII 62
 RLN XII 3
 RLN X 106
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
