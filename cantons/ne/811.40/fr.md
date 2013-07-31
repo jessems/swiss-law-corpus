@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "811.40"
 title: "Arrêté concernant les conditions d'engagement ainsi que la fixation du nombre par établissement des danseuses de cabaret"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/55153/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55154/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10383"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ cabaret
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le séjour et l'établissement des étrangers (LSEE), du 26
@@ -69,7 +69,6 @@ Contrat de travail
 
 Art. 4 1Le contrat de travail doit comporter tous les éléments figurant dans le
 modèle élaboré par l'Association suisse des cafés-concerts, cabarets,
-
 o
 
 FO 2004 N 49
@@ -111,7 +110,7 @@ Le nombre maximum de jours de travail autorisés par mois est de 23.
 
 Le montant du cachet brut journalier des danseuses doit s'élever au minimum
 à 192 francs, indemnités de vacances comprises, et celui du salaire mensuel
-net au minimum à 2200 francs. Ce dernier montant doit impérativement être
+net au minimum à 2.200 francs. Ce dernier montant doit impérativement être
 versé aux danseuses à la fin du mois et ne saurait comprendre une
 quelconque somme équivalant à une éventuelle commission.
 3
@@ -193,7 +192,7 @@ simultanément dans un établissement est fixé à six au maximum.
 
 Il est déterminé chaque année en fonction de la surface, du nombre de
 places, de l'agencement du local, du chiffre d'affaires de l'établissement
-communiqué par le service du commerce et des patentes, des jours et des
+communiqué par le service en charge de la consommation, des jours et des
 heures d'ouverture, du nombre de productions par soirée, de la durée du
 temps de spectacle, ainsi que du nombre de chambres ou de studios mis à
 disposition des danseuses.
@@ -233,14 +232,14 @@ Art. 1110) 1L'employeur qui occupe des danseuses de cabaret non autorisées
 à travailler ou qui, de toute autre manière, contrevient aux prescriptions du
 droit des étrangers, se verra notifier un avertissement écrit par le service, sous
 menace d'application de sanctions.
-2
 
-Si, en dépit d'un avertissement qui lui aura été notifié, il emploie à nouveau du
-personnel sans autorisation ou contrevient une nouvelle fois aux prescriptions
 7)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Nouvelle teneur en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 9)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 10)
@@ -250,6 +249,10 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 3
 
 811.40
+2
+
+Si, en dépit d'un avertissement qui lui aura été notifié, il emploie à nouveau du
+personnel sans autorisation ou contrevient une nouvelle fois aux prescriptions
 du droit des étrangers, l'employeur se verra refuser totalement ses nouvelles
 demandes de main-d’œuvre étrangère durant 6 mois au minimum.
 3
@@ -272,13 +275,13 @@ Les sanctions prévues par la loi fédérale sur le séjour et l’établissemen
 Recours
 
 Art. 1211) Les décisions du service peuvent faire l'objet d'un recours au
-Département de l'économie (ci-après: le département), puis auprès du Tribunal
-cantonal, conformément à la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197912).
+Département de l'économie et de l'action sociale (ci-après: le département),
+puis auprès du Tribunal cantonal, conformément à la loi sur la procédure et la
+juridiction administratives (LPJA), du 27 juin 197912).
 
 Exécution
 
-Art. 1313) Le département est chargé de l'exécution du présent arrêté.
+Art. 13 Le département est chargé de l'exécution du présent arrêté.
 
 Entrée en vigueur
 
@@ -292,7 +295,7 @@ Le présent arrêté entre en vigueur immédiatement.
 
 Il annule et remplace l’arrêté du Conseil d’Etat concernant les conditions
 d’engagement ainsi que la fixation du nombre par établissement de danseuses
-de cabaret, du 27 novembre 199614).
+de cabaret, du 27 novembre 199613).
 Publication
 
 Art. 15 Le présent arrêté sera publié dans la Feuille officielle et inséré au
@@ -300,14 +303,15 @@ Recueil de la législation neuchâteloise.
 
 11)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 18 février 2008 (FO 2008 N° 14) et A
+Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010 N°
 er
-du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+51) avec effet au 1 janvier 2011. La désignation du département a été adaptée en
+application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de
+er
+la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 12)
 RSN 152.130
 13)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-14)
 FO 1996 N° 91
 
 4
