@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "806.12"
 title: "Règlement concernant la détention et l'abattage des animaux"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/58965/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58966/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11164"
 format: "pdf"
 ---
@@ -18,19 +18,19 @@ Règlement
 concernant la détention et l'abattage des animaux
 
 Etat au
-28 mai 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les denrées alimentaires et les objets usuels (LDAI), du 9
 octobre 19921);
-vu l'ordonnance sur l'hygiène des viandes (OHyV), du 1 er mars 19952);
-vu l'ordonnance sur la formation des organes chargés du contrôle de
-l'hygiène des viandes (OFHV), du 1 er mars 19953);
+vu l'ordonnance sur l'hygiène des viandes (OHyV), du 1er mars 19952);
+vu l'ordonnance sur la formation des organes chargés du contrôle de l'hygiène
+des viandes (OFHV), du 1er mars 19953);
 vu l'ordonnance sur le contrôle des viandes (OCV), du 3 mars 19954);
-vu l'ordonnance sur le pesage des animaux abattus (OPeA), du 3 mars
-19955);
+vu l'ordonnance sur le pesage des animaux abattus (OPeA), du 3 mars 19955);
 vu la loi cantonale d'application de la loi fédérale sur les denrées alimentaires
-et les objets usuels, du 28 juin 1995 6);
+et les objets usuels, du 28 juin 19956);
 vu le préavis du vétérinaire cantonal;
 sur la proposition du conseiller d'Etat, chef du Département de l'économie
 publique,
@@ -41,12 +41,15 @@ Autorités chargées du contrôle
 Section 1: Autorités
 Article premier7) Le département compétent au sens de l'article 3 de la loi
 cantonale d'application de la loi fédérale sur les denrées alimentaires et les
-objets usuels, du 28 juin 1995, est le Département de la gestion du territoire
-(ci-après: le département).
-Art. 2 Le Conseil d'Etat désigne le vétérinaire dirigeant dans le domaine de
-la détention et de l'abattage du bétail.
+objets usuels, du 28 juin 1995, est le Département du développement territorial
+et de l'environnement (ci-après: le département).
+Art. 2 Le Conseil d'Etat désigne le vétérinaire dirigeant dans le domaine de la
+détention et de l'abattage du bétail.
 Art. 3 1Les contrôleurs des viandes et leurs suppléants sont nommés par les
 communes, sous réserve de ratification du Conseil d'Etat.
+2
+
+Ils sont assermentés par le chef du département.
 o
 
 FO 1996 N 26
@@ -63,22 +66,19 @@ RS 817.190.4
 6)
 RSN 806.0
 7)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013
-N° 22) avec effet immédiat
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 806.12
-2
-
-Ils sont assermentés par le chef du département.
-
 3
 
 Lorsque, dans une commune, les contrôleurs nommés et leurs suppléants
-sont simultanément empêchés d'exercer leurs fonctions, le vétérinaire
-dirigeant désigne un remplaçant extraordinaire, après avoir consulté la
-commune.
+sont simultanément empêchés d'exercer leurs fonctions, le vétérinaire dirigeant
+désigne un remplaçant extraordinaire, après avoir consulté la commune.
 4
 
 Lorsque la situation l'exige, le vétérinaire cantonal peut ordonner leur
@@ -116,16 +116,16 @@ Art. 5
 Le contrôleur des viandes assume les tâches suivantes:
 
 – contrôle des animaux avant et après l'abattage, en veillant au respect des
-dispositions légales sur l'hygiène des viandes, les épizooties et la
-protection des animaux;
+dispositions légales sur l'hygiène des viandes, les épizooties et la protection
+des animaux;
 – contrôle de la technique et de l'hygiène de l'abattage;
 – surveillance du pesage des animaux abattus;
 – exécution, sur ordre du vétérinaire dirigeant, des tâches mentionnées à
 l'article 54, alinéa 2, OHyV;
-– contrôle des établissements de découpe et de transformation, des
-entrepôts frigorifiques et d'autres entrepôts selon article 5, alinéa 3, de la
-loi cantonale d'application de la loi fédérale sur les denrées alimentaires et
-les objets usuels.
+– contrôle des établissements de découpe et de transformation, des entrepôts
+frigorifiques et d'autres entrepôts selon article 5, alinéa 3, de la loi cantonale
+d'application de la loi fédérale sur les denrées alimentaires et les objets
+usuels.
 2
 
 Pour les contrôles auxquels le contrôleur des viandes non vétérinaire n'est
@@ -138,11 +138,12 @@ résultats des contrôles qu'il a effectués sur les animaux avant et après
 l'abattage ainsi que les résultats des autres contrôles.
 2
 
-806.12
-2
-
 A la fin de chaque mois, il établit un relevé de ses activités, qu'il remet au
 service vétérinaire avant le 5 du mois suivant. Une copie est adressée à
+
+2
+
+806.12
 l'autorité communale compétente et au propriétaire de l'établissement
 d'abattage.
 3
@@ -153,9 +154,7 @@ ainsi qu'un rapport d'activité sont adressées avant le 10 janvier au vétérin
 dirigeant. Une copie de ces documents est remise à l'autorité communale.
 
 Section 3: Rémunération des contrôleurs des viandes
-1
-
-Art. 8 L'Etat rémunère les contrôleurs des viandes et leurs suppléants pour
+Art. 8 1L'Etat rémunère les contrôleurs des viandes et leurs suppléants pour
 leurs prestations dans les domaines de l'hygiène des viandes, de la lutte
 contre les épizooties et de la protection des animaux.
 2
@@ -167,15 +166,14 @@ Le Conseil d'Etat arrête les conditions de rémunération.
 La part de la rétribution versée pour le travail effectué dans le domaine de
 l'hygiène des viandes doit être couverte par l'encaissement des émoluments
 pour le contrôle des viandes.
-Art. 9 Le service vétérinaire est chargé des tâches administratives relatives
-à la rémunération des contrôleurs des viandes et de leurs suppléants.
+Art. 9 Le service vétérinaire est chargé des tâches administratives relatives à
+la rémunération des contrôleurs des viandes et de leurs suppléants.
 
 Section 4: Formation et examens
 Art. 10 Les contrôleurs des viandes vétérinaires et non vétérinaires doivent
 suivre une formation initiale conformément aux articles 8 et 9 de l'ordonnance
 sur la formation des organes chargés du contrôle de l'hygiène des viandes
-er
-(OFHV), du 1 mars 1995.
+(OFHV), du 1er mars 1995.
 Art. 11 Quiconque veut passer l'examen de contrôleur des viandes doit
 s'inscrire auprès du service vétérinaire, qui statue sur la recevabilité de la
 demande.
@@ -183,9 +181,7 @@ Art. 12 Le service vétérinaire peut faire passer l'examen de contrôleur des
 viandes en s'assurant le concours de services vétérinaires d'autres cantons.
 Art. 13 Les diplômes sont délivrés aux contrôleurs des viandes par l'autorité
 qui a fait passer l'examen.
-1
-
-Art. 14 Le service vétérinaire organise périodiquement, sous la direction du
+Art. 14 1Le service vétérinaire organise périodiquement, sous la direction du
 vétérinaire dirigeant, des cours de formation continue à l'intention des
 contrôleurs des viandes et de leurs suppléants.
 2
@@ -202,9 +198,7 @@ formation continue des organes chargés du contrôle des viandes.
 806.12
 CHAPITRE 2
 Etablissements d'abattage
-1
-
-Art. 15 Quiconque veut construire un nouvel abattoir ou entreprendre des
+Art. 15 1Quiconque veut construire un nouvel abattoir ou entreprendre des
 transformations doit déposer une demande auprès du service vétérinaire.
 2
 
@@ -227,8 +221,8 @@ viandes.
 2
 
 La volaille domestique, les lapins domestiques, le gibier autre que celui
-mentionné à l'alinéa 1 et les poissons sont soumis au contrôle des viandes
-par sondage.
+mentionné à l'alinéa 1 et les poissons sont soumis au contrôle des viandes par
+sondage.
 3
 
 Le bétail de boucherie abattu dans l'exploitation du détenteur, la volaille
@@ -237,8 +231,8 @@ soumis au contrôle des viandes lorsqu'ils sont destinés à l'usage personnel.
 4
 
 Si les circonstances l'exigent, le vétérinaire dirigeant peut ordonner un
-contrôle des viandes régulier dans les établissements pratiquant l'abattage
-des animaux mentionnés à l'alinéa 2.
+contrôle des viandes régulier dans les établissements pratiquant l'abattage des
+animaux mentionnés à l'alinéa 2.
 Art. 18 1Le bétail de boucherie malade peut être abattu dans tout
 établissement d'abattage autorisé.
 2
@@ -268,13 +262,13 @@ désignée par la commune, sous la surveillance du contrôleur des viandes.
 
 CHAPITRE 5
 Emoluments
-Art. 23 1Les émoluments perçus pour le contrôle des viandes sont au plus
-les suivants:
+Art. 23 1Les émoluments perçus pour le contrôle des viandes sont au plus les
+suivants:
 1. Contrôle du bétail de boucherie abattu:
 
 Fr.
 
-a) taxe de base par visite de l'établissement d'abattage ...............
+a) taxe de base par visite de l'établissement d'abattage .................
 
 20.–
 
@@ -293,8 +287,8 @@ d) sanglier ....................................................................
 
 2. Contrôle vétérinaire d'un animal accidenté, malade ou suspect:
 a) contrôle des viandes: voir chiffre 1
-b) frais de prélèvement pour l'analyse microbiologique des
-viandes (à la charge de la caisse des épizooties) .....................
+b) frais de prélèvement pour l'analyse microbiologique des viandes
+(à la charge de la caisse des épizooties) ...................................
 
 15.–
 
@@ -302,12 +296,12 @@ c) contrôle de la carcasse après l'analyse microbiologique: voir
 chiffre 1 (à la charge de la caisse des épizooties)
 2
 
-Le Conseil d'Etat fixe au plus tard le 1 er décembre de chaque année les
+Le Conseil d'Etat fixe au plus tard le 1er décembre de chaque année les
 émoluments perçus pour le contrôle des viandes de l'année suivante.
 Art. 24 Le tarif horaire pour les prestations mentionnées à l'article 59, alinéa
 1, OHyV, se monte à:
 a) contrôleurs des viandes vétérinaires ..............................................
-b) contrôleurs des viandes non vétérinaires .......................................
+b) contrôleurs des viandes non vétérinaires ........................................
 
 100.–
 75.–
@@ -331,36 +325,34 @@ par demi-journée
 2
 
 Les contrôleurs des viandes engagés à temps complet par leur commune ne
-sont pas indemnisés pour leur participation à des cours de formation
-continue.
-5
-
-806.12
+sont pas indemnisés pour leur participation à des cours de formation continue.
 3
 
 Les indemnités prévues à l'alinéa 1 sont à la charge du canton.
 
-Art. 26 1Les émoluments sous le contrôle des viandes sont encaissés par
-les établissements d'abattage auprès des propriétaires des carcasses.
+5
+
+806.12
+Art. 26 1Les émoluments sous le contrôle des viandes sont encaissés par les
+établissements d'abattage auprès des propriétaires des carcasses.
 2
 
-Sur la base du relevé du contrôleur des viandes mentionné à l'article 7,
-alinéa 2, le service vétérinaire facture mensuellement aux établissements
-d'abattage les émoluments perçus dans le cadre du contrôle des viandes.
+Sur la base du relevé du contrôleur des viandes mentionné à l'article 7, alinéa
+2, le service vétérinaire facture mensuellement aux établissements d'abattage
+les émoluments perçus dans le cadre du contrôle des viandes.
 Art. 278)
 
 CHAPITRE 6
 Dispositions transitoires et finales
 Art. 28 Les "inspecteurs des viandes" (au sens du droit abrogé) nommés
 exercent la fonction de contrôleurs des viandes.
-Art. 29 Le règlement concernant le contrôle des viandes, du 8 mars 1963 9),
+Art. 29 Le règlement concernant le contrôle des viandes, du 8 mars 19639),
 est immédiatement abrogé, à l'exception de l'article 27, dont l'abrogation est
-er
-fixée au 1 janvier 1997.
+fixée au 1er janvier 1997.
 Art. 30 Le présent règlement sera communiqué à l'Office vétérinaire fédéral.
 Art. 31 1Le présent règlement entre en vigueur immédiatement, à l'exception
-des articles 3, alinéa 5, 7, alinéa 2, 8, 9, 23, alinéa 1, 24 et 26, dont l'entrée
-en vigueur est fixée au 1 er janvier 1997.
+des articles 3, alinéa 5, 7, alinéa 2, 8, 9, 23, alinéa 1, 24 et 26, dont l'entrée en
+vigueur est fixée au 1er janvier 1997.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
