@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.11"
 title: "Gesetz über die kantonalen Schulen"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.11/versions/946/show_as_json"
+version: "2013-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.11/versions/1214/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20879"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die kantonalen Schulen
 
-Vom 27. September 1990 (Stand 1. Januar 2008)
+Vom 27. September 1990 (Stand 1. August 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -30,7 +30,7 @@ beschliesst:
 - a) \* Gymnasien
 - b) \* Wirtschaftsmittelschule
 - c) Fachmittelschule
-- d) \* Brückenangebote
+- d) \* …
 
 <sup>2</sup> Für alle Belange, die in diesem Gesetz nicht geregelt sind, findet das Schulgesetz vom 27. September 1990[^2] sinngemäss Anwendung.
 
@@ -43,7 +43,7 @@ beschliesst:
 - a) die Schul- und Leitungsstruktur der einzelnen Schulen;
 - b) die Bedingungen und Verfahren für die Anstellung der Lehrer;
 - c) das Angebot an Schwerpunkt- und Ergänzungsfächern für die Gymnasien;
-- d) die Führung und Zielsetzung von Brückenangeboten.
+- d) \* …
 
 ###### § 3 \* Direktion für Bildung und Kultur
 
@@ -235,19 +235,11 @@ beschliesst:
 
 ###### § 27 \* …
 
-## 2.4. Brückenangebote \*
+## 2.4. … \*
 
-###### § 28 Aufgabe
+###### § 28 \* …
 
-<sup>1</sup> Die Brückenangebote unterstützen Jugendliche bei ihrem Berufswahlentscheid und bereiten sie auf die Berufsausbildung vor. Sie fördern zusätzlich die Integration von ausländischen Jugendlichen. \*
-
-###### § 29 Organisation
-
-<sup>1</sup> Die Brückenangebote schliessen an die dritte Klasse der Sekundarstufe I an. \*
-
-<sup>2</sup> Der Regierungsrat bestimmt, welche Brückenangebote geführt werden. \*
-
-<sup>3</sup> … \*
+###### § 29 \* …
 
 ###### § 30 \* …
 
@@ -323,6 +315,11 @@ GS 23, 727
 | 03.05.2007 | 01.08.2007 | § 29 Abs. 3 | aufgehoben | GS 29, 269 |
 | 03.05.2007 | 01.08.2007 | § 30 | aufgehoben | GS 29, 269 |
 | 30.08.2007 | 01.01.2008 | § 29 Abs. 2 | geändert | GS 29, 373 |
+| 23.05.2013 | 01.08.2013 | § 1 Abs. 1, d) | aufgehoben | GS 2013/046 |
+| 23.05.2013 | 01.08.2013 | § 2 Abs. 1, d) | aufgehoben | GS 2013/046 |
+| 23.05.2013 | 01.08.2013 | Titel 2.4. | aufgehoben | GS 2013/046 |
+| 23.05.2013 | 01.08.2013 | § 28 | aufgehoben | GS 2013/046 |
+| 23.05.2013 | 01.08.2013 | § 29 | aufgehoben | GS 2013/046 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -332,8 +329,10 @@ GS 23, 727
 | § 1 Abs. 1, a) | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
 | § 1 Abs. 1, b) | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
 | § 1 Abs. 1, d) | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
+| § 1 Abs. 1, d) | 23.05.2013 | 01.08.2013 | aufgehoben | GS 2013/046 |
 | § 1 Abs. 3 | 03.05.2007 | 01.08.2007 | aufgehoben | GS 29, 269 |
 | § 2 | 03.05.2007 | 01.08.2007 | totalrevidiert | GS 29, 269 |
+| § 2 Abs. 1, d) | 23.05.2013 | 01.08.2013 | aufgehoben | GS 2013/046 |
 | § 3 | 03.05.2007 | 01.08.2007 | totalrevidiert | GS 29, 269 |
 | § 4 | 03.05.2007 | 01.08.2007 | totalrevidiert | GS 29, 269 |
 | § 5 | 03.05.2007 | 01.08.2007 | totalrevidiert | GS 29, 269 |
@@ -368,7 +367,10 @@ GS 23, 727
 | § 26 | 16.12.2004 | 26.02.2005 | totalrevidiert | GS 28, 279 |
 | § 27 | 16.12.2004 | 26.02.2005 | aufgehoben | GS 28, 279 |
 | Titel 2.4. | 03.05.2007 | 01.08.2007 | eingefügt | GS 29, 269 |
+| Titel 2.4. | 23.05.2013 | 01.08.2013 | aufgehoben | GS 2013/046 |
+| § 28 | 23.05.2013 | 01.08.2013 | aufgehoben | GS 2013/046 |
 | § 28 Abs. 1 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
+| § 29 | 23.05.2013 | 01.08.2013 | aufgehoben | GS 2013/046 |
 | § 29 Abs. 1 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
 | § 29 Abs. 2 | 03.05.2007 | 01.08.2007 | geändert | GS 29, 269 |
 | § 29 Abs. 2 | 30.08.2007 | 01.01.2008 | geändert | GS 29, 373 |
