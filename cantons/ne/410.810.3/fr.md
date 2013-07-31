@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.810.3"
 title: "Arrêté sur l'orientation scolaire et professionnelle"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/63859/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63860/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12200"
 format: "pdf"
 ---
@@ -18,10 +18,11 @@ Arrêté
 sur l'orientation scolaire et professionnelle1)
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle, du 19 avril 19782) et son
+vu la loi fédérale sur la formation professionnelle, du 19 avril 1978 2) et son
 ordonnance d'exécution, du 7 novembre 19793);
 vu la loi sur l'enseignement primaire, du 18 novembre 19084);
 vu la loi sur l'enseignement secondaire, du 22 avril 19195), révisée notamment
@@ -53,8 +54,8 @@ en entreprise. Par différentes démarches, elle peut également faciliter le
 placement en apprentissage.
 Organisation
 
-Art. 46) 1Le Département de l'éducation, de la culture et des sports (ci-après:
-le département) est chargé de l'orientation.
+Art. 46) 1Le Département de l'éducation et de la famille (ci-après: le
+département) est chargé de l'orientation.
 2
 
 Il confie cette tâche à un service cantonal et à des offices régionaux.
@@ -63,10 +64,7 @@ Service cantonal
 
 Art. 5 1Le service cantonal coordonne et contrôle l'activité des offices
 régionaux.
-2
 
-Il diffuse la documentation et les informations nécessaires au fonctionnement
-des offices.
 1)
 
 Anciennement RSN 410.810; nouvelle numérotation RSN suite à l'entrée en vigueur de la L
@@ -81,11 +79,18 @@ RSN 410.10
 5)
 RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
 6)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 410.810.3
+2
+
+Il diffuse la documentation et les informations nécessaires au fonctionnement
+des offices.
 Art. 6 1Le service cantonal assure la liaison avec les autorités communales,
 les écoles et les milieux économiques.
 2
