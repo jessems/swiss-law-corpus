@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.201"
 title: "Règlement d'exécution de la loi sur le tourisme"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/59630/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59631/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11288"
 format: "pdf"
 ---
@@ -19,12 +19,10 @@ de la loi sur le tourisme
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-1)
-
-vu la loi sur le tourisme, du 25 juin 1986 ;
+vu la loi sur le tourisme, du 25 juin 19861);
 sur la proposition du conseiller d'Etat, chef du Département de l'économie
 publique,
 arrête:
@@ -34,8 +32,8 @@ Organisation
 Conseil d'Etat
 
 Article premier 1Le Conseil d'Etat arrête les principes directeurs de la
-politique touristique du canton et coordonne l'activité des départements dans
-le domaine du tourisme.
+politique touristique du canton et coordonne l'activité des départements dans le
+domaine du tourisme.
 2
 
 Il définit, dans le cadre de l'aménagement du territoire et en veillant à la
@@ -59,34 +57,36 @@ budget de l'Etat.
 Il édicte les arrêtés nécessaires à la mise en oeuvre de la politique touristique
 du canton.
 Département de
-l'économie
-publique
+l'économie et de
+l'action sociale
 a) en général
 
-Art. 22) 1Le Département de l'économie (ci-après: le département) est le
-département compétent pour traiter des affaires du tourisme. Il a notamment
-pour tâche de concevoir, préparer et définir les principes directeurs de la
-politique touristique du canton et d'en assurer l'application.
+Art. 22) 1Le Département de l'économie et de l'action sociale (ci-après: le
+département) est le département compétent pour traiter des affaires du
+tourisme. Il a notamment pour tâche de concevoir, préparer et définir les
+principes directeurs de la politique touristique du canton et d'en assurer
+l'application.
 2
 
 Il lui appartient en outre:
-
-a) de déterminer l'équipement de base des zones touristiques;
-
 o
 
 FO 1995 N 89
 1)
 RSN 933.20
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 933.201
+a) de déterminer l'équipement de base des zones touristiques;
 b) de consulter les autorités communales et les organes spécialisés, selon
-leurs attributions, sur les mesures de développement touristique
-envisagées par l'Etat;
+leurs attributions, sur les mesures de développement touristique envisagées
+par l'Etat;
 c) de renseigner les organes compétents sur les mesures prises dans le
 domaine touristique;
 d) d'assurer la coordination
@@ -124,11 +124,13 @@ aux régions de montagne ou de promotion économique;
 c) de préaviser et, dans la mesure où il en reconnaît le bien fondé, d'appuyer
 toute demande d'aide auprès de la Société suisse de crédit hôtelier.
 
-Département de la Art. 4 Dans le cadre de ses attributions, le Département de la gestion du
-gestion du
-territoire:
-territoire
+Département du
+développement
+territorial et de
+l'environnement
 
+Art. 4 Dans le cadre de ses attributions, le Département du développement
+territorial et de l'environnement:
 a) examine la conformité des principes directeurs de la politique touristique du
 canton et leur application avec la loi, la conception directrice et le plan
 directeur cantonaux en matière d'aménagement du territoire;
@@ -136,6 +138,7 @@ b) détermine et mène toutes les études utiles à cette fin;
 c) propose, en collaboration avec le département, les régions, localités ou
 sites naturels offrant un intérêt touristique présent ou virtuel, ainsi que les
 équipements de base.
+
 Communes
 
 Art. 5 1Les communes participent à l'élaboration et à la mise en oeuvre de la
@@ -154,15 +157,15 @@ département pour préavis avant leur sanction par le Conseil d'Etat.
 
 Les communes examinent et approuvent les statuts des associations locales
 à but touristique qui entendent se faire reconnaître par le Conseil d'Etat.
-Tourisme
-neuchâtelois
 
 2
 
+933.201
+Tourisme
+neuchâtelois
+
 Art. 6 1Tourisme neuchâtelois exerce les attributions qui lui sont confiées par
 la loi et ses dispositions d'application.
-
-933.201
 2
 
 Il lui appartient notamment:
@@ -184,9 +187,7 @@ CHAPITRE 2
 Contribution communale
 Montant
 
-1
-
-Art. 7 La contribution annuelle des communes au financement de Tourisme
+Art. 7 1La contribution annuelle des communes au financement de Tourisme
 neuchâtelois s'élève à trois francs par habitant, selon les chiffres du dernier
 recensement cantonal de la population.
 2
@@ -210,9 +211,7 @@ Montant
 a) dans les hôtels
 et les dortoirs
 
-1
-
-Art. 9 Dans les hôtels et les dortoirs, la taxe de séjour est perçue par
+Art. 9 1Dans les hôtels et les dortoirs, la taxe de séjour est perçue par
 personne.
 2
 
@@ -235,6 +234,10 @@ par nuit passée dans un dortoir.
 Sont considérés comme hôtels de premier rang, les hôtels de trois à cinq
 étoiles, selon la classification de la Société suisse des hôteliers, ainsi que les
 autres hôtels désignés spécialement par le Conseil d'Etat.
+
+3
+
+933.201
 b) dans les
 campements
 
@@ -243,9 +246,7 @@ d'hébergement.
 2
 
 Elle s'élève à:
-3
 
-933.201
 a) Fr.
 b) Fr.
 c) Fr.
@@ -264,8 +265,8 @@ par mois;
 par année à forfait, lorsqu'une installation stationne
 pendant une durée prolongée.
 
-Art. 11 1Dans les appartements et les maisons de vacances, la taxe de
-séjour est perçue par appartement ou par maison.
+Art. 11 1Dans les appartements et les maisons de vacances, la taxe de séjour
+est perçue par appartement ou par maison.
 2
 
 Elle s'élève à:
@@ -321,15 +322,11 @@ La taxe de séjour est perçue par les exploitants.
 2
 
 Par exploitant, on entend le titulaire d'une patente d'hôtel, d'hébergement ou
-de camping, ou le propriétaire d'un appartement ou d'une maison de
-vacances.
-Renseignements à Art. 14
+de camping, ou le propriétaire d'un appartement ou d'une maison de vacances.
+Renseignements à Art. 14 1Tout exploitant doit indiquer à la police cantonale, à la fin de chaque
 fournir
-
-1
-
-Tout exploitant doit indiquer à la police cantonale, à la fin de chaque
 mois, sur la base de décomptes journaliers:
+
 a) le nombre d'hôtes payants, chaque nuit, respectivement le nombre
 d'emplacements de campement, d'appartements et de maisons de
 vacances occupés;
@@ -338,24 +335,16 @@ b) le nombre d'hôtes exonérés de la taxe et les causes de leur exonération.
 
 L'exactitude des renseignements donnés doit être attestée par la signature de
 l'exploitant.
-Paiement de la
-taxe
-
-3)
-
-3)
 
 4
 
-1
+933.201
+Paiement de la
+taxe
 
-Art. 15
-Sur la base des renseignements fournis par les exploitants, le
+Art. 153) 1Sur la base des renseignements fournis par les exploitants, le
 service du commerce et des patentes établit chaque mois le décompte des
 taxes dues par chacun d'eux.
-Teneur selon A du 21 février 2001 (FO 2001 N° 16)
-
-933.201
 2
 
 Chaque exploitant est tenu de lui verser les taxes dues dans les dix jours à
@@ -365,8 +354,7 @@ Recours
 Art. 164) 1Les décomptes établis par le service du commerce et des patentes
 peuvent faire l'objet d'un recours au département, puis au Tribunal cantonal,
 conformément à la loi sur la procédure et la juridiction administratives (LPJA),
-5)
-du 27 juin 1979 .
+du 27 juin 19795).
 2
 
 L'exploitant qui fait usage de cette faculté est néanmoins tenu de verser, dans
@@ -405,20 +393,16 @@ CHAPITRE 4
 Fonds cantonal du tourisme
 Art. 20 à 229)
 
-CHAPITRE 5
-Dispositions diverses et finales
-Emoluments
-
-Art. 23 Les décisions des autorités et des services de l'Etat sont soumises à
-émoluments.
-
+3)
 4)
+
 5)
 6)
 7)
 8)
 9)
 
+Teneur selon A du 21 février 2001 (FO 2001 N° 16)
 Teneur selon A du 21 février 2001 (FO 2001 N° 16) et A du 22 décembre 2010 (FO 2010
 er
 N°51) avec effet au 1 janvier 2011
@@ -431,11 +415,17 @@ Abrogés par A du 23 octobre 1996 (FO 1996 N° 81)
 5
 
 933.201
+CHAPITRE 5
+Dispositions diverses et finales
+Emoluments
+
+Art. 23 Les décisions des autorités et des services de l'Etat sont soumises à
+émoluments.
+
 Abrogation
 
 Art. 24 Le règlement d'exécution de la loi sur le tourisme, du 22 décembre
-10)
-1986 , est abrogé.
+198610), est abrogé.
 
 Entrée en vigueur
 
@@ -443,9 +433,7 @@ Art. 25
 
 1
 
-er
-
-Le présent règlement entre en vigueur le 1 janvier 1996.
+Le présent règlement entre en vigueur le 1er janvier 1996.
 
 2
 
