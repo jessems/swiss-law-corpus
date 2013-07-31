@@ -1,24 +1,27 @@
 ---
 jurisdiction: "AG"
 number: "210.120"
-title: "Gebührenordnung BVSA"
+title: "Gebührenordnung der BVG- und Stiftungsaufsicht Aargau"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/6122/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/6123/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1614"
 format: "pdf"
 ---
 
 210.120
 
-Gebührenordnung BVSA
-Vom 11. Juni 2012 (Stand 1. Januar 2013)
+Gebührenordnung der BVG- und Stiftungsaufsicht
+Aargau * (Gebührenordnung BVSA)
+Vom 11. Juni 2012 (Stand 1. August 2013)
 
 Der Verwaltungsrat der BVG- und Stiftungsaufsicht Aargau (BVSA),
-gestützt auf § 4 Abs. 3 lit. f der Übergangsverordnung zur BVG- und Stiftungsaufsicht im Kanton Aargau vom 29. Juni 2011 1),
+gestützt auf § 4 Abs. 3 lit. f des Gesetzes über die BVG- und Stiftungsaufsicht
+(G-BVSA) vom 15. Januar 2013 1), *
 beschliesst:
 § 1
 Gegenstand
+1
 Die BVG- und Stiftungsaufsicht Aargau (BVSA) erhebt folgende Gebühren:
 a)
 jährliche Aufsichtsgebühren,
@@ -27,11 +30,9 @@ Gebühren für Prüfungen, Verfügungen und Dienstleistungen,
 c)
 Gebühren und Abgaben der Oberaufsichtskommission.
 
-1
-
 1)
 
-SAR 210.117
+SAR 210.700
 
 * Änderungstabellen am Schluss des Erlasses
 AGS 2012/5-6
@@ -116,11 +117,18 @@ bis 100'000.–
 2
 
 Als Bruttovermögen gilt die Bilanzsumme. Bei Vorsorgeeinrichtungen mit Versicherungsverträgen werden die Rückkaufswerte zur Bilanzsumme hinzugerechnet.
+3
+Für die Prüfung von Sammel- und Gemeinschaftseinrichtungen wird eine Zusatzgebühr zur jährlichen Aufsichtsgebühr gemäss Absatz 1 im Umfang von Fr. 2'000.–
+erhoben. *
 
 2
 
 210.120
+4
 
+Als Sammel- oder Gemeinschaftseinrichtung gelten Vorsorgeeinrichtungen, denen
+gemäss Art. 56 Abs. 3 Bundesgesetz über die berufliche Alters-, Hinterlassenen- und
+Invalidenvorsorge (BVG) vom 25. Juni 1982 1) mehrere wirtschaftlich oder finanziell nicht eng miteinander verbundene Arbeitgebende oder mehrere Verbände angeschlossen sind. Massgeblich sind die Formulierung in der Stiftungsurkunde respektive die tatsächlichen Verhältnisse. *
 § 3
 Jährliche Aufsichtsgebühr für klassische Stiftungen
 1
@@ -171,94 +179,88 @@ Als Bruttovermögen gilt die Bilanzsumme.
 Gebühren für Prüfungen, Verfügungen und Dienstleistungen
 Die BVSA erhebt Gebühren für Prüfungen, Verfügungen und weitere Dienstleistungen, wenn sie darum ersucht wird oder wenn ihr eine entsprechende Handlung
 angezeigt scheint.
-2
-Die Höhe der Gebühr richtet sich nach dem Aufwand. Dabei gilt folgender Gebührenrahmen:
 1
 
+1)
+
+SR 831.40
+
+3
+
+210.120
+2
+
+Die Höhe der Gebühr richtet sich nach dem Aufwand. Dabei gilt folgender Gebührenrahmen:
 Art
 
-Gebührenrahmen für
-Einrichtungen der beruflichen Vorsorge in Franken
+Gebührenrahmen
+für Einrichtungen
+der beruflichen
+Vorsorge in Franken
 
-Gebührenrahmen für
-klassische Stiftungen in
-Franken
+Gebührenrahmen
+für klassische Stiftungen in Franken
 
-Übernahme oder Abga- 500.– bis 2'500.–
-be der Aufsicht
+Übernahme oder Abgabe der Aufsicht
 
 500.– bis 2'500.–
 
-Registereinträge,
--änderung und löschung
+500.– bis 2'500.–
+
+Registereinträge, -änderung und
+-löschung
 
 300.– bis 2'500.–
 
 –
 
-Urkundenprüfung,
--änderung und
+Urkundenprüfung, -änderung und
 -genehmigung
 
 300.– bis 5'000.–
 
 300.– bis 5'000.–
 
-3
-
-210.120
-Art
-
-Gebührenrahmen für
-Einrichtungen der beruflichen Vorsorge in Franken
-
-Gebührenrahmen für
-klassische Stiftungen in
-Franken
-
-Reglementsprüfung,
--änderung und
+Reglementsprüfung, -änderung und
 -genehmigung
 
 300.– bis 10'000.–
 
 300.– bis 3'000.–
 
-Fusion, Aufhebung
+Fusion, Aufhebung oder Gesamtliquidation
+
 900.– bis 20'000.–
-oder Gesamtliquidation
 
 900.– bis 10'000.–
 
-Bearbeitung von Auf- 900.– bis 20'000.–
-sichtsbeschwerden oder
-Beschwerden Teilliquidation
+Bearbeitung von Aufsichtsbeschwer- 900.– bis 20'000.–
+den oder Beschwerden Teilliquidation
 
 300.– bis 5'000.–
 
-Genehmigung von
-700.– bis 15'000.–
-Verteilplänen und/oder
-Übertragungsverträgen
+Genehmigung von Verteilplänen
+und/oder Übertragungsverträgen
 
 –
 
-Verhängung von auf450.– bis 15'000.–
-sichtsrechtlichen Massnahmen, Erlass anderweitiger Verfügungen
+700.– bis 15'000.–
+
+Verhängung von aufsichtsrechtlichen 450.– bis 15'000.–
+Massnahmen, Erlass anderweitiger
+Verfügungen
 
 450.– bis 5'000.–
 
-Vorprüfungen und
-Stellungnahmen zu
-Angelegenheiten der
-beruflichen Vorsorge
+Vorprüfungen und Stellungnahmen
+zu Angelegenheiten der beruflichen
+Vorsorge
 
 500.– bis 10'000.–
 
 –
 
-Befreiung von der
-Pflicht zur Bezeichnung einer Revisionsstelle
+Befreiung von der Pflicht zur Bezeichnung einer Revisionsstelle
 
 –
 
@@ -270,24 +272,23 @@ Registerauszug je Einrichtung
 
 –
 
-Mahnung für die Einreichung von Unterlagen
+Mahnung für die Einreichung von
+Unterlagen
 
 100.–
 
 100.–
 
+4
+
+210.120
 3
 
 Hat die beaufsichtigte Institution Anlass zu einer ausserordentlichen Kontrolle oder
 Abklärung gegeben, die mit den Gebühren gemäss Absatz 2 nicht gedeckt werden
 können, kann die BVSA einen Zuschlag entsprechend ihrem Aufwand bis maximal
 Fr. 100'000.– erheben.
-
 4
-
-210.120
-4
-
 Sie kann vorgängig einer von der Gesuchstellerin anbegehrten Handlung einen
 Kostenvorschuss auf die zu erwartende Gebühr erheben und ihr Tätigwerden von der
 Bezahlung des Kostenvorschusses abhängig machen.
@@ -311,6 +312,17 @@ BVSA anbegehrt wurden oder die eine Handlung der BVSA bis zum selben Zeitpunkt a
 BVSA gemäss der Verordnung über die Stiftungsaufsicht vom 25. März 1985 1)
 beziehungsweise gemäss der Verordnung über die berufliche Vorsorge vom
 19. Dezember 1983 2) erhoben.
+
+1)
+2)
+
+SAR 210.113
+SAR 833.311
+
+5
+
+210.120
+
 § 8
 Inkrafttreten
 1
@@ -326,10 +338,75 @@ BUR BÜRGIN
 GIGER
 
 Vom Regierungsrat genehmigt am: 27. Juni 2012
-1)
-2)
 
-SAR 210.113
-SAR 833.311
+6
 
-5
+210.120
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+22.04.2013
+22.04.2013
+22.04.2013
+22.04.2013
+
+Inkrafttreten
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+
+Element
+Erlasstitel
+Ingress
+§ 2 Abs. 3
+§ 2 Abs. 4
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+
+AGS Fundstelle
+AGS 2013/4-4
+AGS 2013/4-4
+AGS 2013/4-4
+AGS 2013/4-4
+
+7
+
+210.120
+
+Änderungstabelle - Nach Paragraph
+Element
+Erlasstitel
+Ingress
+§ 2 Abs. 3
+§ 2 Abs. 4
+
+8
+
+Beschluss
+22.04.2013
+22.04.2013
+22.04.2013
+22.04.2013
+
+Inkrafttreten
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+
+Änderung
+geändert
+geändert
+eingefügt
+eingefügt
+
+AGS Fundstelle
+AGS 2013/4-4
+AGS 2013/4-4
+AGS 2013/4-4
+AGS 2013/4-4
