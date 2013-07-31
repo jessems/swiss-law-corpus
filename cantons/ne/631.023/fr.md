@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.023"
 title: "Règlement concernant la détermination de l'estimation cadastrale des immeubles (bâtiment et terrains affectés à l'économie rurale)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56658/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/225915/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10712"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ de l'estimation cadastrale des immeubles
 (bâtiment et terrains affectés à l'économie rurale) (REIAgr)
 
 Etat au
-24 mai 2006
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -45,11 +45,11 @@ agricoles sont les suivants:
 Types de bâtiments
 
 Ruraux et étables ...............................
-Garages et hangars ............................
+Garages et hangars ...........................
 
 Frais d'entretien
+Moyens
 peu élevés
-moyens
 %
 %
 
@@ -59,7 +59,7 @@ moyens
 8
 6
 
-élevés
+Élevés
 %
 
 9,50
@@ -69,7 +69,6 @@ Bâtiments viticoles Art. 3
 
 Les taux de capitalisation de la valeur locative pour les bâtiments
 viticoles sont les suivants:
-Types de bâtiments
 peu élevés
 %
 
@@ -81,7 +80,7 @@ moyens
 %
 
 Locaux de conditionnement et de
-vinification ...........................................
+vinification ..........................................
 
 5
 
@@ -89,7 +88,7 @@ vinification ...........................................
 
 8
 
-Garages et hangars ............................
+Garages et hangars ...........................
 
 5
 
@@ -97,9 +96,10 @@ Garages et hangars ............................
 
 7
 
+Types de bâtiments
+
 FO 2000 No 85
-1)
-RSN 631.0
+1) RSN 631.0
 
 1
 
@@ -141,7 +141,7 @@ Entrepôts frigorifiques ........................
 
 8
 
-Garages et hangars ............................
+Garages et hangars ...........................
 
 5
 
@@ -197,15 +197,16 @@ A. Déchargement:
 distribution automatique ...........................
 – Souffleur à répartition
 manuelle ou monte-charge ......................
-– Pont de grange, manuel ...........................
+– Pont de grange, manuel ..........................
 
+9
 6
 3
 
 B. Séchoir en grange:
 
-– Existant ....................................................
-– Inexistant ..................................................
+– Existant ...................................................
+– Inexistant .................................................
 
 6
 1
@@ -217,11 +218,6 @@ C. Silo:
 –
 –
 
-4 à 6m3/PGB ............................................
-2 à 4m3/PGB ............................................
-Aucun, zone d'interdiction ........................
-Aucun, zone d'ensilage ............................
-
 9
 6
 6
@@ -230,43 +226,44 @@ Aucun, zone d'ensilage ............................
 D. Affouragement:
 
 – Fourragère centrale avec accès
-mécanique ................................................
+mécanique ...............................................
 – Fourragère centrale sans accès
-mécanique ................................................
+mécanique ...............................................
 – Pas de fourragère ....................................
 
 E. Type d'étable:
 
 2
 
-– Moderne, stalle courte,
-attaches collier, stabulation à logettes .....
-– Pratique, stalle moyenne,
-
 Points
 
-9
+4 à 6m3/PGB ............................................
+2 à 4m3/PGB ............................................
+Aucun, zone d'interdiction ........................
+Aucun, zone d'ensilage ............................
+
+– Moderne, stalle courte,
 
 10
 7
 3
-16
 
 631.023
-attaches pivotantes, stabulation sur litière
-13
 
 Calcul de la valeur
 locative totale
 
+attaches collier, stabulation à logettes .....
+– Pratique, stalle moyenne,
+attaches pivotantes, stabulation sur litière
 – Ancien, stalle longue,
 astrale ou râtelier .....................................
 
-6
+16
 
 F. Déjections:
 
-– Grilles ou racleur ......................................
+– Grilles ou racleur .....................................
 – Evacuateur mécanique ............................
 – Evacuateur manuel ..................................
 
@@ -278,8 +275,8 @@ G. Traite:
 
 – Traite directe, salle de traite .....................
 – Traite mécanique, en pots,
-chambre à lait ...........................................
-– Traite mécanique en pots .........................
+chambre à lait ..........................................
+– Traite mécanique en pots ........................
 
 6
 
@@ -287,7 +284,7 @@ H. Fosse à purin:
 
 – Plus de 6 m3/PGB ....................................
 – 3 à 6 m3/PGB ...........................................
-– moins de 3 m3/PGB ..................................
+– moins de 3 m3/PGB .................................
 
 9
 6
@@ -295,13 +292,16 @@ H. Fosse à purin:
 
 I. Autre critères:
 
-– Ecurie et rural très moderne .....................
-– Ecurie et rural moderne ............................
+– Ecurie et rural très moderne ....................
+– Ecurie et rural moderne ...........................
 – Ecurie et rural moyen ...............................
 
 11
 7
 5
+
+13
+6
 
 4
 2
@@ -314,7 +314,7 @@ Places gros bétail (PGB)
 Très bonnes ...........................
 Bonnes ...................................
 Ferme isolée, à plus de
-5 km d'un village .....................
+5 km d'un village ....................
 
 0 à 20
 Fr.
@@ -439,13 +439,7 @@ Conditions
 de trafic
 
 Etables à stabulation
-
-Très bonnes
-Bonnes
-Mauvaises
-
-Litières
-profondes
+Litières profondes
 Fr./m2
 
 Caillebotis
@@ -468,9 +462,12 @@ Fr./m2
 35.–
 30.–
 
-Le barème pour la valeur locative au m2 des étables à veaux est le suivant:
-
+Très bonnes
+Bonnes
+Mauvaises
 2
+
+Le barème pour la valeur locative au m2 des étables à veaux est le suivant:
 
 Conditions
 de trafic
@@ -509,8 +506,8 @@ Fr./m2
 
 Le barème pour les porcheries est le suivant:
 
-Conditions
-de trafic
+Conditions de
+trafic
 
 Très bonnes
 Bonnes
@@ -556,14 +553,12 @@ Fr./m2
 
 Le barème pour les poulaillers (halles modernes) est le suivant:
 
-Conditions
-de trafic
-
-Type de poulaillers
-halle
+Conditions de trafic
+Halle
 d'engraissement
 Fr./m2
 
+Type de poulaillers
 halle pondeuse
 ancienne
 Fr./m2
@@ -631,11 +626,6 @@ Conditions
 de trafic
 
 Types de garages
-
-Très bonnes
-Bonnes
-Mauvaises
-
 Voiture
 Fr./m2
 
@@ -659,6 +649,9 @@ Fr./m2
 15.–
 12.–
 
+Très bonnes
+Bonnes
+Mauvaises
 7
 
 Le barème pour les locaux de conditionnement et de vinification (pressoir,
@@ -666,13 +659,19 @@ locaux de travail, dépôt de bouteilles, etc.) est le suivant:
 Types de construction
 et d'aménagement
 
-Température
-réglable (chaud et
-froid) et
-thermovinification
-Installation de
-chauffage fixe
-Non chauffable
+Très peu
+pratique et
+très mauvais degré
+d'utilisation
+du volume
+Fr./m2
+
+Peu pratique
+ou mauvais
+degré
+d'utilisation
+du volume
+Fr./m2
 
 Assez peu
 pratique ou
@@ -697,6 +696,17 @@ d'utilisation
 du volume
 Fr./m2
 
+Température
+réglable (chaud et
+froid) et
+thermovinification
+
+14.–
+
+Installation de
+chauffage fixe
+Non chauffable
+
 23.–
 
 32.–
@@ -704,6 +714,9 @@ Fr./m2
 41.–
 
 50.–
+
+10.–
+8.–
 
 19.–
 16.–
@@ -716,24 +729,6 @@ Fr./m2
 
 43.–
 40.–
-
-Très peu
-pratique et
-très mauvais degré
-d'utilisation
-du volume
-Fr./m2
-
-Peu pratique
-ou mauvais
-degré
-d'utilisation
-du volume
-Fr./m2
-
-14.–
-10.–
-8.–
 
 5
 
@@ -766,6 +761,10 @@ Fr./hl.
 Le barème pour les serres est le suivant:
 
 Types de serres
+
+peu pratique
+Fr./m2
+
 verre avec chauffage
 verre sans chauffage
 plastique avec chauffage
@@ -773,8 +772,6 @@ plastique sans chauffage
 couches chauffées
 couches non chauffées
 
-peu pratique
-Fr./m2
 5.–
 3.–
 3.–
@@ -810,7 +807,7 @@ peu pratique
 Fr./m2
 8.–
 
-pratique
+Pratique
 Fr./m2
 16.–
 
@@ -827,7 +824,7 @@ peu pratique
 Fr./m2
 11.–
 
-pratique
+Pratique
 Fr./m2
 20.–
 
@@ -841,8 +838,7 @@ l'exploitant, de sa famille et de son personnel
 Principe
 
 Art. 13 La valeur locative totale dépend de l'aménagement, de la surface des
-pièces, de l'emplacement géographique du logement et de la situation de
-celui-ci par rapport aux bâtiments d'exploitation.
+pièces, de l'emplacement géographique du logement et de la situation de celuici par rapport aux bâtiments d'exploitation.
 
 Aménagement
 
@@ -932,9 +928,9 @@ l'emplacement de l'habitation par rapport à l'exploitation, de l'importance de 
 commune de situation et de l'éloignement de l'habitation par rapport au centre
 de la localité dans l'ordre des barèmes suivants:
 A. Emplacement de l'habitation:
-– Habitation intégrée dans l'exploitation .......................................
-– Habitation semi-indépendante ...................................................
-– Habitation indépendante ............................................................
+– Habitation intégrée dans l'exploitation ......................................
+– Habitation semi-indépendante ..................................................
+– Habitation indépendante ...........................................................
 
 0%
 + 15%
@@ -947,11 +943,11 @@ B. Importance de la commune de situation:
 –
 –
 
-Commune jusqu'à 1200 habitants .............................................
-Commune de 1201 à 2400 habitants .........................................
-Commune de 2401 à 3600 habitants .........................................
-Commune de 3601 à 4800 habitants .........................................
-Commune de plus de 4800 habitants ........................................
+Commune jusqu'à 1200 habitants ............................................
+Commune de 1201 à 2400 habitants ........................................
+Commune de 2401 à 3600 habitants ........................................
+Commune de 3601 à 4800 habitants ........................................
+Commune de plus de 4800 habitants .......................................
 
 – 5%
 0%
@@ -996,8 +992,8 @@ barème suivant:
 Type de sols
 
 – Sols sans équipement particulier (plein champ) ........................
-– Sols moyennement aménagés ..................................................
-– Sols bien aménagés ..................................................................
+– Sols moyennement aménagés .................................................
+– Sols bien aménagés .................................................................
 Terrains situés en
 zone viticole
 
@@ -1018,16 +1014,16 @@ Valeur au m2
 Fr.
 
 – Vignes très bien situées, inférieures à 550 m d'altitude,
-exposition sud-est à sud-ouest ..................................................
+exposition sud-est à sud-ouest .................................................
 
 4.–
 
 – Autres vignes, inférieures à 550 m d'altitude,
-exposition est, ouest et nord ......................................................
+exposition est, ouest et nord .....................................................
 
 3,50
 
-– Autres vignes, supérieures à 550 m d'altitude ...........................
+– Autres vignes, supérieures à 550 m d'altitude ..........................
 
 2,50
 
@@ -1041,7 +1037,7 @@ Terrains situés en
 zone de marais et
 tourbières
 
-Art. 23 L'estimation cadastrale de ces terrains est égale à 0 fr.05 le mètre
+Art. 23 L'estimation cadastrale de ces terrains est égale à 0 franc 05 le mètre
 carré.
 
 Terrains situés en
@@ -1104,20 +1100,21 @@ Le présent règlement entrera en vigueur le 1er janvier 2001.
 
 2
 
-Le Département de la justice, de la sécurité et des finances est chargé de
-veiller à l'exécution du présent règlement qui sera publié dans la Feuille
-officielle et inséré au Recueil de la législation neuchâteloise.
+Le Département des finances et de la santé est chargé de veiller à l'exécution
+du présent règlement qui sera publié dans la Feuille officielle et inséré au
+Recueil de la législation neuchâteloise.
 
 2)
 3)
 
 FO 1994 N° 47
-Teneur selon a du 24 mai 2006 (F= 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 9
 
 631.023
-
 BAREME
 Terrains agricoles (valeur de rendement moyenne par m2 en francs)
 
@@ -1134,7 +1131,14 @@ Région V
 Terrains plats
 
 Terrains en
-pente > 18%
+pente  18%
+
+L'Entre-deux-Lacs: Plateau de Wavre,
+Cornaux, Cressier et Le Landeron jusqu'au
+pied du vignoble. La plaine de l'Areuse. Le
+plateau de Bevaix: Boudry, Cortaillod et
+Bevaix entre le lac et la ligne CFF du pied du
+Jura.
 
 0,70
 
@@ -1157,9 +1161,20 @@ Val-de-Travers.
 
 0,45
 
+L'envers de Lignières et d'Enges (Lordel). Les
+bords du Val-de-Ruz (Côtière, Pâquier, Les
+Hauts-Geneveys). Brot-Dessous, Noiraigue et
+les bords du Val-de- Travers. Le Valanvron,
+Les Bulles et Les Dazenets (Les Planchettes).
+
 0,40
 
 0,35
+
+Vallée de la Brévine, de La Sagne et des
+Ponts, Le Cerneux-Péquignot, Les Bayards,
+Les Verrières, La Côte-aux-Fées et tout ce qui
+n'est pas compris dans les régions I à IV.
 
 0,30
 
@@ -1168,22 +1183,6 @@ Val-de-Travers.
 0,25
 
 0,20
-
-L'Entre-deux-Lacs: Plateau de Wavre,
-Cornaux, Cressier et Le Landeron jusqu'au
-pied du vignoble. La plaine de l'Areuse. Le
-plateau de Bevaix: Boudry, Cortaillod et Bevaix
-entre le lac et la ligne CFF du pied du Jura.
-
-L'envers de Lignières et d'Enges (Lordel). Les
-bords du Val-de-Ruz (Côtière, Pâquier, Les
-Hauts-Geneveys). Brot-Dessous, Noiraigue et
-les bords du Val-de- Travers. Le Valanvron,
-Les Bulles et Les Dazenets (Les Planchettes).
-Vallée de la Brévine, de La Sagne et des
-Ponts, Le Cerneux-Péquignot, Les Bayards,
-Les Verrières, La Côte-aux-Fées et tout ce qui
-n'est pas compris dans les régions I à IV.
 
 Pâturages de
 montagne
