@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131.5"
 title: "Arrêté relatif aux apprenant-e-s ayant des besoins particuliers liés à un handicap durant la scolarité post-obligatoire"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/63463/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63464/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12096"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ liés à un handicap durant la scolarité post-obligatoire
 
 Etat au
 er
-1 août 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -188,8 +188,8 @@ TITRE III
 Dispositions finales
 Application
 
-Art. 11 Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté.
+Art. 119) Le Département de l'éducation et de la famille est chargé de
+l'application du présent arrêté.
 
 Entrée en vigueur
 et publication
@@ -204,5 +204,12 @@ Le présent arrêté entre en vigueur au 1er janvier 2008.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+9)
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 3
