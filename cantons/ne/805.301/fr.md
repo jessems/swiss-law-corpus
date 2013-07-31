@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.301"
 title: "Règlement d'exécution de la loi concernant le traitement des déchets"
 lang: "fr"
-version: "2013-05-08"
-source: "https://www.lexfind.ch/tolv/55660/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55662/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10487"
 format: "pdf"
 ---
@@ -19,10 +19,11 @@ d'exécution de la loi concernant le traitement des déchets
 (RLTD)
 
 Etat au
-8 mai 2013
+er
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi concernant le traitement des déchets (LTD), du 13 octobre 1986 1);
+vu la loi concernant le traitement des déchets (LTD), du 13 octobre 19861);
 vu la loi portant modification de la loi concernant le traitement des déchets
 (LTD), du 29 septembre 2010;
 vu le préavis de la Commission cantonale de gestion des déchets;
@@ -39,9 +40,10 @@ concernant le traitement des déchets.
 
 Compétences
 
-Art. 1a2) 1Le Département de la gestion du territoire (ci-après: le département)
-veille à l'application de la loi et de ses dispositions d'exécution, sous réserve
-des compétences du Conseil d'Etat et de celles des communes.
+Art. 1a2) 1Le Département du développement territorial et de l'environnement
+(ci-après: le département) veille à l'application de la loi et de ses dispositions
+d'exécution, sous réserve des compétences du Conseil d'Etat et de celles des
+communes.
 2
 
 Le service de l'énergie et de l'environnement (ci-après: le service) est l'organe
@@ -70,7 +72,11 @@ FO 2011 N 23
 1)
 RSN 805.30
 2)
-Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
+Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat, approuvé par la
+Confédération le 18 juin 2013. La désignation du département a été adaptée en application
+de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la
+er
+chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -127,41 +133,36 @@ protection de l'environnement et être agréés par le service.
 
 Art. 65)
 
+1L'élimination peut se faire par:
+
 a) compostage
+
+3)
+4)
+
+5)
+
+2
 
 – dégradation des déchets par voie aérobie;
 
+RS 814.610
+Teneur selon A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat, approuvé par la
+Confédération le 18 juin 2013.
+Teneur selon A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat, approuvé par la
+Confédération le 18 juin 2013.
+
+805.301
 b) méthanisation
 
 – dégradation des déchets par voie anaérobie;
 
 c) incinération
 
-– brûlage
-
-3)
-4)
-5)
-
-2
-
-1L'élimination peut se faire par:
-
-dans
-
-des
-
-installations
-
-RS 814.610
-Teneur selon A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
-Teneur selon A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
-
-appropriées,
-
-805.301
+– brûlage dans des installations appropriées,
 adaptées aux exigences de la protection de
 l'environnement;
+
 d) décharges
 
 – décharges
@@ -225,11 +226,7 @@ pesées.
 
 Il peut exiger une caution de 30 francs, lors de la fourniture des identificateurs
 aux communes.
-Accès
 
-Art. 9 1Les accès aux installations de traitement des déchets doivent garantir
-la sécurité du trafic. La jonction du chemin d'accès au réseau routier cantonal
-ou communal doit être exécutée selon les règles de l'art.
 6)
 7)
 8)
@@ -241,6 +238,11 @@ Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
 3
 
 805.301
+Accès
+
+Art. 9 1Les accès aux installations de traitement des déchets doivent garantir
+la sécurité du trafic. La jonction du chemin d'accès au réseau routier cantonal
+ou communal doit être exécutée selon les règles de l'art.
 2
 
 Les frais et l'entretien de ces aménagements incombent aux propriétaires des
@@ -304,11 +306,11 @@ Fr.
 17 litres ....................................................................................................... 1.00
 35 litres ....................................................................................................... 2.00
 60 litres ....................................................................................................... 3.40
-110 litres ..................................................................................................... 6.30
 
 4
 
 805.301
+110 litres ..................................................................................................... 6.30
 2
 
 Les communes déterminent les volumes des sacs officiels admis sur leur
@@ -380,12 +382,7 @@ facturée et perçue par les communes.
 
 Elle est prélevée chaque année conformément à la situation des personnes
 physiques et des entreprises arrêtée au 31 décembre de l'année précédente.
-Perception de la
-taxe à la quantité
 
-Art. 19 1La taxe au sac est facturée et perçue par l'entreprise spécialisée
-conventionnellement chargée par le Conseil d'Etat de produire et distribuer les
-sacs poubelles.
 9)
 
 Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
@@ -397,6 +394,12 @@ Introduit par A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
 5
 
 805.301
+Perception de la
+taxe à la quantité
+
+Art. 19 1La taxe au sac est facturée et perçue par l'entreprise spécialisée
+conventionnellement chargée par le Conseil d'Etat de produire et distribuer les
+sacs poubelles.
 2
 
 La taxe au poids est facturée et perçue par les communes ou sous leur
@@ -465,11 +468,6 @@ et de leur dépôt aux lieux de collectes prévus à cet effet sur leur territoi
 
 Elles procèdent à des contrôles réguliers.
 
-3
-
-Elles sont compétentes pour sanctionner les contrevenants selon l'arrêté
-concernant les infractions pouvant être sanctionnées selon un tarif.
-
 12)
 13)
 
@@ -479,13 +477,14 @@ Teneur selon A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
 Teneur selon A du 8 mai 2013 (FO 2013 N° 20) avec effet immédiat
 
 805.301
+3
+
+Elles sont compétentes pour sanctionner les contrevenants selon l'arrêté
+concernant les infractions pouvant être sanctionnées selon un tarif.
 4
 
 Elles dénoncent au Ministère public toutes les autres infractions à la loi et à
 son règlement.
-
-CHAPITRE 7A14)
-Prestataire de collecte des déchets soumis à la taxe
 Déchets de
 manifestations
 
@@ -502,6 +501,8 @@ ses obligations légales ou contractuelles dans un délai convenable.
 
 A l'expiration du délai, le département intervient aux frais de la commune.
 
+CHAPITRE 7A14)
+Prestataire de collecte des déchets soumis à la taxe
 Équipements de
 pesage et de
 transferts de
