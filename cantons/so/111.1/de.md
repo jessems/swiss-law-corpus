@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "111.1"
 title: "Verfassung des Kantons Solothurn"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/76275/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/76282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15261"
 format: "pdf"
 ---
 
 111.1
 Verfassung des Kantons Solothurn (KV)
-Vom 8. Juni 1986 (Stand 1. August 2012)
+Vom 8. Juni 1986 (Stand 1. August 2013)
 
 Das Volk des Kantons Solothurn,
 im Bewusstsein seiner Verantwortung vor Gott für Mensch, Gemeinschaft
@@ -303,7 +303,7 @@ Formvorschriften widerspricht, offensichtlich rechtswidrig oder undurchführbar 
 Art. 32 Behandlung
 1
 Eine Initiative in Form der ausgearbeiteten Vorlage wird dem Volk unverändert zur Abstimmung vorgelegt. Der Kantonsrat stellt dem Volk Antrag
-auf Annahme oder Ablehnung des Begehrens. Er kann der Initia-tive einen
+auf Annahme oder Ablehnung des Begehrens. Er kann der Initiative einen
 Gegenvorschlag gegenüberstellen. Die Volksabstimmung findet spätestens
 zwei Jahre nach der Einreichung statt.
 2
@@ -317,7 +317,9 @@ Artikel 33a.*
 111.1
 Art. 33 Mehrfachabstimmungen
 1
-Bei Mehrfachabstimmungen sollen die Stimmberechtigten sowohl der Initiative als auch dem Gegenvorschlag zustimmen oder beide ablehnen können.
+Bei Mehrfachabstimmungen sollen die Stimmberechtigten sowohl der
+Initiative als auch dem Gegenvorschlag zustimmen oder beide ablehnen
+können.
 2
 Stimmt das Volk beiden Vorlagen zu, ist jene angenommen, für welche in
 der gleichzeitig stattfindenden Eventualabstimmung mehr Stimmen abgegeben werden.
@@ -612,6 +614,9 @@ Niemand darf gleichzeitig Mitglied des Kantonsrates und des Regierungsrates oder
 3
 Dem Kantonsrat dürfen Beamte und Angestellte der kantonalen Verwaltung, der Gerichte und der kantonalen Anstalten mit Verwaltungsaufgaben sowie die leitenden Funktionäre der übrigen kantonalen Anstalten
 nicht angehören.
+4
+Dem Kantonsrat ausserdem nicht angehören dürfen die nebenamtlichen
+Mitglieder und Ersatzmitglieder kantonaler Gerichte, die der direkten Aufsicht des Kantonsrates unterstehen.*
 Art. 59 Wählbarkeit
 1
 Alle im Kanton Stimmberechtigten sind wählbar in den Kantonsrat, in
@@ -1084,7 +1089,8 @@ für beide Geschlechter gleich.
 Der Schulbesuch ist innerhalb der gesetzlich festgelegten Dauer obligatorisch.
 Art. 105 Öffentliche Schulen
 1
-Die Einwohnergemeinden errichten und führen die Volksschulen; der Kindergarten ist Teil der Volksschule. Der Kanton beteiligt sich an den Kosten.*
+Die Einwohnergemeinden errichten und führen die Volksschulen; der Kindergarten ist Teil der Volksschule. Der Kanton beteiligt sich an den
+Kosten.*
 2
 Der Kanton errichtet und führt die übrigen öffentlichen Schulen.
 3
@@ -1199,7 +1205,9 @@ Die Belange des Umweltschutzes, der Raumordnung und der Landwirtschaft sowie der
 4
 Der Kanton richtet seine eigenen volkswirtschaftlich bedeutsamen Tätigkeiten auf die Ziele der kantonalen Wirtschafts- und Sozialpolitik aus.
 5
-Der Kanton trifft Massnahmen, um die Regelungsdichte und die administrative Belastung für Unternehmen, insbesondere für die kleinen und mittleren Unternehmen (KMU), so gering wie möglich zu halten.*
+Der Kanton trifft Massnahmen, um die Regelungsdichte und die
+administrative Belastung für Unternehmen, insbesondere für die kleinen
+und mittleren Unternehmen (KMU), so gering wie möglich zu halten.*
 Art. 122 Landwirtschaft
 1
 Der Kanton trifft Massnahmen für eine naturnahe und leistungsfähige
@@ -1483,7 +1491,7 @@ Gewährleistung der Bundesversammlung der Änderungen vom:
 30. November 2008 am 4. März 2013 (SR), 11. März 2013 (NR);
 26. September 2010 am 12. September 2011 (SR), 29. September 2011 (NR);
 11. März 2012 am 4. März 2013 (SR), 11. März 2013 (NR);
-23. September 2012 am ...
+23. September 2012 am 16. September 2013 (SR), 23. September 2013 (NR).
 
 28
 
@@ -1831,12 +1839,14 @@ Art. 74
 26.09.2010
 26.09.2010
 11.03.2012
+23.09.2012
 
 01.01.2011
 01.01.2011
 01.08.2012
 01.08.2012
 11.03.2012
+01.08.2013
 
 Art. 74 Abs. 1,
 b)
@@ -1879,6 +1889,7 @@ Art. 90 Abs. 3
 Art. 105 Abs. 1
 Art. 111
 Art. 121 Abs. 5
+Art. 58 Abs. 4
 
 30
 
@@ -1964,10 +1975,12 @@ geändert
 geändert
 aufgehoben
 eingefügt
+eingefügt
 
 GS 105, 196
 GS 105, 196
 GS 2012, 15
+GS 2012, 67
 
 -
 
@@ -2013,6 +2026,7 @@ Art. 43 Abs. 3
 Art. 44 Abs. 1
 Art. 52 Abs. 1,
 b)
+Art. 58 Abs. 4
 Art. 62
 Art. 66 Abs. 1
 Art. 67 Abs. 2
@@ -2167,27 +2181,28 @@ aufgehoben
 
 -
 
+23.09.2012
 04.03.2001
 03.03.2002
 03.03.2003
 16.05.2004
 
+01.08.2013
 01.08.2001
 01.05.2004
 04.03.2003
 01.08.2005
 
+GS 2012, 67
 -
 
 Art. 70 Abs. 1
 Art. 70bis
 Art. 71 Abs. 3
 Art. 73
-Art. 74
 
 16.05.2004
 28.11.2004
-16.05.2004
 16.05.2004
 16.05.2004
 
@@ -2195,8 +2210,8 @@ Art. 74
 01.08.2005
 01.08.2005
 01.08.2005
-01.08.2005
 
+eingefügt
 totalrevidiert
 geändert
 geändert
@@ -2206,8 +2221,6 @@ geändert
 eingefügt
 eingefügt
 totalrevidiert
-Sachüberschrift
-geändert
 
 -
 
@@ -2215,6 +2228,14 @@ geändert
 
 111.1
 Element
+Art. 74
+
+Beschluss
+16.05.2004
+
+Inkrafttreten
+01.08.2005
+
 Art. 74 Abs. 1,
 b)
 Art. 74 Abs. 1,
@@ -2265,18 +2286,14 @@ Art. 133 Abs. 1
 Art. 133 Abs. 2
 Art. 149
 
-32
-
-Beschluss
 16.05.2004
 
-Inkrafttreten
 01.08.2005
 
 Änderung
-geändert
-
 GS Fundstelle
+Sachüberschrift geändert
+geändert
 -
 
 16.05.2004
@@ -2457,3 +2474,5 @@ GS 105, 196
 GS 105, 196
 GS 2012, 15
 -
+
+32
