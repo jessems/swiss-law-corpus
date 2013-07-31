@@ -3,319 +3,445 @@ jurisdiction: "GR"
 number: "546.270"
 title: "Ausführungsbestimmungen zum kantonalen Unterstützungsgesetz"
 lang: "rm"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/44448/rm"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/44457/rm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8252"
 format: "pdf"
 ---
 
 546.270
 
-Disposiziuns executivas tar la lescha chantunala da
-sustegn
-sa basond sin l'art. 45 al. 1 da la constituziun chantunala 1) e sin l'art. 18 da
-la lescha chantunala da sustegn 2)
+Disposiziuns executivas tar la lescha chantunala da sustegn
+dals 08-11-2005 (versiun dals 01-08-2013)
+
+sa basond sin l'art. 45 al. 1 da la constituziun chantunala1) e sin l'art. 18 da la lescha
+chantunala da sustegn2)
 relaschadas da la regenza ils 8 da november 2005
 Art. 1
-Per calcular il sustegn da la vischnanca cumpetenta en il senn da l'artitgel Princip
-2 da la lescha èn decisivas las directivas da la conferenza svizra da l'agid
-social per la concepziun e per la calculaziun da l'agid social che dateschan
-da l'avrigl 2005 inclusiv il chapitel "agids pratics" cun concretisaziuns e
-restricziuns qua sutvart.
+Princip
+1
+Per calcular il sustegn da la vischnanca cumpetenta en il senn da l'artitgel 2 da la
+lescha èn decisivas las directivas da la conferenza svizra da l'agid social per la
+concepziun e per la calculaziun da l'agid social che dateschan da l'avrigl 2005
+inclusiv il chapitel "agids pratics" cun concretisaziuns e restricziuns qua sutvart.
 Art. 2
-Per calcular ils bains necessaris per viver ch'èn decisivs per determinar il Bains necessaris per
-viver relevants per
-sustegn ston vegnir integrads ils suandants custs:
-il sustegn
-a) basegn fundamental;
-b) custs d'abitaziun;
-c) custs per il provediment medicinal da basa;
-d) eventualas expensas spezialas chaschunadas d'ina malsogna u d'in
+Bains necessaris per viver relevants per il sustegn
+1
+Per calcular ils bains necessaris per viver ch'èn decisivs per determinar il sustegn
+ston vegnir integrads ils suandants custs:
+a)
+basegn fundamental;
+b)
+custs d'abitaziun;
+c)
+custs per il provediment medicinal da basa;
+d)
+eventualas expensas spezialas chaschunadas d'ina malsogna u d'in
 impediment;
-e) custs per l'assistenza d'uffants ordaifer la famiglia;
-f) pretsch dals custs da salari;
-g) custs per frequentar scolas, curs, scolaziuns, perfecziunaments e
-furmaziuns supplementaras renconuschids da la vischnanca
-cumpetenta plus ils custs per l'alloschi e per la dunsena en cas ch'ina
-dimora ordaifer è necessaria;
-h) custs per participar a mesiras d'integraziun.
-Art. 3 3)
-Basegn
+e)
+custs per l'assistenza d'uffants ordaifer la famiglia;
+f)
+pretsch dals custs da salari;
+g)
+custs per frequentar scolas, curs, scolaziuns, perfecziunaments e furmaziuns
+supplementaras renconuschids da la vischnanca cumpetenta plus ils custs per
+l'alloschi e per la dunsena en cas ch'ina dimora ordaifer è necessaria;
+h)
+custs per participar a mesiras d'integraziun.
+Art. 3 *
+Basegn fundamental
+1
 Il basegn fundamental per l'existenza importa en cas da:
-fundamental
-grondezza da la chasada
-pauschala per mais
-1 persuna
-fr.
-986.–
-2 persunas
-fr.
-1 509.–
-3 persunas
-fr.
-1 834.–
-1) DG 110.100
-2) DG 546.250
-3) versiun tenor CR dals 6 da november 2012; entrà en vigur il 1. da schaner 2013
+1)
+2)
 
-1-1-2013
+DG 110.100
+DG 546.250
+
+* tabellas da las modificaziuns a la fin dal relasch
 
 1
 
 546.270
+Grondezza da la chasada
 
-Disposiziuns executivas tar la lescha chantunala da sustegn
+pauschala per mais
+
+1 persuna
+
+fr. 986.–
+
+2 persunas
+
+fr. 1509.–
+
+3 persunas
+
+fr. 1834.–
+
 4 persunas
+
+fr. 2110.–
+
 per mintga ulteriura persuna
 
-Import d'entrada
-liber da taglia
-
-Import da
-facultad liber da
-taglia
-
-Supplement
-d'integraziun
-
-fr.
-fr.
-
-2 110.–
-276.–
+fr. 276.–
 
 Art. 4
-1 1)
-Sch'i vegn cumenzada u pratitgada in'activitad da gudogn u sche la
-dimensiun da l'activitad da gudogn vegn engrondida durant il sustegn, na
-sto l'entrada obtegnida or da l'activitad da gudogn betg vegnir quintada, e
-quai sco suonda:
+Import d'entrada liber da taglia
+1
+Sch'i vegn cumenzada u pratitgada in'activitad da gudogn u sche la dimensiun da
+l'activitad da gudogn vegn engrondida durant il sustegn, na sto l'entrada obtegnida or
+da l'activitad da gudogn betg vegnir quintada, e quai sco suonda: *
+Prestaziun da lavur
+
+import che na vegn betg quintà
+
 10% – 19%
-prestaziun da lavur
-fr.
-100.–
+
+fr. 100.–
+
 20% – 39%
-prestaziun da lavur
-fr.
-200.–
+
+fr. 200.–
+
 40% – 59%
-prestaziun da lavur
-fr.
-300.–
+
+fr. 300.–
+
 60% – 79%
-prestaziun da lavur
-fr.
-400.–
-80%
-e dapli prestaziun da lavur
-fr.
-500.–
+
+fr. 400.–
+
+80% e dapli
+
+fr. 500.–
+
 2
-Per calcular il basegn da sustegn da las entradas da gudogn sto l'import
-d'entrada liber da taglia vegnir deducì vinavant anc sis mais suenter che la
-persuna sustegnida po atgnamain procurar suffizientamain ord agens meds
-per sia existenza e per quella da ses confamigliars.
+
+Per calcular il basegn da sustegn da las entradas da gudogn sto l'import d'entrada
+liber da taglia vegnir deducì vinavant anc sis mais suenter che la persuna sustegnida
+po atgnamain procurar suffizientamain ord agens meds per sia existenza e per quella
+da ses confamigliars.
 Art. 5
-Ils suandants imports da facultad libers da taglia na ston betg vegnir
-imputads per determinar il basegn da sustegn ed il sustegn sco tal:
+Import da facultad liber da taglia
+1
+Ils suandants imports da facultad libers da taglia na ston betg vegnir imputads per
+determinar il basegn da sustegn ed il sustegn sco tal:
+a)
 persunas singulas
-fr.
-4 000.–
+fr. 4000.–
+b)
 conjugals
-fr.
-8 000.–
+fr. 8000.–
+c)
 uffants minorens
-fr.
-2 000.–
+fr. 2000.–
+d)
 maximalmain per famiglia
-fr.
-10 000.–
+fr. 10 000.–
 2
-Il mobigliar ed ils effects persunals na ston betg vegnir integrads en la
-calculaziun da la facultad.
-1
-
-Art. 6
-A persunas senza activitad da gudogn sto vegnir pajà in supplement
-d'integraziun sco suonda:
-a) sch'ellas sa participeschan ad in program d'occupaziun,
-d'engaschament u da scolaziun, da perfecziunament e da furmaziun
-supplementara renconuschì da la vischnanca:
-– 150 francs per mais tar ina dimensiun da tschintg mezs dis per
-emna;
-– 300 francs per mais tar ina dimensiun da tschintg dis per emna;
-b) 2)sch'ellas exequeschan cumprovadamain ina lavur d'utilitad publica
-attribuida u renconuschida da la vischnanca cumpetenta:
-– 100 francs en cas d'ina activitad da 20 fin 40 uras per mais;
-1
-
-1) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
-2) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+Il mobigliar ed ils effects persunals na ston betg vegnir integrads en la calculaziun
+da la facultad.
 
 2
-
-1-1-2013
-
-Disposiziuns executivas tar la lescha chantunala da sustegn
 
 546.270
-
-–
-–
-
+Art. 6
+Supplement d'integraziun
+1
+A persunas senza activitad da gudogn sto vegnir pajà in supplement d'integraziun
+sco suonda:
+a)
+sch'ellas sa participeschan ad in program d'occupaziun, d'engaschament u da
+scolaziun, da perfecziunament e da furmaziun supplementara renconuschì da
+la vischnanca:
+1.
+150 francs per mais tar ina dimensiun da tschintg mezs dis per emna;
+2.
+300 francs per mais tar ina dimensiun da tschintg dis per emna;
+b) * sch'ellas exequeschan cumprovadamain ina lavur d'utilitad publica attribuida u
+renconuschida da la vischnanca cumpetenta:
+1.
+100 francs en cas d'ina activitad da 20 fin 40 uras per mais;
+2.
 200 francs en cas d'ina activitad da 41 fin 70 uras per mais;
+3.
 300 francs en cas d'ina activitad da passa 70 uras per mais.
 2
-A persunas, a las qualas la vischnanca cumpetenta na po betg offrir ina
-purschida d'integraziun che correspunda a lur capacitads fisicas e
-psichicas, malgrà ch'ellas fissan cumprovadamain prontas da prestar il
-servetsch, sto vegnir pajà in supplement d'integraziun da 100 francs per
-mais.
-3 1)
-A persunas ch'educheschan sulettas sto vegnir pajada ina contribuziun
-d'integraziun da 200 francs per mais, e quai fin che l'uffant il pli giuven ha
-accumplì ses terz onn da vegliadetgna.
+A persunas, a las qualas la vischnanca cumpetenta na po betg offrir ina purschida
+d'integraziun che correspunda a lur capacitads fisicas e psichicas, malgrà ch'ellas
+fissan cumprovadamain prontas da prestar il servetsch, sto vegnir pajà in supplement
+d'integraziun da 100 francs per mais.
+3
+A persunas ch'educheschan sulettas sto vegnir pajada ina contribuziun d'integraziun
+da 200 francs per mais, e quai fin che l'uffant il pli giuven ha accumplì ses terz onn
+da vegliadetgna. *
 Art. 7
-La limita superiura per ils imports d'entrada libers da taglia e per ils Limita superiura
-ils imports
-supplements d'integraziun importa totalmain 650 francs per chasada e per per
-d'entrada libers da
-mais.
-taglia e per ils
-supplements
-d'integraziun
 
-Art. 8
-Per calcular ils bains necessaris per viver sto vegnir integrà il tschains da Tschains da
-locaziun d'usit local d'ina abitaziun favuraivla en la grondezza locaziun
-correspundenta da la chasada plus ils custs accessoris. Custs d'abitaziun
-memia auts ston vegnir surpigliads mo fin al proxim termin da desditga,
-maximalmain dentant durant sis mais.
-
-Art. 9
-Las premias d'assicuranzas supplementaras ston per regla vegnir Assicuranzas
-resguardadas mo fin al proxim termin da desditga pussaivel. En quest supplementaras
-connex sto vegnir deducida ina resalva persunala da fin 30 francs per
-mais.
-Art. 9a 2)
-A tgi ch'è proprietari, posseda u fa regularmain diever d'in vehichel a Vehichel a motor
-motor, ma n'è betg dependent da quest vehichel per motivs professiunals u
-per motivs da sanadad, vegnan ils custs da gestiun ed – en cas da
-proprietad – la valur da facultad mess a quint en il preventiv.
-Art. 10
+Limita superiura per ils imports d'entrada libers da taglia e per ils
+supplements d'integraziun
 1
-Per calcular il dretg da sustegn da giuvenils e da persunas giuvnas Giuvenils e pergiuvnas
-creschidas fin il 25avel onn da vegliadetgna èn decisivs las relaziuns sunas
-creschidas
-finanzialas dals geniturs ed ils bains necessaris per viver da la chasada
-dals geniturs. En la calculaziun dals bains necessaris per viver dals
-1) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
-2) integraziun tenor CR dals 24 da schaner 2012; entrà en vigur il 1. da favrer 2012
-
-1-1-2013
+La limita superiura per ils imports d'entrada libers da taglia e per ils supplements
+d'integraziun importa totalmain 650 francs per chasada e per mais.
+Art. 8
+Tschains da locaziun
+1
+Per calcular ils bains necessaris per viver sto vegnir integrà il tschains da locaziun
+d'usit local d'ina abitaziun favuraivla en la grondezza correspundenta da la chasada
+plus ils custs accessoris. Custs d'abitaziun memia auts ston vegnir surpigliads mo fin
+al proxim termin da desditga, maximalmain dentant durant sis mais.
+Art. 9
+Assicuranzas supplementaras
+1
+Las premias d'assicuranzas supplementaras ston per regla vegnir resguardadas mo
+fin al proxim termin da desditga pussaivel. En quest connex sto vegnir deducida ina
+resalva persunala da fin 30 francs per mais.
+Art. 9a *
+Vehichel a motor
+1
+A tgi ch'è proprietari d'in vehichel a motor, senza esser dependent da quel per
+motivs professiunals u da sanadad, vegn mess a quint la valur da facultad che
+surpassa l'import da facultad liber da taglia. *
 
 3
 
 546.270
-
-Disposiziuns executivas tar la lescha chantunala da sustegn
-geniturs na ston vegnir integrads – cun excepziun dals cas menziunads en
-l'artitgel 2 litera g e h – nagins custs d'abitaziun separads per giuvenils e
-per persunas giuvnas creschidas.
 2
-Giuvenils e persunas giuvnas creschidas han in dretg da sustegn
-independent, sch'els èn maridads u sch'igl è per els insupportabel d'abitar
-en la chasada dals geniturs. Per calcular il dretg da sustegn da giuvenils e
-da persunas giuvnas creschidas cun in dretg da sustegn independent, ston
-vegnir applitgads ils custs effectivs, maximalmain dentant las tariffas per
-ina chasada da duas persunas convertidas sin ina persuna singula.
+
+Tgi che fa regularmain diever d'in vehichel a motor, senza esser dependent da quel
+per motivs professiunals u da sanadad, sto cumprovar ch'el na dispona betg d'ina
+entrada u da facultad supplementara e ch'il sustegn na vegn betg utilisà per in auter
+intent che quel previs. Sche quai na po betg vegnir cumprovà, vegn il budget calculà
+da nov u vegnan relaschadas cundiziuns per l'utilisaziun dal vehichel a motor. *
+Art. 10
+Giuvenils e persunas giuvnas creschidas
+1
+Per calcular il dretg da sustegn da giuvenils e da persunas giuvnas creschidas fin il
+25avel onn da vegliadetgna èn decisivs las relaziuns finanzialas dals geniturs ed ils
+bains necessaris per viver da la chasada dals geniturs. En la calculaziun dals bains
+necessaris per viver dals geniturs na ston vegnir integrads – cun excepziun dals cas
+menziunads en l'artitgel 2 litera g e h – nagins custs d'abitaziun separads per
+giuvenils e per persunas giuvnas creschidas.
+2
+Giuvenils e persunas giuvnas creschidas han in dretg da sustegn independent,
+sch'els èn maridads u sch'igl è per els insupportabel d'abitar en la chasada dals
+geniturs. Per calcular il dretg da sustegn da giuvenils e da persunas giuvnas
+creschidas cun in dretg da sustegn independent, ston vegnir applitgads ils custs
+effectivs, maximalmain dentant las tariffas per ina chasada da duas persunas
+convertidas sin ina persuna singula.
 3
-La vischnanca cumpetenta po anticipar las prestaziuns dals geniturs e da
-parents cun obligaziun da mantegniment che refuseschan d'ademplir lur
-obligaziuns.
+La vischnanca cumpetenta po anticipar las prestaziuns dals geniturs e da parents
+cun obligaziun da mantegniment che refuseschan d'ademplir lur obligaziuns.
+Art. 10a *
 
-Persunas en ina
-procedura d'asil
-e persunas admessas provisoricamain
-
-Persunas cun ina
-dumonda d'asil
-refusada 4)
-
-Art. 10a 1)
-1 2)
-A persunas che sa chattan en ina procedura d'asil sco er a persunas
-admessas provisoricamain paja l'uffizi da migraziun e da dretg civil las
-prestaziuns da sustegn ch'èn necessarias. I vegn concedida maximalmain
-la pauschala d'agid social che la confederaziun paja als chantuns.
+Persunas en ina procedura d'asil e persunas ad-messas provisoricamain
+1
+A persunas che sa chattan en ina procedura d'asil sco er a persunas admessas
+provisoricamain paja l'uffizi da migraziun e da dretg civil las prestaziuns da sustegn
+ch'èn necessarias. I vegn concedida maximalmain la pauschala d'agid social che la
+confederaziun paja als chantuns. *
 2
-Persunas ch'èn admessas provisoricamain e che sa trategnan dapi passa 7
-onns en Svizra dapi lur entrada en Svizra, ston vegnir sustegnidas da la
-vischnanca cumpetenta tenor ils medems princips sco quels che la
-confederaziun applitgescha per requirentas e per requirents d'asil.
-Art. 10b 3)
-1 5)
-A persunas, da las qualas la dumonda d'asil è vegnida refusada cun
-vigur legala, paja l'uffizi da migraziun e da dretg civil mo l'agid d'urgenza
-minimal tenor l'artitgel 12 da la constituziun federala.
+Persunas ch'èn admessas provisoricamain e che sa trategnan dapi passa 7 onns en
+Svizra dapi lur entrada en Svizra, ston vegnir sustegnidas da la vischnanca
+cumpetenta tenor ils medems princips sco quels che la confederaziun applitgescha
+per requirentas e per requirents d'asil. *
+Art. 10b *
+Persunas cun ina dumonda d'asil refusada *
+1
+A persunas, da las qualas la dumonda d'asil è vegnida refusada cun vigur legala,
+paja l'uffizi da migraziun e da dretg civil mo l'agid d'urgenza minimal tenor
+l'artitgel 12 da la constituziun federala. *
 2
-L'agid d'urgenza vegn pajà en il rom da la structura d'agid d'urgenza che
-vegn messa a disposiziun dal chantun; el cumpiglia in tetg, nutriment, ed
-– en cas da basegn – provediment medicinal urgent e sustegn persunal
-elementar.
+L'agid d'urgenza vegn pajà en il rom da la structura d'agid d'urgenza che vegn
+messa a disposiziun dal chantun; el cumpiglia in tetg, nutriment, ed – en cas da
+basegn – provediment medicinal urgent e sustegn persunal elementar.
 3
 Sur quai ora n'exista nagin dretg sin prestaziuns da sustegn tenor questas
 disposiziuns executivas.
-
-1) versiun tenor CR dals 11 da december 2007; entrà en vigur il 1. da schaner 2008
-2) versiun tenor la revisiun parziala da l'ordinaziun davart l'organisaziun da la
-
-regenza e da l'administraziun, DG 170.310; entrada en vigur il 1. da november
-2012
-3) integraziun tenor CR dals 11 da december 2007; entrà en vigur il 1. da schaner
-2008
-4) integraziun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner
-2007
-5) versiun tenor CR dals 11 da december 2007; entrà en vigur il 1. da schaner 2008
-
 4
 
-1-1-2013
+546.270
+Art. 11
+Reducziun da prestaziuns da sustegn
+1
+Il basegn fundamental per l'existenza sto vegnir reducì da la vischnanca
+cumpetenta durant maximalmain dudesch mais, e quai per tschintg fin 15
+pertschient:
+a) * en cas da stentas d'integraziun insuffizientas, en spezial, sch'ina persuna n'è
+betg pronta da prestar ina lavur ch'è vegnida attribuida ad ella da la
+vischnanca e che correspunda a sias capacitads fisicas e psichicas u sch'ella
+n'è betg pronta da sa participar ad in program d'occupaziun, d'engaschament u
+ad in program da scolaziun, da perfecziunament e da furmaziun
+supplementara ch'è vegnì ordinà da la vischnanca;
+b)
+en cas da greva violaziun da las obligaziuns;
+c)
+en cas d'abus da dretg.
+Art. 12
+Obligaziun d'annunzia dals servetschs socials
+1
+Ils servetschs socials èn obligads d'annunziar directamain a la vischnanca
+cumpetenta las infurmaziuns che pudessan chaschunar ina reducziun da la
+contribuziun da sustegn da las persunas sustegnidas.
+Art. 13
+Entrada en vigur
+1
+Questas disposiziuns executivas entran en vigur il 1. da schaner 2006.
+2
+Ils cas da sustegn pendents ston vegnir liquidads tenor questas disposiziuns
+executivas a partir dal 1. da mars 2006.
 
-Disposiziuns executivas tar la lescha chantunala da sustegn
+5
 
 546.270
 
-Art. 11
-Il basegn fundamental per l'existenza sto vegnir reducì da la vischnanca Reducziun da
-da
-cumpetenta durant maximalmain dudesch mais, e quai per tschintg fin 15 prestaziuns
-sustegn
-pertschient:
-a) 1)en cas da stentas d'integraziun insuffizientas, en spezial, sch'ina
-persuna n'è betg pronta da prestar ina lavur ch'è vegnida attribuida ad
-ella da la vischnanca e che correspunda a sias capacitads fisicas e
-psichicas u sch'ella n'è betg pronta da sa participar ad in program
-d'occupaziun, d'engaschament u ad in program da scolaziun, da
-perfecziunament e da furmaziun supplementara ch'è vegnì ordinà da
-la vischnanca;
-b) en cas da greva violaziun da las obligaziuns;
-c) en cas d'abus da dretg.
-Art. 12
-Ils servetschs socials èn obligads d'annunziar directamain a la vischnanca Obligaziun
-dals
-cumpetenta las infurmaziuns che pudessan chaschunar ina reducziun da la d'annunzia
-servetschs socials
-contribuziun da sustegn da las persunas sustegnidas.
-Art. 13
-1
+Tabella da las modificaziuns - tenor conclus
+Conclus
+08-11-2005
+12-12-2006
+12-12-2006
+12-12-2006
+12-12-2006
+12-12-2006
+11-12-2007
+11-12-2007
+11-12-2007
+24-01-2012
+25-09-2012
+25-09-2012
+06-11-2012
+18-06-2013
+18-06-2013
+
+6
+
 Entrada en vigur
-Questas disposiziuns executivas entran en vigur il 1. da schaner 2006.
-2
-Ils cas da sustegn pendents ston vegnir liquidads tenor questas disposiziuns executivas a partir dal 1. da mars 2006.
+01-01-2006
+01-01-2007
+01-01-2007
+01-01-2007
+01-01-2007
+01-01-2007
+01-01-2008
+01-01-2008
+01-01-2008
+01-02-2012
+01-11-2012
+01-11-2012
+01-01-2013
+01-08-2013
+01-08-2013
 
-1) versiun tenor CR dals 12 da december 2006; entrà en vigur il 1. da schaner 2007
+Element
+relasch
+Art. 4 al. 1
+Art. 6 al. 1, b)
+Art. 6 al. 3
+Art. 10b
+Art. 11 al. 1, a)
+Art. 10a
+Art. 10a al. 2
+Art. 10b
+Art. 9a
+Art. 10a al. 1
+Art. 10b al. 1
+Art. 3
+Art. 9a al. 1
+Art. 9a al. 2
 
-1-1-2013
+Modificaziun
+emprima versiun
+midada
+midada
+midada
+integraziun
+midada
+revisiun totala
+integraziun
+midada dal titel
+integraziun
+midada
+midada
+revisiun totala
+midada
+integraziun
 
-5
+Publicaziun en la CUL
+-
+
+546.270
+
+Tabella da las modificaziuns - tenor element
+Element
+relasch
+Art. 3
+Art. 4 al. 1
+Art. 6 al. 1, b)
+Art. 6 al. 3
+Art. 9a
+Art. 9a al. 1
+Art. 9a al. 2
+Art. 10a
+Art. 10a al. 1
+Art. 10a al. 2
+Art. 10b
+Art. 10b
+Art. 10b al. 1
+Art. 11 al. 1, a)
+
+Conclus
+08-11-2005
+06-11-2012
+12-12-2006
+12-12-2006
+12-12-2006
+24-01-2012
+18-06-2013
+18-06-2013
+11-12-2007
+25-09-2012
+11-12-2007
+12-12-2006
+11-12-2007
+25-09-2012
+12-12-2006
+
+Entrada en vigur
+01-01-2006
+01-01-2013
+01-01-2007
+01-01-2007
+01-01-2007
+01-02-2012
+01-08-2013
+01-08-2013
+01-01-2008
+01-11-2012
+01-01-2008
+01-01-2007
+01-01-2008
+01-11-2012
+01-01-2007
+
+Modificaziun
+emprima versiun
+revisiun totala
+midada
+midada
+midada
+integraziun
+midada
+integraziun
+revisiun totala
+midada
+integraziun
+integraziun
+midada dal titel
+midada
+midada
+
+Publicaziun en la CUL
+-
+
+7
