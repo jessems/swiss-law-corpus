@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.100"
 title: "Arrêté désignant l'unité administrative chargée de l'exécution et les organes chargés d'assurer le respect de la protection des données dans le cadre du recensement fédéral de la population"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53918/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53920/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10139"
 format: "pdf"
 ---
@@ -15,13 +15,14 @@ novembre
 2000
 
 Arrêté
-désignant l'unité administrative chargée de l'exécution
-et les organes chargés d'assurer le respect de la
-protection des données dans le cadre
-du recensement fédéral de la population
+désignant l'unité administrative chargée de l'exécution et
+les organes chargés d'assurer le respect de la protection
+des données dans le cadre du recensement fédéral de la
+population
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le recensement fédéral de la population, du 26 juin 19981);
@@ -50,13 +51,10 @@ Le groupe de surveillance, composé de représentants des préposés à la
 protection des données des cantons et de la Confédération, est chargé de
 veiller au respect de la protection des données du canton de Neuchâtel gérées
 par le centre de services désigné par l'Office fédéral de la statistique.
-Art. 35) 1Le Département de l'économie est chargé de veiller à l'exécution du
-présent arrêté qui entre immédiatement en vigueur.
-2
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-FO 2000. No 90
+o
+
+FO 2000. N 90
 1)
 RS 431.11
 2)
@@ -65,7 +63,22 @@ RS 431.112
 RSN 442.10
 4)
 RSN 150.30
-5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
+
+442.100
+Art. 35) 1Le Département de l'économie et de l'action sociale est chargé de
+veiller à l'exécution du présent arrêté qui entre immédiatement en vigueur.
+2
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+5)
+
+2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
