@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.550"
 title: "Règlement d'application de la loi fédérale sur les centres de consultation en matière de grossesse"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54331/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54333/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10212"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de la loi fédérale sur les centres de consultation
 en matière de grossesse
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur les centres de consultation en matière de grossesse, du 9
@@ -37,7 +38,7 @@ centres de consultation en matière de grossesse, du 9 octobre 1981 (ci-après:
 – le centre d'information et de planning familial, La Chaux-de-Fonds.
 Art. 2 Le libre choix des personnes consultantes restant réservé, les centres
 déploient leur activité selon la répartition géographique suivante:
-Centre de Neuchâtel: ...............................
+Centre de Neuchâtel: ..............................
 
 district de Neuchâtel
 district de Boudry
@@ -86,7 +87,7 @@ interne et de la composition du personnel;
 – le budget pour l'exercice à venir.
 Art. 9 Le présent règlement entre en vigueur avec effet rétroactif au 1er
 janvier 1986.
-Art. 107) Le Département de la santé et des affaires sociales est chargé de
+Art. 107) Le Département des finances et de la santé est chargé de
 l'exécution du présent règlement qui sera publié dans la Feuille officielle et
 inséré au Recueil de la législation neuchâteloise.
 
@@ -100,4 +101,7 @@ inséré au Recueil de la législation neuchâteloise.
 RSN 802.10
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
