@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "810.1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/88218/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/88222/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17866"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 810.1
 
 Gesetz über das Gesundheitswesen (Gesundheitsgesetz)
-vom 5. Juni 1985 (Stand 1. Januar 2013)
+vom 5. Juni 1985 (Stand 1. August 2013)
 
 1. Öffentliche Gesundheitspflege
 § 1
@@ -127,7 +127,8 @@ Weitere Aufgaben
 § 13
 Zuständigkeit
 1 Der Vollzug ist Sache des Gemeinderates.
-2 Durch das Organisationsreglement können bestimmte Befugnisse auf andere Gemeindeorgane übertragen werden.
+2 Durch das Organisationsreglement können bestimmte Befugnisse auf andere
+Gemeindeorgane übertragen werden.
 
 3
 
@@ -141,12 +142,12 @@ Gesundheitsgesetz (GG)
 Begriffe
 1 Einen Beruf des Gesundheitswesens übt aus, wer in der Gesundheitsvorsorge, der
 Gesundheitsfürsorge oder der Gesundheitsnachsorge tätig ist.
-2 Selbständig übt den Beruf aus, wer die Verantwortung für die Führung einer Praxis, einer Apotheke, eines Labors oder einer ähnlichen Einrichtung trägt.
+2 Selbständig übt den Beruf aus, wer die Verantwortung für die Führung einer Praxis,
+einer Apotheke, eines Labors oder einer ähnlichen Einrichtung trägt.
 3 Unselbständig übt den Beruf aus, wer unter Aufsicht und Verantwortung einer Person gemäss Absatz 2 arbeitet.
 § 15
 Bewilligungspflicht
-1 Ärzte, Zahnärzte, Chiropraktoren, Apotheker und Tierärzte bedürfen für die
-selbständige und unselbständige Berufsausübung einer Bewilligung. *
+1 Ärzte, Zahnärzte, Chiropraktoren, Apotheker und Tierärzte bedürfen für die selbständige und unselbständige Berufsausübung einer Bewilligung. *
 2 Angehörige anderer Berufe des Gesundheitswesens wie Augenoptiker, Dentalhygieniker, Drogisten, Ergotherapeuten, Hebammen, Leiter eines medizinischen Labors, Klinische Logopäden, Medizinische Masseure, Naturheilpraktiker, Pflegefachpersonen, Physiotherapeuten, Podologen, Psychotherapeuten oder Zahntechniker bedürfen für die selbständige Ausübung ihres Berufes einer Bewilligung. *
 § 16 *
 Voraussetzungen zur Berufsausübung
@@ -181,7 +182,7 @@ wenn ein schwerer Verstoss gegen das Gesundheitsrecht vorliegt;
 bei unlauterer Praxisführung.
 § 18
 Berufsgeheimnis
-1 Wer im Gesundheitswesen tätig ist, hat über Tatsachen Verschwiegenheit zu wah ren, die ihm auf Grund seines Berufes anvertraut oder von ihm wahrgenommen worden sind.
+1 Wer im Gesundheitswesen tätig ist, hat über Tatsachen Verschwiegenheit zu wahren, die ihm auf Grund seines Berufes anvertraut oder von ihm wahrgenommen worden sind.
 2 Vom Berufsgeheimnis kann der Patient, zur Wahrung schutzwürdiger Interessen
 auch der Vorsteher des Departementes befreien.
 3 Personen, die der Geheimhaltungspflicht unterstehen, sind zur Durchsetzung von
@@ -213,8 +214,7 @@ Apotheker und Tierärzte
 § 21 *
 Bewilligungsvoraussetzungen
 1 Die Bewilligung zur selbständigen oder unselbständigen Berufsausübung als Arzt,
-Zahnarzt, Chiropraktor, Apotheker oder Tierarzt setzt das entsprechende eidgenössische oder eidgenössisch anerkannte Diplom voraus. Die Bewilligung zur
-selbständigen Berufsausübung richtet sich zudem nach Bundesrecht.
+Zahnarzt, Chiropraktor, Apotheker oder Tierarzt setzt das entsprechende eidgenössische oder eidgenössisch anerkannte Diplom voraus. Die Bewilligung zur selbständigen Berufsausübung richtet sich zudem nach Bundesrecht.
 § 22 *
 Inhaber von übrigen Diplomen und Ausweisen sowie Studierende
 1 Lässt sich die ausreichende medizinische Versorgung nicht anders gewährleisten,
@@ -272,7 +272,7 @@ Bewilligungspflicht
 1 Die Herstellung von und der Handel mit Heilmitteln sind bewilligungspflichtig.
 2 Die Bewilligung wird erteilt, sofern fachgerechte Herstellung, Lagerung oder Abgabe gewährleistet sind. Sie kann befristet oder mit Auflagen oder Bedingungen verbunden werden.
 3 Der Regierungsrat kann Ausnahmen von der Bewilligungspflicht festlegen. Er
-kann den Verkehr mit bestimmten Heilmitteln oder einzelne Vertriebsarten aus ge sundheitspolizeilichen Gründen einschränken oder verbieten.
+kann den Verkehr mit bestimmten Heilmitteln oder einzelne Vertriebsarten aus gesundheitspolizeilichen Gründen einschränken oder verbieten.
 
 7
 
@@ -308,7 +308,7 @@ Krankenanstalten und vermietet diese nach marktgerechten Bedingungen an die
 Betriebsgesellschaft oder das entsprechende Spital.
 5 Die Rechtsbeziehungen zwischen der Betriebsgesellschaft und Dritten sowie die
 Haftung der Betriebsgesellschaft, ihrer Organe und ihres Personals richten sich nach
-dem Privatrecht. Die Dienstverhältnisse werden auf Grundlage des Arbeitsvertragsrechtes (Kollektivverträge) geregelt.
+dem Privatrecht. Die Dienstverhältnisse werden auf Grundlage des Arbeitsvertrags rechtes (Kollektivverträge) geregelt.
 § 29 *
 Organisation
 1 Der Regierungsrat regelt Organisation und Betrieb von Einrichtungen des Gesundheitswesens, soweit der Kanton sie selbst betreibt.
@@ -345,7 +345,7 @@ Entzug der Bewilligung
 
 4.3. Patientenrechte *
 § 33a * Information, Zustimmung
-1 Der Patient ist in geeigneter und verständlicher Weise über die Diagnose, die geplanten Untersuchungen und Behandlungen mit Vor- und Nachteilen, die damit verbundenen Risiken und Folgen sowie über mögliche Alternativen zu informieren. Der
+1 Der Patient ist in geeigneter und verständlicher Weise über die Diagnose, die ge planten Untersuchungen und Behandlungen mit Vor- und Nachteilen, die damit verbundenen Risiken und Folgen sowie über mögliche Alternativen zu informieren. Der
 Patient ist über den Therapie- und Betreuungsplan in Kenntnis zu setzen.
 2 Medizinische und pflegerische Massnahmen bedürfen der Zustimmung des Patienten.
 § 33b * Vermutete Zustimmung
@@ -435,7 +435,8 @@ eingeschränkt oder eingestellt werden.
 § 34
 Obduktion
 1 Eine Obduktion darf vorgenommen werden, wenn die verstorbene Person dazu eingewilligt hat. *
-2 Liegt keine entsprechende Erklärung vor, darf eine Obduktion nur mit Einwilligung der Bezugspersonen erfolgen. War die verstorbene Person unmündig oder entmündigt, ist die Einwilligung der gesetzlichen Vertretung erforderlich. *
+2 Liegt keine entsprechende Erklärung vor, darf eine Obduktion nur mit Einwilligung
+der Bezugspersonen erfolgen. War die verstorbene Person unmündig oder entmündigt, ist die Einwilligung der gesetzlichen Vertretung erforderlich. *
 3 Vorbehalten bleibt die Anordnung einer Obduktion durch die Strafverfolgungsbehörden oder durch das zuständige Departement beim Verdacht auf eine Krankheit,
 die eine Gefahr für die öffentliche Gesundheit darstellt. *
 
@@ -459,14 +460,18 @@ Zuständigkeit
 1 Die Gemeinden sorgen für die Organisation des Friedhof- und Bestattungswesens.
 § 37
 Ort
-1 Der Verstorbene wird auf einem Friedhof seiner Wohnsitzgemeinde bestattet.
-2 Auf Wunsch des Verstorbenen oder seiner nächsten Angehörigen kann die Bestattung auch in einer anderen Gemeinde erfolgen.
+1 Der Verstorbene wird auf einem Friedhof bestattet. Die Gemeinden können unter
+Wahrung der öffentlich-rechtlichen Vorschriften Areale für alternative Bestattungsformen ausscheiden, für deren Kosten sie nicht aufzukommen haben. *
+2 Anspruch auf Bestattung besteht in jener Gemeinde, in welcher der Verstorbene
+zum Zeitpunkt des Todes seinen Wohnsitz hatte. Auf Wunsch des Verstorbenen oder
+seiner nächsten Angehörigen kann die Bestattung auch in einer anderen Gemeinde
+erfolgen. *
 3 Hatte der Verstorbene keinen festen Wohnsitz oder kommt niemand für die Kosten
 des Rücktransportes in seine Wohnsitzgemeinde auf, wird er in jener Gemeinde bestattet, in welcher der Tod eingetreten oder der Leichnam gefunden worden ist.
 § 38
 Art
-1 Feuerbestattung erfolgt, sofern der Wille des Verstorbenen nicht entgegensteht
-oder nicht die nächsten Angehörigen Erdbestattung verlangen.
+1 Feuerbestattung erfolgt, sofern der Wille des Verstorbenen nicht entgegensteht oder
+nicht die nächsten Angehörigen Erdbestattung verlangen.
 § 39
 Kosten
 1 In der Wohnsitzgemeinde sind beide Arten der Bestattung unentgeltlich.
@@ -486,8 +491,8 @@ Gesundheitsgesetz (GG)
 7. Staatsbeiträge
 § 40
 Bau- und Betriebsbeiträge
-1 Der Regierungsrat kann mit Trägern inner- oder ausserkantonaler stationärer Einrichtungen, namentlich mit Krankenanstalten oder medizinischen Instituten, Verträge abschliessen über Beiträge an medizinische Leistungen, die in den kantonalen
-Anstalten nicht oder nicht voll erbracht werden können. Der Grosse Rat beschliesst
+1 Der Regierungsrat kann mit Trägern inner- oder ausserkantonaler stationärer Einrichtungen, namentlich mit Krankenanstalten oder medizinischen Instituten, Verträge
+abschliessen über Beiträge an medizinische Leistungen, die in den kantonalen Anstalten nicht oder nicht voll erbracht werden können. Der Grosse Rat beschliesst
 über die Beiträge im Voranschlag. *
 2 … *
 3 … *
@@ -507,7 +512,7 @@ Mitteilungspflicht
 1 Die Entscheide von Strafbehörden, die zu diesem Gesetz oder zur Gesundheitsgesetzgebung des Bundes ergehen, sind dem Departement zuzustellen.
 § 44
 Einziehung
-1 Verstossen Heilmittel, die zur Abgabe an Dritte bestimmt sind, oder Werbeunterlagen für Heilmittel gegen eidgenössische oder kantonale Vorschriften, können sie
+1 Verstossen Heilmittel, die zur Abgabe an Dritte bestimmt sind, oder Werbeunterla gen für Heilmittel gegen eidgenössische oder kantonale Vorschriften, können sie
 durch das Departement entschädigungslos eingezogen werden.
 2 Das Departement ist befugt, die erforderlichen Kontrollen durchzuführen.
 § 45
@@ -522,12 +527,12 @@ Rechtsmittel
 Gesundheitsgesetz (GG)
 
 Gegen Freiheitsbeschränkungen im Sinn der §§ 33c, 33d und 33e dieses Gesetzes
-kann die betroffene oder eine ihr nahestehende Person innert 10 Tagen seit der An ordnung der Massnahme bei der für ihren Wohnsitz zuständigen Kindes- und Erwachsenenschutzbehörde Beschwerde erheben. *
+kann die betroffene oder eine ihr nahestehende Person innert 10 Tagen seit der Anordnung der Massnahme bei der für ihren Wohnsitz zuständigen Kindes- und Erwachsenenschutzbehörde Beschwerde erheben. *
 2
 
 § 46 *
 Übergangsregelung Ersatzabgabe
-1 Die Bemessung der Ersatzabgabe für die Jahre 2009 bis 2011 richtet sich nach Ziffer 6 des Reglements der Ärztegesellschaft des Kantons Thurgau für den ärztlichen
+1 Die Bemessung der Ersatzabgabe für die Jahre 2009 bis 2011 richtet sich nach Zif fer 6 des Reglements der Ärztegesellschaft des Kantons Thurgau für den ärztlichen
 Notfalldienst vom 22. Mai 2008.
 2 Die für diese Jahre erhobenen Ersatzabgaben gelten unverändert und können nicht
 zurückgefordert werden.
@@ -552,6 +557,17 @@ Gesundheitsgesetz (GG)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+
+Beschluss
+05.06.1985
+
+Inkrafttreten
+01.07.1987
+
+Änderung
+Erstfassung
+
 § 1 Abs. 1
 § 4 Abs. 2
 § 4a
@@ -593,10 +609,7 @@ Titel 4.3.
 § 33i Abs. 2
 § 33k
 § 33l
-Titel 5.
-§ 34 Abs. 1
 
-Beschluss
 10.09.2003
 10.02.1999
 27.09.2004
@@ -638,10 +651,7 @@ Beschluss
 25.03.2009
 21.10.2009
 21.10.2009
-21.10.2009
-21.10.2009
 
-Inkrafttreten
 01.01.2004
 01.01.2000
 01.09.2005
@@ -683,10 +693,7 @@ Inkrafttreten
 01.04.2011
 01.06.2010
 01.06.2010
-01.06.2010
-01.06.2010
 
-Änderung
 geändert
 geändert
 eingefügt
@@ -728,10 +735,10 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
-geändert
 
 Amtsblatt
+ABl. 24/1985
+ABl. 24/1987
 36/2003
 39/1999
 39/2004
@@ -773,17 +780,19 @@ Amtsblatt
 14/2009
 44/2009
 44/2009
-44/2009
-44/2009
 
 15
 
 810.1
 Element
+Titel 5.
+§ 34 Abs. 1
 § 34 Abs. 2
 § 34 Abs. 3
 § 35
 § 35 Abs. 2
+§ 37 Abs. 1
+§ 37 Abs. 2
 § 40 Abs. 1
 § 40 Abs. 2
 § 40 Abs. 3
@@ -804,7 +813,11 @@ Beschluss
 21.10.2009
 21.10.2009
 21.10.2009
+21.10.2009
+21.10.2009
 29.02.2012
+27.03.2013
+27.03.2013
 21.10.2009
 21.10.2009
 21.10.2009
@@ -821,7 +834,11 @@ Inkrafttreten
 01.06.2010
 01.06.2010
 01.06.2010
+01.06.2010
+01.06.2010
 01.01.2013
+01.08.2013
+01.08.2013
 01.06.2010
 01.06.2010
 01.06.2010
@@ -835,8 +852,12 @@ Inkrafttreten
 01.01.2013
 
 Änderung
+geändert
+geändert
 eingefügt
 eingefügt
+geändert
+geändert
 geändert
 geändert
 geändert
@@ -855,7 +876,11 @@ Amtsblatt
 44/2009
 44/2009
 44/2009
+44/2009
+44/2009
 10/2012
+14/2013
+14/2013
 44/2009
 44/2009
 44/2009
