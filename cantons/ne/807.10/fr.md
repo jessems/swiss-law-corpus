@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "807.10"
 title: "Règlement concernant l'application de la loi fédérale sur la lutte contre les maladies transmissibles de l'homme"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/55990/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226211/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10544"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant l'application de la loi fédérale sur la lutte
 contre les maladies transmissibles de l'homme
 
 Etat au
-24 mai 2006
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la lutte contre les maladies transmissibles de l'homme, du
@@ -33,7 +33,7 @@ CHAPITRE PREMIER
 Autorités d'application
 Article premier3) L'application de la législation fédérale sur la lutte contre les
 maladies transmissibles de l'homme s'effectue sous la direction et la
-surveillance du Département de la santé et des affaires sociales (ci-après: le
+surveillance du Département des finances et de la santé (ci-après: le
 département), par le service cantonal de la santé publique.
 Art. 24) Le service de la santé publique est l'autorité compétente pour:
 a) désigner les établissements et les installations qui doivent être à disposition
@@ -50,17 +50,13 @@ f) requérir la collaboration de la Ligue cantonale contre la tuberculose et les
 maladies pulmonaires, notamment des dispensaires, pour les mesures à
 prendre en cas de tuberculose.
 Art. 35) Le médecin cantonal est habilité à:
-RLN VII 180
-1)
-RS 818.101
-2)
-Actuellement L du 6 février 1995 (RSN 800.1)
-3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-5)
-Teneur selon A du 19 décembre 1990 (RLN XV 379) et A du 24 mai 2006 (FO 2006 N° 39)
+FO 2010 No
+1) RS 818.101
+2) Actuellement L du 6 février 1995 (RSN 800.1)
+3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
+4) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
@@ -106,15 +102,16 @@ Désinfection et désinfestation
 Art. 8 1Les communes ont l'obligation d'assurer un service de désinfection et
 de désinfestation sur leur territoire.
 2
-
 A cet effet, elles utilisent leurs propres services ou font appel à une entreprise
 privée.
+5)
 6)
 7)
 8)
 
 2
 
+Teneur selon A du 19 décembre 1990 (RLN XV 379) et A du 24 mai 2006 (FO 2006 N° 39)
 RS 818.141.1
 Teneur selon A du 19 décembre 1990 (RLN XV 379)
 Abrogé par A du 19 décembre 1990 (RLN XV 379)
@@ -127,12 +124,10 @@ Plusieurs communes peuvent se grouper pour organiser un service régional.
 Art. 99) 1Les autorisations de procéder à des désinfections et des
 désinfestations sont délivrées pour cinq ans.
 2
-
 Seuls les services ou les entreprises disposant de désinfecteurs qualifiés
 peuvent être titulaires d'une autorisation; lorsque cette condition n'est plus
 remplie, l'autorisation sera retirée sans délai.
 3
-
 On entend par désinfecteur qualifié une personne qui, dans les cinq ans
 précédant la demande d'autorisation, a suivi avec succès un cours de
 formation ou de perfectionnement de l’OFSP ou obtenu une formation jugée
@@ -168,12 +163,9 @@ Règlement approuvé par le Conseil fédéral le 20 mars 1979.
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 RLN II 486
-11)
-RLN II 112
-12)
-RLN II 129
-13)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+11) RLN II 112
+12) RLN II 129
+13) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 10)
 
 3
