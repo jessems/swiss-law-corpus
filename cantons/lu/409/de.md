@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "409"
 title: "Verordnung über die Sonderschulung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/180888/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/180890/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32107"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 409
 Verordnung
 über die Sonderschulung
-vom 11. Dezember 2007* (Stand 1. Januar 2013)
+vom 11. Dezember 2007* (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 7 Absatz 4 des Gesetzes über die Volksschulbildung vom 22. März
@@ -299,15 +299,14 @@ Hörbehinderte Lernende werden im Heilpädagogischen Zentrum Hohenrain geschult.
 Körperbehinderte Lernende werden in der Sonderschule der Stiftung Rodtegg für Körperbehinderte in Luzern geschult.
 
 13
-
 Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. November 2012
 (G 2012 231).
+14
 Aufgehoben durch Änderung vom 7. September 2012, in Kraft seit dem 1. November 2012
 (G 2012 231).
 15
 Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. November 2012
 (G 2012 231).
-14
 
 6
 
@@ -361,7 +360,6 @@ Sie teilt die Lernenden einer geeigneten Sonderschule zu. 20
 Die Erziehungsberechtigen sind vorgängig anzuhören.
 
 16
-
 Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. November 2012
 (G 2012 231).
 17
@@ -434,15 +432,14 @@ b. bei geistiger Behinderung, bei praktischer Bildungsfähigkeit
 10,5
 
 21
-
 Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. November 2012
 (G 2012 231).
+22
 Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. November 2012
 (G 2012 231).
 23
 Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. November 2012
 (G 2012 231).
-22
 
 8
 c. bei geistiger Behinderung, bei schwerer mehrfacher Behinderung
@@ -645,13 +642,17 @@ Kanton und Gemeinden bezahlen den Leistungserbringern für integrative Sondersch
 
 Sind für die Einhaltung der maximalen Klassengrösse besondere Massnahmen notwendig, wird eine zusätzliche Pauschale bis zur Höhe von zwei Lektionen ausgerichtet.
 
-§ 31 41
+3
+Wird die maximale Klassengrösse überschritten, wird pro Kind eine zusätzliche
+Lektion abgegolten. Es werden maximal 4 Lektionen entschädigt. 41
+
+§ 31 42
 
 Abgeltung für die Sonderschulung in Privatschulen
 Für Lernende in Regelklassen von Privatschulen gemäss § 17 Absatz 3 zahlen Kanton
 und Gemeinden je hälftig die von der Dienststelle Volksschulbildung anerkannten Kosten der Sonderschulung. Die Aufteilung des Gemeindebeitrags richtet sich nach § 29.
 
-§ 32 42
+§ 32 43
 
 Beiträge an die psychotherapeutische Behandlung
 Kanton und Gemeinden leisten an die durch die IV und die Krankenkassen nicht gedeckten Kosten der psychotherapeutischen Behandlung beim Institut für Heilpädagogik
@@ -665,20 +666,21 @@ Asylsuchende oder vorläufig aufgenommene Kinder und Jugendliche
 
 Die Kosten für die Sonderschulung von asylsuchenden oder vorläufig aufgenommenen
 Kindern und Jugendlichen werden vom Kanton getragen.
-
 38
 
 Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
 Fassung gemäss Änderung vom 24. Mai 2011, in Kraft seit dem 1. August 2011 (G 2011 166).
+40
 Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. November 2012
 (G 2012 231).
 41
-Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81).
+Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. August 2013 (G 2012 231).
 42
+Fassung gemäss Änderung vom 27. April 2010, in Kraft seit dem 1. August 2010 (G 2010 81).
+43
 Fassung gemäss Änderung vom 7. September 2012, in Kraft seit dem 1. November 2012
 (G 2012 231).
 39
-40
 
 12
 
@@ -691,7 +693,7 @@ Rechtsmittel
 
 1
 
-Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999 43 und des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 44 schriftlich und begründet
+Gegen Entscheide im Zusammenhang mit dieser Verordnung kann nach den Bestimmungen des Gesetzes über die Volksschulbildung vom 22. März 1999 44 und des Gesetzes über die Verwaltungsrechtspflege vom 3. Juli 1972 45 schriftlich und begründet
 Beschwerde geführt werden.
 2
 
@@ -702,8 +704,8 @@ Die Beschwerdefrist beträgt 20 Tage.
 Aufhebung von Erlassen
 
 Folgende Erlasse werden aufgehoben:
-a. Verordnung über die Sonderschulung vom 21. Dezember 1999 45,
-b. Beschluss über die Beiträge im Sonderschulwesen vom 16. Dezember 1986 46, wobei
+a. Verordnung über die Sonderschulung vom 21. Dezember 1999 46,
+b. Beschluss über die Beiträge im Sonderschulwesen vom 16. Dezember 1986 47, wobei
 § 4 erst per 1. August 2008 aufgehoben wird.
 
 § 36
@@ -716,12 +718,12 @@ Im Namen des Regierungsrates
 Schultheiss: Yvonne Schärli-Gerig
 Staatsschreiber: Viktor Baumeler
 
-43
+44
 
 SRL Nr. 400a
 SRL Nr. 40
 G 1999 398 (SRL Nr. 409)
-46
+47
 G 1986 269 (SRL Nr. 415)
-44
 45
+46
