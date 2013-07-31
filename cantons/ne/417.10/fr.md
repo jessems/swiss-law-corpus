@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "417.10"
 title: "Loi sur l'éducation physique et les sports"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/62537/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62538/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11824"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur l'éducation physique et les sports
 
 Etat au
-31 mai 2005
+er
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu la loi fédérale encourageant la gymnastique et les sports, du 17 mars
@@ -78,7 +79,8 @@ RLN V 332
 1)
 RS 415.0
 2)
-Teneur selon L du 27 mars 1991 (RLN XV 458) avec effet au 1er janvier 1992
+er
+Teneur selon L du 27 mars 1991 (RLN XV 458) avec effet au 1 janvier 1992
 
 1
 
@@ -94,8 +96,8 @@ Il prend toutes les mesures d'exécution nécessitées par la présente loi et p
 les dispositions fédérales.
 3
 
-Il agit par l'intermédiaire du Département de l'éducation, de la culture et des
-sports (ci-après: le département).
+Il agit par l'intermédiaire du Département de la justice, de la sécurité et de la
+culture (ci-après: le département).
 Commission
 cantonale des
 sports
@@ -137,6 +139,21 @@ g) administrer les fonds provenant de la Confédération, du canton ou de toute
 autre source;
 h) développer l'information.
 
+3)
+
+4)
+5)
+
+2
+
+La désignation du département a été adaptée en application de l'article 2 de la L portant
+modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
+er
+25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+
+152.510
 III. Interventions
 Installations
 sportives
@@ -145,21 +162,7 @@ d'aménagement
 
 Art. 11 1L'Etat coordonne l'aménagement de l'ensemble des installations
 sportives cantonales et communales.
-2
 
-Le Conseil d'Etat fixe les modalités de cette coordination.
-
-3)
-4)
-5)
-
-2
-
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-
-417.10
 Normes
 
 Art. 12 L'Etat veille à l'application des normes établies par les dispositions
@@ -177,6 +180,11 @@ cantonales
 Art. 14 1L'Etat subventionne la construction et l'aménagement des
 installations sportives des communes en matière scolaire selon les règles de la
 législation sur les enseignements.
+
+2
+
+Le Conseil d'Etat fixe les modalités de cette coordination.
+
 2
 
 Il tient compte au surplus de l'usage possible pour le mouvement Jeunesse et
@@ -224,6 +232,21 @@ gymnastique et les sports.
 
 Le Conseil d'Etat prend les mesures d'exécution nécessaires.
 
+6)
+7)
+8)
+
+o
+
+Teneur selon L du 3 octobre 1994 (FO 1994 N 78)
+o
+Introduit par L du 3 octobre 1994 (FO 1994 N 78)
+o
+Teneur selon L du 25 janvier 2005 (FO 2005 N 10) avec effet au 31 mai 2005
+
+3
+
+417.10
 IV. Disposition finales
 Exécution des
 prescriptions
@@ -232,20 +255,9 @@ fédérales
 Art. 18 Le Conseil d'Etat arrête les prescriptions d'exécution nécessitées par
 la loi fédérale encourageant la gymnastique et les sports, du 17 mars 1972,
 par l'ordonnance du Conseil fédéral concernant la loi fédérale sur
-
-6)
-7)
-8)
-
-Teneur selon L du 3 octobre 1994 (FO 1994 No 78)
-Introduit par L du 3 octobre 1994 ( FO 1994 No 78)
-Teneur selon L du 25 janvier 2005 (FO 2005 No 10) avec effet au 31 mai 2005
-
-3
-
-417.10
-l'encouragement de la gymnastique et des sports, du 26 juin 19729), et par
+l'encouragement de la gymnastique et des sports, du 26 juin 1972 9), et par
 toute autre ordonnance.
+
 Entrée en vigueur
 
 Art. 19 La présente loi entre en vigueur le 1er janvier 1973.
