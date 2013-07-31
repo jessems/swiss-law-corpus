@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.151"
 title: "Règlement sur les piscines, les plages et les lieux de baignade publics"
 lang: "fr"
-version: "2011-08-17"
-source: "https://www.lexfind.ch/tolv/61466/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11615"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ sur les piscines, les plages et les lieux de baignade
 publics
 
 Etat au
-17 août 2011
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la lutte contre les maladies transmissibles de l'homme, du
@@ -132,22 +133,27 @@ Section 1: Dispositions générales
 Autorités
 compétentes
 
-Art. 312) 1Le Département de l'économie veille à l'application du présent
-règlement. Le service de la consommation et des affaires vétérinaires est le
-service technique compétent pour le contrôle sanitaire des piscines.
-2
-
-Le service de la consommation et des affaires vétérinaires fixe dans les
-annexes au présent règlement les exigences de qualité de l'eau, en se basant
-sur les normes et recommandations en vigueur.
+Art. 312) 1Le Département du développement territorial et de l'environnement
+veille à l'application du présent règlement. Le service de la consommation et
+des affaires vétérinaires est le service technique compétent pour le contrôle
+sanitaire des piscines.
 
 12)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 16 février 2009 (FO 2009 N° 7)
+Teneur selon A du 16 février 2009 (FO 2009 N° 7). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 
 731.151
+2
+
+Le service de la consommation et des affaires vétérinaires fixe dans les
+annexes au présent règlement les exigences de qualité de l'eau, en se basant
+sur les normes et recommandations en vigueur.
 Directives de
 construction et
 d'exploitation
@@ -212,11 +218,6 @@ heures avant de procéder à la vidange.
 
 Le cas échéant, les eaux de rinçage à contre-courant du filtre doivent être
 évacuées dans le collecteur d'eaux usées.
-Régénération
-
-Art. 10 1Chaque piscine est pourvue d’une installation de régénération de
-l’eau en circuit fermé. Une telle installation doit obligatoirement comprendre au
-moins:
 
 13)
 
@@ -225,6 +226,11 @@ Teneur selon A du 16 février 2009 (FO 2009 N° 7) et A du 22 février 2010 (FO 
 3
 
 731.151
+Régénération
+
+Art. 10 1Chaque piscine est pourvue d’une installation de régénération de
+l’eau en circuit fermé. Une telle installation doit obligatoirement comprendre au
+moins:
 a) un système de filtration;
 b) un système de neutralisation de l’eau (correction du pH);
 c) un système de désinfection de l’eau.
@@ -303,15 +309,14 @@ douche raccordée à une canalisation d’eau potable.
 
 Il sera en outre précédé, à l’extérieur de la plage, d’une aire en dur.
 
+4
+
+731.151
 Poste de premiers Art. 15 1Toute piscine doit posséder un poste de premiers secours distinct et
 secours et matériel accessible en permanence. Il doit permettre de donner les soins d’urgence en
 de sauvetage
 
 cas d’accident.
-
-4
-
-731.151
 2
 
 Sur la plage de chaque bassin, pataugeoire exceptée, doit se trouver le
@@ -374,17 +379,6 @@ d) chauffage de l'eau, chauffage et ventilation des locaux.
 Toute remise en service après une cessation d'exploitation ou des
 transformations importantes doit être précédée des opérations de contrôle
 définies à l'alinéa précédent.
-Révision annuelle
-
-Art. 18
-
-1
-
-Une révision annuelle des installations est obligatoire.
-
-2
-
-La piscine doit être fermée au public pendant la révision.
 
 14)
 
@@ -397,6 +391,18 @@ Teneur selon A du 16 février 2009 (FO 2009 N° 7) et A du 22 février 2010 (FO 
 5
 
 731.151
+Révision annuelle
+
+Art. 18
+
+1
+
+Une révision annuelle des installations est obligatoire.
+
+2
+
+La piscine doit être fermée au public pendant la révision.
+
 Qualité et hygiène
 
 Art. 1917) La qualité de l'eau dans le bassin et l'hygiène aux abords du bassin
@@ -464,10 +470,6 @@ Vidange
 
 Art. 24 1Chaque bassin doit être vidangé complètement tous les six mois,
 pour un nettoyage approfondi.
-2
-
-Pour les piscines à fond mobile, le nettoyage de la partie sous-jacente au
-plancher est obligatoire lors de chaque vidange.
 
 17)
 
@@ -484,8 +486,16 @@ Teneur selon A du 16 février 2009 (FO 2009 N° 7)
 6
 
 731.151
-Responsabilités de Art. 2522) 1Le personnel d’exploitation de la piscine est responsable du bon
+2
+
+Pour les piscines à fond mobile, le nettoyage de la partie sous-jacente au
+plancher est obligatoire lors de chaque vidange.
+Responsabilités de Art. 2522)
 l'exploitant
+
+1
+
+Le personnel d’exploitation de la piscine est responsable du bon
 fonctionnement et de l'hygiène de l’ensemble des installations.
 2
 
@@ -723,9 +733,9 @@ ml
 Non
 décelable
 
-Legionella spp. dans les bassins à
-bulles à plus de 23°C produisant
-des aérosols
+Legionella spp. dans les bassins
+à bulles à plus de 23°C
+produisant des aérosols
 
 UFC/100
 ml
@@ -739,6 +749,7 @@ UTN 2
 
 0,2
 
+0,5
 Fond visible
 en tout point
 
@@ -821,34 +832,27 @@ Carbone organique dissous
 Oxydabilité
 KMnO4)
 
+(consommation
+
+de
+
 1
+
+Valeur dont le dépassement exige des mesures correctives.
+Référence: suspension standard de formazine.
+3
+Autorisé seulement dans des cas spéciaux, par exemple pour des piscines d'eau saline
+ou minérale, moyennant surveillance de l'atmosphère du local.
+2
 
 34)
 
 10
 
-0,5
-
-(consommation
-
-de
-
-Valeur dont le dépassement exige des mesures correctives.
-
 Teneur selon A du 16 février 2009 (FO 2009 N°7) et A du 17 août 2011 (FO 2011 N° 41)
 avec effet immédiat
 
 731.151
-2
-
-Référence: suspension standard de formazine.
-
-3
-
-Autorisé seulement dans des cas spéciaux, par exemple pour des piscines
-d'eau saline ou minérale, moyennant surveillance de l'atmosphère du
-local.
-
 2. Exigences d'hygiène aux alentours du bassin et dans les locaux des
 piscines publiques
 Pour maintenir des conditions d'hygiène optimale, il faut avoir des surfaces
