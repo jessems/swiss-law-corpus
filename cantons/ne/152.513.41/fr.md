@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.41"
 title: "Arrêté concernant les obligations horaires liées à la fonction de maître de théorie titulaire d'un laboratoire d'informatique dans les établissements d'enseignement professionnel"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/59484/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59486/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11258"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ maître de théorie titulaire d'un laboratoire d'informatique
 dans les établissements d'enseignement professionnel
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 23 juin 19811);
@@ -57,7 +58,9 @@ et à la loi sur la formation du personnel enseignant.
 Art. 5 Le temps de préparation relatif à l'enseignement dans le domaine de
 l'informatique est calculé au coefficient 0,8.
 
-FO 1996 No 73
+o
+
+FO 1996 N 73
 1)
 RLN VIII N° 30; actuellement L du 22 février 2005 (RSN 414.10)
 2)
@@ -77,7 +80,7 @@ en rapport avec les qualifications professionnelles du maître.
 Art. 75) Le nombre d'élèves maximum admis par laboratoire ainsi que le
 nombre de degrés confiés à un maître relèvent de la compétence des
 directions d'écoles, sous réserve de l'approbation du Département de
-l'éducation, de la culture et des sports.
+l'éducation et de la famille (ci-après: le département).
 Art. 8 Le maître titulaire d'un laboratoire est colloqué conformément aux
 dispositions applicables aux titulaires d'un enseignement théorique dans
 l'établissement considéré. Il est mis au bénéfice d'un supplément de traitement
@@ -90,20 +93,22 @@ Art. 10 Pour autant que la charge globale annuelle reste conforme aux
 dispositions de l'article premier, les directions d'école peuvent, pour les cours
 de perfectionnement et de formation continue, et pour une durée limitée,
 augmenter la charge d'enseignement au-delà des 50 périodes hebdomadaires.
-Art. 116) 1Le Département de l'éducation, de la culture et des sports est
-chargé de l'application du présent arrêté qui abroge celui du 5 juillet 19897); il
-entre en vigueur au début de l'année scolaire 1996–1997.
+Art. 11 1Le département est chargé de l'application du présent arrêté qui
+abroge celui du 5 juillet 19896); il entre en vigueur au début de l'année scolaire
+1996–1997.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
 5)
+
 6)
-7)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 RLN XIV 299
