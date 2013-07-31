@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "832.105"
-title: "Arrêté fixant les modalités pour les organes de contrôle des écoles spécialisées relevant du Département de l'éducation, de la culture et des sports"
+title: "Arrêté fixant les modalités pour les organes de contrôle des écoles spécialisées relevant du Département de l'éducation et de la famille"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/63717/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63720/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12163"
 format: "pdf"
 ---
@@ -17,20 +17,24 @@ octobre
 Arrêté
 fixant les modalités pour les organes de contrôle
 des écoles spécialisées relevant du Département de
-l'éducation, de la culture et des sports
+l'éducation et de la famille1)
+
+Etat au
+er
+1 août 2013
 
 Le Département de l'éducation, de la culture et des sports de la République et
 Canton de Neuchâtel,
 vu la loi fédérale sur l’agrément et la surveillance des réviseurs (loi sur la
-surveillance de la révision, LSR), du 16 décembre 20051);
-vu la loi sur les subventions, du 1er février 19992);
+surveillance de la révision, LSR), du 16 décembre 20052);
+vu la loi sur les subventions, du 1er février 19993);
 vu la loi sur l’aide financière aux établissements spécialisés pour enfants et
-adolescents du canton (LESEA), du 22 novembre 19673);
+adolescents du canton (LESEA), du 22 novembre 19674);
 vu le règlement d’exécution de la loi sur l’aide financière aux établissements
-spécialisés pour enfants et adolescents du canton, du 29 mars 19894);
-vu la loi sur les mesures en faveur des invalides, du 11 décembre 19725);
+spécialisés pour enfants et adolescents du canton, du 29 mars 19895);
+vu la loi sur les mesures en faveur des invalides, du 11 décembre 19726);
 vu le règlement d’exécution de la loi sur les mesures en faveur des invalides,
-du 29 mars 19896);
+du 29 mars 19897);
 sur la proposition du Département de l’éducation, de la culture et des sports et
 du contrôle cantonal des finances,
 décide:
@@ -39,14 +43,14 @@ But et champ
 d’application
 
 Article premier Le présent arrêté règle les exigences en matière de révision
-comptable des écoles spécialisées relevant du Département de l’éducation, de
-la culture et des sports (ci-après: le département).
+comptable des écoles spécialisées relevant du Département de l’éducation et
+de la famille (ci-après: le département).
 
 Principe
 
 Art. 2 Les écoles spécialisées sont soumises à un contrôle ordinaire
 conformément à l’article 18, alinéa 2, du règlement d’exécution de la loi sur les
-subventions (RELSub), du 5 février 20037).
+subventions (RELSub), du 5 février 20038).
 
 Légalité
 
@@ -58,31 +62,39 @@ L'organe de révision s'assure du respect:
 
 a) des lois en vigueur et de leurs dispositions d'exécution, ainsi que de toutes
 les directives émises par le département;
+
+1)
+
+Dans tout le texte y compris dans le titre, la désignation du département a été adaptée en
+application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de
+er
+la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+o
+FO 2008 N 49
+2)
+RS 221.302
+3)
+RSN 601.8
+4)
+RSN 832.10
+5)
+RSN 832.101
+6)
+RSN 820.22
+7)
+RSN 820.221
+8)
+RSN 601.80
+
+1
+
+832.105
 b) des statuts et des décisions prises par les organes compétents de
 l'établissement conformément à sa forme juridique.
 2
 
 Il contrôle la conformité de l'utilisation des dons, legs et autres fonds avec les
 réglementations y relatives et les règles admises par le département.
-FO 2008 No 49
-1)
-RS 221.302
-2)
-RSN 601.8
-3)
-RSN 832.10
-4)
-RSN 832.101
-5)
-RSN 820.22
-6)
-RSN 820.221
-7)
-RSN 601.80
-
-1
-
-832.105
 Plan comptable
 officiel
 
@@ -141,18 +153,17 @@ rapport
 
 Art. 8 1Dans son rapport adressé à l'organe juridiquement responsable de
 l'établissement (comité, conseil, commission de surveillance) ainsi qu’au
-représentant du Département de l’éducation, de la culture et des sports,
-l'organe de révision:
+représentant du département, l'organe de révision:
 a) joint et atteste les comptes annuels résumés par nature de charges et
 revenus;
 b) établit la liste sommaire des contrôles effectués;
-c) commente les principaux postes du bilan et leur variation;
-d) mentionne les attributions ainsi que l'utilisation des réserves, provisions et
-fonds de tout ordre;
 
 2
 
 832.105
+c) commente les principaux postes du bilan et leur variation;
+d) mentionne les attributions ainsi que l'utilisation des réserves, provisions et
+fonds de tout ordre;
 e) énumère les principales remarques de révision selon le principe de
 l'exception (pas de "management letter");
 f) détaille, en cas de nécessité, les mesures correctrices requises; contrôle le
