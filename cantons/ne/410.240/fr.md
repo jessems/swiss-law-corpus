@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.240"
 title: "Arrêté concernant la fréquentation de l'école obligatoire"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56902/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56903/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10772"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Arrêté
 concernant la fréquentation de l'école obligatoire
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -43,10 +44,9 @@ Art. 3 Des retards répétés peuvent être considérés comme des absences
 injustifiées.
 Art. 4 La commission scolaire ou la direction d'école dénonce les absences
 injustifiées au ministère public.
-Art. 53) Le Département de l’éducation, de la culture et des sports est chargé
-de l'application du présent arrêté qui entre immédiatement en vigueur, est
-publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Art. 53) Le Département de l’éducation et de la famille est chargé de
+l'application du présent arrêté qui entre immédiatement en vigueur, est publié
+dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
 RLN XI 350
 1)
@@ -54,6 +54,9 @@ RSN 410.10
 2)
 RSN 410.23
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
