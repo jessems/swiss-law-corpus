@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "501.31"
 title: "Arrêté relatif à l'organisation des chefs de section militaire"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61895/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61897/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11696"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Arrêté
 relatif à l'organisation des chefs de section militaire
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'armée et l'administration militaire, du 3 février 19951);
@@ -49,7 +50,9 @@ d'Etat, sur préavis des Conseils communaux intéressés.
 Art. 6 Les chefs de section militaire ne doivent pas tout leur temps à
 l'exercice de leur fonction, sauf ceux de Neuchâtel et de La Chaux-de-Fonds
 auxquels d'autres tâches administratives pourront d'ailleurs être confiées.
-FO 1999 No 95
+o
+
+FO 1999 N 95
 1)
 RS 510.10
 2)
@@ -74,8 +77,8 @@ section militaire peuvent se faire remplacer ou aider:
 a) par un employé de l'administration cantonale s'ils sont fonctionnaires de
 l'Etat;
 b) par un membre de leur famille ou un citoyen désigné d'avance et agréé par
-le service de la sécurité civile et militaire dans les autres cas. Ce
-remplaçant travaille sous la responsabilité et aux frais du chef de section.
+le service de la sécurité civile et militaire dans les autres cas. Ce remplaçant
+travaille sous la responsabilité et aux frais du chef de section.
 Art. 107) Les chefs de section militaire ne peuvent s'absenter plus de 8 jours
 sans en informer le service de la sécurité civile et militaire.
 Art. 11 Les chefs de section militaire de Neuchâtel et de La Chaux-de-Fonds
@@ -84,14 +87,13 @@ les traitements des magistrats, des fonctionnaires de l'Etat, et du personnel
 des établissements d'enseignement public.
 Art. 128) Les autres chefs de section militaire reçoivent, à titre de rétribution
 annuelle, des indemnités qui sont fixées par un arrêté du Département de la
-justice, de la sécurité et des finances.
-Art. 139) Tous les chefs de section militaire ont droit, en outre, au
+justice, de la sécurité et de la culture (ci-après: le département).
+Art. 13 Tous les chefs de section militaire ont droit, en outre, au
 remboursement des frais de transport et à une indemnité de déplacement fixée
-par le Département de la justice, de la sécurité et des finances, pour leur
-présence au rapport officiel des chefs de section, ainsi qu'aux journées
-d'inspection ou de recrutement auxquelles ils sont convoqués personnellement
-par le commandant d'arrondissement.
-Art. 1410) Les chefs de section militaire peuvent, en tout temps, démissionner
+par le département, pour leur présence au rapport officiel des chefs de section,
+ainsi qu'aux journées d'inspection ou de recrutement auxquelles ils sont
+convoqués personnellement par le commandant d'arrondissement.
+Art. 149) Les chefs de section militaire peuvent, en tout temps, démissionner
 de leurs fonctions, sous avertissement écrit adressé au moins trois mois à
 l'avance au service de la sécurité civile et militaire.
 Art. 15 Le Conseil d'Etat, peut relever de ses fonctions, moyennant un
@@ -99,18 +101,20 @@ avertissement préalable de trois mois tout chef de section militaire qui
 n'accomplit pas les devoirs de sa charge à satisfaction.
 
 6)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-8)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-9)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-10)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 7)
+8)
+
+9)
 
 2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 501.31
 Art. 16 Lors du décès d'un chef de section militaire, les affaires courantes
@@ -120,10 +124,10 @@ Art. 17 Tous les chefs de section militaire sont normalement libérés de leurs
 fonctions pour raison d'âge au 31 décembre de l'année où ils ont atteint 62 ans
 révolus.
 Art. 18 Le présent règlement entre en vigueur le 1er janvier 2000 et abroge
-dès cette date le règlement, du 31 mai 196611). Il sera inséré au Recueil de la
+dès cette date le règlement, du 31 mai 196610). Il sera inséré au Recueil de la
 législation neuchâteloise.
 
-11)
+10)
 
 RLN III 719
 
