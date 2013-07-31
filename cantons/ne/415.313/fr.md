@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "415.313"
 title: "Arrêté concernant les mesures propres à résorber la pénurie de maîtres de mathématiques dans l'enseignement secondaire inférieur"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/53397/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53398/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10044"
 format: "pdf"
 ---
@@ -15,18 +15,16 @@ mai
 1992
 
 Arrêté
-concernant les mesures propres à résorber
-la pénurie de maîtres de mathématiques
-dans l'enseignement secondaire inférieur
+concernant les mesures propres à résorber la pénurie de
+maîtres de mathématiques dans l'enseignement
+secondaire inférieur
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-1)
-
-vu la loi sur l'organisation scolaire, du 28 mars 1984 ;
+vu la loi sur l'organisation scolaire, du 28 mars 19841);
 vu la situation de pénurie de maîtres de mathématiques dans l'enseignement
 secondaire;
 sur la proposition du conseiller d'Etat, chef du département de l'Instruction
@@ -62,21 +60,25 @@ l'enseignement secondaire.
 Organisation de la
 formation
 
-1
-
-Art. 3 Le département de l'Instruction publique (ci-après: le département),
-responsable de la formation, se prononce sur l'admissibilité des candidats.
-2
-
-Les candidats admis à la formation sont immatriculés à l'Université de
-Neuchâtel. Les frais d'immatriculation sont à la charge de l'Etat.
+Art. 32) 1Le Département de l'éducation et de la famille (ci-après: le
+département), responsable de la formation, se prononce sur l'admissibilité des
+candidats.
 RLN XVI 362
 1)
 RSN 410.10
+2)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 415.313
+2
+
+Les candidats admis à la formation sont immatriculés à l'Université de
+Neuchâtel. Les frais d'immatriculation sont à la charge de l'Etat.
 3
 
 Si les conditions de réussite des deux premières années de formation sont
@@ -104,9 +106,7 @@ hebdomadaires
 2
 14
 
-e
-
-2 semestre
+2e semestre
 Mathématiques générales I .................................................
 exercices .............................................................................
 
@@ -154,15 +154,15 @@ c) le séminaire "Evaluation du travail scolaire" (12 périodes).
 A l'issue de la formation pédagogique, la commission d'évaluation du
 Séminaire pédagogique de l'enseignement secondaire se prononce sur la
 réussite de la formation pédagogique.
-Autorisation
-d'enseigner
 
 2
 
+415.313
+Autorisation
+d'enseigner
+
 Art. 7 1Le Conseil d'Etat, sur proposition du département, délivre une
 autorisation d'enseigner les mathématiques au degré secondaire inférieur.
-
-415.313
 2
 
 Pour obtenir l'autorisation d'enseigner, le candidat devra:
@@ -209,18 +209,15 @@ formation. Il n'est pas soumis à l'impôt sur le revenu.
 Dispositions
 particulières
 
-Art. 12 La formation décrite dans le présent arrêté a un caractère provisoire.
+Art. 12 1La formation décrite dans le présent arrêté a un caractère provisoire.
 Le dernier cycle commencera en octobre 1993.
-
-1
-
 2
 
 En fonction des besoins, le département se réserve le droit de limiter le
 nombre de candidats à la formation.
 Recours
 
-Art. 132) 1Les décisions prises en application du présent arrêté peuvent faire
+Art. 133) 1Les décisions prises en application du présent arrêté peuvent faire
 l'objet d'un recours au département.
 2
 
@@ -240,7 +237,7 @@ Le présent arrêté entre en vigueur le 19 août 1991.
 Il sera inséré au Recueil de la législation neuchâteloise et fera l'objet d'un avis
 dans la Feuille officielle.
 
-2)
+3)
 
 er
 
