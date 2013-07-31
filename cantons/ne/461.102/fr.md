@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.102"
 title: "Arrêté concernant la protection des escargots"
 lang: "fr"
-version: "2008-11-12"
-source: "https://www.lexfind.ch/tolv/53958/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53959/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10147"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Arrêté
 concernant la protection des escargots
 
 Etat au
-12 novembre 2008
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la protection de la faune et de la flore, du 24 février
@@ -51,10 +52,10 @@ Ne peuvent obtenir de permis:
 
 a) les personnes privées des droits civiques par un jugement pénal;
 b) les personnes qui, pendant les trois années précédant la date à laquelle la
-demande est présentée, ont été condamnées pour infraction intentionnelle
-à la législation sur la protection de la faune et de la flore, ou plus d'une fois
-à une amende de cinquante francs au moins pour infraction par négligence
-à cette législation;
+demande est présentée, ont été condamnées pour infraction intentionnelle à
+la législation sur la protection de la faune et de la flore, ou plus d'une fois à
+une amende de cinquante francs au moins pour infraction par négligence à
+cette législation;
 c) les personnes qui, pendant les trois années précédant la date à laquelle la
 demande est présentée, ont été condamnées pour dommage à la propriété
 foncière dans l'exercice de la chasse, de la pêche ou d'une activité
@@ -161,31 +162,36 @@ importés sur territoire neuchâtelois.
 2. Dérogations
 
 Art. 95) Dans un but scientifique ou pour les besoins de l'enseignement, le
-Département de la gestion du territoire peut déroger aux dispositions du
-présent arrêté.
+Département de développement territorial et de l'environnement (ci-après: le
+département) peut déroger aux dispositions du présent arrêté.
 
 3)
 4)
+
 5)
 
 2
 
 Teneur selon A du 7 mars 1983 (RLN IX 222) et A du 15 mars 1985 (RLN XI 15)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008 N° 52)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008 N°
+52)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 461.102
 3. Exécution
 
-Art. 106) 1Les agents de la police neuchâteloise, les chefs des sections du
+Art. 10 1Les agents de la police neuchâteloise, les chefs des sections du
 service, les gardes-faune permanents et auxiliaires, les collaborateurs
 scientifiques du service, ainsi que les ingénieurs forestiers d'arrondissement et
 les forestiers de cantonnement sont chargés de l’application du présent arrêté.
 2
 
-Ils sont tenus de prendre toutes mesures utiles pour établir les faits
-constitutifs d'un délit, identifier les délinquants et les dénoncer par la voie de
-service au Département de la gestion du territoire et au ministère public.
+Ils sont tenus de prendre toutes mesures utiles pour établir les faits constitutifs
+d'un délit, identifier les délinquants et les dénoncer par la voie de service au
+département et au ministère public.
 3
 
 Ils ont notamment le droit en tout temps et à toute heure:
@@ -199,26 +205,21 @@ infraction aux dispositions du présent arrêté.
 4
 
 Le matériel et les véhicules séquestrés en vertu du présent article, lettre c, ne
-sont restitués qu'après le versement des sûretés fixées par le Département de
-la gestion du territoire en garantie de l'exécution du futur jugement, à défaut
-après l'exécution de la peine prononcée par le juge.
+sont restitués qu'après le versement des sûretés fixées par le département en
+garantie de l'exécution du futur jugement, à défaut après l'exécution de la
+peine prononcée par le juge.
 4. Dispositions
 pénales
 
 Art. 11 Les dispositions générales du code pénal neuchâtelois et les
 dispositions pénales de l'article 3 de la loi concernant la protection de la faune
-et de la flore, du 24 février 19647), sont au surplus applicables.
-Art. 128) Le Département de la gestion du territoire est chargé de veiller à
-l'application du présent arrêté, qui entre immédiatement en vigueur, sera
-publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+et de la flore, du 24 février 19646), sont au surplus applicables.
+Art. 12 Le département est chargé de veiller à l'application du présent arrêté,
+qui entre immédiatement en vigueur, sera publié dans la Feuille officielle et
+inséré au Recueil de la législation neuchâteloise.
 
 6)
-7)
-8)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008 N° 52)
 RSN 453.10
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 3
