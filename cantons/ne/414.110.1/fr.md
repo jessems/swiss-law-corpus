@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.1"
 title: "Règlement organique des lycées d'enseignement professionnel"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57524/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57525/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10888"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 organique des lycées d'enseignement professionnel
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -51,23 +52,25 @@ Contenu
 
 2
 
-La maturité professionnelle se compose d'une formation professionnelle de
-base et d'une formation approfondie en culture générale.
-
 Organes
 d'exécution
 
 Art. 34) Sous réserve des compétences du Conseil d'Etat, le Département de
-l'éducation, de la culture et des sports (ci-après: le département) exerce les
-attributions concernant la maturité professionnelle par l'intermédiaire du
-service de la formation professionnelle (ci-après: SFP).
+l'éducation et de la famille (ci-après: le département) exerce les attributions
+concernant la maturité professionnelle par l'intermédiaire du service de la
+formation professionnelle (ci-après: SFP).
+
+La maturité professionnelle se compose d'une formation professionnelle de
+base et d'une formation approfondie en culture générale.
 
 Règlement général Art. 4
 
 Un règlement général des études (admission, promotion et examens)
 unique est applicable aux établissements concernés.
 
-FO 1999 No 37
+o
+
+FO 1999 N 37
 1)
 RS 412.10
 2)
@@ -75,7 +78,10 @@ RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
 3)
 RS 412.103.1
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -109,8 +115,7 @@ Art. 75)
 
 La commission se compose de:
 
-– le chef du Département de l'éducation, de la culture et des sports,
-président;
+– le chef du département, président;
 – six représentants des milieux ou associations professionnelles intéressés
 (technique, technico-agricole, commercial, artisanal et artistique);
 – un représentant de la Chambre neuchâteloise du commerce et de
@@ -150,6 +155,7 @@ direction.
 
 Les obligations des organes de direction sont arrêtées dans des spécifications
 de fonction soumises à l'approbation du département.
+
 5)
 
 2
