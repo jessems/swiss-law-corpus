@@ -1,19 +1,21 @@
 ---
 jurisdiction: "SO"
 number: "414.114"
-title: "Verordnung über die Maturitätsschulen des Kantons Solothurn"
+title: "Verordnung über die gymnasialen Maturitätsschulen"
 lang: "de"
-version: "2010-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/414.114/versions/3512/show_as_json"
+version: "2013-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/414.114/versions/4180/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16098"
 format: "lexwork"
 ---
 
 414.114
 
-Verordnung über die Maturitätsschulen des Kantons Solothurn
+Verordnung über die gymnasialen Maturitätsschulen\*
 
-Vom 30.06.1997 (Stand 01.08.2010)
+(Gymnasiumsverordnung; GymV)
+
+Vom 30.06.1997 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -23,17 +25,19 @@ beschliesst:
 
 # 1. Allgemeine Bestimmungen
 
-###### § 1 Geltungsbereich der Verordnung
+###### § 1 Geltungsbereich\*
 
-<sup>1</sup> Diese Verordnung gilt für die Maturitätsausbildung, soweit sie an den Kantonsschulen Olten und Solothurn (nachstehend Schulen) erteilt wird; sie bezieht sich auf die letzten vier Jahre vor der Maturität.
+<sup>1</sup> Diese Verordnung gilt für die gymnasialen Maturitätslehrgänge an den kantonalen Mittelschulen.\*
 
 ###### § 1<sup>bis</sup>\* Schulversuche
 
 <sup>1</sup> Das Departement kann im Rahmen von befristeten Schulversuchen von den Bestimmungen dieser Verordnung abweichen.
 
-###### § 2 Ziel
+###### § 2 Zweisprachiger Maturitätslehrgang\*
 
-<sup>1</sup> Die Maturitätsschulen bieten Ausbildungsgänge an, die der Maturitäts-Anerkennungsverordnung vom 15. Februar 1995 entsprechen und zu eidgenössisch anerkannten Maturitätsausweisen führen.
+<sup>1</sup> Die kantonalen Mittelschulen können einen zweisprachigen Maturitätslehrgang anbieten, welcher der Verordnung vom 15. Februar 1995 über die Anerkennung von gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsverordnung, MAV)[^5] entspricht.\*
+
+<sup>2</sup> Das Departement entscheidet über die Führung von zweisprachigen Gymnasialklassen.\*
 
 # 2. Fächerangebot
 
@@ -60,7 +64,7 @@ beschliesst:
 
 ###### § 5 Schwerpunktfächer
 
-<sup>1</sup> Aus dem folgenden Angebot ist ein Schwerpunktfach auszuwählen, das während der ganzen Ausbildungszeit (vier Jahre) zu belegen ist:
+<sup>1</sup> Aus dem folgenden Angebot ist ein Schwerpunktfach auszuwählen, das während der ganzen Ausbildungszeit zu belegen ist:\*
 
 - a) Latein;
 - b) Griechisch;
@@ -72,9 +76,11 @@ beschliesst:
 - h) Bildnerisches Gestalten;
 - i) Musik.
 
+<sup>2</sup> Das Departement kann aus organisatorischen Gründen das Angebot an Schwerpunktfächern einschränken, insbesondere wenn ein Fach nur von wenigen Schülerinnen oder Schülern gewählt wird.\*
+
 ###### § 6 Ergänzungsfächer
 
-<sup>1</sup> Als Ergänzungsfächer im 12. Schuljahr werden angeboten:\*
+<sup>1</sup> Als Ergänzungsfächer im letzten Schuljahr werden angeboten:\*
 
 - a) Physik;
 - b) Chemie;
@@ -92,7 +98,7 @@ beschliesst:
 - n)\* …
 - o) Informatik.
 
-<sup>2</sup> Die Ergänzungsfächer werden an den Schulen profilübergreifend angeboten. Die Koordination obliegt der Schulleitung.\*
+<sup>2</sup> …\*
 
 <sup>3</sup> Über die Durchführung von Ergänzungsfächern, die nur von wenigen Schülerinnen und Schülern belegt werden, entscheidet die Schulleitung.\*
 
@@ -119,6 +125,12 @@ beschliesst:
 
 <sup>2</sup> …\*
 
+###### § 8<sup>bis</sup>\* Unterrichtssprache
+
+<sup>1</sup> An den Mittelschulen ist der Unterricht in der Standardsprache zu erteilen.
+
+<sup>2</sup> In den zweisprachigen Maturitätslehrgängen wird der Unterricht in ausgewählten Fächern in der Immersionssprache erteilt.
+
 ###### § 9 Lernen am Projekt und Blockunterricht
 
 <sup>1</sup> Zur Förderung des selbständigen Arbeitens und für fächerübergreifende Projekte sieht die Stundentafel eine bestimmte Anzahl Lektionen vor. Diese als Lernen am Projekt bezeichneten Lektionen dürfen nicht einem einzelnen Fach zugeordnet werden.
@@ -127,7 +139,7 @@ beschliesst:
 
 ###### § 10\* Freikurse
 
-<sup>1</sup> Die Schulen legen im Rahmen des vorgegebenen Kostendaches die Freikursangebote fest. Für die Bestimmung des profilübergreifenden Angebotes ist die Schulleitung zuständig.
+<sup>1</sup> Die Schulen legen im Rahmen des vorgegebenen Kostendaches die Freikursangebote fest.\*
 
 ###### § 11 Sonderveranstaltungen
 
@@ -135,19 +147,19 @@ beschliesst:
 
 ###### § 12 Maturaarbeit
 
-<sup>1</sup> Die Schülerinnen und Schüler müssen allein oder in einer Gruppe eine grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit erstellen und mündlich präsentieren.
+<sup>1</sup> Die Schüler und Schülerinnen müssen allein oder in einer Gruppe eine grössere eigenständige schriftliche oder schriftlich kommentierte Arbeit erstellen und mündlich präsentieren.\*
 
-<sup>2</sup> Die Mittelschulkonferenz erlässt Weisungen über die Abfassung und Bewertung der Maturaarbeit und, im Falle von Gruppenarbeiten, über die Grösse der Gruppe und wie die Anteile der einzelnen Schüler festgestellt und beurteilt werden.\*
+<sup>2</sup> Die Mittelschulkonferenz erlässt Weisungen über die Abfassung und Bewertung der Maturaarbeit und, im Falle von Gruppenarbeiten, über die Grösse der Gruppe und wie die Anteile der einzelnen Schüler und Schülerinnen festgestellt und beurteilt werden.\*
 
 # 3. Stundentafeln und Lehrpläne
 
 ###### § 13 Stundentafel
 
-<sup>1</sup> Der Regierungsrat erlässt eine Rahmenstundentafel und die Profilstundentafeln.
+<sup>1</sup> Der Regierungsrat erlässt die Stundentafeln.\*
 
 ###### § 14 Lehrpläne
 
-<sup>1</sup> Der Regierungsrat erlässt die Bildungsziele nach den Vorgaben des Rahmenlehrplans der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren. Die Formulierung der Lernziele und Inhalte für die einzelnen Stufen bleibt den Schulen überlassen.
+<sup>1</sup> Das Departement für Bildung und Kultur erlässt den kantonalen Lehrplan für das Gymnasium.\*
 
 <sup>2</sup> …\*
 
@@ -159,28 +171,17 @@ beschliesst:
 
 # 4. Schulorganisation
 
-###### § 16 Maturitätsprofile
-
-<sup>1</sup> Klassen mit gleichen oder verwandten Schwerpunktfächern werden in Maturitätsprofilen zusammengefasst, die an die Stelle der bisherigen Maturitätsabteilungen treten. Klassen desselben Maturitätsprofils bilden organisatorisch eine selbständige Einheit, die von einem Rektor oder einer Rektorin geleitet wird. Einem Rektor oder einer Rektorin können auch zwei solche Einheiten zugewiesen werden.
-
-<sup>2</sup> Bei kleinen Beständen werden profilübergreifende Klassen gebildet, die nur für den Unterricht in den Schwerpunkt- und in den Ergänzungsfächern aufgeteilt werden.
-
-<sup>3</sup> An den Kantonsschulen Olten und Solothurn werden vier Maturitätsprofile mit folgenden Schwerpunktfächern geführt:\*
-
-- a) Sprachliches Maturitätsprofil mit den Schwerpunktfächern Griechisch, Latein, Italienisch und Spanisch;
-- b) Mathematisch-naturwissenschaftliches Maturitätsprofil mit den Schwerpunktfächern Physik und Anwendungen der Mathematik sowie Biologie und Chemie;
-- c) Wirtschaftlich-rechtliches Maturitätsprofil mit dem Schwerpunktfach Wirtschaft und Recht;
-- d) Musisches Maturitätsprofil mit den Schwerpunktfächern Bildnerisches Gestalten und Musik.
+###### § 16\* …
 
 ###### § 17 Information und Beratung
 
-<sup>1</sup> Die Schulleitungen sorgen für eine umfassende Information der abgebenden Schulen und der Öffentlichkeit über die Ausbildungsmöglichkeiten an den Maturitätsschulen.\*
+<sup>1</sup> Die Schulleitungen sorgen für eine umfassende Information der abgebenden Schulen und der Öffentlichkeit über die Ausbildungsmöglichkeiten an den Gymnasien.\*
 
-<sup>2</sup> Die Schulen unterstützen die Schülerinnen und Schüler bei der Wahl ihres Ausbildungsganges und ihrer späteren Studienrichtung.
+<sup>2</sup> Die Schulen unterstützen die Schüler und Schülerinnen bei der Wahl ihres Ausbildungsganges und ihrer späteren Studienrichtung.\*
 
-###### § 18 Lehrerfortbildung
+###### § 18 Weiterbildung der Lehrpersonen\*
 
-<sup>1</sup> Die Schulen und die einzelnen Maturitätsprofile organisieren im Rahmen der verfügbaren Kredite die für die Erreichung der von der Maturitäts-Anerkennungsverordnung vorgegebenen Ziele notwendigen Fortbildungsveranstaltungen.
+<sup>1</sup> Die Schulen organisieren im Rahmen der verfügbaren Kredite die notwendigen Weiterbildungsveranstaltungen.\*
 
 ###### § 19\* Schülerzuweisung
 
@@ -194,13 +195,9 @@ beschliesst:
 
 <sup>2</sup> Für die höheren Klassen ist bis 31. Januar 2002 das bisherige Recht massgebend.
 
-###### § 21 Repetentinnen und Repetenten
+###### § 21\* …
 
-<sup>1</sup> Schülerinnen und Schüler, die aus einer auslaufenden Klasse eines bisherigen Maturitätstypus zurückversetzt werden, werden in eine Klasse des entsprechenden Maturitätsprofils eingeteilt.
-
-###### § 22 Untere Gymnasialklassen
-
-<sup>1</sup> Die unteren Gymnasialklassen und die progymnasialen Klassen an Bezirksschulen bereiten Schülerinnen und Schüler vor, die beabsichtigen, das Sprachprofil mit einer alten Sprache als Grundlagen- oder Schwerpunktfach zu wählen.
+###### § 22\* …
 
 ###### § 23\* Übergangsbestimmung der Teilrevision vom 27. April 2010
 
@@ -239,18 +236,51 @@ GS 94, 202
 | 27.04.2010 | 01.08.2010 | § 17 Abs. 1 | geändert | - |
 | 27.04.2010 | 01.08.2010 | § 19 | totalrevidiert | - |
 | 27.04.2010 | 01.08.2010 | § 23 | eingefügt | - |
+| 02.04.2013 | 01.08.2013 | Erlasstitel | geändert | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 1 | Sachüberschrift geändert | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 1 Abs. 1 | geändert | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 2 | Sachüberschrift geändert | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 2 Abs. 1 | geändert | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 2 Abs. 2 | eingefügt | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 5 Abs. 1 | geändert | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 5 Abs. 2 | eingefügt | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 6 Abs. 1 | geändert | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 6 Abs. 2 | aufgehoben | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 8<sup>bis</sup> | eingefügt | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 10 Abs. 1 | geändert | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 12 Abs. 1 | geändert | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 12 Abs. 2 | geändert | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 13 Abs. 1 | geändert | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 14 Abs. 1 | geändert | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 16 | aufgehoben | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 17 Abs. 1 | geändert | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 17 Abs. 2 | geändert | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 18 | Sachüberschrift geändert | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 18 Abs. 1 | geändert | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 21 | aufgehoben | GS 2013, 10 |
+| 02.04.2013 | 01.08.2013 | § 22 | aufgehoben | GS 2013, 10 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.06.1997 | 01.08.1998 | Erstfassung | GS 94, 202 |
+| Erlasstitel | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
+| § 1 | 02.04.2013 | 01.08.2013 | Sachüberschrift geändert | GS 2013, 10 |
+| § 1 Abs. 1 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
 | § 1<sup>bis</sup> | 25.04.2006 | 01.08.2006 | eingefügt | - |
+| § 2 | 02.04.2013 | 01.08.2013 | Sachüberschrift geändert | GS 2013, 10 |
+| § 2 Abs. 1 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
+| § 2 Abs. 2 | 02.04.2013 | 01.08.2013 | eingefügt | GS 2013, 10 |
 | § 3 | 06.05.2008 | 01.08.2008 | totalrevidiert | - |
 | § 4 Abs. 1 | 06.05.2008 | 01.08.2008 | geändert | - |
+| § 5 Abs. 1 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
+| § 5 Abs. 2 | 02.04.2013 | 01.08.2013 | eingefügt | GS 2013, 10 |
 | § 6 Abs. 1 | 06.05.2008 | 01.08.2008 | geändert | - |
+| § 6 Abs. 1 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
 | § 6 Abs. 1, n) | 27.04.2010 | 01.08.2010 | aufgehoben | - |
 | § 6 Abs. 2 | 10.12.2001 | 01.08.2002 | geändert | - |
+| § 6 Abs. 2 | 02.04.2013 | 01.08.2013 | aufgehoben | GS 2013, 10 |
 | § 6 Abs. 3 | 06.05.2008 | 01.08.2008 | geändert | - |
 | § 7 Abs. 2 | 27.04.2010 | 01.08.2010 | geändert | - |
 | § 7 Abs. 3 | 11.04.2000 | 01.08.2000 | aufgehoben | - |
@@ -258,17 +288,31 @@ GS 94, 202
 | § 8 Abs. 1, b) | 11.04.2000 | 01.08.2000 | aufgehoben | - |
 | § 8 Abs. 1, e) | 06.05.2008 | 01.08.2008 | eingefügt | - |
 | § 8 Abs. 2 | 11.04.2000 | 01.08.2000 | aufgehoben | - |
+| § 8<sup>bis</sup> | 02.04.2013 | 01.08.2013 | eingefügt | GS 2013, 10 |
 | § 10 | 10.12.2001 | 01.08.2002 | totalrevidiert | - |
+| § 10 Abs. 1 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
+| § 12 Abs. 1 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
 | § 12 Abs. 2 | 10.12.2001 | 01.08.2002 | geändert | - |
+| § 12 Abs. 2 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
+| § 13 Abs. 1 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
+| § 14 Abs. 1 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
 | § 14 Abs. 2 | 06.05.2008 | 01.08.2008 | aufgehoben | - |
 | § 15 Abs. 1 | 27.04.2010 | 01.08.2010 | geändert | - |
 | § 15 Abs. 2 | 11.04.2000 | 01.08.2000 | geändert | - |
+| § 16 | 02.04.2013 | 01.08.2013 | aufgehoben | GS 2013, 10 |
 | § 16 Abs. 3 | 11.04.2000 | 01.08.2000 | geändert | - |
 | § 17 Abs. 1 | 27.04.2010 | 01.08.2010 | geändert | - |
+| § 17 Abs. 1 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
+| § 17 Abs. 2 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
+| § 18 | 02.04.2013 | 01.08.2013 | Sachüberschrift geändert | GS 2013, 10 |
+| § 18 Abs. 1 | 02.04.2013 | 01.08.2013 | geändert | GS 2013, 10 |
 | § 19 | 27.04.2010 | 01.08.2010 | totalrevidiert | - |
+| § 21 | 02.04.2013 | 01.08.2013 | aufgehoben | GS 2013, 10 |
+| § 22 | 02.04.2013 | 01.08.2013 | aufgehoben | GS 2013, 10 |
 | § 23 | 27.04.2010 | 01.08.2010 | eingefügt | - |
 
 [^1]: SR 413.11.
 [^2]: BGS 414.111.
 [^3]: BGS 414.115.
 [^4]: BGS 413.111.
+[^5]: SR 413.11.
