@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.10"
 title: "Loi sur l'organisation scolaire"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/56567/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56571/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10670"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'organisation scolaire (LOS)
 
 Etat au
 er
-1 août 2012
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu l'article 27 de la Constitution fédérale1);
@@ -145,9 +145,9 @@ Art. 713) 1L'enseignement privé correspondant à la scolarité obligatoire doit
 être équivalent à celui des écoles publiques.
 2
 
-Le Département de l'éducation, de la culture et des sports peut admettre des
-dérogations, notamment pour les élèves de langue maternelle étrangère dont
-le séjour dans le canton est temporaire.
+Le Département de l'éducation et de la famille peut admettre des dérogations,
+notamment pour les élèves de langue maternelle étrangère dont le séjour dans
+le canton est temporaire.
 Enseignement
 religieux
 
@@ -182,7 +182,10 @@ Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'ann�
 2011-2012
 13)
 Teneur selon L du 30 janvier 1990 (RLN XV 15) et L du 25 janvier 2005 (FO 2005 N° 10)
-avec effet au 31 mai 2005
+avec effet au 31 mai 2005. La désignation du département a été adaptée en application de
+l'article 12 de l'A fixant les attributions et l'organisation des départements et de la
+er
+chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 14)
 Teneur selon L du 30 janvier 1990 (RLN XV 15), L du 25 janvier 2005 (FO 2005 N° 10) avec
 effet au 31 mai 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année
@@ -285,7 +288,7 @@ Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'ann�
 Le Conseil d'Etat, après avoir consulté les communes intéressées, se
 prononce sur la création, l'implantation, l'importance des écoles, ainsi que sur
 toute modification ultérieure.
-Art. 1622) Abrogé
+Art. 1622)
 Admission
 
 Art. 1723) L’admission dans les différentes sections du cycle 3 est déterminée
@@ -590,6 +593,14 @@ Il tient compte de la personnalité de chacun d'eux.
 
 D. Formation et perfectionnement
 Art. 4335)
+Perfectionnement
+professionnel
+
+Art. 4436) 1Les membres de la direction et du personnel enseignant sont tenus
+au perfectionnement professionnel propre à assurer l'efficacité de leur travail.
+2
+
+La HEP-BEJUNE organise des cours, des stages et des conférences à cet
 
 31)
 
@@ -604,19 +615,13 @@ er
 Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 35)
 Abrogé par L du 21 juin 2000 (FO 2000 N° 49)
+36)
+Teneur selon L du 21 juin 2000 (FO 2000 N° 49)
 32)
 
 7
 
 410.10
-Perfectionnement
-professionnel
-
-Art. 4436) 1Les membres de la direction et du personnel enseignant sont tenus
-au perfectionnement professionnel propre à assurer l'efficacité de leur travail.
-2
-
-La HEP-BEJUNE organise des cours, des stages et des conférences à cet
 effet.
 
 CHAPITRE 637)
@@ -661,23 +666,6 @@ Art. 46 La responsabilité financière inhérente aux charges d'enseignement
 appartient aux communes qui bénéficient des subventions de l'Etat.
 Art. 47 L'Etat ni les communes ne subventionnent l'enseignement privé.
 
-36)
-
-Teneur selon L du 21 juin 2000 (FO 2000 N° 49)
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-38)
-Teneur selon L du 26 mars 1991 (RLN XV 454) et L du 31 août 2004 (FO 2004
-er
-N° 70) avec effet au 1 janvier 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au
-début de l'année scolaire 2011-2012
-39)
-Introduit par L du 3 novembre 2009 (FO 2009 N° 45)
-37)
-
-8
-
-410.10
 Subventionnement des
 traitements
 a) Règle
@@ -692,6 +680,23 @@ a) les 45% de l'ensemble des traitements légaux, augmentés des cotisations
 sociales à charge de l'employeur, servis aux membres du corps enseignant;
 b) les 45% de l'ensemble des traitements légaux, augmentés des cotisations
 sociales à charge de l'employeur, servis aux directeurs pour leurs heures
+37)
+
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+38)
+Teneur selon L du 26 mars 1991 (RLN XV 454) et L du 31 août 2004 (FO 2004
+er
+N° 70) avec effet au 1 janvier 2005 et L du 25 janvier 2011 (FO 2011 N° 5) avec effet au
+début de l'année scolaire 2011-2012
+39)
+Introduit par L du 3 novembre 2009 (FO 2009 N° 45)
+40)
+Teneur selon L du 17 août 1999 (FO 1999 N° 66)
+
+8
+
+410.10
 d'enseignement, et les 25% du traitement inhérent à leurs tâches
 administratives;
 c) les 37% des prestations dues par les communes à la Caisse de pensions
@@ -740,7 +745,6 @@ Les dépenses d'entretien ne sont pas subventionnées.
 
 Les locaux et terrains destinés à plusieurs usages sont admis à la subvention
 dans une mesure correspondant à l'importance des services scolaires.
-
 b) Location de
 locaux
 
@@ -748,20 +752,6 @@ Art. 53 Lorsqu'une commune est autorisée à loger temporairement des
 classes dans des locaux loués à des tiers, ou à utiliser de tels locaux à des fins
 scolaires, l'Etat participe au paiement du loyer.
 
-40)
-
-Teneur selon L du 17 août 1999 (FO 1999 N° 66)
-Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
-42)
-er
-Teneur selon L du 1 février 1999 (FO 1999 N° 12)
-43)
-Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-41)
-
-9
-
-410.10
 Subventionnement Art. 5444)
 du matériel et du
 mobilier
@@ -772,6 +762,24 @@ transports d'élèves
 
 accorde aux communes une subvention de 50%.
 
+41)
+
+Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
+er
+Teneur selon L du 1 février 1999 (FO 1999 N° 12)
+43)
+Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
+44)
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+45)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+42)
+
+9
+
+410.10
 Limites et
 modalités
 
@@ -817,7 +825,7 @@ sont gérés par le bureau de l'informatique scolaire.
 
 Le département est le maître du fichier, au sens de la loi sur la protection des
 données (LCPD), du 30 septembre 2008, des données introduites par les
-centres régionaux
+centres régionaux.
 Contributions
 communales et
 écolages
@@ -837,26 +845,6 @@ dont les parents sont domiciliés hors du canton.
 
 Sont réservées les conventions avec d'autres cantons.
 
-44)
-
-er
-
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-46)
-Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-47)
-RSN 150.30
-48)
-Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
-45)
-
-10
-
-410.10
 Frais effectifs
 
 Art. 6049 1Les frais effectifs sont ceux qui demeurent à la charge de la
@@ -869,6 +857,22 @@ Le Conseil d'Etat détermine le mode de calcul.
 
 Sont réservées les conventions entre communes.
 
+46)
+
+Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+47)
+RSN 150.30
+48)
+Introduit par L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+49)
+Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
+2011-2012
+
+10
+
+410.10
 Participation des
 parents
 
@@ -909,11 +913,19 @@ articles 3, 3a, 4, alinéa 2, 19, 20, 21, 22, 23, 24, 25, 26, 27, 48, 49, 56a, 5
 alinéa 2, et 60a, qui concernent les gymnases cantonaux et communaux;
 c) la loi instituant une neuvième année de scolarité obligatoire, du 11 octobre
 194357);
-49)
+d) la loi concernant l'orientation scolaire, du 21 décembre 198358).
+Art. 68
 
-Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
-2011-2012
+1
+
+La présente loi est soumise au référendum facultatif.
+
+2
+
+Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
+
 50)
+
 Teneur selon L du 25 janvier 2011 (FO 2011 N° 5) avec effet au début de l'année scolaire
 2011-2012
 51)
@@ -930,21 +942,12 @@ RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
 RLN I 123
 57)
 RLN I 825
+58)
+RLN X 174
 
 11
 
 410.10
-d) la loi concernant l'orientation scolaire, du 21 décembre 198358).
-Art. 68
-
-1
-
-La présente loi est soumise au référendum facultatif.
-
-2
-
-Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution.
-
 Loi promulguée par arrêté du 30 mai 1984. L'entrée en vigueur est fixée avec
 effet au 1er janvier 1985, sous réserve des articles 16 et 17. Le Conseil d'Etat
 déterminera la date d'entrée en vigueur des dispositions relatives à l'orientation
@@ -960,15 +963,13 @@ L'entrée en vigueur est fixée au jour de la publication dans le Recueil offici
 des lois fédérales du concordat intercantonal créant une Haute école
 pédagogique commune aux cantons de Berne, du Jura et de Neuchâtel (HEPBEJUNE).
 
-58)
-
-RLN X 174
-RLN XV 454
-60)
-FO 2000 N° 49
 59)
+60)
 
 12
+
+RLN XV 454
+FO 2000 N° 49
 
 410.10
 TABLE DES MATIERES
