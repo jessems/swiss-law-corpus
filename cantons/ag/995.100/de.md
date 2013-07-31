@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "995.100"
 title: "Gesetz über den öffentlichen Verkehr"
 lang: "de"
-version: "2010-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/995.100/versions/783/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/995.100/versions/1764/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/28"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den öffentlichen Verkehr \*
 
 (ÖVG)
 
-Vom 02.09.1975 (Stand 01.01.2010)
+Vom 02.09.1975 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -68,6 +68,8 @@ beschliesst:
 - d) die Rechnungslegung nach bundesrechtlichen Vorschriften;
 - e) die Zusammenarbeit mit anderen Transportunternehmen.
 
+<sup>4</sup> Abgeltungen an Transportunternehmungen gehen zulasten des Globalbudgets, soweit es sich nicht um Investitionen handelt. \*
+
 ###### § 6 \* Beteiligung der Gemeinden
 
 <sup>1</sup> Die Abgeltungen des Kantons gemäss den §§ 5 Abs. 1 und 8 Abs. 3 werden zu 60 % vom Kanton und zu 40 % von den Gemeinden getragen.
@@ -99,6 +101,10 @@ beschliesst:
 <sup>4</sup> … \*
 
 <sup>5</sup> … \*
+
+###### § 9a \* Angebotsbestellungen
+
+<sup>1</sup> Bei Angebotsbestellungen ist vorbehältlich anders lautender Bestimmungen im Dekret über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (DAF) vom 5. Juni 2012[^1] kein Verpflichtungskredit notwendig.
 
 ###### § 10 \* Art der Leistungen
 
@@ -141,7 +147,7 @@ beschliesst:
 
 ###### § 13a \* Änderung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969[^1] wird wie folgt geändert:
+<sup>1</sup> Das Gesetz über die National- und Kantonsstrassen und ihre Finanzierung (Strassengesetz, StrG) vom 17. März 1969[^2] wird wie folgt geändert:
 
 *Text im betreffenden Erlass eingefügt.*
 
@@ -155,7 +161,7 @@ beschliesst:
 
 ###### § 15 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Gesetz über die Förderung konzessionierter Verkehrsunternehmungen (Verkehrsgesetz) vom 23. August 1960[^2] und die Verordnung zum Vollzug des Verkehrsgesetzes vom 28. August 1962[^3] sind aufgehoben.
+<sup>1</sup> Das Gesetz über die Förderung konzessionierter Verkehrsunternehmungen (Verkehrsgesetz) vom 23. August 1960[^3] und die Verordnung zum Vollzug des Verkehrsgesetzes vom 28. August 1962[^4] sind aufgehoben.
 
 Aarau, den 2. September 1975
 
@@ -204,6 +210,8 @@ Bd. 9 S. 231
 | 28.06.2005 | 01.01.2006 | § 12 | totalrevidiert | 2005 S. 611 |
 | 28.06.2005 | 01.01.2006 | § 13a | eingefügt | 2005 S. 611 |
 | 17.03.2009 | 01.01.2010 | § 6 Abs. 2 | geändert | 2009 S. 278 |
+| 05.06.2013 | 01.08.2013 | § 5 Abs. 4 | eingefügt | 2013/1-09 |
+| 05.06.2013 | 01.08.2013 | § 9a | eingefügt | 2013/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -221,6 +229,7 @@ Bd. 9 S. 231
 | § 3 | 28.06.2005 | 01.01.2006 | totalrevidiert | 2005 S. 611 |
 | § 4 | 28.06.2005 | 01.01.2006 | aufgehoben | 2005 S. 611 |
 | § 5 | 28.06.2005 | 01.01.2006 | totalrevidiert | 2005 S. 611 |
+| § 5 Abs. 4 | 05.06.2013 | 01.08.2013 | eingefügt | 2013/1-09 |
 | § 6 | 28.06.2005 | 01.01.2006 | totalrevidiert | 2005 S. 611 |
 | § 6 Abs. 2 | 17.03.2009 | 01.01.2010 | geändert | 2009 S. 278 |
 | § 7 | 28.06.2005 | 01.01.2006 | aufgehoben | 2005 S. 611 |
@@ -231,6 +240,7 @@ Bd. 9 S. 231
 | § 9 Abs. 3 | 28.06.2005 | 01.01.2006 | aufgehoben | 2005 S. 611 |
 | § 9 Abs. 4 | 28.06.2005 | 01.01.2006 | aufgehoben | 2005 S. 611 |
 | § 9 Abs. 5 | 28.06.2005 | 01.01.2006 | aufgehoben | 2005 S. 611 |
+| § 9a | 05.06.2013 | 01.08.2013 | eingefügt | 2013/1-09 |
 | § 10 | 28.06.2005 | 01.01.2006 | totalrevidiert | 2005 S. 611 |
 | § 11 | 28.06.2005 | 01.01.2006 | totalrevidiert | 2005 S. 611 |
 | § 12 | 28.06.2005 | 01.01.2006 | totalrevidiert | 2005 S. 611 |
@@ -239,6 +249,7 @@ Bd. 9 S. 231
 | § 14 Abs. 2 | 05.03.1996 | 01.04.1998 | aufgehoben | 1996 S. 152; 1998 S. 75 |
 | § 14 Abs. 3 | 05.03.1996 | 01.04.1998 | aufgehoben | 1996 S. 152; 1998 S. 75 |
 
-[^1]: AGS Bd. 7 S. 296; Bd. 8 S. 196, 198; Bd. 10 S. 109; Bd. 11 S. 376, 404; Bd. 12 S. 497; Bd. 14 S. 365; 2000 S. 308; 2002 S. 341 (SAR 751.100)
-[^2]: AGS Bd. 5 S. 87
-[^3]: AGS Bd. 5 S. 300; Bd. 8 S. 486
+[^1]: SAR 612.300
+[^2]: AGS Bd. 7 S. 296; Bd. 8 S. 196, 198; Bd. 10 S. 109; Bd. 11 S. 376, 404; Bd. 12 S. 497; Bd. 14 S. 365; 2000 S. 308; 2002 S. 341 (SAR 751.100)
+[^3]: AGS Bd. 5 S. 87
+[^4]: AGS Bd. 5 S. 300; Bd. 8 S. 486
