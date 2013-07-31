@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.621"
 title: "Arrêté concernant l'indemnisation des délégués chargés de la surveillance des apprentissages"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60075/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60076/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11368"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ avril
 2001
 
 Arrêté
-concernant l'indemnisation des délégués
-chargés de la surveillance des apprentissages
+concernant l'indemnisation des délégués chargés de la
+surveillance des apprentissages
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 23 juin 19811);
@@ -61,7 +62,9 @@ de 160 francs la journée, temps de déplacement compris;
 b) une indemnité de déplacement égale au prix d'un billet de 2e classe des
 entreprises de transports publics;
 
-FO 2001 No 28
+o
+
+FO 2001 N 28
 1)
 RSN 414.10
 2)
@@ -102,8 +105,8 @@ objet6).
 Dispositions
 finales
 
-Art. 67) 1Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté qui entre en vigueur au 1er mai 2001.
+Art. 67) 1Le Département de l'éducation et de la famille est chargé de
+l'application du présent arrêté qui entre en vigueur au 1er mai 2001.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -115,6 +118,11 @@ neuchâteloise.
 
 2
 
-Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1er janvier 2005
+er
+
+Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 janvier 2005
 RLN XIV 327
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
