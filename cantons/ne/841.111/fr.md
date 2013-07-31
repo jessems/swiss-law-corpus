@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.111"
 title: "Règlement relatif à l'exécution du décret concernant la participation de l'Etat et des communes à la construction de maisons d'habitation"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/52997/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/225834/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9968"
 format: "pdf"
 ---
@@ -20,13 +20,13 @@ la participation de l'Etat et des communes
 à la construction de maisons d'habitation
 
 Etat au
-24 mai 2006
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'arrêté fédéral concernant les mesures destinées à encourager la
 construction de maisons d'habitation, du 8 octobre 1947;
 vu le décret du Grand Conseil concernant l'octroi d'un quatrième crédit pour la
-participation de l'Etat à la construction de logements, du 26 novembre 19471);
+participation de l'Etat à la construction de logements, du 26 novembre 19472);
 considérant qu'il convient d'éviter dans la mesure du possible que les
 locataires, occupant des appartements dans des immeubles dont la
 construction a été subventionnée en vertu de l'arrêté fédéral du 8 octobre 1947
@@ -60,18 +60,20 @@ du Grand Conseil du 26 novembre 1947 et du règlement d'exécution de ce
 dernier décret du 23 février 1948 restent intégralement applicables.
 
 RLN III 90
-1)
-RSN 841.11
+1) RSN 841.11
 
 1
 
 841.111
-Art. 42) Le Département de la gestion du territoire est chargé de l'application
-du présent règlement, qui entre immédiatement en vigueur, sera publié dans la
-Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 43) Le Département des finances et de la santé est chargé de
+l'application du présent règlement, qui entre immédiatement en vigueur, sera
+publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
-2)
+3)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
