@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1224"
 title: "REGLEMENT über die Anstellung und Weiterbildung der Lehrpersonen an den Volksschulen"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/90487/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/90488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18218"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Anstellung und Weiterbildung der Lehrpersonen
 an den Volksschulen (AWR)
-(vom 12. Februar 2008 1 ; Stand am 1. August 2012)
+(vom 12. Februar 2008 1 ; Stand am 1. August 2013)
 
 Der Regierungsrat und der Erziehungsrat des Kantons Uri,
 gestützt auf Artikel 45 und 48 Absatz 1 der Verordnung vom 22. April 1998
@@ -146,7 +146,8 @@ die Anlaufstufen der entsprechenden Lohnklasse einzureihen.
 geleistete Lektionen ein Jahr als Erfahrung anzurechnen. Die Anrechnung
 dieser Jahre richtet sich nach dem Eintritt in den Schuldienst. Tätigkeiten in
 der Pädagogik verwandten Bereichen wie die Betreuung von Lernenden
-sind zur Hälfte anzurechnen. Pro Jahr Familienarbeit ist ein Vierteljahr anzurechnen.
+und Führungserfahrung sind zur Hälfte anzurechnen. Pro Jahr anderweitige
+Berufserfahrung sowie Familienarbeit ist ein Vierteljahr anzurechnen. 8
 4 Wechselt eine Lehrperson die Schulstufe, sind die auf einer anderen
 Schulstufe geleisteten Jahre angemessen zu berücksichtigen.
 5 Die Bildungs- und Kulturdirektion berät die Gemeinden bei der Einstufung
@@ -162,6 +163,9 @@ ___________
 7
 
 RB 2.4211
+Fassung gemäss RRB und ERB vom 29. Mai 2013 und 4. Juni 2013, in Kraft gesetzt auf
+den 1. August 2013 (AB vom 14. Juni 2013).
+8
 
 3
 
@@ -222,16 +226,16 @@ leistende Pflichtpensum überschritten, richtet sich die Entschädigung nach
 den pauschalen Ansätzen gemäss Artikel 8 Absatz 3.
 3 Der Aufwand für Koordination und Absprachen bei der Betreuung von
 Schülerinnen und Schülern mit dem Status Integrative Sonderschulung (IS)
-wird bei der zuständigen Klassenlehrperson und der betreuenden Lehrperson in schulischer Heilpädagogik mit je einer halben Lektion pro IS Schülerin oder IS Schüler abgegolten. 8
+wird bei der zuständigen Klassenlehrperson und der betreuenden Lehrperson in schulischer Heilpädagogik mit je einer halben Lektion pro IS Schülerin oder IS Schüler abgegolten. 9
 4 Der Aufwand für Koordination und Absprachen wird bei den Lehrpersonen
 in Schulischer Heilpädagogik mit je einer Viertellektion pro betreute Klasse
-abgegolten. 9
+abgegolten. 10
 ___________
-8
+9
 
 Eingefügt durch RRB und ERB vom 10. Mai 2011, in Kraft gesetzt auf den 1. August
 2011 (AB vom 20. Mai 2011).
-9
+10
 Eingefügt durch RRB und ERB vom 18. Oktober 2011, in Kraft gesetzt auf den 1. August
 2012 (AB vom 28. Oktober 2011).
 
@@ -244,9 +248,9 @@ Dienstaltersgeschenke
 
 1 Massgebend für die Berechnung des Dienstaltersgeschenks nach Artikel
 
-49 PV 10 ist bei 20 Jahren der durchschnittliche Anstellungsgrad während
+49 PV 11 ist bei 20 Jahren der durchschnittliche Anstellungsgrad während
 diesen 20 Jahren. Bei den nachfolgenden Dienstaltersgeschenken ist jeweils der durchschnittliche Anstellungsgrad der letzten fünf Jahre zu berücksichtigen.
-2 Ein Dienstaltersgeschenk nach Artikel 49 PV 11 kann mit Einwilligung des
+2 Ein Dienstaltersgeschenk nach Artikel 49 PV 12 kann mit Einwilligung des
 Schulrates in Form von Entlastungslektionen über einen Zeitraum von maximal zwei Jahren bezogen werden. Als Berechnungsgrundlage dient die
 Anzahl der durchschnittlichen Wochenlektionen nach Absatz 1, multipliziert
 mit vier Wochen, wenn das Dienstaltersgeschenk einen Monatslohn beträgt,
@@ -270,7 +274,7 @@ ihrer Berufstätigkeit, um ihre Fach-, Sozial- und Selbstkompetenz im Hinblick a
 Schulleitung mit dem Schulrat, mit den Erziehungsberechtigten und mit weiteren Ausbildungspartnern zusammenzuarbeiten.
 Artikel 12
 
-Kurskosten 12
+Kurskosten 13
 
 1 Der Kanton trägt die Kosten:
 
@@ -281,13 +285,13 @@ c) der Teilnahme an Kursen anderer Anbieter nach vorgängiger Bewilligung
 durch das Amt für Volksschulen;
 d) der schulinternen Weiterbildung inklusive Teamsupervision.
 ___________
-10
+11
 
 RB 2.4211
 RB 2.4211
-12
+13
 Art. 6 VBV
-11
+12
 
 5
 
@@ -300,7 +304,7 @@ ungekündigtes Anstellungsverhältnis voraus.
 Kursen ausserhalb des Kantons. Er wendet hierbei die Entschädigungsansätze für die kantonalen Angestellten an.
 Artikel 13
 
-Pauschale 13
+Pauschale 14
 
 1 Zur Begleichung der Kurskosten stellt der Kanton den Schulen eine Pau-
 
@@ -314,7 +318,7 @@ c) Nachqualifikationen, die mehr als zwanzig Halbtage dauern.
 4 Der Erziehungsrat bestimmt, welche Zusatzausbildungen und Nachqualifikationen beitragsberechtigt sind. Der Regierungsrat legt die Kostenbeteiligung der Lehrpersonen fest.
 Artikel 14
 
-Stellvertretungskosten 14
+Stellvertretungskosten 15
 
 Für die Intensivfortbildung, für Zusatzausbildungen und für Nachqualifikationen, die mehr als zwanzig Halbtage dauern, trägt der Kanton die notwendigen Stellvertretungskosten im Rahmen der zur Verfügung stehenden Mittel.
 In Ausnahmefällen, insbesondere bei der Ausbildung von Schulleitungspersonen, können die Stellvertretungskosten auch bei kürzeren Kursen übernommen werden.
@@ -330,8 +334,8 @@ anzusetzen.
 diese in der unterrichtsfreien Zeit stattfindet.
 
 ___________
-13
 14
+15
 
 Art. 7 und 8 VBV
 Art. 6 und 7 VBV
@@ -346,9 +350,9 @@ Individuelle Weiterbildung
 1 Die Art der individuellen Weiterbildung wird im Gespräch zwischen Lehr-
 
 person und Schulleitung, oder in Schulen ohne Schulleitung zwischen Lehrperson und Schulrat, festgelegt.
-2 Der Umfang der individuellen Weiterbildung richtet sich nach dem Amtsauftrag 15 .
+2 Der Umfang der individuellen Weiterbildung richtet sich nach dem Amtsauftrag 16 .
 3 Für die Intensivfortbildung, für Zusatzausbildungen und für Nachqualifikationen von mehr als zwanzig Halbtagen Dauer schliessen das Amt für
-Volksschulen, die Schule und die teilnehmende Lehrperson eine Vereinbarung mit Treuepflicht ab. Artikel 55 des Personalreglements 16 ist sinngemäss anzuwenden.
+Volksschulen, die Schule und die teilnehmende Lehrperson eine Vereinbarung mit Treuepflicht ab. Artikel 55 des Personalreglements 17 ist sinngemäss anzuwenden.
 4 Die Schulleitung, oder in Schulen ohne Schulleitung der Schulrat, überprüft, ob die Weiterbildungsverpflichtungen erfüllt werden. Sie oder er kann
 Weisungen erteilen.
 2. Abschnitt:
@@ -383,8 +387,8 @@ a) in der Teilnahme an einem organisierten Angebot einer Pädagogischen
 Hochschule;
 b) aus einem individuellen, bewilligungspflichtigen Projekt.
 ___________
-15
 16
+17
 
 RB 10.1212
 RB 2.4213
@@ -415,14 +419,13 @@ Artikel 21
 
 Kosten und Kostenbeteiligung
 
-1 Die maximalen Kosten ohne Stellvertretungskosten dürfen die Kosten des
+1 Die Kosten der Intensivfortbildung dürfen 10 000 Franken nicht überstei-
 
-organisierten Angebots einer Pädagogischen Hochschule nicht übersteigen.
-Lehrpersonen haben sich mit 900 Franken und durch Tragung der
-entstehenden Spesen an den Kosten der Intensivfortbildung zu beteiligen.
-
-2 Die
-
+gen (ohne Stellvertretungskosten und ohne Spesen). Das gilt auch, wenn
+die Intensivfortbildung andere Weiterbildungsangebote wie beispielsweise
+einen Sprachaufenthalt einschliesst.
+2 Die Lehrpersonen haben sich mit 10 Prozent an den Kosten nach Absatz
+1 zu beteiligen. Sie haben ausserdem sämtliche Spesen zu tragen. 18
 4. Kapitel:
 
 SCHLUSSBESTIMMUNGEN
@@ -431,7 +434,7 @@ Artikel 22
 
 Rechtsschutz
 
-Der Rechtsschutz richtet sich nach dem Schulgesetz 17 .
+Der Rechtsschutz richtet sich nach dem Schulgesetz 19 .
 Artikel 23
 
 Aufhebung bisherigen Rechts
@@ -444,15 +447,18 @@ die Volksschulen (Beitragsreglement)
 c) Richtlinien vom 10. Januar 1996 für Lehrkräfte, die an berufsbegleitenden Ausbildungskursen teilnehmen
 d) Richtlinien vom 19. Oktober 1983 für die Gewährung von unbezahltem
 Lehrerurlaub
-e) Weisungen vom 12. September 1984 für die Lehrerfortbildung Volksschule
 ___________
-17
+18
 
+Fassung gemäss RRB und ERB vom 29. Mai 2013 und 4. Juni 2013, in Kraft gesetzt auf
+den 1. August 2013 (AB vom 14. Juni 2013).
+19
 RB 10.1111
 
 8
 
 10.1224
+e) Weisungen vom 12. September 1984 für die Lehrerfortbildung Volksschule
 Artikel 24 Inkrafttreten
 Dieses Reglement tritt rückwirkend auf den 1. Januar 2008 in Kraft.
 Im Namen des Regierungsrats
