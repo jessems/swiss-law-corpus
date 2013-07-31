@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "213.31"
 title: "Règlement du service de protection de l'adulte et de la jeunesse"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/62603/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62606/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11844"
 format: "pdf"
 ---
@@ -19,18 +19,14 @@ du service de protection de l'adulte et de la jeunesse1)
 
 Etat au
 er
-1 juillet 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-2)
-
-vu les articles 269c, 290, 314a, 316 et 317 du code civil suisse ;
+vu les articles 269c, 290, 314a, 316 et 317 du code civil suisse2);
 vu les articles 12a, alinéa 1, et 12b de la loi concernant l'introduction du code
-3)
-civil suisse, du 22 mars 1910 ;
+civil suisse, du 22 mars 19103);
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-4)
-22 mars 1983 ;
+22 mars 19834);
 sur la proposition du conseiller d'Etat, chef du Département des finances et
 des affaires sociales,
 arrête:
@@ -45,8 +41,7 @@ difficulté.
 Il est en outre:
 
 a) l'autorité de surveillance prévue par l'ordonnance
-6)
-d'intermédiaire en vue de l'adoption, du 28 mars 1973 ;
+d'intermédiaire en vue de l'adoption, du 28 mars 19736);
 
 sur
 
@@ -58,7 +53,7 @@ surveillance définies dans l'ordonnance réglant le placement d'enfants, du
 Organisation
 
 Art. 28) 1Le service de protection de l'adulte et de la jeunesse relève du
-Département de la santé et des affaires sociales.
+Département de l'éducation et de la famille.
 2
 
 Il dispose de bureaux à Neuchâtel et à La Chaux-de-Fonds.
@@ -68,8 +63,7 @@ Tâches
 Art. 39) 1Le service de protection de l'adulte et de la jeunesse a notamment
 pour tâches:
 1. de protéger les mineurs en difficulté ou en danger;
-2. de signaler aux autorités compétentes les cas de mineurs ou d'adultes
-nécessitant une intervention;
+
 1)
 
 er
@@ -91,9 +85,12 @@ RS 211.221.36
 7)
 RS 211.222.338
 8)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 juin 2011 (FO 2011 N° 27) avec
 er
-effet au 1 juillet 2011
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011. La désignation
+du département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+er
+31), avec effet au 1 août 2013.
 9)
 er
 Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
@@ -101,6 +98,8 @@ Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 1
 
 213.31
+2. de signaler aux autorités compétentes les cas de mineurs ou d'adultes
+nécessitant une intervention;
 3. de procéder aux enquêtes ordonnées par les tribunaux et les autorités de
 tutelle;
 4. d'exécuter les tâches qui lui sont confiées par le Conseil d'Etat, les
@@ -127,9 +126,9 @@ d'exécution.
 Mesures
 d'urgence
 
-Art. 410) Le service de protection de l'adulte et de la jeunesse prend au
-besoin les mesures d'urgence nécessaires pour assurer la protection des
-enfants et des adolescents.
+Art. 410) Le service de protection de l'adulte et de la jeunesse prend au besoin
+les mesures d'urgence nécessaires pour assurer la protection des enfants et
+des adolescents.
 
 Collaboration
 
