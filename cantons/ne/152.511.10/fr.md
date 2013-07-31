@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.10"
 title: "Règlement concernant les traitements de la fonction publique"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/56825/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56827/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10761"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les traitements de la fonction publique (RTFP)
 
 Etat au
 er
-1 janvier 2013
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -135,31 +135,7 @@ Fr.
 1
 b) échelons
 
-110.800.— 125.845.—
-105.220.— 119.507,50
-99.830.— 113.385.—
-94.630.— 107.480.—
-89.610.— 101.780.—
-84.770.— 96.282,50
-80.080.—
-90.955.—
-75.590.—
-85.855.—
-71.240.—
-80.915.—
-67.040.—
-76.145.—
-62.990.—
-71.545.—
-59.090.— 67.112,50
-55.310.— 62.822,50
-51.680.—
-58.695.—
-48.160.—
-54.700.—
-44.780.— 50.857,50
-
-Début 3e
+Début 4e
 quartile
 Fr.
 
@@ -184,10 +160,10 @@ Fr.
 67.780.—
 56.935.— 63.012,50
 
-premier quart ...........................................
-deuxième quart ........................................
-troisième quart ........................................
-dernier quart ............................................
+premier quart .........................................................
+deuxième quart ......................................................
+troisième quart .......................................................
+dernier quart ..........................................................
 
 Maximum
 Fr.
@@ -217,14 +193,37 @@ Art. 83) L'échelle des traitements des membres de la direction des
 établissements d'enseignement public cantonaux est fixée comme suit (base
 2012):
 Classe
-
 Classe
 
 3)
 
 2
 
-Début 4e
+110.800.— 125.845.—
+105.220.— 119.507,50
+99.830.— 113.385.—
+94.630.— 107.480.—
+89.610.— 101.780.—
+84.770.— 96.282,50
+80.080.—
+90.955.—
+75.590.—
+85.855.—
+71.240.—
+80.915.—
+67.040.—
+76.145.—
+62.990.—
+71.545.—
+59.090.— 67.112,50
+55.310.— 62.822,50
+51.680.—
+58.695.—
+48.160.—
+54.700.—
+44.780.— 50.857,50
+
+Début 3e
 quartile
 Fr.
 
@@ -252,36 +251,31 @@ D4
 D5
 D6
 
-.............................................
-.............................................
-.............................................
-.............................................
-.............................................
-.............................................
+............................................
+............................................
+............................................
+............................................
+............................................
+............................................
 
 Minimum
-
-Maximum
-
 Fr.
-
-Fr.
-
 154'944.–
 142'623.–
 133'831.–
 126'787.–
 123'258.–
 119'730.–
+er
 
+Maximum
+Fr.
 179'566.–
 167'245.–
 158'453.–
 151'409.–
 147'880.–
 144'352.–
-
-er
 
 Modifié par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
 
@@ -304,7 +298,7 @@ traitement
 b) changement de
 fonction
 
-.............................................
+............................................
 
 Minimum
 
@@ -349,13 +343,6 @@ a) échelle
 Art. 10 L'échelle des traitements des membres du personnel enseignant est
 fixée comme suit (base 2001):
 Classe
-
-Minimum
-Fr.
-
-Maximum
-Fr.
-
 Hors classe a .............................................
 Classe
 1a ..........................................
@@ -376,6 +363,10 @@ Classe
 16a ..........................................
 17a ..........................................
 
+4)
+
+Minimum
+Fr.
 101.675.–
 98.876.–
 96.077.–
@@ -395,6 +386,8 @@ Classe
 56.891.–
 54.092.–
 
+Maximum
+Fr.
 122.813.–
 120.014.–
 117.215.–
@@ -413,8 +406,6 @@ Classe
 80.828.–
 78.029.–
 75.230.–
-
-4)
 
 er
 
@@ -457,13 +448,11 @@ Tarif B ........................................................
 
 Minimum
 Fr.
-
-Maximum
-Fr.
-
 149.854.–
 130.577.–
 
+Maximum
+Fr.
 170.984.–
 151.706.–
 
@@ -516,7 +505,6 @@ des renseignements obtenus lors de l'entretien d'embauche.
 
 Il ne peut être fixé dans le dernier quart de la rémunération prévue qu'avec
 l'accord du ou de la chef-fe du département.
-
 5)
 
 4
@@ -629,15 +617,13 @@ le traitement est maintenu.
 Membres de
 Art. 23a6) 1Le traitement initial des membres de direction de la scolarité
 direction de la
-obligatoire est fixé par le département de l'éducation, de la culture et des
+obligatoire est fixé par le Département de l'éducation et de la famille (ci-après:
 scolarité
-sports (ci-après: le DECS) sur la base du dossier de candidature et des
+le DEF) sur la base du dossier de candidature et des renseignements obtenus.
 obligatoire
-renseignements obtenus.
 1. Fixation du
-traitement initial 2
-
-Le traitement initial d'un membre de direction est déterminé comme suit:
+2
+traitement initial Le traitement initial d'un membre de direction est déterminé comme suit:
 
 a) Si le salaire du ou de la candidat-e est inférieur au montant minimum de la
 classe de la fonction, le traitement initial est fixé à l'échelon trois de ladite
@@ -659,7 +645,7 @@ traitement qui lui serait attribué, à fonction égale, dans l'enseignement
 neuchâtelois.
 e) La fixation d'un traitement initial d'un montant supérieur à l'échelon dix de la
 classe de la fonction est soumise à l'autorisation de l'autorité d'engagement
-et du ou de la chef-fe du DECS.
+et du ou de la chef-fe du DEF.
 2. Échelons
 
 Art. 23b7) 1La différence entre le minimum et le maximum d'une classe
@@ -674,24 +660,30 @@ l'augmentation ordinaire de l'échelon intervient.
 Lorsque l'absence dépasse une année, le nombre d'échelons est bloqué dès
 le début de la deuxième année et jusqu'à l'année au cours de laquelle les
 fonctions ont été reprises.
-Membres du
-Art. 24 Le traitement initial d'un membre du personnel enseignant correspond
-personnel
-en règle générale au traitement minimum de la classe inférieure prévue pour la
-enseignant
-a) traitement initial fonction.
+
 6)
+
 7)
 
 6
 
 er
 
-Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
+Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013. Dans
+tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A
+fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26
+er
+juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 er
 Introduit par A du 19 décembre 2012 (FO 2012 N°51) avec effet au 1 janvier 2013
 
 152.511.10
+Membres du
+Art. 24 Le traitement initial d'un membre du personnel enseignant correspond
+personnel
+en règle générale au traitement minimum de la classe inférieure prévue pour la
+enseignant
+a) traitement initial fonction.
 b) passage dans
 la classe
 supérieure
@@ -749,9 +741,7 @@ enseignant que le barème de l'article 26a.
 Art. 26c10) Le même barème est appliqué au personnel enseignant ne
 possédant pas tous les titres légaux pour l'attribution et l'acquisition des
 annuités de haute-paie.
-Art. 26d11) Pour les maîtres entrant en fonction et ayant été préalablement
-assistants de l'Université de Neuchâtel, deux annuités de haute-paie
-d'assistant équivalent à une annuité de haute-paie d'enseignant.
+
 8)
 
 Introduit par A du 27 août 2008 (FO 2008 N° 41)
@@ -763,6 +753,9 @@ Introduit par A du 27 août 2008 (FO 2008 N° 41)
 7
 
 152.511.10
+Art. 26d11) Pour les maîtres entrant en fonction et ayant été préalablement
+assistants de l'Université de Neuchâtel, deux annuités de haute-paie
+d'assistant équivalent à une annuité de haute-paie d'enseignant.
 Art. 26e12) Des hautes-paies supplémentaires peuvent être attribuées aux
 enseignants provenant de l'industrie, de l'artisanat ou du commerce pour tenir
 compte de l'expérience professionnelle des intéressés.
@@ -823,12 +816,6 @@ titulaires de fonctions publiques bénéficient de tout ou partie de leur traite
 pendant:
 a) 180 jours durant l’engagement provisoire;
 b) 720 jours dès la nomination.
-2
-
-Aussi longtemps que 180 jours d’absence totale ou partielle par période de
-900 jours ne sont pas totalisés, le traitement est servi sans réduction. Dès le
-181e jour d’absence totale ou partielle, le traitement correspondant aux
-absences du/de la titulaire est servi à 80%.
 
 11)
 
@@ -841,6 +828,12 @@ Teneur selon A du 2 mai 2007 (FO 2007 N° 33)
 8
 
 152.511.10
+2
+
+Aussi longtemps que 180 jours d’absence totale ou partielle par période de
+900 jours ne sont pas totalisés, le traitement est servi sans réduction. Dès le
+181e jour d’absence totale ou partielle, le traitement correspondant aux
+absences du/de la titulaire est servi à 80%.
 3
 
 Lorsque la maladie ou l'accident sont d'origine professionnelle au sens de la
@@ -910,12 +903,6 @@ l'Etat
 Art. 34 1Le droit au traitement est réduit ou supprimé lorsque le ou la titulaire
 de fonction publique a, par faute grave, causé, entretenu ou aggravé la
 maladie ou l'accident dont il ou elle a été victime.
-2
-
-Commet notamment une faute grave le ou la titulaire de fonction publique qui,
-sans excuse valable, ne se soumet pas à un traitement médical propre à lui
-faire recouvrer tout ou partie de sa capacité de travail ou ne prend pas les
-
 14)
 
 RS 832.20
@@ -927,6 +914,11 @@ RSN 410.423.10
 9
 
 152.511.10
+2
+
+Commet notamment une faute grave le ou la titulaire de fonction publique qui,
+sans excuse valable, ne se soumet pas à un traitement médical propre à lui
+faire recouvrer tout ou partie de sa capacité de travail ou ne prend pas les
 mesures de réadaptation professionnelle que l'on peut exiger raisonnablement
 d'elle ou de lui.
 3
@@ -1046,15 +1038,33 @@ place jusqu'au 1er juin 2013.
 La commission Classidir-EO se compose:
 
 a) d'un-e représentant-e du syndicat des services publics (SSP);
-b) d'un-e représentant-e du syndicat autonome des enseignant-e-s
+b) d'un-e représentant-e du
 neuchâtelois-e-s (SAEN);
+
+syndicat
+
+autonome
+
+des
+
+enseignant-e-s
+
 c) d'un-e spécialiste de l'évaluation de fonction du service des ressources
 humaines de l'Etat (SRHE) ;
 d) d'un-e représentant-e du service de l’enseignement obligatoire (SEO);
-e) d’un-e représentant-e des autorités scolaires communales ou
+e) d’un-e représentant-e
 intercommunales.
-
 17)
+
+des
+
+autorités
+
+scolaires
+
+communales
+
+ou
 
 er
 
