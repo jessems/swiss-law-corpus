@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "721.1"
 title: "Arrêté d'exécution de la loi sur le registre neuchâtelois des architectes, des ingénieurs civils, des urbanistes et des aménagistes"
 lang: "fr"
-version: "1997-01-01"
-source: "https://www.lexfind.ch/tolv/60420/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226166/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11434"
 format: "pdf"
 ---
@@ -19,6 +19,9 @@ de la loi sur le registre neuchâtelois des architectes,
 des ingénieurs civils, des urbanistes et des aménagistes
 (Arrêté sur le registre)
 
+Etat au
+1er août 2013
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le registre neuchâtelois des architectes, des ingénieurs civils, des
 urbanistes et des aménagistes (Loi sur le registre), du 25 mars 19961);
@@ -29,7 +32,7 @@ arrête:
 Département
 compétent
 
-Article premier 1Le Département de la gestion du territoire (ci-après: le
+Article premier2) 1Le Département des finances et de la santé (ci-après: le
 département) est chargé de l'application de la loi sur le registre neuchâtelois
 des architectes, des ingénieurs civils, des urbanistes et des aménagistes (Loi
 sur le registre), du 25 mars 1996, et de ses dispositions d'exécution.
@@ -81,19 +84,23 @@ c) la catégorie professionnelle dans laquelle il entend être inscrit, cas éch
 l'extension des effets de l'inscription qu'il sollicite pour l'exécution de
 mandats étrangers au domaine de compétence reconnu à sa catégorie
 professionnelle.
-Pièces à produire
 
-Art. 4 La demande doit être accompagnée:
 FO 1996 No 79
-1)
-RSN 721.0
+1) RSN 721.0
+2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 1
 
 721.1
+Pièces à produire
+
+Art. 4 La demande doit être accompagnée:
 a) des diplômes, certificats, titres et autres attestations nécessaires;
 b) d'un extrait du casier judiciaire central suisse ou du casier judiciaire du
 canton d'origine du requérant.
+
 Instruction
 
 Art. 5 1L'architecte cantonal peut requérir tous autres renseignements ou
@@ -133,7 +140,7 @@ Architectes
 
 Art. 8 1Les personnes inscrites au registre en qualité d'architectes sont
 autorisées à établir et à signer les plans de construction exigés par la loi sur
-les constructions (LConstr.), du 25 mars 19962), et à assurer la direction des
+les constructions (LConstr.), du 25 mars 19963), et à assurer la direction des
 travaux.
 2
 
@@ -168,14 +175,14 @@ Emoluments
 
 Art. 12 Il est perçu un émolument:
 a) de 250 francs pour l'inscription d'une personne au registre;
-b) de 100 à 500 francs pour sa radiation;
-2)
+3)
 
 2
 
 RSN 720.0
 
 721.1
+b) de 100 à 500 francs pour sa radiation;
 c) de 50 à 200 francs pour l'octroi ou le refus d'une autorisation particulière.
 Dispositions
 transitoires
@@ -204,8 +211,7 @@ catégorie professionnelle, et doit être accompagnée des diplômes, certificat
 titres et autres attestations nécessaires.
 c) pour les
 Art. 15 1Les personnes qui ne satisfont pas aux nouvelles exigences peuvent
-personnes qui
-obtenir un délai de trois ans au plus pour s'adapter, cas échéant pour
+personnes qui obtenir un délai de trois ans au plus pour s'adapter, cas échéant pour
 ne satisfont pas
 compléter leur formation.
 aux nouvelles
