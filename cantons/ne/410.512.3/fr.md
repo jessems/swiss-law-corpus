@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.512.3"
 title: "Arrêté relatif à l'aide aux élèves en difficulté dans la scolarité obligatoire"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/56711/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56712/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10739"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ mai
 1997
 
 Arrêté
-relatif à l'aide aux élèves en difficulté
-dans la scolarité obligatoire
+relatif à l'aide aux élèves en difficulté dans la scolarité
+obligatoire
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'école enfantine, du 17 octobre 19831);
@@ -59,7 +60,9 @@ D'autres formes d'aides peuvent, cas échéant, être prises en considération.
 Art. 24) Le service de l'enseignement obligatoire répartit cette aide aux
 communes et il la coordonne.
 
-FO 1997 No 35
+o
+
+FO 1997 N 35
 1)
 RSN 401.1
 2)
@@ -71,11 +74,11 @@ Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
 
-412.512.3
+410.512.3
 Art. 35) Les membres du personnel enseignant appelés à apporter l'aide aux
 élèves en difficulté doivent être en possession d'un titre d'enseignement et ils
 ont droit à une formation complémentaire organisée par le Département de
-l'éducation, de la culture et des sports (ci-après: le département).
+l'éducation et de la famille (ci-après: le département).
 Art. 4 Pour des fonctions itinérantes, des frais de déplacement sont
 remboursés au personnel appelé à dispenser l'aide aux élèves en difficulté.
 
@@ -115,6 +118,7 @@ neuchâteloise.
 L'entrée en vigueur porte au début de l'année scolaire 1997–1998.
 
 5)
+
 6)
 7)
 8)
@@ -122,7 +126,10 @@ L'entrée en vigueur porte au début de l'année scolaire 1997–1998.
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
