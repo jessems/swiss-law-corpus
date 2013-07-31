@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.127"
 title: "Règlement concernant la maturité spécialisée travail social de l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/64247/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64250/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12299"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ supérieure Numa-Droz du Lycée Jean-Piaget1)
 
 Etat au
 er
-1 janvier 2013
+1 août 2013
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports de la République et Canton de Neuchâtel
@@ -34,10 +34,9 @@ CHAPITRE PREMIER
 Dispositions générales
 Principe
 
-Article premier2) 1Le Département de l'éducation, de la culture et des sports
-(ci-après: le département) délivre un certificat de maturité spécialisée travail
-social (ci-après: MSTS) aux candidats qui ont suivi et réussi l'ensemble des
-stages pratiques et le travail de maturité spécialisée.
+Article premier2) 1Le Département de l'éducation et de la famille (ci-après: le
+département) délivre un certificat de maturité spécialisée travail social (ciaprès: MSTS) aux candidats qui ont suivi et réussi l'ensemble des stages
+pratiques et le travail de maturité spécialisée.
 2
 
 La MSTS est une formation d'une année destinée aux étudiants certifiés d'une
@@ -65,12 +64,19 @@ séparée;
 – un travail de maturité en lien avec le domaine social.
 
 1)
-2)
 
 er
 
-Modifié par A du 21 novembre 2012 (FO 2012 N°48) avec effet au 1 janvier 2013
-Modifié par A du 21 novembre 2012 (FO 2012 N°48) avec effet au 1er janvier 2013
+Teneur selon A du 21 novembre 2012 (FO 2012 N°48) avec effet au 1 janvier 2013
+o
+FO 2011 N 10
+2)
+er
+Teneur selon A du 21 novembre 2012 (FO 2012 N°48) avec effet au 1 janvier 2013. Dans
+tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A
+fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26
+er
+juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -152,13 +158,14 @@ Travail de maturité Art. 11
 
 Le travail de maturité est réalisé dans le domaine social et
 approfondit une problématique en lien avec le stage spécifique.
-2
-
-Il se compose de deux parties:
 
 2
 
 411.127
+2
+
+Il se compose de deux parties:
+
 – le rapport de stage spécifique évalué dans le cadre de la validation de la
 pratique professionnelle, dont il représente une des composantes;
 – un travail de recherche et une analyse réflexive approfondie à partir d'une
@@ -206,11 +213,13 @@ Art. 14 La MSTS est obtenue si les stages pratiques ont été réussis et
 validés et si le travail de maturité, rédigé, rendu dans les délais et défendu, a
 obtenu au moins la mention "suffisant".
 
-Echec au stage ou Art. 15 1Un échec au stage
-travail insuffisant spécialisée. Il doit être refait.
+Echec au stage ou Art. 15
+travail insuffisant
 
-spécifique implique un échec à la maturité
+1
 
+Un échec au stage spécifique implique un échec à la maturité
+spécialisée. Il doit être refait.
 2
 
 Un travail de maturité insuffisant implique un échec à la maturité spécialisée.
@@ -241,7 +250,6 @@ le sujet et l'appréciation du travail de maturité;
 la validation des stages pratiques;
 la signature de la direction de l'école et du département, ainsi que le lieu et
 la date.
-
 3
 
 411.127
@@ -250,8 +258,7 @@ recours
 
 Art. 17 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours, en deux exemplaires, dans un délai de 30 jours,
-auprès du Département de l'éducation, de la culture et des sports, Château,
-2001 Neuchâtel.
+auprès du département.
 2
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
@@ -272,7 +279,7 @@ Le présent règlement entre en vigueur à la rentrée scolaire 2011-
 2
 
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil
-systématique de la législation neuchâteloise.
+systématique de la législation neuchâteloise
 
 3)
 
