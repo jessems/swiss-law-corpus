@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.115"
 title: "Arrêté approuvant la convention conclue entre les cantons du Jura et de Neuchâtel et l'Hôpital de La Chaux-de-Fonds"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/62107/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62108/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11739"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ du Jura et de Neuchâtel
 et l'Hôpital de La Chaux-de-Fonds
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi de santé, du 6 février 1995, notamment son article 71);
@@ -38,16 +39,21 @@ patients franc-montagnards à l'Hôpital de La Chaux-de-Fonds, conclue le 10
 décembre 1996 entre ledit hôpital et les cantons du Jura et de Neuchâtel, ainsi
 que son avenant No 1, sont approuvés.
 Art. 2 Le présent arrêté porte effet au 1er janvier 1997.
-Art. 33) Le Département de la santé et des affaires sociales est chargé de
+Art. 33) Le Département des finances et de la santé est chargé de
 l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
 au Recueil de la législation neuchâteloise.
 
-FO 1997 No 20
+o
+
+FO 1997 N 20
 1)
 RSN 800.1
 2)
 RSN 802.10
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
