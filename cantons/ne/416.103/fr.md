@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.103"
 title: "Arrêté concernant la rémunération des chargés de cours et des chargés d'enseignement de l'Université"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/58660/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58663/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11089"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ juin
 1993
 
 Arrêté
-concernant la rémunération des chargés de cours
-et des chargés d'enseignement de l'Université
+concernant la rémunération des chargés de cours et des
+chargés d'enseignement de l'Université
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'Université, du 17 juin 19631);
@@ -34,10 +35,11 @@ Article premier4) Les chargés de cours nommés par le Conseil d'Etat pour
 assurer un enseignement régulier sont rétribués à raison de 10.800 francs à
 12.200 francs l'heure hebdomadaire annuelle.
 Art. 25) Les chargés d'enseignement nommés par le Département de
-l'éducation, de la culture et des sports pour un enseignement temporaire sont
-rétribués à raison de 9000 francs l'heure hebdomadaire annuelle.
-Art. 36) Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté. Il règle les cas spéciaux.
+l'éducation et de la famille (ci-après: le département) pour un enseignement
+temporaire sont rétribués à raison de 9.000 francs l'heure hebdomadaire
+annuelle.
+Art. 3 Le département est chargé de l'application du présent arrêté. Il règle
+les cas spéciaux.
 Art. 4
 
 1
@@ -49,7 +51,9 @@ Le présent arrêté est applicable à partir du 1er octobre 1993.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 1993 No 49
+o
+
+FO 1993 N 49
 1)
 RLN III 306; actuellement L du 26 juin 1996 (RSN 416.10)
 2)
@@ -57,10 +61,13 @@ RLN VII 984; actuellement L du 28 juin 1995 (RSN 152.510)
 3)
 RLN III 556; actuellement R du 10 septembre 1997 (RSN 416.101)
 4)
-Teneur selon A du 30 août 1995 (FO 1995 No 76)
+o
+Teneur selon A du 30 août 1995 (FO 1995 N 76)
 5)
-Teneur selon A du 30 août 1995 (FO 1995 N° 76) et A du 24 mai 2006 (FO 2006 N° 39)
-6)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 30 août 1995 (FO 1995 N° 76). Dans tout le texte, la désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+er
+31), avec effet au 1 août 2013.
 
 1
