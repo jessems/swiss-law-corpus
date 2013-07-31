@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.211"
 title: "Vollzugsverordnung zur Verordnung über die Volksschule"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/84981/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/84983/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17223"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Vollzugsverordnung zur Verordnung über die Volksschule (VVzVSV)
 
 Der Regierungsrat des Kantons Schwyz,
 gestützt auf §§ 21, 25, 29, 32, 59, 68 der Verordnung über die Volksschule
-vom 19. Oktober 2005,2
+vom 19. Oktober 2005, 2
 
 beschliesst:
 I. Volksschule
@@ -28,25 +28,25 @@ Klassengrösse
 
 Es gelten folgende Richtzahlen für die Klassengrössen:
 a) Kindergarten
-25
+22
 b) Primarschule
-25
+22
 c) Einführungsklasse
 14
 d) Besondere Klasse (Kleinklasse, Lerngruppe)
 14
 e) Dreiteilige Sekundarstufe I
 − Sekundarschule
-25
+22
 − Realschule
-25
+18
 − Besondere Klasse (Werkschule, Lerngruppe)
 14
 f) Kooperative Sekundarstufe I
 − Höhere Ansprüche
-25
+22
 − Mittlere Ansprüche
-25
+18
 − Besondere Klasse (Grundansprüche, Lerngruppe)
 14
 g) Sonderschulen
@@ -73,13 +73,14 @@ e) im Bezirk Küssnacht: Küssnacht;
 f) im Bezirk Höfe: Wollerau, Freienbach und Pfäffikon.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2014
 
 1
 
 611.211
 Bei ausgewiesenem Bedürfnis kann, unter Berücksichtigung des Verfahrens
 nach § 21 Abs. 3 der Verordnung über die Volksschule, der Regierungsrat weitere Schulorte festlegen.
+
 2
 
 §3
@@ -101,7 +102,6 @@ entlastete Schulträger ein Schulgeld leistet.
 
 Spitalschulung, Einzelunterricht
 
-1
 Der Schulträger übernimmt die Kosten für den Unterricht, den ein Kind auf
 Grund eines Spital- oder Klinikaufenthalts in einer solchen Institution erhält. Der
 Schulrat hat vorgängig eine Kostengutsprache zu erteilen.
@@ -111,6 +111,7 @@ gesundheitlichen Gründen und gemäss ärztlicher Bestätigung mehr als vier
 Wochen nicht besuchen können, organisiert der Schulträger angemessenen
 Unterricht und übernimmt Kosten, die höchstens dem Doppelten des gewichteten Durchschnittswertes der Kosten pro Schulkind nach Gemeindefinanzstatistik
 entsprechen.
+1
 
 II. Sonderpädagogisches Angebot der Schulträger
 §5
@@ -198,7 +199,7 @@ Die Klassenlehrperson oder die Abteilung Schulpsychologie können im Einverstän
 Schulleitung stellen.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2014
 
 3
 
@@ -254,9 +255,10 @@ Der Regierungsrat legt jährlich für das kommende Rechnungsjahr die notwendigen
 
 c) Beitrag der Erziehungsberechtigten
 
-1
 Bei Sonderschulung in einer Tagesschule oder in einem Internat leisten die
 Erziehungsberechtigten einen Beitrag, der sich an den durchschnittlichen Aufwendungen einer Familie für die Verpflegung und Unterkunft eines Kindes orientiert.
+
+1
 
 4
 
@@ -267,7 +269,7 @@ Wenn ein Kind nicht das ganze Schuljahr in einer Sonderschule verbringt, wird
 der jährliche Beitrag anteilmässig nach Schulwochen berechnet.
 4
 Entrichtet die Invalidenversicherung bei interner Sonderschulung an die Erziehungsberechtigten eine halbe Hilflosenentschädigung und einen Kostgeldbeitrag
-gemäss Art. 42ter Abs. 2 des Bundesgesetzes über die Invalidenversicherung,12
+gemäss Art. 42ter Abs. 2 des Bundesgesetzes über die Invalidenversicherung, 12
 erhöht sich der Beitrag der Erziehungsberechtigten gemäss Abs. 1 um diese
 Beträge.
 5
@@ -315,7 +317,7 @@ Sie nimmt insbesondere folgende Aufgaben wahr:
 - Vorbereiten der langfristigen Planung der Schulangebote;
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2014
 
 5
 
@@ -348,13 +350,13 @@ die integrative Förderung in Abweichung von § 8 Abs. 2 minimal 0.12 und maxima
 
 Aufhebung und Änderung bisherigen Rechts
 
+1
 Mit dem Inkrafttreten dieses Beschlusses werden der Regierungsratsbeschluss
 betreffend den Vollzug der Verordnung über die Volksschulen (Volksschul-Statut)
-vom 18. Februar 197417 und die Verordnung über die Verteilung der Kosten der
-Sonderschulung vom 21. April 199818 aufgehoben.
+vom 18. Februar 1974 17 und die Verordnung über die Verteilung der Kosten der
+Sonderschulung vom 21. April 1998 18 aufgehoben.
 2
-Die Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 10. Dezember 200219 wird wie folgt geändert:
-1
+Die Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule vom 10. Dezember 2002 19 wird wie folgt geändert:
 
 § 8a
 Weiterbildung
@@ -370,34 +372,38 @@ Die Kurskosten der vom Erziehungsrat obligatorisch erklärten Weiterbildungskurs
 Die Kursspesen tragen die teilnehmenden Lehrpersonen.
 § 8b
 Zusatzausbildung
-1
 Der Kanton übernimmt bei Zusatzausbildungen von Lehrkräften das Schulgeld
 gemäss den geltenden Bestimmungen des entsprechenden Schulgeldabkommens oder Konkordates, dem er beigetreten ist.
+
+1
+
 6
 
 611.211
 
-An den Schulkosten für Zusatzausbildungen, die nicht Bestandteil eines Schulgeldabkommens oder Konkordates sind, kann sich der Kanton zu höchstens
-einem Drittel beteiligen, sofern der Schulträger gleich hohe Beiträge leistet.
+An den Schulkosten für Zusatzausbildungen, die nicht Bestandteil eines
+Schulgeldabkommens oder Konkordates sind, kann sich der Kanton zu höchstens einem Drittel beteiligen, sofern der Schulträger gleich hohe Beiträge leistet.
+
 2
 
 § 23
 
 Veröffentlichung, Inkrafttreten
 
-Dieser Beschluss tritt am 1. August 200620 in Kraft.
+Dieser Beschluss tritt am 1. August 2006 20 in Kraft.
 Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 1
 2
 
 1
+
 GS 21-69 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159c) vom 17.
-Juni 2008 (GS 22-17 und Departementsreform, GS 22-22w) und vom 25. November 2008 (GS
-22-46).
+Juni 2008 (GS 22-17 und Departementsreform, GS 22-22w), vom 25. November 2008 (GS 2246) und vom 26. Juni 2013 (GS 23-42).
 2
 SRSZ 611.210.
 3
-Abs. 3 in der Fassung vom 17. Juni 2008.
+Abs. 1 Bst. a, b, e und f in der Fassung vom 26. Juni 2012; Abs. 3 in der Fassung vom 17.
+Juni 2008.
 4
 Abs. 1 Bst. a in der Fassung vom 17. Juni 2008.
 5
@@ -432,9 +438,10 @@ GS 19-304.
 GS 20-319.
 20
 Abl 2006 1064; Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007
-2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1326, 1339) und vom 25. November
-2008 am 1. Januar 2008 (Abl 2008 2503) in Kraft getreten.
+2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1326, 1339), vom 25. November 2008
+am 1. Januar 2008 (Abl 2008 2503) und vom 26. Juni 2012 am 1. August 2013 (Abl 2012
+1626) in Kraft getreten.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2014
 
 7
