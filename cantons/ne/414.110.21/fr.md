@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.21"
 title: "Règlement des études pour la formation à plein temps (trois ans, voie CFC, créateur-créatrice de vêtements) de l'Ecole d'arts appliqués du Centre interrégional de formation des Montagnes neuchâteloises"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/63612/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63614/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12137"
 format: "pdf"
 ---
@@ -15,14 +15,14 @@ février
 2007
 
 Règlement
-des études pour la formation à plein temps
-(trois ans, voie CFC, créateur-créatrice de vêtements)
-de l'Ecole d'arts appliqués du Centre interrégional de
-formation des Montagnes neuchâteloises
+des études pour la formation à plein temps (trois ans, voie
+CFC, créateur-créatrice de vêtements) de l'Ecole d'arts
+appliqués du Centre interrégional de formation des
+Montagnes neuchâteloises
 
 Etat au
 er
-1 août 2011
+1 août 2013
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -135,10 +135,10 @@ arrêtées par la direction de l'école.
 Transfert en cours
 d'études
 
-Art. 6 1Une éventuelle réorientation dans une autre filière de formation en
+Art. 68) 1Une éventuelle réorientation dans une autre filière de formation en
 cours d'études est possible pour autant qu'elle respecte les directives du
-Département de l'éducation, de la culture et des sports (DECS) concernant les
-passerelles entre les filières du secondaire 2.
+Département de l'éducation et de la famille (ci-après: le département)
+concernant les passerelles entre les filières du secondaire 2.
 2
 
 Les modalités de transfert internes à l'école sont fixées dans des directives
@@ -146,14 +146,12 @@ arrêtées par la direction de l'école.
 
 TITRE III
 Système de notation
-Notation
-
-Art. 7 1A l'exception de l'éducation physique et sportive, toutes les branches
-qui figurent au plan d'études cadre font l'objet d'une évaluation continue et
 
 6)
 
 7)
+
+8)
 
 2
 
@@ -165,8 +163,16 @@ er
 er
 Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
 2010
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 414.110.21
+Notation
+
+Art. 7 1A l'exception de l'éducation physique et sportive, toutes les branches
+qui figurent au plan d'études cadre font l'objet d'une évaluation continue et
 notée au moyen d'épreuves écrites, d'interrogations orales ou de travaux
 personnels.
 2
@@ -246,12 +252,12 @@ minimum sont requises.
 
 En première et deuxième année, la moyenne annuelle de la branche "Atelier"
 est calculée sur la base de la moyenne des notes obtenues durant l'année
-affectée du coefficient 4 et de la note de l'examen de fin d'année selon la
-formule suivante:
 
 3
 
 414.110.21
+affectée du coefficient 4 et de la note de l'examen de fin d'année selon la
+formule suivante:
 MAA = (4 x MN + NE) / 5.
 MAA: moyenne annuelle de la branche "Atelier"
 MN: moyenne des notes obtenues durant l'année dans la branche "Atelier"
@@ -316,13 +322,14 @@ Art. 17 1Le conseil de classe peut accorder la promotion conditionnelle
 lorsque, pour cause de maladie ou de circonstances indépendantes de la
 volonté de l'élève, les résultats ne répondraient pas à l'une ou l'autre des
 conditions de promotion prévues à l'article 15 du présent règlement.
+
+4
+
+414.110.21
 2
 
 La direction de l'EAA, sur préavis du conseil de classe, se réserve la
 possibilité de soumettre l'élève à un examen pratique d'atelier dans le courant
-4
-
-414.110.21
 du premier semestre de l'année dans laquelle il-elle a été promu-e
 conditionnellement.
 3
@@ -380,35 +387,30 @@ Les modalités de répétition de la dernière année d'études suite à un éch
 l'examen de fin de formation sont fixées dans des directives arrêtées par la
 direction de l'école.
 
+5
+
+414.110.21
 TITRE VI
 Dispositions finales
 Recours
 
-Art. 218) 1Les décisions rendues en application du présent règlement, hormis
+Art. 219) 1Les décisions rendues en application du présent règlement, hormis
 celles relatives à l'examen de fin de formation, peuvent faire l'objet d'un
-8)
-
-Teneur selon A du 29 septembre 2010 (FO 2010 N° 40)
-
-5
-
-414.110.21
 recours auprès de la direction générale du CIFOM, Serre 62, 2300 La Chauxde-Fonds.
 2
 
 Les décisions prises dans le cadre de l'examen de fin de formation peuvent
-faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
-des sports, Château, 2001 Neuchâtel.
+faire l'objet d'un recours auprès du département.
 3
 
 Le recours doit être adressé par écrit, dans les 30 jours dès la communication
 de la décision, selon la loi sur la procédure et la juridiction administratives, du
-27 juin 19799).
+27 juin 197910).
 Abrogation
 
 Art. 22 Le présent règlement abroge le règlement des études de l'EA,
 formation à plein temps de couturier et de couturière en 3 ans, voie CFC, du
-29 mars 200010).
+29 mars 200011).
 
 Entrée en vigueur
 
@@ -425,9 +427,11 @@ Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
 9)
+
+Teneur selon A du 29 septembre 2010 (FO 2010 N° 40)
+RSN 152.130
+11)
+non publié
 10)
 
 6
-
-RSN 152.130
-non publié
