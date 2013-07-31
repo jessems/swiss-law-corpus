@@ -3,399 +3,256 @@ jurisdiction: "AG"
 number: "751.100"
 title: "Gesetz über die National- und Kantonsstrassen und ihre Finanzierung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/2508/de"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/751.100/versions/1759/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/832"
-format: "pdf"
+format: "lexwork"
 ---
 
 751.100
 
-Gesetz
-über die National- und Kantonsstrassen und ihre
-Finanzierung 1) (Strassengesetz, StrG)
-Vom 17. März 1969 (Stand 1. Januar 2008)
+Gesetz<br>über die National- und Kantonsstrassen und ihre Finanzierung \*
+
+(Strassengesetz, StrG)
+
+Vom 17.03.1969 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
-gestützt auf Art. 61 des Bundesgesetzes über die Nationalstrassen (NSG) vom
-8. März 1960 2) sowie auf die §§ 46 und 49 der Verfassung des Kantons Aargau
-vom 25. Juni 1980, 3)
+
+gestützt auf Art. 61 des Bundesgesetzes über die Nationalstrassen (NSG) vom 8. März 1960[^1] sowie auf die §§ 46 und 49 der Verfassung des Kantons Aargau vom 25. Juni 1980, \*
+
 beschliesst:
-§ 1 4) Nationalstrassen: Unterhalt und Betrieb
-1
-Der Regierungsrat ist befugt, eine Organisation zu gründen oder den Beitritt zu
-einer solchen zu erklären, die Leistungsvereinbarungen mit den zuständigen
-Bundesbehörden über den Betrieb und Unterhalt von Nationalstrassen abschliessen
-kann.
-§ 2 5) Kantonsstrassen: Bau, Unterhalt und Betrieb
-1
-Der Kanton baut, unterhält und betreibt die Kantonsstrassen. Er kann insbesondere
-bei Innerortsstrecken Teilaufgaben an Gemeinden übertragen.
 
-1)
+###### § 1 \* Nationalstrassen: Unterhalt und Betrieb
 
-2)
-3)
+<sup>1</sup> Der Regierungsrat ist befugt, eine Organisation zu gründen oder den Beitritt zu einer solchen zu erklären, die Leistungsvereinbarungen mit den zuständigen Bundesbehörden über den Betrieb und Unterhalt von Nationalstrassen abschliessen kann.
 
-4)
+###### § 2 \* Kantonsstrassen: Bau, Unterhalt und Betrieb
 
-5)
+<sup>1</sup> Der Kanton baut, unterhält und betreibt die Kantonsstrassen. Er kann insbesondere bei Innerortsstrecken Teilaufgaben an Gemeinden übertragen.
 
-Fassung gemäss Gesetz vom 5. September 2000, in Kraft seit 1. Januar 2001 (AGS 2000
-S. 308).
-SR 725.11
-Fassung gemäss Gesetz vom 5. September 2000, in Kraft seit 1. Januar 2001 (AGS 2000
-S. 308).
-Fassung gemäss Ziff. I./7. des Gesetzes zur Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im Kanton
-Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit 1. Januar 2008
-(AGS 2007 S. 335).
-Fassung gemäss Gesetz vom 5. September 2000, in Kraft seit 1. Januar 2001 (AGS 2000
-S. 308).
+<sup>2</sup> Bei Kantonsstrassenvorhaben gelten die nachfolgenden Zuständigkeiten für die Bewilligung der notwendigen Verpflichtungskredite, wenn diese nicht dem Ausgabenreferendum zu unterstellen sind: \*
 
-AGS Bd. 7 S. 296
+- a) \* Über Neuanlagen innerorts und ausserorts, in der Regel basierend auf einem generellen Projekt, beschliesst der Grosse Rat.
+- b) \* Über die Erweiterung bestehender Kantonsstrassen ausserorts beschliesst der Grosse Rat.
+- c) \* Über die Anpassung bestehender Kantonsstrassen ausserorts beschliesst der Regierungsrat.
+- d) \* Über die Änderung bestehender Kantonsstrassen innerorts beschliesst der Regierungsrat, wenn die Gemeinde zuvor ihrem Kostenbeitrag zugestimmt hat. Fehlt ein zustimmender Beschluss der Gemeinde zum Kostenbeitrag, beschliesst der Grosse Rat.
 
-1
+<sup>3</sup> Für Verpflichtungskredite bei Kantonsstrassenvorhaben werden die Bestimmungen des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012, wenn das vorliegende Gesetz keine abweichenden Bestimmungen enthält, sinngemäss angewendet. \*
 
-751.100
-2
+<sup>4</sup> Die Verpflichtungskredite sind dem Grossen Rat mit separater Botschaft zu unterbreiten, wenn sie neue einmalige Nettoausgaben von über Fr. 5 Mio. oder wiederkehrende Nettoausgaben von über Fr. 0,5 Mio. enthalten und somit dem Ausgabenreferendum gemäss § 31 GAF unterstehen. Anpassungen bestehender Kantonsstrassen ausserorts sind vom Ausgabenreferendum ausgenommen. Die Berechnung der massgebenden neuen Ausgaben für das Ausgabenreferendum bei Neuanlagen erfolgt brutto. \*
 
-Über Neuanlagen von Kantonsstrassen innerorts oder ausserorts beschliesst der
-Grosse Rat. Der Beschluss stützt sich in der Regel auf ein generelles Projekt und
-beinhaltet den Gesamtkredit. Beträgt dieser mehr als 5 Mio. Franken, unterliegt der
-Beschluss dem Referendum gemäss § 62 Abs. 1 lit. e oder § 63 Abs. 1 lit. d der Kantonsverfassung. 1)
-3
-Über die Erweiterung bestehender Kantonsstrassen ausserorts wird nach dem
-gleichen Verfahren wie bei Neuanlagen beschlossen.
-4
-Über die Anpassung bestehender Kantonsstrassen ausserorts beschliesst der
-Regierungsrat.
-5
-Über die Änderung bestehender Kantonsstrassen innerorts beschliesst der
-Regierungsrat, sofern die Gemeinde zuvor ihrem Kostenbeitrag zugestimmt hat.
-Übersteigt der Kostenanteil des Kantons 5 Mio. Franken, entscheidet der Grosse
-Rat. Dessen Beschluss unterliegt dem Referendum. Fehlt ein zustimmender
-Beschluss der Gemeinde zum Kostenbeitrag, wird wie bei Neuanlagen
-vorgegangen. 2)
-§ 2a 3) Ausführungsbestimmungen; Mitwirkung der Gemeinden, Kostenverteilung
-1
-Der Grosse Rat erlässt durch Dekret die notwendigen Ausführungsvorschriften zu
-§ 7, über die Verteilung der Kosten zwischen Kanton und Gemeinden sowie über die
-Erteilung des Enteignungsrechts.
-2
-Die Gemeinden sind bei der Projektierung und Festsetzung der Kostenverteilung
-anzuhören. Für die Bemessung ihrer Leistungen sind die Finanzkraft und das
-Interesse zu berücksichtigen.
+<sup>5</sup> … \*
 
-1)
+###### § 2a \* Ausführungsbestimmungen; Mitwirkung der Gemeinden, Kostenverteilung
 
-2)
+<sup>1</sup> Der Grosse Rat erlässt durch Dekret die notwendigen Ausführungsvorschriften zu § 7, über die Verteilung der Kosten zwischen Kanton und Gemeinden sowie über die Erteilung des Enteignungsrechts.
 
-3)
+<sup>2</sup> Die Gemeinden sind bei der Projektierung und Festsetzung der Kostenverteilung anzuhören. Für die Bemessung ihrer Leistungen sind die Finanzkraft und das Interesse zu berücksichtigen.
 
-2
+###### § 3 \* …
 
-Fassung gemäss § 76 AbS. 5 des Gesetzes über die politischen Rechte (GPR) vom
-18. Dezember 2001, in Kraft seit 1. Januar 2003 (AGS 2002 S. 340).
-Fassung gemäss § 76 AbS. 5 des Gesetzes über die politischen Rechte (GPR) vom
-18. Dezember 2001, in Kraft seit 1. Januar 2003 (AGS 2002 S. 340).
-Eingefügt durch Gesetz vom 5. September 2000, in Kraft seit 1. Januar 2001 (AGS 2000
-S. 308).
+###### § 4 \* …
 
-751.100
-§ 3 1)
+###### § 5 \* Strassenrechnung a) Grundsatz
 
-...
+<sup>1</sup> Einnahmen gemäss § 6 und Ausgaben gemäss § 7 werden in einer Spezialfinanzierung verbucht. Diese als Strassenrechnung bezeichnete Spezialfinanzierung wird als eigener Aufgabenbereich geführt. \*
 
-§ 4 2)
+<sup>2</sup> Leistungen unter Verwaltungsabteilungen werden abgegolten. Der Grosse Rat kann durch Dekret nähere Bestimmungen erlassen.
 
-...
+<sup>3</sup> Die Abgeltungen erfolgen nach dem Netto-Prinzip. Insbesondere werden von den Kosten die Erlöse aus Bussen, die vom Kanton bei Verstössen gegen das Strassenverkehrsrecht erhoben werden, abgezogen.
 
-§ 5 3)
+###### § 6 \* b) Einnahmen
 
-Strassenrechnung
-a) Grundsatz
-1
-Einnahmen gemäss § 6 und Ausgaben gemäss § 7 werden in einer Spezialfinanzierung «Strassenrechnung» verbucht. Diese wird als eigenständige
-Kostenrechnung geführt.
-2
-Leistungen unter Verwaltungsabteilungen werden abgegolten. Der Grosse Rat
-kann durch Dekret nähere Bestimmungen erlassen.
-3
-Die Abgeltungen erfolgen nach dem Netto-Prinzip. Insbesondere werden von den
-Kosten die Erlöse aus Bussen, die vom Kanton bei Verstössen gegen das
-Strassenverkehrsrecht erhoben werden, abgezogen.
-§ 6 4) b) Einnahmen
-Zu Gunsten der Strassenrechnung gehen:
-a)
-Reinertrag der Motorfahrzeugabgaben;
-b)
-Kantonsanteile aus der Mineralölsteuer, der Nationalstrassenabgabe und der
-leistungsabhängigen Schwerverkehrsabgabe sowie andere, allgemein für
-Strassen bestimmte Mittel des Bundes;
-c)
-werkgebundene Beiträge des Bundes;
-d)
-Gemeindebeiträge;
-e)
-Beiträge Dritter;
-f)
-Abgeltungen gemäss § 5 Abs. 2 und 3.
+<sup>1</sup> Zu Gunsten der Strassenrechnung gehen:
 
-1
+- a) Reinertrag der Motorfahrzeugabgaben;
+- b) Kantonsanteile aus der Mineralölsteuer, der Nationalstrassenabgabe und der leistungsabhängigen Schwerverkehrsabgabe sowie andere, allgemein für Strassen bestimmte Mittel des Bundes;
+- c) werkgebundene Beiträge des Bundes;
+- d) Gemeindebeiträge;
+- e) Beiträge Dritter;
+- f) Abgeltungen gemäss § 5 Abs. 2 und 3.
 
-1)
+###### § 7 \* c) Ausgaben
 
-2)
+<sup>1</sup> Zu Lasten der Strassenrechnung gehen
 
-3)
+- a) Ausgaben für den Bau, den Unterhalt und den Betrieb von National- und Kantonsstrassen. Dazu gehören auch die für den Bau, den Unterhalt und den Betrieb der Strassen nötigen Werkhöfe, die Gebäude und Einrichtungen für die Überwachung und Lenkung des Strassenverkehrs und die Alarmierung der Einsatzdienste;
+- b) die nachfolgend genannten Ausgaben zur Vermeidung von externen Kosten des Strassenverkehrs:
+  -  Ausgaben für die Sanierung von Niveauübergängen und für Verkehrstrennungsanlagen;
+  -  Beiträge an Anlagen des öffentlichen Verkehrs, die Kantonsstrassen unmittelbar entlasten;
+  -  Beiträge an Umsteigeinfrastrukturen, die den Wechsel vom Individualverkehr auf den öffentlichen Verkehr begünstigen. Sie bemessen sich nach dem Nutzen zur Entlastung der Kantonsstrassen;
+  -  Ausgaben für den Bau der kantonalen Radrouten, sofern sie nicht über bestehende geeignete Gemeindestrassen führen, und Beiträge an den Bau von Radwegen, die Kantonsstrassen unmittelbar entlasten;
+  -  Beiträge an den Lärmschutz;
+  -  Ausgaben für weitere Massnahmen von untergeordneter Bedeutung zur Vermeidung von externen Kosten, die der Grosse Rat durch Dekret festlegen kann;
+- c) Beiträge an Wanderwege;
+- d) Beiträge an Wildtierkorridore;
+- e) Abgeltungen gemäss § 5 Abs. 2 und 3.
 
-4)
+###### § 7a \* Budgetverwendung Abteilung Tiefbau
 
-Aufgehoben durch § 225 AbS. 1 lit. d des Baugesetzes vom 2. Februar 1971, in Kraft seit
-1. Januar 1972 (AGS Bd. 8 S. 198).
-Aufgehoben durch § 166 lit. b des Gesetzes über Raumplanung, Umweltschutz und
-Bauwesen (Baugesetz, BauG) vom 19. Januar 1993, in Kraft seit 1. April 1994 (AGS
-Bd. 14 S. 365).
-Fassung gemäss Gesetz vom 5. September 2000, in Kraft seit 1. Januar 2001 (AGS 2000
-S. 308).
-Fassung gemäss Gesetz vom 5. September 2000, in Kraft seit 1. Januar 2001 (AGS 2000
-S. 308).
+<sup>1</sup> Ein Überschreiten der bewilligten Saldi im Globalbudget und in der Investitionsrechnung der Abteilung Tiefbau ist möglich, solange die Spezialfinanzierung Strassenrechnung in der Bilanz der ordentlichen Rechnung ein Guthaben aufweist.
 
-3
+###### § 8 Motorfahrzeugabgaben, Festsetzungskompetenz \*
 
-751.100
+<sup>1</sup> Der Kanton erhebt Abgaben für Motorfahrzeuge und Anhänger mit Standort im Kanton Aargau. \*
 
-§ 7 1) c) Ausgaben
-1
-Zu Lasten der Strassenrechnung gehen
-a)
-Ausgaben für den Bau, den Unterhalt und den Betrieb von National- und
-Kantonsstrassen. Dazu gehören auch die für den Bau, den Unterhalt und den
-Betrieb der Strassen nötigen Werkhöfe, die Gebäude und Einrichtungen für
-die Überwachung und Lenkung des Strassenverkehrs und die Alarmierung der
-Einsatzdienste;
-b)
-die nachfolgend genannten Ausgaben zur Vermeidung von externen Kosten
-des Strassenverkehrs:
-1.
-Ausgaben für die Sanierung von Niveauübergängen und für
-Verkehrstrennungsanlagen;
-2.
-Beiträge an Anlagen des öffentlichen Verkehrs, die Kantonsstrassen
-unmittelbar entlasten;
-3. 2) Beiträge an Umsteigeinfrastrukturen, die den Wechsel vom
-Individualverkehr auf den öffentlichen Verkehr begünstigen. Sie
-bemessen sich nach dem Nutzen zur Entlastung der Kantonsstrassen;
-4. 3) Ausgaben für den Bau der kantonalen Radrouten, sofern sie nicht über
-bestehende geeignete Gemeindestrassen führen, und Beiträge an den
-Bau von Radwegen, die Kantonsstrassen unmittelbar entlasten;
-5. 4) Beiträge an den Lärmschutz;
-6. 5) Ausgaben für weitere Massnahmen von untergeordneter Bedeutung zur
-Vermeidung von externen Kosten, die der Grosse Rat durch Dekret
-festlegen kann;
-c)
-Beiträge an Wanderwege;
-d)
-Beiträge an Wildtierkorridore;
-e)
-Abgeltungen gemäss § 5 Abs. 2 und 3.
+<sup>2</sup> Die jährlichen Motorfahrzeugabgaben betragen: \*
 
-1)
+- a) für leichte Motorwagen für den Personentransport und Nutzfahrzeuge bis 1'000 kg Nutzlast
+  -  bis 5,49 Steuer-PS
+  -  Zuschlag für jede weitere volle oder angebrochene Steuer-PS
+- b) für Motorräder
+  -  bis 0,99 Steuer-PS
+  -  von 1,0 bis 1,49 Steuer-PS
+  -  Zuschlag für jede weitere volle oder angebrochene Steuer-PS
+- c) für Nutzfahrzeuge mit mehr als 1'000 kg Nutzlast
+  -  bis 1'500 kg Nutzlast
+  -  Zuschlag für je weitere volle oder angebrochene 500 kg Nutzlast bis 5'000 kg
+  -  Zuschlag für je weitere volle oder angebrochene 500 kg Nutzlast über 5'000 kg
+- d) für Transportanhänger an Motorwagen
+  -  bis 500 kg Nutzlast
+  -  Zuschlag für je weitere volle oder angebrochene 500 kg Nutzlast bis 5'000 kg
+  -  Zuschlag für je weitere volle oder angebrochene 1'000 kg Nutzlast über 5'000 kg
 
-2)
+<sup>3</sup> Der Grosse Rat setzt die Motorfahrzeugabgaben für die übrigen Motorfahrzeug- und Anhängerarten sowie die Bemessungsgrundlage fest. Er regelt den Bezug, den Abgabenerlass sowie die Ausnahmen von der Abgabenpflicht. \*
 
-3)
+<sup>4</sup> Sollten die Bemessungsgrundlagen gemäss Absatz 2 durch ein Konkordat einheitlich festgesetzt werden, so ist der Grosse Rat zum Beitritt zuständig.
 
-4)
+###### § 9 Verschuldung, Amortisation; Allgemeiner Grundsatz
 
-5)
+<sup>1</sup> Der Grosse Rat ist ermächtigt, zur Finanzierung des Strassenbaues und des Strassenunterhaltes Anleihen und Darlehen aufzunehmen.
 
-4
+<sup>2</sup> Die Strassenschuld, welche die Summe der jährlichen Ausgabenüberschüsse der Strassenrechnung darstellt, ist zu amortisieren. Der Grosse Rat beschliesst über die Amortisation mit dem Voranschlag.
 
-Fassung gemäss Gesetz vom 5. September 2000, in Kraft seit 1. Januar 2001 (AGS 2000
-S. 308).
-Fassung gemäss § 13a des Gesetzes über den öffentlichen Verkehr (ÖVG) vom 28. Juni
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 615).
-Fassung gemäss § 13a des Gesetzes über den öffentlichen Verkehr (ÖVG) vom 28. Juni
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 615).
-Fassung gemäss § 13a des Gesetzes über den öffentlichen Verkehr (ÖVG) vom 28. Juni
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 615).
-Eingefügt durch § 13a des Gesetzes über den öffentlichen Verkehr (ÖVG) vom 28. Juni
-2005, in Kraft seit 1. Januar 2006 (AGS 2005 S. 615).
+<sup>3</sup> Das Ausmass der Neuverschuldung und die Höhe der Amortisationsquote sind auf die Entwicklung des gesamten Finanzhaushaltes sowie auf die konjunkturelle Lage abzustimmen.
 
-751.100
+###### § 10 \* …
 
-§ 8
-Motorfahrzeugabgaben, Festsetzungskompetenz 1)
-1
-Der Kanton erhebt Abgaben für Motorfahrzeuge und Anhänger mit Standort im
-Kanton Aargau. 2)
-2
-Die jährlichen Motorfahrzeugabgaben betragen: 3)
-a)
-für leichte Motorwagen für den Personentransport und Nutzfahrzeuge bis
-1'000 kg Nutzlast
-1.
-bis 5,49 Steuer-PS
-Fr. 180.–
-2.
-Zuschlag für jede weitere volle oder
-angebrochene Steuer-PS
-Fr. 24.–
-b)
-für Motorräder
-1.
-bis 0,99 Steuer-PS
-Fr. 36.–
-2.
-von 1,0 bis 1,49 Steuer-PS
-Fr. 54.–
-3.
-Zuschlag für jede weitere volle oder
-angebrochene Steuer-PS
-Fr. 12.–
-c)
-für Nutzfahrzeuge mit mehr als 1'000 kg Nutzlast
-1.
-bis 1'500 kg Nutzlast
-Fr. 348.–
-2.
-Zuschlag für je weitere volle oder angebrochene
-500 kg Nutzlast bis 5'000 kg
-Fr. 72.–
-3.
-Zuschlag für je weitere volle oder angebrochene
-500 kg Nutzlast über 5'000 kg
-Fr. 84.–
-d)
-für Transportanhänger an Motorwagen
-1.
-bis 500 kg Nutzlast
-Fr. 78.–
-2.
-Zuschlag für je weitere volle oder angebrochene
-500 kg Nutzlast bis 5'000 kg
-Fr. 18.–
-3.
-Zuschlag für je weitere volle oder angebrochene
-1'000 kg Nutzlast über 5'000 kg
-Fr. 30.–
-3
-Der Grosse Rat setzt die Motorfahrzeugabgaben für die übrigen Motorfahrzeugund Anhängerarten sowie die Bemessungsgrundlage fest. Er regelt den Bezug, den
-Abgabenerlass sowie die Ausnahmen von der Abgabenpflicht. 4)
-4
-Sollten die Bemessungsgrundlagen gemäss Absatz 2 durch ein Konkordat
-einheitlich festgesetzt werden, so ist der Grosse Rat zum Beitritt zuständig.
+###### § 11 Aufhebung bisherigen Rechtes
 
-1)
+<sup>1</sup> Das Gesetz über den Bau und den Unterhalt der National-, Land- und Ortsverbindungsstrassen (Strassenbaugesetz) vom 17. Oktober 1961[^2] sowie die widersprechenden Bestimmungen des Gesetzes über den Strassen-, Wasser- und Hochbau vom 23. März 1859[^3] sind aufgehoben.
 
-2)
+###### § 11a \* Änderung bisherigen Rechts
 
-3)
+<sup>1</sup> Das Gesetz über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG) vom 19. Januar 1993[^4] wird wie folgt geändert:
 
-4)
+*Text im betreffenden Erlass eingefügt.*
 
-Fassung gemäss Gesetz vom 5. September 2000, in Kraft seit 1. Januar 2001 (AGS 2000
-S. 308).
-Fassung gemäss Gesetz vom 5. September 2000, in Kraft seit 1. Januar 2001 (AGS 2000
-S. 308).
-Fassung des Einleitungssatzes gemäss Gesetz vom 5. September 2000, in Kraft seit
-1. Januar 2001 (AGS 2000 S. 308).
-Fassung gemäss Gesetz vom 5. September 2000, in Kraft seit 1. Januar 2001 (AGS 2000
-S. 308).
+<sup>2</sup> Das Gesetz über den Öffentlichen Verkehr (ÖVG) vom 2. September 1975[^5] wird wie folgt geändert:
 
-5
+*Text im betreffenden Erlass eingefügt.*
 
-751.100
-§ 9
-Verschuldung, Amortisation; Allgemeiner Grundsatz
-1
-Der Grosse Rat ist ermächtigt, zur Finanzierung des Strassenbaues und des
-Strassenunterhaltes Anleihen und Darlehen aufzunehmen.
-2
-Die Strassenschuld, welche die Summe der jährlichen Ausgabenüberschüsse der
-Strassenrechnung darstellt, ist zu amortisieren. Der Grosse Rat beschliesst über die
-Amortisation mit dem Voranschlag.
-3
-Das Ausmass der Neuverschuldung und die Höhe der Amortisationsquote sind auf
-die Entwicklung des gesamten Finanzhaushaltes sowie auf die konjunkturelle Lage
-abzustimmen.
-§ 10 1) ...
-§ 11
-Aufhebung bisherigen Rechtes
-1
-Das Gesetz über den Bau und den Unterhalt der National-, Land- und
-Ortsverbindungsstrassen (Strassenbaugesetz) vom 17. Oktober 1961 2) sowie die
-widersprechenden Bestimmungen des Gesetzes über den Strassen-, Wasser- und
-Hochbau vom 23. März 1859 3) sind aufgehoben.
-§ 11a 4) Änderung bisherigen Rechts
-1
-Das Gesetz über Raumplanung, Umweltschutz und Bauwesen (Baugesetz, BauG)
-vom 19. Januar 1993 5) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-2
-Das Gesetz über den Öffentlichen Verkehr (ÖVG) vom 2. September 1975 6) wird
-wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
+###### § 12 \* …
 
-1)
+###### § 13 \* Übergangsrecht
 
-2)
-3)
-4)
+<sup>1</sup> Vorhaben, für die im Zeitpunkt des Inkrafttretens der Änderung vom 5. September 2000 der Verpflichtungskredit- beziehungsweise der Kostenteilungsbeschluss des Grossen Rates bereits vorliegt, werden nach altem Recht finanziert.
 
-5)
-6)
+###### § 14 \* NFA-Ausgleich
 
-6
-
-Aufgehoben durch § 13 des Gesetzes über den Vollzug des Strassenverkehrsrechtes vom
-6. März 1984, in Kraft seit 1. Januar 1988 (AGS Bd. 11 S. 404).
-AGS Bd. 5 S. 249
-AGS Bd. 1 S. 159
-Eingefügt durch Gesetz vom 5. September 2000, in Kraft seit 1. Januar 2001 (AGS 2000
-S. 308).
-AGS Bd. 14 S. 309, 370, 454, 566; 1999 S. 14, 387 (SAR 713.100)
-AGS Bd. 9 S. 231; Bd. 11 S. 86; 1995 S. 144; 1996 S. 152, 156; 1998 S. 75 (SAR 995.100)
-
-751.100
-§ 12 1) ...
-§ 13 2) Übergangsrecht
-1
-Vorhaben, für die im Zeitpunkt des Inkrafttretens der Änderung vom 5. September
-2000 der Verpflichtungskredit- beziehungsweise der Kostenteilungsbeschluss des
-Grossen Rates bereits vorliegt, werden nach altem Recht finanziert.
-§ 14 3) NFA-Ausgleich
-1
-Bis zum Inkrafttreten der Neuordnung der Verkehrsfinanzierung, längstens bis
-31. Dezember 2010, geht ein jährlicher Zusatzbeitrag in der Höhe von
-9 Mio. Franken zu Lasten der Strassenrechnung an die Finanzierung von
-Verkehrsinfrastrukturen.
+<sup>1</sup> Bis zum Inkrafttreten der Neuordnung der Verkehrsfinanzierung, längstens bis 31. Dezember 2010, geht ein jährlicher Zusatzbeitrag in der Höhe von 9 Mio. Franken zu Lasten der Strassenrechnung an die Finanzierung von Verkehrsinfrastrukturen.
 
 Aarau, den 17. März 1969
 
 Präsident des Grossen Rates
-AESCHBACH
+
+Aeschbach
+
 Staatsschreiber
-DR. SUTER
 
-Angenommen in der Volksabstimmung vom 29. Juni 1969.
-Inkrafttreten: 29. Juni 1969 (§ 12).
+Dr. Suter
 
-1)
+*Angenommen in der Volksabstimmung vom 29. Juni 1969.*
 
-2)
+*Inkrafttreten: 29. Juni 1969 (§ 12).*
 
-3)
+Bd. 7 S. 296
 
-Aufgehoben durch Gesetz vom 5. September 2000, in Kraft seit 1. Januar 2001 (AGS 2000
-S. 308).
-Eingefügt durch Gesetz vom 5. September 2000, in Kraft seit 1. Januar 2001 (AGS 2000
-S. 308).
-Eingefügt durch Ziff. I./7. des Gesetzes zur Umsetzung der Neugestaltung des
-Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen im Kanton
-Aargau (NFA-Gesetz Aargau, NFAG) vom 26. Juni 2007, in Kraft seit 1. Januar 2008
-(AGS 2007 S. 336).
+# Änderungstabelle - Nach Beschluss
 
-7
+| Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| 17.03.1969 | 29.06.1969 | Erlass | Erstfassung | Bd. 7 S. 296 |
+| 02.02.1971 | 01.01.1972 | § 3 | aufgehoben | Bd. 8 S. 198 |
+| 06.03.1984 | 01.01.1988 | § 10 | aufgehoben | Bd. 11 S. 404 |
+| 19.01.1993 | 01.04.1994 | § 4 | aufgehoben | Bd. 14 S. 365 |
+| 05.09.2000 | 01.01.2001 | Erlasstitel | geändert | 2000 S. 308 |
+| 05.09.2000 | 01.01.2001 | Ingress | geändert | 2000 S. 308 |
+| 05.09.2000 | 01.01.2001 | § 2 | totalrevidiert | 2000 S. 308 |
+| 05.09.2000 | 01.01.2001 | § 2a | eingefügt | 2000 S. 308 |
+| 05.09.2000 | 01.01.2001 | § 5 | totalrevidiert | 2000 S. 308 |
+| 05.09.2000 | 01.01.2001 | § 6 | totalrevidiert | 2000 S. 308 |
+| 05.09.2000 | 01.01.2001 | § 7 | totalrevidiert | 2000 S. 308 |
+| 05.09.2000 | 01.01.2001 | § 8 | Titel geändert | 2000 S. 308 |
+| 05.09.2000 | 01.01.2001 | § 8 Abs. 1 | geändert | 2000 S. 308 |
+| 05.09.2000 | 01.01.2001 | § 8 Abs. 2 | geändert | 2000 S. 308 |
+| 05.09.2000 | 01.01.2001 | § 8 Abs. 3 | geändert | 2000 S. 308 |
+| 05.09.2000 | 01.01.2001 | § 11a | eingefügt | 2000 S. 308 |
+| 05.09.2000 | 01.01.2001 | § 12 | aufgehoben | 2000 S. 308 |
+| 05.09.2000 | 01.01.2001 | § 13 | eingefügt | 2000 S. 308 |
+| 18.12.2001 | 01.01.2003 | § 2 Abs. 2 | geändert | 2002 S. 340 |
+| 18.12.2001 | 01.01.2003 | § 2 Abs. 5 | geändert | 2002 S. 340 |
+| 28.06.2005 | 01.01.2006 | § 7 Abs. 1, lit. b), 3. | geändert | 2005 S. 615 |
+| 28.06.2005 | 01.01.2006 | § 7 Abs. 1, lit. b), 4. | geändert | 2005 S. 615 |
+| 28.06.2005 | 01.01.2006 | § 7 Abs. 1, lit. b), 5. | geändert | 2005 S. 615 |
+| 28.06.2005 | 01.01.2006 | § 7 Abs. 1, lit. b), 6. | eingefügt | 2005 S. 615 |
+| 26.06.2007 | 01.01.2008 | § 1 | totalrevidiert | 2007 S. 335 |
+| 26.06.2007 | 01.01.2008 | § 14 | eingefügt | 2007 S. 336 |
+| 05.06.2012 | 01.08.2013 | § 2 Abs. 2 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 2 Abs. 2, lit. a) | eingefügt | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 2 Abs. 2, lit. b) | eingefügt | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 2 Abs. 2, lit. c) | eingefügt | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 2 Abs. 2, lit. d) | eingefügt | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 2 Abs. 3 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 2 Abs. 4 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 2 Abs. 5 | aufgehoben | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 5 Abs. 1 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 7a | eingefügt | 2013/1-09 |
+
+# Änderungstabelle - Nach Paragraph
+
+| Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 17.03.1969 | 29.06.1969 | Erstfassung | Bd. 7 S. 296 |
+| Erlasstitel | 05.09.2000 | 01.01.2001 | geändert | 2000 S. 308 |
+| Ingress | 05.09.2000 | 01.01.2001 | geändert | 2000 S. 308 |
+| § 1 | 26.06.2007 | 01.01.2008 | totalrevidiert | 2007 S. 335 |
+| § 2 | 05.09.2000 | 01.01.2001 | totalrevidiert | 2000 S. 308 |
+| § 2 Abs. 2 | 18.12.2001 | 01.01.2003 | geändert | 2002 S. 340 |
+| § 2 Abs. 2 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 2 Abs. 2, lit. a) | 05.06.2012 | 01.08.2013 | eingefügt | 2013/1-09 |
+| § 2 Abs. 2, lit. b) | 05.06.2012 | 01.08.2013 | eingefügt | 2013/1-09 |
+| § 2 Abs. 2, lit. c) | 05.06.2012 | 01.08.2013 | eingefügt | 2013/1-09 |
+| § 2 Abs. 2, lit. d) | 05.06.2012 | 01.08.2013 | eingefügt | 2013/1-09 |
+| § 2 Abs. 3 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 2 Abs. 4 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 2 Abs. 5 | 18.12.2001 | 01.01.2003 | geändert | 2002 S. 340 |
+| § 2 Abs. 5 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
+| § 2a | 05.09.2000 | 01.01.2001 | eingefügt | 2000 S. 308 |
+| § 3 | 02.02.1971 | 01.01.1972 | aufgehoben | Bd. 8 S. 198 |
+| § 4 | 19.01.1993 | 01.04.1994 | aufgehoben | Bd. 14 S. 365 |
+| § 5 | 05.09.2000 | 01.01.2001 | totalrevidiert | 2000 S. 308 |
+| § 5 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 6 | 05.09.2000 | 01.01.2001 | totalrevidiert | 2000 S. 308 |
+| § 7 | 05.09.2000 | 01.01.2001 | totalrevidiert | 2000 S. 308 |
+| § 7 Abs. 1, lit. b), 3. | 28.06.2005 | 01.01.2006 | geändert | 2005 S. 615 |
+| § 7 Abs. 1, lit. b), 4. | 28.06.2005 | 01.01.2006 | geändert | 2005 S. 615 |
+| § 7 Abs. 1, lit. b), 5. | 28.06.2005 | 01.01.2006 | geändert | 2005 S. 615 |
+| § 7 Abs. 1, lit. b), 6. | 28.06.2005 | 01.01.2006 | eingefügt | 2005 S. 615 |
+| § 7a | 05.06.2012 | 01.08.2013 | eingefügt | 2013/1-09 |
+| § 8 | 05.09.2000 | 01.01.2001 | Titel geändert | 2000 S. 308 |
+| § 8 Abs. 1 | 05.09.2000 | 01.01.2001 | geändert | 2000 S. 308 |
+| § 8 Abs. 2 | 05.09.2000 | 01.01.2001 | geändert | 2000 S. 308 |
+| § 8 Abs. 3 | 05.09.2000 | 01.01.2001 | geändert | 2000 S. 308 |
+| § 10 | 06.03.1984 | 01.01.1988 | aufgehoben | Bd. 11 S. 404 |
+| § 11a | 05.09.2000 | 01.01.2001 | eingefügt | 2000 S. 308 |
+| § 12 | 05.09.2000 | 01.01.2001 | aufgehoben | 2000 S. 308 |
+| § 13 | 05.09.2000 | 01.01.2001 | eingefügt | 2000 S. 308 |
+| § 14 | 26.06.2007 | 01.01.2008 | eingefügt | 2007 S. 336 |
+
+[^1]: SR 725.11
+[^2]: AGS Bd. 5 S. 249
+[^3]: AGS Bd. 1 S. 159
+[^4]: AGS Bd. 14 S. 309, 370, 454, 566; 1999 S. 14, 387 (SAR 713.100)
+[^5]: AGS Bd. 9 S. 231; Bd. 11 S. 86; 1995 S. 144; 1996 S. 152, 156; 1998 S. 75 (SAR 995.100)
