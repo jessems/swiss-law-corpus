@@ -1,21 +1,21 @@
 ---
 jurisdiction: "SZ"
 number: "611.310"
-title: "Verordnung über Beiträge an Schulanlagen"
+title: "Gesetz über Beiträge an Schulanlagen"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.lexfind.ch/tolv/83976/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/83978/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17003"
 format: "pdf-layout"
 ---
 
-# Verordnung über Beiträge an Schulanlagen[^1]
+# Gesetz über Beiträge an Schulanlagen[^1]
 
 (Vom 26. November 1986)
 
 Der Kantonsrat des Kantons Schwyz,
 
-gestützt auf § 40 Buchstabe e der Kantonsverfassung[^2]
+nach Einsicht in Bericht und Vorlage des Regierungsrates,
 
 beschliesst:
 
@@ -33,23 +33,23 @@ Der Kanton fördert die Erstellung von zweckmässigen Schulanlagen für die Volk
 
 # II. Kantonsbeiträge
 
-###### § 3[^3] Beitragssatz
+###### § 3[^2] Beitragssatz
 
-<sup>1</sup> Der Kanton leistet ordentliche Beiträge von 20 Prozent an die subventionsberechtigten Kosten des Neu- und Erweiterungsbaus von Schulanlagen.
+<sup>1</sup> Der Kanton leistet ordentliche Beiträge von 20 Prozent an die subventionsberechtigten Kosten:
+
+- a) des Neu- und Erweiterungsbaus von Schulanlagen;
+- b) der Umnutzung von Räumen, die nicht schulischen Zwecken dienen, zu Schulanlagen;
+- c) von baulichen Massnahmen an Schulanlagen infolge kantonaler Vorgaben in schulbetrieblicher oder pädagogischer Hinsicht.
 
 <sup>2</sup> Gemeinden mit Anspruch auf Strukturzuschläge im Finanzausgleich erhalten einen Zuschlag von 30 Prozent zum ordentlichen Beitrag.
 
-<sup>3</sup> An die Kosten des Unterhalts werden keine Beiträge ausgerichtet.
+<sup>3</sup> An die Kosten von baulichen Massnahmen zur Instandhaltung und Instandsetzung werden keine Beiträge ausgerichtet.
 
-###### § 4[^4] Subventionsberechtigte Kosten
+###### § 4[^3] Subventionsberechtigte Kosten
 
-<sup>1</sup> Der Regierungsrat legt die subventionsberechtigten Kosten anhand von Erfahrungswerten realisierter Projekte und unter Berücksichtigung der Teuerung pauschal fest. Einbezogen werden die Kosten von Projektierung, Bau und Erstausstattung, die mit der Erstellung einer einfachen, zweckmässigen Schulanlage verbunden sind.
+Der Regierungsrat legt die beitragsberechtigten Kosten unter Berücksichtigung der Teuerung pauschal fest. Einbezogen werden die Kosten von Projektierung, Bau und Erstausstattung, die mit der Erstellung einer einfachen, zweckmässigen Schulanlage verbunden sind.
 
-<sup>2</sup> Ausser Betracht fallen die Kosten des Landerwerbs und der Erschliessung.
-
-<sup>3</sup> Im Einzelfall können die subventionsberechtigten Kosten angemessen erhöht werden, wenn die Geländebeschaffenheit und der Baugrund zu überdurchschnittlichen Baukosten führen.
-
-###### § 5[^5]
+###### § 5[^4]
 
 ###### § 6 Beitragsempfänger
 
@@ -59,55 +59,39 @@ Der Kanton fördert die Erstellung von zweckmässigen Schulanlagen für die Volk
 
 <sup>3</sup> Die Gewährung von Beiträgen kann an die Bedingung geknüpft werden, dass die subventionierten Bauten oder Anlagen auch Nachbargemeinden gegen angemessenes Entgelt zur Verfügung gestellt werden. Wo die Schülerzahl oder die Art der Schule es erfordern, kann die Subventionierung ferner von der zentralen Schulführung in einer Gemeinde oder von der gemeinsamen Führung durch mehrere Gemeinden abhängig gemacht werden.
 
-###### § 7 Verweigerung und Rückerstattung von Beiträgen
+###### § 7[^5] Verweigerung, Kürzung und Rückerstattung von Beiträgen
 
-<sup>1</sup> An Schulanlagen, für die das Bedürfnis nicht nachgewiesen ist oder die den Vorschriften des Erziehungsrates über den Bau und die Ausstattung von Schulanlagen nicht entsprechen, werden keine Beiträge ausgerichtet.
+<sup>1</sup> An Schulanlagen, für die das Bedürfnis nicht nachgewiesen ist oder die den Vorschriften des Regierungsrates über den Bau und die Ausstattung von Schulanlagen nicht entsprechen, werden keine Beiträge ausgerichtet.
 
-<sup>2</sup> Werden subventionierte Schulanlagen zweckentfremdet, sind die ausgerichteten Kantonsbeiträge unter Berücksichtigung einer Amortisationsdauer von 20 Jahren zurückzuerstatten.
+<sup>2</sup> Beiträge können gekürzt werden, wenn das Verfahren zur Beitragsgewährung, die Vorschriften über den Bau und die Ausstattung von Schulanlagen oder die Vorschriften über das öffentliche Beschaffungswesen nicht eingehalten werden.
 
-###### § 8 Ausserschulische Benützung
+<sup>3</sup> Beiträge sind unter Berücksichtigung einer Amortisationsdauer von 20 Jahren zurückzuerstatten, wenn subventionierte Schulanlagen zweckentfremdet werden.
 
-<sup>1</sup> Schulanlagen, an deren Erstellung der Kanton Beiträge geleistet hat, sind ausserhalb des Unterrichts unter Beachtung des vom Schulträger erlassenen Benützungsreglementes dem Jugend und Erwachsenensport, für Kurse der Lehrerfortbildung und in zumutbarem Rahmen für die Erwachsenenbildung zur Verfügung zu steIlen.
+###### § 8[^6] Ausserschulische Benützung
 
-<sup>2</sup> Vom Kanton durchgeführte Kurse sind unentgeltlich aufzunehmen.
+<sup>1</sup> Schulanlagen, an deren Erstellung der Kanton Beiträge geleistet hat, sind ausserhalb des Unterrichts dem Jugend- und Erwachsenensport, für Kurse der Lehrerweiterbildung sowie für die Erwachsenenbildung zur Verfügung zu stellen.
+
+<sup>2</sup> Die Schulträger erstellen ein Benützungsreglement. Vom Kanton durchgeführte Kurse und die Lehrerweiterbildungskurse sind unentgeltlich aufzunehmen, es dürfen keine Gebühren erhoben werden.
 
 # III. Beitragsverfahren
 
-###### § 9 Beitragsgesuch
+###### § 9[^7] Verfahrensschritte
 
-<sup>1</sup> Für Bauvorhaben mit subventionsberechtigten Kosten bis Fr. 50 000.- sichert das zuständige Departement Kantonsbeiträge zu. In allen übrigen Fällen ist der Regierungsrat zuständig.
+Das zuständige Departement erlässt Richtlinien über das Verfahren und die Ausrichtung von Baubeiträgen.
 
-<sup>2</sup> Das Beitragsgesuch ist rechtzeitig einzureichen.
+###### § 10[^8] Beitragszusicherung
 
-<sup>3</sup> Mit den Bauarbeiten darf erst begonnen werden, wenn die Beitragszusicherung vorliegt. In dringenden Fällen kann das zuständige Departement den vorzeitigen Baubeginn bewilligen.
+Der Regierungsrat beschliesst über die definitive Zusicherung des Baubeitrages.
 
-###### § 10[^6] Verfahren – a) Vorprüfung
+###### § 11[^9]
 
-<sup>1</sup> Vor der definitiven Projektierung eines Neu- oder Erweiterungsbaus hat der Schulträger dem zuständigen Departement einen Bedürfnisnachweis, ein Raumprogramm, den vorgesehenen Standort und eine Kostenschätzung zur Vorprüfung zu unterbreiten.
-
-<sup>2</sup> Das zuständige Departement nimmt zum Vorhaben Stellung und gibt bekannt, in welchem Rahmen sich die Kantonsbeiträge voraussichtlich bewegen werden.
-
-###### § 11 b) Subventionsgesuch
-
-<sup>1</sup> Nach Erteilung des Kredits durch den Schulträger, spätestens bei Einleitung des Baubewilligungsverfahrens, ist ein Subventionsgesuch mit den Plänen, dem Baubeschrieb und Raumprogramm sowie dem Kostenvoranschlag einzureichen.
-
-<sup>2</sup> Der Regierungsrat oder das zuständige Departement überprüft die Unterlagen, genehmigt die Pläne und sichert die Kantonsbeiträge zu.
-
-###### § 12[^7] Bauabrechnung und Auszahlung
-
-<sup>1</sup> Nach Beendigung der Bauarbeiten ist dem zuständigen Departement die Schlussabrechnung samt Belegen zu unterbreiten.
-
-<sup>2</sup> Die Kantonsbeiträge werden den Schulträgern in drei Raten jeweils nach Erstellung des Rohbaus, nach dem Bezug und nach der Genehmigung der Schlussabrechnung ausbezahlt.
+###### § 12[^10]
 
 # IV. Schlussbestimmungen
 
-###### § 13[^8] Übergangsbestimmung zur Teilrevision 1993
+###### § 13[^11] Übergangsbestimmung zur Teilrevision 2012
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über die Schulbauten vom 17. Dezember 1969[^9] aufgehoben.
-
-Übergangsbestimmung zur Teilrevision 2000
-
-<sup>2</sup> Gemeinden, die vor dem Inkrafttreten des Gesetzes über den Finanzausgleich vom 7. Februar 2001 Leistungen nach §§ 6 oder 7 des Gesetzes über den Finanzausgleich vom 14. Mai 1986[^10] bezogen haben, erhalten einen Zuschlag von 60 Prozent zum ordentlichen Beitrag nach § 3 Abs. 1, wenn sie die neu gebaute Schulanlage vor dem 1. September 2002 bezogen und in Betrieb genommen haben und wenn sie dem zuständigen Departement die Bauabrechnung vor dem 1. August 2003 einreichen.
+Vor dem Inkrafttreten dieser Gesetzesänderung zugesicherte Kantonsbeiträge werden nach den bisherigen Bestimmungen und beitragsberechtigten Kosten ausgerichtet.
 
 ###### § 14 Inkraftsetzung, Vollzug
 
@@ -115,16 +99,17 @@ Der Kanton fördert die Erstellung von zweckmässigen Schulanlagen für die Volk
 
 <sup>2</sup> Sie wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^11] Er ist mit dem Vollzug beauftragt.
+<sup>3</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.[^12] Er ist mit dem Vollzug beauftragt.
 
-[^1]: GS 17-617 mit Änderungen vom 27. Oktober 1993 (GS 18-358) und vom 7. Februar 2001 (Finanzausgleichsgesetz, Abl 2001 281).
-[^2]: SRSZ 100.000.
-[^3]: Abs. 1 und 3 in der Fassung vom 27. Oktober 1993; Abs. 2 in der Fassung vom 7. Februar 2001.
-[^4]: Abs. 1 und Überschrift in der Fassung vom 27. Oktober 1993.
-[^5]: Aufgehoben am 27. Oktober 1993.
-[^6]: Abs. 1 und Überschrift in der Fassung vom 27. Oktober 1993.
-[^7]: Abs. 2 in der Fassung vom 27 Oktober 1993.
-[^8]: Abs. 2 in der Fassung vom 7. Februar 2001.
-[^9]: GS 15-667.
-[^10]: SRSZ 154.100.
-[^11]: 1. Januar 1987 (GS 17-620); Änderungen vom 27. Oktober 1993 am 1. Januar 1994 (Abl 1993 1585) und vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970) in Kraft getreten.
+[^1]: GS 17-617 mit Änderungen vom 27. Oktober 1993 (GS 18-358), vom 7. Februar 2001 (Finanzausgleichsgesetz, Abl 2001 281) und vom 17. April 2013 (GS 23-76).
+[^2]: Abs. 2 in der Fassung vom 7. Februar 2001; Abs. 1 und 3 in der Fassung vom 17. April 2013.
+[^3]: Überschrift in der Fassung vom 27. Oktober 1993; Abs. 1 in der Fassung vom, Abs. 2 und 3 aufgehoben am 17. April 2013.
+[^4]: Aufgehoben am 27. Oktober 1993.
+[^5]: Überschrift und Abs. 1, 2, 3 in der Fassung vom 17. April 2013.
+[^6]: Abs. 1 und 2 in der Fassung vom 17. April 2013.
+[^7]: Überschrift und Abs. 1 in der Fassung vom 17. April 2013.
+[^8]: Überschrift und Abs. 1 in der Fassung vom 17. April 2013.
+[^9]: Aufgehoben am 17. April 2013.
+[^10]: Aufgehoben am 17. April 2013.
+[^11]: Überschrift und Abs. 1 in der Fassung vom, Abs. 2 aufgehoben am 17. April 2013.
+[^12]: 1. Januar 1987 (GS 17-620); Änderungen vom 27. Oktober 1993 am 1. Januar 1994 (Abl 1993 1585), vom 7. Februar 2001 am 1. Januar 2002 (Abl 2001 970) und vom 17. April 2013 am 1. August 2013 (Abl 2013 1922) in Kraft getreten.
