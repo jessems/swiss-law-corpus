@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "152.210"
 title: "Dekret über die Geschäftsführung des Grossen Rates"
 lang: "de"
-version: "2013-04-01"
-source: "https://www.lexfind.ch/tolv/4292/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/4294/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1222"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Dekret
 über die Geschäftsführung des Grossen Rates
 (Geschäftsordnung, GO)
-Vom 4. Juni 1991 (Stand 1. April 2013)
+Vom 4. Juni 1991 (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf § 86 Abs. 2 der Kantonsverfassung, § 8 des Gesetzes über die Organisation des Grossen Rates und über den Verkehr zwischen dem Grossen Rat, dem Regierungsrat und der Justizleitung (Geschäftsverkehrsgesetz [GVG]) vom 19. Juni
@@ -147,13 +147,14 @@ l)
 es entscheidet über Begehren an den Regierungsrat zur Erstattung von Gutachten durch bestimmte Amtsstellen;
 m) es vertritt Anliegen der Ratsmitglieder gegenüber dem Regierungsrat und der
 Verwaltung, soweit sie den Parlamentsbetrieb betreffen;
-n)
-es überwacht die beim Regierungsrat hängigen parlamentarischen Geschäfte
-und die eingereichten Volksinitiativen;
 
 3
 
 152.210
+n)
+
+es überwacht die beim Regierungsrat hängigen parlamentarischen Geschäfte
+und die eingereichten Volksinitiativen;
 o) * es berät entsprechend dem Beschluss des Grossen Rates Anträge auf Direktbeschluss vor;
 p) * es koordiniert die Umsetzung der Geschäftsplanung mit den Kommissionspräsidenten;
 q) * es legt die Sitzungsdaten auf Grund der Geschäftsplanung für das ganze Jahr
@@ -161,6 +162,7 @@ zum Voraus fest;
 r) * es weist Geschäfte im Bereich der Aussenbeziehungen der zuständigen Fachkommission zu. Diese übermittelt eine allfällige Stellungnahme dem Büro zuhanden des Regierungsrates.
 § 7*
 Abstimmungen
+1
 Der Parlamentsdienst führt die Präsenzlisten.
 2
 In der Regel erfolgt die Zählung mit einer elektronischen Abstimmungsanlage.
@@ -168,7 +170,6 @@ In der Regel erfolgt die Zählung mit einer elektronischen Abstimmungsanlage.
 In Ausnahmefällen kann der Ratspräsident zur Feststellung von Abstimmungsergebnissen vier Stimmenzähler bezeichnen.
 4
 Das Büro regelt die Einzelheiten in einem Reglement.
-1
 
 2.3. Kommissionen
 2.3.1. Allgemeines
@@ -191,18 +192,21 @@ Beschränkung der Zugehörigkeit
 Kein Ratsmitglied darf einer Kommission als Vollmitglied ununterbrochen länger
 als acht Jahre angehören, es sei denn, es werde für die anschliessenden Jahre zum
 Kommissionspräsidenten gewählt.
-2
-Scheidet ein Mitglied des Rates aus einer ständigen Kommission aus, ist es für die
-gleiche Kommission während vier Jahren als Vollmitglied nicht wählbar.
 1
 
 4
 
 152.210
+2
+
+Scheidet ein Mitglied des Rates aus einer ständigen Kommission aus, ist es für die
+gleiche Kommission während vier Jahren als Vollmitglied nicht wählbar.
 § 10
 Aufgabe der Kommissionen
-1
 Die Kommissionen unterbreiten dem Grossen Rat die von ihnen behandelten Geschäfte mit Bericht und Antrag.
+
+1
+
 § 11
 Delegierte Entscheidungsbefugnisse
 Kommissionsbeschlüsse auf Grund delegierter Entscheidungsbefugnisse sind dem
@@ -248,13 +252,13 @@ Berichterstattung
 1
 Der Kommissionspräsident ist Berichterstatter im Rat, sofern die Kommission
 nicht anders beschliesst.
-2
-Der Kommissionspräsident oder von der Kommission beauftragte Mitglieder können auf Beschluss der Kommission die Öffentlichkeit über die wesentlichen Ergebnisse der Kommissionssitzungen mündlich oder schriftlich informieren. *
 5
 
 152.210
-3
+2
 
+Der Kommissionspräsident oder von der Kommission beauftragte Mitglieder können auf Beschluss der Kommission die Öffentlichkeit über die wesentlichen Ergebnisse der Kommissionssitzungen mündlich oder schriftlich informieren. *
+3
 Informiert wird in der Regel über die wesentlichen Beschlüsse mit dem Stimmenverhältnis sowie über die hauptsächlichsten in den Beratungen vertretenen Argumente. *
 4
 Die Sitzungsteilnehmer greifen der Kommissionsmitteilung nicht vor. *
@@ -299,16 +303,22 @@ Der Rat legt zu Beginn jeder Amtsperiode auf Vorschlag des Büros die Zahl der
 Kommissionsmitglieder und ihrer Stellvertreter fest. Das Büro wählt daraufhin die
 Kommissionsmitglieder und ihre Stellvertreter.
 3
-Den Kommissionen sind ein oder mehrere Aufgabenbereiche zur laufenden Behandlung übertragen. Die Aufgabenbereiche und die verantwortliche Kommission
-sind im Anhang 2 der Geschäftsordnung festgelegt.
-4
-Die Aufgaben der Geschäftsprüfungskommission werden durch das Büro bestimmt. *
+Den Kommissionen sind ein oder mehrere Aufgabenbereiche zur laufenden Behandlung zu übertragen. Die Aufgabenbereiche und die jeweils verantwortliche
+Kommission sind in Anhang 1 des Dekrets über die wirkungsorientierte Steuerung
+von Aufgaben und Finanzen (DAF) vom 5. Juni 2012 1) festgelegt. *
+
+1)
 
 6
 
+SAR 612.310
+
 152.210
+4
+
+Die Aufgaben der Geschäftsprüfungskommission werden durch das Büro bestimmt. *
+
 § 18 * Grundsätze der Zuständigkeit
-1
 Die Kommissionen sind in ihren Aufgabenbereichen zuständig für die Beurteilung
 der ihnen vom Büro zugewiesenen Vorlagen unter sachlichen und finanziellen Gesichtspunkten sowie für die Oberaufsicht. Das Büro legt die Zuständigkeiten und
 Aufgaben in einem Reglement fest. Vor dem Beschluss holt es eine Stellungnahme
@@ -321,6 +331,8 @@ Die Beratungsergebnisse der übrigen betroffenen Kommissionen werden in den
 Bericht der federführenden Kommission an den Grossen Rat aufgenommen.
 4
 Der Präsident der federführenden Kommission regelt die Einzelheiten der Koordination.
+1
+
 § 19
 Verfahren bei den Steuerungsinstrumenten
 Für die Prüfung von Aufgaben- und Finanzplan, Budget, Zusatzfinanzierung und
@@ -340,9 +352,17 @@ gelten sinngemäss. *
 5
 Die Kommission für Aufgabenplanung und Finanzen ist für die Belange der Finanzkontrolle zuständig; sie bildet für den regelmässigen Geschäftsverkehr mit der
 Finanzkontrolle einen besonderen Ausschuss. Der Ausschuss besteht aus dem Präsidenten und zwei weiteren Mitgliedern der Kommission. *
+6
+Die Kommission für Aufgabenplanung und Finanzen (KAPF) ist zuständig für die
+Ermächtigung des Regierungsrates zur vorzeitigen Freigabe von notwendigen Budgetmitteln und Verpflichtungskrediten. Dabei nimmt die KAPF Rücksprache mit der
+zuständigen Fachkommission. *
 1
 
+7
+
+152.210
 § 20 * Besondere Zuständigkeiten
+1
 Die Kommission für Justiz hat zusätzlich die folgenden Zuständigkeiten:
 1. * Behandlung der Begnadigungsgesuche gemäss Gesetzgebung über die Begnadigung;
 2.
@@ -350,15 +370,11 @@ Behandlung von Petitionen, die an den Grossen Rat gerichtet sind und ihr
 zugewiesen werden;
 3. * …
 3bis. * Unterbreitung von Disziplinarfällen an das Justizgericht;
-
-1
-
-7
-
-152.210
 3ter. * Festlegung der einzelnen Pensen der hauptamtlichen Richterinnen und Richter
 sowie der Zahl der nebenamtlichen Richterinnen und Richter für das Obergericht und das Spezialverwaltungsgericht;
-3quater. * Zustimmung zum Einsatz von Oberrichterinnen und Oberrichtern als Ersatzrichterinnen und Ersatzrichter am Obergericht sowie Festlegung des Umfangs des Einsatzes;
+3quater. *Zustimmung zum Einsatz von Oberrichterinnen und Oberrichtern als
+Ersatzrichterinnen und Ersatzrichter am Obergericht sowie Festlegung des
+Umfangs des Einsatzes;
 4.
 Prüfung der fachlichen und persönlichen Eignung von Richterinnen und Richtern, die vom Grossen Rat zu wählen sind.
 2
@@ -406,13 +422,13 @@ Die Akten der zur Behandlung gelangenden Einbürgerungs- und Begnadigungsgesuche
 
 …
 
+8
+
+152.210
 § 31 *
 
 …
 
-8
-
-152.210
 2.3.3. Nichtständige Kommissionen
 § 32
 Aufgabe
@@ -451,7 +467,6 @@ Verhandlungsgegenstände und hält die Anträge, die Ergebnisse von Abstimmungen
 und Wahlen sowie die Beschlüsse fest.
 2
 Es wird vom Präsidenten und vom Protokollführer unterzeichnet.
-
 9
 
 152.210
@@ -1475,6 +1490,8 @@ Beschluss
 06.12.2011
 08.05.2012
 08.05.2012
+05.06.2012
+05.06.2012
 
 Inkrafttreten
 01.08.2005
@@ -1529,6 +1546,8 @@ Inkrafttreten
 01.01.2013
 01.04.2013
 01.04.2013
+01.08.2013
+01.08.2013
 
 Element
 § 36 Abs. 1
@@ -1583,6 +1602,8 @@ Ingress
 § 67 Abs. 2
 § 17 Abs. 1, lit. 10.
 § 20 Abs. 1, lit. 1.
+§ 17 Abs. 3
+§ 19 Abs. 6
 
 Änderung
 geändert
@@ -1637,6 +1658,8 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2005 S. 82
@@ -1691,6 +1714,8 @@ AGS 2012/6-5
 AGS 2012/6-5
 AGS 2013/1-8
 AGS 2013/1-8
+AGS 2013/1-12
+AGS 2013/1-12
 
 25
 
@@ -1722,6 +1747,7 @@ Ingress
 § 15 Abs. 5
 § 17
 § 17 Abs. 1, lit. 10.
+§ 17 Abs. 3
 § 17 Abs. 4
 § 18
 § 19 Abs. 1
@@ -1729,6 +1755,7 @@ Ingress
 § 19 Abs. 3
 § 19 Abs. 4
 § 19 Abs. 5
+§ 19 Abs. 6
 § 20
 § 20 Abs. 1, lit. 1.
 § 20 Abs. 1, lit. 3.
@@ -1758,8 +1785,6 @@ Titel 2.5.
 § 38
 § 39
 § 41
-§ 41 Abs. 2
-§ 41 Abs. 3
 
 26
 
@@ -1788,6 +1813,7 @@ Beschluss
 11.01.2005
 11.01.2005
 08.05.2012
+05.06.2012
 11.01.2005
 11.01.2005
 11.01.2005
@@ -1795,6 +1821,7 @@ Beschluss
 11.01.2005
 11.01.2005
 11.01.2005
+05.06.2012
 11.01.2005
 08.05.2012
 06.12.2011
@@ -1824,8 +1851,6 @@ Beschluss
 11.01.2005
 11.01.2005
 20.11.2001
-20.11.2001
-20.11.2001
 
 Inkrafttreten
 01.05.2005
@@ -1852,6 +1877,7 @@ Inkrafttreten
 01.05.2005
 01.05.2005
 01.04.2013
+01.08.2013
 01.08.2005
 01.08.2005
 01.08.2005
@@ -1859,6 +1885,7 @@ Inkrafttreten
 01.08.2005
 01.08.2005
 01.05.2005
+01.08.2013
 01.05.2005
 01.04.2013
 01.01.2013
@@ -1887,8 +1914,6 @@ Inkrafttreten
 01.05.2005
 01.05.2005
 01.08.2005
-01.01.2002
-01.01.2002
 01.01.2002
 
 Änderung
@@ -1916,6 +1941,7 @@ eingefügt
 eingefügt
 totalrevidiert
 eingefügt
+geändert
 eingefügt
 totalrevidiert
 geändert
@@ -1923,6 +1949,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 totalrevidiert
 geändert
 aufgehoben
@@ -1952,8 +1979,6 @@ aufgehoben
 totalrevidiert
 totalrevidiert
 Titel geändert
-geändert
-geändert
 
 AGS Fundstelle
 AGS 2005 S. 82
@@ -1980,6 +2005,7 @@ AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2013/1-8
+AGS 2013/1-12
 AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2005 S. 82
@@ -1987,6 +2013,7 @@ AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2005 S. 82
+AGS 2013/1-12
 AGS 2005 S. 82
 AGS 2013/1-8
 AGS 2012/6-5
@@ -2016,11 +2043,11 @@ AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2005 S. 82
 AGS 2001 S. 266
-AGS 2001 S. 266
-AGS 2001 S. 266
 
 152.210
 Element
+§ 41 Abs. 2
+§ 41 Abs. 3
 § 42 Abs. 3
 § 43a
 § 45 Abs. 1
@@ -2075,6 +2102,8 @@ Titel 6.
 § 92a
 
 Beschluss
+20.11.2001
+20.11.2001
 18.03.1997
 11.01.2005
 11.01.2005
@@ -2129,6 +2158,8 @@ Beschluss
 18.09.2007
 
 Inkrafttreten
+01.01.2002
+01.01.2002
 28.04.1997
 01.05.2005
 01.05.2005
@@ -2184,6 +2215,8 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
+geändert
 totalrevidiert
 geändert
 geändert
@@ -2237,6 +2270,8 @@ eingefügt
 aufgehoben
 
 AGS Fundstelle
+AGS 2001 S. 266
+AGS 2001 S. 266
 AGS 1997 S. 83
 AGS 2005 S. 82
 AGS 2005 S. 82
@@ -2291,1611 +2326,3 @@ AGS 2007 S. 226
 AGS 2007 S. 226
 
 27
-
-Anhang 1
-
-152.210
-
-Anhang 1
-(Anhang gemäss § 6 lit. e)
-Produktegruppe: Parlamentsdienst
-Übergeordneter Aufgabenbereich: Grosser Rat
-Beauftragte Instanz: Leitung Parlamentsdienst
-Stichworte zur Produktegruppe:
-Sicherstellen des Parlamentsbetriebs und seiner Administration; Betreiben der
-Protokolldienste für den Grossen Rat und seine Organe; Informieren der
-Öffentlichkeit über die Angelegenheiten und die Arbeit des Grossen Rats.
-Übertragbarkeit des Globalbudgets: Nein
-
-1
-
-152.210
-
-2
-
-Anhang 1
-
-152.210
-
-Anhang 2
-
-Anhang 2
-(Anhang gemäss § 17 Abs. 3)
-Definition der Aufgabenbereiche
-
-Ordnungsnummer:
-
-010
-
-Aufgabenbereich:
-
-Grosser Rat
-
-Beauftragte Instanz:
-
-Büro des Grossen Rats
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für allgemeine Verwaltung
-
-Stichworte zum
-Aufgabenbereich:
-
-Sicherstellen des Parlamentsbetriebs und seiner
-Administration;
-Betreiben der Protokolldienste für den Grossen Rat
-und seine Organe;
-Informieren der Öffentlichkeit über die
-Angelegenheiten und die Arbeit des Grossen Rats.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-100
-
-Aufgabenbereich:
-
-Zentrale Dienstleistungen und kantonale Projekte
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für allgemeine Verwaltung
-
-Stichworte zum
-Aufgabenbereich:
-
-Führen der Generalsekretariate der Departemente
-für die Departementsvorsteher und die Organisation;
-Kontenführung für den Regierungsrat;
-Leiten kantonaler Projekte für politische Behörden,
-Verwaltung und Bevölkerung.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-120
-
-1
-
-152.210
-
-Anhang 2
-
-Aufgabenbereich:
-
-Zentrale Stabsleistungen
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für allgemeine Verwaltung
-
-Stichworte zum
-Aufgabenbereich:
-
-Gestalten der Abläufe für den Regierungsrat, zwischen Regierungsrat und Grossem Rat und bei
-Wahlen und Abstimmungen;
-Führen des Generalsekretariats der Staatskanzlei für
-den Staatsschreiber und die Organisation;
-Schlichten von personalrechtlichen Streitigkeiten;
-Informieren und dokumentieren des Regierungsrats,
-des Grossen Rats und der Bevölkerung im Sinne des
-Öffentlichkeitsprinzips;
-Rechtsberatung des Regierungsrats und des Grossen
-Rats sowie verwaltungsinterne Rechtspflege;
-Erarbeiten der Strategie für die Langfristplanung
-des Regierungsrats;
-Bearbeiten und koordinieren von Aufgaben- und
-Finanzplan, Budget und Jahresbericht sowie
-Durchführen des Aufgabencontrollings, zusammen
-mit dem Departement Finanzen und Ressourcen;
-Strategische Beratung und Koordination der
-Aussenbeziehungen.
-
-Übertragbarkeit des
-Globalbudgets:
-
-2
-
-Nein
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-210
-
-Aufgabenbereich:
-
-Polizeiliche Sicherheit
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für öffentliche Sicherheit
-
-Stichworte zum
-Aufgabenbereich:
-
-Bekämpfen der Kriminalität;
-Aufrechterhalten der öffentlichen Ordnung;
-Schutz der Rechtsgüter der einzelnen Personen und
-Kontrolle des Verkehrs zur Gewährleistung der
-Sicherheit der Bevölkerung.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-215
-
-Aufgabenbereich:
-
-Verkehrszulassung
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für öffentliche Sicherheit
-
-Stichworte zum
-Aufgabenbereich:
-
-Periodische Prüfung von Fahrzeugen;
-Prüfung von Lenkerinnen und Lenkern;
-Entzug von Ausweisen und Inkasso der
-Motorfahrzeugabgaben, damit nur verkehrstaugliche
-und berechtigte Fahrzeuge sowie befähigte Personen
-am Strassenverkehr teilnehmen.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Ja
-
-3
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-Aufgehoben.
-
-220
-
-Ordnungsnummer:
-
-225
-
-Aufgabenbereich:
-
-Migration
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für öffentliche Sicherheit
-
-Stichworte zum
-Aufgabenbereich:
-
-Erteilen oder verweigern von Aufenthalts- und Arbeitsbewilligungen zur Steuerung des Ausländerbestandes und für die Anstellung von qualifizierten
-ausländischen Arbeitskräften durch die Wirtschaft;
-Anordnung und Vollzug von Wegweisungen zur
-Verhinderung der Anwesenheit von Personen ohne
-Aufenthaltsberechtigung;
-Bekämpfen der Schwarzarbeit.
-
-Übertragbarkeit des
-Globalbudgets:
-
-4
-
-Nein
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-230
-
-Aufgabenbereich:
-
-Arbeitssicherheit und arbeitsmarktliche Integration
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Volkswirtschaft und Abgaben
-
-Stichworte zum
-Aufgabenbereich:
-
-Beraten und vermitteln von Stellensuchenden;
-Sicherstellung des Angebots an arbeitsmarktlichen
-Massnahmen zur Förderung der
-Wiedereingliederung in den Arbeitsmarkt;
-Gewährung von Arbeitslosenentschädigungen zur
-Verhinderung von finanziellen Notlagen der Stellensuchenden;
-Kontrolle der Einhaltung der rechtlichen
-Vorschriften des Arbeitsmarkts.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-235
-
-Aufgabenbereich:
-
-Registerführung und Rechtsaufsicht
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Volkswirtschaft und Abgaben
-
-Stichworte zum
-Aufgabenbereich:
-
-Führen von Registern und Aufsicht über die
-Einhaltung von gesetzlichen Bestimmungen zur
-Gewährleistung der Rechtssicherheit betreffend
-Gesellschafts-, Grundstück- und Personendaten
-sowie zur Sicherstellung der Leistungsfähigkeit von
-Personalvorsorgeeinrichtungen und Stiftungen.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-5
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-240
-
-Aufgabenbereich:
-
-Gemeindeaufsicht und Finanzausgleich
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für allgemeine Verwaltung
-
-Stichworte zum
-Aufgabenbereich:
-
-Ausüben der rechtlichen und finanziellen Aufsicht
-zur Sicherstellung des ordnungsgemässen
-Funktionierens der Gemeinden und der
-Gemeindeverbände;
-Gewähren von Leistungen des Finanzausgleichs zur
-Förderung einer ausgewogenen Steuerbelastung,
-Leistungsfähigkeit und Entwicklung der
-Gemeinden.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-245
-
-Aufgabenbereich:
-
-Standortförderung
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Volkswirtschaft und Abgaben
-
-Stichworte zum
-Aufgabenbereich:
-
-Stärken des Wirtschafts- und Wohnstandorts Aargau
-durch gezielte Verbesserung der
-Rahmenbedingungen für Unternehmen und
-Privatpersonen;
-Betreuen der ansässigen Unternehmen;
-Fördern von Neugründungen und akquireren von
-wertschöpfungsstarken und/oder
-arbeitsplatzschaffenden Unternehmen aus dem
-Ausland.
-
-Übertragbarkeit des
-Globalbudgets:
-
-6
-
-Nein
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-250
-
-Aufgabenbereich:
-
-Strafverfolgung
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für öffentliche Sicherheit
-
-Stichworte zum
-Aufgabenbereich:
-
-Führen von Strafuntersuchungen, Erlass
-von Strafbefehlen, Einstellungs-, Nichtanhandnahme- und Sistierungsverfügungen
-sowie Anklage von Straftaten im Erwachsenen- und Jugendstrafprozess; Vollzug
-jugendstrafrechtlicher Sanktionen.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-255
-
-Aufgabenbereich:
-
-Straf- und Massnahmenvollzug
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für öffentliche Sicherheit
-
-Stichworte zum
-Aufgabenbereich:
-
-Vollzug von Strafen und Massnahmen zum
-Schutze der Bevölkerung vor Kriminalität
-und zur Reduktion des Risikos von Rückfällen der Verurteilten; Bewährungshilfe;
-Führung und Betrieb der Vollzugsanstalten; Führung und Betrieb der Bezirksgefängnisse; Rechtssetzung und Rechtsmonitoring im gesamten Bereich des Strafrechts.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-7
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-310
-
-Aufgabenbereich:
-
-Volksschule
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Bildung, Kultur und Sport
-
-Stichworte zum
-Aufgabenbereich:
-
-Vermitteln von Kenntnissen, Fähigkeiten und
-Fertigkeiten in einem sinnschaffenden und
-motivierenden Lernklima in der
-leistungsorientierten Volksschule;
-Schülerinnen und Schüler erwerben die Grundlage
-für eine weiterführende Ausbildung, zu ihrer
-Integration in die demokratische Gesellschaft und
-für ihren Berufs- und Lebenserfolg.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-315
-
-Aufgabenbereich:
-
-Sonderschulung, Heime und Werkstätten
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Bildung, Kultur und Sport
-
-Stichworte zum
-Aufgabenbereich:
-
-Fördern, schulen, betreuen und beschäftigen von
-Menschen mit besonderen Betreuungsbedürfnissen
-in ambulanter oder stationärer Form zur
-schulischen, beruflichen und sozialen Integration.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-8
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-320
-
-Aufgabenbereich:
-
-Berufsbildung und Mittelschule
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Bildung, Kultur und Sport
-
-Stichworte zum
-Aufgabenbereich:
-
-Vermitteln von Kenntnissen, Fähigkeiten und
-Fertigkeiten in einem sinnschaffenden und
-motivierenden Lernklima in der
-leistungsorientierten Sekundarstufe II;
-Lernende erwerben die Grundlage für ihren Studien, Berufs-, und Lebenserfolg.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-325
-
-Aufgabenbereich:
-
-Hochschulen
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Bildung, Kultur und Sport
-
-Stichworte zum
-Aufgabenbereich:
-
-Gewährleisten des Angebots an Studienplätzen, die
-für eine hochqualifizierte, verantwortungsvolle
-Arbeit in Wirtschaft, Wissenschaft und Gesellschaft
-befähigen;
-Fördern des Wissens- und Technologietransfers zur
-Entwicklung des Standorts Aargau.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Ja
-
-9
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-330
-
-Aufgabenbereich:
-
-Bildungsberatung und Ausbildungsbeiträge
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Bildung, Kultur und Sport
-
-Stichworte zum
-Aufgabenbereich:
-
-Informieren, beraten sowie begleiten in Bezug auf
-Schul-, Berufs-, Studien-, Ausbildungsbeitrags- oder
-Laufbahnfragen zur chancengerechten Integration
-nach individuellen Fähigkeiten und Möglichkeiten.
-Die Dienste stehen auch Lehrpersonen, Institutionen
-und Behörden offen.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-335
-
-Aufgabenbereich:
-
-Sport, Jugend
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Bildung, Kultur und Sport
-
-Stichworte zum
-Aufgabenbereich:
-
-Anleitung der Jugendlichen zu Freude an geistiger
-und körperlicher Bewegung, gesundem Leben und
-sozialer Integration mit Sportangeboten in Schulen
-und Vereinen; Sport- und Jugendorganisationen
-werden vernetzt und unterstützt.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-10
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-340
-
-Aufgabenbereich:
-
-Kultur
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Bildung, Kultur und Sport
-
-Stichworte zum
-Aufgabenbereich:
-
-Fördern und nutzen des kreativen Potentials der
-Kulturschaffenden und Kulturträger durch
-Vernetzung, Evaluation und Unterstützung der
-kulturellen Aktivitäten;
-Erforschen, bewahren und vermitteln von Werken
-und Kulturgütern;
-Sichern und archivieren von Unterlagen des
-politischen Lebens.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-11
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-410
-
-Aufgabenbereich:
-
-Finanzen, Controlling und Statistik
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Aufgabenplanung und Finanzen
-
-Stichworte zum
-Aufgabenbereich:
-
-Bearbeiten und koordinieren von Aufgaben- und
-Finanzplan, Budget und Jahresbericht;
-Durchführen des Finanz- und Aufgabencontrollings,
-zusammen mit der Staatskanzlei;
-Aufbereiten von finanzpolitischen Grundlagen und
-bearbeiten von finanzpolitischen Projekten;
-Durchführen der zentralen Betreuung der
-Beteiligungen;
-Konzipieren und betreuen des Rechnungswesens
-und der entsprechenden Informatiksysteme;
-Sicherstellen des Cash-Managements und der
-Tresorerie;
-Durchführen von statistischen Erhebungen im
-Auftrag von Bund und Kanton;
-Bereitstellen von statistischen Informationen und
-Entscheidungsgrundlagen für Öffentlichkeit, Politik,
-Regierung und Verwaltung.
-
-Übertragbarkeit des
-Globalbudgets:
-
-12
-
-Nein
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-420
-
-Aufgabenbereich:
-
-Personal
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für allgemeine Verwaltung
-
-Stichworte zum
-Aufgabenbereich:
-
-Gestalten von Grundlagen zur Realisierung einer
-ganzheitlichen, zeitgemässen und sozialen Personalund Lohnpolitik;
-Entwickeln und betreuen von
-Führungsinstrumenten;
-Erbringen von zentralen Dienstleistungen zur
-Unterstützung der dezentralen Personalarbeit.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-425
-
-Aufgabenbereich:
-
-Steuern
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Volkswirtschaft und Abgaben
-
-Stichworte zum
-Aufgabenbereich:
-
-Veranlagung und Bezug der Steuern natürlicher und
-juristischer Personen für Bund und Kanton;
-Bewerten von Liegenschaften und Wertschriften;
-Erarbeiten von Grundlagen für Finanzplanung und
-Steuerpolitik.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-13
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-430
-
-Aufgabenbereich:
-
-Hochbauten
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für allgemeine Verwaltung
-
-Stichworte zum
-Aufgabenbereich:
-
-Abdecken der Raumbedürfnisse der kantonalen
-Institutionen zu Marktkonditionen und unter
-Wahrung kultureller Aspekte;
-Gewährleistung des Substanzwerterhalts
-kantonseigener Liegenschaften.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-435
-
-Aufgabenbereich:
-
-Zentrale Informatikdienste
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für allgemeine Verwaltung
-
-Stichworte zum
-Aufgabenbereich:
-
-Aufbauen, unterhalten und betreiben der zentralen
-IT-Infrastruktur und der Kommunikationsnetze;
-Unterstützen und pflegen der
-Querschnittsanwendungen und interkantonalen ITLösungen sowie anbieten einer Basisausbildung;
-Sicherstellen einer hohen Verfügbarkeit, des
-Datenschutzes und der Datensicherheit für die
-kantonale Verwaltung, Anstalten und Gemeinden.
-
-Übertragbarkeit des
-Globalbudgets:
-
-14
-
-Nein
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-440
-
-Aufgabenbereich:
-
-Landwirtschaft
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Volkswirtschaft und Abgaben
-
-Stichworte zum
-Aufgabenbereich:
-
-Umsetzen der Agrarpolitik von Bund und Kanton
-zur Entwicklung einer leistungs- und
-wettbewerbsfähigen sowie nachhaltig
-produzierenden Landwirtschaft;
-Miwirken in den mit der Agrarpolitik vernetzten
-Bereichen Raumnutzung, Tier-, Umwelt- und
-Gewässerschutz sowie Nahrungsmittelsicherheit.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-510
-
-Aufgabenbereich:
-
-Soziale Sicherheit
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Gesundheit und Sozialwesen
-
-Stichworte zum
-Aufgabenbereich:
-
-Vollzug von Bundesgesetzen sowie des kantonalen
-Sozialhilfe- und Präventionsgesetzes (SPG) zur
-Unterstützung von Hilfesuchenden, die für ihren
-Lebensunterhalt und den ihrer Familienangehörigen
-nicht hinreichend oder nicht rechtzeitig aus eigenen
-Mitteln aufkommen können;
-Durchsetzen von Rückerstattungsansprüchen des
-Kantons;
-Vollzug des Bundesgesetzes für Opferhilfe zur
-Unterstützung von Personen, die Opfer einer Straftat
-wurden;
-Vollzug des Bundesgesetzes über die Gleichstellung
-von Männern und Frauen.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-15
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-515
-
-Aufgabenbereich:
-
-Betreuung Asylsuchende
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Gesundheit und Sozialwesen
-
-Stichworte zum
-Aufgabenbereich:
-
-Gewährleisten der Sozialhilfe für Asylsuchende
-(Obdach, Ernährung, Kleidung und medizinische
-Grundversorgung).
-Gewährleisten der Nothilfe für illegale Personen
-(Personen mit Nichteintretensentscheid und
-rechtsgültig Abgewiesene).
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-520
-
-Aufgabenbereich:
-
-Gesundheitsschutz, Gesundheitsvorsorge, ärztliche
-Aufsicht und diverse Bereiche
-Gesundheitsversorgung Humanmedizin
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Gesundheit und Sozialwesen
-
-Stichworte zum
-Aufgabenbereich:
-
-Schützen und fördern der Gesundheit;
-Vorbeugen vor Krankheiten der Bevölkerung durch
-Überwachungs-, Bewilligungs-, Beratungs-,
-Vollzugs-, Konzeptions- und Führungsaufgaben im
-Bereich des ambulanten Gesundheitswesens und der
-Suchtberatung und -therapie;
-Vollzug der im KVG geregelten ausserkantonalen
-Hospitalisation.
-
-Übertragbarkeit des
-Globalbudgets:
-
-16
-
-Nein
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-533
-
-Aufgabenbereich:
-
-Verbraucherschutz
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Gesundheit und Sozialwesen
-
-Stichworte zum
-Aufgabenbereich:
-
-Sicherstellen des Gesundheits- und Umweltschutzes
-und Schutz vor Täuschungen für die Bevölkerung in
-den Bereichen Lebensmittel, Trink- und
-Badewasser, Gebrauchsgegenstände, Messwesen,
-Chemikalien und Organismen;
-Schutz der Bevölkerung durch Verhindern und
-Bekämpfen von Seuchenausbrüchen in
-Tierbeständen;
-Überwachen von Schlachtanlagen und
-Fleischkontrollorganen sowie Sicherstellen des
-Schutzes der Tiere in Tierhaltungen.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-535
-
-Aufgabenbereich:
-
-Gesundheitsversorgung in den Bereichen der
-Akutzmedizin, Spezialmedizin und
-Langzeitbetreuung
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Gesundheit und Sozialwesen
-
-Stichworte zum
-Aufgabenbereich:
-
-Sicherstellen und steuern der medizinischen
-Angebote im Aargau in den Bereichen der
-stationären Akut-, Spezial- und Langzeitversorgung;
-Vollzug der im KVG geregelten Verbilligung der
-Krankenkassenprämien.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-17
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-540
-
-Aufgabenbereich:
-
-Militär und Bevölkerungsschutz
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für öffentliche Sicherheit
-
-Stichworte zum
-Aufgabenbereich:
-
-Vollziehen der Gesetzgebungen von Bund und
-Kanton im Bereich Militär und Bevölkerungsschutz
-zum Schutze der Bevölkerung vor den
-Auswirkungen von ausserordentlichen Lagen;
-Sicherstellen der Einsatzbereitschaft zur
-Bewältigung von Katastrophen, Notlagen, schweren
-Mangellagen sowie kriegerischen Ereignissen in der
-Schweiz.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-545
-
-Aufgabenbereich:
-
-Sozialversicherungen
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Gesundheit und Sozialwesen
-
-Stichworte zum
-Aufgabenbereich:
-
-Führen einer Ausgleichskasse im Bundesauftrag.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-18
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-610
-
-Aufgabenbereich:
-
-Raumentwicklung und Recht
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Umwelt, Bau, Verkehr, Energie
-und Raumordnung
-
-Stichworte zum
-Aufgabenbereich:
-
-Schaffen und umsetzen der Grundlagen und
-Rahmenbedingungen zur nachhaltigen Nutzung und
-Entwicklung der Siedlungsgebiete und der
-Landschaft als attraktiven, vernetzten Wirtschaftsund Lebensraum mit hoher Wohnqualität;
-Sicherstellen der rechtmässigen Verfahren und der
-grenzüberschreitenden Zusammenarbeit.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-615
-
-Aufgabenbereich:
-
-Energie
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Umwelt, Bau, Verkehr, Energie
-und Raumordnung
-
-Stichworte zum
-Aufgabenbereich:
-
-Unterstützen der effizienten Energienutzung;
-Nutzung einheimischer erneuerbarer Energien;
-Schaffen von Rahmenbedingungen für die
-Sicherstellung einer rationellen, sparsamen und
-wertigkeitsgerechten Energieversorgung;
-Wahren der finanziellen und ökologischen
-Interessen des Kantons bei der Nutzung von
-Energieerzeugungsanlagen.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-19
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-620
-
-Aufgabenbereich:
-
-Umweltschutz
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Umwelt, Bau, Verkehr, Energie
-und Raumordnung
-
-Stichworte zum
-Aufgabenbereich:
-
-Veranlassen von vorsorglichen Massnahmen und
-Sanierungen im Vollzug des geltenden Rechts zum
-Schutz der natürlichen Lebensgrundlagen Boden,
-Luft, Wasser, und damit zum Schutz des Menschen
-und seiner natürlichen Umwelt vor übermässigen
-schädlichen oder lästigen Einwirkungen.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-625
-
-Aufgabenbereich:
-
-Umweltentwicklung
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Umwelt, Bau, Verkehr, Energie
-und Raumordnung
-
-Stichworte zum
-Aufgabenbereich:
-
-Schützen und unterstützen der Entwicklung der
-einheimischen Flora und Fauna durch ökologische
-Aufwertung der Landschaft, des Kulturlands und
-der Gewässer;
-Gewährleistung der umweltverträglichen
-Gewässernutzung und des Hochwasserschutzes im
-Interesse eines attraktiven Lebens-, Wirtschafts- und
-Wohnraums.
-
-Übertragbarkeit des
-Globalbudgets:
-
-20
-
-Nein
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-630
-
-Aufgabenbereich:
-
-Umweltsanierung
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Umwelt, Bau, Verkehr, Energie
-und Raumordnung
-
-Stichworte zum
-Aufgabenbereich:
-
-Sanieren von belasteten Standorten und der
-natürlichen Lebensgrundlagen Boden, Luft, Wasser,
-für die der Kanton massnahmenpflichtig ist, um die
-Sicherheit des Lebensraums zu gewährleisten und
-die Entwicklung des Lebens-, Wirtschafts- und
-Wohnraums zu unterstützen.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-635
-
-Aufgabenbereich:
-
-Verkehrsangebot
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Umwelt, Bau, Verkehr, Energie
-und Raumordnung
-
-Stichworte zum
-Aufgabenbereich:
-
-Sicherstellen der Mobilität durch eine
-verkehrsträgerübergreifende, wirtschaftliche und
-nachhaltige Verkehrsentwicklung und durch ein
-attraktives und marktgerechtes Verkehrsangebot,
-welche die Entwicklung des Lebens-, Wirtschaftsund Wohnraums unterstützen.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-21
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-640
-
-Aufgabenbereich:
-
-Verkehrsinfrastruktur
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Umwelt, Bau, Verkehr, Energie
-und Raumordnung
-
-Stichworte zum
-Aufgabenbereich:
-
-Sicherstellen der Mobilität durch einen ökonomisch
-und ökologisch ausgewogenen Bau, Betrieb und
-Substanzwerterhalt einer der Allgemeinheit
-dienenden und sicheren Verkehrsinfrastruktur.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-645
-
-Aufgabenbereich:
-
-Wald, Jagd und Fischerei
-
-Beauftragte Instanz:
-
-Regierungsrat
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Umwelt, Bau, Verkehr, Energie
-und Raumordnung
-
-Stichworte zum
-Aufgabenbereich:
-
-Vollzug der Wald-, Jagd- und
-Fischereigesetzgebung von Bund und Kanton;
-Erhalten und schützen des Waldes;
-Fördern einer nachhaltigen Waldbewirtschaftung;
-Schützen und fördern der Wild- und Wassertiere
-sowie deren Lebensräume;
-Verpachten der Jagdreviere und Fischenzen;
-Bewirtschaften des Staatswaldes.
-
-Übertragbarkeit des
-Globalbudgets:
-
-22
-
-Ja
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-710
-
-Aufgabenbereich:
-
-Rechtsprechung
-
-Beauftragte Instanz:
-
-Leitungsorgan der Gerichte
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Justiz
-
-Stichworte zum
-Aufgabenbereich:
-
-Gewährleisten sach- und rechtsrichtige sowie
-zeitgerechte Beurteilung von Streitigkeiten
-zwischen Privaten oder zwischen Gemeinwesen
-oder zwischen Privaten und Gemeinwesen durch die
-Gerichte;
-Beaufsichtigen der Geschäftsführung der
-Bezirksgerichte, der Friedensrichter- und der
-Statthalterämter, der Anwälte sowie der zuständigen
-Stellen gemäss Schuldbetreibungs- und
-Konkursrecht;
-Erteilen der Fähigkeitsausweise;
-Durchführen von Konkursverfahren.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-Ordnungsnummer:
-
-810
-
-Aufgabenbereich:
-
-Finanzaufsicht
-
-Beauftragte Instanz:
-
-Finanzkontrolle
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für Aufgabenplanung und Finanzen
-
-Stichworte zum
-Aufgabenbereich:
-
-Gewährleisten einer unabhängigen Überprüfung der
-Führung des Finanzhaushalts durch die Behörden
-auf Ordnungsmässigkeit, Rechtmässigkeit,
-Zweckmässigkeit und Sparsamkeit,
-Wirtschaftlichkeit sowie Wirksamkeit.
-
-Übertragbarkeit des
-Globalbudgets:
-
-Nein
-
-23
-
-152.210
-
-Anhang 2
-
-Ordnungsnummer:
-
-820
-
-Aufgabenbereich:
-
-Öffentlichkeitsprinzip und Datenschutz
-
-Beauftragte Instanz:
-
-Beauftragte Person für Öffentlichkeit und
-Datenschutz
-
-Zuständige grossrätliche
-Fachkommission:
-
-Kommission für allgemeine Verwaltung
-
-Stichworte zum
-Aufgabenbereich:
-
-Überwachen der Anwendung der Vorschriften über
-das Öffentlichkeitsprinzip und den Datenschutz;
-Beraten von Behörden bei der Anwendung der
-Vorschriften über das Öffentlichkeitsprinzip und
-den Datenschutz;
-Erteilen von Auskünften an Private über ihre Rechte
-und Vermittlung zwischen Behörden und Privaten.
-
-Übertragbarkeit des
-Globalbudgets:
-
-24
-
-Nein
