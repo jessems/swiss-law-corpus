@@ -3,533 +3,425 @@ jurisdiction: "FR"
 number: "770.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/27517/de"
+version: "2013-08-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.1/versions/6073/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5912"
-format: "pdf"
+format: "lexwork"
 ---
 
 770.1
+
 Energiegesetz
-vom 9. Juni 2000
+
+(EnGe)
+
+vom 09.06.2000 (Fassung in Kraft getreten am 01.08.2013)
 
 Der Grosse Rat des Kantons Freiburg
+
 gestützt auf das Energiegesetz des Bundes vom 26. Juni 1998;
+
 gestützt auf die Energieverordnung des Bundes vom 7. Dezember 1998;
+
 nach Einsicht in die Botschaft des Staatsrats vom 28. März 2000;
+
 auf Antrag dieser Behörde,
 
 beschliesst:
-1. KAPITEL
-Allgemeine Bestimmungen
-Art. 1
-Ziel
-1 Mit dem Ziel einer nachhaltigen Entwicklung soll dieses Gesetz zu einer
-ausreichenden, breit gefächerten, sicheren und wirtschaftlichen
-Energieversorgung beitragen, die mit den Anforderungen des
-Umweltschutzes und der Raumplanung vereinbar ist.
-2 Es bezweckt:
-a) die Sicherstellung der wirtschaftlichen und umweltverträglichen
-Erzeugung und Verteilung von Energie;
-b) die sparsame und rationelle Energienutzung;
-c) die verstärkte Nutzung von erneuerbaren Energien;
-d) die Förderung einheimischer Energien.
-3 Es soll die Beachtung des Prinzips der Subsidiarität staatlicher Eingriffe
-gemäss Bundesgesetzgebung sicherstellen.
-Art. 2
-
-Anwendungsbereich
-
-1 Dieses Gesetz ist auf die Versorgung, die Erzeugung, die Verteilung und
-
-die Nutzung von Energie in allen Formen anwendbar.
-2 Vorbehalten bleiben die Vorschriften des Bundes und des Kantons in
-anderen Erlassen, insbesondere die Vorschriften über die Nutzbarmachung
-der Wasserkraft, den Transport und die Verteilung von Elektrizität, die
-1
-
-Energiegesetz
-
-770.1
-
-Kernenergie, die Rohrleitungsanlagen sowie den Umweltschutz und die
-Raumplanung.
-Art. 3
-
-Grundsätze
-
-1 Massnahmen können nur so weit angeordnet werden, als sie technisch und
-
-betrieblich möglich und wirtschaftlich tragbar sind. Überwiegende
-öffentliche Interessen sind zu wahren.
-2 Die wirtschaftlichen Aspekte werden insbesondere auf der Grundlage von
-Rentabilitätsberechnungen
-unter
-Berücksichtigung
-der
-externen
-Energiekosten behandelt.
-3 Allfällige Ausnahmebewilligungen werden mit besonderen Auflagen oder
-Bedingungen oder gegebenenfalls mit Ausgleichsmassnahmen verbunden.
-Art. 4
-
-Koordination und Zusammenarbeit
-
-1 Der Kanton koordiniert seine Energiepolitik mit dem Bund.
-2 Er arbeitet mit den anderen Kantonen zusammen, um die Massnahmen so
-
-gut wie möglich aufeinander abzustimmen.
-Er arbeitet beim Vollzug des Gesetzes mit den Organisationen der
-Wirtschaft zusammen.
-
-3
-
-Art. 5
-Pflichten des Kantons und der Gemeinden
-Kanton und Gemeinden berücksichtigen überall bei ihrer
-gesetzgeberischen und administrativen Tätigkeit und bei der
-Bewirtschaftung ihrer Güter die Notwendigkeit der rationellen
-Energienutzung, der Diversifikation der Energiequellen und der Förderung
-erneuerbarer Energien.
-2 Der Staatsrat erlässt Ausführungsvorschriften, die den Kanton und die
-Gemeinden dazu anhalten, bei Energiekonzepten, Energieverbrauch und
-Nutzung erneuerbarer Energien mit gutem Beispiel voranzugehen.
-3 Insbesondere neue oder vollständig renovierte, vom Kanton erstellte oder
-subventionierte öffentliche Bauten müssen, sofern die wirtschaftlichen
-Umstände dies rechtfertigen, bestimmten Qualitätskriterien entsprechen;
-diese Kriterien werden im Ausführungsreglement umschrieben.
-4 Für alle ihre neuen Gebäude, die nach Inkrafttreten dieser Bestimmung
-gebaut werden, benutzen der Staat und die Gemeinden CO2-neutrale Mittel
-zur Wärmeproduktion für Heizung und Warmwasser.
-5 Falls eine CO -neutrale Wärmeproduktion technisch, wirtschaftlich oder
-2
-ökologisch nicht möglich ist, muss eine gleichwertige Kompensation
-vorgenommen werden. Diese besteht vorrangig in der Sanierung der
-Wärmeproduktion eines bestehenden Gebäudes, das eine fossile
-1
-
-2
-
-Energiegesetz
-
-770.1
-
-Energiequelle benutzt, oder in Massnahmen zur Reduktion des
-Wärmebedarfs eines oder mehrerer Gebäude.
-6 Für ihren eigenen Elektrizitätsverbrauch werden die Gebäude des Staats
-und der Gemeinden von den Elektrizitätsversorgungsunternehmen
-schrittweise mit grünem Strom versorgt, der im Kanton produziert wird und
-das Label Naturemade Star oder ein gleichwertiges Label trägt.
-2. KAPITEL
-Energiepolitik und Energieplanung
-Art. 6
-
-Kantonale Energiepolitik
-
-1
-
-Der Staatsrat legt unter Berücksichtigung der energiepolitischen
-Grundsätze des Bundes die Prioritäten und Anforderungen der kantonalen
-Energiepolitik fest.
-2 Diese wird regelmässig überprüft und wenn nötig angepasst.
-Art. 7
-
-Sachplan
-
-1 Die für die Energie zuständige Direktion 1) (die Direktion) erstellt einen
-
-Sachplan Energie.
-2 Der Sachplan führt unter anderem die Gebiete auf, die für die Nutzung
-bestimmter Energieträger besonders geeignet sind, und legt die
-Nutzungsprioritäten fest.
-3 Die Ergebnisse des Sachplans werden in den kantonalen Richtplan
-integriert.
-1) Heute: Volkswirtschaftsdirektion.
-
-Art. 8
-Kommunale Energiepläne
-1 Auf der Grundlage des Sachplans Energie erstellt jede Gemeinde
-innerhalb von 7 Jahren nach Inkrafttreten dieses Gesetzes einen
-kommunalen Energieplan; dieser wird der Direktion, die mit der Bau- und
-Raumplanung beauftragt ist 1), nach den Vorschriften der entsprechenden
-Spezialgesetzgebung zur Genehmigung unterbreitet.
-2 Bei der Ausarbeitung der Energiepläne definieren die Gemeinden die
-Gebiete, die im Bereich der Energieversorgung oder der Energienutzung
-ähnliche Merkmale aufweisen.
-3 Es gibt drei mögliche Gebietstypen:
-a) leitungsgebundene Energiegebiete;
-b) für andere Erzeugungs-, Verteilungs- oder Nutzungssysteme geeignete
-Gebiete;
-3
-
-Energiegesetz
-
-770.1
-
-c) Gebiete ohne genauere Bestimmung.
-4 Die leitungsgebundenen Energiegebiete werden nach Absprache mit den
-betroffenen Versorgern oder Verteilern festgelegt.
-5 Die kommunalen Energiepläne werden regelmässig überprüft und wenn
-nötig angepasst.
-1) Heute: Raumplanungs-, Umwelt- und Baudirektion.
-
-Art. 9
-Anschlusspflicht
-1 In den leitungsgebundenen Energiegebieten kann der kommunale
-Energieplan den Eigentümern unter folgenden Bedingungen den Anschluss
-ihrer Gebäude an das Fernwärmenetz vorschreiben:
-a) das Netz wird von einer öffentlich-rechtlichen Körperschaft oder den
-Verbraucherinnen und Verbrauchern selber kontrolliert;
-b) die Wärme wird in erster Linie durch erneuerbare Energien oder durch
-Abwärmenutzung erzeugt;
-c) die auf der Grundlage einer Rentabilitätsberechnung unter
-Berücksichtigung der externen Ernergiekosten errechneten Kosten für
-die Nutzenergie sind für die Verbraucherinnen und Verbraucher nicht
-höher als die Kosten für herkömmliche Energie.
-2
-Gebiete mit obligatorischem Anschluss sind folglich dem
-Bewilligungsverfahren für Nutzungspläne nach Raumplanungs- und
-Baugesetz unterstellt.
-3 Die Eigentümer der angeschlossenen Gebäude sind verpflichtet, das
-Verlegen von Leitungen auf ihrem Grundstück unentgeltlich zuzulassen.
-4 Neubauten decken einen erheblichen Teil ihres Wärmebedarfes durch das
-Fernwärmenetz, sobald sie bewohnt sind; bestehende Bauten müssen nicht
-angeschlossen werden.
-5 Mit der Energie des Fernwärmenetzes muss der Grundheizbedarf eines
-neu angeschlossenen Gebäudes gedeckt sein.
-6 Wer einen erheblichen Teil seines Energiebedarfs aus erneuerbaren
-Energien deckt, kann nicht zum Anschluss ans Fernwärmenetz verpflichtet
-werden.
-7 Die Direktion entscheidet allfällige Streitfälle.
-Art. 10
-
-Informationssystem
-
-1
-
-Das Amt sammelt Daten zur Abschätzung der Entwicklung des
-Energiebedarfs und -angebots, um seine energiepolitischen Prioritäten
-festlegen zu können.
-
-4
-
-Energiegesetz
-
-770.1
-
-2
-
-Zu diesem Zweck kann es die nötigen Auskünfte und Dokumente
-verlangen.
-3 Die Mitarbeiterinnen und Mitarbeiter des Amtes und die von diesem
-beauftragten Personen sind verpflichtet, das Amtsgeheimnis zu wahren und
-die Regeln des Datenschutzes zu beachten; das Fabrikations- und
-Geschäftsgeheimnis bleibt in jedem Fall gewahrt.
-3. KAPITEL
-Rationelle und sparsame Energienutzung
-Art. 11
-
-Grundsätze
-
-1 Im Hinblick auf eine möglichst sparsame und rationelle Energienutzung
-
-sind insbesondere in den in diesem Kapitel aufgezählten Bereichen unter
-Berücksichtigung des Standes der Technik Massnahmen zu treffen.
-2 Der Staatsrat umschreibt, was als Stand der Technik gilt.
-3 Die für Neubauten und neue Anlagen erforderlichen Massnahmen sind
-auch auf bestehende Bauten und Anlagen anwendbar, die umgebaut oder
-renoviert werden oder eine bedeutende und bewilligungspflichtige
-Nutzungsänderung erfahren.
-Art. 12
-
-Wärmedämmung
-
-1
-
-Geheizte oder gekühlte Neubauten müssen in den Bereichen
-Wärmeschutz, Wärmespeicherung und Luftdurchlässigkeit angemessene
-thermische Eigenschaften aufweisen.
-2 Der Staatsrat setzt die Anforderungen im Bereich des Wärmeschutzes der
-Gebäude fest, insbesondere die anzuwendende Berechnungsmethode und
-die zulässigen Heizenergiebedarfswerte.
-Art. 13
-
-Heizung und Warmwasser
-
-1
-
-Heizungs- und Warmwasseraufbereitungsanlagen werden so geplant,
-installiert und betrieben, dass möglichst wenig Energie verbraucht wird und
-Immissionen vermieden werden.
-2
-Bei Feuerungsanlagen sind regelmässige Kontrollen gemäss
-Umweltschutzgesetzgebung durchzuführen.
-3 Der Staatsrat kann Bestimmungen über Heizanlagen im Freien erlassen.
-Art. 14
-
-Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
-
-1 Die verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung ist für
-
-Neubauten im Sinne dieses Gesetzes obligatorisch.
-
-5
-
-Energiegesetz
-
-770.1
-
-2 Als Neubauten gelten Gebäude, für die nach Inkrafttreten dieses Gesetzes
-
-eine Baubewilligung erteilt wurde.
-3 Der Staatsrat legt die besonderen betrieblichen Anforderungen fest; er
-
-beschliesst insbesondere über die Möglichkeit von Ausnahmebewilligungen
-für Neubauten mit geringem Energieverbrauch.
-Art. 15
-Elektroheizungen
-1 Ortsfeste elektrische Widerstandsheizungen dürfen nur mit Bewilligung
-des Amtes eingebaut werden.
-2 Der Staatsrat erlässt die Ausführungsvorschriften.
-Art. 16
-
-Lüftungs- und Klimaanlagen
-
-1 Lüftungs- und Klimaanlagen müssen so geplant, installiert und betrieben
-
-werden, dass möglichst wenig Energie verbraucht wird.
-2 Kühl- und/oder Befeuchtungsanlagen für Räume dürfen nur mit
-Bewilligung des Amtes installiert werden. Die Bewilligung wird erteilt,
-wenn:
-a) sämtliche angemessenen baulichen Massnahmen (aktiver Sonnenschutz,
-Wärmespeicherfähigkeit) getroffen wurden;
-b) die Anlage einem Bedürfnis entspricht.
-3 Ein Bedürfnis gilt insbesondere als erwiesen, wenn die Zweckbestimmung
-eines Gebäudes oder gewisser Teile davon, der Standort des Gebäudes oder
-der Schutz gegen Immissionen derartige Anlagen notwendig machen.
-4 Der Staatsrat erlässt Ausführungsvorschriften und legt besondere
-betriebliche Anforderungen wie zum Beispiel den Einbau einer
-Wärmerückgewinnungsanlage fest.
-Art. 17
-
-Wärmerückgewinnung
-
-1 Die Abwärme aus den neuen Anlagen in Industrie- und Gewerbebetrieben
-
-sowie aus mechanischen Lüftungs-, Abluft- und Klimaanlagen muss
-genutzt werden.
-2 Das Amt kann Ausnahmen bewilligen, wenn diese vom Standpunkt der
-Wirtschaftlichkeit oder der Energienutzung her gerechtfertigt sind.
-Art. 18
-Schwimmbäder
-Beim Bau, der Erneuerung oder einem wesentlichen Umbau der
-technischen Anlagen geheizter Schwimmbäder sind die Verwendung
-erneuerbarer Energien, die Wärmerückgewinnung und das Abdecken der
-Becken in einem je nach Schwimmbadtyp festgelegten Rahmen
-obligatorisch.
-6
-
-Energiegesetz
-
-770.1
-
-4. KAPITEL
-Elektrizitätserzeugung
-Art. 19
-Bewilligungsverfahren
-1 Bau oder Umbau einer mit fossilen Brennstoffen betriebenen
-Elektrizitätserzeugungsanlage müssen vom Amt bewilligt werden.
-2 Die Bewilligung wird nur gewährt, wenn:
-a) die Gesuchstellerin oder der Gesuchsteller belegt, dass ein
-überwiegender Teil der Abwärme genutzt wird;
-b) es sich um ein Notstromaggregat handelt;
-c) die Anlage nicht ans Elektrizitätsnetz angeschlossen ist.
-Art. 20
-Anschlussbedingungen für unabhängige Produzenten
-Die Anschlussbedingungen für unabhängige Stromproduzenten
-entsprechen denjenigen der Bundesgesetzgebung.
-2 Das Amt kann im Einzelfall die Vergütung für die Überschussenergie
-herabsetzen, wenn zwischen Übernahmepreis und Produktionskosten ein
-offensichtliches Missverhältnis besteht.
-3
-Es ist bei Streitfällen zuständig für die Festlegung der
-Anschlussbedingungen für unabhängige Stromproduzenten.
-1
-
-5. KAPITEL
-Förderungsmassnahmen und Finanzhilfen
-Art. 21
-
-Information und Beratung
-
-1 Das Amt und die Gemeinden sorgen für:
-
-a) die Information und Beratung der Öffentlichkeit und der Behörden über
-Energie und deren rationelle und sparsame Nutzung;
-b) die Sensibilisierung der Verbraucherinnen und Verbraucher für die
-Notwendigkeit des Energiesparens und der Nutzung erneuerbarer
-Energien;
-c) die Koordination der in diesem Bereich unternommenen Aktivitäten.
-2 Das Amt unterstützt die Gemeinden bei diesen Aufgaben.
-Art. 22
-
-Aus- und Weiterbildung
-
-1 Der Kanton und die Gemeinden können die Aus- und Weiterbildung von
-
-Energie- und anderen betroffenen Fachleuten unterstützen.
-
-7
-
-Energiegesetz
-
-770.1
-
-2 Zu diesem Zweck können sie mit der Universität, der Fachhochschule
-
-Freiburg für Technik und Wirtschaft, den Berufsschulen sowie den
-Berufsverbänden zusammenarbeiten.
-Art. 23
-
-Förderungsmassnahmen und Finanzhilfen
-
-1 Der Kanton fördert die sparsame und rationelle Nutzung aller Energien
-
-und die Nutzung erneuerbarer Energien; er kann Vereinigungen, die eines
-der in diesem Gesetz vorgesehenen Ziele verfolgen, unterstützen.
-2 Zu diesem Zweck kann er folgende Massnahmen finanziell unterstützen:
-a) Energiesparmassnahmen in Gebäuden oder an Anlagen;
-b) Massnahmen zur Erhöhung der Energieeffizienz;
-c) Massnahmen zur Abwärmenutzung;
-d) Massnahmen zur Nutzung erneuerbarer Energien;
-e) Massnahmen zur Verminderung der Umweltbelastung durch die
-Energie.
-3 Der Staatsrat legt unter Berücksichtigung der Ziele und Prioritäten der
-kantonalen Energiepolitik fest, welche Bereiche zu fördern sind, und
-bestimmt die technischen Bedingungen und den Subventionssatz.
-4 Das Amt wird mit dem Vollzug der Massnahmen beauftragt.
-Art. 24
-
-Forschung, Entwicklung und Demonstration
-
-1 Der Kanton fördert die Forschung und die Entwicklung im Bereich der
-
-rationellen Energienutzung, der Energiediversifikation sowie der Nutzung
-erneuerbarer Energien.
-2 Er kann zudem Pilot- und Demonstrationsanlagen, Experimente, Analysen
-und Feldversuche unterstützen.
-3 Er arbeitet so weit wie möglich mit der Universität, der Fachhochschule
-Freiburg für Technik und Wirtschaft, den Berufsschulen und den
-Berufsverbänden zusammen.
-6. KAPITEL
-Organisation und Vollzug
-Art. 25
-
-Behörde und Kompetenzen
-
-1 Das Amt ist zuständig für Energiefragen.
-2 Es koordiniert namentlich die Tätigkeit des Staats im Energiebereich.
-
-8
-
-Energiegesetz
-
-770.1
-
-3
-
-Es übt ausserdem die Kompetenzen aus, die dieses Gesetz oder die
-Ausführungsbestimmungen nicht einer anderen Behörde vorbehalten.
-Art. 26
-
-Kantonale Energiekommission
-
-1 Der Staatsrat setzt eine Kantonale Energiekommission ein; sie wird vom
-
-Direktionsvorsteher präsidiert und besteht aus höchstens dreizehn
-Mitgliedern.
-2 Diese beratende Kommission nimmt Stellung zur Energiepolitik und zu
-energiepolitisch wichtigen Vorhaben des Kantons.
-Art. 27
-
-Kommunale Energiekommissionen
-
-1 Die Gemeinden setzen eine beratende Energiekommission ein, die an eine
-
-bestehende Kommission angeschlossen werden oder eine solche erweitern
-kann.
-2 Regionale Kommissionen, die mehrere kommunale Kommissionen
-vertreten, können von den betroffenen Gemeinden eingesetzt werden.
-Art. 28
-
-Vollzugskontrolle
-
-1
-
-Die Gemeindebehörde sorgt gemäss Raumplanungs- und
-Baugesetzgebung für die Einhaltung der Energiegesetzgebung bei Bau- und
-Umbauarbeiten und Renovationen an Gebäuden.
-2 Das Amt kann nach vorheriger Anmeldung jederzeit und überall den
-Vollzug dieses Gesetzes kontrollieren und dazu Gebäude und Anlagen
-besichtigen; wenn nötig kann es die Gemeinde zum Handeln auffordern
-und den Fall dem Oberamtmann melden. Für die Finanzierung dieser
-Kontrollen werden Gebühren erhoben, soweit Mängel festgestellt wurden.
-Art. 29
-
-Sanktionen
-
-1 Jeder Verstoss gegen dieses Gesetz oder darauf gestützte Bestimmungen,
-
-insbesondere gegen die Artikel 12–19, wird gemäss dem Justizgesetz mit
-einer Busse bis zu 50 000 Franken geahndet.
-2 Die in der Raumplanungs- und Baugesetzgebung vorgesehenen
-Sanktionen zur Ahndung von Verstössen bei Bau- und Umbauarbeiten und
-Renovationen an Gebäuden bleiben vorbehalten.
-3 Die Sanktionen gemäss Bundesgesetzgebung bleiben vorbehalten.
-Art. 30
-
-Rechtsmittel
-
-Die in Anwendung dieses Gesetzes getroffenen Entscheide können gemäss
-Gesetz über die Verwaltungsrechtspflege mit Beschwerde angefochten
-werden.
-
-9
-
-Energiegesetz
-
-Art. 31
-
-770.1
-
-Ausführungsbestimmungen
-
-Der Staatsrat erlässt die für den Vollzug dieses Gesetzes notwendigen
-Ausführungsbestimmungen.
-7. KAPITEL
-Übergangs- und Schlussbestimmungen
-Art. 32
-
-Übergangsbestimmungen
-
-Dieses Gesetz ist nicht anwendbar auf Bauvorhaben, bei denen das
-Bewilligungsverfahren bei Inkrafttreten des Gesetzes schon im Gange ist.
-Art. 33
-
-Änderung bisherigen Rechts
-
-Das Raumplanungs- und Baugesetz vom 9. Mai 1983 (SGF 710.1) wird wie
-folgt geändert:
+
+# 1 Allgemeine Bestimmungen
+
+###### Art. 1 Ziel
+
+<sup>1</sup> Mit dem Ziel einer nachhaltigen Entwicklung soll dieses Gesetz zu einer ausreichenden, breit gefächerten, sicheren und wirtschaftlichen Energieversorgung beitragen, die mit den Anforderungen des Umweltschutzes und der Raumplanung vereinbar ist.
+
+<sup>2</sup> Es bezweckt:
+
+- a) die Sicherstellung der wirtschaftlichen und umweltverträglichen Erzeugung und Verteilung von Energie;
+- b) die sparsame und rationelle Energienutzung;
+- c) die verstärkte Nutzung von erneuerbaren Energien;
+- d) die Förderung einheimischer Energien.
+
+<sup>3</sup> Es soll die Beachtung des Prinzips der Subsidiarität staatlicher Eingriffe gemäss Bundesgesetzgebung sicherstellen.
+
+###### Art. 2 Anwendungsbereich
+
+<sup>1</sup> Dieses Gesetz ist auf die Versorgung, die Erzeugung, die Verteilung und die Nutzung von Energie in allen Formen anwendbar.
+
+<sup>2</sup> Vorbehalten bleiben die Vorschriften des Bundes und des Kantons in anderen Erlassen, insbesondere die Vorschriften über die Nutzbarmachung der Wasserkraft, den Transport und die Verteilung von Elektrizität, die Kernenergie, die Rohrleitungsanlagen sowie den Umweltschutz und die Raumplanung.
+
+###### Art. 3 Grundsätze
+
+<sup>1</sup> Massnahmen können nur so weit angeordnet werden, als sie technisch und betrieblich möglich und wirtschaftlich tragbar sind. Überwiegende öffentliche Interessen sind zu wahren.
+
+<sup>2</sup> Die wirtschaftlichen Aspekte werden insbesondere auf der Grundlage von Rentabilitätsberechnungen unter Berücksichtigung der externen Energiekosten behandelt.
+
+<sup>3</sup> Allfällige Ausnahmebewilligungen werden mit besonderen Auflagen oder Bedingungen oder gegebenenfalls mit Ausgleichsmassnahmen verbunden.
+
+###### Art. 4 Koordination und Zusammenarbeit
+
+<sup>1</sup> Der Kanton koordiniert seine Energiepolitik mit dem Bund.
+
+<sup>2</sup> Er arbeitet mit den anderen Kantonen zusammen, um die Massnahmen so gut wie möglich aufeinander abzustimmen.
+
+<sup>3</sup> Er arbeitet beim Vollzug des Gesetzes mit den Organisationen der Wirtschaft zusammen.
+
+###### Art. 5 Pflichten des Kantons und der Gemeinden
+
+<sup>1</sup> Kanton und Gemeinden berücksichtigen überall bei ihrer gesetzgeberischen und administrativen Tätigkeit und bei der Bewirtschaftung ihrer Güter die Notwendigkeit der rationellen Energienutzung, der Diversifikation der Energiequellen und der Förderung erneuerbarer Energien.
+
+<sup>2</sup> Der Staatsrat erlässt Ausführungsvorschriften, die den Kanton und die Gemeinden dazu anhalten, bei Energiekonzepten, Energieverbrauch und Nutzung erneuerbarer Energien mit gutem Beispiel voranzugehen.
+
+<sup>3</sup> Alle neuen oder vollständig renovierten öffentlichen Bauten müssen den Qualitätskriterien für die Erlangung eines Labels entsprechen, die im Ausführungsreglement festgelegt werden.
+
+<sup>4</sup> Für alle ihre neuen Gebäude, die nach Inkrafttreten dieser Bestimmung gebaut werden, benutzen der Staat und die Gemeinden CO<sub>2</sub>-neutrale Mittel zur Wärmeproduktion für Heizung und Warmwasser.
+
+<sup>5</sup> Falls eine CO<sub>2</sub>-neutrale Wärmeproduktion technisch, wirtschaftlich oder ökologisch nicht möglich ist, muss eine gleichwertige Kompensation vorgenommen werden. Diese besteht vorrangig in der Sanierung der Wärmeproduktion eines bestehenden Gebäudes, das eine fossile Energiequelle benutzt, oder in Massnahmen zur Reduktion des Wärmebedarfs eines oder mehrerer Gebäude.
+
+<sup>6</sup> Für ihren eigenen Elektrizitätsverbrauch werden die Gebäude des Staats und der Gemeinden von den Elektrizitätsversorgungsunternehmen schrittweise mit grünem Strom versorgt, der im Kanton produziert wird und das Label Naturemade Star oder ein gleichwertiges Label trägt.
+
+<sup>7</sup> Der Staat und die Gemeinden verpflichten sich, bis 31. Dezember 2018 die öffentliche Beleuchtung, für die sie zuständig sind, mit Sanierungsmassnahmen auf den neusten Stand der Technik zu bringen und die Beleuchtung energiesparend im Sinne von Artikel 15a dieses Gesetzes zu betreiben.
+
+# 2 Energiepolitik und Energieplanung
+
+###### Art. 6 Kantonale Energiepolitik
+
+<sup>1</sup> Der Staatsrat legt unter Berücksichtigung der energiepolitischen Grundsätze des Bundes die Prioritäten und Anforderungen der kantonalen Energiepolitik fest.
+
+<sup>2</sup> Diese wird regelmässig überprüft und wenn nötig angepasst.
+
+<sup>3</sup> Die für die Energie zuständige Direktion[^1] (die Direktion) sorgt für die Umsetzung dieser Energiepolitik. Zu diesem Zweck verfügt sie über ein Amt, das für Energiefragen zuständig ist[^2] (das Amt).
+
+<sup>4</sup> Das Amt koordiniert namentlich die Tätigkeit des Staats im Energiebereich.
+
+<sup>5</sup> Es übt ausserdem die Kompetenzen aus, die in diesem Gesetz oder in den Ausführungsbestimmungen nicht einer anderen Behörde vorbehalten werden.
+
+###### Art. 7 Sachplan
+
+<sup>1</sup> Die Direktion erstellt einen Sachplan Energie.
+
+<sup>2</sup> Der Sachplan führt unter anderem die Gebiete auf, die für die Nutzung bestimmter Energieträger besonders geeignet sind, und legt die Nutzungsprioritäten fest.
+
+<sup>3</sup> Die Ergebnisse des Sachplans werden in den kantonalen Richtplan integriert.
+
+###### Art. 8 Kommunale Energiepläne
+
+<sup>1</sup> Gestützt auf eine Analyse des Potenzials zur rationellen Energienutzung und zur Nutzung von erneuerbaren Energiequellen stellen die Gemeinden einen kommunalen Energieplan auf, in dem sie ihre energiepolitischen Ziele festlegen und einen Aktionsplan definieren, mit dem diese Ziele erreicht werden sollen. Diese Ziele müssen mit denjenigen der kantonalen Energiepolitik vereinbar sein.
+
+<sup>2</sup> Die territorialen Aspekte für die Umsetzung der energetischen Ziele der Gemeinde werden in den kommunalen Energieplan aufgenommen, insbesondere die Gebiete, die im Bereich der Energieversorgung oder der Energienutzung ähnliche Merkmale aufweisen.
+
+<sup>3</sup> Gemeinden, die Elemente des kommunalen Energieplans verbindlich erklären möchten, müssen diese in die ortsplanerischen Instrumente im Sinne des Raumplanungs- und Baugesetzes aufnehmen.
+
+<sup>4</sup> Der kommunale Energieplan kann gemeinsam von mehreren Gemeinden oder von einer Region aufgestellt werden.
+
+<sup>5</sup> Der kommunale Energieplan wird vom Amt validiert.
+
+###### Art. 9 Besondere Gemeindevorschriften
+
+<sup>1</sup> Die Gemeinden können für das gesamte Gemeindegebiet oder einen Teil davon in ihrem Zonennutzungsplan und den dazugehörigen Regelungen folgende Vorschriften einführen, die für den Bau, den Umbau oder die Umnutzung von Gebäuden gelten:
+
+- a) Nutzung eines bestimmten Energieträgers;
+- b) erhöhte Anforderungen an die rationelle Energienutzung und die Nutzung von erneuerbaren Energiequellen;
+- c) Anschluss von Gebäuden an ein Fernwärmenetz, das vornehmlich von erneuerbaren Energien und/oder Abwärme einschliesslich Wärme aus einer Wärme-Kraft-Kopplungsanlage gespiesen wird.
+
+<sup>2</sup> Die Gemeinden können in ihrem Reglement zum Zonennutzungsplan die Einrichtung eines gemeinsamen Heizwerks oder Heizkraftwerks für eine Überbauung oder ein Quartier vorschreiben.
+
+<sup>3</sup> Wer seinen Heiz- und Warmwasserbedarf zu mindestens 75% aus erneuerbaren Energien deckt, kann nicht zum Anschluss an ein Fernwärmenetz oder an ein gemeinsames Heizwerk verpflichtet werden.
+
+###### Art. 10 Informationssystem
+
+<sup>1</sup> Das Amt sammelt Daten zur Abschätzung der Entwicklung des Energiebedarfs und -angebots, um seine energiepolitischen Prioritäten festlegen zu können.
+
+<sup>2</sup> Zu diesem Zweck kann es die nötigen Auskünfte und Dokumente verlangen.
+
+<sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter des Amtes und die von diesem beauftragten Personen sind verpflichtet, das Amtsgeheimnis zu wahren und die Regeln des Datenschutzes zu beachten; das Fabrikations- und Geschäftsgeheimnis bleibt in jedem Fall gewahrt.
+
+# 3 Rationelle und sparsame Energienutzung
+
+###### Art. 11 Grundsätze
+
+<sup>1</sup> Im Hinblick auf eine möglichst sparsame und rationelle Energienutzung sind insbesondere in den in diesem Abschnitt aufgezählten Bereichen unter Berücksichtigung des Standes der Technik Massnahmen zu treffen.
+
+<sup>2</sup> Der Staatsrat umschreibt, was als Stand der Technik gilt.
+
+<sup>3</sup> Die für Neubauten und neue Anlagen erforderlichen Massnahmen sind auch auf bestehende Bauten und Anlagen anwendbar, die umgebaut oder renoviert werden oder eine bedeutende und bewilligungspflichtige Nutzungsänderung erfahren.
+
+###### Art. 11a Nachweis für die Energieeffizienz
+
+<sup>1</sup> Die Erstellung eines Gebäudeenergieausweises ist obligatorisch für Neubauten und für alle Bauten, die Gegenstand einer Veräusserung sind. Nicht als Veräusserungen gelten Handänderungen zwischen gesetzlichen Erben (von Todes wegen oder unter Lebenden) oder wegen Auflösung des Güterstandes sowie die Übertragung an einen Gesamt- oder Miteigentümer.
+
+<sup>2</sup> Der Gebäudeenergieausweis wird von einer Fachperson erstellt, die vom Amt anerkannt wird.
+
+<sup>3</sup> Die Kosten zur Erstellung des Gebäudeenergieausweises gehen zulasten der Eigentümerin oder des Eigentümers.
+
+<sup>4</sup> Der Gebäudeenergieausweis wird den Käuferinnen und Käufern vorgelegt.
+
+###### Art. 12 Wärmedämmung
+
+<sup>1</sup> Geheizte oder gekühlte Neubauten müssen in den Bereichen Wärmeschutz, Wärmespeicherung und Luftdurchlässigkeit angemessene thermische Eigenschaften aufweisen.
+
+<sup>2</sup> Der Staatsrat setzt die Anforderungen im Bereich des Wärmeschutzes der Gebäude fest, insbesondere die anzuwendende Berechnungsmethode und die zulässigen Heizenergiebedarfswerte.
+
+###### Art. 13 Heizung und Warmwasser – Allgemeine Grundsätze
+
+<sup>1</sup> Heizungs- und Warmwasseraufbereitungsanlagen werden so geplant, installiert und betrieben, dass möglichst wenig Energie verbraucht wird und Immissionen vermieden werden.
+
+<sup>2</sup> Bei Feuerungsanlagen sind regelmässige Kontrollen gemäss Umweltschutzgesetzgebung durchzuführen.
+
+<sup>3</sup> Die Installation von Heizungen im Freien ist verboten; in besonderen Fällen, die im Ausführungsreglement aufgeführt sind, können Ausnahmen bewilligt werden.
+
+###### Art. 13a Heizung und Warmwasser – Neue Anlagen
+
+<sup>1</sup> Neue private und öffentliche Gebäude sowie öffentliche Gebäude, deren Warmwasseraufbereitungsanlage saniert wird, müssen mindestens 50 % des Warmwasserbedarfs durch erneuerbare Energien oder durch Wärmerückgewinnung decken.
+
+<sup>2</sup> Neue Wärmeerzeugungsanlagen, die mit fossilen Energien betrieben werden, müssen ab einer bestimmten thermischen Leistung grundsätzlich als Wärme-Kraft-Kopplungsanlagen ausgestaltet werden. Der Staatsrat legt die thermische Leistung fest, ab der Wärmeerzeugungsanlagen von dieser Bestimmung betroffen sind.
+
+<sup>3</sup> Gebäude, die nur zeitweise belegt werden, sind bei ihrem Bau oder bei der Sanierung ihres Heizsystems so auszurüsten, dass die Raumtemperatur ausserhalb der Belegzeit automatisch abgesenkt wird oder aus der Ferne abgesenkt werden kann.
+
+###### Art. 14 Verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung
+
+<sup>1</sup> Die verbrauchsabhängige Heiz- und Warmwasserkostenabrechnung ist für Neubauten im Sinne dieses Gesetzes obligatorisch.
+
+<sup>2</sup> Als Neubauten gelten Gebäude, für die nach Inkrafttreten dieses Gesetzes eine Baubewilligung erteilt wurde.
+
+<sup>3</sup> Der Staatsrat legt die besonderen betrieblichen Anforderungen fest; er beschliesst insbesondere über die Möglichkeit von Ausnahmebewilligungen für Neubauten mit geringem Energieverbrauch.
+
+###### Art. 15 Elektroheizungen
+
+<sup>1</sup> Ortsfeste elektrische Widerstandsheizungen dürfen nur mit Bewilligung des Amtes eingebaut werden.
+
+<sup>2</sup> Der Staatsrat erlässt die Ausführungsvorschriften.
+
+###### Art. 15a Beleuchtung
+
+<sup>1</sup> Als Beleuchtung gelten mobile und stationäre Anlagen wie Raumbeleuchtungen, Strassenbeleuchtungen, Objektbeleuchtungen und Beleuchtungen von Freizeit- und Sportanlagen.
+
+<sup>2</sup> Beleuchtungen müssen energieeffizient, umweltschonend und bestimmungsgerecht betrieben werden.
+
+<sup>3</sup> Für Gebäude mit einer Energiebezugsfläche von mehr als 1000 m² legt der Staatsrat den Grenzwert für den Elektrizitätsbedarf der Beleuchtung fest.
+
+<sup>4</sup> Beleuchtungen, die himmelwärts strahlen oder die Landschaft beleuchten, sind verboten. Die Gemeinde kann aus wichtigen Gründen befristete Ausnahmen bewilligen.
+
+<sup>5</sup> Die Gemeinden können in einem Reglement besondere Anforderungen an die Energieeffizienz, die Leuchtstärke und die Beleuchtungsdauer stellen.
+
+###### Art. 16 Lüftungs- und Klimaanlagen
+
+<sup>1</sup> Lüftungs-, Kühlungs- und Klimaanlagen müssen so geplant, installiert und betrieben werden, dass sie wenig Energie verbrauchen und erneuerbare Energien oder Abwärme nutzen.
+
+<sup>2</sup> Kühl- und Klimaanlagen für Räume dürfen nur mit Bewilligung des Amts installiert werden.
+
+<sup>3</sup> Neue oder sanierte Kälteerzeugungsanlagen, die der Steigerung des Betriebskomforts eines Gebäudes dienen, müssen ab 1. Januar 2015 ausschliesslich mit an Ort produzierter erneuerbarer Energie betrieben werden. Eine gleichwertige Energieproduktion durch eine photovoltaische Solaranlage an einem anderen Standort ist möglich, falls technische Gründe keine andere Lösung zulassen.
+
+###### Art. 17 Wärmerückgewinnung
+
+<sup>1</sup> Die Abwärme insbesondere aus neuen Anlagen in Industrie- und Gewerbebetrieben, aus mechanischen Lüftungs-, Abluft-, Kühlungs- und Klimaanlagen sowie aus Elektrizitätserzeugungsanlagen muss genutzt werden.
+
+###### Art. 18 Schwimmbäder
+
+<sup>1</sup> Beim Bau, der Erneuerung oder einem wesentlichen Umbau der technischen Anlagen geheizter Schwimmbäder sind die Verwendung erneuerbarer Energien, die Wärmerückgewinnung und das Abdecken der Becken in einem je nach Schwimmbadtyp festgelegten Rahmen obligatorisch.
+
+###### Art. 18a Grossverbraucher
+
+<sup>1</sup> Grossverbraucher von Wärme und Elektrizität müssen ihren Energieverbrauch analysieren und zumutbare Massnahmen zur Verbrauchsoptimierung treffen.
+
+<sup>2</sup> Die Massnahmen sind zumutbar, wenn sie dem Stand der Technik entsprechen sowie über die Nutzungsdauer der Investition wirtschaftlich und nicht mit wesentlichen betrieblichen Nachteilen verbunden sind.
+
+# 4 Elektrizitätserzeugung
+
+###### Art. 19 Bewilligungsverfahren
+
+<sup>1</sup> Bau oder Umbau einer mit fossilen Brennstoffen betriebenen Elektrizitätserzeugungsanlage müssen vom Amt bewilligt werden.
+
+<sup>2</sup> Die Bewilligung wird nur gewährt, wenn:
+
+- a) die Gesuchstellerin oder der Gesuchsteller belegt, dass ein überwiegender Teil der Abwärme genutzt wird;
+- b) es sich um ein Notstromaggregat handelt;
+- c) die Anlage nicht ans Elektrizitätsnetz angeschlossen ist.
+
+###### Art. 20 Anschlussbedingungen für unabhängige Produzenten
+
+<sup>1</sup> Die Anschlussbedingungen für unabhängige Stromproduzenten entsprechen denjenigen der Bundesgesetzgebung.
+
+<sup>2</sup> Das Amt kann im Einzelfall die Vergütung für die Überschussenergie herabsetzen, wenn zwischen Übernahmepreis und Produktionskosten ein offensichtliches Missverhältnis besteht.
+
+<sup>3</sup> Es ist bei Streitfällen zuständig für die Festlegung der Anschlussbedingungen für unabhängige Stromproduzenten.
+
+# 5 Förderungsmassnahmen und Finanzhilfen
+
+###### Art. 21 Information und Beratung
+
+<sup>1</sup> Das Amt und die Gemeinden sorgen für:
+
+- a) die Information und Beratung der Öffentlichkeit und der Behörden über Energie und deren rationelle und sparsame Nutzung;
+- b) die Sensibilisierung der Verbraucherinnen und Verbraucher für die Notwendigkeit des Energiesparens und der Nutzung erneuerbarer Energien;
+- c) die Koordination der in diesem Bereich unternommenen Aktivitäten.
+
+<sup>2</sup> Das Amt unterstützt die Gemeinden bei diesen Aufgaben.
+
+###### Art. 22 Aus- und Weiterbildung
+
+<sup>1</sup> Der Kanton und die Gemeinden können die Aus- und Weiterbildung von Energie- und anderen betroffenen Fachleuten unterstützen.
+
+<sup>2</sup> Zu diesem Zweck können sie mit der Universität, der Fachhochschule Freiburg für Technik und Wirtschaft, den Berufsschulen sowie den Berufsverbänden zusammenarbeiten.
+
+###### Art. 23 Förderungsmassnahmen und Finanzhilfen
+
+<sup>1</sup> Der Kanton fördert die sparsame und rationelle Nutzung aller Energien und die Nutzung erneuerbarer Energien; er kann Vereinigungen, die eines der in diesem Gesetz vorgesehenen Ziele verfolgen, unterstützen.
+
+<sup>2</sup> Zu diesem Zweck kann er folgende Massnahmen finanziell unterstützen:
+
+- a) Energiesparmassnahmen in Gebäuden oder an Anlagen;
+- b) Massnahmen zur Erhöhung der Energieeffizienz;
+- c) Massnahmen zur Abwärmenutzung;
+- d) Massnahmen zur Nutzung erneuerbarer Energien;
+- e) Massnahmen zur Verminderung der Umweltbelastung durch die Energie.
+
+<sup>3</sup> Der Staatsrat legt unter Berücksichtigung der Ziele und Prioritäten der kantonalen Energiepolitik fest, welche Bereiche zu fördern sind, und bestimmt die technischen Bedingungen und den Subventionssatz.
+
+<sup>4</sup> Das Amt wird mit dem Vollzug der Massnahmen beauftragt.
+
+###### Art. 24 Forschung, Entwicklung und Demonstration
+
+<sup>1</sup> Der Kanton fördert die Forschung und die Entwicklung im Bereich der rationellen Energienutzung, der Energiediversifikation sowie der Nutzung erneuerbarer Energien.
+
+<sup>2</sup> Er kann zudem Pilot- und Demonstrationsanlagen, Experimente, Analysen und Feldversuche unterstützen.
+
+<sup>3</sup> Er arbeitet so weit wie möglich mit der Universität, der Fachhochschule Freiburg für Technik und Wirtschaft, den Berufsschulen und den Berufsverbänden zusammen.
+
+# 6 Organisation und Vollzug
+
+###### Art. 25 …
+
+###### Art. 26 Kantonale Energiekommission
+
+<sup>1</sup> Der Staatsrat setzt eine Kantonale Energiekommission ein; sie wird vom Direktionsvorsteher präsidiert und besteht aus höchstens dreizehn Mitgliedern.
+
+<sup>2</sup> Diese beratende Kommission nimmt Stellung zur Energiepolitik und zu energiepolitisch wichtigen Vorhaben des Kantons.
+
+###### Art. 27 Kommunale Energiekommissionen
+
+<sup>1</sup> Die Gemeinden setzen eine beratende Energiekommission ein, die an eine bestehende Kommission angeschlossen werden oder eine solche erweitern kann.
+
+<sup>2</sup> Regionale Kommissionen, die mehrere kommunale Kommissionen vertreten, können von den betroffenen Gemeinden eingesetzt werden.
+
+###### Art. 28 Vollzugskontrolle
+
+<sup>1</sup> Die Gemeindebehörde sorgt gemäss Raumplanungs- und Baugesetzgebung für die Einhaltung der Energiegesetzgebung bei Bau- und Umbauarbeiten und Renovationen an Gebäuden.
+
+<sup>2</sup> Das Amt kann nach vorheriger Anmeldung jederzeit und überall den Vollzug dieses Gesetzes kontrollieren und dazu Gebäude und Anlagen besichtigen; wenn nötig kann es die Gemeinde zum Handeln auffordern und den Fall dem Oberamtmann melden. Für die Finanzierung dieser Kontrollen werden Gebühren erhoben, soweit Mängel festgestellt wurden.
+
+###### Art. 29 Sanktionen
+
+<sup>1</sup> Jeder Verstoss gegen dieses Gesetz oder darauf gestützte Bestimmungen, insbesondere gegen die Artikel 12–19, wird gemäss dem Justizgesetz mit einer Busse bis zu 50'000 Franken geahndet.
+
+<sup>2</sup> Die in der Raumplanungs- und Baugesetzgebung vorgesehenen Sanktionen zur Ahndung von Verstössen bei Bau- und Umbauarbeiten und Renovationen an Gebäuden bleiben vorbehalten.
+
+<sup>3</sup> Die Sanktionen gemäss Bundesgesetzgebung bleiben vorbehalten.
+
+###### Art. 30 Rechtsmittel
+
+<sup>1</sup> Die in Anwendung dieses Gesetzes getroffenen Entscheide können gemäss Gesetz über die Verwaltungsrechtspflege mit Beschwerde angefochten werden.
+
+###### Art. 31 Ausführungsbestimmungen
+
+<sup>1</sup> Der Staatsrat erlässt die für den Vollzug dieses Gesetzes notwendigen Ausführungsbestimmungen.
+
+# 7 Übergangs- und Schlussbestimmungen
+
+###### Art. 32 Übergangsbestimmungen
+
+<sup>1</sup> Dieses Gesetz ist nicht anwendbar auf Bauvorhaben, bei denen das Bewilligungsverfahren bei Inkrafttreten des Gesetzes schon im Gange ist.
+
+###### Art. 33 Änderung bisherigen Rechts
+
+<sup>1</sup> Das Raumplanungs- und Baugesetz vom 9. Mai 1983 (SGF 710.1) wird wie folgt geändert:
+
 ...
-Art. 34
 
-Aufhebung bisherigen Rechts
+###### Art. 34 Aufhebung bisherigen Rechts
 
-Das Energiegesetz vom 11. Mai 1984 (SGF 770.1) wird aufgehoben.
-Art. 35
-Vollzug und Inkrafttreten
-Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt; er setzt das
-Datum des Inkrafttretens fest. 1)
-1) Datum des Inkrafttretens: 1. Oktober 2000 (StRB 26.9.2000).
+<sup>1</sup> Das Energiegesetz vom 11. Mai 1984 (SGF 770.1) wird aufgehoben.
 
-10
+###### Art. 35 Vollzug und Inkrafttreten
+
+<sup>1</sup> Der Staatsrat wird mit dem Vollzug dieses Gesetzes beauftragt; er setzt das Datum des Inkrafttretens fest.[^3]
+
+BL/AGS 2000 f 400 / d 373
+
+# Änderungstabelle – Nach Beschlussdatum
+
+| Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| 09.06.2000 | Erlass | Grunderlass | 01.10.2000 | BL/AGS 2000 f 400 / d 373 |
+| 15.11.2000 | Art. 8 | geändert | 01.07.2001 | AGS 2000 d 674 |
+| 15.11.2000 | Art. 10 | geändert | 01.07.2001 | AGS 2000 d 674 |
+| 15.11.2000 | Art. 15 | geändert | 01.07.2001 | AGS 2000 d 674 |
+| 15.11.2000 | Art. 16 | geändert | 01.07.2001 | AGS 2000 d 674 |
+| 15.11.2000 | Art. 17 | geändert | 01.07.2001 | AGS 2000 d 674 |
+| 15.11.2000 | Art. 19 | geändert | 01.07.2001 | AGS 2000 d 674 |
+| 15.11.2000 | Art. 20 | geändert | 01.07.2001 | AGS 2000 d 674 |
+| 15.11.2000 | Art. 21 | geändert | 01.07.2001 | AGS 2000 d 674 |
+| 15.11.2000 | Art. 23 | geändert | 01.07.2001 | AGS 2000 d 674 |
+| 15.11.2000 | Art. 25 | geändert | 01.07.2001 | AGS 2000 d 674 |
+| 15.11.2000 | Art. 28 | geändert | 01.07.2001 | AGS 2000 d 674 |
+| 14.11.2002 | Art. 7 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 22 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 24 | geändert | 01.01.2003 | 2002_120 |
+| 14.11.2002 | Art. 26 | geändert | 01.01.2003 | 2002_120 |
+| 02.12.2008 | Art. 8 | geändert | 01.01.2010 | 2008_154 |
+| 13.11.2009 | Art. 5 | geändert | 01.02.2010 | 2009_119 |
+| 31.05.2010 | Art. 29 | geändert | 01.01.2011 | 2010_066 |
+| 15.05.2013 | Art. 5 | geändert | 01.08.2013 | 2013_033 |
+| 15.05.2013 | Art. 6 | geändert | 01.08.2013 | 2013_033 |
+| 15.05.2013 | Art. 7 | geändert | 01.08.2013 | 2013_033 |
+| 15.05.2013 | Art. 8 | geändert | 01.08.2013 | 2013_033 |
+| 15.05.2013 | Art. 9 | geändert | 01.08.2013 | 2013_033 |
+| 15.05.2013 | Art. 11a | eingefügt | 01.08.2013 | 2013_033 |
+| 15.05.2013 | Art. 13 | geändert | 01.08.2013 | 2013_033 |
+| 15.05.2013 | Art. 13a | eingefügt | 01.08.2013 | 2013_033 |
+| 15.05.2013 | Art. 15a | eingefügt | 01.08.2013 | 2013_033 |
+| 15.05.2013 | Art. 16 | geändert | 01.08.2013 | 2013_033 |
+| 15.05.2013 | Art. 17 | geändert | 01.08.2013 | 2013_033 |
+| 15.05.2013 | Art. 18a | eingefügt | 01.08.2013 | 2013_033 |
+| 15.05.2013 | Art. 25 | aufgehoben | 01.08.2013 | 2013_033 |
+
+# Änderungstabelle – Nach Artikel
+
+| Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 09.06.2000 | 01.10.2000 | BL/AGS 2000 f 400 / d 373 |
+| Art. 5 | geändert | 13.11.2009 | 01.02.2010 | 2009_119 |
+| Art. 5 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 6 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 7 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 7 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 8 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
+| Art. 8 | geändert | 02.12.2008 | 01.01.2010 | 2008_154 |
+| Art. 8 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 9 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 10 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
+| Art. 11a | eingefügt | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 13 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 13a | eingefügt | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 15 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
+| Art. 15a | eingefügt | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 16 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
+| Art. 16 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 17 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
+| Art. 17 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 18a | eingefügt | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 19 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
+| Art. 20 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
+| Art. 21 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
+| Art. 22 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 23 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
+| Art. 24 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 25 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
+| Art. 25 | aufgehoben | 15.05.2013 | 01.08.2013 | 2013_033 |
+| Art. 26 | geändert | 14.11.2002 | 01.01.2003 | 2002_120 |
+| Art. 28 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
+| Art. 29 | geändert | 31.05.2010 | 01.01.2011 | 2010_066 |
+
+[^1]: Heute: Volkswirtschaftsdirektion.
+[^2]: Heute: Amt für Energie.
+[^3]: Datum des Inkrafttretens: 1. Oktober 2000 (StRB 26.09.2000).
