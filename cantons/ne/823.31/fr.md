@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "823.31"
 title: "Règlement relatif à la Caisse cantonale neuchâteloise d'assurance-chômage"
 lang: "fr"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/60506/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60507/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11450"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ novembre
 Règlement
 relatif à la Caisse cantonale neuchâteloise
 d'assurance-chômage (RCCNAC)
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas
@@ -38,8 +42,9 @@ CCNAC) une caisse de chômage publique au sens de la LACI.
 
 Statut
 
-Art. 2 1La CCNAC est un établissement de droit public autonome rattaché au
-chef du Département de l'économie (ci-après: le département).
+Art. 24) 1La CCNAC est un établissement de droit public autonome rattaché
+au chef du Département de l'économie et de l'action sociale (ci-après: le
+département).
 2
 
 La CCNAC n'est pas dotée de la personnalité juridique. Elle traite cependant
@@ -57,6 +62,24 @@ a) tous les assurés en principe domiciliés dans le canton;
 b) tous les frontaliers assurés;
 c) toutes les entreprises sises dans le canton.
 
+o
+
+FO 2008 N 51
+1)
+RS 837.0
+2)
+RS 837.02
+3)
+RSN 813.10
+4)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+
+1
+
+823.31
 CHAPITRE 2
 Organisation et compétences
 CCNAC
@@ -70,17 +93,6 @@ Art. 4
 La CCNAC comprend:
 
 a) l'administration centrale;
-FO 2008 No 51
-1)
-RS 837.0
-2)
-RS 837.02
-3)
-RSN 813.10
-
-1
-
-823.31
 b) les agences subordonnées.
 2
 
@@ -127,7 +139,7 @@ Direction
 Art. 7 1Le directeur, le ou les sous-directeurs, les responsables d'agence et le
 comptable sont nommés par le Conseil d'Etat et sont titulaires de fonctions
 publiques au sens de la loi sur le statut de la fonction publique (LST), du 28
-juin 19954).
+juin 19955).
 2
 
 La désignation par le directeur de son remplaçant ainsi que des membres du
@@ -147,18 +159,18 @@ instructions et directives édictées par le seco;
 b) fixer la répartition des tâches entre l’administration centrale et les agences;
 c) représenter la CCNAC envers les tiers et ordonner toutes les mesures
 qu'exige l'accomplissement des tâches de cette dernière;
-d) désigner les collaborateurs de la CCNAC qui ont droit de signature
-individuelle ou collective à deux, déterminer leur sphère de compétence et
-informer le département des modalités retenues;
-e) défendre les intérêts du fondateur.
 
-4)
+5)
 
 2
 
 RSN 152.510
 
 823.31
+d) désigner les collaborateurs de la CCNAC qui ont droit de signature
+individuelle ou collective à deux, déterminer leur sphère de compétence et
+informer le département des modalités retenues;
+e) défendre les intérêts du fondateur.
 2
 
 En cas d’absence du directeur, les compétences prévues à l’alinéa 1, lettres a
@@ -223,18 +235,14 @@ Approbation
 Art. 14 Le présent règlement est soumis à l'approbation du seco,
 conformément à l'article 79, alinéa 1, LACI.
 
-Abrogation
-
-Art. 15 Le règlement fixant l'organisation de la Caisse cantonale
-neuchâteloise d'assurance-chômage, du 12 mars 19975), est abrogé.
-
-5)
-
-FO 1997 N° 22
-
 3
 
 823.31
+Abrogation
+
+Art. 15 Le règlement fixant l'organisation de la Caisse cantonale
+neuchâteloise d'assurance-chômage, du 12 mars 19976), est abrogé.
+
 Entrée en vigueur
 
 Art. 16
@@ -251,4 +259,8 @@ neuchâteloise.
 
 Règlement approuvé par le Secrétariat à l'économie le 20 novembre 2008.
 
+6)
+
 4
+
+FO 1997 N° 22
