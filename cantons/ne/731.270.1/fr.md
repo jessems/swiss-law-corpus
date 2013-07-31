@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.270.1"
 title: "Arrêté d'application de la loi sur l'approvisionnement en énergie électrique"
 lang: "fr"
-version: "2013-05-22"
-source: "https://www.lexfind.ch/tolv/54684/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54686/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10281"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de la loi sur l'approvisionnement en énergie électrique
 (ALAEE)
 
 Etat au
-22 mai 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'approvisionnement en énergie électrique (LAEE), du
@@ -31,8 +32,9 @@ arrête:
 Autorités
 d'exécution
 
-Article premier2) 1Le Département de la gestion du territoire (ci-après: le
-département) est chargé de l'application de la LAEE et du présent arrêté.
+Article premier2) 1Le Département du développement territorial et de
+l'environnement (ci-après: le département) est chargé de l'application de la
+LAEE et du présent arrêté.
 2
 
 Le service de l'énergie et de l'environnement (ci-après: le service) est l'organe
@@ -67,6 +69,24 @@ Auvernier
 
 Milvignes (localité d'Auvernier)
 
+o
+
+FO 2004 N 85
+1)
+RSN 731.270
+2)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
+3)
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) A du 26 janvier 2009 (FO 2009 N° 4)
+et A du 22 mai 2013 (FO 2013 N° 21) avec effet immédiat
+
+1
+
+731.270.1
 SI Bôle
 
 Milvignes (localité de Bôle)
@@ -75,20 +95,6 @@ SI Boudry
 
 Boudry
 
-o
-
-FO 2004 N 85
-1)
-RSN 731.270
-2)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
-3)
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) A du 26 janvier 2009 (FO 2009 N° 4)
-et A du 22 mai 2013 (FO 2013 N° 21) avec effet immédiat
-
-1
-
-731.270.1
 SI Cornaux
 
 Cornaux
