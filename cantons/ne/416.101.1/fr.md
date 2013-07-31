@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.101.1"
 title: "Arrêté concernant le montant de la finance d'inscription perçue par l'Université de Neuchâtel"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54483/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10239"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ février
 2004
 
 Arrêté
-concernant le montant de la finance d'inscription
-perçue par l'Université de Neuchâtel
+concernant le montant de la finance d'inscription perçue
+par l'Université de Neuchâtel
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 65, alinéa 6, de la loi sur l'Université, du 5 novembre 20021);
@@ -63,22 +64,29 @@ diplômes ou certificats de 3e cycle.
 
 Les taxes de cours pour les étudiants en formation continue ou permanente
 font l'objet d'une réglementation particulière adoptée par le rectorat et
-sanctionnée par le Département de l'éducation, de la culture et des sports.
-Taxe d'auditeur
+sanctionnée par le Département de l'éducation et de la famille.
 
-Art. 4 Les étudiants auditeurs s'acquittent d'une taxe annuelle de 100 francs
-par heure hebdomadaire de cours.
-FO 2004 No 15
+o
+
+FO 2004 N 15
 1)
 RSN 416.10
 2)
 RSN 416.101
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 416.101.1
+Taxe d'auditeur
+
+Art. 4 Les étudiants auditeurs s'acquittent d'une taxe annuelle de 100 francs
+par heure hebdomadaire de cours.
+
 Taxe d'examens
 
 Art. 5 Les taxes d'examens se montent annuellement à 30 francs. Elles sont
