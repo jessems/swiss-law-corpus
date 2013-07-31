@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.515.1"
 title: "Règlement concernant les conditions d'admission, d'orientation, de promotion et de passage dans l'enseignement secondaire (année d'orientation, sections de maturités, moderne et préprofessionnelle)"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/57486/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57488/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10882"
 format: "pdf"
 ---
@@ -17,16 +17,15 @@ février
 Règlement
 concernant les conditions d'admission, d'orientation, de
 promotion et de passage dans l'enseignement secondaire
-(année d'orientation, sections de maturités, moderne
-et préprofessionnelle)
+(année d'orientation, sections de maturités, moderne et
+préprofessionnelle)
 
-Etat en
-août 2011
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-1)
-
-vu la loi concernant les autorités scolaires (LAS), du 18 octobre 1983 ;
+vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19831);
 vu la loi sur l'organisation scolaire (LOS), du 28 mars 19842);
 vu l'instauration d'un tronc commun en 7e et 8e années de la section de
 maturités;
@@ -38,12 +37,8 @@ CHAPITRE PREMIER
 Dispositions générales et structures
 Structure
 
-Article premier
+Article premier3) La scolarité obligatoire est organisée de la manière
 suivante:
-
-3)
-
-La scolarité obligatoire est organisée de la manière
 
 o
 
@@ -69,32 +64,29 @@ b) du début février à la fin de l'année scolaire.
 
 Retard scolaire
 
-4)
-
-Art. 3 1Un élève ne peut rester plus de deux ans dans la même année
+Art. 34) 1Un élève ne peut rester plus de deux ans dans la même année
 scolaire, ni accuser, sauf circonstances spéciales, un retard scolaire de trois
 ans.
 2
 
 La réorientation de cet élève est de la compétence de la direction d'école qui
 prend l'avis des parents, du conseil de classe et, cas échéant, d'un
-psychologue scolaire du Département de l'éducation, de la culture et des
-sports (ci-après: le département).
+psychologue scolaire du Département de l'éducation et de la famille (ci-après:
+le département).
 Disciplines
 
-5)
-
-Art. 4
-
-Liste alphabétique des disciplines et des abréviations:
-
+Art. 45) Liste alphabétique des disciplines et des abréviations:
 ACF:
 ACM:
 ALL:
 ANG:
 EVA:
 EFA:
-EMU:
+4)
+
+5)
+
+2
 
 Activités complémentaires facultatives
 Activités créatrices manuelles
@@ -102,21 +94,18 @@ Allemand
 Anglais
 Education visuelle et artistique
 Economie familiale
-Education musicale
 
-4)
-
-5)
-
-2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 26 avril 2010 (FO 2010 N°17) avec
-effet au début de l'année scolaire 2010-2011 et A du 23 mai 2011 (FO 2011 N° 21) avec
-effet au début de l'année scolaire 2011-2012
+Teneur selon A du 26 avril 2010 (FO 2010 N°17) avec effet au début de l'année scolaire
+2010-2011 et A du 23 mai 2011 (FO 2011 N° 21) avec effet au début de l'année scolaire
+2011-2012. Dans tout le texte, la désignation du département a été adaptée en application
+de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la
+er
+chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 Teneur selon A du 20 mai 2009 (FO 2009 N° 21) et A du 26 avril 2010 (FO 2010 N°17) avec
 effet au début de l'année scolaire 2010-2011
 
 410.515.1
+EMU:
 EPS:
 ESP:
 FGE:
@@ -136,6 +125,7 @@ OTC:
 REP:
 SCN:
 
+Education musicale
 Education physique et sportive
 Espagnol
 Formation générale
@@ -159,11 +149,8 @@ CHAPITRE 2
 Admission à l'école secondaire
 Principe
 
-6)
-
-Art. 5 1Sans retard scolaire ou avec un retard d'un an, un élève promu de 7e
-e
-année primaire est admis en 8 en classe d'orientation ou, avec l'accord des
+Art. 56) 1Sans retard scolaire ou avec un retard d'un an, un élève promu de 7e
+année primaire est admis en 8e en classe d'orientation ou, avec l'accord des
 parents, en classe de transition.
 2
 
@@ -176,8 +163,8 @@ canton
 
 Art. 67) 1L'intégration d'un élève en provenance d'un autre canton ou de
 l'étranger dans les écoles publiques est réglée par l'arrêté du Conseil d'Etat du
-5 juin 19978). Au besoin, cet élève bénéficie de mesures d'accueil à son
-arrivée dans le canton.
+5 juin 19978). Au besoin, cet élève bénéficie de mesures d'accueil à son arrivée
+dans le canton.
 2
 
 L'élève intégré en cours d'année en classe d'orientation peut bénéficier d'une
@@ -193,11 +180,11 @@ psychologue scolaire du département.
 8)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 26 avril 2010 (FO 2010 N°17) avec
-effet au début de l'année scolaire 2010-2011 et A du 23 mai 2011 (FO 2011 N° 21) avec
-effet au début de l'année scolaire 2011-2012
+effet au début de l'année scolaire 2010-2011 et A du 23 mai 2011 (FO 2011 N° 21) avec effet
+au début de l'année scolaire 2011-2012
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 26 avril 2010 (FO 2010 N°17) avec
-effet au début de l'année scolaire 2010-2011 et A du 23 mai 2011 (FO 2011 N° 21) avec
-effet au début de l'année scolaire 2011-2012
+effet au début de l'année scolaire 2010-2011 et A du 23 mai 2011 (FO 2011 N° 21) avec effet
+au début de l'année scolaire 2011-2012
 FO 1997 N° 44; actuellement A du 27 août 2003 (RSN 410.510.2) et A du 26 avril 2010 (FO
 2010 N° 17) avec effet au début de l'année scolaire 2010-2011
 
@@ -207,22 +194,15 @@ FO 1997 N° 44; actuellement A du 27 août 2003 (RSN 410.510.2) et A du 26 avril
 Elève non
 francophone
 
-9)
-
-1
-
-Art. 7
-L'élève non francophone intégré lors de son arrivée dans le canton
-e
-e
-en 6 et 7 années primaires peut bénéficier d'une mesure d'assouplissement
+Art. 79) 1L'élève non francophone intégré lors de son arrivée dans le canton
+en 6e et 7e années primaires peut bénéficier d'une mesure d'assouplissement
 dans le cadre des conditions de promotion au terme de l'année d'orientation.
 2
 
 Son orientation au terme de l'année est de la compétence de la direction
 d'école qui prend l'avis, cas échéant, d'un psychologue scolaire du
 département.
-Elève non promu à Art. 810) 1Un élève non promu à la fin de la 7e année primaire, ayant un retard
+Elève non promu à Art. 810) 1Un élève non promu à la fin de la 7 e année primaire, ayant un retard
 e
 la fin de la 7
 d'un an, peut:
@@ -258,10 +238,9 @@ début de l'année scolaire.
 
 le calcul de la moyenne annuelle, les ACM constituent une seule
 discipline.
-11e année de la section de maturités, l’option spécifique ne donne lieu
-qu’à une seule moyenne annuelle.
-6En
+6En 11e année de la section de maturités, l’option spécifique ne donne lieu qu’à
 
+une seule moyenne annuelle.
 Moyenne générale Art. 11
 
 Est réputée moyenne générale la moyenne arithmétique (arrondie au
@@ -271,12 +250,12 @@ disciplines.
 9)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 26 avril 2010 (FO 2010 N° 17) avec
-effet au début de l'année scolaire 2010-2011 et A du 23 mai 2011 (FO 2011 N° 21) avec
-effet au début de l'année scolaire 2011-2012
+effet au début de l'année scolaire 2010-2011 et A du 23 mai 2011 (FO 2011 N° 21) avec effet
+au début de l'année scolaire 2011-2012
 10)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 26 avril 2010 (FO 2010 N° 17) avec
-effet au début de l'année scolaire 2010-2011 et A du 23 mai 2011 (FO 2011 N° 21) avec
-effet au début de l'année scolaire 2011-2012
+effet au début de l'année scolaire 2010-2011 et A du 23 mai 2011 (FO 2011 N° 21) avec effet
+au début de l'année scolaire 2011-2012
 11)
 Teneur selon A du 20 mai 2009 (FO 2009 N° 21) et A du 23 mai 2011 (FO 2011 N° 21) avec
 effet au début de l'année scolaire 2011-2012
@@ -413,8 +392,8 @@ Les trois critères ont la même pondération et sont permutables.
 
 2
 
-L'élève est admis dans les différentes sections s'il obtient les combinaisons
-de codes suivantes:
+L'élève est admis dans les différentes sections s'il obtient les combinaisons de
+codes suivantes:
 Section de maturité, moderne ou préprofessionnelle:
 –
 –
@@ -443,16 +422,13 @@ BCC
 CCC
 
 410.515.1
+1
+
 Non-promotion à
 l'issue de la classe
 d'orientation
 
-14)
-
-1
-
-Art. 18
-Sans retard scolaire antérieur, les élèves non promus peuvent
+Art. 1814) Sans retard scolaire antérieur, les élèves non promus peuvent
 recommencer l'année:
 a) en classe d'orientation;
 b) en classe de transition, avec l'accord des parents.
@@ -477,8 +453,7 @@ promu sur décision du conseil de classe.
 3Toute moyenne annuelle inférieure à 3 entraîne la non-promotion.
 
 Non-promotion à Art. 20 La non-promotion d'un élève à l'issue de la classe de transition peut
-l'issue de la classe
-entraîner l'intégration en classe terminale.
+l'issue de la classe entraîner l'intégration en classe terminale.
 de transition
 
 CHAPITRE 516)
@@ -510,8 +485,8 @@ effet au début de l'année scolaire 2011-2012
 Teneur selon A du 23 mai 2011 (FO 2011 N° 21) avec effet au début de l'année scolaire
 2011-2012
 17)
-Teneur A du 20 mai 2009 (FO 2009 N° 21), A du 26 avril 2010 (FO 2010 N° 17) avec effet
-au début de l'année scolaire 2010-2011 et A du 23 mai 2011 (FO 2011 N° 21) avec effet au
+Teneur A du 20 mai 2009 (FO 2009 N° 21), A du 26 avril 2010 (FO 2010 N° 17) avec effet au
+début de l'année scolaire 2010-2011 et A du 23 mai 2011 (FO 2011 N° 21) avec effet au
 début de l'année scolaire 2011-2012
 
 7
@@ -564,10 +539,7 @@ Groupe II
 ALL, ANG, SCN, MCC, EVA, ACM, EFA, EPS
 Conditions
 
-18)
-
-Art. 22
-Pour les trois sections, la promotion est basée sur les résultats de
+Art. 2218) Pour les trois sections, la promotion est basée sur les résultats de
 fin d'année des deux groupes.
 Conditions de promotion en fin de 9e, 10e et 11e années de la section
 préprofessionnelle
@@ -606,9 +578,7 @@ Teneur selon A du 23 mai 2011 (FO 2011 N° 21) avec effet au début de l'année 
 
 410.515.1
 De plus, toute moyenne annuelle inférieure à 3 entraîne la non-promotion.
-e
-
-Conditions de promotion en fin de 11 année de la section de maturités:
+Conditions de promotion en fin de 11e année de la section de maturités:
 Pour être promu, l'élève:
 – doit obtenir une moyenne générale de 4 au moins;
 – doit obtenir une moyenne générale partielle de 4 au moins dans le groupe I;
@@ -617,12 +587,11 @@ Pour être promu, l'élève:
 deux groupes;
 – dans l'ensemble des disciplines, un seul 3 est admis.
 De plus, toute moyenne annuelle inférieure à 3 entraîne la non-promotion.
-Classes
-terminales
+Classes terminales Art. 23
 
 1
 
-Art. 23 Dans les classes terminales, le maître établit un dossier permettant
+Dans les classes terminales, le maître établit un dossier permettant
 de situer les connaissances, les aptitudes, les comportements et les
 problèmes spécifiques de chaque élève.
 2
@@ -637,12 +606,9 @@ préprofessionnelles;
 
 CHAPITRE 6
 Dispositions particulières
-Passage:
-définition
+Passage: définition
 
-19)
-
-Art. 24
+Art. 2419)
 
 1
 
@@ -657,6 +623,10 @@ compétence
 
 3
 
+La décision de passage est de la compétence de la direction d'école qui prend
+l'avis du conseil de classe et, cas échéant, d’un psychologue scolaire du
+département.
+
 Conditions
 
 Passage vers une section à niveau d'exigences plus élevé
@@ -669,15 +639,12 @@ d'exigences plus
 Art. 2520) Le passage vers une section à niveau d'exigences plus élevé est
 possible si les conditions suivantes sont remplies:
 
-La décision de passage est de la compétence de la direction d'école qui
-prend l'avis du conseil de classe et, cas échéant, d’un psychologue scolaire du
-département.
-
 1
 
 – la demande est recevable si, au terme du premier semestre, l'élève obtient
 une moyenne supérieure à 5 dans l'ensemble des branches du groupe I de
-
+la nouvelle section envisagée (sous réserve des disciplines non
+enseignées) et une moyenne générale de 5 au moins;
 19)
 
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 26 avril 2010 (FO 2010 N° 17) avec
@@ -689,8 +656,6 @@ Teneur selon A du 23 mai 2011 (FO 2011 N° 21) avec effet au début de l'année 
 10
 
 410.515.1
-la nouvelle section envisagée (sous réserve des disciplines non
-enseignées) et une moyenne générale de 5 au moins;
 – le passage sans redoubler l'année est lié à un cours de rattrapage qui a lieu
 pendant le second semestre. Au terme de l'année scolaire, le rattrapage fait
 l'objet d'une évaluation déterminante dans la décision de passage;
@@ -722,12 +687,7 @@ Dispositions transitoires et finales
 Dispositions
 abrogées
 
-22)
-
-1
-
-Art. 27
-Le règlement concernant les conditions d'admission, d'orientation,
+Art. 2722) 1Le règlement concernant les conditions d'admission, d'orientation,
 de promotion et de passage dans l'enseignement secondaire, du 2 juillet
 199723), est abrogé.
 2
@@ -741,22 +701,20 @@ Art. 2824) Le présent règlement entre en vigueur au début de l'année scolair
 
 Exécution
 
-Art. 2925) Le Département de l'éducation, de la culture et des sports est
-chargé de l'application du présent règlement qui sera publié dans la Feuille
-officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 29 Le département est chargé de l'application du présent règlement qui
+sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
 21)
 
 Teneur selon A du 23 mai 2011 (FO 2011 N° 21) avec effet au début de l'année scolaire
 2011-2012
+22)
 Teneur selon A du 20 mai 2009 (FO 2009 N° 21)
 23)
 FO 1997 N° 51
 24)
 Teneur selon A du 23 mai 2011 (FO 2011 N° 21) avec effet au début de l'année scolaire
 2011-2012
-25)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-22)
 
 11
