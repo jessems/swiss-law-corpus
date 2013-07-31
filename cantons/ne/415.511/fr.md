@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "415.511"
 title: "Arrêté concernant les conditions de fréquentation de l'Institut suisse de pédagogie pour la formation professionnelle"
 lang: "fr"
-version: "1997-08-01"
-source: "https://www.lexfind.ch/tolv/61389/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61390/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11602"
 format: "pdf"
 ---
@@ -15,9 +15,12 @@ mars
 1997
 
 Arrêté
-concernant les conditions de fréquentation
-de l'Institut suisse de pédagogie pour
-la formation professionnelle
+concernant les conditions de fréquentation de l'Institut
+suisse de pédagogie pour la formation professionnelle
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -45,8 +48,13 @@ cantonale.
 
 Le dispositif d'aide financière ne s'applique pas aux cours de base en
 pédagogie organisés par l'institut et sanctionnés par une attestation.
+Art. 39) 1L'aide financière consiste en un octroi d'allégement horaire d'un
+maximum de 15% de poste par jour de cours hebdomadaire suivi à l'institut,
+payé par l'école et subventionné.
 
-FO 1997 No 25
+o
+
+FO 1997 N 25
 1)
 RS 412.10
 2)
@@ -67,9 +75,6 @@ RSN 152.511.2
 1
 
 415.511
-Art. 3 1L'aide financière consiste en un octroi d'allégement horaire d'un
-maximum de 15% de poste par jour de cours hebdomadaire suivi à l'institut,
-payé par l'école et subventionné.
 2
 
 Dans certains cas particuliers, le service concerné se réserve le droit de
@@ -85,8 +90,8 @@ La direction d'école tiendra compte, lors de l'établissement de l'horaire
 scolaire, de l'engagement de l'enseignant à l'institut.
 5
 
-Des directives du Département de l'instruction publique et des affaires
-culturelles précisent les allégements octroyés.
+Des directives du Département de l'éducation et de la famille (ci-après: le
+département) précisent les allégements octroyés.
 Art. 4 Pour les déplacements, les dispositions du règlement transitoire
 concernant les indemnités versées aux titulaires de fonctions publiques, du 18
 décembre 1996, sont applicables.
@@ -103,15 +108,20 @@ scolaire 1997–1998 restent au bénéfice des dispositions antérieures jusqu'a
 terme de leur formation.
 Art. 8 Le présent arrêté abroge l'arrêté concernant l'encouragement à la
 formation des maîtres de culture générale ou de théorie des écoles
-professionnelles, du 25 février 19819).
+professionnelles, du 25 février 198110).
 Art. 9 Le présent arrêté entre en vigueur au début de l'année scolaire 1997–
 1998.
-Art. 10 Le Département de l'instruction publique et des affaires culturelles est
-chargé de l'application du présent arrêté qui sera publié dans la Feuille
-officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 10 Le département est chargé de l'application du présent arrêté qui sera
+publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
 9)
 
-2
-
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+10)
 RLN VII 1031
+
+2
