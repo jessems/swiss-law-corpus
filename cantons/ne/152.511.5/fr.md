@@ -3,20 +3,24 @@ jurisdiction: "NE"
 number: "152.511.5"
 title: "Règlement relatif à l'interdiction de fumer dans les locaux de l'administration de la République et Canton de Neuchâtel"
 lang: "fr"
-version: "2007-10-01"
-source: "https://www.lexfind.ch/tolv/63187/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63189/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12032"
 format: "pdf"
 ---
 
 152.511.5
-25
+27
 juin
 2007
 
 Règlement
 relatif à l'interdiction de fumer dans les locaux de
 l'administration de la République et Canton de Neuchâtel
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (loi
@@ -63,7 +67,9 @@ Cette interdiction s'applique à toutes les personnes qui travaillent dans ces
 locaux, ainsi qu'à celles qui les fréquentent. Elle constitue un devoir de fonction
 au sens de l'article 15, alinéa 2, LSt.
 
-FO 2007 No 47
+o
+
+FO 2007 N 47
 1)
 RS 822.11
 2)
@@ -86,14 +92,11 @@ d'hébergement de longue durée, en ce qui concerne les espaces à caractère
 privatif (cellule ou chambre individuelle).
 
 Utilisation des
-Art. 4
-pauses pour fumer
+Art. 4 Le personnel de l'Etat est autorisé à sortir des locaux mentionnés à
+pauses pour fumer l'article 2, alinéa 1, pour fumer durant les pauses. Les responsables des unités
 
-Le personnel de l'Etat est autorisé à sortir des locaux mentionnés à
-l'article 2, alinéa 1, pour fumer durant les pauses. Les responsables des unités
 administratives et les directeurs des établissements cantonaux d'enseignement
 public peuvent décider des modalités.
-
 Mesures
 d'accompagnement
 
@@ -114,20 +117,28 @@ autres institutions de droit public ou reconnus d'utilité publique, et plus
 généralement toutes les entreprises qui occupent du personnel et accueillent
 du public, à le suivre dans la démarche prévue dans le cadre du présent
 règlement.
-Art. 8 Le Département de la santé et des affaires sociales ainsi que le
-Département de la justice, de la sécurité et des finances sont chargés de
-l'exécution du présent arrêté et de veiller en particulier à son respect.
+Art. 86) Le Département des finances et de la santé ainsi que le Département
+de la justice, de la sécurité et de la culture sont chargés de l'exécution du
+présent arrêté et de veiller en particulier à son respect.
 
 Entrée en vigueur
 
-Art. 8
-2
+Art. 9
 
 1
 
 Le présent règlement entre en vigueur le 1er octobre 2007.
 
+2
+
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+6)
+
 2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
