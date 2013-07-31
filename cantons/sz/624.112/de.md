@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "624.112"
 title: "Reglement über die Notengebung und die Promotion an den gymnasialen Maturitätsschulen"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/82417/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/82418/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16717"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Reglement über die Notengebung und die Promotion an den gymnasialen Maturitäts
 
 Der Erziehungsrat des Kantons Schwyz,
 gestützt auf die §§ 13 und 16 der Verordnung über die Mittelschulen vom
-20. Mai 2009,3
+20. Mai 2009, 3
 
 beschliesst:
 Vorbemerkung
@@ -53,11 +53,13 @@ gelten die Bestimmungen des Reglementes über die Maturitätsprüfungen, gestüt
 
 Massgebliche Fächer
 
-1
 Massgeblich sind an den Maturitätsschulen folgende Fächer, sofern sie in der
-betreffenden Zeugnisperiode nach dem vom Erziehungsrat genehmigten Lehrplan unterrichtet wurden.
+betreffenden Zeugnisperiode nach dem vom Erziehungsrat genehmigten Lehrplan
+unterrichtet wurden.
 
-SRSZ 1.2.2010
+1
+
+SRSZ 1.2.2014
 
 1
 
@@ -163,7 +165,7 @@ Wer am Ende des ersten Semesters nach einer Rückversetzung gemäss § 6
 Abs. 1 lit. b nicht definitiv promoviert werden kann, wird von der Schule weggewiesen.
 1
 
-SRSZ 1.2.2010
+SRSZ 1.2.2014
 
 3
 
@@ -186,45 +188,44 @@ Ist eine solche Konferenz der Lehrpersonen aus organisatorischen Gründen
 nicht möglich, so kann eine Kommission der Schulleitung die Entscheide treffen.
 1
 
-§ 10
-
 Arbeits- und Sozialverhalten
-
-Arbeits- und Sozialverhalten werden beurteilt. Bei ungenügendem Arbeits- oder
-Sozialverhalten werden von der Schulleitung Massnahmen ergriffen.
+§ 10 9
+Das Arbeits- und das Sozialverhalten werden in den Semesterzeugnissen fächerbezogen beurteilt.
 2
-Solche Massnahmen müssen schriftlich begründet werden. Sie können im
-Zeugnis vermerkt werden.
+Die Beurteilung ist nicht promotionswirksam.
+3
+Bei mehrheitlich ungenügendem Arbeits- oder Sozialverhalten können von der
+Schulleitung Massnahmen ergriffen werden. Diese müssen schriftlich begründet
+werden. Sie können im Zeugnis vermerkt werden.
 1
 
-§ 11 9
+§ 11 10
 
 Verfahren / Rechtsmittel
 
-Verfügungen werden von der Schulleitung erlassen und den Betroffenen
-schriftlich mitgeteilt.
+Verfügungen werden von der Schulleitung erlassen und den Betroffenen schriftlich mitgeteilt.
 2
 Sie können nach den Bestimmungen über die Verwaltungsrechtspflege beim
 Regierungsrat angefochten werden (§ 39 der Verordnung über die Mittelschulen).
 1
 
-§ 12 10
+§ 12 11
 
 Übergangsbestimmungen
 
-1
 Diese Weisungen finden auf Schüler der Maturitätsschulen, die den Ausbildungsgang vor dem Schuljahr 2008/09 begonnen haben, keine Anwendung. Für
 sie gelten die Weisungen in der Fassung vor der Änderung vom 14. Februar
 2008.
 2
 Vorbehalten bleibt eine Rückversetzung wegen Nichtpromotion (gemäss § 6
 Abs. 1, Bst. b, Abs. 2, 3 und 5) in eine tiefere Klasse, für die die neuen Weisungen Gültigkeit haben.
+1
 
 § 13
 
 Inkraftsetzung
 
-Diese Weisungen treten auf den 1. August 1998 in Kraft.11
+Diese Weisungen treten auf den 1. August 1998 in Kraft. 12
 Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 1
 2
@@ -233,12 +234,15 @@ Sie werden im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
 624.112
 Die Weisungen über die Notengebung und Promotion an den Mittelschulen im
-Kanton Schwyz vom 13. Februar 198012 werden auf Ende Schuljahr 2000/01
+Kanton Schwyz vom 13. Februar 1980 13 werden auf Ende Schuljahr 2000/01
 aufgehoben.
+
 3
 
 1
-GS 19-216 mit Änderungen vom 25. Mai 2000 (GS 19-613), vom 25. Oktober 2001 (GS 20164), vom 14. Februar 2008 (GS 22-12) und vom 26. November 2009 (GS 22-83).
+
+GS 19-216 mit Änderungen vom 25. Mai 2000 (GS 19-613), vom 25. Oktober 2001 (GS 20164), vom 14. Februar 2008 (GS 22-12), vom 26. November 2009 (GS 22-83) und vom 30.
+November 2012 (GS 23-71).
 2
 Titel in der Fassung vom 26. November 2009.
 3
@@ -247,8 +251,8 @@ SRSZ 623.110.
 Fassung vom 26. November 2009.
 5
 Abs. 1 Bst. a in der Fassung vom 26. November 2009 und Bst. b in der Fassung vom 25. Mai
-2000. Abs. 1 Bst. c und d in der Fassung vom und Abs. 2 aufgehoben am 14. Februar 2008; die
-bisherigen Abs. 3 und 4 werden zu Abs. 2 und 3.
+2000. Abs. 1 Bst. c und d in der Fassung vom und Abs. 2 aufgehoben am 14. Februar 2008;
+die bisherigen Abs. 3 und 4 werden zu Abs. 2 und 3.
 6
 Fassung vom 25. Oktober 2001; Bst. a in der Fassung vom 14. Februar 2008.
 7
@@ -257,16 +261,19 @@ Abs. 4 in der Fassung vom 26. November 2009.
 Abs. 1 in der Fassung vom 14. November 2009 und Abs. 2 in der Fassung vom 14. Februar
 2008.
 9
-Abs. 2 in der Fassung vom 26. November 2009.
+Abs. 1 und 2 in der Fassung vom, Abs. 3 neu eingefügt am 30. November 2012.
 10
-Fassung vom 14. Februar 2008 (Abs. 2 neu).
+Abs. 2 in der Fassung vom 26. November 2009.
 11
-Änderungen vom 25. Mai 2000 (Abl 2000 960) und vom 25. Oktober 2001 (Abl 2001 1836)
-sind sofort, vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1272) und vom 26. November
-2009 am 1. Februar 2010 (Abl 2869) in Kraft getreten.
+Fassung vom 14. Februar 2008 (Abs. 2 neu).
 12
+Änderungen vom 25. Mai 2000 (Abl 2000 960) und vom 25. Oktober 2001 (Abl 2001
+1836) sind sofort, vom 14. Februar 2008 am 1. August 2008 (Abl 2008 1272), vom 26.
+November 2009 am 1. Februar 2010 (Abl 2869) und vom 30. November 2012 am 1. August
+2013 (Abl 2013 82) in Kraft getreten.
+13
 GS 17-211.
 
-SRSZ 1.2.2010
+SRSZ 1.2.2014
 
 5
