@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.401"
 title: "Règlement d'exécution de la loi sur le cinéma"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/54659/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226296/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10279"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi sur le cinéma
 
 Etat au
-28 mai 2013
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le cinéma, du 28 janvier 20031);
@@ -59,8 +59,8 @@ est accompagné d'un âge conseillé.
 Autorités
 compétentes
 
-Art. 22) 1Le Département de la justice, de la sécurité et des finances (ci-après:
-le département) est l'autorité compétente pour statuer au sens de l'article 8,
+Art. 22) 1Le Département de l'éducation et de la famille (ci-après: le
+département) est l'autorité compétente pour statuer au sens de l'article 8,
 alinéa 1, de la loi sur le cinéma.
 2
 
@@ -80,21 +80,21 @@ Affichage
 Art. 4 Les directeurs de salles ont l'obligation d'indiquer dans leur publicité,
 ainsi que sur un placard affiché visiblement à l'entrée de leur établissement, la
 catégorie de personnes qui est autorisée à assister au spectacle.
-
 FO 2003 No 28
-1)
-RSN 933.40
-2)
-Teneur selon A du 10 août 2005 (FO 2005 N° 62), A du 22 juin 2011 (FO 2011 N° 27) avec
-effet au 1er juillet 2011 et A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat
+1) RSN 933.40
+2) Teneur selon A du 10 août 2005 (FO 2005 N° 62) et A du 22 juin 2011 (FO 2011 N° 27) avec
+effet au 1er juillet 2011. Dans tout le texte, la désignation du département a été adaptée en
+application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de
+la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
 
 1
 
 933.401
+
 Procédure
 
-Art. 53) 1Tout film doit être classé par l'autorité compétente, préalablement à
-sa projection:
+Art. 5 1Tout film doit être classé par l'autorité compétente, préalablement à sa
+projection:
 –
 –
 –
@@ -108,12 +108,11 @@ dans tout autre cadre public.
 2
 
 Les organisateurs de spectacles cinématographiques ont l'obligation
-d'informer suffisamment à l'avance le Département de l'éducation, de la culture
-et des sports des films qu'ils entendent projeter et de contrôler l'âge
-d'admission des mineurs.
+d'informer suffisamment à l'avance le département des films qu'ils entendent
+projeter et de contrôler l'âge d'admission des mineurs.
 Libre accès
 
-Art. 64) 1Les personnes chargées du classement des films au département
+Art. 63) 1Les personnes chargées du classement des films au département
 ont libre accès à toutes les représentations cinématographiques de caractère
 public qui sont données dans le canton, moyennant présentation d'une carte
 de légitimation donnant droit à deux places.
@@ -129,7 +128,7 @@ l'amende.
 Abrogation
 
 Art. 8 Le présent règlement abroge et remplace le règlement d'exécution de
-la loi sur le cinéma, du 6 décembre 19665).
+la loi sur le cinéma, du 6 décembre 19664).
 
 Entrée en vigueur
 et publication
@@ -138,7 +137,7 @@ Art. 9
 
 1
 
-Le présent règlement entre en vigueur au 1 er mars 2003.
+Le présent règlement entre en vigueur au 1er mars 2003.
 
 2
 
@@ -147,10 +146,8 @@ Recueil de la législation
 
 3)
 4)
-5)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 Teneur selon A du 10 août 2005 (FO 2005 N° 62)
 RLN III 779
