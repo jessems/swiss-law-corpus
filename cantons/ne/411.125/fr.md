@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.125"
 title: "Règlement général des études des lycées d'enseignement professionnel"
 lang: "fr"
-version: "2012-09-04"
-source: "https://www.lexfind.ch/tolv/61056/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61058/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11551"
 format: "pdf"
 ---
@@ -18,14 +18,15 @@ Règlement général
 des études des lycées d'enseignement professionnel
 
 Etat au
-4 septembre 2012
+er
+1 août 2013
 
 Le Département de l'instruction publique et des affaires culturelles de la
 République et Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle, du 19 avril 1978 1);
+vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
 vu l'ordonnance fédérale sur la maturité professionnelle, du 30 novembre
 19982);
-vu la loi cantonale sur la formation professionnelle, du 23 juin 1981 3);
+vu la loi cantonale sur la formation professionnelle, du 23 juin 19813);
 vu le règlement organique des lycées d'enseignement professionnel, du 12 mai
 19994),
 arrête:
@@ -85,7 +86,7 @@ Directives
 
 Art. 45) La mise en application des modèles mentionnés à l'article 2 du
 présent règlement fait l'objet de directives édictées par le Département de
-l'éducation, de la culture et des sports.
+l'éducation et de la famille (ci-après: le département).
 
 Plans d'études
 
@@ -148,13 +149,17 @@ En dérogation à l'article 6 du présent règlement, certains candidats sont te
 de passer u ne évaluation sur dossier.
 
 5)
+
 6)
 
 7)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 Teneur selon A du 14 novembre 2007 (FO 2008 N° 28), A du 12 décembre 2010 (FO 2010
 N° 51) avec effet au 12 décembre 2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet
 er
@@ -164,6 +169,7 @@ Teneur selon A du 1 octobre 2001 (FO 2001 N° 75) et A du 12 décembre 2010 (FO 
 N° 51) avec effet au 12 décembre 2010
 
 411.125
+
 Capacité d'accueil
 
 Art. 9 Si le nombre de candidats dépasse la capacité d'accueil de la filière
@@ -184,9 +190,9 @@ d) branches spécifiques à la maturité professionnelle.
 
 Ces cours se déroulent durant 3 ans à raison d'une demi-journée
 hebdomadaire et font l'objet d'un examen final.
-Période probatoire Art. 11
+Période probatoire
 
-Le premier semestre est considéré comme période probatoire, durant
+Art. 11 Le premier semestre est considéré comme période probatoire, durant
 laquelle il peut être décidé de mettre un terme à la formation.
 
 Obligation de
@@ -533,9 +539,7 @@ cadre d'accords intercantonaux.
 Recours
 
 Art. 4013) 1Les décisions rendues en application du présent règlement
-peuvent faire l'objet d'un recours auprès du:
-Département de l'éducation, de la culture et des sports, Château, 2001
-Neuchâtel.
+peuvent faire l'objet d'un recours auprès du département.
 2
 
 Le recours doit être adressé par écrit, dans les 30 jours dès la communication
@@ -568,17 +572,16 @@ l'attribution des crédits concernant le travail personnel pour l'obtention de l
 maturité professionnelle commerciale – Voie B, du 20 décembre 1996;
 e) les directives relatives à l'obtention de la maturité professionnelle
 commerciale – Voie C post-CFC et post-diplôme, du 22 février 1999;
+f) le règlement général de la maturité professionnelle technique, du 12 mai
+1998;
 
 13)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 4 septembre 2012 (FO 2012 N° 37)
-avec effet immédiat
+Teneur selon A du 4 septembre 2012 (FO 2012 N° 37) avec effet immédiat
 
 7
 
 411.125
-f) le règlement général de la maturité professionnelle technique, du 12 mai
-1998;
 g) le règlement général de la maturité professionnelle artisanale – admission,
 promotion, examens, du 12 mai 1997;
 h) le règlement de l'Ecole professionnelle supérieure technico-agricole
