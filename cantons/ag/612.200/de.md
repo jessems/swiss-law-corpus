@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.200"
 title: "Gesetz über die Finanzkontrolle"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.200/versions/1518/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/612.200/versions/1755/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/220"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Finanzkontrolle
 
 (GFK)
 
-Vom 11.01.2005 (Stand 01.01.2013)
+Vom 11.01.2005 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -148,7 +148,7 @@ beschliesst:
 
 ###### § 16 Haushaltsführung
 
-<sup>1</sup> Die Steuerung und Haushaltsführung der Finanzkontrolle richtet sich nach den Vorschriften des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 11. Januar 2005[^3].
+<sup>1</sup> Die Steuerung und Haushaltsführung der Finanzkontrolle richtet sich nach den Vorschriften des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^3]. \*
 
 <sup>2</sup> Die Finanzkontrolle erstellt für die in diesem Gesetz festgelegten Aufgaben den Aufgaben- und Finanzplan, den Entwurf des Budgets und den Jahresbericht.
 
@@ -194,6 +194,7 @@ i.V. Meier
 | 06.12.2011 | 01.01.2013 | § 9 Abs. 1, lit. b) | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 12 Abs. 1 | geändert | 2012/5-02 |
 | 06.12.2011 | 01.01.2013 | § 15 Abs. 2 | geändert | 2012/5-02 |
+| 05.06.2012 | 01.08.2013 | § 16 Abs. 1 | geändert | 2013/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -203,8 +204,9 @@ i.V. Meier
 | § 9 Abs. 1, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 12 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
 | § 15 Abs. 2 | 06.12.2011 | 01.01.2013 | geändert | 2012/5-02 |
+| § 16 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 
 [^1]: Heute: Departement Finanzen und Ressourcen
 [^2]: Heute: Departement Finanzen und Ressourcen
-[^3]: SAR 612.100
+[^3]: SAR 612.300
 [^4]: RRB vom 23. März 2005 (AGS 2005 S. 247)
