@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.053.1"
 title: "RÈGLEMENT d'application de la loi du 23 novembre 2010 sur les prestations complémentaires cantonales pour familles et les prestations cantonales de la rente-pont"
 lang: "fr"
-version: "2012-05-01"
-source: "https://www.lexfind.ch/tolv/135939/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/135942/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24271"
 format: "pdf"
 ---
 
-Adopté le 17.08.2011, entrée en vigueur le 01.10.2011 - Etat au 01.05.2012 (en vigueur)
+Adopté le 17.08.2011, entrée en vigueur le 01.10.2011 - Etat au 01.08.2013 (en vigueur)
 
 RÈGLEMENT
 850.053.1
@@ -151,11 +151,10 @@ LPCFam A. Le barème pour besoins vitaux de la famille figure en annexe au prés
 Figurent en outre en annexe les montants maximaux de la prestation complémentaire annuelle au sens de l’article 9,
 alinéa 1 LPCFam.
 Art. 10
-Frais de loyer (art. 10, al. 1, let. b loi)
+Frais de loyer (art. 10, al. 1, let. b loi)2
 1
-Le montant annuel des frais de logement (charges exceptées) est fixé conformément à l’article 22, alinéa 1, lettre b du
-règlement d’application du 26 octobre 2005 de la loi du 2 décembre 2003 sur l’action sociale vaudoise (ci-après : RLASV)
-A.
+Le montant annuel des frais de logement (charges exceptées) est fixé conformément à l'article 22, alinéa 1, lettre e du
+règlement d'application du 26 octobre 2005 de la loi du 2 décembre 2003 sur l'action sociale vaudoise (ci-après : RLASVA).
 2
 
 Le parent seul avec enfant(s) est assimilé à un couple avec enfant(s).
@@ -185,12 +184,12 @@ alloués en principe au prorata de l’activité lucrative ;
 les frais de transport jusqu’au lieu de travail. Les frais de transport publics sont remboursés sur la base des
 tarifs les plus bas correspondant au trajet en transports publics. Les frais d’un véhicule privé ne sont pris en
 compte que si la personne ne peut se déplacer par les transports publics, entre autres lorsqu’ils ne desservent
+pas la région ou que leurs horaires sont incompatibles avec l’horaire de travail. Ils sont fixés à hauteur de
 
 850.053.1
 
 Aide sociale
 
-pas la région ou que leurs horaires sont incompatibles avec l’horaire de travail. Ils sont fixés à hauteur de
 montants forfaitaires établis par le département.
 Art. 13
 Pensions alimentaires versées en vertu du droit de la famille (art. 10, al. 1, let. c loi)
@@ -201,10 +200,18 @@ de leur paiement ait été apportée.
 Sous-section II
 Revenu déterminant
 Art. 14
-Revenu de l’activité lucrative (art. 11, al. 1, let. a loi)
+Revenu de l’activité lucrative (art. 11, al. 1, let. a loi)2
 1
 Le revenu en nature et en espèces provenant de l’exercice d’une activité lucrative est déterminé selon les prescriptions
 valables pour l’assurance-vieillesse et survivants, sauf dispositions contraires de la LPCFam Aou du présent règlement.
+2
+
+Le taux de la franchise appliquée au sens de l'article 11, alinéa 1, lettre a de la loi est de 15%. Le calcul d'un montant
+minimal conformément à l'alinéa 3 est réservé.
+3
+
+Le montant minimum de la franchise est calculé sur la moitié des revenus d'activité lucrative dépassant le revenu
+hypothétique, jusqu'à concurrrence d'un montant de CHF 2'400.-.
 Art. 15
 Fortune (art. 11, al. 1, let. b loi)
 1
@@ -256,6 +263,11 @@ enfants inclus dans le calcul de la prestation complémentaire cantonale, sont p
 
 Les allocations de naissance ou d’adoption octroyées sur la base d’une réglementation cantonale ou communale ne sont
 pas prises en compte.
+
+850.053.1
+
+R. d'applic. LPCFam
+
 Art. 22
 Revenu hypothétique et revenu de substitution (art. 11, al. 2 loi)
 1
@@ -265,11 +277,6 @@ perte de gain en cas de service et de maternité A, ainsi que des allocations ve
 du 23 septembre 2008 d'application de la loi fédérale sur les allocations familiales et sur des prestations cantonales en
 faveur de la famille (LVLAFam) B. La franchise au sens de l'article 11, alinéa 1, lettre a LPCFam Cn'est pas appliquée à ces
 revenus de substitution.
-
-850.053.1
-
-R. d'applic. LPCFam
-
 Art. 23
 Revenu d’apprentissage ou d’appoint des jeunes en formation (art. 11, al. 2 et al. 3 loi)
 1
@@ -347,22 +354,24 @@ Modification de la PC Familles annuelle (art. 12 loi)
 Si la révision périodique ou extraordinaire aboutit à une augmentation du montant de la PC Familles annuelle, la décision
 y relative prend effet dès le début du mois au cours duquel le changement a été annoncé, mais au plus tôt à partir du mois
 durant lequel ce changement survient.
+
+850.053.1
+
+Aide sociale
+
 2
 
 Si la révision périodique ou extraordinaire aboutit à une diminution du montant de la PC Familles annuelle, la décision y
 relative prend effet au début du mois qui suit celui durant lequel elle est rendue.
 3
-4
 
 Est réservée la restitution lorsque l’obligation de renseigner a été violée.
+
+4
 
 Est en outre réservé le cas de révision de la décision lorsque le bénéficiaire reçoit rétroactivement des revenus pris en
 compte dans le calcul du revenu déterminant, notamment de la part d'une assurance sociale cantonale ou fédérale ou de
 régimes sociaux.
-
-850.053.1
-
-Aide sociale
 
 SECTION IV
 
@@ -374,7 +383,7 @@ Montant du remboursement des frais de garde (art. 14, al. 2 loi)
 1
 Le montant maximum annuel des frais de garde qui peuvent être remboursés pour chaque enfant s’élève à CHF 10'000.-.
 Art. 32
-Modalités d’octroi du remboursement des frais de garde (art. 14, al. 3 et al.5 loi)
+Modalités d’octroi du remboursement des frais de garde (art. 14, al. 3 et al.5 loi)2
 1
 Pour être remboursée, la garde doit en principe être accomplie dans un milieu d’accueil de jour au sens de l’article 2 de la
 loi du 20 juin 2006 sur l’accueil de jour des enfants Aou dans le cadre de devoirs surveillés organisés par l’école, une
@@ -390,15 +399,15 @@ remboursés dans une mesure limitée s’ils permettent de conserver une place e
 d’emploi ou d’une formation.
 3
 
-Le remboursement doit être demandé auprès de l'agence sur la base de justificatifs dans les trois mois à compter de la
-facturation et pour autant que les frais soient intervenus à une période pendant laquelle l’ayant droit remplissait les
-conditions d’octroi au sens de l’article 14 LPCFam.
+Le remboursement doit être demandé auprès de l'agence sur la base de justificatifs dans les quinze mois à compter de la
+facturation et pour autant que les frais soient intervenus dans l'année civile au cours de laquelle l'ayant droit remplissait les
+conditions d'octroi au sens de l'article 14 LPCFam.
 4
 
 Le remboursement est en principe effectué sur le compte bancaire ou le compte postal de l’ayant droit. Pour garantir une
 affectation conforme, il peut être versé directement à l’organisme prestataire.
 Art. 33
-Frais de maladie et d'invalidité (art. 15, al. 2 loi)
+Frais de maladie et d'invalidité (art. 15, al. 2 loi)2
 1
 Les frais de maladie et d'invalidité suivants sont remboursés dans la mesure où ils ne sont pas pris en charge par d'autres
 assurances :
@@ -411,9 +420,6 @@ d.
 e.
 
 f.
-g.
-
-2
 
 les frais de traitements dentaire et orthodontique. Les frais de traitement dentaire sont soumis à une procédure
 d’estimation et de remboursement fixée par le département. Le remboursement des frais de traitement dentaire
@@ -440,17 +446,22 @@ transfert indispensable ;
 II. en transports publics au lieu de traitement médical le plus proche ou en autre moyen de transport lorsque la
 situation de handicap de la personne l’exige ;
 les frais liés à l’acquisition et à la location de moyens auxiliaires, pour autant qu’il s’agisse de modèles simples
-et adéquats, ainsi que leur réparation ;
-la participation prévue par l’article 64 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal) Aaux
-coûts des prestations remboursées par l’assurance obligatoire des soins en vertu de l’article 24 LAMal.
-
-Pour chacun des membres de la famille au sens de l’article 15, alinéa 1 LPCFam B, le montant maximal remboursé par
-année correspond au montant fixé à l’article 14, alinéa 3, lettre a, ch. 3 LPC C.
 
 850.053.1
+g.
+h.
 
 R. d'applic. LPCFam
 
+et adéquats, ainsi que leur réparation ;
+la participation prévue par l’article 64 de la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal) Aaux
+coûts des prestations remboursées par l’assurance obligatoire des soins en vertu de l’article 24 LAMal ;
+les coûts des soins répercutés sur le bénéficiaire en application de l'article 25a, alinéa 5 LAMal.
+
+2
+
+Pour chacun des membres de la famille au sens de l’article 15, alinéa 1 LPCFam B, le montant maximal remboursé par
+année correspond au montant fixé à l’article 14, alinéa 3, lettre a, ch. 3 LPC C.
 3
 
 Le remboursement doit être demandé auprès de l'agence dans les quinze mois à compter de la facturation et pour autant
@@ -525,6 +536,11 @@ Modalités de révision (art. 19, al. 3 loi)
 1
 Une révision périodique est effectuée après 12 mois depuis la notification de la décision ou depuis la notification de la
 dernière révision périodique.
+
+850.053.1
+
+Aide sociale
+
 2
 
 Une révision extraordinaire peut être effectuée avant cette échéance en cas de modification des conditions personnelles ou
@@ -536,10 +552,6 @@ A
 Est réservée la restitution lorsque l’obligation de renseigner a été violée, ou la révision de la décision lorsque le
 bénéficiaire reçoit rétroactivement des revenus pris en compte dans le calcul du revenu déterminant, notamment de la part
 d'une assurance sociale cantonale ou fédérale ou de régimes sociaux.
-
-850.053.1
-
-Aide sociale
 
 Chapitre III
 SECTION I
@@ -605,7 +617,7 @@ du maintien ou de la modification de son droit, notamment sur sa situation famil
 A défaut, et après avertissement, la Caisse peut statuer en l’état du dossier. En pareil cas, si le refus de collaborer du
 bénéficiaire l’empêche d’établir les faits pertinents, la Caisse peut retenir que le droit aux prestations n’est plus établi.
 Art. 45
-Prélèvement des cotisations (art. 25 loi)
+Prélèvement des cotisations (art. 25 loi)2
 1
 Les déclarations des affiliés au sens de l’article 25 LPCFam
 l’assurance-vieillesse et survivants (ci-après : AVS).
@@ -621,8 +633,14 @@ La perception des cotisations est effectuée par les caisses d’allocations fam
 B
 3
 
-La Caisse peut mandater le Fonds de surcompensation créé par l’article 7, alinéa 1 LVLAFam Cpour l’encaissement des
-cotisations auprès des caisses d’allocations familiales.
+La Caisse peut mandater le Fonds de surcompensation créé par l'article 7, alinéa 1 LVLAFam pour l'encaissement des
+cotisations auprès des caisses d'allocations familiales, ainsi que pour l'affectation des cotisations versées conformément à
+l'article 25, alinéa 1bis de la loi.
+
+850.053.1
+
+R. d'applic. LPCFam
+
 4
 
 Le taux unique de cotisations est calculé sur la base des salaires et revenus déterminants au sens de la LAVS, hormis pour
@@ -633,10 +651,7 @@ alinéa 2 RAVS D.
 La Caisse verse à l'Etat, au 1er jour ouvrable de chaque mois, l'équivalent du montant des cotisations encaissées le mois
 précédent.
 
-850.053.1
 SECTION II
-
-R. d'applic. LPCFam
 
 COMMISSION D’ÉVALUATION
 
@@ -729,6 +744,10 @@ SASH.
 
 Les membres de la Commission sont indemnisés conformément à l’arrêté du 19 octobre 1977 sur les commissions A.
 
+850.053.1
+
+Aide sociale
+
 Chapitre IV
 
 Entrée en vigueur
@@ -738,11 +757,6 @@ Disposition transitoire
 1
 Un arrêté du Conseil d’Etat règle, pour la période du 1er octobre au 31 décembre 2011, l’assiette et le taux des cotisations
 à charge des employeurs, des salariés et des indépendants au sens de l’article 23 LPCFam.
-
-Aide sociale
-
-850.053.1
-
 Art. 55
 Entrée en vigueur
 1
@@ -817,7 +831,7 @@ Parent seul
 + 4'291.-
 
 en vigueur
-Etat au 01.05.2012
+Etat au 01.08.2013
 
 Tableau des modifications ( RLPCFam )
 
@@ -989,7 +1003,8 @@ Art. 10
 
 lien vers article
 
-Comm. A : Actuellement loi du 02.12.2003 sur l'action sociale vaudoise (RSV 850.051)
+Comm. A : Règlement du 26.10.2005 d'application de la loi du 02.12.2003 sur l'action sociale vaudoise
+(RSV 850.051.1)
 
 Art. 14
 
@@ -1056,10 +1071,10 @@ Art. 33
 lien vers article
 
 Comm. A : Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
-
 Comm. B : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 prestations cantonales de la rente-pont (RSV 850.053)
 Comm. C : Loi fédérale du 06.10.2006 sur les prestations complémentaires à l'AVS et à l'AI (RS 831.30)
+
 Art. 34
 
 lien vers article
@@ -1107,8 +1122,6 @@ lien vers article
 Comm. A : Loi du 23.11.2010 sur les prestations complémentaires cantonales pour familles et les
 prestations cantonales de la rente-pont (RSV 850.053)
 Comm. B : Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
-Comm. C : Loi du 23.09.2008 d'application de la loi fédérale sur les allocations familiales et sur des
-prestations cantonales en faveur de la famille ( RSV 836.01)
 Comm. D : Règlement du 31.10.1947 sur l’assurance vieillesse et survivants (RS 831.101)
 
 Art. 46
