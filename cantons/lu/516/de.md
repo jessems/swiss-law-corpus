@@ -1,565 +1,281 @@
 ---
 jurisdiction: "LU"
 number: "516"
-title: "Statut der Pädagogischen Hochschule Zentralschweiz"
+title: "Statut der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2002-10-01"
-source: "https://www.lexfind.ch/tolv/53203/de"
+version: "2013-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/516/versions/2526/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10004"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 516
-Statut
-der Pädagogischen Hochschule Zentralschweiz
-(PHZ-Statut)
-vom 13. September 2002* (Stand 1. Oktober 2002)
+516
 
-Der Konkordatsrat der Pädagogischen Hochschule Zentralschweiz,
-gestützt auf Art. 15 Abs. 1j des Konkordats über die Pädagogische Hochschule Zentralschweiz (PHZ-Konkordat) vom 15. Dezember 20001,
+Statut<br>der Pädagogischen Hochschule Luzern
+
+(PH-Statut)
+
+vom 20.09.2013 (Stand 01.08.2013)
+
+Der Rat der Pädagogischen Hochschule Luzern,
+
+gestützt auf § 14 Absatz 1a des Gesetzes über die Lehrerinnen- und Lehrerbildung und die Pädagogische Hochschule Luzern (PH-Gesetz) vom 10. Dezember 2012[^1],
+
 beschliesst:
 
-I. Auftrag der Pädagogischen Hochschule
-Zentralschweiz
-Art. 1
-Kompetenzbereich Ausbildung
-Der Kompetenzbereich Ausbildung umfasst die Grundausbildungsgänge sowie die Zusatzausbildungen zur Ausweitung der Unterrichtsberechtigung.
-Art. 2
+# 1 Aufgaben der PH Luzern
 
-Kompetenzbereich Weiterbildung/Zusatzausbildungen
-Der Kompetenzbereich Weiterbildung/Zusatzausbildungen umfasst insbesondere Angebote im Bereich der Berufseinführung, der Weiterbildung für Lehrerinnen und Lehrer
-aller Stufen, der Zusatzausbildungen im Bereich der Schulischen Heilpädagogik sowie
-der Zusatzausbildungen für Kader- und Spezialfunktionen.
+## 1.1 Kernaufgaben
 
-1
+###### Art. 1 Auftrag
 
-2
+<sup>1</sup> Die Pädagogische Hochschule Luzern (im Folgenden: PH Luzern) erfüllt ihre Aufgaben im Rahmen von Verfassung und Gesetz sowie gestützt auf eine mehrjährige Leistungsvereinbarung und einen jährlichen Leistungsauftrag.
 
-Der Konkordatsrat regelt die Organisation des Kompetenzbereichs Weiterbildung/Zusatzausbildungen in einer Verordnung.
-3
-Umfang und Inhalt des Angebots im Kompetenzbereich Weiterbildung/Zusatzausbildungen werden, soweit es Lehrpersonen aus allen Konkordatskantonen offen steht,
+<sup>2</sup> Sie erfüllt ihre Aufgaben in hoher Qualität, unter Berücksichtigung sozialer Verantwortung sowie ökologischer und ökonomischer Nachhaltigkeit.
 
-* G 2002 287
-1
-SRL Nr. 515
+<sup>3</sup> Die PH Luzern arbeitet mit den Volksschulen und den Hochschulen, insbesondere jenen auf dem Hochschulplatz Zentralschweiz, sowie mit anderen Bildungsinstitutionen zusammen.
 
-2
+<sup>4</sup> Die PH Luzern sorgt dafür, dass auf allen Stufen und in allen Bereichen ihrer Tätigkeit, insbesondere bei ihren Kernaufgaben, die Qualität ermittelt, gesichert und verbessert wird. Die Qualitätssicherung orientiert sich an national und international anerkannten Verfahren und Massstäben.
 
-Nr. 516
+###### Art. 2 Ausbildung
 
-vom Konkordatsrat im Rahmen eines Leistungsauftrags umschrieben. Eine allfällige
-Kostenbeteiligung der Teilnehmenden wird im Rahmen des Leistungsauftrags festgelegt. Gegen Abgeltung können die Teilschulen weitere Weiterbildungsangebote für einzelne Kantone oder Dritte erbringen.
+<sup>1</sup> Die PH Luzern bildet Lehrerinnen und Lehrer aller Stufen aus, insbesondere für den Kindergarten und die Unterstufe, für die Primarstufe, für die Sekundarstufe I, für die Sekundarstufe II (einschliesslich Berufsbildung) und für die Schulische Heilpädagogik. Sie ermöglicht die Ausweitung der Unterrichtsberechtigung für einzelne Fächer und Stufen mit spezifischen Programmen.
 
-Art. 3
+<sup>2</sup> Als pädagogisches Kompetenzzentrum bietet die PH Luzern Ausbildungsprogramme für weitere Bildungsfachleute an.
 
-Kompetenzbereich Forschung/Entwicklung/Dienstleistungen
-Der Kompetenzbereich Forschung/Entwicklung/Dienstleistungen umfasst die berufsfeldbezogene angewandte Forschung und Entwicklung sowie die Erbringung von
-Dienstleistungen für die Region, einzelne Kantone, Schulträger, Lehrpersonen und Dritte.
-1
+<sup>3</sup> Die PH Luzern vermittelt professionelle Kompetenzen, die sich an den Berufsaufgaben von Lehrpersonen orientieren. Sie gibt berufsspezifisches Wissen weiter, welches sich auf den jeweiligen Stand der Forschung in den Bildungs- und Sozialwissenschaften sowie in den Fachwissenschaften und Fachdidaktiken stützt und sich an der Schulpraxis orientiert. Sie fördert die persönlichen und sozialen Fähigkeiten der Studierenden und leitet sie zu selbständiger wissenschaftlicher Arbeit an. Dazu können die Studierenden an der Forschung beteiligt werden.
 
-2
+<sup>4</sup> Näheres wird in einem Reglement festgelegt.
 
-Der Konkordatsrat regelt die Organisation des Kompetenzbereichs Forschung/
-Entwicklung/Dienstleistungen in einer Verordnung.
-3
+###### Art. 3 Weiterbildung
 
-Umfang und Inhalt des Angebots im Kompetenzbereich Forschung/Entwicklung/Dienstleistungen zugunsten der Bildungsregion Zentralschweiz
-werden von der Bildungsdirektoren-Konferenz Zentralschweiz festgelegt. Darüber hinaus können die Teilschulen gegen entsprechende Abgeltung Angebote für einzelne Kantone oder Dritte erbringen.
+<sup>1</sup> Die Weiterbildung an der PH Luzern umfasst die EDK-anerkannten Zusatzausbildungen und die übrigen Weiterbildungen.
 
-Art. 4
-Mobilität
-Die Pädagogische Hochschule Zentralschweiz fördert den Austausch von Studierenden,
-Lehrenden und Forschenden sowie die gegenseitige Anerkennung von Studienleistungen
-und Abschlüssen aus dem In- und Ausland.
-Art. 5
-Controlling
-Die Pädagogische Hochschule Zentralschweiz stellt ein stufengerechtes Controlling sicher.
-Art. 6
+<sup>2</sup> Die PH Luzern stellt Weiter- und Zusatzausbildungsangebote für Lehrerinnen und Lehrer aller Stufen und für weitere Bildungsfachleute bereit zur Vertiefung und Erweiterung ihrer fachlichen, didaktischen und sozialen Kompetenzen. Sie bietet Weiter- und Zusatzausbildungen für Kader- und Spezialfunktionen und im Bereich der Berufseinführung an.
 
-Qualitätsmanagement
-Die Pädagogische Hochschule Zentralschweiz sorgt für die Planung, Steuerung, Evaluation und Dokumentation der Qualität bei der Erfüllung ihres Leistungsauftrags.
-1
+<sup>3</sup> Die Weiter- und Zusatzausbildungen berücksichtigen den jeweiligen Stand des Wissens und richten ihre Angebote auf die Bedürfnisse der Praxis aus.
 
-2
+<sup>4</sup> Näheres zu Weiter- und Zusatzausbildungen wird in einem Reglement festgelegt.
 
-Das Qualitätsmanagement orientiert sich an international anerkannten Massstäben.
+###### Art. 4 Forschung und Entwicklung
 
-Nr. 516
+<sup>1</sup> Die PH Luzern fördert und betreibt national und international vernetzte berufsfeldbezogene Forschung und Entwicklung.
 
-3
+<sup>2</sup> Die Forschung und Entwicklung greift wesentliche Fragestellungen unserer Gesellschaft auf und berücksichtigt die Bedürfnisse der Ausbildung und der Weiterbildung. Sie sichert den Wissenstransfer ins Berufsfeld durch innovative Entwicklungsprojekte.
 
-II. Organisation
-Art. 7
+<sup>3</sup> Die PH Luzern führt zur gezielten Wahrnehmung eines bestimmten Wissenschaftsbereichs Institute für Forschung und Entwicklung und kann sich an Instituten beteiligen.
 
-Konkordatsrat
-Der Konkordatsrat nimmt als oberste vollziehende Konkordatsbehörde und als strategisches Führungsorgan die im Konkordat über die Pädagogische Hochschule Zentralschweiz 2 festgelegten Aufgaben wahr.
-1
+<sup>4</sup> Die PH Luzern kann ausgewählte Forschungsprojekte ihrer Angehörigen finanzieren oder teilfinanzieren. Die vorhandenen finanziellen Mittel werden auf der Grundlage der Qualität der bisher erzielten sowie der zu erwartenden Ergebnisse verteilt.
 
-2
+###### Art. 5 Dienstleistungen
 
-Er regelt seinen Geschäftsablauf in einem Organisationsreglement.
+<sup>1</sup> Die PH Luzern sorgt für den Transfer von Wissen und Können und kann zu diesem Zweck Dienstleistungsangebote führen. Sie unterstützt Dozierende, Studierende, Lehrpersonen, Schulleitungen, Behörden und weitere interessierte Kreise durch Beratungs-, Informations- und Dokumentationsangebote.
 
-Art. 8
-Direktion
-Die Aufgaben der Direktion werden von der Direktorin beziehungsweise dem Direktor
-oder der Direktionskonferenz wahrgenommen.
-Art. 9
+## 1.2 Weitere Aufgaben
 
-Direktorin oder Direktor
-Der Direktorin oder dem Direktor obliegt die operative Leitung der Pädagogischen
-Hochschule Zentralschweiz sowie die Leitung der Direktion und der Zentralen Dienste.
-Er plant und fördert die Entwicklung der Gesamtinstitution und die partnerschaftliche
-Zusammenarbeit ihrer Teilschulen. Er sorgt im Rahmen seiner Zuständigkeiten für die
-Wettbewerbsfähigkeit der Gesamtinstitution und der drei Teilschulen.
-1
+###### Art. 6 Weiterentwicklung des Bildungswesens
 
-2
+<sup>1</sup> Die PH Luzern unterstützt den Kanton Luzern und weitere interessierte Kreise bei der Weiterentwicklung des Bildungswesens, in der Bearbeitung pädagogischer Fragen sowie bei der Zusammenarbeit in Bildungsfragen auf regionaler, schweizerischer und internationaler Ebene.
 
-Sie oder er hat insbesondere die folgenden Aufgaben und Kompetenzen sowie die damit verbundenen Antrags- und Weisungsrechte:
-a. die Pädagogische Hochschule Zentralschweiz im Rahmen des Rechts, ihres Leitbildes sowie der Strategie und der Leistungsaufträge des Konkordatsrats sowie der verfügbaren finanziellen Mittel zu leiten,
-b. die Pädagogische Hochschule Zentralschweiz nach aussen zu vertreten und die interne und externe Kommunikation sicherzustellen,
-c. den Entwicklungs- und Finanzplan der Pädagogischen Hochschule Zentralschweiz
-zuhanden des Konkordatsrats auszuarbeiten und nach der Genehmigung durch den
-Konkordatsrat umzusetzen,
-d. die Zusammenarbeit mit anderen Pädagogischen Hochschulen und Institutionen ausserhalb der Pädagogischen Hochschule Zentralschweiz und den Austausch von Wissen und Technologie mit der Gesellschaft, der Wirtschaft und der Kultur zu fördern,
-e. das Berichts-, das Finanz- und Rechnungswesen der Pädagogischen Hochschule
-Zentralschweiz zu führen,
-f. ein einheitliches Qualitätsmanagement sicherzustellen,
-g. die Finanzen der Direktion und der zentralen Dienste zu verwalten einschliesslich
-der Mittel des Risikofonds,
-
-2
-
-SRL Nr. 515. Auf diesen Erlass wird im Folgenden nicht mehr hingewiesen.
+###### Art. 7 Vorbereitungskurse
 
-4
-
-Nr. 516
+<sup>1</sup> Die PH Luzern bietet im Rahmen des erweiterten Aufnahmeverfahrens Kurse für die Vorbereitung der Aufnahmeprüfung in die Studiengänge Kindergarten und Unterstufe der Primarschule, Primarstufe und Sekundarstufe I an.
 
-h. im Rahmen ihres oder seines Zuständigkeitsbereichs Verträge mit anderen Pädagogischen Hochschulen und weiteren Institutionen abzuschliessen,
-i. bei der Wahl der Rektorin oder des Rektors einer Teilschule der Pädagogischen
-Hochschule Zentralschweiz beratend mitzuwirken,
-j. die Geschäfte des Konkordatsrates vorzubereiten; er kann dem Konkordatsrat zu
-Geschäften gemäss Art. 10 Abs. 3 in Ergänzung oder in Abweichung zu den Anträgen der Direktionskonferenz eigene Anträge stellen,
-k. die Beschlüsse des Konkordatsrats umzusetzen.
-3
-
-Der Direktor oder die Direktorin ist für alle Entscheide zuständig, die in die Zuständigkeit der Konkordatsorgane fallen und nicht ausdrücklich einem anderen Organ übertragen wurden.
-
-4
-
-Der Konkordatsrat kann im Rahmen seiner Budgetkompetenz eine Vizedirektorin oder
-einen Vizedirektor wählen und ihr oder ihm die Kompetenz zur selbständigen Erledigung von Aufgaben gemäss Abs. 2 übertragen.
-
-Art. 10
-
-Direktionskonferenz
-Die Direktionskonferenz setzt sich aus der Direktorin oder dem Direktor und den Rektorinnen oder Rektoren der Teilschulen zusammen und steht der Direktorin oder dem
-Direktor als Leitungs- und Koordinationsorgan zur Seite.
-1
-
-2
+# 2 Organisation und Aufgaben der Organe
 
-Die Direktionskonferenz wird von der Direktorin oder dem Direktor geleitet. Sie ist beschlussfähig bei Anwesenheit aller Mitglieder; Stellvertretung ist möglich. Die Direktorin oder der Direktor hat den Stichentscheid.
-3
-
-Die Direktionskonferenz stellt die inhaltliche Kohärenz der Pädagogischen Hochschule
-Zentralschweiz in den Tätigkeitsfeldern aller Kompetenzbereiche sicher. Sie sorgt für
-die gemeinsame Weiterentwicklung der Ausbildungsangebote und fördert die Zusammenarbeit unter den Teilschulen sowie die Koordination ihrer Tätigkeiten im Rahmen
-der Leistungsvereinbarung. Sie ist insbesondere zuständig für
-a. die Antragstellung an den Konkordatsrat betreffend Studienpläne, die Verordnungen
-über das Lehrpersonal, über die Rechte und Pflichten der Studierenden sowie die
-Verordnungen über die Studiengänge,
-b. die Antragstellung an den Konkordatsrat betreffend Konkordatspauschalen, Leistungsaufträgen sowie zur Entwicklungs- und Finanzplanung,
-c. die Verabschiedung der konsolidierten Jahresrechnung der PHZ zuhanden des Konkordatsrats,
-d. Beschlüsse zur Personalpolitik, zur Koordination der Personalgewinnung und des
-Personaleinsatzes sowie zur Weiterbildung des Hochschulpersonals,
-e. die Überwachung des Qualitätsmanagements,
-f. die Einsetzung und Mandatierung teilschulenübergreifender Arbeitsgruppen.
+###### Art. 8 Rat der PH Luzern
 
-Nr. 516
+<sup>1</sup> Der Rat der PH Luzern (PH-Rat) nimmt als strategisches Führungsorgan insbesondere folgende Aufgaben wahr. Er
 
-5
+- a. beschliesst das Leitbild und die Strategie der PH Luzern,
+- b. beantragt dem Bildungs- und Kulturdepartement den Abschluss der mehrjährigen Leistungsvereinbarung,
+- c. beantragt dem Bildungs- und Kulturdepartement die Erteilung des jährlichen Leistungsauftrags mit Finanzierungsbeschluss,
+- d. erlässt Rahmen- und Budgetvorgaben zuhanden des Rektors oder der Rektorin,
+- e. beschliesst das jährliche Hochschulbudget,
+- f. legt anhand der Kapazitäten fest, wie viele Ausbildungsplätze pro Studiengang zur Verfügung stehen,
+- g. erlässt einheitliche Rahmenvorgaben zur Organisation,
+- h. regelt die Voraussetzungen für die Verleihung von Titeln einer Professorin oder eines Professors an Dozierende und verleiht diese Titel auf Antrag der Hochschulleitung durch Beschluss,
+- i. schliesst im Rahmen seiner Entscheidungs- und Finanzkompetenz Vereinbarungen mit Dritten ab,
+- j. wählt die Rektorin oder den Rektor und genehmigt auf deren Antrag die Wahl der Mitglieder der Hochschulleitung.
 
-Art. 11
+<sup>2</sup> Der PH-Rat regelt seine Organisation und Geschäftstätigkeit.
 
-Zentrale Dienste
-Die Zentralen Dienste erbringen Leistungen, die im Interesse der Pädagogischen Hochschule Zentralschweiz zentral zu erstellen sind. Die den Zentralen Diensten zugeordneten Mitarbeiterinnen und Mitarbeiter unterstehen der Direktorin oder dem Direktor.
-1
+###### Art. 9 Rektorin oder Rektor
 
-2
+<sup>1</sup> Die Rektorin oder der Rektor hat die operative Leitung der PH Luzern und vertritt sie gegen innen und aussen.
 
-Die von den Zentralen Diensten zu erbringenden Leistungen umfassen:
-a. Sachbearbeitung und wissenschaftliche Unterstützung für die Direktion,
-b. Dienstleistungen im Bereich Finanzen und Controlling,
-c. Sicherstellung der Informatik-Vernetzung der Direktion und der Teilschulen,
-d. weitere von der Direktorin bzw. dem Direktor zugewiesene Aufgaben.
+<sup>2</sup> Sie oder er nimmt alle Funktionen und Aufgaben wahr, welche die PH Luzern als Ganzes betreffen und die keinem anderen Organ übertragen sind. Sie oder er hat insbesondere
 
-3
+- a. die PH Luzern im Rahmen des Rechts, der Strategie des PH-Rates, des Leistungsauftrages des Kantons, ihres Leitbilds sowie der verfügbaren finanziellen Mittel zu leiten,
+- b. die Entwicklung der PH Luzern zu planen und zu fördern,
+- c. dem PH-Rat die mehrjährige Leistungsvereinbarung und den jährlichen Leistungsauftrag zuhanden des Bildungs- und Kulturdepartementes zu unterbreiten,
+- d. das jährliche Hochschulbudget zuhanden des PH-Rates zu erstellen,
+- e. die Beschlüsse des PH-Rates umzusetzen,
+- f. die Geschäftsstelle des PH-Rates zu führen,
+- g. auf Antrag der Hochschulleitung Angehörige der PH Luzern in wissenschafts- und hochschulpolitische Gremien und Kommissionen zu wählen,
+- h. die Reglemente der PH Luzern und die dazugehörenden Ausführungsbestimmungen zu erlassen. Die Rektorin oder der Rektor kann die Zuständigkeit für den Erlass auf ein anderes Organ übertragen.
 
-Die Direktionen der Pädagogischen Hochschule Zentralschweiz und der Fachhochschule Zentralschweiz arbeiten im Bereich der Zentralen Dienste zusammen.
-4
+<sup>3</sup> Die Rektorin oder der Rektor verfügt über unbeschränkte Ausgabenkompetenzen im operativen Bereich, soweit er diese Kompetenzen nicht auf ein anderes Organ übertragen hat.
 
-Von den Zentralen Diensten erbrachte Dienstleistungen zugunsten des Betriebs der
-Teilschulen werden den Teilschulen anteilsmässig in Rechnung gestellt.
+<sup>4</sup> Die Rektorin oder der Rektor kann in Absprache mit der Hochschulleitung zur Wahrnehmung bestimmter Aufgaben und zur Bearbeitung besonderer Fragen Kommissionen einsetzen. Sie oder er kann für einzelne Aufgaben ständige Kommissionen schaffen. Die Kommissionen sind für ihre Tätigkeit der Rektorin oder dem Rektor verantwortlich.
 
-Art. 12
+###### Art. 10 Hochschulleitung
 
-Rektorate
-Für die Organisation der Rektorate der einzelnen Teilschulen der Pädagogischen Hochschule Zentralschweiz ist deren Trägerschaft zuständig.
-1
+<sup>1</sup> Die Hochschulleitung setzt sich aus der Rektorin oder dem Rektor, der stellvertretenden Rektorin oder dem stellvertretenden Rektor, den Leitenden der Leistungsbereiche und dem Leiter oder der Leiterin Verwaltung zusammen.
 
-2
-Die Rektorate sind für die operative Leitung ihrer Teilschule verantwortlich. Sie haben
-insbesondere
-a. die Organisation von Lehre, Forschung und Entwicklung sowie Dienstleistungen im
-Rahmen des Leistungsauftrages und des Rechts zu erfüllen,
-b. die Entwicklung der Teilschule im Rahmen der Gesamtschule zu planen und zu fördern,
-c. die Beschlüsse und Weisungen der Direktion umzusetzen,
-d. das Personal ihrer Teilschule im Rahmen ihrer Rechtsgrundlagen anzustellen, zu
-führen und zu fördern,
-e. sicherzustellen, dass sich das Hochschulpersonal weiterbildet,
-f. das Qualitätsmanagement ihrer Teilschule zu führen,
-g. die interne und externe Kommunikation im Rahmen der Gesamtkonzeption der
-Kommunikation sicherzustellen,
-h. die Zusammenarbeit mit anderen Teilschulen und Hochschulen im Rahmen des
-Leistungsauftrags zu fördern,
-i. den Kontakt und den Erfahrungsaustausch mit den Abnehmerkreisen ihrer Teilschule zu fördern.
+<sup>2</sup> Die Bereichsleiterinnen oder Bereichsleiter der Leistungsbereiche Ausbildung, Weiterbildung, Forschung und Entwicklung sowie Dienstleistungen sind Prorektorinnen oder Prorektoren der PH Luzern. Die Bereichsleiterin oder der Bereichsleiter der Verwaltung ist Verwaltungsdirektorin oder Verwaltungsdirektor der PH Luzern.
 
-6
+<sup>3</sup> Die Hochschulleitung unterstützt die Rektorin oder den Rektor bei der Führung der PH Luzern. Sie erfüllt insbesondere folgende Aufgaben. Sie
 
-Nr. 516
+- a. bereitet in ihrem Aufgabenbereich die Geschäfte des PH-Rates vor,
+- b. unterstützt die Rektorin oder den Rektor bei der Erarbeitung des Leitbilds, der Strategie und des Entwicklungs- und Finanzplans zuhanden des PH-Rates,
+- c. berät die Rektorin oder den Rektor bei der Erstellung des Budgetentwurfes.
 
-Art. 13 Koordinationskonferenzen
-Für die Kompetenzbereiche Ausbildung, Weiterbildung/Zusatzausbildungen sowie Forschung/Entwicklung/Dienstleistungen wird je eine Koordinationskonferenz eingesetzt.
-Diese Konferenzen setzen sich zusammen aus den für den entsprechenden Aufgabenbereich Verantwortlichen der drei Teilschulen sowie einer Mitarbeiterin oder einem Mitarbeiter der Direktion. Die Direktionskonferenz bestimmt die Vorsitzenden der Koordinationskonferenzen und legt ihren Aufgabenbereich fest.
-Art. 14
+<sup>4</sup> Die Rektorin oder der Rektor steht der Hochschulleitung vor.
 
-Beirat
-Der Pädagogischen Hochschule Zentralschweiz steht ein vom Konkordatsrat eingesetzter Beirat zur Seite, welcher die Schule in der Wahrnehmung ihrer Aufgaben, namentlich in Bezug auf das Leistungsangebot der Hochschule und dessen bedarfsgerechte
-Weiterentwicklung, fachkompetent begleiten und unterstützen.
-1
+<sup>5</sup> Die Rektorin oder der Rektor kann der stellvertretenden Rektorin oder dem stellvertretenden Rektor Aufgaben zur selbständigen Erledigung übertragen.
 
-2
-Er ist zu konsultieren zu allen grundlegenden Fragen der strategischen und inhaltlichen
-Ausrichtung der Pädagogischen Hochschule Zentralschweiz.
+<sup>6</sup> Die Hochschulleitung regelt ihre Organisation und Geschäftstätigkeit.
 
-III. Angehörige der Pädagogischen Hochschule
-Zentralschweiz
-1. Personal
-Art. 15
+###### Art. 11 Bereichsleiterin oder Bereichsleiter
 
-Grundsatz
-Das Personal der Pädagogischen Hochschule Zentralschweiz setzt sich aus den Mitgliedern der Direktion, dem Lehrpersonal, den wissenschaftlichen Mitarbeiterinnen und
-Mitarbeitern und den Assistierenden sowie dem technischen und administrativen Personal zusammen.
-1
+<sup>1</sup> Die PH Luzern gliedert sich in die Leistungsbereiche Ausbildung, Weiterbildung, Forschung und Entwicklung, Dienstleistungen sowie Verwaltung.
 
-2
+<sup>2</sup> Die Bereichsleiterin oder der Bereichsleiter führt die Geschäfte ihres oder seines Bereichs und nimmt alle Aufgaben des Bereichs wahr, die keinem anderen Organ übertragen sind. Sie oder er hat insbesondere
 
-Die Mitarbeiter- und Leistungsplanung und deren Veränderungen sind integrierter Bestandteil der jährlichen Personalkostenbudgetierung.
+- a. das Personal in ihrem oder seinem Bereich anzustellen, zu führen und zu fördern,
+- b. ihren oder seinen Bereich nach innen und in Absprache mit der Rektorin oder dem Rektor nach aussen zu vertreten,
+- c. das Budget ihres oder seines Bereichs zuhanden der Rektorin oder des Rektors zu erstellen,
+- d. die Organisation und Geschäftstätigkeit in ihrem oder seinem Bereich zu regeln,
+- e. die Geschäfte ihres oder seines Bereichs weiterzuentwickeln,
+- f. zur Entwicklung der PH Luzern in ihrer Gesamtheit beizutragen.
 
-3
-Die Mitarbeiterinnen und Mitarbeiter einer Teilschule können im Einvernehmen mit
-ihrer Rektorin oder ihrem Rektor zur Erfüllung teilschulübergreifender Aufgaben oder
-zum Unterricht an einer anderen Teilschule verpflichtet werden.
+<sup>3</sup> Die Bereichsleiterin oder der Bereichsleiter kann für bestimmte Aufgaben Delegierte bezeichnen.
 
-Art. 16
+<sup>4</sup> Die Rektorin oder der Rektor kann der Bereichsleiterin oder dem Bereichsleiter weitere Aufgaben zur selbständigen Erledigung übertragen.
 
-Lehr- und Forschungsfreiheit
-Die Dozierenden und das wissenschaftliche Personal verfügen im Rahmen des Leitbilds,
-der Studienpläne und des Leistungsauftrags über die Freiheit in Lehre, Forschung und
-Entwicklung.
+###### Art. 12 Verwaltungsdirektorin oder Verwaltungsdirektor
 
-Nr. 516
+<sup>1</sup> Die Verwaltungsdirektorin oder der Verwaltungsdirektor stellt den administrativen und technischen Betrieb der PH Luzern sicher. Sie oder er unterstützt die PH Luzern in der Wahrnehmung ihrer Aufgaben, indem sie oder er zentrale Dienstleistungen in den Bereichen Personal, Finanzen und Controlling, Informatik (ICT), Infrastruktur, Gebäudemanagement sowie Recht erbringt.
 
-7
+# 3 Angehörige der PH Luzern
 
-Art. 17
+## 3.1 Hochschulpersonal
 
-Professorentitel
-Der Konkordatsrat kann Dozierenden und wissenschaftlichen Mitarbeiterinnen und
-Mitarbeitern auf Antrag der Direktionskonferenz den Titel einer Professorin oder eines
-Professors verleihen.
-1
+###### Art. 13 Grundsatz
 
-2
+<sup>1</sup> Das Personal der PH Luzern setzt sich aus den Mitgliedern der Hochschulleitung, den Dozentinnen und Dozenten, den Lehrpersonen im Hochschuldienst, den Instrumentallehrpersonen, den wissenschaftlichen Mitarbeiterinnen und Mitarbeitern, den wissenschaftlichen Assistentinnen und Assistenten sowie dem technischen und administrativen Personal zusammen.
 
-Er regelt die Voraussetzungen für die Erlangung, den Entzug und das Erlöschen des Titels sowie das Verfahren für dessen Verleihung in einem Reglement.
+###### Art. 14 Dozentinnen oder Dozenten
 
-2. Studierende
-Art. 18
+<sup>1</sup> Dozentinnen oder Dozenten sind angestellt für verschiedene Tätigkeiten der Leistungsbereiche der PH Luzern, insbesondere für Lehrtätigkeiten und wissenschaftlich qualifizierte Arbeiten. Sie sind verantwortlich für die Erfüllung der ihnen gemäss individueller Wahlurkunde übertragenen Aufgaben.
 
-Immatrikulation
-Studierende werden vom Rektorat einer Teilschule immatrikuliert, wenn sie die in der
-entsprechenden Verordnung festgelegten Voraussetzungen erfüllen.
+<sup>2</sup> Die PH Luzern kann Gastdozentinnen oder Gastdozenten sowie Gastprofessorinnen oder Gastprofessoren berufen.
 
-1
+###### Art. 15 Lehrpersonen im Hochschuldienst
 
-2
-Die Immatrikulation an einer Teilschule gilt gleichzeitig als Immatrikulation an der
-Pädagogischen Hochschule Zentralschweiz.
+<sup>1</sup> Lehrpersonen im Hochschuldienst wirken im Rahmen ihres Lehrauftrages und im Einvernehmen mit der zuständigen Bereichsleiterin oder dem zuständigen Bereichsleiter bei der Erfüllung des Leistungsauftrages der PH Luzern mit. Sie beteiligen sich an der Durchführung von Lehrveranstaltungen und können Kurse und Beratungstätigkeiten in verschiedenen Leistungsbereichen übernehmen.
 
-Art. 19
+###### Art. 16 Instrumentallehrpersonen
 
-Exmatrikulation
+<sup>1</sup> Instrumentallehrpersonen erteilen Instrumentalunterricht und unterrichten Sologesang in der Ausbildung und in der Weiterbildung.
 
-1
+<sup>2</sup> Sie können nach Massgabe ihrer Qualifikation Lehraufträge wahrnehmen.
 
-Studierende, welche eine Teilschule verlassen, haben sich durch das entsprechende
-Rektorat exmatrikulieren zu lassen.
-2
-Studierende können durch eine Teilschule exmatrikuliert werden, wenn sie die Bedingungen der Studien- und Prüfungsordnung nicht erfüllen oder schwerwiegend gegen die
-Ordnung der entsprechenden Hochschule verstossen haben.
+###### Art. 17 Wissenschaftliche Mitarbeiterinnen und Mitarbeiter
 
-Art. 20
+<sup>1</sup> Wissenschaftliche Mitarbeiterinnen und Mitarbeiter erfüllen in den verschiedenen Leistungsbereichen Aufgaben, welche eine wissenschaftliche Qualifikation erfordern.
 
-Information und Mitwirkung
-Die Studierenden sind durch ihre Hochschule über Fragen der Aus- und Weiterbildung
-zu informieren.
-1
+<sup>2</sup> Sie können nach Massgabe ihrer Qualifikation Lehraufträge in eigener Verantwortung wahrnehmen und Führungs- und Projektleitungsaufgaben übernehmen.
 
-2
+###### Art. 18 Wissenschaftliche Assistentinnen und Assistenten
 
-Sie können zur Mitwirkung in den inhaltlichen und lernorganisatorischen Angelegenheiten der Hochschule, der sie angehören, und bei der Weiterentwicklung der Pädagogischen Hochschule beigezogen werden.
+<sup>1</sup> Wissenschaftliche Assistentinnen und Assistenten wirken in den verschiedenen Leistungsbereichen bei Aufgaben und Projekten mit, welche eine wissenschaftliche Qualifikation erfordern. Das Anstellungsverhältnis ist befristet.
 
-Art. 21
+###### Art. 19 Administrative und technische Mitarbeiterinnen und Mitarbeiter
 
-Studiengebühren
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter im administrativen und technischen Bereich unterstützen die Organe und die Angehörigen der PH Luzern bei der Erfüllung ihrer Aufgaben.
 
-Die Studiengebühren werden vom Konkordatsrat der Pädagogischen Hochschule Zentralschweiz festgelegt.
+## 3.2 Studierende
 
-8
+###### Art. 20 Begriff
 
-Nr. 516
+<sup>1</sup> Soweit die Studienreglemente nichts anderes vorsehen, gelten als Studierende der PH Luzern
 
-3. Gemeinsame Bestimmungen
-Art. 22
+- a. Studierende der Grundausbildung,
+- b. Studierende im Rahmen von Weiterbildungen,
+- c. Mobilitätsstudierende.
 
-Gleichstellung der Geschlechter
-Die Pädagogische Hochschule Zentralschweiz und ihre Teilschulen fördern die Gleichstellung der Geschlechter.
-1
+<sup>2</sup> Mobilitätsstudierende sind Personen, die an einer anderen in- oder ausländischen Hochschule immatrikuliert und im Rahmen eines gesamtschweizerischen oder international anerkannten Austauschprogramms oder einer Partnerschaftsvereinbarung für eine bestimmte Zeitdauer an der PH Luzern eingeschrieben sind. Sie haben die gleichen Rechte und Pflichten wie die übrigen Studierenden, bleiben aber an ihrer Hochschule immatrikuliert und bezahlen dort ihre Studiengebühren.
 
-2
+###### Art. 21 Aufnahme und Immatrikulation
 
-Sie streben eine ausgewogene Vertretung beider Geschlechter in allen Funktionen und
-in allen Gremien an.
+<sup>1</sup> Studierende werden an die PH Luzern aufgenommen, wenn sie die in den entsprechenden Reglementen festgelegten Voraussetzungen erfüllen.
 
-Art. 23
+<sup>2</sup> Aufgenommene Studierende werden durch die Rektorin oder den Rektor immatrikuliert.
 
-Information und Mitwirkung
-Die Angehörigen der Pädagogischen Hochschule Zentralschweiz sind in ihrem Aufgabenbereich über die Belange der Pädagogischen Hochschule sach- und zeitgerecht zu informieren.
+###### Art. 22 Ausschluss und Exmatrikulation
 
-1
+<sup>1</sup> Studierende werden vom Studium an der PH Luzern ausgeschlossen, wenn sie die Bedingungen für ein Weiterstudium nicht erfüllen.
 
-2
-Sie wirken in den Organen und den Gremien der Hochschule, denen sie angehören
-oder in die sie gewählt wurden, mit. Sie können die Schule in ihrem Aufgabenbereich in
-nationalen oder internationalen Gremien vertreten.
-3
-Beim Erlass und beim Vollzug von Regelungen ist dem Recht auf Information und
-Mitwirkung Rechnung zu tragen.
+<sup>2</sup> Sie können aus der PH Luzern ausgeschlossen werden, wenn sie in schwerwiegender Weise gegen die Ordnung der PH Luzern verstossen.
 
-IV. Finanzierung, Entwicklungs- und Finanzplanung
-Art. 24
+<sup>3</sup> Ausgeschlossene Studierende werden durch die Rektorin oder den Rektor exmatrikuliert.
 
-Grundsatz
-Die Entwicklungs- und Finanzplanung der Pädagogischen Hochschule Zentralschweiz
-ist eine gemeinsame Aufgabe des Konkordatsrates, der Direktion und der Teilschulen
-der Pädagogischen Hochschule.
+## 3.3 Gemeinsame Bestimmungen
 
-1
+###### Art. 23 Förderung der Chancengleichheit
 
-2
+<sup>1</sup> Die PH Luzern setzt sich für die Vermeidung jeglicher Art von Diskriminierung ein und schafft Rahmenbedingungen, die dem Respekt für die Verschiedenheit der Studierenden und Mitarbeitenden förderlich sind.
 
-Sie basiert auf dem Leitbild und der Strategie der Pädagogischen Hochschule Zentralschweiz sowie auf den Zielvorgaben des Konkordatsrates und folgt dem Grundsatz der
-rollenden Planung.
+<sup>2</sup> Sie fördert die Chancengleichheit der Geschlechter durch geeignete Massnahmen. Sie strebt insbesondere eine ausgewogene Vertretung beider Geschlechter auf allen Hierarchiestufen, in allen Funktionen und in allen Gremien an.
 
-3
-Die Angebote der Pädagogischen Hochschule Zentralschweiz haben dem Prinzip der
-Wirtschaftlichkeit und der Sparsamkeit zu genügen. Sie sind effizient und wirkungsorientiert zu erstellen.
+<sup>3</sup> Sie unterstützt die Vereinbarkeit von Studium, Beruf und Familie.
 
-Art. 25
+<sup>4</sup> Die Rektorin oder der Rektor ernennt eine Beauftragte oder einen Beauftragen für Chancengleichheit. Sie oder er berät und unterstützt die Angehörigen und die Organe der PH Luzern in Fragen der Chancengleichheit.
 
-Leistungsaufträge
-Gestützt auf den mehrjährigen Entwicklungs- und Finanzplan erteilt der Konkordatsrat
-für die Direktion und die Teilschulen Leistungsaufträge.
-1
+<sup>5</sup> Die Hochschulleitung legt Grundsätze für die Chancengleichheit fest.
 
-Nr. 516
+###### Art. 24 Information und Mitwirkung
 
-9
+<sup>1</sup> Die Angehörigen der PH Luzern sind in ihrem Aufgabenbereich über die Belange der PH Luzern sach- und zeitgerecht zu informieren.
 
-2
-Die Leistungsaufträge enthalten überprüfbare qualitative und quantitative Ziele und
-Massnahmen.
-3
+<sup>2</sup> Sie wirken in den Organen und den Gremien der PH Luzern mit, denen sie angehören oder in die sie gewählt wurden.
 
-Die Leistungsaufträge für die Teilschulen werden den Standortkantonen erteilt.
+<sup>3</sup> Beim Erlass und beim Vollzug von Regelungen ist dem Recht auf Information und Mitwirkung Rechnung zu tragen.
 
-Art. 26
+###### Art. 25 Soziale, kulturelle und sportliche Einrichtungen
 
-Kostenabgeltungs-Pauschale
-Die im PHZ-Konkordat geregelte Kostenabgeltungs-Pauschale dient als Finanzierungsinstrument. Sie wird periodisch und im Voraus festgelegt als Studiengangspauschale pro
-Studierende oder Studierenden.
+<sup>1</sup> Die PH Luzern führt für ihre Angehörigen kulturelle, sportliche sowie soziale Einrichtungen, namentlich eine psychologische Beratungsstelle, oder kann entsprechende Leistungen bei Dritten beziehen.
 
-1
+###### Art. 26 Benutzung von Einrichtungen
 
-2
+<sup>1</sup> Die Hochschulangehörigen haben nach Massgabe der jeweiligen Benutzungsordnungen Anspruch auf die Benutzung der Einrichtungen der PH Luzern.
 
-Die Kostenabgeltungs-Pauschale wird ausnahmsweise angepasst, wenn übergeordnetes
-Recht geändert wird und diese Änderungen für die Berechnung der KostenabgeltungsPauschale von wesentlicher Bedeutung sind.
-3
+<sup>2</sup> Die PH Luzern kann von den Studierenden für die Einrichtungen eine Abgabe erheben. Dazu regelt sie das Nähere durch Reglement oder Beschluss.
 
-Die Anpassung der Kostenabgeltungs-Pauschale obliegt dem Konkordatsrat.
+###### Art. 27 Studienberatung
 
-Art. 27
+<sup>1</sup> Die PH Luzern kann für die Studierenden eine Studienberatung führen.
 
-Finanzierung von betrieblichen Investitionen
-Zur Finanzierung der betrieblichen Investitionen wird in die Kostenabgeltungspauschale ein Betrag einbezogen, welcher die aufgrund der Investitionsplanung nötigen Abschreibungen und Zinskosten deckt. Die Verwendung dieser Mittel für den vorgesehenen Zweck ist in der Rechnung auszuweisen. Allfällige Überschüsse sind in
-zweckgebundene Rückstellungen einzulegen, die ausschliesslich zur Finanzierung von
-betrieblichen Investitionen verwendet werden dürfen.
-1
+# 4 Schlussbestimmung
 
-2
+###### Art. 28 Inkrafttreten
 
-Die Investitionsplanung ist Bestandteil der jährlichen Budgetierung jeder Teilschule.
+<sup>1</sup> Das Statut tritt rückwirkend auf den 1. August 2013 in Kraft. Es ist zu veröffentlichen.
 
-Art. 28
+G 2013 443
 
-Raumkosten
-Befindet sich eine Teilschule in einem Gebäude, das einem Konkordatskanton oder einer privaten Trägerschaft gehört, ist ein Mietpreis festzulegen, der dem Realwert entspricht. Dabei sind die durch den Bund und die übrigen Konkordatskantone, bei den privaten Trägerschaften alle Konkordatskantone, an den Bau des Gebäudes geleisteten
-Beiträge abzuziehen.
-1
+# Änderungstabelle - nach Paragraf
 
-2
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 20.09.2013 | 01.08.2013 | Erstfassung | G 2013 443 |
 
-Anzurechnen sind in beiden Fällen die kalkulatorischen Abschreibungen, die Zinskosten für die bauliche Erneuerung und übrige Kosten, für die der Eigentümer üblicherweise aufkommen muss. Der kleine bauliche Unterhalt der Liegenschaft ist Teil der Betriebskosten jeder Teilschule.
-3
-Wertvermehrende Investitionen, insbesondere Erweiterungsinvestitionen, sind vom Eigentümer nach Massgabe seines Rechts zu finanzieren und bei der Festlegung des Mietpreises zu berücksichtigen.
-4
+# Änderungstabelle - nach Beschlussdatum
 
-Ist eine Teilschule in einem Gebäude eingemietet, das Dritten gehört, wird der zu entrichtende effektive Mietpreis berücksichtigt, sofern er marktüblich ist.
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 20.09.2013 | 01.08.2013 | Erlass | Erstfassung | G 2013 443 |
 
-10
-
-Nr. 516
-
-Art. 29
-
-Finanzierung von Forschung und Entwicklung
-Die Grundfinanzierung von Forschung und Entwicklung ist Teil der Kostenabgeltungspauschale. Sie dient der Finanzierung einer Tätigkeit im Bereich Forschung und
-Entwicklung, welche von der Pädagogischen Hochschule im Rahmen eines Konzepts
-selber geplant und verantwortet wird. Die Höhe der Grundfinanzierung wird vom Konkordatsrat im Rahmen der Leistungsvereinbarung festgelegt.
-
-1
-
-2
-
-Im Übrigen sind die Kosten für die Tätigkeit im Bereich Forschung und Entwicklung
-von den Auftraggebern nach den Bestimmungen von Art. 20 Abs. 2 und 3 des PHZKonkordats zu tragen.
-
-Art. 30
-
-Risikozuschlag
-Die Direktorin oder der Direktor legt den in der Kostenabgeltungs-Pauschale enthaltenen Risikozuschlag in einen zweckgebundenen Risikofond ein.
-1
-
-2
-
-Die entsprechenden Mittel sind zweckgebunden für den Ausgleich des Risikos
-schwankender Studierenderzahlen oder ausnahmsweise anderer durch die Teilschulen
-nicht beeinflussbarer Einnahmen- oder Ausgabenentwicklungen zu verwenden, sofern
-keine Rückstellungen gemäss Art. 31 zur Verfügung stehen.
-3
-Die Höhe des Risikozuschlags legt der Konkordatsrat im Rahmen der Leistungsvereinbarung fest.
-4
-
-Die Direktorin oder der Direktor verfügt über die Mittel für den Risikoausgleich im
-Rahmen der vom Konkordatsrat genehmigten Richtlinien.
-
-Art. 31
-
-Überschuss
-Ein allfällig von einer Teilschule in der Jahresrechnung ausgewiesener Überschuss
-wird nach den folgenden Grundsätzen verwendet:
-a. Bis zur Höhe einer vom Standortkanton geleisteten Ergänzungspauschale gemäss
-Art. 21 Abs. 2 des PHZ-Konkordats regelt der Standortkanton die Verwendung eines allfälligen Überschusses in der Jahresrechnung. Massgebend für die Abgrenzung
-zu Überschüssen gemäss lit. b ist der Durchschnitt der letzten drei Jahresabschlüsse.
-b. Weist eine Teilschule in der Jahresrechnung einen Überschuss aus, ohne eine Ergänzungspauschale zu beziehen, oder einen Überschuss, der die Ergänzungspauschale
-übersteigt, so ist dieser zur Verwendung im Rahmen des Leistungsauftrags durch die
-Teilschule in zweckgebundene Rückstellungen einzulegen.
-c. Übersteigt der Bestand der Rückstellungen 30 Prozent der jährlichen Betriebskosten,
-sind darüber hinausgehende Überschüsse der Direktion zurückzuerstatten und von
-dieser für die Reduktion der Kostenabgeltungs-Pauschale einzusetzen.
-1
-
-2
-
-Weist eine Teilschule in der Jahresrechnung einen Überschuss aus, weil nicht alle im
-Leistungsauftrag festgelegten Ziele erreicht wurden, ist der aus diesem Grund erzielte
-
-Nr. 516
-
-11
-
-Überschuss der Direktorin oder dem Direktor zu Handen einer separaten Rückstellung
-zurückzuerstatten.
-
-Art. 32 Verlust
-Weist eine Teilschule in der Jahresrechnung einen Fehlbetrag auf, der nicht aus den
-Rückstellungen gemäss Art. 31 oder dem Risikofonds gedeckt werden kann, so ist dieser
-auf die nächste Periode vorzutragen. Der Konkordatsrat regelt über die Direktorin oder
-den Direktor die Abtragung des Fehlbetrags einer Teilschule.
-Art. 33
-
-Drittmittel und Dienstleistungen
-Die finanzielle Unterstützung der Pädagogischen Hochschule Zentralschweiz durch
-Dritte sowie die Erbringung von Dienstleistungen zugunsten Dritter dürfen die Freiheit
-von Lehre und Forschung nicht beeinträchtigen.
-
-Art. 34
-
-Berichterstattung
-Die Direktorin oder der Direktor und die Teilschulen erstatten dem Konkordatsrat über
-die Erreichung der Ziele und die dafür verwendeten Mittel jährlich einen Tätigkeitsbericht und nach Ablauf der Leistungsauftragsperiode einen Leistungsbericht.
-1
-
-2
-
-Der Leistungsbericht gibt Auskunft über die Erfüllung der Leistungsvereinbarung und
-die hierfür getroffenen Massnahmen.
-
-Art. 35
-
-Modalitäten der Rechnungsstellung
-Den Konkordatskantonen werden nach Massgabe der Kostenabgeltungs-Pauschale pro
-Studiengang und Anzahl der Studierenden mit Wohnsitz im jeweiligen Kanton jährlich
-drei Teilrechnungen gestellt. Das Rechnungsjahr ist das Kalenderjahr.
-1
-
-2
-
-Die Termine für die Ermittlung der Studierendenzahlen, auf die sich die Teilrechnungen abstützen, richten sich nach den Bestimmungen der Interkantonalen Fachhochschulvereinbarung (FHV) 3.
-3
-Die Zahlungsfristen betragen für die ersten zwei Teilrechnungen 60 Tage, für die
-Schlussabrechnung 30 Tage ab Rechnungsstellung.
-4
-
-Der Wohnsitz wird nach den Bestimmungen der Interkantonalen Fachhochschulvereinbarung (FHV) festgelegt.
-
-3
-
-SRL Nr. 535
-
-12
-
-V. Schlussbestimmungen
-Art. 36 Inkrafttreten
-Das Statut tritt am 1. Oktober 2002 in Kraft. Es ist zu veröffentlichen.
-
-Luzern, 13. September 2002
-Im Namen des Konkordatsrates
-Der Präsident: Ulrich Fässler
-Der Sekretär: Christoph Mylaeus-Renggli
-
-Nr. 516
+[^1]: SRL Nr. 515
