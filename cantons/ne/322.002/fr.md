@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.002"
 title: "Arrêté concernant l'effacement de profils d'ADN"
 lang: "fr"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/62321/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62323/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11778"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ décembre
 
 Arrêté
 concernant l'effacement de profils d'ADN
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 297a du code de procédure pénale neuchâtelois, du 19 avril 19451) ;
@@ -65,17 +69,25 @@ conformément à l'ordonnance ADNS, du 31 mai 20002).
 
 Entrée en vigueur
 
-Art. 7 1Le Département de la justice, de la sécurité et des finances est chargé
-de l'application du présent arrêté qui entre en vigueur le 1er janvier 2006.
+Art. 73) 1Le Département de la justice, de la sécurité et de la culture est
+chargé de l'application du présent arrêté qui entre en vigueur le 1er janvier
+2006.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 2005 No 100
+o
+
+FO 2005 N 100
 1)
 RSN 322.0
 2)
 RO 2000 1715
+3)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
