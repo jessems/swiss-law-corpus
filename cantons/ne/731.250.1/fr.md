@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.250.1"
 title: "Règlement d'utilisation du fonds cantonal des eaux"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/60355/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226171/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11420"
 format: "pdf"
 ---
@@ -18,16 +18,12 @@ Règlement
 d'utilisation du fonds cantonal des eaux (RUFCE)1)
 
 Etat au
-er
-1 mars 2010
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-2)
-
-vu la loi sur le fonds cantonal des eaux, du 23 juin 1999 ;
+vu la loi sur le fonds cantonal des eaux, du 23 juin 19992);
 vu la loi sur les eaux, du 24 mars 19533)
-4)
-vu la loi sur la protection des eaux, du 15 octobre 1984 ;
+vu la loi sur la protection des eaux, du 15 octobre 19844);
 vu la loi sur les subventions, du 1er février 19995);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
@@ -50,9 +46,9 @@ protection des eaux, concernant en particulier l'alimentation en eau potable,
 ainsi que l'évacuation et l'épuration des eaux.
 Département
 
-Art. 2 1Le Département de la gestion du territoire (ci-après: le département)
-est chargé de l'exécution de la loi sur le fonds cantonal des eaux, du 23 juin
-19997) (ci-après: la loi) et du présent règlement.
+Art. 27) 1Le Département du développement territorial et de l'environnement
+(ci-après: le département) est chargé de l'exécution de la loi sur le fonds
+cantonal des eaux, du 23 juin 19998) (ci-après: la loi) et du présent règlement.
 2
 
 Le département est l'autorité compétente, au sens de la loi sur les
@@ -61,38 +57,33 @@ subventions, du 1er février 1999.
 
 Il peut notamment établir des directives.
 
+1)
+
+Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
+FO 1999 No 93
+2) RSN 731.250
+3) RSN 731.101
+4) RSN 805.10
+5) RSN 601.8
+6) Teneur selon A du 6 septembre 2000 (FO 2000 N° 69), A du 13 mai 2009 (FO 2009 N° 19)
+et A du 22 février 2010 (FO 2010 N° 8)
+7) Teneur selon A du 6 septembre 2000 (FO 2000 N° 69), A du 13 mai 2009 (FO 2009 N° 19)
+et A du 22 février 2010 (FO 2010 N° 8). La désignation du département a été adaptée en
+application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de
+la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 er août 2013.
+8) RSN 731.250
+
+1
+
+731.250.1
 Service
 
-Art. 38)
+Art. 39)
 
 1
 
 Le service est l'organe d'exécution du département.
 
-1)
-
-Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
-o
-FO 1999 N 93
-2)
-RSN 731.250
-3)
-RSN 731.101
-4)
-RSN 805.10
-5)
-RSN 601.8
-6)
-Teneur selon A du 6 septembre 2000 (FO 2000 N° 69), A du 13 mai 2009 (FO 2009 N° 19)
-et A du 22 février 2010 (FO 2010 N° 8)
-7)
-RSN 731.250
-8)
-Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
-
-1
-
-731.250.1
 2
 
 Le financement des études et des frais de fonctionnement du service dans les
@@ -106,7 +97,7 @@ Le montant de cette prise en charge est fixé par le Conseil d'Etat, sur la
 proposition du département.
 Bénéficiaires
 
-Art. 49) 1Ne peuvent bénéficier de subventions du fonds que l'Etat, les
+Art. 410) 1Ne peuvent bénéficier de subventions du fonds que l'Etat, les
 communes, les syndicats intercommunaux et les institutions reconnues d'utilité
 publique à qui incombe la réalisation des buts mentionnés à l'article premier.
 2
@@ -124,9 +115,7 @@ Tous les rapports d'étude et de travaux géologiques et hydrologiques doivent
 l'institut de géologie de l'Université.
 Projets
 
-1
-
-Art. 6 Seul le projet économiquement le plus avantageux peut être l'objet
+Art. 6 1Seul le projet économiquement le plus avantageux peut être l'objet
 d'une subvention; il sert de référence pour le calcul de celle-ci, même si un
 projet plus coûteux est choisi.
 2
@@ -166,11 +155,12 @@ a) Recherches
 
 Art. 10 Les recherches d'eau doivent être faites sous la direction d'un
 spécialiste, dont la compétence aura été reconnue par le service.
-
 9)
+10)
 
 2
 
+Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
 Teneur selon A du 13 mai 2009 (FO 2009 N° 19)
 
 731.250.1
@@ -186,7 +176,7 @@ restriction du droit de propriété.
 c) Travaux de
 captage
 
-Art. 1210) 1Les travaux relatifs au captage de nouvelles eaux ne sont
+Art. 1211) 1Les travaux relatifs au captage de nouvelles eaux ne sont
 subventionnés que si les captages existants sont exploités de façon optimale
 et les conduites de distribution en parfait état.
 2
@@ -231,8 +221,8 @@ commune
 Art. 16 Lorsqu'une commune relie ses égouts à la STEP existante d'une
 autre commune, l'indemnité réclamée par cette dernière, propriétaire de la
 STEP, comme participation rétroactive aux frais d'établissement des ouvrages
-collectifs, doit être calculée sur la base de la dépense, diminuée du montant
-de la subvention.
+collectifs, doit être calculée sur la base de la dépense, diminuée du montant de
+la subvention.
 
 CHAPITRE 2
 Redevance
@@ -243,12 +233,11 @@ déduction du volume d'eau résultant des cas d'exonération prévus à l'articl
 22.
 2
 
-Le taux de la redevance est fixé à 0 fr. 70 par mètre cube.
+Le taux de la redevance est fixé à 0 franc 70 par mètre cube.
 
-10)
+11)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et selon A du 13 mai 2009 (FO 2009 N°
-19)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et selon A du 13 mai 2009 (FO 2009 N° 19)
 
 3
 
@@ -274,9 +263,7 @@ L'article 9, alinéa 2, de la loi est réservé.
 
 Facturation
 
-1
-
-Art. 19 Une facture provisoire, se fondant sur le volume net de l'année
+Art. 19 1Une facture provisoire, se fondant sur le volume net de l'année
 précédente, est adressée aux communes en septembre de l'année concernée.
 2
 
@@ -314,7 +301,7 @@ forfaitaire de 1500 francs et d'un montant de 50 centimes par habitant selon le
 dernier recensement cantonal.
 Exonération
 
-Art. 2211) 1Les entreprises et les particuliers possédant leur propre système
+Art. 2212) 1Les entreprises et les particuliers possédant leur propre système
 d'épuration, pour autant qu'ils ne soient pas reliés à une STEP, sont en
 principe exonérés de la redevance.
 2
@@ -327,15 +314,15 @@ d'épuration agréé.
 
 La redevance est également due:
 
-a) sur l'eau d'arrosage, notamment celle utilisée pour l'agriculture, la
-viticulture, l'arboriculture, les jardins et les terrains de sport;
+a) sur l'eau d'arrosage, notamment celle utilisée pour l'agriculture, la viticulture,
+l'arboriculture, les jardins et les terrains de sport;
 b) sur la part de l'eau des entreprises reliées à une STEP, qui n'est pas
 amenée à cette dernière.
 4
 
 Ceux qui utilisent de l'eau d'arrosage à titre professionnel peuvent, sur
 requête écrite et motivée, être exceptionnellement exonérés par le Conseil
-11)
+12)
 
 4
 
@@ -347,7 +334,7 @@ supportable économiquement et qu'il n'existe aucune autre solution technique
 permettant de renoncer à utiliser l'eau du réseau.
 Rejets
 
-Art. 2312) 1La redevance prévue à l'article 8 de la loi sur le fonds est perçue
+Art. 2313) 1La redevance prévue à l'article 8 de la loi sur le fonds est perçue
 lors de déversements d'eaux non épurées d'une durée excédant un jour, s'ils
 résultent d'une intention, d'une négligence ou d'une omission dans
 l'exploitation, l'entretien ou la surveillance des ouvrages ou installations.
@@ -363,11 +350,9 @@ installations selon le premier alinéa.
 
 CHAPITRE 3
 Subventions
-er
-
 Principe
 
-Art. 24 Les dispositions de la loi sur les subventions, du 1 février 1999, sont
+Art. 24 Les dispositions de la loi sur les subventions, du 1er février 1999, sont
 applicables aux subventions accordées en vertu de la loi et du présent
 règlement.
 
@@ -393,17 +378,17 @@ Art. 27 Lorsque le coût effectif n'atteint pas celui sur lequel la subvention a
 Alimentation en
 eau potable
 
-Art. 2813) 1Le taux des subventions en matière d'alimentation en eau potable
+Art. 2814) 1Le taux des subventions en matière d'alimentation en eau potable
 est fixé selon le barème suivant:
 1. Etudes:
 a)
 b)
 c)
 
-zones de protection ...................................................................
-recherche d'eau ........................................................................
+zones de protection ....................................................................
+recherche d'eau .........................................................................
 plans directeurs de gestion des ressources et d'adduction
-de l'eau potable (y compris aspect défense incendie) ................
+de l'eau potable (y compris aspect défense incendie) .................
 
 40%
 40%
@@ -413,13 +398,16 @@ de l'eau potable (y compris aspect défense incendie) ................
 a)
 b)
 c)
-12)
+d)
 13)
+14)
 
-captages de sources, puits et réfections y relatives ..................
-stations de pompage .................................................................
-installations de traitement de l'eau ............................................
+captages de sources, puits et réfections y relatives ....................
+stations de pompage ..................................................................
+installations de traitement de l'eau .............................................
+réservoirs ...................................................................................
 
+20%
 20%
 20%
 20%
@@ -431,29 +419,23 @@ et A du 22 septembre 2009 (FO 2009 N° 38)
 5
 
 731.250.1
-d)
-
-réservoirs ..................................................................................
-
-20%
-
 3. Adduction et transport d'eau:
 a)
 
 conduites destinées uniquement à l'adduction au réservoir
-ou reliant celui-ci au périmètre d'urbanisation ............................
+ou reliant celui-ci au périmètre d'urbanisation .............................
 
 20%
 
 b)
 
-interconnexion de réseaux entre communes ou localités ...........
+interconnexion de réseaux entre communes ou localités ............
 
 20%
 
 c)
 
-mise en place de réseaux de secours d'intérêt régional ...........
+mise en place de réseaux de secours d'intérêt régional ............
 
 40%
 
@@ -464,25 +446,25 @@ Abrogé
 4. Divers:
 a)
 
-dispositif permettant la télégestion des installations ...................
+dispositif permettant la télégestion des installations ....................
 
 20%
 
 b)
 
 établissement du cadastre des canalisations et les travaux
-géomatiques qui en découlent ...................................................
+géomatiques qui en découlent ....................................................
 
 40%
 
 travaux urgents en zone de protection dictés par des
-impératifs de santé.....................................................................
+impératifs de santé. .....................................................................
 
 20%
 
 mise en place d'un dispositif de suivi quantitatif de la
 ressource, mesure de débit et/ou de niveau d'eau, mise en
-place d'un réseau piézométrique................................................
+place d'un réseau piézométrique.................................................
 
 40%
 
@@ -497,13 +479,13 @@ Evacuation et
 épuration des
 eaux
 
-Art. 2914) 1Le taux des subventions aux communes et syndicats
+Art. 2915) 1Le taux des subventions aux communes et syndicats
 intercommunaux, pour les ouvrages et installations d'épuration et d'évacuation
 des eaux usées, est fixé selon le barème suivant:
 1. STEP:
 a)
 
-la construction de nouvelles STEP ............................................
+la construction de nouvelles STEP .............................................
 
 20%
 
@@ -515,39 +497,39 @@ sans
 renforcement
 des
 normes
-d'épuration .................................................................................
+d'épuration ..................................................................................
 
 20%
 
 les transformations et travaux visant à adapter les STEP
 existantes à des normes de rejets plus contraignantes ainsi
 que la nitrification, dénitrification, filtration et autres
-traitements complémentaires .....................................................
+traitements complémentaires ......................................................
 
 40%
 
 les équipements et appareils nécessaires au contrôle, à la
-gestion, à l'acquisition et traitement de données des STEP .......
+gestion, à l'acquisition et traitement de données des STEP ........
 
 30%
 
 les ouvrages de prétraitement mécanique (décanteur,
-dégrilleur, compacteur et laveur de déchets, dessableur). .........
+dégrilleur, compacteur et laveur de déchets, dessableur). ..........
 
 30%
 
 les installations de stockage, d'épaississement et de
-déshydratation des boues d'épuration ........................................
+déshydratation des boues d'épuration .........................................
 
 20%
 
 les installations de digestion des boues d'épuration et de
-valorisation de l'énergie .............................................................
+valorisation de l'énergie ..............................................................
 
 30%
 
 les installations d'élimination des boues d'épuration au
-niveau cantonal .........................................................................
+niveau cantonal ..........................................................................
 
 30%
 
@@ -558,10 +540,16 @@ e)
 f)
 g)
 h)
-i)
-14)
+
+15)
 
 6
+
+i)
+
+Abrogée
+
+j)
 
 Abrogée
 
@@ -569,34 +557,30 @@ Teneur selon A du 6 septembre 2000 (FO 2000 N° 69), A du 13 mai 2009 (FO 2009 N
 et A du 22 septembre 2009 (FO 2009 N° 38)
 
 731.250.1
-j)
-
-Abrogée
-
 2. Etablissement et révision des plans généraux d'évacuation des eaux
 communaux (PGEE) et régionaux (PGEER), sur la base d'un cahier des
 charges agréé par le service et l'établissement de cadastres informatisés
 répondant aux exigences du SITN:
 a)
 
-les études et travaux liés aux données de projet .......................
+les études et travaux liés aux données de projet ........................
 
 40%
 
 b)
 
-les contrôles par télévision ........................................................
+les contrôles par télévision .........................................................
 
 20%
 
 c)
 
 l'établissement du cadastre des canalisations et les travaux
-géomatiques qui en découlent ...................................................
+géomatiques qui en découlent ....................................................
 
 40%
 
-l'étude du concept d'évacuation et les avant-projets .................
+l'étude du concept d'évacuation et les avant-projets ...................
 
 30%
 
@@ -606,17 +590,17 @@ d)
 a)
 
 reliant un périmètre des égouts à un autre périmètre, à une
-zone d’assainissement sanctionnée ou à une STEP ..................
+zone d’assainissement sanctionnée ou à une STEP ...................
 
 b)
 
 permettant de renoncer à des mesures complémentaires
-d'épuration, selon le chiffre 1, lettre b .......................................
+d'épuration, selon le chiffre 1, lettre b .........................................
 
 c)
 
 permettant de renoncer à des mesures complémentaires
-d'épuration, selon le chiffre 1, lettre c ........................................
+d'épuration, selon le chiffre 1, lettre c .........................................
 
 d)
 
@@ -672,13 +656,13 @@ Abrogé
 7
 
 731.250.1
-Régionalisation de Art. 3015) Le taux des subventions pour les études et investigations
+Régionalisation de
 la gestion des
-permettant la gestion globale des eaux à l'échelle d'une région, est fixé selon
 eaux
 
+Art. 3016) Le taux des subventions pour les études et investigations
+permettant la gestion globale des eaux à l'échelle d'une région, est fixé selon
 le barème suivant:
-
 a) études liées aux données du projet .............................................
 
 40%
@@ -691,7 +675,7 @@ géomatiques qui en découlent .................................................
 Subvention
 complémentaire
 
-Art. 30a16) Exceptionnellement, une subvention complémentaire à celles
+Art. 30a17) Exceptionnellement, une subvention complémentaire à celles
 prévues aux articles 28 et 29 peut être accordée aux communes et syndicats
 qui doivent supporter des frais particulièrement élevés; toutefois, la subvention
 cantonale ne peut être supérieure à 60% des frais ou la somme des
@@ -738,11 +722,10 @@ entre en vigueur le 1er janvier 2000.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-15)
+16)
 
 Abrogé par A du 6 septembre 2000 (FO 2000 N° 69), réintroduit par A du 7 février 2007 (FO
 2007 N° 12), teneur selon A du 13 mai 2009 (FO 2009 N° 19)
-16)
-Introduit par A du 13 mai 2009 (FO 2009 N° 19)
+17) Introduit par A du 13 mai 2009 (FO 2009 N° 19)
 
 8
