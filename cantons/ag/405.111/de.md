@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.111"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.111/versions/1717/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/405.111/versions/1781/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1092"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Schuldienste \*
 
-Vom 25.04.1988 (Stand 01.01.2013)
+Vom 25.04.1988 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -83,17 +83,17 @@ beschliesst:
 
 ###### § 15 \* Finanzierungsgrundsätze a) Kosten-/ Leistungsrechnung
 
-<sup>1</sup> Der Leistungserbringer führt eine Kosten-/Leistungsrechnung als Grundlage für die Berechnung, Überwachung und Abrechnung des Globalbeitrags im Rahmen des Leistungsvertrags sowie für die betriebswirtschaftliche Führung.
+<sup>1</sup> Der Leistungserbringer führt eine Kosten- und Leistungsrechnung als Grundlage für die Berechnung, Überwachung und Abrechnung des Kantonsbeitrags im Rahmen des Leistungsvertrags sowie für die betriebswirtschaftliche Führung. \*
 
 ###### § 15a \* b) Überschussverteilung
 
-<sup>1</sup> Weist der Saldo der laufenden Rechnung am Ende des Budgetjahrs einen Überschuss aus, ist dieser der nächsten Periode anzurechnen.
+<sup>1</sup> Weist der Saldo der Erfolgsrechnung am Ende des Budgetjahrs einen Überschuss aus, ist dieser der nächsten Periode anzurechnen. \*
 
-###### § 15b \* c) Zusatzfinanzierung
+###### § 15b \* c) Nachtragskredit \*
 
-<sup>1</sup> Reichen die für den Saldo der laufenden Rechnung bewilligten Mittel zur Erbringung der im Leistungsvertrag umschriebenen Leistungen nicht aus, ist dessen Anpassung zu prüfen. Gegebenenfalls ist eine Zusatzfinanzierung zu beantragen.
+<sup>1</sup> Reicht der bewilligte Saldo des Globalbudgets zur Erbringung der im Leistungsvertrag umschriebenen Leistungen nicht aus, ist dessen Anpassung zu prüfen. Gegebenenfalls ist ein Nachtragskredit zu beantragen.. \*
 
-<sup>2</sup> Eine Zusatzfinanzierung ist grundsätzlich im darauf folgenden Budgetjahr zu kompensieren.
+<sup>2</sup> Ein Nachtragskredit ist grundsätzlich im darauf folgenden Budgetjahr zu kompensieren. \*
 
 <sup>3</sup> Beim Vorliegen veränderter Voraussetzungen kann vom Grundsatz der Kompensation abgewichen werden.
 
@@ -459,6 +459,11 @@ Bd. 12 S. 587
 | 24.03.2010 | 01.08.2011 | § 49 Abs. 2 | geändert | 2010 S. 83 |
 | 24.03.2010 | 01.08.2011 | § 49 Abs. 3 | eingefügt | 2010 S. 83 |
 | 30.05.2012 | 01.01.2013 | § 37 Abs. 3 | geändert | 2012/6-07 |
+| 05.12.2012 | 01.08.2013 | § 15 Abs. 1 | geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | § 15a Abs. 1 | geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | § 15b | Titel geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | § 15b Abs. 1 | geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | § 15b Abs. 2 | geändert | 2013/1-17 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -486,8 +491,13 @@ Bd. 12 S. 587
 | § 13 | 29.06.2005 | 01.01.2006 | totalrevidiert | 2005 S. 622 |
 | § 14 | 29.06.2005 | 01.01.2006 | totalrevidiert | 2005 S. 622 |
 | § 15 | 29.06.2005 | 01.01.2006 | totalrevidiert | 2005 S. 622 |
+| § 15 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 15a | 29.06.2005 | 01.01.2006 | eingefügt | 2005 S. 622 |
+| § 15a Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 15b | 29.06.2005 | 01.01.2006 | eingefügt | 2005 S. 622 |
+| § 15b | 05.12.2012 | 01.08.2013 | Titel geändert | 2013/1-17 |
+| § 15b Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 15b Abs. 2 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 15c | 29.06.2005 | 01.01.2006 | eingefügt | 2005 S. 622 |
 | § 15d | 29.06.2005 | 01.01.2006 | eingefügt | 2005 S. 622 |
 | § 16 | 28.03.1995 | 28.03.1995 | aufgehoben | 1995 S. 51; S. 165 |
