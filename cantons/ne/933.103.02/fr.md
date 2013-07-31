@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.103.02"
 title: "Arrêté concernant l'attribution à la Ville de La Chaux-de-Fonds de compétences en matière de protection contre les nuisances sonores et les rayons laser, lors de manifestations"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/57302/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57304/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10842"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ manifestations
 
 Etat au
 er
-1 mars 2010
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de l'environnement (LPE), du 7 octobre
@@ -53,19 +53,18 @@ Manifestations
 
 Art. 25) En cas de manifestations, au sens de l'article 7 OSLa, la commune
 soumet son préavis au SENE qui, après observations éventuelles, le transmet
-à l'office du commerce (ci-après: l'office) pour décision.
+au service de la consommation et des affaires vétérinaires6) pour décision.
 
 Abrogation
 
 Art. 3 L'arrêté concernant l'attribution à la ville de Neuchâtel de compétences
 en matière de protection contre les nuisances sonores et les rayons laser, lors
-de manifestations, du 24 novembre 19996), est abrogé.
+de manifestations, du 24 novembre 19997), est abrogé.
 
 Exécution
 
-Art. 4 Le Département de la gestion du territoire est chargé de l'exécution du
-présent arrêté.
-
+Art. 48) Le Département du développement territorial et de l'environnement
+est chargé de l'exécution du présent arrêté.
 o
 
 FO 2009 N 49
@@ -80,6 +79,8 @@ Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 5)
 Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 6)
+Anciennement office du commerce
+7)
 FO 1999 N° 93
 
 1
@@ -89,13 +90,21 @@ Entrée en vigueur
 et publication
 
 Art. 5
-2
 
 1
 
 Le présent arrêté entre en vigueur le 1er janvier 2010.
 
+2
+
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
+8)
+
 2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
