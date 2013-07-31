@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130701-de-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,9 +17,9 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. Juli 2013)
+vom 4. April 2007 (Stand am 1. August 2013)
 
-Das Eidgenössische Finanzdepartement,
+Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
 vom 18. März 20051 (ZG)
 und auf Artikel 54 der Zollverordnung vom 1. November 20062 (ZV),
@@ -33,7 +33,7 @@ Geltungsbereich
 Diese Verordnung gilt für:
 a.
 
-Waren, für die das Eidgenössische Finanzdepartement (EFD) einen reduzierten Zollansatz verordnet hat;
+Waren, für die das EFD einen reduzierten Zollansatz verordnet hat;
 
 b.
 
@@ -68,6 +68,7 @@ SR 632.10
 1
 
 631.012
+
 d.
 
 Zollordnung im Allgemeinen
@@ -730,9 +731,9 @@ Jan. 2012 (AS 2012 701), vom 29. Febr. 2012 (AS 2012 953), vom 27. März 2012
 der V des EFD vom 21. Sept. 2012 (AS 2012 5273), der V der OZD vom 26. Sept. 2012
 (AS 2012 5419), vom 28. Nov. 2012 (AS 2012 6799), der V des EFD vom 9. Nov. 2012
 (AS 2012 6289), der V der OZD vom 19. Dez. 2012 (AS 2013 25), vom 25. Jan. 2013
-(AS 2013 393), vom 25. März 2013 (AS 2013 941), vom 24. April 2013 (AS 2013 1251)
-und vom 24. Mai 2013 (AS 2013 1539) und vom 24. Juni 2013, in Kraft seit 1. Juli 2013
-(AS 2013 2063).
+(AS 2013 393), vom 25. März 2013 (AS 2013 941), vom 24. April 2013 (AS 2013 1251),
+vom 24. Mai 2013 (AS 2013 1539), vom 24. Juni 2013 (AS 2013 2063) und vom 30. Juli
+2013, in Kraft seit 1. Aug. 2013 (AS 2013 2471).
 SR 632.10 Anhang
 
 631.012
@@ -1212,7 +1213,7 @@ frei
 1.50
 frei
 1.50
-5.––
+6.––
 
 631.012
 
@@ -1315,9 +1316,9 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-5.––
 6.––
-5.––
+7.––
+6.––
 20.—
 20.—
 20.—
@@ -1436,7 +1437,7 @@ Futtermittelanfall
 10.—
 10.—
 
-6.40
+7.60
 
 631.012
 
@@ -1563,14 +1564,13 @@ Malz, auch geröstet
 20 93 – – anderes
 
 1107.
-1107.
-1107.
-1108.
 
 10 12
 20 12
 10 12
 20 12
+
+1108.
 
 Malz, nicht geröstet
 Malz, geröstet

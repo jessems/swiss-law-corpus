@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130701-fr-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,9 +17,9 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er juillet 2013)
+du 4 avril 2007 (Etat le 1er août 2013)
 
-Le Département fédéral des finances,
+Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
 vu l’art. 54 de l’ordonnance du 1er novembre 2006 sur les douanes (OD)2,
 arrête:
@@ -35,8 +35,8 @@ Champ d’application
 La présente ordonnance s’applique:
 a.
 
-aux marchandises pour lesquelles le Département fédéral des finances (DFF)
-a ordonné un taux de droits de douane réduit;
+aux marchandises pour lesquelles le DFF a ordonné un taux de droits de
+douane réduit;
 
 b.
 
@@ -777,8 +777,8 @@ du 21 déc. 2011 (RO 2012 349), du 30 janv. 2012 (RO 2012 701), du 29 fév. 2012
 du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 9 nov. 2012 (RO 2012 6289), de la DGD du 19 déc. 2012 (RO 2013 25), du
 25 janv. 2013 (RO 2013 393), du 25 mars 2013 (RO 2013 941), du 24 avril 2013
-(RO 2013 1251), du 24 mai 2013 (RO 2013 1539) et du 24 juin 2013, en vigueur depuis
-le 1er juil. 2013 (RO 2013 2063).
+(RO 2013 1251), du 24 mai 2013 (RO 2013 1539), du 24 juin 2013 (RO 2013 2063) et du
+30 juil. 2013, en vigueur depuis le 1er août 2013 (RO 2013 2471).
 RS 632.10 annexe
 
 11
@@ -841,10 +841,6 @@ n’excédant pas 100 g et d’une longueur n’excédant pas 20 cm
 
 Emploi
 
-Taux du droit
-Fr. par 100 kg
-brut
-
 pour la fabrication de
 fourrages pour animaux
 autres que de rente
@@ -858,34 +854,37 @@ domestiques)
 pour la fabrication de
 fourrages pour animaux
 autres que de rente
-(Sont considérés comme animaux de rente:
-les animaux des espèces
-chevaline, bovine,
+(Sont considérés
+comme animaux de
+rente: les animaux des
+espèces chevaline,
+bovine,
 porcine, ovine et
 caprine, ainsi que les
 lapins et les volailles
 domestiques)
 pour la fabrication
 de gélatine
-
-—.10
-
 pour la fabrication de
 fourrages pour animaux
 autres que de rente
-(Sont considérés comme animaux de rente:
-les animaux des espèces
-chevaline, bovine,
-porcine, ovine et
+(Sont considérés
+comme animaux de
+rente: les animaux des
+espèces chevaline,
+bovine, porcine, ovine
+et
 caprine, ainsi que les
 lapins et les volailles
 domestiques)
 pour la fabrication de
 fourrages pour animaux
 autres que de rente
-(Sont considérés comme animaux de rente:
-les animaux des espèces
-chevaline, bovine,
+(Sont considérés
+comme animaux de
+rente: les animaux des
+espèces chevaline,
+bovine,
 porcine, ovine et
 caprine, ainsi que les
 lapins et les volailles
@@ -894,10 +893,15 @@ pour l’élevage piscicole
 de poissons de
 consommation
 
-—.10
+Taux du droit
+Fr. par 100 kg
+brut
 
 —.10
 
+—.10
+
+—.10
 —.10
 
 —.10
@@ -1003,9 +1007,11 @@ tarif 2103.9000
 pour la fabrication de
 fourrages pour animaux
 autres que de rente
-(Sont considérés comme animaux de rente:
-les animaux des espèces
-chevaline, bovine,
+(Sont considérés
+comme animaux de
+rente: les animaux des
+espèces chevaline,
+bovine,
 porcine, ovine et
 caprine, ainsi que les
 lapins et les volailles
@@ -1422,13 +1428,13 @@ exempt
 
 1.50
 
-5.—
+6.––
 
-5.—
+6.––
 
-6.—
+7.––
 
-5.—
+6.––
 
 20.—
 20.—
@@ -1565,7 +1571,8 @@ Désignation de la marchandise
 22 20 – – d’avoine
 
 22 20 – – avoine de mouture, décortiquée,
-contenant environ 10 % de grains
+contenant environ 10 % de
+grains
 non décortiqués
 23 90 – – de maïs
 23 90 – – gruaux de maïs, c.-à-d. grains de
@@ -1658,7 +1665,7 @@ pour usages techniques
 
 —.35
 
-6.40
+7.60
 
 10.—
 —.20
@@ -1769,11 +1776,13 @@ techniques
 pour usages techniques
 pour usages techniques
 pour usages techniques
-pour l’extraction d’huile
-et la fabrication industrielle de produits du
-no de tarif 2103.9000
-pour l’extraction d’huile
-et la fabrication
+pour l’extraction
+d’huile et la fabrication
+industrielle de produits
+du no de tarif
+2103.9000
+pour l’extraction
+d’huile et la fabrication
 industrielle de produits
 du numéro du tarif
 2103.9000
@@ -1820,8 +1829,8 @@ Emploi
 
 Graines de tournesol
 
-pour l’extraction d’huile
-et la fabrication
+pour l’extraction
+d’huile et la fabrication
 industrielle de produits
 du numéro du tarif
 2103.9000
@@ -1974,10 +1983,10 @@ L’allégement douanier n’est octroyé
 que si les fractions subissent un
 procédé de fabrication du fait de leur
 mélange avec d’autres matières de
-base et substances. Une simple refonte
-dans des récipients plus petits ou dans
-des formes déterminées pour la vente
-au détail ne suffit pas.
+base et substances. Une simple
+refonte dans des récipients plus petits
+ou dans des formes déterminées pour
+la vente au détail ne suffit pas.
 
 Emploi
 
@@ -2046,10 +2055,10 @@ L’allégement douanier n’est octroyé
 que si les fractions subissent un
 procédé de fabrication du fait de leur
 mélange avec d’autres matières de
-base et substances. Une simple refonte
-dans des récipients plus petits ou dans
-des formes déterminées pour la vente
-au détail ne suffit pas.
+base et substances. Une simple
+refonte dans des récipients plus petits
+ou dans des formes déterminées pour
+la vente au détail ne suffit pas.
 1507/
 Graisses et huiles végétales
 1515
@@ -2140,10 +2149,10 @@ L’allégement douanier n’est octroyé
 que si les fractions subissent un
 procédé de fabrication du fait de leur
 mélange avec d’autres matières de
-base et substances. Une simple refonte
-dans des récipients plus petits ou dans
-des formes déterminées pour la vente
-au détail ne suffit pas.
+base et substances. Une simple
+refonte dans des récipients plus petits
+ou dans des formes déterminées pour
+la vente au détail ne suffit pas.
 1508.
 Fractions de l’huile d’arachide, non
 90 19 chimiquement modifiées, ayant un
@@ -2154,10 +2163,10 @@ L’allégement douanier n’est octroyé
 que si les fractions subissent un
 procédé de fabrication du fait de leur
 mélange avec d’autres matières de
-base et substances. Une simple refonte
-dans des récipients plus petits ou dans
-des formes déterminées pour la vente
-au détail ne suffit pas.
+base et substances. Une simple
+refonte dans des récipients plus petits
+ou dans des formes déterminées pour
+la vente au détail ne suffit pas.
 1509.
 Huile d’olive et ses fractions, même
 10 91 raffinées, mais non chimiquement
@@ -2254,10 +2263,10 @@ L’allégement douanier n’est octroyé
 que si les fractions subissent un
 procédé de fabrication du fait de leur
 mélange avec d’autres matières de
-base et substances. Une simple refonte
-dans des récipients plus petits ou dans
-des formes déterminées pour la vente
-au détail ne suffit pas.
+base et substances. Une simple
+refonte dans des récipients plus petits
+ou dans des formes déterminées pour
+la vente au détail ne suffit pas.
 
 24
 
@@ -2318,10 +2327,10 @@ L’allégement douanier n’est octroyé
 que si les fractions subissent un
 procédé de fabrication du fait de leur
 mélange avec d’autres matières de
-base et substances. Une simple refonte
-dans des récipients plus petits ou dans
-des formes déterminées pour la vente
-au détail ne suffit pas.
+base et substances. Une simple
+refonte dans des récipients plus petits
+ou dans des formes déterminées pour
+la vente au détail ne suffit pas.
 1511.
 Fractions de l’huile de palme
 90 18
@@ -2505,10 +2514,10 @@ L’allégement douanier n’est octroyé
 que si les fractions subissent un
 procédé de fabrication du fait de leur
 mélange avec d’autres matières de
-base et substances. Une simple refonte
-dans des récipients plus petits ou dans
-des formes déterminées pour la vente
-au détail ne suffit pas.
+base et substances. Une simple
+refonte dans des récipients plus petits
+ou dans des formes déterminées pour
+la vente au détail ne suffit pas.
 1512.
 Fractions des huiles de tournesol ou
 19 19 de carthame, non chimiquement
@@ -2520,10 +2529,10 @@ L’allégement douanier n’est octroyé
 que si les fractions subissent un
 procédé de fabrication du fait de leur
 mélange avec d’autres matières de
-base et substances. Une simple refonte
-dans des récipients plus petits ou dans
-des formes déterminées pour la vente
-au détail ne suffit pas.
+base et substances. Une simple
+refonte dans des récipients plus petits
+ou dans des formes déterminées pour
+la vente au détail ne suffit pas.
 1513.
 Huiles de coco (huile de coprah), de
 11 90 palmiste ou de babassu et leurs
@@ -2640,10 +2649,10 @@ L’allégement douanier n’est octroyé
 que si les fractions subissent un
 procédé de fabrication du fait de leur
 mélange avec d’autres matières de
-base et substances. Une simple refonte
-dans des récipients plus petits ou dans
-des formes déterminées pour la vente
-au détail ne suffit pas.
+base et substances. Une simple
+refonte dans des récipients plus petits
+ou dans des formes déterminées pour
+la vente au détail ne suffit pas.
 
 28
 
@@ -2678,10 +2687,10 @@ L’allégement douanier n’est octroyé
 que si les fractions subissent un
 procédé de fabrication du fait de leur
 mélange avec d’autres matières de
-base et substances. Une simple refonte
-dans des récipients plus petits ou dans
-des formes déterminées pour la vente
-au détail ne suffit pas.
+base et substances. Une simple
+refonte dans des récipients plus petits
+ou dans des formes déterminées pour
+la vente au détail ne suffit pas.
 1514.
 Huiles de colza, de navette ou de
 11 90 moutarde et leurs fractions, même
@@ -2861,10 +2870,10 @@ L’allégement douanier n’est octroyé
 que si les fractions subissent un
 procédé de fabrication du fait de leur
 mélange avec d’autres matières de
-base et substances. Une simple refonte
-dans des récipients plus petits ou dans
-des formes déterminées pour la vente
-au détail ne suffit pas.
+base et substances. Une simple
+refonte dans des récipients plus petits
+ou dans des formes déterminées pour
+la vente au détail ne suffit pas.
 1516.
 Graisses et huiles animales ou végéta10 99 les et leurs fractions, autres que les
 20 98 huiles de coco et de palmiste, partiellement ou totalement hydrogénées,
@@ -2876,10 +2885,10 @@ L’allégement douanier n’est octroyé
 que si les fractions subissent un
 procédé de fabrication du fait de leur
 mélange avec d’autres matières de
-base et substances. Une simple refonte
-dans des récipients plus petits ou dans
-des formes déterminées pour la vente
-au détail ne suffit pas.
+base et substances. Une simple
+refonte dans des récipients plus petits
+ou dans des formes déterminées pour
+la vente au détail ne suffit pas.
 1517.
 Mélanges ou préparations alimentai90 62/ res de graisses ou d’huile animales ou
 90 99 végétales ou de fractions de différentes graisses ou huiles, à l’état liquide
@@ -3031,8 +3040,7 @@ pour usages techniques
 
 3.—
 
-utilisé comme substance
-nutritive pour les
+utilisé comme substance nutritive pour les
 bactéries lors de la
 fabrication de produits
 pharmaceutiques
@@ -3049,8 +3057,9 @@ industrielle
 pour la mise en œuvre
 industrielle
 pour la mise en œuvre
-et conditionnement dans
-des récipients hermétiquement fermés
+et conditionnement
+dans des récipients
+hermétiquement fermés
 n’excédant pas 5 kg
 ainsi que fabrication
 industrielle de poudre
@@ -3358,9 +3367,11 @@ Préparations d’aliments pour animaux
 90 81 sans valeur nutritive
 90 82 Remarque:
 90 89
-Indiquer dans la déclaration en douane d’importation le nom du produit
-selon l’autorisation de la Station de
-recherche Agroscope LiebefeldPosieux ALP.
+Indiquer dans la déclaration en
+douane d’importation le nom du
+produit selon l’autorisation de la
+Station de recherche Agroscope
+Liebefeld-Posieux ALP.
 2903.
 Chloroforme (trichlorométhane),
 13 00 technique
@@ -3428,10 +3439,11 @@ raffinage ou synthèse
 pour la fabrication de
 cétènes ou de dicétènes
 pour la fabrication de
-produits auxiliaires pour
-l’industrie textile, ainsi
-que pour l’enduction de
-papiers dits «autocopiants»
+produits auxiliaires
+pour l’industrie textile,
+ainsi que pour
+l’enduction de papiers
+dits «autocopiants»
 pour la mise en œuvre
 
 1.50
@@ -3927,8 +3939,7 @@ fils, ficelles et cordages
 du numéro du tarif 5607
 pour le guipage
 pour la fabrication
-d’ouvrages de brosserie,
-pinceaux, balais et
+d’ouvrages de brosserie, pinceaux, balais et
 plumeaux
 pour la fabrication de
 cordes, cordelettes,
@@ -4011,7 +4022,7 @@ Fils de fibres synthétiques disconti21 00 nues
 
 Fils de fibres artificielles discontinues
 
-Tissus de fibres synthétiques disconti11 00 nues contenant au moins 85 % en
+Tissus de fibres synthétiques dis11 00 continues contenant au moins 85 % en
 poids de fibres discontinues de
 polyester, écrus ou blanchis
 5512.
@@ -4118,8 +4129,8 @@ du tarif 6302
 
 50.—
 
-Tissus de fibres synthétiques disconti11 00 nues, contenant moins de 85 % en
-12 00 poids de ces fibres
+Tissus de fibres synthétiques dis11 00 continues, contenant moins de 85 %
+12 00 en poids de ces fibres
 5515.
 Autres tissus de fibres synthétiques
 11 10 discontinues, écrus, blanchis ou teints
@@ -4251,17 +4262,13 @@ filtres
 48.—
 
 pour la fonte et la
-récupération des métaux
-précieux
+récupération des métaux précieux
 pour la fonte et la
-récupération des métaux
-précieux
+récupération des métaux précieux
 pour la fonte et la
-récupération des métaux
-précieux
+récupération des métaux précieux
 pour la fonte et la
-récupération des métaux
-précieux
+récupération des métaux précieux
 
 8.––
 
@@ -4391,16 +4398,13 @@ Emploi
 pour la fonte et la
 récupération des métaux précieux
 pour la fonte et la
-récupération des métaux
-précieux
+récupération des métaux précieux
 pour la fonte et la
 récupération des métaux précieux
 pour la fonte et la
-récupération des métaux
-précieux
+récupération des métaux précieux
 pour la fonte et la
-récupération des métaux
-précieux
+récupération des métaux précieux
 pour découpage au
 shredder
 pour la fabrication de
@@ -4415,8 +4419,7 @@ pour l’étirage et pour
 la mise en œuvre
 industrielle
 pour le montage dans
-des chariots de transport
-à moteur pour
+des chariots de transport à moteur pour
 l’agriculture de la
 position du tarif 8704
 pour le montage dans
