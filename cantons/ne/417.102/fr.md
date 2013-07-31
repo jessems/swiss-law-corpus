@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "417.102"
 title: "Arrêté concernant l'introduction de l'enseignement de l'éducation physique et du sport dans les écoles techniques et professionnelles"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57911/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57913/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10958"
 format: "pdf"
 ---
@@ -15,12 +15,13 @@ octobre
 1975
 
 Arrêté
-concernant l'introduction de l'enseignement
-de l'éducation physique et du sport
-dans les écoles techniques et professionnelles
+concernant l'introduction de l'enseignement de l'éducation
+physique et du sport dans les écoles techniques et
+professionnelles
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur l'éducation physique et les sports, du 27 février 19731),
@@ -74,8 +75,9 @@ Ledit rapport doit refléter la situation générale du sport au niveau de l'éc
 contient, en outre, le nombre de périodes hebdomadaires, le lieu prévu pour le
 déroulement des cours et pour la pratique du sport, la liste des maîtres
 désignés et le budget.
-Art. 54) Le Département de l'éducation, de la culture et des sports,
-notamment le service cantonal des sports et le service de la formation
+Art. 54) Le Département de la justice, de la sécurité et de la culture,
+notamment le service cantonal des sports, et le Département de l'éducation et
+de la famille, notamment le service responsable de la formation
 professionnelle, sont chargés de l'application du présent arrêté qui entre
 immédiatement en vigueur, fera l'objet d'une publication dans la Feuille
 officielle et sera inséré au Recueil de la législation neuchâteloise.
@@ -84,4 +86,7 @@ officielle et sera inséré au Recueil de la législation neuchâteloise.
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
