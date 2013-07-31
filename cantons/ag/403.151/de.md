@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "403.151"
 title: "Verordnung über das Schulgeld"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/403.151/versions/1314/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/403.151/versions/1780/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/723"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über das Schulgeld
 
-Vom 16.12.1985 (Stand 01.01.2009)
+Vom 16.12.1985 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -68,7 +68,7 @@ beschliesst:
 
 <sup>1</sup> Der Betriebskostenanteil berechnet sich aus dem um 10 % für die Standortgunst verminderten Nettoaufwand, geteilt durch die Anzahl Schüler aller oder der betreffenden Schulstufen. \*
 
-<sup>2</sup> Der Nettoaufwand setzt sich zusammen aus den Aufwendungen für den Schulbetrieb (einschliesslich Handarbeit und Hauswirtschaft), die Schulanlagen und die Schulverwaltung, abzüglich der Staatsbeiträge, der Rückerstattungen und der Eltern- und anderen Beiträge, jedoch ohne Schulgelder und Benützungsgebühren.
+<sup>2</sup> Der Nettoaufwand setzt sich zusammen aus den Aufwendungen für den Schulbetrieb (einschliesslich Handarbeit und Hauswirtschaft), die Schulanlagen und die Schulverwaltung, abzüglich der Kantonsbeiträge, der Rückerstattungen und der Eltern- und anderen Beiträge, jedoch ohne Schulgelder und Benützungsgebühren. \*
 
 ###### § 5a \*
 
@@ -119,6 +119,7 @@ Bd. 11 S. 651
 | 16.11.2005 | 01.01.2006 | § 1 Abs. 1 | geändert | 2005 S. 697 |
 | 16.11.2005 | 01.01.2006 | § 5a | eingefügt | 2005 S. 697 |
 | 21.05.2008 | 01.01.2009 | § 6 Abs. 2 | geändert | 2008 S. 463 |
+| 05.12.2012 | 01.08.2013 | § 5 Abs. 2 | geändert | 2013/1-17 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -134,6 +135,7 @@ Bd. 11 S. 651
 | § 4 Abs. 3<sup>bis</sup> | 08.04.1998 | 30.06.1998 | eingefügt | 1998 S. 155 |
 | § 4 Abs. 5 | 26.02.1990 | 01.01.1990 | eingefügt | Bd. 13 S. 233 |
 | § 5 Abs. 1 | 08.04.1998 | 30.06.1998 | geändert | 1998 S. 155 |
+| § 5 Abs. 2 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | § 5a | 16.11.2005 | 01.01.2006 | eingefügt | 2005 S. 697 |
 | § 6 | 19.12.1988 | 01.01.1989 | totalrevidiert | Bd. 12 S. 731 |
 | § 6 Abs. 2 | 21.05.2008 | 01.01.2009 | geändert | 2008 S. 463 |
