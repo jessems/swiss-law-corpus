@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "177.22"
 title: "Verordnung des Grossen Rates über die Besoldung des Staatspersonals"
 lang: "de"
-version: "2012-06-30"
-source: "https://www.lexfind.ch/tolv/91372/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/91377/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18370"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung des Grossen Rates über die Besoldung des
 Staatspersonals (Besoldungsverordnung)
-vom 18. November 1998 (Stand 30. Juni 2012)
+vom 18. November 1998 (Stand 1. August 2013)
 
 1. Allgemeine Bestimmungen
 1.1. Grundlagen
@@ -265,9 +265,9 @@ Kanton kann verlangen, dass ihm diese direkt ausbezahlt werden.
 § 22 *
 Schwangerschaft und Mutterschaft
 1 Mitarbeiterinnen, welche die Voraussetzungen für die Mutterschaftsentschädigung
-gemäss dem Bundesgesetz über die Erwerbsersatzordnung für Dienstleistende in Armee, Zivildienst und Zivilschutz 1) erfüllen, haben Anspruch auf 16 Wochen besoldeten Urlaub. Während des Urlaubs besteht ein Anspruch auf volle Besoldung gemäss
+gemäss dem Bundesgesetz über die Erwerbsersatzordnung für Dienstleistende in Armee, Zivildienst und Zivilschutz1) erfüllen, haben Anspruch auf 16 Wochen besoldeten Urlaub. Während des Urlaubs besteht ein Anspruch auf volle Besoldung gemäss
 dem Beschäftigungsgrad vor der Niederkunft. *
-2 Der Urlaub beginnt in der Regel zwei Wochen vor dem ärztlich bestimmten Nie derkunftstermin.
+2 Der Urlaub beginnt in der Regel zwei Wochen vor dem ärztlich bestimmten Niederkunftstermin.
 3 … *
 4 Der Regierungsrat regelt insbesondere:
 1.
@@ -305,9 +305,7 @@ nicht erreicht ist.
 2 Ersatzeinkünfte aus Erwerbstätigkeit oder Sozialversicherung werden an die Besoldung angerechnet.
 § 25
 Besoldungsnachgenuss
-1 Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird den Hinterbliebenen,
-deren Versorgung der verstorbenen Person oblag, die Besoldung bis zum Ende des
-dritten Monats, der dem Sterbemonat folgt, weiter ausbezahlt.
+1 Beim Tod einer Mitarbeiterin oder eines Mitarbeiters wird den Hinterbliebenen, deren Versorgung der verstorbenen Person oblag, die Besoldung bis zum Ende des dritten Monats, der dem Sterbemonat folgt, weiter ausbezahlt.
 § 26
 Personalhilfsfonds
 1 Der Kanton führt einen Personalhilfsfonds.
@@ -351,9 +349,8 @@ Mitwirkung
 1 Das Personalamt sorgt nach den Weisungen des Regierungsrates für den Vollzug
 dieser Verordnung nach einheitlichen Grundsätzen.
 2 Der Regierungsrat wählt eine Personalkommission. Er legt ihre Aufgaben und Befugnisse fest.
-3 Der Dachverband der Personalverbände ist das Bindeglied zwischen den Personalverbänden und dem Regierungsrat und als solcher ständiger Verhandlungspartner.
-Er wird in grundlegenden Personalfragen und vor Änderungen personalrechtlicher
-Bestimmungen frühzeitig informiert und zur Vernehmlassung eingeladen. *
+3 Der Dachverband der Personalverbände ist das Bindeglied zwischen den Personalverbänden und dem Regierungsrat und als solcher ständiger Verhandlungspartner. Er
+wird in grundlegenden Personalfragen und vor Änderungen personalrechtlicher Bestimmungen frühzeitig informiert und zur Vernehmlassung eingeladen. *
 4 Dem Dachverband nicht angeschlossene Personalverbände, die eine eigene Rechtspersönlichkeit und Statuten haben und wesentliche Teile des betroffenen Personals
 vertreten, werden vor Änderungen der personalrechtlichen Bestimmungen, die ihre
 Mitglieder in wesentlichen Bereichen betreffen, zur Vernehmlassung eingeladen. *
@@ -392,35 +389,29 @@ die Präsidentin oder der Präsident des Obergerichtes
 2.
 die Vizepräsidentin oder der Vizepräsident des Obergerichtes
 110 %
-3.
-die übrigen vollamtlichen Mitglieder des Obergerichtes
+3. * die übrigen Mitglieder des Obergerichtes
 105 %
-4.
-die nebenamtlichen Mitglieder des Obergerichtes
-15 % bis 25 %
+4. * …
 5.
 die Präsidentin oder der Präsident des Verwaltungsgerichtes
 115 %
 6.
-die Vizepräsidentin oder der Vizepräsident des Verwaltungsgerichtes 110 %
-7.
-die übrigen Mitglieder des Verwaltungsgerichtes
-35 % bis 60 %
+die Vizepräsidentin oder der Vizepräsident des Verwaltungsgerichtes
+110 %
+7. * die übrigen Mitglieder des Verwaltungsgerichtes (Anstellungsgrad 35 % bis
+60 %)
+100 %
 
 2.2. Zentrale Justizinstanzen, Rekurskommissionen, Bezirksgerichte,
-Kindes- und Erwachsenenschutzbehörden und Kreisämter *
+Kindes- und Erwachsenenschutzbehörden sowie Friedensrichterund Betreibungsämter *
 § 34 *
 Grundbesoldungen
 1 Die Funktionen der zentralen Justizinstanzen, soweit es sich nicht um Magistratsfunktionen handelt, der Rekurskommissionen, der Bezirksgerichte, der Kindes- und
-Erwachsenenschutzbehörden und der Kreisämter werden einer Richtposition oder einer Richtpositionskette zugeordnet.
+Erwachsenenschutzbehörden sowie der Friedensrichter- und Betreibungsämter werden einer Richtposition oder einer Richtpositionskette zugeordnet. *
 2 Der Regierungsrat regelt die Besoldungen der Amtsinhaberinnen und Amtsinhaber
 entsprechend ihrer Beanspruchung unter Berücksichtigung der Geschäftslast oder
-nach festen Stundenansätzen. Für die Bezirksgerichte, die Kindes- und Erwachse nenschutzbehörden und das Zwangsmassnahmengericht sowie die Friedensrichterund Betreibungsämter stellt das Obergericht Antrag, für die Rekurskommissionen
+nach festen Stundenansätzen. Für die Bezirksgerichte, die Kindes- und Erwachsenenschutzbehörden und das Zwangsmassnahmengericht sowie die Friedensrichterund Betreibungsämter stellt das Obergericht Antrag, für die Rekurskommissionen
 das Verwaltungsgericht.
-§ 35
-Besoldungshöhe
-1 Der Regierungsrat regelt die Anfangsbesoldung unter Beachtung von Ausbildung,
-Berufs- und Lebenserfahrung sowie besonderen Kenntnissen.
 
 10
 
@@ -428,23 +419,23 @@ Besoldungsverordnung (BesVO)
 
 177.22
 
-Die Besoldungsanpassung findet erfahrungsbezogen statt. Das Ausmass wird unter
+§ 35
+Besoldungshöhe
+1 Der Regierungsrat regelt die Anfangsbesoldung unter Beachtung von Ausbildung,
+Berufs- und Lebenserfahrung sowie besonderen Kenntnissen.
+2 Die Besoldungsanpassung findet erfahrungsbezogen statt. Das Ausmass wird unter
 Berücksichtigung der jährlichen Richtlinien des Regierungsrates für das übrige
 Staatspersonal festgelegt.
 3 Funktionen mit erfahrungsbezogener Besoldungsanpassung dürfen 145 % des
 massgebenden Klassenminimums nicht überschreiten.
-4 Die Präsidentinnen und Präsidenten, Vizepräsidentinnen und Vizepräsidenten, Mitglieder und Ersatzmitglieder der Bezirksgerichte, des Zwangsmassnahmengerichtes
-und der Rekurskommissionen sowie die Präsidentinnen und Präsidenten der Kindesund Erwachsenenschutzbehörden werden auf der Basis von 145 % des Minimums
-der massgebenden Besoldungsklasse entschädigt. *
-2
-
+4 … *
 § 36
 Weiteres Personal
 1 Der Regierungsrat regelt unter Berücksichtigung der Geschäftslast den Anspruch
 auf weiteres Personal.
 2 Das weitere Personal der Gerichte und der Rekurskommissionen wird von der
 leitenden Amtsperson angestellt.
-3 Das weitere Personal wird nach den für das übrige Staatspersonal geltenden Vor schriften angestellt und besoldet.
+3 Das weitere Personal wird nach den für das übrige Staatspersonal geltenden Vorschriften angestellt und besoldet.
 4 Die Anfangsbesoldungen für das weitere Personal der Bezirksgerichte, der Kindesund Erwachsenenschutzbehörden und des Zwangsmassnahmengerichtes werden mit
 Zustimmung des zuständigen Departementes festgelegt. *
 
@@ -483,6 +474,16 @@ gewährleistet. Die künftige Anpassung der Besoldung richtet sich nach den Grun
 3 Für Mitarbeiterinnen, welche den Urlaub bei Schwangerschaft und Niederkunft vor
 dem 1. Juli 2005 antreten, richtet sich der Anspruch während der ganzen Dauer des
 Urlaubes nach bisherigem Recht.
+4 Für die Präsidentinnen und Präsidenten, Vizepräsidentinnen und Vizepräsidenten,
+Mitglieder und Ersatzmitglieder der Bezirksgerichte, des Zwangsmassnahmengerichtes und der Rekurskommissionen, die Ersatzmitglieder des Obergerichtes und
+des Verwaltungsgerichtes sowie die Präsidentinnen und Präsidenten der Kindes- und
+Erwachsenenschutzbehörden, die vor Inkrafttreten dieser Verordnung auf der Basis
+von 145 % des Minimums der massgebenden Besoldungsklasse entschädigt worden
+sind, wird die bisherige Besoldung als Besitzstand per 1. Januar 2013 gewährleistet.
+Bei einer Funktionsänderung innerhalb der gleichen Behörde verbunden mit einem
+Aufstieg in eine höhere Besoldungsklasse bildet die bisherige Besoldung die Basis
+für die weitere Besoldungsanpassung, sofern sie höher ist als die vom Regierungsrat
+für die neue Funktion festgelegte Anfangsbesoldung. Die Besoldungsanpassung erfolgt in der neuen Funktion erfahrungsbezogen. *
 § 40
 Inkrafttreten
 1 Diese Verordnung tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft2).
@@ -501,6 +502,7 @@ Besoldungsverordnung (BesVO)
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
 §1
 § 2 Abs. 1, 2.
 § 2 Abs. 1, 5.
@@ -521,10 +523,16 @@ Element
 § 31 Abs. 4
 § 33
 § 33
+§ 33 Abs. 1, 3.
+§ 33 Abs. 1, 4.
+§ 33 Abs. 1, 7.
+Titel 2.2.
 Titel 2.2.
 Titel 2.2.
 § 34
 § 34
+§ 34 Abs. 1
+§ 35 Abs. 4
 § 35 Abs. 4
 § 35 Abs. 4
 § 36 Abs. 4
@@ -534,8 +542,11 @@ Titel 2.2.
 § 39a
 § 39b
 § 39b
+§ 39b Abs. 4
+Anhang 1
 
 Beschluss
+18.11.1998
 22.10.2003
 22.10.2003
 22.10.2003
@@ -556,12 +567,18 @@ Beschluss
 22.10.2003
 28.03.2001
 21.03.2007
+12.06.2013
+12.06.2013
+12.06.2013
 17.06.2009
 29.02.2012
+12.06.2013
 17.06.2009
 29.02.2012
+12.06.2013
 17.06.2009
 29.02.2012
+12.06.2013
 28.03.2001
 17.06.2009
 29.02.2012
@@ -569,8 +586,11 @@ Beschluss
 22.10.2003
 22.10.2003
 22.06.2005
+12.06.2013
+12.06.2013
 
 Inkrafttreten
+01.01.2000
 01.06.2004
 01.06.2004
 01.06.2004
@@ -591,12 +611,18 @@ Inkrafttreten
 01.06.2004
 01.05.2001
 01.01.2008
+01.08.2013
+01.08.2013
+01.08.2013
 01.01.2011
 30.06.2012
+01.08.2013
 01.01.2011
 30.06.2012
+01.08.2013
 01.01.2011
 30.06.2012
+01.08.2013
 01.05.2001
 01.01.2011
 30.06.2012
@@ -604,8 +630,11 @@ Inkrafttreten
 01.01.2004
 01.01.2004
 01.07.2005
+01.08.2013
+01.08.2013
 
 Änderung
+Erstfassung
 geändert
 geändert
 aufgehoben
@@ -627,20 +656,30 @@ eingefügt
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
 eingefügt
 geändert
 geändert
 geändert
 eingefügt
 eingefügt
+geändert
+eingefügt
+Name und Inhalt
 geändert
 
 Amtsblatt
+ABl. 49/1998
 43/2003
 43/2003
 43/2003
@@ -661,12 +700,18 @@ Amtsblatt
 43/2003
 14/2001
 13/2007
+25/2013
+25/2013
+25/2013
 26/2009
 10/2012
+25/2013
 26/2009
 10/2012
+25/2013
 26/2009
 10/2012
+25/2013
 14/2001
 26/2009
 10/2012
@@ -674,8 +719,16 @@ Amtsblatt
 43/2003
 43/2003
 25/2005
+25/2013
+25/2013
 
 13
+
+177.22
+
+14
+
+Besoldungsverordnung (BesVO)
 
 177.22
 
@@ -856,32 +909,32 @@ Staatsanwälte und Staatsanwältinnen
 26-27
 26-27
 22-27
-26(*)
-26(*)
+26
+26
 25-26
-25(*)
-25(*)
-25(*)
-25(*)
+25
+25
+25
+25
 24-25
 24-25
 24-25
 19-25
 19-25
-24(*)
-24(*)
-24(*)
+24
+24
+24
 20-24
 20-24
 
-Fassung gemäss GRV vom 29. Februar 2012, in Kraft gesetzt auf den 30. Juni 2012.
+Fassung gemäss GRV vom 12. Juni 2013, in Kraft gesetzt auf den 1. August 2013.
 
 3
 
 177.22
 Polizei-Major
 Polizei-Hauptmann
-Nebenamtliche Mitglieder und Ersatzmitglieder der Bezirks¬gerichte
+Nebenamtliche Mitglieder und Ersatzmitglieder der Bezirksgerichte
 Mitglieder und Ersatzmitglieder der Rekurskommissionen
 Mitglieder der Kindes- und Erwachsenenschutzbehörden
 Polizei-Oberleutnant
@@ -893,14 +946,13 @@ Polizei-Wachtmeister
 Polizei-Korporal
 Polizei-Gefreiter
 Polizei-Beamter oder Polizei-Beamtin
-(*)Feste Besoldung (145 % des Minimums)
 
 4
 
 22-23
 22-23
-22(*)
-22(*)
+22
+22
 22
 20-21
 20-21
