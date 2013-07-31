@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.100"
 title: "Règlement concernant l'assurance-chômage"
 lang: "fr"
-version: "2008-04-16"
-source: "https://www.lexfind.ch/tolv/62821/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62823/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11917"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 concernant l'assurance-chômage (RAC)
 
 Etat au
-16 avril 2008
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-chômage obligatoire et l'indemnité en cas
@@ -40,9 +41,9 @@ dispositions fédérales et cantonales en matière d'assurance-chômage.
 Autorité
 compétente
 
-Art. 24) 1Le Département de l'économie (ci-après: le département) est chargé
-de l'application des dispositions fédérales et cantonales en matière
-d'assurance-chômage.
+Art. 24) 1Le Département de l'économie et de l'action sociale (ci-après: le
+département) est chargé de l'application des dispositions fédérales et
+cantonales en matière d'assurance-chômage.
 2
 
 Le service de l'emploi (ci-après: le service) exerce les pouvoirs dévolus à
@@ -60,8 +61,9 @@ a) la direction générale;
 b) la direction juridique;
 c) la direction de la formation;
 d) l'office régional de placement (ci-après: ORP) du Littoral neuchâtelois;
+o
 
-FO 2004 No 68
+FO 2004 N 68
 1)
 RS 837.0
 2)
@@ -69,7 +71,10 @@ RS 830.1
 3)
 RSN 813.10
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 5)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 16 avril 2008 (FO 2008 N° 22)
 
