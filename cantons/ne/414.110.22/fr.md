@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.22"
 title: "Règlement des études pour les formations à plein temps (quatre ans, voie CFC) de l'Ecole d'arts appliqués du Centre interrégional de formation des Montagnes neuchâteloises"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/63658/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63660/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12147"
 format: "pdf"
 ---
@@ -15,14 +15,13 @@ février
 2007
 
 Règlement
-des études pour les formations à plein temps
-(quatre ans, voie CFC) de l'Ecole d'arts appliqués du
-Centre interrégional de formation des Montagnes
-neuchâteloises
+des études pour les formations à plein temps (quatre ans,
+voie CFC) de l'Ecole d'arts appliqués du Centre
+interrégional de formation des Montagnes neuchâteloises
 
 Etat au
 er
-1 août 2011
+1 août 2013
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -60,6 +59,7 @@ d'admission
 Art. 2 1Pour être admis-e dans une formation à plein temps et en 4 ans, voie
 CFC, de l'EAA, le-la candidat-e doit remplir les conditions cumulatives
 suivantes:
+– être libéré-e de la scolarité obligatoire;
 o
 
 FO 2008 N 28
@@ -77,7 +77,6 @@ RSN 414.110.2
 1
 
 414.110.22
-– être libéré-e de la scolarité obligatoire;
 – avoir réussi le concours d'entrée.
 2
 
@@ -143,8 +142,8 @@ d'étude
 
 Art. 69) 1Une éventuelle réorientation dans une autre filière de formation en
 cours d'études est possible pour autant qu'elle respecte les directives du
-Département de l'éducation, de la culture et des sports (DECS) concernant les
-passerelles entre les filières du secondaire 2.
+Département de l'éducation et de la famille (ci-après: le département)
+concernant les passerelles entre les filières du secondaire 2.
 
 Transfert en cours
 d'étude
@@ -175,7 +174,10 @@ Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1
 2010 et A du 22 novembre 2010 (FO 2010 N° 48) avec effet au début de l'année scolaire
 2010-2011
 Teneur selon A du 22 novembre 2010 (FO 2010 N° 48) avec effet au début de l'année
-scolaire 2010-2011
+scolaire 2010-2011. Dans tout le texte, la désignation du département a été adaptée en
+application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de
+er
+la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 414.110.22
 TITRE III
@@ -290,7 +292,7 @@ En quatrième année, la moyenne annuelle de la branche "Atelier" est calculée
 sur la base des notes obtenues durant l'année.
 4
 
-Abrogé
+Abrogé.
 
 Moyenne générale Art. 13 1Au terme de chaque année scolaire, une moyenne générale annuelle
 annuelle de toutes de toutes les branches est calculée sur la base des moyennes annuelles de
@@ -462,8 +464,12 @@ recours auprès du CIFOM, direction générale, Serre 62, 2300 La Chaux-deFonds.
 2
 
 Les décisions prises dans le cadre de l'examen de fin de formation peuvent
-faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
-des sports, Château, 2001 Neuchâtel.
+faire l'objet d'un recours auprès du département.
+3
+
+Le recours doit être adressé par écrit, dans les 30 jours dès la communication
+de la décision, selon la loi sur la procédure et la juridiction administratives, du
+27 juin 197919).
 
 16)
 
@@ -474,15 +480,12 @@ Teneur selon A du 22 novembre 2010 (FO 2010 N° 48) avec effet au début de l'an
 scolaire 2010-2011
 18)
 Teneur selon A du 29 septembre 2010 (FO 2010 N° 40)
+19)
+RSN 152.130
 
 6
 
 414.110.22
-3
-
-Le recours doit être adressé par écrit, dans les 30 jours dès la communication
-de la décision, selon la loi sur la procédure et la juridiction administratives, du
-27 juin 197919).
 Abrogation
 
 Art. 24 Le présent règlement abroge le règlement des études de l'EA,
@@ -505,12 +508,10 @@ Le présent règlement entre en vigueur dès l'année scolaire 2006-
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
 
-19)
-
-RSN 152.130
-non publié
-21)
-non publié
 20)
+21)
+
+non publié
+non publié
 
 7
