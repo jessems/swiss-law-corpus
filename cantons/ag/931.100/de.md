@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "931.100"
 title: "Waldgesetz des Kantons Aargau"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/353/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/354/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/72"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 931.100
 
 Waldgesetz des Kantons Aargau (AWaG)
-Vom 1. Juli 1997 (Stand 1. Januar 2013)
+Vom 1. Juli 1997 (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 50 des Bundesgesetzes über den Wald (Waldgesetz, WaG) vom
@@ -154,7 +154,7 @@ Spezialverwaltungsgericht. *
 4
 Das Departement kann von der pflichtigen Person eine Sicherheitsleistung verlangen.
 5
-Der Kanton verwendet die Ausgleichsabgaben für Leistungen gemäss § 25.
+…*
 1
 
 3
@@ -384,11 +384,9 @@ Leistungen gemäss § 25 verpflichtet werden. Diese dürfen insgesamt 50 % der g
 1
 
 § 26a * Programmvereinbarungen mit dem Bund
-Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und beschlossenen
-Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss
-Art. 36–38 des Bundesgesetzes über den Wald (Waldgesetz, WaG) vom 4. Oktober
-1991 1).
-
+Der Regierungsrat ist im Rahmen der beschlossenen Budgetmittel und Verpflichtungskredite sowie der beschlossenen Ziele endgültig zuständig für den Abschluss
+von Programmvereinbarungen gemäss Art. 36–38 des Bundesgesetzes über den
+Wald (Waldgesetz, WaG) vom 4. Oktober 1991 1). *
 1
 
 1)
@@ -657,6 +655,8 @@ Beschluss
 24.05.2011
 06.12.2011
 06.12.2011
+05.06.2012
+05.06.2012
 
 14
 
@@ -672,6 +672,8 @@ Inkrafttreten
 01.01.2012
 01.01.2013
 01.01.2013
+01.08.2013
+01.08.2013
 
 Element
 § 30 Abs. 2
@@ -685,6 +687,8 @@ Element
 § 39 Abs. 3
 § 8 Abs. 3
 § 33 Abs. 2
+§ 8 Abs. 5
+§ 26a Abs. 1
 
 Änderung
 aufgehoben
@@ -697,6 +701,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+aufgehoben
 geändert
 
 AGS Fundstelle
@@ -711,14 +717,18 @@ AGS 2011/6-7
 AGS 2011/6-7
 AGS 2012/5-2
 AGS 2012/5-2
+AGS 2013/1-9
+AGS 2013/1-9
 
 931.100
 
 Änderungstabelle - Nach Paragraph
 Element
 § 8 Abs. 3
+§ 8 Abs. 5
 § 26 Abs. 1
 § 26a
+§ 26a Abs. 1
 § 30 Abs. 2
 § 30 Abs. 3
 § 33 Abs. 2
@@ -730,8 +740,10 @@ Element
 
 Beschluss
 06.12.2011
+05.06.2012
 24.05.2011
 26.06.2007
+05.06.2012
 11.01.2005
 11.01.2005
 06.12.2011
@@ -743,8 +755,10 @@ Beschluss
 
 Inkrafttreten
 01.01.2013
+01.08.2013
 01.01.2012
 01.01.2008
+01.08.2013
 01.08.2005
 01.08.2005
 01.01.2013
@@ -756,8 +770,10 @@ Inkrafttreten
 
 Änderung
 geändert
+aufgehoben
 geändert
 eingefügt
+geändert
 aufgehoben
 aufgehoben
 geändert
@@ -769,8 +785,10 @@ geändert
 
 AGS Fundstelle
 AGS 2012/5-2
+AGS 2013/1-9
 AGS 2011/6-7
 AGS 2007 S. 337
+AGS 2013/1-9
 AGS 2005 S. 226
 AGS 2005 S. 226
 AGS 2012/5-2
