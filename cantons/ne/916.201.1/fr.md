@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.201.1"
 title: "Arrêté concernant les mesures de lutte contre les campagnols terrestres devenant envahissants ou calamiteux"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/57986/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57988/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10972"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ devenant envahissants ou calamiteux
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 22 et 23 de la loi sur la promotion de l'agriculture, du 23 juin
@@ -162,12 +162,13 @@ mesures de lutte collective.
 
 Ils doivent informer l'office de leur organisation en lui transmettant la liste des
 membres du groupement.
-Protection de
-l'environnement
 
 2
 
-916.201.1
+152.510
+Protection de
+l'environnement
+
 Art. 16 1Les mesures de lutte collective doivent être exécutées au moyen de
 procédés qui ne portent atteinte ni aux animaux domestiques, ni à la faune
 sauvage.
@@ -221,13 +222,13 @@ jusqu'à 50% des dépenses engagées.
 Voies de recours
 
 Art. 234) Les décisions de l'office peuvent faire l'objet d'un recours auprès du
-Département de l’économie, puis au Tribunal cantonal, conformément à la loi
-sur la procédure et la juridiction administratives, du 27 juin 19795).
+Département du développement territorial et de l'environnement (ci- après: le
+département), puis au Tribunal cantonal, conformément à la loi sur la
+procédure et la juridiction administratives, du 27 juin 19795).
 
 Exécution
 
-Art. 246) Le Département de l'économie est chargé de l'exécution du présent
-arrêté.
+Art. 24 Le département est chargé de l'exécution du présent arrêté.
 
 Entrée en vigueur
 et publication
@@ -246,12 +247,14 @@ neuchâteloise.
 4)
 
 5)
-6)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010 N°51)
 er
-avec effet au 1 janvier 2011
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N°51) avec effet au 1 janvier 2011. Dans
+tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A
+fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26
+er
+juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 RSN 152.130
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 3
