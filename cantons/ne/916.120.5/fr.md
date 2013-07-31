@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.5"
 title: "Arrêté sur l'organisation et le fonctionnement d'une commission d'experts en matière de cadastre viticole"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/53130/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226268/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9992"
 format: "pdf"
 ---
@@ -19,13 +19,11 @@ sur l'organisation et le fonctionnement d'une
 commission d'experts en matière de cadastre viticole
 
 Etat au
-er
-1 janvier 2011
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'ordonnance sur la viticulture et l'importation de vin (ordonnance sur le vin),
-1)
-du 7 décembre 1998 ;
+du 7 décembre 19981);
 vu le préavis du comité interprofessionnel viti-vinicole;
 sur la proposition du conseiller d'Etat, chef du Département de l'économie
 publique,
@@ -69,42 +67,37 @@ c) l'expert viticole de la commission foncière rurale.
 2
 
 Les membres de la commission sont nommés pour une durée de quatre ans
-par le Conseil d'Etat, sur proposition du chef du Département de l'économie.
+par le Conseil d'Etat, sur proposition du chef du Département du
+développement territorial et de l'environnement (ci-après: le département).
 Fonctionnement
 1. En général
 
 Art. 43) 1Selon la nature des problèmes traités, la commission peut en outre
 s'adjoindre ponctuellement la collaboration de spécialistes qualifiés.
+
+FO 1999 No 49
+1) RS 916.140
+2) Teneur selon R du 22 juin 2009 (FO 2009 N° 25). Dans tout le texte, la désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+31), avec effet au 1er août 2013.
+3) Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
+
+1
+
+916.120.5
 2
 
 La commission peut déléguer ses compétences à cinq membres au moins
 pour examiner les affaires courantes relevant de l'article 2, lettre a. Le
 commissaire viticole de la commune concernée est obligatoirement présent.
-o
-
-FO 1999 N 49
-1)
-RS 916.140
-2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et R du 22 juin 2009 (FO 2009 N° 25)
-3)
-Teneur selon R du 22 juin 2009 (FO 2009 N° 25)
-
-1
-
-916.120.5
 3
 
 Le service de l'agriculture assure le secrétariat de la commission.
 
 2. Décisions
 
-4)
-
-1
-
-Art. 5
-Les décisions de la commission ne peuvent se fonder que sur des
+Art. 54) 1Les décisions de la commission ne peuvent se fonder que sur des
 critères techniques, à l'exclusion de toute considération économique.
 2
 
@@ -128,31 +121,23 @@ Le président ne vote pas, mais il départage en cas d'égalité.
 
 Recours
 
-5)
-
-1
-
-Art. 6
-Les décisions prises par la commission en vertu du présent
-règlement peuvent faire l'objet d'un recours auprès du Département de
-l'économie, puis du Tribunal cantonal. La loi sur la procédure et la juridiction
-administratives est applicable.
+Art. 65) 1Les décisions prises par la commission en vertu du présent
+règlement peuvent faire l'objet d'un recours auprès du département, puis du
+Tribunal cantonal. La loi sur la procédure et la juridiction administratives est
+applicable.
 2
 
 Le département saisi du recours peut faire procéder à une expertise par des
 experts choisis à l'extérieur du canton.
-6)
-
 Application
 
-Art. 7
+Art. 7 Le département est chargé du présent arrêté.
 
 Entrée en vigueur
 et publication
 
 Art. 8
 
-Le Département de l'économie est chargé du présent arrêté.
 1
 
 Le présent arrêté entre immédiatement en vigueur.
@@ -164,12 +149,8 @@ neuchâteloise.
 
 4)
 5)
-6)
 
 2
 
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
-er
-N° 51) avec effet au 1 janvier 2011
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1er janvier 2011
