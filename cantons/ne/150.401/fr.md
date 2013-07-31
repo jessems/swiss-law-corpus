@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "150.401"
 title: "Règlement d'exécution de la loi sur le guichet sécurisé unique"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/61151/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61152/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11562"
 format: "pdf"
 ---
@@ -18,10 +18,11 @@ Règlement d'exécution
 de la loi sur le guichet sécurisé unique (RELGSU)
 
 Etat au
-1er janvier 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur le guichet sécurisé unique (LGSU), du 28 septembre 2004 1);
+vu la loi sur le guichet sécurisé unique (LGSU), du 28 septembre 20041);
 sur la proposition de la conseillère d'Etat, cheffe du Département des finances
 et des affaires sociales,
 arrête:
@@ -30,10 +31,10 @@ CHAPITRE PREMIER
 Autorités compétentes
 Département
 
-Article premier2) Le Département de la justice, de la sécurité et des finances
-(ci-après: le département) est le département compétent pour assumer les
-tâches dévolues à l'Etat par la loi sur le guichet sécurisé unique (LGSU), du 28
-septembre 2004.
+Article premier2) Le Département des finances et de la santé (ci-après: le
+département) est le département compétent pour assumer les tâches dévolues
+à l'Etat par la loi sur le guichet sécurisé unique (LGSU), du 28 septembre
+2004.
 
 Exploitant
 
@@ -69,22 +70,29 @@ collaboration
 Art. 4 1L'autorité cantonale ou communale qui désire offrir des prestations
 aux utilisatrices et utilisateurs (ci-après: utilisateurs) du GSU doit avoir signé
 préalablement un contrat de collaboration avec le Conseil d’Etat.
-2
 
-Le contrat de collaboration précise les clauses organisationnelles, financières
-et techniques de collaboration entre l’autorité cantonale ou communale et
-l'Etat.
-FO 2004 No 101
+o
+
+FO 2004 N 101
 1)
 RSN 150.40
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013
 3)
 Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 
 1
 
 150.401
+2
+
+Le contrat de collaboration précise les clauses organisationnelles, financières
+et techniques de collaboration entre l’autorité cantonale ou communale et
+l'Etat.
+
 CHAPITRE 2
 Conclusion du contrat d’utilisation et représentation
 Apposition d'une
@@ -95,8 +103,8 @@ conditions suivantes :
 a) les personnes habilitées à valider l'apposition d'une signature sont pour la
 chancellerie d'Etat, la chancelière ou le chancelier ou la secrétaire ou le
 secrétaire général, pour les administrations communales, la chancelière ou
-le chancelier communal, l’administratrice ou l'administrateur communal ou la
-préposée ou le préposé communal au contrôle des habitants;
+le chancelier communal, l’administratrice ou l'administrateur communal ou
+la préposée ou le préposé communal au contrôle des habitants;
 b) les personnes physiques doivent se présenter personnellement à la
 chancellerie d'Etat ou à l'administration communale de leur domicile avec
 une pièce d'identité valable;
@@ -128,7 +136,7 @@ l’étranger.
 Apostille
 
 Art. 6a5) L’apposition de l’apostille sur les contrats signés conformément aux
-règles de la Convention de La Haye, du 5 octobre 1961 6) est autorisée pour les
+règles de la Convention de La Haye, du 5 octobre 19616) est autorisée pour les
 Suissesses et les Suisses de l’étranger habitant trop loin d’une représentation
 suisse.
 
@@ -139,11 +147,6 @@ contrat d’utilisation ou apposée, est adressé à la chancellerie d'Etat en d
 
 Après examen des conditions requises, la chancellerie d’Etat signe le contrat
 d’utilisation.
-3
-
-Un exemplaire du contrat d’utilisation est retourné à l'utilisateur et l'autre
-conservé à la chancellerie d’Etat pour inscription dans le registre des
-utilisateurs.
 
 4)
 5)
@@ -156,6 +159,11 @@ Introduit par A du 10 décembre 2007 (FO 2007 N° 94)
 RS 0.172.030.4
 
 150.401
+3
+
+Un exemplaire du contrat d’utilisation est retourné à l'utilisateur et l'autre
+conservé à la chancellerie d’Etat pour inscription dans le registre des
+utilisateurs.
 Droits d'accès
 a) chancellerie
 d'Etat
@@ -227,21 +235,22 @@ e) le type du contrat;
 f) le statut du contrat;
 g) les rôles autorisés;
 h) les prestations autorisées.
-2
-
-Le registre des utilisateurs est accessible à la chancellerie d’Etat, à l’exploitant
-et aux partenaires.
-
 7)
+
+Modifié par A du 14 novembre 2012 (FO 2012 N°46) avec effet rétroactif au 1
+2012
 
 er
 
-Modifié par A du 14 novembre 2012 (FO 2012 N°46) avec effet rétroactif au 1 décembre
-2012
+décembre
 
 3
 
 150.401
+2
+
+Le registre des utilisateurs est accessible à la chancellerie d’Etat, à l’exploitant
+et aux partenaires.
 3
 
 Tout utilisateur peut demander à consulter les informations du registre qui le
@@ -304,14 +313,14 @@ temporaire des transactions relatives au mois précédent.
 L'exploitant peut utiliser l'historique temporaire des transactions archivé à des
 fins de facturation des prestations et de statistique d'utilisation des prestations
 du GSU.
-4
-
-Après 18 mois d'archivage, l'exploitant détruit l'historique temporaire des
-transactions.
 
 4
 
 150.401
+4
+
+Après 18 mois d'archivage, l'exploitant détruit l'historique temporaire des
+transactions.
 5
 
 Aucune donnée personnelle associée aux transactions n'étant conservée,
@@ -375,10 +384,6 @@ personnes autorisées.
 
 Le Conseil d'Etat procède à l'assermentation de ces personnes avant leur
 entrée en fonction.
-6
-
-La prestation de serment s'énonce par la formule: "Je jure (ou je promets) de
-remplir fidèlement et consciencieusement les devoirs de ma charge".
 
 8)
 
@@ -387,6 +392,10 @@ Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
 5
 
 150.401
+6
+
+La prestation de serment s'énonce par la formule: "Je jure (ou je promets) de
+remplir fidèlement et consciencieusement les devoirs de ma charge".
 Serveurs
 extrêmement
 sensibles
@@ -441,7 +450,7 @@ du 20 janvier 198210).
 L'émolument perçu pour la légalisation de la signature par les juges du
 Tribunal d'instance est déterminé par l'article 23, lettre b, de l'arrêté temporaire
 fixant les tarifs des frais, des émoluments de chancellerie et des dépens en
-matière civile, pénale et administrative du 22 décembre 2010 11).
+matière civile, pénale et administrative du 22 décembre 201011).
 Gestion
 administrative
 
@@ -453,7 +462,6 @@ l’envoi des droits d’accès.
 Pour chaque attribution de droits d’accès supplémentaires aux personnes
 dûment autorisées par les utilisateurs signataires des personnes morales, un
 émolument de 20 francs sera perçu par la chancellerie d’Etat.
-
 9)
 
 er
@@ -481,8 +489,11 @@ aux utilisateurs, sur la base d'émoluments déterminés.
 
 Ces coûts font l'objet d'une réglementation spéciale.
 
-Emoluments dus Art. 24 Le contrat de collaboration fixe les émoluments dus par le partenaire
-par les partenaires à l’exploitant.
+Emoluments dus Art. 24
+par les partenaires
+
+Le contrat de collaboration fixe les émoluments dus par le partenaire
+à l’exploitant.
 
 CHAPITRE 7
 Dispositions finales
@@ -498,7 +509,7 @@ Art. 26
 
 1
 
-Le présent règlement entre en vigueur le 1 er janvier 2005.
+Le présent règlement entre en vigueur le 1er janvier 2005.
 
 2
 
