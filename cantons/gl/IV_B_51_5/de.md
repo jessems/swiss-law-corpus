@@ -3,287 +3,238 @@ jurisdiction: "GL"
 number: "IV B/51/5"
 title: "Schulordnung der Kaufmännischen Berufsfachschule Glarus"
 lang: "de"
-version: "2008-11-01"
-source: "https://www.lexfind.ch/tolv/32798/de"
+version: "2013-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/5/versions/1020/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6721"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Glarus
-1995
-
 IV B/51/5
 
-Schulordnung der Kaufmännischen Berufsfachschule
-Glarus
+Schulordnung der Kaufmännischen Berufsfachschule Glarus
+
 (Schulordnung KBS Glarus)
+
+Vom 08.09.2008 (Stand 01.08.2013)
+
 (Erlassen von der Aufsichtskommission am 8. September 2008)
+
 (Genehmigt durch den Regierungsrat am 14. Oktober 2008)
 
-I. Lernende
-Art. 1
-Unterricht
-1 Der Besuch des Unterrichts ist Teil des Lehrverhältnisses und daher voll-
+# 1. Lernende
 
-ständig zu besuchen.
-2 Lernende ohne Lehrverhältnis können zum Unterricht zugelassen werden.
-Sie entrichten einen Semesterbeitrag von 800 Franken.
-Art. 2
-Absenzen
-1 Alle Absenzen sind innerhalb von 20 Kalendertagen nach Ablauf der Abwe-
+###### Art. 1 Unterricht
 
-senheit zu entschuldigen. Der Eintrag im Absenzenheft muss vom Lehrbetrieb und gegebenenfalls von den gesetzlichen Vertretern unterschrieben
-sein.
-2 Für voraussehbare Absenzen ist der Schulleitung mindestens acht Tage im
-Voraus ein vom Lehrbetrieb und gegebenenfalls vom gesetzlichen Vertreter
-unterschriebenes Gesuch oder ein Aufgebot einzureichen.
-3
-Bei unentschuldigten Absenzen erfolgt eine Meldung an das Lehrgeschäft
-und es wird eine Busse erhoben.
-4 Nicht als Entschuldigungsgründe gelten namentlich Arzt- und Therapiebesuche, Arbeit im Lehrgeschäft und Ferienverlängerungen.
-Art. 3
-Verspätungen
-1 Bei
+<sup>1</sup> Der Besuch des Unterrichts ist Teil des Lehrverhältnisses und daher vollständig zu besuchen.
 
-Verspätungen zieht die Lehrperson umgehend eine Busse ein und
-nimmt einen Eintrag ins Klassenbuch vor.
-2 Bei mehr als drei Verspätungen pro Quartal erfolgt eine Meldung an das
-Lehrgeschäft.
-Art. 4
-Hausordnung
-1 Sauberkeit, Ruhe, Ordnung sowie respektvolles Verhalten sind Pflicht für
+<sup>2</sup> Lernende ohne Lehrverhältnis können zum Unterricht zugelassen werden. Sie entrichten einen Semesterbeitrag von 800 Franken.
 
-alle.
-1. 7. 2009 – 34
+###### Art. 2 Absenzen
 
-1
+<sup>1</sup> Alle Absenzen sind innerhalb von 30 Kalendertagen nach Ablauf der Abwesenheit zu entschuldigen. Der Eintrag im Absenzenheft muss vom Lehrbetrieb und gegebenenfalls von den gesetzlichen Vertretern unterschrieben sein. \*
 
-IV B/51/5
+<sup>2</sup> Für voraussehbare Absenzen ist der Schulleitung mindestens acht Tage im Voraus ein vom Lehrbetrieb und gegebenenfalls vom gesetzlichen Vertreter unterschriebenes Gesuch oder ein Aufgebot einzureichen.
 
-Kaufmännische Berufsfachschule – Schulordnung
+<sup>3</sup> Bei unentschuldigten Absenzen erfolgt eine Meldung an das Lehrgeschäft und es wird eine Busse erhoben.
 
-2 Es gilt absolutes Rauch-, Drogen- und Alkoholverbot.
-3
-Mobiltelefone sind während des Unterrichts auszuschalten und ausser
-Sichtweite zu versorgen.
-4 Essen und Trinken ist in den Schulzimmern grundsätzlich verboten. Der
-Konsum von Getränken in verschliessbaren Behältnissen kann von der
-jeweiligen Lehrperson zugelassen werden.
-5
-Beschädigungen sind umgehend dem Hausdienst, einer Lehrperson oder
-der Schulleitung zu melden. Für Beschädigungen werden die Verursacher
-belangt.
-6 Für Verlust und Beschädigung von privaten Gegenständen übernimmt die
-Schule keine Haftung.
-7
-Die Weisungen von Schulleitung, Lehrpersonen und Hausdienst sind zu
-befolgen.
-8 Verstösse gegen die Hausordnung werden mit Sanktionen oder Bussen
-belegt.
+<sup>4</sup> Nicht als Entschuldigungsgründe gelten namentlich Arzt- und Therapiebesuche, Arbeit im Lehrgeschäft und Ferienverlängerungen.
 
-Art. 5
-Sanktionen und Bussen
-1 Mit
+###### Art. 3 Verspätungen
 
-Sanktionen und Bussen werden die Lernenden zur Einhaltung der
-Schulordnung angehalten.
-2 Verstösse werden wie folgt geahndet:
-a. Mit einer Busse von 5 Franken werden belegt: Verspätungen bis 15 Minuten, Vergessen von Schulmaterial und Hausaufgaben.
-b. Mit einer Busse von 10 Franken werden belegt: Verspätungen über 15 Minuten, Verstösse gegen die Hausordnung.
-c. Mit einer Busse von 15 Franken werden belegt: unentschuldigte Absenzen pro Lektion bis maximal 75 Franken pro Absenz. Die Wegweisung aus
-dem Unterricht gilt als unentschuldigte Absenz.
-d. Die Bussengelder werden auf ein separates Konto verbucht und für
-Schulanlässe verwendet.
-e. Zahlungsverzüge ziehen Sanktionen nach sich.
-f. Mit einer schriftlichen Androhung auf Verweis werden belegt: sich wiederholende kleinere und alle grösseren Verstösse gegen die Schulordnung,
-namentlich absichtliches Fernbleiben vom Unterricht und Stören des
-Unterrichts.
-g. Weiterführende Sanktionen sind: schriftlicher Verweis an den Lernenden
-mit Kopie an das Lehrgeschäft, gegebenenfalls die gesetzliche Vertretung, die Fachstelle für Berufsbildung sowie Antrag auf Auflösung des
-Lehrverhältnisses an die zuständigen Behörden mit gleichzeitiger Orientierung aller Lehrvertragsparteien.
-h. Verstösse gegen das Betäubungsmittelgesetz gelten als grobe Verstösse
-und werden zusätzlich den Strafbehörden gemeldet.
-2
+<sup>1</sup> Bei Verspätungen zieht die Lehrperson umgehend eine Busse ein und nimmt einen Eintrag ins Klassenbuch vor.
 
-Kaufmännische Berufsfachschule – Schulordnung
+<sup>2</sup> Bei mehr als drei Verspätungen pro Quartal erfolgt eine Meldung an das Lehrgeschäft.
 
-IV B/51/5
+###### Art. 4 Hausordnung
 
-Art. 6
-Rechtsmittel
-Einsprachen sind schriftlich und begründet innert zehn Tagen nach Eröffnung an die zuständige Instanz zu richten.
-Art. 7
-Mitsprache
-Die Lernenden können sich jederzeit mit Anliegen an die Lehrpersonen oder
-die Schulleitung wenden.
-Art. 8
-Lehrmittel
-Lehrmittel werden von der Schule bestimmt, beschafft und den Lernenden
-in Rechnung gestellt.
-Art. 9
-Materialgeld
-Für Fotokopien und sonstiges abgegebenes Schulmaterial wird den Lernenden ein Materialgeld von 30 Franken jährlich in Rechnung gestellt.
-Art. 10
-Unterstützung
-Lernenden mit privaten und schulischen Problemen steht mit dem helppoint KSD eine Anlaufstelle zur Verfügung.
+<sup>1</sup> Sauberkeit, Ruhe, Ordnung sowie respektvolles Verhalten sind Pflicht für alle.
 
-II. Lehrpersonen
-Art. 11
-Rechte und Pflichten
-1 Die
+<sup>2</sup> Es gilt absolutes Rauch-, Drogen- und Alkoholverbot.
 
-Rechte und Pflichten der Lehrpersonen sind in der übergeordneten
-Gesetzgebung festgehalten. Insbesondere gelten das eidgenössische
-Berufsbildungsgesetz und die Berufsbildungsverordnung, das kantonale
-Einführungsgesetz zum Berufsbildungsgesetz 1), die landrätliche Verordnung
-über die Berufsbildung 2), die regierungsrätliche Verordnung über die Berufsfachschulen 3), die Lohnverordnung 4) und die Reglemente der Pensionskasse
-des Kantons Glarus 5).
-1) GS IV B/51/1
-2) GS IV B/51/2
-3) GS IV B/51/3
-4) GS II C/1/1
-5)
+<sup>3</sup> Mobiltelefone sind während des Unterrichts auszuschalten und ausser Sichtweite zu versorgen.
 
-GS II D
+<sup>4</sup> Essen und Trinken ist in den Schulzimmern grundsätzlich verboten. Der Konsum von Getränken in verschliessbaren Behältnissen kann von der jeweiligen Lehrperson zugelassen werden.
 
-1. 7. 2009 – 34
+<sup>5</sup> Beschädigungen sind umgehend dem Hausdienst, einer Lehrperson oder der Schulleitung zu melden. Für Beschädigungen werden die Verursacher belangt.
 
-3
+<sup>6</sup> Für Verlust und Beschädigung von privaten Gegenständen übernimmt die Schule keine Haftung.
 
-IV B/51/5
+<sup>7</sup> Die Weisungen von Schulleitung, Lehrpersonen und Hausdienst sind zu befolgen.
 
-Kaufmännische Berufsfachschule – Schulordnung
+<sup>8</sup> Verstösse gegen die Hausordnung werden mit Sanktionen oder Bussen belegt.
 
-2 Das Leitbild der Schule ist verbindlich, die Weisungen der Schulleitung
+###### Art. 5 Sanktionen und Bussen
 
-sind zu befolgen.
-3 Der Unterricht ist gemäss Stundenplan und Lehrplan zu erteilen.
-4 Die Unterrichtssprache ist die Standardsprache.
-5 Die Lernenden sind mit Sie anzusprechen.
-6 Der Arbeitsauftrag umfasst das Erteilen der Unterrichtslektionen und die
-mit dem Schulbetrieb zusammenhängenden zusätzlichen Arbeiten.
-7 Die Lehrpersonen werden durch die Schulleitung regelmässig über die für
-sie relevanten Vorgänge und Entscheidungen informiert.
-8 Die Lehrpersonen haben die Vorgaben der qualitätsfördernden Massnahmen zu befolgen und bei der Schulentwicklung mitzuwirken.
-Art. 12
-Mitsprache
-Die Lehrpersonen können über die Fachschaft, über die Konferenzen und
-über die Mitarbeitendenvertretung in der Aufsichtskommission Anträge an
-Schulleitung und Aufsichtskommission stellen.
-Art. 13
-Noten und Zeugnisse
-1
+<sup>1</sup> Mit Sanktionen und Bussen werden die Lernenden zur Einhaltung der Schulordnung angehalten.
 
-Schriftliche Prüfungen werden in der Regel eine Woche im Voraus angesagt.
-Die Zeugnisnote basiert auf Prüfungen, deren Zahl sich aus der Anzahl
-erteilter Wochenlektionen + eins zusammensetzt. In den Sprachfächern
-muss zusätzlich mindestens eine mündliche Note gesetzt werden.
-3
-Im Ermessen der Fachlehrperson kann die Zeugnisnote innerhalb von
-0,5 Punkten auf die nächste halbe Note auf- oder abgerundet werden.
-4 Zeugnisnoten werden mit den Lernenden besprochen.
-2
+<sup>2</sup> Verstösse werden wie folgt geahndet:
 
-Art. 14
-Exkursionen
-1
-Sofern sinnvoll, kann der Unterricht durch Exkursionen vertieft werden. Die
-Schulleitung entscheidet über Durchführung und Kostenbeteiligung.
-2 Auf allen Exkursionen gelten sinngemäss die Bestimmungen der Haus-,
-Absenzen- und Disziplinarordnung.
-3 Exkursionen können auch ausserhalb der regulären Schultage stattfinden,
-die Lehrgeschäfte sind in diesem Falle rechtzeitig zu informieren.
+- a. Mit einer Busse von 5 Franken werden belegt: Verspätungen bis 15 Minuten, Vergessen von Schulmaterial und Hausaufgaben.
+- b. Mit einer Busse von 10 Franken werden belegt: Verspätungen über 15 Minuten, Verstösse gegen die Hausordnung.
+- c. \* Mit einer Busse von 20 Franken werden belegt: unentschuldigte Absenzen pro Lektion bis maximal 80 Franken pro Absenz. Die Wegweisung aus dem Unterricht gilt als unentschuldigte Absenz.
+- c1. \* Mit einer Busse von 40 Franken werden belegt: Plagiatsversuche, Betrugsversuche bei Prüfungen.
+- d. Die Bussengelder werden auf ein separates Konto verbucht und für Schulanlässe verwendet.
+- e. Zahlungsverzüge ziehen Sanktionen nach sich.
+- f. Mit einer schriftlichen Androhung auf Verweis werden belegt: sich wiederholende kleinere und alle grösseren Verstösse gegen die Schulordnung, namentlich absichtliches Fernbleiben vom Unterricht und Stören des Unterrichts.
+- g. Weiterführende Sanktionen sind: schriftlicher Verweis an den Lernenden mit Kopie an das Lehrgeschäft, gegebenenfalls die gesetzliche Vertretung, die Fachstelle für Berufsbildung sowie Antrag auf Auflösung des Lehrverhältnisses an die zuständigen Behörden mit gleichzeitiger Orientierung aller Lehrvertragsparteien.
+- h. Verstösse gegen das Betäubungsmittelgesetz gelten als grobe Verstösse und werden zusätzlich den Strafbehörden gemeldet.
 
-Art. 15
-Anschaffungen
-Für fachspezifische Anschaffungen steht den Fachschaften ein Budget zur
-Verfügung.
-4
+###### Art. 6 Rechtsmittel
 
-Kaufmännische Berufsfachschule – Schulordnung
+<sup>1</sup> Einsprachen sind schriftlich und begründet innert zehn Tagen nach Eröffnung an die zuständige Instanz zu richten.
 
-IV B/51/5
+###### Art. 7 Mitsprache
 
-Art. 16
-Konferenz der Lehrkräfte
-1
+<sup>1</sup> Die Lernenden können sich jederzeit mit Anliegen an die Lehrpersonen oder die Schulleitung wenden.
 
-Die Konferenz der Lehrkräfte wird von der Schulleitung einberufen und
-geleitet.
-2
-Sie findet mindestens zweimal jährlich statt.
-3 Sie kann Anträge zuhanden von Schulleitung und Aufsichtskommission
-stellen.
-4
-Die Teilnahme ist für alle Lehrpersonen obligatorisch.
+###### Art. 8 Lehrmittel
 
-III. Schulleitung
-Art. 17
-Zusammensetzung
-Die Schulleitung besteht aus Rektorat und Prorektorat und kann bei Bedarf
-erweitert werden.
-Art. 18
-Aufgaben
-1 Die Schulleitung ist verantwortlich für die operative Leitung der Schule.
+<sup>1</sup> Lehrmittel werden von der Schule bestimmt, beschafft und den Lernenden in Rechnung gestellt.
 
-Es bestehen Pflichtenhefte.
-2
-Die Schulleitung kann Aufgaben delegieren.
-Art. 19
-Qualitätsmanagement
-1
+###### Art. 9 Materialgeld
 
-Die Schulleitung ist verantwortlich für die Schulentwicklung und Qualitätssicherung.
-2 Im Rahmen des Qualitätssystems werden die Lehrpersonen jährlich beurteilt. Die Beurteilung basiert auf Schulbesuchen, Schülerbefragungen,
-Selbstbeurteilungen und Personalgespräch. Die Schulleitung befindet über
-geeignete Massnahmen.
-Art. 20
-Information
-Die Schulleitung stellt mit geeigneten Mitteln eine regelmässige und zielorientierte Information aller Anspruchsgruppen sicher.
+<sup>1</sup> Für Fotokopien und sonstiges abgegebenes Schulmaterial wird den Lernenden ein Materialgeld von 30 Franken jährlich in Rechnung gestellt.
 
-1. 7. 2009 – 34
+###### Art. 10 Unterstützung
 
-5
+<sup>1</sup> Lernenden mit privaten und schulischen Problemen steht mit dem help-point KSD eine Anlaufstelle zur Verfügung.
 
-IV B/51/5
+# 2. Lehrpersonen
 
-Kaufmännische Berufsfachschule – Schulordnung
+###### Art. 11 Rechte und Pflichten
 
-IV. Allgemeiner Schulbetrieb
-Art. 21
-Stundenplan
-1
+<sup>1</sup> Die Rechte und Pflichten der Lehrpersonen sind in der übergeordneten Gesetzgebung festgehalten. Insbesondere gelten das eidgenössische Berufsbildungsgesetz und die Berufsbildungsverordnung, das kantonale Einführungsgesetz zum Berufsbildungsgesetz[^1], die landrätliche Verordnung über die Berufsbildung[^2], die regierungsrätliche Verordnung über die Berufsfachschulen[^3], die Lohnverordnung[^4] und die Reglemente der Pensionskasse des Kantons Glarus[^5].
 
-Die Schulleitung erlässt den Stundenplan.
+<sup>2</sup> Das Leitbild der Schule ist verbindlich, die Weisungen der Schulleitung sind zu befolgen.
 
-2 Der Stundenplan ist vollumfänglich und pünktlich einzuhalten.
+<sup>3</sup> Der Unterricht ist gemäss Stundenplan und Lehrplan zu erteilen.
 
-Art. 22
-Mitarbeitendenanlässe
-Es werden Anlässe organisiert, die der Weiterbildung oder der Teamentwicklung dienen.
-Art. 23
-Schulanlässe
-Es können gesamtschulische Anlässe organisiert werden.
-Art. 24
-Ferien- und Brückentage
-Die Schulzeiten richten sich nach dem Ferienplan der Volksschule des Kantons Glarus.
-Art. 25
-Schulschluss vor Feiertagen
-Der Schulschluss vor Feiertagen ist generell um 16.10 Uhr.
+<sup>4</sup> Die Unterrichtssprache ist die Standardsprache.
 
-V. Schlussbestimmungen
-Art. 26
-Aufhebung bisherigen Rechts
-Diese Schulordnung ersetzt die Schulordnung vom 29. November 1984 der
-Berufsschule des Kaufmännischen Vereins Glarus.
-2
-Sie ersetzt sämtliche bestehenden Bestimmungen in den Bereichen der
-Organisation (sofern nicht in übergeordneten Erlassen geregelt) sowie der
-Absenzen- und Disziplinarordnung.
-1
+<sup>5</sup> Die Lernenden sind mit Sie anzusprechen.
 
-Art. 27
-Inkrafttreten
-Diese Schulordnung tritt am 1. November 2008 in Kraft.
+<sup>6</sup> Der Arbeitsauftrag umfasst das Erteilen der Unterrichtslektionen und die mit dem Schulbetrieb zusammenhängenden zusätzlichen Arbeiten.
 
-6
+<sup>7</sup> Die Lehrpersonen werden durch die Schulleitung regelmässig über die für sie relevanten Vorgänge und Entscheidungen informiert.
+
+<sup>8</sup> Die Lehrpersonen haben die Vorgaben der qualitätsfördernden Massnahmen zu befolgen und bei der Schulentwicklung mitzuwirken.
+
+###### Art. 12 Mitsprache
+
+<sup>1</sup> Die Lehrpersonen können über die Fachschaft, über die Konferenzen und über die Mitarbeitendenvertretung in der Aufsichtskommission Anträge an Schulleitung und Aufsichtskommission stellen.
+
+###### Art. 13 Noten und Zeugnisse
+
+<sup>1</sup> Schriftliche Prüfungen werden in der Regel eine Woche im Voraus angesagt.
+
+<sup>2</sup> Die Zeugnisnote basiert auf Prüfungen, deren Zahl sich aus der Anzahl erteilter Wochenlektionen + eins zusammensetzt. In den Sprachfächern muss zusätzlich mindestens eine mündliche Note gesetzt werden.
+
+<sup>3</sup> Im Ermessen der Fachlehrperson kann die Zeugnisnote innerhalb von 0,5 Punkten auf die nächste halbe Note auf- oder abgerundet werden.
+
+<sup>4</sup> Zeugnisnoten werden mit den Lernenden besprochen.
+
+###### Art. 14 Exkursionen
+
+<sup>1</sup> Sofern sinnvoll, kann der Unterricht durch Exkursionen vertieft werden. Die Schulleitung entscheidet über Durchführung und Kostenbeteiligung.
+
+<sup>2</sup> Auf allen Exkursionen gelten sinngemäss die Bestimmungen der Haus-, Absenzen- und Disziplinarordnung.
+
+<sup>3</sup> Exkursionen können auch ausserhalb der regulären Schultage stattfinden, die Lehrgeschäfte sind in diesem Falle rechtzeitig zu informieren.
+
+###### Art. 15 Anschaffungen
+
+<sup>1</sup> Für fachspezifische Anschaffungen steht den Fachschaften ein Budget zur Verfügung.
+
+###### Art. 16 Konferenz der Lehrkräfte
+
+<sup>1</sup> Die Konferenz der Lehrkräfte wird von der Schulleitung einberufen und geleitet.
+
+<sup>2</sup> Sie findet mindestens zweimal jährlich statt.
+
+<sup>3</sup> Sie kann Anträge zuhanden von Schulleitung und Aufsichtskommission stellen.
+
+<sup>4</sup> Die Teilnahme ist für alle Lehrpersonen obligatorisch.
+
+# 3. Schulleitung
+
+###### Art. 17 Zusammensetzung
+
+<sup>1</sup> Die Schulleitung besteht aus Rektorat und Prorektorat und kann bei Bedarf erweitert werden.
+
+###### Art. 18 Aufgaben
+
+<sup>1</sup> Die Schulleitung ist verantwortlich für die operative Leitung der Schule. Es bestehen Pflichtenhefte.
+
+<sup>2</sup> Die Schulleitung kann Aufgaben delegieren.
+
+###### Art. 19 Qualitätsmanagement
+
+<sup>1</sup> Die Schulleitung ist verantwortlich für die Schulentwicklung und Qualitätssicherung.
+
+<sup>2</sup> Im Rahmen des Qualitätssystems werden die Lehrpersonen jährlich beurteilt. Die Beurteilung basiert auf Schulbesuchen, Schülerbefragungen, Selbstbeurteilungen und Personalgespräch. Die Schulleitung befindet über geeignete Massnahmen.
+
+###### Art. 20 Information
+
+<sup>1</sup> Die Schulleitung stellt mit geeigneten Mitteln eine regelmässige und zielorientierte Information aller Anspruchsgruppen sicher.
+
+# 4. Allgemeiner Schulbetrieb
+
+###### Art. 21 Stundenplan
+
+<sup>1</sup> Die Schulleitung erlässt den Stundenplan.
+
+<sup>2</sup> Der Stundenplan ist vollumfänglich und pünktlich einzuhalten.
+
+###### Art. 22 Mitarbeitendenanlässe
+
+<sup>1</sup> Es werden Anlässe organisiert, die der Weiterbildung oder der Teamentwicklung dienen.
+
+###### Art. 23 Schulanlässe
+
+<sup>1</sup> Es können gesamtschulische Anlässe organisiert werden.
+
+###### Art. 24 Ferien- und Brückentage
+
+<sup>1</sup> Die Schulzeiten richten sich nach dem Ferienplan der Volksschule des Kantons Glarus.
+
+###### Art. 25 Schulschluss vor Feiertagen
+
+<sup>1</sup> Der Schulschluss vor Feiertagen ist generell um 16.10 Uhr.
+
+# 5. Schlussbestimmungen
+
+###### Art. 26 Aufhebung bisherigen Rechts
+
+<sup>1</sup> Diese Schulordnung ersetzt die Schulordnung vom 29. November 1984 der Berufsschule des Kaufmännischen Vereins Glarus.
+
+<sup>2</sup> Sie ersetzt sämtliche bestehenden Bestimmungen in den Bereichen der Organisation (sofern nicht in übergeordneten Erlassen geregelt) sowie der Absenzen- und Disziplinarordnung.
+
+###### Art. 27 Inkrafttreten
+
+<sup>1</sup> Diese Schulordnung tritt am 1. November 2008 in Kraft.
+
+SBE XI/1 34
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| 08.09.2008 | 01.11.2008 | Erlass | Erstfassung | SBE XI/1 34 |
+| 04.03.2013 | 01.08.2013 | Art. 2 Abs. 1 | geändert | SBE 2013 25 |
+| 04.03.2013 | 01.08.2013 | Art. 5 Abs. 2, c. | geändert | SBE 2013 25 |
+| 04.03.2013 | 01.08.2013 | Art. 5 Abs. 2, c1. | eingefügt | SBE 2013 25 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
+|---|---|---|---|---|
+| Erlass | 08.09.2008 | 01.11.2008 | Erstfassung | SBE XI/1 34 |
+| Art. 2 Abs. 1 | 04.03.2013 | 01.08.2013 | geändert | SBE 2013 25 |
+| Art. 5 Abs. 2, c. | 04.03.2013 | 01.08.2013 | geändert | SBE 2013 25 |
+| Art. 5 Abs. 2, c1. | 04.03.2013 | 01.08.2013 | eingefügt | SBE 2013 25 |
+
+[^1]: GS IV B/51/1
+[^2]: GS IV B/51/2
+[^3]: GS IV B/51/3
+[^4]: GS II C/1/1
+[^5]: GS II D
