@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.122.10"
 title: "Règlement de la filière du certificat de culture générale de l'Ecole supérieure Numa-Droz du Lycée Jean-Piaget"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/58135/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58137/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10998"
 format: "pdf"
 ---
@@ -18,8 +18,9 @@ Règlement
 de la filière du certificat de culture générale de l'Ecole
 supérieure Numa-Droz du Lycée Jean-Piaget
 
-Etat en
-août 2012
+Etat au
+er
+1 août 2013
 
 La conseillère d'Etat, cheffe du Département de l'éducation, de la culture et
 des sports de la République et Canton de Neuchâtel,
@@ -50,7 +51,7 @@ Sont admis-e-s en filière de certificat de culture générale les élèves:
 
 – de la section maturités qui remplissent les conditions de promotion;
 – de la section moderne qui remplissent les conditions de promotion au terme
-des premier et second semestres de 11 e année et ont un total de 18 points
+des premier et second semestres de 11e année et ont un total de 18 points
 au moins dans le groupe I (français, allemand, anglais ou italien et
 mathématiques);
 – de la section moderne qui ont réussi l'examen d'admission et sont promu-es en fin de 11e année avec un total de 18 points au moins dans le groupe I;
@@ -62,11 +63,14 @@ promu-e-s au terme du premier et du second semestres de raccordement
 avec un total de 18 points au moins dans les disciplines suivantes: français,
 allemand, anglais et mathématiques;
 
-FO 2006 No 6
+o
+
+FO 2006 N 6
 1)
 Teneur selon A du 12 décembre 2010 (FO 2010 N° 51) avec effet au 12 décembre 2010, A
 du 13 juillet 2011 (FO 2011 N° 32) et A du 26 octobre 2011 (FO 2011 N° 43) avec effet
-rétroactif au 1er août 2011
+er
+rétroactif au 1 août 2011
 
 1
 
@@ -84,7 +88,7 @@ d'admission
 Art. 32) 1Peuvent se présenter à un examen d'admission qui porte sur le
 français, l'allemand, l'anglais ou l'italien et les mathématiques, les élèves
 provenant:
-– de la section moderne qui au terme du premier semestre de 11 e année ne
+– de la section moderne qui au terme du premier semestre de 11e année ne
 remplissent pas les conditions énumérées à l'article 2;
 – de la section préprofessionnelle qui au terme du premier semestre de 11e
 année ont un total de 20 points en français, allemand, anglais et
@@ -125,7 +129,7 @@ Art. 3a3)
 Sont admis conditionnellement:
 
 – les élèves provenant de la section moderne qui remplissent les conditions
-énumérées à l'article 2 au terme du premier semestre de 11 e année ou qui
+énumérées à l'article 2 au terme du premier semestre de 11e année ou qui
 ont réussi l'examen d'admission, mais sont promu-e-s en fin de 11e année
 avec un total de moins de 18 points dans le groupe I;
 – les élèves provenant de la section préprofessionnelle qui ont réussi
@@ -754,12 +758,12 @@ Art. 43
 
 10)
 
-Autres passerelles Art. 44
+Autres passerelles
 
-Les autres passerelles entre les différentes formations
+Art. 4411) Les autres passerelles entre les différentes formations
 postobligatoires sont possibles pour autant qu'elles respectent les directives du
-Département de l'éducation, de la culture et des sports (DECS) concernant les
-passerelles entre les filières du secondaire 2.
+Département de l'éducation et de la famille (ci-après: le département)
+concernant les passerelles entre les filières du secondaire 2.
 
 Cas particuliers
 
@@ -769,23 +773,25 @@ VIII. Dispositions finales
 Recours
 
 Art. 46 Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de l'éducation, de la culture et
-des sports (DECS) selon la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 197911).
-
+faire l'objet d'un recours auprès du département selon la loi sur la procédure et
+la juridiction administratives (LPJA), du 27 juin 197912).
 9)
 
 Teneur selon A du 20 août 2007 (FO 2008 N° 28)
 Abrogé par A du 4 septembre 2012 (FO 2012 N° 37) avec effet au début de l'année scolaire
 2012-2013
 11)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+12)
 RSN 152.130
 10)
 
 10
 
 411.122.10
-
 Entrée en vigueur
 
 Art. 47 1Le présent règlement entre en vigueur au début de l'année scolaire
