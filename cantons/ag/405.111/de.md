@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "405.111"
 title: "Verordnung über die Schuldienste"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/3676/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/3677/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1092"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Schuldienste *
-Vom 25. April 1988 (Stand 1. Januar 2013)
+Vom 25. April 1988 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 60a Abs. 2 und 3 sowie 61 Abs. 2 und 3 des Schulgesetzes vom
@@ -124,22 +124,21 @@ Der Leistungserbringer erstattet dem Departement Bildung, Kultur und Sport minde
 Finanzierungsgrundsätze
 a) Kosten-/ Leistungsrechnung
 1
-Der Leistungserbringer führt eine Kosten-/Leistungsrechnung als Grundlage für
-die Berechnung, Überwachung und Abrechnung des Globalbeitrags im Rahmen des
-Leistungsvertrags sowie für die betriebswirtschaftliche Führung.
+Der Leistungserbringer führt eine Kosten- und Leistungsrechnung als Grundlage
+für die Berechnung, Überwachung und Abrechnung des Kantonsbeitrags im Rahmen
+des Leistungsvertrags sowie für die betriebswirtschaftliche Führung. *
 § 15a * b) Überschussverteilung
-Weist der Saldo der laufenden Rechnung am Ende des Budgetjahrs einen Überschuss aus, ist dieser der nächsten Periode anzurechnen.
-
+Weist der Saldo der Erfolgsrechnung am Ende des Budgetjahrs einen Überschuss
+aus, ist dieser der nächsten Periode anzurechnen. *
 1
 
-§ 15b * c) Zusatzfinanzierung
-Reichen die für den Saldo der laufenden Rechnung bewilligten Mittel zur Erbringung der im Leistungsvertrag umschriebenen Leistungen nicht aus, ist dessen Anpassung zu prüfen. Gegebenenfalls ist eine Zusatzfinanzierung zu beantragen.
+§ 15b * c) Nachtragskredit *
+1
+Reicht der bewilligte Saldo des Globalbudgets zur Erbringung der im Leistungsvertrag umschriebenen Leistungen nicht aus, ist dessen Anpassung zu prüfen. Gegebenenfalls ist ein Nachtragskredit zu beantragen.. *
 2
-Eine Zusatzfinanzierung ist grundsätzlich im darauf folgenden Budgetjahr zu kompensieren.
+Ein Nachtragskredit ist grundsätzlich im darauf folgenden Budgetjahr zu kompensieren. *
 3
 Beim Vorliegen veränderter Voraussetzungen kann vom Grundsatz der Kompensation abgewichen werden.
-1
-
 § 15c * d) Zusatzleistungen
 Zusatzleistungen von grossem öffentlichen Interesse dürfen zu nicht kostendeckenden Preisen angeboten werden.
 2
@@ -887,6 +886,11 @@ Beschluss
 24.03.2010
 24.03.2010
 30.05.2012
+05.12.2012
+05.12.2012
+05.12.2012
+05.12.2012
+05.12.2012
 
 Inkrafttreten
 01.08.2010
@@ -911,6 +915,11 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.01.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
 
 Element
 Titel 2.2.3.
@@ -935,6 +944,11 @@ Titel 2.3.5.
 § 49 Abs. 2
 § 49 Abs. 3
 § 37 Abs. 3
+§ 15 Abs. 1
+§ 15a Abs. 1
+§ 15b
+§ 15b Abs. 1
+§ 15b Abs. 2
 
 Änderung
 aufgehoben
@@ -958,6 +972,11 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
+geändert
+geändert
+Titel geändert
+geändert
 geändert
 
 AGS Fundstelle
@@ -983,6 +1002,11 @@ AGS 2010 S. 83
 AGS 2010 S. 83
 AGS 2010 S. 83
 AGS 2012/6-7
+AGS 2013/1-17
+AGS 2013/1-17
+AGS 2013/1-17
+AGS 2013/1-17
+AGS 2013/1-17
 
 13
 
@@ -1011,8 +1035,13 @@ Titel 1.3.
 § 13
 § 14
 § 15
+§ 15 Abs. 1
 § 15a
+§ 15a Abs. 1
 § 15b
+§ 15b
+§ 15b Abs. 1
+§ 15b Abs. 2
 § 15c
 § 15d
 § 16
@@ -1047,11 +1076,6 @@ Titel 2.3.2.
 § 42
 § 42a
 Titel 2.3.3.
-§ 43
-§ 44
-§ 45
-§ 45
-Titel 2.3.4.
 
 14
 
@@ -1077,8 +1101,13 @@ Beschluss
 29.06.2005
 29.06.2005
 29.06.2005
+05.12.2012
 29.06.2005
+05.12.2012
 29.06.2005
+05.12.2012
+05.12.2012
+05.12.2012
 29.06.2005
 29.06.2005
 28.03.1995
@@ -1113,11 +1142,6 @@ Beschluss
 19.11.1997
 19.11.1997
 24.03.2010
-24.03.2010
-24.03.2010
-19.11.1997
-24.03.2010
-24.03.2010
 
 Inkrafttreten
 01.01.2006
@@ -1141,8 +1165,13 @@ Inkrafttreten
 01.01.2006
 01.01.2006
 01.01.2006
+01.08.2013
 01.01.2006
+01.08.2013
 01.01.2006
+01.08.2013
+01.08.2013
+01.08.2013
 01.01.2006
 01.01.2006
 28.03.1995
@@ -1177,11 +1206,6 @@ Inkrafttreten
 01.01.1998
 01.01.1998
 01.08.2010
-01.08.2010
-01.08.2010
-01.01.1998
-01.08.2010
-01.08.2010
 
 Änderung
 geändert
@@ -1205,47 +1229,47 @@ totalrevidiert
 totalrevidiert
 totalrevidiert
 totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
+geändert
 eingefügt
 geändert
 eingefügt
-eingefügt
-eingefügt
-totalrevidiert
-totalrevidiert
-aufgehoben
-aufgehoben
-geändert
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-geändert
-geändert
-totalrevidiert
-geändert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-aufgehoben
-aufgehoben
-aufgehoben
-eingefügt
-geändert
-totalrevidiert
-aufgehoben
 Titel geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+totalrevidiert
 totalrevidiert
 aufgehoben
+aufgehoben
+geändert
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
+aufgehoben
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+geändert
 
 AGS Fundstelle
 AGS 2005 S. 622
@@ -1269,8 +1293,13 @@ AGS 2005 S. 622
 AGS 2005 S. 622
 AGS 2005 S. 622
 AGS 2005 S. 622
+AGS 2013/1-17
 AGS 2005 S. 622
+AGS 2013/1-17
 AGS 2005 S. 622
+AGS 2013/1-17
+AGS 2013/1-17
+AGS 2013/1-17
 AGS 2005 S. 622
 AGS 2005 S. 622
 AGS 1995 S. 51; S. 165
@@ -1305,14 +1334,14 @@ AGS 1997 S. 387
 AGS 1997 S. 387
 AGS 1997 S. 387
 AGS 2010 S. 83
-AGS 2010 S. 83
-AGS 2010 S. 83
-AGS 1997 S. 387
-AGS 2010 S. 83
-AGS 2010 S. 83
 
 405.111
 Element
+§ 43
+§ 44
+§ 45
+§ 45
+Titel 2.3.4.
 § 46
 § 46 Abs. 1
 Titel 2.3.5.
@@ -1338,6 +1367,11 @@ Titel 2.3.5.
 
 Beschluss
 24.03.2010
+24.03.2010
+19.11.1997
+24.03.2010
+24.03.2010
+24.03.2010
 19.11.1997
 24.03.2010
 24.03.2010
@@ -1362,6 +1396,11 @@ Beschluss
 
 Inkrafttreten
 01.08.2010
+01.08.2010
+01.01.1998
+01.08.2010
+01.08.2010
+01.08.2010
 01.01.1998
 01.08.2010
 01.08.2010
@@ -1385,6 +1424,11 @@ Inkrafttreten
 01.01.1998
 
 Änderung
+totalrevidiert
+aufgehoben
+Titel geändert
+totalrevidiert
+aufgehoben
 aufgehoben
 aufgehoben
 geändert
@@ -1409,6 +1453,11 @@ aufgehoben
 eingefügt
 
 AGS Fundstelle
+AGS 2010 S. 83
+AGS 2010 S. 83
+AGS 1997 S. 387
+AGS 2010 S. 83
+AGS 2010 S. 83
 AGS 2010 S. 83
 AGS 1997 S. 387
 AGS 2010 S. 83
