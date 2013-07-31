@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "351.2"
 title: "Arrêté relatif à l'exécution des peines à subir sous la forme des arrêts répressifs"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61475/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61476/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11617"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ relatif à l'exécution des peines à subir sous la forme
 des arrêts répressifs
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 86 à 90 de l'ordonnance fédérale concernant la justice pénale
@@ -51,10 +52,10 @@ La Bibliothèque des Jeunes de la Ville de La Chaux-de-Fonds
 Les Travaux publics de la Ville de La Chaux-de-Fonds.
 
 Art. 2 Dans chaque cas, l'accord de l'entreprise est réservé.
-Art. 33) Le Département de la justice, de la sécurité et des finances est
-chargé de l'application du présent arrêté, qui entrera en vigueur le 1er février
-1983. Il sera publié dans la Feuille officielle et inséré au Recueil de la
-législation neuchâteloise.
+Art. 33) Le Département de la justice, de la sécurité et de la culture est chargé
+de l'application du présent arrêté, qui entrera en vigueur le 1er février 1983. Il
+sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
 RLN IX 138
 1)
@@ -62,6 +63,9 @@ RS 322.2
 2)
 RSN 322.0
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
