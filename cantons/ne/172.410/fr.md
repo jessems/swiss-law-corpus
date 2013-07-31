@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "172.410"
 title: "Règlement d'application de la loi sur le fonds d'aide aux communes"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/59146/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59147/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11193"
 format: "pdf"
 ---
@@ -18,10 +18,11 @@ Règlement d'application
 de la loi sur le fonds d'aide aux communes (RALFAC)
 
 Etat au
-1er novembre 2012
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur le fonds d'aide aux communes (LFAC), du 3 décembre 2001 1);
+vu la loi sur le fonds d'aide aux communes (LFAC), du 3 décembre 20011);
 sur la proposition de la conseillère d'Etat, cheffe du Département des finances
 et des affaires sociales,
 arrête:
@@ -29,9 +30,9 @@ arrête:
 I. Généralités
 Département
 
-Article premier2) Le Département de la justice, de la sécurité et des finances
-(ci-devant: le département) est chargé de l'application de la loi sur le fonds
-d'aide aux communes (LFAC), du 3 décembre 2001 (ci-après: la loi).
+Article premier2) Le Département des finances et de la santé (ci-devant: le
+département) est chargé de l'application de la loi sur le fonds d'aide aux
+communes (LFAC), du 3 décembre 2001 (ci-après: la loi).
 
 Engagements
 annuels
@@ -68,21 +69,27 @@ Contenu
 
 Art. 6 1La demande comprend une description détaillée de l'investissement
 pour lequel l'aide est requise.
-2
 
-Elle fait en outre état de toutes les subventions ordinaires, prêts ou aides
-externes, promis ou envisageables.
-FO 2003 No 82
+o
+
+FO 2003 N 82
 1)
 RSN 172.41
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 3)
 RSN 171.1
 
 1
 
 172.410
+2
+
+Elle fait en outre état de toutes les subventions ordinaires, prêts ou aides
+externes, promis ou envisageables.
 Examen de la
 demande
 
@@ -314,10 +321,10 @@ L'Etat peut, selon ses disponibilités, verser des acomptes annuels supérieurs
 4
 
 Teneur selon A du 23 avril 2007 (FO 2007 N° 30)
-Teneur selon A du 24 octobre 2012 (FO 2012 N° 44) avec effet au 1er novembre 2012
+er
+Teneur selon A du 24 octobre 2012 (FO 2012 N° 44) avec effet au 1 novembre 2012
 
 172.410
-
 V. Dispositions finales
 Abrogation
 
@@ -325,7 +332,7 @@ Art. 23 Sont abrogés:
 – le règlement d'exécution de la loi concernant la création et l'utilisation du
 fonds de compensation destiné à venir en aide aux communes dont la
 situation financière est difficile, du 8 février 19526),
-– l'arrêté provisoire d'exécution de la LFAC, du 30 janvier 2002 7).
+– l'arrêté provisoire d'exécution de la LFAC, du 30 janvier 20027).
 
 Exécution
 
