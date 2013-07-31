@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "436.911"
 title: "Verordnung über die deutschsprachige Pädagogische Hochschule"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/113497/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/113499/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20955"
 format: "pdf"
 ---
@@ -63,33 +63,35 @@ Les dispositions des articles 34 à 40 s’appliquent aux institutions de format
 rattachées et placées sous la responsabilité d’organismes privés.
 2. Formations de base et cours préparatoire aux formations de base
 Art. 3
-Filières d’études des formations de base
-1 La Haute école pédagogique propose les filières d’études suivantes pour les formations de base:
+Filières d'études des formations de base
+1 La Haute école pédagogique propose les filières d'études suivantes pour les formations de base: [Alinéa
+
+1 selon teneur du 10. 1. 2013]
 
 a
 
-cycle préscolaire et cycle primaire,
+degré préscolaire et degré primaire,
 
 b
 
-cycle secondaire I,
+degré secondaire I,
 
 c
 
-cycle secondaire II,
+degré secondaire II,
 
 d
 
 pédagogie curative scolaire.
 
-2 Les objectifs à atteindre dans les filières d’études des formations de base sont fixés dans les objectifs et
+2 Les objectifs à atteindre dans les filières d'études des formations de base sont fixés dans les objectifs et
 
 les directives du Conseil-exécutif.
 Art. 4
 Cours préparatoire aux formations de base
 La Haute école pédagogique propose un cours préparant à l’examen d’admission visé à l’article 38.
-3. Statut des collaborateurs et des collaboratrices
 
+3. Statut des collaborateurs et des collaboratrices
 3.1 Dispositions communes
 Art. 4a [Introduit le 12. 3. 2008]
 Gestion des postes
@@ -232,7 +234,6 @@ de leur activité dans ces projets ou au degré d'occupation dans le domaine des
 
 être déchargés de certaines parties de leur mandat d'enseignement ou être engagés en plus de leur
 mandat, s'ils travaillent à des projets de recherche et de développement ou dans le domaine des
-
 prestations de service [Teneur du 25. 5. 2011] .
 Art. 12a [Introduit le 28. 6. 2006]
 Taux d’occupation des enseignants et des enseignantes pratiquant une forme d’enseignement particulière
@@ -364,6 +365,7 @@ envisagé.
 
 Art. 21
 4. Conditions
+
 1 Les conditions d’octroi d’un congé de recherche ou de formation sont
 
 a
@@ -534,10 +536,10 @@ accomplir des mandats dans le domaine des prestations de service.
 
 Art. 30
 Durée de l'engagement
+
 1 La durée d'engagement des maîtres assistants et des maîtres assistantes ainsi que des assistants et
 
 des assistantes scientifiques est limitée à six ans.
-
 2 La durée totale des engagements en tant que maître assistant ou maître assistante et assistant ou
 
 assistante scientifique est de dix ans au plus. L'autorité d'engagement [Teneur du 15. 10. 2008] peut, pour
@@ -604,10 +606,10 @@ Art. 34
 Principe
 Quiconque désire étudier et passer des examens à la Haute école pédagogique doit satisfaire aux
 conditions d’admission et être immatriculé.
-Art. 35 [Teneur du 12. 3. 2008]
 
+Art. 35 [Teneur du 12. 3. 2008]
 Admission sans examen
-1. Cycle préscolaire, cycle primaire et cycle secondaire I
+1. Degré préscolaire, degré primaire et degré secondaire I [Teneur du 10. 1. 2013]
 1 Est admis aux études quiconque possède l'une des formations préalables suivantes:
 
 a
@@ -639,14 +641,14 @@ diplômes suisses indiqués à l'alinéa 1. Les accords internationaux directeme
 convient de passer un examen d'admission conformément à l'article 38, alinéa 3. Le recteur ou la rectrice
 détermine l'étendue de cet examen.
 Art. 36
-2. Cycle secondaire II
+2. Degré secondaire II [Teneur du 10. 1. 2013]
 1 Est admis aux études quiconque a au moins obtenu un diplôme universitaire intermédiaire dans les
 
-disciplines ayant trait à la formation ou un diplôme intermédiaire d’une haute école spécialisée dans des
-domaines dans lesquels aucune formation universitaire n’est proposée.
-2 Avant l’obtention du diplôme de la Haute école pédagogique germanophone, il faut avoir achevé ses
+disciplines ayant trait à la formation ou un diplôme intermédiaire d'une haute école spécialisée dans des
+domaines dans lesquels aucune formation universitaire n'est proposée.
+2 Avant l'obtention du diplôme de la Haute école pédagogique germanophone, il faut avoir achevé ses
 
-études dans les disciplines spécialisées au sens de l’alinéa 1 en ayant obtenu un master ou un diplôme
+études dans les disciplines spécialisées au sens de l'alinéa 1 en ayant obtenu un master ou un diplôme
 équivalent. [Teneur du 28. 6. 2006]
 3 Si le diplôme de la Haute école pédagogique germanophone est obtenu dans une spécialité, il faut avoir
 
@@ -656,7 +658,7 @@ réussi ses études dans cette spécialité en tant que branche principale ou ma
 avoir réussi ses études dans la première spécialité en tant que branche principale ou major et dans la
 deuxième spécialité en tant que branche secondaire ou minor avec au moins 60 points ECTS. [Introduit le
 28. 6. 2006]
-5 Le recteur ou la rectrice décide de la reconnaissance de l’équivalence d’un diplôme au sens de l’alinéa
+5 Le recteur ou la rectrice décide de la reconnaissance de l'équivalence d'un diplôme au sens de l'alinéa
 
 2. [Introduit le 28. 6. 2006]
 Art. 37 [Teneur du 12. 3. 2008]
@@ -665,23 +667,25 @@ Art. 37 [Teneur du 12. 3. 2008]
 
 a
 
-possède un diplôme d’enseignement reconnu en Suisse pour le cycle préscolaire, le cycle
-primaire, le cycle secondaire I ou II et
+possède un diplôme d'enseignement reconnu en Suisse pour le degré préscolaire, le degré
+primaire, le degré secondaire I ou II et [Teneur du 10. 1. 2013]
 
 b
 
-justifie d’une expérience pratique de l’enseignement d’au moins deux ans à un degré
-d’occupation annuel d’au moins 50% après avoir obtenu l’un des diplômes d’enseignement visés
+justifie d'une expérience pratique de l'enseignement d'au moins deux ans à un degré
+d'occupation annuel d'au moins 50% après avoir obtenu l'un des diplômes d'enseignement visés
 à la lettre a.
 
-2 Le recteur ou la rectrice statue sur la reconnaissance de l’équivalence des formations préalables, visées
+2 Le recteur ou la rectrice statue sur la reconnaissance de l'équivalence des formations préalables, visées
 
-à l’alinéa 1, lettre a, sanctionnées par un diplôme étranger.
+à l'alinéa 1, lettre a, sanctionnées par un diplôme étranger.
 Art. 38
 Admission à l'examen d'admission
-1 Est admis aux formations de base pour le cycle préscolaire, le cycle primaire et le cycle secondaire I
+1 Est admis aux formations de base pour le degré préscolaire, le degré primaire et le degré secondaire I
 
 quiconque a réussi un examen d'admission et dispose de l'une des formations préalables suivantes:
+[Teneur du 10. 1. 2013]
+
 a
 
 ... [Abrogée le 25. 5. 2011]
@@ -707,11 +711,11 @@ d'au moins 50 pour cent.
 visées à l'alinéa 1, sanctionnées par un diplôme étranger, en tenant compte de leur équivalence avec les
 diplômes suisses indiqués à l'alinéa 1. Les accords internationaux directement applicables sont réservés.
 [Teneur du 12. 3. 2008]
-3 Est admis aux formations de base pour le cycle préscolaire, le cycle primaire et le cycle secondaire I
+3 Est admis aux formations de base pour le degré préscolaire, le degré primaire et le degré secondaire I
 
 quiconque dispose d'une formation préalable partiellement reconnue conformément à l'article 35 et a
 réussi un examen d'admission dans les domaines de la formation préalable qui n'ont pas été reconnus.
-[Anciens alinéas 2 à 4]
+[Teneur du 10. 1. 2013]
 4 L'examen d'admission sert à constater l'acquisition de la culture générale du niveau de la maturité
 
 gymnasiale. [Anciens alinéas 2 à 4]
@@ -754,6 +758,7 @@ Art. 41
 1 L’indemnité journalière des membres du conseil de l’école qui disposent du droit de vote et ne sont pas
 
 des collaborateurs et collaboratrices de la Haute école pédagogique se monte à 250 francs par séance.
+
 2 Les indemnités forfaitaires annuelles suivantes sont versées en sus:
 
 a
@@ -823,10 +828,10 @@ Convention de prestations
 1 La convention de prestations entre la Direction de l’instruction publique et la Haute école pédagogique
 
 concrétise les objectifs et les directives du Conseil-exécutif.
+
 2 Elle contient en particulier les objectifs de prestations que la Haute école pédagogique doit atteindre
 
 dans les domaines des formations de base, de la formation continue, de la recherche et du
-
 développement, ainsi que des médias didactiques.
 3 Elle fixe par ailleurs les indicateurs et les valeurs cibles pour les objectifs de prestations visés à l’alinéa
 
@@ -884,9 +889,9 @@ francs par semestre.
 3 La taxe perçue pour le cours préparatoire aux formations de base s'élève à 3 500 francs par semestre
 
 pour les personnes dont le domicile légal en matière de subsides de formation se situe dans un autre
+
 canton ou un autre pays. [Introduit le 25. 5. 2011]
 Art. 53
-
 Examen d'admission
 La taxe perçue pour l’examen d’admission s’élève à 200 francs.
 Art. 54
@@ -933,9 +938,9 @@ Les étudiants et les étudiantes immatriculés dans une autre haute école et q
 la Haute école pédagogique dans le cadre d’une convention sont exemptés des taxes d’inscription et
 d’immatriculation, de la taxe d’études et de la redevance pour les institutions sociales et culturelles.
 8.3 Legs et fondations non autonomes [Introduit le 12. 3. 2008]
+
 Art. 59a [Introduit le 12. 3. 2008]
 Le conseil de l’école édicte un règlement pour chaque legs et fondation non autonome au sens de l’article
-
 59 LHEP [RSB 436.91], en le portant à la connaissance de la Direction de l’instruction publique.
 8a. Droit disciplinaire [Introduit le 25. 5. 2011]
 Art. 59b [Introduit le 25. 5. 2011]
@@ -998,8 +1003,8 @@ dans un délai permettant l’organisation des premiers examens d’admission av
 d’hiver 2005/2006.
 Art. 63
 Modification d'actes législatifs
-Les actes législatifs suivants sont modifiés:
 
+Les actes législatifs suivants sont modifiés:
 1. Ordonnance du 21 décembre 1994 sur le statut du personnel enseignant (OSE): [Abrogée par O
 du 28. 3. 2007 sur le statut du corps enseignant (OSE); RSB 430.251.0; ROB 07–57]
 
@@ -1049,8 +1054,8 @@ Lehrerinnen- und Lehrerbildung (KKLLB); Rücktritt Präsident und Vizepräsident
 Präsidium und Vizepräsidium.
 Art. 66
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er septembre 2005.
 
+La présente ordonnance entre en vigueur le 1er septembre 2005.
 Berne, le 13 avril 2005
 Au nom du Conseil-exécutif,
 la présidente: Egger-Jenzer
@@ -1082,3 +1087,5 @@ dispositions de la présente modification.
 9.11.2011 O
 ROB 11–134 (II.); O fixant les émoluments de l'administration cantonale (O sur les émoluments; OEmo);
 en vigueur dès le 1. 1. 2012
+10.1.2013 O
+ROB 13–9 (art. 38); O sur l'école obligatoire (OEO); en vigueur dès le 1. 8. 2013
