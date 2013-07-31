@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.2"
 title: "Arrêté concernant les obligations horaires liées à la fonction de chef de laboratoire, de chef de bureau de construction ou de bureau de calcul à la division supérieure de l'Ecole d'ingénieurs du canton de Neuchâtel ETS"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54541/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54544/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10247"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ ou de bureau de calcul à la division supérieure
 de l'Ecole d'ingénieurs du canton de Neuchâtel ETS
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant le statut général du personnel relevant du budget de l'Etat,
@@ -74,12 +75,12 @@ hebdomadaires. Il accordera ultérieurement les allégements compensatoires
 portant sur l'horaire de travail.
 Art. 53) Les temps de préparation et de correction sont calculés comme suit:
 – à partir de 16 élèves (cours) ou 8 (laboratoire et bureau de construction):
-1 période de cours = ...................................
+1 période de cours = ..................................
 
 1 période de préparation;
 
 1 période de laboratoire
-ou de construction = ...................................
+ou de construction = ..................................
 
 ½ période de préparation;
 
@@ -122,12 +123,15 @@ Teneur selon A du 14 novembre 1984 (RLN X 401)
 152.513.2
 technique supérieure titulaires d'un diplôme d'ingénieur-technicien ETS, du
 6 février 1976.
-Art. 94) Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté, qui sera publié dans la Feuille officielle et
-inséré au Recueil de la législation neuchâteloise.
+Art. 94) Le Département de l'éducation et de la famille est chargé de
+l'application du présent arrêté, qui sera publié dans la Feuille officielle et inséré
+au Recueil de la législation neuchâteloise.
 
 4)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 3
