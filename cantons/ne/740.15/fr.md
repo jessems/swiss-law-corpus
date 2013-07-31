@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "740.15"
 title: "Arrêté concernant les émoluments de décisions perçus par les autorités compétentes en matière d'énergie"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/55827/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55829/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10516"
 format: "pdf"
 ---
@@ -16,11 +16,12 @@ décembre
 
 Arrêté
 concernant les émoluments de décisions perçus
-par les autorités compétentes en matière d'énergie (AMOL)
+par les autorités compétentes en matière d'énergie
+(AMOL)
 
 Etat au
 er
-1 mars 2010
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'énergie (LEne), du 26 juin 19981), et son ordonnance
@@ -35,10 +36,11 @@ Principe
 
 Article premier5) Les décisions d'octroi ou de refus d'autorisations,
 respectivement de dérogations prises par les autorités compétentes en matière
-d'énergie, à savoir par le Département de la gestion du territoire, le service de
-l'énergie et de l'environnement ou les communes auxquelles certaines
-compétences du service cantonal de l'énergie ont été déléguées par le Conseil
-d'Etat, donnent lieu à la perception des émoluments suivants:
+d'énergie, à savoir par le Département du développement territorial et de
+l'environnement (ci-après: le département), le service de l'énergie et de
+l'environnement ou les communes auxquelles certaines compétences du
+service cantonal de l'énergie ont été déléguées par le Conseil d'Etat, donnent
+lieu à la perception des émoluments suivants:
 Décisions spéciales concernant:
 Fr.
 
@@ -86,6 +88,31 @@ de
 
 2000.–
 
+a) installations productrices d'électricité
+alimentées aux combustibles fossiles .............
+(art. 6 LEne; art. 32 LCEn, art. 10 RELCEn)
+
+o
+
+FO 2002 N 97
+1)
+RS 730.0
+2)
+RS 730.01
+3)
+RSN 740.1
+4)
+RSN 740.10
+5)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8). Dans tout le texte, la désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+er
+31), avec effet au 1 août 2013.
+
+1
+
+740.15
 f) chauffage électrique .......................................
 (art. 47 LCEn; art. 29 RELCEn)
 
@@ -104,27 +131,6 @@ de
 
 1000.–
 
-a) installations productrices d'électricité
-alimentées aux combustibles fossiles .............
-(art. 6 LEne; art. 32 LCEn, art. 10 RELCEn)
-
-o
-
-FO 2002 N 97
-1)
-RS 730.0
-2)
-RS 730.01
-3)
-RSN 740.1
-4)
-RSN 740.10
-5)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
-
-1
-
-740.15
 h) isolation thermique des constructions .............
 (art. 40 LCEn; art. 11 à 15 RELCEn)
 
@@ -170,7 +176,7 @@ de
 
 500.–
 
-m) installations électriques ...................................
+m) installations électriques ..................................
 (art. 46 LCEn; art. 30 RELCEn)
 
 de
@@ -234,29 +240,30 @@ l’article 2.
 Abrogation
 
 Art. 6 L'arrêté concernant les émoluments de décisions perçus par les
-autorités compétentes en matière d'énergie, du 14 avril 1999 8), est abrogé dès
+autorités compétentes en matière d'énergie, du 14 avril 19998), est abrogé dès
 l'entrée en vigueur du présent arrêté.
-
 6)
 7)
-8)
 
 2
 
 Teneur selon A du 8 novembre 2006 (FO 2006 N° 86)
 Introduit par A du 8 novembre 2006 (FO 2006 N° 86)
-FO 1999 N° 30
 
 740.15
 Exécution, entrée
 en vigueur et
 promulgation
 
-Art. 7 1Le Département de la gestion du territoire est chargé de l'application
-du présent arrêté qui entre en vigueur le 1er janvier 2003.
+Art. 7 1Le département est chargé de l'application du présent arrêté qui entre
+en vigueur le 1er janvier 2003.
 2
 
 Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise.
+
+8)
+
+FO 1999 N° 30
 
 3
