@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "823.201"
 title: "Règlement concernant les mesures d'intégration professionnelle"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/56013/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56015/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10551"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ concernant les mesures d'intégration professionnelle
 
 Etat au
 er
-1 janvier 2012
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'emploi et l'assurance-chômage (LEmpl), du 25 mai 20041);
@@ -38,8 +38,9 @@ d'octroi auxquelles sont soumis les bénéficiaires de ces mesures.
 
 Département
 
-Art. 2 Le Département de l’économie (ci-après: le département) est
-compétent pour la mise en œuvre des mesures d’intégration professionnelle.
+Art. 22) Le Département de l’économie et de l'action sociale (ci-après: le
+département) est compétent pour la mise en œuvre des mesures d’intégration
+professionnelle.
 
 Section 2: Mesures d'intégration professionnelle
 Nature des
@@ -51,7 +52,7 @@ lutte contre le chômage et de venir en aide aux demandeurs d’emploi.
 2
 
 Elles ne constituent ni des aides, ni des programmes d’insertion au sens de la
-loi sur l’action sociale, du 25 juin 19962).
+loi sur l’action sociale, du 25 juin 19963).
 3
 
 Elles ont un caractère subsidiaire par rapport aux prestations de l’assurancechômage fédérale et d’autres dispositions fédérales en la matière.
@@ -64,22 +65,27 @@ MIP pour demandeurs d’emploi (art. 23 à 30);
 2. subventionnement de premiers emplois, de stages en entreprise et de
 semestres de motivation pour les jeunes demandeurs d’emploi (art. 31 à
 33);
-3. subventionnement en faveur des participants aux cours de reclassement
-et de perfectionnement professionnels et prestations en faveur des
-organisateurs (art. 34 à 37);
 o
 
 FO 2006 N 96
 1)
 RSN 813.10
 2)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+3)
 RSN 831.0
 
 1
 
 823.201
+3. subventionnement en faveur des participants aux cours de reclassement
+et de perfectionnement professionnels et prestations en faveur des
+organisateurs (art. 34 à 37);
 4. allocations de formation cantonale (AFOC) (art. 38 et 39);
-5. abrogé3)
+5. abrogé4)
 6. allocations d'intégration professionnelle (AIP) (art. 46 à 48);
 7. allocations d'encadrement en entreprise (AEE) (art. 49);
 8. encouragement à l'engagement de demandeurs d'emploi âgés (art. 50 à
@@ -102,7 +108,7 @@ comme demandeur d’emploi auprès d’un office régional de placement du
 canton ou être menacé de chômage imminent et
 b) être apte au placement conformément à l’article 15 de la loi fédérale sur
 l’assurance-chômage obligatoire et l’indemnité en cas d’insolvabilité (LACI),
-du 25 juin 19824), et
+du 25 juin 19825), et
 c) remplir les conditions particulières propres à la mesure sollicitée.
 2
 
@@ -131,9 +137,8 @@ créances de salaire, correspondant à la période concernée par l’octroi d�
 mesure au sens du présent règlement, doivent être cédées à l’autorité
 compétente au sens des articles 14 à 19 à concurrence du montant qui a été
 versé au bénéficiaire dans le cadre des mesures d’intégration professionnelle.
-
-3)
 4)
+5)
 
 2
 
@@ -185,8 +190,8 @@ sur demande, en tout ou partie.
 
 La direction juridique du service de l'emploi statuera sur chaque demande de
 remise, en appliquant par analogie les dispositions y relatives de la loi sur la
-partie générale du droit des assurances sociales (LPGA)5) et de l’ordonnance
-sur la partie générale du droit des assurances sociales (OPGA)6).
+partie générale du droit des assurances sociales (LPGA)6) et de l’ordonnance
+sur la partie générale du droit des assurances sociales (OPGA)7).
 4
 
 En cas de négligence grave ou lorsque le bénéficiaire a volontairement donné
@@ -215,8 +220,8 @@ renseignements et documents nécessaires à l’examen de la demande d’octroi
 d’une mesure, notamment des services des administrations cantonale ou
 communales, ainsi que des personnes vivant en ménage commun.
 
-5)
 6)
+7)
 
 RS 830.1
 RS 830.11
@@ -341,7 +346,7 @@ Art. 18 L’office des emplois temporaires est compétent pour examiner les
 demandes relatives:
 a) à un emploi temporaire (art. 23 à 30);
 b) à un premier emploi (art. 31 et 32).
-Art. 197)
+Art. 198)
 
 Département
 
@@ -362,7 +367,7 @@ Commission MIP
 
 Art. 21 Le Conseil d'Etat désigne une commission MIP chargée:
 
-7)
+8)
 
 er
 
@@ -735,8 +740,8 @@ l’autorité compétente pour la formation professionnelle.
 Les conditions prévues aux articles 24, alinéa 1, lettres a, b, c, e et f, 25 et 26
 sont au surplus applicables.
 
-Section 58)
-Art. 40 à 459)
+Section 59)
+Art. 40 à 4510)
 
 CHAPITRE 4
 Mesures en faveur des employeurs
@@ -770,8 +775,8 @@ b) il est d’une durée déterminée d’un an et
 c) sa rémunération est conforme aux conventions collectives de travail ou aux
 contrats-type de travail ou aux usages professionnels et locaux.
 
-8)
 9)
+10)
 
 er
 
@@ -962,11 +967,11 @@ sévèrement par une autre disposition légale.
 Abrogations
 
 Art. 60 1Le règlement concernant les mesures de crise cantonales, du 20
-janvier 199910), est abrogé.
+janvier 199911), est abrogé.
 2
 
 L’arrêté concernant le soutien au perfectionnement de travailleurs actifs
-faiblement qualifiés, du 4 avril 200111), est abrogé.
+faiblement qualifiés, du 4 avril 200112), est abrogé.
 Disposition
 transitoire
 
@@ -976,8 +981,8 @@ application de l'ancien droit restent en vigueur jusqu'à leur échéance.
 
 Les prestations accordées en application de l'ancien droit sans limite de durée
 font l'objet d'une révision en regard du nouveau droit.
-10)
 11)
+12)
 
 14
 
