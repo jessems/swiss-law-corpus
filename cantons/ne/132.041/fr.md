@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "132.041"
 title: "Règlement d'exécution de la loi sur l'intégration des étrangers"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/55335/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55337/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10418"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur l'intégration des étrangers
 
 Etat au
 er
-1 août 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'intégration des étrangers, du 26 août 19961);
@@ -29,15 +29,12 @@ arrête:
 
 Département
 
-Article premier2) Le Département de l'économie (ci-après: le département)
-est chargé de l'application de la loi sur l'intégration des étrangers, du 26 août
-1996, et de ses dispositions d'exécution.
+Article premier2) Le Département de l'économie et de l'action sociale (ciaprès: le département) est chargé de l'application de la loi sur l'intégration des
+étrangers, du 26 août 1996, et de ses dispositions d'exécution.
 
-3)
 Groupe
-Art. 2 Un groupe interdépartemental de coordination est chargé
-interdépartemental
-d'harmoniser et de coordonner les activités cantonales des départements et
+Art. 23) Un groupe interdépartemental de coordination est chargé
+interdépartemental d'harmoniser et de coordonner les activités cantonales des départements et
 de coordination
 services concernés par l'application de la politique cantonale à l'égard des
 1. Création
@@ -45,12 +42,7 @@ services concernés par l'application de la politique cantonale à l'égard des
 étrangers et des migrations.
 2. Composition
 
-4)
-
-1
-
-Art. 3
-Le groupe interdépartemental de coordination est placé sous la
+Art. 34) 1Le groupe interdépartemental de coordination est placé sous la
 présidence du chef du département et sous la vice-présidence du délégué aux
 étrangers.
 2
@@ -62,8 +54,8 @@ neuchâteloise, du service de la justice, du service juridique et du service des
 migrations.
 3
 
-Les membres du groupe interdépartemental de coordination sont nommés
-par le Conseil d'Etat.
+Les membres du groupe interdépartemental de coordination sont nommés par
+le Conseil d'Etat.
 4
 
 Selon les problèmes à traiter, le président peut solliciter la participation de
@@ -76,14 +68,16 @@ besoin, sur convocation du président.
 
 Le secrétariat du groupe interdépartemental de coordination est assuré par le
 secrétariat général du département.
-
 o
 
 FO 1997 N 12
 1)
 RSN 132.04
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 3)
 Teneur selon A du 28 septembre 2009 (FO 2009 N° 39)
 4)
@@ -123,8 +117,8 @@ d'intégration dans la pratique administrative et en suit l'application par les
 services.
 3
 
-Il adresse une fois par an un rapport de ses activités au chef du Département
-de l'économie.
+Il adresse une fois par an un rapport de ses activités au chef du département.
+
 2. Composition
 
 Art. 5b7) 1Le groupe est composé, selon les besoins, de représentants du
@@ -164,8 +158,9 @@ représentant des réfugiés;
 d) trois représentants des salariés proposés par les organisations syndicales;
 e) trois représentants des employeurs proposés par les organisations
 patronales;
-
+f) un représentant des autorités communales de Neuchâtel, de La Chaux-deFonds, du Locle et de Val-de-Travers;
 6)
+
 7)
 
 8)
@@ -189,7 +184,6 @@ Introduit par A du 22 décembre 2008 (FO 2008 N 58)
 Teneur selon A du 28 septembre 2009 (FO 2009 N° 39)
 
 132.041
-f) un représentant des autorités communales de Neuchâtel, de La Chaux-deFonds, du Locle et de Val-de-Travers;
 g) un représentant de l'Association des communes neuchâteloises;
 h) trois représentants de l'administration cantonale;
 i) trois experts ou personnalités qualifiées en matière d'intégration des
@@ -224,8 +218,8 @@ Art. 811) Le secrétariat de la communauté est assuré par le service mentionn�
 
 4. Fonctionnement
 
-Art. 912) 1La communauté se réunit en séance plénière au moins deux fois
-par an, dont une fois en présence du chef du département.
+Art. 912) 1La communauté se réunit en séance plénière au moins deux fois par
+an, dont une fois en présence du chef du département.
 2
 
 Elle peut désigner des sous-commissions, qui ont la possibilité de recourir à
@@ -253,6 +247,8 @@ bureau au chef du département.
 Art. 11 Les membres de la communauté ainsi que les personnes consultées
 en vertu de l'article 9 sont indemnisées pour leur présence et leurs
 déplacements conformément à l'arrêté concernant les indemnités de présence
+et de déplacement des membres des commissions administratives,
+consultatives, d'examens ou d'experts, du 26 décembre 197214).
 10)
 
 o
@@ -265,18 +261,18 @@ Teneur selon A du 28 septembre 2009 (FO 2009 N° 39)
 Teneur selon A du 28 septembre 2009 (FO 2009 N° 39)
 13)
 Teneur selon A du 28 septembre 2009 (FO 2009 N° 39)
+14)
+RSN 152.72
 
 3
 
 132.041
-et de déplacement des membres des commissions administratives,
-consultatives, d'examens ou d'experts, du 26 décembre 197214).
 Délégué aux
 étrangers
 1. Tâches
 
-Art. 1215) 1Le délégué aux étrangers entretient des contacts réguliers avec
-les communautés ou collectivités étrangères ou immigrées, les autorités
+Art. 1215) 1Le délégué aux étrangers entretient des contacts réguliers avec les
+communautés ou collectivités étrangères ou immigrées, les autorités
 cantonales et communales et les institutions publiques ou privées concernées
 par l'intégration des étrangers.
 2
@@ -285,9 +281,9 @@ Il favorise les contacts, la collaboration et la coordination entre les partenai
 concernés par l'intégration des étrangers ou les migrations en général.
 3
 
-En cas de besoin, le délégué aux étrangers peut assurer des médiations
-entre les autorités et instances officielles ou privées du canton et les
-collectivités étrangères ou entre ces dernières.
+En cas de besoin, le délégué aux étrangers peut assurer des médiations entre
+les autorités et instances officielles ou privées du canton et les collectivités
+étrangères ou entre ces dernières.
 4
 
 Il dirige le service compétent en matière d'intégration des étrangers et de
@@ -318,19 +314,6 @@ k) organisation, collaboration, gestion et coordination de l'attribution des
 forfaits fédéraux d'intégration versés en application de l'article 19 de
 l'ordonnance sur l'intégration des étrangers (OIE), du 24 octobre 200716);
 l) secrétariat de la communauté;
-
-14)
-
-RSN 152.72
-Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) et A du 28 septembre 2009 (FO
-2009 N° 39)
-16)
-RS 142.205
-15)
-
-4
-
-132.041
 m) toute autre activité découlant de la législation concernant l'intégration des
 étrangers ou de la prévention du racisme qui ne relève pas de la
 compétence d'une autre entité administrative.
@@ -338,9 +321,18 @@ compétence d'une autre entité administrative.
 
 Art. 13 Dans la mesure où il doit assurer des relations avec les autorités
 communales et cantonales, le délégué aux étrangers peut prendre librement
+15)
+
+Teneur selon A du 22 décembre 2008 (FO 2008 N° 58) et A du 28 septembre 2009 (FO 2009
+N° 39)
+16)
+RS 142.205
+
+4
+
+132.041
 les contacts nécessaires avec les services de l'administration cantonale et
 avec toute autre autorité ou personne intéressée.
-
 3. Relations avec
 la communauté
 
@@ -358,9 +350,8 @@ Aides financières
 
 Art. 1518) 1Des aides financières de deux types peuvent être octroyées pour
 des projets en faveur de l'intégration des étrangers et de la prévention du
-racisme selon les lignes directrices arrêtées par le Conseil d'Etat en
-application de l'article 2, alinéa 1, de la loi sur l'intégration des étrangers, du 26
-août 1996:
+racisme selon les lignes directrices arrêtées par le Conseil d'Etat en application
+de l'article 2, alinéa 1, de la loi sur l'intégration des étrangers, du 26 août 1996:
 a) aides versées à des associations, groupements ou institutions privés pour
 des projets de petite envergure, soit des aides uniques maximales de 2000
 francs par projet;
@@ -386,13 +377,24 @@ responsable et du budget doit être fournie;
 c) les auteurs d'un projet doivent justifier le besoin, rendre vraisemblable la
 faisabilité, recourir à des personnes compétentes et rechercher les
 complémentarités et collaborations possibles avec d'autres institutions;
+d) l'aide financière est versée après présentation d'un rapport et des comptes
+concernant chaque projet. Le versement d'un acompte est possible;
+e) l'aide financière allouée pour chaque projet s'élève au plus à 70% du coût.
+
+3. Forme et
+examen des
+demandes
+
+Art. 16a21) 1Les demandes d'aides financières pour des projets d'intégration
+doivent être adressées en français au service mentionné à l'article 12, alinéa 4.
+Des formulaires sont mis à disposition.
 
 17)
 
 Introduit par A du 22 décembre 2008 (FO 2008 N° 58)
 o
-Teneur selon A du 23 septembre 1998 (FO 1998 N 74) et A du 22 décembre 2008 (FO
-2008 N° 58)
+Teneur selon A du 23 septembre 1998 (FO 1998 N 74) et A du 22 décembre 2008 (FO 2008
+N° 58)
 19)
 RSN 601.8
 20)
@@ -402,16 +404,6 @@ Teneur selon A du 22 décembre 2008 (FO 2008 N° 58)
 5
 
 132.041
-d) l'aide financière est versée après présentation d'un rapport et des comptes
-concernant chaque projet. Le versement d'un acompte est possible;
-e) l'aide financière allouée pour chaque projet s'élève au plus à 70% du coût.
-3. Forme et
-examen des
-demandes
-
-Art. 16a21) 1Les demandes d'aides financières pour des projets d'intégration
-doivent être adressées en français au service mentionné à l'article 12, alinéa
-4. Des formulaires sont mis à disposition.
 2
 
 Le délégué aux étrangers statue sur les demandes d'aides financières qui
@@ -426,21 +418,18 @@ b) vente de documents, de matériel et ressources provenant d'actions en
 faveur de l'intégration des étrangers;
 c) éventuelles subventions en faveur de l'intégration des étrangers;
 d) tous autres dons ou contributions.
-22)
 
 Voies de droit
 
-Art. 18
-Les décisions de la communauté et du délégué aux étrangers
+Art. 1822) Les décisions de la communauté et du délégué aux étrangers
 peuvent faire l'objet d'un recours auprès du département, puis au Tribunal
-cantonal, conformément à la loi sur la procédure et la juridiction
-23)
-administratives (LPJA), du 27 juin 1979 .
+cantonal, conformément à la loi sur la procédure et la juridiction administratives
+(LPJA), du 27 juin 197923).
 
 Disposition
 transitoire
 
-Art. 19
+Art. 1924)
 
 Abrogation
 
@@ -451,8 +440,6 @@ neuchâteloise de travail pour l'intégration sociale des étrangers, du 17 avri
 Entrée en vigueur
 
 Art. 21
-
-24)
 
 1
 
