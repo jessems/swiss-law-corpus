@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.515.3"
 title: "Arrêté concernant un projet pilote permettant de remédier à une non-promotion au niveau secondaire 1"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/63967/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63969/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12226"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ octobre
 Arrêté
 concernant un projet pilote permettant de remédier à une
 non-promotion au niveau secondaire 1
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire (LOS), du 28 mars 19841);
@@ -47,30 +51,21 @@ d'une période de travail d'appui et de soutien et d'une épreuve de réévaluat
 
 Ce projet permet ainsi de déroger aux conditions de promotion fixées dans les
 différents règlements de l'école secondaire.
-
 Compétence
 
-Art. 3 1La direction de l'école, en accord avec son comité scolaire, informe le
-Département de l'éducation, de la culture et des sports (ci-après: DECS) de sa
+Art. 34) 1La direction de l'école, en accord avec son comité scolaire, informe
+le Département de l'éducation et de la famille (ci-après: le département) de sa
 volonté d'adhérer au présent projet.
 2
 
 Il appartient à la direction de l'école d'organiser et d'administrer les cours
 d'appui et de soutien qui seront proposés.
-
 Rémunération des
 enseignants
 
 Art. 4 Les périodes consacrées au projet pilote sont rémunérées selon les
 tarifs en vigueur pour les périodes d'enseignement.
 
-Durée du projet
-
-Art. 5 1Le présent projet est prévu pour une durée de deux ans. Il débute à la
-rentrée scolaire 2009-2010.
-2
-
-Au terme de cette période, le DECS procèdera à une évaluation.
 o
 
 FO 2009 N 43
@@ -80,10 +75,23 @@ RSN 410.10
 RSN 410.23
 3)
 RSN 410.515.1
+4)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 410.515.3
+Durée du projet
+
+Art. 5 1Le présent projet est prévu pour une durée de deux ans. Il débute à la
+rentrée scolaire 2009-2010.
+2
+
+Au terme de cette période, le département procèdera à une évaluation.
+
 TITRE II
 Application du projet
 Conditions
@@ -96,7 +104,6 @@ non-promotion est due à un seul des critères de promotion. Les élèves qui
 
 La direction de l'école remet à l'élève non promu-e qui remplit les conditions
 ci-dessus un formulaire d'inscription.
-
 Inscription
 
 Art. 7 1Le formulaire d'inscription signé par l'élève et son représentant légal
@@ -109,7 +116,6 @@ Sur le formulaire, l'élève indique quels cours il-elle entend suivre.
 
 La direction de l'école lui adresse une convocation avec les horaires des
 cours.
-
 Promotion
 provisoire
 
@@ -125,7 +131,6 @@ scolaire normal.
 
 Ces cours sont organisés depuis la rentrée scolaire jusqu'aux vacances
 d'automne.
-
 Evaluation finale
 
 Art. 10 Au terme de la période de cours, une évaluation sera faite sous forme
@@ -153,22 +158,22 @@ TITRE III
 Aspects financiers
 Coût
 
+2
+
 Art. 12 1L'Etat et les communes assument, selon la clef de répartition en
 vigueur, le coût du présent projet.
+
+410.515.3
 2
 
 Chaque direction d'école adressera un budget à l'appui de sa décision
 d'adhérer au présent projet.
 
-2
-
-410.515.3
 TITRE IV
 Dispositions finales
 Application
 
-Art. 13 Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté.
+Art. 13 Le département est chargé de l'application du présent arrêté.
 
 Publication et
 entrée en vigueur
