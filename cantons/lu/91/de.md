@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "91"
 title: "Verordnung über Vergütungen im Bildungswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/57419/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10867"
 format: "pdf"
 ---
@@ -12,85 +12,82 @@ format: "pdf"
 Nr. 91
 Verordnung
 über Vergütungen im Bildungswesen
-vom 4. Dezember 2001* (Stand 1. Januar 2013)
+vom 4. Dezember 2001 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf die §§ 1 Absatz 3 und 38 Absatz 1 des Personalgesetzes vom 26. Juni
-2001 1, 2
-auf Antrag des Bildungsdepartementes,
+gestützt auf die §§ 1 Absatz 3 und 38 Absatz 1 des Personalgesetzes vom 26. Juni 2001 1,
+auf Antrag des Bildungsdepartementes, *
 beschliesst:
 
-I. Geltungsbereich
-§ 13
-Die Verordnung regelt die Vergütungen an die Mitglieder des Universitätsrates sowie
-die Entschädigungen bei Diplom- und Zertifikatsprüfungen und für Expertentätigkeit.
-
-II. Vergütungen
-§ 24
-
-* G 2001 422
+1 Geltungsbereich
+§ 1*
 1
+
+Die Verordnung regelt die Vergütungen an die Mitglieder des Universitätsrates und des
+Rates der pädagogischen Hochschule (PH-Rat) sowie die Entschädigungen bei Diplomund Zertifikatsprüfungen und für Expertentätigkeit.
+
+2 Vergütungen
+§ 2*
+
+…
+
+§ 3*
+
+Universitätsrat und PH-Rat
+Die Mitglieder des Universitätsrates und des PH-Rates werden pro Kalenderjahr pauschal mit 5000 Franken inklusive Spesen entschädigt.
+1
+
+§ 4*
+1
+
+*
+
+…
+
 SRL Nr. 51
-2
-Fassung des Ingresses gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004
-(G 2003 408).
-3
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 347).
-4
-Aufgehoben durch Änderung vom 1. Oktober 2010, in Kraft seit dem 1. Januar 2011 (G 2010 240).
+Siehe Tabellen mit Änderungsinformationen am Schluss des Erlasses.
+
+G 2001 422
 
 2
 
 Nr. 91
 
-§3
-
-Universitätsrat
-
-Die Mitglieder des Universitätsrates werden pro Kalenderjahr mit pauschal 5000 Franken inklusive Spesen entschädigt.
-
-§ 45
-§ 56
+§ 5*
 
 Diplomprüfungen, Expertentätigkeit
-
+Im Zusammenhang mit Diplom- und Zertifikatsprüfungen sowie Expertentätigkeit werden folgende Vergütungen ausgerichtet:
+a.
+Expertinnen und Experten: pro Stunde Fr. 50.–
+b.
+Examinatorinnen und Examinatoren, Korrektorinnen und Korrektoren: pro Stunde
+Fr. 40.–
+2
+In der beruflichen Grundbildung beträgt der Stundenansatz für Expertentätigkeiten im
+Zusammenhang mit dem betrieblichen Qualifikationsverfahren sowie für Betriebsexpertinnen und -experten 50 Franken. *
 1
 
-Im Zusammenhang mit Diplom- und Zertifikatsprüfungen sowie Expertentätigkeit
-werden folgende Vergütungen ausgerichtet:
-– Expertinnen und Experten
-pro Stunde
-Fr. 50.–
-– Examinatorinnen und Examinatoren,
-pro Stunde
-Fr. 40.–
-Korrektorinnen und Korrektoren
-
-2
-
-In der beruflichen Grundbildung beträgt der Stundenansatz für Expertentätigkeiten im
-Zusammenhang mit dem betrieblichen Qualifikationsverfahren sowie für Betriebsexpertinnen und -experten 50 Franken. 7
 3
 
-... 8
+... *
 
 4
 
 Mitglieder der Schulleitung und Lehrpersonen im Haupt- oder Vollamt beziehen für
 ihre Mitarbeit an Aufnahme-, Diplom- und anderen Prüfungen ihrer Schule keine Vergütungen.
 
-§6
+§ 6
+1
 
 Spesenersatz
 
-Der Spesenersatz richtet sich nach der Besoldungsverordnung für das Staatspersonal 9.
+Der Spesenersatz richtet sich nach der Besoldungsverordnung für das Staatspersonal 2.
 
-§ 7 10
+§ 7*
 
 Abrechnung
 Die Vergütungen sind dem Bildungs- und Kulturdepartement semesterweise in Rechnung zu stellen. Prüfungsentschädigungen nach § 5 sind nach Abschluss der Prüfung
 und nach Überweisung der Prüfungs- und Diplomgebühren geltend zu machen.
-
 1
 
 2
@@ -98,52 +95,197 @@ und nach Überweisung der Prüfungs- und Diplomgebühren geltend zu machen.
 Alle Guthaben aus zu vergütenden Tätigkeiten sind spätestens bis zum 20. Dezember
 des laufenden Jahres abzurechnen.
 
-5
+3…*
+§ 8*
 
-Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 347).
-Fassung gemäss Änderung vom 16. Dezember 2003, in Kraft seit dem 1. Januar 2004 (G 2003 408).
-Fassung gemäss Änderung vom 3. April 2012, rückwirkend in Kraft seit dem 1. Februar 2012
-(G 2012 97).
-8
-Aufgehoben durch Änderung vom 17. Januar 2012, in Kraft seit dem 1. Februar 2012 (G 2012 6).
-9
+…
+
+§ 9*
+
+…
+
+2
+
 SRL Nr. 73a
-10
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 347).
-6
-7
 
 Nr. 91
 
 3
 
-… 11
-§§ 8–9 12
-
-IV. Schlussbestimmungen
+4 Schlussbestimmungen
 § 10
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung über Vergütungen im Erziehungswesen vom 9. Mai 1986 13 wird aufgehoben.
+Die Verordnung über Vergütungen im Erziehungswesen vom 9. Mai 1986 3 wird aufgehoben.
+1
 
 § 11
 
 Inkrafttreten
-
 Die Verordnung tritt rückwirkend auf den 1. Dezember 2000 in Kraft. Sie ist zu veröffentlichen.
+1
 
-Luzern, 4. Dezember 2001
-Im Namen des Regierungsrates
-Der Schultheiss: Anton Schwingruber
-Der Staatsschreiber: Viktor Baumeler
+3
 
-11
-
-Der Zwischentitel «III. Sonderregelungen» und die §§ 8–9 wurden durch Änderung vom 16. Dezember
-2003, in Kraft seit dem 1. Januar 2004 (G 2003 408), aufgehoben.
-Der Zwischentitel «III. Sonderregelungen» und die §§ 8–9 wurden durch Änderung vom 16. Dezember
-2003, in Kraft seit dem 1. Januar 2004 (G 2003 408), aufgehoben.
-13
 G 1986 56 (SRL Nr. 91)
-12
+
+4
+
+Nr. 91
+
+Änderungstabelle - nach Paragraf
+Element
+Erlass
+Ingress
+§1
+§2
+§3
+§4
+§5
+§ 5 Abs. 2
+§ 5 Abs. 3
+§7
+Titel 3
+§8
+§9
+
+Beschlussdatum
+04.12.2001
+16.12.2003
+02.07.2013
+01.10.2010
+02.07.2013
+04.12.2012
+16.12.2003
+03.04.2012
+17.01.2012
+04.12.2012
+16.12.2003
+16.12.2003
+16.12.2003
+
+Inkrafttreten
+01.12.2000
+01.01.2004
+01.08.2013
+01.01.2011
+01.08.2013
+01.01.2013
+01.01.2004
+01.02.2012
+01.02.2012
+01.01.2013
+01.01.2004
+01.01.2004
+01.01.2004
+
+Änderung
+Erstfassung
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+
+Fundstelle G
+G 2001 422
+G 2003 408
+G 2013 293
+G 2010 240
+G 2013 293
+G 2012 347
+G 2003 408
+G 2012 97
+G 2012 6
+G 2012 347
+G 2003 408
+G 2003 408
+G 2003 408
+
+Nr. 91
+
+5
+
+Änderungstabelle - nach Beschlussdatum
+Beschlussdatum
+04.12.2001
+16.12.2003
+16.12.2003
+16.12.2003
+16.12.2003
+16.12.2003
+01.10.2010
+17.01.2012
+03.04.2012
+04.12.2012
+04.12.2012
+02.07.2013
+02.07.2013
+
+Inkrafttreten
+01.12.2000
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2004
+01.01.2011
+01.02.2012
+01.02.2012
+01.01.2013
+01.01.2013
+01.08.2013
+01.08.2013
+
+Element
+Erlass
+Ingress
+§5
+Titel 3
+§8
+§9
+§2
+§ 5 Abs. 3
+§ 5 Abs. 2
+§4
+§7
+§1
+§3
+
+Änderung
+Erstfassung
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+aufgehoben
+geändert
+geändert
+geändert
+
+Fundstelle G
+G 2001 422
+G 2003 408
+G 2003 408
+G 2003 408
+G 2003 408
+G 2003 408
+G 2010 240
+G 2012 6
+G 2012 97
+G 2012 347
+G 2012 347
+G 2013 293
+G 2013 293
