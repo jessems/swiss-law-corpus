@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.200"
 title: "Gesetz über die Anstellung von Lehrpersonen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/4688/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/4690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1298"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Anstellung von Lehrpersonen (GAL)
-Vom 17. Dezember 2002 (Stand 1. Januar 2013)
+Vom 17. Dezember 2002 (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf die §§ 28 Abs. 3 und 75 Abs. 3 der Kantonsverfassung,
@@ -24,20 +24,18 @@ beschliesst:
 Geltungsbereich
 1
 Dieses Gesetz regelt in Bezug auf das Personalrecht die Grundzüge der Rechtsverhältnisse zwischen dem Kanton, den Gemeinden, den Gemeindeverbänden und den
-Lehrpersonen an Kindergärten, Volksschulen und kantonalen Schulen gemäss
-Schulgesetz vom 17. März 1981 1), Einführungsgesetz zum Bundesgesetz über die
-Berufsbildung (EG BBG) vom 8. November 1983 2) und Aargauischem Fachhochschulgesetz (AFHG) vom 27. Mai 1997 3).
+Lehrpersonen an Volksschulen und kantonalen Schulen gemäss Schulgesetz vom
+17. März 1981 1) und Gesetz über die Berufs- und Weiterbildung (GBW) vom
+6. März 2007 2). *
 2
-Der Grosse Rat kann den Geltungsbereich dieses Gesetzes auf Lehrpersonen an
-Bildungseinrichtungen ausdehnen, die anderen kantonalen Erlassen unterstehen.
+Der Grosse Rat kann den Geltungsbereich dieses Gesetzes auf weitere an Volksschulen und kantonalen Schulen tätige Personen erweitern sowie auf Lehrpersonen
+an Bildungseinrichtungen ausdehnen, die anderen kantonalen Erlassen unterstehen. *
 
 1)
 2)
-3)
 
 SAR 401.100
-SAR 422.100
-SAR 426.100
+SAR 422.200
 
 * Änderungstabellen am Schluss des Erlasses
 AGS 2004 S. 139
@@ -332,10 +330,6 @@ Schaden, der ihnen im Zusammenhang mit ihrer Aufgabenerfüllung erwachsen ist.
 Für die Verjährungsfristen gilt § 34 Abs. 4.
 1
 
-7
-
-411.200
-
 4. Pflichten der Lehrpersonen
 § 24
 Berufsauftrag
@@ -348,6 +342,10 @@ die Beratung, Förderung und Beurteilung der Schülerinnen und Schüler beziehun
 c)
 das Erziehen im Rahmen der Grundsätze von Verfassung und Gesetz und die
 Unterstützung der Eltern in deren generellem Erziehungsauftrag;
+
+7
+
+411.200
 d)
 die Weiterbildung, einzeln und gemeinsam;
 e)
@@ -383,18 +381,12 @@ höheren öffentlichen oder privaten Interessen nicht für Dritte bestimmt sind.
 Gleiche gilt zum Schutz von Persönlichkeitsrechten oder bei Vorliegen einer besonderen Vorschrift. Der Regierungsrat kann in einzelnen Fällen entsprechende Anordnungen treffen.
 2
 Diese Verpflichtung bleibt nach Beendigung des Anstellungsverhältnisses bestehen.
-1
-
-8
-
-411.200
 3
-
 Der Regierungsrat regelt die Entbindung vom Amtsgeheimnis.
+4
 Eine Verletzung des Amtsgeheimnisses liegt nicht vor, wenn schwerwiegende
 Missstände, nach Ausschöpfung des Dienstweges, der Präsidentin oder dem Präsidenten des Grossen Rats gemeldet werden.
-
-4
+1
 
 § 27
 Annahme von Geschenken
@@ -404,6 +396,9 @@ oder für andere fordern, annehmen oder sich versprechen lassen.
 Ausgenommen ist die Annahme von Höflichkeitsgeschenken von geringem Wert.
 1
 
+8
+
+411.200
 § 28
 Arbeits- und Freizeit; Jahresarbeitszeit
 1
@@ -436,23 +431,24 @@ Umfang und ab welcher Dauer diese abzugelten ist.
 Die Arbeitgeberin beziehungsweise der Arbeitgeber kann Lehrpersonen an der
 Volksschule und den Kindergärten innerhalb der Trägergemeinden, Lehrpersonen an
 kantonalen Schulen innerhalb des Kantons eine andere ihren Fähigkeiten entsprechende Stelle als Lehrperson zuweisen.
-
-9
-
-411.200
 3
-
 Dasselbe gilt in Bezug auf eine Arbeit innerhalb der kantonalen oder kommunalen
 Verwaltung, soweit es sich um eine zeitlich begrenzte Tätigkeit handelt, die für die
 betreffende Lehrperson zumutbar ist und ihren Fähigkeiten entspricht, aber nicht zu
 deren ursprünglichen Aufgaben gemäss Anstellungsvertrag gehört. Sind davon
 Lehrpersonen an Volksschulen betroffen, bedarf dies einer vorgängigen Absprache
 zwischen der Arbeitgeberin beziehungsweise dem Arbeitgeber und dem Kanton.
-
 § 30
 Nebenbeschäftigungen
 Nebenbeschäftigungen dürfen die Erfüllung der Pflichten aus dem Anstellungsverhältnis nicht beeinträchtigen.
+
+1
+
+9
+
+411.200
 2
+
 Sie dürfen nur mit besonderer Bewilligung der Arbeitgeberin beziehungsweise des
 Arbeitgebers ausgeübt werden, wenn
 a)
@@ -465,8 +461,6 @@ c)
 Arbeitszeit in Anspruch genommen wird.
 3
 Der Regierungsrat erlässt hiezu eine Verordnung.
-1
-
 § 31
 Öffentliche Ämter
 Die Bewerbung für ein öffentliches Amt bedarf der Bewilligung der Arbeitgeberin
@@ -494,13 +488,7 @@ Es müssen mehrere Ärztinnen und Ärzte wahlweise zur Verfügung stehen.
 Geistiges Eigentum
 Für die Rechte an Erfindungen, gewerblichen Mustern und Modellen sowie an
 weiterem geistigen Eigentum gelten die Bestimmungen des Schweizerischen Obligationenrechts und der übrigen Bundesgesetzgebung.
-1
-
-10
-
-411.200
 2
-
 Werke, die von Lehrpersonen in Erfüllung der dienstlichen Pflichten geschaffen
 werden, können von der Arbeitgeberin beziehungsweise vom Arbeitgeber im Rahmen der Urheberrechtsgesetzgebung des Bundes 1) entschädigungslos und ohne
 zeitliche und räumliche Beschränkung verwendet, verändert oder veräussert werden.
@@ -508,6 +496,15 @@ zeitliche und räumliche Beschränkung verwendet, verändert oder veräussert we
 Bei Lehrpersonen an den Fachhochschulen kann der Regierungsrat vorsehen, dass
 diese an der Verwertung ihrer Rechte gemäss Absatz 1 beteiligt werden, die sie in
 Ausübung ihrer Pflichten aus dem Anstellungsverhältnis gemacht haben.
+1
+
+1)
+
+10
+
+SR 231.1
+
+411.200
 § 34
 Haftung
 1
@@ -526,34 +523,35 @@ Verjährungsfristen, sofern sie länger sind.
 5. Rechtsschutz
 § 35 * Schlichtungsverfahren
 1
-Vor Einreichung einer gerichtlichen Klage nach § 36 oder einer gerichtlichen Beschwerde nach § 37 dieses Gesetzes sind alle Streitigkeiten, einschliesslich derjenigen nach Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995 2), der Schlichtungskommission gemäss § 37
+Vor Einreichung einer gerichtlichen Klage nach § 36 oder einer gerichtlichen Beschwerde nach § 37 dieses Gesetzes sind alle Streitigkeiten, einschliesslich derjenigen nach Bundesgesetz über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG) vom 24. März 1995 1), der Schlichtungskommission gemäss § 37
 des Gesetzes über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom
-16. Mai 2000 3) vorzulegen. Bei Verfügungen und Vertragsauflösungen ist eine Frist
+16. Mai 2000 2) vorzulegen. Bei Verfügungen und Vertragsauflösungen ist eine Frist
 von 30 Tagen nach Zustellung einzuhalten.
 2
 Die Schlichtungskommission gibt eine Empfehlung ab. Innert 30 Tagen nach Zustellung der Empfehlung stellt die zuständige Stelle einen neuen Entscheid oder eine
 neue Verfügung zu. Die betroffene Person kann innert sechs Monaten nach Zustellung des neuen Entscheids gerichtliche Klage gemäss § 36 einreichen beziehungsweise innert 30 Tagen nach Zustellung der neuen Verfügung gerichtliche Beschwerde gemäss § 37 erheben. *
-
-1)
-2)
-3)
-
-SR 231.1
-SR 151.1
-SAR 165.100
-
-11
-
-411.200
 § 36
 Gerichtliche Klage
-1
-Das Verwaltungsgericht beurteilt im Klageverfahren 1) *
+Das Verwaltungsgericht beurteilt im Klageverfahren 3) *
 a)
 vertragliche Streitigkeiten aus dem Anstellungsverhältnis;
 b)
 Schadenersatzforderungen der Arbeitgeberin beziehungsweise des Arbeitgebers gegen die Lehrperson und umgekehrt;
 c) * …
+1
+
+1)
+2)
+3)
+
+SR 151.1
+SAR 165.100
+Rückwirkende Inkraftsetzung auf den 1. Oktober 2004 durch Regierungsratsbeschluss vom
+13. Oktober 2004 (AGS 2004 S. 161).
+
+11
+
+411.200
 § 37 * Gerichtliche Beschwerde
 1
 Gegen Verfügungen in Personal- und Lohnfragen kann nach durchgeführtem
@@ -570,7 +568,7 @@ erhoben und keine Parteikosten zugesprochen. *
 Im Verfahren vor Verwaltungsgericht werden bis zu einem Streitwert von
 Fr. 30'000.– keine Verfahrenskosten erhoben.
 2
-Die Verlegung der Parteikosten richtet sich nach den Bestimmungen über das Beschwerdeverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 2).
+Die Verlegung der Parteikosten richtet sich nach den Bestimmungen über das Beschwerdeverfahren gemäss dem Gesetz über die Verwaltungsrechtspflege (Verwaltungsrechtspflegegesetz, VRPG) vom 4. Dezember 2007 1).
 1
 
 6. Mitwirkungsrechte
@@ -585,18 +583,6 @@ nach Möglichkeit im Voraus über Entwicklungen und Vorhaben, die für ihre Tät
 3
 Der Regierungsrat regelt das Recht auf Information und die Mitwirkungsrechte der
 Lehrerschaft in Fragen der Arbeitssicherheit und des Gesundheitsschutzes.
-
-1)
-
-2)
-
-12
-
-Rückwirkende Inkraftsetzung auf den 1. Oktober 2004 durch Regierungsratsbeschluss vom
-13. Oktober 2004 (AGS 2004 S. 161).
-SAR 271.200
-
-411.200
 § 40
 Personalverbände
 1
@@ -608,15 +594,23 @@ in der Verwaltungsorganisation und bei grossen Stellenverschiebungen rechtzeitig
 zu informieren.
 3
 Die Verbände sind zur Vertretung ihrer Mitglieder im Rechtsmittelverfahren berechtigt.
+1)
 
+12
+
+SAR 271.200
+
+411.200
 7. Besondere Bestimmungen zu den Rechtsverhältnissen im
 Volksschul- und Kindergartenbereich
 § 41
 Gemeindeangestellte
 1
-Lehrpersonen an der Volksschule und an Kindergärten sind Angestellte der entsprechenden Gemeinde beziehungsweise des Gemeindeverbands.
+Lehrpersonen an der Volksschule sind Angestellte der entsprechenden Gemeinde
+beziehungsweise des Gemeindeverbands. *
 § 42
 Arbeitgeberfunktion
+1
 Die Schulpflege beziehungsweise die Kreisschulpflege nimmt die Arbeitgeberfunktionen wahr. Sie ist insbesondere zuständig für die Anstellung und für die Auflösung des Anstellungsverhältnisses.
 2
 Im Zuständigkeitsbereich der Gemeinden und Gemeindeverbände ist die Schulpflege beziehungsweise die Kreisschulpflege auch verantwortlich für:
@@ -635,20 +629,14 @@ Die Schulpflege beziehungsweise die Kreisschulpflege kann, sofern es sich um
 befristete Anstellungsverhältnisse handelt, die Anstellung der Lehrpersonen an die
 Schulleitung delegieren. Vorbehalten bleibt § 71 Abs. 1 Satz 2 des Schulgesetzes.
 Die Schulleitung ist in jedem Fall bei allen Personalentscheiden anzuhören.
-1
-
 § 43
 Versicherung
 Die Gemeinde beziehungsweise der Gemeindeverband versichert das Berufshaftpflichtrisiko ihrer Lehrpersonen und übernimmt die Prämien.
 
 1
 
-13
-
-411.200
 § 44
 Stellenbewirtschaftung
-1
 Die Gemeinde beziehungsweise der Gemeindeverband ist verpflichtet, sich bei der
 Anstellung von Lehrpersonen an ihren Schulen an die Vorgaben des Kantons zur
 Stellenbewirtschaftung zu halten.
@@ -659,6 +647,11 @@ Volksschulen vom Kanton finanziert werden.
 3
 Er kann der Gemeinde beziehungsweise dem Gemeindeverband ausnahmsweise
 gestatten, darüber hinaus auf eigene Rechnung zusätzliche Lehrpersonen anzustellen, soweit die kantonalen Qualitäts- und Lohnvorgaben angewendet werden.
+1
+
+13
+
+411.200
 § 45
 Besondere Kostentragung
 1
@@ -692,12 +685,8 @@ Dieses Gesetz wird nach Annahme durch das Volk in der Gesetzessammlung publizier
 
 1
 
-14
-
-411.200
 § 49
 Aufhebung und Anpassung geltenden Rechts
-1
 Mit dem Inkrafttreten dieses Gesetzes wird das Gesetz über die Festsetzung des
 Schuljahresbeginns auf den Spätsommer vom 23. Juni 1987 1) aufgehoben.
 2
@@ -707,37 +696,44 @@ Text im betreffenden Erlass eingefügt.
 3
 Das Schulgesetz vom 17. März 1981 3) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
-4
-Das Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EG BBG) vom
-8. November 1983 4) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-5
-Das Aargauische Fachhochschulgesetz (AFHG) vom 27. Mai 1997 5) wird wie
-folgt geändert:
-Text im betreffenden Erlass eingefügt.
-6
-Das Gesetz über die Gewährung von Staatsbeiträgen an die anerkannten gemeinnützigen und öffentlichen aargauischen Erziehungsheime (Erziehungsheimgesetz)
-vom 6. Oktober 1964 6) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
-7
-Das Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom
-16. Mai 2000 7) wird wie folgt geändert:
-Text im betreffenden Erlass eingefügt.
+1
 
 1)
 2)
 3)
 
-4)
-5)
-6)
-7)
+14
 
 AGS Bd. 12 S. 523
 AGS Bd. 14 S. 397; 1997 S. 348; 2002 S. 340; 2003 S. 249 (SAR 611.100)
 AGS Bd. 10 S. 529; Bd. 11 S. 335; Bd. 12 S. 524; Bd. 14 S. 189; 1995 S. 142; 1997 S. 283;
 1998 S. 175, 191; 1999 S. 119; 2000 S. 89, 111, 155, 242; 2002 S. 329, 390; 2003 S. 250
 (SAR 401.100)
+
+411.200
+4
+
+Das Einführungsgesetz zum Bundesgesetz über die Berufsbildung (EG BBG) vom
+8. November 1983 1) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+5
+Das Aargauische Fachhochschulgesetz (AFHG) vom 27. Mai 1997 2) wird wie
+folgt geändert:
+Text im betreffenden Erlass eingefügt.
+6
+Das Gesetz über die Gewährung von Staatsbeiträgen an die anerkannten gemeinnützigen und öffentlichen aargauischen Erziehungsheime (Erziehungsheimgesetz)
+vom 6. Oktober 1964 3) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+7
+Das Gesetz über die Grundzüge des Personalrechts (Personalgesetz, PersG) vom
+16. Mai 2000 4) wird wie folgt geändert:
+Text im betreffenden Erlass eingefügt.
+
+1)
+2)
+3)
+4)
+
 AGS Bd. 11 S. 357; Bd. 12 S. 525; 1995 S. 140, 146; 1997 S. 106 (SAR 422.100)
 AGS Bd. 1997 S. 273 (SAR 426.100)
 AGS Bd. 6 S. 177; Bd. 11 S. 547; 1995 S. 143 (SAR 428.300)
@@ -754,7 +750,7 @@ Die bestehenden auf Amtsdauer eingegangenen Dienstverhältnisse werden im
 Zeitpunkt des Inkrafttretens dieses Gesetzes in Anstellungsverhältnisse nach diesem
 Gesetz überführt, soweit die zuständige Anstellungsbehörde der betreffenden Lehrperson nicht mindestens 3 Monate vorher schriftlich mitgeteilt hat, dass sie das Anstellungsverhältnis nicht mehr weiterzuführen gedenkt. 1)
 2
-Ohne fristgerechte Mitteilung besteht ein Anspruch auf Ausstellung eines unbefristeten Vertrags nach diesem Gesetz, und es gelten die entsprechenden Kündigungsbestimmungen. 1)
+Ohne fristgerechte Mitteilung besteht ein Anspruch auf Ausstellung eines unbefristeten Vertrags nach diesem Gesetz, und es gelten die entsprechenden Kündigungsbestimmungen. 2)
 3
 Für die im Zeitpunkt des Inkrafttretens der neuen Verfahrenskostenregelung
 (§ 38a) gerichtlich hängigen Verfahren gelten die bisherigen Bestimmungen. *
@@ -767,14 +763,18 @@ Staatsschreiber
 i.V. MEIER
 
 Angenommen in der Volksabstimmung vom 18. Mai 2003
-Inkrafttreten: 1. Januar 2005 2)
+Inkrafttreten: 1. Januar 2005 3)
 
 1)
 
 2)
 
+3)
+
 16
 
+Rückwirkende Inkraftsetzung auf den 1. August 2004 durch Regierungsratsbeschluss vom
+13. Oktober 2004 (AGS 2004 S. 161).
 Rückwirkende Inkraftsetzung auf den 1. August 2004 durch Regierungsratsbeschluss vom
 13. Oktober 2004 (AGS 2004 S. 161).
 RRB vom 13. Oktober 2004 (AGS 2004 S. 161).
@@ -791,6 +791,9 @@ Beschluss
 04.12.2008
 04.12.2008
 24.03.2009
+08.11.2011
+08.11.2011
+08.11.2011
 06.12.2011
 06.12.2011
 05.06.2012
@@ -817,6 +820,9 @@ Inkrafttreten
 01.08.2008
 01.08.2008
 01.03.2010
+01.08.2013
+01.08.2013
+01.08.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -843,6 +849,9 @@ Element
 §8
 § 10 Abs. 2, lit. c)
 § 36 Abs. 1, lit. c)
+§ 1 Abs. 1
+§ 1 Abs. 2
+§ 41 Abs. 1
 § 36 Abs. 1
 § 37 Abs. 1
 § 2 Abs. 1
@@ -872,6 +881,9 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
 aufgehoben
 aufgehoben
 aufgehoben
@@ -895,6 +907,9 @@ AGS 2008 S. 364
 AGS 2008 S. 93
 AGS 2008 S. 93
 AGS 2010 S. 17
+AGS 2012/7-4
+AGS 2012/7-4
+AGS 2012/7-4
 AGS 2012/5-2
 AGS 2012/5-2
 AGS 2012/7-6
@@ -918,6 +933,8 @@ AGS 2012/7-6
 
 Änderungstabelle - Nach Paragraph
 Element
+§ 1 Abs. 1
+§ 1 Abs. 2
 § 2 Abs. 1
 § 2 Abs. 1, lit. a)
 § 2 Abs. 1, lit. b)
@@ -941,11 +958,14 @@ Element
 § 38
 § 38 Abs. 1
 § 38a
+§ 41 Abs. 1
 § 50 Abs. 3
 
 18
 
 Beschluss
+08.11.2011
+08.11.2011
 05.06.2012
 05.06.2012
 05.06.2012
@@ -969,9 +989,12 @@ Beschluss
 05.06.2012
 05.06.2012
 05.06.2012
+08.11.2011
 05.06.2012
 
 Inkrafttreten
+01.08.2013
+01.08.2013
 01.01.2013
 01.01.2013
 01.01.2013
@@ -995,9 +1018,12 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2013
 01.01.2013
 
 Änderung
+geändert
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1021,9 +1047,12 @@ totalrevidiert
 Titel geändert
 geändert
 eingefügt
+geändert
 eingefügt
 
 AGS Fundstelle
+AGS 2012/7-4
+AGS 2012/7-4
 AGS 2012/7-6
 AGS 2012/7-6
 AGS 2012/7-6
@@ -1047,6 +1076,7 @@ AGS 2008 S. 364
 AGS 2012/7-6
 AGS 2012/7-6
 AGS 2012/7-6
+AGS 2012/7-4
 AGS 2012/7-6
 
 Anhang
