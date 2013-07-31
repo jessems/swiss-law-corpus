@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.100.1"
 title: "Arrêté concernant l'attribution aux villes de Neuchâtel, du Locle et de La Chaux-de-Fonds, de la compétence de prendre des décisions en matière d'entreposage de liquides pouvant altérer les eaux"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/62575/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/225850/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11836"
 format: "pdf"
 ---
@@ -21,8 +21,7 @@ de prendre des décisions en matière d'entreposage
 de liquides pouvant altérer les eaux
 
 Etat au
-er
-1 janvier 2011
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection des eaux contre leur pollution (LPEP), du 8
@@ -41,33 +40,27 @@ protection des eaux et à en fixer les délais d'exécution.
 Le service cantonal de la protection de l'environnement est l'autorité de
 surveillance.
 Art. 26) Les décisions des villes concernées par le présent arrêté peuvent
-faire l'objet d'un recours au Département de la gestion du territoire, puis au
-Tribunal cantonal, conformément à l'article 37, alinéa 1, de la loi cantonale sur
-la protection des eaux et à la loi sur la procédure et la juridiction
-administratives.
-Art. 37) 1Le Département de la gestion du territoire est chargé de l'application
-du présent arrêté qui entre immédiatement en vigueur.
+faire l'objet d'un recours au Département du développement territorial et de
+l'environnement (ci-après: le département), puis au Tribunal cantonal,
+conformément à l'article 37, alinéa 1, de la loi cantonale sur la protection des
+eaux et à la loi sur la procédure et la juridiction administratives.
+Art. 37) 1Le département est chargé de l'application du présent arrêté qui
+entre immédiatement en vigueur.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
 RLN XIII 204
-1)
-RS 814.20
-2)
-RS 814.226.21
-3)
-RSN 805.10
-4)
-RSN 805.100
-5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-6)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010 N°51)
-er
-avec effet au 1 janvier 2011
-7)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+1) RS 814.20
+2) RS 814.226.21
+3) RSN 805.10
+4) RSN 805.100
+5) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+6) Teneur selon A du 22 décembre 2010 (FO 2010 N°51) avec effet au 1 er janvier 2011. Dans
+tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A
+fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26
+juillet 2013 (FO 2013 N° 31), avec effet au 1er août 2013.
+7) Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 1
