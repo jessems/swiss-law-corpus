@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "111.1"
 title: "Verfassung des Kantons Solothurn"
 lang: "de"
-version: "2012-08-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/111.1/versions/4151/show_as_json"
+version: "2013-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/111.1/versions/4214/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15261"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfassung des Kantons Solothurn
 
 (KV)
 
-Vom 08.06.1986 (Stand 01.08.2012)
+Vom 08.06.1986 (Stand 01.08.2013)
 
 Das Volk des Kantons Solothurn,
 
@@ -264,7 +264,7 @@ gibt sich folgende Verfassung:
 
 ###### Art. 32 Behandlung
 
-<sup>1</sup> Eine Initiative in Form der ausgearbeiteten Vorlage wird dem Volk unverändert zur Abstimmung vorgelegt. Der Kantonsrat stellt dem Volk Antrag auf Annahme oder Ablehnung des Begehrens. Er kann der Initia-tive einen Gegenvorschlag gegenüberstellen. Die Volksabstimmung findet spätestens zwei Jahre nach der Einreichung statt.
+<sup>1</sup> Eine Initiative in Form der ausgearbeiteten Vorlage wird dem Volk unverändert zur Abstimmung vorgelegt. Der Kantonsrat stellt dem Volk Antrag auf Annahme oder Ablehnung des Begehrens. Er kann der Initiative einen Gegenvorschlag gegenüberstellen. Die Volksabstimmung findet spätestens zwei Jahre nach der Einreichung statt.
 
 <sup>2</sup> Eine Initiative in Form der Anregung wird dem Volk innert eines Jahres zur Abstimmung vorgelegt, wenn ihr der Kantonsrat nicht zustimmt. Stimmt ihr der Kantonsrat oder das Volk zu, so verabschiedet der Kantonsrat innert zweier Jahre nach der Annahme einen dem Begehren entsprechenden Erlass. Dieser ist dem Volk zusammen mit einem allfälligen Gegenvorschlag zum Entscheid vorzulegen. Für Globalbudgetinitiativen gilt Artikel 33a.\*
 
@@ -497,6 +497,8 @@ gibt sich folgende Verfassung:
 <sup>2</sup> Niemand darf gleichzeitig Mitglied des Kantonsrates und des Regierungsrates oder Mitglied einer dieser Behörden und des Obergerichtes sein.
 
 <sup>3</sup> Dem Kantonsrat dürfen Beamte und Angestellte der kantonalen Verwaltung, der Gerichte und der kantonalen Anstalten mit Verwaltungsaufgaben sowie die leitenden Funktionäre der übrigen kantonalen Anstalten nicht angehören.
+
+<sup>4</sup> Dem Kantonsrat ausserdem nicht angehören dürfen die nebenamtlichen Mitglieder und Ersatzmitglieder kantonaler Gerichte, die der direkten Aufsicht des Kantonsrates unterstehen.\*
 
 ###### Art. 59 Wählbarkeit
 
@@ -1211,7 +1213,7 @@ Gewährleistung der Bundesversammlung der Änderungen vom:
 
 11. März 2012 am 4. März 2013 (SR), 11. März 2013 (NR);
 
-23. September 2012 am ...
+23. September 2012 am 16. September 2013 (SR), 23. September 2013 (NR).
 
 GS 90, 453
 
@@ -1287,6 +1289,7 @@ GS 90, 453
 | 26.09.2010 | 01.08.2012 | Art. 105 Abs. 1 | geändert | GS 105, 196 |
 | 26.09.2010 | 01.08.2012 | Art. 111 | aufgehoben | GS 105, 196 |
 | 11.03.2012 | 11.03.2012 | Art. 121 Abs. 5 | eingefügt | GS 2012, 15 |
+| 23.09.2012 | 01.08.2013 | Art. 58 Abs. 4 | eingefügt | GS 2012, 67 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1318,6 +1321,7 @@ GS 90, 453
 | Art. 43 Abs. 3 | 03.03.2002 | 04.03.2003 | geändert | - |
 | Art. 44 Abs. 1 | 08.02.2004 | 20.02.2004 | geändert | - |
 | Art. 52 Abs. 1, b) | 29.01.1995 | 01.01.1996 | aufgehoben | - |
+| Art. 58 Abs. 4 | 23.09.2012 | 01.08.2013 | eingefügt | GS 2012, 67 |
 | Art. 62 | 04.03.2001 | 01.08.2001 | totalrevidiert | - |
 | Art. 66 Abs. 1 | 03.03.2002 | 01.05.2004 | geändert | - |
 | Art. 67 Abs. 2 | 03.03.2003 | 04.03.2003 | geändert | - |
