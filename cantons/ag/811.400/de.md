@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "811.400"
 title: "Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung sowie zum Bundesgesetz über die Arbeitsvermittlung und den Personalverleih"
 lang: "de"
-version: "2005-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/811.400/versions/719/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/811.400/versions/1760/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/63"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über die obligatorische Arbeitslosenversich
 
 (EG AVIG/AVG)
 
-Vom 14.09.2004 (Stand 01.05.2005)
+Vom 14.09.2004 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -91,24 +91,7 @@ beschliesst:
 
 <sup>2</sup> Die kantonale Amtsstelle, die RAV, die LAM-Stelle und die öffentliche Arbeitslosenkasse einerseits und die Gemeinden andererseits erteilen einander im Rahmen des bundesrechtlich Zulässigen jene Auskünfte, die sie zur Erfüllung ihrer jeweiligen Aufgaben brauchen.
 
-###### § 10 Arbeitsmarktfonds
-
-<sup>1</sup> Der Kanton errichtet einen Arbeitsmarktfonds.
-
-<sup>2</sup> Der Arbeitsmarktfonds wird durch dessen Zinserträge sowie durch zweckgebundene Zahlungen geäufnet, die der Kanton
-
-- a) wegen überdurchschnittlich guter Leistungen seiner AVIG-Vollzugsstellen von der Arbeitslosenversicherung als Bonuszahlungen erhält;
-- b) zur Abgeltung der Trägerhaftungsrisiken erhält.
-
-<sup>3</sup> Der Arbeitsmarktfonds dient der Finanzierung
-
-- a) von Leistungen zu Gunsten der im AVIG-Vollzug tätigen Mitarbeitenden;
-- b) der Vorbereitung und Durchführung von Massnahmen, welche die Wirksamkeit des AVIG-Vollzugs verbessern oder sich sonst zu Gunsten Arbeitsloser und Stellensuchender auswirken;
-- c) von Massnahmen, die den Erhalt bestehender und die Schaffung neuer Arbeitsplätze begünstigen;
-- d) von Maluszahlungen bei unterdurchschnittlichen Leistungen im AVIG-Vollzug;
-- e) von Trägerhaftungsfällen.
-
-<sup>4</sup> Der Regierungsrat erlässt das Fondsreglement.
+###### § 10 \* …
 
 ###### § 11 Private Arbeitsvermittlung und Personalverleih
 
@@ -151,12 +134,14 @@ Dr. Grünenfelder
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 14.09.2004 | 01.05.2005 | Erlass | Erstfassung | 2005 S. 68 |
+| 05.06.2012 | 01.08.2013 | § 10 | aufgehoben | 2013/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.09.2004 | 01.05.2005 | Erstfassung | 2005 S. 68 |
+| § 10 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 
 [^1]: SR 837.0
 [^2]: SR 823.11
