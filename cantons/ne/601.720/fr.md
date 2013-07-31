@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.720"
 title: "Règlement d'exécution de la loi cantonale sur les marchés publics"
 lang: "fr"
-version: "2012-08-29"
-source: "https://www.lexfind.ch/tolv/55460/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226155/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10447"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement d'exécution
 de la loi cantonale sur les marchés publics (RELCMP)
 
 Etat au
-29 août 2012
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur les marchés publics (LCMP), du 23 mars 19991);
@@ -33,8 +33,8 @@ loi
 a) autorités
 compétentes
 
-Article premier2) 1Le Département de la gestion du territoire et le
-Département de la justice, de la sécurité et des finances sont chargés de
+Article premier2) 1Le Département du développement territorial et de
+l'environnement et le Département des finances et de la santé sont chargés de
 l'application de la loi.
 2
 
@@ -63,18 +63,15 @@ des 25 novembre 1994 et 15 mars 2001, sont en principe adjugés selon la
 procédure ouverte ou sélective, lorsque leur valeur, sans la taxe sur la valeur
 ajoutée (TVA), est égale ou supérieure à:
 
-o
-
-FO 1999 N 87
-1)
-RSN 601.72
-2)
-Teneur selon A du 2 juillet 2004 (FO 2004 N° 52) et A du 24 mai 2006 (FO 2006 N° 39)
-3)
-Teneur selon A du 2 juillet 2004 (FO 2004 N° 52) et A du 29 août 2012 (FO 2012 N° 35)
+FO 1999 No 87
+1) RSN 601.72
+2) Teneur selon A du 2 juillet 2004 (FO 2004 N° 52). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+1er août 2013.
+3) Teneur selon A du 2 juillet 2004 (FO 2004 N° 52) et A du 29 août 2012 (FO 2012 N° 35)
 avec effet immédiat.
-4)
-Teneur selon A du 2 juillet 2004 (FO 2004 N° 52) et A du 8 juillet 2010 (FO 2010 N° 28)
+4) Teneur selon A du 2 juillet 2004 (FO 2004 N° 52) et A du 8 juillet 2010 (FO 2010 N° 28)
 
 1
 
@@ -139,8 +136,7 @@ Entreprises publiques ou
 privées ayant des droits
 spéciaux ou exclusifs dans
 le secteur des
-5)
-télécommunications
+télécommunications5)
 
 5)
 
@@ -295,9 +291,8 @@ Pour les marchés de fournitures et de prestations de services sous la forme
 de crédit-bail (leasing), location ou location-vente, de même que pour les
 marchés qui ne prévoient pas expressément un prix total, la valeur du marché
 est calculée comme suit:
-a)
-dans le cas de marchés de durée déterminée, la valeur totale pour
-toute la durée du contrat, si celle-ci est inférieure ou égale à douze mois, ou la
+a) dans le cas de marchés de durée déterminée, la valeur totale pour toute la
+durée du contrat, si celle-ci est inférieure ou égale à douze mois, ou la
 valeur totale, y compris la valeur résiduelle estimée, si leur durée dépasse
 douze mois;
 6)
@@ -443,10 +438,8 @@ pour des tâches décrites et délimitées de manière générale;
 
 Abrogé par A du 25 mai 2005 (FO 2005 N° 40)
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
-12)
-Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
-13)
-Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
+12) Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
+13) Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 11)
 
 5
@@ -609,8 +602,7 @@ Il ne peut attribuer des prix que pour des projets conformes au programme.
 
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 RSN 152.130
-17)
-Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
+17) Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 16)
 
 7
@@ -686,8 +678,7 @@ techniques requis sont satisfaits.
 
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
-20)
-Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
+20) Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 19)
 
 8
@@ -777,9 +768,9 @@ Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 Ces délais sont en principe prolongés lorsque le dossier de soumission n'est
 pas disponible dans les 5 jours suivant l'appel d'offres ou l'invitation à remettre
 une offre.
-3
-
 Les délais peuvent être réduits dans les cas suivants:
+
+3
 
 a) lorsqu'une annonce particulière est intervenue au préalable dans un délai
 de 40 jours jusqu'à un maximum de 12 mois, contenant les indications
@@ -839,8 +830,7 @@ organisationnelles.
 
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
-25)
-Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
+25) Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 24)
 
 10
@@ -919,8 +909,7 @@ Il accorde au besoin un délai supplémentaire pour le dépôt de l'offre.
 
 Introduit par A du 2 juillet 2004 (FO 2004 N° 52)
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
-28)
-Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
+28) Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 27)
 
 11
@@ -1012,8 +1001,7 @@ droit de la protection de l'environnement applicable au lieu d'exécution du
 
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
 Teneur selon A du 2 juillet 2004 (FO 2004 N° 52)
-31)
-Introduit par A du 2 juillet 2004 (FO 2004 N° 52)
+31) Introduit par A du 2 juillet 2004 (FO 2004 N° 52)
 30)
 
 12
