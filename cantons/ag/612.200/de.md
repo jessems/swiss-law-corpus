@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "612.200"
 title: "Gesetz über die Finanzkontrolle"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/799/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/800/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/220"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Gesetz
 über die Finanzkontrolle (GFK)
-Vom 11. Januar 2005 (Stand 1. Januar 2013)
+Vom 11. Januar 2005 (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf §§ 86 Abs. 1, 94 Abs. 1, 116 Abs. 1 und 117 Abs. 1 der Kantonsverfassung,
@@ -230,7 +230,7 @@ Haushaltsführung
 1
 Die Steuerung und Haushaltsführung der Finanzkontrolle richtet sich nach den
 Vorschriften des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben
-und Finanzen (GAF) vom 11. Januar 2005 1).
+und Finanzen (GAF) vom 5. Juni 2012 1). *
 2
 Die Finanzkontrolle erstellt für die in diesem Gesetz festgelegten Aufgaben den
 Aufgaben- und Finanzplan, den Entwurf des Budgets und den Jahresbericht.
@@ -247,7 +247,7 @@ dieses Gesetzes sowie für Beratungen im Auftrag der Departemente oder der Staat
 
 1)
 
-SAR 612.100
+SAR 612.300
 
 5
 
@@ -286,18 +286,22 @@ Beschluss
 06.12.2011
 06.12.2011
 06.12.2011
+05.06.2012
 
 Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2013
 
 Element
 § 9 Abs. 1, lit. b)
 § 12 Abs. 1
 § 15 Abs. 2
+§ 16 Abs. 1
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -306,6 +310,7 @@ AGS Fundstelle
 AGS 2012/5-2
 AGS 2012/5-2
 AGS 2012/5-2
+AGS 2013/1-9
 
 7
 
@@ -316,6 +321,7 @@ Element
 § 9 Abs. 1, lit. b)
 § 12 Abs. 1
 § 15 Abs. 2
+§ 16 Abs. 1
 
 8
 
@@ -323,13 +329,16 @@ Beschluss
 06.12.2011
 06.12.2011
 06.12.2011
+05.06.2012
 
 Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.08.2013
 
 Änderung
+geändert
 geändert
 geändert
 geändert
@@ -338,3 +347,4 @@ AGS Fundstelle
 AGS 2012/5-2
 AGS 2012/5-2
 AGS 2012/5-2
+AGS 2013/1-9
