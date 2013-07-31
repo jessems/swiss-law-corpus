@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.6"
 title: "Arrêté relatif à la surveillance des institutions prenant en charge des personnes sujettes à des conduites addictives et tributaires de soins"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/62625/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62626/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11849"
 format: "pdf"
 ---
@@ -21,15 +21,15 @@ prenant en charge des personnes sujettes
 
 Etat au
 er
-1 juillet 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 79 de la loi de santé, du 6 février 19951);
 vu les conditions-cadres concernant les institutions de thérapie résidentielle
 des toxicomanes édictées par la Conférence des délégués cantonaux aux
 problèmes de toxicomanie (CDCT), du 30 octobre 1997;
-vu les travaux du bureau exécutif de la commission cantonale de lutte contre
-la drogue;
+vu les travaux du bureau exécutif de la commission cantonale de lutte contre la
+drogue;
 sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
 de la santé et de la sécurité, et du conseiller d'Etat, chef du Département des
 finances et des affaires sociales,
@@ -187,23 +187,18 @@ l'institution. Il veille alors au replacement des pensionnaires.
 Droit de plainte
 des pensionnaires
 
-Art. 15 Tout pensionnaire a le droit de se plaindre de manière formelle ou
+Art. 15 1Tout pensionnaire a le droit de se plaindre de manière formelle ou
 informelle auprès du service, s'il estime avoir subi un traitement inapproprié,
 non respectueux de sa personne.
-
-1
-
 2
 
 Le service entend le plaignant, établit les faits et rend sa décision qui est
 communiquée aux parties avec indication des voies de recours.
-3)
-
 Recours
 
-Art. 16 Les décisions du service peuvent faire l'objet d'un recours auprès du
-Département de la santé et des affaires sociales (ci-après: le département),
-puis du Tribunal cantonal.
+Art. 163) Les décisions du service peuvent faire l'objet d'un recours auprès du
+Département des finances et de la santé (ci-après: le département), puis du
+Tribunal cantonal.
 
 Exécution
 
@@ -212,11 +207,16 @@ entre immédiatement en vigueur, sera publié dans la Feuille officielle et ins�
 au Recueil de la législation neuchâteloise.
 
 3)
+
 4)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010
 er
-N° 51) avec effet au 1 janvier 2011
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011. La
+désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 3
