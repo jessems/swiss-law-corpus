@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.101.2"
 title: "Règlement d'admission à l'Université de Neuchâtel"
 lang: "fr"
-version: "2008-08-01"
-source: "https://www.lexfind.ch/tolv/63591/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63592/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12133"
 format: "pdf"
 ---
@@ -16,6 +16,10 @@ mai
 
 Règlement
 d'admission à l'Université de Neuchâtel (RAUN)
+
+Etat au
+er
+1 août 2013
 
 Le rectorat,
 vu en particulier les articles 17, alinéa 1, 64ss, de la loi sur l’Université, du
@@ -47,7 +51,15 @@ b) la Maîtrise universitaire (Master);
 c) la Maîtrise universitaire d'études avancées (MAS);
 d) le Doctorat.
 
-FO 2008 No 33
+TITRE II
+Etudiants
+CHAPITRE PREMIER
+Admission
+Section 1: Généralités
+
+o
+
+FO 2008 N 33
 1)
 RSN 416.10
 2)
@@ -60,11 +72,6 @@ Les dénominations masculines s’appliquent aussi bien aux femmes qu'aux hommes
 1
 
 416.101.2
-TITRE II
-Etudiants
-CHAPITRE PREMIER
-Admission
-Section 1: Généralités
 Immatriculation
 
 Art. 3 1Sont seules admises en qualité d’étudiants immatriculés les
@@ -134,13 +141,6 @@ cursus.
 
 Les doctorants sont dispensés du test de français.
 
-5)
-
-2
-
-RS 413.11
-
-416.101.2
 4. Autres causes Art. 7 L'immatriculation à l'UniNE est refusée dans les cas suivants:
 de refus
 d’immatriculation a) l’étudiant est déjà immatriculé dans une autre université; des exceptions
@@ -148,6 +148,14 @@ d’immatriculation a) l’étudiant est déjà immatriculé dans une autre univ
 sont possibles sur requête motivée;
 b) l'étudiant a été exclu pour des motifs disciplinaires d'une université; à titre
 exceptionnel et sur requête motivée, le rectorat peut déroger;
+
+5)
+
+2
+
+RS 413.11
+
+416.101.2
 c) l'étudiant a été immatriculé dans une ou plusieurs universités sans avoir
 obtenu au moins une moyenne de 10 crédits ECTS ("European Credit
 Transfer System") ou leur équivalent par semestre dès son troisième
@@ -163,17 +171,16 @@ a) Généralités
 Art. 8 L’admission aux études de maîtrise universitaire
 baccalauréat universitaire ou un titre jugé équivalent.
 
+requiert
+
+un
+
 b) Principe
 
 Art. 9 1Sont admis sans conditions additionnelles dans les filières de maîtrise
 universitaire les titulaires d’un baccalauréat universitaire délivré par une
 université suisse dans la branche d’études correspondante, ou d’un titre jugé
 équivalent.
-
-requiert
-
-un
-
 2
 
 Les facultés déterminent pour chaque filière de maîtrise universitaire les
@@ -217,9 +224,6 @@ respect de conditions additionnelles, le dossier lui est transmis.
 
 Dans sa décision, le service académique est lié par ce préavis.
 
-3
-
-416.101.2
 Section 4: Conditions supplémentaires d’admission
 1. Principe
 
@@ -228,6 +232,9 @@ des études, les facultés peuvent, pour certaines voies d’études et par voie
 réglementaire, fixer des conditions d’admission supplémentaires soumises à la
 ratification du rectorat.
 
+3
+
+416.101.2
 2. Procédure
 
 Art. 15 L'article 13 s'applique par analogie.
@@ -241,7 +248,6 @@ titre
 Peuvent également être admises aux études menant au
 baccalauréat universitaire des personnes qui ne sont pas titulaires d’une
 maturité fédérale ou d’un titre jugé équivalent.
-
 2
 
 Ce type d’admission fait l’objet d’un règlement spécial du rectorat.
@@ -301,7 +307,11 @@ durée des
 Art. 21 1Lorsqu’elles accordent des équivalences, les facultés peuvent prévoir
 une réduction proportionnée de la durée maximale des études.
 
-4
+5. Doctorants
+
+Art. 22 1Les étudiants admis dans la voie du doctorat doivent être inscrits
+pendant toute la durée de leurs études doctorales, soit jusqu’au dépôt de leur
+thèse conformément à la Directive de l’UniNE pour le dépôt des thèses.
 
 2
 
@@ -309,18 +319,15 @@ Le cas échéant, elles prennent en considération au moins le nombre de
 semestres déjà suivis dans la faculté ou l’université tierce et le nombre de
 crédits ECTS que l’étudiant doit encore obtenir.
 
-416.101.2
-5. Doctorants
-
-Art. 22 1Les étudiants admis dans la voie du doctorat doivent être inscrits
-pendant toute la durée de leurs études doctorales, soit jusqu’au dépôt de leur
-thèse conformément à la Directive de l’UniNE pour le dépôt des thèses.
 2
 
 En outre, ils doivent avoir été inscrits en tant que doctorant durant deux
 semestres au minimum pour pouvoir soutenir leur thèse. Les facultés peuvent
 prolonger cette durée.
 
+4
+
+416.101.2
 CHAPITRE 3
 Congé, changement de faculté ou de voie d’études
 1. Congé
@@ -385,9 +392,6 @@ concerné peut être admise en qualité d’auditeur pour autant que le doyen de
 faculté concernée estime que les conditions d’accueil dans l’enseignement
 envisagé le permettent, cas échéant après avoir demandé son opinion à
 l’enseignant concerné.
-5
-
-416.101.2
 2
 
 Le nombre d'heures hebdomadaires de cours suivies en tant qu'auditeur est
@@ -397,6 +401,9 @@ limité à six par semestre; des exceptions sont possibles sur requête motivée
 Art. 27 Les auditeurs sont inscrits à un enseignement, mais ne sont ni
 immatriculés, ni inscrits dans une faculté.
 
+5
+
+416.101.2
 3. Examen
 
 Art. 28 1Les auditeurs peuvent demander à la faculté de passer un examen
@@ -407,11 +414,11 @@ enseignement, que ce soit en tant qu'auditeur ou en tant qu'étudiant.
 
 En cas de réussite, les auditeurs ont droit à une attestation de réussite de
 l’examen. La réussite ne donne pas droit à des crédits ECTS.
-4. Reconnaissance Art. 29
-
 Les facultés peuvent refuser ou limiter la reconnaissance d’examens
 ou de travaux pratiques réussis en tant qu’auditeur. La reconnaissance
 présuppose des exigences de réussite de même niveau.
+
+4. Reconnaissance Art. 29
 
 TITRE IV
 Etudiants hôtes
@@ -457,12 +464,8 @@ TITRE V
 Exmatriculation
 1. Sur demande
 
-6
-
 Art. 35 1L’étudiant qui quitte définitivement l’UniNE doit demander son
 exmatriculation au service académique.
-
-416.101.2
 2
 
 L’exmatriculation peut être demandée en tout temps. Cependant, l’étudiant
@@ -471,6 +474,9 @@ retirer sans être en échec, ne peut pas demander son exmatriculation pendant
 la période allant du délai d'inscription jusqu'au 10e jour suivant la remise
 officielle des notes. Le cas échéant, sa demande est réputée introduite en ce
 10e jour.
+6
+
+416.101.2
 3
 
 Lorsque l’exmatriculation est requise pour le semestre en cours et que la
@@ -537,9 +543,6 @@ documents
 
 Art. 40 1La demande d’admission du candidat est accompagnée d’une copie,
 le cas échéant légalisée, de tout document requis.
-7
-
-416.101.2
 2
 
 Le cas échéant, une traduction originale dans une langue nationale ou en
@@ -548,6 +551,10 @@ anglais, certifiée officiellement conforme, est jointe à chaque document.
 
 Le service académique peut en tout temps exiger que lui soient présentés les
 documents originaux.
+
+7
+
+416.101.2
 4
 
 Pour les candidats qui présentent une demande moins de deux ans après une
@@ -556,12 +563,12 @@ précédente demande ou exmatriculation, le service académique peut renoncer
 5. Voies de
 recours
 
-Art. 41 1Les décisions prises par le service académique ou une faculté
+Art. 416) 1Les décisions prises par le service académique ou une faculté
 peuvent faire l’objet d’un recours auprès du rectorat.
 2
 
 Les décisions du rectorat peuvent faire l’objet d'un recours auprès du
-Département de l’éducation, de la culture et des sports.
+Département de l’éducation et de la famille.
 
 TITRE VII
 Dispositions finales et transitoires
@@ -594,4 +601,11 @@ de la législation neuchâteloise.
 Le Conseil de l’Université s'est prononcé sur le présent règlement lors de sa
 séance du 12 juin 2008.
 
+6)
+
 8
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
