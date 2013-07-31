@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.260"
 title: "Règlement de l'Ecole technique du CPLN, filière de formation initiale en école à plein temps"
 lang: "fr"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/63937/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63940/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12220"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ en école à plein temps
 
 Etat au
 er
-1 octobre 2009
+1 août 2013
 
 Le conseiller d’Etat, chef du Département de l'éducation, de la culture et des
 sports;
@@ -32,8 +32,8 @@ vu le décret portant sur les établissements scolaires de la formation
 professionnelle, du 22 février 20054);
 vu le règlement général des établissements de la formation professionnelle, du
 5 juillet 20075);
-vu le règlement organique du Centre cantonal de formation professionnelle d
-u Littoral neuchâtelois (ci-après: CPLN), du 20 août 20076);
+vu le règlement organique du Centre cantonal de formation professionnelle du
+Littoral neuchâtelois (ci-après: CPLN), du 20 août 20076);
 vu le règlement scolaire du CPLN, du 18 janvier 2008;
 sur la proposition du service de la formation professionnelle et des lycées,
 arrête:
@@ -51,7 +51,6 @@ Les dispositions prévues par les ordonnances sur la formation professionnelle
 initiale et les procédures de qualification, ainsi que les plans de formation et de
 culture générale, s'appliquent par analogie aux apprentissages à plein temps
 dans les professions correspondantes.
-
 3
 
 Le déroulement des apprentissages à plein temps s'opère conformément aux
@@ -118,12 +117,10 @@ cours de préparation à l'année de maturité post-CFC.
 La dotation horaire par branche ainsi que le temps réservé à la formation
 pratique sont fixés par un programme d'enseignement soumis à l'approbation
 de l'autorité cantonale.
-
 4
 
 Des cours d'appui peuvent être introduits durant l'apprentissage à plein
 temps; ces derniers s'ajoutent aux branches obligatoires.
-
 Durée de la
 formation et des
 obligations
@@ -131,11 +128,6 @@ hebdomadaires
 
 Art. 4 1La durée des apprentissages à plein temps est fixée par l'ordonnance
 fédérale de la profession correspondante.
-2
-
-La formation comprise dans les apprentissages à plein temps se distribue,
-tout au long de l'année scolaire, à raison de 39 à 40 périodes hebdomadaires
-de 45 minutes.
 
 Règlement
 scolaire
@@ -149,6 +141,12 @@ formation
 
 Art. 6 La direction du CPLN-ET est responsable de l'application du présent
 règlement.
+
+2
+
+La formation comprise dans les apprentissages à plein temps se distribue,
+tout au long de l'année scolaire, à raison de 39 à 40 périodes hebdomadaires
+de 45 minutes.
 
 8)
 
@@ -184,7 +182,6 @@ L'examen d'admission porte sur l'évaluation des connaissances nécessaires
 dans les branches essentielles pour l'apprentissage envisagé; l'examen
 d'admission peut être étendu au domaine des aptitudes tant intellectuelles que
 manuelles.
-
 Capacité d'accueil
 
 Art. 10 1Le nombre de places d'apprentissage à plein temps est fixé par les
@@ -194,7 +191,6 @@ autorités cantonales.
 Si le nombre de candidats dépasse la capacité d'accueil de la filière
 concernée, la direction peut introduire un concours d'entrée ou considérer
 l'examen d'admission comme un concours d'entrée.
-
 Cas particuliers
 
 Art. 11 Pour les candidats bénéficiant déjà d'une formation technique
@@ -210,7 +206,6 @@ formation.
 
 Le contrat doit être signé avant la rentrée scolaire; il ne peut être amendé que
 par écrit.
-
 3
 
 Le contrat doit être sanctionné par l'autorité cantonale.
@@ -272,7 +267,6 @@ a) une moyenne générale de 4.0 au moins;
 b) pas plus de deux moyennes annuelles de domaine inférieures à 4.0;
 c) aucune moyenne annuelle de domaine inférieure à 3.0;
 d) une moyenne de pratique de 4.0 au moins.
-
 3
 
 En dérogation à l'alinéa 1, les résultats des informaticiens en formation
@@ -284,7 +278,6 @@ suivants:
 – formation de base;
 – formation relative à l'orientation.
 c) formation pratique: moyenne annuelle de 4.0 (non actualisée).
-
 Promotion
 conditionnelle
 
@@ -386,12 +379,10 @@ trois appréciations au moins par semestre.
 Les moyennes annuelles des domaines et/ou branches se calculent au
 centième de point et sont arrondies au demi-point supérieur à partir de
 septante-cinq centièmes.
-
 3
 
 La moyenne générale est calculée au centième de point et arrondie au
 dixième supérieur à partir de cinq centièmes.
-
 Bulletin annuel
 
 Art. 23
@@ -464,7 +455,6 @@ post-CFC est précisée dans un règlement particulier.
 La personne en formation ne peut continuer à fréquenter les cours de
 préparation à l'année de maturité que si elle continue de satisfaire aux
 conditions de promotion fixées à l'article 26.
-
 3
 
 A défaut, elle doit impérativement cesser les cours préparatoires et poursuivre
@@ -485,7 +475,6 @@ Les conditions de réussite et d'obtention des titres sont fixées par les
 règlements d'examen de fin d'apprentissage et les ordonnances de formation
 édictées par l'Office fédéral de la formation professionnelle et de la
 technologie.
-
 Répétition de
 l'examen de fin
 d'apprentissage
@@ -497,7 +486,6 @@ dernier examen.
 
 Les conditions de répétition de l'examen de fin d'apprentissage sont fixées
 dans les ordonnances fédérales et sont organisées par l'autorité cantonale.
-
 Certificat fédéral
 de capacité
 
@@ -540,15 +528,12 @@ de la direction générale du CPLN.
 
 Les décisions prises dans le cadre de la promotion, de l'examen de fin de
 formation ou d'autres procédures de qualification peuvent faire l'objet d'un
-recours auprès du Département de l'éducation, de la culture et des sports,
-Château, 2001 Neuchâtel.
-
+recours auprès du Département de l'éducation et de la famille.
 3
 
 Le recours doit être adressé par écrit, dans les trente jours, dès la
 communication de la décision, selon la loi sur la procédure et la juridiction
 administratives, du 27 juin 197921).
-
 Entrée en vigueur
 
 Art. 33 1Le présent règlement entre en vigueur à partir de la rentrée scolaire
@@ -563,11 +548,15 @@ Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au
 Recueil systématique de la législation neuchâteloise.
 
 20)
-21)
 
 er
 
-Teneur selon A du 1 octobre 2009 (FO 2009 N° 40)
+Teneur selon A du 1 octobre 2009 (FO 2009 N° 40). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
+21)
 RSN 152.130
 
 7
