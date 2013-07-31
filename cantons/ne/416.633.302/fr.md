@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.633.302"
 title: "Arrêté fixant la classification de fonction des maîtres d'éducation physique et sportive (EPS) en possession d'un titre universitaire ou HES"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54934/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54935/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10330"
 format: "pdf"
 ---
@@ -15,12 +15,13 @@ juin
 2004
 
 Arrêté
-fixant la classification de fonction
-des maîtres d'éducation physique et sportive (EPS)
-en possession d'un titre universitaire ou HES
+fixant la classification de fonction des maîtres d'éducation
+physique et sportive (EPS) en possession d'un titre
+universitaire ou HES
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -54,7 +55,9 @@ suivantes:
 a) 9a-8a-7a, indice 30, pour l'enseignement aux degrés primaire et secondaire
 1;
 b) 7a-6a-5a, indice 30, pour l'enseignement dans les écoles professionnelles.
-FO 2004 No 49
+o
+
+FO 2004 N 49
 1)
 RSN 152.510
 2)
@@ -67,10 +70,10 @@ RSN 152.513.0
 1
 
 416.633.302
-Art. 35) 1Le Département de la justice, de la sécurité et des finances et le
-Département de l’éducation, de la culture et des sports sont chargés de
-l'exécution du présent arrêté qui entre en vigueur avec effet rétroactif à la
-rentrée scolaire d'août 2003.
+Art. 35) 1Le Département de la justice, de la sécurité et de la culture et le
+Département de l’éducation et de la famille sont chargés de l'exécution du
+présent arrêté qui entre en vigueur avec effet rétroactif à la rentrée scolaire
+d'août 2003.
 2
 
 Le présent arrêté sera publié dans la Feuille officielle et inséré au Recueil de
@@ -80,4 +83,7 @@ la législation neuchâteloise.
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
