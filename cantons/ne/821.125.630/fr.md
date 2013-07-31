@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.125.630"
 title: "Arrêté concernant le tarif applicable dans les homes médicalisés pour les assureurs-maladie non-signataires des conventions existantes"
 lang: "fr"
-version: "1998-01-01"
-source: "https://www.lexfind.ch/tolv/58652/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58654/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11087"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Arrêté
 concernant le tarif applicable dans les homes
 médicalisés pour les assureurs-maladie
 non-signataires des conventions existantes
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars 19941);
@@ -52,7 +56,9 @@ Selon le tarif médical en vigueur dans le canton.
 b) Prestations de soins
 Selon le tarif cantonal pour les actes infirmiers et les soins de base, du 17
 décembre 1997, qui fait partie intégrante du présent arrêté.
-FO 1997 No 98
+o
+
+FO 1997 N 98
 1)
 RS 832.10
 2)
@@ -78,12 +84,19 @@ décembre 19963), concernant le tarif applicable en 1997 dans les homes
 médicalisés pour les assureurs-maladie non-signataires des conventions
 existantes.
 Art. 3 Le présent arrêté entre en vigueur le 1er janvier 1998.
-Art. 4 Le Département de la justice, de la santé et de la sécurité est chargé
-de l'application du présent arrêté qui sera publié dans la Feuille officielle et
-inséré au Recueil de la législation neuchâteloise.
+Art. 44) Le Département des finances et de la santé est chargé de
+l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
+au Recueil de la législation neuchâteloise.
 
 3)
+4)
 
 2
 
-FO 1997 No 1
+o
+
+FO 1997 N 1
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
