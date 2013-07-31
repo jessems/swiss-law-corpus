@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "102.1"
 title: "Gesetz über das Sonderstatut des Berner Juras und über die französischsprachige Minderheit des zweisprachigen Amtsbezirks Biel"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/130042/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/130046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23121"
 format: "pdf"
 ---
@@ -628,6 +628,27 @@ Gültigkeit
 Im Rahmen der Prüfung der Gültigkeit einer Initiative (Art. 59 der Kantonsverfassung [BSG 101.1]) erklärt
 der Grosse Rat eine Regionalinitiative für ungültig, wenn das Begehren nicht im Zusammenhang mit der
 Identität, der sprachlichen oder kulturellen Eigenart des Berner Juras steht.
+9a. Institutionelle Zukunft der interjurassischen Region [Eingefügt am 28. 1. 2013]
+Art. 58a [Eingefügt am 28. 1. 2013]
+Abstimmung über die institutionelle Zukunft der interjurassischen Region
+1 Die Stimmberechtigten der Verwaltungsregion Berner Jura beschliessen in einer regionalen
+
+Volksabstimmung, ob sie den Regierungsrat beauftragen wollen, das zur Gründung eines neuen, aus dem
+Berner Jura und dem Kanton Jura bestehenden Kantons erforderliche Verfahren einzuleiten.
+2 Stimmberechtigt sind die in kantonalen Angelegenheiten Stimmberechtigten mit Wohnsitz in der
+
+Verwaltungsregion Berner Jura sowie Auslandschweizerinnen und Auslandschweizer, deren
+Stimmgemeinde gemäss Artikel 5 des Bundesgesetzes vom 19. Dezember 1975 über die politischen
+Rechte der Auslandschweizer [SR 161.5] in der genannten Verwaltungsregion liegt.
+Art. 58b [Eingefügt am 28. 1. 2013]
+Organisation der Abstimmung
+1 Der Regierungsrat organisiert die regionale Volksabstimmung.
+2 Er verabschiedet die in den Abstimmungsunterlagen enthaltene Abstimmungsbotschaft.
+
+Art. 58c [Eingefügt am 28. 1. 2013]
+Anwendbares Recht
+Die Bestimmungen der Gesetzgebung über die politischen Rechte bezüglich der kantonalen
+Abstimmungen gelten sinngemäss für die regionale Abstimmung.
 10. Konferenz der Gemeindepräsidentinnen und Gemeindepräsidenten des Berner Juras und des
 zweisprachigen Amtsbezirks Biel (KGP)
 Art. 59
@@ -637,6 +658,7 @@ Konstituierung
 Amtsbezirks Biel können durch öffentlich-rechtlichen Vertrag eine Konferenz der Gemeindepräsidentinnen
 und Gemeindepräsidenten des Berner Juras und des zweisprachigen Amtsbezirks Biel
 (Gemeindepräsidentenkonferenz, KGP) gründen.
+
 2 Die Gemeindepräsidentenkonferenz gilt nur dann als rechtsgültig errichtet, wenn sich mindestens 20
 
 Gemeinden aus mindestens zwei verschiedenen Amtsbezirken dem Vertrag anschliessen.
@@ -660,7 +682,6 @@ Finanzierung und Organisation
 Vertrag festgelegt.
 Art. 62
 Streitigkeiten
-
 Für Streitigkeiten in Bezug auf die Anwendung des Vertrags gilt der Gerichtsstand der beklagten Partei.
 Art. 62a [Eingefügt am 17. 6. 2007]
 Regionalkonferenz
@@ -720,7 +741,6 @@ Der Kanton kann einer Statistikstelle des Berner Juras eine Finanzhilfe zur Erst
 den Berner Jura gewähren.
 12. Vollzug und Rechtspflege [Titel Fassung vom 12. 6. 2012]
 Art. 68
-
 Vollzug [Fassung vom 12. 6. 2012]
 Der Regierungsrat erlässt die erforderlichen Vollzugsbestimmungen.
 Art. 68a [Eingefügt am 12. 6. 2012]
@@ -742,7 +762,6 @@ Art. 70
 Hängige Dossiers, Budget
 1 Der Bernjurassische Rat übernimmt die hängigen Dossiers des Regionalrats.
 2 Er übernimmt ebenfalls das Budget des Regionalrats bis zum Ende des laufenden Jahres.
-3
 
 Art. 71
 Änderung von Erlassen
@@ -751,6 +770,7 @@ Folgende Erlasse werden geändert:
 2. Gesetz vom 8. November 1988 über den Grossen Rat (Grossratsgesetz, GRG [BSG 151.21]):
 3. Gesetz vom 9. April 2003 über das Interregionale Fortbildungszentrum (IFZG [BSG 435.311]):
 4. Lotteriegesetz vom 4. Mai 1993 [BSG 935.52]:
+
 Art. 72
 Aufhebung eines Erlasses
 Das Gesetz vom 19. Januar 1994 über die Verstärkung der politischen Mitwirkung des Berner Juras und
@@ -767,7 +787,6 @@ Anhang
 13.9.2004 G
 BAG 05–43, in Kraft am 1. 1. 2006
 Änderungen
-
 17.6.2007 G
 Gemeindegesetz, BAG 07–103 (II.), in Kraft am 1. 1. 2008
 27.3.2007 G
@@ -776,3 +795,5 @@ Mittelschulgesetz, BAG 08–7 (Art. 74), in Kraft am 1. 8. 2008
 Kantonales Kulturförderungsgesetz, BAG 12–91 (Art. 43), in Kraft am 1. 1. 2013
 23.9.2012 G
 Gemeindegesetz, BAG 12–83 (II.), in Kraft am 1. 1. 2013
+28.1.2013 G
+BAG 12–46, in Kraft am 1. 8. 2013
