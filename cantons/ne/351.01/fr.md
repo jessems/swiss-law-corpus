@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "351.01"
 title: "Arrêté sur l'application et exécution des peines et des mesures pour les personnes adultes"
 lang: "fr"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/63318/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63320/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12066"
 format: "pdf"
 ---
@@ -19,11 +19,12 @@ sur l'application et exécution des peines et des mesures
 pour les personnes adultes (APMPA)
 
 Etat au
-1er mars 2011
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le code pénal suisse (CP), du 21 décembre 19371);
-vu le code de procédure pénale suisse (CPP), du 5 octobre 2007 2);
+vu le code de procédure pénale suisse (CPP), du 5 octobre 20072);
 vu la loi sur l'application et l'exécution des peines et des mesures pour les
 personnes adultes (LPMPA), du 27 janvier 20103);
 considérant que les termes désignant des personnes s'appliquent
@@ -44,7 +45,7 @@ CHAPITRE 2
 Autorités compétentes et compétences
 Département
 
-Art. 2 Le Département de la justice, de la sécurité et des finances est le
+Art. 24) Le Département de la justice, de la sécurité et de la culture est le
 département en charge d'appliquer et d'exécuter les sanctions pénales.
 
 Peines pécuniaires Art. 3 Le service de la justice pourvoit à l'encaissement et au recouvrement
@@ -63,14 +64,20 @@ l'État
 Art. 5 Le service de la justice est compétent pour statuer sur l'affectation du
 produit des biens confisqués ou dévolus à l'État en vertu de la loi, sous réserve
 de l'article 73 CP.
+o
 
-FO 2011 No 10
+FO 2011 N 10
 1)
 RS 311.0
 2)
 RS 312.0
 3)
 RSN 351.0
+4)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -141,19 +148,18 @@ CHAPITRE 5
 Effets personnels
 Inventaire
 
+2
+
 Art. 12 Il est procédé, au moment de l'admission, à un inventaire des objets
 et valeurs de la personne détenue.
 
+351.01
 Effets personnels,
 médicaments,
 argent
 
 Art. 13 1La direction de l’établissement décide quels effets personnels la
 personne détenue peut conserver sur elle ou dans sa cellule.
-
-2
-
-351.01
 2
 
 Les substances et les objets dangereux ou interdits, notamment ceux pouvant
@@ -240,13 +246,14 @@ comptes de l’établissement pour couvrir les dommages est possible.
 
 Les sanctions disciplinaires, les poursuites pénales et les actions civiles
 demeurent réservées.
-Animaux
-
-Art. 19 La personne détenue n’est pas autorisée à détenir des animaux.
 
 3
 
 351.01
+Animaux
+
+Art. 19 La personne détenue n’est pas autorisée à détenir des animaux.
+
 Alimentation
 
 Art. 20 1Les connaissances en matière de diététique sont prises en compte
@@ -328,13 +335,14 @@ Paquets
 
 Art. 29 1La direction de l’établissement règle les modalités pour recevoir des
 paquets. Elle énumère les substances et les objets non autorisés.
+
+4
+
+351.01
 2
 
 Les objets non autorisés sont, dans la mesure du possible, restitués à
 l'expéditeur à ses frais. A défaut, ils sont détruits.
-4
-
-351.01
 Appareils
 multimédias et
 ordinateurs
@@ -746,9 +754,15 @@ Discipline
 Décision
 disciplinaire
 
-Art. 60 1La direction de l'établissement établit les faits et les consigne par
+Art. 60
 écrit.
+
+1
+
+La direction de l'établissement établit les faits et les consigne par
+
 2
+
 La personne détenue est entendue avant qu'une décision ne soit rendue à
 son encontre.
 3
@@ -815,12 +829,12 @@ Abrogation
 
 Art. 65 Le présent arrêté abroge l'arrêté sur l'exécution des peines privatives
 de liberté et des mesures pour les personnes adultes (APMA), du 19
-décembre 20074).
+décembre 20075).
 
-Entrée en vigueur: 1er mars 20115)
+Entrée en vigueur: 1er mars 20116)
 
-4)
 5)
+6)
 
 FO2007 N° 97
 Selon article 2 de l'annexe 1 de l'A du 9 mars 2011 (FO 2011 N° 10)
