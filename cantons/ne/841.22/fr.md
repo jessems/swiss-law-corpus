@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.22"
 title: "Décret concernant une troisième action d'aide à la construction de logements à loyer modeste"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/56033/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226251/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10554"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant une troisième action d'aide
 à la construction de logements à loyer modeste
 
 Etat au
-31 mai 2005
+1er août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat
@@ -80,7 +80,7 @@ RLN II 796
 Art. 71) Les constructeurs de logements à loyer modeste, désirant être mis au
 bénéfice des présentes dispositions, auront à présenter leur demande à la
 commune qui étudiera le dossier et le transmettra, avec son préavis, au
-Département de la gestion du territoire, intendance des bâtiments de l'Etat.
+Département des finances et de la santé, par son office du logement2).
 Art. 8 1Les demandes seront traitées par l'Etat dans l'ordre de réception des
 requêtes agréées et compte tenu des besoins réels en nouveaux logements à
 loyer modeste dans les communes.
@@ -88,18 +88,18 @@ loyer modeste dans les communes.
 
 La répartition générale du crédit de 10 millions se fera comme suit:
 
-Commune de Neuchâtel ................................................
-Commune du Locle .......................................................
-Commune de La Chaux-de-Fonds ................................
-Autres communes ..........................................................
+Commune de Neuchâtel ..............................................
+Commune du Locle ......................................................
+Commune de La Chaux-de-Fonds ...............................
+Autres communes ........................................................
 
 environ 3 millions
 environ 1 million
 environ 3 millions
 environ 3 millions
 
-Art. 8a2) Les dispositions des articles 5, 6 et 7 du décret concernant l'aide à la
-construction de logements à loyer modeste, du 24 mai 19543), sont applicables
+Art. 8a3) Les dispositions des articles 5, 6 et 7 du décret concernant l'aide à la
+construction de logements à loyer modeste, du 24 mai 19544), sont applicables
 à l'action faisant l'objet du présent décret.
 Art. 9 Le Conseil d'Etat est chargé de pourvoir, s'il y a lieu, après les
 formalités du référendum, à la promulgation et à l'exécution du présent décret.
@@ -107,11 +107,16 @@ formalités du référendum, à la promulgation et à l'exécution du présent d
 Décret promulgué par le Conseil d'Etat le 7 juillet 1959, avec effet immédiat.
 
 1)
+
 2)
 3)
+4)
 
 2
 
-Teneur selon L du 25 janvier 2005 avec effet au 31 mai 2005
+La désignation du département a été adaptée en application de l'article 2 de la L portant
+modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
+25 juin 2013 (FO 2013 N° 27), avec effet au 1er août 2013.
+Anciennement intendance des bâtiments de l'Etat
 Introduit par D du 25 mars 1968
 RSN 841.20
