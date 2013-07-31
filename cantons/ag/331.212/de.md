@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "331.212"
 title: "Spitalverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/5898/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/5899/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1548"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 331.212
 
 Spitalverordnung (SpiV)
-Vom 2. November 2011 (Stand 1. Januar 2012)
+Vom 2. November 2011 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf §§ die 7 Abs. 3, 8 Abs. 2 und 23 Abs. 4 des Spitalgesetzes (SpiG) vom
@@ -45,6 +45,7 @@ SAR 331.200
 SAR 153.100
 SAR 331.213
 
+* Änderungstabellen am Schluss des Erlasses
 AGS 2011/6-17
 
 1
@@ -128,7 +129,7 @@ gegeben.
 § 9
 Grundsätze
 1
-Tarifverträge werden vom Regierungsrat jeweils für ein Kalenderjahr genehmigt.
+Tarifverträge werden jeweils für ein Kalenderjahr genehmigt. *
 2
 Sämtliche Regelungen zwischen den Tarifparteien, die direkt oder indirekt tarifwirksam sind, bedürfen einer Genehmigung.
 3
@@ -228,6 +229,46 @@ Staatsschreiber
 DR. PETER GRÜNENFELDER
 
 5
+
+331.212
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+10.04.2013
+
+6
+
+Inkrafttreten
+01.08.2013
+
+Element
+§ 9 Abs. 1
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2013/3-19
+
+331.212
+
+Änderungstabelle - Nach Paragraph
+Element
+§ 9 Abs. 1
+
+Beschluss
+10.04.2013
+
+Inkrafttreten
+01.08.2013
+
+Änderung
+geändert
+
+AGS Fundstelle
+AGS 2013/3-19
+
+7
 
 SAR 331.212
 Anhang 1 1) (Stand 1. Januar 2012)
