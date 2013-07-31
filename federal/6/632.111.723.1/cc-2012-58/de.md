@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Verordnung des EFD vom 9. Januar 2012 über die Ausfuhrbeitragsansätze für landwirtschaftliche Grundstoffe"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20130701-de-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20130801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20130801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ für landwirtschaftliche Grundstoffe
 
 632.111.723.1
 
-vom 9. Januar 2012 (Stand am 1. Juli 2013)
+vom 9. Januar 2012 (Stand am 1. August 2013)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 6 Absätze 2–4 und 7 Absatz 1 der
@@ -164,21 +164,21 @@ MMP
 VMP
 BUT
 
-38.85
-165.55
-549.55
+22.50
+158.40
+533.20
 
-36.80
-136.30
-622.70
+29.10
+145.90
+629.70
 
-38.85
-165.55
-549.55
+22.50
+158.40
+533.20
 
-36.80
-136.30
-622.70
+29.10
+145.90
+629.70
 
 EU
 
@@ -192,7 +192,7 @@ EU
 0.00
 
 Bereinigt gemäss Ziff. I der V des EFD vom 7. Juni 2013 (AS 2013 1637) und vom
-2. Juli 2013, in Kraft seit 1. Juli 2013 (AS 2013 2115).
+7. Aug. 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2643).
 SR 632.10 Anhang
 
 632.111.723.1
@@ -230,11 +230,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-532.70
+551.40
 
 =
 
-108.10
+60.10
 
 Andere Ausfuhren6
 
@@ -264,11 +264,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-424.90
+484.10
 
 =
 
-103.30
+80.10
 
 4. Für Grundstoffe, deren Verhältnis von Milchfett zu Milchprotein 1,04 oder
 grösser ist, gelten folgende Ansätze:
@@ -301,11 +301,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-670.60
+650.80
 
 =
 
-–35.20
+–43.20
 
 Andere Ausfuhren7
 
@@ -336,11 +336,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-762.40
+770.60
 
 =
 
-–247.70
+–217.80
 
 Unter Vorbehalt von Art. 2 Abs. 2.
 Unter Vorbehalt von Art. 2 Abs. 2.
@@ -407,24 +407,24 @@ nach EU-Mitgliedstaaten
 Für Ausfuhren
 nach anderen Ländern
 
-32.10a
-32.10a
-32.10a
-32.10a
-32.10a
-32.10a
-32.10a
-32.10a
+33.80a
+33.80a
+33.80a
+33.80a
+33.80a
+33.80a
+33.80a
+33.80a
 23.05c
 
-33.10b
-33.10b
-33.10b
-33.10b
-33.10b
-33.10b
-33.10b
-33.10b
+33.90b
+33.90b
+33.90b
+33.90b
+33.90b
+33.90b
+33.90b
+33.90b
 23.05c
 
 Der Ausfuhrbeitragsansatz berechnet sich aufgrund der Preisdifferenz

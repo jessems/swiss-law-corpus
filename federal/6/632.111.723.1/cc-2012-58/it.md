@@ -4,8 +4,8 @@ sr: "632.111.723.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/58"
 title: "Ordinanza del DFF del 9 gennaio 2012 sulle aliquote dei contributi all'esportazione dei prodotti agricoli di base"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20130701-it-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/58/20130801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-58-20130801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ dei prodotti agricoli di base
 
 632.111.723.1
 
-del 9 gennaio 2012 (Stato 1° luglio 2013)
+del 9 gennaio 2012 (Stato 1° agosto 2013)
 
 Il Dipartimento federale delle finanze (DFF),
 visti gli articoli 6 capoversi 2–4 e 7 capoverso 1 dell’ordinanza del
@@ -149,13 +149,13 @@ MMP
 VMP
 BUT
 
-38.85
-165.55
-549.55
+22.50
+158.40
+533.20
 
-36.80
-136.30
-622.70
+29.10
+145.90
+629.70
 
 d 
 
@@ -176,13 +176,13 @@ tra la Svizzera e gli altri
 Paesi + aiuto interno
 (fr./100 kg)
 
-38.85
-165.55
-549.55
+22.50
+158.40
+533.20
 
-36.80
-136.30
-622.70
+29.10
+145.90
+629.70
 
 0.00
 0.00
@@ -195,8 +195,8 @@ Paesi + aiuto interno
 
 2
 
-Aggiornato dai n. I delle O del DFF del 7 giu. 2013 (RU 2013 1637) e del 2 lug. 2013, in
-vigore dal 1° lug. 2013 (RU 2013 2115).
+Aggiornato dai n. I delle O del DFF del 7 giu. 2013 (RU 2013 1637) e del 7 ago. 2013, in
+vigore dal 1° ago. 2013 (RU 2013 2643).
 RS 632.10 all.
 
 Aliquote dei contributi all’esportazione dei prodotti agricoli di base
@@ -231,11 +231,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-532.70
+551.40
 
 =
 
-108.10
+60.10
 
 Altre esportazioni6
 
@@ -266,11 +266,11 @@ b VMP  a MMP  b MMP  a VMP
 
 =
 
-424.90
+484.10
 
 =
 
-103.30
+80.10
 
 4. Per i prodotti di base il cui rapporto di materie grasse del latte rispetto alle proteine del latte è pari o superiore a 1,04 si applicano le aliquote qui appresso:
 Esportazioni verso gli Stati membri dell’UE
@@ -299,11 +299,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-670.60
+650.80
 
 =
 
-–35.20
+–43.20
 Aliquota
 (fr./100 kg)
 
@@ -334,11 +334,11 @@ b BUT  a VMP  b VMP  a BUT
 
 =
 
-762.40
+770.60
 
 =
 
-–247.70
+–217.80
 
 Fatto salvo l’art. 2 cpv. 2.
 Fatto salvo l’art. 2 cpv. 2.
@@ -411,24 +411,24 @@ gli Stati membri dell’UE
 Per le esportazioni
 verso altri Paesi
 
-32.10a
-32.10a
-32.10a
-32.10a
-32.10a
-32.10a
-32.10a
-32.10a
+33.80a
+33.80a
+33.80a
+33.80a
+33.80a
+33.80a
+33.80a
+33.80a
 23.05c
 
-33.10b
-33.10b
-33.10b
-33.10b
-33.10b
-33.10b
-33.10b
-33.10b
+33.90b
+33.90b
+33.90b
+33.90b
+33.90b
+33.90b
+33.90b
+33.90b
 23.05c
 
 L’aliquota dei contributi all’esportazione è calcolata in base alla
@@ -438,5 +438,5 @@ L’aliquota dei contributi all’esportazione è calcolata in base alla
 differenza di prezzi Svizzera – Mercato mondiale per farina di grano
 tenero. Essa è ridotta del 20 %.
 L’aliquota dei contributi all’esportazione corrisponde al dazio per
-germi di frumento per la sgrassatura parziale per l’alimentazione
+germi di frumento per la sgrossatura parziale per l’alimentazione
 umana. Essa è ridotta del 20 %.
