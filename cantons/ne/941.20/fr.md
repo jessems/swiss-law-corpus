@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.20"
 title: "Règlement d'administration des bureaux de contrôle des ouvrages en métaux précieux"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/55487/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55491/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10455"
 format: "pdf"
 ---
@@ -19,15 +19,15 @@ des bureaux de contrôle des ouvrages en métaux
 précieux
 
 Etat au
-28 mai 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 37 de la loi fédérale sur le contrôle du commerce des métaux
-précieux et des ouvrages en métaux précieux, du 20 juin 1933 1), et les articles
-7, 8, 9, 10, 13, 16 et 19 du règlement fédéral d'exécution, du 8 mai 1934 2);
+précieux et des ouvrages en métaux précieux, du 20 juin 19331), et les articles
+7, 8, 9, 10, 13, 16 et 19 du règlement fédéral d'exécution, du 8 mai 19342);
 sur la proposition du conseiller d'Etat, chef du département de l'Industrie,
 arrête:
-
 Article premier Les bureaux institués dans le canton pour le contrôle et la
 garantie du titre des ouvrages en métaux précieux sont administrés, sous
 l'autorité et la surveillance du Conseil d'Etat par un conseil local au sein duquel
@@ -73,13 +73,14 @@ ne réuniraient plus les conditions exigées pour figurer au registre des
 intéressés et prendre part à l'assemblée générale.
 Art. 63) Les décisions prises par les administrations du contrôle en application
 des articles 4 et 5 du présent règlement peuvent faire l'objet de recours au
-Département de la gestion du territoire, puis au Tribunal cantonal,
-conformément à la loi sur la procédure et la juridiction administrative.
+Département du développement territorial et de l'environnement (ci-après: le
+département), puis au Tribunal cantonal, conformément à la loi sur la
+procédure et la juridiction administrative.
 Art. 74) 1L'assemblée générale des intéressés doit être réunie obligatoirement
 au mois de janvier de chaque année. Elle peut être convoquée
 extraordinairement, soit par l'administration lorsque le besoin l'exige, soit sur la
 demande du tiers des intéressés inscrits. Elle est présidée par le chef du
-Département de la gestion du territoire.
+département.
 2
 
 A défaut, l'assemblée
@@ -119,27 +120,27 @@ du présent règlement et sous réserve de la ratification du Conseil d'Etat et
 de l'approbation du Département fédéral des finances et des douanes.
 f) se prononcer sur toutes les questions qui lui sont soumises par
 l'administration.
-Art. 105) Les attributions et obligations de l'administration sont les suivantes:
+Art. 10 Les attributions et obligations de l'administration sont les suivantes:
 a) se réunir une fois au moins par trimestre et, en outre, chaque fois qu'elle est
 convoquée par son président ou sur la demande écrite du tiers de ses
 membres;
+
 3)
 
 4)
 
-5)
-
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 22 décembre 2010 (FO 2010 N° 51)
-avec effet au 1er janvier 2011 et A provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet
-immédiat
-Teneur selon A du 8 octobre 1990 (RLN XV 184), A du 24 mai 2006 (FO 2006 N° 39) et A
-provisoire du 28 mai 2013 (FO 2013 N° 22) avec effet immédiat
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013
-N° 22) avec effet immédiat
+er
 
-152.510
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011. Dans
+tout le texte, la désignation du département a été adaptée en application de l'article 12 de l'A
+fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26
+er
+juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+Teneur selon A du 8 octobre 1990 (RLN XV 184)
+
+941.20
 b) désigner dans sa première réunion annuelle une délégation de ses
 membres chargés de vérifier une fois par mois les écritures;
 c) dresser chaque trimestre le rapport qui doit être transmis au Bureau central
@@ -147,7 +148,7 @@ du contrôle des métaux précieux à Berne sur le service du bureau, le
 nombre des objets qui y ont été contrôlés, la situation des recettes et des
 dépenses et sur tous les faits intéressant l'application de la loi (art. 19 du
 règlement fédéral d'exécution). Un exemplaire de ce rapport doit être
-envoyé au Département de la gestion du territoire;
+envoyé au département;
 d) établir le budget annuel et le soumettre à la sanction des autorités
 cantonale et fédérale;
 e) recevoir et examiner les comptes du secrétaire-caissier, afin de les
@@ -174,8 +175,8 @@ d'exécution).
 Les fonctionnaires sont nommés par l'administration pour une période
 indéterminée, sous réserve de ratification par le Conseil d'Etat et d'approbation
 par le Département fédéral des finances et des douanes.
-Art. 126)
-Art. 137) 1Les fonctionnaires des bureaux de contrôle, au bénéfice d'une
+Art. 125)
+Art. 136) 1Les fonctionnaires des bureaux de contrôle, au bénéfice d'une
 nomination régulière, sont assurés contre les conséquences économiques du
 décès, de l'invalidité et de la vieillesse, auprès de la Caisse de pensions de
 l'Etat.
@@ -186,8 +187,8 @@ Art. 14 Sous réserve des cas de mutations (art. 8 du règlement fédéral
 d'exécution), tout fonctionnaire qui veut résilier ses fonctions est tenu d'en
 informer trois mois à l'avance, et par écrit, le président de l'administration qui
 en avise immédiatement le bureau central. Le même délai doit aussi être
+5)
 6)
-7)
 
 er
 
@@ -206,7 +207,7 @@ a) à la suite de plaintes reconnues fondées par les autorités cantonale et
 fédérale;
 b) pour manquement grave aux devoirs de sa charge ou incapacité établie
 (art. 40 de la loi);
-c) lorsqu'il y a violation du secret professionnel au sens de l'article 38, 3 e
+c) lorsqu'il y a violation du secret professionnel au sens de l'article 38, 3e
 alinéa de la loi;
 d) à la suite d'un jugement pénal pour un fait délictueux ou une infraction à la
 loi fédérale sur le contrôle du commerce des métaux précieux ou des
