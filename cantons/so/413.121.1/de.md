@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "413.121.1"
 title: "Vollzugsverordnung zum Volksschulgesetz"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/76420/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/76422/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15287"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 413.121.1
 Vollzugsverordnung zum
 Volksschulgesetz
-Vom 5. Mai 1970 (Stand 1. August 2012)
+Vom 5. Mai 1970 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 92 des Volksschulgesetzes vom 14. September 1969 1)
@@ -336,7 +336,8 @@ Institutionen und Behörden.
 § 16quater* 3. Leistungen
 1
 Der SPD übernimmt Aufträge, die Fragestellungen im Zusammenhang mit
-einem bestimmten Kind umfassen, und solche, die gruppenbezogene psychologische Tätigkeiten erfordern.
+einem bestimmten Kind umfassen, und solche, die gruppenbezogene
+psychologische Tätigkeiten erfordern.
 2
 Er entwickelt auf das Umfeld des Kindes bezogene Aktivitäten, leistet
 präventive Aufklärungsarbeit, berät Instanzen der Schule und Behörden in
@@ -651,6 +652,11 @@ Schulleiter zuhanden der kantonalen Aufsichtsbehörde einzureichen.
 
 …
 
+§ 49bis* Talentförderklassen G § 36
+1
+Das Department bewilligt die Führung von Talentförderklassen für musisch und sportlich hochbegabte Schüler und entscheidet über die Standorte dieser Klassen.
+2
+Es legt die Voraussetzungen für die Zulassung von Schülern in die Talent förderklassen fest.
 § 50*
 
 …
@@ -674,7 +680,8 @@ Besoldungskosten der Lehrpersonen die verbleibenden Restkosten angemessen einbez
 3
 Stichtag für die Ermittlung der Schülerzahl ist der 15. November.*
 4
-Das Schulgeld für die Sekundarschule P richtet sich nach § 54.*
+Das Schulgeld für die Sekundarschule P richtet sich nach § 54, dasjenige
+für Talentförderklassen nach § 54bis.*
 § 53* Subventionsberechtigte Schulgeldanteile*
 1
 Von einem Schulgeld nach § 52 ist ausschliesslich der Besoldungskostenanteil, jedoch nur bis zu den folgenden Höchstbeträgen (massgebend ist
@@ -688,7 +695,11 @@ b)* Ober- und Sekundarschule
 c)*
 Bezirksschule
 7'460 Franken
-d)* Kleinklassen, Sek K und Auffangklassen
+11
+
+413.121.1
+d)*
+Kleinklassen, Sek K und Auffangklassen
 12'785 Franken
 e)*
 Sekundarschule B und E
@@ -696,23 +707,20 @@ Sekundarschule B und E
 f)*
 fakultatives nachobligatorisches Schuljahr
 11'715 Franken
-g)* Kindergarten
+g)*
+Kindergarten
 3'410 Franken
 2
 …*
 3
 Die subventionsberechtigten Höchstbeträge werden im gleichen Umfang
 der Teuerungsentwicklung angepasst, wie sich die Lehrerbesoldungen infolge Anpassung an die Teuerungsentwicklung verändern.*
-11
-
-413.121.1
+4
 Die kantonale Aufsichtsbehörde teilt den Einwohnergemeinden und den
 Schulkreisen die subventionsberechtigten Höchstbeträge jeweils bis Ende
 August mit. Einwohnergemeinden und Schulkreise haben bis spätestens
 31. Januar des nachfolgenden Jahres für die Besoldungskostenanteile
 Rechnung zu stellen.*
-4
-
 § 53bis Sonderregelung für einzelne Gemeinden*
 1
 Erwachsen einer Schulgemeinde durch die Bezahlung von Schulgeldern
@@ -731,6 +739,25 @@ von Beiträgen zwischen den Kantonen Aargau, Basel-Landschaft, BaselStadt, Bern,
 3
 Das Schulgeld wird nach Massgabe der Verordnung über die Gemeindebeiträge an die Kosten der progymnasialen und gymnasialen Ausbildung
 während der obligatorischen Schulzeit vom 6. Juni 2006 2) subventioniert.*
+§ 54bis* Schulgeld für Talentförderklassen
+1
+Das Schulgeld für Talentförderklassen deckt den Betriebs- und Besoldungskostenanteil pro Schüler ab.
+2
+Das Schulgeld pro Schüler entspricht dem Schulgeldansatz 'Angebote für
+besonders Begabte' des Regionalen Schulabkommens über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg,
+Luzern, Solothurn, Wallis und Zürich (RSA 2009) vom 23. November 2007 3).
+
+1)
+2)
+3)
+
+12
+
+BGS 411.241.
+BGS 413.614.
+BGS 411.241.
+
+413.121.1
 § 55
 Ausbildungskosten von Kindern in Heimen
 1
@@ -756,19 +783,8 @@ seiner Stellungnahme an die kantonale Aufsichtsbehörde weiter.
 3
 Die kantonale Aufsichtsbehörde entscheidet namens des Departementes.
 Sie kann spezialisierte Fachdienste für die Gesuchsbearbeitung beiziehen.
-
-1)
-2)
-
-12
-
-BGS 411.241.
-BGS 413.614.
-
-413.121.1
-Liegt der auswärtige Schulbesuch wegen der Wegverhältnisse im Interesse der Kinder eines Quartiers einer Gemeinde, hat die zuständige kommunale Aufsichtsbehörde bei der kantonalen Aufsichtsbehörde um eine generelle Bewilligung nachzusuchen. Diese entscheidet namens des Departementes.
 4
-
+Liegt der auswärtige Schulbesuch wegen der Wegverhältnisse im Interesse der Kinder eines Quartiers einer Gemeinde, hat die zuständige kommunale Aufsichtsbehörde bei der kantonalen Aufsichtsbehörde um eine generelle Bewilligung nachzusuchen. Diese entscheidet namens des Departementes.
 § 56bis* Tragung des Schulgeldes
 1
 Mit der Bewilligung des Schulbesuchs in einer anderen Gemeinde entscheidet die kantonale Aufsichtsbehörde namens des Departementes auch
@@ -777,11 +793,10 @@ darüber, wer für ein allfälliges Schulgeld aufzukommen hat.
 Schulgelder für bewilligte inner- oder ausserkantonale Schulbesuche werden subventioniert.
 3
 Die Höhe des subventionsberechtigten Schulgeldes richtet sich:*
-a)
-für innerkantonale Schulbesuche: nach § 53;
-b)* für ausserkantonale Schulbesuche: nach dem Regionalen Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und
-Ausrichtung von Beiträgen zwischen den Kantonen Aargau, BaselLandschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis
-und Zürich (RSA 2009) vom 23. November 20071).
+a)*
+für innerkantonale Schulbesuche: grundsätzlich nach § 53;
+b)* für den Besuch von innerkantonalen Talentförderklassen und für
+ausserkantonale Schulbesuche: nach dem Regionalen Schulabkommen über die gegenseitige Aufnahme von Auszubildenden und Ausrichtung von Beiträgen zwischen den Kantonen Aargau, Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Luzern, Solothurn, Wallis und Zürich (RSA 2009) vom 23. November 20071).
 § 57
 
 Unkostenbeitrag aus besonderen Gründen.
@@ -794,6 +809,13 @@ Schülers jährlich nur ein Unkostenbeitrag zu entrichten:*
 a)
 für das erste bis sechste Schuljahr
 250 Franken;
+1)
+
+BGS 411.241.
+
+13
+
+413.121.1
 b)
 für das siebente bis neunte Schuljahr
 350 Franken.
@@ -820,27 +842,18 @@ b)
 geistige und körperliche Gesundheit des Kindes;
 c)
 Distanzen und Höhendifferenzen;
-1)
-
-BGS 411.241.
-
-13
-
-413.121.1
 d)
-e)
-f)
-g)
-h)
-i)
-
 Verkehrsdichte;
+e)
 Strassenbreite und -zustand, Kreuzungen und Einmündungen;
+f)
 Vorhandensein von Trottoirs, Radwegen und Radstreifen;
+g)
 Zahl der Kinder, die gleichzeitig auf dem gleichen Schulweg sind;
+h)
 Zumutbarkeit, ein Fahrrad zu benützen;
+i)
 Möglichkeit, öffentliche Verkehrsmittel zu benützen.
-
 § 59bis* Pauschalbeiträge für Verpflegungs- und Unterkunftskosten
 1
 Der Kanton subventioniert die Aufwendungen der Gemeinden für Verpflegung und Unterkunft bei auswärtigem Schulbesuch mit folgenden
@@ -865,6 +878,9 @@ betreffenden Kinder vorzulegen.
 Schulkreise haben ihre Kosten nach den Einwohnerzahlen auf die Kreisgemeinden aufzuteilen.
 4
 Der Staatsbeitrag wird im Kalenderjahr der Antragstellung ausgerichtet.
+14
+
+413.121.1
 § 60*
 
 …
@@ -888,15 +904,12 @@ Vor jeder Ausschreibung freier Lehrerstellen nach § 62 dieser Verordnung
 prüft die kantonale Aufsichtsbehörde, ob
 a)
 die frei gewordene Lehrerstelle weiterzuführen ist;
-14
-
-413.121.1
 b)
+die frei gewordene Lehrerstelle zu befristen ist;
 c)
+die Höhe des Pensums der frei gewordenen Lehrerstelle beizubehalten ist.
 § 64*
 
-die frei gewordene Lehrerstelle zu befristen ist;
-die Höhe des Pensums der frei gewordenen Lehrerstelle beizubehalten ist.
 …
 
 § 65* Mitteilung der Anstellungen*
@@ -926,6 +939,9 @@ der Leistungsfähigkeit des einzelnen anzupassen. Besonders begabte Schüler sin
 § 70* Voraussehbarer Unterrichtsausfall
 1
 Der Schulleiter teilt die durch einen voraussehbaren Unterrichtsausfall bedingte Stundenplanänderung den Eltern rechtzeitig mit.
+15
+
+413.121.1
 § 71*
 
 …
@@ -948,10 +964,7 @@ den Lehrern und Kindergärtnerinnen aufzubringen.
 2
 Die Kostenbeteiligung der Lehrer und Kindergärtnerinnen richtet sich
 nach den Bestimmungen des GAV. Soweit der GAV die anteilsmässige Auferlegung der Kosten auf den Lehrer bzw. die Kindergärtnerin unter Berücksichtigung des Interessengrades vorsieht, legt die kantonale Aufsichtsbehörde den Kostenanteil des Lehrers bzw. der Kindergärtnerin fest.
-
-15
-
-413.121.1
+3
 Kanton und Schulgemeinden bzw. Schulträger leisten je einen hälftigen
 Beitrag der nach Abzug der Kostenbeteiligung der Lehrer und Kindergärtnerinnen verbleibenden jährlichen Weiterbildungskosten. Die Absätze 4
 und 5 werden vorbehalten.
@@ -962,8 +975,6 @@ Kanton getragen.
 5
 Der Kanton leistet Beiträge nur an die vom Departement für Bildung und
 Kultur anerkannten Veranstaltungen.
-3
-
 § 73quinquies* …
 § 73sexies*
 Leistungsauftrag
@@ -997,6 +1008,9 @@ Das kantonale Weiterbildungsangebot für die Lehrer und Kindergärtnerinnen wird
 
 …
 
+16
+
+413.121.1
 § 81*
 
 …
@@ -1026,9 +1040,6 @@ Schulleiters.*
 
 …
 
-16
-
-413.121.1
 § 88*
 
 …
@@ -1073,6 +1084,9 @@ Schulleitungskonferenzen einberufen und durchführen.
 
 …
 
+17
+
+413.121.1
 § 97*
 
 …
@@ -1092,17 +1106,14 @@ c)
 für die dritte Klasse der Sekundarschule
 ab 1. August 2013
 2
-Für die Klassen der alten Struktur gelten bis zum 31. Juli 2013 die bisheri gen §§ 36-47 und 54 weiter.
+Für die Klassen der alten Struktur gelten bis zum 31. Juli 2013 die bisherigen §§ 36-47 und 54 weiter.
 § 98
 Aufhebung bisheriger Vorschriften
 1
 Durch diese Verordnung werden alle mit ihr in Widerspruch stehenden
 bisherigen Erlasse des Regierungsrates und des Departementes für Bildung
 und Kultur aufgehoben.
-
-17
-
-413.121.1
+2
 Insbesondere werden aufgehoben:
 a)
 die I. Vollzugsverordnung zum Primarschulgesetz vom 26. Mai 1877
@@ -1118,8 +1129,6 @@ Wohngemeinde beziehungsweise des Schulkreises vom 26. April
 1968;
 e)
 die Vollzugsbestimmungen für die Abtrennung der unteren Realklassen der Kantonsschule Solothurn und den vorbereitenden Unterricht an den Bezirksschulen vom 19. März 1968.
-2
-
 § 99*
 
 …
@@ -2485,8 +2494,20 @@ Element
 01.08.2012
 
 29.11.2011
+14.05.2013
+14.05.2013
+14.05.2013
+14.05.2013
 
 01.08.2012
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+
+14.05.2013
+
+01.08.2013
 
 § 28 Abs. 1
 § 28 Abs. 2
@@ -2498,6 +2519,13 @@ Element
 § 35ter Abs. 2,
 b)
 § 49
+§ 49bis
+§ 52 Abs. 4
+§ 54bis
+§ 56bis Abs. 3,
+a)
+§ 56bis Abs. 3,
+b)
 
 24
 
@@ -2553,8 +2581,20 @@ GS 2011, 62
 GS 2011, 62
 
 aufgehoben
+eingefügt
+geändert
+eingefügt
+geändert
 
 GS 2011, 62
+GS 2013, 14
+GS 2013, 14
+GS 2013, 14
+GS 2013, 14
+
+geändert
+
+GS 2013, 14
 
 GS 2011, 62
 GS 2011, 62
@@ -3415,6 +3455,7 @@ b)
 § 47
 § 48
 § 49
+§ 49bis
 § 50
 § 51
 § 51
@@ -3431,6 +3472,7 @@ b)
 03.05.2011
 04.04.2006
 29.11.2011
+14.05.2013
 04.04.2006
 04.04.2006
 03.05.2011
@@ -3447,6 +3489,7 @@ b)
 01.08.2011
 01.08.2006
 01.08.2012
+01.08.2013
 01.08.2006
 01.08.2006
 01.08.2011
@@ -3468,6 +3511,7 @@ b)
 § 52 Abs. 2
 § 52 Abs. 3
 § 52 Abs. 4
+§ 52 Abs. 4
 § 53
 § 53
 
@@ -3476,6 +3520,7 @@ b)
 03.05.2011
 03.05.2011
 03.05.2011
+14.05.2013
 18.10.1983
 03.05.2011
 
@@ -3484,20 +3529,15 @@ b)
 01.08.2011
 01.08.2011
 01.08.2011
+01.08.2013
 16.04.1985
 01.08.2011
 
 § 53 Abs. 1
-§ 53 Abs. 1
-§ 53 Abs. 1, a)
 
 04.04.2006
-03.05.2011
-03.05.2011
 
 01.08.2006
-01.08.2011
-01.08.2011
 
 28
 
@@ -3541,6 +3581,7 @@ aufgehoben
 aufgehoben
 totalrevidiert
 aufgehoben
+eingefügt
 aufgehoben
 totalrevidiert
 Sachüberschrift
@@ -3554,12 +3595,11 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 totalrevidiert
 Sachüberschrift
 geändert
 geändert
-geändert
-geändert
 
 GS 2011, 13
 GS 2011, 13
@@ -3581,6 +3621,7 @@ GS 2011, 13
 GS 2011, 13
 GS 2011, 13
 GS 2011, 62
+GS 2013, 14
 GS 2011, 13
 GS 2011, 13
 GS 2011, 13
@@ -3589,12 +3630,14 @@ GS 2011, 13
 GS 2011, 13
 GS 2011, 13
 GS 2011, 13
+GS 2013, 14
 GS 2011, 13
-GS 2011, 13
-GS 2011, 13
+-
 
 413.121.1
 Element
+§ 53 Abs. 1
+§ 53 Abs. 1, a)
 § 53 Abs. 1, b)
 § 53 Abs. 1, c)
 § 53 Abs. 1, d)
@@ -3616,6 +3659,8 @@ Beschluss
 03.05.2011
 03.05.2011
 03.05.2011
+03.05.2011
+03.05.2011
 27.03.2001
 03.05.2011
 04.04.2006
@@ -3630,11 +3675,67 @@ Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
+01.08.2011
+01.08.2011
 01.08.2001
 01.08.2011
 01.08.2006
 01.08.2011
 01.08.2006
+
+GS Fundstelle
+GS 2011, 13
+GS 2011, 13
+GS 2011, 13
+GS 2011, 13
+GS 2011, 13
+GS 2011, 13
+GS 2011, 13
+GS 2011, 13
+GS 2011, 13
+GS 2011, 13
+GS 2011, 13
+-
+
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2013
+01.01.2008
+01.01.2009
+01.08.2011
+01.08.2013
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+Sachüberschrift
+geändert
+geändert
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+totalrevidiert
+geändert
+geändert
 
 § 53bis
 
@@ -3657,9 +3758,14 @@ Inkrafttreten
 § 54 Abs. 1
 § 54 Abs. 2
 § 54 Abs. 3
+§ 54bis
 § 56
 § 56bis
 § 56bis Abs. 3
+§ 56bis Abs. 3,
+a)
+§ 56bis Abs. 3,
+b)
 § 56bis Abs. 3,
 b)
 § 57 Abs. 1
@@ -3679,18 +3785,26 @@ b)
 03.05.2011
 03.05.2011
 03.05.2011
+14.05.2013
 18.12.2007
 18.12.2007
 03.05.2011
+14.05.2013
 03.05.2011
 
 01.08.2011
-01.08.2011
-01.08.2011
-01.01.2008
-01.01.2009
-01.08.2011
-01.08.2011
+
+geändert
+
+GS 2011, 13
+
+14.05.2013
+
+01.08.2013
+
+geändert
+
+GS 2013, 14
 
 18.10.1983
 30.10.1973
@@ -3720,6 +3834,8 @@ b)
 01.08.2006
 01.08.2011
 
+GS 2011, 13
+
 § 65 Abs. 1
 § 65 Abs. 2
 § 66
@@ -3733,12 +3849,56 @@ b)
 01.08.2011
 
 § 66 Abs. 2
-§ 67
 
-03.05.2011
 03.05.2011
 
 01.08.2011
+
+geändert
+geändert
+totalrevidiert
+eingefügt
+eingefügt
+aufgehoben
+totalrevidiert
+totalrevidiert
+geändert
+totalrevidiert
+aufgehoben
+totalrevidiert
+Sachüberschrift
+geändert
+geändert
+aufgehoben
+Sachüberschrift
+geändert
+geändert
+
+GS 2011, 13
+GS 2011, 13
+GS 2011, 13
+GS 2011, 13
+GS 2011, 13
+GS 2011, 13
+GS 2013, 14
+GS 2011, 13
+GS 2013, 14
+
+GS 2011, 13
+GS 2011, 13
+GS 2011, 13
+GS 2011, 13
+
+29
+
+413.121.1
+Element
+§ 67
+
+Beschluss
+03.05.2011
+
+Inkrafttreten
 01.08.2011
 
 § 68
@@ -3747,112 +3907,6 @@ b)
 § 70
 § 71
 § 72
-
-03.05.2011
-27.03.2001
-08.03.2010
-07.09.2010
-08.03.2010
-08.03.2010
-
-01.08.2011
-01.08.2001
-01.07.2010
-01.01.2011
-01.07.2010
-01.07.2010
-
-Änderung
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-Sachüberschrift
-geändert
-Sachüberschrift
-geändert
-geändert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-geändert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-
-GS Fundstelle
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
--
-
-geändert
-geändert
-totalrevidiert
-eingefügt
-eingefügt
-aufgehoben
-totalrevidiert
-totalrevidiert
-geändert
-totalrevidiert
-aufgehoben
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-aufgehoben
-Sachüberschrift
-geändert
-geändert
-Sachüberschrift
-geändert
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-aufgehoben
-aufgehoben
-
-GS 2011, 13
-
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
-
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
-GS 2011, 13
--
-
-29
-
-413.121.1
-Element
 § 73
 § 73bis
 § 73bis
@@ -3861,7 +3915,12 @@ Element
 § 73quater
 § 73quater
 
-Beschluss
+03.05.2011
+27.03.2001
+08.03.2010
+07.09.2010
+08.03.2010
+08.03.2010
 07.09.2010
 12.12.2005
 03.05.2011
@@ -3870,7 +3929,12 @@ Beschluss
 12.12.2005
 03.05.2011
 
-Inkrafttreten
+01.08.2011
+01.08.2001
+01.07.2010
+01.01.2011
+01.07.2010
+01.07.2010
 01.01.2011
 01.01.2007
 01.08.2011
@@ -3987,6 +4051,14 @@ Inkrafttreten
 30
 
 Änderung
+Sachüberschrift
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+totalrevidiert
+aufgehoben
+aufgehoben
 aufgehoben
 eingefügt
 aufgehoben
@@ -4031,6 +4103,8 @@ eingefügt
 aufgehoben
 
 GS Fundstelle
+GS 2011, 13
+GS 2011, 13
 GS 2011, 13
 GS 2011, 13
 GS 2011, 13
