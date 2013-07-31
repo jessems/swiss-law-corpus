@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "416.1"
 title: "Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/416.1/versions/583/show_as_json"
+version: "2013-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/416.1/versions/2138/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17652"
 format: "lexwork"
 ---
@@ -13,9 +13,9 @@ format: "lexwork"
 
 Gesetz über Ausbildungsbeiträge
 
-(Stipendiengesetz)
+(Stipendiengesetz, StipG)
 
-vom 26.04.1990 (Stand 01.01.2013)
+vom 26.04.1990 (Stand 01.08.2013)
 
 # 1. Voraussetzungen für Ausbildungsbeiträge
 
@@ -43,11 +43,11 @@ vom 26.04.1990 (Stand 01.01.2013)
 
 ###### § 4 \* Beitragsberechtigende Ausbildungen
 
-<sup>1</sup> Zu Stipendien und ergänzenden Darlehen berechtigen Erstausbildungen, die dafür nötige Vorbildung sowie Zweitausbildungen, sofern die bei der Erstausbildung erworbenen Kenntnisse auf dem Arbeitsmarkt nicht mehr gefragt sind. Für andere Zweitausbildungen können nur Darlehen gewährt werden.
+<sup>1</sup> Zu Stipendien und ergänzenden Darlehen berechtigen Erstausbildungen, die dafür nötige Vorbildung, der Besuch von Brückenangeboten sowie Zweitausbildungen, sofern die bei der Erstausbildung erworbenen Kenntnisse auf dem Arbeitsmarkt nicht mehr gefragt sind. Für andere Zweitausbildungen können nur Darlehen gewährt werden. \*
 
 <sup>2</sup> Die Ausbildung muss an einer anerkannten Ausbildungsstätte absolviert werden und zu einem anerkannten Abschluss führen.
 
-<sup>3</sup> Für Ausbildungen auf der Volksschulstufe, für Brückenangebote im Anschluss an die Volksschule sowie für gymnasiale Ausbildungen vor dem 10. Schuljahr werden keine Beiträge ausgerichtet.
+<sup>3</sup> Für Ausbildungen auf der Volksschulstufe und gymnasiale Ausbildungen vor dem 10. Schuljahr werden keine Beiträge ausgerichtet. \*
 
 <sup>4</sup> Bestehen Zweifel am Ausbildungserfolg, kann ein Leistungsnachweis verlangt werden.
 
@@ -81,20 +81,26 @@ vom 26.04.1990 (Stand 01.01.2013)
 
 <sup>2</sup> Es gelten folgende Höchstansätze pro Jahr:
 
-- 1. 18 000 Franken für Verheiratete;
-- 2. 18 000 Franken für Bewerber mit einem oder mehreren unterstützungsberechtigen Kindern;
-- 3. 30 000 Franken für zwei Ehegatten zusammen, sofern beide stipendienberechtigt sind;
-- 4. 15 000 Franken für andere Bewerber.
+- 1. Fr. 18'000 für Verheiratete;
+- 2. Fr. 18'000 für Bewerber mit einem oder mehreren unterstützungsberechtigten Kindern;
+- 3. \* Fr. 32'000 für zwei Ehegatten zusammen, sofern beide stipendienberechtigt sind;
+- 4. \* Fr. 16'000 für andere Bewerber.
 
-<sup>3</sup> Die Höchstansätze werden für jedes unterstützungsberechtigte Kind um 5 000 Franken erhöht.
+<sup>3</sup> Die Höchstansätze werden für jedes unterstützungsberechtigte Kind um Fr. 5'000 erhöht.
+
+<sup>4</sup> Über teuerungsbedingte Anpassungen aufgrund der Interkantonalen Vereinbarung zur Harmonisierung von Ausbildungsbeiträgen vom 18. Juni 2009 entscheidet der Regierungsrat. \*
 
 ###### § 9 \* Ausbildungsdarlehen
 
-<sup>1</sup> Darlehen können für die ganze Erstausbildung bis zur Höchstgrenze von 40 000 Franken gewährt werden.
+<sup>1</sup> Darlehen können für die ganze Erstausbildung bis zur Höchstgrenze von Fr. 40'000 gewährt werden.
 
-<sup>2</sup> Bei Zweitausbildungen beträgt die Höchstgrenze für die ganze Ausbildung 60 000 Franken. Wurden bereits für die Erstausbildung Darlehen gewährt, reduziert sich dieses Maximum um die noch nicht zurückbezahlte Darlehenssumme.
+<sup>2</sup> Bei Zweitausbildungen beträgt die Höchstgrenze für die ganze Ausbildung Fr. 60'000. Wurden bereits für die Erstausbildung Darlehen gewährt, reduziert sich dieses Maximum um die noch nicht zurückbezahlte Darlehenssumme.
 
-<sup>3</sup> Pro Ausbildungsjahr können maximal 20 000 Franken Darlehen zugesprochen werden.
+<sup>3</sup> Pro Ausbildungsjahr können maximal Fr. 20'000 Darlehen zugesprochen werden.
+
+###### § 9a \* Solidarhaftung der Eltern
+
+<sup>1</sup> Die Gewährung von Darlehen kann an die Bedingung geknüpft werden, dass die Eltern den Darlehensvertrag als Solidarschuldner unterzeichnen.
 
 # 3. Rückerstattung von Ausbildungsbeiträgen
 
@@ -142,13 +148,22 @@ ABl. 18/1990
 | § 3 Abs. 1 | 29.02.2012 | 01.01.2013 | geändert | 10/2012 |
 | § 3 Abs. 2 | 29.02.2012 | 01.01.2013 | geändert | 10/2012 |
 | § 4 | 19.11.2003 | 01.08.2004 | geändert | 47/2003 |
+| § 4 Abs. 1 | 29.02.2012 | 01.08.2013 | geändert | 20/2012 |
+| § 4 Abs. 1 | 09.05.2012 | 01.08.2013 | geändert | 20/2012 |
+| § 4 Abs. 3 | 29.02.2012 | 01.08.2013 | geändert | 20/2012 |
+| § 4 Abs. 3 | 09.05.2012 | 01.08.2013 | geändert | 20/2012 |
 | § 6 | 19.11.2003 | 01.08.2004 | aufgehoben | 47/2003 |
 | § 7 Abs. 2 | 19.11.2003 | 01.08.2004 | geändert | 47/2003 |
 | § 8 | 19.11.2003 | 01.08.2004 | geändert | 47/2003 |
+| § 8 Abs. 2, 3. | 29.02.2012 | 01.08.2013 | geändert | 20/2012 |
+| § 8 Abs. 2, 4. | 29.02.2012 | 01.08.2013 | geändert | 20/2012 |
+| § 8 Abs. 4 | 29.02.2012 | 01.08.2013 | eingefügt | 20/2012 |
+| § 8 Abs. 4 | 09.05.2012 | 01.08.2013 | eingefügt | 20/2012 |
 | § 9 | 19.11.2003 | 01.08.2004 | geändert | 47/2003 |
+| § 9a | 09.05.2012 | 01.08.2013 | geändert | 20/2012 |
 | § 10 Abs. 1 | 19.11.2003 | 01.08.2004 | geändert | 47/2003 |
 | § 12 | 19.11.2003 | 01.08.2004 | geändert | 47/2003 |
 
-[^1]: 640.1
+[^1]: RB 640.1
 [^2]: Aufhebung bisherigen Rechtes, ABl. 1990, Seite 565.
 [^3]: In Kraft gesetzt auf den 1. September 1990.
