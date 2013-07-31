@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "922.101.1"
 title: "Règlement de chasse"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/59385/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59386/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11239"
 format: "pdf"
 ---
@@ -19,12 +19,10 @@ de chasse (RCh)
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-1)
-
-vu la loi sur la faune sauvage, du 7 février 1995 , et son règlement
+vu la loi sur la faune sauvage, du 7 février 19951), et son règlement
 d'exécution, du 27 novembre 19962);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
 territoire,
@@ -51,8 +49,9 @@ c) retirer le permis;
 d) exiger un nouvel examen à l'issue d'une période de retrait du permis.
 2
 
-Ses décisions peuvent faire l'objet d'un recours au Département de la gestion
-du territoire (ci-après: le département), puis au Tribunal cantonal.
+Ses décisions peuvent faire l'objet d'un recours au Département du
+développement territorial et de l'environnement (ci-après: le département), puis
+au Tribunal cantonal.
 Examen d'aptitude Art. 3 1La demande d'admission à l'examen d'aptitude à la chasse est
 à la chasse
 adressée au service, jusqu'au 30 juin de l'année qui précède l'examen, sur
@@ -68,8 +67,6 @@ préalable
 
 Art. 4 1Si la demande est prise en considération, le candidat est tenu de
 suivre, s'il entend se présenter à l'examen, la formation théorique et pratique
-organisée par la Fédération des chasseurs neuchâtelois (ci-après: la
-fédération), selon les directives du service.
 
 o
 
@@ -81,11 +78,17 @@ RSN 922.101
 3)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 22 décembre 2010 (FO 2010
 er
-N°51) avec effet au 1 janvier 2011
+N°51) avec effet au 1 janvier 2011. Dans tout le texte, la désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 
 1
 
 922.101.1
+organisée par la Fédération des chasseurs neuchâtelois (ci-après: la
+fédération), selon les directives du service.
 2
 
 La fédération peut exiger des candidats le paiement d'une contribution aux
@@ -121,9 +124,7 @@ e) contenu de
 l'examen
 aa) en général
 
-1
-
-Art. 7 L'examen porte sur la connaissance de la législation concernant
+Art. 7 1L'examen porte sur la connaissance de la législation concernant
 l'exercice de la chasse, le maniement et les particularités de l'arme de chasse,
 la connaissance de la faune, du gibier et des écosystèmes, les us et coutumes
 de la chasse.
@@ -174,14 +175,14 @@ d) écosystèmes.
 Chaque membre de la commission apprécie les connaissances des candidats
 en leur attribuant une note de 1 (insuffisant) à 5 (très bien) par branche qui lui
 a été dévolue.
-3
-
-Pour réussir la partie théorique, les candidats doivent obtenir une moyenne
-générale de 3 avec un minimum de 2 par branche.
 
 2
 
 922.101.1
+3
+
+Pour réussir la partie théorique, les candidats doivent obtenir une moyenne
+générale de 3 avec un minimum de 2 par branche.
 f) résultat
 
 Art. 10 1Une fois l'examen subi avec succès, les candidats reçoivent un
@@ -229,11 +230,10 @@ réussite de l'examen.
 Le requérant qui renonce à sa demande après l'expiration du délai de dix
 jours prévu à l'alinéa 2 du présent article paie un émolument de 100 francs à
 titre de participation aux frais administratifs provoqués par sa demande.
-b) tir d'entraînement
+b) tir
+d'entraînement
 
-1
-
-Art. 13 Le renouvellement de l'autorisation est subordonné à la participation
+Art. 13 1Le renouvellement de l'autorisation est subordonné à la participation
 du requérant à un tir d'entraînement organisé par la Fédération des chasseurs
 neuchâtelois, selon les directives du service.
 2
@@ -289,9 +289,7 @@ Il est en revanche permis d'y ramasser le gibier régulièrement tiré.
 b) dans les
 réserves
 
-1
-
-Art. 17 Pour traverser une réserve ou y pénétrer, les chasseurs doivent
+Art. 17 1Pour traverser une réserve ou y pénétrer, les chasseurs doivent
 décharger leurs armes, tenir leurs chiens en laisse et n'utiliser que des
 chemins établis.
 2
@@ -301,14 +299,12 @@ par son détenteur ou la personne à laquelle il a été confié.
 3
 
 Les dispositions particulières de l'arrêté fixant le statut des réserves naturelles
-neuchâteloises de la faune et de la flore, du 21 décembre 19765), sont en
-outre réservées.
+neuchâteloises de la faune et de la flore, du 21 décembre 19765), sont en outre
+réservées.
 c) dispositions
 particulières
 
-1
-
-Art. 18 La chasse sur la partie neuchâteloise du lac de Bienne est interdite
+Art. 18 1La chasse sur la partie neuchâteloise du lac de Bienne est interdite
 aux titulaires des permis et autorisation neuchâtelois.
 2
 
@@ -316,10 +312,8 @@ La chasse sur la partie bernoise du lac de Neuchâtel, qui est érigée en
 réserve, est également interdite.
 Chasse en hiver
 
-1
-
-Art. 19 Il est interdit de chasser dans la neige d'autres espèces de gibier
-que le chevreuil, le sanglier et les carnassiers.
+Art. 19 1Il est interdit de chasser dans la neige d'autres espèces de gibier que
+le chevreuil, le sanglier et les carnassiers.
 2
 
 Le Conseil d'Etat peut, selon les besoins, étendre l'interdiction à ces espèces,
@@ -348,6 +342,10 @@ Les chasseurs qui utilisent un véhicule à moteur sont tenus de le parquer à
 proximité immédiate d'une maison d'habitation, jusqu'à une distance de 100
 mètres au maximum, dans un endroit visible de la maison, ou sur une place de
 stationnement prévue à cet effet, selon l'arrêté annuel.
+3
+
+Le gibier abattu doit être transporté dans le coffre du véhicule.
+
 5)
 
 4
@@ -355,10 +353,6 @@ stationnement prévue à cet effet, selon l'arrêté annuel.
 RSN 461.12
 
 922.101.1
-3
-
-Le gibier abattu doit être transporté dans le coffre du véhicule.
-
 4
 
 Les armes doivent être placées, non chargées, dans le coffre du véhicule ou
@@ -394,16 +388,14 @@ de dressage et les concours, ne peuvent avoir lieu qu'avec l'autorisation du
 service moyennant un émolument fixé par le département.
 3
 
-Les chiens ne peuvent être essayés durant les périodes et dans les lieux où
-la chasse est interdite selon les articles 42 et 43 de la loi sur la faune sauvage.
+Les chiens ne peuvent être essayés durant les périodes et dans les lieux où la
+chasse est interdite selon les articles 42 et 43 de la loi sur la faune sauvage.
 Armes et
 munitions
 a) armes
 autorisées
 
-1
-
-Art. 24 Sont considérés comme armes de chasse les fusils à un ou plusieurs
+Art. 24 1Sont considérés comme armes de chasse les fusils à un ou plusieurs
 canons lisses (fusils à grenaille) ou à canons rayés (carabines de chasse) à un
 ou plusieurs coups qui, pour les spécialistes, sont clairement reconnaissables
 comme telles.
@@ -430,9 +422,7 @@ Toutes les armes utilisées pour la chasse doivent être munies d'un dispositif
 de sécurité.
 b) contrôles
 
-1
-
-Art. 25 Aucune arme ne peut être utilisée pour la chasse sans avoir été
+Art. 25 1Aucune arme ne peut être utilisée pour la chasse sans avoir été
 reconnue propre à cet usage et poinçonnée par un expert désigné par le
 département, et sans qu'une carte de contrôle ait été délivrée pour elle.
 2
@@ -458,10 +448,10 @@ Art. 26 1La munition à balle doit être adaptée au gibier à tirer. L'énergie
 minimale du projectile doit être de 1700 joules à une distance de 200 mètres.
 2
 
-La munition à balle blindée et la munition à grenaille d'un diamètre supérieur
-à 4,5 millimètres sont interdites. La détention de ces munitions sur le terrain de
-chasse, de même que leur transport dans un véhicule utilisé pour s'y rendre
-ou en revenir, sont également interdits.
+La munition à balle blindée et la munition à grenaille d'un diamètre supérieur à
+4,5 millimètres sont interdites. La détention de ces munitions sur le terrain de
+chasse, de même que leur transport dans un véhicule utilisé pour s'y rendre ou
+en revenir, sont également interdits.
 3
 
 Toute munition de chasse doit comporter les indications permettant de
@@ -475,9 +465,7 @@ b) 200 mètres pour le tir à balle.
 c) achèvement du
 gibier
 
-1
-
-Art. 28 Les chasseurs sont autorisés à utiliser une arme de poing ou un
+Art. 28 1Les chasseurs sont autorisés à utiliser une arme de poing ou un
 canon réducteur de calibre 22 au minimum pour achever une pièce de gibier à
 bout portant.
 2
@@ -536,9 +524,9 @@ marque prescrite et si son origine étrangère au canton ne peut être établie.
 
 Le transport, la vente et l'achat d'un tel animal sont interdits.
 
-Carnet de contrôle Art. 34
+Carnet de contrôle
 
-A la fin de la période de chasse, le carnet de contrôle doit être remis
+Art. 34 A la fin de la période de chasse, le carnet de contrôle doit être remis
 au service, dûment rempli et signé, dans le délai fixé par l'arrêté annuel.
 
 Arrêté annuel
@@ -564,8 +552,8 @@ notamment en matière de police administrative et de police sanitaire.
 
 CHAPITRE 3
 Disposition finale
-Art. 36 Le Département de la gestion du territoire est chargé de l'application
-du présent règlement qui entre en vigueur le 1er janvier 1997, sera publié dans
-la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 36 Le département est chargé de l'application du présent règlement qui
+entre en vigueur le 1er janvier 1997, sera publié dans la Feuille officielle et
+inséré au Recueil de la législation neuchâteloise.
 
 7
