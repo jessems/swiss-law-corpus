@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.125.10"
 title: "Arrêté approuvant la convention entre chiropraticiens et caisses-maladie"
 lang: "fr"
-version: "1987-04-01"
-source: "https://www.lexfind.ch/tolv/60113/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60114/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11377"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ mai
 Arrêté
 approuvant la convention entre chiropraticiens
 et caisses-maladie
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 22quater, alinéa 5, de la loi fédérale sur l'assurance maladie
@@ -50,7 +54,8 @@ Art. 3 Sont abrogés à cette date:
 – l'arrêté du 27 janvier 19672), approuvant la convention du 25 novembre
 1966 entre l'Association des chiropraticiens suisses, section de Neuchâtel,
 et la Fédération cantonale neuchâteloise des sociétés de secours mutuels;
-
+– l'arrêté du 20 février 19853), approuvant le tarif des consultations et des
+traitements de chiropraticiens du canton de Neuchâtel.
 RLN XII 361
 1)
 RS 832.10
@@ -60,14 +65,17 @@ RLN III 792
 1
 
 821.125.10
-– l'arrêté du 20 février 19853), approuvant le tarif des consultations et des
-traitements de chiropraticiens du canton de Neuchâtel.
-Art. 4 Le département de l'Intérieur est chargé de l'application du présent
-arrêté qui sera publié dans la Feuille officielle et inséré au Recueil de la
-législation neuchâteloise.
+Art. 44) Le Département des finances et de la santé est chargé de
+l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
+au Recueil de la législation neuchâteloise.
 
 3)
+4)
 
 2
 
 RLN X 525
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
