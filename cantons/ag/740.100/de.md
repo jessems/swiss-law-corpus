@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "740.100"
 title: "Gesetz über die Geoinformation im Kanton Aargau"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/740.100/versions/1238/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/740.100/versions/1758/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1557"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Geoinformation im Kanton Aargau
 
 (Kantonales Geoinformationsgesetz, KGeoIG)
 
-Vom 24.05.2011 (Stand 01.01.2012)
+Vom 24.05.2011 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -184,7 +184,7 @@ beschliesst:
 
 ###### § 18 Programmvereinbarung
 
-<sup>1</sup> Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen mit dem Bund betreffend den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen.
+<sup>1</sup> Der Regierungsrat ist im Rahmen der beschlossenen Budgetmittel und Verpflichtungskredite sowie der beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen mit dem Bund betreffend den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen. \*
 
 # 4. Amtliche Vermessung
 
@@ -246,7 +246,7 @@ beschliesst:
 
 ###### § 24 Programmvereinbarung
 
-<sup>1</sup> Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen mit dem Bund betreffend die amtliche Vermessung.
+<sup>1</sup> Der Regierungsrat ist im Rahmen der beschlossenen Budgetmittel und Verpflichtungskredite sowie der beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen mit dem Bund betreffend die amtliche Vermessung. \*
 
 # 5. Geografische Namen
 
@@ -336,12 +336,16 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 24.05.2011 | 01.01.2012 | Erlass | Erstfassung | 2011/6-08 |
+| 05.06.2012 | 01.08.2013 | § 18 Abs. 1 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 24 Abs. 1 | geändert | 2013/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.05.2011 | 01.01.2012 | Erstfassung | 2011/6-08 |
+| § 18 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 24 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
 
 [^1]: SR 510.62
 [^2]: SAR 150.700
