@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.21"
 title: "Décret concernant une deuxième action d'aide à la construction de logements à loyer modeste"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/60493/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226250/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11448"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant une deuxième action d'aide
 à la construction de logements à loyer modeste
 
 Etat au
-31 mai 2005
+1er août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -42,7 +42,7 @@ obtenu pour son emprunt.
 2
 
 La dépense de 25.000 francs incombant annuellement à l'Etat sera portée au
-chapitre des dépenses du Département de la gestion du territoire.
+chapitre des dépenses du Département des finances et de la santé.
 Art. 3 En plus de l'engagement qu'elles ont à prendre vis-à-vis de l'Etat selon
 les dispositions de l'article 2 ci-devant, les communes intéressées doivent
 mettre à disposition des constructeurs de logements à loyer modeste des
@@ -56,17 +56,18 @@ est fixé par l'Etat (½% inférieur à celui de l'emprunt conclu par l'Etat).
 
 Elles remboursent le capital au moyen d'un amortissement dont le taux initial
 est de 1% l'an et qui forme avec l'intérêt une annuité invariable.
-Art. 5 1Les prêts des communes aux constructeurs ne peuvent dépasser le
-90% des capitaux nécessaires à chaque construction, les fonds propres
-devant représenter le 10% au minimum.
 
 RLN II 630
-1)
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+1) La désignation du département a été adaptée en application de l'article 2 de la L portant
+modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
+25 juin 2013 (FO 2013 N° 27), avec effet au 1er août 2013.
 
 1
 
 841.21
+Art. 5 1Les prêts des communes aux constructeurs ne peuvent dépasser le
+90% des capitaux nécessaires à chaque construction, les fonds propres
+devant représenter le 10% au minimum.
 2
 
 Les prêts des communes sont obligatoirement garantis par des hypothèques
