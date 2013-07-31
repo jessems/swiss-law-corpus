@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.105"
 title: "Règlement concernant les transports de patients et le service mobile d'urgence et de réanimation"
 lang: "fr"
-version: "2006-06-01"
-source: "https://www.lexfind.ch/tolv/58602/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58603/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11080"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ et le service mobile d'urgence et de réanimation
 
 Etat au
 er
-1 juin 2006
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi de santé du 6 février 19951), notamment ses articles 117 et 118;
@@ -67,24 +67,29 @@ catastrophe neuchâteloise (ORCAN) ou du SSC.
 Département
 compétent
 
-Art. 53) 1Le Département de la santé et des affaires sociales (ci-après: le
+Art. 53) 1Le Département des finances et de la santé (ci-après: le
 département) est chargé de la surveillance des services soumis au présent
 règlement.
-2
+o
 
-Il est compétent pour délivrer ou retirer les autorisations d'exploiter.
-
-FO 1998 No 80
+FO 1998 N 80
 1)
 RSN 800.1
 2)
 RSN 802.10
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 802.105
+2
+
+Il est compétent pour délivrer ou retirer les autorisations d'exploiter.
+
 Tarifs
 
 Art. 6 1Les prestations des services d'ambulances et des SMUR font l'objet
@@ -137,10 +142,9 @@ dans le cadre d'un contrat de délégation.
 2
 
 Le contrat de délégation et ses éventuelles modifications doivent être soumis
-à l'approbation du Département de la santé et des affaires sociales qui
-délivrera l'autorisation d'exploiter. Cette autorisation d'exploiter devient
-caduque lorsque le contrat de délégation est dénoncé par l'une ou l'autre des
-parties.
+à l'approbation du département qui délivrera l'autorisation d'exploiter. Cette
+autorisation d'exploiter devient caduque lorsque le contrat de délégation est
+dénoncé par l'une ou l'autre des parties.
 3
 
 Les services publics d'ambulances déterminent en outre les collaborations
@@ -158,11 +162,17 @@ urgents à l'intérieur de leur secteur.
 
 2
 
-Abrogé par A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1er juin 2006
-Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1er juin 2006
-Introduit par A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1er juin 2006
-Abrogé par A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1er juin 2006
-Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1er juin 2006
+er
+
+Abrogé par A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 juin 2006
+er
+Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 juin 2006
+er
+Introduit par A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 juin 2006
+er
+Abrogé par A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 juin 2006
+er
+Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 juin 2006
 
 802.105
 Organisation
@@ -203,17 +213,17 @@ Personnel
 
 Art. 169) 1Chaque ambulance en service compte un équipage composé au
 minimum de deux personnes au bénéfice d'une formation sanitaire reconnue
-par le Département de la santé et des affaires sociales.
+par le département.
 2
 
-Le Département de la santé et des affaires sociales fixe, sur préavis de la
-Fédération neuchâteloise des Services d'Urgence Santé (FNSUS), les
-exigences minimales de formation et les protocoles médicaux délégués.
+Le département fixe, sur préavis de la Fédération neuchâteloise des Services
+d'Urgence Santé (FNSUS), les exigences minimales de formation et les
+protocoles médicaux délégués.
 3
 
 Le personnel des services d'ambulances est soumis à l'obligation de
-formation continue selon les critères fixés par le Département de la santé et
-des affaires sociales, sur préavis de la FNSUS.
+formation continue selon les critères fixés par le département, sur préavis de la
+FNSUS.
 Délégation d'actes
 médicaux
 
@@ -236,13 +246,16 @@ Trois SMUR sont organisés pour couvrir les besoins du canton.
 2
 
 Chaque SMUR est exploité par un hôpital public, selon les directives du
-Département de la santé et des affaires sociales et la répartition suivante:
+département et la répartition suivante:
 
 9)
 10)
 
-Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1er juin 2006
-Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1er juin 2006
+er
+
+Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 juin 2006
+er
+Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 juin 2006
 
 3
 
@@ -309,4 +322,6 @@ neuchâteloise.
 
 4
 
-Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1er juin 2006
+er
+
+Teneur selon A du 14 juin 2006 (FO 2006 N° 45) avec effet rétroactif au 1 juin 2006
