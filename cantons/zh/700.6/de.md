@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.6"
 title: "Bauverfahrensverordnung"
 lang: "de"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/129019/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/129022/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22982"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ beträgt; solche Anlagen sind jedoch bewilligungspflichtig in Kernzonen sowie im
 oder eines Ortsbild- oder Denkmalschutzinventars,
 a.
 
-1. 10. 12 - 78
+1. 10. 13 - 82
 
 1
 
@@ -136,7 +136,7 @@ f.
 Nachweis der Energiebedarfsdeckung (§ 10 a EnG8),
 g. Lärmgutachten,
 h. Emissionserklärung sowie Pläne und Angaben über Abluftanlagen,
-1. 10. 12 - 78
+1. 10. 13 - 82
 
 3
 
@@ -228,7 +228,7 @@ fügung zusammen.23
 überwiesen, welche sie zusammen mit ihrem eigenen Beschluss eröffnet. Ist keine Bewilligung der örtlichen Baubehörde nötig, erfolgt die
 Eröffnung durch die kantonale Leitstelle.23
 
-1. 10. 12 - 78
+1. 10. 13 - 82
 
 5
 
@@ -330,7 +330,7 @@ gang des Gesuches, sobald die Unterlagen vollständig sind.
 2 Mit der Eingangsbestätigung wird den Gesuchstellenden und den
 weiteren Stellen das Datum bekannt gegeben, an welchem die Behandlungsfrist von 30 Tagen endet.
 
-1. 10. 12 - 78
+1. 10. 13 - 82
 
 7
 
@@ -393,7 +393,7 @@ halten.
 2 Das örtliche Bauamt zieht die weiteren Stellen, die Bewilligungen
 zu erteilen hatten, auf ihr Verlangen zu den sie betreffenden Kontrollen bei.
 
-1. 10. 12 - 78
+1. 10. 13 - 82
 
 9
 
@@ -473,9 +473,11 @@ In Kraft seit 1. Dezember 2011.
 Kraft seit 1. Dezember 2011.
 34 Fassung gemäss RRB vom 27. Juni 2012 (OS 67, 389; ABl 2012-07-13). In
 Kraft seit 1. November 2012.
+35 Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 238; ABl 2013-06-07). In Kraft
+seit 1. August 2013.
 20
 
-1. 10. 12 - 78
+1. 10. 13 - 82
 
 11
 
@@ -533,7 +535,7 @@ Feuerpolizei oder das kantonale Amt für Militär und Zivilschutz
 unterliegen, unterbreitet das örtliche Bauamt diesen Stellen ausserhalb des in dieser Verordnung geregelten Verfahrens. Es koordiniert die feuerpolizeilichen und die zivilschutzrechtlichen Auflagen mit den übrigen erforderlichen Bewilligungen und macht sie
 zum Bestandteil der kommunalen Bewilligung.
 
-1. 10. 12 - 78
+1. 10. 13 - 82
 
 13
 
@@ -738,7 +740,7 @@ Belastungen gemäss Art. 15 Abs. 3 der
 Freisetzungsverordnung14, insbesondere
 Pflanzenbestände von asiatischen Knötericharten oder Essigbaum
 
-1. 10. 12 - 78
+1. 10. 13 - 82
 
 Beantragende
 Stelle
@@ -870,9 +872,10 @@ Versickerungen in einem Grundwasserschutzareal sowie in belasteten Standorten
 und Altlastenverdachtsflächen
 2.331 Bauten und Anlagen mit stetiger Zuleitung von nicht
 verschmutztem Abwasser (Fremdwasser) in eine ARA
-2.431 Bauten und Anlagen in Industrie- und Gewerbebetrieben mit sehr umweltrelevanten Prozessen
-(mit Industrieabwasser, Umschlagplätzen für wassergefährdende Flüssigkeiten, Löschwasser-Rückhaltevorrichtungen), soweit keine Aufgabendelegation
-nach § 3 der Verordnung über den Gewässerschutz
+2.435 Bauten und Anlagen in Industrie- und Gewerbebetrieben mit sehr umweltrelevanten Prozessen
+(mit Industrieabwasser, Industrieabfall, Güterumschlagplätzen, Löschwasserrückhaltung),
+soweit keine Aufgabendelegation nach §§ 3 a
+und 3 b der Verordnung über den Gewässerschutz
 vom 22. Januar 19757 besteht
 2.531 Lagerung und Umschlag von wassergefährdenden
 Flüssigkeiten
@@ -1029,7 +1032,7 @@ bezüglich ihrer Übereinstimmung mit den Vorschriften über die Luftreinhaltung
 4.331 Landwirtschaftliche Tierhaltung (ausserhalb der
 Städte Zürich und Winterthur)
 
-1. 10. 12 - 78
+1. 10. 13 - 82
 
 AWEL
 (Fachstelle)
@@ -1085,11 +1088,6 @@ AWEL
 (Fachstelle)
 AWEL
 (Fachstelle)
-AWEL
-(Fachstelle)
-AWEL
-(Fachstelle)
-AFV (Stab)
 
 AWEL
 
@@ -1119,7 +1117,9 @@ Zürich und Winterthur
 5.4.1 Kompostieranlagen mit einer Behandlungskapazität von mehr als 100 t pro Jahr
 5.4.2 andere Abfallanlagen mit einer Behandlungskapazität von mehr als 1000 t pro Jahr
 5.5 Entgegennahme von Sonderabfällen
-5.631 Erdwärmenutzung
+5.635 Erdwärmenutzung
+5.6.1 Erdsonden
+5.6.2 Wärmekörbe, Erdregister, Energiepfähle
 5.731 Sondierbohrungen und Pumpversuche
 5.829 Seilbahnen wie Stand- und Luftseilbahnen, Schräglifte und Skilifte, die im Zusammenhang mit einem
 anderen Gesuch stehen und dem kantonalen
@@ -1146,11 +1146,39 @@ AWEL
 
 *
 
+AWEL
+(Fachstelle)
+AWEL
+(Fachstelle)
+AWEL
+(Fachstelle)
+AFV (Stab)
+
+AWEL/
+Baudirektion
 AWEL/
 Baudirektion
 AWEL
 
 *
+
+AWEL
+(Fachstelle)
+
+AWEL
+
+AWEL
+(Fachstelle)
+
+AWEL
+
+AWEL
+(Fachstelle)
+AWEL
+(Fachstelle)
+
+AWEL
+
 *
 
 x
@@ -1161,20 +1189,4 @@ x
 
 AFV
 
-AWEL
-(Fachstelle)
-
-AWEL
-
-AWEL
-(Fachstelle)
-
-AWEL
-
-AWEL
-(Fachstelle)
-AWEL
-(Fachstelle)
-
-AWEL
 AWEL
