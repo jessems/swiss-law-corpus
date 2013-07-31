@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "631.03"
 title: "Règlement concernant la perception de l'impôt cantonal direct, de l'impôt communal direct et de leurs contributions annexes"
 lang: "fr"
-version: "2007-01-01"
-source: "https://www.lexfind.ch/tolv/57819/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57821/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10943"
 format: "pdf"
 ---
@@ -21,7 +21,7 @@ et de leurs contributions annexes
 
 Etat au
 er
-1 janvier 2007
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les contributions directes (LCdir), du 21 mars 20001);
@@ -66,11 +66,14 @@ Art. 42) 1Le terme général d'échéance de l'impôt sur le revenu et la fortun
 des personnes physiques ainsi que de l'impôt sur le bénéfice et le capital des
 personnes morales est fixé au 31 mars de l'année civile qui suit la période
 fiscale.
-FO 2000 No 85
+o
+
+FO 2000 N 85
 1)
 RSN 631.0
 2)
-Teneur selon A du 17 avril 2002 (FO 2002 N° 30), avec effet au 1er janvier 2003
+er
+Teneur selon A du 17 avril 2002 (FO 2002 N° 30), avec effet au 1 janvier 2003
 
 1
 
@@ -295,10 +298,10 @@ e) indemnités
 
 Art. 255) 1La commune dont la perception des impôts directs est effectuée par
 l'Etat au moyen du bordereau unique verse chaque année à l'Etat une
-indemnité de 18 fr. 80 par contribuable (personne physique) et de 18 francs
-par contribuable (personne morale), dont le nombre est déterminé par la
-statistique figurant dans le rapport annuel du Département de la justice, de la
-sécurité et des finances.
+indemnité de 18 francs 80 par contribuable (personne physique) et de 18
+francs par contribuable (personne morale), dont le nombre est déterminé par la
+statistique figurant dans le rapport annuel du Département des finances et de
+la santé (ci-après: le département).
 2
 
 Ce montant sera revu périodiquement en fonction de l'évolution des frais de
@@ -312,18 +315,28 @@ dans le système de perception.
 
 Teneur selon A du 12 septembre 2001 (FO 2001 N° 69)
 Teneur selon A du 26 novembre 2003 (FO 2003 N° 92) et A du 20 février 2006 (FO 2006 N°
-15) avec effet rétroactif au 1er janvier 2006
+er
+15) avec effet rétroactif au 1 janvier 2006. Dans tout le texte, la désignation du département
+a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 
 631.03
+1
+
 Perception du
 bordereau unique
 par la commune
 a) exécution
-b) communications
 
 Art. 26
 
-1
+b) communications
+
+Art. 27 1L'Etat communique à la commune concernée les montants reçus sur
+le compte commun au fur et à mesure de l'encaissement, ainsi que le montant
+des remboursements.
 
 L'Etat procède à l'émission et à l'expédition du bordereau unique.
 
@@ -331,9 +344,6 @@ L'Etat procède à l'émission et à l'expédition du bordereau unique.
 
 La commune concernée se charge de la perception du bordereau unique.
 
-Art. 27 1L'Etat communique à la commune concernée les montants reçus sur
-le compte commun au fur et à mesure de l'encaissement, ainsi que le montant
-des remboursements.
 2
 
 Les sommes encaissées directement par la commune concernée sont
@@ -426,7 +436,7 @@ g) toute convention contraire passée entre l'Etat et certaines communes.
 Entrée en vigueur
 et exécution
 
-Art. 3414)
+Art. 34
 
 1
 
@@ -434,11 +444,11 @@ Le présent règlement entrera en vigueur le 1er janvier 2001.
 
 2
 
-Le Département de la justice, de la sécurité et des finances est chargé de
-veiller à l'exécution du présent règlement, qui sera publié dans la Feuille
-officielle et inséré au Recueil de la législation neuchâteloise.
+Le département est chargé de veiller à l'exécution du présent règlement, qui
+sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
-Disposition transitoire à la modification du 20 février 200615)
+Disposition transitoire à la modification du 20 février 200614)
 Cette modification (art. 25) est applicable à toutes les indemnités facturées aux
 communes après l'entrée en vigueur de l'arrêté.
 
@@ -468,9 +478,8 @@ FO 1998 N° 6
 FO 1998 N° 28
 FO 1999 N° 9
 14)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-15)
-Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1er janvier 2006
+er
+Teneur selon A du 20 février 2006 (FO 2006 N° 15) avec effet rétroactif au 1 janvier 2006
 10)
 
 6
