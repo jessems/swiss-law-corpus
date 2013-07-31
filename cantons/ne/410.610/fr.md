@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.610"
 title: "Arrêté concernant les écolages dans les écoles publiques du canton"
 lang: "fr"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/57407/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57408/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10865"
 format: "pdf"
 ---
@@ -18,8 +18,9 @@ Arrêté
 concernant les écolages
 dans les écoles publiques du canton
 
-Etat en
-août 2006
+Etat au
+er
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -49,7 +50,9 @@ emploi des écoles publiques suivantes:
 
 Sont réservées les dispositions d'écolage des autres écoles.
 
-FO 1998 No 66
+o
+
+FO 1998 N 66
 1)
 RSN 410.10
 2)
@@ -61,7 +64,8 @@ Teneur selon A du 8 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au dé
 l’année scolaire 2006/2007
 5)
 Teneur selon A du 10 septembre 2003 (FO 2003 N° 70) avec effet au début de l'année
-scolaire 2003-2004, A du 25 mai 2005 avec effet rétroactif au 1er janvier 2005 et A du 8
+er
+scolaire 2003-2004, A du 25 mai 2005 avec effet rétroactif au 1 janvier 2005 et A du 8
 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au début de l’année scolaire 2006/2007
 
 1
@@ -119,8 +123,11 @@ suisse des prix à la consommation établi par le Département fédéral de
 l’économie aura varié de 10 points par rapport à l’indice de fin août 2006.
 
 6)
+
 7)
+
 8)
+
 9)
 
 2
@@ -149,11 +156,10 @@ sont domiciliés hors du canton. Le montant de l'écolage est, en principe, fix�
 selon les normes de l'article 3.
 2
 
-Le Département de l'éducation, de la culture et des sports statue sur les cas
-spéciaux.
-Art. 512) 1Le Département de l’éducation, de la culture et des sports est
-chargé de l'application du présent arrêté qui abroge celui du 25 octobre
-199513).
+Le Département de l'éducation et de la famille (ci-après: le département)
+statue sur les cas spéciaux.
+Art. 512) 1Le département est chargé de l'application du présent arrêté qui
+abroge celui du 25 octobre 199513).
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -173,13 +179,18 @@ rentrée scolaire 2007-2008, pour les formations débutant à la rentrée 2007.
 Introduit par A du 8 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au début de l’année
 scolaire 2006/2007
 11)
-Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1er janvier 2005, A
-du 24 mai 2006 (FO 2006 N° 39) et A du 8 novembre 2006 (FO 2006 N° 86) avec effet
-rétroactif au début de l’année scolaire 2006/2007
+er
+Teneur selon A du 25 mai 2005 (FO 2005 N° 40) avec effet rétroactif au 1 janvier 2005 et A
+du 8 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au début de l’année scolaire
+2006/2007. Dans tout le texte, la désignation du département a été adaptée en application
+de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la
+er
+chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 12)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 8 novembre 2006 (FO 2006 N° 86)
-avec effet rétroactif au début de l’année scolaire 2006/2007
+Teneur selon A du 8 novembre 2006 (FO 2006 N° 86) avec effet rétroactif au début de
+l’année scolaire 2006/2007
 13)
-FO 1995 No 83
+o
+FO 1995 N 83
 
 3
