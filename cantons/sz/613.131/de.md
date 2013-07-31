@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "613.131"
 title: "Weisungen über das sonderpädagogische Angebot"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/85415/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/85417/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17368"
 format: "pdf"
 ---
@@ -18,8 +18,8 @@ Weisungen über das sonderpädagogische Angebot
 
 Der Erziehungsrat des Kantons Schwyz,
 gestützt auf §§ 28 und 29 der Verordnung über die Volksschule vom 19. Oktober
-20052 und die Vollzugsverordnung zur Verordnung über die Volksschule vom
-14. Juni 2006,3
+2005 2 und die Vollzugsverordnung zur Verordnung über die Volksschule vom
+14. Juni 2006, 3
 
 beschliesst:
 
@@ -29,7 +29,6 @@ I. Allgemeines
 
 Grundsatz
 
-1
 Die Schulträger entwickeln im Rahmen der kantonalen Vorgaben ein Konzept
 zur Förderung von Schülerinnen und Schülern mit besonderen pädagogischen
 Bedürfnissen. Dieses beschreibt das Angebot und die Zuständigkeiten auf der
@@ -42,6 +41,7 @@ Die Lernziele werden den individuellen Bedürfnissen der Schülerinnen und
 Schüler angepasst und in einer Förderplanung geregelt. Die Weisungen über die
 Unterrichtsorganisation an der Volksschule sowie das Promotionsreglement
 gelten wegleitend.
+1
 
 §25
 
@@ -63,7 +63,7 @@ Das Therapieangebot (Abs. 2 Bst. b) ist freiwillig. Die Schulträger können
 das Therapieangebot durch Vereinbarung mit anderen Schulträgern bereitstellen.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 1
 
@@ -79,7 +79,7 @@ Die Förderung erfolgt in Zusammenarbeit zwischen der Klassenlehrperson und
 der Fachperson für integrative Förderung.
 1
 
-§4
+§46
 
 Formen und Massnahmen
 
@@ -95,10 +95,10 @@ des Lehrplans trotz individueller Förderung über längere Zeit nicht erreicht
 werden können.
 3
 Die Fördermassnahmen werden in Zusammenarbeit zwischen der Klassenlehrperson und der Fachperson für integrative Förderung geplant und durchgeführt.
-Der Klassenlehrperson kann für den regelmässigen Austausch ein Besprechungspensum im Umfang von maximal 0.5 Wochenlektionen aus dem Schulbetriebspool zur Verfügung gestellt werden.
+Die Klassenlehrperson erhält für den regelmässigen Austausch ein Besprechungspensum im Umfang von 0.5 Wochenlektionen aus dem Schulbetriebspool.
 1
 
-§56
+§57
 
 Förderbedürfnis
 
@@ -114,7 +114,7 @@ Die Zuweisung zur integrativen Förderung erfolgt durch die Schulleitung gemäss
 im gleichen Verfahren über die Entlassung. Die Fachperson für integrative Förderung sowie die Abteilung Schulpsychologie können beigezogen werden.
 1
 
-§6
+§68
 1
 
 −
@@ -123,7 +123,7 @@ im gleichen Verfahren über die Entlassung. Die Fachperson für integrative För
 
 Aufgaben der Beteiligten
 
-Der Klassenlehrperson obliegen folgende Aufgaben:
+Der Fachperson für integrative Förderung obliegen folgende Aufgaben:
 Zusammenarbeit mit der Fachperson;
 Verantwortung für die Förderplanung;
 
@@ -138,7 +138,7 @@ Beantragung von angepassten Lernzielen mit Notenbefreiung in Zusammenarbeit mit 
 Schulleitung;
 − Orientierung der Erziehungsberechtigten über die längerfristigen Konsequenzen einer Notenbefreiung.
 2
-Der Fachperson für integrierte Förderung obliegen folgende Aufgaben:
+Der Fachperson für integrative Förderung obliegen folgende Aufgaben:
 − Zusammenarbeit mit der Klassenlehrperson;
 − Ganzheitliche Erfassung, Unterstützung und Förderung der einzelnen Schülerinnen und Schüler;
 − Begleitung und Unterstützung der beteiligten Lehrpersonen, der Erziehungsberechtigten und weiterer Bezugspersonen;
@@ -162,7 +162,7 @@ Den Erziehungsberechtigten entstehen für die Therapie ihres Kindes keine
 Kosten.
 1
 
-§87
+§89
 
 Abklärung
 
@@ -177,7 +177,7 @@ ihre Abklärungsbefunde.
 Die Zuweisung zur Therapie erfolgt durch die Schulleitung gemäss Vollzugsverordnung zur Verordnung über die Volksschule. Sie entscheidet im gleichen Verfahren über die Entlassung.
 1
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 3
 
@@ -192,11 +192,10 @@ des Kindes beteiligten Personen;
 − Erstellung eines Jahresberichts an die Schulleitung und die Schulaufsicht.
 
 IV. Besondere Klassen
-§ 10 8
+§ 10 10
 
 Grundsätze
 
-1
 Schülerinnen und Schüler mit besonderen pädagogischen Bedürfnissen, die
 dem Unterricht in der Regelklasse nicht zu folgen vermögen oder diesen übermässig belasten, können in besonderen Klassen mit kleiner Schülerzahl gefördert werden.
 2
@@ -210,6 +209,7 @@ Schulpsychologie und die Schulaufsicht können beigezogen werden.
 4
 Die individuell angepassten Lernziele werden durch die Klassenlehrperson in
 Form einer Förderplanung festgelegt.
+1
 
 § 11
 
@@ -239,62 +239,86 @@ individuellen Auffassungs- und Leistungsvermögen angepasst.
 b) Kleinklasse zur Förderung von Schülerinnen und Schülern mit
 Verhaltensauffälligkeiten
 
-Die Kleinklasse zur Förderung von Schülerinnen und Schülern mit Verhaltensauffälligkeiten nimmt dem Alter entsprechend begabte Lernende mit Verhaltensschwierigkeiten auf, die den Unterricht in der Regelklasse durch ihr Verhalten unzumutbar belasten. Der Unterricht orientiert sich am Lehrplan der Regelklasse. Der Besuch ist in der Regel vorübergehend, Ziel ist die Reintegration in
-die Regelklasse.
-§ 14
+Die Kleinklasse zur Förderung von Schülerinnen und Schülern mit Verhaltensauffälligkeiten nimmt dem Alter entsprechend begabte Lernende mit Verhaltensschwierigkeiten auf, die den Unterricht in der Regelklasse durch ihr Verhalten
+unzumutbar belasten. Der Unterricht orientiert sich am Lehrplan der Regelklasse. Der Besuch ist in der Regel vorübergehend, Ziel ist die Reintegration in die
+Regelklasse.
+
+§ 14 11
 
 c) Kleinklasse zur Förderung und Integration von fremdsprachigen
 Schülerinnen und Schüler
 
 Die Kleinklasse zur Förderung und Integration fremdsprachiger Schülerinnen
-und Schüler nimmt Lernende der Primarschule auf, die aus einem fremdsprachigen Gebiet kommen und über keine oder ungenügende Deutschkenntnisse
-verfügen. Der Unterricht orientiert sich am Lehrplan der Regelklasse. Die
-sprachliche und kulturelle Integration steht im Vordergrund. Es wird ein möglichst schneller Übertritt in die Regelklasse angestrebt.
-§ 15 9
+und Schüler nimmt Lernende auf, die aus einem fremdsprachigen Gebiet kommen und über keine oder ungenügende Deutschkenntnisse verfügen. Der Unterricht orientiert sich am Lehrplan der Regelklasse. Die sprachliche und kulturelle
+Integration steht im Vordergrund. Es wird ein möglichst schneller Übertritt in die
+Regelklasse angestrebt.
+
+§ 15 12
 
 d) Unterrichtszeit
 
 Für die Kleinklassen der Primarstufe ist die Lektionentafel der entsprechenden
 Primarklassen wegleitend. Verbindlich gültig ist die Anzahl Lektionen je Klasse
 und Woche.
-2
-Für die Werkschule bzw. Stammklasse C auf der Sekundarstufe I gilt die folgende Lektionentafel:
+
 1
 
-Klassen des 7.-9. Schuljahres
+Für die Werkschule bzw. Stammklasse C auf der Sekundarstufe I gilt die folgende Lektionentafel:
+
+2
+
+1.-3. Klasse der Sekundarstufe I
 Sprachen
 Deutsch, Französisch, Englisch
-Mathematik
-Mathematik
-Mensch und
-Lebenskunde, KlassenlehrerUmwelt
-stunde, Naturlehre, Geografie/Geschichte, Tastaturschreiben/Informatik
-Musik, GestalMusik, Bildnerisches und
-ten und Sport
-Technisches Gestalten, Hauswirtschaft, Turnen und Sport
-Total Lektionen
 
 Minimum
 6
-6
-7
 
 Maximum
 9
+
+Mathematik
+
+Mathematik
+
+6
+
 9
+
+Mensch und
+Umwelt
+
+Lebenskunde, Klassenlehrerstunde,
+Naturlehre, Geografie/Geschichte,
+Tastaturschreiben/Informatik
+
+7
+
 11
+
+Musik, Gestalten
+und Sport
+
+Musik, Bildnerisches und Technisches Gestalten, Hauswirtschaft,
+Turnen und Sport
 
 8
 
 12
-32 – 34
+
+Total Lektionen
+
+32-34
+
+Englisch und/oder Französisch werden nach den Voraussetzungen der Schülerinnen und Schüler individuell angepasst unterrichtet.
 
 3
-Englisch und/oder Französisch werden nach den Voraussetzungen der Schülerinnen und Schüler individuell angepasst unterrichtet.
+
 4
+
 Die Schulaufsicht regelt weiter gehende Details mittels Praxisweiser.
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 5
 
@@ -310,7 +334,6 @@ Schülerinnen und Schüler in die Regelklasse.
 
 b) Deutsch als Zweitsprache
 
-1
 Zur Förderung und Integration fremdsprachiger Schülerinnen und Schüler kann
 Deutsch als Zweitsprache in Form von Lerngruppen angeboten werden. Je nach
 Grad der vorhandenen Deutschkenntnisse kann Deutsch als Zweitsprache in
@@ -326,6 +349,7 @@ Der Stützkurs dauert inklusive allfällig vorangehendem Intensivkurs so lange,
 bis die sprachliche Integration eine erfolgreiche Mitarbeit in der Regelklasse
 ermöglicht. In der Regel dauert er höchstens zwei Schuljahre. Die Schulleitung
 kann in begründeten Einzelfällen eine Verlängerung bewilligen. Pro Woche werden bis vier Lektionen angeboten. Der zusätzliche Deutschunterricht kann während oder nach dem Unterricht in der Regelklasse erfolgen.
+1
 
 V. Übergangs- und Schlussbestimmungen
 § 18
@@ -339,8 +363,8 @@ drei Jahren nach Inkrafttreten der Volksschulverordnung.
 
 Inkrafttreten
 
-Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft.10
-Mit ihrem Inkrafttreten werden die Weisungen über die Führung von Hilfsschulen vom 26. Januar 197811 und die Rahmenbedingungen für die Heilpädagogische Schülerhilfe (Erziehungsratsbeschluss Nr. 25 vom 18. April 2002) aufgehoben.
+Diese Weisungen treten auf das Schuljahr 2006/2007 in Kraft. 13
+Mit ihrem Inkrafttreten werden die Weisungen über die Führung von Hilfsschulen vom 26. Januar 1978 14 und die Rahmenbedingungen für die Heilpädagogische Schülerhilfe (Erziehungsratsbeschluss Nr. 25 vom 18. April 2002) aufgehoben.
 3
 Die Weisungen werden im Amtsblatt veröffentlicht und nach Inkrafttreten in
 die Gesetzsammlung aufgenommen.
@@ -348,10 +372,11 @@ die Gesetzsammlung aufgenommen.
 2
 
 1
-GS 21-84 mit Änderungen vom 2. Juli 2008 (GS 22-23a) und vom 25. Februar 2010 (GS 2298).
+
+GS 21-84 mit Änderungen vom 2. Juli 2008 (GS 22-23a), vom 25. Februar 2010 (GS 22-98)
+und vom 4. Juli 2012 (GS 23-51).
 2
 SRSZ 611.210.
-
 6
 
 613.131
@@ -362,20 +387,27 @@ Abs. 2 in der Fassung vom 2. Juli 2008.
 5
 Abs. 3 und 4 (neu) in der Fassung vom 25. Februar 2010.
 6
-Abs. 2 und 3 in der Fassung vom 2. Juli 2008.
+Abs. 3 in der Fassung vom 4. Juli 2012.
 7
-Abs. 1 in der Fassung vom 2. Juli 2008.
+Abs. 2 und 3 in der Fassung vom 2. Juli 2008.
 8
-Abs. 3 in der Fassung vom 2. Juli 2008.
+Abs. 2 (erster Satz) in der Fassung vom 4. Juli 2012.
 9
-Abs. 4 in der Fassung vom 2. Juli 2008.
+Abs. 1 in der Fassung vom 2. Juli 2008.
 10
-1. August 2006 (Abl 2006 1227); Änderungen vom 2. Juli 2008 am 1. Juli 2008 (Abl 2008
-1512) und vom 25. Februar 2010 am 1. April 2010 (Abl 2010 754).
+Abs. 3 in der Fassung vom 2. Juli 2008.
 11
+Fassung vom 4. Juli 2012.
+12
+Abs. 2 in der Fassung vom 4. Juli 2012; Abs. 4 in der Fassung vom 2. Juli 2008.
+13
+1. August 2006 (Abl 2006 1227); Änderungen vom 2. Juli 2008 sind am 1. Juli 2008 (Abl
+2008 1512), vom 25. Februar 2010 am 1. April 2010 (Abl 2010 754) und vom 4. Juli 2012 am
+1. August 2013 (Abl 2012 1908) in Kraft getreten.
+14
 GS 17-17.
 4
 
-SRSZ 1.2.2011
+SRSZ 1.2.2014
 
 7
