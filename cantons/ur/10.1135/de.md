@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "10.1135"
 title: "REGLEMENT über die Beurteilung und die Promotion an der Volksschule"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/88138/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/88140/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17855"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 REGLEMENT
 über die Beurteilung und die Promotion an der Volksschule
 (Beurteilungsreglement)
-(vom 7. Dezember 2011 1 ; Stand am 1. August 2012)
+(vom 7. Dezember 2011 1 ; Stand am 1. August 2013)
 
 Der Erziehungsrat des Kantons Uri,
 gestützt auf Artikel 27 der Schulverordnung 2 ,
@@ -494,7 +494,7 @@ Promotion in der Stammklasse A
 
 a) wer am Ende des zweiten Semesters eines Schuljahres in der Stammklasse A als Durchschnitt der Zeugnisnoten in den Fächern Deutsch,
 Geografie/Geschichte/Politik und Naturlehre mindestens 4.0 erreicht und
-b) in mindestens zwei Niveaufächern dem Niveau A zugeteilt ist.
+b) in mindestens einem Niveaufach dem Niveau A zugeteilt ist. 4
 2 Wer in der Stammklasse A die Promotion gemäss Absatz 1 nicht erfüllt,
 repetiert entweder das Schuljahr oder wechselt von der Stammklasse A in
 die Stammklasse B.
@@ -520,13 +520,25 @@ Wechsel von der Stammklasse B in die Stammklasse A
 
 a) in der Stammklasse B in den Promotionsfächern Deutsch, Geografie/
 Geschichte/Politik und Naturlehre eine Durchschnittsnote über 5.0 erreicht und
-b) in zwei Niveaufächern dem Niveau A zugeteilt ist.
-2 Schülerinnen und Schüler, die vom Unterricht in einer Fremdsprache befreit sind, können nicht in die Stammklasse A wechseln.
-3 Es sind Wechsel mit oder ohne Jahresverlust möglich.
-4 Wechsel erfolgen in der Regel auf Ende eines Schuljahres.
+b) in einem Niveaufach dem Niveau A zugeteilt ist. 5
+___________
+4
+
+Fassung gemäss ERB vom 16. Januar 2013, in Kraft gesetzt auf den 1. August 2013
+(AB vom 25. Januar 2013).
+5
+Fassung gemäss ERB vom 16. Januar 2013, in Kraft gesetzt auf den 1. August 2013
+(AB vom 25. Januar 2013).
+
 10
 
 10.1135
+2 Schülerinnen und Schüler, die vom Unterricht in einer Fremdsprache be-
+
+freit sind, können nicht in die Stammklasse A wechseln.
+3 Es sind Wechsel mit oder ohne Jahresverlust möglich.
+4 Wechsel erfolgen in der Regel auf Ende eines Schuljahres.
+
 Artikel 34
 
 Eintrag im Zeugnis
@@ -575,11 +587,10 @@ Gefährdete Promotion
 tens zu Beginn des zweiten Semesters eines Schuljahres schriftlich zu benachrichtigen.
 2 Zieht ein Niveauwechsel gemäss Artikel 22 Absatz 2 gleichzeitig einen
 Wechsel der Stammklasse gemäss Artikel 31 Absatz 1 nach sich, ist dieser
-Sachverhalt den Eltern und der Schulleitung spätestens Ende April schriftlich anzuzeigen.
-
 11
 
 10.1135
+Sachverhalt den Eltern und der Schulleitung spätestens Ende April schriftlich anzuzeigen.
 Artikel 39
 
 Klassenrepetition
@@ -606,7 +617,7 @@ Artikel 41
 
 Rechtsschutz
 
-Der Rechtsschutz richtet sich nach dem Schulgesetz 4 .
+Der Rechtsschutz richtet sich nach dem Schulgesetz 6 .
 9. Kapitel: SCHLUSSBESTIMMUNGEN
 Artikel 42
 
@@ -618,7 +629,18 @@ Artikel 43
 Aufhebung bisherigen Rechts
 
 Das Reglement vom 29. Mai 2002 über die Beurteilung und die Promotion
-an der Volksschule (Promotionsreglement) 5 wird aufgehoben.
+an der Volksschule (Promotionsreglement) 7 wird aufgehoben.
+
+___________
+6
+7
+
+RB 10.1111
+RB 10.1135
+
+12
+
+10.1135
 Artikel 44
 
 Inkrafttreten
@@ -628,11 +650,4 @@ Im Namen des Erziehungsrates
 Der Präsident: Josef Arnold
 Der Sekretär: Dr. Peter Horat
 
-___________
-4
-5
-
-RB 10.1111
-RB 10.1135
-
-12
+13
