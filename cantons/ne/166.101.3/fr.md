@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "166.101.3"
 title: "Règlement organique du Conseil notarial"
 lang: "fr"
-version: "2011-12-14"
-source: "https://www.lexfind.ch/tolv/54203/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54205/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10190"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 organique du Conseil notarial
 
 Etat au
-14 décembre 2011
+er
+1 août 2013
 
 Le Conseil notarial,
 vu l'article 2 du règlement d'exécution de la loi sur le notariat, du 22 décembre
@@ -34,7 +35,7 @@ Article premier2) 1Le président étant désigné par le Conseil d'Etat, le Cons
 notarial (ci-après: le Conseil) nomme son vice-président et son secrétaire.
 2
 
-Avec l'accord du Département de la justice, de la sécurité et des finances (ciaprès: le département), le secrétaire peut être désigné hors des membres du
+Avec l'accord du Département de la justice, de la sécurité et de la culture (ciaprès: le département), le secrétaire peut être désigné hors des membres du
 Conseil. Sa rémunération est alors fixée par le département.
 Empêchement
 durable d'un
@@ -81,21 +82,24 @@ Compétences
 
 Art. 7 1Le président expédie les affaires courantes avec le secrétaire. Celui-ci
 informe les membres du Conseil au plus tard lors de sa prochaine séance.
-2
-
-Toutes questions de principe et toutes questions dont la solution pourrait
-apparaître comme constituant un précédent sont de la compétence du Conseil.
 o
 
 FO 1999 N 13
 1)
 RSN 166.101
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 166.101.3
+2
+
+Toutes questions de principe et toutes questions dont la solution pourrait
+apparaître comme constituant un précédent sont de la compétence du Conseil.
 Délégations
 
 Art. 8 1Le Conseil délègue régulièrement ou occasionnellement certaines de
@@ -184,20 +188,20 @@ Le Conseil arrête périodiquement une liste de points à vérifier ou de sujets
 particuliers à traiter lors des inspections.
 Rapport
 
+2
+
 Art. 17 Les inspecteurs font rapport au Conseil.
 
+166.101.3
 Décision du
 Conseil
 
 Art. 18
 
-2
-
 1
 
 Le Conseil constate le résultat de l'inspection.
 
-166.101.3
 2
 
 S'il ne considère pas pouvoir classer le rapport sans suite, il prend toutes
@@ -279,10 +283,7 @@ Le but du contrôle est de déterminer:
 – si le notaire est solvable ou pas,
 – s'il est en mesure de restituer promptement tous fonds et dépôts qui lui ont
 été confiés, de quelque nature qu'ils soient.
-2
 
-La solvabilité du notaire est appréciée globalement, en tenant compte de sa
-situation privée.
 3)
 
 Introduit par A du 14 décembre 2011 (FO 2011 N° 50), approuvé par A du Conseil d'Etat du
@@ -291,6 +292,10 @@ Introduit par A du 14 décembre 2011 (FO 2011 N° 50), approuvé par A du Consei
 3
 
 166.101.3
+2
+
+La solvabilité du notaire est appréciée globalement, en tenant compte de sa
+situation privée.
 Comptabilité et
 inventaire
 
@@ -367,12 +372,12 @@ contrôlé et au Conseil.
 Si le rapport conclut que le notaire est insolvable, ou que sa solvabilité est
 douteuse, ou qu'il n'est pas en mesure de restituer promptement les dépôts qui
 lui ont été confiés, ou encore qu'il a placé les fonds de ses clients dans une
-affaire qu'il domine juridiquement ou économiquement, le Conseil, après avoir
-entendu l'intéressé, prend sans tarder toutes mesures adéquates.
 
 4
 
 166.101.3
+affaire qu'il domine juridiquement ou économiquement, le Conseil, après avoir
+entendu l'intéressé, prend sans tarder toutes mesures adéquates.
 Conservation
 
 Art. 33 Le rapport de contrôle est conservé durant 10 ans auprès du Conseil.
