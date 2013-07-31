@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "731.111"
 title: "Décret concernant les dépenses d'entretien et de correction des cours d'eau"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/56424/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56425/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10618"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ et de correction des cours d'eau
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -43,9 +43,7 @@ buissons, le fauchage des herbes, sont à la charge de l'Etat.
 
 Les dispositions de la loi sur les eaux3), concernant l'entretien des ouvrages
 des concessionnaires, sont réservées.
-4)
-
-Art. 3
+Art. 34)
 Art. 4
 
 1
@@ -72,11 +70,9 @@ Abrogé par L du 20 juin 2000 (FO 2000 N° 49)
 1
 
 731.111
-5)
-
-Art. 6 Les communes sont tenues de signaler immédiatement au
-Département de la gestion du territoire (ci-après: le département) les
-dégradations des cours d'eau et de leurs berges.
+Art. 65) Les communes sont tenues de signaler immédiatement au
+Département du développement territorial et de l'environnement (ci-après: le
+département) les dégradations des cours d'eau et de leurs berges.
 
 b) Corrections
 Art. 7 Les travaux de correction comprennent les mesures destinées à
@@ -106,8 +102,8 @@ intéressé, ainsi que la participation pour le domaine public cantonal, sont
 fixées par le département.
 Art. 13 1Lorsque des travaux intéressent un cours d'eau formant limite entre
 deux communes, chacune d'elles supporte la moitié de la part communale des
-frais inhérents au tronçon commun, que la limite passe au milieu du lit ou sur
-la rive.
+frais inhérents au tronçon commun, que la limite passe au milieu du lit ou sur la
+rive.
 2
 
 Toutefois, la commune riveraine participe seule aux frais de travaux effectués
@@ -115,7 +111,11 @@ uniquement sur l'une des berges.
 
 5)
 
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+La désignation du département a été adaptée en application de l'article 2 de la L portant
+modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
+er
+25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
+6)
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 7)
 RSN 731.101
@@ -125,17 +125,11 @@ Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
 Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
 10)
 Teneur selon L du 20 juin 2000 (FO 2000 N° 49)
-6)
 
 2
 
 731.111
-11)
-
-1
-
-Art. 14
-Si le cours d'eau faisant l'objet de la correction passe sur le
+Art. 1411) 1Si le cours d'eau faisant l'objet de la correction passe sur le
 territoire de deux ou plusieurs communes, chacune d'elles participe
 uniquement aux frais engagés sur son territoire.
 2
@@ -156,10 +150,7 @@ III. Egouts
 Art. 1613)
 
 IV. Cours d'eau utilisés comme collecteurs de drainage
-14)
-
-Art. 17
-L'Etat entretient les cours d'eau secondaires cantonaux utilisés
+Art. 1714) L'Etat entretient les cours d'eau secondaires cantonaux utilisés
 comme collecteurs de drainage.
 Art. 1815) 1Les projets de correction d'un cours d'eau secondaire de l'Etat
 établis par le génie rural, dans le cadre d'une amélioration foncière ou de
@@ -181,6 +172,7 @@ recours
 
 Art. 20a18) 1La procédure est régie par la loi sur la procédure et la juridiction
 administratives (LPJA), du 27 juin 197919).
+
 11)
 
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
