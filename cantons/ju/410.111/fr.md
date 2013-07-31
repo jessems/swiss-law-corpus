@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/47157/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/47161/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -1831,7 +1831,12 @@ contenus de chaque discipline par année scolaire ou par cycle. Le
 Département veille particulièrement à la conformité de ces documents avec
 les directives méthodologiques plus élaborées qu'il peut proposer aux
 enseignants.
-Art. 11239)
+Art. 11239)56) Le Département met en place dans une école primaire une
+organisation particulière de l'enseignement destinée aux élèves
+germanophones et bilingues et, de manière élargie, des modalités
+d'enseignement bilingue pour promouvoir les compétences linguistiques des
+élèves de l'école obligatoire. Au besoin, le Département peut mettre en place
+des modalités d'enseignement bilingue à l'école secondaire.
 Athlète ou artiste
 de haut niveau
 (art. 56, al.3, LS)
@@ -1874,15 +1879,15 @@ compétentes
 Art. 118 Les cours facultatifs relèvent du Service de l'enseignement; les
 manifestations et les compétitions sportives de l'Office des sports.
 
+30
+
+410.111
+
 c) Forme
 
 Art. 119 Les écoles primaires et secondaires peuvent proposer un choix
 d'activités sportives relevant du sport scolaire facultatif dans le cadre des
 cours facultatifs.
-
-30
-
-410.111
 
 d) Contenu des
 activités
@@ -1933,16 +1938,17 @@ immédiatement informé.
 Le directeur de l'école prend toute disposition utile afin que l'élève concerné
 reste sous la surveillance de l'école durant cet enseignement (salle d'étude,
 placement dans une autre classe, etc.).
+
+31
+
+410.111
+
 c) Animateurs
 
 Art. 124 1 Le cours d'éducation sexuelle est dispensé, hors de la présence de
 l'enseignant, par des animateurs formés à cet effet et certifiés par le
 Département, conformément à la législation sur la formation du corps
 enseignant.
-
-31
-
-410.111
 2
 
 Les animateurs sont engagés par le Département sur la base d'un contrat de
@@ -1993,16 +1999,16 @@ des stages d'orientation professionnelle d'une durée maximale de cinq jours
 par année scolaire. Ces stages sont conçus pour l'information et sont gérés
 par le Centre d'orientation scolaire et professionnelle et de psychologie
 scolaire.
-4
-
-Les associations professionnelles, les entreprises, les écoles
-professionnelles et supérieures qui entendent informer les élèves s'adressent
-au Centre précité.
 
 32
 
 410.111
 
+4
+
+Les associations professionnelles, les entreprises, les écoles
+professionnelles et supérieures qui entendent informer les élèves s'adressent
+au Centre précité.
 CHAPITRE V : Activités culturelles et sociales de l'école
 Activités
 culturelles
@@ -2404,23 +2410,21 @@ l'évaluation du
 travail
 (art. 80 LS)
 
-Art. 153 1 Dans le premier cycle de l'enseignement primaire, les résultats
-scolaires font l'objet d'appréciations codifiées. Le bulletin scolaire comporte
-une appréciation pour le français et la mathématique.
+Art. 153 1 Dans la seconde partie du cycle primaire 1, les résultats scolaires
+font l'objet d'appréciations codifiées. Le bulletin scolaire comporte une
+appréciation pour le français et la mathématique.55)
 2
 
-Dans les deuxième et troisième cycles de l'enseignement primaire, les
-résultats scolaires sont appréciés de la manière suivante :
-a)
-
-au moyen de notes chiffrées dans les disciplines de français, de
-mathématique, d'environnement et également d'allemand dès la
-cinquième année;
-b)40) au moyen d'appréciations dans toutes les autres disciplines du plan
+Au cycle primaire 2, les résultats scolaires sont appréciés de la manière
+suivante :
+a) au moyen de notes chiffrées dans les disciplines de français, de
+mathématique, d'environnement ainsi que, dès la septième année,
+d'allemand et d'anglais;
+b) au moyen d'appréciations dans toutes les autres disciplines du plan
 d'études, à l'exception de l'éducation générale et sociale et des cours
 facultatifs;
-c)40) au moyen de la mention "suivi" ou "non suivi" pour l'allemand au premier
-semestre de la troisième année et pour les cours facultatifs.38)
+c) au moyen de la mention "suivi" ou "non suivi" pour l'allemand au premier
+semestre de la cinquième année et pour les cours facultatifs.55)
 
 39
 
@@ -2428,10 +2432,10 @@ semestre de la troisième année et pour les cours facultatifs.38)
 
 3
 
-A l'école secondaire, les disciplines qui déterminent l'orientation des élèves
+Au degré secondaire, les disciplines qui déterminent l'orientation des élèves
 (cours à niveaux et cours à option) font l'objet d'une évaluation chiffrée; pour
 les autres disciplines, des appréciations non chiffrées peuvent être utilisées
-avec l'accord du Département.43)
+avec l'accord du Département.43)55)
 4
 
 Le cours d'éducation sexuelle ne fait l'objet d'aucune évaluation ni mention.
@@ -4434,6 +4438,11 @@ Introduit par le ch. l de l'ordonnance du 2 octobre 2012, en vigueur depuis le 1
 54)
 Nouvelle teneur selon l'article 28 de l'ordonnance du 11 décembre 2012 concernant la
 protection de l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013 (RSJU 213.11)
+55)
+Nouvelle teneur selon le ch. I de l'ordonnance du 4 décembre 2012, en vigueur depuis le
+1er août 2013
+56)
+Introduit par le ch. l de l'ordonnance du 16 avril 2013, en vigueur depuis le 1er août 2013
 
 73
 
@@ -4623,7 +4632,7 @@ Cas particuliers................................................................
 
 CHAPITRE IV : Plan d'études
 Publication (art. 50 LS) ..............................................................................................111
-(article 112 abrogé)
+Promotion de l'allemand .............................................................................................112
 Athlète ou artiste de haut niveau (art. 56, al.3, LS)
 a) Principe ..................................................................................................................113
 (articles 114 et 115 abrogés)
