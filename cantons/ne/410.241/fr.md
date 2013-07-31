@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.241"
 title: "Arrêté concernant le contrôle de l'enseignement privé"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61399/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61401/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11605"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Arrêté
 concernant le contrôle de l'enseignement privé
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -30,7 +31,7 @@ arrête:
 Article premier3) 1Tout établissement d'enseignement privé ayant son siège
 dans le canton de Neuchâtel et dispensant un enseignement au niveau de la
 scolarité obligatoire est soumis au contrôle général du Département de
-l’éducation, de la culture et des sports (ci-après: le département).
+l’éducation et de la famille (ci-après: le département).
 2
 
 L'enseignement privé dispensé à domicile fait également l'objet d'un contrôle.
@@ -53,14 +54,16 @@ du canton sont l'objet d'un contrôle annuel de leur présence dans ledit
 Art. 6 Lorsqu'il passe de l'enseignement privé à l'enseignement public,
 l'enfant est soumis à une évaluation de ses connaissances scolaires pour
 déterminer son intégration.
-
 RLN XI 348
 1)
 RSN 410.10
 2)
 RSN 410.23
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 4)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 5)
