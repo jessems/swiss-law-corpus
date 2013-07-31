@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.250"
 title: "Gesetz über die Anstellung der Lehrkräfte"
 lang: "fr"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/116964/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/116980/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21298"
 format: "pdf"
 ---
@@ -32,12 +32,11 @@ Champ d'application
 
 a
 
-des jardins d'enfants publics et des jardins d'enfants subventionnés par le canton;
+... [Abrogée le 21. 3. 2012]
 
 b
 
-des écoles publiques délivrant un enseignement primaire ou un enseignement secondaire du
-premier degré;
+des écoles publiques de la scolarité obligatoire; [Teneur du 21. 3. 2012]
 
 c
 
@@ -63,10 +62,10 @@ h
 
 des écoles supérieures cantonales ou subventionnées par le canton. [Teneur du 25. 9. 2005]
 
-2 Elle s’applique également au corps enseignant et à d’autres personnes exerçant des fonctions au sein
+2 Elle s'applique également au corps enseignant et à d'autres personnes exerçant des fonctions au sein
 
-de la direction ou de l’administration d’un établissement scolaire ou dans des projets ayant trait à l’école.
-Par contre, elle ne s’applique pas au personnel exclusivement administratif ou technique des écoles.
+de la direction ou de l'administration d'un établissement scolaire ou dans des projets ayant trait à l'école.
+Par contre, elle ne s'applique pas au personnel exclusivement administratif ou technique des écoles.
 [Teneur du 25. 9. 2005]
 3 Si des circonstances particulières l'exigent, la législation spéciale peut soumettre partiellement ou
 
@@ -112,18 +111,18 @@ au concours.
 
 enseignant ou une enseignante en place.
 Art. 7 [Teneur du 25. 9. 2005]
-Autorités d’engagement [Teneur du 25. 9. 2005]
-1 Le Conseil-exécutif désigne la commission scolaire, la direction d’école ou le service compétent de la
+Autorités d'engagement [Teneur du 25. 9. 2005]
+1 Le Conseil-exécutif désigne la commission scolaire, la direction d'école ou le service compétent de la
 
-Direction compétente comme autorité d’engagement.
-2 Pour le corps enseignant de l’école obligatoire et de l’école enfantine, la commission scolaire est
+Direction compétente comme autorité d'engagement.
+2 Pour le corps enseignant de l'école obligatoire [Teneur du 21. 3. 2012] , la commission scolaire est
 
-l’autorité d’engagement pour autant que la commune ne transfère pas cette compétence à la direction de
-l’école par voie d’acte législatif.
-3 Pour le corps enseignant de l’Ecole cantonale de langue française, le Conseil-exécutif désigne la
+l'autorité d'engagement pour autant que la commune ne transfère pas cette compétence à la direction de
+l'école par voie d'acte législatif.
+3 Pour le corps enseignant de l'Ecole cantonale de langue française et de l'école pour enfants hospitalisés
 
-commission scolaire, la direction d’école ou le service compétent de la Direction compétente comme
-autorité d’engagement. [Introduit le 29. 1. 2008]
+de l'Hôpital de l'Ile, le Conseil-exécutif désigne la commission scolaire, la direction d'école ou le service
+compétent de la Direction de l'instruction publique comme autorité d'engagement. [Teneur du 21. 3. 2012]
 Art. 8 [Teneur du 25. 9. 2005]
 Attribution d’autres tâches ou d’autres fonctions [Teneur du 25. 9. 2005]
 Les enseignants et les enseignantes peuvent se voir imposer d’autres tâches ou d’autres fonctions dans
@@ -164,9 +163,9 @@ continuer d’être employée dans des conditions acceptables, l’autorité d�
 réorganisation.
 Art. 10b [Introduit le 25. 9. 2005]
 2. Corps enseignant des communes
-Le placement du corps enseignant de l’école obligatoire et de l’école enfantine s’effectue en collaboration
-avec les communes. A l’invitation de la Direction compétente, les autorités d’engagement sont tenues de
-convier à un entretien d’embauche les membres du corps enseignant concernés par un licenciement.
+Le placement du corps enseignant de l'école obligatoire [Teneur du 21. 3. 2012] s'effectue en collaboration
+avec les communes. A l'invitation de la Direction compétente, les autorités d'engagement sont tenues de
+convier à un entretien d'embauche les membres du corps enseignant concernés par un licenciement.
 Art. 10c [Introduit le 25. 9. 2005]
 3. Droit à des prestations de rente et à une indemnité de départ
 1 Les enseignants et les enseignantes qui ont été licenciés sans faute de leur part conformément à
@@ -189,9 +188,9 @@ le personnel.
 Art. 10d [Introduit le 25. 9. 2005]
 4. Répartition des charges
 Le remboursement des prestations versées par les institutions de prévoyance, les dépenses engagées
-pour les indemnités et les charges correspondant aux mesures d’accompagnement sont soumis à la
+pour les indemnités et les charges correspondant aux mesures d'accompagnement sont soumis à la
 répartition des charges, dans la mesure où les dépenses du canton sont occasionnées par des
-enseignants et des enseignantes de l’école obligatoire ou de l’école enfantine.
+enseignants et des enseignantes de l'école obligatoire [Teneur du 21. 3. 2012] .
 Art. 10e [Introduit le 2. 4. 2008]
 Convention de départ
 L'article 27a LPers [RSB 153.01] ne s'applique pas aux rapports de travail des membres du corps
@@ -358,11 +357,11 @@ Canton et communes
 1. Répartition des charges [Teneur du 7. 6. 2000]
 1 Les traitements, les allocations, les avantages et les cotisations de l'employeur [Teneur du 2. 4. 2008]
 
-aux assurances sociales occasionnés par l'exécution de la présente loi dans les domaines des jardins
-d'enfants et de la scolarité obligatoire, y compris les frais entraînés par le paiement centralisé des
-traitements par le canton, sont répartis entre le canton et les communes dans le cadre d'un système de
-compensation des charges conformément à la loi sur la péréquation financière et la compensation des
-charges. [Teneur du 27. 11. 2000]
+aux assurances sociales occasionnés par l'exécution de la présente loi dans le domaine de la scolarité
+obligatoire [Teneur du 21. 3. 2012] , y compris les frais entraînés par le paiement centralisé des traitements
+par le canton, sont répartis entre le canton et les communes dans le cadre d'un système de compensation
+des charges conformément à la loi sur la péréquation financière et la compensation des charges. [Teneur
+du 27. 11. 2000]
 2 ... [Abrogé le 27. 11. 2000]
 3 ... [Abrogé le 27. 11. 2000]
 4 Le personnel nécessaire pour mener à bien la répartition des charges n'est pas soumis au système de
@@ -374,17 +373,17 @@ Art. 24b [Introduit le 7. 6. 2000]
 Canton
 1 Les traitements, les allocations et les cotisations de l'employeur aux assurances sociales du corps
 
-enseignant [Teneur du 25. 9. 2005] des écoles cantonales du secondaire du deuxième degré et du degré
-tertiaire sont financés par le canton après déduction des éventuelles subventions fédérales.
+enseignant [Teneur du 25. 9. 2005] des écoles cantonales du degré secondaire II [Teneur du 21. 3. 2012] et
+du degré tertiaire sont financés par le canton après déduction des éventuelles subventions fédérales.
 2 Dans la mesure où elles ont droit à des subventions, les écoles privées d'enseignement général du
 
-secondaire du deuxième degré et les écoles privées du degré tertiaire sont régies par la législation
-spéciale.
+degré secondaire II [Teneur du 21. 3. 2012] et les écoles privées du degré tertiaire sont régies par la
+législation spéciale.
 3 Après déduction des subventions fédérales, des contributions propres et d'autres recettes, le canton
 
 finance les traitements, les allocations et les cotisations de l'employeur aux assurances sociales du corps
-enseignant [Teneur du 25. 9. 2005] des écoles et institutions non cantonales du secondaire du deuxième
-degré conformément à la législation sur la formation et l'orientation professionnelles.
+enseignant [Teneur du 25. 9. 2005] des écoles et institutions non cantonales du degré secondaire II [Teneur
+du 21. 3. 2012] conformément à la législation sur la formation et l'orientation professionnelles.
 VII. Procédure
 Art. 25
 1 Un recours [Teneur du 29. 10. 2008] peut être formé auprès de laDirection compétente contre les
@@ -472,7 +471,9 @@ Les textes législatifs ci-après sont modifiés:
 1. Loi du 17 avril 1966 sur la formation du corps enseignant [Abrogée par L du 8. 9. 2004 sur la Haute
 école pédagogique germanophone (LHEP); RSB 436.91]
 
-2. Loi du 23 novembre 1983 sur les jardins d'enfants [RSB 432.11]
+2. Loi du 23 novembre 1983 sur les jardins d'enfants [Abrogée par la modification du 21. 3. 2012 sur
+l'école obligatoire (LEO); RSB 432.210]
+
 3. Loi du 19 mars 1992 sur l'école obligatoire [RSB 432.210]
 4. Loi du 3 mars 1957 sur les écoles moyennes [Abrogée, actuellement L du 27. 3. 2007 sur les écoles
 moyennes (LEM); RSB 433.12]
@@ -494,8 +495,8 @@ sur les hautes écoles spécialisées; abrogée par L du 19. 6. 2003 sur la Haut
 
 Art. 33
 Abrogation d'un texte législatif
-La loi du 1er juillet 1973 sur les traitements des membres du corps enseignant est abrogée.
 
+La loi du 1er juillet 1973 sur les traitements des membres du corps enseignant est abrogée.
 Art. 34
 Entrée en vigueur
 1 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi. Il précise dans l'arrêté d'entrée en
@@ -686,9 +687,9 @@ de la toucher conformément aux principes applicables au versement des prestatio
 2. Les prestations accordées en vertu des réglementations spéciales édictées en application de
 l'article 15, 2e alinéa LSE continuent d'être versées selon les mêmes conditions après le 31
 décembre 2002.
+
 20.1.1999 L
 ROB 99–64; en vigueur dès le 1. 8. 1999
-
 136.2000 L
 ROB 00–118; en vigueur dès le 1. 12. 2000
 Disposition transitoire
@@ -722,31 +723,31 @@ le 1. 6. 2005
 25.9.2005 L
 ROB 07–53; en vigueur dès le 1. 8. 2007
 Dispositions transitoires
-1. L’engagement de personnes qui assument des fonctions dans la formation continue du corps
-enseignant et qui étaient engagées jusqu’ici selon la législation sur le statut du personnel
-enseignant est régi par cette législation jusqu’à l’entrée en vigueur de la loi du 8 septembre 2004
+1. L'engagement de personnes qui assument des fonctions dans la formation continue du corps
+enseignant et qui étaient engagées jusqu'ici selon la législation sur le statut du personnel
+enseignant est régi par cette législation jusqu'à l'entrée en vigueur de la loi du 8 septembre 2004
 sur la Haute école pédagogique germanophone (LHEP) [RSB 436.91].
-2. L’engagement de personnes qui assument des fonctions dans le domaine du conseil des écoles
-et qui étaient engagées jusqu’ici selon la législation sur le statut du personnel enseignant est régi
-par les dispositions de la législation sur le personnel à partir de l’entrée en vigueur de la présente
+2. L'engagement de personnes qui assument des fonctions dans le domaine du conseil des écoles
+et qui étaient engagées jusqu'ici selon la législation sur le statut du personnel enseignant est régi
+par les dispositions de la législation sur le personnel à partir de l'entrée en vigueur de la présente
 modification.
-3. Les enseignants et les enseignantes qui n’ont pas encore atteint la classe prévue conformément
-à l’article 21 du décret du 8 septembre 1994 sur le statut du personnel enseignant (DSE) [RSB
-430.250.1] voient leurtraitement complètement ajusté d’ici à l’entrée en vigueur de la présente
+3. Les enseignants et les enseignantes qui n'ont pas encore atteint la classe prévue conformément
+à l'article 21 du décret du 8 septembre 1994 sur le statut du personnel enseignant (DSE) [RSB
+430.250.1] voient leurtraitement complètement ajusté d'ici à l'entrée en vigueur de la présente
 disposition.
-4.1 Les enseignants et les enseignantes qui ont, avant l’entrée en vigueur de la présente
-modification, acquis des droits conformes à l’article 30 LSE selon son ancienne teneur ou à
-l’article 75, alinéa 1, lettre e de la loi du 19 mars 1992 sur l’école obligatoire (LEO) [RSB 432.210]
-en bénéficient jusqu’au 31 juillet 2015.
-4.2 La réduction annuelle maximale du traitement brut due à l’abrogation d’un ou de plusieurs droits
-acquis s’élève à 8000 francs.
+4.1 Les enseignants et les enseignantes qui ont, avant l'entrée en vigueur de la présente
+modification, acquis des droits conformes à l'article 30 LSE selon son ancienne teneur ou à
+l'article 75, alinéa 1, lettre e de la loi du 19 mars 1992 sur l'école obligatoire (LEO) [RSB 432.210]
+en bénéficient jusqu'au 31 juillet 2015.
+4.2 La réduction annuelle maximale du traitement brut due à l'abrogation d'un ou de plusieurs droits
+acquis s'élève à 8000 francs.
 4.3 Si la réduction annuelle du traitement brut dépasse au total le montant maximal fixé au chiffre
 4.2, elle est répartie sur une ou deux années supplémentaires.
 
 4.4 Si la réduction annuelle du traitement brut dépasse au total 5000 francs par année et si
-l’enseignant ou l’enseignante concernée est âgée de plus de 60 ans le 1er août 2015, le
+l'enseignant ou l'enseignante concernée est âgée de plus de 60 ans le 1er août 2015, le
 traitement actuel assuré au 31 juillet 2015 est conservé pour la prévoyance professionnelle. Le
-canton prend à sa charge les contributions supplémentaires de l’employeur et du salarié.
+canton prend à sa charge les contributions supplémentaires de l'employeur et du salarié.
 29.11.2006 L
 ROB 07–54; en vigueur dès le 1. 8. 2007
 27.3.2007 L
@@ -756,5 +757,7 @@ ROB 08–75 (II.); L sur l'école obligatoire (LEO); en vigueur dès le 1. 8. 20
 2.4.2008 L
 ROB 08–108 (II.) L sur le personnel (LPers); en vigueur dès le 1. 1. 2009
 29.10.2008 O
-ROB 08–123; O sur l’adaptation terminologique de lois et de décrets à la modification de la loi sur la
+ROB 08–123; O sur l'adaptation terminologique de lois et de décrets à la modification de la loi sur la
 procédure et la juridiction administratives; en vigueur dès le 1. 1. 2009
+21.3.2012 L
+ROB 12–61 (II.); L sur l'école obligatoire (LEO); en vigueur dès le 1. 8. 2013

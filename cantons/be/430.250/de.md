@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.250"
 title: "Gesetz über die Anstellung der Lehrkräfte"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/116964/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/116980/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21298"
 format: "pdf"
 ---
@@ -32,15 +32,15 @@ Geltungsbereich
 
 a
 
-öffentlichen beziehungsweise vom Kanton subventionierten Kindergärten,
+... [Aufgehoben am 21. 3. 2012] ,
 
 b
 
-öffentlichen Schulen der Volksschulstufe,
+öffentlichen Volksschulen, [Fassung vom 21. 3. 2012]
 
 c
 
-kantonalen Schulheimen für Kinder innerhalb der Schulpflicht,
+kantonalen Schulheimen für Kinder innerhalb der Volksschulpflicht, [Fassung vom 21. 3. 2012]
 
 d
 
@@ -111,13 +111,14 @@ Anstellungsbehörden
 1 Der Regierungsrat bezeichnet die Schulkommission, die Schulleitung oder die zuständige Stelle der
 
 zuständigen Direktion als Anstellungsbehörde.
-2 Für die Lehrkräfte der Volksschulen und Kindergärten ist die Schulkommission Anstellungsbehörde,
+2 Für die Lehrkräfte der Volksschulen [Fassung vom 21. 3. 2012] ist die Schulkommission
 
-soweit die Gemeinde diese Zuständigkeit nicht durch Erlass der Schulleitung überträgt.
-3 Für die Lehrkräfte der kantonalen Schule französischer Sprache bezeichnet der Regierungsrat die
+Anstellungsbehörde, soweit die Gemeinde diese Zuständigkeit nicht durch Erlass der Schulleitung
+überträgt.
+3 Für die Lehrkräfte der kantonalen Schule französischer Sprache und der Patientenschule im Inselspital
 
-Schulkommission, die Schulleitung oder die zuständige Stelle der Erziehungsdirektion als
-Anstellungsbehörde. [Eingefügt am 29. 1. 2008]
+bezeichnet der Regierungsrat die Schulkommission, die Schulleitung oder die zuständige Stelle der
+Erziehungsdirektion als Anstellungsbehörde. [Fassung vom 21. 3. 2012]
 Art. 8 [Fassung vom 25. 9. 2005]
 Übernahme anderer Aufgaben und Funktionen
 Lehrkräfte können im Rahmen ihres Beschäftigungsgrades zur Übernahme anderer Aufgaben oder
@@ -143,8 +144,8 @@ dreiMonaten auf das Ende eines Schulsemesters auflösen. [Fassung vom 25. 9. 200
 Schülern zu befürchten ist, kann die zuständige Direktion des Regierungsrates eine Lehrkraft bis zur
 Auflösung der Anstellung im Amt einstellen. Sie kann für diese Zeit das Gehalt ganz oder teilweise kürzen.
 Art. 10a [Eingefügt am 25. 9. 2005]
-Auflösung infolge von Reorganisation
 
+Auflösung infolge von Reorganisation
 1. Allgemein
 1 Fällt ein massgebender Teil der Anstellung infolge einer durch den Kanton oder die zuständige
 
@@ -155,7 +156,7 @@ Rahmen weiterbeschäftigt werden, löst die Anstellungsbehörde das Anstellungsv
 
 Art. 10b [Eingefügt am 25. 9. 2005]
 2. Lehrkräfte der Gemeinden
-Für Lehrkräfte der Volksschule und des Kindergartens erfolgt die Stellenvermittlung in Zusammenarbeit
+Für Lehrkräfte der Volksschule [Fassung vom 21. 3. 2012] erfolgt die Stellenvermittlung in Zusammenarbeit
 mit den Gemeinden. Die Anstellungsbehörden sind verpflichtet, von der Entlassung betroffene Lehrkräfte
 auf Aufforderung der zuständigen Direktion zu einem Vorstellungsgespräch einzuladen.
 Art. 10c [Eingefügt am 25. 9. 2005]
@@ -179,7 +180,7 @@ Art. 10d [Eingefügt am 25. 9. 2005]
 4. Lastenverteilung
 Der Ersatz von Leistungen der Vorsorgeeinrichtungen, die Aufwendungen für Abfindungen und der
 Aufwand für flankierende Massnahmen unterliegen der Lastenverteilung, soweit die Aufwendungen des
-Kantons durch Lehrkräfte der Volksschule oder des Kindergartens verursacht werden.
+Kantons durch Lehrkräfte der Volksschule [Fassung vom 21. 3. 2012] . verursacht werden.
 Art. 10e [Eingefügt am 2. 4. 2008]
 Austrittsvereinbarung
 Artikel 27a PG [BSG 153.01] findet auf die Anstellungsverhältnisse der Lehrkräfte keine Anwendung.
@@ -201,7 +202,6 @@ Gehaltsbestandteile
 1 Das Gehalt setzt sich zusammen aus dem Grundgehalt und einem individuell festgelegten
 
 Gehaltsbestandteil.
-
 2 Das Grundgehalt bemisst sich nach der für die Funktion massgebenden Gehaltsklasse.
 3 Der individuelle Gehaltsbestandteil beträgt höchstens 57,75 Prozent des Grundgehaltes. [Fassung vom
 
@@ -260,10 +260,10 @@ Berufliche Vorsorge
 [Fassung vom 14. 12. 2004]
 2 ... [Aufgehoben am 14. 12. 2004]
 3 ... [Aufgehoben am 14. 12. 2004]
+
 4 Der Anteil der Lastenverteilung der Gehälter der Lehrkräfte am auszufinanzierenden Deckungskapital
 
 beträgt 422 Millionen Franken. Der in die jährliche Lastenverteilung aufzunehmende Betrag entspricht dem
-
 Zins auf diesem Anteil. Der Zinssatz entspricht dem gewichteten durchschnittlichen Zinssatz, inklusive
 Kapitalbeschaffungskosten, der Bestände per 31. Dezember des Vorjahres für die am Geld- und
 Kapitalmarkt aufgenommenen kurz-, mittel- und langfristigen Fremdmittel des Kantons. [Eingefügt am 13. 6.
@@ -330,9 +330,9 @@ Erziehungsdirektoren (EDK) zur Aufnahme in die interkantonale Liste von Lehrpers
 Unterrichtsberechtigung.
 V. Aufsicht
 Art. 23
+
 1 Die Lehrkräfte erfüllen ihren Auftrag im Rahmen der gesetzlichen Bestimmungen selbständig.
 2 Sie unterstehen der Aufsicht der Anstellungsbehörde gemäss Artikel 7. [Fassung vom 29. 1. 2008]
-
 3 Lehrkräften, die ihre Pflichten vorsätzlich oder fahrlässig verletzen oder durch ihr Verhalten Würde und
 
 Ansehen der Schule gefährden, kann von den Instanzen gemäss Absatz 2 ein schriftlicher Verweis erteilt
@@ -343,8 +343,8 @@ Kanton und Gemeinden
 1. Lastenverteilung
 1 Die Gehälter, Zulagen, Vergünstigungen [Fassung vom 2. 4. 2008] und Arbeitgeberbeiträge an die
 
-Sozialversicherungen, die auf Grund der Bestimmungen dieses Gesetzes in den Bereichen Kindergarten
-und Volksschule anfallen, einschliesslich der Kosten für die zentrale Auszahlung der Gehälter durch den
+Sozialversicherungen, die auf Grund der Bestimmungen dieses Gesetzes in der Volksschule [Fassung vom
+21. 3. 2012] anfallen, einschliesslich der Kosten für die zentrale Auszahlung der Gehälter durch den
 Kanton, werden im Rahmen eines Lastenausgleichssystems nach dem Gesetz über den Finanz- und
 Lastenausgleich zwischen dem Kanton und den Gemeinden aufgeteilt. [Fassung vom 27. 11. 2000]
 2 ... [Aufgehoben am 27. 11. 2000]
@@ -386,10 +386,10 @@ Vermögensrechtliche Ansprüche
 zuständige Amt nach Anhören der zuständigen Stelle der Finanzdirektion [Fassung vom 29. 10. 1997] .
 Art. 26a
 ... [Aufgehoben am 25. 9. 2005]
+
 Art. 27 [Fassung vom 25. 9. 2005]
 Verordnungen des Regierungsrates
-
-1 Der Regierungsrat erlässt die zumVollzug dieses Gesetzes erforderlichen Bestimmungen.
+1 Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 2 Er regelt durch Verordnung insbesondere:
 
 1. die Aufgaben von Personen mit Funktionen gemäss Artikel 2 Absatz 2,
@@ -397,7 +397,7 @@ Verordnungen des Regierungsrates
 3. die Stellenausschreibung,
 4. die Bezeichnung der Anstellungsbehörden,
 5. das Nähere zur Auflösung infolge von Reorganisation,
-6. das Nähere zumGeltungsbereich des Gehaltssystems und der beruflichen Vorsorge,
+6. das Nähere zum Geltungsbereich des Gehaltssystems und der beruflichen Vorsorge,
 7. die Zuordnung der Funktionen zu den Gehaltsklassen,
 8. die Anzahl und den Wert der Vor- und Gehaltsstufen,
 9. das Anfangsgehalt, den individuellen Gehaltsaufstieg sowie die Voraussetzungen, unter denen
@@ -434,10 +434,10 @@ Bestehende Anstellungsverhältnisse
 1 Bestehende Anstellungsverhältnisse werden ab Inkrafttreten dieses Gesetzes nach neuem Recht
 
 weitergeführt.
+
 2 Nach altem Recht definitiv auf Amtsdauer gewählte Lehrkräfte gelten als unbefristet angestellt. Das
 
 Anstellungsverhältnis kann unter dem Vorbehalt des altersbedingten Rücktrittes nicht vor Ende der
-
 laufenden Amtsperiode aufgelöst werden.
 Art. 30
 ... [Aufgehoben am 25. 9. 2005]
@@ -450,7 +450,8 @@ Art. 32
 Folgende Erlasse werden geändert:
 1. Gesetz vom 17. April 1966 über die Ausbildung der Lehrer und Lehrerinnen [Aufgehoben durch G
 vom 8. 9. 2004 über die deutschsprachige Pädagogische Hochschule; BSG 436.91]:
-2. Kindergartengesetz vom 23. November 1983 [BSG 432.11]:
+2. Kindergartengesetz vom 23. November 1983 [Aufgehoben durch Änderung vom 21. 3. 2012 des
+Volksschulgesetzes, BSG 432.210; BAG 12–61]:
 3. Volksschulgesetz vom 19. März 1992 [BSG 432.210]:
 4. Gesetz vom 3. März 1957 über die Mittelschulen [Aufgehoben; jetzt Mittelschulgesetz vom 27. 3.
 2007, BSG 433.12] :
@@ -672,8 +673,8 @@ Rat durch Dekret.
 7.6.2000 G
 über die Berufsbildung und die Berufsberatung, BAG 00–137 (III.), in Kraft am 1. 8. 2001
 7.6.2000 G
-
 BAG 00–138, in Kraft am 1. 1. 2001
+
 Übergangsbestimmungen
 1. Die Mehrbelastung der Gemeinden ab 1. Januar 1998 auf Grund der Erhöhung des
 Lastenverteilungsschlüssels gemäss Artikel 24 von 66,67 Prozent auf 67,88 Prozent abzüglich
@@ -723,3 +724,5 @@ Volksschulgesetz, BAG 08–75 (II.), in Kraft am 1. 8. 2008
 Personalgesetz, BAG 08–108 (II.), in Kraft am 1. 1. 2009
 29.10.2008 V
 BAG 08–123, in Kraft am 1. 1. 2009
+21.3.2012 G
+Volksschulgesetz, BAG 12–61 (II.), in Kraft am 1. 8. 2013
