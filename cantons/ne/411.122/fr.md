@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.122"
 title: "Règlement interne du Lycée Jean-Piaget, Neuchâtel"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/56979/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56984/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10789"
 format: "pdf"
 ---
@@ -16,6 +16,9 @@ février
 
 Règlement
 interne du Lycée Jean-Piaget, Neuchâtel
+
+Etat en
+août 2013
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -43,56 +46,54 @@ CHAPITRE 2
 Autorités du lycée
 Direction
 
-Art. 3 1La direction du lycée est assumée par un conseil de direction qui se
-compose de deux directeurs, de deux directeurs adjoints et d'un
-administrateur.
+Art. 32) 1La direction du lycée est assumée par un conseil de direction qui se
+compose de la directrice ou du directeur assisté de directeurs adjoints.
 2
 
-Les deux directeurs sont conjointement responsables de la planification, à
-moyen et à long terme, de l'attribution des ressources, de la gestion financière
-et de la coordination entre les deux écoles. Ils représentent le lycée auprès
-des autorités cantonales pour tout ce qui est relatif aux différentes filières de
-formation.
+La directrice ou le directeur est responsable de la planification, à moyen et à
+long terme, de l'attribution des ressources, de la gestion financière et de la
+coordination entre les écoles constituant le lycée. Elle ou il représente le lycée
+auprès des autorités cantonales.
 3
 
-Ils sont également responsables de la gestion opérationnelle et de la
-réalisation des objectifs de formation pour l'ensemble des filières de leur école.
-A ce titre, ils sont appelés à travailler en étroite collaboration.
+Elle ou il est également responsable de la gestion opérationnelle et de la
+réalisation des objectifs de formation pour l'ensemble des filières du lycée.
 4
 
-En cas d'absence d'un des directeurs du lycée, l'autre en assume les
-fonctions dans sa sphère de responsabilité.
+En cas d'absence de la directrice ou du directeur, les directeurs adjoints
+assument collégialement ses fonctions.
 5
 
-En cas d'absence des deux directeurs du lycée, les directeurs adjoints et
-l'administrateur assument collégialement leurs fonctions.
+Abrogé.
+
+6
+
+Abrogé.
 
 o
 
 FO 2012 N 11
 1)
 RS 411.11
+2)
+Teneur selon A du 17 juin 2013 (FO 2013 N° 41) avec effet à la rentrée scolaire 2013-2014
 
 1
 
 411.122
-6
-
-Le conseil de direction peut attribuer des missions de direction à des chargés
-de mission.
 Conseil de
 direction
 
-Art. 4 1Le conseil de direction se réunit régulièrement ou chaque fois que les
-circonstances l'exigent.
+Art. 43) 1Le conseil de direction se réunit régulièrement ou chaque fois que
+les circonstances l'exigent.
 2
-
-La présidence est assurée par l'un des deux directeurs, par tournus annuel.
-
-3
 
 Les débats du conseil de direction ne sont pas publics et obéissent aux règles
 de la collégialité.
+3
+
+Abrogé.
+
 Conseil du lycée
 
 Art. 5 En plus des compétences qui lui sont dévolues par le règlement
@@ -141,19 +142,21 @@ en colloque de branches.
 Chaque colloque désigne son président parmi ses membres; il définit et
 coordonne les projets de programmes d'enseignement; il donne son avis sur
 des questions pédagogiques et de matériel d'enseignement.
-
-2
-
-411.122
 Conseils de classe Art. 8
 
 L'ensemble des maîtres d'une classe constitue le conseil de classe. Il
 est présidé par un membre de la direction. Il se réunit pour traiter de la bonne
+3)
+
+2
+
+Teneur selon A du 17 juin 2013 (FO 2013 N°41) avec effet à la rentrée scolaire 2013-2014
+
+411.122
 marche de la classe et pour préaviser de la promotion des élèves. Il est
 également réuni dans les cas de suspension de longue durée ou d'exclusion
 définitive d'un élève du lycée. Selon les sujets traités, deux délégués des
 élèves participent à ce conseil.
-
 Maîtres de classe
 
 Art. 9 Le maître de classe est responsable de la bonne marche de sa classe
@@ -199,16 +202,15 @@ classe
 Art. 11 Chaque classe désigne deux délégués qui la représentent auprès de
 la direction, du corps enseignant et de l'assemblée des délégués.
 
-3
-
-411.122
 Assemblée des
 délégués
 
 Art. 12 L'assemblée des délégués de classe élit le comité des délégués, le
 représentant des élèves à la commission du lycée et les délégués au
 Parlement des jeunes.
+3
 
+411.122
 Commission
 consultative
 
@@ -271,23 +273,23 @@ allant jusqu'à l'interdiction de se présenter aux examens finaux, voire à
 l'exclusion du lycée.
 Elèves mineurs
 
-4
-
 Art. 17 1Pour les élèves mineurs, toute absence due à la maladie doit être
 justifiée par une déclaration écrite des parents ou de leur représentant légal,
 remise au maître de classe à bref délai, mais au plus tard le jour du retour à
 l'école.
-
-411.122
 2
 
 Dès la 3e année et pour autant que les parents ou le représentant légal aient
 fourni l'autorisation, les élèves mineurs sont habilités à rédiger et signer euxmêmes les excuses justifiant leurs absences. La direction peut retirer ce droit à
 un élève lorsque les circonstances l'exigent.
+
+4
+
+411.122
 3
 
-En cas d'absences répétées ou de longue durée, un certificat médial peut être
-exigé.
+En cas d'absences répétées ou de longue durée, un certificat médical peut
+être exigé.
 Demandes de
 congé
 
@@ -345,26 +347,26 @@ ou son représentant légal en cas de minorité;
 – après réunion du conseil de classe, suspension de plus de 2 semaines et
 échec de l'année scolaire et/ou interdiction de se présenter aux examens
 finaux;
+c) par la commission du lycée:
+– exclusion de l'élève après réunion du conseil de classe et à la demande
+de la direction.
 
 5
 
 411.122
-c) par la commission du lycée:
-– exclusion de l'élève après réunion du conseil de classe et à la demande
-de la direction.
 Recours
 
-Art. 23 Les décisions rendues en application du présent règlement peuvent
+Art. 234) Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours dans les 30 jours auprès du Département de
-l'éducation, de la culture et des sports (DECS), conformément à la loi sur la
-procédure et la juridiction administratives, du 27 juin 19792).
+l'éducation et de la famille, conformément à la loi sur la procédure et la
+juridiction administratives, du 27 juin 19795).
 
 CHAPITRE 6
 Dispositions finales
 Abrogation
 
 Art. 24 Le présent règlement abroge et remplace le règlement interne du
-Lycée Jean-Piaget, du 17 février 19993).
+Lycée Jean-Piaget, du 17 février 19996).
 
 Entrée en vigueur
 
@@ -380,10 +382,16 @@ Le présent règlement entre en vigueur à la rentrée scolaire 2011-
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil
 systématique de la législation neuchâteloise.
 
-2)
-3)
+4)
+
+5)
+6)
 
 6
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 RSN 152.130
 FO 1999 N° 36
