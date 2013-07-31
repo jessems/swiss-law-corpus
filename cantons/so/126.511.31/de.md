@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "126.511.31"
 title: "Verordnung über die Sitzungsgelder und die Sitzungspauschalen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/79623/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/79625/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16058"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 126.511.31
 Verordnung über die Sitzungsgelder und
 die Sitzungspauschalen
-Vom 23. September 2002 (Stand 1. Januar 2013)
+Vom 23. September 2002 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf § 45 Absatz 1 und 2 des Gesetzes über das Staatspersonal vom
@@ -138,12 +138,14 @@ Verordnung über die Tag- und Sitzungsgelder und die Spesenentschädigung der vo
 b)
 Verordnung über die Entschädigung der Amtsrichter und der Ersatzrichter vom 12. April 19882);
 c)
-Verordnung über die Entschädigung der Mitglieder, der Ersatzrichter und des Stellvertreters des Sekretärs des Kantonalen Steuergerichts vom 12. April 19883);
+Verordnung über die Entschädigung der Mitglieder, der Ersatzrichter
+und des Stellvertreters des Sekretärs des Kantonalen Steuergerichts
+vom 12. April 19883);
 d)
 Verordnung über die Entschädigung der Mitglieder und des Sekretärs der Finanzausgleichsrekurskommission vom 12. April 1988 4);
 e)
 Verordnung über die Entschädigung der Ersatzrichter des Obergerichts, der Richter und Ersatzrichter des Kassationsgerichts, der Laienrichter des Kriminalgerichts und der Ersatzrichter des Kantonalen
-Versicherungsgerichts vom 12. April 19885);
+Versicherungsgerichts vom 12. April 1988 5);
 f)
 Verordnung über die Entschädigung der Mitglieder, der Ersatzmitglieder und des Stellvertreters des Aktuars der Kantonalen Schätzungskommission vom 12. April 19886);
 g)
@@ -201,14 +203,14 @@ q)
 r)
 
 Verordnung über die Entschädigung der Mitglieder und der Ersatzmitglieder der Juristischen Prüfungskommission vom 23. Februar
-19821);
-Verordnung über die Entschädigung für die Funktionäre der Steuerkommission vom 15. Januar 19912);
+19824);
+Verordnung über die Entschädigung für die Funktionäre der Steuerkommission vom 15. Januar 19915);
 Verordnung über die Entschädigung der Mitglieder der Organe der
-Kantonalen Pensionskasse Solothurn, RRB vom 9. November 1993 3);
-Verordnung über die Entschädigung des Präsidenten der Beschwerdekommission in Sachen der Berufsbildung vom 4. März 1997 4);
-Verordnung über die Entschädigungen für Experten bzw. Expertinnen der kaufmännischen und der gewerblichen-industriellen Lehrabschlussprüfungen vom 21. Juni 19935);
+Kantonalen Pensionskasse Solothurn, RRB vom 9. November 1993 6);
+Verordnung über die Entschädigung des Präsidenten der Beschwerdekommission in Sachen der Berufsbildung vom 4. März 1997 7);
+Verordnung über die Entschädigungen für Experten bzw. Expertinnen der kaufmännischen und der gewerblichen-industriellen Lehrabschlussprüfungen vom 21. Juni 19938);
 Verordnung über die Entschädigung der Mitglieder der Prüfungskommission für Verwaltungsbeamte der Amtschreibereien und der
-Amtsgerichte vom 10. März 19926).
+Amtsgerichte vom 10. März 19929).
 
 § 12
 Änderung von Verordnungen
@@ -222,12 +224,12 @@ Einspruchsrecht des Kantonsrates.
 Die Einspruchsfrist ist am 5. Dezember 2002 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 13. Dezember 2002.
 
-1)
-2)
-3)
 4)
 5)
 6)
+7)
+8)
+9)
 
 4
 
@@ -245,11 +247,13 @@ Beschluss
 08.03.2010
 08.03.2010
 29.05.2012
+29.05.2012
 
 Inkrafttreten
 01.04.2009
 01.09.2010
 01.09.2010
+01.07.2012
 01.07.2012
 
 Element
@@ -257,15 +261,50 @@ Element
 § 1 Abs. 2
 §8
 Ingress
+Anhang 2
+
+03.09.2012
+
+01.01.2013
+
+Anhang 1
+
+03.09.2012
+
+01.01.2013
+
+Anhang 2
+
+25.02.2013
+
+01.08.2013
+
+Anhang 1
+
+25.02.2013
+
+01.08.2013
+
+Anhang 2
 
 Änderung
 geändert
 aufgehoben
 totalrevidiert
 geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Name und Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2012, 32
+GS 2012, 32
+GS 2012, 55
+GS 2012, 55
+GS 2013, 5
+GS 2013, 5
 
 5
 
@@ -276,30 +315,66 @@ Ingress
 § 1 Abs. 2
 §8
 § 10 Abs. 1
-
-6
+Anhang 1
 
 Beschluss
 29.05.2012
 08.03.2010
 08.03.2010
 27.01.2009
+03.09.2012
 
 Inkrafttreten
 01.07.2012
 01.09.2010
 01.09.2010
 01.04.2009
+01.01.2013
+
+Anhang 1
+
+25.02.2013
+
+01.08.2013
+
+Anhang 2
+
+29.05.2012
+
+01.07.2012
+
+Anhang 2
+
+03.09.2012
+
+01.01.2013
+
+Anhang 2
+
+25.02.2013
+
+01.08.2013
+
+6
 
 Änderung
 geändert
 aufgehoben
 totalrevidiert
 geändert
+Inhalt geändert
+Name und Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 
 GS Fundstelle
 GS 2012, 32
--
+GS 2012, 55
+GS 2013, 5
+GS 2012, 32
+GS 2012, 55
+GS 2013, 5
 
 126.511.31
 Anhang 11)
@@ -331,7 +406,7 @@ Kategorie 4: 140 Franken pro Sitzung:
 )
 )
 
-Anhang 1 Fassung vom 3. September 2012.
+Anhang 1 Fassung vom 25. Februar 2013.
 'Prüfungskommission für Verwaltungsbeamte der Amtsgerichte' aufgehoben
 am 22. April 2008 JPV.
 3
@@ -371,14 +446,19 @@ Kategorie 5: 160 Franken pro Sitzung:
 Departement für Bildung und Kultur
 Kategorie 2: 100 Franken pro Sitzung:
 ...8)
-Maturitätskommissionen (inkl. Maturitätsprüfungsexperten oder –experteninnen,
-wenn sie an einer Sitzung der Maturitätsprüfungskommission teilnehmen müssen)
+Maturitätskommission (inkl. Maturitätsprüfungsexperten oder –expertinnen, wenn
+sie an einer Sitzung der Maturitätsprüfungskommission teilnehmen müssen)
+Fachmittelschulkommission9)
 Prüfungskommissionen
-Schulkommission des Bildungszentrums für Gesundheitsberufe9)
+Schulkommission des Berufsbildungszentrums Olten10)
+Schulkommission des Berufsbildungszentrums Solothurn-Grenchen11)
+Kommission des Zeitzentrums Grenchen12)
+Expertenkommission der Höheren Fachschule für Gesundheits- und Sozialberufe13)
+…14)
 Kategorie 4: 140 Franken pro Sitzung:
-Beschwerdekommission in Sachen der Berufsbildung
+Beschwerdekommission der Berufsbildung
 Kategorie 5: 160 Franken pro Sitzung:
-Schulrat der Pädagogischen Fachhochschule
+…15)
 
 1
 
@@ -404,6 +484,22 @@ Schulrat der Pädagogischen Fachhochschule
 
 )
 
+10
+
+)
+)
+)
+13
+)
+14
+)
+11
+12
+
+15
+
+)
+
 2
 
 Kantonales Steuergericht aufgehoben am 27. Januar 2009.
@@ -416,7 +512,14 @@ Schiedsgericht in der Kranken und Unfallversicherung aufgehoben am
 27. Januar 2009.
 'Koordinationskommission Bildung (inkl. deren Ausschüsse)' aufgehoben am
 12. Juli 2005.
-Eingefügt am 12. Juli 2005.
+Eingefügt am 25. Februar 2013.
+Eingefügt am 25. Februar 2013.
+Eingefügt am 25. Februar 2013.
+Eingefügt am 25. Februar 2013.
+Eingefügt am 25. Februar 2013.
+'Schulkommission des Bildungszentrums für Gesundheitsberufe' aufgehoben am
+25. Februar 2013.
+'Schulrat der Pädagogischen Fachhochschule' aufgehoben am 25. Februar 2013.
 
 126.511.31
 Finanzdepartement
@@ -599,7 +702,7 @@ Bezirksvertreter oder -vertreterinnen: für besondere Sitzungsvorbereitung, Paus
 
 100
 
-Anhang 2 Fassung vom 3. September 2012.
+Anhang 2 Fassung vom 25. Februar 2013.
 Abschnitt Obergericht aufgehoben am 27. Januar 2009.
 Abschnitt Versicherungsgericht aufgehoben am 27. Januar 2009.
 Abschnitt Amtsgericht aufgehoben am 27. Januar 2009.
@@ -626,7 +729,7 @@ im Maximum pro Tag
 30
 250
 
-Beschwerdekommission in Sachen der Berufsbildung
+Beschwerdekommission der Berufsbildung
 Präsident oder Präsidentin: pro Beschwerdefall
 
 105
@@ -638,16 +741,18 @@ Experten oder Expertinnen: für Genehmigung der Prüfungsaufgaben,
 40
 
 Maturitätsprüfungen
-Experten oder Expertinnen: für Genehmigung der Prüfungsaufgaben,
-Überwachung Prüfungsorganisation, Beiwohnung der Prüfung, Bericht verfassen über Prüfungsverlauf, Prüfungsevaluation, Schulbesuche und Besprechungen; pro Stunde
+Ressortleitende der Maturitätskommission: für Arbeiten ausserhalb
+der Sitzungen; pauschal jährlich2)
+Fachexperten oder Fachexpertinnen: insbesondere für Genehmigung
+der mündlichen und mündlich-praktischen Prüfungsaufgaben, Überwachung Prüfungsorganisation, Beiwohnung der Prüfung, Bericht
+verfassen über Prüfungsverlauf, Prüfungsevaluation, Schulbesuche
+und Besprechungen; pro Stunde3)
+
+2‘000
 
 40
 
-Schulrat der Pädagogischen Fachhochschule
-Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen;
-pauschal jährlich
-
-10‘000
+…4)
 
 Finanzdepartement
 Pensionskasse
@@ -660,17 +765,18 @@ Vizepräsident oder Vizepräsidentin des Liegenschaftenausschusses:
 jährlich
 Mitglieder des Liegenschaftenausschusses; jährlich
 Präsident oder Präsidentin der Delegiertenversammlung: jährlich
-Prüfungskommission für Verwaltungsbeamte der Amtschreibereien:
-Mitglieder: für das Stellen und die Korrektur einer schriftlichen Arbeit
-Mitglieder: für die Vorbereitung der mündlichen Prüfung
 
 1
 
 )
+)
+)
+4
+)
+2
+3
 
 2
-
-Fassung vom 30. August 2005.
 
 1'500
 11'500
@@ -681,11 +787,20 @@ Fassung vom 30. August 2005.
 5'500
 500
 
-320
-75
+Fassung vom 30. August 2005.
+Eingefügt am 25. Februar 2013.
+Fassung vom 25. Februar 2013.
+Abschnitt Schulrat der Pädagogischen Fachhochschule aufgehoben am 25. Februar 2013.
 
 126.511.31
 Franken
+Prüfungskommission für Verwaltungsbeamte der Amtschreibereien:
+Mitglieder: für das Stellen und die Korrektur einer schriftlichen Arbeit
+Mitglieder: für die Vorbereitung der mündlichen Prüfung
+
+320
+75
+
 Departement des Innern
 Vermittlungskommission bei öffentlich-rechtlichen Anstellungen
 Mitglieder: für das Aktenstudium, pro Sitzung
@@ -707,9 +822,7 @@ Mitglieder: für das Aktenstudium; pro Sitzung
 
 130
 
-1
-
-... )
+...1)
 Kindes- und Erwachsenenschutzbehörde2)
 Mitglieder: für das Aktenstudium und Abklärungen; pro Sitzung,
 unabhängig von der Anzahl Fälle
@@ -732,11 +845,6 @@ pro Halbtag
 
 2003)
 
-Fachkommission Bürgerrecht4)
-Mitglieder: für Zirkularbeschlüsse pro Sendung
-
-100
-
 1
 
 )
@@ -747,30 +855,30 @@ Mitglieder: für Zirkularbeschlüsse pro Sendung
 3
 
 )
-)
-
-4
 
 Abschnitt Einbürgerungskommission aufgehoben am 12. Juli 2005.
 Abschnitt Kindes- und Erwachsenenschutzbehörde angefügt am 3. September
 2012.
 Fassung vom 29. Mai 2012.
-Abschnitt Fachkommission Bürgerrecht angefügt am 12. Juli 2005.
 
 3
 
 126.511.31
 Franken
+Fachkommission Bürgerrecht1)
+Mitglieder: für Zirkularbeschlüsse pro Sendung
 Verwaltungsrat der Ausgleichskasse des Kantons Solothurn
-und der Invalidenversicherungs-Stelle des Kantons Solothurn1)
+und der Invalidenversicherungs-Stelle des Kantons Solothurn2)
 Präsident oder Präsidentin: für das Aktenstudium,
 pro Jahr (zahlbar an die Staatskasse)
 Mitglieder: für das Aktenstudium, pro Jahr
 
+100
+
 5'000
 3‘000
 
-Staatskanzlei2)
+Staatskanzlei3)
 Anwaltskammer
 Präsident oder Präsidentin: für Arbeiten ausserhalb der Sitzungen,
 jährlich
@@ -801,13 +909,17 @@ Mitglieder oder Ersatzmitglieder: für den Aufwand im Zusammenhang mit Beschwerd
 1
 
 )
+)
 
 2
+
+3
 
 )
 
 4
 
+Abschnitt Fachkommission Bürgerrecht angefügt am 12. Juli 2005.
 Abschnitt Verwaltungsrat der Ausgleichskasse des Kantons Solothurn und der
 Invalidenversicherungs-Stelle des Kantons Solothurn angefügt am 20. April
 2010.
