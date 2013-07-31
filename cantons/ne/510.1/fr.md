@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "510.1"
 title: "Arrêté chargeant les communes de désigner des spécialistes de la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/61004/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61005/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11543"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ chargeant les communes de désigner des spécialistes de
 la protection des biens culturels en cas de conflit armé
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection civile, du 23 mars 19621), et son ordonnance
@@ -90,8 +91,8 @@ h) planifier avec le chef local l'utilisation des abris de fortune;
 i) inventorier en collaboration avec le canton les biens culturels d'importance
 locale;
 j) inciter le canton à réaliser les documentations de sécurité.
-Art. 77) Le Département de l’éducation, de la culture et des sports désigne les
-instructeurs cantonaux de la PBC.
+Art. 77) Le Département de la justice, de la sécurité et de la culture (ci-après:
+le département) désigne les instructeurs cantonaux de la PBC.
 Art. 88) 1Le service de la sécurité civile et militaire assure l'organisation des
 cours d'introduction à la protection civile et, avec les instructeurs cantonaux de
 la PBC, les cours d'introduction à la PBC.
@@ -115,24 +116,23 @@ protection civile, ainsi qu'un responsable de l'instruction du personnel de la
 PBC.
 
 7)
+
 8)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 510.1
-Art. 109) 1Le Département des finances et le Département de l’éducation, de
-la culture et des sports sont chargés de l'application du présent arrêté, qui
+Art. 10 1Le département est chargé de l'application du présent arrêté, qui
 entre immédiatement en vigueur.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-9)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 3
