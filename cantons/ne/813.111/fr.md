@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.111"
 title: "Règlement d'organisation de la commission tripartite chargée de l'observation du marché du travail"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57881/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57883/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10954"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ de la commission tripartite
 chargée de l'observation du marché du travail
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'accord entre, d'une part, la Confédération suisse et, d'autre part, la
@@ -61,7 +62,9 @@ Art. 3 1Le président ou, en cas d’empêchement, le président suppléant fixe
 l'ordre du jour, convoque et dirige les séances de la commission et du bureau
 et règle les affaires courantes.
 
-FO 2004 No 43
+o
+
+FO 2004 N 43
 1)
 RS 0.142.112.681
 2)
@@ -254,7 +257,8 @@ Le secrétaire et un représentant du service juridique assistent aux séances.
 Financement
 
 Art. 187) 1Le financement de la commission est assuré par le Conseil d'Etat,
-sur la base d'un budget annuel du Département de l'économie.
+sur la base d'un budget annuel du Département de l'économie et de l'action
+sociale (ci-après: le département).
 2
 
 Le bureau est consulté lors de l'élaboration du budget.
@@ -262,7 +266,7 @@ Le bureau est consulté lors de l'élaboration du budget.
 3
 
 Le financement de rapports d'experts au sens de l'article 15, alinéa 4, doit être
-approuvé, pour chaque mandat, par le Département de l'économie.
+approuvé, pour chaque mandat, par le département.
 Entrée en vigueur
 et publication
 
@@ -277,4 +281,7 @@ neuchâteloise.
 
 4
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte. la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
