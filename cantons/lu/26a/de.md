@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "26a"
 title: "Informatikverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/61942/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61944/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11705"
 format: "pdf"
 ---
 
 Nr. 26a
 Informatikverordnung
-vom 1. Juli 2008* (Stand 1. Januar 2010)
+vom 1. Juli 2008* (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf die §§ 2 Absatz 2, 17 Absatz 2 und 21 Absatz 1 des Informatikgesetzes vom
@@ -39,7 +39,7 @@ Diese Verordnung gilt für die kantonale Verwaltung (einschliesslich kantonaler 
 
 2
 
-Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung, die Luzerner Pensionskasse, die Lustat Statistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Lu-
+Ausgenommen sind die Ausgleichskasse Luzern, die IV-Stelle Luzern, die Arbeitslosenkasse, die Gebäudeversicherung Luzern, die Luzerner Pensionskasse, die Lustat Sta-
 
 * G 2008 313
 1
@@ -47,7 +47,7 @@ SRL Nr. 26
 2
 SRL Nr. 38
 3
-SRL Nr. 38c
+SRL Nr. 26c (bis 28. Februar 2009 Nr. 38c)
 4
 SRL Nr. 39b
 
@@ -55,7 +55,7 @@ SRL Nr. 39b
 
 Nr. 26a
 
-zerner Psychiatrie), die im Rahmen eines Konkordats geführten Hochschulen und Fachhochschulen sowie die Universität. 5
+tistik Luzern, der Verkehrsverbund Luzern, die kantonalen Spitäler (Luzerner Kantonsspital, Luzerner Psychiatrie), die Pädagogische Hochschule Luzern und die Universität. 5
 3
 
 Sie gilt jedoch auch für die in Absatz 2 genannten sowie für weitere Stellen und Körperschaften, soweit diese Informatikmittel des Kantons Luzern benutzen.
@@ -97,10 +97,11 @@ Die Departementsinformatik umfasst
 a. die Gestaltung der Geschäftsprozesse und deren Unterstützung durch Informatikanwendungen,
 b. die Verarbeitung der zur Aufgabenerfüllung notwendigen Informationen,
 c. die Ausgestaltung und den Einsatz von Fachanwendungen.
+
 5
-Fassung gemäss Verordnung über den öffentlichen Verkehr vom 20. Oktober 2009, in Kraft seit dem
-1. Januar 2010 (G 2009 309).
 6
+
+Fassung gemäss Änderung vom 21. Mai 2013, in Kraft seit dem 1. August 2013 (G 2013 266).
 SRL Nr. 26. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
 Nr. 26a
@@ -184,7 +185,9 @@ Strategische Informatikinitiativen
 Strategische Informatikinitiativen unterstützen die Ziele der Konzerninformatik und
 können mittels mehrerer Projekte und weiterer Aktivitäten umgesetzt werden.
 2
+
 Der Regierungsrat beschliesst die Durchführung von strategischen Informatikinitiativen.
+
 3
 
 Die DIN bewirtschaftet die strategischen Informatikinitiativen.
@@ -334,6 +337,7 @@ Aufhebung eines Erlasses
 Die Informatikverordnung vom 10. Dezember 2002 7 wird aufgehoben.
 
 § 28
+
 Inkrafttreten
 Die Verordnung tritt am 1. August 2008 in Kraft. Sie ist zu veröffentlichen.
 
