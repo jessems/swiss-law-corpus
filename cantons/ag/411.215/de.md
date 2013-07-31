@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "411.215"
 title: "Verordnung über die Weiterbildung der Lehrpersonen"
 lang: "de"
-version: "2011-08-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.215/versions/1122/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/411.215/versions/1807/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1238"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Weiterbildung der Lehrpersonen
 
 (Weiterbildungsverordnung Lehrpersonen)
 
-Vom 15.11.2006 (Stand 01.08.2011)
+Vom 15.11.2006 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -67,7 +67,7 @@ beschliesst:
 
 ###### § 6 Rückerstattungspflicht
 
-<sup>1</sup> Eine anteilsmässige Rückerstattung der Weiterbildungskosten an den Kanton haben Lehrpersonen zu leisten, die vor Ablauf der Verpflichtungszeit nicht mehr an einem öffentlichen Kindergarten oder einer öffentlichen Schule im Kanton Aargau unterrichten, sofern
+<sup>1</sup> Eine anteilsmässige Rückerstattung der Weiterbildungskosten an den Kanton haben Lehrpersonen zu leisten, die vor Ablauf der Verpflichtungszeit nicht mehr an einer öffentlichen Schule im Kanton Aargau unterrichten, sofern \*
 
 - a) sie selbst kündigen,
 - b) das Arbeitsverhältnis gemäss den §§ 10 Abs. 1, 11 Abs. 1 lit. c oder 12 GAL durch die Anstellungsbehörde aufgelöst wird.
@@ -75,7 +75,7 @@ beschliesst:
 <sup>2</sup> Keine Rückerstattung muss geleistet werden
 
 - a) wenn es sich um angeordnete Weiterbildungen handelt,
-- b) bei Stellenwechsel innerhalb des Kantons Aargau von öffentlichen Kindergärten und Schulen an anerkannte Sonderschulen und Heime mit privatrechtlicher Trägerschaft oder an Privatschulen gemäss § 58 des Schulgesetzes vom 17. März 1981[^2].
+- b) \* bei Stellenwechsel innerhalb des Kantons Aargau von öffentlichen Schulen an anerkannte Sonderschulen und Heime mit privatrechtlicher Trägerschaft oder an Privatschulen gemäss § 58 des Schulgesetzes vom 17. März 1981[^2].
 
 ###### § 7 Verzicht auf Rückerstattung
 
@@ -97,7 +97,7 @@ beschliesst:
 
 <sup>2</sup> Bei Übernahme von Rückzahlungsverpflichtungen ist § 5 Abs. 1 sinngemäss anwendbar.
 
-# 2. Weiterbildung von Lehrpersonen an den Kindergärten und der Volksschule
+# 2. Weiterbildung von Lehrpersonen an der Volksschule \*
 
 ## 2.1. Allgemeines
 
@@ -132,7 +132,7 @@ beschliesst:
 <sup>1</sup> Das Departement Bildung, Kultur und Sport gewährt Lehrpersonen zwecks Intensivweiterbildung bezahlten Urlaub, wenn sie
 
 - a) mindestens 8 Jahre lang Unterricht im Kanton Aargau erteilt haben, wobei die Zeit als Mitglied einer Schulleitung angerechnet wird,
-- b) sich schriftlich bereit erklären, nach Abschluss der Intensivweiterbildung während einer gemäss § 5 berechneten Zeitdauer an einem öffentlichen Kindergarten beziehungsweise an einer Volksschule im Kanton Aargau zu unterrichten,
+- b) \* sich schriftlich bereit erklären, nach Abschluss der Intensivweiterbildung während einer gemäss § 5 berechneten Zeitdauer an der Volksschule im Kanton Aargau zu unterrichten,
 - c) das schriftliche Einverständnis ihrer Anstellungsbehörde zur Stellung des Urlaubsgesuchs vorlegen können,
 - d) die von der Anbieterin oder dem Anbieter der Intensivweiterbildung festgelegten Teilnahmevoraussetzungen erfüllen.
 
@@ -171,9 +171,9 @@ beschliesst:
 
 ###### § 19 Rahmenbedingungen
 
-<sup>1</sup> Die Anstellungsbehörde kann gemeinsame Weiterbildungen während der gemeinsamen Arbeitszeit und während der Unterrichtszeit im Rahmen ihrer Kompetenzhalbtage gemäss § 15 Abs. 3 und Abs. 3<sup>bis</sup> der Verordnung über die Volksschule vom 29. April 1985[^3] anordnen.
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Anstellungsbehörde darf jedoch für gemeinsame Weiterbildungen höchstens gleich viel Unterrichtszeit ausfallen lassen, wie sie für gemeinsame Arbeitszeit ansetzt. Pro Woche dürfen höchstens vier Halbtage in die Unterrichtszeit fallen.
+<sup>2</sup> Die Anstellungsbehörde darf für gemeinsame Weiterbildungen höchstens gleich viel Unterrichtszeit ausfallen lassen, wie sie in der unterrichtsfreien Zeit im Berufsfeld «Schule» ansetzt. Pro Woche dürfen höchstens vier Halbtage in die Unterrichtszeit fallen. \*
 
 ###### § 20 Hospitationstage
 
@@ -205,7 +205,7 @@ beschliesst:
 
 <sup>1</sup> Die Schulleitung spricht mit den Lehrpersonen deren konkrete Weiterbildungsvorhaben nach Massgabe der institutionellen und individuellen Bedürfnisse ab und schliesst die entsprechenden Vereinbarungen ab.
 
-<sup>2</sup> Teilzeitbeschäftigte haben dieselbe Weiterbildungsverpflichtung wie Vollzeitbeschäftigte. Die Anrechnung einer Weiterbildung an die gemeinsame und individuelle Arbeitszeit erfolgt bei den Teilzeitbeschäftigten proportional zum vereinbarten Beschäftigungsgrad.
+<sup>2</sup> … \*
 
 ###### § 25 Globalbudget; Kompetenzen der Schulleitung
 
@@ -274,14 +274,27 @@ Dr. Grünenfelder
 |---|---|---|---|---|
 | 15.11.2006 | 01.01.2007 | Erlass | Erstfassung | 2006 S. 259 |
 | 11.05.2011 | 01.08.2011 | § 12 Abs. 3 | aufgehoben | 2011/3-30 |
+| 27.06.2012 | 01.08.2013 | § 6 Abs. 1 | geändert | 2012/7-12 |
+| 27.06.2012 | 01.08.2013 | § 6 Abs. 2, lit. b) | geändert | 2012/7-12 |
+| 27.06.2012 | 01.08.2013 | Titel 2. | geändert | 2012/7-12 |
+| 27.06.2012 | 01.08.2013 | § 15 Abs. 1, lit. b) | geändert | 2012/7-12 |
+| 27.06.2012 | 01.08.2013 | § 19 Abs. 1 | aufgehoben | 2012/7-12 |
+| 27.06.2012 | 01.08.2013 | § 19 Abs. 2 | geändert | 2012/7-12 |
+| 27.06.2012 | 01.08.2013 | § 24 Abs. 2 | aufgehoben | 2012/7-12 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 15.11.2006 | 01.01.2007 | Erstfassung | 2006 S. 259 |
+| § 6 Abs. 1 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-12 |
+| § 6 Abs. 2, lit. b) | 27.06.2012 | 01.08.2013 | geändert | 2012/7-12 |
+| Titel 2. | 27.06.2012 | 01.08.2013 | geändert | 2012/7-12 |
 | § 12 Abs. 3 | 11.05.2011 | 01.08.2011 | aufgehoben | 2011/3-30 |
+| § 15 Abs. 1, lit. b) | 27.06.2012 | 01.08.2013 | geändert | 2012/7-12 |
+| § 19 Abs. 1 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-12 |
+| § 19 Abs. 2 | 27.06.2012 | 01.08.2013 | geändert | 2012/7-12 |
+| § 24 Abs. 2 | 27.06.2012 | 01.08.2013 | aufgehoben | 2012/7-12 |
 
 [^1]: SAR 411.200
 [^2]: SAR 401.100
-[^3]: SAR 421.311
