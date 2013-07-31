@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "831.30"
 title: "Règlement du fonds de désendettement et de prévention à l'endettement"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/61032/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61034/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11548"
 format: "pdf"
 ---
@@ -20,12 +20,11 @@ l'endettement
 
 Etat au
 er
-1 juillet 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide au désendettement et à la prévention de l'endettement, du
-1)
-29 septembre 1998 ;
+29 septembre 19981);
 sur la proposition du conseiller d'Etat, chef du Département des finances et
 des affaires sociales,
 arrête:
@@ -61,13 +60,11 @@ Art. 32) 1Le Conseil de fondation est composé de 11 à 13 membres nommés
 par le Conseil d'Etat et représentatifs des milieux intéressés.
 2
 
-Il est présidé par le conseiller d'Etat, chef du Département de la santé et des
-affaires sociales.
+Il est présidé par le conseiller d'Etat, chef du Département de l'économie et de
+l'action sociale (ci-après: le département).
 c) fonctionnement
 
-1
-
-Art. 4 Le Conseil de fondation prend ses décisions à la majorité des
+Art. 4 1Le Conseil de fondation prend ses décisions à la majorité des
 membres présents.
 2
 
@@ -79,18 +76,19 @@ FO 1999 N 63
 1)
 RSN 831.3
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 831.30
-1
-
 Comité de
 direction
 a) composition
 
-Art. 5 Le comité de direction est l'organe exécutif du fonds. Il est composé
+Art. 5 1Le comité de direction est l'organe exécutif du fonds. Il est composé
 de 5 membres nommés par le Conseil d'Etat qui en désigne également le
 président.
 
@@ -111,8 +109,8 @@ Il engage le fonds par la signature collective de deux de ses membres.
 
 c) fonctionnement
 
-Art. 6 1Le comité de direction ne peut prendre de décisions que si trois de
-ses membres au moins sont présents.
+Art. 6 1Le comité de direction ne peut prendre de décisions que si trois de ses
+membres au moins sont présents.
 2
 
 Il prend ses décisions à la majorité des membres présents.
@@ -136,8 +134,8 @@ Le service financier de l'Etat tient la comptabilité du fonds.
 
 2
 
-Il est également chargé de ses placements, ainsi que du recouvrement de
-ses prêts.
+Il est également chargé de ses placements, ainsi que du recouvrement de ses
+prêts.
 Contrôle des
 comptes
 
@@ -147,15 +145,13 @@ CHAPITRE 2
 Aide au désendettement et à la prévention de l'endettement
 Ayant droit
 
-1
-
-Art. 10 Des prêts préventifs de l'endettement ou de désendettement peuvent
+Art. 10 1Des prêts préventifs de l'endettement ou de désendettement peuvent
 être accordés à toute famille suisse ou au bénéfice d'une autorisation
 d'établissement, domiciliée dans le canton depuis une année au moins.
 2
 
-Aux mêmes conditions, des prêts peuvent être exceptionnellement accordés
-à des personnes seules.
+Aux mêmes conditions, des prêts peuvent être exceptionnellement accordés à
+des personnes seules.
 But des prêts
 
 Art. 11 Les prêts ont pour but l'assainissement total de la situation financière
@@ -169,11 +165,9 @@ Remboursement
 Art. 12 Les prêts sont en principe remboursables dans un délai maximum de
 cinq ans selon un plan établi préalablement.
 
-Conditions d'octroi Art. 13
+Conditions d'octroi
 
-1
-
-L'aide au désendettement et à la prévention de l'endettement revêt
+Art. 13 1L'aide au désendettement et à la prévention de l'endettement revêt
 un caractère subsidiaire.
 
 3)
@@ -205,8 +199,7 @@ liste dressée par le Conseil de fondation.
 
 Exceptionnellement le comité de direction, s'il le juge utile, peut entrer en
 matière sur une demande de prêt présentée par un service social ne figurant
-pas sur la liste de ceux reconnus mais offrant toutes les garanties
-nécessaires.
+pas sur la liste de ceux reconnus mais offrant toutes les garanties nécessaires.
 3
 
 La demande de prêt fournit des indications sur:
@@ -235,8 +228,8 @@ Il décide ensuite de l'octroi ou du refus du prêt sollicité.
 
 3
 
-Il peut en assortir l'octroi au respect de certaines conditions, notamment en
-ce qui concerne les modalités de remboursement et l'engagement de ne pas
+Il peut en assortir l'octroi au respect de certaines conditions, notamment en ce
+qui concerne les modalités de remboursement et l'engagement de ne pas
 contracter de nouvelles dettes.
 4
 
@@ -266,29 +259,23 @@ conditions fixées, le comité de direction peut, en tout temps, révoquer sa
 décision et réclamer le remboursement immédiat du prêt, au besoin par voie
 de poursuites.
 
-3
-
-831.30
 CHAPITRE 3
 Dispositions transitoires et finales
 Entrée en vigueur
 
-Art. 185) Le Département de la santé et des affaires sociales est chargé de
-l'exécution du présent règlement, qui entre en vigueur immédiatement et qui
-s'applique aux dossiers en cours.
+Art. 18 Le département est chargé de l'exécution du présent règlement, qui
+entre en vigueur immédiatement et qui s'applique aux dossiers en cours.
+3
 
+831.30
 Abrogation
 
-Art. 19 Le règlement du fonds de désendettement et de prévention sociale
-en faveur de la famille, du 6 juin 1994, est abrogé.
+Art. 19 Le règlement du fonds de désendettement et de prévention sociale en
+faveur de la famille, du 6 juin 1994, est abrogé.
 
 Publication
 
 Art. 20 Le présent règlement sera publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-5)
-
 4
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
