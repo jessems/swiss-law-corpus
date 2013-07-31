@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.21"
 title: "Besondere Bauverordnung I"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/125972/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/125975/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22549"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ als Richtlinien und Normalien jene, die für beachtlich erklärt werden.
 werden von einer Verbindlich- oder Beachtlicherklärung nur erfasst,
 wenn dies ausdrücklich bestimmt wird.
 
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 1
 
@@ -129,7 +129,7 @@ küchen sind zulässig.
 § 10. 1 Gemeinschaftsunterkünfte müssen neben Schlafräumen mit II. Gemeineiner der Belegung angemessenen Fläche in hinreichender Zahl, Grösse schaftsunterkünfte
 und Art enthalten:
 a. Kochgelegenheiten mit Wasseranschluss, sofern keine Gemeinschaftsverpflegung abgegeben wird,
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 3
 
@@ -215,7 +215,7 @@ Wärmeschutz gewähren für Bauten und Anlagen, die auf weniger als
 10 °C aktiv beheizt werden oder die für höchstens drei Jahre bewilligt
 werden.
 
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 5
 
@@ -299,7 +299,7 @@ nur dann direkt-elektrisch erwärmt werden, wenn es52
 a. während der Heizperiode mit dem Wärmeerzeuger für die Raumheizung erwärmt oder vorgewärmt wird oder
 b. zu einem wesentlichen Anteil mittels erneuerbarer Energie oder
 nicht anders nutzbarer Abwärme erwärmt oder vorgewärmt wird.
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 7
 
@@ -381,7 +381,7 @@ k.33 heb- und versenkbare Podien für ausschliesslich szenische Verwendung in B�
 Beförderungsanlage gelten folgende Anforderungen:
 a. Vorgängig sind die technischen Unterlagen sowie eine Erklärung
 beizubringen, welche die gemäss dem Stand der Technik angewendeten technischen Vorschriften, Normen oder Spezifikationen verbindlich aufführt.
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 9
 
@@ -462,7 +462,7 @@ Belüftung auszurüsten.
 2 Erleichterungen sind in begründeten Fällen zulässig. Es dürfen
 dadurch keine hygienischen Missstände auftreten.
 
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 11
 
@@ -550,7 +550,7 @@ vereinfachten Nachweis Standardlösungen festlegen.
 leistung von 2 Megawatt oder mehr können unter Berücksichtigung Wärmekraftvon Umweltverträglichkeit, Wirtschaftlichkeit und betrieblicher Gege- kopplungsanlagen59
 benheiten mit der Auflage zur Erstellung einer Wärmekraftkopplungsanlage verbunden werden.
 
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 13
 
@@ -632,7 +632,7 @@ Feuerungen mit einer Leistung von 350 kW bis 1000 kW, die bis
 der Feuerungskontrollen der Baudirektion in den Jahren 2005 und 2006
 den Gemeinden zur Kontrolle und Bewilligung übertragen.
 
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 15
 
@@ -694,7 +694,8 @@ Besondere Bauverordnung I (BBV I)
 2.6255
 2.741
 2.7141
-2.7248
+2.7262
+
 2.7356
 2.847
 2.8147
@@ -713,8 +714,8 @@ SN 509 430)
 Verwertungsregel für die Entsorgung von belasteten Bauabfällen im Kanton Zürich, Ausgabe Mai 2005
 Abwasserentsorgung
 Empfehlung SIA 431, Ausgabe 1997, Entwässerung von Baustellen (Norm SN 509 431)
-Norm VSA/SSIV, Planung und Erstellung von Anlagen für die
-Liegenschaftsentwässerung, Ausgabe 2002 (Norm SN 592 000)
+Norm VSA/suissetec, Anlagen für die Liegenschaftsentwässerung – Planung und Ausführung, Ausgabe 2012 (Norm SN
+592 000)
 Richtlinie VSA, Regenwasserentsorgung, Ausgabe 2002, mit
 Update 2008
 Luftreinhaltung
@@ -731,13 +732,11 @@ unterstellt:
 a. die Bestimmungen über die Abschirmung von Gebäuden gegen äusseren und inneren Lärm (§§ 13–14);
 3.249
 
-1. 7. 13 - 81
-
 (im Fachbereich Wärmedämmung)
 a.53 die Bestimmungen über den Wärmeschutz von Bauten
 und Anlagen (§§ 15, 16 Abs. 1 lit. a, 18 und Wärmedämmvorschriften),
-b.61 die Bestimmungen über den Höchstanteil an nichterneuerbaren Energien (§ 47 a, § 10 a EnerG7 und die entsprechenden Bestimmungen der Wärmedämmvorschriften),
-sofern die Zielerreichung ausschliesslich mittels Mass-
+
+1. 10. 13 - 82
 
 17
 
@@ -745,7 +744,8 @@ sofern die Zielerreichung ausschliesslich mittels Mass-
 
 Besondere Bauverordnung I (BBV I)
 
-nahmen an der Wärmedämmung erfolgt; sind zur Zielerreichung auch andere Massnahmen erforderlich, gilt
+b.61 die Bestimmungen über den Höchstanteil an nichterneuerbaren Energien (§ 47 a, § 10 a EnerG7 und die entsprechenden Bestimmungen der Wärmedämmvorschriften),
+sofern die Zielerreichung ausschliesslich mittels Massnahmen an der Wärmedämmung erfolgt; sind zur Zielerreichung auch andere Massnahmen erforderlich, gilt
 die Bestätigung nur in Kombination mit der Bestätigung
 der entsprechenden Fachbereiche;
 3.342
@@ -765,8 +765,7 @@ Bundes8),
 61
 d. die Bestimmungen über die Installationspflicht von Messgeräten zur Erfassung des individuellen Wärmeverbrauchs
 (§§ 42–43 sowie § 9 EnerG7),
-61
-e. die Bestimmungen über ortsfeste elektrische Widerstandsheizungen (§ 45 a sowie § 10 b EnerG7), beheizte Freiluftschwimmbäder (§ 46 sowie § 12 Abs. 3 und 4 EnerG7),
+e.61 die Bestimmungen über ortsfeste elektrische Widerstandsheizungen (§ 45 a sowie § 10 b EnerG7), beheizte Freiluftschwimmbäder (§ 46 sowie § 12 Abs. 3 und 4 EnerG7),
 Heizungen im Freien (§ 46 a sowie § 12 Abs. 1 und 2
 EnerG7), und Elektrizitätserzeugungsanlagen (§ 12 b
 EnerG7),
@@ -777,51 +776,57 @@ auch andere Massnahmen erforderlich, gilt die Bestätigung nur in Kombination mi
 a.61 die Bestimmungen über Klima- und Belüftungsanlagen
 (§§ 29, 30, 37, 45 Abs. 2 und 3, 48 c sowie Anhang Ziff. 1.2
 und 2.3),
-b.52 die Bestimmungen über den Wärmeschutz von Bauten
-und Anlagen (§§ 15, 16 Abs. 1 lit. c, 18 und Wärmedämmvorschriften),
-c.61 die Bestimmungen über den Höchstanteil an nichterneuerbaren Energien (§ 47 a, § 10 a EnerG7 und die entsprechenden Bestimmungen der Wärmedämmvorschriften),
 
 Besondere Bauverordnung I (BBV I)
 
-700.21
+3.4.242
 
+b.52 die Bestimmungen über den Wärmeschutz von Bauten
+und Anlagen (§§ 15, 16 Abs. 1 lit. c, 18 und Wärmedämmvorschriften),
+c.61 die Bestimmungen über den Höchstanteil an nichterneuerbaren Energien (§ 47 a, § 10 a EnerG7 und die entsprechenden Bestimmungen der Wärmedämmvorschriften),
 sofern die Zielerreichung ausschliesslich mittels lüftungstechnischer Massnahmen erfolgt; sind zur Zielerreichung
 auch andere Massnahmen erforderlich, gilt die Bestätigung nur in Kombination mit der Bestätigung der entsprechenden Fachbereiche,
 d. die Bestimmungen über Abluftanlagen von Wirtschaftsküchen (§ 41 sowie Anhang Ziff. 2.25);
 (im Fachbereich Beleuchtungsanlagen)
 a.61 die Bestimmungen über Beleuchtungsanlagen (§§ 29
 Abs. 1 und 45 Abs. 3 sowie Anhang Ziff. 1.2);
-
-3.4.242
-
-3.5
-
 . . .57
 
-3.648
+3.5
+3.6
+
+700.21
+
+48
+
+3.762
+
+3.862
 
 (im Fachbereich Industrieabwasser und Industrieabfall)
-a. die Bestimmungen über Behandlung und Ableitung von
+a.62 die Bestimmungen über Behandlung und Ableitung von
 Industrieabwasser (Art. 7 und 12 Gewässerschutzgesetz10,
-Art. 6 f. Gewässerschutzverordnung11 sowie Anhang
-Ziff. 2.4.1 BVV),
+Art. 6 und 7 Gewässerschutzverordnung11 sowie Anhang
+Ziff. 2.4 BVV),
 b. die Bestimmungen über Entstehung, Lagerung und Entsorgung von Abfällen (Art. 30 ff. Umweltschutzgesetz9
 sowie Anhang Ziff. 5.5 BVV);
-
-3.748
-
 (im Fachbereich Löschwasserrückhaltung und Güterumschlagplätze)
 a. die Bestimmungen über die Löschwasserrückhaltung
 (Art. 16 Gewässerschutzverordnung11 sowie Anhang
-Ziff. 2.4.3 BVV),
-b. die Bestimmungen über Absicherung von Güterumschlagplätzen (Art. 16 Gewässerschutzverordnung11 sowie Anhang Ziff. 2.4.2 BVV);
-
-3.848
-
+Ziff. 2.4 BVV),
+b. die Bestimmungen über Absicherung von Güterumschlagplätzen (Art. 16 Gewässerschutzverordnung11 sowie Anhang Ziff. 2.4 BVV);
 (im Fachbereich Lager- und Betriebsanlagen sowie Gebindelager)
-a. die Bestimmungen über Lager- und Betriebsanlagen
-sowie Gebindelager mit wassergefährdenden Flüssigkeiten (Art. 22 ff. Gewässerschutzgesetz10 sowie Anhang
-Ziff. 2.8 BVV);
+a. die Bestimmungen über Lager- und Betriebsanlagen sowie Gebindelager mit wassergefährdenden Flüssigkeiten
+(Art. 22 ff. Gewässerschutzgesetz10 sowie Anhang Ziff. 2.5
+BVV);
+
+1. 10. 13 - 82
+
+19
+
+700.21
+
+Besondere Bauverordnung I (BBV I)
 
 3.948
 
@@ -831,16 +836,7 @@ a. die Bestimmungen über Liegenschaftsentwässerung bei
 Industrie und Gewerbe (Art. 7 Gewässerschutzgesetz10
 und Anhang Ziff. 2.1 und 2.2 BVV);
 
-1. 7. 13 - 81
-
-19
-
-700.21
 3.1055
-
-1
-
-Besondere Bauverordnung I (BBV I)
 
 (Fachbereich Entsorgung beim Bauen auf belasteten Standorten)
 a. die Bestimmungen über die Vermeidung und Entsorgung
@@ -853,6 +849,8 @@ b. die Bestimmungen über Erstellung und Änderungen von
 Bauten und Anlagen auf belasteten Standorten (Art. 3, 5
 und 24 Altlasten-Verordnung vom 26. August 199815, § 236
 Abs. 1 PBG2 sowie Anhang Ziff. 1.7 Bauverfahrensverordnung vom 3. Dezember 19975).
+
+1
 
 OS 48, 184.
 LS 700.1.
@@ -870,8 +868,6 @@ LS 700.1.
 14 SR 814.610.
 15 SR 814.680.
 16 SR 814.911.
-17 Text siehe OS 48, 193 und 194.
-18 In Kraft seit 1. Januar 1982 (OS 48, 303).
 2
 
 20
@@ -880,9 +876,11 @@ Besondere Bauverordnung I (BBV I)
 
 700.21
 
-19
+17
 
-Eingefügt durch RRB vom 6. November 1985 (OS 49, 553). Bisherige §§ 42–
+Text siehe OS 48, 193 und 194.
+In Kraft seit 1. Januar 1982 (OS 48, 303).
+19 Eingefügt durch RRB vom 6. November 1985 (OS 49, 553). Bisherige §§ 42–
 44 werden §§ 50–52.
 20 Eingefügt durch RRB vom 6. November 1985 (OS 49, 553). In Kraft seit 1. Juli
 1986 (OS 49, 557). Bisher VIII. Teil, §§ 42–44.
@@ -924,19 +922,20 @@ Eingefügt durch RRB vom 6. November 1985 (OS 49, 553). Bisherige §§ 42–
 1997.
 40 Fassung gemäss RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober
 1997.
-41 Eingefügt durch RRB vom 2. Juli 1997 (OS 54, 132). In Kraft seit 1. August
-1997.
+18
 
-1. 7. 13 - 81
+1. 10. 13 - 82
 
 21
 
 700.21
-42
+41
 
 Besondere Bauverordnung I (BBV I)
 
-Fassung gemäss RRB vom 3. Februar 1999 (OS 55, 108). In Kraft seit 1. April
+Eingefügt durch RRB vom 2. Juli 1997 (OS 54, 132). In Kraft seit 1. August
+1997.
+42 Fassung gemäss RRB vom 3. Februar 1999 (OS 55, 108). In Kraft seit 1. April
 1999.
 43 Eingefügt durch RRB vom 12. Dezember 2001 (OS 57, 119). In Kraft seit
 1. März 2002.
@@ -975,5 +974,7 @@ seit 1. Juni 2013.
 Kraft seit 1. Juni 2013.
 61 Fassung gemäss RRB vom 27. Februar 2013 (OS 68, 192; ABl 2013-03-08). In
 Kraft seit 1. Juni 2013.
+62 Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 236; ABl 2013-06-07). In Kraft
+seit 1. August 2013.
 
 22
