@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.510.2"
 title: "Arrêté concernant l'intégration des élèves externes dans les écoles publiques"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/60790/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60793/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11506"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ août
 2003
 
 Arrêté
-concernant l'intégration des élèves externes
-dans les écoles publiques
+concernant l'intégration des élèves externes dans les
+écoles publiques
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les autorités scolaires, du 18 octobre 19831);
@@ -56,9 +56,9 @@ scolaire hors du canton ou dans l'enseignement privé entre dans la section de
 l'école secondaire correspondant aux dernières conditions de promotion et
 d'orientation obtenues dans l'enseignement officiel.
 Art. 33) Les décisions en matière d'intégration peuvent faire l'objet d'un
-recours auprès du Département de l'éducation, de la culture et des sports (ciaprès: le département) puis au Tribunal cantonal, conformément à la loi sur la
-procédure et la juridiction administratives.
-
+recours auprès du Département de l'éducation et de la famille (ci-après: le
+département) puis au Tribunal cantonal, conformément à la loi sur la procédure
+et la juridiction administratives.
 o
 
 FO 2003 N 66
@@ -67,9 +67,12 @@ RSN 410.23
 2)
 RSN 410.10
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010 N°45)
 er
-avec effet au 1 janvier 2011
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 45) avec effet au 1 janvier 2011. La
+désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
