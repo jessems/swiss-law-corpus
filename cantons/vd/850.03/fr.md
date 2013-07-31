@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "850.03"
 title: "LOI sur l'harmonisation et la coordination de l'octroi des prestations sociales et d'aide à la formation et au logement cantonales vaudoises"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/136109/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/136117/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24295"
 format: "pdf"
 ---
 
-Adopté le 09.11.2010, entrée en vigueur le 01.01.2013 - Etat au 01.01.2013 (en vigueur)
+Adopté le 09.11.2010, entrée en vigueur le 01.01.2013 - Etat au 01.08.2013 (en vigueur)
 
 LOI
 850.03
@@ -34,45 +34,30 @@ La présente loi a pour but d'harmoniser les éléments pris en considération d
 aux prestations sociales et d'aide à la formation et au logement cantonales, soumises à condition de revenu et définies à
 l'article 2.
 2
-
 A cet effet, la loi définit les principes régissant :
-a.
-b.
-c.
-d.
-e.
-
-la hiérarchisation des prestations catégorielles (art. 4) ;
-le lien entre l'octroi des prestations catégorielles et circonstancielles (art. 4 et 5) ;
-le revenu déterminant unifié (art. 6 à 8) ;
-l'unité économique de référence (art. 9 et 10) ;
-la base centralisée de données sociales et la protection des données (art. 11 et ss).
-
+a. la hiérarchisation des prestations catégorielles (art. 4) ;
+b. le lien entre l'octroi des prestations catégorielles et circonstancielles (art. 4 et 5) ;
+c. le revenu déterminant unifié (art. 6 à 8) ;
+d. l'unité économique de référence (art. 9 et 10) ;
+e. la base centralisée de données sociales et la protection des données (art. 11 et ss).
 Art. 2
 Champ d'application
 1
 La présente loi s'applique aux prestations suivantes :
-a.
-
-b.
-
-prestations catégorielles :
+a. prestations catégorielles :
 – subsides aux primes de l'assurance-maladie ;
 – aide individuelle au logement ;
 – avances sur pensions alimentaires ;
-– aides aux études et à la formation professionnelle, à l'exception des frais d'étude, d'écolage et de matériel
-d'étude (en vigueur au 01.08.2014).
-prestations circonstancielles :
-– prestations d'aide et de maintien à domicile au sens de l'article 4a de la loi sur l'aide aux personnes
-recourant à l'action médico-sociale A ;
+– aides aux études et à la formation professionnelle, à l'exception des frais d'étude, d'écolage et de matériel d'étude.
+b. prestations circonstancielles :
+– prestations d'aide et de maintien à domicile au sens de l'article 4a de la loi sur l'aide aux personnes recourant à
+l'action médico-socialeB ;
 – allocation en faveur des familles s'occupant d'un mineur handicapé à domicile ;
 – allocations maternité cantonales ;
-– contributions aux coûts d'accompagnement de mineurs dans le milieu familial ou placés hors milieu
-familial ;
+– contributions aux coûts d'accompagnement de mineurs dans le milieu familial ou placés hors milieu familial ;
 – attribution d'un logement liée à l'aide à la pierre ;
 – aide individuelle à l'hébergement des personnes handicapées ou en grandes difficultés sociales ;
-– offre d'accueil de jour des enfants (en vigueur au 01.08.2015).
-
+– offre d'accueil de jour des enfants (en vigueur au 01.08.2018).
 Art. 3
 Terminologie
 1
@@ -88,19 +73,17 @@ Art. 4
 Prestations catégorielles
 1
 L'examen du droit aux prestations catégorielles s'effectue dans l'ordre établi à l'article 2, lettre a).
+2
+Pour le calcul du droit à une prestation catégorielle, le revenu déterminant résultant des prestations catégorielles
+précédentes, auxquelles le titulaire peut prétendre ou qui lui ont été octroyées, est pris en compte.
+3
+Il revient au titulaire du droit de demander l'obtention des prestations catégorielles identifiées et communiquées par les
+autorités d'application au terme de l'examen évoqué à l'alinéa 1.
 
 850.03
 
 L. sur l'harmonisation des prestations sociales
 
-2
-
-Pour le calcul du droit à une prestation catégorielle, le revenu déterminant résultant des prestations catégorielles
-précédentes, auxquelles le titulaire peut prétendre ou qui lui ont été octroyées, est pris en compte.
-3
-
-Il revient au titulaire du droit de demander l'obtention des prestations catégorielles identifiées et communiquées par les
-autorités d'application au terme de l'examen évoqué à l'alinéa 1.
 Art. 5
 Prestations circonstancielles
 1
@@ -115,29 +98,20 @@ Revenu déterminant unifié
 1
 Le revenu déterminant unifié sert de base pour le calcul du droit à une prestation au sens de la présente loi.
 2
-
 Il est constitué comme suit :
-a.
-
-b.
-
-du revenu net au sens de la loi sur les impôts directs cantonaux (ci-après : LI) A, majoré des montants affectés
-aux formes reconnues de prévoyance individuelle liée (3e pilier A), ainsi que du montant net dépassant les
-déductions forfaitaires pour frais d'entretien d'immeubles et investissements destinés à économiser l'énergie et à
-ménager l'environnement ;
-d'un quinzième de la fortune imposable au sens de la LI.
-
+a. du revenu net au sens de la loi sur les impôts directs cantonaux (ci-après : LI) A, majoré des montants affectés aux
+formes reconnues de prévoyance individuelle liée (3e pilier A), ainsi que du montant net dépassant les déductions
+forfaitaires pour frais d'entretien d'immeubles et investissements destinés à économiser l'énergie et à ménager
+l'environnement ;
+b. d'un quinzième de la fortune imposable au sens de la LI.
 3
-
 La législation spéciale peut tenir compte du fait que la personne titulaire du droit s'est dessaisie d'éléments de revenu ou
 de fortune sans contrepartie équitable ou qu'elle a renoncé à des éléments de revenu en ne mettant pas toute sa capacité de
 gain à contribution.
 4
-
 La législation régissant les prestations circonstancielles peut prendre en compte pour le calcul du revenu déterminant les
 charges non reconnues par la LI.
 5
-
 Le Conseil d'Etat règle le calcul du revenu déterminant des personnes ne disposant pas de taxation fiscale, notamment les
 contribuables imposés à la source, ainsi que des personnes disposant d'une taxation non entrée en force ou taxées d'office.
 Art. 7
@@ -152,7 +126,6 @@ Période fiscale de référence
 La période fiscale de référence pour le revenu au sens de l'article 6, alinéa 1 est celle pour laquelle la décision de taxation
 définitive la plus récente est disponible.
 2
-
 En présence d'une situation financière réelle s'écartant sensiblement de la dernière décision de taxation disponible,
 l'autorité peut, pour des motifs d'équité, se baser sur une déclaration fournie par la personne titulaire du droit et fondée sur
 des pièces justificatives permettant d'établir le revenu déterminant au sens de l'article 6. La législation spéciale précise dans
@@ -166,27 +139,16 @@ Art. 10
 Etendue
 1
 L'unité économique de référence comprend :
-a.
-b.
-c.
-d.
-e.
+a. la personne titulaire du droit ;
+b. le conjoint ;
+c. le partenaire enregistré au sens des lois fédérale Aet cantonale sur le partenariat enregistré B ;
+d. le partenaire vivant en ménage commun avec la personne titulaire du droit ;
+e. les enfants majeurs économiquement dépendants, en lien de filiation avec la personne titulaire du droit, son conjoint,
+son partenaire enregistré ou la personne avec qui elle vit en ménage commun.
 2
-
-la personne titulaire du droit ;
-le conjoint ;
-le partenaire enregistré au sens des lois fédérale Aet cantonale sur le partenariat enregistré B ;
-le partenaire vivant en ménage commun avec la personne titulaire du droit ;
-les enfants majeurs économiquement dépendants, en lien de filiation avec la personne titulaire du droit, son
-conjoint, son partenaire enregistré ou la personne avec qui elle vit en ménage commun.
-
 La législation spéciale peut prévoir des exceptions à l'étendue de l'unité économique de référence de l'alinéa 1.
 
-Politique et organisation sociale
-
 Chapitre IV
-
-850.03
 
 Base centralisée de données sociales et protection des données
 
@@ -195,19 +157,21 @@ Contenu de la base de données
 1
 Les données nécessaires à l'application de la présente loi sont gérées par une base centralisée de données.
 2
-
 Elle répertorie, pour les prestations requises et octroyées au sens de la présente loi, la composition des unités économiques
 de référence, le revenu déterminant unifié ainsi que les autres éléments financiers nécessaires pour le calcul du revenu
 déterminant de la prestation demandée et renseigne sur les prestations exigibles, requises et obtenues.
 3
-
 Elle répertorie les coordonnées personnelles des personnes faisant partie d'une unité économique de référence, les
 prestations financières relevant du revenu d'insertion, ainsi que sur les prestations complémentaires AVS/AI, sous réserve
 de l'article 12, alinéa 4.
 4
-
 Dans le cadre de l'échange des données, les autorités mentionnées à l'article 12 sont habilitées à utiliser systématiquement
 le numéro d'assuré au sens de l'article 50e de la loi fédérale sur l'assurance-vieillesse et survivants A.
+
+Politique et organisation sociale
+
+850.03
+
 Art. 12
 Traitement des données
 1
@@ -216,24 +180,20 @@ l'intermédiaire de la base centralisée des données, les données mentionnées
 ces données à la base centralisée et peuvent accéder à ces données par le biais d'une procédure d'appel. Les autorités
 d'application de la loi sur la protection des mineurs Ane communiquent pas de données.
 2
-
 Les autorités d'application de la loi sur l'action sociale vaudoise B, de l'assistance judiciaire Cet des prestations
 complémentaires cantonales pour familles Dont également accès aux données nécessaires pour l'accomplissement de leurs
 tâches.
 3
-
 L'Administration cantonale des impôts, le Service cantonal en charge des relations avec la Confédération en matière de
 registres des habitants et autres registres de personnes au sens de l'article 9 de la loi fédérale sur l'harmonisation des
 registres E, les autorités d'application de la loi sur l'action sociale vaudoise Fet la Caisse cantonale vaudoise de
 compensation de l'assurance-vieillesse et survivants, communiquent à la base centralisée les données nécessaires à
 déterminer le droit aux prestations. Le secret fiscal est levé à cet égard.
 4
-
 La Caisse cantonale vaudoise de compensation de l'assurance-vieillesse et survivants communique à la base centralisée les
 informations sur les prestations complémentaires dans les conditions posées par l'article 50a de la loi fédérale sur
 l'assurance-vieillesse et survivants G.
 5
-
 Les organes responsables pour l'organisation, la gestion et l'exploitation de la base centralisée de données ont accès à cette
 base et exploitent les données y répertoriées pour l'exécution de leurs tâches.
 Art. 13
@@ -243,11 +203,8 @@ Les utilisateurs appartenant aux autorités cantonales et communales ayant accè
 limitent le traitement des données à ce qui est strictement nécessaire à l'accomplissement de leurs tâches qui leur sont
 assignées par la loi.
 2
-
 Le nombre des utilisateurs et leurs droits d'accès et de modification des données sont définis en fonction de leurs besoins.
-
 3
-
 Sous réserve de leur traitement nécessaire en vertu de l'article 12, les utilisateurs traitent les données, par rapport à des
 tiers, de manière confidentielle.
 Art. 14
@@ -256,32 +213,18 @@ Information et consultation des données
 Les autorités citées à l'article 12, alinéa 1 informent les personnes dont des données sont traitées, sur l'utilisation de ces
 données dans le cadre du système de la base centralisée.
 2
-
 Les personnes dont des données sont traitées dans le cadre du système de la base centralisée, ont accès aux données les
 concernant.
 Art. 15
 Délégation
 1
 Le Conseil d'Etat règle les éléments suivants :
-a.
-
-b.
-c.
-d.
-
-il précise quelles données sont saisissables par le biais de la base centralisée et quels sont, pour les autorités
-concernées, les droits d'accès aux données et de traitement de ces dernières ; il prévoit des règles de
-confidentialité ;
-il précise le processus de transmission des données à la base centralisée de données ;
-il règle la sécurité des données, leur archivage et leur destruction ;
-il désigne les organes responsables pour l'organisation, la gestion et l'exploitation de la base centralisée, ainsi
-
-850.03
-
-L. sur l'harmonisation des prestations sociales
-
-que l'organe de conciliation en cas de différends entre autorités d'application au sujet de données de la base
-centralisée.
+a. il précise quelles données sont saisissables par le biais de la base centralisée et quels sont, pour les autorités
+concernées, les droits d'accès aux données et de traitement de ces dernières ; il prévoit des règles de confidentialité ;
+b. il précise le processus de transmission des données à la base centralisée de données ;
+c. il règle la sécurité des données, leur archivage et leur destruction ;
+d. il désigne les organes responsables pour l'organisation, la gestion et l'exploitation de la base centralisée, ainsi que
+l'organe de conciliation en cas de différends entre autorités d'application au sujet de données de la base centralisée.
 Art. 16
 Loi sur la protection des données
 1
@@ -295,23 +238,28 @@ Art. 17
 Mise en application de la loi
 1
 Dès son entrée en vigueur, la présente loi est applicable aux demandes pendantes de prestations au sens de l'article 2.
+(Entrée en vigueur différée)A
 Art. 18
 Evaluation
 1
 Les effets de la présente loi sont évalués deux ans après son entrée en vigueur, puis tous les cinq ans par une instance
 extérieure désignée par le Conseil d'Etat.
 2
-
 Le Conseil d'Etat présente au Grand Conseil un rapport communiquant les résultats de cette évaluation.
-
 Art. 19
 Entrée en vigueur
 1
-Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1,
-lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
+Le règlement des litiges qui pourraient survenir entre cantons signataires dans le cadre de l’application du présent accord
+intervient selon la procédure définie dans l’accord-cadre du 24 juin 2005 pour la collaboration intercantonale assortie d’une
+compensation des charges (accord-cadre, ACI)A.
+
+850.03
+Entrée en vigueur : 01.01.2013
+
+L. sur l'harmonisation des prestations sociales
 
 en vigueur
-Etat au 01.01.2013
+Etat au 01.08.2013
 
 Tableau des modifications ( LHPS )
 
@@ -335,7 +283,7 @@ intr. diff. le 09.11.2010
 
 (RA/FAO 23.11.2010)
 
-ev le 01.08.2014
+ev le 01.08.2013
 
 (RA/FAO 05.07.2013)
 Actes liés
@@ -347,6 +295,7 @@ Alinéa(s)
 1 a tt4
 
 En vigueur le
+01.04.2016
 
 Etat
 Introduction
@@ -357,11 +306,55 @@ historique
 
 1 b tt7
 
-01.08.2015
+01.08.2018
 
 Introduction
 
 historique
+
+11
+
+Introduction
+
+historique
+
+12
+
+Introduction
+
+historique
+
+13
+
+Introduction
+
+historique
+
+14
+
+Introduction
+
+historique
+
+15
+
+Introduction
+
+historique
+
+16
+
+Introduction
+
+historique
+
+Introduction
+
+historique
+
+17
+
+Inconnue
 
 850.03
 
@@ -376,7 +369,7 @@ d'aide à la formation et au logement cantonales vaudoises (LHPS)
 du 09.11.2010
 
 Art. 2 lien vers article
-Comm. A : Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale ( RSV 850.11)
+Comm. B : Loi du 11.12.1991 d'aide aux personnes recourant à l'action médico-social ( RSV 850.11)
 
 Art. 6 lien vers article
 Comm. A : Loi du 04.07.2000 sur les impôts directs cantonaux (RSV 642.11)
@@ -405,3 +398,10 @@ et invalidité (RS 831.30)
 Art. 16 lien vers article
 Comm. A : Loi du 25.05.1981 sur les ﬁchiers informatiques et la protection des données personnelles ( RSV
 172.65)
+
+Art. 17 lien vers article
+Comm. A : Voir arrêté de mise en vigueur du 30.05.2012, état au 31.03.2015 (RL 170.50)
+
+Art. 19 lien vers article
+Comm. A : Accord-cadre du 24.06.2005 pour la collaboration intercantonale assortie d'une compensation des
+charges (RSV 610.95)
