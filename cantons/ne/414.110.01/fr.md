@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.01"
 title: "Règlement général des établissements de la formation professionnelle"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63205/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/182216/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12036"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ des établissements de la formation professionnelle
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 22 février 20051);
@@ -53,18 +53,11 @@ de formation constituant ces établissements.
 Délégation de
 compétence
 
-Art. 3 Le Département de l'éducation, de la culture et des sports (ci-après:
-DECS) est compétent pour élaborer le règlement particulier à un
+Art. 34) Le Département de l'éducation et de la famille (ci-après: le
+département) est compétent pour élaborer le règlement particulier à un
 établissement, dans la mesure où ces dispositions ne sont pas contraires aux
 dispositions du présent règlement.
 
-TITRE II
-Buts et structures
-Buts
-
-Art. 4 1Les établissements ont pour but d'offrir des prestations en matière de
-formation professionnelle, de formation générale du niveau secondaire 2, de
-formation professionnelle supérieure et de formation continue.
 o
 
 FO 2007 N 50
@@ -74,10 +67,22 @@ RSN 414.10
 RSN 414.110
 3)
 RSN 414.11
+4)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 414.110.01
+TITRE II
+Buts et structures
+Buts
+
+Art. 4 1Les établissements ont pour but d'offrir des prestations en matière de
+formation professionnelle, de formation générale du niveau secondaire 2, de
+formation professionnelle supérieure et de formation continue.
 2
 
 Ces prestations sont adaptées aux besoins des individus et des milieux
@@ -140,6 +145,9 @@ Dans cette perspective, les établissements accueillent des séminaires et
 favorisent les rencontres et les échanges utiles au développement de la
 formation professionnelle.
 
+2
+
+414.110.01
 TITRE III
 Organisation de l'établissement
 CHAPITRE PREMIER
@@ -149,10 +157,6 @@ Organes
 Art. 8 Pour mener à bien sa mission, l'établissement comprend:
 – une direction;
 – du personnel administratif et technique;
-
-2
-
-414.110.01
 – du personnel enseignant et des formateurs d'adultes.
 
 CHAPITRE 2
@@ -172,12 +176,12 @@ Unités
 Art. 10 Les unités formant l'établissement sont gérées par une direction qui a
 les compétences et attributions prévues à l'article 14 du règlement général
 d'application de la loi sur le statut de la fonction publique dans l'enseignement
-(ci-après: RSten), du 21 décembre 20054).
+(ci-après: RSten), du 21 décembre 20055).
 
 Statut
 
 Art. 11 Le statut des membres de la direction est régi par la loi sur le statut
-de la fonction publique (ci-après: LSt), du 28 juin 19955) et le RSten.
+de la fonction publique (ci-après: LSt), du 28 juin 19956) et le RSten.
 
 Règlement interne
 
@@ -197,7 +201,7 @@ technique nécessaire à la bonne marche de l'établissement.
 Statut
 
 Art. 14 1Les membres du personnel administratif et technique sont soumis
-aux dispositions de la LSt et à son règlement d'application6).
+aux dispositions de la LSt et à son règlement d'application7).
 2
 
 Les membres du personnel administratif et technique sous contrat de droit
@@ -205,7 +209,17 @@ privé au sens de l'article 7 LSt sont soumis au code des obligations, sous
 réserve notamment des questions relatives au salaire en cas de maladie ou
 d'accident, à la durée des vacances et aux jours fériés et congés spéciaux
 régies par la législation mentionnée au premier alinéa.
+5)
+6)
+7)
 
+RSN 152.513
+RSN 152.510
+RSN 152.511
+
+3
+
+414.110.01
 CHAPITRE 4
 Le personnel enseignant et les formateurs d'adultes
 Le personnel
@@ -215,22 +229,7 @@ d'adultes
 
 Art. 15 1Le personnel enseignant comprend les maîtres engagés à un poste
 complet ou à un poste partiel (1/3 à 2/3 de poste).
-2
 
-Les formateurs d'adultes regroupent les personnes dont la fonction est
-d'accompagner les apprenants adultes en formation continue.
-
-4)
-5)
-6)
-
-RSN 152.513
-RSN 152.510
-RSN 152.511
-
-3
-
-414.110.01
 Statut du
 personnel
 enseignant et des
@@ -239,6 +238,12 @@ d'adultes
 
 Art. 16 1Le personnel enseignant est soumis en particulier aux dispositions
 de la LSt et du RSten.
+
+2
+
+Les formateurs d'adultes regroupent les personnes dont la fonction est
+d'accompagner les apprenants adultes en formation continue.
+
 2
 
 Le statut des formateurs d'adultes est défini par l'arrêté sur les formateurs
@@ -288,6 +293,9 @@ professionnelles.
 Sont réservées les dispositions légales et réglementaires propres à chaque
 catégorie de personnel mentionné dans le présent titre.
 
+4
+
+414.110.01
 TITRE IV
 Personnes en formation
 Catégories
@@ -302,10 +310,6 @@ compétente;
 sur la totalité de l'année scolaire à raison de 18 périodes hebdomadaires de
 cours obligatoires au moins, ainsi que celles qui suivent les cours, dont la
 durée peut être inférieure à un an, conduisant à des certifications;
-
-4
-
-414.110.01
 – personnes qui suivent une formation régulière, à temps partiel, se déroulant
 sur la totalité de l'année scolaire et qui comprend moins de 18 périodes
 hebdomadaires de cours obligatoires;
@@ -363,6 +367,10 @@ prend fin au terme de celles de l'année suivante.
 
 L'année scolaire couvre en principe 39 semaines pendant lesquelles ont lieu
 l'enseignement et les procédures de qualification.
+
+5
+
+414.110.01
 Vacances
 scolaires
 
@@ -390,9 +398,6 @@ En application des dispositions fédérales, les vacances des apprenants qui
 suivent leur formation en voie duale ont lieu durant les vacances officielles des
 établissements.
 
-5
-
-414.110.01
 TITRE VI
 Dispositions financières
 Compte annuel
@@ -438,13 +443,17 @@ Il en va de même des contributions des associations professionnelles lors
 d'acquisition d'équipements ou de constructions.
 Fonds spéciaux
 
+6
+
 Art. 27 1La direction peut créer des fonds spéciaux en vue d'affecter les
 revenus réalisés par des activités lucratives à un but particulier ou de couvrir
 de manière préalable des dépenses importantes.
+
+414.110.01
 2
 
 Les règlements internes régissant les modalités de constitution et de gestion
-de ces fonds sont soumis à l'approbation du DECS.
+de ces fonds sont soumis à l'approbation du département.
 Prix scolaires
 
 Art. 28 1Des sollicitations peuvent être faites auprès des entreprises privées
@@ -458,9 +467,6 @@ sont utilisés lors des cérémonies suivantes.
 
 En cas de manque, l'établissement peut compléter les prix scolaires.
 
-6
-
-414.110.01
 Ecolages, taxes et
 finances
 d'inscription
@@ -524,37 +530,38 @@ Art. 34 L'établissement veille à ce que les dispositions cantonales concernant
 l'informatique scolaire, en particulier les articles 60 à 62 RSten, soient
 respectées.
 
-Recours
-
-Art. 357) Les décisions de la direction de l'établissement peuvent faire l'objet
-d'un recours au DECS, puis auprès du Tribunal cantonal, conformément à la
-loi sur la procédure et la juridiction administratives (LPJA), du 27 juin 19798).
-
-TITRE VIII
-Dispositions finales
-
-7)
-
-8)
-
-Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
-er
-N°51) avec effet au 1 janvier 2011
-RSN 152.130
-
 7
 
 414.110.01
+Recours
+
+Art. 358) Les décisions de la direction de l'établissement peuvent faire l'objet
+d'un recours au département, puis auprès du Tribunal cantonal, conformément
+à la loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
+19799).
+
+TITRE VIII
+Dispositions finales
 Entrée en vigueur
 
 Art. 36
-2
 
 1
 
 Le présent règlement entre en vigueur le 20 août 2007.
 
+2
+
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+8)
+
+9)
+
 8
+
+Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
+er
+N°51) avec effet au 1 janvier 2011
+RSN 152.130
