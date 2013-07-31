@@ -3,185 +3,115 @@ jurisdiction: "NE"
 number: "461.031"
 title: "Arrêté relatif aux contributions pour des prestations de caractère écologique dans l'agriculture"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/59449/fr"
+version: "2013-08-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/461.031.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11252"
-format: "pdf"
+format: "portal-html"
 ---
 
-461.031
-10
-juin
-1992
+10 juin 1992
 
-Arrêté
-relatif aux contributions pour des prestations
+Arrêté relatif aux contributions pour des prestations
+
 de caractère écologique dans l'agriculture
 
-Etat au
-er
-1 janvier 2011
+[^1]
+
+Etat au 1<sup>er</sup> août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la protection de la nature et du paysage, du 1er juillet
-1)
-1966 ;
-vu la loi instituant un fonds cantonal pour la promotion de l'environnement
-naturel, du 11 février 19922);
-vu l'arrêté d'exécution de la loi instituant le fonds cantonal pour la promotion
-de l'environnement naturel, du 10 juin 1992;
+
+vu la loi fédérale sur la protection de la nature et du paysage, du 1<sup>er</sup> juillet 1966[^2];
+
+vu la loi instituant un fonds cantonal pour la promotion de l'environnement naturel, du 11 février 1992[^3];
+
+vu l'arrêté d'exécution de la loi instituant le fonds cantonal pour la promotion de l'environnement naturel, du 10 juin 1992;
+
 sur la proposition du conseiller d'Etat, chef du département de l'Agriculture,
+
 arrête:
 
-But
+###### Article premier But
 
-Article premier Le présent arrêté a pour but d'encourager, par des
-contributions annuelles, une exploitation agricole des terrains secs et des prés
-à litières qui leur conservent leur valeur écologique.
+Le présent arrêté a pour but d'encourager, par des contributions annuelles, une exploitation agricole des terrains secs et des prés à litières qui leur conservent leur valeur écologique.
 
-Champ
-d'application
+###### Art. 2 Champ d'application
 
-Art. 2 Sont concernés:
-a) tous les exploitants qui s'engagent volontairement par voie contractuelle à
-exploiter tout ou partie de leur bien-fonds de manière appropriée;
-b) toutes les terres agricoles sur terrain sec et les prés à litières du canton, où
-croissent des plantes dignes d'être protégées.
+Sont concernés:
 
-Convention
-d'exploitation
+- a) tous les exploitants qui s'engagent volontairement par voie contractuelle à exploiter tout ou partie de leur bien-fonds de manière appropriée;
+- b) toutes les terres agricoles sur terrain sec et les prés à litières du canton, où croissent des plantes dignes d'être protégées.
 
-Art. 33) 1Les contributions sont fixées dans une convention d'exploitation
-conclue entre le Département de la gestion du territoire (ci-après: le
-département) et l'exploitant.
-2
+###### Art. 3[^4] Convention d'exploitation
 
-La convention précise notamment la localisation, la surface, la nature de
-l'objet à protéger, ainsi que les conditions d'exploitation.
-Surface minimale
+<sup>1</sup> Les contributions sont fixées dans une convention d'exploitation conclue entre le Département du développement territorial et de l'environnement (ci-après: le département) et l'exploitant.
 
-Art. 4 La surface minimale pour une convention d'exploitation est de cinq
-ares.
+<sup>2</sup> La convention précise notamment la localisation, la surface, la nature de l'objet à protéger, ainsi que les conditions d'exploitation.
 
-Durée
+###### Art. 4 Surface minimale
 
-Art. 5
+La surface minimale pour une convention d'exploitation est de cinq ares.
 
-1
+###### Art. 5 Durée
 
-Les parties s'engagent pour une durée minimale de six ans.
+<sup>1</sup> Les parties s'engagent pour une durée minimale de six ans.
 
-2
+<sup>2</sup> Elles peuvent convenir que, sauf dénonciation signifiée six mois à l'avance, la convention est prolongée tacitement pour une nouvelle durée de six ans.
 
-Elles peuvent convenir que, sauf dénonciation signifiée six mois à l'avance, la
-convention est prolongée tacitement pour une nouvelle durée de six ans.
+###### Art. 6 Montant maximal
 
-RLN XVI 430
-1)
-RS 451
-2)
-RSN 461.03
-3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+<sup>1</sup> Le montant maximal de la contribution annuelle s'élève, par hectare, à 1200 francs pour les biens-fonds isolés et à 1500 francs pour les biens-fonds en contact avec:
 
-1
+- a) l'un des biotopes mentionnés dans le décret concernant la protection de biotopes, du 19 novembre 1969[^5];
+- b) des surfaces de compensation écologique au sens de l'ordonnance sur l'orientation de la production végétale et l'exploitation extensive, du 2 décembre 1991[^6];
+- c) des haies, mûriers, forêts, rivières et ruisseaux;
+- d) d'autres biens-fonds au bénéfice d'une convention pour prestation de caractère écologique.
 
-461.031
-Montant maximal
+<sup>2</sup> Lorsque la situation l'exige, le département peut octroyer une indemnité supérieure à ces montants.
 
-1
+###### Art. 7 Base de calcul
 
-Art. 6 Le montant maximal de la contribution annuelle s'élève, par hectare, à
-1200 francs pour les biens-fonds isolés et à 1500 francs pour les biens-fonds
-en contact avec:
-a) l'un des biotopes mentionnés dans le décret concernant la protection de
-biotopes, du 19 novembre 19694);
-b) des surfaces de compensation écologique au sens de l'ordonnance sur
-l'orientation de la production végétale et l'exploitation extensive, du 2
-décembre 19915);
-c) des haies, mûriers, forêts, rivières et ruisseaux;
-d) d'autres biens-fonds au bénéfice d'une convention pour prestation de
-caractère écologique.
-2
+Le montant de l'indemnité est calculée en fonction de la valeur biologique du bien-fonds, de la perte probable de rendement et du travail supplémentaire réalisé.
 
-Lorsque la situation l'exige, le département peut octroyer une indemnité
-supérieure à ces montants.
-Base de calcul
+###### Art. 8 Contribution unique pour le débroussaillement
 
-Art. 7 Le montant de l'indemnité est calculée en fonction de la valeur
-biologique du bien-fonds, de la perte probable de rendement et du travail
-supplémentaire réalisé.
+Le département peut participer, par une participation unique, à la remise en état de surface anciennement exploitées et laissées à l'abandon et à l'embroussaillement.
 
-Contribution
-unique pour le
-débroussaillement
+###### Art. 9 Délégation
 
-Art. 8 Le département peut participer, par une participation unique, à la
-remise en état de surface anciennement exploitées et laissées à l'abandon et
-à l'embroussaillement.
+Le département peut charger des institutions ou organisations privées de rassembler les informations nécessaires à l'établissement des conventions ou d'établir des conventions.
 
-Délégation
+###### Art. 10 Financement
 
-Art. 9 Le département peut charger des institutions ou organisations privées
-de rassembler les informations nécessaires à l'établissement des conventions
-ou d'établir des conventions.
+Le financement des conventions ainsi que des mesures de contrôles destinées à en assurer l'exécution est assuré par le fonds cantonal pour la promotion de l'environnement naturel.
 
-Financement
+###### Art. 11 Contrôle
 
-Art. 10 Le financement des conventions ainsi que des mesures de contrôles
-destinées à en assurer l'exécution est assuré par le fonds cantonal pour la
-promotion de l'environnement naturel.
+<sup>1</sup> Le département veille à l'exécution et au respect des conventions de protection.
 
-Contrôle
+<sup>2</sup> Il peut confier certaines tâches à des institutions ou organisations privées.
 
-Art. 11 1Le département veille à l'exécution et au respect des conventions de
-protection.
-2
+###### Art. 12[^7] Dénonciation
 
-Il peut confier certaines tâches à des institutions ou organisations privées.
+<sup>1</sup> Le département peut dénoncer les conventions qu'il a conclues:
 
-Dénonciation
+- a) lorsque l'exploitant n'en respecte pas les dispositions;
+- b) lorsque les conditions pour le versement d'une contribution ne sont plus remplies.
 
-Art. 126)
+<sup>2</sup> Il exige le remboursement des contributions indûment perçues.
 
-1
+<sup>3</sup> Ses décisions sont susceptibles d'un recours au Tribunal cantonal.
 
-Le département peut dénoncer les conventions qu'il a conclues:
+###### Art. 13 Entrée en vigueur
 
-a) lorsque l'exploitant n'en respecte pas les dispositions;
-b) lorsque les conditions pour le versement d'une contribution ne sont plus
-remplies.
-2
+<sup>1</sup> Le présent arrêté entre immédiatement en vigueur.
 
-Il exige le remboursement des contributions indûment perçues.
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-3
-
-Ses décisions sont susceptibles d'un recours au Tribunal cantonal.
-
-4)
-5)
-6)
-
-2
-
-RSN 461.21
-RS 910.17
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-
-461.031
-Entrée en vigueur
-
-Art. 13
-
-1
-
-Le présent arrêté entre immédiatement en vigueur.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-3
+[^1]: RLN XVI 430
+[^2]: RS 451
+[^3]: RSN 461.03
+[^4]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1<sup>er</sup> août 2013.
+[^5]: RSN 461.21
+[^6]: RS 910.17
+[^7]: Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1<sup>er</sup> janvier 2011
