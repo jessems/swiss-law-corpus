@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.247"
 title: "Arrêté réglant l'organisation et le fonctionnement des structures \"Sports-Arts-Etudes\" dans les écoles secondaires 1"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/59580/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59581/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11278"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ réglant l'organisation et le fonctionnement des structures
 
 Etat au
 er
-1 août 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -53,9 +53,8 @@ Organisation
 
 Art. 33) Un groupe de pilotage cantonal dénommé "Groupe de pilotage
 Sports-Arts-Etudes" (ci-après: GP SAE), désigné par le Département de
-l'éducation, de la culture et des sports (ci-après: le département), est mis sur
-pied sous la responsabilité du service de l'enseignement obligatoire (ci-après:
-le service).
+l'éducation et de la famille (ci-après: le département), est mis sur pied sous la
+responsabilité du service de l'enseignement obligatoire (ci-après: le service).
 
 Compétences
 
@@ -71,7 +70,10 @@ RSN 410.10
 2)
 RSN 410.23
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -224,11 +226,12 @@ par les associations;
 
 Une contribution forfaitaire de 200 francs est à la charge des parents ou à
 défaut des représentants légaux et sera perçue par l’école.
-Ecolage
 
 3
 
 410.247
+Ecolage
+
 Art. 16 1Dans le cas de regroupements d’élèves pratiquant une même
 discipline sportive dans une seule école, les problèmes d’écolage sont soumis
 aux dispositions cantonales particulières.
