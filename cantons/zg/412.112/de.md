@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.112"
 title: "Reglement zum Schulgesetz"
 lang: "de"
-version: "2008-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.112/versions/927/show_as_json"
+version: "2013-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.112/versions/1210/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20475"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Reglement<br>zum Schulgesetz \*
 
-Vom 10. Juni 1992 (Stand 1. August 2008)
+Vom 10. Juni 1992 (Stand 1. August 2013)
 
 Der Bildungsrat des Kantons Zug,
 
-gestützt auf § 14, § 65 Abs. 3 Bst. f und § 75 Abs. 1 des Schulgesetzes vom 27. September 1990[^1] und § 5 Abs. 1 des Gesetzes über die kantonalen Schulen vom 27. September 1990[^2], \*
+gestützt auf § 65 Abs. 3a des Schulgesetzes vom 27. September 1990[^1], \*
 
 beschliesst:
 
@@ -25,7 +25,7 @@ beschliesst:
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Dieses Reglement enthält die Ausführungsbestimmungen zum Schulgesetz, soweit sie vom Bildungsrat zu erlassen sind. \*
+<sup>1</sup> Dieses Reglement enthält besondere Bestimmungen zum Schulgesetz, soweit sie vom Bildungsrat zu erlassen sind. \*
 
 <sup>2</sup> In speziellen Erlassen geregelt sind die Bereiche Promotion an den öffentlichen Schulen und Übertrittsverfahren. \*
 
@@ -51,13 +51,13 @@ beschliesst:
 
 <sup>1</sup> Zur Bewilligung anderer Organisationsformen im Sinne von § 32 des Schulgesetzes hat der Gemeinderat der Direktion für Bildung und Kultur ein begründetes Gesuch einzureichen und das beantragte Modell zu beschreiben. \*
 
-###### § 4 Unterrichtszeiten
+###### § 4 Unterrichts- und Blockzeiten \*
 
 <sup>1</sup> Die Ansetzung der Unterrichtszeiten und die Regelung der Pausendauer sind Sache der Gemeinden.
 
-<sup>2</sup> Die Stundenpläne der Vorschul- und der Primarstufe sind so zu gestalten, dass alle Schüler der Primarstufe einer Gemeinde an fünf Vormittagen während mindestens drei Stunden (vier Zeiteinheiten zu 45 Minuten exkl. Pausen) gleichzeitig den Unterricht besuchen oder sich in der Obhut der Schule befinden. \*
+<sup>2</sup> Die Stundenpläne der Primarstufe sind so zu gestalten, dass alle Schüler der Primarstufe einer Gemeinde an fünf Vormittagen während mindestens drei Stunden (vier Zeiteinheiten zu 45 Minuten exkl. Pausen) gleichzeitig den Unterricht besuchen oder sich in der Obhut der Schule befinden. \*
 
-<sup>3</sup> Im Jahreskurs vor dem Übertritt in die Primarstufe gilt für den Kindergarten an mindestens vier Vormittagen eine minimale Unterrichtsdauer von drei Stunden (exkl. Auffangzeit). \*
+<sup>3</sup> Im obligatorischen Kindergarten gilt an mindestens vier Vormittagen eine minimale Unterrichtsdauer von drei Stunden (exkl. Auffangzeit). \*
 
 <sup>4</sup> Bei unvorhergesehener Abwesenheit einer Lehrperson darf die Klasse nicht nach Hause entlassen werden; sie ist in der Schule zu betreuen. \*
 
@@ -67,6 +67,32 @@ beschliesst:
 
 ###### § 6 \* …
 
+# 3a Besondere Förderung \*
+
+###### § 6a \* Lernzielanpassungen
+
+<sup>1</sup> Lernzielanpassungen sind Massnahmen der besonderen Förderung.
+
+<sup>2</sup> Vorübergehende Lernzielanpassungen in einem oder mehreren Fächern können in der Regel für maximal zwei Jahre angeordnet werden, dies
+
+- a) als Folge eines besonderen Ereignisses;
+- b) bei Schülern mit ungenügenden Deutschkenntnissen;
+- c) bei Schülern mit fehlendem Fremdsprachenunterricht vor der Wohnsitznahme im Kanton Zug.
+
+<sup>3</sup> Überdauernde Lernzielanpassungen in einem oder mehreren Fächern können angeordnet werden, wenn die Lernziele deutlich nicht erreicht werden und die mutmassliche Leistungsentwicklung zeigt, dass dies auch künftig der Fall sein wird.
+
+<sup>4</sup> In Ausnahmefällen ist im Zusammenhang mit überdauernden Lernzielanpassungen eine Dispensation von einem oder mehreren Fächern möglich.
+
+###### § 6b \* Laufbahnbestimmende Massnahmen
+
+<sup>1</sup> Laufbahnbestimmende Massnahmen sind die überdauernden Lernzielanpassungen in mehreren Fächern oder die Zuweisung in eine Kleinklasse für besondere Förderung.
+
+###### § 6c \* Schulisches Standortgespräch
+
+<sup>1</sup> Bei Schülern mit besonderer Förderung finden regelmässig schulische Standortgespräche mit allen Beteiligten statt.
+
+<sup>2</sup> Förderziele, Massnahmen, Zuständigkeiten sowie die Dauer bis zur Überprüfung werden protokolliert.
+
 # 4. Hausaufgaben
 
 ###### § 7 Grundsatz
@@ -75,7 +101,7 @@ beschliesst:
 
 - a) die in der Schule erworbenen Kenntnisse zu festigen;
 - b) die Schüler durch persönliches Beobachten und angemessene Materialbeschaffung für den Unterricht zu interessieren;
-- c) den Eltern einen Einblick in die schulische Arbeit der Kinder zu ermöglichen.
+- c) \* den Erziehungsberechtigten einen Einblick in die schulische Arbeit der Kinder zu ermöglichen.
 
 ###### § 8 Umfang
 
@@ -123,35 +149,11 @@ In jeder Klasse ist eine Aufgabenkontrolle zu führen, bei mehreren Fachlehrern 
 
 <sup>2</sup> Die tägliche Kurzvorbereitung ist im Unterrichtsheft festzuhalten. Jeder Lehrer hat Notentabellen oder Beobachtungsunterlagen und eine Absenzenkontrolle, der Klassenlehrer zudem eine Schulchronik zu führen. Die Notentabellen sind von den Gemeinden zu archivieren.
 
-# 8. Lehrerweiterbildung \*
+# 8. … \*
 
-###### § 14 Inhalt
+###### § 14 \* …
 
-<sup>1</sup> Die Lehrerweiterbildung dient der Förderung der Selbst-, Sach- und Sozialkompetenz des Lehrers und unterstützt die Weiterentwicklung der Schule. \*
-
-<sup>2</sup> Sie beinhaltet insbesondere folgende Bereiche:
-
-- a) Entwicklung und Förderung des Schülers;
-- b) Persönlichkeit der Lehrperson;
-- c) Gestaltung des Unterrichts;
-- d) Arbeit mit Lehrplänen und Lehrmitteln;
-- e) Weiterentwicklung der Schule;
-- f) Reflexion der Berufsarbeit;
-- g) Förderung der Zusammenarbeit mit Eltern, Kollegen und Behörden;
-- h) Qualifizierung für besondere Funktionen;
-- i) Schule und Gesellschaft als soziales System.
-
-###### § 15 Kantonale Kurse
-
-<sup>1</sup> Die kantonalen Kurse werden vom Bildungsrat festgelegt. \*
-
-<sup>2</sup> Antragsberechtigt sind:
-
-- a) die Lehrerfortbildungskommission, welche die Begehren der Lehrerschaft und der Lehrergrundausbildung berücksichtigt;
-- b) Schulbehörden;
-- c) Projektleiter und Fachbeauftragte.
-
-<sup>3</sup> Die Einzelheiten der Organisation werden in erziehungsrätlichen Weisungen geregelt.
+###### § 15 \* …
 
 # 9. Konferenzen
 
@@ -185,9 +187,9 @@ Jede Lehrperson gehört obligatorisch der Stufenkonferenz jener Schulstufe oder 
 
 ###### § 23 \* …
 
-# 12. Privatschulen
+# 12. Privatschulen und Privatschulung \*
 
-###### § 24 \* Kantonale Anerkennung
+###### § 24 \* Privatschulen \*
 
 <sup>1</sup> Die Direktion für Bildung und Kultur anerkennt Privatschulen, die den Unterricht der obligatorischen Schulzeit anbieten, wenn sie folgende Voraussetzungen erfüllen:
 
@@ -196,11 +198,22 @@ Jede Lehrperson gehört obligatorisch der Stufenkonferenz jener Schulstufe oder 
 - c) Anstellung von Lehrpersonen mit einem von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren anerkannten Lehrdiplom oder einer Lehrbewilligung der Direktion für Bildung und Kultur;
 - d) Gewähr, dass die Schüler weder psychologisch noch religiös abhängig gemacht werden.
 
-###### § 25 Primar- und Sekundarstufe I
+###### § 25 Abgabe zugerische Zeugnisse \*
 
-<sup>1</sup> Der Bildungsrat kann Privatschulen die Abgabe der zugerischen Zeugnisse bewilligen, wenn sie die zugerischen Lehrpläne verwenden, die gleiche Stufenbezeichnung benützen und nur Schüler aufnehmen, die auch an den öffentlich-rechtlichen Schulen diesen Stufen zugewiesen würden. \*
+<sup>1</sup> Der Bildungsrat kann Privatschulen die Abgabe der zugerischen Zeugnisse bewilligen, wenn sie die zugerischen Lehrpläne verwenden, die gleiche Stufenbezeichnung benützen und nur Schüler aufnehmen, die auch an den öffentlich-rechtlichen Schulen den entsprechenden Schularten zugewiesen würden. \*
 
 <sup>2</sup> … \*
+
+###### § 25a \* Privatschulung
+
+<sup>1</sup> Die Direktion für Bildung und Kultur bewilligt Privatschulung während der obligatorischen Schulzeit, wenn folgende Voraussetzungen erfüllt sind:
+
+- a) der Besuch einer öffentlich-rechtlichen oder privaten Schule ist nicht möglich;
+- b) Zielerreichung gemäss Lehrplänen der Bildungsdirektorenkonferenz Zentralschweiz bzw. des Herkunftslandes;
+- c) Zustimmung zur jährlichen Prüfung durch die Schulaufsicht, ob die gemäss den Lehrplänen vorgeschriebenen Lernziele erreicht werden;
+- d) Unterrichtserteilung durch Lehrpersonen mit einem von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren anerkannten Lehrdiplom oder einer Lehrbewilligung der Direktion für Bildung und Kultur;
+- e) Gewähr, dass die Schüler weder psychologisch noch religiös abhängig gemacht werden;
+- f) Nachweis über die Gewährleistung der sozialen Integration der Kinder.
 
 # 13. Schlussbestimmungen
 
@@ -208,10 +221,10 @@ Jede Lehrperson gehört obligatorisch der Stufenkonferenz jener Schulstufe oder 
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Reglementes werden folgende Erlasse aufgehoben:
 
-- a) Verordnung I zum Schulgesetz, Abgabe von Lehrmitteln vom 28. Januar 1970[^3];
-- b) Verordnung V zum Schulgesetz, Inspektion und Visitation der Volksschulen vom 23. November 1972[^4];
-- c) Verordnung VI zum Schulgesetz, Lehrerkonferenz vom 20. März 1978[^5];
-- d) Richtlinien über die Blockzeiten an den gemeindlichen Kindergärten und Primarschulen im Kanton Zug vom 27. Februar 1991[^6].
+- a) Verordnung I zum Schulgesetz, Abgabe von Lehrmitteln vom 28. Januar 1970[^2];
+- b) Verordnung V zum Schulgesetz, Inspektion und Visitation der Volksschulen vom 23. November 1972[^3];
+- c) Verordnung VI zum Schulgesetz, Lehrerkonferenz vom 20. März 1978[^4];
+- d) Richtlinien über die Blockzeiten an den gemeindlichen Kindergärten und Primarschulen im Kanton Zug vom 27. Februar 1991[^5].
 
 ###### § 27 Inkrafttreten
 
@@ -258,6 +271,24 @@ GS 24, 71
 | 19.06.2008 | 01.08.2008 | § 19 | aufgehoben | GS 29, 821 |
 | 19.06.2008 | 01.08.2008 | § 20 | aufgehoben | GS 29, 821 |
 | 19.06.2008 | 01.08.2008 | § 21 | aufgehoben | GS 29, 821 |
+| 08.07.2013 | 01.08.2013 | Ingress | geändert | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | § 1 Abs. 1 | geändert | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | § 4 | Titel geändert | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | § 4 Abs. 2 | geändert | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | § 4 Abs. 3 | geändert | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | Titel 3a | eingefügt | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | § 6a | eingefügt | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | § 6b | eingefügt | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | § 6c | eingefügt | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | § 7 Abs. 1, c) | geändert | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | Titel 8. | aufgehoben | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | § 14 | aufgehoben | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | § 15 | aufgehoben | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | Titel 12. | geändert | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | § 24 | Titel geändert | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | § 25 | Titel geändert | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | § 25 Abs. 1 | geändert | GS 2013/041 |
+| 08.07.2013 | 01.08.2013 | § 25a | eingefügt | GS 2013/041 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -266,24 +297,37 @@ GS 24, 71
 | Erlass | 10.06.1992 | 01.08.1992 | Erstfassung | GS 24, 71 |
 | Erlasstitel | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 | Ingress | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
+| Ingress | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
 | § 1 Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
+| § 1 Abs. 1 | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
 | § 1 Abs. 2 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 | § 3 Abs. 4 | 27.03.1995 | 01.08.1995 | geändert | GS 25, 157 |
 | § 3 Abs. 5 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 | § 3<sup>bis</sup> Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
+| § 4 | 08.07.2013 | 01.08.2013 | Titel geändert | GS 2013/041 |
 | § 4 Abs. 2 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
+| § 4 Abs. 2 | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
 | § 4 Abs. 3 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
+| § 4 Abs. 3 | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
 | § 4 Abs. 4 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 | Titel 3. | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
 | § 5 | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
 | § 6 | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
+| Titel 3a | 08.07.2013 | 01.08.2013 | eingefügt | GS 2013/041 |
+| § 6a | 08.07.2013 | 01.08.2013 | eingefügt | GS 2013/041 |
+| § 6b | 08.07.2013 | 01.08.2013 | eingefügt | GS 2013/041 |
+| § 6c | 08.07.2013 | 01.08.2013 | eingefügt | GS 2013/041 |
+| § 7 Abs. 1, c) | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
 | § 8 Abs. 3, c) | 27.03.1995 | 01.08.1995 | geändert | GS 25, 157 |
 | § 10 | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
 | Titel 6. | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
 | § 11 | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
 | § 12 | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
 | Titel 8. | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
+| Titel 8. | 08.07.2013 | 01.08.2013 | aufgehoben | GS 2013/041 |
+| § 14 | 08.07.2013 | 01.08.2013 | aufgehoben | GS 2013/041 |
 | § 14 Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
+| § 15 | 08.07.2013 | 01.08.2013 | aufgehoben | GS 2013/041 |
 | § 15 Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 | § 16 Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 | § 17 | 09.07.2007 | 01.08.2007 | totalrevidiert | GS 29, 283 |
@@ -294,14 +338,18 @@ GS 24, 71
 | Titel 11. | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
 | § 22 | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
 | § 23 | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
+| Titel 12. | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
 | § 24 | 09.07.2007 | 01.08.2007 | totalrevidiert | GS 29, 283 |
+| § 24 | 08.07.2013 | 01.08.2013 | Titel geändert | GS 2013/041 |
+| § 25 | 08.07.2013 | 01.08.2013 | Titel geändert | GS 2013/041 |
 | § 25 Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
+| § 25 Abs. 1 | 08.07.2013 | 01.08.2013 | geändert | GS 2013/041 |
 | § 25 Abs. 2 | 09.07.2007 | 01.08.2007 | aufgehoben | GS 29, 283 |
+| § 25a | 08.07.2013 | 01.08.2013 | eingefügt | GS 2013/041 |
 | § 27 Abs. 1 | 09.07.2007 | 01.08.2007 | geändert | GS 29, 283 |
 
 [^1]: BGS 412.11
-[^2]: BGS 414.11
-[^3]: GS 19, 721
-[^4]: GS 20, 233
-[^5]: GS 21, 119
-[^6]: nicht in GS
+[^2]: GS 19, 721
+[^3]: GS 20, 233
+[^4]: GS 21, 119
+[^5]: nicht in GS
