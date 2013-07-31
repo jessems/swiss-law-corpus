@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.60"
 title: "Arrêté concernant le tarif des émoluments fixes du registre foncier"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/61565/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61567/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11632"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du registre foncier
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 954 du code civil suisse (CC)1) et 104 de la loi cantonale
@@ -98,11 +98,11 @@ d) lorsque les frais sont à la charge de l'Etat de Neuchâtel.
 Contestation
 
 Art. 66) Toute décision prise en application du présent arrêté peut faire l'objet
-d'un recours au Département de la gestion du territoire, autorité de surveillance
-du registre foncier, puis au Tribunal cantonal, conformément à la loi sur
-l'organisation du Conseil d'Etat et de l'administration cantonale, du 22 mars
-19837), et à la loi sur la procédure et la juridiction administratives, du 27 juin
-19798).
+d'un recours au Département du développement territorial et de
+l'environnement, autorité de surveillance du registre foncier, puis au Tribunal
+cantonal, conformément à la loi sur l'organisation du Conseil d'Etat et de
+l'administration cantonale, du 22 mars 19837), et à la loi sur la procédure et la
+juridiction administratives, du 27 juin 19798).
 
 Champ
 d'application
@@ -156,7 +156,6 @@ e) l'article 10 est applicable aux cas non expressément prévus.
 Les diverses copies d'écrans de la base de données du registre foncier sont
 destinées à la gestion des droits réels pour les besoins internes et ne peuvent
 pas être utilisées pour les besoins externes.
-
 6)
 
 7)
@@ -164,9 +163,13 @@ pas être utilisées pour les besoins externes.
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 décembre 2010 (FO 2010 N°51)
 er
-avec effet au 1 janvier 2011
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N°51) avec effet au 1 janvier 2011. La
+désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 RSN 152.100
 RSN 152.130
 
@@ -324,7 +327,7 @@ report
 
 Art. 18 1Pour toute modification d'un rapport de droit et le report des
 servitudes, des annotations ou des mentions et de rangs
-conventionnels, il est dû par immeuble et par bénéficiaire ..............
+conventionnels, il est dû par immeuble et par bénéficiaire .............
 
 10.–
 
@@ -436,7 +439,7 @@ par immeuble résultant d'un plan de mutation.
 2
 
 Pour toute indication de nantissement ou d'identité du porteur du
-titre, il est dû ...................................................................................
+titre, il est dû ..................................................................................
 Attestation
 d'inscription
 
@@ -564,7 +567,7 @@ a) remaniement et réunion parcellaire, par propriétaire ..................
 
 500.–
 
-b) adductions d'eau, par propriétaire ..............................................
+b) adductions d'eau, par propriétaire .............................................
 
 200.–
 
@@ -573,7 +576,7 @@ c) autres syndicats, par propriétaire .........................................
 100.–
 
 d) remaniements parcellaires contractuels:
-– par propriétaire ......................................................................
+– par propriétaire .....................................................................
 
 50.–
 
@@ -669,7 +672,6 @@ FO 2002 N° 71
 7
 
 215.411.60
-
 ARRÊTÉ CONCERNANT LE TARIF DES ÉMOLUMENTS FIXES
 DU REGISTRE FONCIER
 TABLE DES MATIERES
@@ -702,7 +704,7 @@ Autre document .................................................................
 9
 Renseignement, recherche .............................................................
 10
-Emolument de chancellerie .............................................................
+Emolument de chancellerie ............................................................
 11
 Création de droit .............................................................................
 12
