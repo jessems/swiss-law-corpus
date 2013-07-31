@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.212"
 title: "Règlement concernant les formations ES offertes par l'ESNE dans les domaines technique, économie d'entreprise et informatique de gestion"
 lang: "fr"
-version: "2009-08-01"
-source: "https://www.lexfind.ch/tolv/57680/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57682/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10917"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Règlement
 concernant les formations ES offertes par l'ESNE dans les
 domaines technique, économie d'entreprise et
 informatique de gestion
+
+Etat au
+er
+1 août 2013
 
 Le Département de l'éducation, de la culture et des sports de la République et
 Canton de Neuchâtel,
@@ -59,10 +63,7 @@ d'admission
 
 Art. 4 1Les conditions d'admission sont définies conformément aux plans
 d'études cadres (ci-après: PEC) approuvés par l'OFFT.
-2
 
-La direction statue sur l'inscription des étudiants ne remplissant pas
-complètement les conditions d'admission.
 o
 
 FO 2009 N 52
@@ -78,6 +79,10 @@ RS 412.101.61
 1
 
 414.212
+2
+
+La direction statue sur l'inscription des étudiants ne remplissant pas
+complètement les conditions d'admission.
 Décision
 d'admission
 
@@ -103,12 +108,10 @@ des modules prévus au plan de formation.
 Les étudiants pouvant justifier de connaissances étendues dans une ou
 plusieurs matières figurant au plan de formation peuvent être mis au bénéfice
 de dispenses accordées par la direction.
-
 3
 
 Les étudiants au bénéfice d'une dispense de cours pour une ou plusieurs
 matières ont néanmoins l'obligation de subir les épreuves d'évaluation.
-
 Mesures
 disciplinaires
 
@@ -147,29 +150,26 @@ formation.
 La totalité de la filière, travail de diplôme inclus, doit être accomplie dans un
 délai maximum de deux fois la durée normale des études mentionnées à
 l'alinéa précédent.
-
 Forme de
 l'enseignement
 
 Art. 11
+2
 
 1
 
 L'enseignement est dispensé sur la base d'une structure modulaire.
 
-2
-
 Le module est une unité d'enseignement menant à une ou plusieurs
 compétences opérationnelles mesurables. Le module est composé d'une ou
 plusieurs matières.
+2
 
+414.212
 3
 
 Toutes les méthodes d'enseignement sont possibles dans un module.
 
-2
-
-414.212
 Plan de formation
 
 Art. 12 Un plan de formation définit pour chaque filière, respectivement pour
@@ -187,7 +187,6 @@ spécialisation.
 Le programme d'enseignement définit dans quel ordre les modules doivent
 être suivis ainsi que les objectifs opérationnels, les pré-requis et la forme des
 épreuves de contrôle des objectifs de chaque module.
-
 3
 
 Le programme d'enseignement est réexaminé périodiquement et peut être
@@ -206,7 +205,6 @@ requises.
 
 Le COM est constitué d'une ou plusieurs épreuves (ci-après: épreuves de
 COM).
-
 Organisation
 
 Art. 15 1Les modalités des épreuves de COM figurent dans les programmes
@@ -215,7 +213,6 @@ d'enseignement.
 
 Les épreuves de COM peuvent se dérouler en dehors des heures habituelles
 de cours.
-
 Inscription aux
 épreuves de COM
 
@@ -234,13 +231,11 @@ notes. Seules les demi-notes sont admises. Une note égale ou supérieure à
 
 Les modalités d'évaluation et de réussite des modules sont décrites dans les
 programmes d'enseignement.
-
 3
 
 Pour les étudiants qui peuvent se prévaloir de formations reconnues et
 certifiées au niveau fédéral, la direction peut accorder une équivalence avec le
 module considéré.
-
 Admission aux
 épreuves de COM
 
@@ -248,11 +243,12 @@ Art. 18 Pour être admis à se présenter aux épreuves de COM, les étudiants
 doivent avoir suivi la totalité des cours prévus dans le programme
 d'enseignement. Cependant, pour des raisons valables (entre autres: maladie,
 accident, obligation militaire ou, pour les étudiants en emploi, obligations
-professionnelles) un maximum de 20% d'absences aux cours prévus dans le
-module peut être toléré par la direction.
+
 3
 
 414.212
+professionnelles) un maximum de 20% d'absences aux cours prévus dans le
+module peut être toléré par la direction.
 Expertise de
 module
 
@@ -262,7 +258,6 @@ membres du corps enseignant, ou externes à la filière.
 
 Les experts sont responsables de la préparation et de la correction des
 épreuves de COM.
-
 3
 
 La direction valide les résultats.
@@ -277,17 +272,14 @@ Art. 20 1Les étudiants qui n'ont pas acquis un module doivent se représenter
 Un module non acquis peut être répété une seule fois pour autant que la
 durée totale des études s'inscrive dans la limite maximale définie à l'article 10
 du présent règlement.
-
 3
 
 Le deuxième échec d'un module entraîne l'échec définitif et l'exclusion de la
 formation.
-
 4
 
 La direction n'est pas tenue d'organiser des épreuves de COM spécifiques
 pour ces étudiants. Si elle les organise, une taxe est perçue.
-
 Exclusion d'une
 épreuve de COM
 
@@ -340,18 +332,19 @@ Les autres étudiants doivent adresser leur demande à la direction qui
 statuera.
 Modalités
 
+4
+
 Art. 27
-2
 
 1
 
 Le sujet est déterminé en accord avec la direction.
 
+414.212
+2
+
 La direction désigne un directeur de travail (ci-après: expert interne).
 
-4
-
-414.212
 3
 
 Les directives relatives à la réalisation du travail de diplôme sont
@@ -363,7 +356,6 @@ la date de restitution du travail.
 
 La rédaction du rapport du travail de diplôme se déroule en dehors des
 dotations horaires réservées à la formation.
-
 5
 
 Une fois le travail déposé, la direction organise la défense du travail de
@@ -375,7 +367,6 @@ d'auteur, etc.) sur leur travail de diplôme; celui-ci reste propriété de l'é
 le cas échéant, de l'entreprise qui a proposé le sujet du travail de diplôme. Les
 diplômants, l'école et l'entreprise respecteront la confidentialité du travail de
 diplôme, de son contenu et des savoir et savoir-faire spécifiques y relatifs.
-
 Expertise
 
 Art. 28 1En plus du directeur de travail, la direction peut désigner un ou des
@@ -386,12 +377,10 @@ experts internes, membres du corps enseignant et un ou des experts externes
 Les experts sont responsables de l'évaluation des travaux de diplôme. Ils
 assurent la correction des rapports écrits et assistent aux défenses de
 diplôme.
-
 3
 
 Les experts constituent le jury d'examen qui, sous la présidence de la
 direction, valide les résultats.
-
 Conditions de
 réussite
 
@@ -419,7 +408,6 @@ Le travail de diplôme ne peut être répété qu'une seule fois.
 
 Une participation financière est demandée aux étudiants pour la couverture
 des frais additionnels.
-
 Empêchement
 
 Art. 31 1Les étudiants empêchés d'effectuer et de présenter leur travail dans
@@ -434,12 +422,10 @@ nouvelle date pour la défense.
 
 La direction peut exiger des étudiants de recommencer leur travail de diplôme
 sur un autre sujet.
-
 4
 
 Une participation financière peut être demandée aux étudiants pour la
 couverture des frais additionnels.
-
 5
 
 414.212
@@ -482,10 +468,10 @@ CHAPITRE 8
 Dispositions finales
 Recours
 
-Art. 36 1Les décisions prises en application du présent règlement peuvent
+Art. 365) 1Les décisions prises en application du présent règlement peuvent
 faire l'objet d'un recours dans les trente jours, en deux exemplaires, auprès du
-Département de l'éducation, de la culture et des sports, puis auprès du
-Tribunal administratif.
+Département de l'éducation et de la famille, puis auprès du Tribunal
+administratif.
 2
 
 Le recours doit être signé, indiquer la décision attaquée, les motifs, les
@@ -493,36 +479,41 @@ conclusions et les moyens de preuve éventuels.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19795), s'applique pour le surplus.
-
+19796), s'applique pour le surplus.
 Abrogation
 
 Art. 37 Le présent règlement abroge les dispositions suivantes:
 – le règlement concernant les filières de formation dispensées par les écoles
-supérieures, du 11 juillet 20026);
+supérieures, du 11 juillet 20027);
 – les directives d'application du règlement concernant les filières de formation
 dispensées par les écoles supérieures, du 16 juin 2003;
-– l'arrêté de modification des directives d'application du règlement concernant
-les filières de formation dispensées par les écoles supérieures, du 30 mars
-2006;
 5)
+
 6)
+7)
 
 6
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 RSN 152.130
 FO 2002 N° 52
 
 414.212
+– l'arrêté de modification des directives d'application du règlement concernant
+les filières de formation dispensées par les écoles supérieures, du 30 mars
+2006;
 – le règlement et les directives d'application de la formation à plein temps de
 technicien-ne ET dispensées par le secteur supérieur de l'ET (règlement
 CEP du 25 septembre 2002 et directives CEP du 12 juin 2003);
 – le règlement organique de l'Ecole supérieure neuchâteloise d'informatique
-de gestion, du 13 décembre 19957);
+de gestion, du 13 décembre 19958);
 – le règlement organique de l'Ecole supérieure d'économie, du 11 janvier
-19998);
+19999);
 – le règlement concernant la formation de technicien-ne dipl. ES, filière
-microtechnique, du 10 juillet 20089).
+microtechnique, du 10 juillet 200810).
 Entrée en vigueur
 
 Art. 38 1Le présent règlement entre en vigueur au début de la rentrée scolaire
@@ -532,12 +523,12 @@ Art. 38 1Le présent règlement entre en vigueur au début de la rentrée scolai
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise
 
-7)
 8)
-9)
 
 FO 1995 N° 97
 FO 1999 N° 4
+10)
 FO 2008 N° 35
+9)
 
 7
