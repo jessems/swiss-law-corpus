@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.13"
 title: "Arrêté concernant les dispositifs d'alarme contre les agressions, l'effraction et le vol"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/59223/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59225/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11209"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ contre les agressions, l'effraction et le vol
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police cantonale, du 23 mars 19881);
@@ -192,10 +192,10 @@ En cas d'alarme, la police intervient dans la mesure de ses possibilités.
 
 Directives
 
-Art. 145) Le Département de la justice, de la sécurité et des finances, sur
-proposition du commandant de la police cantonale, et les directions de police
-locale indiquées à l'article 9 peuvent émettre des directives concernant les
-mesures à prendre dans le cadre du présent arrêté.
+Art. 145) Le Département de la justice, de la sécurité et de la culture (ci-après:
+le département), sur proposition du commandant de la police cantonale, et les
+directions de police locale indiquées à l'article 9 peuvent émettre des directives
+concernant les mesures à prendre dans le cadre du présent arrêté.
 
 Redevances
 
@@ -221,20 +221,24 @@ cours, un émolument pour chaque intervention ou début d'intervention de:
 a) 200 francs la première fois;
 b) 300 francs la deuxième fois;
 c) 400 francs à partir de la troisième fois.
+
+4)
+5)
+
+Teneur selon A du 14 mars 2007 (FO 2007 N° 21)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+
+3
+
+561.13
 2
 
 L'émolument est perçu auprès du bénéficiaire dont l'installation est
 directement reliée à une centrale de police, ou auprès du centre collecteur
 d'alarme qui a demandé l'intervention de la police.
-4)
-5)
-
-Teneur selon A du 14 mars 2007 (FO 2007 N° 21)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-3
-
-561.13
 3
 
 L'article 17 demeure réservé.
@@ -254,14 +258,14 @@ Recours:
 
 Art. 186) 1Les décisions prises en application du présent arrêté peuvent faire
 l'objet d'un recours:
-a) auprès du Département de la justice, de la sécurité et des finances, s'il
-s'agit d'une décision du commandant de la police cantonale;
+a) auprès du département, s'il s'agit d'une décision du commandant de la
+police cantonale;
 b) auprès du Conseil communal, s'il s'agit d'une décision de la direction de la
 police locale d'une des deux villes énumérées à l'article 9, alinéa 1.
 2
 
-Les décisions du Département de la justice, de la sécurité et des finances et
-du Conseil communal peuvent faire l'objet d'un recours au Tribunal cantonal.
+Les décisions du département et du Conseil communal peuvent faire l'objet
+d'un recours au Tribunal cantonal.
 3
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
@@ -273,9 +277,9 @@ l'arrêté concernant le tarif des frais de procédure, du 10 août 19838).
 
 Exécution
 
-Art. 209) Le Département de la justice, de la sécurité et des finances est
-chargé de l'application du présent arrêté, sous réserve des villes de Neuchâtel
-et du Locle où la compétence appartient à la direction de la police locale.
+Art. 209) Le département est chargé de l'application du présent arrêté, sous
+réserve des villes de Neuchâtel et du Locle où la compétence appartient à la
+direction de la police locale.
 
 Disposition
 transitoire
@@ -306,15 +310,15 @@ neuchâteloise.
 
 6)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 14 mars 2007 (FO 2007 N° 21) et A
+Teneur selon A du 14 mars 2007 (FO 2007 N° 21) et A du 22 décembre 2010 (FO 2010 N°
 er
-du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
+51) avec effet au 1 janvier 2011
 7)
 RSN 152.130
 8)
 RSN 164.11
 9)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 14 mars 2007 (FO 2007 N° 21)
+Teneur selon A du 14 mars 2007 (FO 2007 N° 21)
 10)
 RLN XV 165
 
