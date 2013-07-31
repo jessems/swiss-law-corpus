@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "611.211"
 title: "Vollzugsverordnung zur Verordnung über die Volksschule"
 lang: "de"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/84981/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/84983/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17223"
 format: "pdf-layout"
 ---
@@ -25,24 +25,20 @@ beschliesst:
 
 <sup>1</sup> Es gelten folgende Richtzahlen für die Klassengrössen:
 
-- a) Kindergarten 25
-- b) Primarschule 25
-- c) Einführungsklasse 14
-
-| d) | Besondere Klasse (Kleinklasse, Lerngruppe) | 14 |
+| a) | Kindergarten | 22 |
 |---|---|---|
-
-- e) Dreiteilige Sekundarstufe I
-  - − Sekundarschule 25
-  - − Realschule 25
-
-| − Besondere Klasse (Werkschule, Lerngruppe) | 14 |
-|---|---|
-| f) Kooperative Sekundarstufe I |  |
-| − Höhere Ansprüche | 25 |
-| − Mittlere Ansprüche | 25 |
-| − Besondere Klasse (Grundansprüche, Lerngruppe) | 14 |
-| g) Sonderschulen | 7 |
+| b) | Primarschule | 22 |
+| c) | Einführungsklasse | 14 |
+| d) | Besondere Klasse (Kleinklasse, Lerngruppe) | 14 |
+| e) | Dreiteilige Sekundarstufe I |  |
+|  | − Sekundarschule | 22 |
+|  | − Realschule | 18 |
+|  | − Besondere Klasse (Werkschule, Lerngruppe) | 14 |
+|  | f) Kooperative Sekundarstufe I |  |
+|  | − Höhere Ansprüche | 22 |
+|  | − Mittlere Ansprüche | 18 |
+|  | − Besondere Klasse (Grundansprüche, Lerngruppe) | 14 |
+|  | g) Sonderschulen | 7 |
 
 <sup>2</sup> Im Technischen Gestalten erfolgt der Unterricht in der Regel in gemischten Halbklassen, für welche die Richtzahl 14 gilt. Für den Hauswirtschaftsunterricht gilt die Richtzahl 16.
 
@@ -243,9 +239,9 @@ Der Erziehungsrat nimmt für die kantonalen Sonderschulen die Aufgaben des Schul
 
 <sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-[^1]: GS 21-69 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159c) vom 17. Juni 2008 (GS 22-17 und Departementsreform, GS 22-22w) und vom 25. November 2008 (GS 22-46).
+[^1]: GS 21-69 mit Änderungen vom 11. Dezember 2007 (Umsetzung NFA, GS 21-159c) vom 17. Juni 2008 (GS 22-17 und Departementsreform, GS 22-22w), vom 25. November 2008 (GS 22-46) und vom 26. Juni 2013 (GS 23-42).
 [^2]: SRSZ 611.210.
-[^3]: Abs. 3 in der Fassung vom 17. Juni 2008.
+[^3]: Abs. 1 Bst. a, b, e und f in der Fassung vom 26. Juni 2012; Abs. 3 in der Fassung vom 17. Juni 2008.
 [^4]: Abs. 1 Bst. a in der Fassung vom 17. Juni 2008.
 [^5]: Abs. 5 in der Fassung vom 17. Juni 2008.
 [^6]: Abs. 2 in der Fassung vom 17. Juni 2008.
@@ -262,4 +258,4 @@ Der Erziehungsrat nimmt für die kantonalen Sonderschulen die Aufgaben des Schul
 [^17]: GS 16-375.
 [^18]: GS 19-304.
 [^19]: GS 20-319.
-[^20]: Abl 2006 1064; Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007 2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1326, 1339) und vom 25. November 2008 am 1. Januar 2008 (Abl 2008 2503) in Kraft getreten.
+[^20]: Abl 2006 1064; Änderungen vom 11. Dezember 2007 sind am 1. Januar 2008 (Abl 2007 2402), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1326, 1339), vom 25. November 2008 am 1. Januar 2008 (Abl 2008 2503) und vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1626) in Kraft getreten.
