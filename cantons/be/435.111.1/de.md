@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/114941/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/114952/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -443,7 +443,8 @@ Art. 28
 Ausserordentliche Aufnahmen
 1 Bei Kandidatinnen und Kandidaten aus anderen Ausbildungsgängen der Sekundarstufe II entscheidet
 
-die Schulleitung über eine Aufnahme in eine bestehende HMS-Klasse, sofern freie Plätze vorhanden sind.
+die Schulleitung gestützt auf die Vorbildung über die Aufnahme in eine bestehende HMS-Klasse, sofern
+freie Plätze vorhanden sind. [Fassung vom 18. 6. 2013]
 2 Die Aufnahme erfolgt provisorisch für ein Semester.
 
 2.4.2 Promotionen
@@ -474,7 +475,8 @@ Promotion
 Für die Promotion ins nächste Semester müssen folgende Bedingungen erfüllt sein:
 a
 
-der Durchschnitt aller für die Promotion zählenden Noten beträgt mindestens 4,0,
+der auf eine Dezimalstelle gerundete Durchschnitt aller für die Promotion zählenden Noten
+beträgt mindestens 4,0, [Fassung vom 18. 6. 2013]
 
 b
 
@@ -513,8 +515,8 @@ Prüfungskommission, Zusammensetzung und Aufgaben
 Der Schulrat oder eine Prüfungskommission gemäss Schulreglement überwacht die Prüfungen, verfügt
 das Prüfungsresultat und stellt das Diplomzeugnis aus.
 Art. 33c [Eingefügt am 15. 1. 2008]
-Diplomfächer
 
+Diplomfächer
 Als Diplomfächer zählen die Grundlagenfächer, das Schwerpunktfach, die belegten Ergänzungsfächer
 und die belegten Fächer des beruflichen Unterrichts.
 Art. 33d [Eingefügt am 15. 1. 2008]
@@ -562,6 +564,169 @@ Handelsmittelschuldiplom
 Wer die Diplomprüfung bestanden hat, erhält das Handelsmittelschuldiplom. Es wird von der Vorsteherin
 bzw. dem Vorsteher des Mittelschul- und Berufsbildungsamts und von der Präsidentin oder dem
 Präsidenten der Prüfungskommission oder des Schulrats unterzeichnet.
+2.4a Informatikmittelschule (IMS) [Eingefügt am 18. 6. 2013]
+Art. 33k [Eingefügt am 18. 6. 2013]
+Aufnahme
+1 In eine IMS wird aufgenommen, wer am Ende des ersten Semesters des 9. Schuljahres
+
+a
+
+den gymnasialen Unterricht im 9. Schuljahr besucht und ein genügendes Zeugnis vorweist oder
+
+b
+
+bezüglich Sachkompetenz (Sekundarschulniveau) sowie Arbeits- und Lernverhalten in den
+Fächern Deutsch, Französisch, Mathematik und Natur-Mensch-Mitwelt im Hinblick auf den
+Unterricht an einer IMS von der zuständigen Behörde der Volksschule als geeignet beurteilt wird,
+wobei sich die Beurteilung sinngemäss nach den Bestimmungen für die Empfehlung für den
+Besuch des gymnasialen Unterrichts im 9. Schuljahr gemäss Mittelschulgesetzgebung richtet und
+
+c
+
+die Eignungsprüfung bestanden hat.
+
+2 Wer die Voraussetzungen gemäss Absatz 1 nicht erfüllt, absolviert eine Aufnahme- und eine
+
+Eignungsprüfung.
+3 Für Lernende aus Privatschulen gilt das Empfehlungsverfahren gemäss Absatz 1 Buchstabe b, falls sie
+
+zum Zeitpunkt der Anmeldung mindestens während den drei vorangehenden Semestern die betreffende
+Privatschule besucht haben.
+Art. 33l [Eingefügt am 18. 6. 2013]
+Altersgrenzen
+An eine IMS wird nur zugelassen, wer bis zum 30. April des Jahres, in dem er in das erste
+Ausbildungsjahr der IMS eintreten will, das 18. Altersjahr noch nicht vollendet hat.
+Art. 33m [Eingefügt am 18. 6. 2013]
+Eignungsprüfung
+1 Die Eignungsprüfung umfasst eine schriftliche Prüfung in den Bereichen Mathematik, Logik,
+
+Informatikanwendung und räumliche Wahrnehmung und dauert 30 bis 60 Minuten.
+2 Die Eignungsprüfung ist bestanden, wenn mindestens die Note 4,0 erreicht wird.
+
+Art. 33n [Eingefügt am 18. 6. 2013]
+Aufnahmeprüfung
+1 Die Aufnahmeprüfung umfasst je eine schriftliche Prüfung in den Fächern
+
+a
+
+Deutsch 60 bis 120 Minuten,
+
+b
+
+Französisch 45 bis 90 Minuten,
+
+c
+
+Mathematik 45 bis 90 Minuten,
+
+d
+
+Englisch 45 bis 90 Minuten.
+
+2 Die Aufnahmeprüfung ist bestanden, wenn der Durchschnitt aller Prüfungsnoten mindestens 4,0 beträgt
+
+und nicht mehr als eine ungenügende Prüfungsnote erzielt wird.
+3 Die Notengewichtung richtet sich nach den Vorschriften für die Aufnahme in die kaufmännische
+
+Berufsmaturitätsschule.
+Art. 33o [Eingefügt am 18. 6. 2013]
+Prüfungsstoff
+Der Prüfungsstoff für die Aufnahme- und die Eignungsprüfung richtet sich nach dem Sekundarschulniveau
+des Lehrplans für die Sekundarstufe I. Er wird zu Beginn des Schuljahres im Amtlichen Schulblatt bekannt
+gegeben.
+Art. 33p [Eingefügt am 18. 6. 2013]
+Aufnahme
+1 Die Schulleitung verfügt über die Aufnahme und eröffnet den Entscheid mit einem Notenausweis und mit
+
+einer Rechtsmittelbelehrung.
+2 Der Aufnahmeentscheid berechtigt zum Unterrichtsbeginn im direkt folgenden Schuljahr.
+3 Die Aufnahme erfolgt provisorisch für ein Semester.
+4 Erfüllen mehr Kandidatinnen und Kandidaten die Aufnahmebedingungen als Ausbildungsplätze zur
+
+Verfügung stehen, erfolgt die Aufnahme nach dem Ergebnis der Eignungsprüfung.
+Art. 33q [Eingefügt am 18. 6. 2013]
+
+Entscheid bei Ende des Probesemesters
+1 Definitiv aufgenommen wird, wer am Ende des Probesemesters die Promotionsbedingungen gemäss
+
+Artikel 33r erfüllt.
+2 Wer die Promotionsbedingungen nicht erfüllt, wird ausgeschlossen.
+3 Die Schulleitung kann das Provisorium in begründeten Fällen um ein Semester verlängern.
+
+Art. 33r [Eingefügt am 18. 6. 2013]
+Promotion
+1 Folgende Fächer sind für die Promotion relevant:
+
+a
+
+Deutsch,
+
+b
+
+Französisch,
+
+c
+
+Englisch,
+
+d
+
+Finanz- und Rechnungswesen,
+
+e
+
+Volkswirtschaft-Betriebswirtschaft-Recht,
+
+f
+
+Informatik,
+
+g
+
+Mathematik,
+
+h
+
+Geschichte,
+
+i
+
+Naturwissenschaften.
+
+2 Die Promotion ins nächste Semester setzt voraus, dass
+
+a
+
+der Durchschnitt aller für die Promotion zählenden Noten mindestens 4,0 beträgt, wobei das Fach
+Informatik für den Durchschnitt doppelt zählt,
+
+b
+
+höchstens zwei Fachnoten ungenügend sind und
+
+c
+
+die Differenz der ungenügenden Fachnoten zur Note 4,0 gesamthaft den Wert von 2,0 nicht
+übersteigt.
+
+Art. 33s [Eingefügt am 18. 6. 2013]
+Provisorische Promotion bzw. Nichtpromotion, Repetition und Ausschluss
+1 Wer am Ende eines Semesters die Promotionsbedingungen nicht erfüllt, wird provisorisch promoviert.
+
+Dies ist letztmals ein halbes Jahr vor Abschluss der Ausbildung möglich.
+2 Wer zum zweiten Mal die Promotionsbedingungen nicht erfüllt, wird nicht promoviert und muss die
+
+letzten zwei Semester repetieren. Eine Verlängerung des Provisoriums gemäss Artikel 33q Absatz 3 wird
+nicht mitberücksichtigt.
+3 Während der Ausbildungszeit kann nur einmal repetiert werden.
+4 Wer die Promotionsbedingungen ein weiteres Mal nicht erfüllt, wird vom Unterricht ausgeschlossen.
+5 Die Schulleitung kann in begründeten Fällen Ausnahmen von Absatz 2 bis 4 beschliessen.
+
+Art. 33t [Eingefügt am 18. 6. 2013]
+Qualifikationsverfahren und Berufsmaturitätsprüfung
+Das Qualifikationsverfahren zur Erlangung des eidgenössischen Fähigkeitszeugnisses Informatiker/-in mit
+Schwerpunkt Applikationsentwicklung sowie die Berufsmaturitätsprüfungen richten sich nach den
+massgebenden Bestimmungen des Bundes und des Kantons.
 2.5 Aufnahmeverfahren in Lehrwerkstätten
 Art. 34
 1 In eine Lehrwerkstätte wird im Rahmen der verfügbaren Ausbildungsplätze aufgenommen, wer
@@ -580,7 +745,6 @@ ein Aufnahmegespräch absolviert hat.
 3 Prüfungsinhalt, -umfang und -dauer werden in einem Aufnahmereglement geregelt. Es wird von der
 
 Erziehungsdirektion genehmigt. [Eingefügt am 15. 1. 2008]
-
 2.6 Berufsmaturität (BM)
 2.6.1 Aufnahme in die lehrbegleitende Berufsmaturitätsschule (BMS 1)
 Art. 35
@@ -589,7 +753,8 @@ Prüfungsfreie Aufnahme und Eignungsprüfung
 
 a
 
-im deutschsprachigen Kantonsteil den gymnasialen Unterricht besucht,
+im deutschsprachigen Kantonsteil den gymnasialen Unterricht besucht und ein genügendes
+Zeugnis vorweist, [Fassung vom 18. 6. 2013]
 
 b
 
@@ -649,6 +814,7 @@ Art. 38
 
 Mittelschulvorbereitung im deutschsprachigen Kantonsteil bzw. nach Niveau B im französischsprachigen
 Kantonsteil (jeweils bis Ende des ersten Semesters des 9. Schuljahres).
+
 2 Die Prüfungspensen werden jeweils zu Beginn des Schuljahres im Amtlichen Schulblatt publiziert.
 
 Art. 39
@@ -810,7 +976,9 @@ insgesamt mindestens 45 Notenpunkte erzielt.
 2 Anstelle der Zeugnisnoten des zweiten Semesters können die Noten von Vergleichsarbeiten in diesen
 
 Fächern herangezogen werden. Die Schulleitung entscheidet über das Verfahren.
-3 Es dürfen höchstens zwei Fachnoten im Durchschnitt ungenügend sein.
+3 Es dürfen höchstens zwei Fachnoten im Durchschnitt, gerundet auf einen Zehntel, ungenügend sein.
+
+[Fassung vom 18. 6. 2013]
 
 Art. 44
 Ausserordentliche Aufnahmen
@@ -948,7 +1116,6 @@ Zeichnen/Gestalten
 
 Art. 48
 Ausserordentliche Aufnahme
-
 1 Die Schulleitung kann gestützt auf die Vorbildung Kandidatinnen und Kandidaten ganz oder teilweise
 
 von der Aufnahmeprüfung befreien.
@@ -991,8 +1158,8 @@ Zulassung
 
 a
 
-an der BMS 2 bis zum Zeugnistermin in jedem Fach mindestens 80 Prozent des Unterrichts
-besucht und [Fassung vom 6. 3. 2007]
+an der BMS 2 bis zum Notenschluss in jedem Fach mindestens 80 Prozent des Unterrichts
+besucht und [Fassung vom 18. 6. 2013]
 
 b
 
@@ -1005,13 +1172,13 @@ Prüfungsfächer und -dauer
 Die Bestimmungen über die Prüfungsfächer und die Prüfungsdauer der einzelnen
 Berufsmaturitätsrichtungen finden sich im Anhang 2. [Fassung vom 15. 1. 2008]
 Art. 54
+
 Vorgezogene Prüfungen
 Vorgezogene Prüfungen finden an der BMS 1 frühestens nach dem zweiten Ausbildungsjahr, an der BMS
 2 frühestens nach dem ersten Ausbildungsjahr, statt. Die Kantonale Berufsmaturitätskommission (KBMK)
 legt auf Antrag der Schulleitung diejenigen Prüfungsfächer fest, die vorzeitig abgeschlossen werden
 können.
 Art. 55
-
 Berechnung der Erfahrungs-, Prüfungs- und Fachnoten
 1 Die Erfahrungsnote entspricht dem arithmetischen Mittel der Zeugnisnoten der letzten beiden Semester,
 
@@ -1028,8 +1195,7 @@ Art. 56
 Note der IDPA
 1 Die Note für die interdisziplinäre Projektarbeit (IDPA) ist Teil der Zeugnisnote in mindestens einem der
 
-beteiligten Fächer in jenem Semester, in dem die IDPA abgeschlossen wird. Bei der kaufmännischen BM
-bildet das arithmetische Mittel der Note für die IDPA und der Erfahrungsnote im Ergänzungsfach die BMZeugnisnote im Ergänzungsfach. [Fassung vom 6. 3. 2007]
+beteiligten Fächer in jenem Semester, in dem die IDPA abgeschlossen wird. [Fassung vom 18. 6. 2013]
 2 Die Schulleitung entscheidet, in welchen Fächern die IDPA mit welcher Gewichtung berücksichtigt wird.
 
 [Fassung vom 6. 3. 2007]
@@ -1066,13 +1232,13 @@ Zusatzprüfung absolviert werden. [Fassung vom 15. 1. 2008]
 3 BMS-Absolventinnen und -Absolventen, die bereits aufgrund der Diplom- und Zusatzprüfung die BM-
 
 Bestehensnorm nicht erfüllen, legen die Prüfung im Fach «Praktische Arbeiten» frühestens zusammen mit
+
 der Wiederholung der Diplom- bzw. Zusatzprüfung ab. [Eingefügt am 15. 1. 2008]
 4 Wird die BM-Bestehensnorm nach der Prüfung im Fach «Praktische Arbeiten» nicht erfüllt, erfolgt die
 
 Prüfungswiederholung beim nächsten ordentlichen Prüfungstermin. Es muss dabei eine neue schriftliche
 Arbeit im Fach «Praktische Arbeiten» geschrieben werden. [Eingefügt am 15. 1. 2008]
 Art. 61
-
 Fernbleiben von der Prüfung und Unregelmässigkeiten während der Prüfung
 Die Bestimmungen von Artikel 83 BerV gelten sinngemäss.
 Art. 62
@@ -1206,6 +1372,7 @@ Art. 70c [Fassung vom 27. 5. 2011]
 1 Die Schlussprüfung ist als schriftliche Einzelprüfung von 120 bis 180 Minuten Dauer abzulegen.
 
 2.8.2 Qualifikationsverfahren bei nicht formal erworbener Bildung
+
 Art. 71
 Anrechnung der Berufspraxis bei einem Lehrabschluss ohne Lehrvertrag
 1 Liegt bereits ein Lehrabschluss vor, so wird dies bei der Berechnung der geforderten Berufspraxis
@@ -1428,7 +1595,6 @@ Zielgruppenspezifische Angebote Themenspezifische Angebote
 2 Als Regionen mit geringer Bevölkerungsdichte gelten die Verwaltungskreise Berner Jura,
 
 Obersimmental-Saanen, Frutigen-Niedersimmental und Interlaken-Oberhasli sowie der Verwaltungskreis
-
 Emmental ohne die Agglomeration Burgdorf. Massgebend ist der Kursort. [Fassung vom 27. 5. 2011]
 Art. 79
 1. Beiträge an Beratung von Fachgruppen und Organisationen
@@ -1509,6 +1675,7 @@ Mindestmass pro Seite beträgt 10,5×21 cm (entspricht Format A 6/5 [Fassung vom
 3 Es können Beiträge an die Publikation regionaler Kursprogramme im Internet ausgerichtet werden.
 
 Art. 81
+
 3. Beiträge an weitere Umsetzungshilfen und begleitende Massnahmen
 1 Die weiteren Umsetzungshilfen und begleitenden Massnahmen umfassen insbesondere Leistungen wie
 
@@ -1518,66 +1685,35 @@ spezifischen Kursangebotes), Koordination, Dokumentation sowie Erprobung neuer L
 
 4. Berufs-, Studien- und Laufbahnberatung
 Art. 82
-
-Grundangebot
-1 Zum Grundangebot der Berufs-, Studien- und Laufbahnberatung gemäss Artikel 111 Absatz 1 BerV
-
-gehören insbesondere
-a
-
-die Erstellung und Bearbeitung von Informationsmitteln über alle Bildungsbereiche für den
-Einsatz durch die Berufsberatungs- und Informationszentren (BIZ) und im Internet,
-
-b
-
-die Organisation und Durchführung von Informationsveranstaltungen für Jugendliche und
-Erwachsene in Zusammenarbeit mit Bildungsinstitutionen, Lehrbetrieben und Organisationen der
-Arbeitswelt,
-
-c
-
-die persönliche Beratung vor und während einer Ausbildung auf der Sekundarstufe II und im
-Übergang von der Erstausbildung ins Erwerbsleben,
-
-d
-
-die persönliche Beratung nach abgeschlossener Erstausbildung zur Neuorientierung im Umfang
-von maximal zwei Beratungssitzungen pro Jahr und
-
-e
-
-die Beratung und Begleitung von Personen in wirtschaftlich schwierigen Verhältnissen mit
-erschwerten Bedingungen beim Einstieg ins Erwerbsleben.
-
-Art. 83
+... [Aufgehoben am 18. 6. 2013]
+Art. 83 [Fassung vom 18. 6. 2013]
 Erweitertes Angebot
-Das erweiterte Angebot der Berufs-, Studien- und Laufbahnberatung gemäss Artikel 112 Absatz 1 BerV
-umfasst
+Zum erweiterten Angebot der Berufs-, Studien-, und Laufbahnberatung gemäss Artikel 112 BerV gehören
+insbesondere
 a
 
-Angebote zu Stellensuche, zur Bewerbung, Neuorientierung, Laufbahnplanung Erwachsener und
-zur Bilanzierung von Kompetenzen sowie Assessments, Potenzialanalyse usw.,
+die persönliche Beratung von Erwachsenen mit folgenden Ausnahmen:
+1. Kurzgespräche in den Infotheken,
+2. die Beratung vor und während einer Erstausbildung auf Sekundarstufe II,
+3. die Beratung vor und während einer tertiären Vollzeit-Erstausbildung bis zum
+vollendeten 26. Altersjahr
+4. die Beratung von Personen in wirtschaftlich schwierigen Verhältnissen,
 
 b
 
-Beratung zur Integration von Erwerbslosen in den Arbeitsmarkt, welche durch die regionalen
-Arbeitsvermittlungen (RAV) zugewiesen werden und Beratung weiterer Kundengruppen anderer
-Institutionen, mit welchen entsprechende vertragliche Abmachungenvorliegen,
+erweiterte Leistungen für Jugendliche und Erwachsene wie Lernberatung, Coaching,
+Potenzialanalysen, Assessments, wobei die Leistungen des Case Management Berufsbildung
+ausgenommen sind,
 
 c
 
-erweiterte Beratungsleistungen bei Schwierigkeiten, Konflikten und Krisen in Ausbildung und
-Beruf (z.B. Lernberatung, Coaching usw.),
+die Beratung von Kundengruppen, die durch die regionalen Arbeitsvermittlungen (RAV) oder
+durch andere Institutionen zugewiesen werden, mit denen entsprechende vertragliche
+Abmachungen vorliegen,
 
 d
 
-Erstellen und Bearbeiten von Informationsmedien für die Berufs-, Studien- und Laufbahnberatung
-im Auftrag Dritter und
-
-e
-
-weitere Leistungsangebote wie Kurse und Workshops ausserhalb des Grundangebots in
-Absprache mit der Zentralstelle für Berufs-, Studien-, und Laufbahnberatung (ZBSL).
+weitere Dienstleistungen im Auftrag Dritter.
 
 5. Übertragung an private Anbieter
 5.1 Ausschreibungsverfahren
@@ -1601,9 +1737,9 @@ Kontenplan, Bruttoprinzip
 2 Es gilt das Bruttoprinzip. Alle Aufwände sind in einem Aufwandkonto und alle Erträge in einem
 
 Ertragskonto zu verbuchen. Aufwand- und Ertragsminderungen sind möglich, wenn die Korrekturen im
-
 selben Jahr erfolgen und denselben Gegenstand betreffen.
 Art. 86
+
 Mietverträge
 Die Mietkosten werden als Betriebskosten anerkannt. Für die Anerkennung der Kosten sind folgende
 Unterlagen einzureichen: [Einleitungssatz Fassung vom 27. 5. 2011]
@@ -1692,7 +1828,6 @@ Gebührenregelungen für vergleichbare Angebote anderer Kantone und privater Anb
 3 Die Semestergebühr setzt sich aus einer Pauschale (Fixkostenanteil) von 600 Franken und einem
 
 Lektionenbeitrag nach folgender Abstufung zusammen: [Absatz 3 eingefügt am 15. 1. 2008]
-
 a
 
 Wirtschaft II
@@ -1735,14 +1870,16 @@ Garten- und Landschaftsbau
 
 g
 
-Gesundheit
-
-0.–
+... [Aufgehoben am 18. 6. 2013]
 
 4 Bei modularen Bildungsgängen setzt sich die Semestergebühr aus einer Lektionenpauschale
 
 (Fixkostenanteil) von 1.20 Franken pro Lektion und einem Lektionenbeitrag gemäss Absatz 3 Buchstaben
 a bis f zusammen. [Eingefügt am 15. 1. 2008]
+5 Die Höhe der Semestergebühren am Berner Bildungszentrum Pflege und am Zentrum für medizinische
+
+Bildung (medi) für die Bildungsgänge der höheren Fachschule sowie für die Nachdiplomstudiengänge
+richten sich nach der Fachhochschulgesetzgebung. [Eingefügt am 18. 6. 2013]
 6.4 Entschädigungen
 Art. 91
 1. Mitglieder der KPK und Fachpersonen aus der beruflichen Praxis
@@ -1770,12 +1907,18 @@ Franken. Es wird mindestens der Betrag für acht Prüfungen ausgerichtet.
 
 Kandidatin oder Kandidat 15 Franken. Es wird mindestens der Betrag für acht Prüfungen pro Halbtag oder
 zwölf Prüfungen pro Tag ausgerichtet.
-3 Für den Ersatz der Spesen gelten die Bestimmungen für das Kantonspersonal.
-4 Sofern Hauptexpertinnen und Hauptexperten Dozierende der Berner Fachhochschule sind, werden sie
+3 Die Entschädigung der BM-Expertinnen und -Experten für die Teilnahme an der Schlusssitzung oder an
+
+Besprechungen beträgt 15 Franken, sofern sie gleichentags an den Prüfungen beteiligt waren und dafür
+entschädigt werden. In den übrigen Fällen richtet sich die Entschädigung der Expertinnen und Experten
+nach der Verordnung über die Taggelder und die Reiseentschädigung der Mitglieder staatlicher
+Kommissionen. [Fassung vom 18. 6. 2013]
+4 Für den Ersatz der Spesen gelten die Bestimmungen für das Kantonspersonal.
+5 Sofern Hauptexpertinnen und Hauptexperten Dozierende der Berner Fachhochschule sind, werden sie
 
 von dieser entschädigt. Andere Hauptexpertinnen und -experten erhalten eine Pauschale, welche sich
 nach der Entschädigung der Berner Fachhochschule richtet.
-5 Bei Prüfungsbesuchen gelten für die Mitglieder der KBMK und für die BM-Hauptexpertinnen und -
+6 Bei Prüfungsbesuchen gelten für die Mitglieder der KBMK und für die BM-Hauptexpertinnen und -
 
 Hauptexperten die kantonalen Bestimmungen über die Taggelder und Reiseentschädigungen der
 Mitglieder staatlicher Kommissionen.
@@ -1827,10 +1970,10 @@ Zu Artikel 53
 Prüfungsfächer und -dauer der BM-Prüfungen
 
 Anhang 3
+
 6.4.2006 DV
 BAG 06–45, in Kraft am 1. 1. 2006 bzw. 1. 6. 2006 und 1. 8. 2006
 Änderungen
-
 6.3.2007 DV
 BAG 07–38, in Kraft am 1. 4. 2007
 15.1.2008 DV
@@ -1850,3 +1993,43 @@ Anwendung.
 neurechtliche Ausbildung ein. Fehlende Ausbildungsteile müssen nachgeholt werden.
 3. Lernende des letzten Ausbildungsgangs nach bisherigem Recht, die die Diplomprüfung nicht
 bestehen, wiederholen die Diplomprüfung nach bisherigem Recht.
+18.6.2013 DV
+BAG 13–57, in Kraft am 1. 8. 2013
+Übergangsbestimmungen
+1. Auf den 1. August 2013 wird in eine kaufmännische BMS 2 prüfungsfrei aufgenommen, wer
+a
+
+im Zeugnis des 5. Semesters einer Berufsfachschule in den Fächern Deutsch,
+Französisch, Englisch sowie Wirtschaft und Gesellschaft (zählt doppelt) einen
+Durchschnitt von mindestens 4,8 erzielt, wobei keine dieser Noten ungenügend ist oder
+
+b
+
+im Zeugnis des 5. Semesters einer Handelsmittelschule mit Diplomlehrgang in den
+Fächern Deutsch, Französisch, Englisch, Rechnungswesen und
+Wirtschaftswissenschaften (Recht, Betriebswirtschaft, Volkswirtschaft) einen
+Durchschnitt von mindestens 4,8 erzielt, wobei keine dieser Noten ungenügend ist.
+
+2. Gehaltene Kursstunden im Jahr 2014 werden wie folgt unterstützt:
+2.1 Angebote gemäss Artikel 76 Absatz 1 mit bis zu 225 Franken,
+2.2 Angebote gemäss Artikel 76 Absatz 2 mit bis zu 195 Franken,
+2.3 Angebote gemäss Artikel 77 Absatz 2
+a
+
+mit bis zu 65 Franken bei einem Kursleitenden und mindestens acht Teilnehmenden,
+
+b
+
+mit bis zu 115 Franken bei zwei Kursleitenden und mindestens 16 Teilnehmenden,
+
+c
+
+mit bis zu 165 Franken bei drei Kursleitenden und mindestens 24 Teilnehmenden.
+
+Inkrafttreten
+1. Diese Änderung tritt unter Vorbehalt der Ziffern 2 bis 5 am 1. August 2013 in Kraft.
+2. Die Aufhebung von Unterabschnitt 2.4.3 und von Artikel 33a bis 33i tritt am 1. August 2014 in
+Kraft.
+3. Die Aufhebung von Artikel 60 tritt am 1. August 2018 in Kraft.
+4. Die Änderung der Artikel 46 Absatz 1 und 62 Absatz 1 und 2 tritt am 1. August 2014 in Kraft.
+5. Die Änderung der Artikel 74, 76, 77, 81 und 81a tritt am 1. Januar 2014 in Kraft.
