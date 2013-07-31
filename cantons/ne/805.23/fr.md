@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.23"
 title: "Arrêté d'exécution de l'ordonnance fédérale sur la protection contre le bruit (OPB)"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/59823/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226207/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11324"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ de l'ordonnance fédérale sur la protection
 contre le bruit (OPB)
 
 Etat au
-er
-1 mars 2010
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la protection de l'environnement, du 7 octobre 19831);
@@ -45,18 +44,13 @@ a) Information,
 conseils et
 formation
 
-Art. 2
-Le SENE informe le public et conseille les autorités et les milieux
+Art. 27) 1Le SENE informe le public et conseille les autorités et les milieux
 concernés.
 
 b) Décisions
 
 Art. 38) 1Le SENE est compétent pour prendre toute décision d'application de
 l'OPB, notamment:
-
-7)
-
-1
 
 2
 
@@ -68,39 +62,35 @@ et du service de l'aménagement du territoire (SAT);
 b) fixer, pour ce qui concerne la protection contre le bruit, les exigences
 relatives aux installations nouvelles ou modifiées ainsi qu'aux installations
 existantes;
-c) évaluer les projets de construction de bâtiments destinés au séjour
-prolongé des personnes;
+
 RLN XIV 227
-1)
-RS 814.01
-2)
-RS 814.331
-3)
-RSN 461.01
-4)
-RSN 730.1
-5)
-RSN 701.0
-6)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
-7)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
-8)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 22 février 2010 (FO 2010 N° 8)
+1) RS 814.01
+2) RS 814.331
+3) RSN 461.01
+4) RSN 730.1
+5) RSN 701.0
+6) Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+7) Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+8) Teneur selon A du 22 février 2010 (FO 2010 N° 8). Dans tout le texte, la désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+31), avec effet au 1er août 2013.
 
 1
 
 805.23
+c) évaluer les projets de construction de bâtiments destinés au séjour prolongé
+des personnes;
 d) contrôler le respect des exigences fixées en application de l'OPB.
 2
 
-Le SENE notifie sa décision au requérant, avec copie au Conseil communal
-et à l'intendance des bâtiments de l'Etat.
+Le SENE notifie sa décision au requérant, avec copie au Conseil communal et
+à l'intendance des bâtiments de l'Etat.
 3
 
-Les décisions du SENE peuvent faire l'objet d'un recours au Département de
-la gestion du territoire conformément à la loi sur la procédure et la juridiction
-administratives (LPJA).
+Les décisions du SENE peuvent faire l'objet d'un recours au Département du
+développement territorial et de l'environnement (ci-après: le département)
+conformément à la loi sur la procédure et la juridiction administratives (LPJA).
 c) Préavis
 
 Art. 49) 1Les plans communaux des degrés de sensibilité au bruit sont
@@ -141,8 +131,8 @@ départements concernés arbitreront et, à défaut, le Conseil d'Etat.
 
 Entrée en vigueur
 
-Art. 912) 1Le Département de la gestion du territoire est chargé de l'application
-du présent arrêté qui entre immédiatement en vigueur.
+Art. 9 1Le département est chargé de l'application du présent arrêté qui entre
+immédiatement en vigueur.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -152,10 +142,7 @@ neuchâteloise.
 
 Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 Teneur selon A du 22 février 2010 (FO 2010 N° 8)
-11)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
-12)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+11) Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 10)
 
 2
