@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "352.2"
 title: "Arrêté relatif à la santé et aux soins en milieu carcéral"
 lang: "fr"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/62367/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62368/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11787"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ relatif à la santé et aux soins en milieu carcéral
 
 Etat au
 er
-1 mars 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'exécution et l'application des peines et mesures pour les
@@ -278,15 +278,15 @@ arrêté, en vue de proposer, le cas échéant, des améliorations.
 Mise en œuvre du
 dispositif sanitaire
 
-Art. 11 Le Département de la justice, de la sécurité et des finances, par son
-service pénitentiaire, pourvoit, en collaboration avec le Département de la
-santé et des affaires sociales, par son service de la santé publique, à la mise
-en oeuvre du dispositif sanitaire défini par le présent arrêté.
+Art. 1110) Le Département de la justice, de la sécurité et de la culture, par son
+service pénitentiaire, pourvoit, en collaboration avec le Département des
+finances et de la santé, par son service de la santé publique, à la mise en
+oeuvre du dispositif sanitaire défini par le présent arrêté.
 
 Abrogation
 
 Art. 12 Le présent arrêté abroge l’arrêté concernant l'assistance médicale
-aux personnes privées de leur liberté, du 7 novembre 198410).
+aux personnes privées de leur liberté, du 7 novembre 198411).
 
 Entrée en vigueur
 
@@ -298,14 +298,18 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 8)
-9)
-10)
 
 er
 
 Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet rétroactif au 1 mars 2011
 RSN 152.510
-
+10)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+11)
 RLN X 396
+9)
 
 5
