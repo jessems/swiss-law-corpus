@@ -3,97 +3,75 @@ jurisdiction: "NE"
 number: "764.10"
 title: "Arrêté concernant l'exploitation des installations à câbles transportant des personnes – sans concession fédérale"
 lang: "fr"
-version: "2011-06-27"
-source: "https://www.lexfind.ch/tolv/55523/fr"
+version: "2013-08-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/764.10.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10462"
-format: "pdf"
+format: "portal-html"
 ---
 
-764.10
-27
-juin
-2011
+27 juin 2011
 
-Arrêté
-concernant l'exploitation des installations à câbles
-transportant des personnes – sans concession fédérale
+Arrêté<br>concernant l'exploitation des installations à câbles transportant des personnes – sans concession fédérale
+
+[^1]
+
+Etat au<br>1<sup>er</sup> août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur les installations à câbles transportant des personnes
-(LICa), du 23 juin 20061);
-vu l'ordonnance fédérale sur les installations à câbles transportant des
-personnes (OICa), du 21 décembre 20062);
-vu le concordat concernant les téléphériques et skilifts sans concession
-fédérale, du 15 octobre 1951;
-vu le règlement sur la construction et l'exploitation des téléphériques, téléskis
-et ascenseurs inclinés sans concession fédérale, approuvé par la Conférence
-du concordat, le 27 novembre 1972;
-vu la loi concernant les émoluments, du 10 novembre 19203), et son arrêté
-d'exécution, du 7 janvier 19214);
-sur la proposition du conseiller d'Etat, chef du Département de la gestion du
-territoire,
+
+vu la loi fédérale sur les installations à câbles transportant des personnes (LICa), du 23 juin 2006[^2];
+
+vu l'ordonnance fédérale sur les installations à câbles transportant des personnes (OICa), du 21 décembre 2006[^3];
+
+vu le concordat concernant les téléphériques et skilifts sans concession fédérale, du 15 octobre 1951;
+
+vu le règlement sur la construction et l'exploitation des téléphériques, téléskis et ascenseurs inclinés sans concession fédérale, approuvé par la Conférence du concordat, le 27 novembre 1972;
+
+vu la loi concernant les émoluments, du 10 novembre 1920[^4], et son arrêté d'exécution, du 7 janvier 1921[^5];
+
+sur la proposition du conseiller d'Etat, chef du Département de la gestion du territoire,
+
 arrête:
 
-Article premier Le présent arrêté a pour but de définir les modalités
-d'application du Concordat concernant les téléphériques et skilifts sans
-concession, du 15 octobre 1951, auquel le canton de Neuchâtel est partie
-depuis le 9 janvier 19545).
-Art. 2 1Le présent arrêté s'applique à toutes les installations à câbles
-transportant des personnes sans concession fédérale.
-2
+###### Article premier
 
-L'usage de ces installations peut être à titre privé comme destiné au public.
+Le présent arrêté a pour but de définir les modalités d'application du Concordat concernant les téléphériques et skilifts sans concession, du 15 octobre 1951, auquel le canton de Neuchâtel est partie depuis le 9 janvier 1954[^6].
 
-Art. 3 1Le Département de la gestion du territoire est l'autorité cantonale de
-surveillance des installations à câbles transportant des personnes sans
-concession fédérale.
-2
+###### Art. 2
 
-Le service des ponts et chaussées (ci-après: le service) est l'autorité chargée
-de l'exécution du Concordat.
-3
+<sup>1</sup> Le présent arrêté s'applique à toutes les installations à câbles transportant des personnes sans concession fédérale.
 
-Le service est habilité à établir des directives.
+<sup>2</sup> L'usage de ces installations peut être à titre privé comme destiné au public.
 
-4
+###### Art. 3[^7]
 
-Il perçoit des émoluments et des frais pour l'accomplissement de ses tâches.
+<sup>1</sup> Le Département du développement territorial et de l'environnement (ci-après: le département) est l'autorité cantonale de surveillance des installations à câbles transportant des personnes sans concession fédérale.
 
-o
+<sup>2</sup> Le service des ponts et chaussées (ci-après: le service) est l'autorité chargée de l'exécution du Concordat.
 
-FO 2011 N 26
-1)
-RS 743.01
-2)
-RS 743.011
-3)
-RSN 152.150
-4)
-RSN 152.150.10
-5)
-RSN 764.3
+<sup>3</sup> Le service est habilité à établir des directives.
 
-1
+<sup>4</sup> Il perçoit des émoluments et des frais pour l'accomplissement de ses tâches.
 
-764.10
-Art. 4 Les autorisations d'exploitation délivrées antérieurement à l'entrée en
-vigueur du présent arrêté doivent être adaptées dans un délai de deux ans.
-Art. 5 Le présent arrêté abroge et remplace l'arrêté concernant les
-installations mécaniques destinées à remorquer les skieurs, du 12 janvier
-19516).
-Art. 6
+###### Art. 4
 
-1
+Les autorisations d'exploitation délivrées antérieurement à l'entrée en vigueur du présent arrêté doivent être adaptées dans un délai de deux ans.
 
-Le présent arrêté entre en vigueur avec effet immédiat.
+###### Art. 5
 
-2
+Le présent arrêté abroge et remplace l'arrêté concernant les installations mécaniques destinées à remorquer les skieurs, du 12 janvier 1951[^8].
 
-Il sera publié dans la Feuille officielle et inséré dans le Recueil de la législation
-neuchâteloise.
+###### Art. 6
 
-6)
+<sup>1</sup> Le présent arrêté entre en vigueur avec effet immédiat.
 
-2
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré dans le Recueil de la législation neuchâteloise.
 
-RLN II 256
+[^1]: FO 2011 No 26
+[^2]: RS 743.01
+[^3]: RS 743.011
+[^4]: RSN 152.150
+[^5]: RSN 152.150.10
+[^6]: RSN 764.3
+[^7]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1<sup>er</sup> août 2013.
+[^8]: RLN II 256
