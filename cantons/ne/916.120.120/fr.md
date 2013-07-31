@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.120"
 title: "Arrêté concernant la liste des cépages rouges pouvant être utilisés pour le coupage et l'assemblage du Pinot noir avec appellation d'origine neuchâteloise"
 lang: "fr"
-version: "2007-07-04"
-source: "https://www.lexfind.ch/tolv/63235/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12045"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Arrêté
 concernant la liste des cépages rouges
 pouvant être utilisés pour le coupage et l'assemblage
 du Pinot noir avec appellation d'origine neuchâteloise
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’ordonnance sur la viticulture et l’importation de vin, du 7 décembre 19981);
@@ -47,31 +51,19 @@ l'assemblage des vins rouges avec appellation d'origine neuchâteloise.
 –
 –
 
+Application
+
 Dunkelfelder
 Galotta
 Gamaret
 Garanoir.
 
-Application
+Art. 36) Le Département du développement territorial et de l'environnement
+est chargé de l'exécution du présent arrêté.
 
-Art. 3 Le Département de l’économie est chargé de l'exécution du présent
-arrêté.
+o
 
-Entrée en vigueur
-et publication
-
-Art. 4
-
-1
-
-Le présent arrêté entre immédiatement en vigueur.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-FO 2007 No 50
+FO 2007 N 50
 1)
 RS 916.140
 2)
@@ -82,5 +74,26 @@ RSN 916.120
 RSN 916.120.0
 5)
 RSN 916.120.1
+6)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
+
+916.120.120
+Entrée en vigueur
+et publication
+
+Art. 4
+2
+
+1
+
+Le présent arrêté entre immédiatement en vigueur.
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+2
