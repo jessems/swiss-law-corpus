@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.513.43"
 title: "Arrêté concernant l'engagement des enseignant-e-s du Centre Pierre-Coullery"
 lang: "fr"
-version: "2006-08-15"
-source: "https://www.lexfind.ch/tolv/61509/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61511/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11626"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant l'engagement des enseignant-e-s
 du Centre Pierre-Coullery
 
 Etat au
-15 août 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle, du 23 juin 19811);
@@ -66,7 +67,9 @@ Le temps consacré aux points a, b et c, qui constituent l'essentiel de l'acte
 pédagogique, doit correspondre à un minimum de 50% de l'activité
 professionnelle.
 
-FO 2004 No 50
+o
+
+FO 2004 N 50
 1)
 RLN VIII 30; actuellement L du 22 février 2005 (RSN 414.10)
 2)
@@ -155,6 +158,8 @@ correspondant à un poste à temps complet, le personnel enseignant a droit à
 
 Ces jours de vacances sont fixés d'entente avec la direction.
 
+Jours fériés
+
 6)
 
 2
@@ -162,12 +167,9 @@ Ces jours de vacances sont fixés d'entente avec la direction.
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 26 juin 2006 (FO 2006 N° 48)
 
 152.513.43
-Jours fériés
-
 Art. 6 Le personnel enseignant bénéficie des jours fériés. Sont considérés
 comme jours fériés, en sus des jours fériés légaux, les jours désignés par le
 Conseil d'Etat pour les titulaires de la fonction publique.
-
 Décharges
 
 Art. 77) 1Le personnel enseignant est déchargé par l'autorité scolaire
@@ -180,7 +182,7 @@ Cette mesure est applicable dès le début de l'année scolaire qui suit l'âge 
 référence. Cette décharge pour raison d'âge concerne les titulaires d'une
 charge d'enseignement complète mais peut s'appliquer également au
 bénéficiaire d'une retraite partielle à partir de 60 ans selon des modalités
-définies par le Département de l'éducation, de la culture et des sports.
+définies par le Département de l'éducation et de la famille.
 Enseignement
 dans les filières
 
@@ -200,20 +202,22 @@ l'engagement des enseignant-e-s du Centre Pierre-Coullery, du 12 mars
 
 Entrée en vigueur
 
-Art. 119) 1Le Département de l'éducation, de la culture et des sports, par le
-service de la formation professionnelle, est chargé de l'application du présent
-arrêté qui entre en vigueur au début de l'année scolaire 2004-2005.
+Art. 11 1Le Département de l'éducation et de la famille, par le service de la
+formation professionnelle, est chargé de l'application du présent arrêté qui
+entre en vigueur au début de l'année scolaire 2004-2005.
 2
 
-Le Département de l'éducation, de la culture et des sports et le service de la
-formation professionnelle peuvent édicter des directives à cet effet.
+Le Département de l'éducation et de la famille et le service de la formation
+professionnelle peuvent édicter des directives à cet effet.
 
 7)
-8)
-9)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+8)
+
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 FO 2003 N° 27
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
 3
