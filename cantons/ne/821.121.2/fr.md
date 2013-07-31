@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.121.2"
 title: "Arrêté fixant la liste des hôpitaux neuchâtelois admis à pratiquer à charge de l'assurance obligatoire des soins (loi fédérale sur l'assurance-maladie (LAMal))"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/62330/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62332/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11780"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Arrêté
 fixant la liste des hôpitaux neuchâtelois admis à pratiquer
 à charge de l'assurance obligatoire des soins (loi fédérale
 sur l'assurance-maladie (LAMal))
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu les articles 25, 35, lettre h et 39, alinéa 1, lettre e de la loi fédérale sur
@@ -54,7 +58,6 @@ a) Hôpitaux de soins physiques:
 neuchâtelois (HNe));
 – Hôpital de la Providence, à Neuchâtel.
 b) Hôpitaux de soins psychiatriques:
-
 o
 
 FO 2011 N 51
@@ -87,13 +90,13 @@ Art. 4 Tout recours contre le présent arrêté est dépourvu d’effet suspensi
 
 Exécution
 
-Art. 5 Le Département de la santé et des affaires sociales est chargé de
-veiller à l'exécution du présent arrêté.
+Art. 57) Le Département des finances et de la santé est chargé de veiller à
+l'exécution du présent arrêté.
 
 Abrogation
 
 Art. 6 L'arrêté fixant la liste des hôpitaux et des établissements médicosociaux du canton de Neuchâtel admis à pratiquer à charge de l'assurance
-obligatoire des soins, du 15 décembre 19997), est abrogé.
+obligatoire des soins, du 15 décembre 19998), est abrogé.
 
 Entrée en vigueur Art. 7
 et durée de validité
@@ -113,8 +116,14 @@ Recueil de la législation neuchâteloise.
 
 7)
 
+8)
+
 2
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 FO 1999 N° 99
 
 821.102.2
