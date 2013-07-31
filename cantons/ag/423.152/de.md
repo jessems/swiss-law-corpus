@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.152"
 title: "Verordnung über die Promotion und die Maturität an den Mittelschulen"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/3427/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/3428/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1036"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Promotion und die Maturität an den Mittelschulen
 (Maturitätsverordnung)
-Vom 23. Juni 1999 (Stand 1. August 2011)
+Vom 23. Juni 1999 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 12 und 50 des Dekrets über die Mittelschulen (Mittelschuldekret)
@@ -351,12 +351,9 @@ In den Prüfungsfächern wird die Maturitätsnote aus dem Mittel von Vorschlagsu
 In den prüfungsfreien Fächern entspricht die Maturitätsnote der Zeugnisnote in der
 letzten Klasse, in der das betreffende Fach unterrichtet wird. *
 3
-In den Grundlagenfächern Chemie und Geografie ist das Mittel der Noten der letzten zwei Klassen, in denen das betreffende Fach unterrichtet wird, massgebend. Bei
-Schülerinnen und Schülern, welche die 2. Klasse nicht an der Stammschule besucht
-haben, sind die Noten der 3. Klasse massgebend. Bei Schülerinnen und Schülern, die
-den Lehrgang für Spitzensportlerinnen beziehungsweise Spitzensportler absolvieren,
-entsprechen die Maturitätsnoten den Zeugnisnoten der letzten Klasse, in der das
-betreffende Fach unterrichtet wird. *
+Im Grundlagenfach Geografie ist das Mittel der Noten der letzten zwei Klassen, in
+denen das Fach unterrichtet wird, massgebend. Bei Schülerinnen und Schülern, welche die 2. Klasse nicht an der Stammschule besucht haben, ist die Note der 3. Klasse
+massgebend. Bei Schülerinnen und Schülern, die den Lehrgang für Spitzensportlerinnen beziehungsweise Spitzensportler absolvieren, entspricht die Maturitätsnote der Zeugnisnote der letzten Klasse, in der das Fach unterrichtet wird. *
 4
 Die Bewertung der Maturaarbeit erfolgt aufgrund des Arbeitsprozesses, der schriftlichen oder schriftlich kommentierten Arbeit und ihrer Präsentation. *
 5
@@ -497,13 +494,18 @@ Studierende, die die Maturität im Schuljahr 2008/2009, 2009/2010 und 2010/2011
 nicht bestehen, wiederholen die Maturitätsprüfung nach der Bestehensnorm des
 bisherigen Rechts mit den sieben Grundlagenfächern, dem Schwerpunktfach, dem
 Ergänzungsfach und der Maturaarbeit. *
+8
+Bei Schülerinnen und Schülern, die ihre Maturitätsprüfung in den Jahren 2014 bis
+und mit 2016 beziehungsweise im Lehrgang für Spitzensportlerinnen und Spitzensportler bis und mit 2017 ablegen, richtet sich die Bildung der Maturitätsnote in den
+Grundlagenfächern Chemie und Geografie nach bisherigem Recht. *
 1
 
 § 32
 Publikation und Inkrafttreten
-1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren. Sie tritt am
 1. August 1999 in Kraft.
+
+1
 
 Aarau, 23. Juni 1999
 
@@ -847,20 +849,30 @@ AGS 2011/3-14
 423.152
 Beschluss
 20.10.2010
+11.05.2011
+11.05.2011
 
 12
 
 Inkrafttreten
 01.08.2011
+01.08.2013
+01.08.2013
 
 Element
 § 15 Abs. 5
+§ 23 Abs. 3
+§ 31 Abs. 8
 
 Änderung
 aufgehoben
+geändert
+eingefügt
 
 AGS Fundstelle
 AGS 2011/3-14
+AGS 2013/1-5
+AGS 2013/1-5
 
 423.152
 
@@ -905,6 +917,7 @@ Ingress
 § 23 Abs. 1
 § 23 Abs. 2
 § 23 Abs. 3
+§ 23 Abs. 3
 § 23 Abs. 4
 § 23 Abs. 5
 § 24
@@ -927,7 +940,6 @@ Ingress
 § 31 Abs. 3
 § 31 Abs. 4
 § 31 Abs. 5
-§ 31 Abs. 6
 
 Beschluss
 19.05.2010
@@ -969,6 +981,7 @@ Beschluss
 22.05.2002
 14.05.2008
 19.05.2010
+11.05.2011
 14.05.2008
 14.05.2008
 02.05.2007
@@ -986,7 +999,6 @@ Beschluss
 14.05.2008
 19.05.2010
 16.04.2003
-14.05.2008
 14.05.2008
 14.05.2008
 14.05.2008
@@ -1033,6 +1045,7 @@ Inkrafttreten
 01.08.2002
 01.08.2008
 01.08.2010
+01.08.2013
 01.08.2008
 01.08.2008
 01.08.2007
@@ -1050,7 +1063,6 @@ Inkrafttreten
 01.08.2008
 01.08.2010
 01.07.2003
-01.08.2008
 01.08.2008
 01.08.2008
 01.08.2008
@@ -1098,6 +1110,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 eingefügt
 totalrevidiert
 totalrevidiert
@@ -1118,7 +1131,6 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
-eingefügt
 eingefügt
 
 AGS Fundstelle
@@ -1161,6 +1173,7 @@ AGS 2008 S. 158
 AGS 2002 S. 173
 AGS 2008 S. 158
 AGS 2010 S. 152
+AGS 2013/1-5
 AGS 2008 S. 158
 AGS 2008 S. 158
 AGS 2007 S. 67
@@ -1178,7 +1191,6 @@ AGS 2003 S. 129
 AGS 2008 S. 158
 AGS 2010 S. 152
 AGS 2003 S. 129
-AGS 2008 S. 158
 AGS 2008 S. 158
 AGS 2008 S. 158
 AGS 2008 S. 158
@@ -1189,18 +1201,28 @@ AGS 2008 S. 158
 
 423.152
 Element
+§ 31 Abs. 6
 § 31 Abs. 7
+§ 31 Abs. 8
 
 14
 
 Beschluss
 14.05.2008
+14.05.2008
+11.05.2011
 
 Inkrafttreten
 01.08.2008
+01.08.2008
+01.08.2013
 
 Änderung
+eingefügt
+eingefügt
 eingefügt
 
 AGS Fundstelle
 AGS 2008 S. 158
+AGS 2008 S. 158
+AGS 2013/1-5
