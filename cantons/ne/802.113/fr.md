@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "802.113"
 title: "Arrêté approuvant la convention relative à la prise en charge partielle des frais relatifs au traitement des patients neuchâtelois au Centre suisse pour paraplégiques de Bâle"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57994/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57995/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10973"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ au traitement des patients neuchâtelois
 au Centre suisse pour paraplégiques de Bâle
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'aide hospitalière, du 22 novembre 19671), notamment son article
@@ -47,9 +48,9 @@ Art. 32) Le conseiller d'Etat, chef du Département de la santé et des affaires
 sociales, est autorisé à signer la convention prévue à l'article premier.
 Art. 4 Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
 1986.
-Art. 53) Le Département de la santé et des affaires sociales est chargé de
-l'exécution du présent arrêté qui sera publié dans la Feuille officielle et inséré
-au Recueil de la législation neuchâteloise.
+Art. 53) Le Département des finances et de la santé est chargé de l'exécution
+du présent arrêté qui sera publié dans la Feuille officielle et inséré au Recueil
+de la législation neuchâteloise.
 
 RLN XII 151
 1)
@@ -57,6 +58,9 @@ RLN III 869; actuellement L du 25 mars 1996 (RSN 802.10)
 2)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
