@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.191"
 title: "Reglement über die Abschlussprüfungen an der Fachmittelschule"
 lang: "de"
-version: "2012-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.191/versions/1034/show_as_json"
+version: "2013-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.191/versions/1220/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20660"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Abschlussprüfungen an der Fachmittelschule
 
-Vom 18. Juli 2008 (Stand 1. August 2012)
+Vom 18. Juli 2008 (Stand 1. August 2013)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
@@ -265,11 +265,11 @@ beschliesst:
 
 - a) Deutsch; schriftlich und mündlich
 - b) Französisch oder Englisch; Prüfung im Rahmen eines externen Sprachzertifikats; mindestens Niveau B2. Für die Berechnung der Prüfungsnoten sind die Umrechnungstabellen der Eidgenössischen Berufsmaturitätskommission (Aide Mémoire IV) massgebend.
-- c) Mathematik; schriftlich
+- c) \* Mathematik; schriftlich und mündlich
 - d) Naturwissenschaften: Biologie, Chemie, Physik; schriftlich
 - e) Geistes- und Sozialwissenschaften: Geschichte und Geografie; mündlich
 
-<sup>2</sup> Die Dauer der schriftlichen Prüfungen beträgt 180 Minuten.
+<sup>2</sup> Die Dauer der schriftlichen Prüfungen in den Fächern Deutsch und Naturwissenschaften beträgt 180 Minuten, im Fach Mathematik 120 Minuten. \*
 
 <sup>3</sup> Die Dauer der mündlichen Prüfungen beträgt 15 Minuten pro Einzelfach.
 
@@ -289,6 +289,8 @@ beschliesst:
 
 <sup>3</sup> Die Noten aus Geschichte und Geografie werden zu einer Note in Sozialwissenschaften verrechnet.
 
+<sup>4</sup> Die Noten aus Biologie, Chemie und Physik werden zu einer Note in Naturwissenschaften verrechnet. \*
+
 ###### § 26 Wiederholung der Prüfung
 
 <sup>1</sup> Wer die Abschlussprüfung nicht bestanden hat oder ausgeschlossen wurde, kann sie einmal an der nächsten Prüfungssession wiederholen.
@@ -301,7 +303,7 @@ beschliesst:
 
 <sup>2</sup> Für die mündlichen Abschlussprüfungen werden Dozierende einer Pädagogischen Hochschule als Expertinnen und Experten eingesetzt. \*
 
-<sup>3</sup> Für die mündlichen Abschlussprüfungen werden Dozierende der Pädagogischen Hochschule beigezogen.
+<sup>3</sup> … \*
 
 ###### § 28 Fachmaturitätszeugnis
 
@@ -570,6 +572,10 @@ GS 29, 887
 | 27.06.2012 | 01.08.2012 | § 48 | eingefügt | GS 31, 565 |
 | 27.06.2012 | 01.08.2012 | § 49 | eingefügt | GS 31, 565 |
 | 27.06.2012 | 01.08.2012 | § 50 | eingefügt | GS 31, 565 |
+| 31.08.2013 | 01.08.2013 | § 23 Abs. 1, c) | geändert | GS 2013/054 |
+| 31.08.2013 | 01.08.2013 | § 23 Abs. 2 | geändert | GS 2013/054 |
+| 31.08.2013 | 01.08.2013 | § 25 Abs. 4 | eingefügt | GS 2013/054 |
+| 31.08.2013 | 01.08.2013 | § 27 Abs. 3 | aufgehoben | GS 2013/054 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -591,8 +597,12 @@ GS 29, 887
 | § 15 Abs. 2, d) | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
 | § 15 Abs. 2, e) | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
 | § 15 Abs. 2, f) | 27.06.2012 | 01.08.2012 | eingefügt | GS 31, 565 |
+| § 23 Abs. 1, c) | 31.08.2013 | 01.08.2013 | geändert | GS 2013/054 |
+| § 23 Abs. 2 | 31.08.2013 | 01.08.2013 | geändert | GS 2013/054 |
+| § 25 Abs. 4 | 31.08.2013 | 01.08.2013 | eingefügt | GS 2013/054 |
 | § 27 Abs. 1 | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
 | § 27 Abs. 2 | 27.06.2012 | 01.08.2012 | geändert | GS 31, 565 |
+| § 27 Abs. 3 | 31.08.2013 | 01.08.2013 | aufgehoben | GS 2013/054 |
 | Titel 5. | 17.09.2010 | 01.10.2010 | geändert | GS 30, 605 |
 | § 29 | 17.09.2010 | 01.10.2010 | totalrevidiert | GS 30, 605 |
 | § 30 | 17.09.2010 | 01.10.2010 | totalrevidiert | GS 30, 605 |
