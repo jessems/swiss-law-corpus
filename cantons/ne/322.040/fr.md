@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "322.040"
 title: "Règlement d'exécution de la loi d'introduction de la loi fédérale sur l'aide aux victimes d'infractions"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/53939/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226052/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10141"
 format: "pdf"
 ---
@@ -19,13 +19,11 @@ de la loi d'introduction de la loi fédérale sur l'aide aux
 victimes d'infractions
 
 Etat au
-er
-1 juillet 2011
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'aide aux victimes d'infractions (LAVI), du 4 octobre
-1)
-1991 ;
+19911);
 vu l'ordonnance sur l'aide aux victimes d'infractions (OAVI), du 18 novembre
 19922);
 vu la loi d'introduction de la loi fédérale sur l'aide aux victimes d'infractions
@@ -39,7 +37,7 @@ Organisation
 Département
 compétent
 
-Article premier4) 1Le Département de la santé et des affaires sociales (ciaprès: le département) est chargé de l'application de la loi fédérale sur l'aide
+Article premier4) 1Le Département de l'économie et de l'action sociale (ciaprès: le département) est chargé de l'application de la loi fédérale sur l'aide
 aux victimes d'infractions et de ses dispositions fédérales et cantonales
 d'exécution.
 2
@@ -60,6 +58,17 @@ Art. 2 La Fondation neuchâteloise pour la coordination de l'action sociale est
 chargée d'instituer et de gérer un ou plusieurs centres de consultation (ciaprès: centres LAVI), de manière à répondre aux besoins de l'ensemble de la
 population du canton.
 
+FO 1999 No 93
+1) RS 312.5
+2) RS 312.51
+3) RSN 322.04
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
+
+1
+
+322.040
 Tâches des
 centres LAVI
 
@@ -71,23 +80,6 @@ Les centres LAVI sont chargés:
 
 a) d'accueillir, d'accompagner et d'informer les victimes au sens de l'article 5
 LAVI;
-o
-
-FO 1999 N 93
-1)
-RS 312.5
-2)
-RS 312.51
-3)
-RSN 322.04
-4)
-Teneur selon A du 25 mai 2006 (FO 2006 N° 39)
-5)
-Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
-
-1
-
-322.040
 b) de leur assurer l'aide immédiate et l’aide à plus long terme, en s'inspirant
 des recommandations édictées par la Conférence des directeurs cantonaux
 des affaires sociales;
@@ -145,6 +137,22 @@ La permanence est assurée par:
 
 – La Main Tendue;
 – Police-secours.
+
+5)
+6)
+7)
+
+8)
+
+2
+
+Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
+RSN 152.130
+Teneur selon A du 26 novembre 2008 (FO 2008 N° 54) et A du 22 juin 2011 (FO 2011 N° 27)
+avec effet au 1er juillet 2011
+Abrogé par A du 26 novembre 2008 (FO 2008 N° 54)
+
+322.040
 2
 
 La Main Tendue reçoit jour et nuit les appels des victimes d'infractions. Elle
@@ -155,19 +163,6 @@ formes d'aide qui peuvent leur être apportées.
 Police-secours reçoit jour et nuit les appels d'urgence des victimes
 d'infractions. A côté de ses tâches spécifiques, elle donne toutes les
 informations nécessaires sur l'aide aux victimes.
-6)
-7)
-8)
-
-2
-
-RSN 152.130
-Teneur selon A du 26 novembre 2008 (FO 2008 N° 54) et A du 22 juin 2011 (FO 2011 N°
-er
-27) avec effet au 1 juillet 2011
-Abrogé par A du 26 novembre 2008 (FO 2008 N° 54)
-
-322.040
 Frais
 
 Art. 89) 1Les frais liés à l'activité des centres LAVI sont pris en charge par
@@ -181,10 +176,9 @@ par le biais de conventions ou de mandats de prestation.
 Les frais d'avocat pris en charge par les centres LAVI sont calculés selon les
 normes applicables en matière d'assistance judiciaire et administrative. Les
 frais qui concernent les questions urgentes ne couvrent en principe pas plus
-de quatre heures d'activité. Pour une aide à plus long terme, une demande
-doit être déposée dès qu’il apparaît que l’aide immédiate ne suffira pas. Le
-centre de consultation doit être régulièrement informé de l’activité déployée à
-ce titre.
+de quatre heures d'activité. Pour une aide à plus long terme, une demande doit
+être déposée dès qu’il apparaît que l’aide immédiate ne suffira pas. Le centre
+de consultation doit être régulièrement informé de l’activité déployée à ce titre.
 Obligation de
 garder le secret
 
@@ -203,9 +197,9 @@ Procédure
 Art. 1011)
 LAVI.
 
-1
-
 La demande doit être déposée dans les délais prévus à l’article 25
+
+1
 
 2
 
@@ -215,18 +209,14 @@ Assistance
 judiciaire
 
 Art. 1112) Sauf difficultés particulières de la cause au sens de l'article 8 de la
-13)
-loi sur l'assistance pénale, civile et administrative (LAPCA), du 27 juin 2006 ,
+loi sur l'assistance pénale, civile et administrative (LAPCA), du 27 juin 200613),
 la victime qui dépose une demande auprès du département n'a pas droit à la
 désignation d'un avocat d'office.
 
 Instruction
 
-Art. 12 Le département vérifie les faits et ordonne d'office les preuves
+Art. 12 1Le département vérifie les faits et ordonne d'office les preuves
 nécessaires.
-
-1
-
 2
 
 Le requérant est tenu de lui fournir tous les renseignements et pièces
@@ -235,6 +225,19 @@ justificatives utiles.
 
 Le département peut, d'office ou sur demande, entendre la victime
 personnellement et formuler des propositions de règlement.
+
+9)
+
+Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
+Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
+11) Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
+12) Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
+13) RSN 161.3
+10)
+
+3
+
+322.040
 Décision
 
 Art. 13 Lorsque l'instruction est terminée, le département rend une décision
@@ -243,21 +246,6 @@ susceptible de recours.
 Frais et dépens
 
 Art. 14 Il n'est pas perçu de frais, ni alloué de dépens.
-9)
-
-Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
-Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
-11)
-Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
-12)
-Teneur selon A du 26 novembre 2008 (FO 2008 N° 54)
-13)
-RSN 161.3
-10)
-
-3
-
-322.040
 
 CHAPITRE 4
 Dispositions finales
