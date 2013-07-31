@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110"
 title: "Règlement d'application de la loi sur la formation professionnelle"
 lang: "fr"
-version: "2012-02-20"
-source: "https://www.lexfind.ch/tolv/53625/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53626/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10091"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 d’application de la loi sur la formation professionnelle
 
 Etat au
-20 février 2012
+er
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre
@@ -42,8 +43,8 @@ Autorités
 compétentes
 
 Art. 24) 1Sous réserve des compétences du Conseil d'Etat, le Département de
-l'éducation, de la culture et des sports (ci-après: le département) est chargé de
-l'application des dispositions fédérales et cantonales en matière de formation
+l'éducation et de la famille (ci-après: le département) est chargé de l'application
+des dispositions fédérales et cantonales en matière de formation
 professionnelle et continue.
 2
 
@@ -72,7 +73,11 @@ RSN 414.10
 er
 Teneur selon A du 27 septembre 2010 (FO 2010 N° 39) avec effet rétroactif au 1 janvier
 er
-2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
+2010 et A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011. La
+désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
