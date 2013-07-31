@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "224.2"
 title: "Arrêté d'exécution de la loi d'introduction des titres huitième et huitième bis du code des obligations (bail à loyer et bail à ferme)"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/58833/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58834/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11123"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ et huitième bis du code des obligations
 (bail à loyer et bail à ferme)
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 27, 29 et 32 de la loi d'introduction des titres huitième et
@@ -34,7 +35,7 @@ Intérêt en cas de
 consignation du
 loyer
 
-Article premier Lorsqu'il atteint 5000 francs et que la consignation se
+Article premier Lorsqu'il atteint 5.000 francs et que la consignation se
 prolonge plus de trois mois, le montant du loyer consigné porte intérêt au taux
 de 2% l'an.
 
@@ -59,17 +60,22 @@ les prêts hypothécaires en premier rang.
 
 Disposition finale
 
-Art. 43) Le Département de la justice, de la sécurité et des finances est
-chargé de l'application du présent arrêté, qui entre en vigueur le 1er novembre
-1993, sera publié dans la Feuille officielle et inséré au Recueil de la législation
+Art. 43) Le Département de la justice, de la sécurité et de la culture est chargé
+de l'application du présent arrêté, qui entre en vigueur le 1er novembre 1993,
+sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 1993 No 81
+o
+
+FO 1993 N 81
 1)
 RSN 224.1
 2)
 RSN 846.0
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
