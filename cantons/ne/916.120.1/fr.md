@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.1"
 title: "Arrêté concernant les appellations d'origine contrôlée des vins de Neuchâtel"
 lang: "fr"
-version: "2013-05-22"
-source: "https://www.lexfind.ch/tolv/60820/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60821/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11510"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les appellations d'origine contrôlée des vins
 de Neuchâtel
 
 Etat au
-22 mai 2013
+er
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’ordonnance sur la viticulture et l'importation de vin (ordonnance sur le vin),
@@ -176,7 +177,7 @@ exemptés de la mention du cépage sur l'étiquette. Les vins d’assemblage tel
 
 2
 
-Modifié par A du 22 mai 2013 (FO 2012 N° 21) avec effet immédiat
+Teneur selon A du 22 mai 2013 (FO 2012 N° 21) avec effet immédiat
 
 916.120.1
 que définis à l'article 11, alinéa 4, à l'exception des vins mousseux, doivent
@@ -351,8 +352,8 @@ Neuchâtel, du 23 juin 20089), est abrogé.
 
 Application
 
-Art. 15 Le Département de l’économie est chargé de l’exécution du présent
-arrêté.
+Art. 1510) Le Département du développement territorial et de l'environnement
+est chargé de l’exécution du présent arrêté.
 
 Entrée en vigueur
 et publication
@@ -371,5 +372,11 @@ neuchâteloise.
 9)
 
 FO 2008 N° 32
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+
+10)
 
 5
