@@ -3,15 +3,15 @@ jurisdiction: "SO"
 number: "126.3"
 title: "Gesamtarbeitsvertrag"
 lang: "de"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/77954/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/77957/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15653"
 format: "pdf"
 ---
 
 126.3
 Gesamtarbeitsvertrag (GAV)
-vom 25. Oktober 2004 (Stand 1. Dezember 2012)
+vom 25. Oktober 2004 (Stand 1. August 2013)
 
 zwischen dem Kanton Solothurn
 vertreten durch den Regierungsrat
@@ -2771,18 +2771,14 @@ e) Lehrpersonen der Volksschule;3)
 126.3
 2
 
-Die Mitarbeiterbeurteilung für die Berufs- und Mittelschullehrpersonen
-richtet sich nach:
-a) RRB Nr. 1566 vom 24. Juni 1997;
-b) RRB Nr. 2868 vom 1. Dezember 1997;
-c) RRB Nr. 1062 vom 19. Mai 1998;
-d) RRB Nr. 2104 vom 28. September 1998;
-e) RRB Nr. 857 vom 13. Mai 2003;
-f) RRB Nr. 1422 vom 12. August 2003;
-g) RRB Nr. 1731 vom 16. September 2003;
-h) RRB Nr. 2005/2739 vom 20. Dezember 20051).
-3
+…1)
 Arbeitnehmende, die von der Mitarbeiter- und Mitarbeiterinnenbeurteilung ausgeschlossen sind, haben keinen Anspruch auf einen Leistungszuschlag.
+3
+
+§ 199bis.2) Mitarbeitendenbeurteilung der Berufs- und Mittelschullehrpersonen
+Die Mitarbeitendenbeurteilung der Berufs- und Mittelschullehrpersonen
+ist Teil eines Konzeptes zur Personalführung und Qualitätssicherung und
+richtet sich nach RRB Nr. 2012/174 vom 31. Januar 2012.
 § 200. Beurteilungsverfahren
 1
 Der oder die Vorgesetzte bespricht die Beurteilung mit dem oder der
@@ -2814,10 +2810,14 @@ Angaben über die Art und Dauer des Anstellungsverhältnisses zu beschränken.
 1
 
 )
+)
+
+2
 
 56
 
-§ 199 Absatz 2 Buchstabe h angefügt am 26. September 2006.
+§ 199 Absatz 2 aufgehoben am 4. Juni 2013.
+§ 199bis eingefügt am 4. Juni 2013.
 
 126.3
 h. Berufliche Alters-, Hinterlassenen- und Invalidenvorsorge
@@ -6806,17 +6806,32 @@ angesetzt werden.5)
 
 126.3
 2. Altersentlastung
-§ 359.1) Grundsatz
-Die Altersentlastung wird allen Lehrpersonen gewährt, deren Pensum unter Einbezug der an anderen Schulen erteilten Lektionen sowie der Wahrnehmung weiterer schulischer Funktionen mindestens 23 Lektionen beträgt und in den letzten vier Jahren vor Anspruchsbeginn durchschnittlich
-mindestens 23 Lektionen betrug.
-§ 360. Dauer und Umfang
-Die Altersentlastung beträgt ab 58. Altersjahr 3 Wochenlektionen.
+§ 359.1) Anspruch
+1
+Lehrpersonen ab dem 58. Altersjahr haben Anspruch auf Altersentlastung, wenn ihr Gesamtpensum umgerechnet mindestens 23 und höchstens
+29 Lektionen pro Woche beträgt.
+2
+Das Gesamtpensum umfasst das Pensum als Lehrperson sowie ein allfälliges Pensum als Schulleiter oder Schulleiterin.
+3
+Es werden nur Pensen an Schulen im Geltungsbereich des GAV berücksichtigt.
+4
+Der Anspruch entfällt, wenn das Pensum als Lehrperson geringer ist als
+12 Lektionen pro Woche.
+§ 360.2) Umfang
+Die Altersentlastung wird den Anspruchsberechtigten ausschliesslich für
+ihr Pensum als Lehrperson gewährt.
+2
+Sie beträgt:
+a) für ein Pensum von 23–29 Lektionen: 3 Lektionen pro Woche;
+b) für ein Pensum von 17–22 Lektionen: 2 Lektionen pro Woche;
+c) für ein Pensum von 12–16 Lektionen: 1 Lektion pro Woche.
+1
+
 § 361. Beginn des Anspruchs
 Der Anspruch auf Altersentlastung entsteht mit Beginn des Schuljahres, in
 dem die Lehrperson das 58. Altersjahr vollendet.
-§ 362. Lohn
-Der Lehrperson wird auch für die entlasteten Unterrichtslektionen der
-gesetzliche Lohn ausgerichtet.
+§ 362.3) Lohn
+Der Lehrperson wird auch für die Entlastungslektionen der Lohn ausgerichtet.
 § 363. Anstellungsform
 1
 Die Form der Anstellung ist für die Altersentlastung nicht massgebend.
@@ -6824,36 +6839,41 @@ Die Form der Anstellung ist für die Altersentlastung nicht massgebend.
 Die Stellvertreter erhalten keine Altersentlastung.
 § 364. Nebenbeschäftigungen
 1
-Jede Nebenbeschäftigung von altersentlasteten Lehrpersonen ist vor Beginn dem Volksschulamt anzuzeigen.2)
+Jede Nebenbeschäftigung von altersentlasteten Lehrpersonen ist vor Beginn dem Volksschulamt anzuzeigen.4)
 2
-Das Volksschulamt entscheidet über die Zulässigkeit.3)
+Das Volksschulamt entscheidet über die Zulässigkeit.5)
 3
 Gegen den Entscheid kann beim Regierungsrat Beschwerde geführt werden.
-§ 365. Zusatzlektionen
-Eine altersentlastete Lehrperson darf weder an der eigenen Schule Zusatzlektionen noch an anderen Schulen zusätzlich Unterricht erteilen.
-2
-Stunden, die über das nach § 359 GAV reduzierte Pflichtpensum hinaus
-erteilt werden müssen, sind zu kompensieren; sie gelten nicht als Zusatzlektionen.
-1
-
-§ 366. Pensionskasse
-Die Altersentlastung hat Einfluss weder auf die späteren Ansprüche gegenüber der staatlichen Pensionskasse noch auf die Höhe des versicherten
 
 1
 
 )
 )
 3
+)
+4
+)
+5
 )
 2
 
 110
 
-§ 359 Fassung vom 26. Juni 2012.
+§ 359 Fassung vom 4. Juni 2013.
+§ 360 Fassung vom 4. Juni 2013.
+§ 362 Fassung vom 4. Juni 2013.
 § 364 Absatz 1 Fassung vom 26. Juni 2012.
 § 364 Absatz 2 Fassung vom 26. Juni 2012.
 
 126.3
+§ 365. Zusatzlektionen
+1
+Eine altersentlastete Lehrperson darf weder an der eigenen Schule Zusatzlektionen noch an anderen Schulen zusätzlich Unterricht erteilen.
+2
+Stunden, die über das nach § 359 GAV reduzierte Pflichtpensum hinaus
+erteilt werden müssen, sind zu kompensieren; sie gelten nicht als Zusatzlektionen.
+§ 366. Pensionskasse
+Die Altersentlastung hat Einfluss weder auf die späteren Ansprüche gegenüber der staatlichen Pensionskasse noch auf die Höhe des versicherten
 Lohnes. Arbeitgeber und Arbeitnehmende haben weiterhin die vollen Beiträge an die staatliche Pensionskasse zu leisten.
 
 b. Löhne, Lohnnebenleistungen und Treueprämie
@@ -6879,19 +6899,13 @@ und mehr gilt als ein ganzes Dienstjahr.
 § 370. Beginn und Ende des Lohnanspruches
 Der Lohnanspruch für das erste Schulhalbjahr beginnt am 1. August und
 endigt am 31. Januar, der Lohnanspruch für das zweite Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
-§ 371.1) Einreihung
-Die Einreihung der Lehrpersonen, Lehrbeauftragten und Stellvertretenden
-ist in Anhang 1 geregelt.
-
-1
-
-)
-
-§ 371 Fassung vom 20. Juni 2011.
 
 111
 
 126.3
+§ 371.1) Einreihung
+Die Einreihung der Lehrpersonen, Lehrbeauftragten und Stellvertretenden
+ist in Anhang 1 geregelt.
 1.2. Zusatzlektionen
 § 372. Grundsatz
 1
@@ -6906,11 +6920,11 @@ Volksschule
 Die Entschädigung für Lektionen, die das Pflichtpensum von 29 Lektionen
 übersteigen, beträgt pro Lektion 1/29 des individuellen Lohnes inklusive
 Teuerungszulage. Dazu kommt der Anteil des 13. Monatslohnes.
-§ 374. …1)
+§ 374. …2)
 § 375. Beschränkung der Zusatzlektionen
 Den Lehrpersonen dürfen grundsätzlich höchstens 3 Zusatzlektionen zugeteilt werden. Lektionen an andern Schulen gelten ebenfalls als Zusatzlektionen. In zwingenden Fällen kann das Departement für Bildung und Kultur Ausnahmen gestatten.
 1.3. Stellvertretungen
-§ 376.2) Lohnfortzahlung bei Krankheit und Unfall
+§ 376.3) Lohnfortzahlung bei Krankheit und Unfall
 1
 Stellvertretende haben bei Krankheit und Unfall Anspruch auf den vollen
 Lohn während längstens drei Wochen.
@@ -6926,11 +6940,13 @@ Lohnnebenleistungen sind in Anhang 2 § 396 ff. GAV geregelt.
 
 )
 )
-
+3
+)
 2
 
 112
 
+§ 371 Fassung vom 20. Juni 2011.
 § 374 aufgehoben am 26. Juni 2012.
 § 376 Fassung vom 20. Juni 2011.
 
@@ -7676,19 +7692,62 @@ schriftlich zu benachrichtigen.
 
 126.3
 3. Altersentlastung
-§ 417.1) Grundsatz
-Die Altersentlastung wird allen Lehrpersonen gewährt, deren Pensum unter Einbezug der an anderen Schulen erteilten Lektionen sowie der Wahrnehmung weiterer schulischer Funktionen mindestens 80 Prozent des Vollpensums beträgt und in den letzten vier Jahren vor der Anspruchsberechtigung durchschnittlich mindestens 80 Prozent des Vollpensums betrug.
-§ 418. Dauer und Umfang
-Die Altersentlastung beträgt ab 58. Altersjahr 3 Wochenlektionen.
+§ 417.1) Anspruch
+1
+Lehrpersonen ab dem 58. Altersjahr haben Anspruch auf Altersentlastung, wenn ihr Gesamtpensum umgerechnet mindestens 80 und höchstens
+100 Prozent beträgt.
+2
+Das Gesamtpensum umfasst das Pensum als Lehrperson sowie ein allfälliges Pensum als Schulleiter oder Schulleiterin.
+3
+Es werden nur Pensen an Schulen im Geltungsbereich des GAV berücksichtigt.
+4
+Der Anspruch entfällt, wenn das Pensum als Lehrperson geringer ist als
+9.5 beziehungsweise 10 Lektionen pro Woche.
+§ 418.2) Umfang
+Die Altersentlastung wird den Anspruchsberechtigten ausschliesslich für
+ihr Pensum als Lehrperson gewährt.
+2
+Sie beträgt bei einem Pflichtpensum von 23.5 Lektionen pro Woche:
+a) für ein Pensum von 19–23.5 Lektionen: 3 Lektionen pro Woche;
+b) für ein Pensum von 14–18.5 Lektionen: 2 Lektionen pro Woche;
+c) für ein Pensum von 9.5–13.5 Lektionen: 1 Lektion pro Woche.
+3
+Sie beträgt bei einem Pflichtpensum von 24.5 Lektionen pro Woche:
+a) für ein Pensum von 19.5–24.5 Lektionen: 3 Lektionen pro Woche;
+b) für ein Pensum von 14.5–19 Lektionen: 2 Lektionen pro Woche;
+c) für ein Pensum von 10–14 Lektionen: 1 Lektion pro Woche.
+4
+Sie beträgt bei einem Pflichtpensum von 25.5 Lektionen pro Woche:
+a) für ein Pensum von 20.5–25.5 Lektionen: 3 Lektionen pro Woche;
+b) für ein Pensum von 15.5–20 Lektionen: 2 Lektionen pro Woche;
+c) für ein Pensum von 10–15 Lektionen: 1 Lektion pro Woche.
+1
+
 § 419. Beginn des Anspruchs
 Der Anspruch auf die Altersentlastung entsteht mit Beginn des Schuljahres, in dem die Lehrperson das 58. Altersjahr vollendet.
-§ 420. Lohn
-Der Lehrperson wird auch für die entlasteten Unterrichtsstunden der gesetzliche Lohn ausgerichtet.
+§ 420.3) Lohn
+Der Lehrperson wird auch für die Entlastungslektionen der Lohn ausgerichtet.
 § 421. Anstellungsform
 1
 Die Form der Anstellung ist für die Altersentlastung nicht massgebend.
 2
 Die Stellvertretung erhält keine Altersentlastung.
+
+1
+
+)
+)
+3
+)
+2
+
+128
+
+§ 417 Fassung vom 4. Juni 2013.
+§ 418 Fassung vom 4. Juni 2013.
+§ 420 Fassung vom 4. Juni 2013.
+
+126.3
 § 422. Nebenbeschäftigungen
 1
 Die Nebenbeschäftigung von altersentlasteten Lehrpersonen ist vor Beginn dem oder der Vorsitzenden der Schulleitung anzuzeigen. Diese leitet
@@ -7705,15 +7764,6 @@ Lektionen, die über das nach § 417 GAV reduzierte Pflichtpensum hinaus
 erteilt werden müssen, sind zu kompensieren; sie gelten nicht als Zusatzlektionen.
 § 424. Pensionskasse
 Die Altersentlastung hat Einfluss weder auf die späteren Ansprüche gegenüber der staatlichen Pensionskasse noch auf die Höhe des versicherten
-1
-
-)
-
-128
-
-§ 417 Fassung vom 20. Juni 2011.
-
-126.3
 Lohnes. Arbeitgeber und Arbeitnehmer haben weiterhin die vollen Beiträge an die staatliche Pensionskasse zu leisten.
 
 b. Löhne und Lohnnebenleistungen
@@ -7733,22 +7783,6 @@ b) Stellvertretungen an einer öffentlichen solothurnischen Schule sowie
 die Dienstzeit an einer staatlichen oder staatlich anerkannten solothurnischen Anstalt, wenn sie zusammen wenigstens ein Schuljahr ergeben.
 2
 Im Einzelfall entscheidet das Departement für Bildung und Kultur.
-§ 427. Berechnung der Dienstjahre
-Bei der Berechnung der Dienstjahre wird Schuldienst von weniger als einem halben Jahr nicht berücksichtigt. Schuldienst von einem halben Jahr
-und mehr gilt als ein ganzes Dienstjahr.
-§ 428. Beginn und Ende des Lohnanspruches
-Der Lohnanspruch der Lehrpersonen für das erste Schulhalbjahr beginnt
-am 1. August und endigt am folgenden 31. Januar, jener für das zweite
-Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
-1.2. Zusatzlektionen
-§ 429. Grundsatz
-Als Zusatzlektionen gelten Lektionen, welche eine Lehrperson zusätzlich
-zu einem Vollpensum unterrichtet. An verschiedenen Schulen erteilte Pensen werden für die Berechnung des Vollpensums addiert.
-2
-Zusatzlektionen werden nach Möglichkeit im nächsten Schulhalbjahr
-oder im folgenden Schuljahr kompensiert. Sofern eine Kompensation nicht
-möglich ist, werden die Zusatzlektionen entschädigt.
-1
 
 1
 
@@ -7759,6 +7793,22 @@ möglich ist, werden die Zusatzlektionen entschädigt.
 129
 
 126.3
+§ 427. Berechnung der Dienstjahre
+Bei der Berechnung der Dienstjahre wird Schuldienst von weniger als einem halben Jahr nicht berücksichtigt. Schuldienst von einem halben Jahr
+und mehr gilt als ein ganzes Dienstjahr.
+§ 428. Beginn und Ende des Lohnanspruches
+Der Lohnanspruch der Lehrpersonen für das erste Schulhalbjahr beginnt
+am 1. August und endigt am folgenden 31. Januar, jener für das zweite
+Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
+1.2. Zusatzlektionen
+§ 429. Grundsatz
+1
+Als Zusatzlektionen gelten Lektionen, welche eine Lehrperson zusätzlich
+zu einem Vollpensum unterrichtet. An verschiedenen Schulen erteilte Pensen werden für die Berechnung des Vollpensums addiert.
+2
+Zusatzlektionen werden nach Möglichkeit im nächsten Schulhalbjahr
+oder im folgenden Schuljahr kompensiert. Sofern eine Kompensation nicht
+möglich ist, werden die Zusatzlektionen entschädigt.
 § 430.1) Entschädigung für Zusatzlektionen
 Die Entschädigung für Lektionen, die das Vollpensum übersteigen, entspricht dem Ansatz der Einzellektion des individuellen Lohnes.
 § 431. Beschränkung der Zusatzlektionen
@@ -7769,10 +7819,29 @@ Den Lehrpersonen dürfen grundsätzlich höchstens 3 Zusatzlektionen zugeteilt w
 § 438.4) Reisespesen von Stellvertretenden
 Stellvertretenden können die Reisespesen ganz oder teilweise vergütet
 werden.
+
+1
+
+)
+)
+3
+)
+4
+)
+2
+
+130
+
+§ 430 Fassung vom 20. Juni 2011.
+Titel aufgehoben am 20. Juni 2011.
+§§ 432 – 437 aufgehoben am 20. Juni 2011.
+§ 438 Fassung vom 20. Juni 2011.
+
+126.3
 3. Einzelregelungen
 § 439. Verweisungsnorm
 Regelungen über Lohn und Rechtsstellung einzelner Kategorien von Lehrpersonen sind in Anhang 3 (§ 448 GAV) geregelt.
-§ 439bis.5) Treueprämienurlaub
+§ 439bis.1) Treueprämienurlaub
 Der Bezug des Treueprämienurlaubs erfolgt an mindestens fünf aufeinanderfolgenden Arbeitstagen.
 
 E. Schlussbestimmungen
@@ -7783,28 +7852,7 @@ E. Schlussbestimmungen
 § 430 GAV (Entschädigung für Zusatzlektionen) tritt am 1. Februar 2005
 in Kraft. Die Entschädigung für Zusatzstunden, die vor dem 1. Februar
 2005 geleistet worden sind, richtet sich nach den bisher geltenden Bestimmungen.
-1
-
-)
-)
-3
-)
-4
-)
-5
-)
-2
-
-130
-
-§ 430 Fassung vom 20. Juni 2011.
-Titel aufgehoben am 20. Juni 2011.
-§§ 432 – 437 aufgehoben am 20. Juni 2011.
-§ 438 Fassung vom 20. Juni 2011.
-§ 439bis eingefügt am 8. Mai 2012.
-
-126.3
-§ 440bis.1) Übergangsbestimmung zur Änderung vom 20. Juni 2011
+§ 440bis.2) Übergangsbestimmung zur Änderung vom 20. Juni 2011
 Für Lehrpersonen und Lehrbeauftragte in bereits bestehenden Anstellungsverhältnissen gilt:
 a) Für diejenigen, die die fachlichen oder pädagogischen Anforderungen
 nach neuem Recht nicht erfüllen, gilt die bisherige Einreihung weiter;
@@ -7817,7 +7865,11 @@ c) Höhereinreihungen nach neuem Recht werden bis spätestens 31. Juli
 1
 
 )
+)
 
+2
+
+§ 439bis eingefügt am 8. Mai 2012.
 § 440bis eingefügt am 20. Juni 2011.
 
 131
@@ -8300,45 +8352,63 @@ Kultur eine abweichende Regelung treffen.
 1
 
 3. Altersentlastung
-§ 474.1) Grundsatz
-Die Altersentlastung wird allen Lehrpersonen gewährt, deren Pensum
-unter Einbezug der an anderen Schulen erteilten Lektionen sowie der
-Wahrnehmung weiterer schulischer Funktionen mindestens 80 Prozent des
-Vollpensums beträgt und in den letzten vier Jahren vor der Anspruchsberechtigung durchschnittlich mindestens 80 Prozent des Vollpensums betrug.
+§ 474.1) Anspruch
+Lehrpersonen ab dem 58. Altersjahr haben Anspruch auf Altersentlastung, wenn ihr Gesamtpensum umgerechnet mindestens 80 und höchstens
+100 Prozent beträgt.
 2
+Das Gesamtpensum umfasst das Pensum als Lehrperson sowie ein allfälliges Pensum als Schulleiter oder Schulleiterin.
+3
+Es werden nur Pensen an Schulen im Geltungsbereich des GAV berücksichtigt.
+4
+Der Anspruch entfällt, wenn das Pensum als Lehrperson geringer ist als
+10.5 beziehungsweise 11 Lektionen pro Woche.
+5
 Für Lehrpersonen, welche nach dem Jahresarbeitszeitmodell angestellt
 sind, gilt anstelle der Altersentlastung der Ferienanspruch nach § 100.
 1
 
-§ 475. Dauer und Umfang
-Die Altersentlastung beträgt ab 58. Altersjahr 3 Wochenlektionen.
+§ 475.2) Umfang
+1
+Die Altersentlastung wird den Anspruchsberechtigten ausschliesslich für
+ihr Pensum als Lehrperson gewährt.
+2
+Sie beträgt bei einem Pflichtpensum von 26.5 Lektionen pro Woche:
+a) für ein Pensum von 21–26.5 Lektionen: 3 Lektionen pro Woche;
+b) für ein Pensum von 16–20.5 Lektionen: 2 Lektionen pro Woche;
+c) für ein Pensum von 10.5–15.5 Lektionen: 1 Lektion pro Woche.
+3
+Sie beträgt bei einem Pflichtpensum von 27.5 Lektionen pro Woche:
+a) für ein Pensum von 22–27.5 Lektionen: 3 Lektionen pro Woche;
+b) für ein Pensum von 16.5–21.5 Lektionen: 2 Lektionen pro Woche;
+c) für ein Pensum von 11–16 Lektionen: 1 Lektion pro Woche.
 § 476. Beginn des Anspruchs
 Der Anspruch auf die Altersentlastung entsteht mit Beginn des Schuljahres, in dem die Lehrperson das 58. Altersjahr vollendet.
-§ 477. Lohn
-Der Lehrperson wird auch für die entlasteten Unterrichtslektionen der
-gesetzliche Lohn ausgerichtet.
-§ 478. Anstellungsform
-Die Form der Anstellung ist für die Altersentlastung nicht massgebend.
-2
-Die Stellvertreter erhalten keine Altersentlastung.
-1
-
-§ 479. Nebenbeschäftigungen
-1
-Jede Nebenbeschäftigung von altersentlasteten Lehrpersonen ist vor Beginn dem Direktor oder der Direktorin anzuzeigen. Dieser oder diese leitet
-die Anzeige auf dem Dienstweg an das Departement für Bildung und Kultur weiter.
 
 1
 
 )
+)
 
-§ 474 Fassung vom 20. Juni 2011.
+2
+
+§ 474 Fassung vom 4. Juni 2013.
+§ 475 Fassung vom 4. Juni 2013.
 
 141
 
 126.3
+§ 477.1) Lohn
+Der Lehrperson wird auch für die Entlastungslektionen der Lohn ausgerichtet.
+§ 478. Anstellungsform
+1
+Die Form der Anstellung ist für die Altersentlastung nicht massgebend.
 2
-
+Die Stellvertreter erhalten keine Altersentlastung.
+§ 479. Nebenbeschäftigungen
+1
+Jede Nebenbeschäftigung von altersentlasteten Lehrpersonen ist vor Beginn dem Direktor oder der Direktorin anzuzeigen. Dieser oder diese leitet
+die Anzeige auf dem Dienstweg an das Departement für Bildung und Kultur weiter.
+2
 Das Departement für Bildung und Kultur entscheidet über die Zulässigkeit.
 3
 Gegen den Entscheid des Departementes kann beim Regierungsrat Beschwerde geführt werden.
@@ -8355,9 +8425,23 @@ Lohnes. Arbeitgeber und Arbeitnehmende haben weiterhin die vollen Beiträge an d
 b. Löhne und Lohnnebenleistungen
 
 1. Lohnkonzept
-§ 482.1) Einreihung
+§ 482.2) Einreihung
 Die Einreihung der Lehrpersonen, Lehrbeauftragten und Stellvertretenden
 ist in den §§ 498 - 500 geregelt.
+
+1
+
+)
+)
+
+2
+
+142
+
+§ 477 Fassung vom 4. Juni 2013.
+§ 482 Fassung vom 20. Juni 2011.
+
+126.3
 § 483. Anrechnung von Schuldienst
 1
 Für die Entlöhnung wird folgender Schuldienst angerechnet:
@@ -8370,29 +8454,20 @@ Im Einzelfall entscheidet das Departement für Bildung und Kultur.
 § 484. Berechnung der Dienstjahre
 Bei der Berechnung der Dienstjahre wird Schuldienst von weniger als einem halben Jahr nicht berücksichtigt. Schuldienst von einem halben Jahr
 und mehr gilt als ein ganzes Dienstjahr.
-
-1
-
-)
-
-142
-
-§ 482 Fassung vom 20. Juni 2011.
-
-126.3
 § 485. Beginn und Ende des Lohnanspruches
 Der Lohnanspruch der Lehrpersonen für das erste Schulhalbjahr beginnt
 am 1. August und endigt am folgenden 31. Januar, jener für das zweite
 Schulhalbjahr beginnt am 1. Februar und endigt am 31. Juli.
 2. Zusatzlektionen
 § 486. Grundsatz
-1
 Als Zusatzlektionen gelten Lektionen, welche eine Lehrperson zusätzlich
 zu einem Vollpensum unterrichtet. An verschiedenen Schulen erteilte Pensen werden für die Berechnung des Vollpensums addiert.
 2
 Zusatzlektionen werden nach Möglichkeit im nächsten Schulhalbjahr
 oder im folgenden Schuljahr kompensiert. Sofern eine Kompensation nicht
 möglich ist, werden die Zusatzlektionen entschädigt.
+1
+
 § 487.1) Entschädigung für Zusatzlektionen
 Die Entschädigung für Lektionen, die das Vollpensum übersteigen, entspricht dem Ansatz der Einzellektion des individuellen Lohnes.
 § 488. Beschränkung der Zusatzlektionen
@@ -8400,11 +8475,41 @@ Den Lehrpersonen dürfen grundsätzlich höchstens 3 Zusatzlektionen pro
 Woche zugeteilt werden. Lektionen an anderen Schulen gelten ebenfalls
 als Zusatzlektion. In zwingenden Fällen kann das Departement für Bildung
 und Kultur Ausnahmen gestatten.
-3. …2)
-§§ 489. - 494. …3)
-4. Treueprämie4)
-§ 494bis.5) Treueprämienurlaub
+
+1
+
+)
+
+§ 487 Fassung vom 20. Juni 2011.
+
+143
+
+126.3
+3. …1)
+§§ 489. - 494. …2)
+4. Treueprämie3)
+§ 494bis.4) Treueprämienurlaub
 Der Bezug des Treueprämienurlaubs erfolgt an mindestens fünf aufeinanderfolgenden Arbeitstagen.
+
+3. Einzelregelungen
+§ 495. Einzelregelungen
+Regelungen über Lohn und Rechtsstellung einzelner Kategorien von Lehrpersonen sind in Anhang 2 (§ 503 GAV) geregelt.
+
+E. Schlussbestimmungen
+§ 496. Inkrafttreten
+1
+§ 464 GAV (Pflichtpensum) tritt am 1. Februar 2005 in Kraft.
+2
+§ 487 GAV (Zusatzlektionen) tritt am 1. Februar 2005 in Kraft. Die Entschädigung für Zusatzstunden, die vor dem 1. Februar 2005 geleistet worden sind, richtet sich nach den bisher geltenden Bestimmungen.
+§ 496bis.5) Übergangsbestimmung zur Änderung vom 20. Juni 2011
+Für Lehrpersonen und Lehrbeauftragte in bereits bestehenden Anstellungsverhältnissen gilt:
+a) Für diejenigen, die die fachlichen oder pädagogischen Anforderungen
+nach neuem Recht nicht erfüllen, gilt die bisherige Einreihung weiter;
+b) bei Wahrnehmung einer anderen Funktion oder bei Änderung der
+fachlichen oder pädagogischen Qualifikation der Lehrperson gilt neues
+Recht;
+c) Höhereinreihungen nach neuem Recht werden bis spätestens 31. Juli
+2012 umgesetzt (mit Rückwirkung per 1. August 2011).
 
 1
 
@@ -8418,41 +8523,12 @@ Der Bezug des Treueprämienurlaubs erfolgt an mindestens fünf aufeinanderfolgen
 )
 2
 
-§ 487 Fassung vom 20. Juni 2011.
+144
+
 Titel aufgehoben am 20. Juni 2011.
 §§ 489 - 494 aufgehoben am 20. Juni 2011.
 Titel 4. eingefügt am 8. Mai 2012.
 § 494bis eingefügt am 8. Mai 2012.
-
-143
-
-126.3
-3. Einzelregelungen
-§ 495. Einzelregelungen
-Regelungen über Lohn und Rechtsstellung einzelner Kategorien von Lehrpersonen sind in Anhang 2 (§ 503 GAV) geregelt.
-
-E. Schlussbestimmungen
-§ 496. Inkrafttreten
-1
-§ 464 GAV (Pflichtpensum) tritt am 1. Februar 2005 in Kraft.
-2
-§ 487 GAV (Zusatzlektionen) tritt am 1. Februar 2005 in Kraft. Die Entschädigung für Zusatzstunden, die vor dem 1. Februar 2005 geleistet worden sind, richtet sich nach den bisher geltenden Bestimmungen.
-§ 496bis.1) Übergangsbestimmung zur Änderung vom 20. Juni 2011
-Für Lehrpersonen und Lehrbeauftragte in bereits bestehenden Anstellungsverhältnissen gilt:
-a) Für diejenigen, die die fachlichen oder pädagogischen Anforderungen
-nach neuem Recht nicht erfüllen, gilt die bisherige Einreihung weiter;
-b) bei Wahrnehmung einer anderen Funktion oder bei Änderung der
-fachlichen oder pädagogischen Qualifikation der Lehrperson gilt neues
-Recht;
-c) Höhereinreihungen nach neuem Recht werden bis spätestens 31. Juli
-2012 umgesetzt (mit Rückwirkung per 1. August 2011).
-
-1
-
-)
-
-144
-
 § 496bis eingefügt am 20. Juni 2011.
 
 126.3
@@ -8705,4 +8781,5 @@ Bst. d);
 § 239 LK 29 -25 Spalte 1);
 - 8. Mai 2012 am 1. August 2012;
 - 26. Juni 2012 am 1. August 2012;
-- 12. März 2013 am 1. Dezember 2012.
+- 12. März 2013 am 1. Dezember 2012;
+- 4. Juni 2013 am 1. August 2013.
