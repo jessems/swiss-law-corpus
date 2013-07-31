@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "720.200"
 title: "Arrêté déléguant à la ville de Neuchâtel différentes compétences relatives à l'utilisation rationnelle de l'énergie dans le bâtiment"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/55870/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55872/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10523"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ décembre
 2002
 
 Arrêté
-déléguant à la ville de Neuchâtel
-différentes compétences relatives
-à l'utilisation rationnelle de l'énergie dans le bâtiment
+déléguant à la ville de Neuchâtel différentes compétences
+relatives à l'utilisation rationnelle de l'énergie dans le
+bâtiment
 
 Etat au
 er
-1 mars 2010
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur l'énergie (LCEn), du 18 juin 20011);
@@ -38,27 +38,25 @@ dispose de moyens de contrôle suffisants au sens de l'article 13 LCEn.
 Sont déléguées les compétences décisionnelles suivantes:
 
 a) prendre les décisions spéciales concernant:
-– couplage chaleur-force
+1. couplage chaleur-force
 (art. 34 LCEn; art. 10 RELCEn);
-– réfrigération et humidification
-(art. 44 LCEn; art. 27 RELCEn).
+2. chauffage au mazout
+(art. 47a LCEn; art 23c RELCEn).
 b) octroyer d'éventuelles dérogations concernant:
-– isolation thermique des constructions
+1. isolation thermique des constructions
 (art. 40 LCEn; art. 11 à 15 RELCEn);
-– part maximale d'énergies non renouvelables
-(art. 38 LCEn; art. 18 à 21 RELCEn);
-– chauffage et eau chaude
-(art. 41 LCEn; art. 23 et 24 RELCEn);
-– aération et ventilation
-(art. 42 et 43 LCEn; art. 17 et 26 RELCEn);
-– récupération de chaleur
+2. part maximale d'énergies non renouvelables et utilisation active de
+l’énergie solaire
+(art. 38 LCEn; art. 18 à 21c RELCEn);
+3. chauffage et eau chaude
+(art. 41 LCEn; art. 23, 23a, 23b et 24 RELCEn);
+4. aération, ventilation, refroidissement, humidification et déshumidification
+(art. 42 et 43 LCEn; art. 17, 26 et 27 RELCEn);
+5. récupération de chaleur
 (art. 45 LCEn; art. 25 RELCEn);
-– installations électriques
+6. installations électriques
 (art. 46 LCEn; art. 30 RELCEn);
-– décompte individuel des frais de chauffage et d'eau chaude
-(art. 41 LCEn; art. 31 à 33 RELCEn).
-c) selon l'article 39 LCEn, demander les indices de dépense d'énergie
-thermique.
+
 o
 
 FO 2002 N 97
@@ -67,11 +65,18 @@ RSN 740.1
 2)
 RSN 740.10
 3)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8) et A du 3 juillet 2013 (FO 2013 N° 28)
+er
+avec effet rétroactif au 1 juin 2013
 
 1
 
 720.200
+7. chauffage au mazout
+(art. 47a LCEn; art. 23c RELCEn);
+8. décompte individuel des frais de chauffage et d'eau chaude
+(art. 41 LCEn; art. 31 à 33 RELCEn).
+c) Abrogé.
 3
 
 Elle est également dispensée de demander le préavis du service de l'énergie
@@ -86,8 +91,9 @@ l'énergie et de l'environnement et les tient à disposition des intéressés.
 Art. 3 L'arrêté déléguant à la ville de Neuchâtel différentes compétences
 relatives à l'utilisation rationnelle de l'énergie dans le bâtiment, du 28 mai
 19975), est abrogé dès l'entrée en vigueur du présent arrêté.
-Art. 4 1Le Département de la gestion du territoire est chargé de l'application
-du présent arrêté qui entre en vigueur le 1er janvier 2003.
+Art. 46) 1Le Département du développement territorial et de l'environnement
+est chargé de l'application du présent arrêté qui entre en vigueur le 1er janvier
+2003.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
@@ -95,8 +101,13 @@ neuchâteloise.
 
 4)
 5)
+6)
 
 2
 
 Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 FO 1997 N° 41
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
