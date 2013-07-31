@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "439.15"
 title: "Regierungsratsbeschluss über die Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg über die Beiträge an die Unterrichtskosten"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/113039/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/113042/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20914"
 format: "pdf"
 ---
@@ -267,7 +267,7 @@ Der Staatsschreiber: Kurt Nuspliger
 Anhang I und II
 Die Anhänge I und II zur Vereinbarung zwischen den Kantonen Bern, Jura und Neuenburg vom 6. Mai
 2009 über die Beiträge an die Unterrichtskosten (BEJUNE-Vereinbarung), inkl. der Änderungen vom 24.
-Mai 2012, werden nur in Form eines Verweises publiziert. [Fassung vom 24. 5. 2012]
+Mai 2012 und 1. August 2013, werden nur in Form eines Verweises publiziert. [Fassung vom 1. 8. 2013]
 Sie können bei folgender Stelle bezogen werden:
 Erziehungsdirektion des Kantons Bern
 Generalsekretariat
@@ -280,3 +280,5 @@ BAG 09–52, in Kraft am 1. 8. 2009
 Änderungen
 24.5.2012 RRB
 BAG 12–49, in Kraft am 1. 8. 2012
+1.8.2013 RRB
+BAG 13–67, in Kraft am 1. 8. 2013
