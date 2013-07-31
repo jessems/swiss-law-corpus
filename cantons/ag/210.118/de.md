@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "210.118"
 title: "Geschäftsreglement der BVG- und Stiftungsaufsicht Aargau"
 lang: "de"
-version: "2011-11-21"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.118/versions/1245/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/210.118/versions/1851/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1563"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Geschäftsreglement der BVG- und Stiftungsaufsicht Aargau
 
 (Geschäftsreglement BVSA)
 
-Vom 21.11.2011 (Stand 21.11.2011)
+Vom 21.11.2011 (Stand 01.08.2013)
 
-Der Verwaltungsrat der BVG- und Stiftungsaufsicht Aargau (BVSA)
+Der Verwaltungsrat der BVG- und Stiftungsaufsicht Aargau (BVSA),
 
-gestützt auf § 4 Abs. 3 lit. g der Übergangsverordnung zur BVG- und Stiftungsaufsicht im Kanton Aargau vom 29. Juni 2011[^1]
+gestützt auf § 4 Abs. 3 lit. g des Gesetzes über die BVG- und Stiftungsaufsicht (G-BVSA) vom 15. Januar 2013[^1], \*
 
 erlässt folgendes Geschäftsreglement:
 
@@ -27,9 +27,9 @@ erlässt folgendes Geschäftsreglement:
 
 ###### § 1 Grundlagen
 
-<sup>1</sup> Die Aufgaben, Befugnisse und die Zusammensetzung des Verwaltungsrats der BVSA, einer selbständigen Anstalt des öffentlichen Rechts, sind in § 4 der Übergangsverordnung zur BVG- und Stiftungsaufsicht im Kanton Aargau (Übergangsverordnung) geregelt.
+<sup>1</sup> Die Aufgaben, Befugnisse und die Zusammensetzung des Verwaltungsrats der BVSA, einer selbständigen Anstalt des öffentlichen Rechts, sind in § 4 G-BVSA geregelt. \*
 
-<sup>2</sup> Der Verwaltungsrat ist das oberste Organ der BVSA (§ 4 Absatz 1 Übergangsverordnung). Zu den Organen zählen neben dem Verwaltungsrat die Geschäftsleitung und die Revisionsstelle (§ 3 Übergangsverordnung).
+<sup>2</sup> Der Verwaltungsrat ist das oberste Organ der BVSA (§ 4 Abs. 1 G-BVSA). Zu den Organen zählen neben dem Verwaltungsrat die Geschäftsleitung und die Revisionsstelle (§ 3 G-BVSA). \*
 
 ###### § 2 Ausstand
 
@@ -41,7 +41,7 @@ erlässt folgendes Geschäftsreglement:
 
 ###### § 3 Wahl und Konstituierung
 
-<sup>1</sup> Der Verwaltungsrat besteht gemäss § 4 Abs. 2 der Übergangsverordnung aus drei Mitgliedern. Der Regierungsrat wählt die Präsidentin oder den Präsidenten sowie die weiteren Mitglieder des Verwaltungsrats für eine Amtsdauer von zwei Jahren.
+<sup>1</sup> Der Verwaltungsrat besteht aus drei Mitgliedern. Der Regierungsrat wählt die Präsidentin oder den Präsidenten sowie die weiteren Mitglieder des Verwaltungsrats für eine Amtsdauer von zwei Jahren. \*
 
 <sup>2</sup> Der Verwaltungsrat konstituiert sich selbst.
 
@@ -57,7 +57,7 @@ erlässt folgendes Geschäftsreglement:
 
 <sup>2</sup> Die oder der Vorsitzende kann weitere Personen (Fachexpertinnen oder Fachexperten) zu den Sitzungen des Verwaltungsrats einladen. Diese können fachliche Stellungnahmen abgeben und Fragen des Verwaltungsrats beantworten, haben jedoch kein Stimmrecht.
 
-<sup>3</sup> Die Geschäftsleiterin oder der Geschäftsleiter nimmt mit beratender Stimme an der Sitzung teil (§ 5 Abs. 1 lit. b Übergangsverordnung).
+<sup>3</sup> Die Geschäftsleiterin oder der Geschäftsleiter nimmt in der Regel an der Sitzung mit beratender Stimme teil (§ 5 Abs. 1 lit. b G-BVSA). \*
 
 ###### § 6 Sitzungsrhythmus, Einberufung und Traktandierung
 
@@ -79,9 +79,9 @@ erlässt folgendes Geschäftsreglement:
 
 <sup>2</sup> Die oder der Vorsitzende kann in begründeten Fällen die telefonische Teilnahme an einer Verwaltungsratssitzung (Konferenzgespräch) oder mittels eines ähnlichen Kommunikationsmittels erlauben. Eine solche Teilnahme via Telekommunikation ist der physischen Anwesenheit des betreffenden Mitglieds an der Sitzung gleichgestellt.
 
-<sup>3</sup> Beschlüsse können auch auf dem Zirkularweg gefasst werden, ausser wenn ein Mitglied die Beratung in einer Sitzung verlangt.
+<sup>3</sup> Beschlüsse können auch auf dem Zirkularweg gefasst werden, ausser wenn ein Mitglied die Beratung in einer Sitzung verlangt. Sie sind in das Protokoll der nächsten Sitzung aufzunehmen. \*
 
-<sup>4</sup> Diese Beschlüsse sind in das Protokoll der nächsten Sitzung aufzunehmen.
+<sup>4</sup> … \*
 
 ###### § 9 Protokoll
 
@@ -123,26 +123,26 @@ erlässt folgendes Geschäftsreglement:
 
 <sup>3</sup> Wenn es für die Erfüllung einer Aufgabe erforderlich ist, kann jedes Mitglied beantragen, dass ihm Bücher und Akten vorgelegt werden.
 
-###### § 13 Entschädigung
-
-<sup>1</sup> Der Regierungsrat legt die Entschädigung der Präsidentin oder des Präsidenten und der weiteren Mitglieder (inkl. Spesenregelung) fest (§ 4 Abs. 5 Übergangsverordnung).
+###### § 13 \* …
 
 ###### § 14 Aufgaben
 
-<sup>1</sup> Der Verwaltungsrat hat gemäss § 4 Abs. 3 Übergangsverordnung und in sinngemässer Anwendung von Art. 716a OR[^2] folgende unübertragbare und unentziehbare Aufgaben:
+<sup>1</sup> Der Verwaltungsrat hat gemäss § 4 Abs. 3 G-BVSA und in sinngemässer Anwendung von Art. 716a des Bundesgesetzes betreffend die Ergänzung des Schweizerischen Zivilgesetzbuches (Fünfter Teil: Obligationenrecht) vom 30. März 1911[^2] folgende unübertragbare und unentziehbare Aufgaben: \*
 
 - a) Strategische Führung der Anstalt,
 - b) die grundsätzliche Überwachung der Geschäftsführung und die Erteilung der nötigen Weisungen,
 - c) die Festlegung der Organisation,
 - d) die Ausgestaltung des Rechnungswesens, der Finanzkontrolle sowie der Finanzplanung,
-- e) Genehmigung des Budgets und der Finanzplanung sowie der Jahresrechnung und des Jahresberichts,
+- e) \* Beschluss des Budgets und des Finanzplans sowie Genehmigung der Jahresrechnung und des Jahresberichts,
 - f) Zustellung der Jahresrechnung und des Jahresberichts sowie eine Beurteilung des finanziellen Risikos zusammen mit dem Bericht der Revisionsstelle an den Regierungsrat,
 - g) die Ernennung und Abberufung der Geschäftsleiterin oder des Geschäftsleiters,
-- h) Wahl der Revisionsstelle, wobei die Zustimmung durch den Regierungsrat vorbehalten bleibt (§ 4 Abs. 4 Übergangsverordnung),
+- h) \* Wahl der Revisionsstelle, wobei die Zustimmung durch den Regierungsrat vorbehalten bleibt (§ 4 Abs. 4 G-BVSA),
 - i) die Aufsicht über die mit der Geschäftsführung betrauten Personen, namentlich im Hinblick auf die Befolgung der Gesetze, Statuten, Reglemente und Weisungen,
-- j) Erlass des Personalreglements, wobei die Genehmigung durch den Regierungsrat vorbehalten bleibt (§ 10 Übergangsverordnung),
-- k) Erlass einer Gebührenverordnung, wobei die Genehmigung durch den Regierungsrat vorbehalten bleibt (§ 10 Übergangsverordnung),
-- l) Erlass des vorliegenden Geschäftsreglements, wobei die Genehmigung durch den Regierungsrat vorbehalten bleibt (§ 10 Übergangsverordnung).
+- j) \* Erlass des Personalreglements, wobei die Genehmigung durch den Regierungsrat vorbehalten bleibt (§ 13 G-BVSA),
+- k) \* Erlass einer Gebührenordnung, wobei die Genehmigung durch den Regierungsrat vorbehalten bleibt (§ 13 G-BVSA),
+- l) \* Erlass des vorliegenden Geschäftsreglements, wobei die Genehmigung durch den Regierungsrat vorbehalten bleibt (§ 13 G-BVSA),
+- m) \* Erlass der Ausführungsbestimmungen zur BVG- und Stiftungsaufsicht, wobei die Genehmigung durch den Regierungsrat vorbehalten bleibt (§ 13 G-BVSA),
+- n) \* Erlass eines Reglements über die Entschädigung der Mitglieder des Verwaltungsrats, wobei die Genehmigung durch den Regierungsrat vorbehalten bleibt (§ 13 G-BVSA).
 
 <sup>2</sup> Im Weiteren ist der Verwaltungsrat namentlich für folgende Aufgaben zuständig:
 
@@ -174,9 +174,15 @@ erlässt folgendes Geschäftsreglement:
 
 <sup>2</sup> Der Verwaltungsrat regelt die Aufgaben und Kompetenzen der Geschäftsleitung in einem Pflichtenheft.
 
-###### § 18 Entschädigung
+###### § 18 Entschädigung und Anpassungen \*
 
-<sup>1</sup> Die Entschädigung der Geschäftsleiterin oder des Geschäftsleiters wird vom Verwaltungsrat im Rahmen der personalrechtlichen Vorschriften des Kantons in einem Arbeitsvertrag geregelt.
+<sup>1</sup> Lohneinstufung und Entschädigung der Geschäftsleitung werden vom Verwaltungsrat im Rahmen der personalrechtlichen Vorschriften des Kantons festgelegt und in einem Arbeitsvertrag geregelt. \*
+
+<sup>2</sup> Auf den Beginn des neuen Kalenderjahrs erhöht sich die Entschädigung der Geschäftsleitung in der Regel im Umfang der vom Grossen Rat für das Personal der kantonalen Verwaltung festgelegten prozentualen Erhöhung der Lohnsumme bis zum Erreichen des Lohnstufenmaximums. \*
+
+<sup>3</sup> Der Verwaltungsrat ist befugt, in besonderen Situationen die Anpassung der Entschädigung abweichend zu regeln, wobei er die Erhöhung gemäss Beschluss des Grossen Rats für die gesamte Lohnsumme der Anstalt berücksichtigt. \*
+
+<sup>4</sup> Über die Ausrichtung einer Prämie an die Geschäftsleitung beschliesst der Verwaltungsrat im Rahmen des für das Personal der kantonalen Verwaltung festgelegten prozentualen Prämienvolumens. \*
 
 ###### § 19 Berichterstattung an den Verwaltungsrat
 
@@ -186,11 +192,23 @@ erlässt folgendes Geschäftsreglement:
 
 <sup>3</sup> Die Geschäftsleiterin oder der Geschäftsleiter legt dem Verwaltungsrat jeweils bis spätestens 30. September jeden Jahres das Budget für das kommende Geschäftsjahr und eine Finanzplanung vor.
 
+## 2.3 Übriges Personal \*
+
+###### § 19a \* Entschädigung und Anpassungen
+
+<sup>1</sup> Der Verwaltungsrat nimmt die Lohneinstufung sowie Änderungen hinsichtlich der Lohneinstufung beim übrigen Personal im Rahmen der personalrechtlichen Vorschriften des Kantons sowie im Rahmen des beschlossenen Budgets vor.
+
+<sup>2</sup> Die Entschädigungen und Lohnerhöhungen für das übrige Personal legt die Geschäftsleiterin oder der Geschäftsleiter im Rahmen der durch den Grossen Rat beschlossenen Lohnsummenerhöhung fest.
+
+<sup>3</sup> Die Aufteilung zwischen individueller und genereller Erhöhung wird gemäss den für das Personal der kantonalen Verwaltung geltenden Regelungen vorgenommen.
+
+<sup>4</sup> Über die Ausrichtung von Prämien an das übrige Personal entscheidet der Verwaltungsrat auf Antrag der Geschäftsleiterin oder des Geschäftsleiters.
+
 # 3. Schlussbestimmungen
 
 ###### § 20 Inkrafttreten
 
-<sup>1</sup> Dieses Reglement ist vom Verwaltungsrat an seiner Sitzung vom 21. November 2011 verabschiedet worden und tritt vorbehältlich der Genehmigung durch den Regierungsrat mit sofortiger Wirkung in Kraft.
+<sup>1</sup> Dieses Reglement ist vom Verwaltungsrat an seiner Sitzung vom 21. November 2011 verabschiedet worden und tritt vorbehältlich der Genehmigung durch den Regierungsrat mit sofortiger Wirkung in Kraft. \*
 
 Aarau, 21. November 2011
 
@@ -213,12 +231,60 @@ Giger
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 21.11.2011 | 21.11.2011 | Erlass | Erstfassung | 2012/1-04 |
+| 22.04.2013 | 01.08.2013 | Ingress | geändert | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 1 Abs. 1 | geändert | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 1 Abs. 2 | geändert | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 3 Abs. 1 | geändert | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 5 Abs. 3 | geändert | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 8 Abs. 3 | geändert | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 8 Abs. 4 | aufgehoben | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 13 | aufgehoben | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 14 Abs. 1 | geändert | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 14 Abs. 1, lit. e) | geändert | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 14 Abs. 1, lit. h) | geändert | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 14 Abs. 1, lit. j) | geändert | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 14 Abs. 1, lit. k) | geändert | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 14 Abs. 1, lit. l) | geändert | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 14 Abs. 1, lit. m) | eingefügt | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 14 Abs. 1, lit. n) | eingefügt | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 18 | Titel geändert | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 18 Abs. 1 | geändert | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 18 Abs. 2 | eingefügt | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 18 Abs. 3 | eingefügt | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 18 Abs. 4 | eingefügt | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | Titel 2.3 | eingefügt | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 19a | eingefügt | 2013/4-02 |
+| 22.04.2013 | 01.08.2013 | § 20 Abs. 1 | geändert | 2013/4-02 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.11.2011 | 21.11.2011 | Erstfassung | 2012/1-04 |
+| Ingress | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 1 Abs. 1 | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 1 Abs. 2 | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 3 Abs. 1 | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 5 Abs. 3 | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 8 Abs. 3 | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 8 Abs. 4 | 22.04.2013 | 01.08.2013 | aufgehoben | 2013/4-02 |
+| § 13 | 22.04.2013 | 01.08.2013 | aufgehoben | 2013/4-02 |
+| § 14 Abs. 1 | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 14 Abs. 1, lit. e) | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 14 Abs. 1, lit. h) | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 14 Abs. 1, lit. j) | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 14 Abs. 1, lit. k) | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 14 Abs. 1, lit. l) | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 14 Abs. 1, lit. m) | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-02 |
+| § 14 Abs. 1, lit. n) | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-02 |
+| § 18 | 22.04.2013 | 01.08.2013 | Titel geändert | 2013/4-02 |
+| § 18 Abs. 1 | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
+| § 18 Abs. 2 | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-02 |
+| § 18 Abs. 3 | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-02 |
+| § 18 Abs. 4 | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-02 |
+| Titel 2.3 | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-02 |
+| § 19a | 22.04.2013 | 01.08.2013 | eingefügt | 2013/4-02 |
+| § 20 Abs. 1 | 22.04.2013 | 01.08.2013 | geändert | 2013/4-02 |
 
-[^1]: SAR 210.117
+[^1]: SAR 210.700
 [^2]: SR 220
