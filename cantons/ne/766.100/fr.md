@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "766.100"
 title: "Arrêté désignant les départements chargés de l'application de la loi d'introduction de la législation fédérale en matière de navigation intérieure"
 lang: "fr"
-version: "2008-11-12"
-source: "https://www.lexfind.ch/tolv/62882/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62884/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11945"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ de la loi d'introduction de la législation fédérale
 en matière de navigation intérieure
 
 Etat au
-12 novembre 2008
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi d'introduction de la législation fédérale en matière de navigation
@@ -30,9 +31,10 @@ de la santé et de la sécurité, et du conseiller d'Etat, chef du Département 
 gestion du territoire,
 arrête:
 
-Article premier2) 1Le Département de la gestion du territoire est chargé de
-l'application de la loi d'introduction de la législation fédérale en matière de
-navigation intérieure, du 14 octobre 1986.
+Article premier2) 1Le Département du développement territorial et de
+l'environnement (ci-après: le département) est chargé de l'application de la loi
+d'introduction de la législation fédérale en matière de navigation intérieure, du
+14 octobre 1986.
 2
 
 Le service cantonal des automobiles et de la navigation est l'organe
@@ -58,12 +60,18 @@ Le présent arrêté entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 1998 No 47
+o
+
+FO 1998 N 47
 1)
 RSN 766.10
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008 N° 52)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 12 novembre 2008 (FO 2008
+N° 52)
 
 1
