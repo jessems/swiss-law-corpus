@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131.6"
 title: "Règlement transitoire d'exécution de la loi fédérale concernant l’adoption et la modification d’actes dans le cadre de la réforme de la péréquation financière et de la répartition des tâches entre la Confédération et les cantons (RPT) en matière de formation scolaire spéciale"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/63332/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63333/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12068"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ Confédération et les cantons (RPT) en matière de
 formation scolaire spéciale (REFOSCOS)
 
 Etat au
-1er janvier 2012
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l’arrêté fédéral concernant la réforme de la péréquation financière et de la
@@ -206,12 +206,10 @@ Il représente l’Etat dans les conseils de fondation qui lui sont attribués.
 
 7)
 
-Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1
-septembre 2011 (FO 2011 N° 38) avec effet au 21 septembre 2011
-
 er
 
-juillet 2011 et A du 21
+Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011 et A du 21
+septembre 2011 (FO 2011 N° 38) avec effet au 21 septembre 2011
 
 3
 
@@ -443,11 +441,10 @@ Commission de conseil et d’expertise
 Nomination et
 composition
 
-Art. 28 La commission de conseil et d’expertise en matière de pédagogie
+Art. 289) La commission de conseil et d’expertise en matière de pédagogie
 spécialisée (ci-après: la commission), est une commission consultative
-nommée au début de chaque législature par le Département de l’éducation, de
-la culture et des sports (ci-après: le département), et composée des personnes
-suivantes:
+nommée au début de chaque législature par le Département de l’éducation et
+de la famille (ci-après: le département), et composée des personnes suivantes:
 a) un-e représentant-e par école spécialisée au sens de l’article 18;
 b) deux représentants des directions de l’enseignement obligatoire;
 c) un-e représentant-e de la filière 4 de l’ANMEA (Association neuchâteloise
@@ -483,20 +480,27 @@ convocation de la présidence.
 
 Pour le reste, elle détermine elle-même son organisation
 fonctionnement, sous réserve des dispositions ci-dessous.
-Bureau
-1. Composition et
-organisation
+
+9)
 
 et
 
 son
 
-Art. 31 1La commission désigne les membres de son bureau, également
-présidé par le-la chef-fe d’office.
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 7
 
 410.131.6
+Bureau
+1. Composition et
+organisation
+
+Art. 31 1La commission désigne les membres de son bureau, également
+présidé par le-la chef-fe d’office.
 2
 
 Le bureau, dont le nombre de membres est inférieur à celui de la commission,
@@ -550,27 +554,18 @@ CHAPITRE 3
 Ecoles spécialisées
 Surveillance
 
+8
+
 Art. 36 Les écoles spécialisées au sens de l’article 18 sont soumises à la
 surveillance financière et pédagogique de l’office.
 
+410.131.6
 Participation des
 parents
 
-Art. 379) 1Le montant de la participation équitable des parents aux frais de
+Art. 3710) 1Le montant de la participation équitable des parents aux frais de
 pension d’un interne s’élève à 22 francs par jour, et à 11.50 francs par repas
 principal pour un externe.
-
-9)
-
-8
-
-er
-
-Teneur selon A du 2 avril 2008 (FO 2008 N° 20) avec effet rétroactif au 1 avril 2008 et A du
-er
-16 novembre 2011 (FO 2011 N° 46) avec effet au 1 janvier 2012
-
-410.131.6
 2
 
 En outre, lorsqu’un interne perçoit une allocation pour impotent (API) ainsi que
@@ -598,67 +593,69 @@ Modification du
 droit antérieur
 
 Art. 40 1Le règlement d’organisation du Département de l’éducation, de la
-culture et des sports, du 18 octobre 200610), est modifié comme suit:
-Art. 4, al. 4 et 5, let. c11)
-Art. 5, al. 4, let. c (nouvelle)12)
-Art. 7a (nouveau)13)
+culture et des sports, du 18 octobre 200611), est modifié comme suit:
+Art. 4, al. 4 et 5, let. c12)
+Art. 5, al. 4, let. c (nouvelle)13)
+Art. 7a (nouveau)14)
 2
 
 Le règlement d’exécution de la loi sur l’aide financière aux établissements
-spécialisés pour enfants et adolescents du canton, du 29 mars 198914), est
+spécialisés pour enfants et adolescents du canton, du 29 mars 198915), est
 modifié comme suit:
-Article 3a (nouveau)15)
+Article 3a (nouveau)16)
 3
 
 Le règlement d’exécution de la loi sur les mesures en faveur des invalides, du
-29 mars 198916), est modifié comme suit:
-Article 4a (nouveau)17)
+29 mars 198917), est modifié comme suit:
+Article 4a (nouveau)18)
 4
 
-L’arrêté concernant l’orthophonie, du 2 février 200518), est modifié comme suit:
-Article premier19)
-Art. 220)
-Art. 3, note marginale (nouvelle)21)
+L’arrêté concernant l’orthophonie, du 2 février 200519), est modifié comme suit:
+Article premier20)
 
 10)
 
+er
+
+Teneur selon A du 2 avril 2008 (FO 2008 N° 20) avec effet rétroactif au 1 avril 2008 et A du
+er
+16 novembre 2011 (FO 2011 N° 46) avec effet au 1 janvier 2012
+11)
 RSN 152.100.05
-Abrogés dans ledit R
 12)
-Texte inséré dans ledit R
+Abrogés dans ledit R
 13)
 Texte inséré dans ledit R
 14)
-RSN 832.101
+Texte inséré dans ledit R
 15)
-Texte inséré dans ledit R
+RSN 832.101
 16)
-RSN 820.221
-17)
 Texte inséré dans ledit R
+17)
+RSN 820.221
 18)
-RSN 410.840
+Texte inséré dans ledit R
 19)
-Texte inséré dans ledit A
+RSN 410.840
 20)
 Texte inséré dans ledit A
-21)
-Texte inséré dans ledit A
-11)
 
 9
 
 410.131.6
-Art. 422)
+Art. 221)
+Art. 3, note marginale (nouvelle)22)
+Art. 423)
 5
 
 Le règlement concernant l’exercice des professions médicales et des autres
-professions de la santé, du 2 mars 199823), est modifié comme suit:
-Art. 41, al. 224)
+professions de la santé, du 2 mars 199824), est modifié comme suit:
+Art. 41, al. 225)
 Abrogation
 
 Art. 41 L’article 6 de l’arrêté fixant les modalités de subventionnement des
-dépenses scolaires (scolarité obligatoire), du 20 décembre 200025), est abrogé.
+dépenses scolaires (scolarité obligatoire), du 20 décembre 200026), est abrogé.
 
 Publication et
 entrée en vigueur
@@ -674,14 +671,18 @@ Le présent règlement entre en vigueur le 1er janvier 2008.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-22)
+21)
 
 Texte inséré dans ledit A
-RSN 801.100
-24)
-Texte inséré dans ledit R
-25)
-RSN 410.106
+Texte inséré dans ledit A
 23)
+Texte inséré dans ledit A
+24)
+RSN 801.100
+25)
+Texte inséré dans ledit R
+26)
+RSN 410.106
+22)
 
 10
