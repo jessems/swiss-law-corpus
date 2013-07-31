@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "805.301.1"
 title: "Arrêté concernant les déchets de chantier"
 lang: "fr"
-version: "2010-03-01"
-source: "https://www.lexfind.ch/tolv/60307/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/225918/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11410"
 format: "pdf"
 ---
@@ -18,16 +18,13 @@ Arrêté
 concernant les déchets de chantier (ADC)
 
 Etat au
-er
-1 mars 2010
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la protection de l'environnement (LPE), du 7 octobre 19831);
-2)
-vu l'ordonnance sur le traitement des déchets (OTD), du 10 décembre 1990 ;
+vu l'ordonnance sur le traitement des déchets (OTD), du 10 décembre 19902);
 vu l'ordonnance sur les mouvements de déchets spéciaux (ODS), du 12
-3)
-novembre 1986 ;
+novembre 19863);
 vu la loi cantonale concernant le traitement des déchets, du 13 octobre 19864),
 et son règlement d'exécution, du 16 juillet 19805);
 sur la proposition du conseiller d'Etat, chef du Département de la gestion du
@@ -55,8 +52,8 @@ présentes dispositions.
 Justificatifs
 
 Art. 36) A la demande du service de l'énergie et de l'environnement (SENE),
-le maître de l'ouvrage, ses mandataires, les entrepreneurs, les transporteurs
-et les preneurs de déchets doivent lui fournir tous renseignements utiles,
+le maître de l'ouvrage, ses mandataires, les entrepreneurs, les transporteurs et
+les preneurs de déchets doivent lui fournir tous renseignements utiles,
 notamment concernant l'organisation de la gestion des déchets, par exemple,
 en lui remettant les justificatifs attestant une destination des déchets conforme
 aux prescriptions.
@@ -81,21 +78,14 @@ lieu de situation.
 2
 
 Les métaux doivent être remis à un récupérateur (ferrailleur) pour recyclage.
-o
 
-FO 2005 N 62
-1)
-RS 814.01
-2)
-RS 814.600
-3)
-RS 814.610
-4)
-RSN 805.30
-5)
-RSN 805.301
-6)
-Teneur selon A du 22 février 2010 (FO 2010 N° 8)
+FO 2005 No 62
+1) RS 814.01
+2) RS 814.600
+3) RS 814.610
+4) RSN 805.30
+5) RSN 805.301
+6) Teneur selon A du 22 février 2010 (FO 2010 N° 8)
 
 1
 
@@ -107,9 +97,10 @@ produit, en vue d'être traités ou éliminés conformément aux dispositions de
 l'ODS.
 Autorisation
 
-Art. 5 Les dépôts ou installations de traitement de déchets sont soumis à
-autorisation du Département de la gestion du territoire (ci-après: le
-département), sous réserve de l'exception prévue à l'article 6.
+Art. 57) Les dépôts ou installations de traitement de déchets sont soumis à
+autorisation du Département du développement territorial et de
+l'environnement (ci-après: le département), sous réserve de l'exception prévue
+à l'article 6.
 
 Regroupement
 autorisé
@@ -171,15 +162,21 @@ limons ou argiles).
 En priorité, ils doivent être valorisés, sinon déposés dans les décharges
 contrôlées pour matériaux inertes (ci-après: DCMI), au sens de l'article 12 du
 présent arrêté, qui sont autorisées à recevoir ces matériaux.
-d) déchets inertes
+
+7)
 
 2
 
-Art. 11 1Sont notamment considérés comme déchets inertes (OTD, annexe
-1, chiffres 1, 11 et 12), les déchets de chantier suivants qui n'ont pas été
-transformés pour être valorisés au sens de l'article 8:
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 805.301.1
+d) déchets inertes
+
+Art. 11 1Sont notamment considérés comme déchets inertes (OTD, annexe 1,
+chiffres 1, 11 et 12), les déchets de chantier suivants qui n'ont pas été
+transformés pour être valorisés au sens de l'article 8:
 – les gravats, le béton, les tuiles, les briques, les fibrociments, le verre à vitre,
 la laine de verre et de pierre, le plâtre, les enrobés bitumineux non
 goudronneux, l'asphalte.
@@ -190,7 +187,7 @@ qu'ils contiennent au moins, en volume, 90% de matière minérale.
 Décharges
 autorisées
 
-Art. 127) 1Les matériaux inertes ne peuvent être déposés que dans les
+Art. 128) 1Les matériaux inertes ne peuvent être déposés que dans les
 décharges autorisées et conformes aux exigences des articles 21 et suivants
 ou 53 OTD.
 2
@@ -211,7 +208,7 @@ Il peut édicter des directives.
 
 Abrogation
 
-Art. 14 L'arrêté concernant les déchets de chantier, du 22 août 20008), est
+Art. 14 L'arrêté concernant les déchets de chantier, du 22 août 20009), est
 abrogé.
 
 Entrée en vigueur
@@ -230,8 +227,8 @@ neuchâteloise.
 Arrêté approuvé par le Département fédéral de l'environnement, des
 transports, de l'énergie et de la communication le 13 octobre 2005.
 
-7)
 8)
+9)
 
 Teneur selon A du 22 février 2010 (FO 201 N° 8)
 FO 2000 N° 92
