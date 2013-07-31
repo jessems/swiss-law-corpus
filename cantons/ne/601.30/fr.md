@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.30"
 title: "Règlement du service financier"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/57075/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57076/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10803"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du service financier
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les finances, du 21 octobre 19801);
@@ -57,8 +57,8 @@ Il gère les procédures de recouvrement de l’Etat. Il supervise la gestion de
 débiteurs et la facturation.
 Organisation
 
-Art. 2 1Le service financier relève du Département de la justice, de la sécurité
-et des finances (ci-après: le département).
+Art. 24) 1Le service financier relève du Département des finances et de la
+santé (ci-après: le département).
 2Il comprend:
 
 a) le domaine de la politique financière;
@@ -66,7 +66,6 @@ b) le domaine de la gestion comptable (la comptabilité centrale);
 c) le domaine de la gestion financière et des assurances;
 d) le domaine du contrôle de gestion financière et analytique;
 e) le domaine du recouvrement (l'office du contentieux général).
-
 o
 
 FO 2010 N 51
@@ -76,6 +75,11 @@ RSN 601
 RSN 152.100
 3)
 RSN 152.100.002
+4)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
