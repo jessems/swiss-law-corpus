@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.100"
 title: "Règlement concernant les fonds spéciaux existant dans les lycées et les établissements de la formation professionnelle"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/63703/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63705/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12158"
 format: "pdf"
 ---
@@ -15,12 +15,12 @@ août
 2008
 
 Règlement
-concernant les fonds spéciaux existant dans les lycées
-et les établissements de la formation professionnelle
+concernant les fonds spéciaux existant dans les lycées et
+les établissements de la formation professionnelle
 
 Etat au
 er
-1 août 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les finances, du 21 octobre 19801);
@@ -70,7 +70,7 @@ Fonds découlant
 d'activités extrascolaires et autres
 fonds
 
-Art. 4 1Chaque lycée ou établissement de la formation professionnelle
+Art. 44) 1Chaque lycée ou établissement de la formation professionnelle
 dispose dans le compte de fonctionnement de l'Etat d'un seul et unique centre
 financier pour gérer son propre fonds.
 
@@ -90,7 +90,7 @@ RSN 414.110
 2
 
 La création d'un fonds est soumise à l'autorisation du Département de
-l'éducation, de la culture et des sports.
+l'éducation et de la famille (ci-après: le département).
 3
 
 Les projets, mandats ou acquisitions sont gérés dans SAP de manière
@@ -161,20 +161,26 @@ c) les buts et objectifs;
 d) les moyens à disposition;
 e) les différents projets constitutifs du fonds;
 f) les règles de gestion du fonds;
-g) les règles de suppression d'un projet ou d'un fonds;
-h) les dispositions de surveillance du fonds.
+4)
 
 2
 
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+
 410.100
+g) les règles de suppression d'un projet ou d'un fonds;
+h) les dispositions de surveillance du fonds.
 2
 
 Les règles de gestion doivent être conformes aux dispositions de la loi sur les
-finances, du 21 octobre 19804), aux directives du service financier de l'Etat,
+finances, du 21 octobre 19805), aux directives du service financier de l'Etat,
 aux présentes directives ainsi qu'aux usages commerciaux.
 Surveillance
 
-Art. 115) 1Le service des formations postobligatoires et de l'orientation est
+Art. 116) 1Le service des formations postobligatoires et de l'orientation est
 chargé de contrôler l'application conforme des présentes directives.
 2
 
@@ -182,16 +188,15 @@ A cette fin, les états financiers relatifs aux fonds lui sont transmis à la fi
 chaque exercice.
 3
 
-Le Département de l'éducation, de la culture et des sports peut au besoin
-décider de la suppression ou de la réduction de la fortune d'un fonds selon
-article 2, lettres b et c, lorsqu'il apparaît manifestement que les moyens ne sont
-plus en adéquation avec les buts poursuivis, ou qu'ils entrent en conflit avec la
-politique financière de l'Etat.
+Le département peut au besoin décider de la suppression ou de la réduction
+de la fortune d'un fonds selon article 2, lettres b et c, lorsqu'il apparaît
+manifestement que les moyens ne sont plus en adéquation avec les buts
+poursuivis, ou qu'ils entrent en conflit avec la politique financière de l'Etat.
 Entrée en vigueur
 et dispositions
 transitoires
 
-Art. 126)
+Art. 127)
 
 1
 
@@ -214,10 +219,10 @@ respectent les dispositions de l'article 9.
 Le présent règlement fera l'objet d'une publication dans la Feuille officielle et
 sera intégré au Recueil systématique de la législation neuchâteloise.
 
-4)
 5)
-
 6)
+
+7)
 
 RSN 601
 er
