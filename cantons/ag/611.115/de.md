@@ -1,41 +1,41 @@
 ---
 jurisdiction: "AG"
 number: "611.115"
-title: "Verordnung über die Verwendung der dem Lotteriefonds zufliessenden Erträge"
+title: "Verordnung über die Verwendung der Mittel des Swisslos-Fonds"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.115/versions/1555/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/611.115/versions/1785/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/400"
 format: "lexwork"
 ---
 
 611.115
 
-Verordnung<br>über die Verwendung der dem Lotteriefonds zufliessenden Erträge \*
+Verordnung<br>über die Verwendung der Mittel des Swisslos-Fonds \*
 
-(Lotteriefondsverordnung)
+(Swisslos-Fonds-Verordnung)
 
-Vom 13.09.1999 (Stand 01.01.2013)
+Vom 13.09.1999 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf § 17 Abs. 2 des Dekrets über die Rechnungslegung und Vermögensverwaltung (DRV) vom 11. Januar 2005[^1], \*
+gestützt auf § 33 des Dekrets über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (DAF) vom 5. Juni 2012[^1], \*
 
 erlässt nachfolgende Verordnung:
 
 # 1. Beiträge
 
-###### Ziff. 1 Allgemeines
+###### § 1 Allgemeines
 
-<sup>1</sup> Die Mittel aus dem Lotteriefonds sind wirtschaftlich einzusetzen. \*
+<sup>1</sup> Die Mittel aus dem Swisslos-Fonds sind wirtschaftlich einzusetzen. \*
 
-<sup>2</sup> Es besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen aus dem Lotteriefonds.
+<sup>2</sup> Es besteht kein Rechtsanspruch auf die Ausrichtung von Beiträgen aus dem Swisslos-Fonds. \*
 
-###### Ziff. 2 Verwendungszweck der Mittel aus dem Lotteriefonds[^2] \*
+###### § 2 Verwendungszweck der Mittel aus dem Lotteriefonds[^2] \*
 
-<sup>1</sup> Die Verwendung von Mitteln aus dem Lotteriefonds zur Erfüllung öffentlich-rechtlicher gesetzlicher Verpflichtungen ist ausgeschlossen. \*
+<sup>1</sup> Die Verwendung von Mitteln aus dem Swisslos-Fonds zur Erfüllung öffentlich-rechtlicher gesetzlicher Verpflichtungen ist ausgeschlossen. \*
 
-<sup>2</sup> Beiträge können ausgerichtet werden zur Realisierung von Projekten, die gemeinnützigen oder wohltätigen Zwecken dienen. Insbesondere können Mittel aus dem Lotteriefonds verwendet werden für \*
+<sup>2</sup> Beiträge können ausgerichtet werden zur Realisierung von Projekten, die gemeinnützigen oder wohltätigen Zwecken dienen. Insbesondere können Mittel aus dem Swisslos-Fonds verwendet werden für \*
 
 - a) die Durchführung von Produktionen und kulturellen Anlässen;
 - b) kulturelle Einrichtungen und Publikationen;
@@ -44,9 +44,9 @@ erlässt nachfolgende Verordnung:
 - e) die Katastrophenhilfe, die humanitäre Hilfe und Projekte der Entwicklungszusammenarbeit;
 - f) wissenschaftliche und soziale Projekte von allgemeinem Interesse.
 
-###### Ziff. 3 Grundsätze für die Ausrichtung von Beiträgen
+###### § 3 Grundsätze für die Ausrichtung von Beiträgen
 
-<sup>1</sup> Beiträge aus dem Lotteriefonds werden in der Regel nur ausgerichtet
+<sup>1</sup> Beiträge aus dem Swisslos-Fonds werden in der Regel nur ausgerichtet \*
 
 - a) an Vorhaben im Kanton Aargau mit regionaler oder gesamtkantonaler Bedeutung;
 - b) an Vorhaben ausserhalb des Kantonsgebietes, wenn sie für den Kanton Aargau oder gesamtschweizerisch von erheblicher Bedeutung sind;
@@ -60,19 +60,19 @@ erlässt nachfolgende Verordnung:
 
 # 2. Verfahren
 
-###### Ziff. 4 Beitragsgesuch
+###### § 4 Beitragsgesuch
 
-<sup>1</sup> Das Gesuch um einen Beitrag aus dem Lotteriefonds ist dem Regierungsrat oder dem zuständigen Departement einzureichen.
+<sup>1</sup> Das Gesuch um einen Beitrag aus dem Swisslos-Fonds ist dem Regierungsrat oder dem zuständigen Departement einzureichen. \*
 
 <sup>2</sup> Dem Gesuch sind alle sachdienlichen Unterlagen, mindestens aber ein Kostenvoranschlag und ein Finanzierungsplan beizulegen. Es ist anzugeben, an welche Stellen ebenfalls Beitragsgesuche gerichtet wurden.
 
 <sup>3</sup> Das zuständige Departement prüft die Unterlagen auf Vollständigkeit und kann die Vorlage weiterer Unterlagen wie Statuten, Jahresrechnungen, Pläne, Verträge usw. verlangen.
 
-###### Ziff. 5 Nachträgliche Gesuche
+###### § 5 Nachträgliche Gesuche
 
 <sup>1</sup> Auf Gesuche, die gestellt werden, nachdem das zu unterstützende Vorhaben bereits in Angriff genommen wurde, wird nicht eingetreten.
 
-###### Ziff. 6 Investitionsbeiträge für Bauten und Anlagen
+###### § 6 Investitionsbeiträge für Bauten und Anlagen
 
 <sup>1</sup> Beiträge für Bauten und Anlagen werden in der Regel gestützt auf den Kostenvoranschlag, der als Kostendach gilt, zugesichert.
 
@@ -82,17 +82,17 @@ erlässt nachfolgende Verordnung:
 
 <sup>4</sup> Der Beitrag kann nach Massgabe des Baufortschritts gestützt auf Teilabrechnungen in Teilbeiträgen ausgerichtet werden. In diesem Fall ist eine genügende Summe bis zur Schlussabrechnung zurückzubehalten.
 
-###### Ziff. 7 Beiträge für Veranstaltungen
+###### § 7 Beiträge für Veranstaltungen
 
 <sup>1</sup> Beiträge für Veranstaltungen werden in der Form eines festen Beitrags oder einer Defizitgarantie gewährt. Unter gleichzeitiger Bestimmung eines Maximalbetrages wird die Übernahme eines prozentualen Anteils am Defizit (Beitragssatz) zugesichert.
 
 <sup>2</sup> Nach Abschluss der Veranstaltung ist dem in der Beitragszusicherung genannten zuständigen Departement eine Abrechnung vorzulegen. Die definitive Festlegung des Beitrags erfolgt gestützt auf die Abrechnung und allfällige weitere Abklärungen durch das Departement.
 
-###### Ziff. 8 Auszahlung der Beiträge
+###### § 8 Auszahlung der Beiträge
 
 <sup>1</sup> Das zuständige Departement überprüft die Einhaltung allfälliger Bedingungen und Auflagen und beauftragt anschliessend die zuständige Zentrale Rechnungsstelle mit der Beitragsauszahlung.
 
-###### Ziff. 9 Kontrolle
+###### § 9 Kontrolle
 
 <sup>1</sup> Das zuständige Departement sorgt für die Überprüfung einer zweckmässigen Verwendung der gewährten Beiträge.
 
@@ -102,7 +102,7 @@ erlässt nachfolgende Verordnung:
 
 # 3. Organisation
 
-###### Ziff. 10 Zuständigkeiten des Regierungsrates
+###### § 10 Zuständigkeiten des Regierungsrates
 
 <sup>1</sup> Der Regierungsrat
 
@@ -117,9 +117,9 @@ erlässt nachfolgende Verordnung:
   -  Gesundheit,
   -  Übrige gemeinnützige Projekte;
 - c) bestimmt das für die Federführung eines Bereichs zuständige Departement;
-- d) \* genehmigt die Jahresrechnung und orientiert den Grossen Rat zusammen mit der Vorlage des Jahresberichts in den Grundzügen über die Verwendung der Mittel aus dem Lotteriefonds.
+- d) \* genehmigt die Jahresrechnung und orientiert den Grossen Rat zusammen mit der Vorlage des Jahresberichts mit Jahresrechnung über die Verwendung der Mittel aus dem Swisslos-Fonds.
 
-###### Ziff. 11 Zuständigkeiten der Departemente, der Staatskanzlei oder der Justizleitung \*
+###### § 11 Zuständigkeiten der Departemente, der Staatskanzlei oder der Justizleitung \*
 
 <sup>1</sup> Die Departemente, die Staatskanzlei oder die Justizleitung \*
 
@@ -130,9 +130,9 @@ erlässt nachfolgende Verordnung:
 - e) weisen ungenügend dokumentierte Gesuche zur Vervollständigung an die Gesuchstellenden zurück;
 - f) können offensichtlich aussichtslose Gesuche mit entsprechender Begründung zurückweisen.
 
-###### Ziff. 12 Zuständigkeiten des Departementes Finanzen und Ressourcen \*
+###### § 12 Zuständigkeiten des Departementes Finanzen und Ressourcen \*
 
-<sup>1</sup> Das Departement Finanzen und Ressourcen verwaltet den Lotteriefonds und \*
+<sup>1</sup> Das Departement Finanzen und Ressourcen verwaltet den Swisslos-Fonds und \*
 
 - a) stellt dem Regierungsrat Antrag über die Festlegung der Jahresschwerpunkte und des Rahmenbudgets;
 - b) \* legt jeweils zum Jahresbeginn dem Regierungsrat eine Gesamtübersicht über die geplanten Erträge und Aufwendungen sowie über die hängigen Verpflichtungen vor;
@@ -140,17 +140,17 @@ erlässt nachfolgende Verordnung:
 
 # 4. Schluss- und Übergangsbestimmungen
 
-###### Ziff. 13 Kürzung, Verweigerung oder Rückforderung von Beiträgen
+###### § 13 Kürzung, Verweigerung oder Rückforderung von Beiträgen
 
 <sup>1</sup> Werden Vorschriften dieser Richtlinie missachtet oder Beiträge zu Unrecht beansprucht, können Beitragsleistungen gekürzt, verweigert oder zurückverlangt werden.
 
 <sup>2</sup> Die strafrechtliche Ahndung bleibt vorbehalten.
 
-###### Ziff. 14 Übergangsbestimmung
+###### § 14 Übergangsbestimmung
 
 <sup>1</sup> Diese Richtlinie findet Anwendung auf alle nach ihrem Inkrafttreten eingereichten Beitragsgesuche.
 
-###### Ziff. 15 Inkrafttreten
+###### § 15 Inkrafttreten
 
 <sup>1</sup> Diese Richtlinie ist in der Gesetzessammlung zu publizieren. Sie tritt am 1. Januar 2000 in Kraft.
 
@@ -175,18 +175,28 @@ Pfirter
 | 13.09.1999 | 01.01.2000 | Erlass | Erstfassung | 1999 S. 255 |
 | 29.06.2005 | 01.09.2005 | Erlasstitel | geändert | 2005 S.344 |
 | 29.06.2005 | 01.09.2005 | Ingress | geändert | 2005 S.344 |
-| 29.06.2005 | 01.09.2005 | Ziff. 12 Abs. 1 | geändert | 2005 S. 345 |
-| 29.06.2005 | 01.09.2005 | Ziff. 12 Abs. 1, lit. c) | geändert | 2005 S.345 |
-| 23.11.2005 | 01.01.2006 | Ziff. 12 | Titel geändert | 2005 S. 761 |
-| 27.08.2008 | 01.01.2009 | Ziff. 1 Abs. 1 | geändert | 2008 S. 489 |
-| 27.08.2008 | 01.01.2009 | Ziff. 2 | Titel geändert | 2008 S. 489 |
-| 27.08.2008 | 01.01.2009 | Ziff. 2 Abs. 1 | geändert | 2008 S. 489 |
-| 27.08.2008 | 01.01.2009 | Ziff. 2 Abs. 2 | geändert | 2008 S. 489 |
-| 27.08.2008 | 01.01.2009 | Ziff. 10 Abs. 1, lit. b) | geändert | 2008 S. 489 |
-| 27.08.2008 | 01.01.2009 | Ziff. 10 Abs. 1, lit. d) | geändert | 2008 S. 489 |
-| 27.08.2008 | 01.01.2009 | Ziff. 12 Abs. 1, lit. b) | geändert | 2008 S. 489 |
-| 27.06.2012 | 01.01.2013 | Ziff. 11 | Titel geändert | 2012/5-09 |
-| 27.06.2012 | 01.01.2013 | Ziff. 11 Abs. 1 | geändert | 2012/5-09 |
+| 29.06.2005 | 01.09.2005 | § 12 Abs. 1 | geändert | 2005 S. 345 |
+| 29.06.2005 | 01.09.2005 | § 12 Abs. 1, lit. c) | geändert | 2005 S.345 |
+| 23.11.2005 | 01.01.2006 | § 12 | Titel geändert | 2005 S. 761 |
+| 27.08.2008 | 01.01.2009 | § 1 Abs. 1 | geändert | 2008 S. 489 |
+| 27.08.2008 | 01.01.2009 | § 2 | Titel geändert | 2008 S. 489 |
+| 27.08.2008 | 01.01.2009 | § 2 Abs. 1 | geändert | 2008 S. 489 |
+| 27.08.2008 | 01.01.2009 | § 2 Abs. 2 | geändert | 2008 S. 489 |
+| 27.08.2008 | 01.01.2009 | § 10 Abs. 1, lit. b) | geändert | 2008 S. 489 |
+| 27.08.2008 | 01.01.2009 | § 10 Abs. 1, lit. d) | geändert | 2008 S. 489 |
+| 27.08.2008 | 01.01.2009 | § 12 Abs. 1, lit. b) | geändert | 2008 S. 489 |
+| 27.06.2012 | 01.01.2013 | § 11 | Titel geändert | 2012/5-09 |
+| 27.06.2012 | 01.01.2013 | § 11 Abs. 1 | geändert | 2012/5-09 |
+| 05.12.2012 | 01.08.2013 | Erlasstitel | geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | Ingress | geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | § 1 Abs. 1 | geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | § 1 Abs. 2 | geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | § 2 Abs. 1 | geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | § 2 Abs. 2 | geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | § 3 Abs. 1 | geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | § 4 Abs. 1 | geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | § 10 Abs. 1, lit. d) | geändert | 2013/1-17 |
+| 05.12.2012 | 01.08.2013 | § 12 Abs. 1 | geändert | 2013/1-17 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -194,19 +204,29 @@ Pfirter
 |---|---|---|---|---|
 | Erlass | 13.09.1999 | 01.01.2000 | Erstfassung | 1999 S. 255 |
 | Erlasstitel | 29.06.2005 | 01.09.2005 | geändert | 2005 S.344 |
+| Erlasstitel | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
 | Ingress | 29.06.2005 | 01.09.2005 | geändert | 2005 S.344 |
-| Ziff. 1 Abs. 1 | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
-| Ziff. 2 | 27.08.2008 | 01.01.2009 | Titel geändert | 2008 S. 489 |
-| Ziff. 2 Abs. 1 | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
-| Ziff. 2 Abs. 2 | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
-| Ziff. 10 Abs. 1, lit. b) | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
-| Ziff. 10 Abs. 1, lit. d) | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
-| Ziff. 11 | 27.06.2012 | 01.01.2013 | Titel geändert | 2012/5-09 |
-| Ziff. 11 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
-| Ziff. 12 | 23.11.2005 | 01.01.2006 | Titel geändert | 2005 S. 761 |
-| Ziff. 12 Abs. 1 | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 345 |
-| Ziff. 12 Abs. 1, lit. b) | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
-| Ziff. 12 Abs. 1, lit. c) | 29.06.2005 | 01.09.2005 | geändert | 2005 S.345 |
+| Ingress | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 1 Abs. 1 | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
+| § 1 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 1 Abs. 2 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 2 | 27.08.2008 | 01.01.2009 | Titel geändert | 2008 S. 489 |
+| § 2 Abs. 1 | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
+| § 2 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 2 Abs. 2 | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
+| § 2 Abs. 2 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 3 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 4 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 10 Abs. 1, lit. b) | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
+| § 10 Abs. 1, lit. d) | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
+| § 10 Abs. 1, lit. d) | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 11 | 27.06.2012 | 01.01.2013 | Titel geändert | 2012/5-09 |
+| § 11 Abs. 1 | 27.06.2012 | 01.01.2013 | geändert | 2012/5-09 |
+| § 12 | 23.11.2005 | 01.01.2006 | Titel geändert | 2005 S. 761 |
+| § 12 Abs. 1 | 29.06.2005 | 01.09.2005 | geändert | 2005 S. 345 |
+| § 12 Abs. 1 | 05.12.2012 | 01.08.2013 | geändert | 2013/1-17 |
+| § 12 Abs. 1, lit. b) | 27.08.2008 | 01.01.2009 | geändert | 2008 S. 489 |
+| § 12 Abs. 1, lit. c) | 29.06.2005 | 01.09.2005 | geändert | 2005 S.345 |
 
-[^1]: SAR 612.110
+[^1]: SAR 612.310
 [^2]: Vgl. auch Art. 5 des Bundesgesetzes betreffend die Lotterien und die gewerbs¬mässigen Wetten vom 8. Juni 1923 (SR 935.51).
