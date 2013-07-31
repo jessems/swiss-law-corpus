@@ -3,8 +3,8 @@ jurisdiction: "GR"
 number: "430.300"
 title: "Verordnung über die Defizitfinanzierung der Institutionen der Berufsbildung und weiterführender Bildungsangebote"
 lang: "it"
-version: "2012-12-01"
-source: "https://www.lexfind.ch/tolv/51589/it"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/51596/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9773"
 format: "pdf"
 ---
@@ -47,13 +47,13 @@ utilizzano il modello contabile armonizzato dell'ente pubblico.
 
 1) CSC 110.100
 
-1.12.2012
+1.8.2013
 
 1
 
 430.300
 
-Finanziamento del disavanzo delle istituzioni di formazione professionale
+Finanziamento del disavanzo formazione professionale
 Il preventivo dettagliato e motivato per l'anno d'esercizio seguente va
 inoltrato all'Ufficio utilizzando l'apposito modulo. Ogni aumento dei posti
 in organico va richiesto e motivato prima o insieme all'inoltro della rispettiva documentazione di preventivo. Modifiche rispetto all'anno precedente
@@ -98,40 +98,42 @@ specializzazioni.
 3
 Su richiesta motivata, l'Ufficio può autorizzare la gestione di classi e
 gruppi di meno di dieci apprendisti. Le domande vanno inoltrate all'Ufficio almeno dieci giorni prima dell'inizio dell'anno scolastico.
-Art. 9
+Art. 9 3)
 1
-Gli stipendi massimi determinanti per il computo si basano sulla
-classificazione delle funzioni della legislazione cantonale sul personale e
-vengono fissate in un'appendice alla presente ordinanza. Per il resto, per il
-computo di tutte le spese dovute al personale, incluse le prestazioni
+Gli stipendi massimi determinanti per il computo sono fissati nell'appendice alla presente ordinanza. Per il riconoscimento di altre spese per il personale, incluse le prestazioni sociali, fanno stato per analogia le disposizioni dell'ordinanza cantonale sul personale, nonché le altre regolamentazioni applicate alla Scuola cantonale grigione.
 
 1) Testo giusta ordinanza sull'adeguamento di ordinanze governative in relazione
 
 all'introduzione del MCA2; posto in vigore il 1° dicembre 2012 con DG del
 25 settembre 2012
 2) CSC 710.100, 710.110 e 710.200
+3) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° agosto 2013
 
 2
 
-1.12.2012
+1.8.2013
 
-Finanziamento del disavanzo delle istituzioni di formazione
+Finanziamento del disavanzo formazione professionale
 
-430.300 professionale
+430.300
 
-sociali, fanno stato per analogia le disposizioni dell'ordinanza cantonale
-sul personale 1).
-2
-Sono computabili quale materiale didattico i mezzi d'insegnamento
-utilizzati per trasmettere la materia, che non sono destinati agli apprendisti
-e che rimangono di proprietà dell'istituzione di formazione.
+In merito al riconoscimento dal punto di vista del diritto a contributi di
+un'attribuzione soggettiva a una classe superiore o inferiore ai sensi della
+legislazione cantonale sul personale decide il Dipartimento su richiesta
+dell'istituto, dopo aver sentito l'Ufficio cantonale del personale.
 3
+Sono computabili quale materiale didattico i mezzi d'insegnamento
+utilizzati per trasmettere la materia che non sono destinati agli apprendisti
+e che rimangono di proprietà dell'istituto di formazione.
+4
 Gli enti scolastici stipulano contratti d'affitto per l'utilizzo degli spazi
 scolastici e d'insegnamento, a meno che gli spazi non siano di loro proprietà. Prima della stipulazione, i contratti d'affitto vanno sottoposti al
 Dipartimento per approvazione. Le spese d'affitto approvate sono
 computabili.
-4
+5
 Le ulteriori spese computabili vengono fissate dal Dipartimento nel contratto annuale.
+2
+
 Art. 10
 Sono considerati proventi computabili le tasse scolastiche e di studio, i Proventi
 computabili
@@ -166,15 +168,13 @@ scolastica conformemente alla rispettiva aliquota del vigente Accordo
 intercantonale sui contributi alle spese di formazione, più eventuali tasse
 scolastiche e per i corsi.
 
-1) CSC 170.410
-
-1.12.2012
+1.8.2013
 
 3
 
 430.300
 
-Finanziamento del disavanzo delle istituzioni di formazione professionale
+Finanziamento del disavanzo formazione professionale
 Per formazioni non soggette ad alcun accordo intercantonale, la scuola
 fattura la quota parte delle spese totali. Se le tasse scolastiche di apprendisti provenienti da fuori Cantone contribuiscono alla copertura delle spese
 e se non vengono generate spese supplementari, nel singolo caso il
@@ -238,18 +238,18 @@ calcolo delle quote è determinante l'attribuzione al gruppo di capacità
 finanziaria nell'anno d'esercizio delle scuole.
 3
 Nel corso del primo trimestre, il Dipartimento richiede ai comuni
-anticipi pari al massimo all'80 percento delle spese residue presunte.
+anticipi pari al massimo all'80 per cento delle spese residue presunte.
 2
 
 4
 
-1.12.2012
+1.8.2013
 
-Finanziamento del disavanzo delle istituzioni di formazione
+Finanziamento del disavanzo formazione professionale
 
 III.
 
-430.300 professionale
+430.300
 
 Disposizioni finali
 
@@ -277,16 +277,16 @@ La presente ordinanza entra in vigore retroattivamente il 1° gennaio 2008.
 1) AGS 1995, 3532 e AGS 1998, 4203
 2) AGS 1995, 3520; AGS 1998, 4458; AGS 199, 4543 e AGS 2001, FUC 4210
 
-1.12.2012
+1.8.2013
 
 5
 
 430.300
 
-Finanziamento del disavanzo delle istituzioni di formazione professionale
+Finanziamento del disavanzo formazione professionale
 
 Appendice
-(art. 8 cpv. 1)
+(art. 9 cpv. 1)
 
 Stipendi massimi computabili
 I.
@@ -294,32 +294,17 @@ Retribuzione e
 numero di lezioni
 obbligatorie
 
+In generale
+
 Art. 1
-1
-Le aliquote massime riconosciute per la retribuzione degli insegnanti fissate nella presente appendice si basano sul sistema delle classi di stipendio
+1 1)
+Le aliquote massime computabili per la retribuzione fissate nella presente appendice si basano sul sistema delle classi di funzione
 dell'Amministrazione cantonale.
-2
-Per la concreta determinazione degli stipendi, gli enti scolastici devono
-eventualmente osservare aliquote locali inferiori.
-3
-Le scuole stabiliscono il numero delle lezioni obbligatorie del corpo insegnante in un regolamento che deve essere approvato dal Dipartimento.
-Nel quadro degli accordi di prestazioni, il Dipartimento può determinare
-gli sgravi possibili e quelli massimi applicabili o applicare i coefficienti,
-rispettivamente gli indicatori, per il loro riconoscimento.
 
 II.
 
 Dimensione della
 scuola
-
-Categorie di
-collaboratori e
-stipendi massimi
-riconosciuti
-
-6
-
-In generale
 
 Regolamentazione degli stipendi in formazioni
 transitorie, scuole professionali di base e nella Scuola
@@ -329,215 +314,152 @@ Art. 2
 1
 Per determinate funzioni, una determinazione dello stipendio adeguata ai
 compiti e differenziata dipende dalla dimensione della scuola. Si differenzia tra:
-a) scuole piccole, ovvero scuole che non dispongono di un direttore a
-tempo pieno;
-b) scuole di media grandezza, ovvero scuole che dispongono di un direttore a tempo pieno e impartiscono complessivamente meno di 24 000
-lezioni;
-c) scuole grandi, ovvero scuole che impartiscono più di 24 000 lezioni.
+a) 2)scuole che impartiscono più di 24 000 lezioni, considerate scuole
+grandi. Queste hanno la possibilità di designare un membro a tempo
+pieno della direzione scolastica per ogni 24 000 lezioni impartite;
+b) 3)scuole che complessivamente impartiscono meno di 24 000 lezioni,
+queste hanno un diritto proporzionale a una direzione scolastica. La
+percentuale e l'attribuzione computabili vengono fissate individualmente dal Dipartimento.
+c) ... 4)
 2
-Le scuole grandi hanno la possibilità di designare un vicedirettore scolastico per ogni 24 000 lezioni impartite.
+... 5)
+
+1) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° agosto 2013
+2) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° agosto 2013
+3) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° agosto 2013
+4) Abrogazione giusta DG del 18 dicembre 2012; entrata in vigore il 1° agosto
+
+2013
+5) Abrogazione giusta DG del 18 dicembre 2012; entrata in vigore il 1° agosto
+
+2013
+
+6
+
+1.8.2013
+
+Finanziamento del disavanzo formazione professionale
+
+430.300
+
 Art. 3
-Vengono distinte le seguenti categorie di insegnanti e collaboratori e fissati gli stipendi massimi riconosciuti secondo il sistema delle classi di stipendio dell'Amministrazione cantonale:
-1
-
-1.12.2012
-
-Finanziamento del disavanzo delle istituzioni di formazione
-a)
-
-430.300 professionale
-
-Collaboratori a titolo principale
-
-Categoria
-
-Funzione / formazione
-
+1 1)
+Vengono distinte le seguenti categorie di insegnanti e collaboratori e Categorie di
+e
+fissati gli stipendi massimi riconosciuti secondo il sistema delle classi di collaboratori
+stipendi massimi
+funzione dell'Amministrazione cantonale:
+riconosciuti
+Funzione
 Classe di
-stipendio
-
-Direttori
-
-di scuole grandi
-di scuole di media grandezza con un
-diploma di insegnante di scuola
-media II
-di scuole di media grandezza senza
-diploma di insegnante di scuola
-media II
-con un diploma di insegnante di
-scuola media II
-senza diploma di insegnante di scuola
-media II
-con studi universitari conclusi,
-diploma per il liceo ed esperienza
-professionale pluriennale
-con studi di insegnante di scuola
-secondaria conclusi
-con dipl. fed. di insegnante di scuola
-professionale o formazione riconosciuta come equivalente dalla
-Confederazione; diploma di insegnante di educazione fisica I o II
-con dipl. fed. di insegnante di scuola
-professionale IUFFP
-con diploma di una scuola specializzata superiore o con un esame professionale superiore (maestria, ecc.);
-diploma di insegnante di scuola di
-avviamento pratico o diploma di maestro di ginnastica e sport SFSM
-con formazione speciale quale orientatore professionale dell'Associazione
-svizzera per l'orientamento scolastico
-e professionale (ASOSP)
-con uno o più diplomi di insegnante
-specialista (p. es. dattilografia), insegnanti di scuola elementare, insegnanti di attività manuali, ecc.
-in posizione dirigenziale nel settore
-dell'amministrazione scolastica
-in posizione esecutiva nel settore
-dell'amministrazione scolastica
+funzione
+Rettore, direttore
+(scuola grande)
+Membro della direzione scolastica
+(vicedirettore, prorettore, corettore, ecc. in una
+scuola grande)
+Insegnante MP
+e insegnanti di materie per le quali è necessario
+uno studio universitario
+Insegnante ICG
+Insegnante di conoscenze professionali IV
+(esame professionale superiore con diploma federale o master, con formazione pedagogicoprofessionale di 1800 ore)
+Insegnante di conoscenze professionali III
+(esame professionale superiore con diploma federale o master, con formazione pedagogicoprofessionale di 300 ore)
+Insegnante di conoscenze professionali II
+(scuola specializzata superiore o bachelor, con formazione pedagogico-professionale di 1800 ore)
+Insegnante di educazione fisica
+(diploma universitario quale maestro di ginnastica
+e sport)
 
 25
 23
 
-con formazione nel settore artigianale
-nel servizio domestico e degli immobili
-
-10
-
-Vicedirettori di scuole grandi
-
-Insegnante di scuola media II
-
-Insegnante di scuola media I
-Insegnante di scuola professionale II
-
-Insegnante di scuola professionale I
-
-Orientatore professionale
-
-Insegnanti specialisti
-
-Funzioni quadro commerciali
-Funzioni commerciali
-Custodi
-
-1.12.2012
-
-22
-
-23
-22
-21,5
+21
 
 20
-20
 
-+ ½ classe
-18
+1) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° agosto 2013
 
-18
-
-17
-
-13-18
-9-12
+1.8.2013
 
 7
 
 430.300
 
-Finanziamento del disavanzo delle istituzioni di formazione professionale
+Finanziamento del disavanzo formazione professionale
 
-b)
-
-Collaboratori a titolo accessorio
-
-Categoria
-
+Insegnante di conoscenze professionali I
+19
+(scuola specializzata superiore o bachelor, con formazione pedagogico-professionale di 300 ore)
+Orientatore professionale
+(autorizzazione all'insegnamento per il grado
+secondario I con formazione complementare quale
+coach per la scelta professionale)
+Insegnante specialista II
+18
+(esame professionale superiore con diploma federale o autorizzazione all'insegnamento per il grado
+secondario I)
+Insegnante specialista I
+15
+(esame professionale con attestato professionale)
+Per le seguenti funzioni senza specificazione o con più classi di funzione
+possibili, l'attribuzione definitiva a una classe di funzione viene effettuata
+in base al mansionario, previo accordo con l'Ufficio competente.
 Funzione
-formazione
-
-Direttori di piccole
-scuole
-
-insegnanti che esercitano
-a tempo parziale la funzione di direttore di una
-piccola scuola
-
-Insegnanti incaricati
-
-insegnanti con una qualifica specialistica indicata
-all'articolo 3 lettera a che
-impartiscono a semestri e
-regolarmente un insegnamento di almeno otto
-lezioni settimanali
-insegnanti con una qualifica specialistica indicata
-all'articolo 3 lettera a che
-impartiscono a semestri e
-regolarmente un insegnamento di meno di otto
-lezioni settimanali presso
-la medesima scuola
-oppure che impartiscono
-ore singole in corsi serali,
-in materie d'insegnamento relative a un settore o quali supplenti
-insegnanti che impartiscono lezioni in qualità
-di supplenti per un breve
-periodo
-
-Insegnanti a tempo
-parziale
-
-Insegnanti supplenti
-
-Ausiliari nel settore
-amministrativo
-
-Personale di pulizia
+Classe di
+funzione
+Funzione stato maggiore superiore
+19
+Responsabile IT
+18
+Responsabile sezione servizi
+17
+Specialista I+D II
+15
+(con bachelor)
+Funzionario incaricato risorse umane II
+14
+(con attestato professionale federale)
+Contabile
+(con attestato professionale federale)
+Specialista I+D I
+13
+(con attestato federale di capacità)
+Segretario I - IV
+10 - 13
+Custode
+10
+Segretario, centralinista
+8/9
+Assistente d'ufficio
+7/8
+2 1)
+Le persone impiegate a tempo parziale vengono retribuite
+proporzionalmente secondo la loro funzione. Per insegnanti a tempo pieno
+di scuole professionali di base che insegnano fino a un massimo del 30 per
+cento in formazioni transitorie sono computabili le aliquote per insegnanti
+di scuole professionali di base. Per insegnanti a tempo pieno di formazioni
+1) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° agosto 2013
 
 8
 
-formazione commerciale
-o esperienza pluriennale
-nel settore amministrativo
-collaboratori nel settore
-delle pulizie
+1.8.2013
 
-/
+Finanziamento del disavanzo formazione professionale
 
-Retribuzione
-supplemento di funzione,
-la cui entità è disciplinata
-nel regolamento scolastico sul numero di
-lezioni obbligatorie
-classe di stipendio conformemente all'articolo 3
-lettera a, proporzionalmente
+430.300
 
-classe di stipendio conformemente all'articolo 3
-lettera a, divisa per le settimane di scuola e il
-numero di lezioni obbligatorie. Vengono retribuite solo le lezioni effettivamente impartite. In
-questa aliquota è inclusa
-l'indennità per i giorni
-festivi e le vacanze.
-
-classe di stipendio conformemente all'articolo 3
-lettera a senza anzianità
-di servizio, divisa per le
-settimane di scuola e il
-numero di lezioni obbligatorie. In questa aliquota è inclusa l'indennità per i giorni festivi e
-le vacanze.
-classe di stipendio conformemente al piano di
-classificazione cantonale
-divisa per 2200 ore.
-classe di stipendio conformemente al piano di
-classificazione cantonale
-divisa per 2200 ore.
-
-1.12.2012
-
-Finanziamento del disavanzo delle istituzioni di formazione
-
-430.300 professionale
-
-Su richiesta della direzione scolastica, il Dipartimento può, in casi eccezionali, definire una particolare abilitazione all'insegnamento equivalente alle suddette qualifiche specialistiche. Esso può riconoscere quali
-insegnanti incaricati anche insegnanti a tempo parziale con meno di otto
-ore settimanali di insegnamento.
-2
+transitorie che insegnano singole materie presso una scuola professionale
+di base, il Dipartimento può approvare una classificazione proporzionale
+quale insegnante di scuola professionale di base.
+3 1)
+Per insegnanti che non soddisfano i requisiti minimi di legge, il
+Dipartimento, su richiesta della direzione scolastica, può rilasciare in casi
+eccezionali un'autorizzazione individuale all'insegnamento. Gli insegnanti
+con un'autorizzazione individuale all'insegnamento vanno classificati in
+una classe di stipendio di almeno uno scatto inferiore rispetto a insegnanti
+della corrispondente classe di funzione che soddisfano tutti i requisiti formali.
 
 III.
 
@@ -550,294 +472,154 @@ Art. 4
 Gli stipendi nell'ambito della direzione scolastica, dell'insegnamento, del Principio
 transfer di tecnologia e scienza, nonché della ricerca e dello sviluppo
 applicati si conformano agli articoli 5 e 6.
-2
-Per il personale insegnante presso istituzioni di perfezionamento
-professionale e per gli altri collaboratori fanno stato le categorie e le classi
-di stipendio conformemente all'articolo 3.
+2 2)
+Per il personale insegnante nel perfezionamento professionale e per gli
+altri collaboratori fanno stato le categorie e le classi di stipendio
+conformemente all'articolo 3. Per persone impiegate a tempo parziale e
+per insegnanti che non soddisfano i requisiti minimi di legge valgono le
+disposizioni contenute nell'articolo 3 capoversi 2 e 3.
 3
 Fanno parte del perfezionamento professionale corsi di preparazione a
 esami professionali federali e a esami professionali superiori. Sono parificati a essi curricoli di maturità professionale dopo l'apprendistato.
-4
-Per la classificazione dei collaboratori a titolo principale che non possono essere classificati secondo l'articolo 3 fa stato il piano generale di
-classificazione del Cantone dei Grigioni.
+4 3)
+Per la classificazione dei collaboratori che non possono essere classificati secondo l'articolo 3 fa stato il piano generale di classificazione del
+Cantone dei Grigioni.
 Art. 5
-Vengono distinte le seguenti categorie di insegnanti e fissati gli stipendi scuole
-massimi riconosciuti secondo il sistema delle classi di stipendio specializzate
+1 4)
+Vengono distinte le seguenti categorie di insegnanti e fissati gli Scuole
+stipendi massimi riconosciuti secondo il sistema delle classi di funzione specializzate
 superiori
 dell'Amministrazione cantonale:
-1
 
-a)
+1) Introduzione giusta DG del 18 dicembre 2012; entrata in vigore il 1° agosto
 
-Collaboratori a titolo principale
+2013
+2) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° agosto 2013
+3) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° agosto 2013
+4) Testo
 
-Categoria
+giusta DG del 13 agosto 2013; entrato in vigore retroattivamente il
+1° agosto 2013
 
-Direttori
-Vice del direttore a titolo
-principale
-Docenti SSS
-
-Insegnante di scuola
-media II
-
-1.12.2012
-
-Funzione / formazione
-
-Classe di
-stipendio
-25
-23
-
-insegnanti con studi universitari conclusi, qualifica didattica, esperienza
-professionale pluriennale, nonché
-responsabilità dirigenziale o
-responsabilità specialistica
-con studi universitari conclusi,
-diploma per il liceo ed esperienza
-
-22
-
-21,5
+1.8.2013
 
 9
 
 430.300
 
-Finanziamento del disavanzo delle istituzioni di formazione professionale
+Finanziamento del disavanzo formazione professionale
+Per le seguenti funzioni senza specificazione o con più classi di funzione
+possibili, l'attribuzione definitiva a una classe di funzione viene effettuata
+in base al mansionario, previo accordo con l'Ufficio competente.
+Funzione
+Classe di
+funzione
+Direttore
+25
+Membro della direzione scolastica
+23
+(membro della direzione)
+Direttore amministrativo
+(membro della direzione)
+Responsabile di sezione
+22
+Docente III
+(master (consecutivo) con formazione pedagogicoprofessionale e didattica di 1 800 ore)
+Docente II
+21
+(bachelor, scuola specializzata superiore o esame
+professionale superiore con diploma federale,
+nonché con formazione pedagogico-professionale e
+didattica di 1 800 ore)
+Responsabile servizi
+Docente I
+20
+(bachelor, scuola specializzata superiore o esame
+professionale superiore con diploma federale,
+nonché con formazione pedagogico-professionale e
+didattica di 300 ore)
+2 1)
+Per docenti a tempo pieno di scuole specializzate superiori che insegnano fino a un massimo del 30 per cento nel perfezionamento professionale, sono computabili le aliquote per docenti delle scuole specializzate
+superiori. Per docenti a tempo pieno di perfezionamento professionale e di
+scuola secondaria II che insegnano singole materie presso una scuola specializzata superiore il Dipartimento può accordare un inquadramento proporzionale quale docente SSS.
+3
+... 2)
+4
+... 3)
 
-Categoria
+1) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° agosto 2013
+2) Abrogazione giusta DG del 18 dicembre 2012; entrata in vigore il 1° agosto
 
-Insegnante di scuola
-media I
-Insegnante di scuola
-professionale di base II
+2013
+3) Abrogazione giusta DG del 18 dicembre 2012; entrata in vigore il 1° agosto
 
-Insegnante di scuola
-professionale I
-
-Orientatore professionale
-
-Insegnante specialista
-
-b)
+2013
 
 10
 
-Funzione / formazione
+1.8.2013
 
-Classe di
-stipendio
+Finanziamento del disavanzo formazione professionale
 
-professionale pluriennale
-con studi di insegnante di scuola
-secondaria conclusi
-con dipl. fed. di insegnante di scuola
-professionale o formazione riconosciuta come equivalente dalla Confederazione; diploma di insegnante di
-educazione fisica I o II
-con dipl. fed. di insegnante di scuola
-professionale IUFFP
-con diploma di una scuola specializzata superiore o con un esame professionale superiore (maestria, ecc.);
-diploma di insegnante di scuola di
-avviamento pratico o diploma di
-maestro di ginnastica e sport SFSM
-con formazione speciale quale orientatore professionale
-dell'Associazione svizzera per
-l'orientamento scolastico e
-professionale (ASOSP)
-con uno o più diplomi di insegnante
-specialista (p. es. dattilografia), insegnanti di scuola elementare, insegnanti di attività manuali, ecc.
+430.300
 
+Art. 6
+1 1)
+Vengono distinte le seguenti categorie di insegnanti e personale di Scuole
+scuola universitaria e fissati gli stipendi massimi riconosciuti secondo il universitarie
+sistema delle classi di funzione dell'Amministrazione cantonale:
+a) 2)Collaboratori a titolo principale
+Funzione
+Classe di funzione
+Rettore
+27
+Membro della direzione della scuola universitaria
+25
+24
+Responsabile di sezione II
+Responsabile ricerca
+Responsabile studi II
+Responsabile di istituto
+23
+Responsabile studi I
+Responsabile di settore
+Docente con gestione specialistica
+Docente con trasferimento di sapere e tecnologie
+(TST)
+Responsabile gruppo specialistico
+Responsabile di sezione I
+Docente
+22
+Collaboratore scientifico III
+21
+Responsabile di sezione
 20
-20
-
-+ ½ classe
-18
-
-18
-
+Collaboratore scientifico II
+19
+Responsabile risorse umane
 17
+Responsabile di progetto servizi centrali
+Collaboratore di progetto servizi centrali
+15
+Collaboratore scientifico I
+Assistente organizzativo con gestione specialistica
+13
+Assistente organizzativo
+12
 
-Collaboratori a titolo accessorio
+1) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° agosto 2013
+2) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° agosto 2013
 
-Categoria
-
-Funzione / formazione
-
-Indennizzo
-
-Insegnanti incaricati
-
-insegnanti con una qualifica specialistica indicata
-all'articolo 5 lettera a che
-impartiscono a semestri e
-regolarmente un insegnamento di almeno otto
-lezioni settimanali nella
-stessa scuola
-
-classe di stipendio conformemente all'articolo 5
-lettera a, proporzionalmente
-
-1.12.2012
-
-Finanziamento del disavanzo delle istituzioni di formazione
-
-Insegnanti a tempo
-parziale
-
-insegnanti con una qualifica specialistica indicata
-all'articolo 5 lettera a che
-impartiscono a semestri
-un insegnamento di meno
-di otto lezioni settimanali
-presso la medesima
-scuola oppure che impartiscono ore singole in
-corsi serali, in materie
-d'insegnamento relative a
-un settore o quali supplenti
-
-Insegnanti supplenti /
-relatori esterni
-
-insegnanti che impartiscono lezioni in qualità
-di supplenti per un breve
-periodo
-
-430.300 professionale
-
-classe di stipendio conformemente all'articolo 5
-lettera a, divisa per le settimane di scuola e il
-numero di lezioni obbligatorie (lezioni
-obbligatorie per insegnanti a tempo pieno).
-Vengono retribuite solo
-le lezioni effettivamente
-impartite. In questa aliquota è inclusa l'indennità per i giorni festivi e
-le vacanze.
-classe di stipendio conformemente all'articolo 3
-o 5 lettera a senza anzianità di servizio, divisa
-per le settimane di scuola
-e il numero di lezioni
-obbligatorie (lezioni
-obbligatorie per insegnanti a tempo pieno). In
-questa aliquota è inclusa
-l'indennità per i giorni
-festivi e le vacanze.
-
-Per docenti a tempo pieno di scuole specializzate superiori che
-insegnano fino a un massimo del 30 percento nel perfezionamento
-professionale, sono computabili le aliquote per docenti SSS (scuole
-specializzate superiori). A docenti a tempo pieno di perfezionamento
-professionale e di scuola secondaria II che insegnano singole materie
-presso una scuola specializzata superiore il Dipartimento può accordare
-un inquadramento proporzionale quale docente SSS.
-3
-Per insegnanti a tempo parziale di scuole specializzate superiori che
-insegnano meno di otto lezioni nel perfezionamento professionale sono
-computabili le aliquote per docenti di scuola specializzata superiore.
-4
-Su richiesta della direzione scolastica, il Dipartimento può, in casi
-eccezionali, definire una particolare abilitazione all'insegnamento equivalente alle suddette qualifiche specialistiche. Esso può riconoscere quali
-insegnanti incaricati anche insegnanti a tempo parziale con meno di otto
-ore settimanali di insegnamento.
-2
-
-1.12.2012
+1.8.2013
 
 11
 
 430.300
 
-Scuole
-universitarie
-
-Finanziamento del disavanzo delle istituzioni di formazione professionale
-
-Art. 6
-1 1)
-Vengono distinte le seguenti categorie di insegnanti e personale di
-scuola universitaria e fissati gli stipendi massimi riconosciuti secondo il
-sistema delle classi di stipendio dell'Amministrazione cantonale:
-a) Collaboratori a titolo principale
-Gruppo di funzione
-piano di graduatoria
-Direzione
-
-Direzione
-formazione/istruzione
-
-Direzione
-commercio/economia
-Formazione/istruzione
-tecnica/artigianato
-
+Finanziamento del disavanzo formazione professionale
 b)
 
-Funzione
-rettore
-membro della direzione della scuola
-universitaria
-responsabile di sezione II, responsabile
-ricerca, responsabile studi II, responsabile di istituto
-responsabile studi I, responsabile di settore, docente con gestione specialistica,
-docente con trasferimento di sapere e
-tecnologie (TST), responsabile gruppo
-specialistico, responsabile di sezione I
-docente
-collaboratore scientifico III
-responsabile di sezione
-funzione stato maggiore superiore,
-collaboratore scientifico II
-responsabile di sezione servizi,
-responsabile risorse umane, responsabile
-di progetto servizi centrali
-insegnante specialista I, specialista I+D
-II
-insegnante specialista I, collaboratore di
-progetto servizi centrali, collaboratore
-scientifico I
-funzionario incaricato risorse umane,
-contabile
-segretario capo I, specialista I+D I, assistente organizzativo con gestione specialistica
-assistente organizzativo
-segretario II
-custode
-
-Classe di
-funzione
-27
-25
-24
-
-23
-
-22
-21
-20
-19
-17
-
-16
-15
-
-14
-13
-
-12
-11
-10
-
 Collaboratori a titolo accessorio
-
-1) Testo giusta DG del 6 settembre 2011; entrato in vigore retroattivamente il 1°
-
-settembre 2011
-
-12
-
-1.12.2012
-
-Finanziamento del disavanzo delle istituzioni di formazione
 
 Categoria
 Insegnanti incaricati
@@ -847,8 +629,6 @@ parziale
 
 Insegnanti supplenti /
 relatori esterni
-
-430.300 professionale
 
 Funzione / formazione
 insegnanti con una qualifica
@@ -861,20 +641,12 @@ scuola oppure che impartiscono ore singole in corsi
 serali, in materie d'insegnamento relative a un settore o
 quali supplenti
 
-Indennizzo
-classe di stipendio conformemente all'articolo 6
-lettera a, proporzionalmente
-
 insegnanti che impartiscono
 lezioni in qualità di supplenti per un breve periodo
 
-classe di stipendio
-min. conformemente
-all'articolo 3 o 6 lettera a, divisa per le
-settimane di scuola e il
-numero di lezioni
-obbligatorie (lezioni
-obbligatorie per insegnanti a tempo pieno).
+Indennizzo
+classe di stipendio conformemente all'articolo 6
+lettera a, proporzionalmente
 
 classe di stipendio conformemente all'articolo 6
 lettera a, divisa per le settimane di scuola e il
@@ -884,20 +656,24 @@ Vengono retribuite solo
 le lezioni effettivamente
 impartite. In questa aliquota è inclusa l'indennità per i giorni festivi e
 le vacanze.
+classe di stipendio min.
+conformemente all'articolo 3 o 6 lettera a, divisa
+per le settimane di scuola
+e il numero di lezioni obbligatorie (lezioni obbligatorie per insegnanti a
+tempo pieno). In questa
+aliquota è inclusa l'indennità per i giorni festivi e
+le vacanze.
 
-In questa aliquota è
-inclusa l'indennità per i
-giorni festivi e le
-vacanze.
-
-Per docenti a tempo pieno di scuole universitarie che insegnano fino a un
-massimo del 30 percento presso una scuola specializzata superiore, sono
-computabili le aliquote per docenti SU (scuola universitaria).
+2 1)
+Per docenti a tempo pieno di scuole universitarie che insegnano fino a
+un massimo del 30 per cento presso una scuola specializzata superiore,
+sono computabili le aliquote per docenti di scuole universitarie.
 3
 Lo scambio di docenti con altre scuole universitarie è disciplinato dal
 Dipartimento, su richiesta.
-2
 
-1.12.2012
+1) Testo giusta DG del 18 dicembre 2012; entrato in vigore il 1° agosto 2013
 
-13
+12
+
+1.8.2013
