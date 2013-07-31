@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "933.200"
 title: "Einführungsgesetz zum Bundesgesetz über die Jagd und den Schutz wildlebender Säugetiere und Vögel"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/5327/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/5328/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1424"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 933.200
 
 Einführungsgesetz zum Bundesgesetz über die Jagd und
-den Schutz wildlebender Säugetiere und Vögel
-(Jagdgesetz des Kantons Aargau, AJSG)
-Vom 24. Februar 2009 (Stand 1. Januar 2013)
+den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz
+des Kantons Aargau, AJSG)
+Vom 24. Februar 2009 (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf Art. 25 des Bundesgesetzes über die Jagd und den Schutz wildlebender
@@ -434,8 +434,8 @@ Regierungsrat
 1
 Der Regierungsrat erlässt nach Anhörung der betroffenen Verbände und Gemeinden Ausführungs- und Vollzugsbestimmungen zu diesem Gesetz und zum eidgenössischen Jagdrecht.
 2
-Er ist im Rahmen der bewilligten Globalkredite und beschlossenen Ziele endgültig
-zuständig für den Abschluss von Programmvereinbarungen gemäss Art. 11 beziehungsweise 13 JSG.
+Er ist im Rahmen der beschlossenen Budgetmittel und Verpflichtungskredite sowie
+der beschlossenen Ziele endgültig zuständig für den Abschluss von Programmvereinbarungen gemäss Art. 11 beziehungsweise 13 JSG. *
 § 29
 Zuständiges Departement
 Das zuständige Departement übt die Aufsicht über das Jagdwesen im Kanton aus
@@ -592,18 +592,23 @@ RRB vom 11. November 2009
 Änderungstabelle - Nach Beschluss
 Beschluss
 06.12.2011
+05.06.2012
 
 Inkrafttreten
 01.01.2013
+01.08.2013
 
 Element
 § 8 Abs. 2, lit. a)
+§ 28 Abs. 2
 
 Änderung
+geändert
 geändert
 
 AGS Fundstelle
 AGS 2012/6-3
+AGS 2013/1-9
 
 13
 
@@ -612,17 +617,22 @@ AGS 2012/6-3
 Änderungstabelle - Nach Paragraph
 Element
 § 8 Abs. 2, lit. a)
+§ 28 Abs. 2
 
 14
 
 Beschluss
 06.12.2011
+05.06.2012
 
 Inkrafttreten
 01.01.2013
+01.08.2013
 
 Änderung
+geändert
 geändert
 
 AGS Fundstelle
 AGS 2012/6-3
+AGS 2013/1-9
