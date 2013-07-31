@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "351.1"
 title: "Arrêté concernant l'exécution facilitée des peines privatives de liberté de courte et de moyenne durée"
 lang: "fr"
-version: "2011-03-01"
-source: "https://www.lexfind.ch/tolv/62235/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62237/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11759"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ de liberté de courte et de moyenne durée
 
 Etat au
 er
-1 mars 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le code pénal suisse (CP), du 21 décembre 19451);
@@ -450,7 +450,7 @@ administratives (LPJA), du 27 juin 197915).
 2
 
 Elle peut faire l'objet d'un recours au Département de la justice, de la sécurité
-et des finances.
+et de la culture.
 Abrogation
 
 Art. 32 Le présent arrêté abroge l'arrêté concernant l'exécution facilitée des
@@ -477,7 +477,11 @@ neuchâteloise.
 er
 
 Teneur selon A du 9 mars 2011 (FO 2011 N° 10) avec effet rétroactif au 1 mars 2011
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 15)
 RSN 152.130
 16)
