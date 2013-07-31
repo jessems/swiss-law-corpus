@@ -1,10 +1,10 @@
 ---
 jurisdiction: "TG"
 number: "814.20"
-title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer vom 24. Januar 1991"
+title: "Einführungsgesetz zum Bundesgesetz über den Schutz der Gewässer"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/90932/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/237365/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18322"
 format: "pdf"
 ---
@@ -12,8 +12,8 @@ format: "pdf"
 814.20
 
 Einführungsgesetz zum Bundesgesetz über den Schutz der
-Gewässer vom 24. Januar 1991
-vom 5. März 1997 (Stand 1. Januar 2013)
+Gewässer (EG GSchG)
+vom 5. März 1997 (Stand 1. August 2013)
 
 1. Allgemeines
 § 1
@@ -24,8 +24,7 @@ nicht der Bund oder die Gemeinden zuständig sind.
 Grundwasserschutzzonen und -areale aus.
 § 2
 Zusammenarbeit, Koordination
-1 Kanton und Gemeinden arbeiten beim Vollzug der Gewässerschutzaufgaben
-zusammen.
+1 Kanton und Gemeinden arbeiten beim Vollzug der Gewässerschutzaufgaben zusammen.
 2 Der Kanton sorgt für die Koordination insbesondere mit den Nachbarkantonen und
 den angrenzenden Ländern. Der Regierungsrat kann Vereinbarungen über gemeinsame Gewässerschutzmassnahmen abschliessen.
 § 3
@@ -33,10 +32,10 @@ Aufsicht
 1 Der Kanton führt die Oberaufsicht über den Gewässerschutz.
 2 Die Gemeinden führen die unmittelbare Aufsicht über den Gewässerschutz, soweit
 das kantonale Recht bestimmte Aufgaben nicht anderen Stellen überträgt.
-§ 4
+§ 4*
 Zutrittsrecht
 1 Die Organe des Kantons und der Gemeinden sowie von ihnen beauftragte Dritte
-haben für die Durchführung von Kontrollen das Zutrittsrecht zu den Abwasserreinigungsanlagen.
+haben für die Durchführung von Kontrollen das Zutrittsrecht zu den gewässerschutztechnischen Anlagen.
 
 1)
 
@@ -48,7 +47,7 @@ SR 814.20
 
 814.20
 
-EG zum BG Schutz der Gewässer (EG GSchG)
+EG GSchG
 
 2. Aufgaben der Gemeinden
 § 5
@@ -56,9 +55,9 @@ Genereller Entwässerungsplan
 1 Die Gemeinden erstellen den Generellen Entwässerungsplan. Dieser bedarf der Genehmigung durch das zuständige Departement des Regierungsrates.
 2 Der Kanton kann Richtlinien erlassen oder Richtlinien von Fachverbänden verbindlich erklären.
 § 6
-Öffentliche Kanalisationen und Abwasserreinigungsanlagen
-1 Bau und Betrieb von öffentlichen Kanalisationen und Abwasserreinigungsanlagen
-sind Sache der Gemeinden. Diese können sich zu Zweckverbänden zusammenschliessen oder die Aufgaben an Dritte übertragen. Die Übertragung bedarf der Zustimmung des Departementes.
+Öffentliche Kanalisationen und zentrale Abwasserreinigungsanlagen *
+1 Bau und Betrieb von öffentlichen Kanalisationen und zentralen Abwasserreinigungsanlagen sind Sache der Gemeinden. Diese können sich zu Zweckverbänden
+zusammenschliessen oder die Aufgaben an Dritte übertragen. Die Übertragung bedarf der Zustimmung des Departements. *
 2 Die Reinigung in gemeinsamen Anlagen ist anzustreben, soweit dies ökologisch
 und wirtschaftlich sinnvoll ist.
 § 7*
@@ -66,46 +65,89 @@ Abwasserreglement
 1 Die Gemeinden regeln die Abwasserbeseitigung in einem Reglement. Dieses bedarf der Genehmigung durch das Departement.
 
 3. Verfahren
-§ 8
+§ 8*
 Bewilligungen
 1 Einer Bewilligung des Kantons bedürfen:
 1.
-Die Errichtung, Änderung oder Erweiterung der öffentlichen sowie der vom
+die Erstellung, Änderung oder Erweiterung der öffentlichen sowie der vom
 Regierungsrat bezeichneten privaten Anlagen zur Behandlung von Abwasser;
 2.
-die Errichtung, Änderung oder Erweiterung von Anlagen mit wassergefährdenden Flüssigkeiten;
+die Erstellung und die Änderung von Lageranlagen für wassergefährdende
+Flüssigkeiten in Grundwasserschutzzonen und -arealen mit einem Nutzvolumen von mehr als 450 Litern;
 3.
-die Errichtung, Änderung oder Erweiterung von Lagereinrichtungen für Hofdünger;
+die Erstellung und die Änderung von Lageranlagen für wassergefährdende
+Flüssigkeiten, die in kleinen Mengen Wasser verunreinigen können, mit einem Nutzvolumen von mehr als 2'000 Litern je Lagerbehälter in besonders
+gefährdeten Bereichen;
 4.
-Bohrungen oder Grabungen zur Erkundung des Untergrundes oder zur Nutzung der Erdwärme;
+die Erstellung und die Änderung von Lageranlagen für wassergefährdende
+Flüssigkeiten, die in kleinen Mengen Wasser verunreinigen können, mit einem Nutzvolumen von mehr als 5'000 Litern je Lagerbehälter ausserhalb besonders gefährdeter Bereiche;
 5.
-der Abbau von Bodenschätzen;
-6.
-das Einleiten von Abwasser in ein Gewässer;
-7.
-das Einleiten von Abwasser aus Gewerbe- oder Industriebetrieben in
-Schmutzwasserkanalisationen.
-2 Der Kanton kann Anordnungen betreffend die Versickerung von Abwasser erlassen.
+die Erstellung und die Änderung von Umschlagplätzen für wassergefährdende
+Flüssigkeiten in besonders gefährdeten Bereichen;
 
 2
 
-EG zum BG Schutz der Gewässer (EG GSchG)
+EG GSchG
 
 814.20
 
-Bewilligungen können mit Auflagen oder Bedingungen verknüpft werden. Verlangt werden kann insbesondere der Nachweis genügender Deckung für die Kosten
-von Gewässerverunreinigungen, die von der Anlage oder deren Betrieb ausgehen
-können.
-3
+6.
 
+die Erstellung und die Änderung von Lageranlagen und Transportleitungen
+für Hof- und Recyclingdünger;
+7.
+Bohrungen oder Grabungen zur Erkundung des Untergrundes oder zur Nutzung der Erdwärme;
+8.
+der Abbau von Bodenschätzen;
+9.
+das Einleiten von verschmutztem Abwasser in ein Gewässer;
+10. das Einleiten von nicht verschmutztem Abwasser in ein Gewässer, soweit es
+nicht in einer vom Kanton genehmigten kommunalen Entwässerungsplanung
+ausgewiesen ist;
+11. das Einleiten von Abwasser aus Gewerbe- oder Industriebetrieben in
+Schmutzwasserkanalisationen;
+12. Düngerabnahmeverträge;
+13. das Versickernlassen von behandeltem verschmutztem Abwasser;
+14. der Untertagebau in besonders gefährdeten Bereichen;
+15. Anlagen in besonders gefährdeten Bereichen, die Deckschichten oder
+Grundwasserstauer verletzen;
+16. Grundwassernutzungen (einschliesslich Nutzungen zu Heiz- und Kühlzwecken) in besonders gefährdeten Bereichen;
+17. dauernde Entwässerungen und Bewässerungen in besonders gefährdeten Bereichen;
+18. Freilegungen des Grundwasserspiegels in besonders gefährdeten Bereichen;
+19. Mietverträge für Hofdüngerlager.
+2 Eine Bewilligung nach § 8 Abs. 1 Ziff. 19 wird erteilt, wenn die Lagereinrichtung
+für Hofdünger die Vorgaben des Bundes hinsichtlich der Dichtigkeit, der Funktionstüchtigkeit sowie des ordnungsgemässen Betriebs erfüllt.
+3 Der Kanton kann Betriebe von der Bewilligungspflicht gemäss § 8 Abs. 1 Ziff. 12
+befreien, wenn die Hofdüngerflüsse mit dem Internetprogramm HODUFLU des
+Bundesamtes für Landwirtschaft lückenlos erfasst werden.
 § 9
 Öffentliche Auflage, Einsprache
-1 Pläne
-für Grundwasserschutzzonen oder -areale sowie Generelle Entwässerungspläne sind mit den zugehörigen Vorschriften während 20 Tagen öffentlich aufzulegen. *
+1 Pläne für Grundwasserschutzzonen oder -areale sowie Generelle Entwässerungspläne sind mit den zugehörigen Vorschriften während 20 Tagen öffentlich aufzulegen. *
 2 Vor der Planauflage sind bei Grundwasserschutzzonen oder -arealen die betroffenen Grundeigentümer anzuhören.
 3 Wer ein schutzwürdiges Interesse hat, kann während der Auflagefrist Einsprache
-erheben. Einsprachen gegen Pläne des Kantons sind an die zuständige kantonale Behörde zu richten. Das Verfahren richtet sich im Übrigen nach den §§ 29 bis 31 des
-Planungs- und Baugesetzes1). *
+erheben. Einsprachen gegen Pläne des Kantons sind an die zuständige kantonale Behörde zu richten. Das Verfahren richtet sich im Übrigen nach § 29 bis § 31 des Planungs- und Baugesetzes (PBG)1). *
+1)
+
+RB 700
+
+3
+
+814.20
+
+EG GSchG
+
+§ 9a *
+Inkraftsetzung
+1 Die für den Erlass zuständige Behörde beschliesst den Zeitpunkt des Inkrafttretens
+der Pläne und Vorschriften nach diesem Gesetz.
+§ 9b *
+Meldepflicht
+1 Anlagen mit wassergefährdenden Flüssigkeiten, die nach § 8 Abs. 1 nicht bewilligungspflichtig sind, müssen dem Kanton von den Inhabern gemeldet werden.
+2 Die Ausserbetriebsetzung von bewilligungs- und meldepflichtigen Anlagen mit
+wassergefährdenden Flüssigkeiten muss dem Kanton von den Inhabern gemeldet
+werden.
+3 Nicht meldepflichtig sind Anlagen ausserhalb von Grundwasserschutzzonen und arealen mit einem Fassungsvolumen von weniger als 450 Litern.
+4 Wer eine Gewässerverunreinigung verursacht, muss der Kantonspolizei unverzüglich Meldung erstatten.
 
 4. Finanzierung
 § 10
@@ -122,22 +164,20 @@ Betrieb, Unterhalt, Erneuerung und Kontrolle von Kanalisationen und zentralen Ab
 delegiert werden. *
 2 Die Finanzierung des Baus von Abwasseranlagen durch wiederkehrende Gebühren
 ist anzustreben, soweit keine Erschliessungsbeiträge nach dem Planungs- und Baugesetz erhoben werden.
-
-1)
-
-700
-
-3
-
-814.20
-
-EG zum BG Schutz der Gewässer (EG GSchG)
-
 § 12
 Grundgebühr, Verbrauchsgebühr
 1 Die wiederkehrenden Gebühren setzen sich aus einer Grundgebühr und einer Verbrauchsgebühr zusammen.
-2 Die Verbrauchsgebühr wird aufgrund der Abwassermenge und bei Gewerbe- oder
-Industriebetrieben, die das Abwasser stark belasten, zudem aufgrund der Schmutz stofffracht erhoben. Saisonale Schwankungen sind angemessen zu berücksichtigen.
+
+4
+
+EG GSchG
+
+814.20
+
+Die Verbrauchsgebühr wird aufgrund der Abwassermenge und bei Gewerbe- oder
+Industriebetrieben, die das Abwasser stark belasten, zudem aufgrund der Schmutzstofffracht erhoben. Saisonale Schwankungen sind angemessen zu berücksichtigen.
+2
+
 § 13 *
 Genehmigungspflicht
 1 Die Gebührenregelungen der Gemeinden bedürfen der Genehmigung durch das
@@ -160,17 +200,17 @@ entstehen könnten.
 5. Straf-, Übergangs- und Schlussbestimmungen
 § 16
 Strafbestimmung
-1 Wer vorsätzlich gegen die Bewilligungspflicht nach § 8 Absatz 1 oder die Meldepflicht nach § 17 verstösst, wird mit Haft oder Busse bis Fr. 20 000.– bestraft.
-2 Handelt die Täterschaft fahrlässig, ist die Strafe Busse bis zu Fr. 10 000.–.
+1 Wer vorsätzlich gegen die Bewilligungspflicht nach § 8 Abs. 1 oder die Meldepflicht nach § 9b Abs. 4 verstösst, wird mit Busse bis Fr. 20'000 bestraft. *
+2 Handelt die Täterschaft fahrlässig, ist die Strafe Busse bis zu Fr. 10'000.
 § 17
-Meldepflicht
-1 Wer eine Gewässerverunreinigung verursacht, muss der Kantonspolizei unverzüglich Meldung erstatten.
+Strafverfolgung *
+1 Das Departement und die Gemeinden können im Strafverfahren Parteirechte ausüben. *
 
-4
-
-EG zum BG Schutz der Gewässer (EG GSchG)
+5
 
 814.20
+
+EG GSchG
 
 § 18
 Fristen
@@ -183,8 +223,12 @@ den Generellen Entwässerungsplan.
 2 Der Kanton kann diese Fristen auf begründetes Gesuch hin erstrecken.
 § 19
 Beiträge des Kantons
-1 An die Kosten der Gemeinden für die Erstellung des Generellen Entwässerungsplans bezahlt der Kanton Beiträge von 25 %, sofern der Plan innert fünf
-Jahren seit Inkraftsetzung dieses Gesetzes zur Genehmigung eingereicht wird.
+1 An die Kosten der Gemeinden für die Erstellung des Generellen Entwässerungsplans bezahlt der Kanton Beiträge von 25 %, sofern der Plan innert fünf Jahren seit
+Inkraftsetzung dieses Gesetzes zur Genehmigung eingereicht wird.
+§ 19a
+
+…
+
 § 20
 Aufhebung bisherigen Rechtes
 1 Das Einführungsgesetz zum Bundesgesetz vom 16. März 1955 über den Schutz der
@@ -196,53 +240,103 @@ in Kraft1).
 
 1)
 
-In Kraft gesetzt auf den 1. Oktober 1997.
+6
 
-5
+In Kraft gesetzt auf den 1. Oktober 1997.
 
 814.20
 
-EG zum BG Schutz der Gewässer (EG GSchG)
+EG GSchG
 
 Änderungstabelle - Nach Paragraph
 Element
+Erlass
+§4
+§6
+§ 6 Abs. 1
 §7
+§8
 § 9 Abs. 1
 § 9 Abs. 3
+§ 9a
+§ 9b
 § 11
 § 11 Abs. 1
 § 13
-
-6
+§ 16 Abs. 1
+§ 17
+§ 17 Abs. 1
 
 Beschluss
+05.03.1997
+27.03.2013
+27.03.2013
+27.03.2013
 16.08.2006
+27.03.2013
 21.11.2001
 21.12.2011
+27.03.2013
+27.03.2013
 21.11.2001
 16.08.2006
 21.11.2001
+27.03.2013
+27.03.2013
+27.03.2013
 
 Inkrafttreten
+01.10.1997
+01.08.2013
+01.08.2013
+01.08.2013
 01.01.2007
+01.08.2013
 01.04.2002
 01.01.2013
+01.08.2013
+01.08.2013
 01.04.2002
 01.01.2007
 01.04.2002
+01.08.2013
+01.08.2013
+01.08.2013
 
 Änderung
+Erstfassung
+geändert
+Titel geändert
 geändert
 geändert
 geändert
 geändert
 geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
 geändert
 
 Amtsblatt
+ABl. 51/2007
+14/2013
+14/2013
+14/2013
 34/2006
+14/2013
 48/2001
 1/2012
+14/2013
+14/2013
 48/2001
 34/2006
 48/2001
+14/2013
+14/2013
+14/2013
+
+7
