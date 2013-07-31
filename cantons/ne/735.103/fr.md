@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "735.103"
 title: "Arrêté déterminant les critères de subventionnement par le fonds des routes communales"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/60344/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/226172/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11418"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ déterminant les critères de subventionnement
 par le fonds des routes communales
 
 Etat au
-24 mai 2006
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi portant révision de la loi sur les routes et voies publiques, du 5 octobre
@@ -37,8 +37,8 @@ sur les routes et voies publiques, du 5 octobre 1988, pourront bénéficier de
 subventions à un taux révisé chaque année pour tenir compte des plus
 récentes données statistiques.
 Art. 22) Les bases de calcul sont établies par le service des ponts et
-chaussées et approuvées par le chef du Département de la gestion du
-territoire.
+chaussées et approuvées par le chef du Département du développement
+territorial et de l'environnement.
 Art. 3 Les subventions sont accordées par le Conseil d'Etat qui se réserve
 d'attribuer des taux plus élevés pour tenir compte de cas spécifiques ou de
 circonstances particulières.
@@ -46,9 +46,9 @@ Art. 4 Le présent arrêté entre immédiatement en vigueur et sera publié dans
 la Feuille officielle.
 
 RLN XIV 64
-1)
-RSN 735.10
-2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+1) RSN 735.10
+2) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
 
 1
