@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "418.11"
 title: "Décret sur le fonds pour l'encouragement des études et de la formation professionnelle"
 lang: "fr"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/61611/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61613/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11643"
 format: "pdf"
 ---
@@ -15,11 +15,12 @@ février
 1993
 
 Décret
-sur le fonds pour l'encouragement des études
-et de la formation professionnelle
+sur le fonds pour l'encouragement des études et de la
+formation professionnelle
 
 Etat au
-1er juillet 2013
+er
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 23 décembre 1992,
@@ -34,22 +35,21 @@ professionnelle.
 
 Ce fonds sert à l'octroi des prestations financières prévues à l'article 2 du
 présent décret.
-Prestations
+Prestations du
 fonds
 
-du Art. 21)
-
-Sont pris en charge par le fonds pour l'encouragement des études et
+Art. 21) Sont pris en charge par le fonds pour l'encouragement des études et
 de la formation professionnelle:
 a) les subsides et les prêts destinés à favoriser la recherche scientifique,
 littéraire ou artistique;
 b) les prêts d'études, d'apprentissage, de perfectionnement et de reconversion
 professionnels, accordés en vertu de la loi sur les aides à la formation.
 
-Subsides et prêts Art. 3 1Les subsides et les prêts de recherche visent notamment à
+Subsides et prêts
 de recherche
-encourager la préparation et la publication de thèses de doctorat et d'ouvrages
 
+Art. 3 1Les subsides et les prêts de recherche visent notamment à
+encourager la préparation et la publication de thèses de doctorat et d'ouvrages
 scientifiques, littéraires ou artistiques, ainsi que les séjours à l'étranger en
 rapport avec une activité de chercheur.
 2
@@ -94,8 +94,8 @@ privés, ou dont les subsides obtenus de tiers se révèlent insuffisants.
 Requêtes
 
 Art. 63) Chaque demande de subside ou de prêt doit être adressée, par écrit,
-au Département de l'éducation, de la culture et des sports qui décide de l'octroi
-des subsides ou des prêts et règle leurs modalités.
+au Département de l'éducation et de la famille qui décide de l'octroi des
+subsides ou des prêts et règle leurs modalités.
 
 Prêts
 
@@ -117,16 +117,16 @@ d) par tous les autres versements, dons ou legs affectés au fonds.
 
 Gestion
 
-Art. 95) La fortune du fonds est gérée par le Département de la justice, de la
-sécurité et des finances. Le résumé des comptes du fonds est publié, chaque
-année, en annexe au compte général de l'Etat.
+Art. 95) La fortune du fonds est gérée par le Département des finances et de
+la santé. Le résumé des comptes du fonds est publié, chaque année, en
+annexe au compte général de l'Etat.
 
 Abrogations
 
 Art. 10 Sont abrogés à partir de l'entrée en vigueur du présent décret:
 a) le décret sur le fonds pour l'encouragement des études, du 24 février
 19696);
-b) le décret sur le fonds cantonal des apprentissages, du 29 juillet 1896 7), dont
+b) le décret sur le fonds cantonal des apprentissages, du 29 juillet 18967), dont
 l'appellation a été modifiée par décision du 24 février 1969 en "fonds pour
 l'encouragement du perfectionnement professionnel".
 
@@ -143,19 +143,32 @@ Le présent décret est soumis au référendum facultatif.
 Le Conseil d'Etat pourvoit, s'il y a lieu, à sa promulgation et à son exécution. Il
 fixe la date de son entrée en vigueur.
 
-Décret promulgué par le Conseil d'Etat le 31 mars 1993.
-L'entrée en vigueur est fixée avec effet au 1 er août 1993.
-
 3)
+
 4)
 5)
+
 6)
 7)
 
 2
 
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. La
+désignation du département a été adaptée en application de l'article 2 de la L portant
+modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
+er
+25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
 Teneur selon L du 19 février 2013 (RSN 418.10; FO 2013 N° 10) avec effet au 15 avril 2013
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. La
+désignation du département a été adaptée en application de l'article 2 de la L portant
+modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
+er
+25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
 RLN IV 219
 Non publié
+
+418.11
+Décret promulgué par le Conseil d'Etat le 31 mars 1993.
+L'entrée en vigueur est fixée avec effet au 1er août 1993.
+
+3
