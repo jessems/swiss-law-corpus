@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "415.516"
 title: "Arrêté concernant les formatrices et formateurs d'adultes des établissements scolaires et institutions formatrices actifs dans la formation professionnelle"
 lang: "fr"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/58052/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58055/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10985"
 format: "pdf"
 ---
@@ -15,9 +15,13 @@ novembre
 2007
 
 Arrêté
-concernant les formatrices et formateurs d'adultes
-des établissements scolaires et institutions formatrices
-actifs dans la formation professionnelle
+concernant les formatrices et formateurs d'adultes des
+établissements scolaires et institutions formatrices actifs
+dans la formation professionnelle
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la formation professionnelle (LFP), du 22 février 20051);
@@ -65,7 +69,9 @@ Nature du contrat
 Art. 3 Les procédures d'engagement sont réglées par application de la
 législation sur le statut de la fonction publique.
 
-FO 2007 No 84
+o
+
+FO 2007 N 84
 1)
 RSN 414.10
 2)
@@ -193,15 +199,20 @@ Exécution, entrée
 en vigueur et
 publication
 
-Art. 15 1Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté qui entre en vigueur le 1er janvier 2008.
+Art. 157) 1Le Département de l'éducation et de la famille est chargé de
+l'application du présent arrêté qui entre en vigueur le 1er janvier 2008.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
 6)
+7)
 
 FO 1999 N° 95
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 3
