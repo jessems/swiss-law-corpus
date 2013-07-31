@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "832.104"
 title: "Arrêté concernant la reconnaissance des institutions pour enfants atteints de déficience physique ou mentale ou de troubles du comportement"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/58261/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58264/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11019"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ atteints de déficience physique ou mentale
 ou de troubles du comportement
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'enseignement primaire, du 18 novembre 19081), révisée
@@ -67,9 +68,10 @@ RSN 820.221; actuellement R du 29 mars 1989 (RLN XIV 148)
 1
 
 832.104
-Art. 36) 1Le Département de l'éducation, de la culture et des sports détermine,
-en vue de chaque année scolaire, le nombre de classes desdites institutions et
-l'état nominatif des titulaires de ces classes qu'il prend en considération.
+Art. 36) 1Le Département de l'éducation et de la famille (ci-après: le
+département) détermine, en vue de chaque année scolaire, le nombre de
+classes desdites institutions et l'état nominatif des titulaires de ces classes qu'il
+prend en considération.
 2
 
 Il fixe les exigences relatives aux titres légaux requis pour l'enseignement
@@ -88,9 +90,9 @@ sont applicables au personnel enseignant des institutions citées à l'article 2
 présent arrêté.
 Art. 6 Ces institutions sont également mises au bénéfice des dispositions de
 la loi sur l'enseignement primaire concernant le matériel d'enseignement.
-Art. 78) Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté qui entre immédiatement en vigueur et
-abroge toutes dispositions contraires, notamment:
+Art. 7 Le département est chargé de l'application du présent arrêté qui entre
+immédiatement en vigueur et abroge toutes dispositions contraires,
+notamment:
 – l'arrêté du Conseil d'Etat relatif à la reconnaissance des classes du Centre
 pédagogique du Malvilliers, du 16 juillet 1968;
 – l'arrêté du Conseil d'Etat relatif à la reconnaissance des classes du Centre
@@ -107,11 +109,13 @@ Le présent arrêté est publié dans la Feuille officielle et inséré au Recue
 législation neuchâteloise.
 
 6)
+
 7)
-8)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 RSN 410.423.1
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
