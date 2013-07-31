@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "930.1"
 title: "Loi sur les activités économiques"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/48310/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/48312/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9103"
 format: "pdf"
 ---
@@ -250,7 +250,7 @@ magasins
 
 Art. 15 1 Les jours et les heures d’ouverture admis des magasins du
 commerce de détail, des kiosques, des dépôts de marchandises et des
-stations-service sont les suivants sur le territoire du Canton :
+stations-service sont les suivants sur le territoire du canton :
 a) pour les magasins et les dépôts de marchandises :
 de 06h00 à 18h30 du lundi au vendredi;
 de 06h00 à 17h00 le samedi;
@@ -273,19 +273,29 @@ b) pour les stations-service répondant aux critères mentionnés à l’article
 le travail (OLT 2)11) et dont la surface de vente n’excède pas 120 m2,
 ainsi que pour les kiosques :
 de 06h00 à 22h00 tous les jours.
+c)19) pour les laiteries qui réceptionnent le lait du producteur et le vendent frais
+et non conditionné, et uniquement pour la vente de celui-ci :
+– tous les jours de la semaine, durant les heures de réception du lait.
 2
 
 Les 24 et 31 décembre sont assimilés à des samedis.
-
-3
-
-Les prescriptions fédérales régissant notamment la durée du travail et du
-repos demeurent réservées.
 
 5
 
 930.1
 
+2bis
+
+Sur demande d'un commerce, le Département de l'Economie peut
+autoriser une vente en soirée jusqu'à 22 heures au plus en cas d'événement
+extraordinaire et unique tel qu'anniversaire important du commerce
+concerné. La vente en soirée ne peut avoir lieu qu'en semaine (lundi à
+vendredi). La demande doit parvenir au plus tard 30 jours avant la date de
+l'événement.19)
+3
+
+Les prescriptions fédérales régissant notamment la durée du travail et du
+repos demeurent réservées.
 TITRE QUATRIEME : Expositions
 Principes
 
@@ -300,9 +310,8 @@ délivrée par l'autorité communale compétente du lieu de la manifestation.
 
 3
 
-A des fins d'exposition, tout commerce peut ouvrir ses portes un week-end
-par année sur la base d'une décision rendue par l'autorité communale
-compétente. Celle-ci fixe l'horaire de l'exposition.
+A des fins d'exposition, tout commerce peut ouvrir ses portes trois weekends par année sur la base d'une décision rendue par l'autorité communale
+compétente. Celle-ci fixe l'horaire de l'exposition.20)
 Demande
 
 Art. 17 1 La demande d'autorisation est présentée à l'autorité communale
@@ -326,6 +335,10 @@ Art. 19 L'annonce publique des manifestations doit mentionner le nom de
 l'organisateur, ainsi que les marchandises exposées ou les prestations de
 services offertes.
 
+6
+
+930.1
+
 Heures
 d'ouverture
 
@@ -342,10 +355,6 @@ autorisées
 Art. 22 Seules les marchandises autorisées au sens de la loi fédérale sur le
 commerce itinérant3) peuvent faire l’objet de prise de commandes ou de
 vente.
-
-6
-
-930.1
 
 Réserve
 
@@ -387,6 +396,10 @@ réservées
 
 Art. 26 Les articles 17, 18, 19, 23 et 24 sont applicables par analogie.
 
+7
+
+930.1
+
 Règlement
 
 Art. 27 1 Si elle autorise l'organisation de foires, brocantes ou marchés, la
@@ -397,15 +410,12 @@ de la police des marchés et les organes qui en sont chargés.
 Il n'est perçu d'autres émoluments que ceux prélevés pour l'usage du
 domaine public, sous réserve d'intervention de la police sanitaire, de la
 police routière ou de celle du feu.
+
 3
 
 La vente de marchandises sur un fonds privé ne peut être limitée que pour
 des raisons de police sanitaire, de police du feu, de circulation et de
 voisinage; elle n'est pas soumise à émoluments.
-
-7
-
-930.1
 
 Marchandises
 restreintes ou
@@ -445,6 +455,11 @@ pour l'obtention de l'autorisation.
 Le montant de l'émolument dû pour une autorisation est fixé dans un
 décret du Parlement12) et revient par moitié à l'Etat et par moitié à la
 commune sur le territoire de laquelle se déroule la manifestation.
+
+8
+
+930.1
+
 4
 
 L'exploitation d'entreprises de jeux de hasard est interdite. Les
@@ -457,10 +472,6 @@ surveillance
 Art. 31 Le Service des arts et métiers et du travail surveille l'application de
 la présente loi et de ses dispositions d'exécution, pour autant que la
 surveillance ne soit pas exercée par une autre autorité.
-
-8
-
-930.1
 
 Surveillance
 
@@ -503,6 +514,10 @@ l'exercice de leur activité officielle, sur la situation des affaires de divers
 exploitants, y compris après la fin de leurs fonctions ou de leurs rapports de
 service.
 
+9
+
+930.1
+
 Emoluments
 
 Art. 34 1 Le Parlement fixe, par voie de décret, un tarif-cadre concernant les
@@ -512,11 +527,6 @@ contrôle des activités soumises à la présente loi.
 
 L'autorité chargée de l'octroi des autorisations fixe le montant de
 l'émolument dû dans chaque cas individuel.
-
-9
-
-930.1
-
 Paiement
 
 Art. 35 L'activité soumise à autorisation ne peut être exercée avant le
@@ -553,16 +563,20 @@ Exercice illicite
 d'une activité
 économique
 
-Art. 40 Celui qui exerce une activité économique soumise à autorisation
+Art. 4020) Celui qui exerce une activité économique soumise à autorisation
 sans celle-ci ou en vertu d'une autorisation obtenue au moyen de fausses
-indications sera puni d'une peine pécuniaire jusqu'à 50 000 francs.
+indications sera puni d'une amende jusqu'à 50 000 francs.
 
 Disposition
 pénale
 subsidiaire
 
-Art. 41 Sous réserve du droit fédéral, celui qui enfreint les dispositions de la
-présente loi sera puni d'une peine pécuniaire.
+Art. 4120) Sous réserve du droit fédéral, celui qui enfreint les dispositions de
+la présente loi sera puni d'une amende.
+
+10
+
+930.1
 
 Soustraction
 
@@ -573,12 +587,8 @@ la peine, condamné par le juge à payer les montants éludés.
 Droit fédéral
 
 Art. 43 Le droit fédéral est réservé.
-
-10
-
-930.1
-
 TITRE NEUVIEME : Dispositions transitoires et finales
+
 Droit transitoire
 
 Art. 44 1 Les autorisations délivrées en vertu d'actes législatifs abrogés par
@@ -659,6 +669,11 @@ Introduite par le ch. XVI de la loi du 29 février 2012 portant adaptation du dr
 2012
 18)
 RS 210
+19)
+Introduit(e) par le ch. I de la loi du 22 mai 2013, en vigueur depuis le 1er août 2013
+20)
+Nouvelle teneur selon le ch. I de la loi du 22 mai 2013, en vigueur depuis le 1er août
+2013
 2)
 
 12
