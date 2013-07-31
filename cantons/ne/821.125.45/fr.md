@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.125.45"
 title: "Arrêté approuvant l'avenant N° 5 à la convention des laboratoires d'analyses"
 lang: "fr"
-version: "1988-03-01"
-source: "https://www.lexfind.ch/tolv/54566/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54568/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10256"
 format: "pdf"
 ---
@@ -17,6 +17,10 @@ octobre
 Arrêté
 approuvant l'avenant N° 5 à la convention
 des laboratoires d'analyses
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la lettre de la Fédération cantonale neuchâteloise des sociétés de secours
@@ -43,12 +47,17 @@ Article premier L'avenant No 5, du 8 juillet 1988, conclu entre le Laboratoire
 d'analyses médicales ANALYSA S.A., à Neuchâtel, et la Fédération cantonale
 neuchâteloise des sociétés de secours mutuels, à Neuchâtel, est approuvé.
 Art. 2 Ledit avenant entre en vigueur avec effet rétroactif au 1er mars 1988.
-Art. 3 Le département de l'Intérieur est chargé de l'application du présent
-arrêté qui sera publié dans la Feuille officielle et inséré au Recueil de la
-législation neuchâteloise.
+Art. 32) Le Département des finances et de la santé est chargé de
+l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
+au Recueil de la législation neuchâteloise.
 
 RLN XIII 471
 1)
 RS 832.10
+2)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
