@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.8"
 title: "Arrêté concernant la publication des acquisitions immobilières"
 lang: "fr"
-version: "2008-03-05"
-source: "https://www.lexfind.ch/tolv/58940/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58941/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11156"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant la publication
 des acquisitions immobilières
 
 Etat au
-5 mars 2008
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 970a du code civil suisse1);
@@ -50,22 +51,25 @@ notamment lorsque ces parts ne confèrent à leur titulaire que l'utilisation
 d'une place de stationnement, d'un garage, d'une cave ou d'un local
 analogue.
 
-FO 1993 No 96
+o
+
+FO 1993 N 96
 1)
 RS 210
 2)
 RSN 211.1
 3)
 Teneur selon A du 11 novembre 1998 (FO 1998 N° 88) et A du 16 février 2005 avec effet
-rétroactif au 1er février 2005 (FO 2005 N° 15)
+er
+rétroactif au 1 février 2005 (FO 2005 N° 15)
 
 1
 
 215.411.8
 Art. 54) Le service de la géomatique et du registre foncier est compétent pour
 régler la procédure et pour trancher les cas particuliers.
-Art. 65) 1Le Département de la gestion du territoire est chargé de veiller à
-l'application du présent arrêté.
+Art. 65) 1Le Département du développement territorial et de l'environnement
+est chargé de veiller à l'application du présent arrêté.
 2
 
 Le présent arrêté sera soumis à la sanction de la Confédération et entrera en
@@ -81,4 +85,7 @@ législation neuchâteloise.
 2
 
 Teneur selon A du 5 mars 2008 (FO 2008 N° 16)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
