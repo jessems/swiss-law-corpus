@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.15"
 title: "Règlement concernant la filière CFC de commerce modèle i (intégré) en école à plein temps"
 lang: "fr"
-version: "2012-02-08"
-source: "https://www.lexfind.ch/tolv/59719/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59721/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11303"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant la filière CFC de commerce modèle i (intégré)
 en école à plein temps
 
 Etat au
-8 février 2012
+er
+1 août 2013
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -169,8 +170,9 @@ formation est possible.
 2
 
 Des passerelles entre les différentes formations sont possibles, pour autant
-qu'elles respectent les directives du département et du service des formations
-postobligatoires et de l'orientation (ci-après: le service).
+qu'elles respectent les directives du Département de l'éducation et de la famille
+(ci-après: le département) et du service des formations postobligatoires et de
+l'orientation (ci-après: le service).
 3
 
 Tout passage doit recevoir l'aval de la direction et du service. La mise à
@@ -234,20 +236,25 @@ et d'examen aux élèves ayant un titre reconnu ou un cursus scolaire attesté.
 
 Les modalités d'obtention d'une dispense sont fixées dans des directives
 arrêtées par la direction de l'école.
+7)
+
+er
+
+Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011.
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+
+3
+
+414.110.15
 Règlements
 d'école
 
 Art. 13 Les élèves sont en outre soumis aux règlements internes de l'école
 fréquentée.
-7)
 
-er
-
-Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
-
-3
-
-414.110.15
 CHAPITRE 3
 Evaluation du travail scolaire
 Evaluations
@@ -390,7 +397,6 @@ Teneur selon A du 8 février 2012 (FO 2012 N° 7) avec effet immédiat
 5
 
 414.110.15
-
 Répétition d'une
 classe
 
@@ -491,13 +497,13 @@ note d'école
 français
 
 examen écrit et oral et
+note d'école
 
 b) partie scolaire:
 
 6
 
 414.110.15
-note d'école
 - branche 6
 
 allemand ou italien
@@ -591,14 +597,14 @@ UF
 moyenne arrondie au dixième de
 l'évaluation de 2e et 3e année de
 formation
-7
 
-414.110.15
 - branche 3
 
 situations et cas pratiques note
-d'examen
+7
 
+414.110.15
+d'examen
 - branche 4
 
 situations professionnelles note
@@ -783,9 +789,8 @@ Dispositions finales
 Recours
 
 Art. 39 Les décisions rendues en application du présent règlement peuvent
-faire l'objet d'un recours auprès du Département de l'éducation de la culture et
-des sports, selon la loi sur la procédure et la juridiction administratives (LPJA),
-du 27 juin 19799).
+faire l'objet d'un recours auprès du département, selon la loi sur la procédure
+et la juridiction administratives (LPJA), du 27 juin 19799).
 
 Abrogation
 
@@ -794,19 +799,20 @@ Art. 40 Le présent règlement abroge:
 de commerce (équivalent CFC) de l'Ecole du secteur tertiaire du Centre
 interrégional de formation des Montagnes neuchâteloises, du 16 janvier
 200610);
-
+– le règlement de la filière du diplôme de commerce, de la maturité
+professionnelle commerciale et de la classe de raccordement de l'Ecole
+supérieure de commerce du Lycée Jean-Piaget, du 2 juillet 201011).
 9)
-10)
 
 RSN 152.130
 FO 2006 N° 6
+11)
+FO 2010 N° 27
+10)
 
 9
 
 414.110.15
-– le règlement de la filière du diplôme de commerce, de la maturité
-professionnelle commerciale et de la classe de raccordement de l'Ecole
-supérieure de commerce du Lycée Jean-Piaget, du 2 juillet 201011).
 Entrée en vigueur
 
 Art. 4112) 1Le présent règlement entre en vigueur dès l'année scolaire 20112012. Il s'applique aux élèves qui entrent en 1ère année à ce moment-là.
@@ -824,11 +830,10 @@ A la rentrée 2011-2012 sont admis les élèves de la section préprofessionnell
 qui ont réussi l'examen d'admission et sont promus en fin de 11e année avec
 un total de 15 points en français, mathématiques et allemand.
 
-11)
 12)
 
 10
 
-FO 2010 N° 27
 er
+
 Teneur selon A du 26 octobre 2011 (FO 2011 N° 43) avec effet rétroactif au 1 août 2011
