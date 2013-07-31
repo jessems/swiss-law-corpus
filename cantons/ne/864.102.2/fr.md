@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "864.102.2"
 title: "Arrêté concernant les indemnités versées lors des cours pour sapeurs-pompiers et des inspections"
 lang: "fr"
-version: "2008-05-14"
-source: "https://www.lexfind.ch/tolv/56394/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/56395/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10613"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant les indemnités versées lors des cours
 pour sapeurs-pompiers et des inspections
 
 Etat au
-14 mai 2008
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police du feu (LPF), du 7 février 19961);
@@ -36,13 +37,13 @@ a) Solde
 – Par jour de cours:
 Fr.
 
-Chef de discipline et instructeur ..............................................
+Chef de discipline et instructeur .............................................
 Machiniste, chauffeur, chef du matériel ..................................
-Elève aux cours fédéraux ........................................................
-Personnel auxiliaire .................................................................
+Elève aux cours fédéraux .......................................................
+Personnel auxiliaire ................................................................
 Participant à la journée des commandants .............................
-Instructeurs en perfectionnement ............................................
-Elève aux cours cantonaux .....................................................
+Instructeurs en perfectionnement ...........................................
+Elève aux cours cantonaux ....................................................
 
 200.–
 150.–
@@ -57,7 +58,7 @@ complet n'est pas effectué (au moins 8 heures), la solde est réduite de
 moitié.
 b) Travaux de préparation
 – Forfait par jour de cours (non compris cours préparatoires):
-Chef de discipline ....................................................................
+Chef de discipline ...................................................................
 
 Fr.
 
@@ -66,14 +67,16 @@ Fr.
 – Préparation de documents pour les besoins didactiques du cours:
 Fr.
 
-Forfait ......................................................................................
+Forfait ....................................................................................
 
 200.–
 
 Ce forfait est uniquement versé aux personnes qui ne remplissent pas la
 fonction de chef de discipline.
 
-FO 2004 No 26
+o
+
+FO 2004 N 26
 1)
 RSN 861.10
 2)
@@ -89,7 +92,7 @@ c) Conférenciers
 cours, pour une ou plusieurs conférences:
 Fr.
 
-Forfait ......................................................................................
+Forfait ....................................................................................
 
 100.–
 
@@ -109,10 +112,10 @@ bâtiment que le centre d'instruction.
 suit:
 Fr.
 
-Repas de midi .........................................................................
-Repas du soir ..........................................................................
+Repas de midi ........................................................................
+Repas du soir .........................................................................
 Repas du soir pour l'état-major du cours ................................
-Collation ..................................................................................
+Collation .................................................................................
 
 25.–
 20.–
@@ -126,8 +129,8 @@ f) Véhicules
 de secours est indemnisée sur la base d'un forfait par jour d'utilisation:
 Fr.
 
-Véhicule lourd .........................................................................
-Véhicule léger .........................................................................
+Véhicule lourd ........................................................................
+Véhicule léger ........................................................................
 
 100.–
 50.–
@@ -158,9 +161,9 @@ de la maison du feu sont les suivantes:
 a) Solde
 Fr.
 
-– 1 soirée ...................................................................................
-– ½ jour ......................................................................................
-– 1 jour .......................................................................................
+– 1 soirée ..................................................................................
+– ½ jour .....................................................................................
+– 1 jour ......................................................................................
 
 100.–
 140.–
@@ -172,19 +175,20 @@ domicile jusqu'au centre d'instruction de Couvet, aller-retour, selon le
 barème officiel de l'Etat.
 Art. 2a5) L'indemnité versée aux formateurs et/ou instructeurs spécialisés
 dans l'utilisation et la sécurité du caisson avec feux de bois est de:
-– par jour ....................................................................................
+– par jour ..................................................................................
 
 450.–
 
 frais de déplacements compris, repas en sus.
 Art. 36) Les indemnités versées aux inspecteurs désignés par le Département
-de la justice, de la sécurité et des finances, lors des inspections des corps de
-sapeurs-pompiers et des centres de secours sont les suivantes:
+de la justice, de la sécurité et de la culture (ci-après: le département), lors des
+inspections des corps de sapeurs-pompiers et des centres de secours sont les
+suivantes:
 a) Indemnités
 Fr.
 
-– Par inspection .........................................................................
-– Inspection principale ...............................................................
+– Par inspection ........................................................................
+– Inspection principale ..............................................................
 
 100.–
 200.–
@@ -197,30 +201,35 @@ Art. 4 Aucune indemnité mentionnée dans le présent arrêté ne peut être
 versée aux fonctionnaires du service de la sécurité civile et militaire.
 Art. 5 En cas de carences relevées lors de l'inspection principale, les frais
 d'une inspection complémentaire seront facturés au corps de sapeurspompiers concerné.
-Art. 6 L'arrêté concernant les indemnités versées lors des cours pour
-sapeurs-pompiers et des inspections, du 27 août 19977), est abrogé.
+
 4)
 5)
 6)
-7)
 
 Teneur selon A du 14 mai 2008 (FO 2008 N° 26)
 Introduit par A du 14 mai 2008 (FO 2008 N° 26)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 14 mai 2008 (FO 2008 N° 26)
-FO 1997 N° 66
+Teneur selon A du 14 mai 2008 (FO 2008 N° 26). Dans tout le texte, la désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+er
+31), avec effet au 1 août 2013.
 
 3
 
 864.102.2
-Art. 78) 1Le Département de la justice, de la sécurité et des finances est
-chargé de l'application du présent arrêté qui entre immédiatement en vigueur.
+Art. 6 L'arrêté concernant les indemnités versées lors des cours pour
+sapeurs-pompiers et des inspections, du 27 août 19977), est abrogé.
+Art. 78) 1Le département est chargé de l'application du présent arrêté qui
+entre immédiatement en vigueur.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+7)
 8)
 
 4
 
+FO 1997 N° 66
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
