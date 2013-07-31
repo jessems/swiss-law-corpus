@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "844.101"
 title: "Arrêté relatif à la démolition et la transformation de maisons d'habitation"
 lang: "fr"
-version: "1995-08-16"
-source: "https://www.lexfind.ch/tolv/53120/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53121/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9990"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Arrêté
 relatif à la démolition et la transformation
 de maisons d'habitation
 
+Etat au
+er
+1 août 2013
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret concernant la démolition et la transformation de maisons
 d'habitation, du 18 juin 19631);
@@ -29,8 +33,8 @@ Article premier Les communes suivantes sont soumises aux dispositions du
 décret:
 District de Neuchâtel: Neuchâtel
 District de La Chaux-de-Fonds: La Chaux-de-Fonds.
-Art. 2 1Le Département des finances et des affaires sociales est chargé de
-l'application du décret.
+Art. 22) 1Le Département des finances et de la santé (ci-après: le
+département) est chargé de l'application du décret.
 2
 
 Il exerce les attributions que lui confèrent le décret et ses dispositions
@@ -44,7 +48,7 @@ d'autorisation spéciale au département avec motifs à l'appui et toutes
 précisions utiles.
 Art. 4 L'arrêté d'application du décret du Grand Conseil, du 18 juin 1963,
 concernant la démolition et la transformation de maisons d'habitation, du 10
-février 19932), est abrogé.
+février 19933), est abrogé.
 Art. 5
 
 1
@@ -53,13 +57,20 @@ Le présent arrêté entre immédiatement en vigueur.
 
 2
 
-Il sera publié dans la Feuille officielle et inséré dans le Recueil de la
-législation neuchâteloise.
+Il sera publié dans la Feuille officielle et inséré dans le Recueil de la législation
+neuchâteloise.
 
-FO 1995 No 63
+o
+
+FO 1995 N 63
 1)
 RSN 844.10
 2)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+3)
 FO 1993 N° 13
 
 1
