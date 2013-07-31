@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.04"
 title: "Arrêté portant adhésion du canton de Neuchâtel à l’accord intercantonal sur les contributions dans le domaine de la formation professionnelle initiale"
 lang: "fr"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/63081/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63082/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11999"
 format: "pdf"
 ---
@@ -15,10 +15,14 @@ novembre
 2006
 
 Arrêté
-portant adhésion du canton de Neuchâtel
-à l’accord intercantonal sur les contributions
-dans le domaine de la formation professionnelle initiale
-(accord sur les écoles professionnelles; AEPr)
+portant adhésion du canton de Neuchâtel à l’accord
+intercantonal sur les contributions dans le domaine de la
+formation professionnelle initiale (accord sur les écoles
+professionnelles; AEPr)
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -33,18 +37,25 @@ Article premier Le canton de Neuchâtel adhère à l'accord intercantonal sur
 les contributions dans le domaine de la formation professionnelle initiale
 (accord sur les écoles professionnelles; AEPr) de la Conférence suisse des
 directeurs cantonaux de l'instruction publique (CDIP), du 22 juin 2006.
-Art. 2 1Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté, qui entre en vigueur à l'entrée en vigueur de
+Art. 23) 1Le Département de l'éducation et de la famille est chargé de
+l'application du présent arrêté, qui entre en vigueur à l'entrée en vigueur de
 l'AEPr, soit au plus tôt au début de l'année scolaire 2007-2008.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 2006 No 86
+o
+
+FO 2006 N 86
 1)
 RS 412.10
 2)
 RSN 414.10
+3)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
