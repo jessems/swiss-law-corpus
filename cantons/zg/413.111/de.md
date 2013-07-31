@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.111"
 title: "Ausführungsbestimmungen 1 zum Einführungsgesetz Berufsbildung"
 lang: "de"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/105944/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/105950/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20190"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Ausführungsbestimmungen 1 zum Einführungsgesetz
 Berufsbildung
-Vom 5. Juni 2012 (Stand 1. Juli 2012)
+Vom 5. Juni 2012 (Stand 1. August 2013)
 
 Das Amt für Berufsbildung des Kantons Zug,
 gestützt auf § 2 Abs. 2 Bst. a–c des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen vom 30. August
@@ -116,10 +116,8 @@ einzureichen. Dem Gesuch sind die Unterlagen zum Nachweis einer gleichwertigen A
 § 7
 Aufnahmeverfahren an die Berufsmaturitätsschulen
 1
-Schülerinnen und Schüler aus dem Kanton Zug, die im 1. Semesterzeugnis
-der 3. Sekundarschulklasse gemäss § 23 des Reglements über die Promotion
-an den öffentlichen Schulen vom 5. Juni 19821) eine Erfahrungsnote von
-mindestens 5,0 erreichen und in allen Niveaufächern der höchsten Niveaustufe zugewiesen sind, können prüfungsfrei in die lehrbegleitenden Berufsmaturitätsschulen eintreten.
+Schülerinnen und Schüler aus dem Kanton Zug, die den Zuweisungsentscheid zur Berufsmaturitätsschule gemäss § 27f des Reglements über die
+Promotion an den öffentlichen Schulen vom 5. Juni 19821) vorweisen, können prüfungsfrei in die lehrbegleitenden Berufsmaturitätsschulen eintreten. *
 2
 Schülerinnen und Schüler, die aus einem anderen Schultyp der Sekundarstufe 2 in eine Berufslehre übertreten, werden prüfungsfrei in die lehrbegleitende Berufsmaturitätsschule aufgenommen, sofern das Aufnahmeverfahren
 dieses Schultyps mindestens den Limiten bzw. den Anforderungen des Aufnahmeverfahrens für die lehrbegleitenden Berufsmaturitätsschulen entspricht.
@@ -148,12 +146,11 @@ Die Anmeldung an die lehrbegleitende Berufsmaturitätsschule erfolgt
 durch die Schülerin oder durch den Schüler an das Amt, das entsprechende
 Anmeldeformulare zur Verfügung stellt.
 7
-Für gelernte Berufsleute, die im Besitz eines eidgenössischen Fähigkeitszeugnisses sind, kommt das Aufnahmeverfahren gemäss Abs. 3, 4 und 5 in
-erwachsenengerechter Form sinngemäss zur Anwendung.
+Für gelernte Berufsleute, die im Besitz eines eidgenössischen Fähigkeitszeugnisses sind, kommt das Aufnahmeverfahren gemäss Abs. 3 und 4 in erwachsenengerechter Form sinngemäss zur Anwendung. *
 8
 Die Anmeldung für die Vollzeit- oder berufsbegleitende Berufsmaturitätsschule erfolgt direkt an die entsprechende Berufsmaturitätsschule.
 9
-Mit Bezug auf den Eintritt in die Vollzeit- oder berufsbegleitende Berufsmaturitätsschule entscheidet das Amt über die Gleichwertigkeit von Berufsabschlüssen, die ausserhalb der BBT-Normen erworben wurden.
+Mit Bezug auf den Eintritt in die Vollzeit- oder berufsbegleitende Berufsmaturitätsschule entscheidet das Amt über die Gleichwertigkeit von Berufsabschlüssen, die ausserhalb der SBFI-Normen erworben wurden. *
 10
 In Grenz- und Spezialfällen entscheidet das Amt über die Aufnahme.
 § 8
@@ -199,37 +196,67 @@ GS 29, 763
 Änderungstabelle - Nach Beschluss
 Beschluss
 05.06.2012
+06.09.2013
+06.09.2013
+06.09.2013
 
 6
 
 Inkrafttreten
 01.07.2012
+01.08.2013
+01.08.2013
+01.08.2013
 
 Element
 Erlass
+§ 7 Abs. 1
+§ 7 Abs. 7
+§ 7 Abs. 9
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 31, 531
+GS 2013/055
+GS 2013/055
+GS 2013/055
 
 413.111
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 7 Abs. 1
+§ 7 Abs. 7
+§ 7 Abs. 9
 
 Beschluss
 05.06.2012
+06.09.2013
+06.09.2013
+06.09.2013
 
 Inkrafttreten
 01.07.2012
+01.08.2013
+01.08.2013
+01.08.2013
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 31, 531
+GS 2013/055
+GS 2013/055
+GS 2013/055
 
 7
