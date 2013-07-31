@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.411"
 title: "Règlement concernant l'octroi de subventions en faveur des bibliothèques communales"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53555/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53557/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10079"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant l'octroi de subventions en faveur des
 bibliothèques communales
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant l'aide à la lecture publique et aux bibliothèques, du 15
@@ -66,6 +67,7 @@ chaque fois ou 2 jours à raison de 3 heures
 chaque fois
 4 jours par semaine à raison de 2 heures
 chaque fois ou 3 jours à raison de 3 heures
+chaque fois
 
 RLN VIII 323
 1)
@@ -74,12 +76,10 @@ RSN 442.41
 1
 
 442.411
-
 – jusqu'à 5000 habitants
 
 – au-delà de 5000 habitants
 
-chaque fois
 5 jours par semaine à raison de 2 heures
 chaque fois ou 4 jours à raison de 3 heures
 chaque fois
@@ -99,11 +99,12 @@ Présentation de la
 demande de
 subside
 
-Art. 42) La demande de subside doit être présentée au Département de
-l'éducation, de la culture et des sports, service des affaires culturelles, jusqu'au
-30 juin de chaque année, au plus tard, pour l'exercice suivant. La requête doit
-être accompagnée d'un budget et de renseignements permettant de
-déterminer si les critères d'octroi du subside cantonal sont remplis.
+Art. 42) La demande de subside doit être présentée au Département de la
+justice, de la sécurité et de la culture (ci-après: le département), service des
+affaires culturelles, jusqu'au 30 juin de chaque année, au plus tard, pour
+l'exercice suivant. La requête doit être accompagnée d'un budget et de
+renseignements permettant de déterminer si les critères d'octroi du subside
+cantonal sont remplis.
 
 Paiement du
 subside cantonal
@@ -122,15 +123,15 @@ Neuchâtel et de La Chaux-de-Fonds qui sont soumises à d'autres dispositions.
 
 Entrée en vigueur
 
-Art. 83) Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent règlement qui entrera en vigueur le 1er janvier 1983,
-sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+Art. 8 Le département est chargé de l'application du présent règlement qui
+entrera en vigueur le 1er janvier 1983, sera publié dans la Feuille officielle et
+inséré au Recueil de la législation neuchâteloise.
 
 2)
-3)
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
