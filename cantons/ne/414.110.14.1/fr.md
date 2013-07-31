@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.14.1"
 title: "Règlement concernant la filière de préapprentissage de l'Ecole du secteur tertiaire du Centre interrégional de formation des Montagnes neuchâteloises (Ester-CIFOM)"
 lang: "fr"
-version: "2012-03-26"
-source: "https://www.lexfind.ch/tolv/64341/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64344/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12327"
 format: "pdf"
 ---
@@ -18,6 +18,10 @@ Règlement
 concernant la filière de préapprentissage de l'Ecole du
 secteur tertiaire du Centre interrégional de formation des
 Montagnes neuchâteloises (Ester-CIFOM)
+
+Etat au
+er
+1 août 2013
 
 Le conseiller d'Etat, chef du Département de l'éducation, de la culture et des
 sports,
@@ -68,7 +72,7 @@ RSN 414.110.14
 
 1
 
-414.11.0.14.1
+414.110.14.1
 CHAPITRE 2
 Admission
 Admission en
@@ -218,7 +222,7 @@ mention (acquis, en voie d'acquisition, non acquis, non abordé).
 
 3
 
-414.11.0.14.1
+414.110.14.1
 Voie
 "Raccordement",
 "Orientation" et
@@ -381,7 +385,7 @@ et avec l'accord du conseil de classe.
 
 5
 
-414.11.0.14.1
+414.110.14.1
 2
 
 L'éventuelle mise à niveau qu'implique un tel passage est de la responsabilité
@@ -391,14 +395,14 @@ CHAPITRE 6
 Dispositions finales
 Recours
 
-Art. 28 1Les décisions rendues en application du présent règlement peuvent
+Art. 284) 1Les décisions rendues en application du présent règlement peuvent
 faire l'objet d'un recours auprès de la direction générale du CIFOM, puis du
-Département de l'éducation, de la culture et des sports.
+Département de l'éducation et de la famille.
 2
 
 Le recours doit être adressé par écrit, dans les 30 jours, dès la communication
 de la décision, selon la loi sur la procédure et la juridiction administratives
-(LPJA), du 27 juin 19794).
+(LPJA), du 27 juin 19795).
 Abrogation
 
 Art. 29 Le règlement de l'unité pédagogique préapprentissage de l'Ester de
@@ -419,6 +423,12 @@ Recueil systématique de la législation neuchâteloise.
 
 4)
 
+5)
+
 6
 
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 RSN 152.130
