@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.51"
 title: "Arrêté d'exécution de la loi sur les collectes"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/52862/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/52865/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9940"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Arrêté
 d'exécution de la loi sur les collectes
 
 Etat au
-28 mai 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les collectes, du 30 septembre 19911);
@@ -28,9 +29,9 @@ arrête:
 Autorité
 compétente
 
-Article premier2) 1Le Département de la gestion du territoire (ci-après: le
-département) est chargé de l'application de la loi sur les collectes, du 30
-septembre 19913), et de ses dispositions d'exécution.
+Article premier2) 1Le Département du développement territorial et de
+l'environnement (ci-après: le département) est chargé de l'application de la loi
+sur les collectes, du 30 septembre 19913), et de ses dispositions d'exécution.
 2
 
 Il est l'autorité compétente pour accorder l'autorisation d'annoncer ou
@@ -76,19 +77,21 @@ recueillis
 
 Art. 5 1Les fonds recueillis sans autorisation ou alors que l'autorisation a été
 retirée, ou dans un but devenu irréalisable, de même que les fonds qui
-excèdent le montant nécessaire à la réalisation du but poursuivi, ou qui sont
 RLN XVI 547
 1)
 RSN 941.50
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013
-N° 22) avec effet immédiat
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 3)
 RSN 941.50
 
 1
 
 941.51
+excèdent le montant nécessaire à la réalisation du but poursuivi, ou qui sont
 insuffisants pour atteindre ce but, sont remboursés aux souscripteurs connus,
 après paiement des frais.
 2
