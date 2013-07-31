@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "501.32"
 title: "Arrêté d'application des dispositions concernant les fautes de discipline hors du service prévues par le code pénal militaire"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54500/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54502/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10241"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ des dispositions concernant les fautes de discipline
 hors du service prévues par le code pénal militaire
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 180 et suivants du code pénal militaire (CPM), du 13 juin 19271);
@@ -36,9 +37,8 @@ alinéa 2, CPM.
 2. Autorités de
 recours
 
-Art. 22) 1Le Département de la justice, de la sécurité et des finances (DJSF)
-est l'autorité cantonale supérieure au sens de l'article 206, alinéa 2, lettre d,
-CPM.
+Art. 22) 1Le Département de la justice, de la sécurité et de la culture est
+l'autorité cantonale supérieure au sens de l'article 206, alinéa 2, lettre d, CPM.
 2
 
 Il statue définitivement dans le cas d'amende inférieure à 300 francs, ainsi
@@ -63,10 +63,15 @@ Le présent arrêté entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-FO 2004 No 28
+o
+
+FO 2004 N 28
 1)
 RS 321.0
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
