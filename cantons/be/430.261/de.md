@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "430.261"
 title: "Gesetz über die Bernische Lehrerversicherungskasse"
 lang: "de"
-version: "2005-06-01"
-source: "https://www.lexfind.ch/tolv/116354/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/116364/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21240"
 format: "pdf"
 ---
@@ -262,8 +262,8 @@ Rentenansprüche gemäss der Lehreranstellungs- und Personalgesetzgebung geltend
 eine eventuell bezogene Überbrückungsrente nicht zurückzuzahlen.
 2 Die Arbeitgeberin oder der Arbeitgeber übernimmt die der BLVK daraus entstehenden Mehrkosten. Die
 
-Aufwendungen unterliegen dem Lastenausgleich Lehrerbesoldungen, soweit sie durch Reorganisation im
-Kindergarten oder in der Volksschule verursacht worden sind.
+Aufwendungen unterliegen dem Lastenausgleich Lehrerbesoldungen, soweit sie durch Reorganisation in
+der Volksschule verursacht worden sind. [Fassung vom 21. 3. 2012]
 Art. 16
 Kapitalabfindungen
 1 Beträgt die Alters- und Invalidenrente weniger als zehn Prozent, die Ehegattenrente weniger als sechs
@@ -790,3 +790,6 @@ Vorbehalt von Ziffer 2 am 1. Juni 2005 in Kraft,
 Anhang
 14.12.2004 G
 BAG 05–29, in Kraft am 1. 6. 2005
+Änderungen
+21.3.2012 G
+Volksschulgesetz, BAG 12–61 (II.), in Kraft am 1. 8. 2013
