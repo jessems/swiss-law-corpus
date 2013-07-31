@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.515.7"
 title: "Arrêté concernant une troisième année d'expérimentation généralisée au niveau cantonal du projet pilote ASPEDI permettant de remédier à une non-promotion au niveau des années 9 et 10"
 lang: "fr"
-version: "2012-08-20"
-source: "https://www.lexfind.ch/tolv/64363/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64365/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12334"
 format: "pdf"
 ---
@@ -19,6 +19,10 @@ concernant une troisième année d'expérimentation
 généralisée au niveau cantonal du projet pilote ASPEDI
 permettant de remédier à une non-promotion au niveau
 des années 9 et 10
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -73,9 +77,10 @@ RSN 410.515.1
 1
 
 410.515.7
+
 Durée du projet
 
-Art. 5
+Art. 5)4
 2013.
 
 1
@@ -84,9 +89,8 @@ Le présent projet pilote entre en vigueur dès l'année scolaire 2012-
 
 2
 
-Au terme de cette période, le Département de l'éducation, de la culture et des
-sports (ci-après: le département) procèdera à une évaluation puis, cas
-échéant, à une généralisation du processus.
+Au terme de cette période, le Département de l'éducation et de la famille (ciaprès: le département) procèdera à une évaluation puis, cas échéant, à une
+généralisation du processus.
 
 TITRE II
 Application du projet
@@ -144,16 +148,21 @@ Art. 10 Les coûts occasionnés par les cours de soutien et de suivi scolaire
 seront répartis entre l'État et les communes, selon la clef de répartition en
 vigueur.
 
+4)
+
+2
+
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+
+410.515.7
 TITRE IV
 Dispositions finales
 Application
 
-2
-
-Art. 11 Le Département de l'éducation, de la culture et des sports est chargé
-de l'application du présent arrêté.
-
-410.515.7
+Art. 11 Le département est chargé de l'application du présent arrêté.
 
 Publication et
 entrée en vigueur
