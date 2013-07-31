@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.07"
 title: "Arrêté portant sur les émoluments perçus par le service de l'aménagement du territoire en cas de traitement de données informatiques et d'impression de plans et de documents"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/58213/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58215/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11012"
 format: "pdf"
 ---
@@ -22,7 +22,7 @@ de documents
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi concernant les émoluments, du 10 novembre 19201);
@@ -48,11 +48,31 @@ b) d'impression sur papier de données informatiques.
 Les frais effectifs d'envoi sont perçus en sus lorsque les documents ou les
 plans ne sont pas retirés au service de l'aménagement du territoire.
 Art. 22) Toute décision prise en application de cet arrêté est susceptible d'un
-recours auprès du Département de la gestion du territoire conformément à la
-loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-22 mars 19833), puis au Tribunal cantonal, selon la loi sur la procédure et la
-juridiction administratives, du 27 juin 19794).
+recours auprès du Département du développement territorial et de
+l'environnement conformément à la loi sur l'organisation du Conseil d'Etat et de
+l'administration cantonale, du 22 mars 19833), puis au Tribunal cantonal, selon
+la loi sur la procédure et la juridiction administratives, du 27 juin 19794).
 
+o
+
+FO 2006 N 10
+1)
+RSN 152.150
+2)
+er
+Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011. La
+désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+3)
+RSN 152.100
+4)
+RSN 152.130
+
+1
+
+701.07
 CHAPITRE 2
 Emoluments de traitement des données et d'impression des
 documents et des plans
@@ -63,22 +83,7 @@ données
 Art. 3 Le traitement des données informatiques (sélection, symbologie,
 graphisme, analyse thématique, création de légende, mise en page, etc.) est
 facturé selon le temps consacré au tarif horaire de 65 francs.
-o
 
-FO 2006 N 10
-1)
-RSN 152.150
-2)
-er
-Teneur selon A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-3)
-RSN 152.100
-4)
-RSN 152.130
-
-1
-
-701.07
 Emolument
 d'impression sur
 papier
