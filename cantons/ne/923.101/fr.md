@@ -3,615 +3,350 @@ jurisdiction: "NE"
 number: "923.101"
 title: "Règlement d'exécution de la loi sur la faune aquatique"
 lang: "fr"
-version: "2008-11-12"
-source: "https://www.lexfind.ch/tolv/55747/fr"
+version: "2013-08-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/923.101.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10502"
-format: "pdf"
+format: "portal-html"
 ---
 
-923.101
-5
-novembre
-1997
+5 novembre 1997
 
-Règlement d'exécution
-de la loi sur la faune aquatique (RLFAq)
+Règlement d'exécution<br>de la loi sur la faune aquatique (RLFAq)
 
-Etat au
-12 novembre 2008
+**)[^1]**
+
+Etat au<br>1<sup>er</sup> août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur la faune aquatique, du 26 août 19961);
-sur la proposition du conseiller d'Etat, chef du Département de la gestion du
-territoire,
+
+vu la loi sur la faune aquatique, du 26 août 1996[^2];
+
+sur la proposition du conseiller d'Etat, chef du Département de la gestion du territoire,
+
 arrête:
 
-CHAPITRE PREMIER
-Organisation
-Département
+# CHAPITRE PREMIER Organisation
 
-Article premier 1Le Département de la gestion du territoire (ci-après: le
-département) est chargé de l'application de la loi sur la faune aquatique, du 26
-août 1996, et de ses dispositions d'exécution.
-2
+###### Article premier[^3] Département
 
-Il est l'autorité compétente pour:
+<sup>1</sup> Le Département du développement territorial et de l'environnement (ci-après: le département) est chargé de l'application de la loi sur la faune aquatique, du 26 août 1996, et de ses dispositions d'exécution.
 
-a) autoriser les mesures de repeuplement destinées à renforcer ou à recréer
-des populations de poissons ou d'écrevisses (art. 12);
-b) reconnaître le caractère majeur des inconvénients que l'exercice du droit de
-pêche peut présenter pour le propriétaire d'un bien-fonds ou ses ayants
-droit (art. 34, al. 3).
-3
-
-En matière de lâchers d'animaux aquatiques dans les cours d'eau, les lacs et
-les étangs (art. 11), la compétence attribuée par la loi au Conseil d'Etat lui est
-déléguée.
-Service
-a) compétences
+<sup>2</sup> Il est l'autorité compétente pour:
 
-Art. 22) 1Le service de la faune, des forêts et de la nature, par sa section
-faune (ci-après: le service), est l’organe d’exécution du département.
-2
+- a) autoriser les mesures de repeuplement destinées à renforcer ou à recréer des populations de poissons ou d'écrevisses (art. 12);
+- b) reconnaître le caractère majeur des inconvénients que l'exercice du droit de pêche peut présenter pour le propriétaire d'un bien-fonds ou ses ayants droit (art. 34, al. 3).
 
-Sauf disposition contraire, il est l'autorité compétente au sens de la loi et
-prend toutes les décisions qui ne sont pas expressément réservées à une
-autre autorité. Il est notamment compétent pour:
-a) accorder, refuser et retirer le permis et le droit de pêche;
-b) délivrer l'autorisation relevant du droit de la pêche en matière d'interventions
-techniques (art. 14), ainsi que l'autorisation spéciale requise pour entrer
-dans le lit d'un cours d'eau, d'un lac ou d'un étang au moyen d'un engin de
-chantier ou d'un véhicule à moteur non destiné à la navigation (art. 17);
-c) recevoir le carnet de contrôle à la fin de la période de pêche (art. 33, al. 2,
-lettre c), et donner l'avertissement prévu à l'article 25, alinéa 1, lettre c, de la
-loi;
+<sup>3</sup> En matière de lâchers d'animaux aquatiques dans les cours d'eau, les lacs et les étangs (art. 11), la compétence attribuée par la loi au Conseil d'Etat lui est déléguée.
 
-FO 1997 No 86
-1)
-RSN 923.10
-2)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+###### Art. 2[^4] Service – a) compétences
 
-1
+<sup>1</sup> Le service de la faune, des forêts et de la nature, par sa section faune (ci-après: le service), est l’organe d’exécution du département.
 
-923.101
-d) ordonner l'enlèvement des viviers flottants qui ne répondent pas aux
-exigences de la loi (art. 39, al. 5);
-e) requérir le juge pénal de fixer le montant des dommages-intérêts dus à
-l'Etat pour les poissons et les écrevisses tués ou capturés de manière illicite
-(art. 46);
-f) recevoir les communications prévues à l'article 47 de la loi.
-3
+<sup>2</sup> Sauf disposition contraire, il est l'autorité compétente au sens de la loi et prend toutes les décisions qui ne sont pas expressément réservées à une autre autorité. Il est notamment compétent pour:
 
-Il est l'autorité consultée, au sens de l'article 15 de la loi, en matière de
-prélèvements d'eau dans les lacs et les cours d'eau.
-b) moyens
+- a) accorder, refuser et retirer le permis et le droit de pêche;
+- b) délivrer l'autorisation relevant du droit de la pêche en matière d'interventions techniques (art. 14), ainsi que l'autorisation spéciale requise pour entrer dans le lit d'un cours d'eau, d'un lac ou d'un étang au moyen d'un engin de chantier ou d'un véhicule à moteur non destiné à la navigation (art. 17);
+- c) recevoir le carnet de contrôle à la fin de la période de pêche (art. 33, al. 2, lettre *c*), et donner l'avertissement prévu à l'article 25, alinéa 1, lettre *c*, de la loi;
+- d) ordonner l'enlèvement des viviers flottants qui ne répondent pas aux exigences de la loi (art. 39, al. 5);
+- e) requérir le juge pénal de fixer le montant des dommages-intérêts dus à l'Etat pour les poissons et les écrevisses tués ou capturés de manière illicite (art. 46);
+- f) recevoir les communications prévues à l'article 47 de la loi.
 
-Art. 33) 1Pour l'accomplissement des tâches de la section faune, le service
-dispose des gardes-faune permanents et des gardes-faune auxiliaires.
-2
+<sup>3</sup> Il est l'autorité consultée, au sens de l'article 15 de la loi, en matière de prélèvements d'eau dans les lacs et les cours d'eau.
 
-Il recourt au besoin à l'appui d'autres personnes.
+###### Art. 3[^5] b) moyens
 
-Gardes-faune
-permanents
+<sup>1</sup> Pour l'accomplissement des tâches de la section faune, le service dispose des gardes-faune permanents et des gardes-faune auxiliaires.
 
-Art. 4
+<sup>2</sup> Il recourt au besoin à l'appui d'autres personnes.
 
-1
+###### Art. 4 Gardes-faune permanents
 
-Les gardes-faune permanents sont des fonctionnaires assermentés.
+<sup>1</sup> Les gardes-faune permanents sont des fonctionnaires assermentés.
 
-2
+<sup>2</sup> Ils sont en uniforme et portent l'arme de service.
 
-Ils sont en uniforme et portent l'arme de service.
+<sup>3</sup> Ils sont soumis aux dispositions du règlement sur l'usage des armes par la police, du 5 décembre 1988[^6].
 
-3
+###### Art. 5[^7] Gardes-faune auxiliaires – a) nomination
 
-Ils sont soumis aux dispositions du règlement sur l'usage des armes par la
-police, du 5 décembre 19884).
-Gardes-faune
-auxiliaires
-a) nomination
+<sup>1</sup> Au début de chaque période administrative, le chef du département nomme et assermente 10 à 20 gardes-faune auxiliaires chargés de la surveillance de la faune aquatique du canton.
 
-Art. 55) 1Au début de chaque période administrative, le chef du département
-nomme et assermente 10 à 20 gardes-faune auxiliaires chargés de la
-surveillance de la faune aquatique du canton.
-2
+<sup>2</sup> Ces gardes-faune auxiliaires sont choisis dans les milieux de la pêche.
 
-Ces gardes-faune auxiliaires sont choisis dans les milieux de la pêche.
+###### Art. 6 b) conditions
 
-b) conditions
+<sup>1</sup> Peuvent être nommées gardes-faune auxiliaires les personnes:
 
-Art. 6
+- a) majeures et capables de discernement;
+- b) de nationalité suisse;
+- c) domiciliées dans le canton.
 
-1
+<sup>2</sup> Les personnes qui ont été condamnées pour un crime ou un délit intentionnel, ou pour une infraction en matière de pêche, de chasse ou de protection de la faune, de la nature ou du paysage, ne peuvent être nommées tant que le jugement n'a pas été radié du casier judiciaire.
 
-Peuvent être nommées gardes-faune auxiliaires les personnes:
+<sup>3</sup> Les fonctions de gardes-faune auxiliaires prennent fin d'office le 31 décembre de l'année au cours de laquelle l'intéressé atteint l'âge de 70 ans révolus.
 
-a) majeures et capables de discernement;
-b) de nationalité suisse;
-c) domiciliées dans le canton.
-2
+###### Art. 7[^8] c) statut
 
-Les personnes qui ont été condamnées pour un crime ou un délit intentionnel,
-ou pour une infraction en matière de pêche, de chasse ou de protection de la
-faune, de la nature ou du paysage, ne peuvent être nommées tant que le
-jugement n'a pas été radié du casier judiciaire.
-3
+<sup>1</sup> Les gardes-faune auxiliaires relèvent administrativement du département.
 
-Les fonctions de gardes-faune auxiliaires prennent fin d'office le 31 décembre
-de l'année au cours de laquelle l'intéressé atteint l'âge de 70 ans révolus.
-c) statut
+<sup>2</sup> Ils sont placés sous l'autorité du chef de la section faune qui définit leurs tâches, organise leur activité, délimite leurs secteurs de surveillance et veille à leur formation et à leur perfectionnement.
 
-Art. 76) 1Les
-département.
+<sup>3</sup> En cas de maladie, d'accident, de service militaire ou d'autre empêchement majeur d'une durée de plus d'un mois, ils doivent en informer immédiatement le service.
 
-gardes-faune
+###### Art. 8 d) légitimation
 
-auxiliaires
+Durant leur service, les gardes-faune auxiliaires doivent être en possession de la carte de légitimation délivrée par le département et porter le signe distinctif remis par le service.
 
-relèvent
+###### Art. 9[^9] e) rapport mensuel
 
-administrativement
+Les gardes-faune auxiliaires adressent chaque mois au chef de ka section faune un rapport sur leur activité.
 
-du
+###### Art. 9a[^10] f) indemnisation
 
-2
+Des travaux exécutés par des gardes-faune auxiliaires peuvent être indemnisés aux conditions cumulatives suivantes:
 
-Ils sont placés sous l'autorité du chef de la section faune qui définit leurs
-tâches, organise leur activité, délimite leurs secteurs de surveillance et veille à
-leur formation et à leur perfectionnement.
-3
+- a) ces travaux ont été expressément commandés par le chef de la section faune;
+- b) seul le temps effectif de travail est comptabilisé, à l'exclusion du temps de déplacement;
+- c) le tarif horaire est fixé à 20 francs.
 
-En cas de maladie, d'accident, de service militaire ou d'autre empêchement
-majeur d'une durée de plus d'un mois, ils doivent en informer immédiatement
-le service.
-3)
-4)
-5)
-6)
+###### Art. 10 Commission consultative de la faune aquatique
 
-2
+<sup>1</sup> La commission consultative de la faune aquatique se compose de quinze membres représentant équitablement les différentes régions du canton, ainsi que les milieux de la pêche et de la protection de la nature.
 
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-RSN 561.100
-Teneur selon A du 25 mai 2005 (FO 2005 N° 40)
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+<sup>2</sup> Elle est présidée par le chef du département. Son secrétariat est assuré par le service. Les chefs des services concernés de l'administration cantonale participent à ses travaux selon les nécessités.
 
-923.101
-d) légitimation
+<sup>3</sup> La commission peut constituer des groupes de travail pour l'étude de questions particulières. Elle peut aussi recourir à la collaboration de tiers.
 
-Art. 8 Durant leur service, les gardes-faune auxiliaires doivent être en
-possession de la carte de légitimation délivrée par le département et porter le
-signe distinctif remis par le service.
+<sup>4</sup> La commission se réunit en fonction des besoins, mais au moins une fois l'an, sur convocation de son président.
 
-e) rapport mensuel Art. 97)
+# CHAPITRE 2 Gestion de la faune aquatique
 
-Les gardes-faune auxiliaires adressent chaque mois au chef de ka
-section faune un rapport sur leur activité.
+## Section 1: Dispositions générales
 
-f) indemnisation
+###### Art. 11 Mesures de gestion ordinaire
 
-Art. 9a8) Des travaux exécutés par des gardes-faune auxiliaires peuvent être
-indemnisés aux conditions cumulatives suivantes:
-a) ces travaux ont été expressément commandés par le chef de la section
-faune;
-b) seul le temps effectif de travail est comptabilisé, à l'exclusion du temps de
-déplacement;
-c) le tarif horaire est fixé à 20 francs.
+Le service a qualité pour accomplir tous les actes nécessités par la gestion ordinaire de la faune aquatique.
 
-Commission
-consultative de la
-faune aquatique
+###### Art. 12 Protection des espèces et de leurs biotopes
 
-Art. 10 1La commission consultative de la faune aquatique se compose de
-quinze membres représentant équitablement les différentes régions du canton,
-ainsi que les milieux de la pêche et de la protection de la nature.
-2
+<sup>1</sup> Le service veille aux conditions de vie et à la libre circulation des différentes espèces de poissons et d'écrevisses dans les cours d'eau, les lacs et les étangs du canton.
 
-Elle est présidée par le chef du département. Son secrétariat est assuré par le
-service. Les chefs des services concernés de l'administration cantonale
-participent à ses travaux selon les nécessités.
-3
+<sup>2</sup> Il prend en collaboration avec le service compétent en matière de gestion des problèmes hydrauliques les mesures nécessaires pour:
 
-La commission peut constituer des groupes de travail pour l'étude de
-questions particulières. Elle peut aussi recourir à la collaboration de tiers.
-4
+- a) assurer la préservation des ruisseaux, des rives naturelles et de la végétation aquatique servant de frayères aux poissons ou d'habitat à leur progéniture, ainsi que la végétation riveraine;
+- b) faciliter le frai naturel dans les affluents des principales rivières du canton.
 
-La commission se réunit en fonction des besoins, mais au moins une fois l'an,
-sur convocation de son président.
+<sup>3</sup> Il fait en sorte que les migrations puissent s'accomplir naturellement, et pourvoit au besoin à la reconstitution ou à la création de frayères et de caches.
 
-CHAPITRE 2
-Gestion de la faune aquatique
-Section 1: Dispositions générales
-Mesures de
-gestion ordinaire
+###### Art. 13[^11] Pêches de pisciculture
 
-Art. 11 Le service a qualité pour accomplir tous les actes nécessités par la
-gestion ordinaire de la faune aquatique.
+<sup>1</sup> En vue d'obtenir le frai nécessaire à la pisciculture, le chef de la section faune peut ordonner des pêches spéciales, même en temps prohibé.
 
-Protection des
-espèces et de
-leurs biotopes
+<sup>2</sup> Les œufs et les alevins obtenus sont en principe affectés au repeuplement des eaux de l'Etat.
 
-Art. 12 1Le service veille aux conditions de vie et à la libre circulation des
-différentes espèces de poissons et d'écrevisses dans les cours d'eau, les lacs
-et les étangs du canton.
-2
+###### Art. 14 Statistiques
 
-Il prend en collaboration avec le service compétent en matière de gestion des
-problèmes hydrauliques les mesures nécessaires pour:
-a) assurer la préservation des ruisseaux, des rives naturelles et de la
-végétation aquatique servant de frayères aux poissons ou d'habitat à leur
-progéniture, ainsi que la végétation riveraine;
-b) faciliter le frai naturel dans les affluents des principales rivières du canton.
-7)
-8)
+<sup>1</sup> Le service effectue les relevés nécessaires pour déterminer:
 
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-Introduit par A du 29 octobre 2003 (FO 2003 N° 84) et modifié par A du 12 novembre 2008
-(FO 2008 N° 52)
+- a) la composition des peuplements de poissons et d'écrevisses;
+- b) les poissons et les écrevisses immergés et capturés chaque année sur le territoire du canton.
 
-3
+<sup>2</sup> Il dispose à cet effet des données fournies par les carnets de contrôle des pêcheurs. Pour le surplus, il recherche ou fait rechercher les informations dont il a besoin. Il peut recourir à des engins ou à des modes de pêche prohibés.
 
-923.101
-3
+<sup>3</sup> Il pourvoit aux communications prévues par le droit fédéral.
 
-Il fait en sorte que les migrations puissent s'accomplir naturellement, et
-pourvoit au besoin à la reconstitution ou à la création de frayères et de caches.
-Pêches de
-pisciculture
+## Section 2: Dispositions particulières
 
-Art. 139) 1En vue d'obtenir le frai nécessaire à la pisciculture, le chef de la
-section faune peut ordonner des pêches spéciales, même en temps prohibé.
-2
+###### Art. 15 Introduction d'espèces
 
-Les œufs et les alevins obtenus sont en principe affectés au repeuplement
-des eaux de l'Etat.
-Statistiques
+Sauf autorisation spéciale de l'autorité fédérale compétente, l'importation et l'introduction dans les eaux du canton d'espèces, de races ou de variétés de poissons ou d'écrevisses étrangères, ou qui n'existent pas naturellement dans le bassin versant, sont interdites.
 
-Art. 14
+###### Art. 16 Lâchers d'animaux
 
-1
+Aucun animal ou organisme appartenant à la faune aquatique indigène ne peut être lâché dans les eaux du canton sans l'autorisation du département.
 
-Le service effectue les relevés nécessaires pour déterminer:
+###### Art. 17 Animaux domestiques
 
-a) la composition des peuplements de poissons et d'écrevisses;
-b) les poissons et les écrevisses immergés et capturés chaque année sur le
-territoire du canton.
-2
+<sup>1</sup> Les animaux domestiques surpris à errer dans les cours d'eau, les lacs et les étangs peuvent être saisis par les agents de la police de la faune et mis en fourrière aux frais de leur détenteur.
 
-Il dispose à cet effet des données fournies par les carnets de contrôle des
-pêcheurs. Pour le surplus, il recherche ou fait rechercher les informations dont
-il a besoin. Il peut recourir à des engins ou à des modes de pêche prohibés.
-3
+<sup>2</sup> Celui-ci en est immédiatement informé.
 
-Il pourvoit aux communications prévues par le droit fédéral.
+<sup>3</sup> Le service dispose de l'animal si, après avoir été formellement invité à en reprendre possession, son détenteur ne s'exécute pas dans le délai fixé.
 
-Section 2: Dispositions particulières
-Introduction
-d'espèces
+###### Art. 18[^12] Navigation
 
-Art. 15 Sauf autorisation spéciale de l'autorité fédérale compétente,
-l'importation et l'introduction dans les eaux du canton d'espèces, de races ou
-de variétés de poissons ou d'écrevisses étrangères, ou qui n'existent pas
-naturellement dans le bassin versant, sont interdites.
+<sup>1</sup> La navigation est interdite sur l’ensemble des cours d’eau du canton, sur les lacs des Taillères et du Loclat, ainsi que sur la Vieille Thielle.
 
-Lâchers d'animaux Art. 16
+<sup>2</sup> Est exceptée de l'interdiction la navigation:
 
-Aucun animal ou organisme appartenant à la faune aquatique
-indigène ne peut être lâché dans les eaux du canton sans l'autorisation du
-département.
+- a) sur le lac des Brenets, le Doubs dans les eaux dormantes, et la retenue de Biaufond;
+- b) sur le canal de la Thielle;
+- c) à l'embouchure de l'Areuse.
 
-Animaux
-domestiques
+<sup>3</sup> La navigation sans moteur est autorisée sur le lac de Moron.
 
-Art. 17 1Les animaux domestiques surpris à errer dans les cours d'eau, les
-lacs et les étangs peuvent être saisis par les agents de la police de la faune et
-mis en fourrière aux frais de leur détenteur.
-2
+<sup>4</sup> Les planches à voile sont autorisées sur le lac des Taillères. Le service peut restreindre leur utilisation dans les lieux et aux époques sensibles pour la faune aquatique.
 
-Celui-ci en est immédiatement informé.
+<sup>5</sup> Le service peut accorder des autorisations exceptionnelles pour des raisons d'utilité publique.
 
-3
+# CHAPITRE 3 Pêche
 
-Le service dispose de l'animal si, après avoir été formellement invité à en
-reprendre possession, son détenteur ne s'exécute pas dans le délai fixé.
-Navigation
+## Section 1: Permis de pêche
 
-Art. 1810) 1La navigation est interdite sur l’ensemble des cours d’eau du
-canton, sur les lacs des Taillères et du Loclat, ainsi que sur la Vieille Thielle.
-2
+###### Art. 19[^13] Permis annuel
 
-Est exceptée de l'interdiction la navigation:
+<sup>1</sup> Le permis annuel est délivré selon les modalités suivantes:
 
-a) sur le lac des Brenets, le Doubs dans les eaux dormantes, et la retenue de
-Biaufond;
-b) sur le canal de la Thielle;
-c) à l'embouchure de l'Areuse.
-3
+- a) le requérant remplit le formulaire prévu à cet effet et l’adresse au service, à Couvet;
+- b) si le requérant remplit les conditions prévues pour l’octroi du permis, le service lui adresse un bulletin de versement;
+- c) le requérant s'acquitte du prix du permis au moyen du bulletin de versement qu'il a reçu;
+- d) lorsque le versement a été enregistré et que l’ancien carnet de contrôle lui a été restitué, le service adresse au requérant le permis et un carnet de contrôle dans lequel doit être collé le permis, muni d’une photographie récente et signé par le titulaire.
 
-La navigation sans moteur est autorisée sur le lac de Moron.
+<sup>2</sup> Les formulaires sont à disposition dans les postes de gendarmerie du canton.
 
-9)
-10)
+<sup>3</sup> Chaque pêcheur titulaire d'un permis de pêche annuel reçoit automatiquement le formulaire pour l'année suivante.
 
-4
+###### Art. 20 Autres permis
 
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
-Teneur selon A du 25 mai 2005 (FO 2005 N° 40)
+<sup>1</sup> Les autres permis sont délivrés dans les postes de gendarmerie du canton et dans les autres lieux désignés dans l'arrêté annuel concernant l'exercice de la pêche (ci-après: l'arrêté annuel).
 
-923.101
-4
+<sup>2</sup> Les permis mensuels, hebdomadaires et journaliers sont délivrés à partir du 1<sup>er</sup> avril.
 
-Les planches à voile sont autorisées sur le lac des Taillères. Le service peut
-restreindre leur utilisation dans les lieux et aux époques sensibles pour la
-faune aquatique.
-5
+<sup>3</sup> Les permis de 10 jours à la carte sont valables du 15 juin au 15 septembre. Ils indiquent les jours de pêche.
 
-Le service peut accorder des autorisations exceptionnelles pour des raisons
-d'utilité publique.
+<sup>4</sup> Le permis, dûment signé et muni d'une photographie récente de son titulaire, est fixé par celui-ci au carnet de contrôle.
 
-CHAPITRE 3
-Pêche
-Section 1: Permis de pêche
-Permis annuel
+###### Art. 21 Documents remis
 
-Art. 1911)
+Avec le permis, le pêcheur reçoit gratuitement un carnet de contrôle, ainsi qu'un exemplaire de l'arrêté annuel.
 
-1
+###### Art. 22 Carnet de contrôle
 
-Le permis annuel est délivré selon les modalités suivantes:
+<sup>1</sup> Le pêcheur inscrit immédiatement ses prises dans son carnet de contrôle, en indiquant le lieu, la date, l'heure, l'espèce et la longueur de chacune d'elles.
 
-a) le requérant remplit le formulaire prévu à cet effet et l’adresse au service, à
-Couvet;
-b) si le requérant remplit les conditions prévues pour l’octroi du permis, le
-service lui adresse un bulletin de versement;
-c) le requérant s'acquitte du prix du permis au moyen du bulletin de versement
-qu'il a reçu;
-d) lorsque le versement a été enregistré et que l’ancien carnet de contrôle lui a
-été restitué, le service adresse au requérant le permis et un carnet de
-contrôle dans lequel doit être collé le permis, muni d’une photographie
-récente et signé par le titulaire.
-2
+<sup>2</sup> A la fin de la période de pêche, dans le délai fixé par l'arrêté annuel, le pêcheur remet son carnet de contrôle au service.
 
-Les formulaires sont à disposition dans les postes de gendarmerie du canton.
+<sup>3</sup> Aucun permis ne sera délivré au pêcheur qui n'aura pas remis au service, dûment rempli et signé, le carnet de contrôle de la période précédente.
 
-3
+## Section 2: Exercice de la pêche
 
-Chaque pêcheur titulaire d'un permis de pêche
-automatiquement le formulaire pour l'année suivante.
-Autres permis
+###### Art. 23 Engins autorisés
 
-annuel
+<sup>1</sup> Les seuls engins de pêche dont l'usage est autorisé dans les eaux de l'Etat, à l'exclusion du lac de Neuchâtel, sont:
 
-reçoit
+- a) pour le poisson:
+  - une seule ligne flottante ou au lancer, tenue à la main et munie au maximum de deux hameçons dans les eaux courantes;
+  - deux lignes munies au maximum de deux hameçons chacune dans les eaux dormantes;
+- b) pour l'écrevisse: les cerceaux ou balances, au nombre de dix au maximum par pêcheur.
 
-Art. 20 1Les autres permis sont délivrés dans les postes de gendarmerie du
-canton et dans les autres lieux désignés dans l'arrêté annuel concernant
-l'exercice de la pêche (ci-après: l'arrêté annuel).
-2
+<sup>2</sup> Est en outre interdit l'emploi de toute ligne dont le lest est placé au-dessous du ou des hameçons ou dont les hameçons sont fixés entre le lest et le flotteur dans les eaux courantes.
 
-Les permis mensuels, hebdomadaires et journaliers sont délivrés à partir du
-1er avril.
-3
+<sup>3</sup> Les dispositions particulières de l'arrêté annuel sont réservées.
 
-Les permis de 10 jours à la carte sont valables du 15 juin au 15 septembre. Ils
-indiquent les jours de pêche.
-4
+###### Art. 24 Harponnage
 
-Le permis, dûment signé et muni d'une photographie récente de son titulaire,
-est fixé par celui-ci au carnet de contrôle.
-Documents remis
+<sup>1</sup> Il est interdit de harponner le poisson.
 
-Art. 21 Avec le permis, le pêcheur reçoit gratuitement un carnet de contrôle,
-ainsi qu'un exemplaire de l'arrêté annuel.
+<sup>2</sup> Sont notamment considérés comme harpons les hameçons simples ou multiples dont l'ouverture, mesurée à la hampe de l'ardillon, est supérieure à 15 millimètres.
 
-Carnet de contrôle
+<sup>3</sup> La capture du poisson par d'autres parties du corps que la bouche, au moyen d'hameçons eschés ou non, est assimilée au harponnage.
 
-Art. 22 1Le pêcheur inscrit immédiatement ses prises dans son carnet de
-contrôle, en indiquant le lieu, la date, l'heure, l'espèce et la longueur de
-chacune d'elles.
-2
+###### Art. 25[^14] Appâts
 
-A la fin de la période de pêche, dans le délai fixé par l'arrêté annuel, le
-pêcheur remet son carnet de contrôle au service.
+<sup>1</sup> Il est interdit de pêcher au moyen d'œufs de poissons ou de batraciens, naturels ou artificiels.
 
-11)
+<sup>2</sup> Sous réserve de l'alinéa 3, l'utilisation de poissons d'appât vivants n'est pas autorisée.
 
-Teneur selon A du 25 mai 2005 (FO 2005 N° 40) et A du 12 novembre 2008 (FO 2008 N° 52)
+<sup>3</sup> Toutefois, l'utilisation de poissons d'appât vivants indigènes (présents dans le bassin versant) attachés par la bouche est autorisée pour la pêche aux poissons carnassiers au moyen des engins autorisés (art. 23) dans les eaux suivantes:
 
-5
+- a) lac du Loclat;
+- b) lac des Taillères;
+- c) Vieille Thielle;
+- d) canal de la Thielle.
 
-923.101
-3
+###### Art. 26 Capture d'esches
 
-Aucun permis ne sera délivré au pêcheur qui n'aura pas remis au service,
-dûment rempli et signé, le carnet de contrôle de la période précédente.
+<sup>1</sup> Les titulaires du permis de pêche sont seuls autorisés à capturer des esches.
 
-Section 2: Exercice de la pêche
-Engins autorisés
+<sup>2</sup> Les épuisettes utilisées ne doivent pas avoir un diamètre supérieur à 12 centimètres.
 
-Art. 23 1Les seuls engins de pêche dont l'usage est autorisé dans les eaux
-de l'Etat, à l'exclusion du lac de Neuchâtel, sont:
-a) pour le poisson:
-– une seule ligne flottante ou au lancer, tenue à la main et munie au
-maximum de deux hameçons dans les eaux courantes;
-– deux lignes munies au maximum de deux hameçons chacune dans les
-eaux dormantes;
-b) pour l'écrevisse: les cerceaux ou balances, au nombre de dix au maximum
-par pêcheur.
-2
+<sup>3</sup> Du 30 septembre au 20 février, il est interdit d'entrer dans les eaux de l'Etat pour y capturer des esches.
 
-Est en outre interdit l'emploi de toute ligne dont le lest est placé au-dessous
-du ou des hameçons ou dont les hameçons sont fixés entre le lest et le flotteur
-dans les eaux courantes.
-3
+###### Art. 27 Echanges de poissons capturés
 
-Les dispositions particulières de l'arrêté annuel sont réservées.
+Il est interdit d'échanger contre des plus grands des poissons qui, bien qu'atteignant la longueur minimale requise, n'ont pas été remis à l'eau immédiatement après leur capture.
 
-Harponnage
+###### Art. 28 Conservation des prises
 
-Art. 24
+<sup>1</sup> Les poissons et les écrevisses capturés doivent être déposés dans une poche ou dans un récipient réservé à cet effet.
 
-1
+<sup>2</sup> Si les poissons ou les écrevisses capturés sont déposés dans une poche ou dans un récipient servant à plusieurs pêcheurs, ils doivent être munis d'une marque distinctive.
 
-Il est interdit de harponner le poisson.
+## Section 3: Arrêté annuel
 
-2
+###### Art. 29 Contenu
 
-Sont notamment considérés comme harpons les hameçons simples ou
-multiples dont l'ouverture, mesurée à la hampe de l'ardillon, est supérieure à
-15 millimètres.
-3
+Pour le surplus, le Conseil d'Etat arrête chaque année:
 
-La capture du poisson par d'autres parties du corps que la bouche, au moyen
-d'hameçons eschés ou non, est assimilée au harponnage.
-Appâts
+- a) la durée et les conditions de pêche propres aux différentes espèces de poissons et d'écrevisses, en particulier:
+  - les jours et les heures d'ouverture de la pêche;
+  - les périodes de protection;
+  - les longueurs minimales;
+  - le nombre de prises autorisées;
+  - d'autres prescriptions particulières;
+- b) les espèces de poissons et d'écrevisses dont la pêche est interdite;
+- c) les lieux où la pêche est interdite;
+- d) les restrictions, dans l'intérêt de la pêche, à la navigation et à d'autres activités nautiques dans les cours d'eau, les lacs et les étangs;
+- e) le délai dans lequel le carnet de contrôle doit être remis au service;
+- f) les autres dispositions nécessaires à l'exercice annuel de la pêche.
 
-Art. 2512) 1Il est interdit de pêcher au moyen d'œufs de poissons ou de
-batraciens, naturels ou artificiels.
-2
+# CHAPITRE 4 Société de pêche[^15]
 
-Sous réserve de l'alinéa 3, l'utilisation de poissons d'appât vivants n'est pas
-autorisée.
-3
+###### Art. 30[^16] Société reconnue
 
-Toutefois, l'utilisation de poissons d'appât vivants indigènes (présents dans le
-bassin versant) attachés par la bouche est autorisée pour la pêche aux
-poissons carnassiers au moyen des engins autorisés (art. 23) dans les eaux
-suivantes:
-a) lac du Loclat;
-b) lac des Taillères;
-c) Vieille Thielle;
-d) canal de la Thielle.
-Capture d'esches
+La Fédération neuchâteloise des pêcheurs en rivière (ci-après: la Fédération) est reconnue par l’Etat.
 
-Art. 26 1Les titulaires du permis de pêche sont seuls autorisés à capturer des
-esches.
-2
+###### Art. 31[^17] Subsides
 
-Les épuisettes utilisées ne doivent pas avoir un diamètre supérieur à 12
-centimètres.
-3
+<sup>1</sup> Dans la mesure où elle collabore à l'amélioration des conditions de vie de la faune aquatique, ainsi qu'à la formation des pêcheurs, la Fédération reçoit des subsides de l'Etat.
 
-Du 30 septembre au 20 février, il est interdit d'entrer dans les eaux de l'Etat
-pour y capturer des esches.
-12)
+<sup>2</sup> Ces subsides s'élèvent à 20 francs par permis annuel délivré.
 
-6
+<sup>3</sup> La Fédération adresse chaque année au service un rapport sur l'utilisation des subsides reçus.
 
-Teneur selon A du 4 novembre 2002 (FO 2003 N° 7)
+# CHAPITRE 5 Dispositions finales
 
-923.101
-Echanges de
-poissons capturés
-
-Art. 27 Il est interdit d'échanger contre des plus grands des poissons qui,
-bien qu'atteignant la longueur minimale requise, n'ont pas été remis à l'eau
-immédiatement après leur capture.
-
-Conservation des
-prises
-
-Art. 28 1Les poissons et les écrevisses capturés doivent être déposés dans
-une poche ou dans un récipient réservé à cet effet.
-2
-
-Si les poissons ou les écrevisses capturés sont déposés dans une poche ou
-dans un récipient servant à plusieurs pêcheurs, ils doivent être munis d'une
-marque distinctive.
-
-Section 3: Arrêté annuel
-Contenu
-
-Art. 29 Pour le surplus, le Conseil d'Etat arrête chaque année:
-a) la durée et les conditions de pêche propres aux différentes espèces de
-poissons et d'écrevisses, en particulier:
-–
-–
-–
-–
-–
-
-les jours et les heures d'ouverture de la pêche;
-les périodes de protection;
-les longueurs minimales;
-le nombre de prises autorisées;
-d'autres prescriptions particulières;
-
-b) les espèces de poissons et d'écrevisses dont la pêche est interdite;
-c) les lieux où la pêche est interdite;
-d) les restrictions, dans l'intérêt de la pêche, à la navigation et à d'autres
-activités nautiques dans les cours d'eau, les lacs et les étangs;
-e) le délai dans lequel le carnet de contrôle doit être remis au service;
-f) les autres dispositions nécessaires à l'exercice annuel de la pêche.
-
-CHAPITRE 4
-Société de pêche13)
-Société reconnue
-
-Art. 3014) La Fédération neuchâteloise des pêcheurs en rivière (ci-après: la
-Fédération) est reconnue par l’Etat.
-
-Subsides
-
-Art. 3115) 1Dans la mesure où elle collabore à l'amélioration des conditions de
-vie de la faune aquatique, ainsi qu'à la formation des pêcheurs, la Fédération
-reçoit des subsides de l'Etat.
-2
-
-Ces subsides s'élèvent à 20 francs par permis annuel délivré.
-
-3
-
-La Fédération adresse chaque année au service un rapport sur l'utilisation
-des subsides reçus.
-
-13)
-
-Teneur selon A du 25 mai 2005 (FO 2005 N° 40)
-Teneur selon A du 25 mai 2005 (FO 2005 N° 40)
-15)
-Teneur selon A du 25 mai 2005 (FO 2005 N° 40)
-14)
-
-7
-
-923.101
-CHAPITRE 5
-Dispositions finales
-Abrogation du droit Art. 32
-antérieur
+###### Art. 32 Abrogation du droit antérieur
 
 Sont abrogés:
 
-a) le règlement d'exécution de la loi cantonale sur la pêche, du 25 juillet
-197816);
-b) le règlement concernant l'exercice de la pêche dans les eaux frontières et
-dans la Vieille Thielle, du 21 décembre 197917);
-c) l'arrêté concernant l'exercice de la pêche dans les eaux limitrophes du
-Doubs, du 23 décembre 199218).
-Entrée en vigueur
+- a) le règlement d'exécution de la loi cantonale sur la pêche, du 25 juillet 1978[^18];
+- b) le règlement concernant l'exercice de la pêche dans les eaux frontières et dans la Vieille Thielle, du 21 décembre 1979[^19];
+- c) l'arrêté concernant l'exercice de la pêche dans les eaux limitrophes du Doubs, du 23 décembre 1992[^20].
 
-Art. 33
+###### Art. 33 Entrée en vigueur
 
-1
+<sup>1</sup> Le présent règlement entre en vigueur le 1<sup>er</sup> janvier 1998.
 
-Le présent règlement entre en vigueur le 1er janvier 1998.
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-16)
-
-RLN VII 75
-RLN VII 505
-18)
-RLN XVI 641
-17)
-
-8
+[^1]: [1]§FO 1997 No 86
+[^2]: RSN 923.10
+[^3]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1<sup>er</sup> août 2013.
+[^4]: Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+[^5]: Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+[^6]: RSN 561.100
+[^7]: Teneur selon A du 25 mai 2005 (FO 2005 N° 40)
+[^8]: Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+[^9]: Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+[^10]: Introduit par A du 29 octobre 2003 (FO 2003 N° 84) et modifié par A du 12 novembre 2008 (FO 2008 N° 52)
+[^11]: Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
+[^12]: Teneur selon A du 25 mai 2005 (FO 2005 N° 40)
+[^13]: Teneur selon A du 25 mai 2005 (FO 2005 N° 40) et A du 12 novembre 2008 (FO 2008 N° 52)
+[^14]: Teneur selon A du 4 novembre 2002 (FO 2003 N° 7)
+[^15]: Teneur selon A du 25 mai 2005 (FO 2005 N° 40)
+[^16]: Teneur selon A du 25 mai 2005 (FO 2005 N° 40)
+[^17]: Teneur selon A du 25 mai 2005 (FO 2005 N° 40)
+[^18]: RLN VII 75
+[^19]: RLN VII 505
+[^20]: RLN XVI 641
