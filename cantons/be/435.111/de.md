@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/114700/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/114715/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -90,11 +90,7 @@ Vereinigung der Fachpersonen der Berner Berufs-, Studien- und Laufbahnberatung (
 beratender Stimme Einsitz in den Berufsbildungsrat nehmen.
 Art. 5
 2. Organisationen
-1 Mitarbeiterinnen und Mitarbeiter der Erziehungsdirektion, der Volkswirtschaftsdirektion, der
-
-Gesundheits- und Fürsorgedirektion sowie je eine Vertretung der Lehrervereinigungen und der
-Vereinigung der Fachpersonen der Berner Berufs-, Studien- und Laufbahnberatung (VBB) können mit
-beratender Stimme Einsitz in den Berufsbildungsrat nehmen.
+1 Der Berufsbildungsrat konstituiert sich selbst. Er bestimmt ein Präsidium und ein Vizepräsidium.
 2 Das Mittelschul- und Berufsbildungsamt führt das Sekretariat und bereitet die Geschäfte des
 
 Berufsbildungsrats vor.
@@ -152,9 +148,9 @@ Soweit die nachfolgenden Aufgaben am Standort Biel erfüllt werden, ist ein ange
 Leistungsangebot in französischer Sprache sicherzustellen.
 2. Grundbildung
 2.1 Allgemeine Bestimmungen
-
 Art. 10
 Zuständigkeit für den französischsprachigen Kantonsteil
+
 1 Soweit nachfolgend die Abteilungen Betriebliche Bildung bzw. Berufsfachschulen für zuständig erklärt
 
 werden, ist für den Berner Jura die französischsprachige Abteilung zuständig.
@@ -240,7 +236,6 @@ Gesamtangebot an Ausbildungsplätzen auf der Sekundarstufe II.
 Brückenangebote fest.
 Art. 14 [Fassung vom 8. 4. 2009]
 2. Schulort
-
 1 Die Lernenden besuchen grundsätzlich
 
 a
@@ -432,6 +427,7 @@ oder wenn der Bildungserfolg in Frage gestellt ist,
 
 m den Entscheid über einen Profil- und Berufswechsel bei Uneinigkeit unter den
 Lehrvertragsparteien und
+
 n
 
 den Entscheid über eine fachkundige individuelle Begleitung in der zweijährigen Grundbildung
@@ -497,9 +493,9 @@ einschlägige Berufserfahrung mit Führungsfunktion in einem entsprechenden Betr
 4 Die Bildungsbewilligung kann widerrufen werden, wenn gesetzliche Pflichten verletzt werden, die
 
 Ausbildung ungenügend ist, damit verbundene Auflagen nicht eingehalten werden oder die
-
 Voraussetzungen nicht mehr erfüllt sind.
 Art. 27
+
 Bildungsdauer, Überschreitung der bewilligten Höchstzahl
 1 Die Verkürzung oder Verlängerung der Bildungsdauer richtet sich nach Artikel 18 Absatz 1 und Artikel
 
@@ -558,10 +554,10 @@ wird.
 
 Berufsfachschule benutzt werden.
 Art. 33
-
 3. Befreiung
 Die Abteilung Betriebliche Bildung des Mittelschul- und Berufsbildungsamts kann auf Gesuch eines
 Lehrbetriebs hin Lernende vom Besuch eines überbetrieblichen Kurses befreien, wenn die Bildungsinhalte
+
 in einem betrieblichen Bildungszentrum oder in einer Lehrwerkstätte vermittelt werden.
 2.4. Berufsfachschulen
 2.4.1 Allgemeine Bestimmungen
@@ -641,6 +637,7 @@ den Erlass weiterer Reglemente. [Eingefügt am 28. 3. 2007]
 2 Es wird von der Erziehungsdirektion genehmigt.
 
 Art. 38a [Eingefügt am 20. 6. 2012]
+
 Vom Kanton subventionierte private Berufsfachschulen
 Vom Kanton subventionierte private Berufsfachschulen können im Schulreglement von den
 Bestimmungen dieser Verordnung und ihrer Ausführungserlasse abweichen hinsichtlich
@@ -783,7 +780,6 @@ Pools
 Das Nähere zum Schulleitungspool, zum Schulpool sowie zum Informatikpool gemäss Artikel 91 bis 93
 LAV [Fassung vom 28. 3. 2007] wird im Anhang 1 geregelt.
 Art. 48
-
 Konferenz der Berufsfachschulen des Kantons Bern (KBB)
 1 Die Schulleitungen von Berufsfachschulen und höheren Fachschulen mit Leistungsvereinbarung oder
 
@@ -855,8 +851,8 @@ Art. 52
 
 oder des ganzen Unterrichts dispensieren, wenn damit das Bestehen der Abschlussprüfung nicht
 gefährdet ist.
-
 Art. 53
+
 4. Leistungen
 1 In den in der Regel halbjährlichen Zeugnissen werden die Leistungen der Lernenden durch die
 
@@ -922,8 +918,8 @@ sie nicht eine Vollzeitausbildung gemäss Artikel 63 oder 64 besuchen.
 3 Lernende aus Kantonen, mit denen keine Vereinbarung über gegenseitige Schulgeldbeiträge besteht,
 
 entrichten eine Schulgebühr gemäss dem jeweiligen Ansatz der geltenden interkantonalen
-
 Vereinbarungen zuzüglich allfälliger Schul- und Kursgebühren.
+
 Art. 58
 9. Ausserkantonaler Schulbesuch
 1 Die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts weist Lernende einer
@@ -981,9 +977,9 @@ durchzuführen.
 schulische Voraussetzungen nachweisen.
 Art. 65
 3. Aufnahmeverfahren, Promotion und Abschlussprüfung
-
 Die Erziehungsdirektion regelt das Weitere zum Aufnahmeverfahren, die Promotion und die
 Abschlussprüfung durch Verordnung.
+
 2.4.3 Berufsmaturität
 Art. 66
 Angebot
@@ -1062,9 +1058,9 @@ Berufsmaturitätslehrgänge führen, nehmen mit beratender Stimme an den Sitzung
 4 In der KBMK sind die Geschlechter ausgewogen vertreten.
 
 Art. 70
-
 2. Organisation
 1 Die KBMK konstituiert sich selbst.
+
 2 Die Abteilung Berufsfachschulen des Mittelschul- und Berufsbildungsamts führt das Sekretariat und
 
 bereitet die Geschäfte der KBMK vor.
@@ -1431,7 +1427,8 @@ geführt werden.
 3.3 Bildungsgänge an einer höheren Fachschule
 Art. 92 [Fassung vom 20. 6. 2012]
 Anwendbares Recht
-Die Bestimmungen für die Berufsfachschulen von Artikel 37 bis 42, 45 bis 49 und 54 bis 59 gelten für die
+1 Die Bestimmungen für die Berufsfachschulen von Artikel 37 bis 42, 45 bis 49 und 54 bis 59 gelten für die
+
 höheren Fachschulen sinngemäss, sofern das Studienreglement nichts Abweichendes regelt.
 2 Die subventionierten höheren Fachschulen können auf den Erlass eines Schulreglements verzichten,
 
