@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "503.1"
 title: "Règlement d'administration des établissements et installations militaires du canton de Neuchâtel"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/58429/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58430/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11048"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ d'administration des établissements et installations
 militaires du canton de Neuchâtel
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat, du 23 juin 19241);
@@ -36,9 +37,10 @@ b) les magasins de munitions et d'explosifs;
 c) les casernes et leurs dépendances;
 d) les places d'exercice et de tir.
 Art. 23) Placés sous le contrôle et la haute surveillance du chef du
-Département de la justice, de la sécurité et des finances, les établissements et
-installations militaires du canton de Neuchâtel sont administrés par l'intendant
-des établissements et installations militaires de Colombier.
+Département de la justice, de la sécurité et de la culture (ci-après: le
+département), les établissements et installations militaires du canton de
+Neuchâtel sont administrés par l'intendant des établissements et installations
+militaires de Colombier.
 
 II. Direction
 Art. 34) 1L'intendant des établissements et installations militaires de
@@ -54,14 +56,16 @@ ses ordres.
 En ce qui concerne la place d'armes de Colombier et tout ce qui en dépend, il
 représente l'autorité cantonale dans ses relations avec les autorités militaires
 de la Confédération ou avec des tiers.
-
 RLN IX 8
 1)
 RSN 152.100; actuellement L du 22 mars 1983
 2)
 RSN 152.510; actuellement L du 28 juin 1995
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 4)
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 
@@ -83,7 +87,7 @@ Art. 4 Sous réserve des dispositions du présent règlement, le personnel
 d'administration, le personnel d'exploitation et les membres du personnel
 auxiliaire sont soumis aux prescriptions légales et réglementaires concernant
 le personnel nommé de l'Etat et les membres du personnel auxiliaire de l'Etat.
-Art. 55)
+Art. 5
 
 1
 
@@ -93,18 +97,18 @@ Le personnel d'administration est nommé par le Conseil d'Etat.
 
 Le personnel d'exploitation est nommé, sur la proposition de l'intendant des
 établissements et installations militaires de Colombier, par le chef du
-Département de la justice, de la sécurité et des finances.
-Art. 66) Les membres du personnel auxiliaire sont engagés et leurs fonctions
+département.
+Art. 65) Les membres du personnel auxiliaire sont engagés et leurs fonctions
 sont résiliées:
 a) conformément aux articles 95 à 102 du règlement d'application, pour le
 personnel de l'Etat, de la loi concernant le statut général du personnel
-relevant du budget de l'Etat, du 14 juillet 19827), s'il s'agit de personnel
+relevant du budget de l'Etat, du 14 juillet 19826), s'il s'agit de personnel
 d'administration;
 b) par l'intendant des établissements et installations militaires de Colombier,
 s'il s'agit de personnel d'exploitation.
-Art. 78) 1L'horaire du travail est établi, sous réserve de la ratification du chef
-du Département de la justice, de la sécurité et des finances, par l'intendant des
-établissements et installations militaires de Colombier.
+Art. 7 1L'horaire du travail est établi, sous réserve de la ratification du chef du
+département, par l'intendant des établissements et installations militaires de
+Colombier.
 2
 
 Les heures de travail supplémentaires accomplies pendant un jour ouvrable
@@ -123,32 +127,27 @@ Les heures de travail supplémentaires accomplies le dimanche, un jour ou un
 demi-jour férié légal sont rétribuées au tarif horaire augmenté de 50%.
 Art. 8 1En cas de déplacement de service à l'intérieur du canton, le personnel
 a droit aux indemnités prévues pour le personnel de l'Etat.
-
-5)
-6)
-7)
-8)
-
-2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-RSN 152.511; actuellement R du 15 janvier 1996
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-
-503.1
 2
 
 En cas de déplacement de service à l'extérieur du canton, le personnel a droit
 aux indemnités fixées par le tarif fédéral.
-Art. 99) Le personnel d'exploitation peut être appelé par l'intendant des
+5)
+6)
+
+2
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+RSN 152.511; actuellement R du 15 janvier 1996
+
+503.1
+Art. 97) Le personnel d'exploitation peut être appelé par l'intendant des
 établissements et installations militaires de Colombier à effectuer n'importe
 quel travail découlant de l'administration des établissements et installations
 militaires du canton de Neuchâtel, même si ce travail n'a aucun rapport avec la
 fonction pour laquelle il a été engagé.
 
 IV. Police des ateliers
-Art. 1010) 1La police des ateliers fait l'objet d'ordres de service établis par
+Art. 108) 1La police des ateliers fait l'objet d'ordres de service établis par
 l'intendant des établissements et installations militaires de Colombier.
 2
 
@@ -157,23 +156,20 @@ Les chefs d'ateliers ou d'équipes sont responsables de leur exécution.
 V. Dispositions finales
 Art. 11 Sont abrogés:
 a) le règlement d'administration des établissements et installations militaires
-du canton de Neuchâtel, du 10 avril 195611);
-b) 12)
-Art. 1213) Le Département de la justice, de la sécurité et des finances est
-chargé de l'exécution du présent règlement, qui entre en vigueur avec effet au
-1er août 1982, fera l'objet d'un avis dans la Feuille officielle et sera inséré au
-Recueil de la législation neuchâteloise.
+du canton de Neuchâtel, du 10 avril 19569);
+b) 10)
+Art. 12 Le département est chargé de l'exécution du présent règlement, qui
+entre en vigueur avec effet au 1er août 1982, fera l'objet d'un avis dans la
+Feuille officielle et sera inséré au Recueil de la législation neuchâteloise.
 
+7)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 9)
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-11)
 RLN II 614
-12)
-Abrogée par A du 24 mai 2006 (FO 2006 N° 39)
-13)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
 10)
+Abrogée par A du 24 mai 2006 (FO 2006 N° 39)
+8)
 
 3
