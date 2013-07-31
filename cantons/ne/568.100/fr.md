@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "568.100"
 title: "Arrêté d'exécution du concordat sur les entreprises de sécurité"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/61296/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61298/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11584"
 format: "pdf"
 ---
@@ -19,15 +19,12 @@ d'exécution du concordat sur les entreprises de sécurité
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-1)
-
-vu le concordat du 18 octobre 1996 sur les entreprises de sécurité ;
+vu le concordat du 18 octobre 1996 sur les entreprises de sécurité1);
 vu le décret du 3 février 1998, portant adhésion au concordat du 18 octobre
-2)
-1996 sur les entreprises de sécurité;
+19962) sur les entreprises de sécurité;
 sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
 de la santé et de la sécurité,
 arrête:
@@ -40,22 +37,17 @@ Article premier3) 1Le présent arrêté règle l'exécution du concordat du
 2
 
 Il soumet en outre à autorisation, conformément à l'article 5, alinéa 2, du
-concordat, l'engagement des personnes chargées de maintenir l'ordre dans
-les établissements publics.
+concordat, l'engagement des personnes chargées de maintenir l'ordre dans les
+établissements publics.
 Autorités
 compétentes
 
-4)
-
-1
-
-Art. 2
-Le Département de la justice, de la sécurité et des finances est
-chargé de l'application du concordat.
+Art. 24) 1Le Département de la justice, de la sécurité et de la culture (ci-après:
+le département) est chargé de l'application du concordat.
 2
 
-La police cantonale est l'autorité compétente pour exécuter les dispositions
-du concordat.
+La police cantonale est l'autorité compétente pour exécuter les dispositions du
+concordat.
 Compétences
 
 Art. 35) La police cantonale est notamment compétente pour:
@@ -68,8 +60,7 @@ matériel ainsi que le port d'armes;
 d) organiser l'examen, conformément aux directives émises par la
 Commission concordataire, sur la connaissance de la profession et de la
 législation en la matière et statuer sur les résultats de celui-ci;
-e) reconnaître les autorisations ou les certificats de capacité délivrés par les
-cantons non concordataires;
+
 o
 
 FO 1998 N 97
@@ -80,13 +71,18 @@ RSN 568.1
 3)
 Teneur selon A du 30 août 2004 (FO 2004 N° 68)
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 5)
 Teneur selon A du 30 août 2004 (FO 2004 N° 68)
 
 1
 
 568.100
+e) reconnaître les autorisations ou les certificats de capacité délivrés par les
+cantons non concordataires;
 f) tenir un registre concernant l'état du personnel et des chiens des
 entreprises de sécurité et transmettre aux entreprises de sécurité
 d'éventuels renseignements de police concernant leurs agents, dans les
@@ -194,25 +190,20 @@ produire
 
 Art. 613)
 
-Pièces officielles à Art. 714)
+Pièces officielles à
 produire
-15)
+
+Art. 714)
 
 Cas particuliers
 
-Art. 8
+Art. 815)
 
 Examen
 
-Art. 9
-L'examen pour responsable d'entreprise ou chef de succursale est
+Art. 916) 1L'examen pour responsable d'entreprise ou chef de succursale est
 organisé par la police cantonale au moins une fois par année. Si nécessaire, le
 candidat peut être inscrit à la session d'un autre canton concordataire.
-
-16)
-
-1
-
 2
 
 Le contenu, le barème et les conditions de réussite de l'examen sont réglés
@@ -226,12 +217,7 @@ concordataires.
 Renouvellement
 des autorisations
 
-17)
-
-1
-
-Art. 10
-Lors du renouvellement des autorisations, le titulaire doit fournir à
+Art. 1017) 1Lors du renouvellement des autorisations, le titulaire doit fournir à
 l'autorité les renseignements et documents actualisés au moyen des formules
 spécifiques établies par la Commission concordataire.
 2
@@ -245,10 +231,7 @@ moins 4 mois avant l'échéance de l'autorisation.
 Cessation
 d'activité
 
-18)
-
-Art. 10a
-Les responsables d'entreprises de sécurité et les exploitants
+Art. 10a18) Les responsables d'entreprises de sécurité et les exploitants
 d'établissements publics doivent annoncer à la police cantonale, sur les
 formules prévues à cet effet, la cessation d'activité du responsable de
 l'entreprise, du chef de succursale, d'un agent de sécurité, d'un maître-chien
@@ -257,6 +240,7 @@ ou d'un chien.
 
 Teneur selon A du 30 août 2004 (FO 2004 N° 68)
 Abrogé par A du 30 août 2004 (FO 2004 N° 68)
+14)
 Abrogé par A du 30 août 2004 (FO 2004 N° 68)
 15)
 Abrogé par A du 30 août 2004 (FO 2004 N° 68)
@@ -267,7 +251,6 @@ Teneur selon A du 30 août 2004 (FO 2004 N° 68)
 18)
 Introduit par A du 30 août 2004 (FO 2004 N° 68)
 13)
-14)
 
 3
 
@@ -288,8 +271,8 @@ personnes et des chiens soumis au concordat et autorisés dans le canton.
 
 La police cantonale communique aux autorités compétentes des cantons
 concordataires tout fait pouvant entraîner le retrait d'une autorisation ainsi que
-toute autre décision prise à leur égard, conformément à l'article 14, alinéa 1,
-du concordat.
+toute autre décision prise à leur égard, conformément à l'article 14, alinéa 1, du
+concordat.
 3
 
 L'inventaire des chiens est remis à la police cantonale par le responsable de
@@ -366,15 +349,10 @@ et A du 14 janvier 2009 (FO 2009 N° 2)
 568.100
 Voies de droit
 
-21)
-
-1
-
-Art. 13
-Les décisions prises en application du concordat et du présent
-arrêté peuvent faire l'objet d'un recours au Département de la justice, de la
-sécurité et des finances, puis au Tribunal cantonal, conformément à la loi sur
-la procédure et la juridiction administratives, du 27 juin 197922).
+Art. 1321) 1Les décisions prises en application du concordat et du présent
+arrêté peuvent faire l'objet d'un recours au département, puis au Tribunal
+cantonal, conformément à la loi sur la procédure et la juridiction
+administratives, du 27 juin 197922).
 2
 
 Les décisions concernant le résultat d'examens sont sujettes à réclamation
@@ -399,9 +377,7 @@ Art. 15
 
 1
 
-er
-
-Le présent arrêté entre en vigueur le 1 janvier 1999.
+Le présent arrêté entre en vigueur le 1er janvier 1999.
 
 2
 
