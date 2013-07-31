@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "801.100"
 title: "Règlement concernant l'exercice des professions médicales universitaires et des autres professions de la santé"
 lang: "fr"
-version: "2012-11-14"
-source: "https://www.lexfind.ch/tolv/62798/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62800/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11905"
 format: "pdf"
 ---
@@ -16,10 +16,11 @@ mars
 
 Règlement
 concernant l'exercice des professions médicales
-universitaires et des autres professions de la santé 1)
+universitaires et des autres professions de la santé1)
 
 Etat au
-14 novembre 2012
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 52 à 73 de la loi de santé, du 6 février 19952);
@@ -61,12 +62,14 @@ o) technicien-dentiste.
 1)
 
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-FO 1998 No 18
+o
+FO 1998 N 18
 2)
 RSN 800.1
 3)
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10) et A du 14 décembre 2011 (FO 2011 N°
-50) avec effet au 1er janvier 2012
+er
+50) avec effet au 1 janvier 2012
 
 1
 
@@ -76,8 +79,8 @@ Principe
 Art. 1a4) 1Toute personne qui entend exercer à titre indépendant ou
 dépendant une activité relevant des professions médicales universitaires ou
 des autres professions de la santé doit être, sauf exception, au bénéfice d'une
-autorisation délivrée par le Département de la santé et des affaires sociales
-(ci-après: le département).
+autorisation délivrée par le Département des finances et de la santé (ci-après:
+le département).
 2
 
 L'autorisation peut être refusée à la personne qui ne remplit pas les conditions
@@ -131,17 +134,19 @@ professionnelle
 
 Art. 37) 1En matière de qualification professionnelle, l'équivalence des titres
 est appréciée en fonction du programme et de la durée de la formation suivie.
-
 4)
+
 5)
 6)
-7)
 
 2
 
+Introduit par A du 9 mars 2009 (FO 2009 N° 10). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 Introduit par A du 9 mars 2009 (FO 2009 N° 10)
-Introduit par A du 9 mars 2009 (FO 2009 N° 10)
-Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
 
 801.100
@@ -214,19 +219,22 @@ interdite.
 
 Par publicité, on entend les annonces ou réclames dans les médias (presse,
 radio, télévision, cinéma, supports informatiques divers) ainsi que par voie
-d'enseignes, d'affiches, de prospectus, de circulaires, de communiqués,
-d'articles ou d'autres moyens analogues.
-8)
+
+7)
 
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
+9)
+Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
 10)
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-9)
+8)
 
 3
 
 801.100
+d'enseignes, d'affiches, de prospectus, de circulaires, de communiqués,
+d'articles ou d'autres moyens analogues.
 Responsabilité
 civile
 
@@ -308,10 +316,6 @@ c) dispense
 
 Art. 12 1Les associations peuvent dispenser du service de garde certaines
 catégories de praticiens, notamment pour des raisons d'âge ou de fonction.
-2
-
-Elles peuvent en outre accorder des dispenses individuelles pour de justes
-motifs.
 
 11)
 12)
@@ -322,6 +326,10 @@ Introduit par A du 9 mars 2009 (FO 2009 N° 10)
 Abrogé par A du 9 mars 2009 (FO 2009 N° 10)
 
 801.100
+2
+
+Elles peuvent en outre accorder des dispenses individuelles pour de justes
+motifs.
 Sort des dossiers
 a) en cas de
 cessation
@@ -412,7 +420,7 @@ santé
 
 Art. 18a18) Conformément à l'article 74 de la loi de santé (LS), du 6 février
 1995, le département soutient financièrement, sous forme d'indemnités au
-sens de l'article 3, alinéa 1, lettre a de la loi sur les subventions (LSub), du 1 er
+sens de l'article 3, alinéa 1, lettre a de la loi sur les subventions (LSub), du 1er
 février 199919), l'organisation neuchâteloise du monde du travail santé-social
 (OrTra santé-social), en vue de promouvoir et de soutenir les professions de la
 santé.
@@ -473,12 +481,12 @@ Art. 22a21) 1L'autorisation de pratiquer dans le canton en qualité de
 chiropraticien confère à son titulaire le droit d'examiner, diagnostiquer,
 18)
 
-Introduit par A du 20 avril 2011 (FO 2011 N° 17) avec effet rétroactif au 1er janvier 2011
+er
+
+Introduit par A du 20 avril 2011 (FO 2011 N° 17) avec effet rétroactif au 1 janvier 2011
 RSN 601.8
 20)
 Teneur selon A du 9 mars 2009 (FO 2009 N° 10)
-21)
-Introduit par A du 9 mars 2009 (FO 2009 N° 10)
 19)
 
 6
@@ -550,6 +558,9 @@ Titre requis
 Art. 27 L'autorisation de pratiquer en qualité de bandagiste-orthopédiste est
 accordée aux personnes titulaires du certificat fédéral de capacité ou d'un
 autre titre jugé équivalent par le département.
+21)
+
+Introduit par A du 9 mars 2009 (FO 2009 N° 10)
 
 7
 
@@ -695,7 +706,7 @@ s'agit de défauts importants pris en charge par le canton conformément au
 règlement transitoire d’exécution de la loi fédérale concernant l’adoption et la
 modification d’actes dans le cadre de la réforme de la péréquation financière et
 de la répartition des tâches entre la Confédération et les cantons (RPT) en
-matière de formation scolaire spéciale (REFOSCOS), du 19 décembre 2007 25).
+matière de formation scolaire spéciale (REFOSCOS), du 19 décembre 200725).
 Titre requis
 
 Art. 42 L'autorisation de pratiquer en qualité de logopédiste-orthophoniste est
@@ -764,7 +775,8 @@ RSN 410.131.6
 er
 Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
 27)
-Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
+er
+Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
 26)
 
 10
@@ -781,7 +793,7 @@ Conférence suisse des directrices et directeurs cantonaux de la santé.
 Disposition
 transitoire
 
-Art. 47c29) Les ostéopathes qui exercent déjà leur profession au 1 er janvier
+Art. 47c29) Les ostéopathes qui exercent déjà leur profession au 1er janvier
 2012 peuvent continuer à pratiquer sans autorisation jusqu'au 31 décembre
 2012.
 
@@ -840,7 +852,8 @@ prévention.
 er
 
 Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
-Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 er janvier 2012
+er
+Introduit par A du 14 décembre 2011 (FO 2011 N° 50) avec effet au 1 janvier 2012
 
 11
 
@@ -1000,7 +1013,7 @@ c) le règlement sur l'exercice de la chiropratique et des professions médicale
 auxiliaires, du 3 septembre 195235);
 d) le règlement concernant l'exercice de la profession de sage-femme, du 23
 juin 196136);
-e) le règlement concernant les techniciens dentistes, du 21 octobre 1952 37);
+e) le règlement concernant les techniciens dentistes, du 21 octobre 195237);
 f) les articles 7 à 9 du règlement provisoire d'exécution de la loi de santé, du
 31 janvier 199638).
 Entrée en vigueur
@@ -1104,7 +1117,7 @@ PREMIERE PARTIE: PROFESSIONS MEDICALES
 UNIVERSITAIRES
 Médecin ...........................................................................................
 Médecin-dentiste ..............................................................................
-Médecin-vétérinaire ..........................................................................
+Médecin-vétérinaire .........................................................................
 Pharmacien ......................................................................................
 Chiropraticien ...................................................................................
 
