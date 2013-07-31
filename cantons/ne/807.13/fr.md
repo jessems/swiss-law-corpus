@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "807.13"
 title: "Règlement d'application des prescriptions fédérales sur la lutte contre la tuberculose"
 lang: "fr"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/58279/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58281/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11022"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ tuberculose
 
 Etat au
 er
-1 juillet 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la lutte contre la tuberculose, du 13 juin 19281), (désignée
@@ -44,21 +44,16 @@ Sont réservées les dispositions fédérales et cantonales concernant la lutte
 contre les maladies transmissibles de l'homme.
 Surveillance
 
-4)
-
-1
-
-Art. 2
-L'application de la législation sur la lutte contre la tuberculose
-s'effectue sous la direction et la surveillance du Département de la santé et
-des affaires sociales (ci-après: le département).
+Art. 24) 1L'application de la législation sur la lutte contre la tuberculose
+s'effectue sous la direction et la surveillance du Département des finances et
+de la santé (ci-après: le département).
 2
 
 Ce dernier approuve les statuts de la Ligue cantonale neuchâteloise contre la
 tuberculose et les maladies pulmonaires.
 Organes
 
-Art. 35)
+Art. 3
 
 1
 
@@ -71,7 +66,7 @@ c) les commissions locales de salubrité publique.
 2
 
 Pour l'exécution des mesures à prendre dans les écoles, la collaboration du
-Département de l'éducation, de la culture et des sports peut être requise.
+Département de l'éducation et de la famille peut être requise.
 
 o
 
@@ -83,14 +78,14 @@ RS 818.102.1
 3)
 RSN 800.1
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-5)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 807.13
-
 II. Service de la santé publique
 Compétence
 
@@ -105,8 +100,8 @@ besoin, à des contrôles;
 d) s'assurer que les dispositions prévues par les législations fédérale et
 cantonale sur la lutte contre la tuberculose sont appliquées correctement;
 e) tenir à jour le ficher des cas de tuberculose et s'assurer que les mesures
-thérapeutiques et prophylactiques concernant les malades et leur
-entourage ont été prises et sont suivies. Intervenir se cela n'est pas le cas;
+thérapeutiques et prophylactiques concernant les malades et leur entourage
+ont été prises et sont suivies. Intervenir se cela n'est pas le cas;
 f) répartir la subvention cantonale budgétisée en fonction des mandats qu'il a
 donnés relatifs à la lutte et à la surveillance de la tuberculose;
 g) dénoncer les infractions à la loi fédérale ou au présent règlement;
@@ -119,9 +114,7 @@ statistiques.
 III. Ligues
 Mandat
 
-1
-
-Art. 6 La LNT effectue les mandats qui lui sont confiés par le service,
+Art. 6 1La LNT effectue les mandats qui lui sont confiés par le service,
 relevant de la lutte contre la tuberculose ou la prévention des maladies
 pulmonaires.
 2
@@ -158,9 +151,9 @@ du contrôle ou lors de contrôle d'entourage.
 2
 
 807.13
-1
-
 Art. 8
+
+1
 
 La LNT doit être à même:
 
@@ -177,9 +170,9 @@ rapport d'activités complété par ses statistiques et ses comptes.
 IV. Commissions locales de salubrité publique
 Attributions
 
-Art. 10 Les commissions locales de salubrité publique ont, en matière de
-lutte contre la tuberculose, les attributions et fonctions prévues par le
-règlement concernant leur activité.
+Art. 10 Les commissions locales de salubrité publique ont, en matière de lutte
+contre la tuberculose, les attributions et fonctions prévues par le règlement
+concernant leur activité.
 
 V. Mesures à prendre dans les écoles et établissements destinés à
 l'enfance et à la jeunesse
@@ -191,9 +184,9 @@ d'instruction ou tous locaux dans lesquels des mineurs reçoivent un
 enseignement collectif prodigué de manière régulière.
 2
 
-Cet enseignement peut revêtir les formes les plus diverses et porter sur
-toutes matières, notamment les activités artistiques, culturelles, corporelles et
-de loisir.
+Cet enseignement peut revêtir les formes les plus diverses et porter sur toutes
+matières, notamment les activités artistiques, culturelles, corporelles et de
+loisir.
 Etablissements
 
 Art. 12 En plus de ceux définis à l'article 29, alinéa 1, de l'ordonnance, sont
@@ -208,15 +201,13 @@ protection de
 l'adulte et de la
 jeunesse
 
-Art. 13 Les obligations et mesures prescrites aux articles 40 et 41, alinéa 2,
+Art. 135) Les obligations et mesures prescrites aux articles 40 et 41, alinéa 2,
 de l'ordonnance, incombent au service de protection de l'adulte et de la
 jeunesse.
 
 Mesures
 
 Art. 14
-
-6)
 
 1
 
@@ -226,8 +217,10 @@ La surveillance médicale:
 a) pour les écoles et établissements définis aux articles 28, alinéa 1, et 29,
 alinéa 1, de l'ordonnance, par le médecin des écoles ou le médecin
 désigné par l'organe de direction;
-
-6)
+b) pour les écoles et établissements définis aux articles 11 et 12 du présent
+règlement, par un médecin responsable désigné par l'école ou
+l'établissement, autorisé à pratiquer dans le canton.
+5)
 
 er
 
@@ -236,9 +229,6 @@ Teneur selon A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
 3
 
 807.13
-b) pour les écoles et établissements définis aux articles 11 et 12 du présent
-règlement, par un médecin responsable désigné par l'école ou
-l'établissement, autorisé à pratiquer dans le canton.
 2. s'adresse:
 à certains élèves, enfants, provenant de pays à haute endémie
 tuberculeuse dont la liste est établie par le service.
@@ -257,12 +247,12 @@ soumises à
 surveillance
 médicale
 
-Art. 15 1Sont tenus de se soumettre à un contrôle périodique de dépistage
-de la tuberculose dont la nature et la fréquence sont régies par les directives
-du service, les professions suivantes:
-a) le personnel médical et paramédical des hôpitaux, des cliniques, de
-certains cabinets médicaux considérés à risques, ainsi que ceux des
-laboratoires de microbiologie et de pathologie;
+Art. 15 1Sont tenus de se soumettre à un contrôle périodique de dépistage de
+la tuberculose dont la nature et la fréquence sont régies par les directives du
+service, les professions suivantes:
+a) le personnel médical et paramédical des hôpitaux, des cliniques, de certains
+cabinets médicaux considérés à risques, ainsi que ceux des laboratoires de
+microbiologie et de pathologie;
 b) le personnel médical, paramédical et auxiliaire médical des homes et des
 établissements spécialisés pour personnes âgées;
 c) le personnel des foyers de requérants d'asile;
@@ -278,8 +268,8 @@ médicale
 
 Art. 16 Sont également tenus à un contrôle:
 a) les pensionnaires des homes et des établissements pour personnes âgées;
-b) les requérants d'asile ne pouvant attester d'un contrôle obligatoire à l'un
-des postes frontières en Suisse;
+b) les requérants d'asile ne pouvant attester d'un contrôle obligatoire à l'un des
+postes frontières en Suisse;
 c) à leur immatriculation, les élèves et étudiants provenant de zones à haute
 endémie tuberculeuse ne pouvant attester d'un contrôle récent;
 d) les prisonniers et les personnes toxicodépendantes placées en vertu d'une
@@ -292,15 +282,13 @@ Art. 17 Les organes responsables du contrôle sont:
 2. le médecin scolaire pour les élèves des écoles dont il a charge;
 3. la LNT pour toutes les autres personnes visées aux articles 15 et 16. Sur
 demande, la LNT peut être sollicitée pour l'un ou l'autre des contrôles.
+Art. 18 1Les directives du service peuvent, en outre, soumettre d'autres
+groupes de personnes en cas d'apparition de nouveaux risques
+épidémiologiques, aux dispositions des articles 15 et 16.
 
 4
 
 807.13
-1
-
-Art. 18 Les directives du service peuvent, en outre, soumettre d'autres
-groupes de personnes en cas d'apparition de nouveaux risques
-épidémiologiques, aux dispositions des articles 15 et 16.
 2
 
 Le service est habilité à imposer les examens ou les mesures nécessaires
@@ -313,8 +301,8 @@ le canton.
 
 Périodicité
 
-Art. 20 La périodicité et la fréquence des examens se font selon les
-directives du service.
+Art. 20 La périodicité et la fréquence des examens se font selon les directives
+du service.
 Art. 21 Ces mesures peuvent être adoptées suivant l'évolution de la situation
 épidémiologique.
 
@@ -326,9 +314,7 @@ selon un tarif fixé par le département.
 VIII. Prophylaxie
 Promotion
 
-1
-
-Art. 23 La promotion du dépistage et de la lutte contre la tuberculose ainsi
+Art. 23 1La promotion du dépistage et de la lutte contre la tuberculose ainsi
 que l'instruction du public sur la nature, les dangers et la prophylaxie de cette
 maladie, sont du ressort du service et de la LNT, qui arrêtent d'un commun
 accord les mesures adéquates.
@@ -349,19 +335,19 @@ prévues à l'article 31 du code pénal neuchâtelois.
 Abrogation
 
 Art. 25 Le règlement d'application des prescriptions fédérales sur la lutte
-contre la tuberculose, du 17 mai 19897), est abrogé.
+contre la tuberculose, du 17 mai 19896), est abrogé.
 
 Exécution
 
-Art. 268) 1Le département est chargé de l'exécution du présent règlement qui
+Art. 267) 1Le département est chargé de l'exécution du présent règlement qui
 entre en vigueur immédiatement.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+6)
 7)
-8)
 
 RLN XIV 238
 Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
