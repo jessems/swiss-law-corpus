@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130701-it-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° luglio 2013)
+del 26 ottobre 2011 (Stato 1° agosto 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -8351,9 +8351,9 @@ lordi
 
 4.70
 3.70
-0.00
+1.00 *
 4.85
-0.00
+1.00 *
 0.35
 0.00
 0.00
@@ -8365,36 +8365,36 @@ lordi
 4.85
 0.00
 0.35
-0.00
+0.10 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-10.00 *
 12.00 *
+14.00 *
 28.35
 51.50
-2.55 *
-1.65 *
+2.55
+1.65
 45.90
 43.00
-12.00 *
-12.00 *
+14.00 *
+14.00 *
 0.00
 3.35
-12.00 *
-12.00 *
-12.00 *
-12.00 *
-12.00 *
-12.00 *
+14.00 *
+14.00 *
+14.00 *
+14.00 *
+14.00 *
+14.00 *
 
 4.70
 0.00
-0.00
-0.00
+0.10 *
+1.00 *
 4.85
 0.00
 1.25
@@ -8406,7 +8406,7 @@ lordi
 0.00
 0.00
 4.85
-0.00
+1.00 *
 0.35
 0.00
 0.00
@@ -8414,29 +8414,29 @@ lordi
 0.00
 3.70
 11.90
-1.00 *
-10.00 *
+1.20 *
 12.00 *
+14.00 *
 0.95
 51.00
 42.00
-12.00 *
+14.00 *
 0.85
-2.00
+4.00 *
 0.00
 3.35
-12.00 *
+14.00 *
 1.70
 3.00
 0.00
 3.00
-10.00 *
-10.00 *
+12.00 *
+12.00 *
 
 0.00
-2.00
+4.00 *
 1.25
-0.00
+0.10 *
 0.00
 4.85
 0.00
@@ -8447,9 +8447,9 @@ lordi
 0.00
 0.35
 0.00
-0.00
+1.00 *
 4.85
-0.00
+1.00 *
 0.00
 0.00
 0.00
@@ -8457,23 +8457,23 @@ lordi
 0.00
 3.35
 40.00
-1.00 *
-10.00 *
-5.50 *
+1.20 *
 12.00 *
+5.50
+14.00 *
 0.95
 0.00
-0.50
-0.20
+1.00 *
+0.40 *
 0.95
-12.00 *
+14.00 *
 0.00
 0.05
 0.10
 0.00
 0.10
-0.30 *
-0.30 *
+0.35 *
+0.35 *
 
 0508.0091
 0708.9010
@@ -8609,8 +8609,8 @@ lordi
 [1]
 
 3.70
-2.00
-0.00
+4.00 *
+1.00 *
 0.35
 0.00
 0.00
@@ -8622,25 +8622,25 @@ lordi
 4.85
 0.00
 0.35
-0.00
-0.00
+0.10 *
+1.00 *
 4.85
 0.00
 0.00
 0.00
 0.00
 3.70
-12.00 *
+14.00 *
 28.35
 55.00
-1.00 *
-0.35 *
-11.00 *
+1.20 *
+0.35
+11.00
 0.00
 0.00
 45.90
 0.95
-12.00 *
+14.00 *
 0.00
 0.95
 0.95
@@ -8650,8 +8650,8 @@ lordi
 0.95
 57.00
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 18 giu. 2013, in vigore dal 1° lug. 2013
-(RU 2013 1941).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 22 lug. 2013, in vigore dal 1° ago. 2013
+(RU 2013 2409).
 
 916.01
 
@@ -8737,8 +8737,8 @@ lordi
 
 28.35
 0.95
-15.00 *
-15.00 *
+17.00 *
+17.00 *
 4.85
 4.85
 10.35
@@ -8789,20 +8789,20 @@ lordi
 50.05
 10.70
 
-12.00 *
-12.00 *
-12.00 *
-13.00 *
-15.00 *
-7.00
-7.70
-17.00 *
-16.00 *
-10.70
-19.00 *
-10.70
 14.00 *
+14.00 *
+14.00 *
+15.00 *
+17.00 *
+9.00 *
+9.70 *
 19.00 *
+18.00 *
+12.70 *
+19.00
+12.70 *
+16.00 *
+19.00
 2.70
 10.70
 0.00
@@ -8843,9 +8843,9 @@ lordi
 42.90
 0.10
 
+14.00 *
 12.00 *
-10.00 *
-4.00
+6.00 *
 1.70
 38.00
 38.00
@@ -8858,7 +8858,7 @@ lordi
 10.35
 10.35
 10.35
-0.00
+3.70 *
 1.70
 3.70
 0.00
@@ -9066,20 +9066,20 @@ lordi
 (CHF)
 [1]
 
-1.20 *
-0.30 *
-15.00 *
-15.00 *
-15.00 *
-16.00 *
-0.00
-15.00 *
+1.40 *
+0.35 *
 17.00 *
-15.00 *
-21.00 *
+17.00 *
+17.00 *
+18.00 *
+0.00
+17.00 *
+19.00 *
+17.00 *
+23.00 *
 9.70
 0.70
-20.00 *
+22.00 *
 0.00
 0.00
 0.00
@@ -9199,13 +9199,13 @@ lordi
 0.00
 0.00
 4.00
-3.00
+5.00 *
 0.00
 0.00
 0.00
 0.00
-4.05 *
-4.05 *
+5.20 *
+5.20 *
 0.00
 
 1207.9987
@@ -9357,12 +9357,12 @@ lordi
 8.70
 0.00
 0.00
-0.00 *
 0.00
 0.00
 0.00
-4.00 *
-160.95 *
+0.00
+2.00 *
+161.10 *
 11.70
 0.00
 
@@ -9440,7 +9440,7 @@ lordi
 0.00
 2.70
 0.00
-4.05 *
+5.20 *
 17.70
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
@@ -9524,10 +9524,12 @@ Volume del contingente doganale (capi)
 [1] In grassetto le indicazioni che divergono dalla tariffa generale
 
 20
+
 21
 
-Aggiornato dai n. I delle O dell’UFAG del 23 mag. 2012 (RU 2012 3437), del 12 apr.
-2013 (RU 2013 1099) e del 10 giu. 2013, in vigore dal 24 giu. 2013 (RU 2013 1735).
+Aggiornato dai n. I delle O dell’UFAG del 23 mag. 2012 (RU 2012 3437), del
+12 apr. 2013 (RU 2013 1099), del 10 giu. 2013 (RU 2013 1735) e del 15 lug. 2013, in
+vigore dal 1° ago. 2013 (RU 2013 2341).
 con effetto dal 1° lug. 2012
 
 63
@@ -9867,7 +9869,9 @@ Patate, patate da semina comprese e prodotti a base
 di patate, di cui:
 Patate, comprese patate da semina
 Aumento temporaneo del contingente doganale
-per il 201322
+per il 2013
+Aumento temporaneo del contingente doganale
+per il 2013
 Aumento temporaneo del contingente doganale
 per il 2013
 Prodotti a base di patate
@@ -9875,6 +9879,7 @@ Prodotti a base di patate
 14.1
 14.1.1
 14.1.2
+14.1.3
 14.2
 
 Volume del contingente doganale
@@ -9885,6 +9890,7 @@ Volume del contingente doganale
 18 250
 6 000
 3 000
+9 500
 4 000
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni
@@ -9923,14 +9929,10 @@ Prodotto
 
 Ortaggi o legumi congelati
 
-22
-
 Volume del contingente doganale
 (tonnellate)
 
 4500
-
-valido dal 6 maggio 2013
 
 67
 
@@ -10272,9 +10274,9 @@ Allegato 7
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-…23
+…22
 
-23
+22
 
 Le mod. possono essere consultate alla RU 2011 5325.
 

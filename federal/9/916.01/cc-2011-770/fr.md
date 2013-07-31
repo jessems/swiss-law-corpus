@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130701-fr-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130801-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er juillet 2013)
+du 26 octobre 2011 (Etat le 1er août 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -7993,9 +7993,9 @@ douane par tarifaire
 
 4.70
 3.70
-0.00
+1.00 *
 4.85
-0.00
+1.00 *
 0.35
 0.00
 0.00
@@ -8007,31 +8007,31 @@ douane par tarifaire
 4.85
 0.00
 0.35
-0.00
+0.10 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-10.00 *
 12.00 *
+14.00 *
 28.35
 51.50
-2.55 *
-1.65 *
+2.55
+1.65
 45.90
 43.00
-12.00 *
-12.00 *
+14.00 *
+14.00 *
 0.00
 3.35
-12.00 *
-12.00 *
-12.00 *
-12.00 *
-12.00 *
-12.00 *
+14.00 *
+14.00 *
+14.00 *
+14.00 *
+14.00 *
+14.00 *
 28.35
 
 0508.0091
@@ -8085,8 +8085,8 @@ douane par tarifaire
 
 4.70
 0.00
-0.00
-0.00
+0.10 *
+1.00 *
 4.85
 0.00
 1.25
@@ -8098,7 +8098,7 @@ douane par tarifaire
 0.00
 0.00
 4.85
-0.00
+1.00 *
 0.35
 0.00
 0.00
@@ -8106,25 +8106,25 @@ douane par tarifaire
 0.00
 3.70
 11.90
-1.00 *
-10.00 *
+1.20 *
 12.00 *
+14.00 *
 0.95
 51.00
 42.00
-12.00 *
+14.00 *
 0.85
-2.00
+4.00 *
 0.00
 3.35
-12.00 *
+14.00 *
 1.70
 3.00
 0.00
 3.00
-10.00 *
-10.00 *
 12.00 *
+12.00 *
+14.00 *
 
 0511.9110
 0709.9991
@@ -8176,9 +8176,9 @@ douane par tarifaire
 [1]
 
 0.00
-2.00
+4.00 *
 1.25
-0.00
+0.10 *
 0.00
 4.85
 0.00
@@ -8189,9 +8189,9 @@ douane par tarifaire
 0.00
 0.35
 0.00
-0.00
+1.00 *
 4.85
-0.00
+1.00 *
 0.00
 0.00
 0.00
@@ -8199,24 +8199,24 @@ douane par tarifaire
 0.00
 3.35
 40.00
-1.00 *
-10.00 *
-5.50 *
+1.20 *
 12.00 *
+5.50
+14.00 *
 0.95
 0.00
-0.50
-0.20
+1.00 *
+0.40 *
 0.95
-12.00 *
+14.00 *
 0.00
 0.05
 0.10
 0.00
 0.10
-0.30 *
-0.30 *
-12.00 *
+0.35 *
+0.35 *
+14.00 *
 
 0511.9911
 0712.9070
@@ -8268,8 +8268,8 @@ douane par
 [1]
 
 3.70
-2.00
-0.00
+4.00 *
+1.00 *
 0.35
 0.00
 0.00
@@ -8281,25 +8281,25 @@ douane par
 4.85
 0.00
 0.35
-0.00
-0.00
+0.10 *
+1.00 *
 4.85
 0.00
 0.00
 0.00
 0.00
 3.70
-12.00 *
+14.00 *
 28.35
 55.00
-1.00 *
-0.35 *
-11.00 *
+1.20 *
+0.35
+11.00
 0.00
 0.00
 45.90
 0.95
-12.00 *
+14.00 *
 0.00
 0.95
 0.95
@@ -8308,10 +8308,10 @@ douane par
 0.95
 0.95
 57.00
-1.20 *
+1.40 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 18 juin 2013, en vigueur depuis le
-1er juil. 2013 (RO 2013 1941).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 22 juil. 2013, en vigueur depuis le
+1er août 2013 (RO 2013 2409).
 
 59
 
@@ -8386,8 +8386,8 @@ douane par tarifaire
 [1]
 
 0.95
-15.00 *
-15.00 *
+17.00 *
+17.00 *
 4.85
 4.85
 10.35
@@ -8501,19 +8501,19 @@ douane par tarifaire
 (CHF)
 [1]
 
-12.00 *
-12.00 *
-13.00 *
-15.00 *
-7.00
-7.70
-17.00 *
-16.00 *
-10.70
-19.00 *
-10.70
 14.00 *
+14.00 *
+15.00 *
+17.00 *
+9.00 *
+9.70 *
 19.00 *
+18.00 *
+12.70 *
+19.00
+12.70 *
+16.00 *
+19.00
 2.70
 10.70
 0.00
@@ -8617,8 +8617,8 @@ douane par tarifaire
 (CHF)
 [1]
 
-10.00 *
-4.00
+12.00 *
+6.00 *
 1.70
 38.00
 38.00
@@ -8631,7 +8631,7 @@ douane par tarifaire
 10.35
 10.35
 10.35
-0.00
+3.70 *
 1.70
 3.70
 0.00
@@ -8733,19 +8733,19 @@ douane par
 (CHF)
 [1]
 
-0.30 *
-15.00 *
-15.00 *
-15.00 *
-16.00 *
-0.00
-15.00 *
+0.35 *
 17.00 *
-15.00 *
-21.00 *
+17.00 *
+17.00 *
+18.00 *
+0.00
+17.00 *
+19.00 *
+17.00 *
+23.00 *
 9.70
 0.70
-20.00 *
+22.00 *
 0.00
 0.00
 0.00
@@ -8861,13 +8861,13 @@ douane par tarifaire
 0.00
 0.00
 4.00
-3.00
+5.00 *
 0.00
 0.00
 0.00
 0.00
-4.05 *
-4.05 *
+5.20 *
+5.20 *
 0.00
 
 1209.9991
@@ -9009,12 +9009,12 @@ douane par tarifaire
 8.70
 0.00
 0.00
-0.00 *
 0.00
 0.00
 0.00
-4.00 *
-160.95 *
+0.00
+2.00 *
+161.10 *
 11.70
 0.00
 
@@ -9087,7 +9087,7 @@ douane par
 0.00
 2.70
 0.00
-4.05 *
+5.20 *
 17.70
 
 Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
@@ -9176,8 +9176,8 @@ Semences de taureaux (doses ou unités d’utilisation)
 62
 
 Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437), le ch. I des O de
-l’OFAG du 12 avril 2013 (RO 2013 1099) et du 10 juin 2013, en vigueur depuis le
-24 juin 2013 (RO 2013 1735).
+l’OFAG du 12 avril 2013 (RO 2013 1099), du 10 juin 2013 (RO 2013 1735) et du
+15 juil. 2013, en vigueur depuis le 1er août 2013 (RO 2013 2341).
 Applicable à partir du 1er juil. 2012.
 
 Ordonnance sur les importations agricoles
@@ -9491,6 +9491,7 @@ Numéro du contingent tarifaire
 14.1
 14.1.1
 14.1.2
+14.1.3
 14.2
 
 Désignation de la marchandise
@@ -9500,7 +9501,9 @@ Pommes de terre, y compris pommes de terre de
 semence et produits à base de pommes de terre, dont:
 Pommes de terre, plants inclus
 Augmentation temporaire du contingent tarifaire
-pour 201322
+pour 2013
+Augmentation temporaire du contingent tarifaire
+pour 2013
 Augmentation temporaire du contingent tarifaire
 pour 2013
 Produits à base de pommes de terre
@@ -9513,6 +9516,7 @@ Contingent tarifaire
 18 250
 6 000
 3 000
+9 500
 4 000
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
@@ -9551,11 +9555,8 @@ Désignation de la marchandise
 
 Légumes congelés
 
-22
-
+10. Marché des fruits frais
 66
-
-Applicable à partir du 6 mai 2013
 
 Contingent tarifaire
 (en tonnes)
@@ -9564,9 +9565,6 @@ Contingent tarifaire
 
 Ordonnance sur les importations agricoles
 
-916.01
-
-10. Marché des fruits frais
 Numéro du contingent tarifaire
 
 Désignation de la marchandise
@@ -9583,6 +9581,8 @@ Abricots, cerises, prunes et prunelles
 19
 
 Autres fruits, frais
+
+916.01
 
 Contingent tarifaire
 (en tonnes)
@@ -9892,9 +9892,9 @@ Annexe 7
 (art. 53)
 
 Modification du droit en vigueur
-…23
+…22
 
-23
+22
 
 72
 
