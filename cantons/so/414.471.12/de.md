@@ -3,18 +3,18 @@ jurisdiction: "SO"
 number: "414.471.12"
 title: "Reglement über die Fachmaturitäten"
 lang: "de"
-version: "2010-08-01"
-source: "https://www.lexfind.ch/tolv/80932/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/80934/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16388"
 format: "pdf"
 ---
 
 414.471.12
 Reglement über die Fachmaturitäten
-Vom 26. Juni 2007 (Stand 1. August 2010)
+Vom 26. Juni 2007 (Stand 1. August 2013)
 
 Das Departement für Bildung und Kultur des Kantons Solothurn
-gestützt auf § 10 des Mittelschulgesetzes vom 25. Juni 20051)
+gestützt auf § 10 des Mittelschulgesetzes vom 25. Juni 2005 1)
 verfügt:
 
 1. Allgemeines
@@ -143,8 +143,7 @@ durch selbstständiges Lernen an.
 Der Unterricht dauert ein Semester und umfasst:
 a)
 Deutsch (2 Wochenlektionen);
-b)
-Französisch (4 Wochenlektionen, davon 2 in Halbklassenunterricht);
+b)* Französisch oder Englisch (4 Wochenlektionen);
 c)
 Mathematik (3 Wochenlektionen);
 d)
@@ -159,6 +158,16 @@ h)
 Geografie (2 Wochenlektionen).
 3
 Ergänzend vertiefen und erweitern die Schüler und Schülerinnen den Unterricht in Absprache mit den Fachlehrpersonen selbstständig.
+§ 13bis* Befreiung vom Unterricht und von der Prüfung
+1
+Wer in Französisch oder in Englisch ein international anerkanntes Sprachenzertifikat auf mindestens Niveau B2 des Gemeinsamen Europäischen
+Referenzrahmens (GER) erworben hat, kann vom Unterricht und von der
+Prüfung befreit werden. Die im Zertifikat nachgewiesenen Leistungen werden in die Prüfungsnote umgerechnet.
+2
+Das Aide-mémoire IV der Eidgenössischen Berufsmaturitätskommission
+EBMK (Stand 19. November 2009) Empfehlung an die Schulen betreffend
+den Einbezug externer Sprachdiplome in den Berufsmaturitätsabschluss
+findet Anwendung1).
 § 14
 Fachmaturitätsarbeit
 1
@@ -173,13 +182,22 @@ Die Fachmittelschule bewertet die Fachmaturitätsarbeit.
 2
 Eine als genügend bewertete schriftliche Arbeit ist Voraussetzung für die
 Zulassung zur mündlichen Präsentation.
+1)
+
+Die Empfehlung kann unter folgender Adresse eingesehen werden:
+www.bbt.admin.ch.
+
 3
+
+414.471.12
 Wird die schriftliche Arbeit als ungenügend bewertet, kann sie in der von
 der Schule festgesetzten Frist verbessert werden. Die verbesserte Arbeit
 wird höchstens mit der Note 4 bewertet.
 4
 Für die Gesamtnote zählt die schriftliche Arbeit zu zwei Dritteln, die
 mündliche Präsentation zu einem Drittel.*
+3
+
 § 16
 Prüfungen
 1
@@ -187,57 +205,58 @@ Zu den Abschlussprüfungen wird zugelassen, wer eine mindestens mit der
 Gesamtnote 4 bewertete Fachmaturitätsarbeit verfasst hat.
 2
 Es werden geprüft:
-a)
-Deutsch: schriftlich (3 Stunden) und mündlich (15 Minuten);
-b)
-Französisch: schriftlich (2 ½ Stunden) und mündlich (15 Minuten);
-c)
-Mathematik: schriftlich (3 Stunden);
-3
-
-414.471.12
+a)*
+Deutsch: schriftlich (180 Minuten) und mündlich (15 Minuten);
+b)*
+Französisch oder Englisch: schriftlich (120 Minuten) und mündlich
+(15 Minuten);
+c)*
+Mathematik: schriftlich (120 Minuten) und mündlich (15 Minuten);
 d)
-
 Naturwissenschaften:
-1.
-Biologie: mündlich (15 Minuten);
-2.
-Chemie und Physik: mündlich (15 Minuten);
+1.*
+Biologie: schriftlich (60 Minuten) oder mündlich (15 Minuten);
+2.*
+Chemie: schriftlich (60 Minuten) oder mündlich (15 Minuten);
+3.*
+Physik: schriftlich (60 Minuten) oder mündlich (15 Minuten);
 e)
 Geistes- und Sozialwissenschaften:
-1.
-Geschichte: mündlich (15 Minuten);
-2.
-Geografie: mündlich (15 Minuten).
+1.*
+Geschichte: schriftlich (60 Minuten) oder mündlich (15 Minuten);
+2.*
+Geografie: schriftlich (60 Minuten) oder mündlich (15 Minuten).
 3
-Von den Prüfungen in Französisch kann dispensiert werden, wer ein international anerkanntes Sprachenzertifikat Niveau B2 erworben hat. Das
-Zertifikat wird entsprechend in die Prüfungsnote umgerechnet.
+Die Abteilungsleitung der Fachmittelschule bestimmt die Form der Prüfungen in den Naturwissenschaften und in den Geistes- und Sozialwissenschaften.*
 § 17
-Prüfungsnoten
+Bewertung der Prüfung*
 1
-In Deutsch und Französisch zählen die schriftliche und die mündliche Prüfung je zur Hälfte. In den Natur- sowie den Geistes- und Sozialwissenschaften zählen die Teilnoten je zur Hälfte.
+Die Noten der fünf Prüfungsfächer setzen sich aus den Teilnoten der einzelnen Prüfungen zusammen. Sie werden auf ganze oder halbe Noten gerundet.*
 § 18
-Abschluss
+Bestehen der Prüfung*
 1
 Die Fachmaturität wird erteilt, wenn
-a)
-der Durchschnitt aller fünf Prüfungsnoten und der Gesamtnote für
-die Fachmaturitätsarbeit mindestens 4 beträgt;
-b)
-höchstens zwei dieser Noten ungenügend sind;
+a)*
+der Durchschnitt aller fünf Noten der Prüfungsfächer und der Gesamtnote für die Fachmaturitätsarbeit mindestens 4 beträgt;
+b)*
+höchstens zwei Noten der Prüfungsfächer ungenügend sind;
 c)
 die Summe der Notenabweichungen von 4 nach unten nicht mehr
 als 1 beträgt.
 § 19
-Wiederholung der Prüfungen
+Wiederholung der Prüfung*
 1
-Wer die Abschlussprüfungen nicht bestanden hat oder ausgeschlossen
-worden ist, kann sie einmal am nächsten Prüfungstermin wiederholen.
+Wer die Fachmaturitätsprüfung nicht bestanden hat, kann sie einmal an
+der nächsten Prüfungssession wiederholen.*
 2
-In diesem Fall wird die Prüfung in den Fächern abgelegt, in denen keine
-genügende Prüfungsnote erreicht wurde.
+Die Wiederholung umfasst sämtliche Prüfungsfächer, in denen keine genügende Prüfungsnote erreicht wurde.*
+
+4
 
 4. Kosten
+
+414.471.12
+
 § 20
 Gebühr
 1
@@ -253,12 +272,7 @@ Auf Entschädigungen während der Praktika besteht kein Anspruch. Eine
 allfällige Entschädigung ist Sache der Institution, die den Praktikumsplatz
 anbietet.
 
-4
-
 5. Rechtspflege
-
-414.471.12
-
 § 22
 Rechtsmittel
 1
@@ -281,71 +295,335 @@ Publiziert im Amtsblatt vom 13. Juli 2007.
 5
 
 414.471.12
-Änderungstabelle - Nach Beschluss
+* Änderungstabelle - Nach Beschluss
 Beschluss
 11.03.2009
 30.03.2010
 30.03.2010
 30.03.2010
 30.03.2010
+19.11.2012
+19.11.2012
+19.11.2012
+19.11.2012
+19.11.2012
+19.11.2012
+
+Inkrafttreten
+01.01.2009
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2010
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
+
+19.11.2012
+
+01.08.2013
+
+19.11.2012
+
+01.08.2013
+
+19.11.2012
+
+01.08.2013
+
+19.11.2012
+
+01.08.2013
+
+19.11.2012
+19.11.2012
+
+01.08.2013
+01.08.2013
+
+Element
+§ 22 Abs. 3
+§9
+§ 11 Abs. 1
+§ 12 Abs. 4
+§ 15 Abs. 4
+§ 13 Abs. 2, b)
+§ 13bis
+§ 16 Abs. 2, a)
+§ 16 Abs. 2, b)
+§ 16 Abs. 2, c)
+§ 16 Abs. 2, d),
+1.
+§ 16 Abs. 2, d),
+2.
+§ 16 Abs. 2, d),
+3.
+§ 16 Abs. 2, e),
+1.
+§ 16 Abs. 2, e),
+2.
+§ 16 Abs. 3
+§ 17
+
+19.11.2012
+19.11.2012
+
+01.08.2013
+01.08.2013
+
+§ 17 Abs. 1
+§ 18
+
+19.11.2012
+19.11.2012
+19.11.2012
+
+01.08.2013
+01.08.2013
+01.08.2013
+
+§ 18 Abs. 1, a)
+§ 18 Abs. 1, b)
+§ 19
+
+19.11.2012
+19.11.2012
+
+01.08.2013
+01.08.2013
+
+§ 19 Abs. 1
+§ 19 Abs. 2
 
 6
 
-Inkrafttreten
-01.01.2009
-01.08.2010
-01.08.2010
-01.08.2010
-01.08.2010
-
-Element
-§ 22 Abs. 3
-§9
-§ 11 Abs. 1
-§ 12 Abs. 4
-§ 15 Abs. 4
-
 Änderung
 aufgehoben
 totalrevidiert
 geändert
 geändert
 geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
--
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+
+geändert
+
+GS 2012, 77
+
+eingefügt
+
+GS 2012, 77
+
+geändert
+
+GS 2012, 77
+
+geändert
+
+GS 2012, 77
+
+geändert
+Sachüberschrift
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
 
 414.471.12
-Änderungstabelle - Nach Artikel
+* Änderungstabelle - Nach Artikel
 Element
 §9
 § 11 Abs. 1
 § 12 Abs. 4
+§ 13 Abs. 2, b)
+§ 13bis
 § 15 Abs. 4
-§ 22 Abs. 3
+§ 16 Abs. 2, a)
+§ 16 Abs. 2, b)
+§ 16 Abs. 2, c)
+§ 16 Abs. 2, d),
+1.
+§ 16 Abs. 2, d),
+2.
+§ 16 Abs. 2, d),
+3.
+§ 16 Abs. 2, e),
+1.
+§ 16 Abs. 2, e),
+2.
+§ 16 Abs. 3
+§ 17
 
 Beschluss
 30.03.2010
 30.03.2010
 30.03.2010
+19.11.2012
+19.11.2012
 30.03.2010
-11.03.2009
+19.11.2012
+19.11.2012
+19.11.2012
+19.11.2012
 
 Inkrafttreten
 01.08.2010
 01.08.2010
 01.08.2010
+01.08.2013
+01.08.2013
 01.08.2010
-01.01.2009
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
 
 Änderung
 totalrevidiert
 geändert
 geändert
 geändert
-aufgehoben
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+
+19.11.2012
+
+01.08.2013
+
+geändert
+
+GS 2012, 77
+
+19.11.2012
+
+01.08.2013
+
+eingefügt
+
+GS 2012, 77
+
+19.11.2012
+
+01.08.2013
+
+geändert
+
+GS 2012, 77
+
+19.11.2012
+
+01.08.2013
+
+geändert
+
+GS 2012, 77
+
+19.11.2012
+19.11.2012
+
+01.08.2013
+01.08.2013
+
+GS 2012, 77
+GS 2012, 77
+
+§ 17 Abs. 1
+§ 18
+
+19.11.2012
+19.11.2012
+
+01.08.2013
+01.08.2013
+
+§ 18 Abs. 1, a)
+§ 18 Abs. 1, b)
+§ 19
+
+19.11.2012
+19.11.2012
+19.11.2012
+
+01.08.2013
+01.08.2013
+01.08.2013
+
+§ 19 Abs. 1
+§ 19 Abs. 2
+§ 22 Abs. 3
+
+19.11.2012
+19.11.2012
+11.03.2009
+
+01.08.2013
+01.08.2013
+01.01.2009
+
+geändert
+Sachüberschrift
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+Sachüberschrift
+geändert
+geändert
+geändert
+aufgehoben
+
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
+GS 2012, 77
 -
 
 7
