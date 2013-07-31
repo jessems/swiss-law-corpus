@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "415.312.1"
 title: "Règlement d'examens concernant les brevets spéciaux pour l'enseignement des activités manuelles sur bois, cartonnage, vannerie, métal (AMB) et des activités manuelles sur textiles (AMT) (Admission, formation et examens)"
 lang: "fr"
-version: "2013-07-03"
-source: "https://www.lexfind.ch/tolv/62808/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62810/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11910"
 format: "pdf"
 ---
@@ -15,14 +15,14 @@ mars
 1989
 
 Règlement d'examens
-concernant les brevets spéciaux
-pour l'enseignement des activités manuelles
-sur bois, cartonnage, vannerie, métal (AMB)
-et des activités manuelles sur textiles (AMT)
+concernant les brevets spéciaux pour l'enseignement des
+activités manuelles sur bois, cartonnage, vannerie, métal
+(AMB) et des activités manuelles sur textiles (AMT)
 (Admission, formation et examens)
 
 Etat au
-3 juillet 2013
+er
+1 août 2013
 
 Le département de l'Instruction publique de la République et Canton de
 Neuchâtel,
@@ -40,10 +40,10 @@ de formation et les conditions d'examens.
 Demandes
 d'inscription
 
-Art. 2 1Les demandes d'inscription sur formule ad hoc, accompagnées des
+Art. 22) 1Les demandes d'inscription sur formule ad hoc, accompagnées des
 pièces justificatives, doivent être adressées au service de l'enseignement
-secondaire du département de l'Instruction publique (ci-après: le département)
-jusqu'au 30 avril qui précède l'ouverture d'un cycle de formation.
+secondaire du Département de l'éducation et de la famille (ci-après: le
+département) jusqu'au 30 avril qui précède l'ouverture d'un cycle de formation.
 2
 
 Le département peut organiser des entretiens préalables avec les candidats
@@ -81,6 +81,11 @@ entretien ......................................................................
 RLN XIV 129
 1)
 RSN 415.312
+2)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -369,8 +374,8 @@ Frais de
 déplacement
 
 Art. 17 1Les candidats peuvent être mis au bénéfice de bourses
-conformément aux dispositions de la loi sur les aides à la formation, du 19
-février 20132).
+conformément aux dispositions de la loi sur les bourses d'études et
+d'apprentissage, du 24 février 19693).
 2
 
 Les frais de déplacement consécutifs aux stages sont portés au budget du
@@ -405,13 +410,10 @@ Le présent règlement entre en vigueur le 1er avril 1989.
 Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au Recueil de la
 législation neuchâteloise.
 
-2)
-
-Teneur selon L du 19 février 2013 (RSN 418.110; FO 2013 N° 27) avec effet au 1
-2013
+3)
 
 er
 
-juillet
+RSN 418.10; actuellement L du 1 février 1994
 
 5
