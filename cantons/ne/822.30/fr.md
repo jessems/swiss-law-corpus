@@ -1,10 +1,10 @@
 ---
 jurisdiction: "NE"
 number: "822.30"
-title: "Règlement de la Caisse cantonale de compensation"
+title: "Règlement de la Caisse cantonale de compensation --> 820.104"
 lang: "fr"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/58502/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58503/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11060"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la Caisse cantonale de compensation
 
 Etat au
 er
-1 juillet 2010
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l'assurance-vieillesse et survivants, du 20 décembre
@@ -92,7 +92,8 @@ son siège à Neuchâtel.
 2
 
 La Caisse est placée sous la surveillance du Conseil d'Etat, au nom duquel
-agit le Département de l'économie.
+agit le Département de l'économie et de l'action sociale (ci-après: le
+département).
 3
 
 Le Conseil d'Etat nomme une commission de gestion de la Caisse.
@@ -127,16 +128,16 @@ Il la représente auprès de l’administration fédérale, des agences et des t
 En son absence, la caisse est représentée par son remplaçant, membre de la
 direction. Le directeur peut conférer par délégation de compétence le droit de
 signature aux collaborateurs qu’il désigne.
-4
-
-Le directeur établit chaque année un projet de budget ainsi qu'un rapport de
-gestion et des comptes à l'intention du Département de l'économie.
 
 17)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 27 août 2008 (FO 2008 N° 41) avec
 er
-effet au 1 janvier 2009
+
+Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009. Dans tout le
+texte, la désignation du département a été adaptée en application de l'article 12 de l'A fixant
+les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet
+er
+2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 18)
 Teneur selon A du 19 décembre 1972 (RLN V 216) et A du 27 août 2008 (FO 2008 N° 41)
 er
@@ -146,13 +147,17 @@ FO 1999 N° 89; actuellement L du 6 novembre 2007 (RSN 820.30)
 20)
 RSN 822.10
 21)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39), A du 27 août 2008 (FO 2008 N° 41) avec
 er
-effet au 1 janvier 2009 et A du 12 mai 2010 (FO 2010 N° 20)
+Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009 et A du 12
+mai 2010 (FO 2010 N° 20)
 
 2
 
 822.30
+4
+
+Le directeur établit chaque année un projet de budget ainsi qu'un rapport de
+gestion et des comptes à l'intention du département.
 Statut du
 personnel
 
@@ -199,9 +204,6 @@ III. Contribution aux frais d'administration
 Art. 724) Les affiliés à la Caisse, employeurs, personnes de condition
 indépendante et personnes n'exerçant aucune activité lucrative, sont tenus de
 participer aux frais d'administration par le paiement d'une cotisation spéciale,
-dont le taux est fixé par la direction de la Caisse, avec préavis de la
-commission de la gestion.
-
 22)
 
 er
@@ -217,6 +219,9 @@ Teneur selon A du 27 août 2008 (FO 2008 N° 41) avec effet au 1 janvier 2009
 3
 
 822.30
+dont le taux est fixé par la direction de la Caisse, avec préavis de la
+commission de la gestion.
+
 IV. Révision
 Art. 8 La Caisse est révisée par un office de contrôle financier externe
 désigné par le Conseil d'Etat, conformément aux dispositions fédérales en la
