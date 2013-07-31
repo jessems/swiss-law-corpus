@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "433.121.1"
 title: "Mittelschuldirektionsverordnung"
 lang: "fr"
-version: "2012-04-01"
-source: "https://www.lexfind.ch/tolv/131773/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/131795/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23441"
 format: "pdf"
 ---
@@ -377,11 +377,13 @@ sont vacantes. Les conventions scolaires régionales sont réservées.
 préparant aux écoles de maturité (section p)» au début de la 10e année dans la partie francophone
 du canton
 Art. 24
-Evaluation et décisions d’orientation en 8e et 9e année scolaire
-L’évaluation et les décisions d’orientation en 8e et en 9e année scolaire se fondent sur l’ordonnance de
-Direction du 7 mai 2002 concernant l’évaluation et les décisions d’orientation à l’école obligatoire (ODED)
-[RSB 432.213.11] et définissent pour les «sections préparant aux écoles de maturité (section p)»
-l’admission à la formation gymnasiale au début de la 9e année.
+Evaluation et décisions d'orientation en 8e et 9e année scolaire
+L'évaluation et les décisions d'orientation en 8e et en 9e année scolaire se fondent sur l'ordonnance de
+Direction du 7 mai 2002 concernant l'évaluation et les décisions d'orientation à l'école obligatoire (ODED)
+[Abrogée par OD du 14. 5. 2013 concernant l'évaluation et les décisions d'orientation à l'école obligatoire (ODED);
+RSB 432.213.11] et définissent pour les «sections préparant aux écoles de maturité (section p)» l'admission
+
+à la formation gymnasiale au début de la 9e année.
 Art. 25
 Passage d’élèves de 9e année d’écoles publiques du canton de Berne
 1. Procédure, inscription
@@ -436,8 +438,8 @@ l’article 31, auprès du gymnase compétent.
 Art. 28
 4. Admission définitive
 Est définitivement admis en 10e année au sein d’un gymnase l’élève d’une «section préparant aux écoles
-de maturité (section p)» qui, à la fin du 2e semestre de 9e année :
 
+de maturité (section p)» qui, à la fin du 2e semestre de 9e année :
 a
 
 satisfait aux exigences suivantes en français, en allemand et en mathématiques: trois niveaux A
@@ -506,15 +508,11 @@ Solutions passerelles en début de 11e année
 
 si le titre en question est reconnu par la Conférence suisse des directeurs cantonaux de l'instruction
 publique (CDIP).
-3 Les élèves issus d'une école supérieure de commerce reconnue par l'Office fédéral de la formation
-
-professionnelle et de la technologie (OFFT) sont admis sans examen en début de 11e année si l'école
-atteste que les prestations, sous réserve du stage et du travail de maturité professionnelle, sont
-suffisantes pour la remise du certificat de maturité professionnelle.
-
+3 ... [Abrogé le 18. 6. 2013]
 4 Les titulaires d'autres diplômes délivrés par une école moyenne sont admis sans examen en début de
 
 11e année [Teneur du 28. 6. 2010]
+
 a
 
 si la formation post-obligatoire est de trois ans au moins,
@@ -757,6 +755,7 @@ Refus de promotion
 2 La direction d’école peut autoriser un redoublement dans la formation particulière lorsque le refus de
 
 promotion repose sur de justes motifs étrangers à l’enseignement comme une longue maladie ou des
+
 circonstances personnelles particulières ou d’autres motifs que le bilinguisme de la formation.
 2.2.3 Formations soutenant des talents particuliers
 Art. 46
@@ -3553,3 +3552,6 @@ ROB 12–5; en vigueur dès le 1. 1. 2012 et le 1. 4. 2012
 Entrée en vigueur
 Les modifications de l'article 123a et de l'article 125, alinéa 1 entrent en vigueur au 1er avril 2012. Les
 autres modifications entrent en vigueur au 1er janvier 2012.
+18.6.2013 OD
+ROB 13–57 (II.); OD sur la formation professionnelle, la formation continue et l'orientation professionnelle
+(ODFOP); en vigueur dès le 1. 8. 2013
