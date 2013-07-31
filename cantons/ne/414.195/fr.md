@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.195"
 title: "Arrêté concernant la formation professionnelle initiale de forestier-bûcheron/forestière-bûcheronne avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/61524/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61527/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11627"
 format: "pdf"
 ---
@@ -15,13 +15,13 @@ août
 2007
 
 Arrêté
-concernant la formation professionnelle initiale
-de forestier-bûcheron/forestière-bûcheronne
-avec certificat fédéral de capacité (CFC)
+concernant la formation professionnelle initiale de
+forestier-bûcheron/forestière-bûcheronne avec certificat
+fédéral de capacité (CFC)
 
 Etat au
 er
-1 août 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 13 décembre 20021);
@@ -37,9 +37,9 @@ territoire,
 arrête:
 Autorité
 
-Article premier6) Le Département de l'éducation, de la culture et des sports
-(ci-après: le département) est l'autorité chargée de la formation de la
-profession de forestier-bûcheron/forestière-bûcheronne avec CFC.
+Article premier6) Le Département de l'éducation et de la famille (ci-après: le
+département) est l'autorité chargée de la formation de la profession de
+forestier-bûcheron/forestière-bûcheronne avec CFC.
 
 Partage de
 compétences
@@ -55,8 +55,6 @@ d'entreprises
 Art. 38) Le service de la faune, des forêts et de la nature assume les visites
 d'entreprises destinées à s'assurer que les conditions pour former des
 apprenants sont réalisées. Il décide, d'entente avec le service des formations
-postobligatoires et de l'orientation, de la capacité d'une entreprise à former des
-apprenants.
 o
 
 FO 2007 N 61
@@ -71,7 +69,11 @@ RSN 414.10
 5)
 RSN 921.1
 6)
-Teneur selon A du 18 février 2008 (FO 2008 N° 14)
+Teneur selon A du 18 février 2008 (FO 2008 N° 14). Dans tout le texte, la désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+er
+31), avec effet au 1 août 2013.
 7)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52) et A du 27 septembre 2010 (FO 2010
 er
@@ -88,6 +90,8 @@ effet rétroactif au 1 août 2011
 1
 
 414.195
+postobligatoires et de l'orientation, de la capacité d'une entreprise à former des
+apprenants.
 Contrat de
 formation
 
@@ -121,7 +125,7 @@ Génie forestier
 
 5e semestre
 
-Récolte des bois III.
+Récolte des bois III
 
 Commission
 responsable de la
@@ -129,10 +133,10 @@ procédure de
 qualification et
 experts
 
-Art. 7 Le Département de l'éducation, de la culture et des sports, sur
-proposition du Département de la gestion du territoire, nomme au début de
-chaque période administrative la commission responsable de la procédure de
-qualification et le collège d'experts.
+Art. 711) Le département, sur proposition du Département du développement
+territorial et de l'environnement, nomme au début de chaque période
+administrative la commission responsable de la procédure de qualification et le
+collège d'experts.
 
 Examen médical
 
@@ -149,17 +153,10 @@ par l'Etat de Neuchâtel.
 
 Recours
 
-Art. 1011) Les décisions rendues en application du présent arrêté peuvent
+Art. 1012) Les décisions rendues en application du présent arrêté peuvent
 faire l'objet d'un recours au département, puis auprès du Tribunal cantonal,
 conformément à la loi sur la procédure et la juridiction administratives, du 27
-juin 197912).
-
-Abrogation
-
-Art. 11 L'arrêté concernant l'apprentissage et l'examen de fin d'apprentissage
-de forestier-bûcheron, du 19 février 199713), ainsi que l'arrêté portant
-modification de l'arrêté concernant l'apprentissage et l'examen de fin
-d'apprentissage de forestier-bûcheron, du 19 février 200714), sont abrogés.
+juin 197913).
 
 9)
 
@@ -171,27 +168,41 @@ effet rétroactif au 1 août 2011
 10)
 Teneur selon A du 12 novembre 2008 (FO 2008 N° 52)
 11)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+12)
 Teneur selon A du 18 février 2008 (FO 2008 N° 14) et A du 22 décembre 2010 (FO 2010
 er
 N°51) avec effet au 1 janvier 2011
-12)
-RSN 152.130
 13)
-FO 1997 N° 16
-14)
-FO 2007 N° 15
+RSN 152.130
 
 2
 
 414.195
+Abrogation
+
+Art. 11 L'arrêté concernant l'apprentissage et l'examen de fin d'apprentissage
+de forestier-bûcheron, du 19 février 199714), ainsi que l'arrêté portant
+modification de l'arrêté concernant l'apprentissage et l'examen de fin
+d'apprentissage de forestier-bûcheron, du 19 février 200715), sont abrogés.
+
 Entrée en vigueur
 
-Art. 12 1Le Département de l'éducation, de la culture et des sports et le
-Département de la gestion du territoire sont chargés de l'exécution du présent
-arrêté qui entre en vigueur immédiatement.
+Art. 12 1Le Département de l'éducation et de la famille et le Département du
+développement territorial et de l'environnement sont chargés de l'exécution du
+présent arrêté qui entre en vigueur immédiatement.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+14)
+15)
+
+FO 1997 N° 16
+FO 2007 N° 15
 
 3
