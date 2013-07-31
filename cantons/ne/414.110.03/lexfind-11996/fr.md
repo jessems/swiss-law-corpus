@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.110.03"
 title: "Arrêté relatif au subventionnement de la formation des adultes dans le canton de Neuchâtel"
 lang: "fr"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/63073/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63074/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11996"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ dans le canton de Neuchâtel
 
 Etat au
 er
-1 août 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur la formation professionnelle, du 22 février 20051);
@@ -140,9 +140,9 @@ du total des traitements de formateurs engagés.
 4. Subventions
 particulières
 
-Art. 7a5) 1Le Département de l'éducation, de la culture et des sports peut
-reconnaître une association ou une institution privée comme d'utilité publique
-aux conditions suivantes:
+Art. 7a5) 1Le Département de l'éducation et de la famille peut reconnaître une
+association ou une institution privée comme d'utilité publique aux conditions
+suivantes:
 – elle est implantée dans le canton;
 – elle collabore depuis plusieurs années aux activités du canton;
 – les prestations qu'elle propose concernent un public défavorisé et
@@ -170,17 +170,21 @@ canton.
 Les dépenses déterminantes reconnues par le canton sont les traitements
 bruts AVS ainsi que les charges sociales employeurs usuelles, y compris les
 cotisations au 2e pilier de la prévoyance.
-3
-
-Le matériel d'enseignement, les locations et les dépenses de l'administration
-ne font pas partie des dépenses déterminantes.
 5)
 
 2
 
-Introduit par A du 22 décembre 2009 (FO 2009 N° 51)
+Introduit par A du 22 décembre 2009 (FO 2009 N° 51). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 
 414.110.03
+3
+
+Le matériel d'enseignement, les locations et les dépenses de l'administration
+ne font pas partie des dépenses déterminantes.
 4
 
 Le canton verse une subvention de 45% sur la base de ces dépenses
