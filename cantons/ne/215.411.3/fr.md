@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "215.411.3"
 title: "Règlement sur l'épuration systématique des servitudes au registre foncier"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/57796/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57797/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10938"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ au registre foncier
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 52 du titre final du code civil suisse1);
@@ -46,8 +46,8 @@ ou par commune, sur arrêté spécial du Conseil d'Etat.
 Organes
 d'exécution
 
-Art. 33) 1L'exécution des mesures d'épuration systématique des servitudes
-est confiée à un fonctionnaire ad hoc institué substitut extraordinaire du
+Art. 33) 1L'exécution des mesures d'épuration systématique des servitudes est
+confiée à un fonctionnaire ad hoc institué substitut extraordinaire du
 conservateur du registre foncier (art. 7, al. 3, du règlement sur le registre
 foncier, du 25 septembre 1911) et assisté du personnel nécessaire.
 2
@@ -59,15 +59,11 @@ conférées au conservateur du registre foncier par les articles 743, 744, 969 e
 situation des immeubles.
 Surveillance
 
-Art. 44) Le Département de la gestion du territoire (ci-après: le département)
-exerce par le service de la géomatique et du registre foncier une surveillance
-générale sur les fonctionnaires chargés de l'épuration systématique des
-servitudes.
+Art. 44) Le Département du développement territorial et de l'environnement
+(ci-après: le département) exerce par le service de la géomatique et du registre
+foncier une surveillance générale sur les fonctionnaires chargés de l'épuration
+systématique des servitudes.
 
-Recours
-
-Art. 55) 1Les actes du substitut extraordinaire du conservateur du registre
-foncier peuvent faire l'objet d'un recours au département dans les conditions
 RLN II 799
 1)
 RS 210
@@ -77,14 +73,19 @@ RSN 211.1
 o
 Teneur selon A du 22 décembre 1993 (FO 1993 N 101)
 4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 5 mars 2008 (FO 2008 N° 16)
-5)
-o
-Teneur selon A du 22 décembre 1993 (FO 1993 N 101)
+Teneur selon A du 5 mars 2008 (FO 2008 N° 16). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
 
 1
 
 215.411.3
+Recours
+
+Art. 55) 1Les actes du substitut extraordinaire du conservateur du registre
+foncier peuvent faire l'objet d'un recours au département dans les conditions
 prévues aux articles 102 à 104 de l'ordonnance fédérale sur le registre foncier,
 du 22 février 19106).
 2
@@ -121,8 +122,8 @@ communications
 
 Art. 8 Les avis et communications qui conditionnent l'exercice d'un droit,
 notamment d'un droit de recours ou d'opposition, sont faits par plis
-recommandés, ou, si le domicile ou l'identité du destinataire est connu, par
-une insertion dans la Feuille officielle cantonale.
+recommandés, ou, si le domicile ou l'identité du destinataire est connu, par une
+insertion dans la Feuille officielle cantonale.
 
 CHAPITRE 2
 Radiation sur consentement de l'ayant droit
@@ -137,26 +138,27 @@ Recherche du
 consentement de
 l'ayant droit
 
-Art. 10 Lorsque le substitut extraordinaire constate qu'une servitude est
+Art. 107) Lorsque le substitut extraordinaire constate qu'une servitude est
 manifestement inutile (art. 736, 743, 744 du code civil), il se met en rapport,
 verbalement ou par écrit, avec le bénéficiaire de la servitude et s'emploie à
-obtenir son consentement à la radiation de l'inscription. Il soumet à la
-signature de l'ayant droit une formule appropriée.
+obtenir son consentement à la radiation de l'inscription. Il soumet à la signature
+de l'ayant droit une formule appropriée.
 
 Radiation
 
 Art. 11 Lorsque l'ayant droit a donné son consentement écrit, le substitut
 extraordinaire fait radier l'inscription, par le conservateur compétent, au fonds
-dominant, et au fonds servant, et il informe de la radiation le propriétaire
-grevé.
+dominant, et au fonds servant, et il informe de la radiation le propriétaire grevé.
 
-7)
-
+5)
 6)
 7)
 
 2
 
+o
+
+Teneur selon A du 22 décembre 1993 (FO 1993 N 101)
 RS 211.452.1
 o
 Teneur selon A du 22 décembre 1993 (FO 1993 N 101)
@@ -167,9 +169,7 @@ l'absence du
 consentement de
 l'ayant droit
 
-8)
-
-Art. 12 Si l'ayant droit refuse de consentir à la radiation, ou s'il ne peut pas
+Art. 128) Si l'ayant droit refuse de consentir à la radiation, ou s'il ne peut pas
 être atteint, le substitut extraordinaire se met en relation avec le propriétaire du
 fonds servant et lui expose le cas en l'invitant:
 a) à signer une requête tendant à la radiation de la servitude, s'il s'agit d'un
@@ -236,6 +236,7 @@ servitude s'il a la conviction qu'elle a perdu toute valeur juridique. Il entend
 
 Si une inscription est échue quant à sa durée le conservateur est dispensé
 d'entendre les intéressés.
+
 8)
 
 o
@@ -334,7 +335,7 @@ Abrogés par A du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 201
 
 215.411.3
 Art. 28 1Le jugement de la commission d'arbitrage est rendu, déposé et
-notifié conformément aux articles 485 à 487 du code de procédure civile17). Le
+notifié conformément aux articles 485 à 487 du code de procédure civile 17). Le
 greffe compétent est celui du district dans lequel est situé le fonds servant.
 2
 
@@ -357,9 +358,7 @@ TITRE III
 Frais des mesures d'épuration systématique des servitudes
 Gratuité
 
-1
-
-Art. 31 Sous réserve de l'article 32, les particuliers sont exonérés de tous
+Art. 31 1Sous réserve de l'article 32, les particuliers sont exonérés de tous
 émoluments et frais en relation directe avec l'épuration systématique des
 servitudes. La gratuité s'étend notamment à la radiation des inscriptions, à
 l'attestation de ces radiations sur les titres hypothécaires, aux avis,
@@ -464,7 +463,7 @@ Radiation à la requête du propriétaire ......................................
 17
 Radiation d'office .......................................................................
 18
-Compétence du juge .................................................................
+Compétence du juge ..................................................................
 19
 Abrogé .......................................................................................
 20
@@ -498,12 +497,12 @@ Abrogé ........................................................................
 27
 Abrogé .......................................................................................
 28
+Abrogé .......................................................................................
+29
 
 6
 
 215.411.3
-Abrogé .......................................................................................
-29
 Radiation ensuite d'arbitrage .....................................................
 30
 
