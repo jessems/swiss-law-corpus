@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.121.4"
 title: "Arrêté fixant les tarifs hospitaliers applicables aux assurés des caisses d'assurance-maladie reconnues, non bénéficiaires d'une convention d'hospitalisation"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54385/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54387/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10223"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ des caisses d'assurance-maladie reconnues,
 non bénéficiaires d'une convention d'hospitalisation
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 22quater, alinéas 3 à 5, de la loi fédérale sur l'assurance-maladie,
@@ -77,12 +78,8 @@ RLN III 54; abr. par A du 22 décembre 1997 (FO 1997 N° 99)
 1
 
 821.121.4
-c) pour les médicaments
+c) pour les médicaments fournis par
 neuchâtelois:
-
-fournis
-
-par
 
 les
 
@@ -95,7 +92,7 @@ Art. 2 L'arrêté approuvant la convention neuchâteloise d'hospitalisation du 2
 octobre 1974 et fixant les tarifs hospitaliers prévus à l'article 22quater, alinéas
 3 à 6, LAMA, et applicables aux assurés des caisses d'assurance-maladie
 reconnues, du 22 octobre 1974, est abrogé.
-Art. 34) Le Département de la santé et des affaires sociales est chargé de
+Art. 34) Le Département des finances et de la santé est chargé de
 l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
 au Recueil de la législation neuchâteloise.
 
@@ -103,4 +100,7 @@ au Recueil de la législation neuchâteloise.
 
 2
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
