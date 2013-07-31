@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "941.013"
 title: "Règlement concernant les distributeurs et les appareils automatiques"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53744/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53745/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10107"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 concernant les distributeurs et les appareils automatiques
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu les articles 28, lettre i, 56 à 63 et 81 de la loi sur la police du commerce, du
@@ -34,7 +35,8 @@ a) principe
 Article premier3) 1Nul ne peut installer, ni exploiter un distributeur ou un
 appareil automatique dans un établissement public du canton ou dans un autre
 lieu accessible au public sans être au bénéfice d'une autorisation délivrée par
-le service de la police administrative (ci-après: le service).
+le service de la consommation et des affaires vétérinaires4) (ci-après: le
+service).
 2
 
 Toutefois, sont interdits les appareils énumérés à l'article 57 de la loi, y
@@ -44,7 +46,7 @@ sous une forme quelconque (points, jetons, bons, etc.), un gain en espèces ou
 en nature.
 b) exception
 
-Art. 24) Sont exceptés, outre les distributeurs et appareils automatiques
+Art. 25) Sont exceptés, outre les distributeurs et appareils automatiques
 mentionnés à l'article 58 de la loi:
 a) les balances, les machines à laver, les séchoirs et les essoreuses
 automatiques;
@@ -65,21 +67,24 @@ RSN 941.010
 3)
 Teneur selon A du 30 avril 1997 (FO 1997 N° 33)
 4)
-Teneur selon A du 23 février 1994 (FO 1994 N° 17) avec effet au 1er juillet 1993
+Anciennement service de la police administrative
+5)
+er
+Teneur selon A du 23 février 1994 (FO 1994 N° 17) avec effet au 1 juillet 1993
 
 1
 
 941.013
 Avis d'installation
 
-Art. 35) Le titulaire de l'autorisation doit annoncer au service, dans les dix
+Art. 36) Le titulaire de l'autorisation doit annoncer au service, dans les dix
 jours, l'installation de tout distributeur ou appareil automatique sur le territoire
 cantonal.
 
 Vignette de
 contrôle
 
-Art. 46) Les distributeurs et les appareils automatiques dont l'installation et
+Art. 47) Les distributeurs et les appareils automatiques dont l'installation et
 l'exploitation ont été autorisées doivent être munis, de manière permanente et
 visible, de la vignette de contrôle délivrée par le service et portant le numéro
 de l'autorisation, ainsi que le millésime.
@@ -87,7 +92,7 @@ de l'autorisation, ainsi que le millésime.
 Déplacement
 remplacement
 
-Art. 57) 1En cas de déplacement d'un distributeur ou d'un appareil
+Art. 58) 1En cas de déplacement d'un distributeur ou d'un appareil
 automatique dans le canton, ou de remplacement d'un appareil défectueux, le
 titulaire de l'autorisation est tenu d'aviser immédiatement le service.
 2
@@ -98,7 +103,7 @@ Redevance
 annuelle
 a) montant
 
-Art. 68) Pour chaque distributeur ou appareil autorisé, la redevance annuelle
+Art. 69) Pour chaque distributeur ou appareil autorisé, la redevance annuelle
 perçue sur la base de son rendement probable, compte tenu de sa nature et
 du lieu où il est exploité, s'élève à:
 Fr.
@@ -107,10 +112,10 @@ Fr.
 60.–
 
 2. Distributeurs de cigarettes:
-a) jusqu'à 5000 paquets vendus par an ..........................................
+a) jusqu'à 5000 paquets vendus par an .........................................
 b) de 5001 à 10.000 paquets vendus par an ..................................
 c) de 10.001 à 20.000 paquets vendus par an ...............................
-d) plus de 20.000 paquets vendus par an .......................................
+d) plus de 20.000 paquets vendus par an ......................................
 
 100.–
 150.–
@@ -118,38 +123,45 @@ d) plus de 20.000 paquets vendus par an .......................................
 250.–
 
 3. Distributeurs d'essence:
-Redevance de base ........................................................................
-plus, par place de distribution ..........................................................
+Redevance de base .......................................................................
+plus, par place de distribution .........................................................
 
 100.–
 25.–
 
 4. Stations de lavage de véhicules:
-Par installation .................................................................................
+Par installation ...............................................................................
 
 100.–
 
 5. Jeux (trois au maximum):
-a) pour enfants ................................................................................
+a) pour enfants ..............................................................................
 b) appareils mécaniques, électriques,
-électromagnétiques ou électroniques .........................................
-c) autres appareils ..........................................................................
+électromagnétiques ou électroniques ........................................
+c) autres appareils .........................................................................
 b) cas particulier
 
 60.–
 200.–
 120.–
 
-Art. 79) Le service adapte les redevances prévues à l'article précédent,
+Art. 710) Le service adapte les redevances prévues à l'article précédent,
 d'office ou sur demande, lorsqu'en raison de la nature ou du débit d'un
 distributeur ou d'un appareil automatique d'un genre déterminé, elles
 apparaissent manifestement insuffisantes ou, au contraire, excessives.
 
-5)
 6)
-7)
+
+Teneur selon A du 30 avril 1997 (FO 1997 N° 33)
+Teneur selon A du 30 avril 1997 (FO 1997 N° 33)
 8)
+Teneur selon A du 30 avril 1997 (FO 1997 N° 33)
 9)
+er
+Teneur selon A du 23 février 1994 (FO 1994 N° 17) avec effet au 1 juillet 1993
+10)
+Teneur selon A du 30 avril 1997 (FO 1997 N° 33)
+7)
 
 2
 
@@ -157,13 +169,7 @@ apparaissent manifestement insuffisantes ou, au contraire, excessives.
 
 1. Distributeurs de marchandises et services:
 a) de consommation courante ........................................................
-b) de consommation occasionnelle .................................................
-
-Teneur selon A du 30 avril 1997 (FO 1997 N° 33)
-Teneur selon A du 30 avril 1997 (FO 1997 N° 33)
-Teneur selon A du 30 avril 1997 (FO 1997 N° 33)
-Teneur selon A du 23 février 1994 (FO 1994 N° 17) avec effet au 1er juillet 1993
-Teneur selon A du 30 avril 1997 (FO 1997 N° 33)
+b) de consommation occasionnelle ................................................
 
 941.013
 Jeux électromagnétiques
@@ -190,8 +196,8 @@ ou locale, à l'exploitant de l'appareil et à ses auxiliaires.
 
 Mesures de police
 
-Art. 1110) Sous réserve des compétences reconnues à d'autres autorités, le
-Département de la justice, de la sécurité et des finances prend les mesures
+Art. 1111) Sous réserve des compétences reconnues à d'autres autorités, le
+Département de la justice, de la sécurité et de la culture prend les mesures
 nécessaires pour que l'installation et l'exploitation de distributeurs ou
 d'appareils automatiques dans les établissements publics ou d'autres lieux
 accessibles au public ne troublent pas la sécurité, la tranquillité, la santé ou la
@@ -200,7 +206,7 @@ moralité publiques.
 Abrogation
 
 Art. 12 L'arrêté concernant les distributeurs et les appareils automatiques, du
-5 décembre 196311), est abrogé.
+5 décembre 196312), est abrogé.
 
 Entrée en vigueur
 
@@ -215,10 +221,14 @@ Le présent règlement entre en vigueur le 1er juillet 1993.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-10)
 11)
 
-Teneur selon A du 30 avril 1997 (FO 1997 N° 33) et A du 24 mai 2006 (FO 2006 N° 39)
+Teneur selon A du 30 avril 1997 (FO 1997 N° 33). La désignation du département a été
+adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des
+départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au
+er
+1 août 2013.
+12)
 RLN III 364
 
 3
