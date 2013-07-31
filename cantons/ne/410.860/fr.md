@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.860"
 title: "Arrêté concernant la médecine scolaire"
 lang: "fr"
-version: "2013-06-21"
-source: "https://www.lexfind.ch/tolv/54597/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/225837/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10262"
 format: "pdf"
 ---
@@ -18,10 +18,10 @@ Arrêté
 concernant la médecine scolaire
 
 Etat au
-21 juin 2013
+1er août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la lutte contre la tuberculose, du 13 juin 1928 1);
+vu la loi fédérale sur la lutte contre la tuberculose, du 13 juin 19281);
 vu la loi de santé, du 6 février 19952);
 vu la loi sur les vaccinations, du 28 février 19613);
 sur la proposition de la conseillère d'Etat, cheffe du Département de la justice,
@@ -30,8 +30,7 @@ arrête:
 
 Article premier4) Il entre dans les attributions des commissions scolaires, le
 cas échéant des directions d'école, de veiller à la bonne santé des élèves,
-sous la haute surveillance du Département de la santé et des affaires sociales
-(ci-après: le département).
+sous la haute surveillance du Département des finances et de la santé (ciaprès: le département).
 Art. 2 Le présent arrêté concerne les établissements d'enseignement
 primaire et secondaire du degré inférieur, communaux et intercommunaux, les
 écoles enfantines pour l'année qui précède l'entrée en scolarité obligatoire
@@ -53,27 +52,22 @@ Elle est consultée notamment pour:
 – établir les directives de médecine scolaire;
 – définir les activités de médecine scolaire;
 – assurer la mise à jour des documents et outils liés à la médecine scolaire;
-– mettre en œuvre des activités de prévention et de promotion de la santé
-dans le cadre scolaire.
-o
 
-FO 2005 N 7
-1)
-RS 818.102
-2)
-RSN 800.1
-3)
-RLN III 24
-4)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-5)
-RSN 832.10
-6)
-Introduit par A du 5 avril 2006 (FO 2006 N° 27) avec effet rétroactif au 1er avril 2006
+FO 2005 No 7
+1) RS 818.102
+2) RSN 800.1
+3) RLN III 24
+4) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+(FO 2013 N° 31), avec effet au 1er août 2013.
+5) RSN 832.10
+6) Introduit par A du 5 avril 2006 (FO 2006 N° 27) avec effet rétroactif au 1 er avril 2006
 
 1
 
 410.860
+– mettre en œuvre des activités de prévention et de promotion de la santé
+dans le cadre scolaire.
 4
 
 Elle se réunit selon les besoins, mais au minimum deux fois par année.
@@ -125,32 +119,28 @@ Art. 6 Les textes suivants sont abrogés:
 –
 
 l'arrêté concernant la médecine scolaire, du 10 janvier 19928);
-l'arrêté complémentaire relatif à la médecine scolaire, du 6 janvier 1988 9);
+l'arrêté complémentaire relatif à la médecine scolaire, du 6 janvier 19889);
 le tarif de la médecine scolaire, du 16 mars 199210);
-la décision modifiant le tarif de la médecine scolaire, du 4 janvier 1993 11).
+la décision modifiant le tarif de la médecine scolaire, du 4 janvier 199311).
 
 Art. 7
 2005.
 
 1
 
-Le présent arrêté entre en vigueur avec effet rétroactif au 1 er janvier
+Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
 
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil systématique de la
 législation neuchâteloise.
-
 7)
 
 RSN 152.72
 RLN XVI 194
-9)
-RLN XIII 203
-10)
-RLN XVI 277
-11)
-Non publié
+9) RLN XIII 203
+10) RLN XVI 277
+11) Non publié
 8)
 
 2
