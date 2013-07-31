@@ -1,10 +1,10 @@
 ---
 jurisdiction: "BE"
 number: "430.261.11"
-title: "Vorsorgereglement über die Leistungen und Beiträge der Bernischen Lehrerversicherungskasse (BLVK)"
+title: "Vorsorgereglement über die Leistungen und Beiträge der Bernischen Lehrerversicherungskasse"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/116164/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/116171/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21217"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 
 Vorsorgereglement
 über die Leistungen und Beiträge der Bernischen
-Lehrerversicherungskasse (BLVK)
+Lehrerversicherungskasse (BLVK-VR)
 Dieser Erlass wird in Anwendung von Artikel 5 des Publikationsgesetzes in der Bernischen Amtlichen
 Gesetzessammlung nur in der Form eines Verweises veröffentlicht.
 
@@ -47,3 +47,5 @@ BAG 10–51, in Kraft am 1. 8. 2010
 BAG 11–21, in Kraft am 1. 3. 2011
 16.11.2011 R
 BAG 11–135, in Kraft am 1. 1. 2012
+26.6.2013 R
+BAG 13–61, in Kraft am 1. 8. 2013
