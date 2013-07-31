@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "864.102"
 title: "Arrêté concernant le financement des mesures de défense contre l'incendie et les éléments naturels, de lutte contre les hydrocarbures, les produits chimiques et la radioactivité"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/58824/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58826/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11120"
 format: "pdf"
 ---
@@ -21,7 +21,8 @@ de lutte contre les hydrocarbures, les produits chimiques
 et la radioactivité
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la police du feu (LPF), du 7 février 19961), et son règlement
@@ -54,23 +55,13 @@ d'améliorer les mesures de défense contre l'incendie et les éléments naturel
 de lutte contre les hydrocarbures, les produits chimiques et la radioactivité.
 2
 
-Le Département de la justice, de la sécurité et des finances (ci-après: le
+Le Département de la justice, de la sécurité et de la culture (ci-après: le
 département) est compétent pour accorder ces subsides et les mettre à la
 charge du fonds, dans les limites de ses disponibilités.
-B. Autres
-dépenses
-prises en
-charge
 
-Art. 38)
+o
 
-1
-
-Le fonds peut également prendre à sa charge:
-
-a) les dépenses découlant des cours fédéraux et cantonaux en faveur des
-sapeurs-pompiers, excepté la compensation des pertes de salaire pour les
-FO 2001 No 28
+FO 2001 N 28
 1)
 RSN 861.10
 2)
@@ -84,13 +75,27 @@ RSN 963.102
 6)
 Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
 7)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-8)
-Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
 864.102
+B. Autres
+dépenses
+prises en
+charge
+
+Art. 38)
+
+1
+
+Le fonds peut également prendre à sa charge:
+
+a) les dépenses découlant des cours fédéraux et cantonaux en faveur des
+sapeurs-pompiers, excepté la compensation des pertes de salaire pour les
 élèves, ainsi que des exercices organisés dans l'intérêt général impliquant
 des sapeurs-pompiers;
 b) une allocation forfaitaire destinée aux CS comme participation aux charges
@@ -142,25 +147,31 @@ A. En général
 Art. 6 Des subsides peuvent être alloués aux communes, aux groupes de
 communes, aux CS et aux particuliers pour l'acquisition du matériel homologué
 suivant:
-a) matériel d'extinction:
-– tuyaux, lances, diviseurs, colonnes mobiles, raccords, clés
-– matériel pour production de mousse et de poudre
-– canons à mousse, à eau, rideaux d'eau
-9)
+
+8)
+
+Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
+Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
 10)
+Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
+9)
 
 2
 
-Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
-Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
-
 864.102
+a) matériel d'extinction:
+–
+–
+–
 –
 –
 –
 –
 –
 
+tuyaux, lances, diviseurs, colonnes mobiles, raccords, clés
+matériel pour production de mousse et de poudre
+canons à mousse, à eau, rideaux d'eau
 bacs
 dévidoirs, hottes
 matériel d'extinction portatif
@@ -236,15 +247,16 @@ g) matériel de signalisation routière:
 – lampes de chantier
 – équipement personnel de sécurité;
 h) habillement et équipement:
+
+3
+
+864.102
 – tenues d'exercice et d'attente: combi-salopettes et pulls, ou tenues deux
 pièces, polo et pull, vestes contre la pluie, couvre-chefs, grades,
 ceintures
 – tenues d'intervention: manteaux et pantalons de protection contre le feu,
 casques, gants, bottes;
 i) matériel d'instruction:
-3
-
-864.102
 – règlements
 – appareils à fumée;
 j) matériel de lutte et de protection contre les hydrocarbures, les produits
@@ -306,13 +318,7 @@ c) catégorie 3:
 – une échelle remorquable
 – une motopompe
 – appareils de protection de la respiration
-– un véhicule léger (moins de 3.5 tonnes) et un lourd (max. 5.5 tonnes), ou
-deux légers
-– remorques et chariots;
-d) catégorie 4 à 7:
-– échelles de toutes catégories
-– motopompes
-– appareils de protection de la respiration
+
 11)
 
 4
@@ -320,9 +326,24 @@ d) catégorie 4 à 7:
 Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
 
 864.102
-– véhicules lourds et légers
-– échelle automobile
+– un véhicule léger (moins de 3.5 tonnes) et un lourd (max. 5.5 tonnes), ou
+deux légers
 – remorques et chariots;
+d) catégorie 4 à 7:
+–
+–
+–
+–
+–
+–
+
+échelles de toutes catégories
+motopompes
+appareils de protection de la respiration
+véhicules lourds et légers
+échelle automobile
+remorques et chariots;
+
 e) groupes de communes:
 –
 –
@@ -383,15 +404,15 @@ interventions chimiques 43.000 francs, soit au total 122.000 francs;
 c) CS du Landeron
 Interventions feu 18.000 francs, désincarcération 2.000 francs,
 interventions chimiques 3.000 francs, soit au total 23.000 francs;
+5
+
+864.102
 d) CS du Littoral Ouest
 Interventions feu 12.000 francs, désincarcération 2.000 francs,
 interventions chimiques 3.000 francs, soit au total 17.000 francs;
 e) CS du Val-de-Travers
 Interventions feu 12.000 francs, désincarcération 2.000 francs,
 interventions chimiques 3.000 francs, soit au total 17.000 francs;
-5
-
-864.102
 f) CS du Val-de-Ruz
 Interventions feu 12.000 francs, désincarcération 2.000 francs,
 interventions chimiques 3.000 francs soit au total 17.000 francs.
@@ -444,6 +465,17 @@ Des subsides pour l'acquisition de matériel lourd au sens de l'article 7 ne son
 en principe plus accordés pour le même objet avant l'écoulement d'une
 période de 15 ans.
 
+12)
+
+Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
+Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
+14)
+RSN 152.130
+13)
+
+6
+
+864.102
 Seconde partie: financée par l'ECAP
 Section 1: Objets et taux de la subvention
 Matériels lourds
@@ -452,19 +484,6 @@ Art. 1615) 1Les matériels lourds des CS faisant l'objet de conventions sont
 acquis par l'ECAP qui en reste propriétaire. Ils sont mis à disposition des CS
 contre le paiement d'une annuité de location faisant l'objet d'une subvention de
 60% calculée sur la base du prix d'acquisition. Il s'agit des matériels suivants:
-12)
-
-Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
-Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
-14)
-RSN 152.130
-15)
-Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
-13)
-
-6
-
-864.102
 –
 –
 –
@@ -514,15 +533,26 @@ Art. 1918) 1La construction, l'acquisition et l'agrandissement de bâtiments
 existants destinés aux sapeurs-pompiers sont subventionnés, dans la mesure
 où ils répondent aux besoins reconnus par l'ECAP et le service.
 2
-
 Les subventions sont attribuées sur la base des forfaits suivants:
-
 a) hangar: 230 francs par mètre carré;
 b) locaux administratifs: 350 francs par mètre carré.
 3
 
 Aucune subvention n'est accordée pour l'entretien et la réfection.
 
+15)
+
+Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
+Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
+17)
+Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
+18)
+Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
+16)
+
+7
+
+864.102
 Autres subsides
 
 Art. 19a19) 1Sont accordées aux propriétaires de bâtiments sis dans le canton
@@ -531,32 +561,17 @@ sur les constructions N° 101 de l'ECAP "Installations d'extinction - extincteur
 portatifs et postes incendie", les subventions forfaitaires suivantes:
 Fr.
 
-a) extincteur poudre, 6 kg ...............................................................
-b) extincteur poudre, 9 kg ...............................................................
+a) extincteur poudre, 6 kg ..............................................................
+b) extincteur poudre, 9 kg ..............................................................
 c) extincteur à base d'eau et de mousse, 6 litres ...........................
 d) extincteur à base d'eau et de mousse, 9 litres ...........................
+e) extincteur CO², 5 kg ...................................................................
+f) extincteur CO², 2 kg ...................................................................
 
 65.–
 70.–
 65.–
 70.–
-
-16)
-
-Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
-Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
-18)
-Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
-19)
-Introduit par A du 22 décembre 2003 (FO 2003 N° 99)
-17)
-
-7
-
-864.102
-e) extincteur CO², 5 kg ....................................................................
-f) extincteur CO², 2 kg ....................................................................
-
 80.–
 40.–
 
@@ -570,9 +585,8 @@ de 60 francs par participant.
 Section 2: Procédure et conditions d'octroi
 Compétence
 
-Art. 2020) 1La Chambre décide, le cas échéant en accord avec le
-Département de la justice, de la santé et de la sécurité, de l'octroi de subsides,
-ainsi que des promesses de subvention.
+Art. 2020) 1La Chambre décide, le cas échéant en accord avec le département
+de l'octroi de subsides, ainsi que des promesses de subvention.
 2
 
 Ses décisions peuvent faire l'objet d'un recours, conformément à la loi sur la
@@ -611,8 +625,20 @@ contre l'incendie et les éléments naturels, de lutte contre les hydrocarbures,
 les produits chimiques et la radioactivité, du 24 mars 199722);
 b) l'arrêté concernant l'organisation et l'intervention des CS intercommunaux et
 des centres de renforts chimiques, du 27 août 199723);
-c) l'arrêté concernant les subsides alloués aux CS, du 3 septembre 1997.
+19)
 
+Introduit par A du 22 décembre 2003 (FO 2003 N° 99)
+Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
+21)
+Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
+22)
+FO 1997 N° 25
+20)
+
+8
+
+864.102
+c) l'arrêté concernant les subsides alloués aux CS, du 3 septembre 1997.
 Promulgation et
 entrée en vigueur
 
@@ -628,14 +654,8 @@ Le présent arrêté entre en vigueur avec effet rétroactif au 1er janvier
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-20)
-
-Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
-Teneur selon A du 22 décembre 2003 (FO 2003 N° 99)
-22)
-FO 1997 N° 25
 23)
-FO 1997 N° 66
-21)
 
-8
+FO 1997 N° 66
+
+9
