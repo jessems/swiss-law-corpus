@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "390.200"
 title: "Einführungsgesetz zum Tierseuchengesetz"
 lang: "de"
-version: "2009-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/390.200/versions/592/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/390.200/versions/1748/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1396"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Tierseuchengesetz
 
 (EG TSG)
 
-Vom 06.05.2008 (Stand 01.01.2009)
+Vom 06.05.2008 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -90,32 +90,32 @@ beschliesst:
 
 <sup>1</sup> Viehhändlerinnen und Viehhändler sind nach den Bestimmungen der Interkantonalen Übereinkunft über den Viehhandel (Viehhandelskonkordat) vom 13. September 1943[^3] zur Leistung einer Kaution verpflichtet und haben die vom Regierungsrat im Rahmen der Konkordatsbestimmungen festgesetzten Grund- und Umsatzgebühren zu entrichten.
 
-###### § 7 Spezialfinanzierung
+###### § 7 Finanzierung \*
 
-<sup>1</sup> Für die Tierseuchenbekämpfung wird eine Spezialfinanzierung geführt.
+<sup>1</sup> Für die Tierseuchenbekämpfung werden zweckgebundene Erträge gemäss § 15 Abs. 2 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^4] im Globalbudget verwendet. \*
 
-<sup>2</sup> Sie wird in der Verwaltungsrechnung des Kantons in einem separaten Abschnitt geführt.
+<sup>2</sup> … \*
 
-<sup>3</sup> Der Vorschuss oder die Verpflichtung gegenüber der Spezialfinanzierung wird in der Bilanz separat ausgewiesen.
+<sup>3</sup> … \*
 
-###### § 8 Aufwand
+###### § 8 Verwendung der zweckgebundenen Erträge \*
 
-<sup>1</sup> Als Aufwand der Spezialfinanzierung gelten
+<sup>1</sup> Die zweckgebundenen Erträge werden verwendet für \*
 
 - a) Entschädigung bei Nutztierverlusten gemäss § 3,
 - b) Kosten der Entsorgung infolge einer Tierseuche umgestandener Tiere,
-- c) Entschädigungen an Personen, welche zur Bekämpfung von Tierseuchen eingesetzt werden,
+- c) \* Entschädigungen an Personen, die zur Bekämpfung von Tierseuchen eingesetzt werden,
 - d) Probeerhebungen und Laboruntersuchungen,
 - e) Fahrzeuge, Geräte und weiteres Material, die für die Bekämpfung von Tierseuchen benötigt werden,
 - f) aus dem Vertrag mit einer Entsorgungsfirma vom Kanton zu übernehmende Kosten, soweit sie nicht von Gemeinden oder Dritten getragen werden müssen,
 - g) Beiträge an Tiergesundheitsdienste im Rahmen des Bundesrechts oder aufgrund eines entsprechenden Beschlusses des Regierungsrats,
 - h) sämtliche übrigen zur Tierseuchenbekämpfung notwendigen Massnahmen, soweit dafür nicht Dritte aufzukommen haben.
 
-<sup>2</sup> Der Regierungsrat kann durch Verordnung weitere Massnahmen bezeichnen, die als Aufwand der Spezialfinanzierung gelten. Diese müssen in einem unmittelbaren Zusammenhang mit der Tierseuchenbekämpfung stehen.
+<sup>2</sup> Der Regierungsrat kann durch Verordnung weitere Massnahmen bezeichnen, die aus den zweckgebundenen Erträgen finanziert werden. Diese müssen in einem unmittelbaren Zusammenhang mit der Tierseuchenbekämpfung stehen. \*
 
-###### § 9 Ertrag
+###### § 9 Zweckgebundener Ertrag \*
 
-<sup>1</sup> Als zweckgebundener Ertrag der Spezialfinanzierung gelten
+<sup>1</sup> Als zweckgebundener Ertrag innerhalb des Globalbudgets gelten \*
 
 - a) Beiträge von Bund und Kanton entsprechend den jährlichen Einnahmen gemäss Litera b und c,
 - b) Tierhalterbeiträge gemäss § 5,
@@ -123,9 +123,9 @@ beschliesst:
 - d) Erlöse aus der Verwertung jener Tiere, für die der Kanton eine Entschädigung bezahlt,
 - e) alle weiteren Gebühren, die im Zusammenhang mit der Tierseuchenbekämpfung erhoben werden.
 
-<sup>2</sup> Weist die Bilanz der Spezialfinanzierung einen Bestand von mehr als 5 Mio. Franken auf, nimmt der Regierungsrat Anpassungen bei den Beiträgen und Gebühren vor.
+<sup>2</sup> Weist die Rücklage für die Tierseuchenbekämpfung einen Bestand von mehr als Fr. 5 Mio. auf, nimmt der Regierungsrat Anpassungen bei den Beiträgen und Gebühren vor. \*
 
-<sup>3</sup> Muss der Kanton aufgrund ausserordentlicher Umstände zusätzliche finanzielle Mittel für die Tierseuchenbekämpfung aufwenden, die durch die Spezialfinanzierung nicht gedeckt werden können, nimmt der Regierungsrat Anpassungen bei den Beiträgen und Gebühren so vor, dass mittelfristig ein Ausgleich des Vorschusses an die Spezialfinanzierung erreicht wird. Der Regierungsrat kann dazu den maximalen Beitragssatz gemäss § 5 Abs. 3 vorübergehend um 50 % überschreiten.
+<sup>3</sup> Muss der Kanton aufgrund ausserordentlicher Umstände zusätzliche finanzielle Mittel für die Tierseuchenbekämpfung aufwenden, die durch die Rücklagen für die Tierseuchenbekämpfung nicht gedeckt werden können, nimmt der Regierungsrat Anpassungen bei den Beiträgen und Gebühren so vor, dass mittelfristig ein Ausgleich erreicht wird. Der Regierungsrat kann dazu den maximalen Beitragssatz gemäss § 5 Abs. 3 vorübergehend um 50 % überschreiten. Die Vorfinanzierung erfolgt durch Einlagen zulasten des entsprechenden Globalbudgets. \*
 
 # 3. Entsorgung tierischer Nebenprodukte
 
@@ -176,11 +176,9 @@ beschliesst:
 
 <sup>1</sup> Im Fall einer abschliessenden Regelung des Viehhandels und der zu entrichtenden Gebühren durch den Bund ist der Regierungsrat ermächtigt, das Viehhandelskonkordat zu kündigen beziehungsweise eine entsprechende Aufhebungsvereinbarung zu unterzeichnen sowie die §§ 4, 6 und 9 dieses Gesetzes zu ändern oder aufzuheben.
 
-<sup>2</sup> Die bei einer Aufhebung des Viehhandelskonkordats dem Kanton zufallenden Mittel gelten als Ertrag der Spezialfinanzierung gemäss § 9.
+<sup>2</sup> Die bei einer Aufhebung des Viehhandelskonkordats dem Kanton zufallenden Mittel werden der Rücklage für die Tierseuchenbekämpfung gutgeschrieben. \*
 
-###### § 17 Einmaleinlage des Kantons
-
-<sup>1</sup> Der Kanton leistet aus dem kantonalen Agrarfonds gemäss § 29 des Gesetzes über die Erhaltung und Förderung der Landwirtschaft (Landwirtschaftsgesetz) vom 11. November 1980[^4] auf den Zeitpunkt des Inkrafttretens dieses Gesetzes eine einmalige Einlage in der Höhe von 1 Mio. Franken in die Spezialfinanzierung.
+###### § 17 \* …
 
 ###### § 18 Vollzug
 
@@ -213,15 +211,43 @@ Schmid
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 06.05.2008 | 01.01.2009 | Erlass | Erstfassung | 2008 S. 438 |
+| 05.06.2012 | 01.08.2013 | § 7 | Titel geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 7 Abs. 1 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 7 Abs. 2 | aufgehoben | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 7 Abs. 3 | aufgehoben | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 8 | Titel geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 8 Abs. 1 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 8 Abs. 1, lit. c) | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 8 Abs. 2 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 9 | Titel geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 9 Abs. 1 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 9 Abs. 2 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 9 Abs. 3 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 16 Abs. 2 | geändert | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 17 | aufgehoben | 2013/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.05.2008 | 01.01.2009 | Erstfassung | 2008 S. 438 |
+| § 7 | 05.06.2012 | 01.08.2013 | Titel geändert | 2013/1-09 |
+| § 7 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 7 Abs. 2 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
+| § 7 Abs. 3 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
+| § 8 | 05.06.2012 | 01.08.2013 | Titel geändert | 2013/1-09 |
+| § 8 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 8 Abs. 1, lit. c) | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 8 Abs. 2 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 9 | 05.06.2012 | 01.08.2013 | Titel geändert | 2013/1-09 |
+| § 9 Abs. 1 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 9 Abs. 2 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 9 Abs. 3 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 16 Abs. 2 | 05.06.2012 | 01.08.2013 | geändert | 2013/1-09 |
+| § 17 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 
 [^1]: SR 916.40
 [^2]: SR 916.441.22
 [^3]: SAR 396.100
-[^4]: SAR 910.100
+[^4]: SAR 612.300
 [^5]: RRB vom 19. November 2008 (AGS 2008 S. 446)
