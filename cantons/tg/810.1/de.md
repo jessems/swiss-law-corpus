@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "810.1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/810.1/versions/598/show_as_json"
+version: "2013-08-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/810.1/versions/744/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17866"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Gesundheitswesen
 
 (Gesundheitsgesetz)
 
-vom 05.06.1985 (Stand 01.01.2013)
+vom 05.06.1985 (Stand 01.08.2013)
 
 # 1. Öffentliche Gesundheitspflege
 
@@ -366,9 +366,9 @@ vom 05.06.1985 (Stand 01.01.2013)
 
 ###### § 37 Ort
 
-<sup>1</sup> Der Verstorbene wird auf einem Friedhof seiner Wohnsitzgemeinde bestattet.
+<sup>1</sup> Der Verstorbene wird auf einem Friedhof bestattet. Die Gemeinden können unter Wahrung der öffentlich-rechtlichen Vorschriften Areale für alternative Bestattungsformen ausscheiden, für deren Kosten sie nicht aufzukommen haben. \*
 
-<sup>2</sup> Auf Wunsch des Verstorbenen oder seiner nächsten Angehörigen kann die Bestattung auch in einer anderen Gemeinde erfolgen.
+<sup>2</sup> Anspruch auf Bestattung besteht in jener Gemeinde, in welcher der Verstorbene zum Zeitpunkt des Todes seinen Wohnsitz hatte. Auf Wunsch des Verstorbenen oder seiner nächsten Angehörigen kann die Bestattung auch in einer anderen Gemeinde erfolgen. \*
 
 <sup>3</sup> Hatte der Verstorbene keinen festen Wohnsitz oder kommt niemand für die Kosten des Rücktransportes in seine Wohnsitzgemeinde auf, wird er in jener Gemeinde bestattet, in welcher der Tod eingetreten oder der Leichnam gefunden worden ist.
 
@@ -482,6 +482,8 @@ ABl. 24/1985 ABl. 24/1987
 | § 34 Abs. 3 | 21.10.2009 | 01.06.2010 | eingefügt | 44/2009 |
 | § 35 | 21.10.2009 | 01.06.2010 | geändert | 44/2009 |
 | § 35 Abs. 2 | 29.02.2012 | 01.01.2013 | geändert | 10/2012 |
+| § 37 Abs. 1 | 27.03.2013 | 01.08.2013 | geändert | 14/2013 |
+| § 37 Abs. 2 | 27.03.2013 | 01.08.2013 | geändert | 14/2013 |
 | § 40 Abs. 1 | 21.10.2009 | 01.06.2010 | geändert | 44/2009 |
 | § 40 Abs. 2 | 21.10.2009 | 01.06.2010 | aufgehoben | 44/2009 |
 | § 40 Abs. 3 | 21.10.2009 | 01.06.2010 | aufgehoben | 44/2009 |
