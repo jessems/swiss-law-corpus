@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.130"
 title: "Directives concernant l'application de l'arrêté du Conseil d'Etat concernant les dispositifs d'alarme contre les agressions, l'effraction et le vol"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57352/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57353/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10853"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ concernant les dispositifs d'alarme contre
 les agressions, l'effraction et le vol
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le département de Police de la République et Canton de Neuchâtel,
 vu l'article 14 de l'arrêté concernant les dispositifs d'alarme concernant les
@@ -182,15 +183,30 @@ centre de prendre toutes les mesures nécessaires pour sauvegarder les
 biens du client.
 Art. 32) 1Les décisions prises en application de la présente décision peuvent
 faire l'objet d'un recours auprès du Département de la justice, de la sécurité et
-des finances, s'il s'agit d'une décision du commandant de la police cantonale.
+de la culture (ci-après: le département), s'il s'agit d'une décision du
+commandant de la police cantonale.
 2
 
-Les décisions du Département de la justice, de la sécurité et des finances
-peuvent faire l'objet d'un recours au Tribunal administratif.
+Les décisions du département peuvent faire l'objet d'un recours au Tribunal
+administratif.
 3
 
 La loi sur la procédure et la juridiction administratives, du 27 juin 1979
 (LPJA)3) est applicable.
+
+2)
+
+3)
+
+4
+
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
+RSN 152.130
+
+561.130
 Art. 4
 
 1
@@ -202,10 +218,4 @@ Les présentes directives entrent immédiatement en vigueur.
 Elles seront publiées dans la Feuille officielle et insérées au Recueil de la
 législation neuchâteloise.
 
-2)
-3)
-
-4
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
-RSN 152.130
+5
