@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "442.11"
 title: "Arrêté concernant la statistique fédérale sur l'état annuel de la population"
 lang: "fr"
-version: "1980-11-26"
-source: "https://www.lexfind.ch/tolv/54185/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54187/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10187"
 format: "pdf"
 ---
@@ -15,8 +15,12 @@ novembre
 1980
 
 Arrêté
-concernant la statistique fédérale sur l'état annuel
-de la population
+concernant la statistique fédérale sur l'état annuel de la
+population
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'ordonnance fédérale concernant la statistique fédérale sur l'état annuel de
@@ -56,7 +60,14 @@ RS 431.112.1
 1
 
 442.11
-Art. 7 Le département de l'Industrie est chargé de l'exécution du présent
-arrêté qui sera publié dans la Feuille officielle.
+Art. 72) Le Département de l'économie et de l'action sociale est chargé de
+l'exécution du présent arrêté qui sera publié dans la Feuille officielle.
+
+2)
 
 2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
