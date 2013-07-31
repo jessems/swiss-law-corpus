@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "561.160"
 title: "Règlement d'application du concordat instituant des mesures contre la violence lors de manifestations sportives"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63672/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63674/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12151"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ lors de manifestations sportives (RE-CVMS)
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu le décret portant ratification au concordat instituant les mesures contre la
@@ -33,9 +33,9 @@ arrête:
 
 Compétences
 
-Article premier 1Le Département de la justice, de la sécurité et des finances
-(ci-après: DJSF) est compétent pour définir le périmètre des zones sujettes à
-interdiction (art. 4 al. 1 dernière phrase du concordat).
+Article premier2) 1Le Département de la justice, de la sécurité et de la culture
+(ci-après: le département) est compétent pour définir le périmètre des zones
+sujettes à interdiction (art. 4 al. 1 dernière phrase du concordat).
 2
 
 Les officiers de la police neuchâteloise sont compétents pour:
@@ -45,51 +45,59 @@ b) prononcer l'obligation de se présenter à la police (art. 6 du concordat);
 c) prononcer la garde à vue (art. 8 du concordat).
 Recours
 
-Art. 22) 1La décision de l'officier de police peut faire l'objet d'un recours au
-DJSF dans les trente jours qui suivent sa notification.
+Art. 23) 1La décision de l'officier de police peut faire l'objet d'un recours au
+département dans les trente jours qui suivent sa notification.
 2
 
-La décision du DJSF peut faire l'objet d'un recours au Tribunal cantonal.
-
+La décision du département peut faire l'objet d'un recours au Tribunal
+cantonal.
 3
 
-Le recours au DJSF ou au Tribunal cantonal n'a pas d'effet suspensif, sauf
-décision contraire de l'autorité de recours (art. 12 du concordat).
+Le recours au département ou au Tribunal cantonal n'a pas d'effet suspensif,
+sauf décision contraire de l'autorité de recours (art. 12 du concordat).
 4
 
 La loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-19793), est applicable pour le surplus.
+19794), est applicable pour le surplus.
 Abrogation
 
 Art. 3 Le règlement d'application des dispositions de la loi fédérale instituant
 des mesures visant au maintien de la sûreté intérieure en matière de violence
-lors de manifestations sportives, du 19 février 20074) est abrogé.
+lors de manifestations sportives, du 19 février 20075) est abrogé.
 
-Entrée en vigueur
-
-Art. 4
-
-1
-
-Le présent règlement entre en vigueur le 1er janvier 2010.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
 o
 
 FO 2009 N 51
 1)
 RSN 560.160.0
 2)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+3)
 er
 Teneur selon R du 24 mars 2010 (FO 2010 N° 12) avec effet au 1 janvier 2010 et A du 22
 er
 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
-3)
-RSN 152.130
 4)
+RSN 152.130
+5)
 FO 2007 N° 15
 
 1
+
+561.160
+Entrée en vigueur
+
+Art. 4
+2
+
+1
+
+Le présent règlement entre en vigueur le 1er janvier 2010.
+
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
+
+2
