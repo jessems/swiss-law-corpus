@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "713.100"
 title: "Gesetz über Raumentwicklung und Bauwesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/1333/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/1336/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/471"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Gesetz
 über Raumentwicklung und Bauwesen 1) *
 (Baugesetz, BauG)
-Vom 19. Januar 1993 (Stand 1. Januar 2013)
+Vom 19. Januar 1993 (Stand 1. August 2013)
 
 Der Grosse Rat des Kantons Aargau,
 gestützt auf §§ 42–47 der Kantonsverfassung,
@@ -128,12 +128,14 @@ Geschlechter.
 
 § 7a * Programm- bzw. Leistungsvereinbarungen mit dem Bund
 1
-Der Regierungsrat ist im Rahmen der bewilligten Globalkredite und beschlossenen
-Ziele endgültig zuständig für den Abschluss von Programm- beziehungsweise Leistungsvereinbarungen gemäss Art. 18d des Bundesgesetzes über den Natur- und
-Heimatschutz (NHG) vom 1. Juli 1966 1), Art. 8 des Bundesgesetzes über den Wasserbau vom 21. Juni 1991 2), Art. 49a des Bundesgesetzes über die Nationalstrassen
-(NSG) vom 8. März 1960 3), Art. 50 Abs. 1 lit. b des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz, USG) vom 7. Oktober 1983 4) und Art. 61 des
-Bundesgesetzes über den Schutz der Gewässer (Gewässerschutzgesetz, GSchG) vom
-24. Januar 1991 5).
+Der Regierungsrat ist im Rahmen der beschlossenen Budgetmittel und Verpflichtungskredite sowie der beschlossenen Ziele endgültig zuständig für den Abschluss
+von Programm- beziehungsweise Leistungsvereinbarungen gemäss Art. 18d des
+Bundesgesetzes über den Natur- und Heimatschutz (NHG) vom 1. Juli 1966 1),
+Art. 8 des Bundesgesetzes über den Wasserbau vom 21. Juni 1991 2), Art. 49a des
+Bundesgesetzes über die Nationalstrassen (NSG) vom 8. März 1960 3), Art. 50
+Abs. 1 lit. b des Bundesgesetzes über den Umweltschutz (Umweltschutzgesetz,
+USG) vom 7. Oktober 1983 4) und Art. 61 des Bundesgesetzes über den Schutz der
+Gewässer (Gewässerschutzgesetz, GSchG) vom 24. Januar 1991 5). *
 
 1)
 2)
@@ -561,10 +563,10 @@ Gebühren erlassen; er kann insbesondere Mindestansätze festsetzen.
 5
 
 Für Grundeigentümerbeiträge besteht auf den Grundstücken, denen durch die Erstellung, Änderung oder Erneuerung der Erschliessungsanlagen Vorteile erwachsen,
-ohne Eintrag im Grundbuch ein gesetzliches Grundpfandrecht, das allen eingetragenen Belastungen vorgeht. Das gesetzliche Pfandrecht erlischt, wenn es nicht innert
-2 Jahren nach Abschluss des gesamten Erschliessungswerks im Grundbuch eingetragen wird.
-
+ohne Eintrag im Grundbuch ein gesetzliches Grundpfandrecht, das allen eingetragenen Belastungen vorgeht. Das gesetzliche Pfandrecht erlischt, wenn es nicht innert 2
+Jahren nach Abschluss des gesamten Erschliessungswerks im Grundbuch eingetragen wird.
 § 35 * Verfahren
+1
 Der Gemeinderat, bei Gemeindeverbänden der Vorstand, bestimmt die Beitragspflichtigen und deren einzelne Beiträge an die Grob- und Feinerschliessung in einem
 Beitragsplan. Dieser wird während 30 Tagen öffentlich aufgelegt. In Verfahren, die
 nur wenige Grundeigentümer betreffen, kann die öffentliche Auflage entweder
@@ -576,8 +578,6 @@ Gegen den Beitragsplan kann während der Auflagefrist, gegen andere Abgabeverfü
 …*
 4
 Der Gemeinderat, bei Gemeindeverbänden der Vorstand, kann in Härtefällen Zahlungserleichterungen gewähren. Beiträge für dem bäuerlichen Bodenrecht unterstehende unüberbaute Grundstückteile in Bauzonen werden gestundet.
-1
-
 § 36
 Erschliessung bei Bevorschussung durch Grundeigentümer
 1
@@ -775,8 +775,8 @@ a)
 für Gebäude, gebäudeähnliche Bauten, Tankstellen, oberirdische Tanks und
 dergleichen mindestens 18 m;
 b) * für Kleinbauten, Kies- und andere Gruben, Steinbrüche, unterirdische Bauten,
-Anlagen und Bauteile, sowie Bauten, Anlagen und Bauteile, die höchstens
-80 cm über das massgebende Terrain hinausragen, mindestens 8 m;
+Anlagen und Bauteile, sowie Bauten, Anlagen und Bauteile, die höchstens 80
+cm über das massgebende Terrain hinausragen, mindestens 8 m;
 c) * für Strassen 4 m; liegen zwischen Fahrbahn und Wald Geh- oder Radwege,
 beträgt der Abstand 3 m. In Sondernutzungsplänen und kantonalen Strassenbauprojekten können diese Abstände herabgesetzt werden. Für Flurwege sind
 Abstandsunterschreitungen direkt gestützt auf die waldgesetzlichen Bestimmungen zulässig.
@@ -2484,7 +2484,7 @@ Auf laufende kantonale Nutzungsplanungen ist das neue Recht anzuwenden.
 2
 Die Gemeinden können Grundstücke, die zur Anpassung an das Bundesgesetz über
 die Raumplanung 1) von der Bauzone ausgeschlossen werden müssen, in eine Übergangszone einweisen, wenn sie nicht aus überwiegenden Interessen einer andern
-Zone zuzuordnen sind. Bauten und Anlagen sind nur nach Art. 24 des Bundesgesetzes über die Raumplanung 1) zulässig. Die Eigentümer können frühestens 10 Jahre
+Zone zuzuordnen sind. Bauten und Anlagen sind nur nach Art. 24 des Bundesgesetzes über die Raumplanung 2) zulässig. Die Eigentümer können frühestens 10 Jahre
 nach der Genehmigung des allgemeinen Nutzungsplans (Zonenplans) eine Überprüfung der Zoneneinteilung verlangen.
 3
 Die bei Inkrafttreten dieses Gesetzes beim Grossen Rat hängigen Verfahren betreffend Genehmigung kommunaler Sondernutzungspläne werden nach bisherigem
@@ -2495,9 +2495,11 @@ Kraft getreten sind, können dem Verwaltungsgericht nicht mehr zur Überprüfung
 unterbreitet werden.
 
 1)
+2)
 
 54
 
+SR 700
 SR 700
 
 713.100
@@ -2517,6 +2519,7 @@ Angenommen in der Volksabstimmung vom 6. Juni 1993,
 23. November 1997, 28. November 1999.
 Inkrafttreten: 1. April 1994 1) (mit Ausnahme der §§ 34 und 35) 2)
 §§ 39, 40, 165 und 167 (mit Ausnahme von § 68 VRPG): 14. Juli 1993 3)
+
 § 34 Abs. 5 vom Bund genehmigt am 13. Dezember 1999.
 
 1)
@@ -3260,6 +3263,7 @@ Beschluss
 13.12.2011
 13.12.2011
 17.01.2012
+05.06.2012
 
 58
 
@@ -3320,6 +3324,7 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.09.2012
+01.08.2013
 
 Element
 § 132
@@ -3378,6 +3383,7 @@ Titel 4.1.
 § 72 Abs. 1, lit. e)
 § 72 Abs. 3
 § 61 Abs. 1
+§ 7a Abs. 1
 
 Änderung
 totalrevidiert
@@ -3435,6 +3441,7 @@ geändert
 geändert
 eingefügt
 aufgehoben
+geändert
 geändert
 
 AGS Fundstelle
@@ -3494,6 +3501,7 @@ AGS 2012/5-2
 AGS 2012/4-3
 AGS 2012/4-3
 AGS 2012/5-3
+AGS 2013/1-9
 
 713.100
 
@@ -3511,6 +3519,7 @@ Erlasstitel
 § 6 Abs. 1, lit. b)
 § 6 Abs. 2
 § 7a
+§ 7a Abs. 1
 § 9 Abs. 2
 § 9 Abs. 3
 § 10
@@ -3560,7 +3569,6 @@ Titel 4.1.
 § 40a Abs. 3
 § 40b
 § 44
-§ 46
 
 Beschluss
 10.03.2009
@@ -3575,6 +3583,7 @@ Beschluss
 10.03.2009
 10.03.2009
 26.06.2007
+05.06.2012
 10.03.2009
 10.03.2009
 10.03.2009
@@ -3624,7 +3633,6 @@ Beschluss
 06.12.2011
 31.03.2009
 10.03.2009
-10.03.2009
 
 Inkrafttreten
 01.01.2010
@@ -3639,6 +3647,7 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2008
+01.08.2013
 01.01.2010
 01.01.2010
 01.01.2010
@@ -3688,7 +3697,6 @@ Inkrafttreten
 01.01.2013
 01.01.2010
 01.01.2010
-01.01.2010
 
 Änderung
 geändert
@@ -3703,55 +3711,55 @@ geändert
 geändert
 aufgehoben
 eingefügt
-aufgehoben
-aufgehoben
-Titel geändert
-geändert
-geändert
 geändert
 aufgehoben
-geändert
-geändert
-eingefügt
-totalrevidiert
-eingefügt
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
 aufgehoben
 Titel geändert
 geändert
-aufgehoben
-totalrevidiert
-totalrevidiert
-totalrevidiert
-totalrevidiert
-geändert
-geändert
-geändert
-eingefügt
-totalrevidiert
-geändert
-eingefügt
-eingefügt
-geändert
-eingefügt
-totalrevidiert
 geändert
 geändert
 aufgehoben
 geändert
+geändert
+eingefügt
+totalrevidiert
+eingefügt
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
 geändert
 aufgehoben
 Titel geändert
 geändert
+aufgehoben
+totalrevidiert
+totalrevidiert
+totalrevidiert
+totalrevidiert
+geändert
+geändert
+geändert
+eingefügt
+totalrevidiert
+geändert
+eingefügt
 eingefügt
 geändert
 eingefügt
 totalrevidiert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
 totalrevidiert
 
 AGS Fundstelle
@@ -3767,6 +3775,7 @@ AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2007 S. 334
+AGS 2013/1-9
 AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
@@ -3816,12 +3825,12 @@ AGS 2009 S. 237
 AGS 2012/5-2
 AGS 2009 S. 304
 AGS 2009 S. 237
-AGS 2009 S. 237
 
 59
 
 713.100
 Element
+§ 46
 § 47 Abs. 2
 § 47 Abs. 3
 § 48 Abs. 1
@@ -3888,11 +3897,11 @@ Titel 4.5.
 § 111 Abs. 1
 § 111 Abs. 1, lit. b)
 § 111 Abs. 1bis
-§ 111 Abs. 2
 
 60
 
 Beschluss
+10.03.2009
 10.03.2009
 10.03.2009
 01.07.1997
@@ -3959,9 +3968,9 @@ Beschluss
 10.03.2009
 10.03.2009
 10.03.2009
-10.03.2009
 
 Inkrafttreten
+01.01.2010
 01.01.2010
 01.01.2010
 01.03.1999
@@ -4028,9 +4037,9 @@ Inkrafttreten
 01.01.2010
 01.01.2010
 01.01.2010
-01.01.2010
 
 Änderung
+totalrevidiert
 geändert
 eingefügt
 geändert
@@ -4097,9 +4106,9 @@ eingefügt
 geändert
 aufgehoben
 eingefügt
-geändert
 
 AGS Fundstelle
+AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 1999 S. 14
@@ -4166,10 +4175,10 @@ AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
-AGS 2009 S. 237
 
 713.100
 Element
+§ 111 Abs. 2
 § 111 Abs. 4
 § 113 Abs. 1
 § 121 Abs. 1
@@ -4237,6 +4246,7 @@ Beschluss
 10.03.2009
 10.03.2009
 10.03.2009
+10.03.2009
 06.12.2011
 06.12.2011
 06.12.2011
@@ -4286,6 +4296,7 @@ Beschluss
 26.06.2007
 
 Inkrafttreten
+01.01.2010
 01.01.2010
 01.01.2010
 01.01.2010
@@ -4348,6 +4359,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
@@ -4402,6 +4414,7 @@ aufgehoben
 eingefügt
 
 AGS Fundstelle
+AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
 AGS 2009 S. 237
