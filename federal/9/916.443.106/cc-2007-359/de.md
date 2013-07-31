@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2013-07-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130719/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130719-de-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130801-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 19. Juli 2013)
+vom 16. Mai 2007 (Stand am 1. August 2013)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -256,7 +256,8 @@ I der V des BVET vom 29. März 2012 (AS 2012 1607), vom 16. Mai 2012 (AS 2012
 Nov. 2012 (AS 2012 6883), Ziff. I der V des BVET vom 28. Febr. 2013 (AS 2013 801),
 vom 26. März 2013 (AS 2013 1061), Ziff. I Abs. 1 der V des BVET vom 22. April 2013
 (AS 2013 1263), Ziff. I der V des BVET vom 5. Juni 2013 (AS 2013 1755), vom 26. Juni
-2013 (AS 2013 2129) und vom 15. Juli 2013, in Kraft seit 19. Juli 2013 (AS 2013 2413).
+2013 (AS 2013 2129), vom 15. Juli 2013 (AS 2013 2413) und vom 15. Juli 2013, in Kraft
+seit 1. Aug. 2013 (AS 2013 2343).
 
 916.443.106
 
@@ -324,8 +325,8 @@ Entscheidung 2006/168/EG der Kommission vom
 4. Januar 2006 zur Festlegung der Veterinärbedingungen und
 Veterinärbescheinigungen für die Einfuhr von Rinderembryonen in die Gemeinschaft und zur Aufhebung der Entscheidung
 2005/217/EG, ABl. L 57 vom 28.2.2006, S. 19;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/309/EU,
+ABl. L 172 vom 25.6.2013, S. 32.
 
 5
 
@@ -648,8 +649,7 @@ Verordnung (EU) Nr. 142/2011 der Kommission vom
 Nr. 1069/2009 des Europäischen Parlaments und des Rates mit
 Hygienevorschriften für nicht für den menschlichen Verzehr
 bestimmte tierische Nebenprodukte sowie zur Durchführung
-der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter
-gemäss der genannten Richtlinie von Veterinärkontrollen an der
+der Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der
 Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011,
 S. 1;
 zuletzt geändert durch Verordnung (EU) Nr. 294/2013,
@@ -809,8 +809,8 @@ Entscheidung 2006/168/EG der Kommission vom
 4. Januar 2006 zur Festlegung der Veterinärbedingungen und
 Veterinärbescheinigungen für die Einfuhr von Rinderembryonen in die Gemeinschaft und zur Aufhebung der Entscheidung
 2005/217/EG, ABl. L 57 vom 28.2.2006, S. 19;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/309/EU,
+ABl. L 172 vom 25.6.2013, S. 32.
 
 9. Rindersperma
 
@@ -924,19 +924,19 @@ für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
 Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
+zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
+ABl. L 158 vom 10.6.2013, S. 74.
 
 13
 
 916.443.106
 
-Kategorie
-
 Landwirtschaft
+
+Kategorie
 
 EU-Erlass
 
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
 17. Fleischzubereitungen
 
 Entscheidung 2000/572/EG der Kommission vom
