@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "411.123"
 title: "Règlement interne du Lycée Denis-de-Rougemont, Neuchâtel et Fleurier"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/53110/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53112/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9989"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement interne
 du Lycée Denis-de-Rougemont, Neuchâtel et Fleurier
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 A. Définition
 But
@@ -65,7 +66,9 @@ Bureau
 
 Art. 5 1Le Conseil désigne ses six délégués au bureau; leur mandat est de
 deux ans et n'est immédiatement renouvelable qu'une seule fois.
-FO 1999 No 36
+o
+
+FO 1999 N 36
 
 1
 
@@ -143,14 +146,12 @@ est désigné selon une procédure reconnue à la fois par la direction, le Cons
 et les élèves eux-mêmes. Son activité est régie par une réglementation propre
 au lycée.
 Représentants à la Art. 10 Le groupe de liaison désigne ses délégués au Conseil ainsi que les
-commission et au
-deux représentants des élèves à la commission du lycée.
+commission et au deux représentants des élèves à la commission du lycée.
 Conseil du lycée
 Ecole et parents
 
 Art. 11 La liaison entre l'école et les parents est assurée par les contacts
-personnels et par les réunions de parents organisées régulièrement par
-l'école.
+personnels et par les réunions de parents organisées régulièrement par l'école.
 
 Sociétés et
 activités diverses
@@ -201,6 +202,7 @@ En troisième année et pour autant que les parents ou représentants légaux en
 aient fourni l'autorisation, les élèves mineurs sont habilités à rédiger et signer
 eux-mêmes les excuses justifiant leurs absences. La direction peut retirer ce
 droit à un élève lorsque les circonstances l'exigent.
+
 3
 
 411.123
@@ -274,8 +276,8 @@ l'exclusion de l'élève sur préavis du Conseil et de la direction.
 Recours
 
 Art. 201) Toute décision relative à la suspension ou à l'exclusion peut faire
-l'objet d'un recours dans les vingt jours auprès du Département de l'éducation,
-de la culture et des sports.
+l'objet d'un recours dans les vingt jours auprès du Département de l'éducation
+et de la famille.
 
 G. Dispositions finales
 Art. 21 Les fonctions mentionnées dans le présent règlement doivent
@@ -284,14 +286,18 @@ Art. 22 Le présent règlement entre en vigueur au début de l'année scolaire
 1999/2000. Il fera l'objet d'un avis dans la Feuille officielle et sera inséré au
 Recueil de la législation neuchâteloise. Les dispositions réglementaires
 antérieures du Gymnase cantonal de Neuchâtel et du Gymnase du Val-deTravers sont abrogées2).
-Adopté par la commission du Lycée Denis-de-Rougement le 27 octobre 1997.
+Adopté par la commission du Lycée Denis-de-Rougemont le 27 octobre 1997.
 Sanctionné par le Département de l'instruction publique et des affaires
 culturelles le 17 février 1999.
 
 1)
+
 2)
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 RLN XVI 339
 
 5
