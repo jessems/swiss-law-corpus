@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.194"
 title: "Arrêté concernant l'accès aux prestations du Service de l'enseignement obligatoire et du Service de la formation professionnelle et des lycées par le guichet sécurisé unique"
 lang: "fr"
-version: "2009-08-31"
-source: "https://www.lexfind.ch/tolv/64160/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/64161/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12274"
 format: "pdf"
 ---
@@ -20,6 +20,10 @@ l'enseignement obligatoire et du Service de la formation
 professionnelle et des lycées par le guichet sécurisé
 unique
 
+Etat au
+er
+1 août 2013
+
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le guichet sécurisé unique (LGSU), du 28 septembre 20041);
 vu la loi sur l'organisation scolaire (LOS), du 28 mars 19842);
@@ -28,10 +32,8 @@ vu la loi sur l'enseignement secondaire supérieur (LFP), du 19 décembre
 19844);
 vu la loi cantonale sur la formation professionnelle, du 22 février 20055);
 vu le règlement concernant les conditions d'admission, d'orientation, de
-promotion et de passage dans l'enseignement secondaire
-(année
-d'orientation, sections de maturités, moderne et préprofessionnelle), du 9
-février 20016);
+promotion et de passage dans l'enseignement secondaire (année d'orientation,
+sections de maturités, moderne et préprofessionnelle), du 9 février 20016);
 vu le règlement général des lycées cantonaux, du 13 mai 19977);
 sur la proposition du conseiller d'Etat, chef du Département de l'éducation, de
 la culture et des sports,
@@ -55,6 +57,7 @@ Art. 2 Les prestations suivantes sont déployées sur le guichet sécurisé
 unique:
 a) la consultation et l’impression de diverses attestations;
 b) la consultation et l’impression de bulletins de notes;
+c) la consultation et l’impression d'horaires.
 FO 2009 N° 35
 1)
 RSN 150.40
@@ -74,7 +77,6 @@ RSN 411.11
 1
 
 410.194
-c) la consultation et l’impression d'horaires.
 Droits d'accès
 
 Art. 3 1L'utilisateur a uniquement accès aux données relatives à sa propre
@@ -125,11 +127,18 @@ Art. 8 Le présent arrêté entre en vigueur dès son adoption.
 
 Exécution
 
-Art. 9 Le Département de l'éducation, de la culture et des sports est chargé
-de l’application du présent arrêté.
+Art. 98) Le Département de l'éducation et de la famille est chargé de
+l’application du présent arrêté.
 
 Publication
 
 Art. 10 Le présent arrêté sera publié dans la Feuille officielle.
 
+8)
+
 2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
