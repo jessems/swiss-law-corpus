@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "415.175"
 title: "Arrêté ratifiant la révision partielle de l’accord intercantonal sur la reconnaissance des diplômes de fin d’études"
 lang: "fr"
-version: "2006-08-30"
-source: "https://www.lexfind.ch/tolv/62936/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62937/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11964"
 format: "pdf"
 ---
@@ -15,8 +15,12 @@ août
 2006
 
 Arrêté
-ratifiant la révision partielle de l’accord intercantonal
-sur la reconnaissance des diplômes de fin d’études
+ratifiant la révision partielle de l’accord intercantonal sur
+la reconnaissance des diplômes de fin d’études
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu la loi sur l’organisation scolaire, du 28 mars 19841);
@@ -35,17 +39,19 @@ arrête:
 
 Article premier La révision partielle de l’accord intercantonal sur la
 reconnaissance des diplômes de fin d’études est ratifiée.
-Art. 2 1Le présent arrêté entrera en vigueur lorsque tous les cantons
+Art. 25) 1Le présent arrêté entrera en vigueur lorsque tous les cantons
 signataires de l’accord de 1993 auront approuvé les modifications
 mentionnées à l’article premier.
 2
 
-Le Département de l’éducation, de la culture et des sports est chargé d’arrêter
-les modalités d’application.
+Le Département de l’éducation et de la famille est chargé d’arrêter les
+modalités d’application.
 Art. 3 Le présent arrêté sera publié dans la Feuille officielle et inséré au
 Recueil de la législation neuchâteloise.
 
-FO 2006 No 66
+o
+
+FO 2006 N 66
 1)
 RSN 410.10
 2)
@@ -54,5 +60,10 @@ RSN 410.131
 RSN 414.10
 4)
 RSN 416.633.3
+5)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
