@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "461.301.2"
 title: "Arrêté concernant les conditions d'octroi des subventions cantonales au titre de la conservation et de la restauration des objets figurant aux inventaires et pour l'établissement du recensement architectural du canton de Neuchâtel"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/57902/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/57904/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10957"
 format: "pdf"
 ---
@@ -15,14 +15,14 @@ mai
 1994
 
 Arrêté
-concernant les conditions d'octroi
-des subventions cantonales au titre de la conservation
-et de la restauration des objets figurant aux inventaires
-et pour l'établissement du recensement architectural
-du canton de Neuchâtel
+concernant les conditions d'octroi des subventions
+cantonales au titre de la conservation et de la restauration
+des objets figurant aux inventaires et pour l'établissement
+du recensement architectural du canton de Neuchâtel
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la protection des biens culturels, du 27 mars 19951);
@@ -47,7 +47,7 @@ d'application
 
 Art. 23) Sont visés les constructions, les sites construits et les objets qui sont
 inventoriés et dont la conservation et la restauration respectent les techniques
-reconnues par le Département de l'éducation, de la culture et des sports (ciaprès: le département).
+reconnues par le Département de la justice, de la sécurité et de la culture (ciaprès: le département).
 
 Autorité
 compétente
@@ -66,13 +66,18 @@ a) Inventaires
 Les propriétaires qui entreprennent une étude préliminaire dans la
 perspective de réaliser des travaux visant à la conservation et à la
 
-FO 1994 No 40
+o
+
+FO 1994 N 40
 1)
 RSN 461.30
 2)
 RSN 461.301
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -132,14 +137,14 @@ La décision est prise conformément à l'article 9 du présent arrêté.
 La subvention, fixée d'après les devis, reste inchangée si la dépense effective
 dépasse le montant des devis approuvés; elle est réduite et calculée d'après la
 dépense effective si celle-ci est inférieure aux devis.
-Taux de
-subvention
 
 2
 
-Art. 8 Le taux de la subvention est fixé de la manière suivante:
-
 461.301.2
+Taux de
+subvention
+
+Art. 8 Le taux de la subvention est fixé de la manière suivante:
 a) Inventaires:
 – conservation et restauration des ensembles prioritaires ........
 – conservation et restauration des vitraux ................................
@@ -150,7 +155,7 @@ a) Inventaires:
 12,5%
 
 b) Recensement architectural:
-Taux unique de ...........................................................................
+Taux unique de ..........................................................................
 Base de
 subventionnement
 
@@ -190,16 +195,18 @@ disponibles.
 Pour fixer le montant de l'acompte, il est tenu compte de l'état d'avancement
 des travaux. La somme versée ne peut dépasser 80% de la subvention
 provisoire.
-c) Servitude
+c) Mention au
+Registre
+Foncier
 
-Art. 12 1Le versement de la subvention est subordonné à la conclusion d'un
-contrat de servitude comprenant:
+Art. 124) 1L'octroi de la subvention fait l'objet d'une décision fixant les
+conditions de restriction de droit public à la propriété et comprenant:
 – la désignation de l'objet concerné;
 – l'exigence qu'aucune modification ne soit effectuée à l'objet concerné sans
 l'autorisation préalable du département.
-2
+2Le
 
-Le propriétaire autorisera le département à faire inscrire la servitude au
+propriétaire autorisera le département à faire inscrire une mention au
 registre foncier, au plus tard après l'achèvement des travaux.
 Sanction
 
@@ -207,14 +214,17 @@ Art. 13 Toute inobservation du présent arrêté peut entraîner la suppression
 ou la réduction des subventions cantonales, le cas échéant, l'obligation de
 restituer tout ou partie de celles-ci.
 
-Abrogation
+4)
 
-Art. 14 1Le présent arrêté abroge toutes les dispositions antérieures qui lui
-sont contraires.
+Teneur selon A du 3 juillet 2013 (FO 2013 N° 27) avec effet immédiat
 
 3
 
 461.301.2
+Abrogation
+
+Art. 14 1Le présent arrêté abroge toutes les dispositions antérieures qui lui
+sont contraires.
 2
 
 Il s'applique, avec effet rétroactif, aux projets qui n'ont pas encore fait l'objet
@@ -222,15 +232,11 @@ de décisions du Conseil d'Etat en matière de subventions.
 Entrée en vigueur,
 publication
 
-Art. 154) 1Le Département de l'éducation, de la culture et des sports est
-chargé de l'application du présent arrêté qui entre immédiatement en vigueur.
+Art. 15 1Le département est chargé de l'application du présent arrêté qui
+entre immédiatement en vigueur.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-4)
-
 4
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
