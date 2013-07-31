@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "821.125.15"
 title: "Arrêté approuvant l'accord tarifaire conclu entre la Fédération neuchâteloise des assureurs-maladie (FNAM) et l'Association romande des logopédistes, section neuchâteloise (ARLD)"
 lang: "fr"
-version: "1998-09-28"
-source: "https://www.lexfind.ch/tolv/62383/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/62384/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11791"
 format: "pdf"
 ---
@@ -20,6 +20,10 @@ la Fédération neuchâteloise des assureurs-maladie
 (FNAM)
 et l'Association romande des logopédistes,
 section neuchâteloise (ARLD)
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'article 46 de la loi fédérale sur l'assurance-maladie (LAMal), du 18 mars
@@ -40,12 +44,19 @@ neuchâteloise, intitulé avenant à la convention conclue entre le Concordat de
 assureurs-maladie suisses et la Conférence des associations professionnelles
 suisses des logopédistes, fixant la valeur du point à 1 franc en tiers-garant dès
 le 1er janvier 1998, est approuvé.
-Art. 2 Le Département de la justice, de la santé et de la sécurité est chargé
-de l'application du présent arrêté qui sera publié dans la Feuille officielle et
-inséré au Recueil de la législation neuchâteloise.
+Art. 22) Le Département des finances et de la santé est chargé de
+l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
+au Recueil de la législation neuchâteloise.
 
-FO 1998 No 75
+o
+
+FO 1998 N 75
 1)
 RS 832.10
+2)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
