@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "417.105"
 title: "Règlement du sport scolaire facultatif"
 lang: "fr"
-version: "2007-08-15"
-source: "https://www.lexfind.ch/tolv/53179/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53181/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10002"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Règlement
 du sport scolaire facultatif
 
 Etat au
-15 août 2007
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'éducation physique et les sports, du 27 février 19731);
@@ -50,14 +51,14 @@ facultative.
 Autorisation
 
 Art. 42) L'organisation d'activités relevant du sport scolaire facultatif doit être
-préalablement autorisée par le Département de l'éducation, de la culture et des
-sports (ci-après: le département).
+préalablement autorisée par le Département de la justice, de la sécurité et de
+la culture (ci-après: le département).
 
 Responsabilité et
 surveillance
 
 Art. 5 La responsabilité et la surveillance de l'organisation des activités du
-sport scolaire facultatif incombe à la commission scolaire ou, à défaut, à la
+sport scolaire facultatif incombent à la commission scolaire ou, à défaut, à la
 direction d'école qui règle tous les problèmes pédagogiques et techniques
 avec le département.
 
@@ -84,7 +85,10 @@ RLN XIII 146
 1)
 RSN 417.10
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -145,7 +149,7 @@ Les subventions sont allouées par cours.
 
 5
 
-Les subventions cantonales sont versées chaque années après la fin de
+Les subventions cantonales sont versées chaque année après la fin de
 l'année scolaire, sur la base des décomptes présentés.
 Directives
 
