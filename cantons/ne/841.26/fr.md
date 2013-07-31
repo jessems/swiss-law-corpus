@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "841.26"
 title: "Décret concernant l'encouragement à la construction de logements"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/58482/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/58484/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11056"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ concernant l'encouragement
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat,
@@ -89,9 +89,7 @@ sans que pour autant l'aide cantonale soit diminuée.
 L'aide cantonale est refusée lorsque le projet présenté est d'un coût supérieur
 au coût de la construction dans la région ou lorsque sa réalisation risquerait de
 porter préjudice à un aménagement rationnel du territoire.
-1
-
-Art. 13 Le Conseil d'Etat veille à ce que l'aide cantonale serve à satisfaire
+Art. 13 1Le Conseil d'Etat veille à ce que l'aide cantonale serve à satisfaire
 les besoins les plus urgents.
 2
 
@@ -101,9 +99,7 @@ prévue par la loi fédérale du 19 mars 1965 ni, dans les cas prévus à l'arti
 supérieure à 1.500.000 francs.
 Art. 14 La loi fédérale du 19 mars 1965 et ses dispositions d'exécution sont
 au surplus applicables.
-3)
-
-Art. 15
+Art. 153)
 
 1
 
@@ -115,21 +111,22 @@ Elles sont accompagnées des documents prévus par les dispositions
 d'application de la loi fédérale du 19 mars 1965.
 3
 
-Le Conseil communal transmet le dossier au Département de la gestion du
-territoire (ci-après: le département), auquel il communique en même temps sa
+Le Conseil communal transmet le dossier au Département des finances et de
+la santé (ci-après: le département), auquel il communique en même temps sa
 décision concernant l'aide communale.
-Art. 164) 1Le département examine le dossier, le fait compléter au besoin par
-le requérant ou par la commune, puis le transmet à la Confédération avec sa
+Art. 16 1Le département examine le dossier, le fait compléter au besoin par le
+requérant ou par la commune, puis le transmet à la Confédération avec sa
 décision.
 2
 
 Dans les cas prévus à l'article 11, lettre a, du présent décret le département
-prend sa décision d'entente avec le Département de l'économie.
+prend sa décision d'entente avec le Département de l'économie et de l'action
+sociale.
 3
 
 Un double de la décision du département est communiqué au requérant et à
 la commune.
-Art. 175) 1Le département est au surplus l'autorité compétente chargée de
+Art. 174) 1Le département est au surplus l'autorité compétente chargée de
 fixer les conditions de l'octroi et du retrait de l'aide cantonale.
 2
 
@@ -138,29 +135,25 @@ loyers et fixe, en application de la législation fédérale, les conditions
 personnels et financières auxquelles doivent répondre les occupants.
 
 3)
+
 4)
-5)
 
 2
 
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 2
+de la L portant modification de la loi sur l'organisation du Conseil d'Etat et de l'administration
+er
+cantonale, du 25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 
 841.26
-6)
-
-1
-
-Art. 18
-La procédure est régie par la loi sur la procédure et la juridiction
-7)
-administratives (LPJA), du 27 juin 1979 .
+Art. 185) 1La procédure est régie par la loi sur la procédure et la juridiction
+administratives (LPJA), du 27 juin 19796).
 2
 
 Les décisions du département peuvent faire l'objet d'un recours au Tribunal
 cantonal, conformément à la LPJA.
-Art. 198) Les communes contrôlent les travaux de construction, sous la
+Art. 197) Les communes contrôlent les travaux de construction, sous la
 surveillance du département. Elles procèdent tous les deux ans à un contrôle
 de la situation personnelle, du revenu et de la fortune des occupants des
 immeubles mis au bénéfice de l'aide des pouvoirs publics et font rapport au
@@ -168,19 +161,17 @@ département.
 
 III. Sixième action cantonale
 Art. 20 Les articles 4 et 5 du décret concernant l'encouragement de la
-construction de logements, du 25 mars 19689), sont abrogés et remplacés par
+construction de logements, du 25 mars 19688), sont abrogés et remplacés par
 les dispositions suivantes:
-10)
-
-Art. 4
-Art. 511)
+Art. 49)
+Art. 510)
 
 IV. Fonds cantonal du logement
 Art. 21 Les articles 20 et 25 du décret concernant l'encouragement de la
 construction de logements, du 25 mars 1968, sont abrogés et remplacés par
 les dispositions suivantes:
-Art. 2012)
-Art. 2513)
+Art. 2011)
+Art. 2512)
 
 V. Dispositions finales
 Art. 22 Le Conseil d'Etat reçoit tous pouvoirs pour se procurer par la voie
@@ -192,7 +183,7 @@ promulgation et à l'exécution du présent décret.
 
 Décret promulgué par le Conseil d'Etat le 23 juin 1972, avec effet immédiat.
 
-6)
+5)
 
 er
 
@@ -200,19 +191,19 @@ Teneur selon L du 27 juin 1979, avec effet au 1 juillet 1980 (RLN VII 356), L du
 2005 (FO 2005 N° 10) avec effet au 31 mai 2005 et L du 2 novembre 2010 (FO 2010 N° 45)
 er
 avec effet au 1 janvier 2011
-7)
+6)
 RSN 152.130
-8)
+7)
 Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
-9)
+8)
 RSN 841.25
+9)
+Texte inséré dans ledit décret
 10)
 Texte inséré dans ledit décret
 11)
 Texte inséré dans ledit décret
 12)
-Texte inséré dans ledit décret
-13)
 Texte inséré dans ledit décret
 
 3
