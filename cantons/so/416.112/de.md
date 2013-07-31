@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "416.112"
 title: "Verordnung über die Berufsbildung"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/416.112/versions/4029/show_as_json"
+version: "2013-08-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/416.112/versions/4159/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15710"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Berufsbildung
 
 (VBB)
 
-Vom 11.11.2008 (Stand 01.01.2013)
+Vom 11.11.2008 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -158,20 +158,17 @@ beschliesst:
 - b) die Gewerblich-Industrielle Berufsfachschule Grenchen;
 - c) die Kaufmännische Berufsfachschule Solothurn-Grenchen;
 - d) das Zeitzentrum (Uhrmacherschule) Grenchen;
-- e) das Erwachsenenbildungszentrum Solothurn-Grenchen;
+- e) das Erwachsenenbildungszentrum Solothurn-Grenchen.
 - f)\* …
 
 <sup>4</sup> Dem Berufsbildungszentrum BBZ Olten mit Standort in Olten gehören folgende Leistungsbereiche an:
 
 - a) die Gewerblich-Industrielle Berufsfachschule Olten;
 - b) die Kaufmännische Berufsfachschule Olten;
-- c) das Erwachsenenbildungszentrum Olten.
+- c) das Erwachsenenbildungszentrum Olten;
+- d)\* das Bildungszentrum Gesundheit und Soziales BZ-GS, bestehend aus der Berufsfachschule und der höheren Fachschule.
 
-<sup>5</sup> Dem Bildungszentrum Gesundheit und Soziales BZ-GS mit Standorten in Olten und Solothurn gehören folgende Leistungsbereiche an:
-
-- a) die Berufsfachschule für Gesundheits- und Sozialberufe;
-- b) die Höhere Fachschule für Gesundheits- und Sozialberufe;
-- c) das Weiterbildungszentrum Gesundheit und Soziales.
+<sup>5</sup> …\*
 
 ###### § 17 Übertragung von Berufsfachschulunterricht an Dritte (§ 17 GBB)
 
@@ -228,7 +225,8 @@ beschliesst:
 <sup>1</sup> Leitungen der Leistungsbereiche sind
 
 - a) in den Berufsfachschulen: Rektoren oder Rektorinnen;
-- b) in den höheren Fachschulen und den Erwachsenenbildungs- und Weiterbildungszentren: Schulleiter oder Schulleiterinnen.
+- b)\* in den höheren Fachschulen und den Erwachsenenbildungs- und Weiterbildungszentren: Schulleiter oder Schulleiterinnen;
+- c)\* im BZ-GS: Rektor oder Rektorin.
 
 <sup>2</sup> Die Leitungen der Leistungsbereiche
 
@@ -576,6 +574,10 @@ GS 103, 136
 | 03.09.2012 | 01.01.2013 | § 58 Abs. 1 | geändert | GS 2012, 54 |
 | 03.09.2012 | 01.01.2013 | § 59 Abs. 3 | geändert | GS 2012, 54 |
 | 03.09.2012 | 01.01.2013 | § 59 Abs. 4 | geändert | GS 2012, 54 |
+| 29.01.2013 | 01.08.2013 | § 16 Abs. 4, d) | eingefügt | GS 2013, 3 |
+| 29.01.2013 | 01.08.2013 | § 16 Abs. 5 | aufgehoben | GS 2013, 3 |
+| 29.01.2013 | 01.08.2013 | § 22 Abs. 1, b) | geändert | GS 2013, 3 |
+| 29.01.2013 | 01.08.2013 | § 22 Abs. 1, c) | eingefügt | GS 2013, 3 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -583,6 +585,10 @@ GS 103, 136
 |---|---|---|---|---|
 | Erlass | 11.11.2008 | 01.01.2009 | Erstfassung | GS 103, 136 |
 | § 16 Abs. 3, f) | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 54 |
+| § 16 Abs. 4, d) | 29.01.2013 | 01.08.2013 | eingefügt | GS 2013, 3 |
+| § 16 Abs. 5 | 29.01.2013 | 01.08.2013 | aufgehoben | GS 2013, 3 |
+| § 22 Abs. 1, b) | 29.01.2013 | 01.08.2013 | geändert | GS 2013, 3 |
+| § 22 Abs. 1, c) | 29.01.2013 | 01.08.2013 | eingefügt | GS 2013, 3 |
 | § 47 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 53 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
 | § 54 Abs. 1 | 03.09.2012 | 01.01.2013 | geändert | GS 2012, 54 |
