@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.111.0"
 title: "Règlement d'exécution de la loi concernant la création d'un fonds pour la formation et le perfectionnement professionnels"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/60012/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/60016/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11357"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ formation et le perfectionnement professionnels
 
 Etat au
 er
-1 janvier 2012
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur la formation professionnelle, du 19 avril 19781);
@@ -160,9 +160,6 @@ les postes suivants:
 a) salaires et frais liés à l'enseignement;
 b) frais liés à l'occupation de salles;
 c) matériel didactique.
-Cas particulier
-
-Art. 1213)
 
 7)
 
@@ -186,6 +183,10 @@ Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
 2
 
 414.111.0
+Cas particulier
+
+Art. 1213)
+
 lII. Demande de participation aux actions
 Procédure de
 dépôt des
@@ -263,8 +264,8 @@ Art. 2015) 1Le conseil est composé de six membres nommés par le Conseil
 d'Etat pour une période législative, renouvelable, à savoir:
 a) deux représentants de l'Etat:
 – un représentant du service de la formation professionnelle;
-– un représentant du Département de l'éducation, de la culture et des
-sports;
+– un représentant du Département de l'éducation et de la famille (ci-après:
+le département);
 b) deux représentants des associations patronales;
 c) deux représentants des syndicats.
 2
@@ -331,7 +332,10 @@ Art. 25 Les membres du conseil reçoivent une indemnité.
 
 4
 
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
+de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
+er
+26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
 
 414.111.0
 Groupe de travail
@@ -372,8 +376,8 @@ d'allocations familiales;
 d) préparer un budget annuel et le soumettre au conseil;
 e) proposer au conseil le taux de la contribution;
 f) tenir une comptabilité générale du fonds;
-g) élaborer le rapport annuel de gestion du fonds.
-h) Abrogée
+g) élaborer le rapport annuel de gestion du fonds;
+h) abrogée.
 Relations avec les
 bénéficiaires
 potentiels
@@ -395,8 +399,6 @@ employeurs assujettis au fonds, le transfert de 800.000 francs du fonds pour
 l'encouragement des études et de la formation professionnelle permet le
 financement du dispositif et la prise en charge d'actions.
 
-Recours
-
 16)
 
 Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
@@ -404,8 +406,11 @@ Teneur selon A du 21 mai 2010 (FO 2010 N° 21)
 5
 
 414.111.0
+Recours
+
 Art. 32 Les décisions du conseil peuvent faire l'objet d'un recours au Conseil
 d'Etat, dans les trente jours dès leur communication.
+
 Entrée en vigueur
 
 Art. 33 Le présent règlement entre en vigueur immédiatement.
@@ -413,9 +418,9 @@ Art. 33 Le présent règlement entre en vigueur immédiatement.
 Exécution et
 publication
 
-Art. 3417) Le Département de l'éducation, de la culture et des sports est
-chargé de l'exécution du présent règlement qui sera publié dans la Feuille
-officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 3417) Le département est chargé de l'exécution du présent règlement qui
+sera publié dans la Feuille officielle et inséré au Recueil de la législation
+neuchâteloise.
 
 17)
 
