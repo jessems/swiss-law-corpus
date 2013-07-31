@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "900.10"
 title: "Règlement d'application de la loi sur la promotion de l'économie cantonale"
 lang: "fr"
-version: "2008-07-01"
-source: "https://www.lexfind.ch/tolv/61279/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61281/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11582"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur la promotion de l'économie cantonale
 
 Etat au
 er
-1 juillet 2008
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la promotion de l'économie cantonale, du 10 octobre 19781);
@@ -56,6 +56,7 @@ tiers).
 Art. 5 Les interventions du canton sont destinées à favoriser l'initiative privée.
 En principe, elles sont subsidiaires par rapport aux efforts de l'économie privée
 et aux mesures d'aides fédérales.
+
 RLN IX 370
 1)
 RSN 900.1
@@ -180,6 +181,7 @@ montants que l'entreprise pourrait recevoir à titre de participation aux intér
 par exemple.
 Art. 17 1Toute demande d'aide financière doit être présentée à l'Etat par
 l'intermédiaire d'un établissement bancaire.
+
 3)
 4)
 
@@ -197,8 +199,8 @@ Celui-ci fournira des informations:
 leur situation financière (bilan, etc.);
 – sur le projet lui-même (étude de "faisabilité"), c'est-à-dire description de ce
 projet, technologie appliquée, produits à réaliser, budget global,
-financement (fonds propres, crédits bancaires et cautionnés) et preuve de
-la viabilité (budget d'exploitation, marchés, perspectives) en particulier;
+financement (fonds propres, crédits bancaires et cautionnés) et preuve de la
+viabilité (budget d'exploitation, marchés, perspectives) en particulier;
 – sur sa propre appréciation du projet avec ses conclusions: forme et
 importance de l'aide souhaitée.
 Art. 18 1Les relations entre l'Etat et la banque concernée font l'objet d'un
@@ -247,24 +249,26 @@ RS 901.1
 900.10
 CHAPITRE 4
 Délégation de compétence et disposition finale6)
-Art. 22a7) 1Le Département de l'économie est compétent pour accorder les
-aides financières découlant de l'application de la loi sur la promotion de
-l'économie cantonale, du 10 octobre 1978, et représentant des engagements
-financiers inférieurs à 400.000 francs.
+Art. 22a7) 1Le Département de l'économie et de l'action sociale (ci-après: le
+département) est compétent pour accorder les aides financières découlant de
+l'application de la loi sur la promotion de l'économie cantonale, du 10 octobre
+1978, et représentant des engagements financiers inférieurs à 400.000 francs.
 2
 
 Pour des engagements financiers n'excédant pas 100.000 francs, le
 département peut déléguer cette compétence au service compétent.
-Art. 238) Le Département de l'économie est chargé de veiller à l'application du
-présent arrêté qui entre immédiatement en vigueur et sera publié dans la
-Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+Art. 23 Le département est chargé de veiller à l'application du présent arrêté
+qui entre immédiatement en vigueur et sera publié dans la Feuille officielle et
+inséré au Recueil de la législation neuchâteloise.
 
 6)
 7)
-8)
 
 Introduit par A du 18 juin 2008 (FO 2008 N° 31)
-Introduit par A du 18 juin 2008 (FO 2008 N° 31)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+Introduit par A du 18 juin 2008 (FO 2008 N° 31). Dans tout le texte, la désignation du
+département a été adaptée en application de l'article 12 de l'A fixant les attributions et
+l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N°
+er
+31), avec effet au 1 août 2013.
 
 5
