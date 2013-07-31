@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.131"
 title: "Loi sur l'enseignement secondaire supérieur"
 lang: "fr"
-version: "2005-05-31"
-source: "https://www.lexfind.ch/tolv/53601/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53604/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10090"
 format: "pdf"
 ---
@@ -18,7 +18,8 @@ Loi
 sur l'enseignement secondaire supérieur
 
 Etat au
-31 mai 2005
+er
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 vu les articles 74 et 79 de la Constitution cantonale, du 21 novembre 18581);
@@ -58,6 +59,7 @@ Art. 211) 1Donnent un tel enseignement et sont soumises à la présente loi les
 a) les Gymnases cantonaux, à Neuchâtel et à La Chaux-de-Fonds;
 b) le Gymnase Numa-Droz, à Neuchâtel;
 c) le Gymnase du Val-de-Travers, à Fleurier;
+
 RLN X 513
 1)
 RLN I 6; actuellement Constitution du 24 septembre 2000 (RSN 101)
@@ -80,14 +82,15 @@ RSN 601
 10)
 RSN 152.510; actuellement L du 28 juin 1995
 11)
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 
 1
 
 410.131
 d) les Ecoles supérieures de commerce, à Neuchâtel, au Locle et à La Chauxde-Fonds;
-e) l'Ecole de préparation aux formations paramédicales et sociales, à La
-Chaux-de-Fonds.
+e) l'Ecole de préparation aux formations paramédicales et sociales, à
+La Chaux-de-Fonds.
 2
 
 Elles dépendent du département.
@@ -104,8 +107,8 @@ Les communes concernées sont préalablement consultées.
 
 Titres délivrés
 
-Art. 412) 1Les écoles mentionnées à l'article 2 délivrent l'un ou l'autre des
-titres suivants:
+Art. 412) 1Les écoles mentionnées à l'article 2 délivrent l'un ou l'autre des titres
+suivants:
 a) le baccalauréat et le certificat de maturité fédérale (types A, B, C, D ou E);
 b) le baccalauréat littéraire général;
 c) le diplôme de culture générale;
@@ -114,7 +117,7 @@ d'administration.
 2
 
 Elles peuvent délivrer d'autres titres sur autorisation du Département de
-l'éducation, de la culture et des sports (ci-après: le département).
+l'éducation et de la famille (ci-après: le département).
 Durée des études
 
 Art. 5 La durée des études varie de deux à quatre ans, selon le titre délivré.
@@ -127,10 +130,7 @@ Art. 613) Le Conseil d'Etat établit un règlement général qui contient
 notamment des règles sur la surveillance de l'enseignement, l'organisation et
 la gestion des écoles.
 
-Département de
-l'éducation, de la
-culture et des
-sports
+Département
 
 Art. 714) 1Le département édicte, pour chaque école, un règlement interne et
 un règlement des examens (admissions, promotion et examens).
@@ -148,25 +148,35 @@ commissions
 Art. 815) 1Le Conseil d'Etat nomme au début de chaque période législative un
 Conseil cantonal de l'enseignement secondaire supérieur (ci-après: Conseil
 des lycées) ainsi qu'une commission pour chacun des lycées.
-2
 
-Le Conseil des lycées et les commissions comprennent des membres
-externes représentatifs des milieux et régions concernés.
 12)
 
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005 et L du 25
-janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+er
+
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005 et L du 25
+janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. Dans tout le texte, la désignation
+du département a été adaptée en application de l'article 2 de la L portant modification de la
+loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du 25 juin 2013 (FO
+er
+2013 N° 27), avec effet au 1 août 2013.
 13)
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005.
 14)
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005 et L du 25
+er
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005 et L du 25
 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
 15)
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 
 2
 
 410.131
+2
+
+Le Conseil des lycées et les commissions comprennent des membres
+externes représentatifs des milieux et régions concernés.
 3
 
 Le Conseil d'Etat détermine la composition, le fonctionnement et les
@@ -197,10 +207,7 @@ Conseil d'Etat
 
 Art. 1118)
 
-Département de
-l'éducation, de la
-culture et des
-sports
+Département
 
 Art. 1219)
 
@@ -240,6 +247,31 @@ b) les élèves d'une école secondaire du canton qui ont achevé avec succès
 leur scolarité obligatoire dans la section moderne ou dans la section
 préprofessionnelle et qui ont rempli les conditions particulières fixées par le
 département.
+
+16)
+
+er
+
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+18)
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+19)
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+20)
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+21)
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+17)
+
+3
+
+410.131
 Art. 17
 
 1
@@ -247,23 +279,6 @@ Art. 17
 Sont admis aux écoles ou sections qui délivrent un diplôme:
 
 a) les élèves mentionnés à l'article 16;
-16)
-
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-18)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-19)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-20)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-21)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-17)
-
-3
-
-410.131
 b) les élèves d'une école secondaire du canton qui ont achevé avec succès
 leur scolarité dans la section moderne;
 c) les élèves d'une école secondaire du canton qui ont achevé avec succès
@@ -330,17 +345,20 @@ programme des écoles visées par la présente loi;
 – les diplômes de mathématicien, de physicien ou d'études supérieures en
 sciences naturelles délivrés par une école polytechnique fédérale;
 – les brevets spéciaux.
-Toutefois, les brevets spéciaux de langues modernes ne donnent pas le droit
-d'enseigner dans les sections conduisant au baccalauréat ou à la maturité.
 22)
 23)
 
 4
 
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 
 410.131
+Toutefois, les brevets spéciaux de langues modernes ne donnent pas le droit
+d'enseigner dans les sections conduisant au baccalauréat ou à la maturité.
 Certificat
 d'aptitudes
 pédagogiques
@@ -394,44 +412,58 @@ subventionnement
 Réserve
 
 Art. 3232)
-Art. 3333)
 
 Réduction de la
 subvention
 
 Art. 3434)
 
-Plan comptable
+Art. 3333)
 
-Art. 35 Les budgets et les comptes des écoles sont établis selon le plan
-comptable arrêté par l'Etat.
 24)
 
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 26)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 27)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 28)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 29)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 30)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 31)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 32)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 33)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 34)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 25)
 
 5
 
 410.131
+Plan comptable
+
+Art. 35 Les budgets et les comptes des écoles sont établis selon le plan
+comptable arrêté par l'Etat.
+
 Montant des
 écolages
 
@@ -483,20 +515,25 @@ Loi promulguée par arrêté du 20 février 1985. L'entrée en vigueur est fixé
 avec effet au 1er janvier 1985.
 Disposition transitoire à la modification du 31 août 2004
 Dans l'attente de sa nouvelle affiliation, le personnel administratif et technique
-des écoles soumises à la présente loi demeure affilié à son ancienne
-institution de prévoyance professionnelle, en dérogation à l'article 62 de la loi
-sur le statut de la fonction publique, du 28 juin 1995.
+des écoles soumises à la présente loi demeure affilié à son ancienne institution
+de prévoyance professionnelle, en dérogation à l'article 62 de la loi sur le statut
+de la fonction publique, du 28 juin 1995.
 
 35)
 
-Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+
+Teneur selon L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 37)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 38)
 RSN 410.131
 39)
-Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1er janvier 2005
+er
+Abrogé par L du 31 août 2004 (FO 2004 N° 70) avec effet au 1 janvier 2005
 36)
 
 6
