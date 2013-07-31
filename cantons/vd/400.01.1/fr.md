@@ -3,1645 +3,896 @@ jurisdiction: "VD"
 number: "400.01.1"
 title: "RÈGLEMENT d'application de la loi scolaire du 12 juin 1984"
 lang: "fr"
-version: "2007-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/4ae70cd2-ad27-40e1-be1f-f6a2223c38f7/html"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/106265/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20211"
-format: "portal-html"
+format: "pdf"
 ---
 
+Entrée en vigueur dès le 01.08.2013 (Actuelle)
+Document généré le : 20.06.2019
+
 RÈGLEMENT
-
 d'application de la loi scolaire du 12 juin 1984
-
 (RLS)
 
+400.01.1
+
 du 25 juin 1997
-
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-
-vu la loi scolaire du 12 juin 1984[^1]
-
-vu le préavis du Département de l'instruction publique et des cultes
+vu la loi scolaire du 12 juin 1984[A]
+vu le préavis du Département de l'instruction publique et des cultes[B]
 
 arrête
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
-# Chapitre I Généralités[^2]
+[B] Département de la formation, de la jeunesse, et de la culture
 
-## Section I Dispositions liminaires[^3]
+Chapitre I
 
-###### Art. 1 Champ d'application[^4]
+…
 
-<sup>1</sup> Le présent règlement s'applique aux classes de l'école publique définies dans la loi scolaire du 12 juin 1984[^1] (ci-après: la loi).
+Chapitre II
 
-<sup>2</sup> Les fonctions et les titres qu'il mentionne s'appliquent aussi bien à une femme qu'à un homme.
+Déroulement de la scolarité (ch. II de la loi) [A]
 
-###### Art. 2 Règlements particuliers et instructions[^5]
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
-<sup>1</sup> Des règlements et des instructions peuvent être édictés par le département en charge de la formation et de la jeunesse (ci-après : le département), pour des objets spécifiques.
+1
 
-###### Art. 3 Règlements internes[^6]
+Section I
 
-<sup>1</sup> Les établissements peuvent élaborer un règlement interne qu'ils soumettent au conseil d'établissement pour préavis puis au département pour approbation.
+…
 
-###### Art. 4 Inscription[^7]
+Section II
 
-<sup>1</sup> Les demandes d'admission au cycle initial, le cas échéant au premier cycle primaire, accompagnées de l'acte de naissance ou du livret de famille et d'une attestation d'assurance maladie et accident, ainsi que les certificats de vaccinations, sont adressées au directeur avant le 1er avril, pour l'année scolaire suivante.
+…
 
-<sup>2</sup> Si les certificats de vaccinations font défaut, le directeur en informe le médecin scolaire.
+Section III
 
-<sup>3</sup> …
+Les classes de raccordement
 
-###### Art. 4a Handicap[^8]
+Art. 45
 
-<sup>1</sup> Lors de l'inscription, tout enfant handicapé doit être signalé au directeur qui en informe le service en charge de l'enseignement spécialisé.
+…1
 
-<sup>2</sup> Si une scolarisation dans l'une des classes prévues par l'article 15 de la loi[^1] est possible et souhaitable, les mesures d'adaptation nécessaires sont établies d'entente avec le service en charge de l'enseignement spécialisé.
+Art. 46
 
-<sup>3</sup> Dans le cas contraire, le directeur propose, en collaboration avec les instances et personnes concernées, son admission dans une classe ou une école d'enseignement spécialisé. L'article 19 de la loi sur l'enseignement spécialisé[^9] est applicable.
+…
 
-<sup>4</sup> L'admission d'un enfant dans une classe ou une école d'enseignement spécialisé peut avoir lieu également en cours de scolarité.
+Art. 47
 
-###### Art. 5 Passage de l'enseignement public à l'enseignement privé ou vice versa[^10]
+…
 
-<sup>1</sup> Le passage de l'école publique à une école privée peut avoir lieu en tout temps. Les parents communiquent préalablement leur décision par écrit au directeur.
+Art. 48
 
-<sup>2</sup> Le passage d'une école privée à l'école publique ne peut avoir lieu, sauf cas de force majeure, qu'au début d'une année scolaire. Les parents adressent leur demande écrite au directeur avant le 1er avril.
+…
 
-<sup>3</sup> La même procédure est valable pour l'enseignement à domicile.
+Art. 49
 
-###### Art. 6 Contenus de l'enseignement[^11]
+…
 
-<sup>1</sup> Le département définit les domaines d'enseignement, ainsi que les disciplines qui les composent.
+Art. 50
 
-<sup>2</sup> Il élabore et adopte les plans d'études des classes de l'école publique, ainsi que les grilles horaires, les programmes et la liste des moyens d'enseignement.
+…
 
-<sup>3</sup> Il tient compte des travaux et des accords intercantonaux, notamment ceux développés en Suisse romande.
+Art. 51
 
-###### Art. 7 Consultation[^12]
+…1
 
-<sup>1</sup> Le département consulte les autorités communales, les associations professionnelles, les associations de parents d'élèves et les autres milieux intéressés par l'école sur les sujets d'intérêt général.
+Art. 52
 
-<sup>2</sup> Il favorise la collaboration entre les partenaires de l'école.
+…
 
-###### Art. 8 Relation avec les parents (Art. 8b et 104 LS)[^13]
+Art. 53
 
-<sup>1</sup> La direction et les enseignants veillent à favoriser la communication avec les parents.
+…
 
-<sup>2</sup> Les parents sont informés sur le déroulement de la scolarité, notamment sur les objectifs du plan d'études et sur les conditions d'évaluation. Une réunion de parents est organisée au début de chaque année scolaire.
+Art. 54
 
-<sup>3</sup> Sur demande des parents ou de l'enseignant, un entretien individuel a lieu.
+…
 
-###### Art. 8a Participation des élèves à la vie de l'école[^14]
+Art. 55
 
-<sup>1</sup> Les établissements scolaires peuvent créer un ou plusieurs conseils des élèves.
+…
 
-<sup>2</sup> Le règlement interne de l'établissement précise notamment leurs compétences, le mode d'élection de leurs membres et les modalités de leurs délibérations.
+Art. 56
 
-<sup>3</sup> Le conseil des élèves peut faire des propositions concernant la vie de l'établissement respectivement au conseil de direction et au conseil d'établissement qui les examinent et leur donnent la suite qu'ils jugent adéquate.
+Exception à l'engagement du corps enseignant
 
-## Section II Evaluation[^15]
+1 Les maîtres qui effectuent leur année de stage en responsabilité n'enseignent en principe pas dans
 
-### Sous-section I En général[^16]
+les classes de raccordement.
 
-###### Art. 9 Qualité de l'évaluation[^17]
+Chapitre III
 
-<sup>1</sup> L'évaluation du travail des élèves ainsi que les décisions qui en découlent se réfèrent aux objectifs du plan d'études et se basent sur des critères explicites.
+Pédagogie compensatoire - Psychologie, psychomotricité
+et logopédie en milieu scolaire (ch. III de la loi) [A]
 
-<sup>2</sup> Elles respectent notamment les principes de proportionnalité, d'égalité de traitement et de transparence.
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
-###### Art. 9a Responsabilités des enseignants (Art. 8a et 73 LS)[^18]
+1 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
 
-<sup>1</sup> Chaque enseignant met en place les démarches nécessaires aux apprentissages et évalue régulièrement le degré de maîtrise des connaissances et des compétences acquises par ses élèves. Il cherche à leur faire atteindre les objectifs du plan d'études en étant attentif à leur progression et en prenant les mesures pédagogiques nécessaires.
+2
 
-###### Art. 10 Cadre général de l'évaluation (Art. 8a LS)[^19]
+Section I
 
-<sup>1</sup> Le Département édicte un cadre général de l'évaluation dans lequel sont fixées les procédures à suivre en matière d'évaluation.
+…
 
-###### Art. 11 Fondement des décisions (Art. 8a LS)[^20]
+Section II
 
-<sup>1</sup> Les décisions concernant le déroulement de la scolarité de l'élève se fondent sur les résultats de l'évaluation de son travail. En outre, ces décisions peuvent prendre en compte d'autres facteurs, notamment un handicap ou des circonstances particulières, pour autant que cette prise en compte soit pertinente en vue de la réussite ultérieure. Ces décisions sont motivées.
+Psychologie, psychomotricité et logopédie en milieu scolaire
 
-<sup>2</sup> …
+Art. 64
 
-<sup>3</sup> …
+Champs d'activités 4
 
-###### Art. 12 Travaux significatifs et travaux assimilés (Art. 8b LS)[^21]
+1 Les psychologues, psychomotriciens et logopédistes apportent en milieu scolaire une aide au
 
-<sup>1</sup> Les travaux dits significatifs portent sur un ou plusieurs objectifs fondamentaux du plan d'études ayant fait l'objet d'un enseignement en classe. Leur nombre minimum est défini dans le cadre général de l'évaluation.
+développement de l'enfant ou de l'adolescent (ci-après l'enfant).
 
-<sup>2</sup> Une série de travaux qui vérifient uniquement l'acquisition de connaissances ou de techniques spécifiques peut être assimilée à un travail significatif.
+2 D'entente avec les parents et en coordination avec les intervenants internes et externes à l'école, la
 
-<sup>3</sup> La proportion entre le nombre de travaux significatifs et de travaux assimilés est fixée dans le cadre général de l'évaluation.
+prise en charge comporte en principe une phase d'évaluation, une phase de propositions, et, le cas
+échéant, une phase de suivi contribuant au rétablissement du processus évolutif.
 
-<sup>4</sup> Les enseignants d'un cycle ou d'un degré répartissent les travaux significatifs au cours de l'année scolaire. Ils les portent à la connaissance des parents.
+3 Dans ce cadre, les psychologues, psychomotriciens et logopédistes offrent également leur appui à
 
-###### Art. 12a …[^22]
+tous les acteurs de l'école. Ils peuvent aussi être sollicités préventivement en particulier pour préparer
+le début de la scolarité d'un enfant.
 
-###### Art. 13 Relevé des résultats (Art. 8b LS)[^23]
+Art. 64a
 
-<sup>1</sup> Dès le premier cycle primaire et tout au long de la scolarité, les parents sont informés des appréciations ou des notes obtenues par leur enfant aux travaux significatifs ou assimilés de chaque discipline par un relevé des résultats. Celui-ci renseigne sur le degré d'atteinte des objectifs d'apprentissage et sur la progression de l'élève. Deux fois par année, il est soumis à la signature des parents.
+Prestations 4
 
-<sup>2</sup> …
+1 Les psychologues apportent une aide spécifique en cas de difficultés d'apprentissage, de
 
-### Sous-section II Evaluation formative[^24]
+comportement, d'intégration, affectives et relationnelles.
 
-###### Art. 14 Communication de l'évaluation (Art. 8b LS)[^25]
+2 Les psychomotriciens apportent une aide spécifique lorsque les problèmes touchent le corps dans
 
-<sup>1</sup> Dans l'enseignement primaire, l'évaluation du degré de maîtrise des compétences et des connaissances est communiquée selon l'échelle d'appréciations suivante :
+ses aspects fonctionnels, expressifs et relationnels.
 
-- objectifs largement atteints;
-- objectifs atteints avec aisance;
-- objectifs atteints;
-- objectifs partiellement atteints;
-- objectifs non atteints.
+3 Les logopédistes apportent une aide spécifique en cas de troubles de la communication et du
 
-<sup>2</sup> Dans l'enseignement secondaire, l'évaluation est communiquée sous la forme de notes allant de 1 à 6 avec demi-points. La note 4 correspond au seuil de suffisance dans l'atteinte des objectifs. A la fin de l'année, les notes font l'objet d'une moyenne par discipline établie au demi-point. En revanche, il n'est pas établi de moyenne générale.
+langage, plus particulièrement les troubles du langage oral et écrit.
 
-<sup>3</sup> Des commentaires peuvent compléter les appréciations ou les notes obtenues.
+Art. 65
 
-### Sous-section III Evaluation informative[^26]
+Demande des parents 4
 
-###### Art. 15 Documents officiels (Art. 8b LS)[^27]
+1 L'intervention d'un psychologue, d'un psychomotricien ou d'un logopédiste auprès d'un enfant est
 
-<sup>1</sup> L'agenda constitue un document de communication entre l'école et les parents. Il est soumis chaque semaine à leur signature. L'élève y inscrit ses devoirs. Le relevé des résultats au sens de l'article 13 y est tenu à jour sous la responsabilité de l'enseignant.
+conditionnée, sauf situation exceptionnelle, par la demande préalable des parents. A chaque phase du
+travail, la liberté de choix de ceux-ci est garantie.
+2 Les dispositions relevant du droit pénal et de la protection de la jeunesse sont réservées. Les autres
 
-<sup>2</sup> Le livret scolaire contient les résultats obtenus par l'élève en fin de cycle ou de degré ainsi que les décisions qui en découlent. Il est obligatoirement transmis d'un cycle ou d'un degré à l'autre.
+situations exceptionnelles font l'objet de directives départementales.
 
-<sup>3</sup> Le maître tient un registre des appréciations ou des notes qui fait référence en cas de litige entre parties.
+Art. 66
 
-<sup>4</sup> L'établissement garde copie du contenu du livret scolaire et des informations administratives.
+Formation 4
 
-###### Art. 16 Appréciation spécifique du comportement (Art. 8c LS)[^28]
+1 Les psychologues doivent être au bénéfice d'une licence et d'un diplôme universitaire reconnus par le
 
-<sup>1</sup> Les appréciations spécifiques au comportement de l'élève sont communiquées aux parents sous forme de commentaires par l'agenda. En fonction des besoins, elles donnent lieu à des entretiens favorisant la collaboration entre l'enseignant et les parents en matière éducative.
+département ou d'une formation jugée équivalente par celui-ci. Ils sont formés au travail auprès des
+enfants, des adolescents, des familles et des groupes.
 
-<sup>2</sup> …
+2 Les psychomotriciens et les logopédistes doivent être au bénéfice d'une formation reconnue par la
 
-<sup>3</sup> …
+Conférence suisse des directeurs cantonaux de l'instruction publique ou d'un titre jugé équivalent par le
+département.
 
-<sup>4</sup> …
+4 Modifié par le Règlement du 02.12.2002 entré en vigueur le 02.12.2002
 
-### Sous-section IV Evaluation certificative - Promotion[^29]
+3
 
-###### Art. 17 Dossier d'évaluation (Art. 8d LS)[^30]
+Art. 66a
 
-<sup>1</sup> Le dossier d'évaluation est composé notamment :
+Perfectionnement - Supervision 4
 
-- a. de travaux illustrant la progression de l'élève;
-- b. des épreuves cantonales de référence;
-- c. du livret scolaire.
+1 L'accès à la formation continue et à la supervision est garanti. Le département en définit le cadre et
 
-<sup>2</sup> En fin de scolarité, le dossier d'évaluation devient la propriété de l'élève et de ses parents.
+les modalités. Il collabore à cet égard avec les associations professionnelles et les milieux de la
+formation. L'apprentissage des spécificités de l'activité en milieu scolaire est prioritaire, notamment la
+collaboration interdisciplinaire.
+2 Psychologues, psychomotriciens et logopédistes sont les premiers responsables de l'actualisation de
 
-<sup>3</sup> …
+leurs compétences professionnelles.
 
-<sup>4</sup> …
+Art. 66b
 
-<sup>5</sup> …
+Organismes de formation 4
 
-###### Art. 18 Promotion dans les cycles primaires (Art. 9 LS)[^31]
+1 En coordination avec le département, les services régionaux, selon l'article 68, collaborent avec les
 
-<sup>1</sup> Pour être promu d'un cycle à l'autre, l'élève doit avoir atteint les objectifs fondamentaux des disciplines évaluées. Lorsque dans une ou plusieurs disciplines, les objectifs sont « partiellement atteints » ou « non atteints », la situation est examinée en collaboration avec les parents.
+organismes de formation, notamment par l'accueil de stagiaires et par leur apport à des projets de
+recherches.
 
-<sup>2</sup> Au premier cycle primaire, dès la fin de la première année, des mesures particulières sont mises en place pour tout élève qui connaît des difficultés dans l'apprentissage de la lecture. Pour être promu au deuxième cycle primaire, l'élève doit avoir atteint les objectifs de fin de premier cycle primaire en lecture.
+Art. 67
 
-<sup>3</sup> En fin de cycle, la décision de promotion appartient à la conférence des maîtres.
+Règles de fonctionnement 4
 
-###### Art. 19 Promotion dans les degrés 7 à 9 (Art. 9 LS)[^32]
+1 Psychologues, psychomotriciens et logopédistes utilisent les moyens d'intervention spécifiques à
 
-<sup>1</sup> Pour être promu aux 8e et 9e degrés, l'élève ne doit pas avoir plus de 3 points négatifs sur l'ensemble des disciplines, dont au maximum 2 points négatifs en français et en mathématiques.
+leur profession respective. Ces moyens font l'objet de documents cadre élaborés par le département en
+collaboration avec les associations professionnelles et les milieux de la formation.
+2 Les psychologues, psychomotriciens et logopédistes garantissent une intervention adéquate dans les
 
-###### Art. 20 Epreuves cantonales de référence (Art. 9a LS)[^33]
+limites de leur champ de compétences et de leur action en milieu scolaire.
 
-<sup>1</sup> Le département élabore les épreuves cantonales de référence. Il fixe quels sont les élèves concernés ainsi que les objectifs des épreuves, les disciplines sur lesquelles elles portent, les modalités de passage et de correction, les critères d'évaluation et les barèmes.
+3 Leur activité se déroule principalement dans un cadre relationnel particulier et protégé. Ils exercent
 
-<sup>2</sup> Les résultats des épreuves sont communiqués aux élèves et à leurs parents.
+celle-là conformément à un cahier des charges qui respecte les exigences déontologiques
+professionnelles, notamment en matière de confidentialité.
 
-<sup>3</sup> Les établissements sont chargés du passage des épreuves, de leur correction et de la transmission des résultats au département et aux parents.
+4 Ils travaillent en lien avec les parents de l'enfant et collaborent avec les autres intervenants.
 
-<sup>4</sup> Le département fournit aux établissements les informations visant à l'harmonisation des exigences dans le canton.
+Art. 67a
 
-###### Art. 21 Maintien dans les cycles primaires ou redoublement des degrés 7 à 9[^34]
+Collaboration interprofessionnelle 4
 
-<sup>1</sup> Si les conditions de promotion ne sont pas remplies et si la conférence des maîtres estime que l'élève ne tirerait pas profit à poursuivre sa scolarité dans le cycle ou le degré suivant, l'élève est maintenu dans le cycle ou le degré qu'il fréquente.
+1 Les psychologues, psychomotriciens et logopédistes collaborent entre eux et avec les autres
 
-# Chapitre II Déroulement de la scolarité (ch. II de la loi)[^1][^35]
+intervenants. Ils veillent à la bonne coordination des mesures entreprises et évaluent régulièrement
+l'adéquation de celles-ci.
+2 Si nécessaire, ils sensibilisent les enfants et leur famille à la pertinence d'une consultation auprès
 
-## Section I Classes enfantines et primaires[^36]
+d'autres professionnels à l'intérieur ou à l'extérieur du milieu scolaire.
 
-###### Art. 22 Modalité d'enseignement[^37]
+Art. 67b
 
-<sup>1</sup> L'enseignement est dispensé par un ou des maîtres généralistes.
+Pluridisciplinarité 4
 
-<sup>2</sup> Aux conditions fixées par le département, l'enseignement de certaines disciplines peut être confié à des maîtres spécialistes.
+1 Les psychologues, psychomotriciens et logopédistes font partie de différentes équipes
 
-## Section II Classes secondaires (cycle de transition et degrés 7-9)[^38]
+pluridisciplinaires.
 
-### Sous-section I Le cycle de transition[^39]
+2 Ils collaborent avec les autres acteurs de l'école notamment autour des situations des enfants suivis.
 
-###### Art. 23 Rôle des partenaires[^40]
+Ils répondent en particulier aux demandes des enseignants en difficulté à propos de ceux-ci.
 
-<sup>1</sup> Les enseignants, l'élève et les parents participent au processus d'orientation. Les parents sont régulièrement informés de l'évaluation du travail de l'élève au travers de l'agenda, du dossier d'évaluation et d'entretiens.
+3 Cette collaboration s'effectue dans le respect des champs de compétences de chaque profession et
 
-<sup>2</sup> Des entretiens ont obligatoirement lieu:
+du principe de confidentialité appliqué à la transmission des informations.
 
-- a. avant la décision de mise en niveau;
-- b. le cas échéant, lors d'un changement de niveau;
-- c. à la suite de la première estimation de l'orientation.
+4 Modifié par le Règlement du 02.12.2002 entré en vigueur le 02.12.2002
 
-<sup>3</sup> Ils permettent aux différents partenaires d'exprimer leur position pour déboucher sur un consensus quant au projet d'orientation. Les parents peuvent consulter le conseiller en orientation.
+4
 
-###### Art. 24 Mise en niveau (Art. 26a à 26e LS)[^41]
+4 Psychologues, psychomotriciens et logopédistes participent, en fonction des thèmes abordés et des
 
-<sup>1</sup> A l'issue de la première année du cycle, sur préavis du conseil de classe, la conférence des maîtres décide du niveau dans lequel chaque élève sera placé au cours de la seconde année pour chacune des disciplines concernées.
+modalités de mises en oeuvre choisies, aux projets locaux et régionaux en matière de prévention.
 
-<sup>2</sup> La mise en niveau est décidée sur la base des informations du dossier d'évaluation.
+Art. 68
 
-###### Art. 25 Changement de niveau en cours d'année[^42]
+Organisation régionale - Responsabilité - Coordination 4
 
-<sup>1</sup> Le but d'un changement de niveau est de permettre une amélioration du travail et des résultats de l'élève.
+1 Sous l'égide du département, la psychologie, la psychomotricité et la logopédie sont organisées en
 
-<sup>2</sup> …
+services régionaux regroupant plusieurs équipes d'établissements scolaires. La responsabilité
+professionnelle et administrative en est assurée en principe par un psychologue, un psychomotricien
+ou un logopédiste formé en matière de gestion et engagé par le département après consultation des
+directeurs d'établissement.
+2 Le responsable régional constitue avec les directeurs des établissements, le collège de coordination.
 
-<sup>3</sup> Il est décidé lorsqu'une nouvelle évaluation montre une évolution significative.
+Cette instance procède à l'évaluation et à l'adaptation des prestations et des conditions dans
+lesquelles elles s'exercent, notamment les collaborations avec les intervenants internes et externes au
+milieu scolaire.
+3 Le responsable régional, en concertation avec les directeurs d'établissements, propose au
 
-###### Art. 26 Exceptions à la mise en niveau[^43]
+département l'engagement du personnel. Les cas de convention impliquant des organismes hors
+administration cantonale sont réservés.
 
-<sup>1</sup> Les exceptions prévues à l'article 26a de la loi[^1] peuvent être autorisées par le département si :
+Art. 68a
 
-- a. l'organisation du cycle de transition rend trop difficile la mise en oeuvre des niveaux, notamment pour des raisons de localisation des classes;
-- b. l'effectif des classes de seconde année du cycle est trop faible;
-- c. le but pédagogique de la mise en niveau, la différenciation de l'enseignement, est atteint par d'autres moyens dans le cadre d'un projet pédagogique.
+Prestations déléguées 4
 
-<sup>2</sup> Les exceptions peuvent porter sur tout ou partie de l'enseignement de chacune des disciplines concernées.
+1 Le département peut confier par convention l'exécution des prestations d'une région à un organisme
 
-###### Art. 27 …[^44]
+hors administration cantonale. Il délivre une reconnaissance d'activité pour le personnel employé dans
+ce cadre.
+2 Les organismes désignés au sens de l'alinéa premier sont soumis à la surveillance du département
 
-###### Art. 28 Procédure d'orientation[^45] – a) Principe (Art. 26 LS)
+qui effectue les contrôles nécessaires à la vérification de la bonne exécution des prestations confiées.
 
-<sup>1</sup> L'orientation de l'élève à l'issue du cycle de transition résulte d'une procédure à laquelle sont associés les parents. Elle s'appuie en particulier sur :
+Art. 68b
 
-- a. les résultats scolaires;
-- b. l'évaluation globale du travail de l'élève et de son attitude face aux apprentissages;
-- c. l'observation du travail de l'élève dans les disciplines à niveaux;
-- d. les résultats de l'élève aux épreuves cantonales de référence;
-- e. le projet personnel de l'élève et ses intérêts.
+Conseil de la psychologie, la psychomotricité et la logopédie en milieu scolaire 4
 
-<sup>2</sup> Cet ensemble d'informations permet de déterminer chez l'élève:
+1 Le Conseil d'Etat nomme le conseil de la psychologie, la psychomotricité et la logopédie en milieu
 
-- a. son degré de maîtrise des objectifs du programme;
-- b. ses progrès réalisés au cours du cycle, en particulier au cours de la seconde année;
-- c. sa capacité à s'adapter à de nouvelles conditions d'apprentissage et à de nouvelles matières;
-- d. son attitude face aux différentes disciplines et au travail scolaire en général.
+scolaire (ci-après : le conseil). Il comprend des représentants des associations de parents, des
+associations professionnelles concernées et des organes cantonaux impliqués.
 
-###### Art. 29 b) Première estimation[^46]
+2 Le conseil assiste le département dans l'élaboration, la mise en oeuvre et l'évaluation des principes
 
-<sup>1</sup> Au cours de la seconde année du cycle, le conseil de classe communique aux parents une première estimation de l'orientation. Le département fixe le moment de cette communication.
+directeurs cantonaux. Il peut fonctionner en sous-commissions pour appuyer le département dans sa
+tâche de haute surveillance des activités professionnelles exercées en milieu scolaire.
 
-###### Art. 30 c) Proposition motivée d'orientation[^47]
+Art. 68c
 
-<sup>1</sup> L'établissement adresse la proposition motivée d'orientation aux parents dans le courant du mois de mai de la seconde année du cycle. Cette proposition prend en compte et qualifie chacun des éléments énumérés à l'article 28, alinéa 2. Aucun élément ne peut, à lui seul, justifier une orientation dans une voie déterminée.
+Planification - Coordination - Evaluation 4
 
-###### Art. 31 d) Résolution d'un désaccord éventuel[^48]
+1 Le département assure la planification, la coordination et l'évaluation des prestations, notamment en
 
-<sup>1</sup> Au cas où les parents contestent la proposition d'orientation, les partenaires se rencontrent pour un nouvel examen de la situation.
+termes de fonctionnement, de structures et de répartition des ressources. Il institue à cet égard une
+conférence des responsables régionaux à laquelle les représentants des directions d'établissements
+scolaires sont invités.
 
-<sup>2</sup> Suite à cet entretien, le conseil de classe maintient ou modifie sa proposition et en fait part aux parents. Ceux-ci informent le directeur, par écrit, de leur position finale.
+4 Modifié par le Règlement du 02.12.2002 entré en vigueur le 02.12.2002
 
-###### Art. 32 e) Décision[^49]
+5
 
-<sup>1</sup> Sur préavis final du conseil de classe et en connaissance de la position des parents, la conférence des maîtres décide de l'orientation de chaque élève.
+Art. 68d
 
-###### Art. 33 Redoublement - Cas exceptionnels[^50]
+Financement 4
 
-<sup>1</sup> Sur préavis du conseil de classe, la conférence des maîtres peut décider du maintien d'un élève en première ou seconde année du cycle de transition. Cette mesure exceptionnelle est prise si l'élève est arrivé récemment d'un autre canton ou de l'étranger ou si sa scolarité a été gravement et durablement perturbée.
+1 Hormis les locaux, le mobilier et le transport des enfants, et après déduction des participations
 
-### Sous-section II Les degrés 7 à 9[^51]
+d'assurances, l'Etat assume l'ensemble des frais consécutifs à la mise à disposition des prestations de
+psychologie, psychomotricité et logopédie en milieu scolaire. Le département édicte les prescriptions
+administratives nécessaires à ce propos.
 
-###### Art. 34 Elèves issus d'écoles privées[^52]
+Art. 69
 
-<sup>1</sup> Tout élève issu d'une école privée est en principe admis d'office dans le degré correspondant à son âge. Une évaluation a lieu pour déterminer dans quelle voie il est orienté.
+Locaux et mobilier 4
 
-<sup>2</sup> Pour entrer en voie secondaire de baccalauréat ou en voie secondaire générale, il doit réussir un examen portant sur le programme de la seconde année du cycle de transition ou sur celui du degré précédent de la voie qu'il vise.
+1 Les communes mettent à disposition des psychologues, psychomotriciens et logopédistes les locaux
 
-<sup>3</sup> En règle générale, l'examen d'admission est organisé une fois par an en vue du début de l'année scolaire suivante.
+et le mobilier répondant aux exigences de l'activité professionnelle. Le département émet des
+recommandations à ce sujet. Le collège de coordination s'assure de l'information et de la collaboration
+des autorités locales concernées.
 
-###### Art. 35 Réorientation[^53] – a) Passage de la VSO à la VSG et de la VSG à la VSB à l'issue du 7e degré (Art. 33 LS)
+Chapitre IV
 
-<sup>1</sup> A l'issue du septième degré, la conférence des maîtres peut autoriser le passage de la voie secondaire à options à la voie secondaire générale ou de la voie secondaire générale à la voie secondaire de baccalauréat.
+…
 
-<sup>2</sup> Une telle réorientation est examinée si les conditions suivantes sont réunies :
+Chapitre V
 
-- a. la demande émane des parents;
-- b. l'élève est promu dans sa voie;
-- c. l'élève obtient au moins 15 points au total des évaluations de français, de mathématiques et d'une langue étrangère.
+…
 
-<sup>3</sup> La conférence des maîtres apprécie les cas limites et les circonstances particulières.
+Chapitre VI
 
-<sup>4</sup> En principe, un tel passage se fait par redoublement.
+Corps enseignant (ch. VII de la loi) [A]
 
-###### Art. 36 b) Passage de la VSG à la VSO et de la VSB à la VSG entre le septième et le neuvième degré[^54]
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
-<sup>1</sup> La conférence des maîtres peut autoriser une réorientation de la voie secondaire générale à la voie secondaire à options ou de la voie secondaire de baccalauréat à la voie secondaire générale.
+Section I
 
-<sup>2</sup> Cette réorientation est envisageable à l'issue du septième et du huitième degré, pour l'élève qui ne peut être promu dans la même voie ou qui ne peut y être maintenu pour des raisons d'âge et dont on estime qu'il ne tirerait pas profit d'un maintien dans le degré concerné.
+Titres et engagements
 
-<sup>3</sup> La conférence des maîtres prend sa décision sur préavis du conseil de classe et en connaissance de l'avis de l'élève et de ses parents.
+Art. 100
 
-###### Art. 37 Redoublement volontaire[^55]
+… 1, 6
 
-<sup>1</sup> Sauf dérogation exceptionnelle accordée par la conférence des maîtres, un élève promu ou qui a obtenu le certificat d'études secondaires ne peut redoubler un degré.
+Art. 101
 
-<sup>2</sup> Sont réservées les dispositions prévues à l'article 35.
+…
 
-###### Art. 38 Certificat d'études secondaires[^56] – a) Admission
+Art. 102
 
-<sup>1</sup> Sauf cas particuliers, ne peuvent se présenter aux examens de certificat d'études secondaires que les élèves ayant suivi l'enseignement du neuvième degré pendant l'année complète.
+…6
 
-###### Art. 39 b) Conditions d'obtention[^57]
+Art. 103
 
-<sup>1</sup> Le certificat d'études secondaires est délivré aux élèves qui ont fait la preuve de la maîtrise des objectifs d'apprentissage du plan d'études de la scolarité obligatoire, particulièrement du programme du 9e degré. Cette maîtrise est notamment démontrée au travers d'un examen final. Le cadre général de l'évaluation précise, pour chaque voie, les disciplines soumises à examen, les modalités de passage des épreuves ainsi que les conditions d'obtention du certificat.
+…6
 
-<sup>2</sup> …
+Art. 103a
 
-<sup>3</sup> La conférence des maîtres apprécie les cas limites ou les circonstances particulières.
+…6
 
-###### Art. 40 c) Elaboration des épreuves écrites[^58]
+Art. 104
 
-<sup>1</sup> Les épreuves écrites sont élaborées, sous la responsabilité du conseil de direction, par des commissions de maîtres désignées à l'échelon de l'établissement ou de l'arrondissement.
+Mise au concours 6
 
-<sup>2</sup> Le département peut proposer ou imposer tout ou partie de certaines épreuves.
+1 Sur demande du directeur d'un établissement, et avec l'accord de la conférence régionale, le service
 
-###### Art. 41 d) Jury[^59]
+met au concours les postes nécessaires avec, en principe, une entrée en fonction au début de l'année
+scolaire.
+2 Avant de mettre un poste au concours, le service vérifie que l'article 83 de la loi [A] a été appliqué.
 
-<sup>1</sup> Le jury d'examen est constitué du maître enseignant la discipline concernée, qui fonctionne comme examinateur, et d'un ou deux experts désignés par le directeur. Un des experts est, en principe, choisi en dehors du corps enseignant de l'établissement.
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
-<sup>2</sup> Le jury apprécie les épreuves écrites et orales.
+4 Modifié par le Règlement du 02.12.2002 entré en vigueur le 02.12.2002
+1 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
+6 Modifié par le Règlement du 17.11.2004 entré en vigueur le 01.08.2004
 
-###### Art. 42 Conditions particulières d'admission à l'Ecole de diplôme[^60]
+6
 
-<sup>1</sup> Conformément à l'article 38 du règlement des gymnases[^61] , la conférence des maîtres apprécie les cas limites ou les circonstances particulières permettant à un élève d'accéder à l'Ecole de diplôme.
+Art. 105
 
-###### Art. 43 Fin de la scolarité obligatoire[^62]
+Procédure 1, 2, 6
 
-<sup>1</sup> Tout élève âgé de 15 ans révolus au 30 juin est libéré de l'obligation scolaire, à la fin de l'année scolaire, quel que soit le degré qu'il fréquente.
+1 Les postes vacants sont inscrits sur le site internet du département.
+2 Un avis indiquant que des postes sont mis au concours paraît chaque fois dans la « Feuille des avis
 
-###### Art. 44 Droit de poursuivre la scolarité au-delà de 15 ans révolus[^63]
+officiels du Canton de Vaud ».
 
-<sup>1</sup> Les élèves libérés de l'obligation scolaire qui n'ont pas obtenu le certificat d'études secondaires peuvent être autorisés par la conférence des maîtres à poursuivre leur scolarité pendant une année ou deux, exceptionnellement plus, à condition que leur application, leur comportement et leur assiduité aient été jugés satisfaisants. Ils restent soumis au régime des élèves non libérés.
+3 Les offres sont adressées, par écrit et dans le délai fixé par l'annonce, au directeur de l'établissement
 
-<sup>2</sup> Le renvoi peut être prononcé en tout temps par le département sur préavis de la conférence des maîtres.
+concerné.
 
-## Section III Les classes de raccordement[^64]
+Art. 106
 
-###### Art. 45 Règlement de référence[^65]
+…6
 
-<sup>1</sup> Le présent règlement est applicable aux classes de raccordement sauf lorsque la présente section en dispose autrement.
+Art. 107
 
-###### Art. 46 Conditions d'admission[^66] – a) Raccordement I (art. 40c de la loi scolaire)[^1]
+… 1, 6
 
-<sup>1</sup> Sont admissibles dans les classes de raccordement de type I les élèves porteurs du certificat de la voie secondaire à options et qui remplissent les conditions suivantes:
+Art. 108
 
-- avoir au maximum 17 ans révolus au 30 juin de l'année en cours;
-- avoir obtenu le certificat d'études secondaires avec au moins 14 points au total des évaluations de français, de mathématiques et d'allemand.
+e) Premier engagement par contrat de durée déterminée d'une année, puis
+désignation par contrat de durée indéterminée 1, 6
 
-<sup>2</sup> La conférence des maîtres de l'établissement où l'élève a effectué son neuvième degré apprécie les cas limites ou les circonstances particulières.
+1 A la fin de la première année scolaire d'engagement, si l'enseignement du maître a donné satisfaction,
 
-###### Art. 47 b) Raccordement II (art. 40c de la loi scolaire)[^1][^67]
+un nouveau contrat est établi par le service pour une durée indéterminée, sur la base d'un rapport
+d'évaluation et d'un préavis établis par le conseil de direction de l'établissement. Ce contrat de durée
+indéterminée tient lieu de désignation au sens de l'article 33 du règlement général de la loi sur le
+personnel [C] .
+2 Si, à l'issue de cette première année d'enseignement, l'activité professionnelle du maître ne répond
 
-<sup>1</sup> Sont admissibles dans les classes de raccordement de type II les élèves porteurs du certificat de voie secondaire générale et qui remplissent les conditions suivantes:
+pas aux exigences de l'enseignement, l'engagement prend fin et le service ne peut pas reconduire un
+contrat de durée déterminée.
+[C] Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de
 
-- avoir au maximum 17 ans révolus au 30 juin de l'année en cours;
-- avoir obtenu le certificat d'études secondaires avec au moins 15 points au total des évaluations de français, de mathématiques et d'une langue étrangère.
+Vaud (BLV 172.31.1)
 
-<sup>2</sup> La conférence des maîtres de l'établissement où l'élève a effectué son neuvième degré apprécie les cas limites ou les circonstances particulières.
+Art. 109
 
-###### Art. 48 c) Dérogations[^68]
+Cumul de postes partiels 6
 
-<sup>1</sup> Dans des cas exceptionnels et sur dossier, le département peut accorder des dérogations aux conditions d'admission.
+1 Si un maître est engagé par plusieurs services avec des contrats de postes à temps partiel, le cumul
 
-###### Art. 49 Inscriptions[^69]
+des taux d'activité ne peut pas dépasser les normes définies à l'article 75c de la loi scolaire [A] .
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
-<sup>1</sup> Les inscriptions pour les classes de raccordement sont prises au début de l'année civile. Les modalités et les délais sont annoncés dans la «Feuille des avis officiels du Canton de Vaud» et dans les principaux journaux vaudois.
+Art. 109a
 
-###### Art. 50 Réorientations[^70]
+Affectation principale 6
 
-<sup>1</sup> De cas en cas, des réorientations sont possibles:
+1 Si le contrat d'engagement d'un maître prévoit un enseignement dans deux ou plusieurs
 
-- du raccordement de type I vers le perfectionnement de type I;
-- du raccordement de type II vers l'Ecole de diplôme.
+établissements relevant du même service, l'un est réputé, dans les dispositions contractuelles,
+établissement d'affectation principale.
+2 Les activités professionnelles liées au temps de travail non librement géré, au sens de l'article 75a de
 
-<sup>2</sup> La conférence des maîtres préavise pour les écoles subséquentes. Elle tient compte de leur règlement.
+la loi [A] , sont prioritairement dues à l'établissement d'affectation principale.
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
-###### Art. 51 Droit exceptionnel de redoubler[^71]
+1 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
+2 Modifié par le Règlement du 04.09.2000 entré en vigueur le 04.09.2000
+6 Modifié par le Règlement du 17.11.2004 entré en vigueur le 01.08.2004
 
-<sup>1</sup> Sauf exception décidée par la conférence des maîtres, un élève en échec ne peut refaire l'année de raccordement.
+7
 
-###### Art. 52 Interruption volontaire des études[^72]
+Art. 110
 
-<sup>1</sup> Sur demande écrite des parents ou de l'élève majeur, les études peuvent être interrompues en cours d'année.
+Tâches particulières
 
-<sup>2</sup> L'élève parti volontairement en cours d'année ne peut plus se représenter.
+1 Les chefs de file, les maîtres de classe et les enseignants auxquels des tâches particulières sont
 
-###### Art. 53 Exclusion[^73]
+confiées, peuvent être libérés d'une partie de leur enseignement, dans les limites fixées par le
+département, ou être rétribués d'après le barème des périodes supplémentaires ou celui des périodes
+occasionnelles.
 
-<sup>1</sup> Sur décision motivée de la conférence des maîtres, un élève peut être exclu de l'établissement. Cette exclusion est définitive.
+Art. 111
 
-###### Art. 54 Effectif des classes[^74]
+… 1, 6
 
-<sup>1</sup> L'effectif d'une classe de raccordement est d'environ 20 élèves. En principe, il ne dépasse pas 24 et n'est pas inférieur à 16 élèves.
+Art. 111a
 
-###### Art. 55 Adaptation de la réglementation interne[^75]
+Dossier personnel 6
 
-<sup>1</sup> Les horaires et le règlement interne des établissements scolaires qui accueillent les classes de raccordement peuvent être adaptés aux besoins spécifiques de ces classes et de leurs élèves.
+1 Un dossier personnel est tenu par l'établissement. Les documents figurant dans le dossier font l'objet
 
-###### Art. 56 Exception à l'engagement du corps enseignant
+d'un bordereau.
 
-<sup>1</sup> Les maîtres qui effectuent leur année de stage en responsabilité n'enseignent en principe pas dans les classes de raccordement.
+2 Un dossier technique se trouve au service du personnel de l'Etat de Vaud et auprès du service autorité
 
-# Chapitre III Pédagogie compensatoire - Psychologie, psychomotricité et logopédie en milieu scolaire (ch. III de la loi)[^1][^76]
+d'engagement.
 
-## Section I Pédagogie compensatoire[^77]
+3 De plus, le service autorité d'engagement conserve les pièces du dossier qui lui sont soumises ou qu'il
 
-###### Art. 57 Equipe pluridisciplinaire[^78]
+émet; un bordereau en est tenu à jour.
 
-<sup>1</sup> Les équipes pluridisciplinaires sont constituées, selon les nécessités de la situation, par les enseignants, par les autres professionnels oeuvrant en milieu scolaire, notamment le psychologue, le psychomotricien, le logopédiste, l'infirmière scolaire, le médecin scolaire et, le cas échéant, par des intervenants hors milieu scolaire. Leurs actions sont coordonnées par le directeur de l'établissement scolaire ou son délégué. Les parents sont partenaires de l'équipe créée pour leur enfant.
+Art. 111b
 
-<sup>2</sup> L'équipe pluridisciplinaire identifie les difficultés et les ressources de l'élève et propose les mesures de pédagogie compensatoire adaptées au cas particulier. Elle peut également suggérer d'autres mesures appropriées.
+Aspects salariaux 6
 
-<sup>3</sup> L'équipe pluridisciplinaire établit régulièrement un point de situation afin de proposer le maintien ou l'adaptation des aides mises en place.
+1 L'autorité chargée de rendre une décision de blocage de salaire ou d'augmentation annuelle
 
-<sup>4</sup> L'équipe pluridisciplinaire travaille en réseau en respectant le rôle des parents et les compétences spécifiques de chacun de ses membres.
+supplémentaire est le chef de service, sur proposition du directeur.
 
-###### Art. 58 Procédure[^79] – a) Signalement
+2 Le responsable départemental des ressources humaines établit des comparaisons entre les pratiques
 
-<sup>1</sup> Les élèves susceptibles de bénéficier de mesures de pédagogie compensatoire sont signalés au directeur. Les parents peuvent également demander que leur enfant soit mis au bénéfice de telles mesures.
+des différents services d'enseignement.
 
-###### Art. 59 b) Décision[^80]
+Art. 112
 
-<sup>1</sup> La décision de mettre un élève au bénéfice de mesures de pédagogie compensatoire est prise sur la base d'un bilan pédagogique et du préavis de l'équipe pluridisciplinaire.
+…8
 
-<sup>2</sup> Les parents sont informés de la situation et des difficultés de leur enfant. Leur avis est pris en compte dans la décision.
+Art. 113
 
-###### Art. 60 c) Suivi[^81]
+…8
 
-<sup>1</sup> Pour tout élève, la mise en oeuvre des mesures de pédagogie compensatoire fait l'objet d'une évaluation continue et d'un bilan pédagogique par l'équipe pluridisciplinaire.
+Art. 114
 
-<sup>2</sup> Sur la base de ce bilan, le directeur décide:
+…1
 
-- a. du maintien ou de la suppression des mesures d'appui;
-- b. du maintien d'un élève dans une classe de pédagogie compensatoire ou de son transfert dans une classe ordinaire correspondant à ses possibilités;
-- c. de l'engagement d'une procédure visant au passage de l'élève dans une structure dépendant de l'enseignement spécialisé.
+Art. 115
 
-###### Art. 61 …[^82]
+Maîtres remplaçants 6
 
-###### Art. 62 Objectifs d'enseignement[^83]
+1 Les titres requis pour les maîtres remplaçants sont, en principe, les mêmes que ceux qui sont exigés
 
-<sup>1</sup> Dans les classes de développement et les classes d'accueil, les objectifs de l'enseignement sont adaptés aux aptitudes de chaque élève. Ils se rapprochent autant que possible de ceux prévus par le plan d'études des classes ordinaires, visant ainsi le retour vers les classes régulières.
+pour être titulaire du poste. Leur statut horaire et les conditions de rémunération sont alors ceux
+correspondant à leur titre d'enseignement.
 
-<sup>2</sup> Dans les classes à effectif réduit, les objectifs de l'enseignement sont ceux du cycle ou du degré concerné.
+2 Si le service doit engager un maître remplaçant non pourvu des titres requis, les conditions relatives à
 
-###### Art. 63 Maître de pédagogie compensatoire itinérant[^84]
+son statut horaire et à sa rémunération sont les mêmes que les conditions initiales prévues pour la
+fonction correspondante de maître auxiliaire, au sens de l'article 117a du présent règlement.
 
-<sup>1</sup> En l'absence d'une classe de pédagogie compensatoire, le département peut charger un maître itinérant de dispenser des cours aux élèves qui, normalement, devraient fréquenter une telle classe.
+1 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
+6 Modifié par le Règlement du 17.11.2004 entré en vigueur le 01.08.2004
+8 Modifié par le Règlement du 24.01.2007 entré en vigueur le 01.01.2007
 
-## Section II Psychologie, psychomotricité et logopédie en milieu scolaire[^85]
+8
 
-###### Art. 64 Champs d'activités[^86]
+Art. 116
 
-<sup>1</sup> Les psychologues, psychomotriciens et logopédistes apportent en milieu scolaire une aide au développement de l'enfant ou de l'adolescent (ci-après l'enfant).
+…6
 
-<sup>2</sup> D'entente avec les parents et en coordination avec les intervenants internes et externes à l'école, la prise en charge comporte en principe une phase d'évaluation, une phase de propositions, et, le cas échéant, une phase de suivi contribuant au rétablissement du processus évolutif.
+Art. 117
 
-<sup>3</sup> Dans ce cadre, les psychologues, psychomotriciens et logopédistes offrent également leur appui à tous les acteurs de l'école. Ils peuvent aussi être sollicités préventivement en particulier pour préparer le début de la scolarité d'un enfant.
+…6
 
-###### Art. 64a Prestations[^87]
+Art. 117a
+1 Cet article n'est jamais entré en vigueur.
 
-<sup>1</sup> Les psychologues apportent une aide spécifique en cas de difficultés d'apprentissage, de comportement, d'intégration, affectives et relationnelles.
+Art. 117b
 
-<sup>2</sup> Les psychomotriciens apportent une aide spécifique lorsque les problèmes touchent le corps dans ses aspects fonctionnels, expressifs et relationnels.
+Chargé de cours 6
 
-<sup>3</sup> Les logopédistes apportent une aide spécifique en cas de troubles de la communication et du langage, plus particulièrement les troubles du langage oral et écrit.
+1 En principe, l'enseignement donné par un chargé de cours est une activité accessoire par rapport à
 
-###### Art. 65 Demande des parents[^88]
+son activité principale; il est engagé par contrat de droit privé, de durée déterminée et renouvelable,
+pour des activités ne figurant pas à la grille horaire.
+2 L'autorité d'engagement vérifie l'adéquation entre le profil du candidat et l'activité prévue.
+3 Les conditions de rémunération et le statut horaire sont fixées par le département. Toutefois, les
 
-<sup>1</sup> L'intervention d'un psychologue, d'un psychomotricien ou d'un logopédiste auprès d'un enfant est conditionnée, sauf situation exceptionnelle, par la demande préalable des parents. A chaque phase du travail, la liberté de choix de ceux-ci est garantie.
+chargés de cours au bénéfice d'un contrat d'enseignant porteur des titres requis sont engagés aux
+conditions de leur contrat d'enseignant.
 
-<sup>2</sup> Les dispositions relevant du droit pénal et de la protection de la jeunesse sont réservées. Les autres situations exceptionnelles font l'objet de directives départementales.
+Art. 117c
 
-###### Art. 66 Formation[^89]
+Maître détaché 6
 
-<sup>1</sup> Les psychologues doivent être au bénéfice d'une licence et d'un diplôme universitaire reconnus par le département ou d'une formation jugée équivalente par celui-ci. Ils sont formés au travail auprès des enfants, des adolescents, des familles et des groupes.
+1 En cas de détachement partiel au sens de l'article 83, alinéa 1 de la loi [A] , les directeurs concernés se
 
-<sup>2</sup> Les psychomotriciens et les logopédistes doivent être au bénéfice d'une formation reconnue par la Conférence suisse des directeurs cantonaux de l'instruction publique ou d'un titre jugé équivalent par le département.
+concertent pour la répartition et l'horaire d'enseignement afin de limiter les déplacements nécessaires.
+2 Toutefois, si des déplacements ont lieu dans une même demi-journée, le maître bénéficie des
 
-###### Art. 66a Perfectionnement - Supervision[^90]
+indemnités prévues par le département pour le maître itinérant.
 
-<sup>1</sup> L'accès à la formation continue et à la supervision est garanti. Le département en définit le cadre et les modalités. Il collabore à cet égard avec les associations professionnelles et les milieux de la formation. L'apprentissage des spécificités de l'activité en milieu scolaire est prioritaire, notamment la collaboration interdisciplinaire.
+3 Le temps de déplacement est inclus dans le temps de travail non librement géré, au sens de l'article
 
-<sup>2</sup> Psychologues, psychomotriciens et logopédistes sont les premiers responsables de l'actualisation de leurs compétences professionnelles.
+75a de la loi.
 
-###### Art. 66b Organismes de formation[^91]
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
-<sup>1</sup> En coordination avec le département, les services régionaux, selon l'article 68, collaborent avec les organismes de formation, notamment par l'accueil de stagiaires et par leur apport à des projets de recherches.
+Art. 118
 
-###### Art. 67 Règles de fonctionnement[^92]
+Services militaire et civil
 
-<sup>1</sup> Psychologues, psychomotriciens et logopédistes utilisent les moyens d'intervention spécifiques à leur profession respective. Ces moyens font l'objet de documents cadre élaborés par le département en collaboration avec les associations professionnelles et les milieux de la formation.
+1 L'Etat prend à sa charge tous les frais de remplacement causés par le service militaire, le service civil
 
-<sup>2</sup> Les psychologues, psychomotriciens et logopédistes garantissent une intervention adéquate dans les limites de leur champ de compétences et de leur action en milieu scolaire.
+de remplacement et la protection civile; en contrepartie, il encaisse la totalité des allocations pour
+perte de gain.
 
-<sup>3</sup> Leur activité se déroule principalement dans un cadre relationnel particulier et protégé. Ils exercent celle-là conformément à un cahier des charges qui respecte les exigences déontologiques professionnelles, notamment en matière de confidentialité.
+Art. 119
 
-<sup>4</sup> Ils travaillent en lien avec les parents de l'enfant et collaborent avec les autres intervenants.
+Maîtres itinérants
+a) Définition
 
-###### Art. 67a Collaboration interprofessionnelle[^93]
+1 Est considéré comme maître itinérant tout maître que l'organisation de l'enseignement contraint à des
 
-<sup>1</sup> Les psychologues, psychomotriciens et logopédistes collaborent entre eux et avec les autres intervenants. Ils veillent à la bonne coordination des mesures entreprises et évaluent régulièrement l'adéquation de celles-ci.
+déplacements importants.
 
-<sup>2</sup> Si nécessaire, ils sensibilisent les enfants et leur famille à la pertinence d'une consultation auprès d'autres professionnels à l'intérieur ou à l'extérieur du milieu scolaire.
+2 Le département règle les modalités par des instructions.
 
-###### Art. 67b Pluridisciplinarité[^94]
+6 Modifié par le Règlement du 17.11.2004 entré en vigueur le 01.08.2004
 
-<sup>1</sup> Les psychologues, psychomotriciens et logopédistes font partie de différentes équipes pluridisciplinaires.
+9
 
-<sup>2</sup> Ils collaborent avec les autres acteurs de l'école notamment autour des situations des enfants suivis. Ils répondent en particulier aux demandes des enseignants en difficulté à propos de ceux-ci.
+Art. 120
 
-<sup>3</sup> Cette collaboration s'effectue dans le respect des champs de compétences de chaque profession et du principe de confidentialité appliqué à la transmission des informations.
+b) Indemnités
 
-<sup>4</sup> Psychologues, psychomotriciens et logopédistes participent, en fonction des thèmes abordés et des modalités de mises en oeuvre choisies, aux projets locaux et régionaux en matière de prévention.
+1 Le maître itinérant est indemnisé selon les instructions du département.
 
-###### Art. 68 Organisation régionale - Responsabilité - Coordination[^95]
+Section II
+Art. 121
 
-<sup>1</sup> Sous l'égide du département, la psychologie, la psychomotricité et la logopédie sont organisées en services régionaux regroupant plusieurs équipes d'établissements scolaires. La responsabilité professionnelle et administrative en est assurée en principe par un psychologue, un psychomotricien ou un logopédiste formé en matière de gestion et engagé par le département après consultation des directeurs d'établissement.
+Obligations des membres du corps enseignant
+En général 1
 
-<sup>2</sup> Le responsable régional constitue avec les directeurs des établissements, le collège de coordination. Cette instance procède à l'évaluation et à l'adaptation des prestations et des conditions dans lesquelles elles s'exercent, notamment les collaborations avec les intervenants internes et externes au milieu scolaire.
+1 Dans le cadre général de ses compétences, le corps enseignant accomplit ses tâches pédagogiques
 
-<sup>3</sup> Le responsable régional, en concertation avec les directeurs d'établissements, propose au département l'engagement du personnel. Les cas de convention impliquant des organismes hors administration cantonale sont réservés.
+et éducatives en se conformant aux instructions du département, du directeur ainsi que des autorités
+chargées d'assurer la bonne marche de l'école.
 
-###### Art. 68a Prestations déléguées[^96]
+Art. 121a
 
-<sup>1</sup> Le département peut confier par convention l'exécution des prestations d'une région à un organisme hors administration cantonale. Il délivre une reconnaissance d'activité pour le personnel employé dans ce cadre.
+Formation continue personnelle 6
 
-<sup>2</sup> Les organismes désignés au sens de l'alinéa premier sont soumis à la surveillance du département qui effectue les contrôles nécessaires à la vérification de la bonne exécution des prestations confiées.
+1 Par année scolaire, un maître peut prendre sur son horaire d'enseignement la moitié de sa formation
 
-###### Art. 68b Conseil de la psychologie, la psychomotricité et la logopédie en milieu scolaire[^97]
+continue obligatoire, telle que définie par l'article 79 du règlement de la Haute école pédagogique [D] . Le
+maître travaillant à temps partiel bénéficie pleinement de cette mesure, quel que soit son taux
+d'activité.
+2 Pour faciliter l'organisation des remplacements, le maître, quel que soit son taux d'activité, est à
 
-<sup>1</sup> Le Conseil d'Etat nomme le conseil de la psychologie, la psychomotricité et la logopédie en milieu scolaire (ci-après : le conseil). Il comprend des représentants des associations de parents, des associations professionnelles concernées et des organes cantonaux impliqués.
+disposition de l'établissement pour 6 à 7 périodes, ou plus avec son accord. Ces périodes de
+remplacement sont rémunérées, selon des modalités et un tarif fixés par le département.
 
-<sup>2</sup> Le conseil assiste le département dans l'élaboration, la mise en oeuvre et l'évaluation des principes directeurs cantonaux. Il peut fonctionner en sous-commissions pour appuyer le département dans sa tâche de haute surveillance des activités professionnelles exercées en milieu scolaire.
+3 Les périodes prévues aux alinéas 1 et 2 ne peuvent pas être reportées sur une autre année scolaire.
+4 Le maître présente au directeur une demande de congé dès que les dates de la formation continue à
 
-###### Art. 68c Planification - Coordination - Evaluation[^98]
+laquelle il s'inscrit sont connues.
 
-<sup>1</sup> Le département assure la planification, la coordination et l'évaluation des prestations, notamment en termes de fonctionnement, de structures et de répartition des ressources. Il institue à cet égard une conférence des responsables régionaux à laquelle les représentants des directions d'établissements scolaires sont invités.
+5 Le solde de formation continue individuelle obligatoire est pris sur le travail librement géré.
 
-###### Art. 68d Financement[^99]
+[D] Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique (
 
-<sup>1</sup> Hormis les locaux, le mobilier et le transport des enfants, et après déduction des participations d'assurances, l'Etat assume l'ensemble des frais consécutifs à la mise à disposition des prestations de psychologie, psychomotricité et logopédie en milieu scolaire. Le département édicte les prescriptions administratives nécessaires à ce propos.
+BLV 419.11.1)
 
-###### Art. 69 Locaux et mobilier[^100]
+Art. 121b
 
-<sup>1</sup> Les communes mettent à disposition des psychologues, psychomotriciens et logopédistes les locaux et le mobilier répondant aux exigences de l'activité professionnelle. Le département émet des recommandations à ce sujet. Le collège de coordination s'assure de l'information et de la collaboration des autorités locales concernées.
+… 6, 8
 
-# Chapitre IV Organisation territoriale (ch. IV de la loi)[^1][^101]
+Art. 121c
 
-###### Art. 70 …[^102]
+Journées de formation supplémentaires 6
 
-###### Art. 71 Aire de recrutement[^103]
+1 Les jours de formation supplémentaires se prennent hors du temps d'enseignement, sauf congé
 
-<sup>1</sup> …
+particulier accordé par le directeur ou le service.
 
-<sup>2</sup> Les élèves fréquentent l'établissement de l'aire de recrutement correspondant à leur lieu de domicile ou de résidence. Aux conditions fixées par le département, les directeurs des établissements concernés peuvent toutefois s'entendre pour transférer un élève d'un établissement à un autre. En cas de divergence, le service en charge de l'enseignement obligatoire (ci-après : le service) décide.
+Art. 121d
 
-###### Art. 72 …[^104]
+Formation organisée par le département 6
 
-###### Art. 73 Frais de transport et de pension[^105]
+1 Certaines actions de formation continue de grande envergure (introduction de nouveaux moyens
 
-<sup>1</sup> Pour les élèves au bénéfice d'une dérogation prévue à l'article 14 de la loi[^1] , les frais de transport et de pension sont mis à la charge des parents.
+d'enseignement, par exemple) peuvent être organisées par le département en partie sur temps
+d'enseignement.
+2 Dans ce cas, l'accueil des élèves dont les parents en font la demande est assuré par chaque
 
-###### Art. 74 …[^106]
+établissement.
 
-###### Art. 75 …[^107]
+1 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
+6 Modifié par le Règlement du 17.11.2004 entré en vigueur le 01.08.2004
+8 Modifié par le Règlement du 24.01.2007 entré en vigueur le 01.01.2007
 
-# Chapitre V Autorités (ch. V et VI de la loi)[^1][^108]
+10
 
-## Section I Autorités cantonales[^109]
+Art. 122
 
-###### Art. 76 Direction de l'école[^110]
+…
 
-<sup>1</sup> Le département assume la direction générale des classes de l'école publique.
+Art. 123
 
-###### Art. 77 Projets pédagogiques[^111]
+Obligations administratives
 
-<sup>1</sup> Le département encourage la mise sur pied de projets pédagogiques. Ces projets peuvent concerner une classe, un groupe de classes, l'ensemble d'un établissement; ils peuvent être communs à plusieurs établissements.
+1 Le corps enseignant assume les obligations administratives et les responsabilités de surveillance que
 
-<sup>2</sup> Si un projet déroge au cadre règlementaire, à la grille horaire ou au plan d'études des classes, une demande d'autorisation est adressée au département par le directeur. Elle doit préciser:
+nécessite la bonne marche de la classe ou de l'établissement. Il est notamment tenu de surveiller les
+récréations et de contrôler les absences.
 
-- a. les objectifs du projet;
-- b. la ou les classes concernées;
-- c. les conséquences du projet sur l'organisation de l'enseignement, notamment les programmes, les grilles horaires et les moyens d'enseignement;
-- d. les conséquences financières;
-- e. les modalités de l'évaluation du projet.
+Art. 124
 
-<sup>3</sup> Si le département autorise le projet, il en fixe les limites temporelle et financière, le suivi et l'évaluation.
+Accueil des élèves
 
-###### Art. 78 Cours facultatifs[^112]
+1 L'enseignant doit être en classe au moins 5 minutes avant le début des cours du matin et de l'après-
 
-<sup>1</sup> Dans le cadre des dispositions générales adoptées par le département, le directeur peut mettre sur pied des cours facultatifs.
+midi pour y accueillir et surveiller les élèves.
 
-###### Art. 79 Enseignement de l'histoire biblique - Dispense des élèves[^113]
+Art. 125
 
-<sup>1</sup> Les parents qui désirent faire dispenser leur enfant de l'enseignement de l'histoire biblique doivent, en principe au début de l'année scolaire, en adresser la demande par écrit au directeur. Le maître en est immédiatement informé.
+Accidents
 
-###### Art. 80 …[^114]
+1 En cas d'accident survenant à l'un des élèves de sa classe pendant les heures d'école, le maître établit
 
-###### Art. 81 …[^115]
+un rapport circonstancié à l'intention du directeur.
 
-###### Art. 82 Commission consultative de l'enseignement[^116]
+2 Les rapports d'accident sont conservés dans les archives des établissements.
 
-<sup>1</sup> La commission consultative de l'enseignement se compose de 20 à 25 membres représentatifs des milieux et des associations professionnelles intéressés par l'école. Elle peut désigner une délégation, notamment pour la préparation de ses séances.
+Art. 126
 
-## Section II Conseil d'établissement[^117]
+Attitude des maîtres
 
-### Sous-section I ...
+1 Les maîtres s'abstiennent de tout acte de violence physique ou verbale.
 
-###### Art. 83 …[^118]
+Art. 127
 
-###### Art. 84 …[^119]
+Absences
 
-### Sous-section II ...
+1 Sous réserve des cas d'urgence, l'enseignant ne peut manquer une leçon ou quitter sa classe sans en
 
-###### Art. 84a …[^120]
+avoir obtenu l'autorisation du directeur.
 
-###### Art. 85 …[^121]
+Art. 128
 
-###### Art. 86 …[^122]
+Excursion
 
-###### Art. 87 Organisation interne[^123]
+1 L'enseignant ne peut faire une excursion avec ses élèves sans autorisation du directeur.
 
-<sup>1</sup> Le président du conseil d'établissement transmet au département et à la préfecture la liste des membres du conseil.
+Art. 129
 
-###### Art. 88 Procès-verbaux[^124]
+Manifestations scolaires et parascolaires
 
-<sup>1</sup> Le conseil d'établissement tient un registre des procès-verbaux de ses séances.
+1 Les enseignants collaborent aux manifestations scolaires et parascolaires.
 
-###### Art. 89 …[^125]
+Art. 130
 
-###### Art. 90 …[^126]
+Leçons privées
 
-###### Art. 91 …[^127]
+1 Les enseignants ne sont pas autorisés à donner des leçons privées à leurs propres élèves.
 
-###### Art. 92 …[^128]
+Art. 131
 
-### Sous-section III …
+Travaux scolaires
 
-### Sous-section IV …
+1 Les membres du corps enseignant ne peuvent imposer aux élèves des travaux sans rapport avec
 
-### Sous-section V …
+l'activité scolaire.
 
-# Chapitre VI Corps enseignant (ch. VII de la loi)[^1]
+11
 
-## Section I Titres et engagements
+Art. 132
 
-###### Art. 100 Titres requis {1}[^129]
+… 1, 8
 
-<sup>1</sup> Les titres requis pour enseigner dans les classes régies par la loi[^1] sont ceux délivrés par la Haute Ecole Pédagogique (ci-après : HEP) et ceux mentionnés à l'article 103a du présent règlement.
+Art. 133
 
-<sup>2</sup> Une attestation d'équivalence peut être délivrée par le département pour remplacer un titre requis, sur la base d'une détermination de sa commission d'équivalence aux titres professionnels pour l'enseignement.
+…1
 
-<sup>3</sup> Le département peut reconnaître d'autres titres pour des enseignements spécifiques, en particulier pour certaines activités sportives, corporelles ou manuelles.
+Art. 134
 
-<sup>4</sup> Le département définit les droits conférés aux porteurs de titres qui ne sont plus délivrés autres que ceux mentionnés à l'article 103a. Le département en tient une liste à jour.
+…
 
-###### Art. 101 Attestation d'équivalence[^130]
+Section III
 
-<sup>1</sup> Le département peut accorder une attestation d'équivalence à des porteurs de titres suisses ou étrangers analogues à ceux mentionnés à l'article 100.
+Droits des membres du corps enseignant
 
-<sup>2</sup> Il accorde une attestation d'équivalence aux porteurs de titres reconnus dans le cadre des accords auxquels le Canton de Vaud adhère.
+Art. 135
 
-<sup>3</sup> Il définit de cas en cas les droits que confèrent ces attestations.
+…6
 
-###### Art. 102 Titres et conditions exigés pour les directeurs d'établissements scolaires[^131]
+Art. 136
 
-<sup>1</sup> Les directeurs doivent être porteurs d'un titre requis pour l'enseignement et justifier de connaissances en matière de gestion, selon des conditions fixées par le département.
+Assemblée de maîtres
 
-<sup>2</sup> Une attestation d'équivalence peut être délivrée par le département pour remplacer un titre requis.
+1 En principe, les assemblées pédagogiques, culturelles, corporatives ou syndicales ne peuvent donner
 
-<sup>3</sup> Dans des cas exceptionnels, le département peut accepter des candidatures de personnes dont la pratique professionnelle équivaut aux exigences mentionnées à l'alinéa premier.
+lieu à un congé que si leur déroulement pendant le temps d'école se justifie par une organisation
+touchant d'autres secteurs d'enseignement, d'autres cantons ou d'autres pays.
 
-###### Art. 103 Enseignement dans les cycles et les voies pour les diplômés de la HEP[^132]
+Art. 137
 
-<sup>1</sup> Pour être engagé dans l'enseignement, les titres requis sont :
+…6
 
-- pour enseigner au cycle initial, aux cycles primaires et au cycle de transition : le diplôme HEP de maître généraliste, avec la mention correspondante;
-- pour enseigner au cycle de transition, dans la voie secondaire générale et dans la voie secondaire à options : le diplôme HEP de maître secondaire semi-généraliste, en principe dans les disciplines correspondant aux options de compétence;
-- pour enseigner au cycle de transition, dans la voie secondaire de baccalauréat, la voie secondaire générale et la voie secondaire à options : le diplôme HEP de maître secondaire spécialiste, en principe dans les disciplines correspondant aux options de compétence;
-- pour enseigner une discipline spéciale (arts visuels, musique) : le diplôme HEP de maître d'une discipline spéciale, avec, cas échéant, enseignement d'une deuxième discipline correspondant à la deuxième option de compétence.
-- pour enseigner dans les classes de développement : le diplôme HEP de maître pour l'enseignement spécialisé.
+Art. 137a
 
-<sup>2</sup> Les dispositions relatives aux titres requis dans les domaines relevant de l'enseignement spécialisé sont réservées.
+Répartition des six périodes de décharge en fin de carrière 5
 
-###### Art. 103a Anciens titres[^133]
+1 Le nombre total de décharges prévu à l'article 76a de la loi [A] peut être réparti sur les trois dernières
 
-<sup>1</sup> Pour les titres délivrés avant la création de la HEP, les dispositions suivantes s'appliquent.
+années scolaires entières précédant l'âge effectif de la retraite.
 
-<sup>2</sup> Les maîtres porteurs du brevet pour l'enseignement dans les classes enfantines enseignent en principe dans les classes du cycle initial, ainsi que dans celles du premier cycle primaire.
+2 L'enseignant informe son directeur de son intention de répartition des six périodes de décharge au
 
-<sup>3</sup> Les maîtres porteurs du brevet pour l'enseignement dans les classes primaires enseignent en principe dans les classes des cycles primaires, ainsi que dans celles du cycle de transition.
+moins trois ans et demi avant l'âge de sa retraite.
 
-<sup>4</sup> Les maîtres porteurs du brevet de maître secondaire des degrés 5-7 enseignent en principe dans les classes du cycle de transition ainsi que dans celles du septième degré des voies secondaire générale et secondaire à options.
+3 Il présente sa demande auprès du directeur au plus tard le 28 février pour le début de l'année scolaire
 
-<sup>5</sup> Les maîtres porteurs du brevet de maître secondaire des degrés 8 et 9 des voies secondaire générale et secondaire à options enseignent en principe dans les classes du cycle de transition ainsi que dans celles des degrés 7 à 9 des voies secondaire générale et secondaire à options.
+suivante.
 
-<sup>6</sup> Les maîtres licenciés porteurs du brevet d'aptitude à l'enseignement secondaire enseignent dans les classes du cycle de transition ainsi que dans celles de la voie secondaire de baccalauréat et, le cas échéant, dans les deux autres voies.
+4 En cas de difficultés liées à l'organisation de l'enseignement résultant de cette répartition, le directeur
 
-<sup>7</sup> Les maîtres chargés de l'enseignement d'une discipline spéciale enseignent dans les classes du cycle de transition et dans celles des degrés 7 à 9.
+cherche avec l'enseignant une autre solution. Si les difficultés persistent, le cas est soumis au service,
+qui tranche.
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
-<sup>8</sup> Les maîtres de rythmique enseignent en principe au cycle initial.
+Art. 137b
 
-<sup>9</sup> Les maîtres porteurs du brevet pour les classes de développement enseignent dans ces classes.
+Décharges de fin de carrière pour les maîtres engagés à temps partiel 5
 
-###### Art. 104 Mise au concours[^134]
+1 Le droit aux décharges pour les enseignants travaillant à temps partiel est calculé sur la moyenne du
 
-<sup>1</sup> Sur demande du directeur d'un établissement, et avec l'accord de la conférence régionale, le service met au concours les postes nécessaires avec, en principe, une entrée en fonction au début de l'année scolaire.
+taux d'activité sur les sept dernières années scolaires précédant ce droit selon tableau ci-dessous :
+jusqu'à 26% non compris, mais au moins 5 périodes : 2 périodes
+de 26% à 51% non compris :
 
-<sup>2</sup> Avant de mettre un poste au concours, le service vérifie que l'article 83 de la loi[^1] a été appliqué.
+3 périodes
 
-###### Art. 105 Procédure[^135]
+de 51% à 71% non compris :
 
-<sup>1</sup> Les postes vacants sont inscrits sur le site internet du département.
+4 périodes
 
-<sup>2</sup> Un avis indiquant que des postes sont mis au concours paraît chaque fois dans la « Feuille des avis officiels du Canton de Vaud ».
+1 Modifié par le Règlement du 22.12.1999 entré en vigueur le 01.01.2000
+8 Modifié par le Règlement du 24.01.2007 entré en vigueur le 01.01.2007
+6 Modifié par le Règlement du 17.11.2004 entré en vigueur le 01.08.2004
+5 Modifié par le Règlement du 19.02.2003 entré en vigueur le 01.03.2003
 
-<sup>3</sup> Les offres sont adressées, par écrit et dans le délai fixé par l'annonce, au directeur de l'établissement concerné.
+12
 
-###### Art. 106 …[^136]
+de 71% à 91% non compris :
 
-###### Art. 107 …[^137]
+5 périodes
 
-###### Art. 108 e) Premier engagement par contrat de durée déterminée d'une année, puis désignation par contrat de durée indéterminée[^138]
+de 91% à 100% :
 
-<sup>1</sup> A la fin de la première année scolaire d'engagement, si l'enseignement du maître a donné satisfaction, un nouveau contrat est établi par le service pour une durée indéterminée, sur la base d'un rapport d'évaluation et d'un préavis établis par le conseil de direction de l'établissement. Ce contrat de durée indéterminée tient lieu de désignation au sens de l'article 33 du règlement général de la loi sur le personnel[^139] .
+6 périodes
 
-<sup>2</sup> Si, à l'issue de cette première année d'enseignement, l'activité professionnelle du maître ne répond pas aux exigences de l'enseignement, l'engagement prend fin et le service ne peut pas reconduire un contrat de durée déterminée.
+Art. 137c
 
-###### Art. 109 Cumul de postes partiels[^140]
+Cas des maîtres enseignant dans plusieurs établissements scolaires 5
 
-<sup>1</sup> Si un maître est engagé par plusieurs services avec des contrats de postes à temps partiel, le cumul des taux d'activité ne peut pas dépasser les normes définies à l'article 75c de la loi scolaire[^1] .
+1 Pour les maîtres enseignant dans plusieurs ordres d'enseignement, auxquels le principe des
 
-###### Art. 109a Affectation principale[^141]
+décharges s'applique, le taux d'activité pris en compte pour l'attribution des périodes de décharges est
+le total des taux d'activité dans chaque ordre d'enseignement.
+2 La répartition des décharges pour les différentes activités se fait en nombres entiers en fonction du
 
-<sup>1</sup> Si le contrat d'engagement d'un maître prévoit un enseignement dans deux ou plusieurs établissements relevant du même service, l'un est réputé, dans les dispositions contractuelles, établissement d'affectation principale.
+taux de chaque activité.
 
-<sup>2</sup> Les activités professionnelles liées au temps de travail non librement géré, au sens de l'article 75a de la loi[^1] , sont prioritairement dues à l'établissement d'affectation principale.
+Art. 137d
 
-###### Art. 110 Tâches particulières
+Cas des maîtres détachés partiellement dans une activité ne donnant pas droit
+aux décharges de fin de carrière 5
 
-<sup>1</sup> Les chefs de file, les maîtres de classe et les enseignants auxquels des tâches particulières sont confiées, peuvent être libérés d'une partie de leur enseignement, dans les limites fixées par le département, ou être rétribués d'après le barème des périodes supplémentaires ou celui des périodes occasionnelles.
+1 Pour les maîtres engagés par un service concerné par la disposition légale relative aux décharges de
 
-###### Art. 111 …[^142]
+fin de carrière et détachés partiellement dans un secteur ne bénéficiant pas de cette disposition, c'est
+le taux intégral de l'engagement de base qui est pris en compte pour l'octroi des périodes de décharge.
+La décharge ainsi octroyée est attribuée entièrement à l'activité d'enseignement définie dans le contrat
+de base.
 
-###### Art. 111a Dossier personnel[^143]
+Art. 137e
 
-<sup>1</sup> Un dossier personnel est tenu par l'établissement. Les documents figurant dans le dossier font l'objet d'un bordereau.
+Congés sabbatiques 5
 
-<sup>2</sup> Un dossier technique se trouve au service du personnel de l'Etat de Vaud et auprès du service autorité d'engagement.
+1 Les modalités concernant l'octroi des congés sabbatiques prévus par l'article 87a [A] de la loi scolaire
 
-<sup>3</sup> De plus, le service autorité d'engagement conserve les pièces du dossier qui lui sont soumises ou qu'il émet; un bordereau en est tenu à jour.
+sont réglées par un règlement spécifique commun aux ordres d'enseignement bénéficiant de cette
+mesure.
+[A] Loi scolaire du 12.06.1984 (BLV 400.01)
 
-###### Art. 111b Aspects salariaux[^144]
+Chapitre VII
 
-<sup>1</sup> L'autorité chargée de rendre une décision de blocage de salaire ou d'augmentation annuelle supplémentaire est le chef de service, sur proposition du directeur.
+…
 
-<sup>2</sup> Le responsable départemental des ressources humaines établit des comparaisons entre les pratiques des différents services d'enseignement.
+Chapitre VIII
 
-###### Art. 112 …[^145]
+…
 
-###### Art. 113 …[^146]
+Chapitre IX
 
-###### Art. 114 Classes d'exercices et de stages {1}[^147]
+…
 
-<sup>1</sup> Lorsque la formation des membres du corps enseignant l'exige, le département peut requérir, de manière ponctuelle, l'emploi de certaines classes pour des exercices ou des stages.
+Chapitre X
 
-###### Art. 115 Maîtres remplaçants[^148]
+…
 
-<sup>1</sup> Les titres requis pour les maîtres remplaçants sont, en principe, les mêmes que ceux qui sont exigés pour être titulaire du poste. Leur statut horaire et les conditions de rémunération sont alors ceux correspondant à leur titre d'enseignement.
+Chapitre XI
 
-<sup>2</sup> Si le service doit engager un maître remplaçant non pourvu des titres requis, les conditions relatives à son statut horaire et à sa rémunération sont les mêmes que les conditions initiales prévues pour la fonction correspondante de maître auxiliaire, au sens de l'article 117a du présent règlement.
+…
 
-###### Art. 116 …[^149]
+5 Modifié par le Règlement du 19.02.2003 entré en vigueur le 01.03.2003
 
-###### Art. 117 …[^150]
-
-###### Art. 117a[^151]
-
-<sup>1</sup> Cet article n'est jamais entré en vigueur.
-
-###### Art. 117b Chargé de cours[^152]
-
-<sup>1</sup> En principe, l'enseignement donné par un chargé de cours est une activité accessoire par rapport à son activité principale; il est engagé par contrat de droit privé, de durée déterminée et renouvelable, pour des activités ne figurant pas à la grille horaire.
-
-<sup>2</sup> L'autorité d'engagement vérifie l'adéquation entre le profil du candidat et l'activité prévue.
-
-<sup>3</sup> Les conditions de rémunération et le statut horaire sont fixées par le département. Toutefois, les chargés de cours au bénéfice d'un contrat d'enseignant porteur des titres requis sont engagés aux conditions de leur contrat d'enseignant.
-
-###### Art. 117c Maître détaché[^153]
-
-<sup>1</sup> En cas de détachement partiel au sens de l'article 83, alinéa 1 de la loi[^1] , les directeurs concernés se concertent pour la répartition et l'horaire d'enseignement afin de limiter les déplacements nécessaires.
-
-<sup>2</sup> Toutefois, si des déplacements ont lieu dans une même demi-journée, le maître bénéficie des indemnités prévues par le département pour le maître itinérant.
-
-<sup>3</sup> Le temps de déplacement est inclus dans le temps de travail non librement géré, au sens de l'article 75a de la loi.
-
-###### Art. 118 Services militaire et civil
-
-<sup>1</sup> L'Etat prend à sa charge tous les frais de remplacement causés par le service militaire, le service civil de remplacement et la protection civile; en contrepartie, il encaisse la totalité des allocations pour perte de gain.
-
-###### Art. 119 Maîtres itinérants – a) Définition
-
-<sup>1</sup> Est considéré comme maître itinérant tout maître que l'organisation de l'enseignement contraint à des déplacements importants.
-
-<sup>2</sup> Le département règle les modalités par des instructions.
-
-###### Art. 120 b) Indemnités
-
-<sup>1</sup> Le maître itinérant est indemnisé selon les instructions du département.
-
-## Section II Obligations des membres du corps enseignant
-
-###### Art. 121 En général[^154]
-
-<sup>1</sup> Dans le cadre général de ses compétences, le corps enseignant accomplit ses tâches pédagogiques et éducatives en se conformant aux instructions du département, du directeur ainsi que des autorités chargées d'assurer la bonne marche de l'école.
-
-###### Art. 121a Formation continue personnelle[^155]
-
-<sup>1</sup> Par année scolaire, un maître peut prendre sur son horaire d'enseignement la moitié de sa formation continue obligatoire, telle que définie par l'article 79 du règlement de la Haute école pédagogique[^156] . Le maître travaillant à temps partiel bénéficie pleinement de cette mesure, quel que soit son taux d'activité.
-
-<sup>2</sup> Pour faciliter l'organisation des remplacements, le maître, quel que soit son taux d'activité, est à disposition de l'établissement pour 6 à 7 périodes, ou plus avec son accord. Ces périodes de remplacement sont rémunérées, selon des modalités et un tarif fixés par le département.
-
-<sup>3</sup> Les périodes prévues aux alinéas 1 et 2 ne peuvent pas être reportées sur une autre année scolaire.
-
-<sup>4</sup> Le maître présente au directeur une demande de congé dès que les dates de la formation continue à laquelle il s'inscrit sont connues.
-
-<sup>5</sup> Le solde de formation continue individuelle obligatoire est pris sur le travail librement géré.
-
-###### Art. 121b Formation continue collective[^157]
-
-<sup>1</sup> En plus des dispositions prévues à l'article 121a, chaque établissement peut organiser une journée ou deux demi-journées de formation continue collective avec mise en congé des élèves, sur les deux demi-journées de congé supplémentaires que peut lui accorder le conseil d'établissement. Si ces deux demi-journées de congé ont déjà été octroyées pour d'autres activités, l'établissement présente une demande spéciale au service.
-
-<sup>2</sup> Lors d'une telle mise en congé des élèves, l'établissement garantit une prise en charge des élèves lorsque leurs parents en font la demande.
-
-###### Art. 121c Journées de formation supplémentaires[^158]
-
-<sup>1</sup> Les jours de formation supplémentaires se prennent hors du temps d'enseignement, sauf congé particulier accordé par le directeur ou le service.
-
-###### Art. 121d Formation organisée par le département[^159]
-
-<sup>1</sup> Certaines actions de formation continue de grande envergure (introduction de nouveaux moyens d'enseignement, par exemple) peuvent être organisées par le département en partie sur temps d'enseignement.
-
-<sup>2</sup> Dans ce cas, l'accueil des élèves dont les parents en font la demande est assuré par chaque établissement.
-
-###### Art. 122 Instructions[^160]
-
-<sup>1</sup> Les autorités chargées d'appliquer la loi[^1] et le présent règlement peuvent en tout temps émettre des instructions ou des cahiers des charges précisant les devoirs et les droits de l'ensemble des maîtres ou de certains d'entre eux, dans le cadre de leurs compétences et sous réserve des dispositions de la loi et du présent règlement.
-
-###### Art. 123 Obligations administratives
-
-<sup>1</sup> Le corps enseignant assume les obligations administratives et les responsabilités de surveillance que nécessite la bonne marche de la classe ou de l'établissement. Il est notamment tenu de surveiller les récréations et de contrôler les absences.
-
-###### Art. 124 Accueil des élèves
-
-<sup>1</sup> L'enseignant doit être en classe au moins 5 minutes avant le début des cours du matin et de l'après-midi pour y accueillir et surveiller les élèves.
-
-###### Art. 125 Accidents
-
-<sup>1</sup> En cas d'accident survenant à l'un des élèves de sa classe pendant les heures d'école, le maître établit un rapport circonstancié à l'intention du directeur.
-
-<sup>2</sup> Les rapports d'accident sont conservés dans les archives des établissements.
-
-###### Art. 126 Attitude des maîtres
-
-<sup>1</sup> Les maîtres s'abstiennent de tout acte de violence physique ou verbale.
-
-###### Art. 127 Absences
-
-<sup>1</sup> Sous réserve des cas d'urgence, l'enseignant ne peut manquer une leçon ou quitter sa classe sans en avoir obtenu l'autorisation du directeur.
-
-###### Art. 128 Excursion
-
-<sup>1</sup> L'enseignant ne peut faire une excursion avec ses élèves sans autorisation du directeur.
-
-###### Art. 129 Manifestations scolaires et parascolaires
-
-<sup>1</sup> Les enseignants collaborent aux manifestations scolaires et parascolaires.
-
-###### Art. 130 Leçons privées
-
-<sup>1</sup> Les enseignants ne sont pas autorisés à donner des leçons privées à leurs propres élèves.
-
-###### Art. 131 Travaux scolaires
-
-<sup>1</sup> Les membres du corps enseignant ne peuvent imposer aux élèves des travaux sans rapport avec l'activité scolaire.
-
-###### Art. 132 Plaintes contre les enseignants[^161]
-
-<sup>1</sup> Les plaintes des parents contre un enseignant sont adressées par écrit au directeur.
-
-<sup>2</sup> Si nécessaire, celui-ci en réfère au département.
-
-<sup>3</sup> Dans tous les cas, le maître est informé et entendu.
-
-###### Art. 133 Plaintes contre les parents[^162]
-
-<sup>1</sup> Les plaintes d'un enseignant contre les parents sont portées devant le directeur.
-
-<sup>2</sup> Si nécessaire, celui-ci en réfère au département.
-
-<sup>3</sup> Dans tous les cas, les parents sont informés et entendus.
-
-###### Art. 134 Plaintes contre les directeurs[^163]
-
-<sup>1</sup> Les plaintes des parents contre un directeur sont adressées par écrit au département; ce dernier en informe le directeur et l'entend.
-
-## Section III Droits des membres du corps enseignant
-
-###### Art. 135 …[^164]
-
-###### Art. 136 Assemblée de maîtres
-
-<sup>1</sup> En principe, les assemblées pédagogiques, culturelles, corporatives ou syndicales ne peuvent donner lieu à un congé que si leur déroulement pendant le temps d'école se justifie par une organisation touchant d'autres secteurs d'enseignement, d'autres cantons ou d'autres pays.
-
-###### Art. 137 Remplacement en cas de maladie ou d'accident[^165]
-
-<sup>1</sup> En cas d'absence d'un maître, le directeur prend les mesures nécessaires au sein de l'établissement.
-
-<sup>2</sup> Au besoin, le directeur propose au service l'engagement d'un remplaçant.
-
-<sup>3</sup> Si les élèves sont libérés, les parents sont avisés, de même que le service.
-
-<sup>4</sup> L'établissement garantit une prise en charge des élèves lorsque leurs parents en font la demande.
-
-###### Art. 137a Répartition des six périodes de décharge en fin de carrière[^166]
-
-<sup>1</sup> Le nombre total de décharges prévu à l'article 76a de la loi[^1] peut être réparti sur les trois dernières années scolaires entières précédant l'âge effectif de la retraite.
-
-<sup>2</sup> L'enseignant informe son directeur de son intention de répartition des six périodes de décharge au moins trois ans et demi avant l'âge de sa retraite.
-
-<sup>3</sup> Il présente sa demande auprès du directeur au plus tard le 28 février pour le début de l'année scolaire suivante.
-
-<sup>4</sup> En cas de difficultés liées à l'organisation de l'enseignement résultant de cette répartition, le directeur cherche avec l'enseignant une autre solution. Si les difficultés persistent, le cas est soumis au service, qui tranche.
-
-###### Art. 137b Décharges de fin de carrière pour les maîtres engagés à temps partiel[^167]
-
-<sup>1</sup> Le droit aux décharges pour les enseignants travaillant à temps partiel est calculé sur la moyenne du taux d'activité sur les sept dernières années scolaires précédant ce droit selon tableau ci-dessous :
-
-| jusqu'à 26% non compris, mais au moins 5 périodes : | 2 périodes |
-|---|---|
-| de 26% à 51% non compris : | 3 périodes |
-| de 51% à 71% non compris : | 4 périodes |
-| de 71% à 91% non compris : | 5 périodes |
-| de 91% à 100% : | 6 périodes |
-
-###### Art. 137c Cas des maîtres enseignant dans plusieurs établissements scolaires[^168]
-
-<sup>1</sup> Pour les maîtres enseignant dans plusieurs ordres d'enseignement, auxquels le principe des décharges s'applique, le taux d'activité pris en compte pour l'attribution des périodes de décharges est le total des taux d'activité dans chaque ordre d'enseignement.
-
-<sup>2</sup> La répartition des décharges pour les différentes activités se fait en nombres entiers en fonction du taux de chaque activité.
-
-###### Art. 137d Cas des maîtres détachés partiellement dans une activité ne donnant pas droit aux décharges de fin de carrière[^169]
-
-<sup>1</sup> Pour les maîtres engagés par un service concerné par la disposition légale relative aux décharges de fin de carrière et détachés partiellement dans un secteur ne bénéficiant pas de cette disposition, c'est le taux intégral de l'engagement de base qui est pris en compte pour l'octroi des périodes de décharge. La décharge ainsi octroyée est attribuée entièrement à l'activité d'enseignement définie dans le contrat de base.
-
-###### Art. 137e Congés sabbatiques[^170]
-
-<sup>1</sup> Les modalités concernant l'octroi des congés sabbatiques prévus par l'article 87a[^1] de la loi scolaire sont réglées par un règlement spécifique commun aux ordres d'enseignement bénéficiant de cette mesure.
-
-# Chapitre VII Organisation des établissements (ch. VIII de la loi)[^1][^171]
-
-###### Art. 138 Directeur[^172] – a) Compétences pédagogiques
-
-<sup>1</sup> Dans le cadre de ses attributions légales, le directeur a en particulier pour compétences pédagogiques:
-
-- a. de surveiller la marche des études notamment par des visites de leçons;
-- b. de répartir l'enseignement et les autres tâches pédagogiques entre les maîtres;
-- c. d'organiser les relations entre les parents et l'école;
-- d. d'organiser les examens et d'en contrôler le bon déroulement;
-- e. de veiller à l'observation des dispositions légales et réglementaires par le corps enseignant et les élèves.
-
-###### Art. 139 b) Compétences administratives[^173]
-
-<sup>1</sup> Le directeur est responsable notamment:
-
-- a. de l'inscription des élèves dans un fichier;
-- b. du contrôle et de l'inscription des absences et des congés des élèves et des maîtres;
-- c. de la surveillance du matériel, des locaux et de l'hygiène;
-- d. de l'acquisition de matériel d'enseignement dans les limites du budget;
-- e. des activités parascolaires organisées par l'établissement;
-- f. de la répartition des tâches administratives entre ses collaborateurs.
-
-<sup>2</sup> Le directeur dispose d'un personnel et d'un équipement administratifs suffisants.
-
-###### Art. 140 Doyen[^174] – a) Création de poste et conseil de direction
-
-<sup>1</sup> Le nombre de périodes de décanat dont peut disposer un établissement est précisé dans des instructions du département. Il est fonction du nombre de classes et, le cas échéant, des conditions locales. Si le nombre de classes le permet, plusieurs postes de doyens peuvent être créés.
-
-<sup>2</sup> Le conseil de direction se compose du directeur et de ses doyens.
-
-###### Art. 141 b) Attribution d'une charge décanale[^175]
-
-<sup>1</sup> Sur proposition du directeur, le service décide de l'attribution d'une charge décanale à un maître et établit l'avenant au contrat.
-
-###### Art. 142 c) Enseignement[^176]
-
-<sup>1</sup> Le doyen est libéré d'un certain nombre de périodes d'enseignement qui ne peut excéder, en principe, la moitié d'un poste complet d'enseignant.
-
-###### Art. 143 d) Indemnité[^177]
-
-<sup>1</sup> Le doyen reçoit une indemnité annuelle fixée d'après les normes du département.
-
-###### Art. 144 Chef de file[^178]
-
-<sup>1</sup> Le chef de file, dont le mandat est limité et renouvelable, a notamment pour fonction de :
-
-- a. contribuer à la formation continue à l'intérieur de l'établissement;
-- b. collaborer avec les chefs de file des autres disciplines;
-- c. conseiller les maîtres stagiaires, débutants et remplaçants;
-- d. présider à l'élaboration des épreuves communes et d'examen;
-- e. participer à des conférences cantonales et régionales.
-
-###### Art. 145 Maître de classe et maître répondant[^179]
-
-<sup>1</sup> Dans le cadre du cycle de transition, le maître de classe peut être secondé dans sa tâche par un maître répondant, particulièrement dans l'encadrement d'un élève et les relations avec ses parents.
-
-###### Art. 146 Conférences des maîtres[^180] – a) Composition
-
-<sup>1</sup> La conférence des maîtres se compose de l'ensemble des maîtres qui enseignent dans un même établissement.
-
-<sup>2</sup> Elle peut désigner une délégation, notamment pour la préparation de ses séances.
-
-###### Art. 147 b) Convocation[^181]
-
-<sup>1</sup> Dans le cadre des instructions du département, le directeur réunit la conférence.
-
-<sup>2</sup> Il est en outre tenu de la convoquer dans la quinzaine si un cinquième des maîtres de l'établissement en font la demande.
-
-###### Art. 148 c) Réunion[^182]
-
-<sup>1</sup> La conférence siège en dehors des heures de cours. Des exceptions peuvent être autorisées par le département.
-
-###### Art. 149 d) Délibérations[^183]
-
-<sup>1</sup> La conférence est présidée par le directeur ou un doyen. Un secrétaire tient le procès-verbal de chaque séance. Les procès-verbaux sont réunis et conservés par le directeur. Ils peuvent être consultés par les membres de la conférence ou par le département.
-
-<sup>2</sup> Dans le cadre de ses attributions, la conférence fixe elle-même les modalités de ses délibérations, qui ont un caractère confidentiel.
-
-###### Art. 150 e) Compétences[^184]
-
-<sup>1</sup> La conférence des maîtres concourt avec le directeur à la bonne marche de l'établissement.
-
-<sup>2</sup> Outre celles fixées par la loi[^1] et le présent règlement, elle a les attributions suivantes:
-
-- a. elle donne son préavis aux autorités compétentes en matière de projets pédagogiques, notamment dans le secteur de la pédagogie compensatoire;
-- b. elle élabore, le cas échéant, le projet de règlement interne de l'établissement;
-- c. elle collabore avec le directeur à régler les questions relatives à la vie de l'établissement, en particulier en ce qui concerne les activités culturelles, les manifestations scolaires et parascolaires et la discipline.
-
-###### Art. 151 Conseils de classes[^185]
-
-<sup>1</sup> Outre celles fixées par la loi[^1] et le présent règlement, les conseils de classes prennent toutes mesures propres à assurer la coordination du travail de la classe ou des classes concernées.
-
-<sup>2</sup> Les conseils de classes sont présidés, selon les circonstances et les objets traités, par le directeur, un doyen, ou le maître de classe.
-
-# Chapitre VIII Dispositions d'organisation (ch. IX de la loi)[^1][^186]
-
-## Section I Horaire[^187]
-
-###### Art. 152 Récréations[^188]
-
-<sup>1</sup> Le département fixe la durée minimale des récréations, ainsi que le principe de leur répartition.
-
-###### Art. 153 Cycle initial[^189] – a) Nombre de périodes
-
-<sup>1</sup> Le cycle initial comporte de 1460 à 1500 périodes d'enseignement réparties de manière progressive sur deux ans.
-
-###### Art. 154 b) Nombre de périodes journalières[^190]
-
-<sup>1</sup> Les classes du cycle initial ne sont pas ouvertes pendant plus de 3 périodes par demi-journée.
-
-###### Art. 155 c) Horaire[^191]
-
-<sup>1</sup> Pour les élèves de première année du cycle initial, l'horaire suivant peut être appliqué:
-
-- de la rentrée d'août aux vacances de Noël: 12 à 15 périodes réparties sur 4 journées au moins;
-- de la rentrée de janvier aux vacances de Pâques: 16 à 19 périodes réparties sur 4 journées au moins.
-
-<sup>2</sup> Dès la rentrée de Pâques, tous les élèves suivent l'horaire complet, ou au minimum 20 périodes réparties sur 4 journées au moins.
-
-<sup>3</sup> La répartition des périodes d'enseignement du cycle initial peut faire l'objet d'un projet d'établissement.
-
-###### Art. 156 d) Début des classes[^192]
-
-<sup>1</sup> Les classes du cycle initial commencent au plus tôt à 8 h 30.
-
-###### Art. 157 Cycles primaires[^193] – a) Nombre de périodes hebdomadaires
-
-<sup>1</sup> Aux premier et second cycles primaires, le nombre de périodes hebdomadaires d'enseignement est de 28, dont au maximum 2 périodes d'appui institutionnel.
-
-###### Art. 158 b) Nombre de périodes journalières[^194]
-
-<sup>1</sup> La classe ne peut être tenue plus de 4 périodes consécutives le matin, et 3 périodes consécutives l'après-midi.
-
-###### Art. 159 c) Début des classes[^195]
-
-<sup>1</sup> L'école commence au plus tôt à 8 heures pour le premier et le second cycle.
-
-<sup>2</sup> La pause de midi doit avoir une durée de 45 minutes au minimum.
-
-<sup>3</sup> Toute organisation différente est soumise à l'approbation préalable du département.
-
-###### Art. 160 Cycle de transition et degrés 7 à 9[^196] – a) Nombre de périodes hebdomadaires
-
-<sup>1</sup> Le nombre total de périodes d'enseignement obligatoire ne peut excéder 32, non compris, le cas échéant, les après-midi de sport et les cours supplémentaires.
-
-###### Art. 161 b) Nombre de périodes journalières[^197]
-
-<sup>1</sup> Le nombre de périodes journalières d'enseignement obligatoire ne peut excéder 8. Il ne peut en outre y avoir plus de 5 périodes d'enseignement obligatoire par demi-journée.
-
-###### Art. 162 c) Début et fin des cours[^198]
-
-<sup>1</sup> Les cours obligatoires commencent à 7 h 30 au plus tôt. Ils prennent fin à 17 heures au plus tard. La pause de midi ne peut être inférieure à 45 minutes.
-
-<sup>2</sup> Toute organisation différente est soumise à l'approbation préalable du département.
-
-###### Art. 163 Jours fériés[^199]
-
-<sup>1</sup> Sont considérés comme jours fériés: les 1er et 2 janvier, le Vendredi-Saint, le lundi de Pâques, le jeudi et le vendredi de l'Ascension, le lundi de Pentecôte, le 1er Août, le lundi du Jeûne et Noël.
-
-<sup>2</sup> …
-
-<sup>3</sup> S'ils tombent pendant les vacances scolaires, ils ne donnent pas droit à compensation.
-
-## Section II Effectif des classes[^200]
-
-###### Art. 164 Effectif d'une classe[^201]
-
-<sup>1</sup> L'effectif normal d'une classe est de:
-
-- a. 18 à 20 élèves dans les cycles initial, primaires et le cycle de transition;
-- b. 14 à 16 élèves en voie secondaire à options;
-- c. 22 à 24 élèves en voies secondaire générale et secondaire de baccalauréat;
-- d. 9 à 11 élèves en classes de pédagogie compensatoire.
-
-###### Art. 165 Dépassement de l'effectif - Mesures[^202]
-
-<sup>1</sup> Au moment de l'autorisation d'ouverture des classes, l'effectif prévu ne peut dépasser:
-
-- a. 22 élèves pour les classes des cycles initial et primaires et pour le cycle de transition;
-- b. 18 élèves en voie secondaire à options;
-- c. 26 élèves en voies secondaire générale et secondaire de baccalauréat;
-- d. 12 élèves pour les classes de pédagogie compensatoire.
-
-<sup>2</sup> En cours d'année scolaire, des mesures peuvent être prises si l'effectif dépasse ces chiffres. Le département fixe la nature de ces mesures et en autorise la mise en oeuvre.
-
-# Chapitre IX Fréquentation, travail, obligations et discipline (ch. IX, XI et XIV de la loi)[^1][^203]
-
-## Section I Fréquentation[^204]
-
-###### Art. 166 Fréquentation des cours[^205]
-
-<sup>1</sup> Les élèves sont tenus de fréquenter régulièrement et durant toute l'année tous les cours obligatoires de leur classe, ainsi que les cours facultatifs auxquels ils se sont inscrits.
-
-###### Art. 167 Demande de congé des élèves[^206] – a) Procédure
-
-<sup>1</sup> Les demandes de congé des élèves sont adressées au directeur par les parents, à l'avance et par écrit. L'autorité compétente en apprécie le bien-fondé. En principe, il n'est pas accordé de congé immédiatement avant ou après les vacances.
-
-###### Art. 168 b) Compétences[^207]
-
-<sup>1</sup> Des congés individuels peuvent être accordés aux élèves:
-
-- a. par le directeur jusqu'à concurrence de quatre semaines;
-- b. ...
-- c. par le service pour un temps plus long.
-
-###### Art. 169 Absences non justifiées[^208]
-
-<sup>1</sup> Le directeur transmet au préfet le rapport des absences non justifiées imputables aux parents. Le préfet statue conformément à l'article 7 de la loi[^1] .
-
-###### Art. 170 Absences - Signalement[^209]
-
-<sup>1</sup> Les parents ou les personnes responsables annoncent immédiatement toute absence au directeur de l'établissement. Les maîtres concernés en sont informés.
-
-###### Art. 171 Absences pour maladie ou accident[^210]
-
-<sup>1</sup> Les absences pour maladie ou accident doivent être justifiées par une déclaration médicale lorsqu'elles excèdent une semaine.
-
-###### Art. 172 Arrivées tardives[^211]
-
-<sup>1</sup> L'établissement ou, à défaut, le titulaire de la classe tient un contrôle des arrivées tardives des élèves. Le directeur dénonce les arrivées tardives au préfet qui inflige une amende conformément à l'article 7 de la loi[^1] si elles sont imputables aux parents.
-
-###### Art. 173 Mesures particulières[^212]
-
-<sup>1</sup> Le département peut émettre des instructions relatives à la fréquentation, s'agissant notamment des artistes et sportifs d'élite.
-
-## Section II Travail[^213]
-
-###### Art. 174 Devoirs à domicile[^214]
-
-<sup>1</sup> Durant la scolarité obligatoire, les enseignants donnent des devoirs aux élèves, conformément aux instructions du département.
-
-###### Art. 175 Ordre[^215]
-
-<sup>1</sup> Les élèves disposent lors de chaque leçon du matériel nécessaire; les oublis sont sanctionnés.
-
-<sup>2</sup> Ils tiennent en ordre tous les locaux qu'ils utilisent.
-
-## Section III Obligations[^216]
-
-###### Art. 176 Conduite générale[^217]
-
-<sup>1</sup> Les élèves ont une attitude correcte et polie. Ils s'abstiennent de tout acte de violence physique ou verbale. Ils n'apportent aucun objet dangereux à l'école.
-
-<sup>2</sup> Ils sont tenus de se soumettre aux règles de discipline de l'établissement qu'ils fréquentent.
-
-<sup>3</sup> Ils respectent les règles d'hygiène et de propreté.
-
-###### Art. 177 Utilisation des locaux par des élèves[^218]
-
-<sup>1</sup> L'utilisation des locaux d'un établissement scolaire par des élèves est soumise à autorisation préalable du directeur.
-
-###### Art. 178 …[^219]
-
-###### Art. 179 Locaux, mobilier, matériel[^220]
-
-<sup>1</sup> Les élèves prennent soin des locaux, du mobilier et du matériel mis à leur disposition. Ils sont responsables des dégâts qu'ils causent intentionnellement ou par négligence.
-
-<sup>2</sup> Tout auteur d'un dégât a le devoir d'en informer immédiatement le directeur ou un membre du corps enseignant. Il peut être puni, conformément aux dispositions légales et règlementaires.
-
-###### Art. 180 Alcool, tabac, drogue[^221]
-
-<sup>1</sup> Les élèves ne consomment ni alcool ni stupéfiants; ils ne fument pas.
-
-## Section IV Discipline[^222]
-
-###### Art. 181 But de la discipline[^223]
-
-<sup>1</sup> La discipline a un but éducatif.
-
-###### Art. 182 Punitions[^224]
-
-<sup>1</sup> Les punitions doivent viser à l'éducation de l'enfant. Elles sont proportionnées à la faute commise, à l'âge et aux aptitudes de l'élève.
-
-###### Art. 183 Mise à l'écart[^225]
-
-<sup>1</sup> La mise à l'écart d'un élève hors de la salle de classe doit être exceptionnelle. Le cas échéant, le maître s'assure que l'élève ne reste pas sans surveillance.
-
-###### Art. 184 Fautes[^226]
-
-<sup>1</sup> Des sanctions peuvent être infligées pour toute infraction aux règles en vigueur, notamment en cas de:
-
-- a. oublis répétés;
-- b. devoirs non faits;
-- c. arrivées tardives;
-- d. absences injustifiées;
-- e. tricherie;
-- f. indiscipline;
-- g. insolence;
-- h. actes de violence physique ou verbale.
-
-###### Art. 185 Arrêts[^227]
-
-<sup>1</sup> Les arrêts sont surveillés par un maître désigné par le directeur. Ces arrêts ont lieu en dehors des heures de classe ou, dans les cas graves, le samedi.
-
-<sup>2</sup> Les arrêts donnent lieu à un travail imposé et contrôlé.
-
-###### Art. 186 Dénonciation du cas, réorientation et exclusion[^228]
-
-<sup>1</sup> Lorsque les remontrances et les punitions infligées par un membre du corps enseignant ou du conseil de direction restent sans effet, le directeur cite devant lui les parents ou personnes responsables de l'enfant.
-
-<sup>2</sup> Si les problèmes de discipline imposent d'autres mesures que les mesures disciplinaires prévues aux articles 182, 183 et 185, le directeur assure la coordination avec les organismes pédagogiques, sociaux, médicaux ou judiciaires.
-
-<sup>3</sup> Si toutes les mesures ci-dessus ont été épuisées sans succès, le conseil de direction (directeur et doyens) peut décider, à titre exceptionnel et après avoir entendu les parents, de l'exclusion temporaire d'un élève pour une durée maximum de deux semaines.
-
-<sup>4</sup> Sur la base d'une demande motivée du directeur, les parents ayant été entendus, le département peut décider l'exclusion temporaire ou définitive d'un élève. Il s'assure préalablement qu'une prise en charge par la famille ou le service en charge de la protection de la jeunesse est formellement garantie.
-
-# Chapitre X Bâtiments, principes financiers et fournitures scolaires (ch. XII et XIII de la loi)[^1][^229]
-
-## Section I Bâtiments[^230]
-
-###### Art. 187 Consultation[^231]
-
-<sup>1</sup> Les autorités exécutives communales ou intercommunales soumettent à l'examen du directeur tout projet de construction, de transformation ou de réparation importante de locaux scolaires.
-
-<sup>2</sup> Les autorités exécutives communales ou intercommunales consultent le conseil d'établissement.
-
-<sup>3</sup> Le règlement sur les constructions scolaires primaires et secondaires s'applique pour le surplus.
-
-###### Art. 188 Réparations ou améliorations ordonnées par le Conseil d'Etat[^232]
-
-<sup>1</sup> Sur rapport du département, et après avoir avisé les autorités communales, le Conseil d'Etat peut ordonner, aux frais de la ou des communes, les réparations ou améliorations nécessaires lorsque les locaux ou le mobilier scolaires sont en mauvais état ou inadaptés.
-
-###### Art. 189 Ordre et propreté[^233]
-
-<sup>1</sup> Les membres du corps enseignant veillent à ce que le bâtiment d'école, les salles de classe, la cour, le préau, les dépendances et les abords immédiats soient constamment en bon état d'ordre et de propreté. Le directeur signale à la municipalité ou au comité de direction les dégradations et les dommages qui exigent des réparations.
-
-<sup>2</sup> …
-
-###### Art. 190 Accès dans le bâtiment d'école[^234]
-
-<sup>1</sup> Il est interdit à toute personne, y compris aux parents, de s'introduire dans les bâtiments de l'école ou dans ses dépendances pour retirer sans autorisation un enfant de la classe, pour interrompre l'enseignant dans l'exercice de ses fonctions ou pour perturber la vie scolaire.
-
-<sup>2</sup> Les contrevenants à cet article seront dénoncés au préfet et au département par le directeur.
-
-###### Art. 191 Publicité et démarchage[^235]
-
-<sup>1</sup> Toute forme de publicité et de démarchage est interdite dans les bâtiments abritant les classes officielles.
-
-<sup>2</sup> Le département peut émettre des instructions permettant au directeur de consentir des exceptions justifiées par l'intérêt général.
-
-## Section II Principes financiers[^236]
-
-###### Art. 192 Effets et équipements personnels[^237]
-
-<sup>1</sup> Sont considérés comme effets et équipements personnels tous les objets ne faisant pas partie de la liste des fournitures scolaires établie chaque année par le département conformément à l'article 112 de la loi[^1] .
-
-###### Art. 193 Participation financière des parents[^238]
-
-<sup>1</sup> Une participation aux frais de certaines activités ou manifestations scolaires ou parascolaires peut être mise à la charge des parents. Elle ne doit cependant pas excéder une limite raisonnable. Le département peut émettre des instructions en la matière.
-
-###### Art. 194 Frais de transport et de pension des élèves[^239]
-
-<sup>1</sup> Des indemnités pour frais de transport et de pension sont allouées aux parents des élèves si la distance entre le domicile et l'école le justifie.
-
-<sup>2</sup> Les normes en sont fixées par un règlement spécial[^240] .
-
-## Section III Fournitures scolaires[^241]
-
-###### Art. 195 Don ou vente d'ouvrages aux élèves[^242]
-
-<sup>1</sup> Le département fixe la liste des ouvrages qui sont donnés ou vendus à des conditions avantageuses aux élèves qui en font la demande.
-
-###### Art. 196 Fournitures scolaires égarées ou détériorées[^243]
-
-<sup>1</sup> Toute fourniture égarée ou détériorée intentionnellement ou par négligence est remplacée aux frais des parents.
-
-# Chapitre XI Dispositions finales[^244]
-
-###### Art. 197 Abrogation[^245]
-
-<sup>1</sup> Le règlement du 23 octobre 1985 d'application de la loi scolaire du 12 juin 1984 est abrogé.
-
-###### Art. 198 Entrée en vigueur[^246]
-
-<sup>1</sup> Sous réserve de l'arrêté du Conseil d'Etat du 25 juin 1997 fixant les modalités d'entrée en vigueur de la loi du 25 juin 1996, modifiant la loi scolaire du 12 juin 1984[^1] , le présent règlement entre en vigueur le 1er août 1997.
-
-###### Art. 199 Mesures transitoires[^247]
-
-<sup>1</sup> Le département est chargé de prendre toutes mesures nécessaires pour assurer la mise en place progressive de la nouvelle réglementation.
-
-[^1]: Loi scolaire du 12.06.1984 (BLV 400.01)
-[^2]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^3]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^4]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^5]: Historique: Modif. 8 du 24.01.2007 (Modification Art. 2; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^6]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 3; entrée en vigueur au 01.01.2000) / Modif. 8 du 24.01.2007 (Modification Art. 3; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^7]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000; Abrogation Al. 3; entrée en vigueur au 01.01.2000) / Modif. 8 du 24.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^8]: Historique: Modif. 1 du 22.12.1999 (Introduction Art. 4a; entrée en vigueur au 01.01.2000) / Modif. 8 du 24.01.2007 (Modification Art. 4a; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^9]: Loi du 25.05.1977 sur l'enseignement spécialisé (BLV 417.31)
-[^10]: Historique: Modif. 8 du 24.01.2007 (Modification Al. 1,2; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^11]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^12]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^13]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 8; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^14]: Historique: Modif. 8 du 24.01.2007 (Introduction Art. 8a; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^15]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^16]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^17]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 9; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Modification Art. 9; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^18]: Historique: Modif. 7 du 23.02.2005 (Introduction Art. 9a; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^19]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 10; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Modification Art. 10; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^20]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 11; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Modification Al. t,1; entrée en vigueur au 01.08.2005; Abrogation Al. 2,3; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^21]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 12; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Modification Art. 12; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^22]: Historique: Modif. 1 du 22.12.1999 (Introduction Art. 12a; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Abrogation Art. 12a; entrée en vigueur au 01.08.2005)
-[^23]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Modification Al. t,1; entrée en vigueur au 01.08.2005; Abrogation Al. 2; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^24]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^25]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 14; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^26]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^27]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 15; entrée en vigueur au 01.01.2000) / Modif. 3 du 09.07.2001 (Modification Art. 15; entrée en vigueur au 01.08.2001) / Modif. 7 du 23.02.2005 (Modification Art. 15; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^28]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 16; entrée en vigueur au 01.01.2000) / Modif. 3 du 09.07.2001 (Modification Art. 16; entrée en vigueur au 01.08.2001) / Modif. 7 du 23.02.2005 (Modification Al. t,1; entrée en vigueur au 01.08.2005; Abrogation Al. 2-4; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^29]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^30]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 3,5; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Modification Al. t,1,2; entrée en vigueur au 01.08.2005; Abrogation Al. 3-5; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^31]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 18; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^32]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 19; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^33]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 20; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^34]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 21; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^35]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^36]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^37]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^38]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^39]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^40]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Modification Al. 1; entrée en vigueur au 01.08.2005; Abrogation Al. 4; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^41]: Historique: Modif. 7 du 23.02.2005 (Modification Al. t,2; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^42]: Historique: Modif. 7 du 23.02.2005 (Abrogation Al. 2; entrée en vigueur au 01.08.2005; Modification Al. 3; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1,3; entrée en vigueur au 01.08.2013)
-[^43]: Historique: Modif. 8 du 24.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^44]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 2; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Abrogation Art. 27; entrée en vigueur au 01.08.2005)
-[^45]: Historique: Modif. 7 du 23.02.2005 (Modification Al. t,1; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^46]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 29; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^47]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 30; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^48]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^49]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^50]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^51]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^52]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^53]: Historique: Modif. 7 du 23.02.2005 (Modification Al. t,2; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^54]: Historique: Modif. 7 du 23.02.2005 (Modification Al. 2; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^55]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^56]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^57]: Historique: Modif. 3 du 09.07.2001 (Modification Al. 1; entrée en vigueur au 01.08.2001; Abrogation Al. 2; entrée en vigueur au 01.08.2001) / Modif. 7 du 23.02.2005 (Modification Al. 1; entrée en vigueur au 01.08.2005; Abrogation Al. 2; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1,3; entrée en vigueur au 01.08.2013)
-[^58]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^59]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^60]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^61]: Règlement des gymnases du 07.05.1997 (BLV 412.11.1)
-[^62]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^63]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^64]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^65]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 45; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^66]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^67]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^68]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^69]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^70]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^71]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 51; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^72]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^73]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^74]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^75]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^76]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^77]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^78]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 4 du 02.12.2002 (Modification Art. 57; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^79]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 58; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^80]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^81]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^82]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 61; entrée en vigueur au 01.01.2007)
-[^83]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^84]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^85]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2019)
-[^86]: Historique: Modif. 4 du 02.12.2002 (Modification Art. 64; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-3; entrée en vigueur au 01.08.2019)
-[^87]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 64a; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-3; entrée en vigueur au 01.08.2019)
-[^88]: Historique: Modif. 4 du 02.12.2002 (Modification Art. 65; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-2; entrée en vigueur au 01.08.2019)
-[^89]: Historique: Modif. 4 du 02.12.2002 (Modification Art. 66; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-2; entrée en vigueur au 01.08.2019)
-[^90]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 66a; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-2; entrée en vigueur au 01.08.2019)
-[^91]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 66b; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1; entrée en vigueur au 01.08.2019)
-[^92]: Historique: Modif. 4 du 02.12.2002 (Modification Art. 67; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-4; entrée en vigueur au 01.08.2019)
-[^93]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 67a; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-2; entrée en vigueur au 01.08.2019)
-[^94]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 67b; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-4; entrée en vigueur au 01.08.2019)
-[^95]: Historique: Modif. 4 du 02.12.2002 (Modification Art. 68; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-3; entrée en vigueur au 01.08.2019)
-[^96]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 68a; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-2; entrée en vigueur au 01.08.2019)
-[^97]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 68b; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1-2; entrée en vigueur au 01.08.2019)
-[^98]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 68c; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1; entrée en vigueur au 01.08.2019)
-[^99]: Historique: Modif. 4 du 02.12.2002 (Introduction Art. 68d; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1; entrée en vigueur au 01.08.2019)
-[^100]: Historique: Modif. 4 du 02.12.2002 (Modification Art. 69; entrée en vigueur au 02.12.2002) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2019; Abrogation Al. 1; entrée en vigueur au 01.08.2019)
-[^101]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^102]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 2; entrée en vigueur au 01.01.2000) / Modif. 7 du 23.02.2005 (Abrogation Art. 70; entrée en vigueur au 01.08.2005)
-[^103]: Historique: Modif. 8 du 24.01.2007 (Abrogation Al. 1; entrée en vigueur au 01.01.2007; Modification Al. 2; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 2; entrée en vigueur au 01.08.2013)
-[^104]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 72; entrée en vigueur au 01.01.2007)
-[^105]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^106]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 74; entrée en vigueur au 01.01.2007)
-[^107]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 75; entrée en vigueur au 01.01.2007)
-[^108]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^109]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^110]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^111]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^112]: Historique: Modif. 8 du 24.01.2007 (Modification Art. 78; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^113]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 79; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^114]: Historique: Modif. 6 du 17.11.2004 (Abrogation Art. 80; entrée en vigueur au 01.08.2004)
-[^115]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 81; entrée en vigueur au 01.01.2000) / Modif. 8 du 24.01.2007 (Abrogation Art. 81; entrée en vigueur au 01.01.2007)
-[^116]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 82; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^117]: Historique: Modif. 8 du 24.01.2007 (Modification ; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^118]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 83; entrée en vigueur au 01.01.2007)
-[^119]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 84; entrée en vigueur au 01.01.2007)
-[^120]: Historique: Modif. 1 du 22.12.1999 (Introduction Art. 84a; entrée en vigueur au 01.01.2000) / Modif. 8 du 24.01.2007 (Abrogation Art. 84a; entrée en vigueur au 01.01.2007)
-[^121]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 85; entrée en vigueur au 01.01.2007)
-[^122]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 86; entrée en vigueur au 01.01.2007)
-[^123]: Historique: Modif. 8 du 24.01.2007 (Modification Art. 87; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^124]: Historique: Modif. 8 du 24.01.2007 (Modification Art. 88; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^125]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 89; entrée en vigueur au 01.01.2000) / Modif. 8 du 24.01.2007 (Abrogation Art. 89; entrée en vigueur au 01.01.2007)
-[^126]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 90; entrée en vigueur au 01.01.2007)
-[^127]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 91; entrée en vigueur au 01.01.2007)
-[^128]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 92; entrée en vigueur au 01.01.2007)
-[^129]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 6 du 17.11.2004 (Modification Art. 100; entrée en vigueur au 01.08.2004) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^130]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^131]: Historique: Modif. 6 du 17.11.2004 (Modification Art. 102; entrée en vigueur au 01.08.2004) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^132]: Historique: Modif. 6 du 17.11.2004 (Modification Art. 103; entrée en vigueur au 01.08.2004) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^133]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 103a; entrée en vigueur au 01.08.2004) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-9; entrée en vigueur au 01.08.2013)
-[^134]: Historique: Modif. 6 du 17.11.2004 (Modification Art. 104; entrée en vigueur au 01.08.2004)
-[^135]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 2; entrée en vigueur au 01.01.2000) / Modif. 2 du 04.09.2000 (Modification Al. 2; entrée en vigueur au 04.09.2000) / Modif. 6 du 17.11.2004 (Modification Art. 105; entrée en vigueur au 01.08.2004)
-[^136]: Historique: Modif. 6 du 17.11.2004 (Abrogation Art. 106; entrée en vigueur au 01.08.2004)
-[^137]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 6 du 17.11.2004 (Abrogation Art. 107; entrée en vigueur au 01.08.2004)
-[^138]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 6 du 17.11.2004 (Modification Art. 108; entrée en vigueur au 01.08.2004)
-[^139]: Règlement du 09.12.2002 d'application de la loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31.1)
-[^140]: Historique: Modif. 6 du 17.11.2004 (Modification Art. 109; entrée en vigueur au 01.08.2004)
-[^141]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 109a; entrée en vigueur au 01.08.2004)
-[^142]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 6 du 17.11.2004 (Abrogation Art. 111; entrée en vigueur au 01.08.2004)
-[^143]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 111a; entrée en vigueur au 01.08.2004)
-[^144]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 111b; entrée en vigueur au 01.08.2004)
-[^145]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 112; entrée en vigueur au 01.01.2007)
-[^146]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 113; entrée en vigueur au 01.01.2007)
-[^147]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 114; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^148]: Historique: Modif. 6 du 17.11.2004 (Modification Art. 115; entrée en vigueur au 01.08.2004) / Modif. 10 du 01.07.2026 (Modification Al. 1-2; entrée en vigueur au 01.08.2026; Introduction Al. 3; entrée en vigueur au 01.08.2026; Introduction Art. 115a; entrée en vigueur au 01.08.2026; Introduction Annexes, Ann. 1; entrée en vigueur au 01.08.2026)
-[^149]: Historique: Modif. 6 du 17.11.2004 (Abrogation Art. 116; entrée en vigueur au 01.08.2004)
-[^150]: Historique: Modif. 6 du 17.11.2004 (Abrogation Art. 117; entrée en vigueur au 01.08.2004)
-[^151]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013)
-[^152]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 117b; entrée en vigueur au 01.08.2004)
-[^153]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 117c; entrée en vigueur au 01.08.2004)
-[^154]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 121; entrée en vigueur au 01.01.2000)
-[^155]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 121a; entrée en vigueur au 01.08.2004)
-[^156]: Règlement du 03.06.2009 d'application de la loi du 12.12.2007 sur la Haute école pédagogique ( BLV 419.11.1)
-[^157]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 121b; entrée en vigueur au 01.08.2004) / Modif. 8 du 24.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^158]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 121c; entrée en vigueur au 01.08.2004)
-[^159]: Historique: Modif. 6 du 17.11.2004 (Introduction Art. 121d; entrée en vigueur au 01.08.2004)
-[^160]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^161]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 2; entrée en vigueur au 01.01.2000) / Modif. 8 du 24.01.2007 (Modification Al. 2; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^162]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 2; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^163]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^164]: Historique: Modif. 6 du 17.11.2004 (Abrogation Art. 135; entrée en vigueur au 01.08.2004)
-[^165]: Historique: Modif. 6 du 17.11.2004 (Modification Art. 137; entrée en vigueur au 01.08.2004) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^166]: Historique: Modif. 5 du 19.02.2003 (Introduction Art. 137a; entrée en vigueur au 01.03.2003)
-[^167]: Historique: Modif. 5 du 19.02.2003 (Introduction Art. 137b; entrée en vigueur au 01.03.2003)
-[^168]: Historique: Modif. 5 du 19.02.2003 (Introduction Art. 137c; entrée en vigueur au 01.03.2003)
-[^169]: Historique: Modif. 5 du 19.02.2003 (Introduction Art. 137d; entrée en vigueur au 01.03.2003)
-[^170]: Historique: Modif. 5 du 19.02.2003 (Introduction Art. 137e; entrée en vigueur au 01.03.2003)
-[^171]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^172]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^173]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^174]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 2; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^175]: Historique: Modif. 6 du 17.11.2004 (Modification Art. 141; entrée en vigueur au 01.08.2004) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^176]: Historique: Modif. 6 du 17.11.2004 (Modification Art. 142; entrée en vigueur au 01.08.2004) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^177]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^178]: Historique: Modif. 7 du 23.02.2005 (Modification Art. 144; entrée en vigueur au 01.08.2005) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^179]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^180]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^181]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^182]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^183]: Historique: Modif. 8 du 24.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^184]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^185]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^186]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^187]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^188]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^189]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 153; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^190]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^191]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1,3; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^192]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^193]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^194]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^195]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^196]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^197]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^198]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^199]: Historique: Modif. 5 du 19.02.2003 (Abrogation Al. 2; entrée en vigueur au 01.03.2003) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1,3; entrée en vigueur au 01.08.2013)
-[^200]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^201]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^202]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^203]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^204]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^205]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^206]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^207]: Historique: Modif. 8 du 24.01.2007 (Modification Al. 1 a,1 c; entrée en vigueur au 01.01.2007; Abrogation Al. 1 b; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^208]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^209]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^210]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^211]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^212]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^213]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^214]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^215]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^216]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^217]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^218]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^219]: Historique: Modif. 8 du 24.01.2007 (Abrogation Art. 178; entrée en vigueur au 01.01.2007)
-[^220]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^221]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^222]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^223]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^224]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^225]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^226]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^227]: Historique: Modif. 8 du 24.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^228]: Historique: Modif. 1 du 22.12.1999 (Introduction Al. 4; entrée en vigueur au 01.01.2000) / Modif. 2 du 04.09.2000 (Modification Al. 4; entrée en vigueur au 04.09.2000) / Modif. 8 du 24.01.2007 (Modification Art. 186; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-4; entrée en vigueur au 01.08.2013)
-[^229]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^230]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^231]: Historique: Modif. 8 du 24.01.2007 (Modification Al. 1,2; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-3; entrée en vigueur au 01.08.2013)
-[^232]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^233]: Historique: Modif. 8 du 24.01.2007 (Modification Al. 1; entrée en vigueur au 01.01.2007; Abrogation Al. 2; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^234]: Historique: Modif. 1 du 22.12.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^235]: Historique: Modif. 8 du 24.01.2007 (Modification Al. 2; entrée en vigueur au 01.01.2007) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^236]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^237]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^238]: Historique: Modif. 1 du 22.12.1999 (Modification Art. 193; entrée en vigueur au 01.01.2000) / Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^239]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1-2; entrée en vigueur au 01.08.2013)
-[^240]: Règlement du 16.07.1986 concernant les indemnités pour frais de transport et de pension des élèves de la scolarité obligatoire (BLV 400.01.1.3)
-[^241]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^242]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^243]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^244]: Historique: Modif. 9 du 02.07.2012 (Abrogation ; entrée en vigueur au 01.08.2013)
-[^245]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^246]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^247]: Historique: Modif. 9 du 02.07.2012 (Abrogation tArt; entrée en vigueur au 01.08.2013; Abrogation Al. 1; entrée en vigueur au 01.08.2013)
-[^248]: Voir l'organigramme de l'Etat de Vaud
+13
