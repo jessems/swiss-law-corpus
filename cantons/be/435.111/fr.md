@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111"
 title: "Verordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/114700/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/114715/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21072"
 format: "pdf"
 ---
@@ -236,13 +236,13 @@ personnes en formation un droit de participation.
 Art. 13 [Teneur du 8. 4. 2009]
 Dispositions générales
 1. Organisation
-1 La Direction de l’instruction publique fixe le nombre de classes et de prestataires de formations
+1 La Direction de l'instruction publique fixe le nombre de classes et de prestataires de formations
 
 transitoires dans la limite des moyens disponibles. Ce faisant, elle tient compte en particulier du nombre
 
-d’élèves ayant terminé l’école obligatoire, du nombre de jeunes de langue étrangère, du contexte
-économique et de l’offre globale de places de formation au cycle secondaire II.
-2. La Section des écoles professionnelles de l’Office de l’enseignement secondaire du 2e degré et de la
+d'élèves ayant terminé l'école obligatoire, du nombre de jeunes de langue étrangère, du contexte
+économique et de l'offre globale de places de formation au degré secondaire II [Teneur du 10. 1. 2013] .
+2. La Section des écoles professionnelles de l'Office de l'enseignement secondaire du 2e degré et de la
 
 formation professionnelle fixe les zones de recrutement des formations transitoires.
 Art. 14 [Teneur du 8. 4. 2009]
@@ -1705,15 +1705,16 @@ accord, certaines informations peuvent être communiquées à des tiers.
 
 Art. 107
 Collaboration
-1 L’orientation professionnelle et personnelle [Teneur du 8. 4. 2009] soutient le corps enseignant des
+1 L'orientation professionnelle et personnelle [Teneur du 8. 4. 2009] soutient le corps enseignant des
 
-cycles secondaires I et II dans la préparation des élèves au choix de leurs études et de leur profession.
+degrés secondaires I et II [Teneur du 10. 1. 2013] dans la préparation des élèves au choix de leurs études
+et de leur profession.
 2 Elle collabore avec les entreprises formatrices, les organisations du monde du travail et les institutions
 
-des cycles secondaires I et II, du degré tertiaire et de la formation continue.
-3 Elle coordonne l’offre de prestations avec les mesures prises par les autorités du marché du travail et
+des degrés secondaires I et II [Teneur du 10. 1. 2013] , du degré tertiaire et de la formation continue.
+3 Elle coordonne l'offre de prestations avec les mesures prises par les autorités du marché du travail et
 
-avec celles qui sont financées par d’autres autorités et institutions dans le domaine de l’intégration
+avec celles qui sont financées par d'autres autorités et institutions dans le domaine de l'intégration
 professionnelle.
 Art. 108 [Teneur du 8. 4. 2009]
 Organisation
@@ -1766,7 +1767,6 @@ Offre élargie
 1 L’offre élargie comprend en particulier des prestations dans le domaine du choix professionnel, de la
 
 gestion de carrière, de la validation des acquis et de la reconversion professionnelle, qui dépassent le
-
 cadre de l’offre de base.
 2 Elle peut comprendre des prestations fournies dans l’intérêt public et encouragées par le canton ainsi
 
@@ -2160,12 +2160,12 @@ remboursés.
 personnel ainsi que ceux occasionnés par des manifestations particulières.
 Art. 135
 Gratuité
-1 Pour les personnes qui répètent leur formation et qui ne sont pas détentrices d’un contrat
+1 Pour les personnes qui répètent leur formation et qui ne sont pas détentrices d'un contrat
 
-d’apprentissage ainsi que les personnes visées à l’article 32 OFPr qui ne sont pas titulaires d’un diplôme
-du cycle secondaire II ou qui désirent obtenir un certificat fédéral de capacité après avoir obtenu
-l’attestation fédérale de formation professionnelle, la fréquentation des cours des écoles professionnelles
-est gratuite.
+d'apprentissage ainsi que les personnes visées à l'article 32 OFPr qui ne sont pas titulaires d'un diplôme
+du degré secondaire II [Teneur du 10. 1. 2013] ou qui désirent obtenir un certificat fédéral de capacité après
+avoir obtenu l'attestation fédérale de formation professionnelle, la fréquentation des cours des écoles
+professionnelles est gratuite.
 2 La fréquentation des préapprentissages est gratuite.
 
 Art. 136
@@ -2483,3 +2483,5 @@ Disposition transitoire
 Les contrats de délégation en cours demeurent en vigueur jusqu'à leur échéance.
 20.6.2012 O
 ROB 12–56; en vigueur dès le 1. 1. 2011 (art. 144) et le 1. 9. 2012
+10.1.2013 O
+ROB 13–9 (art. 38); O sur l'école obligatoire (OEO); en vigueur dès le 1. 8. 2013
