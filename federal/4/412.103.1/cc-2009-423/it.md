@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/423"
 title: "Ordinanza del 24 giugno 2009 sulla maturità professionale federale (Ordinanza sulla maturità professionale, OMPr)"
 short: "OMPr"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20130101-it-pdf-a.pdf"
+version: "2013-08-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20130801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20130801-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla maturità professionale federale
 412.103.1
 
 (Ordinanza sulla maturità professionale, OMPr)
-del 24 giugno 2009 (Stato 1° gennaio 2013)
+del 24 giugno 2009 (Stato 1° agosto 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 25 capoverso 5 della legge del 13 dicembre 20021 sulla formazione
@@ -879,7 +879,7 @@ La mod. può essere consultata alla RU 2009 3447.
 11
 
 412.103.1
-Art. 36
+Art. 367
 
 Istruzione professionale
 
@@ -887,21 +887,26 @@ Disposizioni transitorie
 
 1 Ai maturandi che hanno iniziato la formazione di maturità professionale prima del
 
-1° gennaio 2014 si applica il diritto anteriore.
+1° gennaio 2015 si applica il diritto anteriore.
 2 La ripetizione dell’esame di maturità professionale secondo il diritto anteriore si
 
-svolge per l’ultima volta nel 2018.
+svolge per l’ultima volta nel 2019.
 3 Il programma quadro è emanato entro il 31 dicembre 2012.
 4 Le prescrizioni cantonali sono adeguate alla presente ordinanza entro il 31 dicem-
 
-bre 2012.
+bre 2014.
 5 I programmi d’insegnamento per cicli di formazione riconosciuti sono adeguati
 
-entro il 31 dicembre 2013.
+entro il 31 dicembre 2014.
 Art. 37
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2009.
 
+7
+
 12
+
+Nuovo testo giusta il n. I dell’O del 3 lug. 2013, in vigore dal 1° ago. 2013
+(RU 2013 2315).
