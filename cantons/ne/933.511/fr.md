@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "933.511"
 title: "Règlement concernant les loteries et le commerce professionnel des valeurs à lots"
 lang: "fr"
-version: "2013-05-28"
-source: "https://www.lexfind.ch/tolv/61447/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/61448/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11612"
 format: "pdf"
 ---
@@ -15,14 +15,15 @@ août
 2002
 
 Règlement
-concernant les loteries
-et le commerce professionnel des valeurs à lots
+concernant les loteries et le commerce professionnel des
+valeurs à lots
 
 Etat au
-28 mai 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur les loteries et les paris professionnels, du 8 juin 1923 1);
+vu la loi fédérale sur les loteries et les paris professionnels, du 8 juin 19231);
 vu l'ordonnance relative à la loi fédérale sur les loteries et les paris
 professionnels (OLLP), du 27 mai 19242);
 vu la loi cantonale concernant l'exécution de la loi fédérale du 8 juin 1923 sur
@@ -61,7 +62,9 @@ dépendre l'acquisition ou le montant des prix principalement du hasard ou
 de circonstances inconnues au participant;
 3. l'installation et l'exploitation d'appareils de vente ou de jeu qui ne distribuent
 ni argent ni objet en tenant lieu, si l'acquisition, la nature ou la valeur du prix
-FO 2002 No 61
+o
+
+FO 2002 N 61
 1)
 RS 935.51
 2)
@@ -93,11 +96,12 @@ autres jeux semblables;
 b) les loteries visant un but d'utilité publique ou de bienfaisance.
 2
 
-A titre exceptionnel, le Département de la gestion du territoire (ci-après: le
-département) peut autoriser les organisateurs des loteries mentionnées sous
-lettre b ci-devant à délivrer des lots en espèces, pour autant que le produit de
-la loterie soit affecté à des buts d'intérêt général. Les loteries dont il s'agit
-seront alors placées sous la surveillance et le contrôle du département.
+A titre exceptionnel, le Département du développement territorial et de
+l'environnement (ci-après: le département) peut autoriser les organisateurs des
+loteries mentionnées sous lettre b ci-devant à délivrer des lots en espèces,
+pour autant que le produit de la loterie soit affecté à des buts d'intérêt général.
+Les loteries dont il s'agit seront alors placées sous la surveillance et le contrôle
+du département.
 Opérations
 interdites
 
@@ -132,20 +136,22 @@ Art. 7 L'autorisation n'est accordée que si l'entreprise offre aux acquéreurs 
 billets des garanties suffisantes au point de vue de la sécurité et de la
 protection de leurs droits.
 
+4)
+
+2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
+
+933.511
 II. Jeux de hasard et autres jeux semblables
 Autorisation et
 conditions
 
 Art. 8 1L'autorité compétente pour accorder les autorisations de loteries
 qualifiées "jeux de lotos et autres jeux semblables" est le Conseil communal.
-4)
-
-2
-
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A provisoire du 28 mai 2013 (FO 2013
-N° 22) avec effet immédiat
-
-933.511
 2
 
 Les conditions d'octroi de ces autorisations sont déterminées par un
@@ -181,7 +187,7 @@ Tombolas sans
 autorisation
 
 Art. 10 1Sont autorisées de plein droit et sans aucune formalité les tombolas
-dont le montant ne dépasse pas 1000 francs.
+dont le montant ne dépasse pas 1.000 francs.
 2
 
 Les organisateurs de ces tombolas sont cependant tenus d'observer les
@@ -201,15 +207,16 @@ d'exploiter des loteries d'utilité publique ou de bienfaisance.
 Dans la règle, et pour autant que la loterie n'intéresse que la localité où elle
 est organisée, la demande d'autorisation est soumise, pour observations, au
 Conseil communal.
+
+3
+
+933.511
 3
 
 Les demandes d'autorisation de loteries doivent comporter le plan de la loterie
 et fournir à l'autorité tous les renseignements qui lui sont nécessaires pour se
 prononcer en connaissance de cause (cf. art. 14 du présent règlement).
 
-3
-
-933.511
 Limitation
 
 Art. 13 Toute personne qui a été autorisée à organiser une loterie d'utilité
@@ -255,11 +262,14 @@ d'autorisation.
 Publication du
 résultat
 
+4
+
 Art. 15 La publication du résultat du tirage doit indiquer que les lots
 deviendront caducs et seront utilisés au profit de l'œuvre à laquelle est
 destinée la loterie, s'ils ne sont pas réclamés dans un délai de six mois dès la
 publication du résultat du tirage.
 
+933.511
 Résumé des
 opérations
 
@@ -268,16 +278,13 @@ en tout cas dans les quinze jours qui suivent le délai fixé à l'article préc
 l'organisateur de la loterie adresse au SCP un résumé des opérations de la
 loterie, faisant ressortir:
 1. le nombre total des billets vendus et le produit brut de la vente de ceux-ci;
-
-4
-
-933.511
 2. le nombre et le montant total des lots;
 3. le montant du lot le plus élevé;
 4. cas échéant, la somme dépensée pour l'achat de lots;
 5. les frais d'exploitation de la loterie;
 6. le produit net de celle-ci;
 7. l'emploi de ce produit.
+
 Surveillance
 
 Art. 17 Le SCP est chargé de veiller à ce que les conditions fixées par les lois
@@ -330,14 +337,14 @@ Conditions
 Art. 22 L'autorisation de pratiquer le commerce professionnel de valeurs à
 lots est subordonnée aux conditions fixées par la loi et l'ordonnance fédérale et
 aux conditions suivantes:
+5
+
+933.511
 1. le requérant, ainsi que ses aides et agents, doivent avoir l'exercice des
 droits civils, jouir de leurs droits civiques et satisfaire régulièrement aux
 charges publiques;
 2. le requérant, ainsi que ses aides et agents, doivent présenter des garanties
 au point de vue de leurs capacités commerciales;
-5
-
-933.511
 3. le requérant doit fournir un dépôt de sûreté en titres ou en espèces, pour un
 montant déterminé dans chaque cas par le département;
 4. il doit verser à l'Etat un émolument personnel annuel de 500 à 2.000 francs
@@ -385,6 +392,17 @@ Art. 27 Les autorités judiciaires sont tenues d'adresser au département, à
 l'intention du Département fédéral de justice et police, les communications
 prévues à l'article 52 de la loi fédérale.
 
+5)
+6)
+
+6
+
+er
+
+Teneur selon A du 22 décembre 2010 (FO 2010 N°51) avec effet au 1 janvier 2011
+RSN 152.130
+
+933.511
 CHAPITRE V
 Dispositions finales
 Exécution
@@ -396,19 +414,6 @@ Abrogation
 Art. 29 Le règlement concernant les loteries et le commerce professionnel
 des valeurs à lots, du 17 décembre 19547), est abrogé.
 
-5)
-6)
-7)
-
-6
-
-er
-
-Teneur selon A du 22 décembre 2010 (FO 2010 N°51) avec effet au 1 janvier 2011
-RSN 152.130
-RLN II 552
-
-933.511
 Entrée en vigueur
 et publication
 
@@ -422,5 +427,9 @@ Le présent règlement entrera en vigueur le 14 août 2002.
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
+
+7)
+
+RLN II 552
 
 7
