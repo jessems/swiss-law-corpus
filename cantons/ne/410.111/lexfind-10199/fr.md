@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "410.111"
 title: "Arrêté fixant la participation de l'Etat à diverses dépenses scolaires communales"
 lang: "fr"
-version: "2006-05-24"
-source: "https://www.lexfind.ch/tolv/54263/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54264/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10199"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ fixant la participation de l'Etat
 à diverses dépenses scolaires communales
 
 Etat au
-24 mai 2006
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation scolaire, du 28 mars 19841);
@@ -30,8 +31,8 @@ arrête:
 
 Article premier3) 1L'Etat prend totalement en charge la fourniture du matériel
 scolaire et d'enseignement destiné aux élèves des écoles enfantines, primaires
-et secondaires 1 reconnues par le Département de l'éducation, de la culture et
-des sports (ci-après: le département).
+et secondaires 1 reconnues par le Département de l'éducation et de la famille
+(ci-après: le département).
 2
 
 Le département établit la liste officielle du matériel qu'il reconnaît.
@@ -56,13 +57,18 @@ dépenses scolaires communales, du 20 décembre 20004).
 Le présent arrêté sera publié dans la Feuille officielle et inséré au Recueil de
 la législation neuchâteloise.
 
-FO 2005 No 33
+o
+
+FO 2005 N 33
 1)
 RSN 410.10
 2)
 RSN 601
 3)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 4)
 FO 2000 N° 99
 
