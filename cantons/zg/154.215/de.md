@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "154.215"
 title: "Reglement über die Weiter- oder Zusatzbildung sowie den Studienurlaub des Staatspersonals"
 lang: "de"
-version: "2011-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/154.215/versions/855/show_as_json"
+version: "2013-08-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/154.215/versions/1172/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20675"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Weiter- oder Zusatzbildung sowie den Studienurlaub des Staatspersonals
 
-Vom 17. Mai 2005 (Stand 1. August 2011)
+Vom 17. Mai 2005 (Stand 1. August 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -77,7 +77,7 @@ Bei unverschuldeter Beendigung des Dienstverhältnisses vor Ablauf der Verpflich
 
 <sup>1</sup> Ein ganz oder teilweise bezahlter Studienurlaub kann frühestens nach Erfüllung von zehn Dienstjahren in der kantonalen Verwaltung bzw. an kantonalen Schulen unter der Voraussetzung bewilligt werden, dass die oder der Gesuchstellende durchschnittlich zu mindestens 50 % angestellt war und in dieser Zeit stets eine gute Qualifikation erhalten hat. An kantonalen Schulen werden auch frühere Dienstjahre an den Zuger Lehrerinnen- und Lehrerseminaren sowie an der Teilschule Zug der Pädagogischen Hochschule Zentralschweiz angerechnet.
 
-<sup>2</sup> An den kantonalen Schulen kann pro Schuljahr Studienurlaub im Umfang einer Personaleinheit gewährt werden (Ausnahmen: Kantonsschule 3, Gewerblich-industrielle Berufsschule 2 Personaleinheiten). Der Regierungsrat kann aus wichtigen Gründen davon abweichen. \*
+<sup>2</sup> An den kantonalen Schulen kann pro Schuljahr Studienurlaub im Umfang einer Personaleinheit gewährt werden (Ausnahmen: Kantonsschule, Gewerblich-industrielles Bildungszentrum und Kaufmännisches Bildungszentrum je 3 Personaleinheiten, Amt für Brückenangebote 2 Personaleinheiten). Der Regierungsrat kann aus wichtigen Gründen davon abweichen. \*
 
 <sup>3</sup> Die zuständigen Direktionen können nicht beanspruchte Studienurlaube einer Schule einer anderen Schule zuteilen. \*
 
@@ -140,6 +140,7 @@ GS 28, 351
 | 22.01.2008 | 01.08.2008 | § 2 Abs. 4 | geändert | GS 29, 641 |
 | 01.07.2008 | 01.08.2008 | § 6 Abs. 3 | geändert | GS 29, 819 |
 | 10.08.2010 | 01.08.2011 | § 2 Abs. 1 | geändert | GS 30, 561 |
+| 02.07.2013 | 01.08.2013 | § 6 Abs. 2 | geändert | GS 2013/030 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -149,6 +150,7 @@ GS 28, 351
 | § 2 Abs. 1 | 10.08.2010 | 01.08.2011 | geändert | GS 30, 561 |
 | § 2 Abs. 4 | 22.01.2008 | 01.08.2008 | geändert | GS 29, 641 |
 | § 6 Abs. 2 | 06.12.2005 | 17.12.2005 | geändert | GS 28, 569 |
+| § 6 Abs. 2 | 02.07.2013 | 01.08.2013 | geändert | GS 2013/030 |
 | § 6 Abs. 3 | 01.07.2008 | 01.08.2008 | geändert | GS 29, 819 |
 
 [^1]: BGS 154.21
