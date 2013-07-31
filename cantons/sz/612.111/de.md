@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "612.111"
 title: "Vollzugsverordnung zur Personal- und Besoldungsverordnung für die Lehrpersonen an der Volksschule"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/82767/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/82769/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16772"
 format: "pdf-layout"
 ---
@@ -27,7 +27,19 @@ beschliesst:
 
 <sup>2</sup> Wird die vorgegebene Unterrichtszeit auf Grund der Schülerunterrichtszeiten nicht erreicht, können die Lehrpersonen Aufgaben aus dem Schulbetriebs- oder Schulentwicklungspool erfüllen. Für die Zuteilung der Aufgaben ist der Schulrat oder die Schulleitung verantwortlich.
 
-###### § 2 b) Spezialfälle
+###### § 1a[^3] b) Klassenlehrpersonen
+
+<sup>1</sup> Die wöchentliche Unterrichtszeit der Klassenlehrpersonen auf der Primar- und Sekundarstufe I umfasst im Vollpensum 28 Lektionen zu 45 Minuten.
+
+<sup>2</sup> Bei einer Pensenteilung oder im Fachlehrersystem ist eine Lehrperson als Klassenlehrperson zu bezeichnen, für sie gilt das Pensum nach Abs. 1.
+
+###### § 1b[^4] c) Integrative Förderung, Therapie
+
+<sup>1</sup> Die wöchentliche Unterrichtszeit der Fachpersonen für integrative Förderung und für Therapie (Psychomotorik) umfasst im Vollpensum 29 Lektionen zu 45 Minuten.
+
+<sup>2</sup> Bei einem Vollpensum sind eine, in besonderen Fällen zwei Lektionen für Besprechungsaufwand anzurechnen.
+
+###### § 2[^5] d) Spezialfälle
 
 In den Unterrichtszeiten gemäss § 1 sind:
 
@@ -90,7 +102,7 @@ benötigten Zeiten eingeschlossen.
 
 <sup>2</sup> Der Bezirks- oder Gemeinderat legt fest, aus welchen Gründen und wie lange einer Lehrperson besoldeter Kurzurlaub gewährt werden kann.
 
-###### § 8a[^3] Weiterbildung
+###### § 8a[^6] Weiterbildung
 
 <sup>1</sup> Eine Lehrperson hat bei einem Vollpensum durchschnittlich fünf Kurstage Weiterbildung pro Jahr zu besuchen.
 
@@ -100,7 +112,7 @@ benötigten Zeiten eingeschlossen.
 
 <sup>4</sup> Die Kursspesen tragen die teilnehmenden Lehrpersonen.
 
-###### § 8b[^4] Zusatzausbildung
+###### § 8b[^7] Zusatzausbildung
 
 <sup>1</sup> Der Kanton übernimmt bei Zusatzausbildungen von Lehrkräften das Schulgeld gemäss den geltenden Bestimmungen des entsprechenden Schulgeldabkommens oder Konkordates, dem er beigetreten ist.
 
@@ -132,7 +144,7 @@ Wird die Nebenbeschäftigung in einem öffentlichen Amt bewilligt, kann der Lehr
 
 # III. Besoldung
 
-###### § 13[^5] Berechnung der Dienstjahre
+###### § 13[^8] Berechnung der Dienstjahre
 
 <sup>1</sup> Für die Einreihung der Lehrpersonen in die Lohnstufen werden Dienstjahre wie folgt angerechnet:
 
@@ -172,7 +184,7 @@ Wird die Nebenbeschäftigung in einem öffentlichen Amt bewilligt, kann der Lehr
 
 <sup>4</sup> Langzeitstellvertretungen von über sechs Monaten können im Monatslohn gemäss Jahresbesoldung der jeweiligen Schulart nach § 35 Abs. 1 der Verordnung entschädigt werden. Der Monatslohn beträgt in diesem Falle 1/12 des Jahreslohns zuzüglich Sozialzulagen. Alle finanziellen Ansprüche - insbesondere der Anspruch auf Ferienvergütung sowie die Feiertagsentschädigungen - sind damit abgegolten.
 
-###### § 17[^6] c) Vertrag
+###### § 17[^9] c) Vertrag
 
 <sup>1</sup> Die Schulträger haben mit den Stellvertretern einen öffentlich-rechtlichen Vertrag abzuschliessen. Bei Langzeitstellvertretungen muss sich der Arbeitsvertrag darüber aussprechen, ob die Lehrperson im Monatslohn oder nach Lektionenansatz entschädigt wird. Fehlt hierzu eine Vereinbarung, so erfolgt die Entschädigung nach dem Lektionenansatz.
 
@@ -182,9 +194,11 @@ Wird die Nebenbeschäftigung in einem öffentlichen Amt bewilligt, kann der Lehr
 
 Lehrpersonen, die in einer Schulart unterrichten, für die sie den erforderlichen Ausbildungsabschluss nicht besitzen, erhalten eine Besoldungszulage, die 50 % der Differenz zwischen den Besoldungen der beiden Schularten entspricht.
 
-###### § 19 Besoldung der Lehrpersonen mit Lehrbewilligung
+###### § 19[^10] Besoldung der Lehrpersonen mit Lehrbewilligung
 
-Lehrpersonen mit einer befristeten Lehrbewilligung werden nach § 15 besoldet, sofern sie nicht ein gleichwertiges ausländisches Diplom vorweisen oder unter § 18 fallen. Nach Erteilung einer definitiven Lehrbewilligung erfolgt die Besoldung gemäss der jeweiligen Schulart nach § 35 Abs. 1 der Verordnung.
+<sup>1</sup> Lehrpersonen mit einer befristeten Lehrbewilligung werden nach § 15 besoldet, sofern sie nicht ein gleichwertiges ausländisches Diplom vorweisen oder unter § 18 fallen. Nach Erteilung einer definitiven Lehrbewilligung erfolgt die Besoldung gemäss der jeweiligen Schulart nach § 35 Abs. 1 der Verordnung.
+
+<sup>2</sup> Die Besoldung von Lehrpersonen mit einer definitiven Lehrbewilligung aufgrund der Nachqualifikation im Bereich integrative Förderung und Kleinklasse entspricht dem Mittel zwischen Primarstufenbesoldung und Besoldung Sonderpädagogik gemäss § 35 Abs. 1 der Verordnung.
 
 ###### § 20 Unterricht an mehrklassigen Abteilungen
 
@@ -194,11 +208,11 @@ Lehrpersonen mit einer befristeten Lehrbewilligung werden nach § 15 besoldet, s
 
 <sup>3</sup> Der Ansatz der Zulage entspricht dem Landesindex der Konsumentenpreise von 148.9 Punkten (Basisindex Dezember 1982 = 100).
 
-###### § 21 Schulleitung
+###### § 21[^11] Schulleitung
 
 <sup>1</sup> Der Bezirks- oder Gemeinderat kann nach Anhören des Schulrates eine Schulleitung einsetzen.
 
-<sup>2</sup> Lehrpersonen, die Schulleitungsaufgaben übernehmen, erhalten für diese Funktion eine Entlastung von der Unterrichtsverpflichtung sowie auf ihrer Grundbesoldung eine Zulage von 3 bis 15 %, die sich auf dem Lohnmaximum der Sekundarstufe I berechnet.
+<sup>2</sup> Lehrpersonen, die Schulleitungsaufgaben übernehmen, erhalten für diese Funktion eine Entlastung von der Unterrichtsverpflichtung sowie auf ihrer Grundbesoldung eine Zulage von mindestens 3 %, die sich auf dem Lohnmaximum der Sekundarstufe I berechnet.
 
 <sup>3</sup> Die Zulage richtet sich nach der Ausbildung für die Funktion, der Grösse der Schule, der Komplexität der Aufgabe und der damit verbundenen Verantwortung.
 
@@ -212,13 +226,13 @@ Lehrpersonen mit einer befristeten Lehrbewilligung werden nach § 15 besoldet, s
 
 <sup>2</sup> Es kann eine Kompensation im nächsten Schuljahr erfolgen, sofern der Schulbetrieb es zulässt.
 
-###### § 23[^7] Treueprämie
+###### § 23[^12] Treueprämie
 
 <sup>1</sup> Die Treueprämie wird auf der Grundlage der Besoldung im Erfüllungsmonat und dem durchschnittlichen Pensum während der letzten fünf Jahre vor dem Erfüllungsmonat berechnet. Keine Berücksichtigung finden Sozialzulagen und andere Vergütungen, die in diesem Berechnungszeitraum ausgerichtet werden.
 
 <sup>2</sup> Für die Treueprämie sind sämtliche Anstellungsjahre beim gleichen Schulträger massgebend. Unbesoldete Urlaubszeiten zählen nicht dazu.
 
-###### § 24[^8] Familienzulage – a) Voraussetzungen
+###### § 24[^13] Familienzulage – a) Voraussetzungen
 
 <sup>1</sup> Eine Lehrperson hat Anspruch auf eine Familienzulage, wenn sie mindestens ein 20 Prozent-Pensum während eines Semesters unterrichtet und eine der folgenden Voraussetzungen erfüllt:
 
@@ -227,14 +241,14 @@ Lehrpersonen mit einer befristeten Lehrbewilligung werden nach § 15 besoldet, s
 
 <sup>2</sup> Der Anspruch, der den Unterhalt eines Kindes voraussetzt, stimmt mit dem Gesetz über die Familienzulagen überein. Der Anspruch, der Unterhaltsbeiträge voraussetzt, entsteht nur, wenn diese insgesamt Fr. 6 000.-- pro Kalenderjahr betragen.
 
-###### § 25[^9] b) Höhe
+###### § 25[^14] b) Höhe
 
 Die Familienzulage beträgt:
 
 - a) Fr. 170.- pro Monat, wenn die Lehrperson mindestens ein halbes Pensum während eines Semesters unterrichtet;
 - b) Fr. 85.- pro Monat bei einem tieferen Pensum.
 
-###### § 26[^10] c) Anspruchskonkurrenz
+###### § 26[^15] c) Anspruchskonkurrenz
 
 <sup>1</sup> Bei mehrfachem Anspruch auf eine Familienzulage für das gleiche Kind steht der Anspruch der Lehrperson mit dem höheren Beschäftigungsgrad zu.
 
@@ -244,7 +258,7 @@ Die Familienzulage beträgt:
 
 <sup>4</sup> Im Übrigen richtet sich die Anspruchskonkurrenz nach dem Gesetz über die Familienzulagen.
 
-###### § 27[^11] Unfallversicherung
+###### § 27[^16] Unfallversicherung
 
 <sup>1</sup> Die Schulträger versichern die Lehrpersonen nach den Vorschriften des Bundesgesetzes über die Unfallversicherung (UVG) gegen Berufs- und Nichtberufsunfälle und gegen Berufskrankheiten.
 
@@ -268,7 +282,7 @@ Stirbt eine Lehrperson, wird die Besoldung mit den Zulagen für den Sterbemonat 
 
 Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht als Ferientage geltend gemacht werden.
 
-###### § 31[^12] Lohnfortzahlung bei Krankheit und Unfall
+###### § 31[^17] Lohnfortzahlung bei Krankheit und Unfall
 
 <sup>1</sup> Im unbefristeten Arbeitsverhältnis besteht während der Dauer und im Umfang der Arbeitsunfähigkeit Anspruch auf Lohnfortzahlung während höchstens zwei Jahren. Die Lohnfortzahlung umfasst während des ersten Jahres der Arbeitsverhinderung 100% und während des zweiten Jahres 80% der Besoldung.
 
@@ -278,7 +292,7 @@ Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht
 
 <sup>4</sup> Ist die Arbeitsunfähigkeit absichtlich oder grobfahrlässig verschuldet, kann die Anstellungsbehörde den Anspruch kürzen.
 
-###### § 31a[^13] Teil- und volle Arbeitsleistungen
+###### § 31a[^18] Teil- und volle Arbeitsleistungen
 
 <sup>1</sup> Teilarbeitsleistungen verlängern die Anspruchsfrist nicht.
 
@@ -286,7 +300,7 @@ Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht
 
 <sup>3</sup> In Härtefällen kann die Anstellungsbehörde die Anspruchsfrist verlängern.
 
-###### § 32[^14] Mutterschaftsurlaub
+###### § 32[^19] Mutterschaftsurlaub
 
 <sup>1</sup> Die Lehrerin hat nach der Niederkunft Anspruch auf einen Mutterschaftsurlaub von 14 Wochen. Sie hat während des Mutterschaftsurlaubs Anspruch auf 80% der Besoldung.
 
@@ -298,7 +312,7 @@ Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht
 
 # VI. Dienstabwesenheit
 
-###### § 33[^15] Begriffe
+###### § 33[^20] Begriffe
 
 <sup>1</sup> Als Dienstabwesenheit werden anerkannt:
 
@@ -340,9 +354,9 @@ Krankheits- oder Unfalltage während der Schulferien können nachträglich nicht
 
 ###### § 37 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> Mit dem Inkrafttreten dieses Beschlusses werden die Ausführungsvorschriften über die Besoldung der Lehrkräfte an Primar- und Sekundarschulen vom 25. Februar 1969[^16] aufgehoben.
+<sup>1</sup> Mit dem Inkrafttreten dieses Beschlusses werden die Ausführungsvorschriften über die Besoldung der Lehrkräfte an Primar- und Sekundarschulen vom 25. Februar 1969[^21] aufgehoben.
 
-<sup>2</sup> Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die Volksschulen (Volksschul-Statut) vom 18. Februar 1974[^17] wird wie folgt geändert:
+<sup>2</sup> Der Regierungsratsbeschluss betreffend den Vollzug der Verordnung über die Volksschulen (Volksschul-Statut) vom 18. Februar 1974[^22] wird wie folgt geändert:
 
 | § 3 | Administratives Schuljahr |
 |---|---|
@@ -369,11 +383,11 @@ Abs. 1 und 2 werden aufgehoben.
 
 ###### § 38 Inkrafttreten
 
-<sup>1</sup> Dieser Beschluss tritt mit Ausnahme des Abschnitts I (§§ 1 - 8) und von § 21 am 1. Januar 2003 in Kraft. Die §§ 1 – 8 und 21 treten auf das Schuljahr 2003/2004 (1. August 2003) in Kraft.[^18]
+<sup>1</sup> Dieser Beschluss tritt mit Ausnahme des Abschnitts I (§§ 1 - 8) und von § 21 am 1. Januar 2003 in Kraft. Die §§ 1 – 8 und 21 treten auf das Schuljahr 2003/2004 (1. August 2003) in Kraft.[^23]
 
 <sup>2</sup> Der Beschluss wird im Amtsblatt veröffentlicht und in die Gesetzsammlung aufgenommen.
 
-# Anhang: Umschreibung der Richtpositionen
+# Anhang[^24]: Umschreibung der Richtpositionen
 
 # A. Richtpositionen zur Lohnklasse 1
 
@@ -389,7 +403,8 @@ unterrichten.
 Ausbildung:
 
 - − Lehrpersonen mit einem Lehrdiplom für einen Fachbereich der Sekundarstufe I. Das Diplom kann an einer Universität, einer Fachhochschule oder einer anderen Ausbildungsstätte (z.B. ETS Magglingen, Konservatorium) im Vollzeitstudium oder berufsbegleitend erlangt werden
-- − Lehrpersonen, die nicht über die erforderliche Ausbildung (Lehrdiplom für die Sekundarstufe I) verfügen, die aber vom Erziehungsrat (auf Grund bestimmter Umstände) eine definitive Lehrbewilligung erhalten haben
+- − Lehrpersonen mit einem Lehrdiplom für Hauswirtschaft und/oder Technisches Gestalten
+- − Lehrpersonen, die nicht über die erforderliche Ausbildung (Lehrdiplom für die Sekundarstufe I) verfügen, die aber vom Erziehungsrat (auf Grund bestimmter Umstände) eine definitive Lehrbewilligung erhalten haben.
 
 # B. Richtpositionen zur Lohnklasse 2
 
@@ -425,21 +440,27 @@ Die Ausbildungsdauer beträgt mindestens sechs Semester, davon sind zumindest vi
 - − Lehrpersonen mit einem Lehrdiplom für die Mittelschule (höheres Lehramt)
 - − Lehrpersonen mit einem Sekundarstufen I-Diplom auf Grund einer kürzeren Ausbildungsdauer, die aber eine mindestens 15-jährige Unterrichtstätigkeit in der Sekundarschule vorweisen.
 
-[^1]: GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004 (GS 20-606), vom 9. August 2005 (GS 21-31a), vom 14. Juni 2006 (VVzVSV, GS 21-69b), vom 7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105), vom 4. Dezember 2007 (GS 21-156), vom 17. Juni 2008 (GS 22-22x) und vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69e).
+[^1]: GS 20-327 mit Änderungen vom 25. November 2003 (GS 20-462), vom 14. Dezember 2004 (GS 20-606), vom 9. August 2005 (GS 21-31a), vom 14. Juni 2006 (VVzVSV, GS 21-69b), vom 7. November 2006 (GS 21-94b), vom 12. Dezember 2006 (GS 21-105), vom 4. Dezember 2007 (GS 21-156), vom 17. Juni 2008 (GS 22-22x), vom 26. Juni 2012 (GS 23-41) und vom 26. März 2013 (VV zur Verordnung über den Feuerschutz, GS 23-69e).
 [^2]: SRSZ 612.110.
-[^3]: Neu eingefügt am 14. Juni 2006.
-[^4]: Neu eingefügt am 14. Juni 2006.
-[^5]: Abs. 1 Bst. b und c in der Fassung vom 25. November 2003.
-[^6]: Abs. 2 in der Fassung vom 17. Juni 2008.
-[^7]: Abs. 1 in der Fassung vom 4. Dezember 2007; Abs. 2 neu eingefügt am 25. November 2003.
-[^8]: Abs. 1 in der Fassung vom 4. Dezember 2007.
-[^9]: Fassung vom 4. Dezember 2007; Abs. 2 aufgehoben.
-[^10]: Fassung vom 4. Dezember 2007; Abs. 4 neu.
-[^11]: Abs. 2 in der Fassung vom 4. Dezember 2007.
-[^12]: Fassung vom 4. Dezember 2007.
-[^13]: Neu eingefügt am 4. Dezember 2007.
-[^14]: Abs. 1 in der Fassung vom 4. Dezember 2007 und Abs. 4 in der Fassung vom 12. Dezember 2006.
-[^15]: Bst. g in der Fassung vom 26. März 2013.
-[^16]: GS 15-591.
-[^17]: SRSZ 611.211.
-[^18]: Abl 2002 2116; Inkrafttreten der Änderungen vom 25. November 2003 am 5. Dezember 2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006 (Abl 2006 1064), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2368), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339) und vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812).
+[^3]: Neu eingefügt am 26. Juni 2012.
+[^4]: Neu eingefügt am 26. Juni 2012.
+[^5]: Überschrift in der Fassung vom 26. Juni 2012.
+[^6]: Neu eingefügt am 14. Juni 2006.
+[^7]: Neu eingefügt am 14. Juni 2006.
+[^8]: Abs. 1 Bst. b und c in der Fassung vom 25. November 2003.
+[^9]: Abs. 2 in der Fassung vom 17. Juni 2008.
+[^10]: Abs. 2 neu eingefügt am 26. Juni 2012.
+[^11]: Abs. 2 in der Fassung vom 26. Juni 2012.
+[^12]: Abs. 1 in der Fassung vom 4. Dezember 2007; Abs. 2 neu eingefügt am 25. November 2003.
+[^13]: Abs. 1 in der Fassung vom 4. Dezember 2007.
+[^14]: Fassung vom 4. Dezember 2007; Abs. 2 aufgehoben.
+[^15]: Fassung vom 4. Dezember 2007; Abs. 4 neu.
+[^16]: Abs. 2 in der Fassung vom 4. Dezember 2007.
+[^17]: Fassung vom 4. Dezember 2007.
+[^18]: Neu eingefügt am 4. Dezember 2007.
+[^19]: Abs. 1 in der Fassung vom 4. Dezember 2007 und Abs. 4 in der Fassung vom 12. Dezember 2006.
+[^20]: Bst. g in der Fassung vom 26. März 2013.
+[^21]: GS 15-591.
+[^22]: SRSZ 611.211.
+[^23]: Abl 2002 2116; Inkrafttreten der Änderungen vom 25. November 2003 am 5. Dezember 2003 (Abl 2003 1942), vom 14. Dezember 2004 am 1. April 2005 (Abl 2004 2103), vom 9. August 2005 am 12. August 2005 (Abl 2005 1301), vom 14. Juni 2006 am 1. August 2006 (Abl 2006 1064), vom 7. November 2006 am 1. Januar 2007 (Abl 2006 1995), vom 12. Dezember 2006 am 1. Januar 2007 (Abl 2006 2218), vom 4. Dezember 2007 am 1. Januar 2008 (Abl 2007 2368), vom 17. Juni 2008 am 1. Juli 2008 (Abl 2008 1339), vom 26. März 2013 am 1. Januar 2013 (Abl 2013 812) und vom 26. Juni 2012 am 1. August 2013 (Abl 2012 1623).
+[^24]: Fassung vom 26. Juni 2012.
