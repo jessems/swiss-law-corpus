@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.80"
 title: "Règlement d'exécution de la loi sur les subventions"
 lang: "fr"
-version: "2008-09-01"
-source: "https://www.lexfind.ch/tolv/54840/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/54842/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10316"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ de la loi sur les subventions (RELSub)
 
 Etat au
 er
-1 septembre 2008
+1 aout 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les subventions, du 1er février 19991);
@@ -32,19 +32,18 @@ Organisation
 Département
 compétent
 
-Article premier2) 1Le Département de la justice, de la sécurité et des finances
-(ci-après: le département) est chargé de l'application de la loi sur les
-subventions, du 1er février 1999.
+Article premier2) 1Le Département des finances et de la santé (ci-après: le
+département) est chargé de l'application de la loi sur les subventions, du 1er
+février 1999.
 2
 
 Il peut requérir la collaboration des autres départements.
 
 Service financier
-Art. 2
-et service juridique
+Art. 2 Le service financier
+et service juridique confiées au département.
 
-Le service financier et le service juridique exécutent les tâches
-confiées au département.
+et le service juridique exécutent les tâches
 
 CHAPITRE 2
 Inventaire des subventions
@@ -81,11 +80,16 @@ Publication
 Art. 4 L'inventaire est publié dans la Feuille officielle et sur Internet
 périodiquement, mais au moins une fois par législature.
 
-FO 2003 No 12
+o
+
+FO 2003 N 12
 1)
 RSN 601.8
 2)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
 
@@ -251,13 +255,8 @@ budgétaire.
 L'enveloppe budgétaire doit être liée à un mandat de prestations définissant
 clairement les objectifs à atteindre et prévoyant les dispositions financières à
 prendre lorsqu'elle n'est pas entièrement utilisée ou dépassée.
-Compensation des Art. 16a3)
-aides financières
-
-1
-
-Avant tout versement d’une aide financière, l’autorité compétente
-informe le service financier de l’octroi de la subvention.
+Compensation des Art. 16a3) 1Avant tout versement d’une aide financière, l’autorité compétente
+aides financières informe le service financier de l’octroi de la subvention.
 3)
 
 Introduit par A du 20 décembre 2006 (FO 2006 N° 98)
