@@ -3,77 +3,73 @@ jurisdiction: "LU"
 number: "37a"
 title: "Verordnung über die Zuordnung der Anstalten zu den Departementen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/54255/de"
+version: "2013-08-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/37a/versions/2248/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10197"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 37a
-Verordnung
-über die Zuordnung der Anstalten
-zu den Departementen
-vom 4. Dezember 2012* (Stand 1. Januar 2013)
+37a
+
+Verordnung<br>über die Zuordnung der Anstalten zu den Departementen
+
+vom 04.12.2012 (Stand 01.08.2013)
 
 Der Regierungsrat des Kantons Luzern,
-gestützt auf § 57 des Organisationsgesetzes vom 13. März 1995 1,
+
+gestützt auf § 57 des Organisationsgesetzes vom 13. März 1995[^1],
+
 auf Antrag des Justiz- und Sicherheitsdepartementes,
+
 beschliesst:
 
-§1
+###### § 1 Zuordnung
 
-Zuordnung
+<sup>1</sup> Die Anstalten des kantonalen Rechts, die über eine eigene Rechtspersönlichkeit verfügen, und die Anstalten des interkantonalen Rechts, an denen der Kanton Luzern beteiligt ist, werden den Departementen zur Erledigung der administrativen Geschäfte und zur Wahrnehmung der überdies in der Rechtsordnung vorgesehenen Aufgaben wie folgt zugeordnet:
 
-Die Anstalten des kantonalen Rechts, die über eine eigene Rechtspersönlichkeit verfügen, und die Anstalten des interkantonalen Rechts, an denen der Kanton Luzern beteiligt
-ist, werden den Departementen zur Erledigung der administrativen Geschäfte und zur
-Wahrnehmung der überdies in der Rechtsordnung vorgesehenen Aufgaben wie folgt zugeordnet:
-a. Bau-, Umwelt- und Wirtschaftsdepartement
-Verkehrsverbund Luzern
-b. Bildungs- und Kulturdepartement
-1. Pädagogische Hochschule Zentralschweiz
-2. Hochschule Luzern
-3. Universität Luzern
-c. Finanzdepartement
-1. Lustat Statistik Luzern
-2. Luzerner Pensionskasse
+- a. Bau-, Umwelt- und Wirtschaftsdepartement
+  -  Verkehrsverbund Luzern
+- b. \* Bildungs- und Kulturdepartement
+  -  Pädagogische Hochschule Luzern
+  -  Hochschule Luzern
+  -  Universität Luzern
+- c. Finanzdepartement
+  -  Lustat Statistik Luzern
+  -  Luzerner Pensionskasse
+- d. Gesundheits- und Sozialdepartement
+  -  Luzerner Kantonsspital
+  -  Luzerner Psychiatrie
+  -  Ausgleichskasse Luzern
+  -  IV-Stelle Luzern
+  -  Familienausgleichskasse des Kantons Luzern
+- e. Justiz- und Sicherheitsdepartement
+  -  Zentralschweizer BVG- und Stiftungsaufsicht
+  -  Interkantonale Polizeischule Hitzkirch
+  -  Gebäudeversicherung Luzern
 
-* G 2012 345
-1
-SRL Nr. 20
+###### § 2 Aufhebung eines Erlasses
 
-2
+<sup>1</sup> Der Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu den Departementen vom 6. Mai 2003[^2] wird aufgehoben.
 
-Nr. 37a
+###### § 3 Inkrafttreten
 
-d. Gesundheits- und Sozialdepartement
-1. Luzerner Kantonsspital
-2. Luzerner Psychiatrie
-3. Ausgleichskasse Luzern
-4. IV-Stelle Luzern
-5. Familienausgleichskasse des Kantons Luzern
-e. Justiz- und Sicherheitsdepartement
-1. Zentralschweizer BVG- und Stiftungsaufsicht
-2. Interkantonale Polizeischule Hitzkirch
-3. Gebäudeversicherung Luzern
+<sup>1</sup> Die Verordnung tritt am 1. Januar 2013 in Kraft. Sie ist zu veröffentlichen.
 
-§2
+G 2012 345
 
-Aufhebung eines Erlasses
+# Änderungstabelle - nach Paragraf
 
-Der Beschluss über die Zuordnung der selbständigen Anstalten und Körperschaften zu
-den Departementen vom 6. Mai 2003 2 wird aufgehoben.
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 04.12.2012 | 01.01.2013 | Erstfassung | G 2012 345 |
+| § 1 Abs. 1, b. | 21.05.2013 | 01.08.2013 | geändert | G 2013 266 \| G 2015 213 |
 
-§3
+# Änderungstabelle - nach Beschlussdatum
 
-Inkrafttreten
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 04.12.2012 | 01.01.2013 | Erlass | Erstfassung | G 2012 345 |
+| 21.05.2013 | 01.08.2013 | § 1 Abs. 1, b. | geändert | G 2013 266 \| G 2015 213 |
 
-Die Verordnung tritt am 1. Januar 2013 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 4. Dezember 2012
-Im Namen des Regierungsrates
-Die Präsidentin: Yvonne Schärli-Gerig
-Der Staatsschreiber: Lukas Gresch-Brunner
-
-2
-
-G 2003 135 (SRL Nr. 37a)
+[^1]: SRL Nr. 20
+[^2]: G 2003 135 (SRL Nr. 37a)
