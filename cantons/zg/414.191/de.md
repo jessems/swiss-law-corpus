@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.191"
 title: "Reglement über die Abschlussprüfungen an der Fachmittelschule"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/110731/de"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/110738/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20660"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Reglement
 über die Abschlussprüfungen an der Fachmittelschule
-Vom 18. Juli 2008 (Stand 1. August 2012)
+Vom 18. Juli 2008 (Stand 1. August 2013)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 gestützt auf § 3 Bst. d des Gesetzes über die kantonalen Schulen vom 27.
@@ -75,7 +75,9 @@ Bestimmungen aufmerksam zu machen.
 Prüfungskommission
 1
 Die Direktion für Bildung und Kultur wählt die Prüfungskommission. Sie
-setzt sich zusammen aus dem Leiter des Amtes für Mittelschulen (Präsident), zwei Vertreterinnen und Vertretern der Schulkommission, einer Vertretung der Schulleitung, einer Vertretung der PHZ Zug sowie einer Vertretung für die Bereiche Gesundheit und/oder Soziale Arbeit. *
+setzt sich zusammen aus dem Leiter des Amtes für Mittelschulen
+(Präsident), zwei Vertreterinnen und Vertretern der Schulkommission, einer
+Vertretung der Schulleitung, einer Vertretung der PHZ Zug sowie einer Vertretung für die Bereiche Gesundheit und/oder Soziale Arbeit. *
 2
 Die Prüfungskommission hat insbesondere folgende Aufgaben:
 a) Beaufsichtigung der Prüfungen;
@@ -185,8 +187,8 @@ werden.
 § 10
 Inhalte
 1
-Die Schülerinnen und Schüler haben sich durch die Abschlussprüfung
-über die von der Schule vermittelten Kenntnisse und die von Höheren Fachschulen, Pädagogischen Hochschulen bzw. Fachhochschulen geforderte allgemeine Bildung auszuweisen. *
+Die Schülerinnen und Schüler haben sich durch die Abschlussprüfung über
+die von der Schule vermittelten Kenntnisse und die von Höheren Fachschulen, Pädagogischen Hochschulen bzw. Fachhochschulen geforderte allgemeine Bildung auszuweisen. *
 2
 Es sind die Fachkenntnisse und die Selbstständigkeit im Denken zu prüfen.
 4
@@ -227,8 +229,9 @@ Die Prüfungen dauern pro Kandidatin bzw. Kandidat und Fach in der Regel 15 Minu
 Die Kandidatinnen und Kandidaten sind in der Regel in mindestens zwei
 Teilgebieten zu prüfen.
 4
-Die Expertinnen und Experten überwachen den ordnungsgemässen Verlauf der mündlichen Prüfungen. Sie halten den Ablauf der Prüfung schriftlich fest. Die Beteiligung an den Prüfungen erfolgt in Absprache mit der
-Fachlehrperson.
+Die Expertinnen und Experten überwachen den ordnungsgemässen Verlauf
+der mündlichen Prüfungen. Sie halten den Ablauf der Prüfung schriftlich
+fest. Die Beteiligung an den Prüfungen erfolgt in Absprache mit der Fachlehrperson.
 
 5
 
@@ -378,11 +381,11 @@ Geprüft wird in folgenden Fächern:
 a) Deutsch; schriftlich und mündlich
 b) Französisch oder Englisch; Prüfung im Rahmen eines externen
 Sprachzertifikats; mindestens Niveau B2. Für die Berechnung der Prüfungsnoten sind die Umrechnungstabellen der Eidgenössischen Berufsmaturitätskommission (Aide Mémoire IV) massgebend.
-c) Mathematik; schriftlich
+c) * Mathematik; schriftlich und mündlich
 d) Naturwissenschaften: Biologie, Chemie, Physik; schriftlich
 e) Geistes- und Sozialwissenschaften: Geschichte und Geografie; mündlich
 2
-Die Dauer der schriftlichen Prüfungen beträgt 180 Minuten.
+Die Dauer der schriftlichen Prüfungen in den Fächern Deutsch und Naturwissenschaften beträgt 180 Minuten, im Fach Mathematik 120 Minuten. *
 3
 Die Dauer der mündlichen Prüfungen beträgt 15 Minuten pro Einzelfach.
 § 24
@@ -398,7 +401,6 @@ a) der Durchschnitt aller fünf Prüfungsnoten und der Fachmaturitätsarbeit min
 b) höchstens zwei Abschlussnoten ungenügend sind,
 c) die Summe der Notenabweichung von 4.0 nach unten nicht mehr als
 1.0 Punkt beträgt.
-
 9
 
 414.191
@@ -407,24 +409,25 @@ c) die Summe der Notenabweichung von 4.0 nach unten nicht mehr als
 Zur Feststellung des Prüfungsergebnisses zählen ausser der Note der Fachmaturitätsarbeit ausschliesslich die an der Prüfung erworbenen Noten.
 3
 Die Noten aus Geschichte und Geografie werden zu einer Note in Sozialwissenschaften verrechnet.
+4
+Die Noten aus Biologie, Chemie und Physik werden zu einer Note in Naturwissenschaften verrechnet. *
 § 26
 Wiederholung der Prüfung
 1
-Wer die Abschlussprüfung nicht bestanden hat oder ausgeschlossen wurde, kann sie einmal an der nächsten Prüfungssession wiederholen.
+Wer die Abschlussprüfung nicht bestanden hat oder ausgeschlossen wurde,
+kann sie einmal an der nächsten Prüfungssession wiederholen.
 2
 In diesem Fall legt der bzw. die Lernende die Prüfung in den Fächern mit
 ungenügenden Noten ab. Die Note der Fachmaturitätsarbeit wird übernommen.
 § 27
 Expertenwesen
 1
-Die Aufgaben für die schriftlichen Prüfungen werden durch Dozierende
-einer Pädagogischen Hochschule validiert. *
+Die Aufgaben für die schriftlichen Prüfungen werden durch Dozierende einer Pädagogischen Hochschule validiert. *
 2
 Für die mündlichen Abschlussprüfungen werden Dozierende einer
 Pädagogischen Hochschule als Expertinnen und Experten eingesetzt. *
 3
-Für die mündlichen Abschlussprüfungen werden Dozierende der
-Pädagogischen Hochschule beigezogen.
+…*
 § 28
 Fachmaturitätszeugnis
 1
@@ -537,7 +540,8 @@ wurde, kann einmal wiederholt werden.
 § 36 *
 Wiederholung der Fachmaturitätsarbeit
 1
-Wird der schriftliche Teil der Fachmaturitätsarbeit mit einer ungenügenden Note bewertet, setzt die Schulleitung in Absprache mit den Betreuungspersonen einen neuen Abgabetermin fest.
+Wird der schriftliche Teil der Fachmaturitätsarbeit mit einer ungenügenden
+Note bewertet, setzt die Schulleitung in Absprache mit den Betreuungspersonen einen neuen Abgabetermin fest.
 2
 Im Falle einer Nachbearbeitung des schriftlichen Teils kann die verbesserte Fachmaturitätsarbeit höchstens mit der Note 4.0 bewertet werden.
 3
@@ -556,9 +560,9 @@ Expertinnen und Experten beigezogen. *
 Die Expertinnen und Experten sind in der Regel externe Fachpersonen des
 entsprechenden Prüfungsfachs. *
 3
-Die Expertin bzw. der Experte hat die Aufgabe, eine unabhängige und
-faire Beurteilung der Präsentation, die Vergleichbarkeit mit der Beurteilung
-anderer Präsentationen sowie die Einhaltung der formalen Prüfungsbedingungen sicher zu stellen. *
+Die Expertin bzw. der Experte hat die Aufgabe, eine unabhängige und faire
+Beurteilung der Präsentation, die Vergleichbarkeit mit der Beurteilung anderer Präsentationen sowie die Einhaltung der formalen Prüfungsbedingungen
+sicher zu stellen. *
 § 38 *
 Fachmaturitätszeugnis
 1
@@ -601,8 +605,8 @@ Betrieb des Gesundheitswesens absolviert haben und eine dem 3. FMS-Ausbildungsmo
 Die Fachmaturität Gesundheit umfasst das Absolvieren eines Praktikums,
 das Verfassen einer Fachmaturitätsarbeit und deren mündliche Präsentation. *
 3
-Die Fachmaturität Gesundheit kann parallel zu einem Studiengang an einer Höheren Fachschule erworben werden. Die Schulleitung regelt die
-Zusammenarbeit mit den einzelnen Höheren Fachschulen. *
+Die Fachmaturität Gesundheit kann parallel zu einem Studiengang an einer
+Höheren Fachschule erworben werden. Die Schulleitung regelt die Zusammenarbeit mit den einzelnen Höheren Fachschulen. *
 § 40 *
 Zweck und Inhalt Praktikum
 1
@@ -674,7 +678,8 @@ wurde, kann einmal wiederholt werden.
 § 46 *
 Wiederholung der Fachmaturitätsarbeit
 1
-Wird der schriftliche Teil der Fachmaturitätsarbeit mit einer ungenügenden Note bewertet, setzt die Schulleitung in Absprache mit den Betreuungspersonen einen neuen Abgabetermin fest.
+Wird der schriftliche Teil der Fachmaturitätsarbeit mit einer ungenügenden
+Note bewertet, setzt die Schulleitung in Absprache mit den Betreuungspersonen einen neuen Abgabetermin fest.
 2
 Im Falle einer Nachbearbeitung des schriftlichen Teils kann die verbesserte Fachmaturitätsarbeit höchstens mit der Note 4.0 bewertet werden.
 3
@@ -692,9 +697,9 @@ Expertinnen und Experten beigezogen.
 2
 Die Expertinnen und Experten sind in der Regel Fachpersonen des entsprechenden Prüfungsfachs.
 3
-Die Expertin bzw. der Experte hat die Aufgabe, eine unabhängige und
-faire Beurteilung der Präsentation, die Vergleichbarkeit mit der Beurteilung
-anderer Präsentationen sowie die Einhaltung der formalen Prüfungsbedingungen sicher zu stellen.
+Die Expertin bzw. der Experte hat die Aufgabe, eine unabhängige und faire
+Beurteilung der Präsentation, die Vergleichbarkeit mit der Beurteilung anderer Präsentationen sowie die Einhaltung der formalen Prüfungsbedingungen
+sicher zu stellen.
 
 16
 
@@ -729,8 +734,7 @@ Das Reglement über die Abschlussprüfungen an der Fachmittelschule vom
 § 50 *
 Inkrafttreten
 1
-Dieses Reglement tritt am 1. August 2008 in Kraft und findet erstmals Anwendung bei den Abschlussprüfungen für die Fachmaturität im Januar
-2009.
+Dieses Reglement tritt am 1. August 2008 in Kraft und findet erstmals Anwendung bei den Abschlussprüfungen für die Fachmaturität im Januar 2009.
 
 1)
 
@@ -953,6 +957,10 @@ Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
+31.08.2013
+31.08.2013
+31.08.2013
+31.08.2013
 
 Inkrafttreten
 01.08.2012
@@ -973,6 +981,10 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2013
 
 Element
 § 37 Abs. 1
@@ -993,6 +1005,10 @@ Titel 6.
 § 48
 § 49
 § 50
+§ 23 Abs. 1, c)
+§ 23 Abs. 2
+§ 25 Abs. 4
+§ 27 Abs. 3
 
 Änderung
 geändert
@@ -1013,6 +1029,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+eingefügt
+aufgehoben
 
 GS Fundstelle
 GS 31, 565
@@ -1033,6 +1053,10 @@ GS 31, 565
 GS 31, 565
 GS 31, 565
 GS 31, 565
+GS 2013/054
+GS 2013/054
+GS 2013/054
+GS 2013/054
 
 19
 
@@ -1056,8 +1080,12 @@ Ingress
 § 15 Abs. 2, d)
 § 15 Abs. 2, e)
 § 15 Abs. 2, f)
+§ 23 Abs. 1, c)
+§ 23 Abs. 2
+§ 25 Abs. 4
 § 27 Abs. 1
 § 27 Abs. 2
+§ 27 Abs. 3
 Titel 5.
 § 29
 § 30
@@ -1072,10 +1100,6 @@ Titel 5.
 § 37
 § 37 Abs. 1
 § 37 Abs. 2
-§ 37 Abs. 3
-§ 38
-Titel 6.
-Titel 6.
 
 20
 
@@ -1096,25 +1120,25 @@ Beschluss
 27.06.2012
 27.06.2012
 27.06.2012
+31.08.2013
+31.08.2013
+31.08.2013
+27.06.2012
+27.06.2012
+31.08.2013
+17.09.2010
+17.09.2010
+17.09.2010
+17.09.2010
+17.09.2010
+17.09.2010
 27.06.2012
 27.06.2012
 17.09.2010
 17.09.2010
 17.09.2010
 17.09.2010
-17.09.2010
-17.09.2010
 27.06.2012
-27.06.2012
-17.09.2010
-17.09.2010
-17.09.2010
-17.09.2010
-27.06.2012
-27.06.2012
-27.06.2012
-17.09.2010
-17.09.2010
 27.06.2012
 
 Inkrafttreten
@@ -1134,25 +1158,25 @@ Inkrafttreten
 01.08.2012
 01.08.2012
 01.08.2012
+01.08.2013
+01.08.2013
+01.08.2013
+01.08.2012
+01.08.2012
+01.08.2013
+01.10.2010
+01.10.2010
+01.10.2010
+01.10.2010
+01.10.2010
+01.10.2010
 01.08.2012
 01.08.2012
 01.10.2010
 01.10.2010
 01.10.2010
 01.10.2010
-01.10.2010
-01.10.2010
 01.08.2012
-01.08.2012
-01.10.2010
-01.10.2010
-01.10.2010
-01.10.2010
-01.08.2012
-01.08.2012
-01.08.2012
-01.10.2010
-01.10.2010
 01.08.2012
 
 Änderung
@@ -1174,6 +1198,10 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
+geändert
+geändert
+aufgehoben
 geändert
 totalrevidiert
 totalrevidiert
@@ -1188,10 +1216,6 @@ eingefügt
 eingefügt
 geändert
 eingefügt
-eingefügt
-eingefügt
-eingefügt
-geändert
 
 GS Fundstelle
 GS 29, 887
@@ -1210,29 +1234,33 @@ GS 31, 565
 GS 31, 565
 GS 31, 565
 GS 31, 565
+GS 2013/054
+GS 2013/054
+GS 2013/054
+GS 31, 565
+GS 31, 565
+GS 2013/054
+GS 30, 605
+GS 30, 605
+GS 30, 605
+GS 30, 605
+GS 30, 605
+GS 30, 605
 GS 31, 565
 GS 31, 565
 GS 30, 605
 GS 30, 605
 GS 30, 605
 GS 30, 605
-GS 30, 605
-GS 30, 605
 GS 31, 565
-GS 31, 565
-GS 30, 605
-GS 30, 605
-GS 30, 605
-GS 30, 605
-GS 31, 565
-GS 31, 565
-GS 31, 565
-GS 30, 605
-GS 30, 605
 GS 31, 565
 
 414.191
 Element
+§ 37 Abs. 3
+§ 38
+Titel 6.
+Titel 6.
 § 39
 § 39 Abs. 1
 § 39 Abs. 2
@@ -1253,6 +1281,10 @@ Titel 7.
 § 50
 
 Beschluss
+27.06.2012
+17.09.2010
+17.09.2010
+27.06.2012
 17.09.2010
 27.06.2012
 27.06.2012
@@ -1273,6 +1305,10 @@ Beschluss
 27.06.2012
 
 Inkrafttreten
+01.08.2012
+01.10.2010
+01.10.2010
+01.08.2012
 01.10.2010
 01.08.2012
 01.08.2012
@@ -1294,6 +1330,10 @@ Inkrafttreten
 
 Änderung
 eingefügt
+eingefügt
+eingefügt
+geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1313,6 +1353,10 @@ eingefügt
 eingefügt
 
 GS Fundstelle
+GS 31, 565
+GS 30, 605
+GS 30, 605
+GS 31, 565
 GS 30, 605
 GS 31, 565
 GS 31, 565
