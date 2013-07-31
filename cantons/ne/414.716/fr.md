@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "414.716"
 title: "Arrêté concernant l'inscription au registre de la profession des professions de boucher-charcutier, boulanger et boulanger-pâtissier, confiseur-pâtissier, fleuriste, jardinier, opticien et photographe"
 lang: "fr"
-version: "1964-04-24"
-source: "https://www.lexfind.ch/tolv/55284/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/55286/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10412"
 format: "pdf"
 ---
@@ -15,10 +15,14 @@ mars
 1947
 
 Arrêté
-concernant l'inscription au registre de la profession
-des professions de boucher-charcutier,
-boulanger et boulanger-pâtissier, confiseur-pâtissier,
-fleuriste, jardinier, opticien et photographe
+concernant l'inscription au registre de la profession des
+professions de boucher-charcutier, boulanger et
+boulanger-pâtissier, confiseur-pâtissier, fleuriste,
+jardinier, opticien et photographe
+
+Etat au
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'arrêté du Conseil d'Etat concernant le registre de la profession, du 2
@@ -31,8 +35,8 @@ profession toutes les personnes remplissant les conditions fixées à l'article 
 de l'arrêté du Conseil d'Etat concernant le registre de la profession, du 2
 décembre 19383), et appartenant aux professions de:
 boucher-charcutier, confiseur-pâtissier, jardinier, opticien.
-Art. 2 Le département de l'Industrie est chargé de l'exécution du présent
-arrêté qui entre immédiatement en vigueur.
+Art. 24) Le Département de l'économie et de l'action sociale est chargé de
+l'exécution du présent arrêté qui entre immédiatement en vigueur.
 
 RLN II 123
 1)
@@ -41,5 +45,10 @@ Actuellement A du 29 juin 1954 (RSN 414.71)
 Teneur selon A des 24 juillet 1957, 20 mars 1959 et 24 avril 1964
 3)
 Actuellement A du 29 juin 1954 (RSN 414.71)
+4)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 1
