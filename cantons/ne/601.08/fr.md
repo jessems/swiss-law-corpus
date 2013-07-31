@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.08"
 title: "Arrêté concernant le placement des disponibilités des fonds qui appartiennent à l'Etat ou qui sont gérés par l'Etat"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/52963/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/52964/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9961"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ concernant le placement des disponibilités des fonds
 qui appartiennent à l'Etat ou qui sont gérés par l'Etat
 
 Etat au
-1er janvier 2013
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur les finances, du 21 octobre 19801);
@@ -61,7 +62,8 @@ Modifié par A du 12 décembre 2012 (FO 2012 N° 50) avec effet au 1 janvier 201
 er
 Abrogé par A du 12 décembre 2012 (FO 2012 N° 50) avec effet au 1 janvier 2013
 4)
-Modifié par A du 12 décembre 2012 (FO 2012 N° 50) avec effet au 1 er janvier 2013
+er
+Modifié par A du 12 décembre 2012 (FO 2012 N° 50) avec effet au 1 janvier 2013
 
 1
 
@@ -74,11 +76,10 @@ Abrogé
 
 Art. 5 Le présent arrêté entre en vigueur le 1er janvier 2004. Il abroge et
 remplace l'arrêté concernant le placement des disponibilités des fonds qui
-appartiennent à l'Etat ou qui sont gérés par l'Etat, du 8 décembre 1999 6).
+appartiennent à l'Etat ou qui sont gérés par l'Etat, du 8 décembre 19996).
 Art. 67)
-Art. 78) Le Département de la justice, de la sécurité et des finances est
-chargé de l'application du présent arrêté qui sera publié dans la Feuille
-officielle.
+Art. 78) Le Département des finances et de la santé est chargé de
+l'application du présent arrêté qui sera publié dans la Feuille officielle.
 
 5)
 
@@ -89,7 +90,11 @@ officielle.
 2
 
 Teneur selon A du 13 décembre 2006 (FO 2006 N° 96) et A du 12 décembre 2012 (FO 2012
-N° 50) avec effet au 1er janvier 2013
+er
+N° 50) avec effet au 1 janvier 2013
 FO 1999 N° 97
 Abrogé par A du 13 décembre 2006 (FO 2006 N° 96)
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
