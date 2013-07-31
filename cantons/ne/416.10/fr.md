@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.10"
 title: "Loi sur l'Université"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/53589/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/53591/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10088"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ sur l'Université (LU)
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Grand Conseil de la République et Canton de Neuchâtel,
 sur la proposition du Conseil d'Etat, du 15 mai 2002,
@@ -125,8 +125,7 @@ Surveillance de
 l'Etat
 
 Art. 71) L’Université est placée sous la surveillance du Conseil d’Etat qui
-l’exerce par l’intermédiaire du Département de l'éducation, de la culture et des
-sports (ci-après: le département).
+l’exerce par l’intermédiaire du Département de l'éducation et de la famille (ciaprès: le département).
 
 Mandat d'objectifs
 
@@ -149,13 +148,18 @@ La communauté universitaire
 Composition
 
 Art. 9 La communauté universitaire comprend:
-– le corps professoral;
-– les collaborateurs et collaboratrices de l’enseignement et de la recherche;
-– les étudiant-e-s, doctorant-e-s, auditeurs et auditrices;
-– le personnel administratif et technique.
+–
+–
+–
+–
 
 Liberté
 académique
+
+le corps professoral;
+les collaborateurs et collaboratrices de l’enseignement et de la recherche;
+les étudiant-e-s, doctorant-e-s, auditeurs et auditrices;
+le personnel administratif et technique.
 
 Art. 10 1La liberté de l’enseignement et de la recherche est garantie dans les
 limites de la loi.
@@ -176,12 +180,15 @@ chances
 
 Art. 12 L'Université contribue à promouvoir l'égalité des chances entre
 femmes et hommes.
-
 1)
 
 2
 
-Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005
+Teneur selon L du 25 janvier 2005 (FO 2005 N° 10) avec effet au 31 mai 2005. La
+désignation du département a été adaptée en application de l'article 2 de la L portant
+modification de la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
+er
+25 juin 2013 (FO 2013 N° 27), avec effet au 1 août 2013.
 
 416.10
 Evaluation
@@ -1446,7 +1453,7 @@ Section 1: Composition
 Membres .......................................................................................
 Définition
 a) Professeur-e-s ordinaires et extraordinaires .............................
-b) Directeurs ou directrices de recherche ......................................
+b) Directeurs ou directrices de recherche .....................................
 c) Professeur-e-s associé-e-s .......................................................
 d) Professeur-e-s assistant-e-s .....................................................
 e) Professeur-e-s invité-e-s ...........................................................
@@ -1551,7 +1558,7 @@ Mandat d'objectifs .............................................................
 Enveloppe budgétaire ...................................................................
 Autonomie de gestion ....................................................................
 Fonds de tiers ...............................................................................
-Fortune ..........................................................................................
+Fortune .........................................................................................
 
 74
 75
@@ -1571,7 +1578,7 @@ Dispositions transitoires et finales
 Abrogation .....................................................................................
 Mesures d’application ....................................................................
 Référendum ..................................................................................
-Promulgation et entrée en vigueur .................................................
+Promulgation et entrée en vigueur ................................................
 
 81
 82
