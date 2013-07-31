@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "451.201.00"
 title: "Règlement concernant le système de thésaurisation personnelle proposé au personnel enseignant du Conservatoire neuchâtelois"
 lang: "fr"
-version: "2007-08-27"
-source: "https://www.lexfind.ch/tolv/59329/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/59331/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11226"
 format: "pdf"
 ---
@@ -20,7 +20,8 @@ proposé au personnel enseignant du Conservatoire
 neuchâtelois1)
 
 Etat au
-27 août 2007
+er
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le Conservatoire neuchâtelois, du 27 juin 19952),
@@ -139,13 +140,10 @@ c) base fiscale
 Art. 10 L'attestation de revenu destinée à l'administration des contributions
 tient compte du salaire effectivement versé dans l'année.
 
-d) maximum admis Art. 119)
+d) maximum admis Art. 119) 1L'enseignant(e) peut librement récupérer jusqu'à quatre périodes
 par semestre
-
-1
-
-L'enseignant(e) peut librement récupérer jusqu'à quatre périodes
 par semestre. Ce nombre peut être porté à dix périodes par semestre si son
+
 taux d'activité devait fortement diminuer, à condition toutefois que le taux
 d'activité rémunéré total, y compris les autres activités liées au Conservatoire,
 ne soit pas de ce fait supérieur à celui du semestre précédent.
@@ -220,13 +218,16 @@ législation neuchâteloise.
 
 Exécution
 
-Art. 1811) Le Département de l'éducation, de la culture et des sports est
-chargé de l'application du présent règlement.
+Art. 1811) Le Département de l'éducation et de la famille est chargé de
+l'application du présent règlement.
 
 10)
 11)
 
 Teneur selon A du 19 décembre 2007 (FO 2007 N° 97) avec effet rétroactif au 27 août 2007
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
 
 3
