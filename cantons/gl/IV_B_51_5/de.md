@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "IV B/51/5"
 title: "Schulordnung der Kaufmännischen Berufsfachschule Glarus"
 lang: "de"
-version: "2008-11-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/5/versions/884/show_as_json"
+version: "2013-08-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/IV%20B/51/5/versions/1020/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6721"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Schulordnung der Kaufmännischen Berufsfachschule Glarus
 
 (Schulordnung KBS Glarus)
 
-Vom 08.09.2008 (Stand 01.11.2008)
+Vom 08.09.2008 (Stand 01.08.2013)
 
 (Erlassen von der Aufsichtskommission am 8. September 2008)
 
@@ -31,7 +31,7 @@ Vom 08.09.2008 (Stand 01.11.2008)
 
 ###### Art. 2 Absenzen
 
-<sup>1</sup> Alle Absenzen sind innerhalb von 20 Kalendertagen nach Ablauf der Abwesenheit zu entschuldigen. Der Eintrag im Absenzenheft muss vom Lehrbetrieb und gegebenenfalls von den gesetzlichen Vertretern unterschrieben sein.
+<sup>1</sup> Alle Absenzen sind innerhalb von 30 Kalendertagen nach Ablauf der Abwesenheit zu entschuldigen. Der Eintrag im Absenzenheft muss vom Lehrbetrieb und gegebenenfalls von den gesetzlichen Vertretern unterschrieben sein. \*
 
 <sup>2</sup> Für voraussehbare Absenzen ist der Schulleitung mindestens acht Tage im Voraus ein vom Lehrbetrieb und gegebenenfalls vom gesetzlichen Vertreter unterschriebenes Gesuch oder ein Aufgebot einzureichen.
 
@@ -71,7 +71,8 @@ Vom 08.09.2008 (Stand 01.11.2008)
 
 - a. Mit einer Busse von 5 Franken werden belegt: Verspätungen bis 15 Minuten, Vergessen von Schulmaterial und Hausaufgaben.
 - b. Mit einer Busse von 10 Franken werden belegt: Verspätungen über 15 Minuten, Verstösse gegen die Hausordnung.
-- c. Mit einer Busse von 15 Franken werden belegt: unentschuldigte Absenzen pro Lektion bis maximal 75 Franken pro Absenz. Die Wegweisung aus dem Unterricht gilt als unentschuldigte Absenz.
+- c. \* Mit einer Busse von 20 Franken werden belegt: unentschuldigte Absenzen pro Lektion bis maximal 80 Franken pro Absenz. Die Wegweisung aus dem Unterricht gilt als unentschuldigte Absenz.
+- c1. \* Mit einer Busse von 40 Franken werden belegt: Plagiatsversuche, Betrugsversuche bei Prüfungen.
 - d. Die Bussengelder werden auf ein separates Konto verbucht und für Schulanlässe verwendet.
 - e. Zahlungsverzüge ziehen Sanktionen nach sich.
 - f. Mit einer schriftlichen Androhung auf Verweis werden belegt: sich wiederholende kleinere und alle grösseren Verstösse gegen die Schulordnung, namentlich absichtliches Fernbleiben vom Unterricht und Stören des Unterrichts.
@@ -219,12 +220,18 @@ SBE XI/1 34
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | 08.09.2008 | 01.11.2008 | Erlass | Erstfassung | SBE XI/1 34 |
+| 04.03.2013 | 01.08.2013 | Art. 2 Abs. 1 | geändert | SBE 2013 25 |
+| 04.03.2013 | 01.08.2013 | Art. 5 Abs. 2, c. | geändert | SBE 2013 25 |
+| 04.03.2013 | 01.08.2013 | Art. 5 Abs. 2, c1. | eingefügt | SBE 2013 25 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
 | Erlass | 08.09.2008 | 01.11.2008 | Erstfassung | SBE XI/1 34 |
+| Art. 2 Abs. 1 | 04.03.2013 | 01.08.2013 | geändert | SBE 2013 25 |
+| Art. 5 Abs. 2, c. | 04.03.2013 | 01.08.2013 | geändert | SBE 2013 25 |
+| Art. 5 Abs. 2, c1. | 04.03.2013 | 01.08.2013 | eingefügt | SBE 2013 25 |
 
 [^1]: GS IV B/51/1
 [^2]: GS IV B/51/2
