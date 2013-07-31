@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "471.200"
 title: "Gesetz über Ausbildungsbeiträge"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/471.200/versions/1598/show_as_json"
+version: "2013-08-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/471.200/versions/1750/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1291"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Ausbildungsbeiträge
 
 (Stipendiengesetz, StipG)
 
-Vom 19.09.2006 (Stand 01.01.2013)
+Vom 19.09.2006 (Stand 01.08.2013)
 
 Der Grosse Rat des Kantons Aargau,
 
@@ -243,13 +243,9 @@ beschliesst:
 
 <sup>2</sup> Gegen Verfügungen und Entscheide des Regierungsrates kann beim Verwaltungsgericht Beschwerde geführt werden.
 
-# 5. Finanzierung
+# 5. … \*
 
-###### § 26 Stipendienfonds
-
-<sup>1</sup> Stipendien und Darlehen werden über den Stipendienfonds finanziert.
-
-<sup>2</sup> Der Grosse Rat bestimmt alljährlich die Einlagen.
+###### § 26 \* …
 
 # 6. Schluss- und Übergangsbestimmungen
 
@@ -293,6 +289,8 @@ Schmid
 | 06.12.2011 | 01.01.2013 | § 5 Abs. 1 | geändert | 2012/6-03 |
 | 06.12.2011 | 01.01.2013 | § 5 Abs. 2, lit. b) | geändert | 2012/6-03 |
 | 06.12.2011 | 01.01.2013 | § 5 Abs. 3 | geändert | 2012/6-03 |
+| 05.06.2012 | 01.08.2013 | Titel 5. | aufgehoben | 2013/1-09 |
+| 05.06.2012 | 01.08.2013 | § 26 | aufgehoben | 2013/1-09 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -302,6 +300,8 @@ Schmid
 | § 5 Abs. 1 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 5 Abs. 2, lit. b) | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
 | § 5 Abs. 3 | 06.12.2011 | 01.01.2013 | geändert | 2012/6-03 |
+| Titel 5. | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
+| § 26 | 05.06.2012 | 01.08.2013 | aufgehoben | 2013/1-09 |
 
 [^1]: SR 0.142.112.681
 [^2]: SR 0.632.31
