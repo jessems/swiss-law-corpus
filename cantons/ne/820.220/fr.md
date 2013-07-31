@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "820.220"
 title: "Arrêté instituant le Tribunal arbitral cantonal prévu par la loi fédérale sur l'assurance-invalidité"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/63562/fr"
+version: "2013-08-01"
+source: "https://www.lexfind.ch/tolv/63564/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12121"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ fédérale sur l'assurance-invalidité
 
 Etat au
 er
-1 janvier 2011
+1 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi fédérale sur l’assurance-invalidité (LAI), du 19 juin 19591);
@@ -102,11 +102,18 @@ présent arrêté sont transmises au Tribunal arbitral.
 
 Exécution
 
-Art. 7 1Le Département de l’économie est chargé de l’application du présent
-arrêté, qui entre en vigueur le 15 mars 2008.
+Art. 76) 1Le Département de l’économie et de l'action sociale est chargé de
+l’application du présent arrêté, qui entre en vigueur le 15 mars 2008.
 2
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+6)
+
 2
+
+La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
+attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
+er
+(FO 2013 N° 31), avec effet au 1 août 2013.
