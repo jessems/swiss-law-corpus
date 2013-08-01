@@ -4,8 +4,8 @@ sr: "0.748.127.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/481_481_499"
 title: "Mehrseitiges Abkommen vom 30. April 1956 über die Verkehrsrechte für Beförderungen im nicht regelmässigen Luftverkehr in Europa"
 lang: "de"
-version: "2009-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/481_481_499/20090319/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-481_481_499-20090319-de-pdf-a.pdf"
+version: "2013-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/481_481_499/20130802/de/pdf-a/fedlex-data-admin-ch-eli-cc-1957-481_481_499-20130802-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen in Paris am 30. April 1956
 Von der Bundesversammlung genehmigt am 4. März 19572
 In Kraft getreten am 23. Juli 1957
 
-(Stand am 19. März 2009)
+(Stand am 2. August 2013)
 
 Die unterzeichneten Regierungen,
 in der Erwägung, dass jeder der Unterzeichnerstaaten des nachstehenden Abkommens bezweckt, auf seinem Gebiet für den Ein- und Auslad von Fluggästen, Fracht
@@ -81,8 +81,7 @@ Notwendigkeit ausgeführt werden;
 
 b.
 
-Beförderungen von Fluggästen auf Flügen, welche gelegentlich und auf
-Bestellung ausgeführt werden, unter der Bedingung, dass das Fassungsvermögen des Luftfahrzeuges nicht mehr als sechs Sitze aufweist, dass das Reiseziel durch den oder die Besteller bestimmt wird, und dass kein Teil des
+Beförderungen von Fluggästen auf Flügen, welche gelegentlich und auf Bestellung ausgeführt werden, unter der Bedingung, dass das Fassungsvermögen des Luftfahrzeuges nicht mehr als sechs Sitze aufweist, dass das Reiseziel durch den oder die Besteller bestimmt wird, und dass kein Teil des
 genannten Fassungsvermögens an Dritte abgetreten wird;
 
 c.
@@ -123,8 +122,8 @@ anbelangt, jeder Vertragsstaat die Ausdehnung der Gebiete (namentlich den oder d
 in Betracht fallenden Flughäfen) frei umschreiben, diese Umschreibung jederzeit
 ändern und bestimmen, wenn diese Gebiete unter sich hinreichend direkte Verbindungen durch Luftverkehrslinien besitzen.
 Art. 3
-Die Vertragsstaaten kommen ferner überein, dass in den durch Artikel 2 nicht
-gedeckten Fällen, in denen für die in Artikel 5 Absatz 2 des Abkommens vorgesehenen Beförderungen des nicht regelmässigen Verkehrs eine vorgängig einzuholende
+Die Vertragsstaaten kommen ferner überein, dass in den durch Artikel 2 nicht gedeckten Fällen, in denen für die in Artikel 5 Absatz 2 des Abkommens vorgesehenen
+Beförderungen des nicht regelmässigen Verkehrs eine vorgängig einzuholende
 Bewilligung verlangt wird, das Erfordernis dieser Bewilligung und die zu deren
 Erwerb zu erfüllenden Bedingungen durch den betreffenden Vertragsstaat bekanntgegeben werden, welcher hiefür in einer Verordnung folgendes regelt:
 a.
@@ -135,8 +134,7 @@ sich um eine grössere Reihe von Beförderungen handelt;
 
 b.
 
-die Luftfahrtbehörde des Vertragsstaates, an welche diese Auskünfte (allenfalls mit dem Gesuch) ohne Benützung des diplomatischen Weges direkt
-gerichtet werden können;
+die Luftfahrtbehörde des Vertragsstaates, an welche diese Auskünfte (allenfalls mit dem Gesuch) ohne Benützung des diplomatischen Weges direkt gerichtet werden können;
 
 c.
 
@@ -151,8 +149,7 @@ des Vertragsstaates und für den Abflug von diesem Gebiet,
 
 Art. 4
 1. Wenn zwischen den Vertragsstaaten hinsichtlich der Auslegung oder Anwendung
-dieses Abkommens eine Meinungsverschiedenheit entsteht, werden sich diese
-bemühen, sie zuerst auf dem Wege direkter Verhandlungen beizulegen.
+dieses Abkommens eine Meinungsverschiedenheit entsteht, werden sich diese bemühen, sie zuerst auf dem Wege direkter Verhandlungen beizulegen.
 2. a.
 
 Wenn die beteiligten Staaten nach Verhandlungen nicht zu einer Verständigung gelangen, können sie vereinbaren, die Meinungsverschiedenheit zur
@@ -166,8 +163,7 @@ b.
 Luftfahrt
 
 Wenn sich nach einer Frist von einem Monat, nachdem ein Staat dem andern
-von seiner Absicht Kenntnis gab, sich an eine solche schiedsrichterliche
-Instanz zu wenden, die beiden Staaten über den Grundsatz einer schiedsgerichtlichen Erledigung nicht einigen, oder wenn die beiden Staaten nach Ablauf von drei Monaten, nachdem die Unterbreitung der Meinungsverschiedenheit vor ein Schiedsgericht zwar angenommen wurde, aber die beiden Staaten sich über die Zusammensetzung des Schiedsgerichtes oder die
+von seiner Absicht Kenntnis gab, sich an eine solche schiedsrichterliche Instanz zu wenden, die beiden Staaten über den Grundsatz einer schiedsgerichtlichen Erledigung nicht einigen, oder wenn die beiden Staaten nach Ablauf von drei Monaten, nachdem die Unterbreitung der Meinungsverschiedenheit vor ein Schiedsgericht zwar angenommen wurde, aber die beiden Staaten sich über die Zusammensetzung des Schiedsgerichtes oder die
 Person des Schiedsrichters nicht verständigen konnten, so kann jeder beteiligte Vertragsstaat die Meinungsverschiedenheit dem Rat der Internationalen
 Zivilluftfahrtorganisation unterbreiten. Ein Mitglied des Rates kann bei der
 Prüfung einer Meinungsverschiedenheit durch den Rat, an der es beteiligt ist,
@@ -248,13 +244,13 @@ Ratifikation durch die in der genannten Versammlung festgelegte Anzahl der Vertr
 Luftfahrt
 
 Art. 11
-Dieses Abkommen findet auf alle Gebiete im Mutterland der Vertragsstaaten
-Anwendung. Ausgenommen sind die entfernten Inseln im Atlantischen Ozean und
-die Inseln mit halb-souveränem Status, für die jeder Vertragsstaat bei der Hinterlegung seiner Ratifikations- oder Beitrittsurkunde erklären kann, dass dieses Abkommen keine Anwendung finde.
+Dieses Abkommen findet auf alle Gebiete im Mutterland der Vertragsstaaten Anwendung. Ausgenommen sind die entfernten Inseln im Atlantischen Ozean und die
+Inseln mit halb-souveränem Status, für die jeder Vertragsstaat bei der Hinterlegung
+seiner Ratifikations- oder Beitrittsurkunde erklären kann, dass dieses Abkommen
+keine Anwendung finde.
 Zu Urkund dessen haben die gehörig ermächtigten Unterzeichneten im Namen ihrer
 Regierung ihre Unterschrift hingesetzt.
-Geschehen zu Paris, am dreissigsten Tag des Monats April des Jahres eintausendneunhundertsechsundfünfzig, in zweifacher Ausfertigung, in englischer, französischer und spanischer Sprache, welche in gleicher Weise gültig sind. Dieses
-Abkommen wird bei der Internationalen Zivilluftfahrtorganisation hinterlegt, welche
+Geschehen zu Paris, am dreissigsten Tag des Monats April des Jahres eintausendneunhundertsechsundfünfzig, in zweifacher Ausfertigung, in englischer, französischer und spanischer Sprache, welche in gleicher Weise gültig sind. Dieses Abkommen wird bei der Internationalen Zivilluftfahrtorganisation hinterlegt, welche
 davon entsprechende beglaubigte Abschriften allen Mitgliedstaaten der Organisation
 zustellen wird.
 
@@ -265,7 +261,7 @@ zustellen wird.
 Verkehrsrechte für Beförderungen
 im nicht regelmässigen Luftverkehr in Europa
 
-Geltungsbereich des Abkommens am 19. März 20094
+Geltungsbereich am 2. August 20134
 Vertragsstaaten
 
 Ratifikation
@@ -283,7 +279,6 @@ Irland
 Island
 Kroatien
 Luxemburg
-Mazedonien
 Moldau
 Niederlandea
 Norwegen
@@ -313,8 +308,6 @@ Kanalinseln
 2. Juli
 1999 B
 23. Dezember 1963
-23. August
-2002 B
 23. Dezember 1998 B
 20. Januar
 1958
@@ -354,7 +347,6 @@ Kanalinseln
 1999
 23. März
 1964
-23. November 2002
 23. März
 1999
 20. April
@@ -389,8 +381,7 @@ und Azoren.
 
 4
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 1972 1586, 2009 2549 und 2013 2665. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 7
 

@@ -4,8 +4,8 @@ sr: "0.748.127.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/481_481_499"
 title: "Accordo multilaterale del 30 aprile 1956 concernente i diritti commerciali per i trasporti aerei non regolari in Europa"
 lang: "it"
-version: "2009-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/481_481_499/20090319/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-481_481_499-20090319-it-pdf-a.pdf"
+version: "2013-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/481_481_499/20130802/it/pdf-a/fedlex-data-admin-ch-eli-cc-1957-481_481_499-20130802-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,17 +20,17 @@ Conchiuso a Parigi il 30 aprile 1956
 Approvato dall’Assemblea federale il 4 marzo 19572
 Entrato in vigore il 23 luglio 1957
 
-(Stato 19 marzo 2009)
+(Stato 2 agosto 2013)
 
 I Governi sottoscritti
 considerato che ciascuno degli Stati partecipanti all’accordo qui appresso si propone
 di ammettere liberamente sul suo territorio, per imbarcare o sbarcare traffico, gli
-aeromobili effettuanti trasporti intraeuropei commerciali non regolari che non pregiudicano i suoi servizi regolari,
+aeromobili effettuanti trasporti intraeuropei commerciali non regolari che non pregiudicano i suoi servizi regolari;
 considerato come soddisfacente il regime che le disposizioni del primo capoverso
 dell’articolo 5 della convenzione relativa alla navigazione aerea civile internazionale, firmata a Chicago, il 7 dicembre 19443 e denominata qui di seguito «convenzione», riservano ai voli internazionali degli aeromobili privati e degli aeromobili
 effettuanti trasporti commerciali non regolari che penetrano nel territorio degli Stati
 partecipanti alla convenzione, li attraversano in transito senza scalo o vi effettuano
-scali non commerciali, e
+scali non commerciali; e
 desiderosi di conchiudere un accordo più esteso sul diritto che il secondo capoverso
 dell’articolo 5 della convenzione accorda ai loro aeromobili commerciali d’imbarcare passeggeri, merci o corriere, quando questi aeromobili effettuano trasporti
 internazionali mediante rimunerazione o in esecuzione a un contratto di locazione o
@@ -53,7 +53,7 @@ RU 1957 499; FF 1956 II 534 881 ediz. franc. 1956 II 520 861 ediz. ted.
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
 Raccolta.
 2
-DF del 4 marzo 1957 (RU 1957 443)
+DF del 4 mar. 1957 (RU 1957 443).
 3
 RS 0.748.0
 
@@ -248,7 +248,7 @@ copie certificate conformi a tutti gli Stati membri dell’Organizzazione.
 
 Aviazione
 
-Campo d'applicazione il 19 marzo 20094
+Campo d’applicazione il 2 agosto 20134
 Stati partecipanti
 
 Ratifica
@@ -265,7 +265,6 @@ Germania
 Irlanda
 Islanda
 Lussemburgo
-Macedonia
 Moldova
 Norvegia
 Paesi Bassia
@@ -290,7 +289,6 @@ Ungheria
 2 agosto
 25 settembre
 23 dicembre
-23 agosto
 23 dicembre
 5 agosto
 20 gennaio
@@ -303,6 +301,13 @@ Ungheria
 2 aprile
 4 novembre
 16 novembre
+
+a
+b
+
+4
+
+6
 
 Entrata in vigore
 
@@ -317,7 +322,6 @@ Entrata in vigore
 1961
 1961
 1963
-2002 A
 1998 A
 1957
 1958
@@ -342,7 +346,6 @@ Entrata in vigore
 2 novembre
 25 dicembre
 23 marzo
-23 novembre
 23 marzo
 5 novembre
 20 aprile
@@ -367,7 +370,6 @@ Entrata in vigore
 1961
 1961
 1964
-2002
 1999
 1957
 1958
@@ -381,14 +383,10 @@ Entrata in vigore
 1959
 1994
 
-a Per il Regno in Europa.
-b L’Acc. s’applica unicamente al territorio metropolitano, ad esclusione delle isole
+Per il Regno in Europa.
+L’Acc. s’applica unicamente al territorio metropolitano, ad esclusione delle isole adiacenti
+di Madera e delle Azzorre.
 
-adiacenti di Madera e delle Azzorre
-
-4
-
-6
-
+RU 1972 1791, 2009 2549 e 2013 2665.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).

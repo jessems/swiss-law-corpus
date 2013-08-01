@@ -4,8 +4,8 @@ sr: "0.748.127.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1957/481_481_499"
 title: "Accord multilatéral du 30 avril 1956 sur les droits commerciaux pour les transports aériens non réguliers en Europe"
 lang: "fr"
-version: "2009-03-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/481_481_499/20090319/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1957-481_481_499-20090319-fr-pdf-a.pdf"
+version: "2013-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1957/481_481_499/20130802/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1957-481_481_499-20130802-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,10 +17,10 @@ Accord multilatéral
 sur les droits commerciaux pour les transports aériens
 non réguliers en Europe
 Conclu à Paris le 30 avril 1956
-Approuvé par l'Assemblée fédérale le 4 mars 19571
+Approuvé par l’Assemblée fédérale le 4 mars 19571
 Entré en vigueur le 23 juillet 1957
 
-(Etat le 19 mars 2009)
+(Etat le 2 août 2013)
 
 Les Gouvernements soussignés,
 considérant que chacun des Etats parties à l’Accord ci-après a pour objectif
@@ -47,6 +47,8 @@ exploité par un ressortissant d’un des Etats contractants, dûment habilité 
 cet effet par l’autorité nationale compétente de cet Etat,
 
 lorsque cet aéronef effectue, dans les territoires auxquels s’applique le présent Accord aux termes de l’art. 11, des transports internationaux contre rémunération ou en
+exécution d’un contrat de location ou d’affrètement, en dehors des services aériens
+internationaux réguliers.
 RO 1957 481; FF 1956 II 534 881
 1
 AF du 4 mars 1957 (RO 1957 425)
@@ -59,8 +61,6 @@ RS 0.748.0
 
 Aviation
 
-exécution d’un contrat de location ou d’affrètement, en dehors des services aériens
-internationaux réguliers.
 Art. 2
 1. Les Etats contractants conviennent d’admettre librement sur leurs territoires
 respectifs, pour embarquer ou débarquer du trafic, les aéronefs mentionnés à l’art. 1
@@ -112,14 +112,15 @@ Art. 3
 Les Etats contractants conviennent en outre que dans les cas non couverts par l’art. 2
 où ils exigeraient l’observation de réglementations, conditions ou restrictions pour
 les transports aériens non réguliers visés à l’al. 2 de l’art. 5 de la convention, les
+clauses de telles réglementations, conditions ou restrictions seront prescrites par
+l’Etat contractant intéressé, qui publiera un règlement indiquant:
+
 2
 
 Droits commerciaux pour les transports non réguliers en Europe
 
 0.748.127.2
 
-clauses de telles réglementations, conditions ou restrictions seront prescrites par
-l’Etat contractant intéressé, qui publiera un règlement indiquant:
 a.
 
 le délai dans lequel les renseignements éventuels (avec une demande
@@ -172,6 +173,8 @@ internationale de Justice.
 du par. 2 du présent article.
 4. Si un Etat contractant ne se conforme pas à une décision rendue en vertu du par. 2
 du présent article, les autres Etats contractants peuvent restreindre, suspendre ou
+révoquer tous droits octroyés en vertu du présent Accord, tant que cet Etat ne s’y
+sera pas conformé.
 
 3
 
@@ -179,8 +182,6 @@ du présent article, les autres Etats contractants peuvent restreindre, suspendr
 
 Aviation
 
-révoquer tous droits octroyés en vertu du présent Accord, tant que cet Etat ne s’y
-sera pas conformé.
 Art. 5
 1. Le présent Accord sera ouvert à la signature des Etats membres de la Commission
 européenne de l’Aviation civile.
@@ -209,20 +210,20 @@ Art. 9
 l’Aviation:
 a.
 
-4
-
 le dépôt de tout instrument de ratification ou d’adhésion et la date de ce dépôt, dans les trente jours qui suivent ce dépôt;
 
-Droits commerciaux pour les transports non réguliers en Europe
-
 b.
-
-0.748.127.2
 
 la réception de toute notification de dénonciation et la date de réception,
 dans les trente jours qui suivent cette réception.
 
 2. Le Secrétaire général de l’Organisation de l’Aviation civile internationale notifiera également au Président et aux Etats membres de la Commission européenne de
+4
+
+Droits commerciaux pour les transports non réguliers en Europe
+
+0.748.127.2
+
 l’Aviation civile la date à laquelle l’Accord entrera en vigueur conformément aux
 dispositions du par. 1 de l’art. 6.
 Art. 10
@@ -244,7 +245,6 @@ statut est semi-indépendant et à l’égard desquelles tout Etat contractant p
 que le présent Accord ne s’applique pas.
 En foi de quoi, les soussignés, dûment autorisés, ont apposé leur signature au nom de
 leur gouvernement.
-
 Fait à Paris, le trentième jour du mois d’avril de l’année mil neuf cent cinquante-six,
 en double exemplaire, en anglais, français et espagnol, chacun de ces textes faisant
 également foi. Le présent Accord sera déposé auprès de l’Organisation de l’Aviation
@@ -257,7 +257,7 @@ Etats membres de l’Organisation.
 
 Aviation
 
-Champ d'application le 19 mars 20093
+Champ d’application le 19 mars 20093
 Etats parties
 
 Ratification
@@ -276,11 +276,10 @@ Hongrie
 Irlande
 Islande
 Luxembourg
-Macédoine
 Moldova
 Norvège
-Pays-Basa
-Portugalb
+Pays-Bas a
+Portugal b
 Royaume-Uni
 Ile de Man
 Iles de la Manche
@@ -301,7 +300,6 @@ Turquie
 2 août
 25 septembre
 23 décembre
-23 août
 23 décembre
 5 août
 20 janvier
@@ -335,7 +333,6 @@ Entrée en vigueur
 1961
 1961
 1963
-2002 A
 1998 A
 1957
 1958
@@ -360,7 +357,6 @@ Entrée en vigueur
 2 novembre
 25 décembre
 23 mars
-23 novembre
 23 mars
 5 novembre
 20 avril
@@ -385,7 +381,6 @@ Entrée en vigueur
 1961
 1961
 1964
-2002
 1999
 1957
 1958
@@ -398,8 +393,8 @@ Entrée en vigueur
 1959
 
 Pour le Royaume en Europe.
-L'accord ne vaut que pour le territoire de la métropole, sans les îles adjacentes de Madère
+L’accord ne vaut que pour le territoire de la métropole, sans les îles adjacentes de Madère
 et des Açores
 
-Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 1972 1619, 2009 2549, 2013 2665. Une version du champ d’application mise à jour
+est publiée sur le site web du DFAE (www.dfae.admin.ch/traites).
