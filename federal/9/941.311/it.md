@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/50/363_375_420"
 title: "Ordinanza dell'8 maggio 1934 sul controllo del commercio in metalli preziosi e in lavori di metalli preziosi (Ordinanza sul controllo dei metalli preziosi, OCMP)"
 short: "OCMP"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/363_375_420/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-363_375_420-20100701-it-pdf-a.pdf"
+version: "2013-08-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/50/363_375_420/20130802/it/pdf-a/fedlex-data-admin-ch-eli-cc-50-363_375_420-20130802-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e in lavori di metalli preziosi
 941.311
 
 (Ordinanza sul controllo dei metalli preziosi, OCMP)1
-dell’8 maggio 1934 (Stato 1° luglio 2010)
+dell’8 maggio 1934 (Stato 2 agosto 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 59 della legge federale del 20 giugno 19332 sul controllo del
@@ -45,13 +45,8 @@ c.
 dare istruzioni al Dipartimento federale delle finanze, in quanto quest’ultimo non abbia da decidere esso stesso in base alla
 legge;
 
-d.
-
-...5
-
-e.
-
-...6
+d.5 ...
+e.6 ...
 
 RU 50 420 e CS 10 147
 1
@@ -65,11 +60,11 @@ Ora: conformemente all’art. 4 del R dei funzionari (1) del 10 nov. 1959 (RU 19
 4
 Nuova denominazione giusta l’art. 1 del DCF del 23 apr. 1980 concernente l’adattamento
 delle disposizioni di diritto federale alle nuove denominazioni dei dipartimenti e uffici
-(non pubblicato). Di tale modifica è tenuto conto in tutto il presente testo.
+(non pubblicato). Di tale mod. è tenuto conto in tutto il presente testo.
 5
 Concerneva l’art. 54 cpv. 1 e 2 della L, ora abrogato.
 6
-Abrogata dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Abrogata dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 
 1
 
@@ -159,7 +154,8 @@ preventivi e i conti annuali degli uffici di controllo (art. 19 cpv.
 
 [CS 1 570; RU 1948 305, 1949 I 136 857 II 1767. RU 1952 677 art. 76 cpv. 2].
 Vedi ora la L del 24 mar. 2000 sul personale federale (RS 172.220.1).
-Per. abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Per. abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995
+(RU 1995 3113).
 
 941.311
 
@@ -285,7 +281,7 @@ hanno istituiti. Il Cantone risponde del disavanzo d’esercizio a cui il
 
 4
 
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 
 Metalli preziosi. O
 
@@ -395,7 +391,7 @@ coll’ufficio centrale e pubblicate.
 
 6
 
-Abrogati dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
 
@@ -463,7 +459,7 @@ persone provviste del diploma federale di saggiatore.
 siede le qualità personali richieste per questa funzione e ha superato
 l’esame federale.
 
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 
 7
 
@@ -524,9 +520,9 @@ Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 199
 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2219).
-Attualmente «di quattro anni» (art. 8g cpv. 1 dell'O del 25 nov. 1998 sull'organizzazione
-del Governo e dell'Amministrazione (RS 172.010.1).
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Attualmente «di quattro anni» (art. 8g cpv. 1 dell’O del 25 nov. 1998 sull’organizzazione
+del Governo e dell’Amministrazione (RS 172.010.1).
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
 
@@ -594,8 +590,8 @@ chiare ufficialmente lavori di metalli preziosi.33
 32
 33
 
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
@@ -686,6 +682,7 @@ segnalarle immediatamente all’Ufficio centrale. Se sospetta l’autore
 d’aver commesso un altro atto illecito, egli ne avvertirà l’autorità di
 polizia o l’autorità giudiziaria competente.
 Art. 3239
+...
 
 5. ...
 
@@ -721,10 +718,10 @@ pure la tenuta dei registri e dei libri dei saggiatori del commercio nonché il 
 41
 42
 
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
-Quarto per. abrogato dal n. IV 82 dell'O del 22 ago. 2007 concernente l'aggiornamento
+Quarto per. abrogato dal n. IV 82 dell’O del 22 ago. 2007 concernente l’aggiornamento
 formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
@@ -909,8 +906,8 @@ b.
 le combinazioni di colori delle leghe metalliche nei lavori misti
 e plurimetallici.
 
-Capo terzo:48 Indicazione del titolo, designazioni e
-menzioni.
+Capo terzo:48
+Indicazione del titolo, designazioni e menzioni.
 Art. 45
 Eccezioni
 
@@ -1491,15 +1488,16 @@ commercio.
 2 La pubblicazione comprende il numero di controllo, la riproduzione
 
 del marchio, i dati relativi al titolare, nonché la data della registrazione.
-3 La pubblicazione dei marchi collettivi deve inoltre contenere i nume-
 
-ri degli aventi diritto.
 21
 
 941.311
 
 Commercio
 
+3 La pubblicazione dei marchi collettivi deve inoltre contenere i nume-
+
+ri degli aventi diritto.
 4 Vengono parimenti pubblicate modificazioni e radiazioni.
 
 Art. 76 a 80
@@ -1620,7 +1618,7 @@ Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 199
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
 Introdotto dal n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995 (RU 1995 3113).
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
 
@@ -1645,6 +1643,10 @@ titolo
 2 L’Ufficio centrale determina i metodi di saggio applicabili.
 
 Art. 9264
+...
+
+a. ...
+
 Art. 9365
 b. Modo di
 prelevamento
@@ -1683,16 +1685,15 @@ paragone68
 
 1 Gli oggetti con ornamenti fragili, la gioielleria, gli smalti o le deco-
 
-razioni dai quali non è possibile prelevare una quantità di metallo sufficiente per un saggio analitico, possono essere saggiati con la pietra di
-paragone.
+razioni dai quali non è possibile prelevare una quantità di metallo suf-
 
-Abrogati dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
@@ -1702,6 +1703,8 @@ Metalli preziosi. O
 
 941.311
 
+ficiente per un saggio analitico, possono essere saggiati con la pietra di
+paragone.
 2 Le casse d’orologio ed altri lavori pei quali il saggio con la pietra di
 
 paragone darebbe un risultato dubbio sono sottoposte al saggio analitico.
@@ -1748,6 +1751,10 @@ il titolo è
 contestato
 a. Controperizia
 
+69
+70
+71
+
 1 L’Ufficio
 
 centrale ordina la controperizia per i lavori consegnati
@@ -1756,23 +1763,9 @@ centrale ordina la controperizia per i lavori consegnati
 2 La controperizia è eseguita dagli organi dell’Ufficio centrale o in casi
 
 eccezionali da un altro ufficio di controllo.71
-Art. 10172
-
-b. Genere della
-verificazione
-
-69
-70
-71
-72
-
-1 Per la controperizia sono applicabili gli articoli 93 e 95.
-2 L’Ufficio centrale fissa i metodi di saggio applicabili.
 
 Nuovo testo giusta l’art. 21 dell’O del 17 ago. 2005 sulla tariffa del controllo dei metalli
-preziosi (RU 2005 4317).
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
+preziosi, in vigore il 1° set. 2005 (RU 2005 4317).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
@@ -1784,12 +1777,20 @@ Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 199
 
 Commercio
 
-Art. 102
+Art. 10172
+b. Genere della
+verificazione
+
+1 Per la controperizia sono applicabili gli articoli 93 e 95.
+
 c. Lavori trovati
 conformi
 
 1 Se dalla controperizia risulta che i lavori o le indicazioni di titolo
 
+2 L’Ufficio centrale fissa i metodi di saggio applicabili.
+
+Art. 102
 apposte sono conformi al titolo legale, l’Ufficio centrale invita l’ufficio di controllo a eseguire la marchiatura dei lavori.
 2 I lavori sono rimandati all’ufficio di controllo che li marchia senza
 
@@ -1830,6 +1831,23 @@ renderanno inservibili solo esse.
 3 Restano riservate le disposizioni sulla responsabilità dei funzionari e
 
 dei saggiatori in caso di distruzione ingiustificata di un lavoro.
+
+72
+73
+74
+
+26
+
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+
+Metalli preziosi. O
+
+941.311
+
 Art. 106
 4. Misure
 dell’Ufficio
@@ -1839,11 +1857,6 @@ riguarda il
 marchio
 d’artefice
 
-73
-74
-
-26
-
 1 Quando la contestazione riguarda il marchio d’artefice, l’Ufficio cen-
 
 trale fa un’inchiesta.
@@ -1851,15 +1864,6 @@ trale fa un’inchiesta.
 
 dell’articolo 47 della legge, la merce è sequestrata ed è sporta querela
 penale.
-
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-
-Metalli preziosi. O
-
-941.311
-
 3 Se la contestazione risulta fondata, senza che si possa ammettere una
 
 frode, l’Ufficio centrale infligge un’ammenda al richiedente e lo invita
@@ -1902,28 +1906,10 @@ sono indicate nel numero 1 dell’allegato.
 2 I segni distintivi degli uffici di controllo sono indicati nel numero 3
 
 dell’allegato.
-Art. 110 a 11277
-Art. 113
-b. Fornitura
-del marchio
-ufficiale78
 
 75
 76
-77
-78
-79
 
-1 I marchi ufficiali sono forniti agli uffici di controllo da parte dell’Uf-
-
-ficio centrale. Gli uffici di controllo cantonali pagano il prezzo di
-costo.79
-
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-Abrogati dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
@@ -1935,6 +1921,16 @@ Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 199
 
 Commercio
 
+Art. 110 a 11277
+Art. 113
+b. Fornitura
+del marchio
+ufficiale78
+
+1 I marchi ufficiali sono forniti agli uffici di controllo da parte dell’Uf-
+
+ficio centrale. Gli uffici di controllo cantonali pagano il prezzo di
+costo.79
 2 I marchi originali e matrici che servono alla confezione dei marchi
 
 sono conservati sotto chiave dall’Ufficio centrale.
@@ -1976,37 +1972,42 @@ sibile all’indicazione del titolo e al marchio d’artefice.
 
 getto marchiato. L’Ufficio centrale può designare il punto in cui il
 marchio ufficiale deve essere apposto.
+77
+78
+79
+80
+81
+82
+83
+
+28
+
+Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+
+Metalli preziosi. O
+
+941.311
+
 3 Se su una cassa d’orologio tutte le designazioni sono apposte all’in-
 
 terno, almeno un’indicazione del titolo deve essere visibile all’esterno.
 Art. 117a84
 4. Contratto
 
-80
-81
-82
-83
-84
-
-28
-
 1 Con
 
 il fabbricante può essere stipulato un contratto scritto, che
 l’autorizzi ad apporre personalmente, o a far apporre dal proprio personale, il marchio ufficiale al proprio domicilio e con le proprie infrastrutture.
-
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-Introdotto dall’art. 21 dell’O del 17 ago. 2005 sulla tariffa del controllo dei metalli preziosi
-(RU 2005 4317).
-
-Metalli preziosi. O
-
-941.311
 
 2 La marchiatura ufficiale si svolge sotto la sorveglianza dell’ufficio di
 
@@ -2049,25 +2050,21 @@ Art. 122
 impronte sono
 cancellate
 
-1 Quando la finitura o la pulitura d’un lavoro abbia cancellato o dete-
-
-riorato un marchio, si dovrà domandare all’ufficio di controllo che l’ha
-apposto che proceda a una nuova marchiatura.
-2 Se è provato che i pezzi che si presentano per una nuova marchiatura
-
-sono già stati marchiati, si procederà alla marchiatura senza saggiarli
-un’altra volta. In mancanza di questa prova, dovrà essere fatto un
-nuovo saggio.
-3 Sono applicabili per analogia le prescrizioni degli articoli 84 a 120.
-4 Per la nuova marchiatura senza saggio non si riscuote alcuna tassa.
-
+84
 85
 86
 87
 
+1 Quando la finitura o la pulitura d’un lavoro abbia cancellato o dete-
+
+riorato un marchio, si dovrà domandare all’ufficio di controllo che l’ha
+apposto che proceda a una nuova marchiatura.
+
+Introdotto dall’art. 21 dell’O del 17 ago. 2005 sulla tariffa del controllo dei metalli
+preziosi, in vigore il 1° set. 2005 (RU 2005 4317).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
-Abrogati dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
 
@@ -2076,6 +2073,14 @@ Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 199
 941.311
 
 Commercio
+
+2 Se è provato che i pezzi che si presentano per una nuova marchiatura
+
+sono già stati marchiati, si procederà alla marchiatura senza saggiarli
+un’altra volta. In mancanza di questa prova, dovrà essere fatto un
+nuovo saggio.
+3 Sono applicabili per analogia le prescrizioni degli articoli 84 a 120.
+4 Per la nuova marchiatura senza saggio non si riscuote alcuna tassa.
 
 Art. 12388
 VIII. Conservazione dei
@@ -2106,8 +2111,6 @@ prima di essere stati sottoposti al controllo e alla marchiatura ufficiale.
 91
 92
 93
-94
-95
 
 30
 
@@ -2127,6 +2130,19 @@ c.
 Scambio di lettere del 30 ottobre 193593 tra la Svizzera e la
 Spagna concernente la punzonatura dei metalli preziosi;
 
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+RS 0.941.31
+RS 0.941.316.3
+RS 0.941.333.2
+
+941.311
+
+Metalli preziosi. O
+
 d.
 
 Convenzione del 2 giugno 198794 tra il Consiglio federale
@@ -2136,25 +2152,14 @@ in metalli preziosi;
 e.
 
 Convenzione del 15 gennaio 197095 tra la Confederazione
-Svizzera e la Repubblica italiana relativa al riconoscimento reciproco dei marchi impressi sui lavori in metalli preziosi.
+Svizzera e la Repubblica italiana relativa al riconoscimento reciproco dei marchi impressi sui lavori in metalli preziosi;
 
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-Abrogati dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-RS 0.941.31
-RS 0.941.316.3
-RS 0.941.333.2
-RS 0.941.334.91
-RS 0.941.345.4
-
-941.311
-
-Metalli preziosi. O
-
-Art. 12796
-Art. 12897
+f.96 Convenzione del 14 dicembre 201197 tra il Consiglio federale
+della Confederazione Svizzera e il Governo della Federazione
+Russa relativa al riconoscimento reciproco dei marchi ufficiali
+impressi sui lavori di metalli preziosi dell’industria orologiera.
+Art. 12798
+Art. 12899
 2. Eccezioni
 
 Anche se non sono conformi alle disposizioni della legge, i seguenti
@@ -2176,7 +2181,7 @@ d.
 regali, ricordi, ecc. indirizzati da privati a privati o inviati su
 domanda di privati;
 
-e.98 merci importate nel traffico turistico destinate esclusivamente
+e.100 merci importate nel traffico turistico destinate esclusivamente
 all’uso personale dell’importatore o per regalo;
 f.
 
@@ -2186,15 +2191,40 @@ g.
 
 doni di fedeltà di ditte ai loro collaboratori.
 
-Art. 12999
+Art. 129101
 3. Procedura
 a. Uffici di
 sdoganamento
 
 La Direzione generale delle dogane decide da quali uffici doganali
 possono essere importati i lavori soggetti alla legge.
-Art. 130100
 
+94
+95
+96
+97
+98
+99
+
+RS 0.941.334.91
+RS 0.941.345.4
+Introdotta dal n. I dell’O del 2 nov. 2011, in vigore dal 2 ago. 2013 (RU 2013 2345).
+RS 0.941.366.5
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+100 Nuovo testo giusta il n. 62 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+101 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+
+31
+
+941.311
+
+Commercio
+
+Art. 130102
 b. Dichiarazione
 d’importazione
 
@@ -2206,35 +2236,11 @@ dell’importazione e notificati all’ufficio di controllo competente.
 2 Le casse d’orologio e gli orologi, soggetti alla marchiatura ufficiale,
 
 devono essere presentati all’ufficio di controllo competente accompagnati da una domanda di marchiatura.
-Art. 131101
+Art. 131103
 c. Sdoganamento 1 Al momento del controllo dei lavori importati, gli uffici di controllo
 
 possono effettuare le verifiche analitiche necessarie. Gli articoli 43
 capoverso 6 e 91–96 sono applicabili.
-
-96
-97
-
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-98
-Nuovo testo giusta il n. 62 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-99
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-100 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-101 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-
-31
-
-941.311
-
-Commercio
-
 2 Se la verifica permette di accertare una frode, il lavoro è sequestrato
 
 e messo a disposizione dell’Ufficio centrale ai fini della presentazione
@@ -2246,63 +2252,67 @@ contestazione.
 4 I lavori conformi alle prescrizioni sono spediti senza indugio e senza
 
 spese al destinatario.
-Art. 132 e 133102
-Art. 134103
+Art. 132 e 133104
+Art. 134105
 4. Importazione
 temporanea
 
 I campioni di lavori importati temporaneamente ai sensi dell’articolo
 20 capoverso 5 della legge non devono essere conformi alle prescrizioni legali. Per garantire che siano riesportati o messi in regola, può
 essere richiesto un deposito di garanzia.
-Art. 135104
+Art. 135106
 
 II. Esportazione
 1. Designazione
 dei lavori
 
+102
+103
+104
+105
+106
+
+32
+
 1 I lavori destinati all’esportazione possono essere muniti soltanto delle
 
 designazioni prescritte o usuali nel Paese di destinazione, a condizione
 che la loro composizione corrisponda effettivamente a tali designazioni.
+
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+
+Metalli preziosi. O
+
+941.311
+
 2 Per attestare indicazioni del titolo secondo le prescrizioni del Paese
 
 di destinazione (art. 21 cpv. 3 della L) è utilizzato il marchio ufficiale
 (marchio di garanzia) di cui al numero 1 dell’allegato.
-Art. 136105
+Art. 136107
 2. Procedura
 a. Uffici
 doganali
 
 La Direzione generale delle dogane decide da quali uffici doganali
 possono essere esportati i lavori soggetti alla legge
-Art. 137106
+Art. 137108
 
 b. Dichiarazione
 d’esportazione
 
-102
-103
-
 I lavori soggetti alla legge devono essere dichiarati al momento
 dell’esportazione e notificati all’ufficio di controllo competente.
+Art. 138109
 
-Abrogati dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-104 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-105 Nuovo testo giusta il n. 62 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-106 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-
-32
-
-Metalli preziosi. O
-
-941.311
-
-Art. 138107
 c. Esportazione
 di casse
 d’orologio non
@@ -2314,7 +2324,7 @@ sono spedite temporaneamente all’estero per esservi controllate e marchiate de
 2 Per garantire la reimportazione, può essere richiesto un deposito di
 
 garanzia.
-Art. 139108
+Art. 139110
 d. Sdoganamento
 
 Per il controllo all’esportazione dei lavori soggetti alla legge è applicabile l’articolo 131.
@@ -2326,14 +2336,40 @@ delle disposizioni legali
 concernenti
 l’importazione
 
-1 ...109
+107
+108
+109
+110
+111
+112
+
+1 ...111
 2 Invece, i lavori che non sono stati introdotti nella circolazione interna
 
 libera e sono rimasti sotto la vigilanza doganale, ma saranno rispediti,
 non tassati, all’estero con titoli di trasporto svizzeri, non possono
 essere ammessi all’esportazione se non quando siano adempite le
 condizioni richieste per l’importazione (art. 126–128; art. 22 cpv. 2
-della legge).110
+della legge).112
+
+Nuovo testo giusta il n. 62 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+Abrogato dal n. I dell’O del 17 feb. 1993, con effetto dal 1° apr. 1995 (RU 1993 984).
+Nuovo testo giusta il n. 62 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
+
+33
+
+941.311
+
+Commercio
+
 3 Per stabilire se queste condizioni sono adempite, si applicano per
 
 analogia gli articoli 129 a 132.
@@ -2346,59 +2382,19 @@ in un deposito
 
 un deposito franco doganale possono, durante il tempo in cui vi restano, essere muniti, per l’esportazione, delle indicazioni di titolo, marchi
 d’artefice e menzioni, prescritti dagli articoli 6–9 della legge o essere
-assoggettati al controllo e alla marchiatura ufficiale.111
+assoggettati al controllo e alla marchiatura ufficiale.113
 2 Sono applicabili per analogia le disposizioni degli articoli 129 a 132.
 
-107
-108
-109
-110
-111
-
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-Abrogato dal n. I dell’O del 17 feb. 1993 (RU 1993 984).
-Nuovo testo giusta il n. 62 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-Nuovo testo giusta il n. 62 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
-1° mag. 2007 (RU 2007 1469).
-
-33
-
-941.311
-
-Commercio
-
 Capo settimo: ...
-Art. 142 a 144112
-Art. 144a e 144b 113
-Art. 145 e 146114
-Art. 147115
-Art. 148 a 152116
-Art. 153117
-Art. 154 a 161118
-Art. 162 e 163119
+Art. 142 a 144114
+Art. 144a e 144b 115
+Art. 145 e 146116
+Art. 147117
+Art. 148 a 152118
+Art. 153119
+Art. 154 a 161120
+Art. 162 e 163121
 
-Capo ottavo: Fabbricazione di prodotti della fusione
-Art. 164120
-I. Definizione
-del carattere
-industriale
-
-1 È considerata industriale la fabbricazione di prodotti della fusione a
-
-scopo di rivendita o per conto di terzi.
-2 Non è considerata industriale la fabbricazione di prodotti destinati ad
-
-essere utilizzati nella propria azienda.
-Art. 165121
-II. Patente di
-fonditore
-1. Domanda
-
-112
 113
 114
 115
@@ -2411,35 +2407,50 @@ fonditore
 
 34
 
-La patente di fonditore deve essere richiesta per scritto all’Ufficio
-centrale.
-
+Nuovo testo giusta il n. 62 dell’all. 4 all’O del 1° nov. 2006 sulle dogane, in vigore dal
+1° mag. 2007 (RU 2007 1469).
 Abrogati dal n. I dell’O del 26 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
 Introdotti dal n. I dell’O del 19 giu. 1995 (RU 1995 3113). Abrogati dal n. I dell’O del 26
 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
 Abrogati dal n. I dell’O del 26 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 Abrogati dal n. I dell’O del 26 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 Abrogati dal n. I dell’O del 26 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
-Abrogati dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2219).
+Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 
 941.311
 
 Metalli preziosi. O
 
-Art. 165a122
+Capo ottavo: Fabbricazione di prodotti della fusione
+Art. 164122
+I. Definizione
+del carattere
+industriale
+
+1 È considerata industriale la fabbricazione di prodotti della fusione a
+
+scopo di rivendita o per conto di terzi.
+2 Non è considerata industriale la fabbricazione di prodotti destinati ad
+
+essere utilizzati nella propria azienda.
+Art. 165123
+II. Patente di
+fonditore
+1. Domanda
+
+La patente di fonditore deve essere richiesta per scritto all’Ufficio
+centrale.
+Art. 165a124
+
 2. Condizioni
 personali
 
 La buona reputazione secondo l’articolo 25 capoversi 2 e 3 della legge
 va provata mediante la presentazione di un estratto del casellario
 giudiziale svizzero.
-Art. 165b123
+Art. 165b125
 
 3. Documenti
 giustificativi
@@ -2478,13 +2489,28 @@ un estratto del casellario giudiziale svizzero dei dirigenti e
 delle persone incaricate delle operazioni commerciali con le
 materie da fondere e i prodotti della fusione; e
 
+122
+
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+123 Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2219).
+124 Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+125 Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+
+35
+
+941.311
+
+Commercio
+
 c.
 
 un’attestazione delle autorità comunali o cantonali competenti
 che certifichi la conformità degli impianti e dei locali destinati
 alla fusione dei metalli preziosi per quanto concerne la protezione dell’ambiente e la protezione antincendio.
 
-Art. 165c124
+Art. 165c126
 4. Decisione
 
 1 L’Ufficio centrale si accerta che le condizioni per il rilascio della
@@ -2493,27 +2519,12 @@ patente di fonditore siano adempiute. Può incaricare gli uffici di controllo di
 2 Se le condizioni sono adempiute, l’Ufficio centrale rilascia la patente
 
 di fonditore.
-
-122
-123
-124
-
-Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-
-35
-
-941.311
-
-Commercio
-
-Art. 166125
+Art. 166127
 5. Rinnovo
 
 Per il rinnovo della patente di fonditore, l’Ufficio centrale può richiedere le stesse indicazioni e documenti giustificativi come per il rilascio
 della patente.
-Art. 166a126
+Art. 166a128
 
 6. Revoca
 
@@ -2531,15 +2542,30 @@ iscritto, le sue osservazioni.
 4 Ricevuto che abbia queste osservazioni, l’Ufficio centrale ordina le
 
 misure d’inchiesta necessarie e pronunzia la sua decisione. La decisione è partecipata per iscritto al titolare.
-Art. 166b127
+Art. 166b129
 7. Pubblicazione
+
+126
+127
 
 Nella pubblicazione sul Foglio ufficiale svizzero di commercio del
 rilascio o della revoca della patente di fonditore devono essere indicati
 esattamente il titolare della patente e, quando si tratti di società commerciali o cooperative, gli organi dirigenti e i locali commerciali.
-Art. 167128
-Art. 168129
 
+Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2219).
+128 Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+129 Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+
+36
+
+Metalli preziosi. O
+
+941.311
+
+Art. 167130
+Art. 168131
 IV. Esercizio
 della professione
 a cui autorizza la
@@ -2556,29 +2582,9 @@ a commettere un’infrazione.
 2 Il titolare di una patente di fonditore è tenuto a menzionare sulle sue
 
 insegne commerciali, sull’intestazione della carta da lettera, sulle
-125
-126
-127
-128
-129
-
-36
-
-Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2219).
-Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-Abrogato dal n. I dell’O del 26 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
-Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2219).
-
-Metalli preziosi. O
-
-941.311
-
 inserzioni nei giornali e sul sito Internet che è titolare di una patente di
 fonditore.
-Art. 168a130
+Art. 168a132
 2. Accettazione
 di materie da
 fondere
@@ -2600,19 +2606,35 @@ tore ha di denunziare le infrazioni alle leggi penali cantonali, sono
 applicabili le prescrizioni cantonali. Le infrazioni alle disposizioni del
 diritto federale saranno denunziate all’Ufficio centrale, all’ufficio di
 controllo interessato o all’ufficio doganale più vicino. Per il resto si
-applicano le disposizioni della legge del 10 ottobre 1997131 sul riciclaggio di denaro.
+applicano le disposizioni della legge del 10 ottobre 1997133 sul riciclaggio di denaro.
 5 Quando si sospetti che la persona che offre materie da fondere e
 
 prodotti della fusione li abbia acquistati illecitamente, si avvertirà
 subito le autorità di polizia competenti chiedendo loro istruzioni.
-Art. 168b132
+Art. 168b134
 3. Provvedimenti 1 Il titolare della patente prende nella sua azienda i provvedimenti
 organizzativi e
 documentazione organizzativi necessari per impedire la fusione di materie da fondere di
 
+130
+131
+
+Abrogato dal n. I dell’O del 26 mag. 2010, con effetto dal 1° lug. 2010 (RU 2010 2219).
+Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2219).
+132 Introdotto dal n. I dell’O del 19 giu. 1995 (RU 1995 3113). Nuovo testo giusta il n. I
+dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+133 RS 955.0
+134 Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+
+37
+
+941.311
+
+Commercio
+
 provenienza illecita. Vigila affinché i controlli siano effettuati e provvede a un’appropriata sorveglianza interna e a un’adeguata formazione
 del personale.
-
 2 In caso di obbligo di chiarire in modo più approfondito la provenien-
 
 za dei lavori in applicazione dell’articolo 168a capoverso 3, il titolare
@@ -2621,21 +2643,8 @@ al chiarimento del caso.
 3 I documenti sul commercio di materie da fondere e prodotti della
 
 fusione devono essere conservati per dieci anni.
-Art. 168c133
+Art. 168c135
 V. Contabilità
-130
-
-Introdotto dal n. I dell’O del 19 giu. 1995 (RU 1995 3113). Nuovo testo giusta il n. I
-dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-131 RS 955.0
-132 Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-133 Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-
-37
-
-941.311
-
-Commercio
 
 1 Il titolare di una patente di fonditore deve tenere una contabilità dei
 
@@ -2676,9 +2685,9 @@ commercio che sono titolari della patente di fonditore.
 4 Rimane
 
 salvo l’obbligo di tenere una contabilità commerciale
-secondo le prescrizioni del Codice delle obbligazioni134.
+secondo le prescrizioni del Codice delle obbligazioni136.
 
-Art. 168d135
+Art. 168d137
 VI. Vigilanza
 
 1 L’Ufficio centrale tiene un registro dei titolari di patenti di fonditore
@@ -2689,8 +2698,23 @@ tore. Può delegare questo compito agli uffici di controllo.
 3 Gli organi di controllo hanno il diritto di consultare i documenti
 
 d’affari, la contabilità commerciale e di controllare le partite di merce.
-Art. 169136
-VII.137 Marchio
+
+135
+136
+137
+
+38
+
+Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+RS 220
+Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
+
+Metalli preziosi. O
+
+941.311
+
+Art. 169138
+VII.139 Marchio
 
 di fonditore
 
@@ -2702,30 +2726,12 @@ anche titolare di una patente di saggiatore del commercio, può depositare un ma
 
 analogia le prescrizioni secondo il capo 4 per la registrazione di un
 marchio d’artefice. Il marchio di fonditore ha la stessa durata di validità della patente di fonditore.
-
-134
-135
-136
-
-RS 220
-Introdotto dal n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010 (RU 2010 2219).
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-137 Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2219).
-
-38
-
-Metalli preziosi. O
-
-941.311
-
 3 La domanda di registrazione per un marchio di fonditore deve essere
 presentata insieme alla domanda per la patente di fonditore. Il richiedente può chiedere la registrazione di più marchi di fonditore.
 
-Art. 170138
-Art. 171139
-VIII.140 Patente
+Art. 170140
+Art. 171141
+VIII.142 Patente
 individuale di
 fonditore
 1. Patente
@@ -2740,8 +2746,8 @@ Non possono effettuare fusioni per conto di terzi.
 
 venienti da titolari di una patente individuale di fonditore, devono
 essere contrassegnati dal marchio individuale di fonditore.
-Art. 172141
-2.142 Marchio
+Art. 172143
+2.144 Marchio
 individuale di
 fonditore
 
@@ -2752,19 +2758,6 @@ fonditore
 
 quella del marchio d’artefice. L’immagine del marchio apposta sui
 prodotti della fusione deve misurare almeno 5 mm.
-3 Per la registrazione del marchio individuale di fonditore sono appli-
-
-cabili per analogia le prescrizioni per il deposito di un marchio d’artefice secondo il capo quarto.
-4 Il marchio individuale di fonditore è valido 20 anni; per il titolare di
-un marchio d’artefice la sua validità è limitata a quella del marchio
-d’artefice corrispondente.
-
-Art. 173
-IX.143 Saggio dei 1 I prodotti della fusione destinati ad essere rivenduti devono essere
-prodotti della
-controllati. Quest’operazione è attestata con l’apposizione del marchio
-fusione
-1. Condizioni
 
 138
 139
@@ -2772,16 +2765,19 @@ fusione
 141
 142
 143
+144
 
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2219).
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2219).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
-Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2219).
 Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2219).
 
@@ -2791,8 +2787,21 @@ Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 201
 
 Commercio
 
+3 Per la registrazione del marchio individuale di fonditore sono appli-
+
+cabili per analogia le prescrizioni per il deposito di un marchio d’artefice secondo il capo quarto.
+4 Il marchio individuale di fonditore è valido 20 anni; per il titolare di
+un marchio d’artefice la sua validità è limitata a quella del marchio
+d’artefice corrispondente.
+
+Art. 173
+IX.145 Saggio dei 1 I prodotti della fusione destinati ad essere rivenduti devono essere
+prodotti della
+controllati. Quest’operazione è attestata con l’apposizione del marchio
+fusione
+1. Condizioni
 di un ufficio di controllo (numero 4 dell’allegato) o di un saggiatore
-del commercio.144
+del commercio.146
 2 L’apposizione dell’indicazione del titolo da parte del fonditore stesso
 
 non è ammessa se non quando quest’ultimo possiede pure una patente
@@ -2805,12 +2814,12 @@ Art. 174
 fusione (art. 32 cpv. 2 L).
 2 Alle modalità di quest’operazione si applicano per analogia gli arti-
 
-coli 91, 93 e 95.145
+coli 91, 93 e 95.147
 3 Il titolo è indicato in millesimi e in frazioni di millesimi.
 4 Il titolo è scolpito su ciascun prodotto della fusione se la sua gran-
 
 dezza lo permette. Esso è garantito dal marchio dell’ufficio di controllo o del saggiatore del commercio.
-Art. 175146
+Art. 175148
 3. Operazioni
 a. Verifica della
 provenienza
@@ -2825,6 +2834,23 @@ commerciante.
 conformemente agli articoli 169 e 171. In caso negativo, o vi è da
 ritenere che i prodotti siano stati acquistati in modo illecito, il controllo
 viene rinviato. Il caso è sottoposto, con un rapporto accompagnato, se
+145
+
+Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2219).
+146 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+147 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+148 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+
+40
+
+941.311
+
+Metalli preziosi. O
+
 occorre, da ragguagli particolareggiati, all’Ufficio centrale; quest’ultimo prende le misure necessarie e, se del caso, procede in via penale
 (art. 181).
 3 Se vi è il sospetto che i prodotti presentati per il controllo sono stati
@@ -2835,30 +2861,14 @@ Art. 176
 b. Determinazione del titolo
 e restituzione
 
-144
-
 1 Se la provenienza dei prodotti non dà luogo a contestazione o se
 
 dopo un’inchiesta l’Ufficio centrale dichiara liquidata la contestazione,
 si procede alla determinazione del titolo.
-
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-145 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-146 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-
-40
-
-941.311
-
-Metalli preziosi. O
-
 2 Il saggio e la segnatura si fanno conformemente all’articolo 174.
-3 ...147
+3 ...149
 
-Art. 177148
+Art. 177150
 c. Controperizia
 
 1 Il possessore dei prodotti della fusione che non è d’accordo circa
@@ -2879,7 +2889,7 @@ ha spedito il lavoro, che lo riceve dietro pagamento delle tasse.
 5 Se si è dovuta rettificare l’indicazione del titolo, chi ha compiuto il
 
 primo controllo sopporta le spese della controperizia.
-Art. 178149
+Art. 178151
 4. Riconoscimento delle
 determinazioni
 di titolo estere
@@ -2897,6 +2907,21 @@ a.
 
 le verghe e le granaglie d’oro con il titolo minimo di 995 millesimi;
 
+149
+150
+
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+151 Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2219).
+
+41
+
+941.311
+
+Commercio
+
 b.
 
 le verghe e le granaglie d’argento con il titolo minimo di
@@ -2911,22 +2936,6 @@ minimo di 999,5 millesimi.
 
 no essere conformi a quelli usualmente ammessi sul mercato internazionale dei metalli preziosi. Le verghe devono recare almeno
 un’indicazione del titolo e il marchio di un saggiatore-fonditore riconosciuto.
-
-147
-148
-
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
-Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
-149 Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2219).
-
-41
-
-941.311
-
-Commercio
-
 4 Le granaglie d’oro e d’argento e le schiume di platino e palladio
 
 devono essere contenute in un imballaggio piombato da un saggiatorefonditore riconosciuto.
@@ -2939,10 +2948,9 @@ Art. 179
 1 I titolari di una patente di fonditore, come pure i saggiatori del comI. Denunzia dei
 reati
 mercio, sono tenuti a denunziare al prossimo ufficio di controllo ogni
-150
-1. Da parte
+1.152 Da parte
 dei titolari di una infrazione alle disposizioni della legge, di cui vengono a conoscenpatente del
-za.151
+za.153
 fonditori e del
 saggiatori del
 2 La denunzia sarà accompagnata da un’esposizione dei fatti il più
@@ -2964,29 +2972,15 @@ tutte le infrazioni alle disposizioni della legge di cui vengono a conoscenza. �
 
 pure quelle dei saggiatori del commercio sono riscontrate e, per quanto
 possibile, completate dall’ufficio di controllo, poi trasmesse all’Ufficio
-centrale.152
-3 L’obbligo di denunciare le infrazioni ai sensi del capoverso 1 si
-
-applica pure agli uffici doganali.153
-Art. 181
-II. Constatazione
-dei reati e
-inchieste
-
-150
-
-1 Non appena ha notizia d’un’infrazione alle disposizioni della legge,
-
-l’Ufficio centrale fa le ricerche necessarie. Se c’è ragione di ritenere
+centrale.154
+152
 
 Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2219).
-151 Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
+153 Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2219).
-152 Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
+154 Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2219).
-153 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
-(RU 1995 3113).
 
 42
 
@@ -2994,40 +2988,44 @@ Metalli preziosi. O
 
 941.311
 
+3 L’obbligo di denunciare le infrazioni ai sensi del capoverso 1 si
+
+applica pure agli uffici doganali.155
+Art. 181
+II. Constatazione
+dei reati e
+inchieste
+
+1 Non appena ha notizia d’un’infrazione alle disposizioni della legge,
+
+l’Ufficio centrale fa le ricerche necessarie. Se c’è ragione di ritenere
 che sia stato commesso un reato a’sensi della legge, l’ufficio sporge
 querela all’autorità penale competente.
 2 L’Ufficio centrale procede nella stessa guisa quando gli sono segna-
 
 late delle contravvenzioni alle leggi penali.
-Art. 182154
+Art. 182156
 
 Capo decimo: Ricorso
 Art. 183
 I. Condizioni
 
-1 ...155
+1 ...157
 2 Non è dato ricorso contro gli uffici di controllo e i saggiatori del
 
 commercio che posseggono anche una patente di fonditore, per atti
 relativi ad operazioni di fusione eseguite per conto di terzi; non si può
 ricorrere neppure contro gli atti dei titolari di una patente di fonditore.
-In questo caso le vertenze saranno giudicate dai tribunali civili competenti, conformemente alle regole della procedura.156
-Art. 184 e 185157
+In questo caso le vertenze saranno giudicate dai tribunali civili competenti, conformemente alle regole della procedura.158
+Art. 184 e 185159
 
-Capo undecimo: Tasse158
-Art. 186159
+Capo undecimo: Tasse160
+Art. 186161
 Tasse
 
 1 L’Ufficio centrale e gli uffici di controllo riscuotono tasse per le loro
 
 prestazioni e le loro decisioni.
-2 I saggiatori riscuotono tasse per le determinazioni di titolo effettuate.
-3 Le tasse sono stabilite nell’ordinanza del 17 agosto 2005160 sulla
-tariffa del controllo dei metalli preziosi.161
-4 Gli uffici di controllo cantonali e i saggiatori del commercio incas-
-
-sano le tasse da loro riscosse.
-154
 155
 156
 157
@@ -3036,18 +3034,17 @@ sano le tasse da loro riscosse.
 160
 161
 
-Abrogato dall’O del 25 nov. 1974 (RU 1974 1984).
-Abrogato dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
+(RU 1995 3113).
+Abrogato dall’O del 25 nov. 1974, con effetto dal 1° gen. 1975 (RU 1974 1984).
+Abrogato dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 26 mag. 2010, in vigore dal 1° lug. 2010
 (RU 2010 2219).
-Abrogati dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
 Nuovo testo giusta il n. I dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
-RS 941.319
-Nuovo testo giusta l’art. 21 dell’O del 17 ago. 2005 sulla tariffa del controllo dei metalli
-preziosi (RU 2005 4317).
 
 43
 
@@ -3055,7 +3052,13 @@ preziosi (RU 2005 4317).
 
 Commercio
 
-Art. 187 a 189162
+2 I saggiatori riscuotono tasse per le determinazioni di titolo effettuate.
+3 Le tasse sono stabilite nell’ordinanza del 17 agosto 2005162 sulla
+tariffa del controllo dei metalli preziosi.163
+4 Gli uffici di controllo cantonali e i saggiatori del commercio incas-
+
+sano le tasse da loro riscosse.
+Art. 187 a 189164
 Art. 190
 II. Entrata
 in vigore e
@@ -3074,7 +3077,6 @@ precedenti
 170
 171
 172
-173
 
 44
 
@@ -3082,33 +3084,30 @@ precedenti
 2 A contare da questa data sono abrogate tutte le prescrizioni contrarie,
 
 particolarmente i decreti e regolamenti seguenti:
-Regolamento d’esecuzione del 15 novembre 1892163 concernente il
+Regolamento d’esecuzione del 15 novembre 1892165 concernente il
 controllo e la garanzia del titolo dei lavori d’oro e d’argento.
-Decreto del Consiglio federale del 25 novembre 1892164 sulla organizzazione e le attribuzioni dell’ufficio federale per le materie d’oro e
+Decreto del Consiglio federale del 25 novembre 1892166 sulla organizzazione e le attribuzioni dell’ufficio federale per le materie d’oro e
 d’argento.
-Decreto del Consiglio federale dell’8 giugno 1896165 concernente la
+Decreto del Consiglio federale dell’8 giugno 1896167 concernente la
 bollatura delle casse d’orologio destinate alla Russia.
-Decreto del Consiglio federale del 23 ottobre 1906166 concernente il
+Decreto del Consiglio federale del 23 ottobre 1906168 concernente il
 controllo delle casse d’orologio d’oro del titolo di 14 carati a destinazione dell’Austria-Ungheria.
-Decreto del Consiglio federale del 10 febbraio 1914167 sul controllo
+Decreto del Consiglio federale del 10 febbraio 1914169 sul controllo
 dei lavori di platino.
-Decreto del Consiglio federale dell’8 settembre 1916168 concernente
+Decreto del Consiglio federale dell’8 settembre 1916170 concernente
 l’esecuzione dell’articolo 1 della legge federale per il controllo e la
 garanzia del titolo dei lavori d’oro e d’argento.
-Decreto del Consiglio federale del 2 febbraio 1917169 sul controllo
+Decreto del Consiglio federale del 2 febbraio 1917171 sul controllo
 obbligatorio dei lavori di platino.
-Decreto del Consiglio federale del 16 giugno 1917170 sul controllo dei
+Decreto del Consiglio federale del 16 giugno 1917172 sul controllo dei
 lavori d’oro, d’argento e di platino importati.
-Decreto del Consiglio federale del 2 luglio 1918171 concernente le
+Decreto del Consiglio federale del 2 luglio 1918173 concernente le
 tasse per il saggio e il controllo dei lavori d’oro , d’argento e di platino.
-Decreto del Consiglio federale del 31 marzo 1924172 concernente la
-bollatura ufficiale facoltativa delle casse d’orologio dôro di titoli
-inferiori ai legali.
-Decreto del Consiglio federale del 15 febbraio 1929173 concernente le
-tasse di marchiatura all’importazione dei lavori d’oro, d’argento e di
-platino di fabbricazione estera.
 
-Abrogati dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
+RS 941.319
+Nuovo testo giusta l’art. 21 dell’O del 17 ago. 2005 sulla tariffa del controllo dei metalli
+preziosi, in vigore il 1° set. 2005 (RU 2005 4317).
+Abrogati dal n. I dell’O del 19 giu. 1995, con effetto dal 1° ago. 1995 (RU 1995 3113).
 [RU 13 169, 15 477, 24 11 184]
 [RU 13 194]
 [RU 15 477]
@@ -3117,34 +3116,43 @@ Abrogati dal n. I dell’O del 19 giu. 1995 (RU 1995 3113).
 [RU 32 337]
 [RU 33 37]
 [RU 33 386]
-[RU 34 729]
-[RU 40 101]
-[RU 45 38]
 
 Metalli preziosi. O
 
 941.311
 
-Decreto del Consiglio federale del 2 luglio 1929174 sui lavori placcati o
+Decreto del Consiglio federale del 31 marzo 1924174 concernente la
+bollatura ufficiale facoltativa delle casse d’orologio dôro di titoli
+inferiori ai legali.
+Decreto del Consiglio federale del 15 febbraio 1929175 concernente le
+tasse di marchiatura all’importazione dei lavori d’oro, d’argento e di
+platino di fabbricazione estera.
+Decreto del Consiglio federale del 2 luglio 1929176 sui lavori placcati o
 doppiati d’oro.
-Decreto del Consiglio federale del 29 novembre 1932175 sulle casse
+Decreto del Consiglio federale del 29 novembre 1932177 sulle casse
 d’orologio placcate o doppiate d’oro.
-Regolamento del 29 ottobre 1886176 per l’esecuzione della legge
+Regolamento del 29 ottobre 1886178 per l’esecuzione della legge
 federale sul commercio dei cascami d’oro e d’argento.
-Decreto del Consiglio federale del 13 marzo 1916177 concernente il
+Decreto del Consiglio federale del 13 marzo 1916179 concernente il
 commercio dei cascami d’oro, d’argento e di platino.
 
-Disposizione finale della modifica del 19 giugno 1995178
+Disposizione finale della modifica del 19 giugno 1995180
 I lavori di metalli preziosi che sono conformi alle nuove prescrizioni
 ma recano ancora un vecchio marchio ufficiale possono essere messi
 in commercio.
 
+173
 174
 175
 176
 177
 178
+179
+180
 
+[RU 34 729]
+[RU 40 101]
+[RU 45 38]
 [RU 45 339]
 [RU 48 732]
 [RU 9 247 37 19]
@@ -3157,19 +3165,19 @@ RU 1995 3113
 
 Commercio
 
-Allegato I179
+Allegato I181
 
-179
+181
 
 46
 
-Abrogato dall’art. 22 dell’O del 4 nov. 1981 sulla tariffa del controllo dei metalli preziosi
-(RU 1981 1806).
+Abrogato dall’art. 22 dell’O del 4 nov. 1981 sulla tariffa del controllo dei metalli preziosi,
+con effetto dal 1° gen. 1982 (RU 1981 1806).
 
 941.311
-Metalli preziosi – O
+Metalli preziosi. O
 
-Allegato II180
+Allegato II182
 
 Marchio ufficiale (marchio di garanzia), marchio
 degli uffici di controllo, segno distintivo degli uffici di controllo,
@@ -3206,7 +3214,7 @@ Nota:
 Il marchio ufficiale (testa di San Bernardo) porta il segno distintivo dell’ufficio di
 controllo. Tale segno si trova nel punto designato da una croce.
 
-180
+182
 
 Nuovo testo giusta il n. II dell’O del 19 giu. 1995, in vigore dal 1° ago. 1995
 (RU 1995 3113).
@@ -3260,7 +3268,7 @@ S
 Z
 
 941.311
-Metalli preziosi – O
+Metalli preziosi. O
 
 Numero 4
 
