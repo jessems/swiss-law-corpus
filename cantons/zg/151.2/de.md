@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "151.2"
 title: "Gesetz über die Rechtsstellung der Mitglieder des Regierungsrats"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/105374/de"
+version: "2013-08-03"
+source: "https://www.lexfind.ch/tolv/105376/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20138"
 format: "pdf"
 ---
@@ -14,36 +14,38 @@ Kanton Zug
 151.2
 
 Gesetz
-über die Rechtsstellung der Mitglieder des Regierungsrates
-Vom 1. Februar 1990 (Stand 1. Januar 2009)
+über die Rechtsstellung der Mitglieder des
+Regierungsrats *
+Vom 1. Februar 1990 (Stand 3. August 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
 beschliesst:
 
-1. Hauptamt
+1. Vollamt *
 § 1
 Grundsatz
 1
 Die Mitglieder des Regierungsrates üben ihr Mandat im Vollamt aus. *
-§ 2
-Nebenberufliche Erwerbstätigkeit
-1
-Eine nebenberufliche Erwerbstätigkeit ist nicht gestattet. *
+§ 2*
+
+…
+
 § 3
 Unvereinbarkeit
 1
-Mit dem Regierungsamt unvereinbar sind:
-a) die Vertretung von Klienten vor Gerichten, Verwaltungsbehörden,
-Ämtern und Anstalten des Kantons Zug und seiner Gemeinden sowie
-vor ausserkantonalen Instanzen in Verfahren gegen Gemeinwesen und
-Behörden;
-b) regelmässige und erhebliche Geschäftsbeziehungen mit dem Kanton
-und seinen Anstalten;
-c) Verwaltungsrats-, Geschäftsführungs- und Kontrollstellenmandate
-von Domizilgesellschaften;
-d) private Verwaltungsrats-, Geschäftsführungs- und Kontrollstellenmandate von andern Unternehmungen;
-
+Die Mitglieder des Regierungsrats dürfen keine Aufgaben übernehmen,
+die mit den Aufgaben oder der Stellung des Amts nicht vereinbar sind. *
+a) * …
+b) * …
+c) * …
+d) * …
+e) * …
+2
+Mit dem Regierungsratsamt unvereinbar sind insbesondere: *
+a) * andere Erwerbstätigkeiten;
+b) * private Verwaltungsrats-, Geschäftsführungs- und Kontrollstellenmandate;
+c) * leitende Funktionen in Verbänden und deren Sektionen unter Vorbehalt der Regelung in Absatz 3;
 1)
 
 BGS 111.1
@@ -53,17 +55,15 @@ GS 23, 493
 1
 
 151.2
-e)
-
-leitende Funktionen in Verbänden und deren Sektionen, ausgenommen kulturelle, gemeinnützige und sportliche Organisationen sowie
-politische Parteien.
-2
-Der Kantonsrat kann ausnahmsweise einem Mitglied des Regierungsrates
-die Übernahme privater Verwaltungsrats-, Geschäftsführungs- und Kontrollstellenmandate gemäss Abs.1 Bst. d bewilligen, wenn besondere Umstände vorliegen, namentlich bei einem eigenen Betrieb, einem Familienbetrieb oder einem Kleinbetrieb. Der Kantonsrat entscheidet hierüber auf Antrag der Staatswirtschaftskommission ohne Diskussion in geheimer Abstimmung durch absolutes Stimmenmehr.
+d) * Mandate in gemeindlichen Legislativen und Exekutiven.
+3
+Der Regierungsrat kann seinen Mitgliedern die Übernahme von leitenden
+Funktionen in kulturellen, gemeinnützigen und sportlichen Organisationen
+bewilligen. Die Übernahme von leitenden Funktionen in politischen Parteien, ausgenommen Parteipräsidien, ist jedem Mitglied gestattet. *
 § 4
 Offenlegung
 1
-Sämtliche Erwerbstätigkeiten und Interessenbindungen, insbesondere Leitungs- oder Beraterfunktionen und Mandate für private, gemischtwirtschaftliche und öffentlich-rechtliche Gesellschaften, Anstalten, Stiftungen, Verbände, Interessengruppen und dergleichen sind in einem durch die Staatskanzlei dauernd nachzuführenden Register offenzulegen.
+Sämtliche Interessenbindungen sind in einem durch die Staatskanzlei dauernd nachzuführenden Register offenzulegen. *
 
 2. Besoldung
 § 5
@@ -79,15 +79,14 @@ des Gehaltes. *
 4
 Honorare und Entschädigungen aus Mandaten, die ein Mitglied des Regierungsrates im Auftrage des Kantons bei öffentlich-rechtlichen oder gemischtwirtschaftlichen Gesellschaften und Institutionen ausübt, fallen in die
 Staatskasse. Sitzungsgelder bis zu 300 Franken pro Sitzung sowie die Entschädigung für besondere Funktionen wie das Präsidium oder die Mitgliedschaft in Arbeitsgruppen, Kommissionen und dgl. verbleiben dem Mandatsträger.
-
-2
-
-151.2
 § 6
 Spesen
 1
 Den Mitgliedern des Regierungsrates wird eine pauschale Spesenvergütung von 5 Prozent des Gehaltes ausgerichtet. Damit sind sämtliche Auslagen für Dienstfahrten, Verpflegung, Unterkunft usw. im Inland abgegolten.
 
+2
+
+151.2
 3. Vorsorge
 § 7*
 Abgangsentschädigung
@@ -120,45 +119,37 @@ Amtsantritts bis zum Tag des Austritts aus dem Amt.
 5.
 Die ausserordentlichen Sparbeiträge werden unabhängig vom
 Alter der Versicherten deren individuellem Sparkonto gutgeschrieben.
-b) Der Kanton und die Versicherten bezahlen einen ausserordentlichen
-Zusatzbeitrag von je einem Prozent des beitragspflichtigen Lohnes zur
-Finanzierung der Teuerungszulagen auf der Rücktrittsrente gemäss
-Bst. c und d.
-
-3
-
-151.2
-c)
-
-Scheiden die Versicherten vor Vollendung des 64. Altersjahres aus
+b) * …
+c) * Scheiden die Versicherten vor Vollendung des 65. Altersjahres aus
 dem Regierungsrat aus, so haben sie im Zeitpunkt des Ausscheidens
 aus dem Amt die Wahl zwischen:
 1.
 dem Austritt aus der Kasse mit dem Anspruch auf die gesetzlichen Freizügigkeitsleistungen;
-2.
-dem Bezug einer Rücktrittsrente gemäss Bst. d;
-3.
-der Weiterführung der Versicherung bei der Pensionskasse bis
-zur Vollendung des 64. Altersjahres auf eigene Kosten gemäss
+2. * dem Bezug einer Altersrente gemäss Bst. d, was frühestens ab
+dem vollendeten 58. Altersjahr möglich ist;
+
+3
+
+151.2
+3. * der Weiterführung der Versicherung bei der Pensionskasse bis
+zur Vollendung des 65. Altersjahres auf eigene Kosten gemäss
 Bst. e, mit der Möglichkeit des jederzeitigen Austritts aus der
-Kasse im Rahmen des Freizügigkeitsrechts oder der jederzeitigen Geltendmachung des Anspruchs auf Rücktrittsrente.
-d) * Wählen die Versicherten die Rücktrittsrenten, so wird ihr Sparguthaben in eine Rente umgewandelt; der für das Rücktrittsalter 65 geltende
-Umwandlungssatz gemäss dem Gesetz über die Zuger Pensionskasse
-reduziert sich für jeden bis zum Alter 65 fehlenden Monat um 0,01
-Prozent, beträgt aber mindestens 4 Prozent. Der Kanton erstattet der
-Pensionskasse bei Rentenbeginn die Kosten für die Versicherungsleistungen, welche die im Pensionskassengesetz vorgesehenen Leistungen
-übersteigen.
-e) Wird die Versicherung bei der Pensionskasse weitergeführt, so haben
-die Versicherten der Kasse die gesamten gesetzlichen Risiko- und Zusatzbeiträge (Arbeitnehmer- und Arbeitgeberanteil) zu entrichten; zur
+Kasse im Rahmen des Freizügigkeitsrechts oder der jederzeitigen Geltendmachung des Anspruchs auf Altersrente ab dem
+vollendeten 58. Altersjahr.
+d) * Wählen die Versicherten die Rücktrittsrenten, so wird ihr Sparguthaben in eine Rente umgewandelt. Der für das Rücktrittsalter 65 geltende Umwandlungssatz gemäss dem Gesetz über die Zuger Pensionskasse1) reduziert sich für jeden bis zum Alter 65 fehlenden Monat um 0,01
+Prozent. Der Kanton erstattet der Pensionskasse bei Rentenbeginn die
+Kosten für die Versicherungsleistungen, welche die im Pensionskassengesetz vorgesehenen Leistungen übersteigen.
+e) * Wird die Versicherung bei der Pensionskasse weitergeführt, so haben
+die Versicherten der Kasse die gesamten gesetzlichen Risiko- und Zusatzbeiträge (Arbeitnehmer- und Arbeitgeberanteil) zu entrichten. Zur
 Äufnung ihres persönlichen Sparguthabens können sie Einlagen im
-Rahmen von § 29 Abs. 2 des Pensionskassengesetzes leisten.
+Rahmen von § 17 Abs. 1 des Pensionskassengesetzes leisten.
 
 4. Schlussbestimmungen
 § 9
 Änderung bisherigen Rechts
 1
 Der Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrates
-vom 1. Dezember 19321) wird wie folgt geändert:
+vom 1. Dezember 19322) wird wie folgt geändert:
 § 10 *
 Übergangsrecht und Besitzstand
 1
@@ -167,10 +158,13 @@ gelten weiterhin für
 a) die ehemaligen Mitglieder des Regierungsrates, die seit dem 1. Januar
 1991 und vor dem Inkrafttreten dieser Gesetzesänderung aus dem Amt
 ausgeschieden sind;
+
 1)
+2)
 
 4
 
+BGS 154.31
 Die Änderungen sind in der GO KR publiziert.
 
 151.2
@@ -226,6 +220,28 @@ Beschluss
 26.02.2009
 26.02.2009
 26.02.2009
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
 
 6
 
@@ -239,6 +255,28 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
 
 Element
 Erlass
@@ -250,12 +288,56 @@ Erlass
 § 1 Abs. 1
 § 2 Abs. 1
 § 5 Abs. 1
+Erlasstitel
+Titel 1.
+§2
+§ 3 Abs. 1
+§ 3 Abs. 1, a)
+§ 3 Abs. 1, b)
+§ 3 Abs. 1, c)
+§ 3 Abs. 1, d)
+§ 3 Abs. 1, e)
+§ 3 Abs. 2
+§ 3 Abs. 2, a)
+§ 3 Abs. 2, b)
+§ 3 Abs. 2, c)
+§ 3 Abs. 2, d)
+§ 3 Abs. 3
+§ 4 Abs. 1
+§ 8 Abs. 1, b)
+§ 8 Abs. 1, c)
+§ 8 Abs. 1, c), 2.
+§ 8 Abs. 1, c), 3.
+§ 8 Abs. 1, d)
+§ 8 Abs. 1, e)
 
 Änderung
 Erstfassung
 totalrevidiert
 totalrevidiert
 totalrevidiert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+aufgehoben
 geändert
 geändert
 geändert
@@ -272,41 +354,129 @@ GS 29, 435
 GS 30, 119
 GS 30, 119
 GS 30, 119
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
 
 151.2
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Erlasstitel
+Titel 1.
 § 1 Abs. 1
+§2
 § 2 Abs. 1
+§ 3 Abs. 1
+§ 3 Abs. 1, a)
+§ 3 Abs. 1, b)
+§ 3 Abs. 1, c)
+§ 3 Abs. 1, d)
+§ 3 Abs. 1, e)
+§ 3 Abs. 2
+§ 3 Abs. 2, a)
+§ 3 Abs. 2, b)
+§ 3 Abs. 2, c)
+§ 3 Abs. 2, d)
+§ 3 Abs. 3
+§ 4 Abs. 1
 § 5 Abs. 1
 § 5 Abs. 3
 §7
 §8
+§ 8 Abs. 1, b)
+§ 8 Abs. 1, c)
+§ 8 Abs. 1, c), 2.
+§ 8 Abs. 1, c), 3.
 § 8 Abs. 1, d)
+§ 8 Abs. 1, d)
+§ 8 Abs. 1, e)
 § 10
 
 Beschluss
 01.02.1990
+23.05.2013
+23.05.2013
 26.02.2009
+23.05.2013
 26.02.2009
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
 26.02.2009
 22.12.1998
 29.01.1998
 29.01.1998
+23.05.2013
+23.05.2013
+23.05.2013
+23.05.2013
 31.08.2006
+23.05.2013
+23.05.2013
 29.01.1998
 
 Inkrafttreten
 01.01.1991
+03.08.2013
+03.08.2013
 01.01.2009
+03.08.2013
 01.01.2009
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
 01.01.2009
 01.01.1999
 01.03.1998
 01.03.1998
+03.08.2013
+03.08.2013
+03.08.2013
+03.08.2013
 01.01.2008
+03.08.2013
+03.08.2013
 01.03.1998
 
 Änderung
@@ -314,21 +484,65 @@ Erstfassung
 geändert
 geändert
 geändert
+aufgehoben
+geändert
+geändert
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+geändert
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
 geändert
 totalrevidiert
 totalrevidiert
+aufgehoben
+geändert
+geändert
+geändert
+geändert
+geändert
 geändert
 totalrevidiert
 
 GS Fundstelle
 GS 23, 493
+GS 2013/042
+GS 2013/042
 GS 30, 119
+GS 2013/042
 GS 30, 119
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
 GS 30, 119
 GS 26, 191
 GS 26, 11
 GS 26, 11
+GS 2013/042
+GS 2013/042
+GS 2013/042
+GS 2013/042
 GS 29, 435
+GS 2013/042
+GS 2013/042
 GS 26, 11
 
 7
