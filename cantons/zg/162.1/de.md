@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.1"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/114435/de"
+version: "2013-08-03"
+source: "https://www.lexfind.ch/tolv/114438/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21054"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über den Rechtsschutz in Verwaltungssachen
 (Verwaltungsrechtspflegegesetz)
-Vom 1. April 1976 (Stand 1. Januar 2013)
+Vom 1. April 1976 (Stand 3. August 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 55bis der Kantonsverfassung1),
@@ -477,7 +477,9 @@ Entscheid zu überprüfen und in der Sache neu zu entscheiden.
 § 40 *
 Weiterziehbare Entscheide
 1
-Alle Entscheide von Behörden, die dem Gemeinderat unterstellt sind, können beim Gemeinderat angefochten werden; Beschwerden gegen Entscheide des Gemeinderates, des Grossen Gemeinderates und der Gemeindeversammlung sind an den Regierungsrat zu richten.
+Entscheide einzelner Mitglieder des Gemeinderats bzw. von Ratsausschüssen sowie von Kommissionen und Dienststellen können beim Gemeinderat
+angefochten werden; Beschwerden gegen Entscheide des Gemeinderats, des
+Grossen Gemeinderats und der Gemeindeversammlung sind an den Regierungsrat zu richten. *
 2
 Alle Entscheide unterer kantonaler Verwaltungsbehörden, die sich auf
 kantonales Recht stützen, können unter Vorbehalt abweichender gesetzlicher Bestimmungen beim Regierungsrat angefochten werden.
@@ -496,16 +498,16 @@ hat.
 Zur Wahrung öffentlicher Interessen steht das Beschwerderecht den zuständigen Gemeinderäten und den Vertretern selbstständiger öffentlich-rechtlicher Anstalten und Stiftungen zu.
 3
 Beschwerdeberechtigt ist auch, wer durch besondere Vorschrift dazu ermächtigt ist.
+
+12
+
+162.1
 § 42
 Beschwerdegründe
 1
 Mit der Verwaltungsbeschwerde können alle Mängel des Verfahrens und
 des angefochtenen Entscheides gerügt werden.
-12
-
-162.1
 2
-
 Neue Begehren, neue tatsächliche Behauptungen und die Bezeichnung
 neuer Beweismittel sind zulässig.
 § 43
@@ -543,7 +545,6 @@ zur schriftlichen Vernehmlassung.
 3
 Die Beschwerdeinstanz kann einen weiteren Schriftenwechsel anordnen.
 Sie kann ferner die Beteiligten zu einer mündlichen Verhandlung vorladen.
-
 13
 
 162.1
@@ -1373,6 +1374,7 @@ Beschluss
 26.01.2012
 26.01.2012
 26.01.2012
+23.05.2013
 
 Inkrafttreten
 01.01.2009
@@ -1399,6 +1401,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+03.08.2013
 
 Element
 § 21a
@@ -1425,6 +1428,7 @@ Titel 4.3.4.
 § 79f
 § 79g
 § 79h
+§ 40 Abs. 1
 
 Änderung
 eingefügt
@@ -1451,6 +1455,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 29, 933
@@ -1477,6 +1482,7 @@ GS 31, 441
 GS 31, 441
 GS 31, 441
 GS 31, 441
+GS 2013/042
 
 29
 
@@ -1503,6 +1509,7 @@ Erlass
 § 28 Abs. 4
 § 33 Abs. 1
 § 40
+§ 40 Abs. 1
 § 41
 § 49
 § 50
@@ -1519,7 +1526,6 @@ Erlass
 § 64
 § 76 Abs. 1, 2.
 § 76 Abs. 1, 3.
-§ 76 Abs. 1, 4.
 
 30
 
@@ -1543,6 +1549,7 @@ Beschluss
 26.11.1998
 26.11.1998
 28.08.2008
+23.05.2013
 28.08.2008
 28.09.2006
 28.09.2006
@@ -1557,7 +1564,6 @@ Beschluss
 28.08.2008
 28.08.2008
 28.08.2008
-26.11.1998
 26.11.1998
 26.11.1998
 
@@ -1581,6 +1587,7 @@ Inkrafttreten
 01.01.2000
 01.01.2000
 01.01.2009
+03.08.2013
 01.01.2009
 16.12.2006
 16.12.2006
@@ -1595,7 +1602,6 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
-01.01.2000
 01.01.2000
 01.01.2000
 
@@ -1619,6 +1625,7 @@ eingefügt
 eingefügt
 geändert
 totalrevidiert
+geändert
 totalrevidiert
 aufgehoben
 aufgehoben
@@ -1634,7 +1641,6 @@ geändert
 totalrevidiert
 totalrevidiert
 geändert
-aufgehoben
 aufgehoben
 
 GS Fundstelle
@@ -1657,6 +1663,7 @@ GS 29, 933
 GS 26, 423
 GS 26, 423
 GS 29, 933
+GS 2013/042
 GS 29, 933
 GS 28, 883
 GS 28, 883
@@ -1673,10 +1680,10 @@ GS 29, 933
 GS 29, 933
 GS 26, 423
 GS 26, 423
-GS 26, 423
 
 162.1
 Element
+§ 76 Abs. 1, 4.
 § 76 Abs. 1, 5.
 § 78
 § 79
@@ -1704,6 +1711,7 @@ Titel 4.3.4.
 
 Beschluss
 26.11.1998
+26.11.1998
 01.09.1994
 01.09.1994
 28.06.1982
@@ -1729,6 +1737,7 @@ Beschluss
 22.12.2006
 
 Inkrafttreten
+01.01.2000
 01.01.2000
 01.01.1995
 01.01.1995
@@ -1758,6 +1767,7 @@ Inkrafttreten
 aufgehoben
 aufgehoben
 aufgehoben
+aufgehoben
 eingefügt
 aufgehoben
 eingefügt
@@ -1781,6 +1791,7 @@ aufgehoben
 geändert
 
 GS Fundstelle
+GS 26, 423
 GS 26, 423
 GS 24, 535
 GS 24, 535
