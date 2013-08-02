@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.1"
 title: "Gesetz über die Wahlen und Abstimmungen"
 lang: "de"
-version: "2010-05-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/131.1/versions/972/show_as_json"
+version: "2013-08-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/131.1/versions/1277/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20756"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Wahlen und Abstimmungen
 
 (Wahl- und Abstimmungsgesetz, WAG)
 
-Vom 28. September 2006 (Stand 1. Mai 2010)
+Vom 28. September 2006 (Stand 3. August 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -437,7 +437,7 @@ beschliesst:
 
 ###### § 51 Nachrücken
 
-<sup>1</sup> Lehnt jemand die Wahl ab oder wird während der Amtsperiode ein Sitz frei, so erklärt der Gemeinderat bei Kantonsratswahlen und der Regierungsrat bei Regierungsratswahlen die erste Ersatzkandidatin oder den ersten Ersatzkandidaten für gewählt. Der Beschluss ist im Amtsblatt zu publizieren.
+<sup>1</sup> Lehnt jemand die Wahl ab oder wird während der Amtsperiode ein Sitz frei, so erklärt der Gemeinderat bei Kantonsratswahlen und der Regierungsrat bei Regierungsratswahlen[^2] die erste Ersatzkandidatin oder den ersten Ersatzkandidaten für gewählt. Der Beschluss ist im Amtsblatt zu publizieren.
 
 ###### § 52 Ergänzungswahl
 
@@ -539,7 +539,7 @@ beschliesst:
 
 <sup>3</sup> Bei der Staatskanzlei
 
-- a) sind die Wahlvorschläge einzureichen (Art. 21 Abs.1 des Bundesgesetzes über die politischen Rechte[^2]; BPR);
+- a) sind die Wahlvorschläge einzureichen (Art. 21 Abs.1 des Bundesgesetzes über die politischen Rechte[^3]; BPR);
 - b) können die Wahlvorschläge und die Namen der Unterzeichnerinnen und Unterzeichner eingesehen werden (Art. 26 BPR).
 
 <sup>4</sup> Die Staatskanzlei prüft die Wahlvorschläge und setzt der Vertreterin oder dem Vertreter der Unterzeichnerinnen und Unterzeichner eine Frist an, innert welcher Mängel des Wahlvorschlages behoben, Bezeichnungen, die zu Verwechslungen Anlass geben, geändert und für Vorgeschlagene, deren Namen amtlich gestrichen wurden, Ersatzvorschläge eingereicht werden können (Art. 29 Abs. 1 BPR).
@@ -570,7 +570,7 @@ beschliesst:
 - a) Verletzung des Stimmrechts;
 - b) Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen und Abstimmungen.
 
-<sup>2</sup> Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes, spätestens jedoch am dritten Tage nach der amtlichen Veröffentlichung der Ergebnisse im Amtsblatt, beim Regierungsrat einzureichen.
+<sup>2</sup> Tritt der Beschwerdegrund vor dem Abstimmungstag ein, ist die Beschwerde innert zehn Tagen seit der Entdeckung einzureichen. Ist diese Frist am Abstimmungstag noch nicht abgelaufen, wird sie bis zum 20. Tag nach dem Abstimmungstag verlängert. In allen übrigen Fällen beträgt die Beschwerdefrist 20 Tage seit dem Abstimmungstag. \*
 
 <sup>3</sup> Die Beschwerde hat keine aufschiebende Wirkung.
 
@@ -586,11 +586,11 @@ beschliesst:
 
 # 6. Schluss- und Übergangsbestimmungen
 
-###### § 70 Änderung bisherigen Rechts[^3]
+###### § 70 Änderung bisherigen Rechts[^4]
 
 ###### § 71 Aufgehobenes Recht
 
-<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wird das Gesetz über die Wahlen und Abstimmungen[^4] vom 23. Januar 1969 aufgehoben.
+<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wird das Gesetz über die Wahlen und Abstimmungen[^5] vom 23. Januar 1969 aufgehoben.
 
 ###### § 72 Vollzug
 
@@ -598,7 +598,7 @@ beschliesst:
 
 ###### § 73 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Dieses Gesetz bedarf der Genehmigung des Bundes.[^5] Es tritt nach Genehmigung durch den Bund und nach unbenutzter Referendumsfrist (§ 34 der Kantonsverfassung) oder nach der Annahme durch das Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft[^6].
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Dieses Gesetz bedarf der Genehmigung des Bundes.[^6] Es tritt nach Genehmigung durch den Bund und nach unbenutzter Referendumsfrist (§ 34 der Kantonsverfassung) oder nach der Annahme durch das Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft[^7].
 
 GS 28, 883
 
@@ -619,6 +619,7 @@ GS 28, 883
 | 27.08.2009 | 01.05.2010 | § 56 Abs. 3 | geändert | GS 30, 457 |
 | 27.08.2009 | 01.05.2010 | § 60 Abs. 2 | geändert | GS 30, 457 |
 | 27.08.2009 | 01.05.2010 | § 61 Abs. 1 | geändert | GS 30, 457 |
+| 23.05.2013 | 03.08.2013 | § 67 Abs. 2 | geändert | GS 2013/042 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -637,10 +638,12 @@ GS 28, 883
 | § 56 Abs. 3 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
 | § 60 Abs. 2 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
 | § 61 Abs. 1 | 27.08.2009 | 01.05.2010 | geändert | GS 30, 457 |
+| § 67 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 
 [^1]: BGS 111.1
-[^2]: SR 161.1
-[^3]: Die Änderungen sind in den entsprechenden Erlassen abgedruckt und werden hier nicht publiziert.
-[^4]: GS 19, 543
-[^5]: Vom Bund genehmigt am 6. Dez. 2006
-[^6]: Inkrafttreten am 16. Dez. 2006
+[^2]: Der Passus «(...) und der Regierungsrat bei Regierungsratswahlen (...)» ist mit dem Inkrafttreten der Änderung von § 78 Abs. 2 und 3 der Kantonsverfassung (BGS 111.1, GS 2013/023) (Majorzwahl für den Regierungsrat) obsolet geworden ist. Es ist im Regierungsrat kein Nachrücken mehr möglich. Die Kantonsverfassung als übergeordneter Erlass geht dem Gesetz vor. Der genannte Teil des Gesetzes darf daher nicht mehr angewendet werden.
+[^3]: SR 161.1
+[^4]: Die Änderungen sind in den entsprechenden Erlassen abgedruckt und werden hier nicht publiziert.
+[^5]: GS 19, 543
+[^6]: Vom Bund genehmigt am 6. Dez. 2006
+[^7]: Inkrafttreten am 16. Dez. 2006
