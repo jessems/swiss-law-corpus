@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "131.1"
 title: "Gesetz über die Wahlen und Abstimmungen"
 lang: "de"
-version: "2010-05-01"
-source: "https://www.lexfind.ch/tolv/111626/de"
+version: "2013-08-03"
+source: "https://www.lexfind.ch/tolv/111632/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20756"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über die Wahlen und Abstimmungen
 (Wahl- und Abstimmungsgesetz, WAG)
-Vom 28. September 2006 (Stand 1. Mai 2010)
+Vom 28. September 2006 (Stand 3. August 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 29 der Kantonsverfassung1),
@@ -631,8 +631,14 @@ statt (§ 52).
 Nachrücken
 1
 Lehnt jemand die Wahl ab oder wird während der Amtsperiode ein Sitz
-frei, so erklärt der Gemeinderat bei Kantonsratswahlen und der Regierungsrat bei Regierungsratswahlen die erste Ersatzkandidatin oder den ersten
+frei, so erklärt der Gemeinderat bei Kantonsratswahlen und der Regierungsrat bei Regierungsratswahlen1) die erste Ersatzkandidatin oder den ersten
 Ersatzkandidaten für gewählt. Der Beschluss ist im Amtsblatt zu publizieren.
+
+1)
+
+Der Passus «(...) und der Regierungsrat bei Regierungsratswahlen (...)» ist mit dem Inkrafttreten der Änderung von § 78 Abs. 2 und 3 der Kantonsverfassung (BGS 111.1, GS
+2013/023) (Majorzwahl für den Regierungsrat) obsolet geworden ist. Es ist im Regierungsrat kein Nachrücken mehr möglich. Die Kantonsverfassung als übergeordneter Erlass geht
+dem Gesetz vor. Der genannte Teil des Gesetzes darf daher nicht mehr angewendet werden.
 
 15
 
@@ -815,7 +821,10 @@ a) Verletzung des Stimmrechts;
 b) Unregelmässigkeiten bei der Vorbereitung und Durchführung von
 Wahlen und Abstimmungen.
 2
-Die Beschwerde ist innert drei Tagen seit der Entdeckung des Beschwerdegrundes, spätestens jedoch am dritten Tage nach der amtlichen Veröffentlichung der Ergebnisse im Amtsblatt, beim Regierungsrat einzureichen.
+Tritt der Beschwerdegrund vor dem Abstimmungstag ein, ist die Beschwerde innert zehn Tagen seit der Entdeckung einzureichen. Ist diese
+Frist am Abstimmungstag noch nicht abgelaufen, wird sie bis zum 20. Tag
+nach dem Abstimmungstag verlängert. In allen übrigen Fällen beträgt die
+Beschwerdefrist 20 Tage seit dem Abstimmungstag. *
 3
 Die Beschwerde hat keine aufschiebende Wirkung.
 § 68
@@ -841,7 +850,6 @@ Aufgehobenes Recht
 1
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes wird das Gesetz über
 die Wahlen und Abstimmungen2) vom 23. Januar 1969 aufgehoben.
-
 1)
 
 2)
@@ -860,12 +868,12 @@ Der Regierungsrat erlässt die Vollzugsbestimmungen.
 Inkrafttreten
 1
 Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
-Kantonsverfassung. Dieses Gesetz bedarf der Genehmigung des Bundes. 1)
+Kantonsverfassung. Dieses Gesetz bedarf der Genehmigung des Bundes. 3)
 Es tritt nach Genehmigung durch den Bund und nach unbenutzter Referendumsfrist (§ 34 der Kantonsverfassung) oder nach der Annahme durch das
-Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft2).
+Volk am Tage nach der Veröffentlichung im Amtsblatt in Kraft4).
 
-1)
-2)
+3)
+4)
 
 Vom Bund genehmigt am 6. Dez. 2006
 Inkrafttreten am 16. Dez. 2006
@@ -889,6 +897,7 @@ Beschluss
 27.08.2009
 27.08.2009
 27.08.2009
+23.05.2013
 
 22
 
@@ -906,6 +915,7 @@ Inkrafttreten
 01.05.2010
 01.05.2010
 01.05.2010
+03.08.2013
 
 Element
 Erlass
@@ -921,6 +931,7 @@ Erlass
 § 56 Abs. 3
 § 60 Abs. 2
 § 61 Abs. 1
+§ 67 Abs. 2
 
 Änderung
 Erstfassung
@@ -932,6 +943,7 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -951,6 +963,7 @@ GS 30, 457
 GS 30, 457
 GS 30, 457
 GS 30, 457
+GS 2013/042
 
 131.1
 
@@ -969,6 +982,7 @@ Erlass
 § 56 Abs. 3
 § 60 Abs. 2
 § 61 Abs. 1
+§ 67 Abs. 2
 
 Beschluss
 28.09.2006
@@ -984,6 +998,7 @@ Beschluss
 27.08.2009
 27.08.2009
 27.08.2009
+23.05.2013
 
 Inkrafttreten
 16.12.2006
@@ -999,6 +1014,7 @@ Inkrafttreten
 01.05.2010
 01.05.2010
 01.05.2010
+03.08.2013
 
 Änderung
 Erstfassung
@@ -1010,6 +1026,7 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -1029,5 +1046,6 @@ GS 30, 457
 GS 30, 457
 GS 30, 457
 GS 30, 457
+GS 2013/042
 
 23
