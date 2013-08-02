@@ -3,17 +3,17 @@ jurisdiction: "ZG"
 number: "151.2"
 title: "Gesetz über die Rechtsstellung der Mitglieder des Regierungsrats"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/151.2/versions/734/show_as_json"
+version: "2013-08-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/151.2/versions/1204/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20138"
 format: "lexwork"
 ---
 
 151.2
 
-Gesetz<br>über die Rechtsstellung der Mitglieder des Regierungsrates
+Gesetz<br>über die Rechtsstellung der Mitglieder des Regierungsrats \*
 
-Vom 1. Februar 1990 (Stand 1. Januar 2009)
+Vom 1. Februar 1990 (Stand 3. August 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -21,31 +21,36 @@ gestützt auf § 41 Bst. b der Kantonsverfassung[^1],
 
 beschliesst:
 
-# 1. Hauptamt
+# 1. Vollamt \*
 
 ###### § 1 Grundsatz
 
 <sup>1</sup> Die Mitglieder des Regierungsrates üben ihr Mandat im Vollamt aus. \*
 
-###### § 2 Nebenberufliche Erwerbstätigkeit
-
-<sup>1</sup> Eine nebenberufliche Erwerbstätigkeit ist nicht gestattet. \*
+###### § 2 \* …
 
 ###### § 3 Unvereinbarkeit
 
-<sup>1</sup> Mit dem Regierungsamt unvereinbar sind:
+<sup>1</sup> Die Mitglieder des Regierungsrats dürfen keine Aufgaben übernehmen, die mit den Aufgaben oder der Stellung des Amts nicht vereinbar sind. \*
 
-- a) die Vertretung von Klienten vor Gerichten, Verwaltungsbehörden, Ämtern und Anstalten des Kantons Zug und seiner Gemeinden sowie vor ausserkantonalen Instanzen in Verfahren gegen Gemeinwesen und Behörden;
-- b) regelmässige und erhebliche Geschäftsbeziehungen mit dem Kanton und seinen Anstalten;
-- c) Verwaltungsrats-, Geschäftsführungs- und Kontrollstellenmandate von Domizilgesellschaften;
-- d) private Verwaltungsrats-, Geschäftsführungs- und Kontrollstellenmandate von andern Unternehmungen;
-- e) leitende Funktionen in Verbänden und deren Sektionen, ausgenommen kulturelle, gemeinnützige und sportliche Organisationen sowie politische Parteien.
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
 
-<sup>2</sup> Der Kantonsrat kann ausnahmsweise einem Mitglied des Regierungsrates die Übernahme privater Verwaltungsrats-, Geschäftsführungs- und Kontrollstellenmandate gemäss Abs.1 Bst. d bewilligen, wenn besondere Umstände vorliegen, namentlich bei einem eigenen Betrieb, einem Familienbetrieb oder einem Kleinbetrieb. Der Kantonsrat entscheidet hierüber auf Antrag der Staatswirtschaftskommission ohne Diskussion in geheimer Abstimmung durch absolutes Stimmenmehr.
+<sup>2</sup> Mit dem Regierungsratsamt unvereinbar sind insbesondere: \*
+
+- a) \* andere Erwerbstätigkeiten;
+- b) \* private Verwaltungsrats-, Geschäftsführungs- und Kontrollstellenmandate;
+- c) \* leitende Funktionen in Verbänden und deren Sektionen unter Vorbehalt der Regelung in Absatz 3;
+- d) \* Mandate in gemeindlichen Legislativen und Exekutiven.
+
+<sup>3</sup> Der Regierungsrat kann seinen Mitgliedern die Übernahme von leitenden Funktionen in kulturellen, gemeinnützigen und sportlichen Organisationen bewilligen. Die Übernahme von leitenden Funktionen in politischen Parteien, ausgenommen Parteipräsidien, ist jedem Mitglied gestattet. \*
 
 ###### § 4 Offenlegung
 
-<sup>1</sup> Sämtliche Erwerbstätigkeiten und Interessenbindungen, insbesondere Leitungs- oder Beraterfunktionen und Mandate für private, gemischtwirtschaftliche und öffentlich-rechtliche Gesellschaften, Anstalten, Stiftungen, Verbände, Interessengruppen und dergleichen sind in einem durch die Staatskanzlei dauernd nachzuführenden Register offenzulegen.
+<sup>1</sup> Sämtliche Interessenbindungen sind in einem durch die Staatskanzlei dauernd nachzuführenden Register offenzulegen. \*
 
 # 2. Besoldung
 
@@ -84,19 +89,19 @@ beschliesst:
   -  vom 9. bis 12. Jahr: 10 Prozent pro Jahr
   -  Die Berechnung der massgebenden Jahre erfolgt vom Tag des Amtsantritts bis zum Tag des Austritts aus dem Amt.
   -  Die ausserordentlichen Sparbeiträge werden unabhängig vom Alter der Versicherten deren individuellem Sparkonto gutgeschrieben.
-- b) Der Kanton und die Versicherten bezahlen einen ausserordentlichen Zusatzbeitrag von je einem Prozent des beitragspflichtigen Lohnes zur Finanzierung der Teuerungszulagen auf der Rücktrittsrente gemäss Bst. c und d.
-- c) Scheiden die Versicherten vor Vollendung des 64. Altersjahres aus dem Regierungsrat aus, so haben sie im Zeitpunkt des Ausscheidens aus dem Amt die Wahl zwischen:
+- b) \* …
+- c) \* Scheiden die Versicherten vor Vollendung des 65. Altersjahres aus dem Regierungsrat aus, so haben sie im Zeitpunkt des Ausscheidens aus dem Amt die Wahl zwischen:
   -  dem Austritt aus der Kasse mit dem Anspruch auf die gesetzlichen Freizügigkeitsleistungen;
-  -  dem Bezug einer Rücktrittsrente gemäss Bst. d;
-  -  der Weiterführung der Versicherung bei der Pensionskasse bis zur Vollendung des 64. Altersjahres auf eigene Kosten gemäss Bst. e, mit der Möglichkeit des jederzeitigen Austritts aus der Kasse im Rahmen des Freizügigkeitsrechts oder der jederzeitigen Geltendmachung des Anspruchs auf Rücktrittsrente.
-- d) \* Wählen die Versicherten die Rücktrittsrenten, so wird ihr Sparguthaben in eine Rente umgewandelt; der für das Rücktrittsalter 65 geltende Umwandlungssatz gemäss dem Gesetz über die Zuger Pensionskasse reduziert sich für jeden bis zum Alter 65 fehlenden Monat um 0,01 Prozent, beträgt aber mindestens 4 Prozent. Der Kanton erstattet der Pensionskasse bei Rentenbeginn die Kosten für die Versicherungsleistungen, welche die im Pensionskassengesetz vorgesehenen Leistungen übersteigen.
-- e) Wird die Versicherung bei der Pensionskasse weitergeführt, so haben die Versicherten der Kasse die gesamten gesetzlichen Risiko- und Zusatzbeiträge (Arbeitnehmer- und Arbeitgeberanteil) zu entrichten; zur Äufnung ihres persönlichen Sparguthabens können sie Einlagen im Rahmen von § 29 Abs. 2 des Pensionskassengesetzes leisten.
+  -  dem Bezug einer Altersrente gemäss Bst. d, was frühestens ab dem vollendeten 58. Altersjahr möglich ist;
+  -  der Weiterführung der Versicherung bei der Pensionskasse bis zur Vollendung des 65. Altersjahres auf eigene Kosten gemäss Bst. e, mit der Möglichkeit des jederzeitigen Austritts aus der Kasse im Rahmen des Freizügigkeitsrechts oder der jederzeitigen Geltendmachung des Anspruchs auf Altersrente ab dem vollendeten 58. Altersjahr.
+- d) \* Wählen die Versicherten die Rücktrittsrenten, so wird ihr Sparguthaben in eine Rente umgewandelt. Der für das Rücktrittsalter 65 geltende Umwandlungssatz gemäss dem Gesetz über die Zuger Pensionskasse[^2] reduziert sich für jeden bis zum Alter 65 fehlenden Monat um 0,01 Prozent. Der Kanton erstattet der Pensionskasse bei Rentenbeginn die Kosten für die Versicherungsleistungen, welche die im Pensionskassengesetz vorgesehenen Leistungen übersteigen.
+- e) \* Wird die Versicherung bei der Pensionskasse weitergeführt, so haben die Versicherten der Kasse die gesamten gesetzlichen Risiko- und Zusatzbeiträge (Arbeitnehmer- und Arbeitgeberanteil) zu entrichten. Zur Äufnung ihres persönlichen Sparguthabens können sie Einlagen im Rahmen von § 17 Abs. 1 des Pensionskassengesetzes leisten.
 
 # 4. Schlussbestimmungen
 
 ###### § 9 Änderung bisherigen Rechts
 
-<sup>1</sup> Der Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrates vom 1. Dezember 1932[^2] wird wie folgt geändert:
+<sup>1</sup> Der Kantonsratsbeschluss über die Geschäftsordnung des Kantonsrates vom 1. Dezember 1932[^3] wird wie folgt geändert:
 
 ###### § 10 \* Übergangsrecht und Besitzstand
 
@@ -136,20 +141,65 @@ GS 23, 493
 | 26.02.2009 | 01.01.2009 | § 1 Abs. 1 | geändert | GS 30, 119 |
 | 26.02.2009 | 01.01.2009 | § 2 Abs. 1 | geändert | GS 30, 119 |
 | 26.02.2009 | 01.01.2009 | § 5 Abs. 1 | geändert | GS 30, 119 |
+| 23.05.2013 | 03.08.2013 | Erlasstitel | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | Titel 1. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 2 | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 3 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 3 Abs. 1, a) | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 3 Abs. 1, b) | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 3 Abs. 1, c) | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 3 Abs. 1, d) | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 3 Abs. 1, e) | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 3 Abs. 2 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 3 Abs. 2, a) | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 3 Abs. 2, b) | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 3 Abs. 2, c) | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 3 Abs. 2, d) | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 3 Abs. 3 | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 4 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 8 Abs. 1, b) | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 8 Abs. 1, c) | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 8 Abs. 1, c), 2. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 8 Abs. 1, c), 3. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 8 Abs. 1, d) | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 8 Abs. 1, e) | geändert | GS 2013/042 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 01.02.1990 | 01.01.1991 | Erstfassung | GS 23, 493 |
+| Erlasstitel | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| Titel 1. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 1 Abs. 1 | 26.02.2009 | 01.01.2009 | geändert | GS 30, 119 |
+| § 2 | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
 | § 2 Abs. 1 | 26.02.2009 | 01.01.2009 | geändert | GS 30, 119 |
+| § 3 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 3 Abs. 1, a) | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 3 Abs. 1, b) | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 3 Abs. 1, c) | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 3 Abs. 1, d) | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 3 Abs. 1, e) | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 3 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 3 Abs. 2, a) | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 3 Abs. 2, b) | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 3 Abs. 2, c) | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 3 Abs. 2, d) | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 3 Abs. 3 | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 4 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 5 Abs. 1 | 26.02.2009 | 01.01.2009 | geändert | GS 30, 119 |
 | § 5 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 7 | 29.01.1998 | 01.03.1998 | totalrevidiert | GS 26, 11 |
 | § 8 | 29.01.1998 | 01.03.1998 | totalrevidiert | GS 26, 11 |
+| § 8 Abs. 1, b) | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 8 Abs. 1, c) | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 8 Abs. 1, c), 2. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 8 Abs. 1, c), 3. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 8 Abs. 1, d) | 31.08.2006 | 01.01.2008 | geändert | GS 29, 435 |
+| § 8 Abs. 1, d) | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 8 Abs. 1, e) | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 10 | 29.01.1998 | 01.03.1998 | totalrevidiert | GS 26, 11 |
 
 [^1]: BGS 111.1
-[^2]: Die Änderungen sind in der GO KR publiziert.
+[^2]: BGS 154.31
+[^3]: Die Änderungen sind in der GO KR publiziert.
