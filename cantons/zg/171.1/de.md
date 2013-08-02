@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "171.1"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/171.1/versions/1139/show_as_json"
+version: "2013-08-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/171.1/versions/1206/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20976"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Verwaltung der Gemeinden
 
 (Gemeindegesetz)
 
-Vom 4. September 1980 (Stand 1. Januar 2013)
+Vom 4. September 1980 (Stand 3. August 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -44,7 +44,7 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinden ordnen ihre Angelegenheiten im Rahmen der Verfassung, der Gesetze und des ihnen zustehenden Ermessens selbständig.
 
-<sup>2</sup> Die Gemeinden erlassen die für ihre Organisation und für die Erfüllung ihrer Aufgaben notwendigen Gemeindeordnungen, Satzungen und Reglemente.
+<sup>2</sup> Die Gemeinden erlassen die für ihre Organisation und für die Erfüllung ihrer Aufgaben notwendigen Gemeindeordnungen, Organisationsbeschlüsse oder Statuten. Darüber hinaus regeln sie ihre Aufgabenerledigung in Reglementen. Sämtliche Erlasse sind systematisch zu ordnen und öffentlich zugänglich. \*
 
 ###### § 4 Kanton und Gemeinden
 
@@ -64,24 +64,30 @@ beschliesst:
 
 ###### § 5<sup>ter</sup> \* Verfahren
 
-<sup>1</sup> Soweit die Kantonsverfassung nicht die Urnenwahl vorschreibt (§ 78 Abs. 1 lit. c), gilt das offene Handmehr.
+<sup>1</sup> Soweit die Kantonsverfassung nicht die Urnenwahl vorschreibt (§ 78 Abs. 1 Bst. c) und wenn keine geheime Wahl durchzuführen ist, gilt das offene Handmehr. \*
 
 <sup>2</sup> Die Wahlen sind für jedes Behördemitglied gesondert vorzunehmen. Wenn nicht mehr Kandidaten vorgeschlagen werden als Mandate zu vergeben sind, können die Vorgeschlagenen in einer gemeinsamen Abstimmung gewählt werden, sofern kein Stimmberechtigter die Einzelabstimmung verlangt.
+
+<sup>2a</sup> Bei geheimen Wahlen gemäss § 77 Abs. 3 beurteilt sich die Ungültigkeit von Wahlzetteln sinngemäss nach den §§ 19 – 20 des Wahl- und Abstimmungsgesetzes. \*
+
+<sup>2b</sup> Beim zweiten Wahlgang entscheidet das relative Mehr. In der Reihenfolge der erhaltenen Stimmen sind so viele Kandidatinnen oder Kandidaten für gewählt zu erklären, als noch Mandate zu besetzen sind. Bei Stimmengleichheit entscheidet das Los. Dieses wird vom Gemeindeschreiber gezogen. \*
+
+<sup>2c</sup> Für die Wahlen kann durch Gemeindebeschluss festgesetzt werden, dass anstelle des freien Vorschlags aus der Mitte der Wählenden vorgängig Wahlvorschläge bei der Gemeindekanzlei einzureichen sind. Frist, Form und Verfahren richten sich nach dem entsprechenden Gemeindebeschluss. In einem allfälligen zweiten Wahlgang können an derselben Versammlung neue Wahlvorschläge eingereicht werden. \*
 
 <sup>3</sup> Die Bürger-, Kirch- und Korporationsgemeinden können die Urnenwahl durch Gemeindebeschluss einführen. Sie können beschliessen, dass in diesem Fall das Stimmmaterial den Stimmberechtigten erst im Abstimmungslokal ausgehändigt wird. Das Stimmbüro ist dafür verantwortlich, dass die Stimmabgabe frei und unbeeinflusst erfolgen kann und das Stimmgeheimnis gewahrt bleibt.
 
 ###### § 6 Wahlfähigkeit
 
-<sup>1</sup> Wählbar ist:
+<sup>1</sup> Als Mitglied des Grossen Gemeinderats, des Gemeinderats und der Rechnungsprüfungskommission ist jede in der Gemeinde stimmberechtigte Person wählbar. \*
 
-- 1. als Mitglied des Grossen Gemeinderates, des Gemeinderates und der Rechnungsprüfungskommission jeder in der Gemeinde Stimmberechtigte;
-- 2. als Gemeindebeamter und als Mitglied einer Kommission jede urteilsfähige Person, die nicht entmündigt ist.
+- 1. \* …
+- 2. \* …
 
 ###### § 7 Unvereinbarkeiten – Mit anderen Behörden
 
-<sup>1</sup> Ein Mitglied des Grossen Gemeinderates, des Gemeinderates oder der Rechnungsprüfungskommission kann nicht gleichzeitig Mitglied einer anderen dieser Behörden sein. Beamte und Angestellte einer Gemeinde können nicht Mitglied der Rechnungsprüfungskommission sein. Die Mitglieder des Gemeinderates und der Rechnungsprüfungskommission dürfen in keinem der in § 20 der Kantonsverfassung[^2] aufgezählten Verwandtschaftsverhältnisse stehen.
+<sup>1</sup> Ein Mitglied des Grossen Gemeinderats, des Gemeinderats oder der Rechnungsprüfungskommission kann innerhalb derselben Gemeinde nicht gleichzeitig Mitglied einer anderen dieser Behörden sein. Leiterinnen bzw. Leiter gemeindlicher Dienststellen dürfen innerhalb derselben Gemeinde nicht gleichzeitig Mitglied des Gemeinderats sein. Gemeindliche Mitarbeiterinnen bzw. Mitarbeiter dürfen innerhalb derselben Gemeinde nicht gleichzeitig Mitglied der Rechnungsprüfungskommission sein. Die Mitglieder des Gemeinderats und der Rechnungsprüfungskommission dürfen in keinem der in § 20 der Kantonsverfassung[^2] aufgezählten Verwandtschaftsverhältnisse stehen. \*
 
-<sup>2</sup> Die Mitglieder des Regierungsrates und der Landschreiber dürfen nach ihrer Wahl noch längstens zwei Jahre einem Gemeinderat oder einer Rechnungsprüfungskommission angehören.
+<sup>2</sup> … \*
 
 <sup>3</sup> Durch Gemeindebeschluss können weitere Unvereinbarkeiten festgelegt werden.
 
@@ -99,7 +105,7 @@ beschliesst:
 
 ###### § 10 Ausstandspflicht
 
-<sup>1</sup> Die Mitglieder von Gemeindebehörden und Kommissionen sowie Gemeindebeamte und -angestellte haben vor allen Instanzen in den Ausstand zu treten bei der Vorbereitung, Behandlung und Erledigung von Geschäften, die betreffen:
+<sup>1</sup> Die Mitglieder von Gemeindebehörden und Kommissionen sowie die gemeindlichen Mitarbeiterinnen bzw. Mitarbeiter haben vor allen Instanzen in den Ausstand zu treten bei der Vorbereitung, Behandlung und Erledigung von Geschäften, die betreffen: \*
 
 - 1. persönliche Rechte oder Interessen;
 - 2. Rechte oder Interessen des in § 20 der Kantonsverfassung[^5] umschriebenen Personenkreises;
@@ -109,7 +115,7 @@ beschliesst:
 
 <sup>3</sup> Die Ausstandspflicht der Mitglieder des Grossen Gemeinderates wird durch die Gemeindeordnung geregelt.
 
-<sup>4</sup> Ein unter Verletzung der Ausstandspflicht gefasster Beschluss einer Gemeindebehörde oder eine getroffene Verfügung eines Gemeindebeamten ist vom Regierungsrat auf Beschwerde hin aufzuheben. Vorbehalten bleibt das Einschreiten der Aufsichtsbehörde von Amtes wegen.
+<sup>4</sup> Ein unter Verletzung der Ausstandspflicht gefasster Beschluss einer Gemeindebehörde oder ein unter Verletzung der Ausstandspflicht getroffener Entscheid einer gemeindlichen Mitarbeiterin bzw. eines gemeindlichen Mitarbeiters ist vom Regierungsrat auf Beschwerde hin aufzuheben. Vorbehalten bleibt das Einschreiten der Aufsichtsbehörde von Amtes wegen. \*
 
 ###### § 11 Protokollführung
 
@@ -120,7 +126,7 @@ beschliesst:
 - 1. Ort und Zeit;
 - 2. der Name des Vorsitzenden; bei Gemeindeversammlungen die Zahl der Teilnehmer; bei Sitzungen die Namen aller Anwesenden;
 - 3. die Namen der Antragsteller und die Anträge;
-- 4. die Beschlüsse; bei Abstimmungen auch die Stimmenzahl;
+- 4. \* die Beschlüsse, bei Abstimmungen auch das Stimmenverhältnis;
 - 5. die Erwägungen, soweit ein Beschluss nach Verwaltungsrechtspflegegesetz zu begründen ist.
 
 <sup>3</sup> Die Mitglieder der Gemeindebehörden und die stimmberechtigten Teilnehmer der Gemeindeversammlung können Erklärungen zu Protokoll geben.
@@ -131,29 +137,35 @@ beschliesst:
 
 ###### § 12 Akteneinsicht
 
-<sup>1</sup> Die Protokolle der Gemeindeversammlung und des Grossen Gemeinderates stehen jedem Stimmberechtigten zur Einsicht offen.
+<sup>1</sup> Die Protokolle der Gemeindeversammlung und des Grossen Gemeinderats stehen zur Einsicht offen. \*
 
 <sup>2</sup> Die Protokolle der Gemeindebehörden und der Kommissionen sowie die Akten erledigter Geschäfte stehen den Stimmberechtigten zur Einsicht offen, wenn diese ein berechtigtes Interesse daran glaubhaft machen und die Einsicht keine persönlichen Interessen Dritter verletzt. Ausgenommen sind Protokolle oder Akten, die vertraulich oder geheim sind.
 
 <sup>3</sup> Protokolle und Akten sind auf der Gemeindekanzlei einzusehen.
 
-###### § 13 Schweigepflicht
+<sup>4</sup> Protokolle der Gemeindebehörden und der Kommissionen sowie Akten erledigter Geschäfte können im Amtsblatt oder auf der Internetseite einer Gemeinde veröffentlicht werden. Daten von Privatpersonen sind dabei zu anonymisieren. \*
 
-<sup>1</sup> Die gemeindlichen Organe haben über Wahrnehmungen, die sie in ihrer amtlichen Eigenschaft gemacht haben und die nicht zur Veröffentlichung bestimmt sind, gegenüber Unberechtigten zu schweigen. Die Schweigepflicht dauert nach Beendigung des amtlichen oder dienstlichen Verhältnisses fort.
+<sup>5</sup> Sind Protokolle oder Akten im Amtsblatt oder auf der Internetseite einer Gemeinde veröffentlicht, so gilt deren Inhalt als bekannt. \*
 
-<sup>2</sup> Der Gemeinderat kann in Einzelfällen die Schweigepflicht aufheben. Er ist dazu verpflichtet, wenn ein überwiegendes Interesse des Schweigepflichtigen es erfordert.
+###### § 13 Amtsgeheimnis \*
+
+<sup>1</sup> Den Mitgliedern von Gemeindebehörden und Kommissionen sowie den gemeindlichen Mitarbeiterinnen und Mitarbeitern ist untersagt, Drittpersonen, anderen Gemeindebehörden oder kantonalen Amtsstellen Tatsachen mitzuteilen, die sie bei der Ausübung ihres Amtes erfahren und an denen ein öffentliches Geheimhaltungsinteresse oder ein Persönlichkeitsschutzinteresse besteht oder die gemäss besonderer Vorschrift geheimzuhalten sind. Vorbehalten bleiben Fälle, in denen eine Auskunftspflicht, ein Auskunftsrecht oder eine Entbindung vom Amtsgeheimnis vorliegen. \*
+
+<sup>2</sup> Die Pflicht zur Wahrung des Amtsgeheimnisses bleibt nach Auflösung des amtlichen Verhältnisses bzw. des Arbeitsverhältnisses bestehen. \*
+
+<sup>3</sup> Zur Mitteilung geheimzuhaltender Tatsachen an Drittpersonen, andere Gemeindebehörden oder kantonale Amtsstellen sowie zur Erfüllung der Zeugnispflicht in gerichtlichen Verfahren bedürfen Mitglieder von Gemeindebehörden und Kommissionen sowie gemeindliche Mitarbeiterinnen und Mitarbeiter der Entbindung vom Amtsgeheimnis durch den Gemeinderat. \*
 
 ###### § 14 Organisation der Kommissionen
 
-<sup>1</sup> Eine Kommission besteht aus mindestens drei Mitgliedern.
+<sup>1</sup> … \*
 
 <sup>2</sup> Sofern das Wahlorgan nichts anderes bestimmt, konstituiert sich die Kommission selbst.
 
 ###### § 15 Amtsübergabe
 
-<sup>1</sup> Neugewählte Behördemitglieder und Beamte werden in der Regel in Gegenwart der bisherigen Amtsinhaber von einem Beauftragten des Gemeinderates in ihr Amt eingeführt.
+<sup>1</sup> Sowohl bei neugewählten als auch bei im Amt bestätigten Behördemitgliedern ist über die Amtsübergabe ein Protokoll zu erstellen. \*
 
-<sup>2</sup> Über die Amtsübergabe ist ein Protokoll zu erstellen.
+<sup>2</sup> … \*
 
 ###### § 16 Verantwortlichkeit
 
@@ -163,7 +175,7 @@ beschliesst:
 
 <sup>1</sup> Gemeindeversammlungsbeschlüsse, Beschlüsse des Grossen Gemeinderates und des Gemeinderates können beim Regierungsrat angefochten werden. \*
 
-<sup>2</sup> Entscheide einzelner Mitglieder des Gemeinderates sowie Verfügungen von Kommissionen und Beamten können mit Verwaltungsbeschwerde beim Gemeinderat angefochten werden.
+<sup>2</sup> Entscheide einzelner Mitglieder des Gemeinderats bzw. von Ratsausschüssen sowie von Kommissionen und Dienststellen können mit Verwaltungsbeschwerde beim Gemeinderat angefochten werden. \*
 
 <sup>3</sup> Für das Verfahren gelten die Vorschriften des Verwaltungsrechtspflegegesetzes[^7].
 
@@ -177,7 +189,28 @@ beschliesst:
 
 <sup>1</sup> Im Beschwerdeverfahren wird die Gemeinde vom Gemeinderat vertreten.
 
-<sup>2</sup> Wird gegen einen Beschluss der Gemeindeversammlung oder des Grossen Gemeinderates Beschwerde geführt, kann die Gemeindeversammlung bzw. der Grosse Gemeinderat die Vertretung anders ordnen.
+<sup>2</sup> Wird gegen einen Beschluss des Grossen Gemeinderats Beschwerde geführt, kann der Grosse Gemeinderat die Vertretung anders ordnen. \*
+
+## 1.3a. Leistungsauftrag und Globalbudget \*
+
+###### § 18a \* Steuerung der Verwaltungstätigkeit
+
+<sup>1</sup> Die Gemeinde kann durch Gemeindebeschluss die dem Gemeinderat unterstellten Organe mit Leistungsaufträgen und Globalbudgets führen.
+
+<sup>2</sup> Der Leistungsauftrag umfasst insbesondere:
+
+- 1. den Grundauftrag;
+- 2. die wesentlichen Leistungen, gegliedert in mehrere Leistungsgruppen;
+- 3. die Leistungs- und allenfalls die Wirkungsziele;
+- 4. die Indikatoren zur Messung der Zielerreichung.
+
+<sup>3</sup> Die Leistungsaufträge werden vom Gemeinderat jährlich beschlossen.
+
+<sup>4</sup> Die Gemeindeversammlung genehmigt die Leistungsaufträge als Ganzes und beschliesst gleichzeitig das Globalbudget.
+
+<sup>5</sup> Verweigert die Gemeindeversammlung die Genehmigung eines Leistungsauftrags, so legt der Gemeinderat einen revidierten Leistungsauftrag samt entsprechendem Globalbudget vor. Ändert die Gemeindeversammlung das Globalbudget, so kann der Gemeinderat einen revidierten Leistungsauftrag unterbreiten.
+
+<sup>6</sup> Der Gemeinderat erstattet der Gemeindeversammlung jährlich Bericht über die Erfüllung der Leistungsaufträge.
 
 ## 1.4. Gemeindehaushalt
 
@@ -251,23 +284,31 @@ beschliesst:
 
 ###### § 36 Genehmigungsvorbehalt
 
-<sup>1</sup> Die nachfolgend aufgeführten Geschäfte bedürfen der Genehmigung jener Direktion, in deren Fachbereich das Geschäft schwergewichtig fällt. Erwägt die Direktion das Geschäft ganz oder teilweise nicht zu genehmigen oder die Genehmigung unter Auflagen zu erteilen, entscheidet der Regierungsrat: \*
+<sup>1</sup> Die nachfolgend aufgeführten Geschäfte bedürfen der Genehmigung jener Direktion, in deren Fachbereich das Geschäft schwergewichtig fällt: \*
 
-- 1. Gemeindeordnungen und Satzungen;
-- 2. allgemeinverbindliche Gemeindereglemente;
+- 1. \* Gemeindeordnungen, Organisationsbeschlüsse oder Statuten;
+- 2. \* …
 - 3. Beschlüsse über Änderungen der Gemeindegrenzen;
-- 4. Beschlüsse über die Errichtung öffentlich-rechtlicher Anstalten oder die Beteiligung an öffentlich-rechtlichen Anstalten;
-- 5. Verbandsordnungen und allgemeinverbindliche Reglemente von Zweckverbänden;
+- 4. \* …
+- 5. \* …
 - 6. Verträge über die Zusammenarbeit der Gemeinden gemäss § 40 Abs.1 Ziff. 1 bis 3;
-- 7. weitere Beschlüsse, soweit das Gesetz es vorsieht.
+- 7. \* weitere Beschlüsse, soweit das kantonale Recht es vorsieht.
+
+<sup>1a</sup> Erwägt die Direktion das Geschäft ganz oder teilweise nicht zu genehmigen oder die Genehmigung unter Auflagen zu erteilen, entscheidet der Regierungsrat. \*
 
 <sup>2</sup> Die Prüfung des Regierungsrates beschränkt sich auf die Gesetzmässigkeit, soweit das Gesetz keine weitergehende Prüfung vorschreibt. Wegen Unangemessenheit kann die Genehmigung nur verweigert werden, wenn das Ermessen missbraucht oder überschritten worden ist oder wenn eine Vorschrift willkürlich oder unverhältnismässig ist.
 
 <sup>3</sup> Ausführungsbestimmungen zu genehmigten Reglementen bedürfen keiner Genehmigung.
 
-###### § 37 Ermahnung der Gemeindebehörde
+###### § 37 Aufsichtsrechtliches Einschreiten; Voraussetzungen \*
 
-<sup>1</sup> Stellt die Aufsichtsbehörde einen Missstand in der Gemeindeverwaltung oder eine Vernachlässigung öffentlicher Aufgaben fest, mahnt der Regierungsrat den Gemeinderat, Abhilfe zu schaffen.
+<sup>1</sup> Stellt die Aufsichtsbehörde einen Missstand in der Gemeindeverwaltung oder eine Vernachlässigung öffentlicher Aufgaben fest, stehen dem Regierungsrat die in den §§ 37a – 39 genannten aufsichtsrechtlichen Mittel zur Verfügung. \*
+
+<sup>2</sup> Ein Missstand in der Gemeindeverwaltung oder die Vernachlässigung öffentlicher Aufgaben liegt namentlich bei der Verletzung von klarem materiellem Recht, der Missachtung wesentlicher Verfahrensgrundsätze oder der Gefährdung wichtiger öffentlicher Interessen vor. \*
+
+###### § 37a \* Ermahnung der Gemeindebehörde
+
+<sup>1</sup> Sind die Voraussetzungen gemäss § 37 erfüllt, mahnt der Regierungsrat den Gemeinderat, Abhilfe zu schaffen.
 
 ###### § 38 Untersuchung
 
@@ -279,15 +320,15 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat kann nach fruchtloser Mahnung oder nach Abschluss der Untersuchung, in dringenden oder offenkundigen Fällen ohne Verzug, die folgenden Massnahmen treffen:
 
-- 1. Aufhebung von Beschlüssen, Verfügungen oder Wahlen der Gemeindeorgane;
+- 1. \* Aufhebung von Beschlüssen, Entscheiden oder Wahlen der Gemeindeorgane;
 - 2. Erteilung verbindlicher Weisungen an die Gemeindeorgane;
-- 3. Ersatzweiser Erlass von Beschlüssen, Reglementen, Verfügungen und ersatzweise Durchführung von Wahlen;
+- 3. \* ersatzweiser Erlass von Beschlüssen, Reglementen, Entscheiden und ersatzweise Durchführung von Wahlen;
 - 4. Suspendierung von Gemeindeorganen im Amt;
 - 5. in besonders schweren Fällen Übertragung der Gemeindeverwaltung an einen Sachwalter.
 
 <sup>2</sup> Die zuständige Direktion kann vorsorgliche Massnahmen im Rahmen von Abs. 1 treffen, sofern sofort gehandelt werden muss und der Entscheid des Regierungsrats nicht abgewartet werden kann. Das Geschäft ist unverzüglich dem Regierungsrat zum Entscheid zu unterbreiten. \*
 
-<sup>3</sup> Bestehen Verdachtsgründe für strafbare Handlungen, erstattet der Regierungsrat Strafanzeige. Die disziplinarische Ahndung bleibt vorbehalten.
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Kosten der Untersuchung und der angeordneten Massnahmen hat die Gemeinde zu tragen, die hiefür Anlass gegeben hat.
 
@@ -369,9 +410,9 @@ beschliesst:
 
 <sup>3</sup> Die Verantwortlichkeit der Organe des Zweckverbandes richtet sich nach den kantonalen Bestimmungen.
 
-###### § 49 Reglemente und Verfügungen
+###### § 49 Reglemente und Entscheide \*
 
-<sup>1</sup> Der Zweckverband erlässt die zur Erfüllung seiner Aufgabe notwendigen Reglemente und trifft die entsprechenden Verfügungen.
+<sup>1</sup> Der Zweckverband erlässt die zur Erfüllung seiner Aufgabe notwendigen Reglemente und trifft die entsprechenden Entscheide. \*
 
 <sup>2</sup> Das Verwaltungsrechtspflegegesetz[^8] ist sinngemäss anwendbar.
 
@@ -489,15 +530,21 @@ beschliesst:
 
 <sup>3</sup> Der Regierungsrat regelt die Einzelheiten in der Verordnung.
 
-###### § 57f \* Auskünfte und Ausweise über Einwohner
+###### § 57e<sup>bis</sup> \* Heimatausweis
 
-<sup>1</sup> Auskünfte über Einwohner werden gemäss den Bestimmungen des Datenschutzgesetzes[^12] erteilt.
+<sup>1</sup> Heimatausweise werden auf Grund der Daten im Einwohnerregister ausgestellt.
+
+<sup>2</sup> Heimatausweise gelten während höchstens eines Jahres. In Ausnahmefällen, insbesondere für Heimaufenthalte und zu Studienzwecken, kann der Heimatausweis auch für eine längere Zeit ausgestellt werden.
+
+###### § 57f \* Auskünfte und Ausweise über Einwohnerinnen und Einwohner \*
+
+<sup>1</sup> … \*
 
 <sup>2</sup> Die Einwohnerkontrollen stellen Schriftenempfangsscheine aus und bestätigen auf Gesuch hin die Handlungsfähigkeit sowie die Niederlassung oder den Aufenthalt.
 
 <sup>3</sup> Verlangt jemand eine Leumundsauskunft über sich selbst, bestätigt die Einwohnerkontrolle lediglich die Niederlassung. Angaben über ihren Ruf hat die interessierte Person selber beizubringen.
 
-<sup>4</sup> Vorbehalten bleiben die Bestimmungen über den Pass und die Identitätskarte.
+<sup>4</sup> … \*
 
 ### 2.1.2. Aufgaben
 
@@ -511,16 +558,18 @@ beschliesst:
 
 - 1. die Durchführung von Wahlen und Abstimmungen;
 - 2. die Sicherstellung der elementaren Lebensbedürfnisse;
-- 3. \* die Aufrechterhaltung von Ruhe und Ordnung sowie die Gewährleistung der öffentlichen Sicherheit. Vorbehalten bleiben Regelungen in andern Erlassen, insbesondere im Polizeirecht;
+- 3. \* der Erlass von Bestimmungen zur Aufrechterhaltung von Ruhe und Ordnung, deren Durchsetzung sowie die Kontrolle ihrer Einhaltung;
 - 4. das Volksschulwesen;
-- 5. \* das Sozialwesen
+- 5. \* das Sozialwesen;
 - 6. die Förderung des kulturellen Lebens und der Volksgesundheit;
 - 7. \* …
 - 8. die Ortsplanung;
-- 9. der öffentliche Verkehr;
+- 9. \* …
 - 10. die Bau-, Handels- und Gewerbe-, Gesundheits-, Sitten- und Feuerpolizei;
 - 11. das Zivilstandswesen;
-- 12. das Bestattungswesen.
+- 12. \* das Bestattungswesen;
+- 13. \* die familienergänzende Kinderbetreuung;
+- 14. \* die Langzeitpflege sowie Akut- und Übergangspflege.
 
 <sup>2</sup> Sie kann weitere Aufgaben im Gemeinwohl erfüllen.
 
@@ -534,7 +583,9 @@ beschliesst:
 
 <sup>1</sup> Die Einwohnergemeinde kann die Erfüllung einzelner Aufgaben durch Vertrag einer gemischtwirtschaftlichen oder privaten Unternehmung oder Organisation übertragen.
 
-<sup>2</sup> Die Aufsicht über die übertragene Tätigkeit führt der Gemeinderat.
+<sup>1a</sup> Die Übertragung von Aufgaben an Dritte im Sinne von Abs. 1 erfolgt, sofern diesen hoheitliche Befugnisse zukommen, durch Gemeindebeschluss. \*
+
+<sup>2</sup> Die Aufsicht über die übertragene Tätigkeit steht dem Gemeinderat zu. \*
 
 ## 2.2. Organisation
 
@@ -548,20 +599,20 @@ beschliesst:
 
 ###### § 63 Stimmrecht
 
-<sup>1</sup> Stimmberechtigt sind die gemäss § 27 der Kantonsverfassung[^13] stimmfähigen und in der Gemeinde wohnhaften Schweizer Bürger und Bürgerinnen.
+<sup>1</sup> Stimmberechtigt sind die gemäss § 27 der Kantonsverfassung[^12] stimmfähigen und in der Gemeinde wohnhaften Schweizer Bürger und Bürgerinnen.
 
 ###### § 64 Organe
 
 <sup>1</sup> Oberstes Organ der Gemeinde sind die Stimmberechtigten, die ihre Rechte an der Urne oder in der Gemeindeversammlung ausüben.
 
-<sup>2</sup> Organe der Einwohnergemeinden sind: \*
+<sup>2</sup> Weitere Organe der Einwohnergemeinde sind: \*
 
 - 1. der Gemeinderat;
 - 2. der Gemeindepräsident;
 - 3. der Gemeindeschreiber;
 - 4. die Rechnungsprüfungskommission;
-- 5. weitere Kommissionen;
-- 6. \* die Angestellten.
+- 5. \* weitere Kommissionen mit Befugnissen in Verwaltungsangelegenheiten;
+- 6. \* die zur Vertretung befugten Dienststellen.
 
 <sup>3</sup> Bei der Gemeindeorganisation mit Grossem Gemeinderat tritt der Grosse Gemeinderat an die Stelle der Gemeindeversammlung.
 
@@ -569,7 +620,7 @@ beschliesst:
 
 ###### § 65 Wahlen
 
-<sup>1</sup> Die Organe, die von den Stimmberechtigten an der Urne gewählt werden, bestimmt die Kantonsverfassung (§ 78 Abs. 1 Kantonsverfassung[^14]). \*
+<sup>1</sup> Die Organe, die von den Stimmberechtigten an der Urne gewählt werden, bestimmt die Kantonsverfassung (§ 78 Abs. 1 Kantonsverfassung[^13]). \*
 
 ###### § 66 Sachabstimmungen
 
@@ -577,16 +628,16 @@ beschliesst:
 
 <sup>2</sup> Der Urnenabstimmung unterliegt unter Vorbehalt von Absatz 3 ein Geschäft der Gemeindeversammlung:
 
-- 1. wenn ein entsprechendes Begehren von einem Zwanzigstel der Stimmberechtigten spätestens 3 Tage vor der Gemeindeversammlung bis 18 Uhr der Gemeindekanzlei eingereicht wird;
+- 1. \* wenn ein entsprechendes Begehren von einem Zwanzigstel der Stimmberechtigten spätestens 3 Tage vor der Gemeindeversammlung bis 17 Uhr der Gemeindekanzlei eingereicht wird;
 - 2. wenn in der Gemeindeversammlung spätestens unmittelbar nach der Schlussabstimmung ein Drittel der anwesenden Stimmberechtigten eine Urnenabstimmung verlangt.
 
-<sup>3</sup> Der Urnenabstimmung können nicht unterstellt werden: Der Voranschlag, mit Ausnahme des Steuerfusses, die Jahresrechnung sowie die Ausgaben- und Kreditbeschlüsse, die einen durch Gemeindebeschluss festgelegten Mindestbetrag nicht erreichen.
+<sup>3</sup> Leistungsaufträge, (Global-) Budgets, Steuerfuss und Jahresrechnungen müssen an der Gemeindeversammlung genehmigt werden und können nicht einer Urnenabstimmung vorgelegt werden. \*
 
 <sup>4</sup> Abgestimmt wird über den Antrag des Gemeinderates an die Gemeindeversammlung. Hat die Gemeindeversammlung einen abweichenden Beschluss gefasst, wird dieser Beschluss dem Antrag des Gemeinderates gegenübergestellt. Das Urnenabstimmungsverfahren richtet sich nach § 67. Verzichtet der Gemeinderat auf seinen Antrag, wird nur über den Beschluss der Gemeindeversammlung abgestimmt. \*
 
-<sup>5</sup> Die Urnenabstimmung ist in der Regel innert zwei Monaten nach der Gemeindeversammlung durchzuführen.
+<sup>5</sup> Die Urnenabstimmung ist in der Regel innert drei Monaten nach der Gemeindeversammlung durchzuführen, spätestens jedoch zusammen mit dem nächsten nach Ablauf dieser Frist stattfindenden eidgenössischen oder kantonalen Urnengang. \*
 
-<sup>6</sup> Für die Durchführung der Urnenabstimmung ist das Gesetz über die Wahlen und Abstimmungen[^15] massgebend.
+<sup>6</sup> Für die Durchführung der Urnenabstimmung ist das Gesetz über die Wahlen und Abstimmungen[^14] massgebend.
 
 ###### § 67 \* Abstimmung über Varianten
 
@@ -606,16 +657,17 @@ beschliesst:
 
 <sup>1</sup> Die Gemeindeversammlung hat die folgenden Befugnisse:
 
-- 1. Erlass der Gemeindeordnung;
+- 1. \* …
 - 2. Erlass von allgemeinverbindlichen Gemeindereglementen;
 - 3. Beschlussfassung über den Zusammenschluss mit einer andern Gemeinde und über Änderungen der Gemeindegrenzen, sofern es sich nicht um kleine Grenzbereinigungen handelt;
-- 4. Beschlussfassung über den Voranschlag, den Steuerfuss und die übrigen Gemeindesteuern;
+- 4. \* Beschlussfassung über die (Global-) Budgets, den Steuerfuss und die übrigen Gemeindesteuern sowie Genehmigung der Leistungsaufträge (§ 18a);
 - 5. Genehmigung der Jahresrechnung und allfälliger Separatrechnungen;
 - 6. Beschlussfassung über neue Ausgaben und Kredite, soweit nicht der Gemeinderat zuständig ist;
 - 7. Beschlussfassung über die Errichtung öffentlich-rechtlicher Anstalten oder Beteiligung an solchen;
 - 8. Beschlussfassung über die Gründung von oder Beteiligung an privaten Unternehmungen oder Organisationen sowie über die Gewährung von Darlehen an solche;
 - 9. Bewilligung von Kauf und Verkauf von Grundstücken, soweit nicht der Gemeinderat durch Gemeindebeschluss zuständig erklärt wird;
 - 10. Aufsicht über die Tätigkeit des Gemeinderates und Oberaufsicht über die Gemeindeverwaltung;
+- 10a. \* Übertragung von Aufgaben an Dritte im Sinne von § 61 Abs. 1, sofern diesen hoheitliche Befugnisse zukommen;
 - 11. die in Spezialgesetzen umschriebenen Befugnisse.
 
 ###### § 70 Einberufung
@@ -636,11 +688,11 @@ beschliesst:
 
 ###### § 72 Ausschreibung
 
-<sup>1</sup> Die Gemeindeversammlung ist unter Angabe der Verhandlungsgegenstände mindestens zehn Tage zuvor im Amtsblatt auszuschreiben.
+<sup>1</sup> Die Gemeindeversammlung ist mindestens zwanzig Tage zuvor im Amtsblatt auszuschreiben. \*
 
 <sup>2</sup> Über Gegenstände, die nicht angekündigt worden sind, dürfen keine Beschlüsse gefasst werden.
 
-<sup>3</sup> Berichte und Anträge sind mindestens zehn Tage vor der Gemeindeversammlung auf der Gemeindekanzlei aufzulegen und an die Haushaltungen in der Gemeinde zu verteilen.
+<sup>3</sup> Berichte und Anträge sind mindestens zwanzig Tage vor der Gemeindeversammlung auf der Gemeindekanzlei aufzulegen und an die Haushaltungen in der Gemeinde zu verteilen. \*
 
 ###### § 73 Leitung der Verhandlungen
 
@@ -660,7 +712,7 @@ beschliesst:
 
 <sup>2</sup> Sind zahlreiche Wortbegehren gestellt, kann der Präsident die Redezeit beschränken. Eine Beschränkung der Redezeit gilt nicht für die Berichterstatter des Gemeinderates.
 
-<sup>3</sup> Über einen Antrag auf Schluss der Beratung wird ohne Diskussion unverzüglich abgestimmt. Wer das Wort vor der Abstimmung über Schluss der Beratung verlangt hat oder noch verlangt, kann zur Sache noch sprechen.
+<sup>3</sup> … \*
 
 <sup>4</sup> Der Präsident kann einem Redner nach erfolgter Mahnung das Wort entziehen, wenn dieser offensichtlich nicht zur Sache oder ungebührlich spricht.
 
@@ -668,7 +720,7 @@ beschliesst:
 
 <sup>1</sup> Jeder Stimmberechtigte kann Änderungsanträge stellen, soweit das Gesetzes nicht ausschliesst.
 
-<sup>2</sup> Über Ordnungsanträge, wie Anträge auf Verschiebung der Beratung oder Abstimmung, Redezeitbeschränkung, Rückweisung an den Gemeinderat oder eine Kommission, Überweisung an eine Kommission, entscheidet die Versammlung unverzüglich.
+<sup>2</sup> Über Ordnungsanträge, wie Anträge auf Verschiebung der Beratung oder Abstimmung, Schluss der Beratung, Redezeitbeschränkungen, Rückweisung an den Gemeinderat, Rück- oder Überweisung an eine bestehende Kommission, entscheidet die Versammlung unverzüglich. \*
 
 <sup>3</sup> Der Gemeinderat kann die weitere Beratung und die Abstimmung auf eine spätere Gemeindeversammlung verschieben, wenn er die Auswirkungen von Änderungsanträgen näher abklären will.
 
@@ -678,7 +730,7 @@ beschliesst:
 
 <sup>2</sup> Bei Wahlen und Abstimmungen entscheidet das offene Handmehr der Stimmberechtigten.
 
-<sup>3</sup> Wenn ein Sechstel der anwesenden Stimmberechtigten es verlangt, ist geheim zu wählen bzw. abzustimmen.
+<sup>3</sup> Wenn ein Sechstel der anwesenden Stimmberechtigten es verlangt, ist geheim abzustimmen. Wenn eine anwesende stimmberechtigte Person es verlangt, ist geheim zu wählen. \*
 
 <sup>4</sup> Stehen sich mehrere Anträge gegenüber, bestimmt der Präsident die Abstimmungsfolge. Wird ein Einwand erhoben, entscheidet die Gemeindeversammlung.
 
@@ -710,7 +762,9 @@ beschliesst:
 
 <sup>1</sup> Die Stimmberechtigten können dem Gemeinderat ausserhalb der auf der Traktandenliste stehenden Geschäfte Fragen stellen und Auskünfte über die Tätigkeit der Gemeindebehörden, der öffentlich-rechtlichen Anstalten oder anderer mit gemeindlichen Aufgaben betrauten Personen verlangen, soweit hiefür ein öffentliches Interesse besteht.
 
-<sup>2</sup> Werden solche Anfragen spätestens zehn Tage vor der Gemeindeversammlung schriftlich dem Gemeinderat eingereicht, sind sie sofort zu beantworten. Bei kurzfristigeren Anfragen steht dem Gemeinderat die sofortige Beantwortung frei. \*
+<sup>2</sup> Werden solche Anfragen spätestens 20 Tage vor der Gemeindeversammlung schriftlich dem Gemeinderat eingereicht, sind sie sofort zu beantworten. Bei kurzfristigeren Anfragen steht dem Gemeinderat die sofortige Beantwortung frei. \*
+
+<sup>3</sup> Die Gemeindebehörde stellt der Interpellantin bzw. dem Interpellanten und den Parteien die Antwort des Gemeinderats zu den gestellten Fragen am Tag vor der Gemeindeversammlung bis spätestens 12.00 Uhr zu. \*
 
 ###### § 82 Konsultativabstimmungen
 
@@ -728,7 +782,7 @@ beschliesst:
 
 ###### § 84 Aufgaben und Befugnisse
 
-<sup>1</sup> Der Gemeinderat besorgt die Gemeindeangelegenheiten, soweit sie nicht durch Gesetz oder Gemeindebeschluss einem andern Organ zugewiesen sind.
+<sup>1</sup> Der Gemeinderat besorgt die Gemeindeangelegenheiten, soweit sie nicht durch Gesetz oder Gemeindebeschluss einem andern Organ zugewiesen sind. Ihm steht die Aufsicht über die gesamte Gemeindeverwaltung zu. \*
 
 <sup>2</sup> Der Gemeinderat regelt im Rahmen des Gesetzes die Organisation der Gemeindeverwaltung. Der Gemeinderat stellt den Gemeindeschreiber an. \*
 
@@ -742,7 +796,7 @@ beschliesst:
 
 <sup>2</sup> Der Gemeinderat ist selbstständig zur Wahrung der Interessen der Gemeinde vor allen Gerichten und anderen Behörden befugt, insbesondere zur Erhebung von Klagen und Beschwerden sowie von Rechtsmitteln.
 
-<sup>3</sup> Zur Anhebung einer zivilrechtlichen Klage bedarf er einer Vollmacht der Gemeindeversammlung. Diese erstreckt sich auch auf allfällige Rechtsmittel.
+<sup>3</sup> … \*
 
 ###### § 86 Unaufschiebbare Geschäfte
 
@@ -750,13 +804,21 @@ beschliesst:
 
 <sup>2</sup> Allgemeinverbindliche Erlasse treten nach Ablauf von sechs Monaten ausser Kraft, wenn sie nicht innert dieser Frist von der Gemeindeversammlung bestätigt werden.
 
-###### § 87 Bestimmung und Aufteilung der Amtsbereiche
+###### § 87 Bestimmung und Aufteilung der Aufgabenbereiche \*
 
-<sup>1</sup> Der Gemeinderat legt vorbehältlich einer anderen Regelung die Amtsbereiche fest und teilt diese unter seine Mitglieder auf. Er regelt überdies die Zeichnungsbefugnis in den einzelnen Amtsbereichen.
+<sup>1</sup> Der Gemeinderat legt vorbehältlich einer anderen Regelung die Aufgabenbereiche fest und teilt diese unter seine Mitglieder auf. Er regelt überdies die Zeichnungsbefugnis in den einzelnen Aufgabenbereichen. \*
 
-<sup>2</sup> Der Gemeinderat kann die Besorgung bestimmter Geschäfte einem Ratsausschuss oder einzelnen seiner Mitglieder übertragen.
+<sup>2</sup> … \*
 
-<sup>3</sup> Die einzelnen Mitglieder haben die in ihren Amtsbereich fallenden Geschäfte vorzubereiten.
+<sup>3</sup> Die einzelnen Mitglieder haben die in ihren Aufgabenbereich fallenden Geschäfte im Rat zu vertreten. \*
+
+###### § 87a \* Kompetenzdelegation
+
+<sup>1</sup> Der Gemeinderat ist ermächtigt, seine Entscheidungsbefugnisse in Verwaltungsangelegenheiten in einzelnen, genau bezeichneten Bereichen einem Ratsausschuss oder einzelnen seiner Mitglieder zu delegieren.
+
+<sup>2</sup> Ratsausschüsse und einzelne Mitglieder des Gemeinderats sind ermächtigt, die ihnen kraft Gesetz oder Delegation zustehenden Kompetenzen an die ihnen direkt unterstellten Dienststellen zu delegieren.
+
+<sup>3</sup> Die gemäss Abs. 1 und 2 delegierten Kompetenzen sind in geeigneter Form zu publizieren.
 
 ###### § 88 Geschäftsordnung
 
@@ -765,14 +827,14 @@ beschliesst:
 - 1. Der Präsident ruft den Gemeinderat zusammen, wenn es ihm nötig erscheint oder wenn zwei Mitglieder es verlangen.
 - 2. Kein Mitglied darf ohne wichtigen Grund einer Sitzung fernbleiben.
 - 3. Die Mitglieder sind bei Abstimmungen und Wahlen zur Stimmabgabe verpflichtet.
-- 4. Der Rat ist beschlussfähig, wenn die Mehrheit der Mitglieder anwesend ist. Für die Zurücknahme oder Änderung eines schon gefassten Beschlusses ist eine Stimme mehr als diejenige des Mehrs der Mitglieder erforderlich.
+- 4. \* Der Rat ist beschlussfähig, wenn die Mehrheit aller Mitglieder anwesend ist. Für die Zurücknahme oder Änderung eines Beschlusses ist eine Stimme mehr als diejenige des Mehrs der Mitglieder erforderlich. Nach Ablauf eines Jahres seit Inkrafttreten eines Beschlusses entscheidet für dessen Zurücknahme oder Änderung das einfache Mehr.
 - 5. Der Präsident leitet die Verhandlungen und wacht über die Einhaltung der Geschäftsordnung.
-- 6. Zu Beginn einer Sitzung werden dem Rat Sitzungsprotokolle und Präsidialverfügungen gemäss § 90 zur Genehmigung vorgelegt. Dann behandelt der Rat die neuen Geschäfte in der vom Präsidenten bestimmten Reihenfolge.
+- 6. \* Zu Beginn einer Sitzung werden dem Rat Sitzungsprotokolle zur Genehmigung und Präsidialentscheide gemäss § 90 Abs. 2 zur Orientierung vorgelegt. Dann behandelt der Rat die neuen Geschäfte in der vom Präsidium bestimmten Reihenfolge.
 - 7. Bei Abstimmungen und Wahlen entscheidet unter Vorbehalt von Ziff. 4 das einfache Mehr, bei Stimmengleichheit entscheidet die Stimme des Präsidenten.
 - 8. Auf ein Geschäft, das dem Präsidenten und den Mitgliedern vor der Sitzung nicht bekannt war, darf nur eingetreten werden, wenn kein Mitglied Einsprache erhebt oder wenn der Rat die Behandlung dringlich erklärt.
 - 9. Ein ausstandspflichtiges Mitglied hat den Sitzungsraum vor Behandlung des Geschäftes zu verlassen.
 
-<sup>2</sup> Der Gemeindeschreiber führt das Protokoll. Er hat beratende Stimme und das Recht, Anträge zu stellen.
+<sup>2</sup> Der Gemeindeschreiber hat beratende Stimme und das Recht, Anträge zu stellen. \*
 
 ### 2.2.5. Gemeindepräsident
 
@@ -782,13 +844,13 @@ beschliesst:
 
 - 1. er leitet die Gemeindeversammlung und die Sitzungen des Gemeinderates;
 - 2. er überwacht den Vollzug der Beschlüsse der Gemeindeversammlung und des Gemeinderates, der Anordnungen des Regierungsrates sowie der Gesetze und Verordnungen des Bundes und des Kantons, soweit sie von der Gemeinde zu vollziehen sind;
-- 3. er überwacht die Tätigkeit der Gemeindebeamten und -angestellten, soweit diese nicht einem anderen Mitglied oder einem andern Organ unterstellt sind.
+- 3. \* er überwacht die Tätigkeit der gemeindlichen Mitarbeiterinnen bzw. Mitarbeiter, soweit diese nicht einem anderen Mitglied oder einem anderen Organ unterstellt sind.
 
-###### § 90 Präsidialverfügungen
+###### § 90 Präsidialentscheide und Zirkularbeschlüsse \*
 
-<sup>1</sup> Der Gemeindepräsident kann Geschäfte von untergeordneter Bedeutung durch Präsidialverfügung erledigen.
+<sup>1</sup> Das Gemeindepräsidium kann Geschäfte von untergeordneter Bedeutung durch Präsidialentscheid erledigen. \*
 
-<sup>2</sup> Der Gemeindepräsident handelt für den Gemeinderat, wenn unverzüglich Massnahmen zu treffen sind. Er tut dies wenn möglich im Einvernehmen mit dem Ratsmitglied, dessen Amtsbereich betroffen ist. Er orientiert den Rat an der nächsten Sitzung über die getroffenen Massnahmen.
+<sup>2</sup> Wenn unverzüglich Massnahmen zu treffen sind, handelt das Gemeindepräsidium für den Gemeinderat oder holt den Beschluss auf dem Zirkularweg ein. Es tut dies wenn möglich im Einvernehmen mit dem Ratsmitglied, dessen Amtsbereich betroffen ist. Es orientiert den Rat an der nächsten Sitzung über die getroffenen Massnahmen. \*
 
 ###### § 91 Stellvertretung
 
@@ -803,9 +865,11 @@ beschliesst:
 - 1. er führt das Protokoll an der Gemeindeversammlung und im Gemeinderat;
 - 2. er leitet die Gemeindekanzlei;
 - 3. er führt die Sammlung des Gemeinderechtes;
-- 4. er amtet als öffentliche Urkundsperson nach den entsprechenden gesetzlichen Bestimmungen;
-- 5. \* er führt das Stimmregister, die Zivilstandsregister sowie alle weiteren Register, soweit der Gemeinderat die Führung nicht einem anderen Beamten übertragen hat;
+- 4. \* er amtet in der Regel als öffentliche Urkundsperson nach den entsprechenden gesetzlichen Bestimmungen;
+- 5. \* er führt das Stimmregister sowie alle weiteren Register;
 - 6. er besorgt die weiteren Geschäfte, die ihm durch Gesetz oder vom Gemeinderat übertragen sind.
+
+<sup>2</sup> Der Gemeinderat kann bestimmte Aufgaben des Gemeindeschreibers anderen Dienststellen übertragen. \*
 
 ###### § 93 Stellvertretung
 
@@ -813,12 +877,27 @@ beschliesst:
 
 ### 2.2.7. Rechnungsprüfungskommission
 
-###### § 94 Aufgaben
+###### § 93a \* Mitgliederzahl
 
-<sup>1</sup> Die Rechnungsprüfungskommission hat folgende Aufgaben:
+<sup>1</sup> Die Rechnungsprüfungskommission besteht aus mindestens drei Mitgliedern. Durch Gemeindebeschluss kann die Mitgliederzahl erhöht werden.
 
-- 1. sie prüft jährlich die Rechnungsführung der Gemeinde und ihrer Anstalten; sie kann dem Gemeinderat zusätzliche Revisionen durch Fachleute beantragen;
-- 2. sie prüft, ob der Voranschlag den Vorschriften über den Gemeindehaushalt und das Rechnungswesen entspricht.
+###### § 94 Aufgaben und Befugnisse \*
+
+<sup>1</sup> Die Rechnungsprüfungskommission erfüllt ihre Aufgaben nach Massgabe des Gesetzes und unter Beachtung der allgemein anerkannten Grundsätze der Revision. \*
+
+- 1. \* …
+- 2. \* …
+
+<sup>2</sup> Die Rechnungsprüfungskommission ist zuständig für die Prüfung des Finanzhaushaltes der Gemeinden und ihrer Anstalten. Sie prüft insbesondere: \*
+
+- 1. die (Global-) Budgets;
+- 2. die Leistungsaufträge (§ 18a);
+- 3. die Jahresrechnung;
+- 4. die Projekt- und Kreditabrechnungen.
+
+<sup>3</sup> Durch Gemeindebeschluss können Gemeinden ohne Grossen Gemeinderat der Rechnungsprüfungskommission weitere Aufgaben und Befugnisse übertragen, namentlich die Ausübung der Oberaufsicht über den Gemeinderat und über die Gemeindeverwaltung, die Berichterstattung über Vorlagen, die Prüfung der Geschäftsführung des Gemeinderats sowie die Überprüfung einzelner Dienststellen oder einzelner Geschäfte. \*
+
+<sup>4</sup> Die Rechnungsprüfungskommission kann Sachverständige beiziehen, sofern die Durchführung ihrer Aufgaben besondere Fachkenntnisse erfordert oder im Rahmen der ordentlichen Prüfung nicht gewährleistet werden kann. \*
 
 ###### § 95 Akteneinsicht
 
@@ -828,17 +907,17 @@ beschliesst:
 
 ###### § 96 Berichterstattung
 
-<sup>1</sup> Die Rechnungsprüfungskommission erstattet der Gemeindeversammlung Bericht. Sie stellt der Gemeindeversammlung Antrag auf Genehmigung oder Rückweisung der Rechnung und des Voranschlages. Der Bericht soll allfällige Mängel der Rechnungsführung sowie eine gesetzwidrige Verwendung öffentlicher Mittel festhalten.
+<sup>1</sup> Die Rechnungsprüfungskommission erstattet der Gemeindeversammlung Bericht. Sie stellt der Gemeindeversammlung Antrag auf Genehmigung oder Rückweisung der Rechnung, der (Global-) Budgets und der Leistungsaufträge. Der Bericht hält allfällige Mängel der Rechnungsführung sowie eine gesetzwidrige Verwendung öffentlicher Mittel fest und ist umgehend in Kopie der Direktion des Innern zuzustellen. Sind der Rechnungsprüfungskommission zusätzliche Aufgaben gemäss § 94 Abs. 3 übertragen worden, so ist auch darüber zu berichten. \*
 
-<sup>2</sup> Stellt die Rechnungsprüfungskommission bei der Prüfung der Rechnungsführung Fehler oder Ordnungswidrigkeiten fest, teilt sie das dem Gemeinderat mit. Sie gibt dem betreffenden Gemeindeorgan Gelegenheit zur Behebung des Mangels, bevor sie der Gemeindeversammlung oder der Aufsichtsbehörde Bericht erstattet.
+<sup>2</sup> Stellt die Rechnungsprüfungskommission bei der Prüfung der Rechnungsführung Fehler oder Ordnungswidrigkeiten fest, teilt sie das dem Gemeinderat mit. Sie gibt dem betreffenden Gemeindeorgan Gelegenheit zur Behebung des Mangels, bevor sie der Gemeindeversammlung und der Direktion des Innern Bericht erstattet. \*
 
-<sup>3</sup> Stellt die Rechnungsprüfungskommission erhebliche Pflichtverletzungen, Missstände oder strafbare Handlungen fest, oder besteht ein entsprechender Verdacht, erstattet sie dem Gemeinderat unverzüglich Bericht und unterrichtet die Direktion des Innern.
+<sup>3</sup> Stellt die Rechnungsprüfungskommission erhebliche Pflichtverletzungen, Missstände oder strafbare Handlungen fest oder besteht ein entsprechender Verdacht, erstattet sie dem Gemeinderat und der Direktion des Innern unverzüglich Bericht. \*
 
 ### 2.2.8. Kommissionen
 
 ###### § 97 Grundsätze
 
-<sup>1</sup> Durch Gemeindereglemente können einzelne Befugnisse des Gemeinderates einer Kommission übertragen werden.
+<sup>1</sup> Durch Gemeindebeschluss können in einzelnen, genau bezeichneten Bereichen Entscheidungsbefugnisse des Gemeinderats in Verwaltungsangelegenheiten einer Kommission übertragen werden. Die delegierten Kompetenzen sind in geeigneter Form zu publizieren. \*
 
 <sup>2</sup> Der Gemeinderat kann für besondere Aufgaben Kommissionen einsetzen. Sie haben in der Regel beratende Funktion.
 
@@ -846,26 +925,22 @@ beschliesst:
 
 <sup>1</sup> Die Kommissionen stehen unter der Aufsicht des Gemeinderates und haben diesem auf Verlangen über ihre Tätigkeit zu berichten.
 
-### 2.2.9. Gemeindebeamte und Angestellte
+### 2.2.9. Mitarbeiterinnen bzw. Mitarbeiter der Gemeinde \*
 
 ###### § 99 Grundsatz
 
-<sup>1</sup> Die Rechte und Pflichten der Gemeindebeamten und Angestellten richten sich nach dem Gesetz und nach dem Dienst- und Besoldungsreglement der Gemeinde.
+<sup>1</sup> Die Rechte und Pflichten der Mitarbeiterinnen bzw. Mitarbeiter richten sich nach dem Gesetz und nach dem Dienst- und Besoldungsreglement der Gemeinde. \*
 
 <sup>2</sup> Soweit Bestimmungen fehlen, werden die kantonalen Vorschriften sinngemäss angewendet.
 
-###### § 100 Besondere Funktionen – Rechnungsführer
+###### § 100 \* …
 
-<sup>1</sup> Als Rechnungsführer ist wählbar, wer sich über eine abgeschlossene kaufmännische Lehre oder eine andere, gleichwertige Ausbildung ausweist.
-
-<sup>2</sup> Der Rechnungsführer besorgt das Rechnungs- und Kassawesen der Gemeinde. Er ist verantwortlich für die Buchführung, für den Zahlungsverkehr sowie für die Verwahrung und Verwaltung der Vermögenswerte.
-
-###### § 101 Besondere Funktionen – Gemeindeweibel
+###### § 101 Gemeindeweibel \*
 
 <sup>1</sup> Dem Gemeindeweibel obliegen:
 
 - 1. die ihm vom Gemeinderat übertragenen Aufgaben;
-- 2. die amtliche Zustellung von Mitteilungen und Vorladungen, die Vollstreckung von Verfügungen und Gerichtsbefehlen;
+- 2. \* die amtliche Zustellung von Mitteilungen und Vorladungen, die Vollstreckung von Entscheiden und Gerichtsbefehlen;
 - 3. Tatbestandsaufnahmen, soweit hierzu nicht eine richterliche Anordnung erforderlich ist.
 
 ## 2.3. Einwohnergemeinden mit Grossem Gemeinderat
@@ -910,9 +985,9 @@ beschliesst:
 
 <sup>1</sup> Zur Ausübung der Oberaufsicht über den Gemeinderat und über die Gemeindeverwaltung sowie zur Berichterstattung über die Vorlagen kann der Grosse Gemeinderat eine ständige Geschäftsprüfungskommission sowie besondere Untersuchungskommissionen einsetzen.
 
-<sup>2</sup> Sofern der Grosse Gemeinderat eine ständige Geschäftsprüfungskommission eingesetzt hat, prüft diese die Geschäftsführung des Gemeinderates und an Stelle der Rechnungsprüfungskommission den Voranschlag.
+<sup>2</sup> Sofern der Grosse Gemeinderat eine ständige Geschäftsprüfungskommission eingesetzt hat, prüft diese die Geschäftsführung des Gemeinderats und an Stelle der Rechnungsprüfungskommission die (Global-) Budgets und die Leistungsaufträge (§ 18a). \*
 
-<sup>3</sup> Die Geschäftsprüfungskommission kann der Rechnungsprüfungskommission die Überprüfung einzelner Verwaltungsstellen oder einzelner Geschäfte beantragen. Die Rechnungsprüfungskommission unterrichtet die Geschäftsprüfungskommission über das Ergebnis der Prüfung.
+<sup>3</sup> Die Geschäftsprüfungskommission kann der Rechnungsprüfungskommission die Überprüfung einzelner Dienststellen oder einzelner Geschäfte beantragen. Die Rechnungsprüfungskommission unterrichtet die Geschäftsprüfungskommission über das Ergebnis der Prüfung. \*
 
 ###### § 108 Geschäftsprüfungs- und Untersuchungskommission – Akteneinsicht und Auskunftsrecht
 
@@ -939,7 +1014,7 @@ beschliesst:
 <sup>1</sup> Folgende Beschlüsse des Grossen Gemeinderates können dem Referendum nicht unterstellt werden:
 
 - 1. Ausgabenbeschlüsse, die einen in der Gemeindeordnung festgesetzten Betrag nicht erreichen;
-- 2. Genehmigung des Voranschlages und der Jahresrechnung.
+- 2. \* Genehmigung des Budgets und der Jahresrechnung.
 
 <sup>2</sup> Die Gemeindeordnung kann weitere Geschäfte dem fakultativen Referendum entziehen.
 
@@ -990,7 +1065,7 @@ beschliesst:
 
 <sup>1</sup> Auf dem Gebiet jeder Einwohnergemeinde besteht unter Vorbehalt von § 126 eine Bürgergemeinde. Sie hat keine Gebietshoheit.
 
-<sup>2</sup> Zur Bürgergemeinde gehören alle in dieser Gemeinde Heimatberechtigten (§ 71 Kantonsverfassung[^16]).
+<sup>2</sup> Zur Bürgergemeinde gehören alle in dieser Gemeinde Heimatberechtigten (§ 71 Kantonsverfassung[^15]).
 
 ###### § 120 Aufgaben
 
@@ -1009,7 +1084,7 @@ beschliesst:
 
 ###### § 122 Stimmrecht
 
-<sup>1</sup> Stimmberechtigt sind die im Kanton Zug wohnhaften und aufgrund des Bürgerrechtes steuerpflichtigen, gemäss § 27 der Kantonsverfassung[^17] stimmfähigen Bürger und Bürgerinnen.
+<sup>1</sup> Stimmberechtigt sind die im Kanton Zug wohnhaften und aufgrund des Bürgerrechtes steuerpflichtigen, gemäss § 27 der Kantonsverfassung[^16] stimmfähigen Bürger und Bürgerinnen.
 
 ###### § 123 Organisation
 
@@ -1059,7 +1134,7 @@ beschliesst:
 
 ###### § 131 Stimmrecht
 
-<sup>1</sup> Stimmberechtigt sind die auf dem Gebiet der betreffenden Kirchgemeinde wohnhaften, gemäss § 27 der Kantonsverfassung[^18] stimmfähigen Personen der gleichen Konfession, unter Vorbehalt des Ausländerstimmrechtes gemäss § 133.
+<sup>1</sup> Stimmberechtigt sind die auf dem Gebiet der betreffenden Kirchgemeinde wohnhaften, gemäss § 27 der Kantonsverfassung[^17] stimmfähigen Personen der gleichen Konfession, unter Vorbehalt des Ausländerstimmrechtes gemäss § 133.
 
 ###### § 132 Organisation
 
@@ -1075,17 +1150,17 @@ beschliesst:
 
 ###### § 134 Kirchenrat
 
-<sup>1</sup> Der Kirchenrat besteht aus mindestens drei und höchstens elf Mitgliedern und dem Kirchenschreiber mit beratender Stimme. Die Kirchgemeindeversammlung bestimmt, ob ein oder zwei Pfarrer dem Kirchenrat von Amtes wegen angehören sollen.
+<sup>1</sup> Der Kirchenrat besteht aus mindestens drei und höchstens elf Mitgliedern und dem Kirchenschreiber mit beratender Stimme. Die Kirchgemeindeversammlung bestimmt, ob ein oder zwei Pfarrerinnen bzw. Pfarrer oder die Pfarreileitung mit ein oder zwei Vertretenden dem Kirchenrat von Amtes wegen mit beratender Stimme angehören sollen. \*
 
 ###### § 135 Pfarrwahl
 
-<sup>1</sup> Die Kirchgemeindeversammlung wählt die Pfarrer.
+<sup>1</sup> Die Kirchgemeindeversammlung bzw. der Grosse Gemeinderat wählt die Pfarrerinnen bzw. die Pfarrer oder die Pfarreileitung. \*
 
 # 5. Die Korporationsgemeinden
 
 ###### § 136 Gliederung
 
-<sup>1</sup> Die Teilhaber an Korporationsgut bilden eine Korporationsgemeinde (§ 73 Abs. 1 Kantonsverfassung[^19]).
+<sup>1</sup> Die Teilhaber an Korporationsgut bilden eine Korporationsgemeinde (§ 73 Abs. 1 Kantonsverfassung[^18]).
 
 <sup>2</sup> Die Satzungen der Korporationen bestimmen, wer Anteilhaber des Korporationsgutes ist und wer als neuer Korporationsgenosse aufgenommen werden kann.
 
@@ -1099,11 +1174,11 @@ beschliesst:
 
 ###### § 138 Stimmrecht
 
-<sup>1</sup> Stimmberechtigt sind die nach § 27 der Kantonsverfassung[^20] und den Satzungen stimmfähigen Genossen, die in der Schweiz Wohnsitz haben, oder, wo Realnutzungsberechtigungen bestehen, die stimmfähigen Inhaber dieser Realrechte oder deren Bevollmächtigte.
+<sup>1</sup> Stimmberechtigt sind die nach § 27 der Kantonsverfassung[^19] und den Satzungen stimmfähigen Genossen, die in der Schweiz Wohnsitz haben, oder, wo Realnutzungsberechtigungen bestehen, die stimmfähigen Inhaber dieser Realrechte oder deren Bevollmächtigte.
 
 ###### § 139 Erhaltung des Korporationsgutes
 
-<sup>1</sup> Das Korporationsgut ist in seinem Bestand als unteilbares Gut zu erhalten; vorbehalten bleiben gemeinnützige Zuwendungen (§ 73 Abs. 2 Kantonsverfassung[^21]).
+<sup>1</sup> Das Korporationsgut ist in seinem Bestand als unteilbares Gut zu erhalten; vorbehalten bleiben gemeinnützige Zuwendungen (§ 73 Abs. 2 Kantonsverfassung[^20]).
 
 <sup>2</sup> Ein allfälliger Nutzen darf nur ausgerichtet werden, soweit entsprechende Erträge vorhanden sind. Die bestehenden Realnutzungsrechte bleiben gewahrt.
 
@@ -1131,7 +1206,7 @@ beschliesst:
 
 ## 6.1. Änderung bisherigen Rechts
 
-###### § 143 Abzuändernde Erlasse[^22]
+###### § 143 Abzuändernde Erlasse[^21]
 
 ## 6.2. Aufgehobene Erlasse
 
@@ -1139,12 +1214,12 @@ beschliesst:
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere:
 
-- 1. Gesetz betreffend die Ausscheidung der Gemeindegüter vom 18. Januar 1875[^23];
-- 2. Gesetz betreffend das Gemeindewesen vom 20. November 1876[^24] samt den seither ergangenen Änderungen und Ergänzungen;
-- 3. Gesetz betreffend die Einführung der ausserordentlichen Gemeindeorganisation vom 5. Mai 1960[^25];
-- 4. Verordnung über den Fähigkeitsausweis für Rechnungsführer der Gemeinden vom 5. Juni 1952[^26];
-- 5. Gesetz über Niederlassung und Aufenthalt der Schweizer Bürger vom 31. August 1950[^27];
-- 6. Verordnung über den Steuerausgleich unter den Bürgergemeinden vom 11. November 1955[^28].
+- 1. Gesetz betreffend die Ausscheidung der Gemeindegüter vom 18. Januar 1875[^22];
+- 2. Gesetz betreffend das Gemeindewesen vom 20. November 1876[^23] samt den seither ergangenen Änderungen und Ergänzungen;
+- 3. Gesetz betreffend die Einführung der ausserordentlichen Gemeindeorganisation vom 5. Mai 1960[^24];
+- 4. Verordnung über den Fähigkeitsausweis für Rechnungsführer der Gemeinden vom 5. Juni 1952[^25];
+- 5. Gesetz über Niederlassung und Aufenthalt der Schweizer Bürger vom 31. August 1950[^26];
+- 6. Verordnung über den Steuerausgleich unter den Bürgergemeinden vom 11. November 1955[^27].
 
 ###### § 145 Gemeindliches Recht
 
@@ -1168,7 +1243,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz wird dem Volk zusammen mit der Verfassungsvorlage zur Abstimmung unterbreitet.
 
-<sup>2</sup> Der Regierungsrat beschliesst den Zeitpunkt des Inkrafttretens[^29].
+<sup>2</sup> Der Regierungsrat beschliesst den Zeitpunkt des Inkrafttretens[^28].
 
 Angenommen in der Volksabstimmung vom 30. Nov. 1980 (GS 22, 137).
 
@@ -1226,17 +1301,154 @@ GS 22, 95
 | 30.09.2010 | 01.01.2010 | § 59 Abs. 1, 7. | aufgehoben | GS 30, 755 |
 | 26.01.2012 | 01.01.2013 | § 59 Abs. 1, 5. | geändert | GS 31, 441 |
 | 26.01.2012 | 01.01.2013 | § 120 Abs. 1, 2. | geändert | GS 31, 441 |
+| 23.05.2013 | 03.08.2013 | § 3 Abs. 2 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 5<sup>ter</sup> Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 5<sup>ter</sup> Abs. 2a | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 5<sup>ter</sup> Abs. 2b | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 5<sup>ter</sup> Abs. 2c | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 6 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 6 Abs. 1, 1. | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 6 Abs. 1, 2. | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 7 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 7 Abs. 2 | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 10 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 10 Abs. 4 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 11 Abs. 2, 4. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 12 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 12 Abs. 4 | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 12 Abs. 5 | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 13 | Titel geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 13 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 13 Abs. 2 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 13 Abs. 3 | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 14 Abs. 1 | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 15 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 15 Abs. 2 | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 17 Abs. 2 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 18 Abs. 2 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | Titel 1.3a. | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 18a | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 36 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 36 Abs. 1, 1. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 36 Abs. 1, 2. | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 36 Abs. 1, 4. | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 36 Abs. 1, 5. | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 36 Abs. 1, 7. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 36 Abs. 1a | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 37 | Titel geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 37 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 37 Abs. 2 | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 37a | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 39 Abs. 1, 1. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 39 Abs. 1, 3. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 39 Abs. 3 | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 49 | Titel geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 49 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 57e<sup>bis</sup> | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 57f | Titel geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 57f Abs. 1 | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 57f Abs. 4 | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 59 Abs. 1, 3. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 59 Abs. 1, 5. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 59 Abs. 1, 9. | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 59 Abs. 1, 12. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 59 Abs. 1, 13. | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 59 Abs. 1, 14. | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 61 Abs. 1a | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 61 Abs. 2 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 64 Abs. 2 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 64 Abs. 2, 5. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 64 Abs. 2, 6. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 66 Abs. 2, 1. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 66 Abs. 3 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 66 Abs. 5 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 69 Abs. 1, 1. | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 69 Abs. 1, 4. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 69 Abs. 1, 10a. | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 72 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 72 Abs. 3 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 75 Abs. 3 | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 76 Abs. 2 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 77 Abs. 3 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 81 Abs. 2 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 81 Abs. 3 | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 84 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 85 Abs. 3 | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 87 | Titel geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 87 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 87 Abs. 2 | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 87 Abs. 3 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 87a | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 88 Abs. 1, 4. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 88 Abs. 1, 6. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 88 Abs. 2 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 89 Abs. 1, 3. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 90 | Titel geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 90 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 90 Abs. 2 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 92 Abs. 1, 4. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 92 Abs. 1, 5. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 92 Abs. 2 | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 93a | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 94 | Titel geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 94 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 94 Abs. 1, 1. | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 94 Abs. 1, 2. | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 94 Abs. 2 | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 94 Abs. 3 | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 94 Abs. 4 | eingefügt | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 96 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 96 Abs. 2 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 96 Abs. 3 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 97 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | Titel 2.2.9. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 99 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 100 | aufgehoben | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 101 | Titel geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 101 Abs. 1, 2. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 107 Abs. 2 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 107 Abs. 3 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 111 Abs. 1, 2. | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 134 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 03.08.2013 | § 135 Abs. 1 | geändert | GS 2013/042 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.09.1980 | 01.01.1982 | Erstfassung | GS 22, 95 |
+| § 3 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 5 | 28.09.2006 | 16.12.2006 | totalrevidiert | GS 28, 903 |
 | § 5<sup>bis</sup> | 28.09.2006 | 16.12.2006 | eingefügt | GS 28, 903 |
 | § 5<sup>ter</sup> | 28.09.2006 | 16.12.2006 | eingefügt | GS 28, 903 |
+| § 5<sup>ter</sup> Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 5<sup>ter</sup> Abs. 2a | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 5<sup>ter</sup> Abs. 2b | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 5<sup>ter</sup> Abs. 2c | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 6 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 6 Abs. 1, 1. | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 6 Abs. 1, 2. | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 7 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 7 Abs. 2 | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 10 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 10 Abs. 4 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 11 Abs. 2, 4. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 12 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 12 Abs. 4 | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 12 Abs. 5 | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 13 | 23.05.2013 | 03.08.2013 | Titel geändert | GS 2013/042 |
+| § 13 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 13 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 13 Abs. 3 | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 14 Abs. 1 | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 15 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 15 Abs. 2 | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
 | § 17 Abs. 1 | 28.09.2006 | 16.12.2006 | geändert | GS 28, 904 |
+| § 17 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 17<sup>bis</sup> | 28.09.2006 | 16.12.2006 | eingefügt | GS 28, 904 |
+| § 18 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| Titel 1.3a. | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 18a | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
 | § 19 | 31.08.2006 | 01.01.2007 | totalrevidiert | GS 28, 819 |
 | § 20 | 31.08.2006 | 01.01.2007 | totalrevidiert | GS 28, 819 |
 | § 21 | 31.08.2006 | 01.01.2007 | totalrevidiert | GS 28, 819 |
@@ -1252,7 +1464,23 @@ GS 22, 95
 | § 31 | 31.08.2006 | 01.01.2007 | aufgehoben | GS 28, 819 |
 | § 32 | 31.08.2006 | 01.01.2007 | aufgehoben | GS 28, 819 |
 | § 36 Abs. 1 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
+| § 36 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 36 Abs. 1, 1. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 36 Abs. 1, 2. | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 36 Abs. 1, 4. | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 36 Abs. 1, 5. | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 36 Abs. 1, 7. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 36 Abs. 1a | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 37 | 23.05.2013 | 03.08.2013 | Titel geändert | GS 2013/042 |
+| § 37 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 37 Abs. 2 | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 37a | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 39 Abs. 1, 1. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 39 Abs. 1, 3. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 39 Abs. 2 | 23.11.1999 | 01.01.2000 | geändert | GS 26, 471 |
+| § 39 Abs. 3 | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 49 | 23.05.2013 | 03.08.2013 | Titel geändert | GS 2013/042 |
+| § 49 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 57 Abs. 2 | 30.10.2008 | 01.01.2009 | aufgehoben | GS 30, 31 |
 | § 57 Abs. 3 | 30.10.2008 | 01.01.2009 | aufgehoben | GS 30, 31 |
 | § 57a | 30.08.2001 | 17.11.2001 | eingefügt | GS 27, 203 |
@@ -1261,24 +1489,91 @@ GS 22, 95
 | § 57c | 30.10.2008 | 01.01.2009 | eingefügt | GS 30, 31 |
 | § 57d | 30.10.2008 | 01.01.2009 | eingefügt | GS 30, 31 |
 | § 57e | 30.10.2008 | 01.01.2009 | eingefügt | GS 30, 31 |
+| § 57e<sup>bis</sup> | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
 | § 57f | 30.10.2008 | 01.01.2009 | eingefügt | GS 30, 31 |
+| § 57f | 23.05.2013 | 03.08.2013 | Titel geändert | GS 2013/042 |
+| § 57f Abs. 1 | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 57f Abs. 4 | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
 | § 59 Abs. 1, 3. | 30.11.2006 | 01.01.2008 | geändert | GS 29, 33 |
+| § 59 Abs. 1, 3. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 59 Abs. 1, 5. | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
+| § 59 Abs. 1, 5. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 59 Abs. 1, 7. | 30.09.2010 | 01.01.2010 | aufgehoben | GS 30, 755 |
+| § 59 Abs. 1, 9. | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 59 Abs. 1, 12. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 59 Abs. 1, 13. | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 59 Abs. 1, 14. | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 61 Abs. 1a | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 61 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 64 Abs. 2 | 28.09.2006 | 16.12.2006 | geändert | GS 28, 904 |
+| § 64 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 64 Abs. 2, 5. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 64 Abs. 2, 6. | 28.09.2006 | 16.12.2006 | geändert | GS 28, 904 |
+| § 64 Abs. 2, 6. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 65 Abs. 1 | 28.09.2006 | 16.12.2006 | geändert | GS 28, 904 |
+| § 66 Abs. 2, 1. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 66 Abs. 3 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 66 Abs. 4 | 28.09.2006 | 16.12.2006 | geändert | GS 28, 904 |
+| § 66 Abs. 5 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 67 | 28.09.2006 | 16.12.2006 | totalrevidiert | GS 28, 904 |
+| § 69 Abs. 1, 1. | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 69 Abs. 1, 4. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 69 Abs. 1, 10a. | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 72 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 72 Abs. 3 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 75 Abs. 3 | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 76 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 77 Abs. 3 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 80 Abs. 5 | 27.04.1989 | 27.04.1989 | eingefügt | GS 23, 309 |
 | § 81 Abs. 2 | 26.11.1992 | 26.11.1992 | geändert | GS 24, 211 |
+| § 81 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 81 Abs. 3 | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 84 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 84 Abs. 2 | 28.09.2006 | 16.12.2006 | geändert | GS 28, 904 |
+| § 85 Abs. 3 | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 87 | 23.05.2013 | 03.08.2013 | Titel geändert | GS 2013/042 |
+| § 87 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 87 Abs. 2 | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 87 Abs. 3 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 87a | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 88 Abs. 1, 4. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 88 Abs. 1, 6. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 88 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 89 Abs. 1, 3. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 90 | 23.05.2013 | 03.08.2013 | Titel geändert | GS 2013/042 |
+| § 90 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 90 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 92 Abs. 1, 4. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 92 Abs. 1, 5. | 29.01.2004 | 09.04.2004 | geändert | GS 28, 55 |
+| § 92 Abs. 1, 5. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 92 Abs. 2 | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 93a | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 94 | 23.05.2013 | 03.08.2013 | Titel geändert | GS 2013/042 |
+| § 94 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 94 Abs. 1, 1. | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 94 Abs. 1, 2. | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 94 Abs. 2 | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 94 Abs. 3 | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 94 Abs. 4 | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
+| § 96 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 96 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 96 Abs. 3 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 97 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| Titel 2.2.9. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 99 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 100 | 23.05.2013 | 03.08.2013 | aufgehoben | GS 2013/042 |
+| § 101 | 23.05.2013 | 03.08.2013 | Titel geändert | GS 2013/042 |
+| § 101 Abs. 1, 2. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 107 Abs. 2 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 107 Abs. 3 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 111 Abs. 1, 2. | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 113 Abs. 1 | 26.11.1992 | 26.11.1992 | geändert | GS 24, 211 |
 | § 114 Abs. 3 | 28.09.2006 | 16.12.2006 | geändert | GS 28, 904 |
 | § 120 Abs. 1, 2. | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
 | § 133 Abs. 1 | 28.09.2006 | 16.12.2006 | geändert | GS 28, 905 |
 | § 133 Abs. 2 | 28.09.2006 | 16.12.2006 | aufgehoben | GS 28, 905 |
+| § 134 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
+| § 135 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 
 [^1]: BGS 111.1
 [^2]: BGS 111.1
@@ -1291,21 +1586,20 @@ GS 22, 95
 [^9]: BGS 111.1
 [^10]: SR 431.02
 [^11]: BGS 311.1
-[^12]: BGS 157.1
+[^12]: BGS 111.1
 [^13]: BGS 111.1
-[^14]: BGS 111.1
-[^15]: BGS 131.1
+[^14]: BGS 131.1
+[^15]: BGS 111.1
 [^16]: BGS 111.1
 [^17]: BGS 111.1
 [^18]: BGS 111.1
 [^19]: BGS 111.1
 [^20]: BGS 111.1
-[^21]: BGS 111.1
-[^22]: Die Änderung der entsprechenden Erlasse sind dort publiziert und werden hier nicht mehr aufgeführt.
-[^23]: GS 5, 295
-[^24]: GS 6, 65
-[^25]: GS 18, 55
-[^26]: GS 16, 573
-[^27]: GS 16, 413
-[^28]: GS 17, 285
-[^29]: In Kraft seit 1. Jan. 1982 (GS 22, 137).
+[^21]: Die Änderung der entsprechenden Erlasse sind dort publiziert und werden hier nicht mehr aufgeführt.
+[^22]: GS 5, 295
+[^23]: GS 6, 65
+[^24]: GS 18, 55
+[^25]: GS 16, 573
+[^26]: GS 16, 413
+[^27]: GS 17, 285
+[^28]: In Kraft seit 1. Jan. 1982 (GS 22, 137).
