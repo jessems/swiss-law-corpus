@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "162.1"
 title: "Gesetz über den Rechtsschutz in Verwaltungssachen"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/162.1/versions/1138/show_as_json"
+version: "2013-08-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/162.1/versions/1205/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21054"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Rechtsschutz in Verwaltungssachen
 
 (Verwaltungsrechtspflegegesetz)
 
-Vom 1. April 1976 (Stand 1. Januar 2013)
+Vom 1. April 1976 (Stand 3. August 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -332,7 +332,7 @@ können die Kosten herabgesetzt oder ganz erlassen werden.
 
 ###### § 40 \* Weiterziehbare Entscheide
 
-<sup>1</sup> Alle Entscheide von Behörden, die dem Gemeinderat unterstellt sind, können beim Gemeinderat angefochten werden; Beschwerden gegen Entscheide des Gemeinderates, des Grossen Gemeinderates und der Gemeindeversammlung sind an den Regierungsrat zu richten.
+<sup>1</sup> Entscheide einzelner Mitglieder des Gemeinderats bzw. von Ratsausschüssen sowie von Kommissionen und Dienststellen können beim Gemeinderat angefochten werden; Beschwerden gegen Entscheide des Gemeinderats, des Grossen Gemeinderats und der Gemeindeversammlung sind an den Regierungsrat zu richten. \*
 
 <sup>2</sup> Alle Entscheide unterer kantonaler Verwaltungsbehörden, die sich auf kantonales Recht stützen, können unter Vorbehalt abweichender gesetzlicher Bestimmungen beim Regierungsrat angefochten werden.
 
@@ -848,6 +848,7 @@ GS 20, 693
 | 26.01.2012 | 01.01.2013 | § 79f | aufgehoben | GS 31, 441 |
 | 26.01.2012 | 01.01.2013 | § 79g | aufgehoben | GS 31, 441 |
 | 26.01.2012 | 01.01.2013 | § 79h | aufgehoben | GS 31, 441 |
+| 23.05.2013 | 03.08.2013 | § 40 Abs. 1 | geändert | GS 2013/042 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -872,6 +873,7 @@ GS 20, 693
 | § 28 Abs. 4 | 26.11.1998 | 01.01.2000 | eingefügt | GS 26, 423 |
 | § 33 Abs. 1 | 26.11.1998 | 01.01.2000 | geändert | GS 26, 423 |
 | § 40 | 28.08.2008 | 01.01.2009 | totalrevidiert | GS 29, 933 |
+| § 40 Abs. 1 | 23.05.2013 | 03.08.2013 | geändert | GS 2013/042 |
 | § 41 | 28.08.2008 | 01.01.2009 | totalrevidiert | GS 29, 933 |
 | § 49 | 28.09.2006 | 16.12.2006 | aufgehoben | GS 28, 883 |
 | § 50 | 28.09.2006 | 16.12.2006 | aufgehoben | GS 28, 883 |
