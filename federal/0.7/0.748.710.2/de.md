@@ -4,8 +4,8 @@ sr: "0.748.710.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509"
 title: "Übereinkommen vom 16. Dezember 1970 zur Bekämpfung der widerrechtlichen Inbesitznahme von Luftfahrzeugen"
 lang: "de"
-version: "2007-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509/20070620/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1513_1508_1509-20070620-de-pdf-a.pdf"
+version: "2013-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509/20130807/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1513_1508_1509-20130807-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 7. Juni 19712
 Schweizerische Ratifikationsurkunde hinterlegt am 14. September 1971
 In Kraft getreten für die Schweiz am 14. Oktober 1971
 
-(Stand am 20. Juni 2007)
+(Stand am 7. August 2013)
 
 Einleitung
 Die Vertragsstaaten dieses Übereinkommen
@@ -269,13 +269,12 @@ SR 0.748.0
 Bekämpfung der widerrechtlichen Inbesitznahme
 von Luftfahrzeugen
 
-Geltungsbereich am 20. Juni 20076
+Geltungsbereich am 7. August 20136
 Vertragsstaaten
 
 Ratifikation a
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -290,7 +289,7 @@ Antigua und Barbuda
 Argentinien*
 Armenien
 Aserbaidschan
-Äthiopien*
+Äthiopien
 Australien
 Bahamas
 Bahrain*
@@ -312,10 +311,9 @@ Chile*
 China*
 Hongkong* b
 Macau* c
-China (Taiwan)
 Cook-Inseln
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 
 29. August
 1979
@@ -375,8 +373,6 @@ Côte d'Ivoire
 1997
 27. Oktober
 1999
-27. Juli
-1972
 14. April
 2005 B
 9. Juli
@@ -443,8 +439,6 @@ Côte d'Ivoire
 1. Juli
 1997
 20. Dezember 1999
-26. August
-1972
 14. Mai
 2005
 14. Oktober
@@ -454,8 +448,9 @@ Côte d'Ivoire
 
 6
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/eda/de/home/topics/intla/intrea/dbstv.html).
+AS 1971 1513, 1973 976, 1978 475, 1979 1533, 1981 1676, 1982 1563, 1984 278,
+1985 249, 1987 1161, 1989 865, 1990 1872, 1992 664, 2005 1611, 2007 3761 und
+2013 2723. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 7
 
@@ -467,16 +462,16 @@ Vertragsstaaten
 
 Ratifikation a
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
 Dänemark*
 Deutschland*
+Dominica
 Dominikanische Republik
 Dschibuti
-Ecuador*
+Ecuador
 El Salvador
 Estland
 Fidschi
@@ -513,14 +508,13 @@ Kap Verde
 Kasachstan
 Katar*
 Kenia
-Kirgisistan
-Kolumbien
-Komoren
 
 17. Oktober
 1972
 11. Oktober
 1974
+26. Juli
+2005 B
 22. Juni
 1978
 24. November 1992 B
@@ -585,15 +579,11 @@ Komoren
 1981
 11. Januar
 1977 B
-25. Februar
-2000 B
-3. Juli
-1973
-1. August
-1991 B
 
 16. November 1972
 10. November 1974
+25. August
+2005
 22. Juli
 1978
 24. Dezember 1992
@@ -661,12 +651,6 @@ Komoren
 25. September 1981
 10. Februar
 1977
-27. März
-2000
-2. August
-1973
-31. August
-1991
 
 8
 
@@ -679,11 +663,13 @@ Vertragsstaaten
 
 Ratifikation a
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kirgisistan
+Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)*
@@ -723,11 +709,13 @@ Nauru
 Nepal
 Neuseeland*
 Nicaragua
-Niederlande*
-Aruba
-Niederländische Antillen
-Niger
 
+25. Februar
+2000 B
+3. Juli
+1973
+1. August
+1991 B
 24. November 1989 B
 6. Juli
 1977 B
@@ -796,10 +784,13 @@ Niger
 12. Februar
 1974
 6. November 1973 B
-27. August
-1973
-20. Dezember 1985
 
+27. März
+2000
+2. August
+1973
+31. August
+1991
 24. Dezember 1989
 5. August
 1977
@@ -865,16 +856,6 @@ Niger
 14. März
 1974
 6. Dezember 1973
-26. September 1973
-1. Januar
-1986
-11. Juli
-1974
-14. November 1971
-
-15. Oktober
-
-1971
 
 9
 
@@ -886,12 +867,17 @@ Vertragsstaaten
 
 Ratifikation a
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
-Inkrafttreten
-
+Niederlande*
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
+Niger
 Nigeria
+Niue
 Norwegen
 Oman*
 Österreich
@@ -923,21 +909,31 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Kitts und Nevis
 St. Lucia
 St. Vincent und die Grenadinen
-Südafrika*
-Sudan
-Suriname
-Swasiland
-Syrien*
-Tadschikistan
-Tansania
-Thailand
-Togo
-Tonga
 
+27. August
+27. August
+27. August
+
+10
+
+Inkrafttreten
+
+1973
+1973
+1973
+
+27. August
+1973
+27. August
+1973
+15. Oktober
+1971
 3. Juli
 1973 B
+30. September 2009 B
 23. August
 1971
 2. Februar
@@ -991,30 +987,24 @@ Tonga
 1972
 30. Mai
 1978 B
+3. September 2008 B
 8. November 1983 B
 29. November 1991 B
-30. Mai
-1972
-18. Januar
-1979 B
-27. Oktober
-1978 N
-27. Dezember 1999 B
-10. Juli
-1980 B
-29. Februar
-1996 B
-9. August
-1983 B
-16. Mai
-1978
-9. Februar
-1979 B
-21. Februar
-1977 B
 
+26. September 1973
+11. Juli
+1974
+11. Juli
+1974
+11. Juli
+1974
+11. Juli
+1974
+14. November 1971
 2. August
 1973
+30. Oktober
+2009
 14. Oktober
 1971
 4. März
@@ -1070,28 +1060,10 @@ Tonga
 29. November 1972
 29. Juni
 1978
+3. Oktober
+2008
 8. Dezember 1983
 29. Dezember 1991
-29. Juni
-1972
-17. Februar
-1979
-25. November 1975
-26. Januar
-2000
-9. August
-1980
-30. März
-1996
-8. September 1983
-15. Juni
-1978
-11. März
-1979
-23. März
-1977
-
-10
 
 0.748.710.2
 
@@ -1102,11 +1074,21 @@ Vertragsstaaten
 
 Ratifikation a
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Südafrika*
+Sudan
+Suriname
+Swasiland
+Syrien*
+Tadschikistan
+Taiwan (Chinesisches Taipei)
+Tansania
+Thailand
+Togo
+Tonga
 Trinidad und Tobago
 Tschad
 Tschechische Republik
@@ -1121,17 +1103,38 @@ Usbekistan
 Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
+Vereinigte Staaten
 Vereinigtes Königreich*
 Anguilla
 Britische Salomon-Inseln
 Gebiete unter territorialer
 Souveränität des Vereinigten
 Königreichs
-Vereinigte Staaten
 Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+30. Mai
+1972
+18. Januar
+1979 B
+27. Oktober
+1978 N
+27. Dezember 1999 B
+10. Juli
+1980 B
+29. Februar
+1996 B
+27. Juli
+1972
+9. August
+1983 B
+16. Mai
+1978
+9. Februar
+1979 B
+21. Februar
+1977 B
 31. Januar
 1972
 12. Juli
@@ -1158,48 +1161,69 @@ Zypern
 1983
 14. April
 1981 B
-22. Dezember 1971
-22. Dezember 1971
-22. Dezember 1971
-
-1. März
-11. August
-1. Januar
-1. Januar
-17. Mai
-24. Juni
-26. April
-22. März
-14. Oktober
-11. Februar
-9. März
-24. März
-6. August
-14. Mai
-21. Januar
-21. Januar
-21. Januar
-
-1972
-1972
-1993
-1982
-1973
-1999
-1972
-1972
-1971
-1977
-1994
-1989
-1983
-1981
-1972
-1972
-1972
-
-22. Dezember 1971
 14. September 1971
+22. Dezember 1971
+22. Dezember 1971
+22. Dezember 1971
+
+29. Juni
+1972
+17. Februar
+1979
+25. November 1975
+26. Januar
+2000
+9. August
+1980
+30. März
+1996
+26. August
+1972
+8. September 1983
+15. Juni
+1978
+11. März
+1979
+23. März
+1977
+1. März
+1972
+11. August
+1972
+1. Januar
+1993
+1. Januar
+1982
+17. Mai
+1973
+24. Juni
+1999
+26. April
+1972
+22. März
+1972
+14. Oktober
+1971
+11. Februar
+1977
+9. März
+1994
+24. März
+1989
+6. August
+1983
+14. Mai
+1981
+14. Oktober
+1971
+21. Januar
+1972
+21. Januar
+1972
+21. Januar
+1972
+
+22. Dezember 1971
 17. September 1979 B
 1. Juli
 1991 B
@@ -1207,33 +1231,48 @@ Zypern
 1972 B
 
 21. Januar
-14. Oktober
 17. Oktober
 31. Juli
 6. Juli
-
-1972
-1971
-1979
-1991
-1972
 
 *
 
 a
 
+1972
+1979
+1991
+1972
+
+Vorbehalte und Erklärungen.
+Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
+jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen
+Zivilluftfahrtsorganisation: www.icao.int/publications/Pages/doc-series.aspx eingesehen
+oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen
+werden.
+Die Ratifikations- oder Beitrittsurkunden werden bei den Regierungen der Vereinigten
+Staaten von Amerika, des Vereinigten Königreichs und der Russischen Föderation hinterlegt, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder aber nur bei einer oder
+
+11
+
+0.748.710.2
+
+Vertragsstaaten
+
 b
 
 c
 
-Vorbehalte und Erklärungen.
-Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
-jener der Schweiz. Die englischen Texte können auf der Internet-Seite der Internationalen
-Zivilluftfahrtsorganisation: http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm
-eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern,
-bezogen werden.
-Die Ratifikations- oder Beitrittsurkunden werden bei den Regierungen der Vereinigten
-Staaten von Amerika, des Vereinigten Königreichs und der Russischen Föderation hinterlegt, sei es gleichzeitig oder zu verschiedenen Zeitpunkten oder aber nur bei einer oder
+12
+
+Luftfahrt
+
+Ratifikation a
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
 mehreren dieser Regierungen. Die in der Liste enthaltenen Daten betreffen die zuerst
 stattgefundene Hinterlegung.
 Vom 21. Januar 1972 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer
@@ -1246,11 +1285,3 @@ Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999
 bildet Macau eine besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf
 Grund der chinesischen Erklärung vom 13. Dezember 1999 ist das Übereinkommen seit
 dem 20. Dezember 1999 auch in der SAR Macau anwendbar.
-
-11
-
-0.748.710.2
-
-12
-
-Luftfahrt

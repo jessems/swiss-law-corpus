@@ -4,8 +4,8 @@ sr: "0.748.710.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509"
 title: "Convention du 16 décembre 1970 pour la répression de la capture illicite d'aéronefs"
 lang: "fr"
-version: "2007-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509/20070620/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1513_1508_1509-20070620-fr-pdf-a.pdf"
+version: "2013-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/1513_1508_1509/20130807/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-1513_1508_1509-20130807-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,17 +20,19 @@ Approuvé par l’Assemblée fédérale le 7 juin 19711
 Instrument de ratification déposé par la Suisse le 14 septembre 1971
 Entrée en vigueur pour la Suisse le 14 octobre 1971
 
-(Etat le 20 juin 2007)
+(Etat le 7
+
+août 2013)
 
 Préambule
 Les Etats parties à la présente convention,
-Considérant que les actes illicites de capture ou d’exercice du contrôle d’aéronefs en
+considérant que les actes illicites de capture ou d’exercice du contrôle d’aéronefs en
 vol compromettent la sécurité des personnes et des biens, gênent sérieusement
 l’exploitation des services aériens et minent la confiance des peuples du monde dans
 la sécurité de l’aviation civile,
-Considérant que de tels actes les préoccupent gravement,
-Considérant que, dans le but de prévenir ces actes, il est urgent de prévoir des mesures appropriées en vue de la punition de leurs auteurs,
-Sont convenus des dispositions suivantes:
+considérant que de tels actes les préoccupent gravement,
+considérant que, dans le but de prévenir ces actes, il est urgent de prévoir des mesures appropriées en vue de la punition de leurs auteurs,
+sont convenus des dispositions suivantes:
 Art. 1
 Commet une infraction pénale (ci-après dénommée «l’infraction») toute personne
 qui, à bord d’un aéronef en vol,
@@ -106,7 +108,7 @@ exerce la compétence et aura les attributions de l’Etat d’immatriculation a
 
 2
 
-Répression de la capture illicite d'aéronefs
+Répression de la capture illicite d’aéronefs
 
 0.748.710.2
 
@@ -133,7 +135,8 @@ conclusions auxdits Etats et leur indique s’il entend exercer sa compétence.
 Art. 7
 L’Etat contractant sur le territoire duquel l’auteur présumé de l’infraction est découvert, s’il n’extrade pas ce dernier, soumet l’affaire, sans aucune exception et que
 l’infraction ait ou non été commise sur son territoire, à ses autorités compétentes
-pour l’exercice de l’action pénale. Ces autorités prennent leur décision dans les mêmes conditions que pour toute infraction de droit commun de caractère grave conformément aux lois de cet Etat.
+pour l’exercice de l’action pénale. Ces autorités prennent leur décision dans les mêmes conditions que pour toute infraction de droit commun de caractère grave
+conformément aux lois de cet Etat.
 Art. 8
 1. L’infraction est de plein droit comprise comme cas d’extradition dans tout traité
 d’extradition conclu entre Etats contractants.
@@ -195,7 +198,7 @@ mois qui suivent la date de la demande d’arbitrage, les Parties ne parviennent
 
 4
 
-Répression de la capture illicite d'aéronefs
+Répression de la capture illicite d’aéronefs
 
 0.748.710.2
 
@@ -244,17 +247,17 @@ Art. 14
 2. La dénonciation prendra effet six mois après la date à laquelle la notification aura
 été reçue par les gouvernements dépositaires.
 En foi de quoi, les Plénipotentiaires soussignés, dûment autorisés, ont signé la présente convention.
-Fait à La Haye, le seizième jour du mois de décembre de l’an mil neuf cent
-soixante-dix, en trois exemplaires originaux comprenant chacun quatre textes authentiques rédigés dans les langues française, anglaise, espagnole et russe.
+Fait à La Haye, le seizième jour du mois de décembre de l’an mil neuf cent soixante-dix, en trois exemplaires originaux comprenant chacun quatre textes authentiques
+rédigés dans les langues française, anglaise, espagnole et russe.
 (Suivent les signatures)
 
 6
 
 0.748.710.2
 
-Répression de la capture illicite d'aéronefs
+Répression de la capture illicite d’aéronefs
 
-Champ d'application le 20 juin 20074
+Champ d’application le 7 août 20134
 Etats parties
 
 Ratificationa
@@ -441,8 +444,11 @@ Entrée en vigueur
 1972
 1977
 
+RO 1971 1508, 1973 976, 1978 475, 1979 1533, 1981 1676, 1982 1563, 1984 278,
+1985 249, 1987 1161, 1989 865, 1990 1872, 1992 664, 2005 1611, 2007 3761,
+2013 2723.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.eda.admin.ch/eda/fr/home/topics/intla/intrea/dbstv.html).
+(www.dfae.admin.ch/traites).
 
 7
 
@@ -458,7 +464,6 @@ Déclaration de
 succession (S)
 
 Chili*
-Chine (Taiwan)
 Chine*
 Hong Kong* b
 Macao* c
@@ -475,14 +480,15 @@ Croatie
 Cuba*
 Danemark*
 Djibouti
+Dominique
 Egypte*
 El Salvador
 Emirats arabes unis
-Equateur*
+Equateur
 Espagne
 Estonie
 Etats-Unis
-Ethiopie*
+Ethiopie
 Fidji
 Finlande
 France
@@ -503,7 +509,6 @@ Hongrie
 Iles Cook
 
 2 février
-27 juillet
 10 septembre
 3 juin
 27 octobre
@@ -520,6 +525,7 @@ Iles Cook
 27 novembre
 17 octobre
 24 novembre
+26 juillet
 28 février
 17 janvier
 14 avril
@@ -552,7 +558,6 @@ Iles Cook
 Entrée en vigueur
 
 1972
-1972
 1980 A
 1997
 1999
@@ -569,6 +574,7 @@ Entrée en vigueur
 2001 A
 1972
 1992 A
+2005 A
 1975 A
 1973
 1981 A
@@ -597,7 +603,6 @@ Entrée en vigueur
 2005 A
 
 3 mars
-26 août
 10 octobre
 1er juillet
 20 décembre
@@ -614,6 +619,7 @@ Entrée en vigueur
 27 décembre
 16 novembre
 24 décembre
+25 août
 30 mars
 16 février
 14 mai
@@ -642,7 +648,6 @@ Entrée en vigueur
 14 mai
 
 1972
-1972
 1980
 1997
 1999
@@ -659,6 +664,7 @@ Entrée en vigueur
 2001
 1972
 1992
+2005
 1975
 1973
 1981
@@ -686,9 +692,9 @@ Entrée en vigueur
 1971
 2005
 
-Répression de la capture illicite d'aéronefs
-
 0.748.710.2
+
+Répression de la capture illicite d’aéronefs
 
 Etats parties
 
@@ -696,8 +702,6 @@ Ratification
 Adhésion (A)
 Déclaration de
 succession (S)
-
-Entrée en vigueur
 
 Iles Marshall
 Inde*
@@ -745,155 +749,185 @@ Namibie
 Nauru
 
 31 mai
-1989 A
-12 novembre 1982
+12 novembre
 27 août
-1976
 25 janvier
-1972
 4 janvier
-1972
-24 novembre 1975 A
+24 novembre
 29 juin
-1973 A
 16 août
-1971
 19 février
-1974
-16 septembre 1983
+16 septembre
 19 avril
-1971
-16 novembre 1971
+16 novembre
 4 avril
-1995 A
 11 janvier
-1977 A
 25 février
-2000 A
 25 mai
-1979
 27 mars
-1989
 27 juillet
-1978 A
 23 octobre
-1998 A
 10 août
-1973 A
 1er février
-1982 A
 4 octobre
-1978 A
 23 février
-2001
-4 décembre 1996 A
-22 novembre 1978
+4 décembre
+22 novembre
 7 janvier
-1998 S
-18 novembre 1986 A
+18 novembre
 4 mai
-1985
-21 décembre 1972 A
-1er septembre 1987 A
+21 décembre
+1er septembre
 17 août
-1971 A
 14 juin
-1991 A
 24 octobre
-1975 A
 25 avril
-1983 A
-1er novembre 1978 A
+1er novembre
 19 juillet
-1972
 21 mai
-1997 A
 3 juin
-1983 A
 8 octobre
-1971
 9 janvier
-2007 S
 16 janvier
-2003 A
 20 mai
-1996 A
-4 novembre 2005 A
+4 novembre
 17 mai
+
+Entrée en vigueur
+
+1989 A
+1982
+1976
+1972
+1972
+1975 A
+1973 A
+1971
+1974
+1983
+1971
+1971
+1995 A
+1977 A
+2000 A
+1979
+1989
+1978 A
+1998 A
+1973 A
+1982 A
+1978 A
+2001
+1996 A
+1978
+1998 S
+1986 A
+1985
+1972 A
+1987 A
+1971 A
+1991 A
+1975 A
+1983 A
+1978 A
+1972
+1997 A
+1983 A
+1971
+2007 S
+2003 A
+1996 A
+2005 A
 1984 A
 
 30 juin
-1989
-12 décembre 1982
-26 septembre 1976
+12 décembre
+26 septembre
 24 février
-1972
 3 février
-1972
-24 décembre 1975
+24 décembre
 29 juillet
-1973
 14 octobre
-1971
 21 mars
-1974
 16 octobre
-1983
 14 octobre
-1971
-16 décembre 1971
+16 décembre
 4 mai
-1995
 10 février
-1977
 27 mars
-2000
 24 juin
-1979
 26 avril
-1989
 26 août
-1978
-22 novembre 1998
-9 septembre 1973
+22 novembre
+9 septembre
 3 mars
-1982
-3 novembre 1978
+3 novembre
 25 mars
-2001
 3 janvier
-1997
-21 décembre 1978
-17 novembre 1991
-18 décembre 1986
+21 décembre
+17 novembre
+18 décembre
 3 juin
-1985
 20 janvier
-1973
-1er octobre 1987
+1er octobre
 14 octobre
-1971
 14 juillet
-1991
-23 novembre 1975
+23 novembre
 25 mai
-1983
-1er décembre 1978
+1er décembre
 18 août
-1972
 20 juin
-1997
 3 juillet
-1983
-7 novembre 1971
+7 novembre
 3 juin
-2006
 15 février
-2003
 19 juin
-1996
-4 décembre 2005
+4 décembre
 16 juin
+
+1989
+1982
+1976
+1972
+1972
+1975
+1973
+1971
+1974
+1983
+1971
+1971
+1995
+1977
+2000
+1979
+1989
+1978
+1998
+1973
+1982
+1978
+2001
+1997
+1978
+1991
+1986
+1985
+1973
+1987
+1971
+1991
+1975
+1983
+1978
+1972
+1997
+1983
+1971
+2006
+2003
+1996
+2005
 1984
 9
 
@@ -912,6 +946,7 @@ Népal
 Nicaragua
 Niger
 Nigéria
+Nioué
 Norvège
 Nouvelle-Zélande*
 Oman*
@@ -923,8 +958,11 @@ Panama
 Papouasie-Nouvelle-Guinée*
 Paraguay
 Pays-Bas*
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou*
 Philippines
 Pologne*
@@ -942,21 +980,18 @@ territoriale du Royaume-Uni
 Russiec
 Rwanda
 Sainte-Lucie
+Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
 Samoa
 Sao Tomé-et-Principe
 Sénégal
 Serbie
-Seychelles
-Sierra Leone
-Singapour
-Slovaquie
-Slovénie
 
 10 janvier
 6 novembre
 15 octobre
 3 juillet
+30 septembre
 23 août
 12 février
 2 février
@@ -969,7 +1004,67 @@ Slovénie
 4 février
 27 août
 27 août
-20 décembre
+27 août
+
+1979 A
+1973 A
+1971
+1973 A
+2009 A
+1971
+1974
+1977 A
+1972 A
+1994 A
+1973
+1995 A
+1972
+1975 S
+1972
+1973
+1973
+1973
+
+9 février
+6 décembre
+14 novembre
+2 août
+30 octobre
+14 octobre
+14 mars
+4 mars
+26 avril
+9 mars
+29 décembre
+2 septembre
+9 avril
+16 septembre
+5 mars
+26 septembre
+11 juillet
+11 juillet
+
+1979
+1973
+1971
+1973
+2009
+1971
+1974
+1977
+1972
+1994
+1973
+1995
+1972
+1975
+1972
+1973
+1974
+1974
+
+27 août
+27 août
 28 avril
 26 mars
 21 mars
@@ -983,23 +1078,8 @@ Slovénie
 22 décembre
 22 décembre
 
-1979 A
-1973 A
-1971
-1973 A
-1971
-1974
-1977 A
-1972 A
-1994 A
-1973
-1995 A
-1972
-1975 S
-1972
 1973
 1973
-1985
 1978 A
 1973
 1972
@@ -1013,23 +1093,8 @@ Slovénie
 1971
 1971
 
-9 février
-6 décembre
-14 novembre
-2 août
-14 octobre
-14 mars
-4 mars
-26 avril
-9 mars
-29 décembre
-2 septembre
-9 avril
-16 septembre
-5 mars
-26 septembre
 11 juillet
-1er janvier
+11 juillet
 28 mai
 25 avril
 20 avril
@@ -1043,23 +1108,8 @@ Slovénie
 21 janvier
 21 janvier
 
-1979
-1973
-1971
-1973
-1971
 1974
-1977
-1972
-1994
-1973
-1995
-1972
-1975
-1972
-1973
 1974
-1986
 1978
 1973
 1972
@@ -1077,61 +1127,45 @@ Slovénie
 24 septembre
 3 novembre
 8 novembre
+3 septembre
 29 novembre
 9 juillet
 8 mai
 3 février
 23 juillet
-29 décembre
-13 novembre
-12 avril
-13 décembre
-27 mai
 
 1971
 1971
 1987
 1983 A
+2008 A
 1991 A
 1998 A
 2006 A
 1978
 2001 S
-1978 A
-1974
-1978
-1995
-1992 S
 
 21 janvier
 24 octobre
 3 décembre
 8 décembre
+3 octobre
 29 décembre
 8 août
 7 juin
 5 mars
 27 avril
-28 janvier
-13 décembre
-12 mai
-1er janvier
-25 juin
 
 1972
 1971
 1987
 1983
+2008
 1991
 1998
 2006
 1978
 1992
-1979
-1974
-1978
-1993
-1991
 
 10
 
@@ -1139,7 +1173,7 @@ Entrée en vigueur
 
 0.748.710.2
 
-Répression de la capture illicite d'aéronefs
+Répression de la capture illicite d’aéronefs
 
 Etats parties
 
@@ -1148,6 +1182,11 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Seychelles
+Sierra Leone
+Singapour
+Slovaquie
+Slovénie
 Soudan
 Sri Lanka
 Suède
@@ -1156,6 +1195,7 @@ Suriname
 Swaziland
 Syrie*
 Tadjikistan
+Taipei chinois (Taiwan)
 Tanzanie
 Tchad
 Thaïlande
@@ -1174,6 +1214,11 @@ Yémen
 Zambie
 Zimbabwe
 
+29 décembre
+13 novembre
+12 avril
+13 décembre
+27 mai
 18 janvier
 30 mai
 7 juillet
@@ -1182,6 +1227,7 @@ Zimbabwe
 27 décembre
 10 juillet
 29 février
+27 juillet
 9 août
 12 juillet
 16 mai
@@ -1204,12 +1250,13 @@ Zimbabwe
 
 a
 
-b
-
-c
-
 Entrée en vigueur
 
+1978 A
+1974
+1978
+1995
+1992 S
 1979 A
 1978 A
 1971
@@ -1218,6 +1265,7 @@ Entrée en vigueur
 1999 A
 1980 A
 1996 A
+1972
 1983 A
 1972
 1978
@@ -1236,6 +1284,11 @@ Entrée en vigueur
 1987 A
 1989 A
 
+28 janvier
+13 décembre
+12 mai
+1er janvier
+25 juin
 17 février
 29 juin
 14 octobre
@@ -1244,6 +1297,7 @@ Entrée en vigueur
 26 janvier
 9 août
 30 mars
+26 août
 8 septembre
 11 août
 15 juin
@@ -1263,6 +1317,11 @@ Entrée en vigueur
 8 mars
 
 1979
+1974
+1978
+1993
+1991
+1979
 1978
 1971
 1971
@@ -1270,6 +1329,7 @@ Entrée en vigueur
 2000
 1980
 1996
+1972
 1983
 1972
 1978
@@ -1289,28 +1349,42 @@ Entrée en vigueur
 1989
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale (OACI): http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm ou obtenus
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
+consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale
+(OACI): http://www.icao.int/publications/Pages/FR/series-doc.aspx ou obtenus
 à la Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
 Les instruments de ratification ou d’adhésion sont déposés auprès des Gouvernements des
 Etats-Unis, du Royaume-Uni et de la Russie, soit simultanément ou à des dates différentes, soit auprès de l’un seulement ou de plusieurs des Gouvernements précités. Les dates
 figurant dans la présente liste sont celles qui ont trait à la première ratification ou adhésion intervenue.
-Du 21 janv. 1972 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
-déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
-Kong est devenue une Région administrative spéciale (RAS) de la République populaire
-de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également
-applicable à la RAS Hong Kong à partir du 1er juillet 1997.
-Du 19 juillet 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une
-déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
-devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
-En vertu de la déclaration chinoise du 13 déc. 1999, la conv. est également applicable à la
-RAS Macao à partir du 20 déc. 1999.
 
 11
 
 0.748.710.2
 
+Etats parties
+
+b
+
+c
+
 12
 
 Aviation
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Entrée en vigueur
+
+Du 21 janv. 1972 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une
+déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997, Hong
+Kong est devenue une Région administrative spéciale (RAS) de la République populaire
+de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
+Du 19 juillet 1999 au 19 déc. 1999, la conv. était applicable à Macao sur la base d’une
+déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao est
+devenue une Région administrative spéciale (RAS) de la République populaire de Chine.
+En vertu de la déclaration chinoise du 13 déc. 1999, la conv. est également applicable à la
+RAS Macao à partir du 20 déc. 1999.
