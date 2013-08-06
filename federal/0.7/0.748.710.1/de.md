@@ -4,8 +4,8 @@ sr: "0.748.710.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/312_316_316"
 title: "Abkommen vom 14. September 1963 über strafbare und bestimmte andere an Bord von Luftfahrzeugen begangene Handlungen"
 lang: "de"
-version: "2008-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20081119/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20081119-de-pdf-a.pdf"
+version: "2013-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20130807/de/pdf-a/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20130807-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 9. Oktober 19702
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Dezember 1970
 In Kraft getreten für die Schweiz am 21. März 1971
 
-(Stand am 15. Januar 2009)
+(Stand am 7. August 2013)
 
 Die Vertragsstaaten dieses Abkommens haben folgendes vereinbart:
 
@@ -107,7 +107,7 @@ die Ausübung der Gerichtsbarkeit ist notwendig, um die Beachtung einer
 Verpflichtung dieses Staates aus einer mehrseitigen internationalen Übereinkunft zu gewährleisten.
 
 Strafbare und bestimmte andere an Bord von Luftfahrzeugen
-begangene Handlungen - Abk.
+begangene Handlungen. Abk.
 
 0.748.710.1
 
@@ -202,7 +202,7 @@ dafür mitzuteilen.
 4
 
 Strafbare und bestimmte andere an Bord von Luftfahrzeugen
-begangene Handlungen - Abk.
+begangene Handlungen. Abk.
 
 0.748.710.1
 
@@ -283,7 +283,7 @@ Abkommen berührt nicht die Rechtsvorschriften eines Vertragsstaats über die Au
 6
 
 Strafbare und bestimmte andere an Bord von Luftfahrzeugen
-begangene Handlungen - Abk.
+begangene Handlungen. Abk.
 
 0.748.710.1
 
@@ -357,7 +357,7 @@ Zivilluftfahrt-Organisation gerichtete Notifikation kündigen.
 8
 
 Strafbare und bestimmte andere an Bord von Luftfahrzeugen
-begangene Handlungen - Abk.
+begangene Handlungen. Abk.
 
 0.748.710.1
 
@@ -420,15 +420,14 @@ Dieses Abkommen wird bei der Internationalen Zivilluftfahrt-Organisation hinterl
 0.748.710.1
 
 Strafbare und bestimmte andere an Bord von Luftfahrzeugen
-begangene Handlungen - Abk.
+begangene Handlungen. Abk.
 
-Geltungsbereich am 15. Januar 20094
+Geltungsbereich am 7. August 20134
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
@@ -466,9 +465,6 @@ Chile
 China*
 Hongkong* a
 Macau* b
-Cook-Inseln
-Costa Rica
-Côte d’Ivoire
 
 15. April
 1977 B
@@ -533,12 +529,6 @@ Côte d’Ivoire
 5. Juni
 1997
 6. Dezember 1999
-12. April
-2005 B
-24. Oktober
-1972 B
-3. Juni
-1970 B
 
 14. Juli
 1977
@@ -603,16 +593,13 @@ Côte d’Ivoire
 1. Juli
 1997
 20. Dezember 1999
-11. Juli
-2005
-22. Januar
-1973
-1. September 1970
 
 4
 
+AS 1976 500 1888, 1978 308, 1979 1532, 1981 1640, 1983 249, 1986 907, 1987 1160,
+1989 864, 1990 1569, 1991 2314, 2005 1609 5001, 2009 79 und 2013 2721.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 11
 
@@ -624,11 +611,13 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Cook-Inseln
+Costa Rica
+Côte d’Ivoire
 Dänemark
 Deutschland
 Dominikanische Republik
@@ -670,10 +659,13 @@ Kap Verde
 Kasachstan
 Katar
 Kenia
-Kirgisistan
-Kolumbien
-Komoren
 
+12. April
+2005 B
+24. Oktober
+1972 B
+3. Juni
+1970 B
 17. Januar
 1967
 16. Dezember 1969
@@ -685,7 +677,7 @@ Komoren
 1980 B
 31. Dezember 1993 B
 18. Januar
-1972
+1972 N
 2. April
 1971
 11. September 1970
@@ -743,13 +735,12 @@ Komoren
 1981 B
 22. Juni
 1970 B
-28. Februar
-2000 B
-6. Juli
-1973
-23. Mai
-1991 B
 
+11. Juli
+2005
+22. Januar
+1973
+1. September 1970
 4. Dezember 1969
 16. März
 1970
@@ -819,29 +810,25 @@ Komoren
 1995
 5. Dezember 1981
 20. September 1970
-28. Mai
-2000
-4. Oktober
-1973
-21. August
-1991
 
 12
 
 0.748.710.1
 
 Strafbare und bestimmte andere an Bord von Luftfahrzeugen
-begangene Handlungen - Abk.
+begangene Handlungen. Abk.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kirgisistan
+Kolumbien
+Komoren
 Kongo (Brazzaville)
 Kongo (Kinshasa)
 Korea (Nord-)*
@@ -881,11 +868,13 @@ Nauru
 Nepal
 Neuseeland
 Nicaragua
-Niederlande*
-Aruba
-Niederländische Antillen
-Niger
 
+28. Februar
+2000 B
+6. Juli
+1973
+23. Mai
+1991 B
 13. November 1978
 20. Juli
 1977 B
@@ -955,13 +944,13 @@ Niger
 1974 B
 24. August
 1973 B
-14. November 1969
-30. Dezember 1985
-4. Juni
-1974
-27. Juni
-1969
 
+28. Mai
+2000
+4. Oktober
+1973
+21. August
+1991
 11. Februar
 1979
 18. Oktober
@@ -1029,12 +1018,7 @@ Niger
 13. Mai
 1974
 22. November 1973
-12. Februar
-1970
-1. Januar
-1986
-2. September 1974
-4. Dezember 1969
+
 13
 
 0.748.710.1
@@ -1045,12 +1029,19 @@ Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Niederlande*
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
+Niger
 Nigeria
+Niue
 Norwegen
 Oman*
 Österreich
@@ -1066,8 +1057,6 @@ Portugal
 Ruanda
 Rumänien*
 Russland*
-St. Lucia
-St. Vincent und die Grenadinen
 Salomoninseln
 Sambia
 Samoa
@@ -1085,18 +1074,31 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
+St. Lucia
+St. Vincent und die Grenadinen
 Südafrika*
-Sudan
-Suriname
-Swasiland
-Syrien*
-Tadschikistan
-Tansania
-Thailand
-Togo
 
+14. November 1969
+4. Juni
+1974
+4. Juni
+1974
+
+12. Februar
+1970
+2. September 1974
+2. September 1974
+
+4. Juni
+1974
+4. Juni
+1974
+27. Juni
+1969
 7. April
 1970
+23. Juni
+2009 B
 17. Januar
 1967
 9. Februar
@@ -1122,9 +1124,6 @@ Togo
 1974 B
 3. Februar
 1988 B
-31. Oktober
-1983 B
-18. November 1991 B
 23. März
 1982 N
 14. September 1971 B
@@ -1153,25 +1152,18 @@ Togo
 1969
 30. Mai
 1978 B
+31. Oktober
+1983 B
+18. November 1991 B
 26. Mai
 1972 B
-25. Mai
-2000 B
-10. September 1979 N
-15. November 1999 B
-31. Juli
-1980 B
-20. März
-1996 B
-12. August
-1983 B
-6. März
-1972 B
-26. Juli
-1971 B
 
+2. September 1974
+2. September 1974
+4. Dezember 1969
 6. Juli
 1970
+21. September 2009
 4. Dezember 1969
 10. Mai
 1977
@@ -1196,10 +1188,6 @@ Togo
 1974
 3. Mai
 1988
-29. Januar
-1984
-16. Februar
-1992
 7. Juli
 1978
 13. Dezember 1971
@@ -1231,39 +1219,36 @@ Togo
 30. Dezember 1969
 28. August
 1978
+29. Januar
+1984
+16. Februar
+1992
 24. August
 1972
-23. August
-2000
-25. November 1975
-13. Februar
-2000
-29. Oktober
-1980
-18. Juni
-1996
-10. November 1983
-4. Juni
-1972
-24. Oktober
-1971
 
 14
 
 0.748.710.1
 
 Strafbare und bestimmte andere an Bord von Luftfahrzeugen
-begangene Handlungen - Abk.
+begangene Handlungen. Abk.
 
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
-Nachfolgeerklärung
-(N)
+Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Sudan
+Suriname
+Swasiland
+Syrien*
+Tadschikistan
+Tansania
+Thailand
+Togo
 Tonga
 Trinidad und Tobago
 Tschad
@@ -1286,6 +1271,20 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+25. Mai
+2000 B
+10. September 1979 N
+15. November 1999 B
+31. Juli
+1980 B
+20. März
+1996 B
+12. August
+1983 B
+6. März
+1972 B
+26. Juli
+1971 B
 13. Februar
 2002 B
 9. Februar
@@ -1324,6 +1323,20 @@ Zypern
 31. Mai
 1972 B
 
+23. August
+2000
+25. November 1975
+13. Februar
+2000
+29. Oktober
+1980
+18. Juni
+1996
+10. November 1983
+4. Juni
+1972
+24. Oktober
+1971
 14. Mai
 2002
 9. Mai
@@ -1368,8 +1381,8 @@ b
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internet-Seite der Internationalen Zivilluftfahrtsorganisation:
-http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm eingesehen oder bei der
+Texte können auf der Internetseite der Internationalen Zivilluftfahrtsorganisation:
+www.icao.int/publications/Pages/doc-series.aspx eingesehen oder bei der
 Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Seit dem 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der
 Volksrepublik China. Auf Grund der chinesischen Erklärung vom 5. Juni 1997 ist das

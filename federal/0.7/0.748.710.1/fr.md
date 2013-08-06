@@ -4,8 +4,8 @@ sr: "0.748.710.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/312_316_316"
 title: "Convention du 14 septembre 1963 relative aux infractions et à certains autres actes survenant à bord des aéronefs"
 lang: "fr"
-version: "2008-11-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20081119/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20081119-fr-pdf-a.pdf"
+version: "2013-08-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/312_316_316/20130807/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1971-312_316_316-20130807-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,9 @@ Approuvée par l’Assemblée fédérale le 9 octobre 19701
 Instrument de ratification déposé par la Suisse le 21 décembre 1970
 Entrée en vigueur pour la Suisse le 21 mars 1971
 
-(Etat le 15 janvier 2009)
+(Etat le 7
+
+août 2013)
 
 Les Etats Parties à la présente Convention sont convenus des dispositions suivantes:
 
@@ -50,9 +52,7 @@ l’atterrissage a pris fin.
 Art. 2
 Sans préjudice des dispositions de l’Article 4 et sous réserve des exigences de la
 sécurité de l’aéronef et des personnes ou des biens à bord, aucune disposition de la
-présente Convention ne peut être interprétée comme autorisant ou prescrivant l’application de quelque mesure que ce soit dans le cas d’infractions à des lois pénales
-de caractère politique ou fondées sur la discrimination raciale ou religieuse.
-RO 1971 316; FF 1970 I 33
+présente Convention ne peut être interprétée comme autorisant ou prescrivant l’apRO 1971 316; FF 1970 I 33
 1
 RO 1971 315
 
@@ -60,9 +60,12 @@ RO 1971 315
 
 0.748.710.1
 
-Titre II
-
 Aviation
+
+plication de quelque mesure que ce soit dans le cas d’infractions à des lois pénales
+de caractère politique ou fondées sur la discrimination raciale ou religieuse.
+
+Titre II
 
 Compétence
 
@@ -111,7 +114,7 @@ territoire d’un Etat autre que celui d’immatriculation, ou si l’aéronef v
 
 2
 
-Infractions et certains autres actes survenant à bord des aéronefs- Conv.
+Infractions et certains autres actes survenant à bord des aéronefs. Conv.
 
 0.748.710.1
 
@@ -198,7 +201,6 @@ Lorsque l’application des mesures prévues par la présente Convention est con
 passager, ni le propriétaire, ni l’exploitant de l’aéronef, ni la personne pour le compte de laquelle le vol a été effectué, ne peuvent être déclarés responsables dans une
 procédure engagée en raison d’un préjudice subi par la personne qui a fait l’objet de
 ces mesures.
-
 2
 
 4
@@ -207,7 +209,7 @@ Pour l’entraide judiciaire entre la Suisse et les Etats-Unis d’Amérique, vo
 LF du 3 oct. 1975 relative au traité conclu avec les Etats-Unis d’Amérique sur l’entraide
 judiciaire en matière pénale (RS 351.93).
 
-Infractions et certains autres actes survenant à bord des aéronefs- Conv.
+Infractions et certains autres actes survenant à bord des aéronefs. Conv.
 
 Titre IV
 
@@ -243,7 +245,6 @@ législation dudit Etat; elles ne peuvent être maintenues que pendant le délai
 nationalité; toutes facilités lui sont accordées à cette fin.
 4. Tout Etat contractant auquel une personne est remise conformément aux dispositions de l’Art. 9, par. 1, ou sur le territoire duquel un aéronef atterrit après qu’un acte
 visé à l’Art. 11, par. 1, a été accompli, procède immédiatement à une enquête préliminaire en vue d’établir les faits.
-
 3
 
 Pour l’entraide judiciaire entre la Suisse et les Etats-Unis d’Amérique, voir l’art. 36 de la
@@ -291,7 +292,7 @@ accorde à ses nationaux dans des cas analogues.
 
 6
 
-Infractions et certains autres actes survenant à bord des aéronefs- Conv.
+Infractions et certains autres actes survenant à bord des aéronefs. Conv.
 
 Titre VI
 
@@ -365,7 +366,7 @@ notification adressée à l’Organisation de l’Aviation civile internationale
 
 8
 
-Infractions et certains autres actes survenant à bord des aéronefs- Conv.
+Infractions et certains autres actes survenant à bord des aéronefs. Conv.
 
 0.748.710.1
 
@@ -413,7 +414,7 @@ ou d’une institution spécialisée.
 
 Aviation
 
-Champ d’application le 15 janvier 20094
+Champ d’application le 7 août 20134
 Etats parties
 
 Ratification
@@ -458,7 +459,6 @@ Cambodge
 Cameroun
 Canada
 Cap-Vert
-Chili
 
 15 avril
 1977 A
@@ -525,8 +525,6 @@ Chili
 7 novembre 1969
 4 octobre
 1989 A
-24 janvier
-1974 A
 
 14 juillet
 24 août
@@ -563,7 +561,6 @@ Chili
 22 juin
 5 février
 2 janvier
-24 avril
 
 4
 
@@ -604,12 +601,13 @@ Chili
 1988
 1970
 1990
-1974
 
+RO 1976 500 1888, 1978 308, 1979 1532, 1981 1640, 1983 249, 1986 907, 1987 1160,
+1989 864, 1990 1569, 1991 2314, 2005 1609 5001, 2009 79 et 2013 2721.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
-Infractions et certains autres actes survenant à bord des aéronefs- Conv.
+Infractions et certains autres actes survenant à bord des aéronefs. Conv.
 
 Etats parties
 
@@ -618,6 +616,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Chili
 Chine
 Hong Kong* a
 Macao* b
@@ -629,7 +628,7 @@ Congo (Kinshasa)
 Corée (Nord)*
 Corée (Sud)
 Costa Rica
-Côte d'Ivoire
+Côte d’Ivoire
 Croatie
 Cuba*
 Danemark
@@ -661,8 +660,8 @@ Honduras*
 Hongrie
 Iles Cook
 Iles Marshall
-Inde*
 
+24 janvier
 14 novembre
 5 juin
 6 décembre
@@ -706,12 +705,12 @@ Inde*
 3 décembre
 12 avril
 15 mai
-22 juillet
 
 0.748.710.1
 
 Entrée en vigueur
 
+1974 A
 1978
 1997
 1999
@@ -755,87 +754,96 @@ Entrée en vigueur
 1970 A
 2005 A
 1989 A
-1975 A
 
+24 avril
 12 février
-1979
 1er juillet
-1997
-20 décembre 1999
+20 décembre
 29 août
-1972
 4 octobre
-1973
 21 août
-1991
 11 février
-1979
 18 octobre
-1977
 7 août
-1983
 20 mai
-1971
 22 janvier
-1973
-1er septembre 1970
+1er septembre
 8 octobre
-1991
 13 mai
-2001
-4 décembre 1969
-8 septembre 1992
+4 décembre
+8 septembre
 13 mai
-1975
 13 mai
-1980
 15 juillet
-1981
 3 mars
-1970
-30 décembre 1969
+30 décembre
 31 mars
-1994
-4 décembre 1969
+4 décembre
 25 juin
-1979
 10 octobre
-1970
 1er juillet
-1971
-10 décembre 1970
+10 décembre
 14 avril
-1970
 4 avril
-1979
-14 septembre 1994
+14 septembre
 2 avril
-1974
 29 août
-1971
-26 novembre 1978
+26 novembre
 15 février
-1971
 18 avril
-1994
 15 janvier
-2009
 28 mai
-1991
 19 mars
-1973
 25 juillet
-1984
 7 juillet
-1987
 3 mars
-1971
 11 juillet
-2005
 13 août
-1989
-20 octobre
+
+1974
+1979
+1997
+1999
+1972
+1973
+1991
+1979
+1977
+1983
+1971
+1973
+1970
+1991
+2001
+1969
+1992
 1975
+1980
+1981
+1970
+1969
+1994
+1969
+1979
+1970
+1971
+1970
+1970
+1979
+1994
+1974
+1971
+1978
+1971
+1994
+2009
+1991
+1973
+1984
+1987
+1971
+2005
+1989
 11
 
 0.748.710.1
@@ -849,6 +857,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Inde*
 Indonésie*
 Iran
 Iraq
@@ -892,8 +901,8 @@ Myanmar
 Namibie
 Nauru
 Népal
-Nicaragua
 
+22 juillet
 7 septembre
 28 juin
 15 mai
@@ -937,12 +946,12 @@ Nicaragua
 19 décembre
 17 mai
 15 janvier
-24 août
 
 12
 
 Entrée en vigueur
 
+1975 A
 1976
 1976 A
 1974 A
@@ -986,8 +995,8 @@ Entrée en vigueur
 2005 A
 1984 A
 1979 A
-1973 A
 
+20 octobre
 6 décembre
 29 septembre
 13 août
@@ -1031,8 +1040,8 @@ Entrée en vigueur
 19 mars
 15 août
 15 avril
-22 novembre
 
+1975
 1976
 1976
 1974
@@ -1076,9 +1085,10 @@ Entrée en vigueur
 2006
 1984
 1979
-1973
 
-Infractions et certains autres actes survenant à bord des aéronefs- Conv.
+Infractions et certains autres actes survenant à bord des aéronefs. Conv.
+
+0.748.710.1
 
 Etats parties
 
@@ -1087,8 +1097,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Nicaragua
 Niger
 Nigéria
+Nioué
 Norvège
 Nouvelle-Zélande*
 Oman*
@@ -1100,7 +1114,11 @@ Panama
 Papouasie-Nouvelle-Guinée*
 Paraguay
 Pays-Bas*
-Antilles néerlandaises
+Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou*
 Philippines
 Pologne
@@ -1125,15 +1143,11 @@ Seychelles
 Sierra Leone
 Singapour
 Slovaquie
-Slovénie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Suriname
 
+24 août
 27 juin
 7 avril
+23 juin
 17 janvier
 12 février
 9 février
@@ -1145,13 +1159,13 @@ Suriname
 6 novembre
 9 août
 14 novembre
+4 juin
+4 juin
 
-0.748.710.1
-
-Entrée en vigueur
-
+1973 A
 1969
 1970
+2009 A
 1967
 1974 A
 1977 A
@@ -1163,130 +1177,152 @@ Entrée en vigueur
 1975 S
 1971 A
 1969
+1974
+1974
 
-12 mai
-1978 A
-26 novembre 1965
-19 mars
-1971 A
-25 novembre 1964
-6 août
-1981 A
-11 juin
-1991 A
-3 décembre 1970 A
-25 mars
-1993 S
-15 février
-1974 A
-29 novembre 1968
-1er décembre 1982
-3 février
-1988 A
-17 mai
-1971 A
-31 octobre
-1983 A
-18 novembre 1991 A
-23 mars
-1982 S
-9 juillet
-1998 A
-4 mai
-2006 A
-9 mars
-1972
-6 septembre 2001 S
-4 janvier
-1979 A
-9 novembre 1970 A
-1er mars
-1971 A
-20 mars
-1995 S
-18 décembre 1992 S
-25 mai
-2000 A
-30 mai
-1978 A
-17 janvier
-1967
-21 décembre 1970
-10 septembre 1979 S
-
-4 décembre 1969
+22 novembre
+4 décembre
 6 juillet
-1970
-4 décembre 1969
+21 septembre
+4 décembre
 13 mai
-1974
 10 mai
-1977
-23 septembre 1982
+23 septembre
 29 octobre
-1995
-10 décembre 1973
+10 décembre
 10 janvier
-1996
 14 février
-1971
-16 septembre 1975
-7 novembre 1971
+16 septembre
+7 novembre
 12 février
+2 septembre
+2 septembre
+
+1973
+1969
 1970
-2 septembre 1974
-10 août
-1978
-4 décembre 1969
-17 juin
-1971
-4 décembre 1969
-5 décembre 1981
-9 septembre 1991
-3 mars
-1971
-1er janvier
-1993
-16 mai
+2009
+1969
 1974
-4 décembre 1969
-1er décembre 1982
-3 mai
-1988
-15 août
+1977
+1982
+1995
+1973
+1996
 1971
-29 janvier
-1984
-16 février
-1992
-7 juillet
-1978
-7 octobre
-1998
-2 août
-2006
-7 juin
+1975
+1971
+1970
+1974
+1974
+
+4 juin
+4 juin
+12 mai
+26 novembre
+19 mars
+25 novembre
+6 août
+11 juin
+3 décembre
+25 mars
+15 février
+29 novembre
+1er décembre
+3 février
+17 mai
+31 octobre
+18 novembre
+23 mars
+9 juillet
+4 mai
+9 mars
+6 septembre
+4 janvier
+9 novembre
+1er mars
+20 mars
+
+1974
+1974
+1978 A
+1965
+1971 A
+1964
+1981 A
+1991 A
+1970 A
+1993 S
+1974 A
+1968
+1982
+1988 A
+1971 A
+1983 A
+1991 A
+1982 S
+1998 A
+2006 A
 1972
-27 avril
-1992
-4 avril
-1979
-7 février
-1971
-30 mai
-1971
+2001 S
+1979 A
+1970 A
+1971 A
+1995 S
+
+2 septembre
+2 septembre
+10 août
+4 décembre
+17 juin
+4 décembre
+5 décembre
+9 septembre
+3 mars
 1er janvier
-1993
-25 juin
-1991
-23 août
-2000
-28 août
+16 mai
+4 décembre
+1er décembre
+3 mai
+15 août
+29 janvier
+16 février
+7 juillet
+7 octobre
+2 août
+7 juin
+27 avril
+4 avril
+7 février
+30 mai
+1er janvier
+
+1974
+1974
 1978
-4 décembre 1969
-21 mars
+1969
 1971
-25 novembre 1975
+1969
+1981
+1991
+1971
+1993
+1974
+1969
+1982
+1988
+1971
+1984
+1992
+1978
+1998
+2006
+1972
+1992
+1979
+1971
+1971
+1993
 13
 
 0.748.710.1
@@ -1300,6 +1336,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Slovénie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Suriname
 Swaziland
 Syrie*
 Tadjikistan
@@ -1321,6 +1363,12 @@ Yémen
 Zambie
 Zimbabwe
 
+18 décembre
+25 mai
+30 mai
+17 janvier
+21 décembre
+10 septembre
 15 novembre
 31 juillet
 20 mars
@@ -1352,6 +1400,12 @@ b
 
 Entrée en vigueur
 
+1992 S
+2000 A
+1978 A
+1967
+1970
+1979 S
 1999 A
 1980 A
 1996 A
@@ -1373,6 +1427,12 @@ Entrée en vigueur
 1971 A
 1989 A
 
+25 juin
+23 août
+28 août
+4 décembre
+21 mars
+25 novembre
 13 février
 29 octobre
 18 juin
@@ -1394,6 +1454,12 @@ Entrée en vigueur
 13 décembre
 6 juin
 
+1991
+2000
+1978
+1969
+1971
+1975
 2000
 1980
 1996
@@ -1416,9 +1482,9 @@ Entrée en vigueur
 1989
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile
-internationale (OACI): http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm ou
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
+consultés à l’adresse du site Internet de l’Organisation de l’aviation civile
+internationale (OACI): www.icao.int/publications/Pages/FR/series-doc.aspx ou
 obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 A partir du 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale
