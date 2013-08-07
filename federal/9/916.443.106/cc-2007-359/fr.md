@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130801-fr-pdf-a.pdf"
+version: "2013-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130808/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130808-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 1er août 2013)
+du 16 mai 2007 (Etat le 8 août 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -264,8 +264,8 @@ ch. I des O de l’OVF du 29 mars 2012 (RO 2012 1607), du 16 mai 2012 (RO 2012 2
 du 11 juin 2012 (RO 2012 3469), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du
 28 fév. 2013 (RO 2013 801), du 26 mars 2013 (RO 2013 1061), le ch. I al. 1 de l’O de
 l’OVF du 22 avril 2013 (RO 2013 1263), le ch. I des O de l’OVF du 5 juin 2013
-(RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2413) et du
-15 juil. 2013, en vigueur depuis le 1er août 2013 (RO 2013 2343).
+(RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343 2413)
+et du 6 août 2013, en vigueur depuis le 8 août 2013 (RO 2013 2487).
 
 Ordonnance sur les contrôles OITE
 
@@ -535,10 +535,10 @@ gastéropodes marins destinés à l’alimentation humaine
 
 Décision 2006/766/CE de la Commission du 6 novembre 2006
 établissant les listes des pays tiers et territoires en provenance
-desquels l’importation de mollusques bivalves, d’échinodermes, de tuniciers, de gastéropodes marins et de produits de
-la pêche est autorisée, JO L 320 du 18.11.2006, p. 53;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+desquels l’importation de mollusques bivalves, d’échinodermes, de tuniciers, de gastéropodes marins et de produits
+de la pêche est autorisée, JO L 320 du 18.11.2006, p. 53;
+modifiée en dernier lieu par la décision d’exécution
+2013/415/UE, JO L 206 du 2.8.2013, p. 7.
 
 17. chiens, chats et furets
 
@@ -764,11 +764,11 @@ manifestations culturelles
 
 Décision 93/195/CEE de la Commission du 2 février 1993,
 relative aux conditions sanitaires et à la certification sanitaire
-requises pour la réadmission de chevaux enregistrés en vue des
-courses, de la compétition et de manifestations culturelles
+requises pour la réadmission de chevaux enregistrés en vue
+des courses, de la compétition et de manifestations culturelles
 après exportation temporaire, JO L 86 du 6.4.1993, p. 1;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/416/UE, JO L 206 du 2.8.2013, p. 9.
 
 5. équidés de boucherie
 
@@ -1250,6 +1250,10 @@ la consommation humaine en provenance du Pérou, JO L 307
 du 18.11.2008, p. 9;
 modifiée en dernier lieu par la décision d’exécution
 2012/729/UE, JO L 327 du 27.11.2012, p. 56.
+Règlement d’exécution (UE) no 743/2013 de la Commission
+du 31 juillet 2013 concernant des mesures de protection sur
+les importations de mollusques bivalves de Turquie destinés
+à la consommation humaine, JO L 205 du 1.8.2013, p. 1.
 
 4. produits de la pêche et
 de l’aquaculture
@@ -1265,10 +1269,6 @@ Décision 2007/82/CE de la Commission du 2 février 2007
 relative à des mesures d’urgence aux fins de la suspension des
 importations de produits de la pêche destinés à la consommation humaine en provenance de la République de Guinée,
 version du JO L 28 du 3.2.2007, p. 25.
-Décision 2007/642/CE de la Commission du 4 octobre 2007
-relative à des mesures d’urgence applicables aux produits de
-la pêche importés d’Albanie et destinés à la consommation
-humaine, version du JO L 260 du 5.10.2007, p. 21.
 
 18
 
@@ -1280,6 +1280,10 @@ Catégorie
 
 Texte législatif de l’UE
 
+Décision 2007/642/CE de la Commission du 4 octobre 2007
+relative à des mesures d’urgence applicables aux produits
+de la pêche importés d’Albanie et destinés à la consommation
+humaine, version du JO L 260 du 5.10.2007, p. 21.
 Décision 2008/630/CE de la Commission du 24 juillet 2008
 relative à des mesures d’urgence applicables aux crustacés
 importés du Bangladesh et destinés à la consommation
@@ -1296,6 +1300,10 @@ Décision 2010/381/UE de la Commission du 8 juillet 2010
 relative à des mesures d’urgence applicables aux lots de produits de l’aquaculture importés d’Inde et destinés à la consommation humaine, JO L 174 du 9.7.2010, p. 51;
 modifiée en dernier lieu par la décision d’exécution
 2012/690/UE, JO L 308 du 8.11.2012, p. 21.
+Règlement d’exécution (UE) no 743/2013 de la Commission
+du 31 juillet 2013 concernant des mesures de protection sur
+les importations de mollusques bivalves de Turquie destinés
+à la consommation humaine, JO L 205 du 1.8.2013, p. 1.
 5. poissons vivants et
 produits d’aquaculture
 
@@ -1330,6 +1338,16 @@ Décision 2003/459/CE de la Commission du 20 juin 2003
 concernant certaines mesures de protection contre le virus de la
 variole du singe, version du JO L 154 du 21.6.2003, p. 112.
 
+19
+
+916.443.106
+
+Agriculture
+
+Catégorie
+
+Texte législatif de l’UE
+
 9. ruminants, leur sperme,
 leurs ovules et leurs embryons
 
@@ -1349,16 +1367,6 @@ relative aux conditions spéciales régissant les viandes et
 produits à base de viande d’équidés importés du Mexique et
 destinés à la consommation humaine, version du JO L 19 du
 24.1.2006, p. 30.
-
-19
-
-916.443.106
-
-Agriculture
-
-Catégorie
-
-Texte législatif de l’UE
 
 11. roussettes, chiens et
 chats
