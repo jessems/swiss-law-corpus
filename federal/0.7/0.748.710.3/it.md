@@ -4,8 +4,8 @@ sr: "0.748.710.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/462_462_462"
 title: "Convenzione del 23 settembre 1971 per la repressione di atti illeciti contro la sicurezza dell'aviazione civile"
 lang: "it"
-version: "2010-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20100624/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20100624-it-pdf-a.pdf"
+version: "2013-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20130808/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20130808-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,17 +21,17 @@ Approvata dall’Assemblea federale il 14 giugno 19772
 Ratificata dalla Svizzera con strumento depositato il 17 gennaio 1978
 Entrata in vigore per la Svizzera il 16 febbraio 1978
 
-(Stato 24 giugno 2010)
+(Stato 8 agosto 2013)
 
 Gli Stati partecipi della presente convenzione,
-Considerando che gli atti illeciti diretti contro la sicurezza dell’aviazione civile
+considerando che gli atti illeciti diretti contro la sicurezza dell’aviazione civile
 compromettono la sicurezza delle persone e dei beni, disturbano seriamente
 l’esercizio dei servizi aerei e minano la fiducia dei popoli del mondo nella sicurezza
-dell’aviazione civile,
-Considerando che tali atti il preoccupano gravemente,
-Considerando che, allo scopo di prevenire questi atti, urgono misure appropriate per
+dell’aviazione civile;
+considerando che tali atti il preoccupano gravemente;
+considerando che, allo scopo di prevenire questi atti, urgono misure appropriate per
 punirne gli autori,
-Hanno convenuto quanto segue:
+hanno convenuto quanto segue:
 Art. 1
 1. Commette un’infrazione penale ogni persona che illecitamente e intenzionalmente:
 a)
@@ -359,7 +359,7 @@ RS 0.748.0
 
 Aviazione
 
-Campo d'applicazione il 24 giugno 20108
+Campo d’applicazione l’8 agosto 20138
 Stati partecipanti
 
 Ratifica
@@ -368,22 +368,28 @@ Dichiarazione di
 successione (S)
 
 Afghanistan*
+Albania
 Algeria*
 Andorra*
+Angola
 Antigua e Barbuda
 Arabia Saudita*
 Argentina
+Armenia
 Australia
 Austria
+Azerbaigian
 Bahamas
 Bahrein*
 Bangladesh
 Barbados
 Belarus*
 Belgio
+Belize
+Benin
 Bhutan
 Bolivia
-Bosnia e Erzegovina
+Bosnia ed Erzegovina
 Botswana
 Brasile*
 Brunei
@@ -398,26 +404,27 @@ Ciad
 Cile
 Cina*
 Hong Kong*
-Cipro
-Colombia
-Comore
-Congo (Brazzaville)
-Congo (Kinshasa)
 
 26 settembre
+21 ottobre
 6 ottobre
 30 giugno
+12 marzo
 22 luglio
 14 giugno
 26 novembre
+10 settembre
 12 luglio
 11 febbraio
+15 marzo
 27 dicembre
 20 febbraio
 28 giugno
 6 agosto
 31 gennaio
 13 agosto
+10 giugno
+19 aprile
 28 dicembre
 18 luglio
 15 agosto
@@ -435,11 +442,6 @@ Congo (Kinshasa)
 28 febbraio
 9 settembre
 3 giugno
-27 luglio
-4 dicembre
-1° agosto
-19 marzo
-6 luglio
 
 8
 
@@ -448,19 +450,25 @@ Congo (Kinshasa)
 Entrata in vigore
 
 1984 A
+1997 A
 1995 A
 2006 A
+1998 A
 1985 A
 1974 A
 1973
+2002 A
 1973
 1974
+2000 A
 1984 A
 1984 A
 1978 A
 1976
 1973
 1976
+1998 A
+2004 A
 1988 A
 1979 A
 1994 S
@@ -478,26 +486,27 @@ Entrata in vigore
 1974 A
 1980 A
 1997
-1973
-1974 A
-1991 A
-1987
-1977 A
 
 26 ottobre
+20 novembre
 5 novembre
 30 luglio
+11 aprile
 21 agosto
 14 luglio
 26 dicembre
+10 ottobre
 11 agosto
 13 marzo
+14 aprile
 26 gennaio
 21 marzo
 28 luglio
 5 settembre
 2 marzo
 12 settembre
+10 luglio
+19 maggio
 27 gennaio
 17 agosto
 6 marzo
@@ -515,26 +524,27 @@ Entrata in vigore
 30 marzo
 10 ottobre
 1° luglio
-26 agosto
-3 gennaio
-31 agosto
-18 aprile
-5 agosto
 
 1984
+1997
 1995
 2006
+1998
 1985
 1974
 1973
+2002
 1973
 1974
+2000
 1985
 1984
 1978
 1976
 1973
 1976
+1998
+2004
 1989
 1979
 1992
@@ -552,15 +562,9 @@ Entrata in vigore
 1974
 1980
 1997
-1973
-1975
-1991
-1987
-1977
 
-Completa quelli in RU 1978 469, 1979 1535, 1981 1631, 1982 1564, 1984 279, 1985
-250, 1986 908, 1987 1162, 1989 926, 1990 1873, 1992 936, 2004 1625, 2007 4211 e
-2010 3379.
+RU 1978 469, 1979 1535, 1981 1631, 1982 1564, 1984 279, 1985 250, 1986 908, 1987
+1162, 1989 926, 1990 1873, 1992 936, 2004 1625, 2007 4211, 2010 3379 e 2013 2725.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (http://www.dfae.admin.ch/trattati).
 
@@ -573,12 +577,19 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Cipro
+Colombia
+Comore
+Congo (Brazzaville)
+Congo (Kinshasa)
 Corea (Nord)*
 Corea (Sud)*
 Costa Rica
 Côte d'Ivoire
 Croazia
+Cuba*
 Danimarca*
+Dominica
 Dominicana, Repubblica
 Ecuador
 Egitto*
@@ -592,6 +603,7 @@ Finlandia
 Francia*
 Gabon
 Gambia
+Georgia
 Germania*
 Ghana
 Giamaica
@@ -609,21 +621,20 @@ Haiti
 Honduras*
 India*
 Indonesia*
-Iran
-Iraq
-Irlanda
-Islanda
-Isole Cook
-Isole Marshall
-Israele
-Italia**
 
+27 luglio
+4 dicembre
+1° agosto
+19 marzo
+6 luglio
 13 agosto
 2 agosto
 21 settembre
 9 gennaio
 12 giugno
+31 ottobre
 17 gennaio
+26 luglio
 28 novembre
 12 gennaio
 20 maggio
@@ -637,6 +648,7 @@ Italia**
 30 giugno
 29 giugno
 28 novembre
+20 aprile
 3 febbraio
 12 dicembre
 16 settembre
@@ -654,25 +666,24 @@ Italia**
 13 aprile
 12 novembre
 27 agosto
-10 luglio
-10 settembre
-12 ottobre
-29 giugno
-14 aprile
-31 maggio
-30 giugno
-19 febbraio
 
 0.748.710.3
 
 Entrata in vigore
 
+1973
+1974 A
+1991 A
+1987
+1977 A
 1980 A
 1973 A
 1973
 1973 A
 1993 S
+2001 A
 1973
+2005 A
 1973
 1977 A
 1975
@@ -686,6 +697,7 @@ Entrata in vigore
 1976 A
 1976
 1978 A
+1994 A
 1978
 1973 A
 1983
@@ -703,21 +715,20 @@ Entrata in vigore
 1987 A
 1982
 1976 A
-1973 A
-1974 A
-1976 A
-1973 A
-2005 A
-1989 A
-1972
-1974
 
+26 agosto
+3 gennaio
+31 agosto
+18 aprile
+5 agosto
 12 settembre
 1° settembre
 21 ottobre
 8 febbraio
 8 ottobre
+30 novembre
 16 febbraio
+25 agosto
 28 dicembre
 11 febbraio
 19 giugno
@@ -731,6 +742,7 @@ Entrata in vigore
 30 luglio
 29 luglio
 28 dicembre
+20 maggio
 5 marzo
 11 gennaio
 16 ottobre
@@ -748,21 +760,20 @@ Entrata in vigore
 13 maggio
 12 dicembre
 26 settembre
-9 agosto
-10 ottobre
-11 novembre
-29 luglio
-14 maggio
-30 giugno
-26 gennaio
-21 marzo
 
+1973
+1975
+1991
+1987
+1977
 1980
 1973
 1973
 1973
 1991
+2001
 1973
+2005
 1973
 1977
 1975
@@ -776,6 +787,7 @@ Entrata in vigore
 1976
 1976
 1978
+1994
 1978
 1974
 1983
@@ -793,14 +805,6 @@ Entrata in vigore
 1987
 1982
 1976
-1973
-1974
-1976
-1973
-2005
-1989
-1973
-1974
 9
 
 0.748.710.3
@@ -816,11 +820,21 @@ successione (S)
 
 Entrata in vigore
 
+Iran
+Iraq
+Irlanda
+Islanda
+Isole Cook
+Isole Marshall
+Israele
+Italia**
 Kazakstan
 Kenya
+Kirghizistan
 Kuwait
 Laos
 Lesotho
+Lettonia
 Libano
 Liberia
 Libia
@@ -838,38 +852,47 @@ Marocco*
 Mauritania
 Maurizio
 Messico
+Micronesia
 Moldova
 Monaco
 Mongolia*
 Montenegro
+Mozambico
 Myanmar
 Namibia
 Nauru
 Nepal
 Nicaragua
 Niger
-Nigeria
-Niue
-Norvegia
-Nuova Zelanda*
-Isole Cook
-Oman*
-Paesi Bassi*
-Antille olandesi
-Aruba
-Pakistan
-Palau
-Panama
 
+10 luglio
+1973 A
+10 settembre 1974 A
+12 ottobre
+1976 A
+29 giugno
+1973 A
+14 aprile
+2005 A
+31 maggio
+1989 A
+30 giugno
+1972
+19 febbraio
+1974
 4 aprile
 1995 A
 11 gennaio
 1977 A
+25 febbraio
+2000 A
 23 novembre 1979 A
 27 marzo
 1989
 27 luglio
 1978 A
+13 aprile
+1997 A
 23 dicembre 1977 A
 1° febbraio 1982 A
 19 febbraio
@@ -896,6 +919,8 @@ Panama
 25 aprile
 1983 A
 12 settembre 1974
+19 marzo
+2003 A
 21 maggio
 1997 A
 3 giugno
@@ -903,6 +928,8 @@ Panama
 5 settembre 1972
 9 gennaio
 2007 S
+16 gennaio
+2003 A
 20 maggio
 1996 A
 4 novembre 2005 A
@@ -912,25 +939,22 @@ Panama
 1979 A
 6 novembre 1973
 1° settembre 1972
-3 luglio
-1973 A
-30 settembre 2009 A
-1° agosto
-1973 A
-12 febbraio
-1974
-13 agosto
-1986 A
-2 febbraio
-1977 A
-27 agosto
-1973
 
+9 agosto
+10 ottobre
+11 novembre
+29 luglio
+14 maggio
+30 giugno
+26 gennaio
+21 marzo
 4 maggio
 10 febbraio
+26 marzo
 23 dicembre
 26 aprile
 26 agosto
+13 maggio
 22 gennaio
 3 marzo
 21 marzo
@@ -948,46 +972,36 @@ Panama
 1° dicembre
 25 maggio
 12 ottobre
+18 aprile
 20 giugno
 3 luglio
 26 gennaio
 3 giugno
+15 febbraio
 19 giugno
 4 dicembre
 16 giugno
 9 febbraio
 6 dicembre
 26 gennaio
-2 agosto
-30 ottobre
-31 agosto
-14 marzo
-12 settembre
-4 marzo
-26 settembre
-11 luglio
-1° gennaio
-15 febbraio
-2 settembre
-26 gennaio
 
 10
 
-20 dicembre
-16 gennaio
-3 agosto
-24 aprile
-
-1985
-1974 A
-1995 A
-1972
-
+1973
+1974
+1976
+1973
+2005
+1989
+1973
+1974
 1995
 1977
+2000
 1979
 1989
 1978
+1997
 1978
 1982
 1974
@@ -1005,32 +1019,20 @@ Panama
 1978
 1983
 1974
+2003
 1997
 1983
 1973
 2006
+2003
 1996
 2005
 1984
 1979
 1973
 1973
-1973
-2009
-1973
-1974
-1986
-1977
-1973
-1974
-1986
-1974
-1995
-1973
 
 Repressione di atti illeciti contro la sicurezza dell’aviazione civile
-
-0.748.710.3
 
 Stati partecipanti
 
@@ -1039,8 +1041,20 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Nigeria
+Niue
+Norvegia
+Nuova Zelanda*
+Oman*
+Paesi Bassi*
+Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
+Pakistan
+Palau
+Panama
 Papua Nuova Guinea*
 Paraguay
 Perù*
@@ -1056,6 +1070,7 @@ Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
 Salomone, Isole
+Samoa
 São Tomé e Príncipe
 Seicelle
 Senegal
@@ -1070,22 +1085,31 @@ Sri Lanka
 Stati Uniti
 Sudafrica*
 Sudan
-Suriname
-Svezia
-Svizzera
-Tagikistan
-Tanzania
-Thailandia
-Togo
-Tonga
-Trinidad e Tobago
-Tunisia*
-Turchia
-Turkmenistan
-Ucraina*
-Uganda
-Ungheria
 
+3 luglio
+30 settembre
+1° agosto
+12 febbraio
+2 febbraio
+27 agosto
+
+0.748.710.3
+
+Entrata in vigore
+
+1973 A
+2009 A
+1973 A
+1974
+1977 A
+1973
+
+16 gennaio
+1974 A
+3 agosto
+1995 A
+24 aprile
+1972
 4 dicembre 1975 S
 5 marzo
 1974
@@ -1111,6 +1135,8 @@ Ungheria
 29 novembre 1991 A
 6 maggio
 1982 S
+9 luglio
+1998 A
 8 maggio
 2006 A
 29 dicembre 1978 A
@@ -1136,34 +1162,30 @@ Ungheria
 1972
 18 gennaio
 1979 A
-27 ottobre
-1978 S
-10 luglio
-1973 A
-17 gennaio
-1978
-29 febbraio
-1996 A
-9 agosto
-1983 A
-16 maggio
-1978 A
-9 febbraio
-1979 A
-21 febbraio
-1977 A
-9 febbraio
-1972
-16 novembre 1981 A
-23 dicembre 1975
-25 maggio
-1999 A
-26 febbraio
-1973
-19 luglio
-1982 A
-27 dicembre 1972
 
+2 agosto
+30 ottobre
+31 agosto
+14 marzo
+4 marzo
+26 settembre
+11 luglio
+11 luglio
+
+1973
+2009
+1973
+1974
+1977
+1973
+1974
+1974
+
+11 luglio
+11 luglio
+15 febbraio
+2 settembre
+26 gennaio
 16 settembre
 4 aprile
 28 maggio
@@ -1179,6 +1201,7 @@ Ungheria
 8 dicembre
 29 dicembre
 7 luglio
+8 agosto
 7 giugno
 28 gennaio
 5 marzo
@@ -1193,22 +1216,12 @@ Ungheria
 26 gennaio
 26 gennaio
 17 febbraio
-25 novembre
-9 agosto
-16 febbraio
-30 marzo
-8 settembre
-15 giugno
-11 marzo
-23 marzo
-26 gennaio
-16 dicembre
-22 gennaio
-24 giugno
-28 marzo
-18 agosto
-26 gennaio
 
+1974
+1974
+1974
+1995
+1973
 1975
 1974
 1978
@@ -1224,6 +1237,7 @@ Ungheria
 1983
 1991
 1978
+1998
 2006
 1979
 1978
@@ -1238,21 +1252,6 @@ Ungheria
 1973
 1973
 1979
-1975
-1973
-1978
-1996
-1983
-1978
-1979
-1977
-1973
-1981
-1976
-1999
-1973
-1982
-1973
 11
 
 0.748.710.3
@@ -1266,6 +1265,22 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Suriname
+Svezia
+Svizzera
+Swaziland
+Tagikistan
+Tanzania
+Thailandia
+Togo
+Tonga
+Trinidad e Tobago
+Tunisia*
+Turchia
+Turkmenistan
+Ucraina*
+Uganda
+Ungheria
 Uruguay
 Uzbekistan
 Vanuatu
@@ -1275,6 +1290,22 @@ Yemen
 Zambia
 Zimbabwe
 
+27 ottobre
+10 luglio
+17 gennaio
+27 dicembre
+29 febbraio
+9 agosto
+16 maggio
+9 febbraio
+21 febbraio
+9 febbraio
+16 novembre
+23 dicembre
+25 maggio
+26 febbraio
+19 luglio
+27 dicembre
 12 gennaio
 7 febbraio
 6 novembre
@@ -1291,6 +1322,22 @@ Zimbabwe
 
 Entrata in vigore
 
+1978 S
+1973 A
+1978
+1999 A
+1996 A
+1983 A
+1978 A
+1979 A
+1977 A
+1972
+1981 A
+1975
+1999 A
+1973
+1982 A
+1972
 1977 A
 1994 A
 1989 A
@@ -1300,6 +1347,22 @@ Entrata in vigore
 1987 A
 1989 A
 
+25 novembre
+9 agosto
+16 febbraio
+26 gennaio
+30 marzo
+8 settembre
+15 giugno
+11 marzo
+23 marzo
+26 gennaio
+16 dicembre
+22 gennaio
+24 giugno
+28 marzo
+18 agosto
+26 gennaio
 11 febbraio
 9 marzo
 6 dicembre
@@ -1309,12 +1372,22 @@ Entrata in vigore
 2 aprile
 8 marzo
 
-Riserve e dichiarazioni.
-Obiezioni.
-Riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. I testi originali si
-possono consultare sotto: www.untreaty.un.org/ od ottenere presso il DDIP/DFAE,
-Sezione trattati internazionali, 3003 Berna.
-
+1975
+1973
+1978
+2000
+1996
+1983
+1978
+1979
+1977
+1973
+1981
+1976
+1999
+1973
+1982
+1973
 1977
 1994
 1989
@@ -1323,3 +1396,9 @@ Sezione trattati internazionali, 3003 Berna.
 1986
 1987
 1989
+
+Riserve e dichiarazioni
+Obiezioni
+Riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU. Il testo, in inglese, può
+essere consultato sul sito Internet dell’Organizzazione dell’aviazione civile internazionale: www.icao.int/publications/Pages/doc-series.aspx oppure ottenuto presso la Direzione
+del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.

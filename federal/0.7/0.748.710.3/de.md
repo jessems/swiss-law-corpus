@@ -4,8 +4,8 @@ sr: "0.748.710.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/462_462_462"
 title: "Übereinkommen vom 23. September 1971 zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Zivilluftfahrt"
 lang: "de"
-version: "2010-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20100624/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20100624-de-pdf-a.pdf"
+version: "2013-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/462_462_462/20130808/de/pdf-a/fedlex-data-admin-ch-eli-cc-1978-462_462_462-20130808-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Juni 19772
 Schweizerische Ratifikationsurkunden hinterlegt am 17. Januar 1978
 In Kraft getreten für die Schweiz am 16. Februar 1978
 
-(Stand am 24. Juni 2010)
+(Stand am 8. August 2013)
 
 Die Vertragsstaaten dieses Übereinkommens,
 in der Erwägung, dass widerrechtliche Handlungen gegen die Sicherheit der Zivilluftfahrt die Sicherheit von Personen und Sachen gefährden, den Betrieb von Luftverkehrsdiensten ernstlich beeinträchtigen und das Vertrauen der Völker der Welt in
@@ -189,9 +189,7 @@ wird, mit dem noch an Bord befindlichen Verdächtigen in seinem Hoheitsgebiet la
 d)
 
 wenn die strafbare Handlung gegen ein Luftfahrzeug begangen wird, das
-ohne Besatzung an eine Person vermietet wurde, die ihre Hauptbetriebsleitung oder, wenn eine solche nicht besteht, ihren ständigen Aufenthalt in
-diesem Staat hat, oder wenn die strafbare Handlung an Bord eines solchen
-Luftfahrzeugs begangen wird.
+ohne Besatzung an eine Person vermietet wurde, die ihre Hauptbetriebsleitung oder, wenn eine solche nicht besteht, ihren ständigen Aufenthalt in diesem Staat hat, oder wenn die strafbare Handlung an Bord eines solchen Luftfahrzeugs begangen wird.
 
 (2) Ebenso trifft jeder Vertragsstaat die notwendigen Massnahmen, um seine Gerichtsbarkeit über die strafbaren Handlungen nach Artikel 1 Absatz 1 Buchstaben a,
 b und c nach Artikel 1 Absatz 2, soweit dieser sich auf solche strafbare Handlungen
@@ -293,7 +291,7 @@ Angaben den Staaten, die nach seiner Auffassung zu den in Artikel 5 Absatz 1
 genannten Staaten gehören.
 Art. 13
 Jeder Vertragsstaat übermittelt dem Rat der Internationalen Zivilluftfahrt-Organisation in Übereinstimmung mit seinem nationalen Recht so schnell wie möglich alle
-in seinem Besitzt befindlichen sachdienlichen Angaben über
+in seinem Besitz befindlichen sachdienlichen Angaben über
 a)
 
 die Umstände der strafbaren Handlung;
@@ -328,10 +326,10 @@ gebunden betrachtet. Die anderen Vertragsstaaten sind gegenüber einem Vertragss
 Vorbehalt jederzeit durch eine an die Depositarregierungen gerichtete Notifikation
 zurückziehen.
 Art. 15
-(1) Dieses Übereinkommen liegt am 23. September 1971 in Montreal für die Teilnehmerstaaten der vom 8. bis 23. September 1971 in Montreal abgehaltenen Internationalen Luftrechtskonferenz (im Folgenden als Konferenz von Montreal bezeichnet)
-zur Unterzeichnung auf. Nach dem 10. Oktober 1971 liegt das Übereinkommen für
-alle Staaten in Moskau, London und Washington zur Unterzeichnung auf. Ein Staat,
-der dieses Übereinkommen nicht vor seinem Inkrafttreten nach Absatz 3 unterzeichnet, kann ihm jederzeit beitreten.
+(1) Dieses Übereinkommen liegt am 23. September 1971 in Montreal für die Teilnehmerstaaten der vom 8. bis 23. September 1971 in Montreal abgehaltenen Internationalen Luftrechtskonferenz (im Folgenden als Konferenz von Montreal bezeichnet) zur Unterzeichnung auf. Nach dem 10. Oktober 1971 liegt das Übereinkommen
+für alle Staaten in Moskau, London und Washington zur Unterzeichnung auf. Ein
+Staat, der dieses Übereinkommen nicht vor seinem Inkrafttreten nach Absatz 3
+unterzeichnet, kann ihm jederzeit beitreten.
 (2) Dieses Übereinkommen bedarf der Ratifikation durch die Unterzeichnerstaaten.
 Die Ratifikations- und Beitrittsurkunden werden bei den Regierungen der Union der
 Sozialistischen Sowjetrepubliken, des Vereinigten Königreichs Grossbritannien und
@@ -379,7 +377,7 @@ Sprache.
 Bekämpfung widerrechtlicher Handlungen
 gegen die Sicherheit der Zivilluftfahrt
 
-Geltungsbereich am 24. Juni 20108
+Geltungsbereich am 8. August 20138
 Vertragsstaaten
 
 Ratifikation
@@ -390,11 +388,15 @@ Inkrafttreten
 
 Afghanistan*
 Ägypten*
+Albanien
 Algerien*
 Andorra*
+Angola
 Antigua und Barbuda
 Äquatorialguinea
 Argentinien
+Armenien
+Aserbaidschan
 Äthiopien*
 Australien
 Bahamas
@@ -403,6 +405,8 @@ Bangladesch
 Barbados
 Belarus*
 Belgien
+Belize
+Benin
 Bhutan
 Bolivien
 Bosnien und Herzegowina
@@ -418,25 +422,26 @@ Cook-Inseln
 Costa Rica
 Côte d'Ivoire
 Dänemark*
-Deutschland*
-Dominikanische Republik
-Dschibuti
-Ecuador
-El Salvador
-Estland
 
 26. September 1984 B
 20. Mai
 1975
+21. Oktober
+1997 B
 6. Oktober
 1995 B
 30. Juni
 2006 B
+12. März
+1998 B
 22. Juli
 1985 B
 3. Januar
 1991 B
 26. November 1973
+10. September 2002 B
+15. März
+2000 B
 26. März
 1979
 12. Juli
@@ -452,6 +457,10 @@ Estland
 1973
 13. August
 1976
+10. Juni
+1998 B
+19. April
+2004 B
 28. Dezember 1988 B
 18. Juli
 1979 B
@@ -478,27 +487,26 @@ Estland
 1973 B
 17. Januar
 1973
-3. Februar
-1978
-28. November 1973
-24. November 1992 B
-12. Januar
-1977 B
-25. September 1979 B
-22. Dezember 1993 B
 
 26. Oktober
 1984
 19. Juni
 1975
+20. November 1997
 5. November 1995
 30. Juli
 2006
+11. April
+1998
 21. August
 1985
 2. Februar
 1991
 26. Dezember 1973
+10. Oktober
+2002
+14. April
+2000
 25. April
 1979
 11. August
@@ -513,6 +521,10 @@ Estland
 2. März
 1973
 12. September 1976
+10. Juli
+1998
+19. Mai
+2004
 27. Januar
 1989
 17. August
@@ -542,23 +554,13 @@ Estland
 1973
 16. Februar
 1973
-5. März
-1978
-28. Dezember 1973
-24. Dezember 1992
-11. Februar
-1977
-25. Oktober
-1979
-21. Januar
-1994
 
 8
 
 AS 1978 469, 1979 1535, 1981 1631, 1982 1564, 1984 279, 1985 250, 1986 908,
-1987 1162, 1989 926, 1990 1873, 1992 936, 2004 1625, 2007 4211 und 2010 3379. Eine
-aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+1987 1162, 1989 926, 1990 1873, 1992 936, 2004 1625, 2007 4211, 2010 3379 und 2013
+2725. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite
+des EDA (www.eda.admin.ch/vertraege).
 
 9
 
@@ -574,11 +576,19 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Deutschland*
+Dominica
+Dominikanische Republik
+Dschibuti
+Ecuador
+El Salvador
+Estland
 Fidschi
 Finnland
 Frankreich*
 Gabun
 Gambia
+Georgien
 Ghana
 Grenada
 Griechenland
@@ -607,18 +617,20 @@ Kap Verde
 Kasachstan
 Katar*
 Kenia
+Kirgisistan
 Kolumbien
 Komoren
-Kongo (Brazzaville)
-Kongo (Kinshasa)
-Korea (Nord-)*
-Korea (Süd-)*
-Kroatien
-Kuwait
-Laos
-Lesotho
-Libanon
 
+3. Februar
+1978
+26. Juli
+2005 B
+28. November 1973
+24. November 1992 B
+12. Januar
+1977 B
+25. September 1979 B
+22. Dezember 1993 B
 5. März
 1973
 13. Juli
@@ -628,6 +640,8 @@ Libanon
 29. Juni
 1976
 28. November 1978 B
+20. April
+1994 B
 12. Dezember 1973 B
 10. August
 1978 B
@@ -677,26 +691,24 @@ Libanon
 1981
 11. Januar
 1977 B
+25. Februar
+2000 B
 4. Dezember 1974 B
 1. August
 1991 B
-19. März
-1987
-6. Juli
-1977 B
-13. August
-1980 B
-2. August
-1973 B
-12. Juni
-1993 N
-23. November 1979 B
-27. März
-1989
-27. Juli
-1978 B
-23. Dezember 1977 B
 
+5. März
+1978
+25. August
+2005
+28. Dezember 1973
+24. Dezember 1992
+11. Februar
+1977
+25. Oktober
+1979
+21. Januar
+1994
 4. April
 1973
 12. August
@@ -706,6 +718,8 @@ Libanon
 29. Juli
 1976
 28. Dezember 1978
+20. Mai
+1994
 11. Januar
 1974
 9. September 1978
@@ -753,25 +767,12 @@ Libanon
 25. September 1981
 10. Februar
 1977
+26. März
+2000
 3. Januar
 1975
 31. August
 1991
-18. April
-1987
-5. August
-1977
-12. September 1980
-1. September 1973
-8. Oktober
-1991
-23. Dezember 1979
-26. April
-1989
-26. August
-1978
-22. Januar
-1978
 
 10
 
@@ -788,6 +789,17 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kongo (Brazzaville)
+Kongo (Kinshasa)
+Korea (Nord-)*
+Korea (Süd-)*
+Kroatien
+Kuba*
+Kuwait
+Laos
+Lesotho
+Lettland
+Libanon
 Liberia
 Libyen
 Liechtenstein
@@ -805,33 +817,42 @@ Mauretanien
 Mauritius
 Mazedonien
 Mexiko
+Mikronesien
 Moldau
 Monaco
 Mongolei*
 Montenegro
+Mosambik
 Myanmar
 Namibia
 Nauru
 Nepal
 Neuseeland
-Cook-Inseln
 Nicaragua
-Niederlande*
+Niederlande
 Aruba
-Niederländische Antillen
-Niger
-Nigeria
-Niue
-Norwegen
-Oman*
-Österreich
-Pakistan
-Palau
-Panama
-Papua-Neuguinea*
-Paraguay
-Peru*
+Curaçao
 
+19. März
+1987
+6. Juli
+1977 B
+13. August
+1980 B
+2. August
+1973 B
+12. Juni
+1993 N
+31. Oktober
+2001 B
+23. November 1979 B
+27. März
+1989
+27. Juli
+1978 B
+13. April
+1997 B
+23. Dezember 1977 B
 1. Februar
 1982 B
 19. Februar
@@ -860,6 +881,8 @@ Peru*
 4. Januar
 1995 N
 12. September 1974
+19. März
+2003 B
 21. Mai
 1997 B
 3. Juni
@@ -867,6 +890,8 @@ Peru*
 5. September 1972
 9. Januar
 2007 N
+16. Januar
+2003 B
 20. Mai
 1996 B
 4. November 2005 B
@@ -876,13 +901,26 @@ Peru*
 1979 B
 12. Februar
 1974
-13. August
-1986 B
 6. November 1973
-27. August
-1973
-20. Dezember 1985
 
+18. April
+1987
+5. August
+1977
+12. September 1980
+1. September 1973
+8. Oktober
+1991
+30. November 2001
+23. Dezember 1979
+26. April
+1989
+26. August
+1978
+13. Mai
+1997
+22. Januar
+1978
 3. März
 1982
 21. März
@@ -913,6 +951,8 @@ Peru*
 8. September 1991
 12. Oktober
 1974
+18. April
+2003
 20. Juni
 1997
 3. Juli
@@ -921,6 +961,8 @@ Peru*
 1973
 3. Juni
 2006
+15. Februar
+2003
 19. Juni
 1996
 4. Dezember 2005
@@ -930,35 +972,69 @@ Peru*
 1979
 14. März
 1974
-12. September 1986
 6. Dezember 1973
-26. September 1973
-1. Januar
-1986
 11. Juli
+11. Juli
+
 1974
-26. Januar
-1973
-2. August
-1973
-30. Oktober
-2009
-31. August
-1973
-4. März
-1977
-13. März
 1974
-15. Februar
-1974
-2. September 1995
-26. Januar
-1973
-16. September 1975
-4. April
-1974
-28. Mai
-1978
+11
+
+0.748.710.3
+
+Vertragsstaaten
+
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
+Niger
+Nigeria
+Niue
+Norwegen
+Oman*
+Österreich
+Pakistan
+Palau
+Panama
+Papua-Neuguinea*
+Paraguay
+Peru*
+Philippinen
+Polen*
+Portugal*
+Ruanda
+Rumänien*
+Russland
+Salomoninseln
+Sambia
+Samoa
+São Tomé und Príncipe
+Saudi-Arabien*
+Schweden
+Schweiz
+Senegal
+Serbien
+Seychellen
+Sierra Leone
+Simbabwe
+Singapur
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika*
+Sudan
+Suriname
+12
+
+Luftfahrt
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
 
 1. September 1972
 3. Juli
@@ -981,66 +1057,6 @@ Peru*
 1974
 28. April
 1978 B
-
-11
-
-0.748.710.3
-
-Luftfahrt
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-Philippinen
-Polen*
-Portugal*
-Ruanda
-Rumänien*
-Russland
-Salomoninseln
-Sambia
-São Tomé und Príncipe
-Saudi-Arabien*
-Schweden
-Schweiz
-Senegal
-Serbien
-Seychellen
-Sierra Leone
-Simbabwe
-Singapur
-Slowakei
-Slowenien
-Spanien
-Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika*
-Sudan
-Suriname
-Syrien*
-Tadschikistan
-Tansania
-Thailand
-Togo
-Tonga
-Trinidad und Tobago
-Tschad
-Tschechische Republik
-Tunesien*
-Türkei
-Turkmenistan
-Uganda
-Ukraine*
-Ungarn
-Uruguay
-
 26. März
 1973
 28. Januar
@@ -1056,6 +1072,8 @@ Uruguay
 1982 N
 3. März
 1987 B
+9. Juli
+1998 B
 8. Mai
 2006 B
 14. Juni
@@ -1091,35 +1109,35 @@ Uruguay
 1979 B
 27. Oktober
 1978 N
-10. Juli
-1980 B
-29. Februar
-1996 B
-9. August
-1983 B
-16. Mai
-1978 B
-9. Februar
-1979 B
-21. Februar
-1977 B
-9. Februar
-1972
-12. Juli
-1972
-14. November 1994 N
-16. November 1981 B
-23. Dezember 1975
-25. Mai
-1999 B
-19. Juli
-1982 B
-26. Februar
-1973
-27. Dezember 1972
-12. Januar
-1977 B
 
+Inkrafttreten
+
+11. Juli
+1974
+11. Juli
+1974
+26. Januar
+1973
+2. August
+1973
+30. Oktober
+2009
+31. August
+1973
+4. März
+1977
+13. März
+1974
+15. Februar
+1974
+2. September 1995
+26. Januar
+1973
+16. September 1975
+4. April
+1974
+28. Mai
+1978
 25. April
 1973
 27. Februar
@@ -1134,6 +1152,8 @@ Uruguay
 1978
 2. April
 1987
+8. August
+1998
 7. Juni
 2006
 14. Juli
@@ -1171,6 +1191,93 @@ Uruguay
 17. Februar
 1979
 25. November 1975
+
+0.748.710.3
+
+Bekämpfung widerrechtlicher Handlungen
+gegen die Sicherheit der Zivilluftfahrt
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+Nachfolgeerklärung (N)
+
+Inkrafttreten
+
+Swasiland
+Syrien*
+Tadschikistan
+Tansania
+Thailand
+Togo
+Tonga
+Trinidad und Tobago
+Tschad
+Tschechische Republik
+Tunesien*
+Türkei
+Turkmenistan
+Uganda
+Ukraine*
+Ungarn
+Uruguay
+Usbekistan
+Vanuatu
+Venezuela*
+Vereinigte Arabische Emirate
+Vereinigte Staaten
+Vereinigtes Königreich* **
+Vietnam*
+Zentralafrikanische Republik
+Zypern
+
+27. Dezember 1999 B
+10. Juli
+1980 B
+29. Februar
+1996 B
+9. August
+1983 B
+16. Mai
+1978 B
+9. Februar
+1979 B
+21. Februar
+1977 B
+9. Februar
+1972
+12. Juli
+1972
+14. November 1994 N
+16. November 1981 B
+23. Dezember 1975
+25. Mai
+1999 B
+19. Juli
+1982 B
+26. Februar
+1973
+27. Dezember 1972
+12. Januar
+1977 B
+7. Februar
+1994 B
+6. November 1989 B
+21. November 1983
+14. April
+1981 B
+1. November 1972
+25. Oktober
+1973
+17. September 1979 B
+1. Juli
+1991 B
+27. Juli
+1973
+
+26. Januar
+2000
 9. August
 1980
 30. März
@@ -1201,47 +1308,6 @@ Uruguay
 1973
 11. Februar
 1977
-
-12
-
-0.748.710.3
-
-Bekämpfung widerrechtlicher Handlungen
-gegen die Sicherheit der Zivilluftfahrt
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-Nachfolgeerklärung (N)
-
-Inkrafttreten
-
-Usbekistan
-Vanuatu
-Venezuela*
-Vereinigte Arabische Emirate
-Vereinigte Staaten
-Vereinigtes Königreich* **
-Vietnam*
-Zentralafrikanische Republik
-Zypern
-
-7. Februar
-1994 B
-6. November 1989 B
-21. November 1983
-14. April
-1981 B
-1. November 1972
-25. Oktober
-1973
-17. September 1979 B
-1. Juli
-1991 B
-27. Juli
-1973
-
 9. März
 1994
 6. Dezember 1989
@@ -1265,9 +1331,8 @@ Vorbehalte und Erklärungen.
 Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
 mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der
-Internationalen Zivilluftfahrtsorganisation:
-http://www.icao.int/cgi/goto_m.pl?/icao/en/leb/treaty.htm eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Internationalen Zivilluftfahrtsorganisation (www.icao.int/publications/pages/docseries.aspx) eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge,
+3003 Bern bezogen werden.
 
 13
 
