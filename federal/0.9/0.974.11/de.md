@@ -4,8 +4,8 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Satzung der Organisation der Vereinten Nationen vom 8. April 1979 für industrielle Entwicklung (mit Anhängen)"
 lang: "de"
-version: "2011-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20110223/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20110223-de-pdf-a.pdf"
+version: "2013-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20130808/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20130808-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 20. Juni 19802
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Februar 1981
 In Kraft getreten für die Schweiz am 21. Juni 1985
 
-(Stand am 23. Februar 2011)
+(Stand am 8. August 2013)
 
 Präambel
 Die Vertragsstaaten dieser Satzung,
@@ -983,7 +983,7 @@ Parteien ernstlich zu berücksichtigen haben.
 
 UNIDO
 
-Geltungsbereich am 23. Februar 20114
+Geltungsbereich am 8. August 20134
 Vertragsstaaten
 
 Ratifikation
@@ -1029,6 +1029,8 @@ Dschibuti
 Ecuador
 El Salvador
 Eritrea
+Fidschi
+Finnland
 
 9. September 1981
 9. Januar
@@ -1097,6 +1099,9 @@ Eritrea
 1988
 20. Juni
 1995 B
+21. Dezember 1981
+5. Juni
+1981
 
 21. Juni
 1985
@@ -1171,12 +1176,15 @@ Eritrea
 1988
 20. Juni
 1995
+30. Dezember 1985
+21. Juni
+1985
 
 4
 
-AS 1985 1307, 1986 339, 1987 1662, 1988 2254, 1992 995, 2004 4029, 2007 2063
-und 2011 1029. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
-Internetseite des EDA (http://www.eda.admin.ch/vertraege).
+AS 1985 1307, 1986 339, 1987 1662, 1988 2254, 1992 995, 2004 4029, 2007 2063,
+2011 1029 und 2013 2729. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 21
 
@@ -1191,8 +1199,6 @@ Beitritt (B)
 
 Inkrafttreten
 
-Fidschi
-Finnland
 Frankreich
 Gabun
 Gambia
@@ -1236,10 +1242,9 @@ Kuwait
 Laos*
 Lesotho
 Libanon
+Liberia
+Libyen
 
-21. Dezember 1981
-5. Juni
-1981
 30. März
 1982
 1. Februar
@@ -1316,10 +1321,11 @@ Libanon
 1981
 2. August
 1983
+10. Mai
+1990
+29. Januar
+1981
 
-30. Dezember 1985
-21. Juni
-1985
 21. Juni
 1985
 6. August
@@ -1403,6 +1409,10 @@ Libanon
 1985
 6. August
 1985
+10. Mai
+1990
+8. August
+1985
 
 22
 
@@ -1417,9 +1427,6 @@ Beitritt (B)
 
 Inkrafttreten
 
-Liberia
-Libyen
-Litauen
 Luxemburg
 Madagaskar
 Malawi
@@ -1440,13 +1447,12 @@ Mosambik
 Myanmar
 Namibia
 Nepal
-Neuseeland
-Cook-Inseln
-Niue
 Nicaragua
 Niederlande
 Aruba
 Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Sint Maarten
 Niger
 Nigeria
@@ -1461,13 +1467,12 @@ Peru
 Philippinen
 Polen
 Portugal
+Ruanda
+Rumänien
+Russland
+Sambia
+Samoa
 
-10. Mai
-1990
-29. Januar
-1981
-17. Oktober
-1991 B
 9. September 1983
 18. Januar
 1980
@@ -1502,50 +1507,15 @@ Portugal
 21. Februar
 1986 B
 6. Dezember 1983
-19. Juli
-1985
-19. Juli
-1985
-19. Juli
-1981
 28. März
 1980
 10. Oktober
 1980
-24. Dezember 1985
 10. Oktober
 1980
 10. Oktober
 1980
-22. August
-1980
-19. Dezember 1980
-13. Februar
-1981
-6. Juli
-1981
-14. Mai
-1981
-29. Oktober
-1979
-23. Juli
-1980
-10. September 1986
-2. Dezember 1981
-13. September 1982
-7. Januar
-1980
-5. März
-1985
-21. Mai
-1984
 
-10. Mai
-1990
-8. August
-1985
-17. Oktober
-1991
 21. Juni
 1985
 21. Juni
@@ -1584,18 +1554,50 @@ Portugal
 1986
 8. August
 1985
-19. Juli
-1985
-19. Juli
-1985
-19. Juli
-1985
 1. Juli
 1985
 21. Juni
 1985
-1. Januar
-1986
+21. Juni
+1985
+21. Juni
+1985
+
+10. Oktober
+1980
+10. Oktober
+1980
+22. August
+1980
+19. Dezember 1980
+13. Februar
+1981
+6. Juli
+1981
+14. Mai
+1981
+29. Oktober
+1979
+23. Juli
+1980
+10. September 1986
+2. Dezember 1981
+13. September 1982
+7. Januar
+1980
+5. März
+1985
+21. Mai
+1984
+18. Januar
+1983
+28. November 1980
+22. Mai
+1985
+15. Mai
+1981
+11. Dezember 2008 B
+
 21. Juni
 1985
 21. Juni
@@ -1625,7 +1627,15 @@ Portugal
 1985
 21. Juni
 1985
-
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+21. Juni
+1985
+11. Dezember 2008
 23
 
 0.974.11
@@ -1639,11 +1649,6 @@ Beitritt (B)
 
 Inkrafttreten
 
-Ruanda
-Rumänien
-Russland
-Sambia
-Samoa
 São Tomé und Príncipe
 Saudi-Arabien
 Schweden
@@ -1678,20 +1683,16 @@ Tschechische Republik
 Tunesien
 Türkei
 Turkmenistan
+Tuvalu
 Uganda
 Ukraine*
 Ungarn
 Uruguay
 Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
 
-18. Januar
-1983
-28. November 1980
-22. Mai
-1985
-15. Mai
-1981
-11. Dezember 2008 B
 22. Februar
 1985
 21. Juni
@@ -1752,6 +1753,7 @@ Usbekistan
 1982
 16. Februar
 1995 B
+13. September 2011 B
 23. März
 1983
 10. Juni
@@ -1761,16 +1763,12 @@ Usbekistan
 24. Dezember 1980
 26. April
 1994 B
+17. August
+1987 B
+28. Januar
+1983
+4. Dezember 1981
 
-21. Juni
-1985
-21. Juni
-1985
-21. Juni
-1985
-21. Juni
-1985
-11. Dezember 2008
 14. April
 1986
 21. Juni
@@ -1834,7 +1832,9 @@ Usbekistan
 1985
 16. Februar
 1995
-5. Dezember 1985
+13. September 2011
+21. Juni
+1985
 21. Juni
 1985
 2. Juli
@@ -1843,6 +1843,12 @@ Usbekistan
 1985
 26. April
 1994
+17. August
+1987
+21. Juni
+1985
+1. August
+1985
 
 24
 
@@ -1855,44 +1861,26 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Inkrafttreten
-
-Vanuatu
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigtes Königreich
 Vietnam
 Zentralafrikanische Republik
 Zypern
 
-17. August
-1987 B
-28. Januar
-1983
-4. Dezember 1981
-7. Juli
-1983
 6. Mai
-1983
 8. Januar
-1982
 28. April
+
+*
+
+Inkrafttreten
+
+1983
+1982
 1983
 
-17. August
-21. Juni
-1. August
-21. Juni
 19. Juli
 9. Januar
 21. Juni
 
-*
-
-1987
-1985
-1985
-1985
 1985
 1986
 1985
@@ -1900,7 +1888,7 @@ Zypern
 Vorbehalte und Erklärungen
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Vereinten Nationen:
-http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+http://untreaty.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 25
 

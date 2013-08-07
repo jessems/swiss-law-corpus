@@ -4,8 +4,8 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Atto costitutivo dell'Organizzazione delle Nazioni Unite per lo sviluppo industriale, dell'8 aprile 1979 (con All.)"
 lang: "it"
-version: "2011-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20110223/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20110223-it-pdf-a.pdf"
+version: "2013-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20130808/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20130808-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 20 giugno 19802
 Ratificato con strumenti depositati dalla Svizzera il 10 febbraio 1981
 Entrato in vigore per la Svizzera il 21 giugno 1985
 
-(Stato 23 febbraio 2011)
+(Stato 8 agosto 2013)
 
 Preambolo
 Gli Stati partecipi del presente Atto costitutivo,
@@ -1001,7 +1001,7 @@ rapporto che comunica a tutte le parti in lite e che contiene delle raccomandazi
 
 Cooperazione economica e tecnica
 
-Campo d’applicazione il 23 febbraio 20115
+Campo d’applicazione l’8 agosto 20135
 Stati partecipanti
 
 Ratifica
@@ -1045,6 +1045,7 @@ Comore
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Nord)
+Corea (Sud)
 
 9 settembre
 19 aprile
@@ -1084,6 +1085,7 @@ Corea (Nord)
 16 maggio
 9 luglio
 14 settembre
+30 dicembre
 
 5
 
@@ -1129,6 +1131,7 @@ Entrata in vigore
 1983
 1982
 1981
+1980
 
 21 giugno
 19 aprile
@@ -1168,6 +1171,7 @@ Entrata in vigore
 12 luglio
 8 luglio
 24 giugno
+21 giugno
 
 1985
 1988
@@ -1207,11 +1211,12 @@ Entrata in vigore
 1985
 1985
 1985
+1985
 
-RU 1985 1307, 1986 339, 1987 1662, 1988 2254, 1992 995, 2004 4029, 2007 2063 e
-2011 1029 .
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+RU 1985 1287, 1986 339, 1987 1662, 1988 2254, 1992 995, 2004 4029, 2007 2063, 2011
+1029 e 2013 2729.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 0.974.11
 
@@ -1222,7 +1227,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Corea (Sud)
 Costa Rica
 Côte d’Ivoire
 Croazia
@@ -1265,8 +1269,8 @@ Iraq
 Irlanda
 Israele*
 Italia*
+Kazakstan
 
-30 dicembre
 26 ottobre
 4 novembre
 2 giugno
@@ -1309,10 +1313,10 @@ Italia*
 17 luglio
 25 novembre
 25 marzo
+3 giugno
 
 Entrata in vigore
 
-1980
 1987
 1981
 1992 A
@@ -1355,8 +1359,8 @@ Entrata in vigore
 1984
 1983
 1985
+1997 A
 
-21 giugno
 26 ottobre
 21 giugno
 2 giugno
@@ -1399,8 +1403,8 @@ Entrata in vigore
 21 giugno
 21 giugno
 21 giugno
+3 giugno
 
-1985
 1987
 1985
 1992
@@ -1443,6 +1447,7 @@ Entrata in vigore
 1985
 1985
 1985
+1997
 
 21
 
@@ -1455,7 +1460,6 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Kazakstan
 Kenya
 Kirghizistan
 Kuwait
@@ -1464,7 +1468,6 @@ Lesotho
 Libano
 Liberia
 Libia
-Lituania
 Lussemburgo
 Macedonia
 Madagascar
@@ -1489,19 +1492,18 @@ Nicaragua
 Niger
 Nigeria
 Norvegia
-Nuova Zelanda
-Isole Cook
-Niue
 Oman
 Paesi Bassi
 Aruba
 Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Sint Maarten
 Pakistan
 Panama
 Papua Nuova Guinea
+Paraguay
 
-3 giugno
 13 novembre
 8 aprile
 7 aprile
@@ -1510,7 +1512,6 @@ Papua Nuova Guinea
 2 agosto
 10 maggio
 29 gennaio
-17 ottobre
 9 settembre
 27 maggio
 18 gennaio
@@ -1535,23 +1536,11 @@ Papua Nuova Guinea
 22 agosto
 19 dicembre
 13 febbraio
-19 luglio
-19 luglio
-19 luglio
 6 luglio
 10 ottobre
-24 dicembre
 10 ottobre
 10 ottobre
-29 ottobre
-23 luglio
-10 settembre
 
-22
-
-Entrata in vigore
-
-1997 A
 1981
 1993 A
 1982
@@ -1560,7 +1549,6 @@ Entrata in vigore
 1983
 1990
 1981
-1991 A
 1983
 1993 A
 1980
@@ -1585,19 +1573,11 @@ Entrata in vigore
 1980
 1980
 1981
-1985
-1985
-1981
 1981
 1980
-1985
 1980
 1980
-1979
-1980
-1986
 
-3 giugno
 21 giugno
 8 aprile
 30 luglio
@@ -1606,7 +1586,6 @@ Entrata in vigore
 6 agosto
 10 maggio
 8 agosto
-17 ottobre
 21 giugno
 27 maggio
 21 giugno
@@ -1631,19 +1610,11 @@ Entrata in vigore
 21 giugno
 21 giugno
 21 giugno
-19 luglio
-19 luglio
-19 luglio
-21 giugno
-21 giugno
-1° gennaio
 21 giugno
 21 giugno
 21 giugno
 21 giugno
-10 settembre
 
-1997
 1985
 1993
 1985
@@ -1652,7 +1623,6 @@ Entrata in vigore
 1985
 1990
 1985
-1991
 1985
 1993
 1985
@@ -1681,13 +1651,38 @@ Entrata in vigore
 1985
 1985
 1985
+
+10 ottobre
+10 ottobre
+29 ottobre
+23 luglio
+10 settembre
+2 dicembre
+
+1980
+1980
+1979
+1980
+1986
+1981
+
+21 giugno
+21 giugno
+21 giugno
+21 giugno
+10 settembre
+18 luglio
+
+1985
+1985
+1985
 1985
 1986
 1985
-1985
-1985
-1985
-1986
+
+22
+
+Entrata in vigore
 
 0.974.11
 
@@ -1698,12 +1693,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
-Paraguay
 Perù
 Polonia
 Portogallo
 Qatar
-Regno Unito
 Rep. Centrafricana
 Romania
 Ruanda
@@ -1739,17 +1732,15 @@ Trinidad e Tobago
 Tunisia
 Turchia
 Turkmenistan
+Tuvalu
 Ucraina*
 Uganda
 Ungheria
-Uruguay
 
-2 dicembre
 13 settembre
 5 marzo
 21 maggio
 9 dicembre
-7 luglio
 8 gennaio
 28 novembre
 18 gennaio
@@ -1779,25 +1770,23 @@ Uruguay
 3 ottobre
 29 gennaio
 31 luglio
-8 settembre
+18 settembre
 13 agosto
 2 maggio
 2 febbraio
 5 maggio
 16 febbraio
+13 settembre
 10 giugno
 23 marzo
 15 agosto
-24 dicembre
 
 Entrata in vigore
 
-1981
 1982
 1985
 1984
 1985 A
-1983
 1982
 1980
 1983
@@ -1833,17 +1822,15 @@ Entrata in vigore
 1981
 1982
 1995 A
+2011 A
 1985
 1983
 1983
-1980
 
-18 luglio
 21 giugno
 21 giugno
 21 giugno
 9 dicembre
-21 giugno
 9 gennaio
 21 giugno
 21 giugno
@@ -1879,13 +1866,11 @@ Entrata in vigore
 21 giugno
 21 giugno
 16 febbraio
+13 settembre
 21 giugno
-5 dicembre
+21 giugno
 2 luglio
-21 giugno
 
-1985
-1985
 1985
 1985
 1985
@@ -1925,10 +1910,11 @@ Entrata in vigore
 1985
 1985
 1995
+2011
 1985
 1985
 1985
-1985
+
 23
 
 0.974.11
@@ -1940,6 +1926,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Uruguay
 Uzbekistan
 Vanuatu
 Venezuela
@@ -1948,6 +1935,7 @@ Yemen
 Zambia
 Zimbabwe
 
+24 dicembre
 26 aprile
 17 agosto
 28 gennaio
@@ -1958,6 +1946,7 @@ Zimbabwe
 
 Entrata in vigore
 
+1980
 1994 A
 1987 A
 1983
@@ -1966,6 +1955,7 @@ Entrata in vigore
 1981
 1985 A
 
+21 giugno
 26 aprile
 17 agosto
 21 giugno
@@ -1974,6 +1964,7 @@ Entrata in vigore
 21 giugno
 21 giugno
 
+1985
 1994
 1987
 1985
