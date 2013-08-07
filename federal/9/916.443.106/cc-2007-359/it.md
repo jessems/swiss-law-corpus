@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130801-it-pdf-a.pdf"
+version: "2013-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130808/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130808-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 1° agosto 2013)
+del 16 maggio 2007 (Stato 8 agosto 2013)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -260,8 +260,8 @@ dell’UFV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), del
 giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 29 nov. 2012 (RU 2012
 6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013 (RU 2013 1061), del 22 apr.
 2013 (RU 2013 1263), del 5 giu. 2013 (RU 2013 1755), del 26 giu. 2013 (RU 2013
-2129), del 15 lug. 2013 (RU 2013 2413) e del 15 lug. 2013, in vigore dal 1° ago. 2013
-(RU 2013 2343).
+2129), del 15 lug. 2013 (RU 2013 2343 2413) e del 6 ago. 2013, in vigore dall’8 ago.
+2013 (RU 2013 2487).
 
 916.443.106
 
@@ -529,8 +529,8 @@ Decisione 2006/766/CE della Commissione, del
 territori da cui sono autorizzate le importazioni di molluschi
 bivalvi, echinodermi, tunicati, gasteropodi marini e prodotti
 della pesca, GU L 320 del 18.11.2006, pag. 53;
-modificata in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+modificata in ultimo dalla decisione di esecuzione
+2013/415/UE, GU L 206 del 2.8.2013, pag. 7.
 
 17. cani, gatti e furetti
 
@@ -757,8 +757,8 @@ Decisione 93/195/CEE della Commissione, del
 2 febbraio 1993, relativa alle condizioni di polizia sanitaria e
 alla certificazione veterinaria cui è subordinata la reintroduzione di cavalli registrati per corse, competizioni e manifestazioni culturali dopo un’esportazione temporanea, GU L 86 del
 6.4.1993, pag. 1;
-modificata in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+modificata in ultimo dalla decisione di esecuzione
+2013/416/UE, GU L 206 del 2.8.2013, pag. 9.
 
 5. equidi da macello
 
@@ -1233,6 +1233,9 @@ bivalvi destinati al consumo umano, GU L 307 del 18.11.2008,
 pag. 9;
 modificata in ultimo dalla decisione di esecuzione
 2012/729/UE, GU L 327 del 27.11.2012, pag. 56.
+Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione sulle
+importazioni di molluschi bivalvi originari della Turchia
+destinati al consumo umano, GU L 205 dell’1.8.2013, pag. 1.
 
 4. prodotti della pesca e
 dell’acquacoltura
@@ -1274,16 +1277,7 @@ relativa a misure urgenti da applicare alle partite di prodotti
 dell’acquicoltura importati dall’India e destinati al consumo
 umano, GU L 174 del 9.7.2010, pag. 51;
 modificata in ultimo dalla decisione di esecuzione
-2012/690/UE, GU L 308 dell’ 8.11.2012, pag. 21.
-
-5. pesci vivi e prodotti
-dell’acquacoltura
-
-Regolamento (CE) n. 1252/2008 della Commissione del
-12 dicembre 2008 che deroga al regolamento (CE)
-n. 1251/2008 e sospende le importazioni dalla Malaysia nella
-Comunità delle partite di alcuni animali d’acquacoltura,
-versione della GU L 337 del 16.12.2008, pag. 76.
+2012/690/UE, GU L 308 dell’8.11.2012, pag. 21.
 
 18
 
@@ -1294,6 +1288,18 @@ Ordinanza sui controlli OITE
 Categoria
 
 Testo normativo dell’UE
+
+Regolamento di esecuzione (UE) n. 743/2013 della Commissione, del 31 luglio 2013, recante misure di protezione sulle
+importazioni di molluschi bivalvi originari della Turchia
+destinati al consumo umano, GU L 205 dell’1.8.2013, pag. 1.
+5. pesci vivi e prodotti
+dell’acquacoltura
+
+Regolamento (CE) n. 1252/2008 della Commissione del
+12 dicembre 2008 che deroga al regolamento (CE)
+n. 1251/2008 e sospende le importazioni dalla Malaysia nella
+Comunità delle partite di alcuni animali d’acquacoltura,
+versione della GU L 337 del 16.12.2008, pag. 76.
 
 6. derrate alimentari o
 mangimi contenenti latte o
