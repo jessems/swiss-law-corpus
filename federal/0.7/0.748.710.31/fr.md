@@ -4,8 +4,8 @@ sr: "0.748.710.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935"
 title: "Protocole du 24 février 1988 pour la répression des actes illicites de violence dans les aéroports servant à l'aviation civile internationale, complémentaire à la Convention pour la répression d'actes illicites dirigés contre la sécurité de l'aviation civile, faite à Montréal le 23 septembre 1971"
 lang: "fr"
-version: "2010-06-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20100624/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20100624-fr-pdf-a.pdf"
+version: "2013-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1990/1935_1935_1935/20130808/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1990-1935_1935_1935-20130808-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 18 juin 19901
 Instrument de ratification déposé par la Suisse le 9 octobre 1990
 Entré en vigueur pour la Suisse le 8 novembre 1990
 
-(Etat le 24 juin 2010)
+(Etat le 8 août 2013)
 
 Les Etats parties au présent Protocole,
 considérant que les actes illicites de violence qui compromettent ou sont de nature à
@@ -78,10 +78,12 @@ en vigueur le trentième jour après le dépôt de son instrument de ratificatio
 conformément aux dispositions de l’article 102 de la Charte des Nations Unies4 et de
 l’article 83 de la Convention relative à l’Aviation civile internationale (Chicago,
 1944)5
-
 Art. VII
 1. Après son entrée en vigueur, le présent protocole sera ouvert à l’adhésion de tout
 Etat non signataire.
+2. Tout Etat qui n’est pas Etat contractant à la convention peut adhérer au présent
+protocole si en même temps il ratifie la convention, ou adhère à la convention,
+conformément à l’article 15 de celle-ci.
 
 3
 4
@@ -93,13 +95,10 @@ Les modifications peuvent être consultées au RO 1990 1935.
 RS 0.120
 RS 0.748.0
 
-Répression des actes illicites de violence dans les aéroports – Prot.
+Répression des actes illicites de violence dans les aéroports. Prot.
 
 0.748.710.31
 
-2. Tout Etat qui n’est pas Etat contractant à la convention peut adhérer au présent
-protocole si en même temps il ratifie la convention, ou adhère à la convention,
-conformément à l’article 15 de celle-ci.
 3. Les instruments d’adhésion seront déposés auprès des dépositaires et l’adhésion
 produira ses effets le trentième jour après ce dépôt.
 Art. VIII
@@ -137,7 +136,7 @@ dans les langues française, anglaise, espagnole et russe.
 
 Aviation
 
-Champ d’application le 24 juin 20106
+Champ d’application le 8 août 20136
 Etats parties
 
 Ratification
@@ -151,6 +150,7 @@ Algérie
 Allemagne
 Andorre*
 Angola
+Antigua-et-Barbuda
 Arabie Saoudite
 Argentine
 Arménie
@@ -181,7 +181,6 @@ Chili
 Chine*
 Hong Kong
 Chypre
-Colombie
 
 21 septembre
 29 avril
@@ -189,6 +188,7 @@ Colombie
 25 avril
 22 mai
 16 janvier
+12 juillet
 21 février
 12 février
 10 septembre
@@ -219,7 +219,6 @@ Colombie
 5 mars
 18 juin
 23 avril
-14 janvier
 
 6
 
@@ -233,6 +232,7 @@ Entrée en vigueur
 1994
 2006 A
 2008 A
+2010 A
 1989
 1992
 2002 A
@@ -263,7 +263,6 @@ Entrée en vigueur
 1999
 1997
 2002 A
-2004 A
 
 21 octobre
 1998
@@ -276,6 +275,8 @@ Entrée en vigueur
 2006
 15 février
 2008
+11 août
+2010
 6 août
 1989
 13 mars
@@ -329,15 +330,13 @@ Entrée en vigueur
 1997
 23 mai
 2002
-13 février
-2004
 
-RO 1990 1939, 1991 2337, 2004 1627, 2005 1613 5003, 2006 2971, 2008 3979
-et 2010 3381.
+RO 1990 1939, 1991 2337, 2004 1627, 2005 1613 5003, 2006 2971, 2008 3979,
+2010 3381 et 2013 2727.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
-Répression des actes illicites de violence dans les aéroports – Prot.
+Répression des actes illicites de violence dans les aéroports. Prot.
 
 Etats parties
 
@@ -346,10 +345,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Colombie
 Comores
 Corée (Nord)
 Corée (Sud)
 Costa Rica
+Côte d’Ivoire
 Croatie
 Cuba
 Danemark
@@ -388,13 +389,13 @@ Iraq
 Irlande
 Islande
 Israël
-Italie
-Jamaïque
 
+14 janvier
 10 mars
 19 juillet
 27 juin
 22 avril
+13 avril
 12 juin
 31 octobre
 23 novembre
@@ -433,17 +434,17 @@ Jamaïque
 26 juillet
 9 mai
 2 avril
-13 mars
-18 août
 
 0.748.710.31
 
 Entrée en vigueur
 
+2004 A
 2008 A
 1995
 1990
 2003
+2012
 1993 S
 2001 A
 1989
@@ -482,13 +483,13 @@ Entrée en vigueur
 1991
 1990
 1993
-1990
-2005
 
+13 février
 9 avril
 18 août
 27 juillet
 22 mai
+13 mai
 8 octobre
 30 novembre
 23 décembre
@@ -527,13 +528,13 @@ Entrée en vigueur
 25 août
 8 juin
 2 mai
-12 avril
-17 septembre
 
+2004
 2008
 1995
 1990
 2003
+2012
 1991
 2001
 1989
@@ -572,8 +573,6 @@ Entrée en vigueur
 1991
 1990
 1993
-1990
-2005
 5
 
 0.748.710.31
@@ -587,6 +586,8 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Italie
+Jamaïque
 Japon
 Jordanie
 Kazakhstan
@@ -629,9 +630,9 @@ Norvège
 Nouvelle-Zélande
 Oman
 Ouganda
-Ouzbékistan
-Pakistan
 
+13 mars
+18 août
 24 avril
 18 septembre
 18 mai
@@ -674,13 +675,13 @@ Pakistan
 2 août
 27 novembre
 17 mars
-7 février
-26 septembre
 
 6
 
 Entrée en vigueur
 
+1990
+2005
 1998 A
 1992
 1995 A
@@ -723,9 +724,10 @@ Entrée en vigueur
 1999
 1992 A
 1994 A
-1994 A
-2000
 
+12 avril
+1990
+17 septembre 2005
 24 mai
 1998
 18 octobre
@@ -799,12 +801,10 @@ Entrée en vigueur
 27 décembre 1992
 16 avril
 1994
-9 mars
-1994
-26 octobre
-2000
 
-Répression des actes illicites de violence dans les aéroports – Prot.
+Répression des actes illicites de violence dans les aéroports. Prot.
+
+0.748.710.31
 
 Etats parties
 
@@ -813,12 +813,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Ouzbékistan
+Pakistan
 Palaos
 Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas*
-Aruba
+Aruba*
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)*
 Pérou
 Philippines
 Pologne
@@ -853,17 +859,44 @@ Tanzanie
 Thaïlande
 Togo
 Tonga
-Trinité-et-Tobago
-Tunisie
-Turkménistan
-Turquie
 
+7 février
+26 septembre
 12 octobre
 10 avril
 11 juillet
 23 juillet
 11 novembre
 12 décembre
+
+1994 A
+2000
+1995 A
+1996 A
+2002 A
+2002 A
+1111
+2005
+
+9 mars
+26 octobre
+11 novembre
+10 mai
+10 août
+22 août
+11 novembre
+12 décembre
+
+1994
+2000
+1995
+1996
+2002
+2002
+1111
+2005
+
+10 octobre
 7 juin
 17 décembre
 12 août
@@ -898,21 +931,8 @@ Turquie
 14 mai
 9 février
 10 décembre
-3 avril
-7 juin
-25 mai
-7 juillet
 
-0.748.710.31
-
-Entrée en vigueur
-
-1995 A
-1996 A
-2002 A
-2002 A
-1111
-2005
+2010
 1989
 2003
 2004
@@ -947,17 +967,8 @@ Entrée en vigueur
 1996 A
 1990
 2002 A
-2001 A
-1994 A
-1999 A
-1989
 
-11 novembre
-10 mai
-10 août
-22 août
-11 novembre
-12 décembre
+10 octobre
 6 août
 16 janvier
 11 septembre
@@ -992,17 +1003,8 @@ Entrée en vigueur
 13 juin
 11 mars
 9 janvier
-3 mai
-7 juillet
-24 juin
-6 août
 
-1995
-1996
-2002
-2002
-1111
-2005
+2010
 1989
 2004
 2004
@@ -1037,10 +1039,6 @@ Entrée en vigueur
 1996
 1990
 2003
-2001
-1994
-1999
-1989
 7
 
 0.748.710.31
@@ -1054,12 +1052,20 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Trinité-et-Tobago
+Tunisie
+Turkménistan
+Turquie
 Ukraine
 Uruguay
 Vanuatu
 Vietnam
 Yémen
 
+3 avril
+7 juin
+25 mai
+7 juillet
 3 janvier
 3 décembre
 9 novembre
@@ -1072,18 +1078,30 @@ Yémen
 
 Entrée en vigueur
 
+2001 A
+1994 A
+1999 A
+1989
 1990
 1998 A
 2005 A
 1999 A
 2007 A
 
+3 mai
+7 juillet
+24 juin
+6 août
 2 février
 2 janvier
 9 décembre
 24 septembre
 4 février
 
+2001
+1994
+1999
+1989
 1990
 1999
 2005
@@ -1091,7 +1109,6 @@ Entrée en vigueur
 2007
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site Internet du Gouvernement des Etats-Unis d’Amérique:
-www.state.gov ou obtenus à la Direction du droit international public (DDIP),
-Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent
+être consultés à l’adresse du site Internet de l’Organisation de l’aviation civile internationale (OACI): www.icao.int ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
