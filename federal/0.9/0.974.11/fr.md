@@ -4,8 +4,8 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Acte constitutif de l'Organisation des Nations Unies pour le développement industriel, du 8 avril 1979 (avec annexes)"
 lang: "fr"
-version: "2011-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20110223/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20110223-fr-pdf-a.pdf"
+version: "2013-08-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20130808/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20130808-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,9 @@ Approuvé par l’Assemblée fédérale le 20 juin 19801
 Instrument de ratification déposé par la Suisse le 10 février 1981
 Entré en vigueur pour la Suisse le 21 juin 1985
 
-(Etat le 23
+(Etat le 8
 
-février 2011)
+août 2013)
 
 Préambule
 Les Etats parties au présent Acte constitutif,
@@ -1020,7 +1020,7 @@ recommandations dont lesdites parties tiennent le plus grand compte.
 
 ONUDI
 
-Champ d’application le 23 février 20113
+Champ d’application le 8 août 20133
 Etats parties
 
 Ratification
@@ -1225,10 +1225,10 @@ Entrée en vigueur
 1985
 1985
 
-RO 1985 1307, 1986 339, 1987 1662, 1988 2254, 1992 995, 2004 4029, 2007 2063 et
-2011 1029.
+RO 1985 1307, 1986 339, 1987 1662, 1988 2254, 1992 995, 2004 4029, 2007 2063,
+2011 1029 et 2013 2729.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 21
 
@@ -1484,13 +1484,14 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Entrée en vigueur
+
 Koweït
 Laos*
 Lesotho
 Liban
 Libéria
 Libye
-Lituanie
 Luxembourg
 Macédoine
 Madagascar
@@ -1515,9 +1516,6 @@ Nicaragua
 Niger
 Nigéria
 Norvège
-Nouvelle-Zélande
-Iles Cook
-Nioué
 Oman
 Ouganda
 Ouzbékistan
@@ -1528,7 +1526,11 @@ Paraguay
 Pays-Bas
 Aruba
 Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Sint Maarten
+Pérou
+Philippines
 
 7 avril
 3 juin
@@ -1536,7 +1538,6 @@ Sint Maarten
 2 août
 10 mai
 29 janvier
-17 octobre
 9 septembre
 27 mai
 18 janvier
@@ -1561,9 +1562,6 @@ Sint Maarten
 22 août
 19 décembre
 13 février
-19 juillet
-19 juillet
-19 juillet
 6 juillet
 23 mars
 26 avril
@@ -1572,11 +1570,8 @@ Sint Maarten
 10 septembre
 2 décembre
 10 octobre
-24 décembre
 10 octobre
 10 octobre
-
-Entrée en vigueur
 
 1982
 1980
@@ -1584,7 +1579,6 @@ Entrée en vigueur
 1983
 1990
 1981
-1991 A
 1983
 1993 A
 1980
@@ -1609,9 +1603,6 @@ Entrée en vigueur
 1980
 1980
 1981
-1985
-1985
-1981
 1981
 1983
 1994 A
@@ -1620,7 +1611,6 @@ Entrée en vigueur
 1986
 1981
 1980
-1985
 1980
 1980
 
@@ -1630,7 +1620,6 @@ Entrée en vigueur
 6 août
 10 mai
 8 août
-17 octobre
 21 juin
 27 mai
 21 juin
@@ -1655,18 +1644,14 @@ Entrée en vigueur
 21 juin
 21 juin
 21 juin
-19 juillet
-19 juillet
-19 juillet
 21 juin
-5 décembre
+21 juin
 26 avril
 21 juin
 21 juin
 10 septembre
 18 juillet
 21 juin
-1er janvier
 21 juin
 21 juin
 
@@ -1676,7 +1661,6 @@ Entrée en vigueur
 1985
 1990
 1985
-1991
 1985
 1993
 1985
@@ -1703,16 +1687,32 @@ Entrée en vigueur
 1985
 1985
 1985
-1985
-1985
-1985
 1994
 1985
 1985
 1986
 1985
 1985
-1986
+1985
+1985
+
+10 octobre
+10 octobre
+13 septembre
+7 janvier
+
+1980
+1980
+1982
+1980
+
+21 juin
+21 juin
+21 juin
+21 juin
+
+1985
+1985
 1985
 1985
 23
@@ -1726,8 +1726,6 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Pérou
-Philippines
 Pologne
 Portugal
 Qatar
@@ -1735,7 +1733,6 @@ République centrafricaine
 République dominicaine
 République tchèque
 Roumanie
-Royaume-Uni
 Russie
 Rwanda
 Sainte-Lucie
@@ -1768,12 +1765,13 @@ Trinité-et-Tobago
 Tunisie
 Turkménistan
 Turquie
+Tuvalu
 Ukraine*
 Uruguay
 Vanuatu
+Venezuela
+Vietnam
 
-13 septembre
-7 janvier
 5 mars
 21 mai
 9 décembre
@@ -1781,7 +1779,6 @@ Vanuatu
 29 mars
 22 janvier
 28 novembre
-7 juillet
 22 mai
 18 janvier
 11 août
@@ -1808,22 +1805,23 @@ Vanuatu
 22 août
 29 janvier
 31 juillet
-8 septembre
+18 septembre
 13 août
 2 mai
 2 février
 16 février
 5 mai
+13 septembre
 10 juin
 24 décembre
 17 août
+28 janvier
+6 mai
 
 24
 
 Entrée en vigueur
 
-1982
-1980
 1985
 1984
 1985 A
@@ -1831,7 +1829,6 @@ Entrée en vigueur
 1983
 1993 A
 1980
-1983
 1985
 1983
 1982
@@ -1864,19 +1861,19 @@ Entrée en vigueur
 1981
 1995 A
 1982
+2011 A
 1985
 1980
 1987 A
+1983
+1983
 
-21 juin
-21 juin
 21 juin
 21 juin
 9 décembre
 9 janvier
 21 juin
 22 janvier
-21 juin
 21 juin
 21 juin
 21 juin
@@ -1910,19 +1907,19 @@ Entrée en vigueur
 21 juin
 16 février
 21 juin
+13 septembre
 21 juin
 21 juin
 17 août
+21 juin
+19 juillet
 
-1985
-1985
 1985
 1985
 1985
 1986
 1985
 1993
-1985
 1985
 1985
 1985
@@ -1956,9 +1953,12 @@ Entrée en vigueur
 1985
 1995
 1985
+2011
 1985
 1985
 1987
+1985
+1985
 
 0.974.11
 
@@ -1969,14 +1969,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
-Venezuela
-Vietnam
 Yémen
 Zambie
 Zimbabwe
 
-28 janvier
-6 mai
 29 janvier
 15 mai
 21 juin
@@ -1985,14 +1981,10 @@ Zimbabwe
 
 Entrée en vigueur
 
-1983
-1983
 1982
 1981
 1985 A
 
-21 juin
-19 juillet
 29 juillet
 21 juin
 21 juin
@@ -2000,12 +1992,10 @@ Entrée en vigueur
 1985
 1985
 1985
-1985
-1985
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies:
+anglais peuvent être consultés à l’adresse du site Internet des Nations Unies:
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
