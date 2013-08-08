@@ -4,8 +4,8 @@ sr: "0.211.212.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546"
 title: "Convention du 1<sup>er</sup> juin 1970 sur la reconnaissance des divorces et des séparations de corps"
 lang: "fr"
-version: "2011-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546/20110427/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1546_1546_1546-20110427-fr-pdf-a.pdf"
+version: "2013-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546/20130809/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1546_1546_1546-20130809-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,14 +21,14 @@ Approuvée par l’Assemblée fédérale le 4 mars 19761
 Instrument de ratification déposé par la Suisse le 18 mai 1976
 Entrée en vigueur pour la Suisse le 17 juillet 1976
 
-(Etat le 27
+(Etat le 9
 
-avril 2011)
+août 2013)
 
 Les Etats signataires de la présente Convention,
-Désirant faciliter la reconnaissance des divorces et des séparations de corps acquis
+désirant faciliter la reconnaissance des divorces et des séparations de corps acquis
 sur leurs territoires respectifs,
-Ont résolu de conclure une Convention à cet effet et sont convenus des dispositions
+ont résolu de conclure une Convention à cet effet et sont convenus des dispositions
 suivantes:
 Art. 1
 La présente Convention s’applique à la reconnaissance, dans un Etat contractant, des
@@ -388,7 +388,7 @@ de La Haye de droit international privé.
 
 Reconnaissance des divorces et des séparations de corps
 
-Champ d’application le 27 avril 20113
+Champ d’application le 9 août 20133
 Etats parties
 
 Ratification
@@ -400,18 +400,19 @@ Entrée en vigueur
 
 Australie* a
 Chine
-Hong Kongb
+Hong Kong b
 Chypre* a
 Danemark*
 Egypte
-Estoniea
+Estonie a
 Finlande
 Italie*
 Luxembourg*
+Moldova* a
 Norvège
 Pays-Bas*
-Arubaa
-Pologne*a
+Aruba a
+Pologne* a
 Portugal
 République tchèque*
 Royaume-Uni*
@@ -438,6 +439,7 @@ Suisse*
 16 juin
 19 février
 13 février
+10 octobre
 15 août
 23 juin
 28 mai
@@ -462,6 +464,7 @@ Suisse*
 15 août
 20 avril
 14 avril
+9 septembre
 14 octobre
 22 août
 29 mars
@@ -486,6 +489,7 @@ Suisse*
 1977
 1986
 1991
+2013
 1978
 1981
 2008
@@ -517,6 +521,7 @@ b
 1977
 1986
 1991
+2011 A
 1978
 1981
 1986 A
@@ -535,8 +540,8 @@ b
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées
-au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site
-Internet de la Conférence de la Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus
+au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site
+Internet de la Conférence de La Haye: http://hcch.e-vision.nl/index_fr.php ou obtenus
 à la Direction du droit international public (DDIP), Section des traités internationaux,
 3003 Berne.
 L’adhésion est soumise à la procédure d’acceptation. La date d’entrée en vigueur est celle
@@ -547,9 +552,9 @@ Hong Kong est devenue une Région administrative spéciale (RAS) de la Républiq
 populaire de Chine. En vertu de la déclaration chinoise du 3 juin 1997, la Convention est
 également applicable à la RAS Hong Kong à partir du 1er juillet 1997.
 
-RO 2005 999 et 2011 2229.
+RO 2005 999, 2011 2229, 2013 2711.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 9
 
