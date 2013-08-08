@@ -4,8 +4,8 @@ sr: "0.211.212.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546"
 title: "Übereinkommen vom 1. Juni 1970 über die Anerkennung von Ehescheidungen und Ehetrennungen"
 lang: "de"
-version: "2011-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546/20110427/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1546_1546_1546-20110427-de-pdf-a.pdf"
+version: "2013-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546/20130809/de/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1546_1546_1546-20130809-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 4. März 19762
 Schweizerische Ratifikationsurkunde hinterlegt am 18. Mai 1976
 In Kraft getreten für die Schweiz am 17. Juli 1976
 
-(Stand am 27. April 2011)
+(Stand am 9. August 2013)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in dem Wunsch, die Anerkennung von Ehescheidungen und Ehetrennungen zu
@@ -320,7 +320,7 @@ Personen-, Familien-, Erb- und Sachenrecht
 Die Beitrittsurkunde wird beim Ministerium für Auswärtige Angelegenheiten der
 Niederlande hinterlegt.
 Das Übereinkommen tritt für den beitretenden Staat am sechzigsten Tag nach Hinterlegung seiner Beitrittsurkunde in Kraft.
-Der Beitritt wirkt nur in dem Beziehungen zwischen dem beitretenden Staat und den
+Der Beitritt wirkt nur in den Beziehungen zwischen dem beitretenden Staat und den
 Vertragsstaaten, die erklären, den Beitritt anzunehmen. Eine solche Erklärung wird
 beim Ministerium für Auswärtige Angelegenheiten der Niederlande hinterlegt; dieses übermittelt jedem Vertragsstaat auf diplomatischem Weg eine beglaubigte Abschrift.
 Das Übereinkommen tritt zwischen dem beitretenden Staat und dem Staat, der
@@ -402,7 +402,7 @@ Für die Schweizerische Eidgenossenschaft: «in französischer und englischer Sp
 
 Personen-, Familien-, Erb- und Sachenrecht
 
-Geltungsbereich am 27. April 20117
+Geltungsbereich am 9. August 20137
 Vertragsstaaten
 
 Ratifikation
@@ -420,6 +420,7 @@ Estlanda
 Finnland
 Italien*
 Luxemburg*
+Moldau* a
 Niederlande*
 Arubaa
 Norwegen
@@ -435,7 +436,7 @@ Gibraltar* a
 Guernsey* a
 Insel Man* a
 Jersey* a
-Zypern*
+Zypern* a
 
 21. April
 1980
@@ -455,6 +456,8 @@ Zypern*
 1986
 13. Februar
 1991
+10. Oktober
+2011 B
 23. Juni
 1981
 28. Mai
@@ -500,6 +503,7 @@ Zypern*
 1986
 14. April
 1991
+9. September 2013
 22. August
 1981
 29. März
@@ -547,7 +551,8 @@ b
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
-der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Der Beitritt unterliegt dem Annahmeverfahren. Das Datum des Inkrafttretens ist jenes
 zwischen der Schweiz und diesem Vertragsstaat, bzw. Hoheitsgebiet.
 Vom 4. Juni 1977 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit
@@ -555,9 +560,7 @@ dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der
 Volksrepublik China. Auf Grund der chinesischen Erklärung vom 3. Juni 1997 ist das
 Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.
 
-Diese Veröffentlichung ergänzt und ändert die frühere in AS 2005 999 und 2011 2229.
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+AS 2005 999, 2011 2229 und 2013 2711. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 Anerkennung von Ehescheidungen und Ehetrennungen
 
