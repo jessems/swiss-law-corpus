@@ -4,8 +4,8 @@ sr: "0.211.212.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546"
 title: "Convenzione del 1<sup>o</sup> giugno 1970 sul riconoscimento dei divorzi e delle separazioni"
 lang: "it"
-version: "2011-04-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546/20110427/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1546_1546_1546-20110427-it-pdf-a.pdf"
+version: "2013-08-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1976/1546_1546_1546/20130809/it/pdf-a/fedlex-data-admin-ch-eli-cc-1976-1546_1546_1546-20130809-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 4 marzo 19762
 Istrumento di ratificazione depositato dalla Svizzera il 18 maggio 1976
 Entrata in vigore per la Svizzera il 17 luglio 1976
 
-(Stato 27 aprile 2011)
+(Stato 9 agosto 2013)
 
 Gli Stati firmatari della presente Convenzione,
 Desiderosi di agevolare il riconoscimento dei divorzi e delle separazioni acquisiti sui
@@ -377,7 +377,7 @@ di diritto internazionale privato.
 
 Riconoscimento dei divorzi e delle separazioni
 
-Campo d’applicazione il 27 aprile 20114
+Campo d’applicazione il 9 agosto 20134
 Stati partecipanti
 
 Ratifica
@@ -396,6 +396,7 @@ Estoniaa
 Finlandia
 Italia*
 Lussemburgo*
+Moldova* a
 Norvegia
 Paesi Bassi*
 Arubaa
@@ -431,6 +432,7 @@ Svizzera*
 16 giugno
 19 febbraio
 13 febbraio
+10 ottobre
 15 agosto
 23 giugno
 28 maggio
@@ -454,6 +456,7 @@ Svizzera*
 1977
 1986
 1991
+2011 A
 1978
 1981
 1986 A
@@ -477,6 +480,7 @@ Svizzera*
 15 agosto
 20 aprile
 14 aprile
+9 settembre
 14 ottobre
 22 agosto
 29 marzo
@@ -500,6 +504,7 @@ Svizzera*
 1977
 1986
 1991
+2013
 1978
 1981
 2008
@@ -537,9 +542,9 @@ diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Ci
 In virtù della dichiarazione cinese del 3 giu. 1997 la Conv. è applicabile dal 1° lug. 1997
 anche alla RAS Hong Kong.
 
-RU 2005 999 e 2011 2229.
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+RU 2005 999, 2011 2229 e 2013 2711.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 9
 
