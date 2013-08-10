@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "682"
 title: "Verordnung über den Gebührenbezug der Luzerner Polizei"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/61324/de"
+version: "2013-08-11"
+source: "https://www.lexfind.ch/tolv/61325/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11587"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 682
 Verordnung
 über den Gebührenbezug der Luzerner Polizei
-vom 10. Juni 2003* (Stand 1. Januar 2013)
+vom 10. Juni 2003* (Stand 11. August 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf § 32 des Gesetzes über die Luzerner Polizei vom 27. Januar 1998 1,
@@ -96,25 +96,23 @@ Spezielle Vereinbarungen mit privaten Veranstaltern sind mit Genehmigung des Jus
 
 4
 
-Bei Veranstaltungen, bei denen Gewalt an Personen oder Sachen verübt wird, können
-dem Veranstalter und den übrigen Verursachern je nach ihrem Störeranteil die vollen
-Kosten für Polizeieinsätze in Rechnung gestellt werden. Dabei beträgt der Anteil des
-Veranstalters in der Regel 40 Prozent der Kosten. Je nach getroffenen Vorkehrungen zur
-Verhinderung von Gewaltausübung und der Einhaltung der Bewilligungsauflagen kann
-sein Anteil erhöht oder reduziert werden. Bei Erfüllung sämtlicher Sorgfaltspflichten zur
-Verhinderung von Gewaltausübung hat er keine Kosten zu tragen.
+... 5
 
 3
-4
 
 SRL Nr. 680
 Fassung gemäss Änderung vom 5. Juni 2012, in Kraft seit dem 1. September 2012 (G 2012 128).
+Aufgehoben gemäss Urteil des Verwaltungsgerichtes des Kantons Luzern vom 7. Mai 2013 im Rahmen
+eines Normenprüfungsverfahrens (K 2013 2428 und G 2013 392), in Kraft seit dem 11. August 2013.
+
+4
+5
 
 Nr. 682
 
 3
 
-§ 4a 5
+§ 4a 6
 
 Gebühren für die Gesuchsbehandlung betreffend gesteigerten
 Gemeingebrauch
@@ -167,14 +165,14 @@ pro Std.
 sowie km-Gebühr gemäss Unterabsatz a
 Ziffer 2
 
-5
 6
+7
 
 Fr.
 Fr.
 
 2.–
-30.– 6
+30.– 7
 
 Fr.
 Fr.
@@ -207,7 +205,7 @@ b. Tatbestandsaufnahmen/fotografische Aufnahmen/
 Videoaufnahmen/Repromasterarbeiten/Piktrostat/
 Datensicherung EDV
 1. Planaufnahmen für Unfall-, VerkehrsFr. 200.– bis
-Fr. 400.– 7
+Fr. 400.– 8
 und Tatortsituationen
 2. Plankopien
 Fr. 50.– bis
@@ -222,77 +220,77 @@ für Versicherungen
 5. Fotoaufnahmen (Print-, Videoprint-,
 Fr. 25.–
 Repro-, Polaroid-, Piktro- und Radaraufnahmen)
-6. ... 8
+6. ... 9
 7. Videoaufnahmen bei Tatortsituationen,
 Fr. 200.– bis
 Fr. 1 800.–
 Verkehrsunfällen, Rekonstruktionen
 usw.
-8. ... 9
-9. ... 10
-10. ... 11
-11. ... 12
-12. ... 13
+8. ... 10
+9. ... 11
+10. ... 12
+11. ... 13
+12. ... 14
 13. Datensicherung/Auswertung RAG
 Arbeitsaufwand gemäss § 5
-Unterabsatz a 14
+Unterabsatz a 15
 14. Erstellen von Phasenplänen
 Arbeitsaufwand gemäss § 5
-Unterabsatz a 15
+Unterabsatz a 16
 15. Auswertung von FahrtschreiberArbeitsaufwand gemäss § 5
 Aufzeichnungen
-Unterabsatz a 16
+Unterabsatz a 17
 c. Expertisen/Gutachten/Analysen
 Arbeitsaufwand gemäss § 5
-Unterabsatz a 17
-d. Kopien von Berichten, Rapporten und Anzeigen
-1. 1 bis 5 Seiten (inklusive VersandFr. 30.–
-kosten)
-2. jede weitere Seite
-Fr.
-2.–
-7
+Unterabsatz a 18
+
+8
 
 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
 Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
-9
-Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 10
-Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010
+(G 2009 369).
 11
-Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
-12
 Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+12
+Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 13
 Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
 14
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
 15
 Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
 16
 Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
 17
 Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
-8
+18
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+9
 
 Nr. 682
 
 5
 
-3.
-
-schriftliche Bestätigungen für VersicheFr. 30.–
+d. Kopien von Berichten, Rapporten und Anzeigen
+1. 1 bis 5 Seiten (inklusive VersandFr. 30.–
+kosten)
+2. jede weitere Seite
+Fr.
+2.–
+3. schriftliche Bestätigungen für VersicheFr. 30.–
 rungen
-4. ... 18
-5. ... 19
+4. ... 19
+5. ... 20
 e. Technische Geräte
 1.
 Alkoholtest mit Alkoholgerät
-Fr. 50.– 20
+Fr. 50.– 21
 2.
-... 21
-3.
 ... 22
+3.
+... 23
 4.
 Installation von Alarmanlagen
 Fr. 70.– bis
@@ -313,9 +311,8 @@ Materialersatz
 effektive Kosten
 9.
 Drogenkonsum-Schnelltest
-Fr. 80.– 23
-24
-f. ...
+Fr. 80.– 24
+f. ... 25
 g. Absperrmaterial und Signaltafeln, leihweise Abgabe
 pro Tag und Stück (ohne Transport und Arbeitsaufwand):
 1. Absperrmaterial
@@ -344,39 +341,30 @@ Fr. 10.–
 – ab dem 8. Tag
 pro Monat
 Fr. 80.–
-– Motorfahrrad/Motorrad oder Fahrrad
-– für die ersten 7 Tage
-pro Tag
-Fr.
-5.–
-– ab dem 8. Tag
-pro Monat
-Fr. 40.–
-
-18
+19
 
 Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
 Aufgehoben durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
-20
-Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
 21
+Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
+22
 Aufgehoben durch Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005
 (G 2004 529).
-22
-Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010
-(G 2009 369).
 23
-Eingefügt durch Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
-24
 Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010
 (G 2009 369).
-19
+24
+Eingefügt durch Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
+25
+Aufgehoben durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010
+(G 2009 369).
+20
 
 6
 
 Nr. 682
 
-4. 26
+4. 27
 
 5.
 6.
@@ -384,8 +372,11 @@ Nr. 682
 
 §7
 
+– Motorfahrrad/Motorrad oder Fahrrad
+– für die ersten 7 Tage
+– ab dem 8. Tag
 Für angebrochene Monate ist eine ganze
-Monatsgebühr zu bezahlen. 25
+Monatsgebühr zu bezahlen. 26
 Materiallagerungen (wie Holz, Waren
 usw.)
 – Grundgebühr
@@ -399,8 +390,17 @@ Benützung des Videobefragungsraumes
 Benützung des Videobefragungsraumes,
 inkl. technischer Betreuung
 
+pro Tag
+pro Monat
+
 pro Halbtag
 pro Halbtag
+
+Fr.
+Fr.
+
+5.–
+40.–
 
 Fr.
 
@@ -423,15 +423,15 @@ Fr.
 
 20.–
 50.–
-100.– 27
-200.– 28
+100.– 28
+200.– 29
 
 Gebühren für Alarmnet und andere Alarmanlagen
 
 1
 
 Die Luzerner Polizei erhebt für das bei ihr eingerichtete Alarmempfangssystem
-Alarmnet folgende Gebühren: 29
+Alarmnet folgende Gebühren: 30
 a.
 Einmalige Behandlungsgebühr und Ausarbeiten eines
 Alarmdispositivs, nach Zeitaufwand
@@ -439,7 +439,7 @@ mindestens
 Fr. 200.–
 höchstens
 Fr. 2 000.–
-b. 30
+b. 31
 Jährliche Gebühr für den Anschluss an Alarmnet
 1. Grundgebühr inklusive eines Alarmkriteriums
 Fr. 650.–
@@ -453,30 +453,28 @@ Gebühr bei Fehlalarmen, die das Ausrücken der Polizei zur
 Fr. 350.–
 Folge haben, insbesondere infolge von Bedienungsfehlern,
 Unvorsichtigkeit, Mutwilligkeit, mangelnder Instruktion usw.
-e. 31
-Gebühr bei Fehlalarmen, die das Ausrücken des PolizeiLöschpiketts zur Folge haben, insbesondere infolge von Bedienungsfehlern, Unvorsichtigkeit, Mutwilligkeit, mangelnder
-Instruktion sowie von Anlagedefekten:
 
-25
+26
 
 Fassung gemäss Änderung vom 16. November 2004, in Kraft seit dem 1. Januar 2005 (G 2004 529).
 Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
 Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
-28
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
 29
-Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
 30
 Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 31
-Eingefügt durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
-26
+Fassung gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
 27
+28
 
 Nr. 682
+e. 32
 
 7
 
+Gebühr bei Fehlalarmen, die das Ausrücken des PolizeiLöschpiketts zur Folge haben, insbesondere infolge von Bedienungsfehlern, Unvorsichtigkeit, Mutwilligkeit, mangelnder
+Instruktion sowie von Anlagedefekten:
 1. erster Alarm pro Kriterium/Anlage im Jahr
 2. zweiter Alarm pro Kriterium/Anlage im Jahr
 3. jeder weitere Alarm pro Kriterium/Anlage im Jahr
@@ -490,6 +488,7 @@ Fr.
 800.–
 
 2
+
 Die Gebühr und die Bedingungen gemäss Absatz 1d gelten auch bei Fehlalarmen von
 Anlagen, die der Alarmempfangszentrale Alarmnet der Polizei nicht angeschlossen sind,
 sowie von akustischen und optischen Anlagen aufgrund Meldungen Dritter, sofern diese
@@ -506,7 +505,7 @@ Gebühren für die Kontrolle von Arbeits- und Ruhezeiten
 1
 
 Die Gebühren für die Betriebskontrollen nach den eidgenössischen Verordnungen
-ARV1 32 und ARV2 33 betragen:
+ARV1 33 und ARV2 34 betragen:
 a.
 Grundgebühr mit Wegpauschale
 Fr. 120.–
@@ -518,7 +517,7 @@ wird
 2
 
 Nachkontrollen werden nach Arbeitsaufwand in Rechnung gestellt. Der Stundenansatz
-richtet sich nach § 5 Unterabsatz a. 34
+richtet sich nach § 5 Unterabsatz a. 35
 3
 
 Die Gebühr für die Behandlung eines Gesuchs um Befreiung von der
@@ -528,16 +527,34 @@ der Befreiung beträgt (nebst den Gebühren nach Absatz 1 für eine
 allenfalls erforderliche Betriebskontrolle)
 pro Person, die ein Fahrzeug führt
 
-§ 8a 36
+§ 8a 37
 
 Fr.
 
-100.– 35
+100.– 36
 
 Gebühr für polizeilichen Gewahrsam wegen Trunkenheit
 
 Personen, die zu ihrer Ausnüchterung in polizeilichen Gewahrsam genommen werden,
 haben eine Gebühr von 300 Franken zu bezahlen.
+
+32
+
+Eingefügt durch Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369).
+SR 822.221
+SR 822.222
+35
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+36
+Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+37
+Eingefügt durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
+33
+34
+
+8
+
+Nr. 682
 
 §9
 1
@@ -547,26 +564,9 @@ Auslagen
 Neben den Gebühren sind die Auslagen in Rechnung zu stellen.
 
 2
-
 Zu den Auslagen gehören:
 a. Auslagen der Angehörigen der Polizei, auf deren Entschädigung diese Anspruch
 haben,
-32
-
-SR 822.221
-SR 822.222
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
-35
-Fassung gemäss Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
-36
-Eingefügt durch Änderung vom 4. Dezember 2012, in Kraft seit dem 1. Januar 2013 (G 2012 387).
-33
-34
-
-8
-
-Nr. 682
-
 b. Vergütungen für den Einsatz von Personal, Fahrzeugen, Material und Geräten der
 Feuerwehr beim Einsatz von hydraulischen Rettungsgeräten zur Bergung von Personen,
 c. Vergütungen für den Einsatz von Personal, Fahrzeugen, Material und Geräten
@@ -585,7 +585,7 @@ Gemeinden mit eigener Gemeindepolizei
 Die Bestimmungen dieser Verordnung gelten auch für die Gemeinden mit eigener
 Gemeindepolizei. Über Gesuche um Erlass oder Ermässigung von Gebühren einer
 Gemeindepolizei entscheidet der Gemeinderat, sofern die rechtsetzenden Erlasse der
-Gemeinde nichts anderes vorsehen. 37
+Gemeinde nichts anderes vorsehen. 38
 1
 
 2
@@ -600,19 +600,25 @@ mit ihrer Veröffentlichung im Luzerner Kantonsblatt in Kraft.
 § 12
 
 Aufhebung bisherigen Rechts
-Die Verordnung über den Gebührenbezug der Kantonspolizei vom 15. Dezember 1998 38
+Die Verordnung über den Gebührenbezug der Kantonspolizei vom 15. Dezember 1998 39
 wird aufgehoben.
 
+38
+39
+
+Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
+G 1998 548 (SRL Nr. 682)
+
+Nr. 682
+
 § 13
+
+9
 Inkrafttreten
+
 Die Verordnung tritt am 1. September 2003 in Kraft. Sie ist zu veröffentlichen.
 
 Luzern, 10. Juni 2003
 Im Namen des Regierungsrates
 Schultheiss: Margrit Fischer-Willimann
 Staatsschreiber: Viktor Baumeler
-37
-38
-
-Fassung gemäss Änderung vom 11. Dezember 2007, in Kraft seit dem 1. Januar 2008 (G 2007 445).
-G 1998 548 (SRL Nr. 682)
