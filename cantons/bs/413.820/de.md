@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "413.820"
 title: "Verordnung betreffend die Maturitätsprüfungen im Kanton Basel-Stadt"
 lang: "de"
-version: "2011-08-15"
-source: "https://www.lexfind.ch/tolv/15134/de"
+version: "2013-08-12"
+source: "https://www.lexfind.ch/tolv/15137/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3586"
 format: "pdf"
 ---
@@ -15,21 +15,22 @@ Maturitätsprüfungsverordnung
 
 Verordnung betreffend die Maturitätsprüfungen im Kanton
 Basel-Stadt 1) (Maturitätsprüfungsverordnung, MPV)
-Vom 28. März 2000 (Stand 15. August 2011)
+Vom 28. März 2000 (Stand 12. August 2013)
 Der Regierungsrat des Kantons Basel-Stadt
 erlässt, gestützt auf das Reglement über die Anerkennung von
 gymnasialen Maturitätsausweisen (Maturitäts-Anerkennungsreglement MAR) vom 16. Januar 1995 2) und gestützt auf § 74 des Schulgesetzes vom 4. April 1929 3), auf Antrag des Erziehungsrates, die nachstehende Verordnung:
 
 I. Allgemeine Bestimmungen
-§ 1.
+§ 1. 4)
 
 Gegenstand
 
-Diese Verordnung regelt die Durchführung der Maturitätsprüfungen, die unter der Aufsicht des Kantons Basel-Stadt durchgeführt
-werden.
+Diese Verordnung regelt die Maturitätsprüfungen, die unter der
+Aufsicht des Kantons Basel-Stadt durchgeführt werden.
 2
-Für die Gymnasien Basel-Stadt ist im Weiteren das Maturitäts-Anerkennungsreglement MAR und der Bildungsplan für die Gymnasien
-Basel-Stadt massgebend. 4)
+Für die Gymnasien Basel-Stadt sind im Weiteren das MaturitätsAnerkennungsreglement MAR vom 16. Januar / 15. Februar 1995,
+der Bildungsplan für die Gymnasien Basel-Stadt sowie die kantonalen
+Rahmenvorgaben für die schriftlichen Maturitätsprüfungen massgebend.
 1
 
 § 2.
@@ -39,9 +40,7 @@ Maturitätsausweise und Abschlusszeugnisse
 Folgende Schulen stellen aufgrund hauseigener Prüfungen kantonale
 Maturitätsausweise aus, die schweizerisch anerkannt sind:
 a) 5) das Gymnasium Bäumlihof, das Gymnasium Kirschgarten,
-das Gymnasium Leonhard, das Gymnasium am Münsterplatz,
-das
-Wirtschaftsgymnasium und das Freie Gymnasium;
+das Gymnasium Leonhard, das Gymnasium am Münsterplatz, das Wirtschaftsgymnasium und das Freie Gymnasium;
 b) 6) …
 2
 Die Maturitätskurse für Berufstätige im Kanton Basel-Stadt stellen
@@ -60,7 +59,7 @@ SG 419.910.
 3)
 SG 410.100.
 4)
-§ 1 Abs. 2 geändert durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
+§ 1 in der Fassung des RRB vom 19. 3. 2013 (wirksam seit 12. 8. 2013).
 5)
 § 2 Abs. 1 lit. a geändert durch RRB vom 1. 7. 2008 (wirksam seit 11. 8.
 2008).
@@ -81,15 +80,27 @@ Anerkennung von allgemeinbildenden Vollzeit- und Teilzeitschulen als kantonale M
 Über die Anerkennung von allgemeinbildenden Vollzeit- und Teilzeitschulen als kantonale Maturitätsschulen, die kantonale Maturitätsausweise ausstellen, entscheidet der Regierungsrat auf Antrag der
 Kantonalen Maturitätskommission.
 2
-Voraussetzung für die Anerkennung von allgemeinbildenden Vollzeitschulen als kantonale Maturitätsschulen, die kantonale Maturitätsausweise ausstellen, ist kumulativ die Vereinbarkeit derer Bildungsgänge mit 8)
+Voraussetzungen für die Anerkennung von allgemein bildenden
+Vollzeit- und Teilzeitschulen als kantonale Maturitätsschulen, die
+kantonale Maturitätsausweise ausstellen, sind: 8)
 a)
+Die Vereinbarkeit derer Bildungsgänge mit
+aa)
 dieser Verordnung,
-b)
+ab)
 dem Bildungsplan für die Gymnasien Basel-Stadt,
-c)
-der Lernbeurteilungsverordnung OS und
-d)
-der Lernbeurteilungsverordnung Gymnasien.
+ac)
+der Lernbeurteilungsverordnung Gymnasien und
+subsidiär mit der Schullaufbahnverordnung,
+ad)
+den kantonalen Rahmenvorgaben für die schriftlichen Maturitätsprüfungen sowie
+ae)
+den kantonalen Rahmenvorgaben für die Maturitätsarbeit.
+b)
+Mindestens so viele Lektionen, wie in den letzten vier Jahren
+in der im Bildungsplan enthaltenen Stundentafel ausgewiesen
+sind, müssen von Lehrpersonen erteilt werden, welche über
+die in § 5 dieser Verordnung genannten Qualifikationen verfügen.
 3
 Die Voraussetzungen für die Anerkennung von allgemeinbildenden
 Vollzeitschulen als kantonale Maturitätsschulen, die kantonale Maturitätsausweise ausstellen, gelten für die allgemeinbildenden Vollzeitund Teilzeitschulen für Erwachsene sinngemäss.
@@ -103,61 +114,76 @@ Kantonalen Maturitätskommission.
 Kantonale Maturitätskommission
 
 Die Oberleitung der Maturitätsprüfungen im Kanton Basel-Stadt
-und an der Schweizerschule São Paulo obliegt der Kantonalen Maturitätskommission.
+obliegt der Kantonalen Maturitätskommission. 9)
 2
-Sie steht unter der Leitung einer Präsidentin oder eines Präsidenten
-und setzt sich zusammen
+Sie setzt sich zusammen aus: 10)
 a)
-aus je zwei Vertreterinnen oder Vertretern der unter § 2 Abs.
-1 lit. a dieser Verordnung aufgeführten Schulen,
+einer Präsidentin oder einem Präsidenten,
 b)
-der Leiterin oder dem Leiter der Maturitätskurse für Berufstätige
+den Rektoren und Rektorinnen der unter § 2 Abs. 1 lit. a dieser Verordnung aufgeführten Schulen,
 c)
-und je einer Vertreterin oder einem Vertreter der Philosophisch-Historischen und Philosophisch-Naturwissenschaftlichen Fakultät der Universität Basel.
-3
-Die Mitglieder werden samt der Präsidentin oder dem Präsidenten
-vom Erziehungsrat auf die jeweilige Amtsdauer des Regierungsrates
-ernannt.
-4
-In Ausübung ihrer Aufsichtsfunktion haben die Mitglieder der Maturitätskommission das Recht, Einblick in die in dieser Verordnung
-festgelegten Prüfungen zu nehmen.
+der Leiterin oder dem Leiter der Maturitätskurse für Berufstätige,
+d)
+je einer Lehrperson der unter § 2 Abs. 1 lit. a dieser Verordnung aufgeführten Schulen,
+e)
+zwei Vertreterinnen oder Vertretern der Universität Basel
+sowie
+f)
+fünf Ressortleitenden (Deutsch, Mathematik, Französisch,
+Englisch und ein Schwerpunktfach).
 1
 
+§ 2 Abs. 3 aufgehoben durch RRB vom 13. 1. 2004 (wirksam seit 11. 8. 2003,
+publiziert am 21. 1. 2004).
+§ 3 Abs. 2 in der Fassung des RRB vom 19. 3. 2013 (wirksam seit 12. 8. 2013).
+9)
+§ 4 Abs. 1 geändert durch RRB vom 19. 3. 2013 (wirksam seit 12. 8. 2013).
+10)
+§ 4 Abs. 2 in der Fassung des RRB vom 19. 3. 2013 (wirksam seit 12. 8. 2013).
 7)
 
 8)
 
 2
 
-§ 2 Abs. 3 aufgehoben durch RRB vom 13. 1. 2004 (wirksam seit 11. 8. 2003,
-publiziert am 21. 1. 2004).
-Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder
--ziffern.
-
 Maturitätsprüfungsverordnung
-
-§ 5.
 
 413.820
 
-Lehrpersonen 9)
+Die Mitglieder werden samt der Präsidentin oder dem Präsidenten
+vom Erziehungsrat auf die jeweilige Amtsdauer des Regierungsrates
+ernannt.
+4
+Die Kantonale Maturitätskommission hat folgende Aufgaben: 11)
+a)
+sie übt die Aufsicht über die in dieser Verordnung geregelten
+Maturitätsprüfungen aus, unter anderem, indem deren Mitglieder Einblick in die Prüfungen nehmen können;
+b)
+sie genehmigt die fachlichen kantonalen Rahmenvorgaben
+für die schriftlichen Maturitätsprüfungen.
+3
+
+§ 5.
+
+Lehrpersonen 12)
 
 Während der letzten vier Jahre des Maturitätslehrganges, der zu einer schweizerisch anerkannten Maturität führt, ist der Unterricht von
-Lehrpersonen zu erteilen, die 10)
-a)
-ein Basler Oberlehramtsdiplom oder ein Basler Diplom für
-das höhere Lehramt für das entsprechende Unterrichtsfach
-oder
-b)
-ein anderes schweizerisches Diplom für das höhere Lehramt
-oder Lehrdiplom für Maturitätsschulen für das entsprechende
-Fach besitzen oder
-c)
-deren Abschluss von der Schweizerischen Konferenz der
+Lehrpersonen zu erteilen, 13)
+a) 14) die ein Basler Oberlehramtsdiplom oder ein Basler Diplom
+für das höhere Lehramt für das entsprechende Unterrichtsfach oder
+b) 15) die ein anderes schweizerisches Diplom für das höhere
+Lehramt oder Lehrdiplom für Maturitätsschulen für das entsprechende Fach besitzen oder
+c) 16) deren Abschluss von der Schweizerischen Konferenz der
 Kantonalen Erziehungsdirektorinnen und -direktoren (EDK)
-als dem Basler Oberlehramt, dem höheren Lehramt resp. dem
-Lehrdiplom für Maturitätsschulen im entsprechenden Fach als
-gleichwertig anerkannt wird.
+als dem Basler Oberlehramt, dem höheren Lehramt resp.
+dem Lehrdiplom für Maturitätsschulen im entsprechenden
+Fach definitiv als gleichwertig anerkannt wird.
+d) 17) deren Abschluss von der Schweizerischen Konferenz der
+Kantonalen Erziehungsdirektorinnen und -direktoren (EDK)
+als dem Basler Oberlehramt, dem höheren Lehramt resp.
+dem Lehrdiplom für Maturitätsschulen im entsprechenden
+Fach provisorisch als gleichwertig anerkannt wird, sofern sie
+in einem Immersionsprojekt unterrichten.
 2
 Über begründete Ausnahmen entscheidet die Kantonale Maturitätskommission.
 1
@@ -168,9 +194,35 @@ Lehrpläne
 
 Die Basler Maturitätsschulen, die schweizerisch anerkannte Maturitätsausweise ausstellen, unterrichten nach Lehrplänen, die auf der
 Grundlage des Bildungsplans für die Gymnasien Basel-Stadt erarbeitet worden sind.
-2
-Ausnahmen werden vom Erziehungsrat beschlossen und vom Regierungsrat genehmigt.
 1
+
+§ 4 Abs. 4 in der Fassung des RRB vom 19. 3. 2013 (wirksam seit 12. 8. 2013).
+§ 5 Titel in der Fassung des RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
+13)
+§ 5 Abs. 1 geändert durch RRB vom 19. 3. 2013 (wirksam seit 12. 8. 2013).
+14)
+§ 5 Abs. 1 lit. a geändert durch RRB vom 19. 3. 2013 (wirksam seit 12. 8.
+2013).
+15)
+§ 5 Abs. 1 lit. b geändert durch RRB vom 19. 3. 2013 (wirksam seit 12. 8.
+2013).
+16)
+§ 5 Abs. 1 lit. c geändert durch RRB vom 19. 3. 2013 (wirksam seit 12. 8.
+2013).
+17)
+§ 5 Abs. 1 lit. d beigefügt durch RRB vom 19. 3. 2013 (wirksam seit 12. 8.
+2013).
+11)
+12)
+
+3
+
+413.820
+
+Mittelschulen
+
+Ausnahmen werden vom Erziehungsrat beschlossen und vom Regierungsrat genehmigt.
+2
 
 § 7.
 
@@ -183,21 +235,9 @@ der Rahmenstundentafel des Bildungsplans für die Gymnasien BaselStadt festgeleg
 Ausnahmen werden vom Erziehungsrat beschlossen und vom Regierungsrat genehmigt.
 1
 
-9)
-10)
-
-§ 5 Titel in der Fassung des RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
-§ 5 Abs. 1 in der Fassung des RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
-
-3
-
-413.820
-
-Mittelschulen
-
 II. Maturitätsprüfung und Maturaarbeit
 A. Gymnasien Basel-Stadt
-§ 8. 11)
+§ 8. 18)
 
 Zulassung
 
@@ -219,12 +259,106 @@ Die Prüfungsleitung entscheidet über begründete Ausnahmen gemäss Abs. 3 und 
 
 Prüfungsleitung
 
-Die Prüfungsleitung obliegt der Schulleiterin oder dem Schulleiter.
-Sie ist für die Durchführung der Maturitätsprüfungen zuständig und
-teilt mit, ob der Maturitätsausweis erteilt oder verweigert wird.
+Die Prüfungsleitung obliegt der Schulleiterin oder dem Schulleiter. 19)
 2
-Die Prüfungsleitung bestimmt die Modalitäten der Maturitätsprüfungen, soweit sie nicht in dieser Verordnung festgelegt sind.
+Sie hat folgende Aufgaben: 20)
+a)
+sie ist für die Durchführung der Maturitätsprüfungen zuständig;
+b)
+sie teilt mit, ob der Maturitätsausweis erteilt oder verweigert
+wird;
+c)
+sie entscheidet in Konfliktfällen, insbesondere zwischen Ressortleitenden und Ressortgruppen sowie zwischen Expertinnen oder Experten und Examinatorinnen oder Examinatoren;
 1
+
+§ 8 in der Fassung des RRB vom 3. 5. 2011 (wirksam seit 15. 8. 2011).
+§ 9 Abs. 1 geändert durch RRB vom 19. 3. 2013 (wirksam seit 12. 8. 2013).
+20)
+§ 9 Abs. 2 in der Fassung des RRB vom 19. 3. 2013 (wirksam seit 12. 8. 2013).
+18)
+19)
+
+4
+
+Maturitätsprüfungsverordnung
+
+413.820
+
+d)
+
+sie beauftragt die betreffenden Fachkonferenzen mit der Erstellung und Korrektur der schriftlichen Prüfungen im Sinne
+der kantonalen Rahmenvorgaben;
+e)
+sie entscheidet über den Beizug von Expertinnen oder Experten für eine Zweitkorrektur der schriftlichen Maturitätsprüfungen;
+f)
+sie gibt die Prüfungsmodalitäten und Bewertungskriterien
+den Kandidatinnen und Kandidaten rechtzeitig bekannt.
+3
+Die Prüfungsleitung bestimmt die Modalitäten der Maturitätsprüfungen, soweit sie nicht in dieser Verordnung oder in den Rahmenvorgaben der schriftlichen Maturitätsprüfungen festgelegt sind. 21)
+§ 9a. 22)
+
+Prüfungsvorbereitung
+
+Für jedes an der Maturität schriftlich geprüfte Fach wird eine Ressortgruppe mit einem Ressortleiter oder einer Ressortleiterin eingesetzt. Für die Ergänzungsfächer gibt es insgesamt nur eine gemeinsame Ressortgruppe.
+2
+Die Ressortleitenden haben folgende Aufgaben:
+a)
+sie prüfen in Zusammenarbeit mit der Ressortgruppe, ob sich
+die schriftlichen Prüfungen nach dem Bildungsplan für die
+Gymnasien Basel-Stadt und den kantonalen Rahmenvorgaben für die schriftliche Maturität richten und ob der Schwierigkeitsgrad der an den verschiedenen Gymnasien durchgeführten Prüfungen je Fach vergleichbar ist;
+b)
+sie genehmigen die schriftlichen Prüfungsaufgaben;
+c)
+sie berufen die Sitzungen der Ressortgruppe ein, leiten sie
+und organisieren die Arbeit der Ressortgruppe.
+3
+Die Fachkonferenzen sind verantwortlich für die vorgabengerechte
+schulinterne Erstellung der schriftlichen Maturitätsprüfungen.
+1
+
+§ 9b. 23)
+
+Ressortgruppe, Ressortleitende und Fachkonferenzen
+
+Die Ressortgruppe besteht aus je einer Vertretung der jeweiligen
+Fachkonferenz der unter § 2 Abs. 1 lit. a dieser Verordnung aufgeführten Schulen.
+2
+Die gemeinsame Ressortgruppe für die Ergänzungsfächer setzt sich
+aus je zwei Vertretungen der mathematisch-naturwissenschaftlichen,
+der geistes- und sozialwissenschaftlichen sowie der sportlichen und
+musischen Richtungen zusammen.
+3
+Die Ressortleitenden werden durch die Leitung Weiterführende
+Schulen 24) für eine Amtsperiode von vier Jahren bestimmt.
+1
+
+§ 9 Abs. 3 beigefügt durch RRB vom 19. 3. 2013 (wirksam seit 12. 8. 2013).
+§ 9a eingefügt durch RRB vom 19. 3. 2013 (wirksam seit 12. 8. 2013).
+§ 9b eingefügt durch RRB vom 19. 3. 2013 (wirksam seit 12. 8. 2013).
+24)
+§ 9b Abs. 3: Umbenennung "Leitung Weiterführende Schulen" in "Leitung
+Mittelschulen und Berufsbildung" gemäss RRB vom 17. 12. 2013 (wirksam
+seit 1. 1. 2014.
+21)
+22)
+23)
+
+5
+
+413.820
+
+Mittelschulen
+
+Als Ressortleitende gewählt werden Fachleute des entsprechenden
+Schulfachs mit Unterrichts- und Maturitätsprüfungserfahrung. Sie
+dürfen nicht selbst an einer Maturitätsschule des Kantons Basel-Stadt
+unterrichten oder unterrichtet haben und sind vorzugsweise noch aktiv im Schuldienst tätig.
+5
+Die Ressortleitenden werden für ihre Arbeit nach Aufwand entlöhnt. Die Mitglieder der Ressortgruppe werden pauschal pro Schuljahr entschädigt.
+6
+Die Fachkonferenzen setzen sich zusammen aus allen Lehrpersonen,
+die das gleiche Fach an einer Schule unterrichten.
+4
 
 § 10.
 
@@ -234,73 +368,130 @@ Die Prüfungsleitung unterbreitet der Kantonalen Maturitätskommission das Matur
 der von ihr vorgeschlagenen Expertinnen und Experten.
 1
 
-§ 11. 12) Examinatorinnen und Examinatoren
+§ 11. 25)
+
+Examinatorinnen und Examinatoren
+
 Examinatorinnen und Examinatoren sind die Lehrpersonen der Prüfungsfächer in der obersten Klasse.
 2
 Entsprechen diese Lehrpersonen nicht der Bestimmung von § 5 dieser Verordnung, hat die Prüfungsleitung der Kantonalen Maturitätskommission vor Beginn des letzten Jahreskurses ein Gesuch um Erteilung einer Prüfungserlaubnis einzureichen.
 1
 
-11)
-12)
-
-4
-
-§ 8 in der Fassung des RRB vom 3. 5. 2011 (wirksam seit 15. 8. 2011).
-§ 11 geändert durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
-
-Maturitätsprüfungsverordnung
-
-§ 12.
-
-413.820
+§ 12. 26)
 
 Expertinnen und Experten
 
-Expertinnen und Experten sind die von der Kantonalen Maturitätskommission zugelassenen Personen.
+Die Expertinnen und Experten werden vorbehältlich der Genehmigung durch die Kantonale Maturitätskommission durch die Schulleitungen bestimmt.
 2
-Die Expertinnen und Experten nehmen Einblick in die Aufgabenstellungen sowie in die schriftlichen Arbeiten und sind an den mündlichen Prüfungen anwesend.
+Sie verfügen über einen Hochschulabschluss und können aus anderen als die jeweils die Prüfungen abnehmenden Gymnasien, aus
+Hochschulen oder ausserschulischen Kreisen rekrutiert werden.
+3
+Sie haben folgende Aufgaben:
+a)
+sie führen Protokoll über die mündlichen Prüfungen;
+b)
+sie legen bei den mündlichen Prüfungen gemeinsam mit den
+Examinatorinnen und Examinatoren die Noten fest und validieren diese nach § 20 dieser Verordnung;
+c)
+sie legen bei den schriftlichen Maturitätsprüfungen, sofern sie
+für die Zweitkorrektur beigezogen werden, gemeinsam mit
+den Examinatorinnen und Examinatoren die Noten fest und
+validieren diese nach § 20 dieser Verordnung.
+4
+Sie werden nach Aufwand entlöhnt.
 1
 
-§ 13.
+25)
+26)
 
-Prüfungsvorbereitung und Notensetzung
+6
 
-Die Examinatorinnen und Examinatoren bereinigen zusammen mit
-den Expertinnen und Experten die Aufgabenstellungen für die
-schriftlichen Arbeiten, legen gemeinsam die Noten der schriftlichen
-und mündlichen Prüfungen fest und validieren diese gemäss § 20 dieser Verordnung. Ist eine Einigung nicht möglich, entscheidet die Prüfungsleitung.
+§ 11 geändert durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
+§ 12 in der Fassung des RRB vom 19. 3. 2013 (wirksam seit 12. 8. 2013).
+
+Maturitätsprüfungsverordnung
+
+§ 13. 27)
+
+413.820
+
+Prüfungskorrektur und Notensetzung
+
+Bei den mündlichen Prüfungen legen die Examinatorinnen und Examinatoren gemeinsam mit den Expertinnen oder Experten die
+Noten fest und validieren diese gemäss § 20 dieser Verordnung.
+2
+Bei den schriftlichen Prüfungen legen die Examinatorinnen und Examinatoren die Noten fest und validieren diese gemäss § 20 dieser
+Verordnung. Im Auftrag der Prüfungsleitung kann eine Zweitkorrektur durch die Fachkonferenz oder Expertinnen oder Experten erfolgen. Erfolgt eine Zweitkorrektur, legen die Examinatorinnen und Examinatoren gemeinsam mit den Expertinnen oder Experten die
+Noten fest und validieren diese gemäss § 20 dieser Verordnung.
 1
 
 § 14.
 
-Prüfungsfächer 13)
+Prüfungsfächer 28)
 
-Die Maturitätsprüfungen finden in folgenden fünf Fächern statt:
-Deutsch, Französisch, Mathematik, Schwerpunktfach, Ergänzungsfach oder dritte Sprache des Grundlagenbereichs.
+Maturitätsprüfungen finden in fünf Fächern statt: 29)
+a)
+in den drei Grundlagenfächern,
+b)
+im Schwerpunktfach sowie
+c)
+alternativ im Ergänzungsfach oder in der dritten Sprache des
+Grundlagenbereichs.
 2
 Der Entscheid über die Prüfung im fünften Fach (Ergänzungsfach
 oder dritte Sprache des Grundlagenbereichs) obliegt auf Antrag der
 Prüfungsleitung dem Aufsichtsorgan der Schule.
 3
-... 14)
+... 30)
 4
-... 15)
+... 31)
 5
-... 16)
+... 32)
 1
 
-§ 15.
+§ 15. 33)
 
-Prüfungsinhalte
+Prüfungsinhalte, Prüfungsgestaltung und Prüfungsbewertung
 
-Die Prüfungsinhalte orientieren sich an den im Bildungsplan für die
-Gymnasien Basel-Stadt festgelegten Richtzielen der einzelnen Fächer.
+Die Prüfungsinhalte sind in den Lehrplänen der Gymnasien und im
+Bildungsplan für die Gymnasien Basel-Stadt festgelegt.
 2
-Innerhalb einer Schule soll Einheitlichkeit in der Aufgabenstellung
-und der Bewertung angestrebt werden.
+Bei den schriftlichen Prüfungen ist innerhalb einer Schule im jeweiligen Prüfungsfach Einheitlichkeit in Bezug auf den Inhalt, die Gestaltung sowie die Bewertung gemäss den kantonalen Rahmenvorgaben
+zu gewährleisten.
+3
+Bei den mündlichen Prüfungen ist innerhalb einer Schule im jeweiligen Prüfungsfach Einheitlichkeit in Bezug auf Inhalt, Gestaltung und
+Bewertung anzustreben.
 1
 
+§ 13 samt Titel in der Fassung des RRB vom 19. 3. 2013 (wirksam seit 12. 8.
+2013).
+§ 14 Titel in der Fassung des RRB vom 30. 11. 2004 (wirksam seit 5. 12.
+2004).
+29)
+§ 14 Abs. 1 in der Fassung des RRB vom 19. 3. 2013 (wirksam seit 12. 8.
+2013).
+30)
+§ 14 Abs. 3 aufgehoben durch RRB vom 30. 11. 2004 (wirksam seit 5. 12.
+2004).
+31)
+§ 14 Abs. 4 aufgehoben durch RRB vom 30. 11. 2004 (wirksam seit 5. 12.
+2004).
+32)
+§ 14 Abs. 5 aufgehoben durch RRB vom 30. 11. 2004 (wirksam seit 5. 12.
+2004).
+33)
+§ 15 samt Titel in der Fassung des RRB vom 19. 3. 2013 (wirksam seit 12. 8.
+2013).
+27)
+
+28)
+
+7
+
+413.820
 § 16.
+
+Mittelschulen
 
 Prüfungsart und Prüfungsdauer
 
@@ -309,65 +500,39 @@ und mündlich statt.
 2
 Die schriftlichen Prüfungen dauern mindestens 3 Stunden, die
 mündlichen mindestens 15 Minuten.
-1
-
-§ 14 Titel in der Fassung des RRB vom 30. 11. 2004 (wirksam seit 5. 12.
-2004).
-§ 14 Abs. 3 aufgehoben durch RRB vom 30. 11. 2004 (wirksam seit 5. 12.
-2004).
-15)
-§ 14 Abs. 4 aufgehoben durch RRB vom 30. 11. 2004 (wirksam seit 5. 12.
-2004).
-16)
-§ 14 Abs. 5 aufgehoben durch RRB vom 30. 11. 2004 (wirksam seit 5. 12.
-2004).
-13)
-
-14)
-
-5
-
-413.820
-
-Mittelschulen
-
-Die Prüfungsleitung legt aufgrund der Prüfungsmodalität die Prüfungsdauer fest.
+3
+Bei den mündlichen Prüfungen legt die Prüfungsleitung die Prüfungsdauer fest. Bei den schriftlichen Prüfungen ist die Prüfungsdauer
+in den kantonalen Rahmenvorgaben festgelegt. 34)
 4
 Die schriftlichen Prüfungen werden unter ständiger Beaufsichtigung
 geschrieben.
-3
+5
+Im Schwerpunktfach Musik ist ein Instrumental- oder Vokalvortrag
+Teil der mündlichen Prüfung. 35)
+1
 
 § 17.
 
-Maturitätsnote in der Maturaarbeit 17)
+Maturitätsnote in der Maturaarbeit 36)
 
-Die Maturitätsnote in der Maturaarbeit wird aufgrund der schriftlichen Arbeit oder des Produkts samt Begleittext sowie deren mündlicher Präsentation mit je einer Note gesetzt. 18)
+Die Maturitätsnote in der Maturaarbeit wird aufgrund der schriftlichen Arbeit oder des Produkts samt Begleittext sowie deren mündlicher Präsentation mit je einer Note gesetzt. 37)
 2
 Bei der Bewertung der schriftlichen Arbeit oder des Produkts samt
-Begleittext sind der Arbeitsprozess und das Arbeitsergebnis zu berücksichtigen. 19)
+Begleittext sind der Arbeitsprozess und das Arbeitsergebnis zu berücksichtigen. 38)
 3
-Die Bewertung erfolgt in ganzen und halben Noten. 20)
+Die Bewertung erfolgt in ganzen und halben Noten. 39)
 4
 Für die Gesamtnote der Maturaarbeit wird die Note für die schriftliche Arbeit oder das Produkt samt Begleittext zu ⅔ und die Note für
 die mündliche Präsentation zu ⅓ gewichtet.
-5
-Ergibt die Berechnung einer Bewertung ein arithmetisches Mittel
-mit ,25 oder besser, so wird auf die nächste halbe Note und ergibt sie
-ein arithmetisches Mittel mit ,75 oder besser, wird sie auf die nächste
-ganze Note aufgerundet.
-6
-Die näheren Bestimmungen zur Maturaarbeit werden vom Erziehungsdepartement nach Anhörung des Erziehungsrates erlassen.
 1
 
-§ 18.
-
-Maturitätsnoten der Prüfungsfächer
-
-Die Maturitätsnoten in den Fächern, in denen eine Maturitätsprüfung stattfindet, errechnen sich aus dem arithmetischen Mittel der
-letzten Zeugnisnote, die in den entsprechenden Fächern erteilt wurde, und der Noten der schriftlichen und mündlichen Maturitätsprüfung, wobei die Zeugnisnote doppelt gezählt wird.
-1
-
+§ 16 Abs. 3 in der Fassung des RRB vom 19. 3. 2013 (wirksam seit 12. 8.
+2013).
+35)
+§ 16 Abs. 5 beigefügt durch RRB vom 19. 3. 2013 (wirksam seit 12. 8. 2013).
+36)
 § 17 Titel in der Fassung des RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
+37)
 § 17 Abs. 1 in der Fassung des RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
 Abschn. II. dieses RRB enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die die Maturitätsprüfung vor dem Schuljahr 2011/12
 ablegen, gilt für die §§ 8, 17 und 19 bisheriges Recht. Ebenfalls bisheriges
@@ -375,53 +540,97 @@ Recht gilt für Schülerinnen und Schüler, welche die Maturitätsprüfungen vor
 dem Schuljahr 2011/2012 nicht bestehen und sie vor dem Schuljahr 2012/2013
 nachholen wollen. (Vorgängiger Satz eingefügt durch RRB vom 22. 6. 2010,
 wirksam seit 27. 6. 2010).
-19)
+38)
 § 17 Abs. 2 eingefügt durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008);
 dadurch wurde der bisherhige Abs. 2 zu Abs. 5. Abschn. II. dieses RRB ent hält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die die
 Maturitätsprüfung vor dem Schuljahr 2011/12 ablegen, gilt für die §§ 8, 17
 und 19 bisheriges Recht. Ebenfalls bisheriges Recht gilt für Schülerinnen
 und Schüler, welche die Maturitätsprüfungen vor dem Schuljahr 2011/2012
 nicht bestehen und sie vor dem Schuljahr 2012/2013 nachholen wollen.
-20)
+39)
 § 17 Abs. 3 eingefügt durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008);
 dadurch wurde der bisherige Abs. 3 zu Abs. 6. Abschn. II. dieses RRB enthält folgende Übergangsbestimmung: Für Schülerinnen und Schüler, die die
 Maturitätsprüfung vor dem Schuljahr 2011/12 ablegen, gilt für die §§ 8, 17
 und 19 bisheriges Recht. Ebenfalls bisheriges Recht gilt für Schülerinnen
 und Schüler, welche die Maturitätsprüfungen vor dem Schuljahr 2011/2012
 nicht bestehen und sie vor dem Schuljahr 2012/2013 nachholen wollen.
-17)
-18)
+34)
 
-6
+8
 
 Maturitätsprüfungsverordnung
 
 413.820
 
-Es werden ganze und halbe Noten gesetzt. Ergibt die Berechnung einer Maturitätsnote ein arithmetisches Mittel mit ,25 oder besser, so
-wird auf die nächste halbe Note und ergibt sie ein arithmetisches Mittel mit ,75 oder besser, wird sie auf die nächste ganze Note aufgerundet. 21)
+Ergibt die Berechnung einer Bewertung ein arithmetisches Mittel
+mit ,25 oder besser, so wird auf die nächste halbe Note und ergibt sie
+ein arithmetisches Mittel mit ,75 oder besser, wird sie auf die nächste
+ganze Note aufgerundet.
+6
+Die näheren Bestimmungen zur Maturaarbeit werden vom Erziehungsdepartement nach Anhörung des Erziehungsrates erlassen.
+5
+
+§ 18.
+
+Maturitätsnoten der Prüfungsfächer
+
+Die Maturitätsnoten in den Fächern, in denen eine Maturitätsprüfung stattfindet, errechnen sich aus dem arithmetischen Mittel der
+letzten Zeugnisnoten, die in den entsprechenden Fächern für die
+Leistungen im letzten Ausbildungsjahr erteilt wurden, und den Noten
+der schriftlichen und mündlichen Maturitätsprüfungen, wobei die
+Zeugnisnote doppelt gezählt wird. 40)
 2
+Es werden ganze und halbe Noten gesetzt. Ergibt die Berechnung einer Maturitätsnote ein arithmetisches Mittel mit ,25 oder besser, so
+wird auf die nächste halbe Note und ergibt sie ein arithmetisches Mittel mit ,75 oder besser, wird sie auf die nächste ganze Note aufgerundet. 41)
+1
 
 § 19.
 
 Maturitätsnoten der Nichtprüfungsfächer
 
-Die Maturitätsnoten in den Fächern, in denen keine Maturitätsprüfung stattfindet, entsprechen der letzten Zeugnisnote, die in den betreffenden Fächern erteilt wurde.
+Die Maturitätsnoten in den Fächern, in denen keine Maturitätsprüfung stattfindet, entsprechen der letzten Zeugnisnote, die in den
+betreffenden Fächern erteilt wurde.
 2-4
-... 22)
+...
 1
 
 § 20.
 
-Validierung der Noten der Nichtprüfungsfächer und der Prüfungsfächer
+Validierung der Noten der Nichtprüfungsfächer und der
+Prüfungsfächer
 
 Die Maturitätsnoten der Fächer, in denen keine Maturitätsprüfungen stattfinden, werden durch die Unterschrift der Lehrpersonen, die
-den abschliessenden Unterricht erteilt haben, validiert. 23)
+den abschliessenden Unterricht erteilt haben, validiert. 42)
 2
-Die Maturitätsnoten der Fächer, in denen Maturitätsprüfungen stattfinden, werden vorbehältlich dem Vorgehen gemäss § 21 dieser Verordnung durch die Unterschrift der Examinatorinnen und Examinatoren sowie der Expertinnen und Experten validiert.
+Die Maturitätsnoten der Fächer, in denen Maturitätsprüfungen stattfinden, werden vorbehältlich dem Vorgehen gemäss § 21 dieser Verordnung wie folgt validiert: 43)
+a)
+bei den mündlichen Prüfungen durch die Unterschrift der
+Examinatorinnen und Examinatoren sowie der Expertinnen
+und Experten;
+b)
+bei den schriftlichen Prüfungen durch die Unterschrift der
+Examinatorinnen und Examinatoren, im Falle einer Zweitkorrektur durch die Unterschrift derjenigen Person, die die
+Zweitkorrektur durchgeführt hat.
 1
 
+§ 18 Abs. 1 in der Fassung des RRB vom 19. 3. 2013 (wirksam seit 12. 8.
+2013).
+§ 18 Abs. 2 geändert durch RRB vom 3. 5. 2011 (wirksam seit 15. 8. 2011).
+42)
+§ 20 Abs. 1 geändert durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
+43)
+§ 20 Abs. 2 in der Fassung des RRB vom 19. 3. 2013 (wirksam seit 12. 8.
+2013).
+40)
+
+41)
+
+9
+
+413.820
 § 21.
+
+Mittelschulen
 
 Maturitätskonferenz
 
@@ -436,23 +645,7 @@ die Prüfungsnoten endgültig festgelegt. Der Entscheid über die Änderung eine
 oder dem entsprechenden Examinator sowie der entsprechenden Expertin oder dem entsprechenden Experten. Ist keine Einigung möglich, legt die Prüfungsleitung die Prüfungsnote endgültig fest.
 1
 
-§ 18 Abs. 2 geändert durch RRB vom 3. 5. 2011 (wirksam seit 15. 8. 2011).
-§ 19 Abs. 2–4 aufgehoben durch RRB vom 1. 7. 2008 (wirksam seit 11. 8.
-2008). Abschn. II. dieses RRB enthält folgende Übergangsbestimmung: Für
-Schülerinnen und Schüler, die die Maturitätsprüfung vor dem Schuljahr
-2011/12 ablegen, gilt für die §§ 8, 17 und 19 bisheriges Recht. Ebenfalls bisheriges Recht gilt für Schülerinnen und Schüler, welche die Maturitätsprüfungen vor dem Schuljahr 2011/2012 nicht bestehen und sie vor dem Schuljahr 2012/2013 nachholen wollen. (Vorgängiger Satz eingefügt durch RRB
-vom 22. 6. 2010, wirksam seit 27. 6. 2010).
-23)
-§ 20 Abs. 1 geändert durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
-21)
-22)
-
-7
-
-413.820
 § 22.
-
-Mittelschulen
 
 Unerlaubte Hilfsmittel und andere Unredlichkeit
 
@@ -471,7 +664,7 @@ des letzten Jahreskurses zu den Maturitätsprüfungen des nächsten
 Termins zugelassen werden.
 4
 In besonders schweren Fällen kann die Schulkommission der Schule
-den definitiven Ausschluss von den Abschlussprüfungen verfügen. 24)
+den definitiven Ausschluss von den Abschlussprüfungen verfügen. 44)
 1
 
 § 23.
@@ -491,48 +684,67 @@ fernbleibt oder von einer begonnenen Maturitätsprüfung zurücktritt.
 Eine erbrachte Prüfungsleistung kann nicht nachträglich aus gesundheitlichen Gründen für ungültig erklärt werden.
 1
 
+44)
+
+§ 22 Abs. 4 in der Fassung des RRB vom 3. 5. 2011 (wirksam seit 15. 8. 2011).
+
+10
+
+Maturitätsprüfungsverordnung
+
 § 24.
+
+413.820
 
 Wiederholung der Maturitätsprüfungen
 
 Schülerinnen und Schüler, denen gestützt auf diese Verordnung der
-Maturitätsausweis verweigert wird, können nach dem erneuten Besuch des letzten Jahreskurses die Maturitätsprüfungen wiederholen. 25)
+Maturitätsausweis verweigert wird, können nach dem erneuten Besuch des letzten Jahreskurses die Maturitätsprüfungen wiederholen. 45)
 2
 Sie teilen der Schulleitung zu Beginn des Schuljahres schriftlich mit,
-ob sie auch die Maturaarbeit wiederholen oder nicht. Falls sie die Maturaarbeit nicht wiederholen, zählt die bereits erhaltene Maturitätsnote für die Maturaarbeit. 26)
+ob sie auch die Maturaarbeit wiederholen oder nicht. Falls sie die Maturaarbeit nicht wiederholen, zählt die bereits erhaltene Maturitätsnote für die Maturaarbeit. 46)
 3
-Zur Erlangung des Maturitätsausweises sind zwei Versuche zulässig. 27)
+Zur Erlangung des Maturitätsausweises sind zwei Versuche zulässig. 47)
 4
 Erfolgt in der 5. Klasse eine freiwillige Repetition nach den Herbst ferien, so gilt dies als erster gescheiterter Versuch, die Maturität zu
-erlangen. 28)
+erlangen. 48)
 1
 
-§ 22 Abs. 4 in der Fassung des RRB vom 3. 5. 2011 (wirksam seit 15. 8. 2011).
-§ 24 Abs. 1 geändert durch RRB vom 3. 5. 2011 (wirksam seit 15. 8. 2011).
-§ 24 Abs. 2 in der Fassung des RRB vom 3. 5. 2011 (wirksam seit 15. 8. 2011).
-27)
-§ 24 Abs. 3 in der Fassung des RRB vom 3. 5. 2011 (wirksam seit 15. 8. 2011).
-24)
-25)
-26)
-
-8
-
-Maturitätsprüfungsverordnung
-
-413.820
-
 B. Schweizer Schule São Paulo
-§ 25. 29)
+§ 25. 49)
 
-C. Maturitätskurse für Berufstätige 30)
+C. Maturitätskurse für Berufstätige 50)
 § 26.
 Die Prüfungen zum Erlangen der kantonalen Maturitätsausweise an
-den Maturitätskursen für Berufstätige sind in gesonderten Verordnungen geregelt. 31)
+den Maturitätskursen für Berufstätige sind in gesonderten Verordnungen geregelt. 51)
 2
 Die Prüfungsleitung unterbreitet der Kantonalen Maturitätskommission das Maturitätsprogramm zur Überprüfung der Prüfungsberechtigung der Examinatorinnen und Examinatoren sowie zur Zulassung
 der von ihr vorgeschlagenen Expertinnen und Experten.
 1
+
+§ 24 Abs. 1 geändert durch RRB vom 3. 5. 2011 (wirksam seit 15. 8. 2011).
+§ 24 Abs. 2 in der Fassung des RRB vom 3. 5. 2011 (wirksam seit 15. 8. 2011).
+47)
+§ 24 Abs. 3 in der Fassung des RRB vom 3. 5. 2011 (wirksam seit 15. 8. 2011).
+48)
+§ 24 Abs. 4 (bisher Abs. 3) eingefügt durch RRB vom 13. 1. 2004 (wirksam
+seit 11. 8. 2003, publiziert am 21. 1. 2004).
+49)
+§ 25 aufgehoben durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
+50)
+Abschnittstitel C geändert durch RRB vom 13. 1. 2004 (wirksam seit 11. 8.
+2003, publiziert am 21. 1. 2004).
+51)
+§ 26 Abs. 1 geändert durch RRB vom 13. 1. 2004 (wirksam seit 11. 8. 2003,
+publiziert am 21. 1. 2004).
+45)
+46)
+
+11
+
+413.820
+
+Mittelschulen
 
 III. Ergänzungsprüfungen vor der Kantonalen
 Maturitätskommission
@@ -566,25 +778,7 @@ Kandidaten zugelassen, die von der Universität zum Ablegen dieser
 Prüfungen aufgefordert worden sind.
 1
 
-§ 24 Abs. 4 (bisher Abs. 3) eingefügt durch RRB vom 13. 1. 2004 (wirksam
-seit 11. 8. 2003, publiziert am 21. 1. 2004).
-§ 25 aufgehoben durch RRB vom 1. 7. 2008 (wirksam seit 11. 8. 2008).
-30)
-Abschnittstitel C geändert durch RRB vom 13. 1. 2004 (wirksam seit 11. 8.
-2003, publiziert am 21. 1. 2004).
-31)
-§ 26 Abs. 1 geändert durch RRB vom 13. 1. 2004 (wirksam seit 11. 8. 2003,
-publiziert am 21. 1. 2004).
-28)
-
-29)
-
-9
-
-413.820
 § 30.
-
-Mittelschulen
 
 Anmeldung
 
@@ -610,7 +804,13 @@ Die Kantonale Maturitätskommission veröffentlicht die Anmeldungstermine sowie 
 Kantonsblatt.
 1
 
+12
+
+Maturitätsprüfungsverordnung
+
 § 31.
+
+413.820
 
 Prüfungsleitung
 
@@ -620,7 +820,8 @@ der Kantonalen Maturitätskommission.
 
 § 32.
 
-Examinatorinnen und Examinatoren, Expertinnen und Experten
+Examinatorinnen und Examinatoren, Expertinnen und
+Experten
 
 Die Kantonale Maturitätskommission bestimmt geeignete Examinatorinnen und Examinatoren sowie geeignete Expertinnen und Experten.
 2
@@ -632,30 +833,15 @@ dieser Verordnung festgelegten.
 
 Prüfungsfächer, Prüfungsinhalte, Prüfungsart und Prüfungsdauer
 
-Prüfungsfächer sind die im Bildungsplan für die Gymnasien BaselStadt aufgeführten Maturitätsfächer und das Fach Hebräisch. 32)
+Prüfungsfächer sind die im Bildungsplan für die Gymnasien BaselStadt aufgeführten Maturitätsfächer und das Fach Hebräisch. 52)
 2
 Die Universität bestimmt in jedem einzelnen Fall die Zahl der Prüfungsfächer und legt fest, welches Notenergebnis zum Bestehen der
 Prüfung erreicht werden muss.
-1
-
-32)
-
-§ 33 Abs. 1: Für die Ergänzungsprufung im Fach Hebräisch gilt folgender
-Prüfungsstoff: Formenlehre, wichtigste Regeln der Syntax, angemessener
-Wortschatz. Schriftlich: Übersetzung eines leichten Prosatextes aus dem Alten Testament ohne Benützung eines Wörterbuches (2 Stunden). Mündlich:
-Lesen und Übersetzen eines leichten Prosatextes mit genauer Analyse der
-grammatikalischen Form.
-
-10
-
-Maturitätsprüfungsverordnung
-
-413.820
-
+3
 Die Kantonale Maturitätskommission setzt Art, Dauer und Inhalt
 der Prüfungen fest. Sie richtet sich dabei grundsätzlich nach der Ver ordnung über die schweizerische Maturitätsprüfung vom 7. Dezember
 1998 und den entsprechenden Richtlinien.
-3
+1
 
 § 34.
 
@@ -675,11 +861,26 @@ Rückzug der Prüfungsanmeldung
 Der Rückzug einer Prüfungsanmeldung ist spätestens sieben Tage
 vor Beginn der entsprechenden Prüfung der Kantonalen Maturitätskommission schriftlich mitzuteilen. Massgebend ist das Datum des
 Poststempels.
-2
+1
+
+52)
+
+§ 33 Abs. 1: Für die Ergänzungsprufung im Fach Hebräisch gilt folgender
+Prüfungsstoff: Formenlehre, wichtigste Regeln der Syntax, angemessener
+Wortschatz. Schriftlich: Übersetzung eines leichten Prosatextes aus dem Alten Testament ohne Benützung eines Wörterbuches (2 Stunden). Mündlich:
+Lesen und Übersetzen eines leichten Prosatextes mit genauer Analyse der
+grammatikalischen Form.
+
+13
+
+413.820
+
+Mittelschulen
+
 Die Präsidentin oder der Präsident der Kantonalen Maturitätskommission kann aufgrund eines ärztlichen Zeugnisses oder anderer ausreichender Gründe eine spätere Abmeldung annehmen.
 3
 Wird die Prüfungsanmeldung ohne ausreichende Begründung verspätet zurückgezogen oder der Rückzug ohne ausreichende Begründung versäumt, so gelten die Ergänzungsprüfungen als nicht bestanden. In beiden Fällen verfallen die Gebühren.
-1
+2
 
 § 36.
 
@@ -703,14 +904,7 @@ Fernbleiben und Rücktritt von den Ergänzungsprüfungen
 
 Die Prüfungsleitung ist über das Fernbleiben oder den Rücktritt einer Kandidatin oder eines Kandidaten von den Ergänzungsprüfungen
 umgehend zu benachrichtigen.
-1
-
-11
-
-413.820
-
-Mittelschulen
-
+2
 Kann eine Kandidatin oder ein Kandidat aus gesundheitlichen
 Gründen an den Ergänzungsprüfungen nicht teilnehmen oder tritt
 eine Kandidatin oder ein Kandidat während einer Prüfung aus gesundheitlichen Gründen von dieser zurück, so ist ein ärztliches Zeugnis beizubringen.
@@ -720,7 +914,7 @@ ein Kandidat ohne ausreichende Begründung einer Ergänzungsprüfung fernbleibt 
 beiden Fällen verfallen die Gebühren.
 4
 Eine erbrachte Prüfungsleistung kann nicht nachträglich aus gesundheitlichen Gründen für ungültig erklärt werden.
-2
+1
 
 § 38.
 
@@ -735,8 +929,14 @@ Die in den ersten Ergänzungsprüfungen erreichten Gesamtnoten pro
 Fach von 5 und besser werden bei den zweiten Prüfungen angerechnet, sofern diese spätestens zwei Jahre nach dem ersten Versuch erfolgen.
 1
 
-IIIbis. Rekursverfahren 33)
-§ 39. 34)
+14
+
+Maturitätsprüfungsverordnung
+
+413.820
+
+IIIbis. Rekursverfahren 53)
+§ 39. 54)
 Gegen Verfügungen der in dieser Verordnung genannten Instanzen
 (Prüfungsleitung, Aufsichtsorgan und Prüfungskonferenz) kann nach
 den allgemeinen Bestimmungen an die Vorsteherin oder den Vorsteher des Erziehungsdepartementes rekurriert werden.
@@ -753,35 +953,26 @@ betreffend die Maturitätsprüfungen vom 27. August 1974 weiterhin.
 Schülerinnen und Schüler, welche die Maturitätsprüfungen im Jahre
 2002 wiederholen, werden nach der bisherigen Verordnung betreffend die Maturitätsprüfungen im Kanton Basel-Stadt vom 27. August
 1974 geprüft.
-1
-
-33)
-34)
-
-Titelnummerierung redaktionell berichtigt.
-§ 39 Satz 2 aufgehoben durch RRB vom 20. 1. 2009 (wirksam seit 3. 12.
-2009).
-
-12
-
-Maturitätsprüfungsverordnung
-
-413.820
-
+4
 Schülerinnen und Schüler, welche im Sommer 2002 erstmals die Maturitätsprüfung nach der bisherigen Verordnung betreffend die Maturitätsprüfungen im Kanton Basel-Stadt vom 27. August 1974 nicht bestanden haben, können ohne den Besuch von Klassenunterricht die
 Maturitätsprüfungen im Oktober 2002 oder nach Repetition des letzten Schuljahres in einer Klasse des neuen Maturitätssystems am Ende
 des Schuljahres 2002/2003 nach bisherigem Recht wiederholen. Die
 näheren Bestimmungen zur Wiederholung der Maturitätsprüfungen
-werden vom Erziehungsdepartement nach der Beratung im Erziehungsrat erlassen. 35)
+werden vom Erziehungsdepartement nach der Beratung im Erziehungsrat erlassen. 55)
 5
 Diese Verordnung ist zu publizieren; sie wird rückwirkend auf den
-Beginn des Schuljahres 1999/2000 wirksam. 36)
-4
+Beginn des Schuljahres 1999/2000 wirksam. 56)
+1
 
+Titelnummerierung redaktionell berichtigt.
+§ 39 Satz 2 aufgehoben durch RRB vom 20. 1. 2009 (wirksam seit 3. 12.
+2009).
+55)
 § 40 Abs. 4 eingefügt durch RRB vom 19. 3. 2002 (wirksam seit 24. 3. 2002);
 dadurch wurde der bisherige Abs. 4 zu Abs. 5
-36)
+56)
 Wirksam seit 9. 8. 1999, publiziert am 1. 4. 2000.
-35)
+53)
+54)
 
-13
+15
