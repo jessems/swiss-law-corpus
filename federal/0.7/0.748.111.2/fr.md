@@ -4,8 +4,8 @@ sr: "0.748.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1408_1408_1412"
 title: "Accord du 7 décembre 1944 relatif au transit des services aériens internationaux"
 lang: "fr"
-version: "2007-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20071219/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20071219-fr-pdf-a.pdf"
+version: "2013-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20130813/fr/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20130813-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,10 +19,11 @@ Conclu à Chicago le 7 décembre 1944
 Signé et accepté par la Suisse le 6 juillet 1945
 Entré en vigueur pour la Suisse le 6 juillet 1945
 
-(Etat le 19 décembre 2007)
+(Etat le 13 août 2013)
 
 Les Etats qui, étant membres de l’Organisation Internationale de l’Aviation Civile,
-signent et acceptent le présent Accord sur le Transit des Services Aériens Internationaux sont convenus de ce qui suit:
+signent et acceptent le présent Accord sur le Transit des Services Aériens Internationaux
+sont convenus de ce qui suit:
 Art. I
 Section 1
 Chaque Etat Contractant accorde aux autres Etats Contractants les libertés de l’air
@@ -156,7 +157,7 @@ De telles traductions faisant également foi n’ont jamais été ouvertes à la
 
 Transit des services aériens internationaux
 
-Champ d’application le 4 janvier 20084
+Champ d’application le 13 août 20134
 Etats parties
 
 Ratification
@@ -191,8 +192,8 @@ Burundi
 Cameroun
 Chili
 Chine*
-Hong Konga
-Macaob
+Hong Kong a
+Macao b
 Chypre
 Corée (Nord)
 Corée (Sud)
@@ -201,7 +202,6 @@ Côte d’Ivoire
 Croatie
 Cuba
 Danemark
-Egypte
 
 17 mai
 30 novembre
@@ -229,10 +229,6 @@ Egypte
 18 février
 30 mars
 24 avril
-
-4
-
-Entrée en vigueur
 
 1945
 1945
@@ -262,98 +258,111 @@ Entrée en vigueur
 1974
 
 17 mai
-1945
-30 novembre 1945
+30 novembre
 21 octobre
-1997
 16 avril
-1964
 8 juin
-1956
-1er novembre 1981
+1er novembre
 4 juin
-1946
 29 mai
-1996
 28 août
-1945
-10 décembre 1958
+10 décembre
 3 mars
-2000
 26 juin
-1975
 12 octobre
-1971
 9 février
-1979
 10 juillet
-1970
 19 juillet
-1945
 23 avril
-1963
 16 juin
-1989
 4 avril
-1947
 6 mars
-1992
 1er janvier
-1984
-21 septembre 1970
-25 septembre 1992
+21 septembre
+25 septembre
 18 février
-1968
 30 mars
-1960
 24 avril
+
+1945
+1945
+1997
+1964
+1956
+1981
+1946
+1996
+1945
+1958
+2000
+1975
+1971
+1979
+1970
+1945
+1963
+1989
+1947
+1992
+1984
+1970
+1992
+1968
+1960
 1974
 
 3 juin
-1997
 6 octobre
-1999
 12 octobre
-1961
 8 février
-1995 A
 22 juin
-1960
 1er mai
-1958
 20 mars
-1961
 12 juin
-1993 S
 20 juin
+1er décembre
+
+1997
+1999
+1961
+1995 A
+1960
+1958
+1961
+1993 S
 1947
-1er décembre 1948
-13 mars
-1947
+1948
 
 1er juillet
-1997
-20 décembre 1999
+20 décembre
 12 octobre
-1961
 8 février
-1995
 22 juin
-1960
 1er mai
-1958
 20 mars
-1961
 8 octobre
-1991
 20 juin
-1947
-1er décembre 1948
-13 mars
-1947
+1er décembre
 
+1997
+1999
+1961
+1995
+1960
+1958
+1961
+1991
+1947
+1948
+
+4
+
+Entrée en vigueur
+
+1972 874, 1976 660, 1981 1576, 1985 695, 1988 124 783, 1990 1568, 2005 1319,
+2008 103 et 2013 2719.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-http://www.dfae.admin.ch/traites.
+(www.dfae.admin.ch/traites).
 
 5
 
@@ -368,6 +377,7 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Egypte
 El Salvador
 Emirats arabes unis
 Equateur
@@ -379,6 +389,7 @@ Fidji
 Finlande
 France
 Gabon
+Géorgie
 Grèce
 Guatemala
 Guinée
@@ -410,9 +421,8 @@ Malawi
 Mali
 Malte
 Maroc
-Maurice
-Mauritanie
 
+13 mars
 1er juin
 25 mai
 28 juillet
@@ -424,6 +434,7 @@ Mauritanie
 9 avril
 24 juin
 15 janvier
+8 octobre
 21 septembre
 28 avril
 5 novembre
@@ -455,13 +466,12 @@ Mauritanie
 27 mai
 4 juin
 26 août
-13 septembre
-11 mai
 
 6
 
 Entrée en vigueur
 
+1947
 1945
 1972 A
 1983
@@ -473,6 +483,7 @@ Entrée en vigueur
 1957
 1948
 1970
+2003
 1945
 1947
 1998 A
@@ -504,9 +515,8 @@ Entrée en vigueur
 1970
 1965
 1957
-1971
-1979
 
+13 mars
 1er juin
 25 mai
 28 juillet
@@ -518,6 +528,7 @@ Entrée en vigueur
 9 avril
 24 juin
 15 janvier
+8 octobre
 21 septembre
 28 avril
 5 novembre
@@ -549,9 +560,8 @@ Entrée en vigueur
 27 mai
 4 juin
 26 août
-13 septembre
-11 mai
 
+1947
 1945
 1972
 1983
@@ -563,6 +573,7 @@ Entrée en vigueur
 1957
 1948
 1970
+2003
 1945
 1947
 1998
@@ -594,12 +605,10 @@ Entrée en vigueur
 1970
 1965
 1957
-1971
-1979
-
-Transit des services aériens internationaux
 
 0.748.111.2
+
+Transit des services aériens internationaux
 
 Etats parties
 
@@ -608,11 +617,12 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Maurice
+Mauritanie
 Mexique
 Moldova
 Monaco
+Mongolie
 Monténégro
 Nauru
 Népal
@@ -632,9 +642,11 @@ Aruba
 Philippines*
 Pologne
 Portugal
+Qatar
 République tchèque
 Royaume-Uni*
 Rwanda
+Saint-Marin
 Sénégal
 Serbie
 Seychelles
@@ -649,171 +661,188 @@ Suriname
 Swaziland
 Syrie
 Thaïlande
-Togo
-Trinité-et-Tobago
-Tunisie
-Turquie
-Ukraine
 
+13 septembre
+11 mai
 25 juin
-1946
-21 novembre 1994 A
+21 novembre
 3 janvier
-1996 A
+15 avril
 5 octobre
-2007 A
 25 août
-1975 A
-23 novembre 1965
-28 décembre 1945
+23 novembre
+28 décembre
 16 mars
-1962 S
 25 janvier
-1961
 30 janvier
-1945
 19 avril
-1945
 23 février
-1973 A
 17 février
-1997 A
 24 mars
-1948 S
-3 novembre 1995 A
+3 novembre
 8 octobre
-1982 A
 27 juillet
-1945
 12 janvier
-1945
 9 juin
-1996
 22 mars
-1946
 6 avril
-1945
-1er septembre 1959
-13 décembre 1994 S
+1er septembre
+25 juin
+13 décembre
 31 mai
-1945
 6 juillet
-1964
+29 juin
 8 mars
-1961
 10 juillet
-2002 S
 16 octobre
-1979
 22 août
-1966
 6 mars
-1995 S
-28 décembre 1992 S
+28 décembre
 10 juin
-1964
 1er avril
-1957 S
-19 novembre 1945
+19 novembre
 6 juillet
-1945
 4 janvier
-2008
 30 avril
-1973 A
-25 novembre 2005
+25 novembre
 6 mars
-1947
-16 septembre 1965 S
-13 avril
-1963
-26 avril
-1962
-6 juin
-1945
-14 août
-1997 A
 
-25 juin
-1946
-21 novembre 1994
-3 janvier
-1996
-5 octobre
-2007
-24 septembre 1975
-23 novembre 1965
-28 décembre 1945
-3 août
-1960
-25 janvier
-1961
-30 janvier
-1945
-19 avril
-1945
-23 février
-1973
-17 février
-1997
-15 août
-1947
-3 novembre 1995
-8 octobre
-1982
-27 juillet
-1945
-12 janvier
-1945
-1er janvier
-1986
-22 mars
-1946
-6 avril
-1945
-1er septembre 1959
-1er janvier
-1993
-31 mai
-1945
-6 juillet
-1964
-8 mars
-1961
-13 janvier
-2001
-16 octobre
+Entrée en vigueur
+
+1971
 1979
-22 août
-1966
-1er janvier
-1993
-25 juin
-1991
-10 juin
-1964
-4 février
-1948
-19 novembre 1945
-6 juillet
+1946
+1994 A
+1996 A
+2004
+2007 A
+1975 A
+1965
 1945
-4 janvier
+1962 S
+1961
+1945
+1945
+1973 A
+1997 A
+1948 S
+1995 A
+1982 A
+1945
+1945
+1996
+1946
+1945
+1959
 2008
-30 avril
-1973
-25 novembre 2005
-6 mars
-1947
-27 avril
-1960
-13 avril
-1963
-26 avril
-1962
-6 juin
+1994 S
 1945
-14 août
+1964
+2007
+1961
+2002 S
+1979
+1966
+1995 S
+1992 S
+1964
+1957 S
+1945
+1945
+2008
+1973 A
+2005
+1947
+
+13 septembre
+11 mai
+25 juin
+21 novembre
+3 janvier
+15 avril
+5 octobre
+24 septembre
+23 novembre
+28 décembre
+3 août
+25 janvier
+30 janvier
+19 avril
+23 février
+17 février
+15 août
+3 novembre
+8 octobre
+27 juillet
+12 janvier
+1er janvier
+22 mars
+6 avril
+1er septembre
+25 juin
+1er janvier
+31 mai
+6 juillet
+29 juin
+8 mars
+13 janvier
+16 octobre
+22 août
+1er janvier
+25 juin
+10 juin
+4 février
+19 novembre
+6 juillet
+4 janvier
+30 avril
+25 novembre
+6 mars
+
+1971
+1979
+1946
+1994
+1996
+2004
+2007
+1975
+1965
+1945
+1960
+1961
+1945
+1945
+1973
 1997
+1947
+1995
+1982
+1945
+1945
+1986
+1946
+1945
+1959
+2008
+1993
+1945
+1964
+2007
+1961
+2001
+1979
+1966
+1993
+1991
+1964
+1948
+1945
+1945
+2008
+1973
+2005
+1947
 7
 
 0.748.111.2
@@ -827,13 +856,25 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Togo
+Trinité-et-Tobago
+Tunisie
+Turquie
+Ukraine
 Vanuatu
 Venezuela
 Zambie
+Zimbabwe
 
+16 septembre
+13 avril
+26 avril
+6 juin
+14 août
 14 janvier
 28 mars
 13 octobre
+29 février
 
 *
 
@@ -845,23 +886,41 @@ b
 
 Entrée en vigueur
 
+1965 S
+1963
+1962
+1945
+1997 A
 1988
 1946
 1965
+2008 A
 
+27 avril
+13 avril
+26 avril
+6 juin
+14 août
 14 janvier
 28 mars
 13 octobre
+29 février
 
+1960
+1963
+1962
+1945
+1997
 1988
 1946
 1965
+2008
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site Internet des Etats-Unis, dépositaire de cette convention:
-http://www.state.gov/s/l/c9841.htm ou obtenus à la Direction du droit international public
-(DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
+consultés à l’adresse du site Internet des Etats-Unis, dépositaire de cette convention:
+www.state.gov/documents/organizaion/22698.rtf ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
 A partir du 1er juillet 1997, Hong Kong est devenue une Région administrative spéciale
 (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du
 3 juin 1997, la Convention est également applicable à la RAS Hong Kong à partir du
