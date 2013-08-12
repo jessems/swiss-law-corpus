@@ -4,8 +4,8 @@ sr: "0.748.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1408_1408_1412"
 title: "Vereinbarung vom 7. Dezember 1944 über den Transit internationaler Luftverkehrslinien"
 lang: "de"
-version: "2007-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20071219/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20071219-de-pdf-a.pdf"
+version: "2013-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20130813/de/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20130813-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Abgeschlossen in Chicago am 7. Dezember 1944
 Unterzeichnet und angenommen von der Schweiz am 6. Juli 1945
 In Kraft getreten für die Schweiz am 6. Juli 1945
 
-(Stand am 19. Dezember 2007)
+(Stand am 13. August 2013)
 
 Die Staaten, welche als Mitglieder der Internationalen Zivilluftfahrtsorganisation
 diese Vereinbarung über den Transit internationaler Luftverkehrslinien
@@ -48,7 +48,6 @@ Ein Vertragsstaat, welcher den Luftverkehrsunternehmungen eines andern Vertragss
 dass diese Unternehmungen einen vernünftigen kommerziellen Dienst an den Punkten zur Verfügung stellen, an denen solche Landungen erfolgen.
 Eine solche Forderung soll keine unterschiedliche Behandlung zwischen den die
 gleiche Strecke befliegenden Unternehmungen bewirken, soll der Kapazität der
-Luftfahrzeuge Rechnung tragen und soll in solcher Weise gestellt werden, dass der
 BS 13 649
 1
 Übersetzung aus dem englischen Originaltext.
@@ -61,6 +60,7 @@ Siehe SR 0.748.0
 
 Luftfahrt
 
+Luftfahrzeuge Rechnung tragen und soll in solcher Weise gestellt werden, dass der
 gewöhnliche Betrieb der betreffenden internationalen Luftverkehrslinien oder die
 Rechte und Pflichten der andern Vertragsstaaten nicht beeinträchtigt werden.
 4. Abschnitt
@@ -99,13 +99,13 @@ so kann der Rat der Versammlung der vorgenannten Organisation empfehlen, dass
 dieser Vertragsstaat in seinen durch diese Vereinbarung erhaltenen Rechten und
 Vorrechten eingestellt werde, bis er solche Massnahmen getroffen haben wird. Die
 Versammlung kann mit Zweidrittelsmehrheit die Einstellung dieses Vertragsstaates
-für die Zeitspanne beschliessen, die ihr richtig erscheint, oder bis zum Zeitpunkt, in
 2
 
 Transit internationaler Luftverkehrslinien
 
 0.748.111.2
 
+für die Zeitspanne beschliessen, die ihr richtig erscheint, oder bis zum Zeitpunkt, in
 dem der Rat feststellt, dass die betreffenden Massnahmen durch diesen Staat getroffen worden sind.
 2. Abschnitt
 Wenn eine Streitigkeit zwischen zwei oder mehreren Vertragsstaaten betreffend die
@@ -137,14 +137,15 @@ werden soll, ob die Unterschrift in deren Namen eine Annahme der Vereinbarung
 durch diese Regierung und eine bindende Verpflichtung begründe.
 Jeder Mitgliedstaat der Internationalen Zivilluftfahrtsorganisation kann die vorliegende Vereinbarung als eine bindende Verpflichtung annehmen durch Mitteilung
 ihrer Annahme an die Regierung der Vereinigten Staaten, und diese Annahme soll
-rechtswirksam werden auf den Zeitpunkt des Empfangs dieser Mitteilung durch die
-vorgenannte Regierung.
+
 3
 
 0.748.111.2
 
 Luftfahrt
 
+rechtswirksam werden auf den Zeitpunkt des Empfangs dieser Mitteilung durch die
+vorgenannte Regierung.
 Diese Vereinbarung soll zwischen den Vertragsstaaten mit ihrer Annahme durch
 jeden von ihnen in Kraft treten. Hierauf soll die Vereinbarung gegenüber jedem
 andern Staat als bindend gelten, welcher ihre Annahme der Regierung der Vereinigten Staaten mitteilt, und zwar auf den Zeitpunkt des Empfangs der Annahmeerklärung durch die vorgenannte Regierung. Die Regierung der Vereinigten Staaten
@@ -173,12 +174,14 @@ Solche in gleicher Weise gültige Übersetzungen wurden nie aufgelegt.
 
 Transit internationaler Luftverkehrslinien
 
-Geltungsbereich am 4. Januar 20084
+Geltungsbereich am 13. August 20134
 Vertragsstaaten
 
 Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
+
+Inkrafttreten
 
 Afghanistan
 Ägypten
@@ -218,174 +221,152 @@ Estland
 Fidschi
 Finnland
 Frankreich
-Gabun
 
 17. Mai
+1945
 13. März
+1947
 21. Oktober
-16. April
-16. November
-4. Juni
-29. Mai
-3. März
-22. März
-28. August
-27. Mai
-12. Oktober
-9. Februar
-10. Juli
-19. Juli
-23. April
-17. Mai
-4. April
-3. März
-4. Dezember
-21. September
-25. September
-18. Februar
-24. April
-
-1945
-1947
 1997 B
+16. April
 1964
-1988
+16. November 1988
+4. Juni
 1946
+29. Mai
 1996
+3. März
 2000 B
+22. März
 1945
+28. August
 1945
+27. Mai
 1975 B
+12. Oktober
 1971
+9. Februar
 1979
+10. Juli
 1970
+19. Juli
 1945
+23. April
 1963
+17. Mai
 1989 B
+4. April
 1947
+3. März
 1995 N
-1984 N
-1970
-1992 B
+4. Dezember 1984 N
+21. September 1970
+25. September 1992 B
+18. Februar
 1968
+24. April
 1974
 
 17. Mai
+1945
 13. März
-21. Oktober
+1947
+21. Oktober 1997
 16. April
-1. November
-4. Juni
-29. Mai
-3. März
-22. März
-28. August
-26. Juni
-12. Oktober
-9. Februar
-10. Juli
-19. Juli
-23. April
-16. Juni
-4. April
-6. März
-1. Januar
-21. September
-25. September
-18. Februar
-24. April
-
-1945
-1947
-1997
 1964
-1981
+1. November 1981
+4. Juni
 1946
+29. Mai
 1996
+3. März
 2000
+22. März
 1945
+28. August
 1945
+26. Juni
 1975
-1971
+12. Oktober 1971
+9. Februar
 1979
+10. Juli
 1970
+19. Juli
 1945
+23. April
 1963
+16. Juni
 1989
+4. April
 1947
+6. März
 1992
+1. Januar
 1984
-1970
-1992
+21. September 1970
+25. September 1992
+18. Februar
 1968
+24. April
 1974
 
 3. Juni
-6. Oktober
-18. April
-1. Mai
-20. März
-1. Dezember
-9. Mai
-28. Juli
-1. Juni
-16. August
-14. Februar
-9. April
-24. Juni
-15. Januar
-
 1997
+6. Oktober
 1999
+18. April
 2005 B
+1. Mai
 1958
+20. März
 1961
-1948
+1. Dezember 1948
+9. Mai
 1956
+28. Juli
 1983
+1. Juni
 1945
+16. August
 1995 B
+14. Februar
 1973 N
+9. April
 1957
+24. Juni
 1948
-1970
 
 1. Juli
-20. Dezember
-18. April
-1. Mai
-20. März
-1. Dezember
-8. Juni
-28. Juli
-1. Juni
-16. August
-14. Februar
-9. April
-24. Juni
-15. Januar
-
 1997
-1999
+20. Dezember 1999
+18. April
 2005
+1. Mai
 1958
+20. März
 1961
-1948
+1. Dezember 1948
+8. Juni
 1956
+28. Juli
 1983
+1. Juni
 1945
+16. August
 1995
+14. Februar
 1973
+9. April
 1957
+24. Juni
 1948
-1970
 
 4
 
-Inkrafttreten
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA http://www.eda.admin.ch/vertraege.
+AS 1972 862, 1976 660, 1981 1576, 1985 695, 1988 124 783, 1990 1568, 2005 1319,
+2008 103 und 2013 2719. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 5
 
@@ -399,6 +380,10 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Gabun
+Georgien
 Griechenland
 Guatemala
 Guinea
@@ -416,6 +401,7 @@ Japan
 Jordanien
 Kamerun
 Kasachstan
+Katar
 Korea (Nord-)
 Korea (Süd-)
 Kroatien
@@ -438,195 +424,164 @@ Mazedonien
 Mexiko
 Moldau
 Monaco
-Montenegro
-Nauru
-Nepal
-Neuseeland
-Nicaragua
+Mongolei
 
-21. September
+15. Januar
+1970
+8. Oktober
+2003
+21. September 1945
 28. April
-5. November
+1947
+5. November 1998 B
 28. April
-13. November
+1986
+13. November 1945
 2. Mai
+1945
 15. Juni
+1945
 19. April
-15. November
+1950
+15. November 1957
 21. März
+1947
 16. Juni
+1954
 27. Juni
+1984 B
 18. Oktober
+1963
 20. Oktober
+1953
 18. März
+1947
 30. März
+1960
 9. Juli
-8. Februar
-22. Juni
-12. Juni
-20. Juni
-17. Juni
-2. Oktober
-21. Mai
-5. Juni
-19. März
-28. April
-14. Mai
-27. März
-31. Dezember
-27. Mai
-4. Juni
-26. August
-11. Mai
-13. September
-4. Januar
+2007 B
 25. Juni
-21. November
+2008
+8. Februar
+1995 B
+22. Juni
+1960
+12. Juni
+1993 N
+20. Juni
+1947
+17. Juni
+1960
+2. Oktober
+1975 B
+21. Mai
+1997 B
+5. Juni
+1974
+19. März
+1945
+28. April
+1948
+14. Mai
+1962
+27. März
+1975 B
+31. Dezember 1959 N
+27. Mai
+1970
+4. Juni
+1965
+26. August
+1957
+11. Mai
+1979
+13. September 1971
+4. Januar
+1995 N
+25. Juni
+1946
+21. November 1994 B
 3. Januar
-5. Oktober
-25. August
-23. November
+1996 B
+15. April
+2004
+
+15. Januar
+1970
+8. Oktober 2003
+21. September 1945
+28. April
+1947
+5. November 1998
+28. April
+1986
+13. November 1945
+2. Mai
+1945
+15. Juni
+1945
 19. April
-28. Dezember
+1950
+15. November 1957
+21. März
+1947
+16. Juni
+1954
+27. Juni
+1984
+18. Oktober 1963
+20. Oktober 1953
+18. März
+1947
+30. März
+1960
+9. Juli
+2007
+25. Juni
+2008
+8. Februar
+1995
+22. Juni
+1960
+8. Oktober 1991
+20. Juni
+1947
+17. Juni
+1960
+2. Oktober 1975
+21. Mai
+1997
+5. Juni
+1974
+19. März
+1945
+28. April
+1948
+14. Mai
+1962
+27. März
+1975
+31. August
+1957
+27. Mai
+1970
+4. Juni
+1965
+26. August
+1957
+11. Mai
+1979
+13. September 1971
+8. September 1991
+25. Juni
+1946
+21. November 1994
+3. Januar
+1996
+15. April
+2004
 
 6
-
-Inkrafttreten
-
-1945
-1947
-1998 B
-1986
-1945
-1945
-1945
-1950
-1957
-1947
-1954
-1984 B
-1963
-1953
-1947
-1960
-2007 B
-1995 B
-1960
-1993 N
-1947
-1960
-1975 B
-1997 B
-1974
-1945
-1948
-1962
-1975 B
-1959 N
-1970
-1965
-1957
-1979
-1971
-1995 N
-1946
-1994 B
-1996 B
-2007 B
-1975 B
-1965
-1945
-1945
-
-21. September
-28. April
-5. November
-28. April
-13. November
-2. Mai
-15. Juni
-19. April
-15. November
-21. März
-16. Juni
-27. Juni
-18. Oktober
-20. Oktober
-18. März
-30. März
-9. Juli
-8. Februar
-22. Juni
-8. Oktober
-20. Juni
-17. Juni
-2. Oktober
-21. Mai
-5. Juni
-19. März
-28. April
-14. Mai
-27. März
-31. August
-27. Mai
-4. Juni
-26. August
-11. Mai
-13. September
-8. September
-25. Juni
-21. November
-3. Januar
-5. Oktober
-24. September
-23. November
-19. April
-28. Dezember
-
-1945
-1947
-1998
-1986
-1945
-1945
-1945
-1950
-1957
-1947
-1954
-1984
-1963
-1953
-1947
-1960
-2007
-1995
-1960
-1991
-1947
-1960
-1975
-1997
-1974
-1945
-1948
-1962
-1975
-1957
-1970
-1965
-1957
-1979
-1971
-1991
-1946
-1994
-1996
-2007
-1975
-1965
-1945
-1945
 
 0.748.111.2
 
@@ -638,6 +593,13 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Inkrafttreten
+
+Montenegro
+Nauru
+Nepal
+Neuseeland
+Nicaragua
 Niederlande
 Aruba
 Niger
@@ -654,11 +616,13 @@ Polen
 Portugal
 Ruanda
 Sambia
+San Marino
 Schweden
 Schweiz
 Senegal
 Serbien
 Seychellen
+Simbabwe
 Singapur
 Slowakei
 Slowenien
@@ -674,196 +638,157 @@ Togo
 Trinidad und Tobago
 Tschechische Republik
 Tunesien
-Türkei
-Ukraine
-Ungarn
-Usbekistan
-Vanuatu
-Venezuela
-Vereinigte Arabische Emirate
-Vereinigte Staaten*
 
+5. Oktober
+2007 B
+25. August
+1975 B
+23. November 1965
+19. April
+1945
+28. Dezember 1945
 12. Januar
+1945
 9. Juni
-16. März
-25. Januar
-30. Januar
-23. Februar
-10. Dezember
-24. März
-3. November
-8. Oktober
-27. Juli
-22. März
-6. April
-1. September
-6. Juli
-13. Oktober
-19. November
-6. Juli
-8. März
-10. Juli
-16. Oktober
-22. August
-6. März
-28. Dezember
-10. Juni
-30. Juli
-1. April
-30. November
-4. Januar
-30. April
-25. November
-6. März
-16. September
-13. April
-13. Dezember
-26. April
-6. Juni
-14. August
-15. Januar
-17. Februar
-14. Januar
-28. März
-25. Mai
-8. Februar
-
-Inkrafttreten
-
-1945
 1996
+16. März
 1962 N
-1961
-1945
-1973 B
-1958
-1948 N
-1995 B
-1982 B
-1945
-1946
-1945
-1959
-1964
-1965
-1945
-1945
-1961
-2002 N
-1979
-1966
-1995 N
-1992 N
-1964
-1945
-1957 N
-1945
-2008
-1973 B
-2005
-1947
-1965 N
-1963
-1994 N
-1962
-1945
-1997 B
-1973 B
-1997 B
-1988
-1946
-1972 B
-1945
-
-12. Januar
-1. Januar
-3. August
 25. Januar
+1961
 30. Januar
+1945
 23. Februar
-10. Dezember
-15. August
-3. November
+1973 B
+10. Dezember 1958
+24. März
+1948 N
+3. November 1995 B
 8. Oktober
+1982 B
 27. Juli
+1945
 22. März
+1946
 6. April
-1. September
+1945
+1. September 1959
 6. Juli
+1964
 13. Oktober
-19. November
-6. Juli
-8. März
-13. Januar
-16. Oktober
-22. August
-1. Januar
-25. Juni
-10. Juni
-30. Juli
-4. Februar
-30. November
-4. Januar
-30. April
-25. November
-6. März
-27. April
-13. April
-1. Januar
-26. April
-6. Juni
-14. August
-15. Januar
-17. Februar
-14. Januar
-28. März
-25. Mai
-8. Februar
-
-1945
-1986
-1960
-1961
-1945
-1973
-1958
-1947
-1995
-1982
-1945
-1946
-1945
-1959
-1964
 1965
+29. Juni
+2007
+19. November 1945
+6. Juli
 1945
-1945
+8. März
 1961
-2001
+10. Juli
+2002 N
+16. Oktober
 1979
+29. Februar
+2008 B
+22. August
 1966
-1993
-1991
+6. März
+1995 N
+28. Dezember 1992 N
+10. Juni
 1964
+30. Juli
 1945
-1948
-1945
+1. April
+1957 N
+30. November 1945
+4. Januar
 2008
-1973
-2005
+30. April
+1973 B
+25. November 2005
+6. März
 1947
-1960
+16. September 1965 N
+13. April
 1963
-1993
+13. Dezember 1994 N
+26. April
 1962
+
+5. Oktober 2007
+24. September 1975
+23. November 1965
+19. April
 1945
-1997
+28. Dezember 1945
+12. Januar
+1945
+1. Januar
+1986
+3. August
+1960
+25. Januar
+1961
+30. Januar
+1945
+23. Februar
 1973
-1997
-1988
-1946
-1972
+10. Dezember 1958
+15. August
+1947
+3. November 1995
+8. Oktober 1982
+27. Juli
 1945
+22. März
+1946
+6. April
+1945
+1. September 1959
+6. Juli
+1964
+13. Oktober 1965
+29. Juni
+2007
+19. November 1945
+6. Juli
+1945
+8. März
+1961
+13. Januar
+2001
+16. Oktober 1979
+29. Februar
+2008
+22. August
+1966
+1. Januar
+1993
+25. Juni
+1991
+10. Juni
+1964
+30. Juli
+1945
+4. Februar
+1948
+30. November 1945
+4. Januar
+2008
+30. April
+1973
+25. November 2005
+6. März
+1947
+27. April
+1960
+13. April
+1963
+1. Januar
+1993
+26. April
+1962
+
 7
 
 0.748.111.2
@@ -876,9 +801,25 @@ Ratifikation
 Beitritt (B)
 Nachfolgeerklärung (N)
 
+Türkei
+Ukraine
+Ungarn
+Usbekistan
+Vanuatu
+Venezuela
+Vereinigte Arabische Emirate
+Vereinigte Staaten*
 Vereinigtes Königreich*
 Zypern
 
+6. Juni
+14. August
+15. Januar
+17. Februar
+14. Januar
+28. März
+25. Mai
+8. Februar
 31. März
 12. Oktober
 
@@ -893,19 +834,43 @@ b
 Inkrafttreten
 
 1945
+1997 B
+1973 B
+1997 B
+1988
+1946
+1972 B
+1945
+1945
 1961
 
+6. Juni
+14. August
+15. Januar
+17. Februar
+14. Januar
+28. März
+25. Mai
+8. Februar
 31. März
 12. Oktober
 
+1945
+1997
+1973
+1997
+1988
+1946
+1972
+1945
 1945
 1961
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen
-Texte können auf der Internet-Seite der Vereinigten Staaten von Amerika, Depositar für
-dieses Übereink.: http://www.state.gov/s/l/c9841.htm eingesehen oder bei der Direktion
-für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Texte können auf der Internetseite der Vereinigten Staaten von Amerika, Depositar für
+dieses Übereink.: www.state.gov/documents/organization/22698.rtf eingesehen oder bei
+der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Vom 31. Mai 1945 bis zum 30. Juni 1997 war das Übereink. auf Grund einer
 Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem
 1. Juli 1997 bildet Hongkong eine besondere Verwaltungsregion (SAR) der
