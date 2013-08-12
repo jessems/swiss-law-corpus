@@ -4,8 +4,8 @@ sr: "0.748.111.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1408_1408_1412"
 title: "Accordo del 7 dicembre 1944 concernente il transito dei servizi aerei internazionali"
 lang: "it"
-version: "2007-12-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20071219/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20071219-it-pdf-a.pdf"
+version: "2013-08-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1408_1408_1412/20130813/it/pdf-a/fedlex-data-admin-ch-eli-cc-63-1408_1408_1412-20130813-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,10 +20,11 @@ Conchiuso a Chicago il 7 dicembre 1944
 Firmato e accettato dalla Svizzera il 6 luglio 1945
 Entrato in vigore per la Svizzera il 6 luglio 1945
 
-(Stato 19 dicembre 2007)
+(Stato 13 agosto 2013)
 
 Gli Stati che, in quanto membri dell’Organizzazione internazionale dell’aviazione
-civile, firmano ed accettano il presente Accordo sul transito dei servizi aerei internazionali, hanno convenuto quanto segue:
+civile, firmano ed accettano il presente Accordo sul transito dei servizi aerei internazionali,
+hanno convenuto quanto segue:
 Art. I.
 Sezione 1.
 Ogni Stato contraente concede agli altri Stati contraenti le seguenti libertà di sorvolo, per quanto concerne i servizi aerei internazionali regolari:
@@ -49,8 +50,7 @@ Uno Stato contraente che concede alle imprese di trasporti aerei di un altro Sta
 contraente il privilegio di fare scalo per ragioni non commerciali, potrà esigere che
 dette imprese offrano un servizio commerciale conveniente nei punti in cui sono fatti
 detti scali.
-Tale esigenza non comporterà distinzione alcuna tra le imprese di trasporto aeree
-esercitate sulla stessa linea; essa terrà conto della capacità degli aeromobili e dovrà
+
 CS 13 601
 1
 Dal tetso originale inglese.
@@ -61,6 +61,8 @@ Dal tetso originale inglese.
 
 Aviazione civile internazionale
 
+Tale esigenza non comporterà distinzione alcuna tra le imprese di trasporto aeree
+esercitate sulla stessa linea; essa terrà conto della capacità degli aeromobili e dovrà
 essere applicata in modo; da non pregiudicare l’esercizio normale dei servizi aerei
 internazionali interessati o i diritti e gli obblighi di qualsiasi Stato contraente.
 Sezione 4.
@@ -170,7 +172,7 @@ Tali traduzioni, che fanno parimente fede, non sono mai state aperte alle firme.
 
 Aviazione civile internazionale
 
-Campo d'applicazione il 4 gennaio 20083
+Campo d’applicazione il 13 agosto 20133
 Stati partecipanti
 
 Ratifica
@@ -195,7 +197,7 @@ Belgio
 Benin
 Bhutan
 Bolivia
-Bosnia e Erzegovina
+Bosnia ed Erzegovina
 Brunei
 Bulgaria
 Burkina Faso
@@ -215,8 +217,6 @@ Croazia
 Cuba
 Danimarca
 Ecuador
-Egitto
-El Salvador
 
 17 maggio
 21 ottobre
@@ -333,8 +333,6 @@ El Salvador
 20 giugno
 1° dicembre
 28 luglio
-13 marzo
-1° giugno
 
 1997
 1999
@@ -347,8 +345,6 @@ El Salvador
 1947
 1948
 1983
-1947
-1945
 
 1° luglio
 20 dicembre
@@ -361,8 +357,6 @@ El Salvador
 20 giugno
 1° dicembre
 28 luglio
-13 marzo
-1° giugno
 
 1997
 1999
@@ -375,15 +369,15 @@ El Salvador
 1947
 1948
 1983
-1947
-1945
 
 3
 
 Entrata in vigore
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/eda/it/home/topics/intla/intrea/dbstv.html).
+RU 1972 793, 1976 660, 1981 1576, 1985 695, 1988 124 783, 1990 1568, 2005 1319,
+2008 103 e 2013 2719.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
+del DFAE (www.dfae.admin.ch/trattati).
 
 5
 
@@ -398,6 +392,8 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Egitto
+El Salvador
 Emirati Arabi Uniti
 Estonia
 Etiopia
@@ -406,6 +402,7 @@ Filippine*
 Finlandia
 Francia
 Gabon
+Georgia
 Germania*
 Giamaica
 Giappone
@@ -439,10 +436,9 @@ Malta
 Marocco
 Mauritania
 Maurizio
-Messico
-Moldova
-Monaco
 
+13 marzo
+1° giugno
 25 maggio
 16 agosto
 22 marzo
@@ -451,6 +447,7 @@ Monaco
 9 aprile
 24 giugno
 15 gennaio
+8 ottobre
 9 maggio
 18 ottobre
 20 ottobre
@@ -484,14 +481,13 @@ Monaco
 26 agosto
 11 maggio
 13 settembre
-25 giugno
-21 novembre
-3 gennaio
 
 6
 
 Entrata in vigore
 
+1947
+1945
 1972 A
 1995 A
 1945
@@ -500,6 +496,7 @@ Entrata in vigore
 1957
 1948
 1970
+2003
 1956
 1963
 1953
@@ -533,10 +530,9 @@ Entrata in vigore
 1957
 1979
 1971
-1946
-1994 A
-1996 A
 
+13 marzo
+1° giugno
 25 maggio
 16 agosto
 22 marzo
@@ -545,6 +541,7 @@ Entrata in vigore
 9 aprile
 24 giugno
 15 gennaio
+8 ottobre
 8 giugno
 18 ottobre
 20 ottobre
@@ -578,10 +575,9 @@ Entrata in vigore
 26 agosto
 11 maggio
 13 settembre
-25 giugno
-21 novembre
-3 gennaio
 
+1947
+1945
 1972
 1995
 1945
@@ -590,6 +586,7 @@ Entrata in vigore
 1957
 1948
 1970
+2003
 1956
 1963
 1953
@@ -623,9 +620,6 @@ Entrata in vigore
 1957
 1979
 1971
-1946
-1994
-1996
 
 0.748.111.2
 
@@ -638,6 +632,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Messico
+Moldova
+Monaco
+Mongolia
 Montenegro
 Nauru
 Nepal
@@ -655,8 +653,10 @@ Panama
 Paraguay
 Polonia
 Portogallo
+Qatar
 Rego Unito*
 Ruanda
+San Marino
 Seicelle
 Senegal
 Serbia
@@ -676,13 +676,11 @@ Swaziland
 Thailandia
 Togo
 Trinidad e Tobago
-Tunisia
-Turchia
-Ucraina
-Ungheria
-Uzbekistan
-Vanuatu
 
+25 giugno
+21 novembre
+3 gennaio
+15 aprile
 5 ottobre
 25 agosto
 23 novembre
@@ -700,8 +698,10 @@ Vanuatu
 27 luglio
 6 aprile
 1° settembre
+25 giugno
 31 maggio
 6 luglio
+29 giugno
 16 ottobre
 8 marzo
 10 luglio
@@ -721,15 +721,13 @@ Vanuatu
 6 marzo
 16 settembre
 13 aprile
-26 aprile
-6 giugno
-14 agosto
-15 gennaio
-17 febbraio
-14 gennaio
 
 Entrata in vigore
 
+1946
+1994 A
+1996 A
+2004
 2007 A
 1975 A
 1965
@@ -747,8 +745,10 @@ Entrata in vigore
 1945
 1945
 1959
+2008
 1945
 1964
+2007
 1979
 1961
 2002 S
@@ -768,13 +768,11 @@ Entrata in vigore
 1947
 1965 S
 1963
-1962
-1945
-1997 A
-1973 A
-1997 A
-1988
 
+25 giugno
+21 novembre
+3 gennaio
+15 aprile
 5 ottobre
 24 settembre
 23 novembre
@@ -792,8 +790,10 @@ Entrata in vigore
 27 luglio
 6 aprile
 1° settembre
+25 giugno
 31 maggio
 6 luglio
+29 giugno
 16 ottobre
 8 marzo
 13 gennaio
@@ -813,13 +813,11 @@ Entrata in vigore
 6 marzo
 27 aprile
 13 aprile
-26 aprile
-6 giugno
-14 agosto
-15 gennaio
-17 febbraio
-14 gennaio
 
+1946
+1994
+1996
+2004
 2007
 1975
 1965
@@ -837,8 +835,10 @@ Entrata in vigore
 1945
 1945
 1959
+2008
 1945
 1964
+2007
 1979
 1961
 2001
@@ -858,12 +858,6 @@ Entrata in vigore
 1947
 1960
 1963
-1962
-1945
-1997
-1973
-1997
-1988
 7
 
 0.748.111.2
@@ -877,29 +871,65 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Tunisia
+Turchia
+Ucraina
+Ungheria
+Uzbekistan
+Vanuatu
 Venezuela
 Zambia
+Zimbabwe
 
+26 aprile
+6 giugno
+14 agosto
+15 gennaio
+17 febbraio
+14 gennaio
 28 marzo
 13 ottobre
+29 febbraio
 
 *
 
 Entrata in vigore
 
+1962
+1945
+1997 A
+1973 A
+1997 A
+1988
 1946
 1965
+2008 A
 
+26 aprile
+6 giugno
+14 agosto
+15 gennaio
+17 febbraio
+14 gennaio
 28 marzo
 13 ottobre
+29 febbraio
 
+1962
+1945
+1997
+1973
+1997
+1988
 1946
 1965
+2008
 
 Riserve e dichiarazioni.
 Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi inglesi possono
-essere consultati sul sito internet degli Stati Uniti d’America, depositario per questa Convenzione: http://www.state.gov/s/l/c9841.htm oppure ottenuti presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+essere consultati sul sito internet degli Stati Uniti d’America, depositario per questa Convenzione: www.state.gov/documents/organization/22698.rtf oppure ottenuti presso la
+Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003
+Berna.
 a Dal 31 mag. 1945 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
 della dichiarazione cinese del 3 giu. 1997 la Conv. è applicabile dal 1° lug. 1997 anche alla
