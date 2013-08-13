@@ -4,8 +4,8 @@ sr: "946.231.16"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/43"
 title: "Ordinanza del 19 gennaio 2005 che istituisce provvedimenti nei confronti della Liberia"
 lang: "it"
-version: "2013-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20130419/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20130419-it-pdf-a.pdf"
+version: "2013-08-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/43/20130814/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-43-20130814-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ che istituisce provvedimenti nei confronti della Liberia
 
 946.231.16
 
-del 19 gennaio 2005 (Stato 19 aprile 2013)
+del 19 gennaio 2005 (Stato 14 agosto 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb);
@@ -275,6 +275,7 @@ Persone fisiche interessate dal divieto di entrata e di transito
 
 6
 
-Non pubblicato nella RU (vedi RU 2013 255 1223). È possibile ordinare il contenuto degli allegati
-presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarli al seguente
-indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (vedi RU 2013 255 1223 e 2709). È possibile ordinare il contenuto
+dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna oppure consultarlo
+al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica economica esterna > Sanzioni /
+Embarghi.
