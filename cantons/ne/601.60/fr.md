@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "601.60"
 title: "Arrêté concernant les relocalisations et l'aménagement des locaux des unités de l'administration cantonale"
 lang: "fr"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/59005/fr"
+version: "2013-08-14"
+source: "https://www.lexfind.ch/tolv/226142/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11173"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ concernant les relocalisations et l'aménagement
 des locaux des unités de l'administration cantonale
 
 Etat au
-1er août 2012
+14 août 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
@@ -63,39 +63,38 @@ Art. 33) 1Il est créé une commission du logement de l'administration (ci-aprè
 la commission).
 2
 
-La commission est présidée par le chef du Département de la gestion du
-territoire. En cas d’absence, la présidence est assurée par le secrétaire
-général du Département.
+La commission est présidée par la cheffe ou le chef du Département des
+finances et de la santé.
 3
 
 Elle est composée:
-o
 
-FO 2006 N 19
-1)
-RSN 151.10
-2)
-RSN 601
-3)
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) et A du 15 août 2012 (FO 2012 N°
-33 avec effet rétroactif au 1er août 2012.
+FO 2006 No 19
+1) RSN 151.10
+2) RSN 601
+3) Teneur selon A du 10 décembre 2007 (FO 2007 N° 94), A du 15 août 2012 (FO 2012 N° 33)
+avec effet rétroactif au 1er août 2012 et A du 14 août 2013 (FO 2013 N° 31) avec effet
+immédiat
 
 1
 
 601.60
-- de la ou du chef-fe du service des bâtiments de l’Etat;
-- de la ou du chef-fe du domaine immobilier du service des bâtiments de
+a) de la secrétaire générale ou du secrétaire général du Département des
+finances et de la santé;
+b) de la cheffe ou du chef du service des bâtiments de l'Etat;
+c) de la cheffe ou du chef du domaine immobilier du service des bâtiments de
 l'Etat;
-- de la ou du chef-fe de l'office d'organisation;
-- de la ou du responsable des télécommunications (administrateur système)
-du service informatique de l'Entité neuchâteloise;
-- d’un-e des collaborateurs-trices du service des achats, de la logistique et
-des imprimés;
-- d'un-e des collaborateurs-trices technique du service des bâtiments.
-4
-
+d) de la cheffe ou du chef de l'office d'organisation;
+e) de la responsable ou du responsable des télécommunications
+(administrateur système) du service informatique de l'Entité neuchâteloise;
+f) d'une des collaboratrices ou d'un des collaborateurs du service des achats,
+de la logistique et des imprimés;
+g) d'une des collaboratrices ou d'un des collaborateurs technique du service
+des bâtiments.
 Le service des bâtiments de l’Etat assume le secrétariat de la commission
 ainsi que la préparation et le suivi des décisions prises par la commission.
+4
+
 Compétences
 
 Art. 4 1La commission assure la planification et la coordination d'ensemble
@@ -137,52 +136,50 @@ en relation avec l'exécution du présent arrêté.
 La commission rencontre régulièrement les secrétaires généraux-ales des
 départements et de la chancellerie.
 
+2
+
+601.60
 CHAPITRE 4
 Financement et travaux
 Inscription
 budgétaire
 
 Art. 6
-2
 
 1
 
 Les dépenses ordinaires sont prévues au budget de l'Etat.
 
+2
+
 Les dépenses imprévisibles font l'objet de demandes de crédits
 complémentaires ou supplémentaires et sont présentées par les chef-fes de
 départements concernés.
-
-2
-
-601.60
 Comptabilisation
 
-Art. 7 Les dépenses sont engagées par le service des bâtiments ou la
-gérance des immeubles et inscrites dans le compte de fonctionnement du
-service des bâtiments à la rubrique "aménagement de locaux". Les demandes
-générant des coûts supérieurs à 100.000 francs sont inscrites au compte des
-investissements.
+Art. 74) Les dépenses sont engagées par le service des bâtiments et inscrites
+dans le compte de fonctionnement du service des bâtiments à la rubrique
+"aménagement de locaux". Les demandes générant des coûts supérieurs à
+100.000 francs sont inscrites au compte des investissements.
 
 Travaux
 
-Art. 84) Les travaux sont exécutés sous la direction et la surveillance du
+Art. 85) Les travaux sont exécutés sous la direction et la surveillance du
 service des bâtiments de l'Etat, avec l’appui du service informatique de l'Entité
 neuchâteloise et en collaboration avec le service concerné.
 
 Surfaces louées
 
-Art. 95) 1Toute demande de location de surfaces supplémentaires dans des
+Art. 96) 1Toute demande de location de surfaces supplémentaires dans des
 immeubles loués à des tiers est gérée par la commission.
 2
 
 Les locaux de l'Etat ne peuvent pas être loués à des tiers sans l'avis de la
 commission.
-3Les baux à
+3
 
-loyer sont signés par le chef du Département de la gestion du
-
-territoire.
+Les baux à loyer sont signés par la cheffe ou le chef du Département des
+finances et de la santé.
 
 CHAPITRE 5
 Dispositions finales
@@ -190,13 +187,13 @@ Abrogation
 
 Art. 10 Le présent arrêté abroge l'arrêté concernant les demandes de
 location et d'ameublement des services de l'administration cantonale, du
-28 juin 20006).
+28 juin 20007).
 
 Exécution, entrée
 en vigueur et
 publication
 
-Art. 117) 1Le Département de la gestion du territoire est chargé de
+Art. 118) 1Le Département des finances et de la santé est chargé de
 l'application du présent arrêté.
 2
 
@@ -208,16 +205,20 @@ Il sera publié dans la Feuille officielle et inséré au Recueil de la législa
 neuchâteloise.
 
 4)
-
 5)
-6)
-7)
 
+6)
+
+7)
+8)
+
+Teneur selon A 14 août 2013 (FO 2013 N° 31) avec effet immédiat
 Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) et A du 15 août 2012 (FO 2012 N°
-33 avec effet rétroactif au 1er août 2012.
-er
-Teneur selon A du 15 août 2012 (FO 2012 N° 33 avec effet rétroactif au 1 août 2012.
+33) avec effet rétroactif au 1er août 2012
+Teneur selon A du 15 août 2012 (FO 2012 N° 33) avec effet rétroactif au 1er août 2012 et A
+14 août 2013 (FO 2013 N° 31) avec effet immédiat
 FO 2000 N° 50
-Teneur selon A du 15 août 2012 (FO 2012 N° 33 avec effet rétroactif au 1er août 2012.
+Teneur selon A du 15 août 2012 (FO 2012 N° 33) avec effet rétroactif au 1er août 2012 et A
+14 août 2013 (FO 2013 N° 31) avec effet immédiat
 
 3
