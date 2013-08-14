@@ -4,8 +4,8 @@ sr: "0.515.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/375_387_405"
 title: "Protokoll vom 17. Juni 1925 über das Verbot der Verwendung von erstickenden, giftigen oder ähnlichen Gasen sowie von bakteriologischen Mitteln im Kriege"
 lang: "de"
-version: "2009-10-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/375_387_405/20091009/de/pdf-a/fedlex-data-admin-ch-eli-cc-48-375_387_405-20091009-de-pdf-a.pdf"
+version: "2013-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/375_387_405/20130815/de/pdf-a/fedlex-data-admin-ch-eli-cc-48-375_387_405-20130815-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 17. März 19322
 Schweizerische Ratifikationsurkunde hinterlegt am 12. Juli 1932
 In Kraft getreten für die Schweiz am 12. Juli 1932
 
-(Stand am 9. Oktober 2009)
+(Stand am 15. August 2013)
 
 In der Erwägung, dass der Gebrauch von erstickenden, giftigen oder ähnlichen
 Gasen sowie von allen derartigen Flüssigkeiten, Stoffen oder Verfahrensarten im
@@ -78,7 +78,7 @@ Geschehen zu Genf, in einer einzigen Ausfertigung, am siebzehnten Juni eintausen
 Verbot der Verwendung von erstickenden und giftigen Gasen
 sowie von bakteriologischen Mitteln
 
-Geltungsbereich am 9. Oktober 20093
+Geltungsbereich am 15. August 20133
 Vertragsstaaten
 
 Ratifikation
@@ -117,14 +117,11 @@ Dänemark
 Deutschland
 Dominikanische Republik
 Ecuador
+El Salvador
 Estland
 Fidschi
 Finnland
 Frankreich
-Gambia
-Ghana
-Grenada
-Griechenland
 
 2. September 1986 B
 6. Dezember 1928
@@ -174,6 +171,8 @@ Griechenland
 1929
 4. Dezember 1970 B
 10. September 1970 B
+12. Januar
+2010 B
 28. August
 1931
 21. März
@@ -182,13 +181,6 @@ Griechenland
 1929
 9. Mai
 1926
-5. November 1966 N
-2. Mai
-1967 B
-20. Mai
-1989 N
-30. Mai
-1931
 
 9. Dezember 1986
 6. Dezember 1928
@@ -237,6 +229,8 @@ Griechenland
 1929
 8. Dezember 1970
 16. September 1970
+12. Januar
+2010
 28. August
 1931
 10. Oktober
@@ -245,19 +239,13 @@ Griechenland
 1929
 9. Mai
 1926
-18. Februar
-1965
-3. Mai
-1967
-20. Mai
-1989
-30. Mai
-1931
 
 3
 
+AS 1969 1229, 1972 1571, 1979 959, 1982 1317, 1983 1197, 1986 717, 1987 1014,
+1990 1759, 1991 1032, 2005 1209, 2010 27 und 2013 2785.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 3
 
@@ -273,13 +261,17 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Gambia
+Ghana
+Grenada
+Griechenland
 Guatemala
 Guinea-Bissau
 Indien*
 Indonesien
 Irak*
 Iran
-Irland*
+Irland
 Island
 Israel*
 Italien
@@ -313,11 +305,14 @@ Malaysia
 Malediven
 Malta
 Marokko
-Mauritius
-Mexiko
-Monaco
-Mongolei*
 
+5. November 1966 N
+2. Mai
+1967 B
+20. Mai
+1989 N
+30. Mai
+1931
 3. Mai
 1983 B
 20. Mai
@@ -386,12 +381,15 @@ Mongolei*
 1970 N
 7. Oktober
 1970 B
-23. Dezember 1970 N
-15. März
-1932 B
-15. Dezember 1966 B
-26. November 1968 B
 
+18. Februar
+1965
+3. Mai
+1967
+20. Mai
+1989
+30. Mai
+1931
 3. Mai
 1983
 20. Mai
@@ -460,13 +458,6 @@ Mongolei*
 21. September 1964
 13. Oktober
 1970
-12. März
-1968
-15. März
-1932
-6. Januar
-1967
-6. Dezember 1968
 
 4
 
@@ -483,12 +474,20 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Mauritius
+Mexiko
+Moldau
+Monaco
+Mongolei
 Nepal
-Neuseeland*
+Neuseeland
 Nicaragua
 Niederlande
-Niederländische Antillen
 Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria*
 Norwegen
@@ -500,15 +499,11 @@ Paraguay
 Peru
 Philippinen
 Polen
-Portugal*
+Portugal
 Ruanda
 Rumänien
 Russland
 Salomoninseln
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die
-Grenadinen
 Saudi-Arabien
 Schweden
 Schweiz
@@ -519,14 +514,17 @@ Slowakei
 Slowenien
 Spanien
 Sri Lanka
-Südafrika
-Sudan
-Swasiland
-Syrien*
-Tansania
-Thailand
-Togo
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
 
+23. Dezember 1970 N
+15. März
+1932 B
+31. Januar
+2011 B
+15. Dezember 1966 B
+26. November 1968 B
 7. Mai
 1969 B
 22. Januar
@@ -535,6 +533,33 @@ Togo
 1990
 31. Oktober
 1930
+31. Oktober
+1930
+31. Oktober
+1930
+
+12. März
+1968
+15. März
+1932
+31. Januar
+2011
+6. Januar
+1967
+6. Dezember 1968
+9. Mai
+1969
+24. Mai
+1930
+5. Oktober
+1990
+31. Oktober
+1930
+31. Oktober
+1930
+31. Oktober
+1930
+
 31. Oktober
 1930
 31. Oktober
@@ -569,18 +594,31 @@ Togo
 1928 B
 1. Juni
 1981 N
+25. Januar
+1971 B
+25. April
+1930
+12. Juli
+1932
+15. Juni
+1977 B
+12. April
+1929
+20. Februar
+1967 B
+30. Juni
+1997 N
+8. April
+2008 B
+22. August
+1929
+18. Dezember 1953 B
 26. Oktober
 1989 B
 5. Dezember 1988 N
+23. April
+1999 N
 
-9. Mai
-1969
-24. Mai
-1930
-5. Oktober
-1990
-31. Oktober
-1930
 31. Oktober
 1930
 31. Oktober
@@ -615,45 +653,6 @@ Togo
 1928
 7. Juli
 1978
-15. November 1989
-22. Februar
-1979
-
-23. April
-1999 N
-25. Januar
-1971 B
-25. April
-1930
-12. Juli
-1932
-15. Juni
-1977 B
-12. April
-1929
-20. Februar
-1967 B
-30. Juni
-1997 N
-8. April
-2008 B
-22. August
-1929
-18. Dezember 1953 B
-22. Januar
-1930 B
-17. Dezember 1980 B
-23. Juli
-1991 B
-29. November 1968 B
-26. März
-1963 B
-6. Juni
-1931
-18. November 1970 B
-
-8. Mai
-1999
 27. Januar
 1971
 25. April
@@ -674,18 +673,11 @@ Togo
 1929
 3. Februar
 1954
-24. Mai
-1930
-17. Dezember 1980
-23. Juli
-1991
-17. Dezember 1968
-22. April
-1963
-6. Juni
-1931
-5. April
-1971
+15. November 1989
+22. Februar
+1979
+8. Mai
+1999
 5
 
 0.515.105
@@ -700,6 +692,13 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Südafrika
+Sudan
+Swasiland
+Syrien*
+Tansania
+Thailand
+Togo
 Tonga
 Trinidad und Tobago
 Tschechische Republik
@@ -717,6 +716,17 @@ Vietnam*
 Zentralafrikanische Republik
 Zypern
 
+22. Januar
+1930 B
+17. Dezember 1980 B
+23. Juli
+1991 B
+29. November 1968 B
+26. März
+1963 B
+6. Juni
+1931
+18. November 1970 B
 19. Juli
 1971 N
 24. November 1970 N
@@ -728,7 +738,7 @@ Zypern
 14. April
 1965 B
 7. August
-2003
+2003 N
 27. August
 1952 B
 12. April
@@ -746,6 +756,18 @@ Zypern
 1970 B
 29. November 1966 N
 
+24. Mai
+1930
+17. Dezember 1980
+23. Juli
+1991
+17. Dezember 1968
+22. April
+1963
+6. Juni
+1931
+5. April
+1971
 4. Juni
 1970
 31. August
