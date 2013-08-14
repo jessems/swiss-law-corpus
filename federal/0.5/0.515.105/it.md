@@ -4,8 +4,8 @@ sr: "0.515.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/375_387_405"
 title: "Protocollo del 17 giugno 1925 concernente la proibizione di usare in guerra gas asfissianti, tossici o simili e mezzi batteriologici"
 lang: "it"
-version: "2009-10-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/375_387_405/20091009/it/pdf-a/fedlex-data-admin-ch-eli-cc-48-375_387_405-20091009-it-pdf-a.pdf"
+version: "2013-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/375_387_405/20130815/it/pdf-a/fedlex-data-admin-ch-eli-cc-48-375_387_405-20130815-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 17 marzo 19322
 Istrumento di ratificazione depositato dalla Svizzera il 12 luglio 1932
 Entrato in vigore per la Svizzera il 12 luglio 1932
 
-(Stato 9 ottobre 2009)
+(Stato 15 agosto 2013)
 
 I plenipotenziari sottoscritti a nome dei loro rispettivi Governi:
 considerando che l’uso in guerra dei gas asfissianti, tossici o simili, nonché di tutti i
@@ -31,8 +31,8 @@ considerando che il divieto di quest’uso è stato inserito in trattati di cui 
 maggior numero delle Potenze del mondo;
 allo scopo di fare universalmente riconoscere come incorporata nel diritto internazionale questa proibizione, la quale si impone alla coscienza e alla pratica delle
 nazioni,
-dichiarano.
-Che le Alte Parti Contraenti, per quanto esse non siano già Parte di trattati che
+dichiarano:
+che le Alte Parti Contraenti, per quanto esse non siano già Parte di trattati che
 proibiscono quest’uso, riconoscono questa proibizione, accettano d’estendere la
 proibizione di quest’uso ai mezzi di guerra batteriologica e convengono di considerarsi vincolate fra esse ai termini di questa dichiarazione.
 Le Alte Parti Contraenti faranno tutti i loro sforzi per indurre gli altri Stati ad aderire al
@@ -72,7 +72,7 @@ Fatto a Ginevra, in un solo esemplare, il diciassette giugno mille novecento ven
 
 Proibizione di gas tossici e di mezzi batteriologici
 
-Campo di applicazione il 9 ottobre 20093
+Campo di applicazione il 15 agosto 20133
 Stati partecipanti
 
 Ratifica
@@ -117,8 +117,6 @@ Côte d'Ivoire
 Croazia
 Cuba
 Danimarca
-Dominicana, Repubblica
-Ecuador
 
 2 settembre
 12 dicembre
@@ -157,8 +155,6 @@ Ecuador
 18 dicembre
 24 maggio
 5 maggio
-4 dicembre
-10 settembre
 
 3
 
@@ -201,8 +197,6 @@ Entrata in vigore
 2006 A
 1966 A
 1930
-1970 A
-1970 A
 
 9 dicembre 1986
 20 dicembre 1989
@@ -267,11 +261,11 @@ Entrata in vigore
 1966
 5 maggio
 1930
-8 dicembre 1970
-16 settembre 1970
 
+RU 1969 1248, 1972 1774, 1979 959, 1982 1317, 1983 1197, 1986 717, 1987 1014,
+1990 1759, 1991 1032, 2005 1209, 2010 27 e 2013 2785.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE
-(http://www.dfae.admin.ch/trattati).
+(www.dfae.admin.ch/trattati).
 
 3
 
@@ -286,7 +280,10 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Dominicana, Repubblica
+Ecuador
 Egitto
+El Salvador
 Estonia
 Etiopia
 Figi
@@ -308,7 +305,7 @@ India*
 Indonesia
 Iran
 Iraq*
-Irlanda*
+Irlanda
 Islanda
 Israele*
 Italia
@@ -327,11 +324,11 @@ Madagascar
 Malawi
 Malaysia
 Maldive
-Malta
-Marocco
-Maurizio
 
+4 dicembre
+10 settembre
 6 dicembre
+12 gennaio
 28 agosto
 20 settembre
 21 marzo
@@ -372,15 +369,15 @@ Maurizio
 4 settembre
 7 dicembre
 27 dicembre
-9 ottobre
-7 ottobre
-23 dicembre
 
 4
 
 Entrata in vigore
 
+1970 A
+1970 A
 1928
+2010 A
 1931
 1935
 1973 S
@@ -421,11 +418,11 @@ Entrata in vigore
 1970 A
 1970 A
 1966 A
-1970 S
-1970 A
-1970 S
 
+8 dicembre
+16 settembre
 6 dicembre
+12 gennaio
 28 agosto
 20 settembre
 10 ottobre
@@ -466,11 +463,11 @@ Entrata in vigore
 14 settembre
 10 dicembre
 6 gennaio
-21 settembre
-13 ottobre
-12 marzo
 
+1970
+1970
 1928
+2010
 1931
 1935
 1970
@@ -511,9 +508,6 @@ Entrata in vigore
 1970
 1970
 1967
-1964
-1970
-1968
 
 0.515.105
 
@@ -526,99 +520,100 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Messico
-Monaco
-Mongolia*
-Nepal
-Nicaragua
-Niger
-Nigeria*
-Norvegia
-Nuova Zelanda*
-Paesi Bassi
-Antille olandesi
-Aruba
-Pakistan
-Panama
-Papua Nuova Guinea*
-Paraguay
-Perù
-Polonia
-Portogallo*
-Qatar
-Regno Unito*
-Rep. Centrafricana
-Romania
-Ruanda
-Russia
-Saint Kitts e Nevis
-Saint Lucia
-Saint Vincent e Grenadine
-Salomone, Isole
-Senegal
-Serbia
-Sierra Leone
-Siria*
-Slovacchia
-Slovenia
-Spagna
-Sri Lanka
-Stati Uniti*
-Sudafrica
-Sudan
-Svezia
-Svizzera
-Swaziland
-Tanzania
-
-15 marzo
-15 dicembre
-26 novembre
-7 maggio
-5 ottobre
-5 aprile
+Malta
 9 ottobre
-27 luglio
-22 gennaio
-31 ottobre
-31 ottobre
-31 ottobre
-13 aprile
+Marocco
+7 ottobre
+Maurizio
+23 dicembre
+Messico
+15 marzo
+Moldova
+31 gennaio
+Monaco
+15 dicembre
+Mongolia
 26 novembre
-2 settembre
-22 ottobre
-5 giugno
-4 febbraio
-1° luglio
-16 settembre
-9 aprile
-30 luglio
-23 agosto
-21 marzo
+Nepal
+7 maggio
+Nicaragua
+5 ottobre
+Niger
 5 aprile
-26 ottobre
-5 dicembre
-23 aprile
-1° giugno
-15 giugno
-12 aprile
-20 febbraio
-29 novembre
-30 giugno
-8 aprile
-22 agosto
-18 dicembre
-10 aprile
+Nigeria*
+9 ottobre
+Norvegia
+27 luglio
+Nuova Zelanda
 22 gennaio
-17 dicembre
-25 aprile
-12 luglio
-23 luglio
-26 marzo
+Paesi Bassi
+31 ottobre
+Aruba
+31 ottobre
+Curaçao
+31 ottobre
+Parte caraibica
+(Bonaire, Sant’Eustachio e Saba) 31 ottobre
+Sint Maarten
+31 ottobre
+Pakistan
+13 aprile
+Panama
+26 novembre
+Papua Nuova Guinea*
+2 settembre
+Paraguay
+22 ottobre
+Perù
+5 giugno
+Polonia
+4 febbraio
+Portogallo
+1° luglio
+Qatar
+16 settembre
+Regno Unito*
+9 aprile
+Rep. Centrafricana
+30 luglio
+Romania
+23 agosto
+Ruanda
+21 marzo
+Russia
+5 aprile
+Saint Kitts e Nevis
+26 ottobre
+Saint Lucia
+5 dicembre
+Saint Vincent e Grenadine
+23 aprile
+Salomone, Isole
+1° giugno
+Senegal
+15 giugno
+Serbia
+12 aprile
+Sierra Leone
+20 febbraio
+Siria*
+29 novembre
+Slovacchia
+30 giugno
+Slovenia
+8 aprile
+Spagna
+22 agosto
+Sri Lanka
+18 dicembre
 
 Entrata in vigore
 
+1970 S
+1970 A
+1970 S
 1932 A
+2011 A
 1966 A
 1968 A
 1969 A
@@ -628,6 +623,43 @@ Entrata in vigore
 1932
 1930 A
 1930
+1930
+1930
+
+21 settembre
+13 ottobre
+12 marzo
+15 marzo
+31 gennaio
+6 gennaio
+6 dicembre
+9 maggio
+5 ottobre
+3 agosto
+15 ottobre
+27 luglio
+24 maggio
+31 ottobre
+31 ottobre
+31 ottobre
+
+1964
+1970
+1968
+1932
+2011
+1967
+1968
+1969
+1990
+1960
+1968
+1932
+1930
+1930
+1930
+1930
+
 1930
 1930
 1960 S
@@ -655,24 +687,7 @@ Entrata in vigore
 2008 A
 1929
 1953 A
-1975
-1930 A
-1980 A
-1930
-1932
-1991 A
-1963 A
 
-15 marzo
-6 gennaio
-6 dicembre
-9 maggio
-5 ottobre
-3 agosto
-15 ottobre
-27 luglio
-24 maggio
-31 ottobre
 31 ottobre
 31 ottobre
 15 agosto
@@ -700,24 +715,7 @@ Entrata in vigore
 8 aprile
 22 agosto
 3 febbraio
-10 aprile
-24 maggio
-17 dicembre
-25 aprile
-12 luglio
-23 luglio
-22 aprile
 
-1932
-1967
-1968
-1969
-1990
-1960
-1968
-1932
-1930
-1930
 1930
 1930
 1947
@@ -745,13 +743,6 @@ Entrata in vigore
 2008
 1929
 1954
-1975
-1930
-1980
-1930
-1932
-1991
-1963
 5
 
 0.515.105
@@ -765,6 +756,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Stati Uniti*
+Sudafrica
+Sudan
+Svezia
+Svizzera
+Swaziland
+Tanzania
 Thailandia
 Togo
 Tonga
@@ -779,6 +777,13 @@ Venezuela
 Vietnam*
 Yemen
 
+10 aprile
+22 gennaio
+17 dicembre
+25 aprile
+12 luglio
+23 luglio
+26 marzo
 6 giugno
 18 novembre
 19 luglio
@@ -802,6 +807,13 @@ b
 
 Entrata in vigore
 
+1975
+1930 A
+1980 A
+1930
+1932
+1991 A
+1963 A
 1931
 1970 A
 1971 S
@@ -816,6 +828,13 @@ Entrata in vigore
 1980 A
 1971 A
 
+10 aprile
+24 maggio
+17 dicembre
+25 aprile
+12 luglio
+23 luglio
+22 aprile
 6 giugno
 5 aprile
 4 giugno
@@ -830,6 +849,13 @@ Entrata in vigore
 23 settembre
 17 marzo
 
+1975
+1930
+1980
+1930
+1932
+1991
+1963
 1931
 1971
 1970
@@ -852,4 +878,4 @@ internazionali, 3003 Berna.
 In base a una dichiarazione della Repubblica Popolare Cinese del 20 giu. 1997, la Conv. è
 applicabile dal 1° lug. 1997 alla Regione amministrativa speciale (RAS) di Hong Kong.
 In base a una dichiarazione della Repubblica Popolare Cinese del 13 dic. 19994, la Conv. è
-applicabile dal 20 dice. 1999 alla Regione amministrativa speciale (RAS) di Macao.
+applicabile dal 20 dic. 1999 alla Regione amministrativa speciale (RAS) di Macao.
