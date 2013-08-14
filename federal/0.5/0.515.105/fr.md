@@ -4,8 +4,8 @@ sr: "0.515.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/48/375_387_405"
 title: "Protocole du 17 juin 1925 concernant la prohibition d'emploi à la guerre de gaz asphyxiants, toxiques ou similaires et de moyens bactériologiques"
 lang: "fr"
-version: "2009-10-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/375_387_405/20091009/fr/pdf-a/fedlex-data-admin-ch-eli-cc-48-375_387_405-20091009-fr-pdf-a.pdf"
+version: "2013-08-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/48/375_387_405/20130815/fr/pdf-a/fedlex-data-admin-ch-eli-cc-48-375_387_405-20130815-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 17 mars 19321
 Instrument de ratification déposé par la Suisse le 12 juillet 1932
 Entré en vigueur pour la Suisse le 12 juillet 1932
 
-(Etat le 9 octobre 2009)
+(Etat le 15 août 2013)
 
 Les plénipotentiaires soussignés, au nom de leurs Gouvernements respectifs:
 Considérant que l’emploi à la guerre de gaz asphyxiants, toxiques ou similaires,
@@ -71,7 +71,7 @@ Fait à Genève, en un seul exemplaire, le dix-sept juin mil neuf cent vingt-cin
 
 Prohibition de gaz toxiques et de moyens bactériologiques
 
-Champ d’application le 9 octobre 20092
+Champ d’application le 15 août 20132
 Etats parties
 
 Ratification
@@ -116,8 +116,6 @@ Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
-Danemark
-Egypte
 
 2 septembre
 22 janvier
@@ -156,8 +154,6 @@ Egypte
 21 juillet
 18 décembre
 24 mai
-5 mai
-6 décembre
 
 2
 
@@ -200,8 +196,6 @@ Entrée en vigueur
 1970 A
 2006 A
 1966 A
-1930
-1928
 
 9 décembre
 24 mai
@@ -240,8 +234,6 @@ Entrée en vigueur
 27 juillet
 18 décembre
 24 juin
-5 mai
-6 décembre
 
 1986
 1930
@@ -280,11 +272,11 @@ Entrée en vigueur
 1970
 2006
 1966
-1930
-1928
 
+RO 1969 1245, 1972 1602, 1979 959, 1982 1317, 1983 1197, 1986 717, 1987 1014,
+1990 1759, 1991 1032, 2005 1209, 2010 27 et 2013 2785.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 3
 
@@ -299,6 +291,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Danemark
+Egypte
+El Salvador
 Equateur
 Espagne
 Estonie
@@ -319,7 +314,7 @@ Inde*
 Indonésie
 Iran
 Iraq*
-Irlande*
+Irlande
 Islande
 Israël*
 Italie
@@ -340,10 +335,10 @@ Luxembourg
 Madagascar
 Malaisie
 Malawi
-Maldives
-Malte
-Maroc
 
+5 mai
+6 décembre
+12 janvier
 10 septembre
 22 août
 28 août
@@ -385,14 +380,14 @@ Maroc
 1er juin
 7 décembre
 4 septembre
-27 décembre
-9 octobre
-7 octobre
 
 4
 
 Entrée en vigueur
 
+1930
+1928
+2010 A
 1970 A
 1929
 1931
@@ -434,10 +429,10 @@ Entrée en vigueur
 1967 A
 1970 A
 1970 A
-1966 A
-1970 S
-1970 A
 
+5 mai
+6 décembre
+12 janvier
 16 septembre
 22 août
 28 août
@@ -479,10 +474,10 @@ Entrée en vigueur
 2 août
 10 décembre
 14 septembre
-6 janvier
-21 septembre
-13 octobre
 
+1930
+1928
+2010
 1970
 1929
 1931
@@ -524,9 +519,6 @@ Entrée en vigueur
 1967
 1970
 1970
-1967
-1964
-1970
 
 0.515.105
 
@@ -539,28 +531,37 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Maldives
+Malte
+Maroc
 Maurice
 Mexique
+Moldova
 Monaco
-Mongolie*
+Mongolie
 Népal
 Nicaragua
 Niger
 Nigéria*
 Norvège
-Nouvelle-Zélande*
+Nouvelle-Zélande
 Ouganda
 Pakistan
 Panama
 Papouasie-Nouvelle-Guinée*
 Paraguay
 Pays-Bas
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Philippines
 Pologne
-Portugal*
+Portugal
 Qatar
 République centrafricaine
 République dominicaine
@@ -576,16 +577,13 @@ Salomon, Iles
 Sénégal
 Serbie
 Sierra Leone
-Slovaquie
-Slovénie
-Soudan
-Sri Lanka
-Suède
-Suisse
-Swaziland
 
+27 décembre
+9 octobre
+7 octobre
 23 décembre
 15 mars
+31 janvier
 15 décembre
 26 novembre
 7 mai
@@ -600,6 +598,78 @@ Swaziland
 2 septembre
 22 octobre
 31 octobre
+31 octobre
+31 octobre
+
+1966 A
+1970 S
+1970 A
+1970 S
+1932 A
+2011 A
+1966 A
+1968 A
+1969 A
+1990
+1967 S
+1968 A
+1932
+1930 A
+1965 A
+1960 S
+1970 A
+1980 S
+1933 A
+1930
+1930
+1930
+
+6 janvier
+21 septembre
+13 octobre
+12 mars
+15 mars
+31 janvier
+6 janvier
+6 décembre
+9 mai
+5 octobre
+3 août
+15 octobre
+27 juillet
+24 mai
+24 mai
+15 août
+4 décembre
+16 septembre
+22 octobre
+31 octobre
+31 octobre
+31 octobre
+
+1967
+1964
+1970
+1968
+1932
+2011
+1967
+1968
+1969
+1990
+1960
+1968
+1932
+1930
+1965
+1947
+1970
+1975
+1933
+1930
+1930
+1930
+
 31 octobre
 31 octobre
 5 juin
@@ -621,32 +691,7 @@ Swaziland
 15 juin
 12 avril
 20 février
-30 juin
-8 avril
-17 décembre
-18 décembre
-25 avril
-12 juillet
-23 juillet
 
-Entrée en vigueur
-
-1970 S
-1932 A
-1966 A
-1968 A
-1969 A
-1990
-1967 S
-1968 A
-1932
-1930 A
-1965 A
-1960 S
-1970 A
-1980 S
-1933 A
-1930
 1930
 1930
 1985 A
@@ -668,30 +713,7 @@ Entrée en vigueur
 1977 A
 1929
 1967 A
-1997 S
-2008 A
-1980 A
-1953 A
-1930
-1932
-1991 A
 
-12 mars
-15 mars
-6 janvier
-6 décembre
-9 mai
-5 octobre
-3 août
-15 octobre
-27 juillet
-24 mai
-24 mai
-15 août
-4 décembre
-16 septembre
-22 octobre
-31 octobre
 31 octobre
 31 octobre
 13 août
@@ -713,30 +735,7 @@ Entrée en vigueur
 20 juillet
 12 avril
 20 mars
-1er janvier
-8 avril
-17 décembre
-3 février
-25 avril
-12 juillet
-23 juillet
 
-1968
-1932
-1967
-1968
-1969
-1990
-1960
-1968
-1932
-1930
-1965
-1947
-1970
-1975
-1933
-1930
 1930
 1930
 1985
@@ -758,13 +757,6 @@ Entrée en vigueur
 1977
 1929
 1967
-1993
-2008
-1980
-1954
-1930
-1932
-1991
 5
 
 0.515.105
@@ -778,6 +770,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Slovaquie
+Slovénie
+Soudan
+Sri Lanka
+Suède
+Suisse
+Swaziland
 Syrie*
 Tanzanie
 Thaïlande
@@ -792,6 +791,13 @@ Venezuela
 Vietnam*
 Yémen
 
+30 juin
+8 avril
+17 décembre
+18 décembre
+25 avril
+12 juillet
+23 juillet
 29 novembre
 26 mars
 6 juin
@@ -816,6 +822,13 @@ b
 
 Entrée en vigueur
 
+1997 S
+2008 A
+1980 A
+1953 A
+1930
+1932
+1991 A
 1968 A
 1963 A
 1931
@@ -824,12 +837,19 @@ Entrée en vigueur
 1970 S
 1967 A
 1929
-2003
+2003 S
 1977
 1928
 1980 A
 1971 A
 
+1er janvier
+8 avril
+17 décembre
+3 février
+25 avril
+12 juillet
+23 juillet
 17 décembre
 22 avril
 6 juin
@@ -844,6 +864,13 @@ Entrée en vigueur
 23 septembre
 17 mars
 
+1993
+2008
+1980
+1954
+1930
+1932
+1991
 1968
 1963
 1931
@@ -860,7 +887,7 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet du Comité international de la
+anglais peuvent être consultés à l’adresse du site Internet du Comité international de la
 Croix-Rouge: www.icrc.org ou obtenus à la Direction du droit international public
 (DDIP), Section des traités internationaux, 3003 Berne.
 En vertu d’une déclaration de la République populaire de Chine du 20 juin 1997,
