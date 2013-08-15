@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130808/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130808-it-pdf-a.pdf"
+version: "2013-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130816/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130816-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 8 agosto 2013)
+del 16 maggio 2007 (Stato 16 agosto 2013)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -225,11 +225,11 @@ modificato in ultimo dal regolamento (UE) n. 519/2013,
 GU L 158 del 10.6.2013, pag. 74.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
-alla BSE di uno Stato membro, di un paese terzo o di una delle
-loro regioni sulla base del loro rischio di BSE, GU L 172 del
-30.6.2007, pag. 84;
-modificata in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+alla BSE di uno Stato membro, di un paese terzo o di una
+delle loro regioni sulla base del loro rischio di BSE, GU L 172
+del 30.6.2007, pag. 84;
+modificata in ultimo dalla decisione di esecuzione
+2013/429/UE, GU L 217 del 13.8.2013, pag. 37.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -242,10 +242,12 @@ stomaci, vesciche e intestini
 trattati destinati al consumo
 umano
 
-Decisione 2007/777/CE della Commissione, del 29 novembre 2007, che definisce le condizioni sanitarie e di polizia
-sanitaria nonché i modelli dei certificati per le importazioni da
-paesi terzi di prodotti a base di carne e stomaci, vesciche e
-intestini trattati destinati al consumo umano e abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007, pag. 49;
+Decisione 2007/777/CE della Commissione, del
+29 novembre 2007, che definisce le condizioni sanitarie e
+di polizia sanitaria nonché i modelli dei certificati per le
+importazioni da paesi terzi di prodotti a base di carne e stomaci, vesciche e intestini trattati destinati al consumo umano e
+abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007,
+pag. 49;
 modificata in ultimo dal regolamento (UE) n. 519/2013,
 GU L 158 del 10.6.2013, pag. 74.
 
@@ -260,8 +262,8 @@ dell’UFV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), del
 giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 29 nov. 2012 (RU 2012
 6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013 (RU 2013 1061), del 22 apr.
 2013 (RU 2013 1263), del 5 giu. 2013 (RU 2013 1755), del 26 giu. 2013 (RU 2013
-2129), del 15 lug. 2013 (RU 2013 2343 2413) e del 6 ago. 2013, in vigore dall’8 ago.
-2013 (RU 2013 2487).
+2129), del 15 lug. 2013 (RU 2013 2443), del 6 ago. 2013 (RU 2013 2487) e del
+14 ago. 2013, in vigore dal 16 ago. 2013 (RU 2013 2697).
 
 916.443.106
 
@@ -273,11 +275,11 @@ Testo normativo dell’UE
 
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
-alla BSE di uno Stato membro, di un paese terzo o di una delle
-loro regioni sulla base del loro rischio di BSE, GU L 172 del
-30.6.2007, pag. 84;
-modificata in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+alla BSE di uno Stato membro, di un paese terzo o di una
+delle loro regioni sulla base del loro rischio di BSE, GU L 172
+del 30.6.2007, pag. 84;
+modificata in ultimo dalla decisione di esecuzione
+2013/429/UE, GU L 217 del 13.8.2013, pag. 37.
 Decisione 2011/163/UE della Commissione, del
 16 marzo 2011, relativa all’approvazione dei piani presentati
 da paesi terzi a norma dell’articolo 29 della direttiva 96/23/CE
@@ -387,9 +389,9 @@ per le importazioni nell’Unione di determinati volatili e le
 relative condizioni di quarantena, versione della GU L 47 del
 20.2.2013, pag. 1.
 Decisione 2007/25/CE della Commissione, del
-22 dicembre 2006, relativa a talune misure di protezione contro
-l’influenza aviaria ad alta patogenicità e ai movimenti di
-volatili al seguito dei rispettivi proprietari all’interno della
+22 dicembre 2006, relativa a talune misure di protezione
+contro l’influenza aviaria ad alta patogenicità e ai movimenti
+di volatili al seguito dei rispettivi proprietari all’interno della
 Comunità, GU L 8 del 13.1.2007, pag. 29;
 modificata in ultimo dal regolamento (UE) n. 519/2013,
 GU L 158 del 10.6.2013, pag. 74.
@@ -450,8 +452,8 @@ Consiglio, del 21 ottobre 2009, recante norme sanitarie relative
 ai sottoprodotti di origine animale e ai prodotti derivati non
 destinati al consumo umano e che abroga il regolamento (CE)
 n. 1774/2002 (regolamento sui sottoprodotti di origine animale), GU L 300 del 14.11.2009, pag. 1;
-modificato in ultimo dalla direttiva 2010/63/UE, GU L 276 del
-20.10.2010, pag. 33.
+modificato in ultimo dalla direttiva 2010/63/UE, GU L 276
+del 20.10.2010, pag. 33.
 Regolamento (UE) n. 142/2011 della Commissione, del
 25 febbraio 2011, recante disposizioni di applicazione del
 regolamento (CE) n. 1069/2009 del Parlamento europeo e del
@@ -464,11 +466,11 @@ modificato in ultimo dal regolamento (UE) n. 294/2013,
 GU L 98 del 6.4.2013, pag. 1.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
-alla BSE di uno Stato membro, di un paese terzo o di una delle
-loro regioni sulla base del loro rischio di BSE, GU L 172 del
-30.6.2007, pag. 84;
-modificata in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+alla BSE di uno Stato membro, di un paese terzo o di una
+delle loro regioni sulla base del loro rischio di BSE, GU L 172
+del 30.6.2007, pag. 84;
+modificata in ultimo dalla decisione di esecuzione
+2013/429/UE, GU L 217 del 13.8.2013, pag. 37.
 
 14. latte e prodotti a base
 di latte
@@ -986,8 +988,8 @@ GU L 158 del 10.6.2013, pag. 74.
 animale
 
 Regolamento (CE) n. 999/2001 del Parlamento europeo e
-del Consiglio, del 22 maggio 2001, recante disposizioni per la
-prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001,
+del Consiglio, del 22 maggio 2001, recante disposizioni per
+la prevenzione, il controllo e l’eradicazione di alcune encefalopatie spongiformi trasmissibili, GU L 147 del 31.5.2001,
 pag. 1;
 modificato in ultimo dal regolamento (UE) n. 630/2013,
 GU L 179 del 29.6.2013, pag. 60.
@@ -997,7 +999,7 @@ di certificazione veterinaria per l’importazione di involucri
 di origine animale da paesi terzi, GU L 285 dell’1.11.2003,
 pag. 38;
 modificata in ultimo dalla decisione 2004/414/CE, GU L 151
-del 30.4.2004, pag. 64.
+del 30.4.2004, pag. 65.
 
 14
 
@@ -1011,11 +1013,11 @@ Testo normativo dell’UE
 
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
-alla BSE di uno Stato membro, di un paese terzo o di una delle
-loro regioni sulla base del loro rischio di BSE, GU L 172 del
-30.6.2007, pag. 84;
-modificata in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+alla BSE di uno Stato membro, di un paese terzo o di una
+delle loro regioni sulla base del loro rischio di BSE, GU L 172
+del 30.6.2007, pag. 84;
+modificata in ultimo dalla decisione di esecuzione
+2013/429/UE, GU L 217 del 13.8.2013, pag. 37.
 21. sottoprodotti di origine
 animale
 
