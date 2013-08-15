@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2013-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130808/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130808-de-pdf-a.pdf"
+version: "2013-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130816/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130816-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 8. August 2013)
+vom 16. Mai 2007 (Stand am 16. August 2013)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -207,13 +207,13 @@ EU-Erlass
 
 1. lebende Paarhufer,
 Unpaarhufer (ohne Equiden) und Rüsseltiere;
-frisches Fleisch von Paarhufern, Unpaarhufern, Equiden und Rüsseltieren;
+frisches Fleisch von Paarhufern, Unpaarhufern,
+Equiden und Rüsseltieren;
 Bienen und Hummeln
 
 Verordnung (EU) Nr. 206/2010 der Kommission vom
 12. März 2010 zur Erstellung von Listen der Drittländer,
-Gebiete und Teile davon, aus denen das Verbringen bestimmter
-Tiere und bestimmten frischen Fleisches in die Europäische
+Gebiete und Teile davon, aus denen das Verbringen bestimmter Tiere und bestimmten frischen Fleisches in die Europäische
 Union zulässig ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 73 vom 20.3.2010, S. 1;
 zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
@@ -221,8 +221,8 @@ ABl. L 158 vom 10.6.2013, S. 74.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
 BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/429/EU,
+ABl. L 217 vom 13.8.2013, S. 37.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
@@ -235,9 +235,9 @@ behandelte Mägen, Blasen
 und Därme für den menschlichen Verzehr
 
 Entscheidung 2007/777/EG der Kommission vom
-29. November
-2007 zur Festlegung der Tiergesundheits- und Hygienebedingungen und der Musterveterinärbescheinigungen für die
-Einfuhr bestimmter Fleischerzeugnisse und behandelter
+29. November 2007 zur Festlegung der Tiergesundheits- und
+Hygienebedingungen und der Musterveterinärbescheinigungen
+für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
 Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
@@ -256,8 +256,8 @@ I der V des BVET vom 29. März 2012 (AS 2012 1607), vom 16. Mai 2012 (AS 2012
 Nov. 2012 (AS 2012 6883), Ziff. I der V des BVET vom 28. Febr. 2013 (AS 2013 801),
 vom 26. März 2013 (AS 2013 1061), Ziff. I Abs. 1 der V des BVET vom 22. April 2013
 (AS 2013 1263), Ziff. I der V des BVET vom 5. Juni 2013 (AS 2013 1755), vom 26. Juni
-2013 (AS 2013 2129), vom 15. Juli 2013 (AS 2013 2343 2413) und vom 6. Aug. 2013, in
-Kraft seit 8. Aug. 2013 (AS 2013 2487).
+2013 (AS 2013 2129), vom 15. Juli 2013 (AS 2013 2343), vom 6. Aug. 2013 (AS 2013
+2487) und vom 14. Aug. 2013, in Kraft seit 16. Aug. 2013 (AS 2013 2697).
 
 916.443.106
 
@@ -269,8 +269,8 @@ EU-Erlass
 
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSERisiko, ABl. L 172 vom 30.6.2007, S. 84;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/429/EU,
+ABl. L 217 vom 13.8.2013, S. 37.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
@@ -443,20 +443,23 @@ für nicht für den menschlichen Verzehr bestimmte tierische
 Nebenprodukte und zur Aufhebung der Verordnung (EG)
 Nr. 1774/2002 (Verordnung über tierische Nebenprodukte),
 ABl. L 300 vom 14.11.2009, S. 1;
-zuletzt geändert durch Richtlinie 2010/63/EU, ABl. L 276
-vom 20.10.2010, S. 33.
-Verordnung (EU) Nr. 142/2011 der Kommission vom 25. Februar 2011 zur Durchführung der Verordnung (EG) Nr. 1069/
-2009 des Europäischen Parlaments und des Rates mit Hygienevorschriften für nicht für den menschlichen Verzehr bestimmte tierische Nebenprodukte sowie zur Durchführung der
-Richtlinie 97/78/EG des Rates hinsichtlich bestimmter gemäss
-der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren, ABl. L 54 vom 26.2.2011, S.
-1;
+zuletzt geändert durch Richtlinie 2010/63/EU, ABl. L 276 vom
+20.10.2010, S. 33.
+Verordnung (EU) Nr. 142/2011 der Kommission vom
+25. Februar 2011 zur Durchführung der Verordnung (EG)
+Nr. 1069/ 2009 des Europäischen Parlaments und des Rates mit
+Hygienevorschriften für nicht für den menschlichen Verzehr
+bestimmte tierische Nebenprodukte sowie zur Durchführung
+der Richtlinie 97/78/EG des Rates hinsichtlich
+bestimmter gemäss der genannten Richtlinie von Veterinärkontrollen an der Grenze befreiter Proben und Waren,
+ABl. L 54 vom 26.2.2011, S. 1;
 zuletzt geändert durch Verordnung (EU) Nr. 294/2013,
 ABl. L 98 vom 6.4.2013, S. 1.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
 BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/429/EU,
+ABl. L 217 vom 13.8.2013, S. 37.
 
 14. Milch und Milcherzeugnisse
 
@@ -724,7 +727,8 @@ des Rates aufgeführten Gebiete, Fassung gemäss ABl. L 32 vom
 
 Entscheidung 92/260/EWG der Kommission vom
 10. April 1992 über die tierseuchenrechtlichen Bedingungen
-und die Beurkundung für die zeitweilige Zulassung registrierter Pferde, ABl. L 130 vom 15.5.1992, S. 67;
+und die Beurkundung für die zeitweilige Zulassung registrierter
+Pferde, ABl. L 130 vom 15.5.1992, S. 67;
 zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
 ABl. L 158 vom 10.6.2013, S. 74.
 Entscheidung 2008/698/EG der Kommission vom
@@ -993,9 +997,10 @@ Kategorie
 EU-Erlass
 
 Entscheidung 2007/453/EG der Kommission vom
-29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem BSERisiko, ABl. L 172 vom 30.6.2007, S. 84;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
+BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
+zuletzt geändert durch Durchführungsbeschluss 2013/429/EU,
+ABl. L 217 vom 13.8.2013, S. 37.
 21. tierische Nebenprodukte
 
 Verordnung (EG) Nr. 1069/2009 des Europäischen Parlaments
