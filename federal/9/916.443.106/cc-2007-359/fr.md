@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-08-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130808/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130808-fr-pdf-a.pdf"
+version: "2013-08-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130816/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130816-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 8 août 2013)
+du 16 mai 2007 (Etat le 16 août 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -230,8 +230,8 @@ Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/429/UE, JO L 217 du 13.8.2013, p. 37.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
@@ -264,8 +264,9 @@ ch. I des O de l’OVF du 29 mars 2012 (RO 2012 1607), du 16 mai 2012 (RO 2012 2
 du 11 juin 2012 (RO 2012 3469), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du
 28 fév. 2013 (RO 2013 801), du 26 mars 2013 (RO 2013 1061), le ch. I al. 1 de l’O de
 l’OVF du 22 avril 2013 (RO 2013 1263), le ch. I des O de l’OVF du 5 juin 2013
-(RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343 2413)
-et du 6 août 2013, en vigueur depuis le 8 août 2013 (RO 2013 2487).
+(RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du
+6 août 2013 (RO 2013 2487) et du 14 août 2013, en vigueur depuis le 16 août 2013
+(RO 2013 2697).
 
 Ordonnance sur les contrôles OITE
 
@@ -279,8 +280,8 @@ Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/429/UE, JO L 217 du 13.8.2013, p. 37.
 Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
@@ -474,6 +475,8 @@ Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
+modifiée en dernier lieu par la décision d’exécution
+2013/429/UE, JO L 217 du 13.8.2013, p. 37.
 
 14. lait et produits laitiers
 
@@ -1009,9 +1012,10 @@ JO L 158 du 10.6.2013, p. 74.
 20. boyaux d’animaux pour
 enveloppes à saucisses
 
-Règlement (CE) no 999/2001 du Parlement européen et du
-Conseil du 22 mai 2001 fixant les règles pour la prévention, le
-contrôle et l’éradication de certaines encéphalopathies spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
+Règlement (CE) no 999/2001 du Parlement européen et
+du Conseil du 22 mai 2001 fixant les règles pour la prévention,
+le contrôle et l’éradication de certaines encéphalopathies
+spongiformes transmissibles, JO L 147 du 31.5.2001, p. 1;
 modifié en dernier lieu par le règlement (UE) no 630/2013,
 JO L 179 du 29.6.2013, p. 60.
 Décision 2003/779/CE de la Commission du 31 octobre 2003
@@ -1023,8 +1027,8 @@ Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des Etats membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
 d’ESB, JO L 172 du 30.6.2007, p. 84;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/429/UE, JO L 217 du 13.8.2013, p. 37.
 
 21. sous-produits animaux
 
