@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.211"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/119716/de"
+version: "2013-08-19"
+source: "https://www.lexfind.ch/tolv/119721/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21693"
 format: "pdf"
 ---
@@ -19,7 +19,8 @@ Der Regierungsrat beschliesst:
 
 1. Schulkommission
 § 1. 1 Die Bildungsdirektion bestellt für jede kantonale Mittel- Mitglieder
-schule eine Schulkommission. Diese umfasst sieben bis elf Mitglieder.5
+schule eine Schulkommission. Diese umfasst in der Regel sieben bis elf
+Mitglieder.11
 2 Der Schulkommission gehören insbesondere Persönlichkeiten aus
 den Bereichen Wirtschaft, Kultur, Volksschule und Hochschule an.
 3 Das Mittelschul- und Berufsbildungsamt sucht auf Beginn einer
@@ -44,7 +45,7 @@ Schulkommission teilnehmende Personen.
 § 5. 1 Die Mitglieder der Schulkommission haben Antrags- und Beschlüsse
 Stimmrecht. Sie sind zur Stimmabgabe verpflichtet.
 
-1. 1. 13 - 79
+1. 10. 13 - 82
 
 1
 
@@ -125,7 +126,7 @@ Jahren; Wiederwahl ist zweimal möglich.
 § 13. Der Gesamtkonvent beschliesst insbesondere über den Zuständigkeit
 Schulbetrieb betreffende Regelungen, sofern diese nicht in die Kompetenzen der Schulleitung, der Schulkommission oder anderer übergeordneter Behörden eingreifen.
 
-1. 1. 13 - 79
+1. 10. 13 - 82
 
 3
 
@@ -199,8 +200,7 @@ Schülerinnen und Schüler der öffentlichen Volks- und Mittelschulen
 berücksichtigt.
 3 Als in einer Gemeinde wohnhaft gelten Schülerinnen und Schüler, deren tatsächlicher Aufenthaltsort in der Gemeinde ist.
 4 Die Beiträge berechnen sich aufgrund der im September des Vorjahres vorgenommenen allgemeinen jährlichen Datenerhebung bei
-den Mittelschulen, bereinigt um die Abgänge nach der Probezeit Ende
-November.
+den Mittelschulen, bereinigt um die Abgänge nach der Probezeit.11
 5 Die Bildungsdirektion erlässt Weisungen über die Berechnungsmodalitäten und den Verfahrensablauf.
 § 20 b.8 Die Bildungsdirektion regelt die Entschädigung für die Entschädigung
 Mitwirkung bei den Aufnahme- und Abschlussprüfungen an Mittelschulen.
@@ -210,7 +210,7 @@ Mitwirkung bei den Aufnahme- und Abschlussprüfungen an Mittelschulen.
 rungsrat gestützt auf § 197 des Unterrichtsgesetzes4 den Titel einer
 Professorin oder eines Professors verliehen hat, können diesen weiterhin führen.
 
-1. 1. 13 - 79
+1. 10. 13 - 82
 
 5
 
@@ -251,6 +251,8 @@ LS 413.111.
 seit 1. August 2012.
 10 Fassung gemäss RRB vom 7. November 2012 (OS 67, 607; ABl 2012-11-16).
 In Kraft seit 1. Januar 2013.
+11 Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 257; ABl 2013-06-07). In Kraft
+seit 19. August 2013.
 2
 
 6
