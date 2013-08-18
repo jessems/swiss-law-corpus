@@ -1,22 +1,21 @@
 ---
 jurisdiction: "ZH"
 number: "413.311.95"
-title: "Reglement über die Abschlussbeurteilung der Berufsvorbereitungsjahre 2011/2012 und 2012/2013"
+title: "Reglement über die Abschlussbeurteilung der Berufsvorbereitungsjahre 2013/2014"
 lang: "de"
-version: "2011-08-22"
-source: "https://www.lexfind.ch/tolv/133027/de"
+version: "2013-08-19"
+source: "https://www.lexfind.ch/tolv/133029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23701"
 format: "pdf"
 ---
 
-R – Berufsvorbereitungsjahre 2011/2012 und 2012/2013
+Reglement – Berufsvorbereitungsjahre 2013/2014
 
 413.311.95
 
 Reglement
 über die Abschlussbeurteilung
-der Berufsvorbereitungsjahre 2011/2012
-und 2012/20134
+der Berufsvorbereitungsjahre 2013/20144
 (vom 28. September 2009)1, 2
 Der Bildungsrat,
 gestützt auf § 7 Abs. 1 lit. c des Einführungsgesetzes zum Berufsbildungsgesetz vom 14. Januar 2008 (EG BBG)3,
@@ -42,20 +41,21 @@ einzelnen Fächern können auch Halbnoten verwendet werden (z.B. 5–6,
 Kompetenzen
 reiche aufgeteilt:
 a. Selbstkompetenz (Zuverlässigkeit, Einsatz/Ausdauer, Selbstständigkeit, Verantwortungsbewusstsein),
+b. Sozialkompetenz (Teamfähigkeit, Umgangsformen/Auftreten, Kritikfähigkeit, Kommunikationsfähigkeit),
+c. Methodenkompetenzen (Informationsbeschaffung und -verarbeitung, Planung und Organisation, Qualitätsbewusstsein, Lern- und
+Arbeitstechnik).
 
-1. 10. 11 - 74
+1. 10. 13 - 82
 
 1
 
 413.311.95
 
-R – Berufsvorbereitungsjahre 2011/2012 und 2012/2013
+Reglement – Berufsvorbereitungsjahre 2013/2014
 
-b. Sozialkompetenz (Teamfähigkeit, Umgangsformen/Auftreten, Kritikfähigkeit, Kommunikationsfähigkeit),
-c. Methodenkompetenzen (Informationsbeschaffung und -verarbeitung, Planung und Organisation, Qualitätsbewusstsein, Lern- und
-Arbeitstechnik).
 2 Die Beurteilung der Gesamtleistungen in den einzelnen Bereichen erfolgt unter der Verwendung einer Skala, mit der dargestellt
 wird, ob die gestellten Anforderungen «übertroffen», «erfüllt», «teilweise erfüllt» oder «nicht erfüllt» worden sind.
+
 Kompetenzen in
 den Lernfeldern
 
@@ -75,15 +75,15 @@ des ersten Semesters und auf Ende des Berufsvorbereitungsjahrs.
 
 Geltungsdauer
 
-§ 8.4 Dieses Reglement gilt bis Ende Schuljahr 2012/2013 (31. August 2013).
+§ 8.4 Dieses Reglement gilt bis Ende Schuljahr 2013/2014 (17. August 2014).
 
 1
 
 OS 64, 629; Begründung siehe ABl 2009, 2139.
 Inkrafttreten: 17. August 2009.
 3 LS 413.31.
-4 Fassung gemäss B vom 28. Februar 2011 (OS 66, 406; ABl 2011, 1530). In Kraft
-seit 22. August 2011.
+4 Fassung gemäss B vom 25. März 2013 (OS 68, 253; ABl 2013-05-03). In Kraft
+seit 19. August 2013.
 2
 
 2
