@@ -1,21 +1,21 @@
 ---
 jurisdiction: "ZH"
 number: "413.311.9"
-title: "Verordnung über die Berufsvorbereitungsjahre 2009/2010 bis 2012/2013"
+title: "Verordnung über die Berufsvorbereitungsjahre 2009/2010 bis 2013/2014"
 lang: "de"
-version: "2011-08-22"
-source: "https://www.lexfind.ch/tolv/132664/de"
+version: "2013-08-19"
+source: "https://www.lexfind.ch/tolv/132665/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23634"
 format: "pdf"
 ---
 
-V über die Berufsvorbereitungsjahre 2009/2010 bis 2012/2013
+V über die Berufsvorbereitungsjahre 2009/2010 bis 2013/2014
 
 413.311.9
 
 Verordnung
 über die Berufsvorbereitungsjahre 2009/2010
-bis 2012/20134
+bis 2013/20144
 (vom 22. April 2009)1
 Der Regierungsrat,
 gestützt auf § 44 Abs. 3 des Einführungsgesetzes zum Berufsbildungsgesetz vom 14. Januar 2008 (EG BBG)2,
@@ -23,7 +23,7 @@ beschliesst:
 
 A. Allgemeines
 § 1.4 Diese Verordnung gilt für die mit Staatsbeiträgen unterstütz- Geltungsbereich
-ten Berufsvorbereitungsjahre der Schuljahre 2009/2010 bis 2012/2013.
+ten Berufsvorbereitungsjahre der Schuljahre 2009/2010 bis 2013/2014.
 § 2. Die Gemeinden, die für die Oberstufe der Schule zuständig Zuständigkeit
 sind, stellen das Angebot an Berufsvorbereitungsjahren sicher. Massgebend ist der stipendienrechtliche Wohnsitz der Schulabgängerinnen
 und Schulabgänger.
@@ -42,13 +42,13 @@ B. Angebote
 EG BBG werden die Berufsvorbereitungsjahre in folgende Angebots- und Angebotsprofile
 typen und Angebotsprofile gegliedert:
 
-1. 10. 11 - 74
+1. 10. 13 - 82
 
 1
 
 413.311.9
 
-V über die Berufsvorbereitungsjahre 2009/2010 bis 2012/2013
+V über die Berufsvorbereitungsjahre 2009/2010 bis 2013/2014
 
 a. berufswahlorientierte Angebote mit den Profilen
 1. Förderung von überfachlichen Kompetenzen durch berufsbezogene Tätigkeiten (Profil A),
@@ -89,7 +89,7 @@ kann sie unter Auflagen und Bedingungen aufgenommen werden.
 
 2
 
-V über die Berufsvorbereitungsjahre 2009/2010 bis 2012/2013
+V über die Berufsvorbereitungsjahre 2009/2010 bis 2013/2014
 
 413.311.9
 
@@ -124,13 +124,13 @@ Schuljahr der Sekundarstufe abgeschlossen haben.3
 son.
 2 Der Elternbeitrag entfällt, wenn das letzte Jahr der Schulpflicht
 mit dem Besuch eines Berufsvorbereitungsjahres erfüllt wird.
-1. 10. 11 - 74
+1. 10. 13 - 82
 
 3
 
 413.311.9
 
-V über die Berufsvorbereitungsjahre 2009/2010 bis 2012/2013
+V über die Berufsvorbereitungsjahre 2009/2010 bis 2013/2014
 
 3 Meldet sich eine Lernende oder ein Lernender nach Zustellung
 des Aufnahmeentscheids ab oder bricht sie oder er das Berufsvorbereitungsjahr im ersten Semester ab, wird die Hälfte des Elternbeitrags
@@ -174,13 +174,13 @@ mit Rekurs bei der Bildungsdirektion angefochten werden.
 
 4
 
-V über die Berufsvorbereitungsjahre 2009/2010 bis 2012/2013
+V über die Berufsvorbereitungsjahre 2009/2010 bis 2013/2014
 
 413.311.9
 
 § 21. 1 Diese Verordnung tritt rückwirkend auf den 1. April 2009 Geltungsdauer
 in Kraft.
-2 Sie gilt bis Ende Schuljahr 2012/2013 (31. August 2013).4
+2 Sie gilt bis Ende Schuljahr 2013/2014 (17. August 2014).4
 
 1
 
@@ -188,17 +188,17 @@ OS 64, 214; Begründung siehe ABl 2009, 637.
 LS 413.31.
 3 Eingefügt durch RRB vom 25. Mai 2011 (OS 66, 494; ABl 2011, 1725). In Kraft
 seit 22. August 2011.
-4 Fassung gemäss RRB vom 25. Mai 2011 (OS 66, 494; ABl 2011, 1725). In Kraft
-seit 22. August 2011.
+4 Fassung gemäss RRB vom 17. April 2013 (OS 68, 251; ABl 2013-04-26). In
+Kraft seit 19. August 2013.
 2
 
-1. 10. 11 - 74
+1. 10. 13 - 82
 
 5
 
 413.311.9
 
-V über die Berufsvorbereitungsjahre 2009/2010 bis 2012/2013
+V über die Berufsvorbereitungsjahre 2009/2010 bis 2013/2014
 
 Anhang
 Staatsbeitrag pro Schülerin/Schüler (in Franken)
