@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.211"
 title: "Mittelschulverordnung"
 lang: "de"
-version: "2013-01-01"
-source: "https://zh.odat.ch/cc/413.211-079.html"
+version: "2013-08-19"
+source: "https://zh.odat.ch/cc/413.211-082.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21693"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -20,7 +20,7 @@ Der Regierungsrat beschliesst:
 
 ###### § 1 Mitglieder
 
-<sup>1</sup> Die Bildungsdirektion bestellt für jede kantonale Mittelschule eine Schulkommission. Diese umfasst sieben bis elf Mitglieder.[^2]
+<sup>1</sup> Die Bildungsdirektion bestellt für jede kantonale Mittelschule eine Schulkommission. Diese umfasst in der Regel sieben bis elf Mitglieder.[^2]
 
 <sup>2</sup> Der Schulkommission gehören insbesondere Persönlichkeiten aus den Bereichen Wirtschaft, Kultur, Volksschule und Hochschule an.
 
@@ -28,7 +28,7 @@ Der Regierungsrat beschliesst:
 
 ###### § 2 Präsidium
 
-<sup>1</sup> Die Bildungsdirektion bestimmt die Präsidentin oder den Präsidenten der Schulkommission.[^2]
+<sup>1</sup> Die Bildungsdirektion bestimmt die Präsidentin oder den Präsidenten der Schulkommission.[^4]
 
 <sup>2</sup> Die Schulkommission wählt aus ihrem Kreis eine Vizepräsidentin oder einen Vizepräsidenten.
 
@@ -96,8 +96,8 @@ Der Regierungsrat beschliesst:
 
 <sup>2</sup> Zur Teilnahme mit Antrags- und Stimmrecht sind verpflichtet:
 
-- a. Lehrpersonen mit besonderen Aufgaben gemäss § 3 Abs. 1 lit. c der Mittel- und Berufsschullehrerverordnung[^4],
-- b. Lehrpersonen gemäss § 3 Abs. 1 lit. a und b der Mittel- und Berufsschullehrerverordnung[^4], sofern sie für ein Pensum von mindestens 20% angestellt sind und insgesamt mindestens zwölf Jahreslektionen (Normallektionen) an der Schule unterrichtet haben.
+- a. Lehrpersonen mit besonderen Aufgaben gemäss § 3 Abs. 1 lit. c der Mittel- und Berufsschullehrerverordnung[^5],
+- b. Lehrpersonen gemäss § 3 Abs. 1 lit. a und b der Mittel- und Berufsschullehrerverordnung[^5], sofern sie für ein Pensum von mindestens 20% angestellt sind und insgesamt mindestens zwölf Jahreslektionen (Normallektionen) an der Schule unterrichtet haben.
 
 <sup>3</sup> Die Schulkommission kann für besondere Lehrerkategorien, wie Instrumental- und Sologesangslehrkräfte, Sonderregelungen treffen.
 
@@ -151,7 +151,7 @@ Die Präsidentin oder der Präsident kann für einzelne Geschäfte dem Gesamtkon
 
 ###### § 19 Zusammenarbeit
 
-Eltern volljähriger[^5]
+Eltern volljähriger[^6]
 
 Schülerinnen und Schüler werden auch ohne deren Zustimmung über wichtige Schulangelegenheiten informiert, sofern sie für den Unterhalt dieser Schülerinnen und Schüler aufkommen.
 
@@ -163,21 +163,21 @@ Schülerinnen und Schüler werden auch ohne deren Zustimmung über wichtige Schu
 
 <sup>2</sup> Das Mittelschul- und Berufsbildungsamt entscheidet über die Umteilung, wenn keine Einigung erzielt werden kann. Massgebend sind dabei Kriterien wie das gewählte Profil, die Verbindungen mit öffentlichen Verkehrsmitteln oder das Alter der Schülerinnen und Schüler.
 
-# 6. Finanzen[^6]
+# 6. Finanzen[^7]
 
-###### § 20a[^6] Kostenbeitrag der Gemeinden
+###### § 20a[^7] Kostenbeitrag der Gemeinden
 
-<sup>1</sup> Die Beiträge gemäss § 31 Abs. 2 des Mittelschulgesetzes[^7] werden vom Mittelschul- und Berufsbildungsamt bei den für das Oberstufenschulwesen zuständigen Gemeinden erhoben.
+<sup>1</sup> Die Beiträge gemäss § 31 Abs. 2 des Mittelschulgesetzes[^8] werden vom Mittelschul- und Berufsbildungsamt bei den für das Oberstufenschulwesen zuständigen Gemeinden erhoben.
 
 <sup>2</sup> Bei der Berechnung der Freigrenze von 5 Prozent werden nur Schülerinnen und Schüler der öffentlichen Volks- und Mittelschulen berücksichtigt.
 
 <sup>3</sup> Als in einer Gemeinde wohnhaft gelten Schülerinnen und Schüler, deren tatsächlicher Aufenthaltsort in der Gemeinde ist.
 
-<sup>4</sup> Die Beiträge berechnen sich aufgrund der im September des Vorjahres vorgenommenen allgemeinen jährlichen Datenerhebung bei den Mittelschulen, bereinigt um die Abgänge nach der Probezeit Ende November.
+<sup>4</sup> Die Beiträge berechnen sich aufgrund der im September des Vorjahres vorgenommenen allgemeinen jährlichen Datenerhebung bei den Mittelschulen, bereinigt um die Abgänge nach der Probezeit.[^2]
 
 <sup>5</sup> Die Bildungsdirektion erlässt Weisungen über die Berechnungsmodalitäten und den Verfahrensablauf.
 
-###### § 20b[^8] Entschädigung
+###### § 20b[^9] Entschädigung
 
 Die Bildungsdirektion regelt die Entschädigung für die Mitwirkung bei den Aufnahme- und Abschlussprüfungen an Mittelschulen.
 
@@ -185,11 +185,11 @@ Die Bildungsdirektion regelt die Entschädigung für die Mitwirkung bei den Aufn
 
 ###### § 21 Professortitel
 
-Lehrpersonen kantonaler Mittelschulen, denen der Regierungsrat gestützt auf § 197 des Unterrichtsgesetzes[^9] den Titel einer Professorin oder eines Professors verliehen hat, können diesen weiterhin führen.
+Lehrpersonen kantonaler Mittelschulen, denen der Regierungsrat gestützt auf § 197 des Unterrichtsgesetzes[^10] den Titel einer Professorin oder eines Professors verliehen hat, können diesen weiterhin führen.
 
 ###### § 22 Zugehörigkeit zum Gesamtkonvent
 
-Bis zur Überführung der Anstellungsverhältnisse der Lehrpersonen gemäss § 15 der Mittel- und Berufsschullehrerverordnung[^4] gelten für die Teilnahme der Lehrpersonen die bisherigen Konventsordnungen der Schulen.
+Bis zur Überführung der Anstellungsverhältnisse der Lehrpersonen gemäss § 15 der Mittel- und Berufsschullehrerverordnung[^5] gelten für die Teilnahme der Lehrpersonen die bisherigen Konventsordnungen der Schulen.
 
 ###### § 23 Amtszeitbeschränkung
 
@@ -200,12 +200,13 @@ Die für die Anwendung der Amtszeitbeschränkung massgebliche Amtszeit beginnt m
 Diese Verordnung tritt auf Beginn des Frühlingssemesters 2000 in Kraft.
 
 [^1]: OS 56, 58.
-[^2]: Fassung gemäss RRB vom 18. Juni 2003 (OS 58, 152). In Kraft seit 1. Juli 2003.
+[^2]: Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 257; ABl 2013-06-07). In Kraft seit 19. August 2013.
 [^3]: Fassung gemäss RRB vom 9. Mai 2012 (OS 67, 230; ABl 2012, 1053). In Kraft seit 1. August 2012.
-[^4]: LS 413.111.
-[^5]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 607; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
-[^6]: Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
-[^7]: LS 413.21.
-[^8]: Eingefügt durch RRB vom 25. Mai 2005 (OS 60, 166). In Kraft seit 1. Mai 2005.
-[^9]: Aufgehoben.
-[^10]: Fassung gemäss RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
+[^4]: Fassung gemäss RRB vom 18. Juni 2003 (OS 58, 152). In Kraft seit 1. Juli 2003.
+[^5]: LS 413.111.
+[^6]: Fassung gemäss RRB vom 7. November 2012 (OS 67, 607; ABl 2012-11-16). In Kraft seit 1. Januar 2013.
+[^7]: Eingefügt durch RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
+[^8]: LS 413.21.
+[^9]: Eingefügt durch RRB vom 25. Mai 2005 (OS 60, 166). In Kraft seit 1. Mai 2005.
+[^10]: Aufgehoben.
+[^11]: Fassung gemäss RRB vom 11. Dezember 2003 (OS 58, 374). In Kraft seit 1. Januar 2004.
