@@ -1,16 +1,16 @@
 ---
 jurisdiction: "ZH"
 number: "413.311.9"
-title: "Verordnung über die Berufsvorbereitungsjahre 2009/2010 bis 2012/2013"
+title: "Verordnung über die Berufsvorbereitungsjahre 2009/2010 bis 2013/2014"
 lang: "de"
-version: "2011-08-22"
-source: "https://zh.odat.ch/cc/413.311.9-074.html"
+version: "2013-08-19"
+source: "https://zh.odat.ch/cc/413.311.9-082.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23634"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Berufsvorbereitungsjahre 2009/2010 bis 2012/2013[^1]
+Verordnung über die Berufsvorbereitungsjahre 2009/2010 bis 2013/2014[^1]
 
 (vom 22. April 2009)[^2]
 
@@ -24,7 +24,7 @@ beschliesst:
 
 ###### § 1[^1] Geltungsbereich
 
-Diese Verordnung gilt für die mit Staatsbeiträgen unterstützten Berufsvorbereitungsjahre der Schuljahre 2009/2010 bis 2012/2013.
+Diese Verordnung gilt für die mit Staatsbeiträgen unterstützten Berufsvorbereitungsjahre der Schuljahre 2009/2010 bis 2013/2014.
 
 ###### § 2 Zuständigkeit
 
@@ -155,7 +155,7 @@ Entscheide von Anbietenden der Berufsvorbereitungsjahre über die Aufnahme sowie
 
 <sup>1</sup> Diese Verordnung tritt rückwirkend auf den 1. April 2009 in Kraft.
 
-<sup>2</sup> Sie gilt bis Ende Schuljahr 2012/2013 (31. August 2013).[^1]
+<sup>2</sup> Sie gilt bis Ende Schuljahr 2013/2014 (17. August 2014).[^1]
 
 # Anhang
 
@@ -185,7 +185,7 @@ Entscheide von Anbietenden der Berufsvorbereitungsjahre über die Aufnahme sowie
 | 2.2 Profil Grundjahr EBA | 12 000 | 14 |
 | 3. Integrationsorientierte Angebote Profil Sprache und Kultur | 7 200 | 14 |
 
-[^1]: Fassung gemäss RRB vom 25. Mai 2011 (OS 66, 494; ABl 2011, 1725). In Kraft seit 22. August 2011.
+[^1]: Fassung gemäss RRB vom 17. April 2013 (OS 68, 251; ABl 2013-04-26). In Kraft seit 19. August 2013.
 [^2]: OS 64, 214; Begründung siehe ABl 2009, 637.
 [^3]: LS 413.31.
 [^4]: Eingefügt durch RRB vom 25. Mai 2011 (OS 66, 494; ABl 2011, 1725). In Kraft seit 22. August 2011.
