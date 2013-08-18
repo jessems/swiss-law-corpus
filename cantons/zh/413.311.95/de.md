@@ -1,16 +1,16 @@
 ---
 jurisdiction: "ZH"
 number: "413.311.95"
-title: "Reglement über die Abschlussbeurteilung der Berufsvorbereitungsjahre 2011/2012 und 2012/2013"
+title: "Reglement über die Abschlussbeurteilung der Berufsvorbereitungsjahre 2013/2014"
 lang: "de"
-version: "2011-08-22"
-source: "https://zh.odat.ch/cc/413.311.95-074.html"
+version: "2013-08-19"
+source: "https://zh.odat.ch/cc/413.311.95-082.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23701"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Reglement über die Abschlussbeurteilung der Berufsvorbereitungsjahre 2011/2012 und 2012/2013[^1]
+Reglement über die Abschlussbeurteilung der Berufsvorbereitungsjahre 2013/2014[^1]
 
 (vom 28. September 2009)[^2][^3]
 
@@ -64,9 +64,9 @@ Die Schule stellt zweimal jährlich ein Zeugnis aus, auf Ende des ersten Semeste
 
 ###### § 8[^1] Geltungsdauer
 
-Dieses Reglement gilt bis Ende Schuljahr 2012/2013 (31. August 2013).
+Dieses Reglement gilt bis Ende Schuljahr 2013/2014 (17. August 2014).
 
-[^1]: Fassung gemäss B vom 28. Februar 2011 (OS 66, 406; ABl 2011, 1530). In Kraft seit 22. August 2011.
+[^1]: Fassung gemäss B vom 25. März 2013 (OS 68, 253; ABl 2013-05-03). In Kraft seit 19. August 2013.
 [^2]: OS 64, 629; Begründung siehe ABl 2009, 2139.
 [^3]: Inkrafttreten: 17. August 2009.
 [^4]: LS 413.31.
