@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "412.121.31"
 title: "Reglement über die Ausstellung der Schulzeugnisse"
 lang: "de"
-version: "2010-08-16"
-source: "https://zh.odat.ch/cc/412.121.31-070.html"
+version: "2013-08-19"
+source: "https://zh.odat.ch/cc/412.121.31-082.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21941"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -32,17 +32,17 @@ beschliesst:
 
 In den Zeugnissen erfolgt die Notengebung in den Fächern des Lehrplans (Pflicht-, Frei- und Wahlfächer).
 
-###### § 3 Zeugnistermine
+###### § 3[^3] Zeugnistermine
 
-Die Lehrpersonen stellen zweimal jährlich ein Zeugnis aus, je auf Ende Januar und auf Ende des Schuljahres.
+Die Klassenlehrpersonen der 2. bis 6. Klasse der Primarstufe und der Sekundarstufe stellen zweimal jährlich ein Zeugnis aus, je auf Ende Januar und auf Ende des Schuljahres.
 
 # B. Notengebung und Beurteilung
 
-###### § 4 Zeugnis ohne Noten
+###### § 4[^3] Zeugnis ohne Noten
 
 <sup>1</sup> Auf der Kindergartenstufe, in der Einschulungsklasse und in der 1. Klasse der Primarstufe werden keine Noten erteilt. Statt einer Benotung erfolgen Elterngespräche. Diese finden mindestens zweimal jährlich statt, in der Regel je ein Gespräch pro Semester. Im Zeugnis wird die Durchführung der Elterngespräche bestätigt.
 
-<sup>2</sup> Auf der Kindergartenstufe kann auf die Durchführung eines zweiten Gesprächs verzichtet werden, wenn die Eltern bzw. die Erziehungsberechtigten dies ausdrücklich wünschen und die verantwortliche Kindergartenlehrperson damit einverstanden ist. Der Verzicht ist schriftlich festzuhalten.[^3]
+<sup>2</sup> Auf der Kindergartenstufe kann auf die Durchführung eines zweiten Gesprächs verzichtet werden, wenn die Eltern bzw. die Erziehungsberechtigten dies ausdrücklich wünschen und die verantwortliche Kindergartenlehrperson damit einverstanden ist. Der Verzicht ist schriftlich festzuhalten.
 
 ###### § 5 Fächer ohne Noten in der – 2. und – 3. Klasse der Primarstufe
 
@@ -54,13 +54,13 @@ Die Lehrpersonen stellen zweimal jährlich ein Zeugnis aus, je auf Ende Januar u
 
 Das Fach Religion und Kultur wird ab der 4. Klasse der Primarstufe benotet.
 
-###### § 7 Besonderheiten
+###### § 7[^4] Besonderheiten
 
-<sup>1</sup> In der 2. und 3. Klasse der Primarstufe wird in Deutsch, ab der 4. Klasse zusätzlich in Englisch und ab der 5. Klasse in Französisch je eine Gesamtnote erteilt. Diese beruht auf der Beurteilung von je vier Teilbereichen.
+<sup>1</sup> In der 2. und 3. Klasse der Primarstufe wird in Deutsch, ab der 4. Klasse zusätzlich in Englisch und ab der 5. Klasse in Französisch je eine Gesamtnote erteilt. Diese beruht auf der Beurteilung von je vier Teilbereichen, die im Zeugnis am Ende des Schuljahres abgebildet werden.
 
-<sup>2</sup> Auf der Sekundarstufe wird die Notengebung in Mathematik und in Realien differenziert. In den Sprachen wird je eine Gesamtnote erteilt. Diese beruht auf der Beurteilung von je vier Teilbereichen.
+<sup>2</sup> Auf der Sekundarstufe wird die Notengebung in Mathematik und in Realien differenziert. In den Sprachen wird je eine Gesamtnote erteilt. Diese beruht auf der Beurteilung von je vier Teilbereichen, die im Zeugnis am Ende des Schuljahres abgebildet werden.
 
-<sup>3</sup> Die Abschlussarbeit wird im Zeugnis der 3. Klasse der Sekundarstufe auf Ende Schuljahr benotet.[^4]
+<sup>3</sup> Die Abschlussarbeit wird im Zeugnis der 3. Klasse der Sekundarstufe auf Ende Schuljahr benotet.[^5]
 
 ###### § 8 Kurse in heimatlicher Sprache und Kultur
 
@@ -68,7 +68,7 @@ Fremdsprachige Schülerinnen und Schüler, welche die Kurse in heimatlicher Spra
 
 ###### § 9 Benotung
 
-<sup>1</sup> Die Beurteilung der Gesamtleistungen in den einzelnen Fächern wird mit den Noten 6–1 ausgedrückt: 6 = sehr gut, 5 = gut, 4 = genügend, 3 = ungenügend, 2 = schwach, 1 = sehr schwach. Zur besseren Abstufung der Bewertung über die Leistungen der Schülerinnen und Schüler in den einzelnen Fächern können auch Halbnoten verwendet werden (z. B. 5–6, 4–5). Andere Notenbezeichnungen sind unzulässig.
+<sup>1</sup> Die Beurteilung der Gesamtleistungen in den einzelnen Fächern wird mit den Noten 6–1 ausgedrückt: 6 = sehr gut, 5 = gut, 4 = genügend, 3 = ungenügend, 2 = schwach, 1 = sehr schwach. Zur besseren Abstufung der Bewertung über die Leistungen der Schülerinnen und Schüler in den einzelnen Fächern können auch Halbnoten verwendet werden (z.B. 5–6, 4–5). Andere Notenbezeichnungen sind unzulässig.
 
 <sup>2</sup> Einzelne Noten und auffällige Veränderungen in den Leistungen einer Schülerin oder eines Schülers können in einer besonderen Rubrik (Bemerkungen) näher begründet werden.
 
@@ -96,11 +96,11 @@ Alle Eintragungen im Zeugnis müssen dokumentenecht sein. Ein fehlerhaft ausgest
 
 Für die Zeugnisse sind die von der Bildungsdirektion zur Verfügung gestellten Formulare zu verwenden.
 
-###### § 14 Unterschrift der Eltern und Erziehungsberechtigten
+###### § 14[^4] Unterschrift der Eltern und Erziehungsberechtigten
 
-Das Zeugnis und allfällige Lernberichte werden von den Erziehungsberechtigten eingesehen und der Lehrperson unterschrieben zurückgegeben. Die Unterschrift bedeutet die Kenntnisnahme.
+Das Zeugnis und allfällige Lernberichte werden von den Erziehungsberechtigten eingesehen und der Klassenlehrperson unterschrieben zurückgegeben. Die Unterschrift bedeutet die Kenntnisnahme.
 
-###### § 15[^5] Absenzenliste
+###### § 15[^6] Absenzenliste
 
 <sup>1</sup> Die für die Klasse verantwortliche Lehrperson führt eine Absenzenliste. Darin sind die Absenzen als entschuldigt oder unentschuldigt und die Jokertage einzutragen.
 
@@ -126,6 +126,8 @@ Dieses Reglement tritt rückwirkend auf den 16. August 2008 in Kraft.
 
 [^1]: OS 63, 603.
 [^2]: LS 412.100.
-[^3]: Eingefügt durch B vom 27. April 2009 (OS 64, 250). In Kraft seit 1. Juni 2009.
-[^4]: Eingefügt durch B vom 7. Dezember 2009 (OS 65, 519). In Kraft seit 16. August 2010.
-[^5]: Fassung gemäss B vom 7. Dezember 2009 (OS 65, 519). In Kraft seit 16. August 2010.
+[^3]: Fassung gemäss B vom 18. April 2013 (OS 68, 256; ABl 2013-05-17). In Kraft seit 19. August 2013.
+[^4]: Fassung gemäss B vom 19. März 2012 (OS 67, 176; ABl 2012, 578). In Kraft seit 19. August 2013 (OS 68, 256).
+[^5]: Eingefügt durch B vom 7. Dezember 2009 (OS 65, 519). In Kraft seit 16. August 2010.
+[^6]: Fassung gemäss B vom 7. Dezember 2009 (OS 65, 519). In Kraft seit 16. August 2010.
+[^7]: Eingefügt durch B vom 27. April 2009 (OS 64, 250). In Kraft seit 1. Juni 2009.
