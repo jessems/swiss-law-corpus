@@ -1,16 +1,16 @@
 ---
 jurisdiction: "ZH"
 number: "413.311.91"
-title: "Verordnung über die Zulassung zu den Berufsvorbereitungsjahren 2011/2012 und 2012/2013 und die Anforderungen an die Lehrpersonen"
+title: "Verordnung über die Zulassung zu den Berufsvorbereitungsjahren 2013/2014 und die Anforderungen an die Lehrpersonen"
 lang: "de"
-version: "2011-08-22"
-source: "https://zh.odat.ch/cc/413.311.91-074.html"
+version: "2013-08-19"
+source: "https://zh.odat.ch/cc/413.311.91-082.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23636"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Verordnung über die Zulassung zu den Berufsvorbereitungsjahren 2011/2012 und 2012/2013 und die Anforderungen an die Lehrpersonen[^1]
+Verordnung über die Zulassung zu den Berufsvorbereitungsjahren 2013/2014 und die Anforderungen an die Lehrpersonen[^1]
 
 (vom 27. April 2009)[^2][^3]
 
@@ -76,9 +76,9 @@ Lehrpersonen für den berufspraktischen Unterricht, die im Nebenamt unterrichten
 
 ###### § 7[^1] Geltungsdauer
 
-Die Verordnung gilt bis Ende Schuljahr 2012/2013 (31. August 2013).
+Die Verordnung gilt bis Ende Schuljahr 2013/2014 (17. August 2014).
 
-[^1]: Fassung gemäss B vom 28. Februar 2011 (OS 66, 405; ABl 2011, 1530). In Kraft seit 22. August 2011.
+[^1]: Fassung gemäss B vom 25. März 2013 (OS 68, 252; ABl 2013-05-03). In Kraft seit 19. August 2013.
 [^2]: OS 64, 247.
 [^3]: Inkrafttreten: 1. April 2009.
 [^4]: LS 413.31.
