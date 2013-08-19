@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/466"
 title: "Ordonnance du 18 mai 2005 sur la protection contre les substances et les préparations dangereuses (Ordonnance sur les produits chimiques, OChim)"
 short: "OChim"
 lang: "fr"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20130801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20130801-fr-pdf-a.pdf"
+version: "2013-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20130820/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20130820-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -176,7 +176,7 @@ objets,
 d’origine,
 – sous son propre nom commercial,
 – dans un emballage différent de celui prévu par le fabricant
-d’origine,
+d’origine, ou
 – pour un usage différent;
 3. si une personne fait fabriquer en Suisse une substance, une préparation
 ou un objet par un tiers, elle est réputée fabricant à part entière si elle a
@@ -187,14 +187,11 @@ a.18 objet: produit composé d’une ou de plusieurs substances ou préparations
 qui, lors de la fabrication, est doté d’une forme, d’une surface ou d’une
 consistance spécifiques et dont l’usage est davantage déterminé par sa nature
 physique que par sa composition chimique;
-b.19 substance existante: toute substance figurant dans l’Inventaire européen des
-produits chimiques commercialisés, du 15 juin 199020 (EINECS)21;
+
 15
 16
 17
 18
-19
-20
 
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
@@ -203,19 +200,16 @@ Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1
 (RO 2007 821).
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
-Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
-(RO 2012 6103).
-JOCE no C 146 A du 15.6.1990, p.1, rectifié par JOCE no C 54 du 1.3.2002, p. 13.
-L’inventaire EINECS peut être consulté gratuitement auprès de l’organe de réception des
-notifications pour les produits chimiques, 3003 Berne; il peut également être consulté à
-l’adresse suivante: http://esis.jrc.ec.europa.eu/index.php?PGM=ein.
 
 3
 
 813.11
-c.
 
 Produits chimiques
+
+b.19 substance existante: toute substance figurant dans l’Inventaire européen des
+produits chimiques commercialisés, du 15 juin 199020 (EINECS)21;
+c.
 
 polymère: substance constituée de molécules se caractérisant par une
 séquence d’un ou de plusieurs types d’unités monomères:
@@ -242,13 +236,8 @@ substance ou d’une préparation;
 f.26 …
 g.
 
-représentant exclusif: toute personne physique ou morale habilitée par un
-fabricant dont le domicile ou le siège social est à l’étranger à notifier une
-substance en Suisse et à représenter plusieurs importateurs désignés par ses
-soins;
-
-h.27 recherche et développement scientifiques: toute activité d’expérimentation
-scientifique, d’analyse ou de recherche chimique exercée dans des conditions contrôlées et portant sur des quantités inférieures à 1 tonne par an;
+19
+20
 
 21
 22
@@ -256,10 +245,20 @@ scientifique, d’analyse ou de recherche chimique exercée dans des conditions 
 24
 25
 26
-27
 
 4
 
+représentant exclusif: toute personne physique ou morale habilitée par un
+fabricant dont le domicile ou le siège social est à l’étranger à notifier une
+substance en Suisse et à représenter plusieurs importateurs désignés par ses
+soins;
+
+Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
+(RO 2012 6103).
+JOCE no C 146 A du 15.6.1990, p.1, rectifié par JOCE no C 54 du 1.3.2002, p. 13.
+L’inventaire EINECS peut être consulté gratuitement auprès de l’organe de réception des
+notifications pour les produits chimiques, 3003 Berne; il peut également être consulté à
+l’adresse suivante: http://esis.jrc.ec.europa.eu/index.php?PGM=ein.
 European inventory of existing commercial chemical substances (Inventaire européen des
 produits chimiques commercialisés).
 Nouvelle teneur selon le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 2010
@@ -271,13 +270,12 @@ Introduite par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc.
 Nouvelle teneur selon le ch. I de l’O du 28 fév. 2007, en vigueur depuis le 1er avril 2007
 (RO 2007 821).
 Abrogée par le ch. I de l’O du 7 nov. 2012, avec effet au le 1er déc. 2012 (RO 2012 6103).
-Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
-(RO 2009 401).
-
-813.11
 
 O
 
+813.11
+h.27 recherche et développement scientifiques: toute activité d’expérimentation
+scientifique, d’analyse ou de recherche chimique exercée dans des conditions contrôlées et portant sur des quantités inférieures à 1 tonne par an;
 i.28 activités de recherche et développement axées sur les produits et les processus: toute évolution scientifique liée à l’élaboration de produits ou à la poursuite de l’élaboration d’une substance, telle quelle ou contenue dans une
 préparation ou un objet, dans le cadre de laquelle on utilise une installation
 pilote ou des essais de production pour définir le processus de production ou
@@ -303,16 +301,16 @@ propriétés découlant des dimensions externes de ses particules ou de la surfa
 de graphène et les nanotubes de carbone à paroi simple présentant une ou
 plusieurs dimensions externes inférieures à 1 nanomètre sont considérés
 comme des nanomatériaux.
-3 Au surplus, les termes définis de manière différente dans les lois qui servent de
 
-base à la présente ordonnance sont comprises ici au sens de la LChim.
-
+27
 28
 29
 30
 31
 32
 
+Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
+(RO 2009 401).
 Nouvelle teneur selon le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
 (RO 2009 401).
 Introduite par le ch. I de l’O du 14 janv. 2009, en vigueur depuis le 1er fév. 2009
@@ -330,6 +328,9 @@ Introduite par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 
 
 Produits chimiques
 
+3 Au surplus, les termes définis de manière différente dans les lois qui servent de
+
+base à la présente ordonnance sont comprises ici au sens de la LChim.
 4 Les équivalences contenues à l’annexe 5 s’appliquent pour l’interprétation correcte
 
 du règlement (CE) no 1907/2006 (règlement UE-REACH)33 et du règlement (CE)
@@ -360,7 +361,6 @@ Art. 439
 Propriétés physico-chimiques dangereuses
 
 Sont réputées présenter des propriétés physico-chimiques dangereuses les préparations qui ont l’une des propriétés suivantes:
-a.
 
 33
 
@@ -375,8 +375,6 @@ a.
 
 6
 
-explosibles: préparations qui, même sans intervention d’oxygène atmosphérique, peuvent présenter une réaction exothermique avec développement
-rapide de gaz et qui, dans des conditions d’essais déterminées, détonent,
 R (CE) no 1907/2006 du Parlement européen et du Conseil du 18 déc. 2006 concernant
 l’enregistrement, l’évaluation et l’autorisation des substances chimiques, ainsi que les restrictions applicables à ces substances (REACH), instituant une agence européenne des
 produits chimiques, modifiant la directive 1999/45/CE et abrogeant le R (CEE) no 793/93
@@ -405,8 +403,13 @@ Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er
 
 O
 
+a.
+
+explosibles: préparations qui, même sans intervention d’oxygène atmosphérique, peuvent présenter une réaction exothermique avec développement
+rapide de gaz et qui, dans des conditions d’essais déterminées, détonent,
 déflagrent rapidement ou, sous l’effet de la chaleur, explosent en cas de
 confinement partiel;
+
 b.
 
 comburantes: préparations qui, au contact d’autres substances, notamment
@@ -467,11 +470,6 @@ irritantes: préparations non corrosives qui, par contact immédiat, prolongé
 ou répété avec la peau ou les muqueuses, peuvent provoquer une réaction
 inflammatoire;
 
-f.
-
-sensibilisantes: préparations qui, par inhalation ou par contact cutané, peuvent donner lieu à une réaction d’hypersensibilisation et qui déclenchent des
-effets néfastes caractéristiques en cas d’exposition ultérieure;
-
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
 
@@ -480,6 +478,11 @@ Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er
 813.11
 
 Produits chimiques
+
+f.
+
+sensibilisantes: préparations qui, par inhalation ou par contact cutané, peuvent donner lieu à une réaction d’hypersensibilisation et qui déclenchent des
+effets néfastes caractéristiques en cas d’exposition ultérieure;
 
 g.
 
@@ -529,11 +532,8 @@ Art. 7
 Dispositions générales44
 
 1 En vertu du contrôle autonome instauré par les art. 5 LChim et 26 LPE, le fabricant
-doit évaluer si les substances ou préparations peuvent mettre en danger la vie ou la
-santé humaines ou l’environnement. Il doit, conformément aux dispositions de la
-présente ordonnance:
 
-a.
+doit évaluer si les substances ou préparations peuvent mettre en danger la vie ou la
 41
 42
 43
@@ -541,7 +541,6 @@ a.
 
 8
 
-les classer;
 Nouvelle teneur selon le ch. I de l’O du 7 nov. 2012, en vigueur depuis le 1er déc. 2012
 (RO 2012 6103).
 Introduit par le ch. I de l’O du 14 janv. 2009 (RO 2009 401). Nouvelle teneur selon le
@@ -553,6 +552,12 @@ Introduit par le ch. I de l’O du 10 nov. 2010, en vigueur depuis le 1er déc. 
 813.11
 
 O
+
+santé humaines ou l’environnement. Il doit, conformément aux dispositions de la
+présente ordonnance:
+a.
+
+les classer;
 
 b.
 

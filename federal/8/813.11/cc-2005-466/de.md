@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/466"
 title: "Verordnung vom 18. Mai 2005 über den Schutz vor gefährlichen Stoffen und Zubereitungen (Chemikalienverordnung, ChemV)"
 short: "ChemV"
 lang: "de"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20130801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20130801-de-pdf-a.pdf"
+version: "2013-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/466/20130820/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-466-20130820-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -6919,7 +6919,7 @@ Boric acid
 201-622-7
 202-177-1
 204-211-0
-03-924-4
+203-924-4
 204-212-6
 214-604-9
 
