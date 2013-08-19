@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902"
 title: "Verordnung vom 23. November 1983 über Bau und Betrieb der Eisenbahnen (Eisenbahnverordnung, EBV)"
 short: "EBV"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20130701-de-pdf-a.pdf"
+version: "2013-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20130820/de/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20130820-de-pdf-a.pdf"
 format: "pdf"
 ---
 
