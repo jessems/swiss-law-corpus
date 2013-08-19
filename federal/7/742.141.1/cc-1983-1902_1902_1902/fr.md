@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902"
 title: "Ordonnance du 23 novembre 1983 sur la construction et l'exploitation des chemins de fer (Ordonnance sur les chemins de fer, OCF)"
 short: "OCF"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20130701-fr-pdf-a.pdf"
+version: "2013-08-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1902_1902_1902/20130820/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1902_1902_1902-20130820-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
