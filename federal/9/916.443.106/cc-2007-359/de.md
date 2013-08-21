@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2013-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130816/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130816-de-pdf-a.pdf"
+version: "2013-08-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130822/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130822-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 16. August 2013)
+vom 16. Mai 2007 (Stand am 22. August 2013)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -75,7 +75,7 @@ Eingefügt durch Ziff. I der V des EDI vom 8. April 2009, in Kraft seit 1. Mai 2
 916.443.106
 Art. 38
 
-Landwirtschaft
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
 Ein- und Durchfuhrbedingungen
 
@@ -194,7 +194,7 @@ Aufgehoben durch Ziff. I der V des EDI vom 31. Okt. 2008, mit Wirkung seit
 
 916.443.106
 
-Landwirtschaft
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
 Anhang 118
 (Art. 3 Abs. 1)
@@ -241,8 +241,8 @@ für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
 Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/436/EU,
+ABl. L 220 vom 17.8.2013, S. 46.
 
 18
 
@@ -257,7 +257,8 @@ Nov. 2012 (AS 2012 6883), Ziff. I der V des BVET vom 28. Febr. 2013 (AS 2013 801
 vom 26. März 2013 (AS 2013 1061), Ziff. I Abs. 1 der V des BVET vom 22. April 2013
 (AS 2013 1263), Ziff. I der V des BVET vom 5. Juni 2013 (AS 2013 1755), vom 26. Juni
 2013 (AS 2013 2129), vom 15. Juli 2013 (AS 2013 2343), vom 6. Aug. 2013 (AS 2013
-2487) und vom 14. Aug. 2013, in Kraft seit 16. Aug. 2013 (AS 2013 2697).
+2487), vom 14. Aug. 2013 (AS 2013 2697) und vom 21. Aug. 2013, in Kraft seit 22. Aug.
+2013 (AS 2013 2783).
 
 916.443.106
 
@@ -332,7 +333,7 @@ ABl. L 172 vom 25.6.2013, S. 32.
 
 916.443.106
 
-Landwirtschaft
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
 Kategorie
 
@@ -469,19 +470,19 @@ Veterinärbescheinigungen für das Verbringen von Milcherzeugnissen und Rohmilch
 die Europäische Union, ABl. L 175 vom 10.7.2010, S. 1;
 zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
 ABl. L 158 vom 10.6.2013, S. 74.
-Beschluss 2011/163/EU der Kommission vom 16. März 2011
-zur Genehmigung der von Drittländern gemäss Artikel 29 der
 
 7
 
 916.443.106
 
-Kategorie
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
-Landwirtschaft
+Kategorie
 
 EU-Erlass
 
+Beschluss 2011/163/EU der Kommission vom 16. März 2011
+zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
 zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
@@ -614,9 +615,9 @@ S. 74;
 
 916.443.106
 
-Kategorie
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
-Landwirtschaft
+Kategorie
 
 EU-Erlass
 
@@ -763,7 +764,7 @@ ABl. L 158 vom 10.6.2013, S. 74.
 
 916.443.106
 
-Landwirtschaft
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
 Kategorie
 
@@ -915,7 +916,7 @@ Nr. 191/2013, ABl. L 62 vom 6.3.2013, S. 22.
 
 916.443.106
 
-Landwirtschaft
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
 Kategorie
 
@@ -932,8 +933,8 @@ für die Einfuhr bestimmter Fleischerzeugnisse und behandelter
 Mägen, Blasen und Därme für den menschlichen Verzehr aus
 Drittländern sowie zur Aufhebung der Entscheidung
 2005/432/EG, ABl. L 312 vom 30.11.2007, S. 49;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/436/EU,
+ABl. L 220 vom 17.8.2013, S. 46.
 
 17. Fleischzubereitungen
 
@@ -1064,9 +1065,9 @@ Nr. 853/2004 und (EG) Nr. 854/2004, ABl. L 338 vom
 
 916.443.106
 
-Kategorie
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
-Landwirtschaft
+Kategorie
 
 EU-Erlass
 
@@ -1204,7 +1205,7 @@ ABl. L 327 vom 27.11.2012, S. 56.
 
 Kategorie
 
-Landwirtschaft
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
 EU-Erlass
 
@@ -1329,7 +1330,7 @@ S. 44.
 
 916.443.106
 
-Landwirtschaft
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
 Anhang 219
 
@@ -1410,6 +1411,8 @@ Verordnung (EU) Nr. 294/2013, ABl. L 98 vom 6.4.2013, S. 1.
 
 916.443.106
 
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
+
 Fundstelle
 
 7. Mustererklärung 16 zur Erklärung des Einführers oder der
@@ -1421,8 +1424,6 @@ und Hornprodukten (ausser Hornmehl) sowie Hufen und Hufprodukten (ausser Hufmehl
 sind, nach Anhang XV der Verordnung (EU) Nr. 142/2011.
 
 22
-
-Landwirtschaft
 
 gültig ab
 
@@ -1562,7 +1563,7 @@ Molkereiprodukte enthalBackwaren
 
 916.443.106
 
-Landwirtschaft
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen
 
 Zolltarifnummer
 
@@ -1756,4 +1757,4 @@ höchstens 10 kg pro Person
 
 26
 
-Landwirtschaft
+Produktion und Absatz. Ein- und Ausfuhr. Verwertungsmassnahmen

@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130816/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130816-it-pdf-a.pdf"
+version: "2013-08-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130822/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130822-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 16 agosto 2013)
+del 16 maggio 2007 (Stato 22 agosto 2013)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -245,11 +245,12 @@ umano
 Decisione 2007/777/CE della Commissione, del
 29 novembre 2007, che definisce le condizioni sanitarie e
 di polizia sanitaria nonché i modelli dei certificati per le
-importazioni da paesi terzi di prodotti a base di carne e stomaci, vesciche e intestini trattati destinati al consumo umano e
-abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007,
-pag. 49;
-modificata in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+importazioni da paesi terzi di prodotti a base di carne e
+stomaci, vesciche e intestini trattati destinati al consumo
+umano e abroga la decisione 2005/432/CE, GU L 312 del
+30.11.2007, pag. 49;
+modificata in ultimo dalla decisione di esecuzione
+2013/436/UE, GU L 220 del 17.8.2013, pag. 46.
 
 18
 
@@ -262,8 +263,8 @@ dell’UFV del 29 mar. 2012 (RU 2012 1607), del 16 mag. 2012 (RU 2012 2857), del
 giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 29 nov. 2012 (RU 2012
 6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013 (RU 2013 1061), del 22 apr.
 2013 (RU 2013 1263), del 5 giu. 2013 (RU 2013 1755), del 26 giu. 2013 (RU 2013
-2129), del 15 lug. 2013 (RU 2013 2443), del 6 ago. 2013 (RU 2013 2487) e del
-14 ago. 2013, in vigore dal 16 ago. 2013 (RU 2013 2697).
+2129), del 15 lug. 2013 (RU 2013 2443), del 6 ago. 2013 (RU 2013 2487), del 14 ago.
+2013 (RU 2013 2697) e del 21 ago. 2013, in vigore dal 22 ago. 3013 (RU 2013 2783).
 
 916.443.106
 
@@ -275,9 +276,9 @@ Testo normativo dell’UE
 
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
-alla BSE di uno Stato membro, di un paese terzo o di una
-delle loro regioni sulla base del loro rischio di BSE, GU L 172
-del 30.6.2007, pag. 84;
+alla BSE di uno Stato membro, di un paese terzo o di una delle
+loro regioni sulla base del loro rischio di BSE, GU L 172 del
+30.6.2007, pag. 84;
 modificata in ultimo dalla decisione di esecuzione
 2013/429/UE, GU L 217 del 13.8.2013, pag. 37.
 Decisione 2011/163/UE della Commissione, del
@@ -938,15 +939,12 @@ stomaci, vesciche e intestini
 trattati destinati al consumo
 umano
 
-Decisione 2007/777/CE della Commissione, del
-29 novembre 2007, che definisce le condizioni sanitarie e
-di polizia sanitaria nonché i modelli dei certificati per le
-importazioni da Paesi terzi di prodotti a base di carne e
-stomaci, vesciche e intestini trattati destinati al consumo
-umano e abroga la decisione 2005/432/CE, GU L 312
-del 30.11.2007, pag. 49;
-modificata in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+Decisione 2007/777/CE della Commissione, del 29 novembre 2007, che definisce le condizioni sanitarie e di polizia
+sanitaria nonché i modelli dei certificati per le importazioni da
+paesi terzi di prodotti a base di carne e stomaci, vesciche e
+intestini trattati destinati al consumo umano e abroga la decisione 2005/432/CE, GU L 312 del 30.11.2007, pag. 49;
+modificata in ultimo dalla decisione di esecuzione
+2013/436/UE, GU L 220 del 17.8.2013, pag. 46.
 
 17. preparazioni di carni
 
