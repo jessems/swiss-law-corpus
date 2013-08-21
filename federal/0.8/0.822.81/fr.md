@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Convention du travail maritime, 2006 du 23 février 2006 (avec règles, code et annexes)"
 lang: "fr"
-version: "2013-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20130820/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20130820-fr-pdf-a.pdf"
+version: "2013-08-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20130822/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20130822-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Approuvée par l’Assemblée fédérale le 1er octobre 20101
 Instrument de ratification déposé par la Suisse le 21 février 2011
 Entrée en vigueur pour la Suisse le 20 août 2013
 
-(Etat le 20 août 2013)
+(Etat le 22 août 2013)
 
 La Conférence générale de l’Organisation internationale du Travail (OIT),
 convoquée à Genève par le Conseil d’administration du Bureau international du
@@ -6679,16 +6679,18 @@ nom, son numéro de téléphone et la date de la consultation.
 
 Protection des travailleurs
 
-Champ d’application le 24 juillet 2013
+Champ d’application le 22 août 201331
 Etats parties
 
 Ratification
 
 Afrique du Sud
+Allemagne
 Antigua-et-Barbuda
 Australie
 Bahamas
 Barbade
+Belgique
 Bosnie et Herzégovine
 Bulgarie
 Bénin
@@ -6699,8 +6701,11 @@ Danemark
 Espagne
 Finlande
 France
+Ghana
 Grèce
+Hongrie
 Iles Marshall
+Japon
 Kiribati
 Lettonie
 Libéria
@@ -6714,21 +6719,19 @@ Panama
 Pays-Bas
 Philippines
 Pologne
+Royaume-Uni
+Gibraltar
+Ile de Man
 Russie
 Saint-Kitts-et-Nevis
-Saint-Vincent-et-les Grenadines
-Serbie
-Singapour
-Suisse
-Suède
-Togo
-Tuvalu
 
 20 juin
+16 août
 11 août
 21 décembre
 11 février
 20 juin
+20 août
 18 janvier
 12 janvier
 13 juin
@@ -6739,8 +6742,11 @@ Tuvalu
 4 février
 9 janvier
 28 février
+16 août
 4 janvier
+31 juillet
 25 septembre
+5 août
 24 octobre
 12 août
 7 juin
@@ -6754,24 +6760,24 @@ Tuvalu
 13 décembre
 20 août
 3 mai
+7 août
+7 août
+7 août
 20 août
 21 février
-9 novembre
-15 mars
-15 juin
-21 février
-12 juin
-14 mars
-16 février
+
+31
 
 118
 
 Entrée en vigueur
 
 2013
+2013
 2011
 2011
 2008
+2013
 2013
 2010
 2010
@@ -6784,7 +6790,10 @@ Entrée en vigueur
 2013
 2013
 2013
+2013
+2013
 2007
+2013
 2011
 2011
 2006
@@ -6798,21 +6807,19 @@ Entrée en vigueur
 2011
 2012
 2012
-2012
-2012
-2010
 2013
-2011
-2011
-2012
+2013
+2013
 2012
 2012
 
 20 juin
+16 août
 20 août
 20 août
 20 août
 20 juin
+20 août
 20 août
 20 août
 20 août
@@ -6823,8 +6830,11 @@ Entrée en vigueur
 20 août
 9 janvier
 28 février
+16 août
 4 janvier
+31 juillet
 20 août
+5 août
 20 août
 20 août
 20 août
@@ -6838,8 +6848,91 @@ Entrée en vigueur
 20 août
 20 août
 20 août
+7 août
+7 août
+7 août
 20 août
 20 août
+
+2014
+2014
+2013
+2013
+2013
+2014
+2014
+2013
+2013
+2013
+2013
+2013
+2013
+2013
+2013
+2014
+2014
+2014
+2014
+2014
+2013
+2014
+2013
+2013
+2013
+2013
+2014
+2013
+2014
+2013
+2013
+2013
+2013
+2013
+2013
+2014
+2014
+2014
+2013
+2013
+
+RO 2013 2511 2793.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
+
+0.822.81
+
+Conv. du travail maritime, 2006
+
+Etats parties
+
+Ratification
+
+Saint-Vincent-et-les Grenadines
+Serbie
+Singapour
+Suisse
+Suède
+Togo
+Tuvalu
+
+9 novembre
+15 mars
+15 juin
+21 février
+12 juin
+14 mars
+16 février
+
+Entrée en vigueur
+
+2010
+2013
+2011
+2011
+2012
+2012
+2012
+
 20 août
 15 mars
 20 août
@@ -6848,9 +6941,6 @@ Entrée en vigueur
 20 août
 20 août
 
-2014
-2013
-2013
 2013
 2014
 2013
@@ -6858,32 +6948,11 @@ Entrée en vigueur
 2013
 2013
 2013
-2013
-2013
-2013
-2014
-2014
-2014
-2013
-2013
-2013
-2013
-2013
-2014
-2013
-2014
-2013
-2013
-2013
-2013
-2013
-2013
-2013
-2013
-2013
-2014
-2013
-2013
-2013
-2013
-2013
+
+119
+
+0.822.81
+
+120
+
+Protection des travailleurs

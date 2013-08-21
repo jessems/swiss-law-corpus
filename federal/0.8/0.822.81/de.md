@@ -4,8 +4,8 @@ sr: "0.822.81"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/530"
 title: "Seearbeitsübereinkommen, 2006 vom 23. Februar 2006 (mit Regeln und Code sowie Anhängen)"
 lang: "de"
-version: "2013-08-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20130820/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20130820-de-pdf-a.pdf"
+version: "2013-08-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/530/20130822/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-530-20130822-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ Von der Bundesversammlung genehmigt am 1. Oktober 20102
 Schweizerische Ratifikationsurkunde hinterlegt am 21. Februar 2011
 Für die Schweiz in Kraft getreten am 20. August 2013
 
-(Stand am 20. August 2013)
+(Stand am 22. August 2013)
 
 Die Allgemeine Konferenz der Internationalen Arbeitsorganisation (IAO)
 die vom Verwaltungsrat des Internationalen Arbeitsamtes (IAA) nach Genf einberufen wurde und am 7. Februar 2006 zu ihrer vierundneunzigsten Tagung zusammengetreten ist;
@@ -147,8 +147,7 @@ das als Seearbeitsübereinkommen, 2006, bezeichnet wird.
 Allgemeine Verpflichtungen
 Art. I
 1. Jedes Mitglied, das dieses Übereinkommen ratifiziert, verpflichtet sich, seine
-Bestimmungen in der in Artikel VI festgelegten Weise in vollem Umfang durchzuführen, um das Recht aller Seeleute auf eine menschenwürdige Beschäftigung
-sicherzustellen.
+Bestimmungen in der in Artikel VI festgelegten Weise in vollem Umfang durchzuführen, um das Recht aller Seeleute auf eine menschenwürdige Beschäftigung sicherzustellen.
 2. Die Mitglieder haben zur Sicherstellung der wirksamen Durchführung und
 Durchsetzung dieses Übereinkommens zusammenzuarbeiten.
 
@@ -175,10 +174,9 @@ c)
 
 bedeutet der Begriff Bruttoraumzahl den gemäss den Regeln für die Ermittlung der Raumzahlen berechneten Bruttoraumgehalt, die in Anhang I zu dem
 Internationalen Schiffsvermessungs-Übereinkommen16, 1969, oder jedem
-Nachfolgeübereinkommen enthalten sind; für Schiffe, die dem von der
-Internationalen Seeschifffahrtsorganisation (IMO) angenommenen vorläufigen System der Schiffsvermessung unterliegen, ist die Bruttoraumzahl
-diejenige, die im Internationalen Schiffsmessbrief (1969) in der Spalte
-BEMERKUNGEN aufgeführt ist;
+Nachfolgeübereinkommen enthalten sind; für Schiffe, die dem von der Internationalen Seeschifffahrtsorganisation (IMO) angenommenen vorläufigen
+System der Schiffsvermessung unterliegen, ist die Bruttoraumzahl diejenige,
+die im Internationalen Schiffsmessbrief (1969) in der Spalte BEMERKUNGEN aufgeführt ist;
 
 d)
 
@@ -194,9 +192,7 @@ Arbeitnehmerschutz
 
 e)
 
-bezieht sich der Begriff Anforderungen dieses Übereinkommens auf die
-Anforderungen in diesen Artikeln, den Regeln und des Teils A des Codes
-dieses Übereinkommens;
+bezieht sich der Begriff Anforderungen dieses Übereinkommens auf die Anforderungen in diesen Artikeln, den Regeln und des Teils A des Codes dieses Übereinkommens;
 
 f)
 
@@ -206,8 +202,7 @@ angeheuert sind oder arbeiten;
 
 g)
 
-schliesst der Begriff Beschäftigungsvertrag für Seeleute sowohl einen
-Arbeitsvertrag als auch einen Heuervertrag ein;
+schliesst der Begriff Beschäftigungsvertrag für Seeleute sowohl einen Arbeitsvertrag als auch einen Heuervertrag ein;
 
 h)
 
@@ -255,8 +250,7 @@ des Codes nicht, soweit der Gegenstand durch die innerstaatlichen Rechtsvorschri
 solche Entscheidung kann nur in Beratung mit den in Betracht kommenden Verbänden der Reeder und der Seeleute und nur in Bezug auf Schiffe mit einer Bruttoraumzahl von weniger als 200, die nicht zu internationalen Reisen verwendet werden,
 getroffen werden.
 7. Alle von einem Mitglied nach den Absätzen 3 oder 5 oder 6 dieses Artikels
-vorgenommenen Festlegungen sind dem Generaldirektor des Internationalen
-Arbeitsamtes mitzuteilen, der sie den Mitgliedern der Organisation notifiziert.
+vorgenommenen Festlegungen sind dem Generaldirektor des Internationalen Arbeitsamtes mitzuteilen, der sie den Mitgliedern der Organisation notifiziert.
 8. Soweit nicht ausdrücklich etwas anderes bestimmt wird, gilt ein Hinweis auf
 dieses Übereinkommen gleichzeitig als ein Hinweis auf die Regeln und den Code.
 
@@ -308,8 +302,7 @@ auf die seiner Hoheitsgewalt unterliegenden Schiffe und Seeleute zu erfüllen, d
 2. Jedes Mitglied hat wirksam seine Hoheitsgewalt und Kontrolle über die Schiffe
 unter seiner Flagge auszuüben, indem es ein System zur Sicherstellung der Erfüllung
 der Anforderungen dieses Übereinkommens einrichtet, einschliesslich regelmässiger
-Überprüfungen, Berichterstattung, Überwachung und gerichtlicher Verfahren
-gemäss den geltenden Gesetzen.
+Überprüfungen, Berichterstattung, Überwachung und gerichtlicher Verfahren gemäss den geltenden Gesetzen.
 3. Jedes Mitglied hat sicherzustellen, dass die Schiffe unter seiner Flagge ein Seearbeitszeugnis und eine Seearbeits-Konformitätserklärung mitführen, wie es dieses
 Übereinkommen vorschreibt.
 4. Ein Schiff, für das dieses Übereinkommen gilt, kann im Einklang mit dem internationalen Recht von einem anderen Mitglied als dem Flaggenstaat überprüft werden, wenn sich das Schiff in einem seiner Häfen befindet, um festzustellen, ob das
@@ -541,8 +534,7 @@ Arbeitnehmerschutz
 dass sich seine Ratifikation auf das Übereinkommen ohne die betreffende Änderung
 bezieht. Im Fall einer Ratifikation mit einer solchen Erklärung tritt das Übereinkommen für das betreffende Mitglied zwölf Monate nach dem Zeitpunkt in Kraft, zu
 dem die Ratifikation eingetragen wurde. Ist einer Ratifikationsurkunde keine solche
-Erklärung beigefügt oder wird die Ratifikation zu oder nach dem in Absatz 4
-genannten Zeitpunkt eingetragen, so tritt das Übereinkommen für das betreffende
+Erklärung beigefügt oder wird die Ratifikation zu oder nach dem in Absatz 4 genannten Zeitpunkt eingetragen, so tritt das Übereinkommen für das betreffende
 Mitglied zwölf Monate nach dem Zeitpunkt in Kraft, zu dem die Ratifikation eingetragen wurde, und nach seinem Inkrafttreten gemäss Absatz 7 dieses Artikels ist die
 Änderung für das betreffende Mitglied verbindlich, sofern die Änderung nichts
 anderes bestimmt.
@@ -554,8 +546,7 @@ sofern nicht ausdrücklich etwas anderes bestimmt wird, gemäss dem in diesem
 Artikel dargelegten Verfahren geändert werden.
 2. Eine Änderung des Codes kann dem Generaldirektor des Internationalen Arbeitsamtes von der Regierung jedes Mitglieds der Organisation oder von der Gruppe der
 Reedervertreter oder der Gruppe der Seeleutevertreter vorgeschlagen werden, die in
-den in Artikel XIII genannten Ausschuss berufen worden sind. Eine von einer
-Regierung vorgeschlagene Änderung muss von mindestens fünf Regierungen von
+den in Artikel XIII genannten Ausschuss berufen worden sind. Eine von einer Regierung vorgeschlagene Änderung muss von mindestens fünf Regierungen von
 Mitgliedern, die das Übereinkommen ratifiziert haben, oder von der in diesem
 Absatz genannten Gruppe der Reedervertreter oder der Seeleutevertreter vorgeschlagen worden sein oder unterstützt werden.
 3. Nachdem er sich vergewissert hat, dass der Änderungsvorschlag den Anforderungen von Absatz 2 dieses Artikels genügt, übermittelt der Generaldirektor den
@@ -587,13 +578,10 @@ eine Mehrheit von mindestens zwei Dritteln der Ausschussmitglieder für die
 c)
 
 diese Mehrheit die Ja-Stimmen von mindestens der Hälfte der Stimmen der
-Regierungen, der Hälfte der Stimmen der Reeder und der Hälfte der Stimmen der Seeleute der auf der Tagung registrierten Ausschussmitglieder
-umfasst, wenn der Vorschlag zur Abstimmung gestellt wird.
+Regierungen, der Hälfte der Stimmen der Reeder und der Hälfte der Stimmen der Seeleute der auf der Tagung registrierten Ausschussmitglieder umfasst, wenn der Vorschlag zur Abstimmung gestellt wird.
 
 5. Die gemäss Absatz 4 dieses Artikels angenommenen Änderungen werden der
-Konferenz auf der nächsten Tagung zur Zustimmung vorgelegt. Eine solche
-Zustimmung erfordert die Mehrheit von zwei Dritteln der von den anwesenden
-Delegierten abgegebenen Stimmen. Wird eine solche Mehrheit nicht erzielt, wird die
+Konferenz auf der nächsten Tagung zur Zustimmung vorgelegt. Eine solche Zustimmung erfordert die Mehrheit von zwei Dritteln der von den anwesenden Delegierten abgegebenen Stimmen. Wird eine solche Mehrheit nicht erzielt, wird die
 vorgeschlagene Änderung an den Ausschuss zur erneuten Prüfung zurückverwiesen,
 falls der Ausschuss dies wünscht.
 6. Die von der Konferenz gebilligten Änderungen werden vom Generaldirektor
@@ -799,11 +787,10 @@ die wirksame Ausbildung der betreffenden Seeleute nach festgelegten Programmen u
 
 b)
 
-die Besonderheit der Aufgabe oder eines anerkannten Ausbildungsprogramms es erforderlich macht, dass die von der Ausnahme erfassten
-Seeleute Aufgaben in der Nacht verrichten und die zuständige Stelle nach
-Beratung mit den in Betracht kommenden Verbänden der Reeder und der
-Seeleute festgestellt hat, dass die Arbeit sich nicht nachteilig auf ihre
-Gesundheit oder ihr Wohlbefinden auswirkt.
+die Besonderheit der Aufgabe oder eines anerkannten Ausbildungsprogramms es erforderlich macht, dass die von der Ausnahme erfassten Seeleute Aufgaben in der Nacht verrichten und die zuständige Stelle nach Beratung
+mit den in Betracht kommenden Verbänden der Reeder und der Seeleute
+festgestellt hat, dass die Arbeit sich nicht nachteilig auf ihre Gesundheit oder
+ihr Wohlbefinden auswirkt.
 
 4. Die Beschäftigung, Anheuerung oder Arbeit von Seeleuten unter 18 Jahren ist
 verboten, wenn diese Arbeiten ihre Gesundheit oder Sicherheit gefährden können.
@@ -884,8 +871,7 @@ vorgeschrieben wird, beträgt:
 a)
 
 die Geltungsdauer des ärztlichen Zeugnisses höchstens zwei Jahre, es sei
-denn, die Seeleute sind jünger als 18 Jahre; in diesem Fall beträgt die
-Geltungsdauer ein Jahr;
+denn, die Seeleute sind jünger als 18 Jahre; in diesem Fall beträgt die Geltungsdauer ein Jahr;
 
 b)
 
@@ -967,8 +953,7 @@ Norm A1.4
 Anwerbung und Arbeitsvermittlung
 
 1. Jedes Mitglied, das einen öffentlichen Anwerbungs- und Arbeitsvermittlungsdienst betreibt, hat sicherzustellen, dass der Dienst in ordnungsgemässer Weise
-betrieben wird und dass von ihm die in dem Übereinkommen vorgesehenen
-Beschäftigungsrechte der Seeleute geschützt und gefördert werden.
+betrieben wird und dass von ihm die in dem Übereinkommen vorgesehenen Beschäftigungsrechte der Seeleute geschützt und gefördert werden.
 2. Falls im Hoheitsgebiet eines Mitglieds private Anwerbungs- und Arbeitsvermittlungsdienste tätig sind, deren Hauptzweck die Anwerbung und Vermittlung von
 Seeleuten ist oder die eine erhebliche Anzahl von Seeleuten anwerben und vermitteln, dürfen Übereinstimmung mit einem vereinheitlichten Bewilligungs- oder
 Zulassungssystem oder einer anderen Art der Regulierung betrieben werden. Dieses
@@ -1002,10 +987,8 @@ den Betrieb des Anwerbungs- und Arbeitsvermittlungsdienstes gestatten;
 
 d)
 
-der Anwerbungs- und Arbeitsvermittlungsdienst wird ordnungsgemäss
-betrieben, und es bestehen Massnahmen zum Schutz und zur Förderung der
-Beschäftigungsrechte der Seeleute, die jenen vergleichbar sind, die in
-Absatz 5 dieser Norm vorgesehen sind.
+der Anwerbungs- und Arbeitsvermittlungsdienst wird ordnungsgemäss betrieben, und es bestehen Massnahmen zum Schutz und zur Förderung der
+Beschäftigungsrechte der Seeleute, die jenen vergleichbar sind, die in Absatz 5 dieser Norm vorgesehen sind.
 
 4. Die Bestimmungen dieser Norm oder der Regel 1.4 sind nicht so auszulegen, als:
 a)
@@ -1031,8 +1014,7 @@ sie davon abzuhalten;
 
 b)
 
-zu verlangen, dass von den Seeleuten weder unmittelbar noch mittelbar
-Gebühren oder sonstige Kosten für die Anwerbung oder Beschäftigung von
+zu verlangen, dass von den Seeleuten weder unmittelbar noch mittelbar Gebühren oder sonstige Kosten für die Anwerbung oder Beschäftigung von
 Seeleuten ganz oder teilweise zu tragen sind, mit Ausnahme der Kosten für
 die Beschaffung eines nationalen gesetzlich vorgeschriebenen ärztlichen
 21
@@ -1052,8 +1034,7 @@ Stelle zur Prüfung zugänglich sein muss,
 ii) gewährleisten, dass die Seeleute über ihre Rechte und Pflichten aufgrund ihres Beschäftigungsvertrags vor oder während der Einstellung
 informiert werden und dass entsprechende Vorkehrungen getroffen
 werden, damit die Seeleute ihre Beschäftigungsverträge vor und nach
-der Unterzeichnung prüfen können und damit sie eine Kopie der
-Beschäftigungsverträge erhalten,
+der Unterzeichnung prüfen können und damit sie eine Kopie der Beschäftigungsverträge erhalten,
 iii) sich vergewissern, dass alle durch sie angeworbenen oder vermittelten
 Seeleute qualifiziert sind, die für die betreffende Tätigkeit erforderlichen Dokumente besitzen und die Beschäftigungsverträge den geltenden Rechtsvorschriften und einem etwaigen Gesamtarbeitsvertrag, der
 Bestandteil des Beschäftigungsvertrags ist, entsprechen,
@@ -1113,8 +1094,7 @@ c)
 
 geeignete Vorkehrungen für die Mitarbeit der repräsentativen Verbände der
 Reeder und der Seeleute an der Organisation und Tätigkeit der öffentlichen
-Anwerbungs- und Arbeitsvermittlungsdienste zu treffen, soweit solche
-bestehen;
+Anwerbungs- und Arbeitsvermittlungsdienste zu treffen, soweit solche bestehen;
 
 d)
 
@@ -1125,17 +1105,17 @@ Sammlung, Speicherung und Verknüpfung solcher Daten sowie ihrer Weitergabe an D
 
 e)
 
-über ein Verfahren für die Sammlung und Analyse aller einschlägigen
-Informationen über den Arbeitsmarkt für Seeleute zu verfügen, einschliesslich des derzeitigen und des voraussichtlichen Angebots an Seeleuten, die als
-Besatzungsmitglieder arbeiten, gegliedert nach Alter, Geschlecht, Dienstgrad und Qualifikationen sowie den Erfordernissen des Seeschifffahrtssektors, wobei die Sammlung von Daten über Alter und Geschlecht nur
-23
+über ein Verfahren für die Sammlung und Analyse aller einschlägigen Informationen über den Arbeitsmarkt für Seeleute zu verfügen, einschliesslich
+des derzeitigen und des voraussichtlichen Angebots an Seeleuten, die als Besatzungsmitglieder arbeiten, gegliedert nach Alter, Geschlecht, Dienstgrad
+und Qualifikationen sowie den Erfordernissen des Seeschifffahrtssektors,
+wobei die Sammlung von Daten über Alter und Geschlecht nur für statisti23
 
 0.822.81
 
 Arbeitnehmerschutz
 
-für statistische Zwecke oder zur Verwendung im Rahmen eines Programms
-zur Verhütung von Diskriminierung aufgrund des Alters oder des Geschlechts zulässig ist;
+sche Zwecke oder zur Verwendung im Rahmen eines Programms zur Verhütung von Diskriminierung aufgrund des Alters oder des Geschlechts zulässig
+ist;
 f)
 
 sicherzustellen, dass das Personal, das verantwortlich ist für die Beaufsichtigung der öffentlichen und privaten Anwerbungs- und Arbeitsvermittlungsdienste für Besatzungsmitglieder, die für den sicheren Schiffsbetrieb und die
@@ -1167,8 +1147,7 @@ die sie erfüllen müssen, um eine Beschäftigung zu erhalten;
 
 b)
 
-Führung vollständiger Unterlagen über die durch ihr Anwerbungs- und
-Arbeitsvermittlungssystem erfassten Seeleute, unter gebührender Berücksichtigung des Rechts auf Privatsphäre und der Notwendigkeit des Schutzes
+Führung vollständiger Unterlagen über die durch ihr Anwerbungs- und Arbeitsvermittlungssystem erfassten Seeleute, unter gebührender Berücksichtigung des Rechts auf Privatsphäre und der Notwendigkeit des Schutzes
 der Vertraulichkeit, die mindestens Folgendes umfassen sollten:
 i) Qualifikationen der Seeleute,
 ii) Beschäftigungsnachweise,
@@ -1178,15 +1157,13 @@ iv) beschäftigungsrelevante medizinische Angaben;
 c)
 
 Führung auf dem neuesten Stand befindlicher Listen der Schiffe, für die die
-Anwerbungs- und Arbeitsvermittlungsdienste Seeleute vermitteln, und
-Sicherstellung, dass die Möglichkeit besteht, die Dienste in einem Notfall
-jederzeit zu erreichen;
+Anwerbungs- und Arbeitsvermittlungsdienste Seeleute vermitteln, und Sicherstellung, dass die Möglichkeit besteht, die Dienste in einem Notfall jederzeit zu erreichen;
 
 d)
 
-Verfahren, die sicherstellen, dass Seeleute von den Anwerbungs- und
-Arbeitsvermittlungsdiensten für Seeleute oder deren Personal nicht ausgebeutet werden in Bezug auf das Angebot einer Anstellung auf bestimmten
-Schiffen oder bei bestimmten Unternehmen;
+Verfahren, die sicherstellen, dass Seeleute von den Anwerbungs- und Arbeitsvermittlungsdiensten für Seeleute oder deren Personal nicht ausgebeutet
+werden in Bezug auf das Angebot einer Anstellung auf bestimmten Schiffen
+oder bei bestimmten Unternehmen;
 
 e)
 
@@ -1228,8 +1205,7 @@ durch die Familien von Seeleuten, während die Seeleute auf See sind, unverzügl
 
 k)
 
-Nachprüfung, dass die Arbeitsbedingungen auf den Schiffen, auf die Seeleute vermittelt werden, den anwendbaren, zwischen einem Reeder und
-einem repräsentativen Verband der Seeleute geschlossenen Gesamtarbeitsverträgen entsprechen, und Vermittlung von Seeleuten grundsätzlich nur an
+Nachprüfung, dass die Arbeitsbedingungen auf den Schiffen, auf die Seeleute vermittelt werden, den anwendbaren, zwischen einem Reeder und einem repräsentativen Verband der Seeleute geschlossenen Gesamtarbeitsverträgen entsprechen, und Vermittlung von Seeleuten grundsätzlich nur an
 Reeder, die den Seeleuten Beschäftigungsbedingungen bieten, die den geltenden Rechtsvorschriften oder Gesamtarbeitsverträgen entsprechen.
 
 3. Es sollte erwogen werden, die internationale Zusammenarbeit zwischen den
@@ -1328,8 +1304,7 @@ Seearbeitsübereinkommen, 2006
 2. Soweit der Beschäftigungsvertrag für Seeleute ganz oder teilweise auf einem
 Gesamtarbeitsvertrag basiert, hat ein Abdruck dieses Vertrags an Bord verfügbar zu
 sein. Soweit der Beschäftigungsvertrag für Seeleute und jeder anwendbare Gesamtarbeitsvertrag nicht in englischer Sprache abgefasst sind, muss Folgendes auch in
-englischer Übersetzung vorliegen (mit Ausnahme von Schiffen, die nur in der
-Inlandfahrt eingesetzt sind):
+englischer Übersetzung vorliegen (mit Ausnahme von Schiffen, die nur in der Inlandfahrt eingesetzt sind):
 a)
 
 ein Exemplar eines Mustervertrags;
@@ -1349,8 +1324,7 @@ Seeleute enthalten sein müssen. Beschäftigungsverträge für Seeleute müssen 
 jedem Falle die folgenden Angaben enthalten:
 a)
 
-den vollständigen Namen der Seeleute, ihr Geburtsdatum oder Alter und
-ihren Geburtsort;
+den vollständigen Namen der Seeleute, ihr Geburtsdatum oder Alter und ihren Geburtsort;
 
 b)
 
@@ -1380,8 +1354,7 @@ die Beendigung des Vertrags und deren Voraussetzungen, insbesondere:
 i) wenn der Vertrag auf unbestimmte Zeit geschlossen ist, die Voraussetzungen, die jede Partei zur Kündigung berechtigen, sowie die massgebliche Kündigungsfrist, wobei die Frist für die Kündigung durch
 den Reeder nicht kürzer sein darf als die für die Kündigung durch die
 Seeleute,
-ii) wenn der Vertrag auf bestimmte Zeit geschlossen ist, den Tag des
-Ablaufs des Vertrags,
+ii) wenn der Vertrag auf bestimmte Zeit geschlossen ist, den Tag des Ablaufs des Vertrags,
 iii) wenn der Vertrag für eine Reise geschlossen ist, den Bestimmungshafen und die Angabe der Frist nach Ankunft, nach deren Ablauf die Seeleute abmustern können;
 
 h)
@@ -1481,8 +1454,7 @@ Besondere Begriffsbestimmungen
 a)
 
 Vollmatrose alle Seeleute, die als befähigt zur Erfüllung jeder Tätigkeit mit
-Ausnahme von leitenden oder Spezialaufgaben gelten, die von einem Mitglied des Decksdienstes gefordert werden kann, oder alle Seeleute, die
-gemäss den innerstaatlichen Rechtsvorschriften oder Praktiken oder gemäss
+Ausnahme von leitenden oder Spezialaufgaben gelten, die von einem Mitglied des Decksdienstes gefordert werden kann, oder alle Seeleute, die gemäss den innerstaatlichen Rechtsvorschriften oder Praktiken oder gemäss
 Gesamtarbeitsvertrag als Vollmatrosen definiert sind;
 
 b)
@@ -1525,8 +1497,7 @@ b)
 
 sollte für die Zwecke der Berechnung der Überstunden die durch das Grundentgelt oder die Grundheuer abgedeckte wöchentliche Normalarbeitszeit
 durch die innerstaatlichen Rechtsvorschriften vorgeschrieben werden, wenn
-sie nicht durch Gesamtarbeitsverträge festgesetzt ist; sie sollte aber 48 Stunden pro Woche nicht überschreiten; Gesamtarbeitsverträge können eine
-andere, aber keine ungünstigere Behandlung vorsehen;
+sie nicht durch Gesamtarbeitsverträge festgesetzt ist; sie sollte aber 48 Stunden pro Woche nicht überschreiten; Gesamtarbeitsverträge können eine andere, aber keine ungünstigere Behandlung vorsehen;
 
 c)
 
@@ -1589,10 +1560,8 @@ b)
 der Beschäftigungsvertrag für Seeleute mit den vereinbarten Heuern oder
 Heuersätzen sollte an Bord mitgeführt werden; alle Seeleute sollten über den
 Betrag der Heuern oder der Heuersätze informiert werden, entweder indem
-den Seeleuten mindestens eine unterzeichnete Kopie der einschlägigen
-Informationen in einer ihnen verständlichen Sprache ausgehändigt oder
-indem eine Kopie des Vertrags an einem der Besatzung zugänglichen Ort
-ausgehängt wird, oder durch andere geeignete Mittel;
+den Seeleuten mindestens eine unterzeichnete Kopie der einschlägigen Informationen in einer ihnen verständlichen Sprache ausgehändigt oder indem
+eine Kopie des Vertrags an einem der Besatzung zugänglichen Ort ausgehängt wird, oder durch andere geeignete Mittel;
 
 c)
 
@@ -1621,8 +1590,7 @@ h)
 
 Abzüge vom Entgelt sollten nur dann gestattet sein, wenn:
 i) dies in den innerstaatlichen Rechtsvorschriften oder in einem anwendbaren Gesamtarbeitsvertrag ausdrücklich vorgesehen ist und die Seeleute in der nach Ansicht der zuständigen Stelle zweckmässigsten Weise über die Bedingungen für solche Abzüge informiert worden sind,
-ii) sie insgesamt die Grenze nicht überschreiten, die durch die innerstaatlichen Rechtsvorschriften oder durch Gesamtarbeitsverträge oder
-gerichtliche Entscheidungen für solche Abzüge festgesetzt worden ist;
+ii) sie insgesamt die Grenze nicht überschreiten, die durch die innerstaatlichen Rechtsvorschriften oder durch Gesamtarbeitsverträge oder gerichtliche Entscheidungen für solche Abzüge festgesetzt worden ist;
 
 i)
 
@@ -1640,9 +1608,7 @@ an Bord zu überprüfen, um sicherzustellen, dass angemessene und vernünftige P
 
 l)
 
-soweit Heuerforderungen der Seeleute und sonstige ihnen aufgrund ihrer
-Beschäftigung geschuldete Beträge nicht gemäss den Bestimmungen des
-Internationalen Übereinkommens über Schiffspfandrechte und Schiffshypotheken, 1993, gesichert sind, sollten solche Forderungen gemäss dem Über-
+soweit Heuerforderungen der Seeleute und sonstige ihnen aufgrund ihrer Beschäftigung geschuldete Beträge nicht gemäss den Bestimmungen des Internationalen Übereinkommens über Schiffspfandrechte und Schiffshypotheken, 1993, gesichert sind, sollten solche Forderungen gemäss dem Über-
 
 31
 
@@ -1771,8 +1737,7 @@ Arbeitnehmerschutz
 Mindestmass beschränkt und keine Übermüdung verursacht.
 8. In Fällen, in denen Seeleute Bereitschaftsdienst haben, wenn beispielsweise ein
 Maschinenraum unbesetzt ist, ist den Seeleuten eine angemessene Ruhezeit als
-Ausgleich zu gewähren, wenn die normale Ruhezeit durch Aufrufe zur Arbeit
-gestört wird.
+Ausgleich zu gewähren, wenn die normale Ruhezeit durch Aufrufe zur Arbeit gestört wird.
 9. Falls kein Gesamtarbeitsvertrag oder Schiedsspruch vorhanden ist oder falls die
 zuständige Stelle feststellt, dass die Bestimmungen des Gesamtarbeitsvertrags oder
 Schiedsspruchs in Bezug auf Absatz 7 oder 8 dieser Norm unzureichend sind, hat
@@ -1845,8 +1810,7 @@ nicht angewendet werden, wenn:
 a)
 
 sie für junge Seeleute im Decks-, Maschinen- und Verpflegungsdienst, die
-zum Wachdienst eingeteilt sind oder in Wechselschichten arbeiten, nicht
-angewendet werden können; oder
+zum Wachdienst eingeteilt sind oder in Wechselschichten arbeiten, nicht angewendet werden können; oder
 
 b)
 
@@ -1943,8 +1907,7 @@ Gepflogenheiten entsprechende Art und Weise bestimmt, so sollte sie vom Reeder
 nach Anhörung der jeweils beteiligten Seeleute oder ihrer Vertreter und nach Möglichkeit im Einvernehmen mit diesen festgesetzt werden.
 2. Seeleute sollten grundsätzlich das Recht haben, ihren Jahresurlaub an dem Ort zu
 verbringen, zu dem sie eine starke Verbindung haben, was unter normalen Umständen derselbe Ort ist, zu dem sie Anspruch auf Heimschaffung haben. Seeleute sollten ohne ihre Zustimmung nicht dazu angehalten werden, den ihnen zustehenden
-Jahresurlaub an einem anderen Ort zu nehmen, es sei denn, dass im Beschäftigungsvertrag für Seeleute oder in innerstaatlichen Rechtsvorschriften etwas anderes
-bestimmt ist.
+Jahresurlaub an einem anderen Ort zu nehmen, es sei denn, dass im Beschäftigungsvertrag für Seeleute oder in innerstaatlichen Rechtsvorschriften etwas anderes bestimmt ist.
 3. Seeleute, die ihren Jahresurlaub an einem anderen als dem nach Absatz 2 dieser
 Leitlinie zugelassenen Ort antreten müssen, sollten Anspruch auf unentgeltliche
 Beförderung an den Ort ihrer Anheuerung oder Anwerbung haben, je nachdem,
@@ -1961,8 +1924,7 @@ Teilung und Zusammenlegung
 Jahr zustehenden Jahresurlaubs mit einem späteren Urlaub kann von der zuständigen
 Stelle oder durch geeignete Verfahren in jedem Land zugelassen werden.
 2. Vorbehaltlich Absatz 1 dieser Leitlinie und sofern eine für den betreffenden
-Reeder und die betreffenden Seeleute geltende Vereinbarung nichts anderes
-bestimmt, sollte der in dieser Leitlinie empfohlene bezahlte Jahresurlaub zusammenhängend gewährt werden.
+Reeder und die betreffenden Seeleute geltende Vereinbarung nichts anderes bestimmt, sollte der in dieser Leitlinie empfohlene bezahlte Jahresurlaub zusammenhängend gewährt werden.
 Leitlinie B2.4.4
 
 Junge Seeleute
@@ -2113,8 +2075,7 @@ Arbeitnehmerschutz
 nicht in der Lage ist, seine gesetzlichen oder vertraglichen Verpflichtungen als Arbeitgeber der Seeleute weiterhin zu erfüllen,
 iv) falls ein Schiff in ein Kriegsgebiet im Sinne der innerstaatlichen
 Rechtsvorschriften oder der Beschäftigungsverträge für Seeleute unterwegs ist, in das sich die Seeleute nicht begeben wollen,
-v) falls das Arbeitsverhältnis gemäss einem Schiedsspruch oder einem
-Gesamtarbeitsvertrag beendet oder unterbrochen wird oder das Arbeitsverhältnis aus irgendeinem anderen ähnlichen Grund beendet wird.
+v) falls das Arbeitsverhältnis gemäss einem Schiedsspruch oder einem Gesamtarbeitsvertrag beendet oder unterbrochen wird oder das Arbeitsverhältnis aus irgendeinem anderen ähnlichen Grund beendet wird.
 2. Bei der Festlegung der Höchstdauer der Dienstzeiten an Bord, nach denen die
 Seeleute in Übereinstimmung mit diesem Code Anspruch auf Heimschaffung haben,
 sollte den Faktoren Rechnung getragen werden, die sich auf die Arbeitsumwelt der
@@ -2153,8 +2114,7 @@ sollten nicht von dem den Seeleuten zustehenden bezahlten Urlaub abgezogen
 werden.
 5. Die Reeder sollten verpflichtet sein, weiterhin die Kosten für die Heimschaffung
 der betreffenden Seeleute zu tragen, bis sie an einem in diesem Code vorgeschriebenen Bestimmungsort angelangt sind oder ihnen eine angemessene Beschäftigung an
-Bord eines Schiffes verschafft wird, das sich nach einem dieser vorgesehenen
-Bestimmungshäfen begibt.
+Bord eines Schiffes verschafft wird, das sich nach einem dieser vorgesehenen Bestimmungshäfen begibt.
 6. Jedes Mitglied sollte vorsehen, dass die Reeder dafür verantwortlich sind, Vorkehrungen für die Heimschaffung mit geeigneten und schnellen Mitteln zu treffen.
 Die Beförderung sollte normalerweise auf dem Luftweg erfolgen. Das Mitglied
 sollte die Bestimmungsorte vorschreiben, nach denen Seeleute heimgeschafft werden können. Zu den Bestimmungsorten sollten die Länder gehören, zu denen die
@@ -2250,9 +2210,7 @@ Leitlinie B2.6.1
 
 Berechnung der Entschädigung wegen Arbeitslosigkeit
 
-1. Die Entschädigung für durch Schiffsverlust oder Schiffbruch eingetretene
-Arbeitslosigkeit sollte für die Tage geleistet werden, die die Seeleute tatsächlich
-arbeitslos sind, und zwar in der Höhe der im Beschäftigungsvertrag vereinbarten
+1. Die Entschädigung für durch Schiffsverlust oder Schiffbruch eingetretene Arbeitslosigkeit sollte für die Tage geleistet werden, die die Seeleute tatsächlich arbeitslos sind, und zwar in der Höhe der im Beschäftigungsvertrag vereinbarten
 Heuern. Doch kann der Gesamtbetrag der an die einzelnen Seeleute zu leistenden
 Entschädigung auf den Betrag der zweifachen Monatsheuer beschränkt werden.
 2. Jedes Mitglied hat sicherzustellen, dass diese Entschädigungen nach den gleichen
@@ -2301,15 +2259,13 @@ Beilegung von Streitigkeiten
 
 1. Jedes Mitglied sollte zur Untersuchung und Beilegung von Beschwerden oder
 Streitigkeiten betreffend die Besatzungsstärke eines Schiffes ein wirksames Verfahren einführen oder sich über dessen Vorhandensein vergewissern.
-2. Vertreter der Verbände der Reeder und der Seeleute sollten allein oder in
-Zusammenarbeit mit anderen Personen oder Behörden bei diesem Verfahren mitwirken.
+2. Vertreter der Verbände der Reeder und der Seeleute sollten allein oder in Zusammenarbeit mit anderen Personen oder Behörden bei diesem Verfahren mitwirken.
 Regel 2.8
 
 Berufliche Entwicklung und Qualifizierung sowie
 Beschäftigungschancen für Seeleute
 
-Zweck: Förderung der beruflichen Entwicklung und Qualifizierung sowie der
-Beschäftigungschancen für Seeleute
+Zweck: Förderung der beruflichen Entwicklung und Qualifizierung sowie der Beschäftigungschancen für Seeleute
 1. Jedes Mitglied muss über eine innerstaatliche Politik verfügen, um die Beschäftigung im Seeschifffahrtssektor zu stärken und die berufliche Entwicklung und
 Qualifizierung sowie grössere Beschäftigungschancen für in ihrem Hoheitsgebiet
 wohnende Seeleute zu fördern.
@@ -2515,14 +2471,12 @@ Seearbeitsübereinkommen, 2006
 0.822.81
 
 achtern anzuordnen; lediglich in solchen Ausnahmefällen, in denen Grösse,
-Art oder beabsichtigte Einsatzart des Schiffes jede andere Anordnung
-undurchführbar erscheinen lässt, können die Schlafräume im Vorschiff, keinesfalls aber vor dem Kollisionsschott, angeordnet werden;
+Art oder beabsichtigte Einsatzart des Schiffes jede andere Anordnung undurchführbar erscheinen lässt, können die Schlafräume im Vorschiff, keinesfalls aber vor dem Kollisionsschott, angeordnet werden;
 d)
 
 auf Fahrgastschiffen und Spezialschiffen, die gemäss dem IMO-Code über
-die Sicherheit von Spezialschiffen, 1983, und späteren Fassungen (nachstehend «Spezialschiffe» genannt) gebaut worden sind, kann von der zuständigen Stelle unter der Bedingung, dass Vorkehrungen für ausreichende
-Beleuchtung und Belüftung getroffen sind, die Anordnung von Schlafräumen unterhalb der Ladelinie zugelassen werden, aber keinesfalls unmittelbar
-unterhalb der für Arbeiten genutzten Gänge;
+die Sicherheit von Spezialschiffen, 1983, und späteren Fassungen (nachstehend «Spezialschiffe» genannt) gebaut worden sind, kann von der zuständigen Stelle unter der Bedingung, dass Vorkehrungen für ausreichende Beleuchtung und Belüftung getroffen sind, die Anordnung von Schlafräumen
+unterhalb der Ladelinie zugelassen werden, aber keinesfalls unmittelbar unterhalb der für Arbeiten genutzten Gänge;
 
 e)
 
@@ -2580,8 +2534,7 @@ Sonderregelungen, die für Fahrgastschiffe zugelassen werden können, in den Sch
 
 Arbeitnehmerschutz
 
-räumen und Messen Belichtung durch Tageslicht und ausreichende künstliche
-Beleuchtung vorzusehen.
+räumen und Messen Belichtung durch Tageslicht und ausreichende künstliche Beleuchtung vorzusehen.
 9. Wenn Schlafräume an Bord der Schiffe erforderlich sind, finden die folgenden
 Anforderungen für Schlafräume Anwendung:
 
@@ -2624,8 +2577,7 @@ g)
 
 um jedoch auf Schiffen mit einer Bruttoraumzahl von weniger als 3.000,
 Fahrgastschiffen und Spezialschiffen die Einrichtung von Schlafräumen mit
-Einzelkojen zu ermöglichen, kann die zuständige Stelle für diese Schiffe
-geringere Bodenflächen zulassen;
+Einzelkojen zu ermöglichen, kann die zuständige Stelle für diese Schiffe geringere Bodenflächen zulassen;
 
 h)
 
@@ -2671,8 +2623,7 @@ l)
 auf Fahrgastschiffen und Spezialschiffen darf die Bodenfläche der Schlafräume von Seeleuten, die die Aufgaben von Schiffsoffizieren ausführen, pro
 Person nicht geringer sein als 7,5 Quadratmeter im Fall von Junioroffizieren
 und nicht geringer als 8,5 Quadratmeter im Fall von leitenden Offizieren,
-wenn ihnen neben dem Schlafraum kein gesonderter Wohnraum oder anderer Raum zur Verfügung steht; unter «Junioroffiziere» werden auf betrieblicher Ebene und unter «leitende Offiziere» auf Managementebene tätige
-Offiziere verstanden;
+wenn ihnen neben dem Schlafraum kein gesonderter Wohnraum oder anderer Raum zur Verfügung steht; unter «Junioroffiziere» werden auf betrieblicher Ebene und unter «leitende Offiziere» auf Managementebene tätige Offiziere verstanden;
 
 m) dem Kapitän, dem leitenden Ingenieur und dem leitenden nautischen Offizier muss zusätzlich zu ihrem Schlafraum ein mit ihrem Schlafraum unmittelbar in Verbindung stehender Wohnraum, Tagesraum oder gleichwertiger
 zusätzlicher Raum zur Verfügung stehen; Schiffe mit einer Bruttoraumzahl
@@ -2708,8 +2659,7 @@ aufzuweisen und ansprechend möbliert und ausgestattet zu sein (einschliesslich 
 
 Arbeitnehmerschutz
 
-sie für die Anzahl der Seeleute ausreichend sein müssen, die sie üblicherweise gleichzeitig benutzen; soweit erforderlich, sind Vorkehrungen für
-getrennte oder gemeinsame Messen zu treffen.
+sie für die Anzahl der Seeleute ausreichend sein müssen, die sie üblicherweise gleichzeitig benutzen; soweit erforderlich, sind Vorkehrungen für getrennte oder gemeinsame Messen zu treffen.
 11. Hinsichtlich der Anforderungen an Sanitäreinrichtungen:
 a)
 
@@ -2738,8 +2688,7 @@ mit Ausnahme von Fahrgastschiffen muss jeder Schlafraum mit einem eigenen Waschb
 e)
 
 bei Fahrgastschiffen, die normalerweise zu Reisen mit einer Fahrtdauer von
-höchstens vier Stunden eingesetzt werden, kann die zuständige Stelle Sonderregelungen oder eine Herabsetzung der Anzahl der vorgeschriebenen
-sanitären Einrichtungen in Erwägung ziehen;
+höchstens vier Stunden eingesetzt werden, kann die zuständige Stelle Sonderregelungen oder eine Herabsetzung der Anzahl der vorgeschriebenen sanitären Einrichtungen in Erwägung ziehen;
 
 f)
 
@@ -2799,8 +2748,7 @@ Absatz 9 Buchstabe f) und h) bis einschliesslich Buchstabe l) lediglich in
 Bezug auf die Bodenfläche.
 
 21. Ausnahmen von den Anforderungen dieser Norm dürfen nur vorgenommen
-werden, wenn sie in dieser Norm ausdrücklich zugelassen sind, und nur für besondere Umstände, in denen sich solche Ausnahmen aus stichhaltigen Gründen eindeutig rechtfertigen lassen, sowie vorbehaltlich des Schutzes der Gesundheit und
-Sicherheit der Seeleute.
+werden, wenn sie in dieser Norm ausdrücklich zugelassen sind, und nur für besondere Umstände, in denen sich solche Ausnahmen aus stichhaltigen Gründen eindeutig rechtfertigen lassen, sowie vorbehaltlich des Schutzes der Gesundheit und Sicherheit der Seeleute.
 Leitlinie B3.1
 
 Unterkünfte und Freizeiteinrichtungen
@@ -2843,9 +2791,7 @@ einzelnen Aggregaten bestehendes System handelt, so beschaffen sein, dass:
 a)
 
 im Vergleich zu den Aussenluftbedingungen eine befriedigende Temperatur
-und relative Luftfeuchtigkeit aufrechterhalten und eine ausreichende Lufterneuerung in allen klimatisierten Räumen gewährleistet wird, sie den
-Besonderheiten des Schiffsbetriebs auf See Rechnung tragen und keine
-übermässigen Geräusche oder Vibrationen verursachen;
+und relative Luftfeuchtigkeit aufrechterhalten und eine ausreichende Lufterneuerung in allen klimatisierten Räumen gewährleistet wird, sie den Besonderheiten des Schiffsbetriebs auf See Rechnung tragen und keine übermässigen Geräusche oder Vibrationen verursachen;
 
 b)
 
@@ -3042,8 +2988,7 @@ Arbeitnehmerschutz
 
 Krankenraum
 
-1. Der Krankenraum sollte so beschaffen sein, dass Konsultationen sowie die
-Gewährung medizinischer Erster Hilfe erleichtert und die Ausbreitung von Infektionskrankheiten verhindert werden.
+1. Der Krankenraum sollte so beschaffen sein, dass Konsultationen sowie die Gewährung medizinischer Erster Hilfe erleichtert und die Ausbreitung von Infektionskrankheiten verhindert werden.
 2. Zugang, Betten, Beleuchtung, Lüftung, Heizung und Wasserversorgung sollten
 so angeordnet sein, dass die Bequemlichkeit der Kranken gewährleistet ist und ihre
 Behandlung erleichtert wird.
@@ -3075,15 +3020,13 @@ a)
 
 sauberes Bettzeug sowie Messeausstattung für alle Seeleute zum Gebrauch
 an Bord sollten vom Reeder während der Dauer der Tätigkeit an Bord zur
-Verfügung gestellt werden; die Seeleute sollten für die Rückgabe dieser
-Gegenstände zu den vom Kapitän festgesetzten Zeiten und bei Beendigung
-des Borddienstes verantwortlich sein;
+Verfügung gestellt werden; die Seeleute sollten für die Rückgabe dieser Gegenstände zu den vom Kapitän festgesetzten Zeiten und bei Beendigung des
+Borddienstes verantwortlich sein;
 
 b)
 
 das Bettzeug sollte von guter Beschaffenheit sein; Teller, Gläser und andere
-Messeausstattungen sollten aus zugelassenem und leicht zu säuberndem
-Material bestehen;
+Messeausstattungen sollten aus zugelassenem und leicht zu säuberndem Material bestehen;
 
 c)
 
@@ -3149,8 +3092,7 @@ Seeleute in Erwägung gezogen werden;
 
 j)
 
-angemessener Zugang zu Schiff-Land-Fernsprechverbindungen, E-Mailund Internet-Diensten, soweit vorhanden, und etwaige Gebühren für die
-Benutzung dieser Dienste sollten preisgünstig sein.
+angemessener Zugang zu Schiff-Land-Fernsprechverbindungen, E-Mailund Internet-Diensten, soweit vorhanden, und etwaige Gebühren für die Benutzung dieser Dienste sollten preisgünstig sein.
 
 5. Es sollte alles getan werden, um sicherzustellen, dass die Post der Seeleute möglichst verlässlich und unverzüglich zugestellt wird. Ferner sollte angestrebt werden,
 dass Seeleute kein Nachporto zu zahlen haben, wenn ihre Post aus Gründen, die sich
@@ -3175,9 +3117,8 @@ Arbeitnehmerschutz
 Ladewinden, den Lüftungs-, Heizungs- und Klimaanlagen und anderen lärmerzeugenden Maschinen und Anlagen angeordnet werden.
 2. Beim Bau und bei der Verkleidung der Wände, Decken und Böden in den Lärmquellen aufweisenden Räumen sowie von selbst schliessenden schalldichten Türen
 in Maschinenräumen sollten Schallabdichtungen und andere geeignete schallschluckende Materialien verwandt werden.
-3. Für das Maschinenraumpersonal sollten, soweit dies durchführbar ist, im
-Maschinenraum und anderen Räumen, in denen sich Maschinen befinden, schalldichte Leitstände vorgesehen werden. Arbeitsräume, wie zum Beispiel die Maschinenwerkstatt, sollten, soweit dies durchführbar ist, vom allgemeinen Maschinenraumlärm isoliert werden, und es sollten Massnahmen zur Verringerung des
-Betriebslärms der Maschinen ergriffen werden.
+3. Für das Maschinenraumpersonal sollten, soweit dies durchführbar ist, im Maschinenraum und anderen Räumen, in denen sich Maschinen befinden, schalldichte
+Leitstände vorgesehen werden. Arbeitsräume, wie zum Beispiel die Maschinenwerkstatt, sollten, soweit dies durchführbar ist, vom allgemeinen Maschinenraumlärm isoliert werden, und es sollten Massnahmen zur Verringerung des Betriebslärms der Maschinen ergriffen werden.
 4. Die Lärmpegelbegrenzungen für Arbeits- und Aufenthaltsräume sollten den in
 den internationalen Leitlinien der IAO über Expositionspegel, einschliesslich derjenigen in der IAA-Richtliniensammlung mit dem Titel Umgebungsfaktoren am
 Arbeitsplatz, 2001, und gegebenenfalls den speziellen, von der Internationalen
@@ -3216,8 +3157,7 @@ Seearbeitsübereinkommen, 2006
 Mindestnormen erfüllen:
 a)
 
-eine unter Berücksichtigung der Anzahl der Seeleute an Bord, ihrer kulturellen Eigenheiten und religiösen Gebräuche, soweit sie sich auf das Essen
-beziehen, und der Dauer und Art der Reise nach Menge, Nährwert, Güte und
+eine unter Berücksichtigung der Anzahl der Seeleute an Bord, ihrer kulturellen Eigenheiten und religiösen Gebräuche, soweit sie sich auf das Essen beziehen, und der Dauer und Art der Reise nach Menge, Nährwert, Güte und
 Abwechslung angemessene Versorgung mit Nahrungsmitteln und Trinkwasser;
 
 b)
@@ -3232,11 +3172,10 @@ ordnungsgemäss ausgebildet sein.
 
 3. Reeder müssen sicherstellen, dass als Schiffskoch angestellte Seeleute hierfür
 ausgebildet und qualifiziert sind und die Anforderungen der innerstaatlichen Rechtsvorschriften des jeweiligen Mitglieds an die Position erfüllen.
-4. Die Anforderungen nach Absatz 3 dieser Norm haben den erfolgreichen
-Abschluss eines von der zuständigen Stelle gebilligten oder anerkannten Lehrgangs
-zu umfassen, der sich mit praktischen Kenntnissen über die Zubereitung von Speisen, Nahrungsmittel- und persönlicher Hygiene, der Nahrungsmittellagerung, der
-Kontrolle des Lagerbestands, dem Umweltschutz und der Gesundheit und Sicherheit
-bei der Verpflegung befasst.
+4. Die Anforderungen nach Absatz 3 dieser Norm haben den erfolgreichen Abschluss eines von der zuständigen Stelle gebilligten oder anerkannten Lehrgangs zu
+umfassen, der sich mit praktischen Kenntnissen über die Zubereitung von Speisen,
+Nahrungsmittel- und persönlicher Hygiene, der Nahrungsmittellagerung, der Kontrolle des Lagerbestands, dem Umweltschutz und der Gesundheit und Sicherheit bei
+der Verpflegung befasst.
 5. An Bord von Schiffen mit einer vorgeschriebenen Mannschaftsstärke von weniger als zehn Personen, die aufgrund der Mannschaftsgrösse oder Einsatzart von der
 zuständigen Stelle nicht verpflichtet werden, einen voll qualifizierten Koch an Bord
 zu haben, muss jeder, der in der Küche Speisen zubereitet, eine Ausbildung oder
@@ -3414,10 +3353,7 @@ Arzneimitteln obliegt, oder mindestens eine Person, die für die Erteilung von
 medizinischer Erster Hilfe zuständig ist, an Bord vorhanden sein; die für die
 medizinische Betreuung an Bord zuständigen Personen, die keine Ärzte sind,
 müssen einen von der zuständigen Stelle anerkannten Lehrgang für medizinische Betreuung erfolgreich abgeschlossen haben, der den Anforderungen
-des STCW, entspricht; Seeleute, die für die Erteilung der medizinischen
-Ersten Hilfe verantwortlich sind, müssen eine Ausbildung in Erster Hilfe
-erfolgreich abgeschlossen haben, die die Anforderungen des STCW erfüllt;
-die innerstaatlichen Rechtsvorschriften haben die Ebene der geforderten
+des STCW, entspricht; Seeleute, die für die Erteilung der medizinischen Ersten Hilfe verantwortlich sind, müssen eine Ausbildung in Erster Hilfe erfolgreich abgeschlossen haben, die die Anforderungen des STCW erfüllt; die innerstaatlichen Rechtsvorschriften haben die Ebene der geforderten
 anerkannten Ausbildung unter Berücksichtigung von Faktoren wie Dauer,
 Art und Umstände der Reise sowie Anzahl der an Bord befindlichen Seeleute festzulegen;
 
@@ -3454,8 +3390,7 @@ Beratung Gebrauch zu machen;
 
 b)
 
-alle anderen Schiffe mindestens eine bezeichnete Person mit einer vorschriftsmässigen Ausbildung in medizinischer Betreuung gemäss den
-Anforderungen des STCW an Bord haben sollten, einschliesslich einer praktischen Ausbildung und einer Ausbildung in Lebensrettungstechniken wie
+alle anderen Schiffe mindestens eine bezeichnete Person mit einer vorschriftsmässigen Ausbildung in medizinischer Betreuung gemäss den Anforderungen des STCW an Bord haben sollten, einschliesslich einer praktischen Ausbildung und einer Ausbildung in Lebensrettungstechniken wie
 intravenöser Therapie, die die betreffende Person in die Lage versetzt, sich
 wirksam an koordinierten Programmen der medizinischen Hilfe für Schiffe
 auf See zu beteiligen und Kranken und Verletzten eine ausreichende medizinische Betreuung während der Zeit zu gewährleisten, die sie voraussichtlich
@@ -3555,8 +3490,7 @@ Rettung»;
 b)
 
 bestmögliche Nutzung aller Schiffe, die einen Arzt mitführen, und der auf
-See stationierten Schiffe, die Krankenräume und Rettungseinrichtungen
-bereitstellen können;
+See stationierten Schiffe, die Krankenräume und Rettungseinrichtungen bereitstellen können;
 
 c)
 
@@ -3582,8 +3516,7 @@ g)
 
 Bemühungen zur Einrichtung von Gesundheitszentren für Seeleute mit der
 Aufgabe:
-i) Untersuchungen über den Gesundheitszustand, die medizinische
-Behandlung und die vorbeugende gesundheitliche Betreuung von Seeleuten durchzuführen,
+i) Untersuchungen über den Gesundheitszustand, die medizinische Behandlung und die vorbeugende gesundheitliche Betreuung von Seeleuten durchzuführen,
 ii) das ärztliche Personal und das Personal von Gesundheitsdiensten in
 Schifffahrtsmedizin auszubilden;
 
@@ -3606,8 +3539,7 @@ Organisierung des internationalen Austauschs von technischen Informationen, Ausb
 
 j)
 
-Bereitstellung besonderer Gesundheits- und medizinischer Dienste zur
-Behandlung und Vorbeugung für alle Seeleute in den Häfen oder Ermöglichung ihres Zugangs zu den allgemeinen Gesundheits-, medizinischen und
+Bereitstellung besonderer Gesundheits- und medizinischer Dienste zur Behandlung und Vorbeugung für alle Seeleute in den Häfen oder Ermöglichung ihres Zugangs zu den allgemeinen Gesundheits-, medizinischen und
 Rehabilitationsdiensten;
 
 k)
@@ -3690,8 +3622,7 @@ heimgeschafft worden sind;
 b)
 
 die volle Heuer oder einen Teil der Heuer nach Massgabe der innerstaatlichen Rechtsvorschriften oder von Gesamtarbeitsverträgen vom Zeitpunkt
-der Heimschaffung der Seeleute oder deren Verbringung an Land bis zu
-ihrer Genesung zu zahlen oder, wenn vorher, bis sie Anspruch auf Geldleistungen nach der Gesetzgebung des betreffenden Mitglieds haben.
+der Heimschaffung der Seeleute oder deren Verbringung an Land bis zu ihrer Genesung zu zahlen oder, wenn vorher, bis sie Anspruch auf Geldleistungen nach der Gesetzgebung des betreffenden Mitglieds haben.
 
 4. Innerstaatliche Rechtsvorschriften können die Verpflichtung des Reeders zur
 Zahlung der vollen oder eines Teils der Heuer an abgemusterte Seeleute auf einen
@@ -3760,8 +3691,7 @@ a)
 
 die Annahme und effektive Umsetzung sowie Förderung von Politiken und
 Programmen im Bereich des Arbeitsschutzes auf Schiffen unter der Flagge
-des Mitglieds, einschliesslich Risikobewertung sowie Ausbildung und
-Unterweisung von Seeleuten;
+des Mitglieds, einschliesslich Risikobewertung sowie Ausbildung und Unterweisung von Seeleuten;
 
 b)
 
@@ -3788,11 +3718,11 @@ Anforderungen für die Überprüfung, Meldung und Beseitigung von unsicheren Arb
 2. Die in Absatz 1 dieser Norm genannten Bestimmungen haben:
 a)
 
-die einschlägigen internationalen Instrumente, die sich allgemein mit
-Arbeitssicherheit und Gesundheitsschutz sowie mit besonderen Gefährdungen befassen, zu berücksichtigen und auf alle Angelegenheiten einzugehen,
-die für die Verhütung von Arbeitsunfällen und Berufskrankheiten relevant
-sind, die gegebenenfalls für die Arbeit der Seeleute gelten, und insbesondere
-jene, die nur bei der Arbeit an Bord vorkommen;
+die einschlägigen internationalen Instrumente, die sich allgemein mit Arbeitssicherheit und Gesundheitsschutz sowie mit besonderen Gefährdungen
+befassen, zu berücksichtigen und auf alle Angelegenheiten einzugehen, die
+für die Verhütung von Arbeitsunfällen und Berufskrankheiten relevant sind,
+die gegebenenfalls für die Arbeit der Seeleute gelten, und insbesondere jene,
+die nur bei der Arbeit an Bord vorkommen;
 
 b)
 
@@ -3835,8 +3765,7 @@ Umsetzung der Politiken und Programme im Bereich des Arbeitsschutzes der Schiffe
 a)
 
 Arbeitsunfälle und Berufskrankheiten ordnungsgemäss gemeldet werden,
-wobei die Leitlinien der Internationalen Arbeitsorganisation über die Meldung und Aufzeichnung von Arbeitsunfällen und Berufskrankheiten zu
-berücksichtigen sind;
+wobei die Leitlinien der Internationalen Arbeitsorganisation über die Meldung und Aufzeichnung von Arbeitsunfällen und Berufskrankheiten zu berücksichtigen sind;
 
 b)
 
@@ -4088,8 +4017,7 @@ Zugangswege, Beleuchtung und Arbeitsmethoden;
 
 b)
 
-Häufigkeit von Arbeitsunfällen und Berufskrankheiten in verschiedenen
-Altersgruppen;
+Häufigkeit von Arbeitsunfällen und Berufskrankheiten in verschiedenen Altersgruppen;
 
 c)
 
@@ -4194,8 +4122,7 @@ Aushang von Plakaten an Bord;
 
 c)
 
-Veröffentlichung von Artikeln über die mit dem Seemannsberuf verbundenen Gefahren und über Arbeitssicherheit und Gesundheitsschutz sowie
-Unfallverhütung in Zeitschriften, die von Seeleuten gelesen werden;
+Veröffentlichung von Artikeln über die mit dem Seemannsberuf verbundenen Gefahren und über Arbeitssicherheit und Gesundheitsschutz sowie Unfallverhütung in Zeitschriften, die von Seeleuten gelesen werden;
 
 d)
 
@@ -4291,8 +4218,8 @@ von Arbeitssicherheit und Gesundheitsschutz sowie Unfallverhütung zu erreichen.
 Gesundheitsschutz sowie Unfallverhütung nach der Norm A4.3 sollte jedes Mitglied
 die von der Internationalen Arbeitsorganisation veröffentlichten einschlägigen
 Richtliniensammlungen sowie die entsprechenden Normen internationaler Organisationen gebührend berücksichtigen.
-3. Bei der fortlaufenden Förderung von Massnahmen im Zusammenhang mit
-Arbeitssicherheit und Gesundheitsschutz sowie Unfallverhütung sollten die Mitglieder die Notwendigkeit einer internationalen Zusammenarbeit berücksichtigen. Diese
+3. Bei der fortlaufenden Förderung von Massnahmen im Zusammenhang mit Arbeitssicherheit und Gesundheitsschutz sowie Unfallverhütung sollten die Mitglieder
+die Notwendigkeit einer internationalen Zusammenarbeit berücksichtigen. Diese
 Zusammenarbeit könnte in folgender Weise erfolgen:
 
 76
@@ -4317,8 +4244,7 @@ Unterstützung bei der Erprobung von Ausrüstungen und bei der Aufsicht gemäss 
 
 d)
 
-Zusammenarbeit bei der Ausarbeitung und Bekanntmachung von Bestimmungen, Anweisungen oder Handbüchern über Arbeitssicherheit und
-Gesundheitsschutz sowie Unfallverhütung;
+Zusammenarbeit bei der Ausarbeitung und Bekanntmachung von Bestimmungen, Anweisungen oder Handbüchern über Arbeitssicherheit und Gesundheitsschutz sowie Unfallverhütung;
 
 e)
 
@@ -4350,8 +4276,7 @@ Zugang zu Sozialeinrichtungen an Land
 1. Jedes Mitglied hat vorzusehen, dass die in seinem Hoheitsgebiet vorhandenen
 Sozialeinrichtungen allen Seeleuten, ungeachtet der Staatsangehörigkeit, der Rasse,
 der Hautfarbe, des Geschlechts, der Religion, der politischen Meinung oder der
-sozialen Herkunft und ungeachtet des Flaggenstaats des Schiffs, auf dem sie
-beschäftigt oder angeheuert sind oder arbeiten, zur Verfügung stehen.
+sozialen Herkunft und ungeachtet des Flaggenstaats des Schiffs, auf dem sie beschäftigt oder angeheuert sind oder arbeiten, zur Verfügung stehen.
 2. Jedes Mitglied hat die Entwicklung von Sozialeinrichtungen in geeigneten Häfen
 zu fördern und nach Beratung mit den in Betracht kommenden Verbänden der
 Reeder und der Seeleute zu bestimmen, welche Häfen als geeignet anzusehen sind.
@@ -4397,8 +4322,7 @@ See und im Hafen zusammenarbeiten. Diese Zusammenarbeit sollte Folgendes
 umfassen:
 a)
 
-Beratungen zwischen den zuständigen Stellen mit dem Ziel, Sozialeinrichtungen und -dienste für Seeleute sowohl in den Häfen als auch an Bord
-bereitzustellen und bestehende Einrichtungen und Dienste zu verbessern;
+Beratungen zwischen den zuständigen Stellen mit dem Ziel, Sozialeinrichtungen und -dienste für Seeleute sowohl in den Häfen als auch an Bord bereitzustellen und bestehende Einrichtungen und Dienste zu verbessern;
 
 b)
 
@@ -4498,13 +4422,11 @@ Arbeitnehmerschutz
 a)
 
 zu prüfen, ob die bestehenden Sozialeinrichtungen angemessen sind, und
-festzustellen, ob weitere Einrichtungen bereitgestellt oder unzureichend
-genutzte Einrichtungen aufgegeben werden sollten;
+festzustellen, ob weitere Einrichtungen bereitgestellt oder unzureichend genutzte Einrichtungen aufgegeben werden sollten;
 
 b)
 
-die für die Bereitstellung von Sozialeinrichtungen Verantwortlichen zu
-unterstützen und zu beraten und die Koordinierung zwischen ihnen sicherzustellen.
+die für die Bereitstellung von Sozialeinrichtungen Verantwortlichen zu unterstützen und zu beraten und die Koordinierung zwischen ihnen sicherzustellen.
 
 2. Den Sozialbeiräten sollten Vertreter der Verbände der Reeder und der Seeleute,
 der zuständigen Stellen und gegebenenfalls von freiwilligen Organisationen und
@@ -4636,8 +4558,7 @@ unter seiner Flagge haben denjenigen der Regeln 4.1 und 4.2 und der dazugehörig
 Vorschriften des Codes zu entsprechen sowie denjenigen, die gemäss internationalem Recht zu seinen allgemeinen Verpflichtungen gehören.
 6. Bei Fehlen eines angemessenen Schutzes in den Zweigen der Sozialen Sicherheit,
 die in Absatz 1 dieser Norm aufgeführt sind, hat jedes Mitglied anderweitige Systeme in Erwägung zu ziehen, durch die den Seeleuten im Einklang mit der innerstaatlichen Gesetzgebung und Praxis vergleichbare Leistungen gewährt werden.
-7. Der nach der Regel 4.5 Absatz 1 zu gewährende Schutz kann je nach den
-Umständen durch Rechtsvorschriften, durch private Systeme, durch Gesamtarbeitsverträge oder durch eine Verbindung dieser Systeme erfolgen.
+7. Der nach der Regel 4.5 Absatz 1 zu gewährende Schutz kann je nach den Umständen durch Rechtsvorschriften, durch private Systeme, durch Gesamtarbeitsverträge oder durch eine Verbindung dieser Systeme erfolgen.
 8. Soweit dies mit ihrer innerstaatlichen Gesetzgebung und Praxis im Einklang
 steht, haben die Mitglieder durch bi- oder multilaterale Übereinkünfte oder andere
 Regelungen zusammenzuarbeiten, um die Wahrung der Ansprüche und Anwartschaften aller Seeleute im Bereich der Sozialen Sicherheit unabhängig von ihrem
@@ -4655,8 +4576,7 @@ Seearbeitsübereinkommen, 2006
 Zweige der Sozialen Sicherheit es die Verpflichtungen nach Absatz 2 dieser Norm
 übernimmt. Es hat in der Folge den Generaldirektor des Internationalen Arbeitsamtes zu benachrichtigen, wenn es Schutz für einen oder mehrere weitere der in
 Absatz 1 dieser Norm genannten Zweige gewährt. Der Generaldirektor hat ein
-Verzeichnis dieser Informationen zu führen, das allen interessierten Parteien
-zugänglich zu sein hat.
+Verzeichnis dieser Informationen zu führen, das allen interessierten Parteien zugänglich zu sein hat.
 11. Die Berichte an das Internationale Arbeitsamt nach Artikel 22 der Verfassung
 haben auch Informationen über die nach der Regel 4.5 Absatz 2 unternommenen
 Schritte zur Ausweitung des Schutzes auf andere Zweige der Sozialen Sicherheit zu
@@ -4678,8 +4598,7 @@ Sozialen Sicherheit gewährt werden.
 unterliegen, sollten die betreffenden Mitglieder zusammenarbeiten, um durch gegenseitige Vereinbarungen zu bestimmen, welche der Gesetzgebungen Anwendung
 findet, wobei Faktoren wie Art und Höhe des Schutzes nach den jeweiligen Gesetzgebungen, der für die betreffenden Seeleute günstiger ist, sowie die Wünsche der
 Seeleute berücksichtigt werden sollten.
-4. Die nach der Norm A4.5 Absatz 9 vorzusehenden Verfahren sollten so beschaffen sein, dass durch sie alle Streitigkeiten hinsichtlich der Ansprüche der betreffenden Seeleute erfasst werden, unabhängig davon, auf welche Weise der Schutz
-erfolgt.
+4. Die nach der Norm A4.5 Absatz 9 vorzusehenden Verfahren sollten so beschaffen sein, dass durch sie alle Streitigkeiten hinsichtlich der Ansprüche der betreffenden Seeleute erfasst werden, unabhängig davon, auf welche Weise der Schutz erfolgt.
 5. Jedes Mitglied mit inländischen Seeleuten, ausländischen Seeleuten oder beiden
 an Bord von Schiffen unter seiner Flagge sollte den im Übereinkommen vorgesehenen Schutz der Sozialen Sicherheit gewähren, soweit anwendbar, und sollte in
 regelmässigen Abständen die in der Norm A4.5 Absatz 1 genannten Zweige der
@@ -4713,8 +4632,7 @@ dargelegten Weise zu erfüllen, wobei die entsprechenden Leitlinien in Teil B de
 Codes gebührend zu berücksichtigen sind.
 4. Die Bestimmungen dieses Titels sind unter Berücksichtigung der Tatsache
 durchzuführen, dass Seeleute und Reeder wie alle anderen Personen vor dem Gesetz
-gleich sind und Anspruch auf den gleichen Rechtsschutz haben und bei ihrem
-Zugang zu Gerichten oder anderen Streitbeilegungsmechanismen nicht diskriminiert
+gleich sind und Anspruch auf den gleichen Rechtsschutz haben und bei ihrem Zugang zu Gerichten oder anderen Streitbeilegungsmechanismen nicht diskriminiert
 werden dürfen. Die Bestimmungen dieses Titels begründen keine materielle oder
 territoriale Gerichtszuständigkeit.
 Regel 5.1
@@ -4799,8 +4717,7 @@ Norm A5.1.2
 
 Ermächtigung anerkannter Organisationen
 
-1. Für die Zwecke der Anerkennung gemäss Absatz 1 der Regel 5.1.2 hat die
-zuständige Stelle die Befähigung und Unabhängigkeit der betreffenden Organisation
+1. Für die Zwecke der Anerkennung gemäss Absatz 1 der Regel 5.1.2 hat die zuständige Stelle die Befähigung und Unabhängigkeit der betreffenden Organisation
 zu überprüfen und festzustellen, ob die Organisation nachgewiesen hat, dass sie zur
 Durchführung der Tätigkeiten, auf die sich die Ermächtigung erstreckt, im erforderlichen Umfang:
 a)
@@ -4834,8 +4751,7 @@ durchgeführte Arbeit ausreichend ist, und das Informationen über alle anwendba
 
 b)
 
-Verfahren für die Kommunikation mit solchen Organisationen und ihre
-Beaufsichtigung.
+Verfahren für die Kommunikation mit solchen Organisationen und ihre Beaufsichtigung.
 
 4. Jedes Mitglied hat dem Internationalen Arbeitsamt eine aktuelle Liste anerkannter Organisationen zu übermitteln, die es ermächtigt hat, in seinem Namen zu handeln; es hat diese Liste ständig zu aktualisieren. In der Liste sind die Funktionen
 
@@ -5058,8 +4974,7 @@ b)
 Teil II ist vom Reeder auszufertigen und hat die Massnahmen, die getroffen
 worden sind, um die ständige Einhaltung der innerstaatlichen Anforderungen
 zwischen den Überprüfungen zu gewährleisten, sowie die Massnahmen zu
-benennen, die vorgeschlagen werden, um fortlaufende Verbesserungen
-sicherzustellen.
+benennen, die vorgeschlagen werden, um fortlaufende Verbesserungen sicherzustellen.
 
 Die zuständige Stelle oder die hierzu ordnungsgemäss ermächtigte anerkannte
 Organisation hat Teil II zu beglaubigen und hat die Seearbeits-Konformitätserklärung auszustellen.
@@ -5217,8 +5132,7 @@ alle ihnen notwendig erscheinenden Prüfungen, Untersuchungen oder Erhebungen vo
 
 c)
 
-die Abstellung von Mängeln zu verlangen und, falls sie Grund zu der
-Annahme haben, dass Mängel eine schwerwiegende Verletzung der Anforderungen dieses Übereinkommens (einschliesslich der Rechte der Seeleute)
+die Abstellung von Mängeln zu verlangen und, falls sie Grund zu der Annahme haben, dass Mängel eine schwerwiegende Verletzung der Anforderungen dieses Übereinkommens (einschliesslich der Rechte der Seeleute)
 oder eine schwerwiegende Gefahr für die Sicherheit, die Gesundheit oder
 93
 
@@ -5235,8 +5149,7 @@ Verstoss gegen die Anforderungen dieses Übereinkommens vorliegt, der die Sicher
 bis zu diesem Zeitpunkt keine ähnlichen Verstösse verzeichnet worden sind.
 10. Die Inspektoren haben die Quelle einer Beschwerde, in der eine Gefahr oder ein
 Mangel im Zusammenhang mit den Arbeits- und Lebensbedingungen der Seeleute
-oder ein Verstoss gegen die Rechtsvorschriften behauptet wird, vertraulich zu
-behandeln und dürfen gegenüber dem Reeder, dem Vertreter des Reeders oder dem
+oder ein Verstoss gegen die Rechtsvorschriften behauptet wird, vertraulich zu behandeln und dürfen gegenüber dem Reeder, dem Vertreter des Reeders oder dem
 Betreiber des Schiffes keine Andeutung machen, dass eine Überprüfung infolge
 einer solchen Beschwerde vorgenommen worden ist.
 11. Den Inspektoren sind keine Aufgaben zu übertragen, die wegen ihrer Zahl oder
@@ -5350,10 +5263,7 @@ eine Überprüfung durchgeführt werden sollte, vom Umfang der unter den verschi
 
 a)
 
-frei und unangemeldet an Bord von Schiffen zu gehen; doch sollten die
-Inspektoren bei Beginn einer Schiffsüberprüfung dem Kapitän oder der
-Person, die die Verantwortung für das Schiff hat, und gegebenenfalls den
-Seeleuten oder ihren Vertretern von ihrer Anwesenheit Kenntnis geben;
+frei und unangemeldet an Bord von Schiffen zu gehen; doch sollten die Inspektoren bei Beginn einer Schiffsüberprüfung dem Kapitän oder der Person, die die Verantwortung für das Schiff hat, und gegebenenfalls den Seeleuten oder ihren Vertretern von ihrer Anwesenheit Kenntnis geben;
 
 b)
 
@@ -5384,8 +5294,8 @@ und der verwendeten oder gehandhabten Stoffe und Substanzen zu Analysezwecken zu
 f)
 
 im Anschluss an eine Überprüfung dem Reeder, dem Betreiber des Schiffes
-oder dem Kapitän unverzüglich Mängel zur Kenntnis zu bringen, die die
-Sicherheit und Gesundheit der an Bord befindlichen Personen beeinträchtigen können;
+oder dem Kapitän unverzüglich Mängel zur Kenntnis zu bringen, die die Sicherheit und Gesundheit der an Bord befindlichen Personen beeinträchtigen
+können;
 
 g)
 
@@ -5478,8 +5388,7 @@ Diese hat Kontaktinformationen über die zuständige Stelle im Flaggenstaat und,
 abweichend, im Wohnsitzstaat der Seeleute sowie den Namen einer Person oder von
 Personen an Bord des Schiffes zu umfassen, die den Seeleuten auf vertraulicher
 Grundlage unparteiischen Rat zu ihrer Beschwerde erteilen und ihnen anderweitig
-bei der Anwendung der ihnen an Bord des Schiffes zur Verfügung stehenden
-Beschwerdeverfahren behilflich sein können.
+bei der Anwendung der ihnen an Bord des Schiffes zur Verfügung stehenden Beschwerdeverfahren behilflich sein können.
 Leitlinie B5.1.5
 
 Beschwerdeverfahren an Bord
@@ -5494,9 +5403,9 @@ a)
 98
 
 viele Beschwerden können speziell diejenigen Personen betreffen, bei denen
-die Beschwerde einzureichen ist, oder sogar den Kapitän des Schiffes. In
-allen Fällen sollten die Seeleute auch die Möglichkeit haben, sich unmittelbar beim Kapitän zu beschweren oder sich mit ihrer Beschwerde an eine
-externe Stelle zu wenden;
+die Beschwerde einzureichen ist, oder sogar den Kapitän des Schiffes. In allen Fällen sollten die Seeleute auch die Möglichkeit haben, sich unmittelbar
+beim Kapitän zu beschweren oder sich mit ihrer Beschwerde an eine externe
+Stelle zu wenden;
 
 Seearbeitsübereinkommen, 2006
 
@@ -5506,8 +5415,7 @@ b)
 
 um dazu beizutragen, die Schikanierung von Seeleuten zu vermeiden, die
 Beschwerden über unter dieses Übereinkommen fallende Angelegenheiten
-einreichen, sollten die Verfahren der Benennung einer Person an Bord förderlich sein, die die Seeleute über die ihnen zur Verfügung stehenden Verfahren beraten und, falls dies von den beschwerdeführenden Seeleuten
-gewünscht wird, auch den Sitzungen oder Anhörungen zum Gegenstand der
+einreichen, sollten die Verfahren der Benennung einer Person an Bord förderlich sein, die die Seeleute über die ihnen zur Verfügung stehenden Verfahren beraten und, falls dies von den beschwerdeführenden Seeleuten gewünscht wird, auch den Sitzungen oder Anhörungen zum Gegenstand der
 Beschwerde beiwohnen kann.
 
 2. Die bei dem in Absatz 1 dieser Leitlinie genannten Beratungsprozess erörterten
@@ -5522,14 +5430,12 @@ b)
 
 der Leiter des Dienstzweigs oder der vorgesetzte Offizier sollte sich dann
 um eine Beilegung der Angelegenheit innerhalb vorgeschriebener Fristen
-bemühen, die der Schwere der Fragen, um die es geht, angemessen sein
-sollten;
+bemühen, die der Schwere der Fragen, um die es geht, angemessen sein sollten;
 
 c)
 
-kann der Leiter des Dienstzweigs oder der vorgesetzte Offizier die
-Beschwerde nicht zur Zufriedenheit der Seeleute beilegen, können Letztere
-sie an den Kapitän weiterleiten, der die Angelegenheit persönlich behandeln
+kann der Leiter des Dienstzweigs oder der vorgesetzte Offizier die Beschwerde nicht zur Zufriedenheit der Seeleute beilegen, können Letztere sie
+an den Kapitän weiterleiten, der die Angelegenheit persönlich behandeln
 sollte;
 
 d)
@@ -5549,8 +5455,7 @@ in Beratung mit den betreffenden Seeleuten oder jeder Person, die sie gegebenenf
 
 g)
 
-die Seeleute sollten in allen Fällen das Recht haben, ihre Beschwerden
-unmittelbar beim Kapitän und beim Reeder und bei den zuständigen Stellen
+die Seeleute sollten in allen Fällen das Recht haben, ihre Beschwerden unmittelbar beim Kapitän und beim Reeder und bei den zuständigen Stellen
 einzureichen.
 
 Regel 5.1.6
@@ -5621,8 +5526,7 @@ Norm A5.2.1
 1. Stellt ein ermächtigter Bediensteter, der sich zur Durchführung einer Überprüfung an Bord begeben und gegebenenfalls das Seearbeitszeugnis und die SeearbeitsKonformitätserklärung verlangt hat, fest, dass:
 a)
 
-die verlangten Dokumente nicht vorgelegt oder nicht geführt oder falsch
-geführt werden oder dass die vorgelegten Dokumente die durch dieses Übereinkommen vorgeschriebenen Informationen nicht enthalten oder sonst wie
+die verlangten Dokumente nicht vorgelegt oder nicht geführt oder falsch geführt werden oder dass die vorgelegten Dokumente die durch dieses Übereinkommen vorgeschriebenen Informationen nicht enthalten oder sonst wie
 ungültig sind; oder
 
 b)
@@ -5642,18 +5546,15 @@ genügen;
 kann eine genauere Überprüfung durchgeführt werden, um Aufschluss über die
 Arbeits- und Lebensbedingungen an Bord des Schiffes zu erhalten. Eine solche
 Überprüfung ist in jedem Fall durchzuführen, wenn die Annahme oder Behauptung
-mangelhafter Arbeits- und Lebensbedingungen eine eindeutige Gefahr für die
-Sicherheit, die Gesundheit oder den Schutz der Seeleute darstellen könnte oder wenn
+mangelhafter Arbeits- und Lebensbedingungen eine eindeutige Gefahr für die Sicherheit, die Gesundheit oder den Schutz der Seeleute darstellen könnte oder wenn
 der ermächtigte Bedienstete Grund zu der Annahme hat, dass etwaige Mängel eine
 schwerwiegende Verletzung der Anforderungen dieses Übereinkommens (einschliesslich der Rechte der Seeleute) darstellen.
 2. Wird eine genauere Überprüfung auf einem ausländischen Schiff im Hafen eines
 Mitglieds von ermächtigten Bediensteten unter den in Absatz 1 Buchstabe a), b)
 oder c) dieser Norm dargelegten Umständen durchgeführt, hat sie sich im Prinzip
 auf die in Anhang A5-III aufgeführten Angelegenheiten zu erstrecken.
-3. Im Fall einer Beschwerde nach Absatz 1 Buchstabe d) dieser Norm ist die Überprüfung im Allgemeinen auf Angelegenheiten im Rahmen der Beschwerde zu
-beschränken, wenngleich eine Beschwerde oder ihre Untersuchung auch eindeutige Gründe für eine genaue Überprüfung gemäss Absatz 1 Buchstabe b) dieser
-Norm liefern kann. Im Sinne von Absatz 1 Buchstabe d) dieser Norm gilt als
-«Beschwerde» jede Mitteilung, die von Seeleuten, einer Berufsvereinigung, einem
+3. Im Fall einer Beschwerde nach Absatz 1 Buchstabe d) dieser Norm ist die Überprüfung im Allgemeinen auf Angelegenheiten im Rahmen der Beschwerde zu beschränken, wenngleich eine Beschwerde oder ihre Untersuchung auch eindeutige Gründe für eine genaue Überprüfung gemäss Absatz 1 Buchstabe b) dieser
+Norm liefern kann. Im Sinne von Absatz 1 Buchstabe d) dieser Norm gilt als «Beschwerde» jede Mitteilung, die von Seeleuten, einer Berufsvereinigung, einem
 Verband, einer Gewerkschaft oder allgemein jeder Person gemacht wird, die ein
 Interesse an der Sicherheit des Schiffes hat, insbesondere im Zusammenhang mit
 etwaigen Gefahren für die Sicherheit oder Gesundheit der Seeleute an Bord.
@@ -5688,8 +5589,7 @@ zu nehmen.
 festgestellt, dass das Schiff nicht den Anforderungen dieses Übereinkommens entspricht und:
 a)
 
-die Bedingungen an Bord eindeutig eine Gefahr für die Sicherheit, die
-Gesundheit oder den Schutz der Seeleute darstellen; oder
+die Bedingungen an Bord eindeutig eine Gefahr für die Sicherheit, die Gesundheit oder den Schutz der Seeleute darstellen; oder
 
 b)
 
@@ -5730,8 +5630,7 @@ die Überprüfungen gemäss Regel 5.2.1 durchführen. Ziel der Politik sollte es
 die Anwendung einheitlicher Grundsätze sicherzustellen und als Richtschnur für
 die Überprüfungs- und Durchsetzungstätigkeiten im Zusammenhang mit den Anforderungen dieses Übereinkommens (einschliesslich der Rechte der Seeleute) zu
 dienen. Der Inhalt dieser Politik sollte allen ermächtigten Bediensteten zur Kenntnis
-gebracht werden und der Öffentlichkeit sowie den Reedern und den Seeleuten
-zugänglich sein.
+gebracht werden und der Öffentlichkeit sowie den Reedern und den Seeleuten zugänglich sein.
 2. Bei der Entwicklung einer Politik in Bezug auf die Umstände, die ein Festhalten
 des Schiffes gemäss der Norm A5.2.1 Absatz 6 rechtfertigen, sollte die zuständige
 Stelle berücksichtigen, dass hinsichtlich der in der Norm A5.2.1 Absatz 6 Buchstabe b) erwähnten Verletzung die Schwere auf die Art des betreffenden Mangels
@@ -5764,8 +5663,7 @@ an Land
 1. Beschwerden von Seeleuten, die behaupten, dass die Anforderungen dieses
 Übereinkommens (einschliesslich der Rechte der Seeleute) verletzt worden seien,
 können bei einem ermächtigten Bediensteten in dem Hafen eingereicht werden, den
-das Schiff der Seeleute angelaufen hat. In solchen Fällen hat der ermächtigte
-Bedienstete eine erste Untersuchung durchzuführen.
+das Schiff der Seeleute angelaufen hat. In solchen Fällen hat der ermächtigte Bedienstete eine erste Untersuchung durchzuführen.
 2. Wo es in Anbetracht der Art der Beschwerde sinnvoll ist, hat die Erstuntersuchung eine Prüfung der Frage zu umfassen, ob die in der Regel 5.1.5 vorgesehenen
 103
 
@@ -5805,8 +5703,7 @@ einer genaueren Überprüfung gemäss der Norm A5.2.1 in Erwägung gezogen werde
 3. Bezieht sich die Beschwerde auf einen Einzelfall, sollte eine Prüfung der Ergebnisse etwaiger Beschwerdeverfahren an Bord für die Beilegung der betreffenden
 Beschwerde vorgenommen werden. Wurde ein solches Verfahren nicht in Betracht
 gezogen, sollte der ermächtige Bedienstete anregen, dass der Beschwerdeführer von
-solchen vorhandenen Verfahren Gebrauch macht. Für die Behandlung einer
-Beschwerde vor Erwägung etwaiger Beschwerdeverfahren an Bord sollte es gute
+solchen vorhandenen Verfahren Gebrauch macht. Für die Behandlung einer Beschwerde vor Erwägung etwaiger Beschwerdeverfahren an Bord sollte es gute
 Gründe geben. Dazu gehören beispielsweise die Unzulänglichkeit oder ungebühr104
 
 Seearbeitsübereinkommen, 2006
@@ -5818,8 +5715,7 @@ vor Vergeltungsmassnahmen wegen der Einreichung einer Beschwerde.
 4. Bei der Untersuchung einer Beschwerde sollte der ermächtigte Bedienstete dem
 Kapitän, dem Reeder und jeder anderen in der Beschwerde kritisierten Person ausreichend Gelegenheit geben, ihre Auffassungen darzulegen.
 5. Wenn der Flaggenstaat in seiner Antwort auf die Benachrichtigung durch den
-Hafenstaat gemäss Absatz 5 der Norm A5.2.2 nachweist, dass er sich mit der Angelegenheit befassen wird, und dass er über wirksame diesbezügliche Verfahren verfügt und einen annehmbaren Aktionsplan vorgelegt hat, kann der ermächtigte
-Bedienstete davon absehen, sich weiter mit der Beschwerde zu befassen.
+Hafenstaat gemäss Absatz 5 der Norm A5.2.2 nachweist, dass er sich mit der Angelegenheit befassen wird, und dass er über wirksame diesbezügliche Verfahren verfügt und einen annehmbaren Aktionsplan vorgelegt hat, kann der ermächtigte Bedienstete davon absehen, sich weiter mit der Beschwerde zu befassen.
 Regel 5.3
 
 Verantwortlichkeiten im Bereich der Vermittlung
@@ -5961,9 +5857,9 @@ Unterschrift des ordnungsgemäss ermächtigten Bediensteten, der das Zeugnis aus
 Vermerke für die obligatorische Zwischenüberprüfung und (falls erforderlich)
 etwaige zusätzliche Überprüfungen
 Hiermit wird bescheinigt, dass das Schiff in Übereinstimmung mit den Normen
-A5.1.3 und A5.1.4 des Übereinkommens überprüft worden ist und dass die in
-Anhang A5-I des Übereinkommens aufgeführten Arbeits- und Lebensbedingungen
-den innerstaatlichen Vorschriften des vorstehend erwähnten Landes zur Durchführung des Übereinkommens entsprechen.
+A5.1.3 und A5.1.4 des Übereinkommens überprüft worden ist und dass die in Anhang A5-I des Übereinkommens aufgeführten Arbeits- und Lebensbedingungen den
+innerstaatlichen Vorschriften des vorstehend erwähnten Landes zur Durchführung
+des Übereinkommens entsprechen.
 Zwischenüberprüfung:
 
 Unterzeichnet ........................................................
@@ -6046,9 +5942,7 @@ die Bestimmungen des Seearbeitsübereinkommens vollständig in die nachfolgend g
 
 b)
 
-diese innerstaatlichen Anforderungen in den nachfolgend angegebenen
-Bestimmungen enthalten sind; zum Inhalt dieser Bestimmungen werden
-Erläuterungen gegeben, sofern es erforderlich ist;
+diese innerstaatlichen Anforderungen in den nachfolgend angegebenen Bestimmungen enthalten sind; zum Inhalt dieser Bestimmungen werden Erläuterungen gegeben, sofern es erforderlich ist;
 
 c)
 
@@ -6189,8 +6083,7 @@ Unterschrift des Unterschriftsberechtigten: ............
 .................................................................................
 Datum: ....................................................................
 (Stempel bzw. Siegel des Reeders)
-Die genannten Massnahmen sind von (Name der zuständigen Stelle oder der ordnungsgemäss anerkannten Organisation) geprüft worden und genügen nach Überprüfung des Schiffes deren Feststellungen zufolge den unter der Norm A5.1.3
-Absatz 10 Buchstabe b) dargelegten Zwecken in Bezug auf Massnahmen zur Sicherstellung der erstmaligen und fortlaufenden Erfüllung der Anforderungen in Teil I
+Die genannten Massnahmen sind von (Name der zuständigen Stelle oder der ordnungsgemäss anerkannten Organisation) geprüft worden und genügen nach Überprüfung des Schiffes deren Feststellungen zufolge den unter der Norm A5.1.3 Absatz 10 Buchstabe b) dargelegten Zwecken in Bezug auf Massnahmen zur Sicherstellung der erstmaligen und fortlaufenden Erfüllung der Anforderungen in Teil I
 dieser Erklärung.
 Name: .....................................................................
 Titel: .......................................................................
@@ -6350,9 +6243,7 @@ die Bestimmungen des Seearbeitsübereinkommens vollständig in die nachfolgend g
 
 b)
 
-diese innerstaatlichen Anforderungen in den nachfolgend angegebenen
-Bestimmungen enthalten sind; zum Inhalt dieser Bestimmungen werden
-Erläuterungen gegeben, sofern es erforderlich ist;
+diese innerstaatlichen Anforderungen in den nachfolgend angegebenen Bestimmungen enthalten sind; zum Inhalt dieser Bestimmungen werden Erläuterungen gegeben, sofern es erforderlich ist;
 
 c)
 
@@ -6425,8 +6316,7 @@ anderen gefährlichen Arbeit untersagt wird und sie aufgefordert werden, im Zwei
 Unterschrift der Seeleute unter den Worten «erhalten und gelesen» und dem Datum
 der Unterschrift verbleibt beim zuständigen Offizier.
 2. Ärztliches Zeugnis (Regel 1.2) ............................................................................ 
-Die ärztlichen Zeugnisse werden vom zuständigen Offizier streng vertraulich
-gemeinsam mit einer Liste aufbewahrt, die unter der Verantwortung des zuständigen
+Die ärztlichen Zeugnisse werden vom zuständigen Offizier streng vertraulich gemeinsam mit einer Liste aufbewahrt, die unter der Verantwortung des zuständigen
 Offiziers ausgearbeitet wird und für alle Seeleute an Bord angibt: die Aufgaben des
 Betreffenden, das Datum der Ausstellung des geltenden ärztlichen Zeugnisses/der
 geltenden ärztlichen Zeugnisse sowie den auf dem betreffenden Zeugnis angegebenen Gesundheitszustand.
@@ -6443,7 +6333,7 @@ Datum der Konsultation.
 
 Arbeitnehmerschutz
 
-Geltungsbereich am 24. Juli 201332
+Geltungsbereich am 22. August 201332
 Vertragsstaaten
 
 Ratifikation
@@ -6454,13 +6344,17 @@ Antigua und Barbuda
 Australien
 Bahamas
 Barbados
+Belgien
 Benin
 Bosnien und Herzegowina
 Bulgarien
 Dänemark
+Deutschland
 Finnland
 Frankreich
+Ghana
 Griechenland
+Japan
 Kanada
 Kiribati
 Kroatien
@@ -6486,9 +6380,6 @@ Spanien
 St. Kitts und Nevis
 St. Vincent und die Grenadinen
 Südafrika
-Togo
-Tuvalu
-Zypern
 
 11. August
 2011
@@ -6496,6 +6387,8 @@ Zypern
 11. Februar
 2008
 20. Juni
+2013
+20. August
 2013
 13. Juni
 2011
@@ -6505,11 +6398,17 @@ Zypern
 2010
 23. Juni
 2011
+16. August
+2013
 9. Januar
 2013
 28. Februar
 2013
+16. August
+2013
 4. Januar
+2013
+5. August
 2013
 15. Juni
 2010
@@ -6556,12 +6455,6 @@ Zypern
 9. November 2010
 20. Juni
 2013
-14. März
-2012
-16. Februar
-2012
-20. Juli
-2012
 
 20. August
 2013
@@ -6572,18 +6465,26 @@ Zypern
 20. Juni
 2014
 20. August
-2013
+2014
 20. August
 2013
 20. August
 2013
 20. August
 2013
+20. August
+2013
+16. August
+2014
 9. Januar
 2014
 28. Februar
 2014
+16. August
+2014
 4. Januar
+2014
+5. August
 2014
 20. August
 2013
@@ -6634,16 +6535,68 @@ Zypern
 2013
 20. Juni
 2014
-20. August
-2013
-20. August
-2013
-20. August
-2013
 
 32
 
 122
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(www.eda.admin.ch/vertraege).
+AS 2013 2511 und 2793. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf
+der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+0.822.81
+
+Seearbeitsübereinkommen, 2006
+
+Vertragsstaaten
+
+Ratifikation
+
+Togo
+Tuvalu
+Ungarn
+Vereinigtes Königreich
+Gibraltar
+Insel Man
+Zypern
+
+14. März
+16. Februar
+31. Juli
+7. August
+7. August
+7. August
+20. Juli
+
+Inkrafttreten
+
+2012
+2012
+2013
+2013
+2013
+2013
+2012
+
+20. August
+20. August
+31. Juli
+7. August
+7. August
+7. August
+20. August
+
+2013
+2013
+2014
+2014
+2014
+2014
+2013
+
+123
+
+0.822.81
+
+124
+
+Arbeitnehmerschutz
