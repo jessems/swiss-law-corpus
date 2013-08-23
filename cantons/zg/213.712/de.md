@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "213.712"
 title: "Verordnung über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/213.712/versions/1100/show_as_json"
+version: "2013-08-24"
+source: "https://bgs.zg.ch/api/de/texts_of_law/213.712/versions/1215/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19783"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Inkassohilfe und Bevorschussung von Unterhaltsbeiträgen
 
 (Inkassohilfe- und Bevorschussungsverordnung)
 
-Vom 17. August 1993 (Stand 1. Januar 2013)
+Vom 17. August 1993 (Stand 24. August 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -116,7 +116,7 @@ beschliesst:
 
 ###### § 9 Rechnungsrevision
 
-<sup>1</sup> Die kantonale Finanzkontrolle unterzieht die Rechnung der Inkassostelle jährlich einer Überprüfung.
+<sup>1</sup> Die kantonale Finanzkontrolle kann die Rechnung der Inkassostelle bei Bedarf im Einzelnen überprüfen. \*
 
 <sup>2</sup> Die Finanzdirektion kann der Inkassostelle Weisungen über die Rechnungsführung erteilen.
 
@@ -145,6 +145,7 @@ GS 24, 261
 | 27.11.2012 | 01.01.2013 | § 3 Abs. 1 | geändert | GS 31, 687 |
 | 27.11.2012 | 01.01.2013 | § 3 Abs. 2 | geändert | GS 31, 687 |
 | 27.11.2012 | 01.01.2013 | § 5 Abs. 3 | geändert | GS 31, 687 |
+| 20.08.2013 | 24.08.2013 | § 9 Abs. 1 | geändert | GS 2013/048 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -161,6 +162,7 @@ GS 24, 261
 | § 5 Abs. 3 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | Titel 3. | 26.09.2000 | 01.10.2000 | geändert | GS 26, 725 |
 | § 8 | 26.09.2000 | 01.10.2000 | totalrevidiert | GS 26, 725 |
+| § 9 Abs. 1 | 20.08.2013 | 24.08.2013 | geändert | GS 2013/048 |
 
 [^1]: BGS 213.711
 [^2]: BGS 111.1
