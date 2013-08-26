@@ -4,8 +4,8 @@ sr: "0.311.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/888"
 title: "Convention du 23 novembre 2001 sur la cybercriminalité"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20120101-fr-pdf-a.pdf"
+version: "2013-08-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20130827/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20130827-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 18 mars 20111
 Instrument de ratification déposé par la Suisse le 21 septembre 2011
 Entrée en vigueur pour la Suisse le 1er janvier 2012
 
-(Etat le 1er janvier 2012)
+(Etat le 27 août 2013)
 
 Préambule
 Les Etats membres du Conseil de l’Europe
@@ -1782,7 +1782,7 @@ invité à y adhérer.
 
 Répression de certains délits
 
-Champ d’application le 24 octobre 201115
+Champ d’application le 27 août 201315
 Etats parties
 
 Ratification
@@ -1790,7 +1790,10 @@ Ratification
 Albanie
 Allemagne*
 Arménie
+Australie*
+Autriche*
 Azerbaïdjan*
+Belgique*
 Bosnie et Herzégovine
 Bulgarie*
 Chypre
@@ -1807,23 +1810,27 @@ Italie
 Lettonie*
 Lituanie*
 Macédoine
+Malte*
 Moldova*
 Monténégro*
 Norvège*
 Pays-Basb
 Portugal*
+République dominicaine*
+République tchèque*
 Roumanie
 Royaume-Uni*
 Serbie
 Slovaquie*
 Slovénie
-Suisse*
-Ukraine*
 
 20 juin
 9 mars
 12 octobre
+30 novembre
+13 juin
 15 mars
+20 août
 19 mai
 7 avril
 19 janvier
@@ -1840,23 +1847,19 @@ Ukraine*
 14 février
 18 mars
 15 septembre
+12 avril
 12 mai
 3 mars
 30 juin
 16 novembre
 24 mars
+7 février
+22 août
 12 mai
 25 mai
 14 avril
 8 janvier
 8 septembre
-21 septembre
-10 mars
-
-*
-
-a
-b
 
 15
 
@@ -1867,7 +1870,10 @@ Entrée en vigueur
 2002
 2009
 2006
+2012 A
+2012
 2010
+2012
 2006
 2005
 2005
@@ -1884,18 +1890,19 @@ Entrée en vigueur
 2007
 2004
 2004
+2012
 2009
 2010
 2006
 2006
 2010
+2013 A
+2013
 2004
 2011
 2009
 2008
 2004
-2011
-2006
 
 1er juillet
 2004
@@ -1903,8 +1910,12 @@ Entrée en vigueur
 2009
 1er février
 2007
+1er mars
+2013
+1er octobre 2012
 1er juillet
 2010
+1er décembre 2012
 1er septembre 2006
 1er août
 2005
@@ -1932,6 +1943,8 @@ Entrée en vigueur
 2004
 1er janvier
 2005
+1er août
+2012
 1er septembre 2009
 1er juillet
 2010
@@ -1940,6 +1953,9 @@ Entrée en vigueur
 2007
 1er juillet
 2010
+1er juin
+2013
+1er décembre 2013
 1er septembre 2004
 1er septembre 2011
 1er août
@@ -1948,25 +1964,46 @@ Entrée en vigueur
 2008
 1er janvier
 2005
-1er janvier
-2012
-1er juillet
-2006
 
-Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la
-Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site
-Internet du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du
-droit international public (DDIP), Section des traités internationaux, 3003 Berne.
-La Convention ne s’applique pas aux Iles Féroé et au Groenland.
-La Convention ne s’applique qu’au Royaume en Europe.
-
+RO 2011 6297, 2013 2825.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites
+(www.dfae.admin.ch/traites).
+
+0.311.43
 
 Cybercriminalité
 
-0.311.43
+Etats parties
+
+Ratification
+
+Entrée en vigueur
+
+Suisse*
+Ukraine*
+
+21 septembre 2011
+10 mars
+2006
+
+1er janvier
+1er juillet
+
+*
+
+a
+b
+
+2012
+2006
+
+Réserves et déclarations.
+Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
+RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet
+du Conseil de l’Europe: http://conventions.coe.int ou obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne.
+La Convention ne s’applique pas aux Iles Féroé et au Groenland.
+La Convention ne s’applique qu’au Royaume en Europe.
 
 Réserves et déclarations
 Suisse16
@@ -1993,15 +2030,6 @@ g. réserve relative à l’art. 14, par. 3:
 La Suisse se réserve le droit de n’appliquer les mesures mentionnées à l’art. 20
 qu’aux crimes et délits au sens du code pénal.
 h. déclaration relative à l’art. 27, par. 9:
-La Suisse déclare que, en cas d’urgence au sens de l’art. 27, par. 9, l’Office fédéral
-de la justice, du Département fédéral de justice et police, 3003 Berne, est l’autorité
-centrale à laquelle doivent être adressées toutes les demandes d’entraide présentées à
-la Suisse.
-i. réserve relative à l’art. 29, par. 4:
-La Suisse se réserve le droit de subordonner à la condition visée à l’art. 29, par. 4,
-l’exécution de toute commission rogatoire exigeant l’application d’une mesure
-coercitive quelconque.
-
 16
 
 Art. 1 al. 3 et 4 de l’AF du 18 mars 2011 (RO 2011 6293).
@@ -2012,6 +2040,14 @@ Art. 1 al. 3 et 4 de l’AF du 18 mars 2011 (RO 2011 6293).
 
 Répression de certains délits
 
+La Suisse déclare que, en cas d’urgence au sens de l’art. 27, par. 9, l’Office fédéral
+de la justice, du Département fédéral de justice et police, 3003 Berne, est l’autorité
+centrale à laquelle doivent être adressées toutes les demandes d’entraide présentées à
+la Suisse.
+i. réserve relative à l’art. 29, par. 4:
+La Suisse se réserve le droit de subordonner à la condition visée à l’art. 29, par. 4,
+l’exécution de toute commission rogatoire exigeant l’application d’une mesure
+coercitive quelconque.
 Le Conseil fédéral communique au Secrétaire général du Conseil de l’Europe que:
 
 30
