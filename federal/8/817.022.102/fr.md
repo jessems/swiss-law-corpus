@@ -4,8 +4,8 @@ sr: "817.022.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/795"
 title: "Ordonnance du DFI du 23 novembre 2005 sur l'eau potable, l'eau de source et l'eau minérale"
 lang: "fr"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/795/20060101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-795-20060101-fr-pdf-a.pdf"
+version: "2013-08-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/795/20130827/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-795-20130827-fr-pdf-a.pdf"
 format: "pdf"
 ---
 

@@ -4,8 +4,8 @@ sr: "817.022.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/795"
 title: "Ordinanza del DFI del 23 novembre 2005 concernente l'acqua potabile, l'acqua sorgiva e l'acqua minerale"
 lang: "it"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/795/20060101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-795-20060101-it-pdf-a.pdf"
+version: "2013-08-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/795/20130827/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-795-20130827-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ e l’acqua minerale
 
 817.022.102
 
-del 23 novembre 2005 (Stato 27 dicembre 2005)
+del 23 novembre 2005 (Stato 27 agosto 2013)
 
 Il Dipartimento federale dell’interno (DFI),
 visti gli articoli 4 capoverso 2, 26 capoversi 2 e 5 nonché 27 capoverso 3
@@ -216,10 +216,12 @@ Art. 12
 
 Requisiti
 
-1 L’acqua minerale artificiale deve distinguersi per la speciale provenienza geolo-
+1 L’acqua minerale naturale deve distinguersi per la speciale provenienza geologica,
 
-gica, per la natura e la quantità dei componenti minerali, per la sua purezza originale, nonché per la composizione e la temperatura, che devono rimanere costanti nei
-limiti delle oscillazioni naturali. Ciò deve essere stabilito con procedimenti scientifici riconosciuti, secondo i criteri seguenti:
+per la natura e la quantità dei componenti minerali, per la sua purezza originale,
+nonché per la composizione e la temperatura, che devono rimanere costanti nei limiti
+delle oscillazioni naturali. Ciò deve essere stabilito con procedimenti scientifici
+riconosciuti, secondo i criteri seguenti:5
 a.
 
 geologici ed idrogeologici;
@@ -273,8 +275,11 @@ altri trattamenti, che:
 3 Al momento della consegna ai consumatori l’acqua minerale naturale deve soddi-
 
 sfare almeno i requisiti di purezza valevoli per l’acqua potabile.
+5
 
 4
+
+Correzione del 27 ago. 2013 (RU 2013 2731)
 
 Acqua potabile, acqua sorgiva e acqua minerale
 
@@ -381,7 +386,7 @@ Art. 15
 
 Ulteriore caratterizzazione
 
-1 Sui recipienti, a complemento delle indicazioni secondo l’articolo 2 OCDerr5, deve
+1 Sui recipienti, a complemento delle indicazioni secondo l’articolo 2 OCDerr6, deve
 
 figurare il luogo in cui scaturisce la sorgente.
 2 L’elenco degli ingredienti deve essere sostituito da:
@@ -432,7 +437,7 @@ zione o trattamento di acqua minerale naturale, deve annunciarlo preventivamente
 alla competente autorità esecutiva cantonale. Quest’ultima informa l’UFSP, quando
 si tratta di una nuova captazione o di un nuovo trattamento.
 
-5
+6
 
 6
 
@@ -564,7 +569,7 @@ Art. 25
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 12 febbraio 19866 sul riconoscimento delle acque minerali naturali è
+L’ordinanza del 12 febbraio 19867 sul riconoscimento delle acque minerali naturali è
 abrogata.
 Art. 26
 
@@ -572,7 +577,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2006.
 
-6
+7
 
 [RU 1986 443, 1995 3464]
 
@@ -658,7 +663,7 @@ acido borico (H3BO3), bario;
 
 g.
 
-la radioattività totale (attività α e β) allo sbocco della sorgente e se necessario dopo 10 giorni di accumulazione dell’acqua in Bq/1, come anche gli isotopi tritio ed ossigeno18O.
+la radioattività totale (attività  e ) allo sbocco della sorgente e se necessario dopo 10 giorni di accumulazione dell’acqua in Bq/1, come anche gli isotopi tritio ed ossigeno18O.
 
 3. Documentazione degli esami microbiologici
 La documentazione sugli esami microbiologici deve includere anche campioni
