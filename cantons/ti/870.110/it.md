@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "870.110"
 title: "Regolamento sull’armonizzazione e il coordinamento delle prestazioni sociali (Laps)"
 lang: "it"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/118156/it"
+version: "2013-08-27"
+source: "https://www.lexfind.ch/tolv/118160/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21460"
 format: "pdf"
 ---
@@ -91,8 +91,6 @@ Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 39
 Lett. modificata dal DE 4.12.2007; in vigore dal 7.12.2007 - BU 2007, 700.
 2
 
-1
-
 c) non ha figli;
 d) è in prima formazione.
 2Vi è prima formazione ai sensi del cpv. 1 lett. d) quando, senza interruzione del percorso
@@ -168,8 +166,6 @@ Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 39
 17
 Art. modificato dal R 17.1.2012; in vigore dal 1.1.2012 - BU 2012, 21.
 12
-
-2
 
 d)
 
@@ -252,8 +248,6 @@ Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 19
 
-3
-
 26
 
 (art. 27 Laps)
@@ -328,8 +322,6 @@ Nota marginale modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 39
 Art. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 27
 
-4
-
 b)
 
 per i dati personali: se, nel caso specifico, la persona interessata ha dato il suo consenso
@@ -402,8 +394,6 @@ Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 Cpv. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 32
 
-5
-
 1A conclusione della procedura di determinazione dell’unità di riferimento e del reddito
 Art. 13
 disponibile residuale l’utente conferma mediante la sua firma la correttezza dei dati immessi. Tale
@@ -473,8 +463,6 @@ Cpv. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 Cpv. introdotto dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 37
 
-6
-
 a)
 b)
 
@@ -494,49 +482,46 @@ c) Ubicazione e comprensori
 1Gli sportelli sono così distribuiti:
 Art. 19
 a
-Biasca per i comuni di Acquarossa, Airolo, Anzonico, Bedretto, Biasca, Blenio, Bodio,
-Calpiogna, Campello, Cavagnago, Chironico, Claro, Cresciano, Dalpe, Faido, Giornico,
-Iragna, Lodrino, Ludiano, Mairengo, Malvaglia, Osco, Osogna, Personico, Pollegio, Prato
-Leventina, Quinto, Semione, Sobrio;
+Biasca per i Comuni di Acquarossa, Airolo, Bedretto, Biasca, Blenio (Olivone), Bodio, Claro,
+Cresciano, Dalpe, Faido, Giornico, Iragna, Lodrino, Osogna, Personico, Pollegio, Prato
+Leventina (Rodi Fiesso), Quinto, Serravalle (Malvaglia), Sobrio;
 a
-Bellinzona per i comuni di Arbedo-Castione, Bellinzona, Gnosca, Gorduno, Lumino, Moleno,
+Bellinzona per i Comuni di Arbedo Castione, Bellinzona, Gnosca, Gorduno, Lumino, Moleno,
 Preonzo;
 a
-Giubiasco per i comuni di Cadenazzo, Camorino, Giubiasco, Gudo, Monte Carasso,
+Giubiasco per i Comuni di Cadenazzo, Camorino, Giubiasco, Gudo, Monte Carasso,
 Pianezzo, Sant’Antonino, Sant’Antonio, Sementina;
 a
-Locarno per i comuni di Avegno, Bosco Gurin, Brione S/Minusio, Brione Verzasca, Campo
-Vallemaggia, Caviano, Cerentino, Contone, Corippo, Cugnasco, Frasco, Gerra Gambarogno,
-Gerra Verzasca, Gordevio, Gordola, Indemini, Lavertezzo, Lavizzara, Linescio, Locarno,
-Magadino, Maggia, Mergoscia, Minusio, Muralto, Orselina, Piazzogna, San Nazzaro,
-Sant’Abbondio, Sonogno, Tenero-Contra, Vira Gambarogno, Vogorno;
+Locarno per i Comuni di Avegno Gordevio (Gordevio), Bosco Gurin, Brione S/Minusio, Brione
+Verzasca, Campo Vallemaggia, Cerentino, Cevio, Corippo, Cugnasco-Gerra (Cugnasco),
+Frasco, Gambarogno (Magadino), Gordola, Lavertezzo (Riazzino), Lavizzara (Prato Sornico),
+Linescio, Locarno, Maggia, Mergoscia, Minusio, Muralto, Orselina, Sonogno, Tenero-Contra,
+Vogorno;
 a
-Losone per i comuni di Ascona, Borgnone, Brissago, Cavigliano, Gresso, Intragna, Isorno,
-Losone, Mosogno, Onsernone (Russo), Palagnedra, Ronco S/Ascona, Tegna, Vergeletto,
-Verscio;
+Losone per i Comuni di Ascona, Brissago, Centovalli (Intragna), Gresso, Isorno (Loco),
+Losone, Mosogno, Onsernone (Russo), Ronco S/Ascona, Vergeletto, Terre di Pedemonte;
 a
-Capriasca per i comuni di Bedano, Bidogno, Bironico, Bogno, Camignolo, Capriasca,
-Certara, Cimadera, Corticiasca, Gravesano, Isone, Lugaggia, Manno, Medeglia, MezzovicoVira, Origlio, Ponte Capriasca, Rivera, Sigirino, Torricella-Taverne, Valcolla (Colla);
+Capriasca per i Comuni di Bedano, Capriasca, Gravesano, Isone, Manno, Mezzovico-Vira,
+Monteceneri (Rivera), Origlio, Ponte Capriasca, Torricella-Taverne;
 a
-Agno per i comuni di Agno, Alto Malcantone, Aranno, Astano, Bedigliora, Bioggio,
-Cademario, Caslano, Croglio (Castelrotto), Curio, Iseo, Magliaso, Miglieglia, Monteggio,
-Neggio, Novaggio, Ponte Tresa, Pura, Sessa, Vernate;
+Agno per i Comuni di Agno, Alto Malcantone (Breno), Aranno, Astano, Bedigliora, Bioggio,
+Cademario, Caslano, Croglio (Castelrotto), Curio, Magliaso, Miglieglia, Monteggio (Ponte
+Cremenaga), Neggio, Novaggio, Ponte Tresa, Pura, Sessa, Vernate;
 a
 Lugano per il comune di Lugano;
 a
-Paradiso per i comuni di Arogno, Bissone, Carabietta, Carona, Collina d’oro, Grancia,
-Maroggia, Melano, Melide, Morcote, Paradiso, Rovio, Vico Morcote;
+Paradiso per i Comuni di Arogno, Bissone, Collina d’Oro, Grancia, Maroggia, Melano, Melide,
+Morcote, Paradiso, Rovio, Vico Morcote;
 a
-Massagno per i comuni di Cadempino, Cadro, Canobbio, Comano, Cureglia, Lamone,
-Massagno, Muzzano, Porza, Savosa, Sonvico, Sorengo, Vezia;
+Massagno per i Comuni di Cadempino, Canobbio, Comano, Cureglia, Lamone, Massagno,
+Muzzano, Porza, Savosa, Sorengo, Vezia;
 a
-Mendrisio per i comuni di Arzo, Besazio, Brusino-Arsizio, Capolago, Castel S. Pietro,
-Coldrerio, Genestrerio, Ligornetto, Mendrisio, Meride, Rancate, Riva San Vitale, Stabio,
-Tremona;
+Mendrisio per i Comuni di Brusino-Arsizio, Castel S. Pietro, Coldrerio, Mendrisio, Riva San
+Vitale, Stabio;
 a
-Chiasso per i comuni di Balerna, Bruzella, Cabbio, Caneggio, Chiasso, Morbio Inferiore,
+Chiasso per i Comuni di Balerna, Breggia (Morbio Superiore), Chiasso, Morbio Inferiore,
 41
-Morbio Superiore, Muggio, Novazzano, Sagno, Vacallo.
+Novazzano, Vacallo.
 2Sono inoltre istituiti degli sportelli presso le sedi di Lugano e Locarno dell’Ufficio del patronato e
 presso il penitenziario cantonale per l’inoltro delle domande dei loro utenti.
 3L’Ufficio delle borse di studio e dei sussidi funge da sportello per le richieste di aiuto sociale allo
@@ -549,28 +534,21 @@ Art. 20
 di direttive sull’applicazione della legge. A tale scopo esso si avvale di un comitato di
 coordinamento presieduto dal responsabile del Servizio e di cui fa parte almeno un rappresentante
 per ogni ufficio competente per l’erogazione delle prestazioni sociali interessate.
+2Il Servizio centrale delle prestazioni sociali ha le seguenti competenze:
+a) emanare istruzioni operative;
+b) coordinare le attività degli organi competenti per l’applicazione della legge;
 39
 
 Lett. modificata dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396; precedente modifica: BU
 2004, 164.
 41
-Cpv. modificato dal R 23.4.2008; in vigore dal 1.5.2008 - BU 2008, 219.
+Cpv. modificato dal R 20.8.2013; in vigore dal 27.8.2013 - BU 2013, 369; precedente modifica: BU
+2008, 219.
 42
 Art. modificato dal R 26.9.2006; in vigore dal 1.10.2006 - BU 2006, 396.
 40
 
-7
-
-2Il Servizio centrale delle prestazioni sociali ha le seguenti competenze:
-
-a)
-b)
-c)
-d)
-
-emanare istruzioni operative;
-coordinare le attività degli organi competenti per l’applicazione della legge;
 determinare l’unità di riferimento e il reddito disponibile residuale nei casi dubbi;
 autorizzare la modifica dell’unità di riferimento o del reddito disponibile residuale in caso di
 contestazione da parte del richiedente o dell’organo competente per la decisione;
@@ -587,6 +565,9 @@ emanare decisioni di non entrata in materia (art. 15 cpv. 3 Reg. Laps).
 3La gestione del Servizio centrale delle prestazioni sociali è attribuita conformemente all’art. 63
 cpv. 4 della Legge federale del 20 dicembre 1946 sull’assicurazione per la vecchiaia e per i
 superstiti alla Cassa cantonale di compensazione AVS/AI/IPG.
+c)
+d)
+
 D. Organi designati dalle leggi speciali
 1L’organo designato dalla legge speciale è competente per l’emanazione della
 Art. 21
@@ -610,5 +591,3 @@ diritto in occasione della revisione periodica o di una revisione straordinaria.
 durata inferiore all’anno non vengono adeguate.
 
 Pubblicato nel BU 2003, 34.
-
-8
