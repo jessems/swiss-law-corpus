@@ -4,8 +4,8 @@ sr: "0.311.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/888"
 title: "Convenzione del 23 novembre 2001 sulla cibercriminalità"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20120101-it-pdf-a.pdf"
+version: "2013-08-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20130827/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20130827-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 18 marzo 20112
 Strumento di ratifica depositato dalla Svizzera il 21 settembre 2011
 Entrata in vigore per la Svizzera il 1° gennaio 2012
 
-(Stato 1° gennaio 2012)
+(Stato 27 agosto 2013)
 
 Preambolo
 Gli Stati membri del Consiglio d’Europa
@@ -1636,19 +1636,24 @@ invitati ad aderirvi.
 
 Cibercriminalità
 
-Campo d’applicazione il 24 ottobre 2011
+Campo d’applicazione il 27 agosto 201316
 Stati partecipanti
 
 Ratifica
 
 Albania
 Armenia
+Australia*
+Austria*
 Azerbaigian*
+Belgio*
 Bosnia e Erzegovina
 Bulgaria*
+Ceca, Repubblica*
 Cipro
 Croazia
 Danimarca* a
+Dominicana, Repubblica*
 Estonia
 Finlandia*
 Francia*
@@ -1658,6 +1663,7 @@ Italia
 Lettonia*
 Lituania*
 Macedonia
+Malta*
 Moldavia*
 Montenegro*
 Norvegia*
@@ -1671,17 +1677,20 @@ Slovenia
 Spagna*
 Stati Uniti*
 Svizzera*
-Ucraina*
-Ungheria*
 
 20 giugno
 12 ottobre
+30 novembre
+13 giugno
 15 marzo
+20 agosto
 19 maggio
 7 aprile
+22 agosto
 19 gennaio
 17 ottobre
 21 giugno
+7 febbraio
 12 maggio
 24 maggio
 10 gennaio
@@ -1691,6 +1700,7 @@ Ungheria*
 14 febbraio
 18 marzo
 15 settembre
+12 aprile
 12 maggio
 3 marzo
 30 giugno
@@ -1704,24 +1714,24 @@ Ungheria*
 3 giugno
 29 settembre
 21 settembre
-10 marzo
-4 dicembre
 
-*
-
-a
-b
+16
 
 Entrata in vigore
 
 2002
 2006
+2012 A
+2012
 2010
+2012
 2006
 2005
+2013
 2005
 2002
 2005
+2013 A
 2003
 2007
 2006
@@ -1731,6 +1741,7 @@ Entrata in vigore
 2007
 2004
 2004
+2012
 2009
 2010
 2006
@@ -1744,17 +1755,20 @@ Entrata in vigore
 2010
 2006
 2011
-2006
-2003
 
 1° luglio
 1° febbraio
+1° marzo
+1° ottobre
 1° luglio
+1° dicembre
 1° settembre
 1° agosto
+1° dicembre
 1° maggio
 1° luglio
 1° ottobre
+1° giugno
 1° luglio
 1° settembre
 1° maggio
@@ -1764,6 +1778,7 @@ Entrata in vigore
 1° giugno
 1° luglio
 1° gennaio
+1° agosto
 1° settembre
 1° luglio
 1° ottobre
@@ -1777,17 +1792,20 @@ Entrata in vigore
 1° ottobre
 1° gennaio
 1° gennaio
-1° luglio
-1° luglio
 
 2004
 2007
+2013
+2012
 2010
+2012
 2006
 2005
+2013
 2005
 2004
 2005
+2013
 2004
 2007
 2006
@@ -1797,6 +1815,7 @@ Entrata in vigore
 2007
 2004
 2005
+2012
 2009
 2010
 2006
@@ -1810,16 +1829,8 @@ Entrata in vigore
 2010
 2007
 2012
-2006
-2004
 
-Riserve e dichiarazioni.
-Le riserve e le dichiarazioni, eccetto quelle della Svizzera, non sono pubblicate nella RU.
-Il testo, in francese e inglese, può essere consultato sul sito internet del Consiglio
-d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
-internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-La Conv. non si applica alle Isole Feröe né alla Groenlandia.
-La Conv. si applica unicamente al Regno in Europa.
+RU 2011 6297 e 2013 2825. Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del DFAE (www.dfae.admin.ch/trattati).
 
 27
 
@@ -1827,8 +1838,42 @@ La Conv. si applica unicamente al Regno in Europa.
 
 Repressione di taluni reati
 
+Stati partecipanti
+
+Ratifica
+
+Ucraina*
+Ungheria*
+
+10 marzo
+4 dicembre
+
+*
+
+a
+b
+
+Entrata in vigore
+
+2006
+2003
+
+1° luglio
+1° luglio
+
+2006
+2004
+
+Riserve e dichiarazioni.
+Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
+Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio
+d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+La Conv. non si applica alle Isole Feröe né alla Groenlandia.
+La Conv. si applica unicamente al Regno in Europa.
+
 Riserve e dichiarazioni
-Svizzera16
+Svizzera17
 a. dichiarazione in merito all’articolo 2:
 La Svizzera dichiara che applicherà l’articolo 2 soltanto nel caso in cui il reato sia
 commesso violando misure di sicurezza.
@@ -1850,6 +1895,17 @@ f. riserva relativa all’articolo 9 paragrafo 4:
 La Svizzera si riserva il diritto di non applicare l’articolo 9 paragrafo 2 lettera b.
 g. riserva relativa all’articolo 14 paragrafo 3:
 La Svizzera si riserva il diritto di applicare le misure di cui all’articolo 20 esclusivamente ai crimini e ai delitti ai sensi del Codice penale.
+
+17
+
+28
+
+Art. 1 cpv. 3 e 4 del DF del 18 mar. 2011 (RU 2011 6293).
+
+Cibercriminalità
+
+0.311.43
+
 h. dichiarazione in merito all’articolo 27 paragrafo 9:
 La Svizzera dichiara che, nei casi urgenti ai sensi dell’articolo 27 paragrafo 9,
 l’autorità centrale competente per ricevere tutte le domande di assistenza giudiziaria
@@ -1860,17 +1916,6 @@ La Svizzera si riserva il diritto di subordinare alla condizione prevista dall�
 richieda l’applicazione di misure coercitive.
 Il Consiglio federale comunica al Segretario generale del Consiglio d’Europa quanto
 segue:
-
-16
-
-28
-
-Art. 1 cpv. 3 e 4 del DF del 18 mar. 2011 (RU 2011 6293).
-
-Cibercriminalità
-
-0.311.43
-
 a.
 
 secondo l’articolo 24 paragrafo 7, l’autorità competente per l’invio e la ricezione delle domande di estradizione o di arresto provvisorio è l’Ufficio federale di giustizia del Dipartimento federale di giustizia e polizia, 3003 Berna.

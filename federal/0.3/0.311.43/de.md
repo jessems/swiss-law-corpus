@@ -4,8 +4,8 @@ sr: "0.311.43"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/888"
 title: "Übereinkommen vom 23. November 2001 über die Cyberkriminalität"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20120101-de-pdf-a.pdf"
+version: "2013-08-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/888/20130827/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-888-20130827-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 18. März 20113
 Schweizerische Ratifikationsurkunde hinterlegt am 21. September 2011
 In Kraft getreten für die Schweiz am 1. Januar 2012
 
-(Stand am 1. Januar 2012)
+(Stand am 27. August 2013)
 
 Präambel
 Die Mitgliedstaaten des Europarats
@@ -49,8 +49,8 @@ AS 2011 6297; BBl 2010 4697
 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 Aufgrund der mittlerweile eingetretenen Gebräuchlichkeit und der technologischen
-Entwicklung im Bereich der Datenbearbeitung und -übertragung wird beim deutschsprachigen Titel des Übereinkommens von der im Jahre 2003 gemeinsam mit Deutschland
-und Österreich erarbeiteten Version («Übereinkommen über Computerkriminalität») abgewichen.
+Entwicklung im Bereich der Datenbearbeitung und -übertragung wird beim deutschsprachigen Titel des Übereinkommens von der im Jahre 2003 gemeinsam mit Deutschland und Österreich erarbeiteten Version («Übereinkommen über Computerkriminalität»)
+abgewichen.
 3
 Art. 1 Abs. 1 des BB vom 18. März 2011 (AS 2011 6293)
 
@@ -449,15 +449,16 @@ erforderlichen Massnahmen, um sicherzustellen, dass eine juristische Person vera
 durch eine in Absatz 1 genannte natürliche Person die Begehung einer nach diesem
 Übereinkommen umschriebenen Straftat zugunsten der juristischen Person durch
 eine ihr unterstellte natürliche Person ermöglicht hat.
-3 Vorbehaltlich der Rechtsgrundsätze der Vertragspartei kann die Verantwortlichkeit
 
-einer juristischen Person straf-, zivil- oder verwaltungsrechtlicher Art sein.
 8
 
 Cyberkriminalität. Übereink.
 
 0.311.43
 
+3 Vorbehaltlich der Rechtsgrundsätze der Vertragspartei kann die Verantwortlichkeit
+
+einer juristischen Person straf-, zivil- oder verwaltungsrechtlicher Art sein.
 4 Diese Verantwortlichkeit berührt nicht die strafrechtliche Verantwortlichkeit der
 
 natürlichen Personen, welche die Straftat begangen haben.
@@ -514,8 +515,6 @@ b.
 
 Kann eine Vertragspartei aufgrund von Beschränkungen in ihren Rechtsvorschriften, die im Zeitpunkt der Annahme dieses Übereinkommens in Kraft
 sind, die in den Artikeln 20 und 21 bezeichneten Massnahmen nicht auf
-Kommunikationen anwenden, die innerhalb eines Computersystems eines
-Diensteanbieters übermittelt werden, das:
 
 9
 
@@ -523,14 +522,12 @@ Diensteanbieters übermittelt werden, das:
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-i.
-ii.
-
-für eine geschlossene Nutzergruppe betrieben wird, und
-sich keiner öffentlichen Kommunikationsnetze bedient und nicht mit
+Kommunikationen anwenden, die innerhalb eines Computersystems eines
+Diensteanbieters übermittelt werden, das:
+i. für eine geschlossene Nutzergruppe betrieben wird, und
+ii. sich keiner öffentlichen Kommunikationsnetze bedient und nicht mit
 einem anderen öffentlichen oder privaten Computersystem verbunden
 ist,
-
 so kann diese Vertragspartei sich das Recht vorbehalten, diese Massnahmen
 auf solche Kommunikationen nicht anzuwenden. Jede Vertragspartei prüft
 die Möglichkeit, einen solchen Vorbehalt zu beschränken, damit die in den
@@ -571,17 +568,18 @@ nahmen, damit ihre zuständigen Behörden die umgehende Sicherung bestimmter
 Computerdaten einschliesslich Verkehrsdaten, die mittels eines Computersystems
 gespeichert wurden, anordnen oder in ähnlicher Weise bewirken können, insbesondere wenn Gründe zu der Annahme bestehen, dass bei diesen Computerdaten eine
 besondere Gefahr des Verlusts oder der Veränderung besteht.
-2 Führt eine Vertragspartei Absatz 1 so durch, dass eine Person im Wege einer
 
-Anordnung aufgefordert wird, bestimmte gespeicherte Computerdaten, die sich in
-ihrem Besitz oder unter ihrer Kontrolle befinden, sicherzustellen, so trifft diese
-Vertragspartei die erforderlichen gesetzgeberischen und anderen Massnahmen, um
 10
 
 Cyberkriminalität. Übereink.
 
 0.311.43
 
+2 Führt eine Vertragspartei Absatz 1 so durch, dass eine Person im Wege einer
+
+Anordnung aufgefordert wird, bestimmte gespeicherte Computerdaten, die sich in
+ihrem Besitz oder unter ihrer Kontrolle befinden, sicherzustellen, so trifft diese
+Vertragspartei die erforderlichen gesetzgeberischen und anderen Massnahmen, um
 diese Person zu verpflichten, die Unversehrtheit dieser Computerdaten so lange wie
 notwendig, längstens aber 90 Tage, zu sichern und zu erhalten, um den zuständigen
 Behörden zu ermöglichen, deren Weitergabe zu erwirken. Eine Vertragspartei kann
@@ -635,17 +633,15 @@ b.
 
 dass ein Diensteanbieter, der seine Dienste im Hoheitsgebiet der Vertragspartei anbietet, Bestandsdaten in Zusammenhang mit diesen Diensten, die
 sich in seinem Besitz oder unter seiner Kontrolle befinden, vorzulegen hat.
-
-2 Die Befugnisse und Verfahren nach diesem Artikel unterliegen den Artikeln 14
-
-und 15.
-
 11
 
 0.311.43
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+2 Die Befugnisse und Verfahren nach diesem Artikel unterliegen den Artikeln 14
+
+und 15.
 3 Im Sinne dieses Artikels bedeutet der Ausdruck «Bestandsdaten» alle in Form von
 
 Computerdaten oder in anderer Form enthaltenen Informationen, die bei einem
@@ -814,6 +810,12 @@ darüber vertraulich zu behandeln.
 
 und 15.
 
+14
+
+Cyberkriminalität. Übereink.
+
+0.311.43
+
 Abschnitt 3: Gerichtsbarkeit
 Art. 22
 
@@ -823,12 +825,6 @@ Gerichtsbarkeit
 
 nahmen, um ihre Gerichtsbarkeit über die nach den Artikeln 2–11 umschriebenen
 Straftaten zu begründen, wenn die Straftat wie folgt begangen wird:
-14
-
-Cyberkriminalität. Übereink.
-
-0.311.43
-
 a.
 
 in ihrem Hoheitsgebiet;
@@ -876,14 +872,15 @@ Die Vertragsparteien arbeiten untereinander im Einklang mit diesem Kapitel im
 grösstmöglichen Umfang zusammen, indem sie einschlägige völkerrechtliche Übereinkünfte über die internationale Zusammenarbeit in Strafsachen sowie Übereinkünfte, die auf der Grundlage einheitlicher oder auf Gegenseitigkeit beruhender
 Rechtsvorschriften getroffen wurden, und innerstaatliche Rechtsvorschriften für
 Zwecke der Ermittlungen oder Verfahren in Bezug auf Straftaten in Zusammenhang
-mit Computersystemen und -daten oder für die Erhebung von Beweismaterial in
-elektronischer Form für eine Straftat anwenden.
 
 15
 
 0.311.43
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
+
+mit Computersystemen und -daten oder für die Erhebung von Beweismaterial in
+elektronischer Form für eine Straftat anwenden.
 
 Titel 2: Grundsätze der Auslieferung
 Art. 24
@@ -933,8 +930,6 @@ Straftat, so unterbreitet die ersuchte Vertragspartei auf Ersuchen der ersuchend
 Vertragspartei den Fall ihren zuständigen Behörden zum Zweck der Strafverfolgung
 und teilt der ersuchenden Vertragspartei zu gegebener Zeit das endgültige Ergebnis
 mit. Diese Behörden treffen ihre Entscheidung und betreiben ihre Ermittlungen und
-ihr Verfahren in derselben Weise wie bei jeder anderen vergleichbaren Straftat nach
-dem Recht dieser Vertragspartei.
 
 15
 
@@ -944,9 +939,11 @@ SR 0.353.1
 
 Cyberkriminalität. Übereink.
 
-7
-
 0.311.43
+
+ihr Verfahren in derselben Weise wie bei jeder anderen vergleichbaren Straftat nach
+dem Recht dieser Vertragspartei.
+7
 
 a.
 
@@ -993,14 +990,13 @@ die ersuchte Vertragspartei nach diesem Kapitel die Rechtshilfe von der
 Bedingung abhängig machen, dass die beiderseitige Strafbarkeit gegeben ist, so gilt,
 gleichviel, ob die Straftat nach ihrem Recht in dieselbe Kategorie von Straftaten fällt
 oder mit dem gleichen Begriff benannt ist wie nach dem Recht der ersuchenden
-Vertragspartei, diese Bedingung als erfüllt, wenn die Handlung, die der Straftat,
-
 17
 
 0.311.43
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
+Vertragspartei, diese Bedingung als erfüllt, wenn die Handlung, die der Straftat,
 derentwegen um Rechtshilfe ersucht wird, zugrunde liegt, nach ihrem Recht eine
 Straftat darstellt.
 Art. 26
@@ -1702,7 +1698,7 @@ diesem Übereinkommen eingeladenen Staaten beglaubigte Abschriften.
 
 Unterdrückung von bestimmten Verbrechen und Vergehen
 
-Geltungsbereich am 24. Oktober 201117
+Geltungsbereich am 27. August 201317
 Vertragsstaaten
 
 Ratifikation
@@ -1712,10 +1708,13 @@ Inkrafttreten
 Albanien
 Armenien
 Aserbaidschan*
+Australien*
+Belgien*
 Bosnien und Herzegowina
 Bulgarien*
-Deutschland*
 Dänemark* a
+Deutschland*
+Dominikanische Republik*
 Estland
 Finnland*
 Frankreich*
@@ -1724,11 +1723,13 @@ Italien
 Kroatien
 Lettland*
 Litauen*
+Malta*
 Mazedonien
 Moldau*
 Montenegro*
 Niederlandeb
 Norwegen*
+Österreich*
 Portugal*
 Rumänien
 Schweiz*
@@ -1736,11 +1737,10 @@ Serbien
 Slowakei*
 Slowenien
 Spanien*
+Tschechische Republik*
 Ukraine*
 Ungarn*
 Vereinigte Staaten*
-Vereinigtes Königreich*
-Zypern
 
 20. Juni
 2002
@@ -1748,14 +1748,19 @@ Zypern
 2006
 15. März
 2010
+30. November 2012 B
+20. August
+2012
 19. Mai
 2006
 7. April
 2005
-9. März
-2009
 21. Juni
 2005
+9. März
+2009
+7. Februar
+2013 B
 12. Mai
 2003
 24. Mai
@@ -1772,6 +1777,8 @@ Zypern
 2007
 18. März
 2004
+12. April
+2012
 15. September 2004
 12. Mai
 2009
@@ -1780,6 +1787,8 @@ Zypern
 16. November 2006
 30. Juni
 2006
+13. Juni
+2012
 24. März
 2010
 12. Mai
@@ -1792,14 +1801,12 @@ Zypern
 8. September 2004
 3. Juni
 2010
+22. August
+2013
 10. März
 2006
 4. Dezember 2003
 29. September 2006
-25. Mai
-2011
-19. Januar
-2005
 
 1. Juli
 2004
@@ -1807,13 +1814,18 @@ Zypern
 2007
 1. Juli
 2010
+1. März
+2013
+1. Dezember 2012
 1. September 2006
 1. August
 2005
-1. Juli
-2009
 1. Oktober
 2005
+1. Juli
+2009
+1. Juni
+2013
 1. Juli
 2004
 1. September 2007
@@ -1829,6 +1841,8 @@ Zypern
 2007
 1. Juli
 2004
+1. August
+2012
 1. Januar
 2005
 1. September 2009
@@ -1838,6 +1852,8 @@ Zypern
 2007
 1. Oktober
 2006
+1. Oktober
+2012
 1. Juli
 2010
 1. September 2004
@@ -1851,24 +1867,48 @@ Zypern
 2005
 1. Oktober
 2010
+1. Dezember 2013
 1. Juli
 2006
 1. Juli
 2004
 1. Januar
 2007
-1. September 2011
-1. Mai
-2005
+
+17
+
+30
+
+AS 2011 6297 und 2013 2825. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+
+0.311.43
+
+Cyberkriminalität. Übereink.
+
+Vertragsstaaten
+
+Ratifikation
+
+Vereinigtes Königreich*
+Zypern
+
+25. Mai
+19. Januar
 
 *
 
 a
 b
 
-17
+Inkrafttreten
 
-30
+2011
+2005
+
+1. September 2011
+1. Mai
+2005
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
@@ -1876,13 +1916,6 @@ jener der Schweiz. Die französischen und englischen Texte können auf der Inter
 des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
 Das Übereinkommen gilt nicht für Färöer-Inseln und Grönland.
 Das Übereinkommen gilt nur für das Königreich in Europa.
-
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
-
-Cyberkriminalität. Übereink.
-
-0.311.43
 
 Vorbehalte und Erklärungen
 Schweiz18
@@ -1905,6 +1938,17 @@ Die Schweiz erklärt, dass sie für die Bestimmung einer «minderjährigen Perso
 Sinne von Artikel 9 Absatz 2 eine Altersgrenze von 16 Jahren vorsieht.
 f. Vorbehalt gemäss Art. 9 Abs. 4:
 Die Schweiz behält sich das Recht vor, Artikel 9 Absatz 2 Buchstabe b nicht anzuwenden.
+
+18
+
+Art. 1 Abs. 3 und 4 des BB vom 18. März 2011 (AS 2011 6293)
+
+31
+
+0.311.43
+
+Unterdrückung von bestimmten Verbrechen und Vergehen
+
 g. Vorbehalt gemäss Art. 14 Abs. 3:
 Die Schweiz behält sich das Recht vor, die in Artikel 20 bezeichneten Massnahmen
 nur auf Verbrechen oder Vergehen im Sinne des Schweizerischen Strafgesetzbuches
@@ -1917,17 +1961,6 @@ Schweiz zu richten sind.
 i. Vorbehalt gemäss Art. 29 Abs. 4:
 Die Schweiz behält sich das Recht vor, die Ausführung eines Rechtshilfeersuchens,
 welche die Anwendung einer Zwangsmassnahme erforderlich macht, der Voraussetzung gemäss Artikel 29 Absatz 4 zu unterstellen.
-
-18
-
-Art. 1 Abs. 3 und 4 des BB vom 18. März 2011 (AS 2011 6293)
-
-31
-
-0.311.43
-
-Unterdrückung von bestimmten Verbrechen und Vergehen
-
 Der Bundesrat macht dem Generalsekretär des Europarates die folgenden Mitteilungen:
 
 32
