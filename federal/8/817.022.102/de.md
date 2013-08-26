@@ -4,8 +4,8 @@ sr: "817.022.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/795"
 title: "Verordnung des EDI vom 23. November 2005 über Trink-, Quell- und Mineralwasser"
 lang: "de"
-version: "2006-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/795/20060101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-795-20060101-de-pdf-a.pdf"
+version: "2013-08-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/795/20130827/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-795-20130827-de-pdf-a.pdf"
 format: "pdf"
 ---
 
