@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "916.150"
 title: "Regolamento concernente l’attribuzione della denominazione di origine controllata ai vini ticinesi"
 lang: "it"
-version: "2010-05-04"
-source: "https://www.lexfind.ch/tolv/107930/it"
+version: "2013-08-27"
+source: "https://www.lexfind.ch/tolv/107932/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20391"
 format: "pdf"
 ---
@@ -78,8 +78,6 @@ Art. modificato dal R 26.8.2009; in vigore dal 1.9.2009 - BU 2009, 366; preceden
 581.
 2
 
-1
-
 Pinot Grigio, il Sauvignon Bianco, il Semillon e
 il Viognier.
 Metodi di coltivazione
@@ -113,13 +111,13 @@ DFI sulle bevande alcoliche e dal Codice delle buone pratiche enologiche svizzer
 2L’aumento del tenore alcolico nonché il taglio mediante vini di uguale colore e della medesima
 categoria, sono ammessi nei limiti previsti dall’Ordinanza del DFI sulle bevande alcoliche.
 3L’uso dei trucioli, delle doghe (staves) e dei bastoncini (sticks) non è ammesso.
-4I vini DOC, oltre ai vitigni citati all’art. 6, possono contenere nell’ambito del diritto di taglio, fino ad
-un 10% complessivo dei seguenti vitigni complementari a condizione che siano coltivati in Ticino o
-Mesolcina e che soddisfino tutti i requisiti richiesti per la produzione di vini DOC:
-per le uve rosse:
-l’Ancellotta, l’Arinarnoa e il Petit Verdot;
+4I vini DOC, oltre ai vitigni citati all’art. 6, possono contenere fino ad un 10% di qualsiasi vitigno a
+condizione che:
+a) siano coltivati in Cantone Ticino o in Mesolcina;
+b) soddisfino tutti i requisiti richiesti per la produzione di vini DOC;
+c) il loro uso a tale scopo sia stato notificato nelle dichiarazioni della vendemmia e
 7
-per le uve bianche: lo Johanniter.
+d) non figurino nell’allegato al presente regolamento.
 5I vitigni complementari di cui al cpv. 4 non possono essere indicati sull’etichetta. 8
 Analisi e esame organolettico
 9
@@ -137,9 +135,7 @@ Laboratorio cantonale.
 6La mancata messa a disposizione dei campioni di vino DOC entro i termini imposti, può
 comportare la revoca immediata del diritto all’uso della DOC per i vini in causa.
 Indicazione geografica di località
-1Le denominazioni di cui all’art. 3 possono essere completate con indicazioni
-Art. 12
-geografiche di località più circoscritte, solo se documentate, quali:
+
 4
 
 Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167; precedente modifica: BU 2009,
@@ -150,18 +146,17 @@ Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167; preceden
 6
 Art. modificato dal R 26.6.2007; in vigore dal 3.7.2007 - BU 2007, 511.
 7
-Cpv. modificato dal R 26.8.2009; in vigore dal 1.9.2009 - BU 2009, 366; precedente modifica: BU
-2008, 581.
+Cpv. modificato dal R 20.8.2013; in vigore dal 27.8.2013 - BU 2013, 368; precedenti modifiche: BU
+2008, 581; BU 2009, 366.
 8
 Cpv. introdotto dal R 7.10.2008; in vigore dal 1.9.2008 - BU 2008, 581.
 9
 Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
 
-2
-
-a)
-
-la parte di Cantone, il Distretto, il Comune, la frazione e i nomi iscritti a Registro fondiario
+1Le denominazioni di cui all’art. 3 possono essere completate con indicazioni
+Art. 12
+geografiche di località più circoscritte, solo se documentate, quali:
+a) la parte di Cantone, il Distretto, il Comune, la frazione e i nomi iscritti a Registro fondiario
 (RF);
 b) la tenuta, l’azienda, la fattoria, il castello e termini analoghi;
 c) indicazioni geografiche non chiaramente definite o circoscritte, le quali devono differenziarsi
@@ -180,6 +175,7 @@ possono creare confusione con essi, è fatto obbligo per l’indicazione degli s
 caratteri di colore e dimensioni costanti non superiori a 4 mm di altezza per 2 mm di larghezza.
 7Per i vini DOC messi in commercio in bottiglie da litro, da 0,2 e 0,5 litri del tipo borgognona non
 sono autorizzate le indicazioni geografiche di località previste dal cpv. 1.
+
 Registro delle indicazioni
 geografiche di località
 10
@@ -200,54 +196,61 @@ del perimetro e definendo, tramite un piano catastale e i relativi dati, la zona
 3I nomi dei perimetri così definiti possono essere usati unicamente per i vini ottenuti da uve
 prodotte all’interno degli stessi.
 4Non sono ammessi nomi di fantasia che richiamano quelli di perimetri ufficiali.
-5I perimetri devono avere caratteristiche uniformi e costituire un’unità omogenea.
-6Al richiedente, l’IVVT fattura una tassa fissa di fr. 200.--, più i relativi costi di pubblicazione. 11
+5I perimetri delle indicazioni di località indicati all’art. 12 cpv. 1 lett. b) che fanno riferimento a un
+termine geografico possono includere anche particelle non contigue, purché siano incluse nella
+11
+zona geografica menzionata.
+6I perimetri delle indicazioni di località indicati all’art. 12 cpv. 1 lett. b) senza riferimento a un
+12
+termine geografico devono avere caratteristiche uniformi e costituire un’unità omogenea.
+7Al richiedente l’IVVT fattura una tassa fissa di fr. 200.-- più i relativi costi di pubblicazione. 13
 Specificazione riserva
 1I vini DOC possono portare in etichetta la specificazione «Riserva» solo se rispettano i
 Art. 15
-12
+14
 criteri fissati nell’allegato dell’Ordinanza sul vino relativo alle Diciture tradizionali svizzere.
 2La specificazione «Riserva» può essere completata con indicazioni geografiche di località di cui
 all’articolo 12, la ragione sociale del produttore, o marchi individuali o collettivi, purché non
 abbiano significato laudativo e non siano tali da trarre in inganno il consumatore.
-3I vini con la specificazione «Riserva» devono portare l’indicazione dell’annata ed essere
-commercializzati in bottiglie chiuse con tappo di sughero o in altri materiali alternativi approvati
-13
-dall’IVVT.
-4I vinificatori interessati ad usufruire della specificazione «Riserva» devono inoltrare all’IVVT una
-notifica scritta dell’utilizzazione, allegando un esemplare dell’etichetta con la quale intendono
-14
-mettere in commercio il vino.
-5Un campione di ogni annata di tutti i vini con la specificazione «Riserva», dev’essere sottoposto
-all’esame organolettico di cui all’articolo 11.
+
 10
 
 Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
-Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
+Cpv. modificato dal R 20.8.2013; in vigore dal 27.8.2013 - BU 2013, 368.
 12
-Cpv. modificato dal R 26.6.2007; in vigore dal 3.7.2007 - BU 2007, 511.
+Cpv. modificato dal R 20.8.2013; in vigore dal 27.8.2013 - BU 2013, 368; precedente modifica: BU
+2010, 167.
 13
-Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
+Cpv. introdotto dal R 20.8.2013; in vigore dal 27.8.2013 - BU 2013, 368.
 14
-Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
+Cpv. modificato dal R 26.6.2007; in vigore dal 3.7.2007 - BU 2007, 511.
 11
 
-3
+3I
 
+vini con la specificazione «Riserva» devono portare l’indicazione dell’annata ed essere
+commercializzati in bottiglie chiuse con tappo di sughero o in altri materiali alternativi approvati
+15
+dall’IVVT.
+4I vinificatori interessati ad usufruire della specificazione «Riserva» devono inoltrare all’IVVT una
+notifica scritta dell’utilizzazione, allegando un esemplare dell’etichetta con la quale intendono
+16
+mettere in commercio il vino.
+5Un campione di ogni annata di tutti i vini con la specificazione «Riserva», dev’essere sottoposto
+all’esame organolettico di cui all’articolo 11.
 6Specificazioni diverse da quelle previste al cpv. 2, come pure le qualificazioni SUPERIORE,
-
 GRAN CRUS e similari, menzionati prima dell’entrata in vigore del presente regolamento, possono
 essere utilizzate per i vini ottenuti dalle vendemmie 2001 e 2002.
 Controllo delle etichette
 1Le etichette dei vini DOC devono essere sottoposte al controllo dell’IVVT, il quale può
 Art. 16
-15
+17
 esigere dall’imbottigliatore la prova dell’esattezza delle menzioni utilizzate per designare il vino.
 2Per consentire il controllo, il fruitore della DOC dovrà presentare un esemplare di etichetta
 originale, accompagnato dall’apposito modulo.
 3Restano riservate le competenze fissate dalla legislazione federale in materia.
 Registro degli imbottigliatori e commercianti
-16
+18
 1L’indicazione del nome o della ragione sociale dell’imbottigliatore è obbligatoria e deve
 Art. 17
 figurare per esteso sull’etichetta principale. Essa può essere sostituita da un codice costituito da
@@ -264,7 +267,7 @@ commercianti.
 5Chiunque esegue la vinificazione, l’imbottigliamento o l’etichettatura di vini DOC ticinesi per conto
 di terzi, è tenuto a notificarlo all’IVVT.
 Vendita di vini sfusi
-17
+19
 Art. 18
 Per poter garantire la corretta applicazione delle presenti norme, chi vende fuori
 Cantone vino DOC sfuso o in bottiglie non etichettate, è tenuto ad informare immediatamente
@@ -272,7 +275,7 @@ l’IVVT. Sull’attestato di consegna, il venditore deve inoltre indicare che l
 origine controllata decade se il vino stesso non dovesse venir commercializzato nel rispetto delle
 disposizioni emanate dall’IVVT.
 Controllo
-18
+20
 Art. 19
 L’IVVT esercita i controlli attribuitigli dal Regolamento sull’agricoltura e nell’ambito
 dell’applicazione del presente Regolamento e segnala eventuali irregolarità al Laboratorio
@@ -284,7 +287,22 @@ Chi contravviene al presente Regolamento e alle relative norme e prescrizioni
 d’applicazione è punibile conformemente ai disposti previsti dalle relative norme federali e
 cantonali.
 Ricorso
+15
+
+Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
+Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
+17
+Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
+18
+Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
 19
+Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
+20
+Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
+16
+
+21
+
 Art. 21
 Contro le decisioni dell’IVVT è data facoltà di ricorso al Consiglio di Stato entro il
 termine di 15 giorni.
@@ -294,20 +312,6 @@ Con l’entrata in vigore del presente Regolamento è abrogato il Regolamento
 concernente l’attribuzione della denominazione di origine controllata ai vini ticinesi del 9 giugno
 1997.
 Entrata in vigore
-15
-
-Cpv. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
-Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
-17
-Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
-18
-Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
-19
-Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
-16
-
-4
-
 Art. 23
 Il presente Regolamento unitamente al suo allegato sono pubblicati sul Bollettino
 ufficiale delle leggi e degli atti esecutivi ed entrano in vigore il 1° ottobre 2004 e sono applicabili a
@@ -315,4 +319,65 @@ partire dalla vendemmia 2004.
 
 Pubblicato nel BU 2004, 405.
 
-5
+Allegato
+
+22
+
+I seguenti vitigni non possono essere usati per il taglio di cui all’art. 10 cpv. 4:
+Categoria
+2B
+2B
+2B
+2B
+2B
+2B
+2R
+2R
+2R
+2R
+2R
+2R
+2R
+2R
+2R
+2R
+2R
+2R
+2R
+2R
+2R
+2R
+3B
+3R
+
+21
+22
+
+Vitigno
+BIANCHE EUROPEE NON DEFINITE IIA
+BIANCHE EUROPEE NON DEFINITE IIB
+BIANCHE IBRIDI / PD (AMERICANE)
+LILLA
+MOSCATO BRISTALER
+NOAH
+ALPHONSE LAVALLE
+BACO NOIR
+CHANCELLOR
+CLINTON
+DE CHAUNAC (SEIBEL 9549)
+ESTHER
+ISABELLA
+KATAWBA
+LEON MILLOT
+MAGLIASINA
+MOSCATO BLU O MOSCATO GARNIER
+ROSSE EUROPEE NON DEFINITE IIA
+ROSSE EUROPEE NON DEFINITE IIB
+ROSSE IBRIDI / PD (AMERICANE)
+SEIBEL
+SEIBEL 5455 (PLANTET)
+BIANCA DA TERZA
+ROSSA DA TERZA
+
+Art. modificato dal R 27.4.2010; in vigore dal 4.5.2010 - BU 2010, 167.
+Allegato introdotto dal R 20.8.2013; in vigore dal 27.8.2013 - BU 2013, 368.
