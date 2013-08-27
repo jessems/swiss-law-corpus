@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Convention internationale du 19 octobre 2005 contre le dopage dans le sport (avec annexes et appendices)"
 lang: "fr"
-version: "2012-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20120412/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20120412-fr-pdf-a.pdf"
+version: "2013-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20130828/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20130828-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvée par l’Assemblée fédérale le 13 juin 20081
 Instrument de ratification déposé par la Suisse le 23 octobre 2008
 Entrée en vigueur pour la Suisse le 1er décembre 2008
 
-(Etat le 12 avril 2012)
+(Etat le 28 août 2013)
 
 La Conférence générale de l’Organisation des Nations Unies pour l’éducation,
 la science et la culture ci-après dénommée «l’UNESCO», réunie à Paris
@@ -1641,7 +1641,7 @@ avec la section 8.4.
 
 Conv. internationale contre le dopage dans le sport
 
-Champ d’application le 12 avril 20128
+Champ d’application le 28 août 20138
 Etats parties
 
 Ratification
@@ -1851,7 +1851,7 @@ Entrée en vigueur
 2009
 2010
 
-RO 2009 521, 2010 245 3167, 2011 3777 et 2012 2377.
+RO 2009 521, 2010 245 3167, 2011 3777, 2012 2377, 2013 3019.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1901,6 +1901,7 @@ Hongrie
 Iles Cook
 Inde
 Indonésie
+Iraq
 Iran
 Irlande
 Islande
@@ -1910,7 +1911,6 @@ Jamaïque
 Japon
 Jordanie
 Kazakhstan
-Kirghizistan
 
 19 octobre
 5 février
@@ -1947,6 +1947,7 @@ Kirghizistan
 15 février
 7 novembre
 30 janvier
+22 janvier
 23 mars
 18 juillet
 10 février
@@ -1956,7 +1957,6 @@ Kirghizistan
 26 décembre
 20 janvier
 8 février
-4 mars
 
 34
 
@@ -1997,6 +1997,7 @@ Entrée en vigueur
 2006 A
 2007
 2008
+2013
 2010 A
 2008
 2006 A
@@ -2006,7 +2007,6 @@ Entrée en vigueur
 2006
 2009
 2010
-2011 A
 
 1er décembre
 1er avril
@@ -2043,6 +2043,7 @@ Entrée en vigueur
 1er février
 1er janvier
 1er mars
+1er mars
 1er mai
 1er septembre
 1er février
@@ -2052,7 +2053,6 @@ Entrée en vigueur
 1er février
 1er mars
 1er avril
-1er mai
 
 2010
 2007
@@ -2089,6 +2089,7 @@ Entrée en vigueur
 2007
 2008
 2008
+2013
 2010
 2008
 2007
@@ -2098,7 +2099,6 @@ Entrée en vigueur
 2007
 2009
 2010
-2011
 
 0.812.122.2
 
@@ -2111,8 +2111,10 @@ Adhésion (A)
 
 Entrée en vigueur
 
+Kirghizistan
 Kenya
 Koweït
+Lesotho
 Lettonie
 Libéria
 Libye
@@ -2154,11 +2156,11 @@ Partie caraïbe (Bonaire,
 Sint Eustatius et Saba)
 Sint Maarten
 Pérou
-Philippines
-Pologne
 
+4 mars
 25 août
 13 août
+31 juillet
 10 avril
 6 octobre
 30 mai
@@ -2197,8 +2199,10 @@ Pologne
 17 novembre
 12 mai
 
+2011 A
 2009
 2007 A
+2012 A
 2006 A
 2011
 2007
@@ -2237,7 +2241,9 @@ Pologne
 2006
 2009
 
+1er mai
 1er octobre
+1er septembre
 1er septembre
 1er février
 1er décembre
@@ -2277,8 +2283,10 @@ Pologne
 1er février
 12 mai
 
+2011
 2009
 2007
+2012
 2007
 2011
 2007
@@ -2320,25 +2328,17 @@ Pologne
 12 mai
 12 mai
 16 octobre
-17 mars
-17 janvier
 
 2009
 2009
 2006
-2010
-2007 A
 
 12 mai
 12 mai
 1er février
-1er mai
-1er mars
 
 2009
 2009
-2007
-2010
 2007
 35
 
@@ -2351,8 +2351,11 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Philippines
+Pologne
 Portugal
 Qatar
+République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
@@ -2361,6 +2364,7 @@ Guernesey
 Ile de Man
 Iles Cayman
 Iles Falkland
+Iles Vierges britanniques
 Jersey
 Russie
 Rwanda
@@ -2382,6 +2386,8 @@ Suède
 Suisse
 Suriname
 Swaziland
+Syrie
+Tadjikistan
 Tchad
 Thaïlande
 Togo
@@ -2390,13 +2396,12 @@ Tunisie
 Turkménistan
 Turquie
 Ukraine
-Uruguay
-Vanuatu
-Venezuela
-Vietnam
 
+17 mars
+17 janvier
 30 avril
 24 août
+6 septembre
 30 avril
 23 octobre
 25 avril
@@ -2405,6 +2410,7 @@ Vietnam
 25 avril
 25 avril
 25 avril
+31 mai
 25 avril
 29 décembre
 12 avril
@@ -2426,6 +2432,8 @@ Vietnam
 23 octobre
 20 juillet
 13 décembre
+13 mai
+30 mars
 10 octobre
 15 janvier
 3 décembre
@@ -2434,17 +2442,16 @@ Vietnam
 3 novembre
 9 juin
 8 novembre
-28 avril
-26 janvier
-13 août
-2 octobre
 
 36
 
 Entrée en vigueur
 
+2010
+2007 A
 2007
 2007
+2012 A
 2007
 2006
 2006
@@ -2453,6 +2460,7 @@ Entrée en vigueur
 2006
 2006
 2006
+2011
 2006
 2006
 2010
@@ -2474,6 +2482,8 @@ Entrée en vigueur
 2008 A
 2009 A
 2010
+2013
+2012
 2008
 2007
 2009
@@ -2482,13 +2492,12 @@ Entrée en vigueur
 2010
 2009
 2006
-2008
-2011
-2009
-2009 A
 
+1er mai
+1er mars
 1er juin
 1er octobre
+1er novembre
 1er juin
 1er février
 1er février
@@ -2497,6 +2506,7 @@ Entrée en vigueur
 1er février
 1er février
 1er février
+1er juillet
 1er février
 1er février
 1er juin
@@ -2518,6 +2528,8 @@ Entrée en vigueur
 1er décembre
 1er septembre
 1er février
+1er juillet
+1er mai
 1er décembre
 1er mars
 1er février
@@ -2526,11 +2538,12 @@ Entrée en vigueur
 1er janvier
 1er août
 1er février
-1er juin
-1er mars
-1er octobre
-1er décembre
 
+2010
+2007
+2007
+2007
+2012
 2007
 2007
 2007
@@ -2539,8 +2552,7 @@ Entrée en vigueur
 2007
 2007
 2007
-2007
-2007
+2012
 2007
 2007
 2010
@@ -2562,6 +2574,8 @@ Entrée en vigueur
 2008
 2009
 2011
+2013
+2012
 2008
 2007
 2010
@@ -2570,10 +2584,6 @@ Entrée en vigueur
 2011
 2009
 2007
-2008
-2011
-2009
-2009
 
 0.812.122.2
 
@@ -2584,9 +2594,17 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Uruguay
+Vanuatu
+Venezuela
+Vietnam
 Zambie
 Zimbabwe
 
+28 avril
+26 janvier
+13 août
+2 octobre
 2 décembre
 13 décembre
 
@@ -2597,18 +2615,30 @@ b
 
 Entrée en vigueur
 
+2008
+2011
+2009
+2009 A
 2008 A
 2011
 
+1er juin
+1er mars
+1er octobre
+1er décembre
 1er février
 1er février
 
+2008
+2011
+2009
+2009
 2009
 2012
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations
+anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations
 Unies pour l’éducation, la science et la culture (UNESCO): http://portal.unesco.org (voir
 «textes normatifs») ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.
 La convention ne s’applique pas au Groenland et aux Iles Féroé.
