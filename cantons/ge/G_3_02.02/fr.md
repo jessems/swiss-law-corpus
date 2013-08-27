@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "G 3 02.02"
 title: "Règlement d'application de la loi fédérale sur l'approvisionnement économique du pays"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/177816/fr"
+version: "2013-08-28"
+source: "https://www.lexfind.ch/tolv/177817/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31642"
 format: "pdf"
 ---
@@ -43,13 +43,12 @@ c) l’office cantonal de l’énergie (5);
 d) les offices communaux d'approvisionnement économique du pays.
 4 En cas de besoin, le délégué cantonal requiert le concours d'autres services de l'administration cantonale.
 Art. 3 Compétences
-1 Les compétences de l'office cantonal sont notamment les suivantes :
+Les compétences de l'office cantonal sont notamment les suivantes :
 a) appliquer, à l'échelon cantonal, les mesures fédérales en matière d'approvisionnement économique du pays;
 b) coordonner et superviser l'activité des services de l'administration cantonale et des communes concernées par l'approvisionnement économique du pays;
 c) apporter son assistance aux responsables des offices communaux d'approvisionnement économique du pays;
 d) proposer au Conseil d'Etat les mesures propres à améliorer les conditions d'application des dispositions fédérales;
 e) renseigner les autorités et la population sur les mesures cantonales d'application en matière de réglementation et de rationnement.
-2 L'office cantonal participe aussi au dispositif prévu par le règlement sur l'organisation de l'intervention dans des situations exceptionnelles (dispositif Osiris), du 22 janvier 2003.
 
 Chapitre III Offices communaux d'approvisionnement économique du pays
 Art. 4 Organisation
@@ -92,12 +91,14 @@ Entrée en vigueur
 11.11.2008
 18.05.2010
 04.03.2013
+21.08.2013
 
 30.05.2006
 01.12.2007
 11.11.2008
 18.05.2010
 04.03.2013
+28.08.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (2)
@@ -105,3 +106,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (2/3a, 2/3c)
 4. n.t. : rectification selon 7C/1, B 2 05 (2/1, 2/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (2/3a, 2/3c)
+6. a. : 3/2
