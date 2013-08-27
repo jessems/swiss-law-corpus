@@ -1,17 +1,17 @@
 ---
 jurisdiction: "GE"
 number: "L 1 45"
-title: "Loi générale sur les zones de développement industriel"
+title: "Loi générale sur les zones de développement industriel ou d’activités mixtes"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/178126/fr"
+version: "2013-08-28"
+source: "https://www.lexfind.ch/tolv/178127/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31675"
 format: "pdf"
 ---
 
 Loi générale sur les zones de développement
-industriel
-(LGZDI)
+industriel ou d’activités mixtes (12)
+(LZIAM)
 
 L 1 45
 
@@ -23,39 +23,52 @@ Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
 
 Chapitre I Disposition générale
-Art. 1 But
-La présente loi a pour but de fixer les conditions applicables à l’aménagement et l’occupation rationnelle des zones de développement industriel.
+Art. 1 (12) But
+1 La présente loi a pour but de fixer les conditions applicables à l’aménagement et l’occupation rationnelle des zones de développement industriel, dévolues aux activités industrielles et
+artisanales (ci-après : activités du secteur secondaire), ainsi que des zones de développement d’activités mixtes, dévolues aux activités des secteurs secondaire et tertiaire, y compris
+les activités culturelles et festives.
+2 Les zones de développement d’activités mixtes comportent au minimum 60% des surfaces brutes de plancher dévolues à des activités du secteur secondaire.
 
 Chapitre II Aménagement des zones
 Art. 2 (1) Plans directeurs
-Les plans directeurs des zones de développement industriel prévoient notamment :
-a) le réseau des voies de transport et de circulation internes ainsi que les alignements le long ou en retrait de ces voies, de même que les voies d’accès à la zone industrielle;
+1 Les plans directeurs des zones de développement industriel ou d’activités mixtes prévoient notamment : (12)
+a) le réseau des voies de transport et de circulation internes ainsi que les alignements le long ou en retrait de ces voies, de même que les voies d’accès à la zone; (12)
 b) le réseau d’adduction à l’aire industrielle et de distribution des canalisations industrielles, établi avec l’accord de divers services publics intéressés;
 c) le réseau des canalisations d’eaux usées et d’eaux pluviales;
-d) les étapes successives d’équipement et d’occupation des terrains compris dans la zone industrielle;
-e) la destination particulière des différentes parties de la zone industrielle;
-f) les aires et écrans de verdure propres à masquer la zone industrielle et à en assurer l’intégration au site environnant;
+d) les étapes successives d’équipement et d’occupation des terrains compris dans la zone; (12)
+e) la destination particulière des différentes parties de la zone; (12)
+f) les aires et écrans de verdure propres à masquer la zone et à en assurer l’intégration au site environnant; (12)
 g) les espaces libres;
 h) les gabarits de construction;
 i) le remodelage éventuel des terrains;
 j) les emplacements de parcage;
-k) les emprises qui doivent être cédées gratuitement au domaine public.
+k) les emprises qui doivent être cédées gratuitement au domaine public;
+l) la fixation d’un indice d’utilisation du sol minimal; (12)
+m) au besoin, l’obligation de réaliser les gabarits prévus. (12)
+2 S’agissant des zones de développement d’activités mixtes, les plans directeurs peuvent prévoir un pourcentage d’activités secondaires supérieur à celui de 60% visé à l’article 1,
+alinéa 2. (12)
 Art. 3 Règlement directeur
-Le règlement directeur des zones de développement industriel fixe notamment :
-a) toutes les conditions nécessaires à la réalisation de l’équipement et de l’aménagement de la zone industrielle;
+Le règlement directeur des zones de développement industriel ou d’activités mixtes fixe notamment : (12)
+a) toutes les conditions nécessaires à la réalisation de l’équipement et de l’aménagement de la zone; (12)
 b) les programmes de réalisation;
 c) les conditions particulières relatives à la destination des terrains, des constructions et des installations;
 d) les conditions relatives au genre, à l’esthétique, à la salubrité, à la sécurité des constructions et installations ainsi qu’à la protection contre la pollution et la lutte contre le bruit;
 e) les modalités de calcul et le paiement des contributions des propriétaires ou superficiaires des terrains aux frais d’aménagement et d’équipement de la zone.
 Art. 4 (1) Autorisation de construire
-1 Dans les zones de développement industriel, le Conseil d’Etat peut, en vue de la délivrance de l’autorisation de construire, autoriser l’application des normes de la zone industrielle au
-sens de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987. Cette décision est subordonnée à l’approbation préalable :
+1 Dans les zones de développement industriel et les zones de développement d’activités mixtes, le Conseil d’Etat peut, en vue de la délivrance de l’autorisation de construire, autoriser
+l’application des normes de la zone industrielle ou de la zone de développement d’activités mixtes au sens de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4
+juin 1987. Cette décision est subordonnée à l’approbation préalable :(12)
 a) des plans et règlements directeurs au sens des articles 2 et 3 ou, le cas échéant, d’un plan localisé de quartier fixant tout ou partie des éléments énoncés dans l’article 3 de la
 loi générale sur les zones de développement, du 29 juin 1957;
-b) des conditions particulières applicables au projet présenté, dont le prix du terrain agréé sur la base des prix admis dans la zone concernée.
+b) des conditions particulières applicables au projet présenté, notamment :
+1° le prix du terrain, qui doit être agréé sur la base des prix admis dans chaque zone de développement industriel ou d’activités mixtes,
+2° les loyers et les prix des locaux industriels ou artisanaux répondant à un besoin d’intérêt général, qui doivent respecter les montants maximums fixés pour chaque zone de
+développement d’activités mixtes par le Conseil d’Etat,
+3° les loyers et les prix des locaux destinés à des activités tertiaires dans les zones de développement d’activités mixtes, dont les montants doivent être comparables aux prix
+du marché.(12)
 Constructions et installations de peu d’importance
 
-2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département de l’urbanisme (12) (ci-après : département) peut délivrer d’emblée
+2 Si la demande porte sur une construction ou une installation de peu d’importance ou provisoire, le département de l’urbanisme (13) (ci-après : département) peut délivrer d’emblée
 l’autorisation de construire après en avoir, si nécessaire, fixé les conditions particulières.(6)
 3 En dérogation à l'alinéa 1, lettre a, le Conseil d'Etat peut, après consultation du Conseil administratif ou du maire de la commune, renoncer à l'établissement d'un plan et règlement
 directeur ou d’un plan localisé de quartier au sens de l’alinéa 1, lettre a :
@@ -72,22 +85,26 @@ du 29 juin 1957, qui leur est applicable par analogie.
 Art. 6 Participation aux frais
 1 Les propriétaires ou superficiaires sont tenus de participer aux frais d’équipement et d’aménagement publics de la zone, comprenant notamment :
 a) le coût d’acquisition des terrains nécessaires à l’équipement et à l’aménagement de la zone;
-b) le coût des travaux d’infrastructure (voies et canalisations publiques) et des mesures d’intégration au site telles qu’arborisation et création d’écran de verdure, à l’exclusion des
+b) le coût des travaux d’infrastructure (voies et canalisations publiques) et des mesures d’intégration au site telles qu’arborisation et création d’écrans de verdure, à l’exclusion des
 coûts d’entretien ultérieurs,
-par le paiement d’une taxe proportionnelle à la surface de leurs terrains compris dans le périmètre de la zone de développement industriel.
+par le paiement d’une taxe proportionnelle à la surface de leurs terrains ou à la surface brute de plancher comprise dans le périmètre de la zone. (12)
 2 Les contributions prévues par la loi sur les eaux, du 5 juillet 1961, sont réservées.
 Art. 7 Délégation
 Le Conseil d’Etat peut confier à la Fondation pour les terrains industriels de Genève (FTI) le mandat : (5)
 a) d’élaborer les avant-projets de plans et de règlements directeurs ainsi que les projets d’exécution des travaux d’équipement et de faire exécuter ces travaux;
-b) de gérer les zones de développement industriel.
+b) de gérer les zones de développement industriel et les zones de développement d’activités mixtes, et notamment d’examiner le respect des conditions figurant à l’article 4,
+alinéa 1, lettre b.(12)
 
-Chapitre III Mise en valeur des zones de développement industriel
+Chapitre III(12) Mise en valeur des zones de développement industriel et des zones de développement
+d’activités mixtes
+
 Section 1 Expropriation
 Art. 8 Principe
-Est déclaré d’utilité publique, au sens de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933, l’acquisition :
+Est déclarée d’utilité publique, au sens de la loi sur l’expropriation pour cause d’utilité publique, du 10 juin 1933, l’acquisition : (12)
 a) de tous les immeubles ou droits nécessaires à la réalisation des équipements et de l’infrastructure prévus aux plans et aux règlements directeurs ou aux plans localisés de
 quartier; (1)
-b) de tous les immeubles compris dans la zone de développement industriel, au fur et à mesure de sa mise en valeur.
+b) de tous les immeubles compris dans la zone de développement industriel, respectivement dans la zone de développement d’activités mixtes, au fur et à mesure de sa mise en
+valeur.(12)
 Art. 9 Exceptions en faveur des entreprises industrielles
 Le droit d’expropriation ne peut être exercé à l’encontre d’entreprises industrielles que :
 a) si cette mesure est nécessaire à l’aménagement ou à l’utilisation rationnelle de la zone;
@@ -95,13 +112,11 @@ b) si l’entreprise industrielle n’a pas réalisé, dans un délai de 5 ans �
 elle laisse des bâtiments inutilisés durant 5 ans au moins.
 
 Section 2 Droit de préemption
-Art. 10(3) Principe
-L’Etat de Genève bénéficie d’un droit de préemption sur tout bien-fonds compris dans les zones de développement industriel qui fait l’objet d’une aliénation à un tiers. Mention de ce
-droit est faite au registre foncier.
-
-Art. 11(3) But
-Ce droit de préemption a pour but de favoriser la mise en valeur des zones de développement industriel et d’éviter que des biens-fonds ne fassent l’objet d’aliénation à des prix
-excessifs.
+Art. 10(12) Principe
+L’Etat de Genève bénéficie d’un droit de préemption sur tout bien-fonds compris dans les zones de développement industriel ou dans les zones de développement d’activités mixtes qui
+fait l’objet d’une aliénation à un tiers. Mention de ce droit est faite au registre foncier.
+Art. 11(12) But
+Ce droit de préemption a pour but de favoriser la mise en valeur des zones de développement industriel et des zones de développement d’activités mixtes, et d’éviter que des biensfonds ne fassent l’objet d’aliénation à des prix excessifs.
 Art. 12(3) Procédure
 Avis
 
@@ -164,6 +179,11 @@ Les dispositions suivantes sont abrogées :
 a) les articles 2 à 14 de la loi concernant l’aménagement d’une zone industrielle sur le territoire des communes de Meyrin et de Satigny, du 20 juin 1969;
 b) les articles 2 à 14 de la loi concernant l’aménagement d’une zone industrielle sur le territoire de la commune de Plan-les-Ouates, du 27 novembre 1970;
 c) les articles 2 à 14 de la loi concernant l’aménagement d’une zone industrielle au Bois-de-Bay, sur le territoire de la commune de Satigny, du 8 mai 1980.
+Art. 20(12) Dispositions transitoires
+Modifications du 22 mars 2012
+
+Les modifications de la loi intervenues le 22 mars 2012 ne sont pas applicables aux zones de développement industriel adoptées avant cette date, sauf adaptation de celles-ci par le
+biais d’une modification des limites de zone.
 
 RSG
 
@@ -171,7 +191,7 @@ Intitulé
 
 L 1 45
 
-L générale sur les zones de développement industriel
+L générale sur les zones de développement industriel ou d’activités mixtes
 
 Date d'adoption
 
@@ -192,7 +212,7 @@ Entrée en vigueur
 18.09.2009
 18.05.2010
 01.01.2011
-03.09.2012
+22.03.2012
 
 16.04.1988
 11.06.1988
@@ -205,6 +225,10 @@ Entrée en vigueur
 24.11.2009
 18.05.2010
 01.01.2011
+28.08.2013
+
+03.09.2012
+
 03.09.2012
 
 Modifications :
@@ -219,4 +243,6 @@ Modifications :
 9. n. : 4/3, 4/4
 10. n.t. : rectification selon 7C/1, B 2 05 (5/1)
 11. n.t. : rectification selon 7C/1, B 2 05 (12/7)
-12. n.t. : rectification selon 7C/1, B 2 05 (4/2)
+12. n. : 2/1l, 2/1m, 2/2, 20;
+n.t. : intitulé de la loi, 1, 2/1 phr. 1, 2/1a, 2/1d, 2/1e, 2/1f, 3 phr. 1, 3/a, 4/1 phr. 1, 4/1b, 6/1b, 7/b, chap. III, 8 phr. 1, 8/b, 10, 11
+13. n.t. : rectification selon 7C/1, B 2 05 (4/2)
