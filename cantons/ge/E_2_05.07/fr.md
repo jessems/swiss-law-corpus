@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05.07"
 title: "Règlement fixant le nombre des juges assesseurs à élire au Tribunal administratif de première instance"
 lang: "fr"
-version: "2012-05-02"
-source: "https://www.lexfind.ch/tolv/178502/fr"
+version: "2013-08-28"
+source: "https://www.lexfind.ch/tolv/178503/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31710"
 format: "pdf"
 ---
@@ -26,7 +26,7 @@ arrête :
 Art. 1 Nombre de juges
 1 En application de l’article 114, alinéa 3, de la loi sur l’organisation judiciaire, du 26 septembre 2010, le nombre des juges assesseurs à élire au Tribunal administratif de première
 instance(1) est défini comme suit :
-a) 20 juges assesseurs spécialisés dans les affaires fiscales pour statuer en matière fiscale;
+a) 12 juges assesseurs spécialisés dans les affaires fiscales pour statuer en matière fiscale; (3)
 b) 14 juges assesseurs de formation juridique pour statuer en matière de police des étrangers;
 c) 8 juges assesseurs spécialisés en matière de construction, d'urbanisme et d'hygiène publique pour statuer en matière de constructions;
 d) 12 juges assesseurs pour les causes relevant de l'application de la loi sur les démolitions, transformations et rénovations de maisons d'habitation (mesures de soutien en
@@ -42,6 +42,8 @@ a) le règlement sur les indemnités des membres de la commission cantonale de c
 b) le règlement désignant l'autorité chargée d'appliquer l'article 15 de la loi fédérale sur l'expropriation, du 29 mars 2006.
 Art. 3 (2) Entrée en vigueur
 Le présent règlement entre en vigueur le 1 er janvier 2009.
+Art. 4 (3) Dispositions transitoires
+L'article 1, alinéa 1, lettre a, dans sa teneur du 21 août 2013, s'applique lors du premier renouvellement général postérieur à son adoption.
 
 RSG
 
@@ -64,10 +66,13 @@ Entrée en vigueur
 01.01.2011
 
 25.04.2012
+21.08.2013
 
 02.05.2012
+28.08.2013
 
 Modifications :
 1. n. : rectification selon 7C/1, B 2 05 et 140, E 2 05 (cons.)
 n.t. : rectification selon 7C/1, B 2 05 et 140, E 2 05 (intitulé, 1 phr. 1)
 2. n. : 1/e, ( d. : 2 >> 3) 2
+3. n. : 4; n.t. : 1/1a
