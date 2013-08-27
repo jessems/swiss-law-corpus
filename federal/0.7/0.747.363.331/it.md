@@ -4,8 +4,8 @@ sr: "0.747.363.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321"
 title: "Protocollo del 1978 del 17 febbraio 1978 relativo alla Convenzione internazionale del 1974 per la salvaguardia della vita umana in mare"
 lang: "it"
-version: "2008-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20080318/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20080318-it-pdf-a.pdf"
+version: "2013-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20130828/it/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20130828-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Conchiuso a Londra il 17 febbraio 1978
 Strumento d’adesione depositato dalla Svizzera il 1° aprile 1982
 Entrato in vigore per la Svizzera il 1° luglio 1982
 
-(Stato 14 aprile 2008)
+(Stato 28 agosto 2013)
 
 Le Parti contraenti del presente Protocollo,
 Essendo Parti contraenti della Convenzione internazionale del 1974 per la salvaguardia della vita umana in mare, stipulata a Londra il 1° novembre 1974,2
@@ -47,8 +47,7 @@ Applicazione
 VII ed VIII della Convenzione internazionale del 1974 per la salvaguardia della vita
 umana in mare3 (di qua in avanti indicata come «la Convenzione») sono incorporate
 nel presente Protocollo, con la intesa che i riferimenti, che si trovano nei suddetti
-Articoli, alla Convenzione ed ai Governi contraenti siano considerati riferimenti al
-presente Protocollo ed alle Parti contraenti del presente protocollo, rispettivamente.
+
 RU 1982 1321
 1
 Il testo originale è pubblicato sotto lo stesso numero nell’ediz. franc. della presente
@@ -65,6 +64,8 @@ presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna.
 
 Navigazione
 
+Articoli, alla Convenzione ed ai Governi contraenti siano considerati riferimenti al
+presente Protocollo ed alle Parti contraenti del presente protocollo, rispettivamente.
 2. Ogni nave cui si applica il presente Protocollo deve soddisfare alle disposizioni
 della Convenzione, con le modifiche e aggiunte stabilite nel presente Protocollo.
 3. Circa le navi di Stati che non sono Parti contraenti della Convenzione e del
@@ -104,15 +105,16 @@ Entrata in vigore
 Stati, la cui flotta mercantile complessiva costituisca almeno il 50 % del tonnellaggio di stazza lorda della flotta mercantile mondiale, ne siano divenuti Parti contraenti
 secondo l’Articolo IV di esso, purché però il presente Protocollo non entri in vigore
 prima dell’entrata in vigore della Convenzione.
-2. Qualsiasi strumento di ratifica, accettazione, approvazione o adesione depositato
-dopo la data di entrata in vigore del presente Protocollo avrà effetto 3 mesi dopo la
-data del suo deposito.
+
 2
 
 Salvaguardia della vita umana in mare
 
 0.747.363.331
 
+2. Qualsiasi strumento di ratifica, accettazione, approvazione o adesione depositato
+dopo la data di entrata in vigore del presente Protocollo avrà effetto 3 mesi dopo la
+data del suo deposito.
 3. Dopo la data in cui una modifica al presente Protocollo sarà considerata accettata
 in base all’Articolo VIII della Convenzione, qualsiasi strumento di ratifica, accettazione, approvazione o adesione depositato si riferirà al presente Protocollo quale
 modificato.
@@ -147,14 +149,7 @@ effetto;
 Stati che hanno firmato il presente Protocollo od hanno ad esso aderito.
 3. Appena il presente Protocollo entrerà in vigore, una copia autentica legalizzata di
 esso sarà trasmessa dal Depositario al Segretariato delle Nazioni Unite per registrazione e pubblicazione secondo l’Articolo 102 della Carta delle Nazioni Unite4.
-Art. VIII
 
-Lingue
-
-Il presente Protocollo viene redatto in originale unico nelle lingue cinese, inglese,
-francese e spagnola, ogni testo essendo ugualmente autentico. Saranno preparate, e
-depositate con l’originale firmato, traduzioni ufficiali nelle lingue araba, tedesca e
-italiana.
 4
 
 RS 0.120
@@ -162,9 +157,16 @@ RS 0.120
 3
 
 0.747.363.331
+Art. VIII
 
 Navigazione
 
+Lingue
+
+Il presente Protocollo viene redatto in originale unico nelle lingue cinese, inglese,
+francese e spagnola, ogni testo essendo ugualmente autentico. Saranno preparate, e
+depositate con l’originale firmato, traduzioni ufficiali nelle lingue araba, tedesca e
+italiana.
 In fede di che, i sottoscritti, debitamente autorizzati a tale scopo dai loro rispettivi
 Governi, hanno apposto le loro firme al presente Protocollo.
 Fatto a Londra il diciassette febbraio millenovecentosettantotto.
@@ -176,7 +178,7 @@ Fatto a Londra il diciassette febbraio millenovecentosettantotto.
 
 Salvaguardia della vita umana in mare
 
-Campo d'applicazione il 14 aprile 20085
+Campo d’applicazione il 28 agosto 20135
 Stati partecipanti
 
 Ratifica
@@ -212,14 +214,15 @@ Colombia
 Comore
 Corea (Nord)
 Corea (Sud)
+Costa Rica
 Côte d'Ivoire
 Croazia
 Cuba
 Danimarca
 Dominica
+Ecuador
 Egitto
 Emirati Arabi Uniti
-Estonia
 
 7 giugno
 3 novembre
@@ -249,14 +252,15 @@ Estonia
 22 novembre
 1° maggio
 2 dicembre
+6 giugno
 5 ottobre
 27 luglio
 19 giugno
 27 novembre
 21 giugno
+21 maggio
 7 agosto
 15 dicembre
-16 dicembre
 
 5
 
@@ -290,14 +294,15 @@ Entrata in vigore
 2000 A
 1985 A
 1982 A
+2011 A
 1987 A
 1992 S
 1992 A
 1980 A
 2000 A
+2008 A
 1986 A
 1983 A
-1991 A
 
 7 settembre
 3 febbraio
@@ -327,14 +332,15 @@ Entrata in vigore
 22 febbraio
 1° agosto
 2 marzo
+6 settembre
 5 gennaio
 8 ottobre
 19 settembre
 1° maggio
 21 giugno
+21 agosto
 7 novembre
 15 marzo
-16 marzo
 
 2004
 1984
@@ -364,17 +370,20 @@ Entrata in vigore
 2001
 1985
 1983
+2011
 1988
 1991
 1992
 1981
 2000
+2008
 1986
 1984
-1992
 
+RU 1982 1321, 1983 248, 1984 276, 1985 232, 1986 872, 1987 1154, 1989 842,
+1990 1870, 2005 1315, 2008 4605 e 2013 3017.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 5
 
@@ -389,6 +398,7 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Estonia
 Etiopia
 Figi
 Finlandia
@@ -426,11 +436,14 @@ Malta
 Marocco
 Mauritania
 Messico
+Montenegro
 Myanmar
 Namibia
 Nigeria
 Norvegia
+Nuova Zelanda*
 
+16 dicembre
 3 gennaio
 28 luglio
 30 aprile
@@ -468,15 +481,18 @@ Norvegia
 30 gennaio
 24 novembre
 30 giugno
+3 giugno
 11 novembre
 27 novembre
 13 novembre
 25 marzo
+23 febbraio
 
 6
 
 Entrata in vigore
 
+1991 A
 1986 A
 2004 A
 1981 A
@@ -514,11 +530,14 @@ Entrata in vigore
 2001 A
 1997 A
 1983
+2006 S
 1987 A
 2000 A
 1984 A
 1981 A
+1990 A
 
+16 marzo
 3 aprile
 28 ottobre
 1° maggio
@@ -556,11 +575,14 @@ Entrata in vigore
 30 aprile
 24 febbraio
 30 settembre
+3 giugno
 11 febbraio
 27 febbraio
 13 febbraio
 1° maggio
+23 maggio
 
+1992
 1986
 2004
 1981
@@ -598,10 +620,12 @@ Entrata in vigore
 2001
 1998
 1983
+2006
 1988
 2001
 1985
 1981
+1990
 
 0.747.363.331
 
@@ -614,14 +638,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
-Nuova Zelanda*
 Oman
 Paesi Bassi
-Antille olandesi
 Aruba
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
+Palau
 Panama
 Perù
 Polonia
@@ -641,6 +666,7 @@ São Tomé e Príncipe
 Seicelle
 Senegal
 Serbia
+Sierra Leone
 Singapore
 Siria
 Slovacchia
@@ -652,22 +678,30 @@ Svezia
 Svizzera
 Togo
 Tonga
+Trinidad e Tobago
 Tunisia
 Tuvalu
 Ucraina
-Ungheria
 
-23 febbraio
-1990 A
 25 aprile
+8 luglio
+8 luglio
+8 luglio
+
+Entrata in vigore
+
 1985 A
+1980
+1980
+1980
+
 8 luglio
 1980
 8 luglio
 1980
-24 dicembre 1985
 10 aprile
 1985 A
+29 settembre 2011 A
 14 luglio
 1982 A
 16 luglio
@@ -703,6 +737,8 @@ Ungheria
 1997 A
 27 aprile
 1992 S
+10 marzo
+2008 A
 1° giugno
 1984 A
 20 luglio
@@ -722,21 +758,29 @@ Ungheria
 19 luglio
 1989 A
 18 settembre 2003 A
+7 giugno
+2012 A
 6 agosto
 1980 A
 30 giugno
 2004 A
 16 luglio
 1992 A
-3 febbraio
-1982 A
 
-23 maggio
 25 luglio
 1° maggio
 1° maggio
-1° gennaio
+1° maggio
+
+1985
+1981
+1981
+1981
+
+1° maggio
+1° maggio
 10 luglio
+29 dicembre
 14 ottobre
 16 ottobre
 15 giugno
@@ -756,6 +800,7 @@ Ungheria
 10 agosto
 16 aprile
 1° maggio
+10 giugno
 1° settembre
 20 ottobre
 1° gennaio
@@ -767,17 +812,15 @@ Ungheria
 1° luglio
 19 ottobre
 18 dicembre
+7 settembre
 1° maggio
 30 settembre
 16 ottobre
-3 maggio
 
-1990
-1985
 1981
 1981
-1986
 1985
+2011
 1982
 1982
 1984
@@ -797,6 +840,7 @@ Ungheria
 1988
 1997
 1981
+2008
 1984
 2001
 1993
@@ -808,11 +852,10 @@ Ungheria
 1982
 1989
 2003
+2012
 1981
 2004
 1992
-1982
-
 7
 
 0.747.363.331
@@ -826,43 +869,52 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ungheria
 Uruguay
 Vanuatu
 Vietnam
 
+3 febbraio
 30 aprile
 28 luglio
 12 ottobre
 
 *
 
+a
+
+b
+
+8
+
 Entrata in vigore
 
+1982 A
 1979 A
 1982 A
 1992 A
 
+3 maggio
 1° maggio
 28 ottobre
 12 gennaio
 
+1982
 1981
 1982
 1993
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. I testi inglesi possono essere
-consultati sul sito Internet dell’Organizzazione internazionale per la navigazione marittima
-(IMO): http://www.imo.org (vedi 'Legal') oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
-a Dal 25 nov. 1981 al 30 giu. 1997, il protocollo era applicabile a Hong Kong in base a una
+consultati sul sito Internet dell’Organizzazione internazionale per la navigazione marittima (IMO): http://www.imo.org (vedi 'Legal') oppure ottenuti presso la Direzione del
+diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Dal 25 nov. 1981 al 30 giu. 1997, il protocollo era applicabile a Hong Kong in base a una
 dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 In virtù della dichiarazione cinese del 5 giu. 1997, il protocollo è applicabile anche alla
 RAS Hong Kong dal 1° lug. 1997.
-b Dal 24 ago. 1999 al 19 dic. 1999, il protocollo era applicabile a Macao in base a una
+Dal 24 ago. 1999 al 19 dic. 1999, il protocollo era applicabile a Macao in base a una
 dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è
 diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese.
 In virtù della dichiarazione cinese del 10 dic. 1999, il Protocollo è applicabile anche alla
 RAS Macao dal 20 dic. 1999.
-
-8

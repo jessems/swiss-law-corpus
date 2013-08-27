@@ -4,8 +4,8 @@ sr: "0.747.363.331"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321"
 title: "Protocole de 1978 du 17 février 1978 relatif à la Convention internationale de 1974 pour la sauvegarde de la vie humaine en mer"
 lang: "fr"
-version: "2008-03-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20080318/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20080318-fr-pdf-a.pdf"
+version: "2013-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1321_1321_1321/20130828/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1982-1321_1321_1321-20130828-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,19 +20,19 @@ Conclu à Londres le 17 février 1978
 Instrument d’adhésion déposé par la Suisse le 1er avril 1982
 Entré en vigueur pour la Suisse le 1er juillet 1982
 
-(Etat le 14 avril 2008)
+(Etat le 28 août 2013)
 
 Les Parties au présent Protocole,
-Etant Parties à la Convention internationale1 de 1974 pour la sauvegarde de la vie
+étant Parties à la Convention internationale1 de 1974 pour la sauvegarde de la vie
 humaine en mer, faite à Londres le 1er novembre 1974,
-Reconnaissant que ladite convention peut contribuer de manière appréciable à l’amélioration de la sécurité des navires et des biens en mer ainsi que de la sauvegarde de
+reconnaissant que ladite convention peut contribuer de manière appréciable à l’amélioration de la sécurité des navires et des biens en mer ainsi que de la sauvegarde de
 la vie humaine à bord des navires,
-Reconnaissant également la nécessité d’améliorer davantage encore la sécurité des
+reconnaissant également la nécessité d’améliorer davantage encore la sécurité des
 navires, notamment celle des navires-citernes,
-Estimant que le meilleur moyen de réaliser cet objectif est de conclure un Protocole
+estimant que le meilleur moyen de réaliser cet objectif est de conclure un Protocole
 relatif à la Convention internationale de 1974 pour la sauvegarde de la vie humaine
 en mer,
-Sont convenues de ce qui suit:
+sont convenues de ce qui suit:
 Art. I
 
 Obligations générales
@@ -48,8 +48,6 @@ Champ d’application
 VIII de la Convention internationale de 1974 pour la sauvegarde de la vie humaine
 en mer (ci-après dénommée «la Convention») sont incorporées dans le présent
 Protocole; toutefois, les références faites dans lesdits articles à la Convention et aux
-Gouvernements contractants doivent être considérées comme des références faites
-respectivement au présent Protocole et aux Parties au présent Protocole.
 
 RO 1982 1321
 1
@@ -65,6 +63,8 @@ obtenir des exemplaires tirés à part auprès de l’OFCL, Vente des publicatio
 
 Navigation
 
+Gouvernements contractants doivent être considérées comme des références faites
+respectivement au présent Protocole et aux Parties au présent Protocole.
 2. Tout navire visé par le présent Protocole doit satisfaire aux dispositions de la
 Convention, sous réserve des modifications et adjonctions énoncées dans le présent
 Protocole.
@@ -116,15 +116,15 @@ Entrée en vigueur
 
 1. Le présent Protocole entre en vigueur six mois après la date à laquelle au moins
 quinze Etats dont les flottes marchandes représentent au total au moins cinquante
-pour cent du tonnage brut de la flotte mondiale des navires de commerce sont devenus Parties à ce protocole conformément aux dispositions de son art. IV, à condition
-toutefois que le présent Protocole n’entre pas en vigueur avant que la Convention
-soit entrée en vigueur.
-2
+pour cent du tonnage brut de la flotte mondiale des navires de commerce sont deve2
 
-Sauvegarde de la vie humaine en mer – Prot. de 1978
+Sauvegarde de la vie humaine en mer. Prot. de 1978
 
 0.747.363.331
 
+nus Parties à ce protocole conformément aux dispositions de son art. IV, à condition
+toutefois que le présent Protocole n’entre pas en vigueur avant que la Convention
+soit entrée en vigueur.
 2. Tout instrument de ratification, d’acceptation, d’approbation ou d’adhésion
 déposé après la date d’entrée en vigueur du présent Protocole prend effet trois mois
 après la date du dépôt.
@@ -171,19 +171,16 @@ Etats signataires de ce Protocole et à tous les Etats qui y adhèrent.
 
 3. Dès l’entrée en vigueur du présent Protocole, le Dépositaire en transmet une
 copie certifiée conforme au Secrétariat de l’Organisation des Nations Unies en vue
-de son enregistrement et de sa publication conformément à l’Article 102 de la Charte
-des Nations Unies3.
-
-3
-
-RS 0.120
 
 3
 
 0.747.363.331
-Art. VIII
 
 Navigation
+
+de son enregistrement et de sa publication conformément à l’Article 102 de la Charte
+des Nations Unies3.
+Art. VIII
 
 Langues
 
@@ -196,13 +193,17 @@ respectifs, ont apposé leur signature au présent Protocole.
 Fait à Londres ce dix-sept février mil neuf cent soixante-dix-huit.
 (Suivent les signatures)
 
+3
+
 4
+
+RS 0.120
 
 0.747.363.331
 
-Sauvegarde de la vie humaine en mer – Prot. de 1978
+Sauvegarde de la vie humaine en mer. Prot. de 1978
 
-Champ d’application le 14 avril 20084
+Champ d’application le 28 août 20134
 Etats parties
 
 Ratification
@@ -239,6 +240,7 @@ Colombie
 Comores
 Corée (Nord)
 Corée (Sud)
+Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
@@ -246,8 +248,6 @@ Danemark
 Dominique
 Egypte
 Emirats arabes unis
-Espagne
-Estonie
 
 11 janvier
 7 juin
@@ -278,6 +278,7 @@ Estonie
 22 novembre
 1er mai
 2 décembre
+6 juin
 5 octobre
 27 juillet
 19 juin
@@ -285,8 +286,6 @@ Estonie
 21 juin
 7 août
 15 décembre
-30 avril
-16 décembre
 
 4
 
@@ -321,6 +320,7 @@ Entrée en vigueur
 2000 A
 1985 A
 1982 A
+2011 A
 1987 A
 1992 S
 1992 A
@@ -328,8 +328,6 @@ Entrée en vigueur
 2000 A
 1986 A
 1983 A
-1980 A
-1991 A
 
 11 avril
 7 septembre
@@ -360,6 +358,7 @@ Entrée en vigueur
 22 février
 1er août
 2 mars
+6 septembre
 5 janvier
 8 octobre
 19 septembre
@@ -367,8 +366,6 @@ Entrée en vigueur
 21 juin
 7 novembre
 15 mars
-1er mai
-16 mars
 
 1982
 2004
@@ -399,6 +396,7 @@ Entrée en vigueur
 2001
 1985
 1983
+2011
 1988
 1991
 1992
@@ -406,11 +404,11 @@ Entrée en vigueur
 2000
 1986
 1984
-1981
-1992
 
+RO 1982 1321, 1983 248, 1984 276, 1985 232, 1986 872, 1987 1154, 1989 842,
+1990 1870, 2005 1315, 2008 4605, 2013 3017.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 5
 
@@ -425,6 +423,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Equateur
+Espagne
+Estonie
 Etats-Unis
 Ethiopie
 Fidji
@@ -463,13 +464,12 @@ Malte
 Maroc
 Mauritanie
 Mexique
+Monténégro
 Myanmar
-Namibie
-Nigéria
-Norvège
-Nouvelle-Zélande*
-Oman
 
+21 mai
+30 avril
+16 décembre
 12 août
 3 janvier
 28 juillet
@@ -508,17 +508,16 @@ Oman
 30 janvier
 24 novembre
 30 juin
+3 juin
 11 novembre
-27 novembre
-13 novembre
-25 mars
-23 février
-25 avril
 
 6
 
 Entrée en vigueur
 
+2008 A
+1980 A
+1991 A
 1980
 1986 A
 2004 A
@@ -557,13 +556,12 @@ Entrée en vigueur
 2001 A
 1997 A
 1983
+2006 S
 1987 A
-2000 A
-1984 A
-1981 A
-1990 A
-1985 A
 
+21 août
+1er mai
+16 mars
 1er mai
 3 avril
 28 octobre
@@ -602,13 +600,12 @@ Entrée en vigueur
 30 avril
 24 février
 30 septembre
+3 juin
 11 février
-27 février
-13 février
-1er mai
-23 mai
-25 juillet
 
+2008
+1981
+1992
 1981
 1986
 2004
@@ -647,16 +644,12 @@ Entrée en vigueur
 2001
 1998
 1983
+2006
 1988
-2001
-1985
-1981
-1990
-1985
-
-Sauvegarde de la vie humaine en mer – Prot. de 1978
 
 0.747.363.331
+
+Sauvegarde de la vie humaine en mer. Prot. de 1978
 
 Etats parties
 
@@ -665,13 +658,20 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Namibie
+Nigéria
+Norvège
+Nouvelle-Zélande*
+Oman
 Pakistan
+Palaos
 Panama
 Pays-Bas
-Antilles néerlandaises
 Aruba
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
 Pologne
 Portugal*
@@ -691,6 +691,7 @@ Sao Tomé-et-Principe
 Sénégal
 Serbie
 Seychelles
+Sierra Leone
 Singapour
 Slovaquie
 Slovénie
@@ -699,20 +700,38 @@ Suisse
 Syrie
 Togo
 Tonga
-Tunisie
-Tuvalu
-Ukraine
-Uruguay
+Trinité-et-Tobago
 
+27 novembre
+13 novembre
+25 mars
+23 février
+25 avril
 10 avril
-1985 A
+29 septembre
 14 juillet
+8 juillet
+8 juillet
+8 juillet
+
+Entrée en vigueur
+
+2000 A
+1984 A
+1981 A
+1990 A
+1985 A
+1985 A
+2011 A
 1982 A
+1980
+1980
+1980
+
 8 juillet
 1980
 8 juillet
 1980
-24 décembre 1985
 16 juillet
 1982 A
 15 mars
@@ -748,6 +767,8 @@ Uruguay
 1992 S
 10 mai
 1988 A
+10 mars
+2008 A
 1er juin
 1984 A
 30 janvier
@@ -761,25 +782,37 @@ Uruguay
 19 juillet
 1989 A
 18 septembre 2003 A
-6 août
-1980 A
-30 juin
-2004 A
-16 juillet
-1992 A
-30 avril
-1979 A
+7 juin
+2012 A
 
+27 février
+13 février
+1er mai
+23 mai
+25 juillet
 10 juillet
-1985
+29 décembre
 14 octobre
+1er mai
+1er mai
+1er mai
+
+2001
+1985
+1981
+1990
+1985
+1985
+2011
 1982
-1er mai
 1981
 1981
+1981
+
 1er mai
-1er janvier
-1986
+1981
+1er mai
+1981
 16 octobre
 1982
 15 juin
@@ -790,8 +823,8 @@ Uruguay
 1993
 14 avril
 2008
-1981
 1er mai
+1981
 23 juin
 1988
 1er décembre 1988
@@ -816,6 +849,8 @@ Uruguay
 1981
 10 août
 1988
+10 juin
+2008
 1er septembre 1984
 1er janvier
 1993
@@ -830,13 +865,7 @@ Uruguay
 19 octobre
 1989
 18 décembre 2003
-1er mai
-1981
-30 septembre 2004
-16 octobre
-1992
-1er mai
-1981
+7 septembre 2012
 
 7
 
@@ -851,9 +880,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Tunisie
+Tuvalu
+Ukraine
+Uruguay
 Vanuatu
 Vietnam
 
+6 août
+30 juin
+16 juillet
+30 avril
 28 juillet
 12 octobre
 
@@ -867,20 +904,32 @@ b
 
 Entrée en vigueur
 
+1980 A
+2004 A
+1992 A
+1979 A
 1982 A
 1992 A
 
+1er mai
+30 septembre
+16 octobre
+1er mai
 28 octobre
 12 janvier
 
+1981
+2004
+1992
+1981
 1982
 1993
 
 Réserves et déclarations.
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais pourront
-être consultés à l’adresse du site Internet de l’Organisation maritime internationale
-(OMI): http://www.imo.org (voir 'Legal') ou obtenus à la Direction du droit international
-public (DDIP), Section des traités internationaux, 3003 Berne.
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être
+consultés à l’adresse du site Internet de l’Organisation maritime internationale (OMI):
+www.imo.org (voir 'Legal') ou obtenus à la Direction du droit international public
+(DDIP), Section des traités internationaux, 3003 Berne.
 Du 25 nov. 1981 au 30 juin 1997, le protocole était applicable à Hong Kong sur la base
 d’une déclaration d’extension territoriale du Royaume-Uni. A partir du 1er juillet 1997,
 Hong Kong est devenue une Région administrative spéciale (RAS) de la République
