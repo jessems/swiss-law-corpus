@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Convenzione internazionale del 19 ottobre 2005 contro il doping nello sport (con allegato e appendici)"
 lang: "it"
-version: "2012-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20120412/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20120412-it-pdf-a.pdf"
+version: "2013-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20130828/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20130828-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvata dall’Assemblea federale il 13 giugno 20082
 Ratificata dalla Svizzera con strumenti depositati il 23 ottobre 2008
 Entrata in vigore per la Svizzera il 1° dicembre 2008
 
-(Stato 12 aprile 2012)
+(Stato 28 agosto 2013)
 
 La Conferenza generale dell’Organizzazione delle Nazioni Unite per l’Educazione,
 la Scienza e la Cultura (qui di seguito denominata «UNESCO»), riunita a Parigi dal
@@ -1338,6 +1338,7 @@ Tiro con l’arco (FITA, IPC) (vietato anche fuori competizione)
 –
 
 Vela (ISAF) soltanto per i timonieri di match race
+
 25
 
 0.812.122.2
@@ -1604,7 +1605,7 @@ all’AMA le domande mediche presentate da sportivi di livello internazionale co
 
 Sostanze terapeutiche. Materiale medico e di laboratorio
 
-Campo di applicazione 12 aprile 20129
+Campo d’applicazione il 28 agosto 20139
 Stati partecipanti
 
 Ratifica
@@ -1788,7 +1789,7 @@ Entrata in vigore
 1° ottobre
 2009
 
-RU 2009 521, 2010 245 3167, 2011 3777 e 2012 2377.
+Completa quelli in RU 2009 521, 2010 245 3167, 2011 3777, 2012 2377 e 2013 3019.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -1810,6 +1811,7 @@ Croazia
 Cuba
 Danimarcaa
 Dominica
+Dominicana, Repubblica
 Ecuador
 Egitto
 El Salvador
@@ -1839,11 +1841,11 @@ Haiti
 India
 Indonesia
 Iran
+Iraq
 Irlanda
 Islanda
 Isole Cook
 Israele
-Italia
 
 28 settembre
 19 ottobre
@@ -1854,6 +1856,7 @@ Italia
 28 luglio
 15 dicembre
 28 novembre
+6 settembre
 22 marzo
 23 maggio
 5 settembre
@@ -1883,11 +1886,11 @@ Italia
 7 novembre
 30 gennaio
 23 marzo
+22 gennaio
 18 luglio
 10 febbraio
 15 febbraio
 26 gennaio
-27 febbraio
 
 Entrata in vigore
 
@@ -1900,6 +1903,7 @@ Entrata in vigore
 2008 A
 2005
 2011 A
+2012 A
 2007 A
 2007
 2008 A
@@ -1929,11 +1933,11 @@ Entrata in vigore
 2007
 2008
 2010 A
+2013
 2008
 2006 A
 2006 A
 2012 A
-2008
 
 1° novembre 2010
 1° dicembre 2010
@@ -1946,6 +1950,7 @@ Entrata in vigore
 1° settembre 2008
 1° febbraio 2007
 1° gennaio 2012
+1° novembre 2012
 1° maggio
 2007
 1° luglio
@@ -1991,13 +1996,13 @@ Entrata in vigore
 2008
 1° maggio
 2010
+1° marzo
+2013
 1° settembre 2008
 1° febbraio 2007
 1° febbraio 2007
 1° marzo
 2012
-1° aprile
-2008
 
 33
 
@@ -2010,10 +2015,12 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Italia
 Kazakistan
 Kenya
 Kirghizistan
 Kuwait
+Lesotho
 Lettonia
 Liberia
 Libia
@@ -2053,10 +2060,12 @@ Panama
 Papua Nuova Guinea
 Paraguay
 
+27 febbraio
 8 febbraio
 25 agosto
 4 marzo
 13 agosto
+31 luglio
 10 aprile
 6 ottobre
 30 maggio
@@ -2088,10 +2097,12 @@ Paraguay
 17 novembre
 12 maggio
 
+2008
 2010
 2009
 2011 A
 2007 A
+2012 A
 2006 A
 2011
 2007
@@ -2124,8 +2135,10 @@ Paraguay
 2009
 
 1° aprile
+1° aprile
 1° ottobre
 1° maggio
+1° settembre
 1° settembre
 1° febbraio
 1° dicembre
@@ -2189,10 +2202,12 @@ Paraguay
 
 Entrata in vigore
 
+2008
 2010
 2009
 2011
 2007
+2012
 2007
 2011
 2007
@@ -2244,6 +2259,7 @@ Isola di Man
 Isole Caimane
 Isole Falkland
 Jersey
+Vergini Britanniche, Isole
 Romania
 Ruanda
 Russia
@@ -2256,6 +2272,7 @@ Seicelle
 Senegal
 Serbia
 Singapore
+Siria
 Slovacchia
 Slovenia
 Somalia
@@ -2268,13 +2285,13 @@ Suriname
 Svezia
 Svizzera
 Swaziland
+Tagikistan
 Thailandia
 Togo
 Trinidad e Tobago
 Tunisia
 Turchia
 Turkmenistan
-Ucraina
 
 16 ottobre
 17 gennaio
@@ -2287,6 +2304,7 @@ Ucraina
 25 aprile
 25 aprile
 25 aprile
+31 maggio
 23 ottobre
 12 aprile
 29 dicembre
@@ -2299,6 +2317,7 @@ Ucraina
 29 aprile
 19 giugno
 5 novembre
+13 maggio
 26 gennaio
 18 settembre
 14 ottobre
@@ -2311,13 +2330,13 @@ Ucraina
 9 novembre
 23 ottobre
 13 dicembre
+30 marzo
 15 gennaio
 3 dicembre
 9 marzo
 26 dicembre
 9 giugno
 3 novembre
-8 novembre
 
 Entrata in vigore
 
@@ -2332,6 +2351,7 @@ Entrata in vigore
 2006
 2006
 2006
+2011
 2006
 2010
 2006
@@ -2344,6 +2364,7 @@ Entrata in vigore
 2008
 2009
 2007 A
+2013
 2007
 2008 A
 2009
@@ -2356,13 +2377,13 @@ Entrata in vigore
 2005
 2008 A
 2010
+2012
 2007
 2009
 2007 A
 2006
 2009
 2010
-2006
 
 1° febbraio 2007
 1° marzo
@@ -2378,6 +2399,8 @@ Entrata in vigore
 1° febbraio 2007
 1° febbraio 2007
 1° febbraio 2007
+1° luglio
+2012
 1° febbraio 2007
 1° giugno
 2010
@@ -2397,6 +2420,8 @@ Entrata in vigore
 1° agosto
 2009
 1° gennaio 2008
+1° luglio
+2013
 1° marzo
 2007
 1° novembre 2008
@@ -2412,6 +2437,8 @@ Entrata in vigore
 1° febbraio 2007
 1° dicembre 2008
 1° febbraio 2011
+1° maggio
+2012
 1° marzo
 2007
 1° febbraio 2010
@@ -2421,7 +2448,6 @@ Entrata in vigore
 1° agosto
 2009
 1° gennaio 2011
-1° febbraio 2007
 
 35
 
@@ -2434,6 +2460,7 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Ucraina
 Uganda
 Ungheria
 Uruguay
@@ -2444,6 +2471,7 @@ Vietnam
 Zambia
 Zimbabwe
 
+8 novembre
 27 ottobre
 29 agosto
 28 aprile
@@ -2463,6 +2491,7 @@ b
 
 Entrata in vigore
 
+2006
 2008 A
 2007
 2008
@@ -2473,6 +2502,7 @@ Entrata in vigore
 2008 A
 2011
 
+1° febbraio
 1° dicembre
 1° ottobre
 1° giugno
@@ -2483,6 +2513,7 @@ Entrata in vigore
 1° febbraio
 1° febbraio
 
+2007
 2008
 2007
 2008

@@ -4,8 +4,8 @@ sr: "0.812.122.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/95"
 title: "Internationales Übereinkommen vom 19. Oktober 2005 gegen Doping im Sport (mit Anhängen und Anlagen)"
 lang: "de"
-version: "2012-04-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20120412/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20120412-de-pdf-a.pdf"
+version: "2013-08-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/95/20130828/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-95-20130828-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 13. Juni 20082
 Schweizerische Ratifikationsurkunde hinterlegt am 23. Oktober 2008
 In Kraft getreten für die Schweiz am 1. Dezember 2008
 
-(Stand am 12. April 2012)
+(Stand am 28. August 2013)
 
 Die Generalkonferenz der Organisation der Vereinten Nationen für Erziehung,
 Wissenschaft und Kultur, im Folgenden als «UNESCO» bezeichnet, die vom
@@ -1644,7 +1644,7 @@ Bezug auf alle medizinischen Informationen.
 
 Doping im Sport. Internationales Übereink.
 
-Geltungsbereich am 12. April 20129
+Geltungsbereich am 28. August 20139
 Vertragsstaaten
 
 Ratifikation
@@ -1689,7 +1689,7 @@ Côte d’Ivoire
 Dänemarka
 Deutschland
 Dominica
-Ecuador
+Dominikanische Republik
 
 23. Mai
 2007
@@ -1752,8 +1752,7 @@ Ecuador
 31. Mai
 2007
 28. November 2011 B
-22. März
-2007 B
+6. September 2012 B
 
 1. Juli
 2007
@@ -1823,14 +1822,13 @@ Ecuador
 2007
 1. Januar
 2012
-1. Mai
-2007
+1. November 2012
 
 9
 
-AS 2009 555, 2010 245 3167, 2011 3777 und 2012 2377. Eine aktualisierte Fassung
-des Geltungsbereiches findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+AS 2009 521, 2010 245 3167, 2011 3777, 2012 2377 und 2013 3019.
+Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
+EDA (www.eda.admin.ch/vertraege).
 
 35
 
@@ -1845,6 +1843,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Ecuador
 El Salvador
 Eritrea
 Estland
@@ -1863,6 +1862,7 @@ Guyana
 Haiti
 Indien
 Indonesien
+Irak
 Iran
 Irland
 Island
@@ -1886,9 +1886,11 @@ Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
+Lesotho
 Lettland
-Liberia
 
+22. März
+2007 B
 5. September 2008 B
 19. August
 2008
@@ -1916,6 +1918,8 @@ Liberia
 7. November 2007
 30. Januar
 2008
+22. Januar
+2013
 23. März
 2010 B
 18. Juli
@@ -1959,11 +1963,13 @@ Liberia
 2008 B
 13. August
 2007 B
+31. Juli
+2012 B
 10. April
 2006 B
-6. Oktober
-2011
 
+1. Mai
+2007
 1. November 2008
 1. Oktober
 2008
@@ -1997,6 +2003,8 @@ Liberia
 2008
 1. März
 2008
+1. März
+2013
 1. Mai
 2010
 1. September 2008
@@ -2036,9 +2044,9 @@ Liberia
 1. Dezember 2007
 1. September 2008
 1. September 2007
+1. September 2012
 1. Februar
 2007
-1. Dezember 2011
 
 36
 
@@ -2051,128 +2059,97 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
-Libyen
-30. Mai
-2007
-Litauen
-2. August
-2006
-Luxemburg
-11. Dezember 2006
-Malawi
-19. März
-2009
-Malaysia
-20. Dezember 2006
-Mali
-30. Mai
-2007
-Malta
-6. Dezember 2011
-Marokko
-15. April
-2009
-Mauritius
-6. Juli
-2006
-Mazedonien
-9. Oktober
-2008
-Mexiko
-11. April
-2007
-Moldau
-19. Februar
-2008
-Monaco
-30. Januar
-2006
-Mongolei
-15. Oktober
-2007 B
-Montenegro
-22. Juni
-2009 B
-Mosambik
-23. Oktober
-2006
-Myanmar
-31. März
-2010
-Namibia
-29. November 2006
-Nauru
-4. Mai
-2006
-Neuseelandb
-23. Dezember 2005
-Nicaragua
-15. Januar
-2010 B
-Niederlande
-17. November 2006
-Aruba
-17. November 2006
-Curaçao
-12. Mai
-2009
-Karibische Gebiete (Bonaire, Sint
-Eustatius und Saba)
-12. Mai
-2009
-Sint Maarten
-12. Mai
-2009
-Niger
-26. Oktober
-2006
-Nigeria
-24. Februar
-2006
-Norwegen
-13. Januar
-2006
-Oman
-9. Juli
-2007
-Österreich
-19. Juli
-2007
-Pakistan
-4. Februar
-2008
-Palau
-23. September 2008 B
-Panama
-27. November 2007
-Papua-Neuguinea
-6. September 2010
-Paraguay
-13. Oktober
-2008
-Peru
-16. Oktober
-2006
-Philippinen
-17. März
-2010
-Polen
-17. Januar
-2007 B
-Portugal
-30. April
-2007
-Ruanda
-12. April
-2010
-Rumänien
-23. Oktober
-2006
-Russland
-29. Dezember 2006
-
 Inkrafttreten
 
+Liberia
+Libyen
+Litauen
+Luxemburg
+Malawi
+Malaysia
+Mali
+Malta
+Marokko
+Mauritius
+Mazedonien
+Mexiko
+Moldau
+Monaco
+Mongolei
+Montenegro
+Mosambik
+Myanmar
+Namibia
+Nauru
+Neuseelandb
+Nicaragua
+Niederlande
+Aruba
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
+Niger
+Nigeria
+Norwegen
+Oman
+Österreich
+Pakistan
+Palau
+Panama
+Papua-Neuguinea
+Paraguay
+Peru
+Philippinen
+Polen
+Portugal
+Ruanda
+
+6. Oktober
+2011
+30. Mai
+2007
+2. August
+2006
+11. Dezember 2006
+19. März
+2009
+20. Dezember 2006
+30. Mai
+2007
+6. Dezember 2011
+15. April
+2009
+6. Juli
+2006
+9. Oktober
+2008
+11. April
+2007
+19. Februar
+2008
+30. Januar
+2006
+15. Oktober
+2007 B
+22. Juni
+2009 B
+23. Oktober
+2006
+31. März
+2010
+29. November 2006
+4. Mai
+2006
+23. Dezember 2005
+15. Januar
+2010 B
+17. November 2006
+17. November 2006
+12. Mai
+2009
+
+1. Dezember 2011
 1. Juli
 2007
 1. Februar
@@ -2219,6 +2196,39 @@ Inkrafttreten
 2007
 12. Mai
 2009
+
+12. Mai
+2009
+12. Mai
+2009
+26. Oktober
+2006
+24. Februar
+2006
+13. Januar
+2006
+9. Juli
+2007
+19. Juli
+2007
+4. Februar
+2008
+23. September 2008 B
+27. November 2007
+6. September 2010
+13. Oktober
+2008
+16. Oktober
+2006
+17. März
+2010
+17. Januar
+2007 B
+30. April
+2007
+12. April
+2010
+
 12. Mai
 2009
 12. Mai
@@ -2248,10 +2258,6 @@ Inkrafttreten
 2007
 1. Juni
 2010
-1. Februar
-2007
-1. Februar
-2007
 
 37
 
@@ -2266,6 +2272,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Rumänien
+Russland
 Sambia
 Samoa
 San Marino
@@ -2289,6 +2297,8 @@ Sudan
 Südafrika
 Suriname
 Swasiland
+Syrien
+Tadschikistan
 Thailand
 Togo
 Trinidad und Tobago
@@ -2307,6 +2317,9 @@ Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten*
 
+23. Oktober
+2006
+29. Dezember 2006
 2. Dezember 2008 B
 8. August
 2007
@@ -2344,6 +2357,10 @@ Vereinigte Staaten*
 20. Juli
 2009 B
 13. Dezember 2010
+13. Mai
+2013
+30. März
+2012
 15. Januar
 2007
 3. Dezember 2009
@@ -2375,6 +2392,10 @@ Vereinigte Staaten*
 25. August
 2008
 
+1. Februar
+2007
+1. Februar
+2007
 1. Februar
 2009
 1. Oktober
@@ -2416,6 +2437,10 @@ Vereinigte Staaten*
 1. September 2009
 1. Februar
 2011
+1. Juli
+2013
+1. Mai
+2012
 1. März
 2007
 1. Februar
@@ -2462,6 +2487,7 @@ Beitritt (B)
 
 Vereinigtes Königreich
 Bermudas
+Britische Jungferninseln
 Falklandinseln
 Guernsey
 Insel Man
@@ -2472,6 +2498,7 @@ Zypern
 
 25. April
 25. April
+31. Mai
 25. April
 25. April
 25. April
@@ -2489,6 +2516,7 @@ Inkrafttreten
 
 2006
 2006
+2011
 2006
 2006
 2006
@@ -2501,6 +2529,8 @@ Inkrafttreten
 2007
 1. Februar
 2007
+1. Juli
+2012
 1. Februar
 2007
 1. Februar
@@ -2514,7 +2544,7 @@ Inkrafttreten
 1. Dezember 2009
 1. November 2009
 
-Vorbehalte und Erklärungen
+Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen für Bildung, Wissenschaft und Kultur (UNESCO): http://portal.unesco.org (siehe
 «Textes normatifs») eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
