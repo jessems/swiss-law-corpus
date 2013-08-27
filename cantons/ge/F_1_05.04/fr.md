@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05.04"
 title: "Règlement instituant une commission paritaire des membres du corps de police"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/174739/fr"
+version: "2013-08-28"
+source: "https://www.lexfind.ch/tolv/174740/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31354"
 format: "pdf"
 ---
@@ -31,8 +31,8 @@ d) aborder toutes questions relevant des particularités liées au statut des me
 e) garantir l’exercice normal des droits syndicaux.
 Art. 2 Composition
 1 La commission est présidée par le conseiller d’Etat chargé du département de la sécurité (3) ou son représentant et comprend en outre les 16 membres suivants :
-a) 3 représentants du département de la sécurité (3);
-b) le chef de la police et le chef de la police adjoint;
+a) 2 représentants du secrétariat général du département de la sécurité; (4)
+b) le chef de la police, le directeur des services d'état-major de la police et le directeur des ressources humaines de la police; (4)
 c) le commandant de la gendarmerie, le chef de la police judiciaire et le chef de la police de la sécurité internationale;
 d) 2 représentants et un suppléant désignés par chacun des syndicats :
 1° de la gendarmerie,
@@ -71,12 +71,15 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 03.09.2012
+21.08.2013
 
 28.02.2006
 18.05.2010
 03.09.2012
+28.08.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (1, 2)
 2. n.t. : rectification selon 7C/1, B 2 05 (1/b, 2/1, 2/1a, 2/2)
 3. n.t. : rectification selon 7C/1, B 2 05 (1/b, 2/1 phr. 1, 2/1a, 2/2)
+4. n.t. : 2/1a, 2/1b
