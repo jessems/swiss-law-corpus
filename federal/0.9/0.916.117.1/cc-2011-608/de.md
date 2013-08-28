@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Internationales Kaffee-Übereinkommen von 2007 vom 28. September 2007 (mit Anlagen und Resolution)"
 lang: "de"
-version: "2011-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20110202/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20110202-de-pdf-a.pdf"
+version: "2013-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20130829/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20130829-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 10. März 20092
 Schweizerische Ratifikationsurkunde hinterlegt am 11. September 2009
 Für die Schweiz in Kraft getreten am 2. Februar 2011
 
-(Stand am 25. August 2011)
+(Stand am 29. August 2013)
 
 Präambel
 Die Vertragsregierungen dieses Übereinkommens,
@@ -38,8 +38,7 @@ in der Erwägung, dass eine enge internationale Zusammenarbeit in Kaffeeangelege
 Verbesserung der Beziehungen zwischen Kaffee-Ausfuhrländern und Kaffee-Einfuhrländern fördern kann;
 in der Erwägung, dass die Zusammenarbeit zwischen den Mitgliedern, internationalen Organisationen, dem Privatsektor und allen anderen Interessengruppen zur
 Entwicklung des Kaffeesektors beitragen kann;
-in Anerkennung der Tatsache, dass ein besserer Zugang zu Informationen im
-Zusammenhang mit Kaffee und zu marktwirtschaftlichen Risikomanagement-Strategien dazu beitragen kann, dass Ungleichgewichte in Erzeugung und Verbrauch
+in Anerkennung der Tatsache, dass ein besserer Zugang zu Informationen im Zusammenhang mit Kaffee und zu marktwirtschaftlichen Risikomanagement-Strategien dazu beitragen kann, dass Ungleichgewichte in Erzeugung und Verbrauch
 
 AS 2011 4421; BBl 2009 727
 1
@@ -137,8 +136,7 @@ für Kaffee relevanter Technologie an Mitglieder unterstützen sollen;
 12. Mitglieder dazu zu ermutigen, Strategien zur Steigerung der Kapazitäten der
 lokalen Gemeinschaften und der Kleinbauern zu entwickeln und umzusetzen, damit diese von der Kaffeeerzeugung profitieren können, was wiederum
 zur Armutsbekämpfung beitragen kann;
-13. Die Verfügbarkeit von Informationen über Finanzinstrumente und -dienstleistungen zu verbessern, die den Kaffeeerzeugern helfen können, unter
-anderem über den Zugang zu Krediten und über Methoden für das Risikomanagement.
+13. Die Verfügbarkeit von Informationen über Finanzinstrumente und -dienstleistungen zu verbessern, die den Kaffeeerzeugern helfen können, unter anderem über den Zugang zu Krediten und über Methoden für das Risikomanagement.
 
 Kapitel II: Begriffsbestimmungen
 Art. 2
@@ -153,15 +151,13 @@ ob nicht geschält oder geschält, roh oder geröstet, und einschliesslich des
 gemahlenen, entkoffeinierten, flüssigen und löslichen Kaffees. Der Rat prüft
 so bald wie möglich nach Inkrafttreten dieses Übereinkommens und erneut
 alle drei Jahre die Umrechnungsfaktoren für die unter den Buchstaben d–g
-genannten Kaffeesorten. Nach dieser Prüfung legt der Rat angemessene
-Umrechnungsfaktoren fest und veröffentlicht diese. Vor der ersten Prüfung
-und für den Fall, dass der Rat in dieser Angelegenheit keine Entscheidung
-treffen kann, werden die Umrechnungsfaktoren des Internationalen KaffeeÜbereinkommens von 2001 verwendet, die in der Anlage zu diesem Übereinkommen aufgeführt sind. Vorbehaltlich dieser Bestimmungen haben die nachstehenden Begriffe die folgende Bedeutung:
+genannten Kaffeesorten. Nach dieser Prüfung legt der Rat angemessene Umrechnungsfaktoren fest und veröffentlicht diese. Vor der ersten Prüfung und
+für den Fall, dass der Rat in dieser Angelegenheit keine Entscheidung treffen
+kann, werden die Umrechnungsfaktoren des Internationalen KaffeeÜbereinkommens von 2001 verwendet, die in der Anlage zu diesem Übereinkommen aufgeführt sind. Vorbehaltlich dieser Bestimmungen haben die nachstehenden Begriffe die folgende Bedeutung:
 (a) als Rohkaffee wird jeglicher Kaffee in der Form einer grünen Bohne vor
 dem Rösten bezeichnet,
 (b) als getrocknete Kaffeekirschen werden die getrockneten Früchte des
-Kaffeestrauchs bezeichnet; um das Äquivalent der getrockneten Kaffeekirsche zum Rohkaffee festzustellen, ist das Nettogewicht der
-getrockneten Kaffeekirschen mit 0,5 zu multiplizieren,
+Kaffeestrauchs bezeichnet; um das Äquivalent der getrockneten Kaffeekirsche zum Rohkaffee festzustellen, ist das Nettogewicht der getrockneten Kaffeekirschen mit 0,5 zu multiplizieren,
 (c) als nicht geschälter Kaffee wird die grüne Kaffeebohne in der Pergamenthaut bezeichnet; um das Äquivalent des nicht geschälten Kaffees
 zum Rohkaffee festzustellen, ist das Nettogewicht des nicht geschälten
 Kaffees mit 0,8 zu multiplizieren,
@@ -174,8 +170,7 @@ bezeichnet, dem Koffein entzogen ist,
 
 Landwirtschaft
 
-(f) als flüssiger Kaffee werden die wasserlöslichen festen Bestandteile
-bezeichnet, die aus Röstkaffee gewonnen und in flüssige Form gebracht
+(f) als flüssiger Kaffee werden die wasserlöslichen festen Bestandteile bezeichnet, die aus Röstkaffee gewonnen und in flüssige Form gebracht
 sind, und
 (g) als löslicher Kaffee werden die aus Röstkaffee gewonnenen getrockneten wasserlöslichen festen Bestandteile bezeichnet;
 2.
@@ -300,9 +295,8 @@ unabhängig. Es tritt jedoch ausser Kraft:
 (b) wenn der Sitz der Organisation aus dem Hoheitsgebiet der Gastregierung
 verlegt wird oder
 (c) wenn die Organisation aufhört zu bestehen.
-(4) Die Organisation kann mit einem oder mehreren Mitgliedern vom Rat zu
-genehmigende Übereinkünfte über die Vorrechte und Immunitäten schliessen, die
-für die ordnungsgemässe Durchführung dieses Übereinkommens erforderlich sind.
+(4) Die Organisation kann mit einem oder mehreren Mitgliedern vom Rat zu genehmigende Übereinkünfte über die Vorrechte und Immunitäten schliessen, die für
+die ordnungsgemässe Durchführung dieses Übereinkommens erforderlich sind.
 (5) Die Regierungen der Mitgliedländer mit Ausnahme der Gastregierung gewähren
 der Organisation dieselben Erleichterungen hinsichtlich der Währungs- und Devisenbeschränkungen, der Unterhaltung von Bankkonten und der Überweisung von
 Geldern, wie sie den Sonderorganisationen der Vereinten Nationen gewährt werden.
@@ -335,8 +329,7 @@ ausübt.
 (3) Der Rat legt die zur Durchführung dieses Übereinkommens notwendigen und
 mit diesem in Einklang stehenden Vorschriften und Regelungen fest, einschliesslich
 seiner Geschäftsordnung und der Finanz- und Personalvorschriften der Organisation.
-Der Rat kann in seiner Geschäftsordnung Verfahren vorsehen, nach denen er
-bestimmte Fragen ohne Sitzungen entscheiden kann.
+Der Rat kann in seiner Geschäftsordnung Verfahren vorsehen, nach denen er bestimmte Fragen ohne Sitzungen entscheiden kann.
 (4) Der Rat erstellt regelmässig einen strategischen Aktionsplan, um seine Arbeiten
 zu leiten und die Prioritäten festzulegen, einschliesslich der Prioritäten für Projekttätigkeiten nach Artikel 28 und für Studien, Untersuchungen und Berichte nach
 Artikel 34. Die im Aktionsplan festgelegten Prioritäten werden in den vom Rat
@@ -382,8 +375,7 @@ Plenarsitzung nicht beschlussfähig, so verschiebt der Vorsitzende die Eröffnun
 Tagung oder der Plenarsitzung um mindestens zwei Stunden. Ist der Rat zu dem neu
 angesetzten Zeitpunkt noch nicht beschlussfähig, so kann der Vorsitzende wiederum
 die Eröffnung der Tagung oder der Plenarsitzung um mindestens weitere zwei
-Stunden verschieben. Ist der Rat nach Ablauf dieser Zeit immer noch nicht
-beschlussfähig, wird die Frage, zu der Entscheidungen getroffen werden müssen, auf
+Stunden verschieben. Ist der Rat nach Ablauf dieser Zeit immer noch nicht beschlussfähig, wird die Frage, zu der Entscheidungen getroffen werden müssen, auf
 die nächste Ratstagung verschoben.
 Art. 12
 
@@ -420,8 +412,7 @@ Art. 13
 
 Abstimmungsverfahren des Rates
 
-(1) Jedes Mitglied ist berechtigt, die Anzahl der ihm zustehenden Stimmen
-abzugeben, darf aber seine Stimmen nicht teilen. Mit den ihm nach Absatz 2 übertragenen Stimmen kann es jedoch anders abstimmen.
+(1) Jedes Mitglied ist berechtigt, die Anzahl der ihm zustehenden Stimmen abzugeben, darf aber seine Stimmen nicht teilen. Mit den ihm nach Absatz 2 übertragenen Stimmen kann es jedoch anders abstimmen.
 (2) Jedes Ausfuhrmitglied kann ein anderes Ausfuhrmitglied und jedes Einfuhrmitglied ein anderes Einfuhrmitglied schriftlich ermächtigen, auf den Sitzungen des
 Rates seine Interessen zu vertreten und sein Stimmrecht auszuüben.
 Art. 14
@@ -437,10 +428,8 @@ separat gezählt werden; Empfehlungen werden in der gleichen Weise abgegeben.
 (2) Bei Beschlüssen des Rates, für die eine beiderseitige Mehrheit vorgeschrieben
 ist, wird folgendes Verfahren angewendet:
 (a) Wird eine beiderseitige Mehrheit wegen der Ablehnung durch höchstens drei
-Ausfuhr- oder höchstens drei Einfuhrmitglieder nicht erzielt, so wird der
-Antrag auf Grund eines Ratsbeschlusses, für welchen die Mehrheit der anwesenden Mitglieder erforderlich ist, binnen 48 Stunden erneut zur Abstimmung gestellt;
-(b) wird abermals keine beiderseitige Mehrheit erreicht, gilt der Antrag als
-abgelehnt.
+Ausfuhr- oder höchstens drei Einfuhrmitglieder nicht erzielt, so wird der Antrag auf Grund eines Ratsbeschlusses, für welchen die Mehrheit der anwesenden Mitglieder erforderlich ist, binnen 48 Stunden erneut zur Abstimmung gestellt;
+(b) wird abermals keine beiderseitige Mehrheit erreicht, gilt der Antrag als abgelehnt.
 (3) Die Mitglieder verpflichten sich, sämtliche auf Grund dieses Übereinkommens
 vom Rat gefassten Beschlüsse als bindend anzuerkennen.
 Art. 15
@@ -450,13 +439,10 @@ Zusammenarbeit mit anderen Organisationen
 (1) Der Rat kann Vereinbarungen über Konsultationen und die Zusammenarbeit mit
 den Vereinten Nationen und deren Sonderorganisationen, mit anderen in Betracht
 kommenden zwischenstaatlichen Organisationen sowie mit entsprechenden internationalen und regionalen Organisationen treffen. Er nimmt die Fazilitäten des
-Gemeinsamen Fonds für Rohstoffe sowie andere Finanzierungsquellen voll in
-Anspruch. Diese Vereinbarungen können finanzielle Vereinbarungen umfassen, die
-der Rat zur Erreichung der Ziele dieses Übereinkommens für zweckmässig hält.
-Hinsichtlich der Durchführung von Vorhaben im Rahmen solcher Vereinbarungen
-geht die Organisation jedoch keine finanziellen Verpflichtungen für Bürgschaften
-ein, die einzelne Mitglieder oder andere Rechtsträger übernehmen. Kein Mitglied ist
-aufgrund seiner Mitgliedschaft in der Organisation für Verbindlichkeiten haftbar, die
+Gemeinsamen Fonds für Rohstoffe sowie andere Finanzierungsquellen voll in Anspruch. Diese Vereinbarungen können finanzielle Vereinbarungen umfassen, die der
+Rat zur Erreichung der Ziele dieses Übereinkommens für zweckmässig hält. Hinsichtlich der Durchführung von Vorhaben im Rahmen solcher Vereinbarungen geht
+die Organisation jedoch keine finanziellen Verpflichtungen für Bürgschaften ein, die
+einzelne Mitglieder oder andere Rechtsträger übernehmen. Kein Mitglied ist aufgrund seiner Mitgliedschaft in der Organisation für Verbindlichkeiten haftbar, die
 sich aus der Kreditaufnahme oder der Kreditvergabe durch ein anderes Mitglied oder
 einen anderen Rechtsträger im Zusammenhang mit solchen Vorhaben ergeben.
 (2) Soweit möglich, kann die Organisation auch von Mitgliedern, Nichtmitgliedern
@@ -505,8 +491,7 @@ Art. 18
 
 Finanz- und Verwaltungsausschuss
 
-Ein Finanz- und Verwaltungsausschuss wird gebildet. Der Rat bestimmt seine
-Zusammensetzung und seinen Auftrag. Dieser Ausschuss beaufsichtigt die Vorbereitung des Verwaltungshaushalts, der dem Rat zur Genehmigung vorgelegt wird,
+Ein Finanz- und Verwaltungsausschuss wird gebildet. Der Rat bestimmt seine Zusammensetzung und seinen Auftrag. Dieser Ausschuss beaufsichtigt die Vorbereitung des Verwaltungshaushalts, der dem Rat zur Genehmigung vorgelegt wird,
 und führt weitere Aufgaben aus, die ihm vom Rat zugewiesen werden; unter anderem überwacht er die Einnahmen und Ausgaben sowie weitere Verwaltungsangele10
 
 Internationales Kaffee-Übereinkommen von 2007
@@ -612,8 +597,7 @@ Internationales Kaffee-Übereinkommen von 2007
 Zölle, Kontingente, Anwendung staatlicher Monopole und Tätigkeit amtlicher Einkaufsstellen, sowie sonstige Verwaltungsregelungen und Handelspraktiken;
 (b) Ausfuhrregelungen in Bezug auf direkte oder indirekte Subventionen und
 sonstige Verwaltungsregelungen und Handelspraktiken und
-(c) innerstaatliche Handelsbedingungen sowie innerstaatliche und regionale
-Gesetzes- und Verwaltungsvorschriften, die den Verbrauch beeinträchtigen
+(c) innerstaatliche Handelsbedingungen sowie innerstaatliche und regionale Gesetzes- und Verwaltungsvorschriften, die den Verbrauch beeinträchtigen
 können.
 (3) Im Hinblick auf die vorgenannten Ziele und auf Absatz 4 werden die Mitglieder
 bestrebt sein, Zollsenkungen für Kaffee zu erreichen oder andere Massnahmen zur
@@ -716,8 +700,7 @@ Diese Amtsträger können wieder gewählt werden. Der Vorsitzende und der stellv
 wird zur Teilnahme an Sitzungen des Rates als Beobachter eingeladen.
 (6) Das BDpS tritt in der Regel während der ordentlichen Tagungen des Rates am
 Sitz der Organisation zusammen. Folgt der Rat einer Einladung eines Mitglieds, eine
-Sitzung in seinem Hoheitsgebiet abzuhalten, so tritt auch das BDpS in diesem
-Hoheitsgebiet zusammen; in diesem Fall trägt das Gastgeberland oder die Gastgeberorganisation des privaten Sektors die zusätzlichen der Organisation entstehenden Kosten, soweit sie die Kosten übersteigen, die bei Abhaltung der Sitzung am
+Sitzung in seinem Hoheitsgebiet abzuhalten, so tritt auch das BDpS in diesem Hoheitsgebiet zusammen; in diesem Fall trägt das Gastgeberland oder die Gastgeberorganisation des privaten Sektors die zusätzlichen der Organisation entstehenden Kosten, soweit sie die Kosten übersteigen, die bei Abhaltung der Sitzung am
 Sitz der Organisation entstehen.
 (7) Vorbehaltlich der Zustimmung des Rates kann das BDpS ausserordentliche
 Sitzungen abhalten.
@@ -761,8 +744,7 @@ Kaffee produzierenden Gegenden zu fördern.
 (2) Das Forum setzt sich aus Vertretern von Mitgliedern, zwischenstaatlichen Organisationen, Finanzinstitutionen, dem privaten Sektor, Nichtregierungsorganisationen,
 interessierten Nichtmitgliedsländern sowie anderen Fachleuten des Bereichs zusammen. Sofern der Rat nicht etwas anderes beschliesst, finanziert sich das Forum
 selbst.
-(3) Der Rat legt die Geschäftsordnung für das Funktionieren des Forums, die
-Bestimmung des Vorsitzenden und die weite Verbreitung seiner Ergebnisse fest und
+(3) Der Rat legt die Geschäftsordnung für das Funktionieren des Forums, die Bestimmung des Vorsitzenden und die weite Verbreitung seiner Ergebnisse fest und
 verwendet dabei soweit angemessen Mechanismen in Übereinstimmung mit Artikel 34. Der Vorsitzende erstattet dem Rat über die Ergebnisse des Forums Bericht.
 
 Kapitel XII: Statistische Information, Studien und Untersuchungen
@@ -831,8 +813,7 @@ Studien, Untersuchungen und Berichte
 (1) Um die Mitglieder zu unterstützen, fördert die Organisation die Erarbeitung von
 Studien, Untersuchungen, technischen Berichten und anderen Unterlagen betreffend
 relevante Aspekte des Kaffeesektors.
-(2) Dabei handelt es sich namentlich um Arbeiten über die wirtschaftlichen
-Zusammenhänge der Kaffeeerzeugung und des Kaffeevertriebs, Analysen der Kaffeewertschöpfungskette, Strategien zum Umgang mit finanziellen und anderen
+(2) Dabei handelt es sich namentlich um Arbeiten über die wirtschaftlichen Zusammenhänge der Kaffeeerzeugung und des Kaffeevertriebs, Analysen der Kaffeewertschöpfungskette, Strategien zum Umgang mit finanziellen und anderen
 Risiken, die Auswirkung staatlicher Massnahmen auf die Kaffeeerzeugung und den
 Kaffeeverbrauch, Nachhaltigkeitsaspekte des Kaffeesektors, Beziehungen zwischen
 Kaffee und Gesundheit sowie die Möglichkeiten der Ausweitung der Kaffeemärkte
@@ -870,8 +851,7 @@ Internationales Kaffee-Übereinkommen von 2007
 
 0.916.117.1
 
-Vereinten Nationen über Umwelt und Entwicklung 1992 in Rio De Janeiro
-beschlossenen Agenda 21 enthalten sind, sowie diejenigen, die am Weltgipfel für
+Vereinten Nationen über Umwelt und Entwicklung 1992 in Rio De Janeiro beschlossenen Agenda 21 enthalten sind, sowie diejenigen, die am Weltgipfel für
 nachhaltige Entwicklung 2002 in Johannesburg verabschiedet wurden.
 Art. 37
 
@@ -962,8 +942,7 @@ beschliessen im gegenseitigen Einvernehmen, dass das Übereinkommen für eine
 spezifische Zeitperiode zwischen ihnen vorläufig in Kraft bleibt. Diese Unterzeichnerregierungen können auch im gegenseitigen Einvernehmen beschliessen, dass das
 Übereinkommen zwischen ihnen endgültig in Kraft tritt.
 (4) Ist dieses Übereinkommen am 25. September 2009 nicht nach Absatz 1 oder 2
-endgültig oder vorläufig in Kraft getreten, so können diejenigen Unterzeichnerregierungen, die Ratifikations-, Annahme- oder Genehmigungsurkunden hinterlegt
-haben, nach Massgabe ihrer Gesetze und sonstigen Vorschriften im gegenseitigen
+endgültig oder vorläufig in Kraft getreten, so können diejenigen Unterzeichnerregierungen, die Ratifikations-, Annahme- oder Genehmigungsurkunden hinterlegt haben, nach Massgabe ihrer Gesetze und sonstigen Vorschriften im gegenseitigen
 Einvernehmen beschliessen, dass das Übereinkommen endgültig zwischen ihnen in
 Kraft tritt.
 Art. 43
@@ -976,9 +955,7 @@ gemäss den vom Rat festzulegenden Verfahren beitreten.
 Hinterlegung der Urkunde wirksam.
 (3) Bei der Hinterlegung der Beitrittsurkunde hinterlegt eine zwischenstaatliche
 Organisation nach Artikel 4 Absatz 3 ausserdem eine Erklärung, in der sie ihre
-ausschliessliche Zuständigkeit für die unter dieses Übereinkommen fallenden
-Belange bekräftigt. Die Mitgliedstaaten einer solchen Organisation können nicht
-Vertragsparteien dieses Übereinkommens werden.
+ausschliessliche Zuständigkeit für die unter dieses Übereinkommen fallenden Belange bekräftigt. Die Mitgliedstaaten einer solchen Organisation können nicht Vertragsparteien dieses Übereinkommens werden.
 Art. 44
 
 Vorbehalte
@@ -1035,8 +1012,7 @@ Jahre nicht überschreiten dürfen, zu verlängern. Jedes Mitglied, das einer de
 Verlängerung dieses Übereinkommens nicht zustimmt, teilt dies dem Rat und dem
 Depositar vor Beginn des Verlängerungszeitraums schriftlich mit und scheidet mit
 Beginn des Verlängerungszeitraums von der Teilnahme am Übereinkommen aus.
-(4) Der Rat kann jederzeit die Ausserkraftsetzung dieses Übereinkommens
-beschliessen. Es wird zu einem vom Rat zu beschliessenden Zeitpunkt ausser Kraft
+(4) Der Rat kann jederzeit die Ausserkraftsetzung dieses Übereinkommens beschliessen. Es wird zu einem vom Rat zu beschliessenden Zeitpunkt ausser Kraft
 gesetzt.
 (5) Ungeachtet der Ausserkraftsetzung dieses Übereinkommens bleibt der Rat so
 lange weiter bestehen, bis die für die Liquidation der Organisation, die Abrechnung
@@ -1057,13 +1033,11 @@ Internationales Kaffee-Übereinkommen von 2007
 0.916.117.1
 
 notifikationen von Vertragsparteien, die mindestens zwei Drittel der den Ausfuhrmitgliedern zustehenden Stimmen vertreten und von Vertragsparteien, die mindestens zwei Drittel der den Einfuhrmitgliedern zustehenden Stimmen vertreten, beim
-Depositar eingegangen sind. Diese zwei Drittel werden auf der Grundlage der
-Anzahl Vertragsparteien des Übereinkommens zu dem Zeitpunkt berechnet, zu dem
-der Änderungsvorschlag an die betroffenen Vertragsparteien zur Annahme übermittelt wurde. Der Rat legt eine Frist fest, innerhalb der die Vertragsparteien dem
-Depositar die Annahme der Änderungen zu notifizieren haben, und teilt diese Frist
-den Vertragsparteien und dem Depositar mit. Sind bei Ablauf dieser Frist die
-genannten erforderlichen Prozentsätze für das Inkrafttreten der Änderung nicht
-erreicht worden, so gilt die Änderung als zurückgenommen.
+Depositar eingegangen sind. Diese zwei Drittel werden auf der Grundlage der Anzahl Vertragsparteien des Übereinkommens zu dem Zeitpunkt berechnet, zu dem der
+Änderungsvorschlag an die betroffenen Vertragsparteien zur Annahme übermittelt
+wurde. Der Rat legt eine Frist fest, innerhalb der die Vertragsparteien dem Depositar
+die Annahme der Änderungen zu notifizieren haben, und teilt diese Frist den Vertragsparteien und dem Depositar mit. Sind bei Ablauf dieser Frist die genannten
+erforderlichen Prozentsätze für das Inkrafttreten der Änderung nicht erreicht worden, so gilt die Änderung als zurückgenommen.
 (2) Sofern der Rat nicht etwas anderes beschliesst, scheidet jede Vertragspartei, die
 innerhalb der vom Rat festgesetzten Frist die Annahme einer Änderung nicht notifiziert hat, mit dem Zeitpunkt des Inkrafttretens dieser Änderung von der Teilnahme
 an diesem Übereinkommen aus.
@@ -1130,8 +1104,7 @@ Vertrags von den Verhandlungsstaaten bestimmt werden kann und dass einzelne
 oder mehrere Staaten, eine internationale Organisation oder der leitende Verwaltungsbeamte einer internationalen Organisation Verwahrer sein können; und
 dass Absatz 10 von Artikel 2 des Internationalen Kaffee-Übereinkommens von 2007
 festhält, dass der Rat den Depositar in einem durch Konsens getroffenen Entscheid
-bis spätestens 31. Januar 2008 bestimmt und dass dieser Entscheid integraler
-Bestandteil des Übereinkommens von 2007 ist,
+bis spätestens 31. Januar 2008 bestimmt und dass dieser Entscheid integraler Bestandteil des Übereinkommens von 2007 ist,
 entscheidet:
 1. Die Internationale Kaffee-Organisation zum Depositar des Internationalen Kaffee-Übereinkommens von 2007 zu bestimmen.
 2. Den Exekutivdirektor aufzufordern, als leitender Verwaltungsbeamter der Internationalen Kaffee-Organisation die notwendigen Massnahmen zu treffen, um sicherzustellen, dass die Organisation ihre Aufgaben als Depositar des Übereinkommens
@@ -1193,7 +1166,7 @@ im Fall von Fragen zur Erfüllung der Aufgaben des Depositars, die Unterzeichner
 
 Internationales Kaffee-Übereinkommen von 2007
 
-Geltungsbereich am 25. August 201110
+Geltungsbereich am 29. August 201310
 Vertragsstaaten
 
 Ratifikation
@@ -1202,6 +1175,8 @@ Beitritt (B)
 Inkrafttreten
 
 Angola
+Äthiopien
+Boliviena
 Brasilien
 Burundi
 Costa Rica
@@ -1216,29 +1191,37 @@ Honduras
 Indien
 Indonesien
 Jemen
+Kamerun
 Kenia
-Kolumbiena
+Kolumbienb
 Kuba
 Liberia
+Malawi
 Mexiko
 Nicaragua
 Norwegen
 Panama
-Papua-Neuguineab
+Papua-Neuguineac
+Paraguay
 Philippinen
+Ruanda
 Sambia
 Schweiz
 Sierra Leone
+Simbabwe
 Tansania
 Thailand
 Timor-Leste
 Togo
 Tunesien
-Uganda
-Vereinigte Staaten
-Vietnam
 
 22. September 2009
+8. Juli
+2010
+
+2. Februar
+2. Februar
+
 2. Februar
 2011
 21. September 2009
@@ -1262,46 +1245,47 @@ Vietnam
 2009
 14. Juli
 2010
+17. September 2012
 22. Mai
 2008
 
 2. Februar
+2011
 2. Februar
+2011
 2. Februar
+2011
 2. Februar
+2011
 2. Februar
+2011
 2. Februar
+2011
 2. Februar
+2011
 2. Februar
+2011
 2. Februar
-2. Februar
+2011
 23. März
+2011
 2. Februar
+2011
 2. Februar
+2011
 2. Februar
+2011
 2. Februar
+2011
+17. September 2012
 2. Februar
-
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
 2011
 
 4. Dezember 2008
 6. Oktober
 2009
+18. Juli
+2012
 8. April
 2010
 12. August
@@ -1312,6 +1296,7 @@ Vietnam
 
 2. Februar
 2. Februar
+18. Juli
 2. Februar
 2. Februar
 2. Februar
@@ -1319,18 +1304,25 @@ Vietnam
 
 2011
 2011
+2012
 2011
 2011
 2011
 2011
 
+21. August
+2013
 29. März
 2011 B
+17. Mai
+2012
 3. August
 2011
 11. September 2009
 5. Mai
 2011 B
+24. Mai
+2012
 21. September 2010
 4. August
 2009
@@ -1338,33 +1330,27 @@ Vietnam
 2009
 21. September 2010
 21. September 2010
-1. März
-2010
-28. August
-2008
-28. August
-2008
 
+21. August
 29. März
+17. Mai
 3. August
 2. Februar
 5. Mai
-2. Februar
-2. Februar
-2. Februar
+24. Mai
 2. Februar
 2. Februar
 2. Februar
 2. Februar
 2. Februar
 
+2013
+2011
+2012
 2011
 2011
 2011
-2011
-2011
-2011
-2011
+2012
 2011
 2011
 2011
@@ -1373,8 +1359,11 @@ Vietnam
 
 10
 
-Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+2011
+2011
+
+AS 2011 4421 und 2013 3035. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 27
 
@@ -1387,33 +1376,45 @@ Vertragsstaaten
 Ratifikation
 Beitritt (B)
 
+Uganda
+Vereinigte Staaten
+Vietnam
 Zentralafrikanische Republik
-Äthiopien
 
+1. März
+28. August
+28. August
 24. August
-8. Juli
 
 *
 
 a
 b
+c
 
 28
 
 Inkrafttreten
 
 2010
+2008
+2008
 2010
 
 2. Februar
 2. Februar
+2. Februar
+2. Februar
 
+2011
+2011
 2011
 2011
 
 Vorbehalte und Erklärungen:
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen
 und englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
-3003 Bern bezogen werden.
+3003 Bern, bezogen werden.
+Vorläufige Anwendung des Übereinkommens seit dem 10. April 2012.
 Vorläufige Anwendung des Übereinkommens seit dem 2. Dezember 2008.
 Vorläufige Anwendung des Übereinkommens seit dem 6. November 2009.
