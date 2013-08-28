@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Accord international de 2007 sur le café du 28 septembre 2007 (avec annexe et résolution)"
 lang: "fr"
-version: "2011-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20110202/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20110202-fr-pdf-a.pdf"
+version: "2013-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20130829/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20130829-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 10 mars 20091
 Instrument de ratification suisse déposé le 11 septembre 2009
 Entré en vigueur pour la Suisse le 2 février 2011
 
-(Etat le 25 août 2011)
+(Etat le 29 août 2013)
 
 Préambule
 Les Gouvernements Parties au présent Accord,
@@ -1252,6 +1252,8 @@ RS 0.111
 
 0.916.117.1
 
+26
+
 Agriculture
 
 c)
@@ -1283,7 +1285,11 @@ h)
 
 En cas de questions au sujet de l’accomplissement des fonctions du dépositaire, porter ces questions à l’attention des signataires et des Parties Contractantes ou, le cas échéant, du Conseil international du Café.
 
-Champ d’application le 25 août 20119
+0.916.117.1
+
+Ac. international de 2007 sur le café
+
+Champ d’application le 29 août 20139
 Etats parties
 
 Ratification
@@ -1292,9 +1298,11 @@ Adhésion (A)
 Entrée en vigueur
 
 Angola
+Bolivie a
 Brésil
 Burundi
-Colombiea
+Cameroun
+Colombie b
 Costa Rica
 Cuba
 Côte d’Ivoire
@@ -1310,20 +1318,39 @@ Inde
 Indonésie
 Kenya
 Libéria
+Malawi
 Mexique
+Nicaragua
+Norvège
+Ouganda
+Panama
+Papouasie-Nouvelle-Guinée c
+Paraguay
+Philippines
+République centrafricaine
+Rwanda
+Sierra Leone
+Suisse
+Tanzanie
+Thaïlande
+Timor-Leste
+Togo
+Tunisie
 
 22 septembre 2009
+
+2 février
+
 2 février
 2011
 21 septembre 2009
+17 septembre 2012
 
 2 février
+2011
 2 février
-2 février
-
 2011
-2011
-2011
+17 septembre 2012
 
 11 décembre
 4 décembre
@@ -1340,7 +1367,34 @@ Mexique
 5 février
 22 mai
 6 octobre
+18 juillet
 8 avril
+12 août
+21 septembre
+1er mars
+12 mars
+
+2009
+2008
+2008
+2008
+2008
+2008
+2010
+2009
+2009
+2011
+2010
+2008
+2009
+2008
+2009
+2012
+2010
+2009
+2010
+2010
+2009
 
 2 février
 2 février
@@ -1357,6 +1411,11 @@ Mexique
 2 février
 2 février
 2 février
+18 juillet
+2 février
+2 février
+2 février
+2 février
 2 février
 
 2011
@@ -1368,6 +1427,59 @@ Mexique
 2011
 2011
 2011
+2011
+2011
+2011
+2011
+2011
+2011
+2012
+2011
+2011
+2011
+2011
+2011
+
+21 août
+29 mars
+24 août
+17 mai
+5 mai
+11 septembre
+21 septembre
+4 août
+5 janvier
+21 septembre
+21 septembre
+
+2013
+2011 A
+2010
+2012
+2011 A
+2009
+2010
+2009
+2009
+2010
+2010
+
+21 août
+29 mars
+2 février
+17 mai
+5 mai
+2 février
+2 février
+2 février
+2 février
+2 février
+2 février
+
+2013
+2011
+2011
+2012
 2011
 2011
 2011
@@ -1378,150 +1490,67 @@ Mexique
 
 9
 
-26
-
-2009
-2008
-2008
-2008
-2008
-2008
-2010
-2009
-2009
 2011
-2010
-2008
-2009
-2008
-2009
-2010
 
+RO 2011 4421, 2013 3035.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
+27
+
 0.916.117.1
 
-Ac. international de 2007 sur le café
+Agriculture
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
-Nicaragua
-Norvège
-Ouganda
-Panama
-Papouasie-Nouvelle-Guinéeb
-Philippines
-République centrafricaine
-Sierra Leone
-Suisse
-Tanzanie
-Thaïlande
-Timor-Leste
-Togo
-Tunisie
 Union européenne*
 Vietnam
 Yémen
 Zambie
+Zimbabwe
 
-12 août
-21 septembre
-1er mars
-12 mars
-
-2009
-2010
-2010
-2009
-
-2 février
-2 février
-2 février
-2 février
-
-2011
-2011
-2011
-2011
-
-29 mars
-24 août
-5 mai
-11 septembre
-21 septembre
-4 août
-5 janvier
-21 septembre
-21 septembre
 17 juin
 28 août
 14 juillet
 3 août
-
-2011 A
-2010
-2011 A
-2009
-2010
-2009
-2009
-2010
-2010
-2008
-2008
-2010
-2011
-
-29 mars
-2 février
-5 mai
-2 février
-2 février
-2 février
-2 février
-2 février
-2 février
-2 février
-2 février
-2 février
-3 août
-
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
-2011
+24 mai
 
 *
 
 a
 b
-
-Entrée en vigueur
-
-Réserves et déclarations:
-Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être obtenus à la Direction du droit international public (DDIP), Section
-des traités internationaux, 3003 Berne.
-Application provisoire de l’accord à partir du 2 décembre 2008.
-Application provisoire de l’accord dès le 6 novembre 2009.
-
-27
-
-0.916.117.1
+c
 
 28
 
-Agriculture
+Entrée en vigueur
+
+2008
+2008
+2010
+2011
+2012
+
+2 février
+2 février
+2 février
+3 août
+24 mai
+
+2011
+2011
+2011
+2011
+2012
+
+Réserves et déclarations:
+Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
+anglais peuvent être obtenus à la Direction du droit international public (DDIP), Section
+des traités internationaux, 3003 Berne.
+Application provisoire de l’accord à partir du 10 avril 2012.
+Application provisoire de l’accord à partir du 2 décembre 2008.
+Application provisoire de l’accord dès le 6 novembre 2009.
