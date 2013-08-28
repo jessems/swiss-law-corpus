@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Accordo internazionale del 2007 sul caffè del 28 settembre 2007 (con all. e Risoluzione)"
 lang: "it"
-version: "2011-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20110202/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20110202-it-pdf-a.pdf"
+version: "2013-08-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20130829/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-608-20130829-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approvato dall’Assemblea federale il 10 marzo 20092
 Strumento di ratifica depositato dalla Svizzera l’11 settembre 2009
 Entrato in vigore per la Svizzera il 2 febbraio 2011
 
-(Stato 25 agosto 2011)
+(Stato 29 agosto 2013)
 
 Preambolo
 I Governi Parte del presente Accordo,
@@ -1274,19 +1274,21 @@ internazionale del caffè.
 
 Acc. internazionale del 2007 sul caffè
 
-Campo d’applicazione il 25 agosto 201110
+Campo d’applicazione il 29 agosto 201310
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
 Angola
+Boliviaa
 Brasile
 Burundi
-Colombiaa
+Camerun
+Colombiab
 Costa Rica
-Cuba
 Côte d’Ivoire
+Cuba
 Ecuador
 El Salvador
 Etiopia
@@ -1299,12 +1301,15 @@ India
 Indonesia
 Kenya
 Liberia
+Malawi
 Messico
 Nicaragua
 Norvegia
 Panama
-Papua Nuova Guineab
+Papua Nuova Guineac
+Paraguay
 Rep. Centrafricana
+Ruanda
 Sierra Leone
 Stati Uniti
 Svizzera
@@ -1314,27 +1319,34 @@ Timor-Leste
 Togo
 Tunisia
 Uganda
-Unione europea*
 
 22 settembre
+
+2009
+
+2 febbraio
+
+2011
+
 2 febbraio
 21 settembre
+17 settembre
 
+2011
 2009
-2011
-2009
+2012
 
 2 febbraio
 2 febbraio
-2 febbraio
+17 settembre
 
 2011
 2011
-2011
+2012
 
 11 dicembre
-4 dicembre
 15 ottobre
+4 dicembre
 30 settembre
 4 dicembre
 8 luglio
@@ -1347,6 +1359,7 @@ Unione europea*
 5 febbraio
 22 maggio
 6 ottobre
+18 luglio
 8 aprile
 12 agosto
 21 settembre
@@ -1367,6 +1380,7 @@ Unione europea*
 2009
 2008
 2009
+2012
 2010
 2009
 2010
@@ -1387,6 +1401,7 @@ Unione europea*
 2 febbraio
 2 febbraio
 2 febbraio
+18 luglio
 2 febbraio
 2 febbraio
 2 febbraio
@@ -1407,12 +1422,15 @@ Unione europea*
 2011
 2011
 2011
+2012
 2011
 2011
 2011
 2011
 
+21 agosto
 24 agosto
+17 maggio
 5 maggio
 28 agosto
 11 settembre
@@ -1422,9 +1440,10 @@ Unione europea*
 21 settembre
 21 settembre
 1° marzo
-17 giugno
 
+2013
 2010
+2012
 2011 A
 2008
 2009
@@ -1434,9 +1453,10 @@ Unione europea*
 2010
 2010
 2010
-2008
 
+21 agosto
 2 febbraio
+17 maggio
 5 maggio
 2 febbraio
 2 febbraio
@@ -1446,10 +1466,10 @@ Unione europea*
 2 febbraio
 2 febbraio
 2 febbraio
-2 febbraio
 
+2013
 2011
-2011
+2012
 2011
 2011
 2011
@@ -1464,8 +1484,9 @@ Unione europea*
 
 Entrata in vigore
 
+Completa quello in RU 2011 4421 e 2013 3035.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 27
 
@@ -1478,36 +1499,48 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Unione europea*
 Vietnam
 Yemen
 Zambia
+Zimbabwe
 
+17 giugno
 28 agosto
 14 luglio
 3 agosto
+24 maggio
 
 *
 a
 b
+c
 
 28
 
 Entrata in vigore
 
 2008
+2008
 2010
 2011
+2012
 
+2 febbraio
 2 febbraio
 2 febbraio
 3 agosto
+24 maggio
 
 2011
 2011
 2011
+2011
+2012
 
 Riserve e dichiarazioni. Le riserve e dichiarazioni non sono pubblicate nella RU. I testi
 francese e inglese sono ottenibili presso la Direzione del diritto internazionale pubblico
 (DDIP), Sezione trattati internazionali, 3003 Berna.
+Applicazione provvisoria dell’Acc. dal 10 apr. 2012.
 Applicazione provvisoria dell’Acc. dal 2 dic. 2008.
 Applicazione provvisoria dell’Acc. dal 6 nov. 2009.
