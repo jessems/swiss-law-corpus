@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 70"
 title: "Loi sur la création d’un fonds destiné à la lutte contre la drogue et à la prévention de la toxicomanie"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/178414/fr"
+version: "2013-08-31"
+source: "https://www.lexfind.ch/tolv/178415/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31703"
 format: "pdf"
 ---
@@ -30,8 +30,8 @@ a) provenant de confiscations ou de dévolutions en rapport avec le trafic de st
 b) dues et versées à la caisse de l’Etat après exécution d’accords de partage conclus avec des autorités étrangères;
 c) à concurrence de 3 000 000 F au maximum.
 Art. 3 Affectation et utilisation
-1 Le département de la solidarité et de l'emploi (3) est chargé de la gestion de la moitié du fonds qui doit être affectée aux organismes locaux publics et privés travaillant à la prévention
-de la toxicomanie et dont l’utilité concerne la population genevoise.
+1 Le département chargé de la santé gère la moitié du fonds qui doit être affectée aux organismes locaux publics et privés travaillant à la prévention de la toxicomanie et dont l’utilité
+concerne la population genevoise.(6)
 2 Le département de la sécurité (5) est chargé de la gestion de l’autre moitié du fonds qui doit être affectée à des organisations non gouvernementales œuvrant dans le cadre de la
 coopération au développement dans le tiers monde. (1)
 Art. 4 Surveillance
@@ -61,12 +61,14 @@ Entrée en vigueur
 30.05.2006
 18.05.2010
 03.09.2012
+07.06.2013
 
 20.11.1999
 28.02.2006
 30.05.2006
 18.05.2010
 03.09.2012
+31.08.2013
 
 Modifications :
 1. n.t. : 3/2
@@ -74,3 +76,4 @@ Modifications :
 3. n.t. : rectification selon 7C/1, B 2 05 (3/1)
 4. n.t. : rectification selon 7C/1, B 2 05 (3/2)
 5. n.t. : rectification selon 7C/1, B 2 05 (3/2)
+6. n.t. : 3/1
