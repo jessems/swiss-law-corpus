@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.11"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/105474/de"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/105490/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20144"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Planungs- und Baugesetz
 (PBG)
-Vom 26. November 1998 (Stand 1. Januar 2013)
+Vom 26. November 1998 (Stand 1. September 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf Art. 36 des Bundesgesetzes vom 22. Juni 1979 über die Raumplanung1) und auf § 41 Bst. b der Kantonsverfassung2),
@@ -111,7 +111,8 @@ d) unwesentliche Änderungen des Zonenplanes wie Berichtigungen oder
 Korrekturen aufgrund eines Versehens oder von planerisch unzweckmässig verlaufenden Zonengrenzen. Die öffentliche Auflage kann unterbleiben, die Betroffenen sind jedoch anzuhören;
 e) die Sicherung gemeindlicher Planungen;
 f)
-Enteignungen, Landumlegungen und Grenzbereinigungen für gemeindliche Zwecke.
+Enteignungen, Landumlegungen und Grenzbereinigungen für
+gemeindliche Zwecke.
 3
 Der Gemeinderat trifft grundsätzlich die planungs- und baurechtlichen
 Entscheide für die Gemeinde und erfüllt die baupolizeilichen Aufgaben im
@@ -154,10 +155,7 @@ der Bauzonen
 Die Erstellung und die Veränderung von Bauten und Anlagen ausserhalb
 der Bauzone bedürfen der Zustimmung des Kantons und der anschliessenden Bewilligung des Gemeinderates.
 2
-Die landwirtschaftsfremde Wohnnutzung einer landwirtschaftlichen
-Wohnbaute und die vollständige Zweckänderung eines schützenswerten
-oder unter Schutz gestellten Denkmals2) sind als Ausnahmen gemäss dem
-Bundesgesetz über die Raumplanung3) zulässig. *
+Die landwirtschaftsfremde Wohnnutzung einer landwirtschaftlichen Wohnbaute und die vollständige Zweckänderung eines schützenswerten oder unter Schutz gestellten Denkmals2) sind als Ausnahmen gemäss dem Bundesgesetz über die Raumplanung3) zulässig. *
 3
 Siedlungen, Bauten und Anlagen sind so zu gestalten und einzuordnen,
 dass sie zusammen mit der Umgebung und Landschaft eine gute Gesamtwirkungerzielen. *
@@ -196,8 +194,7 @@ Kantonale Bauvorschriften – Einkaufszentren
 Die Neuerstellung oder wesentliche Änderung von Einkaufszentren oder
 von anderen Anlagen mit mehr als 7500 m² Verkaufsfläche setzt einen Bebauungsplan voraus. *
 2
-Ein Erschliessungskonzept zum Bebauungsplan muss das Angebot des öffentlichen Verkehrs und die dem öffentlichen Verkehr dienende bauliche
-Infrastruktur enthalten.
+Ein Erschliessungskonzept zum Bebauungsplan muss das Angebot des öffentlichen Verkehrs und die dem öffentlichen Verkehr dienende bauliche Infrastruktur enthalten.
 § 12 *
 
 Kantonale Bauvorschriften – Waldabstand –
@@ -214,14 +211,15 @@ Kantonale Bauvorschriften – Kiesgruben
 Zur Eröffnung oder Erweiterung von Kiesgruben ist eine kantonale Bewilligung erforderlich. Die betroffene Gemeinde ist anzuhören.
 2
 Die Öffnung oder Erweiterung sowie der Betrieb von Kiesgruben sind auf
-die kantonalen Zonen für den Abbau und die Rekultivierung beschränkt. Eigentümerinnen und Eigentümer sowie Betreiberinnen und Betreiber der
+die kantonalen Zonen für den Abbau und die Rekultivierung beschränkt.
+Eigentümerinnen und Eigentümer sowie Betreiberinnen und Betreiber der
 Kiesgruben sind verpflichtet,
 a) finanzielle Sicherheit für die Einhaltung der Bewilligung zu leisten;
-b) * dem Kanton jährlich die abgebauten Kubaturen, die verkauften Kiesmengen sowie die Mengen des Materials für die Wiederauffüllung
-und Rekultivierung mitzuteilen.
+b) * dem Kanton jährlich die abgebauten Kubaturen, die verkauften Kiesmengen sowie die Mengen des Materials für die Wiederauffüllung und
+Rekultivierung mitzuteilen.
 3
 Der Kanton kann nach Anhörung der Betroffenen das Einzugsgebiet von
-Material für die Auffüllung und Rekultivierung einer Kiesgrube festlegen.1)
+Material für die Auffüllung und Rekultivierung einer Kiesgrube festlegen. 1)
 1)
 
 Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am 8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Okt. 1991; SR
@@ -236,7 +234,7 @@ Für die Errichtung und den Betrieb von Abfallanlagen in der entsprechenden kant
 2
 Wird eine Abfallanlage in der gemeindlichen Bauzone errichtet und betrieben, so ist der Gemeinderat Bewilligungsbehörde.
 § 14
-Ausnahmen von kantonalen Plänen und Bauvorschriften1) *
+Ausnahmen von kantonalen Plänen und Bauvorschriften2) *
 1
 Die zuständige Behörde gewährt Ausnahmen von den kantonalen Plänen
 und Bauvorschriften, falls sich sonst im Einzelfall eine offensichtlich unzweckmässige Lösung oder eine unbillige Härte ergäbe und wo das übergeordnete Recht es zulässt.
@@ -245,7 +243,8 @@ und Bauvorschriften, falls sich sonst im Einzelfall eine offensichtlich unzweckm
 § 15
 Gemeindlicher Richtplan *
 1
-Der gemeindliche Richtplan gibt darüber Aufschluss, wie sich das Gemeindegebiet bezüglich Siedlung, Landschaft, Verkehr, Ver- und Entsorgung räumlich entwickeln soll. *
+Der gemeindliche Richtplan gibt darüber Aufschluss, wie sich das
+Gemeindegebiet bezüglich Siedlung, Landschaft, Verkehr, Ver- und Entsorgung räumlich entwickeln soll. *
 2
 ... *
 § 16
@@ -264,7 +263,7 @@ Nutzung, die Bauweise und Baudichte, die Gestaltung der Bauten und Anlagen der F
 2
 ... *
 
-1)
+2)
 
 6
 
@@ -322,8 +321,8 @@ Landwirtschaftszonen
 1
 Zonen für die Landwirtschaft umfassen Land, das sich für die landwirtschaftliche Nutzung oder den Gartenbau eignet, oder das im Gesamtinteresse landwirtschaftlich genutzt und gepflegt werden soll.
 2
-Zonen für die Landwirtschaft lassen Bauten und Anlagen, die über eine innere Aufstockung eines landwirtschaftlichen oder eines dem produzierenden Gartenbau zugehörigen Betriebes hinausgehen, dann zu, wenn es der
-kantonale Richtplan und der gemeindliche Zonenplan ermöglichen.
+Zonen für die Landwirtschaft lassen Bauten und Anlagen, die über eine innere Aufstockung eines landwirtschaftlichen oder eines dem produzierenden
+Gartenbau zugehörigen Betriebes hinausgehen, dann zu, wenn es der kantonale Richtplan und der gemeindliche Zonenplan ermöglichen.
 § 25
 Weilerzonen
 1
@@ -358,7 +357,7 @@ Schutzzonen dienen namentlich dem Natur-, Landschafts- und Ortsbildschutz. Das N
 8
 
 Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz vom 26. April 1990 (BGS
-423.11); Gesetz über den Natur- und Landschaftsschutz vom 1. Juli 1993 (BGS 423.1).
+423.11); Gesetz über den Natur- und Landschaftsschutz vom 1. Juli 1993 (BGS 432.1).
 
 721.11
 § 29 *
@@ -392,9 +391,7 @@ Regionalpläne lösen gemeinsame planerische Aufgaben von Gemeinden
 im einzelnen, wo sich die gemeindlichen Pläne anders nicht befriedigend
 aufeinander abstimmen lassen.
 2
-Regionalpläne sind Sondernutzungspläne in Teilgebieten zweier oder
-mehrerer Gemeinden. Sie gehen den gemeindlichen Zonenplänen vor und
-können Bestandteile von Baulinien-, Strassen- und Bebauungsplänen enthalten.
+Regionalpläne sind Sondernutzungspläne in Teilgebieten zweier oder mehrerer Gemeinden. Sie gehen den gemeindlichen Zonenplänen vor und können Bestandteile von Baulinien-, Strassen- und Bebauungsplänen enthalten.
 3
 Der Kanton führt die Regionalplanung auf Antrag einer Gemeinde durch.
 Er beteiligt die direktbetroffenen Gemeinden an der Planungsarbeit.
@@ -407,8 +404,8 @@ Baulinien- und Strassenpläne
 1
 Baulinien-, Niveaulinien- sowie Strassenpläne sichern Strassen, Trassen,
 Wege und Plätze und halten Räume frei, insbesondere für bestehende oder
-künftige Verkehrsanlagen. Sie dienen der Gestaltung des Verkehrsraums
-und des Siedlungsbildes.
+künftige Verkehrsanlagen. Sie dienen der Gestaltung des Verkehrsraums und
+des Siedlungsbildes.
 2
 Wer für die Verkehrsanlage zuständig ist, erlässt die erforderlichen Baulinien- oder Strassenpläne. Die Anhörung eines mitbetroffenen Gemeinwesens ist zu gewährleisten.
 § 31a *
@@ -607,7 +604,10 @@ Publikation von Beschlüssen über gemeindliche
 Bauvorschriften, Zonen- und Bebauungspläne;
 Beschwerdemöglichkeit
 1
-Jeder Beschluss über den Erlass, die Änderung und die Aufhebung von gemeindlichen Bauvorschriften, Zonen- oder Bebauungsplänen ist vom Gemeinderat zweimal im Amtsblatt zu publizieren und während 20 Tagen öffentlich aufzulegen.
+Jeder Beschluss über den Erlass, die Änderung und die Aufhebung von
+gemeindlichen Bauvorschriften, Zonen- oder Bebauungsplänen ist vom
+Gemeinderat zweimal im Amtsblatt zu publizieren und während 20 Tagen
+öffentlich aufzulegen.
 14
 
 721.11
@@ -626,8 +626,9 @@ Bebauungsplänen sowie Erschliessungs-, Baulinien- und
 Strassenplänen
 1
 Die Genehmigung von neuen, geänderten oder aufgehobenen gemeindlichen Bauvorschriften, Zonen- oder Bebauungsplänen sowie Erschliessungs-, Baulinien- und Strassenplänen erfolgt grundsätzlich im Sinne der
-Vorschriften der Spezialgesetzgebung. Die Prüfung durch den Regierungsrat erstreckt sich auf Übereinstimmung der gemeindlichen Bauvorschriften
-und Pläne mit dem eidgenössischen und kantonalen Recht, insbesondere mit
+Vorschriften der Spezialgesetzgebung. Die Prüfung durch den Regierungsrat
+erstreckt sich auf Übereinstimmung der gemeindlichen Bauvorschriften und
+Pläne mit dem eidgenössischen und kantonalen Recht, insbesondere mit
 dem Raumplanungsgesetz, dem Planungs- und Baugesetz und dem kantonalen Richtplan. Der Ermessensspielraum der Gemeinden muss gewahrt bleiben.
 2
 Der Regierungsrat koordiniert seine Genehmigungen mit allfälligen Beschwerdeentscheiden in der gleichen Sache. Die Genehmigungen durch den
@@ -650,19 +651,28 @@ Die Genehmigung ist vom Gemeinderat mit Amtsblattpublikation bekanntzumachen.
 721.11
 6.2. Baubewilligung und Baueinsprache
 § 44 *
-Bewilligungspflicht, Pflicht zur Bauanzeige
+Bewilligungspflicht *
 1
 Wer Bauten und Anlagen erstellen, ändern oder anders nutzen will, bedarf
 einer Bewilligung der zuständigen Gemeindebehörde. Vorbehalten bleibt
 § 6 Abs. 1 dieses Gesetzes.
 2
-Geringfügige Bauvorhaben, welche die nachbarlichen und die öffentlichen
-Interessen nicht erheblich berühren, sind der zuständigen Gemeindebehörde
-mit einer Bauanzeige zu melden. Die Gemeindebehörde teilt die Anzeigen
-für Bauten und Anlagen ausserhalb der Bauzonen umgehend der Baudirektion mit.
+…*
+3
+…*
+§ 44a *
+Pflicht zur Bauanzeige, Solaranlagen
+1
+Geringfügige Bauvorhaben und Solaranlagen, welche die nachbarlichen
+und die öffentlichen Interessen nicht erheblich berühren, sind der zuständigen Gemeindebehörde mit einer Bauanzeige zu melden.
+2
+Die Gemeindebehörde teilt die Anzeigen für Bauten und Anlagen ausserhalb der Bauzonen umgehend der Baudirektion mit.
 3
 Erhebt die zuständige Behörde innert 20 Tagen seit Empfang der Bauanzeige durch die Gemeindebehörde keine Einwendungen, darf das Vorhaben
 ausgeführt werden.
+4
+Solaranlagen auf Kultur- und Naturdenkmälern von kantonaler oder nationaler Bedeutung bedürfen stets einer Baubewilligung. Sie dürfen solche
+Denkmäler nicht wesentlich beeinträchtigen.
 § 45 *
 Ablauf des Baubewilligungs- und Baueinspracheverfahrens
 1
@@ -676,6 +686,10 @@ eingereicht werden und hat einen Antrag und eine Begründung zu enthalten.
 4
 In einfachen Fällen, insbesondere wenn keine öffentlichen oder nachbarlichen Interessen berührt sind oder das nachbarliche Einverständnis vorliegt,
 ist von der Auflage und Publikation des Baugesuchs abzusehen.
+
+16
+
+721.11
 § 46 *
 
 Koordination, Entscheid und Fristen im Baubewilligungs- und
@@ -686,12 +700,7 @@ sie zusammen mit allfälligen Einspracheentscheiden gemeinsam mit ihrem
 Entscheid über das Baugesuch.
 2
 Dabei räumt die verfahrensleitende gemeindliche Dienststelle der kantonalen Koordinationsstelle eine Frist von 30 Tagen ein, um kantonale Entscheide beizubringen.
-
-16
-
-721.11
 3
-
 Sind die Baugesuchsunterlagen vollständig, so entscheidet die zuständige
 Gemeindebehörde
 a) innert zwei Monaten über das Baugesuch;
@@ -720,6 +729,10 @@ Sofern vor Baubeginn insbesondere technische Belange erfüllt sein müssen, sind
 erbrachtem Nachweis gestattet die gemeindliche Dienststelle selber den
 Baubeginn als schriftliche Mitteilung oder sie erwirkt einen Entscheid der
 zuständigen Behörde.
+
+17
+
+721.11
 § 47
 Bauermittlungen
 1
@@ -732,7 +745,7 @@ Der Entscheid ist während zwei Jahren seit Rechtskraft verbindlich. Auf
 schriftliches Gesuch kann die Gemeindebehörde die Frist höchstens dreimal
 um jeweils ein Jahr verlängern. *
 
-17
+18
 
 721.11
 7. Landumlegung und Grenzbereinigung
@@ -771,11 +784,11 @@ Rechtsänderungen meldet das Grundbuchamt der zuständigen Behörde zuhanden des
 
 1)
 
-18
-
 Bundesgesetz über das bäuerliche Bodenrecht (BGBB) vom 4. Okt. 1991 (SR 211.412.11);
 Bodenverbesserungs- Verordnung vom 14. Juni 1971 (SR 913.1); Meliorationsgesetz vom
 27. Okt. 1960 (BGS 923.1).
+
+19
 
 721.11
 § 51
@@ -809,14 +822,14 @@ Enteignungsfälle
 Kanton und Gemeinden besitzen für öffentliche Zwecke das Enteignungsrecht. *
 2
 Das Enteignungsrecht kann namentlich geltend gemacht werden für
-a) * den Bau, Ausbau und Betrieb von Strassen und Wegen sowie für
-künftige Strassenräume aufgrund eines rechtskräftigen Erschliessungs-, Baulinien- oder Strassenplans;
+a) * den Bau, Ausbau und Betrieb von Strassen und Wegen sowie für künftige Strassenräume aufgrund eines rechtskräftigen Erschliessungs-,
+Baulinien- oder Strassenplans;
 
 1)
 
-Wohnbau- und Eigentumsförderungsgesetz vom 4. Okt. 1974 (SR 843; WEG), Art. 9.
+20
 
-19
+Wohnbau- und Eigentumsförderungsgesetz vom 4. Okt. 1974 (SR 843; WEG), Art. 9.
 
 721.11
 b)
@@ -839,7 +852,8 @@ hat, muss innert 60 Tagen erklären, ob er die Teilenteignung oder die Enteignun
 § 55
 Heimschlag
 1
-Der Heimschlag von dinglichen Rechten gegenüber dem Verursacher eines Eingriffs in das Eigentum ist in folgenden Fällen möglich:
+Der Heimschlag von dinglichen Rechten gegenüber dem Verursacher eines
+Eingriffs in das Eigentum ist in folgenden Fällen möglich:
 a) bei Zonen des öffentlichen Interesses gemäss § 26 nach Ablauf von
 drei Jahren seit Rechtsgültigkeit der Zone;
 b) * bei Erschliessungs-, Baulinien- oder Strassenplänen gemäss §§ 31 und
@@ -853,7 +867,7 @@ welches den Eingriff ins Eigentum zu vertreten hat.
 3
 Besteht an einem Grundstück gemeinschaftliches Eigentum, müssen die
 Beteiligten den Heimschlag gemeinsam und übereinstimmend erklären.
-20
+21
 
 721.11
 8.2. Materielle Enteignung
@@ -893,7 +907,7 @@ Die Verzinsung der Entschädigung beginnt bei formeller Enteignung mit
 ihrer Rechtskraft, bei materieller Enteignung sowie im Heimschlagsfall mit
 Rechtskraft des Eingriffs durch das Gemeinwesen. Der von den Eidgenössischen Schätzungskommissionen angewandte Zinssatz ist massgehend.
 
-21
+22
 
 721.11
 3
@@ -928,11 +942,12 @@ Präsidenten oder die Stellvertreterin/den Stellvertreter.
 Über Rechtsfragen von grundsätzlicher Bedeutung oder auf Antrag eines
 Kommissionsmitgliedes entscheidet sie in einer Fünferbesetzung.
 3
-Für die weitere Organisation sind die für das Verwaltungsgericht geltenden Vorschriften massgebend, soweit keine anderen Regelungen bestehen.
+Für die weitere Organisation sind die für das Verwaltungsgericht geltenden
+Vorschriften massgebend, soweit keine anderen Regelungen bestehen.
 4
 Die Schätzungskommission regelt ihre Organisation und den Geschäftsgang in einer Geschäftsordnung, die der Genehmigung des Verwaltungsgerichtes bedarf.
 
-22
+23
 
 721.11
 § 62 *
@@ -953,8 +968,8 @@ geschlossenen schriftlichen Enteignungsvertrag zu.
 2
 Der Regierungsrat bzw. der Gemeinderat entscheidet über die unerledigten
 Einsprachen gegen die formelle Enteignung und Planänderungsbegehren.
-Die Entscheide sind mit Beschwerde an das Verwaltungsgericht bzw. an
-den Regierungsrat weiterziehbar.
+Die Entscheide sind mit Beschwerde an das Verwaltungsgericht bzw. an den
+Regierungsrat weiterziehbar.
 3
 Die Schätzungskommission entscheidet über die unerledigten Entschädigungsforderungen und Begehren um Ausdehnung der Enteignung sowie um
 Sachleistung. Die Höhe der Entschädigung ist bei formeller Enteignung
@@ -972,7 +987,7 @@ tatsächlichen Verfügungen mehr treffen.
 3
 Für Schaden aus dem Enteignungsbann hat der Enteigner Ersatz zu leisten.
 
-23
+24
 
 721.11
 § 65
@@ -983,8 +998,8 @@ so kann die Schätzungskommission bei formeller Enteignung den Enteigner
 nach Anhörung des zu Enteignenden vorzeitig in den Besitz einweisen, sofern sichergestellt ist, dass die Festsetzung der Entschädigung trotz der Besitzergreifung möglich ist.
 2
 Der Enteigner hat auf Verlangen der Enteigneten eine angemessene Abschlagszahlung zu leisten. Der Enteigner besitzt am Grundstück im Umfang
-der Abschlagszahlung und bis zur vollständigen Leistung der Entschädigung einen Anspruch auf Errichtung eines gesetzlichen Grundpfandrechts
-im Sinne von § 137 Abs. 1 des Einführungsgesetzes zum Zivilgesetzbuch1). *
+der Abschlagszahlung und bis zur vollständigen Leistung der Entschädigung
+einen Anspruch auf Errichtung eines gesetzlichen Grundpfandrechts im Sinne von § 137 Abs. 1 des Einführungsgesetzes zum Zivilgesetzbuch1). *
 § 66
 Schätzung bei materieller Enteignung
 1
@@ -1006,21 +1021,18 @@ das Baugesuch und sind vom Gemeinderat gleichzeitig mit dem Baugesuch zu beurtei
 unter Vorbehalt von Bst. b hienach der Verwaltungsbeschwerde;
 b) Beschwerden gegen Entscheide des Gemeinderates über Baugesuche
 und Baueinsprachen sind als Verwaltungsgerichtsbeschwerden zu behandeln, wenn in derselben Sache ein kantonaler Entscheid vom Verwaltungsgericht zu beurteilen ist;
-
+c) die Beschwerdefrist gegen Beschlüsse über den Erlass, die Änderung
+und die Aufhebung von gemeindlichen Bauvorschriften, Zonen- und
+Bebauungsplänen beträgt 20 Tage;
 1)
 2)
-
-24
 
 BGS 211.1
 BGS 162.1
 
-721.11
-c)
+25
 
-die Beschwerdefrist gegen Beschlüsse über den Erlass, die Änderung
-und die Aufhebung von gemeindlichen Bauvorschriften, Zonen- und
-Bebauungsplänen beträgt 20 Tage;
+721.11
 d) * der Verwaltungsgerichtsbeschwerde unterliegen die Genehmigungen
 des Regierungsrates von Bauvorschriften und Plänen nur soweit, als
 sie die Beschlüsse der Gemeinden ändern oder aufheben, oder insoweit eine Partei bereits den Gemeindebeschluss angefochten hat;
@@ -1040,8 +1052,7 @@ Baueinsprachen sind vorweg darauf zu prüfen, welchen Teil des Bauvorhabens sie 
 den Beschwerdeentscheid nicht oder nur teilweise vorbestimmt, kann sie
 einen Zwischenentscheid treffen und die Bauarbeiten entsprechend ganz
 oder teilweise freigeben. Eine allfällige Verwaltungsgerichtsbeschwerde gegen den Zwischenentscheid hat keine aufschiebende Wirkung. Das Verwaltungsgericht kann auf Gesuch hin oder von Amtes wegen die aufschiebende
-Wirkung erteilen, wenn die Verwaltungsgerichtsbeschwerde ausreichend
-begründet scheint.
+Wirkung erteilen, wenn die Verwaltungsgerichtsbeschwerde ausreichend begründet scheint.
 4
 Wer missbräuchlich Rechtsmittel ergreift und dadurch der Bauherrin oder
 dem Bauherrn einen Schaden zufügt, kann dafür haftbar gemacht werden.
@@ -1054,16 +1065,15 @@ Grund zur Annahme hat, dass gegen öffentliches Planungs- und Baurecht
 verstossen wird.
 2
 Sie hat das Zutrittsrecht.
-
-25
-
-721.11
 § 69
 Verwaltungszwang
 1
 Der Gemeinderat kann die Bauarbeiten einstellen, nachträgliche Bewilligungsverfahren oder die Beseitigung und Anpassung von Bauten und Anlagen anordnen, wenn
 a) für Bauarbeiten keine rechtskräftige Baubewilligung vorliegt;
 b) eine nachträgliche Baubewilligung von vornherein ausgeschlossen ist;
+26
+
+721.11
 c) * Bauten und Anlagen im unfertigen Zustand verharren oder wegen
 mangelhaften Unterhalts die Sicherheit von Personen oder Sachen gefährden.
 2
@@ -1085,21 +1095,21 @@ angeordnet werden.
 4
 Die Strafverfolgung verjährt in drei Jahren seit der Feststellung der Widerhandlung. Die absolute Verjährung tritt fünf Jahre nach Begehung der Tat
 ein.
-
-1)
-2)
-
-26
-
-BGS 162.1
-BGS 211.1
-
-721.11
 5
-
 Im Übrigen finden die allgemeinen Bestimmungen des Schweizerischen
 Strafgesetzbuches3) Anwendung.
 
+1)
+2)
+3)
+
+BGS 162.1
+BGS 211.1
+SR 311.0
+
+27
+
+721.11
 10. Übergangs- und Schlussbestimmungen
 § 71 *
 Bisherige Pläne und Bauvorschriften
@@ -1124,29 +1134,29 @@ Falls die Bauten und Anlagen der Zone entsprechen, nicht aber den Bauvorschrifte
 werden. *
 3
 Ausserhalb der Bauzonen gilt für die Bestandesgarantie das Bundesgesetz
-über die Raumplanung2). *
+über die Raumplanung1). *
 4
-Bestehende Gebäude dürfen mit einer zusätzlichen äusseren Wärmedämmung die Grenz-, Gebäudeabstands-, Längen- und die Höhenvorschriften
-um jenes Mass unter- bzw. überschreiten, das für eine ausreichende Wärmedämmung notwendig ist. *
+Bestehende Gebäude, welche einen bundesrechtlich bestimmten Baustandard2) erreichen, dürfen die von Grenz-, Gebäude-, Gewässer-, Strassenabstands- und Baulinienvorschriften oder gegenüber Parkplätzen festgelegten
+Abstände mit einer Wärmedämmung oder Anlage zur besseren Nutzung einheimischer erneuerbarer Energie um höchstens 20 cm überragen. *
 § 73 *
 Wahl der Schätzungskommission
 1
 Die vom Regierungsrat gewählten Mitglieder der Schätzungskommission
 gemäss § 61 PBG bleiben so lange im Amt, bis der Kantonsrat die Mitglieder der Schätzungskommission gewählt hat.
-3)
+
+1)
 2)
 
-SR 311.0
-SR 700
+28
 
-27
+SR 700
+SR 730.0
 
 721.11
 § 74
 Verwaltung und Nachführung von raumbezogenen Daten
 1
-Die Genehmigung nach Abs. 1 ist nach den Vorschriften über den Kataster
-der öffentlich-rechtlichen Eigentumsbeschränkungen zu veröffentlichen. *
+Die Bewirtschaftung von Geobasisdaten richtet sich nach den Bestimmungen des Gesetzes über Geoinformation im Kanton Zug1) *
 2
 Die Gemeinden sind verpflichtet, dem Kanton ihre raumbezogenen Daten
 in digitaler Form zu übermitteln, sobald sie Gegenstand eines Vorprüfungsoder Genehmigungsverfahrens bilden. *
@@ -1155,31 +1165,33 @@ Auf dem Weg der elektronischen Übermittlung von der befugten Stelle
 ausgefertigte Pläne gelten als Originalpläne. *
 § 75
 
-Änderung bisherigen Rechts1)
+Änderung bisherigen Rechts2)
 
 § 76
 Aufhebung bisherigen Rechts
 1
-Das Baugesetz für den Kanton Zug vom 18. Mai 19672) wird aufgehoben.
+Das Baugesetz für den Kanton Zug vom 18. Mai 19673) wird aufgehoben.
 § 77
 Inkrafttreten
 1
 Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der
 Kantonsverfassung.
 2
-Der Regierungsrat bestimmt das Inkrafttreten.3)
+Der Regierungsrat bestimmt das Inkrafttreten.4)
 
 1)
-
 2)
+
 3)
+4)
 
-28
-
+BGS 215.71
 Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht mehr
 veröffentlicht.
 GS 19, 349
 Inkrafttreten am 1. Januar 2000
+
+29
 
 721.11
 
@@ -1222,6 +1234,8 @@ Beschluss
 30.06.2011
 30.06.2011
 
+30
+
 Inkrafttreten
 01.01.2000
 07.06.2003
@@ -1374,8 +1388,6 @@ GS 31, 221
 GS 31, 221
 GS 31, 221
 
-29
-
 721.11
 Beschluss
 30.06.2011
@@ -1417,8 +1429,6 @@ Beschluss
 27.10.2011
 29.03.2012
 29.03.2012
-
-30
 
 Inkrafttreten
 01.01.2012
@@ -1584,23 +1594,50 @@ GS 31, 377
 GS 31, 507
 GS 31, 507
 
+31
+
 721.11
 Beschluss
 29.03.2012
+02.05.2013
+02.05.2013
+02.05.2013
+02.05.2013
+02.05.2013
+
+32
 
 Inkrafttreten
 01.01.2013
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
 
 Element
 § 74 Abs. 3
+§ 44
+§ 44 Abs. 2
+§ 44 Abs. 3
+§ 44a
+§ 72 Abs. 4
 
 Änderung
+geändert
+Titel geändert
+aufgehoben
+aufgehoben
+eingefügt
 geändert
 
 GS Fundstelle
 GS 31, 507
-
-31
+GS 2013/037
+GS 2013/037
+GS 2013/037
+GS 2013/037
+GS 2013/037
 
 721.11
 
@@ -1642,8 +1679,6 @@ Titel 4.1.
 Titel 4.2.
 § 32a
 § 32b
-
-32
 
 Beschluss
 26.11.1998
@@ -1797,6 +1832,8 @@ GS 31, 221
 GS 31, 221
 GS 31, 221
 
+33
+
 721.11
 Element
 § 32c
@@ -1812,6 +1849,10 @@ Element
 § 42
 § 42 Abs. 4
 § 44
+§ 44
+§ 44 Abs. 2
+§ 44 Abs. 3
+§ 44a
 § 45
 § 46
 § 46a
@@ -1834,10 +1875,8 @@ Element
 § 72 Abs. 2
 § 72 Abs. 3
 § 72 Abs. 4
-§ 73
-§ 74 Abs. 1
-§ 74 Abs. 1
-§ 74 Abs. 2
+
+34
 
 Beschluss
 30.06.2011
@@ -1853,6 +1892,10 @@ Beschluss
 30.06.2011
 29.03.2012
 30.06.2011
+02.05.2013
+02.05.2013
+02.05.2013
+02.05.2013
 30.06.2011
 30.06.2011
 30.06.2011
@@ -1874,10 +1917,6 @@ Beschluss
 30.06.2011
 27.03.2003
 27.03.2003
-30.06.2011
-30.06.2011
-30.06.2011
-29.03.2012
 30.06.2011
 
 Inkrafttreten
@@ -1894,6 +1933,10 @@ Inkrafttreten
 01.01.2012
 01.01.2013
 01.01.2012
+01.09.2013
+01.09.2013
+01.09.2013
+01.09.2013
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1915,10 +1958,6 @@ Inkrafttreten
 01.01.2012
 07.06.2003
 07.06.2003
-01.01.2012
-01.01.2012
-01.01.2012
-01.01.2013
 01.01.2012
 
 Änderung
@@ -1935,6 +1974,10 @@ geändert
 totalrevidiert
 eingefügt
 totalrevidiert
+Titel geändert
+aufgehoben
+aufgehoben
+eingefügt
 totalrevidiert
 totalrevidiert
 eingefügt
@@ -1957,10 +2000,6 @@ totalrevidiert
 geändert
 geändert
 eingefügt
-totalrevidiert
-geändert
-geändert
-geändert
 
 GS Fundstelle
 GS 31, 221
@@ -1976,6 +2015,10 @@ GS 31, 221
 GS 31, 221
 GS 31, 507
 GS 31, 221
+GS 2013/037
+GS 2013/037
+GS 2013/037
+GS 2013/037
 GS 31, 221
 GS 31, 221
 GS 31, 221
@@ -1998,27 +2041,46 @@ GS 31, 221
 GS 27, 759
 GS 27, 759
 GS 31, 221
-GS 31, 221
-GS 31, 221
-GS 31, 507
-GS 31, 221
-
-33
 
 721.11
 Element
+§ 72 Abs. 4
+§ 73
+§ 74 Abs. 1
+§ 74 Abs. 1
+§ 74 Abs. 2
 § 74 Abs. 3
 
-34
-
 Beschluss
+02.05.2013
+30.06.2011
+30.06.2011
+29.03.2012
+30.06.2011
 29.03.2012
 
 Inkrafttreten
+01.09.2013
+01.01.2012
+01.01.2012
+01.01.2013
+01.01.2012
 01.01.2013
 
 Änderung
 geändert
+totalrevidiert
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
+GS 2013/037
+GS 31, 221
+GS 31, 221
 GS 31, 507
+GS 31, 221
+GS 31, 507
+
+35
