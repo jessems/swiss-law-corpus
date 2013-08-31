@@ -3,243 +3,396 @@ jurisdiction: "BE"
 number: "162.511"
 title: "Geschäftsreglement des Jugendgerichts"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/133034/de"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/133047/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23704"
 format: "pdf"
 ---
 
+1
+
 162.511
-2. November 2010
 
-Geschäftsreglement
-des Jugendgerichts (GeschR JG)
+Geschäftsreglement des Jugendgerichts (GeschR JG)
+vom 07.05.2013 (Stand 01.09.2013)
+
 Das Jugendgericht des Kantons Bern,
-in Ausführung von Artikel 12 i. V. m. Artikel 15 des Gesetzes vom 11. Juni 2009 über die Organisation der
-Gerichtsbehörden und der Staatsanwaltschaft (GSOG) [BSG 161.1],
+in Ausführung von Artikel 12 i.V.m. Artikel 15 des Gesetzes vom 11. Juni 2009
+über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft
+(GSOG)1),
 beschliesst:
-1. Stellung und Führung
+
+1 Stellung und Führung
 Art. 1
-1 Das Jugendgericht ist in der Rechtsprechung unabhängig und nur dem Recht verpflichtet.
-2 Im Rahmen der gesetzlichen Vorgaben und unter Vorbehalt der Aufgaben und Befugnisse des
+1
+Das Jugendgericht ist in der Rechtsprechung unabhängig und nur dem Recht
+verpflichtet.
+2
 
-Obergerichts verwaltet es sich selbst. Dabei beachten die Jugendgerichtspräsidentinnen und
-Jugendgerichtspräsidenten sinngemäss die Grundsätze der Führungs-, Leistungs- und Kostenorientierung
-gemäss Artikel 3 Absatz 2, 4 und 5 des Gesetzes vom 26. März 2002 über die Steuerung von Finanzen
-und Leistungen (FLG) [BSG 620.0].
-3 Wo in administrativen Belangen nötig, spricht sich die Geschäftleiterin oder der Geschäftsleiter des
+Im Rahmen der gesetzlichen Vorgaben und unter Vorbehalt der Aufgaben und
+Befugnisse des Obergerichts verwaltet es sich selbst. Dabei beachten die Jugendgerichtspräsidentinnen und Jugendgerichtspräsidenten sinngemäss die
+Grundsätze der Führungs-, Leistungs- und Kostenorientierung gemäss Artikel 3
+Absatz 2, 4 und 5 des Gesetzes vom 26. März 2002 über die Steuerung von Finanzen und Leistungen (FLG)2).
+3
 
-Jugendgerichts mit den Leitungsorganen der Jugendanwaltschaft und der in der Region Bern-Mittelland
-ansässigen Zivil- und Strafgerichtsbehörden sowie dem Obergericht ab.
-2. Organisation des Jugendgerichts
+Wo in administrativen Belangen nötig, spricht sich die Geschäftsleiterin oder
+der Geschäftsleiter des Jugendgerichts mit den Leitungsorganen der Jugendanwaltschaft und der in der Region Bern-Mittelland ansässigen Zivil- und Strafgerichtsbehörden sowie dem Obergericht ab.
+
+2 Organisation des Jugendgerichts
+2.1 Richterkonferenz
 Art. 2
 Zusammensetzung
-1 Alle ordentlich gewählten Jugendgerichtspräsidentinnen und Jugendgerichtspräsidenten bilden
+1
+Alle ordentlich gewählten Jugendgerichtspräsidentinnen und Jugendgerichtspräsidenten bilden zusammen die Richterkonferenz.
+2
 
-zusammen die Richterkonferenz.
-2 Das Stimmrecht ist unabhängig vom Beschäftigungsgrad.
+1)
 
+Das Stimmrecht ist unabhängig vom Beschäftigungsgrad.
+
+BSG 161.1
+BSG 620.0
+* Änderungstabellen am Schluss des Erlasses
+13-60
+2)
+
+162.511
+
+2
+
+3
+
+Die vom Obergericht gemäss Artikel 26 Absatz 1 GSOG eingesetzten ausserordentlichen Richterinnen und Richter können mit beratender Stimme an der
+Richterkonferenz teilnehmen. Ab einer Einsatzdauer von sechs Monaten verfügen sie ebenfalls über ein Stimmrecht.
 Art. 3
-Aufgaben
-Die Richterkonferenz sorgt für den ordnungsgemässen Geschäftsgang des Jugendgerichts. Ihr obliegen
-insbesondere folgende Aufgaben:
-a
+Vorsitz
+1
+Die Geschäftsleiterin oder der Geschäftsleiter übernimmt den Vorsitz der
+Richterkonferenz.
+2
 
-die Erarbeitung der jährlichen Ressourcenvereinbarung mit dem Obergericht,
-
-b
-
-die Bewirtschaftung der dem Jugendgericht zur Verfügung stehenden Ressourcen,
-
-c
-
-das Personalwesen des Jugendgerichts, insbesondere die Anstellung des Personals und dessen
-Zuteilung,
-
-d
-
-die Aufsicht über den Sekretariatsbetrieb,
-
-e
-
-der Entscheid über die Aushilfe von Richterinnen und Richtern in anderen Behörden,
-
-f
-
-die Regelung der Stellvertretung unter den Jugendgerichtspräsidentinnen und
-Jugendgerichtspräsidenten,
-
-g
-
-die Festlegung der Grundsätze betreffend Registratur, Dossierführung und Archivierung,
-
-h
-
-die Gewährleistung einer den Bedürfnissen angepassten Weiterbildung,
-
-i
-
-die Regelung der Geschäftszuteilung,
-
-k
-
-die Regelung der Stellvertretung,
-
-l
-
-die Ausarbeitung und Verabschiedung des Sicherheitskonzepts und der Hausordnung.
-
+Die erste Stellvertreterin oder der erste Stellvertreter der Geschäftsleiterin
+oder des Geschäftsleiters vertritt diese oder diesen in der Richterkonferenz.
 Art. 4
+Aufgaben
+1
+Die Richterkonferenz schlägt dem Obergericht eine Jugendgerichtspräsidentin oder einen Jugendgerichtspräsidenten als Geschäftsleiterin oder Geschäftsleiter für eine Dauer von drei Jahren zur Wahl vor (Art. 39 Abs. 2 Bst. e GSOG).
+2
 
-Einberufung
-1 Jedes Mitglied der Richterkonferenz kann die Einberufung einer Sitzung oder die Traktandierung eines
+Sie bezeichnet die erste und die zweite Stellvertreterin oder den ersten und
+den zweiten Stellvertreter der Geschäftsleiterin oder des Geschäftsleiters.
+3
 
-Geschäfts verlangen.
-2 Die Geschäftsleiterin oder der Geschäftsleiter lädt die Mitglieder der Richterkonferenz schriftlich und
+Sie fällt Beschlüsse über alle das Jugendgericht betreffenden Belange, sofern
+diese nicht durch Gesetz, Weisungen des Obergerichts oder dieses Reglement
+der Geschäftsleiterin oder dem Geschäftsleiter vorbehalten sind.
+4
 
-unter Angabe der Traktanden zu den Sitzungen ein. Allfällige Unterlagen werden der Einladung beigelegt
-oder zur Einsicht aufgelegt.
-3 Zu den Sitzungen der Richterkonferenz können bei Bedarf weitere interne oder externe Personen mit
+Sie erarbeitet die jährliche Ressourcenvereinbarung mit dem Obergericht.
 
-beratender Stimme hinzugezogen werden.
+5
+
+Sie ist zuständig für den Erlass und die Änderung dieses Geschäftsreglements, unter Vorbehalt der Genehmigung durch das Obergericht.
+6
+
+Sie beschliesst über die Geschäftszuteilung.
+
+7
+
+Sie nimmt Kenntnis von den Besprechungen, welche die Geschäftsleiterin
+oder der Geschäftsleiter mit der Geschäftsleitung des Regionalgerichts BernMittelland durchgeführt hat.
+8
+
+Sie legt für die Geschäftsleiterin oder den Geschäftsleiter und ihre oder seine
+Stellvertreterinnen oder Stellvertreter die Entlastung von den Aufgaben in der
+Rechtsprechung fest.
 Art. 5
-Beschlussfassung
-1 Die Richterkonferenz beschliesst mit der absoluten Mehrheit der abgegebenen Stimmen. Damit ein
+Einberufung
+1
+Die Richterkonferenz wird von der Geschäftsleiterin oder dem Geschäftsleiter
+einberufen, sobald ein Geschäft zur Beurteilung ansteht. Die Richterkonferenz
+tagt mindestens vierteljährlich.
 
-Beschluss gültig zustande kommt, müssen mehr als die Hälfte aller Mitglieder an der Sitzung teilnehmen.
-2 Bei Stimmengleichheit ist die Stimme der Geschäftsleiterin bzw. des Geschäftsleiters ausschlaggebend.
-3 Zirkulationsbeschlüsse sind zulässig.
-4 Über die Sitzungen wird ein Protokoll geführt.
+3
 
+162.511
+
+2
+
+Jedes Mitglied der Richterkonferenz kann die Einberufung einer Sitzung oder
+die Traktandierung eines Geschäfts verlangen. Eingesetzte ausserordentliche
+Richterinnen und Richter können ab Amtsantritt die Traktandierung eines Geschäfts verlangen.
+3
+
+Die Geschäftsleiterin oder der Geschäftsleiter lädt die Mitglieder der Richterkonferenz spätestens fünf Tage vor dem Sitzungstag schriftlich oder per E-Mail
+und unter Angabe der Traktanden zu den Sitzungen ein. Allfällige Unterlagen
+werden der Einladung beigelegt oder zur Einsicht aufgelegt. Eine kurzfristigere
+Einladung ist mit dem Einverständnis aller Mitglieder der Richterkonferenz oder
+bei offensichtlicher Dringlichkeit möglich.
+4
+
+Eine Vertreterin oder ein Vertreter der Gerichtsschreiberinnen und Gerichtsschreiber nimmt in der Regel an den Sitzungen teil. Die Gerichtsschreiberinnen
+und Gerichtsschreiber bestimmen ihre Vertreterin oder ihren Vertreter selbst.
+Diese oder dieser führt das Protokoll der Richterkonferenz.
+5
+
+Zu den Sitzungen der Richterkonferenz können bei Bedarf weitere interne
+oder externe Personen mit beratender Stimme hinzugezogen werden.
 Art. 6
-Information
-1 Die Richterkonferenz informiert das Personal in geeigneter Form über ihre Tätigkeit.
-2 Das Personal kann mit Protokollauszügen bedient werden.
+Beschlussfassung
+1
+Die Richterkonferenz beschliesst mit der absoluten Mehrheit der abgegebenen Stimmen. Damit ein Beschluss gültig zustande kommt, muss die Geschäftsleiterin oder der Geschäftsleiter und insgesamt mehr als die Hälfte aller
+Mitglieder an der Sitzung teilnehmen. In dringlichen Angelegenheiten kann ausnahmsweise in Abwesenheit der Geschäftsleiterin oder des Geschäftsleiters
+beschlossen werden.
+2
 
+Bei Stimmengleichheit ist die Stimme der Geschäftsleiterin bzw. des Geschäftsleiters ausschlaggebend, bei Wahlen entscheidet das Los.
+3
+
+Zirkulationsbeschlüsse sind zulässig.
+
+2.2 Geschäftsleiterin oder Geschäftsleiter
 Art. 7
-Geschäftsleiterin oder Geschäftsleiter
-1 Die Richterkonferenz schlägt dem Obergericht eine Jugendgerichtspräsidentin oder einen
-
-Jugendgerichtspräsidenten als Geschäftsleiterin oder Geschäftsleiter für eine Dauer von drei Jahren zur
-Wahl vor (Art. 39 Abs. 2 Bst. e GSOG).
-2 Ihr oder ihm obliegen folgende Aufgaben:
-
+Aufgaben
+1
+Die Geschäftsleiterin oder der Geschäftsleiter sorgt für den ordnungsgemässen Geschäftsgang des Jugendgerichts. Ihr oder ihm obliegen insbesondere
+folgende Aufgaben:
 a
+b
 
 die Einberufung und Leitung der Sitzungen der Richterkonferenz,
+die Vertretung des Jugendgerichts gegenüber den Regionalgerichten,
+dem Obergericht und der Jugendanwaltschaft,
 
-b
+162.511
 
-die Vertretung des Jugendgerichts gegenüber den Regionalgerichten, dem Obergericht und der
-Jugendanwaltschaft,
+4
 
 c
+d
+e
 
 die Vertretung des Jugendgerichts gegen aussen,
-
-d
-
-die Führung der Jahresgespräche mit den Richterinnen und Richtern.
-
-3 Die Geschäftsleiterin oder der Geschäftsleiter sorgt für den Informationsfluss.
-4 Sie oder er kann durch ein anderes Mitglied der Richterkonferenz vertreten werden. Jedes Mitglied ist
-
-für die Richterkonferenz einzeln zeichnungsberechtigt.
+die Führung der Jahresgespräche mit den Richterinnen und Richtern,
+die Anstellung und Führung der Gerichtsschreiberinnen und Gerichtsschreiber sowie des Sekretariatspersonals,
+f
+den Entscheid über die Aushilfe von Richterinnen und Richtern in anderen
+Gerichtsbehörden, insbesondere den Regionalgerichten,
+g
+den Einsatz von Aushilfen aus anderen Behörden,
+h
+die Festlegung der Grundsätze betreffend Registratur, Dossierführung und
+Archivierung,
+i
+die Gewährleistung einer den Bedürfnissen angepassten Weiterbildung.
+2
+Sie oder er sorgt für den Informationsfluss. Insbesondere informiert sie oder
+er die gewählten Gerichtspräsidentinnen und Gerichtspräsidenten sowie bei
+Bedarf die ausserordentlichen Richterinnen und Richter, die Fachrichterinnen
+und Fachrichter sowie das Personal in geeigneter Form über ihre oder seine
+Tätigkeit sowie die Ergebnisse der Richterkonferenz.
 Art. 8
-Finanzkompetenzen
-1 Die Geschäftsleiterin oder der Geschäftsleiter entscheidet über Ausgaben bis zu einer Höhe von 3000
+Stellvertreterinnen oder Stellvertreter
+1
+Die Stellvertreterinnen und Stellvertreter der Geschäftsleiterin oder des Geschäftsleiters vertreten und unterstützen diese oder diesen bei der Aufgabenerfüllung.
 
-Franken in eigener Kompetenz.
-2 Höhere Ausgaben sind unter Vorbehalt der Kompetenzen des Obergerichts durch die Richterkonferenz
-
-zu beschliessen.
-3. Richterinnen und Richter
+2.3 Ressourcen
 Art. 9
+1
+Die oder der Ressourcenverantwortliche des Regionalgerichts Bern-Mittelland
+nimmt auch die entsprechenden Aufgaben für das Jugendgericht wahr. Einzelheiten regelt eine Vereinbarung zwischen der Geschäftsleiterin oder dem Geschäftsleiter des Jugendgerichts und der Geschäftsleitung des Regionalgerichts Bern-Mittelland.
+
+2.4 Unterschrift und Protokolle
+Art. 10
+Unterschrift
+1
+Bei Geschäften, die in die Zuständigkeit der Richterkonferenz fallen, zeichnen
+die Geschäftsleiterin oder der Geschäftsleiter sowie eine Stellvertreterin oder
+ein Stellvertreter gemeinsam.
+2
+
+Im Übrigen zeichnet die Geschäftsleiterin oder der Geschäftsleiter alleine.
+Eine Delegation ist möglich.
+3
+
+Vorbehalten bleiben andere anwendbare Bestimmungen.
+
+5
+
+162.511
+
+Art. 11
+Protokolle
+1
+Über die Sitzungen der Richterkonferenz wird ein Protokoll geführt.
+
+2.5 Finanzkompetenzen
+Art. 12
+1
+Die Geschäftsleiterin oder der Geschäftsleiter entscheidet über Ausgaben bis
+zu einer Höhe von 3000 Franken in eigener Kompetenz.
+2
+
+Höhere Ausgaben sind unter Vorbehalt der Kompetenzen des Obergerichts
+durch die Richterkonferenz zu beschliessen.
+
+3 Richterinnen und Richter
+Art. 13
 Richterinnen und Richter
+1
 Am Jugendgericht sind tätig:
 a
-
-die ordentlich gewählten Jugendgerichtspräsidentinnen und Jugendgerichtspräsidenten,
-
 b
-
-die ordentlich gewählten Fachrichterinnen und Fachrichter,
-
 c
 
-die vom Obergericht eingesetzten ausserordentlichen Richterinnen und Richter.
+die ordentlich gewählten Jugendgerichtspräsidentinnen und Jugendgerichtspräsidenten,
+die ordentlich gewählten Fachrichterinnen und Fachrichter,
+die vom Obergericht eingesetzten ausserordentlichen Richterinnen und
+Richter (Art. 26 Abs. 1 GSOG).
 
-Art. 10
-Aufgaben
-1 Die Richterinnen und Richter sorgen für eine qualitativ hochwertige und effiziente Rechtsprechung.
-2 Sie erfüllen weitere, ihnen in der Gesetzgebung übertragene Aufgaben, namentlich im Bereich der
-
-Gerichtsverwaltung.
-Art. 11
-Beschäftigungsgrad
-Der Beschäftigungsgrad der gewählten Richterinnen und Richter wird bei der Wahl durch den Grossen
-Rat festgesetzt. Über Änderungen des Beschäftigungsgrads während der Amtsdauer entscheidet die
-Geschäftsleitung des Obergerichts. Es besteht kein Anspruch auf Änderung des Beschäftigungsgrads.
-Art. 12
-Nebenbeschäftigungen und öffentliche Ämter
-Gesuche um Bewilligung von Nebenbeschäftigungen oder von öffentlichen Ämtern sind in der nötigen
-Form der Geschäftsleitung des Obergerichts einzureichen. Sie müssen alle notwendigen Angaben über
-die Nebenbeschäftigung oder das öffentliche Amt enthalten (Formular), namentlich auch über den
-Zeitaufwand, der voraussichtlich damit verbunden sein wird.
-4. Gerichtsbetrieb
-Art. 13
-Sicherheit und Datenschutz
-1 Die Richterkonferenz ist befugt, Anordnungen zum Schutz von Personen und Sachwerten zu erlassen,
-
-insbesondere generelle Eingangskontrollen zum Gebäude und zu den Gerichtssälen anzuordnen,
-Personen- und Gepäckkontrollen zu veranlassen sowie Personen aus dem Gebäude zu weisen.
-2 Im Einzelfall können Sicherheitsmassnahmen auch durch die jeweilige Verfahrensleitung angeordnet
-
-werden, soweit möglich in Absprache mit der Richterkonferenz.
-3 Die Richterkonferenz sorgt für die Umsetzung der Datenschutzgesetzgebung, soweit diese anwendbar
-
-ist. Sie ist befugt, zur Sicherung der elektronischen Daten Zugangsbeschränkungen und Weisungen zu
-erlassen.
 Art. 14
-Amtsgeheimnis
-1 Alle Mitarbeiterinnen und Mitarbeiter sind zur Verschwiegenheit verpflichtet bezüglich Tatsachen, von
+Aufgaben
+1
+Die Richterinnen und Richter sorgen für eine qualitativ hochwertige und effiziente Rechtsprechung.
+2
 
-denen sie in der Ausübung ihrer dienstlichen Tätigkeit am Jugendgericht Kenntnis erhalten.
-2 Das Amtsgeheimnis gilt auch für Sachverständige, Dolmetscherinnen und Dolmetscher sowie weitere
-
-Mitwirkende. Diese sind durch die Verfahrensleitung auf die Schweigepflicht und die strafrechtlichen
-Folgen bei deren Verletzung aufmerksam zu machen.
-3 Die Geschäftsleitung des Obergerichts entscheidet über die Entbindung vom Amtsgeheimnis für das
-
-Zeugnis vor Gericht.
-4 Im Übrigen gelten die Regelungen über die Aktenherausgabe und -einsicht.
-
+Sie erfüllen weitere, ihnen in der Gesetzgebung übertragene Aufgaben, namentlich im Bereich der Gerichtsverwaltung.
 Art. 15
-Kleidung
-Zu den öffentlichen Sitzungen des Gerichts erscheinen die Richterinnen und Richter, die
-Gerichtsschreiberinnen und Gerichtsschreiber sowie die anwaltlichen Vertreterinnen und Vertreter der
-Parteien in schicklicher Kleidung.
-5. Konfliktregelung
+Beschäftigungsgrad
+1
+Der Beschäftigungsgrad der gewählten Richterinnen und Richter wird bei der
+Wahl durch den Grossen Rat festgesetzt. Über Änderungen des Beschäftigungsgrads während der Amtsdauer entscheidet die Geschäftsleitung des
+Obergerichts. Es besteht kein Anspruch auf Änderung des Beschäftigungsgrads.
 Art. 16
+Nebenbeschäftigungen und öffentliche Ämter
+1
+Gesuche um Bewilligung von Nebenbeschäftigungen oder von öffentlichen
+Ämtern sind bei der Geschäftsleiterin oder dem Geschäftsleiter einzureichen.
+Diese oder dieser übermittelt es zusammen mit ihren oder seinen Bemerkungen und einem allfälligen Antrag an die Geschäftsleitung des Obergerichts.
 
-1 Konflikte zwischen Richterinnen und Richtern werden nach Möglichkeit gerichtsintern beigelegt.
-2 Die Beteiligten sind verpflichtet, zunächst das Gespräch unter sich und sodann innerhalb der
+162.511
 
-Richterkonferenz zu suchen, dabei stehen ihnen die vom Kanton angebotenen Möglichkeiten zur
-Verfügung.
-3 Führen diese Gespräche nicht zu einer Einigung und scheitern Versuche zur Beilegung des Konflikts, so
+6
 
-informiert die Richterkonferenz das Obergericht, wenn es sich um eine Angelegenheit handelt, die im
-Rahmen der Aufsicht von Bedeutung sein kann.
-6. Schlussbestimmungen
+2
+
+Das Gesuch muss alle notwendigen Angaben über die Nebenbeschäftigung
+oder das öffentliche Amt enthalten (Formular), namentlich auch über den Zeitaufwand, der voraussichtlich damit verbunden sein wird.
+
+4 Gerichtsbetrieb
 Art. 17
-1 Dieses Reglement tritt am 1. Januar 2011 in Kraft.
-2 Es wird in die Bernische Amtliche Gesetzessammlung aufgenommen.
+Sicherheit und Datenschutz
+1
+Die Geschäftsleiterin oder der Geschäftsleiter ist befugt, Anordnungen zum
+Schutz von Personen und Sachwerten zu erlassen, insbesondere generelle
+Eingangskontrollen zum Gebäude und zu den Gerichtssälen anzuordnen, Personen- und Gepäckkontrollen zu veranlassen sowie Personen aus dem Gebäude zu weisen.
+2
 
-Bern, 2. November 2010
+Im Einzelfall können Sicherheitsmassnahmen auch durch die jeweilige Verfahrensleitung angeordnet werden, soweit möglich in Absprache mit der Geschäftsleiterin oder dem Geschäftsleiter.
+3
+
+Die Geschäftsleiterin oder der Geschäftsleiter sorgt für die Umsetzung der
+Datenschutzgesetzgebung, soweit diese anwendbar ist. Sie ist befugt, zur Sicherung der elektronischen Daten Zugangsbeschränkungen und Weisungen zu
+erlassen.
+4
+
+Im Übrigen gelten die Regelungen über die Aktenherausgabe und -einsicht.
+
+Art. 18
+Amtsgeheimnis
+1
+Alle Mitarbeiterinnen und Mitarbeiter sind zur Verschwiegenheit verpflichtet
+bezüglich Tatsachen, von denen sie in der Ausübung ihrer dienstlichen Tätigkeit am Jugendgericht Kenntnis erhalten.
+2
+
+Das Amtsgeheimnis gilt auch für Sachverständige, Dolmetscherinnen und
+Dolmetscher sowie weitere Mitwirkende. Diese sind durch die Verfahrensleitung auf die Schweigepflicht und die strafrechtlichen Folgen bei deren Verletzung aufmerksam zu machen.
+3
+
+Die Geschäftsleitung des Obergerichts entscheidet über die Entbindung vom
+Amtsgeheimnis für das Zeugnis vor Gericht.
+Art. 19
+Kleidung
+1
+Zu den öffentlichen Sitzungen des Gerichts erscheinen die Richterinnen und
+Richter, die Gerichtsschreiberinnen und Gerichtsschreiber sowie die Vertreterinnen und Vertreter der Parteien in schicklicher Kleidung.
+
+7
+
+162.511
+
+5 Konfliktregelung
+Art. 20
+1
+Konflikte zwischen Richterinnen und Richtern werden nach Möglichkeit gerichtsintern beigelegt.
+2
+
+Die Beteiligten sind verpflichtet, zunächst das Gespräch unter sich zu suchen.
+
+3
+
+Kann keine Einigung erzielt werden, wird die Angelegenheit der Richterkonferenz unterbreitet. Diese trifft geeignete Massnahmen. Sie kann das Obergericht
+einbeziehen.
+4
+
+Handelt es sich um eine Angelegenheit, die im Rahmen der Aufsicht von Bedeutung sein kann, so informiert die Geschäftsleiterin oder der Geschäftsleiter
+das Obergericht.
+
+6 Schlussbestimmungen
+Art. 21
+1
+Das Geschäftsreglement des Jugendgerichts vom 2. November 2010 (GeschR JG) (BSG 162.511) wird aufgehoben.
+Art. 22
+1
+Dieses Reglement tritt am 1. September 2013 in Kraft.
+2
+
+Es wird in die Bernische Amtliche Gesetzessammlung aufgenommen.
+
+Bern, 7. Mai 2013
+
 Im Namen des Jugendgerichts
 Die Geschäftsleiterin: Strasser
-Von der Geschäftsleitung des Obergerichts genehmigt am 18. November 2010.
-Anhang
-2.11.2010 R
-BAG 11–78, in Kraft am 1. 1. 2011
+Die stellvertretende Geschäftsleiterin: Ringgenberg
+
+Von der Geschäftsleitung des Obergerichts genehmigt am 25. Juni 2013.
+
+162.511
+
+8
+
+Änderungstabelle - nach Beschluss
+Beschluss
+07.05.2013
+
+Inkrafttreten
+01.09.2013
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+13-60
+
+9
+
+162.511
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+
+Beschluss
+07.05.2013
+
+Inkrafttreten
+01.09.2013
+
+Änderung
+Erstfassung
+
+BAG-Fundstelle
+13-60
