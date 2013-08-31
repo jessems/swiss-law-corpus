@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "de"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/111092/de"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/111104/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -541,6 +541,10 @@ dazugehörenden Werkhöfe sowie dasjenige für die Bauten an kantonseigenen Gew�
 4 Das Amt für Wasser und Abfall [Fassung vom 29. 10. 2008] führt das Inventar der sich im Eigentum des Kantons befindlichen
 
 Liegenschaften aus der Juragewässerkorrektur.
+
+5 Das Strassenverkehrs- und Schifffahrtsamt führt das Inventar der Schiffsliegeplätze im Eigentum des Kantons, die von ihm an D
+
+vermietet werden. [Eingefügt am 5. 6. 2013]
 Art. 63
 Weisungen
 Die Finanzdirektion kann weiter gehende Weisungen über die Inventarisierung erlassen.
@@ -609,8 +613,8 @@ gegenüber.
 Art. 68
 Kosten
 Die Kosten entsprechen dem objektiven Wert aller verbrauchten bzw. in Anspruch genommenen Güter und Dienstleistungen für
-Erstellung der betrieblichen Leistungen.
 
+Erstellung der betrieblichen Leistungen.
 Art. 69
 Erlöse
 
@@ -669,8 +673,8 @@ Art. 77
 Materielle Enteignungen
 Die materiellen Enteignungen werden höchstens zum Anschaffungs- oder Herstellungswert bewertet.
 Art. 78
-Liegenschaften
 
+Liegenschaften
 Liegenschaften werden höchstens zum Verkehrswert bewertet.
 Art. 79
 Immaterielle Anlagewerte
@@ -2388,3 +2392,5 @@ BAG 10–108, in Kraft am 1. 1. 2011
 
 20.2.2013 V
 BAG 13–16, in Kraft am 1. 5. 2013
+5.6.2013 V
+Schiffsliegeplatzverordnung, BAG 13–53 (Art. 17), in Kraft am 1. 9. 2013
