@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "171.01"
 title: "LOI sur le Grand Conseil"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/101321/fr"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/101345/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19728"
 format: "pdf"
 ---
 
-Adopté le 08.05.2007, entrée en vigueur le 01.07.2007 - Etat au 01.07.2012 (en vigueur)
+Adopté le 08.05.2007, entrée en vigueur le 01.07.2007 - Etat au 01.01.2014 (en vigueur)
 
 LOI
 sur le Grand Conseil
@@ -538,10 +538,13 @@ vacance, un successeur est désigné jusqu'à la fin de la période en cours.
 La désignation est nominative et intervient à la majorité absolue au premier tour, relative, au second.
 
 Art. 31
-Statut du secrétaire général 7
+Statut du secrétaire général 7, 11
 1
 La loi sur le personnel Aest applicable par analogie au secrétaire général du Grand Conseil, sous réserve des dispositions
 particulières prévues par la présente loi.
+2
+
+La rémunération du secrétaire général du Grand Conseil est fixée par voie de décretA.
 
 SECTION IV
 
@@ -622,15 +625,15 @@ Crédits supplémentaires au budget du Grand Conseil
 1
 Les dispositions de la loi sur les finances Arelatives aux crédits supplémentaires s'appliquent à ceux relatifs au budget du
 Grand Conseil, sous réserve des alinéas 2 et 3 ci-dessous.
-2
-
-Toute demande de crédit supplémentaire au budget du Grand Conseil est élaborée et traitée conformément à l'article 35,
-alinéas 3 et 4 de la présente loi.
 
 171.01
 
 Parlement
 
+2
+
+Toute demande de crédit supplémentaire au budget du Grand Conseil est élaborée et traitée conformément à l'article 35,
+alinéas 3 et 4 de la présente loi.
 3
 
 Lorsque le crédit supplémentaire est compensé, il est octroyé par le Bureau si le montant est inférieur ou égal à un million
@@ -717,17 +720,17 @@ Observations d'un député
 1
 Tout député peut adresser ses observations par écrit à une commission. Le président de la commission en donne
 connaissance aux membres et le signale dans son rapport.
+
+171.01
+
+L. Grand Conseil
+
 Art. 43
 Participation du Conseil d'Etat et du chancelier d'Etat
 1
 Sous réserve de dispositions particulières ci-après, les membres du Conseil d'Etat assistent, à titre consultatif, aux séances
 des commissions traitant d'objets relevant de leur département ; ils peuvent être accompagnés par des collaborateurs de
 l'administration. Le chancelier d'Etat peut également assister aux séances.
-
-171.01
-
-L. Grand Conseil
-
 2
 
 Avec l'accord préalable du président de la commission, un membre du Conseil d'Etat peut déléguer un collaborateur de
@@ -821,6 +824,11 @@ de la compétence de cette dernière en vertu de la loi sur les finances.
 
 A leur demande, les membres du Conseil d'Etat peuvent être présents lors de la discussion du budget, des comptes et des
 crédits supplémentaires de leur département.
+
+171.01
+
+Parlement
+
 3
 
 Avant les délibérations finales sur les recommandations de la commission et les votes y relatifs, la commission peut
@@ -829,12 +837,8 @@ demander à siéger temporairement hors la présence des membres du Conseil d'Et
 
 L'article 43 est applicable aux autres objets traités par la Commission des finances.
 
-171.01
-
-Parlement
-
 Art. 50
-Droit à l'information et moyens7
+Droit à l'information et moyens7, 10
 1
 Les commissions en matière de gestion et de finances ont le droit, dans le cadre de leur mandat, de procéder à toutes les
 investigations, et notamment aux auditions, qu'elles jugent utiles.
@@ -916,6 +920,10 @@ au Conseil d'Etat d'en prendre connaissance et d'adresser aux députés ses rép
 délais permettant à ces derniers d'en prendre connaissance et de les traiter lors des séances des groupes
 politiques.
 
+171.01
+
+L. Grand Conseil
+
 2
 
 Les commissions en matière de gestion et de finances établissent également des rapports spécifiques chaque fois que le
@@ -925,14 +933,10 @@ Grand Conseil leur confie des mandats particuliers dans le cadre de leur mission
 Elles peuvent établir de tels rapports de leur propre initiative dans le cadre de leur mission, après en avoir informé le
 Conseil d'Etat.
 
-171.01
-
-L. Grand Conseil
-
 Sous-section II
 Commission de gestion
 Art. 54
-Compétences6
+Compétences6, 10
 1
 La Commission de gestion :
 –
@@ -1013,6 +1017,10 @@ La Commission des finances informe régulièrement le Grand Conseil des décisio
 
 L'article 55 est applicable par analogie.
 
+171.01
+
+Parlement
+
 SECTION IIBIS
 
 COMMISSION DE HAUTE SURVEILLANCE 6
@@ -1025,10 +1033,6 @@ cantonal.
 2
 
 La commission est composée de 7 membres, sans suppléants.
-
-171.01
-
-Parlement
 
 3
 
@@ -1111,13 +1115,17 @@ En cas d'urgence, le Conseil d'Etat peut consulter le président et le vice-pré
 des affaires extérieures, qui exercent les compétences prévues à l'alinéa 2 du présent article. Ces derniers informent
 immédiatement la commission.
 4
+5
 
 Le Conseil d'Etat informe la commission de la suite donnée à ses prises de position.
 
-5
-
 La Convention relative à la participation des Parlements cantonaux dans le cadre de l'élaboration, de la ratification, de
 l'exécution et de la modification des conventions intercantonales et des traités des cantons avec l'étranger est réservée.
+
+171.01
+
+L. Grand Conseil
+
 Art. 62
 Ratification de traités et concordats
 1
@@ -1129,10 +1137,7 @@ En dérogation aux articles 61 et 62, le Bureau peut attribuer à une autre comm
 résultat de négociations ou de préaviser sur la ratification d'un traité ou d'un concordat, lorsque celui-ci soulève des
 questions particulières.
 
-171.01
 SECTION IVBIS
-
-L. Grand Conseil
 
 COMMISSION DES VISITEURS DU GRAND CONSEIL 8
 
@@ -1214,6 +1219,11 @@ observation qu'elle estime justifiée à l'autorité compétente.
 
 Si durant son activité, la commission découvre des éléments importants relevant du mandat de la commission de gestion
 du Grand Conseil, elle adresse des observations à cette dernière.
+
+171.01
+
+Parlement
+
 Art. 63f
 Visites régulières 8
 1
@@ -1225,11 +1235,6 @@ présente loi. Elle établit un programme de visites.
 La Direction du lieu de détention informe, au moins 5 jours à l'avance, les personnes privées de liberté de la visite de la
 commission en affichant dans l'établissement un avis de visite qui indique la date prévue et décrit les compétences de la
 commission.
-
-171.01
-
-Parlement
-
 3
 
 Lorsqu'elle s'apprête à visiter un établissement pénitentiaire concordataire situé dans un autre canton, la commission en
@@ -1309,6 +1314,10 @@ politiques.
 
 Elles traitent d'objets spécifiques qui ne sont pas transmis à des commissions thématiques ou de surveillance.
 
+171.01
+
+L. Grand Conseil
+
 3
 
 Elles sont convoquées par le premier membre désigné, qui fonctionne comme président rapporteur sauf décision contraire
@@ -1318,10 +1327,6 @@ Dissolution 7
 1
 Le mandat des commissions ad hoc cesse de plein droit dès que le Grand Conseil a statué définitivement sur l'objet dont
 elles étaient saisies.
-
-171.01
-
-L. Grand Conseil
 
 SECTION VI
 
@@ -1407,21 +1412,22 @@ a.
 b.
 c.
 
-d.
-e.
-
 demander des renseignements écrits ou oraux à des services administratifs, des membres des autorités, des
 collaborateurs et collaboratrices de l'administration cantonale et des particuliers ;
 ordonner l'audition formelle de témoins et entendre toute personne appelée à donner des renseignements ;
 exiger de chacun la production de documents qu'il détient, y compris les documents de l'administration
-cantonale et du Conseil d'Etat, quels qu'ils soient, ainsi que des dossiers administratifs des autorités judiciaires
-et du Ministère public ;
-faire appel à des experts ;
-procéder à des inspections des lieux.
 
 Parlement
 
 171.01
+
+d.
+e.
+
+cantonale et du Conseil d'Etat, quels qu'ils soient, ainsi que des dossiers administratifs des autorités judiciaires
+et du Ministère public ;
+faire appel à des experts ;
+procéder à des inspections des lieux.
 
 2
 
@@ -1499,6 +1505,11 @@ Anciens magistrats, collaborateurs et collaboratrices de l'Etat et judicaires
 1
 Les articles 72, lettre a), 73, alinéa 2, 76, alinéa 1 et 77, alinéa 1 s'appliquent également aux anciens magistrats,
 collaborateurs et collaboratrices de l'Etat et collaborateurs et collaboratrices judiciaires.
+
+171.01
+
+L. Grand Conseil
+
 Art. 79
 Droits du Conseil d'Etat
 1
@@ -1507,10 +1518,6 @@ est réservé.
 2
 
 Il a le droit de s'exprimer sur les conclusions de l'enquête devant la commission et dans un rapport au Grand Conseil.
-
-171.01
-
-L. Grand Conseil
 
 Art. 80
 Fin des travaux
@@ -1602,6 +1609,10 @@ Art. 88
 
 L'exercice du droit de vote appartient à chaque député et ne peut être délégué.
 
+171.01
+
+Parlement
+
 Art. 89
 Quorum
 1
@@ -1611,11 +1622,6 @@ Art. 90
 Mode de discussion
 1
 La discussion est organisée par le président.
-
-171.01
-
-Parlement
-
 2
 
 Une fois la discussion ouverte, la parole est en principe accordée dans l'ordre des demandes, un orateur ne pouvant
@@ -1707,6 +1713,10 @@ La discussion étant close, le président propose l'ordre dans lequel il entend 
 
 En cas d'opposition, l'assemblée décide.
 
+171.01
+
+L. Grand Conseil
+
 3
 
 Dans tous les cas, les sous-amendements sont mis aux voix en premier lieu, puis les amendements, les uns, le cas échéant,
@@ -1719,11 +1729,6 @@ Art. 98
 Vote nominal
 1
 Avant ou immédiatement après une votation, un député appuyé par vingt membres peut demander un vote nominal.
-
-171.01
-
-L. Grand Conseil
-
 Art. 99
 Vote au scrutin secret
 1
@@ -1804,13 +1809,17 @@ Décision sur la grâce
 Après avoir pris connaissance du rapport de la commission, le Grand Conseil vote immédiatement, sans discussion, au
 scrutin secret, sur la proposition de la commission.
 2
+3
 
 S'il y a des propositions divergentes sur l'étendue de la grâce, il est d'abord voté sur le principe de la grâce.
 
-3
-
 Si le Grand Conseil repousse la proposition négative de la commission, alors que le Conseil d'Etat avait préavisé en faveur
 de la grâce, celle-ci est considérée comme accordée dans le sens du projet de décret du Conseil d'Etat.
+
+171.01
+
+Parlement
+
 4
 
 Si le Grand Conseil rejette la proposition négative de la commission, conforme au préavis du Conseil d'Etat, le cas est
@@ -1826,11 +1835,6 @@ Pétitions : principes
 1
 Le Grand Conseil examine les pétitions qui lui sont adressées ; il est tenu d'y répondre (art. 31 Cst-VD A). Les pétitions
 sont traitées conformément aux dispositions qui suivent.
-
-171.01
-
-Parlement
-
 2
 
 L'indépendance des jugements est réservée.
@@ -1909,13 +1913,18 @@ Les interventions parlementaires, déposées auprès du président du Grand Cons
 –
 –
 –
-–
-–
 
 les questions, qui portent sur une compétence propre ou déléguée du Conseil d'Etat ;
 les interpellations et les déterminations, qui portent sur une compétence propre ou déléguée du Conseil d'Etat ;
 les postulats, qui portent sur une compétence propre ou déléguée du Conseil d'Etat ;
 les motions, qui touchent à une compétence propre du Grand Conseil ;
+
+171.01
+–
+–
+
+L. Grand Conseil
+
 les initiatives, qui touchent à une compétence propre du Grand Conseil ;
 les résolutions.
 
@@ -1929,11 +1938,7 @@ Contrôle par le Bureau
 1
 Le Bureau examine la recevabilité des interventions d'un point de vue légal et formel et le cas échéant, les renvoie à leurs
 auteurs.
-
-171.01
 2
-
-L. Grand Conseil
 
 Si après discussion avec l'auteur une divergence subsiste, le Grand Conseil statue souverainement.
 
@@ -2017,22 +2022,24 @@ demande, le développement consiste alors en une brève présentation des élém
 Le Conseil d'Etat y répond dans un délai de trois mois au plus tard ; est réservée la réponse donnée séance tenante et qui
 est lue. La parole est donnée à l'auteur puis la discussion est ouverte. Si l'interpellateur est d'accord, la réponse est tenue
 pour définitive.
+
+171.01
+
+Parlement
+
 Art. 117
 Détermination ensuite d'une interpellation
 1
 L'auteur de l'interpellation ou tout député peut proposer à l'assemblée l'adoption d'une détermination. Celle-ci consiste en
 une déclaration ou en un voeu à l'attention du Conseil d'Etat et n'a pas d'effet contraignant.
 2
-3
 
 Elle est immédiatement mise en discussion.
 
+3
+
 Si la détermination est adoptée et consiste en un voeu, le Conseil d'Etat informe le Grand Conseil dans un délai de trois
 mois de la suite qui lui a été donnée.
-
-171.01
-
-Parlement
 
 SECTION V
 
@@ -2128,6 +2135,10 @@ c.
 à la non-prise en considération ;
 à la transformation de la motion en postulat.
 
+171.01
+
+L. Grand Conseil
+
 3
 
 Si l'auteur de la motion a requis son traitement par une commission parlementaire, la commission doit, si elle conclut à la
@@ -2142,11 +2153,6 @@ considération, transformer une motion en un postulat.
 
 Une telle transformation est subordonnée à l'accord de l'auteur de la motion lorsqu'elle précède le renvoi en commission
 pour examen ou le renvoi direct au Conseil d'Etat ou à titre exceptionnel à une commission après sa prise en considération.
-
-171.01
-
-L. Grand Conseil
-
 3
 
 L'auteur de la motion peut transformer celle-ci en un postulat jusqu'à la décision sur la prise en considération. Toutefois,
@@ -2226,19 +2232,25 @@ L'initiative ne peut être transformée en postulat.
 
 En cas de prise en considération, le Grand Conseil ne peut renvoyer l'initiative à une commission.
 
+171.01
+
+Parlement
+
 Art. 129 7
 
 …
+
+Art. 130
 
 7
 
 …
 
-Art. 131 7
+Art. 131
+
+7
 
 …
-
-Art. 130
 
 Art. 132
 Effet de la prise en considération 7
@@ -2252,10 +2264,6 @@ amendements.
 3
 
 L'initiative et le préavis du Conseil d'Etat sont soumis à une commission qui rapporte au Grand Conseil.
-
-171.01
-
-Parlement
 
 4
 
@@ -2334,6 +2342,11 @@ loi.
 
 Il a le droit de retirer jusqu'au vote définitif un projet ou un contre-projet présenté par lui. Il a aussi le droit de proposer
 des amendements et sous-amendements en séance plénière.
+
+171.01
+
+L. Grand Conseil
+
 5
 
 Sous réserve de l'article 84, alinéa 2 de la présente loi, l'ordre du jour du Grand Conseil n'est pas modifié suite à l'absence
@@ -2356,15 +2369,10 @@ Documents émanant du Conseil d'Etat
 1
 Sauf cas exceptionnels ou urgents admis par le Bureau, le Conseil d'Etat remet au Grand Conseil :
 –
+–
+–
 
 ses projets de lois et de décrets ainsi que ses rapports ou tout autre document analogue quatre semaines au
-
-171.01
-–
-–
-
-L. Grand Conseil
-
 moins avant la première séance de la commission, au cours de laquelle ils seront examinés ;
 les textes des réponses du Conseil d'Etat aux interpellations au moins 15 jours avant la séance au cours de
 laquelle il en sera délibéré ;
@@ -2432,6 +2440,11 @@ Art. 145
 Police de la salle et de la tribune
 1
 Le président exerce la police de la salle et rappelle, si nécessaire, le public à l'ordre.
+
+171.01
+
+Parlement
+
 2
 
 Il fait expulser, après les avoir avertis, ceux qui se comportent de façon inconvenante ou outrageante, ou ceux qui
@@ -2450,10 +2463,6 @@ Art. 147
 Séances de commissions
 1
 Les séances des commissions ne sont pas publiques.
-
-171.01
-
-Parlement
 
 Chapitre XI
 
@@ -2526,8 +2535,11 @@ Le Secrétariat général veille à l'organisation et au classement des dossiers
 
 Il prend les dispositions utiles s'agissant des documents confidentiels.
 
+171.01
 Chapitre XII
 SECTION I
+
+L. Grand Conseil
 
 Elections
 ELECTIONS JUDICIAIRES
@@ -2553,11 +2565,6 @@ repourvus par élection complémentaire.
 
 Il n'y a qu'un seul tour de scrutin. Le candidat qui a recueilli plus de la moitié des suffrages valables est élu. Celui qui n'a
 pas recueilli cette majorité peut être candidat à l'élection complémentaire subséquente.
-
-171.01
-
-L. Grand Conseil
-
 Art. 155
 Election complémentaire 7
 1
@@ -2611,9 +2618,9 @@ qu'un extrait des poursuites et actes de défauts de biens.
 
 Les dossiers sont remis à la Commission de présentation, puis tenus à disposition des députés.
 
-ELECTION DU PROCUREUR GÉNÉRAL 3
-
 SECTION IBIS
+
+ELECTION DU PROCUREUR GÉNÉRAL 3
 
 Art. 156a
 Procureur général 3
@@ -2635,6 +2642,10 @@ Le Grand Conseil élit pour six ans les membres de la Cour des comptes, sur pré
 
 Les articles 154 à 156 sont pour le surplus applicables par analogie à l'élection des membres de la Cour des comptes.
 
+171.01
+
+Parlement
+
 3
 
 …
@@ -2654,7 +2665,6 @@ Art. 158 7
 Art. 159 7
 
 …
-
 SECTION IIBIS
 
 ELECTION DES ASSESSEURS 7
@@ -2665,10 +2675,6 @@ Art. 159a 7
 Les articles 154 à 156 sont applicables par analogie à l'élection des assesseurs à la Cour de droit administratif et public
 ainsi qu'à la Cour des assurances sociales du Tribunal cantonal ; le préavis des experts de la Commission de présentation
 n'est toutefois pas requis.
-
-171.01
-
-Parlement
 
 SECTION III
 
@@ -2746,6 +2752,10 @@ est publié.
 
 Les articles 92 et suivants sont applicables par analogie.
 
+171.01
+
+L. Grand Conseil
+
 Art. 166
 Généralisation des commissions thématiques
 1
@@ -2764,7 +2774,7 @@ lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la dat
 Entrée en vigueur : 01.07.2007
 
 en vigueur
-Etat au 01.07.2012
+Etat au 01.01.2014
 
 Tableau des modifications ( LGC )
 
@@ -3612,16 +3622,77 @@ Art.
 Alinéa(s)
 5,7
 
-54
-
-1
-
 En vigueur le
+31.12.2013
 
 Etat
 Modification
 
 historique
+
+54
+
+1
+
+31.12.2013
+
+Modification
+
+historique
+
+modif. en
+
+(RA/FAO 18.06.2013)
+
+171.01-11
+
+ev le 01.09.2013
+
+(RA/FAO 27.08.2013)
+
+bloc le 04.06.2013
+Actes liés
+Art.
+31
+
+171.01-12
+
+Alinéa(s)
+2
+
+En vigueur le
+
+modif. en
+
+Etat
+Introduction
+
+(RA/FAO 11.10.2013)
+
+historique
+
+ev le 31.12.2013
+
+(RA/FAO 24/27/31.12.2013)
+
+bloc le 24.09.2013
+Actes liés
+Les modiﬁcations 10 et 12 entrent en vigueur au 1er janvier 2014. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
+
+Art.
+
+Alinéa(s)
+
+En vigueur le
+
+Etat
+
+56a
+
+1
+
+01.01.2014
 
 Modification
 
@@ -3712,6 +3783,8 @@ Art. 31
 lien vers article
 
 Comm. A : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 172.31)
+Comm. A : Décret du 05.05.2009 ﬁxant la rémunération du secrétaire général du Grand Conseil pour la
+législature 2013-2017 (RSV 171.015)
 
 Art. 35
 
@@ -3766,6 +3839,7 @@ Art. 71
 lien vers article
 
 Comm. A : Loi du 20.09.2005 sur les finances (RSV 610.11)
+
 Comm. B : Loi du 28.10.2008 sur la procédure administrative ( RSV 173.36)
 
 Art. 74
