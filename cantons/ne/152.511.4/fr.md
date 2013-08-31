@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "152.511.4"
 title: "Règlement relatif aux obligations attachées à certaines fonctions de l'administration cantonale"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54141/fr"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/54143/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10177"
 format: "pdf"
 ---
@@ -19,8 +19,7 @@ relatif aux obligations attachées à certaines fonctions
 de l'administration cantonale
 
 Etat au
-er
-1 août 2013
+18 septembre 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur le statut de la fonction publique, du 28 juin 19951);
@@ -275,8 +274,7 @@ Préposé
 Substitut
 Huissier
 
-Service des établissements
-de détention
+Service pénitentiaire
 Chef du service
 Directeur d'établissement
 Surveillant principal
@@ -293,9 +291,9 @@ Pharmacien cantonal
 
 4
 
-Teneur selon A du 12 novembre 2008 (FO 2008 N° 52), A du 22 février 2010 (FO 2010 N° 8)
+Teneur selon A du 22 février 2010 (FO 2010 N° 8), A du 22 juin 2011 (FO 2011 N° 27) avec
 er
-et A du 22 juin 2011 (FO 2011 N° 27) avec effet au 1 juillet 2011
+effet au 1 juillet 2011 et A du 18 septembre 2013 (FO 2013 N° 39) avec effet immédiat
 
 152.511.4
 Exigence
