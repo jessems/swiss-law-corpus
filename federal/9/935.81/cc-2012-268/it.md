@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Legge federale del 18 marzo 2011 sulle professioni psicologiche (LPPsi)"
 short: "LPPsi"
 lang: "it"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20130401-it-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20130901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle professioni psicologiche
 935.81
 
 (LPPsi)
-del 18 marzo 2011 (Stato 1° aprile 2013)
+del 18 marzo 2011 (Stato 1° settembre 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1 e 97 capoverso 1 della Costituzione federale1;
@@ -217,15 +217,16 @@ psicologia riconosciuto conformemente alla presente legge.
 
 inoltre aver compiuto una formazione di base comprendente una prestazione di
 studio sufficiente in psicologia clinica e psicopatologia.
-3 L’ammissione non può essere subordinata all’appartenenza a un’associazione pro-
 
-fessionale.
 3
 
 935.81
 
 Servizi
 
+3 L’ammissione non può essere subordinata all’appartenenza a un’associazione pro-
+
+fessionale.
 4 Non sussiste alcun diritto a un posto di perfezionamento.
 
 Art. 8
@@ -297,7 +298,6 @@ professionale
 
 Il Consiglio federale disciplina il modo in cui il titolo federale di perfezionamento
 può essere utilizzato nella denominazione professionale. Sente dapprima la Commissione delle professioni psicologiche.
-
 4
 
 Professioni psicologiche. LF
@@ -477,7 +477,7 @@ intende esercitare.
 2 Non esercita la psicoterapia nel settore privato chi la esercita alle dipendenze di
 
 Cantoni o Comuni.
-Art. 23
+Art. 236
 
 Obbligo di annunciarsi
 
@@ -487,13 +487,14 @@ titolari di un’autorizzazione cantonale possono esercitare la psicoterapia nel
 settore privato sotto la propria responsabilità professionale in un altro Cantone senza
 chiederne l’autorizzazione per un periodo massimo di 90 giorni per anno civile. Le
 restrizioni e gli oneri legati all’autorizzazione di cui sono titolari si applicano pure a
-tale attività. Essi devono annunciarsi al competente servizio cantonale.
+tale attività. Essi devono annunciarsi all’autorità cantonale competente. Quest’ultima
+iscrive l’annuncio nel registro.
 
-2 I cittadini stranieri che, in virtù di un trattato internazionale, possono esercitare in
-Svizzera, senza autorizzazione, la psicoterapia nel settore privato sotto la propria
-responsabilità professionale durante un periodo massimo di 90 giorni per anno civile
-devono annunciarsi all’autorità cantonale competente. Il Consiglio federale determina, conformemente alle disposizioni del trattato internazionale, i certificati che
-queste persone devono presentare.
+6
+
+Nuovo testo giusta l’art. 8 n. 2 della LF del 14 dic. 2012 sull’obbligo di dichiarazione e
+sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni
+regolamentate, in vigore dal 1° set. 2013 (RU 2013 2417; FF 2012 3915).
 
 7
 
@@ -501,11 +502,16 @@ queste persone devono presentare.
 
 Servizi
 
-3 I fornitori di prestazioni di cui ai capoversi 1 e 2 possono esercitare la loro profes-
+2 I titolari di qualifiche professionali acquisite all’estero che possono avvalersi del-
 
-sione soltanto dopo che la competente autorità cantonale ha confermato l’adempimento delle relative condizioni.
-4 L’autorità cantonale iscrive l’annuncio nel registro.
-
+l’allegato III dell’Accordo del 21 giugno 19997 tra la Confederazione Svizzera, da
+una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
+circolazione delle persone o dell’allegato K della Convenzione del 4 gennaio 19608
+istitutiva dell’Associazione europea di libero scambio (AELS), possono esercitare
+senza autorizzazione la loro professione di psicoterapeuta in qualità di prestatori di
+servizi. Devono annunciarsi seguendo la procedura prevista dalla legge federale del
+14 dicembre 20129 sull’obbligo di dichiarazione e sulla verifica delle qualifiche
+professionali dei prestatori di servizi in professioni regolamentate. L’autorità cantonale competente iscrive l’annuncio nel registro.
 Art. 24
 
 Condizioni d’autorizzazione
@@ -547,15 +553,26 @@ Art. 27
 Obblighi professionali
 
 Chi esercita la psicoterapia nel settore privato sotto la propria responsabilità professionale deve osservare i seguenti obblighi professionali:
+a.
+
+7
+8
+9
 
 8
-
-a.
 
 esercitare la professione in modo accurato e coscienzioso; rispettare i limiti
 delle competenze acquisite nell’ambito della formazione e del perfezionamento;
 
+RS 0.142.112.681
+RS 0.632.31
+RS 935.01
+
+Professioni psicologiche. LF
+
 b.
+
+935.81
 
 approfondire, estendere e migliorare le proprie competenze mediante
 l’aggiornamento permanente;
@@ -572,11 +589,7 @@ e.
 
 osservare il segreto professionale conformemente alle prescrizioni pertinenti;
 
-Professioni psicologiche. LF
-
 f.
-
-935.81
 
 concludere un’assicurazione di responsabilità civile professionale commisurata al genere e all’entità dei rischi o fornire una garanzia finanziaria equivalente.
 
@@ -634,17 +647,19 @@ sono essere pronunciate soltanto le misure disciplinari previste nel capoverso 1
 3 Il divieto di esercitare la professione nel settore privato sotto la propria responsabi-
 
 lità professionale può essere cumulato con la multa.
+
+9
+
+935.81
+
+Servizi
+
 4 Durante il procedimento disciplinare, l’autorità di vigilanza può imporre restrizioni
 
 all’autorizzazione di esercitare la professione, vincolarla a oneri o sospenderla provvisoriamente.
 5 Sono fatte salve le disposizioni penali.
 
-9
-
-935.81
 Art. 31
-
-Servizi
 
 Procedimento disciplinare in un altro Cantone
 
@@ -675,7 +690,7 @@ l’autorità di vigilanza ha avuto conoscenza dei fatti contestati.
 2 Ogni
 
 atto d’inchiesta o atto processuale intrapreso dall’autorità di vigilanza,
-dall’autorità di perseguimento penale o dal giudice6 in merito ai fatti contestati
+dall’autorità di perseguimento penale o dal giudice10 in merito ai fatti contestati
 interrompe il decorso della prescrizione.
 
 3 Il perseguimento disciplinare si prescrive in ogni caso in dieci anni a decorrere dai
@@ -688,6 +703,16 @@ termine di prescrizione più lungo previsto dal diritto penale.
 zione qualora si tratti di valutare i rischi per la salute pubblica dovuti a una persona
 oggetto di un procedimento disciplinare.
 
+10
+
+10
+
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
+
+Professioni psicologiche. LF
+
+935.81
+
 Capitolo 6: Organizzazione
 Sezione 1: Accreditamento
 Art. 34
@@ -699,17 +724,7 @@ Autorità di accreditamento
 cicli di perfezionamento finalizzati all’ottenimento di un titolo federale di perfezionamento.
 2 Il DFI tiene l’elenco dei cicli di perfezionamento accreditati.
 
-6
-
-10
-
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl; RS 171.10).
-
-Professioni psicologiche. LF
-
 Art. 35
-
-935.81
 
 Organo di accreditamento
 
@@ -765,6 +780,11 @@ titoli federali di perfezionamento;
 f.
 
 riferire regolarmente al DFI.
+11
+
+935.81
+
+Servizi
 
 2 Il Consiglio federale può attribuirle altri compiti.
 3 La
@@ -772,13 +792,7 @@ riferire regolarmente al DFI.
 Commissione delle professioni psicologiche può trattare dati personali per
 quanto necessario all’adempimento dei suoi compiti.
 
-11
-
-935.81
-
-Servizi
-
-Sezione 3: ...
+Sezione 3: …
 Art. 38 a 43
 
 Capitolo 7: Tutela giurisdizionale e disposizioni penali
@@ -789,7 +803,7 @@ Tutela giurisdizionale
 1 Se non sono autorità cantonali, le organizzazioni responsabili di cicli di perfezio-
 
 namento accreditati prendono decisioni ai sensi della legge federale del 20 dicembre
-19687 sulla procedura amministrativa su:
+196811 sulla procedura amministrativa su:
 a.
 
 la computabilità delle prestazioni di formazione e dei periodi di perfezionamento;
@@ -833,7 +847,7 @@ che egli abbia portato a termine un perfezionamento accreditato conformemente al
 
 2 Il perseguimento penale spetta ai Cantoni.
 
-7
+11
 
 12
 
@@ -858,7 +872,7 @@ Art. 48
 
 Modifica del diritto vigente
 
-…8
+…12
 Art. 49
 
 Disposizioni transitorie
@@ -889,12 +903,12 @@ Referendum ed entrata in vigore
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell'entrata in vigore:9 1° aprile 2013
+Data dell’entrata in vigore:13 1° aprile 2013
 art. 36 e 37 sono entrati in vigore il 1° maggio 2012
 art. 38 a 43 entreranno in vigore in un secondo tempo
 
-8
-9
+12
+13
 
 Le mod. possono essere consultate alla RU 2012 1929.
 O del 15 mar. 2013 (RU 2013 915).

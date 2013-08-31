@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Bundesgesetz vom 18. März 2011 über die Psychologieberufe (Psychologieberufegesetz, PsyG)"
 short: "PsyG"
 lang: "de"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20130401-de-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20130901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 935.81
 
 (Psychologieberufegesetz, PsyG)
-vom 18. März 2011 (Stand am 1. April 2013)
+vom 18. März 2011 (Stand am 1. September 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1 und 97 Absatz 1 der Bundesverfassung1,
@@ -485,7 +485,7 @@ Beruf ausgeübt wird.
 
 als privatwirtschaftlich gilt die Berufsausübung der Psychotherapie im
 öffentlichen Dienst von Kantonen und Gemeinden.
-Art. 23
+Art. 236
 
 Meldepflicht
 
@@ -493,8 +493,11 @@ Meldepflicht
 
 während längstens 90 Tagen pro Kalenderjahr in einem anderen Kanton privatwirtschaftlich in eigener fachlicher Verantwortung ausüben, ohne eine Bewilligung
 dieses Kantons einzuholen. Einschränkungen und Auflagen ihrer Bewilligung gelten
-auch für diese Tätigkeit. Diese Personen müssen sich bei der zuständigen kantonalen
-Stelle melden.
+6
+
+Fassung gemäss Art. 8 Ziff. 2 des BG vom 14. Dez. 2012 über die Meldepflicht und die
+Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und-erbringern
+in reglementierten Berufen, in Kraft seit 1. Sept. 2013 (AS 2013 2417; BBl 2012 4401).
 
 7
 
@@ -502,17 +505,16 @@ Stelle melden.
 
 Dienstleistungsgewerbe
 
-2 Angehörige ausländischer Staaten, die aufgrund staatsvertraglicher Bestimmungen
+auch für diese Tätigkeit. Diese Personen müssen sich bei der zuständigen kantonalen
+Stelle melden. Diese trägt die Meldung ins Register ein.
+2 Personen mit im Ausland erworbenen Berufsqualifikationen, die sich auf Anhang
 
-die Psychotherapie in der Schweiz ohne Bewilligung während längstens 90 Tagen
-pro Kalenderjahr privatwirtschaftlich in eigener fachlicher Verantwortung ausüben
-dürfen, haben sich bei der zuständigen kantonalen Behörde zu melden. Der Bundesrat legt nach Massgabe staatsvertraglicher Bestimmungen fest, welche Bescheinigungen diese Personen beizubringen haben.
-3 Dienstleistungserbringerinnen und -erbringer nach den Absätzen 1 und 2 dürfen
-
-ihren Beruf erst ausüben, wenn die zuständige kantonale Behörde die Erfüllung der
-entsprechenden Voraussetzungen bestätigt hat.
-4 Die kantonale Behörde trägt die Meldung im Register ein.
-
+III des Abkommens vom 21. Juni 19997 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
+andererseits über die Freizügigkeit oder auf Anhang K des Übereinkommens vom
+4. Januar 19608 zur Errichtung der Europäischen Freihandelsassoziation (EFTA)
+berufen können, dürfen ihren Psychotherapieberuf ohne Bewilligung als Dienstleistungserbringerin oder Dienstleistungserbringer ausüben. Sie müssen sich gemäss
+dem Verfahren melden, das im Bundesgesetz vom 14. Dezember 20129 über die
+Meldepflicht und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen festgelegt ist. Die zuständige kantonale Behörde trägt die Meldung ins Register ein.
 Art. 24
 
 Bewilligungsvoraussetzungen
@@ -550,22 +552,30 @@ Die Bewilligung wird entzogen, wenn ihre Voraussetzungen nicht mehr erfüllt sin
 oder nachträglich Tatsachen festgestellt werden, aufgrund derer sie hätte verweigert
 werden müssen.
 
+7
+8
+9
+
+8
+
+SR 0.142.112.681
+SR 0.632.31
+SR 935.01
+
+Psychologieberufegesetz
+
 Art. 27
+
+935.81
 
 Berufspflichten
 
 Personen, die Psychotherapie privatwirtschaftlich in eigener fachlicher Verantwortung ausüben, beachten die folgenden Berufspflichten:
 a.
 
-8
-
 Sie üben ihren Beruf sorgfältig und gewissenhaft aus; sie halten sich an die
 Grenzen der Kompetenzen, die sie im Rahmen der Aus- und Weiterbildung
 erworben haben.
-
-Psychologieberufegesetz
-
-935.81
 
 b.
 
@@ -631,7 +641,12 @@ d.
 
 die privatwirtschaftliche Berufsausübung in eigener fachlicher Verantwortung befristet verbieten, längstens für sechs Jahre;
 
+9
+
+935.81
 e.
+
+Dienstleistungsgewerbe
 
 die privatwirtschaftliche Berufsausübung in eigener fachlicher Verantwortung definitiv verbieten.
 
@@ -641,13 +656,6 @@ Disziplinarmassnahmen gemäss Absatz 1 Buchstaben a–c verhängt werden.
 3 Zu einem Verbot der privatwirtschaftlichen Berufsausübung in eigener fachlicher
 
 Verantwortung kann zusätzlich eine Busse angeordnet werden.
-
-9
-
-935.81
-
-Dienstleistungsgewerbe
-
 4 Die
 
 Aufsichtsbehörde kann die Bewilligung zur Berufsausübung während des
@@ -786,7 +794,7 @@ Rechtsschutz
 
 1 Die für akkreditierte Weiterbildungsgänge verantwortlichen Organisationen erlas-
 
-sen, sofern sie nicht kantonale Behörden sind, Verfügungen nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 19686 über:
+sen, sofern sie nicht kantonale Behörden sind, Verfügungen nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 196810 über:
 a.
 
 die Anrechenbarkeit von Bildungsleistungen und Weiterbildungsperioden;
@@ -836,7 +844,7 @@ Art. 46
 Aufsicht
 
 Der Bundesrat hat die Aufsicht über den Vollzug dieses Gesetzes.
-6
+10
 
 12
 
@@ -856,7 +864,7 @@ Art. 48
 Änderung bisherigen Rechts
 
 Die nachstehenden Bundesgesetze werden wie folgt geändert:
-…7
+…11
 Art. 49
 
 Übergangsbestimmungen
@@ -887,12 +895,12 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Inkrafttreten:8 1. April 2013
+Inkrafttreten:12 1. April 2013
 Artikel 36 und 37: 1. Mai 2012,
 Art. 38-43 werden zu einem späteren Zeitpunkt in Kraft gesetzt.
 
-7
-8
+11
+12
 
 Die Änd. können unter AS 2012 1929 konsultiert werden.
 V vom 15. März 2013 (AS 2013 915).
