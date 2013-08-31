@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.711"
 title: "Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2012-09-01"
-source: "https://zh.odat.ch/cc/414.253.711-079.html"
+version: "2013-09-01"
+source: "https://zh.odat.ch/cc/414.253.711-082.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23663"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -29,17 +29,14 @@ Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung 
 - a. Aviatik mit Vertiefung in
   - Operation & Management
   - Technics & Engineering
-- b. Elektrotechnik mit Vertiefung in
-  - Energiesysteme
-  - Informationstechnologie
+- b. [^3] Elektrotechnik
 - c. Systemtechnik mit Vertiefung in
   - Mechatronik
   - Medizintechnik
-- d. Maschinentechnik mit Vertiefung in
+- d. [^3] Maschinentechnik mit Vertiefung in
   - Allgemeine Maschinentechnik
-  - Maschinentechnik-Informatik
   - Material- und Verfahrenstechnik
-- e. [^3] Energie- und Umwelttechnik
+- e. [^4] Energie- und Umwelttechnik
 - f. Informatik
 - g. Verkehrssysteme mit Vertiefung in
   - Engineering
@@ -53,9 +50,9 @@ Diese Studienordnung mit Anhang regelt in Ergänzung zur Rahmenprüfungsordnung 
 
 Einzelheiten zu den Studiengängen, insbesondere zu den zu belegenden Modulen, werden im Anhang geregelt.
 
-###### § 3 Voll- und Teilzeitstudium
+###### § 3[^3] Voll- und Teilzeitstudium
 
-Alle Bachelorstudiengänge werden als Vollzeit- und als Teilzeitstudium geführt. Ein Wechsel vom Teilzeit- ins Vollzeitstudium und umgekehrt ist auf Antrag der oder des Studierenden an die Studiengangleitung möglich.
+Alle Bachelorstudiengänge werden als Vollzeitstudium, ausgewählte Bachelorstudiengänge als Teilzeitstudium geführt. Ein Wechsel vom Teilzeit- ins Vollzeitstudium und umgekehrt ist auf Antrag der oder des Studierenden an die Studiengangleitung möglich.
 
 ###### § 4 Anrechnung von Credits
 
@@ -67,7 +64,7 @@ Alle Bachelorstudiengänge werden als Vollzeit- und als Teilzeitstudium geführt
 
 ###### § 5 Aufnahmeprüfung
 
-<sup>1</sup> Nicht prüfungsfrei zugelassene Studienanwärterinnen und -anwärter müssen eine Aufnahmeprüfung ablegen. Es werden die Fächer Deutsch, Geschichte und Staatskunde, Rechts- und Wirtschaftskunde, Englisch, Mathematik, Physik und Chemie geprüft.
+<sup>1</sup> Nicht prüfungsfrei zugelassene Studienanwärterinnen und -anwärter müssen eine Aufnahmeprüfung ablegen. Die Aufnahmeprüfung steht nur Studienanwärterinnen und -anwärtern offen, welche die Studienberechtigung nicht über die Ausbildungswege der Berufsmaturität, Fachmaturität oder gymnasialen Maturität erwerben können.[^5]
 
 <sup>2</sup> Die Einzelheiten zur Aufnahmeprüfung werden im Anhang geregelt.
 
@@ -134,10 +131,10 @@ Die Abschlussnote setzt sich aus den im gesamten Studiengang bewerteten Pflicht-
 Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen: Bachelor of Science ZFH in
 
 - a. Aviatik mit Vertiefung in [Operation & Management oder Technics & Engineering],
-- b. Elektrotechnik mit Vertiefung in [Energiesysteme oder Informationstechnologie],
+- b. [^3] Elektrotechnik,
 - c. Systemtechnik mit Vertiefung in [Mechatronik oder Medizintechnik],
-- d. Maschinentechnik mit Vertiefung in [Allgemeine Maschinentechnik, Maschinentechnik-Informatik oder Material- und Verfahrenstechnik],
-- e. [^3] Energie- und Umwelttechnik,
+- d. [^3] Maschinentechnik mit Vertiefung in [Allgemeine Maschinentechnik oder Material- und Verfahrenstechnik],
+- e. [^4] Energie- und Umwelttechnik,
 - f. Informatik,
 - g. Verkehrssysteme mit Vertiefung in [Engineering oder Verkehrsmanagement],
 - h. Wirtschaftsingenieurwesen mit Vertiefung in [Wirtschaftsmathematik, Industrial Engineering oder Service Engineering und Marketing].
@@ -186,6 +183,34 @@ Studierende, die ihr Studium vor dem Herbstsemester 2010/ 2011 aufgenommen haben
 
 Diese Studienordnung tritt nach der Genehmigung durch den Fachhochschulrat am 1. Juni 2010 in Kraft. Sie ersetzt die Studien- und Prüfungsordnung für Bachelorstudiengänge der Zürcher Hochschule Winterthur vom 8. Juni 2006 und die Studienordnung für den Bachelorstudiengang Verkehrssysteme an der Zürcher Hochschule für Angewandte Wissenschaften vom 4. Juni 2009.
 
+# I. Übergangsbestimmungen zur Änderung vom 18. Oktober 2012[^6]
+
+###### § 23[^6] Übergangsbestimmungen
+
+<sup>1</sup> Studierende, die ihr Studium vor dem Herbstsemester 2013/2014 aufgenommen haben, setzen dieses nach den Studienmodellen und Vertiefungen gemäss der vor der Änderung vom 18. Oktober 2012 geltenden Regelung fort.
+
+<sup>2</sup> Studierende im Teilzeitstudium, die ihr Studium vor dem Herbstsemester 2013/2014 aufgenommen haben und infolge Verzögerungen in einen Bachelorstudiengang übertreten, in welchem kein Teilzeitstudium mehr angeboten wird, besuchen die zu repetierenden Module mit den Vollzeitstudierenden.
+
+# Anhang[^7] zur Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für die Bachelorstudiengänge des Departements Technik und Informatik (School of Engineering) an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
+Zürcher Hochschule für Angewandte Wissenschaften
+
+Ressort Lehre
+
+Gertrudstrasse 15
+
+Postfach
+
+8400 Winterthur
+
+bezogen oder unter www.zhaw.ch eingesehen werden.
+
 [^1]: OS 65, 246. Vom Fachhochschulrat genehmigt am 20. April 2010.
 [^2]: LS 414.252.3.
-[^3]: Eingefügt durch B vom 5. Juli 2012 (OS 67, 494; ABl 2012-09-07). In Kraft seit 1. September 2012.
+[^3]: Fassung gemäss B vom 18. Oktober 2012 (OS 68, 91; ABl 2012-12-21). In Kraft seit 1. September 2013.
+[^4]: Eingefügt durch B vom 5. Juli 2012 (OS 67, 494; ABl 2012-09-07). In Kraft seit 1. September 2012.
+[^5]: Fassung gemäss B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft seit 1. September 2013.
+[^6]: Eingefügt durch B vom 18. Oktober 2012 (OS 68, 91; ABl 2012-12-21). In Kraft seit 1. September 2013.
+[^7]: Eingefügt durch B vom 21. März 2013 (OS 68, 274; ABl 2013-04-26). In Kraft seit 1. September 2013.
