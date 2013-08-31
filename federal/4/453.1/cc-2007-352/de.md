@@ -4,21 +4,21 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/352"
 title: "Verordnung des EDI vom 16. Mai 2007 über Kontrollen im Rahmen des Artenschutz-Übereinkommens (Artenschutz-Kontrollverordnung)"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/352/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-352-20130101-de-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/352/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-352-20130901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-Verordnung des WBF
+Verordnung des EDI
 über Kontrollen im Rahmen
 des Artenschutz-Übereinkommens
 
 453.1
 
 (Artenschutz-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 1. Januar 2013)
+vom 16. Mai 2007 (Stand am 1. September 2013)
 
-Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)1,
+Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 1 Absatz 2, 8 Absatz 2 Buchstabe b, 21 Absatz 2 und 30
 der Artenschutzverordnung vom 18. April 20072 (ASchV),3
 verordnet:
@@ -65,10 +65,10 @@ Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 ang
 2
 SR 453
 3
-Fassung gemäss Ziff. I der V des WBF vom 14. Okt. 2010, in Kraft seit 1. Jan. 2011
+Fassung gemäss Ziff. I der V des EDI vom 14. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5389).
 4
-Ausdruck gemäss Ziff. I der V des WBF vom 14. Okt. 2010, in Kraft seit 1. Jan. 2011
+Ausdruck gemäss Ziff. I der V des EDI vom 14. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5389). Diese Änd. wurde im ganzen Erlass berücksichtigt.
 
 1
@@ -141,10 +141,10 @@ b.
 Erzeugnisse nach Artikel 3 dieser Verordnung, sofern sie von Handelsbetrieben eingeführt werden, die nach Artikel 6 Absatz 3 Buchstabe a
 ASchV beim Bundesamt für Veterinärwesen registriert sind.
 
-Fassung gemäss Ziff. I der V des WBF vom 2. Juni 2008, in Kraft seit 15. Juni 2008
+Fassung gemäss Ziff. I der V des EDI vom 2. Juni 2008, in Kraft seit 15. Juni 2008
 (AS 2008 2433).
 SR 0.453
-Eingefügt durch Ziff. I der V des WBF vom 14. Okt. 2010, in Kraft seit 1. Jan. 2011
+Eingefügt durch Ziff. I der V des EDI vom 14. Okt. 2010, in Kraft seit 1. Jan. 2011
 (AS 2010 5389).
 
 Artenschutz-Kontrollverordnung
@@ -235,8 +235,8 @@ Napoleonfisch (Cheilinus undulatus)
 Europäischer Aal (Anguilla anguilla)
 alle Störarten (Acipenseriformes) sowie Arapaima gigas
 
-Ursprünglich Anhang. Fassung gemäss Ziff. I der V des WBF vom 31. Jan. 2012
-(AS 2012 583). Bereinigt gemäss Ziff. I Abs. 1 der V des WBF vom 16. Nov. 2012, in
+Ursprünglich Anhang. Fassung gemäss Ziff. I der V des EDI vom 31. Jan. 2012
+(AS 2012 583). Bereinigt gemäss Ziff. I Abs. 1 der V des EDI vom 16. Nov. 2012, in
 Kraft seit 1. Jan. 2013 (AS 2012 6479).
 SR 0.453
 
@@ -1040,7 +1040,7 @@ I
 
 I
 
-Eingefügt durch Ziff. I Abs. 2 der V des WBF vom 16. Nov. 2012, in Kraft seit
+Eingefügt durch Ziff. I Abs. 2 der V des EDI vom 16. Nov. 2012, in Kraft seit
 1. Jan. 2013 (AS 2012 6479).
 
 15
@@ -1545,103 +1545,121 @@ Land
 
 Tier, Pflanze, Erzeugnis
 
-Notifikation13
+Notifikation
+
+Afghanistan
+
+alle kommerziellen Ein-, Ausund Wiederausfuhren
+Psittacus erithacus
+Chamaeleo feae
+Prunus africana
+Falco cherrug
+
+Nr. 2013/018 (17. Mai 2013)
+
+Myrmecophila tibicinis
+Pandinus imperator
+alle kommerziellen Ein-, Ausund Wiederausfuhren
+Pericopsis elata
+
+Nr. 2012/059 (25. Sept. 2012)
+Nr. 2013/013 (2. Mai 2013)
+Nr. 2013/019 (17. Mai 2013)
 
 Äquatorialguinea
 
-Psittacus erithacus
-Nr. 2010/012 (15. Juni 2010)
-Prunus africana
-Bahrain (Nicht-Vertragsstaat) Falco cherrug
-Nr. 2010/012 (15. Juni 2010)
-Myrmecophila tibicinis
-Nr. 2010/012 (15. Juni 2010)
+Bahrain
+(Nicht-Vertragsstaat)
 Belize
+Benin
 Dschibuti
-alle kommerziellen Ein-, AusNr. 2011/010
-und Wiederausfuhren
-(19. Januar 2011)
-Gabun
-alle kommerziellen Ein-, AusNr. 2008/041 (7. Juli 2008)
-und Wiederausfuhren
+Elfenbeinküste
+(Côte d'Ivoire)
 Grenada
-Strombus gigas
-Nr. 2010/012 (15. Juni 2010)
-Nr. 2010/012 (15. Juni 2010)
-Haiti (Nicht-Vertragsstaat) Strombus gigas
-Indien
-Pterocarpus santalinus
-Nr. 2010/012 (15. Juni 2010)
+Guinea
+Haiti (Nicht-Vertragsstaat)
+Iran
+Kamerun
+Kasachstan
 Komoren
-Phelsuma comorensis;
-Nr. 2010/012 (15. Juni 2010)
-Phelsuma v-nigra
-Poicephalus robustus;
-Nr. 2010/012 (15. Juni 2010)
 Kongo
-Stigmochelys (früher
 (Demokratische Republik)
-Geochelone) pardalis
-Prunus africana
 Laos
-Cuora galbinifrons
-Nr. 2010/012 (15. Juni 2010)
-Naja spp. (= N. atra, N. kaouthia,
-N. siamensis)
-Dendrobium nobile
-Nr. 2010/012 (15. Juni 2010)
-Madagaskar
-Coracopsis vasa;
-Calumma spp. und Furcifer spp.
-(ausgenommen
-C. andringitraense, C. boettgeri,
-C. fallax, C. gallus, C. glawi,
-C. globifer, C. guillaumeti,
-C. malthe, C. marojezense,
-C. oshaughnessyi, C. vencesi,
-F. bifidus, F. lateralis,
-F. oustaleti, F. pardalis,
-F. petteri, F. rhinoceratus,
-F. verrucosus und F. willsii)
+
+Lesotho
 
 12
 
-13
+Nr. 2012/059 (25. Sept. 2012)
 
-Eingefügt durch Ziff. II Abs. 2 der V des WBF vom 14. Okt. 2010 (AS 2010 5389).
-Fassung gemäss Ziff. I der V des WBF vom 31. Jan. 2012, in Kraft seit 15. Febr. 2012
-(AS 2012 583).
-Die Notifikationen sind einsehbar auf den Internetseiten des CITES-Sekretariats:
-www.cites.org/eng/disc/sec/index.php
+Nr. 2012/059 (25. Sept. 2012)
+
+Nr. 2012/059 (25. Sept. 2012)
+
+Nr. 2012/059 (25. Sept. 2012)
+Strombus gigas
+alle kommerziellen Ein-, AusNr. 2013/017 (16. Mai 2013)
+und Wiederausfuhren
+Strombus gigas
+Nr. 2012/059 (25. Sept. 2012)
+Huso huso
+Nr. 2013/013 (2. Mai 2013)
+Hippopotamus amphibius
+Nr. 2012/059 (25. Sept. 2012)
+Huso huso
+Nr. 2013/013 (2. Mai 2013)
+Phelsuma comorensis;
+Nr. 2012/059 (25. Sept. 2012)
+Phelsuma v-nigra
+Poicephalus robustus;
+Nr. 2012/059 (25. Sept. 2012)
+Stigmochelys (früher
+Geochelone) pardalis
+Nr. 2012/059 (25. Sept. 2012)
+Cuora galbinifrons
+Heosemys annandalii
+Heosemys grandis
+Naja spp. (= N. atra, N. kaouthia,
+N. siamensis)
+Dendrobium nobile
+alle kommerziellen Ein-, AusNr. 2013/020 (17. Mai 2013)
+und Wiederausfuhren
+
+Eingefügt durch Ziff. II Abs. 2 der V des EDI vom 14. Okt. 2010 (AS 2010 5389).
+Fassung gemäss Ziff. I der V des EDI vom 14. Aug. 2013, in Kraft seit 1. Sept. 2013
+(AS 2013 2689).
 
 23
 
 453.1
 
-Land
-
-Mali
-Mauretanien
-Mosambik
-
-Myanmar
-Salomoninseln
-
-Somalia
-
-Tansania
-
-Togo
-Vietnam
-
-24
-
 Natur- und Heimatschutz
+
+Land
 
 Tier, Pflanze, Erzeugnis
 
-Notifikation13
+Madagaskar
 
+Coracopsis vasa;
+Nr. 2012/059 (25. Sept. 2012)
+Calumma spp. (früher
+Chamaeleo spp.) und Furcifer
+spp. (früher Chamaeleo spp.)
+(ausgenommen
+C. andringitraense, C. boettgeri,
+C. brevicorne, C. fallax,
+C. gallus, C. gastrotaenia,
+C. glawi, C. globifer,
+C. guillaumeti, C. malthe,
+C. marojezense, C. nausutum,
+C. oshaughnessyi, C. parsonii,
+C. vencesi, F. antimena,
+F. bifidus, F. campani,
+F. lateralis, F. minor,
+F. oustaleti, F. pardalis,
+F. petteri, F. rhinoceratus,
+F. verrucosus und F. willsii)
 Phelsuma spp. (ausgenommen
 P. grandis, P. kochi, P. laticauda,
 P. lineata, P. madagascariensis
@@ -1649,30 +1667,68 @@ und P. quadriocellata)
 Crocodylus niloticus
 Nr. 2010/015 (17. Juni 2010)
 Poicephalus robustus
-Nr. 2010/012 (15. Juni 2010)
+Nr. 2012/059 (25. Sept. 2012)
 Uromastyx dispar
 alle kommerziellen Ein-, AusNr. 2004/055 (30. Juli 2004)
 und Wiederausfuhren
+Nr. 2012/059 (25. Sept. 2012)
 Cordylus tropidosternum
+Cordylus mossambicus
+Hippopotamus amphibius
 Cycadaceae, Stangeriaceae und
 Zamiaceae
 Rauvolfia serpentina
+Nr. 2012/059 (25. Sept. 2012)
+Chamaeleo africanus
+Nr. 2012/059 (25. Sept. 2012)
+Huso huso
+Nr. 2013/013 (2. Mai 2013)
+Balearica regulorum
+Nr. 2013/013 (2. Mai 2013)
 Corucia zebrata
+Nr. 2012/059 (25. Sept. 2012)
 Ornithoptera urvillianus
 Ornithoptera victoriae
-alle Ein-, Aus- und Wiederausfuhren
-
-Nr. 2010/012 (15. Juni 2010)
-
-Nr. 2010/012 (15. Juni 2010)
-Nr. 2010/012 (15. Juni 2010)
-
 Nr. 2008/041 (3. Juli 2008)
+alle Ein-, Aus- und Wiederausfuhren
 Nr. 2006/074 (14. Dez. 2006)
 Nr. 2004/055 (30. Juli 2004)
-Nr. 2010/012 (15. Juni 2010)
+Balearica pavonina
+Nr. 2013/013 (2. Mai 2013)
+Balearica pavonina
+Nr. 2013/013 (2. Mai 2013)
+
+Mali
+Mauretanien
+Mosambik
+
+Myanmar
+Niger
+Russland
+Ruanda
+Salomoninseln
+
+Somalia
+
+Sudan
+Südsudan
+
+24
+
+Notifikation
+
+453.1
+
+Artenschutz-Kontrollverordnung
+
+Land
+
+Tier, Pflanze, Erzeugnis
+
+Tansania
 
 Agapornis fischeri
+Nr. 2012/059 (25. Sept. 2012)
 Malacochersus tornieri
 Erlaubt ist der Handel mit Exemplaren, die in Einrichtungen
 erzeugt wurden, für die zwischen
@@ -1681,11 +1737,24 @@ dem CITES-Sekretariat eine
 jährliche Ausfuhrquote vereinbart
 wird.
 Prunus africana
+Balearica regulorum
+Nr. 2013/013 (2. Mai 2013)
 Poicephalus robustus
-Nr. 2010/012 (15. Juni 2010)
-Christensonia vietnamica
-Nr. 2010/012 (15. Juni 2010)
-Cuora amboinensis;
-Cuora galbinifrons
-Cycadaceae, Stangeriaceae und
-Zamiaceae
+Nr. 2012/059 (25. Sept. 2012)
+Pandinus imperator
+Nr. 2013/013 (2. Mai 2013)
+Hippocampus kuda
+Nr. 2013/013 (2. Mai 2013)
+
+Togo
+Vietnam
+
+Notifikation
+
+25
+
+453.1
+
+26
+
+Natur- und Heimatschutz

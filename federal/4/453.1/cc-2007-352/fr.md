@@ -4,21 +4,21 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/352"
 title: "Ordonnance du DFI du 16 mai 2007 sur les contrôles à effectuer en vertu de la Convention sur la conservation des espèces (Ordonnance sur les contrôles CITES)"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/352/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-352-20130101-fr-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/352/20130901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-352-20130901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordonnance du DEFR
+Ordonnance du DFI
 sur les contrôles à effectuer en vertu de la Convention
 sur la conservation des espèces
 
 453.1
 
 (Ordonnance sur les contrôles CITES)
-du 16 mai 2007 (Etat le 1er janvier 2013)
+du 16 mai 2007 (Etat le 1er septembre 2013)
 
-Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)1,
+Le Département fédéral de l’intérieur (DFI)1,
 vu les art. 1, al. 2, 8, al. 2, let. b, et 30 de l’ordonnance du 18 avril 2007
 sur la conservation des espèces (OCE)2, 3
 arrête:
@@ -68,10 +68,10 @@ l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 
 2
 RS 453
 3
-Nouvelle teneur selon le ch. I de l’O du DEFR du 14 oct. 2010, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 14 oct. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5389).
 4
-Nouvelle expression selon le ch. I de l’O du DEFR du 14 oct. 2010, en vigueur depuis le
+Nouvelle expression selon le ch. I de l’O du DFI du 14 oct. 2010, en vigueur depuis le
 1er janv. 2011 (RO 2010 5389). Il a été tenu compte de cette mod. dans tout le texte.
 
 1
@@ -150,12 +150,12 @@ les produits visés à l’art. 3 de la présente ordonnance dans la mesure où 
 sont importés par des entreprises commerciales enregistrées auprès de
 l’Office vétérinaire fédéral en vertu de l’art. 6, al. 3, let. a, OCE.
 
-Nouvelle teneur selon le ch. I de l’O du DEFR du 2 juin 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 2 juin 2008, en vigueur depuis le
 15 juin 2008 (RO 2008 2433).
-Nouvelle teneur selon le ch. I de l’O du DEFR du 2 juin 2008, en vigueur depuis le
+Nouvelle teneur selon le ch. I de l’O du DFI du 2 juin 2008, en vigueur depuis le
 15 juin 2008 (RO 2008 2433).
 RS 0.453
-Introduit par le ch. I de l’O du DEFR du 14 oct. 2010, en vigueur depuis le 1er janv. 2011
+Introduit par le ch. I de l’O du DFI du 14 oct. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5389).
 
 Ordonnance sur les contrôles CITES
@@ -250,8 +250,8 @@ anguille européenne (Anguilla anguilla)
 toutes les espèces d’esturgeons (Acipenseriformes) et païche
 (Arapaima gigas)
 
-Anciennement annexe unique. Nouvelle teneur selon le ch. I de l’O du DEFR du
-31 janv. 2012 (RO 2012 583). Mise à jour selon le ch. I al. 1 de l’O du DEFR du
+Anciennement annexe unique. Nouvelle teneur selon le ch. I de l’O du DFI du
+31 janv. 2012 (RO 2012 583). Mise à jour selon le ch. I al. 1 de l’O du DFI du
 16 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6479).
 RS 0.453
 
@@ -1113,7 +1113,7 @@ Fitzroya cupressoides
 II
 I
 
-Introduite par le ch. I al. 2 de l’O du DEFR du 16 nov. 2012, en vigueur depuis le
+Introduite par le ch. I al. 2 de l’O du DFI du 16 nov. 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 6479).
 
 453.1
@@ -1356,7 +1356,8 @@ subenervis)
 Diospyros greveana
 (y compris var. boinensis)
 Diospyros haplostylis
-(y compris var. hildebrandtii)
+(y compris var.
+hildebrandtii)
 Diospyros hazomainty
 Diospyros hemiteles
 Diospyros heterosepala
@@ -1650,87 +1651,98 @@ Pays
 
 Animal, plante ou produit
 
-Notification14
+Notification
+
+Afghanistan
+
+toutes les importations,
+exportations et réexportations
+commerciales
+Falco cherrug
+
+No 2013/018 (17 mai 2013)
+
+Myrmecophila tibicinis
+Pandinus imperator
+Hippopotamus amphibius
+Phelsuma comorensis;
+Phelsuma v-nigra
+Poicephalus robustus;
+Stigmochelys (antérieurement
+Geochelone) pardalis
+Pericopsis elata
+toutes les importations,
+exportations et réexportations
+commerciales
+Huso huso
+Strombus gigas
+toutes les importations,
+exportations et réexportations
+commerciales
+Psittacus erithacus
+Chamaeleo feae
+Prunus africana
+Strombus gigas
+Corucia zebrata
+Ornithoptera urvillianus
+Ornithoptera victoriae
+Huso huso
+Huso huso
+Cuora galbinifrons
+Heosemys annandalii
+Heosemys grandis
+Naja spp. (= N. atra,
+
+No 2012/059 (25 sept. 2012)
+No 2013/013 (2 mai 2013)
+No 2012/059 (25 sept. 2012)
+No 2012/059 (25 sept. 2012)
 
 Bahreïn
 (Etat non contractant)
 Belize
-Djibouti
-
-Falco cherrug
-
-No 2010/12 (15 juin 2010)
-
+Bénin
+Cameroun
 Comores
-Congo (République
-démocratique du)
-
-Gabon
+Congo (Kinshasa)
+Côte d’Ivoire
+Djibouti
+Fédération de Russie
 Grenade
+Guinée
 Guinée équatoriale
+
 Haïti (Etat non contractant)
 Iles Salomon
 
-Inde
+Iran
+Kazakhstan
 Laos
-
-Madagascar
 
 13
 
-14
-
 24
 
-Myrmecophila tibicinis
-No 2010/12 (15 juin 2010)
-toutes les importations,
-No 2011/010 (19 janvier 2011)
-exportations et réexportations
-commerciales
-Phelsuma comorensis;
-No 2010/12 (15 juin 2010)
-Phelsuma v-nigra
-Poicephalus robustus;
-No 2010/12 (15 juin 2010)
-Stigmochelys (antérieurement
-Geochelone) pardalis
-Prunus africana
-toutes les importations, expor- No 2008/041 (7 juillet 2008)
-tations et réexportations commerciales
-No 2010/12 (15 juin 2010)
-Strombus gigas
-Psittacus erithacus
-No 2010/12 (15 juin 2010)
-Prunus africana
-Strombus gigas
-No 2010/12 (15 juin 2010)
-Corucia zebrata
-No 2010/12 (15 juin 2010)
-Ornithoptera urvillianus
-Ornithoptera victoriae
-Pterocarpus santalinus
-No 2010/12 (15 juin 2010)
-Cuora galbinifrons
-No 2010/12 (15 juin 2010)
-Naja spp. (= N. atra,
-N. kaouthia, N. siamensis)
-Dendrobium nobile
-No 2010/12 (15 juin 2010)
-Coracopsis vasa;
-Calumma spp. et Furcifer spp.
-(sauf C. andringitraense,
-C. boettgeri, C. fallax, C. gallus,
-C. glawi, C. globifer,
-C. guillaumeti, C. malthe,
-C. marojezense,
-C. oshaughnessyi, C. vencesi,
+No 2012/059 (25 sept. 2012)
 
-Introduite par le ch. II al. 2 de l’O du DEFR du 14 oct. 2010 (RO 2010 5389). Nouvelle
-teneur selon le ch. I de l’O du DEFR du 31 janv. 2012, en vigueur depuis le 15 fév. 2012
-(RO 2012 583).
-Ces notifications peuvent être consultées sur le site internet du Secrétariat CITES
-(www.cites.org).
+No 2012/059 (25 sept. 2012)
+No 2012/059 (25 sept. 2012)
+No 2013/019 (17 mai 2013)
+No 2013/013 (2 mai 2012)
+No 2012/059 (25 sept. 2012)
+No 2013/017 (16 mai 2013)
+No 2012/059 (25 sept. 2012)
+
+No 2012/059 (25 sept. 2012)
+No 2012/059 (25 sept. 2012)
+
+No 2013/013 (2 mai 2013)
+No 2013/013 (2 mai 2013)
+No 2012/059 (25 sept. 2012)
+
+Introduite par le ch. II al. 2 de l’O du DFI du 14 oct. 2010 (RO 2010 5389). Nouvelle
+teneur selon le ch. I de l’O du DFI du 14 août 2013, en vigueur depuis le 1er sept. 2013
+(RO 2013 2689).
 
 453.1
 
@@ -1738,23 +1750,45 @@ Ordonnance sur les contrôles CITES
 
 Pays
 
+Lesotho
+Madagascar
+
 Mali
 Mauritanie
 Mozambique
 
 Myanmar
+Niger
+Rwanda
 Somalie
 
-Tanzanie
-
-Togo
-Viêtnam
+Soudan
+Soudan du Sud
 
 Animal, plante ou produit
 
-Notification14
+Notification
 
-F. bifidus, F. lateralis,
+N. kaouthia, N. siamensis)
+Dendrobium nobile
+toutes les importations,
+No 2013/020 (17 mai 2013)
+exportations et réexportations
+commerciales
+No 2012/059 (25 sept. 2012)
+Coracopsis vasa;
+Calumma spp. (antérieurement
+Chamaeleo spp.) et Furcifer
+spp. (antérieurement Chamaeleo
+spp.) (sauf C. andringitraense,
+C. boettgeri, C. brevicorne,
+C. fallax, C. gallus, C. gastrotaenia, C. glawi, C. globifer,
+C. guillaumeti, C. malthe,
+C. marojezense, C. nausutum,
+C. oshaughnessyi, C. parsonii,
+C. vencesi, F. antimena,
+F. bifidus, F. campani,
+F. lateralis, F. minor,
 F. oustaleti, F. pardalis,
 F. petteri, F. rhinoceratus,
 F. verrucosus et F. willsii)
@@ -1763,49 +1797,71 @@ P. kochi, P. laticauda, P. lineata,
 P. madagascariensis et
 P. quadriocellata)
 Crocodylus niloticus
-No 2010/15 (15 juin 2010)
+No 2010/015 (17 juin 2010)
 Poicephalus robustus
-No 2010/12 (15 juin 2010)
+No 2012/059 (25 sept. 2012)
 Uromastyx dispar
 toutes les importations,
 No 2004/055 (30 juillet 2004)
 exportations et réexportations
 commerciales
-No 2010/12 (15 juin 2010)
+No 2012/059 (25 sept. 2012)
 Cordylus tropidosternum
-Cycadaceae, Stangeriaceae und
+Cordylus mossambicus
+Hippopotamus amphibius
+Cycadaceae, Stangeriaceae et
 Zamiaceae
 Rauvolfia serpentina
-No 2010/12 (15 juin 2010)
-No 2008/041 (3 juillet 2008)
+No 2012/059 (25 sept. 2012)
+Chamaeleo africanus
+No 2012/059 (25 sept. 2012)
+Balearica regulorum
+No 2013/013 (2 mai 2013)
 toutes les importations,
+No 2008/041 (3 juillet 2008)
 exportations et réexportations
 No 2006/074 (14 déc. 2006)
 No 2004/055 (30 juillet 2004)
-Agapornis fischeri
-No 2010/12 (15 juin 2010)
-Malacochersus tornieri
-La suspension ne s’applique pas
-aux spécimens produits par des
-établissements d’élevage en
-ranch/ en captivité pour lesquels
-le quota d’exportation annuel
-doit être convenu entre l’organe
-de gestion et le Secrétariat.
-Prunus africana
-Poicephalus robustus
-No 2010/12 (15 juin 2010)
-Christensonia vietnamica
-No 2010/12 (15 juin 2010)
-Cuora amboinensis;
-Cuora galbinifrons
-Cycadaceae, Stangeriaceae et
-Zamiaceae
+Balearica pavonina
+No 2013/013 (2 mai 2013)
+Balearica pavonina
+No 2013/013 (2 mai 2013)
 
 25
 
 453.1
 
+Protection de la nature et du paysage
+
+Pays
+
+Animal, plante ou produit
+
+Tanzanie
+
+Agapornis fischeri
+No 2012/059 (25 sept. 2012)
+Malacochersus tornieri
+La suspension ne s’applique pas
+aux spécimens produits par des
+établissements d’élevage en
+ranch/en captivité pour lesquels
+le quota d’exportation annuel est
+convenu entre l’organe de
+gestion et le Secrétariat.
+Prunus africana
+Balearica regulorum
+No 2013/013 (2 mai 2013)
+Poicephalus robustus
+No 2012/059 (25 sept. 2012)
+Pandinus imperator
+No 2013/013 (2 mai 2013)
+Hippocampus kuda
+No 2013/013 (2 mai 2013)
+
+Togo
+Vietnam
+
 26
 
-Protection de la nature et du paysage
+Notification
