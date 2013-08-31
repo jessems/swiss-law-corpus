@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "621.1"
 title: "Verordnung über die Steuerung von Finanzen und Leistungen"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/111092/fr"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/111104/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20693"
 format: "pdf"
 ---
@@ -503,14 +503,17 @@ L’Administration des finances tient l’inventaire de tous les titres et parti
 spéciaux.
 Art. 62
 Biens-fonds
-1 L’Office des immeubles et des constructions [Teneur du 20. 10. 2004] tient l’inventaire des biens-fonds du patrimoine financier.
+1 L'Office des immeubles et des constructions [Teneur du 20. 10. 2004] tient l'inventaire des biens-fonds du patrimoine financier.
 2 Il [Teneur du 20. 10. 2004] tient l'inventaire des biens-fonds du patrimoine administratif sous réserve des alinéas 3 et 4.
 3 L'Office des ponts et chaussées tient l'inventaire des routes et des routes nationales appartenant au canton et de leurs centres
 
 d'entretien ainsi que celui des constructions situées sur les rives des eaux appartenant au canton.
-4 L’Office des eaux et des déchets [Teneur du 29. 10. 2008] tient l’inventaire des biens-fonds résultant de la correction des eaux
+4 L'Office des eaux et des déchets [Teneur du 29. 10. 2008] tient l'inventaire des biens-fonds résultant de la correction des eaux
 
 du Jura appartenant au canton.
+5 L'Office de la circulation routière et de la navigation dresse l'inventaire des places d'amarrage appartenant au canton et louées
+
+par lui à des tiers. [Introduit le 5. 6. 2013]
 Art. 63
 Instructions
 La Direction des finances peut édicter des instructions complémentaires sur l’inventaire.
@@ -572,8 +575,8 @@ provisions dans le bilan d’exploitation.
 
 3.2 Compte de résultats
 Art. 67
-Définition
 
+Définition
 Le compte de résultats met périodiquement en parallèle les coûts et les rentrées financières d’une unité comptable.
 Art. 68
 Coûts
@@ -631,9 +634,9 @@ Débiteurs
 Les pertes probables sur débiteurs donnent lieu à une réévaluation forfaitaire (ducroire) dont le taux est défini par
 l’Administration des finances.
 Art. 76
+
 Titres et participations
 Les titres et participations sont évalués au maximum au cours ou à la valeur du marché.
-
 Art. 77
 Expropriations matérielles
 Les expropriations matérielles sont évaluées au maximum à la valeur d’acquisition ou de fabrication.
@@ -795,10 +798,10 @@ durée d’utilisation prévue ou usuelle.
 
 durée d’utilisation prévue. L’Administration des finances fixe la durée d’utilisation pour chaque classe d’immobilisations.
 3 L’amortissement standard des immobilisations en cours de construction ne commence qu’au début de leur utilisation.
+
 4 En principe, aucun amortissement ne doit excéder la valeur d’acquisition. Exceptionnellement, l’Administration des finances
 
 peut accorder l’autorisation de réévaluer l’immobilisation à sa valeur actuelle et de réaliser l’amortissement sur la durée
-
 d’utilisation prolongée.
 5 Les bénéfices de réévaluation doivent figurer en tant que rentrées financières dans la marge contributive I.
 
@@ -850,7 +853,6 @@ comptable.
 2 Les tarifs de facturation interne sont calculés sur la base des coûts par centre de coûts.
 
 Art. 97
-
 Répartitions
 1 Si la facturation intra-unité n’est pas possible, les coûts des centres de coûts sont attribués aux centres de coûts et aux unités
 
@@ -903,9 +905,9 @@ Définition
 
 échelon.
 Art. 104
+
 Structure du calcul des marges contributives
 1 Le calcul des marges contributives doit être établi selon la structure figurant à l’annexe 2 de la présente ordonnance.
-
 2 Le solde du niveau de marge contributive III par groupe de produits est pertinent en tant que paramètre de pilotage au sens de
 
 l’article 55, alinéa 1, lettre b LFP [RSB 620.0].
@@ -982,6 +984,7 @@ Classification
 1 La comptabilité des immobilisations est structurée selon une classification uniforme fixée par l’Administration des finances, qui
 
 comprend les catégories d’immobilisations suivantes:
+
 a
 
 patrimoine des immobilisations financières réalisables,
@@ -1054,9 +1057,9 @@ réservées.
 Art. 115
 Instructions
 La Direction des finances édicte des instructions en matière de recouvrement.
+
 Art. 116
 Disponibilités
-
 1 Les disponibilités du canton sont conservées et gérées par les services compétents de l’Administration des finances et de
 
 l’Intendance des impôts.
@@ -1110,6 +1113,7 @@ Montant des avoirs
 Les avoirs en liquide et sur les comptes postaux ou bancaires doivent être maintenus au plus bas niveau possible. Les fonds qui
 ne sont pas indispensables sont transférés sans retard à l'Administration des finances.
 Art. 124
+
 Gestion des titres
 1 L'Administration des finances est chargée de la gestion des titres, à l'exception de ceux des legs et des fondations non
 
@@ -1187,9 +1191,9 @@ caractéristiques qualitatives et quantitatives.
 
 rentrées financières (CCPR).
 Art. 130
+
 Produit
 1 Un produit correspond à une prestation fournie par le canton à un client externe ou définie comme prestation transversale.
-
 2 Un produit est déterminé par les éléments suivants:
 
 a
@@ -1297,8 +1301,8 @@ prestations relatives à la procédure et à la juridiction administrative inter
 4 Les éléments d’un groupe de produits qui sont définis lors du processus de planification peuvent être modifiés uniquement lors
 
 du processus de planification suivant.
-Art. 134
 
+Art. 134
 Contrats de prestations
 1 Les contrats de prestations au sens de l’article 22 LOCA [RSB 152.01] décrivent les prestations qu’un office ou une unité
 
@@ -1378,10 +1382,10 @@ Conseil-exécutif tranche.
 Direction des finances est consultée avant l'ouverture de la procédure de corapport proprement dite.
 Art. 138a [Introduit le 21. 12. 2005]
 Accord de la Direction des travaux publics, des transports et de l'énergie
+
 1 L'accord de la Direction des travaux publics, des transports et de l'énergie est requis pour toutes les affaires immobilières
 
 telles que l'achat, la vente, l'affermage ou la création de droits réels sur des immeubles, ainsi que la conclusion de contrats de
-
 bail à ferme ou à loyer.
 2 Si les Directions concernées ou la Chancellerie d'Etat ne parviennent pas à s'entendre avec la Direction des travaux publics,
 
@@ -1484,8 +1488,8 @@ dernier niveau des prix connu.
 2 Une réserve clairement déclarée est incluse dans le calcul des coûts pour parer à tout imprévu.
 
 Art. 142
-Principe du montant net
 
+Principe du montant net
 1 La compétence en matière d’autorisation de dépenses est déterminée d’après les montants nets lorsque des contributions de
 
 tiers sont promises de manière contraignante et qu’elles sont économiquement assurées.
@@ -1581,7 +1585,6 @@ Dépenses périodiques
 1 Les dépenses servant à l’exécution d’une tâche permanente au sens de l’article 47 LFP [RSB 620.0] ne sont pas clairement
 
 délimitées dans le temps. Il s’agit par exemple du financement des frais d’exploitation des unités cantonales ou des contributions
-
 régulièrement versées aux institutions subventionnées.
 2 Elles sont autorisées pour un ou plusieurs exercices comptables.
 
@@ -1712,8 +1715,8 @@ Spécialité temporelle
 Tout crédit budgétaire qui n'a pas été utilisé pendant l'exercice comptable est périmé à la fin de celui-ci, sauf si le report du
 crédit a été approuvé conformément à l'article 56 LFP [RSB 620.0].
 Art. 159
-Report de crédit
 
+Report de crédit
 1 Les Directions et la Chancellerie d’Etat soumettent chaque année au Conseil-exécutif une demande groupée de reports de
 
 crédit au sens de l’article 56 LFP [RSB 620.0]. Les reports de crédits doivent être présentés et motivés pour chaque projet.
@@ -1790,8 +1793,8 @@ règles.
 
 autres.
 Art. 164
-Vérification de la comptabilisation
 
+Vérification de la comptabilisation
 1 La vérification de la comptabilisation porte en principe sur les points suivants:
 
 a
@@ -1861,6 +1864,7 @@ Direction des procédures
 1 La Direction des finances dirige les procédures d’élaboration du budget, du plan intégré «mission-financement», des
 
 extrapolations et du rapport de gestion.
+
 2 Elle édicte les instructions correspondantes et vérifie que les résultats sont conformes aux consignes.
 
 Art. 170
@@ -1921,8 +1925,8 @@ Art. 176
 Agrégation de l’extrapolation
 La Direction des finances procède à l’agrégation de l’extrapolation et présente un rapport au Conseil-exécutif sur le résultat
 prévu de l’exercice.
-Art. 177
 
+Art. 177
 Mesures
 Le Conseil-exécutif arrête des mesures éventuelles et communique les résultats de l’extrapolation à la Commission des
 finances du Grand Conseil.
@@ -1971,7 +1975,6 @@ Compétences
 2 Tout collaborateur et toute collaboratrice peut faire valoir par écrit à l’antenne ses préoccupations au sens de l’article 24,
 
 alinéa 3 LOCA.
-
 3 Les collaborateurs et les collaboratrices soumettent leurs préoccupations à l’antenne seulement lorsque les entretiens avec
 
 leurs supérieurs hiérarchiques et les propositions d’amélioration n’ont abouti à aucun résultat.
@@ -2037,6 +2040,7 @@ IV. Dispositions transitoires
 1. Suivi des bonus et malus accumulés
 Art. 192
 Utilisation d'un bonus
+
 1 Tout bonus inscrit au bilan au sens de l'article 87, alinéa 1 LFP [RSB 620.0] peut être utilisé uniquement dans le domaine de
 
 l'organisation ou des prestations de l'ancienne exploitation-pilote NOG concernée.
@@ -2337,3 +2341,5 @@ ROB 10–108; O sur l'adaptation d'ordonnances à la réorganisation de l'admini
 dès le 1. 1. 2011
 20.2.2013 O
 ROB 13–16; en vigueur dès le 1. 5. 2013
+5.6.2013 O
+ROB 13–53 (art. 17); O sur les places d'amarrage (OPA); en vigueur dès le 1. 9. 2013
