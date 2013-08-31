@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordonnance du 18 mai 2005 sur la réduction des risques liés à l'utilisation de substances, de préparations et d'objets particulièrement dangereux (Ordonnance sur la réduction des risques liés aux produits chimiques, ORRChim)"
 short: "ORRChim"
 lang: "fr"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20130601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20130601-fr-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20130901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20130901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particulièrement dangereux
 
 (Ordonnance sur la réduction des risques liés aux produits chimiques,
 ORRChim)
-du 18 mai 2005 (Etat le 1er juin 2013)
+du 18 mai 2005 (Etat le 1er septembre 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 2, al. 4, 19, 22, al. 2, 24, 38, 39, al. 2, 44, al. 2, 45, al. 2 et 5, et 46, al. 1,
@@ -686,7 +686,6 @@ Protection de l’équilibre écologique
 Annexe 1
 
 Dispositions concernant des substances déterminées
-
 Annexe 1.121
 (art. 3)
 
@@ -746,22 +745,24 @@ d.
 à la fabrication de 1,2,4-trichlorobenzène et aux substances et préparations
 qui contiennent du 1,2,4-trichlorobenzène;
 
-Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. I 6 de l’O du
-10 déc. 2010 (RO 2011 113) et le ch. II al. 3 de l’O du 7 nov. 2012, en vigueur depuis le
-1er déc. 2012 (RO 2012 6161).
-
-Réduction des risques liés aux produits chimiques
-
-814.81
-
 e.
 
 à la mise sur le marché et à l’emploi de 1,2,4-trichlorobenzène et de substances et préparations qui contiennent du 1,2,4-trichlorobenzène:
-1. comme intermédiaires de synthèse, en particulier pour la fabrication de
-1,3,5-trinitro-2,4,6-triaminobenzène,
-2. comme solvants réactionnels utilisés en système fermé pour les réactions de chloration;
+Mise à jour selon le ch. I 3 de l’O du 15 déc. 2006 (RO 2007 111), le ch. I 6 de l’O du
+10 déc. 2010 (RO 2011 113) et le ch. II al. 3 de l’O du 7 nov. 2012, en vigueur depuis le
+1er déc. 2012, sauf le ch. 3 let. b en vigueur depuis le 1er sept. 2013 (RO 2012 6161).
 
+Réduction des risques liés aux produits chimiques
+
+1.
+2.
 f.
+
+814.81
+
+comme intermédiaires de synthèse, en particulier pour la fabrication de
+1,3,5-trinitro-2,4,6-triaminobenzène,
+comme solvants réactionnels utilisés en système fermé pour les réactions de chloration;
 
 à la mise sur le marché et à l’emploi de substances et de préparations contenant 0,1 % masse ou moins de 1,2,4-trichlorobenzène.
 
@@ -782,18 +783,21 @@ Hexachlorocyclohexane (HCH, tous les isomères).
 b.
 
 Systèmes polycycliques aliphatiques
-– l’aldrine (no CAS22 309-00-2);
-– le chlordane (no CAS 57-74-9);
-– la dieldrine (no CAS 60-57-1);
-– l’endrine (no CAS 72-20-8);
-– l’heptachlore (no CAS 76-44-8)
-et l’époxy-heptachlore (no CAS 1024-57-3);
-– l’isodrine (no CAS 465-73-6);
-– le kélévane (no CAS 4234-79-1);
-– le chlordécone (képone, no CAS 143-50-0);
-– le mirex (no CAS 2385-85-5);
-– la télodrine (no CAS 297-78-9);
-– le strobane (no CAS 8001-50-1) et le toxaphène (no CAS 8001-35-2).
+– aldrine (no CAS22 309-00-2);
+– chlordane (no CAS 57-74-9);
+– chlordécone (képone, no CAS 143-50-0);
+– dieldrine (no CAS 60-57-1);
+– endosulfane (no CAS 115-29-7) et
+ses isomères (no CAS 959-98-8 et no CAS 33213-65-9);
+– endrine (no CAS 72-20-8);
+– heptachlore (no CAS 76-44-8) et
+époxy heptachlore (no CAS 1024-57-3);
+– isodrine (no CAS 465-73-6);
+– kélévane (no CAS 4234-79-1);
+– mirex (no CAS 2385-85-5);
+– strobane (no CAS 8001-50-1);
+– télodrine (no CAS 297-78-9);
+– toxaphène (no CAS 8001-35-2).
 
 c.
 
@@ -807,8 +811,6 @@ d.
 Biphényles, terphényles, naphtalènes et diarylalcanes halogénés
 – biphényles halogénés du type C12HnX10-n;
 X = halogène, 0 ≤ n ≤ 9
-– terphényles halogénés du type C18HnX14–n;
-X = halogène, 0 ≤ n ≤ 13
 
 Nouvelle expression introduite par le ch. I de l’O du 7 nov. 2012, en vigueur depuis le
 1er déc. 2012 (RO 2012 6161). Il a été tenu compte de cette mod. dans tout le texte.
@@ -823,9 +825,12 @@ Protection de l’équilibre écologique
 –
 –
 –
+–
 
 12
 
+terphényles halogénés du type C18HnX14–n;
+X = halogène, 0 ≤ n ≤ 13
 naphtalènes halogénés du type C10HnX8–n;
 X = halogène, 0 ≤ n ≤ 7
 monométhyltétrachlorodiphénylméthane (no CAS 76253-60-6);
@@ -1684,7 +1689,7 @@ d.
 un système fonctionnel garantit que les déchets de substances stables dans
 l’air sont éliminés dans le respect de l’environnement.
 
-4…
+4 ...
 5 Sur demande motivée, l’OFEV peut octroyer des dérogations temporaires pour
 
 d’autres emplois de substances stables dans l’air si:
@@ -2180,7 +2185,7 @@ Réduction des risques liés aux produits chimiques
 
 Dispositions transitoires
 
-1 et 2 …
+1 et 2 ...
 3 En ce qui concerne l’emploi de mercure dans des installations de fabrication de
 
 chlore existantes, c’est le département compétent en matière de protection de

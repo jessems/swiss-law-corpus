@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Verordnung vom 18. Mai 2005 zur Reduktion von Risiken beim Umgang mit bestimmten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)"
 short: "ChemRRV"
 lang: "de"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20130601/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20130601-de-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20130901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -18,7 +18,7 @@ Zubereitungen und Gegenständen
 814.81
 
 (Chemikalien-Risikoreduktions-Verordnung, ChemRRV)
-vom 18. Mai 2005 (Stand am 1. Juni 2013)
+vom 18. Mai 2005 (Stand am 1. September 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 2 Absatz 4, 19, 22 Absatz 2, 24, 38, 39 Absatz 2, 44
@@ -44,9 +44,7 @@ Gegenstand und Geltungsbereich
 
 a.
 
-verbietet den Umgang mit den in den Anhängen geregelten besonders
-gefährlichen Stoffen, Zubereitungen und Gegenständen oder schränkt ihn
-ein;
+verbietet den Umgang mit den in den Anhängen geregelten besonders gefährlichen Stoffen, Zubereitungen und Gegenständen oder schränkt ihn ein;
 
 b.
 
@@ -117,11 +115,10 @@ dieser Verordnung:12
 a.
 
 Herstellerin: jede natürliche oder juristische Person, die Stoffe, Zubereitungen oder Gegenstände beruflich oder gewerblich herstellt, gewinnt oder einführt; als Herstellerin gilt auch, wer Stoffe, Zubereitungen oder Gegenstände
-in der Schweiz bezieht und sie in unveränderter Zusammensetzung unter
-eigenem Handelsnamen oder für einen anderen Verwendungszweck beruflich oder gewerblich abgibt; lässt eine Person einen Stoff, eine Zubereitung
-oder einen Gegenstand durch einen Dritten in der Schweiz herstellen, so gilt
-sie als alleinige Herstellerin, sofern sie in der Schweiz Wohnsitz oder
-Geschäftssitz hat;
+in der Schweiz bezieht und sie in unveränderter Zusammensetzung unter eigenem Handelsnamen oder für einen anderen Verwendungszweck beruflich
+oder gewerblich abgibt; lässt eine Person einen Stoff, eine Zubereitung oder
+einen Gegenstand durch einen Dritten in der Schweiz herstellen, so gilt sie
+als alleinige Herstellerin, sofern sie in der Schweiz Wohnsitz oder Geschäftssitz hat;
 
 b.
 
@@ -337,8 +334,7 @@ wiederholt fahrlässig gegen die für den Anwendungsbereich der Fachbewilligung
 relevanten Vorschriften der Umwelt-, der Gesundheits- oder der Arbeitnehmerschutzgesetzgebung, so kann die kantonale Behörde mittels Verfügung:
 a.
 
-von der betreffenden Person verlangen, dass sie einen Kurs besucht oder
-eine Fachprüfung ablegt; oder
+von der betreffenden Person verlangen, dass sie einen Kurs besucht oder eine Fachprüfung ablegt; oder
 
 b.
 
@@ -723,7 +719,8 @@ c.
 aus Altölen hergestellte Schmieröle und -fette mit höchstens 1 ppm halogenierten Biphenylen.
 
 Bereinigt gemäss Ziff. I 3 der V vom 15. Dez. 2006 (AS 2007 111), Ziff. I 6 der V vom
-10. Dez. 2010, in Kraft seit 1. Febr. 2011 und 1. Aug. 2011 (AS 2011 113).
+10. Dez. 2010 (AS 2011 113) und Ziff. II Abs. 3 der V vom 7. Nov. 2012, in Kraft seit
+1. Sept. 2013 (AS 2012 6161).
 
 Chemikalien-Risikoreduktions-Verordnung
 
@@ -763,16 +760,19 @@ b.
 Alizyklische Mehrringsysteme
 – Aldrin (CAS-Nr. 309-00-2);
 – Chlordan (CAS-Nr. 57-74-9);
+– Chlordecon (Kepon, CAS-Nr. 143-50-0);
 – Dieldrin (CAS-Nr. 60-57-1);
+– Endosulfan (CAS-Nr. 115-29-7) und
+seine Isomeren (CAS-Nr. 959-98-8 und CAS-Nr. 33213-65-9);
 – Endrin (CAS-Nr. 72-20-8);
 – Heptachlor (CAS-Nr. 76-44-8) und
 Heptachlorepoxid (CAS-Nr. 1024-57-3);
 – Isodrin (CAS-Nr. 465-73-6);
 – Kelevan (CAS-Nr. 4234-79-1);
-– Chlordecon (Kepon, CAS-Nr. 143-50-0);
 – Mirex (CAS-Nr. 2385-85-5);
+– Strobane (CAS-Nr. 8001-50-1);
 – Telodrin (CAS-Nr. 297-78-9);
-– Strobane (CAS-Nr. 8001-50-1) und Toxaphen (CAS-Nr. 8001-35-2).
+– Toxaphen (CAS-Nr. 8001-35-2).
 
 c.
 
@@ -781,6 +781,14 @@ Halogenierte Benzole
 – Pentachlorbenzol (CAS-Nr. 608-93-5);
 – Hexachlorbenzol (CAS-Nr. 118-74-1).
 
+11
+
+814.81
+
+12
+
+Schutz des ökologischen Gleichgewichts
+
 d.
 
 Halogenierte Biphenyle, Terphenyle, Naphthaline und Diarylalkane
@@ -788,24 +796,11 @@ Halogenierte Biphenyle, Terphenyle, Naphthaline und Diarylalkane
 X = Halogen, 0  n  9
 – halogenierte Terphenyle der Formel C18HnX14–n;
 X = Halogen, 0  n  13
-11
-
-814.81
-
-Schutz des ökologischen Gleichgewichts
-
-–
-–
-–
-–
-
-12
-
-halogenierte Naphthaline der Formel C10HnX8–n;
+– halogenierte Naphthaline der Formel C10HnX8–n;
 X = Halogen, 0  n  7
-Monomethyltetrachlordiphenylmethan (CAS-Nr. 76253-60-6);
-Monomethyldichlordiphenylmethan;
-Monomethyldibromdiphenylmethan (CAS-Nr. 99688-47-8).
+– Monomethyltetrachlordiphenylmethan (CAS-Nr. 76253-60-6);
+– Monomethyldichlordiphenylmethan;
+– Monomethyldibromdiphenylmethan (CAS-Nr. 99688-47-8).
 
 e.
 
@@ -4600,9 +4595,8 @@ Gebrauchsanweisung
 1 Bei Geschirrspülmitteln für Maschinen, die im Haushalt verwendet werden, muss
 
 in der Gebrauchsanweisung die Standarddosierung in Gramm oder Millilitern oder
-die Anzahl der Tabs, die für den Hauptwaschgang bei normal verschmutztem
-Geschirr in einer voll beladenen Geschirrspülmaschine für 12 Gedecke erforderlich
-ist, angegeben werden; ist die Dosierung von der Wasserhärte abhängig, so müssen
+die Anzahl der Tabs, die für den Hauptwaschgang bei normal verschmutztem Geschirr in einer voll beladenen Geschirrspülmaschine für 12 Gedecke erforderlich ist,
+angegeben werden; ist die Dosierung von der Wasserhärte abhängig, so müssen
 diese Angaben um Angaben zur Dosierung bei den Gesamthärtegraden weich, mittel
 und hart ergänzt werden.
 
@@ -4673,9 +4667,7 @@ alle Inhaltsstoffe in absteigender Reihenfolge entsprechend ihrem Gewichtsanteil
 d.
 
 Für jeden Inhaltsstoff sind die chemische oder IUPAC-Bezeichnung, die
-CAS-Nummer und, falls verfügbar, die INCI96-Bezeichnung sowie die
-Bezeichnung im Schweizerischen oder im Europäischen Arzneibuch
-anzugeben. Verunreinigungen gelten nicht als Inhaltsstoffe.
+CAS-Nummer und, falls verfügbar, die INCI96-Bezeichnung sowie die Bezeichnung im Schweizerischen oder im Europäischen Arzneibuch anzugeben. Verunreinigungen gelten nicht als Inhaltsstoffe.
 
 Ausnahmen
 
@@ -5461,8 +5453,7 @@ schutzzonen (Art. 29 Abs. 2 GSchV) gilt die Pflanzenschutzmittelverordnung vom
 18. Mai 2005110.
 4 Für die Verwendung von Pflanzenschutzmitteln in den Zuströmbereichen Zu und
 Zo (Art. 29 Abs. 1 Bst. c und d GSchV) legen die Kantone, unter Berücksichtigung
-der Ausnahmen nach Ziffer 1.2 Absätze 2, 4 und 5, über die Absätze 1 und 2
-hinausgehende Einschränkungen fest, soweit dies zum Schutz der Gewässer erfor108
+der Ausnahmen nach Ziffer 1.2 Absätze 2, 4 und 5, über die Absätze 1 und 2 hinausgehende Einschränkungen fest, soweit dies zum Schutz der Gewässer erforder108
 
 Bereinigt gemäss Ziff. II Abs. 3 der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 2012
 (AS 2012 6161)
@@ -5475,8 +5466,8 @@ Bereinigt gemäss Ziff. II Abs. 3 der V vom 7. Nov. 2012, in Kraft seit 1. Dez. 
 
 Schutz des ökologischen Gleichgewichts
 
-derlich ist. Insbesondere schränken sie die Verwendung eines Pflanzenschutzmittels
-im Zuströmbereich Zu ein, wenn dieses in einer Trinkwasserfassung festgestellt wird
+lich ist. Insbesondere schränken sie die Verwendung eines Pflanzenschutzmittels im
+Zuströmbereich Zu ein, wenn dieses in einer Trinkwasserfassung festgestellt wird
 und die Anforderungen an genutztes oder zur Nutzung vorgesehenes Grundwasser
 wiederholt nicht erfüllt werden.
 5 Für die Verwendung von Pflanzenschutzmitteln auf und an Gleisanlagen ausser-
@@ -5882,15 +5873,13 @@ Breite entlang der Bestockung ist verboten.
 
 Ausnahmen
 
-1 Die
+1 Die kantonale Behörde kann in Abweichung vom Verbot nach Ziffer 3.3.1 Ab-
 
-kantonale Behörde kann in Abweichung vom Verbot nach Ziffer 3.3.1
-Absatz 2 gestatten, dass flüssige Hof- und Recyclingdünger in der Zone S2 von
+satz 2 gestatten, dass flüssige Hof- und Recyclingdünger in der Zone S2 von
 Grundwasserschutzzonen pro Vegetationsperiode bis dreimal in angemessenen
 Abständen in einer Menge von höchstens 20 m3 pro ha ausgebracht werden dürfen,
 wenn aufgrund der Bodenbeschaffenheit gewährleistet ist, dass keine pathogenen
 Mikroorganismen in die Grundwasserfassung oder -anreicherungsanlage gelangen.
-
 2 In Abweichung vom Verbot nach Ziffer 3.3.1 Absatz 5 und unter Vorbehalt von
 
 Ziffer 3.3.1 Absätze 1–4 kann die Anwendung von Düngern im Wald und in einem
@@ -6223,8 +6212,7 @@ Schutz des ökologischen Gleichgewichts
 
 b.
 
-die Einfuhr von Gegenständen, wenn diese im Inland nur veredelt oder
-anders verpackt und in vollem Umfang wieder ausgeführt werden;
+die Einfuhr von Gegenständen, wenn diese im Inland nur veredelt oder anders verpackt und in vollem Umfang wieder ausgeführt werden;
 
 c.
 
@@ -6324,8 +6312,7 @@ sowie von Gegenständen mit solchen Schaumstoffen;
 c.
 
 die Abgabe und die Verwendung von Schaumstoffen, bei deren Herstellung
-in der Luft stabile Stoffe (Anhang 1.5) verwendet werden, sowie von
-Gegenständen mit solchen Schaumstoffen.
+in der Luft stabile Stoffe (Anhang 1.5) verwendet werden, sowie von Gegenständen mit solchen Schaumstoffen.
 
 d.
 
@@ -8240,8 +8227,7 @@ für Kunststoffkästen und -paletten, wenn:
 Recycling der Kunststoffkästen und -paletten zurückzuführen ist,
 2. die für das Recycling verwendeten Stoffe nur von anderen Kunststoffkästen und -paletten stammen,
 3. die Zugabe von anderen als in Ziffer 2 dieses Buchstabens genannten
-Stoffen sich auf das technisch notwendige Mindestmass, höchstens
-jedoch auf einen Massengehalt von 20 % beschränkt, und
+Stoffen sich auf das technisch notwendige Mindestmass, höchstens jedoch auf einen Massengehalt von 20 % beschränkt, und
 4. während des Recyclings Schwermetalle nicht bewusst zugegeben worden sind.
 
 124
@@ -8252,7 +8238,8 @@ Chemikalien-Risikoreduktions-Verordnung
 
 2 Das BAFU kann im Einvernehmen mit dem BAG auf begründeten Antrag Aus-
 
-nahmen für weitere Verpackungen zulassen. Es berücksichtigt dabei die auf Artikel 11 Absatz 3 der Richtlinie 94/62/EG des Europäischen Parlaments und des Rates
+nahmen für weitere Verpackungen zulassen. Es berücksichtigt dabei die auf Artikel
+11 Absatz 3 der Richtlinie 94/62/EG des Europäischen Parlaments und des Rates
 vom 20. Dezember 1994141 über Verpackungen und Verpackungsabfälle gestützten
 Entscheidungen der Europäischen Kommission sowie den Stand der Technik.
 
@@ -8264,10 +8251,8 @@ Begriffe
 
 Fahrzeuge sind Personenkraftwagen und leichte Nutzfahrzeuge nach der Richtlinie
 2000/53/EG des Europäischen Parlaments und des Rates vom 18. September
-2000142 über Altfahrzeuge, die unter die Klassen M1 oder N1 von Anhang II
-Abschnitt A der Richtlinie 70/156/EWG des Rates vom 6. Februar 1970143 zur
-Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Betriebserlaubnis
-für Kraftfahrzeuge und Kraftfahrzeuganhänger fallen.
+2000142 über Altfahrzeuge, die unter die Klassen M1 oder N1 von Anhang II Abschnitt A der Richtlinie 70/156/EWG des Rates vom 6. Februar 1970143 zur Angleichung der Rechtsvorschriften der Mitgliedstaaten über die Betriebserlaubnis für
+Kraftfahrzeuge und Kraftfahrzeuganhänger fallen.
 
 5.2
 
@@ -8668,8 +8653,7 @@ die Herstellerin die technischen Unterlagen erstellt hat;
 
 c.
 
-die Herstellerin die Anforderungen von Ziffer 4.1 Absatz 7 Buchstabe a
-erfüllt hat.
+die Herstellerin die Anforderungen von Ziffer 4.1 Absatz 7 Buchstabe a erfüllt hat.
 
 3 Die Importeurin hat ihren Namen, ihren eingetragenen Handelsnamen oder ihre
 
@@ -8699,8 +8683,7 @@ Behörde darüber zu unterrichten.
 6 Die Importeurin, die der Auffassung ist oder Grund zu der Annahme hat, dass ein
 
 von ihr in Verkehr gebrachtes Elektro- oder Elektronikgerät nicht den Anforderungen dieses Anhangs entspricht, muss unverzüglich die erforderlichen Korrekturmassnahmen ergreifen, um die Konformität dieses Geräts herzustellen, es gegebenenfalls vom Markt zu nehmen oder zurückzurufen; sie hat unverzüglich die
-zuständige kantonale Behörde darüber zu unterrichten, wobei sie ausführliche
-Angaben macht, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmassnahmen.
+zuständige kantonale Behörde darüber zu unterrichten, wobei sie ausführliche Angaben macht, insbesondere über die Nichtkonformität und die ergriffenen Korrekturmassnahmen.
 7 Die Pflichten der Importeurin nach den Absätzen 1–6 beziehen sich nicht auf
 
 Gegenstände, Geräte, Grosswerkzeuge, Grossanlagen, Verkehrsmittel, Maschinen
@@ -8844,9 +8827,8 @@ nach den Absätzen 1 und 2 in Verkehr gebracht worden sind; oder
 b.
 
 Stoffe in Verwendungen enthalten, für die eine Ausnahme nach den Anhängen III und IV der Richtlinie 2011/65/EU galt, und die vor Auslaufen dieser
-Ausnahme in der Schweiz oder einem Mitgliedsstaat der Europäischen
-Union (EU) oder der Europäischen Freihandelsassoziation (EFTA) erstmals
-in Verkehr gebracht worden sind, wenn bei diesen Geräten die Bestandteile,
+Ausnahme in der Schweiz oder einem Mitgliedsstaat der Europäischen Union (EU) oder der Europäischen Freihandelsassoziation (EFTA) erstmals in
+Verkehr gebracht worden sind, wenn bei diesen Geräten die Bestandteile,
 die von der Ausnahme betroffen waren, ersetzt werden.
 
 4 Die Verbote nach Ziffer 2 gelten auch nicht für die Wiederverwendung von Ersatz-
