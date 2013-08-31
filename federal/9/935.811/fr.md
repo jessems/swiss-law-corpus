@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/186"
 title: "Ordonnance du 15 mars 2013 sur les professions relevant du domaine de la psychologie (Ordonnance sur les professions de la psychologie, OPsy)"
 short: "OPsy"
 lang: "fr"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/186/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-186-20130401-fr-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/186/20130901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-186-20130901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 sur les professions relevant du domaine de la psychologie
 (Ordonnance sur les professions de la psychologie, OPsy)
-du 15 mars 2013 (Etat le 1er avril 2013)
+du 15 mars 2013 (Etat le 1er septembre 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 6, al. 3, 10, 13, al. 2, 23, al. 2, 37, al. 3, 40, al. 2, 47 et 49, al. 1, de la loi
@@ -182,31 +182,7 @@ parenthèses.
 
 de l’art. 12, al. 2bis, 1re phrase, de l’ordonnance du 27 juin 2007 sur les professions
 médicales5 sont réservées.
-Art. 7
-
-Fournisseurs de prestations
-
-Les fournisseurs de prestations visés à l’art. 23, al. 2, LPsy doivent fournir à
-l’autorité cantonale compétente les documents suivants:
-a.
-
-la preuve de leur nationalité;
-
-b.
-
-une attestation prouvant qu’ils exercent légalement l’activité en question
-dans leur pays d’établissement et qu’ils ne sont soumis, au moment où
-l’attestation est délivrée, à aucune restriction dans l’exercice de leur profession;
-
-c.
-
-la preuve de leurs qualifications professionnelles; et
-
-d.
-
-la preuve d’une assurance de responsabilité civile professionnelle ou d’une
-garantie financière comparable.
-
+Art. 76
 Art. 8
 
 Emoluments
@@ -226,20 +202,8 @@ appropriée.
 
 4 Les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émolu-
 
-ments6 sont applicables, à moins que la présente ordonnance n’en dispose autrement.
-
-5
-6
-
-RS 811.112.0
-RS 172.041.1
-
-3
-
-935.811
+ments7 sont applicables, à moins que la présente ordonnance n’en dispose autrement.
 Art. 9
-
-Services
 
 Filières de formation postgrade en psychothérapie accréditées
 à titre provisoire
@@ -255,11 +219,24 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 2013.
 
-4
+5
+6
 
-Ordonnance sur les professions de la psychologie
+7
+
+RS 811.112.0
+Abrogé par le ch. 3 de l’annexe 2 à l’O du 26 juin 2013 sur l’obligation des prestataires de
+services de déclarer leurs qualifications professionnelles dans le cadre des professions
+réglementées et sur la vérification de ces qualifications, avec effet au 1er sept. 2013
+(RO 2013 2421).
+RS 172.041.1
+
+3
 
 935.811
+
+Services
+
 Annexe 1
 (art. 8, al. 1)
 
@@ -302,11 +279,11 @@ avec l’art. 34, al. 1, LPsy
 
 2.
 
-5
+4
 
 935.811
 
-Services
+Ordonnance sur les professions de la psychologie
 
 Annexe 2
 (art. 9, al. 1)
@@ -341,11 +318,11 @@ Unité d’Enseignement du Centre d’Etudes de la Famille (UE-CEF), 1004 Lausan
 Formation Postgraduée en Psychothérapie cognitivo-comportementale
 Association Suisse de Psychothérapie Cognitive (ASPCo), 1219 Châtelaine
 
-6
-
-Ordonnance sur les professions de la psychologie
+5
 
 935.811
+
+Services
 
 Formation Postgraduée en Psychothérapie Psychanalytique de l’Arc Jurassien
 (FPPP-AJ)
@@ -380,11 +357,11 @@ Modulares Weiterbildungscurriculum in Psychotherapie nach den Richtlinien
 des SBAP
 Schweizerischer Berufsverband für Angewandte Psychologie SBAP, 8006 Zürich
 
-7
+6
+
+Ordonnance sur les professions de la psychologie
 
 935.811
-
-Services
 
 Modulares Weiterbildungscurriculum in Psychotherapie nach den Richtlinien
 der FSP
@@ -420,11 +397,11 @@ Ausbildungszentrum für Psychoanalytische Psychotherapie (AZPP), 4054 Basel
 Postgraduale Weiterbildung in Psychoanalytischer Psychotherapie
 Psychoanalytisches Seminar Bern, 3000 Bern
 
-8
-
-Ordonnance sur les professions de la psychologie
+7
 
 935.811
+
+Services
 
 Postgraduale Weiterbildung in psychoanalytischer Psychotherapie, Master of
 Advanced Studies in Psychoanalytic Psychotherapy
@@ -460,11 +437,11 @@ Zentrum für Systemische Therapie und Beratung ZSB, 3007 Bern in Kooperation
 mit dem IAP Institut für Angewandte Psychologie der Zürcher Hochschule für
 Angewandte Wissenschaften ZHAW, 8032 Zürich
 
-9
+8
+
+Ordonnance sur les professions de la psychologie
 
 935.811
-
-Services
 
 Postgraduale Weiterbildung in systemischer und kognitiv-behavioraler
 Psychotherapie mit Schwerpunkt Kinder und Jugendliche
@@ -501,11 +478,11 @@ Weiterbildung «Integrative Körperpsychotherapie IBP»
 (Integrative Body Psychotherapy) IBP Institut, 8400 Winterthur
 Weiterbildung in analytischer Psychologie (nach C.G. Jung)
 Internationales Seminar für Analytische Psychologie (ISAP), 8044 Zürich
-10
-
-Ordonnance sur les professions de la psychologie
+9
 
 935.811
+
+Services
 
 Weiterbildung in analytischer Psychologie und Psychotherapie
 mit Schwerpunkt Erwachsene, Schwerpunkt Kinder oder Schwerpunkt
@@ -521,10 +498,4 @@ Weiterbildung zur/zum TransaktionsanalytikerIn im Fachbereich
 Psychotherapie (Certified Transactional Analyst in Psychotherapy)
 Institut für Psychotherapie der Schweizerischen Gesellschaft für Transaktionsanalyse, 5400 Baden
 
-11
-
-935.811
-
-12
-
-Services
+10
