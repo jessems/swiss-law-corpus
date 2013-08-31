@@ -4,21 +4,21 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/352"
 title: "Ordinanza del DFI del 16 maggio 2007 sui controlli nell'ambito della convenzione sulla conservazione delle specie (Ordinanza sui controlli CITES)"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/352/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-352-20130101-it-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/352/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-352-20130901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-Ordinanza del DEFR
+Ordinanza del DFI
 sui controlli nell’ambito della convenzione
 sulla conservazione delle specie
 
 453.1
 
 (Ordinanza sui controlli CITES)
-del 16 maggio 2007 (Stato 1° gennaio 2013)
+del 16 maggio 2007 (Stato 1° settembre 2013)
 
-Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)1,
+Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 1 capoverso 2, 8 capoverso 2 lettera b, 21 capoverso 2 e 30
 dell’ordinanza del 18 aprile 20072 sulla conservazione delle specie (OCS),3
 ordina:
@@ -67,10 +67,10 @@ con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il present
 2
 RS 453
 3
-Nuovo testo giusta il n. II dell’O del DEFR del 14 ott. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. II dell’O del DFI del 14 ott. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5389).
 4
-Nuova espr. giusta il n. II dell’O del DEFR del 14 ott. 2010, in vigore dal 1° gen. 2011
+Nuova espr. giusta il n. II dell’O del DFI del 14 ott. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5389). Di detta mod. é tenuto conto in tutto il presente testo.
 
 1
@@ -149,10 +149,10 @@ conservazione delle specie è abrogata.
 
 2
 
-Nuovo testo giusta il n. I dell’O del DEFR del 2 giu. 2008, in vigore dal 15 giu. 2008
+Nuovo testo giusta il n. I dell’O del DFI del 2 giu. 2008, in vigore dal 15 giu. 2008
 (RU 2008 2433).
 RS 0.453
-Introdotto dal n. I dell’O del DEFR del 14 ott. 2010, in vigore dal 1° gen. 2011
+Introdotto dal n. I dell’O del DFI del 14 ott. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5389).
 
 Ordinanza sui controlli CITES
@@ -242,8 +242,8 @@ Pesce napoleone (Cheilinus undulatus)
 Anguilla (Anguilla anguilla)
 Tutte le specie di storioni (Acipenseriformes) e Arapaima gigas
 
-Originario all. Nuovo testo giusta il n. I dell’O del DEFR del 31 gen. 2012 (RU 2012
-583). Aggiornato dal n. I cpv. 1 dell’O del DEFR del 16 nov. 2012, in vigore dal
+Originario all. Nuovo testo giusta il n. I dell’O del DFI del 31 gen. 2012 (RU 2012 583).
+Aggiornato dal n. I cpv. 1 dell’O del DFI del 16 nov. 2012, in vigore dal
 1° gen. 2013 (RU 2012 6479).
 RS 0.453
 
@@ -859,7 +859,8 @@ Mogano americano (Swietenia spp.)
 ex 4407.2910–2990
 Afrormosia (Pericopsis elata), cedro spagnolo (Cedrela
 odorata originario del Guatemala, della Colombia o del Perù),
-ramino (Gonystylus spp.), palissandro di Rio o jacaranda (Dalbergia nigra), legno di sandalo rosso (Pterocarpus
+ramino (Gonystylus spp.), palissandro di Rio o jacaranda
+(Dalbergia nigra), legno di sandalo rosso (Pterocarpus
 santalinus)
 ex 4407.9911; 4407.9990
 Prunus africana, legno di agar (Aquilaria spp. e Gyrinops spp.),
@@ -892,14 +893,16 @@ sandalo rosso (Pterocarpus santalinus)
 ex 4408.9000
 Prunus africana, legno di agar (Aquilaria spp. e Gyrinops spp.),
 Tetracentron sinense, almendro (Dipteryx panamensis), legno
-di guaiaco o Lignum vitae o Palo Santo (Guaiacum spp., Bulnesia sarmientoi), Ayuque (Balmea stormiae), legno di pernambuco, pau-Brasil o Brazilwood (Caesalpinia echinata), Gavilan
-(Oreomunnea pterocarpa), legno di guaiaco o Lignum vitae
-(Guaiacum spp.), Macacauba (Platymiscium pleiostachyum),
-palissandri (diversi): cocobolo o Black Rosewood o Nicaraguan
-Rosewood o palissandro cocobolo (Dalbergia retusa originario
-del Guatemala), palissandro Honduras o Honduras Rosewood
-(Dalbergia stevensonii originario del Guatemala), noce della
-Costa Rica (Caryocar costaricense), palissandro (Aniba rosaeodora), Magnolia liliifera var. obovata
+di guaiaco o Lignum vitae o Palo Santo (Guaiacum spp.,
+Bulnesia sarmientoi), Ayuque (Balmea stormiae), legno di
+pernambuco, pau-Brasil o Brazilwood (Caesalpinia echinata),
+Gavilan (Oreomunnea pterocarpa), legno di guaiaco o Lignum
+vitae (Guaiacum spp.), Macacauba (Platymiscium pleiostachyum), palissandri (diversi): cocobolo o Black Rosewood o
+Nicaraguan Rosewood o palissandro cocobolo (Dalbergia
+retusa originario del Guatemala), palissandro Honduras o
+Honduras Rosewood (Dalbergia stevensonii originario del
+Guatemala), noce della Costa Rica (Caryocar costaricense),
+palissandro (Aniba rosaeodora), Magnolia liliifera var. obovata
 
 13
 
@@ -1169,8 +1172,8 @@ Black Rosewood: si veda legno di rosa/Rosewood
 Bois de rose: si veda legno di rosa/Rosewood
 Brazilwood: si veda legno di pernambuco
 Cedro
-Cedrela fissilis
 Cedro, Cedro Batata, Cedro
+Cedrela fissilis
 Blanco, Cedro Branco, Cedro
 Colorado, Cedro Misionero,
 Cedro Rosdao, Cedro Vermelho
@@ -1209,8 +1212,8 @@ Cocobolo: si veda legno di rosa/Rosewood
 
 18
 
-Introdotto dal n. I cpv. 2 dell’O del DEFR del 16 nov. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6479).
+Introdotto dal n. I cpv. 2 dell’O del DFI del 16 nov. 2012, in vigore dal 1° gen. 2013 (RU
+2012 6479).
 
 453.1
 
@@ -1676,105 +1679,149 @@ Paese
 
 Animale, pianta, prodotto
 
-Notifica13
+Notifica
 
-Bahrein
-(Stato non contraente)
-Belize
-Comore
+Afghanistan
 
+Tutte le importazioni,
+esportazioni e riesportazioni
+commerciali
 Falco cherrug
 
-N. 2010/012 (15 giu. 2010)
+N. 2013/018 (17 mag. 2013)
 
 Myrmecophila tibicinis
+Pandinus imperator
+Hippopotamus amphibius
 Phelsuma comorensis;
 Phelsuma v-nigra
 Poicephalus robustus;
 Stigmochelys (in passato
 Geochelone) pardalis
-Prunus africana
-Tutte le importazioni,
-esportazioni e riesportazioni
-commerciali
+Pericopsis elata
 Tutte le importazioni,
 esportazioni e riesportazioni
 commerciali
 Strombus gigas
+Tutte le importazioni,
+esportazioni e riesportazioni
+commerciali
 Psittacus erithacus
+Chamaeleo feae
 Prunus africana
 Strombus gigas
 
-N. 2010/012 (15 giu. 2010)
-N. 2010/012 (15 giu. 2010)
+N. 2012/059 (25 set. 2012)
+N. 2013/013 (2 mag. 2013)
+N. 2012/059 (25 set. 2012)
+N. 2012/059 (25 set. 2012)
 
-Pterocarpus santalinus
+Huso huso
+
+N. 2013/013 (2 mag. 2013)
+
 Corucia zebrata
 Ornithoptera urvillianus
 Ornithoptera victoriae
+Huso huso
 Cuora galbinifrons
+Heosemys annandalii
+Heosemys grandis
 Naja spp. (= N. atra,
-N. kaouthia, N. siamensis)
-Dendrobium nobile
 
-N. 2010/012 (15 giu. 2010)
-N. 2010/012 (15 giu. 2010)
+N. 2012/059 (25 set. 2012)
 
+Bahrein
+(Stato non contraente)
+Belize
+Benin
+Camerun
+Comore
 Congo
 (Repubblica democratica)
-
-Gabon
+Costa d’Avorio
 Gibuti
 Grenada
+Guinea
 Guinea Equatoriale
+
 Haiti
 (Stato non contraente)
-India
+Iran
+(Repubblica Islamica dell’)
 Isole Salomone
 
+Kazakistan
 Laos
 
 12
 
-13
+N. 2012/059 (25 set. 2012)
 
-N. 2010/012 (15 giu. 2010)
+N. 2012/059 (25 set. 2012)
+N. 2012/059 (25 set. 2012)
+N. 2013/019 (17 mag. 2013)
+N. 2012/059 (25 set. 2012)
+N. 2013/017 (16 mag. 2013)
+N. 2012/059 (25 set. 2012)
 
-N. 2008/041 (7 lug. 2008)
-N. 2011/010 (19 gen. 2011)
-N. 2010/012 (15 giu. 2010)
-N. 2010/012 (15 giu. 2010)
-N. 2010/012 (15 giu. 2010)
+N. 2012/059 (25 set. 2012)
 
-N. 2010/012 (15 giu. 2010)
+N. 2013/013 (2 mag. 2013)
+N. 2012/059 (25 set. 2012)
 
-Introdotto dal n. II cpv. 2 dell’O del DEFR del 14 ott. 2010 (RU 2010 5389). Nuovo testo
-giusta il n. I dell’O del DEFR del 31 gen. 2012, in vigore dal 15 feb. 2012 (RU 2012
-583).
-Le mod. sono consultabili sul sito Internet del Segretariato CITES (www.cites.org).
+Introdotto dal n. II cpv. 2 dell’O del DFI del 14 ott. 2010 (RU 2010 5389). Nuovo testo
+giusta il n. I dell’O del DFI del 14 ago. 2013, in vigore dal 1° set. 2013 (RU 2013 2689).
 
 25
 
 453.1
 
-Protezione della natura e del paesaggio
-
 Paese
+
+Lesotho
+Madagascar
+
+Mali
+Mauritania
+Mozambico
+
+Myanmar
+Niger
+Ruanda
+Russia (Federazione)
+Somalia
+
+Sudan
+Sudan del Sud
+
+26
+
+Protezione della natura e del paesaggio
 
 Animale, pianta, prodotto
 
-Madagascar
+Notifica
 
+N. kaouthia, N. siamensis)
+Dendrobium nobile
+Tutte le importazioni,
+N. 2013/020 (17 mag. 2013)
+esportazioni e riesportazioni
+commerciali
+N. 2012/059 (25 set. 2012)
 Coracopis vasa
-N. 2010/012 (15 giu. 2010)
-Calumma spp. e Furcifer spp.
-(eccetto C. andringitraense,
-C. boettgeri, C. fallax, C. gallus,
-C. glawi, C. globifer,
-C. guillaumeti, C. malthe,
-C. marojezense,
-C. oshaughnessyi, C. vencesi,
-F. bifidus, F. lateralis,
+Calumma spp. (in passato Chamaeleo spp.) e Furcifer spp. (in
+passato Chamaeleo spp.) (eccetto
+C. andringitraense, C. boettgeri,
+C. brevicorne, C. fallax, C. gallus,
+C. gastrotaenia, C. glawi,
+C. globifer, C. guillaumeti,
+C. malthe, C. marojezense,
+C. nausutum, C. oshaughnessyi,
+C. parsonii, C. vencesi,
+F. antimena, F. bifidus,
+F. campani, F. lateralis, F. minor,
 F. oustaleti, F. pardalis,
 F. petteri, F. rhinoceratus,
 F. verrucosus e F. willsii)
@@ -1785,25 +1832,48 @@ P. quadriocellata)
 Crocodylus niloticus
 N. 2010/015 (17 giu. 2010)
 Poicephalus robustus
-N. 2010/012 (15 giu. 2010)
+N. 2012/059 (25 set. 2012)
 Uromastyx dispar
 Tutte le importazioni,
 N. 2004/055 (30 lug. 2004)
 esportazioni e riesportazioni
 commerciali
-N. 2010/012 (15 giu. 2010)
+N. 2012/059 (25 set. 2012)
 Cordylus tropidosternum
+Cordylus mossambicus
+Hippopotamus amphibius
 Cycadaceae, Stangeriaceae e
 Zamiaceae
 Rauvolfia serpentina
-N. 2010/012 (15 giu. 2010)
+N. 2012/059 (25 set. 2012)
+Chamaeleo africanus
+N. 2012/059 (25 set. 2012)
+Balearica regulorum
+N. 2013/013 (2 mag. 2013)
+Huso huso
+N. 2013/013 (2 mag. 2013)
 Tutte le importazioni,
 N. 2008/041 (3 lug. 2008)
 esportazioni e riesportazioni
 N. 2006/074 (14 dic. 2006)
 N. 2004/055 (30 lug. 2004)
+Balearica pavonina
+N. 2013/013 (2 mag. 2013)
+Balearica pavonina
+N. 2013/013 (2 mag. 2013)
+
+453.1
+
+Ordinanza sui controlli CITES
+
+Paese
+
+Animale, pianta, prodotto
+
+Tanzania
+
 Agapornis fischeri
-N. 2010/012 (15 giu. 2010)
+N. 2012/059 (25 set. 2012)
 Malacochersus tornieri
 È consentito il commercio di
 esemplari prodotti in stabilimenti
@@ -1811,27 +1881,24 @@ per i quali è fissata una quota
 annua di esportazione tra l’organo
 di gestione CITES e il Segretariato CITES.
 Prunus africana
+Balearica regulorum
+N. 2013/013 (2 mag. 2013)
 Poicephalus robustus
-N. 2010/012 (15 giu. 2010)
-Christensonia vietnamica
-N. 2010/012 (15 giu. 2010)
-Cuora amboinensis;
-Cuora galbinifrons
-Cycadaceae, Stangeriaceae e
-Zamiaceae
-
-Mali
-Mauritania
-Mozambico
-
-Myanmar
-Somalia
-
-Tanzania
+N. 2012/059 (25 set. 2012)
+Pandinus imperator
+N. 2013/013 (2 mag. 2013)
+Hippocampus kuda
+N. 2013/013 (2 mag. 2013)
 
 Togo
 Vietnam
 
-26
+Notifica
 
-Notifica13
+27
+
+453.1
+
+28
+
+Protezione della natura e del paesaggio
