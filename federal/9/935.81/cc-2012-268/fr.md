@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/268"
 title: "Loi fédérale du 18 mars 2011 sur les professions relevant du domaine de la psychologie (Loi sur les professions de la psychologie, LPsy)"
 short: "LPsy"
 lang: "fr"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20130401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20130401-fr-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/268/20130901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-268-20130901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ de la psychologie*
 935.81
 
 (Loi sur les professions de la psychologie, LPsy)
-du 18 mars 2011 (Etat le 1er avril 2013)
+du 18 mars 2011 (Etat le 1er septembre 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, et 97, al. 1, de la Constitution1,
@@ -513,7 +513,7 @@ ou communale n’est pas considéré comme une activité économique privée.
 
 Services
 
-Art. 23
+Art. 236
 
 Obligation de déclarer
 
@@ -523,20 +523,17 @@ titre d’activité économique privée sous leur propre responsabilité profess
 dans un autre canton pendant 90 jours au plus par année civile sans devoir requérir
 une autorisation de ce canton. Les restrictions et les charges liées à leur autorisation
 s’appliquent aussi à cette activité. Ces personnes doivent déclarer leur activité à
-l’autorité cantonale compétente.
-2 Les ressortissants étrangers qui, en vertu de dispositions de droit international, ont
+l’autorité cantonale compétente. Celle-ci inscrit l’annonce au registre.
+2 Les titulaires de qualifications professionnelles étrangères qui peuvent se prévaloir
 
-le droit d’exercer la psychothérapie en Suisse à titre d’activité économique privée
-sous leur propre responsabilité professionnelle sans autorisation pendant 90 jours au
-plus par année civile doivent déclarer leur activité à l’autorité cantonale compétente.
-Le Conseil fédéral détermine, sur la base des dispositions de droit international, les
-attestations que ces personnes doivent présenter.
-3 Les fournisseurs de prestations visés aux al. 1 et 2 ne peuvent exercer leur profes-
-
-sion que si l’autorité cantonale compétente a constaté le respect des conditions
-fixées.
-4 L’autorité cantonale inscrit la déclaration dans le registre.
-
+de l’annexe III de l’accord du 21 juin 1999 entre la Confédération suisse d’une part,
+et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes7, ou de l’annexe K de la Convention du 4 janvier 1960 instituant
+l’Association européenne de libre-échange (AELE)8 peuvent exercer sans autorisation une profession relevant du domaine de la psychothérapie à titre de prestataires
+de services. Ils doivent s’annoncer selon la procédure instaurée par la loi fédérale du
+14 décembre 2012 portant sur l’obligation des prestataires de services de déclarer
+leurs qualifications professionnelles dans le cadre des professions réglementées et
+sur la vérification de ces qualifications9. L’autorité cantonale compétente inscrit la
+déclaration au registre.
 Art. 24
 
 Conditions requises pour l’octroi de l’autorisation
@@ -568,21 +565,34 @@ Restrictions à l’autorisation et charges
 Le canton peut prévoir que l’autorisation de pratiquer est soumise à des restrictions
 professionnelles, temporelles ou géographiques ainsi qu’à des charges pour autant
 que ces restrictions et ces charges soient nécessaires pour garantir des soins psychothérapeutiques de qualité.
+6
+
+7
+8
+9
+
+8
+
+Nouvelle teneur selon l’art. 8 ch. 2 de la LF du 14 déc. 2012 portant sur l’obligation des
+prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des
+professions réglementées et sur la vérification de ces qualifications, en vigueur depuis le
+1er sept. 2013 (RO 2013 2417; FF 2012 4103).
+RS 0.142.112.681
+RS 0.632.31
+RS 935.01
+
+Loi sur les professions de la psychologie
+
 Art. 26
+
+935.81
 
 Retrait de l’autorisation
 
 L’autorisation est retirée si les conditions de l’octroi ne sont plus remplies ou si
 l’autorité compétente constate, sur la base d’événements survenus après l’octroi de
 l’autorisation, que celle-ci n’aurait pas dû être délivrée.
-
-8
-
-Loi sur les professions de la psychologie
-
 Art. 27
-
-935.81
 
 Devoirs professionnels
 
@@ -651,6 +661,11 @@ un avertissement;
 b.
 
 un blâme;
+9
+
+935.81
+
+Services
 
 c.
 
@@ -662,12 +677,7 @@ une interdiction pour le psychothérapeute d’exercer la psychothérapie à tit
 d’activité économique privée sous sa propre responsabilité professionnelle
 pendant six ans au plus;
 
-9
-
-935.81
 e.
-
-Services
 
 une interdiction définitive pour le psychothérapeute d’exercer la psychothérapie à titre d’activité économique privée sous sa propre responsabilité professionnelle.
 
@@ -721,14 +731,17 @@ commission del’acte.
 4 Si la violation des devoirs professionnels constitue un acte réprimé par le droit
 
 pénal, le délai de prescription plus long prévu par le droit pénal est applicable.
-5 L’autorité de surveillance peut tenir compte de faits prescrits pour évaluer les
-
-risques auxquels la santé publique est exposée en raison du comportement d’une
-personne qui fait l’objet d’une procédure disciplinaire.
 
 10
 
 Loi sur les professions de la psychologie
+
+935.81
+
+5 L’autorité de surveillance peut tenir compte de faits prescrits pour évaluer les
+
+risques auxquels la santé publique est exposée en raison du comportement d’une
+personne qui fait l’objet d’une procédure disciplinaire.
 
 Chapitre 6
 Section 1
@@ -739,8 +752,6 @@ Accréditation
 Art. 34
 
 Instance d’accréditation
-
-935.81
 
 1 L’accréditation des filières de formation postgrade menant à l’obtention d’un titre
 
@@ -804,17 +815,16 @@ postgrades fédéraux;
 f.
 
 rédiger régulièrement des rapports destinés au DFI.
-
-2 Le Conseil fédéral peut confier d’autres tâches à la commission.
-3 La commission peut traiter des données personnelles pour autant que l’accomplis-
-
-sement de ses tâches le requière.
-
 11
 
 935.81
 
 Services
+
+2 Le Conseil fédéral peut confier d’autres tâches à la commission.
+3 La commission peut traiter des données personnelles pour autant que l’accomplis-
+
+sement de ses tâches le requière.
 
 Section 3
 
@@ -833,7 +843,7 @@ Voies de droit
 1 Pour autant qu’elles ne soient pas des autorités cantonales, les organisations res-
 
 ponsables des filières de formation postgrade accréditées, se conformant à la loi
-fédérale du 20 décembre 1968 sur la procédure administrative6, prennent des décisions portant sur les points suivants:
+fédérale du 20 décembre 1968 sur la procédure administrative10, prennent des décisions portant sur les points suivants:
 a.
 
 la validation d’acquis et de périodes de formation postgrade;
@@ -877,6 +887,14 @@ formation postgrade accréditée régie par la présente loi.
 
 2 La poursuite pénale incombe aux cantons.
 
+10
+
+12
+
+RS 172.021
+
+Loi sur les professions de la psychologie
+
 Chapitre 8
 
 Dispositions finales
@@ -885,19 +903,10 @@ Art. 46
 
 Surveillance
 
-Le Conseil fédéral surveille l’exécution de la présente loi.
-
-6
-
-12
-
-RS 172.021
-
-Loi sur les professions de la psychologie
-
-Art. 47
-
 935.81
+
+Le Conseil fédéral surveille l’exécution de la présente loi.
+Art. 47
 
 Exécution
 
@@ -907,7 +916,7 @@ Art. 48
 Modification du droit en vigueur
 
 Les actes mentionnés ci-après sont modifiés comme suit:
-…7
+…11
 Art. 49
 
 Dispositions transitoires
@@ -931,7 +940,8 @@ présente loi conservent leur validité dans le canton en question.
 
 d’autorisation, en vertu du droit cantonal, pour exercer la psychothérapie à titre
 d’activité économique privée sous leur propre responsabilité professionelle devront
-être titulaires d’une autorisation valable au plus tard cinq ans après l’entrée en vigueur de la présente loi.
+être titulaires d’une autorisation valable au plus tard cinq ans après l’entrée en
+vigueur de la présente loi.
 Art. 50
 
 Référendum et entrée en vigueur
@@ -939,12 +949,12 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur:8 1er avril 2013
+Date de l’entrée en vigueur:12 1er avril 2013
 Art. 36 et 37: 1er mai 2012.
 Art. 38 à 43 entrent en vigueur ultérieurement.
 
-7
-8
+11
+12
 
 Les mod. peuvent être consultées au RO 2012 1929.
 O du 15 mars 2013 (RO 2013 915)
