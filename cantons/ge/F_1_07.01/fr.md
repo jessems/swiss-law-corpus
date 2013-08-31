@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07.01"
 title: "Règlement sur les agents de la police municipale"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/179603/fr"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/179604/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31839"
 format: "pdf"
 ---
@@ -43,6 +43,8 @@ b) la formation continue.
 4 L'organisation, la durée et le programme des cours sont définis par la commission consultative de sécurité municipale et soumis à l'approbation du département.
 5 Les frais relatifs à la formation professionnelle sont pris en charge par les communes.
 6 Le maire ou le Conseil administratif est informé par le département des résultats obtenus par les candidats et agents durant leur formation.
+Art. 3A (5) Contrôleurs municipaux du stationnement
+Le département fixe les conditions requises pour accéder à la fonction de contrôleur municipal du stationnement.
 
 Chapitre II Grades, habillement et équipement
 Art. 4 Grades
@@ -91,30 +93,45 @@ o) loi sur l'énergie, du 18 septembre 1986; (4)
 p) règlement sur la police rurale, du 20 décembre 1955; (4)
 q) règlement d'application de la loi fédérale sur les épizooties, du 30 mai 1969; (4)
 r) loi sur les chiens, du 18 mars 2011, et son règlement d'application, du 27 juillet 2011, et règlement de la fourrière cantonale, du 2 mai 1990. (4)
-Art. 9 Droit fédéral sur la circulation routière
-1 Les agents de la police municipale sont habilités à infliger les amendes d'ordre figurant dans l'annexe 1 de l'ordonnance sur les amendes d'ordre, du 4 mars 1996, à l'exception de
-celles prévues aux chiffres 100, numéros 4 et 6, 101 à 106, 226, 227, 233, 300, 303, 304, numéros 19 et 24, 327, 328, 400, numéros 2 à 5, et 904 de ladite annexe.
-2 Si la durée de l'infraction dépasse celle mentionnée dans l'ordonnance précitée, les agents de la police municipale sont habilités à la dénoncer en application du droit fédéral (loi
+Art. 9 (5) Droit fédéral
 
-fédérale sur la circulation routière, du 19 décembre 1958, ordonnance sur les règles de la circulation routière, du 13 novembre 1962, ordonnance sur la signalisation routière, du
-5 septembre 1979).
-3 Les agents de la police municipale sont habilités à faire appliquer les articles 18 (arrêt) et 19 (parcage en général) de l'ordonnance sur les règles de la circulation routière, du 13
-novembre 1962.
+Circulation routière
+
+1 Les agents de la police municipale sont habilités à infliger les amendes d'ordre figurant dans l'annexe 1 de l'ordonnance fédérale sur les amendes d'ordre, du 4 mars 1996, à
+l'exception de celles prévues aux chiffres 100, numéros 4 et 6, 101 à 106, 226, 227, 233, 300, 303, numéro 3, 327, 328 et 904 de ladite annexe.
+2 Si la durée de l'infraction dépasse celle mentionnée dans l'ordonnance précitée, les agents de la police municipale sont habilités à la dénoncer en application du droit fédéral (loi
+fédérale sur la circulation routière, du 19 décembre 1958, ordonnance fédérale sur les règles de la circulation routière, du 13 novembre 1962, ordonnance fédérale sur la signalisation
+routière, du 5 septembre 1979).
+3 Les agents de la police municipale sont habilités à faire appliquer les articles 18 (arrêt) et 19 (parcage en général) de l'ordonnance fédérale sur les règles de la circulation routière, du
+13 novembre 1962.
+4 Les agents de la police municipale sont habilités à constater et dénoncer les infractions à l’article 90, chiffres 1 et 2, de la loi fédérale sur la circulation routière, du 19 décembre 1958,
+en relation avec les articles 31, alinéa 1, 32, 33, 91, alinéa 1, 1re phrase, et 95 de cette même loi.
+Autres infractions
+
+5 Les agents de la police municipale sont habilités à constater et dénoncer les infractions aux articles 19a, chiffres 1, 2 et 3, et 19b de la loi fédérale sur les stupéfiants et les substances
+psychotropes, du 3 octobre 1951. Ils ont compétence pour procéder à la saisie de stupéfiants et autres substances détenues illicitement.
+6 Les agents de la police municipale sont habilités à constater et dénoncer les infractions à l’article 33, alinéas 1, lettre a, et 2, de la loi fédérale sur les armes, les accessoires d'armes
+et les munitions, du 20 juin 1997. Ils ont compétence pour procéder à la saisie des armes et autres objets détenus illicitement.
+7 Les agents de la police municipale sont habilités à constater et dénoncer les infractions aux articles 115 à 120 de la loi fédérale sur les étrangers, du 16 décembre 2005, qui
+parviennent à leur connaissance dans le cadre de l'exercice des compétences matérielles énumérées aux articles 8 et 9, alinéas 1, 4, 5 et 6, de la présente loi.
+Règles de procédure pénale
+
+8 Lorsqu'ils exercent les prérogatives prévues aux alinéas 4 à 7, les agents de la police municipale appliquent le code de procédure pénale suisse.
 Art. 10 Enlèvement de véhicules
 Les agents de la police municipale peuvent procéder aux enlèvements de véhicules en application des procédures du corps de police.
 Art. 11 Circulation
 1 Les agents de la police municipale peuvent régler la circulation lorsque les circonstances l'exigent.
 2 A cette fin, les agents de la police municipale donnent les signes prévus par l'ordonnance sur la signalisation routière, du 5 septembre 1979, et, en cas d'inobservation de leurs
 signes, dénoncent les infractions en application du droit fédéral.
+3 En cas d'accident ne comportant que des dégâts matériels, les agents de la police municipale traitent les infractions à l’article 90, alinéas 1 et 2, de la loi fédérale sur la circulation
+routière, du 19 décembre 1958, et aux ordonnances d'application de cette loi.(5)
 
-Chapitre V Contrôle d'identité et fouille sommaire de sécurité
-Art. 12 Usage de la force
-Lorsqu'ils ont dû recourir à la force pour procéder à un contrôle d'identité ou à une fouille sommaire de sécurité, les agents de la police municipale en font état dans un rapport adressé
-au magistrat dont ils dépendent, ainsi qu'au chef de la police.
-Art. 13 Recours aux moyens de défense
-1 Les agents de la police municipale ne peuvent recourir à un moyen de défense sans avoir reçu au préalable une formation, de base et continue, adéquate à son usage, reconnue par
-le département.
-2 Tout recours à un moyen de défense est signalé conformément à la procédure prévue à l'article 12.
+Chapitre V(5) Usage de la force et mesures de contrainte
+Art. 12(5) Usage de la force
+Lorsqu'ils ont dû recourir à la force, les agents de la police municipale en font état dans un rapport adressé au magistrat dont ils dépendent, ainsi qu'au chef de la police.
+Art. 13(5) Mesures de contrainte
+Les agents de la police municipale ne peuvent ordonner ou exécuter une mesure de contrainte au sens de l'article 10 de la loi sur les agents de la police municipale, les contrôleurs
+municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, que s'ils sont au bénéfice d'une formation adéquate reconnue par le département.
 
 Chapitre VI Commission consultative de sécurité municipale
 Art. 14 Composition
@@ -122,11 +139,12 @@ Art. 14 Composition
 communes genevoises et 2 par la Ville de Genève.(1)
 2 L'un des représentants proposés par l'Association des communes genevoises est un agent de la police municipale.
 Art. 15 Organisation
-1 La commission organise son fonctionnement.
+1 La commission organise son fonctionnement. Lorsque le chef du département siège dans la commission, il en assure la présidence. En pareil cas, la vice-présidence est assurée par
+un représentant des communes.(5)
 2 Les séances de la commission ne sont pas publiques.
 3 Le secrétariat de la commission est assuré par l'Association des communes genevoises.
 Art. 16 Rôle
-1 A la demande du département ou d'une commune, ou de sa propre initiative, la commission émet un avis ou formule des propositions sur l'application de dispositions de la loi sur les
+A la demande du département ou d'une commune, ou de sa propre initiative, la commission émet un avis ou formule des propositions sur l'application de dispositions de la loi sur les
 agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes, du 20 février 2009, et du présent règlement. A cet effet, elle peut
 procéder aux consultations et auditions utiles.
 
@@ -164,14 +182,17 @@ Entrée en vigueur
 27.07.2011
 12.10.2011
 30.05.2012
+21.08.2013
 
 01.06.2010
 30.08.2011
 20.10.2011
 01.01.2012
+01.09.2013
 
 Modifications :
 1. n.t. : 14/1; a. : 14/3
 2. n.t. : 8/s
 3. n.t. : 8/b
 4. a. : 8/a (d. : 8/b-s >> 8/a-r)
+5. n. : 3A, 11/3; n.t. : 9, chap. V, 12, 13, 15/1
