@@ -1,227 +1,281 @@
 ---
 jurisdiction: "VS"
 number: "419.105"
-title: "Reglement über das Ausbildungsprogramm für die Grundausbildung der Pädagogischen Hochschule Wallis (PH)"
+title: "Reglement über das Rahmenausbildungsprogramm für die Grundausbildung der Pädagogischen Hochschule Wallis (PH)"
 lang: "fr"
-version: "2001-08-01"
-source: "https://www.lexfind.ch/tolv/96766/fr"
+version: "2013-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/419.105/versions/1305/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19061"
-format: "pdf"
+format: "lexwork"
 ---
 
 419.105
--1-
 
-Règlement
-concernant le plan d'étude de la formation initiale
-de la Haute école pédagogique du Valais (HEP)
-du 12 mars 2003
+Règlement<br>concernant le plan d'études cadres de la formation initiale de la Haute école pédagogique du Valais \*
+
+du 12.03.2003 (état 01.09.2013)
+
 Le Conseil d'Etat du canton du Valais
-vu la loi concernant la Haute école pédagogique (HEP) du 4 octobre 1996;
-vu le règlement de la CDIP concernant la reconnaissance des diplômes de
-hautes écoles pour les enseignantes et enseignants des degrés préscolaire et
-primaire du 10 juin 1999;
-vu l'ordonnance concernant l'admission et la formation initiale à la Haute
-école pédagogique (OHEP) du 14 août 2002;
-sur la proposition du département de l'éducation, de la culture et du sport;
+
+vu la loi concernant la Haute école pédagogique du 4 octobre 1996 (LHEP);
+
+vu le règlement de la CDIP concernant la reconnaissance des diplômes de hautes écoles pour les enseignantes et enseignants des degrés préscolaire et primaire du 10 juin 1999;
+
+vu l'ordonnance concernant l'admission et la formation initiale à la Haute école pédagogique du 14 août 2002 (OHEP);
+
+sur la proposition du Département de l'éducation, de la culture et du sport;
+
 arrête:
-Article premier
-Plan d'étude et domaines
-1
-Le plan d'étude de la HEP est construit sur la base des champs professionnels
-que le futur enseignant rencontrera dans sa pratique professionnelle et sur les
-domaines de formation prévus dans la loi sur la HEP.
-2
-Les domaines de formation correspondent à ceux retenus à l'article 10 de la
-loi HEP.
-Art. 2
-Champs professionnels
-1
-Les champs professionnels retenus sont les suivants:
-- Champ 1: Société et institution;
-- Champ 2: Ecole et développement;
-- Champ 3: Organisation de la vie et du travail scolaire;
-- Champ 4: Planification, réalisation et organisation;
-- Champ 5: Développement de l'enfant et hétérogénéité;
-- Champ 6: Enseignements généraux et interdisciplinarité;
-- Champ 7E: Enseignements spécifiques au degré élémentaire;
-- Champ 7M: Enseignements spécifiques au degré moyen;
-- Champ 8: Le praticien réflexif.
-2
-Les champs 1 à 6 et le champ 8 concernent tous les étudiants. Le champ 7E
-ne concerne que les étudiants qui préparent le diplôme d'enseignement,
-mention «degré élémentaire». Le champ 7M ne concerne que les étudiants qui
-préparent le diplôme d'enseignement, mention «degré moyen».
-Art. 3
-Thèmes d'enseignement
-1
-Afin de permettre les échanges inter-site, tous les thèmes d'enseignement
-s'inscrivent dans la durée d'un semestre.
-2
-Un thème d'enseignement implique 36 heures d'enseignement et correspond à
-environ 90 heures de travail pour l'étudiant.
 
-419.105
--2Les thèmes d'enseignements obligatoires sont répartis de la manière suivante:
-Champs professionnels
-Nombre de thèmes
-S1 S2 S3 S4 S5 S6 Total
-1
-Société et institution
-1 2 1
-1
-5
-2
-Ecole et développement
-1
-1
-2
-3
-Organisation de la vie et
-1 1 1
-3
-du travail scolaire
-4
-Planification, réalisation et
-2 2 2
-6
-organisation
-5
-Développement de l'enfant
-1
-1 2
-4
-et hétérogénéité
-6
-Enseignements généraux
-6 4
-1
-11
-et interdisciplinarité
-7E Enseignements spécifiques
-4 4 2
-10
-au degré élémentaire
-7M Enseignements spécifiques
-4 4 2
-10
-au degré moyen
-8
-Le praticien réflexif
-1 1 1 2 2
-9
-2 thèmes filés tout au long
-de la formation
-Total degré élémentaire
-11 10 4 8 10 5
-50
-Total degré moyen
-11 10 4 8 10 5
-50
-4
-Trois thèmes à option doivent obligatoirement être choisis parmi ceux offerts
-par l'école.
-3
+###### Art. 1 \* Plan d'études cadre
 
-Art. 4
-Formation sur le terrain
-Les stages, d'une durée totale de 30 semaines, sont répartis tout au long de la
-formation. Ils poursuivent des objectifs étroitement liés aux thèmes
-d'enseignements. Les stages sont organisés de la manière suivante:
-Moment du stage
-Contenu prioritaire
-Durée
-Avant l'entrée
-Stage probatoire
-2 semaines
-en formation
-Semestre 1
-Sensibilisation
-2 semaines
-Semestre 2
-Orientation
-2 semaines
-Evaluation
-2 semaines
-Semestre 3
-Enseignement et apprentissage
-4 semaines
-Semestre 4
-Communication
-4 semaines
-Semestre 5
-Organisation
-2 semaines
-Hétérogénéité
-2 semaines
-Semestre 6
-Gestion autonome
-3 semaines
-Responsabilité professionnelle
-5 semaines
-Hors semestre
-Stage en entreprise
-2 semaines
+<sup>1</sup> Le présent règlement fixe les dispositions régissant le plan d'études cadre de la formation initiale des candidats à l'enseignement dans les degrés préscolaire et primaire.
 
-419.105
--3Art. 5
-Mémoire de fin d'études
-1
-Le travail de mémoire demande environ 240 heures de travail.
-2
-Le choix du sujet du mémoire et l'attribution du directeur de mémoire
-interviennent pour la fin du 4e semestre.
-3
-La remise du travail de mémoire intervient trois mois avant la fin du 6e
-semestre.
-Art. 6
-Attribution des crédits de formation
-1
-Les crédits sont attribués selon le système ECTS (European credit transfer
-system) en vigueur dans les écoles de niveau tertiaire.
-2
-Ils se répartissent de la manière suivante:
-Type d'activité
-Nombre
-Total
-de crédits (180 crédits)
-Formation en institution
-Formation sur le terrain
+<sup>2</sup> La mention "degré élémentaire" correspond à une spécialisation pour le préscolaire et les deux premières années du primaire.
 
-Travail de diplôme
+<sup>3</sup> La mention "degré moyen" correspond à une spécialisation pour les années primaires 3 à 6.
 
-Thèmes obligatoires
-Thèmes à option
-Stages
-Evaluation finale
-sur le terrain
-Stage en entreprise
+###### Art. 2 \* Organisation des études
 
-136
-6
-26
-3
-1
-8
+<sup>1</sup> Le plan d'études offre un parcours de formation aboutissant à un diplôme pour l'enseignement aux degrés préscolaire et primaire.
 
-142
-30
+<sup>2</sup> Les études totalisent 180 crédits définis selon le système européen de transfert et d'accumulation de crédits ECTS, ce qui correspond à trois ans d'études à plein temps.
 
-8
+<sup>3</sup> La réussite de la formation débouche sur une habilitation à enseigner toutes les disciplines dans les huit premières années de la scolarité obligatoire.
 
-Art. 7
-Elargissement du droit d'enseigner
-Au terme d'une formation initiale dans la mention «degré élémentaire» ou
-mention «degré moyen», il est possible d'élargir le droit d'enseigner à l'autre
-mention. Cet élargissement repose sur l'acquisition de 24 crédits
-supplémentaires à obtenir sur des thèmes de didactiques spécifiques au degré
-postulé.
-Art. 8
-Entrée en vigueur
-Le présent règlement sera publié au Bulletin officiel pour entrer en vigueur
-dès l'ouverture de l'école, le 1er août 2001.
-Ainsi adopté en Conseil d'Etat à Sion, le 12 mars 2003.
-Le président du Conseil d'Etat: Thomas Burgener
-Le chancelier d'Etat: Henri v. Roten
+###### Art. 3 \* Programme d'enseignement
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>1</sup> 1Le plan d’études de la HEP est construit sur la base des champs professionnels définis à l’article 4 du présent règlement ainsi que sur les domaines de formation prévus à l’article 10 de loi concernant la Haute Ecole pédagogique (HEP-VS) du 4 octobre 1996: la formation pédagogique, psychologique et sociologique; la formation en didactique générale et en didactique des disciplines; la formation pratique en articulation avec la formation théorique; la formation scientifique aux diverses disciplines; la formation artistique et culturelle et l’initiation à la recherche en sciences humaines et de l’éducation.
+
+<sup>2</sup> Les études comprennent en particulier les sciences de l’éducation (y compris les aspects transversaux de l’enseignement, des aspects de la pédagogie spécialisée et de la pédagogie interculturelle), les didactiques propres aux degrés préscolaire et primaire, les didactiques des disciplines, de la formation complémentaire éventuelle dans les disciplines d’enseignement ainsi que de la formation pratique et de l’initiation à la recherche.
+
+<sup>3</sup> La formation met en relation selon un processus d'alternance et d'intégration théorie et pratique ainsi qu'enseignement et recherche.
+
+<sup>4</sup> …
+
+###### Art. 4 \* Champs professionnels
+
+<sup>1</sup> Les champs professionnels retenus sont les suivants:
+
+- a) champ 1: Société et institution;
+- b) champ 2: Ecole et développement;
+- c) champ 3: Organisation de la vie et du travail scolaires;
+- d) champ 4: Planification, réalisation et évaluation;
+- e) champ 5: Développement de l'enfant et hétérogénéité;
+- f) champ 6: Introduction aux didactiques;
+- g) champ 7E: Enseignements spécifiques à la mention élémentaire;
+- h) champ 7M: Enseignements spécifiques à la mention moyen;
+- i) champ 8: Formations aux pratiques professionnelles.
+
+<sup>2</sup> Les champs 1 à 6 et le champ 8 concernent tous les étudiants. Le champ 7E ne concerne que les étudiants qui préparent le diplôme d'enseignement, mention "degré élémentaire". Le champ 7M ne concerne que les étudiants qui préparent le diplôme d'enseignement, mention "degré moyen".
+
+###### Art. 5 \* Attribution des crédits ECTS de formation
+
+<sup>1</sup> Les crédits ECTS de la formation sont en principe semestrialisés.
+
+<sup>2</sup> Ils se répartissent en conformité à la réglementation de la CDIP selon l'annexe qui fait partie intégrante du présent règlement.
+
+<sup>3</sup> …
+
+###### Art. 6 \* Cours obligatoires
+
+<sup>1</sup> Tous les cours obligatoires s'inscrivent en principe dans la durée d'un semestre. Ils sont crédités de 1 à 3 crédits ECTS selon l'annexe.
+
+<sup>2</sup> La HEP peut organiser des journées de formation obligatoires (notamment journées d'introduction à la formation, semaine de sports d'hiver, journées des droits de l'enfant) qui ne sont pas validés par des crédits.
+
+###### Art. 7 \* Cours à option et cours facultatifs
+
+<sup>1</sup> Deux cours à option doivent obligatoirement être choisis parmi ceux offerts par la HEP.
+
+<sup>2</sup> Les cours à option peuvent être organisés en bloc sur plusieurs journées ou filés sur le semestre. Ils sont crédités d'un ECTS.
+
+<sup>3</sup> La HEP peut proposer des cours facultatifs, notamment afin de renforcer les connaissances dans les disciplines à enseigner.
+
+<sup>4</sup> La HEP édicte des directives fixant les modalités d'organisation des cours à option et des cours facultatifs.
+
+###### Art. 7a \* Formation sur le terrain
+
+<sup>1</sup> Les stages sont répartis tout au long de la formation selon l'annexe.
+
+<sup>2</sup> Les stages sont organisés sous forme de stages blocs ou de stages filés.
+
+<sup>3</sup> Les stages et les cours sont organisés de manière à permettre une alternance fréquente entre formation à l'école et le terrain professionnel. Les stages poursuivent des objectifs étroitement liés aux cours obligatoires et à option.
+
+###### Art. 7b \* Mémoire de fin d'études
+
+<sup>1</sup> Le mémoire de fin d'études comprend le travail écrit, le bilan formatif et la soutenance orale.
+
+<sup>2</sup> Dans le mémoire, l'étudiant doit poser une problématique sous forme de questions de recherche ou d'hypothèses, l'analyser en profondeur, notamment théoriquement (littérature concernant la question) et empiriquement (recueil de données à traiter et à interpréter).
+
+<sup>3</sup> Le travail de mémoire correspond à au moins 8 ECTS selon l'annexe.
+
+<sup>4</sup> Le choix du sujet du mémoire et l'attribution du directeur de mémoire interviennent à la fin du 4ème semestre.
+
+<sup>5</sup> La remise du travail de mémoire intervient au début du 6<sup>e</sup> semestre.
+
+<sup>6</sup> La HEP fixe dans des directives les modalités d'organisation du mémoire de fin d'études.
+
+###### Art. 8 Entrée en vigueur
+
+<sup>1</sup> Le présent règlement sera publié au Bulletin officiel pour entrer en vigueur dès l'ouverture de l'école, le 1<sup>er</sup> août 2001.
+
+# A1 Annexe 1
+
+###### Art. A1-1 Semestre 1
+
+<sup>1</sup> Intitulé du cours - Champs professionnels - Domaines de formation - ECTS:
+
+- a) Psychosociologie - Ecole et développement - Formation pédagogique, psychologique et sociologique - 3 ECTS;
+- b) Théories de l'apprentissage - Planification, réalisation et évaluation - Formation pédagogique, psychologique et sociologique - 3 ECTS;
+- c) Préparation de l'enseignement Planification, réalisation et évaluation - Didactique générale et didactique des disciplines - 3 ECTS;
+- d) Enseignement et apprentissages fondamentaux - Introduction aux didactiques - Didactique générale et didactique des disciplines - 3 ECTS;
+- e) Enseignement de la langue 1 - Introduction aux didactiques -Didactique générale et didactique des disciplines - 3 ECTS;
+- f) Enseignement dans les domaines des mathématiques, des sciences de la nature et des sciences humaines et sociales - Introduction aux didactiques - Didactique générale et didactique des disciplines - 3 ECTS;
+- g) Enseignement dans les domaines des "arts" et "corps et mouvement" - Introduction aux didactiques - Didactique générale et didactique des disciplines - 3 ECTS;
+- h) Introduction à la didactique de la musique I - Introduction aux didactiques - Didactique générale et didactique des disciplines - 1 ECTS;
+- i) Introduction à la didactique des arts visuels - Introduction aux didactiques - Didactique générale et didactique des disciplines - 1 ECTS;
+- j) Introduction à la didactique de l’éducation rythmique et musicale - Introduction aux didactiques - Didactique générale et didactique des disciplines - 1 ECTS;
+- k) Introduction à la recherche - Formations aux pratiques professionnelles - Initiation à la recherche en sciences humaines et de l’éducation - 1 ECTS;
+- l) Introduction à la recherche - Formations aux pratiques professionnelles - Initiation à la recherche en sciences humaines et de l’éducation - 1 ECTS.
+
+Total ECTS semestre 1 - 28 ECTS.
+
+###### Art. A1-2 Semestre 2
+
+<sup>1</sup> Intitulé du cours - Champs professionnels- Domaines de formation - ECTS:
+
+- a) Gestion et climat de la classe I - Organisation de la vie et du travail scolaires - Formation pédagogique, psychologique et sociologique - 3 ECTS;
+- b) Implications didactiques des théories de l’apprentissage - Planification, réalisation et évaluation - Didactique générale et didactique des disciplines - 3 ECTS;
+- c) Evaluation et différenciation pédagogique - Planification, réalisation et évaluation - Didactique générale et didactique des disciplines - 3 ECTS;
+- d) Développement de l’enfant - Développement de l’enfant et hétérogénéité - Formation pédagogique, psychologique et sociologique - 3 ECTS;
+- e) L’enseignement dans les classes hétérogènes - Développement de l’enfant et hétérogénéité - Formation pédagogique, psychologique et sociologique - 3 ECTS;
+- f) Introduction à la didactique de la musique II - Introduction aux didactiques - Didactique générale et didactique des disciplines - 1 ECTS;
+- g) Introduction à la didactique des activités créatrices et manuelles - Introduction aux didactiques - Didactique générale et didactique des disciplines - 1 ECTS;
+- h) Introduction à la didactique de l’éducation physique - Introduction aux didactiques - Didactique générale et didactique des disciplines - 1 ECTS;
+- i) Enseignement dans le domaine des langues L2 et L3 - Introduction aux didactiques - Didactique générale et didactique des disciplines - 3 ECTS;
+- j) Didactique de la langue 1 I (semestre 2 ou 4) - Enseignements spécifiques à la mention élémentaire - Didactique générale et didactique des disciplines - 3 ECTS;
+- k) Didactique de la discipline éthique et culture religieuse - Enseignements spécifiques à la mention élémentaire - Didactique générale et didactique des disciplines - 3 ECTS;
+- l) Didactique de la langue 1 (semestre 2 ou 4) - Enseignements spécifiques à la mention moyen - Didactique générale et didactique des disciplines - 3 ECTS;
+- m) Didactique de la discipline éthique et culture religieuse - Enseignements spécifiques à la mention moyen - Didactique générale et didactique des disciplines - 3 ECTS;
+- n) Méthodologie de la recherche - Formation aux pratiques professionnelles - Initiation à la recherche en sciences humaines et de l’éducation - 3 ECTS;
+- o) Stage enseignement/apprentissage: hétérogénéité et évaluation -Formations aux pratiques professionnelles - Formation pratique en articulation avec la formation théorique - 3 ECTS.
+
+Total ECTS semestre 2 - 33 ECTS.
+
+###### Art. A1-3 Semestre 3
+
+<sup>1</sup> Intitulé du cours - Champs professionnels - Domaines de formation - ECTS:
+
+- a) Aspects de sociologie de l’éducation et de la formation - Société et institution - Formation pédagogique, psychologique et sociologique - 3 ECTS;
+- b) Aspects historiques et philosophiques de l’éducation - Société et institution - Formation pédagogique, psychologique et sociologique - 3 ECTS;
+- c) Semaine "technique et société" et stage en entreprise - Société et institution - Formation pratique en articulation avec la formation théorique - 1 ECTS;
+- d) Processus créatif dans la profession enseignante - Ecole et développement - Formation pédagogique, psychologique et sociologique - 3 ECTS;
+- e) Implications didactiques des MITIC - Planification, réalisation et évaluation - Didactique générale et didactique des disciplines - 3 ECTS;
+- f) Planification et évaluation des dispositifs d’apprentissage -Planification, réalisation et évaluation - Didactique générale et didactique des disciplines - 3 ECTS;
+- g) Didactique de la langue 1 II (semestre 3 ou 5) - Enseignements spécifiques à la mention élémentaire - Didactique générale et didactique des disciplines - 3 ECTS;
+- h) Didactique des mathématiques I - Enseignements spécifiques à la mention élémentaire - Didactique générale et didactique des disciplines - 3 ECTS;
+- i) Didactique des sciences de la nature et des sciences humaines et sociales I - Enseignements spécifiques à la mention élémentaire - Didactique générale et didactique des disciplines 3 ECTS;
+- j) Didactique des apprentissages fondamentaux (semestre 3 ou 5) - Enseignements spécifiques à la mention élémentaire - Didactique générale et didactique des disciplines - 3 ECTS;
+- k) Didactique de langue 1 II (semestre 3 ou 5) - Enseignements spécifiques à la mention élémentaire - Didactique générale et didactique des disciplines - 3 ECTS;
+- l) Didactique des mathématiques I - Enseignements spécifiques à la mention moyen - Didactique générale et didactique des disciplines - 3 ECTS;
+- m) Didactique des sciences de la nature et des sciences humaines et sociales I - Enseignements spécifiques à la mention moyen -Didactique générale et didactique des disciplines - 3 ECTS;
+- n) Didactique des langues 2 et 3 (semestre 3 ou 5) - Enseignements spécifiques à la mention moyen - Didactique générale et didactique des disciplines - 3 ECTS;
+- o) Stage enseignement/apprentissage: planification et réalisation - Formations aux pratiques professionnelles - Formation pratique en articulation avec la formation théorique - 4 ECTS;
+- p) Cours à option - 1 ECTS.
+
+Total ECTS semestre 3 - 33 ECTS.
+
+###### Art. A1-4 Semestre 4
+
+<sup>1</sup> Intitulé du cours - Champs professionnels - Domaines de formation - ECTS:
+
+- a) Aspects politiques et économiques de l’éducation - Société et institution - Formation pédagogique, psychologique et sociologique - 3 ECTS;
+- b) Communication - Organisation de la vie et du travail scolaires - Formation pédagogique, psychologique et sociologique - 3 ECTS;
+- c) L’enseignement dans les classes multiculturelles - Développement de l’enfant et hétérogénéité - Formation pédagogique, psychologique et sociologique - 3 ECTS;
+- d) Didactique de la langue 1 I (semestre 2 ou 4) - Enseignements spécifiques à la mention élémentaire - Didactique générale et didactique des disciplines - 3 ECTS;
+- e) Didactique des mathématiques II - Enseignements spécifiques à la mention élémentaire - Didactique générale et didactique des disciplines - 3 ECTS;
+- f) Didactique des sciences de la nature et des sciences humaines et sociales II - Enseignements spécifiques à la mention élémentaire - Didactique générale et didactique des disciplines - 3 ECTS;
+- g) Didactique de la musique - Enseignements spécifiques à la mention élémentaire - Didactique générale et didactique des disciplines - 3 ECTS;
+- h) Didactique des arts visuels - Enseignements spécifiques à la mention élémentaire - Didactique générale et didactique des disciplines - 3 ECTS;
+- i) Didactique de la langue 1 I (semestre 2 ou 4) - Enseignements spécifiques à la mention moyen - Didactique générale et didactique des disciplines - 3 ECTS;
+- j) Didactique des mathématiques II - Enseignements spécifiques à la mention moyen - Didactique générale et didactique des disciplines - 3 ECTS;
+- k) Didactiques des sciences de la nature et des sciences humaines et sociales II - Enseignements spécifiques à la mention moyen -Didactique générale et didactique des disciplines - 3 ECTS;
+- l) Didactique de la musique - Enseignements spécifiques à la mention moyen - Didactique générale et didactique des disciplines - 3 ECTS;
+- m) Didactique des arts visuels - Enseignements spécifiques à la mention moyen - Didactique générale et didactique des disciplines - 3 ECTS;
+- n) Préparation et accompagnement au mémoire - Formations aux pratiques professionnelles - Initiation à la recherche en sciences humaines et de l’éducation - 3 ECTS;
+- o) Apports de la psychosociologie dans les analyses de pratique - Formations aux pratiques professionnelles - Formation pratique en articulation avec la formation théorique - 3 ECTS;
+- p) Stage enseignement/apprentissage: communication - Formations aux pratiques professionnellesn - Formation pratique en articulation avec la formation théorique - 4 ECTS.
+
+Total ECTS semestre 4 - 31 ECTS.
+
+###### Art. A1-5 Semestre 5
+
+<sup>1</sup> Intitulé du cours - Champs professionnels - Domaines de formation - ECTS:
+
+- a) L’école en tant qu’organisation apprenante - Ecole et développement - Formation pédagogique, psychologique et sociologique - 3 ECTS;
+- b) Gestion et climat de la classe II - Organisation de la vie et du travail scolaires - Formation pédagogique, psychologique et sociologique - 3 ECTS;
+- c) Aspects de pédagogie curative - Développement de l’enfant et l’hétérogénéité - Formation pédagogique, psychologique et sociologique - 3 ECTS;
+- d) Didactique de la langue 1 II (semestre 3 ou 5) - Enseignements spécifiques à la mention élémentaire - Didactique générale et didactique des disciplines - 3 ECTS;
+- e) Didactique des apprentissages fondamentaux (semestre 3 ou 5) - Enseignements spécifiques à la mention élémentaire - Didactique générale et didactique des disciplines - 3 ECTS;
+- f) Didactique de l’éducation physique - Enseignements spécifiques à la mention élémentaire - Didactique générale et didactique des disciplines - 3 ECTS;
+- g) Didactique des activités créatrices et manuelles - Enseignements spécifiques à la mention élémentaire - Didactique générale et didactique des disciplines - 3 ECTS;
+- h) Didactique de la langue 1 II (semestre 3 ou 5) - Enseignements spécifiques à la mention moyen - Didactique générale et didactique des disciplines - 3 ECTS;
+- i) Didactique des langues 2 et 3 (semestre 3 ou 5) - Enseignements spécifiques à la mention moyen - Didactique générale et didactique des disciplines - 3 ECTS;
+- j) Didactique de l’éducation physique - Enseignements spécifiques à la mention moyen - Didactique générale et didactique des disciplines - 3 ECTS;
+- k) Didactique des activités créatrices et manuelles - Enseignements spécifiques à la mention moyen - Didactique générale et didactique des disciplines - 3 ECTS;
+- l) Apports de l’éthique dans les analyses de pratique (autorité-valeurs) - Formations aux pratiques professionnelles - Formation pratique en articulation avec la formation théorique - 3 ECTS;
+- m) Stage gestion autonome - Formations aux pratiques professionnelles - Formation pratique en articulation avec la formation théorique - 6 ECTS;
+- n) Cours à option - 1 ECTS.
+
+Total ECTS semestre 5 - 25 ECTS.
+
+###### Art. A1-6 Semestre 6
+
+<sup>1</sup> Intitulé du cours - Champs professionnels - Domaines de formation - ECTS:
+
+- a) Institutions partenaires (semestres 1 à 6) - Société et institution -Formation pédagogique, psychologique et sociologique - 1 ECTS;
+- b) Développement professionnel: portfolio et mentorat (semestres 1 à 6) - Formations aux pratiques professionnelles - Formation pratique en articulation avec la formation théorique - 3 ECTS;
+- c) Apports de la systémie dans les analyses de pratique (système classe) (semestres 5 et 6) - Formations aux pratiques professionnelles - Formation pratique en articulation avec la formation théorique - 3 ECTS;
+- d) Analyse de pratique: gestion des apprentissages liés au domaine "Mathématiques et Sciences de la Nature (MSN)" (Semestres 5 et 6) - Formations aux pratiques professionnelles - Formation pratique en articulation avec la formation théorique - 1 ECTS;
+- e) Analyse de pratique: gestion des apprentissages liés aux domaines "Langues" (Semestre 5 et 6) - Formations aux pratiques professionnelles - Formation pratique en articulation avec la formation théorique - 1 ECTS;
+- f) Analyse de pratique: gestion des apprentissages liés aux domaines "Arts" et "Corps et Mouvement" (Semestres 5 et 6) - Formations aux pratiques professionnelles - Formation pratique en articulation avec la formation théorique - 1 ECTS;
+- g) Analyse de pratique: gestion des apprentissages liés au domaine "Sciences Humaines et Sociales" (Semestres 5 et 6) - Formations aux pratiques professionnelles - Formation pratique en articulation avec la formation théorique - 1 ECTS;
+- h) Analyse de pratique: gestion des apprentissages liés aux "apprentissages fondamentaux (scolarisation et capacités transversales)" (Semestres 5 et 6) - Formations aux pratiques professionnelles - Formation pratique en articulation avec la formation théorique - 1 ECTS;
+- i) Stage responsabilité professionnelle - Formations aux pratiques professionnelles - Formation pratique en articulation avec la formation théorique - 10 ECTS;
+- j) Mémoire de fin d'études - Formations aux pratiques professionnelles - Initiation à la recherche en sciences humaines et de l’éducation - 8 ECTS.
+
+Total ECTS semestre 6 - 30 ECTS.
+
+RCV RO/AGS 2003 f 196 | d 204
+
+# Tableau des modifications par date de décision
+
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 12.03.2003 | 01.08.2001 | Acte législatif | première version | RO/AGS 2003 f 196 \| d 204 |
+| 18.12.2013 | 01.09.2013 | Titre de l'acte législatif | modifié | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 1 | révisé totalement | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 2 | révisé totalement | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 3 | révisé totalement | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 4 | révisé totalement | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 5 | révisé totalement | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 6 | révisé totalement | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 7 | révisé totalement | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 7a | introduit | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 7b | introduit | BO/Abl. 29/2013, 2/2014 |
+
+# Tableau des modifications par disposition
+
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 12.03.2003 | 01.08.2001 | première version | RO/AGS 2003 f 196 \| d 204 |
+| Titre de l'acte législatif | 18.12.2013 | 01.09.2013 | modifié | BO/Abl. 29/2013, 2/2014 |
+| Art. 1 | 18.12.2013 | 01.09.2013 | révisé totalement | BO/Abl. 29/2013, 2/2014 |
+| Art. 2 | 18.12.2013 | 01.09.2013 | révisé totalement | BO/Abl. 29/2013, 2/2014 |
+| Art. 3 | 18.12.2013 | 01.09.2013 | révisé totalement | BO/Abl. 29/2013, 2/2014 |
+| Art. 4 | 18.12.2013 | 01.09.2013 | révisé totalement | BO/Abl. 29/2013, 2/2014 |
+| Art. 5 | 18.12.2013 | 01.09.2013 | révisé totalement | BO/Abl. 29/2013, 2/2014 |
+| Art. 6 | 18.12.2013 | 01.09.2013 | révisé totalement | BO/Abl. 29/2013, 2/2014 |
+| Art. 7 | 18.12.2013 | 01.09.2013 | révisé totalement | BO/Abl. 29/2013, 2/2014 |
+| Art. 7a | 18.12.2013 | 01.09.2013 | introduit | BO/Abl. 29/2013, 2/2014 |
+| Art. 7b | 18.12.2013 | 01.09.2013 | introduit | BO/Abl. 29/2013, 2/2014 |
