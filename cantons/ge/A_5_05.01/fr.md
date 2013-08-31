@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "A 5 05.01"
 title: "Règlement d’application de la loi sur l’exercice des droits politiques"
 lang: "fr"
-version: "2013-07-09"
-source: "https://www.lexfind.ch/tolv/172971/fr"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/172972/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31194"
 format: "pdf"
 ---
@@ -582,22 +582,29 @@ ANNEXE 3
 
 Modèle de compte de fonctionnement pour les groupements
 
-ANNEXE 4(12)
+ANNEXE 4(16)
 Liste des communes ayant délégué le contrôle des signatures au service des votations et élections
 Aire-la-Ville
 Anières
 Avully
 Avusy
+Bardonnex
 Bellevue
 Carouge
+Céligny
 Chêne-Bougeries
 Chêne-Bourg
+Choulex
 Collex-Bossy
 Cologny
 Confignon
+Dardagny
 Ville de Genève
 Genthod
+Grand-Saconnex
+Gy
 Hermance
+Jussy
 Lancy
 Meinier
 Meyrin
@@ -605,13 +612,16 @@ Onex
 Perly-Certoux
 Plan-les-Ouates
 Pregny-Chambésy
+Presinge
 Puplinge
+Satigny
 Soral
 Thônex
 Troinex
 Vandœuvres
 Vernier
 Versoix
+
 Veyrier
 
 ANNEXE 5(13)
@@ -620,15 +630,15 @@ Nombre de signatures pour une initiative populaire ou un référendum (art. 3C)
 (art. 56, al. 1, de la constitution de la République et canton de Genève, du 14 octobre 2012)
 Le nombre des électeurs et électrices au 31 décembre 2012 et le nombre de signatures pour l'aboutissement d'une initiative populaire constitutionnelle sont les
 suivants :
-
 Nombre d’électeurs Pourcentage
 
 241 047
 
-4%
-
 Nombre de
 signatures
+
+4%
+
 9 642
 
 2. Initiative populaire législative cantonale
@@ -639,10 +649,11 @@ Nombre d’électeurs Pourcentage
 
 241 047
 
-3%
-
 Nombre de
 signatures
+
+3%
+
 7 232
 
 3. Référendum cantonal
@@ -652,10 +663,11 @@ Nombre d’électeurs Pourcentage
 
 241 047
 
-3%
-
 Nombre de
 signatures
+
+3%
+
 7 232
 
 4. Initiative populaire communale ou référendum communal
@@ -663,13 +675,10 @@ signatures
 Le nombre des électeurs et électrices au 31 décembre 2012 et le nombre de signatures pour l'aboutissement d'une initiative populaire communale ou d'un
 référendum communal sont les suivants :
 Communes
-Aire-la-Ville
 
 Nombre d’électeurs
 
-Pourcentage
-
-Nombre de signatures
+Aire-la-Ville
 
 784
 
@@ -795,6 +804,13 @@ Collonge-Bellerive
 
 1 000
 
+Choulex
+
+Pourcentage
+
+Nombre de
+signatures
+
 Cologny
 
 3 209
@@ -829,9 +845,7 @@ Dardagny
 
 Genève
 
-117 525
-
-5%, mais au minimum 3 000 et au maximum 4 000
+117 525 5%, mais au minimum 3 000 et au maximum 4 000
 
 4 000
 
@@ -842,8 +856,6 @@ Genthod
 20%
 
 326
-
-Choulex
 
 Grand-Saconnex
 
@@ -1614,6 +1626,12 @@ a. : 10/c, 10/d, 10/e, 10/f
 09.07.2013
 
 09.07.2013
+
+16. n.t. : annexe 4
+
+24.07.2013
+
+01.09.2013
 
 Modifications :
 
