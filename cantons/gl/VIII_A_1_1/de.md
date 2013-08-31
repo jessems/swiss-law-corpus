@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/1/1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/1/1/versions/779/show_as_json"
+version: "2013-09-01"
+source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20A/1/1/versions/1190/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7504"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz über das Gesundheitswesen
 
 (Gesundheitsgesetz)
 
-Vom 06.05.2007 (Stand 01.01.2013)
+Vom 06.05.2007 (Stand 01.09.2013)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -54,7 +54,8 @@ Vom 06.05.2007 (Stand 01.01.2013)
 - c. die Aufsicht über Einrichtungen der Gesundheitsversorgung und über Berufstätigkeiten im Gesundheitswesen einschliesslich des Schutzes der Patientenrechte;
 - d. die Überwachung des Heil- und Betäubungsmittelwesens;
 - e. die Förderung der Weiter- und Fortbildung in Berufen des Gesundheitswesens;
-- f. \* die Gesundheitsförderung und Prävention.
+- f. \* die Gesundheitsförderung und Prävention;
+- g. \* die sanitätsdienstliche Versorgung bei ausserordentlichen und besonderen Ereignissen nach Massgabe der Bestimmungen des Gesetzes über den Bevölkerungsschutz.
 
 ###### Art. 5 Aufgaben Gemeinden
 
@@ -64,9 +65,7 @@ Vom 06.05.2007 (Stand 01.01.2013)
 - b. die Sicherstellung der stationären Langzeitpflege,
 - c. die Sicherstellung der öffentlichen spitalexternen Krankenpflege.
 
-###### Art. 6 \* Gemeinsame Aufgaben
-
-<sup>1</sup> Der Kanton und die Gemeinden stellen gemeinsam die sanitätsdienstliche Versorgung bei ausserordentlichen und besonderen Ereignissen sicher.
+###### Art. 6 \* …
 
 ## 2.2. Zuständigkeiten der Verwaltungsbehörden
 
@@ -626,6 +625,8 @@ SBE X/4 212
 | 03.05.2009 | 03.05.2009 | Art. 63 Abs. 3 | geändert | SBE XI/3 185 |
 | 03.05.2009 | 03.05.2009 | Art. 63 Abs. 4 | geändert | SBE XI/3 185 |
 | 03.05.2009 | 03.05.2009 | Art. 63 Abs. 5 | geändert | SBE XI/3 185 |
+| 06.05.2012 | 01.09.2013 | Art. 4 Abs. 1, g. | eingefügt | SBE XII/4 281 |
+| 06.05.2012 | 01.09.2013 | Art. 6 | aufgehoben | SBE XII/4 281 |
 | 06.05.2012 | 01.01.2013 | Art. 49 | Sachüberschrift geänd. | SBE XII/4 281 |
 | 06.05.2012 | 01.01.2013 | Art. 49 Abs. 2 | geändert | SBE XII/4 281 |
 | 06.05.2012 | 01.01.2013 | Art. 49 Abs. 3 | geändert | SBE XII/4 281 |
@@ -646,7 +647,9 @@ SBE X/4 212
 | Art. 3a | 03.05.2009 | 03.05.2009 | eingefügt | SBE XI/3 185 |
 | Art. 4 Abs. 1, b. | 03.05.2009 | 03.05.2009 | geändert | SBE XI/3 185 |
 | Art. 4 Abs. 1, f. | 03.05.2009 | 03.05.2009 | eingefügt | SBE XI/3 185 |
+| Art. 4 Abs. 1, g. | 06.05.2012 | 01.09.2013 | eingefügt | SBE XII/4 281 |
 | Art. 6 | 03.05.2009 | 03.05.2009 | totalrevidiert | SBE XI/3 185 |
+| Art. 6 | 06.05.2012 | 01.09.2013 | aufgehoben | SBE XII/4 281 |
 | Art. 8 Abs. 3, g. | 03.05.2009 | 03.05.2009 | eingefügt | SBE XI/3 185 |
 | Art. 11 | 03.05.2009 | 03.05.2009 | totalrevidiert | SBE XI/3 185 |
 | Art. 16 | 03.05.2009 | 03.05.2009 | totalrevidiert | SBE XI/3 185 |
