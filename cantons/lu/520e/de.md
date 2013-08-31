@@ -3,220 +3,155 @@ jurisdiction: "LU"
 number: "520e"
 title: "Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/62567/de"
+version: "2013-09-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/520e/versions/4035/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11834"
-format: "pdf"
+format: "lexwork"
 ---
 
-Nr. 520e
-Verordnung
-über die Gebühren an der Hochschule Luzern,
-FH Zentralschweiz (Gebührenverordnung HSLU)
-vom 14. Dezember 2012* (Stand 1. März 2013)
+520e
+
+Verordnung<br>über die Gebühren an der Hochschule Luzern, FH Zentralschweiz
+
+(Gebührenverordnung HSLU, GebVo-HSLU)
+
+vom 14.12.2012 (Stand 01.09.2013)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
-gestützt auf Artikel 10 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom
-15. September 2011 1,
+
+gestützt auf Artikel 10 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 2011[^1],
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-1
+<sup>1</sup> Diese Verordnung regelt die Studiengebühren der Hochschule Luzern im Bereich der Aus- und Weiterbildung.
 
-Diese Verordnung regelt die Studiengebühren der Hochschule Luzern im Bereich der
-Aus- und Weiterbildung.
-2
-Für Bildungsangebote, welche in Zusammenarbeit mit anderen Institutionen geführt
-werden, kann der Rektor oder die Rektorin auf Antrag der Hochschulleitung von dieser
-Verordnung abweichende Gebühren festlegen.
-3
+<sup>2</sup> Für Bildungsangebote, welche in Zusammenarbeit mit anderen Institutionen geführt werden, kann der Rektor oder die Rektorin auf Antrag der Hochschulleitung von dieser Verordnung abweichende Gebühren festlegen.
 
-Für Gaststudierende im Rahmen nationaler oder internationaler Mobilitätsprogramme
-gelten die Studiengeldregelungen der entsprechenden Abkommen.
+<sup>3</sup> Für Gaststudierende im Rahmen nationaler oder internationaler Mobilitätsprogramme gelten die Studiengeldregelungen der entsprechenden Abkommen.
 
-Art. 2
+###### Art. 2 Rechtsverweis
 
-Rechtsverweis
+<sup>1</sup> Soweit diese Verordnung keine besonderen Regelungen enthält, kommen die Bestimmungen des Gebührengesetzes des Kantons Luzern vom 14. September 1993[^2] subsidiär zur Anwendung.
 
-Soweit diese Verordnung keine besonderen Regelungen enthält, kommen die Bestimmungen des Gebührengesetzes des Kantons Luzern vom 14. September 1993 2 subsidiär
-zur Anwendung.
+# 2 Aufnahme- und Studiengebühren
 
-* G 2012 415; Abkürzung GebVo-HSLU
-1
-G 2012 293 (SRL Nr. 520)
-2
-SRL Nr. 680
+###### Art. 3 Gebühren für das Aufnahmeverfahren
 
-2
+<sup>1</sup> Die Gebühr für das Aufnahmeverfahren zu Bachelor- oder Masterstudiengängen beträgt (je nach Aufwand) Fr. 200.– bis Fr. 900.–.
 
-Nr. 520e
+<sup>2</sup> Bei einem Übergang vom Bachelor- zum Masterstudium innerhalb der Hochschule Luzern kann die Gebühr für das Aufnahmeverfahren erlassen werden.
 
-II. Aufnahme- und Studiengebühren
-Art. 3
+<sup>3</sup> Die Gebühr für die Nachbearbeitung von Aufnahmegesuchen beträgt (je nach Aufwand) maximal Fr. 500.–.
 
-Gebühren für das Aufnahmeverfahren
+<sup>4</sup> Über die genaue Höhe der Gebühren entscheidet das aufnehmende Departement der Hochschule Luzern.
 
-1
+<sup>5</sup> Die Anmeldung zur Aus- oder Weiterbildung ist verbindlich. Nach Ablauf der Anmeldefrist werden die Gebühren nicht zurückerstattet.
 
-Die Gebühr für das Aufnahmeverfahren zu Bachelor- oder Masterstudiengängen
-beträgt (je nach Aufwand) Fr. 200.– bis Fr. 900.–.
-2
-Bei einem Übergang vom Bachelor- zum Masterstudium innerhalb der Hochschule
-Luzern kann die Gebühr für das Aufnahmeverfahren erlassen werden.
-3
+###### Art. 4 Gebühren im Bereich Ausbildung
 
-Die Gebühr für die Nachbearbeitung von Aufnahmegesuchen beträgt (je nach Aufwand) maximal Fr. 500.–.
-4
-Über die genaue Höhe der Gebühren entscheidet das aufnehmende Departement der
-Hochschule Luzern.
-5
+<sup>1</sup> Die allgemeinen Studiengebühren im Bereich Ausbildung betragen
 
-Die Anmeldung zur Aus- oder Weiterbildung ist verbindlich. Nach Ablauf der Anmeldefrist werden die Gebühren nicht zurückerstattet.
+- a. für immatrikulierte Studierende pro Semester Fr. 800.–
+- b. für Hörerinnen und Hörer, pro Semester mindestens Fr. 200.– bis maximal Fr. 800.–, abgestuft nach Zahl der ECTS-Punkte aller besuchten Veranstaltungen.
 
-Art. 4
+<sup>2</sup> Weitere Kosten, namentlich für Lehrmittel, Arbeitsmaterialien oder Studienreisen, werden zusätzlich kostendeckend in Rechnung gestellt.
 
-Gebühren im Bereich Ausbildung
+###### Art. 5 Gebühren im Bereich Weiterbildung
 
-1
+<sup>1</sup> Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von den Departementen der Hochschule Luzern im Rahmen von Fr. 300.– bis Fr. 50 000.– kostendeckend festgelegt.
 
-Die allgemeinen Studiengebühren im Bereich Ausbildung betragen
-a. für immatrikulierte Studierende pro Semester
-b. für Hörerinnen und Hörer, pro Semester mindestens
-bis maximal Fr. 800.–, abgestuft nach Zahl der ECTS-Punkte
-aller besuchten Veranstaltungen.
+# 3 Prüfungs- und Diplomgebühren
 
-Fr. 800.–
-Fr. 200.–
+###### Art. 6 Prüfungsgebühren
 
-2
+<sup>1</sup> Die Prüfungsgebühren werden wie folgt festgelegt:
 
-Weitere Kosten, namentlich für Lehrmittel, Arbeitsmaterialien oder Studienreisen,
-werden zusätzlich kostendeckend in Rechnung gestellt.
+- a. Bachelorprüfungen, pro Semester Fr. 150.–, insgesamt maximal Fr. 900.–
+- b. Masterprüfungen, pro Semester Fr. 150.–, insgesamt maximal Fr. 450.– (3 Semester) bzw. Fr. 600.– (4 Semester)
 
-Art. 5
+<sup>2</sup> Die Verrechnung der Prüfungsgebühren erfolgt pauschal, unabhängig von den abgerechneten ECTS-Punkten.
 
-Gebühren im Bereich Weiterbildung
-Gebühren für Weiterbildungsangebote werden je nach Dauer und Umfang von den
-Departementen der Hochschule Luzern im Rahmen von Fr. 300.– bis Fr. 50 000.–
-kostendeckend festgelegt.
+###### Art. 7 Gebühren für Urkunden
 
-III. Prüfungs- und Diplomgebühren
-Art. 6
+<sup>1</sup> Für die Ausfertigung von Diplomen und Bescheinigungen werden folgende Gebühren erhoben:
 
-Prüfungsgebühren
-Die Prüfungsgebühren werden wie folgt festgelegt:
-a. Bachelorprüfungen, pro Semester
-insgesamt maximal Fr. 900.–
-1
+- a. Diplome und Zertifikate, pro Stück:
+- b. Nachträgliche Ausstellung von Duplikaten, pro Stück:
 
-Fr. 150.–
+<sup>2</sup> Übersetzungsarbeiten werden zusätzlich nach Aufwand verrechnet.
 
-Nr. 520e
+# 4 Gebühren für propädeutische Angebote \*
 
-3
+###### Art. 7a \*
 
-b. Masterprüfungen, pro Semester
-insgesamt maximal Fr. 450.– (3 Semester)
-bzw. Fr. 600.– (4 Semester)
+<sup>1</sup> Für die propädeutischen Angebote der Departemente Design und Kunst (Vorkurs) sowie Musik (Vorkurs und Vorstudium) gelten die in dieser Verordnung geregelten Gebühren der Hochschule Luzern unter Vorbehalt der nachfolgenden Bestimmungen.
 
-Fr. 150.–
+<sup>2</sup> Die allgemeinen Studiengebühren in den propädeutischen Angeboten betragen:
 
-2
-Die Verrechnung der Prüfungsgebühren erfolgt pauschal, unabhängig von den abgerechneten ECTS-Punkten.
+- a. für Studierende aus Vereinbarungskantonen: pro Semester Fr. 800.–
+- b. für übrige Studierende: Nebst der Studiengebühr von Fr. 800.– pro Semester wird eine Gebühr auferlegt, welche dem maximalen Beitrag der Vereinbarungskantone der Interkantonalen Fachschulvereinbarung, des Regionalen Schulabkommens RSA der NWEDK oder des Regionalen Schulabkommens Zentralschweiz entspricht.
 
-Art. 7
+<sup>3</sup> Weitere Kosten, namentlich für Freifächer, Lehrmittel oder Arbeitsmaterialien, werden zusätzlich kostendeckend in Rechnung gestellt.
 
-Gebühren für Urkunden
+# 5 Übrige Gebühren
 
-1
+###### Art. 8 Administrative Gebühren
 
-Für die Ausfertigung von Diplomen und Bescheinigungen werden folgende Gebühren
-erhoben:
-a. Diplome und Zertifikate, pro Stück
-Fr. 220.–
-b. Nachträgliche Ausstellung von Duplikaten, pro Stück
-Fr. 150.–
-2
+<sup>1</sup> In den Studiengebühren sind die administrativen Gebühren, namentlich für die HSLU-Card oder Fotokopien, nicht enthalten. Diese werden von der Rektorin oder dem Rektor kostendeckend festgelegt und separat verrechnet.
 
-Übersetzungsarbeiten werden zusätzlich nach Aufwand verrechnet.
+###### Art. 9 Spezialangebote
 
-IV. Übrige Gebühren
-Art. 8
+<sup>1</sup> Für Spezialangebote der Hochschule Luzern kann die zuständige Direktorin oder der zuständige Direktor eine kostendeckende Teilnahme- oder Benutzungsgebühr erheben.
 
-Administrative Gebühren
+###### Art. 10 \* Hochschulsport Campus Luzern
 
-In den Studiengebühren sind die administrativen Gebühren, namentlich für die HSLUCard oder Fotokopien, nicht enthalten. Diese werden von der Rektorin oder dem Rektor
-kostendeckend festgelegt und separat verrechnet.
+<sup>1</sup> Die Rektorin oder der Rektor ist ermächtigt, von allen Studierenden für die Bereitstellung des Angebots des Hochschulsports Campus Luzern einen Beitrag von maximal 25 Franken pro Semester zu erheben. Bei besonders personal- oder materialintensiven Angeboten kann der Beitrag entsprechend den anfallenden Kosten erhöht werden.
 
-Art. 9
+###### Art. 11 Mahngebühren
 
-Spezialangebote
+<sup>1</sup> Für Mahnungen und Erinnerungsschreiben der Hochschule Luzern beträgt die Gebühr 15 Franken bei der ersten Mahnung und 30 Franken für jede weitere Mahnung.
 
-Für Spezialangebote der Hochschule Luzern kann die zuständige Direktorin oder der
-zuständige Direktor eine kostendeckende Teilnahme- oder Benutzungsgebühr erheben.
+# 6 Vollzug
 
-Art. 10
+###### Art. 12 Fälligkeit
 
-Hochschulsport Campus Luzern
+<sup>1</sup> Die Gebühren der Hochschule Luzern werden vor Beginn des Studienjahres beziehungsweise des Semesters fällig.
 
-Die Rektorin oder der Rektor ist berechtigt, für die Benützung von Angeboten des
-Hochschulsports Campus Luzern einen Beitrag von maximal 25 Franken pro Semester
-zu erheben. Bei besonders personal- oder materialintensiven Angeboten kann der Beitrag entsprechend den anfallenden Kosten erhöht werden.
+<sup>2</sup> Bei Studienabbruch oder ‑unterbruch ohne rechtzeitige Abmeldung bleiben die Studiengebühren für das ganze Semester geschuldet.
 
-Art. 11
+<sup>3</sup> Bei Nichtbezahlung der Gebühren kann die Hochschule Luzern ihre Leistungen verweigern, insbesondere die Validierung des Studierendenausweises oder die Fortsetzung des Studiums.
 
-Mahngebühren
+###### Art. 13 Härtefälle
 
-Für Mahnungen und Erinnerungsschreiben der Hochschule Luzern beträgt die Gebühr
-15 Franken bei der ersten Mahnung und 30 Franken für jede weitere Mahnung.
+<sup>1</sup> In Härtefällen können die Departemente der Hochschule Luzern im Rahmen der Vorgaben der zuständigen Direktorin oder des zuständigen Direktors die Gebühren ganz oder teilweise erlassen oder Teilzahlungen bewilligen. Teilzahlungen, namentlich im Bereich der Weiterbildung, sind zu verzinsen.
 
-4
+<sup>2</sup> Bei einem Bezug von Sozialhilfe, Stipendien oder Studiendarlehen ist ein Gebührenerlass ausgeschlossen.
 
-Nr. 520e
+<sup>3</sup> Aufnahmegebühren können nicht erlassen werden.
 
-V. Vollzug
-Art. 12
+G 2012 415
 
-Fälligkeit
+# Änderungstabelle - nach Paragraf
 
-1
+| Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| Erlass | 14.12.2012 | 01.03.2013 | Erstfassung | G 2012 415 |
+| Titel 4 | 04.07.2013 | 01.09.2013 | eingefügt | G 2013 388 |
+| Art. 7a | 04.07.2013 | 01.09.2013 | eingefügt | G 2013 388 |
+| Art. 10 | 04.07.2013 | 01.09.2013 | geändert | G 2013 388 |
 
-Die Gebühren der Hochschule Luzern werden vor Beginn des Studienjahres beziehungsweise des Semesters fällig.
-2
-Bei Studienabbruch oder -unterbruch ohne rechtzeitige Abmeldung bleiben die Studiengebühren für das ganze Semester geschuldet.
-3
+# Änderungstabelle - nach Beschlussdatum
 
-Bei Nichtbezahlung der Gebühren kann die Hochschule Luzern ihre Leistungen verweigern, insbesondere die Validierung des Studierendenausweises oder die Fortsetzung
-des Studiums.
+| Beschlussdatum | Inkrafttreten | Element | Änderung | Fundstelle G |
+|---|---|---|---|---|
+| 14.12.2012 | 01.03.2013 | Erlass | Erstfassung | G 2012 415 |
+| 04.07.2013 | 01.09.2013 | Titel 4 | eingefügt | G 2013 388 |
+| 04.07.2013 | 01.09.2013 | Art. 7a | eingefügt | G 2013 388 |
+| 04.07.2013 | 01.09.2013 | Art. 10 | geändert | G 2013 388 |
 
-Art. 13
-
-Härtefälle
-
-1
-
-In Härtefällen können die Departemente der Hochschule Luzern im Rahmen der Vorgaben der zuständigen Direktorin oder des zuständigen Direktors die Gebühren ganz
-oder teilweise erlassen oder Teilzahlungen bewilligen. Teilzahlungen, namentlich im
-Bereich der Weiterbildung, sind zu verzinsen.
-2
-
-Bei einem Bezug von Sozialhilfe, Stipendien oder Studiendarlehen ist ein Gebührenerlass ausgeschlossen.
-3
-
-Aufnahmegebühren können nicht erlassen werden.
-
-VI. Schlussbestimmungen
-Art. 14
-
-Inkrafttreten
-
-Die Verordnung tritt am 1. März 2013 in Kraft. Sie ist zu veröffentlichen.
-
-Luzern, 14. Dezember 2012
-Im Namen des Konkordatsrates
-Der Präsident: Reto Wyss, Regierungsrat
-Der Sekretär: Arthur Wolfisberg
+[^1]: SRL Nr. 520
+[^2]: SRL Nr. 680
