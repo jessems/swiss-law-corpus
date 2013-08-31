@@ -4,8 +4,8 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004"
 title: "Ordonnance du 6 juillet 1983 sur la constitution de réserves obligatoires de médicaments"
 lang: "fr"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20040401/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20040401-fr-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20130901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20130901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,11 +15,11 @@ de médicaments1
 
 531.215.31
 
-du 6 juillet 1983 (Etat le 16 mars 2004)
+du 6 juillet 1983 (Etat le 1er septembre 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 8, 27, 52, 55 et 57 de la loi du 8 octobre 1982
-sur l’approvisionnement du pays (LAP)2, 3
+sur l’approvisionnement du pays (LAP)2,3
 arrête:
 Art. 14
 
@@ -35,13 +35,15 @@ la première fois une marchandise en circulation
 1 Est tenue de constituer une réserve, toute personne qui, en tant que société com-
 
 merciale ou productrice, importe ou transforme en Suisse des marchandises mentionnées dans l’annexe et, à ce titre, les met pour la première fois en circulation.
-2 Toute personne soumise à l’obligation de constituer une réserve est tenue de conc-
+2 Toute
 
-lure, avec l’Office fédéral pour l’approvisionnement économique du pays (OFAE),
-un contrat de stockage obligatoire (art. 8, al. 5, LAP). L’OFAE peut exempter cette
-personne de l’obligation de conclure un contrat à condition qu’elle s’engage par écrit
-à fournir des prestations financières identiques à celles résultant d’un contrat de
-stockage obligatoire.
+personne soumise à l’obligation de constituer une réserve est tenue de
+conclure, avec l’Office fédéral pour l’approvisionnement économique du pays
+(OFAE), un contrat de stockage obligatoire (art. 8, al. 5, LAP). L’OFAE peut
+exempter cette personne de l’obligation de conclure un contrat à condition qu’elle
+s’engage par écrit à fournir des prestations financières identiques à celles résultant
+d’un contrat de stockage obligatoire.
+
 3 Toute personne soumise à l’obligation de constituer une réserve doit stocker, sur le
 
 territoire douanier suisse et pendant la durée du contrat, les marchandises mentionnées dans l’annexe.
@@ -68,27 +70,28 @@ Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1
 1
 
 531.215.31
-Art. 36
 
-Défense économique
+Approvisionnement économique
 
 Obligations de déclarer
+
+Art. 36
 
 1 Toute personne qui met pour la première fois en circulation les marchandises men-
 
 tionnées à l’art. 1 doit informer, spontanément et immédiatement, l’Office fiduciaire
-des propriétaires de réserves obligatoires de produits thérapeutiques (OFPT).
+des propriétaires de réserves obligatoires de produits thérapeutiques (OFPT)7.
 2 Conformément aux instructions de l’OFAE, toute personne soumise à l’obligation
 
-de constituer une réserve doit déclarer périodiquement à l’OFPT le type et la quantité de marchandises qu’elle met en circulation.
-3 L’OFPT informe pour sa part l’OFAE du contenu de ces déclarations en vue de la
+de constituer une réserve doit déclarer périodiquement à l’OFPT8 le type et la quantité de marchandises qu’elle met en circulation.
+3 L’OFPT9 informe pour sa part l’OFAE du contenu de ces déclarations en vue de la
 
 conclusion, de la modification ou de la résiliation d’un contrat de stockage obligatoire.
-Art. 47
+Art. 410
 
 Etablissement de l’obligation de constituer une réserve
 
-1 En cas de litige, l’OFAE, sur la base des déclarations de l’OFPT, fixe dans une
+1 En cas de litige, l’OFAE, sur la base des déclarations de l’OFPT11, fixe dans une
 
 décision destinée à la personne mettant pour la première fois en circulation les marchandises visées à l’art. 1:
 a.
@@ -107,24 +110,48 @@ la non-obligation de constituer une réserve.
 
 ques transmettent à l’OFAE, de façon adéquate, les renseignements nécessaires sur
 l’importation des marchandises visées à l’art. 1.
-Art. 58
+Art. 512
 
 Contrat de stockage obligatoire
 
 Les modalités du stockage obligatoire sont réglées par des contrats de teneur uniforme conclus entre l’OFAE et les propriétaires de réserves obligatoires.
-Art. 69
+Art. 613
 
 Volume et qualité des réserves obligatoires
 
-Après avoir consulté les milieux économiques intéressés, le Département fédéral des
-finances (DFE) détermine:
-
+Après avoir consulté les milieux économiques intéressés, le Département fédéral de
+l’économie, de la formation et de la recherche (DEFR)14 détermine:
 6
 7
 8
 9
+10
+11
+12
+13
+14
 
 2
+
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
+(RO 2004 1361).
+Actuellement «Helvecura société coopérative (Helvecura)»
+Actuellement «Helvecura»
+Actuellement «Helvecura»
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
+(RO 2004 1361).
+Actuellement «Helvecura»
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
+(RO 2004 1361).
+Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
+(RO 2004 1361).
+La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de
+l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1). Il a
+été tenu compte de cette mod. dans tout le texte.
+
+Réserves obligatoires de médicaments
+
+531.215.31
 
 a.
 
@@ -135,27 +162,14 @@ b.
 
 le volume et la qualité des réserves obligatoires ainsi que les éléments permettant de calculer l’ampleur des réserves obligatoires de chaque propriétaire.
 
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
-(RO 2004 1361).
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
-(RO 2004 1361).
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
-(RO 2004 1361).
-Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
-(RO 2004 1361).
-
-Réserves obligatoires de médicaments
-
-Art. 710
-
-531.215.31
+Art. 715
 
 Déclarations périodiques
 
 Conformément aux instructions de l’OFAE, le propriétaire d’une réserve obligatoire
 est tenu de déclarer périodiquement la totalité des réserves de marchandises mentionnées dans l’annexe (réserves obligatoires et stocks créés sur une base volontaire)
 qu’il a constituées.
-Art. 811
+Art. 816
 
 Contrôles
 
@@ -163,28 +177,31 @@ Contrôles
 
 examiner et contrôler les documents commerciaux des entreprises et exploitations,
 leurs locaux, sites, entrepôts, silos et moyens de transport.
-2 L’OFAE
-
-peut charger l’OFPT ou des tiers de revoir les conditions régissant
+2 L’OFAE peut charger l’OFPT17 ou des tiers de revoir les conditions régissant
 l’obligation de constituer des réserves et leur conférer les compétences qui s’y rattachent.
+
 Art. 9
 
-1 L’OFAE est chargé de l’exécution de la présente ordonnance. Le DFE peut modi-
+Dispositions finales
 
-fier l’annexe après avoir consulté les milieux économiques intéressés. 12
-2 L’arrêté du Conseil fédéral du 30 décembre 197013 sur la constitution de réserves
+1 L’OFAE est chargé de l’exécution de la présente ordonnance. Le DEFR peut modi-
+
+fier l’annexe après avoir consulté les milieux économiques intéressés.18
+2 L’arrêté du Conseil fédéral du 30 décembre 197019 sur la constitution de réserves
 d’antibiotiques est abrogé.
 3 La présente ordonnance entre en vigueur le 1er septembre 1983.
 
-10
-11
-12
-13
+15
+16
+17
+18
+19
 
 Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
 (RO 2004 1361).
 Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
 (RO 2004 1361).
+Actuellement «Helvecura»
 Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004
 (RO 2004 1361).
 [RO 1970 1676, 1975 1035 2300]
@@ -193,39 +210,33 @@ Nouvelle teneur selon le ch. I de l’O du 18 fév. 2004, en vigueur depuis le 1
 
 531.215.31
 
-Défense économique
+Approvisionnement économique
 
-Annexe14
+Annexe20
 (art. 1)
 
-Liste des marchandises
+Liste de marchandises
 1. Antibiotiques
-N° du tarif douanier15
+No du tarif douanier21 ou classification
+Anatomique, Thérapeutique et
+Chimique (code ATC)22
 
 Désignation de la marchandise
 
-ex
-
-2309.9089, 9090
+ex 2309.9089, 9090
 
 antibiotiques et préparations à activité antibiotique
 utilisées dans l’alimentation des animaux
 
-ex
-
-2933.4900
+ex 2933.4900
 
 substances à activité antibiotique
 
-ex
-
-2933.5920, 9910
+ex 2933.5920, 9910
 
 substances à activité antibiotique
 
-ex
-
-2934.9920
+ex 2934.9920
 
 substances à activité antibiotique
 
@@ -233,22 +244,23 @@ substances à activité antibiotique
 
 antibiotiques
 
-ex
-
-3003.1000/2000
+ex 3003.1000/2000
 
 médicaments contenant des antibiotiques et à activité
-antibiotique (purs ou
+antibiotique (purs) , aussi pour la médecine vétérinaire
 
-ex
+ex 3004.1000/2000
 
-3004.1000/2000
+médicaments contenant des antibiotiques et à activité
+antibiotique (mélangés avec d’autres substances
+médicamenteuses), aussi pour la médecine vétérinaire
 
-mélangés avec d’autres substances médicamenteuses),
-y compris pour la médecine vétérinaire.
+J04A
+
+médicaments pour traiter la tuberculose.
 
 2. Virostatiques
-Code ATC16
+Code ATC
 
 Désignation de la marchandise
 
@@ -256,13 +268,97 @@ J05AH
 
 inhibiteurs de la neuraminidase
 
-14
-15
-16
+3. Analgésiques et opiacés puissants
+Code ATC
+
+Désignation de la marchandise
+
+N02AA01
+
+morphine
+
+N02AA03
+
+hydromorphone
+
+20
+
+21
+22
 
 4
 
-Introduite par le ch. II 3 de l’O du 17 oct. 2001 (RO 2001 3294). Nouvelle teneur selon le
-ch. II de l’O du 18 fév. 2004, en vigueur depuis le 1er avril 2004 (RO 2004 1361).
-RS 632.10 annexe
-Anatomical Therapeutic Chemical (ATC) classification system
+Introduite par le ch. II 3 de l’O du 17 oct. 2001 (RO 2001 3294). Nouvelle teneur selon
+le ch. I de l’O du DEFR du 22 mai 2013, en vigueur depuis le 1er sept. 2013
+(RO 2013 1633).
+RS 632.10 Annexe
+Vous pouvez retrouver les codes ATC dans la version anglaise officielle Anatomical
+Therapeutic Chemical Classification System sous www.whocc.no > ATC/DDD Index
+
+Réserves obligatoires de médicaments
+
+Code ATC
+
+Désignation de la marchandise
+
+N02AA04
+
+nicomorphine
+
+N02AA05
+
+oxycodone
+
+N02AA51
+
+morphine, associations
+
+N02AA55
+
+oxycodone, associations
+
+N02AB02
+
+péthidine
+
+531.215.31
+
+N02AB03
+
+fentanyl
+
+N02AB52
+
+péthidine, associations sans psycholeptiques
+
+N02AB72
+
+péthidine, associations avec des psycholeptiques
+
+N02AC52
+
+méthadone, associations sans psycholeptiques
+
+N02AG01
+
+morphine et antispasmodiques
+
+N02AG03
+
+péthidine et antispasmodiques
+
+N02AG04
+
+hydromorphone et antispasmodiques
+
+N07BC02
+
+méthadone
+
+5
+
+531.215.31
+
+6
+
+Approvisionnement économique
