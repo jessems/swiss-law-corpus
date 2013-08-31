@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 1 50.24"
 title: "Convention collective pour la retraite anticipée dans la métallurgie du bâtiment"
 lang: "fr"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/173099/fr"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/173100/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31205"
 format: "pdf"
 ---
@@ -75,9 +75,9 @@ apprentis, et ce quels que soient le mode de rémunération et la qualification 
 Article 4 Provenance des ressources
 Les ressources pour le financement de la retraite anticipée proviennent principalement du cumul des cotisations des employeurs et travailleurs assujettis, de contributions de tiers, du
 produit des peines conventionnelles, de même que des revenus de la fortune de la Fondation RAMB (article 21).
-Article 5 Cotisations
-1 La cotisation du travailleur correspond à 1% du salaire déterminant au sens de l’AVS. La cotisation est déduite chaque mois du salaire.
-2 La cotisation de l’employeur s’élève à 1% du salaire déterminant au sens de l’AVS.
+Article 5 (2) Cotisations
+1 La cotisation du travailleur correspond à 1,7% du salaire déterminant au sens de l’AVS. La cotisation est déduite chaque mois du salaire.
+2 La cotisation de l’employeur s’élève à 1,7% du salaire déterminant au sens de l’AVS.
 Article 6 Modalités de perception
 1 L’employeur est redevable envers la Fondation RAMB de la totalité des cotisations de l’employeur et des travailleurs.
 2 Le règlement de la Fondation règle les détails des modalités de perception.
@@ -86,9 +86,9 @@ S’il s’avère que les moyens à disposition et futurs ne permettent pas de f
 modification de la présente convention sera transmise à l’Autorité de surveillance des fondations et des institutions de prévoyance.
 
 3. Prestations
-Article 8 Principe
-Les prestations sont accordées dans le but de permettre au travailleur de prendre une retraite anticipée dès 62 ans et d’en atténuer les conséquences financières jusqu’à l’âge de 65
-ans.
+Article 8 (2) Principe
+Les prestations sont accordées dans le but de permettre au travailleur de prendre une retraite anticipée au plus tôt 4 ans avant l’âge ordinaire de la retraite au sens de la LAVS et d’en
+atténuer les conséquences financières.
 Article 9 Genre de prestations
 Seules les prestations temporaires suivantes sont versées :
 a) une rente de base;
@@ -96,19 +96,19 @@ b) un montant complémentaire servant à participer au financement de la cotisat
 c) un montant complémentaire servant à participer au financement des bonifications vieillesse 2 e pilier;
 d) des prestations de remplacement dans les cas de rigueur.
 Article 10 Rente de base temporaire
-1 Le travailleur peut faire valoir son droit à une rente temporaire non indexée s’il remplit les conditions cumulatives suivantes :
-a) il a 62 ans révolus;
-b) il a travaillé dans le canton de Genève, en qualité de personnel d’exploitation, dans une entreprise visée par le champ d’application de la CCRAMB pendant au moins 240 mois
+1 Le droit aux prestations de retraite anticipée prend naissance au plus tôt 4 ans avant l’âge ordinaire de la retraite au sens de la LAVS.
+Pour avoir droit à des prestations, l’assuré doit remplir les conditions cumulatives suivantes :
+a) il a travaillé dans le canton de Genève, en qualité de personnel d’exploitation, dans une entreprise visée par le champ d’application de la CCRAMB pendant au moins 240 mois
 et de manière ininterrompue pendant les 10 dernières années précédant le versement des prestations;
-c) il renonce définitivement à toute activité lucrative, sous réserve de l’article 13.
+b) il renonce définitivement à toute activité lucrative, sous réserve de l’article 13. (2)
 2 Le travailleur qui a travaillé à Genève les 10 dernières années précédant le versement des prestations en qualité de personnel d’exploitation dans une entreprise visée par le champ
-d’application de la CCRAMB, mais qui ne remplit pas le critère d’occupation de 240 mois, peut faire valoir son droit à une rente temporaire réduite proportionnellement.
 
-3 Le droit à la rente temporaire cesse dès que le travailleur atteint l’âge de 65 ans.
-Article 11(1) Rente de base temporaire complète
+d’application de la CCRAMB, mais qui ne remplit pas le critère d’occupation de 240 mois, peut faire valoir son droit à une rente temporaire réduite proportionnellement.
+3 Le droit à la rente temporaire cesse dès que le travailleur atteint l’âge ordinaire de la retraite au sens de la LAVS. (2)
+Article 11(2) Rente de base temporaire complète
 La rente temporaire complète s’élève à 75% de la moyenne du salaire déterminant au sens de l’AVS acquis en exerçant en qualité de personnel d’exploitation dans une entreprise visée
-par le champ d’application de la CCRAMB au cours des deux dernières années précédant le versement de la rente temporaire, mais au maximum 4 750 F par mois et au minimum
-3 750 F par mois.par mois.
+par le champ d’application de la CCRAMB au cours des deux dernières années précédant le versement de la rente temporaire, mais au maximum 4 850 F par mois et au minimum
+3 850 F par mois.
 Article 12 Rente de base temporaire réduite
 La rente temporaire du travailleur qui a travaillé les 10 dernières années précédant le versement des prestations en qualité de personnel d’exploitation dans une entreprise visée par le
 champ d’application de la CCRAMB, mais qui ne remplit pas le critère d’occupation de 240 mois sera réduite de 1/240e par mois manquant.
@@ -130,8 +130,8 @@ Article 17 Participation au financement de la cotisation AVS
 2 Si le bénéficiaire de la rente est domicilié à l’étranger, ce montant est versé à son institution de prévoyance professionnelle ou sur un compte de libre-passage.
 3 En cas de versement de rente temporaire réduite, cette participation est réduite proportionnellement.
 Article 18 Prestations de remplacement dans les cas de rigueur
-1 Le Conseil de Fondation peut octroyer des prestations de remplacement dans les cas de rigueur notamment aux travailleurs qui ont dû cesser, contre leur volonté et de manière
-définitive, leur activité.
+1 Le Conseil de Fondation ou la commission qu’il aura désignée peut octroyer des prestations de remplacement dans les cas de rigueur notamment aux travailleurs qui ont dû cesser,
+contre leur volonté et de manière définitive, leur activité.(2)
 2 Le versement d’une prestation de remplacement dans les cas de rigueur exclut toute autre prestation de la Fondation RAMB.
 Article 19 Procédure de demande
 1 Pour recevoir les prestations, l’ayant-droit présente une demande et apporte la preuve de sa légitimité.
@@ -143,7 +143,7 @@ Article 20 Contrôle et restitution des prestations
 
 4. Application
 Article 21 Fondation RAMB
-1 Les parties conviennent de l’application commune au sens de l’article 357b du Code des Obligations.
+1 Les parties conviennent de l’application commune au sens de l’article 357b du code des obligations.
 2 Elles fondent à cet effet la Fondation RAMB (Fondation pour la Retraite Anticipée de la Métallurgie du Bâtiment) dans le but d’appliquer et de faire appliquer la présente CCRAMB et
 elles lui confèrent tous les droits nécessaires.
 3 La Fondation a la responsabilité des contrôles. Elle peut confier à des tiers les activités de contrôle, notamment aux commissions paritaires professionnelles des métiers de la
@@ -179,6 +179,9 @@ Article 25 Entrée en vigueur et durée de la convention
 prévoyance aura approuvé ces documents.
 2 La CCRAMB est conclue pour une durée indéterminée. Elle peut être résiliée par lettre recommandée pour le 30 juin de chaque année par les parties contractantes en respectant un
 délai de 6 mois, la première fois en juin 2009.
+3 La date d’entrée en vigueur des modifications décidées lors de la séance du conseil de fondation du 10 décembre 2012 est la même que celle de l’arrêté du Conseil d’Etat genevois
+en étendant le champ d’application.(2)
+
 Genève, le 3 mai 2004
 
 RSG
@@ -198,8 +201,11 @@ Entrée en vigueur
 01.07.2004
 
 29.06.2011
+19.06.2013
 
 01.09.2011
+01.09.2013
 
-Modification :
+Modifications :
 1. n.t. : 11
+2. n. : 25/3; n.t. : 5, 8, 10/1, 10/3, 11, 18/1
