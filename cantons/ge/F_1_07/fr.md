@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 07"
 title: "Loi sur les agents de la police municipale, les contrôleurs municipaux du stationnement et les gardes auxiliaires des communes"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/179619/fr"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/179620/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31840"
 format: "pdf"
 ---
@@ -25,9 +25,9 @@ vu l'article 125A, alinéa 3, de la constitution de la République et canton de 
 décrète ce qui suit :
 
 Chapitre I Agents de la police municipale
-Art. 1 Définition
-Les agents de la police municipale sont des agents qualifiés qui peuvent être engagés par les communes et sont dotés, par délégation de l'Etat, de certains pouvoirs d'autorité en
-matière de prescriptions cantonales de police et de prescriptions fédérales sur la circulation routière.
+Art. 1 (3) Définition
+Les agents de la police municipale sont des agents qualifiés qui peuvent être engagés par les communes et sont dotés, par délégation de l’Etat, de certains pouvoirs d’autorité en
+matière de prescriptions cantonales de police et de prescriptions fédérales.
 Art. 2 Statut
 1 Les agents de la police municipale sont à la charge des communes. Leur nomination doit être approuvée par le département chargé de la police (ci‑après : département).
 2 Ils ne sont pas armés, mais équipés de moyens de défense adéquats.
@@ -47,14 +47,17 @@ Art. 5 Missions
 sur le terrain de jour comme de nuit, notamment aux abords des écoles, des établissements et bâtiments publics, des commerces, dans les parcs publics et lors de manifestations ou
 d'évènements organisés sur le territoire communal.
 2 Ils sont en outre chargés notamment :
-a) du contrôle de l'usage accru du domaine public;
+a) du contrôle de l’usage accru du domaine public;
 b) de la lutte contre le bruit;
-c) de contrôles en matière de circulation routière;
-d) de la prévention et de la répression en matière de propreté, notamment en ce qui concerne les détritus, les déjections canines, les tags et l’affichage sauvage.
+c) du maintien de la tranquillité publique;
+d) de contrôles en matière de circulation routière;
+e) de la prévention et de la répression en matière de propreté, notamment en ce qui concerne les détritus, les déjections canines, les tags et l’affichage sauvage;
+f) de la répression des contraventions à la législation sur les stupéfiants;
+g) de la répression des infractions à la législation sur les étrangers. (3)
 3 Ils coopèrent avec la police cantonale ainsi qu'avec les autorités compétentes dans leurs domaines d'activité et échangent avec elles les informations utiles à l'accomplissement de
 leurs missions.
-4 Ils sanctionnent les infractions qu'ils constatent lorsqu'elles relèvent de leurs compétences, et transmettent aux autorités compétentes tous rapports ou constats établis dans le cadre
-de leurs missions.
+4 Ils constatent les infractions qui relèvent de leurs compétences, peuvent procéder à des auditions et transmettent aux autorités compétentes tous rapports ou constats établis dans le
+cadre de leurs missions. (3)
 5 Les modalités de collaboration avec la police et les autorités compétentes sont précisées dans le règlement d'application.
 Art. 6 Engagements mixtes
 1 Sous la surveillance du département, la police peut engager temporairement des agents de la police municipale pour une opération spécifique, en rapport avec l'exercice de leurs
@@ -69,12 +72,14 @@ municipale aux côtés des services de police.
 Art. 8 Subordination à la police
 Lors des engagements mixtes et des engagements sous commandement cantonal, les agents de la police municipale sont subordonnés aux services de police et agissent sous la
 responsabilité de l'Etat.
-Art. 9 Compétence territoriale
-1 Les agents de la police municipale exercent leurs attributions sur l'ensemble du territoire de leur commune; en vertu d'accords intercommunaux, leur compétence peut être étendue à
-tout ou partie du territoire d'une ou de plusieurs autres communes.
-2 Lorsqu'ils sont subordonnés à la police, la compétence des agents de la police municipale s'étend à l'ensemble du territoire du canton.
+Art. 9 (3) Compétence territoriale
+1 Les agents de la police municipale exercent leurs attributions sur l’ensemble du territoire de leur commune; en vertu d’accords intercommunaux, soumis à consultation préalable du
+département, leur compétence peut être étendue à tout ou partie du territoire d’une ou de plusieurs autres communes.
+2 Deux ou plusieurs communes limitrophes peuvent, par une convention soumise à consultation préalable du département, constituer un corps intercommunal de police municipale. En
+pareil cas, les agents de la police municipale sont soumis à l’autorité des maires ou des Conseils administratifs des communes concernées.
+3 Lorsqu’ils sont subordonnés à la police cantonale, la compétence des agents de la police municipale s’étend à l’ensemble du territoire du canton.
 Art. 10 Compétence matérielle
-Le Conseil d'Etat fixe en accord avec les communes :
+Le Conseil d’Etat fixe, après consultation des communes : (3)
 a) les prescriptions cantonales de police que les agents de la police municipale sont habilités à faire appliquer, par délégation de pouvoir de l'Etat, relevant notamment de :
 1° la sécurité, la propreté et la salubrité publiques,
 2° la tranquillité publique et l'exercice des libertés publiques,
@@ -85,16 +90,36 @@ a) les prescriptions cantonales de police que les agents de la police municipale
 7° la surveillance des chiens,
 8° l’exploitation à titre onéreux d’établissements voués à la restauration, au débit de boissons et à l’hébergement,
 9° l’organisation de spectacles et de divertissements publics;
-b) les prescriptions fédérales sur la circulation routière que les agents de la police municipale sont habilités à faire appliquer.
+b) les prescriptions fédérales que les agents de la police municipale sont habilités à faire appliquer. (3)
+Art. 10A(3) Tâches de police judiciaire
+1 En application de l’article 10A de la loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale, du 27 août 2009, les agents de la police municipale exercent les
+tâches de police judiciaire incombant à la police, au sens de l’article 15 du code de procédure pénale suisse, du 5 octobre 2007 (ci-après : CPP), dans les limites de leurs compétences
+
+matérielles telles que définies par la présente loi et son règlement d’application.
+2 Dans ces mêmes limites, ils sont compétents pour ordonner ou exécuter les mesures de contrainte qui peuvent l’être par la police aux termes du droit fédéral (art. 198, al. 2 CPP).
+3 Toutefois, seuls les officiers de police, au sens de l’article 6, alinéa 1, lettre d, de la loi sur la police, du 26 octobre 1957, sont compétents pour :
+a) ordonner l’arrestation provisoire et la conduite au poste de police municipale d’une personne soupçonnée, sur la base d’une enquête ou d’autres informations fiables, d’avoir
+commis un crime ou un délit (art. 217, al. 2, CPP);
+b) prolonger au-delà de 3 heures l’arrestation provisoire d’une personne appréhendée en flagrante contravention (art. 219, al. 5, CPP).
+4 Sans préjudice des règles de compétence internes définies par le Conseil administratif ou le maire compétent, le Conseil d’Etat peut réserver par règlement la décision ou la prise
+d’autres mesures de contrainte à des agents de la police municipale titulaires d’un grade ou d’une fonction déterminée, ou au bénéfice d’une formation déterminée.
 Art. 11 Contrôle d'identité et fouille sommaire de sécurité
 1 Les agents de la police municipale sont habilités à exiger de toute personne qu'ils interpellent qu'elle justifie de son identité si ce contrôle se révèle nécessaire à l'exercice des
 compétences qui leur sont attribuées.
-2 Si la personne n'est pas en mesure de justifier de son identité, elle peut être conduite dans un poste ou un bureau de police.
-3 Les agents de la police municipale peuvent procéder à une fouille sommaire de la personne interpellée, si cela s'avère indispensable à la sécurité.
-4 Ils peuvent prononcer une mesure d'éloignement au sens de l'article 22B, alinéa 1, de la loi sur la police, du 26 octobre 1957.
-5 L’article 22D de la loi sur la police, du 26 octobre 1957, s’applique par analogie. (1)
+2 Dans l’exercice de leurs fonctions au sens de l’article 1, les agents de la police municipale peuvent procéder à la fouille de personnes :
+a) qui sont retenues dans le cadre de l’alinéa 1, si la fouille est nécessaire pour établir leur identité;
+b) qui sont inconscientes, en état de détresse ou décédées, si la fouille est nécessaire pour établir leur identité;
+c) lorsque des raisons de sécurité le justifient ou qu’il y a lieu de présumer que des traces de l’infraction ou des objets susceptibles d’être séquestrés peuvent être découverts. (3)
+3 Lorsqu’elle s’avère nécessaire, la fouille doit être adaptée aux circonstances et être aussi prévenante et décente que possible. (3)
+4 Sauf si la sécurité immédiate l’exige, les personnes fouillées ne doivent l’être que par des fonctionnaires de police du même sexe. (3)
+5 Ils peuvent prononcer une mesure d'éloignement au sens de l'article 22B, alinéa 1, de la loi sur la police, du 26 octobre 1957. (3)
+6 L’article 22D de la loi sur la police, du 26 octobre 1957, s’applique par analogie. (3)
+Art. 11A(3) Contrôle des véhicules et des contenants
+Dans l'exercice de leurs fonctions au sens de l'article 1, les agents de la police municipale peuvent fouiller les véhicules et les contenants :
+a) aux fins d’identification de personnes retenues dans le cadre de l’article 11, alinéa 2, lettre a;
+b) aux fins d’identification de personnes inconscientes, en état de détresse ou décédées;
+c) lorsque des raisons de sécurité le justifient.
 Art. 12(2) Commission consultative de sécurité municipale
-
 1 Le Conseil d'Etat nomme une commission, composée de représentants du département, de l'Association des communes genevoises et de la Ville de Genève, compétente pour
 formuler des propositions sur l'application de la présente loi et ses dispositions d'exécution, en particulier la coordination entre les services cantonaux et les agents de la police
 municipale.
@@ -150,10 +175,14 @@ auxiliaires des communes
 
 27.08.2009
 02.07.2010
+07.06.2013
 
 01.01.2011
 31.08.2010
+01.09.2013
 
 Modifications :
 1. n.t. : 11/5, 18/2 phr. 3
 2. n.t. : 12
+3. n. : 10A, ( d. : 11/4-5 >> 11/5-6) 11/4, 11A;
+n.t. : 1, 5/2, 5/4, 9, 10 phr. 1, 10/b, 11/2, 11/3
