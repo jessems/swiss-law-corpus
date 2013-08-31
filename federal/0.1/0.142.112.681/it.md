@@ -5,14 +5,14 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Accordo del 21 giugno 1999 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall'altra, sulla libera circolazione delle persone (con allegati, protocolli e atto finale)"
 short: "ALC"
 lang: "it"
-version: "2012-08-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20120821/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20120821-it-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20130901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-0.142.112.681
-
 Testo originale
+
+0.142.112.681
 
 Accordo
 tra la Confederazione Svizzera, da una parte,
@@ -23,15 +23,17 @@ Approvato dall’Assemblea federale l’8 ottobre 19991
 Ratificato con strumenti depositati il 16 ottobre 2000
 Entrato in vigore il 1° giugno 2002
 
-(Stato 21 agosto 2012)
+(Stato 1° settembre 2013)
 
-La Confederazione svizzera, da una parte,
+La Confederazione svizzera
+da una parte,
 e
-la Comunità europea, il Regno del Belgio, la Repubblica di Bulgaria, la Repubblica
-Ceca, il Regno di Danimarca, la Repubblica federale di Germania, la Repubblica di
-Estonia, la Repubblica Ellenica, il Regno di Spagna, la Repubblica Francese,
-l’Irlanda, la Repubblica Italiana, la Repubblica di Cipro, la Repubblica di Lettonia,
-la Repubblica di Lituania, il Granducato del Lussemburgo, la Repubblica
+la Comunità europea,
+il Regno del Belgio, la Repubblica di Bulgaria, la Repubblica Ceca, il Regno di
+Danimarca, la Repubblica federale di Germania, la Repubblica di Estonia, la
+Repubblica Ellenica, il Regno di Spagna, la Repubblica Francese, l’Irlanda, la
+Repubblica Italiana, la Repubblica di Cipro, la Repubblica di Lettonia, la
+Repubblica di Lituania, il Granducato del Lussemburgo, la Repubblica
 di Ungheria, la Repubblica di Malta, il Regno dei Paesi Bassi, la Repubblica
 d’Austria, la Repubblica di Polonia, la Repubblica Portoghese, la Romania,
 la Repubblica di Slovenia, la Repubblica Slovacca, la Repubblica di Finlandia,
@@ -42,13 +44,6 @@ convinti che la libertà delle persone di circolare sul territorio dell’altra 
 decisi ad attuare la libera circolazione delle persone tra loro basandosi sulle disposizioni applicate nella Comunità europea,
 hanno deciso di concludere il seguente Accordo:
 
-I. Disposizioni di base
-Art. 1
-
-Obiettivo
-
-Il presente Accordo a favore dei cittadini degli Stati membri della Comunità europea
-e della Svizzera si prefigge di:
 RU 2002 1529; FF 1999 5092
 1
 Art. 1 cpv. 1 lett. g del DF del 8 ott. 1999 (RU 2002 1527 1528).
@@ -64,6 +59,13 @@ FF 2008 1823).
 
 Amicizia. Domicilio. Dimora
 
+I. Disposizioni di base
+Art. 1
+
+Obiettivo
+
+Il presente Accordo a favore dei cittadini degli Stati membri della Comunità europea
+e della Svizzera si prefigge di:
 a)
 
 conferire un diritto di ingresso, di soggiorno e di accesso a un’attività economica dipendente, un diritto di stabilimento quale lavoratore autonomo e il
@@ -79,7 +81,8 @@ conferire un diritto di ingresso e di soggiorno, sul territorio delle parti cont
 
 d)
 
-garantire le stesse condizioni di vita, di occupazione e di lavoro di cui godono i cittadini nazionali.
+garantire le stesse condizioni di vita, di occupazione e di lavoro di cui
+godono i cittadini nazionali.
 
 Art. 2
 
@@ -111,21 +114,20 @@ dell’altra parte contraente un servizio per una prestazione di durata non supe
 90 giorni di lavoro effettivo per anno civile.
 (2) Un prestatore di servizi gode del diritto di ingresso e di soggiorno sul territorio
 dell’altra parte contraente:
+a)
 
 2
 
-a)
-
 se gode del diritto di fornire un servizio ai sensi delle disposizioni del paragrafo 1 o delle disposizioni di un Accordo di cui al paragrafo 1;
-
-b)
-
-oppure, qualora non siano soddisfatte le condizioni di cui alla lettera a), se
-l’autorizzazione a fornire il servizio gli è stata concessa dalle autorità competenti della parte contraente interessata.
 
 Libera circolazione delle persone. Acc. con la CE
 
+b)
+
 0.142.112.681
+
+oppure, qualora non siano soddisfatte le condizioni di cui alla lettera a), se
+l’autorizzazione a fornire il servizio gli è stata concessa dalle autorità competenti della parte contraente interessata.
 
 (3) Le persone fisiche di uno Stato membro della Comunità europea o della Svizzera che si recano nel territorio di una parte contraente unicamente in veste di destinatari di servizi godono del diritto di ingresso e di soggiorno.
 (4) I diritti di cui al presente articolo sono garantiti conformemente alle disposizioni
@@ -182,6 +184,12 @@ Coordinamento dei sistemi di sicurezza sociale
 
 Conformemente all’allegato II, le parti contraenti disciplinano il coordinamento dei
 sistemi di sicurezza sociale per garantire in particolare:
+3
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
+
 a)
 
 la parità di trattamento;
@@ -189,12 +197,6 @@ la parità di trattamento;
 b)
 
 la determinazione della normativa applicabile;
-
-3
-
-0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 c)
 
@@ -238,9 +240,8 @@ di Slovenia e Repubblica slovacca per le seguenti due categorie di soggiorno: di
 durata superiore a quattro mesi e inferiore a un anno e di durata uguale o superiore a
 un anno. I soggiorni di durata inferiore a quattro mesi non sono soggetti a limitazioni
 quantitative.
-Prima della fine del sopramenzionato periodo transitorio, il Comitato misto esamina
-il funzionamento del periodo transitorio applicabile ai cittadini dei nuovi Stati membri sulla base di una relazione della Svizzera. Al termine di tale esame, ed entro la
-fine del periodo sopramenzionato, la Svizzera comunica al Comitato misto se conti3
+
+3
 
 4
 
@@ -252,7 +253,9 @@ Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
 
-nuerà ad applicare limiti quantitativi ai lavoratori impiegati in Svizzera. La Svizzera
+Prima della fine del sopramenzionato periodo transitorio, il Comitato misto esamina
+il funzionamento del periodo transitorio applicabile ai cittadini dei nuovi Stati membri sulla base di una relazione della Svizzera. Al termine di tale esame, ed entro la
+fine del periodo sopramenzionato, la Svizzera comunica al Comitato misto se continuerà ad applicare limiti quantitativi ai lavoratori impiegati in Svizzera. La Svizzera
 può continuare ad applicare tali misure fino al 31 maggio 20094. In assenza di una
 tale comunicazione, il periodo transitorio cessa il 31 maggio 2007.
 Alla fine del periodo transitorio definito nel presente paragrafo, cessano di applicarsi
@@ -286,9 +289,6 @@ lavoro e delle condizioni di retribuzione e di lavoro per i cittadini dell’alt
 contraente, comprese le persone prestatrici di servizi di cui all’articolo 5. Entro il
 primo anno, il Comitato misto esamina la necessità di mantenere tali restrizioni.
 Esso può ridurre il periodo massimo di due anni. I prestatori di servizi liberalizzati
-da un Accordo specifico relativo alla prestazione di servizi tra le parti contraenti
-(compreso l’Accordo su alcuni aspetti relativi agli appalti pubblici, purché copra la
-prestazione di servizi) non sono soggetti al controllo della priorità concessa al lavoratore integrato nel mercato regolare del lavoro.
 4
 5
 
@@ -307,6 +307,9 @@ Misure prorogate fino al 31 mag. 2014 giusta la comunicazione della Svizzera del
 
 Amicizia. Domicilio. Dimora
 
+da un Accordo specifico relativo alla prestazione di servizi tra le parti contraenti
+(compreso l’Accordo su alcuni aspetti relativi agli appalti pubblici, purché copra la
+prestazione di servizi) non sono soggetti al controllo della priorità concessa al lavoratore integrato nel mercato regolare del lavoro.
 (2a)7 La Svizzera e la Repubblica ceca, la Repubblica di Estonia, la Repubblica di
 Lettonia, la Repubblica di Lituania, la Repubblica di Ungheria, la Repubblica di
 Polonia, la Repubblica di Slovenia e la Repubblica slovacca possono mantenere,
@@ -337,17 +340,13 @@ ad applicarle, può continuare a farlo fino al 31 maggio 200910. In assenza di u
 comunicazione, il periodo transitorio cesserà il 31 maggio 2007.
 Alla fine del periodo transitorio definito nel presente paragrafo, cessano di applicarsi
 tutte le restrizioni di cui sopra al presente paragrafo.
-(2b.)11 Durante i due anni successivi all’entrata in vigore del Protocollo al presente
-Accordo relativo alla partecipazione, in qualità di parti contraenti, della Repubblica
-di Bulgaria e della Romania, la Svizzera, la Repubblica di Bulgaria e la Romania
-possono mantenere, nei confronti dei lavoratori di una di queste parti contraenti
+
 7
 
 8
 
 9
 10
-11
 
 6
 
@@ -361,14 +360,15 @@ pag. 1), modificato in ultimo dal R (CE) n. 29/2002 della Commissione, del 19 di
 I lavoratori possono chiedere carte di soggiorno di breve durata nel quadro dei contingenti
 menzionati al paragrafo 3a anche per un periodo inferiore ai quattro mesi.
 Misure prorogate fino a questa data giusta la notifica del 29 mag. 2007 (RU 2008 573).
-Introdotto dall’art. 2 n. 2 del Prot. del 27 mag. 2008 (partecipazione della Bugaria
-e della Romania successivamente all’adesione all’UE), approvato dall’AF il 13 giu. 2008
-e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
 
 Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
 
+(2b.)11 Durante i due anni successivi all’entrata in vigore del Protocollo al presente
+Accordo relativo alla partecipazione, in qualità di parti contraenti, della Repubblica
+di Bulgaria e della Romania, la Svizzera, la Repubblica di Bulgaria e la Romania
+possono mantenere, nei confronti dei lavoratori di una di queste parti contraenti
 impiegati nel proprio territorio, i controlli della priorità concessa al lavoratore integrato nel mercato regolare del lavoro e delle condizioni di retribuzione e di lavoro
 per i cittadini della parte contraente interessata. Gli stessi controlli possono essere
 mantenuti per i prestatori di servizi, di cui all’articolo 5, paragrafo 1, del presente
@@ -392,16 +392,17 @@ comunicazione, il periodo transitorio cessa alla fine del periodo di due anni di
 nel primo comma.14
 Alla fine del periodo transitorio definito nel presente paragrafo, cessano di applicarsi
 tutte le restrizioni di cui al presente paragrafo.
-(3) A decorrere dall’entrata in vigore del presente Accordo, e al massimo fino al
-termine del quinto anno, la Svizzera riserva ogni anno, nell’ambito dei suoi contingenti globali, i seguenti quantitativi minimi di nuove carte di soggiorno a lavoratori
-dipendenti e autonomi della Comunità europea: 15 000 carte di soggiorno di durata
-uguale o superiore a un anno; 115 500 carte di soggiorno di durata superiore a quattro mesi e inferiore a un anno.
+
+11
 
 12
 
 13
 14
 
+Introdotto dall’art. 2 n. 2 del Prot. del 27 mag. 2008 (partecipazione della Bugaria
+e della Romania successivamente all’adesione all’UE), approvato dall’AF il 13 giu. 2008
+e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
 NACE: Regolamento (CEE) n. 3037/90 del Consiglio, del 9 ott. 1990, relativo alla
 classificazione statistica delle attività economiche nelle Comunità europee (GU L 293
 del 24.10.1990, pag.1), modificato da ultimo dal regolamento (CE) n. 1882/2003 del
@@ -417,6 +418,10 @@ Misure prorogate fino al 31 mag. 2014 giusta la comunicazione della Svizzera del
 
 Amicizia. Domicilio. Dimora
 
+(3) A decorrere dall’entrata in vigore del presente Accordo, e al massimo fino al
+termine del quinto anno, la Svizzera riserva ogni anno, nell’ambito dei suoi contingenti globali, i seguenti quantitativi minimi di nuove carte di soggiorno a lavoratori
+dipendenti e autonomi della Comunità europea: 15 000 carte di soggiorno di durata
+uguale o superiore a un anno; 115 500 carte di soggiorno di durata superiore a quattro mesi e inferiore a un anno.
 (3a)15 Dall’entrata in vigore del protocollo al presente accordo relativo alla partecipazione, in qualità di parti contraenti, dei nuovi Stati membri di cui sotto e fino alla
 fine del periodo definito al paragrafo 1 bis, la Svizzera riserva su base annuale (pro
 rata temporis), nell’ambito dei suoi contingenti globali per i paesi terzi, per i lavoratori dipendenti in Svizzera e per i lavoratori autonomi che sono cittadini della
@@ -470,7 +475,6 @@ annuale (pro rata temporis), nell’ambito dei suoi contingenti globali per i Pa
 terzi, per i lavoratori dipendenti in Svizzera e per i lavoratori autonomi che sono
 cittadini di questi nuovi Stati membri, un quantitativo minimo di nuovi permessi di
 soggiorno18 conformemente alla tabella seguente:
-
 15
 
 16
@@ -495,9 +499,6 @@ e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
 Questi permessi sono rilasciati in aggiunta rispetto ai contingenti di cui all’art. 10
 dell’accordo, riservati ai lavoratori dipendenti e autonomi che sono cittadini degli Stati
 membri al momento della firma dell’accordo (21 giu. 1999) o degli Stati membri che sono
-diventati parti contraenti del presente accordo in virtù del protocollo del 2004. Questi
-permessi sono anche in aggiunta rispetto a quelli concessi in base ad accordi bilaterali
-esistenti di scambi di tirocinanti, conclusi tra la Svizzera e i nuovi Stati membri.
 
 0.142.112.681
 
@@ -553,6 +554,25 @@ ha effettuato tale comunicazione può continuare ad applicare ai lavoratori impi
 sul suo territorio le misure di cui ai paragrafi 1a, 2a e 3a fino al 30 aprile 201120.
 In questo caso il numero annuo di carte di soggiorno di cui al paragrafo 1a è il
 seguente:
+
+19
+
+20
+
+diventati parti contraenti del presente accordo in virtù del protocollo del 2004. Questi
+permessi sono anche in aggiunta rispetto a quelli concessi in base ad accordi bilaterali
+esistenti di scambi di tirocinanti, conclusi tra la Svizzera e i nuovi Stati membri.
+Introdotto dall’art. 2 lett. b del Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla
+libera circolazione delle persone ai nuovi Stati membri della CE, approvato dall’AF il
+17 dic. 2004 e in vigore dal 1° apr. 2006 (RU 2006 995 979; FF 2004 5203 5863).
+Prorogato fino a detta data dalla notifica del 29 mag 2009 (RU 2009 3075).
+
+9
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
+
 Fino al
 
 Numero di carte di soggiorno
@@ -570,28 +590,11 @@ anno
 
 26 000
 
-30 aprile
+30 aprile 2011
 
 3000
 
 29 000
-
-19
-
-20
-
-2011
-
-Introdotto dall’art. 2 lett. b del Prot. del 26 ott. 2004 relativo all’estensione dell’Acc. sulla
-libera circolazione delle persone ai nuovi Stati membri della CE, approvato dall’AF il
-17 dic. 2004 e in vigore dal 1° apr. 2006 (RU 2006 995 979; FF 2004 5203 5863).
-Prorogato fino a detta data dalla notifica del 29 mag 2009 (RU 2009 3075).
-
-9
-
-0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 (4b)21 Qualora Malta subisca o preveda perturbazioni del suo mercato del lavoro
 che possano minacciare seriamente il tenore di vita o il livello dell’occupazione in
@@ -639,11 +642,6 @@ settimo anno
 (5) Le disposizioni transitorie dei paragrafi da 1 a 4, segnatamente quelle del paragrafo 2 relative alla priorità concessa al lavoratore integrato nel mercato regolare del
 lavoro e al controllo delle condizioni di retribuzione e di lavoro, non si applicano ai
 lavoratori dipendenti e autonomi che, all’entrata in vigore del presente Accordo,
-sono autorizzati ad esercitare un’attività economica sul territorio delle parti contraenti. Questi ultimi godono, in particolare, di una mobilità geografica e professionale. I titolari di una carta di soggiorno di durata inferiore a un anno hanno diritto al
-rinnovo del proprio permesso di soggiorno senza che possa essere contestato loro
-l’esaurimento dei contingenti. I titolari di una carta di soggiorno di durata uguale o
-superiore a un anno hanno automaticamente diritto alla proroga della propria carta di
-soggiorno. Di conseguenza, a decorrere dall’entrata in vigore dell’Accordo questi
 21
 
 22
@@ -661,6 +659,11 @@ Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
 
+sono autorizzati ad esercitare un’attività economica sul territorio delle parti contraenti. Questi ultimi godono, in particolare, di una mobilità geografica e professionale. I titolari di una carta di soggiorno di durata inferiore a un anno hanno diritto al
+rinnovo del proprio permesso di soggiorno senza che possa essere contestato loro
+l’esaurimento dei contingenti. I titolari di una carta di soggiorno di durata uguale o
+superiore a un anno hanno automaticamente diritto alla proroga della propria carta di
+soggiorno. Di conseguenza, a decorrere dall’entrata in vigore dell’Accordo questi
 lavoratori, dipendenti e autonomi, godranno dei diritti connessi alla libera circolazione delle persone specificati nelle disposizioni di base del presente Accordo, in
 particolare all’articolo 7.
 (5a)23 Le disposizioni transitorie dei paragrafi 1a, 2a, 3a, 4a e 4b, segnatamente
@@ -686,12 +689,7 @@ I titolari di un permesso di soggiorno di durata inferiore a un anno hanno dirit
 rinnovo del proprio permesso di soggiorno senza che possa essere contestato loro
 l’esaurimento dei limiti quantitativi. I titolari di un permesso di soggiorno di durata
 uguale o superiore a un anno hanno automaticamente diritto alla proroga del proprio
-permesso di soggiorno. Di conseguenza, a decorrere dall’entrata in vigore del suddetto Protocollo, questi lavoratori, dipendenti e autonomi, godranno dei diritti connessi alla libera circolazione delle persone stabilite specificati nelle disposizioni di
-base del presente Accordo, in particolare all’articolo 7.
-(6) La Svizzera comunica regolarmente e tempestivamente al Comitato misto le
-statistiche e le informazioni utili, comprese le misure d’applicazione delle disposizioni del paragrafo 2. Ciascuna delle parti contraenti può chiedere che la situazione
-venga esaminata in sede di Comitato misto.
-23
+permesso di soggiorno. Di conseguenza, a decorrere dall’entrata in vigore del suddetto Protocollo, questi lavoratori, dipendenti e autonomi, godranno dei diritti con23
 
 24
 
@@ -708,6 +706,11 @@ e in vigore dal 1° giu. 2009 (RU 2009 2421 2411, 2012 4479; FF 2008 1823).
 
 Amicizia. Domicilio. Dimora
 
+nessi alla libera circolazione delle persone stabilite specificati nelle disposizioni di
+base del presente Accordo, in particolare all’articolo 7.
+(6) La Svizzera comunica regolarmente e tempestivamente al Comitato misto le statistiche e le informazioni utili, comprese le misure d’applicazione delle disposizioni
+del paragrafo 2. Ciascuna delle parti contraenti può chiedere che la situazione venga
+esaminata in sede di Comitato misto.
 (7) Ai lavoratori frontalieri non è applicabile alcun limite quantitativo.
 (8) Le disposizioni transitorie in materia di sicurezza sociale e di trasferimento dei
 contributi ai fondi per la disoccupazione sono disciplinate dal protocollo all’allegato II.
@@ -744,12 +747,6 @@ riunisce, su richiesta di una delle parti contraenti, al fine di esaminare le mi
 adottare entro 60 giorni dalla data della richiesta. Tale termine può essere prorogato
 dal Comitato misto. La portata e la durata delle misure si limitano a quanto strettamente indispensabile per porre rimedio alla situazione. Le misure prescelte devono
 perturbare il meno possibile il funzionamento del presente Accordo.
-(3) Ai fini della corretta esecuzione dell’Accordo, le parti contraenti procedono
-regolarmente a scambi di informazioni e, su richiesta di una di esse, si consultano in
-sede di Comitato misto.
-(4) Il Comitato misto si riunisce in funzione della necessità e almeno una volta
-l’anno. Ciascuna parte può chiedere che venga indetta una riunione. Il Comitato
-misto si riunisce entro i 15 giorni successivi alla richiesta di cui al paragrafo 2.
 
 12
 
@@ -757,6 +754,12 @@ Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
 
+(3) Ai fini della corretta esecuzione dell’Accordo, le parti contraenti procedono
+regolarmente a scambi di informazioni e, su richiesta di una di esse, si consultano in
+sede di Comitato misto.
+(4) Il Comitato misto si riunisce in funzione della necessità e almeno una volta
+l’anno. Ciascuna parte può chiedere che venga indetta una riunione. Il Comitato
+misto si riunisce entro i 15 giorni successivi alla richiesta di cui al paragrafo 2.
 (5) Il Comitato misto definisce il proprio regolamento interno che contiene, oltre ad
 altre disposizioni, le modalità di convocazione delle riunioni, di designazione del
 presidente e di definizione del mandato di quest’ultimo.
@@ -797,16 +800,16 @@ Riesame
 
 Qualora una parte contraente desideri un riesame del presente Accordo, presenta una
 proposta a tal fine al Comitato misto. Le modifiche del presente Accordo entrano in
-vigore dopo la conclusione delle rispettive procedure interne, ad eccezione delle
-modifiche degli allegati II e III, che sono decise dal Comitato misto e possono
-entrare in vigore subito dopo la decisione.
-
 13
 
 0.142.112.681
-Art. 19
 
 Amicizia. Domicilio. Dimora
+
+vigore dopo la conclusione delle rispettive procedure interne, ad eccezione delle
+modifiche degli allegati II e III, che sono decise dal Comitato misto e possono
+entrare in vigore subito dopo la decisione.
+Art. 19
 
 Composizione delle controversie
 
@@ -851,15 +854,15 @@ sociale e dalla doppia imposizione
 sugli accordi tra la Svizzera, da un lato, e uno o più Stati membri della Comunità
 europea, dall’altro, quali ad esempio quelli riguardanti i privati, gli operatori economici, la cooperazione transfrontaliera o il piccolo traffico frontaliero, nella misura
 in cui gli stessi siano compatibili con il presente Accordo.
-(2) In caso di incompatibilità tra tali accordi e il presente Accordo, prevale quest’ultimo.
 
 14
 
 Libera circolazione delle persone. Acc. con la CE
 
-Art. 23
-
 0.142.112.681
+
+(2) In caso di incompatibilità tra tali accordi e il presente Accordo, prevale quest’ultimo.
+Art. 23
 
 Diritti acquisiti
 
@@ -912,7 +915,6 @@ non notifichino il contrario all’altra parte contraente prima che scada il per
 (3) La Comunità europea e la Svizzera possono denunciare il presente Accordo
 notificando la decisione all’altra parte contraente. In caso di notifica, si applicano le
 disposizioni del paragrafo 4.
-(4) I sette accordi di cui al paragrafo 1 cessano di applicarsi dopo sei mesi dal ricevimento della notifica relativa al mancato rinnovo di cui al paragrafo 2 o alla denuncia di cui al paragrafo 3.
 
 25
 26
@@ -937,6 +939,7 @@ Questo Accordo è rinnovato per un periodo indeterminato (vedi l’art. 1 del DF
 
 Amicizia. Domicilio. Dimora
 
+(4) I sette accordi di cui al paragrafo 1 cessano di applicarsi dopo sei mesi dal ricevimento della notifica relativa al mancato rinnovo di cui al paragrafo 2 o alla denuncia di cui al paragrafo 3.
 Fatto a Lussemburgo, addì ventun giugno millenovecentonovantanove, in duplice
 esemplare, nelle lingue danese, finlandese, francese, greca, inglese, italiana, olandese, portoghese, spagnola, svedese e tedesca, ciascun testo facente ugualmente
 fede.
@@ -1085,7 +1088,7 @@ di rimanere sul territorio di un’altra parte contraente dopo aver cessato la p
 attività economica.
 (2) Conformemente all’articolo 16 dell’Accordo, si fa riferimento al regolamento
 (CEE) n. 1251/70 (GU L 142 del 1970, pag. 24)33 e alla direttiva 75/34/CEE (GU
-L 14 del 1975, pag. 10) 34.
+L 14 del 1975, pag. 10)34.
 Art. 5
 
 Ordine pubblico
@@ -1345,7 +1348,6 @@ Art. 20
 diritto di prestare un servizio, non occorre un documento di soggiorno per soggiorni
 di durata inferiore o uguale a 90 giorni. Il soggiorno è coperto dai documenti di cui
 all’articolo 1, in forza dei quali dette persone sono entrate nel territorio.
-
 24
 
 Libera circolazione delle persone. Acc. con la CE
@@ -1546,7 +1548,7 @@ b)
 Coloro che abbiano occupato precedentemente un posto di lavoro stagionale
 sul territorio dello Stato ospitante della durata complessiva di almeno
 50 mesi negli ultimi 15 anni, e che non soddisfino le condizioni necessarie
-per avere diritto a una carta di soggiorno in base alle disposizioni della lette-
+per avere diritto a una carta di soggiorno in base alle disposizioni della let-
 
 Essi non sono soggetti né alla precedenza data ai lavoratori cittadini nazionali, né al
 controllo del rispetto delle condizioni di lavoro e di retribuzione nel settore e nel posto.
@@ -1555,8 +1557,8 @@ Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
 
-ra a) del presente paragrafo, hanno automaticamente il diritto di accettare un
-posto di lavoro di durata illimitata.
+tera a) del presente paragrafo, hanno automaticamente il diritto di accettare
+un posto di lavoro di durata illimitata.
 Art. 28
 
 Lavoratori dipendenti frontalieri
@@ -1686,17 +1688,16 @@ e. Nel caso in cui la Repubblica Ceca introduca condizioni per l’acquisto di b
 immobili sul suo territorio da parte di non residenti durante il periodo transitorio, tali
 condizioni devono essere basate su criteri trasparenti, oggettivi, stabili e pubblici.
 Tali criteri sono applicati in modo non discriminatorio e senza distinzioni fra cittadini della Repubblica ceca e cittadini svizzeri.
-
+f. Se vi sono prove sufficienti che, alla scadenza del periodo transitorio, vi saranno
+gravi perturbazioni o il rischio di gravi perturbazioni sul mercato dei terreni agricoli
+della Repubblica Ceca, il Comitato misto, su richiesta della Repubblica Ceca, decide
+in merito alla proroga, per un massimo di tre anni, del periodo transitorio.
 31
 
 0.142.112.681
 
 Amicizia. Domicilio. Dimora
 
-f. Se vi sono prove sufficienti che, alla scadenza del periodo transitorio, vi saranno
-gravi perturbazioni o il rischio di gravi perturbazioni sul mercato dei terreni agricoli
-della Repubblica Ceca, il Comitato misto, su richiesta della Repubblica Ceca, decide
-in merito alla proroga, per un massimo di tre anni, del periodo transitorio.
 2. Estonia
 a. L’Estonia può mantenere in vigore, per sette anni a decorrere dalla data della sua
 adesione all’UE, la sua legislazione esistente al momento della firma del presente
@@ -1727,13 +1728,6 @@ In virtù della legge Cap. 109 sull’acquisto di beni immobili (da parte di str
 delle leggi di modifica 52/69, 55/72 e 50/90, l’acquisto di beni immobili a Cipro da
 parte di non ciprioti è soggetta all’approvazione del Consiglio dei Ministri. Il Consiglio dei Ministri ha autorizzato i funzionari distrettuali a concedere questa approvazione a suo nome. Quando il bene immobile interessato supera i 2 donum (1 donum
 = 1338 m2), l’approvazione può essere concessa solo ai fini seguenti:
-
-32
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
 a.
 
 residenza primaria o secondaria di superficie non superiore a 3 donum;
@@ -1750,6 +1744,12 @@ La legge sopramenzionata è stata modificata dalla legge n. 54(I)/2003 del 2003
 sull’acquisto di beni immobili (da parte di stranieri) (modifica). La nuova legge non
 impone alcuna restrizione ai cittadini dell’UE e alle società registrate nell’UE per
 quanto riguarda l’acquisto di beni immobili legati a una residenza primaria e a
+32
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
+
 investimenti esteri diretti, né per quanto riguarda l’acquisto di beni immobili da
 parte di agenti e promotori immobiliari dell’UE. Per quanto riguarda l’acquisto di
 residenze secondarie, la legge stabilisce che, per un periodo di cinque anni a decorrere dall’adesione di Cipro all’UE, i cittadini dell’UE che non risiedono permanentemente a Cipro e le società registrate nell’UE che non hanno la sede sociale,
@@ -1781,17 +1781,18 @@ svizzeri e di società costituite secondo le leggi svizzere che non sono stabili
 registrate in Lituania, né vi hanno una succursale o un’agenzia. In nessun caso un
 cittadino svizzero può, per quanto riguarda l’acquisto di terreni agricoli e di foreste,
 essere trattato meno favorevolmente di quanto previsto alla data della firma del
+presente protocollo, o essere trattato in modo più restrittivo rispetto a un cittadino di
+un paese terzo. Conformemente a questa legislazione, i cittadini e le persone giuridiche svizzeri, così come le organizzazioni costituite in Svizzera senza lo status di
+persone giuridiche, ma dotate della capacità civile prevista dalla legislazione svizzera, non possono acquistare terreni agricoli e foreste prima della fine del periodo
+transitorio di sette anni definito nel trattato di adesione della Repubblica di Lituania
+all’Unione europea.
+
 33
 
 0.142.112.681
 
 Amicizia. Domicilio. Dimora
 
-presente protocollo, o essere trattato in modo più restrittivo rispetto a un cittadino di
-un paese terzo. Conformemente a questa legislazione, i cittadini e le persone giuridiche svizzeri, così come le organizzazioni costituite in Svizzera senza lo status di
-persone giuridiche, ma dotate della capacità civile prevista dalla legislazione svizzera, non possono acquistare terreni agricoli e foreste prima della fine del periodo
-transitorio di sette anni definito nel trattato di adesione della Repubblica di Lituania
-all’Unione europea.
 b. I cittadini svizzeri che desiderano stabilirsi come agricoltori autonomi e risiedere
 in Lituania, e che vi hanno risieduto legalmente ed esercitato un’attività agricola per
 almeno tre anni in modo continuativo, non sono soggetti alle disposizioni di cui alla
@@ -1825,13 +1826,6 @@ hanno risieduto legalmente ed esercitato un’attività agricola in Ungheria per
 tre anni in modo continuativo, non sono soggetti alle disposizioni di cui alla lettera c
 o a qualsiasi norma e procedura diversa da quelle cui sono soggetti i cittadini
 dell’Ungheria.
-
-34
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
 e. Un riesame generale di queste misure transitorie è svolto nel terzo anno successivo alla data di adesione dell’Ungheria all’UE. A tal fine la Commissione presenta
 una relazione al Comitato misto. Il Comitato misto può decidere di abbreviare o di
 porre fine al periodo transitorio indicato alla lettera c.
@@ -1839,6 +1833,13 @@ f. Nel caso in cui l’Ungheria applichi procedure di autorizzazione per l’acq
 terreni agricoli durante il periodo transitorio, tali procedure devono essere basate su
 criteri oggettivi, stabili, trasparenti e pubblici. Tali criteri sono applicati in modo non
 discriminatorio.
+
+34
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
+
 g. Se vi sono prove sufficienti che, alla scadenza del periodo transitorio, vi saranno
 gravi perturbazioni o il rischio di gravi perturbazioni sul mercato dei terreni agricoli
 dell’Ungheria il Comitato misto, su richiesta dell’Ungheria, decide in merito alla
@@ -1880,13 +1881,6 @@ protocollo relativa all’acquisto di residenze secondarie. Conformemente a tale
 legislazione, un cittadino svizzero deve soddisfare le condizioni stabilite nella legge
 del 24 marzo 1920 sull’acquisto di beni immobili da parte di stranieri modificata
 (Dz.U. 1996, Nr. 54, poz. 245 con emendamenti).
-
-35
-
-0.142.112.681
-
-Amicizia. Domicilio. Dimora
-
 b. I cittadini svizzeri che hanno risieduto legalmente in Polonia per quattro anni in
 modo continuativo non sono soggetti, per quanto riguarda l’acquisto di residenze
 secondarie, alle disposizioni di cui alla lettera a o a qualsiasi procedura diversa da
@@ -1898,6 +1892,12 @@ le leggi svizzere possono, per quanto riguarda l’acquisto di terreni agricoli 
 foreste, essere trattati meno favorevolmente di quanto previsto alla data della firma
 del presente protocollo. Conformemente a tale legislazione, un cittadino svizzero
 deve soddisfare le condizioni stabilite nella legge del 24 marzo 1920 sull’acquisto di
+35
+
+0.142.112.681
+
+Amicizia. Domicilio. Dimora
+
 beni immobili da parte di stranieri modificata (Dz.U. 1996, Nr. 54, poz. 245 con
 emendamenti).
 d. I cittadini svizzeri che desiderano stabilirsi come agricoltori autonomi e che
@@ -1926,13 +1926,6 @@ f. Durante il periodo transitorio la Polonia applica una procedura di autorizzaz
 stabilita per legge che garantirà che la concessione di autorizzazioni per l’acquisto di
 beni immobili sul suo territorio sia basata su criteri trasparenti, oggettivi, stabili e
 pubblici. Tali criteri sono applicati in modo non discriminatorio.
-
-36
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
-
 9. Slovenia
 a. Se, fino alla fine di un periodo di al massimo sette anni a decorrere dall’adesione
 della Slovenia all’UE, sorgono difficoltà che sono gravi e possono persistere sul
@@ -1944,6 +1937,13 @@ e le modalità della loro attuazione.
 c. In caso di gravi difficoltà sul mercato immobiliare e su esplicita richiesta della
 Slovenia, il Comitato misto delibera entro cinque giorni lavorativi dal ricevimento
 della richiesta accompagnata dalle informazioni necessarie. Le misure così decise
+
+36
+
+Libera circolazione delle persone. Acc. con la CE
+
+0.142.112.681
+
 sono applicabili immediatamente e tengono conto degli interessi di tutte le parti
 interessate.
 d. Le misure autorizzate in virtù della lettera b possono comportare deroghe alle
@@ -1970,22 +1970,17 @@ e. Nel caso in cui la Slovacchia introduca procedure di autorizzazione per l’a
 di beni immobili sul suo territorio da parte di non residenti durante il periodo transitorio, tali procedure devono essere basate su criteri trasparenti, oggettivi, stabili e
 pubblici. Tali criteri sono applicati in modo non discriminatorio e senza distinzioni
 fra cittadini della Slovacchia e della Svizzera.
+f. Se vi sono prove sufficienti che, alla scadenza del periodo transitorio, vi saranno
+gravi perturbazioni o il rischio di gravi perturbazioni sul mercato dei terreni agricoli
+della Slovacchia, il Comitato misto, su richiesta della Slovacchia, decide in merito
+alla proroga, per un massimo di tre anni, del periodo transitorio.
+
 37
 
 0.142.112.681
 
 Amicizia. Domicilio. Dimora
 
-f. Se vi sono prove sufficienti che, alla scadenza del periodo transitorio, vi saranno
-gravi perturbazioni o il rischio di gravi perturbazioni sul mercato dei terreni agricoli
-della Slovacchia, il Comitato misto, su richiesta della Slovacchia, decide in merito
-alla proroga, per un massimo di tre anni, del periodo transitorio.
-
-38
-
-Libera circolazione delle persone. Acc. con la CE
-
-0.142.112.681
 Allegato II42
 
 Coordinamento dei sistemi di sicurezza sociale
@@ -2018,6 +2013,8 @@ Atti giuridici cui si fa riferimento
 43
 44
 
+38
+
 Regolamento (CE) n. 883/2004 del Parlamento europeo e del Consiglio, del
 29 aprile 200443, relativo al coordinamento dei sistemi di sicurezza sociale,
 modificato dal regolamento (CE) n. 988/2009 del Parlamento europeo e
@@ -2028,11 +2025,9 @@ vigore dal 1° apr. 2012 (RU 2012 2345).
 GU L 166 del 30.4.2004, pag. 1; RS 0.831.109.268.1
 GU L 284 del 30.10.2009, pag. 43.
 
-39
+Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 n. 883/2004 relativo al coordinamento dei sistemi di sicurezza sociale e determina il contenuto dei relativi allegati.
 Ai fini del presente accordo, il regolamento (CE) n. 883/2004 è così modificato:
@@ -2054,8 +2049,6 @@ c) all’allegato II è aggiunto il testo seguente:
 47
 48
 49
-
-40
 
 a)
 
@@ -2083,9 +2076,11 @@ RS 0.831.109.136.122
 RS 0.837.913.6
 RS 0.837.913.61
 
-Libera circolazione delle persone. Acc. con la CE
+39
 
 0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 Spagna-Svizzera
 Il punto 17 del protocollo finale della convenzione sulla sicurezza sociale del
@@ -2122,6 +2117,8 @@ federale sulla previdenza professionale per la vecchiaia, i superstiti e l’inv
 55
 56
 
+40
+
 RS 0.831.109.332.2
 RU 1983 1369
 RS 0.831.109.454.2
@@ -2130,11 +2127,9 @@ RS 0.831.109.454.21
 RS 0.831.109.454.211
 RS 0.831.109.454.24
 
-41
+Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 h) all’allegato X è aggiunto il testo seguente:
 «Svizzera
@@ -2169,18 +2164,17 @@ di essere assicurata.
 possibilità di esenzione:
 a)
 
-42
-
 Le disposizioni giuridiche svizzere che disciplinano l’assicurazione malattia
 obbligatoria si applicano alle seguenti persone non residenti in Svizzera:
 i) le persone soggette alle disposizioni legali svizzere in forza del titolo II
 del regolamento;
 ii) le persone per le quali la Svizzera si fa carico dei costi delle prestazioni
 ai sensi degli articoli 24, 25 e 26 del regolamento;
-
-Libera circolazione delle persone. Acc. con la CE
+41
 
 0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 iii) le persone che beneficiano delle prestazioni di disoccupazione
 dell’assicurazione svizzera;
@@ -2215,11 +2209,11 @@ lettera b), nonché i loro familiari, beneficeranno delle disposizioni dell’ar
 del regolamento durante un soggiorno in Svizzera.
 6. Ai fini dell’applicazione degli articoli 18, 19, 20 e 27 del regolamento in Svizzera, l’assicuratore competente prende a suo carico la totalità dei costi fatturati.
 
-43
+42
+
+Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 7. I periodi di assicurazione d’indennità giornaliera compiuti presso l’assicurazione
 di un altro Stato cui si applica il presente accordo sono conteggiati per ridurre o
@@ -2266,8 +2260,6 @@ della Comunità, modificato da ultimo dal regolamento (CE) n. 120/2009 del-
 61
 62
 
-44
-
 GU L 284 del 30.10.2009, pag. 1; RS 0.831.109.268.11
 Non pubblicato nella RU.
 Non pubblicato nella RU.
@@ -2275,9 +2267,11 @@ RU 2004 121, 2008 4219 4237, 2009 4831
 GU L 177 del 4.7.2008, pag. 1.
 RU 2005 3909, 2008 4273, 2009 621 4845
 
-Libera circolazione delle persone. Acc. con la CE
+43
 
 0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 la Commissione del 9 febbraio 200963, applicabile tra la Svizzera e gli Stati
 membri prima dell’entrata in vigore della presente decisione, quando vi si fa
@@ -2332,6 +2326,8 @@ delle prestazioni familiari.
 68
 69
 
+44
+
 GU L 39 del 10.2.2009, pag. 29.
 GU L 209 del 25.7.1998, pag. 46.
 GU C 106 del 24.4.2010, pag. 1.
@@ -2340,11 +2336,9 @@ GU C 149 dell’8.6.2010 pag. 3.
 GU C 106 del 24.4.2010, pag. 9.
 GU C 106 del 24.4.2010, pag.11.
 
-45
+Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 6.
 
@@ -2401,8 +2395,6 @@ europea di assicurazione malattia.
 75
 76
 
-46
-
 GU C 106 del 24.4.2010, pag. 13.
 GU C 106 del 24.4.2010, pag. 17.
 GU C 106 del 24.4.2010, pag. 56.
@@ -2411,9 +2403,11 @@ GU C 149 dell’8.6.2010, pag. 5.
 GU C 106 del 24.4.2010, pag. 21.
 GU C 106 del 24.4.2010, pag. 23.
 
-Libera circolazione delle persone. Acc. con la CE
+45
 
 0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 13.
 
@@ -2477,6 +2471,8 @@ familiari a carico.
 82
 83
 
+46
+
 GU C 106 del 24.4.2010, pag. 26.
 GU C 106 del 24.4.2010, pag. 40.
 GU C 106 del 24.4.2010, pag. 52.
@@ -2485,11 +2481,9 @@ GU C 107 del 27.4.2010, pag. 6.
 GU C 107 del 27.4.2010, pag. 8.
 GU C 106 del 24.4.2010, pag. 42.
 
-47
+Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 20.
 
@@ -2537,16 +2531,16 @@ che sono cittadini della Repubblica di Bulgaria e della Romania fino al 31 maggi
 86
 87
 
-48
-
 GU C 106 del 24.4.2010, pag. 43.
 GU C 106 del 24.4.2010, pag. 45.
 GU C 106 del 24.4.2010, pag. 49.
 GU C 106 del 24.4.2010, pag. 51.
 
-Libera circolazione delle persone. Acc. con la CE
+47
 
 0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 1.
 
@@ -2597,11 +2591,11 @@ Dodici mesi.
 Contributi retrocessi per lavoratori che eserciteranno il loro diritto all’assicurazione
 contro la disoccupazione in Svizzera dopo aver versato contributi per un periodo di almeno dodici mesi – durante soggiorni ripetuti – nell’arco di due anni.
 
-49
+48
+
+Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 II. Assegni per grandi invalidi
 Gli assegni per grandi invalidi previsti dalla legge federale del 19 giugno 1959
@@ -2614,11 +2608,12 @@ a richiesta a un lavoratore dipendente o autonomo che intenda lasciare definitiv
 titolo II del regolamento, a condizione che detta persona lasci la Svizzera entro
 cinque anni dall’entrata in vigore del presente accordo.
 
-50
-
-Libera circolazione delle persone. Acc. con la CE
+49
 
 0.142.112.681
+
+Amicizia. Domicilio. Dimora
+
 Allegato III90
 
 Reciproco riconoscimento delle qualifiche professionali
@@ -2650,36 +2645,38 @@ recante modifica dell’allegato II della direttiva 2005/36/CE del Parlamento eu
 
 90
 
-Nuovo testo giusta l’art. 1 della Dec. n. 2/2011 del Comitato misto UE-Svizzera, del
-30 set. 2011, applicato a titolo provvisorio dal 1° nov. 2011 (RU 2011 4859). La Svizzera
-applica senza restrizione i diritti acquisiti previsti dalla direttiva 2005/36/CE alle condizioni stabilite nella presente Dec. e nell’all. (art. 2 di detta Dec.).
+50
 
-51
+Nuovo testo giusta l’art. 1 della Dec. n. 2/2011 del Comitato misto UE-Svizzera, del
+30 set. 2011, approvata dall’AF il 14 dic. 2012, in vigore a titolo provvisorio dal
+1° nov. 2011 ed in vigore definitivamente dal 1° set. 2013 (RU 2011 4859, 2013 2415
+3033; FF 2012 3915). La Svizzera applica senza restrizione i diritti acquisiti previsti dalla
+direttiva 2005/36/CE alle condizioni stabilite nella presente Dec. e nell’all. (art. 2 di detta
+Dec.).
+
+Libera circolazione delle persone. Acc. con la CE
+
+–
+
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+
+–
+–
+–
+–
+–
 
 0.142.112.681
-–
-
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-
-–
-–
-–
-–
-–
-
-52
-
-Amicizia. Domicilio. Dimora
 
 regolamento (CE) n. 279/2009 della Commissione, del 6 aprile 2009,
 recante modifica dell’allegato II della direttiva 2005/36/CE del Parlamento europeo e del Consiglio relativa al riconoscimento delle qualifiche professionali (GU L 93 del 7.4.2009, pag. 11),
@@ -2718,13 +2715,16 @@ Direttiva 2005/36/CE relativa al riconoscimento delle qualifiche professionali (
 rettifica della direttiva 2005/36/CE del Parlamento europeo e del Consiglio, del 7 settembre 2005, relativa al riconoscimento delle qualifiche
 professionali (GU L 271 del 16.10.2007, pag. 18),
 
-Libera circolazione delle persone. Acc. con la CE
+51
 
+0.142.112.681
 –
 
 b.
 
-0.142.112.681
+52
+
+Amicizia. Domicilio. Dimora
 
 rettifica della direttiva 2005/36/CE del Parlamento europeo e del Consiglio, del 7 settembre 2005, relativa al riconoscimento delle qualifiche
 professionali (GU L 93 del 4.4.2008, pag. 28).
@@ -2762,9 +2762,9 @@ conoscenze e delle competenze degli architetti,
 – Articolo 61 – clausola di deroga
 2. L’articolo 56, paragrafi 3 e 4, è attuato come segue:
 La Commissione comunica agli Stati membri le informazioni relative
-alle autorità competenti designate dalla Svizzera, non appena la Sviz53
+alle autorità competenti designate dalla Svizzera, non appena la Sviz-
 
-0.142.112.681
+Libera circolazione delle persone. Acc. con la CE
 
 3.
 
@@ -2772,7 +2772,7 @@ alle autorità competenti designate dalla Svizzera, non appena la Sviz53
 
 c.
 
-Amicizia. Domicilio. Dimora
+0.142.112.681
 
 zera abbia informato la Commissione, inviando copia al Comitato
 misto.
@@ -2810,15 +2810,15 @@ lavoratore autonomo che dipendente.
 – Odontotecnico, maestro, diplomierter Zahntechnikermeister, technicien
 dentiste, maître
 
-54
+53
 
-Libera circolazione delle persone. Acc. con la CE
+0.142.112.681
 
 –
 
 d.
 
-0.142.112.681
+Amicizia. Domicilio. Dimora
 
 Il ciclo di formazione ha una durata di almeno 18 anni, di cui almeno
 nove anni di istruzione di base, quattro anni di istruzione e di formazione professionale, in parte acquisita sul posto di lavoro e in parte
@@ -2847,12 +2847,13 @@ nove anni di istruzione di base, quattro anni di istruzione e di formazione prof
 un’esperienza professionale di quattro anni, seguiti da due anni di corsi
 di studio e di esperienza a titolo di apprendistato e da un esame professionale finale. Il titolare di tale attestato può esercitare questa professione a titolo indipendente.»
 
-55
+54
 
 0.142.112.681
-e.
 
-Amicizia. Domicilio. Dimora
+Libera circolazione delle persone. Acc. con la CE
+
+e.
 
 Nell’allegato V, punto 5.1.1., della direttiva è aggiunto il testo seguente:
 
@@ -2953,17 +2954,17 @@ Anestesia
 Durata minima della specializzazione: 3 anni
 Svizzera
 
-56
-
 Anestesiologia
 Anästhesiologie
 Anesthésiologie
 
-Libera circolazione delle persone. Acc. con la CE
+55
+
+0.142.112.681
 
 Paese
 
-0.142.112.681
+Amicizia. Domicilio. Dimora
 
 Denominazione
 
@@ -3011,17 +3012,17 @@ Durata minima della specializzazione: 3 anni
 
 Svizzera
 
+56
+
 Otorinolaringoiatria
 Oto-Rhino-Laryngologie
 Oto-rhino-laryngologie
 
-57
-
-0.142.112.681
+Libera circolazione delle persone. Acc. con la CE
 
 Paese
 
-Amicizia. Domicilio. Dimora
+0.142.112.681
 
 Denominazione
 
@@ -3069,17 +3070,17 @@ Durata minima della specializzazione: 4 anni
 
 Svizzera
 
-58
-
 Neurologia
 Neurologie
 Neurologie
 
-Libera circolazione delle persone. Acc. con la CE
+57
+
+0.142.112.681
 
 Paese
 
-0.142.112.681
+Amicizia. Domicilio. Dimora
 
 Denominazione
 
@@ -3127,17 +3128,17 @@ Durata minima della specializzazione: 5 anni
 
 Svizzera
 
+58
+
 Chirurgia pediatrica
 Kinderchirurgie
 Chirurgie pédiatrique
 
-59
-
-0.142.112.681
+Libera circolazione delle persone. Acc. con la CE
 
 Paese
 
-Amicizia. Domicilio. Dimora
+0.142.112.681
 
 Denominazione
 
@@ -3185,17 +3186,17 @@ Durata minima della specializzazione: 3 anni
 
 Svizzera
 
-60
-
 Medicina fisica e riabilitazione
 Physikalische Medizin und Rehabilitation
 Médecine physique et réadaptation
 
-Libera circolazione delle persone. Acc. con la CE
+59
+
+0.142.112.681
 
 Paese
 
-0.142.112.681
+Amicizia. Domicilio. Dimora
 
 Denominazione
 
@@ -3243,17 +3244,17 @@ Durata minima della specializzazione: 4 anni
 
 Svizzera
 
+60
+
 Prevenzione e salute pubblica
 Prävention und Gesundheitswesen
 Prévention et santé publique
 
-61
-
-0.142.112.681
+Libera circolazione delle persone. Acc. con la CE
 
 Paese
 
-Amicizia. Domicilio. Dimora
+0.142.112.681
 
 Denominazione
 
@@ -3299,13 +3300,12 @@ Mund-, Kiefer- und Gesichtschirurgie
 Chirurgie orale et maxillo-faciale
 »
 
-62
+61
 
 0.142.112.681
-
-Libera circolazione delle persone. Acc. con la CE
-
 h.
+
+Amicizia. Domicilio. Dimora
 
 Nell’allegato V, punto 5.1.4., della direttiva è aggiunto il testo seguente:
 
@@ -3417,12 +3417,13 @@ infirmier
 
 »
 
-63
+62
 
 0.142.112.681
-j.
 
-Amicizia. Domicilio. Dimora
+Libera circolazione delle persone. Acc. con la CE
+
+j.
 
 Nell’allegato V, punto 5.3.2., della direttiva è aggiunto il testo seguente:
 
@@ -3518,11 +3519,11 @@ Département fédéral de
 l’intérieur et Société Suisse
 d’Odonto-stomatologie
 
-64
+63
 
 0.142.112.681
 
-Libera circolazione delle persone. Acc. con la CE
+Amicizia. Domicilio. Dimora
 
 Chirurgia odontostomatologica
 Paese
@@ -3605,11 +3606,11 @@ riferimento
 
 »
 
-65
+64
 
 0.142.112.681
 
-Amicizia. Domicilio. Dimora
+Libera circolazione delle persone. Acc. con la CE
 
 m. Nell’allegato V, punto 5.5.2., della direttiva è aggiunto il testo seguente:
 «
@@ -3696,13 +3697,12 @@ riferimento
 
 »
 
-66
+65
 
 0.142.112.681
-
-Libera circolazione delle persone. Acc. con la CE
-
 o.
+
+Amicizia. Domicilio. Dimora
 
 Nell’allegato V, punto 5.7.1., della direttiva è aggiunto il testo seguente:
 
@@ -3820,12 +3820,13 @@ Eidgenössische Technische Hochschule Zürich
 
 »
 
-67
+66
 
-0.142.112.681
+Libera circolazione delle persone. Acc. con la CE
+
 p.
 
-Amicizia. Domicilio. Dimora
+0.142.112.681
 
 Nell’allegato VI della direttiva è aggiunto il testo seguente:
 
@@ -3878,11 +3879,11 @@ della Repubblica di Slovenia e della Repubblica slovacca e agli adattamenti dei 
 motivo dell’adesione della Bulgaria e della Romania (GU L 363 del
 20.12.2006, pag. 141).
 
-68
-
-Libera circolazione delle persone. Acc. con la CE
+67
 
 0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 b.
 
@@ -3915,6 +3916,8 @@ motivo dell’adesione della Bulgaria e della Romania (GU L 363 del
 
 b.
 
+68
+
 Ai fini del presente accordo, la direttiva 98/5/CE è così modificata:
 1) all’articolo 1, paragrafo 2, lettera a), è aggiunto il testo seguente:
 «Svizzera:
@@ -3929,11 +3932,9 @@ La Commissione comunica agli Stati membri le informazioni relative
 alle autorità competenti designate dalla Svizzera, non appena la Svizzera abbia informato la Commissione, inviando copia al Comitato
 misto.
 
-69
+Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 4 a.
 
@@ -3975,16 +3976,15 @@ Romania (GU L 363 del 20.12.2006, pag. 238).
 
 b.
 
-70
-
 Ai fini del presente accordo, la direttiva 74/557/CEE è così modificata:
 1) in Svizzera:
 Tutti i prodotti e le sostanze tossiche di cui alla legge sui prodotti tossici (Raccolta sistematica del diritto federale (RS 813.1) e in particolare
 quelli di cui alle ordinanze relative (RS 813) e a quelle sulle sostanze
 tossiche per l’ambiente (RS 814.812.31, 814.812.32 e 814.812.33).
 
-Libera circolazione delle persone. Acc. con la CE
+69
 
+0.142.112.681
 2)
 
 3)
@@ -3993,7 +3993,7 @@ Libera circolazione delle persone. Acc. con la CE
 
 b.
 
-0.142.112.681
+Amicizia. Domicilio. Dimora
 
 All’articolo 7, il paragrafo 5 è così modificato:
 La Commissione comunica agli Stati membri le informazioni relative
@@ -4016,14 +4016,14 @@ Atti di cui le parti contraenti prendono atto
 Le parti contraenti prendono atto del contenuto del seguente atto:
 7.
 
+70
+
 389 X 0601: Raccomandazione 89/601/CEE della Commissione, dell’8 novembre 1989, riguardante la formazione in oncologia del personale sanita
 rio (GU L 346 del 27.11.1989, pag. 1).
 
-71
+Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 Protocollo sulle residenze secondarie in Danimarca
 Le Parti contraenti convengono che il Protocollo n. 1 del trattato che istituisce la
@@ -4035,11 +4035,11 @@ Protocollo concernente le Isole Åland
 Le Parti contraenti convengono che il Protocollo n. 2 dell’Atto di adesione della
 Finlandia all’Unione europea, concernente le Isole Åland, si applica anche al presente Accordo.
 
-72
-
-Libera circolazione delle persone. Acc. con la CE
+71
 
 0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 Atto finale
 I plenipotenziari:
@@ -4070,11 +4070,11 @@ Dichiarazione relativa alla partecipazione della Svizzera ai comitati.
 Fatto a Lussemburgo, addì ventun giugno millenovecentonovantanove.
 (Seguono le firme)
 
-73
+72
+
+Libera circolazione delle persone. Acc. con la CE
 
 0.142.112.681
-
-Amicizia. Domicilio. Dimora
 
 Dichiarazione comune sulla liberalizzazione generale della prestazione
 di servizi
@@ -4110,13 +4110,13 @@ prospettiva essa è disposta a partecipare al sistema di coordinamento dell’UE
 materia di domande d’asilo e propone l’avvio di negoziati per la conclusione di una
 convenzione parallela alla convenzione di Dublino (convenzione sulla determina91
 
-74
-
 RS 0.632.401.2
 
-Libera circolazione delle persone. Acc. con la CE
+73
 
 0.142.112.681
+
+Amicizia. Domicilio. Dimora
 
 zione dello Stato competente per l’esame di una domanda di asilo presentata in uno
 degli Stati membri delle Comunità europee, firmata a Dublino il 15 giugno 1990).
@@ -4162,12 +4162,6 @@ dell’articolo 100 dell’accordo SEE92.
 
 92
 
+74
+
 FF 1992 IV 481
-
-75
-
-0.142.112.681
-
-76
-
-Amicizia. Domicilio. Dimora
