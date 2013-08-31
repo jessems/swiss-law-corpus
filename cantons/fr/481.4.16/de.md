@@ -1,92 +1,95 @@
 ---
 jurisdiction: "FR"
 number: "481.4.16"
-title: "Verordnung über die Kursgebühren des Konservatoriums"
+title: "Verordnung über die Kursgebühren des Konservatoriums vom 1. September 2013 bis 31. August 2014"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/24945/de"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/24947/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5554"
 format: "pdf"
 ---
 
 481.4.16
 Verordnung
-vom 26. Mai 2009
+vom 28. Mai 2013
 
-über die Kursgebühren des Konservatoriums
-
+über die Kursgebühren des Konservatoriums vom 1.
+September 2013 bis 31. August 2014
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 2. Oktober 1991 über die kulturellen
-Institutionen des Staates (KISG);
+Institutionen des Staates;
 gestützt auf die Verordnung vom 7. September 2004 über das
 Konservatorium;
 in Erwägung:
-Nach der am 1. September 2008 erfolgten Eingliederung der Berufsklassen
-ins Konservatorium/Musikhochschule Lausanne sowie dem Entscheid des
-Grossen Rats, auf den 1. September 2009 einen berufsvorbereitenden
-Unterricht einzuführen, gilt es, die Kursgebühren entsprechend anzupassen.
-Ausserdem ist der Schweizerische Konsumentenpreisindex zwischen
-Januar 2005 (dem Referenzmonat für die letzte Anpassung der
-Kursgebühren) und April 2009 von 103,7 auf 108,7 Punkte (Grundlage:
-Mai 2000) angestiegen; das entspricht einer Zunahme um 4,8 %. Die
-Kursgebühren müssen daher entsprechend angepasst werden. Ferner ist es
-angezeigt, die Gebühren der verschiedenen Ausbildungsstufen aufeinander
-abzustimmen.
-Und schliesslich soll auch neuen Angeboten Rechnung getragen werden, so
-insbesondere den Gruppenkursen, die seit der letzten Anpassung der
-Kursgebühren im Jahr 2004 eingeführt worden sind.
+In Anbetracht der schlechten finanziellen Aussichten für die Jahre 2013–
+2016 hat der Staatsrat beschlossen, strukturelle Massnahmen zu ergreifen.
+Diese können auch darin bestehen, Mehreinnahmen zu generieren.
+Dazu wurden die von kantonalen oder regionalen, öffentlichen oder
+privaten Musikschulen in Rechnung gestellten Kursgebühren einem
+Vergleich unterzogen. Aus diesem geht hervor, dass die Kursgebühren des
+Freiburger Konservatoriums deutlich tiefer sind als diejenigen der anderen
+Musikschulen. Daher und aufgrund der Finanzlage werden die
+Kursgebühren des Konservatoriums linear um 10 % erhöht. Diese
+Erhöhung wird in zwei Stufen erfolgen: 5 % zum Studienjahresbeginn
+2013/14 und weitere 5 % auf Beginn des Studienjahres 2014/15.
+Zudem werden die Zusatzgebühren für Erwachsene und für ausserkantonale
+Schülerinnen und Schüler ebenfalls um 10 % angehoben.
+Darüber hinaus werden spezifische Gebühren für die ausserkantonalen
+Schülerinnen und Schüler, die den berufsvorbereitenden Unterricht
+besuchen, eingeführt.
+Anzumerken ist, dass Artikel 67 der Verordnung vom 7. September 2004
+über das Konservatorium zur Herabsetzung der Gebühren weiterhin in
+Kraft bleibt.
 Auf Antrag der Direktion für Erziehung, Kultur und Sport,
 
 beschliesst:
-A. Kursgebühren für den Laienunterricht
-Art. 1
-1 Die Kursgebühr für eine wöchentliche Einzellektion beträgt je Semester:
-
-Einzellektion
-
-30 Minuten
-
-45 Minuten
-
-60 Minuten
-
 1
 
 481.4.16
 
 Konservatorium, Kursgebühren – V
 
+1. KAPITEL
+Kursgebühren für den Laienunterricht
+Art. 1
+1 Die Kursgebühr für eine wöchentliche Einzellektion beträgt je Semester:
+
+Einzellektion
 Musik
 – Unter-, Mittel- und
 Sekundarstufe
 – Stufe Amateurzertifikat
 
+30 Minuten
 Fr.
 
+45 Minuten
 Fr.
 
+60 Minuten
 Fr.
 
-370.–
+390.–
 
-560.–
+590.–
 
-740.–
+775.–
 
-500.–
+525.–
 
-750.–
+785.–
 
-1 000.–
+1 050.–
 
 2 Die Kursgebühr für eine wöchentliche Gruppenlektion beträgt je Person
-
 und Semester:
+
 Gruppenlektion
 Einführung in die
 Musik
 – Musikalische
-Grundschule I und II
+Grundschule I und
+II
 – Musikalische
 Früherziehung
 – Orff-Pädagogik,
@@ -94,90 +97,172 @@ Methode JaquesDalcroze
 Gehörbildung und
 Musiklehre
 – 1 und 2
-–3
+– 3 und 4
 Chorleitung
 – Stufe
 Amateurzertifikat
 Schauspiel
-– Einführungskurs 1, 2
-und 3
+– Theater-Atelier
+
+50
+Minuten
+Fr.
+
+60
+Minuten
+Fr.
+
+90
+Minuten
+Fr.
+
+120
+Minuten
+Fr.
+
+180
+Minuten
+Fr.
+
+210.–
+
+–
+
+–
+
+–
+
+–
+
+210.–
+
+–
+
+–
+
+–
+
+–
+
+210.–
+
+–
+
+–
+
+–
+
+–
+
+–
+–
+
+110.–
+–
+
+–
+165.–
+
+–
+–
+
+–
+–
+
+–
+
+–
+
+–
+
+475.–
+
+–
+
+–
+
+–
+
+–
+
+390.–
+
+–
+2
+
+481.4.16
+
+Konservatorium, Kursgebühren – V
+50
+Minuten
+Fr.
+
+60
+Minuten
+Fr.
+
+90
+Minuten
+Fr.
+
+120
+Minuten
+Fr.
+
+180
+Minuten
+Fr.
+
+– Einführungskurs
+für Jugendliche
+– Einführungskurs
+für Erwachsene
+– Mittelstufe
+– Sekundarstufe
 – Stufe
-Amateurzertifikat 1,
-2 und 3
+Amateurzertifikat
+
+–
+
+–
+
+–
+
+390.–
+
+–
+
+–
+
+–
+
+–
+
+390.–
+
+–
+
+–
+–
+–
+
+–
+–
+–
+
+–
+–
+–
+
+390.–
+–
+–
+
+–
+585.–
+585.–
 
 Gruppenlektion
-
-50 Minuten
-Fr.
-
-60 Minuten
-Fr.
-
-90 Minuten
-Fr.
-
-120 Minuten
-Fr.
-
-200.–
-
-–
-
-–
-
-–
-
-200.–
-
-–
-
-–
-
-–
-
-200.–
-
-–
-
-–
-
-–
-
-–
-–
-
-105.–
-–
-
-–
-155.–
-
-–
-–
-
-–
-
-–
-
-–
-
-450.–
-
-–
-
-–
-
-–
-
-370.–
-
-–
-
-–
-
-–
-
-370.–
 
 120 Minuten
 Fr.
@@ -190,123 +275,200 @@ Pauschalgebühr
 frei zugänglich
 Fr.
 
+350.–
+–
+–
+–
+
+–
+625.–
+825.–
+–
+
+–
+925.–
+1 175.–
+1 350.–
+
+Gruppenlektion
+
 Tanz
-2
-
-481.4.16
-
-Konservatorium, Kursgebühren – V
-
 – Unterstufe
 – Mittelstufe
 – Sekundarstufe
 – Stufe
 Amateurzertifikat
 
-325.–
-–
-–
-–
-
-–
-500.–
-650.–
-–
-
-–
-800.–
-1 000.–
-1 100.–
-
 3 Die Kursgebühr für eine wöchentliche Gruppenlektion in einem Ensemble
 
 oder Atelier beträgt je Person und Semester:
 Gruppenlektion
-Ensembles
-– Schülerorchester und Schülerchor
-– Jazz-Atelier
 
-90
-Minuten
+90 Minuten
 Fr.
 
 Pauschalgebühr
 Fr.
 
 –
-225.–
+235.–
 
-50.–
+55.–
 –
 
-B. Kursgebühren für den berufsvorbereitenden Unterricht
+Ensembles
+– Schülerorchester und Schülerchor
+– Jazz-Atelier
+2. KAPITEL
+Kursgebühren für den Laienunterricht
+
 Art. 2
-Die Kursgebühr für mehrere wöchentliche Einzellektionen
-wöchentliche Gruppenlektionen beträgt je Semester:
+1 Nach dem vollendeten 18. Altersjahr bezahlen die Schülerinnen und
+Schüler für eine Einzellektion je Semester eine Zusatzgebühr von:
+–
 
-und
+220 Franken für einen Kurs von 30 Minuten;
+3
 
+Konservatorium, Kursgebühren – V
+
+–
+
+481.4.16
+
+330 Franken für einen Kurs von 45 Minuten;
+
+–
+
+440 Franken für einen Kurs von 60 Minuten.
+Diese Zusatzgebühr beträgt jedoch je Schülerin oder Schüler und
+Semester höchstens 440 Franken.
+
+2
+
+Art. 3
+Zusätzlich zur Gebühr nach Artikel 2 bezahlen ausserkantonale
+Schülerinnen und Schüler je Semester eine Zusatzgebühr von:
+1
+
+–
+
+110 Franken für einen Kurs von 30 Minuten;
+
+–
+
+165 Franken für einen Kurs von 45 Minuten;
+
+–
+
+220 Franken für einen Kurs von 60 Minuten.
+Diese Zusatzgebühr beträgt jedoch je Schülerin oder Schüler und
+Semester höchstens 220 Franken.
+3 Schülerinnen und Schüler, die regulär an einer Schule des Kantons
+angemeldet sind, sind von dieser Gebühr befreit.
+2
+
+3. KAPITEL
+Kursgebühren für den berufsvorbereitenden Unterricht
+Art. 4
+Für die im Kanton wohnhaften Schülerinnen und Schüler beträgt die
+Kursgebühr für mehrere wöchentliche Einzellektionen und wöchentliche
+Gruppenlektionen je Semester:
 Pauschalgebühr
 Fr.
 
 a) Musik
-– Zertifikatsstufe
+–
+
+Zertifikatsstufe
+
+1 365.–
+
 b) Schauspiel
-– Zertifikatsstufe
+–
+
+Zertifikatsstufe
+
+1 260.–
+
 c) Tanz
-– Mittelstufe
-– Sekundarstufe
-– Zertifikatsstufe
+–
 
-1 300.–
+Mittelstufe
+
 1 200.–
-1 000.–
-1 300.–
-1 500.–
 
-C. Zusatzgebühren
-Art. 3
-1 Nach dem vollendeten 18. Altersjahr bezahlen die Schülerinnen und
-Schüler für eine Einzellektion je Semester eine Zusatzgebühr von:
+–
 
-3
+Sekundarstufe
+
+1 550.–
+
+–
+
+Zertifikatsstufe
+
+1 800.–
+
+4
 
 Konservatorium, Kursgebühren – V
 
 481.4.16
 
-–
-–
-–
-
-200 Franken für Kurse von 30 Minuten;
-300 Franken für Kurse von 45 Minuten;
-400 Franken für Kurse von 60 Minuten.
-2 Diese Zusatzgebühr beträgt jedoch je Person und Semester höchstens 400
-Franken.
-Art. 4
-1
-
-Zusätzlich zur Gebühr nach Artikel 2 bezahlen ausserkantonale
-Schülerinnen und Schüler für Einzellektionen je Semester eine
-Zusatzgebühr von:
-– 100 Franken für einen Kurs von 30 Minuten;
-– 150 Franken für einen Kurs von 45 Minuten;
-– 200 Franken für einen Kurs von 60 Minuten.
-2 Diese Zusatzgebühr beträgt jedoch je Person und Semester höchstens 200
-Franken.
-3 Schülerinnen und Schüler, die regulär an einer Schule des Kantons
-angemeldet sind, sind von dieser Gebühr befreit.
-D. Verweis auf weitere Bestimmungen
 Art. 5
+1 Für die ausserkantonalen Schülerinnen und Schüler beträgt die
+Kursgebühr für mehrere wöchentliche Einzellektionen und wöchentliche
+Gruppenlektionen je Semester:
+Pauschalgebühr
+Fr.
+
+a) Musik
+–
+
+Zertifikatsstufe
+
+2 000.–
+
+b) Schauspiel
+–
+
+Zertifikatsstufe
+
+2 000.–
+
+c) Tanz
+–
+
+Mittelstufe
+
+2 000.–
+
+–
+
+Sekundarstufe
+
+2 000.–
+
+– Zertifikatsstufe
+2 000.–
+Schülerinnen und Schüler, die regulär an einer Schule des Kantons
+angemeldet sind, sind von dieser Gebühr befreit.
+2
+
+4. KAPITEL
+Verweis auf weitere Bestimmungen
+Art. 6
 Die Bestimmungen über die Kurs- und Prüfungsgebühren (Art. 63–67) der
 Verordnung vom 7. September 2004 über das Konservatorium sind
 anwendbar.
-E. Schlussbestimmungen
-Art. 6
-Die Verordnung vom 22. März 2005 über die Kursgebühren des
-Konservatoriums (SGF 481.4.16) wird aufgehoben.
+5. KAPITEL
+Schlussbestimmungen
 Art. 7
-Diese Verordnung tritt am 1. September 2009 in Kraft.
+Die Verordnung vom 26. Mai 2009 über die Kursgebühren des
+Konservatoriums (SGF 481.4.16) wird aufgehoben.
+Art. 8
+Diese Verordnung tritt am 1. September 2013 in Kraft und gilt bis zum
+31. August 2014.
 
-4
+5
