@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Ordinanza dell'Ufficio federale delle comunicazioni del 14 giugno 2002 sugli impianti di telecomunicazione"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20130101-it-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20130901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ sugli impianti di telecomunicazione
 
 784.101.21
 
-del 14 giugno 2002 (Stato 1° gennaio 2013)
+del 14 giugno 2002 (Stato 1° settembre 2013)
 
 L’Ufficio federale delle comunicazioni,
 visto l’articolo 31 capoversi 2 e 5 della legge del 30 aprile 19971
@@ -153,12 +153,12 @@ della notifica ha fornito tutte le informazioni di cui ai capoversi 3 e 4.
 2
 
 RS 784.102.1
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore dal 1° gen.
-2008 (RU 2007 7081).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore dal 1° gen.
-2008 (RU 2007 7081).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore dal 1° gen.
-2008 (RU 2007 7081).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore dal
+1° gen. 2008 (RU 2007 7081).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore dal
+1° gen. 2008 (RU 2007 7081).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore dal
+1° gen. 2008 (RU 2007 7081).
 Nuova espr. giusta il n. I dell’O dell’UFCOM del 6 nov. 2009, in vigore dal 1° gen. 2010
 (RU 2009 5839). Di detta mod. è tenuto conto in tutto il presente testo.
 
@@ -223,12 +223,12 @@ lettera e OIT:
 14
 15
 
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal 15 mag.
-2008 (RU 2008 1907).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal
+15 mag. 2008 (RU 2008 1907).
 Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal 15 mag. 2008
 (RU 2008 1907).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore dal 1° gen.
-2008 (RU 2007 7081).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 30 nov. 2007, in vigore dal
+1° gen. 2008 (RU 2007 7081).
 Introdotto dal n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal 15 mag. 2008
 (RU 2008 1907).
 
@@ -300,8 +300,8 @@ Nessuno
 
 Nuovo testo giusta il n. I dell’O dell’UFCOM del 17 ago. 2009, in vigore dal 1° set. 2010
 (RU 2009 4229).
-Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal 15 mag.
-2008 (RU 2008 1907).
+Nuovo testo giusta il n. I dell’O dell’UFCOM del 28 apr. 2008, in vigore dal
+15 mag. 2008 (RU 2008 1907).
 
 Impianti di telecomunicazione. O dell’UFCOM
 
@@ -560,7 +560,6 @@ RIR0808
 RIR0809
 RIR1001
 RIR1002
-RIR1003
 
 Prescrizioni tecniche d’interfacce: documento di base
 5
@@ -573,22 +572,22 @@ Sorveglianza aeronautica
 1
 Sistemi d’emergenza aeronautica
 Emittenti di radiodiffusione terrestre
-8
+9
 Impianti ausiliari di radiodiffusione (SAP/SAB e ENG/OB)
 13
 7
 Ponti radio punto a multipunto
 Ponti radio punto a punto
-17
+18
 Telefonia digitale cellulare
-10
+11
 Telefoni senza filo
 5
 Impianti di radiocomunicazione del servizio di emergenza
-5
+6
 Impianti di ricerca di persona (pager)
 5
-12
+13
 Impianti di radiocomunicazione PMR/PAMR
 Sistemi intelligenti di trasporto (ITS)
 3
@@ -604,17 +603,15 @@ Radar meteorologici
 Wind-Profiler
 3
 Stazioni terrestri fisse di comunicazioni via satellite (FSS)
-7
-9
+8
+10
 Stazioni terrestri mobili di comunicazioni via satellite (MSS)
 Sistemi di navigazione satellitare (RNSS)
 1
 Sistemi d’allarme
-7
+8
 Applicazioni ferroviarie
 7
-Ricerca, seguito ed acquisizione di dati
-6
 
 28
 
@@ -628,8 +625,9 @@ O dell’UFCOM del 30 nov. 2009 (RU 2009 6543), del 15 mar. 2010 (RU 2010 959), 
 16 ago. 2010 (RU 2010 3549), del 1° nov. 2010 (RU 2010 5067), dal n. II dell’O dell’
 UFCOM del 7 apr. 2011 (RU 2011 1391), del 5 set. 2011 (RU 2011 4339), dai n. I delle
 O dell’UFCOM del 14 nov. 2011 (RU 2011 5265), del 12 apr. 2012 (RU 2012 1921), del
-13 ago. 2012 (RU 2012 4337) e dal n. II dell’O dell’UFCOM del 26 nov. 2012, in vigore
-dal 1° gen. 2013 (RU 2012 6565).
+13 ago. 2012 (RU 2012 4337), dal n. II dell’O dell’UFCOM del 26 nov. 2012
+(RU 2012 6565) e dal n. I dell’O dell’UFCOM del 12 ago. 2013, in vigore dal
+1° set. 2013 (RU 2013 2649).
 Le prescrizioni relative alle interfacce sono ottenibili presso l’Ufficio federale delle
 comunicazioni, rue de l’Avenir 44, casella postale, 2501 Bienne oppure sul sito Internet
 www.ufcom.ch > L’UFCOM > Basi legali > Prassi d’esecuzione > Apparecchi e
@@ -647,6 +645,7 @@ Titolo del documento
 
 Edizione
 
+RIR1003
 RIR1004
 RIR1005
 RIR1006
@@ -663,12 +662,13 @@ RIR1101
 RIR1102
 RIR1108
 
+Ricerca, seguito ed acquisizione di dati
 Radiodeterminazione
 Applicazioni induttive
 Applicazioni senza filo nel settore sanitario
 Telecomandi di modelli ridotti
 Applicazioni non specifiche a corta portata
-Microfoni senza filo
+Microfoni senzo filo
 Sistemi di trasmissione dati a banda larga
 Identificazione per frequenze radio (RFID)
 Telematica dei trasporti e del traffico stradali (RTTT)
@@ -679,16 +679,17 @@ Impianti per radioamatori
 Impianti di radiocomunicazione CB
 Radiolocalizzazione (civile)
 
+7
 11
 9
 10
 5
 11
-15
+16
 11
 7
 6
-10
+11
 8
 6
 8
