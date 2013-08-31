@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130801-de-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. August 2013)
+vom 26. Oktober 2011 (Stand am 1. September 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -77,8 +77,7 @@ druck der Übermittlungszeit auf dem Fax beziehungsweise die Eingangszeit der
 Interneteingabe.
 3 Sind Gesuche, Meldungen und Steigerungsgebote nicht korrekt ausgefüllt oder
 
-unvollständig übermittelt worden, so räumt das BLW eine Nachfrist von drei
-Arbeitstagen zur Verbesserung ein.
+unvollständig übermittelt worden, so räumt das BLW eine Nachfrist von drei Arbeitstagen zur Verbesserung ein.
 
 2. Kapitel:
 Zollansätze, die vom Generaltarif abweichen, und Schwellenpreise
@@ -8164,63 +8163,63 @@ brutto
 
 4.70
 3.70
-1.00 *
+3.00 *
 4.85
-1.00 *
+3.00 *
 0.35
-0.00
-0.00
+0.20 *
+2.00 *
 4.85
-0.00
+2.00 *
 1.25
-0.00
-0.00
+0.20 *
+2.00 *
 4.85
-0.00
+2.00 *
 0.35
-0.10 *
+0.30 *
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-12.00 *
-14.00 *
+11.00 *
+13.00 *
 28.35
 51.50
 2.55
 1.65
 45.90
 43.00
-14.00 *
-14.00 *
+13.00 *
+13.00 *
 0.00
 3.35
-14.00 *
-14.00 *
-14.00 *
-14.00 *
-14.00 *
-14.00 *
+13.00 *
+13.00 *
+13.00 *
+13.00 *
+13.00 *
+13.00 *
 28.35
 
 4.70
-0.00
-0.10 *
-1.00 *
+2.00 *
+0.30 *
+3.00 *
 4.85
-0.00
+2.00 *
 1.25
-0.00
-0.00
+0.20 *
+2.00 *
 4.85
-0.00
+2.00 *
 1.25
-0.00
-0.00
+0.20 *
+2.00 *
 4.85
-1.00 *
+3.00 *
 0.35
 0.00
 0.00
@@ -8228,43 +8227,43 @@ brutto
 0.00
 3.70
 11.90
-1.20 *
-12.00 *
-14.00 *
+1.10 *
+11.00 *
+13.00 *
 0.95
 51.00
 42.00
-14.00 *
+13.00 *
 0.85
-4.00 *
+9.00 *
 0.00
 3.35
-14.00 *
-1.70
+13.00 *
+7.00 *
 3.00
 0.00
 3.00
-12.00 *
-12.00 *
-14.00 *
+11.00 *
+11.00 *
+13.00 *
 
 0.00
-4.00 *
+9.00 *
 1.25
-0.10 *
-0.00
+0.30 *
+2.00 *
 4.85
-0.00
+2.00 *
 1.25
-0.00
-0.00
+0.20 *
+2.00 *
 4.85
-0.00
+2.00 *
 0.35
-0.00
-1.00 *
+0.20 *
+3.00 *
 4.85
-1.00 *
+3.00 *
 0.00
 0.00
 0.00
@@ -8272,58 +8271,58 @@ brutto
 0.00
 3.35
 40.00
-1.20 *
-12.00 *
+1.10 *
+12.00
 5.50
-14.00 *
+13.00 *
 0.95
 0.00
-1.00 *
-0.40 *
+2.25 *
+0.90 *
 0.95
-14.00 *
+13.00 *
 0.00
-0.05
+0.20 *
 0.10
 0.00
 0.10
-0.35 *
-0.35 *
-14.00 *
+0.35
+0.35
+13.00 *
 
 3.70
-4.00 *
-1.00 *
+9.00 *
+3.00 *
 0.35
-0.00
-0.00
+0.20 *
+2.00 *
 4.85
-0.00
+2.00 *
 1.25
-0.00
-0.00
+0.20 *
+2.00 *
 4.85
-0.00
+2.00 *
 0.35
-0.10 *
-1.00 *
+0.30 *
+3.00 *
 4.85
 0.00
 0.00
 0.00
 0.00
 3.70
-14.00 *
+13.00 *
 28.35
 55.00
-1.20 *
+1.20
 0.35
 11.00
 0.00
 0.00
 45.90
 0.95
-14.00 *
+13.00 *
 0.00
 0.95
 0.95
@@ -8332,10 +8331,10 @@ brutto
 0.95
 0.95
 57.00
-1.40 *
+1.30 *
 
-Fassung gemäss Ziff. I der V des BLW vom 22. Juli 2013, in Kraft seit 1. Aug. 2013
-(AS 2013 2409).
+Fassung gemäss Ziff. I der V des BLW vom 20. Aug. 2013, in Kraft seit 1. Sept. 2013
+(AS 2013 2693).
 
 916.01
 
@@ -8586,8 +8585,8 @@ brutto
 1209.9911
 
 0.95
-17.00 *
-17.00 *
+16.00 *
+17.00
 4.85
 4.85
 10.35
@@ -8640,18 +8639,18 @@ brutto
 0.10
 2.70
 
-14.00 *
-14.00 *
-15.00 *
-17.00 *
-9.00 *
-9.70 *
-19.00 *
-18.00 *
-12.70 *
-19.00
-12.70 *
+13.00 *
+13.00 *
+15.00
 16.00 *
+14.00 *
+7.70 *
+18.00 *
+18.00
+10.70 *
+19.00
+10.70 *
+15.00 *
 19.00
 2.70
 10.70
@@ -8695,8 +8694,8 @@ brutto
 0.10
 6.70
 
-12.00 *
-6.00 *
+11.00 *
+11.00 *
 1.70
 38.00
 38.00
@@ -8709,7 +8708,7 @@ brutto
 10.35
 10.35
 10.35
-3.70 *
+5.70 *
 1.70
 3.70
 0.00
@@ -8750,19 +8749,19 @@ brutto
 0.00
 0.65
 
-0.35 *
-17.00 *
-17.00 *
-17.00 *
-18.00 *
+0.35
+16.00 *
+16.00 *
+16.00 *
+18.00
 0.00
-17.00 *
-19.00 *
-17.00 *
-23.00 *
+16.00 *
+18.00 *
+16.00 *
+22.00 *
 9.70
 0.70
-22.00 *
+21.00 *
 0.00
 0.00
 0.00
@@ -8999,13 +8998,13 @@ brutto
 0.00
 0.00
 4.00
-5.00 *
+5.00
 0.00
 0.00
 0.00
 0.00
-5.20 *
-5.20 *
+6.10 *
+6.10 *
 0.00
 
 14.70
@@ -9071,8 +9070,8 @@ brutto
 0.00
 0.00
 0.00
-2.00 *
-161.10 *
+2.00
+161.10
 11.70
 0.00
 
@@ -9106,7 +9105,7 @@ brutto
 0.00
 2.70
 0.00
-5.20 *
+6.10 *
 17.70
 
 Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
