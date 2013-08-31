@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "722.314"
 title: "Verordnung betreffend Nutzung und Schutz der Ibergeregg"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/85905/de"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/85908/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17473"
 format: "pdf-layout"
 ---
@@ -69,12 +69,12 @@ Die Perimeter- und Zonenabgrenzungen werden, soweit erforderlich, in Absprache m
 
 <sup>2</sup> Die land- und forstwirtschaftliche Nutzung ist im Rahmen der nachfolgenden Bestimmungen sowie allfälliger Bewirtschaftungs- und Abgeltungsverträge gestattet.
 
-###### § 4 Allgemeine Verhaltensvorschriften
+###### § 4[^9] Allgemeine Verhaltensvorschriften
 
 <sup>1</sup> Im Gebiet Ibergeregg ist untersagt:
 
-- a) das Lagern und Campieren sowie das Überlassen von Flächen hiezu, ausgenommen an den markierten Campierstellen;
-- b) das Feuermachen, ausgenommen an den fest eingerichteten und markierten Feuerstellen und im Rahmen der zulässigen land- und forstwirtschaftlichen Nutzung;
+- a) das Befahren der mit Fahrverboten gekennzeichneten Strassen mit Motorfahrzeugen aller Art;
+- b) das Campieren sowie das Überlassen von Flächen hiezu;
 - c) das Liegenlassen und Wegwerfen von Abfällen und dergleichen;
 - d) das freie Laufenlassen von Hunden, ausgenommen zu Rettungszwecken;
 - e) das Reiten und Rad fahren ausserhalb der markierten Wege;
@@ -87,13 +87,11 @@ Die Perimeter- und Zonenabgrenzungen werden, soweit erforderlich, in Absprache m
 
 <sup>3</sup> Vorbehalten bleiben abweichende Sondervorschriften für einzelne Zonen.
 
-###### § 5 Besucherlenkung und Information
+###### § 5[^10] Besucherlenkung und Information
 
-<sup>1</sup> Die Benutzung der Strassen und Wege richtet sich nach der Strassen[^9]- und der Waldgesetzgebung.[^10] Vorbehalten bleiben privatrechtliche Dienstbarkeiten.
+<sup>1</sup> Das zuständige Departement in Zusammenarbeit mit den interessierten Amtsstellen und Organisationen erlässt zur Besucherlenkung Konzepte für die verschiedenen Freizeit- und Erholungsaktivitäten. In den Konzepten können Ausnahmen von den Vorschriften in den einzelnen Zonen vorgesehen werden.
 
-<sup>2</sup> Das zuständige Departement in Zusammenarbeit mit den interessierten Amtsstellen und Organisationen erlässt zur Besucherlenkung Konzepte für die verschiedenen Freizeit- und Erholungsaktivitäten. In den Konzepten können Ausnahmen von den Vorschriften in den einzelnen Zonen vorgesehen werden.
-
-<sup>3</sup> Die Benutzer sind in geeigneter Weise über die Bedeutung der Ibergeregg und über das im Gebiet erwünschte Verhalten zu informieren.
+<sup>2</sup> Die Benutzer sind in geeigneter Weise über die Bedeutung der Ibergeregg und über das im Gebiet erwünschte Verhalten zu informieren.
 
 ###### § 6 Bauten und Anlagen
 
@@ -134,9 +132,9 @@ Die Perimeter- und Zonenabgrenzungen werden, soweit erforderlich, in Absprache m
 
 <sup>3</sup> Das Ausbringen von Dünger und der Einsatz von Pflanzenschutzmitteln in den Hoch- und Flachmooren sowie in den ökologisch ausreichenden Pufferzonen ist verboten.
 
-###### § 10 Befahren und Betreten der Naturschutzzone
+###### § 10[^11] Befahren und Betreten der Naturschutzzone
 
-<sup>1</sup> Vom 1. Dezember bis 31. März darf die Naturschutzzone ausschliesslich innerhalb der Zone und den Korridoren für Wintertourismus befahren und betreten werden. Die Ausweichroute am Furggelenstock darf nur befahren oder betreten werden, wenn auf der Route über den Furggelenstock Lawinengefahr besteht.
+<sup>1</sup> Vom 1. Dezember bis 31. März darf die Naturschutzzone ausschliesslich innerhalb der Zone und den Korridoren für Wintertourismus befahren und betreten werden.
 
 <sup>2</sup> Vom 1. April bis 15. Juli darf das Gebiet Ibergeregg ausschliesslich auf den öffentlichen Strassen und Wegen sowie auf den präparierten Pisten befahren bzw. betreten werden. Es gilt ein Weg- und Pistengebot.
 
@@ -206,9 +204,9 @@ Die Ausrichtung von Abgeltungen und Bewirtschaftungsbeiträgen richtet sich nach
 
 Das zuständige Departement kann Ausnahmen von diesen Bestimmungen bewilligen, wenn dadurch der Schutzzweck nicht beeinträchtigt wird, oder es der Schutz vor Naturgefahren erfordert.
 
-###### § 21 Strafbestimmungen
+###### § 21[^12] Strafbestimmungen
 
-Mit Haft oder Busse wird bestraft, wer widerrechtlich
+Mit Busse wird bestraft, wer widerrechtlich
 
 - a) Bauten oder Anlagen errichtet, ändert oder erneuert;
 - b) Bodenveränderungen vornimmt;
@@ -217,17 +215,13 @@ Mit Haft oder Busse wird bestraft, wer widerrechtlich
 
 ###### § 22 Rechtsmittel
 
-Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können nach Massgabe der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974 angefochten werden.[^11]
+Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können nach Massgabe der Verordnung über die Verwaltungsrechtspflege vom 6. Juni 1974 angefochten werden.[^13]
 
-###### § 23 Inkrafttreten
+###### § 23[^14] Inkrafttreten
 
-<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
+<sup>1</sup> Diese Verordnung wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.[^15]
 
-<sup>2</sup> Für die definitive Abgrenzung der Moorlandschaft Nr. 25 Ibergeregg bleibt die Genehmigung des Bundes vorbehalten.[^12]
-
-<sup>3</sup> Die Verordnung wird mit Ausnahme von § 4 Abs. 1 Bst. a und b auf den 1. Januar 2009[^13] in Kraft gesetzt. § 4 Abs. 1 Bst. a und b treten mit Erlass eines Besucherlenkungskonzeptes, in dem Campier- und Feuerstellen bezeichnet sind, in Kraft.
-
-[^1]: GS 22-52.
+[^1]: GS 22-52 mit Änderungen vom 26. August 2013 (GS 23-77).
 [^2]: SRSZ 400.100.
 [^3]: SRSZ 721.110.
 [^4]: SR 451.
@@ -235,8 +229,10 @@ Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können nach M
 [^6]: SR 451.33.
 [^7]: SR 451.35.
 [^8]: Empfindlichkeitsstufe gemäss der eidgenössischen Lärmschutzverordnung vom 15. Dezember 1986, SR 814.41.
-[^9]: Strassenverordnung vom 15. September 1999, SRSZ 442.110; Verordnung über die öffentlichen Wege mit privater Unterhaltspflicht vom 26. Februar 1958, SRSZ 443.110.
-[^10]: Bundesgesetz über den Wald vom 4. Oktober 1991, SRSZ 921.0; Vollzugsverordnung zur Kantonalen Verordnung zum Bundesgesetz über den Wald, SRSZ 313.111.
-[^11]: SRSZ 234.110.
-[^12]: Vom Bundesrat genehmigt am 16. Mai 2007.
-[^13]: Abl 2008 2638.
+[^9]: Abs. 1 in der Fassung vom 26. August 2013.
+[^10]: Abs. 1 aufgehoben am 26. August 2013, Abs 2 und 3 werden zu Abs. 1 und 2.
+[^11]: Fassung vom 26. August 2013.
+[^12]: Fassung vom 26. August 2013.
+[^13]: SRSZ 234.110.
+[^14]: Abs. 2 und 3 aufgehoben am 26. August 2013.
+[^15]: Abl 2008 2638. Änderungen vom 26. August 2013 am 1. September 2013 (Abl. 2013 1923) in Kraft getreten.
