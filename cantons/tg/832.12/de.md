@@ -1,79 +1,45 @@
 ---
 jurisdiction: "TG"
 number: "832.12"
-title: "Verordnung des Regierungsrates zur eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
+title: "Verordnung des Regierungsrates zur eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/90995/de"
+version: "2013-09-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/832.12/versions/794/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18329"
-format: "pdf"
+format: "lexwork"
 ---
 
 832.12
 
-Verordnung des Regierungsrates zur
-eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern
-zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung
-vom 8. Dezember 2009
+Verordnung des Regierungsrates zur eidgenössischen Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
 
-§ 1
-1
-Der Einschränkung zur Tätigkeit zu Lasten der obligatorischen Krankenversicherung unterliegen die in Artikel 1 Absatz 1 der eidgenössischen
-Verordnung 1) aufgeführten selbständig und unselbständig tätigen
-Leistungserbringer.
-2
-Die Einschränkungen richten sich nach den in den Anhängen 1 und 2 der
-eidgenössischen Verordnung pro Fachbereich festgelegten Höchstzahlen.
-3
-Von der Zulassungsbeschränkung ausgenommen sind Personen mit
-einem Weiterbildungstitel nach Artikel 55a Absatz 1 Buchstaben a bis d
-(Grundversorger) sowie Ärzte und Ärztinnen im stationären und ambulanten Bereich von Spitälern nach Artikel 39 des Bundesgesetzes über die
-Krankenversicherung 2).
-§ 2
-1
-Das Departement für Finanzen und Soziales kann von den Höchstzahlen
-gemäss der eidgenössischen Verordnung 1) abweichen, wenn ein unter Berücksichtigung der lokalen oder regionalen Versorgungslage ausgewiesener Bedarf nach zusätzlichen Leistungserbringern eines Fachbereichs
-besteht.
+vom 05.08.2013 (Stand 01.09.2013)
 
-Geltungsbereich
+###### § 1 Geltungsbereich
 
-Ausnahmen
+<sup>1</sup> Der Einschränkung zur Tätigkeit zulasten der obligatorischen Krankenversicherung unterliegen die in Artikel 1 Absatz 1 der eidgenössischen Verordnung[^1] aufgeführten selbständig und unselbständig tätigen Leistungserbringer.
 
-1) SR 832.103
-2) SR 832.10
+<sup>2</sup> Von der Zulassungsbeschränkung ausgenommen sind Ärzte und Ärztinnen im stationären und ambulanten Bereich von Spitälern nach Artikel 39 des Bundesgesetzes über die Krankenversicherung[^2].
 
-1/2010
+###### § 2 Ausnahmen
 
-1
+<sup>1</sup> Das Departement für Finanzen und Soziales kann von den in den Anhängen 1 und 2 der eidgenössischen Verordnung pro Fachbereich festgelegten Höchstzahlen abweichen, wenn unter Berücksichtigung der lokalen oder regionalen Versorgungslage sowie nach Massgabe von Artikel 5 der eidgenössischen Verordnung ein ausgewiesener Bedarf nach zusätzlichen Leistungserbringern eines Fachbereichs besteht.
 
-832.12
+###### § 3 Kantonswechsel
 
-Einschränkung der Zulassung von Leistungserbringern - RRV
+<sup>1</sup> Die Zulassungsbeschränkung gilt auch für Ärzte und Ärztinnen, die in einem andern Kanton zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung zugelassen sind.
 
-2
-Die Zulassung kann überdies gewährt werden,
-1. wenn der bisherige Inhaber oder die bisherige Inhaberin einer
-bestehenden Praxis einem Arzt oder einer Ärztin die Praxis übergibt
-und ausdrücklich auf die Tätigkeit zu Lasten der obligatorischen
-Krankenpflegeversicherung verzichtet und wenn der Nachfolger oder
-die Nachfolgerin sich verpflichtet, die Praxis in ihrer bisherigen fachlichen Ausrichtung zu führen und über eine dazu geeignete Weiterbildung verfügt;
-2. wenn zwei Ärzte oder Ärztinnen eine bisherige Einzelpraxis oder
-neue Praxis gemeinsam führen.
+###### § 4 Inkraftsetzung
 
-Kantonswechsel
+<sup>1</sup> Diese Verordnung tritt auf den 1. September 2013 in Kraft.
 
-§ 3
-Die Zulassungsbeschränkung gilt auch für Ärzte und Ärztinnen, die in
-einem andern Kanton zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung zugelassen sind.
-§ 4 1)
+32/2013
 
-Inkrafttreten
+# Änderungstabelle - Nach Paragraph
 
-§ 5
-Diese Verordnung tritt auf den 1. Januar 2010 in Kraft.
+| Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
+|---|---|---|---|---|
+| Erlass | 05.08.2013 | 01.09.2013 | Erstfassung | 32/2013 |
 
-1) Aufhebung bisherigen Rechtes, ABl. 2009, Seite 3288.
-
-2
-
-1/2010
+[^1]: SR 832.103
+[^2]: SR 832.10
