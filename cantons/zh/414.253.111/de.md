@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.111"
 title: "Studienordnung für die Bachelorstudiengänge Architektur und Bauingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2010-04-01"
-source: "https://www.lexfind.ch/tolv/133287/de"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/133290/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23747"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ den Studienformen werden im Anhang geregelt.
 grundsätzlich während zehn Jahren ab dem Semester ihres Erwerbs von Credits
 angerechnet.
 
-1. 4. 10 - 68
+1. 10. 13 - 82
 
 1
 
@@ -82,8 +82,9 @@ für die Zulassung in der Regel ein 12-monatiges Praktikum, das berufspraktische
 Aufnahmeprüfung
 
 § 10. 1 Nicht prüfungsfrei zugelassene Studienanwärterinnen und
-Studienanwärter müssen eine Aufnahmeprüfung ablegen. Es werden
-die Fächer Deutsch, Geschichte und Staatskunde, Rechts- und Wirtschaftskunde, Englisch, Mathematik, Physik und Chemie geprüft.
+Studienanwärter müssen eine Aufnahmeprüfung ablegen. Die Aufnahmeprüfung steht nur Studienanwärterinnen und Studienanwärtern
+offen, welche die Studienberechtigung nicht über die Ausbildungswege
+der Berufsmaturität, Fachmaturität oder gymnasialen Maturität erwerben können.4
 2 Die Einzelheiten zur Aufnahmeprüfung werden im Anhang geregelt.
 3 Über die Anerkennung von anderen Aufnahmeprüfungen entscheidet die Studienleitung.
 
@@ -142,7 +143,7 @@ werden.
 § 19. Die Zulassung zur Bachelorarbeit wird für jeden Studien- Bachelorarbeit
 gang im Anhang geregelt.
 
-1. 4. 10 - 68
+1. 10. 13 - 82
 
 3
 
@@ -189,11 +190,35 @@ den Fachhochschulrat am 1. April 2010 in Kraft.
 nicht abgeschlossen haben, werden für das weitere Studium dieser
 Studienordnung unterstellt.
 3 Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
-
 1
+
+OS 65, 123. Vom Fachhochschulrat genehmigt am 2. Februar 2010.
+LS 414.252.3.
+3 Eingefügt durch B vom 21. März 2013 (OS 68, 272; ABl 2013-04-26). In Kraft
+seit 1. September 2013.
+4 Fassung gemäss B vom 21. März 2013 (OS 68, 272; ABl 2013-04-26). In Kraft
+seit 1. September 2013.
 2
 
 4
 
-OS 65, 123. Vom Fachhochschulrat genehmigt am 2. Februar 2010.
-LS 414.252.3.
+Bachelorstudiengänge Architektur und Bauingenieurwesen
+
+414.253.111
+
+Anhang3
+zur Studienordnung für die Bachelorstudiengänge Architektur und Bauingenieurwesen an der Zürcher Hochschule für
+Angewandte Wissenschaften
+Der Anhang zur Studienordnung für die Bachelorstudiengänge Architektur und Bauingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung
+(OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er
+kann bei der
+Zürcher Hochschule für Angewandte Wissenschaften
+Ressort Lehre
+Gertrudstrasse 15
+Postfach
+8400 Winterthur
+bezogen oder unter www.zhaw.ch eingesehen werden.
+
+1. 10. 13 - 82
+
+5
