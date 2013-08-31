@@ -1,19 +1,19 @@
 ---
 jurisdiction: "SG"
 number: "216.15"
-title: "Statut der Pädagogischen Hochschule des Kantons St.Gallen"
+title: "Statut der Pädagogischen Hochschule St.Gallen"
 lang: "de"
-version: "2012-02-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.15/versions/1190/show_as_json"
+version: "2013-09-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/216.15/versions/1743/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15231"
 format: "lexwork"
 ---
 
 216.15
 
-Statut<br>der Pädagogischen Hochschule des Kantons St.Gallen
+Statut<br>der Pädagogischen Hochschule St.Gallen\*
 
-vom 16.08.2007 (Stand 08.12.2011)
+vom 16.08.2007 (Stand 01.09.2013)
 
 Der Rat der Pädagogischen Hochschule des Kantons St.Gallen
 
@@ -27,13 +27,13 @@ als Statut:[^2]
 
 ###### Art. 1 Stellung
 
-<sup>1</sup> Die Pädagogische Hochschule des Kantons St.Gallen ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und mit dem Recht auf Selbstverwaltung.[^3]
+<sup>1</sup> Die Pädagogische Hochschule St.Gallen (im Folgenden: Hochschule) ist eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit und mit dem Recht auf Selbstverwaltung.[^3]\*
 
 ###### Art. 2 Bezeichnung
 
-<sup>1</sup> Die Pädagogische Hochschule des Kantons St.Gallen (im Folgenden: Hochschule) ist eine Fachhochschule.
+<sup>1</sup> …\*
 
-<sup>2</sup> Die Bezeichnung der Hochschule in deutscher Sprache lautet: «Pädagogische Hochschule des Kantons St.Gallen» (PHSG).
+<sup>2</sup> Die Bezeichnung der Hochschule in deutscher Sprache lautet: «Pädagogische Hochschule St.Gallen» (PHSG).\*
 
 ###### Art. 3 Organe
 
@@ -54,7 +54,7 @@ als Statut:[^2]
 - f) Studentenschaft;
 - g) Finanzkontrolle.
 
-<sup>2</sup> Die Amtsdauer der Akademischen Organe beträgt vier Jahre. Sie beginnt am 1. September. Abweichende Regelungen sind vorbehalten.
+<sup>2</sup> Die Amtsdauer der Akademischen Organe beträgt vier Jahre. Sie beginnt am 1. September. Abweichende Regelungen sind vorbehalten.\*
 
 <sup>3</sup> Das Verfahren in den Organen der Hochschule richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^4], soweit dieser Erlass keine abweichenden Bestimmungen enthält.
 
@@ -63,9 +63,10 @@ als Statut:[^2]
 <sup>1</sup> Die Hochschule führt folgende Prorektorate:
 
 - a) Ausbildung Kindergarten- und Primarstufe;
-- b) Ausbildung Sekundarstufe I;
-- c) Weiterbildung;
-- d) Forschung, Entwicklung und Beratung.
+- b)\* Ausbildung Sekundarstufe I und II;
+- c)\* …
+- d)\* …
+- e)\* Forschung und Weiterbildung.
 
 ###### Art. 5 Studienbereiche
 
@@ -79,7 +80,7 @@ als Statut:[^2]
 
 <sup>1</sup> Der Hochschule können Institute ohne eigene Rechtspersönlichkeit angegliedert sein.
 
-<sup>2</sup> Die Institute sind dem Prorektorat Forschung, Entwicklung und Beratung unterstellt.
+<sup>2</sup> Die Institute sind dem Prorektorat Forschung und Weiterbildung unterstellt.\*
 
 <sup>3</sup> Eine vom Hochschulrat erlassene Satzung regelt Zweck, Aufgaben und Organisation der Institute.
 
@@ -103,14 +104,14 @@ als Statut:[^2]
 
 ###### Art. 10 Lehre
 
-<sup>1</sup> Die Hochschule bietet folgende Regelstudiengänge an:
+<sup>1</sup> Die Hochschule bietet Studiengänge gemäss Studienordnung an.\*
 
-- a) für Lehrperson für Kindergarten- und Primarstufe 1. bis 3. Klasse (Diplomtyp A);
-- b) für Lehrperson für Primarstufe 1. bis 6. Klasse (Diplomtyp B);
-- c) für Lehrperson Sekundarstufe I, phil. I;
-- d) für Lehrperson Sekundarstufe I, phil. II.
+- a)\* …
+- b)\* …
+- c)\* …
+- d)\* …
 
-<sup>2</sup> Einzelheiten regeln die Studienordnung und die Studienpläne.
+<sup>2</sup> …\*
 
 ###### Art. 11 Weiterbildungsangebot
 
@@ -157,7 +158,7 @@ als Statut:[^2]
 - a) Mitglieder des Hochschulrates;
 - b) Mitglieder des Rektorats;
 - c) Dozierende;
-- d) wissenschaftliche Mitarbeitende;
+- d)\* wissenschaftliche Mitarbeitende und Assistierende;
 - e) immatrikulierte Studierende;
 - f) weitere Teilnehmende an Lehr- und Weiterbildungsveranstaltungen;
 - g) Mitarbeitende der Hochschulverwaltung;
@@ -177,11 +178,11 @@ als Statut:[^2]
 
 <sup>2</sup> Die Freiheit der Lehre und Forschung ist im Rahmen des Leistungsauftrags gewährleistet.
 
-###### Art. 19 Gleichstellung der Geschlechter
+###### Art. 19 Diversität und Chancengleichheit\*
 
-<sup>1</sup> Die Hochschule fördert die Gleichstellung der Geschlechter.
+<sup>1</sup> Die Hochschule anerkennt und wertschätzt die Diversität ihrer Angehörigen und fördert deren Chancengleichheit.\*
 
-<sup>2</sup> Sie strebt eine ausgewogene Vertretung beider Geschlechter in allen Funktionen und Gremien an.
+<sup>2</sup> Sie setzt sich insbesondere für die Gleichstellung von Mann und Frau ein und strebt eine ausgewogene Vertretung beider Geschlechter in allen Funktionen und Gremien an.\*
 
 ###### Art. 20 Mitwirkungsrecht
 
@@ -244,7 +245,7 @@ als Statut:[^2]
 
 <sup>1</sup> Exmatrikuliert werden insbesondere Studierende, die:
 
-- a) den Austritt aus der Hochschule erklären;
+- a)\* den Austritt aus der Hochschule schriftlich erklären;
 - b) die Hochschule nach den Prüfungsreglementen verlassen müssen;
 - c) disziplinarisch vom Studienbetrieb ausgeschlossen werden;
 - d) dem Studium nicht mehr nachgehen.
@@ -259,19 +260,15 @@ als Statut:[^2]
 
 ###### Art. 30 Prüfungen
 
-<sup>1</sup> Prüfungen an der Hochschule kann absolvieren, wer immatrikuliert ist oder an zertifizierten Weiterbildungsveranstaltungen teilnimmt.
+<sup>1</sup> Prüfungen an der Hochschule kann absolvieren, wer immatrikuliert ist.\*
 
-<sup>2</sup> Ergebnisse der Aufnahme-, Zwischen- und Diplomprüfung werden von den die Prüfung durchführenden Dozierenden festgesetzt, von der Prüfungskonferenz erwahrt und vom zuständigen Prorektorat Ausbildung eröffnet.
+<sup>2</sup> Ergebnisse der Aufnahme-, Zwischen- und Diplomprüfung werden von den die Prüfung durchführenden Dozierenden festgesetzt, von der Prüfungskonferenz erwahrt und vom zuständigen Prorektorat eröffnet.\*
 
-<sup>3</sup> Disziplinarische Entscheide an schriftlichen Prüfungen trifft das zuständige Prorektorat Ausbildung, an mündlichen Prüfungen die durchführenden Dozierenden.
+<sup>3</sup> Disziplinarische Entscheide an schriftlichen Prüfungen trifft das zuständige Prorektorat, an mündlichen Prüfungen die durchführenden Dozierenden.\*
 
 <sup>4</sup> Die Studienordnung regelt die Einzelheiten.
 
-###### Art. 31 Anrechnung auswärtiger Studien und Prüfungen
-
-<sup>1</sup> Der Besuch von Lehrveranstaltungen und die Absolvierung von Prüfungen anderer Hochschulen oder vergleichbarer Institutionen werden angerechnet, wenn gleichwertige Voraussetzungen erfüllt sind.
-
-<sup>2</sup> Die Studienordnung regelt die Einzelheiten.
+###### Art. 31\* …
 
 ### (3.3.3.) 3. Gasthörerinnen und Gasthörer
 
@@ -319,20 +316,20 @@ als Statut:[^2]
 
 ### (4.2.1.) 1. Rektorat
 
-###### Art. 39 Zusammensetzung und Einberufung
+###### Art. 39 Zusammensetzung und Einberufung des Rektorats\*
 
 <sup>1</sup> Dem Rektorat gehören an:
 
 - a) Rektorin oder Rektor;
 - b) Prorektorinnen und Prorektoren;
 - c) Verwaltungsdirektorin oder Verwaltungsdirektor;
-- d) zwei vom Konvent gewählte Vertreterinnen oder Vertreter mit beratender Stimme.
+- d)\* zwei vom Konvent gewählte Vertreterinnen oder Vertreter.
 
 <sup>2</sup> Das Rektorat wird von der Rektorin oder vom Rektor geleitet. Die Rektorin oder der Rektor bestimmt die eigene Stellvertretung aus dem Kreis des Rektorats.
 
-<sup>3</sup> Das Rektorat wird von der Rektorin oder vom Rektor oder auf Verlangen von wenigstens vier Mitgliedern des Rektorats einberufen. Die Rektorin oder der Rektor kann weitere Angehörige der Hochschule zu den Rektoratssitzungen beiziehen.
+<sup>3</sup> Das Rektorat wird von der Rektorin oder vom Rektor oder auf Verlangen von wenigstens drei Mitgliedern des Rektorats einberufen. Die Rektorin oder der Rektor kann weitere Angehörige der Hochschule zu den Rektoratssitzungen beiziehen.\*
 
-<sup>4</sup> Die Rektorin oder der Rektor kann von den Mitgliedern des Rektorats nicht überstimmt werden.
+<sup>4</sup> Das Rektorat strebt Einvernehmen bei der Entscheidfindung an. Wird dies nicht erreicht, entscheidet die Rektorin oder der Rektor.\*
 
 ###### Art. 40 Aufgaben
 
@@ -413,38 +410,26 @@ als Statut:[^2]
 
 <sup>2</sup> Die Prorektorin oder der Prorektor kann einzelne ihm oder ihr zugewiesene Aufgaben und Befugnisse an Stabsmitarbeitende delegieren.
 
-###### Art. 46 Aufgaben Prorektorat Weiterbildung
+###### Art. 46\* …
+
+###### Art. 47\* …
+
+###### Art. 47a\* Aufgaben Prorektorat Forschung und Weiterbildung
 
 <sup>1</sup> Die Prorektorin oder der Prorektor leitet den ihr oder ihm zugewiesenen Verantwortungsbereich. Ihr oder ihm obliegt insbesondere:
 
-- a) Ausarbeitung und Umsetzung der Weiterbildungsstrategie gemäss Leitbild und Entwicklungsplan;
-- b) Leitung der Regionalen Didaktischen Zentren (RDZ);
-- c) Leitung der Bereichsleiterinnen und Bereichsleiter im Prorektorat Weiterbildung;
+- a) Ausarbeitung und Umsetzung der Forschungs- und Weiterbildungsstrategie gemäss Leitbild und Entwicklungsplan;
+- b) Leitung der Konferenz der Leiterinnen und Leiter der Institute;
+- c) Vorbereitung neuer Weiterbildungsangebote zuhanden des Rektorats;
 - d) Organisation der internen Weiterbildung des Personals der Hochschule;
-- e) Vorbereitung neuer Weiterbildungsangebote zuhanden des Rektorats;
-- f) pojektbezogene Zusammenarbeit mit den anderen Prorektoraten und mit den Studienbereichsleitungen;
+- e) Leitung der Regionalen Didaktischen Zentren (RDZ);
+- f) projektbezogene Zusammenarbeit mit den anderen Prorektoraten und mit den Studienbereichsleitungen;
 - g) Erstellung des Jahresbudgets, der Jahresrechnung und des Jahresberichts im Verantwortungsbereich;
 - h) Verantwortung für die jährliche persönliche Zielvereinbarung der unterstellten Mitarbeitenden;
-- i) Sicherstellung des Qualitätsmanagements im Verantwortungsbereich;
-- j) Vertretung des Bereichs Weiterbildung gegen aussen;
-- k) Mitarbeit in interkantonalen und internationalen Organisationen der Weiterbildung und des Wissenstransfers.
-
-<sup>2</sup> Die Prorektorin oder der Prorektor kann einzelne ihr oder ihm zugewiesene Aufgaben und Befugnisse an Stabsmitarbeitende delegieren.
-
-###### Art. 47 Aufgaben Prorektorat Forschung, Entwicklung und Beratung
-
-<sup>1</sup> Die Prorektorin oder der Prorektor leitet den ihr oder ihm zugewiesenen Verantwortungsbereich. Ihr oder ihm obliegt insbesondere:
-
-- a) Ausarbeitung und Umsetzung der Forschungsstrategie und des Betriebskonzepts;
-- b) Leitung der Konferenz der Leiterinnen und Leiter der Institute;
-- c) Rekrutierung, Förderung und Weiterqualifikation der wissenschaftlichen Mitarbeitenden;
-- d) Vorbereitung neuer Projektanträge zuhanden des Beirats «Forschung, Entwicklung und Beratung»;
-- e) projektbezogene Zusammenarbeit mit den anderen Prorektoraten;
-- f) Erstellung des Jahresbudgets, der Jahresrechnung und des Jahresberichts im Verantwortungsbereich;
-- g) Verantwortung für die jährliche persönliche Zielvereinbarung der unterstellten Mitarbeitenden;
-- h) Sicherstellung des Qualitätsmanagements im Verantwortungsbereich;
-- i) Vertretung des Kompetenzzentrums Forschung und Entwicklung gegen aussen;
-- j) Mitarbeit in Forschungsorganisationen.
+- i) Rekrutierung, Förderung und Weiterqualifikation der wissenschaftlichen Mitarbeitenden und Assistierenden;
+- j) Sicherstellung des Qualitätsmanagements im Verantwortungsbereich;
+- k) Vertretung des Prorektorats Forschung und Weiterbildung gegen aussen;
+- l) Mitarbeit in Forschungsorganisationen und in interkantonalen und internationalen Organisationen der Weiterbildung und des Wissenstransfers.
 
 <sup>2</sup> Die Prorektorin oder der Prorektor kann einzelne ihr oder ihm zugewiesene Aufgaben und Befugnisse an Stabsmitarbeitende delegieren.
 
@@ -467,7 +452,7 @@ als Statut:[^2]
 - e) Mitwirkung bei der Personalauswahl und -entwicklung;
 - f) Kooperation mit den Prorektoraten;
 - g) Kooperation mit den Verantwortlichen der Berufspraktischen Ausbildung;
-- h) Angebot von Dienstleistungen für die Prorektorate Forschung, Entwicklung und Beratung sowie Weiterbildung;
+- h)\* Angebot von Dienstleistungen für das Prorektorat Forschung und Weiterbildung;
 - i) Organisation von Foren, Tagungen und Kongressen.
 
 <sup>3</sup> Die Studienbereiche organisieren sich selbst.
@@ -562,11 +547,7 @@ als Statut:[^2]
 
 <sup>3</sup> Neben ihrer Tätigkeit in Lehre und Forschung erfüllen die Mitglieder der Dozentenschaft weitere Aufgaben zugunsten der Hochschule. Sie wirken in der Selbstverwaltung mit.
 
-###### Art. 56a\* Anforderungen
-
-<sup>1</sup> Dozierende in Studiengängen für Lehrpersonen des Kindergartens und der Primarschule verfügen über einen Hochschulabschluss im zu unterrichtenden Fachgebiet, über hochschuldidaktische Qualifikationen sowie in der Regel über ein Lehrdiplom und Unterrichtserfahrung. Vom Hochschulabschluss kann im Einzelfall insbesondere in den Bereichen Stufen- und Fachdidaktik abgewichen werden, wenn die fachliche Eignung auf andere Art nachgewiesen wird.[^10]
-
-<sup>2</sup> Dozierende in Studiengängen für Lehrpersonen der Sekundarstufe I verfügen über einen Hochschulabschluss im zu unterrichtenden Fachgebiet sowie über hochschuldidaktische Qualifikationen. Dozierende für die fachdidaktische Ausbildung verfügen darüber hinaus über eine Promotion in Fachdidaktik oder über ein Lehrdiplom und Unterrichtserfahrung.[^11]
+###### Art. 56a\* …
 
 ###### Art. 57 Mitwirkung
 
@@ -580,8 +561,8 @@ als Statut:[^2]
 
 <sup>1</sup> Dem Mittelbau gehören an:
 
-- a) wissenschaftliche Mitarbeitende der Hochschule, die nicht immatrikuliert sind;
-- b) weitere Mitarbeitende in Leistungsbereichen der Hochschule.[^12]
+- a)\* wissenschaftliche Mitarbeitende und Assistierende der Hochschule, die nicht immatrikuliert sind;
+- b) weitere Mitarbeitende in Leistungsbereichen der Hochschule.[^10]
 
 ###### Art. 59 Mitwirkung
 
@@ -678,17 +659,17 @@ als Statut:[^2]
 
 ###### Art. 71 Ergänzende Vorschriften
 
-<sup>1</sup> Verwirkung und Verjährung richten sich nach Art. 8 bis 10 des Disziplinargesetzes[^13].
+<sup>1</sup> Verwirkung und Verjährung richten sich nach Art. 8 bis 10 des Disziplinargesetzes[^11].
 
 # (6.) VI. Schlussbestimmungen
 
 ###### Art. 72 Rekursverfahren
 
-<sup>1</sup> Das Rekursverfahren richtet sich nach Art. 26 bis 29 des Gesetzes über die Pädagogische Hochschule des Kantons St.Gallen vom 1. April 2006[^14].
+<sup>1</sup> Das Rekursverfahren richtet sich nach Art. 26 bis 29 des Gesetzes über die Pädagogische Hochschule St.Gallen vom 1. April 2006[^12].\*
 
 ###### Art. 73 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Statut der Pädagogischen Hochschule Rorschach vom 17. Dezember 2003[^15] wird aufgehoben.
+<sup>1</sup> Das Statut der Pädagogischen Hochschule Rorschach vom 17. Dezember 2003[^13] wird aufgehoben.
 
 ###### Art. 74 Vollzug
 
@@ -701,7 +682,43 @@ nGS 42–112
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 42–112 | 16.08.2007 | 01.09.2007 |
+| Erlasstitel | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 1, Abs. 1 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 2, Abs. 1 | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 2, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 3, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 4, Abs. 1, b) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 4, Abs. 1, c) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 4, Abs. 1, d) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 4, Abs. 1, e) | eingefügt | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 6, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 10, Abs. 1 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 10, Abs. 1, a) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 10, Abs. 1, b) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 10, Abs. 1, c) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 10, Abs. 1, d) | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 10, Abs. 2 | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 16, Abs. 1, d) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 19 | Artikeltitel geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 19, Abs. 1 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 19, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 28, Abs. 1, a) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 30, Abs. 1 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 30, Abs. 2 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 30, Abs. 3 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 31 | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 39 | Artikeltitel geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 39, Abs. 1, d) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 39, Abs. 3 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 39, Abs. 4 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 46 | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 47 | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 47a | eingefügt | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 49, Abs. 2, h) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 | Art. 56a | eingefügt | 47–40 | 08.12.2011 | *keine Angabe* |
+| Art. 56a | aufgehoben | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 58, Abs. 1, a) | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
+| Art. 72, Abs. 1 | geändert | 2013-012 | 19.06.2013 | 01.09.2013 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -709,19 +726,53 @@ nGS 42–112
 |---|---|---|---|---|
 | 16.08.2007 | 01.09.2007 | Erlass | Grunderlass | 42–112 |
 | 08.12.2011 | *keine Angabe* | Art. 56a | eingefügt | 47–40 |
+| 19.06.2013 | 01.09.2013 | Erlasstitel | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 1, Abs. 1 | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 2, Abs. 1 | aufgehoben | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 2, Abs. 2 | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 3, Abs. 2 | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 4, Abs. 1, b) | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 4, Abs. 1, c) | aufgehoben | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 4, Abs. 1, d) | aufgehoben | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 4, Abs. 1, e) | eingefügt | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 6, Abs. 2 | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 10, Abs. 1 | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 10, Abs. 1, a) | aufgehoben | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 10, Abs. 1, b) | aufgehoben | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 10, Abs. 1, c) | aufgehoben | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 10, Abs. 1, d) | aufgehoben | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 10, Abs. 2 | aufgehoben | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 16, Abs. 1, d) | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 19 | Artikeltitel geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 19, Abs. 1 | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 19, Abs. 2 | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 28, Abs. 1, a) | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 30, Abs. 1 | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 30, Abs. 2 | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 30, Abs. 3 | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 31 | aufgehoben | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 39 | Artikeltitel geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 39, Abs. 1, d) | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 39, Abs. 3 | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 39, Abs. 4 | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 46 | aufgehoben | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 47 | aufgehoben | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 47a | eingefügt | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 49, Abs. 2, h) | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 56a | aufgehoben | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 58, Abs. 1, a) | geändert | 2013-012 |
+| 19.06.2013 | 01.09.2013 | Art. 72, Abs. 1 | geändert | 2013-012 |
 
 [^1]: sGS 216.0.
 [^2]: Von der Regierung genehmigt am 18. September 2007; im Amtsblatt veröffentlicht am 1. Oktober 2007, ABl 2007, 2805 ff.; in Vollzug ab 1. September 2007.
-[^3]: Art. 1 des Gesetzes über die Pädagogische Hochschule des Kantons St.Gallen (sGS 216.0).
+[^3]: Art. 1 GPHSG, sGS 216.0.
 [^4]: sGS 951.1.
-[^5]: Art. 1 ff. und 7 f. des GPHSG, sGS 216.0. Der allgemeine Leistungsauftrag, soweit er sich nicht aus dem Gesetz ergibt, wird vom Kantonsrat erteilt. Der besondere Leistungsauftrag wird von der Regierung erteilt und vom Kantonsrat zur Kenntnis genommen.
-[^6]: sGS 216.0.
-[^7]: sGS 216.0.
-[^8]: Art. 27 des G über die Pädagogische Hochschule des Kantons St.Gallen, sGS 216.0.
+[^5]: Art. 1 ff. und 7 f. GPHSG, sGS 216.0. Der allgemeine Leistungsauftrag, soweit er sich nicht aus dem Gesetz ergibt, wird vom Kantonsrat erteilt. Der besondere Leistungsauftrag wird von der Regierung erteilt und vom Kantonsrat zur Kenntnis genommen.
+[^6]: GPHSG, sGS 216.0.
+[^7]: GPHSG, sGS 216.0.
+[^8]: Art. 27 GPHSG, sGS 216.0.
 [^9]: sGS 951.1
-[^10]: Art. 6 des Reglementes über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren, sGS 230.323).
-[^11]: Art. 7 des Reglementes über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Sekundarstufe I der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren, sGS 230.324).
-[^12]: Leistungsbereiche der Hochschule sind «Ausbildung», «Weiterbildung», «Forschung und Entwicklung» und «Dienstleistungen».
-[^13]: sGS 161.3.
-[^14]: sGS 216.0.
-[^15]: nGS 39–56 (sGS 216.15).
+[^10]: Leistungsbereiche der Hochschule sind «Ausbildung», «Weiterbildung», «Forschung und Entwicklung» und «Dienstleistungen».
+[^11]: sGS 161.3.
+[^12]: sGS 216.0.
+[^13]: nGS 39–56 (sGS 216.15).
