@@ -3,137 +3,192 @@ jurisdiction: "FR"
 number: "821.0.22"
 title: "Verordnung über das Register für das kantonale Programm zur Früherkennung von Brustkrebs durch Mammographie"
 lang: "fr"
-version: "2003-11-01"
-source: "https://www.lexfind.ch/tolv/26358/fr"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/220192/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5765"
 format: "pdf"
 ---
 
 821.0.22
-Ordonnance
-du 3 novembre 2003
+Ordonnance concernant le registre servant au programme
+cantonal de dépistage du cancer du sein réalisé par
+mammographie
+du 03.11.2003 (version entrée en vigueur le 01.09.2013)
 
-concernant le registre servant au programme cantonal de
-dépistage du cancer du sein réalisé par mammographie
-
-Le Conseil d’Etat du canton de Fribourg
-Vu l’ordonnance fédérale du 23 juin 1999 sur la garantie de la qualité des
-programmes de dépistage du cancer du sein réalisé par mammographie ;
-Vu la loi du 16 novembre 1999 sur la santé ;
-Vu la loi du 25 novembre 1994 sur la protection des données (LPrD) ;
-Vu la loi du 23 mai 1986 sur le contrôle des habitants ;
-Vu le règlement du 29 juin 1999 sur la sécurité des données personnelles ;
-Vu le contrat du 3 septembre 2003 entre l’Etat de Fribourg et la Ligue
-fribourgeoise contre le cancer concernant le programme de dépistage
-systématique du cancer du sein ;
+Le Conseil d'Etat du canton de Fribourg
+Vu l'ordonnance fédérale du 23 juin 1999 sur la garantie de la qualité des programmes de dépistage du cancer du sein réalisé par mammographie;
+Vu la loi du 16 novembre 1999 sur la santé;
+Vu la loi du 25 novembre 1994 sur la protection des données (LPrD);
+Vu la loi du 23 mai 1986 sur le contrôle des habitants;
+Vu le règlement du 29 juin 1999 sur la sécurité des données personnelles;
+Vu le contrat du 3 septembre 2003 entre l'Etat de Fribourg et la Ligue fribourgeoise contre le cancer concernant le programme de dépistage systématique du cancer du sein;
 Sur la proposition de la Direction de la santé et des affaires sociales,
 
-Arrête :
+Arrête:
 Art. 1
 Objet
-La présente ordonnance fixe les conditions d’établissement du registre
-servant au programme cantonal de dépistage du cancer du sein réalisé par
-mammographie (ci-après : le registre) et les dispositions à respecter en
-matière de protection des données personnelles.
+1
+La présente ordonnance fixe les conditions d'établissement du registre servant au programme cantonal de dépistage du cancer du sein réalisé par mammographie (ci-après: le registre) et les dispositions à respecter en matière de
+protection des données personnelles.
 Art. 2
-
 But du registre
-
+1
 Le registre a pour but de permettre au plus grand nombre de femmes
 concernées de suivre le programme cantonal de dépistage du cancer du sein
-réalisé par mammographie (ci-après : le programme de dépistage).
-Art. 3
-
-Constitution du registre
-
-1 Les préposé-e-s au contrôle des habitants communiquent, sur requête, au
-
-Service du médecin cantonal la liste des femmes de 50 à 70 ans qui sont
+réalisé par mammographie (ci-après: le programme de dépistage).
 
 1
 
-Dépistage du cancer du sein, registre - O
-
 821.0.22
 
-établies dans le canton. Ils lui annoncent annuellement et sur demande les
-mutations.
-2 Après les avoir vérifiées et au besoin amendées, le Service du médecin
-cantonal fournit régulièrement à la Ligue fribourgeoise contre le cancer (ciaprès : la Ligue) les données personnelles nécessaires à la réalisation du
-programme de dépistage.
-3 La Ligue établit le registre.
+Dépistage du cancer du sein, registre – O
+
+Art. 3
+Constitution du registre
+1
+Le Service de la population et des migrants communique à la Ligue fribourgeoise contre le cancer (ci-après: la Ligue) la liste des femmes concernées par
+le programme de dépistage, dans le cadre de l'autorisation d'accès aux données de la plate-forme FRI-PERS.
+2
+…
+3
+La Ligue établit le registre.
 Art. 4
-
 Contenu du registre
-
-Le registre contient :
-a) les noms (d’alliance et de jeune fille) et prénom, la date de naissance et
-l'adresse des femmes invitées à suivre le programme de dépistage ;
+1
+Le registre contient:
+a) les noms (d'alliance et de jeune fille) et prénom, la date de naissance, la
+nationalité et l'adresse des femmes invitées à suivre le programme de
+dépistage;
 b) le dossier médical des femmes participant au programme de dépistage,
-comprenant les éléments en relation avec les mammographies, à savoir :
+comprenant les éléments en relation avec les mammographies, à savoir:
 le consentement des personnes concernées, les éléments anamnestiques
-liés à l’examen effectué, les résultats de la mammographie et des
-éventuelles analyses complémentaires, les soins proposés et ceux qui
-sont effectivement prodigués.
+liés à l'examen effectué, les résultats de la mammographie et des éventuelles analyses complémentaires, les soins proposés et ceux qui sont
+effectivement prodigués.
 Art. 5
-
-Protection des données personnelles
-a) Collecte
-1 Les données personnelles énumérées à l’article 4 let. a sont collectées
-exclusivement auprès des contrôles des habitants.
-2 Les autres données personnelles sont collectées exclusivement auprès des
-femmes concernées et, si nécessaire, auprès de leur médecin traitant avec
-leur consentement.
+Protection des données personnelles – Collecte
+1
+Les données personnelles mentionnées à l'article 4 let. a sont collectées
+conformément à l'autorisation d'accès aux données de la plate-forme FRIPERS.
+2
+Les autres données personnelles sont collectées exclusivement auprès des
+femmes concernées et, si nécessaire, auprès de leur médecin traitant avec leur
+consentement.
 Art. 6
-
-b) Exploitation
-
-1 Les données personnelles ne peuvent être exploitées que dans le but du
-
-programme de dépistage.
-2 Les données personnelles relatives aux femmes concernées qui ne suivent
-
-pas le programme de dépistage sont exploitées conformément aux
-instructions émises par la Direction de la santé et des affaires sociales (ciaprès : la Direction).
+Protection des données personnelles – Exploitation
+1
+Les données personnelles ne peuvent être exploitées que dans le but du programme de dépistage.
+2
+Les données personnelles relatives aux femmes concernées qui ne suivent
+pas le programme de dépistage sont exploitées conformément aux instructions émises par la Direction de la santé et des affaires sociales (ci-après: la
+Direction).
 Art. 7
-c) Droit d’accès
-Seul le personnel de la Ligue chargé de la réalisation du programme de
-dépistage a accès aux données personnelles contenues dans le registre.
-
+Protection des données personnelles – Droit d'accès
+1
+Seul le personnel de la Ligue chargé de la réalisation du programme de dépistage a accès aux données personnelles contenues dans le registre.
 2
 
-Dépistage du cancer du sein, registre - O
-
-Art. 8
-
 821.0.22
 
-d) Sécurité
+Dépistage du cancer du sein, registre – O
 
+Art. 8
+Protection des données personnelles – Sécurité
+1
 Les personnes appelées à traiter des données personnelles sont responsables
 de leur sécurité. Elles prennent à cet effet toutes les mesures utiles.
 Art. 9
 
-e) Traitement à des fins scientifiques et statistiques
-
-Le traitement des données personnelles à des fins scientifiques et
-statistiques est autorisé dans la mesure où le principe d’anonymisation est
-respecté.
+Protection des données personnelles – Traitement à des fins
+scientifiques et statistiques
+1
+Le traitement des données personnelles à des fins scientifiques et statistiques est autorisé dans la mesure où le principe d'anonymisation est respecté.
 Art. 10
 
-f) Conservation et destruction
-
-1 Les données personnelles sont conservées durant dix ans à compter du
-
-dernier acte accompli dans le cadre du programme de dépistage. Passé ce
-délai, elles sont détruites.
-2 La destruction des données personnelles se fait sous le contrôle de la
-Direction.
+Protection des données personnelles – Conservation et destruction
+1
+Les données personnelles sont conservées durant dix ans à compter du dernier acte accompli dans le cadre du programme de dépistage. Passé ce délai,
+elles sont détruites.
+2
+La destruction des données personnelles se fait sous le contrôle de la Direction.
 Art. 11
-
 Entrée en vigueur
-
+1
 Cette ordonnance entre en vigueur avec effet rétroactif au 1er novembre
 2003.
 
 3
+
+821.0.22
+
+Dépistage du cancer du sein, registre – O
+Tableau des modifications – Par date d'adoption
+Adoption
+
+Elément touché
+
+03.11.2003
+20.08.2013
+20.08.2013
+20.08.2013
+
+Acte
+Art. 3
+Art. 4
+Art. 5
+
+Type de
+modification
+acte de base
+modifié
+modifié
+modifié
+
+Entrée en
+vigueur
+01.11.2003
+01.09.2013
+01.09.2013
+01.09.2013
+
+Source (ROF depuis 2002)
+
+Entrée en
+vigueur
+01.11.2003
+01.09.2013
+01.09.2013
+01.09.2013
+
+Source (ROF depuis 2002)
+
+2003_153
+2013_064
+2013_064
+2013_064
+
+Tableau des modifications – Par article
+Elément touché
+Acte
+Art. 3
+Art. 4
+Art. 5
+
+Type de
+modification
+acte de base
+modifié
+modifié
+modifié
+
+Adoption
+03.11.2003
+20.08.2013
+20.08.2013
+20.08.2013
+
+4
+
+2003_153
+2013_064
+2013_064
+2013_064
