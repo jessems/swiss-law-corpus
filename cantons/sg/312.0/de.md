@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "312.0"
 title: "Verordnung über die Ausübung der medizinischen Berufe"
 lang: "de"
-version: "2011-09-01"
-source: "https://www.lexfind.ch/tolv/70316/de"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/185360/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13885"
 format: "pdf"
 ---
@@ -30,8 +30,6 @@ Art. 1
 
 Geltungsbereich
 
-1
-
 Dieser Erlass regelt:
 a) die Ausübung der medizinischen Berufe;
 b) die Berufspflichten;
@@ -41,13 +39,15 @@ d) die Übertragung von Befugnissen auf:
 2. die Kantonszahnärztin oder den Kantonszahnarzt;
 3. die Kantonsapothekerin oder den Kantonsapotheker;
 4. die Kantonstierärztin oder den Kantonstierarzt.
+1
+
 Art. 2
 
 Vollzugsbehörde
 
+Das Gesundheitsdepartement ist Vollzugsbehörde, soweit dieser Erlass nichts
+anderes bestimmt.
 1
-
-Das Gesundheitsdepartement ist Vollzugsbehörde, soweit dieser Erlass nichts anderes bestimmt.
 
 1
 2
@@ -55,25 +55,24 @@ Das Gesundheitsdepartement ist Vollzugsbehörde, soweit dieser Erlass nichts and
 
 SR 811.11.
 sGS 311.1.
-Abgekürzt VMB. Im Amtsblatt veröffentlicht am 8. August 2011, ABl 2011, 1981 ff.; in Vollzug ab 1. September 2011.
+Abgekürzt VMB. Im Amtsblatt veröffentlicht am 8. August 2011, ABl 2011, 1981 ff.; in
+Vollzug ab 1. September 2011.
 
 nGS 46–90
 
 312.0
-2
-
 Es ist insbesondere befugt, unangemeldete Kontrollen und Inspektionen durchzuführen oder durchführen zu lassen, Beweismittel zu erheben, unbefugte Praxen
 zu schliessen sowie die Beseitigung unerlaubter Behandlungs- und Auskündungsmittel zu veranlassen.
-3
+2
 
 Den Beauftragten der Vollzugsbehörde wird der unbeschränkte Zutritt zu den
 Praxis- und Geschäftsräumen gewährt.
+3
+
 Art. 3
 
 Medizinische Berufe
 a) Arten
-
-1
 
 Medizinische Berufe üben aus:
 a) Ärztinnen und Ärzte;
@@ -81,6 +80,8 @@ b) Zahnärztinnen und Zahnärzte;
 c) Chiropraktorinnen und Chiropraktoren;
 d) Apothekerinnen und Apotheker;
 e) Tierärztinnen und Tierärzte.
+1
+
 2
 
 Wer einen medizinischen Beruf ausübt, ist Medizinalperson.
@@ -89,16 +90,15 @@ Art. 4
 
 b) Berufsausübung
 
-1
-
 Wer einen medizinischen Beruf:
 a) im eigenen Namen und auf eigene Rechnung ausübt, ist selbständig tätig;
 b) im Namen und auf Rechnung einer Drittperson ausübt, ist unselbständig tätig.
-2
+1
 
 Unter Aufsicht tätig ist, wer unter fachlicher Verantwortung und Aufsicht einer
 Person handelt, welche die Voraussetzungen für die selbständige Berufsausübung
 im entsprechenden Fachbereich erfüllt.
+2
 
 II. Bewilligung
 Art. 5
@@ -111,34 +111,31 @@ a) Grundsatz
 
 Wer einen medizinischen Beruf ausübt, bedarf der Bewilligung. 4
 
-2
-
 Bewilligungen können mit Einschränkungen fachlicher, zeitlicher und räumlicher Art sowie mit Bedingungen und Auflagen verbunden werden.
+2
 
 4
 
 2
 
-Art. 44GesG, sGS 311.1.
+Art. 44 GesG, sGS 311.1.
 
 312.0
 Art. 6
 
 b) Ausnahme
 
-1
-
 Keiner Bewilligung bedarf, wer:
 a) in öffentlichen Einrichtungen tätig ist;
 b) in Einrichtungen nach Art. 5 der Verordnung über den Betrieb privater Einrichtungen der Gesundheitspflege vom 21. Juni 20115 tätig ist.
+1
+
 Art. 7
 1
 
 Gesuch
 
 Das Gesuch um Erteilung der Bewilligung ist der Vollzugsbehörde einzureichen.
-
-2
 
 Es enthält:
 a) Angaben über Ausbildung und Berufserfahrung;
@@ -150,31 +147,34 @@ d) eine aktuelle Bescheinigung der Aufsichtsbehörde am letzten Arbeitsort oder
 der letzten Arbeitgeberin oder des letzten Arbeitgebers, dass kein Fehlverhalten aktenkundig ist;
 e) Unterlagen über eine ausreichende Berufshaftpflichtversicherung oder über
 andere, gleichwertige Sicherheiten.
-3
+2
 
 Die Vollzugsbehörde kann weitere Unterlagen verlangen, wie Nachweise über
 eine gute gesundheitliche Verfassung und ausreichende Sprachkenntnisse.
+3
+
 Art. 8
 
 Zeitlich begrenzte Tätigkeit
 
+Wer eine ausserkantonale oder ausländische Bewilligung zur Berufsausübung
+besitzt und den Beruf nach Art. 35 des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 20066 während
+höchstens 90 Arbeitstagen je Kalenderjahr im Kanton St.Gallen selbständig auszuüben beabsichtigt, erstattet der Volllzugsbehörde rechtzeitig vor Aufnahme der
+Tätigkeit schriftlich Meldung.
 1
 
-Wer eine ausserkantonale oder ausländische Bewilligung zur Berufsausübung besitzt und den Beruf nach Art. 35 des Bundesgesetzes über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG) vom 23. Juni 20066 während höchstens 90 Arbeitstagen je Kalenderjahr im Kanton St.Gallen selbständig auszuüben
-beabsichtigt, erstattet der Volllzugsbehörde rechtzeitig vor Aufnahme der Tätigkeit schriftlich Meldung.
 2
 
 Der Meldung werden die Unterlagen nach Art. 7 Abs. 2 dieses Erlasses beigelegt.
 
-3
-
 Die Vollzugsbehörde bescheinigt das Vorliegen der Voraussetzungen für die zeitlich begrenzte selbständige Berufsausübung.
+3
 
 5
 6
 
 sGS 325.11.
-SR 811.11.
+SR 811.11
 
 3
 
@@ -183,18 +183,17 @@ Art. 9
 
 Berufsausübung nach vollendetem 70. Altersjahr
 
-1
-
 Wer das 70. Altersjahr vollendet hat und den medizinischen Beruf weiterhin ausüben möchte, reicht der Vollzugsbehörde bei Erreichen der Altersgrenze und danach alle drei Jahre einen durch eine Amtsärztin oder einen Amtsarzt erstellten
 Nachweis der physischen und psychischen Gesundheit ein.
+1
+
 Art. 10
 
 Mitteilungspflicht
 
-1
-
 Wer seine berufliche Tätigkeit aufnimmt, verlegt oder aufgibt, teilt die Änderung
 innert 30 Tagen nach deren Eintritt der Vollzugsbehörde mit.
+1
 
 III. Berufsausübung
 1. Allgemeine Bestimmungen
@@ -205,47 +204,47 @@ Art. 11
 
 Grundsatz
 
-1
-
 Wer einen medizinischen Beruf ausübt:
 a) hält sich an die anerkannten Grundsätze des Berufs und der Ethik;
 b) beachtet die berufsspezifischen Sorgfaltspflichten;
 c) handelt nach den Regeln der Fachkunde.
+1
+
 Art. 12
 
 Auskündungen
 
+Auskündungen einschliesslich der Verwendung akademischer Titel weisen keinen rechtswidrigen Inhalt auf, sind nicht aufdringlich und geben zu keinen Täuschungen Anlass.
 1
 
-Auskündungen einschliesslich der Verwendung akademischer Titel weisen keinen rechtswidrigen Inhalt auf, sind nicht aufdringlich und geben zu keinen Täuschungen Anlass.
+Die Verwendung von Bezeichnungen, die auf die Mitgliedschaft in einer Standesorganisation hinweisen, setzt eine bestehende Mitgliedschaft voraus.
 2
 
-Die Verwendung von Bezeichnungen, die auf die Mitgliedschaft in einer Standesorganisation hinweisen, setzt eine bestehende Mitgliedschaft voraus.
 Art. 13
 
 Notfalldienst
 
-1
-
 Wer einen medizinischen Beruf ausübt, beteiligt sich am Notfalldienst ihrer oder
 seiner Standesorganisation.
-2
+1
 
 Die Standesorganisation regelt den Notfalldienst durch Reglement und legt dieses der Vollzugsbehörde zur Kenntnis vor.
+2
+
 Art. 14
-1
 
 Krankengeschichte
 a) Führung
 
 Ärztin und Arzt, Zahnärztin und Zahnarzt sowie Chiropraktorin und Chiropraktor führen über ihre Patientinnen und Patienten eine Krankengeschichte.
+1
 
 4
 
 312.0
+Die Krankengeschichte gibt Auskunft über Diagnose, Behandlung und verordnete Heilmittel.
 2
 
-Die Krankengeschichte gibt Auskunft über Diagnose, Behandlung und verordnete Heilmittel.
 Art. 15
 1
 
@@ -253,10 +252,10 @@ b) Aufbewahrung
 
 Die Krankengeschichte wird während wenigstens zehn Jahren aufbewahrt.
 
-2
-
 Die Vollzugsbehörde kann in begründeten Fällen die amtliche Aufbewahrung
 verfügen.
+2
+
 3
 
 Die Medizinalperson trägt die Kosten der amtlichen Aufbewahrung.
@@ -270,15 +269,13 @@ Art. 16
 
 Gutachten und Untersuchungen
 
-1
-
 Ärztin und Arzt lehnen den Auftrag einer Behörde zur Ausarbeitung von Gutachten und zur Durchführung von Untersuchungen ausschliesslich aus wichtigen
 Gründen ab.
+1
+
 Art. 17
 
 Meldepflicht
-
-1
 
 Ärztin und Arzt melden unverzüglich:7
 a) der Polizei aussergewöhnliche Todesfälle;
@@ -287,6 +284,8 @@ b) der Kantonsärztin oder dem Kantonsarzt:
 Verordnung über die Meldung übertragbarer Krankheiten des Menschen
 (Melde-Verordnung) vom 13. Januar 1999;8
 2. weitere Feststellungen von besonderem gesundheitspolizeilichem Interesse.
+1
+
 b)Zahnärztin und Zahnarzt
 Art. 18
 
@@ -294,10 +293,9 @@ Art. 18
 
 Allgemeinnarkosen
 
-1
-
 Zahnärztin und Zahnarzt ziehen für Allgemeinnarkosen eine Ärztin oder einen
 Arzt bei.
+1
 
 7
 8
@@ -315,11 +313,11 @@ Art. 19
 
 Aufhebung der Schweigepflicht
 
+Die Vollzugsbehörde erteilt die Entbindung von der Schweigepflicht. Art. 321 des
+Schweizerischen Strafgesetzbuches vom 21. Dezember 19379 wird sachgemäss
+angewendet.
 1
 
-Die Vollzugsbehörde erteilt die Entbindung von der Schweigepflicht. Art. 321
-des Schweizerischen Strafgesetzbuches vom 21. Dezember 19379 wird sachgemäss
-angewendet.
 d) Apothekerin und Apotheker
 Art. 20
 
@@ -327,10 +325,9 @@ Art. 20
 
 Berufsausübung
 
-1
-
 Die Berufsausübung der Apothekerin und des Apothekers richtet sich nach den
 Bestimmungen der Heilmittelverordnung vom 21. Juni 2011.10
+1
 
 IV. Stellvertretung und Assistenz
 1. Tätigkeit
@@ -341,25 +338,24 @@ Art. 21
 
 Stellvertretung
 
+Die Stellvertreterin oder der Stellvertreter übt die gleiche fachliche Verantwortlichkeit aus wie die vertretene Medizinalperson.
 1
 
-Die Stellvertreterin oder der Stellvertreter übt die gleiche fachliche Verantwortlichkeit aus wie die vertretene Medizinalperson.
 Art. 22
 
 Assistenz
 
-1
-
 Die Assistentin oder der Assistent steht unter der fachlichen Verantwortung und
 Aufsicht der Medizinalperson, welche die Voraussetzung zur selbständigen Berufsausübung erfüllt.
-2
+1
 
 Die aufsichtspflichtige Medizinalperson überträgt ausschliesslich Verrichtungen,
 zu deren Ausführung sie selbst berechtigt ist und die nicht ihre persönliche Berufsausübung erfordern.
-3
+2
 
 Sie überwacht die Assistenztätigkeit und stellt sicher, dass die Assistentin oder
 der Assistent die übertragenen Aufgaben beherrscht.
+3
 
 9
 10
@@ -377,14 +373,12 @@ Art. 23
 
 Grundsatz
 
+Wer einen medizinischen Beruf ausübt und eine Stellvertreterin oder einen Stellvertreter oder eine Assistentin oder einen Assistenten beschäftigt, bedarf der Bewilligung, soweit nachfolgend nichts anderes bestimmt ist.
 1
 
-Wer einen medizinischen Beruf ausübt und eine Stellvertreterin oder einen Stellvertreter oder eine Assistentin oder einen Assistenten beschäftigt, bedarf der Bewilligung, soweit nachfolgend nichts anderes bestimmt ist.
 Art. 24
 
 Zuständigkeit
-
-1
 
 Die Bewilligung erteilt:
 a) die Kantonsärztin oder der Kantonsarzt für Stellvertretung und Assistenz von
@@ -395,34 +389,36 @@ c) die Kantonszahnärztin oder der Kantonszahnarzt für Stellvertretung und
 Assistenz von Zahnärztinnen und Zahnärzten;
 d) die Kantonstierärztin oder der Kantonstierarzt für Stellvertretung und
 Assistenz von Tierärztinnen und Tierärzten.
+1
+
 Art. 25
 
 Voraussetzungen
 a) Stellvertretung
 
-1
-
 Medizinalpersonen wird die Bewilligung für die Stellvertretung erteilt, wenn die
 Stellvertreterin oder der Stellvertreter die Voraussetzungen für die selbständige
 Berufsausübung erfüllt.
-2
+1
 
 Der Tierärztin oder dem Tierarzt wird die Bewilligung für die Stellvertretung erteilt, wenn die Stellvertreterin oder der Stellvertreter ein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt.
+2
+
 Art. 26
 
 b) Assistenz
-
-1
 
 Der Ärztin und dem Arzt sowie der Chiropraktorin und dem Chiropraktor wird
 die Bewilligung für die Assistenz erteilt, wenn die Assistentin oder der Assistent
 ein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt und sich im
 entsprechenden Fachbereich in Weiterbildung befindet.
-2
+1
 
 Der Zahnärztin und dem Zahnarzt sowie der Tierärztin und dem Tierarzt wird
 die Bewilligung für die Assistenz erteilt, wenn die Assistentin oder der Assistent
 ein eidgenössisches oder eidgenössisch anerkanntes Diplom besitzt.
+2
+
 3
 
 Die Bewilligung wird befristet.
@@ -435,16 +431,12 @@ Für jede Vollzeitstelle werden höchstens zwei Assistenzstellen bewilligt.
 
 312.0
 Art. 27
-1
 
 Verweigerung und Entzug
 
 Die Bewilligung für die Stellvertretung und für die Assistenz kann verweigert
 oder entzogen werden, wenn wiederholt oder in schwerer Weise Aufsichtspflichten gegenüber Assistentinnen und Assistenten verletzt werden oder gegen Vorschriften dieser Verordnung oder übergeordneter Erlasse verstossen wird.
-
-8
-
-312.0
+1
 
 V. Schlussbestimmungen
 Art. 28
@@ -487,23 +479,6 @@ Art. 37
 
 20
 
-Art. 38
-
-Aufhebung bisherigen Rechts
-
-(5.)
-
-1
-
-Die Verordnung über die Ausübung der medizinischen Berufe vom 10. November 198121 wird aufgehoben.
-Art. 39
-
-Übergangsbestimmung
-
-1
-
-Die vor Vollzugsbeginn dieses Erlasses erteilten Bewilligungen gelten bis zu deren Ablauf.
-
 11
 12
 13
@@ -514,7 +489,8 @@ Die vor Vollzugsbeginn dieses Erlasses erteilten Bewilligungen gelten bis zu der
 18
 19
 20
-21
+
+8
 
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
@@ -526,11 +502,24 @@ Die vor Vollzugsbeginn dieses Erlasses erteilten Bewilligungen gelten bis zu der
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
 Änderungen bisherigen Rechts werden nicht aufgeführt.
-nGS 27–49 (sGS 312.0).
 
-9
+(5.)
 
 312.0
+Art. 38
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung über die Ausübung der medizinischen Berufe vom 10. November 198121 wird aufgehoben.
+1
+
+Art. 39
+
+Übergangsbestimmung
+
+Die vor Vollzugsbeginn dieses Erlasses erteilten Bewilligungen gelten bis zu deren Ablauf.
+1
+
 Art. 40
 1
 
@@ -538,7 +527,11 @@ Vollzugsbeginn
 
 Dieser Erlass wird ab 1. September 2011 angewendet.
 
-10
+21
+
+nGS 27–49 (sGS 312.0).
+
+9
 
 312.0
 
@@ -562,10 +555,10 @@ Erlassdatum Vollzugsbeginn Bestimmung
 01.09.2011
 Erlass
 
+10
+
 Änderungstyp
 Grunderlass
 
 nGS-Fundstelle
 46–90
-
-11
