@@ -4,8 +4,8 @@ sr: "531.215.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004"
 title: "Ordinanza del 6 luglio 1983 concernente la costituzione di scorte obbligatorie di medicamenti"
 lang: "it"
-version: "2004-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20040401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20040401-it-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1983/1004_1004_1004/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-1983-1004_1004_1004-20130901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ obbligatorie di medicamenti1
 
 531.215.31
 
-del 6 luglio 1983 (Stato 16 marzo 2004)
+del 6 luglio 1983 (Stato 1° settembre 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 8, 27, 52, 55 e 57 della legge dell’8 ottobre 19822
@@ -37,13 +37,15 @@ prima volta merci in circolazione
 volta merci in circolazione all’interno del Paese, conformemente all’allegato, come
 rappresentante di una ditta commerciale o produttore importando dette merci o
 trasformandole.
-2 Detta persona è allora tenuta a concludere con l’Ufficio federale dell’approvvigionamento economico del Paese (UFAE) un contratto per la costituzione di scorte
+2 Detta persona è allora tenuta a concludere con l’Ufficio federale dell’approvvigio-
+
+namento economico del Paese (UFAE) un contratto per la costituzione di scorte
 obbligatorie (art. 8 cpv. 5 LAP). L’UFAE può esentare una persona da questo obbligo a condizione che essa si impegni per scritto a fornire prestazioni finanziarie
 identiche a quelle risultanti dalla conclusione di un contratto propriamente detto per
 la costituzione di scorte obbligatorie.
-3 La persona tenuta alla costituzione di scorte obbligatorie deve costituire, sul territo-
+3 La persona tenuta alla costituzione di scorte obbligatorie deve costituire, sul terri-
 
-rio doganale svizzero e per tutta la durata del contratto, una scorta obbligatoria di
+torio doganale svizzero e per tutta la durata del contratto, una scorta obbligatoria di
 merci secondo il capoverso 1.
 4 Sono considerati territorio nazionale svizzero, oltre al territorio nazionale svizzero
 
@@ -70,25 +72,26 @@ Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 200
 531.215.31
 Art. 36
 
-Difesa economica
+Approvvigionamento economico
 
 Obblighi di dichiarare
 
 1 La persona che mette in circolazione per la prima volta merci secondo il capover-
 
-so 1 deve informare spontaneamente e senza indugio l’Ufficio fiduciario dei proprietari di scorte obbligatorie di agenti terapeutici (UFAT).
+so 1 deve informare spontaneamente e senza indugio l’Ufficio fiduciario dei proprietari di scorte obbligatorie di agenti terapeutici (UFAT)7.
 2 Qualsiasi persona tenuta alla costituzione di scorte obbligatorie deve dichiarare
 
-periodicamente all’UFAT, secondo le istruzione dell’UFAE, il tipo e la quantità di
+periodicamente all’UFAT8, secondo le istruzione dell’UFAE, il tipo e la quantità di
 merci che mette in circolazione.
-3 L’UFAT informa l’UFAE sul contenuto di queste dichiarazioni quando si tratta di
+3 L’UFAT9 informa l’UFAE sul contenuto di queste dichiarazioni quando si tratta di
 
-concludere, di modificare o di disdire un contratto per la costituzione di scorte obbligatorie.
-Art. 47
+concludere, di modificare o di disdire un contratto per la costituzione di scorte
+obbligatorie.
+Art. 410
 
 Costatazione dell’obbligo di costituire scorte
 
-1 Nel caso di una controversia, l’UFAE, basandosi sulle dichiarazioni dell’UFAT,
+1 Nel caso di una controversia, l’UFAE, basandosi sulle dichiarazioni dell’UFAT11,
 
 fissa in una decisione destinata alla persona che mette per la prima volta in circolazione le merci di cui nell’articolo 1:
 a.
@@ -108,26 +111,44 @@ la soppressione dell’obbligo di costituire una scorta obbligatoria.
 
 peutici trasmettono in modo adeguato all’UFAE le informazioni necessarie
 sull’importazione di merci secondo l’articolo 1.
-Art. 58
+Art. 512
 
 Contratto sulla costituzione di scorte obbligatorie
 
 Le modalità della costituzione di scorte obbligatorie sono disciplinate da contratti di
 tenore uniforme conclusi tra l’UFAE e i proprietari di scorte obbligatorie
-Art. 69
-
-Volume e qualità delle scorte obbligatorie
-
-Dopo aver consultato gli ambienti economici interessati, il Dipartimento federale
-dell’economia (DFE) determina:
 
 6
 7
 8
 9
+10
+11
+12
 
 2
 
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1361).
+Oggi: Helvecura società cooperativa (Helvecura)
+Oggi: Helvecura
+Oggi: Helvecura
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1361).
+Oggi: Helvecura
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1361).
+
+Scorte obbligatorie di medicamenti
+
+Art. 613
+
+531.215.31
+
+Volume e qualità delle scorte obbligatorie
+
+Dopo aver consultato gli ambienti economici interessati, il Dipartimento federale
+dell’economia, della formazione e della ricerca (DEFR)14 determina:
 a.
 
 le merci di cui nell’allegato che devono essere oggetto di scorte obbligatorie;
@@ -136,57 +157,53 @@ b.
 
 il volume e la qualità delle scorte obbligatorie nonché gli elementi che permettono di calcolare l’entità delle scorte obbligatorie dei singoli proprietari.
 
-Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
-(RU 2004 1361).
-Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
-(RU 2004 1361).
-Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
-(RU 2004 1361).
-Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
-(RU 2004 1361).
-
-Scorte obbligatorie di medicamenti
-
-Art. 710
-
-531.215.31
+Art. 715
 
 Dichiarazioni periodiche
 
 Il proprietario di una scorta obbligatoria è tenuto, conformemente alle istruzioni
 dell’UFAE, a dichiarare periodicamente la totalità delle sue scorte (scorte obbligatorie e scorte costituite volontariamente) di merci di cui nell’allegato.
-Art. 811
+Art. 816
 
 Controlli
 
-1 Per costatare l’obbligo di costituire scorte, l’UFAE può in ogni momento esaminare
+1 Per costatare l’obbligo di costituire scorte, l’UFAE può in ogni momento esamina-
 
-e controllare i documenti commerciali delle ditte e aziende, i loro locali, i siti, i
+re e controllare i documenti commerciali delle ditte e aziende, i loro locali, i siti, i
 depositi, i sili e i mezzi di trasporto.
-2 L’UFAE può incaricare l’UFAT o terzi di esaminare le condizioni della costituzio-
+2 L’UFAE può incaricare l’UFAT17 o terzi di esaminare le condizioni della costituzione di scorte obbligatorie e conferire loro i diritti relativi.
 
-ne di scorte obbligatorie e conferire loro i diritti relativi.
 Art. 9
 
 Disposizioni finali
 
-1 L’UFAE è incaricato dell’esecuzione della presente ordinanza. Il DFE può modifi-
+1 L’UFAE è incaricato dell’esecuzione della presente ordinanza. Il DEFR può modi-
 
-care l’allegato dopo aver consultato gli ambienti economici interessati.12
-2 Il decreto del Consiglio federale del 30 dicembre 197013 sulla costituzione di scorte
+ficare l’allegato dopo aver consultato gli ambienti economici interessati.18
+2 Il decreto del Consiglio federale del 30 dicembre 197019 sulla costituzione di
 
-di antibiotici è abrogato.
+scorte di antibiotici è abrogato.
 3 La presente ordinanza entra in vigore il 1° settembre 1983.
 
-10
-11
-12
 13
+14
+
+15
+16
+17
+18
+19
 
 Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
 (RU 2004 1361).
+La designazione dell’unità amministrativa è adattata in applicazione
+dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1),
+con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
 (RU 2004 1361).
+Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
+(RU 2004 1361).
+Oggi: Helvecura
 Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004
 (RU 2004 1361).
 [RU 1970 1676, 1975 1035]
@@ -195,39 +212,32 @@ Nuovo testo giusta il n. I dell’O del 18 feb. 2004, in vigore dal 1° apr. 200
 
 531.215.31
 
-Difesa economica
+Approvvigionamento economico
 
-Allegato14
+Allegato20
 (art. 1)
 
-Lista delle merci
+Elenco delle merci
 1. Antibiotici
-Voci di tariffa15
-
 Designazione della merce
+Voce di tariffa21 o sistema di
+Classificazione Anatomico Terapeutico
+e Chimico (codice ATC22)
 
-ex
+ex 2309.9089, 9090
 
-2309.9089, 9090
+antibiotici e preparati con effetti antibiotici
+per l’alimentazione degli animali
 
-antibiotici e preparati con effetti antibiotici per
-l’alimentazione degli animali
-
-ex
-
-2933.4900
-
-sostanze con effetti antibiotici
-
-ex
-
-2933.5920, 9910
+ex 2933.4900
 
 sostanze con effetti antibiotici
 
-ex
+ex 2933.5920, 9910
 
-2934.9920
+sostanze con effetti antibiotici
+
+ex 2934.9920
 
 sostanze con effetti antibiotici
 
@@ -235,36 +245,116 @@ sostanze con effetti antibiotici
 
 antibiotici
 
-ex
-
-3003.1000/2000
+ex 3003.1000/2000
 
 medicamenti contenenti antibiotici e medicamenti con
-effetti antibiotici (puri o
+effetti antibiotici, anche per la medicina veterinaria
+(puri)
 
-ex
+ex 3004.1000/2000
 
-3004.1000/2000
+medicamenti contenenti antibiotici e medicamenti con
+effetti antibiotici, anche per la medicina veterinaria
+(mescolati con altre sostanze medicinali)
 
-mescolati con altre sostanze medicinali), anche per la
-medicina veterinaria.
+J04A
+
+medicamenti per il trattamento della tubercolosi
 
 2. Virostatici
-Codice ATC16
+Codice ATC
 
 Designazione della merce
 
 J05AH
 
-Inibitori della neuramidasi
+inibitori della neuramidasi
 
-14
-15
-16
+20
+21
+22
 
 4
 
-Introdotto dal n. II 3 dell’O del 17 ott. 2001 (RU 2001 3294). Nuovo testo giusta il n. II
-dell’O del 18 feb. 2004, in vigore dal 1° apr. 2004 (RU 2004 1361).
-Vedi RS 632.10 allegato
-Anatomic Therapeutic, Chemical Classification Code (ATC).
+Introdotto dal n. II 3 dell’O del 17 ott. 2001 (RU 2001 3294). Nuovo testo giusta il n. I
+dell’O del DEFR del 22 mag. 2013, in vigore dal 1° set. 2013 (RU 2013 1633).
+RS 632.10, allegato
+Il sistema di Classificazione Anatomico Terapeutico e Chimico (codice ATC) può essere
+consultato, nella sua versione inglese, all’indirizzo www.whocc.no > ATC/DDD Index.
+
+Scorte obbligatorie di medicamenti
+
+531.215.31
+
+3. Analgesici e oppiacei potenti
+Codice ATC
+
+Designazione della merce
+
+N02AA01
+
+morfina
+
+N02AA03
+
+idromorfone
+
+N02AA04
+
+nicomorfina
+
+N02AA05
+
+ossicodone
+
+N02AA51
+
+morfina, combinazioni
+
+N02AA55
+
+ossicodone, combinazioni
+
+N02AB02
+
+petidina
+
+N02AB03
+
+fentanile
+
+N02AB52
+
+petidina, combinazioni senza psicofarmaci
+
+N02AB72
+
+petidina, combinazioni con psicofarmaci
+
+N02AC52
+
+metadone, combinazioni senza psicofarmaci
+
+N02AG01
+
+morfina e spasmolitici
+
+N02AG03
+
+petidina e spasmolitici
+
+N02AG04
+
+idromorfone e spasmolitici
+
+N07BC02
+
+metadone
+
+5
+
+531.215.31
+
+6
+
+Approvvigionamento economico
