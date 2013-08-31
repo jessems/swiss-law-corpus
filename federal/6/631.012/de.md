@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Verordnung des EFD vom 4. April 2007 über Zollerleichterungen für Waren je nach Verwendungszweck (Zollerleichterungsverordnung, ZEV)"
 short: "ZEV"
 lang: "de"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130801-de-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20130901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ je nach Verwendungszweck
 631.012
 
 (Zollerleichterungsverordnung, ZEV)
-vom 4. April 2007 (Stand am 1. August 2013)
+vom 4. April 2007 (Stand am 1. September 2013)
 
 Das Eidgenössische Finanzdepartement (EFD),
 gestützt auf die Artikel 14 Absätze 1 Buchstabe b, 2 und 5 des Zollgesetzes
@@ -68,7 +68,6 @@ SR 632.10
 1
 
 631.012
-
 d.
 
 Zollordnung im Allgemeinen
@@ -669,22 +668,19 @@ medizinischen Zwecken
 
 0201.
 
-10 90
-91 90
-
-Tiere der Schweinegattung, lebend
-
-Zugeschnittene Rindsbinden, ausge30 99 beint, frisch oder gekühlt
-0202.
-Zugeschnittene Rindsbinden, ausge30 99 beint, gefroren
 14
 
 15
 
 10
 
-zur Herstellung von
-Trockenfleisch
+10 90
+91 90
+
+Tiere der Schweinegattung, lebend
+
+Zugeschnittene Rindsbinden, ausge30 99 beint, frisch oder gekühlt
+
 zur Herstellung von
 Trockenfleisch
 
@@ -693,7 +689,6 @@ Fr. je 100 kg
 brutto
 
 10.—
-1190.––
 1190.––
 
 Bereinigt gemäss Ziff. I der V des EFD vom 29. Mai 2007 (AS 2007 2691), Ziff. I der V
@@ -732,8 +727,9 @@ der V des EFD vom 21. Sept. 2012 (AS 2012 5273), der V der OZD vom 26. Sept. 201
 (AS 2012 5419), vom 28. Nov. 2012 (AS 2012 6799), der V des EFD vom 9. Nov. 2012
 (AS 2012 6289), der V der OZD vom 19. Dez. 2012 (AS 2013 25), vom 25. Jan. 2013
 (AS 2013 393), vom 25. März 2013 (AS 2013 941), vom 24. April 2013 (AS 2013 1251),
-vom 24. Mai 2013 (AS 2013 1539), vom 24. Juni 2013 (AS 2013 2063) und vom 30. Juli
-2013, in Kraft seit 1. Aug. 2013 (AS 2013 2471).
+vom 24. Mai 2013 (AS 2013 1539), vom 24. Juni 2013 (AS 2013 2063), vom 30. Juli
+2013 (AS 2013 2471) und vom 27. Aug. 2013, in Kraft seit 1. Sept. 2013 (AS 2013
+2801).
 SR 632.10 Anhang
 
 631.012
@@ -742,10 +738,12 @@ Zollerleichterungsverordnung
 
 Tarifnummer
 
-0206.
-
 Warenbezeichnung
 
+0202.
+
+Zugeschnittene Rindsbinden, ausge30 99 beint, gefroren
+0206.
 Geniessbare Schlachtnebenprodukte
 22 90 von Tieren der Rindvieh-, Schweine29 90 oder Schafgattung, gefroren
 41 91
@@ -792,6 +790,12 @@ Bruteier
 
 Verwendung
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
+zur Herstellung von
+Trockenfleisch
 zur Herstellung von
 Tierfutter für andere
 als landwirtschaftliche
@@ -806,13 +810,7 @@ Hausgeflügel)
 zur Herstellung von
 Gelatine
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
-––.10
-
-—.10
+1190.––
 
 zur Herstellung von
 Tierfutter für andere
@@ -850,6 +848,10 @@ Produkten
 zur Mastkükenproduktion
 
 50.—
+
+––.10
+
+—.10
 
 —.10
 
@@ -906,6 +908,13 @@ Konfitüre
 zur Herstellung von
 Spirituosen
 
+35.—
+
+zur Herstellung von
+Spirituosen
+
+––.10
+
 0407.
 
 0408.
@@ -955,14 +964,10 @@ Pflaumen (einschliesslich Zwetsch40 12 gen)
 40 92
 40 93
 
-zur Herstellung von
-Spirituosen
-
 Zollansatz
 Fr. je 100 kg
 brutto
 
-35.—
 1.—
 
 1.—
@@ -973,8 +978,6 @@ brutto
 2.—
 3.—
 —.10
-
-––.10
 
 631.012
 
@@ -1158,6 +1161,14 @@ Hirse
 Kanariensaat
 Fonio (Digitaria spp.)
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
+2.—
+2.—
+—.10
+
 zur Herstellung, durch
 Extrusion, von aufgeblähten Paniermehlersatz oder Binde-/ Füllmaterial der
 Tarifnummer 1904.1090
@@ -1165,12 +1176,18 @@ zur Herstellung von
 Erzeugnissen durch
 Aufblähen oder Rösten
 zu Grünschnittzwecken
+
+2.—
+
 zur Herstellung von
 Kaffeesurrogaten
 zur Herstellung von
 Malzextrakten für
 Nahrungsmittel
 zur Gründüngung
+
+2.—
+
 zur Herstellung von
 Popcorn
 zur Herstellung von
@@ -1192,28 +1209,18 @@ zur Herstellung von
 Nahrungsmitteln mit
 Futtermittelanfall
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
-2.—
-2.—
-—.10
-
-2.—
-
 2.—
 frei
-2.—
+
 1.85
 ––.10
 —.50
-––.85
+3.50
 ––.60
 1.50
 frei
 1.50
-6.––
+5.50
 
 631.012
 
@@ -1316,9 +1323,9 @@ Zollansatz
 Fr. je 100 kg
 brutto
 
-6.––
-7.––
-6.––
+5.50
+6.50
+5.50
 20.—
 20.—
 20.—
@@ -1437,7 +1444,7 @@ Futtermittelanfall
 10.—
 10.—
 
-7.60
+6.40
 
 631.012
 
@@ -1921,7 +1928,6 @@ Einzelverkauf genügt nicht.
 1507/
 Pflanzliche Fette und Öle
 1515
-
 1508.
 
 Erdnussöl und seine Fraktionen, auch
@@ -1997,9 +2003,9 @@ Stufen der Raffination:
 Entsäuern, Entfärben,
 Desodorieren.)
 
-1.—
-
 140.20
+
+1.—
 
 139.75
 
@@ -2155,10 +2161,6 @@ Fraktionen des Palmöls
 
 Verwendung
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
 und -fetten
@@ -2180,7 +2182,15 @@ Desodorieren.)
 zur Herstellung von
 Speiseölen und -fetten
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 139.75
+
+140.90
+
+144.90
 
 zur Herstellung von
 Speiseölen und -fetten
@@ -2191,10 +2201,6 @@ zur Herstellung von
 Produkten der Tarifnummer 2104.1000
 
 10.––
-
-140.90
-
-144.90
 
 23
 
@@ -2349,52 +2355,52 @@ Die Zollbegünstigung wird nur gewährt, wenn die Fraktionen durch
 
 Verwendung
 
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
+zur Nachraffination und
+anschliessenden Herstellung von Speiseölen
+und -fetten
+(Die Nachraffination
+umfasst eine oder
+mehrere der folgenden
+Stufen der Raffination:
+Entsäuern, Entfärben,
+Desodorieren.)
+zur Herstellung von
+Speiseölen und -fetten
+
+zur Herstellung von
+Speiseölen und -fetten
+
 Zollansatz
 Fr. je 100 kg
 brutto
 
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-zur Nachraffination und
-anschliessenden Herstellung von Speiseölen
-und -fetten
-(Die Nachraffination
-umfasst eine oder
-mehrere der folgenden
-Stufen der Raffination:
-Entsäuern, Entfärben,
-Desodorieren.)
-zur Herstellung von
-Speiseölen und -fetten
-
 140.20
-
-zur Herstellung von
-Speiseölen und -fetten
-
-146.15
 
 139.75
 
 140.90
 
 144.90
+
+146.15
 
 25
 
@@ -2759,10 +2765,6 @@ Nichtgeniessbare Mischungen
 
 Verwendung
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 zur Nachraffination und
 anschliessenden Herstellung von Speiseölen
 und -fetten
@@ -2775,14 +2777,18 @@ Desodorieren.)
 zur Herstellung von
 Speiseölen und -fetten
 
-140.90
-
 zur Herstellung von
 Speiseölen und -fetten
 
-146.15
+Zollansatz
+Fr. je 100 kg
+brutto
+
+140.90
 
 144.90
+
+146.15
 
 zu technischen
 Zwecken
@@ -2977,7 +2983,6 @@ Süsskartoffeln, geschnitten, in kochen99 99 dem Wasser gebleicht, in Zuckerlös
 Traubensaft, nicht eingedickt, nicht
 61 11 gegoren, ohne Zusatz von Alkohol, in
 Behältnissen mit einem Fassungsvermögen von mehr als 3 l
-
 2009.
 
 Andere Säfte als von tropischen
@@ -3026,6 +3031,7 @@ zur Herstellung von
 Chips
 
 10.––
+––.10
 
 zur Herstellung von
 alkoholfreiem
@@ -3042,11 +3048,10 @@ Weiterverarbeitung
 
 zur Extraktion des pharmazeutischen Grundstoffes «S-adenosil-Lmetionina (SAMe)»
 
-––.10
+1.—
 
 —.10
 —.10
-1.—
 
 31
 
@@ -3691,10 +3696,9 @@ Bänder und Gurten
 zum Zwirnen oder
 Weben
 
-––.50
-
 10.—
 
+––.50
 55.—
 
 631.012
@@ -3759,10 +3763,16 @@ Gewebe aus synthetischen
 
 Verwendung
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 zum Zwirnen oder
 Weben
 zum Umspinnen oder
 Umzwirnen
+
+40.—
 
 zur Herstellung von
 Kautschukfäden und
@@ -3778,6 +3788,9 @@ oder Bindfäden (Schnüren), Seilen und Tauen
 der Tarifnummer 5607
 zum Umspinnen oder
 Umzwirnen
+
+––.10
+
 zur Herstellung von
 Bürsten- und Pinselwaren, Besen und Staubwischern
 zur Herstellung von
@@ -3793,14 +3806,7 @@ Tarifnummer 6302
 gewerbsmässige
 Stickerei
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
-40.—
 10.—
-
-––.10
 
 ––.10
 
@@ -4125,6 +4131,10 @@ Gold- und Silberschmiedewaren
 
 Verwendung
 
+Zollansatz
+Fr. je 100 kg
+brutto
+
 zur Konfektion von
 Bettdecken (andere als
 solche mit elektrischer
@@ -4135,13 +4145,7 @@ Tarifnummer 6302
 zur Verwendung in
 Spitälern und Kliniken
 
-Zollansatz
-Fr. je 100 kg
-brutto
-
 ––.10
-
-40.––
 
 zur Verwendung in
 Spitälern und Kliniken
@@ -4187,6 +4191,8 @@ von Edelmetallen
 zum Einschmelzen und
 zur Wiedergewinnung
 von Edelmetallen
+
+40.––
 
 27.—
 8.––
@@ -4254,6 +4260,21 @@ Apparaten
 
 ––.10
 
+zum Pressen, Walzen
+oder Ziehen
+zum Ziehen und
+zur industriellen
+Weiterverarbeitung
+zum Einbau in Motortransportkarren für die
+Landwirtschaft der
+Tarifnummer 8704
+zum Einbau in
+Maschinen, Apparate
+und mechanische Geräte
+des Kapitels 84
+
+10.—
+
 8.––
 frei
 
@@ -4277,20 +4298,6 @@ Diesel- oder Halbdieselmotoren
 20 90 der zum Antrieb von Fahrzeugen
 des Kapitels 87 verwendeten Art
 
-zum Pressen, Walzen
-oder Ziehen
-zum Ziehen und
-zur industriellen
-Weiterverarbeitung
-zum Einbau in Motortransportkarren für die
-Landwirtschaft der
-Tarifnummer 8704
-zum Einbau in
-Maschinen, Apparate
-und mechanische Geräte
-des Kapitels 84
-
-10.—
 —.60
 21.––
 
