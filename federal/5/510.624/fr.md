@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/391"
 title: "Ordonnance du 21 mai 2008 sur la géologie nationale (OGN)"
 short: "OGN"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-391-20120101-fr-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20130901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-391-20130901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la géologie nationale
 510.624
 
 (OGN)
-du 21 mai 2008 (Etat le 1er janvier 2012)
+du 21 mai 2008 (Etat le 1er septembre 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 5, 6, 9, al. 2, 12, al. 2, 15, al. 3, 19, al. 1, 26 et 27, al. 3, de la loi
@@ -211,13 +211,28 @@ Art. 7
 
 Recherche
 
-Les services spécialisés en charge de la géologie nationale peuvent prendre part à
+1 Les services spécialisés en charge de la géologie nationale peuvent prendre part à
+
 des projets de recherche nationaux et internationaux.
+2 Le service spécialisé en charge de la géologie nationale dirige et exploite le labora-
+
+toire souterrain du Mont Terri.7
 Art. 8
 
 Archivage
 
 1 Les services spécialisés en charge de la géologie nationale archivent notamment:
+
+7
+
+Introduit par le ch. I de l’O du 3 juil. 2013, en vigueur depuis le 1er sept. 2013
+(RO 2013 2317).
+
+3
+
+510.624
+
+Organisation et administration
 
 a.
 
@@ -228,12 +243,6 @@ b.
 
 des données et des informations qui leur sont communiquées sur la base du
 droit fédéral;
-
-3
-
-510.624
-
-Organisation et administration
 
 c.
 
@@ -266,7 +275,7 @@ le sont les suivantes:
 a.
 
 les atlas nationaux et les cartes visés à l’art. 23 de l’ordonnance du 21 mai
-2008 sur la mensuration nationale7;
+2008 sur la mensuration nationale8;
 
 b.
 
@@ -301,6 +310,14 @@ des rapports géologiques.
 
 possibilités techniques et financières et adaptées aux besoins des utilisateurs.
 
+8
+
+4
+
+RS 510.626
+
+Géologie nationale
+
 Section 3
 
 Prestations commerciales
@@ -309,23 +326,15 @@ Art. 11
 
 Principe
 
+510.624
+
 1 Les services spécialisés en charge de la géologie nationale peuvent fournir les
 
 prestations commerciales suivantes:
 a.
 
-7
-
-4
-
 exécuter des mandats dans les domaines de la géologie et de l’hydrogéologie
 confiés par d’autres services de l’administration fédérale ou par des tiers;
-
-RS 510.626
-
-Géologie nationale
-
-510.624
 
 b.
 
@@ -358,7 +367,7 @@ Accès et utilisation par des tiers
 1 L’accès
 
 aux données et aux informations géologiques de la Confédération de
-même que leur utilisation, est régi par les art. 20 à 33 OGéo8.
+même que leur utilisation, est régi par les art. 20 à 33 OGéo9.
 
 2 Les
 
@@ -379,11 +388,21 @@ géologiques.
 
 décident de l’accès et de l’utilisation.
 
+9
+
+RS 510.620
+
+5
+
+510.624
+
+Organisation et administration
+
 Section 5
 
 Organisation
 
-Art. 149
+Art. 1410
 
 Commission fédérale de géologie
 
@@ -393,22 +412,7 @@ Conseil fédéral institue une Commission fédérale de géologie (CFG) à la
 demande conjointe du Département fédéral de la défense, de la protection de la
 population et des sports et du Département fédéral de l’environnement, des transports, de l’énergie et de la communication. La CFG est une commission consultative
 au sens de l’art. 8a, al. 2, de l’ordonnance du 25 novembre 1998 sur l’organisation
-du gouvernement et de l’administration10.
-
-8
-9
-10
-
-RS 510.620
-Nouvelle teneur selon le ch. I 4.4 de l’O du 9 nov. 2011 (Réexamen des commissions
-extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
-RS 172.010.1
-
-5
-
-510.624
-
-Organisation et administration
+du gouvernement et de l’administration11.
 
 2 La CFG conseille le Conseil fédéral et l’administration fédérale sur toutes les
 
@@ -421,7 +425,7 @@ Organe de coordination
 
 1 Un organe de coordination au sens de l’art. 55 de la loi du 21 mars 1997 sur l’orga-
 
-nisation du gouvernement et de l’administration (LOGA)11 est institué pour la coordination dans le domaine de la géologie nationale.
+nisation du gouvernement et de l’administration (LOGA)12 est institué pour la coordination dans le domaine de la géologie nationale.
 2 Il accomplit les tâches suivantes:
 
 a.
@@ -461,31 +465,32 @@ Services spécialisés en charge de la géologie nationale
 1 Le service spécialisé en charge de la géologie nationale est l’Office fédéral de
 
 topographie.
+10
+11
+12
+
+6
+
+Nouvelle teneur selon le ch. I 4.4 de l’O du 9 nov. 2011 (Réexamen des commissions
+extraparlementaires), en vigueur depuis le 1er janv. 2012 (RO 2011 5227).
+RS 172.010.1
+RS 172.010
+
+Géologie nationale
+
+510.624
+
 2 L’Office fédéral de l’environnement est le service spécialisé en charge des tâches
 
 hydrogéologiques relevant de la géologie nationale.
-
 Art. 17
 
 Participation du service spécialisé
 
 Si un projet d’un service de la Confédération concerne le sous-sol géologique, ce
 service consulte le service spécialisé en charge de la géologie nationale, conformément à la concentration des procédures d’élaboration des décisions au sens de
-l’art. 62a LOGA12.
-
-11
-12
-
-6
-
-RS 172.010
-RS 172.010
-
-Géologie nationale
-
+l’art. 62a LOGA13.
 Art. 18
-
-510.624
 
 Participation des cantons
 
@@ -514,7 +519,7 @@ Jusqu’à l’entrée en vigueur d’un nouveau règlement régissant les émol
 les géoinformations, mais au plus tard jusqu’au 31 décembre 2009, les émoluments
 perçus pour les prestations de la géologie nationale sont calculés conformément aux
 dispositions de l’ordonnance du 3 juillet 2001 sur les émoluments de l’Office fédéral
-des eaux et de la géologie13 et aux listes de prix de l’Office fédéral de topographie
+des eaux et de la géologie14 et aux listes de prix de l’Office fédéral de topographie
 qui se fondent sur l’ordonnance précitée et qui sont en vigueur à l’entrée en vigueur
 de la présente ordonnance.
 Art. 21
@@ -524,7 +529,9 @@ Entrée en vigueur
 La présente ordonnance entre en vigueur le 1er juillet 2008.
 
 13
+14
 
+RS 172.010
 [RO 2001 2133, 2003 3677, 2006 4705 ch. II 58 4889 annexe 2 ch. 1. RO 2009 6189
 ch. II 5]
 
