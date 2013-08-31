@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/59"
 title: "Ordonnance du DFI du 20 décembre 2002 sur l'encouragement du cinéma (OECin)"
 short: "OECin"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20120101-fr-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/59/20130901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-59-20130901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’encouragement du cinéma
 443.113
 
 (OECin)
-du 20 décembre 2002 (Etat le 1er janvier 2012)
+du 20 décembre 2002 (Etat le 1er septembre 2013)
 
 Le Département fédéral de l’intérieur (DFI),
 vu les art. 8, 11, al. 1, et 12, al. 3, de la loi fédérale du 14 décembre 2001
@@ -58,17 +58,17 @@ d.
 l’encouragement de la formation et de la formation continue dans les métiers
 du cinéma;
 
-e.
-
-...3
+e.3 …
 
 RO 2003 305
 1
 RS 443.1
 2
-Introduite par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Introduite par le ch. I de l’O du DFI du 22 juin 2006, en vigueur depuis le 1er juil. 2006
+(RO 2006 2643).
 3
-Abrogée par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
+Abrogée par le ch. I de l’O du DFI du 22 juin 2006, avec effet au 1er juil. 2006
+(RO 2006 2643).
 
 1
 
@@ -152,7 +152,7 @@ diversité, la continuité, l’échange et la collaboration.
 Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 6431).
 
-Encouragement du cinéma
+Encouragement du cinéma. O du DFI
 
 Art. 5
 
@@ -184,14 +184,18 @@ Art. 67
 
 Archivage
 
-Quiconque a obtenu une aide à la réalisation d’un film suisse ou d’une coproduction
-est tenu de remettre à la fondation de la Cinémathèque suisse une copie neuve ou un
-support équivalent adapté à l’archivage.
+1 Quiconque a obtenu une aide à la réalisation d’un film suisse ou d’une coproduc-
+
+tion est tenu de remettre à la fondation de la Cinémathèque suisse une copie neuve
+ou un support équivalent adapté à l’archivage.
+2 Lorsque l’aide fédérale à la réalisation d’un long métrage dépasse 100 000 francs,
+
+le dépôt d’une copie analogique est requis.8
 Art. 7
 
 Plan de répartition et montants maximaux
 
-1 L’Office fédéral de la culture (office) distribue annuellement les moyens disponi-
+1 L’Office fédéral de la culture (OFC9) distribue annuellement les moyens disponi-
 
 bles entre les divers domaines et instruments d’encouragement. A cet effet, il établit
 un plan de répartition.
@@ -203,21 +207,24 @@ des divers domaines et instruments d’encouragement.
 des dépenses imputables.
 4 L’allocation de contributions forfaitaires pour l’écriture du traitement au sens de
 
-l’art. 12 et pour l’encouragement à la participation à des festivals et à des manifestations internationales similaires au sens de l’art 16b ne peut excéder 10 000 francs.8
+l’art. 12 et pour l’encouragement à la participation à des festivals et à des manifestations internationales similaires au sens de l’art 16b ne peut excéder 10 000 francs.10
 
 5
 6
 7
 8
+9
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 6431).
-Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
+Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6431).
 Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 6431).
-Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
+Introduit par le ch. I de l’O du DFI du 12 août 2013, en vigueur depuis le 1er sept. 2013
+(RO 2013 3543).
+Nouvelle abréviation selon le ch. I de l’O du DFI du 12 août 2013, en vigueur depuis le
+1er sept. 2013 (RO 2013 3543). Il a été tenu compte de cette mod. dans tout le texte.
 
 3
 
@@ -225,12 +232,14 @@ Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
 
 Cinématographie
 
-5 Si les bonifications de l’aide liée au succès sont engagées dans un projet cinémato-
+5 Lorsque des bonifications de l’aide liée au succès sont réinvesties dans un projet, la
 
-graphique, la part de l’aide financière apportée par l’aide sélective ne peut excéder
-50 % des dépenses imputables non couvertes par les bonifications. Au total, la part
-des aides financières fédérales ne peut pas dépasser 70 % des dépenses imputables.9
-Art. 810
+part de l’aide financière de l’aide sélective ne peut excéder 50 % des dépenses
+éligibles non couvertes par les bonifications.11
+6 La part totale des aides financières fédérales ne peut pas dépasser 70 % des dépen-
+
+ses éligibles.12
+Art. 813
 
 Coproductions
 
@@ -239,15 +248,19 @@ Coproductions
 techniques – postproduction comprise – suisses proportionnel à la part suisse de leur
 financement. On entend par part suisse de leur financement la part du producteur
 suisse.
-1bis Pour déterminer la participation visée à l’al. 1, l’office peut publier un système
+1bis Pour déterminer la participation visée à l’al. 1, l’OFC peut publier un système
+
 qui attribue des points à certaines fonctions artistiques et techniques et à certains
 travaux techniques dans la mesure de leur contribution au genre cinématographique
 considéré. Seule la distribution des postes à responsabilité et des travaux importants
-entre en ligne de compte dans la détermination de la participation.11
+entre en ligne de compte dans la détermination de la participation.14
 2 La part minimum pour qu’un film soit reconnu comme coproduction ressort des
 
 accords internationaux de coproduction.
-Art. 8a12
+3 L’art. 7, al. 5 ne s’applique pas aux aides financières destinées à la réalisation de
+
+coproductions.15
+Art. 8a16
 
 Films suisses
 
@@ -255,22 +268,46 @@ Films suisses
 
 nationalité suisse ou domiciliés en Suisse et la part des industries techniques suisses
 visées à l’art. 2, al. 2, let. c, LCin doivent atteindre 50 % au minimum.
-2 Dans des cas dûment motivés, l’office peut autoriser des exceptions, en particulier
+2 Dans des cas dûment motivés, l’OFC peut autoriser des exceptions, en particulier
 
 pour les films documentaires qui, en raison de leur thème, doivent être réalisés pour
 l’essentiel à l’étranger ou lorsqu’aucune personne ou industrie qualifiée n’a pu être
 trouvée en Suisse.
-3 Les critères applicables lors de la détermination de la participation suisse sont les
 
-suivants:
-
-9
 10
 11
+
 12
+13
+14
+15
+16
 
 4
 
+Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6431).
+Introduit par le ch. I de l’O du DFI du 12 déc. 2011 (RO 2011 6431). Nouvelle teneur
+selon le ch. I de l’O du DFI du 12 août 2013, en vigueur depuis le 1er sept. 2013
+(RO 2013 3543).
+Introduit par le ch. I de l’O du DFI du 12 août 2013, en vigueur depuis le 1er sept. 2013
+(RO 2013 3543).
+Nouvelle teneur selon le ch. I de l’O du DFI du 28 oct. 2008, en vigueur depuis le
+15 nov. 2008 (RO 2008 5071).
+Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6431).
+Introduit par le ch. I de l’O du DFI du 12 août 2013, en vigueur depuis le 1er sept. 2013
+(RO 2013 3543).
+Introduit par le ch. I de l’O du DFI du 28 oct. 2008, en vigueur depuis le 15 nov. 2008
+(RO 2008 5071).
+
+Encouragement du cinéma. O du DFI
+
+443.113
+
+3 Les critères applicables lors de la détermination de la participation suisse sont les
+
+suivants:
 a.
 
 s’agissant des collaborateurs artistiques et techniques: l’attribution des
@@ -281,22 +318,9 @@ b.
 s’agissant des industries techniques: l’attribution des travaux essentiels de
 production et de postproduction.
 
-Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-Nouvelle teneur selon le ch. I de l’O du DFI du 28 oct. 2008, en vigueur depuis le
-15 nov. 2008 (RO 2008 5071).
-Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-Introduit par le ch. I de l’O du DFI du 28 oct. 2008, en vigueur depuis le
-15 nov. 2008 (RO 2008 5071).
-
-Encouragement du cinéma
-
-443.113
-
-3bis Pour déterminer la participation, l’office peut publier un système qui attribue des
+3bis Pour déterminer la participation, l’OFC peut publier un système qui attribue des
 points à certaines fonctions artistiques et techniques et à certains travaux techniques
-dans la mesure de leur contribution au genre cinématographique considéré.13
+dans la mesure de leur contribution au genre cinématographique considéré.17
 4 Les auteurs visés à l’art. 2, al. 2, let. a, LCin, et les producteurs visés à l’art. 2,
 
 al. 2, let. b, LCin, ne sont pas pris en compte lors de la détérmination de la participation suisse.
@@ -305,9 +329,9 @@ Chapitre 2
 Section 1
 
 Critères d’encouragement des films
-Critères généraux14
+Critères généraux18
 
-Art. 915
+Art. 919
 
 Encouragement de films de cinéma
 
@@ -330,31 +354,22 @@ b.
 que les droits et les participations qui restent en possession du requérant
 permettent une exploitation active du film, à côté de l’utilisation de ce dernier par les entreprises de médias coproductrices.
 
-Art. 1016
+Art. 1020
 
 Encouragement d’autres types de films
 
 1 D’autres types de films que les films de cinéma peuvent bénéficier d’un encoura-
 
 gement lorsqu’ils ont été conçus pour une première exploitation télévisuelle ou un
-autre média de masse et qu’ils ont été produits par une entreprise de production
-indépendante sous la responsabilité de celle-ci.
-2 Les films dont la durée est inférieure à 60 minutes sont considérés comme des
+17
+18
+19
+20
 
-courts métrages.
-3 S’agissant des films coproduits avec des chaînes de télévision ou avec d’autres
-
-entreprises de médias, il faut garantir:
-
-13
-14
-15
-16
-
-Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
+Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6431).
+Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6431).
 Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 6431).
 Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
@@ -366,6 +381,14 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depu
 
 Cinématographie
 
+autre média de masse et qu’ils ont été produits par une entreprise de production
+indépendante sous la responsabilité de celle-ci.
+2 Les films dont la durée est inférieure à 60 minutes sont considérés comme des
+
+courts métrages.
+3 S’agissant des films coproduits avec des chaînes de télévision ou avec d’autres
+
+entreprises de médias, il faut garantir:
 a.
 
 que le film pourra être réalisé en toute indépendance des points de vue artistique et économique;
@@ -375,7 +398,7 @@ b.
 que les droits et les participations qui restent en possession du requérant
 permettent une exploitation active du film, à côté de l’utilisation de ce dernier par les entreprises de médias coproductrices.
 
-Art. 1117
+Art. 1121
 
 Promotion de films de la relève
 
@@ -384,11 +407,11 @@ raison de sa formation ou de son expérience, pour les tâches qui font l’obje
 demande d’aides financières et qu’il n’a pas collaboré à plus de deux longs métrages
 dans cette fonction.
 
-Section 218
+Section 222
 
-Encouragement à la réalisation de films19
+Encouragement à la réalisation de films23
 
-Art. 1220
+Art. 1224
 
 Encouragement à l’écriture de traitement et de scénarios
 
@@ -396,7 +419,7 @@ Compte tenu du genre concerné, une contribution peut être attribuée pour les 
 occasionnés par l’écriture du traitement et du scénario au titre de l’encouragement à
 l’écriture du traitement et du scénario. La contribution à l’écriture du traitement peut
 être allouée forfaitairement.
-Art. 1321
+Art. 1325
 
 Encouragement au développement de projets et à la préparation au
 tournage
@@ -405,19 +428,12 @@ tournage
 
 travaux préparatoires préalables au stade de la réalisation peut être attribué au titre
 de l’encouragement au développement de projets.
-2 Si, par une déclaration d’intention, l’office a manifesté sa volonté de soutenir un
 
-projet de film (art. 26), une avance se montant à 15 % au plus de la contribution
-annoncée peut être allouée aux coûts liés à la préparation du tournage.
-3 La restitution de l’avance visée à l’al. 2 peut ne pas être exigible si la réalisation du
-
-projet se révèle impossible pour des raisons indépendantes de l’entreprise de production.
-
-17
-18
-19
-20
 21
+22
+23
+24
+25
 
 6
 
@@ -425,18 +441,25 @@ Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depu
 1er janv. 2012 (RO 2011 6431).
 Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 6431).
-Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
+Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6431).
 Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 6431).
 Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 6431).
 
-Encouragement du cinéma
-
-Art. 1422
+Encouragement du cinéma. O du DFI
 
 443.113
+
+2 Si, par une déclaration d’intention, l’OFC a manifesté sa volonté de soutenir un
+
+projet de film (art. 26), une avance se montant à 15 % au plus de la contribution
+annoncée peut être allouée aux coûts liés à la préparation du tournage.
+3 La restitution de l’avance visée à l’al. 2 peut ne pas être exigible si la réalisation du
+
+projet se révèle impossible pour des raisons indépendantes de l’entreprise de production.
+Art. 1426
 
 Encouragement de la réalisation de films
 
@@ -456,7 +479,7 @@ francs.
 4 Si la préparation a bénéficié d’un soutien en vertu des art. 12 et 13, il convient de
 
 présenter les dépenses effectuées et de déduire toutes les contributions de financement obtenues.
-Art. 1523
+Art. 1527
 
 Tournage anticipé
 
@@ -464,7 +487,7 @@ Tournage anticipé
 
 sée ne doit pas débuter avant que la décision relative à cette demande n’ait été prise.
 Le non-respect de cette prescription entraîne la suppression de la contribution
-d’encouragement. Dans des cas fondés, l’office peut autoriser des exceptions si une
+d’encouragement. Dans des cas fondés, l’OFC peut autoriser des exceptions si une
 demande en ce sens a été soumise par écrit avant le début du tournage du film.
 2 Aucune autorisation n’est requise pour le tournage anticipé des films documentai-
 
@@ -474,7 +497,21 @@ res; le tournage se fait aux risques et périls de la production.
 du tournage déjà effectuée. Les coûts correspondants et le mode de financement sont
 présentés séparément. Le non-respect de cette prescription entraîne la suppression de
 la contribution d’encouragement.
-Art. 15a24
+
+26
+27
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6431).
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6431).
+
+7
+
+443.113
+Art. 15a28
+
+Cinématographie
 
 Encouragement de la postproduction
 
@@ -483,28 +520,11 @@ artistique nécessaires à la projection publique peut être attribué à un fil
 grande partie sans contributions fédérales, afin de faciliter son exploitation en salle.
 Les art. 6 et 14, al. 2 et 4, sont applicables par analogie.
 
-22
-23
-24
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-
-7
-
-443.113
-
-Cinématographie
-
 Section 3
 
-Encouragement de l’exploitation des films25
+Encouragement de l’exploitation des films29
 
-Art. 1626
+Art. 1630
 
 Encouragement de la distribution et de la diffusion de films
 
@@ -516,19 +536,40 @@ de l’encouragement de la distribution de films.
 
 l’exploitation d’un film à l’extérieur du circuit d’exploitation cinématographique
 peut être attribué au titre de l’encouragement de la diffusion de films.
-Art. 16a27
+Art. 16a31
 
 Encouragement à l’exportation
 
 Une contribution au sens de l’art. 16, al. 1 peut aussi être allouée au titre de l’encouragement à la distribution de films à l’étranger s’il n’existe pas de mesure d’encouragement européenne ou nationale dans le pays correspondant.
-Art. 16b28
+Art. 16b32
 
 Encouragement de la présentation de films dans les festivals
 
 Un montant forfaitaire pour les coûts occasionnés par les mesures publicitaires et
 promotionnelles et par les frais de voyage des personnes concernées peut être attribué au titre de l’encouragement de la participation de films à des festivals suisses et
-étrangers importants ou à d’autres manifestations internationales similaires. L’office
+étrangers importants ou à d’autres manifestations internationales similaires. L’OFC
 publie la liste des festivals et des manifestations concernés et les montants forfaitaires.
+
+28
+29
+30
+31
+32
+
+8
+
+Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6431).
+Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6431).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006, en vigueur depuis le
+1er juil. 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6431).
+Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6431).
+
+Encouragement du cinéma. O du DFI
 
 Chapitre 3
 Section 1
@@ -540,7 +581,9 @@ Art. 17
 
 Demande
 
-1 Les demandes d’encouragement doivent être présentées à l’office. Lorsque des
+443.113
+
+1 Les demandes d’encouragement doivent être présentées à l’OFC. Lorsque des
 
 formulaires particuliers sont disponibles, il convient de les utiliser.
 2 Les demandes doivent contenir toutes les indications et tous les justificatifs néces-
@@ -552,28 +595,9 @@ Langue
 
 1 Les demandes et le dossier d’accompagnement doivent être présentés en allemand,
 
-en français ou en italien. Les demandes formulées en romanche doivent être présen25
-26
-27
-28
-
-8
-
-Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-
-Encouragement du cinéma
-
-443.113
-
-tées suffisamment tôt pour qu’elles puissent être traduites pour la séance d’expertise
+en français ou en italien. Les demandes formulées en romanche doivent être présentées suffisamment tôt pour qu’elles puissent être traduites pour la séance d’expertise
 appelée à en délibérer.
-2 ...29
+2 …33
 
 Art. 19
 
@@ -582,21 +606,21 @@ Echéances et délais
 1 Les demandes doivent être déposées suffisamment de temps avant la réalisation du
 
 projet pour lequel une aide est sollicitée.
-2 Au besoin, l’office fixe chaque année les délais de dépôt des demandes.
+2 Au besoin, l’OFC fixe chaque année les délais de dépôt des demandes.
 3 Le délai de dépôt est tenu lorsque, au plus tard à la date de l’échéance, la demande
 
-complète et les pièces jointes sont parvenues à l’office ou ont été confiées, pour être
-transmises à l’office, à un bureau de poste suisse ou à une représentation diplomatique ou consulaire suisse.
+complète et les pièces jointes sont parvenues à l’OFC ou ont été confiées, pour être
+transmises à l’OFC, à un bureau de poste suisse ou à une représentation diplomatique ou consulaire suisse.
 Art. 20
 
 Vérification de la complétude et des conditions
 
-1 L’office
+1 L’OFC
 
 vérifie si le dossier de demande est complet. En cas d’insuffisances
 mineures, il offre au requérant la possibilité de compléter ou de rectifier son dossier.
 
-2 L’office vérifie en outre:
+2 L’OFC vérifie en outre:
 
 a.
 
@@ -606,10 +630,25 @@ b.
 
 si le requérant satisfait aux conditions formelles requises;
 
-c.30 si le requérant a satisfait aux obligations découlant de procédures antérieures
+c.34 si le requérant a satisfait aux obligations découlant de procédures antérieures
 au sens des art. 33 à 35.
-3 L’office peut exiger des informations ou des justificatifs supplémentaires.
-4 Si l’office constate des insuffisances majeures ou le non-respect des conditions au
+3 L’OFC peut exiger des informations ou des justificatifs supplémentaires.
+
+33
+34
+
+Abrogé par le ch. I de l’O du DFI du 22 juin 2006, avec effet au 1er juil. 2006
+(RO 2006 2643).
+Introduite par le ch. I de l’O du DFI du 22 juin 2006, en vigueur depuis le 1er juil. 2006
+(RO 2006 2643).
+
+9
+
+443.113
+
+Cinématographie
+
+4 Si l’OFC constate des insuffisances majeures ou le non-respect des conditions au
 
 sens de l’al. 2, il peut renvoyer la demande au requérant sans entrer en matière. Le
 requérant peut exiger une décision formelle de non-entrée en matière.
@@ -618,7 +657,7 @@ Section 2
 
 Expertise
 
-Art. 2131
+Art. 2135
 
 Commission d’experts et mandats d’expertise
 
@@ -628,23 +667,8 @@ suivi de l’exécution des mesures d’encouragement. Elle est subdivisée de l
 suivante:
 a.
 
-29
-30
-31
-
 le comité «fiction» pour les demandes d’aide sélective à la préparation et à la
 réalisation d’un long métrage de fiction;
-
-Abrogé par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduite par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-
-9
-
-443.113
-
-Cinématographie
 
 b.
 
@@ -667,24 +691,38 @@ le comité «technique» pour le suivi spécialisé et la conciliation en cas de
 litiges survenant avec les requérants au sujet du paiement et du contrôle
 selon le chap. 4, de l’émission d’une reconnaissance de coproductions officielles ou de la présentation d’un certificat d’origine pour les films suisses.
 
-2 Dans les autres domaines, l’office se charge lui-même de l’examen matériel des
+2 Dans les autres domaines, l’OFC se charge lui-même de l’examen matériel des
 
 demandes. Si les connaissances requises lui font défaut, il charge un expert d’examiner la demande.
-Art. 2232
+Art. 2236
 
 Composition des comités
 
 1 Les comités «fiction» et «documentaire» sont composés de cinq personnes chacun,
 
 le comité «film d’animation» se compose de trois personnes.
-2 L’office veille en particulier à ce que les membres des comités «fiction», «docu-
+2 L’OFC veille en particulier à ce que les membres des comités «fiction», «docu-
 
 mentaire» et «film d’animation» changent régulièrement et à ce que l’expérience et
 les compétences suivantes soient représentées:
 a.
 
+35
+36
+
+10
+
 production: compétences et expérience dans la production de films du genre
 concerné sur les plans national et international;
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6431).
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6431).
+
+Encouragement du cinéma. O du DFI
+
+443.113
 
 b.
 
@@ -707,43 +745,55 @@ sur les plans national et international.
 4 Le comité «technique» comprend sept membres permanents. Ceux-ci représentent
 
 les principaux groupes d’intérêts; en plus de compétences sociales, ils doivent disposer de compétences et d’expérience dans les domaines de la production, de la réalisation, de la technique et de l’exploitation.
-
-32
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-
-Encouragement du cinéma
-
 Art. 23
-
-443.113
 
 Procédure de travail
 
-1 L’office détermine le calendrier des séances, assure le secrétariat du comité33 et
+1 L’OFC détermine le calendrier des séances, assure le secrétariat du comité37 et
 
 prend part aux séances avec voix consultative.
 1bis Il informe les requérants de la composition du comité compétent et leur donne la
-possibilité de faire valoir des motifs de récusation.34
+
+possibilité de faire valoir des motifs de récusation.38
 2 Il met à la disposition des comités les pièces du dossier pour qu’elles préparent
 
 leurs séances et, si cela s’avère nécessaire, organise un visionnement.
 3 Les commissions peuvent inviter les requérants à leur fournir des renseignements.
 
-Après entente avec l’office, elles peuvent demander en outre des expertises écrites.
+Après entente avec l’OFC, elles peuvent demander en outre des expertises écrites.
 4 Après conclusion des délibérations et après le vote, les comités adressent une
 
-recommandation à l’office. Outre l’acceptation ou le rejet d’un projet, ils peuvent
+recommandation à l’OFC. Outre l’acceptation ou le rejet d’un projet, ils peuvent
 proposer son renvoi pour qu’il soit remanié. Ils peuvent également proposer des
-aides financières pour ce remaniement.35
-5 Un procès-verbal est établi lors de chaque séance.36
+aides financières pour ce remaniement.39
+5 Un procès-verbal est établi lors de chaque séance.40
 6 Les membres des comités sont tenus à l’obligation de garder le secret sur le dérou-
 
-lement des délibérations.37
+lement des délibérations.41
+
+37
+38
+39
+40
+41
+
+Nouvelle expression selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6431). Il a été tenu compte de cette mod. dans tout le texte.
+Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6431).
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6431).
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6431).
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6431).
+
+11
+
+443.113
 Art. 24
+
+Cinématographie
 
 Récusation
 
@@ -755,15 +805,7 @@ s’abstient de participer à l’ensemble de la séance.
 aux délibérations portant sur le projet concerné.
 3 Sont considérés comme ayant un intérêt personnel ou une opinion préconçue au
 
-sens de l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)38 les experts:
-
-33
-34
-35
-36
-37
-38
-
+sens de l’art. 10 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)42 les experts:
 a.
 
 qui sont directement et personnellement concernés par une décision à prendre,
@@ -777,24 +819,6 @@ c.
 qui exercent, ont exercé ou vont exercer une fonction artistique, technique
 ou organisationnelle dans un projet.
 
-Nouvelle expression selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431). Il a été tenu compte de cette mod. dans tout le texte.
-Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-RS 172.021
-
-11
-
-443.113
-
-Cinématographie
-
 Section 3
 
 Décision
@@ -803,22 +827,22 @@ Art. 25
 
 Décision sur la base de l’expertise
 
-1 En règle générale, l’office suit la proposition du comité ou de la personne manda-
+1 En règle générale, l’OFC suit la proposition du comité ou de la personne mandatée
 
-tée comme expert. Il est tenu de motiver une décision divergente.39
+comme expert. Il est tenu de motiver une décision divergente.43
 2 Lorsque la situation de fait relative à une demande approuvée se modifie ultérieu-
 
-rement, l’office décide en règle générale sans consulter à nouveau la commission.
+rement, l’OFC décide en règle générale sans consulter à nouveau la commission.
 Art. 26
 
 Déclaration d’intention
 
 1 Si des conditions doivent être remplies avant la notification de la décision portant
 
-octroi de l’aide, l’office fait une déclaration d’intention, à durée de validité limitée,
+octroi de l’aide, l’OFC fait une déclaration d’intention, à durée de validité limitée,
 spécifiant ces conditions.
-2 L’office communique au même moment au requérant la proposition du comité. ...40
-3 L’office détermine définitivement le montant de la contribution d’encouragement
+2 L’OFC communique au même moment au requérant la proposition du comité. …44
+3 L’OFC détermine définitivement le montant de la contribution d’encouragement
 
 lorsque le requérant fournit la preuve que les conditions sont remplies.
 4 L’expiration du délai entraîne la caducité d’une éventuelle prétention à un encou-
@@ -826,49 +850,48 @@ lorsque le requérant fournit la preuve que les conditions sont remplies.
 ragement. Le bénéficiaire peut formuler en temps utile une demande de prolongation
 motivée par écrit. La demande doit préciser l’état d’avancement du projet et attester
 que le projet peut être mené à bien dans le cadre de la prolongation du délai.
+
+42
+43
+44
+
+12
+
+RS 172.021
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006, en vigueur depuis le
+1er juil. 2006 (RO 2006 2643).
+Phrase abrogée par le ch. I de l’O du DFI du 22 juin 2006, avec effet au 1er juil. 2006
+(RO 2006 2643).
+
+Encouragement du cinéma. O du DFI
+
+443.113
+
 5 Lorsque la réalisation paraît improbable ou que les moyens financiers ne peuvent
 
-rester liés plus longtemps, l’office rejette la demande de prolongation du délai. Il
-peut subordonner l’octroi d’une autre aide financière à l’exécution d’une nouvelle
-expertise.
+rester liés plus longtemps, l’OFC rejette la demande de prolongation du délai. Il peut
+subordonner l’octroi d’une autre aide financière à l’exécution d’une nouvelle expertise.
 Art. 27
 
 Approbation de la demande
 
 L’approbation est notifiée au moyen d’une décision formelle. Si l’approbation de la
-demande n’est subordonnée à aucune condition ou charge, il est renoncé à la motivation et à l’indication des voies de droit, conformément à l’art. 35, al. 3, PA41.
+demande n’est subordonnée à aucune condition ou charge, il est renoncé à la motivation et à l’indication des voies de droit, conformément à l’art. 35, al. 3, PA45.
 Art. 28
 
 Rejet ou approbation partielle de la demande
 
-1 Lorsque l’office rejette la demande ou ne l’approuve qu’en partie, le requérant
+1 Lorsque l’OFC rejette la demande ou ne l’approuve qu’en partie, le requérant peut,
 
-peut, dans un délai de trente jours à compter de la réception de la communication,
-exiger la notification d’une décision motivée pouvant faire l’objet d’un recours.
-2 L’office communique au requérant avec le rejet ou l’approbation partielle, la pro-
+dans un délai de trente jours à compter de la réception de la communication, exiger
+la notification d’une décision motivée pouvant faire l’objet d’un recours.
+2 L’OFC communique au requérant avec le rejet ou l’approbation partielle, la pro-
 
-position et la motivation du comité ou de la personne mandatée comme expert.42
-
-39
-40
-41
-42
-
-12
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Phrase abrogée par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-RS 172.021
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-
-Encouragement du cinéma
-
-443.113
-
+position et la motivation du comité ou de la personne mandatée comme expert.46
 3 Lorsqu’une demande a été rejetée, le projet peut être soumis une seconde fois s’il a
 
 subi un remaniement essentiel portant sur les points critiqués. La seconde demande
-se fait dans les 12 mois à compter de la communication.43
+se fait dans les 12 mois à compter de la communication.47
 
 Section 4
 
@@ -880,8 +903,27 @@ Art. 29
 organisations bénéficiant d’un soutien financier, leurs objectifs, leurs activités, la
 collaboration avec d’autres organisations, les ressources, le montant des aides financières accordées sous réserve de la compétence budgétaire des Chambres fédérales,
 l’obligation d’établir un rapport explicatif, les critères d’évaluation et l’obligation de
-présentation des comptes.44
+présentation des comptes.48
 2 En règle générale, elles sont conclues pour une durée de trois ans.
+
+45
+46
+47
+48
+
+RS 172.021
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006, en vigueur depuis le
+1er juil. 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006, en vigueur depuis le
+1er juil. 2006 (RO 2006 2643).
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6431).
+
+13
+
+443.113
+
+Cinématographie
 
 Chapitre 4
 Section 1
@@ -895,40 +937,26 @@ Principe
 
 Le paiement s’effectue dans le cadre des crédits accordés dès que le bénéficiaire a
 fourni la preuve que les conditions requises sont remplies.
-Art. 3145
+Art. 3149
 
 Versement par tranches
 
-1 L’office échelonne le paiement du montant de l’aide octroyée en fonction de
+1 L’OFC
 
+échelonne le paiement du montant de l’aide octroyée en fonction de
 l’avancement du projet.
+
 2 Une retenue de 10 % de l’aide attribuée ou 50 000 francs au maximum est opérée
 
 afin de garantir l’obligation de présenter des comptes. Le paiement des tranches est
 effectué au plus tard 30 jours après la présentation du décompte complet et son
-approbation par l’office. Le décompte est réputé approuvé si l’office ne demande pas
+approbation par l’OFC. Le décompte est réputé approuvé si l’OFC ne demande pas
 de compléments ou qu’il n’ordonne aucune autre mesure de vérification pendant ce
 délai.
 3 Les tranches et les conditions à remplir pour leur paiement sont fixés dans la
 
 décision.
-
-43
-44
-45
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-
-13
-
-443.113
 Art. 32
-
-Cinématographie
 
 Prêts
 
@@ -943,7 +971,7 @@ Art. 33
 
 Information
 
-1 Le bénéficiaire d’une aide financière doit informer sans délai l’office de tout chan-
+1 Le bénéficiaire d’une aide financière doit informer sans délai l’OFC de tout chan-
 
 gement significatif concernant les faits sur lesquels repose la demande ou la décision.
 2 La décision fixe le type de rapport que le bénéficiaire doit rendre après la réalisa-
@@ -952,21 +980,33 @@ tion du projet ou de la manifestation soutenue, ou encore à la fin de l’exerc
 3 Lorsque le rapport n’est pas rendu, malgré un avertissement écrit, la décision peut
 
 être révoquée, et le remboursement total ou partiel de l’aide financière exigé.
+
+49
+
+14
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6431).
+
+Encouragement du cinéma. O du DFI
+
 Art. 34
 
-Mention de l’encouragement et exemplaire de l’œuvre46
+443.113
+
+Mention de l’encouragement et exemplaire de l’œuvre50
 
 1 Les bénéficiaires de l’aide financière doivent mentionner de façon bien visible
-l’aide financière octroyée par l’office. L’office règle les détails.
+l’aide financière octroyée par l’OFC. L’OFC règle les détails.
 2 Conjointement à la remise du décompte selon l’art. 35, les bénéficiaires d’une aide
 
-financière mettent à la disposition de l’office un exemplaire au format numérique
-courant du film qui fait l’objet d’une aide.47
+financière mettent à la disposition de l’OFC un exemplaire au format numérique
+courant du film qui fait l’objet d’une aide.51
 Art. 35
 
 Présentation des comptes
 
-1 Un décompte complet doit être présenté à l’office dans un délai de trois mois à
+1 Un décompte complet doit être présenté à l’OFC dans un délai de trois mois à
 
 compter de la réalisation du projet ou de la manifestation soutenue ou de la fin de
 l’exercice.
@@ -974,31 +1014,13 @@ l’exercice.
 au projet et met en regard les documents présentés pour le versement, notamment le
 plan de financement et le budget. L’employeur joint au décompte la preuve que les
 contributions aux assurances sociales des employés participant au projet ont été
-versées.48
-2 L’office vérifie les décomptes par sondages. S’il constate des irrégularités, il peut
+versées.52
+2 L’OFC vérifie les décomptes par sondages. S’il constate des irrégularités, il peut
 
 exiger que le décompte soit entièrement révisé. Si ces irrégularités se confirment, les
 coûts de la révision sont mis à la charge du bénéficiaire.
-46
-47
-
-48
-
-14
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643). Nouvelle teneur
-selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6431).
-Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le 1er janv. 2012
-(RO 2011 6431).
-
-Encouragement du cinéma
-
-443.113
-
 2bis Quand l’aide financière est supérieure à 100 000 francs, un décompte vérifié par
-une société fiduciaire indépendante doit être présenté.49
+une société fiduciaire indépendante doit être présenté.53
 3 Lorsque, malgré un avertissement, le décompte n’a pas été présenté ou qu’il est
 
 incomplet, la décision peut être révoquée, et le remboursement total ou partiel de
@@ -1007,7 +1029,7 @@ cette dernière exigé.
 
 tions.
 
-Section 350
+Section 354
 
 Procédure de conciliation
 
@@ -1015,7 +1037,32 @@ Art. 35a
 1 Si des litiges surviennent avec des requérants à propos du paiement d’une aide
 
 octroyée, de l’exécution d’obligations selon les art. 33 à 35, de la restitution totale
-ou partielle d’une aide financière ou de l’émission d’un certificat d’origine, l’office
+50
+51
+
+52
+53
+54
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 22 juin 2006, en vigueur depuis le
+1er juil. 2006 (RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643). Nouvelle teneur
+selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6431).
+Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6431).
+Introduit par le ch. I de l’O du DFI du 22 juin 2006, en vigueur depuis le 1er juil. 2006
+(RO 2006 2643).
+Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le 1er janv. 2012
+(RO 2011 6431).
+
+15
+
+443.113
+
+Cinématographie
+
+ou partielle d’une aide financière ou de l’émission d’un certificat d’origine, l’OFC
 invite le requérant à participer à une procédure de conciliation avant de rendre une
 décision.
 2 Il sollicite du requérant l’autorisation de soumettre les pièces du dossier aux mem-
@@ -1025,10 +1072,10 @@ refuse l’accès au dossier.
 3 Le comité peut soumettre une proposition de conciliation. Si les parties ne parvien-
 
 nent pas à s’entendre ou si le requérant refuse l’invitation à participer aux négociations de conciliation, le comité peut formuler une recommandation à l’intention de
-l’office. Les art. 24 et 25 sont applicables par analogie.
+l’OFC. Les art. 24 et 25 sont applicables par analogie.
 
 Chapitre 5
-Section 151
+Section 155
 
 Encouragement de films lié au succès
 Calcul des bonifications issues de l’exploitation en salle
@@ -1045,23 +1092,7 @@ comme coproductions.
 
 dont les contributions artistiques et techniques suisses ne correspondent pas à la
 contribution financière de l’entreprise de production suisse.
-
-49
-50
-51
-
-Introduit par le ch. I de l’O du DFI du 22 juin 2006 (RO 2006 2643).
-Introduit par le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-
-15
-
-443.113
 Art. 37
-
-Cinématographie
 
 Entrées de référence
 
@@ -1085,6 +1116,18 @@ Durée d’exploitation
 1 Le calcul des entrées de référence ne prend en compte que les entrées réalisées
 
 durant les deux ans suivant le lancement en salle.
+
+55
+
+16
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6431).
+
+Encouragement du cinéma. O du DFI
+
+443.113
+
 2 Les entrées de référence d’une année civile qui n’ont pas été annoncées avant le
 
 31 janvier de l’année suivante ne sont plus prises en compte.
@@ -1130,13 +1173,6 @@ fois en Suisse pendant au moins une semaine dans deux régions cinématographiqu
 4 Dans le cadre de l’aide liée au succès, sont déterminantes pour la qualification en
 
 documentaire ou en film de fiction:
-
-16
-
-Encouragement du cinéma
-
-443.113
-
 a.
 
 les indications fournies par l’entreprise de production dans sa demande
@@ -1172,6 +1208,11 @@ pour la réalisation: le metteur en scène;
 c.
 
 pour la production: l’entreprise de production;
+17
+
+443.113
+
+Cinématographie
 
 d.
 
@@ -1221,11 +1262,7 @@ de 15 000 entrées.
 
 3 Pour la projection:
 
-17
-
-443.113
-
-Cinématographie
+18
 
 a.
 
@@ -1242,7 +1279,11 @@ c.
 les entreprises de projection ne sont pas tenues d’atteindre le seuil visé à
 l’art. 40, al. 1 à 3.
 
-Section 252
+Encouragement du cinéma. O du DFI
+
+443.113
+
+Section 256
 Calcul des bonifications pour les participations à des festivals et
 les distinctions
 Art. 43
@@ -1271,7 +1312,7 @@ Points de festival
 
 prix et la reconnaissance artistique qui lui est liée sont bonifiées de points de festival
 qui sont portés au crédit du scénario, de la réalisation et de la production.
-2 L’office classe les festivals et les compétitions en catégories selon l’importance
+2 L’OFC classe les festivals et les compétitions en catégories selon l’importance
 
 internationale de la manifestation et l’effet de publicité lié à la participation. La liste
 est régulièrement mise à jour et publiée conformément à l’art. 7, al. 2.
@@ -1279,10 +1320,6 @@ est régulièrement mise à jour et publiée conformément à l’art. 7, al. 2.
 
 remporte un prix.
 4 Les points de festival sont répartis de la manière suivante:
-
-52
-
-18
 
 a.
 
@@ -1294,13 +1331,6 @@ b.
 10 000 points pour la participation aux autres compétitions d’un festival
 international de premier ordre ou pour la participation aux compétitions
 principales d’un festival international majeur; ou
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-
-Encouragement du cinéma
-
-443.113
 
 c.
 
@@ -1318,20 +1348,31 @@ Ayants droit
 1 Les aides financières sont allouées aux personnes visées à l’art. 41. al. 1, let. a à c,
 
 et al. 3.
+56
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6431).
+
+19
+
+443.113
+
+Cinématographie
+
 2 Pour la distribution, les points de festival obtenus avant le lancement du film sont
 
 imputés jusqu’à hauteur du seuil.
 
-Section 353
+Section 357
 Inscription, calcul et notification du montant des bonifications
 Art. 44
 
 Inscription des films et des ayants droit
 
-1 L’entreprise de production est tenue d’inscrire son film auprès de l’office pour
+1 L’entreprise de production est tenue d’inscrire son film auprès de l’OFC pour
 
 obtenir des bonifications.
-2 L’office envoie un accusé de réception. L’inscription doit contenir au moins les
+2 L’OFC envoie un accusé de réception. L’inscription doit contenir au moins les
 
 informations suivantes:
 a.
@@ -1353,25 +1394,15 @@ d.
 
 indications sur le distributeur et sur d’éventuelles participations à des festivals.
 
-3 Un film qui a obtenu de l’office une aide à la réalisation selon l’art. 14 ou 15a est
+3 Un film qui a obtenu de l’OFC une aide à la réalisation selon l’art. 14 ou 15a est
+
 réputé inscrit pour l’aide liée au succès. S’il manque certaines indications selon
-l’al. 2, l’office invite le producteur à les produire. Si, malgré un rappel, les compléments d’informations ne sont pas remis à l’office, la production est exclue de l’aide
+l’al. 2, l’OFC invite le producteur à les produire. Si, malgré un rappel, les compléments d’informations ne sont pas remis à l’OFC, la production est exclue de l’aide
 liée au succès pour ce film.
-4 Les participations à des festivals et les prix sont à annoncer à l’office avant la fin
+4 Les participations à des festivals et les prix sont à annoncer à l’OFC avant la fin de
 
-de l’année civile concernée, y compris dans les cas visés à l’al. 3. Les inscriptions
+l’année civile concernée, y compris dans les cas visés à l’al. 3. Les inscriptions
 tardives ne sont pas recevables.
-53
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-
-19
-
-443.113
-
-Cinématographie
-
 5 Si
 
 le film est inscrit par un autre ayant droit que l’entreprise de production,
@@ -1384,8 +1415,20 @@ Art. 44a
 
 Inscription des distributeurs et des entreprises de projection
 
-Si un film selon l’art. 44 est inscrit auprès de l’office pour l’aide liée au succès, les
+Si un film selon l’art. 44 est inscrit auprès de l’OFC pour l’aide liée au succès, les
 ayants droit sont réputés inscrits par le fait que le nombre de représentations et
+
+57
+
+20
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6431).
+
+Encouragement du cinéma. O du DFI
+
+443.113
+
 d’entrées dans le cadre de l’obligation de communiquer des entreprises de distribution et de projection a été annoncé.
 Art. 44b
 
@@ -1436,9 +1479,6 @@ par film documentaire .
 5 Du 1er janvier 2012 au 31 décembre 2016, le montant de l’entrée de référence et du
 
 point de festival est réduit comme suit pour la distribution et la projection:
-
-20
-
 a.
 
 1 fr. 70 pour la distribution, 200 000 francs au maximum par année civile;
@@ -1448,11 +1488,7 @@ b.
 2 fr. 80 pour l’entreprise de projection, 7500 francs au maximum par entreprise de projection, par film et par région cinématographique, soit au total un
 maximum de 150 000 francs par année et entreprise de projection.
 
-Encouragement du cinéma
-
 Art. 44c
-
-443.113
 
 Réduction et répartition des bonifications
 
@@ -1466,6 +1502,12 @@ montants maximums selon l’art. 44b, les entreprises de projection liées écon
 3 Si les entrées de référence d’un film dépassent les seuils visés à l’art. 39 ou à
 
 l’art. 44b, al. 4, les bonifications pour la projection sont réparties proportionnellement entre toutes les entreprises qui ont projeté le film.
+21
+
+443.113
+
+Cinématographie
+
 4 Si le montant total des bonifications dépasse les crédits à disposition, la réduction
 
 des bonifications touche le scénario, la réalisation et la production avant la distribution et la projection.
@@ -1473,10 +1515,10 @@ Art. 44d
 
 Compte de bonifications et communications sur l’état du compte
 
-1 L’office ouvre un compte individuel pour chaque ayant droit inscrit et y indique les
+1 L’OFC ouvre un compte individuel pour chaque ayant droit inscrit et y indique les
 
 bonifications issues de l’exploitation en salle ou en festival des films auxquels
-l’ayant droit a participé. L’office fait le décompte une fois par année civile.
+l’ayant droit a participé. L’OFC fait le décompte une fois par année civile.
 2 L’état du compte, les modifications inscrites et le délai d’expiration des bonifica-
 
 tions sont communiqués à l’ayant droit. Si celui-ci n’est pas d’accord avec le
@@ -1489,7 +1531,7 @@ créditées.
 
 n’est pas applicable.
 
-Section 454
+Section 458
 
 Utilisation des bonifications
 
@@ -1505,18 +1547,6 @@ producteur délégué suisse.
 
 mêmes les bonifications inférieures à 50 000 francs dans de nouveaux projets de
 films.
-
-54
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-
-21
-
-443.113
-
-Cinématographie
-
 3 Les bonifications dépassant 50 000 francs par personne ne peuvent être versées
 
 qu’à une maison de production. L’ayant droit doit être d’accord avec ce versement et
@@ -1524,11 +1554,23 @@ la maison de production doit garantir que ces montants seront employés conform�
 Les bonifications relatives à la réalisation et au scénario doivent être affectées à la
 rétribution des activités correspondantes. Les montants dépassant les honoraires
 peuvent être réinvestis sous forme de participations.
-4 L’office peut, pour certains postes budgétaires, notamment le paiement des droits,
+4 L’OFC peut, pour certains postes budgétaires, notamment le paiement des droits,
 
 les honoraires du scénariste, du réalisateur et du producteur et les coûts administratifs de la production, établir une limite supérieure des coûts imputables ou limiter le
 pourcentage de ces coûts. Ces plafonds doivent être publiés.
+
+58
+
+22
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6431).
+
+Encouragement du cinéma. O du DFI
+
 Art. 45a
+
+443.113
 
 Traitement, document servant au tournage et scénario
 
@@ -1553,7 +1595,9 @@ de projets, à la production et à la postproduction de films suisses ou à des 
 2 Les bonifications issues de coproductions où le réalisateur n’est pas suisse ne
 
 peuvent être réinvesties que dans des films suisses ou des coproductions où le réalisateur et le producteur délégué sont suisses.
-3 Pour garantir des moyens suffisants à la réalisation, l’office peut fixer une limite
+2bis Les bonifications générées par des films suisses ou des coproductions avec
+réalisateur suisse peuvent également être réinvesties dans la production de coproductions où le réalisateur et le producteur délégué ne sont pas suisses.59
+3 Pour garantir des moyens suffisants à la réalisation, l’OFC peut fixer une limite
 
 maximale à l’utilisation de bonifications pour le développement de projets. Ce
 plafond doit être publié.
@@ -1567,27 +1611,31 @@ Distribution et promotion
 frais de publicité et de marketing et les coûts des copies de film sont imputables. Les
 bonifications peuvent être affectées à des garanties minimales jusqu’à concurrence
 de 75 % de la garantie payée.
-
-22
-
-Encouragement du cinéma
-
-443.113
-
 2 Dans des cas fondés et en l’absence de toute autre forme d’aide, les bonifications
 
 peuvent être affectées à la distribution de films en provenance d’Etats membres du
 Conseil de l’Europe dont le budget de réalisation ne dépasse pas 10 millions de
 francs. Une entreprise de distribution ne peut affecter plus de 25 % de la bonification
 de l’année à la distribution de tels films.
+
+59
+
+Introduit par le ch. I de l’O du DFI du 12 août 2013, en vigueur depuis le 1er sept. 2013
+(RO 2013 3543).
+
+23
+
+443.113
 Art. 46
+
+Cinématographie
 
 Cession
 
 Les bénéficiaires peuvent céder leurs bonifications à une autre personne de la même
-catégorie (art. 41, al. 1) qui les utilisera conformément aux dispositions de la présente section. Le contrat de cession doit être présenté à l’office.
+catégorie (art. 41, al. 1) qui les utilisera conformément aux dispositions de la présente section. Le contrat de cession doit être présenté à l’OFC.
 
-Section 555
+Section 560
 
 Paiement des bonifications et délai d’expiration
 
@@ -1597,7 +1645,7 @@ Demande de paiement
 
 1 Quiconque veut affecter des bonifications de l’aide liée au succès à un nouveau
 
-projet doit déposer une requête auprès de l’office. Les dispositions des chap. 3 et 4
+projet doit déposer une requête auprès de l’OFC. Les dispositions des chap. 3 et 4
 s’appliquent par analogie.
 2 La demande doit désigner précisément l’affectation, l’objet du réinvestissement et
 
@@ -1610,7 +1658,7 @@ présentation du décompte final du nouveau projet. Elles peuvent être versées
 tranches afin d’assurer le respect des conditions de leur utilisation.
 4 Une cession de bonifications (art. 46) ou leur mise en gages ne prend effet pour
 
-l’office que quand celui-ci, informé de la cession ou de la mise en gages, a approuvé
+l’OFC que quand celui-ci, informé de la cession ou de la mise en gages, a approuvé
 le paiement des bonifications.
 Art. 47a
 
@@ -1619,9 +1667,6 @@ Avance sur les bonifications
 Un ayant droit peut, avant toute communication sur l’état de son compte visée à
 l’art. 44d, demander le versement d’une avance se montant à 50 % au maximum du
 total probable de la bonification issue des entrées déjà comptabilisées et non pondérées ou de l’exploitation dans les festivals:
-
-55
-
 a.
 
 s’il apporte la preuve que le seuil visé à l’art. 40 est atteint;
@@ -1634,29 +1679,34 @@ c.
 
 s’il n’existe aucun doute sur le droit du requérant.
 
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-
-23
-
-443.113
-
-Cinématographie
-
 Art. 47b
 
 Echéance
 
 1 Les bonifications de l’aide liée au succès viennent à échéance si elles ne sont pas
 
-utilisées dans les deux ans suivant l’annonce d’un nouveau projet de film au sens des
-dispositions de la section 4.
+réinvesties pour un nouveau projet de film au sens des dispositions de la section 4
+dans les deux ans suivant leur communication.61
+60
+61
+
+24
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6431).
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 août 2013, avec effet au 1er sept. 2013
+(RO 2013 3543).
+
+Encouragement du cinéma. O du DFI
+
+443.113
+
 2 Le délai visé à l’al. 1 est réputé respecté si la demande de paiement des bonifica-
 
-tions est déposée auprès de l’office avant l’échéance des deux ans (art. 19, al. 3) et
+tions est déposée auprès de l’OFC avant l’échéance des deux ans (art. 19, al. 3) et
 que les autres conditions posées au versement sont remplies.
 
-Chapitre 656
+Chapitre 662
 Encouragement de la diversité de l’offre pour la distribution et
 la projection
 Art. 48
@@ -1696,10 +1746,10 @@ d.
 dont la distribution n’est pas déjà soutenue par des mesures du programme
 MEDIA (de façon sélective ou automatique).
 
-3 Les demandes doivent parvenir à l’office au plus tard le jour de la sortie en salle.
+3 Les demandes doivent parvenir à l’OFC au plus tard le jour de la sortie en salle. Le
 
-Le versement des aides financières intervient après examen du décompte sur la base
-des entrées et des coûts effectifs. Les directives du chap. 3 s’appliquent par analogie.
+versement des aides financières intervient après examen du décompte sur la base des
+entrées et des coûts effectifs. Les directives du chap. 3 s’appliquent par analogie.
 Art. 49
 
 Encouragement à la projection
@@ -1709,28 +1759,26 @@ Encouragement à la projection
 versée au titre de l’encouragement de la diversité de l’offre. Peuvent bénéficier de
 l’encouragement les exploitants de salles enregistrés qui proposent une offre de
 films diversifiée et continuellement renouvelée.
-
-56
-
-24
-
-Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
-1er janv. 2012 (RO 2011 6431).
-
-Encouragement du cinéma
-
-443.113
-
 2 Les aides financières sont calculées au prorata de la contribution à la diversité de
 
 l’offre. La taille de la région et un éventuel accès au programme MEDIA sont pris
 en compte.
-3 L’office fixe chaque année les contributions maximales, les régions, les parts et les
-
+3 L’OFC fixe chaque année les contributions maximales, les régions, les parts et les
 pays d’origine déterminants pour le calcul de la diversité du programme.
+62
+
+Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
+1er janv. 2012 (RO 2011 6431).
+
+25
+
+443.113
+
+Cinématographie
+
 4 Les exploitants de salles qui demandent un soutien doivent inscrire leurs salles
 
-auprès de l’office au début de chaque année civile.
+auprès de l’OFC au début de chaque année civile.
 Art. 50 et 51
 Abrogés
 
@@ -1742,19 +1790,19 @@ Art. 52
 
 Exécution
 
-L’office exécute la présente ordonnance.
+L’OFC exécute la présente ordonnance.
 Art. 53
 
 Abrogation du droit en vigueur
 
 1 Le règlement du Département fédéral de l’intérieur du 13 décembre 1996 concer-
 
-nant l’encouragement sélectif du cinéma57 est abrogé.
+nant l’encouragement sélectif du cinéma63 est abrogé.
 2 Le règlement du Département fédéral de l’intérieur du 13 décembre 1996 sur la
 
-mise en œuvre de l’aide au cinéma liée au succès58 est abrogé sous réserve de
+mise en œuvre de l’aide au cinéma liée au succès64 est abrogé sous réserve de
 l’art. 54 de la présente ordonnance.
-Art. 5459
+Art. 5465
 
 Dispositions transitoires de la modification du 12 décembre 2011
 
@@ -1771,48 +1819,51 @@ l’art. 44, al. 3, de films soutenus par une aide à la réalisation s’appliq
 rétroactif aux films sortis en salle de 2007 à 2011. Les bonifications sont calculées
 conformément à l’al. 1.
 3 Les demandes d’aide sélective pour les films de télévision sont examinées selon
-l’ancien droit jusqu’au 31 décembre 2012 (art. 1360 et ch. 2.4.2. let. b. de l’annexe61)
+l’ancien droit jusqu’au 31 décembre 2012 (art. 1366 et ch. 2.4.2. let. b. de l’annexe67)
 dans sa teneur en vigueur jusqu’au 31 décembre 2011.
-57
-58
-59
-60
+
+63
+64
+65
+66
+67
+
+26
 
 [RO 1997 1598]
 [RO 1997 1598, 1999 1628, 2002 2766]
 Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 6431).
 RO 2003 305, 2009 4719
+RO 2006 2643
 
-25
+Encouragement du cinéma. O du DFI
 
-443.113
 Art. 55
 
-Cinématographie
+443.113
 
 Entrée en vigueur
 
 1 La présente ordonnance entre en vigueur le 1er janvier 2003.
-2 L’annexe est valable jusqu’au 31 décembre 2015.62
-3 ...63
+2 L’annexe est valable jusqu’au 31 décembre 2015.68
+3 …69
 
-61
-62
-63
+68
+69
 
-26
-
-RO 2006 2643
 Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 6431).
 Introduit par le ch. I de l’O du DFI du 8 déc. 2005 (RO 2005 5725). Abrogé par le ch. I de
 l’O du DFI du 12 déc. 2011, avec effet au 1er janv. 2012 (RO 2011 6431).
 
-Encouragement du cinéma
+27
 
 443.113
-Annexe64
+
+Cinématographie
+
+Annexe70
 (art. 2)
 
 Régimes d’encouragement du cinéma de 2012 à 2015
@@ -1852,17 +1903,18 @@ e. aide au démarrage;
 f. encouragement à la participation à des festivals;
 g. soutien à l’exportation.
 
-64
+70
+
+28
 
 Nouvelle teneur selon le ch. I de l’O du DFI du 12 déc. 2011, en vigueur depuis le
 1er janv. 2012 (RO 2011 6431).
 
-27
+Encouragement du cinéma. O du DFI
 
-443.113
 2.
 
-Cinématographie
+443.113
 
 Diversité de l’offre
 La Confédération favorise la diversité de l’offre dans les salles de cinéma
@@ -1899,23 +1951,27 @@ suivants:
 a. aides à la fondation de formation continue FOCAL;
 b. contributions à des cinéastes pour les frais de formation continue européenne.
 
-28
+29
 
-Encouragement du cinéma
+443.113
 
 III.
 
-443.113
+Cinématographie
 
 Objectifs de l’encouragement et indicateurs d’évaluation
 
 A. Evaluation
-L’office établit périodiquement un rapport concernant la mise en œuvre des régimes
+L’OFC établit périodiquement un rapport concernant la mise en œuvre des régimes
 d’encouragement et notamment la réalisation des objectifs énumérés ci-après pour
 les différents domaines d’encouragement. L’évaluation finale est effectuée par des
 spécialistes externes.
-B. Objectifs dans le domaine de la création cinématographique suisse au stade
-de la réalisation
+
+B. Objectifs dans le domaine de la création cinématographique suisse
+au stade de la réalisation
+
+30
+
 1.
 
 Dans la phase de développement des films (aide à l’écriture du traitement et
@@ -1954,11 +2010,10 @@ l’offre cinématographique en Suisse;
 3.2 faire en sorte que les films suisses et les coproductions soient exploités
 dans des festivals suisses et étrangers importants afin de donner une
 image positive du cinéma suisse;
-29
+
+Encouragement du cinéma. O du DFI
 
 443.113
-
-Cinématographie
 
 3.3 accroître le nombre de films réalisés dans le cadre de coproductions;
 3.4 donner aux cinéastes suisses la possibilité de constituer des réseaux et
@@ -1968,9 +2023,6 @@ ensemble;
 la possibilité de réaliser leurs films de master en collaboration avec des
 entreprises de production indépendantes afin de faciliter leur entrée
 dans le monde de la production.
-
-30
-
 4.
 
 Les indicateurs à cet effet sont les suivants:
@@ -2014,16 +2066,18 @@ suisse;
 Les indicateurs à cet effet sont les suivants:
 8.1 nombre de scénarios et de documents servant au tournage et qui ont vu
 le jour grâce à l’aide liée au succès;
-
-Encouragement du cinéma
+31
 
 443.113
+
+Cinématographie
 
 8.2 nombre de projets de films développés et portés à l’écran grâce à l’aide
 liée au succès;
 8.3 nombre d’entrées, de participations à des festivals ou à des prix remportés à des festivals pour des films et des scénarios développés ou produits grâce à l’aide liée au succès;
 8.4 part des ressources fédérales de l’aide sélective et de l’aide liée au succès dans le financement de films exploités avec succès dans les salles
 ou ayant remporté des prix à des festivals importants.
+
 C. Objectifs de la création cinématographique au stade de l’exploitation
 1.
 
@@ -2073,6 +2127,9 @@ dans lesquels les entreprises de distribution ont investi des ressources de
 l’aide liée au succès, et la répartition des entrées par régions linguistiques.
 
 D. Objectifs dans le domaine de la diversité de l’offre
+
+32
+
 1.
 
 La promotion de la diversité de l’offre, destinée aux cinémas d’art et d’essai
@@ -2082,16 +2139,16 @@ une offre cinématographique variée et de haute qualité en Suisse.
 2.
 
 Les indicateurs à cet effet sont les suivants:
-31
 
-443.113
+Encouragement du cinéma. O du DFI
+
 2.1
 2.2
 2.3
 2.4
 2.5
 
-Cinématographie
+443.113
 
 nombre de films exploités dans les salles;
 nombre d’entrées et de lieux d’exploitation correspondants;
@@ -2112,8 +2169,6 @@ leur équipement de projection.
 
 E. Objectifs dans le domaine de la culture cinématographique
 1.
-
-32
 
 La promotion de la culture cinématographique vise les objectifs suivants:
 1.1 faciliter et coordonner l’accès aux informations concernant la création
@@ -2146,10 +2201,11 @@ métiers du cinéma et la collaboration internationale, d’autre part.
 Les indicateurs à cet effet sont les suivants:
 – participations et prix à d’importantes compétitions de festivals,
 – nombre de droits cinématographiques vendus à l’étranger,
-
-Encouragement du cinéma
+33
 
 443.113
+
+Cinématographie
 
 –
 –
@@ -2175,8 +2231,11 @@ Les indicateurs à cet effet sont les suivants:
 – participation du public à des tables rondes et à des manifestations
 analogues consacrées au cinéma suisse;
 – exploitation des films hors des salles.
+
 F. Objectifs dans le domaine de la formation continue
 1.
+
+34
 
 Les objectifs à atteindre par l’aide à la formation continue sont les suivants:
 1.1 offrir à la relève un accompagnement et un encadrement professionnels
@@ -2193,21 +2252,15 @@ plan international.
 L’indicateur à cet effet est le nombre et le type de cours de formation
 continue dans les cinq années écoulées.
 
-33
+Encouragement du cinéma. O du DFI
 
 443.113
 
 IV.
 
-Cinématographie
-
 Instruments et critères d’encouragement déterminants
 dans le domaine de la création cinématographique suisse
-
 A. Instruments sélectifs et critères
-
-34
-
 1.
 
 Aide à l’écriture de traitements et de scénarios: les scénaristes suisses et les
@@ -2247,9 +2300,11 @@ de la production, dans l’optique notamment du financement et de la
 réalisation du film. S’agissant des films d’animation, la réalisation d’un
 film pilote est éligible pour l’aide.
 
-Encouragement du cinéma
+35
 
 443.113
+
+Cinématographie
 
 2.2 En matière d’aide au développement de projets, une attention particulière sera portée aux critères suivants:
 a. originalité et qualité artistique du scénario ou du traitement;
@@ -2262,6 +2317,8 @@ b. qualité de la stratégie d’exploitation, intégration de différentes plat
 c. coopération entre cinéastes et autres spécialistes des médias;
 d. accès à d’autres soutiens.
 3.
+
+36
 
 Aide à la réalisation: les entreprises suisses de production peuvent solliciter
 une aide financière à la réalisation d’un long métrage de cinéma, et à la
@@ -2291,11 +2348,9 @@ e. potentiel d’exploitation en salle ou dans des festivals internationaux;
 f. contribution à la diversité de l’offre;
 g. nécessité et proportionnalité de la contribution demandée.
 
-35
+Encouragement du cinéma. O du DFI
 
 443.113
-
-Cinématographie
 
 3.4 Les projets de films d’animation peuvent être soutenus quels qu’en
 soient la longueur ou le support d’exploitation. Les projets de films
@@ -2323,13 +2378,11 @@ f. nécessité et proportionnalité de la contribution demandée.
 leur a été annoncée au titre de l’encouragement sélectif pour préparer la
 réalisation d’un long métrage de fiction (préparation du tournage). La
 décision de paiement tient compte des critères suivants:
-a. déclaration d’intention de l’office;
+a. déclaration d’intention de l’OFC;
 b. réalisation du projet dans les six mois suivants, ou financement de
 l’ensemble du projet assuré à 50 % au moins (sans aides fédérales);
 c. plausibilité des mesures prévues.
 4.
-
-36
 
 Aide à la postproduction: les entreprises suisses de production peuvent solliciter une aide financière pour les coûts techniques et artistiques liés à la
 postproduction. Sont pris en compte les coûts des travaux de finition du film,
@@ -2343,15 +2396,20 @@ de production déjà engagés et leur financement doivent être mentionnés de
 manière détaillée dans la demande. L’aide financière est versée après
 l’examen des comptes de postproduction.
 
-Encouragement du cinéma
+37
 
 443.113
+
+Cinématographie
 
 4.1 En matière d’aide à la postproduction, une attention particulière sera
 portée aux critères suivants:
 a. existence d’un prémontage;
 b. qualité de la stratégie d’exploitation;
 c. contribution de l’entreprise de distribution.
+
+38
+
 5.
 
 Aide au démarrage: pour la sortie en salle, les entreprises de distribution
@@ -2363,9 +2421,8 @@ dans les régions périphériques et visant une exploitation dépassant les fron
 sortie en salle d’un court métrage suisse associé à un long métrage. Le versement de l’aide financière intervient au terme de l’exploitation en salle et
 après examen du décompte des coûts de promotion. L’aide est calculée selon
 un barème dégressif proportionnel aux entrées réalisées par l’entreprise de
-distribution. L’office fixe et publie chaque année les montants maximums,
-les taux des aides, la clé de réduction et les forfaits pour les films de court
-métrage.
+distribution. L’OFC fixe et publie chaque année les montants maximums, les
+taux des aides, la clé de réduction et les forfaits pour les films de court métrage.
 5.1 Une attention particulière sera portée aux critères suivants lors de
 l’évaluation des demandes d’aide au démarrage:
 a. nombre minimum de séances et d’entrées;
@@ -2378,7 +2435,7 @@ d. nombre de régions linguistiques où le film est exploité.
 Aide à la participation à un festival et à une compétition: les entreprises
 suisses de production et les cinéastes suisses qui présentent un film en compétition à un festival étranger important ou qui sont nominés pour un prix
 étranger important peuvent solliciter une aide financière pour le sous-titrage
-et la promotion et pour leurs frais de voyage. L’office publie chaque année
+et la promotion et pour leurs frais de voyage. L’OFC publie chaque année
 une liste des montants maximums de l’aide, des festivals et des prix reconnus.
 
 7.
@@ -2386,7 +2443,7 @@ une liste des montants maximums de l’aide, des festivals et des prix reconnus.
 Aide à l’exportation: les entreprises de production suisses peuvent demander
 des aides financières aux frais d’exploitation pour la distribution dans les
 pays européens de longs métrages suisses ou de coproductions avec réalisateur suisse et producteur délégué suisse. Le coût des copies, les frais de promotion et de publicité peuvent être pris en compte. Les aides financières sont
-calculées selon un barème dégressif au prorata des recettes en salle. L’office
+calculées selon un barème dégressif au prorata des recettes en salle. L’OFC
 fixe et publie chaque année les montants maximums, les taux des aides et la
 clé de réduction.
 7.1 Une attention particulière sera portée aux critères suivants lors de l’examen des requêtes:
@@ -2394,14 +2451,13 @@ a. qualité et volume de l’exploitation prévue en salle;
 b. contribution de l’entreprise de distribution;
 c. accès aux systèmes d’encouragement nationaux ou européens.
 
-37
+Encouragement du cinéma. O du DFI
 
-443.113
 8.
 
-Cinématographie
+443.113
 
-Mesures non pécuniaires: l’office peut également soutenir la production
+Mesures non pécuniaires: l’OFC peut également soutenir la production
 cinématographique indépendante par des mesures non pécuniaires, par
 exemple par des conseils, des recommandations et des patronages (art. 13,
 al. 2, LCin).
@@ -2411,12 +2467,6 @@ B. Instruments de l’aide liée au succès
 
 V.
 
-Instruments et critères d’encouragement dans le domaine
-de la diversité de l’offre
-1.
-
-38
-
 Les bonifications de l’aide liée au succès doivent être investies dans un nouveau projet cinématographique par les personnes et les entreprises éligibles
 en vertu des dispositions des chap. 4 et 5. Sur ce chapitre, une attention particulière sera portée aux critères suivants:
 a. les auteurs et les réalisateurs réinvestissent en premier lieu leurs bonifications dans le développement de traitements, de scénarios ou de
@@ -2425,14 +2475,18 @@ b. les entreprises de production sont tenues de réinvestir au moins 20 % de
 leurs bonifications annuelles dans le développement d’un sujet ou d’un
 projet.
 
+Instruments et critères d’encouragement dans le domaine
+de la diversité de l’offre
+1.
+
 Aide au cinéma d’art et d’essai et aide à la numérisation: les entreprises de
 projection enregistrées qui contribuent de manière importante à la diversité
 de l’offre peuvent solliciter une aide financière annuelle (aide au cinéma
 d’art et d’essai). L’aide financière est calculée selon l’apport à la diversité de
 l’offre sur la base d’un décompte par salle. Les exigences en matière de
-diversité de l’offre sont plus élevées dans les grandes villes que dans les villes de moyenne importance ou les régions rurales. L’office fixe chaque
-année les montants maximums, les pays d’origine pris en compte, les régions
-et les taux de contribution applicables.
+diversité de l’offre sont plus élevées dans les grandes villes que dans les villes de moyenne importance ou les régions rurales. L’OFC fixe chaque année
+les montants maximums, les pays d’origine pris en compte, les régions et les
+taux de contribution applicables.
 1.1 Une attention particulière sera portée aux critères suivants pour l’octroi
 de l’aide financière:
 a. part d’entrées et de films des pays d’origine pris en compte;
@@ -2449,9 +2503,11 @@ maximum (aide à la numérisation). Le passage au numérique doit être
 effectué d’ici à la fin de 2013. Les entreprises de projection gérant plus
 de 24 salles sur l’ensemble du territoire suisse et les complexes cinéma-
 
-Encouragement du cinéma
+39
 
 443.113
+
+Cinématographie
 
 tographiques de plus de six salles ne reçoivent pas d’aide. Les demandes concernant les salles en régions rurales peuvent être privilégiées.
 2.
@@ -2463,7 +2519,7 @@ dont le budget de production est inférieur à 10 millions de francs. Les mesure
 d’un taux de soutien supérieur. Le versement de l’aide financière intervient
 au terme de l’exploitation en salle et après examen du décompte. L’aide est
 calculée selon un barème dégressif proportionnel aux entrées en salle.
-L’office fixe et publie chaque année les montants maximums, les taux
+L’OFC fixe et publie chaque année les montants maximums, les taux
 minima, la liste des pays d’origine et des taux de contributions correspondants et la clé de réduction.
 2.1 Une attention particulière sera portée aux critères suivants lors de
 l’évaluation des demandes:
@@ -2497,23 +2553,24 @@ enfants et les jeunes;
 e. à faciliter l’accès aux films suisses et aux films étrangers de qualité;
 f. à améliorer les réseaux des professionnels du cinéma en Suisse et
 la collaboration internationale;
-39
+
+40
+
+Encouragement du cinéma. O du DFI
 
 443.113
-
-Cinématographie
 
 g.
 
 à faire en sorte que les films suisses soient diffusés et présents à
 l’étranger.
 1.1 Les aides financières sont en principe allouées sur la base d’une
-convention de prestations entre l’organisation concernée et l’office
+convention de prestations entre l’organisation concernée et l’OFC
 (art. 29). La sélection des organisations parmi toutes celles qui entrent
 en ligne de compte pour une convention de prestations s’opère sur la
 base d’un appel d’offres. Il y a possibilité de faire appel à des experts
 pour évaluer les demandes. Les conventions de prestations passées avec
-l’office sont conclues pour plusieurs années.
+l’OFC sont conclues pour plusieurs années.
 1.2 Une attention particulière sera portée aux critères suivants lors de la
 sélection des organisations:
 a. qualité et cohérence des programmes, des rapports ou des informations proposés au public;
@@ -2525,9 +2582,7 @@ cinématographique et exploitation de synergies;
 e. contribution à la promotion de la création cinématographique;
 f. contribution à l’innovation et utilisation de nouveaux médias.
 
-65
-
-40
+71
 
 2.
 
@@ -2545,21 +2600,23 @@ la Confédération.
 
 3.
 
-Mesures non pécuniaires: l’office peut soutenir les efforts entrepris dans le
+Mesures non pécuniaires: l’OFC peut soutenir les efforts entrepris dans le
 domaine de la culture cinématographique et destinés notamment à sensibiliser la population à la culture cinématographique et à la création cinématographique suisse par des mesures non pécuniaires telles que des conseils,
 des recommandations ou des patronages (art. 13, al. 2, LCin).
 
 4.
 
-Prix du cinéma suisse: l’office attribue des prix pécuniaires et des prix honorifiques pour les meilleurs films et les meilleurs cinéastes sur la base des
+Prix du cinéma suisse: l’OFC attribue des prix pécuniaires et des prix honorifiques pour les meilleurs films et les meilleurs cinéastes sur la base des
 dispositions de l’ordonnance du DFI du 30 septembre 2004 sur le Prix du
-cinéma suisse65.
+cinéma suisse71.
 
 RS 443.116
 
-Encouragement du cinéma
+41
 
 443.113
+
+Cinématographie
 
 VII.
 
@@ -2576,10 +2633,10 @@ besoins de la branche dans tous les métiers artistiques et techniques du
 cinéma.
 1.1 Les aides financières aux institutions de formation continue sont en
 principe allouées sur la base d’une convention de prestations entre
-l’institution concernée et l’office (art. 29). La sélection des institutions
+l’institution concernée et l’OFC (art. 29). La sélection des institutions
 entrant en ligne de compte pour une convention de prestations s’opère
 sur la base d’un appel d’offres. Il est possible de faire appel à des
-experts pour évaluer les demandes. Les conventions de prestations passées avec l’office sont valables plusieurs années.
+experts pour évaluer les demandes. Les conventions de prestations passées avec l’OFC sont valables plusieurs années.
 1.2 La sélection des institutions de formation continue s’opère notamment
 sur la base des critères suivants:
 a. qualité de l’offre de formation;
@@ -2595,7 +2652,7 @@ qui participent à des mesures de perfectionnement européennes reconnues
 peuvent solliciter une aide financière pour leur frais de voyage et de séjour à
 l’étranger. Sont notamment soutenues les mesures de formation continue
 proches de la pratique et qui sont de nature à approfondir les connaissances
-professionnelles du requérant. L’office publie chaque année les montants
+professionnelles du requérant. L’OFC publie chaque année les montants
 maximums, les programmes de perfectionnement reconnus et les coûts éligibles.
 2.1 Une attention particulière sera portée aux critères suivants lors de
 l’évaluation des demandes de participation financières à la formation
@@ -2604,10 +2661,4 @@ a. aptitude du requérant à parfaire sa formation;
 b. pertinence de la formation continue et rapport à la pratique;
 c. type et montant des coûts budgétés.
 
-41
-
-443.113
-
 42
-
-Cinématographie
