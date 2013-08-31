@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "721.11"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/721.11/versions/1071/show_as_json"
+version: "2013-09-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/721.11/versions/1371/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20144"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Baugesetz
 
 (PBG)
 
-Vom 26. November 1998 (Stand 1. Januar 2013)
+Vom 26. November 1998 (Stand 1. September 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -425,13 +425,23 @@ beschliesst:
 
 ## 6.2. Baubewilligung und Baueinsprache
 
-###### § 44 \* Bewilligungspflicht, Pflicht zur Bauanzeige
+###### § 44 \* Bewilligungspflicht \*
 
 <sup>1</sup> Wer Bauten und Anlagen erstellen, ändern oder anders nutzen will, bedarf einer Bewilligung der zuständigen Gemeindebehörde. Vorbehalten bleibt § 6 Abs. 1 dieses Gesetzes.
 
-<sup>2</sup> Geringfügige Bauvorhaben, welche die nachbarlichen und die öffentlichen Interessen nicht erheblich berühren, sind der zuständigen Gemeindebehörde mit einer Bauanzeige zu melden. Die Gemeindebehörde teilt die Anzeigen für Bauten und Anlagen ausserhalb der Bauzonen umgehend der Baudirektion mit.
+<sup>2</sup> … \*
+
+<sup>3</sup> … \*
+
+###### § 44a \* Pflicht zur Bauanzeige, Solaranlagen
+
+<sup>1</sup> Geringfügige Bauvorhaben und Solaranlagen, welche die nachbarlichen und die öffentlichen Interessen nicht erheblich berühren, sind der zuständigen Gemeindebehörde mit einer Bauanzeige zu melden.
+
+<sup>2</sup> Die Gemeindebehörde teilt die Anzeigen für Bauten und Anlagen ausserhalb der Bauzonen umgehend der Baudirektion mit.
 
 <sup>3</sup> Erhebt die zuständige Behörde innert 20 Tagen seit Empfang der Bauanzeige durch die Gemeindebehörde keine Einwendungen, darf das Vorhaben ausgeführt werden.
+
+<sup>4</sup> Solaranlagen auf Kultur- und Naturdenkmälern von kantonaler oder nationaler Bedeutung bedürfen stets einer Baubewilligung. Sie dürfen solche Denkmäler nicht wesentlich beeinträchtigen.
 
 ###### § 45 \* Ablauf des Baubewilligungs- und Baueinspracheverfahrens
 
@@ -719,7 +729,7 @@ beschliesst:
 
 <sup>3</sup> Ausserhalb der Bauzonen gilt für die Bestandesgarantie das Bundesgesetz über die Raumplanung[^17]. \*
 
-<sup>4</sup> Bestehende Gebäude dürfen mit einer zusätzlichen äusseren Wärmedämmung die Grenz-, Gebäudeabstands-, Längen- und die Höhenvorschriften um jenes Mass unter- bzw. überschreiten, das für eine ausreichende Wärmedämmung notwendig ist. \*
+<sup>4</sup> Bestehende Gebäude, welche einen bundesrechtlich bestimmten Baustandard[^18] erreichen, dürfen die von Grenz-, Gebäude-, Gewässer-, Strassenabstands- und Baulinienvorschriften oder gegenüber Parkplätzen festgelegten Abstände mit einer Wärmedämmung oder Anlage zur besseren Nutzung einheimischer erneuerbarer Energie um höchstens 20 cm überragen. \*
 
 ###### § 73 \* Wahl der Schätzungskommission
 
@@ -727,23 +737,23 @@ beschliesst:
 
 ###### § 74 Verwaltung und Nachführung von raumbezogenen Daten
 
-<sup>1</sup> Die Genehmigung nach Abs. 1 ist nach den Vorschriften über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen zu veröffentlichen. \*
+<sup>1</sup> Die Bewirtschaftung von Geobasisdaten richtet sich nach den Bestimmungen des Gesetzes über Geoinformation im Kanton Zug[^19] \*
 
 <sup>2</sup> Die Gemeinden sind verpflichtet, dem Kanton ihre raumbezogenen Daten in digitaler Form zu übermitteln, sobald sie Gegenstand eines Vorprüfungs- oder Genehmigungsverfahrens bilden. \*
 
 <sup>3</sup> Auf dem Weg der elektronischen Übermittlung von der befugten Stelle ausgefertigte Pläne gelten als Originalpläne. \*
 
-###### § 75 Änderung bisherigen Rechts[^18]
+###### § 75 Änderung bisherigen Rechts[^20]
 
 ###### § 76 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Das Baugesetz für den Kanton Zug vom 18. Mai 1967[^19] wird aufgehoben.
+<sup>1</sup> Das Baugesetz für den Kanton Zug vom 18. Mai 1967[^21] wird aufgehoben.
 
 ###### § 77 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung.
 
-<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^20]
+<sup>2</sup> Der Regierungsrat bestimmt das Inkrafttreten.[^22]
 
 GS 26, 423
 
@@ -827,6 +837,11 @@ GS 26, 423
 | 29.03.2012 | 01.01.2013 | § 42 Abs. 4 | eingefügt | GS 31, 507 |
 | 29.03.2012 | 01.01.2013 | § 74 Abs. 1 | geändert | GS 31, 507 |
 | 29.03.2012 | 01.01.2013 | § 74 Abs. 3 | geändert | GS 31, 507 |
+| 02.05.2013 | 01.09.2013 | § 44 | Titel geändert | GS 2013/037 |
+| 02.05.2013 | 01.09.2013 | § 44 Abs. 2 | aufgehoben | GS 2013/037 |
+| 02.05.2013 | 01.09.2013 | § 44 Abs. 3 | aufgehoben | GS 2013/037 |
+| 02.05.2013 | 01.09.2013 | § 44a | eingefügt | GS 2013/037 |
+| 02.05.2013 | 01.09.2013 | § 72 Abs. 4 | geändert | GS 2013/037 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -881,6 +896,10 @@ GS 26, 423
 | § 42 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
 | § 42 Abs. 4 | 29.03.2012 | 01.01.2013 | eingefügt | GS 31, 507 |
 | § 44 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
+| § 44 | 02.05.2013 | 01.09.2013 | Titel geändert | GS 2013/037 |
+| § 44 Abs. 2 | 02.05.2013 | 01.09.2013 | aufgehoben | GS 2013/037 |
+| § 44 Abs. 3 | 02.05.2013 | 01.09.2013 | aufgehoben | GS 2013/037 |
+| § 44a | 02.05.2013 | 01.09.2013 | eingefügt | GS 2013/037 |
 | § 45 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
 | § 46 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
 | § 46a | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
@@ -903,6 +922,7 @@ GS 26, 423
 | § 72 Abs. 2 | 27.03.2003 | 07.06.2003 | geändert | GS 27, 759 |
 | § 72 Abs. 3 | 27.03.2003 | 07.06.2003 | geändert | GS 27, 759 |
 | § 72 Abs. 4 | 30.06.2011 | 01.01.2012 | eingefügt | GS 31, 221 |
+| § 72 Abs. 4 | 02.05.2013 | 01.09.2013 | geändert | GS 2013/037 |
 | § 73 | 30.06.2011 | 01.01.2012 | totalrevidiert | GS 31, 221 |
 | § 74 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
 | § 74 Abs. 1 | 29.03.2012 | 01.01.2013 | geändert | GS 31, 507 |
@@ -916,7 +936,7 @@ GS 26, 423
 [^5]: Bundesgesetz über die Raumplanung, Änderung vom 20. März 1998, Art. 24d (SR 700).
 [^6]: Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am 8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Okt. 1991; SR 921.0).
 [^7]: Genehmigt vom Eidgenössischen Departement für Umwelt, Verkehr, Energie und Kommunikation am 8. März 1999 (Art. 52 Bundesgesetz über den Wald vom 4. Okt. 1991; SR 921.0).
-[^8]: Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz vom 26. April 1990 (BGS 423.11); Gesetz über den Natur- und Landschaftsschutz vom 1. Juli 1993 (BGS 423.1).
+[^8]: Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz vom 26. April 1990 (BGS 423.11); Gesetz über den Natur- und Landschaftsschutz vom 1. Juli 1993 (BGS 432.1).
 [^9]: SR 700
 [^10]: Bundesgesetz über das bäuerliche Bodenrecht (BGBB) vom 4. Okt. 1991 (SR 211.412.11); Bodenverbesserungs- Verordnung vom 14. Juni 1971 (SR 913.1); Meliorationsgesetz vom 27. Okt. 1960 (BGS 923.1).
 [^11]: Wohnbau- und Eigentumsförderungsgesetz vom 4. Okt. 1974 (SR 843; WEG), Art. 9.
@@ -926,6 +946,8 @@ GS 26, 423
 [^15]: BGS 211.1
 [^16]: SR 311.0
 [^17]: SR 700
-[^18]: Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht mehr veröffentlicht.
-[^19]: GS 19, 349
-[^20]: Inkrafttreten am 1. Januar 2000
+[^18]: SR 730.0
+[^19]: BGS 215.71
+[^20]: Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht mehr veröffentlicht.
+[^21]: GS 19, 349
+[^22]: Inkrafttreten am 1. Januar 2000
