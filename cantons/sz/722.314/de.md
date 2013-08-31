@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "722.314"
 title: "Verordnung betreffend Nutzung und Schutz der Ibergeregg"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/85905/de"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/85908/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17473"
 format: "pdf"
 ---
@@ -17,13 +17,13 @@ Verordnung betreffend Nutzung und Schutz der Ibergeregg
 (Vom 18. Dezember 2008)
 
 Das Umweltdepartement des Kantons Schwyz,
-gestützt auf § 10 des Planungs- und Baugesetzes vom 14. Mai 1987,2 auf § 7
+gestützt auf § 10 des Planungs- und Baugesetzes vom 14. Mai 1987, 2 auf § 7
 Abs. 2 der Verordnung über den Biotopschutz und den ökologischen Ausgleich
-vom 24. September 19923 und auf Art. 18a Abs. 2 des Bundesgesetzes über
-den Natur- und Heimatschutz vom 1. Juli 19664 sowie in Ausführung der Bundesverordnungen über den Schutz der Hoch- und Übergangsmoore von nationaler Bedeutung (Hochmoorverordnung) vom 21. Januar 1991,5 über den Schutz
-der Flachmoore von nationaler Bedeutung (Flachmoorverordnung) vom 7. September 19946 und über den Schutz von Moorlandschaften von besonderer
+vom 24. September 1992 3 und auf Art. 18a Abs. 2 des Bundesgesetzes über
+den Natur- und Heimatschutz vom 1. Juli 1966 4 sowie in Ausführung der Bundesverordnungen über den Schutz der Hoch- und Übergangsmoore von nationaler Bedeutung (Hochmoorverordnung) vom 21. Januar 1991, 5 über den Schutz
+der Flachmoore von nationaler Bedeutung (Flachmoorverordnung) vom 7. September 1994 6 und über den Schutz von Moorlandschaften von besonderer
 Schönheit und von nationaler Bedeutung (Moorlandschaftsverordnung) vom
-1. Mai 1996,7
+1. Mai 1996, 7
 
 verordnet:
 
@@ -55,7 +55,7 @@ b) Zonen für die einzelnen Nutzungs- und Schutzansprüche bezeichnet;
 c) die Bewirtschaftung von Hoch- und Flachmooren von nationaler Bedeutung
 mit Verträgen geregelt.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2014
 
 1
 
@@ -65,7 +65,7 @@ SRSZ 1.2.2009
 Zoneneinteilung und Geltungsbereich
 
 Das Gebiet Ibergeregg wird in folgende Zonen unterteilt:
-Empfindlichkeitsstufe8 (LSV)
+Empfindlichkeitsstufe 8 (LSV)
 a) Naturschutzzone
 II
 b) Zone Moorschutzzentrum
@@ -86,6 +86,7 @@ Der Nutzungsplan ist Bestandteil dieser Verordnung.
 1
 
 II. Allgemeine Bestimmungen
+
 §3
 
 Grundsatz
@@ -97,16 +98,14 @@ Die land- und forstwirtschaftliche Nutzung ist im Rahmen der nachfolgenden
 Bestimmungen sowie allfälliger Bewirtschaftungs- und Abgeltungsverträge gestattet.
 1
 
-§4
+§49
 
 Allgemeine Verhaltensvorschriften
 
 1
 Im Gebiet Ibergeregg ist untersagt:
-a) das Lagern und Campieren sowie das Überlassen von Flächen hiezu, ausgenommen an den markierten Campierstellen;
-b) das Feuermachen, ausgenommen an den fest eingerichteten und markierten
-Feuerstellen und im Rahmen der zulässigen land- und forstwirtschaftlichen
-Nutzung;
+a) das Befahren der mit Fahrverboten gekennzeichneten Strassen mit Motorfahrzeugen aller Art;
+b) das Campieren sowie das Überlassen von Flächen hiezu;
 c) das Liegenlassen und Wegwerfen von Abfällen und dergleichen;
 d) das freie Laufenlassen von Hunden, ausgenommen zu Rettungszwecken;
 e) das Reiten und Rad fahren ausserhalb der markierten Wege;
@@ -123,18 +122,15 @@ Vorbehalten bleiben abweichende Sondervorschriften für einzelne Zonen.
 2
 
 722.314
-§5
+§ 5 10
 
 Besucherlenkung und Information
 
-1
-Die Benutzung der Strassen und Wege richtet sich nach der Strassen9- und der
-Waldgesetzgebung.10 Vorbehalten bleiben privatrechtliche Dienstbarkeiten.
-2
 Das zuständige Departement in Zusammenarbeit mit den interessierten Amtsstellen und Organisationen erlässt zur Besucherlenkung Konzepte für die verschiedenen Freizeit- und Erholungsaktivitäten. In den Konzepten können Ausnahmen von den Vorschriften in den einzelnen Zonen vorgesehen werden.
-3
+2
 Die Benutzer sind in geeigneter Weise über die Bedeutung der Ibergeregg und
 über das im Gebiet erwünschte Verhalten zu informieren.
+1
 
 §6
 
@@ -149,7 +145,6 @@ Neue Bauten und Anlagen sind in Gestaltung und Materialisierung der traditionell
 
 Landwirtschaftliche Nutzung
 
-1
 Eine den Schutzzielen angepasste land- und forstwirtschaftliche Nutzung ist
 zulässig. Vorbehalten bleiben Abs. 2 und 3.
 2
@@ -166,6 +161,7 @@ e) das Umpflügen und Neuansäen von Streu- und Wiesland;
 f) das Aufforsten oder Anlegen von Baumbeständen ausserhalb des Waldes.
 3
 Die einzelnen Zonenvorschriften und die Bestimmungen der Bewirtschaftungsverträge gehen vor.
+1
 
 §8
 
@@ -180,7 +176,7 @@ als temporäre Waldpiste (lastwagenbefahrbarer Maschinenweg) anzulegen. Solche W
 3
 Im Übrigen bleibt die Waldgesetzgebung vorbehalten.
 
-SRSZ 1.2.2009
+SRSZ 1.2.2014
 
 3
 
@@ -204,14 +200,13 @@ Hoch- und Flachmooren sowie in den ökologisch ausreichenden Pufferzonen ist
 verboten.
 1
 
-§ 10
+§ 10 11
 
 Befahren und Betreten der Naturschutzzone
 
 1
 Vom 1. Dezember bis 31. März darf die Naturschutzzone ausschliesslich innerhalb der Zone und den Korridoren für Wintertourismus befahren und betreten
-werden. Die Ausweichroute am Furggelenstock darf nur befahren oder betreten
-werden, wenn auf der Route über den Furggelenstock Lawinengefahr besteht.
+werden.
 2
 Vom 1. April bis 15. Juli darf das Gebiet Ibergeregg ausschliesslich auf den
 öffentlichen Strassen und Wegen sowie auf den präparierten Pisten befahren
@@ -233,9 +228,9 @@ c) der Wildhut und den Forstorganen sowie weiteren vom zuständigen Departement 
 
 Zone für Wintertourismus
 
+1
 In der Zone für Wintertourismus sind die Ausübung des Wintersportes sowie
 die maschinelle Pistenpräparierung und die künstliche Beschneiung zulässig.
-1
 
 4
 
@@ -297,7 +292,7 @@ Abgeltungsverträge abgeschlossen werden.
 Kommt kein Vertrag zustande, so verfügt das zuständige Departement.
 1
 
-SRSZ 1.2.2009
+SRSZ 1.2.2014
 
 5
 
@@ -338,11 +333,11 @@ Ausnahmen
 
 Das zuständige Departement kann Ausnahmen von diesen Bestimmungen bewilligen, wenn dadurch der Schutzzweck nicht beeinträchtigt wird, oder es der
 Schutz vor Naturgefahren erfordert.
-§ 21
+§ 21 12
 
 Strafbestimmungen
 
-Mit Haft oder Busse wird bestraft, wer widerrechtlich
+Mit Busse wird bestraft, wer widerrechtlich
 a) Bauten oder Anlagen errichtet, ändert oder erneuert;
 b) Bodenveränderungen vornimmt;
 c) das Schutzgebiet befährt oder betritt (§10);
@@ -353,27 +348,21 @@ Rechtsmittel
 
 Verfügungen, die in Anwendung dieser Verordnung erlassen werden, können
 nach Massgabe der Verordnung über die Verwaltungsrechtspflege vom 6. Juni
-1974 angefochten werden.11
+1974 angefochten werden. 13
 6
 
 722.314
-§ 23
+§ 23 14
 
 Inkrafttreten
 
 1
 Diese Verordnung wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten
-in die Gesetzsammlung aufgenommen.
-2
-Für die definitive Abgrenzung der Moorlandschaft Nr. 25 Ibergeregg bleibt die
-Genehmigung des Bundes vorbehalten.12
-3
-Die Verordnung wird mit Ausnahme von § 4 Abs. 1 Bst. a und b auf den 1. Januar 200913 in Kraft gesetzt. § 4 Abs. 1 Bst. a und b treten mit Erlass eines Besucherlenkungskonzeptes, in dem Campier- und Feuerstellen bezeichnet sind, in
-Kraft.
+in die Gesetzsammlung aufgenommen. 15
 
 1
 
-GS 22-52.
+GS 22-52 mit Änderungen vom 26. August 2013 (GS 23-77).
 SRSZ 400.100.
 3
 SRSZ 721.110.
@@ -389,18 +378,22 @@ SR 451.35.
 Empfindlichkeitsstufe gemäss der eidgenössischen Lärmschutzverordnung vom 15. Dezember
 1986, SR 814.41.
 9
-Strassenverordnung vom 15. September 1999, SRSZ 442.110; Verordnung über die öffentlichen Wege mit privater Unterhaltspflicht vom 26. Februar 1958, SRSZ 443.110.
+Abs. 1 in der Fassung vom 26. August 2013.
 10
-Bundesgesetz über den Wald vom 4. Oktober 1991, SRSZ 921.0; Vollzugsverordnung zur
-Kantonalen Verordnung zum Bundesgesetz über den Wald, SRSZ 313.111.
+Abs. 1 aufgehoben am 26. August 2013, Abs 2 und 3 werden zu Abs. 1 und 2.
 11
-SRSZ 234.110.
+Fassung vom 26. August 2013.
 12
-Vom Bundesrat genehmigt am 16. Mai 2007.
+Fassung vom 26. August 2013.
 13
-Abl 2008 2638.
+SRSZ 234.110.
+14
+Abs. 2 und 3 aufgehoben am 26. August 2013.
+15
+Abl 2008 2638. Änderungen vom 26. August 2013 am 1. September 2013 (Abl. 2013 1923)
+in Kraft getreten.
 2
 
-SRSZ 1.2.2009
+SRSZ 1.2.2014
 
 7
