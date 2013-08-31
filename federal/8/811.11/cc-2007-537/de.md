@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Bundesgesetz vom 23. Juni 2006 über die universitären Medizinalberufe (Medizinalberufegesetz, MedBG)"
 short: "MedBG"
 lang: "de"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-537-20080901-de-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-537-20130901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 811.11
 
 (Medizinalberufegesetz, MedBG)
-vom 23. Juni 2006 (Stand am 1. September 2007)
+vom 23. Juni 2006 (Stand am 1. September 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 95 Absatz 1 der Bundesverfassung1,
@@ -374,21 +374,19 @@ f.
 übernehmen Aufgaben zur Förderung und Erhaltung der Gesundheit sowie
 zur Verhütung von Krankheiten;
 
-g.
-
-respektieren die Würde und Autonomie des Menschen, kennen die Begründungsweisen der Ethik, sind vertraut mit den ethischen Problemfeldern der
-Medizin, insbesondere mit der Therapie mit Arzneimitteln, und lassen sich
-
 5
 
 811.11
+g.
+
+Art. 10
 
 Medizinalpersonen
 
+respektieren die Würde und Autonomie des Menschen, kennen die Begründungsweisen der Ethik, sind vertraut mit den ethischen Problemfeldern der
+Medizin, insbesondere mit der Therapie mit Arzneimitteln, und lassen sich
 dabei in ihrer beruflichen und wissenschaftlichen Tätigkeit von ethischen
 Grundsätzen zum Wohl der Menschen leiten.
-Art. 10
-
 Veterinärmedizin
 
 Absolventinnen und Absolventen des Studiums der Veterinärmedizin:
@@ -715,6 +713,13 @@ Er befähigt die Studierenden zur Weiterbildung.
 
 tierungskriterien zur Struktur der Studiengänge und zum Evaluationssystem für die
 Studierenden erlassen, wenn dies unerlässlich für die Vorbereitung zur eidgenössischen Prüfung ist.
+Art. 25
+
+Weiterbildungsgänge
+
+1 Ein Weiterbildungsgang, der zu einem eidgenössischen Weiterbildungstitel führen
+
+soll, wird akkreditiert, wenn:
 
 3
 4
@@ -726,15 +731,8 @@ SR 414.20
 
 Medizinalberufegesetz
 
-Art. 25
-
 811.11
 
-Weiterbildungsgänge
-
-1 Ein Weiterbildungsgang, der zu einem eidgenössischen Weiterbildungstitel führen
-
-soll, wird akkreditiert, wenn:
 a.
 
 er unter der Verantwortung einer gesamtschweizerischen Berufsorganisation
@@ -802,13 +800,6 @@ liche Organisation stellt der Akkreditierungsinstanz (Art. 47) ein Akkreditierun
 2 Dem Gesuch muss ein Bericht über die Erfüllung der Akkreditierungskriterien
 
 beigelegt werden.
-
-11
-
-811.11
-
-Medizinalpersonen
-
 Art. 27
 
 Fremdevaluation
@@ -816,6 +807,13 @@ Fremdevaluation
 1 Das Akkreditierungsorgan (Art. 48) setzt zur Prüfung der Studiengänge und der
 
 Weiterbildungsgänge Expertenkommissionen ein.
+
+11
+
+811.11
+
+Medizinalpersonen
+
 2 Die
 
 Expertenkommissionen setzen sich aus anerkannten schweizerischen und
@@ -874,17 +872,17 @@ Art. 31
 
 oder Weiterbildungsgangs ist der zuständigen Akkreditierungsinstanz zur Kenntnis
 zu bringen.
+2 Läuft die Änderung den Akkreditierungskriterien zuwider, so kann die zuständige
+
+Akkreditierungsinstanz Auflagen festlegen.
 
 12
 
 Medizinalberufegesetz
 
-811.11
-
-2 Läuft die Änderung den Akkreditierungskriterien zuwider, so kann die zuständige
-
-Akkreditierungsinstanz Auflagen festlegen.
 Art. 32
+
+811.11
 
 Finanzierung der Akkreditierung
 
@@ -915,20 +913,23 @@ Art. 35
 
 Meldepflicht
 
-1 Angehörige ausländischer Staaten, die auf Grund staatsvertraglicher Bestimmun-
+1 Personen mit im Ausland erworbenen Berufsqualifikationen, die sich auf Anhang
 
-gen einen universitären Medizinalberuf in der Schweiz ohne Bewilligung während
-längstens 90 Tagen pro Kalenderjahr selbstständig ausüben dürfen, haben sich bei
-der zuständigen kantonalen Behörde zu melden. Der Bundesrat legt nach Massgabe
-staatsvertraglicher Bestimmungen fest, welche Bescheinigungen diese Personen
-beizubringen haben.
-2 Inhaberinnen und Inhaber einer kantonalen Bewilligung dürfen ihren Medizinal-
+III des Abkommens vom 21. Juni 19996 zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten
+andererseits über die Freizügigkeit oder auf Anhang K des Übereinkommens vom
+4. Januar 19607 zur Errichtung der Europäischen Freihandelsassoziation (EFTA)
+berufen können, dürfen ihren universitären Medizinalberuf ohne Bewilligung selbstständig als Dienstleistungserbringerin oder Dienstleistungserbringer ausüben. Sie
+müssen sich gemäss dem Verfahren melden, das im Bundesgesetz vom 14. Dezember 20128 über die Meldepflicht und die Nachprüfung der Berufsqualifikationen von
 
-beruf während längstens 90 Tagen pro Kalenderjahr in einem anderen Kanton selbstständig ausüben, ohne eine Bewilligung dieses Kantons einzuholen. Einschränkungen und Auflagen ihrer Bewilligung gelten auch für diese Tätigkeit. Diese Personen
-müssen sich bei der zuständigen kantonalen Stelle melden.
 5
+6
+7
+8
 
 SR 414.205
+SR 0.142.112.681
+SR 0.632.31
+SR 935.01
 
 13
 
@@ -936,9 +937,16 @@ SR 414.205
 
 Medizinalpersonen
 
-3 Dienstleistungserbringer nach den Absätzen 1 und 2 dürfen ihren Beruf erst selbst-
+Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen festgelegt
+ist. Die zuständige kantonale Behörde trägt die Meldung ins Register ein.9
+2 Inhaberinnen und Inhaber einer kantonalen Bewilligung dürfen ihren Medizinal-
 
-ständig ausüben, wenn die zuständige kantonale Behörde die Erfüllung der entsprechenden Voraussetzungen bestätigt hat und die Meldung im Register eingetragen ist.
+beruf während längstens 90 Tagen pro Kalenderjahr in einem anderen Kanton
+selbstständig ausüben, ohne eine Bewilligung dieses Kantons einzuholen. Einschränkungen und Auflagen ihrer Bewilligung gelten auch für diese Tätigkeit. Diese
+Personen müssen sich bei der zuständigen kantonalen Stelle melden. Diese trägt die
+Meldung ins Register ein.10
+3 …11
+
 Art. 36
 
 Bewilligungsvoraussetzungen
@@ -963,6 +971,15 @@ zusätzlich einen eidgenössischen Weiterbildungstitel.
 Personen mit einem Diplom oder Weiterbildungstitel aus einem Staat, mit dem die
 Schweiz keinen Vertrag über die gegenseitige Anerkennung abgeschlossen hat,
 ihren Beruf selbstständig ausüben können, wenn ihr Diplom oder Weiterbildungstitel einem eidgenössischen Diplom oder Weiterbildungstitel gleichwertig ist. Voraussetzung ist, dass diese Personen:
+
+9
+
+10
+
+11
+
+14
+
 a.
 
 in einem akkreditierten Studien- oder Weiterbildungsgang lehren und ihren
@@ -972,7 +989,22 @@ b.
 
 ihren Beruf in einem Gebiet mit nachgewiesener medizinischer Unterversorgung selbstständig ausüben.
 
+Fassung gemäss Art. 8 Ziff. 1 des BG vom 14. Dez. 2012 über die Meldepflicht und die
+Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und-erbringern
+in reglementierten Berufen, in Kraft seit 1. Sept. 2013 (AS 2013 2417; BBl 2012 4401).
+Satz eingefügt durch Art. 8 Ziff. 1 des BG vom 14. Dez. 2012 über die Meldepflicht und
+die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen underbringern in reglementierten Berufen, in Kraft seit 1. Sept. 2013 (AS 2013 2417;
+BBl 2012 4401).
+Aufgehoben durch Art. 8 Ziff. 1 des BG vom 14. Dez. 2012 über die Meldepflicht und die
+Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und-erbringern
+in reglementierten Berufen, mit Wirkung seit 1. Sept. 2013 (AS 2013 2417;
+BBl 2012 4401).
+
+Medizinalberufegesetz
+
 Art. 37
+
+811.11
 
 Einschränkung der Bewilligung und Auflagen
 
@@ -992,14 +1024,7 @@ Berufsbezeichnung
 
 Der Bundesrat regelt nach Anhörung der Medizinalberufekommission, wie die
 eidgenössischen Diplome und Weiterbildungstitel in der Berufsbezeichnung verwendet werden dürfen.
-
-14
-
-Medizinalberufegesetz
-
 Art. 40
-
-811.11
 
 Berufspflichten
 
@@ -1041,6 +1066,12 @@ h.
 Sie haben eine Berufshaftpflichtversicherung nach Massgabe der Art und
 des Umfanges der Risiken, die mit ihrer Tätigkeit verbunden sind, abzuschliessen oder andere, gleichwertige Sicherheiten zu erbringen.
 
+15
+
+811.11
+
+Medizinalpersonen
+
 Art. 41
 
 Kantonale Aufsichtsbehörde
@@ -1076,12 +1107,6 @@ einen Verweis;
 c.
 
 eine Busse bis zu 20 000 Franken;
-
-15
-
-811.11
-
-Medizinalpersonen
 
 d.
 
@@ -1121,7 +1146,13 @@ Wirkung des Verbots der selbstständigen Berufsausübung
 1 Ein Berufsausübungsverbot gilt auf dem gesamten Gebiet der Schweiz.
 2 Es setzt jede Bewilligung zur selbstständigen Berufsausübung ausser Kraft.
 
+16
+
+Medizinalberufegesetz
+
 Art. 46
+
+811.11
 
 Verjährung
 
@@ -1142,12 +1173,6 @@ vom Strafrecht vorgesehene längere Verjährungsfrist.
 
 sichtsbehörde zur Beurteilung der von dieser Person ausgehenden Gefährdung der
 öffentlichen Gesundheit auch Sachverhalte berücksichtigen, die verjährt sind.
-
-16
-
-Medizinalberufegesetz
-
-811.11
 
 7. Kapitel: Organisation
 1. Abschnitt: Akkreditierung
@@ -1170,13 +1195,25 @@ Akkreditierungsorgan
 1 Zuständig für die Prüfung der Akkreditierungsgesuche von universitären Hoch-
 
 schulen ist das Organ für Akkreditierung und Qualitätssicherung nach Artikel 7
-UFG6 oder, auf Antrag des Gesuchstellers an die Akkreditierungsinstanz, eine
+UFG12 oder, auf Antrag des Gesuchstellers an die Akkreditierungsinstanz, eine
 international anerkannte Akkreditierungsinstitution.
 2 Der Bundesrat bestimmt das Akkreditierungsorgan für die Prüfung von Akkreditie-
 
 rungsgesuchen der für einen Weiterbildungsgang verantwortlichen Organisation. Er
-kann diese Aufgabe im Rahmen der Vereinbarung vom 14. Dezember 20007 zwischen dem Bund und den Universitätskantonen über die Zusammenarbeit im universitären Hochschulbereich dem Organ für Akkreditierung und Qualitätssicherung
+kann diese Aufgabe im Rahmen der Vereinbarung vom 14. Dezember 200013 zwischen dem Bund und den Universitätskantonen über die Zusammenarbeit im universitären Hochschulbereich dem Organ für Akkreditierung und Qualitätssicherung
 nach Artikel 7 UFG übertragen.
+
+12
+13
+
+SR 414.20
+SR 414.205
+
+17
+
+811.11
+
+Medizinalpersonen
 
 2. Abschnitt: Medizinalberufekommission
 Art. 49
@@ -1195,25 +1232,13 @@ Ressorts Ausbildung und Weiterbildung. Sie unterhält eine Geschäftsstelle.
 4 Sie gibt sich ein Geschäftsreglement; darin regelt sie namentlich das Verfahren für
 
 ihre Entscheidungen. Das Geschäftsreglement ist dem Departement zur Genehmigung vorzulegen.
-
-6
-7
-
-SR 414.20
-SR 414.205
-
-17
-
-811.11
 Art. 50
-
-Medizinalpersonen
 
 Aufgaben
 
 1 Die Medizinalberufekommission hat folgende Aufgaben und Kompetenzen:
 
-a.8 Sie berät das Akkreditierungsorgan, den Bundesrat, das Departement, die
+a.14 Sie berät das Akkreditierungsorgan, den Bundesrat, das Departement, die
 Universitätskonferenz und die unabhängige Akkreditierungsinstanz nach
 Artikel 47 Absatz 1 in Fragen der Aus- und der Weiterbildung.
 b.
@@ -1221,7 +1246,7 @@ b.
 Sie nimmt Stellung zu Akkreditierungsanträgen im Bereich der Aus- und der
 Weiterbildung.
 
-c.9 Sie erstattet dem Departement, der Universitätskonferenz und der unabhängigen Akkreditierungsinstanz nach Artikel 47 Absatz 1 regelmässig Bericht.
+c.15 Sie erstattet dem Departement, der Universitätskonferenz und der unabhängigen Akkreditierungsinstanz nach Artikel 47 Absatz 1 regelmässig Bericht.
 d.
 
 Sie entscheidet über die Anerkennung ausländischer Diplome und Weiterbildungstitel.
@@ -1240,6 +1265,18 @@ der Aus- oder der Weiterbildung vorschlagen.
 kann Personendaten bearbeiten, soweit dies zur Erfüllung ihrer Aufgaben
 erforderlich ist.
 
+14
+15
+
+18
+
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+
+Medizinalberufegesetz
+
+811.11
+
 3. Abschnitt: Register
 Art. 51
 
@@ -1255,34 +1292,17 @@ Abläufe zu vereinfachen.
 3 Das Register enthält die Daten, die zur Erreichung des Zwecks nach Absatz 2
 
 benötigt werden. Dazu gehören auch besonders schützenswerte Personendaten im
-Sinne von Artikel 3 Buchstabe c des Bundesgesetzes vom 19. Juni 199210 über den
+Sinne von Artikel 3 Buchstabe c des Bundesgesetzes vom 19. Juni 199216 über den
 Datenschutz.
 4 Das Register muss insbesondere die Informationen enthalten, welche Kantone und
 
-Bundesorgane für den Vollzug des Bundesgesetzes vom 18. März 199411 über die
+Bundesorgane für den Vollzug des Bundesgesetzes vom 18. März 199417 über die
 Krankenversicherung benötigen.
 5 Der
 
 Bundesrat erlässt nähere Bestimmungen über die im Register enthaltenen
 Personendaten sowie über deren Bearbeitungsmodalitäten.
-
-8
-9
-10
-11
-
-18
-
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
-SR 235.1
-SR 832.10
-
-Medizinalberufegesetz
-
 Art. 52
-
-811.11
 
 Meldepflicht
 
@@ -1314,6 +1334,18 @@ Löschung und Entfernung von Eintragungen im Register
 1 Bei Verwarnungen, Verweisen und Bussen wird fünf Jahre nach ihrer Anordnung
 
 im Register der Vermerk «gelöscht» angebracht.
+16
+17
+
+SR 235.1
+SR 832.10
+
+19
+
+811.11
+
+Medizinalpersonen
+
 2 Bei einem befristeten Berufsausübungsverbot wird zehn Jahre nach seiner Auf-
 
 hebung im Register der Vermerk «gelöscht» angebracht.
@@ -1334,18 +1366,7 @@ Verfügungen der für Weiterbildungsgänge verantwortlichen
 Organisationen
 
 Die für akkreditierte Weiterbildungsgänge verantwortlichen Organisationen erlassen
-Verfügungen nach dem Bundesgesetz vom 20. Dezember 196812 über das Verwaltungsverfahren über:
-
-12
-
-SR 172.021
-
-19
-
-811.11
-
-Medizinalpersonen
-
+Verfügungen nach dem Bundesgesetz vom 20. Dezember 196818 über das Verwaltungsverfahren über:
 a.
 
 die Anrechenbarkeit von Weiterbildungsperioden;
@@ -1380,21 +1401,28 @@ Rechtsschutz bei Akkreditierungsentscheiden zu Studiengängen
 
 1 Entscheide der unabhängigen Akkreditierungsinstanz nach Artikel 47 Absatz 1
 
-über die Akkreditierung von Studiengängen können vor einer Schiedsinstanz angefochten werden. Die Vereinbarung vom 14. Dezember 200013 zwischen dem Bund
-und den Universitätskantonen über die Zusammenarbeit im universitären Hochschulbereich regelt die Organisation dieser Schiedsinstanz.14
+über die Akkreditierung von Studiengängen können vor einer Schiedsinstanz angefochten werden. Die Vereinbarung vom 14. Dezember 200019 zwischen dem Bund
+und den Universitätskantonen über die Zusammenarbeit im universitären Hochschulbereich regelt die Organisation dieser Schiedsinstanz.20
 2 Gegen Entscheide der Schiedsinstanz kann beim Bundesgericht Beschwerde erho-
 
 ben werden.
+18
+19
+20
+
+20
+
+SR 172.021
+SR 414.205
+Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
+
+Medizinalberufegesetz
+
+811.11
 
 2. Abschnitt: Strafbestimmungen
 Art. 58
 Mit Busse wird bestraft, wer:
-
-13
-14
-
-20
-
 a.
 
 vorgibt, ein Diplom oder einen Weiterbildungstitel nach diesem Gesetz zu
@@ -1404,13 +1432,6 @@ b.
 
 ohne die Aus- oder Weiterbildung nach diesem Gesetz erfolgreich abgeschlossen zu haben, eine Bezeichnung verwendet, die den Eindruck erweckt,
 er habe die betreffende Aus- oder Weiterbildung nach diesem Gesetz absolviert.
-
-SR 414.205
-Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
-
-Medizinalberufegesetz
-
-811.11
 
 9. Kapitel: Schlussbestimmungen
 1. Abschnitt: Aufsicht und Vollzug
@@ -1427,7 +1448,7 @@ Der Bundesrat erlässt die Ausführungsvorschriften.
 
 2. Abschnitt: Aufhebung bisherigen Rechts
 Art. 61
-Das Bundesgesetz vom 19. Dezember 187715 betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft wird aufgehoben.
+Das Bundesgesetz vom 19. Dezember 187721 betreffend die Freizügigkeit des Medizinalpersonals in der Schweizerischen Eidgenossenschaft wird aufgehoben.
 
 3. Abschnitt: Übergangsbestimmungen
 Art. 62
@@ -1441,6 +1462,17 @@ Jahre nach Inkrafttreten dieses Gesetzes angewandt werden können.
 2 Der Bundesrat passt die Prüfungsreglemente spätestens ein Jahr nach Inkrafttreten
 
 dieses Gesetzes an. Diese gelten für Studierende, die die neuen Studiengänge absolvieren.
+
+21
+
+[BS 4 291; AS 2000 1891 Ziff. III 1, 2002 701 Ziff. I 3, 2006 2197 Anhang Ziff. 88]
+
+21
+
+811.11
+
+Medizinalpersonen
+
 3 Die Aufgaben des Leitenden Ausschusses werden von der Medizinalberufekom-
 
 mission, diejenigen der Ortspräsidentinnen und Ortspräsidenten werden von den
@@ -1456,17 +1488,7 @@ Gesetzes statt.
 6 Die erste eidgenössische Prüfung nach diesem Gesetz in Chiropraktik findet ein
 
 Jahr nach Inkrafttreten dieses Gesetzes statt.
-
-15
-
-[BS 4 291; AS 2000 1891 Ziff. III 1, 2002 701 Ziff. I 3, 2006 2197 Anhang Ziff. 88]
-
-21
-
-811.11
 Art. 63
-
-Medizinalpersonen
 
 Akkreditierung von Studiengängen nach Inkrafttreten
 dieses Gesetzes
@@ -1508,6 +1530,12 @@ Chiropraktorinnen und Chiropraktoren
 len Bewilligung zur selbstständigen Ausübung des Berufs der Chiropraktorin oder
 des Chiropraktors waren, sind weiterhin berechtigt, ihren Beruf ohne eidgenössischen Weiterbildungstitel oder eidgenössisches Diplom auf dem Gebiete der ganzen
 Schweiz selbstständig auszuüben.
+22
+
+Medizinalberufegesetz
+
+811.11
+
 2 Macht der Bundesrat von der ihm in Artikel 2 Absatz 2 eingeräumten Kompetenz
 
 Gebrauch, so regelt er gleichzeitig die Rechtsstellung derjenigen Personen, die den
@@ -1524,23 +1552,17 @@ auf Vorfälle, die sich vor Inkrafttreten dieses Gesetzes ereignet haben.
 sich vor Inkrafttreten dieses Gesetzes ereignet hat, kann ein befristetes oder definitives Verbot der selbstständigen Berufsausübung ausgesprochen werden, wenn es
 zum Schutz der öffentlichen Gesundheit unabdingbar erscheint.
 
-22
-
-Medizinalberufegesetz
-
-811.11
-
 4. Abschnitt: Referendum und Inkrafttreten
 Art. 68
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:16 1. September 2007
+Datum des Inkrafttretens:22 1. September 2007
 Artikel 35, 51–54: 1. September 2008
 
-16
+22
 
-BRB vom 27. Juni 2007 (AS 2007 4053).
+BRB vom 27. Juni 2007
 
 23
 

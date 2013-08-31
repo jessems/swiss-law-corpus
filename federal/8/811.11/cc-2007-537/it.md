@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Legge federale del 23 giugno 2006 sulle professioni mediche universitarie (Legge sulle professioni mediche, LPMed)"
 short: "LPMed"
 lang: "it"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-537-20080901-it-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-537-20130901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle professioni mediche universitarie
 811.11
 
 (Legge sulle professioni mediche, LPMed)
-del 23 giugno 2006 (Stato 1° settembre 2007)
+del 23 giugno 2006 (Stato 1° settembre 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 95 capoverso 1 della Costituzione federale1;
@@ -64,6 +64,12 @@ f.
 
 le condizioni che il registro dei titolari di diplomi e di titoli di perfezionamento (registro) deve adempiere.
 
+Art. 2
+
+Professioni mediche universitarie
+
+1 Sono considerate professioni mediche universitarie le professioni di:
+
 RU 2007 4031
 1
 RS 101
@@ -75,12 +81,6 @@ FF 2005 145
 811.11
 
 Professioni sanitarie
-
-Art. 2
-
-Professioni mediche universitarie
-
-1 Sono considerate professioni mediche universitarie le professioni di:
 
 a.
 
@@ -143,20 +143,20 @@ turbe della salute di esseri umani o di animali, ad alleviarne le sofferenze, co
 a promuoverne la salute, nonché a preparare, dispensare o smerciare agenti terapeutici per la prevenzione e la cura di malattie.
 2 La formazione e il perfezionamento abilitano in particolare a:
 
-a.
-
 2
 
+a.
+
 dispensare ai pazienti un’assistenza completa, individuale e di qualità elevata;
-
-Legge sulle professioni mediche
-
-811.11
 
 b.
 
 affrontare le diverse problematiche avvalendosi di metodi scientifici riconosciuti e tenendo conto degli aspetti etici ed economici, e a prendere le
 decisioni pertinenti;
+
+L sulle professioni mediche
+
+811.11
 
 c.
 
@@ -222,12 +222,6 @@ d.
 saper consigliare, accompagnare e assistere i pazienti in collaborazione con
 membri di altre professioni;
 
-3
-
-811.11
-
-Professioni sanitarie
-
 e.
 
 essere in grado di analizzare le informazioni mediche e i risultati della ricerca, di valutare criticamente le relative conclusioni e di applicarle nella propria attività professionale;
@@ -235,6 +229,11 @@ essere in grado di analizzare le informazioni mediche e i risultati della ricerc
 f.
 
 saper trarre insegnamento dalla collaborazione interdisciplinare con i membri di altre professioni;
+3
+
+811.11
+
+Professioni sanitarie
 
 g.
 
@@ -300,11 +299,7 @@ c.
 essere capace di impiegare i medicamenti in modo professionale, ecologico
 ed economico;
 
-Legge sulle professioni mediche
-
 d.
-
-811.11
 
 riconoscere i quadri clinici rilevanti per i settori professionali affini e adattare il proprio modo di procedere alle problematiche superiori;
 
@@ -315,9 +310,13 @@ essere in grado di riassumere e comunicare i reperti e la loro interpretazione;
 f.
 
 capire i problemi di salute nel loro insieme e saperne individuare in particolare i fattori e le ripercussioni di natura fisica, psichica, sociale, giuridica,
+
+L sulle professioni mediche
+
+811.11
+
 economica, culturale ed ecologica, nonché tenerne conto nella soluzione dei
 problemi di salute a livello sia individuale sia collettivo;
-
 g.
 
 comprendere i pazienti nella loro individualità e nel loro contesto sociale e
@@ -374,12 +373,7 @@ g.
 rispettare la dignità e l’autonomia dell’essere umano, conoscere i fondamenti
 dell’etica, avere dimestichezza con le problematiche etiche in campo medico, in particolare con la terapia medicamentosa e, nella propria attività professionale e scientifica, lasciarsi guidare da principi etici volti al bene dell’essere umano.
 
-5
-
-811.11
 Art. 10
-
-Professioni sanitarie
 
 Veterinaria
 
@@ -389,6 +383,12 @@ a.
 conoscere le strutture e i meccanismi funzionali di base dell’organismo animale rilevanti ai fini dell’esercizio della professione, dal livello molecolare
 fino all’intero organismo, in tutte le sue fasi di sviluppo e a tutti gli stadi,
 dallo stato di buona salute alla malattia;
+
+5
+
+811.11
+
+Professioni sanitarie
 
 b.
 
@@ -441,17 +441,11 @@ Ammissione
 
 a.
 
-6
-
 essere titolari di una maturità federale o di una maturità riconosciuta dal
 diritto federale o di un diploma di un’università cantonale, di un politecnico
 federale o di una scuola universitaria professionale; e
 
-Legge sulle professioni mediche
-
 b.
-
-811.11
 
 aver concluso un ciclo di studio accreditato conformemente alla presente
 legge.
@@ -461,10 +455,16 @@ legge.
 cui all’articolo 2, è ammesso all’esame federale chi:
 a.
 
+6
+
 può far valere un determinato numero di punti di credito formativo ottenuti
 frequentando un ciclo di studio di una scuola universitaria svizzera accreditata conformemente alla presente legge; e
 
+L sulle professioni mediche
+
 b.
+
+811.11
 
 ha concluso in una scuola universitaria estera un ciclo di studio che figura
 nell’elenco stabilito dal Dipartimento federale dell’interno (Dipartimento)
@@ -527,13 +527,6 @@ e i cui titolari padroneggiano una lingua nazionale della Svizzera.
 
 federale.
 3 Il riconoscimento è di competenza della Commissione delle professioni mediche.
-
-7
-
-811.11
-
-Professioni sanitarie
-
 4 Qualora non riconosca il diploma estero, la Commissione delle professioni medi-
 
 che stabilisce le condizioni per l’ottenimento del diploma federale.
@@ -544,6 +537,12 @@ Competenza delle scuole universitarie
 Le scuole universitarie disciplinano i cicli di studio finalizzati all’ottenimento di un
 diploma federale in funzione dei criteri di accreditamento e degli obiettivi della
 presente legge.
+
+7
+
+811.11
+
+Professioni sanitarie
 
 Capitolo 4: Perfezionamento
 Sezione 1: Obiettivi e durata
@@ -607,11 +606,6 @@ rale determina la durata del perfezionamento per i diversi titoli di perfezionam
 relativi alle professioni mediche universitarie. Anziché stabilirne la durata, può
 determinare l’entità del perfezionamento; in particolare può fissare il numero di
 punti di credito di perfezionamento richiesti.
-8
-
-Legge sulle professioni mediche
-
-811.11
 
 Sezione 2: Ammissione
 Art. 19
@@ -619,6 +613,13 @@ Art. 19
 
 federale corrispondente.
 2 Non sussiste alcun diritto a un posto di perfezionamento.
+
+8
+
+L sulle professioni mediche
+
+811.11
+
 3 L’accesso
 
 al perfezionamento non dev’essere subordinato all’appartenenza a
@@ -652,12 +653,6 @@ missione delle professioni mediche.
 
 professioni mediche, sentite le organizzazioni responsabili del perfezionamento, stabilisce le condizioni per l’ottenimento del corrispondente titolo federale di perfezionamento.
 
-9
-
-811.11
-
-Professioni sanitarie
-
 Capitolo 5:
 Accreditamento di cicli di formazione e di perfezionamento
 e riconoscimento di cicli di studio esteri
@@ -673,6 +668,13 @@ nella presente legge.
 2 L’accreditamento comprende il controllo di qualità delle strutture, dei processi e
 
 dei risultati.
+
+9
+
+811.11
+
+Professioni sanitarie
+
 Art. 23
 
 Obbligo d’accreditamento
@@ -707,26 +709,19 @@ abilita gli studenti a seguire un perfezionamento.
 
 speciali criteri di accreditamento concernenti l’impostazione dei cicli di studio e il
 sistema di valutazione degli studenti, qualora siffatto provvedimento sia indispensabile per la preparazione all’esame federale.
-
-3
-4
-
-10
-
-RS 414.20
-RS 414.20
-
-Legge sulle professioni mediche
-
 Art. 25
-
-811.11
 
 Cicli di perfezionamento
 
 1 Un ciclo di perfezionamento finalizzato all’ottenimento di un titolo federale di
 
 perfezionamento è accreditato se:
+
+3
+4
+
+10
+
 a.
 
 si svolge sotto la responsabilità di un’organizzazione professionale a carattere nazionale o di un’altra organizzazione idonea (organizzazione responsabile);
@@ -755,6 +750,13 @@ include sia una formazione pratica sia un insegnamento teorico;
 g.
 
 garantisce che il perfezionamento si svolga sotto la responsabilità di una persona in possesso del titolo federale di perfezionamento corrispondente;
+
+RS 414.20
+RS 414.20
+
+L sulle professioni mediche
+
+811.11
 
 h.
 
@@ -787,13 +789,6 @@ mento presenta la domanda di accreditamento all’istanza di accreditamento (art
 2 La domanda dev’essere corredata di un rapporto atto a dimostrare che i criteri di
 
 accreditamento sono soddisfatti.
-
-11
-
-811.11
-
-Professioni sanitarie
-
 Art. 27
 
 Valutazione esterna
@@ -820,7 +815,12 @@ trattare esso stesso la proposta della commissione peritale e, all’occorrenza,
 trasmetterla per decisione all’istanza di accreditamento con una proposta e
 un rapporto supplementari.
 
+11
+
+811.11
 Art. 28
+
+Professioni sanitarie
 
 Decisione di accreditamento
 
@@ -861,14 +861,7 @@ competente.
 2 Se la modifica è contraria ai criteri di accreditamento, l’istanza di accreditamento
 
 competente può imporre oneri.
-
-12
-
-Legge sulle professioni mediche
-
 Art. 32
-
-811.11
 
 Finanziamento dell’accreditamento
 
@@ -883,6 +876,17 @@ Art. 33
 1 Il Dipartimento allestisce, mediante ordinanza, un elenco dei cicli di studio in chi-
 
 ropratica riconosciuti, offerti da scuole universitarie estere.
+
+5
+
+12
+
+RS 414.205
+
+L sulle professioni mediche
+
+811.11
+
 2I
 
 cicli di studio in chiropratica di scuole universitarie estere sono inseriti
@@ -903,34 +907,52 @@ Art. 35
 
 Obbligo di annunciarsi
 
-1 I cittadini stranieri che, in virtù di un trattato internazionale, possono esercitare
+1I
 
-liberamente, senza autorizzazione, una professione medica universitaria in Svizzera
-durante un periodo non superiore a 90 giorni per anno civile devono annunciarsi
-presso l’autorità cantonale competente. Il Consiglio federale determina, conformemente alle disposizioni del trattato internazionale, quali certificati queste persone
-devono presentare.
+titolari di qualifiche professionali acquisite all’estero che possono avvalersi
+dell’allegato III dell’Accordo del 21 giugno 19996 tra la Confederazione Svizzera,
+da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera
+circolazione delle persone o dell’allegato K della Convenzione del 4 gennaio 19607
+istitutiva dell’Associazione europea di libero scambio (AELS), possono esercitare
+liberamente, senza autorizzazione, la loro professione medica universitaria in qualità
+di prestatori di servizi. Devono annunciarsi seguendo la procedura prevista dalla
+legge federale del 14 dicembre 20128 sull’obbligo di dichiarazione e sulla verifica
+delle qualifiche professionali dei prestatori di servizi in professioni regolamentate.
+L’autorità cantonale competente iscrive l’annuncio nel registro.9
 2 I titolari di un’autorizzazione cantonale possono esercitare liberamente la propria
 
 professione medica in un altro Cantone durante un periodo non superiore a 90 giorni
 per anno civile, senza essere tenuti a chiedere un’autorizzazione di tale Cantone. Le
 restrizioni e gli oneri legati alla loro autorizzazione si applicano pure a tale attività.
 Queste persone devono annunciarsi presso l’autorità cantonale competente.
+Quest’ultima iscrive l’annuncio nel registro.10
+3 ...11
 
-5
+6
+7
+8
+9
 
-RS 414.205
+10
+
+11
+
+RS 0.142.112.681
+RS 0.632.31
+RS 935.01
+Nuovo testo giusta l’art. 8 n. 1 della LF del 14 dic. 2012 sull’obbligo di dichiarazione e
+sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2417; FF 2012 3915).
+Per. introdotto dall’art. 8 n. 1 della LF del 14 dic. 2012sull’obbligo di dichiarazione e
+sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2417; FF 2012 3915).
+Abrogato dall’art. 8 n. 1 della LF del 14 dic. 2012 sull’obbligo di dichiarazione e sulla
+verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, con effeto dal 1° set. 2013 (RU 2013 2417; FF 2012 3915).
 
 13
 
 811.11
+Art. 36
 
 Professioni sanitarie
-
-3 I fornitori di prestazioni di cui ai capoversi 1 e 2 non possono esercitare libera-
-
-mente la propria professione prima che la competente autorità cantonale abbia confermato l’adempimento delle condizioni corrispondenti e l’annuncio sia stato iscritto
-nel registro.
-Art. 36
 
 Condizioni d’autorizzazione
 
@@ -982,14 +1004,7 @@ Designazione della professione
 
 Dopo aver consultato la Commissione delle professioni mediche, il Consiglio federale disciplina le modalità di utilizzazione dei diplomi federali e dei titoli federali di
 perfezionamento nella designazione della professione.
-
-14
-
-Legge sulle professioni mediche
-
 Art. 40
-
-811.11
 
 Obblighi professionali
 
@@ -997,10 +1012,16 @@ Chi esercita liberamente una professione medica universitaria deve osservare i
 seguenti obblighi professionali:
 a.
 
+14
+
 esercitare la professione in modo accurato e coscienzioso; deve altresì rispettare i limiti delle competenze acquisite nell’ambito della formazione, del
 perfezionamento e dell’aggiornamento;
 
+L sulle professioni mediche
+
 b.
+
+811.11
 
 approfondire, estendere e migliorare le proprie conoscenze, attitudini e capacità professionali grazie all’aggiornamento permanente;
 
@@ -1068,12 +1089,6 @@ c.
 
 una multa fino a 20 000 franchi;
 
-15
-
-811.11
-
-Professioni sanitarie
-
 d.
 
 un divieto di libero esercizio della professione per sei anni al massimo
@@ -1087,6 +1102,12 @@ d’attività o per una parte di esso.
 2 Per la violazione degli obblighi professionali di cui all’articolo 40 lettera b possono
 
 essere pronunciate soltanto misure disciplinari conformemente al capoverso 1 lettere a–c.
+15
+
+811.11
+
+Professioni sanitarie
+
 3 La multa e il divieto di libero esercizio della professione possono essere cumulati.
 4 L’autorità di vigilanza può imporre restrizioni all’autorizzazione al libero esercizio
 
@@ -1131,12 +1152,6 @@ termine di prescrizione più lungo previsto dal diritto penale.
 
 scrizione qualora si tratti di valutare i rischi per la salute pubblica dovuti a una persona oggetto di un procedimento disciplinare.
 
-16
-
-Legge sulle professioni mediche
-
-811.11
-
 Capitolo 7: Organizzazione
 Sezione 1: Accreditamento
 Art. 47
@@ -1148,6 +1163,12 @@ Istanza di accreditamento
 diploma federale è un’istanza indipendente dall’ente responsabile dell’istituto di
 formazione. I suoi membri sono nominati dal Consiglio federale su proposta della
 Conferenza universitaria.
+16
+
+L sulle professioni mediche
+
+811.11
+
 2 L’istanza competente per l’accreditamento di cicli di perfezionamento finalizzati
 
 all’ottenimento di un titolo federale di perfezionamento è il Dipartimento.
@@ -1157,11 +1178,11 @@ Organo di accreditamento
 
 1 Competente per l’esame delle domande di accreditamento presentate da scuole
 
-universitarie è l’organo di accreditamento e di garanzia della qualità di cui all’articolo 7 LAU6 o, su proposta del richiedente rivolta all’istanza di accreditamento,
+universitarie è l’organo di accreditamento e di garanzia della qualità di cui all’articolo 7 LAU12 o, su proposta del richiedente rivolta all’istanza di accreditamento,
 un’istituzione d’accreditamento internazionalmente riconosciuta.
 2 Il Consiglio federale designa l’organo incaricato di esaminare le domande di accre-
 
-ditamento presentate dall’organizzazione responsabile di un ciclo di perfezionamento. Esso può, nel quadro della convenzione del 14 dicembre 20007 tra la Confederazione e i Cantoni universitari sulla cooperazione nel settore universitario,
+ditamento presentate dall’organizzazione responsabile di un ciclo di perfezionamento. Esso può, nel quadro della convenzione del 14 dicembre 200013 tra la Confederazione e i Cantoni universitari sulla cooperazione nel settore universitario,
 delegare tale compito all’organo di accreditamento e di garanzia della qualità di cui
 all’articolo 7 LAU.
 
@@ -1182,35 +1203,37 @@ sezioni «Formazione» e «Perfezionamento». Dispone inoltre di un segretariato
 4 Essa emana un regolamento interno; vi disciplina in particolare la procedura per le
 
 sue decisioni. Il regolamento dev’essere sottoposto per approvazione al Dipartimento.
-
-6
-7
-
-RS 414.20
-RS 414.205
-
-17
-
-811.11
 Art. 50
-
-Professioni sanitarie
 
 Compiti
 
 1 La Commissione delle professioni mediche ha le seguenti attribuzioni e compe-
 
 tenze:
-a.8 prestare consulenza all’organo di accreditamento, al Consiglio federale, al
+a.14 prestare consulenza all’organo di accreditamento, al Consiglio federale, al
 Dipartimento, alla Conferenza universitaria e all’istanza indipendente di
 accreditamento di cui all’articolo 47 capoverso 1 in materia di formazione e
 perfezionamento;
 b.
 
+12
+13
+14
+
 formulare il suo parere in merito a proposte di accreditamento nei settori
 della formazione e del perfezionamento;
 
-c.9 rendere conto regolarmente al Dipartimento, alla Conferenza universitaria e
+RS 414.20
+RS 414.205
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+
+17
+
+811.11
+
+Professioni sanitarie
+
+c.15 rendere conto regolarmente al Dipartimento, alla Conferenza universitaria e
 all’istanza indipendente di accreditamento di cui all’articolo 47 capoverso 1;
 d.
 
@@ -1242,32 +1265,15 @@ fornire dati statistici, di allestire la demografia medica e d’informare i ser
 3 Il registro contiene i dati necessari a raggiungere lo scopo di cui al capoverso 2. Vi
 
 rientrano anche dati personali degni di particolare protezione ai sensi dell’articolo 3
-lettera c della legge federale del 19 giugno 199210 sulla protezione dei dati.
+lettera c della legge federale del 19 giugno 199216 sulla protezione dei dati.
 4 Il registro deve inoltre contenere in particolare le informazioni di cui i Cantoni e
 
 gli organi federali abbisognano per l’esecuzione della legge federale del 18 marzo
-199411 sull’assicurazione malattie.
+199417 sull’assicurazione malattie.
 5 Il Consiglio federale emana disposizioni dettagliate sui dati personali contenuti nel
 
 registro e sulle relative modalità di trattamento.
-
-8
-9
-10
-11
-
-18
-
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-RS 235.1
-RS 832.10
-
-Legge sulle professioni mediche
-
 Art. 52
-
-811.11
 
 Obbligo di notifica
 
@@ -1279,7 +1285,22 @@ in particolare qualsiasi restrizione all’esercizio della professione, come pur
 
 organizzazioni responsabili di un ciclo di perfezionamento notificano ogni
 rilascio di titoli federali di perfezionamento.
+
+15
+16
+17
+
+18
+
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+RS 235.1
+RS 832.10
+
+L sulle professioni mediche
+
 Art. 53
+
+811.11
 
 Comunicazione dei dati
 
@@ -1314,11 +1335,8 @@ Decisioni delle organizzazioni responsabili di cicli
 di perfezionamento
 
 Le organizzazioni responsabili di cicli di perfezionamento accreditati emettono
-decisioni formali secondo la legge federale del 20 dicembre 196812 sulla procedura
+decisioni formali secondo la legge federale del 20 dicembre 196818 sulla procedura
 amministrativa in merito:
-
-12
-
 a.
 
 alla computabilità di periodi di perfezionamento;
@@ -1330,14 +1348,6 @@ all’ammissione all’esame finale;
 c.
 
 al superamento dell’esame finale;
-
-RS 172.021
-
-19
-
-811.11
-
-Professioni sanitarie
 
 d.
 
@@ -1354,6 +1364,17 @@ Modalità di consultazione dei documenti d’esame
 Per garantire la segretezza delle domande degli esami medici, può essere rifiutata la
 consegna dei documenti d’esame, vietata la copiatura o riproduzione di esemplari e
 limitata la durata della consultazione.
+
+18
+
+RS 172.021
+
+19
+
+811.11
+
+Professioni sanitarie
+
 Art. 57
 
 Rimedi giuridici per decisioni di accreditamento di cicli di studio
@@ -1362,9 +1383,9 @@ Rimedi giuridici per decisioni di accreditamento di cicli di studio
 
 decisioni dell’istanza indipendente di accreditamento di cui all’articolo 47
 capoverso 1 in materia di accreditamento di cicli di studio possono essere impugnate
-dinanzi a un’istanza di arbitrato. La convenzione del 14 dicembre 200013 tra la
+dinanzi a un’istanza di arbitrato. La convenzione del 14 dicembre 200019 tra la
 Confederazione e i Cantoni universitari sulla cooperazione nel settore universitario
-disciplina l’organizzazione di tale istanza di arbitrato.14
+disciplina l’organizzazione di tale istanza di arbitrato.20
 2 Le
 
 decisioni dell’istanza di arbitrato possono essere impugnate con ricorso al
@@ -1393,20 +1414,7 @@ Art. 59
 Vigilanza
 
 Al Consiglio federale compete la vigilanza sull’esecuzione della presente legge.
-
-13
-14
-
-20
-
-RS 414.205
-Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
-
-Legge sulle professioni mediche
-
 Art. 60
-
-811.11
 
 Esecuzione
 
@@ -1414,8 +1422,21 @@ Il Consiglio federale emana le prescrizioni esecutive.
 
 Sezione 2: Diritto previgente, abrogazione
 Art. 61
-La legge federale del 19 dicembre 187715 sulla libera circolazione del personale
+La legge federale del 19 dicembre 187721 sulla libera circolazione del personale
 medico è abrogata.
+19
+20
+21
+
+20
+
+RS 414.205
+Rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl – RS 171.10).
+[CS 4 295; RU 2000 III 1 1891, 2002 I 3 701, 2006 2197 all. n. 88]
+
+L sulle professioni mediche
+
+811.11
 
 Sezione 3: Disposizioni transitorie
 Art. 62
@@ -1456,16 +1477,7 @@ sente legge, erano già finalizzati al conseguimento di un diploma federale in u
 professione medica sono considerati accreditati.
 2 Tale accreditamento vale per cinque anni.
 
-15
-
-[CS 4 295; RU 2000 III 1 1891, 2002 I 3 701, 2006 2197 all. n. 88]
-
-21
-
-811.11
 Art. 64
-
-Professioni sanitarie
 
 Accreditamento di cicli di perfezionamento dopo l’entrata in vigore
 della presente legge
@@ -1485,6 +1497,12 @@ Titoli federali di perfezionamento
 
 sesso di un’autorizzazione cantonale al libero esercizio della professione rimangono
 autorizzati a esercitare liberamente la professione su tutto il territorio svizzero senza
+21
+
+811.11
+
+Professioni sanitarie
+
 alcun titolo federale di perfezionamento. Coloro che prima di tale data non avevano
 ottenuto un titolo di perfezionamento ricevono un titolo corrispondente al loro
 perfezionamento pratico e teorico.
@@ -1514,28 +1532,16 @@ prima dell’entrata in vigore della presente legge.
 di una violazione degli obblighi professionali di cui all’articolo 40 lettera a verificatasi prima dell’entrata in vigore della presente legge può essere pronunciato se
 motivi di tutela della salute pubblica lo richiedono assolutamente.
 
-22
-
-Legge sulle professioni mediche
-
-811.11
-
 Sezione 4: Referendum ed entrata in vigore
 Art. 68
 1 La presente legge sottostà a referendum facoltativo.
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore:16 1° settembre 2007
+Data dell’entrata in vigore:22 1° settembre 2007
 Gli articoli 35 e 51–54 entrano in vigore il 1° settembre 2008
 
-16
+22
 
-DCF del 27 giu. 2007 (RU 2007 4053).
+22
 
-23
-
-811.11
-
-24
-
-Professioni sanitarie
+DCF del 27 giu. 2007.
