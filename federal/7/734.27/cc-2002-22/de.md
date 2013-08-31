@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/22"
 title: "Verordnung vom 7. November 2001 über elektrische Niederspannungsinstallationen (Niederspannungs-Installationsverordnung, NIV)"
 short: "NIV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20130101-de-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/22/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-22-20130901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 734.27
 
 (Niederspannungs-Installationsverordnung, NIV)
-vom 7. November 2001 (Stand am 1. Januar 2013)
+vom 7. November 2001 (Stand am 1. September 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 3 und 55 Ziffer 3 des Elektrizitätsgesetzes vom
@@ -302,37 +302,38 @@ e.
 das Diplom der höheren Fachprüfung eines dem diplomierten ElektroInstallateur nahe verwandten Berufes besitzt und sich zusätzlich über fünf
 Jahre Praxis im Installieren unter Aufsicht einer fachkundigen Person ausweist und eine Praxisprüfung bestanden hat; oder
 
-f.
-
-eine mit der höheren Fachprüfung als Elektro-Installateur vergleichbare Prüfung in einem Land abgelegt hat, welches Mitglied der CENELEC ist und
-Gegenrecht hält, sowie eine dreijährige Praxis im Installieren in der Schweiz
-unter Aufsicht einer fachkundigen Person nachweist. Das Inspektorat entscheidet in Zweifelsfällen nach Anhören des Staatsekretariats für Bildung,
-Forschung und Innovation (SBFI)13; es kann eine Prüfung anordnen.
-
+f.13 eine mit der höheren Fachprüfung als Elektro-Installateur vergleichbare Prüfung in einem Land bestanden hat, das Mitglied der CENELEC ist und Gegenrecht hält, sowie eine dreijährige Praxis von Installationsarbeiten in der
+Schweiz unter Aufsicht einer fachkundigen Person nachweist; das Inspektorat entscheidet in Zweifelsfällen; es kann eine Prüfung anordnen.
 2 Die Einzelheiten der Praxisprüfung werden von der Berufs- und Meisterprüfungs-
 
-kommission VSEI14/VSE15 unter Mitwirkung des SBFI festgelegt. Dabei können je
-nach Art der Vorbildung verschiedene Prüfungsinhalte definiert werden; die Fachbereiche Normen, Messtechnik und Installationskontrolle sind in jedem Fall zu
-prüfen.
-3 Über die Gleichwertigkeit einer Ausbildung und über die dem Elektromonteur oder
+kommission VSEI14/VSE15 unter Mitwirkung des Staatsekretariats für Bildung,
+Forschung und Innovation (SBFI)16 festgelegt. Dabei können je nach Art der Vorbildung verschiedene Prüfungsinhalte definiert werden; die Fachbereiche Normen,
+Messtechnik und Installationskontrolle sind in jedem Fall zu prüfen.
 
--zeichner nahestehenden Berufe entscheidet das Inspektorat nach Anhören des SBFI.
 13
 
 14
 15
+16
 
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+Fassung gemäss Anhang 2 Ziff. 1 der V vom 26. Juni 2013 über die Meldepflicht und die
+Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und
+-erbringern in reglementierten Berufen, in Kraft seit 1. Sept. 2013 (AS 2013 2421).
 Verband Schweizerischer Elektro-Installationsfirmen
 Verband Schweizerischer Elektrizitätsunternehmen
+Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
+Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 
 5
 
 734.27
-Art. 9
 
 Energie
+
+3 Über die Gleichwertigkeit einer Ausbildung und über die dem Elektromonteur oder
+
+-zeichner nahestehenden Berufe entscheidet das Inspektorat.17
+Art. 9
 
 Bewilligung für Betriebe
 
@@ -376,11 +377,8 @@ Aufsicht ausübt.
 3 Die Ausführung von Installationsarbeiten darf nur Betriebsangehörigen übertragen
 
 werden, welche:
-a.
-
-über das eidgenössische Fähigkeitszeugnis als Elektromonteur verfügen oder
-einen gleichwertigen Abschluss besitzen; über die Gleichwertigkeit entscheidet das Inspektorat nach Anhören des SBFI; oder
-
+a.18 über das eidgenössische Fähigkeitszeugnis als Elektromonteur verfügen oder
+einen gleichwertigen Abschluss besitzen; über die Gleichwertigkeit entscheidet das Inspektorat; oder
 b.
 
 über das eidgenössische Fähigkeitszeugnis als Montage-Elektriker verfügen.
@@ -391,6 +389,24 @@ nen oder von Personen nach Absatz 3 Buchstabe a in Betrieb genommen werden.
 5 Lehrlinge oder Hilfskräfte dürfen Installationsarbeiten nur unter Anleitung und
 
 Aufsicht von fachkundigen Personen oder Personen nach Absatz 3 ausführen.
+
+17
+
+18
+
+6
+
+Fassung gemäss Anhang 2 Ziff. 1 der V vom 26. Juni 2013 über die Meldepflicht und die
+Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und
+-erbringern in reglementierten Berufen, in Kraft seit 1. Sept. 2013 (AS 2013 2421).
+Fassung gemäss Anhang 2 Ziff. 1 der V vom 26. Juni 2013 über die Meldepflicht und die
+Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und
+-erbringern in reglementierten Berufen, in Kraft seit 1. Sept. 2013 (AS 2013 2421).
+
+Niederspannungs-Installationsverordnung
+
+734.27
+
 6 Die fachkundigen Personen und Personen nach Absatz 3 dürfen höchstens fünf
 
 Lehrlinge oder Hilfskräfte beaufsichtigen.
@@ -404,15 +420,7 @@ Ersatzbewilligung
 1 Beschäftigt ein Betrieb vorübergehend keine fachkundige Person, so kann das
 
 Inspektorat eine Ersatzbewilligung erteilen, wenn der Betrieb mindestens einen
-Elektro-Kontrolleur/Chefmonteur oder eine Person beschäftigt, welche die Voraus-
-
-6
-
-Niederspannungs-Installationsverordnung
-
-734.27
-
-setzungen als Betriebselektriker (Art. 13) erfüllt. Diese Person ist in der Ersatzbewilligung aufzuführen.
+Elektro-Kontrolleur/Chefmonteur oder eine Person beschäftigt, welche die Voraussetzungen als Betriebselektriker (Art. 13) erfüllt. Diese Person ist in der Ersatzbewilligung aufzuführen.
 2 Die Ersatzbewilligung ist sechs Monate gültig; sie kann um höchstens sechs Mona-
 
 te verlängert werden.
@@ -463,6 +471,11 @@ elektrischen Installationen unter Aufsicht einer fachkundigen Person nachweisen 
 c.
 
 die Betriebselektrikerprüfung bestanden haben.
+7
+
+734.27
+
+Energie
 
 2 Über
 
@@ -479,12 +492,7 @@ b.
 
 Änderung der Installation hinter einem Bezüger- oder Verbraucherüberstromunterbrecher;
 
-7
-
-734.27
 c.
-
-Energie
 
 auf Baustellen alle Installationsarbeiten nach dem Hauptverteiler.
 
@@ -532,6 +540,12 @@ Bewilligungserteilung wird davon abhängig gemacht, dass die Betriebsangehörige
 die für die Arbeiten eingesetzt werden sollen, eine vom Inspektorat durchgeführte
 Prüfung bestehen.
 
+8
+
+Niederspannungs-Installationsverordnung
+
+734.27
+
 4. Abschnitt: Installationsarbeiten ohne Bewilligung
 Art. 16
 1 Keine Installationsbewilligung benötigen fachkundige Personen nach Artikel 8,
@@ -539,13 +553,6 @@ Art. 16
 Elektro-Kontrolleure/Chefmonteure sowie Elektromonteure mit eidgenössischem
 Fähigkeitszeugnis für Installationsarbeiten in von ihnen bewohnten oder in ihrem
 Eigentum stehenden Wohn- und zugehörigen Nebenräumen.
-
-8
-
-Niederspannungs-Installationsverordnung
-
-734.27
-
 2 Keine Installationsbewilligung benötigen Personen, die:
 
 a.
@@ -601,6 +608,13 @@ Art und Umfang der bewilligten Installationsarbeiten und das Kontrollorgan.
 
 Bewilligungen für innerbetriebliche Installationsarbeiten wird überdies die
 akkreditierte Inspektionsstelle festgelegt, welche die fachliche Betreuung nach Artikel 13 Absatz 4 sicherstellt.
+
+9
+
+734.27
+
+Energie
+
 Art. 18
 
 Gültigkeit der Installationsbewilligung
@@ -618,13 +632,6 @@ Art. 19
 1 Der Bewilligungsinhaber muss dem Inspektorat innert zwei Wochen jede Tatsache
 
 melden, die eine Änderung der Installationsbewilligung erfordert.
-
-9
-
-734.27
-
-Energie
-
 2 Die Installationsbewilligung wird widerrufen, wenn:
 
 a.
@@ -667,6 +674,9 @@ Arbeitssicherheit
 
 wenn diese nicht unter Spannung stehen. Der betreffende Teil der Installation ist vor
 Beginn der Arbeit:
+
+10
+
 a.
 
 abzutrennen;
@@ -678,6 +688,10 @@ gegen Wiedereinschaltung zu sichern;
 c.
 
 auf Spannungsfreiheit zu prüfen;
+
+Niederspannungs-Installationsverordnung
+
+734.27
 
 d.
 
@@ -695,14 +709,7 @@ den neuesten Erkenntnissen speziell ausgebildet und ausgerüstet sein.
 3 Für Arbeiten an elektrischen Installationen, die unter Spannung stehen, sind immer
 
 zwei Personen einzusetzen. Eine von diesen ist als verantwortlich zu bestimmen.
-
-10
-
-Niederspannungs-Installationsverordnung
-
 Art. 23
-
-734.27
 
 Meldepflichten bei allgemeinen Installationsbewilligungen
 
@@ -748,6 +755,12 @@ trollen nach den Vorgaben des Inspektorates durch und bewahren die unterzeichnet
 
 Arbeiten.
 
+11
+
+734.27
+
+Energie
+
 4. Kapitel: Installationskontrolle
 1. Abschnitt: Bewilligungspflicht
 Art. 26
@@ -763,12 +776,6 @@ die unabhängigen Kontrollorgane;
 b.
 
 die akkreditierten Inspektionsstellen;
-
-11
-
-734.27
-
-Energie
 
 c.
 
@@ -798,7 +805,7 @@ werden.
 
 4 Die Akkreditierung der Inspektionsstellen richtet sich nach der Akkreditierungs-
 
-und Bezeichnungsverordnung vom 17. Juni 199616. Das Departement kann die fachlichen Anforderungen für die Akkreditierung festlegen; es hört hiefür das Inspektorat und die Fachorganisationen an.
+und Bezeichnungsverordnung vom 17. Juni 199619. Das Departement kann die fachlichen Anforderungen für die Akkreditierung festlegen; es hört hiefür das Inspektorat und die Fachorganisationen an.
 Art. 27
 
 Kontrollbewilligung
@@ -826,6 +833,16 @@ geeignete und kalibrierte Mess- und Kontrollgeräte vorhanden sind.
 
 2 Die Kontrollbewilligung wird einer juristischen Person erteilt, wenn:
 
+19
+
+12
+
+SR 946.512
+
+Niederspannungs-Installationsverordnung
+
+734.27
+
 a.
 
 diese für die Kontrolle Personen einsetzt, die fachkundig sind (Art. 8) oder
@@ -848,18 +865,7 @@ geeignete und kalibrierte Mess- und Kontrollgeräte vorhanden sind.
 
 Bewilligung ist unbefristet und nicht übertragbar. Sie gilt für die ganze
 Schweiz.
-
-16
-
-12
-
-SR 946.512
-
-Niederspannungs-Installationsverordnung
-
 Art. 28
-
-734.27
 
 Änderung, Widerruf und Erlöschen der Kontrollbewilligung
 
@@ -906,6 +912,12 @@ Wer an der Planung, Erstellung, Änderung oder Instandstellung der zu kontrollie
 nach Artikel 35 Absatz 3, der periodischen Kontrolle oder mit Stichprobenkontrollen
 beauftragt werden.
 
+13
+
+734.27
+
+Energie
+
 2. Abschnitt: Zuständigkeiten und Aufgaben der Kontrollorgane
 Art. 32
 
@@ -921,12 +933,8 @@ wahrgenommen werden für:
 a.
 
 elektrische Installationen mit besonderem Gefährdungspotential (Spezialinstallationen);
-13
 
-734.27
 b.
-
-Energie
 
 elektrische Installationen von Inhabern einer eingeschränkten Installationsbewilligung (Art. 12 Abs. 1).
 
@@ -981,7 +989,14 @@ allfällige Anordnungen betreffend die Mängelbehebung.
 5 Sie informieren das Inspektorat, wenn sie feststellen, dass Inhaber von Kontroll-
 
 bewilligungen ihre Pflichten in schwerwiegender Weise verletzen.
+
+14
+
+Niederspannungs-Installationsverordnung
+
 Art. 34
+
+734.27
 
 Aufgaben des Inspektorates
 
@@ -995,13 +1010,6 @@ Eigentümer nicht eine akkreditierte Inspektionsstelle beauftragt hat.
 
 nach Artikel 32 Absatz 2 akkreditierten Inspektionsstellen übertragen worden ist,
 überwacht das Inspektorat den Eingang der Sicherheitsnachweise und prüft diese
-
-14
-
-Niederspannungs-Installationsverordnung
-
-734.27
-
 stichprobenweise auf ihre Richtigkeit. Artikel 33 Absätze 3 und 4 gelten sinngemäss.
 4 Das Inspektorat entscheidet in Streitfällen, ob eine elektrische Installation den
 
@@ -1039,6 +1047,13 @@ vor Ablauf der Kontrollperiode schriftlich auf, den Sicherheitsnachweis nach Art
 
 und die Inhaber einer eingeschränkten Installationsbewilligung (Art. 12 Abs. 1)
 sowie die Eigentümer von Eigenversorgungsanlagen nach Artikel 35 Absatz 2,
+
+15
+
+734.27
+
+Energie
+
 mindestens sechs Monate vor Ablauf der Kontrollperiode schriftlich auf, den Sicherheitsnachweis einzureichen.
 3 Diese Frist kann bis längstens ein Jahr nach Ablauf der festgelegten Kontroll-
 
@@ -1047,13 +1062,7 @@ periode verlängert werden. Wird der Sicherheitsnachweis trotz zweimaliger Mahnu
 
 festgelegt. Das Inspektorat kann in Ausnahmefällen Abweichungen von diesen
 Kontrollperioden bewilligen.
-
-15
-
-734.27
 Art. 37
-
-Energie
 
 Anforderungen an den Sicherheitsnachweis
 
@@ -1109,6 +1118,13 @@ Stichprobenkontrollen
 
 mit Stichproben und wenn Grund zur Annahme besteht, dass sie dieser Verordnung
 nicht entsprechen. Sie können hiefür andere Kontrollorgane beiziehen.
+
+16
+
+Niederspannungs-Installationsverordnung
+
+734.27
+
 2 Die Kosten der Stichprobenkontrollen sind vom Eigentümer der Installation zu
 
 tragen, wenn Mängel an der Installation festgestellt werden. Ist die Installation mängelfrei, so geht die Stichprobenkontrolle zu Lasten derjenigen Stelle, welche sie
@@ -1121,13 +1137,6 @@ Mängelbehebung
 
 ben werden. Besteht eine unmittelbare und erhebliche Gefahr, unterbricht das Kontrollorgan die Stromzufuhr zum personen- oder sachgefährdenden Installationsteil
 sofort.
-
-16
-
-Niederspannungs-Installationsverordnung
-
-734.27
-
 2 Die Netzbetreiberinnen oder das Inspektorat setzen für die Behebung von Män-
 
 geln, die im Rahmen der Überprüfung des Sicherheitsnachweises oder bei Stichprobenkontrollen festgestellt werden, eine angemessene Frist.
@@ -1148,12 +1157,15 @@ Gebühren
 
 Für die Kontrolltätigkeit und für Verfügungen nach dieser Verordnung erhebt das
 Inspektorat Gebühren nach den Artikeln 9 und 10 der Verordnung vom 7. Dezember
-199217 über das Eidgenössische Starkstrominspektorat.
+199220 über das Eidgenössische Starkstrominspektorat.
 Art. 42
 
 Strafbestimmungen
 
 Nach Artikel 55 Ziffer 3 EleG wird bestraft, wer vorsätzlich oder fahrlässig:
+
+20
+
 a.
 
 Installationsarbeiten ohne die dafür notwendige Bewilligung (Art. 6) ausführt;
@@ -1169,19 +1181,7 @@ vorgeschriebenen Kontrollen nicht oder in schwerwiegender Weise nicht
 korrekt ausführt oder elektrische Installationen mit gefährlichen Mängeln
 dem Eigentümer übergibt.
 
-6. Kapitel: Schlussbestimmungen
-Art. 43
-
-Aufhebung bisherigen Rechts
-
-Die Verordnung vom 6. September 198918 über elektrische Niederspannungsinstallationen wird aufgehoben.
-
-17
-18
-
 SR 734.24
-[AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
-Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4]
 
 17
 
@@ -1189,11 +1189,17 @@ Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4]
 
 Energie
 
+6. Kapitel: Schlussbestimmungen
+Art. 43
+
+Aufhebung bisherigen Rechts
+
+Die Verordnung vom 6. September 198921 über elektrische Niederspannungsinstallationen wird aufgehoben.
 Art. 44
 
 Übergangsbestimmungen
 
-1 und 2 …19
+1 und 2 …22
 3 Nach bisherigem Recht ausgestellte Anerkennungen der Fachkundigkeit behalten
 
 ihre Gültigkeit.
@@ -1231,10 +1237,13 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
 
-19
+21
+22
 
 18
 
+[AS 1989 1834, 1992 2499 Art. 15 Ziff. 1, 1997 1008 Anhang Ziff. 3, 1998 54 Anhang
+Ziff. 4, 1999 704 Ziff. II 20, 2000 762 Ziff. I 4]
 Aufgehoben durch Ziff. IV 24 der V vom 22. Aug. 2007 zur formellen Bereinigung des
 Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
 
