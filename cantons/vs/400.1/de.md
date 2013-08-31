@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.1"
 title: "Gesetz über das öffentliche Unterrichtswesen"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/97294/de"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/97297/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19129"
 format: "pdf"
 ---
@@ -211,16 +211,10 @@ Organs für jene Schüler, die in ihrer Entwicklung zurückgeblieben sind, den
 Schuleintritt verschieben.
 
 400.1
--52
+-52, 16
 
 Art. 16
-Verlängerung der Schulpflicht und vorzeitige Entlassung
-Die zuständige Gemeinde- oder interkommunale Schulbehörde kann auf
-Gesuch der Eltern nach Anhören der Lehrer die Schulpflicht eines Schülers im
-Rahmen der Strukturen der Orientierungsschule verlängern.
-Ausnahmsweise und auf Vormeinung der Gemeinde-Schulbehörde kann das
-Departement den Schüler ganz oder teilweise von der Erfüllung der
-Schulpflicht befreien.
+Aufgehoben
 
 4. Abschnitt:
 
@@ -264,11 +258,11 @@ Art. 20
 Schuldauer
 Die Dauer der Schulpflicht und des Schuljahres muss mindestens derjenigen
 der öffentlichen Schulen der gleichen Ortschaft entsprechen.
+Das Departement kann bei ausreichenden Gründen, die im Reglement näher
+umschrieben werden, Ausnahmen gestatten.
 
 400.1
--6Das Departement kann bei ausreichenden Gründen, die im Reglement näher
-umschrieben werden, Ausnahmen gestatten.
-Art. 21
+-6Art. 21
 Entzug der Bewilligung
 Das Departement entzieht die Bewilligung zur Führung einer privaten
 Primarschule, wenn der Unterricht im Vergleich zum Programm der
@@ -514,154 +508,46 @@ Die Orientierungsschule
 
 Allgemeine Bestimmungen
 
-2
+2, 16
 
 Art. 46
-Anwendungsbereich
-Der in der Orientierungsschule erteilte Unterricht erlaubt den Schülern,
-welche die sechs Primarschuljahre abgeschlossen haben, die Schulpflicht zu
-erfüllen und ihre Ausbildung weiterzuführen. Die Bestimmungen über das
-Hilfs- und Sonderschulwesen bleiben vorbehalten.
-Art. 47 2 Ziele, Mittel
-Die Orientierungsschule bietet dem Schüler die Möglichkeit:
-a) seine allgemeine Erziehung und Bildung zu vervollständigen, um zu seiner
-persönlichen Entfaltung beizutragen und ihm auf die Übernahme seiner
-Verantwortung in der Gesellschaft vorzubereiten;
-b) seinen geistigen und religiösen Bedürfnissen in christlicher Sicht und in
-Wahrung der Glaubens- und Gewissensfreiheit zu entsprechen;
-c) sein Wissen zu erweitern und Kenntnisse und Fertigkeiten zu erwerben,
-die zu seiner künftigen Ausbildung notwendig sind;
-
-400.1
-- 11 d) seine Fähigkeiten zu fördern, die ihm zu einer selbständigen Ausbildung
-nützlich sind;
-e) sich fortlaufend und nach seiner persönlichen Arbeitsweise in der
-Richtung vorzubereiten, die seiner Neigung und Eignung am besten
-entspricht.
-Zu diesem Zweck sind alle Massnahmen anzuwenden, die geeignet sind, die
-Entwicklung jedes Schülers zu fördern, indem eine differenzierte Pädagogik
-angewendet wird, dass heisst, ein Unterricht, der die verschiedenen
-Begabungen berücksichtigt.
-Art. 48 2 Stützunterricht
-Die Orientierungsschule bietet den Schülern mit besondern Schwierigkeiten
-einen integrierten pädagogischen Stützunterricht an.
-Der Staat subventioniert auch Stützkurse ausserhalb des Stundenplans.
-Das Reglement legt die Ausführung dieser Bestimmungen fest.
+Aufgehoben
+Art. 47 2, 16
+Aufgehoben
+Art. 48 2, 16
+Aufgehoben
 
 2. Abschnitt:
+2, 16
+
+Art. 49
+Aufgehoben
 
 Organisatorische Bestimmungen
 
-Art. 49 2 Allgemeine Organisation
-Die Orientierungsschule gliedert sich in eine Real- und eine
-Sekundarabteilung sowie den Hilfs- und Sonderschulunterricht:
-a) die Realabteilung bietet den Schülern in drei Jahren die Möglichzeit, sich
-allmählich in Richtung Lehre oder Studium zu orientieren; das dritte Jahr
-vereinigt alle Schüler in einer Orientierungsklasse mit Niveaukursen und
-Wahlfächern ;
-b) die Sekundarabteilung ermöglicht den Schülern nach zwei Jahren die
-Aufnahme in die Maturitätsschulen;
-c) der in die Strukturen der Orientierungsschule integrierte Hilfs- und
-Sonderschulunterricht ist durch die entsprechenden gesetzlichen
-Bestimmungen geregelt.
-Gemäss den im Dekret festgelegten Kriterien und vor allem unter Wahrung
-der Einheit des Unterrichts und im Hinblick auf die Forderungen des Berufsund des Mittelschulunterrichts können die Gemeinden entscheiden über die
-Führung des ersten und zweiten Jahres der Orientierungsschule in (einer)
-integrierten Klasse(n) mit Niveaukursen, wobei die Programme der
-Abteilungen in den Hauptfächern verbindlich sind. Sie können auch darüber
-entscheiden, ob sie das dritte Jahr in einer Real- und einer Sekundarabteilung
-führen wollen.
-Art. 50 2 Besondere Organisation
-Unter gewissen im Reglement des Staatsrates (nachfolgend Reglement
-genannt) festgelegten Bedingungen können die Gemeinden über die
-Möglichkeiten entscheiden:
-a) aus Gründen kleiner Schülerbestände verschiedene Abteilungen
-zusammenzulegen;
-b) im Rahmen der Orientierungsschule ein zehntes Schuljahr zu führen
-(viertes Jahr der Orientierungsschule).
-
 400.1
-- 12 2
+- 11 2, 16
 
-Art. 51
-Aufnahme im die Orientierungsschule
-Am Ende des sechsten Schuljahres wird der Schüler, der die Klasse bestanden
-hat, oder dem nur noch zwei Jahre bis zur Erfüllung der Schulpflicht fehlen, in
-die Orientierungsschule aufgenommen.
-Gemäss den im Reglement festgelegten Bedingungen können ausnahmsweise
-die Eltern einen Schüler, der promoviert wurde, die sechste Primarklasse
-wiederholen lassen.
-Die Aufteilung der Schüler im ersten Jahr erfolgt aufgrund einer
-Gesamtbeurteilung des Klassenlehrers der sechsten Primarklasse, wobei vor
-allem die Leistungen und Motivation des Schülers und die Ansicht der Eltern
-berücksichtigt werden.
-Bei Meinungsverschiedenheiten über die Zuweisung des Schülers in die
-betreffende Abteilung entscheiden die Eltern unter eigener Verantwortung
-über die Aufnahme ihres Kindes in die Sekundar- (oder Niveau I) oder die
-Realabteilung (oder Niveau II), sofern sein Promotionsdurchschnitt innerhalb
-der im Reglement festgelegten Grenzen liegt.
-Im Interesse des Schülers kann jeder Entscheid über die Zuteilung im ersten
-Jahr auf Vorschlag der zuständigen Behörde im Verlaufe des Jahres aufgrund
-der ständigen Orientierung wiedererwogen werden. An letzter Stelle
-entscheiden die Eltern.
-Besondere Massnahmen werden getroffen, um einen harmonischen Übergang
-von der sechsten Primarklasse in die Orientierungsschule zu sichern. Zu
-diesem Zweck werden die Lehrer der sechsten Primarklasse und die
-Klassenlehrer des ersten Orientierungsschuljahres entlastet.
-Art. 52 2 Promotion, Übertritt, Wiederholung in der Orientierungsschule
-Die Promotion innerhalb der Orientierungsschule erfolgt aufgrund der
-Schulleistungen, die Gegenstand einer periodischen, dem Schüler und seinen
-Eltern mitzuteilenden Bewertung sind.
-Der Übertritt im Verlauf und am Ende des Schuljahres wird erleichtert, wenn
-er mit der Eignung des Schülers vereinbar ist. Die Eltern werden zu jedem
-Übertrittsentscheid beigezogen.
-Gemäss den im Reglement festgelegten Bedingungen können die Eltern
-ausnahmsweise einen Schüler, der promoviert wurde, eine Klasse wiederholen
-lassen.
-Art. 53 2 Vorbereitung auf die Schul- und Berufswahl, Berufsberatung
-Der Schüler erhält während der drei Jahre der Orientierungsschule, in der
-Regel durch den Klassenlehrer, eine Schul- und Berufsberatung. Zudem kann
-eine angepasste Beratung bereits in der sechsten Primarklasse erteilt werden.
-Die Berufsberater stehen dem Schüler und seinen Eltern für die persönliche
-Beratung zur Verfügung.
-Die Berufsberatung wird dezentralisiert und kontinuierlich durchgeführt und
-verfolgt einen erzieherischen Zweck. Sie ist freiwillig und unentgeltlich.
-Die Berufsberatung obliegt dem Staat gemäss den entsprechenden
-gesetzlichen Bestimmungen.
-
-400.1
-- 13 2
-
-Art. 54
-Schnupperlehre und Austausch
-Das Departement fördert die Durchführung von Schnupperlehren. Sie
-ermöglichen es dem Schüler, seine Fähigkeiten und Neigungen zu entdecken,
-sich zu orientieren und in die Berufswelt einzugliedern.
-Das Departement fördert den Schüler-, Klassen- und Lehreraustausch, um das
-Verständnis für die kulturellen, sprachlichen und regionalen Eigenheiten zu
-verbessern.
-Art. 55 2 Diplom und Bestätigung der erfüllten Schulpflicht
-Der Schüler, der die Anforderungen des Programms des dritten
-Orientierungsschuljahres erfüllt hat, erhält ein Abschlussdiplom.
-Der Schüler, der neun Jahre der obligatorischen Schulzeit besucht hat, aber
-nicht den Anforderungen des Programms des dritten Jahres entspricht, hat
-Anspruch auf eine Abschlussbestätigung.
-Der Schüler, der das vierte Orientierungsschuljahr (zehntes Schuljahr)
-bestanden hat, erhält ein Zeugnis.
-Art. 56 2 Aufnahme in die Mittelschulen
-Der Grosse Rat legt die Aufnahmebedingungen für die Mittelschulen fest, um
-die Anforderungen aufeinander abzustimmen.
-Die Jahresnoten werden berücksichtigt. Zusätzlich werden innerhalb der
-Orientierungsschule kantonale Promotionsprüfungen organisiert.
+Art. 50
+Aufgehoben
+Art. 51 2, 16
+Aufgehoben
+Art. 52 2, 16
+Aufgehoben
+Art. 53 2, 16
+Aufgehoben
+Art. 54 2, 16
+Aufgehoben
+Art. 55 2, 16
+Aufgehoben
+Art. 56 2, 16
+Aufgehoben
 
 3. Abschnitt:
 
 Religionsunterricht
 
-2
-
-Art. 57
-Grundsätzliches
+Art. 57 2 Grundsätzliches
 Die Kirchen sind für den Religionsunterricht und die religiöse Betreuung der
 Mitglieder ihrer Konfession in den Schulen verantwortlich. Der Staat und die
 Gemeinden unterstützen diese Tätigkeit.
@@ -682,10 +568,13 @@ c) den Seelsorger oder den geistlichen Berater zu ernennen, unter Vorbehalt
 der Genehmigung durch die zuständige Schulbehörde.
 Die Kirchen üben ihre Kompetenzen durch den Vertreter des Bischofs und
 durch den Vertreter des Synodalrates der evangelisch-reformierten Kirche des
+Wallis aus.
 
 400.1
-- 14 Wallis aus.
-Art. 59 2 Religionslehrer
+- 12 2
+
+Art. 59
+Religionslehrer
 Die Religionslehrer werden, nachdem sie von der betreffenden Kirche eine
 Ermächtigung erhalten haben, durch die zuständigen Schulbehörden ernannt.
 Der Staat kann auf Vorschlag der betreffenden Kirche für den
@@ -695,9 +584,11 @@ Art. 60 2
 Aufgehoben.
 
 2. Titel:
-1. Abschnitt:
 
 Mittelschulen
+
+1. Abschnitt:
+
 Allgemeine Bestimmungen
 
 A. Zweck und Zugang
@@ -717,11 +608,12 @@ Art. 62 bis 65
 Aufgehoben
 
 2. Abschnitt:
+Art. 66 bis 69
+Aufgehoben
 
 Lehrerseminar
 
-Art. 66 bis 69 7
-Aufgehoben
+7
 
 3. Abschnitt:
 
@@ -735,7 +627,7 @@ Die Aufnahme in die Latein- und allgemeinen Abteilungen der kantonalen
 Kollegien ist geregelt durch Artikeln 55, 56 und 61.
 
 400.1
-- 15 Art. 71
+- 13 Art. 71
 Organisation und Statut
 Als kantonale Kollegien sind anerkannt: die staatlichen Kollegien von Sitten
 und Brig und das Kollegium der Abtei Saint-Maurice.
@@ -789,7 +681,7 @@ Die berufsspezifische Ausbildung erfolgt an einer Schule des tertiären
 Bereichs: der Höheren pädagogischen Lehranstalt (HPL).
 
 400.1
-- 16 7
+- 14 7
 
 Art. 74a Organisation
 Die Ausbildung der Lehrpersonen für den Kindergarten und die Primarschule
@@ -834,7 +726,7 @@ Art. 82 15
 Aufgehoben
 
 400.1
-- 17 -
+- 15 -
 
 2. Abschnitt:
 
@@ -884,7 +776,7 @@ und pro Fach die erforderlichen Titel, um besondere Fächer, wie sie in den
 Artikeln 89a bis 89c dieses Gesetzes vorgesehen sind, sowie visuelle Kunst,
 
 400.1
-- 18 Informatik und Musik unterrichten zu können.
+- 16 Informatik und Musik unterrichten zu können.
 
 C. Fort- und Weiterbildung der Lehrpersonen
 Art. 90 bis 90c 15
@@ -928,7 +820,7 @@ Aufgehoben
 Schulbehörden
 
 400.1
-- 19 -
+- 17 -
 
 1. Abschnitt:
 
@@ -976,7 +868,7 @@ Orientierungsschulen.
 Der Staat subventioniert das Gehalt des Schuldirektors.
 
 400.1
-- 20 Art. 102 Anstände
+- 18 Art. 102 Anstände
 Schwierigkeiten, die den Schuldirektor betreffen, werden von der
 Schulkommission entschieden. Der Einspruch beim Schulinspektor bleibt
 vorbehalten.
@@ -1023,7 +915,7 @@ Administrative, finanzielle, straf- und andere
 Bestimmungen
 
 400.1
-- 21 -
+- 19 -
 
 1. Abschnitt:
 
@@ -1079,7 +971,7 @@ Die Gemeinden haben im weitern an die Kinder grosser Familien mit
 bescheidenem Einkommen die Schulbücher unentgeltlich abzugeben.
 
 400.1
-- 22 Die Kosten für das übrige Schulmaterial sind mit Hilfe der Gemeinden von
+- 20 Die Kosten für das übrige Schulmaterial sind mit Hilfe der Gemeinden von
 den Eltern aufzubringen.
 Der Grosse Rat kann, gestützt auf gegenwärtigen Artikel, auf dem
 Dekretswege
@@ -1140,7 +1032,7 @@ Die Ausgaben und Subventionen des Kantons, die sich aus diesem Gesetz und
 den entsprechenden Ausführungsbestimmungen ergeben, werden vom
 
 400.1
-- 23 Staatsrat bestimmt, wenn der veranschlagte Betrag Fr. 500 000.— nicht
+- 21 Staatsrat bestimmt, wenn der veranschlagte Betrag Fr. 500 000.— nicht
 übersteigt; ein höherer Betrag wird durch ein Dekret des Grossen Rates
 bestimmt. Der Grosse Rat kann den Betrag, für den der Staatsrat zuständig ist,
 abändern.
@@ -1187,7 +1079,7 @@ vernünftige Freizeitgestaltung fördert der Staat die im Rahmen einer Schule
 organisierten ausserschulischen Tätigkeiten. Darunter fallen namentlich
 
 400.1
-- 24 schöpferische Betätigungen und künstlerische und sportliche Veranstaltungen.
+- 22 schöpferische Betätigungen und künstlerische und sportliche Veranstaltungen.
 Diese Tätigkeiten können der Öffentlichkeit zugänglich sein.
 Der Staat kann dafür Beiträge ausrichten und Lehrer entlasten.
 Den jungen Sportlern und Künstlern können für die Ausübung ihrer
@@ -1231,7 +1123,7 @@ spricht dieser die im Reglement vorgesehenen Disziplinarstrafen aus. Er kann
 die Hilfe der Kantonspolizei in Anspruch nehmen.
 
 400.1
-- 25 Art. 125 Nachlässigkeit seitens der Eltern, Behinderung des Lehrpersonals
+- 23 Art. 125 Nachlässigkeit seitens der Eltern, Behinderung des Lehrpersonals
 Die Eltern oder die Person, bei der das Kind untergebracht ist, die trotz der
 erhaltenen Mahnungen seine Ausbildung schwer vernachlässigen oder das
 Lehrpersonal absichtlich an der Ausübung seiner Amtsverrichtungen hindern,
@@ -1276,7 +1168,7 @@ Mit dem Inkrafttreten dieses Gesetzes sind aufgehoben:
 und
 
 400.1
-- 26 - das Gesetz vom 15. November 1930 über die Anstellungsbedingungen des
+- 24 - das Gesetz vom 15. November 1930 über die Anstellungsbedingungen des
 Lehrpersonals der Primar- und Fortbildungsschulen;
 - das Gesetz vom 12. Mai 1971 betreffend die Organisation des Walliser
 Schulwesens;
@@ -1379,7 +1271,7 @@ Abl. Nr. 48/2010;
 1.07.2011
 
 400.1
-- 27 14
+- 25 14
 
 Fassung gemäss Ziff. I/3 des Gesetzes über
 die zweite Etappe der Neugestaltung des
@@ -1391,6 +1283,10 @@ Aufgehoben durch Art. 93 des Gesetzes über
 das Personal der obligatorischen Schulzeit und
 der allgemeinen Mittelschule und
 Berufsfachschule vom 14.09.2011
+16
+Aufgehoben durch Art. 71 Bst. b des
+Gesetzes über die Orientierungsschule vom
+10.09.2009 (SGS/VS 411.2)
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -1401,3 +1297,9 @@ Abl. Nr. 38/2011
 Abl. Nr. 38/2011
 
 1.09.2012
+
+Abl. Nr. 39/2009
+und Abl. Nr.
+37/2010
+
+01.09.2013
