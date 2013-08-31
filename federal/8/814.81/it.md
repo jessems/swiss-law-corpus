@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/478"
 title: "Ordinanza del 18 maggio 2005 concernente la riduzione dei rischi nell'utilizzazione di determinate sostanze, preparati e oggetti particolarmente pericolosi (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici, ORRPChim)"
 short: "ORRPChim"
 lang: "it"
-version: "2013-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20130601/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20130601-it-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/478/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2005-478-20130901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -19,7 +19,7 @@ particolarmente pericolosi
 
 (Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici,
 ORRPChim)
-del 18 maggio 2005 (Stato 1° giugno 2013)
+del 18 maggio 2005 (Stato 1° settembre 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 2 capoverso 4, 19, 22 capoverso 2, 24, 38, 39 capoverso 2,
@@ -72,7 +72,7 @@ Nuovo testo giusta il n. I 1 dell’O del 10 dic. 2010, in vigore dal 1° feb. 2
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 2 Fatte salve le prescrizioni specifiche della presente ordinanza in materia di smaltimento, alle sostanze, ai preparati e agli oggetti considerati rifiuti secondo l’articolo 7
 capoverso 6 LPAmb si applicano:
@@ -224,7 +224,7 @@ tenuto conto in tutto il presente testo.
 814.81
 Art. 6
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Coordinamento
 
@@ -373,7 +373,7 @@ capoverso 1 lettera a numeri 1 e 4 e lettera b.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 2 Il
 
@@ -517,7 +517,7 @@ RS 916.171
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 2 Possono disporre che le persone che impiegano a titolo professionale o commerciale
 
@@ -668,7 +668,7 @@ Apparecchiature elettriche ed elettroniche
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato 1
 
@@ -728,8 +728,9 @@ c.
 agli oli e ai grassi lubrificanti con al massimo 1 ppm di bifenili alogenati,
 prodotti a partire da oli esausti;
 
-Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111) e dal n. I 6 dell’O del 10 dic. 2010
-in vigore dal 1° feb. 2011 e 1° ago. 2011 (RU 2011 113).
+Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111), dal n. I 6 dell’O del 10 dic. 2010
+(RU 2011 113), dal n. II cpv. 3 dell’O del 7 nov. 2012, vigore dal 1° set. 2013
+(RU 2012 6161).
 
 Ordinanza sulla riduzione dei rischi inerenti ai prodotti chimici
 
@@ -769,15 +770,19 @@ b.
 Sistemi aliciclici policiclici
 – aldrina (n. CAS 309-00-2);
 – clordano (n. CAS 57-74-9);
+– clorodecone (kepone, n. CAS 143-50-0);
 – dieldrina (n. CAS 60-57-1);
+– endosulfano (n. CAS 115-29-7) e
+i suoi isomeri (n. CAS 959-98-8 e n. CAS 33213-65-9);
 – endrina (n. CAS 72-20-8);
-– eptacloro (n. CAS 76-44-8) ed eptacloro epossido (n. CAS 1024-57-3);
+– eptacloro (n. CAS 76-44-8) ed
+eptacloro epossido (n. CAS 1024-57-3);
 – isodrina (n. CAS 465-73-6);
 – kelevan (n. CAS 4234-79-1);
-– clorodecone (kepone, n. CAS 143-50-0);
 – mirex (n. CAS 2385-85-5);
+– strobane (n. CAS 8001-50-1);
 – telodrina (n. CAS 297-78-9);
-– strobane (n. CAS 8001-50-1) e toxafene (n. CAS 8001-35-2).
+– toxafene (n. CAS 8001-35-2).
 
 c.
 
@@ -791,26 +796,25 @@ d.
 Bifenili, terfenili, naftaline e diarilalcani alogenati
 – bifenili alogenati con formula C12HnX10-n;
 X = alogeno, 0  n  9
-–
-–
-
-terfenili alogenati con formula C18HnX14-n;
-X = alogeno, 0  n  13
-naftaline alogenate con formula C10HnX8-n;
-X = alogeno, 0  n  7
 
 11
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
+–
+–
 –
 –
 –
 
 12
 
+terfenili alogenati con formula C18HnX14-n;
+X = alogeno, 0  n  13
+naftaline alogenate con formula C10HnX8-n;
+X = alogeno, 0  n  7
 monometiltetraclorodifenilmetano (n. CAS 76253-60-6);
 monometildiclorodifenilmetano;
 monometildibromodifenilmetano (n. CAS 99688-47-8).
@@ -898,7 +902,7 @@ Il divieto di cui al numero 2 entra in vigore il 1° agosto 2006.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato 1.323
 (art. 3)
@@ -1009,7 +1013,7 @@ provvisto della seguente indicazione: «Destinato all’uso esclusivo in impiant
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato 1.425
 (art. 3)
@@ -1157,7 +1161,7 @@ RS 0.814.021.4
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 2 Per le sostanze di cui al numero 1 capoverso 1 lettere a e c–h, l’autorizzazione
 
@@ -1290,7 +1294,7 @@ RS 632.10
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 4
 4.1
@@ -1423,7 +1427,7 @@ mercato o importati per scopi privati.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 2 Se, secondo lo stato della tecnica, non esistono sostanze alternative a quelle che
 
@@ -1538,8 +1542,8 @@ b.
 che possono essere importati secondo le disposizioni degli allegati 2.3, 2.9,
 2.10, 2.11 e 2.12.
 
-Aggiornato dal n. I 6 dell’O del 10 dic. 2010 (RU 2011 113) e dal n. II cpv. 3 dell’O del
-7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6161).
+Aggiornato dal n. I 6 dell’O del 10 dic. 2010 (RU 2011 113) e dal n. II cpv. 3 dell’O del 7
+nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6161).
 
 23
 
@@ -1548,7 +1552,7 @@ Aggiornato dal n. I 6 dell’O del 10 dic. 2010 (RU 2011 113) e dal n. II cpv. 3
 3
 3.1
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Obbligo di notifica per gli importatori e gli esportatori
 Principio
@@ -1706,7 +1710,7 @@ Normalizzazione, Bürglistrasse 29, 8400 Winterthur
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 2 Nella notifica devono figurare le seguenti indicazioni:
 
@@ -1865,7 +1869,7 @@ a causa delle particolari caratteristiche costruttive si possono impiegare solta
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 2 Su domanda motivata, l’UFAM può accordare, d’intesa con l’UFSP, deroghe al
 
@@ -1975,7 +1979,7 @@ fino a quando non saranno disponibili sostituti idonei privi di amianto.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato 1.737
 (art. 3)
@@ -2134,7 +2138,7 @@ non si impiega più mercurio di quello necessario per lo scopo perseguito.
 
 4
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Disposizioni transitorie
 
@@ -2163,8 +2167,8 @@ Octilfenolo, nonilfenolo e loro etossilati
 Divieti
 
 1 È vietata l’immissione sul mercato dei seguenti tipi di prodotto se il loro contenuto
-in massa di octilfenolo (formula bruta C14H22O), nonilfenolo (formula bruta C15H24O)
-o dei loro etossilati è pari o superiore allo 0,1 per cento:
+in massa di octilfenolo (formula bruta C14H22O), nonilfenolo (formula bruta
+C15H24O) o dei loro etossilati è pari o superiore allo 0,1 per cento:
 
 a.
 
@@ -2244,7 +2248,7 @@ RS 817.02
 
 3
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Disposizioni transitorie
 
@@ -2362,7 +2366,7 @@ del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6161).
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 2 Gli oggetti nuovi non possono essere immessi sul mercato se le parti trattate con
 
@@ -2476,7 +2480,7 @@ l’ultima volta dal regolamento (CE) n. 1272/2008, GU L 353 del 31.12.2008, pag
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 c.
 
@@ -2594,7 +2598,7 @@ l’ultima volta dal regolamento (UE) n. 618/2012, GU L 179 dell’11.7.2012, pa
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 2 Non devono contenere né coloranti, eccetto per motivi fiscali, né sostanze odorose le
 
@@ -2714,7 +2718,7 @@ In vigore dal 1° set. 2008.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato 1.1357
 (art. 3)
@@ -2806,7 +2810,7 @@ RS 817.02
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato 1.1459
 (art. 3)
@@ -2940,7 +2944,7 @@ RS 813.12
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 1 Sono
 
@@ -3099,7 +3103,7 @@ Benzo[g,h,i]perilene (191-24-2).
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 c.
 
@@ -3227,7 +3231,7 @@ dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6161).
 
 4
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Obbligo di notifica
 
@@ -3373,7 +3377,7 @@ RS 813.11
 814.81
 i.
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 in materiali e oggetti destinati a entrare in contatto con derrate alimentari, se la
 sostanza è stata inclusa nell’elenco di cui al numero 5 esclusivamente per le
@@ -3529,7 +3533,7 @@ dell’autorizzazione UE della sostanza.
 
 4
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Etichettatura particolare
 
@@ -3759,7 +3763,7 @@ Consiglio dell’8 giu. 2011, GU L 174 del 1.7.2011, pag. 74.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 N° di Sostanza
 registrazione
@@ -3962,7 +3966,7 @@ Aggiornato dal n. I 3 dell’O del 15 dic. 2006 (RU 2007 111), dal n. I dell’O
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 b.
 
@@ -4162,7 +4166,7 @@ dell’11/3/2003, pag. 26).
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 4bis Per i detersivi per tessili devono essere indicati il nome del prodotto, nonché il
 
@@ -4296,7 +4300,7 @@ RS 813.12
 
 7
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Disposizioni transitorie
 
@@ -4426,7 +4430,7 @@ dell’UFAM del 19 ott. 2009 (RU 2009 5429), dal n. I 6 dell’O del 10 dic. 201
 
 2
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Divieti
 
@@ -4614,7 +4618,7 @@ le sostanze odorose.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 3bis Se esiste una nomenclatura comune conformemente all’articolo 7 capoverso 2
 della direttiva 76/768/CEE 89 e alla decisione 96/335/CE 90 , i conservanti vanno
@@ -4749,7 +4753,7 @@ International Nomenclature of Cosmetic Ingredients.
 814.81
 b.
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 le sostanze menzionate non vengono impiegate in quantità superiori a quelle
 necessarie per lo scopo perseguito.
@@ -4861,7 +4865,7 @@ lavaggio.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato 2.397
 (art. 3)
@@ -4995,7 +4999,7 @@ RS 814.318.142.1
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 b.
 
@@ -5118,7 +5122,7 @@ sproporzionato.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato 2.4103
 (art. 3)
@@ -5278,7 +5282,7 @@ RS 813.11
 
 1.4
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Impiego in zone di protezione delle acque sotterranee
 
@@ -5413,7 +5417,7 @@ OBioc.
 
 7
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Disposizione transitoria
 
@@ -5515,7 +5519,7 @@ Aggiornato dal n. II cpv. 3 dell’O del 7 nov. 2012, in vigore dal 1° dic. 201
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 un punto di captazione d’acqua potabile e se, ripetutamente, non vengono rispettati i
 requisiti fissati per le acque sotterranee utilizzate o che si prevede di utilizzare.
@@ -5611,7 +5615,7 @@ Non ancora in vigore.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato 2.6111
 (art. 3)
@@ -5765,7 +5769,7 @@ salve parimenti le disposizioni di cui all’articolo 30a capoverso 2 OCon.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 2.2.2
 
@@ -5907,7 +5911,7 @@ nelle praterie a carice e nelle paludi per le quali non si applicano le disposiz
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 c.
 
@@ -6054,7 +6058,7 @@ indicato il tenore di azoto ammoniacale.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 cui al capoverso 1 lettere a e b siano adempiuti. Essi devono trasmettere immediatamente i risultati delle analisi all’UFAG e all’autorità cantonale.
 
@@ -6131,7 +6135,7 @@ OCon.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato 2.7
 (art. 3)
@@ -6230,7 +6234,7 @@ altre procedure contro superfici ghiacciate e neve gelata.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato 2.8114
 (art. 3)
@@ -6327,7 +6331,7 @@ possono essere immessi sul mercato dal fabbricante ancora fino al 31 luglio 2006
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato 2.9115
 (art. 3)
@@ -6463,7 +6467,7 @@ l’ultima volta dal regolamento (UE) n. 412/2012, GU L 128 del 16.5.2012, pag. 
 
 3
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Deroghe
 
@@ -6605,7 +6609,7 @@ Non ancora in vigore.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 2 Il divieto di cui al numero 2 capoverso 1 lettera c non si applica all’uso di materie
 
@@ -6686,7 +6690,7 @@ dell’O del 7 nov. 2012, in vigore dal 1° dic. 2012 (RU 2012 6161).
 814.81
 b.
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 apparecchi e impianti che funzionano con sostanze che impoveriscono lo
 strato di ozono.
@@ -6847,7 +6851,7 @@ strato di ozono o stabili nell’aria possono essere fornite soltanto in conteni
 3
 3.1
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Impiego
 Obbligo di diligenza
@@ -7002,7 +7006,7 @@ di tali prodotti.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 5
 
@@ -7152,7 +7156,7 @@ Aggiornato dal n. I 6 dell’O del 10 dic. 2010, in vigore dal 1° feb. 2011 e 1
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 senza l’impiego di prodotti estinguenti che impoveriscono lo strato di ozono o
 che sono stabili nell’aria; in altri casi analoghi l’UFAM può concedere
@@ -7306,7 +7310,7 @@ Protocollo di Kyoto, con le informazioni seguenti:
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 a.
 
@@ -7411,7 +7415,7 @@ Nuovo testo giusta il n. II cpv. 2 dell’O del 7 nov. 2012, in vigore dal 1° d
 814.81
 b.
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 contengono basi o acidi in fase liquida o solventi e devono essere contrassegnate conformemente all’allegato III della direttiva 67/548/CEE 125 o
 all’allegato III del regolamento (CE) n. 1272/2008126 nel modo seguente:
@@ -7526,7 +7530,7 @@ pag. 109.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato 2.13
 (art. 3)
@@ -7650,7 +7654,7 @@ RS 734.27
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Allegato 2.15131
 (art. 3)
@@ -7782,7 +7786,7 @@ secondo la direttiva 2006/66/CE del Parlamento europeo e del Consiglio, norme re
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 5 Le
 
@@ -7914,7 +7918,7 @@ RS 814.610
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 secondo le prescrizioni emanate dalla stessa, le quantità di pile riprese in Svizzera
 durante l’anno precedente che hanno riciclato o esportato per lo smaltimento.
@@ -8051,7 +8055,7 @@ numero 6.1 capoverso 3.
 
 6.9
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Procedura
 
@@ -8168,7 +8172,7 @@ all’imballaggio e all’etichettatura delle sostanze pericolose, GU L 200 del 
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 conformemente all’allegato III del regolamento (CE) n. 1272/2008 o con la frase
 R 43 conformemente all’allegato III della direttiva 67/548/CEE141.
@@ -8311,13 +8315,13 @@ l’allegato 2.18.
 3bis
 3.1bis
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Cadmio nelle leghe per brasatura
 Definizione
 
-Per brasatura s’intende un procedimento di giunzione realizzato con l’ausilio di leghe
-a temperature superiori a 450°C.
+Per brasatura s'intende un procedimento di giunzione realizzato con l'ausilio di leghe a
+temperature superiori a 450°C.
 
 3.2bis
 
@@ -8440,7 +8444,7 @@ GU L 85 del 31.3.2011, pag. 3.
 
 5.3
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Deroghe
 
@@ -8583,7 +8587,7 @@ Aggiornato dal n. I dell’O del 13 feb. 2008, in vigore dal 1° mar. 2008 (RU 2
 
 4
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Disposizione transitoria
 
@@ -8647,7 +8651,7 @@ elettroniche, GU L 174 del 1.7.2011, pag. 88.
 
 2
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 Divieti
 
@@ -8781,7 +8785,7 @@ decisione 93/465/CEE, GU L 218 del 13.8.2008, pag. 82.
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 contattato; l’indirizzo deve indicare un unico punto dove il fabbricante può
 essere contattato.
@@ -8898,7 +8902,7 @@ siderati conformi ai requisiti del presente allegato se:
 
 814.81
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
 
 a.
 
@@ -9031,4 +9035,4 @@ ed elettroniche, GU L 37 del 13.2.2003, pag. 19; modificata l’ultima volta dal
 
 136
 
-Protezione dell’equilibrio ecologico
+Protezione dell'equilibrio ecologico
