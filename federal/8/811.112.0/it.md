@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/538"
 title: "Ordinanza del 27 giugno 2007 sui diplomi, la formazione, il perfezionamento e l'esercizio della professione nelle professioni mediche universitarie (Ordinanza sulle professioni mediche, OPMed)"
 short: "OPMed"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-538-20110101-it-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/538/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-538-20130901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sui diplomi, la formazione, il perfezionamento e
 l’esercizio della professione nelle professioni mediche
 universitarie
 (Ordinanza sulle professioni mediche,OPMed)1
-del 27 giugno 2007 (Stato 1° gennaio 2011)
+del 27 giugno 2007 (Stato 1° settembre 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5 capoversi 2 e 3, 18 capoverso 3, 25 capoverso 2, 33 capoverso 3, 35
@@ -63,7 +63,7 @@ dentista specialista ai sensi dell’allegato 2;
 
 RU 2007 4055
 1
-Introdotto dal n. I dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5419).
+Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5419).
 2
 RS 811.11
 3
@@ -94,33 +94,17 @@ Art. 4
 Riconoscimento di diplomi e titoli di perfezionamento rilasciati
 da Stati membri dell’UE e dell’AELS
 
-1 Sono riconosciuti i diplomi e i titoli di perfezionamento esteri rilasciati da Stati
+1 I diplomi e i titoli di perfezionamento esteri riconosciuti, rilasciati da Stati membri
+dell’UE e dell’AELS, sono stabiliti ne:
 
-membri dell’UE e dell’AELS come stabilito:
 a.
 
-per i medici, dalla direttiva 93/16/CEE del Consiglio del 5 aprile 1993 nella
-versione secondo l’allegato 4;
+l’Allegato III dell’Accordo del 21 giugno 19995 tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra,
+sulla libera circolazione delle persone;
 
 b.
 
-per i dentisti, dalla direttiva 78/686/CEE del Consiglio del 25 luglio 1978
-nella versione secondo l’allegato 4;
-
-c.
-
-per i farmacisti, dalla direttiva 85/433/CEE del Consiglio del 16 settembre
-1985 nella versione secondo l’allegato 4;
-
-d.
-
-per i veterinari, dalla direttiva 78/1026/CEE del Consiglio del 18 dicembre
-1978 nella versione secondo l’allegato 4;
-
-e.
-
-per i chiropratici, dalla direttiva 89/48/CEE del Consiglio del 21 dicembre
-1988 nella versione secondo l’allegato 4.
+l’appendice III dell’Allegato K della Convenzione del 4 gennaio 19606 istitutiva dell’Associazione europea di libero scambio.7
 
 2I
 
@@ -128,28 +112,9 @@ diplomi e i titoli di perfezionamento sono riconosciuti rispettivamente dalla
 Commissione delle professioni mediche (MEBEKO), sezione «Formazione», e dalla
 MEBEKO, sezione «Perfezionamento».
 
-3 Per il riconoscimento di diplomi e di titoli di perfezionamento esteri, la MEBEKO
+3 e 4 ...8
 
-può richiedere presso il servizio estero competente un attestato che comprovi
-l’autenticità dei diplomi o dei titoli di perfezionamento rilasciati.
-4 Se il diploma o il titolo di perfezionamento è stato rilasciato da uno Stato membro
-
-dell’UE o dell’AELS, la MEBEKO può richiedere inoltre presso il servizio estero
-competente un attestato che comprovi che si tratta di un diploma o di un titolo di
-perfezionamento previsto dalla relativa direttiva CE secondo l’allegato 4.
-
-4
-
-2
-
-Introdotta dal n. I dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5419).
-
-Diplomi, formazione, perfezionamento e esercizio della professione
-nelle professioni mediche universitarie
-
-Art. 55
-
-811.112.0
+Art. 59
 
 Banca dati della MEBEKO
 
@@ -163,7 +128,34 @@ riguardanti i titolari di un diploma federale, di un diploma estero riconosciuto
 diploma equivalente secondo l’articolo 36 capoverso 3 LPMed:
 a.
 
+4
+5
+6
+7
+
+8
+
+9
+
+2
+
 il cognome, il nome o i nomi, il cognome precedente o i cognomi precedenti;
+
+Introdotta dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5419).
+RS 0.142.112.681
+RS 0.632.31
+Nuovo testo giusta il n. 2 dell’all. 2 all’O del 26 giu. 2013 sull’obbligo di dichiarazione e
+sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, in vigore dal 1° set. 2013 (RU 2013 2421).
+Abrogati dal n. 2 dell’all. 2 all’O del 26 giu. 2013 sull’obbligo di dichiarazione e sulla
+verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate,
+con effetto dal 1° set. 2013 (RU 2013 2421).
+Nuovo testo giusta il n. 2 dell’all. 2 all’O del 26 nov. 2008 sugli esami LPMed, in vigore
+dal 1° gen. 2009 (RU 2008 6007).
+
+Diplomi, formazione, perfezionamento e esercizio della professione
+nelle professioni mediche universitarie
+
+811.112.0
 
 b.
 
@@ -183,7 +175,7 @@ il numero di assicurato AVS;
 
 f.
 
-un numero di identificazione univoco per le persone appartenenti alle professioni mediche (GLN6);
+un numero di identificazione univoco per le persone appartenenti alle professioni mediche (GLN10);
 
 g.
 
@@ -225,30 +217,29 @@ titolo di perfezionamento, nonché la data dell’attestato di equivalenza conce
 
 zione del DFI per la gestione del registro delle professioni mediche universitarie
 conformemente agli articoli 51–54 LPMed.
-5
-6
-
-Nuovo testo giusta il n. 2 dell’all. 2 all’O del 26 nov. 2008 sugli esami LPMed, in vigore
-dal 1° gen. 2009 (RU 2008 6007).
-GLN è l’acronimo di Global Location Number.
-
-3
-
-811.112.0
-
-Professioni sanitarie
-
 5 I dati necessari all’attribuzione del numero GLN di cui al capoverso 2 sono messi a
 
 disposizione dell’organizzazione competente da parte del segretariato della sezione
-«Formazione» della MEBEKO.7
+«Formazione» della MEBEKO.11
 Art. 6
 
 Attestato di conformità alle direttive
 
 Su domanda del titolare di un diploma federale o di un titolo federale di perfezionamento, la MEBEKO rilascia un attestato in cui si conferma che il documento in
 questione è conforme alle direttive CE.
+
+10
+11
+
+GLN è l’acronimo di Global Location Number.
+Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5419).
+
+3
+
+811.112.0
 Art. 7
+
+Professioni sanitarie
 
 Esame periodico dei cicli di studio riconosciuti in chiropratica
 
@@ -258,7 +249,7 @@ l’accreditamento dei cicli di studio riconosciuti in chiropratica rispondono a
 di qualità stabiliti dalla LPMed. A tale scopo, paragona gli standard internazionali in
 materia di qualità con gli standard definiti conformemente alla LPMed dall’organo di
 accreditamento e di garanzia della qualità giusta l’articolo 7 capoverso 2 lettera a della
-legge dell’8 ottobre 19998 sull’aiuto alle università.
+legge dell’8 ottobre 199912 sull’aiuto alle università.
 2 L’esame ha luogo almeno ogni sette anni.
 
 Sezione 2: Formazione
@@ -286,27 +277,18 @@ universitarie e il coordinamento nel settore delle scuole universitarie.
 
 accreditamento dei cicli di studio, nonché gli standard qualitativi che concretizzano i
 criteri d’accreditamento specifici di ciascuna professione medica universitaria.
-
-7
-8
-
-4
-
-Introdotto dal n. I dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5419).
-RS 414.20
-
-Diplomi, formazione, perfezionamento e esercizio della professione
-nelle professioni mediche universitarie
-
 Art. 9
-
-811.112.0
 
 Istituzione di accreditamento dei cicli di studio internazionalmente
 riconosciuta
 
 Un’agenzia di accreditamento è ritenuta istituzione di accreditamento internazionalmente riconosciuta ai sensi dell’articolo 48 capoverso 1 LPMed se soddisfa in
 particolare i seguenti criteri:
+
+12
+
+4
+
 a.
 
 è stata autorizzata dalla competente autorità dello Stato che ne ospita la sede;
@@ -320,6 +302,13 @@ c.
 
 dispone delle competenze linguistiche necessarie a valutare richieste;
 
+RS 414.20
+
+Diplomi, formazione, perfezionamento e esercizio della professione
+nelle professioni mediche universitarie
+
+811.112.0
+
 d.
 
 dispone di conoscenze della professione medica svizzera interessata e del
@@ -331,7 +320,7 @@ soddisfa gli standard usuali riconosciuti sul piano nazionale e internazionale
 in materia di controllo della qualità delle agenzie di accreditamento, a condizione che essi non contraddicano le disposizioni della LPMed.
 
 Sezione 3: Perfezionamento
-Art. 109
+Art. 1013
 
 Durata
 
@@ -344,7 +333,7 @@ Accreditamento dei cicli di perfezionamento
 1 L’organo di accreditamento ai sensi dell’articolo 48 capoverso 2 LPMed è l’organo
 
 di accreditamento e di garanzia della qualità secondo l’articolo 7 della legge dell’8
-ottobre 199910 sull’aiuto alle università.
+ottobre 199914 sull’aiuto alle università.
 2 La domanda di accreditamento deve essere presentata entro due anni dalla scadenza
 
 del periodo di validità dell’accreditamento.
@@ -359,20 +348,6 @@ domanda di accreditamento.
 5 Le decisioni di accreditamento, i rapporti peritali e i rapporti dell’organo di accre-
 
 ditamento sono pubblicati in rete dall’istanza di accreditamento.
-
-9
-10
-
-Nuovo testo giusta il n. I dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5419).
-RS 414.20
-
-5
-
-811.112.0
-
-Professioni sanitarie
-
 6 Per concretizzare il criterio di accreditamento di cui all’articolo 25 capoverso 1
 
 lettera b LPMed, il DFI definisce gli standard di qualità in un’ordinanza.
@@ -387,6 +362,19 @@ Designazione della professione
 professionale è determinato secondo il testo ufficiale dei diplomi federali e il testo dei
 diplomi esteri riconosciuti conformemente alle pertinenti direttive della CE, nella
 versione secondo l’allegato 4. I diplomi esteri riconosciuti possono essere usati anche
+13
+14
+
+Nuovo testo giusta il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5419).
+RS 414.20
+
+5
+
+811.112.0
+
+Professioni sanitarie
+
 nel tenore e nella lingua nazionale dello Stato che li ha rilasciati, con menzione del
 Paese d’origine.
 2 I titoli federali di perfezionamento e quelli esteri riconosciuti devono essere usati
@@ -406,12 +394,12 @@ allegato 3 per la professione di chiropratico;
 
 d.
 
-allegato 3a per la professione di farmacista.11
+allegato 3a per la professione di farmacista.15
 
 2bis Possono anche essere usati sinonimi correnti, purché non diano adito a malintesi. I
 titoli di perfezionamento esteri riconosciuti possono essere utilizzati anche nel tenore
 e nella lingua nazionale dello Stato che li ha rilasciati, con menzione del Paese
-d’origine.12
+d’origine.16
 3 I diplomi e i titoli di perfezionamento esteri che non sono stati riconosciuti secondo
 le direttive 93/16/CEE e 78/686/CEE, 85/433/CEE e 78/1026/CEE non possono
 essere utilizzati per designare la professione.
@@ -422,41 +410,7 @@ ha rilasciati, con menzione del Paese d’origine e una traduzione in una lingua
 nazionale svizzera.
 5 I Cantoni adottano i provvedimenti necessari.
 
-Art. 13
-
-Fornitori di servizi
-
-1 I fornitori di servizi secondo l’articolo 35 capoverso 1 LPMed devono esibire i
-
-documenti seguenti:
-
-11
-12
-
-6
-
-a.
-
-un diploma riconosciuto secondo l’articolo 15 LPMed; e
-
-b.
-
-un attestato della competente autorità dello Stato di domicilio da cui risulta
-che essi svolgono legalmente l’attività in questione in tale Stato.
-
-Nuovo testo giusta il n. I dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011
-(RU 2010 5419).
-Introdotto dal n. I dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5419).
-
-Diplomi, formazione, perfezionamento e esercizio della professione
-nelle professioni mediche universitarie
-
-811.112.0
-
-2 I medici e i chiropratici che intendono esercitare la professione secondo il capoverso
-
-1 devono inoltre esibire un titolo di perfezionamento riconosciuto secondo l’articolo
-21 LPMed.
+Art. 1317
 Art. 14
 
 Esercizio della professione dei titolari di diplomi e titoli di
@@ -466,6 +420,13 @@ perfezionamento rilasciati da Stati non membri dell’UE e dell’AELS
 
 titolo di perfezionamento rilasciato da uno Stato con cui la Svizzera non ha concluso
 un accordo sul riconoscimento reciproco possono esercitare liberamente la professione se:
+
+15
+16
+17
+
+6
+
 a.
 
 insegnano in un ospedale nell’ambito di un ciclo di studio o di perfezionamento accreditato ed esercitano liberamente la professione in tale ospedale; o
@@ -475,6 +436,18 @@ b.
 esercitano la professione in uno studio medico situato in una regione in cui è
 provata l’insufficienza della copertura sanitaria e padroneggiano una lingua
 nazionale.
+
+Nuovo testo giusta il n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
+(RU 2010 5419).
+Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5419).
+Abrogato dal n. 2 dell’all. 2 all’O del 26 giu. 2013 sull’obbligo di dichiarazione e sulla
+verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate,
+con effetto dal 1° set. 2013 (RU 2013 2421).
+
+Diplomi, formazione, perfezionamento e esercizio della professione
+nelle professioni mediche universitarie
+
+811.112.0
 
 2 Per provare l’equivalenza professionale e istituzionale, le persone di cui all’articolo
 
@@ -491,40 +464,46 @@ esercitata dalla persona che esegue il lavoro.
 3 In casi motivati, l’autorità che decide può chiedere un congruo anticipo delle spese.
 4 Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposi-
 
-zioni dell’ordinanza generale dell’8 settembre 200413 sugli emolumenti.
-
-13
-
-RS 172.041.1
-
-7
-
-811.112.0
-
-Professioni sanitarie
+zioni dell’ordinanza generale dell’8 settembre 200418 sugli emolumenti.
 
 Sezione 6: Disposizioni finali
 Art. 16
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 17 ottobre 2001 14 sul perfezionamento e sul riconoscimento dei
+L’ordinanza del 17 ottobre 2001 19 sul perfezionamento e sul riconoscimento dei
 diplomi e dei titoli di perfezionamento delle professioni mediche è abrogata.
 Art. 17
 
 Modifica del diritto vigente
 
-...15
+...20
 Art. 18
 
 Disposizioni transitorie
 
-1 – 8 …16
+1 – 8 …21
 9 Per l’ammissione al perfezionamento conformemente all’articolo 19 capoverso 1
 
 LPMed, il superamento del primo esame intercantonale in chiropratica equivale al
 conseguimento di un diploma federale corrispondente.
-Art. 18a17
+
+18
+19
+20
+21
+
+RS 172.041.1
+[RU 2002 1189 1403, 2004 3869]
+La mod. può essere consultata alla RU 2007 4055.
+Abrogati dal n. I dell’O del 17 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5419).
+
+7
+
+811.112.0
+Art. 18a22
+
+Professioni sanitarie
 
 Disposizioni transitorie della modifica del 17 novembre 2010
 
@@ -553,29 +532,24 @@ Art. 19
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 2007.
-14
-15
-16
-17
+
+22
 
 8
 
-[RU 2002 1189 1403, 2004 3869]
-La modifica può essere consultata alla RU 2007 4055.
-Abrogati dal n. I dell'O del 17 nov. 2010, con effetto dal 1° gen. 2011 (RU 2010 5419).
-Introdotto dal n. I dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5419).
+Introdotto dal n. I dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5419).
 
 Diplomi, formazione, perfezionamento e esercizio della professione
 nelle professioni mediche universitarie
 
 811.112.0
 
-Allegato 118
-art. 2 cpv. 1 lett. a e b e art. 10)
+Allegato 123
+(art. 2 cpv. 1 lett. a e b e art. 10)
 
 Perfezionamento dei medici
 1. Specializzazioni secondo l’articolo 5
-della direttiva 93/16/CEE19 e relativa durata
+della direttiva 93/16/CEE24 e relativa durata
 Anestesiologia
 
 6 anni
@@ -672,10 +646,10 @@ psichiatria e psicoterapia infantile e dell’adolescenza
 
 6 anni
 
-18
-19
+23
+24
 
-Nuovo testo giusta il n. II cpv. 1 dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011
+Nuovo testo giusta il n. II cpv. 1 dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5419).
 Cfr. allegato 4 lett. A.
 
@@ -734,7 +708,7 @@ malattie infettive
 6 anni
 
 2. Specializzazione e relativa durata secondo gli articoli 30–41 della
-direttiva 93/16/CEE20 («Formazione specifica in medicina generale»)
+direttiva 93/16/CEE25 («Formazione specifica in medicina generale»)
 medico generico
 
 3 anni
@@ -764,7 +738,7 @@ medicina legale
 
 5 anni
 
-20
+25
 
 10
 
@@ -780,7 +754,7 @@ Allegato 2
 
 Perfezionamento dei dentisti
 1. Specializzazioni e durata secondo l’articolo 4
-della direttiva 78/686/CEE21
+della direttiva 78/686/CEE26
 ortodonzia
 
 4 anni
@@ -798,7 +772,7 @@ medicina dentaria ricostruttiva
 
 3 anni
 
-21
+26
 
 Cfr. Allegato 4 lett. B.
 
@@ -813,10 +787,10 @@ Allegato 3
 
 Perfezionamento dei chiropratici
 Specializzazioni e durata in chiropratica secondo la direttiva
-89/48/CEE22
+89/48/CEE27
 chiropratica specialistica
 
-22
+27
 
 12
 
@@ -829,7 +803,7 @@ nelle professioni mediche universitarie
 
 811.112.0
 
-Allegato 3a23
+Allegato 3a28
 (art. 2 cpv. 1 lett. e nonché art. 10)
 
 Perfezionamento dei farmacisti
@@ -842,9 +816,9 @@ farmacia d’ospedale
 
 3 anni
 
-23
+28
 
-Introdotto dal n. II cpv. 2 dell'O del 17 nov. 2010, in vigore dal 1° gen. 2011
+Introdotto dal n. II cpv. 2 dell’O del 17 nov. 2010, in vigore dal 1° gen. 2011
 (RU 2010 5419).
 
 13
@@ -1090,7 +1064,7 @@ può essere consultato gratuitamente presso l’UFSP.
 
 Professioni sanitarie
 
-Allegato 524
+Allegato 529
 (art. 15)
 
 Emolumenti
@@ -1165,7 +1139,7 @@ articoli 28 e 47 capoverso 2 LPMed
 
 6.
 
-24
+29
 
 18
 
