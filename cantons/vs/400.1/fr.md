@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "400.1"
 title: "Gesetz über das öffentliche Unterrichtswesen"
 lang: "fr"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/97294/fr"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/97297/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19129"
 format: "pdf"
 ---
@@ -191,18 +191,11 @@ Admission retardée
 La commission scolaire peut, sur préavis d'un organe spécialisé désigné par le
 Département, retarder le début de la scolarité aux élèves qui ne jouissent pas
 d'un développement suffisant.
+Art. 16 2, 16
+Abrogé
 
 400.1
--52
-
-Art. 16
-Prolongation et libération anticipée de la scolarité obligatoire
-L'autorité scolaire communale ou intercommunale compétente peut, à la
-demande des parents, les enseignants entendus, prolonger la scolarité
-obligatoire d'un élève dans le cadre des structures du cycle d'orientation.
-Exceptionnellement et sur le préavis de l'autorité scolaire communale, les
-enseignants entendus, le Département peut libérer totalement ou partiellement
-l'élève astreint à la scolarité obligatoire.
+-5-
 
 Chapitre 4: L'enseignement privé
 A. Dispositions générales applicables aux écoles privées
@@ -242,9 +235,7 @@ La période de scolarité et la durée de l'année scolaire sont au moins égale
 celles des écoles publiques de la même localité.
 Le Département peut accorder des dispenses pour de justes motifs qui seront
 précisés dans le règlement.
-
-400.1
--6Art. 21
+Art. 21
 Retrait de l'autorisation
 Le Département retire son autorisation à l'école primaire privée lorsqu'il
 constate que l'enseignement y est insuffisant, comparé au programme de
@@ -254,6 +245,9 @@ En cas de retrait de l'autorisation, les parents ou les tuteurs des enfants sont
 mis en demeure de les envoyer dans une autre école.
 Les décisions du Département concernant l'école primaire privée peuvent faire
 l'objet d'un recours au Conseil d'Etat.
+
+400.1
+-6-
 
 C. Dispositions applicables aux écoles secondaires privées
 a) Dispositions communes
@@ -291,9 +285,6 @@ scolarité obligatoire, les écoles secondaires privées du premier degré peuve
 d'office ou à la requête de la commune. Les articles 19 à 21 sont applicables
 par analogie.
 
-400.1
--7-
-
 D. Ecoles de l'Eglise réformée
 Art. 27
 Subvention des écoles de l'Eglise réformée
@@ -306,7 +297,9 @@ subventionne les constructions nécessaires à ces écoles dans la même mesure
 que celles des écoles publiques.
 Sur requête conjointe d'une commune et de l'Eglise réformée, le Conseil d'Etat
 assimile les écoles protestantes aux écoles publiques.
-Pour le surplus, les écoles de l'Eglise réformée sont soumises aux mêmes
+
+400.1
+-7Pour le surplus, les écoles de l'Eglise réformée sont soumises aux mêmes
 dispositions que les écoles privées des degrés primaire et secondaire (art. 17 à
 26).
 Le Conseil d'Etat fixe dans un règlement les modalités d'application.
@@ -345,9 +338,6 @@ Enseignement à domicile
 Le Département peut autoriser un enfant à recevoir l'enseignement primaire à
 domicile. Le règlement précise les conditions.
 
-400.1
--8-
-
 Partie 2:
 
 L'enseignement primaire
@@ -360,6 +350,9 @@ Ces écoles seront confiées progressivement à du personnel enseignant
 spécialisé.
 Les conditions d'ouverture, l'organisation et le programme de ces écoles sont
 prévus dans un règlement établi par le Département.
+
+400.1
+-8-
 
 Chapitre 2: L'école primaire
 A. Dispositions générales
@@ -394,9 +387,7 @@ celle-ci peut être dédoublée dès qu'elle compte régulièrement, pendant tro
 ans, plus de 32 élèves.
 Si la classe ne comporte pas tous les degrés, le dédoublement intervient, dans
 les mêmes conditions, pour un effectif de plus de 36 élèves.
-
-400.1
--9Le Grand Conseil peut modifier les présentes normes. Le Conseil d'Etat
+Le Grand Conseil peut modifier les présentes normes. Le Conseil d'Etat
 décide au surplus du maintien ou de la suppression d'une classe à effectif
 réduit et de l'attribution éventuelle des élèves à une autre école.
 Art. 39
@@ -408,7 +399,9 @@ Toutes les communes porteront la scolarité à 32 semaines au moins, dès
 l'entrée en vigueur de la présente loi et à 37 dans un délai de cinq ans.
 La commune peut répartir les semaines de classe sur toute l'année, à condition
 de prévoir une période de grandes vacances. Elle informe le Département de
-sa décision.
+
+400.1
+-9sa décision.
 Sur requête motivée présentée par une commune, le Conseil d'Etat peut arrêter
 la scolarité de l'école primaire à 35 semaines, et ramener à 32 semaines celle
 de la deuxième année ménagère si les circonstances l'exigent. Ces décisions
@@ -444,9 +437,7 @@ Organes compétents
 L'attribution d'un écolier à une classe de développement incombe à la
 commission scolaire ou à l'inspecteur scolaire, sur préavis des organes
 spécialisés désignés par le Département. Les parents seront entendus.
-
-400.1
-- 10 Art. 44
+Art. 44
 Création des classes de développement
 Les classes de développement sont créées sur le plan communal ou régional.
 Le Département veille à ce que le canton soit pourvu de classes de
@@ -459,6 +450,9 @@ Un règlement prévoit notamment l'organisation des classes de développement,
 la période de scolarité, l'effectif des classes et les qualifications requises du
 personnel enseignant.
 
+400.1
+- 10 -
+
 Partie 3:
 
 L'enseignement secondaire
@@ -468,131 +462,33 @@ Titre 1:
 Le cycle d'orientation
 
 Chapitre 1: Dispositions générales
-Art. 46 2 Champ d'application
-L'enseignement donné au cycle d'orientation permet aux élèves ayant
-accompli les six ans d'école primaire de terminer la scolarité obligatoire et de
-poursuivre leur formation. Les dispositions concernant l'enseignement
-spécialisé demeurent réservées.
-Art. 47 2 But - Moyens
-Le cycle d'orientation offre à l'élève la possibilité:
-a) de parfaire son éducation et son instruction générales, afin de contribuer à
-son épanouissement personnel et de le préparer à assumer ses
-responsabilités au sein de la société;
-b) de répondre à ses besoins spirituels et religieux dans une perspective
-chrétienne et dans le respect de la liberté de conscience et de croyance;
-c) d'acquérir les connaissances et de développer les aptitudes nécessaires à sa
-formation ultérieure;
-d) de développer ses capacités utiles à une formation autonome;
-e) de s'orienter progressivement et à son rythme vers la voie qui correspond
-le mieux à ses goûts et à ses aptitudes.
-A cette fin, toutes les mesures propres à favoriser le développement de chaque
-élève sont mises en place, en appliquant une pédagogie différenciée,
-c'est-à-dire un enseignement adapté aux différentes formes d'intelligence des
-élèves.
-Art. 48 2 Enseignement d'appui
-Le cycle d'orientation offre aux élèves un enseignement d'appui pédagogique
-intégré s'ils éprouvent des difficultés particulières.
-En outre, l'Etat subventionne un soutien pédagogique donné en dehors de
-l'horaire scolaire.
-Le règlement fixe les modalités d'application de ces dispositions.
+Art. 46 2, 16
+Abrogé
+Art. 47 2, 16
+Abrogé
+Art. 48 2, 16
+Abrogé
+
+Chapitre 2: Dispositions organiques
+Art. 49 2, 16
+Abrogé
+Art. 50 2, 16
+Abrogé
+Art. 51 2, 16
+Abrogé
+Art. 52 2, 16
+Abrogé
+Art. 53 2, 16
+Abrogé
+Art. 54 2, 16
+Abrogé
+Art. 55 2, 16
+Abrogé
+Art. 56 2, 16
+Abrogé
 
 400.1
 - 11 -
-
-Chapitre 2: Dispositions organiques
-Art. 49 2 Organisation générale
-Le cycle d'orientation est organisé en une section générale, une section
-secondaire et un enseignement spécialisé;
-a) la section générale offre en trois ans la possibilité aux élèves de s'orienter
-progressivement vers les apprentissages ou vers les études; la troisième
-année regroupe tous les élèves dans une classe d'orientation avec cours à
-niveaux et cours à option;
-b) la section secondaire permet l'admission en deux ans aux écoles préparant
-aux maturités;
-c) l'enseignement spécialisé intégré aux structures du cycle d'orientation est
-réglé par les dispositions légales en la matière.
-Selon les critères définis dans le décret, sauvegardant notamment l'unité de
-l'enseignement et respectant les exigences de la formation professionnelle et
-de l'enseignement secondaire du deuxième degré, les communes peuvent
-décider d'organiser la première et la deuxième années du cycle d'orientation en
-classe(s) intégrée(s) avec cours à niveaux qui respectent les programmes des
-sections dans les branches principales. Elles peuvent également décider
-d'organiser la troisième année en sections générale et secondaire.
-Art. 50 2 Organisation particulière
-Sous certaines conditions définies par le règlement du Conseil d'Etat, les
-communes peuvent décider de:
-a) regrouper des élèves de différentes années de programme pour des raisons
-d'effectif;
-b) créer une dixième année de scolarité dans le cadre du cycle d'orientation
-(quatrième année de cycle d'orientation).
-Art. 51 2 Admission au cycle d'orientation
-Au terme de la sixième année, l'élève promu, ou qui n'a plus que deux ans de
-scolarité obligatoire, est admis au cycle d'orientation.
-Selon les critères définis par le règlement, les parents peuvent
-exceptionnellement décider de faire doubler la sixième année primaire à un
-élève promu.
-La répartition des élèves en première année est fondée sur une appréciation
-globale faite par le titulaire de sixième primaire, comprenant notamment les
-prestations scolaires de l'élève, ses motivations, et l'avis des parents.
-En cas de divergence sur la section appropriée à l'élève, les parents décident,
-sous leur entière responsabilité, de l'accès de leur enfant en section secondaire
-(ou niveau I) ou générale (ou niveau II) pour autant que sa moyenne de
-promotion se situe à l'intérieur des limites définies par le règlement.
-Dans l'intérêt de l'élève, toute décision d'admission en première année peut
-être soumise, sur proposition de l'autorité compétente, à reconsidération en
-cours d'année, sur la base des mesures d'orientation continue. Les parents
-décident en dernier ressort.
-Des mesures particulières sont prises pour assurer un passage harmonieux
-entre la sixième année primaire et le cycle d'orientation. A cet effet, des
-
-400.1
-- 12 décharges sont accordées aux maîtres de sixième primaire et aux titulaires de
-première année du cycle d'orientation.
-Art. 52 2 Promotion, transfert, redoublement au cycle d'orientation
-La promotion à l'intérieur du cycle d'orientation est effectuée sur la base des
-prestations scolaires de l'élève faisant l'objet d'une évaluation périodique
-communiquée à l'élève et à ses parents.
-Le transfert en cours et en fin d'année est facilité s'il est compatible avec les
-aptitudes de l'élève. Les parents sont associés à toute décision de transfert.
-Selon les critères définis par le règlement, les parents peuvent
-exceptionnellement décider de faire doubler un élève promu.
-Art. 53 2
-
-Préparation au choix scolaire et professionnel et orientation
-continue
-L'élève reçoit une information scolaire et professionnelle donnée, en règle
-générale, par le titulaire de la classe durant les trois années du cycle
-d'orientation. En outre, une information adaptée peut être déjà donnée en
-sixième primaire.
-Les conseillers en orientation sont à la disposition de l'élève et de ses parents
-pour une orientation individualisée.
-L'orientation, organisée de manière décentralisée, est exercée dans une
-perspective éducative et continue. Elle est facultative et gratuite.
-L'orientation incombe à l'Etat, conformément aux dispositions légales en la
-matière.
-Art. 54 2 Stages et échanges
-Le Département favorise l'organisation de stages pratiques d'information
-professionnelle, afin d'aider les élèves à découvrir leurs aptitudes, à s'orienter
-et à s'intégrer dans la vie active.
-Il encourage l'échange d'élèves, de classes et d'enseignants, afin d'améliorer la
-compréhension des particularités culturelles, linguistiques et régionales.
-Art. 55 2 Diplôme et attestation de fin de scolarité obligatoire
-L'élève qui a satisfait aux exigences du programme de la troisième année du
-cycle d'orientation reçoit un diplôme de fin d'études.
-L'élève qui a accompli neuf années de scolarité obligatoire mais qui n'a pas
-satisfait aux exigences du programme de troisième année a droit à une
-attestation de fin d'études.
-L'élève qui a réussi sa quatrième année de cycle d'orientation (dixième année
-de programme) reçoit un certificat.
-Art. 56 2 Accès à l'enseignement secondaire du deuxième degré
-Dans le but d'harmoniser les exigences, le Grand Conseil fixe les modalités
-d'accès à l'enseignement secondaire du deuxième degré.
-Les notes de l'année sont prises en considération. En complément, des
-épreuves cantonales de promotion sont organisées à l'intérieur du cycle
-d'orientation.
-
-400.1
-- 13 -
 
 Chapitre 3: Enseignement religieux
 Art. 57 2 Principes
@@ -639,7 +535,7 @@ peut accéder, aux conditions fixées par le règlement, à l'une des écoles
 secondaires du deuxième degré.
 
 400.1
-- 14 L'enseignement secondaire du deuxième degré prépare aux carrières
+- 12 L'enseignement secondaire du deuxième degré prépare aux carrières
 professionnelles ou aux études supérieures, selon le caractère propre de
 chaque école.
 Le règlement prévoit notamment les conditions de promotion et les
@@ -687,7 +583,7 @@ notamment des exigences minimales posées par la législation fédérale pour la
 reconnaissance par l'autorité fédérale des certificats de maturité et des
 
 400.1
-- 15 diplômes.
+- 13 diplômes.
 Le règlement fixe au surplus la durée de l'année scolaire et des congés et
 prévoit les mesures disciplinaires.
 
@@ -731,7 +627,7 @@ La formation et le statut des formateurs de la HEP sont régies par la
 législation spéciale.
 
 400.1
-- 16 7,8
+- 14 7,8
 
 Art. 74e
 Ordonnance
@@ -778,7 +674,7 @@ formation spécifique attestée dans la branche enseignée.
 Le Département précise les exigences requises.
 
 400.1
-- 17 Ces formations peuvent être organisées sur le plan intercantonal.
+- 15 Ces formations peuvent être organisées sur le plan intercantonal.
 Art. 89b 7 Education artistique
 Les enseignants des disciplines artistiques doivent justifier d'une bonne
 formation générale, d'une formation psychopédagogique et d'une formation
@@ -820,7 +716,7 @@ ecclésiastique et les congrégations religieuses sont réservées.
 Le Département est chargé de l'exécution de la présente loi.
 
 400.1
-- 18 Art. 94
+- 16 Art. 94
 Contribution communale
 Les communes du siège des collèges et établissements cantonaux peuvent être
 appelées à contribuer aux dépenses d'exploitation.
@@ -866,7 +762,7 @@ a) elle donne son préavis pour l'engagement de l'enseignant et la résiliation
 de son contrat, pour les mesures disciplinaires et pour l'établissement du
 
 400.1
-- 19 plan de scolarité;
+- 17 plan de scolarité;
 b) elle surveille l'activité scolaire et la tenue des classes, notamment par des
 visites; elle seconde l'enseignant dans l'accomplissement de ses tâches;
 c) elle informe et consulte les parents et leurs associations sur les questions
@@ -909,7 +805,7 @@ Le règlement organise les commissions et leurs sections. Il fixe leurs autres
 attributions.
 
 400.1
-- 20 -
+- 18 -
 
 Chapitre 2: Conseil de l'instruction publique
 Art. 109 Composition - Nomination
@@ -956,7 +852,7 @@ Art. 114 4
 Abrogé
 
 400.1
-- 21 Art. 115 Matériel scolaire
+- 19 Art. 115 Matériel scolaire
 Les communes font l'acquisition des manuels en usage dans les classes
 primaires et secondaires du premier degré auprès du Dépôt cantonal du
 matériel scolaire.
@@ -1007,7 +903,7 @@ L’Etat subventionne l’achat, la construction, l’agrandissement des édific
 des locaux scolaires destinés à l’enseignement public de la scolarité
 
 400.1
-- 22 obligatoire. L’Etat subventionne également les rénovations qui touchent la
+- 20 obligatoire. L’Etat subventionne également les rénovations qui touchent la
 structure, l’enveloppe des bâtiments et la location des locaux mis
 temporairement à la disposition des communes. Il subventionne dans la même
 proportion l’aménagement de places de récréation ou de gymnastique.
@@ -1054,7 +950,7 @@ formation spécifique peut être exigée. Les communes peuvent toutefois
 engager du personnel spécialisé dont le salaire est subventionné
 
 400.1
-- 23 conformément à la loi.
+- 21 conformément à la loi.
 Les locaux et équipements des centres scolaires sont ouverts au public.
 Art. 120ter 2 Activités parascolaires
 L'Etat encourage les activités parascolaires organisées dans le cadre d'un
@@ -1098,7 +994,7 @@ dernier prend les sanctions disciplinaires prévues par le règlement. Il peut
 requérir l'assistance de la police cantonale.
 
 400.1
-- 24 Art. 125 Négligence des parents - Entrave au personnel enseignant
+- 22 Art. 125 Négligence des parents - Entrave au personnel enseignant
 Les parents ou la personne chez qui l'enfant est placé qui négligent gravement
 l'instruction de l'enfant, malgré les avertissements reçus, celui qui entrave
 intentionnellement le personnel enseignant dans l'exercice de ses fonctions
@@ -1139,7 +1035,7 @@ la loi du 15 novembre 1930 concernant les conditions d'engagement du
 personnel enseignant des écoles primaires et des cours complémentaires;
 
 400.1
-- 25 la loi du 12 mai 1971 concernant l'organisation de l'école valaisanne; le décret
+- 23 la loi du 12 mai 1971 concernant l'organisation de l'école valaisanne; le décret
 du 16 mai 1972 concernant l'introduction du cycle d'orientation.
 Est également abrogée toute autre disposition contraire à la présente loi.
 Art. 132 2 Règlements, conventions et statuts intercommunaux
@@ -1245,7 +1141,7 @@ BO No 38/2009
 1.1.2010
 
 400.1
-- 26 13
+- 24 13
 
 Abrogé selon l'art. 31 let. a de la loi sur les
 allocations de formation du 18.11.2010
@@ -1261,6 +1157,10 @@ Abrogé selon l'art. 93 let. a de la loi sur le
 personnel de la scolarité obligatoire et de
 l'enseignement secondaire du deuxième degré
 général et professionnel du 14.09.2011
+16
+Abrogé selon l'art. 71 let. b de la loi sur le
+cycle d'orientation du 10.09.2009 (RS/VS
+411.2)
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -1273,5 +1173,10 @@ BO No 38/2011
 BO No 38/2011
 
 1.09.2012
+
+BO No 39/2009 et
+BO No 37/2010
+
+01.09.2013
 
 1.01.2012
