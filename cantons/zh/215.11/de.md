@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "215.11"
 title: "Verordnung des Obergerichts über die Fähigkeitsprüfung für den Anwaltsberuf"
 lang: "de"
-version: "2007-01-01"
-source: "https://zh.odat.ch/cc/215.11-055.html"
+version: "2013-09-01"
+source: "https://zh.odat.ch/cc/215.11-082.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22357"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -34,7 +34,7 @@ Das Obergericht wählt die Prüfungskommission für seine Amtsdauer von sechs Ja
 
 <sup>1</sup> Die Entscheide der Kommission ergehen in kollegialer Kompetenz, soweit nicht die präsidiale Zuständigkeit gegeben ist.
 
-<sup>2</sup> Für die Abnahme der schriftlichen Prüfungen wird die Kommission in der Regel mit fünf und für die Abnahme der mündlichen Prüfungen mit vier oder fünf Mitgliedern besetzt. Sie ist indes bei mündlichen Prüfungen mit drei Mitgliedern beschlussfähig.
+<sup>2</sup> Für die Abnahme der Prüfungen wird die Kommission in der Regel mit vier oder fünf Mitgliedern besetzt. Sie ist bei mündlichen Prüfungen mit drei Mitgliedern beschlussfähig.[^4]
 
 <sup>3</sup> In den mündlichen Prüfungen führt in der Regel der Präsident oder die Präsidentin der Kommission oder ein der Kommission angehörendes Mitglied des Obergerichts den Vorsitz.
 
@@ -112,7 +112,7 @@ Entfallen nach der Zulassung zur Prüfung die Voraussetzungen nach § 5 lit. d, 
 
 <sup>1</sup> In der schriftlichen Prüfung sind ein oder mehrere Rechtsfälle aus den in § 10 genannten Fächern, ausgenommen Staats- und Verwaltungsrecht sowie Straf- und Strafprozessrecht, zu bearbeiten. Sie wird in Klausur abgelegt. Ihre Dauer darf zehn Stunden nicht übersteigen. Sie wird mit den Qualifikationen «sehr gut», «gut bis sehr gut», «gut», «genügend bis gut», «genügend» oder «ungenügend» bewertet.
 
-<sup>2</sup> Der Entscheid über das Ergebnis der schriftlichen Prüfung soll in der Regel innerhalb von zwei Monaten eröffnet werden.
+<sup>2</sup> Der Entscheid über das Ergebnis der schriftlichen Prüfung soll in der Regel innerhalb von zwei bis drei Monaten eröffnet werden.[^4]
 
 ###### § 12 Wiederholung der schriftlichen Prüfung
 
@@ -126,7 +126,7 @@ Wird die schriftliche Prüfung nicht bestanden, so kann sie innerhalb von sechs 
 
 ###### § 14 Wiederholung der mündlichen Prüfung
 
-<sup>1</sup> Fällt die mündliche Prüfung ungenügend aus, so bestimmt die Kommission auf Grund des Gesamtergebnisses der schriftlichen und mündlichen Prüfung, ob die mündliche Prüfung ganz oder in einzelnen Fächern zu wiederholen sei.
+<sup>1</sup> Fällt die mündliche Prüfung ungenügend aus, so bestimmt die Kommission aufgrund des Gesamtergebnisses der schriftlichen und mündlichen Prüfung, ob die mündliche Prüfung ganz oder in einzelnen Fächern zu wiederholen sei.
 
 <sup>2</sup> Wird Teilwiederholung angeordnet, so sind die Leistungen in den einzelnen Fächern nach der Beurteilungsskala der schriftlichen Prüfungen zu bewerten, und es sind die Qualifikationen zu protokollieren.
 
@@ -209,3 +209,4 @@ Unter bisherigem Recht verfügte Zulassungen behalten ihre Gültigkeit.
 [^1]: OS 61, 340.
 [^2]: LS 215.1.
 [^3]: SR 935.61.
+[^4]: Fassung gemäss B vom 26. Juni 2013 (OS 68, 309; ABl 2013-07-05). In Kraft seit 1. September 2013.
