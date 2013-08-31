@@ -4,8 +4,8 @@ sr: "784.101.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/311"
 title: "Verordnung des Bundesamtes für Kommunikation vom 14. Juni 2002 über Fernmeldeanlagen"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20130101-de-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/311/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2002-311-20130901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ des Bundesamtes für Kommunikation
 
 784.101.21
 
-vom 14. Juni 2002 (Stand am 1. Januar 2013)
+vom 14. Juni 2002 (Stand am 1. September 2013)
 
 Das Bundesamt für Kommunikation,
 gestützt auf Artikel 31 Absätze 2 und 5 des Fernmeldegesetzes vom 30. April 19971
@@ -440,7 +440,6 @@ Aufhebung bisherigen Rechts
 Die Verordnung des Bundesamtes für Kommunikation vom 9. Dezember 199723
 über Fernmeldeanlagen wird aufgehoben.
 Art. 9a24
-
 Art. 10
 
 Inkrafttreten
@@ -575,9 +574,6 @@ RIR0705
 RIR0806
 RIR0808
 RIR0809
-RIR1001
-RIR1002
-RIR1003
 
 Technische Schnittstellenanforderungen: Basisdokument
 Flugfunk
@@ -603,24 +599,21 @@ Wind-Profiler
 Terrestrische stationäre Satellitenfunkanlagen (FSS)
 Terrestrische bewegliche Satellitenfunkanlagen (MSS)
 Satellitennavigationssysteme (RNSS)
-Alarmanlagen
-Eisenbahnanwendungen
-Suchen, Verfolgen und Erfassen von Daten
 
 5
 5
 4
 4
 1
-8
+9
 13
 7
-17
-10
+18
+11
 5
+6
 5
-5
-12
+13
 3
 6
 6
@@ -628,12 +621,9 @@ Suchen, Verfolgen und Erfassen von Daten
 3
 4
 3
-7
-9
+8
+10
 1
-7
-7
-6
 
 28
 
@@ -643,10 +633,11 @@ Fassung gemäss Ziff. I der V des BAKOM vom 5. Dez 2008 (AS 2008 6471). Bereinig
 gemäss Ziff. II der V des BAKOM vom 17. Aug. 2009 (AS 2009 4229), Ziff. I der V des
 BAKOM vom 30. Nov. 2009 (AS 2009 6543), vom 15. März 2010 (AS 2010 959), vom
 16. Aug. 2010 (AS 2010 3549), vom 1. Nov. 2010 (AS 2010 5067), Ziff. II der V des
-BAKOM vom 7. April 2011 (AS 2011 1391), vom 5. Sept. 2011 (AS 2011 4339), Ziff. I
-der V des BAKOM vom 14. Nov. 2011 (AS 2011 5265), vom 12. April 2012 (AS 2012
-1921), vom 13. Aug. 2012 (AS 2012 4337) und Ziff. II der V des BAKOM vom 26. Nov.
-2012, in Kraft seit 1. Jan. 2013 (AS 2012 6565).
+BAKOM vom 7. April 2011 (AS 2011 1391), vom 5. Sept. 2011 (AS 2011 4339),
+Ziff. I der V des BAKOM vom 14. Nov. 2011 (AS 2011 5265), vom 12. April 2012
+(AS 2012 1921), vom 13. Aug. 2012 (AS 2012 4337), Ziff. II der V des BAKOM vom
+26. Nov. 2012 (AS 2012 6565) und Ziff. I der V des BAKOM vom 12. Aug. 2013, in
+Kraft seit 1. Sept. 2013 (AS 2013 2649).
 Die vorgeschriebenen Schnittstellen können beim Bundesamt für Kommunikation,
 Zukunftstrasse 44, Postfach, 2501 Biel, oder unter www.bakom.ch > Das BAKOM >
 Rechtliche Grundlagen > Vollzugspraxis > Geräte & Anlagen > Technische Schnittstellenanforderungen (RIR) bezogen werden.
@@ -663,6 +654,9 @@ Titel der technischen Anforderung
 
 Ausgabe
 
+RIR1001
+RIR1002
+RIR1003
 RIR1004
 RIR1005
 RIR1006
@@ -679,6 +673,9 @@ RIR1101
 RIR1102
 RIR1108
 
+Alarmanlagen
+Eisenbahnanwendungen
+Suchen, Verfolgen und Erfassen von Daten
 Funkortung
 Induktive Anwendungen
 Drahtlose Anwendungen im Gesundheitswesen
@@ -695,16 +692,19 @@ Amateurfunkanlagen
 CB-Funkanlagen
 Funkortung (zivil)
 
+8
+7
+7
 11
 9
 10
 5
 11
-15
+16
 11
 7
 6
-10
+11
 8
 6
 8
