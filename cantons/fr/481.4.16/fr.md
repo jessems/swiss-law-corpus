@@ -1,87 +1,91 @@
 ---
 jurisdiction: "FR"
 number: "481.4.16"
-title: "Verordnung über die Kursgebühren des Konservatoriums"
+title: "Verordnung über die Kursgebühren des Konservatoriums vom 1. September 2013 bis 31. August 2014"
 lang: "fr"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/24945/fr"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/24947/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5554"
 format: "pdf"
 ---
 
 481.4.16
 Ordonnance
-du 26 mai 2009
+du 28 mai 2013
 
-fixant les taxes de cours du Conservatoire
-
+fixant les taxes de cours du Conservatoire applicables du
+1er septembre 2013 au 31 août 2014
 Le Conseil d’Etat du canton de Fribourg
-Vu la loi du 2 octobre 1991 sur les institutions culturelles de l’Etat (LICE) ;
+Vu la loi du 2 octobre 1991 sur les institutions culturelles de l’Etat ;
 Vu l’ordonnance du 7 septembre 2004 concernant le Conservatoire ;
 Considérant :
-A la suite du transfert, au 1er septembre 2008, des classes professionnelles
-au Conservatoire/Haute Ecole de musique de Lausanne ainsi que de la
-décision du Grand Conseil d’introduire un enseignement préprofessionnel
-qui sera effectif dès le 1er septembre 2009, les taxes de cours doivent être
-adaptées en conséquence.
-Par ailleurs, de janvier 2005 (mois qui a servi de référence pour la dernière
-adaptation des taxes de cours) à avril 2009, l’indice suisse des prix à la
-consommation, sur la base de mai 2000, est passé de 103,7 à 108,7 points,
-ce qui représente une augmentation de 4,8 %. Les taxes de cours doivent
-être adaptées en conséquence. Une harmonisation de ces taxes doit
-également être opérée entre les différents degrés d’enseignement.
-Enfin, il y a lieu de tenir compte de nouvelles prestations, notamment en
-matière de cours collectifs, qui ont été introduites depuis la dernière
-modification des taxes de cours, en 2004.
+Vu les mauvaises perspectives financières pour la période 2013–2016, le
+Conseil d’Etat a décidé de prendre des mesures structurelles. Celles-ci
+peuvent consister notamment en des recettes supplémentaires.
+Dans ce contexte, il a été procédé à un examen comparatif des taxes de
+cours facturées par d’autres écoles de musique cantonales, régionales,
+publiques ou privées. Il ressort de cette comparaison que les taxes du
+Conservatoire de Fribourg sont bien en dessous de l’ensemble de celles des
+écoles précitées. En conséquence et compte tenu de la situation financière,
+les taxes de cours du Conservatoire sont augmentées linéairement de 10 %.
+Toutefois, cette augmentation se fera en deux temps, à savoir plus 5 % à la
+rentrée 2013/14 et plus 5 % à la rentrée 2014/15.
+Par ailleurs, les taxes complémentaires pour les élèves adultes, ainsi que
+pour les élèves domiciliés à l’extérieur du canton, sont aussi augmentées de
+10 %.
+Enfin, il y a lieu d’introduire des taxes spécifiques pour les élèves
+domiciliés à l’extérieur du canton et qui fréquentent l’enseignement
+préprofessionnel.
+Il convient toutefois de rappeler que l’article 67 de l’ordonnance du
+7 septembre 2004 concernant le Conservatoire, relatif aux réductions de
+taxes, demeure en vigueur.
 Sur la proposition de la Direction de l’instruction publique, de la culture et
 du sport,
 
 Arrête :
-A. Taxes de cours pour l’enseignement amateur
-Art. 1
-1 Les taxes de cours pour une leçon individuelle hebdomadaire pour un
-semestre sont fixées selon le tarif suivant :
-Leçons individuelles
-
-30 minutes
-
-45 minutes
-
-60 minutes
-
 1
 
 481.4.16
 
 Conservatoire, taxes de cours – O
 
+CHAPITRE PREMIER
+Taxes de cours pour l’enseignement amateur
+Art. 1
+1 Les taxes de cours pour une leçon individuelle hebdomadaire pour un
+
+semestre sont fixées selon le tarif suivant :
+Leçons individuelles
+
+30 minutes
+Fr.
+
+45 minutes
+Fr.
+
+60 minutes
+Fr.
+
+390.–
+
+590.–
+
+775.–
+
+525.–
+
+785.–
+
+1 050.–
+
 Musique
 – degrés inférieur, moyen et
 secondaire
 – degré certificat amateur
 
-Fr.
-
-Fr.
-
-Fr.
-
-370.–
-
-560.–
-
-740.–
-
-500.–
-
-750.–
-
-1 000.–
-
-2
-
-Les taxes de cours pour une leçon collective hebdomadaire pour un
+2 Les taxes de cours pour une leçon collective hebdomadaire pour un
 semestre sont fixées, par élève, selon le tarif suivant :
+
 Leçons collectives
 Eveil à la musique
 – pré-solfège et
@@ -91,38 +95,120 @@ solfège élémentaire
 rythmique JaquesDalcroze
 Culture musicale
 – 1 et 2
-–3
+– 3 et 4
 Direction chorale
 – degré certificat
 amateur
+
+50
+minutes
+Fr.
+
+60
+minutes
+Fr.
+
+90
+minutes
+Fr.
+
+120
+minutes
+Fr.
+
+180
+minutes
+Fr.
+
+210.–
+
+–
+
+–
+
+–
+
+–
+
+210.–
+210.–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+110.–
+–
+
+–
+165.–
+
+–
+–
+
+–
+–
+
+–
+
+–
+
+–
+
+475.–
+
+–
+
+2
+
+481.4.16
+
+Conservatoire, taxes de cours – O
+
+Leçons collectives
 Art dramatique
-– cours d’introduction
-1, 2 et 3
+– atelier théâtral
+– cours
+d’introduction pour
+adolescents
+– cours
+d’introduction pour
+adultes
+– degré moyen
+– degré secondaire
 – degré certificat
-amateur 1, 2 et 3
+amateur
 
-50 minutes
+50
+minutes
 Fr.
 
-60 minutes
+60
+minutes
 Fr.
 
-90 minutes
+90
+minutes
 Fr.
 
-120 minutes
+120
+minutes
 Fr.
 
-200.–
-
-–
-
-–
-
-–
-
-200.–
-200.–
+180
+minutes
+Fr.
 
 –
 –
@@ -133,14 +219,8 @@ Fr.
 –
 –
 
-–
-–
-
-105.–
-–
-
-–
-155.–
+390.–
+390.–
 
 –
 –
@@ -151,23 +231,29 @@ Fr.
 
 –
 
-450.–
+390.–
 
 –
 
 –
-
 –
-
-370.–
-
 –
 
 –
-
+–
 –
 
-370.–
+–
+–
+–
+
+390.–
+–
+–
+
+–
+585.–
+585.–
 
 Leçons collectives
 
@@ -186,38 +272,29 @@ Danse
 – degré inférieur
 – degré moyen
 – degré secondaire
-
-325.–
-–
-–
-
-–
-500.–
-650.–
-
-–
-800.–
-1 000.–
-2
-
-481.4.16
-
-Conservatoire, taxes de cours – O
-
 – degré certificat
 amateur
 
+350.–
+–
+–
 –
 
 –
+625.–
+825.–
+–
 
-1 100.–
-
-3
+–
+925.–
+1 175.–
+1 350.–
 
 Les taxes de cours pour une leçon collective hebdomadaire pour un
 semestre au sein d’ensembles ou d’ateliers sont fixées, par élève, selon le
 tarif suivant :
+3
+
 Leçons collectives
 Ensembles
 – orchestres et chœurs d’élèves
@@ -230,71 +307,172 @@ Taxe forfaitaire
 Fr.
 
 –
-225.–
+235.–
 
-50.–
+55.–
 –
 
-B. Taxes de cours pour l’enseignement préprofessionnel
-Art. 2
-Les taxes de cours, pour plusieurs leçons individuelles et collectives
-hebdomadaires, pour un semestre sont fixées selon le tarif suivant :
-Taxe forfaitaire
-Fr.
-
-a) Musique
-– degré certificat
-b) Art dramatique
-– degré certificat
-c) Danse
-– degré moyen
-– degré secondaire
-– degré certificat
-
-1 300.–
-1 200.–
-1 000.–
-1 300.–
-1 500.–
-
-C. Taxes complémentaires
-Art. 3
-1 L’élève âgé de 18 ans révolus qui suit des leçons individuelles paie une
-taxe complémentaire de :
-– 200 francs par semestre pour un cours de 30 minutes ;
-– 300 francs par semestre pour un cours de 45 minutes ;
-– 400 francs par semestre pour un cours de 60 minutes.
 3
 
 Conservatoire, taxes de cours – O
 
 481.4.16
 
+CHAPITRE 2
+Taxes complémentaires pour l’enseignement amateur
+Art. 2
+1 L’élève âgé de 18 ans révolus qui suit des leçons individuelles paie une
+
+taxe complémentaire de :
+–
+
+220 francs par semestre pour un cours de 30 minutes ;
+
+–
+
+330 francs par semestre pour un cours de 45 minutes ;
+
+–
+
+440 francs par semestre pour un cours de 60 minutes.
+
 2 Cependant, le montant maximal de la taxe complémentaire par élève ne
 
-peut dépasser 400 francs par semestre.
-Art. 4
-1
+peut dépasser 440 francs par semestre.
 
-Indépendamment de la taxe prévue à l’article 3, l’élève domicilié à
+Art. 3
+1 Indépendamment de la taxe prévue à l’article 2, l’élève domicilié à
 l’extérieur du canton paie une taxe complémentaire de :
-– 100 francs par semestre pour un cours de 30 minutes ;
-– 150 francs par semestre pour un cours de 45 minutes ;
-– 200 francs par semestre pour un cours de 60 minutes.
+–
+
+110 francs par semestre pour un cours de 30 minutes ;
+
+–
+
+165 francs par semestre pour un cours de 45 minutes ;
+
+–
+
+220 francs par semestre pour un cours de 60 minutes.
+
 2 Cependant, le montant maximal de la taxe complémentaire par élève ne
-peut dépasser 200 francs par semestre.
+
+peut dépasser 220 francs par semestre.
 3 Est exempté de cette taxe complémentaire l’élève inscrit régulièrement
 dans une école relevant du canton.
-D. Renvoi à d’autres dispositions
+CHAPITRE 3
+Taxes de cours pour l’enseignement préprofessionnel
+Art. 4
+
+Pour les élèves domiciliés dans le canton, les taxes de cours, pour plusieurs
+leçons individuelles et collectives hebdomadaires, pour un semestre sont
+fixées selon le tarif suivant :
+Taxe forfaitaire
+Fr.
+
+a) Musique
+–
+
+degré certificat
+
+1 365.–
+
+4
+
+Conservatoire, taxes de cours – O
+
+481.4.16
+
+b) Art dramatique
+–
+
+degré certificat
+
+1 260.–
+
+c) Danse
+–
+
+degré moyen
+
+1 200.–
+
+–
+
+degré secondaire
+
+1 550.–
+
+–
+
+degré certificat
+
+1 800.–
+
 Art. 5
+1 Pour les élèves domiciliés à l’extérieur du canton, les taxes de cours, pour
+plusieurs leçons individuelles et collectives hebdomadaires, pour un
+semestre sont fixées selon le tarif suivant :
+Taxe forfaitaire
+Fr.
+
+a) Musique
+–
+
+degré certificat
+
+2 000.–
+
+b) Art dramatique
+–
+
+degré certificat
+
+2 000.–
+
+c) Danse
+–
+
+degré moyen
+
+2 000.–
+
+–
+
+degré secondaire
+
+2 000.–
+
+–
+
+degré certificat
+
+2 000.–
+
+2 Est exempté de cette taxe l’élève inscrit régulièrement dans une école
+
+relevant du canton.
+CHAPITRE 4
+
+Renvoi à d’autres dispositions
+Art. 6
 Les dispositions relatives aux taxes de cours et d’examens, consignées dans
 les articles 63 à 67 de l’ordonnance du 7 septembre 2004 concernant le
 Conservatoire, sont applicables.
-E. Dispositions finales
-Art. 6
-L’ordonnance du 22 mars 2005 fixant les taxes de cours du Conservatoire
-(RSF 481.4.16) est abrogée.
-Art. 7
-La présente ordonnance entre en vigueur le 1er septembre 2009.
 
-4
+5
+
+Conservatoire, taxes de cours – O
+
+481.4.16
+
+CHAPITRE 5
+Dispositions finales
+Art. 7
+L’ordonnance du 26 mai 2009 fixant les taxes de cours du Conservatoire
+(RSF 481.4.16) est abrogée.
+Art. 8
+La présente ordonnance entre en vigueur le 1er septembre 2013 et porte
+effet jusqu’au 31 août 2014.
+
+6
