@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "VIII A/1/1"
 title: "Gesetz über das Gesundheitswesen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/38125/de"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/38126/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7504"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 VIII A/1/1
 Gesetz über das Gesundheitswesen
 (Gesundheitsgesetz)
-Vom 6. Mai 2007 (Stand 1. Januar 2013)
+Vom 6. Mai 2007 (Stand 1. September 2013)
 
 (Erlassen von der Landsgemeinde am 6. Mai 2007)
 
@@ -73,17 +73,17 @@ SBE X/4 212
 1
 
 VIII A/1/1
-c.
-d.
-e.
-f. *
-
 die Aufsicht über Einrichtungen der Gesundheitsversorgung und über
 Berufstätigkeiten im Gesundheitswesen einschliesslich des Schutzes
 der Patientenrechte;
+d.
 die Überwachung des Heil- und Betäubungsmittelwesens;
+e.
 die Förderung der Weiter- und Fortbildung in Berufen des Gesundheitswesens;
-die Gesundheitsförderung und Prävention.
+f. * die Gesundheitsförderung und Prävention;
+g. * die sanitätsdienstliche Versorgung bei ausserordentlichen und besonderen Ereignissen nach Massgabe der Bestimmungen des Gesetzes
+über den Bevölkerungsschutz.
+c.
 
 Art. 5
 
@@ -100,12 +100,7 @@ c.
 die Sicherstellung der öffentlichen spitalexternen Krankenpflege.
 Art. 6 *
 
-Gemeinsame Aufgaben
-
-1
-
-Der Kanton und die Gemeinden stellen gemeinsam die sanitätsdienstliche
-Versorgung bei ausserordentlichen und besonderen Ereignissen sicher.
+……
 
 2.2. Zuständigkeiten der Verwaltungsbehörden
 Art. 7
@@ -141,15 +136,15 @@ c.
 Anordnungen im Rahmen der Aufsicht über Einrichtungen der Gesundheitsversorgung und über Berufstätigkeiten im Gesundheitswesen;
 d.
 die Koordination des Sanitätsdienstes in besonderen und ausserordentlichen Lagen;
-e.
-die Aufsicht über den zivilen Notfalldienst;
 2
 
 VIII A/1/1
+die Aufsicht über den zivilen Notfalldienst;
 die Bezeichnung von Praxen, Einrichtungen und Spitälern, welche die
 Voraussetzungen für eine eingehende Beratung und für eine fachgerechte Durchführung von Schwangerschaftsabbrüchen erfüllen;
 g. * die Koordination von Massnahmen der Gesundheitsförderung und
 Prävention.
+e.
 f.
 
 Art. 9
@@ -1353,6 +1348,26 @@ SBE XI/3 185
 
 06.05.2012
 
+01.09.2013
+
+Art. 4 Abs. 1, g.
+
+eingefügt
+
+SBE XII/4 281
+
+06.05.2012
+
+01.09.2013
+
+Art. 6
+
+aufgehoben
+
+SBE XII/4 281
+
+06.05.2012
+
 01.01.2013
 
 Art. 49
@@ -1506,6 +1521,16 @@ eingefügt
 
 SBE XI/3 185
 
+Art. 4 Abs. 1, g.
+
+06.05.2012
+
+01.09.2013
+
+eingefügt
+
+SBE XII/4 281
+
 Art. 6
 
 03.05.2009
@@ -1515,6 +1540,16 @@ Art. 6
 totalrevidiert
 
 SBE XI/3 185
+
+Art. 6
+
+06.05.2012
+
+01.09.2013
+
+aufgehoben
+
+SBE XII/4 281
 
 Art. 8 Abs. 3, g.
 
