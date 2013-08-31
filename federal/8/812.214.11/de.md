@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über den Erlass der Pharmakopöe und die Anerkennung von Arzneibüchern"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20130701-de-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-443-20130901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 des Schweizerischen Heilmittelinstituts
 über den Erlass der Pharmakopöe und die Anerkennung
 von Arzneibüchern1
-vom 9. November 2001 (Stand am 1. Juli 2013)
+vom 9. November 2001 (Stand am 1. September 2013)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 gestützt auf Artikel 52 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20002
@@ -53,8 +53,8 @@ SR 812.216
 Fassung gemäss Anhang 7 Ziff. I der Komplementär- und Phytoarzneimittelverordnung
 vom 22. Juni 2006, in Kraft seit 1. Okt. 2006 (AS 2006 3641).
 6
-Fassung gemäss Ziff. I der V des Institutsrats vom 28. März 2013, in Kraft seit
-1. Juli 2013 (AS 2013 1025).
+Fassung gemäss Ziff. I der V des Institutsrats vom 21. Juni 2013, in Kraft seit
+1. Sept. 2013 (AS 2013 2325).
 7
 Die Pharmacopoea Europaea wird im Original vom Europarat herausgegeben.
 Die französische Originalausgabe kann beim BBL, Verkauf Bundespublikationen,
@@ -71,7 +71,8 @@ b.
 
 Heilmittel
 
-Pharmacopoea Helvetica, 11. Ausgabe8 (Ph. Helv. 11) vom März 2012.
+Pharmacopoea Helvetica, 11. Ausgabe8 (Ph. Helv. 11) vom März 2012 und
+Supplement 11.1 zur Pharmacopoea Helvetica vom Juni 2013.
 
 Art. 1a9
 
