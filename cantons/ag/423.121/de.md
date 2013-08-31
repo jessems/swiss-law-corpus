@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "423.121"
 title: "Verordnung über die Mittelschulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/5531/de"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/5543/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1470"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 
 Verordnung
 über die Mittelschulen (Mittelschulverordnung)
-Vom 19. Mai 2010 (Stand 1. August 2013)
+Vom 19. Mai 2010 (Stand 1. September 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf § 24 Abs. 2 des Gesetzes über die Berufs- und Weiterbildung (GBW)
@@ -1359,13 +1359,16 @@ als Ergänzungsfach aus.
 
 423.121
 
-Anhang 2a * (Stand 1. August 2013) **
-1. Stundentafel Maturitätslehrgänge
+Anhang 2a *) (Stand 1. September 2013) **)
+1.
+
+Stundentafel Maturitätslehrgänge
+
 A. Obligatorische Fächer
 1. Grundlagenfächer
 Deutsch
 Französisch oder (ab 3. Klasse) Italienisch
-Englisch
+Englisch oder (ab 3. Klasse) Griechisch
 Mathematik
 Physik
 Chemie
@@ -1373,16 +1376,16 @@ Biologie
 Geschichte
 Geografie
 Bildnerisches Gestalten oder Musik
-2. Schwerpunktfach 1)
-3. Ergänzungsfach 1)
+2. Schwerpunktfach
+3. Ergänzungsfach
 4. Maturaarbeit
 5. Weitere obligatorische Fächer
-Einführung Wirtschaft/Recht
-Akzentfach 1)
+Einführung in Wirtschaft und Recht
+Akzentfach
 Grundkurs Informatik
 Projektunterricht
 Sport
-Total Wochenlektionen 2)
+Total Wochenlektionen 1)
 
 Klasse
 1.
@@ -1457,114 +1460,124 @@ Klasse
 3
 33
 
-*
-
-Anhang 2a zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 19. Mai
-2010 (SAR 423.121)
-**
-AGS 2013/1-4
-
-1
-
-423.121
-
-B. Freifächer
-
-Klasse
 1.
-2.
-3.
-Griechisch 3)
 4
-4
-4
-Latein
 3
 3
-3
-Italienisch
-3
-3
-Spanisch
-3
-Mathematik-Zusatz
-3
-3
-Dieses Freifachangebot wird von den einzelnen Schulen individuell ergänzt.
-1)
 
-2)
-3)
+2.
+4
+3
+3
+
+3.
+4
+32)
+-
 
 4.
 4
 3/-
 
-Wahlbereiche: siehe Ziffern 2. und 3. nachfolgend
-Durchschnitt beider Semester
-Griechisch kann ab der 3. Klasse als Grundlagenfach an Stelle von Englisch gewählt
-werden. Der Besuch des Englischen bleibt obligatorisch.
+B. Freifächer
+Griechisch
+Latein
+Italienisch
 
-2. Fächerangebot an den einzelnen Kantonsschulen
+Klasse
+
+1)
+
+Die Aufteilung der Jahreslektionen kann unterschiedlich erfolgen. Die Rektorin beziehungsweise der Rektor setzt die Aufteilung fest.
+2)
+Zwei Lektionen nach dem Besuch des Akzentfachs Alte Sprachen.
+
+*)
+
+Anhang 2a zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 19. Mai
+2010 (SAR 423.121)
+**)
+AGS 2013/3-21
+
+1
+
+423.121
+
+2.
+
+Fächerangebot
+
 2.1. Grundlagenfächer und weitere obligatorische Fächer
-Sämtliche Grundlagenfächer sowie die weiteren obligatorischen Fächer werden an
-allen Kantonsschulen (KS) geführt.
-Als Akzentfach haben die Schülerinnen und Schüler aus den Fächern Alte Sprachen
-(Besuch des Fachs Latein an der Bezirksschule vorausgesetzt), moderne Sprachen,
-Mathematik/Naturwissenschaften/Technik/Informatik oder Geistes- und Sozialwissenschaften ein Fach auszuwählen.
-2.2. Schwerpunktfächer
-Ausschreibung:
-Italienisch, Spanisch, Physik und Anwendungen der Mathematik, Biologie und
-Chemie, Wirtschaft und Recht, Bildnerisches Gestalten, sowie Musik (mit
-Instrumentalunterricht) werden an allen KS ausgeschrieben.
-Latein wird an der Alten KS Aarau und an den KS Baden, Wohlen und Zofingen
-ausgeschrieben. Die anderen KS können es ausschreiben.
-Französisch wird an der Alten und Neuen KS Aarau, der KS Baden und der KS
-Wettingen ausgeschrieben. Die anderen KS können es ausschreiben.
-Philosophie/Pädagogik/Psychologie wird an der Neuen KS Aarau und der KS
-Wettingen ausgeschrieben. Die anderen KS können es ausschreiben.
-Durchführung:
-Welche der ausgeschriebenen Schwerpunktfachkurse durchgeführt werden,
-entscheidet die Rektorin beziehungsweise der Rektor gemäss den Vorgaben des
-Regierungsrats.
+Sämtliche Grundlagenfächer sowie die weiteren obligatorischen Fächer mit
+Ausnahme des Grundlagenfachs Griechisch werden an allen Kantonsschulen (KS)
+geführt. Das Grundlagenfach Griechisch wird an mindestens einer KS geführt.
+Besonderheit:
+Wer Griechisch ab der 3. Klasse als Grundlagenfach wählt, besucht weiterhin das
+Grundlagenfach Englisch.
 
+2.2 Akzentfächer
+Ausschreibung:
+Alte Sprachen, Moderne Sprachen, Mathematik/Naturwissenschaften/Technik/
+Informatik und Geistes- und Sozialwissenschaften werden an allen KS
+ausgeschrieben.
+Durchführung:
+Welche der ausgeschriebenen Akzentfachkurse durchgeführt werden, entscheidet die
+Rektorin beziehungsweise der Rektor.
+
+2.3. Schwerpunktfächer
+Ausschreibung:
+Latein, Französisch, Italienisch, Spanisch, Physik und Anwendungen der
+Mathematik, Biologie und Chemie, Wirtschaft und Recht, Philosophie/Pädagogik/
+Psychologie, Bildnerisches Gestalten sowie Musik (mit Instrumentalunterricht)
+werden an allen KS ausgeschrieben.
+Durchführung:
+Welche der ausgeschriebenen Schwerpunktfachkurse
+entscheidet die Rektorin beziehungsweise der Rektor.
+
+durchgeführt
+
+werden,
+
+2.4. Ergänzungsfächer
+Ausschreibung:
+Physik, Chemie, Biologie, Anwendungen der Mathematik, Informatik, Geschichte,
+Geografie, Philosophie, Religionslehre, Wirtschaft und Recht, Pädagogik/
+Psychologie, Bildnerisches Gestalten, Musik (mit Instrumentalunterricht) und Sport
+werden an allen KS ausgeschrieben.
 2
 
 423.121
-2.3. Ergänzungsfächer
-Ausschreibung:
-Sämtliche Ergänzungsfächer können an allen KS ausgeschrieben werden. Diese
-sind: Physik, Chemie, Biologie, Anwendungen der Mathematik, Informatik,
-Geschichte, Geografie, Philosophie, Religionslehre, Wirtschaft und Recht,
-Pädagogik/Psychologie,
-Bildnerisches
-Gestalten,
-Musik
-(mit
-Instrumentalunterricht) und Sport.
-Durchführung:
-Welche der ausgeschriebenen Ergänzungsfachkurse durchgeführt werden,
-entscheidet die Rektorin beziehungsweise der Rektor gemäss den Vorgaben des
-Regierungsrats.
-2.4. Freifächer
-Latein, Italienisch und Spanisch werden an allen KS geführt.
-Griechisch wird an der Alten KS Aarau und an der KS Baden geführt.
-Mathematik-Zusatz wird in gegenseitiger Absprache unter den KS an einzelnen KS
-geführt.
-Die KS können weitere Freifächer im Rahmen ihres Stundenkontingents anbieten.
 
-3. Wahlvoraussetzungen der Schülerinnen und Schüler
-3.1. Schwerpunktfach
-Latein als Schwerpunktfach setzt den Besuch des Akzentfachs Alte Sprachen (evtl.
-des Freifachs Latein) in der 1. und 2. Klasse voraus.
-Französisch als Schwerpunktfach setzt voraus, dass Italienisch ab der 3. Klasse
-Grundlagenfach wird, was den Besuch des Freifachs Italienisch in der 1. und
-2. Klasse voraussetzt.
-Italienisch als Schwerpunktfach setzt den Besuch des Freifachs Italienisch in der
-1. und 2. Klasse voraus.
-Spanisch als Schwerpunktfach setzt den Besuch des Freifachs Spanisch in der
-2. Klasse voraus.
+Durchführung:
+Welche der ausgeschriebenen Ergänzungsfachkurse
+entscheidet die Rektorin beziehungsweise der Rektor.
+
+durchgeführt
+
+werden,
+
+2.5. Freifächer
+Ausschreibung:
+Latein und Italienisch werden an allen KS ausgeschrieben. Griechisch wird an
+mindestens einer KS geführt.
+Die einzelnen KS können weitere Freifächer im Rahmen ihres Lektionenkontingents
+anbieten.
+Durchführung:
+Welche der ausgeschriebenen Freifachkurse durchgeführt werden, entscheidet die
+Rektorin beziehungsweise der Rektor.
+
+3.
+
+Wahlvoraussetzungen und Unvereinbarkeiten
+
+3.1. Grundlagenfach
+Wahlvoraussetzung für Italienisch beziehungsweise Griechisch als Grundlagenfach
+ab der 3. Klasse ist der Besuch des entsprechenden Freifachs in der 1. und.
+2. Klasse.
+
 3.2. Unvereinbarkeiten
+Die gleichzeitige Wahl von Französisch beziehungsweise Italienisch als
+Grundlagen- und Schwerpunktfach ist ausgeschlossen.
 Die gleichzeitige Wahl eines Fachs als Schwerpunkt- und Ergänzungsfach ist
 ausgeschlossen. Die Wahl von Musik oder Bildnerischem Gestalten als
 Schwerpunktfach schliesst die Wahl von Musik, Bildnerischem Gestalten oder Sport
@@ -1764,7 +1777,7 @@ schliesst die Wahl von Sport als Ergänzungsfach aus.
 
 423.121
 
-Anhang 3a * (Stand 1. August 2013) **
+Anhang 3a *) (Stand 1. September 2013) **)
 
 1. Stundentafel Lehrgang für Spitzensportlerinnen und
 Spitzensportler 1)
@@ -1780,15 +1793,17 @@ Biologie
 Geschichte
 Geografie
 Bildnerisches Gestalten
-2. Schwerpunktfach 2)
-3. Ergänzungsfach 2)
+2. Schwerpunktfach
+3. Ergänzungsfach
 4. Maturaarbeit
 5. Weitere obligatorische Fächer
-Einführung Wirtschaft/Recht
-Akzentfach 2)
+Einführung in Wirtschaft und Recht
+Akzentfach
 Grundkurs Informatik
 Projektunterricht
-Total Wochenlektionen 3)
+Total Wochenlektionen2)
+1)
+2)
 
 Klasse
 1.
@@ -1865,51 +1880,53 @@ Klasse
 
 22
 
-1)
-
 Dieser Lehrgang wird nur an der Alten Kantonsschule Aarau geführt.
-Fächerangebot: siehe Ziffer 3 nachfolgend
-3)
-Durchschnitt beider Semester
-2)
+Die Aufteilung der Jahreslektionen kann unterschiedlich erfolgen. Die Rektorin beziehungsweise der Rektor setzt die Aufteilung fest.
 
-*
+*)
 
 Anhang 3a zur Verordnung über die Mittelschulen (Mittelschulverordnung) vom 19. Mai
 2010 (SAR 423.121)
-**
-AGS 2013/1-4
+**)
+AGS 2013/3-21
 
 1
 
 423.121
 
-2. Fächerangebot
+2.
+
+Fächerangebot
+
 2.1. Grundlagenfach
 Als musisches Grundlagenfach wird nur Bildnerisches Gestalten angeboten.
+
 2.2. Schwerpunktfach
 Ausschreibung:
 Spanisch, Physik und Anwendungen der Mathematik, Biologie und Chemie,
 Wirtschaft und Recht, Philosophie/Pädagogik/Psychologie sowie Bildnerisches
 Gestalten werden ausgeschrieben.
 Durchführung:
-Welche der ausgeschriebenen Schwerpunktfachkurse durchgeführt werden,
-entscheidet die Rektorin beziehungsweise der Rektor gemäss den Vorgaben des
-Regierungsrats.
+Welche der ausgeschriebenen Schwerpunktfachkurse
+entscheidet die Rektorin beziehungsweise der Rektor.
+
+durchgeführt
+
+werden,
+
 2.3. Ergänzungsfach
 Ausschreibung:
 Physik, Chemie, Biologie, Anwendungen der Mathematik, Informatik, Geschichte,
-Geografie,
-Philosophie,
-Religionslehre,
-Wirtschaft
-und
-Recht,
-Pädagogik/Psychologie, Bildnerisches Gestalten und Sport werden ausgeschrieben.
+Geografie, Philosophie, Religionslehre, Wirtschaft und Recht, Pädagogik/
+Psychologie, Bildnerisches Gestalten und Sport werden ausgeschrieben.
 Durchführung:
-Welche der ausgeschriebenen Ergänzungsfachkurse durchgeführt werden,
-entscheidet die Rektorin beziehungsweise der Rektor gemäss den Vorgaben des
-Regierungsrats.
+Welche der ausgeschriebenen Ergänzungsfachkurse
+entscheidet die Rektorin beziehungsweise der Rektor.
+
+durchgeführt
+
+werden,
+
 2.4. Akzentfach
 Als Akzentfach haben die Schülerinnen und Schüler aus den Fächern
 Mathematik/Naturwissenschaften/Technik/Informatik oder Geistes- und Sozialwissenschaften ein Fach auszuwählen.
@@ -1917,6 +1934,7 @@ Mathematik/Naturwissenschaften/Technik/Informatik oder Geistes- und Sozialwissen
 2
 
 423.121
+
 2.5. Freifächer
 Aus stundenplantechnischen Gründen ist die Auswahl an Freifächern, welche in
 abteilungsübergreifenden Kursgruppen erteilt werden, eingeschränkt. Der Besuch
@@ -1925,11 +1943,12 @@ In Absprache mit den Schülerinnen und Schülern einer Abteilung für
 Spitzensportlerinnen beziehungsweise Spitzensportler können ausgewählte
 Freifächer angeboten werden.
 
-3. Wahlvoraussetzungen der Schülerinnen und Schüler
-3.1. Schwerpunktfach
-Spanisch als Schwerpunktfach setzt den Besuch des Freifachs Spanisch in der
-2. Klasse voraus.
-3.2. Unvereinbarkeiten
+3.
+
+Unvereinbarkeiten
+
+Die gleichzeitige Wahl von Französisch als Grundlagen- und Schwerpunktfach ist
+ausgeschlossen.
 Die gleichzeitige Wahl eines Fachs als Schwerpunkt- und Ergänzungsfach ist
 ausgeschlossen. Die Wahl von Bildnerischem Gestalten als Schwerpunktfach
 schliesst die Wahl von Sport als Ergänzungsfach aus.
@@ -61885,8 +61904,6 @@ Anhang 4c*)
 
 SAR 423.121
 
-AGS 2013/3-21
-
 Fachlehrpläne
 der Kantonsschule Baden
 März 2013
@@ -61900,195 +61917,193 @@ www.kanti-baden.ch
 
 Dieser Anhang gilt für Schülerinnen und Schüler, die den Maturitätslehrgang im Schuljahr 2013/14 beginnen.
 
-2
-
 Inhalt
 Grundlagenfach Bildnerisches Gestalten
 
-6
+4
 
 Schwerpunktfach Bildnerisches Gestalten
 
-16
+14
 
 Ergänzungsfach Bildnerisches Gestalten
 
-23
+21
 
 Grundlagenfach Biologie
 
-28
+26
 
 Ergänzungsfach Biologie
 
-35
+33
 
 Schwerpunktfach Biologie und Chemie
 
-38
+36
 
 Grundlagenfach Chemie
 
-48
+46
 
 Ergänzungsfach Chemie
 
-59
+57
 
 Grundlagenfach Deutsch
 
-62
+60
 
 Grundlagenfach Englisch
 
-74
+72
 
 Grundlagenfach Französisch
 
-85
+83
 
 Schwerpunktfach Französisch
 
-99
+97
 
 Grundlagenfach Geografie
 
-106
+104
 
 Ergänzungsfach Geografie
 
+110
+
+Grundlagenfach Geschichte
+
 112
+
+Ergänzungsfach Geschichte
+
+122
 
 Freifach Griechisch
 
-114
+125
 
 Grundlagenfach Griechisch
 
-117
+128
+
+Ergänzungsfach Informatik
+
+134
+
+Grundkurs Informatik / ICT
+
+137
+
+Grundlagenfach Instrumentalunterricht / Sologesang
+
+145
+
+Schwerpunktfach Instrumentalunterricht / Sologesang
+
+153
+
+Ergänzungsfach Instrumentalunterricht / Sologesang
+
+159
 
 Kantonsschule Baden
 Seminarstrasse 3
 5400 Baden
 www.kanti-baden.ch
 
-*)
-
-Dieser Anhang gilt für Schülerinnen und Schüler, die den Maturitätslehrgang im
-
-Schuljahr 2013/14 beginnen.
-
-Ergänzungsfach Informatik
-
-123
-
-Grundkurs Informatik / ICT
-
-126
-
-Grundlagenfach Instrumentalunterricht / Sologesang
-
-134
-
-Schwerpunktfach Instrumentalunterricht / Sologesang
-
-142
-
-Ergänzungsfach Instrumentalunterricht / Sologesang
-
-148
-
 Grundlagenfach Italienisch
 
-151
+162
 
 Schwerpunktfach Italienisch
 
-163
+174
 
 Schwerpunktfach Latein
 
-168
+179
 
 Grundlagenfach Mathematik
 
-173
+184
 
 Ergänzungsfach Anwendungen der Mathematik
 
-183
+194
 
 Grundlagenfach Musik
 
-186
+197
 
 Schwerpunktfach Musik
 
-196
+207
 
 Ergänzungsfach Musik
 
-202
+213
 
 Grundlagenfach Physik
 
-204
+215
 
 Ergänzungsfach Physik
 
-211
+222
 
 Schwerpunktfach Physik und Anwendungen der Mathematik
 
-214
+225
 
 Schwerpunktfach Philosophie / Pädagogik / Psychologie
 
-222
+233
 
 Ergänzungsfach Philosophie
 
-234
+245
 
 Ergänzungsfach Pädagogik / Psychologie
 
-240
+251
 
 Grundlagenfach Projektunterricht
 
-245
+256
 
 Ergänzungsfach Religionslehre
 
-246
+257
 
 Schwerpunktfach Spanisch
 
-251
+262
 
 Grundlagenfach Sport
 
-259
+270
 
 Ergänzungsfach Sport
 
-273
+284
 
 Einführung in Wirtschaft und Recht
 
-276
-
-4
+287
 
 Schwerpunktfach Wirtschaft und Recht
 
-281
+292
 
 Ergänzungsfach Wirtschaft und Recht
 
-286
+297
 
-5
+3
 
 Grundlagenfach Bildnerisches Gestalten
 
@@ -62131,7 +62146,7 @@ Bildkompetenz
 — Sowohl Bilder lesen als auch Aussagen bildnerisch erzeugen und sich somit in unserer
 Multimediagesellschaft orientieren
 
-6
+4
 
 IKT- und Medienkompetenz
 — Bildersammlungen und Medienangebote nutzen
@@ -62153,7 +62168,7 @@ der ersten Klasse im Lerngebiet Farbe mit den Fächern Physik, Chemie und Biolog
 wünschbar. In der zweiten Klasse drängt sich im Lerngebiet Kunst eine Verbindung zum Fach
 Geschichte auf.
 
-7
+5
 
 3. Klassen und Lehrpläne
 
@@ -62240,7 +62255,7 @@ Farbwirkung
 die Wirkung von Farben und Farbkombinationen
 beschreiben.
 
-8
+6
 
 3. Lerngebiet: Raum und Körper
 
@@ -62321,7 +62336,7 @@ entsprechende Fachbegriffe verwenden.
 aktuelle Ausstellungen besuchen und ihre Eindrücke
 formulieren.
 
-9
+7
 
 2. Klasse
 1. Lerngebiet: Bild
@@ -62410,7 +62425,7 @@ Besonderheiten des dreidimensionalen Gestaltens (wie
 Materialaussage, Plastizität, Oberflächenstruktur)
 verstehen und in der eigenen Gestaltung einsetzen.
 
-10
+8
 
 —
 
@@ -62519,7 +62534,7 @@ Epochen und Stilrichtungen darlegen.
 
 repräsentative Werke einer Epoche oder Stilrichtung
 
-11
+9
 
 zuordnen und ihren Entscheid begründen.
 
@@ -62581,7 +62596,7 @@ hinterfragen.
 die persönliche Werthaltung in Bezug auf Kunst
 überprüfen und begründen.
 
-12
+10
 
 3. Klasse
 1. Lerngebiet: Bild
@@ -62659,7 +62674,7 @@ Farbinformationen digital und analog
 mit Farbinformationen im RGB- und CMYK-Farbraum
 sachgerecht umgehen.
 
-13
+11
 
 3. Lerngebiet: Raum und Körper
 
@@ -62719,7 +62734,7 @@ Erkenntnisse für ihre gestalterische Arbeit nutzen.
 
 Interpretationen begründen.
 
-14
+12
 
 6. Lerngebiet: Gestalterischer Prozess
 Die Lehrperson behandelt in einem umfassenderen Projekt ausgewählte Inhalte aus den Lerngebieten
@@ -62774,7 +62789,7 @@ herstellen.
 reflexive Fähigkeiten in Bezug auf die eigene Arbeit
 entwickeln.
 
-15
+13
 
 Schwerpunktfach Bildnerisches Gestalten
 
@@ -62819,7 +62834,7 @@ Arbeits- und Lernverhalten
 — Durch die Anwendung kreativer Strategien konventionelle Vorgehensweisen hinterfragen und
 eigene Lösungsansätze erproben
 
-16
+14
 
 — Mittels längerer Projekte die Entwicklung von Eigeninitiative und Selbstständigkeit fördern sowie
 Planung, Zeitmanagement und Ausdauer üben
@@ -62853,7 +62868,7 @@ Lebensbereichen wie Architektur, Design, Jugendkultur, Musik, Medien, Stadtplanu
 Kulturveranstaltungen möglich. Inhaltliche Fragestellungen können Bezug nehmen auf Themen
 im Deutsch- oder Fremdsprachenunterricht. Historische, kunstgeschichtliche und kulturelle
 Themen schaffen Verbindungsmöglichkeiten zu Geschichte oder Musik. Im medialen Bereich
-17
+15
 
 können durch differenzierten Umgang mit Medien (z. B. Film- und Präsentationsprogramme,
 Infografiken, akustische Medien, Typografie) und Präsentationstechniken Bereiche wie
@@ -62939,7 +62954,7 @@ Architektur oder Design exemplarisch in einem
 historischen, politischen und gesellschaftlichen
 Kontext verstehen und Besonderheiten
 
-18
+16
 
 zeitgenössischer Werke benennen.
 —
@@ -63080,7 +63095,7 @@ belichten, drucken lassen oder präsentieren.
 
 ein eigenes fotografisches Projekt entwickeln und
 
-19
+17
 
 realisieren.
 —
@@ -63150,7 +63165,7 @@ Individueller Ausdruck
 eine eigene Bildsprache entwickeln und die Freude am
 persönlichen Ausdruck stärken.
 
-20
+18
 
 4. Klasse
 1. Lerngebiet: Wahrnehmen und verstehen
@@ -63274,7 +63289,7 @@ präsentieren.
 ein kleines filmisches Projekt vom Drehbuch über das
 Storyboard bis zur Montage selbstständig herstellen.
 
-21
+19
 
 Jahr):
 
@@ -63384,7 +63399,7 @@ bei entsprechendem Interesse geeignete
 Dokumentationen für Aufnahmeverfahren an
 Gestalterischen Vorkursen bzw. Propädeutika erstellen
 
-22
+20
 
 Ergänzungsfach Bildnerisches Gestalten
 
@@ -63429,7 +63444,7 @@ Lösungsansätze erproben
 — Im prozesshaften Arbeiten Entstehendes prüfen und darauf reagieren
 — Arbeiten selbstständig über einen längeren Zeitraum planen, entwickeln und dokumentieren
 
-23
+21
 
 Bildkompetenz
 — Sowohl Bilder lesen als auch Aussagen bildnerisch erzeugen und sich somit in unserer
@@ -63458,7 +63473,7 @@ Physikalische Grundlagen der optischen Abbildung in Fotografie und Film; wirtsch
 Prinzipien im Kunst- und Medienmarkt; literarisches Erzählen im Vergleich zu Comic und Film;
 mathematische Grundlagen in abstrakten Kompositionen und Ornamentik.
 
-24
+22
 
 3. Lehrplan
 
@@ -63540,7 +63555,7 @@ die konkrete Ausformung von Werk- und
 Produktbeispielen im Kontext kultureller
 Entwicklungen in Gesellschaft, Wirtschaft,
 
-25
+23
 
 Wissenschaft und Technik erkennen.
 —
@@ -63645,7 +63660,7 @@ flexibel reagieren.
 
 Realisierungsprozesse reflektiert dokumentieren.
 
-26
+24
 
 3. Lerngebiet: Sich orientieren und sich definieren
 
@@ -63705,7 +63720,7 @@ bei entsprechendem Interesse sich individuell auf
 spezielle Anforderungen von gestalterischen
 Studiengängen vorbereiten.
 
-27
+25
 
 Grundlagenfach Biologie
 
@@ -63747,7 +63762,7 @@ Sozialkompetenz
 Sprachkompetenz
 — Sich mündlich und schriftlich präzis und klar ausdrücken und Fachbegriffe korrekt verwenden
 
-28
+26
 
 Methodenkompetenz
 — Verschiedene technische Hilfsmittel (z. B. Mikroskop, Messgeräte) selbstständig bedienen
@@ -63772,7 +63787,7 @@ Sport: Bewegungsapparat, Kreislauf, Energiestoffwechsel
 Sprachfächer (vor allem Englisch): Fachwissenschaftliche Artikel
 Wirtschaft und Recht: Ressourcen, Biotechnologie
 
-29
+27
 
 3. Klassen und Lehrpläne
 
@@ -63879,7 +63894,7 @@ Stoffwechselwege erfassen.
 Zusammenhänge zwischen Stoffwechsel und Ökologie
 aufzeigen.
 
-30
+28
 
 3. Lerngebiet: Systematik
 
@@ -63976,7 +63991,7 @@ Evolutionsmechanismus
 die Wirkung von Rekombination, Mutation und
 Selektion verstehen.
 
-31
+29
 
 —
 
@@ -63997,7 +64012,7 @@ erfassen.
 ausgewählte Methoden der Stammesgeschichtsforschung kennenlernen und die Ergebnisse einordnen
 und beurteilen.
 
-32
+30
 
 2. Klasse
 1. Lerngebiet: Allgemeine Botanik
@@ -64034,7 +64049,7 @@ die Anatomie und Physiologie ausgewählter Organe (z.
 B. Herz, Kreislauf, Atmung, Ausscheidungsorgane)
 resp. Organsysteme in Zusammenhang bringen.
 
-33
+31
 
 3. Klasse
 1. Lerngebiet: Anatomie, Physiologie und Pathologie der Tiere mit
@@ -64123,7 +64138,7 @@ transgenen Organismus erläutern.
 Chancen und Risiken der Gentechnologie abwägen
 sowie grundsätzliche Fragen diskutieren.
 
-34
+32
 
 Ergänzungsfach Biologie
 
@@ -64213,7 +64228,7 @@ Krankheiten
 
 die biologischen Grundlagen ausgewählter
 
-35
+33
 
 Krankheiten (z. B. Krebs) verstehen.
 —
@@ -64311,7 +64326,7 @@ Medizinische Genetik
 Chancen und Risiken der personifizierten Medizin
 beurteilen.
 
-36
+34
 
 3. Lerngebiet: Verhaltensbiologie
 
@@ -64352,7 +64367,7 @@ Kontext stellen.
 
 menschliche Verhaltensmuster einordnen.
 
-37
+35
 
 Schwerpunktfach Biologie und Chemie
 
@@ -64393,7 +64408,7 @@ Sozialkompetenz
 — Sich an Gesprächen mit Fachleuten zu Themen mit biologischem und / oder chemischem
 Hintergrund beteiligen
 
-38
+36
 
 Sprachkompetenz
 — Biologische und chemische Sachverhalte auch in komplexeren wissenschaftlichen Texten
@@ -64423,7 +64438,7 @@ Chemie: Stoffgruppen, Diffusion und Osmose, Lebensmittel, Schadstoffe
 Deutsch: Allgemeiner und fachspezifischer Sprachgebrauch
 Geografie: Geobotanik, Bodenkunde, Fossilien, Landwirtschaft, Tourismus
 
-39
+37
 
 Geschichte: Entdeckungen und Entwicklungen über grössere Zeiträume, Epidemien,
 Stammbäume, Wissenschaftstheorie
@@ -64463,7 +64478,7 @@ exemplarisch in einem Ökosystem (z. B. Gewässer,
 Wiese, Wald oder Boden) Daten erheben, auswerten,
 darstellen und diskutieren.
 
-40
+38
 
 2. Lerngebiet: Anatomie und Physiologie
 
@@ -64505,7 +64520,7 @@ Neurobiologie
 einen ausgewählten Sinn auf anatomischer und
 physiologischer Ebene verstehen.
 
-41
+39
 
 4. Klasse
 1. Lerngebiet: Molekularbiologie1
@@ -64585,7 +64600,7 @@ proximaten Ebene erklären und diskutieren.
 
 Besonders geeignet als gemeinsames Lerngebiet des kombinierten Schwerpunktfaches.
 
-42
+40
 
 4. Klassen und Lehrpläne (Teilgebiet Chemie)
 
@@ -64692,7 +64707,7 @@ Theorie-Unterricht behandelten Themen
 anhand ausgewählter Experimente die im TheorieUnterricht erworbenen Kenntnisse im Labor anwenden
 und vertiefen.
 
-43
+41
 
 2. Lerngebiet: Vertiefung der theoretischen chemischen Grundlagen
 
@@ -64797,7 +64812,7 @@ Zusammenhänge zwischen Nutzen und Gefahren von
 Anwendungsfeldern der Chemie in der Technik oder im
 Alltag anhand relevanter Beispiele erklären.
 
-44
+42
 
 4. Klasse
 1. Lerngebiet: Chemie und Umwelt
@@ -64897,7 +64912,7 @@ zwischen Konstitution, Konfiguration und
 Konformation eines organischen Moleküls
 unterscheiden.
 
-45
+43
 
 —
 
@@ -64981,7 +64996,7 @@ relevanten Inhalten erläutern.
 
 anhand aktueller Beispiele die Wirkung von
 
-46
+44
 
 chemischen Stoffen auf Lebewesen erklären.
 Organische Chemie
@@ -65003,7 +65018,7 @@ Zusammenhänge zwischen Nutzen und Gefahren von
 Anwendungsfeldern der Chemie in der Technik oder im
 Alltag anhand relevanter Beispiele erklären.
 
-47
+45
 
 Grundlagenfach Chemie
 
@@ -65046,7 +65061,7 @@ Sprachkompetenz
 — Chemische Sachverhalte in einfachen wissenschaftlichen Texten erschliessen und in eigenen
 Worten fachlich korrekt wiedergeben
 — Laien einfache chemische Zusammenhänge fachlich korrekt erklären
-48
+46
 
 IKT- und Medienkompetenz
 — Informationen zu Sachverhalten mittels Internet und Computer recherchieren und darstellen, z. B.
@@ -65068,7 +65083,7 @@ Entwicklung
 — Philosophie: Erkenntnistheorie, Weltbild der modernen Naturwissenschaften, Spannungsfeld
 Natur-Kultur
 
-49
+47
 
 3. Klassen und Lehrpläne
 
@@ -65170,7 +65185,7 @@ Streuversuchs von Rutherford verstehen.
 
 die Bedeutung der Begriffe «Nukleonenzahl»,
 
-50
+48
 
 «Ordnungszahl» und «Isotope» erklären und die
 Begriffe richtig anwenden.
@@ -65281,7 +65296,7 @@ Molekül-Geometrie
 
 die räumliche Gestalt von Molekülen anhand eines
 
-51
+49
 
 geeigneten Modells herleiten und mit einer
 Strukturformel dreidimensional darstellen.
@@ -65306,7 +65321,7 @@ interpretieren.
 die Löslichkeit und Mischbarkeit von Stoffen mit Hilfe
 der ZMK erklären.
 
-52
+50
 
 2. Klasse
 1. Lerngebiet: Chemische Bindung und Stoffklassen: Ionenbindung und Salze
@@ -65425,7 +65440,7 @@ Legierungen
 
 den Begriff «Legierungen» erklären und einige
 
-53
+51
 
 ausgewählte Beispiele von Legierungen beschreiben.
 
@@ -65494,7 +65509,7 @@ die Gibbs-Helmholtz-Beziehung zur Abschätzung der
 Spontaneität einfacher chemischer Vorgänge
 anwenden.
 
-54
+52
 
 5. Lerngebiet: Stoffumwandlungen: Reaktionsgeschwindigkeit
 
@@ -65592,7 +65607,7 @@ festhalten.
 aus experimentellen Beobachtungen selbstständig
 Schlussfolgerungen ziehen.
 
-55
+53
 
 3. Klasse
 1. Lerngebiet: Stoffumwandlungen: Gleichgewichtsreaktionen
@@ -65703,7 +65718,7 @@ nennen.
 die Gleichgewichts-Lage von Protolysen aufgrund der
 Säurestärke der beteiligten Säuren qualitativ angeben.
 
-56
+54
 
 —
 
@@ -65810,7 +65825,7 @@ Im Sinne eines kontextorientierten und zukunftsgerichteten Chemieunterrichts ist
 besonderem Masse geeignet, um die zu erreichenden Inhalte der ersten beiden Klassen an anwendungsorientierten und
 modernen Themen exemplarisch zu vertiefen.
 
-57
+55
 
 aufzählen.
 —
@@ -65849,7 +65864,7 @@ Umwandlungen organischer Stoffe
 einfache Beispiele von Reaktionen organischer Stoffe
 beschreiben.
 
-58
+56
 
 Ergänzungsfach Chemie
 
@@ -65910,7 +65925,7 @@ Auswertung von Experimenten
 entsprechend handeln.
 ihre praktische Arbeit angemessen protokollieren.
 
-59
+57
 
 2. Lerngebiet: Vertiefung der theoretischen chemischen Grundlagen
 
@@ -66032,7 +66047,7 @@ Verhalten von Stoffen in der Umwelt erklären.
 anhand geeigneter aktueller Beispiele die Wirkung von
 chemischen Stoffen auf Lebewesen erklären.
 
-60
+58
 
 3. Lerngebiet: Anwendungen der Chemie im Alltag und in der Technik
 
@@ -66065,7 +66080,7 @@ thematisiert werden kann)
 
 Alltag oder die Technik erkennen.
 
-61
+59
 
 Grundlagenfach Deutsch
 
@@ -66107,7 +66122,7 @@ entwickeln
 
 Sozialkompetenz
 — Situationen durch Sprache bewusst gestalten
-62
+60
 
 — In kleineren und grösseren Teams lösungs- und ergebnisorientiert arbeiten
 — Eigene Positionen entwickeln, vertreten und mit fremden Standpunkten angemessen umgehen
@@ -66136,7 +66151,7 @@ IKT- und Medienkompetenz
 Querverbindung zu anderen Fächern
 Bildnerisches Gestalten: Verbindungen von Literatur- und Kunstgeschichte,
 gattungsübergreifende Formen (z. B. Comics, Filme), künstlerische Inszenierung von Literatur
-63
+61
 
 (z. B. Bühnenbilder und Kostüme in Theateraufführungen, eigene Kurzfilme), Beschreibung,
 Analyse und Interpretation von Kunstwerken (z. B. Bildbetrachtung), Fragen der Ästhetik (z. B.
@@ -66159,7 +66174,7 @@ Wirtschaft und Recht: wirtschaftliche und rechtliche Themen in der Literatur (z.
 amtliche Sprachregelungen (z. B. Hintergründe zum Duden), wirtschaftliche Hintergründe im
 Literaturbetrieb (z. B. Verlagswesen, Printmedien), Sprache und Werbung
 
-64
+62
 
 3. Klassen und Lehrpläne
 
@@ -66262,7 +66277,7 @@ Literarische Texte
 Inhaltsangabe) verfassen.
 kurze literarische Texte verfassen.
 
-65
+63
 
 —
 
@@ -66384,7 +66399,7 @@ Medien
 
 ihre Sprach- und Medienbiografie reflektieren.
 
-66
+64
 
 —
 
@@ -66402,7 +66417,7 @@ Kommunikationsmodelle verstehen und ihre Leistung
 überprüfen.
 fachspezifische Grundbegriffe anwenden.
 
-67
+65
 
 2. Klasse
 1. Lerngebiet: Lesen
@@ -66533,7 +66548,7 @@ eigene wie fremde Texte überarbeiten.
 Textverarbeitungsprogramme für das Schreiben
 nutzen.
 
-68
+66
 
 3. Lerngebiet: Zuhören und Sprechen
 
@@ -66610,7 +66625,7 @@ Medientheorie
 sich sowohl konkret als auch theoretisch und kritisch
 mit unterschiedlichen Medien auseinandersetzen.
 
-69
+67
 
 3. Klasse
 1. Lerngebiet: Lesen
@@ -66703,7 +66718,7 @@ Schreibprozess
 
 das eigene Schreiben wirkungsorientiert überarbeiten.
 
-70
+68
 
 3. Lerngebiet: Zuhören und Sprechen
 
@@ -66763,7 +66778,7 @@ Diachrone Sprachwissenschaft
 Wandel und Kontinuität der Sprache an ausgewählten
 Beispielen erläutern.
 
-71
+69
 
 4. Klasse
 1. Lerngebiet: Lesen
@@ -66843,7 +66858,7 @@ Schreibprozess
 das eigene Schreiben reflektieren (Stärken,
 Schwächen, Fortschritte).
 
-72
+70
 
 3. Lerngebiet: Zuhören und Sprechen
 
@@ -66906,7 +66921,7 @@ Medientheorie
 spezifische Leistungen und gesellschaftliche
 Implikationen von Medien beurteilen.
 
-73
+71
 
 Grundlagenfach Englisch
 
@@ -66949,7 +66964,7 @@ Sprachkompetenz
 Englisch und Deutsch erkennen und für das eigene Lernen nutzbar machen
 — Kreativ mit Sprache umgehen
 
-74
+72
 
 Interesse
 — Interesse entwickeln für literarische, kulturelle und geschichtliche Aspekte der anglophonen Welt
@@ -66969,7 +66984,7 @@ Musische Fächer: z. B. Jazz, zeitgenössische Kunst, Werbung
 Naturwissenschaften und Mathematik: Fachliteratur, Umweltproblematik, Science Fiction
 Philosophie und Religion: Ethik, Weltbilder, Utopien
 
-75
+73
 
 3. Klassen und Lehrpläne
 
@@ -67071,7 +67086,7 @@ Themen beteiligen.
 
 ein ihnen geläufiges Thema mündlich präsentieren und
 
-76
+74
 
 auf Fragen eingehen (z. B. über Hobby, Familie,
 persönliche Erlebnisse).
@@ -67152,7 +67167,7 @@ englischsprachigen Welt verstehen, zusammenfassen
 und kommentieren (z. B. festivals, traditions, school
 systems).
 
-77
+75
 
 2. Klasse
 1. Lerngebiet: Sprache und Sprachreflexion
@@ -67261,7 +67276,7 @@ längere einfache literarische Werke verstehen.
 
 bekannte Wörter, Ausdrücke und Strukturen korrekt
 
-78
+76
 
 anwenden.
 —
@@ -67317,7 +67332,7 @@ Nordirlandkonflikt, Apartheid).
 
 ihre eigenen Wertvorstellungen reflektieren.
 
-79
+77
 
 3. Klasse
 1. Lerngebiet: Sprache und Sprachreflexion
@@ -67425,7 +67440,7 @@ aktuelle Medienbeiträge verstehen, auf der Grundlage
 vorgegebener Kriterien analysieren und kritisch
 reflektieren (z. B. Zeitungsartikel, Reportagen,
 
-80
+78
 
 Interviews).
 —
@@ -67511,7 +67526,7 @@ soziokulturellen und historischen Kontext verstehen
 und kritisch reflektieren (z. B. American elections,
 current affairs, global issues).
 
-81
+79
 
 4. Klasse
 1. Lerngebiet: Sprache und Sprachreflexion
@@ -67610,7 +67625,7 @@ ihre Gedanken und Meinungen präzise ausdrücken und
 in Diskussionen eigene Beiträge mit anderen
 verknüpfen.
 
-82
+80
 
 —
 
@@ -67729,7 +67744,7 @@ verstehen.
 englischsprachige Beiträge (Fernsehen, Radio,
 Printmedien, Film) sowie literarische Texte im
 
-83
+81
 
 soziokulturellen und historischen Kontext verstehen
 und kritisch reflektieren.
@@ -67740,7 +67755,7 @@ Sachtexte, Filme) kritisch mit der englischsprachigen
 Welt auseinandersetzen (z. B. current affairs, native
 populations, colonialism).
 
-84
+82
 
 Grundlagenfach Französisch
 
@@ -67782,7 +67797,7 @@ Sozialkompetenz
 Sprachkompetenz
 — Sich in einer Fremdsprache ausdrücken und verständigen
 — Die Sprach- und Fremdsprachkompetenz kontinuierlich erweitern
-85
+83
 
 — Ein Sprachbewusstsein entwickeln
 — Ein vergleichendes Sprachdenken aufbauen
@@ -67814,7 +67829,7 @@ Geografie: Industrialisierung, Kolonialismus, Maghreb, Immigration
 Philosophie: Französischsprachige Philosophen, Ideengeschichte, Aufklärung,
 Existentialismus
 
-86
+84
 
 Psychologie: Psychologische Interpretation von literarischen Texten, Sprache und ihre
 Wirkung
@@ -67829,7 +67844,7 @@ Phänomene in literarischen Texten
 Literarisches Schreiben: Erzählsituationen, narrative und dramaturgische Struktur, Rhetorik,
 literarische Gattungen, kreativer Umgang mit Sprache
 
-87
+85
 
 3. Klassen und Lehrpläne
 
@@ -67936,7 +67951,7 @@ Standardsprache (z. B. Alltagsgespräch,
 
 eines Redebeitrags identifizieren.
 
-88
+86
 
 Diskussionen, didaktisierte
 Hörverständnisübungen, didaktisierte Fernsehund Radiosendungen, Film, Podcasts)
@@ -68091,7 +68106,7 @@ wiedergeben.
 bzw. der Francophonie (z. B. Regionen und ihre
 Besonderheiten, die Lebenswirklichkeit
 
-89
+87
 
 französischsprachiger Jugendlicher)
 —
@@ -68105,7 +68120,7 @@ ausgewählte Gegenstände erarbeiten und verstehen.
 Chansons, la B.D., Filme, Medientexte, Radio,
 Fernsehen und Internet, Werbespots, Musikclips)
 
-90
+88
 
 2. Klasse
 1. Lerngebiet: Sprache und Sprachreflexion
@@ -68216,7 +68231,7 @@ Diskussionen, Debatte)
 
 Lesen
 
-91
+89
 
 —
 
@@ -68358,7 +68373,7 @@ Gesellschaft, Immigration, Maghreb; Filme,
 Chansons, Medientexte, Radio, Fernsehen und
 Internet, Werbespots, Musikclips)
 
-92
+90
 
 3. Klasse
 1. Lerngebiet: Sprache und Sprachreflexion
@@ -68478,7 +68493,7 @@ Nachrichten, Reportagen, Diskussionen, Fernsehund Radiosendungen, Podcasts)
 
 Verstehensstrategien
 
-93
+91
 
 —
 
@@ -68632,7 +68647,7 @@ Texte literaturgeschichtlich grob einordnen.
 Jahrhundert mittleren Schwierigkeitsgrades (z. B.
 Molière, Maupassant, Ramuz, Camus, le théâtre
 
-94
+92
 
 absurde, le roman moderne)
 —
@@ -68670,7 +68685,7 @@ Maghreb, Immigration, Banlieue, Absolutismus,
 Zweiter Weltkrieg; Chansons, Filme, Medientexte,
 Radio, Fernsehen und Internet, Poetry Slam)
 
-95
+93
 
 4. Klasse
 1. Lerngebiet: Sprache und Sprachreflexion
@@ -68790,7 +68805,7 @@ längere Redebeiträge möglichst frei leisten.
 
 Lesen
 
-96
+94
 
 —
 
@@ -68923,14 +68938,14 @@ Aktualität, gesellschaftliche Debatten,
 Immigration, Banlieue, geschichtliche Ereignisse
 vergangener Jahrhunderte wie Französische
 
-97
+95
 
 Revolution und Zweiter Weltkrieg,
 Jugendkultur; Chansons, Filme, Medientexte und
 Sachtexte, Radio, Fernsehen und Internet, Poetry
 Slam)
 
-98
+96
 
 Schwerpunktfach Französisch
 
@@ -69025,7 +69040,7 @@ Umgang mit Wörterbüchern
 
 mit Hilfe von ein- oder zweisprachigen Wörterbüchern
 
-99
+97
 
 unbekannte Wörter erschliessen.
 —
@@ -69182,7 +69197,7 @@ Schreiben
 
 Längere Texte
 
-100
+98
 
 weitgehend korrekt schreiben.
 —
@@ -69304,7 +69319,7 @@ politische und gesellschaftliche Debatten;
 Chansons, Filme, Medientexte und Sachtexte,
 Radio, Fernsehen und Internet, Poetry Slam)
 
-101
+99
 
 – Film (optional)
 – Filmsprache (z. B. Perspektive)
@@ -69333,7 +69348,7 @@ beschreiben.
 den literarischen Originaltext und seine Inszenierung
 vergleichen und allfällige Unterschiede interpretieren.
 
-102
+100
 
 4. Klasse
 1. Lerngebiet: Sprache und Sprachreflexion
@@ -69462,7 +69477,7 @@ ihre Redebeiträge rhetorisch ausgestalten.
 auch komplexere Argumentation differenziert und
 verständlich darbieten.
 
-103
+101
 
 —
 
@@ -69617,7 +69632,7 @@ e
 
 XIX siècle, Breton et le surréalisme, Beckett et le
 
-104
+102
 
 théâtre moderne, la littérature contemporaine;
 Tradition und Avantgarde; Moderne und
@@ -69683,7 +69698,7 @@ die Inszenierung eines Theaterstücks als
 dramaturgisch durchdachtes Konstrukt erkennen und
 kritisch reflektieren.
 
-105
+103
 
 Grundlagenfach Geografie
 
@@ -69724,7 +69739,7 @@ Sozialkompetenz
 Methodenkompetenz
 — Kartografische und andere raumbezogene Daten lesen, interpretieren und bewerten
 
-106
+104
 
 Analytische Fähigkeit
 — Zusammenhänge analysieren und damit Entscheidungen begründen
@@ -69785,7 +69800,7 @@ den Kreislauf der Gesteine erklären.
 
 die plattentektonischen Prozesse nachvollziehen und
 
-107
+105
 
 den Zusammenhang mit Gebirgsbildung, Vulkanismus
 und Erdbeben verstehen und erklären.
@@ -69861,7 +69876,7 @@ beiziehen, sie analysieren, interpretieren und in
 adäquater Form (z. B. Karten, Texte, Grafiken)
 darstellen.
 
-108
+106
 
 2. Klasse
 1. Lerngebiet: Humangeografie
@@ -69953,7 +69968,7 @@ die Handlungsweisen von Ländern, Unternehmen und
 internationalen Organisationen auf globaler Ebene
 beschreiben.
 
-109
+107
 
 2. Lerngebiet: Schnittfelder von physischer Geografie und Humangeografie
 
@@ -70031,7 +70046,7 @@ Texte, Grafiken, GIS) darstellen.
 exemplarisch einfache Methoden der geografischen
 Feldforschung anwenden.
 
-110
+108
 
 3. Klasse
 1. Lerngebiet: Humangeografie
@@ -70089,7 +70104,7 @@ Fragen beiziehen, sie analysieren, interpretieren und in
 adäquater Form (z. B. Karten, Texte, Grafiken)
 darstellen.
 
-111
+109
 
 Ergänzungsfach Geografie
 
@@ -70156,7 +70171,7 @@ einschätzen und beurteilen.
 in Zusammenhängen denken sowie Typen und Modelle
 bilden und damit argumentieren.
 
-112
+110
 
 —
 
@@ -70241,7 +70256,1065 @@ erheben und analysieren.
 den Gehalt von Aussagen und Argumenten kritisch
 beurteilen.
 
+111
+
+Grundlagenfach Geschichte
+
+1. Stundendotation
+
+Klasse
+
+1
+
+2
+
+3
+
+4
+
+Wochenstunden
+
+2
+
+2
+
+2
+
+2
+
+2. Didaktische Konzeption
+
+Überfachliche Kompetenzen
+Das Grundlagenfach Geschichte fördert besonders
+
+Reflexive Fähigkeit
+— Die politischen, wirtschaftlichen, sozialen und kulturellen Gegebenheiten unserer Gegenwart als
+Folge einer geschichtlichen Entwicklung verstehen
+— Die wissenschaftliche Befragung und Deutung der Vergangenheit an Beispielen nachvollziehen
+und kritisch beurteilen
+— Die Wandelbarkeit historischer Begriffe erkennen und deuten
+
+Sozialkompetenz
+— Verantwortung für das eigene Handeln übernehmen
+— Differenzierungsvermögen und Respekt gegenüber anderen Kulturen beweisen
+— Ein ethisches Urteilsvermögen gegenüber allen Formen von Machtausübung entwickeln
+
+112
+
+Sprachkompetenz
+— Komplexe Sachverhalte mit einer fachspezifischen Terminologie beschreiben und darstellen
+— Ein kritisches Bewusstsein dafür entwickeln, dass Sprache und Begriffe manipulativ verwendet
+werden können
+
+IKT- und Medienkompetenz
+— Eigenständige Recherchen durchführen und Informationen kritisch beurteilen
+
+Interesse
+— Bereitschaft zeigen, die Weiterentwicklung von Staat und Gesellschaft aktiv mitzugestalten
+
+Querverbindung zu anderen Fächern
+Jeder gymnasiale Lerninhalt weist eine historische Dimension auf. Verweise und Inhalte befassen sich
+mit Stoff aus den folgenden Fächern:
+Alte Sprachen: kulturgeschichtliche Aspekte der Antike
+Philosophie: kulturelle Wurzeln europäischen und aussereuropäischen Denkens sowie
+Politische Philosophie
+Religion: Weltreligionen im Vergleich
+Moderne Sprachen: Verständnis der Literatur in ihrem zeitgenössischen Kontext, historischer
+Zugang zu Sprache und Kultur
+Geografie: naturräumliche Voraussetzungen für die geschichtliche Entwicklung, historische
+Einflüsse auf gesellschaftliche Entwicklungen
+Wirtschaft und Recht: Einflüsse wirtschaftlicher und rechtlicher Entwicklungen auf die
+politische und soziale Entwicklung
+Musische Fächer: Kunst und Kultur verschiedener Epochen
+Naturwissenschaften: Wesen und Bedeutung der Naturwissenschaften für die Entwicklung der
+menschlichen Gesellschaften in historischer Perspektive
+Biologie: menschliches Verhalten, Sozialdarwinismus
+
 113
+
+3. Klassen und Lehrpläne
+
+1. Klasse
+1. Lerngebiet: Umgang mit Materialien
+
+Grobinhalte
+
+fachliche Kompetenzen
+(Die Schülerinnen und Schüler können)
+
+—
+
+Klassifizierung, Analyse und Interpretation von
+
+—
+
+Materialien sowie Umgang mit Informationen
+
+den Unterschied zwischen Quellen und Darstellungen
+erläutern.
+
+—
+
+die Absicht des Verfassers/der Verfasserin kritisch
+hinterfragen.
+
+—
+
+aus vorgegebenen Fragestellungen historisch
+relevante Schlüsse ziehen.
+
+—
+
+aus Materialien die zentralen Informationen
+herauslesen und nach Prioritäten ordnen.
+
+2. Lerngebiet: Fakten und Zusammenhänge
+
+Grobinhalte
+
+fachliche Kompetenzen
+(Die Schülerinnen und Schüler können)
+
+—
+
+Frühe Hochkulturen (an einem Beispiel: Nil,
+
+—
+
+Mesopotamien, Indus oder Huangho)
+
+Einsicht gewinnen in die grundlegenden
+gesellschaftlichen Ordnungsprinzipien und
+Machtstrukturen sowie Wirtschaftsordnungen.
+
+—
+
+die Bedeutung des Naturraumes für die Entstehung
+früher Hochkulturen erkennen.
+
+—
+
+Antike
+
+—
+
+die Bedeutung der Antike für die abendländische
+Geschichte darlegen.
+
+—
+
+an exemplarischen Beispielen aufzeigen, wie das
+Denken und Handeln in der Antike bis in die Gegenwart
+weiterwirkt.
+
+—
+
+die Bedeutung der Antike für die abendländische
+Geschichte darlegen.
+
+—
+
+Aussereuropäischer Kulturbereich (an einem Beispiel
+
+—
+
+an exemplarischen Beispielen aufzeigen, wie das
+
+eines Längsschnitts: China / Japan, Afrika, Inka /
+
+Denken und Handeln in der Antike bis in die Gegenwart
+
+Azteken / Maya, Judentum / Islam)
+
+weiterwirkt.
+
+114
+
+—
+
+die Ungleichzeitigkeit historischer Entwicklungen
+erkennen.
+
+—
+
+ihre Wahrnehmung schärfen für Blüte- und
+Krisenphasen einzelner Kulturbereiche.
+
+—
+
+Politische und staatskundliche Aktualität (Schweiz,
+
+—
+
+Europa, Welt)
+
+befassen sich mit aktuellen Zeitfragen und werden an
+die Mediennutzung herangeführt.
+
+—
+
+erkennen den Wert einer gewissen Weltläufigkeit und
+die Verschränkung der drei genannten geographischen
+Kreise.
+
+3. Lerngebiet: Nachdenken über Geschichte
+
+Grobinhalte
+
+fachliche Kompetenzen
+(Die Schülerinnen und Schüler können)
+
+—
+
+Funktionsweise der Geschichtswissenschaft
+
+—
+
+die grundsätzliche Funktionsweise der
+Geschichtswissenschaft erklären.
+
+—
+
+Wirkungsweisen der Vergangenheitsdeutung
+
+—
+
+(Geschichtsbild)
+—
+
+Methodische Zugänge der Geschichtswissenschaft
+
+aufzeigen, wie das Geschichtsbild einer Epoche deren
+Kultur prägt.
+
+—
+
+den grundsätzlichen Unterschied zwischen Ereignisund Strukturgeschichte darlegen.
+
+115
+
+2. Klasse
+1. Lerngebiet: Umgang mit Materialien
+
+Grobinhalte
+
+fachliche Kompetenzen
+(Die Schülerinnen und Schüler können)
+
+—
+
+Klassifizierung, Analyse und Interpretation von
+
+—
+
+Materialien
+
+die Quellengattungen nennen und deren
+Hauptmerkmale im Hinblick auf die Quellenkritik und
+Quelleninterpretation erläutern.
+
+—
+
+die Absicht und den Informationsstand des
+Verfassers/der Verfasserin von Quellen kritisch
+hinterfragen.
+
+—
+
+aus vorgegebenen Fragestellungen Schlüsse ziehen
+und unter Anleitung Bezüge zu anderen historischen
+Themen herstellen.
+
+—
+
+Umgang mit Information
+
+—
+
+aus Materialien die zentralen Informationen
+herauslesen und deren Informationsgehalt beurteilen.
+
+2. Lerngebiet: Fakten und Zusammenhänge
+
+Grobinhalte
+
+fachliche Kompetenzen
+(Die Schülerinnen und Schüler können)
+
+—
+
+Mittelalter
+
+—
+
+die für die Gegenwart besonders relevanten
+politischen, kulturellen gesellschaftlichen und
+wirtschaftlichen Entwicklungen des Mittelalters
+darlegen.
+
+—
+
+Frühe Neuzeit
+
+—
+
+die für die Gegenwart besonders relevanten
+politischen, kulturellen gesellschaftlichen und
+wirtschaftlichen Entwicklungen der Frühen Neuzeit
+darlegen.
+
+—
+
+die Grundlagen des Denksystems der «Aufklärung»
+erläutern.
+
+—
+
+zentrale Errungenschaften der «Aufklärung» darstellen
+und hinsichtlich der Chancen und Gefahren
+diskutieren.
+
+—
+
+Bürgerliche Revolutionen
+
+—
+
+Ursachen, Ablauf und Folgen der bürgerlichen
+Revolutionen erläutern.
+
+—
+
+Politische und staatskundliche Aktualität (Schweiz,
+
+—
+
+sich mit aktuellen Zeitfragen und werden an die
+
+116
+
+Europa, Welt)
+
+Mediennutzung befassen.
+—
+
+den Wert einer gewissen Weltläufigkeit und die
+Verschränkung der drei genannten geographischen
+Kreise erkennen. > ist gleich wie im ersten Jahr:
+Vorschlag: beim zweiten Mal, also hier, anderes Verb:
+etwa: wertschätzen; anerkennen; analysieren ??
+
+3. Lerngebiet: Nachdenken über Geschichte
+
+Grobinhalte
+
+fachliche Kompetenzen
+(Die Schülerinnen und Schüler können)
+
+—
+
+Möglichkeiten und Grenzen der
+
+—
+
+Geschichtswissenschaft
+—
+
+Wirkungsweisen der Vergangenheitsdeutung
+
+erläutern, wie die Quellenlage die Möglichkeiten und
+Grenzen der Geschichtswissenschaft beeinflusst.
+
+—
+
+(Geschichtsbild)
+
+darlegen, wie die Deutung der Vergangenheit gezielt
+für gesellschaftliche und politische Zwecke eingesetzt
+werden kann.
+
+—
+
+Methodische Zugänge der Geschichtswissenschaft
+
+—
+
+die Besonderheiten der Ereignis-, Struktur-,
+Wirtschafts- und Sozialgeschichte erläutern.
+
+117
+
+3. Klasse
+1. Lerngebiet: Umgang mit Materialien
+
+Grobinhalte
+
+fachliche Kompetenzen
+(Die Schülerinnen und Schüler können)
+
+—
+
+Klassifizierung, Analyse und Interpretation von
+
+—
+
+Materialien
+
+Materialien (Quellen, Darstellungen,
+nichtwissenschaftliche Annäherungen an die
+Geschichte wie Belletristik oder Filme > hier entweder:
+literarische Texte und Filme oder Belletristik und Film)
+einordnen und deren Besonderheiten im Hinblick auf
+deren Interpretation erläutern. > zwei Mal „deren“ sehr
+unschön; Vorschlag: zweites Mal „die“
+
+—
+
+die Absicht, den Informationsstand und die Ideologie
+des Verfassers/der Verfasserin von Materialien kritisch
+hinterfragen.
+
+—
+
+aus vorgegebenen Fragestellungen Schlüsse ziehen
+und selbstständig Bezüge zu anderen historischen
+Themen herstellen.
+
+—
+
+Informationen finden
+
+—
+
+selbstständig Materialien finden und deren
+Informationsgehalt beurteilen.
+
+2. Lerngebiet: Fakten und Zusammenhänge
+
+Grobinhalte
+
+fachliche Kompetenzen
+(Die Schülerinnen und Schüler können)
+
+—
+
+Industrialisierung
+
+—
+
+—
+
+Nationalstaatenbildung
+
+—
+
+die Voraussetzungen, den Ablauf und die
+Auswirkungen der Industrialisierung darlegen.
+Auswirkungen der Nationalstaatenbildung auf das
+gesamteuropäische Staatssystem analysieren.
+
+—
+
+Imperialismus
+
+—
+
+Ursachen, Wesen und Auswirkungen des
+Imperialismus sowie die Probleme des
+Aufeinanderprallens von unterschiedlichen Kulturen
+diskutieren.
+
+—
+
+Erster Weltkrieg
+
+—
+
+—
+
+Schweizer Geschichte und politische Bildung
+
+—
+
+Ursachen, Auslöser, Merkmale, Verlauf und Folgen des
+Ersten Weltkriegs erklären.
+den Weg zur Gründung der modernen Schweiz 1848
+analysieren.
+
+118
+
+—
+
+die Herausforderungen der modernen Schweiz in der
+Vergangenheit diskutieren.
+
+—
+
+die zentralen Grundvoraussetzungen einer Demokratie
+am Beispiel der Schweiz erläutern und ihre eigene
+Rolle darin reflektieren.
+
+—
+
+aktuelle politische Herausforderungen analysieren,
+Lösungswege erarbeiten und diese beurteilen.
+
+—
+
+Politische und staatskundliche Aktualität (Schweiz,
+
+—
+
+Europa, Welt)
+
+befassen sich mit aktuellen Zeitfragen und werden an
+die Mediennutzung herangeführt. > geht vom
+Einleitungssatz her nicht: Vorschlag: zwei Punkte
+daraus machen: „aktuelle Zeitfragen diskutieren“ und
+„Medien gezielt zur Vertiefung des historischen
+Wissens nutzen“
+
+—
+
+erkennen den Wert einer gewissen Weltläufigkeit und
+die Verschränkung der drei genannten geographischen
+Kreise. > erneut gleich wie oben
+
+3. Lerngebiet: Nachdenken über Geschichte
+
+Grobinhalte
+
+fachliche Kompetenzen
+(Die Schülerinnen und Schüler können)
+
+—
+
+Möglichkeiten und Grenzen der
+
+—
+
+Geschichtswissenschaft
+
+erläutern, wie die Quellenlage sowie die Zeit- und
+Kulturgebundenheit der Historiker/innen die
+Möglichkeiten und Grenzen der
+Geschichtswissenschaft beeinflussen.
+
+—
+
+Wirkungsweisen der Vergangenheitsdeutung
+
+—
+
+(Geschichtsbild)
+
+darlegen, wie die Deutung der Vergangenheit den
+impliziten Rahmen für politische und gesellschaftliche
+Prozesse bildet.
+
+—
+
+Methodische Zugänge der Geschichtswissenschaft
+
+—
+
+die Besonderheiten und die Bedeutung der
+Geschlechter-, Umwelt-, und Migrationsgeschichte
+erläutern.
+
+119
+
+4. Klasse
+1. Lerngebiet: Umgang mit Materialien
+
+Grobinhalte
+
+fachliche Kompetenzen
+(Die Schülerinnen und Schüler können)
+
+—
+
+Klassifizierung, Analyse und Interpretation von
+
+—
+
+Materialien
+
+Materialien (Quellen, Darstellungen,
+nichtwissenschaftliche Annäherungen an die
+Geschichte wie Belletristik oder Filme > wie oben,
+übernehmen) einordnen und deren Einfluss auf das
+eigene Geschichtsbild reflektieren.
+
+—
+
+die Absicht, den Informationsstand, die Ideologie und
+den Bildungsstand des Verfassers/der Verfasserin von
+Materialien kritisch hinterfragen.
+
+—
+
+selbstständig Fragestellungen entwickeln und Bezüge
+zum historischen Kontexten herstellen.
+
+—
+
+Informationen finden
+
+—
+
+selbstständig Materialien finden, deren
+Informationsgehalt beurteilen und anhand eigener
+Fragestellungen bearbeiten.
+
+2. Lerngebiet: Fakten und Zusammenhänge
+
+Grobinhalte
+
+fachliche Kompetenzen
+(Die Schülerinnen und Schüler können)
+
+—
+
+Zwischenkriegszeit und Zweiter Weltkrieg
+
+—
+
+die ideologischen, politischen und gesellschaftlichen
+Wurzeln des Totalitarismus darlegen.
+
+—
+
+Merkmale, Wirkungsweisen und Folgen totalitärer
+Systeme erläutern.
+
+—
+
+Voraussetzungen, Ablauf und Bedeutung der Shoa
+beurteilen.
+
+—
+
+Nachkriegsgeschichte (seit 1945)
+
+—
+
+die wichtigsten Strukturen, Prozesse und Akteure der
+Weltpolitik ab 1945 analysieren.
+
+—
+
+zentrale globale Herausforderungen analysieren,
+Lösungswege erarbeiten und diese beurteilen.
+
+—
+
+Kalter Krieg
+
+—
+
+die zentralen Ereignisse, Strukturen und Ideologien
+des Kalten Krieges darlegen.
+
+—
+
+Hintergründe des Zusammenbruchs des Ostblocks
+analysieren.
+
+120
+
+—
+
+Längsschnitt von aussereuropäischen Regionen
+
+—
+
+die zentralen Elemente und Grundstrukturen der
+betreffenden Kultur beschreiben.
+
+—
+
+Ursachen, Verlauf und Folgen der wichtigsten
+Entwicklungsphasen erläutern.
+
+—
+
+aktuelle Herausforderungen der Region analysieren
+und Lösungsansätze diskutieren.
+
+—
+
+Aktuelle Konflikte
+
+—
+
+die historischen Hintergründe des Konflikts darlegen.
+
+—
+
+den Ablauf und die Merkmale des Konflikts erläutern.
+
+—
+
+die aktuelle Situation erörtern und Chancen, Gefahren
+und Dilemmata analysieren.
+
+—
+
+Europäische Integration
+
+—
+
+Perspektiven für die Konfliktlösung erarbeiten.
+
+—
+
+die wichtigsten Prozesse und Strukturen der
+europäischen Integration darlegen.
+
+—
+
+aktuelle Herausforderungen der Europäischen Union
+beurteilen und Lösungsansätze diskutieren.
+
+—
+
+die Bedeutung der Europäischen Union für Europa
+beurteilen.
+
+—
+
+Politische und staatskundliche Aktualität (Schweiz,
+
+—
+
+Europa, Welt)
+
+sich mit aktuellen Zeitfragen und werden an die
+Mediennutzung befassen.
+
+—
+
+den Wert einer gewissen Weltläufigkeit und die
+Verschränkung der drei genannten geographischen
+Kreise erkennen. > wie oben
+
+3. Lerngebiet: Nachdenken über Geschichte
+
+Grobinhalte
+
+fachliche Kompetenzen
+(Die Schülerinnen und Schüler können)
+
+—
+
+Möglichkeiten und Grenzen der
+
+—
+
+Geschichtswissenschaft
+
+erläutern, wie die Quellenlage, die Zeit- und
+Kulturgebundenheit der Historiker/innen sowie die
+beschränkte Kapazität des Menschen, Informationen
+zu bewältigen, die Möglichkeiten und Grenzen der
+Geschichtswissenschaft beeinflusst.
+
+—
+
+Wirkungsweisen der Vergangenheitsdeutung
+
+—
+
+die Eckwerte der eigenen Deutung der Vergangenheit
+reflektieren.
+
+—
+
+Methodische Zugänge der Geschichtswissenschaft
+
+—
+
+die Gegenwart aus verschiedenen (z.B. ereignis-,
+wirtschafts-, kultur-, umwelt- oder
+geschlechtergeschichtlicher) Perspektive befragen.
+
+121
+
+Ergänzungsfach Geschichte
+
+1. Stundendotation
+
+Klasse
+
+1
+
+2
+
+3
+
+4
+
+Wochenstunden
+
+–
+
+–
+
+–
+
+4
+
+2. Didaktische Konzeption
+
+Überfachliche Kompetenzen
+Das Ergänzungsfach Geschichte fördert besonders
+
+Reflexive Fähigkeit
+— Wertende Aussagen differenziert diskutieren und kritisch beurteilen
+— Gegenwärtige Ereignisse, Prozesse und Strukturen als Resultat komplexer historischer Vorgänge
+begreifen
+
+Sprachkompetenz
+— Eine Vertrautheit mit dem wissenschaftlichen Vokabular und Diskurs entwickeln
+
+IKT- und Medienkompetenz
+— Daten und Informationen eigenständig sammeln, verarbeiten und deuten
+
+122
+
+Querverbindung zu anderen Fächern
+Die Querverbindungen des Ergänzungsfachs Geschichte decken sich mit jenen des Grundlagenfachs.
+Grundsätzlich berührt das Fach Geschichte inhaltlich wie methodisch viele gymnasiale Lernbereiche.
+
+3. Lehrplan
+
+4. Klasse
+1. Lerngebiet: Umgang mit Materialien
+
+Grobinhalte zur Auswahl
+
+fachliche Kompetenzen
+(Die Schülerinnen und Schüler können)
+
+—
+
+Umgang mit verschiedenen Quellengattungen (z. B.
+
+—
+
+das Aussagepotential von historischen Materialien
+
+materielle Überreste, Texte, (Auto)Biographien,
+
+einschätzen und dieses für eine historische
+
+Gemälde, Bilder, Fotografien, Karten, Film)
+
+Analyse korrekt bearbeiten.
+—
+
+historische Materialien (z.B. Archivquellen) auf
+eine eigene Fragestellung hin bearbeiten und die
+gezogenen Schlüsse reflektieren
+
+—
+
+erkennen, inwieweit zeitgeschichtliche Ereignisse
+Lebensläufe beeinflusst haben.
+
+—
+
+Umgang mit Geschichtsbildern
+
+—
+
+geschichtswissenschaftliche Debatten nachvollziehen.
+
+—
+
+Geschichtstheorien
+
+—
+
+den Entstehungsprozess der Geschichtsschreibung
+analysieren und das Gewicht der verschiedenen
+Einflüsse (politische Rahmenbedingungen, kulturelle
+Traditionen, wissenschaftliche Strömungen,
+Vorhandensein und Einsehbarkeit von Quellen)
+beurteilen.
+
+2. Lerngebiet: Macht und Herrschaft
+
+Grobinhalte zur Auswahl
+
+fachliche Kompetenzen
+(Die Schülerinnen und Schüler können)
+
+123
+
+—
+
+—
+
+Umgang mit verschiedenen Quellengattungen (z. B.
+
+—
+
+die komplexen Ursachen historischer und aktueller
+
+materielle Überreste, Texte, (Auto)Biographien,
+
+Entwicklungen erklären und deren
+
+Gemälde, Bilder, Fotografien, Karten, Film)
+
+Interdependenzen aufzeigen.
+
+Aktuelle Konflikte
+
+—
+
+die Eigenheiten nationaler und eventuell regionaler
+Entwicklungen erklären und deren Chancen,
+Gefahren und Dilemmata analysieren.
+
+—
+
+Globalisierung und neue Weltordnung
+
+—
+
+Aktuelle Schweizer Politik und Gesellschaft
+
+erläutern und Interdependenzen zwischen den
+
+—
+
+Aussereuropäische Geschichte (z.B. China, Indien,
+
+Bereichen Politik, Gesellschaft, Wirtschaft und
+
+—
+
+Lateinamerika, Afrika)
+
+die komplexen Folgen globaler Entwicklungen
+
+Kultur diskutieren.
+
+—
+
+Totalitäre Systeme
+
+—
+
+Internationale Organisationen und die
+
+geschichtsbildende Kräfte erkennen und an
+
+Herausforderungen des 21. Jahrhunderts
+
+Beispielen sichtbar machen.
+
+—
+
+—
+
+Aussenpolitik und humanitäre Tradition der
+
+—
+
+—
+
+die Kategorien und Macht und Herrschaft als
+
+den Einfluss von Weltanschauungen, Ideen und
+
+Schweiz (Konstanten und Diskontinuitäten)
+
+Ideologien auf die historischen Entwicklungen
+
+Protestbewegungen
+
+beurteilen.
+
+3. Lerngebiet: Kontinuität und Wandel
+
+Grobinhalte zur Auswahl
+
+fachliche Kompetenzen
+(Die Schülerinnen und Schüler können)
+
+—
+
+Geschichte der Menschenrechte und der Demokratie
+
+—
+
+Längsschnitt Orient – Okzident
+
+Prozesse beschreiben und ihre Auswirkungen
+
+—
+
+Entkolonialisierung und Neokolonialismus sowie
+
+erklären.
+
+Neoimperialismus
+
+—
+
+—
+
+Kräfte von Kontinuität und Wandel historischer
+
+die Bedeutung kultureller und sozioökonomischer
+
+—
+
+Freizeit, Bildung, Kultur und Sport
+
+Prägungen im historischen Prozess darlegen und
+
+—
+
+Armut und Wohlstand
+
+—
+
+Ernährungsgeschichte
+
+—
+
+Umwelt- und Klimageschichte
+
+kulturhistorische Fragestellung hin methodisch
+
+—
+
+Gesundheit und Krankheit
+
+korrekt bearbeiten, analysieren und beurteilen.
+
+—
+
+Gender
+
+beurteilen.
+—
+
+—
+
+Materialien auf eine spezifische historische oder
+
+Politische, soziale, wirtschaftliche und kulturelle
+Phänomene der Gegenwart auf ihre historische
+Entstehung untersuchen und ihre Bedeutung
+beurteilen.
+
+124
 
 Freifach Griechisch
 
@@ -70339,7 +71412,7 @@ inhaltlich erfassen und paraphrasieren.
 
 einen Lehrbuchtext mit Worthilfen und
 
-114
+125
 
 grammatikalischen Hinweisen übersetzen.
 —
@@ -70463,7 +71536,7 @@ Kultur erklären.
 wichtige Vorgänge und Personen der antiken
 griechischen Geschichte nennen.
 
-115
+126
 
 —
 
@@ -70481,7 +71554,7 @@ die Entwicklung der griechischen Schrift und die
 Weiterentwicklung zur lateinischen Schrift
 nachzeichnen.
 
-116
+127
 
 Grundlagenfach Griechisch
 
@@ -70525,7 +71598,7 @@ Sprachkompetenz
 — die Fertigkeit im Gebrauch einzelner Begriffe, um den Sinn eines ursprünglichen Ausdrucks
 passend wiederzugeben
 
-117
+128
 
 — den Nachvollzug der begrifflichen und formalen Weiterentwicklung einzelner Wörter und
 syntaktischer Phänomene
@@ -70544,7 +71617,7 @@ Philosophie: Weltverständnis, Naturphilosophie, Ethik
 Bildnerisches Gestalten: Kunstgeschichte, Motivgeschichte
 Musik: Motivgeschichte
 
-118
+129
 
 3. Klassen und Lehrpläne
 
@@ -70657,7 +71730,7 @@ Gesellschaftsgeschichte
 die verschiedenen Lebensumstände von der
 griechischen Frühzeit bis in die Spätantike
 
-119
+130
 
 unterscheiden.
 —
@@ -70680,7 +71753,7 @@ die Entwicklung der Philosophie von ihren
 Anfängen bis in die Spätantike in groben Zügen
 überblicken.
 
-120
+131
 
 4. Klasse
 1. Lerngebiet: Sprach- und Textarbeit
@@ -70791,7 +71864,7 @@ erkennen und deren Zweck erläutern.
 die Wiederaufnahme und Veränderung
 ursprünglicher Motive in verschiedenen Medien
 
-121
+132
 
 (Texten, Bildern, Skulpturen, Film, Musik)
 wiedererkennen und analysieren und dabei
@@ -70828,7 +71901,7 @@ verschiedene Texte und Bilder vergleichen und
 Unterschiede im religiösen und philosophischen
 Verständnis erfassen und beurteilen.
 
-122
+133
 
 Ergänzungsfach Informatik
 
@@ -70872,7 +71945,7 @@ Physik: Es kann untersucht werden, wie logische Schaltkreise aufgebaut sind und 
 verhalten. Weiter können wichtige physikalische Phänomene wie der freie Fall modelliert werden.
 Schliesslich sind Experimente mit magnetischen Graphen erhellend
 
-123
+134
 
 Biologie: In der Bioinformatik werden grosse Datenbestände nach spezifischen Gensequenzen
 durchsucht. Naheliegend sind auch Simulationen mit Räuber-Beute-Modellen oder Simulationen zur
@@ -70925,7 +71998,7 @@ einzelne Beispiele umsetzen.
 
 Berechenbarkeit, Komplexitätstheorie)
 
-124
+135
 
 —
 
@@ -71039,7 +72112,7 @@ Programmierstrukturen, Rekursion, SoftwareEngineering, Software-Architektur)
 ein gegebenes Programm verstehen, erweitern oder
 gegebene Programmteile vervollständigen.
 
-125
+136
 
 Grundkurs Informatik / ICT
 
@@ -71086,7 +72159,7 @@ ihre Möglichkeiten und Grenzen sind. Eine vertiefte Beschäftigung mit Algorith
 erhöht die Fähigkeit, komplexe Prozesse in Teilschritte zu zerlegen oder aus solchen aufzubauen, das
 planerische und strategische Denken in Fallunterscheidungen sowie das Optimieren von Prozessen.
 Es wird die Fähigkeit erhöht, einen Ausschnitt der Welt so darzustellen, dass er für einen Rechner
-126
+137
 
 «verständlich» – oder besser: verarbeitbar – wird; als Folge daraus wird auch besser verstanden, was
 Information überhaupt ist, zumal im Grundkurs wissenschaftliche Kategorien wie etwa
@@ -71122,7 +72195,7 @@ Die Sprache situationsgerecht und dem Medium angepasst bewusst anwenden
 Bildkompetenz
 Text und Bild zielgerichtet und in sinnvoller Verbindung einsetzen
 
-127
+138
 
 Querverbindung zu anderen Fächern
 
@@ -71161,7 +72234,7 @@ erstellen und darzustellen (inkl. Verzeichnisse, Paginierung), unterschiedliche 
 Tabellen-, Präsentations-, und Grafikprogramme) gezielt einzusetzen, verschiedene Browser den
 eigenen Bedürfnissen anzupassen und im World Wide Web gezielt nach Informationen zu suchen.
 
-128
+139
 
 3. Klassen und Lehrpläne
 
@@ -71232,7 +72305,7 @@ Schutzmassnahmen
 sich mit gezielten Massnahmen vor Malware und
 Phishing schützen.
 
-129
+140
 
 3. Lerngebiet: Internet
 
@@ -71337,7 +72410,7 @@ gezielt einsetzen.
 
 Präsentationsprogramme effizient und effektiv nutzen.
 
-130
+141
 
 —
 
@@ -71396,7 +72469,7 @@ Internet, Präsentation, Ausdruck) bearbeiten und in
 geeignete Formate (z. B. GIF, TIFF, JPG, PNG)
 abspeichern.
 
-131
+142
 
 1. Klasse (Teil Algorithmik und Programmieren)
 1. Lerngebiet: Endliche Automaten
@@ -71505,7 +72578,7 @@ Grenzen der Berechenbarkeit
 
 anhand von mindestens einem konkreten Problem
 
-132
+143
 
 aufzeigen und erklären, dass und weshalb es
 Probleme gibt, die algorithmisch nicht lösbar sind
@@ -71591,7 +72664,7 @@ die Programmiersprache benützen, um einfache
 und funktionstüchtige Programme selbstständig zu
 erstellen.
 
-133
+144
 
 Grundlagenfach Instrumentalunterricht /
 Sologesang
@@ -71634,7 +72707,7 @@ werden. Das Zusammenspiel mit anderen Schülerinnen und Schülern soll nach Mög
 und praktiziert werden, sei es durch Mitwirkung in einem unserer Instrumental-Ensembles oder durch
 Teilnahme an unserem Kammermusik- oder am Jazzlager.
 
-134
+145
 
 3. Klassen und Lehrpläne
 
@@ -71749,7 +72822,7 @@ Improvisation
 
 einfache Improvisationsaufgaben lösen.
 
-135
+146
 
 —
 
@@ -71812,7 +72885,7 @@ Instrumentenpflege
 
 ihr Instrument sachgerecht pflegen.
 
-136
+147
 
 2. Klasse
 1. Lerngebiet: Instrumentalspiel
@@ -71946,7 +73019,7 @@ Blatt spielen bzw. singen.
 
 Improvisationsaufgaben lösen.
 
-137
+148
 
 —
 
@@ -72037,7 +73110,7 @@ und anwenden.
 die einzelnen Teile ihres Instruments benennen und
 ihre Funktion erklären.
 
-138
+149
 
 3. Klasse
 1. Lerngebiet: Instrumentalspiel
@@ -72157,7 +73230,7 @@ Repertoireaufbau und -pflege
 
 ein erweitertes vorspielreifes Repertoire vorweisen.
 
-139
+150
 
 —
 
@@ -72277,7 +73350,7 @@ die geläufigsten instrumentenspezifischen
 Vortragsbezeichnungen und Fachtermini verstehen
 und anwenden.
 
-140
+151
 
 —
 
@@ -72289,7 +73362,7 @@ Grundlagen der Klangerzeugung
 physikalischen Grundlagen der Klangerzeugung
 ihres Instruments Auskunft geben.
 
-141
+152
 
 Schwerpunktfach Instrumentalunterricht /
 Sologesang
@@ -72374,7 +73447,7 @@ stilistische Kenntnisse bezüglich der für ihr Instrument
 
 Das Schwerpunkt ist kombiniert mit vier Lektionen Musik sowie einer Lektion Chor.
 
-142
+153
 
 wichtigsten Stile und Epochen ausweisen.
 —
@@ -72476,7 +73549,7 @@ Grobinhalte
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-143
+154
 
 —
 
@@ -72541,7 +73614,7 @@ musikalischen Gattungen benennen.
 sich über differenzierte Kenntnisse der
 Klangerzeugung auf ihrem Instrument ausweisen.
 
-144
+155
 
 4. Klasse
 1. Lerngebiet: Instrumentalspiel
@@ -72657,7 +73730,7 @@ Repertoireaufbau und -pflege
 
 ein erweitertes vorspielreifes Repertoire vorweisen.
 
-145
+156
 
 —
 
@@ -72775,7 +73848,7 @@ der Musikgeschichte benennen und die bedeutendsten
 Komponistinnen und Komponisten der richtigen
 Epoche zuordnen.
 
-146
+157
 
 —
 
@@ -72794,7 +73867,7 @@ musikalischen Gattungen benennen.
 sich über differenzierte Kenntnisse der
 Klangerzeugung auf ihrem Instrument ausweisen.
 
-147
+158
 
 Ergänzungsfach Instrumentalunterricht /
 Sologesang
@@ -72879,7 +73952,7 @@ interpretatorischen Parameter umsetzen.
 die von ihnen gespielte Musik mit persönlichem
 Ausdruck und Engagement interpretieren.
 
-148
+159
 
 —
 
@@ -72990,7 +74063,7 @@ Grobinhalte
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-149
+160
 
 —
 
@@ -73056,7 +74129,7 @@ Grundlagen der Klangerzeugung
 die für das Repertoire ihres Instruments wichtigsten
 musikalischen Grundlagen benennen.
 
-150
+161
 
 Grundlagenfach Italienisch
 
@@ -73098,7 +74171,7 @@ Sozialkompetenz
 — Gegenüber anderen Sprachen und Kulturen offen sein
 — Zur Zusammenarbeit im Team und zur Übernahme von Verantwortung bereit sein
 
-151
+162
 
 Sprachkompetenz
 — Sich in einer Fremdsprache ausdrücken und verständigen
@@ -73129,7 +74202,7 @@ relevante Themen (z. B. Jugend, Zweiter Weltkrieg, Industrialisierung, Emigratio
 Renaissance, Medici), Mehrsprachigkeit der Schweiz, Sprachvergleich (z. B. Vokabular, Etymologie,
 falsi amici, Syntax), Film
 
-152
+163
 
 Geschichte: Epochen und historische Ereignisse (z. B. Römer, Kaiser und Päpste, Italienische
 Einigung, Aufklärung, Weltkriege, Kolonialismus)
@@ -73152,7 +74225,7 @@ Sport: Vokabular des Körpers und der Spielregeln, Calcio (Sprache, Phänomenolo
 Literarisches Schreiben: Erzählsituationen, narrative und dramaturgische Struktur, Rhetorik,
 literarische Gattungen, kreativer Umgang mit Sprache
 
-153
+164
 
 3. Klassen und Lehrpläne
 
@@ -73237,7 +74310,7 @@ Vergleichende Sprachanalyse
 relevante Gemeinsamkeiten und Unterschiede
 zwischen Mutter- und Zielsprache erkennen.
 
-154
+165
 
 2. Lerngebiet: Kommunikation
 
@@ -73337,7 +74410,7 @@ elementare geografische Kenntnisse der
 Südschweiz und Italiens (z. B. Regionen,
 Provinzen, Städte, Flüsse) einsetzen.
 
-155
+166
 
 —
 
@@ -73351,7 +74424,7 @@ vertiefen.
 den Inhalt ausgewählter Canzoni und / oder
 Filmsequenzen verstehen.
 
-156
+167
 
 2. Klasse
 Niveau A1–A2
@@ -73465,7 +74538,7 @@ Unterrichtssprache)
 
 Sprechen (Rollenspiele, Unterrichtsgespräch,
 
-157
+168
 
 erste einfache Vorträge)
 
@@ -73553,7 +74626,7 @@ sich zu einigen bedeutenden Vertreterinnen oder
 Vertretern der italienischen Musik und des
 italienischen Films äussern.
 
-158
+169
 
 3. Klasse
 Niveau A2–B1
@@ -73671,7 +74744,7 @@ und nicht literarischen Themen)
 
 sich zu diversen Themen äussern.
 
-159
+170
 
 —
 
@@ -73760,7 +74833,7 @@ verstehen.
 sich zu medialen Beiträgen (z. B. Zeitungsartikeln,
 Canzoni, Filme) äussern und dazu Stellung nehmen.
 
-160
+171
 
 4. Klasse
 Niveau B1-B2
@@ -73888,7 +74961,7 @@ ausdrücken.
 
 ihre Meinung und Gefühle spontan und fliessend
 
-161
+172
 
 komplexere Vorträge zu literarischen und nicht
 literarischen Themen)
@@ -73998,7 +75071,7 @@ ihren Grundzügen charakterisieren.
 
 Mani pulite)
 
-162
+173
 
 Schwerpunktfach Italienisch
 
@@ -74077,7 +75150,7 @@ Stil und Register
 
 verschiedene Sprachebenen unterscheiden.
 
-163
+174
 
 —
 
@@ -74182,7 +75255,7 @@ Grobinhalte
 Fachliche Kompetenzen
 Die Schülerinnen und Schüler können
 
-164
+175
 
 —
 
@@ -74246,7 +75319,7 @@ die Bedeutung der italienischen Einwanderung und
 deren Auswirkungen auf die Schweizer Gesellschaft
 verstehen.
 
-165
+176
 
 4. Klasse
 Niveau B2
@@ -74371,7 +75444,7 @@ gefärbten Italienisch erkennen.
 
 aktiv an einem Gespräch unter Muttersprachigen
 
-166
+177
 
 anspruchsvollere Vorträge zu literarischen und
 nicht literarischen Themen)
@@ -74468,7 +75541,7 @@ Welt kompetent kontextualisieren und kritisch
 reflektieren (z. B. im Bereich Kunst, Architektur,
 Film, Musik).
 
-167
+178
 
 Schwerpunktfach Latein
 
@@ -74509,7 +75582,7 @@ Sprachkompetenz
 — Analytische Sprachbetrachtung nach Form und Funktion
 — Genauigkeit
 
-168
+179
 
 Interesse
 — Offenheit für die Ästhetik sprachlicher Ausdrucksmittel
@@ -74546,7 +75619,7 @@ von einem definierten Wortschatz, bestehend aus
 einem Grundwortschatz und einem während der
 Lektüre erarbeiteten Aufbauwortschatz, die deutschen Bedeutungen nennen.
 
-169
+180
 
 —
 
@@ -74666,7 +75739,7 @@ Archäologie
 
 idealerweise durch ein Studium vor Ort die
 
-170
+181
 
 wichtigsten archälogischen Erkenntnisse in
 Beziehung zu den literarischen Quellen setzen.
@@ -74761,7 +75834,7 @@ die Übernahme der epischen Tradition, die
 spezifische römische Ausprägung und die
 Nachwirkung auf die spätere Zeit aufzeigen.
 
-171
+182
 
 —
 
@@ -74824,7 +75897,7 @@ Tradition beschreiben.
 bei spezifischem Interesse theologisch-philosophische
 Grundfragen erörtern.
 
-172
+183
 
 Grundlagenfach Mathematik
 
@@ -74869,7 +75942,7 @@ Sozialkompetenz
 sie kritisch mit ihrem eigenen Denken. Es ist überdies ihr Anliegen, andere bei der Suche nach
 Einsicht und wichtigen Erkenntnissen tatkräftig zu unterstützen.
 
-173
+184
 
 Sprachkompetenz
 — Die Mathematik ist eine universelle, unzweideutige und streng formalisierte Sprache. Die
@@ -74902,7 +75975,7 @@ Klangsynthese, Kunst und Architektur, Darstellung räumlicher Objekte, Statistis
 Grammatiken, Logik und Philosophie, historisch-originale Begegnungen oder Algorithmen in
 den unterschiedlichsten Bereichen.
 
-174
+185
 
 3. Klassen und Lehrpläne
 
@@ -75008,7 +76081,7 @@ den Scheitelpunkt einer Parabel bestimmen.
 die Gleichungen verschobener, axial gestreckter und
 gespiegelter Parabeln aufstellen.
 
-175
+186
 
 3. Lerngebiet: Gleichungen
 
@@ -75115,7 +76188,7 @@ Streckung nennen.
 
 mit Hilfe von ähnlichen Dreiecken Beweise führen.
 
-176
+187
 
 2. Klasse
 1. Lerngebiet: Zahlen
@@ -75227,7 +76300,7 @@ Exponentialfunktion erkennen.
 die Graphen der trigonometrischen Funktionen
 beschreiben.
 
-177
+188
 
 3. Lerngebiet: Gleichungen
 
@@ -75306,7 +76379,7 @@ nach zwei vorgegebenen Richtungen zerlegen.
 das Skalarprodukt zweier Vektoren ausrechnen und
 zur Berechnung von Zwischenwinkeln einsetzen.
 
-178
+189
 
 3. Klasse
 1. Lerngebiet: Zahlen
@@ -75426,7 +76499,7 @@ Rechnen mit Ableitungen
 
 Ableitungen mit Hilfe von Differentialquotienten
 
-179
+190
 
 berechnen.
 —
@@ -75527,7 +76600,7 @@ beschreiben.
 Schnittpunkte und Schnittwinkel von Geraden und
 Ebenen berechnen.
 
-180
+191
 
 4. Klasse
 1. Lerngebiet: Analysis
@@ -75624,7 +76697,7 @@ von Elementen auf eine Anzahl von Plätzen angeordnet
 wird, mit oder ohne Berücksichtigung der Reihenfolge,
 mit oder ohne Wiederholung.
 
-181
+192
 
 —
 
@@ -75734,7 +76807,7 @@ Flächeninhalte von räumlichen Dreiecken berechnen.
 
 Rauminhalte von Tetraedern berechnen.
 
-182
+193
 
 Ergänzungsfach Anwendungen der Mathematik
 
@@ -75814,7 +76887,7 @@ Lineare Differentialgleichung erster Ordnung
 lineare Differentialgleichungen erster Ordnung mit
 konstanten Koeffizienten lösen.
 
-183
+194
 
 —
 
@@ -75911,7 +76984,7 @@ Affine Abbildungen
 Affinitäts-, Ähnlichkeits- und Kongruenzabbildungen
 mit Hilfe von Matrizen beschreiben.
 
-184
+195
 
 3. Lerngebiet: Komplexe Zahlen
 
@@ -75982,7 +77055,7 @@ Eulerformel
 komplexe Zahlen mit Hilfe der Euler'schen Zahl e
 darstellen.
 
-185
+196
 
 Grundlagenfach Musik
 
@@ -76025,7 +77098,7 @@ entwickeln
 
 Sozialkompetenz
 — Authentische soziale Erfahrungen durch praktische musikalische Arbeit in einer von virtuellen
-186
+197
 
 Medienwelten geprägten Gesellschaft mitgestalten
 — Ein gemeinsames Projekt mit anderen Menschen erarbeiten und erfolgreich abschliessen
@@ -76046,7 +77119,7 @@ Querverbindung zu anderen Fächern
 Aus den musikalischen Lerngebieten können sich Bezüge zu allen Fächern ergeben, wie z. B.
 Sprachen, bildnerisches Gestalten, Geschichte, Physik.
 
-187
+198
 
 3. Klassen und Lehrpläne
 
@@ -76135,7 +77208,7 @@ Musikwerke verschiedenen Musikarten zuordnen.
 stilistische Besonderheiten von Musikarten, Stilen,
 Gattungen und Epochen hörend nachvollziehen.
 
-188
+199
 
 2. Lerngebiet: Reflexion (Wissen, Nachdenken, Äussern)
 
@@ -76238,7 +77311,7 @@ ihr Bewusstsein für die Geschichtlichkeit der Dur-MollTonalität auf Epochen un
 schärfen und Beispiele mit nicht-dur-moll-tonalen
 Klanglichkeiten nachvollziehen.
 
-189
+200
 
 3. Lerngebiet: Reproduktion (Wiedergeben)
 
@@ -76328,7 +77401,7 @@ kurze rhythmische Verläufe und Pattern kreieren.
 einfache dur-moll-tonale melodische Verläufe
 entwerfen.
 
-190
+201
 
 2. Klasse
 1. Lerngebiet: Rezeption (Hören und Wahrnehmen)
@@ -76422,7 +77495,7 @@ Notentext erkennen.
 das Prinzip der Stufen- und Funktionstheorie
 nachvollziehen und auf die Hauptstufen I, IV und V
 
-191
+202
 
 bzw. auf die Funktionen Tonika, Dominante,
 Subdominante bezogen anwenden.
@@ -76513,7 +77586,7 @@ nutzen.
 
 Berücksichtigung verschiedener Musikarten erweitern.
 
-192
+203
 
 4. Lerngebiet: Produktion (Erfinden)
 
@@ -76614,7 +77687,7 @@ nachvollziehen.
 ihr aktives Hörrepertoire mit Aspekten aus
 «Klangerscheinungen» und «Formverläufe und
 
-193
+204
 
 Formmodelle» verknüpfen und erweitern.
 
@@ -76704,7 +77777,7 @@ Melodien selbstständig vom Blatt singen.
 auf der Basis von Kadenzmodellen oder Ostinati aus
 dem Stegreif Stimmverläufe mit melodischen und
 
-194
+205
 
 rhythmischen Varianten entwickeln.
 ⎯
@@ -76738,7 +77811,7 @@ unter Anwendung ihrer harmonischen Kenntnisse
 und z. B. mit Hilfe von Pattern einfache
 Liedbegleitungen oder Chorsätze schreiben.
 
-195
+206
 
 Schwerpunktfach Musik
 
@@ -76803,7 +77876,7 @@ Klangfarben verfeinern und Instrumente
 Die Stundendotation bezieht sich auf die Anzahl der Lektionen im Fach Musik. Die Schülerinnen und Schüler belegen
 zusätzlich eine Lektion Instrumentalunterricht sowie eine Lektion im Chor.
 
-196
+207
 
 differenziert sowohl einzeln als auch in den
 gängigsten Formationen hörend erkennen.
@@ -76896,7 +77969,7 @@ Formverläufe und Formmodelle
 
 auf ein angemessenes Repertoire an vertieft
 
-197
+208
 
 behandelten Lied- und Grossformen zurückgreifen
 und mit adäquater Fachterminologie deren
@@ -76992,7 +78065,7 @@ Formverläufe und Formmodelle
 einfache harmonische Verläufe stilgerecht
 aussetzen.
 
-198
+209
 
 ⎯
 
@@ -77076,7 +78149,7 @@ Kultur – mit vertiefter Betrachtung der vor-dur-molltonalen Epoche sowie von m
 Entwicklungen ab dem späten 19. Jahrhundert –
 zurückgreifen.
 
-199
+210
 
 2. Lerngebiet: Reflexion (Wissen, Nachdenken, Äussern)
 
@@ -77165,7 +78238,7 @@ komplexere rhythmische Verläufe sowohl
 nachklopfen als auch vom Blatt klopfen bzw. auf
 einem Instrumentarium umsetzen.
 
-200
+211
 
 ⎯
 
@@ -77231,7 +78304,7 @@ in Arrangements und kompositorischen Prozessen
 stilistische Eigenheiten neuerer Musik imitieren bzw.
 einfliessen lassen.
 
-201
+212
 
 Ergänzungsfach Musik
 
@@ -77300,7 +78373,7 @@ angemessener Anzahl und stilistischer Breite (auch mit
 
 Die Schülerinnen und Schüler belegen zusätzlich eine Lektion Instrumentalunterricht.
 
-202
+213
 
 Musik vor und nach der dur-moll-tonalen Epoche)
 erkennen und beschreiben.
@@ -77366,7 +78439,7 @@ einen angemessen anspruchsvollen Tonsatz im
 tonalen Bereich oder avancierte experimentelle
 Kompositionstechnik anwenden.
 
-203
+214
 
 Grundlagenfach Physik
 
@@ -77407,7 +78480,7 @@ Sprachkompetenz
 — Gesetze und Diagramme als Kommunikationsmittel sinnvoll einsetzen
 — Sich präzise in der Fachsprache ausdrücken
 
-204
+215
 
 IKT-Kompetenz, praktische Fähigkeit
 — Experimente planvoll aufbauen und durchführen
@@ -77424,7 +78497,7 @@ Geografie: z. B. Wetter, Klimaerwärmung, Strömung, Energie
 Sprachen: z. B. Biografien, Literatur mit physikalischem Inhalt
 Geschichte: z. B. Dampfmaschine, Erdöl, Kernenergie
 
-205
+216
 
 3. Klassen und Lehrpläne
 
@@ -77521,7 +78594,7 @@ Kräfte als Vektoren, Masse, Beschleunigung
 
 ein System wählen und die Kräfte einzeichnen.
 
-206
+217
 
 —
 
@@ -77581,7 +78654,7 @@ Wirkungsgrad
 
 den Wirkungsgrad einer Maschine ermitteln.
 
-207
+218
 
 3. Klasse
 1. Lerngebiet: Elektrizität
@@ -77676,7 +78749,7 @@ Anwendungen
 ausgewählte Zusammenhänge mathematisch
 formulieren.
 
-208
+219
 
 4. Klasse
 1. Lerngebiet: Magnetismus
@@ -77753,7 +78826,7 @@ die physikalischen Grundlagen für einen
 verantwortungsbewussten Umgang mit Ressourcen
 erläutern.
 
-209
+220
 
 3. Lerngebiet: Neuere Physik
 
@@ -77781,7 +78854,7 @@ Anwendungen
 
 ausgewählte Phänomene der neueren Physik erklären.
 
-210
+221
 
 Ergänzungsfach Physik
 
@@ -77863,7 +78936,7 @@ berechnen.
 Verfahren zum Lösen von Differenzialgleichungen
 anwenden.
 
-211
+222
 
 2. Lerngebiet: Mechanik
 
@@ -77959,7 +79032,7 @@ grundlegende Zusammenhänge mathematisch oder mit
 Worten formulieren.
 ausgewählte Anwendungen erklären.
 
-212
+223
 
 5. Lerngebiet: Wärmelehre
 
@@ -78038,7 +79111,7 @@ in Worten und mathematisch formulieren.
 
 ausgewählte Anwendungen erklären.
 
-213
+224
 
 Schwerpunktfach Physik und Anwendungen
 der Mathematik
@@ -78083,7 +79156,7 @@ Sozialkompetenz
 — Die Schülerinnen und Schüler gehen vorurteilslos auf Argumente anderer ein und kontrastieren
 sie kritisch mit ihrem eigenen Denken. Es ist überdies ihr Anliegen, andere bei der Suche nach
 Einsicht und wichtigen Erkenntnissen tatkräftig zu unterstützen.
-214
+225
 
 Sprachkompetenz
 — Die Mathematik ist eine universelle, unzweideutige und streng formalisierte Sprache. Die
@@ -78116,7 +79189,7 @@ Klangsynthese, Kunst und Architektur, Darstellung räumlicher Objekte, Statistis
 Grammatiken, Logik und Philosophie, historisch-originale Begegnungen oder Algorithmen in
 den unterschiedlichsten Bereichen.
 
-215
+226
 
 3. Klassen und Lehrpläne (Teilgebiet Physik)
 
@@ -78219,7 +79292,7 @@ Mathematik: die Auslenkung als
 Funktion der Zeit aus einer Differentialgleichung
 bestimmen.)
 
-216
+227
 
 3. Lerngebiet: Technik
 
@@ -78333,7 +79406,7 @@ Mathematik: mit Hilfe der Boole’schen
 Algebra bei logischen Schltungen die Anzahl der
 Gatter verringern.)
 
-217
+228
 
 2. Lerngebiet: Neuere Physik
 
@@ -78421,7 +79494,7 @@ anwenden und geometrisch interpretieren.
 im Komplexen Gleichungen lösen (Einheitswurzeln,
 quadratische Gleichungen).
 
-218
+229
 
 2. Lerngebiet: Lineare Algebra
 
@@ -78538,7 +79611,7 @@ Konzepte und Methoden der Geometrie.
 vertieft Auskunft geben über einige ausgewählte
 Konzepte und Methoden der Stochastik.
 
-219
+230
 
 Carlo-Tests)
 —
@@ -78648,7 +79721,7 @@ einige Probleme aus der Physik oder aus anderen
 Wissenschaften mit Hilfe von Differentialgleichungen
 darstellen und lösen.
 
-220
+231
 
 2. Lerngebiet: Weitere Anwendungen
 
@@ -78714,7 +79787,7 @@ Konzepte und Methoden der Algebra.
 
 logische Schaltungen)
 
-221
+232
 
 Schwerpunktfach Philosophie / Pädagogik /
 Psychologie
@@ -78756,7 +79829,7 @@ Sozialkompetenz
 — Im Sinne einer guten Gesprächskultur in ihren verschiedenen Formen (z. B. Erfahrungsaustausch,
 Debatte) diskutieren
 
-222
+233
 
 Sprachkompetenz
 — Sich differenziert und präzise ausdrücken
@@ -78786,7 +79859,7 @@ Interesse
 Disziplinen untersuchen
 — Das Bedürfnis ernst nehmen, Erkenntnisse und Standpunkte zu hinterfragen
 
-223
+234
 
 Querverbindungen zu anderen Fächern
 Alle drei Disziplinen des Kombischwerpunktfachs PPP sind für die Schülerinnen und Schüler neu.
@@ -78842,7 +79915,7 @@ Tradition
 hinter einem alltäglichen Phänomen eine
 philosophische Fragestellung sehen.
 
-224
+235
 
 2. Lerngebiet: Grundlegende Themen und Begriffe der Philosophie
 
@@ -78949,7 +80022,7 @@ bezogen auf Texttypen)
 rhetorische Strategien philosophischer Texte
 analysieren.
 
-225
+236
 
 4. Lerngebiet: Methoden der philosophischen Auseinandersetzung
 
@@ -79043,7 +80116,7 @@ diese Richtungen der Psychologie in Bezug auf ihre
 grundlegenden Menschenbilder unterscheiden sowie
 Trennendes und Gemeinsamkeiten benennen.
 
-226
+237
 
 2. Lerngebiet: Allgemeine Psychologie
 
@@ -79131,7 +80204,7 @@ pädagogischem Tun auseinandersetzen, indem sie
 verschiedene wissenschaftlich fundierte Positionen
 berücksichtigen.
 
-227
+238
 
 —
 
@@ -79188,7 +80261,7 @@ verschiedene Zugänge zum Menschsein erkennen und
 sich mit dem kategorialen Unterschied zwischen
 Qualität und Quantität auseinandersetzen.
 
-228
+239
 
 4. Klasse
 Lerngebiete und fachliche Kompetenzen des Teilfachs Philosophie
@@ -79283,7 +80356,7 @@ verstehen und kritisch interpretieren.
 verschiedene philosophische Texte im Hinblick auf
 dieselbe philosophische Fragestellung zueinander in
 
-229
+240
 
 Beziehung setzen.
 —
@@ -79380,7 +80453,7 @@ ausgewählte philosophische Positionen und Theorien
 auf ihre Stichhaltigkeit und Widerspruchslosigkeit
 prüfen und zu einem eigenen Urteil gelangen.
 
-230
+241
 
 —
 
@@ -79465,7 +80538,7 @@ die zentralen Aussagen und Begriffe des klassischen
 Konditionierens, des Operanten Konditionierens und
 der Sozial-kognitiven Theorie darstellen und
 
-231
+242
 
 miteinander vergleichen.
 —
@@ -79561,7 +80634,7 @@ Gesundheit beeinflussen, erläutern.
 Fallbeispiele analysieren und fachlich begründete
 Vorschläge zur Gesundheitsförderung entwickeln.
 
-232
+243
 
 6. Lerngebiet: Soziale Interaktion
 
@@ -79625,7 +80698,7 @@ die Problematik der empirischen Messbarkeit von
 Glück und die ethischen Implikationen traditioneller
 Glücksvorstellungen erkennen und kritisch abwägen.
 
-233
+244
 
 Ergänzungsfach Philosophie
 
@@ -79667,7 +80740,7 @@ Reflexive Fähigkeit
 Sozialkompetenz
 — Sich eine eigene Meinung bilden, die nicht nur die eigenen Interessen im Blick hat
 
-234
+245
 
 — Den eigenen Standpunkt vertreten, sich für Anliegen einsetzen
 — Offen sein, andere Standpunkte respektieren und in Betracht ziehen
@@ -79695,7 +80768,7 @@ Grund zu gehen
 — Bedürfnis, Erkenntnisse und Standpunkte zu hinterfragen
 — Intellektuelle Neugier
 
-235
+246
 
 Arbeits- und Lernverhalten
 — Konzentrationsfähigkeit
@@ -79712,7 +80785,7 @@ Textinterpretation
 Geschichte: z. B. Ursprünge des Philosophierens, philosophische Texte
 Wirtschaft und Recht: z. B. Anthropologie, Ethik
 
-236
+247
 
 3. Lehrplan
 
@@ -79820,7 +80893,7 @@ die logische Gültigkeit von Argumenten überprüfen.
 Grundbegriffe und Grundpositionen zum festgelegten
 Grobinhalt unterscheiden und anwenden.
 
-237
+248
 
 politische Philosophie, Philosophie des Geistes,
 Sprachphilosophie)
@@ -79912,7 +80985,7 @@ abwägen.
 Kriterien für eine differenzierte Stellungnahme
 anwenden.
 
-238
+249
 
 5. Lerngebiet: Eigenes Philosophieren
 
@@ -79970,7 +81043,7 @@ Selbstständiges Weiterdenken
 einen philosophischen Gedanken selbstständig
 weiterführen.
 
-239
+250
 
 Ergänzungsfach Pädagogik / Psychologie
 
@@ -80013,7 +81086,7 @@ Sprachkompetenz
 — Sich differenziert und präzise ausdrücken, aus sprachlichen Äusserungen auch Feinheiten
 heraushören und konstruktiv mit Kommunikationsschwierigkeiten umgehen
 
-240
+251
 
 Selbstkompetenz
 — Das Selbstkonzept reflektieren und sich mit Aspekten der eigenen Sozialisation und Soziabilität
@@ -80072,7 +81145,7 @@ einzelne empirische Vorgehensweisen (z. B. Tests in
 der Praxis) in den theoretischen Grundzügen erläutern
 und als Methode kritisch beurteilen. (optional)
 
-241
+252
 
 2. Lerngebiet: Allgemeine Psychologie
 
@@ -80166,7 +81239,7 @@ verschiedene Arten von erzieherischem Verhalten
 (z. B. Lob und Strafe und bestimmte
 Erziehungsstile) aufzeigen und deren Vor- und
 
-242
+253
 
 Nachteile erörtern.
 
@@ -80261,7 +81334,7 @@ psychischen Störungen erläutern.
 erkennen, dass psychische Störungen im Rahmen
 eines komplexen Zusammenspiels von biologischen,
 
-243
+254
 
 psychologischen und sozialen Faktoren entstehen.
 —
@@ -80275,7 +81348,7 @@ mindestens zwei verschiedene Behandlungsansätze in
 ihren Grundzügen wiedergeben und miteinander
 vergleichen.
 
-244
+255
 
 Grundlagenfach Projektunterricht
 
@@ -80309,7 +81382,7 @@ http://www.kanti-baden.ch/fileadmin/Dokumente/2_Gymnasium/Gym_Allgemein/vorl_Pro
 http://www.kanti-baden.ch/fileadmin/Dokumente/2_Gymnasium/Maturaarbeit/Maturitaetsarbeit.pdf
 (19.12.2012).
 
-245
+256
 
 Ergänzungsfach Religionslehre
 
@@ -80352,7 +81425,7 @@ Sprachkompetenzen
 
 IKT- und Medienkompetenz
 — Durchführen von Recherchen und Beurteilen der Informationsquellen auf ihre Verlässlichkeit
-246
+257
 
 — Kritischer Umgang mit Filmdokumenten und Bildern als Quellen
 — Inhaltlich und formal korrekte und differenzierte Präsentation umfangreicher Informationen mit
@@ -80385,7 +81458,7 @@ Symbol
 Wirtschaft und Recht: Dritt-Welt-Problematik, Berufsethik, Religionsfreiheit und Gewissensfreiheit,
 Recht und Scharia, Zinsnehmen und Wirtschaft in islamischen Staaten
 
-247
+258
 
 3. Lehrplan
 
@@ -80502,7 +81575,7 @@ religiösem Fundamentalismus beschreiben.
 
 Wirkungsgeschichte religiöser Texte in der
 
-248
+259
 
 Gesellschaft
 —
@@ -80621,7 +81694,7 @@ Religiöse Riten
 
 ausgewählte religiöse Feiertage charakterisieren und
 
-249
+260
 
 den ursprünglichen Sinn verstehen.
 —
@@ -80686,7 +81759,7 @@ aus religiösen Vorstellungen persönliche
 Konsequenzen für ihren eigenen Umgang mit
 Menschen aus andern Kulturen ableiten.
 
-250
+261
 
 Schwerpunktfach Spanisch
 
@@ -80729,7 +81802,7 @@ erweitern
 
 Sprachkompetenz
 — Mit der spanischen Sprache kreativ umgehen
-251
+262
 
 — Die spanische Sprache als Verständigungsbrücke zwischen der Schweiz und Spanien, zwischen
 Europa und dem spanischsprachigen Amerika nutzen
@@ -80755,7 +81828,7 @@ Geografie: geografische und soziale Gegebenheiten in Spanien und Lateinamerika
 Sprachen: Quervergleiche in der Literatur (Deutsch, Französisch, Englisch), Sprachgeschichte
 (Latein), Sprachkontaktphänomene wie Spanglish (Englisch)
 
-252
+263
 
 3. Klassen und Lehrpläne
 
@@ -80842,7 +81915,7 @@ gesprochen wird.
 einfache literarische und nicht-literarische Texte
 erschliessen und analysieren.
 
-253
+264
 
 3. Lerngebiet: Sprechen (B1.2)
 
@@ -80926,7 +81999,7 @@ zu einem Sachverhalt Stellung nehmen.
 
 eine Bildbeschreibung verfassen.
 
-254
+265
 
 5. Lerngebiet: Literatur, Kultur, Film, Musik
 
@@ -81020,7 +82093,7 @@ die Reichhaltigkeit der Musik- und Tanzstile
 Lateinamerikas und Spaniens anhand exemplarischer
 Beiträge erkennen.
 
-255
+266
 
 4. Klasse
 Niveau B2
@@ -81107,7 +82180,7 @@ Filme weitgehend verstehen.
 komplexere literarische und nicht-literarische Texte
 erschliessen, analysieren und einordnen.
 
-256
+267
 
 3. Lerngebiet: Sprechen (B2)
 
@@ -81200,7 +82273,7 @@ und Lateinamerika aus verschiedenen Epochen
 komplexere literarische Originaltexte (Lyrik, Epik,
 Dramatik) aus Spanien und Lateinamerika aus
 
-257
+268
 
 verschiedenen Epochen verstehen.
 —
@@ -81299,7 +82372,7 @@ Lateinamerikas und Spaniens anhand exemplarischer
 Beiträge erkennen und diese in einen sozialen und
 kulturellen Kontext stellen.
 
-258
+269
 
 Grundlagenfach Sport
 
@@ -81342,7 +82415,7 @@ Sozialkompetenz
 
 Sprachkompetenz
 — Sportspezifische Bezeichnungen und Ausdrücke kennen und korrekt anwenden
-259
+270
 
 — Bewegungs- und Spielhandlungen richtig beschreiben
 — In Sport- und Spielhandlungen angepasst kommunizieren
@@ -81372,7 +82445,7 @@ Physik: Kraft und Geschwindigkeit
 Musik: Musikeinsatz bei Gestaltungen / Tanz; Rhythmusschulung
 Sporttage gegebenenfalls mit Veranstaltungen anderer Fächer kombinieren
 
-260
+271
 
 3. Klassen und Lehrpläne
 
@@ -81446,7 +82519,7 @@ Aerobic) anwenden.
 in einer Kleingruppe eine Bewegungskombination
 gestalten.
 
-261
+272
 
 4. Lerngebiet: Balancieren, Klettern, Drehen
 
@@ -81509,7 +82582,7 @@ und sich regelkonform verhalten.
 in spezifischen Spielsituationen individual- und
 kollektivtaktisch angemessen handeln.
 
-262
+273
 
 7. Lerngebiet: Sport im Wasser6
 
@@ -81573,7 +82646,7 @@ adäquat verhalten.
 Aus organisatorischen Gründen kann der Schwimmunterricht höchstens während eines Semesters in der ersten Klasse
 stattfinden.
 
-263
+274
 
 2. Klasse
 1. Lerngebiet: Energetische Faktoren, Steuerung der Motorik
@@ -81651,7 +82724,7 @@ selbstständig eine Bewegungskombination gestalten
 (z. B. mit oder ohne Handgeräten, Aerobic, Rope
 Skipping).
 
-264
+275
 
 4. Lerngebiet: Balancieren, Klettern, Drehen
 
@@ -81712,7 +82785,7 @@ und sich regelkonform verhalten.
 in spezifischen Spielsituationen individual- und
 kollektivtaktisch angemessen handeln.
 
-265
+276
 
 7. Lerngebiet: Trendsportarten
 
@@ -81747,7 +82820,7 @@ Outdoor-Aktivität
 sich in der jeweiligen Umgebung einer weiteren
 Outdoor-Aktivität orientieren und adäquat verhalten.
 
-266
+277
 
 3. Klasse
 1. Lerngebiet: Energetische Faktoren, Steuerung der Motorik
@@ -81825,7 +82898,7 @@ in einer Gruppe eine schwierigere
 Bewegungskombination gestalten (z. B. Hip-Hop,
 Salsa, Partnerakrobatik, Double Dutch).
 
-267
+278
 
 4. Lerngebiet: Balancieren, Klettern, Drehen
 
@@ -81898,7 +82971,7 @@ verhalten.
 in spezifischen Spielsituationen individual- und
 kollektivtaktisch angemessen handeln.
 
-268
+279
 
 7. Lerngebiet: Trendsportarten
 
@@ -81938,7 +83011,7 @@ sich auf eine anspruchsvollere Outdoor-Aktivität (z. B.
 Klettergarten) einlassen und sich verantwortungsvoll
 verhalten.
 
-269
+280
 
 4. Klasse7
 1. Lerngebiet: Energetische Faktoren, Steuerung der Motorik
@@ -82008,7 +83081,7 @@ Standardtänze).
 
 Die Doppelstunde findet abteilungsübergreifend in Sportarten nach Wahl statt.
 
-270
+281
 
 4. Lerngebiet: Balancieren, Klettern, Drehen
 
@@ -82063,7 +83136,7 @@ anwenden.
 ihre taktischen und technischen Fähigkeiten gezielt
 vertiefen.
 
-271
+282
 
 7. Lerngebiet: Trendsportarten
 
@@ -82111,7 +83184,7 @@ sich auf eine schwierigere Outdoor-Aktivität (z. B.
 Schlauchbootfahrt) einlassen und für sich und andere
 Verantwortung übernehmen.
 
-272
+283
 
 Ergänzungsfach Sport
 
@@ -82194,7 +83267,7 @@ und zielgerichtet anwenden.
 verschiedene Tests der Leistungsdiagnostik
 durchführen und auswerten.
 
-273
+284
 
 —
 
@@ -82308,7 +83381,7 @@ Spielregeln
 ausgewählte Sportspiele als Schiedsrichter
 angemessen leiten.
 
-274
+285
 
 4. Lerngebiet: Sport und Gesellschaft
 
@@ -82362,7 +83435,7 @@ zu einem aktuellen Themenbereich (z. B. sportliche
 Grossanlässe, Sport und Gewalt, Sport und Umwelt,
 Trendsport) kritisch Stellung nehmen.
 
-275
+286
 
 Einführung in Wirtschaft und Recht
 
@@ -82405,7 +83478,7 @@ Sozialkompetenz
 — Unterschiedliche Perspektiven einnehmen
 — Die eigene Position erarbeiten und sachlich vertreten
 
-276
+287
 
 — Aufträge im Team organisieren und durchführen
 — Eigene Beiträge und die anderer kritisch beurteilen
@@ -82437,7 +83510,7 @@ Mathematik: z. B. Berechnung von Marktgleichgewichten und Elastizitäten
 
 Englisch: z. B. Lesen von anspruchsvollen Fachtexten, Podcasts und Videos
 
-277
+288
 
 3. Klassen und Lehrpläne
 
@@ -82508,7 +83581,7 @@ Mietvertrag
 die Voraussetzungen für Verschuldens- und
 Kausalhaftung prüfen.
 
-278
+289
 
 2. Klasse
 2. Lerngebiet: BWL
@@ -82600,7 +83673,7 @@ anwenden.
 Ursachen für Marktversagen wie auch Staatsversagen
 erkennen und die betreffenden Massnahmen der
 
-279
+290
 
 zuständigen Akteure beurteilen.
 —
@@ -82629,7 +83702,7 @@ Volkswirtschaftliche Aktualitäten
 Abstimmungsvorlagen analysieren und eine eigene
 Meinung bilden.
 
-280
+291
 
 Schwerpunktfach Wirtschaft und Recht
 
@@ -82726,7 +83799,7 @@ ein Marketingkonzept selbstständig entwickeln.
 Instrumente der Aufbau- und Ablauforganisation
 nennen, verstehen und anwenden.
 
-281
+292
 
 —
 
@@ -82850,7 +83923,7 @@ nachvollziehen und kritisch hinterfragen.
 regelmässig aktuelle wirtschaftspolitische Themen und
 entsprechende Abstimmungsvorlagen analysieren.
 
-282
+293
 
 3. Lerngebiet: Recht
 
@@ -82953,7 +84026,7 @@ Fusion beschreiben.
 
 beim Lösen von Rechtsfällen systematisch vorgehen.
 
-283
+294
 
 4. Klasse
 1. Lerngebiet: BWL und finanzielles Rechnungswesen
@@ -83084,7 +84157,7 @@ zwischen Wachstum und Konjunktur unterscheiden.
 
 Auswirkungen des Strukturwandels erklären.
 
-284
+295
 
 —
 
@@ -83165,7 +84238,7 @@ Völkerrecht
 Die Grundzüge der einzelnen Wahlrechtsgebiete
 verstehen und auf konkrete Sachverhalte anwenden.
 
-285
+296
 
 Ergänzungsfach Wirtschaft und Recht
 
@@ -83239,7 +84312,7 @@ die Bedeutung des Konsums im Hinblick auf
 verschiedene Funktionen verstehen, analysieren und
 erklären und anhand von Fallbeispielen vertiefen.
 
-286
+297
 
 2. Lerngebiet: BWL
 
@@ -83330,7 +84403,7 @@ verschiedene Aspekte der Steuergesetzgebung
 rechtliche Konsequenzen des Konsums verstehen,
 erklären, analysieren und anwenden.
 
-287
+298
 
 Anhang 4d*)
 
