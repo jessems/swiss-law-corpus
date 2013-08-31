@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Gewährung von Ausbildungsbeiträgen"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/94702/de"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/94706/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "pdf"
 ---
@@ -102,12 +102,12 @@ einer Sport-Kunst-Ausbildung; bei einer Lehre und bei der Ausbildung der
 Sekundarstufe II;
 b) die Höhe der Beiträge für Grundbildungen auf tertiärer Stufe sowie für
 Ausbildungen in Privatschulen wird bei Stipendien aufgrund der
-Berechnungstabelle „Stipendien“ und bei Darlehen aufgrund der
-Berechnungstabelle „Darlehen“ festgesetzt; von diesem Betrag werden 80
-Prozent aus der Berechnung „Stipendien“ und zwölf Prozent aus der
-Berechnung „Darlehen“ als finanzielle Hilfe ausgerichtet; die Summe der
-Beträge dürfen den in Anhang I festgelegten Höchstbetrag nicht
-übersteigen; 1
+Berechnungstabelle "Stipendien" und bei Darlehen aufgrund der
+Berechnungstabelle "Darlehen" festgesetzt; von diesem Betrag werden im
+Rahmen der budgetären Möglichkeiten bis zu 80 Prozent aus der
+Berechnung "Stipendien" und bis zu 20 Prozent aus der Berechnung
+"Darlehen" als finanzielle Hilfe ausgerichtet; die Summe der Beträge
+dürfen den in Anhang I festgelegten Höchstbetrag nicht übersteigen; 1,2
 c) bei einer Ausbildungsdauer, welche die ordentliche Studienzeit um mehr
 als zwei Semester überschreitet, als auch bei berufsbegleitenden
 Weiterbildungen, universitären Zweitstudien, Nachdiplomstudien,
@@ -309,21 +309,25 @@ So beschlossen im Staatsrat zu Sitten, den 24. Juni 2011.
 Der Staatskanzler: Philipp Spörri
 Titel und Änderungen
 1
+2
 
 Änderung vom 20.06.2012
+Änderung vom 19.06.2013
 
 Veröffentlichung
 Abl. Nr. 27/2011
 Abl. Nr. 27/2012
+Abl. Nr. 26/2013
 
 Inkrafftreten
-1.07.2011
-1.09.2012
+01.07.2011
+01.09.2012
+01.09.2013
 
 416.100
 -7-
 
-I
+Anhang I
 Maximale Beträge
 
 Folgende Beträge werden maximal für Stipendien und Darlehen
@@ -385,7 +389,7 @@ Wallis ansässigen Schule berücksichtigt.
 416.100
 -8-
 
-II
+Anhang II
 Tabelle für die Berechnung der Elternbeiträge 1
 Massgebendes
 Einkommen in Franken
