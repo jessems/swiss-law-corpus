@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/431"
 title: "Ordinanza del DATEC del 26 giugno 2009 sulle emissioni degli aeromobili (OEmiA)"
 short: "OEmiA"
 lang: "it"
-version: "2009-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/431/20090801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-431-20090801-it-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/431/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-431-20130901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle emissioni degli aeromobili
 748.215.3
 
 (OEmiA)
-del 26 giugno 2009 (Stato 1° agosto 2009)
+del 26 giugno 2009 (Stato 1° settembre 2013)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e
 delle comunicazioni,
@@ -38,42 +38,42 @@ svizzera.
 2 Essa si applica tuttavia soltanto agli aeromobili che non sono sottoposti a una delle
 
 regolamentazioni seguenti:
-a.
-
-versione vincolante per la Svizzera del regolamento (CE) n. 1592/2002, in
+a.2 versione vincolante per la Svizzera del regolamento (CE) n. 216/20083, in
 combinato disposto con le disposizioni esecutive del regolamento (CE)
-n. 1702/2003, conformemente alla cifra 3 dell’allegato all’accordo del
-21 giugno 19992 tra la Confederazione Svizzera e la Comunità europea sul
+n. 748/20124, conformemente alla cifra 3 dell’allegato all’accordo del
+21 giugno 19995 tra la Confederazione Svizzera e la Comunità europea sul
 trasporto aereo (accordo aereo);
-
-b.
-
-allegato 16 della convenzione del 7 dicembre 19443 relativa all’aviazione
-civile internazionale (convenzione di Chicago); sono fatte salve le deroghe
-notificate dalla Svizzera secondo l’articolo 38 della Convenzione4.
 
 RU 2009 3513
 1
 RS 748.0
 2
-RS 0.748.127.192.68. La versione vincolante per la Svizzera è menzionata nell’all.
-all’Acc. aereo e può essere consultata o ordinata presso l’UFAC. Indirizzo: Ufficio
-federale dell’aviazione civile, 3003 Berna (www.bazl.admin.ch).
+Nuovo testo giusta il n. I dell’O del DATEC del 29 lug. 2013, in vigore dal 1° set. 2013
+(RU 2013 2647).
 3
-RS 0.748.0. Il testo dell’all. non è pubblicato nella RU. Può essere consultato o ordinato
-presso l’UFAC, l’Organizzazione per l’aviazione civile internazionale
-(Organisation de l’aviation civile internationale, Groupe de la vente des documents,
-999, rue de l’Université, Montréal, Québec, Canada H3C 5H7) o sul sito www.icao.int.
+Regolamento (CE) n. 216/2008 del Parlamento europeo e del Consiglio, del 20 feb. 2008,
+recante regole comuni nel settore dell’aviazione civile e che istituisce un’Agenzia europea
+per la sicurezza aerea, e che abroga la direttiva 91/670/CEE del Consiglio, il regolamento
+(CE) n. 1592/2002 e la direttiva 2004/36/CE
 4
-Le deroghe notificate dalla Svizzera possono essere consultate presso l’UFAC.
+Regolamento (UE) n. 748/2012 della Commissione, del 3 ago. 2012, che stabilisce le
+regole di attuazione per la certificazione di aeronavigabilità e ambientale di aeromobili e
+relativi prodotti, parti e pertinenze, nonché per la certificazione delle imprese di progettazione e di produzione
+5
+RS 0.748.127.192.68
 
 1
 
 748.215.3
+b.
+
 Art. 2
 
 Aviazione
 
+allegato 16 della convenzione del 7 dicembre 19446 relativa all’aviazione
+civile internazionale (convenzione di Chicago); sono fatte salve le deroghe
+notificate dalla Svizzera secondo l’articolo 38 della Convenzione7.
 Eccezioni
 
 1 L’Ufficio federale dell’aviazione civile (UFAC) può, in singoli casi, concedere
@@ -108,7 +108,7 @@ Velivoli della categoria Ecolight
 1 Ai velivoli della categoria Ecolight si applica la procedura di misurazione di cui al
 
 capitolo 10, paragrafi 10.2–10.6 dell’allegato 16, volume I, della convenzione di
-Chicago5.
+Chicago8.
 2 In deroga al capitolo 10, paragrafo 10.4 dell’allegato 16, volume I, della conven-
 
 zione di Chicago, il livello sonoro dei velivoli della categoria Ecolight non può
@@ -121,7 +121,7 @@ Atmosphere; ISA).
 4 I velivoli della categoria Ecolight equipaggiati con motori a combustione devono
 
 potere funzionare con carburante senza piombo, conformemente all’allegato 5
-dell’ordinanza del 16 dicembre 19856 contro l’inquinamento atmosferico.
+dell’ordinanza del 16 dicembre 19859 contro l’inquinamento atmosferico.
 Art. 4
 
 Velivoli per l’istruzione di base e velivoli rimorchiatori
@@ -129,27 +129,33 @@ Velivoli per l’istruzione di base e velivoli rimorchiatori
 1 Per i voli destinati all’istruzione di base e al rimorchio di alianti possono essere
 
 utilizzati soltanto velivoli che soddisfano una delle seguenti condizioni:
-a.
-
-5
 6
+
 7
+8
+9
 
 2
 
-il velivolo dispone di un certificato di rumore conforme alle prescrizioni del
-capitolo 6 dell’allegato 16, volume I, della convenzione di Chicago7 e non
-supera un livello di rumore di 68 dB(A), misurato secondo il metodo previsto al capitolo 6;
-
+RS 0.748.0. Il testo dell’all. non è pubblicato nella RU. Può essere consultato o ordinato
+presso l’UFAC, l’Organizzazione per l’aviazione civile internazionale
+(Organisation de l’aviation civile internationale, Groupe de la vente des documents,
+999, rue de l’Université, Montréal, Québec, Canada H3C 5H7) o sul sito www.icao.int.
+Le deroghe notificate dalla Svizzera possono essere consultate presso l’UFAC.
 RS 0.748.0
 RS 814.318.142.1
-RS 0.748.0
 
 Emissioni degli aeromobili
 
-b.
-
 748.215.3
+
+a.
+
+il velivolo dispone di un certificato di rumore conforme alle prescrizioni del
+capitolo 6 dell’allegato 16, volume I, della convenzione di Chicago10 e non
+supera un livello di rumore di 68 dB(A), misurato secondo il metodo previsto al capitolo 6;
+
+b.
 
 il velivolo dispone di un certificato di rumore conforme alle prescrizioni del
 capitolo 10 dell’allegato 16, volume I, della convenzione di Chicago e non
@@ -174,8 +180,14 @@ Art. 5
 Certificati di rumore
 
 L’UFAC rilascia i seguenti certificati di rumore per gli aeromobili non certificati
-secondo le prescrizioni del regolamento (CE) n. 1702/2003 o dell’allegato 16,
-volume I, della convenzione di Chicago8:
+secondo le prescrizioni del regolamento (CE) n. 748/201211 o dell’allegato 16,
+volume I, della convenzione di Chicago12:13
+
+10
+11
+12
+13
+
 a.
 
 per gli aeromobili della categoria Ecolight: un certificato di rumore attestante il rispetto dei valori limite d’emissione stabiliti all’articolo 3;
@@ -189,6 +201,18 @@ dichiarazione di costruzione), dell’allegato 16, volume I, della convenzione d
 2. nel caso di elicotteri: un certificato di rumore conforme alle prescrizioni
 del capitolo 11 dell’allegato 16, volume I, della convenzione di Chicago.
 
+RS 0.748.0
+Vedi la nota all’art. 1 cpv. 2 lett. a.
+RS 0.748.0
+Nuovo testo giusta il n. I dell’O del DATEC del 29 lug. 2013, in vigore dal 1° set. 2013
+(RU 2013 2647).
+
+3
+
+748.215.3
+
+Aviazione
+
 Sezione 2:
 Restrizioni d’esercizio per gli aeromobili non iscritti nella matricola
 svizzera
@@ -199,20 +223,7 @@ Divieto di velivoli troppo rumorosi
 1 I velivoli subsonici a reazione il cui certificato di rumore non rispetta le norme
 
 della seconda parte, capitolo 3 dell’allegato 16, volume I, della convenzione di
-Chicago9, non sono autorizzati ad atterrare sugli aerodromi svizzeri.
-
-8
-9
-
-RS 0.748.0
-RS 0.748.0
-
-3
-
-748.215.3
-
-Aviazione
-
+Chicago14, non sono autorizzati ad atterrare sugli aerodromi svizzeri.
 2 L’UFAC può concedere deroghe per motivi gravi, in particolare per:
 
 a.
@@ -250,7 +261,7 @@ Art. 8
 
 Diritto previgente: abrogazione
 
-L’ordinanza del DATEC del 10 gennaio 199610 sulle emissioni di aeromobili è
+L’ordinanza del DATEC del 10 gennaio 199615 sulle emissioni di aeromobili è
 abrogata.
 Art. 9
 
@@ -264,9 +275,10 @@ Art. 10
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2009.
-
-10
+14
+15
 
 4
 
+RS 0.748.0
 [RU 1996 653 1648, 2000 1659, 2002 3569, 2005 2521]
