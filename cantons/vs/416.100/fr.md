@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "416.100"
 title: "Verordnung über die Gewährung von Ausbildungsbeiträgen"
 lang: "fr"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/94702/fr"
+version: "2013-09-01"
+source: "https://www.lexfind.ch/tolv/94706/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18769"
 format: "pdf"
 ---
@@ -94,11 +94,12 @@ l’enseignement secondaire I dans une autre région linguistique ou d’une
 structure sport-arts-formation, l’apprentissage et la formation secondaire
 II, le calcul se fait en utilisant le barème «bourse»;
 b) pour les formations initiales de degré tertiaire et les formations dans une
-école privée, le calcul se fait en utilisant le barème «bourse» pour l’octroi
-des bourses et le barème «prêt» pour l’octroi des prêts; le 80 pour cent du
-montant ressortant du calcul avec le barème «bourse» et le douze pour cent
-du montant ressortant du calcul avec le barème «prêt» seront alloués; les
-montants cumulés n’excéderont pas les maximums fixés à l’annexe I; 1
+école privée, le calcul se fait en utilisant le barème «bourses» pour l'octroi
+des bourses et le barème «prêt» pour l'octroi des prêts; il sera alloué jusqu'à
+80 pour cent du montant ressortant du calcul avec le barème «bourse» et
+jusqu'à 20 pour cent du montant ressortant du calcul avec le barème «prêt»
+en fonction des disponibilités budgétaires; les montants cumulés
+n'excéderont pas les maximums fixés à l'annexe I; 1,2
 c) pour le temps de formation dépassant de plus de deux semestres la durée
 réglementaire des études, pour le perfectionnement professionnel en cours
 d’emploi, pour les deuxièmes formations universitaires, les formations
@@ -112,12 +113,14 @@ Limitation de l’aide
 Aucune aide n’est allouée lorsque le revenu déterminant est supérieur à
 84'000 francs. Cette limite est augmentée de 6'000 francs par enfant à charge,
 à partir du deuxième.
-2
-Lorsque la fortune avant déduction des dettes excède 800'000 francs et
-qu’une aide est encore possible, elle ne sera allouée que sous forme de prêt.
 
 416.100
--3-
+-3Lorsque la fortune avant déduction des dettes excède 800'000 francs et
+qu’une aide est encore possible, elle ne sera allouée que sous forme de prêt.
+3
+Les bourses et les prêts d'un montant inférieur à 500 francs ne seront pas
+alloués.
+2
 
 Section 3:
 
@@ -173,24 +176,29 @@ fixer le montant de l’aide. Celle-ci servira à déterminer la nature de l’a
 selon les critères ci-après:
 bourse
 prêts
-jusqu'à 44 999 francs de
-2/3
-1/3
-revenu déterminant
-de 45'000 francs à
-1/2
-1/2
-59'999 francs
-de 60'000 francs à
-1/3
-2/3
 
 416.100
--474'999 francs
+-4jusqu'à 44 999 francs de
+revenu déterminant
+de 45'000 francs à
+59'999 francs
+de 60'000 francs à
+74'999 francs
 de 75'000 francs à
 119'999 francs
 dès 120'000 francs
 
+2/3
+
+1/3
+
+1/2
+
+1/2
+
+1/3
+
+2/3
 la totalité sous forme de
 prêt
 plus aucune aide n'est
@@ -239,10 +247,9 @@ rembourser.
 L’intérêt est calculé à la fin de chaque année et communiqué à l’intéressé.
 Les intérêts courus sont exigibles à chaque échéance de cinq ans à compter du
 début de l’obligation de rembourser mais au plus tard à l’échéance du contrat
-de prêt.
 
 416.100
--5-
+-5de prêt.
 
 Section 4:
 
@@ -290,20 +297,24 @@ Intitulé et modifications
 1
 
 Modification du 20.06.2012
+2
+Modification du 19.06.2013
 
 Publication
 BO No 27/2011
 BO No 27/2012
+BO No 26/2013
 
 Entrée en
 vigueur
-1.07.2011
-1.09.2012
+01.07.2011
+01.09.2012
+01.09.2013
 
 416.100
 -6-
 
-I
+Annexe I
 Montants maximums alloués
 
 Les montants maximums alloués à titre de bourses et de prêts
@@ -365,7 +376,7 @@ territoire du canton.
 416.100
 -7-
 
-II
+Annexe II
 Tableau de la contribution des parents 1
 Revenu déterminant en
 francs
