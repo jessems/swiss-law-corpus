@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "414.253.111"
 title: "Studienordnung für die Bachelorstudiengänge Architektur und Bauingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften"
 lang: "de"
-version: "2010-04-01"
-source: "https://zh.odat.ch/cc/414.253.111-068.html"
+version: "2013-09-01"
+source: "https://zh.odat.ch/cc/414.253.111-082.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23747"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -70,7 +70,7 @@ Die einschlägigen beruflichen Grundausbildungen, die eine Zulassung ohne weiter
 
 ###### § 10 Aufnahmeprüfung
 
-<sup>1</sup> Nicht prüfungsfrei zugelassene Studienanwärterinnen und Studienanwärter müssen eine Aufnahmeprüfung ablegen. Es werden die Fächer Deutsch, Geschichte und Staatskunde, Rechts- und Wirtschaftskunde, Englisch, Mathematik, Physik und Chemie geprüft.
+<sup>1</sup> Nicht prüfungsfrei zugelassene Studienanwärterinnen und Studienanwärter müssen eine Aufnahmeprüfung ablegen. Die Aufnahmeprüfung steht nur Studienanwärterinnen und Studienanwärtern offen, welche die Studienberechtigung nicht über die Ausbildungswege der Berufsmaturität, Fachmaturität oder gymnasialen Maturität erwerben können.[^3]
 
 <sup>2</sup> Die Einzelheiten zur Aufnahmeprüfung werden im Anhang geregelt.
 
@@ -173,5 +173,23 @@ Die Bachelorstudiengänge werden mit folgenden Titeln abgeschlossen:
 
 <sup>3</sup> Die Studienleitung regelt die Anrechnung bereits erbrachter Leistungen.
 
+# Anhang[^4] zur Studienordnung für die Bachelorstudiengänge Architektur und Bauingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften
+
+Der Anhang zur Studienordnung für die Bachelorstudiengänge Architektur und Bauingenieurwesen an der Zürcher Hochschule für Angewandte Wissenschaften wird weder in die Offizielle Gesetzessammlung (OS) noch in die Zürcher Loseblattsammlung (LS) aufgenommen. Er kann bei der
+
+Zürcher Hochschule für Angewandte Wissenschaften
+
+Ressort Lehre
+
+Gertrudstrasse 15
+
+Postfach
+
+8400 Winterthur
+
+bezogen oder unter www.zhaw.ch eingesehen werden.
+
 [^1]: OS 65, 123. Vom Fachhochschulrat genehmigt am 2. Februar 2010.
 [^2]: LS 414.252.3.
+[^3]: Fassung gemäss B vom 21. März 2013 (OS 68, 272; ABl 2013-04-26). In Kraft seit 1. September 2013.
+[^4]: Eingefügt durch B vom 21. März 2013 (OS 68, 272; ABl 2013-04-26). In Kraft seit 1. September 2013.
