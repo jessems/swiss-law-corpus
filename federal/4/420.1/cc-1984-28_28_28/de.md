@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/28_28_28"
 title: "Bundesgesetz vom 7. Oktober 1983 über die Förderung der Forschung und der Innovation (Forschungs- und Innovationsförderungsgesetz, FIFG)"
 short: "FIFG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/28_28_28/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-28_28_28-20130101-de-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/28_28_28/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-1984-28_28_28-20130901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ und der Innovation
 420.1
 
 (Forschungs- und Innovationsförderungsgesetz, FIFG)1
-vom 7. Oktober 1983 (Stand am 1. Januar 2013)
+vom 7. Oktober 1983 (Stand am 1. September 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 64 der Bundesverfassung2, 3
@@ -295,15 +295,17 @@ Forschungs- und Innovationsförderungsgesetz
 
 420.1
 
+2bis Der Bundesrat kann die KTI beauftragen, themenorientierte Förderprogramme
+durchzuführen.28
 3 Der Bundesrat kann die kritische Auseinandersetzung über Sinn und Ziele von
 
 Wissenschaft und Technologie in der Gesellschaft durch Beiträge an geeignete
 Institutionen fördern. Der Bundesrat regelt die Bemessung der Beiträge und das
-Verfahren.28
+Verfahren.29
 4 Der Bundesrat kann die Valorisierung des Wissens sowie den Wissens- und Tech-
 
 nologietransfer über Leistungsvereinbarungen, die er mit Dritten abschliesst, fördern.
-Er regelt die Bemessung der Beiträge und das Verfahren.29
+Er regelt die Bemessung der Beiträge und das Verfahren.30
 Art. 7
 
 Aufgaben der Institutionen der Forschungsförderung
@@ -318,7 +320,7 @@ rat zu genehmigen sind, soweit sie Aufgaben regeln, für die Bundesmittel verwen
 werden.
 3 Besonderes Gewicht messen sie der Stärkung der wissenschaftlichen Forschung
 
-sowie des Wissens- und Technologietransfers durch die Organe der Hochschulforschung bei.30
+sowie des Wissens- und Technologietransfers durch die Organe der Hochschulforschung bei.31
 4 Forschung an privaten Institutionen fördern sie nur unter den folgenden Vorausset-
 
 zungen:
@@ -327,6 +329,7 @@ zungen:
 29
 30
 31
+32
 
 a.
 
@@ -343,8 +346,10 @@ Nachwuchses.
 
 d.
 
-Die Resultate werden dem wissenschaftlichen Gemeingut zugeführt.31
+Die Resultate werden dem wissenschaftlichen Gemeingut zugeführt.32
 
+Eingefügt durch Ziff. I des BG vom 22. März 2013, in Kraft seit 1. Sept. 2013
+(AS 2013 2639; BBl 2012 9017).
 Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
 (AS 2000 1858; BBl 1999 297).
 Eingefügt durch Ziff. I des BG vom 3. Okt. 2003, in Kraft seit 1. März 2004
@@ -362,12 +367,13 @@ Wissenschaft und Forschung
 
 2. Abschnitt:
 Beiträge an die Institutionen der Forschungsförderung
-Art. 832
+Art. 833
 
 Schweizerischer Nationalfonds
 
-Der Schweizerische Nationalfonds verwendet die ihm vom Bund gewährten Beiträge
-namentlich:
+1 Der Schweizerische Nationalfonds verwendet die ihm vom Bund gewährten Bei-
+
+träge namentlich:
 a.
 
 zur Unterstützung von Forschungsprojekten;
@@ -400,7 +406,7 @@ Beiträge des Bundes zur Bildung von Eigenkapital in Form von Reserven verwenden
 
 weiteren durch öffentliche Mittel unterstützten Forschungsinstitutionen Beiträge zur
 Abgeltung der den Institutionen entstehenden indirekten Forschungskosten (Overhead) entrichten.
-Art. 933
+Art. 934
 
 Schweizerische Akademien
 
@@ -408,8 +414,8 @@ Schweizerische Akademien
 
 träge namentlich zu folgenden Zwecken:
 
-32
 33
+34
 
 6
 
@@ -449,7 +455,7 @@ Arbeitsgruppen, Plattformen oder Foren und nutzen diese Zusammenarbeit zur
 Erfüllung ihrer Aufgaben nach Absatz 1.
 4 Das
 
-WBF34 schliesst mit dem Verbund der «Akademien der Wissenschaften
+WBF35 schliesst mit dem Verbund der «Akademien der Wissenschaften
 Schweiz» eine Leistungsvereinbarung ab. Es kann die schweizerischen Akademien
 im Rahmen ihrer Aufgaben nach Absatz 1 mit Evaluationen, mit der Führung von
 wissenschaftlichen Projekten und weiteren Spezialaufgaben beauftragen.
@@ -475,9 +481,9 @@ trotz Mahnung nicht erfüllt hat.
 
 geber davon Kenntnis erhalten hat, in jedem Fall jedoch fünf Jahre nach Entstehung
 des Anspruchs.
-3 …35
+3 …36
 
-Art. 11a36
+Art. 11a37
 
 Gute wissenschaftliche Praxis und Sanktionen
 
@@ -485,11 +491,11 @@ Gute wissenschaftliche Praxis und Sanktionen
 
 derte Forschung nach den Regeln der guten wissenschaftlichen Praxis durchgeführt
 wird.
-34
-
 35
 
 36
+
+37
 
 Ausdruck gemäss Ziff. I 13 der V vom 15. Juni 2012 (Neugliederung der Departemente),
 in Kraft seit 1. Jan. 2013 (AS 2012 3655). Die Anpassung wurde im ganzen Text vorgenommen.
@@ -524,11 +530,11 @@ d.
 
 zeitlich befristeter Ausschluss von der weiteren Gesuchstellung.
 
-3 Straftaten nach Artikel 37 oder 38 des Subventionsgesetzes vom 5. Oktober 199037
+3 Straftaten nach Artikel 37 oder 38 des Subventionsgesetzes vom 5. Oktober 199038
 
 im Bereich der Forschung werden nach den Bestimmungen des Bundesgesetzes vom
-22. März 197438 über das Verwaltungsstrafrecht durch das Staatssekretariat für
-Bildung, Forschung und Innovation (SBFI)39 geahndet.40
+22. März 197439 über das Verwaltungsstrafrecht durch das Staatssekretariat für
+Bildung, Forschung und Innovation (SBFI)40 geahndet.41
 Art. 12
 
 Rückzahlung
@@ -541,7 +547,7 @@ angemessene Gewinnbeteiligung verlangen.
 2 Die Institutionen verwenden die Rückzahlungen für die ihnen vom Bund übertra-
 
 genen Aufgaben. Sie informieren darüber in ihren Jahresberichten.
-3 …41
+3 …42
 
 Art. 13
 
@@ -549,22 +555,22 @@ Rechtsschutz
 
 1 Die Institutionen der Forschungsförderung regeln ihr Verfahren für Verfügungen
 
-über Beiträge.42 Dieses muss den Anforderungen der Artikel 10 und 26–38 des
-Bundesgesetzes vom 20. Dezember 196843 über das Verwaltungsverfahren entsprechen.
+über Beiträge.43 Dieses muss den Anforderungen der Artikel 10 und 26–38 des
+Bundesgesetzes vom 20. Dezember 196844 über das Verwaltungsverfahren entsprechen.
 2 Gesuchsteller können im Beschwerdeverfahren rügen:
 
 a.
 
-37
 38
 39
-
 40
-41
 
+41
 42
 
 43
+
+44
 
 8
 
@@ -587,17 +593,17 @@ b.
 
 420.1
 
-die unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhaltes.44
+die unrichtige oder unvollständige Feststellung des rechtserheblichen Sachverhaltes.45
 
 3 Die Namen der Referenten und wissenschaftlichen Gutachter dürfen nur mit deren
 
-Einverständnis dem Beschwerdeführer bekannt gegeben werden.45
+Einverständnis dem Beschwerdeführer bekannt gegeben werden.46
 4 Im Übrigen richtet sich das Beschwerdeverfahren nach den allgemeinen Bestim-
 
-mungen über die Bundesrechtspflege.46
-5 …47
+mungen über die Bundesrechtspflege.47
+5 …48
 
-Art. 1448
+Art. 1449
 
 3. Abschnitt:
 Direkte Beiträge und andere Massnahmen der Bundesverwaltung
@@ -618,7 +624,7 @@ Zuständigkeiten
 1 Durch Verordnung der Bundesversammlung können Forschungsanstalten errichtet
 
 und bestehende ganz oder teilweise übernommen werden. Diese sind aufzuheben,
-wenn für sie kein Bedürfnis mehr besteht.49
+wenn für sie kein Bedürfnis mehr besteht.50
 2 Der Bundesrat sorgt dafür, dass diese Forschungsstätten administrativ zusammen-
 
 gefasst und zweckmässig organisiert sind und dass ihr Aufgabenbereich veränderten
@@ -626,16 +632,16 @@ Verhältnissen angepasst wird.
 3 Er kann im Rahmen der bewilligten Kredite:
 
 a.
-44
 45
 46
 47
 48
 49
-
 50
 
-…50
+51
+
+…51
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 25. Febr. 2008
 (AS 2008 433; BBl 2007 1223).
 Fassung gemäss Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 25. Febr. 2008
@@ -668,7 +674,7 @@ Forschungsstätten und anderen Einrichtungen, die der Forschung dienen,
 Beiträge gewähren, und an seine Leistungen die Bedingung knüpfen, dass sie
 zusammengefasst und reorganisiert werden;
 
-d.51 Organen der Hochschulforschung Beiträge für die bilaterale oder multilaterale wissenschaftliche Zusammenarbeit im Forschungsbereich gewähren; dabei kann er seine Leistungen von der Voraussetzung abhängig machen, dass
+d.52 Organen der Hochschulforschung Beiträge für die bilaterale oder multilaterale wissenschaftliche Zusammenarbeit im Forschungsbereich gewähren; dabei kann er seine Leistungen von der Voraussetzung abhängig machen, dass
 die begünstigten Institutionen im Interesse der schweizerischen Wissenschaftsaussenpolitik angemessene Eigenleistungen erbringen.
 4 Wenn die Massnahmen nach den Absätzen 1, 2 und 3 Aufgaben der Forschungs-
 
@@ -681,9 +687,9 @@ träge erteilen oder sich an den Kosten von Forschungsvorhaben beteiligen.
 
 7 Der Bundesrat kann die Entscheidkompetenzen nach den Absätzen 2 und 3 an ein
 
-Departement delegieren.52
+Departement delegieren.53
 
-4. Abschnitt:53 Förderung der Innovation
+4. Abschnitt:54 Förderung der Innovation
 Art. 16a
 
 Aufgaben und Fördermassnahmen
@@ -706,10 +712,10 @@ die Verwertung des Wissens und den Wissens- und Technologietransfer zwischen Hoc
 3 Er fördert die Integration der Schweiz in internationale Programme und Projekte im
 Technologie- und Innovationsbereich.
 
-51
 52
-
 53
+
+54
 
 10
 
@@ -831,7 +837,7 @@ d.
 die Beratung und Unterstützung bei der Erarbeitung und Einreichung von
 Gesuchen.
 
-Art. 16e54
+Art. 16e55
 
 Kommission für Technologie und Innovation
 
@@ -869,7 +875,7 @@ internationale Programme und die Einreichung von Gesuchen.
 
 den Verwaltungseinheiten des Bundes ab.
 
-54
+55
 
 12
 
@@ -882,7 +888,7 @@ Forschungs- und Innovationsförderungsgesetz
 5 Sie erstattet dem Bundesrat jährlich einen Tätigkeitsbericht. Darin kann sie Emp-
 
 fehlungen zuhanden von Verwaltungseinheiten abgeben, die im Bereich der Innovationsförderung tätig sind.
-Art. 16g55
+Art. 16g56
 
 Geschäftsstelle der KTI
 
@@ -909,12 +915,12 @@ Verfahren, Rechtsschutz und Strafverfolgung
 1 Das Verfahren und der Rechtsschutz richten sich nach den allgemeinen Bestim-
 
 mungen über die Bundesrechtspflege.
-2 Straftaten nach Artikel 37 oder 38 des Subventionsgesetzes vom 5. Oktober 199056
+2 Straftaten nach Artikel 37 oder 38 des Subventionsgesetzes vom 5. Oktober 199057
 
-im Bereich der Innovationsförderung werden nach den Bestimmungen des Bundesgesetzes vom 22. März 197457 über das Verwaltungsstrafrecht durch das WBF
+im Bereich der Innovationsförderung werden nach den Bestimmungen des Bundesgesetzes vom 22. März 197458 über das Verwaltungsstrafrecht durch das WBF
 geahndet.
 
-5. Abschnitt:58 Internationale Vereinbarungen
+5. Abschnitt:59 Internationale Vereinbarungen
 Art. 16j
 1 Der
 
@@ -924,10 +930,10 @@ Bundesrat kann völkerrechtliche Verträge über die internationale wissenschaft
 
 Staatsvertragsabschlusskompetenz des Bundesrates umfasst auch Vereinbarungen über:
 
-55
 56
 57
 58
+59
 
 In Kraft seit 1. März 2010.
 SR 616.1
@@ -972,7 +978,7 @@ andern beteiligten privaten oder öffentlichen Forschungsorganen.
 die Vereinbarungen die Aufgaben der Forschungsorgane oder der
 Schweizerischen Hochschulkonferenz, so sind diese vorher anzuhören.
 
-6. Abschnitt:59
+6. Abschnitt:60
 Ausgleichszahlung für Teilnehmer an internationalen
 Forschungsprogrammen
 Art. 16k
@@ -1004,7 +1010,7 @@ kaufkraftbereinigt mehr als 15 Prozent geringer ausfallen (Schwellenwert).
 
 tution kann nur ein Gesuch eingereicht werden. Ein Gesuch kann Anträge zur Abfe-
 
-59
+60
 
 14
 
@@ -1052,7 +1058,7 @@ den Mittel und unter Abzug des Schwellenwertes (Abs. 2 Bst. c) den Ausgleichsbei
 
 3. Kapitel: Zusammenarbeit der Forschungsorgane
 1. Abschnitt: Selbstkoordination
-Art. 17 60
+Art. 17 61
 
 Koordination innerhalb der Forschungsorgane
 
@@ -1068,10 +1074,10 @@ und Zusammenarbeit.
 2 Sie berücksichtigen dabei die Bedürfnisse der Lehre, die ohne Bundeshilfe durch-
 
 geführte Forschung, die Forschung im Ausland sowie die Koordination nach dem
-Bundesgesetz vom 28. Juni 196861 über die Hochschulförderung.
+Bundesgesetz vom 28. Juni 196862 über die Hochschulförderung.
 
-60
 61
+62
 
 Fassung gemäss Ziff. I des BG vom 25. Sept. 2009, in Kraft seit 1. Jan. 2011
 (AS 2010 651; BBl 2009 469).
@@ -1088,7 +1094,7 @@ Wissenschaft und Forschung
 Art. 19
 1 Der Bundesrat wacht darüber, dass die Bundesmittel für die Forschung und die
 
-Innovation koordiniert und wirksam verwendet werden.62
+Innovation koordiniert und wirksam verwendet werden.63
 2 Lässt sich die Zusammenarbeit nicht durch Selbstkoordination verwirklichen, trifft
 
 der Bundesrat die erforderlichen Massnahmen. Er kann zu diesem Zweck insbesondere bestehenden Kommissionen bestimmte Koordinationsaufträge erteilen oder
@@ -1096,7 +1102,7 @@ besondere Kommissionen einsetzen.
 3 Der Bund stellt die Information über die Forschungs- und Entwicklungsprojekte
 
 der Bundesverwaltung und des ETH-Bereichs nach Artikel 1 ETH-Gesetz vom
-4. Oktober 199163 sicher. Er führt dazu eine Datenbank.64
+4. Oktober 199164 sicher. Er führt dazu eine Datenbank.65
 
 3. Abschnitt: Forschungspolitische Planung
 Art. 20
@@ -1139,12 +1145,12 @@ Art. 22
 
 Ausarbeitung der Ziele
 
-1 Der Schweizerische Wissenschafts- und Technologierat65 arbeitet unter Beizug der
+1 Der Schweizerische Wissenschafts- und Technologierat66 arbeitet unter Beizug der
 
 interessierten Kreise zuhanden des Bundesrates Vorschläge für die Ziele aus.
-62
 63
 64
+65
 
 16
 
@@ -1170,7 +1176,7 @@ Mehrjahresprogramme
 1 Die Mehrjahresprogramme geben Aufschluss über die forschungs- und die inno-
 
 vationspolitischen Absichten der Forschungsorgane und über die mittelfristigen
-Dringlichkeiten und Schwerpunkte ihrer Tätigkeiten.66
+Dringlichkeiten und Schwerpunkte ihrer Tätigkeiten.67
 2 Sie dienen der Koordination und der Zusammenarbeit unter den Forschungsinstan-
 
 zen und enthalten die für eine Botschaft nach Artikel 10 Absatz 1, für die Richtlinien
@@ -1189,12 +1195,12 @@ b.
 
 die Eidgenössischen Technischen Hochschulen und die Annexanstalten;
 
-c.67 die vom Bundesrat bezeichneten Stellen der Bundesverwaltung;
-d.68 die KTI.
+c.68 die vom Bundesrat bezeichneten Stellen der Bundesverwaltung;
+d.69 die KTI.
 2 Die Empfänger von Hochschulsubventionen liefern die erforderlichen Informatio-
 
 nen über ihre Forschung im Rahmen der nach dem Bundesgesetz vom 28. Juni
-196869 über die Hochschulförderung zu erstellenden Planung.
+196870 über die Hochschulförderung zu erstellenden Planung.
 Art. 25
 
 Verfahren
@@ -1210,11 +1216,11 @@ so kann der Bundesrat eine Überarbeitung der Mehrjahresprogramme verlangen.
 
 beschluss nach Artikel 10 einen Bericht über die Mehrjahresprogramme gemäss
 Artikel 24.
-65
 66
 67
 68
 69
+70
 
 Ausdruck gemäss Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
 (AS 2000 1858; BBl 1999 297). Diese Änd. ist im ganzen Erlass berücksichtigt.
@@ -1284,23 +1290,23 @@ wollen.
 
 2 Die Institutionen der Forschungsförderung erstellen einen jährlichen Verteilungs-
 
-plan und unterbreiten ihn dem WBF zur Genehmigung. Das WBF kann die Genehmigungskompetenz einem Bundesamt übertragen.70
+plan und unterbreiten ihn dem WBF zur Genehmigung. Das WBF kann die Genehmigungskompetenz einem Bundesamt übertragen.71
 
 4. Abschnitt: Gemeinsame Bestimmungen für die Forschungsorgane
 Art. 28
 
 Veröffentlichung, Auswertung und Verwertung
-der Forschungsergebnisse71
+der Forschungsergebnisse72
 
 1 Die Forschungsorgane sorgen dafür, dass die Forschungsergebnisse der Öffentlich-
 
 keit zugänglich sind, soweit keine Interessen der Geheimhaltung oder vertragliche
 Verpflichtungen der Veröffentlichung entgegenstehen.
-2 Sie fördern überdies die Auswertung und die Verwertung von Forschungsarbeiten.72
+2 Sie fördern überdies die Auswertung und die Verwertung von Forschungsarbeiten.73
 
-70
 71
 72
+73
 
 18
 
@@ -1313,7 +1319,7 @@ Fassung gemäss Ziff. I des BG vom 25. Sept. 2009, in Kraft seit 1. Jan. 2011
 
 Forschungs- und Innovationsförderungsgesetz
 
-Art. 28a73
+Art. 28a74
 
 420.1
 
@@ -1334,7 +1340,7 @@ die betreffenden Institutionen Massnahmen treffen, um die Verwertung der
 Forschungsergebnisse, insbesondere deren wirtschaftliche Nutzung zu fördern und die Schöpfer des geistigen Eigentums an den Erträgen angemessen
 zu beteiligen;
 
-c.74 die Forschungs- und die Umsetzungspartner eine Regelung des geistigen Eigentums und der Nutzungsrechte vorlegen.
+c.75 die Forschungs- und die Umsetzungspartner eine Regelung des geistigen Eigentums und der Nutzungsrechte vorlegen.
 2 Wenn die betreffenden Institutionen die Massnahmen nach Absatz 1 Buchstabe b
 
 versäumen, können die Schöpfer die Rückübertragung des geistigen Eigentums oder
@@ -1357,7 +1363,7 @@ schen Erhebungen an.
 2 Er hört vorher die betroffenen Forschungsorgane und, soweit diese Erhebungen
 
 Empfänger von Hochschulsubventionen betreffen, die Schweizerische Hochschulkonferenz an.
-3 …75
+3 …76
 
 Art. 31
 
@@ -1366,11 +1372,11 @@ Berichterstattung
 1 Die Forschungsorgane berichten dem Bundesrat periodisch über ihre Tätigkeit und
 
 über die Durchführung der Mehrjahresprogramme; die Empfänger von Hochschulsubventionen berichten über ihre mit Bundesmitteln finanzierte Forschung nach
-Artikel 20 des Bundesgesetzes vom 28. Juni 196876 über die Hochschulförderung.
-73
+Artikel 20 des Bundesgesetzes vom 28. Juni 196877 über die Hochschulförderung.
 74
 75
 76
+77
 
 Eingefügt durch Ziff. I des BG vom 8. Okt. 1999, in Kraft seit 1. Aug. 2000
 (AS 2000 1858; BBl 1999 297).
@@ -1390,7 +1396,7 @@ Wissenschaft und Forschung
 2 Der Bundesrat regelt Art, Umfang und Zeitpunkt der Berichterstattung und orien-
 
 tiert seinerseits die Bundesversammlung.
-Art. 31a77
+Art. 31a78
 
 Leistungsvereinbarungen
 
@@ -1408,7 +1414,7 @@ Vollzug
 Forschungsorgane an.
 2 Der Schweizerische Wissenschafts- und Technologierat berät den Bundesrat beim
 
-Vollzug dieses Gesetzes.78
+Vollzug dieses Gesetzes.79
 Art. 33
 
 Referendum und Inkrafttreten
@@ -1416,8 +1422,8 @@ Referendum und Inkrafttreten
 1 Das Gesetz untersteht dem fakultativen Referendum.
 2 Es tritt am 1. Januar 1984 in Kraft.
 
-77
 78
+79
 
 20
 
