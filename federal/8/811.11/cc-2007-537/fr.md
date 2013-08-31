@@ -5,18 +5,18 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/537"
 title: "Loi fédérale du 23 juin 2006 sur les professions médicales universitaires (Loi sur les professions médicales, LPMéd)"
 short: "LPMéd"
 lang: "fr"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-537-20080901-fr-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/537/20130901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-537-20130901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Loi fédérale
-sur les professions médicales universitaires∗
+sur les professions médicales universitaires
 
 811.11
 
 (Loi sur les professions médicales, LPMéd)
-du 23 juin 2006 (Etat le 1er septembre 2007)
+du 23 juin 2006 (Etat le 1er septembre 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu l’art. 95, al. 1, de la Constitution1,
@@ -71,7 +71,7 @@ fixe les exigences auxquelles doit répondre le registre des titulaires de
 diplômes et de titres postgrades (registre).
 
 RO 2007 4031
-∗
+
 Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
 1
 RS 101
@@ -157,16 +157,14 @@ promouvoir leur santé ou de fabriquer, remettre ou distribuer des produits thé
 2 La formation universitaire et la formation postgrade permettent notamment aux
 
 personnes qui les ont suivies:
-
+a.
 2
 
-Loi sur les professions médicales
+de prodiguer aux patients des soins individuels complets et de qualité;
+
+Professions médicales. LF
 
 811.11
-
-a.
-
-de prodiguer aux patients des soins individuels complets et de qualité;
 
 b.
 
@@ -241,6 +239,7 @@ compte dans leur activité professionnelle;
 d.
 
 être capables de conseiller, de suivre et de soigner leurs patients en collaboration avec des membres d’autres professions;
+
 3
 
 811.11
@@ -318,7 +317,7 @@ b.
 
 maîtriser, dans leur champ d’activité professionnel, le diagnostic et le traitement des troubles de la santé et des maladies fréquents ainsi que des affections qui nécessitent une intervention d’urgence;
 
-Loi sur les professions médicales
+Professions médicales. LF
 
 811.11
 
@@ -466,7 +465,7 @@ diplôme.
 
 6
 
-Loi sur les professions médicales
+Professions médicales. LF
 
 Section 3
 
@@ -628,7 +627,7 @@ collaborer avec leur collègues en Suisse et à l’étranger, avec les membres
 d’autres professions de la santé et avec les autorités compétentes en matière
 de santé publique;
 
-Loi sur les professions médicales
+Professions médicales. LF
 
 h.
 
@@ -692,9 +691,9 @@ Commission des professions médicales.
 
 Professions sanitaires
 
-4 La Commission des professions médicales, si elle ne reconnaît pas un titre post-
+4 La Commission des professions médicales, si elle ne reconnaît pas un titre postgra-
 
-grade étranger, fixe les conditions de l’obtention du titre fédéral correspondant après
+de étranger, fixe les conditions de l’obtention du titre fédéral correspondant après
 avoir entendu les organisations responsables de la filière de formation postgrade
 concernée.
 
@@ -759,7 +758,7 @@ la préparation à l’examen fédéral.
 RS 414.20
 RS 414.20
 
-Loi sur les professions médicales
+Professions médicales. LF
 
 Art. 25
 
@@ -920,7 +919,7 @@ ditation compétente peut imposer des charges.
 
 12
 
-Loi sur les professions médicales
+Professions médicales. LF
 
 Art. 32
 
@@ -964,31 +963,40 @@ Art. 35
 
 Obligation de s’annoncer
 
-1 Les ressortissants étrangers qui, en vertu de traités internationaux, ont le droit
+1 Les titulaires de qualifications professionnelles étrangères qui peuvent se prévaloir
 
-d’exercer à titre indépendant, sans autorisation, une profession médicale universitaire en Suisse pendant 90 jours au plus par année civile, doivent s’annoncer auprès
-de l’autorité cantonale compétente. Le Conseil fédéral détermine, sur la base de
-traités internationaux, les attestations que ces personnes doivent présenter.
+de l’annexe III de l’accord du 21 juin 19996 entre la Confédération suisse d’une part,
+et la Communauté européenne et ses Etats membres, d’autre part, sur la libre circulation des personnes, ou de l’annexe K de la Convention du 4 janvier 1960instituant
+l’Association européenne de libre-échange (AELE)7 peuvent exercer sans autorisation une profession médicale universitaire à titre indépendant et en qualité de prestataires de services. Ils doivent s’annoncer selon la procédure instaurée par la loi
+fédérale du 14 décembre 2012 portant sur l’obligation des prestataires de services de
+déclarer leurs qualifications professionnelles dans le cadre des professions réglemen-
+
+5
+6
+7
+
+RS 414.205
+RS 0.142.112.681
+RS 0.632.31
+
+13
+
+811.11
+
+Professions sanitaires
+
+tées et sur la vérification de ces qualifications8. L’autorité cantonale compétente
+inscrit la déclaration au registre.9
 2 Les titulaires d’une autorisation cantonale ont le droit d’exercer leur profession
 
 médicale à titre indépendant dans un autre canton, pendant 90 jours au plus par
 année civile, sans devoir requérir une autorisation de ce canton. Les restrictions et
 les charges liées à leur autorisation s’appliquent aussi à cette activité. Ces personnes
-doivent s’annoncer auprès de l’autorité cantonale compétente.
-3 Les fournisseurs de prestations visés aux al. 1 et 2 ne peuvent commencer à exercer
+doivent s’annoncer auprès de l’autorité cantonale compétente. Celle-ci inscrit
+l’annonce au registre.10
+3 …11
 
-leur profession à titre indépendant que si l’autorité cantonale compétente a constaté
-le respect des conditions fixées et si l’annonce a été inscrite au registre.
-5
-
-RS 414.205
-
-13
-
-811.11
 Art. 36
-
-Professions sanitaires
 
 Conditions requises pour l’octroi de l’autorisation
 
@@ -1013,6 +1021,16 @@ avec lequel la Suisse n’a pas conclu de traité de reconnaissance réciproque 
 exercer leur profession à titre indépendant si leur diplôme ou leur titre postgrade est
 équivalent à un diplôme ou à un titre postgrade fédéral. Ces personnes doivent
 remplir l’une des conditions suivantes:
+
+8
+9
+
+10
+
+11
+
+14
+
 a.
 
 enseigner dans le cadre d’une filière d’études ou de formation postgrade
@@ -1024,13 +1042,31 @@ b.
 exercer leur profession à titre indépendant dans une région où il est prouvé
 que l’offre de soins médicaux est insuffisante.
 
+RS 935.01
+Nouvelle teneur selon l’art. 8 ch. 1 de la LF du 14 déc. 2012 portant sur l’obligation des
+prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des
+professions réglementées et sur la vérification de ces qualifications, en vigueur depuis le
+1er sept. 2013 (RO 2013 2417; FF 2012 4103).
+Phrase introduite par l’art. 8 ch. 1 de la LF du 14 déc. 2012 portant sur l’obligation des
+prestataires de services de déclarer leurs qualifications professionnelles dans le cadre des
+professions réglementées et sur la vérification de ces qualifications, en vigueur depuis le
+1er sept. 2013 (RO 2013 2417; FF 2012 4103).
+Abrogé par l’art. 8 ch. 1 de la LF du 14 déc. 2012 portant sur l’obligation des prestataires
+de services de déclarer leurs qualifications professionnelles dans le cadre des professions
+réglementées et sur la vérification de ces qualifications, avec effet au 1er sept. 2013
+(RO 2013 2417; FF 2012 4103).
+
+Professions médicales. LF
+
 Art. 37
+
+811.11
 
 Restrictions à l’autorisation et charges
 
-Le canton peut prévoir que l’autorisation de pratiquer à titre indépendant soit soumise à des restrictions temporelles, géographiques ou techniques ainsi qu’à des
-charges pour autant que ces restrictions et ces charges soient imposées par la Confédération ou qu’elles soient nécessaires pour garantir des soins médicaux fiables et de
-qualité.
+Le canton peut prévoir que l’autorisation de pratiquer à titre indépendant soit soumise à des restrictions temporelles, géographiques ou techniques ainsi qu’à des charges
+pour autant que ces restrictions et ces charges soient imposées par la Confédération
+ou qu’elles soient nécessaires pour garantir des soins médicaux fiables et de qualité.
 Art. 38
 
 Retrait de l’autorisation
@@ -1045,14 +1081,7 @@ Dénomination professionnelle
 Après avoir consulté la Commission des professions médicales, le Conseil fédéral
 règle la manière dont les diplômes et les titres postgrades fédéraux peuvent être
 utilisés dans la dénomination professionnelle.
-
-14
-
-Loi sur les professions médicales
-
 Art. 40
-
-811.11
 
 Devoirs professionnels
 
@@ -1105,6 +1134,11 @@ Autorité cantonale de surveillance
 
 canton désigne une autorité chargée de la surveillance des personnes
 exerçant une profession médicale universitaire à titre indépendant sur son territoire.
+15
+
+811.11
+
+Professions sanitaires
 
 2 Cette autorité de surveillance prend les mesures nécessaires pour faire respecter les
 
@@ -1135,11 +1169,6 @@ un blâme;
 c.
 
 une amende de 20 000 francs au plus;
-15
-
-811.11
-
-Professions sanitaires
 
 d.
 
@@ -1179,7 +1208,13 @@ Effets de l’interdiction de pratiquer à titre indépendant
 1 L’interdiction de pratiquer s’applique sur tout le territoire suisse.
 2 Elle rend caduque toute autorisation de pratiquer à titre indépendant.
 
+16
+
+Professions médicales. LF
+
 Art. 46
+
+811.11
 
 Prescription
 
@@ -1201,10 +1236,6 @@ pénal, le délai de prescription plus long prévu par le droit pénal s’appli
 risques auxquels la santé publique est exposée en raison du comportement d’une
 personne qui fait l’objet d’une procédure disciplinaire.
 
-16
-
-Loi sur les professions médicales
-
 Chapitre 7
 Section 1
 
@@ -1214,8 +1245,6 @@ Accréditation
 Art. 47
 
 Instance d’accréditation
-
-811.11
 
 1 L’accréditation des filières d’études menant à l’obtention d’un diplôme fédéral
 
@@ -1232,40 +1261,18 @@ Organe d’accréditation
 1 L’examen des demandes d’accréditation adressées par des hautes écoles universi-
 
 taires relève de la compétence de l’organe d’accréditation et d’assurance qualité visé
-à l’art. 7 LAU6; il relève de la compétence d’une institution d’accréditation internationalement reconnue lorsque l’institution à accréditer en fait la demande auprès
+à l’art. 7 LAU12; il relève de la compétence d’une institution d’accréditation internationalement reconnue lorsque l’institution à accréditer en fait la demande auprès
 de l’instance d’accréditation.
 2 Le Conseil fédéral désigne l’organe chargé d’examiner les demandes d’accrédita-
 
 tion déposées par des organisations responsables de filières de formation postgrade.
 Il peut, dans le cadre de la convention du 14 décembre 2000 entre la Confédération
 et les cantons universitaires sur la coopération dans le domaine des hautes écoles
-universitaires7, confier cette tâche à l’organe d’accréditation et d’assurance qualité
+universitaires13, confier cette tâche à l’organe d’accréditation et d’assurance qualité
 visé à l’art. 7 LAU.
 
-Section 2
-
-Commission des professions médicales
-
-Art. 49
-
-Composition et organisation
-
-1 Le
-
-Conseil fédéral institue une Commission des professions médicales et en
-nomme les membres.
-
-2 Il veille à une représentation appropriée de la Confédération, des cantons, des
-hautes écoles universitaires et des milieux professionnels concernés.
-3 La Commission des professions médicales se compose d’une direction ainsi que
-
-d’une section «formation universitaire» et d’une section «formation postgrade». Elle
-dispose d’un secrétariat.
-4 Elle se dote d’un règlement; elle y règle notamment la procédure de décision. Le
-règlement est soumis à l’approbation du département.
-
-6
-7
+12
+13
 
 RS 414.20
 RS 414.205
@@ -1276,6 +1283,27 @@ RS 414.205
 
 Professions sanitaires
 
+Section 2
+
+Commission des professions médicales
+
+Art. 49
+
+Composition et organisation
+
+1 Le Conseil fédéral institue une Commission des professions médicales et en nom-
+
+me les membres.
+2 Il veille à une représentation appropriée de la Confédération, des cantons, des
+
+hautes écoles universitaires et des milieux professionnels concernés.
+3 La Commission des professions médicales se compose d’une direction ainsi que
+
+d’une section «formation universitaire» et d’une section «formation postgrade». Elle
+dispose d’un secrétariat.
+4 Elle se dote d’un règlement; elle y règle notamment la procédure de décision. Le
+règlement est soumis à l’approbation du département.
+
 Art. 50
 
 Tâches
@@ -1283,7 +1311,7 @@ Tâches
 1 La Commission des professions médicales a les tâches et les compétences suivan-
 
 tes:
-a.8 conseiller l’organe d’accréditation, le Conseil fédéral, le département, la
+a.14 conseiller l’organe d’accréditation, le Conseil fédéral, le département, la
 Conférence universitaire suisse et l’instance d’accréditation indépendante au
 sens de l’art. 47, al. 1, sur les questions touchant à la formation universitaire
 et à la formation postgrade;
@@ -1291,7 +1319,7 @@ b.
 
 rendre des avis sur les requêtes d’accréditation dans les domaines de la formation universitaire et de la formation postgrade;
 
-c.9 rédiger régulièrement des rapports destinés au département, à la Conférence
+c.15 rédiger régulièrement des rapports destinés au département, à la Conférence
 universitaire suisse et à l’instance d’accréditation indépendante au sens de
 l’art. 47, al. 1;
 d.
@@ -1319,6 +1347,19 @@ Art. 51
 Compétence, but et contenu
 
 1 Le département tient le registre des professions médicales universitaires.
+
+14
+15
+
+18
+
+Rectifiée par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+Rectifiée par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+
+Professions médicales. LF
+
+811.11
+
 2 Ce registre sert à l’information et à la protection des patients, à l’assurance qualité,
 
 à des fins statistiques, à l’établissement de la démographie médicale et à l’information de services étrangers. En outre, il a pour but de simplifier les procédures
@@ -1326,32 +1367,15 @@ nécessaires à l’octroi d’une autorisation de pratiquer.
 3 Le registre contient les données nécessaires pour atteindre les buts visés à l’al. 2.
 
 En font aussi partie les données sensibles au sens de l’art. 3, let. c, de la loi fédérale
-du 19 juin 1992 sur la protection des données10.
+du 19 juin 1992 sur la protection des données16.
 4 Le registre contient notamment les informations nécessaires aux cantons et aux
 
 organes fédéraux dans le cadre de l’application de la loi fédérale du 18 mars 1994
-sur l’assurance-maladie11.
+sur l’assurance-maladie17.
 5 Le Conseil fédéral édicte des dispositions sur les données personnelles contenues
 
 dans le registre et les modalités de leur traitement.
-
-8
-9
-10
-11
-
-18
-
-Rectifiée par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
-Rectifiée par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
-RS 235.1
-RS 832.10
-
-Loi sur les professions médicales
-
 Art. 52
-
-811.11
 
 Obligation d’annoncer
 
@@ -1389,6 +1413,18 @@ plétée, dix ans après la levée de ladite interdiction, par la mention «radi
 la personne en question a 80 ans ou qu’une autorité annonce son décès. Les données
 peuvent ensuite être utilisées à des fins statistiques sous une forme anonyme.
 
+16
+17
+
+RS 235.1
+RS 832.10
+
+19
+
+811.11
+
+Professions sanitaires
+
 Chapitre 8
 Section 1
 
@@ -1400,10 +1436,7 @@ Art. 55
 Décisions des organisations responsables des filières de
 formation postgrade
 
-Les organisations responsables des filières de formation postgrade accréditées prennent, en se conformant à la loi fédérale du 20 décembre 1968 sur la procédure administrative12, des décisions sur:
-
-12
-
+Les organisations responsables des filières de formation postgrade accréditées prennent, en se conformant à la loi fédérale du 20 décembre 1968 sur la procédure administrative18, des décisions sur:
 a.
 
 la validation de périodes de formation postgrade;
@@ -1415,14 +1448,6 @@ l’admission à l’examen final;
 c.
 
 la réussite de l’examen final;
-
-RS 172.021
-
-19
-
-811.11
-
-Professions sanitaires
 
 d.
 
@@ -1448,7 +1473,7 @@ au sens de l’art. 47, al. 1,
 en matière d’accréditation de filières d’études peuvent faire l’objet d’un recours
 devant une instance d’arbitrage. La convention du 14 décembre 2000 entre la
 Confédération et les cantons universitaires sur la coopération dans le domaine des
-hautes écoles universitaires13 règle l’organisation de cette instance d’arbitrage.14
+hautes écoles universitaires19 règle l’organisation de cette instance d’arbitrage.20
 
 2 Les décisions de l’instance d’arbitrage peuvent faire l’objet d’un recours devant le
 
@@ -1462,9 +1487,23 @@ Art. 58
 Est punie d’une amende toute personne:
 a.
 
+18
+19
+20
+
+20
+
 qui prétend être titulaire d’un diplôme ou d’un titre postgrade régi par la présente loi alors qu’elle ne l’a pas obtenu régulièrement;
 
+RS 172.021
+RS 414.205
+Rectifié par la CdR de l’Ass. féd. (art. 58, al. 1, LParl; RS 171.10).
+
+Professions médicales. LF
+
 b.
+
+811.11
 
 qui utilise une dénomination faisant croire à tort qu’elle a terminé une formation universitaire ou une formation postgrade régie par la présente loi.
 
@@ -1485,24 +1524,12 @@ Exécution
 
 Le Conseil fédéral édicte les dispositions d’exécution.
 
-13
-14
-
-20
-
-RS 414.205
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 58, al. 1, LParl – RS 171.10).
-
-Loi sur les professions médicales
-
 Section 2
-
-811.11
 
 Abrogation du droit en vigueur
 
 Art. 61
-La loi fédérale du 19 décembre 1877 concernant l’exercice des professions de médecin, de pharmacien et de vétérinaire dans la Confédération suisse15 est abrogée.
+La loi fédérale du 19 décembre 1877 concernant l’exercice des professions de médecin, de pharmacien et de vétérinaire dans la Confédération suisse21 est abrogée.
 
 Section 3
 
@@ -1535,6 +1562,16 @@ premier examen fédéral organisé selon la présente loi pour la médecine
 humaine, la médecine dentaire, la pharmacie et la médecine vétérinaire aura lieu
 quatre ans après l’entrée en vigueur de la présente loi.
 
+21
+
+[RS 4 303; RO 2000 1891 ch. III 1, 2002 701 ch. I 3, 2006 2197 annexe ch. 88]
+
+21
+
+811.11
+
+Professions sanitaires
+
 6 Le premier examen fédéral organisé selon la présente loi pour la chiropratique aura
 
 lieu un an après l’entrée en vigueur de la présente loi.
@@ -1549,16 +1586,7 @@ vigueur de la présente loi, mènent à l’obtention d’un diplôme fédéral 
 à une profession médicale sont considérées comme accréditées.
 2 Cette accréditation est valable cinq ans.
 
-15
-
-[RS 4 303; RO 2000 1891 ch. III 1, 2002 701 ch. I 3, 2006 2197 annexe ch. 88]
-
-21
-
-811.11
 Art. 64
-
-Professions sanitaires
 
 Accréditation de filières de formation postgrade après l’entrée
 en vigueur de la présente loi
@@ -1604,16 +1632,17 @@ rieurs à l’entrée en vigueur de la présente loi.
 2 Une interdiction temporaire ou définitive de pratiquer à titre indépendant peut être
 
 prononcée pour des actes antérieurs à l’entrée en vigueur de la présente loi qui
-constituent une violation du devoir professionnel visé à l’art. 40, let. a, si cette
-mesure répond à un motif impérieux de santé publique.
 
 22
 
-Loi sur les professions médicales
-
-Section 4
+Professions médicales. LF
 
 811.11
+
+constituent une violation du devoir professionnel visé à l’art. 40, let. a, si cette
+mesure répond à un motif impérieux de santé publique.
+
+Section 4
 
 Référendum et entrée en vigueur
 
@@ -1621,12 +1650,12 @@ Art. 68
 1 La présente loi est sujette au référendum.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur16: 1er septembre 2007
+Date de l’entrée en vigueur22: 1er septembre 2007
 Art. 35 et 51 à 54: 1er septembre 2008
 
-16
+22
 
-ACF du 27 juin 2007 (RO 2007 4053).
+ACF du 27 juin 2007
 
 23
 
