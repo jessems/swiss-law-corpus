@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2002/243"
 title: "Accord du 21 juin 1999 entre la Confédération suisse d'une part, et la Communauté européenne et ses États membres, d'autre part, sur la libre circulation des personnes (avec annexes, prot. et acte final)"
 short: "ALCP"
 lang: "fr"
-version: "2012-08-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20120821/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20120821-fr-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/243/20130901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-243-20130901-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 8 octobre 19991
 Instrument de ratification suisse déposé le 16 octobre 2000
 Entré en vigueur le 1er juin 2002
 
-(Etat le 21 août 2012)
+(Etat le 1er septembre 2013)
 
 La Confédération suisse,
 d’une part,
@@ -51,10 +51,10 @@ RO 2002 1529; FF 1999 5440
 1
 Art. 1 al. 1 let. g de l’AF du 8 oct. 1999 (RO 2002 1527 1528)
 2
-Nouvelle teneur selon l’art. 2 ch. 1 du prot. du 27 mai 2008 (participation de la Bulgarie
-et de la Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin
-2008 et approuvé par l’Ass. féd. le 13 juin 2008 et en vigueur depuis le 1er juin 2009 (RO
-2009 2421 2411, 2012 4479; FF 2008 1927). (RO 2009 2421 2411; FF 2008 1927).
+Nouvelle teneur selon l’art. 2 ch. 1 du Prot. du 27 mai 2008 (Participation de la Bulgarie
+et de la Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le
+13 juin 2008, en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479;
+FF 2008 1927).
 
 1
 
@@ -291,14 +291,14 @@ année à compter de l’entrée en vigueur du protocole susmentionné. En l’a
 4
 5
 
-Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur la
+Introduit par l’art. 2 let. b du Prot. du 26 oct. 2004 relatif à l’extension de l’Ac. sur la
 libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
-l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995 979;
+l’Ass. féd. le 17 déc. 2004, en vigueur depuis le 1er avril 2006 (RO 2006 995 979;
 FF 2004 5523 6187).
 Prorogées jusqu’à cette date par notification du 29 mai 2007 (RO 2008 573).
-Introduit par l’art. 2 ch. 2 du prot. du 27 mai 2008 (participation de la Bulgarie et de la
-Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008 et
-en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
+Introduit par l’art. 2 ch. 2 du Prot. du 27 mai 2008 (Participation de la Bulgarie et de la
+Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008, en
+vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
 
 5
 
@@ -349,14 +349,14 @@ la même période, des conditions de qualification peuvent être maintenues, pou
 
 Mesures prorogées jusqu’au 31 mai 2014 par notification de la Suisse du 27 mai 2011
 (RO 2011 4127).
-Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur la
+Introduit par l’art. 2 let. b du Prot. du 26 oct. 2004 relatif à l’extension de l’Ac. sur la
 libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
-l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995 979;
+l’Ass. féd. le 17 déc. 2004, en vigueur depuis le 1er avril 2006 (RO 2006 995 979;
 FF 2004 5523 6187).
-NACE: règlement (CEE) no 3037/90 du Conseil du 9.10.1990 relatif à la nomenclature
-statistique des activités économiques dans la Communauté européenne (JO L 293 du
-24.10.1990, p. 1), modifié en dernier lieu par le règlement (CE) no 29/2002 de
-la Commission du 19.12.2001 (JO L 6 du 10.1.2002, p. 3).
+NACE: R (CEE) no 3037/90 du Conseil du 9.10.1990 relatif à la nomenclature statistique
+des activités économiques dans la CE (JO L 293 du 24.10.1990, p. 1), modifié en dernier
+lieu par le R (CE) no 29/2002 de la Commission du 19.12.2001 (JO L 6 du 10.1.2002,
+p. 3).
 
 Libre circulation des personnes. Ac. avec la CE
 
@@ -402,14 +402,12 @@ susmentionnés.
 Les travailleurs peuvent solliciter un titre de séjour de courte durée au titre de contingents
 mentionnés au par. 3a même pour une durée inférieure à quatre mois.
 Prorogées jusqu’à cette date par notification du 29 mai 2007 (RO 2008 573).
-Introduit par l’art. 2 ch. 2 du prot. du 27 mai 2008 (participation de la Bulgarie et de la
-Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008 et
-en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
-NACE: règlement (CEE) no 3037/90 du Conseil du 9 oct. 1990 relatif à la
-nomenclature statistique des activités économiques dans la Communauté européenne
-(JO L 293 du 24.10.1990, p. 1), modifié en dernier lieu par le règlement (CE)
-no 1882/2003 du Parlement européen et du Conseil du 29 sept. 2003
-(JO L 284 du 31.10.2003, p. 1).
+Introduit par l’art. 2 ch. 2 du Prot. du 27 mai 2008 (Participation de la Bulgarie et de la
+Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008, en
+vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
+NACE: R (CEE) no 3037/90 du Conseil du 9 oct. 1990 relatif à la nomenclature statistique des activités économiques dans la CE (JO L 293 du 24.10.1990, p. 1), modifié en
+dernier lieu par le R (CE) no 1882/2003 du Parlement européen et du Conseil du
+29 sept. 2003 (JO L 284 du 31.10.2003, p. 1).
 Les travailleurs peuvent solliciter un titre de séjour de courte durée au titre des
 contingents mentionnés au par. 3b même pour une durée inférieure à quatre mois.
 
@@ -452,14 +450,14 @@ conformément au calendrier suivant:
 
 Mesures prorogées jusqu’au 31 mai 2014 par notification de la Suisse du 27 mai 2011
 (RO 2011 4127).
-Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur la
+Introduit par l’art. 2 let. b du Prot. du 26 oct. 2004 relatif à l’extension de l’Ac. sur la
 libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
-l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995 979;
+l’Ass. féd. le 17 déc. 2004, en vigueur depuis le 1er avril 2006 (RO 2006 995 979;
 FF 2004 5523 6187).
-Ces titres sont délivrés en plus du contingent mentionné à l’art. 10 de l’accord qui sont
+Ces titres sont délivrés en plus du contingent mentionné à l’art. 10 de l’Ac. qui sont
 réservés aux travailleurs salariés et indépendants qui sont des ressortissants des Etats
-membres à la date de signature de l’accord (21 juin 1999) ou des ressortissants de
-la République de Chypre ou de la République de Malte. Ces titres sont également délivrés
+membres à la date de signature de l’Ac. (21 juin 1999) ou des ressortissants de la
+République de Chypre ou de la République de Malte. Ces titres sont également délivrés
 en plus des titres délivrés par le biais des accords bilatéraux existants d’échange de
 stagiaires.
 
@@ -553,15 +551,15 @@ au même niveau.
 
 18
 
-Introduit par l’art. 2 ch. 2 du prot. du 27 mai 2008 (participation de la Bulgarie et de la
-Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008 et
-en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
-Ces titres sont délivrés en plus des contingents mentionnés à l’art. 10 du présent accord
-qui sont réservés aux travailleurs salariés et indépendants ressortissants des États
-membres à la date de signature de l’accord (21 juin 1999) et des États membres qui sont
-devenus parties contractantes au présent accord par le biais du protocole de 2004. Ces
-titres viennent également en sus des titres délivrés dans le cadre des accords bilatéraux
-existants d’échange de stagiaires entre la Suisse et les nouveaux États membres.
+Introduit par l’art. 2 ch. 2 du Prot. du 27 mai 2008 (Participation de la Bulgarie et de la
+Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008, en
+vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
+Ces titres sont délivrés en plus des contingents mentionnés à l’art. 10 du présent Ac. qui
+sont réservés aux travailleurs salariés et indépendants ressortissants des États membres à
+la date de signature de l’Ac. (21 juin 1999) et des États membres qui sont devenus parties
+contractantes au présent Ac. par le biais du Prot. de 2004. Ces titres viennent également
+en sus des titres délivrés dans le cadre des Ac. bilatéraux existants d’échange de stagiaires
+entre la Suisse et les nouveaux États membres.
 
 9
 
@@ -622,18 +620,18 @@ accord concernant la participation, en tant que parties contractantes, de la Ré
 
 10
 
-Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur la
+Introduit par l’art. 2 let. b du Prot. du 26 oct. 2004 relatif à l’extension de l’Ac. sur la
 libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
-l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995 979;
+l’Ass. féd. le 17 déc. 2004, en vigueur depuis le 1er avril 2006 (RO 2006 995 979;
 FF 2004 5523 6187).
 Prorogées jusqu’à cette date par notification du 29 mai 2009 (RO 2009 3075).
-Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur la
+Introduit par l’art. 2 let. b du Prot. du 26 oct. 2004 relatif à l’extension de l’Ac. sur la
 libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
-l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995 979;
+l’Ass. féd. le 17 déc. 2004, en vigueur depuis le 1er avril 2006 (RO 2006 995 979;
 FF 2004 5523 6187).
-Introduit par l’art. 2 ch. 2 du prot. du 27 mai 2008 (participation de la Bulgarie et de la
-Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008 et
-en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
+Introduit par l’art. 2 ch. 2 du Prot. du 27 mai 2008 (Participation de la Bulgarie et de la
+Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008, en
+vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
 
 0.142.112.681
 
@@ -690,9 +688,9 @@ renouvellement de leur titre de séjour; l’épuisement des limites quantitativ
 est pas opposable. Les titulaires d’un titre de séjour d’une durée égale ou supérieure
 23
 
-Introduit par l’art. 2 let. b du prot. du 26 oct. 2004 relatif à l’extension de l’accord sur la
+Introduit par l’art. 2 let. b du Prot. du 26 oct. 2004 relatif à l’extension de l’Ac. sur la
 libre circulation des personnes aux nouveaux Etats membres de la CE, approuvé par
-l’Ass. féd. le 17 déc. 2004 et en vigueur depuis le 1er avril 2006 (RO 2006 995 979;
+l’Ass. féd. le 17 déc. 2004, en vigueur depuis le 1er avril 2006 (RO 2006 995 979;
 FF 2004 5523 6187).
 
 11
@@ -734,9 +732,9 @@ appel à l’instance judiciaire nationale compétente.
 
 12
 
-Introduit par l’art. 2 ch. 2 du prot. du 27 mai 2008 (participation de la Bulgarie et de la
-Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008 et
-en vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
+Introduit par l’art. 2 ch. 2 du Prot. du 27 mai 2008 (Participation de la Bulgarie et de la
+Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008, en
+vigueur depuis le 1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
 
 Libre circulation des personnes. Ac. avec la CE
 
@@ -959,8 +957,8 @@ RS 0.916.026.81
 RS 0.946.526.81
 RS 0.172.052.68
 RS 0.420.513.1
-Cet accord est reconduit pour une durée indéterminée (voir l’art. 1 de l’AF du 13 juin
-2008 – RO 2009 2411).
+Cet Ac. est reconduit pour une durée indéterminée (voir l’art. 1 de l’AF du 13 juin 2008;
+RO 2009 2411).
 
 Libre circulation des personnes. Ac. avec la CE
 
@@ -1002,11 +1000,12 @@ droit est constaté par la délivrance d’un titre de séjour ou spécifique po
 
 32
 
-Mise à jour selon les art. 2 let. c et 5 du prot. du 26 oct. 2004 (extension de l’ac. sur la
+Mise à jour selon les art. 2 let. c et 5 du Prot. du 26 oct. 2004 (extension de l’Ac. sur la
 libre circulation des personnes aux nouveaux Etats membres de la CE), approuvé par
 l’Ass. féd. le 17 déc. 2004 (RO 2006 995 979; FF 2004 5523 6187) et l’art. 2 ch. 3 du
-prot. du 27 mai 2008 (participation de la Bulgarie et de la Roumanie à la suite de leur adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008 et en vigueur depuis le 1er juin
-2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
+Prot. du 27 mai 2008 (Participation de la Bulgarie et de la Roumanie à la suite de leur
+adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008, en vigueur depuis le
+1er juin 2009 (RO 2009 2421 2411, 2012 4479; FF 2008 1927).
 
 17
 
@@ -1112,11 +1111,11 @@ de santé publique.
 36
 37
 
-Tels qu’en vigueur à la date de la signature de l’accord.
-Tels qu’en vigueur à la date de la signature de l’accord.
-Telles qu’en vigueur à la date de la signature de l’accord.
-Telles qu’en vigueur à la date de la signature de l’accord.
-Telles qu’en vigueur à la date de la signature de l’accord.
+Tels qu’en vigueur à la date de la signature de l’Ac.
+Tels qu’en vigueur à la date de la signature de l’Ac.
+Telles qu’en vigueur à la date de la signature de l’Ac.
+Telles qu’en vigueur à la date de la signature de l’Ac.
+Telles qu’en vigueur à la date de la signature de l’Ac.
 
 19
 
@@ -1414,7 +1413,7 @@ ii)
 des services financiers dont l’exercice exige une autorisation préalable sur le
 territoire d’une partie contractante et dont le prestataire est soumis à un contrôle prudentiel des autorités publiques de cette partie contractante.
 
-Telle qu’en vigueur à la date de la signature de l’accord.
+Telle qu’en vigueur à la date de la signature de l’Ac.
 
 25
 
@@ -1511,7 +1510,7 @@ n’implique aucune obligation d’aliénation.
 qu’un ressortissant national en ce qui concerne l’acquisition des immeubles qui servent à l’exercice d’une activité économique; ces droits n’impliquent aucune obligation d’aliénation lors de son départ de l’Etat d’accueil. Il peut également être auto40
 
 Voir toutefois les mesures transitoires relatives à l’acquisition de terrains et de résidences
-secondaires, à la fin de la présente annexe et celles de l’annexe 1 du prot. du 27 mai 2008
+secondaires, à la fin de la présente annexe et celles de l’annexe 1 du Prot. du 27 mai 2008
 (RO 2009 2421).
 
 27
@@ -1707,15 +1706,14 @@ point a.
 e. Si la République tchèque soumet l’acquisition d’immeubles dans la République
 tchèque par des non-résidents à des conditions pendant la période de transition, celles-ci sont fondées sur des critères transparents, objectifs, stables et publics. Ces
 critères sont appliqués d’une manière non discriminatoire et n’établissent pas de distinction entre les ressortissants tchèques et suisses.
-
+f. S’il existe, à l’expiration de la période de transition, des indices suffisants de
+perturbations graves ou de menace de perturbations graves du marché immobilier
 31
 
 0.142.112.681
 
 Amitié. Etablissement et séjour
 
-f. S’il existe, à l’expiration de la période de transition, des indices suffisants de
-perturbations graves ou de menace de perturbations graves du marché immobilier
 agricole de la République tchèque, le Comité mixte, à la demande de la République
 tchèque, peut décider de proroger la période de transition de trois ans au maximum.
 2. Estonie
@@ -1870,8 +1868,7 @@ appartement et 50 000 Lm pour une maison).
 
 Les ressortissants suisses peuvent aussi établir leur résidence principale
 à Malte à tout moment selon les règles nationales applicables. Le départ
-de Malte n’implique aucune obligation d’aliénation des immeubles
-acquis à titre de résidence principale.
+de Malte n’implique aucune obligation d’aliénation des immeubles acquis à titre de résidence principale.
 
 Les ressortissants suisses qui acquièrent des immeubles dans des zones spécialement désignées par la loi (généralement, des zones faisant partie de projets de régénération urbaine) ne doivent pas obtenir d’autorisation pour ces
 acquisitions, qui ne sont soumises à aucune limitation en ce qui concerne
@@ -2003,15 +2000,16 @@ survivants et invalidité sont exposées dans le protocole joint à la présente
 
 38
 
-Mise à jour selon l’art. 1 de la D no 2/2003 du Comité mixte UE-Suisse du 15 juillet 2003
-(RO 2004 1277), l’art. 5 du prot. du 26 oct. 2004 (extension de l’ac. sur la libre
-circulation des personnes aux nouveaux Etats membres de la CE), approuvé par l’Ass.
-féd. le 17 déc. 2004 (RO 2006 995 979; FF 2004 5523 6187), l’art. 1 de la D no 1/2006 du
-Comité mixte UE-Suisse du 6 juillet 2006 (RO 2006 5851) et l’art. 4 ch. 1 du prot. du
-27 mai 2008 (participation de la Bulgarie et de la Roumanie à la suite de leur adhésion à
-l’UE), approuvé par l’Ass. féd. le 13 juin 2008 et en vigueur depuis le 1er juin 2009 (RO
-2009 2421 2411; FF 2008 1927). Nouvelle teneur selon le ch. 1 de la D no 1/2012 du
-Comité mixte du 31 mars 2012, en vigueur depuis le 1er avril 2012 (RO 2012 2345).
+Mise à jour selon l’art. 1 de la D no 2/2003 du Comité mixte UE-Suisse du 15 juil. 2003
+(RO 2004 1277), l’art. 5 du Prot. du 26 oct. 2004 (Extension de l’Ac. sur la libre
+circulation des personnes aux nouveaux Etats membres de la CE), approuvé par
+l’Ass. féd. le 17 déc. 2004 (RO 2006 995 979; FF 2004 5523 6187), l’art. 1 de la D
+no 1/2006 du Comité mixte UE-Suisse du 6 juil. 2006 (RO 2006 5851) et l’art. 4 ch. 1 du
+Prot. du 27 mai 2008 (Participation de la Bulgarie et de la Roumanie à la suite de leur
+adhésion à l’UE), approuvé par l’Ass. féd. le 13 juin 2008, en vigueur depuis le
+1er juin 2009 (RO 2009 2421 2411; FF 2008 1927). Nouvelle teneur selon le ch. 1 de la
+D no 1/2012 du Comité mixte du 31 mars 2012, en vigueur depuis le 1er avril 2012
+(RO 2012 2345).
 
 Libre circulation des personnes. Ac. avec la CE
 
@@ -2064,8 +2062,6 @@ b)
 
 En ce qui concerne la convention d’assurance chômage du 20 octobre
 198248, modifiée par le protocole additionnel du 22 décembre 199249:
-i) En application de l’art. 8, par. 5, l’Allemagne (commune de Büsingen)
-participe, à hauteur du montant de la contribution cantonale selon le
 
 JO L 166 du 30.4.2004, p. 1; RS 0.831.109.268.1.
 JO L 284 du 30.10.2009, p. 43.
@@ -2078,10 +2074,14 @@ RS 0.837.913.61
 39
 
 0.142.112.681
+i)
 
 Amitié. Etablissement et séjour
 
+En application de l’art. 8, par. 5, l’Allemagne (commune de Büsingen)
+participe, à hauteur du montant de la contribution cantonale selon le
 droit suisse, au coût des places effectives de mesures relatives au marché du travail occupées par des travailleurs soumis à cette disposition.
+
 Espagne-Suisse
 Le point 17 du protocole final de la convention de sécurité sociale du 13 octobre
 196950, modifiée par la convention complémentaire du 11 juin 198251; les personnes
@@ -2105,9 +2105,6 @@ prévoyance professionnelle (loi fédérale sur la prévoyance professionnelle v
 survivants et invalidité).»;
 g) A l’annexe IX, partie II, le texte suivant est ajouté:
 «Suisse
-Les rentes de survivants et d’invalidité au titre du régime obligatoire de prévoyance
-professionnelle (loi fédérale sur la prévoyance professionnelle vieillesse, survivants
-et invalidité).»;
 
 50
 51
@@ -2131,6 +2128,9 @@ Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
+Les rentes de survivants et d’invalidité au titre du régime obligatoire de prévoyance
+professionnelle (loi fédérale sur la prévoyance professionnelle vieillesse, survivants
+et invalidité).»;
 h) A l’annexe X, le texte suivant est ajouté:
 «Suisse
 1. Les prestations complémentaires (Loi fédérale sur les prestations complémentaires du 19 mars 1965) et les prestations similaires prévues par les législations cantonales.
@@ -2167,8 +2167,6 @@ Les dispositions juridiques suisses régissant l’assurance-maladie obligatoire
 s’appliquent aux personnes suivantes qui ne résident pas en Suisse:
 i) les personnes soumises aux dispositions juridiques suisses en vertu du
 titre II du règlement;
-ii) les personnes pour lesquelles la Suisse assumera la charge des prestations en vertu des art. 24, 25 et 26 du règlement;
-iii) les personnes au bénéfice de prestations de l’assurance chômage suisse;
 
 41
 
@@ -2176,6 +2174,10 @@ iii) les personnes au bénéfice de prestations de l’assurance chômage suisse
 
 Amitié. Etablissement et séjour
 
+ii)
+
+les personnes pour lesquelles la Suisse assumera la charge des prestations en vertu des art. 24, 25 et 26 du règlement;
+iii) les personnes au bénéfice de prestations de l’assurance chômage suisse;
 iv) les membres de la famille des personnes visées aux points i) et iii) ou
 d’un travailleur salarié ou non salarié résidant en Suisse qui est assuré
 au titre du régime d’assurance maladie suisse, sauf si ces membres de la
@@ -2215,15 +2217,14 @@ chemin du travail ou de maladie professionnelle, même s’il existe un droit à
 couvertes par une assurance obligatoire dans leur Etat de résidence en vertu du point
 3, let. b), ainsi que les membres de leur famille, bénéficient des dispositions de l’art.
 19 du règlement pendant leur séjour en Suisse.
-6. Aux fins de l’application des art. 18, 19, 20 et 27 du règlement en Suisse,
-l’assureur compétent prend en charge la totalité des coûts facturés.
-
 42
 
 Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
 
+6. Aux fins de l’application des art. 18, 19, 20 et 27 du règlement en Suisse,
+l’assureur compétent prend en charge la totalité des coûts facturés.
 7. Les périodes d’assurance d’indemnités journalières accomplies dans l’assurance
 d’un autre Etat auquel le présent accord s’applique sont prises en compte pour
 réduire ou lever une éventuelle réserve dans l’assurance d’indemnités journalières en
@@ -2265,21 +2266,18 @@ le passé sont concernées.
 Règlement (CEE) nº 574/72 du Conseil, du 21 mars 1972, fixant les modalités d’application du règlement (CEE) no 1408/71 relatif à l’application des
 régimes de sécurité sociale aux travailleurs salariés, aux travailleurs non
 salariés et aux membres de leur famille qui se déplacent à l’intérieur de la
-Communauté62, modifié en dernier lieu par le règlement (CE) no 120/2009
 
 57
 58
 59
 60
 61
-62
 
 JO L 284 du 30.10.2009, p. 1; RS 0.831.109.268.11.
 Pas publié au RO.
 Pas publié au RO.
 RO 2004 121, 2008 4219 4273, 2009 4831.
 JO L 177 du 4.7.2008, p. 1.
-RO 2005 3909, 2008 4273, 2009 621 4845
 
 43
 
@@ -2287,6 +2285,7 @@ RO 2005 3909, 2008 4273, 2009 621 4845
 
 Amitié. Etablissement et séjour
 
+Communauté62, modifié en dernier lieu par le règlement (CE) no 120/2009
 du 9 février 200963, tel qu’applicable entre la Suisse et les Etats membres
 avant l’entrée en vigueur de la présente décision, dans la mesure où le
 règlement (CE) no 883/2004 ou (CE) no 987/2009 y fait référence ou lorsque
@@ -2338,6 +2337,7 @@ européen et du Conseil68.
 Décision F1 de la commission administrative pour la coordination des systèmes de sécurité sociale du 12 juin 2009 concernant l’interprétation de
 l’art. 68 du règlement (CE) no 883/2004 du Parlement européen et du
 
+62
 63
 64
 65
@@ -2347,6 +2347,7 @@ l’art. 68 du règlement (CE) no 883/2004 du Parlement européen et du
 
 44
 
+RO 2005 3909, 2008 4273, 2009 621 4845
 JO L 39 du 10.2.2009, p. 29.
 JO L 209 du 25.7.1998, p. 46.
 JO C 106 du 24.4.2010, p. 1.
@@ -2554,16 +2555,19 @@ applicable:
 
 Seuls les travailleurs qui ont cotisé en Suisse pendant la période minimale
 exigée par la loi fédérale sur l’assurance chômage obligatoire et l’indemnité
+en cas d’insolvabilité (LACI)88 et qui remplissent, en outre, les autres condi-
 
 84
 85
 86
 87
+88
 
 JO C 106 du 24.4.2010, p. 43.
 JO C 106 du 24.4.2010, p. 45.
 JO C 106 du 24.4.2010, p. 49.
 JO C 106 du 24.4.2010, p. 51.
+Qui est de 12 mois.
 
 47
 
@@ -2571,7 +2575,7 @@ JO C 106 du 24.4.2010, p. 51.
 
 Amitié. Etablissement et séjour
 
-en cas d’insolvabilité (LACI)88 et qui remplissent, en outre, les autres conditions du droit à l’indemnité de chômage ont droit aux prestations de
+tions du droit à l’indemnité de chômage ont droit aux prestations de
 l’assurance chômage dans les conditions prévues par la loi.
 1.2
 
@@ -2614,12 +2618,10 @@ Les allocations pour impotents prévues par la loi fédérale du 19 juin 1959 su
 l’assurance invalidité (LAI) et par la loi fédérale du 20 décembre 1946 sur
 l’assurance vieillesse et survivants (LAVS), dans leurs versions révisées du 8 octobre 1999, seront versées uniquement si la personne concernée réside en Suisse.
 
-88
 89
 
 48
 
-Qui est de 12 mois.
 Cotisations rétrocédées pour des travailleurs qui exercent leur droit à l’assurance chômage
 en Suisse après avoir cotisé pendant 12 mois au moins - en plusieurs séjours - en l’espace
 de deux ans.
@@ -2681,11 +2683,12 @@ modifiant l’annexe II de la directive 2005/36/CE du Parlement européen et du 
 
 50
 
-Nouvelle teneur selon l’art. 1 de la D no 2/2011 du Comité mixte UE-Suisse du
-30 sept. 2011, appliqué provisoirement à partir du 1er nov. 2011 (RO 2011 4859). La
-Suisse applique sans restrictions les droits acquis en vertu de la directive 2005/36/CE,
-conformément aux conditions énoncées dans la présente décision et dans son annexe
-(art. 2 de la dite D).
+Nouvelle teneur selon l’art. 1 de la D no 2/2011 du Comité mixte UE-CH du
+30 sept. 2011, approuvé par l’Ass. féd. le 14 déc. 2012, appliquée provisoirement depuis
+le 1er nov. 2011, en vigueur depuis le 1er sept. 2013 (RO 2011 4859, 2013 2415 3033;
+FF 2012 4103). La Suisse applique sans restrictions les droits acquis en vertu de la
+directive 2005/36/CE, conformément aux conditions énoncées dans la présente D et dans
+son annexe (art. 2 de cette D).
 
 Libre circulation des personnes. Ac. avec la CE
 
@@ -3044,11 +3047,19 @@ Durée minimale de formation: 3 ans
 
 Suisse
 
-56
-
 Oto-rhino-laryngologie
 Oto-Rhino-Laryngologie
 Otorinolaringoiatria
+Pédiatrie
+Durée minimale de formation: 4 ans
+
+Suisse
+
+56
+
+Pédiatrie
+Kinder- und Jugendmedizin
+Pediatria
 
 Libre circulation des personnes. Ac. avec la CE
 
@@ -3058,16 +3069,8 @@ Pays
 
 Dénomination
 
-Pédiatrie
-Durée minimale de formation: 4 ans
-Suisse
-
-Pédiatrie
-Kinder- und Jugendmedizin
-Pediatria
 Pneumologie
 Durée minimale de formation: 4 ans
-
 Suisse
 
 Pneumologie
@@ -3105,19 +3108,9 @@ Suisse
 Neurologie
 Neurologie
 Neurologia
-
-57
-
-0.142.112.681
-
-Pays
-
-Amitié. Etablissement et séjour
-
-Dénomination
-
 Psychiatrie
 Durée minimale de formation: 4 ans
+
 Suisse
 
 Psychiatrie et psychothérapie
@@ -3125,6 +3118,16 @@ Psychiatrie und Psychotherapie
 Psichiatria e psicoterapia
 Radiodiagnostic
 Durée minimale de formation: 4 ans
+
+57
+
+0.142.112.681
+
+Amitié. Etablissement et séjour
+
+Pays
+
+Dénomination
 
 Suisse
 
@@ -3160,22 +3163,12 @@ Durée minimale de formation: 5 ans
 
 Suisse
 
-58
-
 Chirurgie pédiatrique
 Kinderchirurgie
 Chirurgia pediatrica
-
-Libre circulation des personnes. Ac. avec la CE
-
-Pays
-
-0.142.112.681
-
-Dénomination
-
 Cardiologie
 Durée minimale de formation: 4 ans
+
 Suisse
 
 Cardiologie
@@ -3186,12 +3179,22 @@ Durée minimale de formation: 4 ans
 
 Suisse
 
+58
+
 Gastroentérologie
 Gastroenterologie
 Gastroenterologia
+
+Libre circulation des personnes. Ac. avec la CE
+
+Pays
+
+0.142.112.681
+
+Dénomination
+
 Rhumatologie
 Durée minimale de formation: 4 ans
-
 Suisse
 
 Rhumatologie
@@ -3221,19 +3224,9 @@ Suisse
 Médecine physique et réadaptation
 Physikalische Medizin und Rehabilitation
 Medicina fisica e riabilitazione
-
-59
-
-0.142.112.681
-
-Pays
-
-Amitié. Etablissement et séjour
-
-Dénomination
-
 Dermato-vénéréologie
 Durée minimale de formation: 3 ans
+
 Suisse
 
 Dermatologie et vénéréologie
@@ -3255,9 +3248,18 @@ Suisse
 Psychiatrie et psychothérapie d’enfants et d’adolescents
 Kinder - und Jugendpsychiatrie und –psychotherapie
 Psichiatria e psicoterapia infantile e dell’adolescenza
+59
+
+0.142.112.681
+
+Pays
+
+Amitié. Etablissement et séjour
+
+Dénomination
+
 Maladies rénales
 Durée minimale de formation: 4 ans
-
 Suisse
 
 Néphrologie
@@ -3276,22 +3278,12 @@ Durée minimale de formation: 4 ans
 
 Suisse
 
-60
-
 Prévention et santé publique
 Prävention und Gesundheitswesen
 Prevenzione e salute pubblica
-
-Libre circulation des personnes. Ac. avec la CE
-
-Pays
-
-0.142.112.681
-
-Dénomination
-
 Pharmacologie
 Durée minimale de formation: 4 ans
+
 Suisse
 
 Pharmacologie et toxicologie cliniques
@@ -3316,6 +3308,16 @@ Allergologia e immunologia clinica
 Médecine nucléaire
 Durée minimale de formation: 4 ans
 
+60
+
+0.142.112.681
+
+Libre circulation des personnes. Ac. avec la CE
+
+Pays
+
+Dénomination
+
 Suisse
 
 Médecine nucléaire
@@ -3332,12 +3334,7 @@ Mund-, Kiefer- und Gesichtschirurgie
 Chirurgia oro-maxillo-facciale
 »
 
-61
-
-0.142.112.681
 h.
-
-Amitié. Etablissement et séjour
 
 L’annexe V, point 5.1.4, de la directive, est complétée par le texte suivant:
 
@@ -3409,6 +3406,28 @@ infirmier
 1er juin
 2002
 
+1. Diplomierte
+Pflegefachfrau,
+diplomierter
+Pflegefachmann
+Infermiera diplomata e infermiere
+diplomato
+
+Pflegefachfrau,
+Pflegefachmann
+Infermiera,
+infermiere
+
+61
+
+0.142.112.681
+
+2. Bachelor of
+Science en soins
+infirmiers
+
+Amitié. Etablissement et séjour
+
 Ecoles qui proposent des filières
 de formation
 reconnues par
@@ -3422,21 +3441,6 @@ formazione riconosciuti dallo Stato
 Infirmière,
 infirmier
 
-1. Diplomierte
-Pflegefachfrau,
-diplomierter
-Pflegefachmann
-Infermiera diplomata e infermiere
-diplomato
-2. Bachelor of
-Science en soins
-infirmiers
-
-Pflegefachfrau,
-Pflegefachmann
-Infermiera,
-infermiere
-
 30 septembre
 2011
 
@@ -3446,13 +3450,6 @@ Infermiera,
 infermiere
 
 »
-
-62
-
-0.142.112.681
-
-Libre circulation des personnes. Ac. avec la CE
-
 j.
 
 L’annexe V, point 5.3.2, de la directive, est complétée par le texte suivant:
@@ -3514,6 +3511,8 @@ L’annexe V, point 5.3.3, de la directive, est complétée par le texte suivant
 Orthodontie
 Pays
 
+62
+
 Titre de formation
 
 Organisme qui délivre le titre de
@@ -3521,6 +3520,10 @@ formation
 
 Date de
 référence
+
+0.142.112.681
+
+Libre circulation des personnes. Ac. avec la CE
 
 Suisse
 
@@ -3530,9 +3533,6 @@ d’orthodontiste
 Département fédéral de
 l’intérieur et Société Suisse
 d’Odonto-stomatologie
-
-1er juin
-2002
 
 Diplom für
 Kieferorthopädie
@@ -3548,11 +3548,8 @@ Dipartimento federale
 dell’interno e Società Svizzera
 di Odontologia e Stomatologia
 
-63
-
-0.142.112.681
-
-Amitié. Etablissement et séjour
+1er juin
+2002
 
 Oralchirurgie/Mundchirurgie
 Pays
@@ -3644,10 +3641,20 @@ Titre professionnel
 Date de
 référence
 
+63
+
+0.142.112.681
+
 Suisse
 
 Sage-femme
 diplômée
+Diplomierte
+Hebamme
+Levatrice
+diplomata
+
+Amitié. Etablissement et séjour
 
 Ecoles qui proposent des filières de
 formation reconnues
@@ -3658,27 +3665,16 @@ durchführen
 Scuole che propongono dei cicli di
 formazione riconosciuti dallo Stato
 
-Sage-femme
-
 1er juin
 2002
 
-Diplomierte
-Hebamme
-Levatrice
-diplomata
+Sage-femme
 
 Hebamme
 
 Levatrice
 
 »
-64
-
-0.142.112.681
-
-Libre circulation des personnes. Ac. avec la CE
-
 n.
 
 L’annexe V, point 5.6.2, de la directive, est complétée par le texte suivant:
@@ -3732,14 +3728,6 @@ Titre de formation
 Organisme qui délivre
 le titre de formation
 
-Certificat qui
-accompagne le titre
-de formation
-
-Année
-académique de
-référence
-
 Suisse
 
 Diploma di
@@ -3779,35 +3767,25 @@ Haute école
 spécialisée de Suisse
 occidentale (HES-SO)
 zusammen mit der
-Berner Fachhochschule (BFH)
+Berner Fachhoch-
 
 2007–2008
 
-Master of Arts FHNW Fachhochschule
-in Architektur
-Nordwestschweiz
-FHNW
+64
 
-–
+Certificat qui
+accompagne le titre
+de formation
 
-2007–2008
-
-Master of Arts FHZ
-in Architektur
-
-–
-
-2007–2008
-
-Fachhochschule Zentralschweiz (FHZ)
-
-65
+Année
+académique de
+référence
 
 0.142.112.681
 
-Pays
+Libre circulation des personnes. Ac. avec la CE
 
-Amitié. Etablissement et séjour
+Pays
 
 Titre de formation
 
@@ -3821,6 +3799,24 @@ de formation
 Année
 académique de
 référence
+
+Master of Arts FHNW Fachhochschule
+in Architektur
+Nordwestschweiz
+FHNW
+
+–
+
+2007–2008
+
+Master of Arts FHZ
+in Architektur
+
+Fachhochschule Zentralschweiz (FHZ)
+
+–
+
+2007–2008
 
 Master of Arts ZFH
 in Architektur
@@ -3857,6 +3853,8 @@ Eidgenössische Technische Hochschule Zürich
 
 2007–2008
 
+schule (BFH)
+
 »
 p.
 
@@ -3889,39 +3887,30 @@ arch. dipl. PF
 Architekt REG A
 Architetto REG A
 »
+65
+
+0.142.112.681
 2 a.
+
+Amitié. Etablissement et séjour
 
 377 L 0249: directive 77/249/CEE du Conseil du 22 mars 1977 tendant à
 faciliter l’exercice effectif de la libre prestation de services par les avocats
 (JO L 78 du 26.3.1977, p. 17),
 modifiée par:
 – 1 79 H: acte relatif aux conditions d’adhésion de la République hellénique et aux adaptations des traités (JO L 291 du 19.11.1979, p. 91),
-
-66
-
-Libre circulation des personnes. Ac. avec la CE
-
-–
-–
-
-–
-
-–
-
-0.142.112.681
-
-185 I: acte relatif aux conditions d’adhésion du Royaume d’Espagne et
+– 185 I: acte relatif aux conditions d’adhésion du Royaume d’Espagne et
 de la République portugaise et aux adaptations des traités (JO L 302 du
 15.11.1985, p. 160),
-la décision 95/1/CE, Euratom, CECA, du Conseil de l’Union européenne, du 1er janvier 1995, portant adaptation des instruments relatifs à
+– la décision 95/1/CE, Euratom, CECA, du Conseil de l’Union européenne, du 1er janvier 1995, portant adaptation des instruments relatifs à
 l’adhésion de nouveaux Etats membres à l’Union Européenne (JO L 1
 du 1.1.1995, p. 1),
-1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
+– 1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
 République de Lettonie, de la République de Lituanie, de la République
 de Hongrie, de la République de Malte, de la République de Pologne,
 de la République de Slovénie et de la République slovaque et aux adaptations des traités qui fondent l’Union européenne (JO L 236 du
 23.9.2003, p. 33),
-la directive 2006/100/CE du Conseil du 20 novembre 2006 portant
+– la directive 2006/100/CE du Conseil du 20 novembre 2006 portant
 adaptation de certaines directives dans le domaine de la libre circulation
 des personnes, en raison de l’adhésion de la Bulgarie et de la Roumanie
 (JO L 363 du 20.12.2006, p. 141).
@@ -3949,18 +3938,22 @@ modifiée par:
 – 1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
 République de Lettonie, de la République de Lituanie, de la République
 de Hongrie, de la République de Malte, de la République de Pologne,
-de la République de Slovénie et de la République slovaque et aux
-adaptations des traités qui fondent l’Union européenne (JO L 236 du
-23.9.2003, p. 33),
-– la directive 2006/100/CE du Conseil du 20 novembre 2006 portant
-adaptation de certaines directives dans le domaine de la libre circulation
-des personnes, en raison de l’adhésion de la Bulgarie et de la Roumanie
-(JO L 363 du 20.12.2006, p. 141).
-67
+
+66
+
+Libre circulation des personnes. Ac. avec la CE
+
+–
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+de la République de Slovénie et de la République slovaque et aux
+adaptations des traités qui fondent l’Union européenne (JO L 236 du
+23.9.2003, p. 33),
+la directive 2006/100/CE du Conseil du 20 novembre 2006 portant
+adaptation de certaines directives dans le domaine de la libre circulation
+des personnes, en raison de l’adhésion de la Bulgarie et de la Roumanie
+(JO L 363 du 20.12.2006, p. 141).
 
 b.
 
@@ -4005,22 +3998,22 @@ du commerce et de la distribution des produits toxiques (JO L 307 du
 18.11.1974, p. 5),
 modifiée par:
 – la décision 95/1/CE, Euratom, CECA, du Conseil de l’Union européenne du 1er janvier 1995 portant adaptation des instruments relatifs à
-l’adhésion de nouveaux Etats membres à l’Union Européenne (JO L 1
-du 1.1.1995, p. 1),
-– 1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
-République de Lettonie, de la République de Lituanie, de la République
-de Hongrie, de la République de Malte, de la République de Pologne,
-de la République de Slovénie et de la République slovaque et aux adap-
-
-68
-
-Libre circulation des personnes. Ac. avec la CE
-
-–
+67
 
 0.142.112.681
 
-tations des traités qui fondent l’Union européenne (JO L 236 du
+–
+
+–
+
+Amitié. Etablissement et séjour
+
+l’adhésion de nouveaux Etats membres à l’Union Européenne (JO L 1
+du 1.1.1995, p. 1),
+1 2003 T: acte relatif aux conditions d’adhésion de la République tchèque, de la République d’Estonie, de la République de Chypre, de la
+République de Lettonie, de la République de Lituanie, de la République
+de Hongrie, de la République de Malte, de la République de Pologne,
+de la République de Slovénie et de la République slovaque et aux adaptations des traités qui fondent l’Union européenne (JO L 236 du
 23.9.2003, p. 33),
 la directive 2006/101/CE du Conseil du 20 novembre 2006 portant
 adaptation des directives 73/239/CEE, 74/557/CEE et 2002/83/CE dans
@@ -4059,16 +4052,17 @@ sur la base de la directive 86/653/CEE.
 Section B:
 Actes dont les parties prennent acte
 Les parties contractantes prennent acte de la teneur de l’acte suivant:
+
+68
+
+Libre circulation des personnes. Ac. avec la CE
+
 7.
-
-389 X 0601: recommandation 89/601/CEE de la Commission, du 8 novembre 1989, concernant la formation des personnels de santé en matière de
-cancer (JO L 346 du 27.11.1989, p. 1).
-
-69
 
 0.142.112.681
 
-Amitié. Etablissement et séjour
+389 X 0601: recommandation 89/601/CEE de la Commission, du 8 novembre 1989, concernant la formation des personnels de santé en matière de
+cancer (JO L 346 du 27.11.1989, p. 1).
 
 Protocole sur les résidences secondaires au Danemark
 Les Parties contractantes conviennent que le Protocole no 1 du Traité instituant la
@@ -4081,11 +4075,11 @@ Les Parties contractantes conviennent que le Protocole no 2 de l’Acte d’Adh�
 Finlande à l’Union Européenne concernant les îles Åland s’applique également à cet
 accord.
 
-70
-
-Libre circulation des personnes. Ac. avec la CE
+69
 
 0.142.112.681
+
+Amitié. Etablissement et séjour
 
 Acte final
 
@@ -4117,11 +4111,11 @@ Déclaration relative à la participation de la Suisse aux Comités.
 Fait à Luxembourg, le vingt et un juin de l’an mil neuf cent quatre-vingt-dix-neuf.
 (Suivent les signatures)
 
-71
+70
+
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
-
-Amitié. Etablissement et séjour
 
 Déclaration commune sur une libéralisation générale de la prestation
 de services
@@ -4153,17 +4147,17 @@ Déclaration de la Suisse sur la politique de migration et d’asile
 La Suisse réaffirme sa volonté de renforcer la coopération avec l’UE et ses Etats
 membres dans le domaine de la politique de migration et d’asile. Dans cette perspective, la Suisse est prête à participer au système de coordination de l’UE en
 matière de demandes d’asile et propose l’engagement de négociations pour la
-91
-
-72
+conclusion d’une convention parallèle à la Convention de Dublin (Convention relative à la détermination de l’Etat responsable de l’examen d’une demande d’asile pré91
 
 RS 0.632.401.2
 
-Libre circulation des personnes. Ac. avec la CE
+71
 
 0.142.112.681
 
-conclusion d’une convention parallèle à la Convention de Dublin (Convention relative à la détermination de l’Etat responsable de l’examen d’une demande d’asile présentée dans l’un des Etats membres des Communautés européennes, signée à Dublin
+Amitié. Etablissement et séjour
+
+sentée dans l’un des Etats membres des Communautés européennes, signée à Dublin
 le 15 juin 1990).
 
 Déclaration de la Suisse sur la reconnaissance
@@ -4209,15 +4203,16 @@ En ce qui concerne les autres Comités traitant des domaines couverts par les pr
 accords et pour lesquels la Suisse, soit a repris l’acquis communautaire, soit
 l’applique par équivalence, la Commission consultera les experts de la Suisse selon
 la formule de l’art. 100 de l’accord EEE92.
+
 92
+
+72
 
 FF 1992 IV 655
 
-73
+Libre circulation des personnes. Ac. avec la CE
 
 0.142.112.681
-
-Amitié. Etablissement et séjour
 
 Déclaration conjointe
 sur l’adaptation de l’annexe III de l’accord
@@ -4235,4 +4230,10 @@ durée, au sens de l’art. 10, par. 1, de l’accord, en faveur de citoyens des
 Etats membres, à compter de la date de signature du présent protocole. Ces contingents sont de 282 permis de longue durée et de 1006 permis de courte durée par an.
 En outre, 2011 travailleurs de courte durée sont admis, par an, pour un séjour inférieur à quatre mois.
 
+73
+
+0.142.112.681
+
 74
+
+Amitié. Etablissement et séjour
