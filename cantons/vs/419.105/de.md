@@ -1,236 +1,283 @@
 ---
 jurisdiction: "VS"
 number: "419.105"
-title: "Reglement über das Ausbildungsprogramm für die Grundausbildung der Pädagogischen Hochschule Wallis (PH)"
+title: "Reglement über das Rahmenausbildungsprogramm für die Grundausbildung der Pädagogischen Hochschule Wallis (PH)"
 lang: "de"
-version: "2001-08-01"
-source: "https://www.lexfind.ch/tolv/96766/de"
+version: "2013-09-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/419.105/versions/1305/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19061"
-format: "pdf"
+format: "lexwork"
 ---
 
 419.105
--1-
 
-Reglement
-über das Ausbildungsprogramm für die
-Grundausbildung der Pädagogischen Hochschule
-Wallis (PH)
-vom 12. März 2003
+Reglement<br>über das Rahmenausbildungsprogramm für die Grundausbildung der Pädagogischen Hochschule Wallis \*
+
+(PH)
+
+vom 12.03.2003 (Stand 01.09.2013)
+
 Der Staatsrat des Kantons Wallis
-eingesehen das Gesetz über die Pädagogische Hochschule (PH) vom 4.
-Oktober 1996;
-eingesehen das Reglement der EDK über die Anerkennung von
-Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe
-vom 10. Juni 1999;
-eingesehen die Verordnung über Aufnahme und Grundausbildung an der
-Pädagogischen Hochschule (VOPH) vom 14. August 2002;
+
+eingesehen das Gesetz über die Pädagogische Hochschule vom 4. Oktober 1996 (GPH);
+
+eingesehen das Reglement der EDK über die Anerkennung von Hochschuldiplomen für Lehrkräfte der Vorschulstufe und der Primarstufe vom 10. Juni 1999;
+
+eingesehen die Verordnung über Aufnahme und Grundausbildung an der Pädagogischen Hochschule vom 14. August 2002 (VOPH);
+
 auf Antrag des Departements für Erziehung, Kultur und Sport,
+
 beschliesst:
-Art. 1
-Studienprogramm und Bereiche
-1
-Das Studienprogramm der PH basiert auf berufsfeldorientierten Bereichen
-(Berufsfeldern), mit denen die zukünftige Lehrperson in ihrem Berufsalltag zu
-tun haben wird, und auf den im Gesetz über die PH vorgesehenen
-Ausbildungsbereiche.
-2
-Bei den Ausbildungsbereiche entsprechend denjenigen des Artikel 10 des PH
-Gesetzes.
-Art. 2
-Berufsfeldorientierte Bereiche
-1
-Es wird von folgenden berufsfeldorientierten Bereichen ausgegangen:
-- Berufsfeld 1: Gesellschaft und Schulsystem;
-- Berufsfeld 2: Schule und Schulentwicklung;
-- Berufsfeld 3: Unterrichtsführung und Unterrichtsklima;
-- Berufsfeld 4: Unterricht: Planung, Durchführung, Evaluation;
-- Berufsfeld 5: Entwicklung des Kindes und Heterogenität;
-- Berufsfeld 6: Basis und Primarstufe: Grundlagen;
-- Berufsfeld 7E: Spezifischer Unterricht: Basisstufe;
-- Berufsfeld 7M: Spezifischer Unterricht: Primarstufe;
-- Berufsfeld 8: Der reflektierende Praktiker.
-2
-Die Berufsfelder 1 bis 6 und 8 betreffen alle Studierenden. Das Berufsfeld
-7E betrifft nur die Studierenden, die sich auf einen Studienabschluss mit der
-stufenspezifischen Spezialisierung ''Basisstufe'' vorbereiten. Das Berufsfeld
-7M betrifft nur die Studierenden, die sich auf einen Studienabschluss mit der
-stufenspezifischen Spezialisierung ''Primarstufe'' vorbereiten.
 
-419.105
--2Art. 3
-Themenmodule
-1
-Sämtliche Themenmodule werden innerhalb eines Semesters abgehandelt,
-um den Austausch zwischen den Standorten zu ermöglichen.
-2
-Ein Themenmodul umfasst 360 Unterrichtsstunden und zusätzlich ungefähr
-900 Stunden eigene Arbeit für den Studierenden.
-3
-Die obligatorischen Themenmodule gliedern sich folgendermassen:
-Berufsfeldorientierte Bereiche
-Anzahl Themen
-S1 S2 S3 S4 S5 S6 Gesamt
-1
-Gesellschaft und Schulsystem
-1 2 1
-1
-5
-2
-Schule und Schulentwicklung
-1
-1
-2
-3
-Unterrichtsführung und
-1 1 1
-3
-Unterrichtsklima
-4
-Unterricht: Planung, Durch
-2 2 2
-6
-führung, Evaluation
-5
-Entwicklung des Kindes und
-1
-1 2
-4
-Heterogenität
-6
-Basis- und Primarstufe:
-6 4
-1
-11
-Grundlagen
-7E Spezifischer Unterricht:
-4 4 2
-10
-Basisstufe
-7M Spezifischer Unterricht:
-4 4 2
-10
-Primarstufe
-8
-Der reflektierende Praktiker
-1 1 1 2 2
-9
-2 Langzeitthemen über die
-gesamte Ausbildung
-hinweg
-Gesamt Basisstufe
-11 10 4 8 10 5
-50
-Gesamt Primarstufe
-11 10 4 8 10 5
-50
-4
-Aus den von der Schule angebotenen Wahlthemen müssen drei ausgewählt
-werden.
-Art. 4
-Berufspraktische Ausbildung
-Die Praktika mit einer Gesamtdauer von 30 Wochen werden über die gesamte
-Ausbildung hinweg absolviert. Die mit den Praktika verfolgten Ziele stehen in
-engem Zusammenhang mit den Themenmodulen. Die Praktika gliedern sich
-folgendermassen:
-Zeitpunkt des
-Schwerpunkt
-Dauer
-Praktikums
-Vor dem Beginn
-Probepraktikum
-2 Wochen
-der Ausbildung
-1. Semester
-Sensibilisierung
-2 Wochen
-2. Semester
-Orientierung
-2 Wochen
-Evaluation
-2 Wochen
+###### Art. 1 \* Rahmenausbildungsprogramm
 
-419.105
--33. Semester
-4. Semester
-5. Semester
-6. Semester
-Ausserhalb des
-Semesters
+<sup>1</sup> Das vorliegende Reglement legt die Bestimmungen für das Rahmenausbildungsprogramm der Grundausbildung für Anwärter für das Unterrichtswesen in der Vorschul- und Primarstufe fest.
 
-Unterricht
-Kommunikation
-Organisation
-Heterogenität
-Berufliche Handlungskompetenz
-Berufliche Eigenständigkeit
-Wirtschaftspraktikum
+<sup>2</sup> Der Spezialisierungsvermerk "Basisstufe" entspricht einer stufenspezifischen Spezialisierung für die Vorschulstufe und die ersten beiden Jahre der Primar-stufe.
 
-4 Wochen
-4 Wochen
-2 Wochen
-2 Wochen
-3 Wochen
-5 Wochen
-2 Wochen
+<sup>3</sup> Der Spezialisierungsvermerk "Primarstufe" entspricht einer stufenspezifischen Spezialisierung für die Jahre 3 bis 6 der Primarstufe.
 
-Art. 5
-Diplomarbeit
-1
-Die Diplomarbeit erfordert ca. 240 Arbeitsstunden.
-2
-Die Auswahl des Diplomarbeitsthemas und die Festlegung des
-Diplomarbeitsbetreuers erfolgen am Ende des 4. Semesters.
-3
-Die Abgabe der Diplomarbeit erfolgt drei Monate vor Ende des 6. Semesters
-Art. 6
-Vergabe der Kreditpunkte
-1
-Die Vergabe der Kreditpunkte erfolgt gemäss dem ECTS-System (European
-Credit Transfer System), das an den Ausbildungsinstituten der tertiären Stufe
-gültig ist.
-2
-Sie gliedern sich folgendermassen:
-Art der Tätigkeit
-Anzahl
-Gesamt
-Kreditpunkte
-(max. 180
-Kreditpunkte)
-Ausbildung an
-Pflichtthemen
-136
-142
-der Hochschule
-Wahlthemen
-6
-Berufspraktische Praktika
-26
-30
-Ausbildung
-Endgültige Evaluation in
-3
-der beruflichen Praxis
-Wirtschaftspraktikum
-1
-Diplomarbeit:
-8
-8
-Art. 7
-Erweiterung der Unterrichtsbefähigung
-Nach Abschluss der Grundausbildung einer spezifischen Unterrichtsstufe
-(Basis oder Primarstufe) besteht di Möglichkeit die Unterrichtsbefähigung der
-anderen Schulstufe zu erlangen. Die letztere beruht auf der Aneignung von 24
-zusätzlichen Kreditpunkten in den spezifisch didaktisch vorgesehenen
-Themen.
-Art. 8
-Inkrafttreten
-Das vorliegende Reglement wird im Amtsblatt veröffentlicht, um zur
-Eröffnung der Hochschule am 1. August 2001 in Kraft zu treten.
-So angenommen im Staatsrat zu Sitten, den 12. März 2003.
+###### Art. 2 \* Organisation der Ausbildung
 
-419.105
--4Der Präsident des Staatsrats: Thomas Burgener
-Der Staatskanzler: Henri v. Roten
+<sup>1</sup> Das Ausbildungsprogramm umfasst eine Ausbildungslaufbahn, die mit einem Lehrdiplom für die Vorschul- und die Primarstufe abschliesst.
 
-Powered by TCPDF (www.tcpdf.org)
+<sup>2</sup> Für die Ausbildung sind insgesamt 180 Kreditpunkte gemäss der Definition des Europäischen Kredittransfer-und Akkumulationssystems ECTS zu erreichen, was drei Jahren Vollzeitstudium entspricht.
+
+<sup>3</sup> Der erfolgreiche Abschluss der Ausbildung führt zur Befähigung zum Unterrichten sämtlicher Fächer in den ersten acht Schuljahren.
+
+###### Art. 3 \* Unterrichtsprogramm
+
+<sup>1</sup> Das Ausbildungsprogramm der PH basiert auf berufsfeldorientierten Bereichen (Berufsfeldern) gemäss Definition in Artikel 4 des vorliegenden Reglements sowie auf den in Artikel 10 des Gesetzes über die Pädagogische Hochschule (PH-VS) vom 4. Oktober 1996 vorgesehenen Ausbildungsbereichen: pädagogische, psychologische und soziologische Ausbildung; Ausbildung in allgemeiner Didaktik und in Fachdidaktik, praktische Ausbildung verzahnt mit der theoretischen; fachwissenschaftliche Ausbildung; Ausbildung in den musischen und kulturellen Fächern; Einführung in die Forschungsarbeit auf dem Gebiet der Human- und Erziehungswissenschaften.
+
+<sup>2</sup> Die Ausbildung umfasst insbesondere die Erziehungswissenschaften (insbesondere fächerübergreifende Aspekte des Unterrichts, Aspekte der Sonderpädagogik und der interkulturellen Pädagogik), spezifische Didaktik für die Vorschul- und Primarstufe, Fachdidaktik, eventuelle ergänzende Ausbildung in den Unterrichtsfächern sowie die berufspraktische Ausbildung und die Einführung in die Forschungsarbeit.
+
+<sup>3</sup> Die Ausbildung verknüpft - durch einen Prozess des Alternierens und der Integration - Theorie und Praxis sowie Lehre und Forschung.
+
+<sup>4</sup> …
+
+###### Art. 4 \* Berufsfeldorientierte Bereiche
+
+<sup>1</sup> Es wird von folgenden berufsfeldorientierten Bereichen ausgegangen:
+
+- a) Berufsfeld 1: Gesellschaft und Schulsystem;
+- b) Berufsfeld 2: Schule und Schulentwicklung;
+- c) Berufsfeld 3: Unterrichtsführung und Unterrichtsklima;
+- d) Berufsfeld 4: Unterricht: Planung, Durchführung und Evaluation;
+- e) Berufsfeld 5: Entwicklung des Kindes und Heterogenität;
+- f) Berufsfeld 6: Einführung in die Didaktik;
+- g) Berufsfeld 7E: Stufenspezifischer Unterricht - Spezialisierung: Basisstufe;
+- h) Berufsfeld 7M: Stufenspezifischer Unterricht - Spezialisierung: Primarstufe;
+- i) Berufsfeld 8: Ausbildung Praxisreflexion.
+
+<sup>2</sup> Die Berufsfelder 1 bis 6 und 8 betreffen alle Studierenden. Das Berufsfeld 7E betrifft nur die Studierenden, die sich auf einen Studienabschluss mit der stufenspezifischen Spezialisierung "Basisstufe" vorbereiten. Das Berufsfeld 7M betrifft nur die Studierenden, die sich auf einen Studienabschluss mit der stufenspezifischen Spezialisierung "Primarstufe" vorbereiten.
+
+###### Art. 5 \* Vergabe von ECTS-Kreditpunkten
+
+<sup>1</sup> Die Vergabe der ECTS-Kreditpunkte erfolgt im Prinzip pro Semester.
+
+<sup>2</sup> Sie verteilen sich im Einklang mit der Regelung der EDK und gemäss dem Anhang, der integrierender Bestandteil des vorliegenden Reglements ist.
+
+<sup>3</sup> …
+
+###### Art. 6 \* Pflichtkurse
+
+<sup>1</sup> Sämtliche Pflichtkurse laufen im Prinzip über die Dauer eines Semesters. Sie werden gemäss Anhang mit 1 bis 3 ECTS-Kreditpunkten kreditiert.
+
+<sup>2</sup> Die PH kann Pflichtausbildungstage organisieren (Einführungstage für die Ausbildung, Wintersportwoche, Kinderrechtstage und weitere), für die keine Kreditpunkte vergeben werden.
+
+###### Art. 7 \* Wahlkurse und freiwillige Kurse
+
+<sup>1</sup> Aus den von der PH angebotenen Wahlkursen müssen zwei ausgewählt werden.
+
+<sup>2</sup> Die Wahlkurse können im Block über mehrere Tage oder über das gesamte Semester durchlaufend organisiert werden. Sie werden mit einem ECTS-Kreditpunkt kreditiert.
+
+<sup>3</sup> Die PH kann freiwillige Kurse anbieten, insbesondere zum Ausbau der Kenntnisse in den Unterrichtsfächern.
+
+<sup>4</sup> Die PH erlässt Richtlinien zu den Organisationsmodalitäten der Wahlkurse und der freiwilligen Kurse.
+
+###### Art. 7a \* Berufspraktische Ausbildung
+
+<sup>1</sup> Die Praktika werden gemäss Anhang über die gesamte Ausbildung hinweg absolviert.
+
+<sup>2</sup> Die Praktika werden als Blockpraktika oder über die Ausbildung durchlaufende Praktika organisiert.
+
+<sup>3</sup> Die Praktika und die Kurse werden so organisiert, dass ein häufiges Alternieren zwischen Ausbildung an der Hochschule und dem berufspraktischen Feld stattfindet. Die mit den Praktika verfolgten Ziele stehen in engem Zusammenhang mit den Pflicht- und den Wahlkursen.
+
+###### Art. 7b \* Diplomarbeit
+
+<sup>1</sup> Die Diplomarbeit umfasst die schriftliche Arbeit, die Ausbildungsbilanz und die mündliche Verfechtung.
+
+<sup>2</sup> In der Diplomarbeit muss der Studierende eine Problemstellung in Form von Forschungsfragen oder Hypothesen aufstellen, diese eingehend und insbesondere theoretisch (fragestellungsspezifische Literatur) und empirisch (Sammlung von Daten zur Verarbeitung und Auswertung) analysieren.
+
+<sup>3</sup> Die Diplomarbeit entspricht mindestens 8 ECTS-Kreditpunkten gemäss Anhang.
+
+<sup>4</sup> Die Auswahl des Diplomarbeitsthemas und die Festlegung des Diplomarbeitsbetreuers erfolgen am Ende des 4. Semesters.
+
+<sup>5</sup> Die Abgabe der Diplomarbeit erfolgt zu Beginn des 6. Semesters.
+
+<sup>6</sup> Die PH legt die Organisationsmodalitäten für die Diplomarbeit in Richtlinien fest.
+
+###### Art. 8 Inkrafttreten
+
+<sup>1</sup> Das vorliegende Reglement wird im Amtsblatt veröffentlicht, um zur Eröffnung der Hochschule am 1. August 2001 in Kraft zu treten.
+
+# A1 Anhang 1
+
+###### Art. A1-1 Semester 1
+
+<sup>1</sup> Titel der Lernveranstaltung - Berufsfeld - Ausbildungsbereiche - ECTS:
+
+- a) Psychosoziologie Schule und Schulentwicklung - Pädagogische, psychologische und soziologische - Ausbildung - 3 ECTS;
+- b) Lerntheorien Planung, Durchführung und Evaluation - Pädagogische, psychologische und soziologische - Ausbildung - 3 ECTS;
+- c) Unterricht planen Planung, Durchführung und Evaluation - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- d) Lehren und Lernen im Bereich der Grundfertigkeiten des Lernens - Einführung in die Didaktik Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- e) Lehren und Lernen im Bereich Sprache L1 - Einführung in die Didaktik Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- f) Lehren und Lernen im Bereich Mathematik und Mensch und Umwelt - Einführung in die Didaktik Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- g) Lehren und Lernen im Bereich Mathematik und Mensch und Umwelt - Einführung in die Didaktik Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- h) Vorbereitung auf die Fachdidaktik Musik I - Einführung in die Didaktik Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 1 ECTS;
+- i) Vorbereitung auf die Fachdidaktik Bildnerisches Gestalten - Einführung in die Didaktik Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 1 ECTS;
+- j) Vorbereitung auf die Fachdidaktik Rhythmik - Einführung in die Didaktik Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 1 ECTS;
+- k) Einführung in die Forschung Ausbildung Praxisreflexion - Einführung in die Forschungsarbeit auf dem Gebiet der Human- und Erziehungswissenschaften -1 ECTS;
+- l) Praktikum Sensibilisierung für den Lehrberuf: Immersion Ausbildung Praxisreflexion Praktische - Ausbildung verzahnt mit der theoretischen - 3 ECTS.
+
+Total ECTS Semester 1 - 28 ECTS.
+
+###### Art. A1-2 Semester 2
+
+<sup>1</sup> Titel der Lernveranstaltung - Berufsfeld - Ausbildungsbereiche - ECTS:
+
+- a) Klassenführung und Klassenklima I - Unterrichtsführung und Unterrichtsklima - Pädagogische, psychologische und soziologische Ausbildung - 3 ECTS;
+- b) Lerntheorien und deren didaktische Konsequenzen - Planung, Durchführung und Evaluation - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- c) Evaluation und Differenzierung - Individualisierung Planung, Durchführung und Evaluation - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- d) Entwicklung des Kindes - Entwicklung des Kindes und Heterogenität - Pädagogische, psychologische und soziologische Ausbildung - 3 ECTS;
+- e) Unterricht in heterogenen Klassen - Entwicklung des Kindes und Heterogenität - Pädagogische, psychologische und soziologische Ausbildung - 3 ECTS;
+- f) Vorbereitung auf die Fachdidaktik Musik II - Einführung in die Didaktik - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 1 ECTS;
+- g) Vorbereitung auf die Fachdidaktik - Technisches Gestalten - Einführung in die Didaktik Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 1 ECTS;
+- h) Vorbereitung auf die Fachdidaktik Sporterziehung - Einführung in die Didaktik - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 1 ECTS;
+- i) Lehren und Lernen im Bereich der Sprachen L2 und L3 - Einführung in die Didaktik - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- j) Didaktik der Unterrichtssprache I (Semester 2 oder 4) - Stufenspezifischer - Unterricht: Basisstufe Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- k) Didaktik in Religion und Ethik - Stufenspezifischer Unterricht: Basisstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- l) Didaktik der Unterrichtssprache I (Semester 2 oder 4) - Stufenspezifischer - Unterricht: Primarstufe Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- m) Didaktik in Religion und Ethik - Stufenspezifischer - Unterricht: Primarstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- n) Forschungsmethodik - Ausbildung - Praxisreflexion Einführung in die Forschungsarbeit auf dem Gebiet der Human- und Erziehungswissenschaften - 3 ECTS;
+- o) Praktikum Unterricht: Heterogenität und Evaluation - Ausbildung -Praxisreflexion Praktische Ausbildung verzahnt mit der theoretischen - 3 ECTS.
+
+Total ECTS Semester 2 - 33 ECTS.
+
+###### Art. A1-3 Semester 3
+
+<sup>1</sup> Titel der Lernveranstaltung - Berufsfeld - Ausbildungsbereiche - ECTS:
+
+- a) Soziologische Aspekte von Bildung und Erziehung - Gesellschaft und Schulsystem - Pädagogische, psychologische und soziologische Ausbildung - 3 ECTS;
+- b) Historische und philosophische Aspekte von Bildung und Erziehung - Gesellschaft und Schulsystem - Pädagogische, psychologische und soziologische Ausbildung - 3 ECTS;
+- c) Woche "Technik und Gesellschaft" und Betriebspraktikum - Gesellschaft und Schulsystem - Praktische Ausbildung verzahnt mit der theoretischen - 1 ECTS;
+- d) Kreativität im Lehrberuf Schule und Schulentwicklung -Pädagogische, psychologische und soziologische - Ausbildung - 3 ECTS;
+- e) ICT im Unterricht Planung, Durchführung und Evaluation -Ausbildung in allgemeiner - Didaktik und in Fachdidaktik - 3 ECTS;
+- f) ICT im Unterricht Planung, Durchführung und Evaluation -Ausbildung in allgemeiner - Didaktik und in Fachdidaktik - 3 ECTS;
+- g) Didaktik der Unterrichtssprache II (Semester 3 oder 5) - Stufenspezifischer Unterricht: Basisstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- h) Mathematikdidaktik I -Stufenspezifischer Unterricht: Basisstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- i) Didaktik im Bereich Mensch und Umwelt I - Stufenspezifischer Unterricht: Basisstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- j) Didaktik im Bereich Mensch und Umwelt I - Stufenspezifischer Unterricht: Basisstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- k) Didaktik der Unterrichtssprache II (Semester 3 oder 5) - Stufenspezifischer Unterricht: Primarstufe Ausbildung in allgemeiner - Didaktik und in Fachdidaktik - 3 ECTS;
+- l) Mathematikdidaktik I - Stufenspezifischer Unterricht: Primarstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- m) Didaktik im Bereich Mensch und Umwelt I - Stufenspezifischer Unterricht: Primarstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- n) Fremdsprachendidaktik L2 und L3 (Semester 3 oder 5) - Stufenspezifischer Unterricht: Primarstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- o) Praktikum Unterricht: Planung und Durchführung - Ausbildung- Praxisreflexion Praktische Ausbildung verzahnt mit der theoretischen - 4 ECTS;
+- p) Wahlkurse - 1 ECTS.
+
+Total ECTS Semester 3 - 33 ECTS.
+
+###### Art. A1-4 Semester 4
+
+<sup>1</sup> Titel der Lernveranstaltung - Berufsfeld - Ausbildungsbereiche - ECTS:
+
+- a) Politische und wirtschaftliche Aspekte von Bildung und Erziehung Gesellschaft und Schulsystem - Pädagogische, psychologische und soziologische - Ausbildung - 3 ECTS;
+- b) Kommunikation - Unterrichtsführung und Unterrichtsklima -Pädagogische, psychologische und soziologische - Ausbildung - 3 ECTS;
+- c) Unterricht in multikulturellen Klassen - Entwicklung des Kindes und Heterogenität - Pädagogische, psychologische und soziologische Ausbildung - 3 ECTS;
+- d) Didaktik der Unterrichtssprache I (Semester 2 oder 4) - Stufenspezifischer Unterricht: Basisstufe Ausbildung in allgemeiner - Didaktik und in Fachdidaktik - 3 ECTS;
+- e) Mathematikdidaktik II - Stufenspezifischer Unterricht: Basisstufe Ausbildung in allgemeiner - Didaktik und in Fachdidaktik - 3 ECTS;
+- f) Didaktik im Bereich Mensch und Umwelt II - Stufenspezifischer Unterricht: Basisstufe -Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- g) Musikdidaktik - Stufenspezifischer Unterricht: Basisstufe - Ausbildung in allgemeiner - Didaktik und in Fachdidaktik - 3 ECTS;
+- h) Didaktik des Bildnerischen - Gestaltens Stufenspezifischer Unterricht: Basisstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- i) Didaktik der Unterrichtssprache I (Semester 2 oder 4) - Stufenspezifischer Unterricht: Primarstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- j) Mathematikdidaktik II - Stufenspezifischer Unterricht: Primarstufe - Ausbildung in allgemeiner - Didaktik und in Fachdidaktik - 3 ECTS;
+- k) Didaktik im Bereich Mensch und Umwelt II - Stufenspezifischer Unterricht: Primarstufe - Ausbildung in allgemeiner - Didaktik und in Fachdidaktik - 3 ECTS;
+- l) Musikdidaktik - Stufenspezifischer Unterricht: Primarstufe - Ausbildung in allgemeiner - Didaktik und in Fachdidaktik - 3 ECTS;
+- m) Didaktik des Bildnerischen - Gestaltens Stufenspezifischer Unterricht: Primarstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- n) Vorbereitung und Begleitung der Diplomarbeit - Ausbildung Praxisreflexion - Einführung in die Forschungsarbeit auf dem Gebiet der Human- und Erziehungswissenschaften - 3 ECTS;
+- o) Praxisanalyse aus psychosoziologischer Sicht - Ausbildung Praxisreflexion - Praktische Ausbildung verzahnt mit der theoretischen - 3 ECTS;
+- p) Praktikum Unterricht: Kommunikation - Ausbildung - Praxisreflexion Praktische - Ausbildung verzahnt mit der theoretischen - 4 ECTS.
+
+Total ECTS Semester 4 - 31 ECTS.
+
+###### Art. A1-5 Semester 5
+
+<sup>1</sup> Titel der Lernveranstaltung- Berufsfeld - Ausbildungsbereiche - ECTS:
+
+- a) Schule als lernende Organisation - Schule und Schulentwicklung - Pädagogische, psychologische und soziologische Ausbildung - 3 ECTS;
+- b) Klassenführung und Klassenklima II - Unterrichtsführung und Unterrichtsklima - Pädagogische, psychologische und soziologische Ausbildung - 3 ECTS;
+- c) Heilpädagogische Aspekte - Entwicklung des Kindes und Heterogenität - Pädagogische, psychologische und soziologische Ausbildung - 3 ECTS;
+- d) Didaktik der Unterrichtssprache II (Semester 3 oder 5) -Stufenspezifischer Unterricht: Basisstufe Ausbildung in allgemeiner - Didaktik und in Fachdidaktik - 3 ECTS;
+- e) Didaktik der Grundfertigkeiten des Lernens (Semester 3 oder 5) - Stufenspezifischer Unterricht: Basisstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- f) Didaktik der Sporterziehung - Stufenspezifischer Unterricht: Basisstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- g) Didaktik des Technischen Gestaltens - Stufenspezifischer Unterricht: Basisstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- h) Didaktik der Unterichtssprache II (Semester 3 oder 5) - Stufenspezifischer Unterricht: Primarstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- i) Fremdsprachendidaktik L2, L3 (Semester 3 oder 5) - Stufenspezifischer Unterricht: Primarstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- j) Didaktik der Sporterziehung - Stufenspezifischer Unterricht: Primarstufe Ausbildung in allgemeiner - Didaktik und in Fachdidaktik - 3 ECTS;
+- k) Didaktik des Technischen Gestaltens - Stufenspezifischer Unterricht: Primarstufe - Ausbildung in allgemeiner Didaktik und in Fachdidaktik - 3 ECTS;
+- l) Praxisanalyse aus ethischer Sicht (Autorität-Werte) - Ausbildung - Praxisreflexion Praktische - Ausbildung verzahnt mit der theoretischen - 3 ECTS;
+- m) Praktikum Autonome Klassenführung - Ausbildung Praxisreflexion - Praktische Ausbildung verzahnt mit der theoretischen - 6 ECTS;
+- n) Wahlkurse - 1 ECTS.
+
+Total ECTS Semester 5 - 25 ECTS.
+
+###### Art. A1-6 Semester 6
+
+<sup>1</sup> Titel der Lernveranstaltung - Berufsfeld - Ausbildungsbereiche - ECTS:
+
+- a) Partnerinstitutionen (Semester 1 bis 6) - Gesellschaft und Schulsystem - Pädagogische, psychologische und soziologische -Ausbildung - 1 ECTS;
+- b) Professionelle Entwicklung: Portfolio und Mentorat (Semester 1 bis 6) -Ausbildung - Praxisreflexion Praktische - Ausbildung verzahnt mit der theoretischen - 3 ECTS;
+- c) Praxisanalyse aus systemischer Sicht (Klasse als systemisches Gefüge) (Semester 5 und 6) -Ausbildung Praxisreflexion - Praktische Ausbildung verzahnt mit der theoretischen - 3 ECTS;
+- d) Praxisanalyse: Lehr- und Lernprozesse im Bereich Mathematik steuern (Semester 5 und 6) - Ausbildung Praxisreflexion - Praktische Ausbildung verzahnt mit der theoretischen - 1 ECTS;
+- e) Praxisanalyse: Lehr- und Lernprozesse im Bereich der Sprachen steuern (Semester 5 und 6) - Ausbildung Praxisreflexion - Praktische Ausbildung verzahnt mit der theoretischen - 1 ECTS;
+- f) Praxisanalyse: Lehr- und Lernprozesse im Bereich BG/TG, Musik, Bewegung und Sport steuern (Semester 5 und 6) - Ausbildung Praxisreflexion - Praktische Ausbildung verzahnt mit der theoretischen - 1 ECTS;
+- g) Praxisanalyse: Lehr- und Lernprozesse im Bereich „Mensch und Umwelt“ steuern (Semester 5 und 6) - Ausbildung Praxisreflexion -Praktische Ausbildung verzahnt mit der theoretischen - 1 ECTS;
+- h) Praxisanalyse der Grundfertigkeiten des Lernens (Einschulung und transversale Fertigkeiten) (Semester 5 und 6) - Ausbildung Praxisreflexion - Praktische Ausbildung verzahnt mit der theoretischen - 1 ECTS;
+- i) Praktikum Berufliche - Eigenständigkeit Ausbildung Praxisreflexion - Praktische Ausbildung verzahnt mit der theoretischen - 10 ECTS;
+- j) Diplomarbeit -Ausbildung Praxisreflexion - Einführung in die Forschungsarbeit auf dem Gebiet der Human- und Erziehungswissenschaften - 8 ECTS.
+
+Total ECTS Semester 6 - 30 ECTS.
+
+CSW RO/AGS 2003 f 196 | d 204
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 12.03.2003 | 01.08.2001 | Erlass | Erstfassung | RO/AGS 2003 f 196 \| d 204 |
+| 18.12.2013 | 01.09.2013 | Erlasstitel | geändert | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 1 | totalrevidiert | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 2 | totalrevidiert | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 3 | totalrevidiert | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 4 | totalrevidiert | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 5 | totalrevidiert | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 6 | totalrevidiert | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 7 | totalrevidiert | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 7a | eingefügt | BO/Abl. 29/2013, 2/2014 |
+| 18.12.2013 | 01.09.2013 | Art. 7b | eingefügt | BO/Abl. 29/2013, 2/2014 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 12.03.2003 | 01.08.2001 | Erstfassung | RO/AGS 2003 f 196 \| d 204 |
+| Erlasstitel | 18.12.2013 | 01.09.2013 | geändert | BO/Abl. 29/2013, 2/2014 |
+| Art. 1 | 18.12.2013 | 01.09.2013 | totalrevidiert | BO/Abl. 29/2013, 2/2014 |
+| Art. 2 | 18.12.2013 | 01.09.2013 | totalrevidiert | BO/Abl. 29/2013, 2/2014 |
+| Art. 3 | 18.12.2013 | 01.09.2013 | totalrevidiert | BO/Abl. 29/2013, 2/2014 |
+| Art. 4 | 18.12.2013 | 01.09.2013 | totalrevidiert | BO/Abl. 29/2013, 2/2014 |
+| Art. 5 | 18.12.2013 | 01.09.2013 | totalrevidiert | BO/Abl. 29/2013, 2/2014 |
+| Art. 6 | 18.12.2013 | 01.09.2013 | totalrevidiert | BO/Abl. 29/2013, 2/2014 |
+| Art. 7 | 18.12.2013 | 01.09.2013 | totalrevidiert | BO/Abl. 29/2013, 2/2014 |
+| Art. 7a | 18.12.2013 | 01.09.2013 | eingefügt | BO/Abl. 29/2013, 2/2014 |
+| Art. 7b | 18.12.2013 | 01.09.2013 | eingefügt | BO/Abl. 29/2013, 2/2014 |
