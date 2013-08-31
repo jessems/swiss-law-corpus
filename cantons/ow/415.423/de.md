@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "415.423"
 title: "Verordnung über die Gebühren an der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2013-03-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/415.423/versions/246/show_as_json"
+version: "2013-09-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/415.423/versions/779/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13896"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Gebühren an der Hochschule Luzern, FH Zentralschweiz
 
 (Gebührenverordnung-HSLU)
 
-vom 14.12.2012 (Stand 01.03.2013)
+vom 14.12.2012 (Stand 01.09.2013)
 
 Der Konkordatsrat der Fachhochschule Zentralschweiz,
 
@@ -84,7 +84,20 @@ beschliesst:
 
 <sup>2</sup> Übersetzungsarbeiten werden zusätzlich nach Aufwand verrechnet.
 
-# 4. ÜBRIGE GEBÜHREN
+# 3a. GEBÜHREN FÜR PROPÄDEUTISCHE ANGEBOTE[^3] \*
+
+###### Art. 7a \*
+
+<sup>1</sup> Für die propädeutischen Angebote der Departemente Design & Kunst (Vorkurs) sowie Musik (Vorkurs und Vorstudium) gelten die in dieser Verordnung geregelten Gebühren der Hochschule Luzern unter Vorbehalt der nachfolgenden Bestimmungen.
+
+<sup>2</sup> Die allgemeinen Studiengebühren in den propädeutischen Angeboten betragen:
+
+- a. für Studierende aus Vereinbarungskantonen: pro Semester Fr. 800.–
+- b. für übrige Studierende: Nebst der Studiengebühr von Fr. 800.– pro Semester wird eine Gebühr auferlegt, welche dem maximalen Beitrag der Vereinbarungskantone der Interkantonalen Fachschulvereinbarung, des Regionalen Schulabkommens RSA der NWEDK oder des Regionalen Schulabkommens Zentralschweiz entspricht.
+
+<sup>3</sup> Weitere Kosten, namentlich für Freifächer, Lehrmittel oder Arbeitsmaterialien, werden zusätzlich kostendeckend in Rechnung gestellt.
+
+# 4. ÜBRIGE GEBÜHREN[^4] \*
 
 ###### Art. 8 Administrative Gebühren
 
@@ -96,13 +109,13 @@ beschliesst:
 
 ###### Art. 10 Hochschulsport Campus Luzern
 
-<sup>1</sup> Die Rektorin oder der Rektor ist berechtigt, für die Benützung von Angeboten des Hochschulsports Campus Luzern einen Beitrag von maximal 25 Franken pro Semester zu erheben. Bei besonders personal- oder materialintensiven Angeboten kann der Beitrag entsprechend den anfallenden Kosten erhöht werden.
+<sup>1</sup> Die Rektorin oder der Rektor ist ermächtigt, von allen Studierenden für die Bereitstellung des Angebots des Hochschulsports Campus Luzern einen Beitrag von maximal 25 Franken pro Semester zu erheben. Bei besonders personal- oder materialintensiven Angeboten kann der Beitrag entsprechend den anfallenden Kosten erhöht werden. \*
 
 ###### Art. 11 Mahngebühren
 
 <sup>1</sup> Für Mahnungen und Erinnerungsschreiben der Hochschule Luzern beträgt die Gebühr 15 Franken bei der ersten Mahnung und 30 Franken für jede weitere Mahnung.
 
-# 5. VOLLZUG
+# 5. VOLLZUG[^5] \*
 
 ###### Art. 12 Fälligkeit
 
@@ -120,7 +133,7 @@ beschliesst:
 
 <sup>3</sup> Aufnahmegebühren können nicht erlassen werden.
 
-# 6. SCHLUSSBESTIMMUNGEN
+# 6. SCHLUSSBESTIMMUNGEN[^6] \*
 
 ###### Art. 14 Inkrafttreten
 
@@ -133,12 +146,28 @@ OGS 2012, 85
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 14.12.2012 | 01.03.2013 | Erlass | Erstfassung | OGS 2012, 85 |
+| 04.07.2013 | 01.09.2013 | Titel 3a. | eingefügt | OGS 2013, 38 |
+| 04.07.2013 | 01.09.2013 | Art. 7a | eingefügt | OGS 2013, 38 |
+| 04.07.2013 | 01.09.2013 | Titel 4. | geändert | OGS 2013, 38 |
+| 04.07.2013 | 01.09.2013 | Art. 10 Abs. 1 | geändert | OGS 2013, 38 |
+| 04.07.2013 | 01.09.2013 | Titel 5. | geändert | OGS 2013, 38 |
+| 04.07.2013 | 01.09.2013 | Titel 6. | geändert | OGS 2013, 38 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.12.2012 | 01.03.2013 | Erstfassung | OGS 2012, 85 |
+| Titel 3a. | 04.07.2013 | 01.09.2013 | eingefügt | OGS 2013, 38 |
+| Art. 7a | 04.07.2013 | 01.09.2013 | eingefügt | OGS 2013, 38 |
+| Titel 4. | 04.07.2013 | 01.09.2013 | geändert | OGS 2013, 38 |
+| Art. 10 Abs. 1 | 04.07.2013 | 01.09.2013 | geändert | OGS 2013, 38 |
+| Titel 5. | 04.07.2013 | 01.09.2013 | geändert | OGS 2013, 38 |
+| Titel 6. | 04.07.2013 | 01.09.2013 | geändert | OGS 2013, 38 |
 
 [^1]: GDB 415.42
 [^2]: SRL Nr. 680
+[^3]: Die durch den Nachtrag vom 4. Juli 2013 eingefügte Titelnummer IV. wurde aus technischen Gründen angepasst
+[^4]: Änderung der Titelnummer gemäss Nachtrag vom 4. Juli 2013 wurde aus technischen Gründen nicht übernommen
+[^5]: Änderung der Titelnummer gemäss Nachtrag vom 4. Juli 2013 wurde aus technischen Gründen nicht übernommen
+[^6]: Änderung der Titelnummer gemäss Nachtrag vom 4. Juli 2013 wurde aus technischen Gründen nicht übernommen
