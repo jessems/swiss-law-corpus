@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/391"
 title: "Verordnung vom 21. Mai 2008 über die Landesgeologie (Landesgeologieverordnung, LGeolV)"
 short: "LGeoIV"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-391-20120101-de-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-391-20130901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 510.624
 
 (Landesgeologieverordnung, LGeolV)
-vom 21. Mai 2008 (Stand am 1. Januar 2012)
+vom 21. Mai 2008 (Stand am 1. September 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 5, 6, 9 Absatz 2, 12 Absatz 2, 15 Absatz 3, 19 Absatz 1,
@@ -49,8 +49,10 @@ In dieser Verordnung bedeuten:
 a.
 
 geologische Informationen: Daten und Informationen über den geologischen
-Untergrund, insbesondere über den Aufbau, die Beschaffenheit und die Eigenschaften, die frühere und aktuelle Nutzung, den wirtschaftlichen, gesellschaftlichen und wissenschaftlichen Wert sowie über frühere, aktuelle und
-potenzielle geologische Prozesse;
+Untergrund, insbesondere über den Aufbau, die Beschaffenheit und die
+Eigenschaften, die frühere und aktuelle Nutzung, den wirtschaftlichen,
+gesellschaftlichen und wissenschaftlichen Wert sowie über frühere, aktuelle
+und potenzielle geologische Prozesse;
 
 AS 2008 2849
 1
@@ -84,8 +86,8 @@ Erdbeben;
 
 d.
 
-Nutzung des geologischen Untergrunds: Eingriffe in den geologischen Untergrund, insbesondere Bauten jeglicher Art, Untertagebauwerke, Sondierbohrungen, Abbau von mineralischen Rohstoffen, Umlagerungen, Lagerung
-von Stoffen, Veränderungen von Grundwasserspiegel, -fliessweg,
+Nutzung des geologischen Untergrunds: Eingriffe in den geologischen
+Untergrund, insbesondere Bauten jeglicher Art, Untertagebauwerke, Sondierbohrungen, Abbau von mineralischen Rohstoffen, Umlagerungen, Lagerung von Stoffen, Veränderungen von Grundwasserspiegel, -fliessweg,
 -durchfluss und -temperatur sowie Beeinflussungen des Erdwärmefeldes.
 
 2. Abschnitt: Aufgaben der Landesgeologie
@@ -200,13 +202,19 @@ Art. 7
 
 Forschung
 
-Die Fachstellen für Landesgeologie können sich an nationalen und internationalen
+1 Die Fachstellen für Landesgeologie können sich an nationalen und internationalen
+
 Forschungsvorhaben beteiligen.
+2 Die zuständige Fachstelle für Landesgeologie leitet und betreibt das Felslabor
+
+Mont Terri.7
 Art. 8
 
 Archivierung
 
 1 Die Fachstellen für Landesgeologie archivieren insbesondere:
+
+7
 
 a.
 
@@ -218,22 +226,27 @@ b.
 Daten und Informationen, die ihnen auf der Grundlage des Bundesrechts
 mitgeteilt werden;
 
-c.
-
-Daten von nur zeitweilig zugänglichem geologischem Untergrund (Aufschlüsse) von nationalem oder hohem wissenschaftlichem Interesse;
+Eingefügt durch Ziff. I der V vom 3. Juli 2013, in Kraft seit 1. Sept. 2013
+(AS 2013 2317).
 
 3
 
 510.624
-d.
 
 Organisation und Verwaltung
 
+c.
+
+Daten von nur zeitweilig zugänglichem geologischem Untergrund (Aufschlüsse) von nationalem oder hohem wissenschaftlichem Interesse;
+
+d.
+
 Gesteinsproben und Bohrkerne.
 
-2 Die Kantone können die Archivierung ihrer geologischen Informationen mit öf-
+2 Die
 
-fentlich-rechtlichem Vertrag der zuständigen Fachstelle für Landesgeologie übertragen.
+Kantone können die Archivierung ihrer geologischen Informationen mit
+öffentlich-rechtlichem Vertrag der zuständigen Fachstelle für Landesgeologie übertragen.
 Art. 9
 
 Geologische Informationsstelle
@@ -251,7 +264,7 @@ Amtliche Leistungen
 
 a.
 
-die nationalen Atlanten und Kartenwerke nach Artikel 23 der Landesvermessungsverordnung vom 21. Mai 20087;
+die nationalen Atlanten und Kartenwerke nach Artikel 23 der Landesvermessungsverordnung vom 21. Mai 20088;
 
 b.
 
@@ -295,27 +308,26 @@ Grundsatz
 
 Fachstellen für Landesgeologie können folgende gewerbliche Leistungen
 erbringen:
+a.
 
-7
+8
 
 4
 
-a.
-
 im Gebiet der Geologie und Hydrogeologie Aufträge von anderen Stellen
 der Bundesverwaltung und von Dritten ausführen;
-
-b.
-
-im Gebiet der Geologie und Hydrogeologie Arbeiten der Entwicklungszusammenarbeit ausführen;
 
 SR 510.626
 
 Landesgeologieverordnung
 
-c.
-
 510.624
+
+b.
+
+im Gebiet der Geologie und Hydrogeologie Arbeiten der Entwicklungszusammenarbeit ausführen;
+
+c.
 
 geologische Daten und Informationen der Landesgeologie in besonderer
 Form anbieten.
@@ -336,7 +348,7 @@ Zugang und Nutzung durch Dritte
 
 1 Für den Zugang zu geologischen Daten und Informationen des Bundes und für
 
-deren Nutzung gelten die Artikel 20–33 GeoIV8 sinngemäss.
+deren Nutzung gelten die Artikel 20–33 GeoIV9 sinngemäss.
 2 Die geologischen Informationen werden wie folgt den Zugangsberechtigungsstufen
 
 nach Artikel 21 GeoIV zugewiesen:
@@ -355,7 +367,7 @@ alle übrigen geologischen Daten und Informationen: Zugangsberechtigungsstufe A.
 die Landesgeologie.
 
 5. Abschnitt: Organisation
-Art. 149
+Art. 1410
 
 Eidgenössische geologische Fachkommission
 
@@ -363,13 +375,11 @@ Eidgenössische geologische Fachkommission
 
 für Verteidigung, Bevölkerungsschutz und Sport und des Eidgenössischen Departements für Umwelt, Verkehr, Energie und Kommunikation die Eidgenössische geologische Fachkommission (EGK) ein. Sie ist eine Verwaltungskommission nach
 Artikel 8a Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom
-25. November 199810.
-2 Die EGK berät Bundesrat und Bundesverwaltung in geologischen Fragen.
-3 Der Bundesrat legt ihre Aufgaben in der Einsetzungsverfügung im Einzelnen fest.
+25. November 199811.
 
-8
 9
 10
+11
 
 SR 510.620
 Fassung gemäss Ziff. I 4.4 der V vom 9. Nov. 2011 (Überprüfung der ausserparlamentarischen Kommissionen), in Kraft seit 1. Jan. 2012 (AS 2011 5227).
@@ -378,16 +388,20 @@ SR 172.010.1
 5
 
 510.624
-Art. 15
 
 Organisation und Verwaltung
+
+2 Die EGK berät Bundesrat und Bundesverwaltung in geologischen Fragen.
+3 Der Bundesrat legt ihre Aufgaben in der Einsetzungsverfügung im Einzelnen fest.
+
+Art. 15
 
 Koordinationsorgan
 
 1 Für die Koordination im Bereich der Landesgeologie wird ein Koordinationsorgan
 
 nach Artikel 55 des Regierungs- und Verwaltungsorganisationsgesetzes vom
-21. März 199711 (RVOG) eingesetzt.
+21. März 199712 (RVOG) eingesetzt.
 2 Dieses hat folgende Aufgaben:
 
 a.
@@ -397,7 +411,8 @@ Fachstellen, den Hochschulen und den Fachverbänden;
 
 b.
 
-Koordination der geologischen Untersuchungen des Bundes und seiner Aktivitäten zum Monitoring des geologischen Untergrunds;
+Koordination der geologischen Untersuchungen des Bundes und seiner
+Aktivitäten zum Monitoring des geologischen Untergrunds;
 
 c.
 
@@ -432,7 +447,7 @@ Art. 17
 Mitwirkung der Fachstelle
 
 Betrifft ein Vorhaben einer Stelle des Bundes den geologischen Untergrund, so holt
-diese im konzentrierten Entscheidverfahren nach Artikel 62a RVOG12 die Stellungnahme der zuständigen Fachstelle für Landesgeologie ein.
+diese im konzentrierten Entscheidverfahren nach Artikel 62a RVOG13 die Stellungnahme der zuständigen Fachstelle für Landesgeologie ein.
 Art. 18
 
 Mitwirkung der Kantone
@@ -440,12 +455,8 @@ Mitwirkung der Kantone
 1 Die zuständige Fachstelle für Landesgeologie stellt die Mitwirkung der Kantone
 
 auf dem Gebiet der Landesgeologie sicher.
-2 Sie kann in interkantonalen Fachkonferenzen mitwirken oder eigene Fachkon-
-
-ferenzen einberufen.
-
-11
 12
+13
 
 6
 
@@ -454,9 +465,12 @@ SR 172.010
 
 Landesgeologieverordnung
 
-Art. 19
-
 510.624
+
+2 Sie kann in interkantonalen Fachkonferenzen mitwirken oder eigene Fachkon-
+
+ferenzen einberufen.
+Art. 19
 
 Internationale Zusammenarbeit
 
@@ -469,7 +483,7 @@ Art. 20
 Übergangsbestimmung
 
 Die Gebühren für Leistungen der Landesgeologie bestimmen sich bis zum Inkrafttreten einer neuen Gebührenregelung für Geoinformationen, längstens aber bis zum
-31. Dezember 2009, nach der Verordnung vom 3. Juli 200113 über die Gebühren des
+31. Dezember 2009, nach der Verordnung vom 3. Juli 200114 über die Gebühren des
 Bundesamtes für Wasser und Geologie und nach den gestützt darauf vom Bundesamt für Landestopografie erlassenen, beim Inkrafttreten dieser Verordnung bestehenden Preislisten.
 Art. 21
 
@@ -477,7 +491,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Juli 2008 in Kraft.
 
-13
+14
 
 [AS 2001 2133, 2003 3677, 2006 4705 Ziff. II 58 4889 Anhang 2 Ziff. 1. AS 2009 6189
 Ziff. II 5]

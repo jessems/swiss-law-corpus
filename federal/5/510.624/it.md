@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/391"
 title: "Ordinanza del 21 maggio 2008 sulla geologia nazionale (OGN)"
 short: "OGN"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-391-20120101-it-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/391/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-391-20130901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla geologia nazionale
 510.624
 
 (OGN)
-del 21 maggio 2008 (Stato 1° gennaio 2012)
+del 21 maggio 2008 (Stato 1° settembre 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 5, 6, 9 capoverso 2, 12 capoverso 2, 15 capoverso 3, 19 capoverso 1,
@@ -205,9 +205,24 @@ Art. 7
 
 Ricerca
 
-I servizi specializzati in materia di geologia nazionale possono partecipare a progetti
-di ricerca nazionali e internazionali.
+1 I servizi specializzati in materia di geologia nazionale possono partecipare a pro-
+
+getti di ricerca nazionali e internazionali.
+2 Il
+
+competente servizio specializzato in materia di geologia nazionale dirige e
+gestisce il laboratorio sotterraneo del Mont Terri.7
+
+7
+
+Introdotto dal n. I dell’O del 3 lug. 2013, in vigore dal 1° set. 2013 (RU 2013 2317).
+
+3
+
+510.624
 Art. 8
+
+Organizzazione e amministrazione
 
 Archiviazione
 
@@ -220,12 +235,6 @@ dati e informazioni rilevati o analizzati sulla base del diritto federale;
 b.
 
 dati e informazioni loro comunicati sulla base del diritto federale;
-
-3
-
-510.624
-
-Organizzazione e amministrazione
 
 c.
 
@@ -257,7 +266,7 @@ Prestazioni ufficiali
 sono:
 a.
 
-gli atlanti e le carte nazionali giusta l’articolo 23 dell’ordinanza del 21 maggio 20087 sulla misurazione nazionale;
+gli atlanti e le carte nazionali giusta l’articolo 23 dell’ordinanza del 21 maggio 20088 sulla misurazione nazionale;
 
 b.
 
@@ -293,6 +302,16 @@ i rapporti geologici.
 prestazioni sono fornite in forma digitale o analogica conformemente alle
 possibilità tecniche e finanziarie, nonché alle esigenze degli utenti.
 
+8
+
+4
+
+RS 510.626
+
+Geologia nazionale
+
+510.624
+
 Sezione 3: Prestazioni commerciali
 Art. 11
 
@@ -302,17 +321,9 @@ Principio
 
 ni commerciali seguenti:
 a.
-7
-
-4
 
 eseguire mandati di altri servizi dell’Amministrazione federale e di terzi nel
 campo della geologia e dell’idrogeologia;
-RS 510.626
-
-Geologia nazionale
-
-510.624
 
 b.
 
@@ -338,7 +349,7 @@ Art. 13
 
 Accesso e utilizzazione da parte di terzi
 
-1 Gli articoli 20–33 OGI8 si applicano per analogia all’accesso e all’utilizzazione di
+1 Gli articoli 20–33 OGI9 si applicano per analogia all’accesso e all’utilizzazione di
 
 dati e informazioni geologici della Confederazione.
 2 Le informazioni geologiche sono attribuite ai livelli di autorizzazione all’accesso
@@ -357,8 +368,18 @@ tutti i dati e tutte le informazioni geologici rimanenti: livello di autorizzazi
 servizi specializzati della Confederazione competenti in materia di geologia
 nazionale decidono in merito all’accesso e all’utilizzazione.
 
+9
+
+RS 510.620
+
+5
+
+510.624
+
+Organizzazione e amministrazione
+
 Sezione 5: Organizzazione
-Art. 149
+Art. 1410
 
 Commissione federale di geologia
 
@@ -367,22 +388,8 @@ Commissione federale di geologia
 proposta congiunta del Dipartimento federale della difesa, della protezione della
 popolazione e dello sport e del Dipartimento federale dell’ambiente, dei trasporti,
 dell’energia e delle comunicazioni. Si tratta di una commissione consultiva secondo
-l’articolo 8a capoverso 2 dell’ordinanza del 25 novembre 199810 sull’organizzazione
+l’articolo 8a capoverso 2 dell’ordinanza del 25 novembre 199811 sull’organizzazione
 del Governo e dell’Amministrazione.
-8
-9
-10
-
-RS 510.620
-Nuovo testo giusta il n. I 4.4 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
-RS 172.010.1
-
-5
-
-510.624
-
-Organizzazione e amministrazione
-
 2 La CFG fornisce consulenza al Consiglio federale e all’Amministrazione federale
 
 nelle questioni geologiche.
@@ -394,7 +401,7 @@ Organo di coordinamento
 
 1 Per il coordinamento nell’ambito della geologia nazionale è istituito un organo di
 
-coordinamento giusta l’articolo 55 della legge del 21 marzo 199711 sull’organizzazione del Governo e dell’Amministrazione (LOGA).
+coordinamento giusta l’articolo 55 della legge del 21 marzo 199712 sull’organizzazione del Governo e dell’Amministrazione (LOGA).
 2 Tale organo ha i compiti seguenti:
 
 a.
@@ -433,6 +440,21 @@ Servizi specializzati in materia di geologia nazionale
 1 L’Ufficio federale di topografia è il servizio specializzato della Confederazione in
 
 materia di geologia nazionale.
+
+10
+11
+12
+
+6
+
+Nuovo testo giusta il n. I 4.4 dell’O del 9 nov. 2011 (verifica delle commissioni extraparlamentari), in vigore dal 1° gen. 2012 (RU 2011 5227).
+RS 172.010.1
+RS 172.010
+
+Geologia nazionale
+
+510.624
+
 2 L’Ufficio federale dell’ambiente è il servizio specializzato competente per i compi-
 
 ti idrogeologici della geologia nazionale.
@@ -442,21 +464,8 @@ Partecipazione del servizio specializzato
 
 Se un progetto di un servizio della Confederazione riguarda il substrato geologico, in
 occasione dell’accentramento delle procedure decisionali giusta l’articolo 62a
-LOGA12 tale servizio chiede il parere del competente servizio specializzato in materia di geologia nazionale.
-
-11
-12
-
-6
-
-RS 172.010
-RS 172.010
-
-Geologia nazionale
-
+LOGA13 tale servizio chiede il parere del competente servizio specializzato in materia di geologia nazionale.
 Art. 18
-
-510.624
 
 Partecipazione dei Cantoni
 
@@ -482,7 +491,7 @@ Disposizione transitoria
 Fino all’entrata in vigore di un nuovo disciplinamento in materia di emolumenti per
 le geoinformazioni, ma al più tardi fino al 31 dicembre 2009, gli emolumenti per le
 prestazioni della geologia nazionale sono calcolati conformemente alle disposizioni
-dell’ordinanza del 3 luglio 200113 sugli emolumenti dell’Ufficio federale delle acque
+dell’ordinanza del 3 luglio 200114 sugli emolumenti dell’Ufficio federale delle acque
 e della geologia, nonché ai listini dei prezzi emanati su tale base dall’Ufficio federale di topografia e vigenti al momento dell’entrata in vigore della presente ordinanza.
 Art. 21
 
@@ -491,7 +500,9 @@ Entrata in vigore
 La presente ordinanza entra in vigore il 1° luglio 2008.
 
 13
+14
 
+RS 172.010
 [RU 2001 2133, 2003 3677, 2006 4705 n. II 58 4889 all. 2 n. 1. RU 2009 6189 n. II 5]
 
 7
