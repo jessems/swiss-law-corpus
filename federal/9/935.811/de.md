@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/186"
 title: "Verordnung vom 15. März 2013 über die Psychologieberufe (Psychologieberufeverordnung, PsyV)"
 short: "PsyBV"
 lang: "de"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/186/20130401/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-186-20130401-de-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/186/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-186-20130901-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 935.811
 
 (Psychologieberufeverordnung, PsyV)
-vom 15. März 2013 (Stand am 1. April 2013)
+vom 15. März 2013 (Stand am 1. September 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 6 Absatz 3, 10, 13 Absatz 2, 23 Absatz 2, 37 Absatz 3,
@@ -63,8 +63,9 @@ SR 172.010
 Richtlinie 2005/36/EG des europäischen Parlaments und des Rates vom 7. Sept. 2005
 über die Anerkennung von Berufsqualifikationen, ABl. L 255 vom 30. Sept. 2005, S. 22,
 in der für die Schweiz verbindlichen Fassung gemäss Anhang III Sektion A Ziff. 1 des
-Abk. vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits und
-der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit (SR 0.142.112.681).
+Abk. vom 21. Juni 1999 zwischen der Schweizerischen Eidgenossenschaft einerseits
+und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die
+Freizügigkeit (SR 0.142.112.681).
 
 1
 
@@ -192,30 +193,7 @@ Herkunftsland des Titels beigefügt werden.
 
 bleibt Artikel 12 Absatz 2bis erster Satz der Medizinalberufeverordnung vom
 27. Juni 20075 vorbehalten.
-Art. 7
-
-Dienstleistungserbringerinnen und -erbringer
-
-Dienstleistungserbringerinnen und -erbringer nach Artikel 23 Absatz 2 PsyG haben
-der zuständigen kantonalen Behörde folgende Dokumente beizubringen:
-a.
-
-den Beleg ihrer Staatsangehörigkeit;
-
-b.
-
-eine Bescheinigung, aus der hervorgeht, dass sie die betreffende Tätigkeit im
-Niederlassungsstaat rechtmässig ausüben und zum Zeitpunkt der Bescheinigung keiner Einschränkung der Berufsausübung unterliegen;
-
-c.
-
-den Nachweis ihrer beruflichen Qualifikationen; und
-
-d.
-
-den Nachweis einer Berufshaftpflichtversicherung oder einer vergleichbaren
-finanziellen Absicherung.
-
+Art. 76
 Art. 8
 
 Gebühren
@@ -233,20 +211,27 @@ Franken.
 3 Die verfügende Behörde kann in begründeten Fällen einen angemessenen Kosten-
 
 vorschuss verlangen.
+4 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
+
+mungen der Allgemeinen Gebührenverordnung vom 8. September 20047.
+
 5
+6
+
+7
 
 SR 811.112.0
+Aufgehoben durch Anhang 2 Ziff. 3 der V vom 26. Juni 2013 über die Meldepflicht
+und die Nachprüfung der Berufsqualifikationen von Dienstleistungserbringerinnen und
+-erbringern in reglementierten Berufen, mit Wirkung seit 1. Sept. 2013 (AS 2013 2421).
+SR 172.041.1
 
 3
 
 935.811
+Art. 9
 
 Dienstleistungsgewerbe
-
-4 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
-
-mungen der Allgemeinen Gebührenverordnung vom 8. September 20046.
-Art. 9
 
 Provisorisch akkreditierte Weiterbildungsgänge in Psychotherapie
 
@@ -261,11 +246,7 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. April 2013 in Kraft.
 
-6
-
 4
-
-SR 172.041.1
 
 Psychologieberufeverordnung
 

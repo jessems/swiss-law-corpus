@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/186"
 title: "Ordinanza del 15 marzo 2013 sulle professioni psicologiche (OPPsi)"
 short: "OPPsi"
 lang: "it"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/186/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-186-20130401-it-pdf-a.pdf"
+version: "2013-09-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/186/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-186-20130901-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulle professioni psicologiche
 935.811
 
 (OPPsi)
-del 15 marzo 2013 (Stato 1° aprile 2013)
+del 15 marzo 2013 (Stato 1° settembre 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 6 capoverso 3, 10, 13 capoverso 2, 23 capoverso 2, 37 capoverso 3,
@@ -183,31 +183,7 @@ del Paese d’origine del titolo estero.
 
 capoverso 2bis primo periodo dell’ordinanza del 27 giugno 20075 sulle professioni
 mediche.
-Art. 7
-
-Fornitori di prestazioni
-
-I fornitori di prestazioni di cui all’articolo 23 capoverso 2 LPPsi devono esibire
-all’autorità cantonale competente i documenti seguenti:
-a.
-
-un attestato della loro cittadinanza;
-
-b.
-
-un attestato da cui risulta che essi svolgono legalmente l’attività in questione
-nello Stato di domicilio e che al momento del rilascio dell’attestato non
-erano soggetti ad alcuna restrizione all’esercizio della professione;
-
-c.
-
-un certificato delle loro qualifiche professionali; e
-
-d.
-
-la prova di un’assicurazione di responsabilità civile professionale o di una
-garanzia finanziaria comparabile.
-
+Art. 76
 Art. 8
 
 Emolumenti
@@ -221,7 +197,7 @@ esercitata dalla persona che esegue il lavoro.
 3 In casi motivati, l’autorità che decide può chiedere un congruo anticipo delle spese.
 4 Per quanto la presente ordinanza non disponga altrimenti, si applicano le disposi-
 
-zioni dell’ordinanza generale dell’8 settembre 20046 sugli emolumenti.
+zioni dell’ordinanza generale dell’8 settembre 20047 sugli emolumenti.
 Art. 9
 
 Cicli di perfezionamento in psicoterapia accreditati provvisoriamente
@@ -230,28 +206,29 @@ Cicli di perfezionamento in psicoterapia accreditati provvisoriamente
 
 dell’articolo 49 capoverso 1 LPPsi figurano nell’allegato 2.
 2 L’accreditamento provvisorio vale fino al 31 marzo 2018.
-5
-6
 
-RS 811.112.0
-RS 172.041.1
-
-3
-
-935.811
 Art. 10
-
-Servizi
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 2013.
 
-4
+5
+6
 
-Professioni psicologiche. O
+7
+
+RS 811.112.0
+Abrogato dall’all. II 3 dell’O del 26 giu. 2013 sull’obbligo di dichiarazione e sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate, con
+effetto dal 1° set. 2013 (RU 2013 2421).
+RS 172.041.1
+
+3
 
 935.811
+
+Servizi
+
 Allegato 1
 (art. 8 cpv. 1)
 
@@ -294,11 +271,11 @@ combinato disposto con l’articolo 34 capoverso 1 LPPsi
 
 2.
 
-5
+4
 
 935.811
 
-Servizi
+Professioni psicologiche. O
 
 Allegato 2
 (art. 9 cpv. 1)
@@ -333,11 +310,11 @@ Unité d’Enseignement du Centre d’Etudes de la Famille (UE-CEF), 1004 Lausan
 Formation Postgraduée en Psychothérapie cognitivo-comportementale
 Association Suisse de Psychothérapie Cognitive (ASPCo), 1219 Châtelaine
 
-6
-
-Professioni psicologiche. O
+5
 
 935.811
+
+Servizi
 
 Formation Postgraduée en Psychothérapie Psychanalytique de l’Arc Jurassien
 (FPPP-AJ)
@@ -372,11 +349,11 @@ Modulares Weiterbildungscurriculum in Psychotherapie nach den Richtlinien
 des SBAP
 Schweizerischer Berufsverband für Angewandte Psychologie SBAP, 8006 Zürich
 
-7
+6
+
+Professioni psicologiche. O
 
 935.811
-
-Servizi
 
 Modulares Weiterbildungscurriculum in Psychotherapie nach den Richtlinien
 der FSP
@@ -412,11 +389,11 @@ Ausbildungszentrum für Psychoanalytische Psychotherapie (AZPP), 4054 Basel
 Postgraduale Weiterbildung in Psychoanalytischer Psychotherapie
 Psychoanalytisches Seminar Bern, 3000 Bern
 
-8
-
-Professioni psicologiche. O
+7
 
 935.811
+
+Servizi
 
 Postgraduale Weiterbildung in psychoanalytischer Psychotherapie, Master of
 Advanced Studies in Psychoanalytic Psychotherapy
@@ -451,11 +428,11 @@ Zentrum für Systemische Therapie und Beratung ZSB, 3007 Bern in Kooperation
 mit dem IAP Institut für Angewandte Psychologie der Zürcher Hochschule für
 Angewandte Wissenschaften ZHAW, 8032 Zürich
 
-9
+8
+
+Professioni psicologiche. O
 
 935.811
-
-Servizi
 
 Postgraduale Weiterbildung in systemischer und kognitiv-behavioraler
 Psychotherapie mit Schwerpunkt Kinder und Jugendliche
@@ -492,11 +469,11 @@ Weiterbildung «Integrative Körperpsychotherapie IBP»
 Weiterbildung in analytischer Psychologie (nach C.G. Jung)
 Internationales Seminar für Analytische Psychologie (ISAP), 8044 Zürich
 
-10
-
-Professioni psicologiche. O
+9
 
 935.811
+
+Servizi
 
 Weiterbildung in analytischer Psychologie und Psychotherapie mit
 Schwerpunkt Erwachsene, Schwerpunkt Kinder oder Schwerpunkt
@@ -512,10 +489,4 @@ Weiterbildung zur/zum TransaktionsanalytikerIn im Fachbereich
 Psychotherapie (Certified Transactional Analyst in Psychotherapy)
 Institut für Psychotherapie der Schweizerischen Gesellschaft für Transaktionsanalyse, 5400 Baden
 
-11
-
-935.811
-
-12
-
-Servizi
+10
