@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "5.1.7.2"
 title: "Regolamento degli studi liceali"
 lang: "it"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/116940/it"
+version: "2013-09-02"
+source: "https://www.lexfind.ch/tolv/116942/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21296"
 format: "pdf"
 ---
@@ -70,8 +70,6 @@ e) informatica,
 f) storia,
 g) geografia,
 
-1
-
 h) religione,
 i)
 economia e diritto,
@@ -105,7 +103,10 @@ Piano delle lezioni settimanali
 1
 Art. 6
 Il piano delle lezioni settimanali obbligatorie è stabilito come segue:
-Opzione specifica: Greco
+Opzione specifica:
+
+Greco
+
 Italiano
 II lingua:
 Francese 2 o Tedesco
@@ -136,8 +137,6 @@ Lavoro di maturità
 Discipline obbligatorie:
 Introduzione all’economia e al diritto
 Educazione fisica e sportiva
-Totale ore
-Insegnamento religioso
 1
 
 I
@@ -244,79 +243,115 @@ IV
 
 1
 3
-34
-(1)
 
 –
 3
-34
-(1)
 
 –
 3
-33
-(1)
 
 2
 2
-32
-(1)
 
-Art. modificato dal R 22.3.2011; in vigore dal 1.7.2011 - BU 2011, 175.
+Art. modificato dal R 24.9.2013; in vigore dal 2.9.2013 - BU 2013, 402; precedente modifica: BU 2011,
+175.
 
-2
+Totale ore
+Insegnamento religioso
 
 1
 2
 *
 
+34
+(1)
+
+33
+(1)
+
+32
+(1)
+
 Vedi Art. 10
 Due ore nel secondo semestre del terzo anno, due ore nel primo semestre del quarto anno
 Vedi art. 36
-Opzioni specifiche: Latino
+
+Opzioni specifiche:
+
+Latino
 Francese
 Tedesco
 Inglese
 Spagnolo
-Italiano
-II lingua:
-Francese 2 o Tedesco
-III lingua:
-Francese 1 o Francese 2 o Tedesco o
-Inglese
-o Latino
-1)
-IV lingua :
-Francese 1 o Francese 2 o Tedesco o
-Inglese o Spagnolo
-o Latino
-Matematica
-Scienze sperimentali:
-Fisica
-Laboratorio di fisica
-Chimica
-Laboratorio di chimica
-Biologia
-Laboratorio di biologia
-Scienze umane:
-Storia
-Geografia
-Filosofia
-Arti:
-Musica o Arti visive
-Introduzione alla storia dell’arte
-Opzione specifica
-Opzione complementare
-1)
-Lavoro di maturità
-Discipline obbligatorie:
-Introduzione all’economia e al diritto
-Educazione fisica e sportiva
-Totale ore
-Insegnamento religioso
 
 I
+Italiano
 4*
+II lingua:
+Francese 2 o Tedesco
+3
+III lingua:
+Francese 1 o Francese 2 o Tedesco
+o Inglese
+3
+o Latino
+4
+1)
+IV lingua :
+Francese 1 o Francese 2 o Tedesco
+o Inglese o Spagnolo
+3
+o Latino
+4
+Matematica
+4*
+Scienze sperimentali:
+Fisica
+2
+Laboratorio di fisica
+1*
+Chimica
+2
+Laboratorio di chimica
+1*
+Biologia
+2
+Laboratorio di biologia
+1*
+Scienze umane:
+Storia
+2
+Geografia
+–
+Filosofia
+–
+Arti:
+Musica o Arti visive
+2
+Introduzione alla storia dell’arte
+–
+Opzione specifica
+–
+Opzione complementare
+–
+1)
+Lavoro di maturità
+–
+Discipline obbligatorie:
+Introduzione all’economia e al diritto 1
+Educazione fisica e sportiva
+3
+Totale ore
+33/34
+Insegnamento religioso
+(1)
+
+1
+2
+*
+
+34
+(1)
 
 II
 4*
@@ -334,11 +369,6 @@ IV
 3
 
 3
-
-3
-4
-
-3
 3
 
 3
@@ -346,10 +376,6 @@ IV
 
 3
 3
-
-3
-4
-4*
 
 –
 –
@@ -364,13 +390,6 @@ IV
 4
 
 2
-1*
-2
-1*
-2
-1*
-
-2
 
 1
 
@@ -386,10 +405,6 @@ IV
 
 1
 
-–
-
-2
-–
 –
 
 2
@@ -403,12 +418,6 @@ IV
 2
 2
 2
-
-2
-–
-–
-–
-–
 
 2
 2
@@ -427,11 +436,6 @@ IV
 4
 2
 1
-
-1
-3
-33/34
-(1)
 
 –
 3
@@ -448,37 +452,37 @@ IV
 31
 (1)
 
-1
-2
-*
-
 Vedi Art. 10
 Due ore nel secondo semestre del terzo anno, due ore nel primo semestre del quarto anno
 Vedi art. 36
-Opzioni specifiche: Fisica e Applicazioni della matematica
+
+Opzioni specifiche:
+
+Fisica e Applicazioni della matematica
 Biologia e Chimica
+
+I
 Italiano
+4*
 II lingua:
 Francese 2 o Tedesco
+3
 III lingua:
 Francese 1 o Francese 2 o Tedesco o
 Inglese
+3
 o Latino
+4
 2)
 IV lingua :
-Francese 1 o Francese 2 o Tedesco o
-Inglese o Spagnolo
+Francese 1 o Francese 2 o Tedesco
+o Inglese o Spagnolo
+(3)
 o Latino
+(4)
 Matematica
-Scienze sperimentali:
-Fisica
-Laboratorio di fisica
-Chimica
-Laboratorio di chimica
-Biologia
-
-I
 4*
+Scienze sperimentali:
 
 II
 4*
@@ -496,11 +500,6 @@ IV
 3
 
 3
-
-3
-4
-
-3
 3
 
 3
@@ -508,10 +507,6 @@ IV
 
 3
 3
-
-(3)
-(4)
-4*
 
 –
 –
@@ -525,32 +520,11 @@ IV
 –
 5
 
-2
-1*
-2
-1*
-2
-
-3
-
-1
-
-–
-
-3
-
-1
-
-–
-
-3
-
-1
-
-–
-
-3
-
+Fisica
+Laboratorio di fisica
+Chimica
+Laboratorio di chimica
+Biologia
 Laboratorio di biologia
 Scienze umane:
 Storia
@@ -569,7 +543,35 @@ Educazione fisica e sportiva
 Totale ore
 Insegnamento religioso
 
+1
+2
+*
+
+2
 1*
+2
+1*
+2
+1*
+
+3
+
+–
+
+–
+
+3
+
+–
+
+–
+
+3
+
+–
+
+–
+
 2
 –
 –
@@ -630,56 +632,79 @@ Insegnamento religioso
 34
 (1)
 
-1
-2
-*
-
 Vedi Art. 10
 Due ore nel secondo semestre del terzo anno, due ore nel primo semestre del quarto anno
 Vedi art. 36
-Opzione specifica: Economia e diritto
+
+Opzione specifica:
+
+Economia e diritto
+
+I
 Italiano
+4*
 II lingua:
 Francese 2 o Tedesco
+3
 III lingua:
-Francese 1 o Francese 2 o Tedesco o
+Francese 1 o Francese 2 o Tedesco o 3
 Inglese
 o Latino
+4
 2)
 IV lingua :
 Francese 1 o Francese 2 o Tedesco o
 Inglese o Spagnolo
+(3)
 o Latino
+(4)
 Matematica
+4*
 Scienze sperimentali:
 Fisica
+2
 Laboratorio di fisica
+1*
 Chimica
+2
 Laboratorio di chimica
+1*
 Biologia
+2
 Laboratorio di biologia
+1*
 Scienze umane:
 Storia
+2
 Geografia
+–
 Filosofia
+–
 Arti:
 Musica o Arti visive
+2
 Introduzione alla storia dell’arte
+–
 Opzione specifica
+–
 Opzione complementare
+–
 1)
 Lavoro di maturità
+–
 Discipline obbligatorie:
 Introduzione all’economia e al diritto
+1
 Educazione fisica e sportiva
+3
 Totale ore
+30
 Insegnamento religioso
+(1)
+
 1
 2
 *
-
-I
-4*
 
 II
 4*
@@ -699,20 +724,14 @@ IV
 3
 
 3
-4
 
-3
-3
-
-3
 3
 
 3
+
 3
 
-(3)
-(4)
-4*
+3
 
 –
 –
@@ -727,13 +746,6 @@ IV
 4
 
 2
-1*
-2
-1*
-2
-1*
-
-2
 
 1
 
@@ -749,10 +761,6 @@ IV
 
 1
 
-–
-
-2
-–
 –
 
 2
@@ -766,12 +774,6 @@ IV
 2
 2
 2
-
-2
-–
-–
-–
-–
 
 2
 2
@@ -790,11 +792,6 @@ IV
 5
 2
 1
-
-1
-3
-30
-(1)
 
 –
 3
@@ -815,22 +812,19 @@ Vedi Art. 10
 Due ore nel secondo semestre del terzo anno, due ore nel primo semestre del quarto anno
 Vedi art. 36
 Capitolo terzo
-Scelte dell’allievo
 
+Scelte dell’allievo
 Scelte dell’allievo
 a) discipline fondamentali
 1In prima liceo, nell’ambito delle discipline fondamentali, l’allievo sceglie: una seconda
 Art. 7
 lingua nazionale tra francese 2 e tedesco; una terza lingua tra francese 1, francese 2, tedesco,
 inglese, latino; le arti visive o la musica.
-
-4
-
 2Il francese 2 è offerto come seconda o terza lingua; il francese 1 è offerto soltanto come terza
-
 lingua.
-3Il latino come terza o quarta lingua può essere scelto solo dagli allievi che hanno concluso il
-corso di latino nella scuola media indipendentemente dalla nota conseguita.
+3Il latino può essere scelto solo dagli allievi che hanno concluso il corso di latino nella scuola
+2
+media indipendentemente dalla nota conseguita.
 b) opzione specifica
 1L’allievo, al momento dell’iscrizione alla seconda liceo, sceglie l’opzione specifica.
 Art. 8
@@ -856,9 +850,10 @@ Art. 9
 2Ogni anno scolastico la direzione dell’istituto stabilisce quali corsi organizzare sulla base del
 piano di studio di sede, delle iscrizioni e della dotazione di ore per sede.
 d) quarta lingua
+1L’allievo che si iscrive alla prima liceo può seguire una quarta lingua. Tale scelta è
 Art. 10
-L’allievo che si iscrive alla prima liceo può seguire una quarta lingua. Tale scelta è
 obbligatoria per chi intende seguire dalla seconda un’opzione specifica nel settore delle lingue.
+2La quarta lingua può essere scelta tra: francese, tedesco, inglese, spagnolo, latino e greco. 3
 e) limitazioni
 Art. 11
 Una lingua studiata come disciplina fondamentale non può essere scelta come opzione
@@ -877,6 +872,12 @@ da parte di ogni allievo.
 4L’allievo sceglie il tema del suo lavoro di maturità entro la fine del primo semestre del terzo anno
 tra i progetti offerti dall’istituto; la direzione assicura un’equilibrata ripartizione dei temi tra i settori
 di studio.
+2
+3
+
+Cpv. modificato dal R 24.9.2013; in vigore dal 2.9.2013 - BU 2013, 402.
+Cpv. introdotto dal R 24.9.2013; in vigore dal 2.9.2013 - BU 2013, 402.
+
 b) organizzazione e valutazione
 1Il lavoro di maturità è organizzato in forma seminariale sotto la guida di un docente.
 Art. 13
@@ -887,11 +888,7 @@ docenti, i quali concordano la nota di maturità.
 docente e a sedici per quelli guidati da due docenti.
 4Sulla base delle iscrizioni, la direzione stabilisce quali attività organizzare, tenuto conto della
 dotazione di ore per sede.
-
-5
-
 5Il lavoro di maturità deve essere accettato dai docenti interessati; in caso contrario l’allievo non
-
 può presentarsi agli esami di maturità.
 6La nota del lavoro di maturità che è stato accettato tiene conto del percorso seguito,
 dell’elaborato scritto e della presentazione orale.
@@ -941,7 +938,9 @@ Insegnamento delle scienze sperimentali
 1Le scienze sperimentali comprendono le materie fisica, chimica e biologia insegnate in
 Art. 20
 forma coordinata.
+
 2Nel primo biennio, alla fine di ogni semestre e alla fine dell’anno scolastico, viene assegnata una
+
 nota nelle singole materie. Alla fine dell’anno viene inoltre concordata dai docenti delle tre materie
 una nota unica di scienze sperimentali.
 3In terza, per gli allievi che hanno scelto una opzione specifica non scientifica, alla fine di ogni
@@ -951,9 +950,6 @@ Insegnamento delle scienze umane
 1Le scienze umane comprendono le materie storia, filosofia, geografia e introduzione
 Art. 21
 all’economia e al diritto, insegnate in forma coordinata, secondo queste modalità:
-
-6
-
 a) nel primo anno storia e introduzione all’economia e al diritto;
 b) nel secondo anno storia e geografia;
 c) nel terzo anno storia, filosofia e geografia;
@@ -1004,6 +1000,7 @@ diversi.
 3I progetti di insegnamento interdisciplinare devono essere approvati dalla direzione.
 TITOLO II
 Organizzazione degli istituti e degli insegnamenti
+
 Capitolo primo
 Organizzazione degli istituti
 Compiti degli istituti
@@ -1013,12 +1010,7 @@ gli istituti elaborano il proprio piano degli studi in conformità con il piano 
 2L’istituto si caratterizza anche attraverso l’elaborazione di un proprio progetto impostato su uno o
 più anni e fondato, nei limiti dei margini d’autonomia riconosciuti, su scelte considerate qualificanti
 per la sede.
-
-7
-
-3Al
-
-fine di coordinare e sviluppare le attività definite nei capoversi precedenti, la direzione
+3Al fine di coordinare e sviluppare le attività definite nei capoversi precedenti, la direzione
 organizza le riunioni degli organi dell’istituto e dei gruppi di materia.
 Dotazione di ore per sede
 1Il Dipartimento dell’educazione, della cultura e dello sport, sentito il Collegio dei
@@ -1068,23 +1060,20 @@ di tematiche inerenti alla salute, all’ambiente, all’economia e alla formazi
 massimo di 5 giorni.
 2Per gli studenti che incontrano gravi difficoltà, le direzioni organizzano, di regola nel primo
 biennio, attività di sostegno.
+
 3Le direzioni possono istituire attività di aiuto allo studio destinate agli allievi del primo anno, anche
-2
+
 con frequenza obbligatoria.
+
+4
+
 e) riconoscimento dell’onere
 di preparazione
 Art. 35
 L’onere di preparazione e di svolgimento delle attività previste negli art. 33 e 34 è a
 carico della dotazione di ore per sede.
 Insegnamenti particolari
-2
-
-Cpv. introdotto dal R 22.3.2011; in vigore dal 1.7.2011 - BU 2011, 175.
-
-8
-
-3
-
+5
 1La direzione organizza corsi intensivi di informatica per gli allievi che non hanno avuto
 Art. 36
 una formazione adeguata.
@@ -1100,7 +1089,6 @@ della materia e si svolge, di regola, con metà classe.
 5Le esercitazioni pratiche di laboratorio nelle opzioni specifiche fisica e applicazioni della
 matematica, biologia e chimica sono organizzate nell’ambito delle ore previste nel piano delle
 lezioni settimanali.
-
 Corsi facoltativi
 1Gli allievi che, al termine della prima liceo, abbandonano l’insegnamento del francese,
 Art. 37
@@ -1135,42 +1123,42 @@ Art. 41
 L’insegnamento della religione cattolica e della religione evangelica è impartito
 secondo le disposizioni della Legge della scuola, in ragione di un’ora settimanale.
 TITOLO III
+4
+5
+
+Cpv. introdotto dal R 22.3.2011; in vigore dal 1.7.2011 - BU 2011, 175.
+Art. modificato dal R 22.3.2011; in vigore dal 1.7.2011 - BU 2011, 175.
+
 Ammissione
 Ammissione alla prima liceo senza esami
+6
 Art. 42
 Al primo anno del liceo possono iscriversi come allievi regolari senza esami di
 ammissione:
 a) gli allievi in possesso della licenza dalla scuola media con i requisiti previsti dal Regolamento
 della scuola media;
-b) gli allievi provenienti da scuole di altri cantoni o da scuole svizzere all’estero, purché abbiano
-compiuto o compiano entro l’anno civile i 15 anni, conoscano sufficientemente la lingua
-italiana e abbiano concluso con successo un curricolo scolastico di nove anni, riconosciuto
-3
-
-Art. modificato dal R 22.3.2011; in vigore dal 1.7.2011 - BU 2011, 175.
-
-9
-
-dal rispettivo cantone come conforme alle prescrizioni O/RRM. Sono riservate le disposizioni
-degli articoli 5 e 13 della Legge sulle scuole medie superiori.
+b) gli allievi provenienti da scuole di altri cantoni o da scuole svizzere all’estero, purché
+conoscano sufficientemente la lingua italiana e siano in possesso dei requisiti di ammissione
+al liceo (riconosciuto ai sensi dell’O/RRM) richiesti nel cantone di provenienza. Sono riservate
+le disposizioni degli articoli 5 e 13 della Legge sulle scuole medie superiori.
 Ammissione alla prima liceo con esame
+7
 1Al primo anno del liceo possono iscriversi come allievi regolari previo esame di
 Art. 43
 ammissione:
 a) gli allievi che sono in possesso della licenza dalla scuola media, ma che non hanno i requisiti
 previsti dal Regolamento della scuola media;
-b) gli allievi che, avendo compiuto o compiendo entro l’anno civile i 15 anni e avendo
-frequentato regolarmente un curricolo scolastico di nove anni, provengono da scuole estere o
-da scuole private non parificate del cantone, da scuole pubbliche o private di altri cantoni o
-svizzere all’estero non riconosciute ai sensi dell’O/RRM.
+b) gli allievi che, avendo frequentato regolarmente un curricolo scolastico di nove anni,
+provengono da scuole estere o da scuole private non parificate del cantone, da scuole
+pubbliche o private di altri cantoni o svizzere all’estero non riconosciute ai sensi dell’O/RRM.
 2Sono riservate le disposizioni degli art. 5 e 13 della Legge sulle scuole medie superiori.
 Esami e condizioni
 a) allievi licenziati dalla scuola media senza i requisiti
 1Gli allievi di cui all’art. 43 cpv. 1 lett. a) devono sostenere un esame di ammissione
 Art. 44
-scritto e orale in italiano, tedesco, scienze, matematica.
-2L’esame è superato con la sufficienza in tutte le materie o con al massimo una insufficienza non
-inferiore al 3.
+8
+scritto e orale in italiano, tedesco e matematica.
+2L’esame è superato con la sufficienza in tutte le materie.9
 3Gli allievi che intendono seguire il latino devono inoltre superare un esame scritto e orale di
 latino.
 4Gli allievi che intendono seguire l’opzione specifica francese o spagnolo con francese seconda o
@@ -1178,19 +1166,17 @@ terza lingua, devono inoltre superare un esame scritto e orale di francese.
 5Sono esonerati dall’esame di latino e di francese 2 gli allievi che hanno seguito il latino
 rispettivamente il corso opzionale di francese nella scuola media ottenendo la sufficienza.
 b) allievi provenienti da altre scuole
+10
 1Gli allievi di cui all’art. 43 cpv. 1 lett. b) devono sostenere un esame di ammissione
 Art. 45
-scritto e orale in italiano, in due altre lingue di cui almeno una lingua nazionale, matematica e un
-esame orale in scienze e in storia; la direzione dell’istituto, d’intesa con la Divisione della scuola,
-definisce per ogni caso gli esami di lingue che il candidato deve sostenere a dipendenza delle
-scelte curricolari e tenuto conto del precedente percorso scolastico.
-2L’esame è superato con la sufficienza in tutte le materie o con al massimo due insufficienze non
-inferiori al 3, di cui non più di una nelle materie con esame scritto.
-3Gli allievi che intendono seguire un’opzione specifica lingue devono inoltre sostenere e superare
-un esame scritto e orale in un’altra lingua scelta tra francese 1, francese 2 se il francese è scelto
-come opzione specifica, tedesco, inglese, latino.
-4Gli allievi che intendono seguire l’opzione specifica inglese o spagnolo, con inglese terza lingua,
-devono inoltre sostenere e superare un esame scritto e orale di inglese.
+scritto e orale in italiano, in almeno altre due lingue di cui una lingua nazionale, in matematica e un
+esame orale in storia; la direzione dell’istituto, d’intesa con la Divisione della scuola, definisce per
+ogni caso gli esami di lingue che il candidato deve sostenere a dipendenza delle scelte curricolari
+e tenuto conto del precedente percorso scolastico.
+2L’esame è superato con la sufficienza in tutte le materie o con al massimo un'insufficienza non
+inferiore al 3.
+3…
+4…
 5In casi eccezionali il Dipartimento può esonerare dall’esame di una lingua nazionale (francese o
 tedesco) un allievo proveniente da una scuola estera che, per il precedente curricolo scolastico,
 non è in grado di affrontarlo.
@@ -1202,28 +1188,39 @@ prescrizioni O/RRM
 Art. 46
 rispettivamente dalla seconda classe della Scuola cantonale di commercio e gli allievi provenienti
 da scuole di altri cantoni o da scuole svizzere all’estero riconosciute come conformi alle
-prescrizioni O/RRM, purché abbiano compiuto o compiano entro l’anno civile i 16 anni
-rispettivamente i 17 anni, conoscano sufficientemente la lingua italiana e abbiano concluso con la
-promozione il decimo, rispettivamente l’undicesimo anno scolastico.
+6
+
+Art. modificato dal R 24.9.2013; in vigore dal 2.9.2013 - BU 2013, 402.
+Art. modificato dal R 24.9.2013; in vigore dal 2.9.2013 - BU 2013, 402.
+8
+Cpv. modificato dal R 24.9.2013; in vigore dal 2.9.2013 - BU 2013, 402.
+9
+Cpv. modificato dal R 24.9.2013; in vigore dal 2.9.2013 - BU 2013, 402.
+10
+Art. modificato dal R 24.9.2013; in vigore dal 2.9.2013 - BU 2013, 402.
+7
+
+prescrizioni O/RRM, purché abbiano ottenuto nel cantone di provenienza la promozione nelle
+11
+classi precedenti e conoscano sufficientemente la lingua italiana.
 2Sono riservate le disposizioni degli art. 5 e 13 della Legge sulle scuole medie superiori.
 3La direzione dell’istituto, d’intesa con la Divisione della scuola, definisce per ogni caso gli esami
 scritti e orali che il candidato deve sostenere, a dipendenza dell’orientamento scelto e del
 precedente curricolo scolastico.
 b) altri casi
-
-10
-
 Art. 47
 Per quanto non previsto dall’art. 46 la direzione dell’istituto, d’intesa con la Divisione
 della scuola, definisce caso per caso il numero degli esami e le condizioni di ammissione sulla
 base della documentazione prodotta dall’allievo.
 c) note di maturità
-1Per ottenere la nota di maturità, l’allievo ammesso alla terza classe deve sostenere
+12
+1Per gli allievi ammessi alla terza classe e provenienti da scuole riconosciute ai sensi
 Art. 48
-entro la fine dell’anno scolastico un esame scritto e orale nella disciplina arti e in fisica, chimica,
-biologia.
-2Gli esami, organizzati dall’istituto dove l’allievo è iscritto, possono essere ripetuti una sola volta
-entro la fine di agosto dello stesso anno.
+dell’O/RRM la direzione dell’istituto, d’intesa con la Divisione della scuola, definisce le discipline
+nelle quali è necessario sostenere un esame per il recupero della nota di maturità.
+2Per gli altri casi l’allievo ammesso alla terza classe deve sostenere, di regola entro la fine
+dell’anno scolastico e al più tardi entro la fine di agosto, un esame scritto e orale nelle discipline
+arti, fisica, chimica e biologia per il recupero delle note di maturità.
 Organizzazione degli esami di ammissione
 Art. 49
 Gli esami di ammissione sono organizzati entro la fine di agosto, di regola in ogni
@@ -1262,7 +1259,15 @@ di fisica, chimica e biologia.
 2Nel secondo biennio il passaggio dalla terza alla quarta è dato:
 a) con la sufficienza in tutte le materie di maturità seguite dall’allievo, nelle scienze sperimentali
 e in educazione fisica;
-b) con al massimo due insufficienze non inferiori al 3 nelle discipline di cui alla lettera a) e a
+11
+12
+
+Cpv. modificato dal R 24.9.2013; in vigore dal 2.9.2013 - BU 2013, 402.
+Art. modificato dal R 24.9.2013; in vigore dal 2.9.2013 - BU 2013, 402.
+
+b)
+
+con al massimo due insufficienze non inferiori al 3 nelle discipline di cui alla lettera a) e a
 condizione che la media delle note sia uguale o superiore al 4, riservato quanto espresso nei
 cpv. 4, 5 del presente articolo.
 Nel computo del numero delle insufficienze non conta la nota unica di scienze umane.
@@ -1274,9 +1279,6 @@ unicamente per il computo della media.
 5La mancata assegnazione della nota finale in una materia di maturità o obbligatoria comporta la
 non promozione. Fa eccezione il caso in cui sia stata concessa la dispensa dall’educazione fisica
 e sportiva.
-
-11
-
 Provvedimento eccezionale di promozione
 a) condizioni
 Art. 52
@@ -1326,9 +1328,15 @@ Art. 55
 2Sono iscritte separatamente le note di:
 a) scienze sperimentali,
 b) scienze umane (comprensiva della nota di introduzione all’economia e al diritto),
-c) educazione fisica e sportiva,
-d) insegnamento religioso,
-e) corsi facoltativi
+
+c)
+d)
+e)
+
+educazione fisica e sportiva,
+insegnamento religioso,
+corsi facoltativi
+
 Esami di maturità
 1Sono oggetto di un esame scritto e orale:
 Art. 56
@@ -1338,9 +1346,6 @@ c) la matematica,
 d) l’opzione specifica scelta dall’allievo,
 e) le scienze umane, indirizzo storia o geografia o filosofia.
 2La Divisione della scuola emana disposizioni riguardanti l’organizzazione degli esami.
-
-12
-
 Assegnazione delle note di maturità
 a) valore delle note
 Art. 57
@@ -1391,8 +1396,10 @@ Ripetizione degli esami
 1Il candidato che non ha ottenuto l’attestato di maturità ha il diritto di ripresentarsi agli
 Art. 63
 esami solo dopo aver ripetuto l’ultimo anno come allievo regolare.
+
 2Non è permesso un terzo esame.
 3Il candidato non deve rifare il lavoro di maturità se questo era stato accettato e valutato con una
+
 nota nell’anno scolastico precedente.
 TITOLO VI
 Disposizioni transitorie, finali e abrogative
@@ -1400,14 +1407,9 @@ Art. 64
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
 esecutivi ed entra in vigore a partire dall’anno scolastico 2008/09, per le prime classi, in seguito
 per le seconde nell’anno 2009/10, per le terze nel 2010/11 e per le quarte nel 2011/12.
-
-13
-
 Art. 65
 Il Regolamento degli studi liceali, del 24 giugno 1997 resta in vigore per le seconde,
 terze e quarte nell’anno scolastico 2008/09, per le terze e quarte nell’anno scolastico 2009/10, per
 le quarte nell’anno scolastico 2010/11. A partire dall’anno scolastico 2011/12 è abrogato.
 
 Pubblicato nel BU 2008, 340.
-
-14
