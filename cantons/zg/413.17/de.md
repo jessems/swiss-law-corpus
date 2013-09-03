@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.17"
 title: "Reglement über die Höhere Fachschule Landwirtschaft"
 lang: "de"
-version: "2012-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/413.17/versions/1014/show_as_json"
+version: "2013-09-04"
+source: "https://bgs.zg.ch/api/de/texts_of_law/413.17/versions/1217/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21420"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>über die Höhere Fachschule Landwirtschaft
 
 (Reglement HFLW)
 
-Vom 9. Juli 2012 (Stand 1. August 2012)
+Vom 9. Juli 2012 (Stand 4. September 2013)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 
@@ -57,13 +57,15 @@ verfügt:
 
 - a) Diplomprüfung mit einer genügenden Note bestanden;
 - b) Diplomarbeit mit einer genügenden Note bestanden;
-- c) gesamthaft mindestens 20 Punkte, wovon mindestens 10 Punkte aus dem Pflichtmodulbereich in Produktionstechnik und 8 Punkte aus dem Wahlmodulbereich;
+- c) \* erforderte Mindestpunktzahl aus dem Pflichtmodulbereich der Produktionstechnik und aus dem Wahlmodulbereich erreicht;
 - d) Bedingungen für die Pflichtmodul-Testate erfüllt;
-- e) drei der vier betriebswirtschaftlichen Module M2, M3, M4, M5 bestanden;
-- f) Modul M6 bestanden;
-- g) Betriebsstudie, Versuch und Semesterarbeit mit einer genügenden Note bestanden;
+- e) \* Mindestzahl an Modulen gemäss Promotionsreglement in Betriebswirtschaft bestanden;
+- f) \* Prüfungen Betriebswirtschaft auf dem Landwirtschaftsbetrieb I und II je mit einer genügenden Note bestanden;
+- g) \* Betriebsstudie mit einer genügenden Note bestanden;
 - h) Zwischenqualifikation aus den Erfahrungsnoten erreicht;
-- i) Vorgaben in Bezug auf das Praktikum erfüllt.
+- i) \* Vorgaben in Bezug auf das Praktikum erfüllt;
+- j) \* Betriebskalkulation mit Businessplan mit einer genügenden Note bestanden;
+- k) \* Versuch, Seminar- und Semesterarbeit mit einer genügenden Note bestanden.
 
 <sup>2</sup> Näheres regelt die Rektorin bzw. der Rektor des LBBZ Schluechthof in einem Promotionsreglement.
 
@@ -96,11 +98,11 @@ verfügt:
 
 ###### § 10 Prüfungsergebnis
 
-<sup>1</sup> Die Notenkonferenz entscheidet über Bestehen oder Nichtbestehen der Diplomprüfung und die Erteilung des Diploms.
+<sup>1</sup> Die Prüfungskommission (Notenkonferenz) entscheidet über Bestehen oder Nichtbestehen der Diplomprüfung und die Erteilung des Diploms. \*
 
-<sup>2</sup> Den Vorsitz hat das Amt für Berufsbildung.
+<sup>2</sup> Die Prüfungskommission setzt sich aus den Lehrpersonen der Höheren Fachschule Landwirtschaft zusammen. \*
 
-<sup>3</sup> An der Notenkonferenz nehmen die Lehrpersonen der Höheren Fachschule Landwirtschaft teil.
+<sup>3</sup> Den Vorsitz hat das Amt für Berufsbildung. \*
 
 ###### § 11 Prüfungseinsicht / Einsprache
 
@@ -108,13 +110,17 @@ verfügt:
 
 <sup>2</sup> Gegen den Entscheid kann innert 20 Tagen beim Rektor bzw. bei der Rektorin Einsprache erhoben werden.
 
-<sup>3</sup> Die Einsprache wird von der Lehrerkonferenz behandelt.
+<sup>3</sup> Die Einsprache wird von der Prüfungskommission behandelt. \*
 
 <sup>4</sup> Gegen Einspracheentscheide kann bei der Volkswirtschaftsdirektion Beschwerde erhoben werden.
 
 ###### § 12 Schulgeld / Gebühren
 
 <sup>1</sup> Die Rektorin bzw. der Rektor des LBBZ Schluechthof legt das Schulgeld und die Gebühren fest.
+
+###### § 12a \* Weitergeltung bisherigen Rechts
+
+<sup>1</sup> Für Studentinnen und Studenten, die bis und mit Sommer 2014 diplomiert werden, gelten § 6 Abs. 1 und § 10 des Reglements über die Höhere Fachschule Landwirtschaft (Reglement HFLW) in der Form ihres erstmaligen Inkrafttretens (1. August 2012).
 
 ###### § 13 Inkrafttreten
 
@@ -127,12 +133,36 @@ GS 31, 591
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 09.07.2012 | 01.08.2012 | Erlass | Erstfassung | GS 31, 591 |
+| 21.08.2013 | 04.09.2013 | § 6 Abs. 1, c) | geändert | GS 2013/049 |
+| 21.08.2013 | 04.09.2013 | § 6 Abs. 1, e) | geändert | GS 2013/049 |
+| 21.08.2013 | 04.09.2013 | § 6 Abs. 1, f) | geändert | GS 2013/049 |
+| 21.08.2013 | 04.09.2013 | § 6 Abs. 1, g) | geändert | GS 2013/049 |
+| 21.08.2013 | 04.09.2013 | § 6 Abs. 1, i) | geändert | GS 2013/049 |
+| 21.08.2013 | 04.09.2013 | § 6 Abs. 1, j) | eingefügt | GS 2013/049 |
+| 21.08.2013 | 04.09.2013 | § 6 Abs. 1, k) | eingefügt | GS 2013/049 |
+| 21.08.2013 | 04.09.2013 | § 10 Abs. 1 | geändert | GS 2013/049 |
+| 21.08.2013 | 04.09.2013 | § 10 Abs. 2 | geändert | GS 2013/049 |
+| 21.08.2013 | 04.09.2013 | § 10 Abs. 3 | geändert | GS 2013/049 |
+| 21.08.2013 | 04.09.2013 | § 11 Abs. 3 | geändert | GS 2013/049 |
+| 21.08.2013 | 04.09.2013 | § 12a | eingefügt | GS 2013/049 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.07.2012 | 01.08.2012 | Erstfassung | GS 31, 591 |
+| § 6 Abs. 1, c) | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
+| § 6 Abs. 1, e) | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
+| § 6 Abs. 1, f) | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
+| § 6 Abs. 1, g) | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
+| § 6 Abs. 1, i) | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
+| § 6 Abs. 1, j) | 21.08.2013 | 04.09.2013 | eingefügt | GS 2013/049 |
+| § 6 Abs. 1, k) | 21.08.2013 | 04.09.2013 | eingefügt | GS 2013/049 |
+| § 10 Abs. 1 | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
+| § 10 Abs. 2 | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
+| § 10 Abs. 3 | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
+| § 11 Abs. 3 | 21.08.2013 | 04.09.2013 | geändert | GS 2013/049 |
+| § 12a | 21.08.2013 | 04.09.2013 | eingefügt | GS 2013/049 |
 
 [^1]: BGS 413.11
 [^2]: BGS 153.3
