@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "413.17"
 title: "Reglement über die Höhere Fachschule Landwirtschaft"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/117839/de"
+version: "2013-09-04"
+source: "https://www.lexfind.ch/tolv/117844/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21420"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Reglement
 über die Höhere Fachschule Landwirtschaft
 (Reglement HFLW)
-Vom 9. Juli 2012 (Stand 1. August 2012)
+Vom 9. Juli 2012 (Stand 4. September 2013)
 
 Die Volkswirtschaftsdirektion des Kantons Zug,
 gestützt auf § 2 Abs. 1 Bst. f des Einführungsgesetzes zu den Bundesgesetzen über die Berufsbildung und die Fachhochschulen (EG Berufsbildung)
@@ -35,8 +35,8 @@ Die Aufsicht über die HFLW obliegt dem Amt für Berufsbildung.
 § 3
 Lehrgang Agrotechnikerin HF / Agrotechniker HF
 1
-Die Gestaltung und Weiterentwicklung des Lehrgangs Agrotechnikerin
-HF / Agrotechniker HF obliegt der Lehrgangsleitung und der Rektorin bzw.
+Die Gestaltung und Weiterentwicklung des Lehrgangs Agrotechnikerin HF
+/ Agrotechniker HF obliegt der Lehrgangsleitung und der Rektorin bzw.
 dem Rektor des LBBZ Schluechthof in Absprache mit der kantonalen Organisation der Arbeitswelt und dem Amt für Berufsbildung.
 2
 Die Ausbildung wird als Vollzeit- und berufsbegleitender Lehrgang angeboten und in Ausbildungsblöcken, welche mehrheitlich im Winter stattfinden, durchgeführt.
@@ -73,20 +73,22 @@ Qualifikationsverfahren
 Das Qualifikationsverfahren hat bestanden, wer die folgenden Kriterien erfüllt:
 a) Diplomprüfung mit einer genügenden Note bestanden;
 b) Diplomarbeit mit einer genügenden Note bestanden;
-c) gesamthaft mindestens 20 Punkte, wovon mindestens 10 Punkte aus
-dem Pflichtmodulbereich in Produktionstechnik und 8 Punkte aus dem
-Wahlmodulbereich;
+c) * erforderte Mindestpunktzahl aus dem Pflichtmodulbereich der Produktionstechnik und aus dem Wahlmodulbereich erreicht;
 d) Bedingungen für die Pflichtmodul-Testate erfüllt;
-e) drei der vier betriebswirtschaftlichen Module M2, M3, M4, M5 bestanden;
-f)
-Modul M6 bestanden;
-g) Betriebsstudie, Versuch und Semesterarbeit mit einer genügenden
-Note bestanden;
+e) * Mindestzahl an Modulen gemäss Promotionsreglement in Betriebswirtschaft bestanden;
+f) * Prüfungen Betriebswirtschaft auf dem Landwirtschaftsbetrieb I und II
+je mit einer genügenden Note bestanden;
+g) * Betriebsstudie mit einer genügenden Note bestanden;
 h) Zwischenqualifikation aus den Erfahrungsnoten erreicht;
-i)
-Vorgaben in Bezug auf das Praktikum erfüllt.
+i) * Vorgaben in Bezug auf das Praktikum erfüllt;
+j) * Betriebskalkulation mit Businessplan mit einer genügenden Note bestanden;
+k) * Versuch, Seminar- und Semesterarbeit mit einer genügenden Note bestanden.
 2
 Näheres regelt die Rektorin bzw. der Rektor des LBBZ Schluechthof in einem Promotionsreglement.
+
+2
+
+413.17
 § 7
 Diplomprüfung
 1
@@ -97,16 +99,10 @@ a) Prüfungssession 1:
 Rechnungswesen;
 2.
 Kommunikation.
-2
-
-413.17
-b)
-c)
-
-Prüfungssession 2:
+b) Prüfungssession 2:
 1.
 Mathematik.
-Prüfungssession 3:
+c) Prüfungssession 3:
 1.
 Korrespondenz;
 2.
@@ -115,7 +111,6 @@ Verkauf;
 angewandte Medienkunde;
 4.
 interdisziplinäre Prüfung.
-
 § 8
 Wiederholung der Prüfungen
 1
@@ -133,12 +128,17 @@ Das Arbeitszeugnis der Betreuerin bzw. des Betreuers während des Praktikums gil
 § 10
 Prüfungsergebnis
 1
-Die Notenkonferenz entscheidet über Bestehen oder Nichtbestehen der Diplomprüfung und die Erteilung des Diploms.
+Die Prüfungskommission (Notenkonferenz) entscheidet über Bestehen
+oder Nichtbestehen der Diplomprüfung und die Erteilung des Diploms. *
 2
-Den Vorsitz hat das Amt für Berufsbildung.
+Die Prüfungskommission setzt sich aus den Lehrpersonen der Höheren
+Fachschule Landwirtschaft zusammen. *
 3
-An der Notenkonferenz nehmen die Lehrpersonen der Höheren Fachschule
-Landwirtschaft teil.
+Den Vorsitz hat das Amt für Berufsbildung. *
+
+3
+
+413.17
 § 11
 Prüfungseinsicht / Einsprache
 1
@@ -146,17 +146,19 @@ Kandidatinnen und Kandidaten, welche die Diplomprüfung nicht bestanden haben, s
 2
 Gegen den Entscheid kann innert 20 Tagen beim Rektor bzw. bei der Rektorin Einsprache erhoben werden.
 3
-Die Einsprache wird von der Lehrerkonferenz behandelt.
+Die Einsprache wird von der Prüfungskommission behandelt. *
 4
 Gegen Einspracheentscheide kann bei der Volkswirtschaftsdirektion Beschwerde erhoben werden.
-3
-
-413.17
 § 12
 Schulgeld / Gebühren
 1
 Die Rektorin bzw. der Rektor des LBBZ Schluechthof legt das Schulgeld
 und die Gebühren fest.
+§ 12a *
+Weitergeltung bisherigen Rechts
+1
+Für Studentinnen und Studenten, die bis und mit Sommer 2014 diplomiert
+werden, gelten § 6 Abs. 1 und § 10 des Reglements über die Höhere Fachschule Landwirtschaft (Reglement HFLW) in der Form ihres erstmaligen Inkrafttretens (1. August 2012).
 § 13
 Inkrafttreten
 1
@@ -169,18 +171,78 @@ Dieses Reglement tritt am 1. August 2012 in Kraft.
 Änderungstabelle - Nach Beschluss
 Beschluss
 09.07.2012
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
 
 Inkrafttreten
 01.08.2012
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
 
 Element
 Erlass
+§ 6 Abs. 1, c)
+§ 6 Abs. 1, e)
+§ 6 Abs. 1, f)
+§ 6 Abs. 1, g)
+§ 6 Abs. 1, i)
+§ 6 Abs. 1, j)
+§ 6 Abs. 1, k)
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 11 Abs. 3
+§ 12a
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 31, 591
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
 
 5
 
@@ -189,17 +251,77 @@ GS 31, 591
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 6 Abs. 1, c)
+§ 6 Abs. 1, e)
+§ 6 Abs. 1, f)
+§ 6 Abs. 1, g)
+§ 6 Abs. 1, i)
+§ 6 Abs. 1, j)
+§ 6 Abs. 1, k)
+§ 10 Abs. 1
+§ 10 Abs. 2
+§ 10 Abs. 3
+§ 11 Abs. 3
+§ 12a
 
 6
 
 Beschluss
 09.07.2012
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
+21.08.2013
 
 Inkrafttreten
 01.08.2012
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
+04.09.2013
 
 Änderung
 Erstfassung
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
 
 GS Fundstelle
 GS 31, 591
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
+GS 2013/049
