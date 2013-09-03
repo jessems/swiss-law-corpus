@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-08-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130822/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130822-it-pdf-a.pdf"
+version: "2013-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130904/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130904-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 22 agosto 2013)
+del 16 maggio 2007 (Stato 4 settembre 2013)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -221,8 +221,8 @@ Regolamento (UE) n. 206/2010 della Commissione, del
 12 marzo 2010, che istituisce elenchi di paesi terzi, territori o
 loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni fresche e che definisce le condizioni di
 certificazione veterinaria, GU L 73 del 20.3.2010, pag. 1;
-modificato in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+modificato in ultimo dal regolamento di esecuzione (UE)
+n. 780/2013, GU L 219 del 15.8.2013, pag. 1.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una
@@ -264,7 +264,8 @@ giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 29 nov. 2012 (RU 
 6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013 (RU 2013 1061), del 22 apr.
 2013 (RU 2013 1263), del 5 giu. 2013 (RU 2013 1755), del 26 giu. 2013 (RU 2013
 2129), del 15 lug. 2013 (RU 2013 2443), del 6 ago. 2013 (RU 2013 2487), del 14 ago.
-2013 (RU 2013 2697) e del 21 ago. 2013, in vigore dal 22 ago. 3013 (RU 2013 2783).
+2013 (RU 2013 2697), del 21 ago. 2013 (RU 2013 2783) e del 20 ago. 2013, in vigore dal
+4 set. 2013 (RU 2013 2701).
 
 916.443.106
 
@@ -701,8 +702,8 @@ la direttiva 72/462/CEE, GU L 139 del 30.4.2004, pag. 321;
 modificata in ultimo dalla decisione di esecuzione
 2012/253/UE, GU L 125 del 12.5.2012, pag. 51.
 Regolamento (UE) n. 206/2010 della Commissione, del
-12 marzo 2010, che istituisce elenchi di paesi terzi, territori o
-loro parti autorizzati a introdurre nell’Unione europea
+12 marzo 2010, che istituisce elenchi di paesi terzi, territori
+o loro parti autorizzati a introdurre nell’Unione europea
 determinati animali e carni fresche e che definisce le
 condizioni di certificazione veterinaria, GU L 73 del 20.3.2010,
 pag. 1;
@@ -717,8 +718,8 @@ Categoria
 
 Testo normativo dell’UE
 
-modificato in ultimo dal regolamento (UE) n. 519/2013,
-GU L 158 del 10.6.2013, pag. 74.
+modificato in ultimo dal regolamento di esecuzione (UE)
+n. 780/2013, GU L 219 del 15.8.2013, pag. 1.
 Decisione 2005/290/CE della Commissione, del 4 aprile 2005,
 che stabilisce certificati semplificati per l’importazione di
 sperma della specie bovina e di carni fresche della specie
@@ -998,6 +999,7 @@ di origine animale da paesi terzi, GU L 285 dell’1.11.2003,
 pag. 38;
 modificata in ultimo dalla decisione 2004/414/CE, GU L 151
 del 30.4.2004, pag. 65.
+Decisione 2007/453/CE della Commissione, del
 
 14
 
@@ -1009,7 +1011,6 @@ Categoria
 
 Testo normativo dell’UE
 
-Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una
 delle loro regioni sulla base del loro rischio di BSE, GU L 172
@@ -1071,6 +1072,7 @@ deroga al regolamento (CE) n. 852/2004 del Parlamento
 europeo e del Consiglio e modifica dei regolamenti (CE)
 n. 853/2004 e (CE) n. 854/2004, GU L 338 del 22.12.2005,
 pag. 27;
+modificato in ultimo dal regolamento di esecuzione (UE)
 
 15
 
@@ -1082,7 +1084,6 @@ Agricoltura
 
 Testo normativo dell’UE
 
-modificato in ultimo dal regolamento di esecuzione (UE)
 n. 1012/2012, GU L 306 del 6.11.2012, pag. 1.
 Decisione 2006/199/CE della Commissione, del
 22 febbraio 2006, che stabilisce condizioni particolari

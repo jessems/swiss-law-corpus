@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-08-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130822/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130822-fr-pdf-a.pdf"
+version: "2013-09-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130904/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130904-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 22 août 2013)
+du 16 mai 2007 (Etat le 4 septembre 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -77,7 +77,7 @@ Introduite par le ch. I de l’O du DFI du 8 avril 2009, en vigueur depuis le 1e
 916.443.106
 Art. 38
 
-Production. Importation. Exportation et placement
+Agriculture
 
 Conditions d’importation et de transit
 
@@ -199,7 +199,7 @@ Abrogé par le ch. I de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 20
 
 916.443.106
 
-Production. Importation. Exportation et placement
+Agriculture
 
 Annexe 118
 (art. 3, al. 1)
@@ -224,8 +224,8 @@ l’introduction dans l’Union européenne de certains animaux et
 viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
-modifié en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 780/2013, JO L 219 du 15.8.2013, p. 1.
 Décision 2007/453/CE de la Commission du 29 juin 2007
 déterminant le statut au regard de l’ESB des États membres ou
 des pays tiers, ou de leurs régions, en fonction de leur risque
@@ -265,8 +265,8 @@ du 11 juin 2012 (RO 2012 3469), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du
 28 fév. 2013 (RO 2013 801), du 26 mars 2013 (RO 2013 1061), le ch. I al. 1 de l’O de
 l’OVF du 22 avril 2013 (RO 2013 1263), le ch. I des O de l’OVF du 5 juin 2013
 (RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du
-6 août 2013 (RO 2013 2487), du 14 août 2013 (RO 2013 2697) et du 21 août 2013,
-en vigueur depuis le 22 août 2013 (RO 2013 2783).
+6 août 2013 (RO 2013 2487), du 14 août 2013 (RO 2013 2697), du 21 août 2013
+(RO 2013 2783) et du 20 août 2013, en vigueur depuis le 4 sept. 2013 (RO 2013 2701).
 
 Ordonnance sur les contrôles OITE
 
@@ -344,7 +344,7 @@ modifiée en dernier lieu par la décision d’exécution
 
 916.443.106
 
-Production. Importation. Exportation et placement
+Agriculture
 
 Catégorie
 
@@ -499,7 +499,7 @@ JO L 70 du 17.3.2011, p. 40;
 
 Catégorie
 
-Production. Importation. Exportation et placement
+Agriculture
 
 Texte législatif de l’UE
 
@@ -638,7 +638,7 @@ p. 74;
 
 Catégorie
 
-Production. Importation. Exportation et placement
+Agriculture
 
 Texte législatif de l’UE
 
@@ -714,8 +714,8 @@ l’introduction dans l’Union européenne de certains animaux et
 viandes fraîches est autorisée, et définissant les exigences
 applicables en matière de certification vétérinaire, JO L 73
 du 20.3.2010, p. 1;
-modifié en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifié en dernier lieu par le règlement d’exécution (UE)
+no 780/2013, JO L 219 du 15.8.2013, p. 1.
 Décision 2005/290/CE de la Commission du 4 avril 2005
 établissant des certificats simplifiés pour l’importation de
 sperme de l’espèce bovine et de viandes fraîches de l’espèce
@@ -754,7 +754,7 @@ du Sud, version du JO L 235 du 2.9.2008, p. 16.
 
 916.443.106
 
-Production. Importation. Exportation et placement
+Agriculture
 
 Catégorie
 
@@ -915,7 +915,7 @@ version du JO L 27 du 29.1.2005, p. 48.
 
 Catégorie
 
-Production. Importation. Exportation et placement
+Agriculture
 
 Texte législatif de l’UE
 
@@ -1055,7 +1055,7 @@ JO L 98 du 6.4.2013, p. 1.
 
 916.443.106
 
-Production. Importation. Exportation et placement
+Agriculture
 
 Catégorie
 
@@ -1209,7 +1209,7 @@ modifiée en dernier lieu par la décision d’exécution
 
 Catégorie
 
-Production. Importation. Exportation et placement
+Agriculture
 
 Texte législatif de l’UE
 
@@ -1346,7 +1346,7 @@ variole du singe, version du JO L 154 du 21.6.2003, p. 112.
 
 916.443.106
 
-Production. Importation. Exportation et placement
+Agriculture
 
 Catégorie
 
@@ -1396,7 +1396,7 @@ Abrogée par le ch. II de l’O du DFI du 31 oct. 2008, avec effet au 1er janv. 
 
 916.443.106
 
-Production. Importation. Exportation et placement
+Agriculture
 
 Annexe 320
 (art. 5a)
@@ -1503,7 +1503,7 @@ jusqu’au
 
 916.443.106
 
-Production. Importation. Exportation et placement
+Agriculture
 
 Annexe 422
 (art. 5b)
@@ -1748,7 +1748,7 @@ capsules en gélatine vides;
 
 916.443.106
 
-Production. Importation. Exportation et placement
+Agriculture
 
 g.
 
@@ -1863,4 +1863,4 @@ des animaux de compagnie
 
 28
 
-Production. Importation. Exportation et placement
+Agriculture
