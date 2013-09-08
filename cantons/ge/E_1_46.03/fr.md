@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 46.03"
 title: "Règlement sur le service de la mensuration officielle"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/171927/fr"
+version: "2013-09-09"
+source: "https://www.lexfind.ch/tolv/171928/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31087"
 format: "pdf"
 ---
@@ -25,7 +25,7 @@ vu l’article 38 du titre final du code civil suisse;
 vu l’ordonnance fédérale sur la mensuration officielle, du 18 novembre 1992 (ci‑après : l’ordonnance fédérale);
 vu l’ordonnance technique fédérale sur la mensuration officielle, du 10 juin 1994;
 vu l’ordonnance fédérale sur l’utilisation commerciale des données de la mensuration officielle, du 6 décembre 1993;
-vu les articles 158, 188 et suivants de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (6),
+vu les articles 145, 170 et suivants de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012 (9),
 arrête :
 
 Chapitre I Organisation
@@ -43,7 +43,7 @@ L’autorité fédérale de surveillance est exercée :
 a) pour la mensuration officielle, par la direction fédérale des mensurations cadastrales;
 b) pour les points fixes de la mensuration cadastrale (PFP2 et PFA2), par l’Office fédéral de la topographie.
 Art. 3 Spécialistes en mensuration
-1 Les spécialistes en mensuration désignés à l’article 190, alinéa 2, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (6), sont :
+1 Les spécialistes en mensuration désignés à l’article 172, alinéa 2, de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012 (9), sont :
 a) les ingénieurs géomètres officiels, porteurs du brevet fédéral au sens de l’ordonnance fédérale concernant le brevet fédéral d’ingénieur géomètre, du 16 novembre 1994;
 b) les ingénieurs géomètres EPF et ETS;
 c) les techniciens géomètres porteurs du brevet fédéral;
@@ -63,8 +63,8 @@ mensuration.
 4 Il est l’autorité d’exécution en matière de mensuration officielle.
 Art. 6 Données cadastrales
 1 Conformément à l’article 1, alinéa 2, de l’ordonnance fédérale, les données de la mensuration servent de base au système d’information du territoire genevois (SITG).
-2 Conformément aux articles 5 de l’ordonnance fédérale et 188 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (6), elles
-servent également à l’établissement du plan du registre foncier ou plan cadastral, des états descriptifs des parcelles, du plan d’ensemble, du plan de ville et du plan des adresses.
+2 Conformément aux articles 5 de l’ordonnance fédérale et 170 de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012 (9), elles servent
+également à l’établissement du plan du registre foncier ou plan cadastral, des états descriptifs des parcelles, du plan d’ensemble, du plan de ville et du plan des adresses.
 Art. 7 Documentation
 1 Le service de la mensuration (4) gère et conserve les documents nécessaires à l’établissement et à la mise à jour de la mensuration officielle.
 2 Il en règle le mode de consultation et d’utilisation par les spécialistes en mensuration.
@@ -140,7 +140,7 @@ b) les modifications des limites des immeubles;
 c) les constructions nouvelles ou modifiées.
 2 La mise à jour permanente inclut, en principe, tous les objets qui lui sont liés ou qui se situent sur le même immeuble.
 Art. 30 Points fixes
-Tout problème relatif aux points fixes, au sens de l’article 193 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (6), doit être
+Tout problème relatif aux points fixes, au sens de l’article 175 de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012 (9), doit être
 signalé au service de la mensuration(4).
 Art. 31 Répartition des tâches
 1 Les opérations de terrain et d’établissement des dossiers sont en principe effectuées par les spécialistes en mensuration privés.
@@ -152,8 +152,8 @@ Art. 32 Documents à fournir
 Pour exercer sur le territoire cantonal, les spécialistes en mensuration sont invités à présenter les documents et références suivants :
 a) raison sociale;
 b) attestation de qualité pour agir, conformément à l’article 44, alinéa 2, de l’ordonnance fédérale;
-c) attestation d’assurance de responsabilité civile d’une durée de 10 ans, en réponse aux exigences de l’article 215 de la loi d’application du code civil suisse et autres lois
-fédérales en matière civile, du 28 novembre 2010 (6).
+c) attestation d’assurance de responsabilité civile d’une durée de 10 ans, en réponse aux exigences de l’article 197 de la loi d’application du code civil suisse et d’autres lois
+fédérales en matière civile, du 11 octobre 2012(9).
 En outre, ils doivent s’engager à respecter les règles de l’art de la profession.
 Art. 33 Dossier de mutation
 1 Le dossier de mutation comprend un tableau de mutation contenant un plan, les états descriptifs nouveaux ou modifiés et un dossier technique.
@@ -182,7 +182,7 @@ Art. 38 Abornement
 1 Lorsque la matérialisation d’un point limite est défectueuse, le rétablissement doit être effectué par un ingénieur géomètre officiel (art. 44, al. 2, de l’ordonnance fédérale).
 2 L’ingénieur géomètre officiel mandaté dresse un plan d’abornement et avise tous les propriétaires concernés par écrit avec copie du plan.
 3 En cas de contestation, le propriétaire concerné peut adresser une réclamation au géomètre cantonal dans les 30 jours à compter de la réception de l’avis, conformément à l’article
-199, alinéa 3, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (6).
+181, alinéa 3, de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012(9).
 Art. 39 Mise à jour d’office
 Les frais de mise à jour effectuée d’office sont majorés des frais administratifs.
 Art. 40(2) Avis de repose
@@ -190,7 +190,7 @@ Lors de la cadastration d’un bâtiment ou d’un ouvrage reposant sur le fonds
 
 Chapitre V Diffusion
 Art. 41 Consultation
-1 Conformément à l’article 217, alinéa 1, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (6), toute personne peut consulter les
+1 Conformément à l’article 199, alinéa 1, de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012 (9), toute personne peut consulter les
 données et les documents de la mensuration officielle.
 2 Le service de la mensuration (4) peut remettre des copies des éléments présentés contre paiement d’un émolument.
 3 Les documents techniques de la mensuration officielle (croquis, plans numérotés, levés) sont réservés aux spécialistes en mensuration.
@@ -203,8 +203,8 @@ b) des copies du plan d’ensemble établies sur support papier ou équivalent, 
 c) des copies du fichier « état descriptif » sur support papier filigrané, datées;
 d) par délégation de pouvoir du registre foncier des copies des attestations de propriété sur papier filigrané, datées et signées.
 Art. 43 Délégation
-1 Les ingénieurs géomètres officiels sont habilités à établir des extraits du plan du registre foncier au sens de l’article 218, alinéa 1, lettre b, de la loi d’application du code civil suisse et
-autres lois fédérales en matière civile, du 28 novembre 2010(6).(1)
+1 Les ingénieurs géomètres officiels sont habilités à établir des extraits du plan du registre foncier au sens de l’article 200, alinéa 1, lettre b, de la loi d’application du code civil suisse et
+d’autres lois fédérales en matière civile, du 11 octobre 2012(9).(1)
 2 Ces extraits doivent être dûment identifiés, datés et signés conformément à l’article 37, alinéa 1, de l’ordonnance fédérale.
 Art. 44 Opérations géométriques en cours
 Le cas échéant, les copies du plan du registre foncier sont munies d’un timbre attirant l’attention sur les opérations géométriques en cours.
@@ -213,8 +213,8 @@ Un délai de 3 jours est requis pour la réalisation des extraits de plans.
 Art. 46 Restriction
 1 Les éléments de la mensuration officielle fournis ne doivent pas servir à la correction ou au rétablissement des signes de démarcation, opérations réservées aux ingénieurs
 géomètres officiels.
-2 Le non-respect de cette réserve est passible des sanctions prévues à l’article 226 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre
-2010(6).
+2 Le non-respect de cette réserve est passible des sanctions prévues à l’article 240 de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre
+2012(9).
 Art. 47 Utilisation commerciale
 L’utilisation des données de la mensuration officielle à des fins commerciales doit faire l’objet d’une demande spécifique adressée au service de la mensuration (4), conformément à
 l’ordonnance fédérale du 6 décembre 1993 en la matière.
@@ -265,11 +265,13 @@ R sur le service de la mensuration officielle
 01.01.2011
 06.04.2011
 03.09.2012
+09.09.2013
 
 18.05.2010
 01.01.2011
 14.04.2011
 03.09.2012
+09.09.2013
 
 Modifications :
 1. n.t. : 43/1
@@ -281,3 +283,4 @@ Modifications :
 6. n.t. : rectification selon 7C/1, B 2 05 (6°cons., 3/1 phr. 1, 6/2, 30, 32/c, 38/3, 41/1, 43/1, 46/2)
 7. a. : chap. VI, 49
 8. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+9. n.t. : rectification selon 7C/1, B 2 05 (6°cons., 3/1 phr. 1, 6/2, 30, 32/c, 38/3, 41/1, 43/1, 46/2)
