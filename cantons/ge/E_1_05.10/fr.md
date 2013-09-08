@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 05.10"
 title: "Règlement fixant le tarif des frais en matière civile"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/179870/fr"
+version: "2013-09-09"
+source: "https://www.lexfind.ch/tolv/179871/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31872"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ du 22 décembre 2010
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu l'article 96 du code de procédure civile, du 19 décembre 2008;
-vu les articles 15 à 21 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (ci-après : la loi d’application du code civil),
+vu les articles 19 à 26 de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012 (3) (ci-après : la loi d’application du code civil),
 arrête :
 
 1re partie Dispositions générales
@@ -366,8 +366,8 @@ Art. 84 Généralités
 Le défraiement d'un représentant professionnel est, en règle générale, proportionnel à la valeur litigieuse. Sans effet sur les rapports contractuels entre l'avocat et son client, il est fixé
 d'après l'importance de la cause, ses difficultés, l'ampleur du travail et le temps employé.
 Art. 85 Affaires pécuniaires
-1 Pour les affaires pécuniaires, le défraiement prend pour base le tarif ci‑dessous. Sans préjudice de l'article 18 de la loi d’application du code civil, il peut s'en écarter de plus ou moins
-10% pour tenir compte des éléments rappelés à l'article 84.
+1 Pour les affaires pécuniaires, le défraiement prend pour base le tarif ci‑dessous. Sans préjudice de l'article 23 (3) de la loi d’application du code civil, il peut s'en écarter de plus ou
+moins 10% pour tenir compte des éléments rappelés à l'article 84.
 Valeur litigieuse
 
 Défraiement
@@ -458,20 +458,22 @@ Entrée en vigueur
 
 01.01.2011
 
-1. n.t. : 17, 18, 69, 71;
-a. : 70, 72 (ATF 2C_122/2011)
-
 07.06.2012
 
 07.06.2012
-
-2. n. : chap. IV du titre II de la 2 e partie, 67A, 67B;
-n.t. : titre II de la 2 e partie, chap. II du titre II de la 2 e partie, 52, 53, 54, 55, chap. III du titre II de la 2 e partie;
 
 16.01.2013
 
 01.01.2013
 
-Modifications :
+09.09.2013
 
+09.09.2013
+
+Modifications :
+1. n.t. : 17, 18, 69, 71;
+a. : 70, 72 (Arrêt TF 2C_122/2011)
+2. n. : chap. IV du titre II de la 2 e partie, 67A, 67B;
+n.t. : titre II de la 2 e partie, chap. II du titre II de la 2 e partie, 52, 53, 54, 55, chap. III du titre II de la 2 e partie;
 a. : sous-section 4 de la section 4 du chap. III du titre I de la 2 e partie, 45, 46
+3. n.t. : rectification selon 7C/1, B 2 05 (2°cons., 85/1)
