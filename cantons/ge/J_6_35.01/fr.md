@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 35.01"
 title: "Règlement d’application de la loi sur la coordination, le contrôle et l’octroi de subventions aux institutions genevoises d’éducation spécialisée pour mineurs et jeunes adultes"
 lang: "fr"
-version: "2013-05-01"
-source: "https://www.lexfind.ch/tolv/177485/fr"
+version: "2013-09-09"
+source: "https://www.lexfind.ch/tolv/177486/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31609"
 format: "pdf"
 ---
@@ -130,7 +130,7 @@ b) sur la base de renseignements inexacts ou incomplets.
 3 L’organisme peut faire recours contre la révocation auprès du Conseil d’Etat.
 Art. 14 Hypothèque légale
 L’obligation de rembourser une subvention à la construction, à l’agrandissement, à la transformation ou à l’acquisition d’un immeuble, peut être garantie par une hypothèque légale
-conformément à la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010(4).
+conformément à la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012 (7).
 
 Chapitre III Coordination
 Art. 15 Principe
@@ -187,6 +187,7 @@ Modifications :
 5. n.t. : rectification selon 7C/1, B 2 05 (9/1b, 9/3, 10/1b, 10/3, 10/4)
 6. n.t. : Remplacement de « office de la jeunesse », « secrétariat aux institutions » et « secrétariat » par « office de l’enfance et de la jeunesse », « service d'autorisation et
 de surveillance des lieux de placement » et « service » : 3 (note), 3/1, 3/2, 3/3, 3/4, 5/2, 7/1, 21/5
+7. n.t. : rectification selon 7C/1, B 2 05 (14)
 
 28.02.2006 28.02.2006
 10.03.2010 01.06.2010
@@ -194,3 +195,4 @@ de surveillance des lieux de placement » et « service » : 3 (note), 3/1, 3/2,
 01.01.2011 01.01.2011
 03.09.2012 03.09.2012
 24.04.2013 01.05.2013
+09.09.2013 09.09.2013
