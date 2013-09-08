@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 4 45.03"
 title: "Règlement relatif à la consignation du loyer"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/174991/fr"
+version: "2013-09-09"
+source: "https://www.lexfind.ch/tolv/174992/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31375"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ du 11 juin 1990
 (Entrée en vigueur : 1 er juillet 1990)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu l’article 104, alinéa 2, de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010 (1),
+vu l’article 235, alinéa 2, de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012 (2),
 arrête :
 Art. 1 Office compétent
 La caisse du Palais de justice est l’office compétent à Genève auprès duquel le locataire peut consigner le loyer conformément aux articles 259g et suivants du code des obligations.
@@ -64,8 +64,11 @@ Entrée en vigueur
 01.07.1990
 
 01.01.2011
+09.09.2013
 
 01.01.2011
+09.09.2013
 
-Modification :
+Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (cons.)
+2. n.t. : rectification selon 7C/1, B 2 05 (cons.)
