@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 05.04"
 title: "Règlement sur l'assistance juridique et l'indemnisation des conseils juridiques et défenseurs d'office en matière civile, administrative et pénale"
 lang: "fr"
-version: "2012-05-15"
-source: "https://www.lexfind.ch/tolv/174342/fr"
+version: "2013-09-09"
+source: "https://www.lexfind.ch/tolv/174343/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31322"
 format: "pdf"
 ---
@@ -23,7 +23,7 @@ du 28 juillet 2010
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 117 à 123 du code de procédure civile, du 19 décembre 2008 (ci-après : code de procédure civile);
-vu les articles 132 à 138 du code de procédure pénale, du 5 octobre 2007;
+vu les articles 132 à 138 du code de procédure pénale suisse, du 5 octobre 2007;
 vu les articles 63 à 65 de la loi sur l’organisation judiciaire, du 26 septembre 2010;
 vu l’article 10 de la loi sur la procédure administrative, du 12 septembre 1985,
 arrête :
@@ -33,7 +33,7 @@ Art. 1 Autorités compétentes
 3 Le président de la Cour de justice est compétent pour connaître des recours.
 Art. 2 Objet
 L'assistance juridique est réservée aux procédures relevant des juridictions étatiques du canton. Elle peut inclure le recours à un médiateur assermenté au sens des articles 66 et
-suivants de la loi sur l'organisation judiciaire, du 26 septembre 2010.
+suivants de la loi sur l'organisation judiciaire, du 26 septembre 2010(3).
 Art. 3 Etendue
 1 L'assistance juridique peut être limitée à certains actes de procédure ou démarches déterminées ainsi que dans la quotité des heures nécessaires à l'activité couverte. Toute
 procédure ou démarche connexe doit faire l'objet d'une nouvelle requête.
@@ -78,8 +78,8 @@ Art. 11 Recours
 Le délai pour recourir contre une décision de refus ou de retrait de l'assistance juridique est de 10 jours. Il court dès le lendemain de la notification de la décision. Le recours n'a pas
 d'effet suspensif.
 Art. 12 Conseil juridique
-Dans le présent règlement, le conseil juridique peut être un avocat ou un mandataire professionnellement qualifié au sens de l'article 10 de la loi d’application du code civil suisse et
-autres lois fédérales en matière civile, du 28 novembre 2010(2).
+Dans le présent règlement, le conseil juridique peut être un avocat ou un mandataire professionnellement qualifié au sens de l'article 15 de la loi d’application du code civil suisse et
+d’autres lois fédérales en matière civile, du 11 octobre 2012(3).
 Art. 13 Nomination
 1 Le conseil juridique choisi par la personne requérante est en règle générale nommé. La personne requérante doit produire l'accord écrit du conseil juridique.
 2 Un autre conseil juridique peut être nommé d'office, notamment pour assurer un tournus entre conseils juridiques, lorsque la nomination d'un avocat breveté ne se justifie pas ou
@@ -90,8 +90,8 @@ Art. 14 Changement
 a) la fin du stage de l'avocat ou l'absence prolongée du conseil juridique;
 b) une cause nécessitant du conseil juridique des compétences ou une expérience particulières;
 c) la rupture de la relation de confiance.
-2 Une décision de refus peut faire l'objet d'un recours dans un délai de 10 jours dès sa notification.
 
+2 Une décision de refus peut faire l'objet d'un recours dans un délai de 10 jours dès sa notification.
 Art. 15 Indemnisation
 En général
 
@@ -170,35 +170,13 @@ civile, administrative et pénale
 
 31.10.2011
 15.05.2012
+09.09.2013
 
 31.10.2011
 15.05.2012
+09.09.2013
 
 Modifications :
-1. a. : 16/3 (ATF 2C_725/2010)
+1. a. : 16/3 (Arrêt TF 2C_725/2010)
 2. n.t. : rectification selon 7C/1, B 2 05 (12)
-
-RSG
-
-Intitulé
-
-Date d'adoption Entrée en vigueur
-
-E 2 05.04
-
-R sur l’assistance juridique et l’indemnisation des conseils juridiques et défenseurs d’office en matière
-civile, administrative et pénale
-
-28.07.2010
-
-01.01.2011
-
-31.10.2011
-15.05.2012
-
-31.10.2011
-15.05.2012
-
-Modifications :
-1. a. : 16/3 (ATF 2C_725/2010)
-2. n.t. : rectification selon 7C/1, B 2 05 (12)
+3. n.t. : rectification selon 7C/1, B 2 05 (2, 12)
