@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 3 80.04"
 title: "Règlement d’application de diverses dispositions fiscales fédérales"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172782/fr"
+version: "2013-09-09"
+source: "https://www.lexfind.ch/tolv/172784/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31175"
 format: "pdf"
 ---
@@ -62,7 +62,7 @@ remise (art. 102, al. 4, et art. 167, al. 3, de la loi fédérale).
 l’impôt fédéral direct (art. 102, al. 4, de la loi fédérale).
 Art. 8 (21) Inventaire au décès
 L’autorité fiscale compétente au sens de l’article 159 de la loi fédérale est l’administration fiscale cantonale. L’apposition des scellés (art. 156, al. 2, de la loi fédérale) est du ressort de
-la Justice de paix (art. 58 à 69 de la loi d’application du code civil suisse et autres lois fédérales en matière civile, du 28 novembre 2010(29)).
+la Justice de paix (art. 94 à 105 de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11 octobre 2012(32)).
 Art. 9 (21) Soustractions d’impôt, violation des règles de procédure
 1 L’administration fiscale cantonale est chargée de la poursuite des soustractions d’impôt et des violations des règles de procédure (art. 182, al. 4, de la loi fédérale).
 Poursuite des délits fiscaux
@@ -245,6 +245,7 @@ Entrée en vigueur
 01.01.2011
 06.04.2011
 03.09.2012
+09.09.2013
 
 28.02.2006
 11.11.2008
@@ -254,8 +255,9 @@ Entrée en vigueur
 01.01.2011
 14.04.2011
 03.09.2012
+09.09.2013
 
-a. approuvé par le département fédéral des finances et des douanes le 24.09.1959
+a. approuvé par le Département fédéral des finances et des douanes le 24.09.1959
 Modifications :
 1. n.t. : 5/1-2, 5/4, 6 phr.1, 10/a
 2. a. : chap. III, 23 (ACE)
@@ -291,3 +293,4 @@ n.t. : chap. IIA, 17A-17D
 29. n.t. : rectification selon 7C/1, B 2 05 (5/1, 5/2, 8, 9/2, 15/1)
 30. n.t. : 17D
 31. n.t. : rectification selon 7C/1, B 2 05 (17A)
+32. n.t. : rectification selon 7C/1, B 2 05 (8)
