@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 20"
 title: "Loi sur les bourses et prêts d'études"
 lang: "fr"
-version: "2012-06-01"
-source: "https://www.lexfind.ch/tolv/171103/fr"
+version: "2013-09-09"
+source: "https://www.lexfind.ch/tolv/171104/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31007"
 format: "pdf"
 ---
@@ -165,7 +165,8 @@ de la formation, ainsi que les prestations fournies par des tiers ne suffisent p
 bourses ou de prêts.
 2 Le revenu déterminant est celui résultant de la loi sur le revenu déterminant le droit aux prestations sociales cantonales, du 19 mai 2005.
 3 Les revenus des parents sont pris en compte partiellement lorsque la personne en formation a atteint l'âge de 25 ans révolus et a achevé une première formation ou si la personne en
-formation a exercé une activité lucrative à plein temps pendant 4 ans. La part des revenus des parents est déterminée dans le règlement d'application édicté par le Conseil d'Etat (ciaprès : règlement).
+formation a exercé une activité lucrative à plein temps pendant 4 ans. La part des revenus des parents est déterminée dans le règlement d'application édicté par le Conseil d'Etat
+(ci‑après : règlement).
 4 L'assistance apportée à des proches faisant ménage commun avec la personne en formation est considérée comme une activité lucrative.
 Art. 19 Principes de calcul des aides financières
 1 Les frais reconnus engendrés par la formation et l'entretien de la personne en formation servent de base de calcul pour les aides financières. Le règlement peut prévoir des
@@ -224,13 +225,13 @@ Art. 28 Voies de droit
 1 Les décisions prises en application de la présente loi peuvent faire l’objet d’une réclamation écrite auprès du service, avec indication du motif et, s'il y a lieu, dépôt des pièces
 justificatives, dans un délai de 30 jours à compter de la notification.
 2 Le service statue sur la réclamation dans les 30 jours dès son dépôt.
-3 La décision sur réclamation rendue par le service peut faire l'objet d'un recours au Tribunal administratif dans un délai de 30 jours, dès sa notification.
+3 La décision sur réclamation rendue par le service peut faire l'objet d'un recours à la chambre administrative de la Cour de justice (1) dans un délai de 30 jours, dès sa notification.
 Art. 29 Sanctions pénales
 1 A moins d'encourir une peine plus sévère en vertu du code pénal suisse, sera puni d’une amende pouvant s’élever jusqu’à 10 000 F celui qui :
 a) étant astreint à donner des renseignements, en fournit sciemment de faux ou d'incomplets, ou refuse d'en fournir;
 b) par des renseignements faux ou incomplets ou de toute autre manière aura obtenu, pour lui-même ou pour autrui, une prestation indue.
 2 Le département de l’instruction publique, de la culture et du sport prononce l'amende; il peut déléguer cette compétence à l'un de ses services.
-3 Les articles 212 à 216 du code de procédure pénale, du 29 septembre 1977, s'appliquent.
+3 L’article 357 du code de procédure pénale suisse, du 5 octobre 2007 (1), s'applique.
 
 Chapitre VI Dispositions finales et transitoires
 Art. 30 Règlement
@@ -262,10 +263,17 @@ C 1 20
 
 L sur les bourses et prêts d’études
 
-Modification : néant
-
 Date d'adoption
-17.12.2009
 
 Entrée en vigueur
+
+17.12.2009
+
 01.06.2012
+
+09.09.2013
+
+09.09.2013
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (28/3, 29/3)
