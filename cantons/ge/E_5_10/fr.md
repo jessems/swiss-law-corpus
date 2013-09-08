@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 5 10"
 title: "Loi sur la procédure administrative"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/174044/fr"
+version: "2013-09-09"
+source: "https://www.lexfind.ch/tolv/174045/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31296"
 format: "pdf"
 ---
@@ -90,7 +90,7 @@ d’une procédure administrative ou pour lui assurer l’aide et les conseils d
 les prétentions ou les moyens sont manifestement mal fondés.(19)
 3 En cas de refus ou de retrait de l’assistance juridique, la personne qui l’a sollicitée peut recourir par écrit dans les 30 jours dès la notification de la décision auprès du président de la
 Cour de justice. En règle générale, le recourant est entendu.(19)
-4 Les dispositions règlementaires édictées par le Conseil d’Etat en matière d’assistance juridique s’appliquent pour le surplus. (22)
+4 Les dispositions réglementaires édictées par le Conseil d’Etat en matière d’assistance juridique s’appliquent pour le surplus. (22)
 
 Titre II Règles générales de procédure
 
@@ -248,8 +248,8 @@ a trait à des pièces ou informations qui servent de base à la décision en ca
 6 Tout refus doit être motivé, il ne doit concerner que les informations et pièces qui doivent rester secrètes. (16)
 Art. 26 Comparution et témoignage des membres d’autorités et agents publics
 1 Les membres d’autorités administratives ainsi que les agents publics sont tenus de déposer devant les juridictions administratives lorsqu’ils en sont requis.
-2 L’autorité compétente dont ils dépendent peut toutefois les libérer de cette obligation et refuser de les délier du secret de fonction dans les cas où, à teneur de l’article 25, alinéa 3, elle
-est en droit de refuser son assistance.
+2 L’autorité compétente dont ils dépendent peut toutefois les libérer de cette obligation et refuser de les délier du secret de fonction dans les cas où, à teneur de l’article 25, alinéa 4 (24),
+elle est en droit de refuser son assistance.
 
 Section 4 Renseignements écrits et production de pièces par des tiers
 Art. 27 Renseignements écrits et production de pièces par des tiers
@@ -574,13 +574,14 @@ Art. 78 Motif de la suspension
 L’instruction du recours est suspendue par :
 a) la requête simultanée de toutes les parties;
 b) le décès d’une partie;
-c) sa mise sous curatelle de portée générale; (23)
-d) son interdiction;
+c) la faillite d’une partie; (24)
+d) sa mise sous curatelle de portée générale; (24)
 e) la cessation des fonctions en vertu desquelles l’une des parties agissait;
 f) le décès, la démission, la suspension ou la destitution de l’avocat ou du mandataire qualifié constitué.
 Art. 79 Reprise
 1 L’instruction du recours est reprise, par déclaration écrite de la partie la plus diligente.
 2 Toutefois, l’autorité reprend d’office l’instruction du recours en l’absence de déclarations des parties, à l’échéance d’une année à compter du jour où la décision prononçant la
+
 suspension est communiquée aux parties.
 
 Chapitre IV Révision, interprétation, rectification
@@ -658,8 +659,8 @@ Art. 89E (9) Pouvoir de décision
 La chambre des assurances sociales de la Cour de justice (19) peut réformer au détriment du recourant la décision attaquée ou accorder plus que le recourant n'avait demandé. Elle doit
 préalablement donner aux parties l'occasion de se prononcer ou de retirer le recours.
 Art. 89F(9) Délai pour statuer
-La décision de la chambre des assurances sociales de la Cour de justice (19) doit intervenir dans un délai de 4 mois dès la clôture de l'instruction.
 
+La décision de la chambre des assurances sociales de la Cour de justice (19) doit intervenir dans un délai de 4 mois dès la clôture de l'instruction.
 Art. 89G(9) Communication des arrêts
 1 Les arrêts rendus par la chambre des assurances sociales de la Cour de justice (19) sont communiqués à l'Office fédéral des assurances sociales dans les causes relevant de la loi
 fédérale sur l'assurance-vieillesse et survivants, du 20 décembre 1946, de la loi fédérale sur l'assurance-invalidité, du 19 juin 1959, de la loi fédérale sur les prestations
@@ -768,8 +769,10 @@ vigueur
 27.09.2011
 
 11.10.2012
+09.09.2013
 
 01.01.2013
+09.09.2013
 
 Modifications :
 1. a. : 62 (ATF non publié)
@@ -806,3 +809,4 @@ Remplacement de « Tribunal cantonal des assurances sociales » par « chambre d
 n.t. : 10/1, 15A/5, 51/4, 84/2, 87/1, 89I/2, 89I/3;
 a. : 21A, 63, 89H/5
 23. n.t. : 78/c
+24. n.t. : rectification selon 7B/3, B 2 05 (26/2, 78/c, 78/d)
