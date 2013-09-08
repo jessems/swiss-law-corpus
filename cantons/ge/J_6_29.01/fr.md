@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 29.01"
 title: "Règlement sur les structures d'accueil de la petite enfance et sur l'accueil familial de jour"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/178572/fr"
+version: "2013-09-09"
+source: "https://www.lexfind.ch/tolv/178574/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31718"
 format: "pdf"
 ---
@@ -142,7 +142,7 @@ surveillance.
 
 Chapitre IV Qualification et formation professionnelle
 Art. 14 Direction pédagogique des structures d’accueil
-1 Les personnes qui assurent la direction pédagogique directe d’unestructure d’accueil de la petite enfance à prestations élargies (crèches, espaces de vie enfantine) doivent être
+1 Les personnes qui assurent la direction pédagogique directe d’une structure d’accueil de la petite enfance à prestations élargies (crèches, espaces de vie enfantine) doivent être
 titulaires d'un diplôme professionnel supérieur ou universitaire dans le domaine de la prime éducation, de la psychopédagogie, du travail social ou de la santé publique/communautaire,
 avec au minimum cinq années d'expérience professionnelle dont deux ans dans une structure d’accueil de la petite enfance. Par prestations élargies, on entend un horaire d'accueil
 hebdomadaire de plus de 40 heures, avec repas de midi, et une ouverture annuelle sur au moins 45 semaines.
@@ -313,8 +313,8 @@ la situation et prend les mesures qu’il juge appropriées, notamment vis-à-vi
 Art. 8 Confidentialité
 1 L’accueillante familiale s'engage à une stricte confidentialité pendant et après les rapports de travail sur les faits relatifs à la sphère privée de l’enfant et de son représentant légal, dont
 elle a pu avoir connaissance dans le cadre de sa mission. Elle ne doit, notamment, révéler aucune information concernant les enfants accueillis et leur famille à des tiers, à l’exception
-de son employeur dans le cas prévu à l’alinéa 2. Demeure réservé l'article 30, alinéa 2, de la loi d'application du code civil suisse et autres lois fédérales en matière civile, du 28
-novembre 2010, concernant le signalement au Tribunal tutélaire et les dispositions du droit pénal.
+de son employeur dans le cas prévu à l’alinéa 2. Demeure réservé l'article 78, alinéa 2, de la loi d’application du code civil suisse et d’autres lois fédérales en matière civile, du 11
+octobre 2012(11), concernant le signalement au Tribunal de protection de l’adulte et de l’enfant (11) et les dispositions du droit pénal.
 2 L'obligation de confidentialité est en particulier levée à l'égard de l'employeur en cas de suspicion de maltraitance de l’enfant par son représentant légal ou des proches ou de tout
 autre événement ou comportement grave en relation avec l’enfant accueilli.
 3 La violation de l’obligation de garder la confidentialité peut constituer une faute grave.
@@ -517,6 +517,7 @@ n.t. : intitulé du règlement, cons., 1/a, chap. III, 10, 11, 12, 16, 25/1d 2°
 jeunesse », « service de santé de l'enfance et de la jeunesse » et « service d'autorisation et de surveillance de l'accueil de jour » : 2/1, 2/2, 24/1, 24/3, 25/1a 1°, 25/1c 1°,
 25/1c 2°, 26, 27 (note), 27/1 phr. 1, 28/1
 10. n.t. : rectification selon 7C/1, B 2 05 (2/2)
+11. n.t. : rectification selon 7C/1, B 2 05 (annexe (8/1))
 
 20.02.2007 20.02.2007
 11.11.2008 11.11.2008
@@ -529,3 +530,4 @@ jeunesse », « service de santé de l'enfance et de la jeunesse » et « servic
 24.04.2013 01.05.2013
 
 03.06.2013 03.06.2013
+09.09.2013 09.09.2013
