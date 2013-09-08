@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 05"
 title: "Loi sur la police"
 lang: "fr"
-version: "2013-04-20"
-source: "https://www.lexfind.ch/tolv/171189/fr"
+version: "2013-09-09"
+source: "https://www.lexfind.ch/tolv/171190/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31017"
 format: "pdf"
 ---
@@ -198,15 +198,16 @@ Art. 25(28) Interrogatoires et transferts
 1 Les interrogatoires ont lieu, en règle générale, dans des salles d’audition aménagées à cet effet.
 2 Tout incident lors de l’interrogatoire d’une personne retenue ou durant son transfert doit être consigné dans le rapport de police.
 Art. 25A(31) Rétention à l’aéroport
-1 Lorsqu’un étranger demande l’asile, sous quelque forme que ce soit, à la frontière de l’aéroport de Genève, son cas est immédiatement signalé à l’office fédéral des réfugiés. L’aide
-d’un traducteur est requise si nécessaire. S’il n’est pas autorisé à entrer immédiatement en Suisse, il est alors retenu dans la zone de transit de l’aéroport dans l’attente d’une décision.
+1 Lorsqu’un étranger demande l’asile, sous quelque forme que ce soit, à la frontière de l’Aéroport international de Genève, son cas est immédiatement signalé à l’Office fédéral des
+migrations(65). L’aide d’un traducteur est requise si nécessaire. S’il n’est pas autorisé à entrer immédiatement en Suisse, il est alors retenu dans la zone de transit de l’aéroport dans
+l’attente d’une décision.
 2 L'étranger est informé qu'il a le droit de faire appel à un mandataire. Dans ce but la police met à sa disposition une liste de mandataires ou avocats, un appareil téléphonique et un fax
 et, en cas de besoin, un traducteur.(39)
 3 Le mandataire pressenti ou confirmé doit pouvoir s’entretenir librement et sans délai avec son mandant, le cas échéant avec l’aide d’un traducteur.
 4 L’audition du requérant se fait en présence de son mandataire et d’un traducteur, s’il est de langue étrangère.
 5 Dès la rétention, l'étranger et ses biens peuvent faire l'objet de mesures de fouille aux conditions prévues à l'article 9 de la loi fédérale sur l'asile, du 26 juin 1998. La fouille n'est
 réitérée que si les circonstances le justifient.(39)
-6 Aucun renvoi ne peut intervenir sans une décision écrite exécutoire de l'office fédéral des migrations ou du Tribunal administratif fédéral. Cette décision doit être notifiée à l'intéressé
+6 Aucun renvoi ne peut intervenir sans une décision écrite exécutoire de l'Office fédéral des migrations ou du Tribunal administratif fédéral. Cette décision doit être notifiée à l'intéressé
 et à son mandataire.(48)
 7 Le renvoi ne peut être exécuté que vers le pays désigné dans la décision de renvoi.
 
@@ -248,8 +249,8 @@ Art. 27(39) Promotions
 – dès la 12e année : inspecteur principal.
 3 Les agents de la police de la sécurité internationale qui possèdent les aptitudes et les qualifications requises sont promus :
 – dès la 6 e année : appointé;
-– dès la 12e année : caporal.
 
+– dès la 12e année : caporal.
 4 Jusqu'à sous-brigadier dans la gendarmerie, inspecteur principal dans la police judiciaire et caporal dans la police de la sécurité internationale, un refus de promotion peut faire l'objet
 d'un recours à la chambre administrative de la Cour de justice(60).(48)
 5 Pour tous les grades supérieurs, le Conseil d'Etat statue en dernier ressort dans les limites de l'alinéa 6, compte tenu des compétences, qualités, états de service, ancienneté des
@@ -326,8 +327,8 @@ Art. 37(28) Procédure
 se faire assister d'un représentant de son association professionnelle.(44)
 2 Sauf les cas de crime ou de délit, la réduction du traitement pour une durée déterminée, la dégradation et la révocation ne peuvent être prononcées sans qu'une enquête
 administrative, dont l'intéressé est immédiatement informé, ait été ordonnée par le chef du département et sans qu'il ait été entendu par ce magistrat. (44) Les résultats de l'enquête et la
-sanction proposée sont communiqués à l'intéressé afin qu'il puisse faire valoir ses observations éventuelles.(39)
 
+sanction proposée sont communiqués à l'intéressé afin qu'il puisse faire valoir ses observations éventuelles.(39)
 3 Si la révocation est envisagée, le fonctionnaire de police a le droit de demander à être entendu par une délégation de 3 membres du Conseil d’Etat.
 4 Dans les cas visés aux alinéas 2 et 3, l’intéressé est informé dès l’ouverture de l’enquête qu’il peut se faire assister d’un représentant de son association professionnelle ou d’un
 avocat.
@@ -576,7 +577,7 @@ n.t. : 36/1, 45/a, 45/e
 36. n. : 30A; n.t. : 30/1
 37. n. : 5A; a. : 4/10
 38. n.t. : 33
-39. n. : 26A, chap. VIA, 43A-43D:
+39. n. : 26A, chap. VIA, 43A-43D;
 n.t. : 6, 7, 8, 13/1, 14/1, 25A/2, 25A/5, 27, 28/1, 30/1, 30/3, 30A/3, 31/2, 36, 37/2, 39/5, 40/1-2, 44, 45;
 a. : 26/4, 46
 40. n. : 4/5bis; n.t. : 4/5d
@@ -598,7 +599,7 @@ n.t. : 36/1, 36/2, 36/3, 37/1, 37/2 phr. 1, 37/5, 40/1, 40/2, 40/5, 42/1
 n.t. : 3/1a, 17/1, 18, 19, 20/1;
 a. : 5, 13, 14, 20/2 (d. : 20/3-4 >> 20/2-3), chap. IVA
 55. n. : 8A; n.t. : 6/1d phr. 1, 14/1; a. : 8/3
-56. n.t. : 22A/b (ATF 1C_226/2009)
+56. n.t. : 22A/b (Arrêt TF 1C_226/2009)
 
 Modifications et commentaire :
 
@@ -718,6 +719,7 @@ n.t. : 28
 62. n.t. : rectification selon 7C/1, B 2 05 (1, 22D/3)
 63. n.t. : 36/4, 39/5, 43D/1
 64. n. : 21A, 21B, 22
+65. n.t. : rectification selon 7C/1, B 2 05 (25A/1)
 
 18.05.2010
 31.08.2010
@@ -726,6 +728,7 @@ n.t. : 28
 03.09.2012
 14.09.2012
 21.02.2013
+09.09.2013
 
 01.01.2011
 18.05.2010
@@ -735,3 +738,4 @@ n.t. : 28
 03.09.2012
 23.03.2013
 20.04.2013
+09.09.2013
