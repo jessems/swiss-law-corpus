@@ -4,8 +4,8 @@ sr: "0.784.023"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/633"
 title: "Änderungsurkunde vom 22. Oktober 2010 zu der von den Konferenzen der Bevollmächtigten in Kyoto 1994 und Minneapolis 1998, Marrakesch 2002 und Antalya 2006 geänderten Konvention der Internationalen Fernmeldeunion"
 lang: "de"
-version: "2012-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/633/20120829/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-633-20120829-de-pdf-a.pdf"
+version: "2013-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/633/20130910/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-633-20130910-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Angenommen in Guadalajara am 22. Oktober 2010
 Ratifikationsurkunde der Schweiz hinterlegt am 29. August 2012
 In Kraft getreten für die Schweiz am 29. August 2012
 
-(Stand am 29. August 2012)
+(Stand am 10. September 2013)
 
 Teil I
 Vorwort
@@ -80,7 +80,7 @@ Geschehen zu Guadalajara, den 22. Oktober 2010
 
 Konvention der Internationalen Fernmeldeunion. Änderungsurkunde
 
-Geltungsbereich am 19. September 20123
+Geltungsbereich am 10. September 20133
 Vertragsstaaten
 
 Ratifikation
@@ -97,10 +97,15 @@ Frankreich*
 Indonesien*
 Korea (Süd-)*
 Lettland
+Litauen
 Malta
 Monaco
+Niederlande*
+Österreich*
 Schweiz*
+Slowakei
 Spanien
+Tschechische Republik
 Ungarn
 Usbekistan
 Vietnam
@@ -121,14 +126,23 @@ Vietnam
 2011
 11. Juni
 2012
+10. Januar
+2013
 9. Februar
 2012 B
 11. Mai
 2011
+19. Juli
+2013
+31. Juli
+2013
 29. August
 2012
+12. Dezember 2012
 15. Juni
 2012
+13. März
+2013
 12. Juni
 2012
 23. Januar
@@ -136,50 +150,58 @@ Vietnam
 8. Dezember 2011
 
 29. März
+2012
 23. Juli
+2012
 1. Januar
+2012
 6. Januar
+2012
 1. Januar
+2012
 1. Januar
+2012
 7. Februar
+2012
 1. Januar
+2012
 11. Juni
+2012
+10. Januar
+2013
 9. Februar
+2012
 1. Januar
+2012
+19. Juli
+2013
+31. Juli
+2013
 29. August
+2012
+12. Dezember 2012
 15. Juni
+2012
+13. März
+2013
 12. Juni
+2012
 23. Januar
+2012
 1. Januar
-
-2012
-2012
-2012
-2012
-2012
-2012
-2012
-2012
-2012
-2012
-2012
-2012
-2012
-2012
-2012
 2012
 
 *
 
-Vorbehalte und Erklärungen siehe hiernach.
-Die Vorbehalte und Erklärungen zum Abschluss der zusätzlichen Konferenz der Regierungsbevollmächtigten der Internationalen Fernmeldeunion sind Bestandteil der Schlussakten. Sie werden in der AS nicht veröffentlicht. Die französischen, deutschen und
-englischen Texte können bei der Direktion für Völkerrecht, Sektion Staatsverträge,
-3003 Bern, bezogen werden.
+Vorbehalte und Erklärungen
+Die Vorbehalte und Erklärungen zum Abschluss der zusätzlichen Konferenz der Regierungsbevollmächtigten der Internationalen Fernmeldeunion sind Bestandteil der Schlussakten. Sie werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die
+französischen, deutschen und englischen Texte können bei der Direktion für Völkerrecht,
+Sektion Staatsverträge, 3003 Bern bezogen werden.
 
 3
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2012 5513, 2013 3253. Eine aktualisierte Fassung des Geltungsbereiches findet sich
+auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 3
 
