@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Zivilstandsverordnung vom 28. April 2004 (ZStV)"
 short: "ZStV"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20130701-de-pdf-a.pdf"
+version: "2013-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20130910/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20130910-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zivilstandsverordnung
 211.112.2
 
 (ZStV)
-vom 28. April 2004 (Stand am 1. Juli 2013)
+vom 28. April 2004 (Stand am 10. September 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 40, 43a, 44 Absatz 2, 45a Absatz 3, 48, 103 und Schlusstitel
@@ -4167,19 +4167,28 @@ ZA SB
 
 KAB
 
+EAZW +
+erm. St.
+
 1.
+1.1
 1.2
 1.3
 1.4
 
 Systemdaten
+Systemnummern
 Eintragungsart
-U
 Eintragungsstatus
-U
-Verzeichnisse (Gemeinden, Zivilstandskreise, A234
+Verzeichnisse (Gemeinden, Zivilstandskreise,
 Staaten, Adressen)
 
+A
+U
+U
+A234
+
+A
 E
 E
 A235
@@ -4187,8 +4196,12 @@ A235
 A
 A
 A
+A236
+
 A
-A236 E
+A
+A
+E
 
 2
 
@@ -4246,6 +4259,33 @@ A
 
 A
 
+233
+
+Fassung gemäss Ziff. II der V vom 28. Juni 2006 (AS 2006 2923). Bereinigt gemäss
+Ziff. II der V vom 7. Nov. 2012 (AS 2012 6463) und der Berichtigung vom
+10. Sept. 2013 (AS 2013 3021).
+234 E für Adressen auf Stufe ZA.
+235 E für Adressen auf Stufe ZA.
+236 E für Adressen auf Stufe KAB.
+
+60
+
+211.112.2
+
+Zivilstandsverordnung
+
+Datenfeldnamen
+
+Zugriffsberechtigte Stellen
+ZA UP
+
+ZA SB
+
+KAB
+
+EAZW +
+erm. St.
+
 5.
 5.1
 5.2
@@ -4277,35 +4317,6 @@ A
 A
 A
 A
-
-233
-
-EAZW +
-erm. St.
-
-Fassung gemäss Ziff. II der V vom 28. Juni 2006 (AS 2006 2923). Bereinigt gemäss
-Ziff. II der V vom 7. Nov. 2012, in Kraft seit 1. Jan. 2013 (AS 2012 6463).
-234 E für Adressen auf Stufe ZA.
-235 E für Adressen auf Stufe ZA.
-236 E für Adressen auf Stufe KAB.
-
-60
-
-211.112.2
-
-Zivilstandsverordnung
-
-Datenfeldnamen
-
-Zugriffsberechtigte Stellen
-ZA UP
-
-ZA SB
-
-KAB
-
-EAZW +
-erm. St.
 
 6.
 6.1
@@ -4539,14 +4550,36 @@ A
 A
 A
 
+61
+
+211.112.2
+
+Ergänzungs- und Ausführungserlasse zum ZGB
+
+Datenfeldnamen
+
 15
 15.1
+15.2
+15.3
+
+62
 
 Beziehungsdaten
 Art (Eheverhältnis/eingetragene Partnerschaft/Kindesverhältnis)
 Datum (Gültig ab/Gültig bis)
 Auflösungsgrund
 
+Zugriffsberechtigte Stellen
+ZA UP
+
+ZA SB
+
+KAB
+
+EAZW +
+erm. St.
+
 U
 
 E
@@ -4566,14 +4599,3 @@ A
 
 A
 A
-
-15.2
-15.3
-
-61
-
-211.112.2
-
-62
-
-Ergänzungs- und Ausführungserlasse zum ZGB

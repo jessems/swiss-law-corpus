@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Ordonnance du 28 avril 2004 sur l'état civil (OEC)"
 short: "OEC"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20130701-fr-pdf-a.pdf"
+version: "2013-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20130910/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20130910-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’état civil
 211.112.2
 
 (OEC)
-du 28 avril 2004 (Etat le 1er juillet 2013)
+du 28 avril 2004 (Etat le 10 septembre 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 40, 43a, 44, al. 2, 45a, al. 3, 48, 103 et l’art. 6a, al. 1, titre final, du code
@@ -4196,29 +4196,29 @@ OFEC
 + Aut.
 hab.
 
-1.
-1.2
-1.3
-1.4
-
 Données propres au système
+Numéros d’ordre dans le système
 Type d’inscription
 Statut de l’inscription
 Listes (communes, arrondissements de l’état
 civil, Etats, adresses)
 
+A
 E
 E
 A236
 
+A
 S
 S
 A237
 
 A
 A
+A
 A238
 
+A
 A
 A
 E
@@ -4283,15 +4283,12 @@ A
 5.1
 5.2
 5.3
-5.4
 
 Naissance
 Date
 Heure
 Lieu
-Enfant mort-né
 
-E
 E
 E
 E
@@ -4299,22 +4296,26 @@ E
 S
 S
 S
-S
 
 A
 A
 A
-A
 
 A
 A
 A
-A
+
+1.
+1.1
+1.2
+1.3
+1.4
 
 235
 
 Nouvelle teneur selon le ch. II de l’O du 28 juin 2006 (2006 2923). Mise à jour selon le
-ch. II de l’O du 7 nov. 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 6463).
+ch. II de l’O du 7 nov. 2012 (RO 2012 6463) et l’erratum du 10 sept. 2013
+(RO 2013 3021).
 236 E pour les adresses enregistrées par les EC
 237 E pour les adresses enregistrées par les EC
 238 E pour les adresses enregistrées par les ACS
@@ -4337,6 +4338,18 @@ ACS
 OFEC
 + Aut.
 hab.
+
+5.4
+
+Enfant mort-né
+
+E
+
+S
+
+A
+
+A
 
 6.
 6.1
@@ -4594,3 +4607,15 @@ A
 A
 
 58
+
+Etat civil
+
+211.112.2
+
+59
+
+211.112.2
+
+60
+
+Disp. complémentaires et d’exécution du CC
