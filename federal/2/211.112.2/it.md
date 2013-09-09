@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/362"
 title: "Ordinanza del 28 aprile 2004 sullo stato civile (OSC)"
 short: "OSC"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20130701-it-pdf-a.pdf"
+version: "2013-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/362/20130910/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-362-20130910-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sullo stato civile
 211.112.2
 
 (OSC)
-del 28 aprile 2004 (Stato 1° luglio 2013)
+del 28 aprile 2004 (Stato 10 settembre 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 40, 43a, 44 capoverso 2, 45a capoverso 3, 48, 103 e, titolo finale,
@@ -3998,7 +3998,7 @@ Entrata in vigore
 225
 226
 
-Le modifiche possono essere consultate alla RU 2004 2915.
+Le mod. possono essere consultate alla RU 2004 2915.
 Introdotto dal n. 2 dell’all. all’O del 21 nov. 2007 sull’armonizzazione dei registri
 (RU 2007 6719). Nuovo testo giusta il n. I dell’O del 4 giu. 2010, in vigore dal
 1° gen. 2011 (RU 2010 3061).
@@ -4043,15 +4043,18 @@ Nomi dei campi dei dati
 Uffici autorizzati all’accesso
 USC PD USC CS AV
 
-UFSC +
-aut. ab.
-
 1.
+1.1
 1.2
 1.3
 1.4
 
+UFSC +
+aut. ab.
+
 Dati del sistema
+Numeri del sistema
+R
 Tipo di iscrizione
 D
 Stato dell’iscrizione
@@ -4059,14 +4062,17 @@ D
 Elenchi (Comuni, circondari dello stato civile, R231
 Stati, indirizzi)
 
+R
 RE
 RE
 R232
 
 R
 R
+R
 R233
 
+R
 R
 R
 D
@@ -4161,8 +4167,9 @@ R
 
 230
 
-Nuovo testo giusta il n. II dell’O del 28 giu. 2006 (RU 2006 2923). Aggiornato dal n. II
-dell’O del 7 nov. 2012, in vigore dal 1° gen. 2013 (RU 2012 6463).
+Nuovo testo giusta il n. II dell’O del 28 giu. 2006 (RU 2006 2923). Aggiornato dal
+n. II dell’O del 7 nov. 2012 (RU 2012 6463) e dalla correzione del 10 set. 2013
+(RU 2013 3021).
 231 D per gli indirizzi documentati dagli SC
 232 D per gli indirizzi documentati dagli SC
 233 D per gli indirizzi documentati dalle AV
