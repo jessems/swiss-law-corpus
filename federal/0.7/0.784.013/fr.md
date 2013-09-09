@@ -4,8 +4,8 @@ sr: "0.784.013"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/634"
 title: "Instrument d'amendement du 22 octobre 2010 à la Constitution de l'Union internationale des télécommunications telle qu'amendée par les Conférences de plénipotentiaires de Kyoto 1994, de Minneapolis 1998, de Marrakech 2002 et d'Antalya 2006"
 lang: "fr"
-version: "2012-08-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/634/20120829/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-634-20120829-fr-pdf-a.pdf"
+version: "2013-09-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/634/20130910/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-634-20130910-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Adopté à Guadalajara le 22 octobre 2010
 Instrument de ratification suisse déposé le 29 août 2012
 Entré en vigueur pour la Suisse le 29 août 2012
 
-(Etat le 29 août 2012)
+(Etat le 10 septembre 2013)
 
 Partie I
 Avant-propos
@@ -78,18 +78,19 @@ Fait à Guadalajara, le 22 octobre 2010
 
 2
 
-0.784.013
-
 Constitution de l’Union internationale des télécommunications.
 Instrument d’amendement
 
-Champ d’application le 19 septembre 20122
+0.784.013
+
+Champ d’application le 10 septembre 20132
 Etats parties
 
 Ratification
 Adhésion (A)
 
 Australie*
+Autriche*
 Bulgarie
 Bélarus
 Corée (Sud)*
@@ -100,13 +101,18 @@ France*
 Hongrie
 Indonésie*
 Lettonie
+Lituanie
 Malte
 Monaco
 Ouzbékistan
+Pays-Bas*
+République tchèque
+Slovaquie
 Suisse*
 Vietnam
 
 29 mars
+31 juillet
 12 décembre
 23 juillet
 8 juillet
@@ -117,15 +123,20 @@ Vietnam
 12 juin
 7 février
 11 juin
+10 janvier
 9 février
 11 mai
 23 janvier
+19 juillet
+13 mars
+12 décembre
 29 août
 8 décembre
 
 Entrée en vigueur
 
 2012
+2013
 2011
 2012
 2011
@@ -136,13 +147,18 @@ Entrée en vigueur
 2012
 2012
 2012
+2013
 2012 A
 2011
+2012
+2013
+2013
 2012
 2012
 2011
 
 29 mars
+31 juillet
 1er janvier
 23 juillet
 1er janvier
@@ -153,13 +169,18 @@ Entrée en vigueur
 12 juin
 7 février
 11 juin
+10 janvier
 9 février
 1er janvier
 23 janvier
+19 juillet
+13 mars
+12 décembre
 29 août
 1er janvier
 
 2012
+2013
 2012
 2012
 2012
@@ -170,8 +191,12 @@ Entrée en vigueur
 2012
 2012
 2012
+2013
 2012
 2012
+2012
+2013
+2013
 2012
 2012
 2012
@@ -180,13 +205,14 @@ Entrée en vigueur
 
 Réserves et déclarations.
 Les réserves et déclarations faites à la fin de la Conférence de plénipotentiaires additionnelle de l’Union internationale des télécommunications font partie des Actes finaux de la
-Conférence. Elles ne sont pas publiées au RO. Les textes en français, en allemand et en
-anglais peuvent être obtenus à la Direction du droit international public (DDIP), Section
-des traités internationaux, 3003 Berne
+Conférence. A l’exception de celles de la Suisse, elles ne sont pas publiées au RO. Les
+textes en français, en allemand et en anglais peuvent être obtenus à la Direction du droit
+international public (DDIP), Section des traités internationaux, 3003 Berne
 
 2
 
-Une version du champ d´application mise à jour est publiée sur le site web du DFAE
+RO 2012 5517, 2013 3207.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
 3
