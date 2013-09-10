@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 05.01"
 title: "Règlement d’exécution de la loi sur le notariat"
 lang: "fr"
-version: "2013-06-05"
-source: "https://www.lexfind.ch/tolv/170310/fr"
+version: "2013-09-11"
+source: "https://www.lexfind.ch/tolv/170311/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30929"
 format: "pdf"
 ---
@@ -61,9 +61,9 @@ cas, le notaire intègre sa certification de conformité à sa signature électr
 électronique, du 19 décembre 2003.
 Art. 3C (15) Modalités de la conservation des minutes
 Le notaire conserve avec ordre et soin les minutes de ses actes.
-Art. 4 Remplacement d’un notaire
-Dans le cas prévu à l’article 29 de la loi, il est dressé en 2 exemplaires un état sommaire des pièces transmises. Le notaire en prend charge par une déclaration mise au pied de cet
-état, dont il garde un des exemplaires et dont l’autre est déposé à la chancellerie d’Etat.
+Art. 4 (18) Remplacement d’un notaire
+Dans le cas prévu à l'article 29 de la loi, il est dressé en 2 exemplaires un état sommaire des pièces transmises. Le notaire en prend charge par une déclaration mise au pied de cet
+état, dont il garde un des exemplaires et dont l'autre est déposé au département.
 
 Chapitre II Stage
 Art. 5 (17) Certificat
@@ -90,8 +90,8 @@ Art. 7 Admission
 3 Un émolument de 800 F doit être versé au département, préalablement à l’examen. (4)
 Art. 8 (11) Commission d’examens
 La commission d'examens se réunit à huis clos.
-Art. 9 (7) Nature de l’examen
 
+Art. 9 (7) Nature de l’examen
 1 L'examen comprend une épreuve de droit notarial, ainsi que des épreuves orales et écrites portant sur les connaissances théoriques et pratiques des candidats. L'examen se déroule
 à huis clos.(11)
 2 L'épreuve de droit notarial est éliminatoire.
@@ -241,9 +241,11 @@ Entrée en vigueur
 
 03.09.2012
 29.05.2013
+04.09.2013
 
 03.09.2012
 05.06.2013
+11.09.2013
 
 Modifications :
 1. n.t. : dénomination du département (5)
@@ -271,3 +273,4 @@ n.t. : 14
 n.t. : chap. IA, 3, 10/5
 16. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 17. n.t. : 5
+18. n.t. : 4
