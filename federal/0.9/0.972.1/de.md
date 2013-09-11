@@ -4,8 +4,8 @@ sr: "0.972.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525"
 title: "Übereinkommen vom 29. Mai 1990 zur Errichtung der Europäischen Bank für Wiederaufbau und Entwicklung (mit Anlagen und Brief)"
 lang: "de"
-version: "2012-08-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20120822/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20120822-de-pdf-a.pdf"
+version: "2013-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20130912/de/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20130912-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 14. Dezember 1990
 Schweizerische Ratifikationsurkunde hinterlegt am 29. März 1991
 In Kraft getreten für die Schweiz am 29. März 1991
 
-(Stand am 22. August 2012)
+(Stand am 12. September 2013)
 
 Die Vertragsparteien –
 im Bekenntnis zu den Grundprinzipien der Mehrparteiendemokratie, der Rechtsstaatlichkeit, der Achtung der Menschenrechte und der Marktwirtschaft;
@@ -61,14 +61,11 @@ Art. 12
 Zweck
 
 Zweck der Bank ist es, durch Unterstützung des wirtschaftlichen Fortschritts und
-Wiederaufbaus in den mittel- und osteuropäischen Ländern, die sich zu den
-Grundsätzen der Mehrparteiendemokratie, des Pluralismus und der Marktwirtschaft
-bekennen und diese anwenden, den Übergang zur offenen Marktwirtschaft zu begünstigen sowie die private und unternehmerische Initiative zu fördern. Unter den
-gleichen Bedingungen darf die Bank ihren Zweck auch in der Mongolei verfolgen.
-Übereinstimmend damit gelten alle Passagen in diesem Übereinkommen und seinen
-Anlagen, die sich auf «mittel- und osteuropäische Länder», «Empfängerland (bzw.
--länder)» oder «Empfängermitgliedsland (bzw. -länder)» beziehen, auch für die
-Mongolei.
+Wiederaufbaus in den mittel- und osteuropäischen Ländern, die sich zu den Grundsätzen der Mehrparteiendemokratie, des Pluralismus und der Marktwirtschaft bekennen und diese anwenden, den Übergang zur offenen Marktwirtschaft zu begünstigen sowie die private und unternehmerische Initiative zu fördern. Zu den gleichen
+Bedingungen darf der Zweck der Bank auch in der Mongolei und in Mitgliedsländern des südlichen und östlichen Mittelmeerraums verfolgt werden, nachdem mindestens zwei Drittel der Gouverneure, die mindestens drei Viertel der
+Gesamtstimmenzahl der Mitglieder vertreten, dafür gestimmt haben. Dementsprechend gilt jeder Bezug in diesem Übereinkommen und seinen Anhängen auf ‹mittelund osteuropäische Länder›, ‹Länder Mittel- und Osteuropas›, ‹Empfängerland (oder
+-länder)›, oder ‹Mitgliedsempfängerland (oder -länder)› auch für die Mongolei und
+jedes dieser Länder des südlichen und östlichen Mittelmeerraums.
 Art. 2
 
 Aufgaben
@@ -93,20 +90,21 @@ Arbeitsbedingungen beizutragen;
 iv) technische Hilfe bei der Vorbereitung, Finanzierung und Durchführung in
 Frage kommender Vorhaben zu leisten, wobei es sich um Einzelvorhaben
 oder solche im Rahmen bestimmter Investitionsprogramme handeln kann;
+2
+
+2
+
+Fassung gemäss Änd. vom 30. Sept. 2011, von der BVers genehmigt am 7. März 2012
+und in Kraft getreten für die Schweiz am 12. Sept. 2013 (AS 2013 3539 3537;
+BBl 2012 827).
+
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
+
 v)
 
-2
-
-2
+0.972.1
 
 die Entwicklung von Kapitalmärkten anzuregen und zu unterstützen;
-
-Bereinigt gemäss Beschluss vom 30. Jan. 2004, in Kraft getreten für die Schweiz am
-14. Okt. 2006 (AS 2012 477).
-
-Europäische Bank für Wiederaufbau und Entwicklung
-
-0.972.1
 
 vi) solide und wirtschaftlich gesunde Vorhaben zu fördern, an denen mehr als
 ein Empfängermitgliedland beteiligt ist;
@@ -152,8 +150,6 @@ Genehmigtes Stammkapital
 (10 000 000 000) ECU. Es ist aufgeteilt in eine Million (1 000 000) Anteile mit
 einem Nennwert von je zehntausend (10 000) ECU, die nur von Mitgliedern nach
 Massgabe des Artikels 5 gezeichnet werden können.
-(2) Das ursprüngliche Stammkapital ist aufgeteilt in eingezahlte Anteile und abrufbare Anteile. Der Gesamtnennwert der eingezahlten Anteile beträgt zunächst drei
-Milliarden (3 000 000 000) ECU.
 
 3
 
@@ -161,6 +157,8 @@ Milliarden (3 000 000 000) ECU.
 
 Wirtschaftliche und technische Zusammenarbeit
 
+(2) Das ursprüngliche Stammkapital ist aufgeteilt in eingezahlte Anteile und abrufbare Anteile. Der Gesamtnennwert der eingezahlten Anteile beträgt zunächst drei
+Milliarden (3 000 000 000) ECU.
 (3) Das genehmigte Stammkapital kann zu dem Zeitpunkt und zu den Bedingungen,
 die für ratsam erachtet werden, mit den Stimmen von mindestens zwei Dritteln der
 Gouverneure, die mindestens drei Viertel der Gesamtstimmenzahl der Mitglieder
@@ -194,15 +192,15 @@ unter die Mehrheit des gesamten gezeichneten Stammkapitals absinkt.
 Nennwert ausgegeben. Weitere Anteile werden zum Nennwert ausgegeben, sofern
 nicht der Gouverneursrat mit den Stimmen von mindestens zwei Dritteln der Gouverneure, die mindestens zwei Drittel der Gesamtstimmenzahl der Mitglieder vertreten, beschliesst, sie bei Vorliegen besonderer Umstände zu anderen Bedingungen
 auszugeben.
-(6) Die Kapitalanteile dürfen weder verpfändet noch belastet werden und sind nicht
-übertragbar; ausgenommen sind Übertragungen auf die Bank nach Kapitel VII.
 
 4
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 0.972.1
 
+(6) Die Kapitalanteile dürfen weder verpfändet noch belastet werden und sind nicht
+übertragbar; ausgenommen sind Übertragungen auf die Bank nach Kapitel VII.
 (7) Die Haftung der Mitglieder aus Anteilen ist auf den nicht eingezahlten Teil ihres
 Ausgabepreises beschränkt. Ein Mitglied haftet nicht aufgrund seiner Mitgliedschaft
 für Verbindlichkeiten der Bank.
@@ -235,7 +233,6 @@ einem einheitlichen ECU-Wert zu erfolgen, der zum Zeitpunkt des Abrufs berechnet
 wird.
 (6) Der Ort für Zahlungen aufgrund dieses Artikels wird spätestens einen Monat
 nach der Eröffnungssitzung des Gouverneursrats von der Bank festgelegt; bis dahin
-wird die erste Rate nach Absatz 1 an die Europäische Investitionsbank als Treuhänderin der Bank gezahlt.
 
 5
 
@@ -243,6 +240,7 @@ wird die erste Rate nach Absatz 1 an die Europäische Investitionsbank als Treuh
 
 Wirtschaftliche und technische Zusammenarbeit
 
+wird die erste Rate nach Absatz 1 an die Europäische Investitionsbank als Treuhänderin der Bank gezahlt.
 (7) Bei anderen Zeichnungen als den in den Absätzen 1, 2 und 3 vorgesehenen
 erfolgen die Zahlungen der Mitglieder aufgrund der Zeichnung eingezahlter Anteile
 am genehmigten Stammkapital in ECU, in US-Dollar oder in Yen entweder bar oder
@@ -291,7 +289,7 @@ privaten und unternehmerischen Initiative stetig voranschreiten und die durch ko
 
 6
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 0.972.1
 
@@ -381,7 +379,7 @@ iv) Einsatz von Sonderfondsmitteln entsprechend den für ihre Verwendung geltend
 
 8
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 v)
 
@@ -484,7 +482,7 @@ einen auf eine Untersuchung der Bank gestützten schriftlichen Bericht mit
 Empfehlungen vorgelegt hat;
 10
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 0.972.1
 
@@ -575,7 +573,7 @@ Rückstellungen für etwaige Verluste.
 
 12
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 0.972.1
 
@@ -607,25 +605,23 @@ und potenziellen Empfängerländern übernehmen, die ihrem Zweck dienen
 und in ihren Aufgabenbereich fallen. Sämtliche Kosten für die Verwaltung
 eines solchen Sonderfonds gehen zu Lasten des betreffenden Sonderfonds.
 
-(ii) Zu Zwecken des Unterabschnitts (i) kann der Gouverneursrat auf Antrag
-eines Mitglieds, das nicht Empfängerland ist, entscheiden, dass ein solches
+(ii) Zu Zwecken des Unterabschnitts (i) kann der Gouverneursrat auf Antrag eines Mitglieds, das nicht Empfängerland ist, entscheiden, dass ein solches
 Mitglied als potenzielles Empfängerland für einen begrenzten Zeitraum und
 zu Bedingungen in Frage kommt, die ratsam erscheinen. Eine solche Entscheidung wird durch die Zustimmung von mindestens zwei Dritteln der
 Gouverneure getroffen, die mindestens drei Viertel der Gesamtstimmenzahl
 der Mitglieder vertreten.
 (iii) Die Entscheidung, dem Mitglied die Qualifizierung als potenzielles Empfängerland zu gewähren, kann nur dann getroffen werden, wenn ein solches
-Mitglied in der Lage ist, die Bedingungen qualifiziert ist, durch die es
-Empfängerland werden kann. Diese Bedingungen sind in Artikel 1 dieses
-Übereinkommens festgelegt, wie sie zum Zeitpunkt einer solchen Entscheidung lauten oder wie sie lauten werden, nachdem eine Änderung in Kraft
-getreten ist, die zum Zeitpunkt solcher Entscheidung bereits vom Gouverneursrat gebilligt worden ist.
+Mitglied in der Lage ist, die Bedingungen qualifiziert ist, durch die es Empfängerland werden kann. Diese Bedingungen sind in Artikel 1 dieses Übereinkommens festgelegt, wie sie zum Zeitpunkt einer solchen Entscheidung
+lauten oder wie sie lauten werden, nachdem eine Änderung in Kraft getreten
+ist, die zum Zeitpunkt solcher Entscheidung bereits vom Gouverneursrat gebilligt worden ist.
 (iv) Wenn ein potenzielles Empfängerland zum Ende des Zeitraums, auf den sich
 Unterabschnitt (ii) bezieht, nicht Empfängerland geworden ist, wird die
 Bank umgehend jedwede Sondergeschäftstätigkeit in diesem Land einstellen, ausser der, die für die ordentliche Realisierung, die Erhaltung und den
 Schutz der Vermögenswerte des Sonderfonds und die Zahlung von Verpflichtungen nötig ist, die in Verbindung damit entstanden sind.
 2. Die von der Bank übernommenen Sonderfonds können in ihren Empfängerländern und potenziellen Empfängerländern in jeglicher Weise und zu jeglichen Bedin3
 
-Fassung gemäss Änd. vom 30. Sept. 2013, von der BVers genehmigt am 7. März 2012
-und in Kraft getreten für die Schweiz am 22. Aug. 2012 (AS 2013 3539 3527;
+Fassung gemäss Änd. vom 30. Sept. 2011, von der BVers genehmigt am 7. März 2012
+und in Kraft getreten für die Schweiz am 22. Aug. 2012 (AS 2013 3539 3537;
 BBl 2012 827).
 
 13
@@ -688,7 +684,7 @@ die Emission von Wertpapieren zu übernehmen, die von einem Unternehmen
 für mit dem Zweck und den Aufgaben der Bank in Übereinstimmung stehende Zwecke ausgegeben werden, beziehungsweise sich an derartigen
 Übernahmen zu beteiligen;
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 0.972.1
 
@@ -794,7 +790,7 @@ xi) die Beendigung der Geschäftstätigkeit der Bank und die Verteilung ihrer
 Vermögenswerte zu beschliessen;
 16
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 0.972.1
 
@@ -890,7 +886,7 @@ Darlehen, Garantien, Kapitalbeteiligungen, Kreditaufnahme durch die Bank,
 Bereitstellung technischer Hilfe und die sonstige Geschäftstätigkeit der
 Bank;
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 0.972.1
 
@@ -984,7 +980,7 @@ abgewogen, um den Zweck der Bank zu erfüllen und ihre Aufgaben durchzuführen.
 
 20
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 0.972.1
 
@@ -1086,7 +1082,7 @@ beteiligt.
 
 22
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 0.972.1
 
@@ -1187,7 +1183,7 @@ geniesst hinsichtlich dieser Vermögenswerte dieselben Rechte, wie sie der Bank 
 der Verteilung zustanden.
 24
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 0.972.1
 
@@ -1295,7 +1291,7 @@ dem sich der Sitz der Bank befindet, sowie gegebenenfalls mit den anderen betrof
 
 26
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 Art. 53
 
@@ -1397,7 +1393,7 @@ einem Mitglied, einem Gouverneur oder dem Direktorium ausgehen, sind dem
 Vorsitzenden des Gouverneursrats zuzuleiten, der sie dem Rat vorlegt. Wird die
 28
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 0.972.1
 
@@ -1497,7 +1493,7 @@ Mitglied der Bank. Jeder andere Unterzeichner, der den Bestimmungen des Absatzes
 Annahme- oder Genehmigungsurkunde hinterlegt wird.
 30
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 Art. 62
 
@@ -1652,7 +1648,7 @@ als mittel- und osteuropäische Länder bezeichnet.
 
 0.972.1
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 Anzahl der
 Zeichnungen
@@ -1783,7 +1779,7 @@ als habe er alle seine Stimmen für den Betreffenden abgegeben, selbst wenn die
 
 34
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 0.972.1
 
@@ -1869,7 +1865,7 @@ gewählt. Der oder die Gouverneure, die einen solchen Unterzeichner oder eine
 solche Unterzeichnergruppe vertreten, wählen einen Direktor für jeden Unterzeichner beziehungsweise jede Unterzeichnergruppe, sobald sie Mitglieder werden. Ein
 36
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 0.972.1
 
@@ -1956,7 +1952,7 @@ werden können (berechtigte Stimmen).
 Wahlgang die niedrigste Stimmenzahl erhalten hat, ausscheidet, es sei denn, es
 38
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 0.972.1
 
@@ -2024,7 +2020,7 @@ Direktors teilzunehmen, lässt die Berechnung der berechtigten Stimmen nach Absc
 
 40
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 0.972.1
 
@@ -2079,7 +2075,7 @@ Victor V. Gerashchenko
 
 0.972.1
 
-Europäische Bank für Wiederaufbau und Entwicklung
+Europäische Bank für Wiederaufbau und Entwicklung. Übereink.
 
 Geltungsbereich am 10. Mai 20065
 x
