@@ -4,8 +4,8 @@ sr: "0.972.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525"
 title: "Accordo del 29 maggio 1990 istitutivo della Banca europea per la ricostruzione e lo sviluppo (con All. e lettera)"
 lang: "it"
-version: "2012-08-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20120822/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20120822-it-pdf-a.pdf"
+version: "2013-09-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/1525_1525_1525/20130912/it/pdf-a/fedlex-data-admin-ch-eli-cc-1991-1525_1525_1525-20130912-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 14 dicembre 19902
 Ratificato dalla Svizzera con strumento depositato il 29 marzo 1991
 Entrato in vigore per la Svizzera il 29 marzo 1991
 
-(Stato 22 agosto 2012)
+(Stato 12 settembre 2013)
 
 Le Parti contraenti,
 impegnate ad osservare i principi fondamentali della democrazia multipartitica, della
@@ -60,12 +60,18 @@ Art. 13
 
 Fine
 
-Volendo contribuire al progresso economico e alla ricostruzione dei Paesi dell’Europa Centrale e Orientale impegnati ad applicare i principi della democrazia multipartitica, del pluralismo e dell’economia di mercato, fine della Banca è quello di
-accelerare la transizione verso un’economia aperta e di mercato e di promuovere
-l’iniziativa privata e imprenditoriale in tali Paesi. Alle stesse condizioni la Banca
-può perseguire il suo fine anche in Mongolia. Di conseguenza ogni riferimento
-contenuto nel presente Accordo e nei suoi allegati ai «Paesi dell’Europa Centrale e
-Orientale», a uno o più «Paesi beneficiari» o ai «Paesi membri beneficiari» si applica anche alla Mongolia.
+Volendo contribuire al progresso economico e alla ricostruzione dei Paesi
+dell’Europa Centrale e Orientale impegnati ad applicare i principi della democrazia
+multipartitica, del pluralismo e dell’economia di mercato, fine della Banca è quello
+di accelerare la transizione verso un’economia aperta e di mercato e di promuovere
+l’iniziativa privata e imprenditoriale in tali Paesi. Alle medesime condizioni, il fine
+della Banca può essere applicato anche alla Mongolia e ai Paesi della regione
+meridionale e orientale del bacino del Mediterraneo, con voto favorevole di almeno
+due terzi dei Governatori che rappresentano almeno tre quarti del potere di voto
+totale dei membri. Di conseguenza, qualsiasi riferimento ai «Paesi dell’Europa
+Centrale e Orientale», a uno o più «Paesi beneficiari» o ai «Paesi membri beneficiari» all’interno del presente Statuto e negli Allegati è valido anche per la Mongolia
+e per i Paesi della regione meridionale e orientale del bacino del Mediterraneo che
+soddisfano le condizioni di cui sopra.
 Art. 2
 
 Funzioni
@@ -95,23 +101,23 @@ iv) fornendo assistenza tecnica per la preparazione, il finanziamento e la reali
 programmi di investimento;
 v)
 
-stimolando e incoraggiando lo sviluppo dei mercati dei capitali;
-
-vi) sostenendo progetti sani ed economicamente fattibili che interessino più di
-un Paese membro beneficiario;
-vii) promuovendo, in tutte le sue attività, uno sviluppo sostenibile e sano dal
-punto di vista ambientale; e
 3
 
 2
 
-Aggiornato dall’emendamento del 30 gen. 2004, in vigore per la Svizzera dal 14 ott. 2006
-(RU 2012 477).
+stimolando e incoraggiando lo sviluppo dei mercati dei capitali;
+
+Nuovo testo giusta l’em. del 30 set. 2011, approvato dall’AF il 7 mar. 2012, in vigore per
+la Svizzera dal 12 set. 2013 (RU 2013 3539 3537; FF 2012 623).
 
 Banca europea per la ricostruzione e lo sviluppo
 
 0.972.1
 
+vi) sostenendo progetti sani ed economicamente fattibili che interessino più di
+un Paese membro beneficiario;
+vii) promuovendo, in tutte le sue attività, uno sviluppo sostenibile e sano dal
+punto di vista ambientale; e
 viii) assumendo ogni altra iniziativa e fornendo ogni altro servizio che possa agevolare tali funzioni.
 (2) Nell’adempimento di tali funzioni, la Banca deve operare in stretta cooperazione
 con tutti i suoi membri e, nei modi che ritenga opportuni nell’ambito delle modalità
@@ -153,19 +159,18 @@ diviso in un milione (1 000 000) di azioni, ciascuna del valore nominale di diec
 miliardi (3 000 000 000) di ECU.
 (3) Il capitale autorizzato può essere aumentato nei tempi e nei modi più appropriati, con il voto favorevole di almeno due terzi dei Governatori che rappresentano
 almeno tre quarti del potere di voto totale dei membri.
+
+3
+
+0.972.1
 Art. 5
+
+Cooperazione economica e tecnica
 
 Sottoscrizione delle azioni
 
 (1) Ogni membro deve sottoscrivere le azioni del capitale della Banca, fatto salvo il
 soddisfacimento delle proprie prescrizioni di legge. Ogni sottoscrizione al capitale
-
-3
-
-0.972.1
-
-Cooperazione economica e tecnica
-
 autorizzato iniziale riguarda le azioni versate e le azioni non versate nella proporzione di tre (3) a sette (7). Il numero iniziale delle azioni disponibili per la sottoscrizione da parte dei Firmatari del presente Statuto che diventano membri conformemente
 all’articolo 61 del presente Statuto, è quello indicato nell’allegato A. Nessun membro può avere una sottoscrizione iniziale minore di cento (100) azioni.
 (2) Il Consiglio dei Governatori stabilisce il numero iniziale delle azioni che deve
@@ -202,15 +207,15 @@ Art. 6
 Pagamento delle sottoscrizioni
 
 (1) Il pagamento delle azioni versate della parte di capitale inizialmente sottoscritta
-da ogni Firmatario del presente Statuto, divenuto membro conformemente all’articolo 61 del presente Statuto, deve essere effettuato in cinque (5) rate, pari, ognuna,
-al venti (20) per cento del totale. La prima rata deve essere pagata da ogni membro
-entro sessanta (60) giorni dalla data di entrata in vigore del presente Statuto o dalla
-4
+da ogni Firmatario del presente Statuto, divenuto membro conformemente all’arti4
 
 Banca europea per la ricostruzione e lo sviluppo
 
 0.972.1
 
+colo 61 del presente Statuto, deve essere effettuato in cinque (5) rate, pari, ognuna,
+al venti (20) per cento del totale. La prima rata deve essere pagata da ogni membro
+entro sessanta (60) giorni dalla data di entrata in vigore del presente Statuto o dalla
 data di deposito dell’atto di ratifica, accettazione o approvazione conformemente
 all’articolo 61, se quest’ultima è successiva alla data dell’entrata in vigore. Le rimanenti quattro (4) rate divengono esigibili in successione, ciascuna ad un anno dalla
 data in cui è divenuta esigibile la rata precedente; alla stessa data ogni rata deve
