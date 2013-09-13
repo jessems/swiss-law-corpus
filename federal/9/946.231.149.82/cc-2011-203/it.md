@@ -4,15 +4,15 @@ sr: "946.231.149.82"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/203"
 title: "Ordinanza del 30 marzo 2011 che istituisce provvedimenti nei confronti della Libia"
 lang: "it"
-version: "2013-08-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20130816/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20130816-it-pdf-a.pdf"
+version: "2013-09-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/203/20130914/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-203-20130914-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.149.82
 Ordinanza
 che istituisce provvedimenti nei confronti della Libia
-del 30 marzo 2011 (Stato 16 agosto 2013)
+del 30 marzo 2011 (Stato 14 settembre 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -505,9 +505,10 @@ dalle sanzioni finanziarie
 
 13
 
-Non pubblicato nella RU (vedi RU 2013 255 957 e 2707). È possibile ordinare il contenuto degli allegati presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
-oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
-economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (vedi RU 2013 255 957 2707 e 3203). È possibile ordinare il
+contenuto degli allegati presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
+Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi >
+Politica economica esterna > Sanzioni / Embarghi.
 
 9
 
@@ -540,9 +541,10 @@ Persone fisiche interessate dal divieto di entrata e di transito
 
 15
 
-Non pubblicato nella RU (vedi RU 2013 255 957 e 2707). È possibile ordinare il contenuto degli allegati presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
-oppure consultarli al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
-economica esterna > Sanzioni / Embarghi.
+Non pubblicato nella RU (vedi RU 2013 255 957 2707 e 3203). È possibile ordinare il
+contenuto degli allegati presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003
+Berna oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi >
+Politica economica esterna > Sanzioni / Embarghi.
 
 11
 
