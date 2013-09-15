@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.200"
 title: "Studienreglement für die Studiengänge der Fachhochschule Wallis für Gesundheit und Soziale Arbeit"
 lang: "fr"
-version: "2011-09-19"
-source: "https://www.lexfind.ch/tolv/98902/fr"
+version: "2013-09-16"
+source: "https://www.lexfind.ch/tolv/98903/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19359"
 format: "pdf"
 ---
@@ -12,9 +12,8 @@ format: "pdf"
 419.200
 -1-
 
-Règlement d'études
-concernant les filières de la Haute école spécialisée
-santé-social Valais
+Règlement concernant les filières de la Haute école
+spécialisée santé-social Valais
 du 4 avril 2007
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur les hautes écoles spécialisées (LHES) du 6 octobre 1995;
@@ -29,7 +28,9 @@ sur la proposition du Département de l'éducation, de la culture et du sport,
 arrête:
 
 Section 1:
-Art. 1 2
+Art. 1
+
+2
 
 Dispositions générales
 Champ d'application
@@ -42,14 +43,36 @@ Haute école spécialisée santé-social Valais
 2
 Les modalités d’application sont spécifiées dans les directives des filières
 bachelor HES-SO en soins infirmiers, en physiothérapie et en travail social.
+Art. 1bis 3 Principe de base
+1
+
+La Direction de la HEVs2 applique les règlements et les directives de la
+HES-SO concernant les formations bachelor dispensées par la HEVs2.
+2
+Sont notamment applicables à tous les cas non prévus par le présent
+règlement:
+a) les directives de filière du Bachelor of Science HES-SO en soins infirmiers
+du 6 juillet 2012;
+b) les directives de filière du Bachelor of Science HES-SO en physiothérapie
+du 6 juillet 2012;
+c) les directives de filière du Bachelor of Arts HES-SO en travail social du 10
+mai 2012.
+3
+En cas de contradictions entre les dispositions cantonales et celles de la
+HES-SO, la réglementation intercantonale prime.
 Art. 2
 Principe d'égalité
 Toute désignation de personne, de statut ou de fonction s'entend
 indifféremment au féminin et au masculin.
-Art. 3 2
-1
+
+419.200
+-2Art. 3
+
+2
 
 Forme et durée des études
+
+1
 
 Selon la filière la formation se déroule à plein temps, à temps partiel ou en
 cours d'emploi (forme mixte).
@@ -60,20 +83,16 @@ selon ce mode exige un accord préalable de l'employeur. La formation à temps
 partiel se déroule en parallèle à d'autres activités qui peuvent être sans lien
 direct avec la filière.
 3
-La formation à plein temps dure au minimum six semestres et au maximum
-douze semestres. Des dérogations peuvent être accordées dans des cas
-particuliers et selon les modalités définies dans les directives de filières
-HES-SO.
-
-419.200
--2En cas d’équivalences accordées au sens de l’article 12bis la durée maximale
+La durée de la formation et les dérogations accordées dans des cas
+particuliers sont fixées dans les directives citées à l'article 1bis alinéa 2 lettres
+a, b et c du présent règlement. 3
+4
+En cas d’équivalences accordées au sens de l’article 12bis la durée maximale
 des études peut être réduite. Le cas échéant, la décision est communiquée à
 l’étudiant au début de sa formation.
 5
 La durée maximale des études n’inclut pas les périodes d’interruption
 découlant des congés prévus à l’article 20 alinéa 5.
-4
-
 Art. 4 2
 
 Admission - Etudiants
@@ -87,6 +106,10 @@ reprises au maximum.
 2
 Les candidats doivent remplir les conditions fixées dans les directives
 d’admission en Bachelor dans les domaines Santé et Travail social HES-SO.
+2bis
+La direction de la HEVs2 statue sur l'admission sur dossier et prononce sa
+décision conformément aux directives concernant l'admission sur dossier
+(ASD) en Bachelor HES-SO. 3
 3
 Dans la filière Travail social, la participation à la séance d'information
 constitue la phase préliminaire obligatoire de la procédure d'admission.
@@ -110,7 +133,11 @@ Assurance qualité
 La HEVs2 applique un système qualité qui comprend notamment les
 procédures et directives spécifiques à sa mission d'enseignement, depuis
 l'admission des étudiants jusqu'à et y compris la remise des diplômes.
-Art. 6 2
+
+419.200
+-3Art. 6
+
+2
 
 Année académique
 
@@ -134,9 +161,7 @@ Organisation de la formation et plans d'études
 1
 La formation est organisée selon un système modulaire, avec attribution de
 crédits ECTS en référence au Système européen de transfert et d'accumulation
-
-419.200
--3de crédits (ci-après crédits).
+de crédits (ci-après crédits).
 2
 Les études bachelor correspondent à 180 crédits.
 3
@@ -154,10 +179,8 @@ professionnelle (périodes de formation pratique).
 La formation comprend des modules d'enseignement, des modules de
 formation pratique et un module de travail de bachelor.
 3
-Les modalités de la formation pratique - semaines de présence obligatoire sur
-le lieu de l'exercice professionnel, temps et crédits alloués - sont précisées
-dans les directives des filières en soins infirmiers, en physiothérapie et en
-travail social de la HES-SO.
+Les modalités de la formation pratique sont précisées dans les directives
+citées à l'article 1bis alinéa 2 lettres a, b et c du présent règlement. 3
 4
 Pour certains enseignements et/ou modules de formation et périodes de
 formation pratique, les étudiants immatriculés dans les filières de la HEVs2
@@ -165,27 +188,32 @@ peuvent être appelés à se déplacer sur un autre site de formation.
 Art. 9
 Passages intrafilière et interfilière
 1
-Sous réserve des places disponibles, l'étudiant immatriculé dans un site et
-candidat au bachelor peut demander à changer de site de formation.
+Sous réserve des places disponibles, l'étudiant immatriculé dans une haute
+école et candidat au bachelor en soins infirmiers, en physiothérapie ou en
+travail social peut demander à changer de haute école dans la même filière. 3
 2
-Les conditions de passage d'un site de formation à l'autre sont précisées dans
-les directives HES-SO propres à chacune des filières.
+Les conditions et les modalités de passage intrafilière ainsi que les
+obligations en la matière de la direction de la HEVs2 sont précisées dans les
+directives citées à l'article 1bis alinéa 2 lettres a, b et c du présent règlement. 3
 3
 La procédure appliquée pour le passage d'une filière d'études à une autre est
 précisée dans les directives de la HES-SO sur les conditions de passage
 intrafilière, interfilière et de mode de formation HES-S2.
-Art. 10
+
+419.200
+-4Art. 10
 Changement de mode de formation
 1
 Dans la filière en travail social et sous réserve des places disponibles,
 l'étudiant a la possibilité de changer de mode de formation.
 2
-La procédure appliquée en de tels cas est précisée dans les directives de la
-filière HES-SO en travail social.
+La procédure appliquée en de tels cas est précisée dans les directives citées à
+l'article 1bis alinéa 2 lettre c du présent règlement. 3
 Art. 11 2
-1
 
 Formation pratique
+
+1
 
 La formation pratique est régie par le dispositif de la formation pratique
 HES-S2 (ci-après le dispositif) de la HES-SO et ses trois niveaux contractuels:
@@ -198,17 +226,15 @@ institutions romandes qui ont adhéré au dispositif.
 3
 A titre exceptionnel, les périodes de formation pratique peuvent s'effectuer
 dans des institutions romandes qui n'ont pas encore adhéré au dispositif mais
-
-419.200
--4font l'objet de dispositions particulières.
+font l'objet de dispositions particulières.
 4
 Les périodes de formation pratique effectuées en Suisse alémanique, au
 Tessin ou à l'étranger doivent satisfaire aux exigences du dispositif
-pédagogique
+pédagogique.
 5
-La formation pratique des étudiants en travail social qui suivent un cursus
-académique en cours d’emploi ou à temps partiel est régie par les dispositions
-y relatives des directives de la filière Bachelor HES-SO en travail social.
+La formation pratique et son organisation sont régies par les dispositions
+prévues en la matière dans les directives citées à l'article 1bis alinéa 2 lettres a,
+b et c du présent règlement. 3
 Art. 12
 Langues d'enseignement
 1
@@ -219,10 +245,9 @@ entre ces deux langues.
 Les contrôles continus et les examens sont formulés dans la langue stipulée
 dans le descriptif du module.
 Art. 12bis 2
+1
 
 Equivalence et validation des acquis
-
-1
 
 En fonction de leurs parcours antérieurs et sur la base d’équivalences, les
 étudiants peuvent être dispensés de suivre une partie de leur formation.
@@ -232,8 +257,12 @@ Les équivalences sont traitées par filière HES-SO. Elles sont octroyées aux
 et conditions relatives aux reconnaissances partielles de crédits en bachelor
 HES-SO.
 3
-La validation des acquis de l’expérience est régie par le dispositif HES-SO en
-la matière.
+La validation des acquis de l'expérience (ci-après: VAE) est régie par le
+dispositif de la HES-SO, et plus particulièrement par les directives VAE pour
+les Bachelors HES-SO. 3
+
+419.200
+-5-
 
 Section 3:
 
@@ -265,12 +294,9 @@ dans le descriptif du module.
 2
 Selon la qualification obtenue après la remédiation, D ou E ou F, les crédits
 sont alloués ou refusés à l'étudiant.
-
-419.200
--5Dans la filière soins infirmiers, il n'y a pas remédiation pour les modules de
-formation pratique.
 3
-
+Dans la filière soins infirmiers, il n'y a pas remédiation pour les modules de
+formation pratique.
 Art. 15
 Répétition
 1
@@ -300,20 +326,41 @@ L'échec définitif à un module est prononcé lorsque l'évaluation après
 répétition demeure insuffisante.
 2
 Sont réservées des circonstances particulières explicitement documentées.
-Art. 18 1,2 Exclusion de la filière
+
+419.200
+-6Art. 18
+
+1,2
+
+Exclusion de la filière
+
 1
 
-Est exclu des filières en soins infirmiers et physiothérapie l'étudiant qui,
-alternativement:
-a) n'a pas obtenu les crédits ECTS nécessaires à l'obtention du diplôme
-bachelor dans le délai imparti;
-b) est en échec définitif dans un module obligatoire.
+Est exclu définitivement de la filière en soins infirmiers l'étudiant qui,
+alternativement: 3
+a) n'a pas obtenu les crédits ECTS nécessaires à l'obtention du titre bachelor
+dans le délai imparti; 3
+b) est en échec définitif dans un module obligatoire; 3
+c) a échoué définitivement dans l'obtention de plus de 10 crédits ECTS liés à
+des modules non obligatoires. 3
 2
-Est exclu de la filière en travail social l'étudiant qui, alternativement:
-a) n’a pas obtenu les crédits ECTS nécessaires à l’obtention du diplôme
-bachelor dans le délai imparti;
-b) abrogé
+Est exclu définitivement de la filière en physiothérapie l'étudiant qui,
+alternativement: 3
+a) n'a pas obtenu les crédits ECTS nécessaires à l'obtention du titre bachelor
+dans le délai imparti; 3
+b) est en échec définitif dans un module obligatoire; 3
 c) a échoué définitivement, à hauteur de 15 crédits ECTS.
+2bis
+Est exclu définitivement de la filière en travail social l'étudiant qui,
+alternativement: 3
+a) n'a pas obtenu les crédits ECTS nécessaires à l'obtention du titre bachelor
+dans le délai imparti; 3
+b) est en échec définitif dans un module obligatoire; 3
+c) a échoué définitivement, à hauteur de 15 crédits ECTS, à des modules non
+obligatoires; 3
+d) a commis une faute grave et fait l'objet d'une exclusion disciplinaire au
+sens de l'article 30 alinéa 1 lettre c des directives-cadres relatives à la
+formation de base (bachelor-master) en HES-SO. 3
 3
 Les cas particuliers demeurent réservés.
 4
@@ -332,17 +379,17 @@ La Direction veille à l’application des dispositions du droit fédéral ou de
 conventions intercantonales relatives à la médecine et à l’hygiène du travail.
 Elle suit les recommandations de l’organe cantonal compétent en matière de
 promotion et de maintien de la santé des étudiants.
-
-419.200
--6Elle garantit l’application des dispositions concernant la prévention des
+2
+Elle garantit l’application des dispositions concernant la prévention des
 maladies professionnelles sur les lieux de formation pratique localisés en
 Suisse. Demeurent réservées les dispositions particulières de la formation
 pratique réalisée à l’étranger.
-3
-Pendant les périodes de formation pratique, les étudiants sont soumis aux
+
+419.200
+-7Pendant les périodes de formation pratique, les étudiants sont soumis aux
 règles en vigueur en matière de risques professionnels spécifiques, tels que les
 risques biologiques dans les milieux de soins.
-2
+3
 
 Art. 20
 Fréquentation de la formation
@@ -366,19 +413,23 @@ certificat médical.
 L'étudiant qui désire interrompre sa formation avec l'intention de la reprendre
 ultérieurement peut demander un congé d'une durée d'un semestre ou d'une
 année. Le congé est renouvelable mais la durée cumulée totale ne doit pas
-excéder deux ans. La direction statue sur préavis du responsable de filière.
+excéder deux ans. Ces congés ne sont en principe pas accordés lorsque
+l'étudiant a validé tous ses modules d'enseignement et de formation pratique.
+Les cas particuliers sont réservés. La direction statue sur préavis du
+responsable de filière. 3
 Art. 21 2
 
 Taxes de cours et contributions aux frais d’études
 
 1
 
-Le versement de la taxe de cours telle que prévue par la HES-SO doit
-intervenir dans un délai de 45 jours à compter du début de l'année
-académique.
+Le versement de la taxe de cours, telle que fixée par la HES-SO, doit
+intervenir dans un délai de 45 jours à compter du début du semestre
+académique. 3
 2
-Le montant des contributions aux frais d’études doit être acquitté dans un
-délai de 45 jours à compter du début du semestre.
+Le montant des contributions annuelles aux frais d'études est payable par
+semestre, dans un délai de 45 jours à compter du début du semestre
+académique. 3
 3
 Le non-paiement des factures dans les délais impartis sans motifs justifiés
 peut entraîner la suspension du droit à la fréquentation des cours.
@@ -398,7 +449,7 @@ Les étudiants sont consultés de manière appropriée au sujet des décisions
 concernant les études et la vie à l’école.
 
 419.200
--7Art. 24
+-8Art. 24
 Secret professionnel et de fonction
 L'étudiant est tenu au secret professionnel et de fonction et au devoir de
 discrétion.
@@ -467,7 +518,7 @@ b) l'exclusion temporaire des cours;
 c) le renvoi définitif de la HEVs2;
 
 419.200
--8d) l'exclusion de la filière HES-SO, voire du domaine HES-SO, si les
+-9d) l'exclusion de la filière HES-SO, voire du domaine HES-SO, si les
 directives du domaine le précisent.
 3
 Avant le prononcé d'une sanction, l'étudiant doit être entendu.
@@ -532,7 +583,7 @@ Suite à une décision d’exmatriculation et en cas de reprise d’études, l�
 est astreint à se présenter à une procédure d’admission et d’immatriculation.
 
 419.200
--9Art. 30
+- 10 Art. 30
 Dispositions transitoires
 1
 Les procédures en cours lors de l'entrée en vigueur du présent règlement
@@ -561,12 +612,24 @@ avec effet rétroactif au début de l'année académique 2006/2007.
 Ainsi adopté en Conseil d'Etat, à Sion, le 4 avril 2007.
 Le président du Conseil d'Etat: Thomas Burgener
 Le chancelier d'Etat: Henri v. Roten
+Dispositions transitoires à la modification du 30 octobre 2013 Restent
+applicables aux étudiants en soins infirmiers ou en physiothérapie qui ont
+commencé leur formation avant la rentrée académique 2012/2013: a) les
+directives de filière du Bachelor of Science HES-SO en soins infirmiers du 8
+septembre 2006; b) les directives de filière du Bachelor of Science HES-SO
+en physiothérapie du 8 septembre 2006. Sont applicables aux étudiants en
+travail social qui ont commencé leur formation avant la rentrée académique
+2012/2013 les dispositions de l'article 28 des directives de filière du Bachelor
+of Arts HES-SO en Travail social du 10 mai 2012.
+
 Intitulé et modifications
 1
 
 Modification du 17.09.2008
 2
 Modification du 5.10.2011
+3
+Modification du 30.10.13
 
 Powered by TCPDF (www.tcpdf.org)
 
@@ -574,9 +637,11 @@ Publication
 RO/VS 2007, 375
 BO No. 40/2008
 BO No 41/2011
+BO No 45/2013
 
 Entrée en
 vigueur
 15.09.2006
 15.09.2008
 19.09.2011
+16.09.2013

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "419.200"
 title: "Studienreglement für die Studiengänge der Fachhochschule Wallis für Gesundheit und Soziale Arbeit"
 lang: "de"
-version: "2011-09-19"
-source: "https://www.lexfind.ch/tolv/98902/de"
+version: "2013-09-16"
+source: "https://www.lexfind.ch/tolv/98903/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19359"
 format: "pdf"
 ---
@@ -12,9 +12,9 @@ format: "pdf"
 419.200
 -1-
 
-Studienreglement
-für die Studiengänge der Fachhochschule Wallis
-für Gesundheit und Soziale Arbeit
+Studienreglement für die Studiengänge der
+Fachhochschule Wallis für Gesundheit und Soziale
+Arbeit
 vom 4. April 2007
 Der Staatsrat des Kantons Wallis
 eingesehen das Bundesgesetz vom 6. Oktober 1995 über die Fachhochschulen
@@ -60,14 +60,33 @@ Richtlinien
 der
 Bachelorstudiengänge HES-SO Pflege, Physiotherapie und Soziale Arbeit
 definiert.
-Art. 2
+Art. 1bis 3 Grundprinzip
+1
+
+Die Direktion der FHW-GS wendet für die von der FHW-GS angebotenen
+Bachelorausbildungen die Reglemente und Richtlinien der HES-SO an.
+2
+Für alle in diesem Reglement nicht vorgesehenen Fälle gelten insbesondere:
+a) die Richtlinien des Studiengangs Bachelor of Science HES-SO in Pflege
+vom 6. Juli 2012;
+b) die Richtlinien des Studiengangs Bachelor of Science HES-SO in
+Physiotherapie vom 6. Juli 2012;
+c) die Richtlinien des Studiengangs Bachelor of Arts in Sozialer Arbeit der
+HES-SO vom 10. Mai 2012.
+3
+Bei Widersprüchen zwischen den kantonalen Bestimmungen und denjenigen
+der HES-SO gelten die interkantonalen Bestimmungen.
+
+419.200
+-2Art. 2
 Gleichstellungsprinzip
 Jede Bezeichnung der Person, des Status oder der Funktion gilt
 unterschiedslos für Frau und Mann.
 Art. 3 2
-1
 
 Form und Dauer des Studiums
+
+1
 
 Je nach Studiengang kann die Ausbildung als Vollzeit-, Teilzeit- oder
 berufsbegleitendes Studium (Mischform) absolviert werden.
@@ -78,11 +97,10 @@ Studiengang steht. Die Teilnahme am Studium in dieser Form erfordert die
 vorherige Zustimmung des Arbeitgebers. Das Teilzeitstudium erfolgt parallel
 zu sonstigen Aktivitäten, die in keinem direkten Zusammenhang zum
 Studiengang zu stehen brauchen.
-
-419.200
--2Die Vollzeitausbildung dauert mindestens sechs Semester und höchstens
-zwölf Semester. Ausnahmen können in besonderen Fällen und gemäss den in
-den Studiengangsrichtlinien festgelegten Modalitäten bewilligt werden.
+3
+Die Dauer der Ausbildung und die für Sonderfälle genehmigten Ausnahmen
+sind in den in Art. 1bis Absatz 2 Buchstabe a, b und c des vorliegenden
+Reglements erwähnten Richtlinien festgelegt. 3
 4
 Im Falle der Anerkennung von Gleichwertigkeiten im Sinne von Artikel
 12bis kann die Höchstdauer des Studiums reduziert werden. Gegebenenfalls
@@ -90,13 +108,10 @@ wird die Entscheidung dem Studenten zu Beginn seiner Ausbildung mitgeteilt.
 5
 In der Höchstdauer des Studiums sind die in Artikel 20 Absatz 5
 vorgesehenen Unterbrüche in Form von Urlauben nicht inbegriffen.
-3
-
 Art. 4 2
+1
 
 Zulassung - Studenten
-
-1
 
 Der strategische Ausschuss der HES-SO kann die Anzahl der Zulassungen an
 die Anzahl der zur Verfügung stehenden Praxisausbildungsplätze anpassen.
@@ -107,6 +122,10 @@ höchstens dreimal um eine Zulassung bemühen.
 Die Studienanwärter müssen die Zulassungsbedingungen erfüllen, die in den
 Richtlinien für die Zulassung zu den Bachelorstudiengängen im Bereich
 Gesundheit und Soziale Arbeit festgehalten sind.
+2bis
+Die Direktion der FHW-GS entscheidet über die Zulassung sur Dossier
+gemäss den Richtlinien betreffend die Zulassung sur Dossier (ZSD) zu den
+Bachelorstudiengängen der HES-SO. 3
 3
 Im Studiengang Soziale Arbeit ist die Teilnahme an der
 Informationsveranstaltung
@@ -125,6 +144,9 @@ ECTS-Credits und erhalten eine Anwesenheitsbescheinigung für die
 besuchten Module. Sie entrichten eine von der Direktion entsprechend den
 besuchten Modulen festgelegte Studiengebühr.
 
+419.200
+-3-
+
 2. Abschnitt:
 
 Organisation der Ausbildung
@@ -135,9 +157,10 @@ Die FHW-GS wendet ein QM-System an, das alle Verfahren und Richtlinien
 bezüglich ihres Unterrichtsauftrags umfasst, und zwar von der Zulassung der
 Studenten bis und mit der Diplomübergabe.
 Art. 6 2
-1
 
 Studienjahr
+
+1
 
 Das Studienjahr beginnt in der 38. Woche. Es umfasst zwei Semester zu je
 16 Wochen. Feiertage können kompensiert werden.
@@ -150,9 +173,7 @@ Die Semesterferien werden in der Regel von der HES-SO festgelegt.
 4
 Die Organisation der Semester kann in Funktion der Praxisausbildung
 geplant werden.
-
-419.200
--3Art. 7
+Art. 7
 Organisation der Ausbildung und Studienpläne
 1
 Die Ausbildung beruht auf einem Modulsystem mit ECTS-Credits
@@ -174,10 +195,9 @@ Ausbildungsperioden im beruflichen Umfeld ab (Praxisausbildungsperioden).
 Die Ausbildung umfasst Lehrmodule, Praxisausbildungsmodule und ein
 Modul für die Bachelorarbeit.
 3
-Die Modalitäten der Praxisausbildung - Anzahl der obligatorischen
-Präsenzwochen am Ort der Berufsausübung, vorgesehene Zeit und erteilte
-Credits - sind in den Richtlinien der entsprechenden Studiengänge (Pflege,
-Physiotherapie und Soziale Arbeit) der HES-SO erläutert.
+Die Modalitäten der Praxisausbildung sind in den in Art. 1bis Absatz 2
+Buchstabe a, b und c des vorliegenden Reglements erwähnten Richtlinien
+festgelegt. 3
 4
 Für gewisse Ausbildungen und/oder Ausbildungsmodule und während der
 Praxisausbildung kann den Studenten, die in den Studiengängen der FHW-GS
@@ -185,37 +205,42 @@ immatrikuliert sind, ein Wechsel des Ausbildungsortes auferlegt werden.
 Art. 9
 Studiengangsinterner und -übergreifender Wechsel
 1
-Vorbehaltlich der verfügbaren Plätze kann ein Student, der an einem
-Standort zugelassen wurde, um ein Bachelordiplom zu erwerben, einen
-Wechsel des Ausbildungsstandorts innerhalb desselben Studiengangs
-beantragen.
-2
-Die Bedingungen für einen Wechsel des Ausbildungsstandortes sind in den
-Richtlinien der einzelnen HES-SO-Studiengänge festgehalten.
+Vorbehaltlich der verfügbaren Plätze kann ein Student, der an einer
+Hochschule eingeschrieben wurde, um ein Bachelordiplom in Pflege, in
+Physiotherapie oder in Sozialer Arbeit zu erwerben, einen Wechsel der
+Hochschule innerhalb desselben Studiengangs beantragen. 3
+
+419.200
+-4Die Bedingungen und Modalitäten für den studiengangsinternen Wechsel
+sowie die diesbezüglichen Pflichten der Direktion der FHW-GS sind in den in
+Artikel 1bis Absatz 2 Buchstabe a, b und c des vorliegenden Reglements
+erwähnten Richtlinien festgelegt. 3
 3
 Das Verfahren für einen studiengangsübergreifenden Wechsel wird in den
 Richtlinien über die Bedingungen für einen studiengangsinternen bzw.
 -übergreifenden Wechsel sowie für einen Wechsel der Ausbildungsform an
 der HES-S2 erläutert.
+2
+
 Art. 10
 Wechsel der Ausbildungsform
 1
 Wenn genügend Studienplätze vorhanden sind, kann ein Student des
 Studiengangs Sozialarbeit die Ausbildungsform wechseln.
 2
-Das in solchen Fällen angewendete Verfahren wird in den Richtlinien des
-Studiengangs Soziale Arbeit der HES-SO erläutert.
+Das in solchen Fällen angewandte Verfahren ist in den in Artikel 1bis Absatz
+2 Buchstabe a, b und c des vorliegenden Reglements erwähnten Richtlinien
+festgelegt. 3
 Art. 11 2
-1
 
 Praxisausbildung
+
+1
 
 Die Praxisausbildung unterliegt dem Praxisausbildungssystem HES-S2 der
 HES-SO und dessen drei vertraglichen Ebenen:
 a) der "Vereinbarung über die Praxisausbildung HES-S2";
-
-419.200
--4b) dem "Übereinkommen über die Organisation der Praxisausbildung
+b) dem "Übereinkommen über die Organisation der Praxisausbildung
 HES-S2";
 c) dem "pädagogischen Dreiervertrag".
 2
@@ -232,10 +257,9 @@ In der deutschen Schweiz, im Tessin oder im Ausland absolvierte
 Praxisausbildungsperioden müssen den pädagogischen Anforderungen des
 Praxisausbildungssystems entsprechen.
 5
-Die Praxisausbildung von Studenten des Studiengangs Sozialarbeit, die eine
-berufsbegleitende oder Teilzeitausbildung absolvieren, unterliegt den
-diesbezüglichen Bestimmungen der Richtlinien des Bachelorstudiengangs
-Soziale Arbeit der HES-SO.
+Die Praxisausbildung und ihre Organisation unterstehen den diesbezüglichen
+Bestimmungen, die in den in Artikel 1bis Absatz 2 Buchstabe a, b und c des
+vorliegenden Reglements erwähnten Richtlinien festgehalten sind. 3
 Art. 12
 Unterrichtssprachen
 1
@@ -244,7 +268,11 @@ FHW-GS sorgt für einen ausgewogenen Unterricht in diesen beiden Sprachen.
 2
 Die fortlaufenden Kontrollen und Prüfungen werden in der im
 Modulbeschrieb festgelegten Sprache formuliert.
-Art. 12bis 2
+
+419.200
+-5Art. 12bis
+
+2
 
 Gleichwertigkeiten und Validierung von Bildungsleistungen
 
@@ -259,8 +287,9 @@ werden den Studenten von der Direktion der FHW-GS entsprechend den
 Empfehlungen und den Bedingungen bezüglich der Teilanerkennung von
 Credits in den Bachelorstudiengängen der HES-SO gewährt.
 3
-Das System zur Validierung von Bildungsleistungen ist Gegenstand
-besonderer Richtlinien der HES-SO.
+Die Validierung von Bildungsleistungen wird durch die HES-SO geregelt
+und ist Gegenstand der Richtlinien für die Validierung von
+Bildungsleistungen für die Bachelorstudierenden an der HES-SO. 3
 
 3. Abschnitt:
 
@@ -279,13 +308,10 @@ Die Credits werden für jedes Modul gesamthaft verliehen oder verweigert.
 Das Modul gilt als bestanden, wenn der Student eine Note zwischen A
 (ausgezeichnet) und E (genügend) erzielt. In diesem Fall erhält er die
 entsprechenden Credits.
-
-419.200
--5Wenn die Anforderungen für die Validierung des Moduls nicht erfüllt
+4
+Wenn die Anforderungen für die Validierung des Moduls nicht erfüllt
 werden (knapp ungenügend oder stark ungenügend), erhält der Student die
 Note FX oder F. Er erhält die entsprechenden Credits nicht.
-4
-
 Art. 14
 Zusatzarbeit
 1
@@ -310,7 +336,9 @@ abgebrochen, gilt es als nicht bestanden. Spezialfälle bleiben vorbehalten.
 Der Unterricht desselben Moduls kann für einen Studenten, der das Modul
 zum ersten Mal absolviert, und denjenigen, der das Modul wiederholt,
 unterschiedlich sein.
-Art. 16
+
+419.200
+-6Art. 16
 Experten
 1
 Die Experten beteiligen sich an der Bewertung der Module, die wiederholt
@@ -333,28 +361,53 @@ müssen.
 Art. 18 1,2 Ausschluss aus dem Studiengang
 1
 
-Der Student des Studiengangs Pflege und Physiotherapie, der eine der
-folgenden Bedingungen erfüllt, wird endgültig vom Studiengang
-ausgeschlossen :
-a) Er hat nicht innerhalb der vorgeschriebenen Zeit die für den Erhalt des
-Bachelordiploms obligatorischen ECTS-Credits erworben;
-b) Er hat ein obligatorisches Modul definitiv nicht bestanden.
+Endgültig aus dem Studiengang Pflege ausgeschlossen wird ein Student, der
+entweder: 3
+a) innerhalb der vorgeschriebenen Zeit die für den Erhalt
+Bachelordiploms obligatorischen ECTS-Credits nicht erworben hat; 3
+
+des
+
+b) ein Pflichtmodul definitiv nicht bestanden hat; 3
+c) oder nicht obligatorische Unterrichtsmodule im Umfang von über 10
+ECTS-Credits definitiv nicht bestanden hat. 3
 2
+Endgültig aus dem Studiengang Physiotherapie ausgeschlossen wird ein
+Student, der entweder: 3
+a) innerhalb der vorgeschriebenen Zeit die für den Erhalt
+Bachelordiploms obligatorischen ECTS-Credits nicht erworben hat; 3
+
+des
+
+b) oder ein Pflichtmodul definitiv nicht bestanden hat. 3
+c) Module im Umfang von 15 ECTS-Credits definitiv nicht bestanden hat.
+2bis
 Endgültig aus dem Studiengang Soziale Arbeit ausgeschlossen wird ein
-Student, der entweder:
+Student, der entweder: 3
+a) innerhalb der vorgeschriebenen Zeit die für den Erhalt
+Bachelordiploms obligatorischen ECTS-Credits nicht erworben hat; 3
+
+des
+
+b) ein Pflichtmodul definitiv nicht bestanden hat; 3
+c) nicht obligatorische Module im Umfang von 15 ECTS-Credits definitiv
+nicht bestanden hat; 3
+d) oder nach dem Nachweis von grobem Verschulden gemäss Artikel 30
+Absatz 1 Buchstabe c der Rahmenrichtlinien für die Grundausbildung
+(Bachelor- und Masterstudiengänge) an der HES-SO aus disziplinarischen
 
 419.200
--6a) innerhalb der vorgeschriebenen Zeit die für den Erhalt des
-Bachelordiploms obligatorischen ECTS-Credits nicht erworben hat;
-b) aufgehoben;
-c) Module im Umfang von 15 ECTS-Credits definitiv nicht bestanden hat.
-3
+-73
+
+Gründen ausgeschlossen wurde.
 Sonderfälle bleiben vorbehalten.
 
 4. Abschnitt:
 Art. 19
 
 2
+
+3
 
 Rechte und Pflichten der Studenten
 
@@ -400,24 +453,26 @@ durch den Leiter des Studiengangs bewilligt werden. Bei krankheitsbedingten
 Absenzen von mehr als drei Tagen kann vom Studenten die Vorlage eines
 ärztlichen Zeugnisses verlangt werden.
 5
-Der Student, der seine Ausbildung unterbrechen will, um sie später wieder
-aufzunehmen, kann einen Urlaub von einem Semester oder einem Jahr
-beantragen. Der Urlaub kann verlängert werden. Die kumulierte Gesamtdauer
-darf aber nicht mehr als zwei Jahre betragen. Die Direktion fällt den Entscheid
-auf Vormeinung des Leiters des Studiengangs.
+Der Student, der seine Ausbildung vorübergehend unterbrechen will, kann
+einen Urlaub von einem Semester oder einem Jahr beantragen. Der Urlaub
+kann verlängert werden. Die kumulierte Gesamtdauer darf aber nicht mehr als
+zwei Jahre betragen. Diese Urlaube werden normalerweise nicht genehmigt,
+wenn der Student alle seine Lernmodule und Praxismodule validiert hat.
+Sonderfälle bleiben vorbehalten. Die Direktion fällt den Entscheid auf
+Vorbescheid des Leiters des Studiengangs. 3
 Art. 21 2
 1
 
 Studiengebühren und Beiträge zu den Studienkosten
 
 Die von der HES-SO vorgesehenen Studiengebühren müssen spätestens 45
-Tage nach Beginn des Studienjahres bezahlt werden.
+Tage nach Beginn des Semesters bezahlt werden. 3
 2
-Die Beiträge zu den Studienkosten müssen innerhalb von 45 Tagen ab
-Semesterbeginn bezahlt werden.
+Die jährlichen Beiträge zu den Studienkosten müssen jedes Semester
+spätestens 45 Tage nach Beginn des Semesters bezahlt werden. 3
 
 419.200
--7Falls diese Rechnungen ohne hinreichende Begründung innerhalb der
+-8Falls diese Rechnungen ohne hinreichende Begründung innerhalb der
 festgesetzten Frist nicht bezahlt werden, kann dem Studenten der Besuch der
 Vorlesungen verweigert werden.
 3
@@ -484,7 +539,7 @@ Im Fall eines Betrugs muss der Dozent den Leiter seines Studiengangs
 informieren, der die Sanktion ausspricht.
 
 419.200
--8Jeder Betrug (einschliesslich Plagiats oder Betrugsversuchs) im Rahmen von
+-9Jeder Betrug (einschliesslich Plagiats oder Betrugsversuchs) im Rahmen von
 Evaluationsarbeiten, Prüfungen sowie der Diplomarbeit hat die Nichtvergabe
 der entsprechenden ECTS-Credits oder sogar die Ungültigkeitserklärung des
 Diploms zur Folge und kann Gegenstand einer der in Artikel 27 vorgesehenen
@@ -553,7 +608,7 @@ b) aufgrund eines definitiven Nichtbestehens ausgeschlossen wird;
 c) infolge von Disziplinarstrafen ausgeschlossen wird;
 
 419.200
--9d) die Studiengebühren und Beiträge zu den Studienkosten auch nach zwei
+- 10 d) die Studiengebühren und Beiträge zu den Studienkosten auch nach zwei
 Mahnungen noch nicht entrichtet hat;
 e) seine Ausbildung abgebrochen hat.
 2
@@ -608,28 +663,42 @@ die FHW-GS bis zum Ende des Studienjahres 2006/2007 die
 Unfallversicherungsprämien.
 
 419.200
-- 10 Art. 31
+- 11 Art. 31
 Inkrafttreten
 Das vorliegende Reglement wird im Amtsblatt veröffentlicht und tritt
 rückwirkend auf den Beginn des Studienjahres 2006/2007 in Kraft.
 So beschlossen im Staatsrat zu Sitten, den 4. April 2007.
 Der Präsident des Staatsrats: Thomas Burgener
 Der Staatskanzler: Henri v. Roten
+Übergangsbestimmungen der Änderung vom 30. Oktober 2013 Für die
+Absolventen der Studiengänge Pflege und Physiotherapie, die ihre Ausbildung
+vor dem Beginn des Studienjahres 2012/2013 begonnen haben, gelten
+weiterhin: a) die Richtlinien des Studiengangs Bachelor of Science HES-SO
+in Pflege vom 8. September 2006; b) die Richtlinien des Studiengangs
+Bachelor of Science HES-SO in Physiotherapie vom 8. September 2006. Für
+die Studenten des Studiengangs Soziale Arbeit, die ihre Ausbildung vor dem
+Beginn des Studienjahres 2012/2013 begonnen haben, gelten die
+Bestimmungen von Artikel 28 der Richtlinien des Studiengangs Bachelor of
+Arts in Sozialer Arbeit der HES-SO vom 10. Mai 2012.
 Titel und Änderungen
 1
-2
-
-Powered by TCPDF (www.tcpdf.org)
 
 Änderung vom 17.09.2008
 Änderung vom 5.10.2011
+3
+Änderung vom 30.10.13
+2
+
+Powered by TCPDF (www.tcpdf.org)
 
 Veröffentlichung
 GS/VS 2007, 386
 Abl. Nr. 40/2008
 Abl. Nr. 41/2011
+Abl. Nr. 45/2013
 
 Inkrafftreten
 15.09.2006
 15.09.2008
 19.09.2011
+16.09.2013
