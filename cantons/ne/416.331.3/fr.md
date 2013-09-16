@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.331.3"
 title: "Règlement d'études et d'examens du Master of Arts en Journalisme (Master of Arts in Journalism)"
 lang: "fr"
-version: "2012-09-18"
-source: "https://www.lexfind.ch/tolv/63473/fr"
+version: "2013-09-17"
+source: "https://www.lexfind.ch/tolv/63478/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12097"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'études et d'examens du Master of Arts en Journalisme
 (Master of Arts in Journalism)1)
 
 Etat au
-18 septembre 2012
+17 septembre 2013
 
 Le Conseil de la faculté des sciences économiques,
 vu les articles 36, alinéa 2, et 70, alinéa 2, de la loi sur l'Université (LU), du
@@ -32,8 +32,8 @@ Champs
 d'application
 
 Article premier3) Le présent règlement s'applique aux étudiants qui
-s'inscrivent au Master of Arts en journalisme (Master of Arts in Journalism, ciaprès : MAJ) de l'Académie de journalisme et des médias (ci-après : AJM) de
-la Faculté des sciences économiques de l'Université de Neuchâtel.
+s'inscrivent au Master of Arts en journalisme (Master of Arts in Journalism, ciaprès: MAJ) de l'Académie de journalisme et des médias (ci-après: AJM) de la
+Faculté des sciences économiques de l'Université de Neuchâtel.
 
 Objet
 
@@ -98,7 +98,7 @@ Le cas échéant, la commission convoque le candidat à un entretien.
 
 Art. 3bis5) 1Le MAJ est une formation professionnalisante au sens du décret
 du Grand Conseil concernant l’admission des candidats à des formations
-professionnalisantes à l’Université de Neuchâtel, du 27 mai 2008.
+professionnalisantes à l’Université de Neuchâtel, du 27 mai 20086).
 2
 
 Le nombre de candidats admis chaque année est déterminé par le rectorat
@@ -110,7 +110,7 @@ prestations
 d'études et calcul
 des crédits ECTS
 
-Art. 46) 1Toutes les prestations d'études sont exprimées en crédits ECTS
+Art. 47) 1Toutes les prestations d'études sont exprimées en crédits ECTS
 (European Credit Transfer System) et doivent être validées par l'un des modes
 d'évaluation prévus à l'article 10.
 2
@@ -143,7 +143,7 @@ Plan d'études et organisation
 Programme et
 durée d'études
 
-Art. 67) 1Le MAJ comporte 120 crédits ECTS répartis entre des cours,
+Art. 68) 1Le MAJ comporte 120 crédits ECTS répartis entre des cours,
 séminaires et ateliers rédactionnels, deux périodes de stages de huit semaines
 et un mémoire obligatoire.
 2
@@ -151,19 +151,22 @@ et un mémoire obligatoire.
 Il se déroule en principe sur quatre semestres. Lorsqu'il existe de justes
 motifs, le doyen peut, sur demande motivée et sur préavis de la commission
 d'admission et des stages, autoriser des études à temps partiel. Les modalités
-sont réglées dans un contrat pédagogique entre le décanat et l’étudiant
-concerné.
+
 5)
 6)
 7)
+8)
 
 2
 
 Introduit selon A du 28 avril 2009 (FO 2009 N° 33)
+RSN 416.101.6
 Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
 Teneur selon A du 24 mars 2011 (FO 2011 N° 28) avec effet au 20 septembre 2011
 
 416.331.3
+sont réglées dans un contrat pédagogique entre le décanat et l’étudiant
+concerné.
 3
 
 Sauf cas de force majeure, la durée maximale des études, y compris pour les
@@ -230,7 +233,6 @@ mobilité ne peut pas dépasser 30.
 
 Le décanat décide, sur préavis de la commission d'admission et des stages,
 des équivalences conformément aux conventions de mobilité existantes.
-
 3
 
 416.331.3
@@ -258,22 +260,20 @@ dénoncés au rectorat.
 Le plagiat est considéré comme un cas de fraude. Des sanctions
 supplémentaires allant jusqu’à l’exclusion du candidat du programme peuvent
 être proposées par la faculté et décidées par le rectorat (cf. art. 12 du
-règlement général de l'Université (RGU), du 10 septembre 19978)).
+règlement général de l'Université (RGU), du 10 septembre 19979)).
 Sessions
 d'examens et
 inscription aux
 sessions
 
-Art. 11 1Des sessions ordinaires d'examens sont organisées à la fin de
-chacun des semestres d'automne et de printemps; il est obligatoire de s’y
-inscrire pour obtenir la validation des crédits prévus par le plan d’études pour
-les enseignements du semestre précédant la session.
+Art. 1110) 1Des sessions ordinaires d'examens sont organisées à la fin de
+chacun des semestres d'automne et de printemps.
 2
 
-Une session de rattrapage est organisée selon les mêmes modalités avant le
-début du semestre d'automne pour les étudiants ayant échoué, ayant été
-absents pour de justes motifs ou s'étant retirés des examens ordinaires
-conformément à l'article 14.
+Une session de rattrapage est organisée, selon les modalités précisées dans
+les descriptifs de cours, avant le début du semestre d'automne pour les
+étudiants ayant échoué, ayant été absents pour de justes motifs ou s'étant
+retirés conformément à l'article 14.
 3
 
 Le décanat peut organiser des sessions extraordinaires.
@@ -281,11 +281,23 @@ Le décanat peut organiser des sessions extraordinaires.
 Inscription aux
 enseignements
 
-Art. 12 En début de semestre, selon les délais communiqués par la faculté,
-les étudiants doivent s’inscrire à chaque enseignement qu’ils veulent suivre.
+Art. 1211) 1En début de semestre, les étudiants ont l'obligation de s’inscrire à
+chaque enseignement qu’ils veulent suivre dans les délais prescrits par le
+calendrier académique.
+2
+
 Pour de justes motifs et sur demande écrite motivée, le doyen peut accorder
 une prolongation du délai.
+3L'inscription à un enseignement vaut inscription à l'évaluation correspondante
 
+lors de la session suivant immédiatement la fin de l'enseignement concerné.
+4
+
+La première inscription aux évaluations est automatique, conformément à
+l'alinéa 3 ci-dessus. Pour la deuxième inscription et les suivantes, l’étudiant
+doit s’inscrire lui-même soit à l’évaluation de la session de rattrapage suivante,
+soit à l’évaluation correspondant au semestre durant lequel le cours est à
+nouveau dispensé.
 Retrait de la
 session
 d'examens
@@ -298,6 +310,17 @@ premier jour de la session.
 
 L’inscription est alors caduque pour tous les examens non obligatoires de la
 session.
+9)
+
+RSN 416.101
+Teneur selon A du 4 juillet 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013
+11)
+Teneur selon A du 4 juillet 2013 (FO 2013 N° 35) avec effet au 17 septembre 2013
+10)
+
+4
+
+416.331.3
 Retrait avant le
 premier examen
 
@@ -310,14 +333,6 @@ du cas de justes motifs, accompagnée des justificatifs nécessaires.
 
 Le doyen décide dans les 3 jours, mais au plus tard la veille du premier
 examen de la personne concernée, si le retrait est admis ou non.
-
-8)
-
-4
-
-RSN 416.101
-
-416.331.3
 3
 
 Lorsque le retrait est admis, l'inscription à tous les examens de la session est
@@ -385,10 +400,14 @@ L’examen est évalué par un jury de deux membres au moins, dont la
 personne titulaire de l’enseignement concerné; en cas d'empêchement de
 cette dernière, le doyen désigne un remplaçant et peut faire appel à un
 membre du corps professoral d'une autre université.
+
+5
+
+416.331.3
 Conditions de
 réussite
 
-Art. 189) 1Une épreuve est considérée comme réussie si le candidat obtient
+Art. 1812) 1Une épreuve est considérée comme réussie si le candidat obtient
 une note égale ou supérieure à 4. Dans ce cas, la note et le nombre de crédits
 correspondant sont acquis.
 2
@@ -399,14 +418,6 @@ Abrogé
 
 Pour chaque épreuve dont les crédits ne sont pas acquis, le candidat a droit à
 une seconde et dernière tentative.
-9)
-
-Teneur selon A du 28 avril 2009 (FO 2009 N° 33) et A du 7 septembre 2012 (FO 2012 N° 51)
-avec effet au 18 septembre 2012
-
-5
-
-416.331.3
 4
 
 Dans le cas d’une note inférieure à 4 mais égale ou supérieure à 3, l’étudiant
@@ -432,7 +443,7 @@ Les crédits supplémentaires acquis, non requis pour l’obtention du titre, ne
 comptent pas pour le calcul de la moyenne
 Stages
 
-Art. 1910) 1Les étudiants doivent accomplir deux stages de huit semaines
+Art. 1913) 1Les étudiants doivent accomplir deux stages de huit semaines
 dans des entreprises de médias. Chacun des stages fait l’objet d’un contrat
 entre les partenaires.
 2
@@ -469,27 +480,27 @@ avoir échoué définitivement.
 
 Seuls les étudiants ayant préalablement obtenu tous les crédits de cours sont
 autorisés à présenter leur mémoire de recherche.
+12)
+
+Teneur selon A du 28 avril 2009 (FO 2009 N° 33) et A du 7 septembre 2012 (FO 2012 N° 51)
+avec effet au 18 septembre 2012
+13)
+Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) avec effet au 18 septembre 2012
+
+6
+
+416.331.3
 Procédure
 d’évaluation
 spéciale
 
-Art. 2111) 1A la fin de chaque session d'examens, le doyen organise une
+Art. 2114) 1A la fin de chaque session d'examens, le doyen organise une
 consultation afin d'apprécier, sur la base de l'ensemble des notes, les cas
 limites pour les personnes qui se trouvent en situation éliminatoire.
 2
 
 Le doyen convoque au besoin les membres du corps professoral concernés
 qui doivent se tenir à disposition.
-
-10)
-11)
-
-6
-
-Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) avec effet au 18 septembre 2012
-Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) avec effet au 18 septembre 2012
-
-416.331.3
 3
 
 Après consultation du jury de l'examen concerné, le décanat peut corriger le
@@ -532,7 +543,7 @@ c) qui a obtenu, à une évaluation, une note inférieure à 3.
 
 Echec définitif
 
-Art. 2512) Subit un échec définitif le candidat:
+Art. 2515) Subit un échec définitif le candidat:
 a) Abrogée
 b) qui a échoué deux fois à un enseignement obligatoire selon le plan
 d'études;
@@ -542,6 +553,15 @@ d’études maximale (art. 6);
 e) dont la moyenne pondérée par les crédits ECTS et calculée au centième
 sur l’ensemble de la formation est inférieure à 4.
 
+14)
+15)
+
+Teneur selon A du 7 septembre 2012 (FO 2012 N° 51) avec effet au 18 septembre 2012
+Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
+
+7
+
+416.331.3
 CHAPITRE 4
 Procédure et voies de recours
 Procédure
@@ -556,16 +576,7 @@ Les procès-verbaux d’examens valent décision dans tous les cas.
 3
 
 Au surplus, sont applicables les règles de procédure de la loi sur la procédure
-et la juridiction administratives (LPJA), du 27 juin 197913).
-12)
-13)
-
-Teneur selon A du 28 avril 2009 (FO 2009 N° 33)
-RSN 152.130
-
-7
-
-416.331.3
+et la juridiction administratives (LPJA), du 27 juin 197916).
 Voies de recours
 
 Art. 27 Les décisions prises en application du présent règlement peuvent
@@ -581,4 +592,8 @@ rectorat.
 
 Règlement ratifié par le rectorat le 16 janvier 2008.
 
+16)
+
 8
+
+RSN 152.130
