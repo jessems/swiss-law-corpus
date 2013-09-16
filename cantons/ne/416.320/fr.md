@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.320"
 title: "Règlement d’études et d’examens de la Faculté des sciences"
 lang: "fr"
-version: "2012-09-18"
-source: "https://www.lexfind.ch/tolv/54514/fr"
+version: "2013-09-17"
+source: "https://www.lexfind.ch/tolv/54516/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10242"
 format: "pdf"
 ---
@@ -18,7 +18,7 @@ Règlement
 d’études et d’examens de la Faculté des sciences
 
 Etat au
-18 septembre 2012
+17 septembre 2013
 
 Le Conseil de Faculté de la Faculté des sciences,
 vu les articles 36, alinéa 2 et 70, alinéa 2, de la loi sur l’Université (LU), du 5
@@ -37,9 +37,8 @@ Objet
 Article premier4) 1Le présent règlement fixe les objectifs généraux des
 études à la Faculté des sciences ainsi que les conditions et la procédure
 d’acquisition des différents grades et titres suivants:
-a) Baccalauréat universitaire ès sciences (Bachelor of Science) (ci-après
-Bachelor);
-b) Maîtrise universitaire ès sciences (Master of Science) (ci-après Master);
+a) Bachelor of Science (ci-après: Bachelor);
+b) Master of Science (ci-après: Master);
 c) Doctorat ès sciences dans une branche d’études.
 2
 
@@ -62,8 +61,13 @@ II s’applique à toutes les personnes qui sont candidates à l’obtention d�
 grade, titre ou d’une telle attestation et qui sont admises à l’Université de
 Neuchâtel, conformément à l’article 65 de la loi sur l’Université, du 5 novembre
 2002.
+3
 
-FO 2010 No 36
+Il s’applique également aux auditeurs et auditrices, dans la mesure où ces
+personnes demandent à se présenter à des évaluations.
+o
+
+FO 2010 N 36
 1)
 RSN 416.10
 2)
@@ -71,17 +75,15 @@ RSN 416.101
 3)
 RSN 416.182
 4)
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
+12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013
 5)
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
+12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013
 
 1
 
 416.320
-3
-
-Il s’applique également aux auditeurs et auditrices, dans la mesure où ces
-personnes demandent à se présenter à des évaluations.
 4
 
 Il s’applique également aux personnes qui suivent un cursus à temps partiel à
@@ -96,9 +98,9 @@ a) les conventions de mobilité qui régissent le statut des étudiants et
 supérieur, dans la mesure où elles dérogent au présent règlement;
 b) les conventions et règlements interuniversitaires relatifs à des titres
 communs, dans la mesure où ils dérogent au présent règlement;
-c) le règlement d’études et d’examens de la 1 ère année du Baccalauréat
-universitaire en médecine;
-d) le règlement d’études et d’examens de la 1 ère année du Baccalauréat
+c) le règlement d’études et d’examens de la 1ère année du Bachelor of
+Medicine;
+d) le règlement d’études et d’examens de la 1ère année du Baccalauréat
 universitaire en sciences pharmaceutiques;
 e) les conventions et règlements relatifs aux programmes doctoraux reconnus.
 Validation des
@@ -136,43 +138,51 @@ Les enseignements de Master peuvent être dispensés en anglais ou dans une
 des autres langues officielles suisses (allemand ou italien). Le cas échéant le
 plan d’études et les descriptifs le prévoient.
 
-CHAPITRE 2
-Baccalauréat universitaire ès sciences (Bachelor of science)
-Baccalauréat
-universitaire ès
-sciences
+CHAPITRE 28)
+Bachelor of Science
+Bachelor of
+Science
 
-Art. 5 1Le cursus de Baccalauréat universitaire ès sciences doit permettre à
-toute personne candidate d’acquérir une solide formation de base dans une ou
-plusieurs disciplines en sciences. Le Bachelor est en outre la condition d’accès
-au Master.
+Art. 59) 1Le cursus de Bachelor of Science doit permettre à toute personne
+candidate d’acquérir une solide formation de base dans une ou plusieurs
+disciplines en sciences. Le Bachelor est en outre la condition d’accès au
+Master.
 2
 
 La Faculté des sciences propose les cursus de Bachelor suivants:
 
-a) Baccalauréat universitaire ès sciences en biologie (Bachelor of Science in
-Biology);
-b) Baccalauréat universitaire ès sciences en mathématiques (Bachelor of
-Science in Mathematics);
+a) Bachelor of Science en biologie (Bachelor of Science in Biology);
+b) Bachelor of Science en mathématiques (Bachelor
+Mathematics);
 
+of
+
+Science in
+
+c) Bachelor of Science en biologie et ethnologie (Bachelor of Science in
+Biology and Ethnology);
 6)
 7)
+8)
+9)
 
 2
 
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013
+Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013
 
 416.320
-c) Baccalauréat universitaire ès sciences en biologie et ethnologie (Bachelor
-of Science in Biology and Ethnology);
-d) Baccalauréat universitaire ès sciences en sciences et sport (Bachelor of
-Science in Science and Sports).
+d) Bachelor of Science en sciences et sport (Bachelor of Science in Science
+and Sports);
+e) Bachelor of Science en systèmes naturels (Bachelor of Science in Natural
+Systems).
 3
 
-La Faculté des sciences propose une 1 ère année dans les cursus d’études
+La Faculté des sciences propose une 1ère année dans les cursus d’études
 suivants:
-a) Baccalauréat universitaire en médecine;
+a) Bachelor of Medicine;
 b) Baccalauréat universitaire en sciences pharmaceutiques.
 Conditions
 d’admission
@@ -183,7 +193,7 @@ l’Université de Neuchâtel peut être admise dans un cursus de Bachelor.
 Organisation des
 études
 
-Art. 78) 1Le Bachelor comporte 180 crédits ECTS et se déroule sur six
+Art. 710) 1Le Bachelor comporte 180 crédits ECTS et se déroule sur six
 semestres, selon un plan d’études établi par la Faculté.
 2
 
@@ -216,7 +226,7 @@ Conditions
 d’obtention du
 Bachelor
 
-Art. 99) Le titre de Bachelor est décerné à la personne qui remplit les
+Art. 911) Le titre de Bachelor est décerné à la personne qui remplit les
 conditions cumulatives suivantes:
 a) être immatriculée à l’Université de Neuchâtel et être inscrite à la Faculté des
 sciences dans le cursus de Bachelor considéré;
@@ -224,8 +234,8 @@ b) avoir été immatriculée au moins trois semestres à l’Université de Neuc
 c) avoir satisfait aux exigences prévues par le présent règlement et par le plan
 d’études du cursus de Bachelor considéré.
 
-8)
-9)
+10)
+11)
 
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
@@ -233,37 +243,33 @@ Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 3
 
 416.320
-CHAPITRE 3
-Maîtrise universitaire ès sciences (Master of Science)
-Maîtrise
-universitaire ès
-sciences (Master
-of Science)
+CHAPITRE 312)
+Master of Science
+Master of Science
 
-Art. 10 1Le cursus de Maîtrise universitaire ès sciences doit permettre à toute
-personne candidate d’approfondir ses connaissances dans au moins une
-discipline en sciences et acquérir ainsi les compétences nécessaires à une
-activité professionnelle.
+Art. 1013) 1Le cursus de Master of Science doit permettre à toute personne
+candidate d’approfondir ses connaissances dans au moins une discipline en
+sciences et acquérir ainsi les compétences nécessaires à une activité
+professionnelle.
 2
 
 La Faculté des sciences propose les cursus de Master suivants:
 
-a) Maîtrise universitaire ès sciences en biologie des parasites et écoéthologie
-(Master of Science in Biology of Parasites and behavioural Ecology);
-b) Maîtrise universitaire ès sciences en physiologie et écologie des plantes
-(Master of Science in Plant Ecology and Physiology);
-c) Maîtrise universitaire ès sciences en mathématiques (Master of Science in
-Mathematics);
-d) Maîtrise universitaire ès sciences en informatique (commun dans le cadre
-de BENEFRI) (Master of Science in Computer Science);
-e) Maîtrise universitaire ès sciences en hydrogéologie et géothermie (Master
-of Science in Hydrogeology and Geothermics);
+a) Master of Science en biologie des parasites et écoéthologie (Master of
+Science in Biology of Parasites and behavioural Ecology);
+b) Master of Science en physiologie et écologie des plantes (Master of
+Science in Plant Ecology and Physiology);
+c) Master of Science en mathématiques (Master of Science in Mathematics);
+d) Master of Science en informatique (commun dans le cadre de BENEFRI)
+(Master of Science in Computer Science);
+e) Master of Science en hydrogéologie et géothermie (Master of Science in
+Hydrogeology and Geothermics);
 f) Maîtrise universitaire ès sciences en biogéosciences (commun avec
 l’Université de Lausanne) (Master of Science in Biogeosciences).
 Conditions
 d’admission
 
-Art. 1110) 1Sont admissibles dans un cursus de Master, les personnes
+Art. 1114) 1Sont admissibles dans un cursus de Master, les personnes
 titulaires d’un Bachelor dans la même branche d’études délivré par une Haute
 école universitaire suisse ou d’un titre jugé équivalent.
 2
@@ -275,7 +281,7 @@ personne concernée et le décanat.
 Organisation des
 cursus d’études
 
-Art. 1211) 1Le Master peut comporter 90 ou 120 crédits ECTS et se déroule
+Art. 1215) 1Le Master peut comporter 90 ou 120 crédits ECTS et se déroule
 sur trois ou quatre semestres, selon un plan d’études établi par la Faculté.
 2
 
@@ -290,19 +296,23 @@ partiel. Les modalités sont réglées dans un contrat pédagogique entre le
 décanat et la personne concernée.
 Travail de Master
 
-Art. 1312) 1Le travail de Master est un travail personnel de recherche qui est
+Art. 1316) 1Le travail de Master est un travail personnel de recherche qui est
 présenté à la fin des études de Master. Il est effectué sous la responsabilité
 d’un membre du corps professoral, à l’exception des chargés de cours et
 d’enseignement. Le sujet du travail de Master doit préalablement être agréé
 par le responsable ou la responsable.
-
-10)
-
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 12)
+
+Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013
+Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013
+14)
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-11)
+15)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+16)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
+12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013
+13)
 
 4
 
@@ -316,17 +326,17 @@ dans une autre langue, notamment en anglais, allemand ou italien.
 
 Le travail de Master doit être évalué par une note suffisante. S’il est évalué
 par une note insuffisante, il doit être refait et ne peut être compensé.
-4
+4Les
 
-Les modalités de validation du travail de Master pour chaque cursus sont
-précisées dans une directive ratifiée par le rectorat.
+modalités de validation du travail de Master pour chaque cursus sont
+précisées dans le descriptif des cours en ligne.
 Conditions
 d’obtention du
 Master
 
 Art. 14 Le titre de Master est décerné à la personne qui remplit les conditions
 cumulatives suivantes:
-a) Être immatriculée à l’Université de Neuchâtel et inscrite à la Faculté des
+a) Etre immatriculée à l’Université de Neuchâtel et inscrite à la Faculté des
 sciences dans le cursus de Master considéré;
 b) Avoir été immatriculée au moins deux semestres à l’Université de
 Neuchâtel;
@@ -336,13 +346,13 @@ de Master jugé suffisant.
 
 CHAPITRE 4
 Dispositions communes aux études de Bachelor et de Master
-Section 1 : Plan d’études, mode d’évaluation, acquisition de crédits
+Section 1: Plan d’études, mode d’évaluation, acquisition de crédits
 ECTS et inscription aux enseignements
 Plan d’études
 
-Art. 15 1Sur proposition des instituts concernés, le Conseil de Faculté adopte
-les plans d’études à la majorité des membres présents et les soumet pour
-approbation au rectorat.
+Art. 1517) 1Sur proposition des instituts concernés, le Conseil de Faculté
+adopte les plans d’études à la majorité des membres présents et les soumet
+pour approbation au rectorat.
 2
 
 Les plans d’études précisent les conditions générales d’obtention du titre,
@@ -350,7 +360,7 @@ notamment en déterminant pour chaque cursus:
 a) Les enseignements et les modules pour chaque année d’études, avec leur
 dotation en heures d’enseignement et en crédits ECTS;
 b) La forme et les modalités d’examens ou les modes alternatifs d’évaluation
-des connaissances, ainsi que les conditions de validation des crédits ECTS.
+des connaissances.
 Plan d’études
 Art. 16 Les personnes qui suivent un cursus à temps partiel, inscrites dans
 individuel des
@@ -365,21 +375,26 @@ premier semestre d’études. Cette procédure s’applique par analogie aux
 modifications de plan d’études.
 Mode d’évaluation
 
-Art. 1713) 1En principe, chaque enseignement prévu par les plans d’études fait
+Art. 1718) 1En principe, chaque enseignement prévu par les plans d’études fait
 l’objet d’une évaluation sous forme d’un examen oral ou écrit ou d’un mode
 alternatif d’évaluation.
-2
 
-Les modes alternatifs d’évaluation ont lieu, en principe, en dehors de toute
-session d’examens, durant le semestre ou à la fin d’un cours bloc. Les dates et
-les modalités sont annoncées par écrit au début de l’enseignement concerné.
-13)
+17)
+18)
 
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012 et A du
+12 mars 2013 (FO 2013 N° 36) avec effet au 17 septembre 2013
 
 5
 
 416.320
+2
+
+Les modes alternatifs d’évaluation ont lieu, en principe, en dehors de toute
+session d’examens, durant le semestre ou à la fin d’un cours bloc. Les dates et
+les modalités sont précisées dans le descriptif de l’enseignement concerné en
+ligne.
 Acquisition et
 comptabilisation
 des crédits ECTS
@@ -390,7 +405,7 @@ pour cette prestation.
 
 Equivalences
 
-Art. 1914) 1La personne candidate à l’un des titres ou grades de la Faculté, qui
+Art. 1919) 1La personne candidate à l’un des titres ou grades de la Faculté, qui
 a effectué des prestations d’études auprès d’une autre Haute école ou un
 séjour de mobilité dans une autre université, peut demander les équivalences
 comprenant la note reçue pour les prestations d’études effectuées. Toutefois,
@@ -432,7 +447,7 @@ l’évaluation correspondante.
 L’inscription à un enseignement évalué par un mode alternatif d’évaluation
 vaut inscription à l’évaluation.
 
-Section 2 : Sessions d’examens, inscription aux évaluations, retrait et
+Section 2: Sessions d’examens, inscription aux évaluations, retrait et
 fraude
 Sessions
 d’examens
@@ -448,6 +463,14 @@ extraordinaires.
 Des dispositions spéciales d’organisation des examens peuvent être prévues.
 Elles tiennent compte, si nécessaire, des conditions particulières pouvant
 résulter de l’aspect interfacultaire ou interuniversitaire des études.
+
+19)
+
+6
+
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+
+416.320
 Inscription aux
 examens
 
@@ -457,13 +480,6 @@ valablement inscrite à l’enseignement et à l’examen.
 
 L’inscription aux examens se fait en ligne via le site internet de l’Université au
 moyen du système informatique ad hoc mis à disposition. Les délais
-14)
-
-6
-
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-
-416.320
 d’inscription sont fixés par le décanat et publiés sur le site internet de la
 Faculté au début de chaque année académique.
 3
@@ -530,16 +546,16 @@ tous les examens de la session non concernés par le retrait.
 
 Lorsque le retrait n'est pas admis et que la personne concernée ne se
 présente pas, sans motif impérieux, à un ou plusieurs examens, elle est
+
+7
+
+416.320
 réputée avoir échoué aux examens auxquels elle ne s'est pas présentée. Cela
 ne l'empêche pas de se présenter aux examens ultérieurs de la session.
 6
 
 Le présent article s’applique par analogie aux autres modes d’évaluation et à
 l’absence à une évaluation.
-
-7
-
-416.320
 Fraude
 
 Art. 26 1En cas de fraude à un examen, la personne candidate est réputée
@@ -568,7 +584,7 @@ ainsi que de collaborateurs ou collaboratrices de l'enseignement et de la
 recherche.
 Jury
 
-Art. 2815) 1Le jury des épreuves orales et écrites est composé de deux
+Art. 2820) 1Le jury des épreuves orales et écrites est composé de deux
 membres au moins, dont le responsable de l'enseignement. Si l’examen porte
 sur des enseignements donnés par plusieurs enseignants ou enseignantes,
 chacun ou chacune d'eux doit faire partie du jury.
@@ -583,7 +599,7 @@ désigne un remplaçant ou une remplaçante.
 Résultat des
 évaluations
 
-Art. 2916) 1Chaque évaluation est en principe appréciée par une note dont
+Art. 2921) 1Chaque évaluation est en principe appréciée par une note dont
 l’échelle va de 1 (la plus mauvaise) à 6 (la meilleure). Une note inférieure à 4
 ou une appréciation «échec» représente une prestation insuffisante.
 2Seule la fraction 0,5 est admise.
@@ -599,6 +615,15 @@ supérieure ou égale à 3, elle est acquise conditionnellement. Pour être vali
 elle doit être compensée par les notes des autres évaluations du module de
 façon à ce que la moyenne du module soit de 4 au moins (moyenne pondérée
 par le nombre de crédits ECTS).
+20)
+21)
+
+8
+
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+
+416.320
 5Une
 
 évaluation dont la note est inférieure à 3 ou dont l’appréciation est
@@ -608,15 +633,6 @@ repassée.
 
 évaluation est répétée, seule la dernière note ou appréciation
 obtenue est prise en compte.
-15)
-16)
-
-8
-
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-
-416.320
 7Le même enseignement ne peut pas faire l’objet d’une évaluation plus de trois
 
 fois pour un bachelor et plus de deux fois pour un master ou pour l’acquisition
@@ -626,7 +642,7 @@ Procédure
 d’évaluation
 spéciale
 
-Art. 3017) 1A la fin de chaque session d’examens, le décanat organise une
+Art. 3022) 1A la fin de chaque session d’examens, le décanat organise une
 consultation afin d’apprécier, sur la base de l’ensemble des notes, les cas
 limites pour les personnes qui se trouvent en situation éliminatoire.
 2Le décanat convoque au besoin les membres du corps professoral concernés
@@ -638,12 +654,12 @@ résultat en faveur de l’étudiant ou l’étudiante.
 4Les membres du corps professoral n'ont aucune compétence pour modifier de
 
 leur propre chef les notes décernées.
-Art. 31 et 3218)
+Art. 31 et 3223)
+24)
+
 Art. 33
 Calcul de la
 moyenne générale 2
-
-19)
 
 1
 
@@ -658,7 +674,7 @@ Les notes et crédits ECTS supplémentaires acquis qui ne sont pas requis
 pour l’obtention du titre ne comptent pas dans le calcul de la moyenne.
 Echec simple
 
-Art. 3420) Est en situation d’échec, la personne candidate qui:
+Art. 3425) Est en situation d’échec, la personne candidate qui:
 a) sans dérogation du doyen ou de la doyenne ne se présente pas à une
 évaluation à laquelle elle était inscrite, sous réserve des dispositions de
 l’article 23;
@@ -669,29 +685,29 @@ d) se rend coupable de fraude ou de plagiat au sens de l’article 26.
 
 Echec définitif
 
-Art. 3521) 1Est en situation d’échec définitif, l’étudiant ou l’étudiante en cursus
+Art. 3526) 1Est en situation d’échec définitif, l’étudiant ou l’étudiante en cursus
 de Bachelor qui:
 a) lors de son troisième et ultime essai, obtient une note éliminatoire ou une
-appréciation « échec » à une évaluation d’un enseignement obligatoire;
-b) après avoir épuisé toutes les possibilités de tentatives, obtient une moyenne
-insuffisante à un module;
-c) dépasse la durée maximale pour la passation des examens au sens de
-l’article 8, alinéa 3;
-17)
+appréciation «échec» à une évaluation d’un enseignement obligatoire;
+22)
 
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 Abrogés par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-19)
+24)
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-20)
+25)
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-21)
+26)
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-18)
+23)
 
 9
 
 416.320
+b) après avoir épuisé toutes les possibilités de tentatives, obtient une moyenne
+insuffisante à un module;
+c) dépasse la durée maximale pour la passation des examens au sens de
+l’article 8, alinéa 3;
 d) dépasse la durée maximale pour le cursus suivi, au sens de l’article 7,
 alinéa 2.
 2
@@ -731,7 +747,7 @@ insuffisante (ou appréciation «échec») pour le cursus de Master, et ce
 indépendamment du fait que la note ait été repassée ou compensée.
 Remise du titre
 
-Art. 3822) 1Une fois que la personne candidate a rempli toutes les conditions
+Art. 3827) 1Une fois que la personne candidate a rempli toutes les conditions
 de réussite du titre, le titre correspondant lui est conféré.
 2En
 
@@ -748,22 +764,19 @@ Art. 39 Les études de doctorat doivent permettre à toute personne candidate
 de démontrer sa capacité à mener de manière autonome des recherches
 scientifiques étendues et approfondies.
 
-Conditions
-d’admission
-
-Art. 4023) 1Sont admissibles en filière de doctorat, les personnes titulaires
-d’un Master d’une Haute école universitaire soumise au système de Bologne
-dans une des branches enseignée à la Faculté ou d’un titre jugé équivalent.
-
-22)
-23)
+27)
 
 10
 
 Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
 
 416.320
+Conditions
+d’admission
+
+Art. 4028) 1Sont admissibles en filière de doctorat, les personnes titulaires
+d’un Master d’une Haute école universitaire soumise au système de Bologne
+dans une des branches enseignée à la Faculté ou d’un titre jugé équivalent.
 Dans tous les cas, une demande de reconnaissance de titre doit être faite au
 décanat au moment de l’immatriculation.
 2
@@ -781,7 +794,7 @@ Abrogé.
 Procédure
 d’admission
 
-Art. 40bis24) 1La personne candidate s’immatricule à l’Université en règle
+Art. 40bis29) 1La personne candidate s’immatricule à l’Université en règle
 générale dès le début de ses démarches. Le dossier d’immatriculation
 comprend, en plus du formulaire de demande d’immatriculation, une lettre
 d’acceptation et un préavis de reconnaissance de titre signés par le directeur
@@ -807,7 +820,7 @@ présent règlement et fait l’objet d’un contrat pédagogique qui fixe une
 Direction de la
 thèse
 
-Art. 4125) 1Le directeur ou la directrice ou le co-directeur ou la co-directrice de
+Art. 4130) 1Le directeur ou la directrice ou le co-directeur ou la co-directrice de
 la thèse doit être choisi parmi les professeurs et professeures ordinaires, les
 professeurs et professeures extraordinaires, les professeurs assistants et
 professeures assistantes, les directeurs ou directrices de recherche de
@@ -824,6 +837,18 @@ précise, le décanat peut autoriser des personnes n’appartenant pas à l’un
 catégories décrites aux alinéas 1 et 2 à diriger ou co-diriger une thèse. La
 demande doit être faite au décanat avant que la personne candidate ne
 dépose sa demande d’immatriculation.
+
+28)
+
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Introduit par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+30)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+29)
+
+11
+
+416.320
 Langue de la
 thèse
 
@@ -832,17 +857,8 @@ entre la personne candidate et le directeur ou la directrice de thèse, elle peu
 être rédigée dans l’une des autres langues officielles suisses (allemand ou
 italien) ou en anglais.
 
-24)
-25)
-
-Introduit par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-
-11
-
-416.320
 Approbation du
-Art. 42bis26) 1Le directeur ou la directrice de thèse remet le projet de thèse, le
+Art. 42bis31) 1Le directeur ou la directrice de thèse remet le projet de thèse, le
 projet de thèse et curriculum vitae et soumet la composition du jury de thèse au Conseil des
 désignation du jury
 professeurs pour approbation.
@@ -861,7 +877,7 @@ Remise du
 manuscrit et thèse
 par article
 
-Art. 4327) 1La personne candidate remet le manuscrit de thèse au directeur ou
+Art. 4332) 1La personne candidate remet le manuscrit de thèse au directeur ou
 à la directrice de thèse. Ce manuscrit peut comprendre des publications faites
 ou en cours. Le cas échéant, les droits de republication dans la thèse doivent
 être acquis.
@@ -875,7 +891,7 @@ contenir un chapitre de synthèse.
 Convocation du
 jury
 
-Art. 4428) 1Le doctorant ou la doctorante remet un exemplaire de sa thèse au
+Art. 4433) 1Le doctorant ou la doctorante remet un exemplaire de sa thèse au
 directeur ou à la directrice qui, s’il ou elle juge la thèse recevable, invite le
 doctorant ou la doctorante à en soumettre un exemplaire aux autres membres
 du jury au minimum trois semaines avant la soutenance.
@@ -897,8 +913,20 @@ c) travail inacceptable.
 Si un rapporteur ou une rapporteure juge le manuscrit inacceptable, ce qui
 correspond à un échec, le jury peut ajourner la soutenance. Il en informe le
 décanat.
+
+31)
+
+Introduit par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+33)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+32)
+
+12
+
+416.320
 Soutenance de
-Art. 4529) 1La soutenance de thèse consiste en un examen oral d'au moins
+Art. 4534) 1La soutenance de thèse consiste en un examen oral d'au moins
 thèse, manuscrit et
 une heure, partant du manuscrit et s'étendant au domaine de travail de la
 présentation
@@ -907,20 +935,6 @@ publique
 
 ou par un membre interne du jury et se déroule en présence de trois membres
 du jury au moins.
-
-26)
-
-Introduit par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-28)
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-29)
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-27)
-
-12
-
-416.320
 2Avec
 
 l'approbation du décanat, le doyen ou la doyenne peut autoriser un
@@ -955,7 +969,7 @@ mention « réussie », alors elle est en échec définitif.
 Présentation
 publique
 
-Art. 45bis30) 1Sur proposition du directeur ou de la directrice de thèse, le
+Art. 45bis35) 1Sur proposition du directeur ou de la directrice de thèse, le
 doyen ou la doyenne fixe la date de la présentation publique, présidée par luimême ou par un membre du décanat.
 2
 
@@ -964,42 +978,44 @@ soutenance au décanat. La remise doit être effectuée au plus tôt deux
 semaines après la soutenance et au plus tard six mois après la soutenance.
 Imprimatur
 
-Art. 4631) L'imprimatur est accordé par le doyen ou la doyenne sur préavis du
+Art. 4636) L'imprimatur est accordé par le doyen ou la doyenne sur préavis du
 directeur ou de la directrice de thèse. L'imprimatur doit apparaître sur chaque
 exemplaire de la thèse.
 
 Forme et nombre
 d’exemplaires
 
-Art. 4732) 1La forme et le nombre d’exemplaires requis sont réglés par les
+Art. 4737) 1La forme et le nombre d’exemplaires requis sont réglés par les
 dispositions en vigueur édictées par le service des bibliothèques.
 2Abrogé.
 3Abrogé.
+
+34)
+
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+Introduit par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+36)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+37)
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+35)
+
+13
+
+416.320
 4
 
 Un exemplaire au moins du manuscrit corrigé doit être remis par la personne
 candidate à l'institut dont il dépend.
-Titre de docteur ès Art. 4833)
+Titre de docteur ès Art. 4838)
 sciences
 
 Lorsque la soutenance de thèse est réussie, le doyen ou la
 doyenne délivre, sur demande, une attestation à la personne candidate. Le
 titre de docteur ès sciences est décerné par l'Université de Neuchâtel. Il n'est
-30)
-
-Introduit par A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-32)
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-33)
-Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
-31)
-
-13
-
-416.320
 pas conféré avant le dépôt des exemplaires requis par les règles en vigueur.
 Le titre de docteur porte la date de la soutenance de thèse.
+
 Doctorat en
 cotutelle
 
@@ -1045,7 +1061,7 @@ loi sur l'Université, du 5 novembre 2002.
 2La
 
 loi sur la procédure et la juridiction administratives (LPJA), du 27 juin
-197934), est applicable.
+197939), est applicable.
 
 CHAPITRE 8
 Dispositions finales et transitoires
@@ -1055,24 +1071,23 @@ finales
 Art. 54 1Le présent règlement entre en vigueur le 21 septembre 2010 et est
 applicable à toutes les personnes immatriculées en Faculté des sciences au
 moment de son entrée en vigueur.
+38)
+39)
+
+14
+
+Teneur selon A du 29 mai 2012 (FO 2012 N° 36) avec effet au 18 septembre 2012
+RSN 152.130
+
+416.320
 2
 
 Il abroge dès son entrée en vigueur le règlement d’études et d’examens de la
-Faculté des sciences, du 22 juin 200435).
+Faculté des sciences, du 22 juin 200440).
 3
 
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
-
-34)
-35)
-
-14
-
-RSN 152.130
-FO 2004 N° 78
-
-416.320
 Dispositions
 transitoires
 
@@ -1085,15 +1100,17 @@ c) Baccalauréat universitaire ès sciences en micro et nanosciences;
 d) Baccalauréat universitaire ès sciences en sciences de la Terre (BENEFRI);
 e) Baccalauréat universitaire ès sciences en physique.
 
-Disposition transitoire à la modification du 29 mai 201236)
+Disposition transitoire à la modification du 29 mai 201241)
 Les dispositions des articles 29, alinéa 7 et 35 alinéa 2, lettres a) et b) ne
 s’appliquent qu’aux étudiantes et étudiants qui débutent leur cursus de Master
 à la rentrée académique 2012-2013.
 
 Règlement ratifié par le rectorat, le 5 juillet 2010.
 
-36)
+40)
+41)
 
+FO 2004 N° 78
 FO 2012 N°36
 
 15
