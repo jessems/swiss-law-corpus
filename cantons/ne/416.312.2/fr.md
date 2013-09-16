@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "416.312.2"
 title: "Règlement d’études et d’examens du Master of Arts en logopédie (Master of Arts in Speech and Language Therapy)"
 lang: "fr"
-version: "2012-10-01"
-source: "https://www.lexfind.ch/tolv/63363/fr"
+version: "2013-09-17"
+source: "https://www.lexfind.ch/tolv/63365/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12075"
 format: "pdf"
 ---
@@ -17,6 +17,9 @@ décembre
 Règlement
 d’études et d’examens du Master of Arts en logopédie
 (Master of Arts in Speech and Language Therapy)
+
+Etat au
+17 septembre 2013
 
 Le Conseil de faculté de la Faculté des lettres et sciences humaines,
 vu les articles 36, alinéa 2 et 70, alinéa 2 de la loi sur l’Université, du 5
