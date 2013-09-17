@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2013-07-03"
-source: "https://www.lexfind.ch/tolv/174875/fr"
+version: "2013-09-18"
+source: "https://www.lexfind.ch/tolv/174876/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -19,6 +19,7 @@ du 7 juillet 1993
 (Entrée en vigueur : 15 juillet 1993)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève
+vu la loi sur l’instruction publique, du 6 novembre 1940, (27)
 arrête :
 
 Chapitre I Objectifs de l’enseignement primaire
@@ -199,8 +200,8 @@ Art. 13(11) Statut et cahier des charges
 Les dispositions relatives aux droits et devoirs du corps enseignant figurent dans le règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne
 relevant pas des hautes écoles, du 12 juin 2002.
 [Art. 14, 14A] (26)
-[Art. 15] (21)
 
+[Art. 15] (21)
 Art. 16 Réintégration
 1 Les membres du corps enseignant qui étaient au bénéfice d’un arrêté de nomination ou, le cas échéant, d’un arrêté de stabilisation, et qui ont démissionné, peuvent être réintégrés
 dans leurs fonctions, dans la limite des postes disponibles.(8)
@@ -277,11 +278,13 @@ Art. 24 Désignation de l’école à fréquenter
 qu’une organisation rationnelle des classes le permette.(21)
 3 Lorsque les élèves d’une commune ou d’un quartier sont en nombre insuffisant ou lorsqu’ils sont trop nombreux pour l’organisation rationnelle de l’enseignement, les directions
 d’établissement peuvent les inscrire dans une autre école.(21)
-Art. 25(22) Classes prescrites
-1 Lorsque le bon déroulement de la scolarité de l'élève et/ou le bon fonctionnement de la classe ou de l'établissement le commande, la direction générale de l'enseignement primaire
-peut placer l'élève dans une autre classe ou un autre établissement scolaire.
-2 Les parents doivent être entendus au préalable.
+Art. 25(27) Classes prescrites
+1 Lorsque le bon déroulement de la scolarité de l'élève et/ou le bon fonctionnement de la classe le commande, la directrice ou le directeur d'établissement scolaire peut placer l'élève
+dans une autre classe.
 
+2 Lorsque le bon déroulement de la scolarité de l'élève et/ou le bon fonctionnement de l'établissement le commande, la direction générale de l'enseignement primaire peut placer l'élève
+dans un autre établissement scolaire.
+3 Les parents doivent être entendus au préalable.
 Art. 26(22) Elèves à besoins éducatifs particuliers ou handicapés
 1 Lorsque l'école pressent chez un élève un besoin susceptible de faire l’objet d’une mesure individuelle en pédagogie spécialisée, elle le signale aux représentants légaux et leur
 propose sa collaboration pour le dépôt d'une demande auprès du secrétariat à la pédagogie spécialisée.
@@ -361,10 +364,10 @@ Associations représentatives de parents d'élèves(12)
 d'intérêt général concernant l'enseignement et la vie de l'établissement scolaire. Réciproquement, l'association de parents d'élèves peut exprimer son avis et demander des
 informations de même nature. (12)
 7 Au niveau cantonal, l’association faîtière est informée et consultée par la direction générale de l’enseignement primaire sur des questions d’intérêt général concernant l’enseignement
+
 et la vie de l’école publique genevoise. Réciproquement, l’association faîtière peut exprimer son avis et demander des informations de même nature.(9)
 
 Section 8(18) Discipline et sanctions
-
 Art. 38(18) Discipline
 1 L'élève qui, dans le cadre scolaire ou lors d'activités organisées par ou placées sous la responsabilité de l'établissement, enfreint les lois ou les règlements ou ne se conforme pas
 aux instructions des membres du personnel de l'établissement ou d'une autorité scolaire, soit intentionnellement, soit par négligence, commet une faute disciplinaire.
@@ -442,48 +445,53 @@ b) a atteint les connaissances et compétences requises;
 c) a presque atteint les connaissances et compétences requises;
 d) n'a pas atteint les connaissances et compétences requises. (21)
 6 Le bilan certificatif indique également les résultats aux épreuves cantonales. (21)
-Art. 42(10) Modalités d’évaluation au cycle moyen
-1 Dès la 5 e année primaire, l'évaluation des travaux de l'élève, les évaluations trimestrielles de ses apprentissages ainsi que le bilan certificatif de fin d'année font l'objet de notes allant
-de 6 (maximum) à 1 (minimum) pour les disciplines notées et d’appréciations pour les autres.(21)
-2 La note ou l'appréciation indique le niveau d'acquisition des connaissances et des compétences définies dans le plan d'études romand. (24)
-3 Dans les disciplines évaluées au moyen d'une note, le niveau d'acquisition des connaissances et des compétences requis est communiqué au moyen de l'échelle suivante :
-Atteint avec grande aisance : 6
+Art. 42(27) Disciplines évaluées et modalités d'évaluation au cycle moyen
+Evaluation certificative
 
-Atteint avec aisance :
+1 L'évaluation du niveau d'acquisition des connaissances et des compétences scolaires est réalisée sur la base des travaux exécutés en classe, des interrogations écrites ou orales,
+des travaux personnels ou de la contribution effective de l'élève à des travaux de groupe.
+2 Dans l'évaluation du travail, il peut être tenu compte de la situation particulière de l'élève, telle que la santé, la langue maternelle ou un contexte exceptionnel, sous la responsabilité
 
-5
+de la directrice ou du directeur d'établissement scolaire.
+3 L'évaluation concerne les disciplines suivantes :
+a) français I (compréhension de l'écrit, production de l'écrit, compréhension de l'oral, production de l'oral);
+b) français II (grammaire, conjugaison, vocabulaire, orthographe);
+c) allemand;
+d) mathématiques;
+e) sciences de la nature;
+f) sciences humaines et sociales (histoire, géographie, citoyenneté);
+g) musique;
+h) activités créatrices et manuelles – arts visuels;
+i) éducation physique.
+4 L'évaluation des apprentissages de l'élève dans les disciplines fait l'objet, selon la discipline, d'appréciations ou de notes.
+Disciplines non notées
 
-Atteint :
-
-4
-
-Presque atteint :
-
-3
-
-Pas atteint :
-
-2
-
-Pas du tout atteint :
-
-1
-
-La note de 4 correspond au niveau d'acquisition requis pour être promu. (24)
-4 La note des évaluations trimestrielles du travail de l'élève résulte de la moyenne arrondie à la demi-note de ses résultats aux travaux.
-5 En fin d'année, les disciplines évaluées par des notes font l'objet d'une note certificative annuelle, obtenue par la moyenne des 3 trimestres, arrondie au dixième.
-6 Les résultats aux épreuves cantonales sont intégrés à la moyenne du 3 e trimestre.
-7 Il n'y a pas de moyenne générale.
+5 Les appréciations suivantes sont utilisées pour les travaux de l'élève et le bilan annuel de l'élève, dans les disciplines qui ne sont pas notées :
+a) a atteint avec aisance le niveau de connaissances et de compétences requis;
+b) a atteint le niveau de connaissances et de compétences requis;
+c) a presque atteint le niveau de connaissances et de compétences requis;
+d) n'a pas atteint le niveau de connaissances et de compétences requis.
 Disciplines notées
 
-8 Dès la 5 e année primaire, les disciplines suivantes font l'objet de notes durant le trimestre : français I (production orale et écrite, lecture et compréhension orale), français II
-(grammaire, conjugaison, vocabulaire, orthographe) et mathématiques, auxquelles s'ajoutent l'allemand, dès la 6e année primaire, puis les sciences de la nature dès la 7 e année
-primaire et enfin les sciences humaines et sociales dès la 8e année primaire. (21)
-9 Les autres disciplines font l'objet d’appréciationsune fois par année, en lien avec les connaissances et compétences requises. (21)
+6 Les disciplines suivantes font l'objet de notes durant le trimestre :
+a) français I;
+b) français II;
+c) mathématiques;
+d) allemand, dès la 6 e année primaire;
+e) sciences de la nature, dès la 7 e année primaire;
+f) sciences humaines et sociales, dès la 8 e année primaire.
+7 Les notes s'inscrivent sur une échelle allant de 6 (maximum) à 1,5 (minimum). La note 1 est réservée à un travail sans réponse.
+8 La note de 4,0 correspond au niveau d'acquisition requis pour être promu.
+9 Pour les notes attribuées aux travaux des élèves, une précision supérieure à la fraction ½ n'est pas autorisée.
+10 La note des évaluations trimestrielles du travail de l'élève résulte de la moyenne arrondie au dixième de ses résultats aux travaux.
+11 En 6 e et 8 e année primaire, les résultats aux épreuves cantonales sont intégrés à la note du 3 e trimestre.
 Bilan certificatif annuel
 
-10 Le bilan certificatif annuel indique la moyenne annuelle de l'élève dans chacune des disciplines notées, les appréciations dans les autres disciplines, et les résultats aux épreuves
-cantonales.(21)
+12 Le bilan certificatif annuel indique la moyenne annuelle de l'élève dans chacune des disciplines notées, les appréciations dans les autres disciplines, et les résultats aux épreuves
+cantonales.
+13 La moyenne annuelle de l'élève dans les disciplines notées est obtenue par la moyenne des 3 trimestres, arrondie au dixième.
+14 Il n'y a pas de moyenne générale.
+15 Le bilan certificatif annuel dans les disciplines faisant l'objet d'appréciations est établi sur la base des travaux de l'élève.
 Art. 43(21) Epreuves cantonales
 Des épreuves cantonales sont organisées par le département à la fin de la 4 e année, de la 6 e année et de la 8 e année primaire. Ces épreuves cantonales portent au moins sur les
 disciplines suivantes : français I et II et mathématiques, auxquelles s'ajoute l'allemand en 6e et en 8 e primaire.
@@ -531,6 +539,7 @@ Section 6(21) Promotion, promotion par tolérance, admission par dérogation, re
 Art. 50(21) De la 3 e à la 4 e année primaire et de la 4 e à la 5 e année primaire
 1 A la fin de la 3 e année primaire, les élèves qui ont une appréciation de progression « peu satisfaisante » en français et/ou en mathématiques sont admis dans l'année suivante avec
 des mesures d'accompagnement. Sur la base du bilan pédagogique de l'enseignante ou l'enseignant, de la consultation des parents et d'une évaluation pédagogique complémentaire,
+
 une décision de redoublement peut être prononcée par la directrice ou le directeur.
 2 A la fin du cycle élémentaire, les élèves ayant atteint le niveau des connaissances et des compétences requis en français et en mathématiques sont promus en 5 e année primaire.
 3 Lorsque l'élève a presque atteint ce niveau dans l'une de ces disciplines, il est promu par tolérance en 5 e année primaire. Cette promotion est obligatoirement assortie de mesures
@@ -545,7 +554,6 @@ Art. 51(21) D’une année scolaire à l'autre, de la 5 e à la 8 e année prima
 l’année suivante.
 2 Lorsque l'élève n'a pas obtenu 4,0, mais au moins 3,0 de moyenne annuelle dans une ou plusieurs des disciplines évaluées certificativement, il est promu par tolérance à l’année
 suivante. Sa promotion estobligatoirement assortie de mesures d'accompagnement. Ces mesures sont prises par la directrice ou le directeur d'établissement scolaire, en accord avec
-
 les enseignantes et les enseignants intervenant auprès de l'élève et après consultation des parents. Mention est faite dans le bulletin scolaire de la promotion par tolérance avec
 mesures d'accompagnement.
 3 Lorsque l'élève n'a pas obtenu 3,0 de moyenne annuelle dans l'une des disciplines évaluées certificativement, la directrice ou le directeur d'établissement scolaire décide, après
@@ -557,11 +565,13 @@ Art. 52(10) Redoublement
 primaire de l'élève. En cas de nouvelle insuffisance en fin d'année, des mesures particulières doivent alors être mises en place.
 2 La décision de redoublement d'une année est prononcée par la directrice ou le directeur d'établissement scolaire. (12) Elle est fondée sur :
 a) le bilan certificatif de fin d'année, pour les élèves de la 4 e à la 8 e année primaire; (21)
-b) le résultat aux épreuves cantonales pour les élèves de 4 e , 6 e et 8 e primaire; (21)
+b) le résultat aux épreuves cantonales pour les élèves de 4 e , 6 e et 8 e année primaire; (27)
 c) le bilan pédagogique de l'enseignante ou de l'enseignant titulaire de classe, incluant le dossier d'évaluation, et assorti de son préavis ainsi que celui de l'équipe enseignante;
 d) l'issue de la consultation des parents;
 e) si nécessaire, une évaluation pédagogique complémentaire de l'élève concerné. (12)
-3 Le programme et les conditions d'apprentissage pendant le redoublement sont définis en référence aux objectifs et en fonction des besoins de l'élève et de son développement.
+3 Le redoublement d'un élève est exclu si celui-ci satisfait aux conditions de promotion ou de promotion par tolérance, conformément à l'article 51, alinéas 1 et 2, du présent règlement,
+ou s'il répond aux conditions d'admission au cycle d'orientation, conformément au règlement du cycle d'orientation, du 9 juin 2010.(27)
+4 Le programme et les conditions d'apprentissage pendant le redoublement sont définis en référence aux objectifs et en fonction des besoins de l'élève et de son développement. (27)
 Art. 53(10) Passage au cycle d'orientation
 1 L'élève qui a obtenu une note au moins égale à 3,0 de moyenne annuelle dans les disciplines français I (production orale et écrite, lecture et compréhension orale), français II
 (grammaire, vocabulaire, conjugaison, orthographe) et mathématiques passe au cycle d'orientation. Il est admis dans l'un des 3 regroupements dont il remplit les conditions définies par
@@ -609,7 +619,9 @@ Art. 59B(18) Recours à la chambre administrative de la Cour de justice (20)
 d'un recours à la chambre administrative de la Cour de justice. Le délai de recours est de 30 jours pour les décisions finales et de 10 jours pour les décisions incidentes.(21)
 2 L’article 59A, alinéa 4, est applicable.
 
-Chapitre VIII(21) Prestations des services de l’office de l'enfance et de la jeunesse(25) et de l'office médicopédagogique
+Chapitre VIII(21) Prestations des services de l’office de l'enfance et de la jeunesse(25) et de l'office médico-
+
+pédagogique
 Art. 60(21) Signalement
 1 Le corps enseignant signale au service de l’office de l'enfance et de la jeunesse (25) compétent ou à l'office médico-pédagogique un élève dont les difficultés familiales, sociales ou
 médicales ne peuvent être résolues dans le cadre scolaire.
@@ -624,7 +636,6 @@ instances pour les enfants souffrant de difficultés sur le plan familial ou soc
 2 Après examen de la situation, il prend les dispositions qui s’imposent, offre un appui éducatif ou demande au Tribunal tutélaire (2) de prononcer une mesure adéquate.
 3 La directrice ou le directeur d'établissement scolaire et le corps enseignant collaborent avec le service de protection des mineurs dans les situations où l'élève fait l'objet d'un mandat
 tutélaire officiel, le service de protection des mineurs se substituant aux parents dans les cas de tutelle.(12)
-
 Art. 62(12)
 Art. 63(10) Service des loisirs éducatifs(25)
 1 Le service des loisirs éducatifs (25) organise les séjours prévus sur le temps scolaire en collaboration avec les enseignants et avec l'accord de la directrice ou du directeur
@@ -699,6 +710,7 @@ et de la jeunesse(25);
 Excursions scolaires
 
 g) elles allouent une subvention pour les excursions, camps et promenades scolaires. Dans un souci d’harmonisation, ces subventions sont proposées par la direction générale
+
 de l’enseignement primaire d’entente avec l’Association des communes genevoises;
 Restaurants scolaires
 
@@ -717,7 +729,6 @@ représentatives du personnel, les associations de parents et l'Association des 
 directement.(18)
 2 Au niveau de l'établissement scolaire, la directrice ou le directeur établit et précise les délégations de responsabilité ainsi que les directives complémentaires nécessaires en liaison
 avec le corps enseignant ou ses représentants.(12)
-
 Art. 74(21) Dispositions transitoires
 Modifications du 31 août 2011
 
@@ -819,3 +830,7 @@ l’enfance et de la jeunesse », « service de santé de l'enfance et de la jeu
 26.06.2013 03.07.2013
 n.t. : 75;
 a. : 14, 14A
+27. n. : cons., ( d. : 52/3 >> 52/4) 52/3;
+n.t. : 25, 42, 52/2b
+
+11.09.2013 18.09.2013
