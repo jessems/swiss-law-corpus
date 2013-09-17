@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 10.01"
 title: "Règlement d’application de la loi sur les forêts"
 lang: "fr"
-version: "2013-03-04"
-source: "https://www.lexfind.ch/tolv/175175/fr"
+version: "2013-09-18"
+source: "https://www.lexfind.ch/tolv/175176/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31396"
 format: "pdf"
 ---
@@ -265,13 +265,12 @@ d) pour les constructions destinées à l’exploitation forestière.
 2 Les modalités de l’attribution de ces crédits, telles les conditions, la durée, la restitution et les compétences sont fixées dans les directives concernant le fonds d’investissement
 forestier.
 
-Section 3 Indemnités
+Section 3(13) Indemnités et formation des apprentis
 Art. 45 Principes
 Lorsque le canton prescrit des mesures en vertu des articles 25, 42 et 43 de la loi, les propriétaires forestiers ont droit à des indemnités couvrant le 50% des frais engagés.
-Art. 46 Prestations de la direction générale (7)
-1 Lorsque des travaux présentent un intérêt didactique pour la formation professionnelle des apprentis forestiers-bûcherons, la direction générale (7) peut les effectuer, sans frais pour
-les propriétaires, dans la mesure de ses disponibilités.
-2 Dans le cas des coupes de bois, les produits de l’exploitation sont attribués à la direction générale (7).
+Art. 46(13) Formation professionnelle des apprentis forestiers-bûcherons
+1 La direction générale veille à maintenir durablement une capacité de formation des apprentis forestiers-bûcherons genevois dans les entreprises.
+2 Elle tient prioritairement compte de ce critère dans les marchés publics relatifs aux travaux d'exploitation et d'entretien des forêts propriétés de l'Etat.
 
 Chapitre VI Dispositions finales et transitoires
 Art. 47 Clause abrogatoire
@@ -312,12 +311,14 @@ R d'application de la loi sur les forêts
 03.09.2012
 07.11.2012
 04.03.2013
+11.09.2013
 
 11.06.2009
 18.05.2010
 03.09.2012
 14.11.2012
 04.03.2013
+18.09.2013
 
 Modifications :
 1. n.t. : 40/2
@@ -333,3 +334,4 @@ Modifications :
 10. n.t. : rectification selon 7C/1, B 2 05 (1/1, 16, 25/4)
 11. n.t. : Remplacement de « service de protection de l’air » par « service de l’air, du bruit et des rayonnements non ionisants » : 25/4
 12. n.t. : rectification selon 7C/1, B 2 05 (40/2)
+13. n.t. : section 3 du chap. V, 46
