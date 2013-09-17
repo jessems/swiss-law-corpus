@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 4 06.01"
 title: "Règlement d’application de la loi sur la pêche"
 lang: "fr"
-version: "2012-11-01"
-source: "https://www.lexfind.ch/tolv/175636/fr"
+version: "2013-09-18"
+source: "https://www.lexfind.ch/tolv/175637/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31441"
 format: "pdf"
 ---
@@ -24,8 +24,9 @@ arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Autorité compétente
-1 Le département de l’intérieur, de la mobilité et de l’environnement (10) (ci‑après : département) est chargé de l’application des dispositions de la loi sur la pêche, du 20 octobre 1994.
-2 Il délègue au service de la faune et de la pêche (5) (ci-après : service) la charge de l’application des dispositions du présent règlement.
+1 Le département de l’intérieur, de la mobilité et de l’environnement (ci‑après : département) est chargé de l’application des dispositions de la loi sur la pêche, du 20 octobre 1994, et du
+présent règlement.(11)
+2 Il agit par l'intermédiaire de la direction générale de la nature et du paysage à laquelle est rattaché le service de la faune et de la pêche (ci-après : service). (11)
 Art. 2 Champ d’application
 1 Le présent règlement s’applique aux cours d’eau, retenues et étangs du canton, publics et privés.
 2 Pour le lac Léman, ces dispositions ne s’appliquent que dans la mesure où elles ne sont pas contraires aux conventions internationales et intercantonales conclues.
@@ -91,8 +92,8 @@ l’article 2, alinéa 3, du présent règlement.
 Art. 12 Procédure de délégation
 1 Les conventions visées à l’article 7A de la loi sont élaborées par le département qui les soumet pour accord à la commission de la pêche.
 2 Le département fait paraître dans la Feuille d’avis officielle des avis visant à informer le public de la mise au concours, en vue de leur gestion, d’étangs destinés à la pêche, aménagés
-par l’Etat ou à sa demande, de certains secteurs de rivières ou d’installations d’élevage de poissons destinés au repeuplement.
 
+par l’Etat ou à sa demande, de certains secteurs de rivières ou d’installations d’élevage de poissons destinés au repeuplement.
 3 Un délai de 30 jours est imparti aux intéressés pour faire valoir leur candidature.
 4 Les candidatures doivent être adressées à la commission de la pêche, qui choisit le gestionnaire de l’objet.
 5 Il appartient au département d’approuver ce choix et d’envoyer au gestionnaire désigné, pour signature, la convention, qui est ensuite signée par le département et la commission de
@@ -405,11 +406,13 @@ R d’application de la loi sur la pêche
 01.12.2010
 27.06.2012
 03.09.2012
+11.09.2013
 
 18.05.2010
 01.12.2010
 01.11.2012
 03.09.2012
+18.09.2013
 
 a. ad 20/2a : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -428,3 +431,4 @@ a. : 23/1e (d. : 23/1f >> 23/1e)
 8. n.t. : 7/1
 9. n.t. : 9/2b
 10. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+11. n.t. : 1/1, 1/2
