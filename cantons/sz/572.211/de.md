@@ -1,99 +1,89 @@
 ---
 jurisdiction: "SZ"
 number: "572.211"
-title: "Vollzugsverordnung zur Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung"
+title: "Vollzugsverordnung zur Verordnung über die Einschränkung der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung"
 lang: "de"
-version: "2006-01-13"
-source: "https://www.lexfind.ch/tolv/81934/de"
+version: "2013-09-20"
+source: "https://www.lexfind.ch/tolv/81936/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16624"
 format: "pdf"
 ---
 
 572.211
 Vollzugsverordnung zur Verordnung über die Einschränkung der Zulassung von
-Leistungserbringern zur Tätigkeit zu Lasten der obligatorischen Krankenpflege1
-versicherung
-(Vom 11. März 2003)
+Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung 1
+(Vom 10. September 2013)
 
-Der Regierungsrat des Kantons Schwyz
-2
-
-gestützt auf § 46 Abs. 1 der Kantonsverfassung, in Ausführung der Verordnung
-des Bundesrates über die Einschränkung der Zulassung von Leistungserbringern
-zur Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung vom
-3
-3. Juli 2002,
+Der Regierungsrat des Kantons Schwyz,
+in Ausführung der Verordnung des Bundesrates über die Einschränkung der
+Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen
+Krankenpflegeversicherung vom 3. Juli 2013, 2
 
 beschliesst:
+
 §1
 
 Geltungsbereich
 
-Diese Verordnung regelt die Ausnahmezulassungen von Leistungserbringern zur
-Tätigkeit zu Lasten der obligatorischen Krankenpflegeversicherung im Kanton
-Schwyz.
+1
+Diese Verordnung regelt die Einschränkungen der Zulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung
+im Kanton Schwyz.
+2
+Von den Einschränkungen gemäss Bundesrecht sind ausgenommen:
+a) Ärzte mit den Weiterbildungstiteln Allgemeine Innere Medizin, praktischer
+Arzt als einziger Weiterbildungstitel, Kinder- und Jugendmedizin, Kinderund Jugendpsychiatrie und -psychotherapie, Psychiatrie und Psychotherapie,
+sowie Zahnärzte;
+b) Ärzte, die ihre Tätigkeit im ambulanten Bereich der Spitäler ausüben.
+
 §2
 
 Ausnahmezulassungen
 
 1
-
-In jeder Kategorie von Leistungserbringern, die nach Bundesrecht einer Beschränkung unterliegen, können ausnahmsweise zusätzliche Leistungserbringer
-gemäss Art. 3 der bundesrätlichen Verordnung zugelassen werden, wenn in der
-betreffenden Kategorie generell oder in einer Region eine Unterversorgung besteht.
+In jeder Kategorie von Leistungserbringern, die nach Bundesrecht und dieser
+Verordnung einer Beschränkung unterliegen, können ausnahmsweise zusätzliche
+Leistungserbringer gemäss Art. 4 der bundesrätlichen Verordnung zugelassen
+werden, wenn in der betreffenden Kategorie eine Unterversorgung besteht.
 2
-Die Ausnahmezulassung wird auf die betreffende Kategorie oder Region beschränkt.
-3
-Sie fällt dahin, wenn davon nicht innert einem Jahr seit der Erteilung Gebrauch
-gemacht wird. Das zuständige Departement kann die Frist in Ausnahmefällen
-erstrecken.
+Die Ausnahmezulassung fällt dahin, wenn davon nicht innert einem Jahr seit
+der Erteilung Gebrauch gemacht wird. Das zuständige Amt kann die Frist in
+Ausnahmefällen erstrecken.
+
 §3
 
 Zuständigkeit und Verfahren
 
-1
-
-Die für die Bewilligung zur Berufsausübung zuständige Instanz entscheidet
-auch über die Ausnahmezulassung.
+Das für die Bewilligung zur Berufsausübung zuständige Amt entscheidet auch
+über die Ausnahmezulassung.
 2
 Im Übrigen richten sich Verfahren und Rechtsschutz nach der Verordnung über
-4
-die Verwaltungsrechtspflege vom 6. Juni 1974.
-§4
-
-5
-
-Inkrafttreten und Geltungsdauer
-
+die Verwaltungsrechtspflege vom 6. Juni 1974 3.
 1
 
-Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten
-während ihrer Geltungsdauer in die Gesetzsammlung aufgenommen.
-
-SRSZ 1.2.2006
+SRSZ 1.1.2015
 
 1
 
 572.211
+§4
+
+Inkrafttreten und Geltungsdauer
+
+1
+Diese Verordnung wird im Amtsblatt veröffentlicht und nach Inkrafttreten
+während ihrer Geltungsdauer in die Gesetzsammlung aufgenommen.
 2
-
-6
-
-Sie tritt mit der Publikation in Kraft und gilt während der Geltungsdauer der
+Sie tritt mit der Publikation in Kraft 4 und gilt während der Geltungsdauer der
 bundesrätlichen Verordnung.
+
 1
 
-GS 20-389 mit Änderung vom 10. Januar 2006 (GS 21-55).
-SRSZ 100.000.
+GS 23-78.
+SR 832.103.
 3
-SR 832.103, bundesrätliche Zulassungsverordnung.
-4
 SRSZ 234.110.
-5
-Abs. 2 in der Fassung vom 10. Januar 2006.
-6
-Am 21. März 2003 (Abl 2003 466) und Änderung vom 10. Januar 2006 am 13. Januar 2006
-(Abl 2006 34) in Kraft gesetzt.
+4
+20. September 2013 (Abl 2013 2083).
 2
 
 2
