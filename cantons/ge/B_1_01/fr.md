@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 01"
 title: "Loi portant règlement du Grand Conseil de la République et canton de Genève"
 lang: "fr"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/174682/fr"
+version: "2013-09-20"
+source: "https://www.lexfind.ch/tolv/174683/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31350"
 format: "pdf"
 ---
@@ -826,16 +826,17 @@ Art. 123 (17) Refus
 Sans contreprojet
 
 L’initiative refusée par le Grand Conseil sans contreprojet est soumise à la votation populaire.
-Art. 123A(104) Avec contreprojet
+Art. 123A(105) Avec contreprojet
 1 Lorsque le Grand Conseil décide d’opposer un contreprojet à l’initiative, il peut renvoyer celle-ci à une commission chargée de préparer un contreprojet formulé.
 2 Son rapport est porté à l’ordre du jour de la prochaine session utile après sa réception par le bureau, mais examiné au plus tard 24 mois après la constatation de l’aboutissement de
 l’initiative.
+3 Le refus du contreprojet ou l’absence de décision du Grand Conseil dans le délai prescrit à l’alinéa 2 a pour effet que l’initiative est soumise à la votation populaire sans contreprojet.
 
 Chapitre VII Projet de loi
 Art. 124 Annonce
 1 Tout député peut annoncer au Grand Conseil qu’il a l’intention de déposer, seul ou avec d’autres collègues, un projet de loi dont il indique l’objet.
-2 Il en va de même pour le Conseil d’Etat.
 
+2 Il en va de même pour le Conseil d’Etat.
 Art. 125 (19) Dépôt
 Le texte du projet de loi, signé et accompagné d’un exposé des motifs, doit être remis au sautier qui l’enregistre, le numérote et le transmet au bureau.
 Art. 126 (47) Dépôt du projet de loi (54)
@@ -917,8 +918,8 @@ programme est concerné. Ensuite, la gestion de chaque politique publique est mi
 4 Le Grand Conseil examine ensuite, en deuxième débat, la loi approuvant la gestion du Conseil d’Etat. L’éventuel refus de la gestion du Conseil d’Etat se fait par voie d’amendement
 au projet de loi.
 5 A la fin du troisième débat, l'assemblée vote la loi sur la gestion du Conseil d’Etat.
-Art. 139 (101) Débat sur les états financiers individuels et consolidés
 
+Art. 139 (101) Débat sur les états financiers individuels et consolidés
 1 Préalablement au débat sur les états financiers de l'Etat de Genève, le Grand Conseil examine les états financiers des établissements de droit public qui, de par la loi, sont soumis à
 son approbation.
 Examen et vote des états financiers individuels
@@ -1004,7 +1005,6 @@ Réserve
 3 La voie de la motion est réservée.
 
 Chapitre X Interpellation
-
 Art. 157 Définition
 L’interpellation est une question posée oralement au Conseil d’Etat sur sa politique. Elle doit porter sur un objet déterminé.
 Art. 158 (19) Forme de la demande
@@ -1079,8 +1079,8 @@ traitement de la pétition.(60)
 Rapport du Conseil d’Etat
 
 3 Dans le cas de l’alinéa 1, lettre b, le Conseil d’Etat ou l’autorité compétente sont tenus de faire connaître au Grand Conseil, dans un délai de 6 mois à compter de la date de la
-décision de celui-ci, la suite qu’ils ont donnée à la pétition.(60)
 
+décision de celui-ci, la suite qu’ils ont donnée à la pétition.(60)
 4 Le Grand Conseil prend acte de ce rapport. (60)
 5 Toutefois, si le rapport est incomplet, le Grand Conseil peut demander au Conseil d’Etat ou à l’autorité compétente de lui fournir un rapport complémentaire. (60)
 
@@ -1156,9 +1156,9 @@ Art. 179 Nomination
 Art. 180 Modifications
 1 Sous réserve des dispositions concernant les commissions :
 a) de grâce;
+
 b) (83)
 c) des finances;
-
 d) des jurys;
 e) des droits politiques et du règlement; (19)
 f) des visiteurs officiels;
@@ -1239,9 +1239,9 @@ a) de préparer et d’organiser les travaux et les séances de commissions;
 b) d’assurer les travaux de documentation et d’archivage en relation avec le centre de documentation du Grand Conseil;
 c) de veiller à ce que le suivi des décisions soit assuré;
 d) d’aider à la préparation des rapports des commissions (de majorité et de minorité), notamment en fournissant au rapporteur le texte voté et les résultats détaillés de tous les
+
 votes; (79)
 e) d’assister les membres du Grand Conseil, notamment les présidents et les membres de la commission dont ils dépendent, en les conseillant dans les domaines de la
-
 procédure et en leur fournissant des informations techniques ou juridiques dans le domaine relevant de la compétence de leur(s) commission(s);
 f) sur mandat des commissions, d’assurer la liaison avec l’administration cantonale et les autres autorités et toute autre personne concernée, ainsi que d’effectuer les recherches
 nécessaires;
@@ -1319,6 +1319,7 @@ Art. 200A(9) Composition et attributions
 2 Cette commission examine les objets que le Grand Conseil décide de lui renvoyer touchant notamment la santé publique en général, y inclus :
 a) l'activité des établissements publics médicaux, au sens de la loi sur les établissements publics médicaux, du 19 septembre 1980;
 b) la police sanitaire, selon les dispositions de la loi sur la santé, du 7 avril 2006;
+
 c) le maintien à domicile, au sens de la loi sur le réseau de soins et le maintien à domicile, du 26 juin 2008;
 d) les questions relevant de la protection des consommateurs et de l'écotoxicologie. (78)
 
@@ -1401,8 +1402,8 @@ bureau.(19)
 5 Des membres suppléants sont également tirés au sort pour chaque groupe, en nombre égal à celui des titulaires et d’un suppléant en plus quand un groupe n’a droit qu’à un seul
 titulaire.
 6 Les députés tirés au sort ou désignés ne peuvent refuser ce mandat. (61)
-7 Les députés qui exercent une fonction judiciaire au sein d’une juridiction pénale ou qui sont membres de la commission de libération conditionnelle sont exclus du tirage au sort. (61)
 
+7 Les députés qui exercent une fonction judiciaire au sein d’une juridiction pénale ou qui sont membres de la commission de libération conditionnelle sont exclus du tirage au sort. (61)
 Art. 204 Modalités du recours
 1 Le recours en grâce est formé par le condamné ou son représentant légal, ou, avec son consentement exprès, par son défenseur, son conjoint ou son partenaire enregistré. (70)
 2 Ce recours est adressé au Grand Conseil. Le sautier le transmet à l’un des rapporteurs désignés à la précédente séance de la commission de grâce. Pour la première séance, les
@@ -1482,10 +1483,10 @@ Art. 216A(59) Rectifications formelles et matérielles
 Conseil et la chancellerie procèdent en vertu de la loi sur la forme, la publication et la promulgation des actes officiels, du 8 décembre 1956. (76)
 2 La commission législative peut être saisie par le Grand Conseil, le bureau, le sautier ou la chancellerie pour examiner des textes votés par le plénum qui contiendraient des erreurs
 matérielles.
+
 3 Lorsque la commission législative constate une erreur matérielle, elle saisit le Grand Conseil d’une proposition de correction qui est formulée :
 a) soit sous forme d’une résolution, s’il s’agit d’une correction de peu d’importance portant sur une erreur manifeste;
 b) soit sous forme de projet de loi.
-
 La correction adoptée sous forme de résolution est publiée dans la Feuille d’avis officielle et n’est pas sujette à référendum.
 4 La commission peut consulter pour préavis l’auteur, les rapporteurs ou la commission ayant préparé le texte qui lui est soumis.
 5 Un représentant du secrétariat général du Grand Conseil et un représentant de la chancellerie d'Etat assistent aux travaux de la commission législative. (76)
@@ -1561,10 +1562,10 @@ au sujet des décisions ou jugements rendus.
 6 Les commissaires sont tenus au secret sur toutes les informations relatives à des procédures pénales et aux dispositifs de sécurité des établissements dont ils ont connaissance.
 Art. 228 (34) Visite d’établissements
 1 La commission ou une délégation de celle-ci, composée de trois membres au moins, si possible de partis différents, procède, deux fois par année au moins, à la visite des prisons
+
 situées sur le territoire du canton de Genève. La commission visite, si possible une fois par année au moins, les établissements concordataires où sont placés des détenus par suite de
 condamnations prononcées par les juridictions genevoises. Elle procède également à une visite des établissements où sont placés des adolescents. La commission procède selon son
 gré à la visite d'autres établissements.(80)
-
 2 La direction de l’établissement annonce, 5 jours à l’avance, aux personnes privées de liberté la visite de la commission en affichant dans l’établissement un avis de visite signé par le
 président de la commission, qui indique la date de la visite et mentionne les compétences de la commission.
 3 Lorsqu’elle s’apprête à visiter un établissement situé dans un autre canton, la commission en informe le service de l’application des peines et mesures qui envoie immédiatement
@@ -1651,7 +1652,6 @@ Suisse occidentale.(75)
 
 Section 21(35) Commission des Droits de l’Homme (droits de la personne)
 Art. 230D(35) Composition et attributions
-
 1 Dès le début de la législature, le Grand Conseil nomme une commission des Droits de l’Homme composée de 9 membres.
 2 Du seul point de vue des Droits de l’Homme, elle est chargée, en permanence :
 a) d’examiner le contenu de la législation genevoise;
@@ -1944,6 +1944,7 @@ a. : 95/1a ch. 14, 95/1a ch. 15, chap. XA du titre III, 162A, 162B, 162D, 162E
 104. n. : 234/2;
 n.t. : 120A, 121/1, 122/1, 123A, 216/2, 234 (note);
 a. : 119, 120
+105. n.t. : rectification selon 216A/3a, B 1 01 (123A)
 
 14.06.2007 28.08.2007
 
@@ -1984,3 +1985,5 @@ a. : 119, 120
 29.06.2012 15.09.2012
 04.03.2013 04.03.2013
 21.03.2013 01.06.2013
+
+20.09.2013 20.09.2013
