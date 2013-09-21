@@ -3,13 +3,13 @@ jurisdiction: "NW"
 number: "132.1"
 title: "Gesetz über die Verhältniswahl des Landrates"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/68280/de"
+version: "2013-09-22"
+source: "https://www.lexfind.ch/tolv/68282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13320"
 format: "pdf"
 ---
 
-132.1 Gesetz über die Verhältniswahl des Landrates
+132.1 Gesetz über die Verhältniswahl des Landrates (Proporzgesetz; PropG) 9
 vom 26. April 1981 1
 Die Landsgemeinde,
 gestützt auf Art. 52 und in Ausführung von Art. 42 der Kantonsverfassung,
@@ -22,7 +22,8 @@ Art. 1
 
 Grundsatz
 
-1 Die Wahlen in den Landrat sind nach Massgabe der Gesetzgebung durch die Politischen Gemeinden durchzuführen.
+1 Die Wahlen in den Landrat sind nach Massgabe der Gesetzgebung durch den Kanton und die Politischen
+Gemeinden durchzuführen. 9
 2 Die Wahlen in den Landrat erfolgen durch die Urnenabstimmung getrennt von der Gemeindeversammlung nach dem
 Verhältniswahlverfahren.
 
@@ -47,17 +48,17 @@ Wahl abgeschlossen werden kann.
 3 Die Fristen sind unter Angabe des Tages ihres Ablaufs zusammen mit der Bekanntgabe des Wahltages durch den
 Regierungsrat im Amtsblatt zu veröffentlichen.
 4 Die Frist gilt als eingehalten, wenn die Eingabe am letzten Tag der Frist bis 12.00 Uhr bei der bezeichneten
-Amtsstelle eingetroffen ist. 6
 
+Amtsstelle eingetroffen ist. 6
 II.
 
 WAHLVORSCHLÄGE
 
 Art. 4
 
-Vorschlagsrecht
+Vorschlagsrecht 9
 
-Jeder Aktivbürger ist in seiner Gemeinde berechtigt, einen Wahlvorschlag einzureichen.
+Ein Wahlvorschlag ist von mindestens fünf Aktivbürgerinnen oder Aktivbürgern einzureichen.
 Art. 5
 
 Einreichung der Wahlvorschläge
@@ -81,17 +82,19 @@ Art. 7
 Bezeichnung des Wahlvorschlages
 
 Jeder Wahlvorschlag muss eine zu seiner Unterscheidung von den anderen Wahlvorschlägen geeignete Bezeichnung
-tragen.
 
+tragen.
 Art. 8
 
-Unterzeichner
+Unterzeichnende 9
 
-1 Jeder Wahlvorschlag muss mindestens die Unterschrift eines Aktivbürgers unter Angabe seines eigenen Namens,
-Vornamens, Geburtsjahres und Wohnadresse tragen.
-2 Bei mehreren Unterzeichnern haben sie zudem einen Vertreter des Wahlvorschlages zu bezeichnen; fehlt die
-ausdrückliche Bezeichnung, gilt der Erstunterzeichner als Vertreter.
-3 Der Vertreter ist berechtigt und verpflichtet, im Namen der Unterzeichner die zur Beseitigung von Mängeln
+1 Jeder Wahlvorschlag muss mindestens die Unterschrift von fünf Aktivbürgerinnen oder Aktivbürgern unter Angabe
+ihres eigenen Namens, Vornamens, Geburtsjahres und ihrer Wohnadresse tragen.
+2 Jede Aktivbürgerin und jeder Aktivbürger darf pro Wahl nur einen Wahlvorschlag mitunterzeichnen; die Unterschrift
+kann nicht zurückgezogen werden. Die Unterschrift auf weiteren Wahlvorschlägen ist ungültig.
+3 Die Unterzeichnenden haben zudem eine Vertretung des Wahlvorschlages zu bezeichnen; fehlt die ausdrückliche
+Bezeichnung, gilt die erstunterzeichnende Person als Vertretung.
+4 Die Vertretung ist berechtigt und verpflichtet, im Namen der Unterzeichnenden die zur Beseitigung von Mängeln
 erforderlichen Erklärungen rechtsverbindlich abzugeben.
 
 Art. 9
@@ -136,9 +139,9 @@ Art. 12a
 
 Behebung der Mängel, Ersatzvorschläge 6
 
-1 Der Gemeinderat setzt der Unterzeichnerin oder dem Unterzeichner oder deren Vertreterin oder dessen Vertreter
-schriftlich eine Frist von fünf Tagen, allfällige Mängel zu beheben oder für amtlich gestrichene Vorgeschlagene
-Ersatzvorschläge einzureichen.
+1 Der Gemeinderat setzt der Vertretung schriftlich eine Frist von fünf Tagen, allfällige Mängel zu beheben oder für
+
+amtlich gestrichene Vorgeschlagene Ersatzvorschläge einzureichen. 9
 2 Die für den Ersatz Vorgeschlagenen, die nicht dem Amtszwang unterstehen, müssen schriftlich erklären, dass sie
 eine Wahl annehmen.
 3 Fehlt diese Erklärung oder steht der betreffende Name schon auf einem anderen Wahlvorschlag oder ist die oder der
@@ -150,14 +153,43 @@ Art. 13
 
 Listen
 
-Die bereinigten Wahlvorschläge heissen Listen.
+1 Die bereinigten Wahlvorschläge heissen Listen.
+
+2 Listenverbindungen sind ausgeschlossen. 9
+
+Art. 13a
+
+Listengruppen 9
+
+1 Die Listen mit gleicher Bezeichnung bilden im Kanton eine Listengruppe.
+2 Listen werden als Listengruppe behandelt, wenn:
+
+1.
+
+die Unterzeichnenden der Listen eine entsprechende schriftliche Erklärung gegenüber dem kantonalen
+Abstimmungsbüro abgegeben haben;
+
+2.
+
+sämtliche Listen aus verschiedenen Wahlkreisen stammen; und
+
+3.
+
+die Listen die gleiche Bezeichnung tragen.
+3 Besteht eine Liste nur in einem Wahlkreis, bildet sie ebenfalls eine Listengruppe.
+
+4 Die Unterzeichnenden der Listen bereinigen in Zusammenarbeit mit dem kommunalen Abstimmungsbüro sprachliche
+Differenzen in den Listenbezeichnungen.
+5 Liegen Listen mit gleicher Bezeichnung vor, die gemäss Abs. 1 nicht als Listengruppe zu behandeln sind, werden die
+Unterzeichnenden der Listen aufgefordert, diese mit unterschiedlichen Bezeichnungen zu versehen. Können sie sich
+nicht einigen, versieht das kantonale Abstimmungsbüro die Listen mit unterschiedlichen Bezeichnungen.
+
 Art. 14
 
 Erstellung und Zustellung der Wahlunterlagen
 
 1 Der Gemeinderat erstellt für sämtliche Listen Wahlzettel, auf denen die Listenbezeichnung und die Vorgeschlagenen
 mit Namen, Vornamen, Jahrgang, Beruf und Wohnadresse vorgedruckt sind sowie Wahlzettel ohne Vordruck.
-
 2 Der Regierungsrat erstellt vor jeder Wahl zuhanden der Aktivbürger eine Wahlanleitung.
 3 Der Gemeinderat stellt den Aktivbürgern einen vollständigen Satz der Wahlzettel zusammen mit der Wahlanleitung
 bis spätestens 10 Tage vor dem Wahltag zu.
@@ -204,6 +236,7 @@ Zusatzstimmen
 Enthält ein Wahlzettel weniger Namen von Vorgeschlagenen, als die Gemeinde Sitze zu besetzen hat, werden die
 übriggebliebenen Stimmen als Listenstimmen derjenigen Liste zugezählt, deren Bezeichnung der Wahlzettel trägt; fehlt
 eine Listenbezeichnung, zählen diese Stimmen nicht und gelten als leere Stimmen.
+
 Art. 20
 
 Ungültige Wahlzettel
@@ -236,9 +269,10 @@ ERMITTLUNG DES ERGEBNISSES
 
 Art. 21
 
-Zusammenstellung der Ergebnisse
+Zusammenstellung der Ergebnisse 9
 
-Nach Abschluss der Wahl hat das Abstimmungsbüro der Gemeinde in einem Protokoll festzuhalten:
+1 Das Abstimmungsbüro der Gemeinde hat folgende Werte zu ermitteln:
+
 1.
 
 die Zahl der Stimmberechtigten und der Stimmenden;
@@ -257,60 +291,75 @@ die Zahl der Zusatzstimmen jeder Liste;
 
 5.
 
-die Summe der Kandidaten- und Zusatzstimmen der einzelnen Listen (Listenstimmen);
+die Summe der Kandidaten- und Zusatzstimmen der einzelnen Listen (Parteistimmen);
 
 6.
 
 die Zahl der leeren Stimmen.
+2 Diese Ergebnisse sind unverzüglich dem kantonalen Abstimmungsbüro elektronisch zu übermitteln.
+3 Das Abstimmungsbüro der Gemeinde hat die Ergebnisse in einem Protokoll festzuhalten.
 
 Art. 22
 
-Verteilung der Sitze auf die Listen
+Sitzverteilung 9
+1. allgemein
 
-1 Die Zahl der gültigen Listenstimmen aller Listen wird durch die um eins vermehrte Zahl der zu vergebenden Sitze
-geteilt; das Ergebnis, auf die nächste ganze Zahl aufgerundet, bildet die massgebende Verteilungszahl.
-2 Jeder Liste werden so viele Sitze zugeteilt, als die Verteilungszahl in ihrer Stimmenzahl enthalten ist.
-3 Die verbliebenen Sitze werden wie folgt verteilt: die Stimmenzahl jeder Liste wird durch die um eins vermehrte Zahl
-der ihr schon zugewiesenen Sitze geteilt; der Liste, die dabei die grösste Zahl erreicht, wird ein weiterer Sitz zugeteilt;
-dieses Verfahren wird wiederholt, bis alle Sitze verteilt sind.
+1 Die Sitzverteilung erfolgt durch das kantonale Abstimmungsbüro.
+2 Ergeben sich bei der Oberzuteilung oder Unterzuteilung mehrere Lösungen, welche die in Art. 23 und 24 genannten
+Bedingungen gleichermassen erfüllen, so entscheidet das kantonale Abstimmungsbüro durch Los.
 
 Art. 23
 
-Ermittlung der Gewählten und der Ersatzleute
+2. Oberzuteilung auf die Listengruppen
 
-1 Von jeder Liste sind nach Massgabe der erreichten Sitze die Vorgeschlagenen gewählt, die am meisten Stimmen
-erhalten haben.
-2 Die nicht gewählten Vorgeschlagenen sind Ersatzleute in der Reihenfolge der erzielten Stimmen.
-3 Bei Stimmengleichheit bestimmt das Los die Reihenfolge.
+1 Die Parteistimmenzahl einer Liste wird durch die Zahl der im betreffenden Wahlkreis zu vergebenden Sitze geteilt.
+Das ergibt die Wählerzahl der Liste.
+2 In jeder Listengruppe werden die Wählerzahlen der Listen zusammengezählt. Die Summe wird durch den KantonsWahlschlüssel geteilt und zur nächstgelegenen ganzen Zahl gerundet. Das ergibt die Zahl der Sitze der betreffenden
+Listengruppe.
+3 Für die Berechnung des Kantonswahlschlüssels werden die Wählerzahlen aller Listengruppen zusammengezählt und
+durch 60 geteilt. Werden mit diesem Kantonswahlschlüssel zu viel oder zu wenig Sitze verteilt, korrigiert das kantonale
+Abstimmungsbüro den Kantonswahlschlüssel.
 
 Art. 24
 
-Überzählige Sitze
+3. Unterzuteilung auf die Listen der Wahlkreise
 
-Werden einer Liste mehr Sitze zugeteilt, als sie Vorgeschlagene aufführt, findet für die überzähligen Sitze eine
-Ergänzungswahl nach Art. 28 statt.
+1 Die Parteistimmenzahl einer Liste wird durch den Wahlkreis-Divisor und den Listengruppen-Divisor geteilt. Das ergibt
+die Zahl der Sitze dieser Liste.
+2 Das kantonale Abstimmungsbüro legt für jeden Wahlkreis einen Wahlkreis-Divisor und für jede Listengruppe einen
+Listengruppen-Divisor so fest, dass bei einem Vorgehen nach Abs. 1:
+
+1.
+
+jeder Wahlkreis die ihm vom Regierungsrat gemäss Art. 56 des Wahl- und Abstimmungsgesetzes (WAG) 7
+zugewiesene Zahl von Sitzen erhält; und
+
+2.
+
+jede Listengruppe die ihr gemäss Oberzuteilung zustehende Zahl von Sitzen erhält.
+
 Art. 25
 
-Stille Wahl
+4. Sitzverteilung innerhalb der Listen
 
-1 Führen alle Listen zusammen nicht mehr Vorgeschlagene auf, als Sitze zu vergeben sind, werden alle
-Vorgeschlagenen vom Gemeinderat als gewählt erklärt.
-2 Führen alle Listen zusammen weniger Vorgeschlagene auf, als Sitze zu vergeben sind, finden für die nicht besetzten
-Sitze Ergänzungswahlen nach Art. 28 statt.
+1 Von jeder Liste sind nach Massgabe der erreichten Sitze die Vorgeschlagenen gewählt, die am meisten Stimmen
+erhalten haben. Bei gleicher Stimmenzahl erhält die auf der Liste zuerst aufgeführte Person den Sitz.
+2 Die nicht gewählten Vorgeschlagenen sind Ersatzleute in der Reihenfolge der erzielten Stimmen.
+3 Werden einer Liste mehr Sitze zugeteilt, als sie kandidierende Personen enthält, gelten die Regeln über das
+Nachrücken und die Ergänzungswahl.
 
 Art. 26
 
-Veröffentlichung 6
+Veröffentlichung 9
 
-Das kommunale Abstimmungsbüro hat die Wahlergebnisse unverzüglich dem kantonalen Abstimmungsbüro mitzuteilen,
-das sie im Amtsblatt veröffentlicht.
+Das kantonale Abstimmungsbüro veröffentlicht die Wahlergebnisse im Amtsblatt.
 Art. 27
 
 Beschwerde 6
 
-1 Die Wahlfeststellung des Gemeinderates kann binnen 10 Tagen nach erfolgter Veröffentlichung mit Beschwerde
-beim Regierungsrat angefochten werden. Beschwerdeberechtigt ist jede Aktivbürgerin beziehungsweise jeder
-Aktivbürger dieser Gemeinde.
+1 Die Wahlfeststellung des kantonalen Abstimmungsbüros kann binnen 10 Tagen nach erfolgter Veröffentlichung mit
+Beschwerde beim Regierungsrat angefochten werden. Beschwerdeberechtigt ist jede Aktivbürgerin beziehungsweise
+jeder Aktivbürger. 9
 2 Der Entscheid des Regierungsrates kann binnen 10 Tagen nach erfolgter Zustellung mit Beschwerde beim
 Verfassungsgericht angefochten werden.
 
@@ -321,74 +370,77 @@ Erwahrung 5
 Der Landrat stellt an der konstituierenden Sitzung durch Beschluss die Ratszusammensetzung fest.
 V.
 
-ERGÄNZUNGSWAHLEN UND NACHRÜCKEN
+NACHRÜCKEN UND ERGÄNZUNGSWAHLEN
 
 Art. 28
 
-Ergänzungswahlen
+Nachrücken 9
 
-1 Werden einer Liste mehr Sitze zugeteilt, als sie Vorgeschlagene aufweist oder kann ein Sitz nicht durch Nachrücken
-eines Ersatzes besetzt werden, findet eine Ergänzungswahl statt.
-2 Sind mehrere Sitze gleichzeitig zu besetzen, erfolgt die Ergänzungswahl nach dem Verhältniswahlverfahren gemäss
-den Bestimmungen dieses Gesetzes.
-3 Ist nur ein Sitz zu besetzen, erfolgt die Ergänzungswahl nach dem Mehrheitswahlverfahren.
+1 Kann ein Sitz nicht besetzt werden oder scheidet ein Mitglied des Landrates vor Ablauf der Amtsdauer aus, erklärt
+der Gemeinderat den ersten Ersatz von der gleichen Liste als gewählt; lehnt der Ersatz binnen fünf Tagen seit Erhalt der
+Mitteilung seine Wahl schriftlich ab, rückt der nachfolgende Ersatz an seine Stelle.
+2 Kann der Sitz durch Nachrücken nicht besetzt werden, kann die Mehrheit der Unterzeichnenden der Liste binnen 30
+Tagen eine Ersatzperson bezeichnen.
 
 Art. 29
 
-Nachrücken 4
+Ergänzungswahl 9
 
-Scheidet ein Mitglied des Landrates vor Ablauf der Amtsdauer aus, erklärt der Gemeinderat den ersten Ersatz von der
-gleichen Liste als gewählt; lehnt der Ersatz binnen fünf Tagen seit Erhalt der Mitteilung seine Wahl schriftlich ab, rückt
-der nachfolgende Ersatz an seine Stelle.
+1 Wird keine Ersatzperson bezeichnet, ordnet der Gemeinderat im betreffenden Wahlkreis eine Ergänzungswahl nach
+dem Mehrheitswahlverfahren gemäss § 7 und § 18 der Vollzugsverordnung über Urnenabstimmungen in kommunalen
+Angelegenheiten 10 an.
+2 Der Gemeinderat hat das Wahlergebnis der Ergänzungswahl unverzüglich dem kantonalen Abstimmungsbüro zu
+übermitteln.
+
+Es findet keine Ergänzungswahl statt, wenn die Erneuerungswahl des Landrates binnen sechs Monaten erfolgt.
+Art. 30
 
 Veröffentlichung; Beschwerde 6
-
-Art. 30
 
 1 Der Gemeinderat hat das Wahlergebnis der Ergänzungswahl oder das Nachrücken eines Ersatzes dem kantonalen
 Abstimmungsbüro mitzuteilen, das es im Amtsblatt veröffentlicht.
 2 Für Beschwerden ist Art. 27 anwendbar.
 
-Beginn der Amtsdauer 4
-
 Art. 31
+
+Beginn der Amtsdauer 4
 
 Die Amtsdauer des Landrates beginnt am 1. Juli nach der Gesamterneuerungswahl.
 VI.
 
 WEITERE BESTIMMUNGEN
-Ergänzende Bestimmungen 6
 
 Art. 32
+
+Ergänzende Bestimmungen 6
 
 Soweit dieses Gesetz nicht etwas anderes bestimmt, gelten für die Landratswahlen in dieser Reihenfolge:
 1.
 
-das Gesetz über die politischen Rechte im Kanton (Wahl- und Abstimmungsgesetz) 7 ;
+das Gesetz über die politischen Rechte im Kanton (Wahl- und Abstimmungsgesetz, WAG) 7 ;
 
 2.
 
 das Einführungsgesetz zur Bundesgesetzgebung über die politischen Rechte 8 ;
 
+die Gemeindegesetzgebung 2 .
+
 3.
 
-die Gemeindegesetzgebung 2 .
+Vollzugsbestimmungen 9
 
 Art. 33
 
-Vollzugsbestimmungen
-
-Der Landrat erlässt durch Verordnung allenfalls erforderliche Vollzugsbestimmungen 3 .
-Amtsdauer 4
-
+Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen in einer Verordnung.
 Art. 34
 
-Die amtierenden Mitglieder des Landrates bleiben bis zum 30. Juni 1998 im Amt.
+… 9
+
 Art. 35
 
 Änderung des Organisationsgesetzes
 
-...
+…
 Art. 36
 
 Rechtsweg
@@ -429,3 +481,12 @@ NG 132.2
 8
 
 NG 131.1
+
+9
+
+Fassung gemäss Landratsbeschluss vom 25. April 2012, A 2012, 710; A 2013, 1533, 1580, 1711; in Kraft seit 22.
+September 2013
+
+10
+
+NG 133.12
