@@ -4,8 +4,8 @@ sr: "131.222.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga"
 title: "Costituzione del Cantone di Basilea Campagna, del 17 maggio 1984"
 lang: "it"
-version: "2013-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20130311/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20130311-it-pdf-a.pdf"
+version: "2013-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_1157_1173_1041_fga/20130923/it/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_1157_1173_1041_fga-20130923-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 del Cantone di Basilea Campagna
-del 17 maggio 1984 (Stato 11 marzo 2013)2
+del 17 maggio 1984 (Stato 23 settembre 2013)2
 
 Il Popolo del Cantone di Basilea Campagna,
 conscio di assumere davanti a Dio la propria responsabilità verso l’essere umano, la
@@ -441,10 +441,7 @@ b.
 
 il Consiglio di Stato;
 
-c.
-
-i tribunali distrettuali;
-
+c.5 i tribunali circondariali civili;
 d.
 
 i giudici di pace.
@@ -474,7 +471,7 @@ il sindaco.
 parte dell’Assemblea comunale.
 3 I Comuni possono prevedere nel loro regolamento che i membri delle autorità co-
 
-munali non sono immediatamente rieleggibili alla scadenza del mandato.5
+munali non sono immediatamente rieleggibili alla scadenza del mandato.6
 § 27
 
 Procedura elettorale
@@ -487,7 +484,10 @@ nale.
 regolamento comunale prescriva il sistema proporzionale.
 
 5
+6
 
+Accettato nella votazione popolare del 17 giu. 2012, in vigore dal 1° apr. 2014. Garanzia
+dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 3 3267).
 Accettato nella votazione popolare del 7 feb. 1999, in vigore dal 1° set. 2000. Garanzia
 dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 3 990).
 
@@ -528,7 +528,7 @@ trarie al diritto.
 2 Le iniziative elaborate sono sottoposte al voto del Popolo entro 18 mesi, senza
 
 cambiamenti di forma o contenuto. La legge disciplina le eccezioni e le conseguenze
-in caso d’inosservanza del termine.6
+in caso d’inosservanza del termine.7
 3 Le iniziative generiche sono sottoposte entro due anni al voto del Popolo se il Gran
 
 Consiglio non le approva nel merito. Se il Popolo o il Gran Consiglio ha deciso di
@@ -537,14 +537,14 @@ progetto a destinazione del Popolo. Esso determina se il testo deve avere rango 
 4 Il Gran Consiglio può contrapporre un controprogetto a qualsiasi iniziativa.
 
 4. Votazioni popolari
-§ 307
+§ 308
 
 Votazioni obbligatorie
 
 Sono sottoposti obbligatoriamente al voto del Popolo:
 
-6
 7
+8
 
 8
 
@@ -598,7 +598,7 @@ b.
 le decisioni del Gran Consiglio concernenti nuove spese uniche di oltre
 500 000 franchi o nuove spese annue ricorrenti di oltre 50 000 franchi;
 
-c.8 le leggi nonché i trattati che contengono disposizioni sostanzialmente di rango legislativo, se non sottostanno a referendum obbligatorio.
+c.9 le leggi nonché i trattati che contengono disposizioni sostanzialmente di rango legislativo, se non sottostanno a referendum obbligatorio.
 2 La domanda dev’essere presentata nelle otto settimane dopo la pubblicazione.
 3 Le decisioni dell’Assemblea comunale e del Consiglio comunale sottostanno a re-
 
@@ -628,7 +628,7 @@ principio con varianti.
 2 Le seguenti direttive devono essere rispettate:
 
 a.
-8
+9
 
 la procedura dev’essere semplice e comprensibile ed escludere gli abusi;
 Accettata nella votazione popolare del 7 giu. 1998, in vigore dal 1° gen. 2000. Garanzia
@@ -743,56 +743,56 @@ Capitale
 1 La capitale del Cantone di Basilea Campagna è Liestal.
 2 Il Gran Consiglio, il Consiglio di Stato e il Tribunale cantonale hanno sede a Lie-
 
-stal.9
+stal.10
 
 2. Distretti e circondari
-§ 41
+§ 4111
 
-Distretti amministrativi
+Distretti
 
-1 I distretti amministrativi sono enti territoriali decentralizzati incaricati di eseguire
+1 I distretti sono enti territoriali incaricati dell’espletamento regionale di compiti
 
-compiti dell’amministrazione cantonale.
-2 Il Cantone comprende i distretti amministrativi di Arlesheim, Laufen, Liestal, Sis-
+pubblici.
+2 Il Cantone comprende i distretti di Arlesheim, Laufen, Liestal, Sissach e Walden-
 
-sach e Waldenburg.10
-3 La legge disciplina l’appartenenza dei Comuni ai diversi distretti amministrativi. I
+burg.
+3 La legge disciplina l’appartenenza dei Comuni ai diversi distretti. I Comuni posso-
 
-Comuni possono essere attribuiti a un altro distretto soltanto con il loro consenso.
-9
+no essere attribuiti a un altro distretto soltanto con il loro consenso.
 10
+11
 
 Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° apr. 2002. Garanzia
 dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 5 3177).
-Accettato nella votazione popolare del 22 set. 1991, in vigore dal 1° gen. 1994. Garanzia
-dell’AF del 9 giu. 1993 (FF 1993 II 992 art. 1 I 805).
+Accettato nella votazione popolare del 17 giu. 2012, in vigore dal 1° gen. 2014. Garanzia
+dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 3 3267).
 
 11
 
 131.222.2
-§ 42
+§ 4212
 
 Costituzioni cantonali
 
-Distretti giudiziari
+Circondari giudiziari civili
 
-1 I distretti giudiziari sono enti territoriali decentralizzati incaricati di eseguire com-
+1 Il Cantone comprende due circondari giudiziari civili.
+2 La legge disciplina l’appartenenza del territorio cantonale ai due circondari giudi-
 
-piti della giustizia civile.11
-2 Il Cantone comprende i distretti giudiziari di Arlesheim, Laufen, Liestal, Sissach,
-
-Gelterkinden e Waldenburg.12
-3 La legge disciplina l’appartenenza dei Comuni ai diversi distretti giudiziari. I Co-
-
-muni possono essere attribuiti a un altro distretto soltanto con il loro consenso.
-§ 43
+ziari civili.
+§ 4313
 
 Circondari elettorali
 
-1 Le elezioni cantonali e distrettuali e le votazioni popolari cantonali si svolgono in
+1 Le elezioni e le votazioni popolari cantonali si svolgono in circondari elettorali
 
-circondari elettorali situati all’interno dei distretti.
-2 La legge disciplina il numero, i compiti e l’organizzazione dei circondari elettorali.
+situati all’interno dei distretti.
+2 L’elezione dei membri dei tribunali circondariali civili si svolge all’interno dei
+
+circondari giudiziari civili.
+3 La legge disciplina i compiti, il numero e l’organizzazione dei circondari elettorali
+
+e dei circondari giudiziari civili.
 
 3. Comuni
 § 44
@@ -816,22 +816,22 @@ Autonomia
 1 Nei limiti fissati dalla Costituzione e dalla legge, i Comuni hanno facoltà di orga-
 
 nizzarsi da sé, di eleggere le autorità comunali, di assumere i dipendenti pubblici
-comunali, di eseguire i loro propri compiti secondo libero apprezzamento e di amministrare autonomamente le cose pubbliche di loro competenza.13
+comunali, di eseguire i loro propri compiti secondo libero apprezzamento e di amministrare autonomamente le cose pubbliche di loro competenza.14
 2 Tutti gli organi cantonali rispettano e proteggono l’autonomia dei Comuni. Il legi-
 
 slatore accorda ai Comuni la massima libertà d’azione possibile.
 3 Il Consiglio di Stato esercita la vigilanza sui Comuni.
 
-11
 12
 13
+14
 
 12
 
-Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° apr. 2002. Garanzia
-dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 5 3177).
-Accettato nella votazione popolare del 22 set. 1991, in vigore dal 1° gen. 1994. Garanzia
-dell’AF del 9 giu. 1993 (FF 1993 II 992 art. 1 I 805).
+Accettato nella votazione popolare del 17 giu. 2012, in vigore dal 1° apr. 2014. Garanzia
+dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 3 3267).
+Accettato nella votazione popolare del 17 giu. 2012, in vigore dal 1° apr. 2014. Garanzia
+dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 3 3267).
 Accettato nella votazione popolare del 23 nov. 1997, in vigore dal 1° apr. 1998. Garanzia
 dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 4 2157).
 
@@ -846,9 +846,9 @@ Consistenza
 1 L’aggregazione o la divisione dei Comuni politici deve essere sottoposta, in una
 
 votazione alle urne, all’approvazione dei Comuni coinvolti o delle parti di Comuni
-coinvolte e disciplinata dalla legge.14
+coinvolte e disciplinata dalla legge.15
 1bis Le modifiche dei confini devono essere sottoposte, in una votazione alle urne,
-all’approvazione dei Comuni coinvolti e richiedono l’approvazione del Gran Consiglio.15
+all’approvazione dei Comuni coinvolti e richiedono l’approvazione del Gran Consiglio.16
 2 Le rettifiche di confine tra i Comuni politici richiedono l’approvazione del Consi-
 
 glio di Stato.
@@ -888,8 +888,8 @@ intercomunali già esistenti o a costituirne di nuovi.
 
 degli aventi diritto di voto.
 
-14
 15
+16
 
 Accettato nella votazione popolare del 27 nov. 2011, in vigore dal 1° gen. 2012. Garanzia
 dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 2 195).
@@ -925,7 +925,7 @@ di Stato i Comuni direttamente interessati devono essere sentiti tempestivamente
 
 Sezione quinta: Autorità cantonali e loro funzioni
 1. Disposizioni generali
-§ 49a16
+§ 49a17
 1
 
 Principio
@@ -937,7 +937,7 @@ diritto pubblico, sempre che la Costituzione o la legge non ne preveda l’elezi
 un periodo amministrativo.
 2
 
-§ 5017
+§ 5018
 
 Condizioni di eleggibilità o di assunzione
 
@@ -960,11 +960,11 @@ Incompatibilità
 
 1 I membri del Gran Consiglio e del Consiglio di Stato, il difensore civico, i giudici e
 
-i cancellieri del Tribunale cantonale non possono far parte di un’altra di queste autorità.18
+i cancellieri del Tribunale cantonale non possono far parte di un’altra di queste autorità.19
 
-16
 17
 18
+19
 
 14
 
@@ -981,11 +981,11 @@ Basilea Campagna
 
 2 I giudici e i cancellieri dei tribunali di primo grado, i membri delle autorità delle
 aziende cantonali autonome e i pubblici dipendenti superiori dell’amministrazione
-cantonale non possono far parte del Gran Consiglio.19
+cantonale non possono far parte del Gran Consiglio.20
 3 La legge disciplina i particolari. Essa può stabilire ulteriori incompatibilità per altre
 autorità.
 
-§ 5220
+§ 5221
 
 Incompatibilità tra parenti
 
@@ -1031,7 +1031,7 @@ k.
 
 partner registrati e loro figli rispettivi.
 
-§ 5321
+§ 5322
 
 Periodo amministrativo
 
@@ -1043,13 +1043,13 @@ Limitazione dei mandati
 
 1 Chi ha fatto parte del Gran Consiglio per quattro periodi amministrativi consecutivi
 
-non è rieleggibile per il periodo successivo.22
+non è rieleggibile per il periodo successivo.23
 2 I periodi amministrativi incompleti sono equiparati ai periodi completi.
 
-19
 20
 21
 22
+23
 
 Accettato nella votazione popolare del 23 nov. 1997, in vigore dal 1° apr. 1998. Garanzia
 dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 4 2157).
@@ -1063,14 +1063,14 @@ dell’AF del 4 dic. 1989 (FF 1989 III 1516 art. 1 n. 2 644).
 15
 
 131.222.2
-§ 5523
+§ 5524
 
 Costituzioni cantonali
 
 Pubblicità dei dibattiti e delle udienze
 
 I dibattiti del Gran Consiglio e le udienze dei tribunali sono pubblici. La legge determina le eccezioni.
-§ 5624
+§ 5625
 
 Informazione
 
@@ -1093,7 +1093,7 @@ Astensione
 
 1 I membri delle autorità e i pubblici dipendenti si astengono nelle pratiche che li
 
-concernono direttamente.25
+concernono direttamente.26
 2 L’obbligo di astenersi vale per la preparazione e la discussione della pratica, non-
 
 ché per la relativa decisione.
@@ -1109,16 +1109,16 @@ Responsabilità
 
 1 La legge disciplina la responsabilità dei membri delle autorità e dei pubblici dipen-
 
-denti nei confronti del Cantone e dei Comuni.26
+denti nei confronti del Cantone e dei Comuni.27
 2 I membri del Gran Consiglio non possono essere perseguiti per le loro dichiarazioni
 
 in Gran Consiglio e nelle sue commissioni. In caso di abuso manifesto, il Gran Consiglio può tuttavia togliere questa immunità a maggioranza dei due terzi dei membri
 presenti.
 
-23
 24
 25
 26
+27
 
 16
 
@@ -1143,7 +1143,7 @@ Statuto
 1 Il Gran Consiglio è l’autorità legislativa del Cantone. Esercita l’alta vigilanza su
 
 tutte le autorità e su tutti gli organi che eseguono compiti cantonali.
-2 Esso si compone di 90 membri. 27
+2 Esso si compone di 90 membri. 28
 
 § 62
 
@@ -1190,7 +1190,7 @@ procede a tali modifiche contestualmente all’approvazione del trattato.
 Consiglio può istituire commissioni che consigliano il Consiglio di Stato durante i
 negoziati.
 
-27
+28
 
 Accettato nella votazione popolare del 22 set. 1991, in vigore dal 1° gen. 1994. Garanzia
 dell’AF del 9 giu. 1993 (FF 1993 II 992 art. 1 I 805).
@@ -1449,7 +1449,7 @@ Amministrazione cantonale
 
 1 L’amministrazione cantonale comprende cinque dipartimenti e la Cancelleria dello
 
-Stato. Gli organi dei distretti sono le segreterie distrettuali.28
+Stato.29
 2 Ogni membro del Consiglio di Stato dirige un dipartimento.
 3 La Cancelleria dello Stato funge da segretariato generale del Gran Consiglio e del
 
@@ -1481,7 +1481,7 @@ a.
 
 le grandi linee dell’organizzazione del Consiglio di Stato e dell’amministrazione cantonale;
 
-b.29 le grandi linee della normativa concernente il personale;
+b.30 le grandi linee della normativa concernente il personale;
 c.
 
 la procedura e la giustizia amministrative.
@@ -1490,11 +1490,11 @@ la procedura e la giustizia amministrative.
 
 glio di Stato e in ordinanze.
 
-28
 29
+30
 
-Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia
-dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 2, 2010 7007).
+Accettato nella votazione popolare del 17 giu. 2012, in vigore dal 1° gen. 2014. Garanzia
+dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 3 3267).
 Accettata nella votazione popolare del 23 nov. 1997, in vigore dal 1° apr. 1998. Garanzia
 dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 4 2157).
 
@@ -1512,8 +1512,8 @@ Statuto e indipendenza
 1 Tutti i tribunali sottostanno al solo diritto e sono indipendenti nelle loro decisioni.
 2 Essi dirigono l’amministrazione giudiziaria. La legge può autorizzarli a emanare
 
-disposizioni di esecuzione.30
-3 Il Tribunale cantonale rappresenta i tribunali nei rapporti con altre autorità.31
+disposizioni di esecuzione.31
+3 Il Tribunale cantonale rappresenta i tribunali nei rapporti con altre autorità.32
 
 § 83
 
@@ -1525,11 +1525,8 @@ a.
 
 i giudici di pace;
 
-b.
-
-i tribunali distrettuali;
-
-c.32 il Tribunale cantonale.
+b.33 i tribunali circondariali civili;
+c.34 il Tribunale cantonale.
 2 La legge può prevedere che determinate controversie siano giudicate da tribunali
 
 speciali.
@@ -1537,7 +1534,7 @@ speciali.
 
 I lodi possono essere impugnati dinanzi ai tribunali del Cantone nella misura prevista
 dalla legge.
-§ 8433
+§ 8435
 
 Giustizia penale
 
@@ -1566,10 +1563,11 @@ ro e la procura dei minorenni.
 
 d’infliggere multe.
 
-30
 31
 32
 33
+34
+35
 
 22
 
@@ -1577,6 +1575,8 @@ Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° apr. 2002
 dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 5 3177).
 Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° apr. 2002. Garanzia
 dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 5 3177).
+Accettato nella votazione popolare del 17 giu. 2012, in vigore dal 1° apr. 2014. Garanzia
+dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 3 3267).
 Accettata nella votazione popolare del 10 giu. 2001, in vigore dal 1° apr. 2002. Garanzia
 dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 5 3177).
 Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia
@@ -1584,7 +1584,7 @@ dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 2, 2010 7007).
 
 Basilea Campagna
 
-§ 8534
+§ 8536
 
 131.222.2
 
@@ -1608,7 +1608,7 @@ d.
 
 il Tribunale cantonale;
 
-e.35 il giudice dei provvedimenti coercitivi.
+e.37 il giudice dei provvedimenti coercitivi.
 2 I conflitti di competenza tra le autorità amministrative e il Tribunale cantonale sono
 decisi da quest’ultimo.
 
@@ -1616,8 +1616,8 @@ decisi da quest’ultimo.
 
 Giurisdizione costituzionale
 
-1 La giurisdizione costituzionale è esercitata dal Tribunale cantonale.36
-2 Come Corte costituzionale, il Tribunale cantonale pronuncia su:37
+1 La giurisdizione costituzionale è esercitata dal Tribunale cantonale.38
+2 Come Corte costituzionale, il Tribunale cantonale pronuncia su:39
 
 a.
 
@@ -1652,14 +1652,14 @@ Organizzazione e procedura
 
 1 La legge disciplina le grandi linee dell’organizzazione, nonché la competenza e la
 
-procedura dei tribunali. Dev’essere garantito un procedimento celere e affidabile.38
+procedura dei tribunali. Dev’essere garantito un procedimento celere e affidabile.40
 2 Un tribunale può essere suddiviso in sezioni e operare in più ordini di giurisdizione.
 
-34
-35
 36
 37
 38
+39
+40
 
 Accettato nella votazione popolare del 10 giu. 2001, in vigore dal 1° apr. 2002. Garanzia
 dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 5 3177).
@@ -1679,10 +1679,10 @@ dell’AF del 23 set. 2002 (FF 2002 5883 art. 1 n. 5 3177).
 Costituzioni cantonali
 
 3 Il Tribunale cantonale esercita la vigilanza sui tribunali del Cantone e ne riferisce
-annualmente al Gran Consiglio.39
+annualmente al Gran Consiglio.41
 4 La legge disciplina le condizioni e la competenza per l’elezione dei membri straor-
 
-dinari dei tribunali.40
+dinari dei tribunali.42
 
 5. Difensore civico
 § 88
@@ -1709,7 +1709,7 @@ Non può però né modificare, né annullare atti giuridici.
 3 Il difensore civico ha il diritto di prendere visione degli atti e di farsi dare tutte le
 
 informazioni necessarie. È tenuto al segreto come le autorità o i pubblici dipendenti
-che si sono occupati del caso.41
+che si sono occupati del caso.43
 4 Il difensore civico fa rapporto al Gran Consiglio almeno una volta all’anno.
 
 Sezione sesta: Compiti pubblici
@@ -1721,9 +1721,9 @@ Base costituzionale
 L’assunzione di nuovi compiti cantonali il cui adempimento non sia imposto al Cantone dal diritto federale richiede una modifica della Costituzione. Tale modifica è
 sottoposta al Popolo contestualmente alle disposizioni legali di esecuzione.
 
-39
-40
 41
+42
+43
 
 24
 
@@ -1913,20 +1913,20 @@ promuovono l’integrazione professionale e sociale dei disabili.
 
 Alloggio
 
-1 Il Cantone e i Comuni possono accordare agevolazioni in materia di pigioni.42
+1 Il Cantone e i Comuni possono accordare agevolazioni in materia di pigioni.44
 2 I Comuni aiutano le persone in cerca di alloggio e si prendono cura dei senzatetto.
 3 Il Cantone istituisce un ufficio di conciliazione per le controversie in materia di lo-
 
 cazione.
-§ 106a43
+§ 106a45
 
 Promozione dell’accesso alla proprietà dell’abitazione
 
 1 Il Cantone promuove la costruzione di abitazioni e l’acquisto di appartamenti e
 
 case per uso personale, nonché le attività degli enti e delle organizzazioni che operano nel settore della costruzione di abitazioni di utilità pubblica.
-42
-43
+44
+45
 
 Accettato nella votazione popolare del 19 ott. 2003, in vigore dal 1° nov. 2003. Garanzia
 dell’AF del 6 ott. 2005 (FF 2005 5337 art. 1 n. 3 2579).
@@ -2066,7 +2066,7 @@ energetica cantonale. Fa in modo che sul territorio cantonale e nelle sue vicina
 
 Costituzioni cantonali
 
-non vengano costruite centrali nucleari a fissione, impianti di ritrattamento di combustibile nucleare o depositi di scorie mediamente o altamente radioattive.44
+non vengano costruite centrali nucleari a fissione, impianti di ritrattamento di combustibile nucleare o depositi di scorie mediamente o altamente radioattive.46
 3 Il Cantone e i Comuni possono partecipare a impianti di approvvigionamento ener-
 
 getico e, in caso di necessità, costruire e gestire essi stessi impianti del genere.
@@ -2115,7 +2115,7 @@ Costruzioni e misurazioni catastali
 1 Il Cantone disciplina le costruzioni, nonché le misurazioni catastali e il catasto.
 2 Esso disciplina altresì le ricomposizioni particellari e le rettifiche di confini.
 
-44
+46
 
 30
 
@@ -2193,7 +2193,7 @@ la concessione di prestiti e il comparto assicurativo.
 31
 
 131.222.2
-§ 12445
+§ 12447
 
 Costituzioni cantonali
 
@@ -2232,7 +2232,7 @@ zi.
 Banca cantonale
 
 Il Cantone gestisce una banca cantonale che ha segnatamente lo scopo di fornire capitali e di promuovere lo sviluppo economico e sociale.
-§ 127a46
+§ 127a48
 
 Porti renani
 
@@ -2248,8 +2248,8 @@ sicurati contro i danni presso un istituto del Cantone.
 
 cose.
 
-45
-46
+47
+48
 
 32
 
@@ -2339,9 +2339,9 @@ g.
 
 una tassa sui veicoli a motore;
 
-h.47 una tassa sugli apparecchi automatici da gioco, sulle sale da gioco e sulle case da gioco.
+h.49 una tassa sugli apparecchi automatici da gioco, sulle sale da gioco e sulle case da gioco.
 
-47
+49
 
 Accettata nella votazione popolare del 24 set. 2000, in vigore dal 1° gen. 2001. Garanzia
 dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 5 4365).
@@ -2423,7 +2423,7 @@ l’uso personale dell’abitazione da parte del proprietario.
 
 3 La sottrazione e la frode fiscali devono essere combattute con sanzioni efficaci.
 
-§ 133a48
+§ 133a50
 
 Legge fiscale semplice, facilmente comprensibile e trasparente
 
@@ -2431,7 +2431,7 @@ Legge fiscale semplice, facilmente comprensibile e trasparente
 
 dichiarazione d’imposta deve poter essere compilata in poco tempo e verificata
 agevolmente.
-48
+50
 
 34
 
@@ -2610,7 +2610,7 @@ federale.
 
 Abrogazione del diritto anteriore
 
-1 La Costituzione del Cantone di Basilea Campagna del 4 aprile 189249 è abrogata.
+1 La Costituzione del Cantone di Basilea Campagna del 4 aprile 189251 è abrogata.
 2 Le disposizioni di contenuto contrario alla presente Costituzione cessano di avere
 
 vigore.
@@ -2622,7 +2622,7 @@ Ultrattività parziale del diritto anteriore
 
 Costituzione rimangono in vigore.
 
-49
+51
 
 [Übersicht Systematische Gesetzessammlung (SGS) Basel-Landschaft, GS 14 177]
 
@@ -2693,7 +2693,7 @@ Le disposizioni concernenti l’adempimento di compiti pubblici prive di base co
 
 Basilea Campagna
 
-§ 15550
+§ 15552
 
 131.222.2
 
@@ -2701,7 +2701,7 @@ Liquidazione patrimoniale concernente il Laufental
 
 Le spese che dovessero risultare per il Cantone di Basilea Campagna dalla liquidazione patrimoniale con il Cantone di Berna concernente il Laufental sono considerate
 definitivamente accettate.
-§ 15651
+§ 15653
 
 Riduzione del periodo amministrativo in seguito al passaggio al
 modello «pubblico ministero»
@@ -2715,7 +2715,7 @@ b.
 
 il capo dell’Ufficio speciale dei giudici istruttori.
 
-§ 15752
+§ 15754
 
 Periodo amministrativo del Tribunale di procedura in materia penale
 
@@ -2724,9 +2724,9 @@ periodo amministrativo 2010–2014 termina appena saranno conclusi tutti i proce
 subentrerà al Tribunale di procedura in materia penale, sempre che il diritto federale
 non preveda un’altra competenza giurisdizionale.
 
-50
-51
 52
+53
+54
 
 Accettato nella votazione popolare del 22 set. 1991, in vigore dal 1° gen. 1994. Garanzia
 dell’AF del 9 giu. 1993 (FF 1993 II 992 art. 1 I 805).
@@ -2896,7 +2896,7 @@ nell’adempimento dei compiti pubblici
 – elezione
 – degli organi del 25
 – dei giudici di pace 25
-– dei tribunali distrettuali 25
+– dei tribunali circondariali civili 25
 – del Consiglio di Stato 25
 – del Gran Consiglio 25
 – di deputati del 24
@@ -2978,7 +2978,6 @@ Cantone 60
 – capitale del 40
 – distretti
 – amministrativi del 41
-– distretti giudiziari del 42
 – territorio del 39
 – suprema autorità esecutiva del 71
 – trasporti 120
@@ -3010,7 +3009,9 @@ Chiesa (e) 136 ss
 – perequazione finanziaria tra le loro parrocchie 140
 – riconoscimento quali Chiese nazionali 136
 – sussidi 140
-Circondario elettorale 43
+Circondario
+– elettorale 43
+– giudiziario civile 42
 Cittadinanza
 – acquisto e perdita della 18
 – conferimento
@@ -3074,9 +3075,6 @@ Comune (i) 44 ss
 – all’alloggio 17
 – alla formazione 17
 – diritto di voto nei Comuni patriziali 21
-– distretti
-– amministrativi 41
-– giudiziari 42
 – divisione del 46
 – doveri individuali 20
 – elezioni
@@ -3091,12 +3089,12 @@ politico 46
 – giurisdizione costituzionale 86
 – imposte comunali 132
 – integrazione sociale 95
-
-Basilea-Campagna
-
 – lingua ufficiale 57
 – mezzi di esistenza 16
 – modifiche dei confini dei 46
+
+Basilea-Campagna
+
 – multe inflitte da autorità comunali 84
 – nomadi 109
 – organizzazione comunale
@@ -3153,11 +3151,11 @@ Comuni 60
 – vigilanza sui 45
 Comunità religiose
 – altre 136
-
-131.222.2
 – Chiese nazionali 136
 Consiglio di Stato 71 ss
 – accordi amministrativi 77
+
+131.222.2
 – amministrazione cantonale 76
 – attività normativa del 74
 – autonomia delle Chiese nazionali 137
@@ -3213,14 +3211,14 @@ Consorzi
 – imposte 130
 – tributi 130
 Corpo elettorale 22
+Costituente
+– elezione della 144
+– revisione totale della costituzione 144
 
 43
 
 131.222.2
 
-Costituente
-– elezione della 144
-– revisione totale della costituzione 144
 Costituzione
 – assunzione di nuovi compiti cantonali 90
 – attività amministrativa 76
@@ -3274,15 +3272,15 @@ Diritto (i) ingresso
 – contenuto ed esercizio dei diritti popolari
 38
 – contratto di diritto pubblico 49a
+– codice di diritto processuale penale svizzero 157
+– diritti
+– costituzionali 86
+– di
 
 44
 
 Costituzioni cantonali
 
-– codice di diritto processuale penale svizzero 157
-– diritti
-– costituzionali 86
-– di
 – partecipazione 48, 67
 – regalia 126
 – patrimoniali 6
@@ -3337,14 +3335,14 @@ Costituzioni cantonali
 – al risarcimento dei danni in caso di responsabilità 13
 – alla naturalizzazione 19
 – anteriore 147, 148
-
-Basilea-Campagna
-
 – cantonale 132
 – costituzionale cantonale 76
 – di consultare gli altri atti ufficiali 55, 89
 – di voto 50, 138
 – federale 86, 90, 104, 137, 141
+
+Basilea-Campagna
+
 – semplificazione del 133a
 – pubblico 136, 139
 – privato 75, 80
@@ -3379,7 +3377,7 @@ Elezioni e nomina
 – Consiglio di Stato 25
 – giudici di pace 25
 – Gran Consiglio 25
-– tribunali distrettuali 25
+– tribunali circondariali civili 25
 – comunali 26
 – Consiglio comunale 26
 – Commissione comunale 26
@@ -3397,12 +3395,13 @@ volontà del corpo elettorale 22
 Espropriazione
 – piena indennità in caso di
 – espropriazione 13
-
-131.222.2
 – importante restrizione della proprietà è
 dovuta 13
 Fanciulli
 – misure compensative 100
+
+131.222.2
+
 Firme
 – firmare iniziative 22
 – iniziativa generica 28
@@ -3457,14 +3456,14 @@ Gran Consiglio 61 ss
 – revisione della Costituzione
 – parziale 145
 – totale 144
-
-45
-
-131.222.2
 – statuto del 61
 – trattati 64
 – votazioni
 – facoltative 31
+
+45
+
+131.222.2
 – obbligatorie 30
 Grazia
 – competenza del Gran Consiglio 67
@@ -3518,13 +3517,13 @@ Incompatibilità 51, 72
 – revisione totale 144
 Informazioni
 – informazioni
+– giuridiche 9
+– necessarie 89
 
 46
 
 Costituzioni cantonali
 
-– giuridiche 9
-– necessarie 89
 Iniziativa
 – controprogetto 29
 – dichiarazione di non validità 29
@@ -3576,11 +3575,11 @@ movimento 9
 – della ricerca 6
 – di associazione 6
 – di coscienza 6, 95
+– di credo 6, 95
+– di domicilio 6
 
 Basilea-Campagna
 
-– di credo 6, 95
-– di domicilio 6
 – di manifestazione 6
 – di movimento 6
 – di opinione 6
@@ -3635,10 +3634,10 @@ Parità
 affittuari 106a
 Periodo amministrativo 49a, 53
 – Consiglio di Stato
-
-131.222.2
 – presidente 67
 – vicepresidente 67
+
+131.222.2
 – altri membri dei tribunali cantonali 67
 – cancelliere dello Stato 67
 – difensore civico 67
@@ -3694,11 +3693,12 @@ Protezione
 – dell’ambiente 112, 121
 – della natura 102
 – della sfera privata 6
+– delle telecomunicazioni 6
 
 47
 
 131.222.2
-– delle telecomunicazioni 6
+
 Pubblicità
 – dei dibattiti del Gran Consiglio 55
 – delle udienze dei tribunali sono pubblici 55
@@ -3794,7 +3794,7 @@ Tribunale (i) 82 ss
 tribunali cantonali 67
 – atti normativi di ultima istanza delle Chiese
 nazionali 141
-– Condizioni di
+– condizioni di
 – assunzione 50
 – eleggibilità 50
 – conflitti di competenza 67
@@ -3814,7 +3814,7 @@ nazionali 141
 85
 – giurisdizione civile 83
 – Tribunale cantonale 83
-– tribunali distrettuali 83
+– tribunali circondariali civili 83
 
 Basilea-Campagna
 
@@ -3836,7 +3836,7 @@ Basilea-Campagna
 – eccezione legali alla 55
 – rappresenta dei tribunali 82
 – sede del Tribunale cantonale 40
-– tribunali distrettuali 25
+– tribunali circondariali civili 25
 – tutela giurisdizionale 9
 Uguaglianza
 – uguaglianza giuridica 7
