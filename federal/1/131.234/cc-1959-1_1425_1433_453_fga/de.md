@@ -4,338 +4,313 @@ sr: "131.234"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga"
 title: "Verfassung der Republik und des Kantons Genf, vom 24. Mai 1847"
 lang: "de"
-version: "2013-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga/20130311/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1_1425_1433_453_fga-20130311-de-pdf-a.pdf"
+version: "2013-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga/20130923/de/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1_1425_1433_453_fga-20130923-de-pdf-a.pdf"
 format: "pdf"
 ---
 
-131.234
-
-Übersetzung1
-
 Verfassung
 der Republik und des Kantons Genf
-vom 24. Mai 1847 (Stand am 11. März 2013)2
 
-Das Genfer Volk gibt sich folgende Staatsverfassung:
+131.234
 
-Erster Titel: Staat
+(KV-GE)
+vom 14. Oktober 2012 (Stand am 20. März 2014)1
+
+Präambel
+Das Volk des Kantons Genf,
+in Anerkennung seines humanistischen, geistigen, kulturellen und wissenschaftlichen Erbes sowie seiner Zugehörigkeit zur Schweizerischen Eidgenossenschaft,
+überzeugt vom Reichtum, den die fortwährenden Beiträge und die Vielfalt seiner
+Angehörigen darstellen,
+entschlossen, seinen Sozialvertrag zur Wahrung von Recht und Frieden zu erneuern
+und für das Wohl der heutigen und künftigen Generationen zu sorgen,
+der Weltoffenheit Genfs, seiner humanitären Bestimmung und den Grundsätzen der
+Universellen Erklärung der Menschenrechte verbunden,
+entschlossen, die auf Beschlüssen der Mehrheit und Respekt der Minderheiten
+gründende Republik zu stärken,
+unter Beachtung des Bundes- und des Völkerrechts,
+nimmt folgende Verfassung an:
+
+1. Titel: Allgemeine Bestimmungen
 Art. 1
-Souveränität
 
-1 Die Republik Genf bildet einen der souveränen Kantone der Schwei-
+Republik und Kanton Genf
 
-zerischen Eidgenossenschaft.
-2 Die Souveränität beruht auf dem Volke; alle staatlichen Machtbefug-
+1 Die Republik Genf ist ein demokratischer Rechtsstaat, der auf Freiheit, Gerechtig-
 
-nisse und öffentlichen Ämter sind nur eine Übertragung seiner höchsten Gewalt.
-3 Das Volk besteht aus der Gesamtheit der Bürger.
-4 Die Regierungsform ist die einer repräsentativen Demokratie.
+keit, Verantwortung und Solidarität gründet.
+2 Sie bildet einen der souveränen Kantone der Schweizerischen Eidgenossenschaft
 
-Zweiter Titel: Erklärung der Persönlichen Rechte
-Art. 2
-Gleichheit vor
-dem Gesetz
-
-1 Alle Genfer sind vor dem Gesetze gleich.
-2 Das Genfer Volk verzichtet auf jede Unterscheidung nach Territorien
-
-und alle Rechtsungleichheiten, welche sich aus Verträgen oder aus der
-Verschiedenheit der Herkunft zwischen den Bürgern des Kantons
-ergeben könnten.
-
-Bereinigt am 7. Nov. 1958, angenommen in der Volksabstimmung vom 7. Dez. 1958 und in
-Kraft seit 19. Dez. 1958 (Rechtsgültige Sammlung der Gesetze und Regierungserlasse der
-Republik und des Kantons Genf, RG, 144 217 298). Gewährleistungsbeschluss vom
-12. Juni 1959 unter dem Vorbehalt dass die Art. 10, 21, 43, 107, 127, 176 und 178 in
-Übereinstimmung mit dem Bundesrecht, namentlich mit den Art. 12, 19, 43, 60 und 69ter BV
-angewendet werden (BBl 1959 I 1578 1425; BS 1 3). Siehe heute die neue Bundesverfassung
-vom 18. April 1999 (SR 101).
-1
-Der Text in der französischen Originalsprache findet sich unter der gleichen Nummer in
-der entsprechenden Ausgabe dieser Sammlung.
-2
-Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der
-kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des
-letzten im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
-
-1
-
-131.234
-
-Kantonsverfassungen
-
-Art. 2 A3
-Gleichheit
-zwischen Mann
-und Frau
-
-1 Mann und Frau sind gleichberechtigt.
-2 Die gesetzgebenden und ausführenden Behörden haben Massnahmen
-
-zu treffen, um die Verwirklichung dieses Grundsatzes sicherzustellen;
-die richterlichen Behörden haben darüber zu wachen, dass dieser
-Grundsatz eingehalten wird.
-Art. 2 B4
-Familie
-
-Die Familie ist die Grundzelle der Gesellschaft. Ihre Rolle in der Gemeinschaft soll verstärkt werden.
-Art. 3
-
-Persönliche
-Freiheit
-
-1 Die persönliche Freiheit ist gewährleistet.
-2 …5
-
-Art. 46
-Unschuldsvermutung
-
-Bis zum Nachweis der Schuld nach dem Gesetz ist jede Person, die
-einer strafbaren Tat beschuldigt wird, als unschuldig zu betrachten.
-Art. 5
-
-Gerichtsstand
-
-Niemand darf seinem zuständigen Richter entzogen werden.
-Art. 6
-
-Unverletzlichkeit 1 Das Eigentum ist unverletzlich.
-des Eigentums
-2 Vorbehalten bleiben jedoch gesetzliche Bestimmungen, wonach im
-
-Interesse des Staates oder einer Gemeinde, gegen vorausgehende gerechte Entschädigung, die zwangsweise Abtretung von unbeweglichem
-Eigentum gefordert werden kann. Diesfalls wird diese Notwendigkeit
-für den Staat oder für die betreffende Gemeinde von der gesetzgebenden Behörde deklariert, die Entschädigung wird von den Gerichten
-bestimmt.
-3
-
-4
-
-5
-6
-
-2
-
-Angenommen in der Volksabstimmung vom 6. Dez. 1987, in Kraft seit 14. Dez. 1987.
-Gewährleistungsbeschluss vom 21. Juni 1989 (BBl 1989 II 952 Art. 1 Ziff. 4,
-1988 III 509).
-Ursprünglich Art. 2 A. Angenommen in der Volksabstimmung vom 2. Dez. 1984, in Kraft
-seit 30. Dez. 1984. Gewährleistungsbeschluss vom 3. Okt. 1985 (BBl 1985 II 1344 Art. 1
-Ziff. 2 525).
-Aufgehoben in der Volksabstimmung vom 25. Sept. 1977, mit Wirkung seit 1. Jan. 1978.
-Gewährleistungsbeschluss vom 20. Juni 1978 (BBl 1978 I 1599 Art. 1 Ziff. 6 1265).
-Angenommen in der Volksabstimmung vom 25. Sept. 1977, in Kraft seit 1. Jan. 1978.
-Gewährleistungsbeschluss vom 20. Juni 1978 (BBl 1978 I 1599 Art. 1 Ziff. 6 1265).
-
-131.234
-
-Genf
-
-Art. 77
-Konfiszierung
-
-Die allgemeine Konfiszierung von Vermögen darf nicht eingeführt
+und übt die Befugnisse aus, die dieser nicht durch die Bundesverfassung übertragen
 werden.
 
-Pressefreiheit
+Angenommen in der Volksabstimmung vom 14. Okt. 2012, in Kraft seit 1. Juni 2013, mit Ausnahme der Artikel 229 Absatz 2 und 231, welche mit Annahme dieser Verfassung von den
+Stimmberechtigten in Kraft getreten sind (siehe Art. 224 Abs. 2). Gewährleistungsbeschluss
+vom 20. März 2014 (BBl 2014 3017, 2013 9275 9283).
+1
+Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten
+im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
 
-1 Die Pressefreiheit ist gewährleistet.
-
-Art. 8
-2 Das Gesetz ahndet den Missbrauch dieser Freiheit.
-3 Die Vorzensur darf nicht eingeführt werden.
-4 Die Presseerzeugnisse dürfen keiner fiskalischen Belastung unter-
-
-worfen werden.
-Art. 9
-Niederlassungsfreiheit
-
-1 Das Recht der freien Niederlassung ist allen Bürgern gewährleistet.
-2 Das Gleiche gilt – mit Vorbehalt der durch das allgemeine Interesse
-
-bedingten und gesetzlich normierten Beschränkungen – auch für die
-Gewerbefreiheit.
-Art. 10
-Unterrichtsfreiheit
-
-1 Die Freiheit des Unterrichts ist allen Genfern gesichert, mit Vorbe-
-
-halt der von den Gesetzen im Interesse der öffentlichen Ordnung oder
-der guten Sitten getroffenen Bestimmungen.
-2 Ausländer dürfen erst unterrichten, nachdem sie eine Bewilligung
-
-des Staatsrates erhalten haben.
-Art. 10 A8
-Tagesbetreuung
-
-1 Familien können für ihre Kinder, die während ihrer obligatorische
-
-Schulzeit an einer öffentlichen Schule unterrichtet werden, an allen
-Schultagen eine Tagesbetreuung in Anspruch nehmen. Die Aktivitäten
-und Leistungen sind danach zu differenzieren, ob sie Kindern oder
-Jugendlichen angeboten werden. Der Besuch der Tagesbetreuung ist
-fakultativ.
-2 Die Tagesbetreuung ergänzt die Schulzeiten.
-3 Die Organisation und die Finanzierung der Tagesbetreuung sind je
-
-nach Schulstufe Sache der Gemeinden oder des Staats. Die Tages7
-8
-
-Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 21. Dez. 2010.
-Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 7, 2011 8041).
-
-3
+1
 
 131.234
+Art. 2
 
 Kantonsverfassungen
 
-betreuung erfolgt in partnerschaftlicher Zusammenarbeit mit den vom
-Staat oder den Gemeinden hierfür zugelassenen öffentlichen oder
-privaten Organisationen, Einrichtungen oder Vereinigungen. Der Staat
-stellt die Diversität und die Qualität des Angebots auf dem ganzen
-Kantonsgebiet sicher.
-4 Die Eltern beteiligen sich finanziell.
+Ausübung der Souveränität
 
-Art. 10 B9
-Recht auf
-Wohnung
+1 Die Souveränität beruht auf dem Volke, das sie direkt oder durch Wahl ausübt.
 
-1 Das Recht auf Wohnung ist gewährleistet.
-2 Der Staat und die Gemeinden fördern mit geeigneten Massnahmen
+Alle staatlichen Machtbefugnisse und öffentlichen Ämter sind nur eine Übertragung
+seiner höchsten Gewalt.
+2 Der Aufbau des Staates und die Ausübung staatlicher Macht beruhen auf dem
 
-die Erstellung von Wohnraum – sowohl von Mietwohnungen als auch
-von Wohnraum für den Eigenerwerb – entsprechend den anerkannten
-Bedürfnissen der Bevölkerung.
-3 Zu diesem Zweck führen sie in den Schranken des Bundesrechts eine
+Grundsatz der Gewaltenteilung.
+3 Die Behörden arbeiten zur Erreichung der Ziele des Staates zusammen.
 
-soziale Wohnpolitik, insbesondere durch:
-a.
+Art. 3
 
-die Bekämpfung der Bodenspekulation;
+Weltlicher Stand
 
-b.
+1 Der Staat ist weltlich. Er verhält sich in religiösen Fragen neutral.
+2 Er entlöhnt und unterstützt keine Kultustätigkeiten.
+3 Die Behörden unterhalten Beziehungen mit den religiösen Gemeinschaften.
 
-den Bau und die Subventionierung von Wohnraum, vorab von
-Wohnungen mit niedrigen Mieten;
+Art. 4
 
-c.
+Gebiet
 
-eine aktive Landerwerbspolitik;
+Der Kanton umfasst das Gebiet, das ihm durch die Eidgenossenschaft gewährleistet
+ist. Er setzt sich aus Gemeinden zusammen.
+Art. 5
 
-d.
+Sprache
 
-die Vergabe von Baurechten an Organisationen, welche Sozialwohnungen bauen wollen und nicht gewinnstrebig handeln;
+1 Amtssprache ist das Französische.
+2 Der Staat fördert den Erwerb und die Verwendung der französischen Sprache. Er
 
-e.
+sorgt für deren Pflege.
+Art. 6
 
-Unterstützung bei der Suche nach finanziellen Mitteln für das
-Bauen;
+Bürgerrecht
 
-f.
+Das Gesetz regelt Erwerb und Verlust des Genfer Bürgerrechts.
+Art. 7
 
-das Ergreifen von geeigneten Massnahmen, um Wohnungen
-wieder dem Wohnungsmarkt zuzuführen, welche zu Spekulationszwecken leerstehen;
+Wappen und Devise
 
-g.
+1 Das Wappen der Republik und des Kantons Genf vereint einen
 
-das Ergreifen von geeigneten Massnahmen, um Obdachlosigkeit zu verhindern, insbesondere in Fällen von Zwangsräumungen;
+schwarzen Adler mit Krone auf gelbem Hintergrund und einen
+goldenen Schlüssel auf rotem Hintergrund. Das Zimier stellt eine
+Sonne dar, die am oberen Rand aufgeht und die drei Buchstaben IHS
+in griechischer Schrift trägt.
+2 Die Devise lautet «Post tenebras lux».
 
-h.
+Art. 8
 
-eine aktive Vermittlungspolitik im Falle von Wohnkonflikten.10
+Ziele
 
-Art. 11
-Petitionsrecht
+Die Republik und der Kanton Genf gewährleistet die Grundrechte und tritt für die
+gemeinsame Wohlfahrt, den gesellschaftlichen Zusammenhalt und den sozialen
+Frieden, die Sicherheit und die Bewahrung der natürlichen Ressourcen ein.
 
-1 Das Recht, Petitionen an den Grossen Rat und an die übrigen verfas-
-
-sungsmässigen Behörden zu richten, ist gewährleistet.
-2 Das Gesetz regelt die Ausübung dieses Rechts.
-9
-
-10
-
-4
-
-Ursprünglich: Art. 10A. Angenommen in der Volksabstimmung vom 16. Febr. 1992, in
-Kraft seit 7. März 1992. Gewährleistungsbeschluss vom 17. Dez. 1992 (BBl 1994 III 894
-Art. 1 Ziff. 4, 1992 V 1221).
-Angenommen in der Volksabstimmung vom 28. Nov. 1993, in Kraft seit 18. Dez. 1993.
-Gewährleistungsbeschluss vom 14. Dez. 1994 (BBl 1995 I 10 Art. 1 Ziff. 3, 1994 II 1377).
+2
 
 131.234
 
 Genf
 
-Dritter Titel:11
-Persönliche Freiheit und Unverletzlichkeit der Wohnung
-Art. 1212
-Persönliche
-Freiheit
+Art. 9
 
-Niemand darf seiner Freiheit beraubt werden, ausser unter den vom
-Gesetz vorgesehenen Bedingungen.
+Grundsätze staatlichen Handelns
+
+1 Der Staat handelt in Ergänzung zu privater Initiative und persönlicher Verantwor-
+
+tung im Dienste der Allgemeinheit.
+2 Staatliches Handeln stützt sich auf das Recht und liegt im öffentlichen Interesse. Es
+
+ist verhältnismässig.
+3 Es wird auf transparente Weise, in Treu und Glauben und unter Beachtung des
+
+Bundes- und Völkerrechts ausgeübt.
+4 Es muss sachdienlich, wirksam und effizient sein.
+
+Art. 10
+
+Nachhaltigkeit
+
+Staatliches Handeln richtet sich an einer ausgewogenen und nachhaltigen Entwicklung aus.
+Art. 11
+
+Information
+
+1 Der Staat informiert umfassend, holt regelmässig Stellungnahmen ein und schafft
+
+den Rahmen für Absprachen.
+2 Die
+
+Rechtsnormen werden veröffentlicht. Die betreffenden Weisungen werden
+veröffentlicht, sofern kein überwiegendes öffentliches Interesse dagegen spricht.
+Art. 12
+
+Haftung
+
+1 Der Staat haftet für Schäden, die seine Beamtinnen und Beamten in Ausübung
+
+amtlicher Tätigkeiten widerrechtlich verursacht haben.
+2 Das Gesetz legt fest, unter welchen Bedingungen der Staat für Schäden haftet, die
+
+seine Beamtinnen und Beamten in Ausübung amtlicher Tätigkeiten rechtmässig
+verursacht haben.
 Art. 13
 
-Unverletzlichkeit
-der Wohnung
+Eigenverantwortung
 
-Die Wohnung ist unverletzlich.
-Art. 14–3713
-Art. 38
+1 Jede Person muss die Rechtsordnung beachten.
+2 Jede Person nimmt ihre eigene Verantwortung für sich selbst, ihre Familie, die
 
-Schuldverhaft
+anderen, die Allgemeinheit, die künftigen Generationen und die Umwelt wahr.
 
-Der Schuldverhaft ist verboten.
-Art. 3914
+2. Titel: Grundrechte
+Art. 14
 
-Gegenstände
-gesetzlicher
-Regelung
+Menschenwürde
 
-11
-12
-13
-14
+1 Die Menschenwürde ist unantastbar.
+2 Die Todesstrafe ist verboten.
 
-Auf dem Wege der Gesetzgebung werden geregelt:
-a.
+3
 
-die Raumbesichtigungen, die für die öffentliche Gesundheit
-und Gesundheitspflege erforderlich sind;
+131.234
+Art. 15
 
-b.
+Kantonsverfassungen
 
-die Besichtigung von Räumen in Bauten, die für die Öffentlichkeit gefährlich oder schädlich sind;
+Rechtsgleichheit
 
-c.
+1 Alle Menschen sind vor dem Gesetze gleich.
+2 Niemand darf diskriminiert werden, namentlich nicht wegen der Herkunft, der
 
-die administrativen Massnahmen bezüglich der Geisteskranken, der Alkoholiker und der Suchtkranken;
+sozialen Stellung, der sexuellen Orientierung, der Überzeugung oder wegen einer
+Behinderung.
+3 Frau und Mann sind gleichberechtigt. Das Gesetz sorgt für ihre rechtliche und
 
-d.
+tatsächliche Gleichstellung, vor allem in Familie, Ausbildung und Arbeit.
+4 Frau und Mann haben Anspruch auf gleichen Lohn für gleichwertige Arbeit.
 
-die Identitätskontrolle;
+Art. 16
 
-e.
+Rechte der Behinderten
 
-die strafrechtlichen Massnahmen gegen Kinder und Jugendliche;
+1 Für Behinderte sind der Zugang zu Bauten und Anlagen sowie die Inanspruchnah-
 
-f.
+me von Einrichtungen und Leistungen, die für die Öffentlichkeit bestimmt sind,
+gewährleistet.
+2 In ihrem Verhältnis zum Staat haben die Behinderten einen Anspruch darauf,
 
-die Ausweisungs- und Auslieferungsmassnahmen.
+Informationen zu erhalten und in einer ihren Bedürfnissen und Fähigkeiten entsprechenden Form zu kommunizieren.
+3 Die Gebärdensprache ist anerkannt.
 
-Angenommen in der Volksabstimmung vom 25. Sept. 1977, in Kraft seit 1. Jan. 1978.
-Gewährleistungsbeschluss vom 20. Juni 1978 (BBl 1978 I 1599 Art. 1 Ziff. 6 1265).
-Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-Aufgehoben in der Volksabstimmung vom 17. Mai 2009, mit Wirkung seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-Angenommen in der Volksabstimmung vom 26. Sept. 1982, in Kraft seit 16. Okt. 1982.
-Gewährleistungsbeschluss vom 22 Juni 1983 (BBl 1983 II 717 Art. 1 Ziff. 4 449).
+Art. 17
+
+Willkürverbot und Schutz von Treu und Glauben
+
+Jede Person hat Anspruch darauf, ohne Willkür und nach Treu und Glauben behandelt zu werden.
+Art. 18
+
+Recht auf Leben und auf Unversehrtheit
+
+1 Jede Person hat Anspruch auf den Schutz des Lebens und der körperlichen und
+
+geistigen Unversehrtheit.
+2 Folter und jede andere Art grausamer, unmenschlicher oder erniedrigender Be-
+
+handlung oder Bestrafung sind verboten.
+3 Niemand darf in einen Staat ausgeschafft werden, in dem ihm Folter oder eine
+
+andere Art grausamer und unmenschlicher Behandlung oder Bestrafung oder eine
+andere schwere Schädigung der Unversehrtheit droht.
+Art. 19
+
+Recht auf eine gesunde Umwelt
+
+Jede Person hat das Recht auf ein Leben in einer gesunden Umwelt.
+Art. 20
+
+Persönliche Freiheit
+
+Jede Person hat das Recht auf persönliche Freiheit, Sicherheit und Bewegungsfreiheit.
+
+4
+
+131.234
+
+Genf
+
+Art. 21
+
+Schutz der Privatsphäre
+
+1 Jede Person hat Anspruch auf Achtung ihres Privat- und Familienlebens, ihrer
+
+Wohnung sowie ihres Brief- und Fernmeldeverkehrs.
+2 Jede Person hat Anspruch auf Schutz vor Missbrauch ihrer persönlichen Daten.
+
+Art. 22
+
+Ehe, Familie und andere Lebensformen
+
+Jede Person hat das Recht, die Ehe zu schliessen, eine eingetragene Partnerschaft zu
+begründen, eine Familie zu gründen oder alleinstehend oder gemeinschaftlich eine
+andere Lebensform zu wählen.
+Art. 23
+
+Rechte des Kindes
+
+1 Die Grundrechte der Kinder sind zu wahren.
+2 Das Wohl des Kindes und dessen Anspruch auf rechtliches Gehör sind bei Ent-
+
+scheiden oder Verfahren, die es betreffen, gewährleistet.
+3 Die Kinder werden vor jeder Form der Misshandlung, der Ausbeutung, des wider-
+
+rechtlichen Verbringens oder der Prostitution geschützt.
+4 Der Anspruch auf eine Geburts- oder Adoptionszulage und auf eine monatliche
+
+Zulage für jedes Kind ist gewährleistet.
+Art. 24
+
+Recht auf Ausbildung
+
+1 Das Recht auf Erziehung, Aus- und Weiterbildung ist gewährleistet.
+2 Jede Person hat Anspruch auf eine unentgeltliche öffentliche Schulbildung.
+3 Jede Person ohne finanzielle Mittel für eine anerkannte Ausbildung hat Anspruch
+
+auf Unterstützung durch den Staat.
+Art. 25
+
+Glaubens- und Gewissensfreiheit
+
+1 Die Glaubens- und Gewissensfreiheit ist gewährleistet.
+2 Jede Person hat das Recht, ihre religiöse oder weltanschauliche Überzeugung frei
+
+zu wählen und allein oder in Gemeinschaft mit anderen zu bekennen.
+3 Jede Person hat das Recht, einer Religionsgemeinschaft beizutreten und daraus
+
+auszutreten.
+4 Niemand kann gehalten werden, an die Kosten eines Kultus beizutragen.
+
+Art. 26
+
+Meinungsfreiheit
+
+1 Jede Person hat das Recht, ihre Meinung frei zu bilden, zu äussern und zu verbrei-
+
+ten.
+2 Jede Person hat das Recht, Informationen frei zu empfangen, aus allgemein zu-
+
+gänglichen Quellen zu beschaffen und zu verbreiten.
 
 5
 
@@ -343,544 +318,540 @@ Gewährleistungsbeschluss vom 22 Juni 1983 (BBl 1983 II 717 Art. 1 Ziff. 4 449).
 
 Kantonsverfassungen
 
-Vierter Titel: Bürgerrecht
-Art. 4015
-Bürgerrecht
+3 Jede Person, die in guten Treuen und zum Schutz des öffentlichen Interesses dem
 
-Bürger und Bürgerinnen von Genf sind;
-a.
+zuständigen Organ rechtmässig festgestelltes gesetzeswidriges Verhalten meldet,
+wird angemessen geschützt.
+Art. 27
 
-Jene, die aufgrund früherer Gesetze als solche anerkannt wurden;
+Medienfreiheit
 
-b.
+1 Die Medienfreiheit und der Quellenschutz sind gewährleistet.
+2 Die Zensur ist verboten.
 
-Jene, die das Genfer Bürgerrecht gemäss dem Bundesrecht und
-nach den im kantonalen Recht massgeblichen Bestimmungen
-erhalten.
+Art. 28
 
-Art. 4116
-Politische Rechte
+Informationsrecht
 
-Den Bürgern steht die Ausübung der politischen Rechte ohne Unterschied des Geschlechtes vom vollendeten 18. Lebensjahr an zu, sofern
-auf sie nicht einer der durch den Artikel 43 vorgesehenen Fälle zutrifft.
-Art. 4217
+1 Das Recht auf Information ist gewährleistet.
+2 Jede Person hat das Recht, von den Informationen Kenntnis zu nehmen und Zu-
 
-Stimmrecht und
-Recht zur
-Unterzeichnung
-von Initiativen
-und Referenden
-auf Gemeindeebene für
-Ausländerinnen
-und Ausländer
+gang zu amtlichen Dokumenten zu erhalten, sofern kein überwiegendes Interesse
+dagegen spricht.
+3 Der Zugang zu den öffentlichen Medien ist gewährleistet.
+4 Jede Person hat Anspruch auf hinreichende und pluralistische Information, damit
 
-1 Ausländerinnen und Ausländer, die seit mindestens 8 Jahren ihren
+sie sich am politischen, wirtschaftlichen, sozialen und kulturellen Leben in vollem
+Umfang beteiligen kann.
+Art. 29
 
-rechtmässigen Wohnsitz in der Schweiz haben, üben ihr Stimmrecht in
-Gemeindeangelegenheiten und ihr Recht, Initiativen und Referenden
-zu unterzeichnen, an ihrem Wohnort aus.
-2 Im Übrigen ist die einschlägige Gesetzgebung des Bundes und des
+Kunstfreiheit
 
-Kantons anwendbar.
-Art. 43
+Die Freiheit der Kunst und des künstlerischen Schaffens ist gewährleistet.
+Art. 30
 
-Entzug18
+Wissenschaftsfreiheit
 
-Keine politischen Rechte kann im Kanton ausüben:
-a.19 wer aufgrund von Geisteskrankheit oder Geistesschwäche entmündigt ist;
+Die Freiheit der wissenschaftlichen Lehre und Forschung ist gewährleistet.
+Art. 31
 
-15
-16
+Vereinigungsfreiheit
 
-17
-18
+Die Vereinigungsfreiheit ist gewährleistet.
+Art. 32
 
-19
+Versammlungs- und Kundgebungsfreiheit
+
+1 Die Versammlungs- und Kundgebungsfreiheit ist gewährleistet.
+2 Versammlungen und Kundgebungen auf öffentlichem Grund können durch Gesetz
+
+einer Bewilligung unterstellt werden.
+Art. 33
+
+Petitionsrecht
+
+1 Jede Person hat das Recht, Petitionen an Behörden zu richten und dafür Unter-
+
+schriften zu sammeln; es dürfen ihr daraus keine Nachteile erwachsen.
+2 Die Behörden prüfen die an sie gerichteten Petitionen. Sie nehmen so rasch wie
+
+möglich Stellung dazu.
 
 6
-
-b.
-
-diejenigen, welche politische Rechte ausser dem Kanton ausüben;
-
-c.
-
-diejenigen, welche im Dienste einer auswärtigen Macht stehen.
-
-Angenommen in der Volksabstimmung vom 27. Sept. 1992, in Kraft seit 17. Okt. 1992.
-Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 10, II 180).
-Angenommen in der Volksabstimmung vom 15. Juni 1980, in Kraft seit 5. Juli 1980.
-Gewährleistungsbeschluss vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8,
-1980 III 1137).
-Angenommen in der Volksabstimmung vom 24. April 2005, in Kraft seit 2. Juni 2005.
-Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 7 2813).
-Angenommen in der Volksabstimmung vom 15. Juni 1980, in Kraft seit 5. Juli 1980.
-Gewährleistungsbeschluss vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8,
-1980 III 1137).
-Angenommen in der Volksabstimmung vom 15. Juni 1980, in Kraft seit 5. Juli 1980.
-Gewährleistungsbeschluss vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8,
-1980 III 1137).
 
 131.234
 
 Genf
 
-Art. 4420
-Art. 45
-Militärdienst
+Art. 34
 
-Jeder im Kanton Genf wohnhafte Schweizer ist zum Militärdienst
-verpflichtet, soweit nicht das Gesetz eine Enthebung verfügt.
+Eigentumsgarantie
 
-Fünfter Titel: Generalrat
-Art. 46
-Generalrat
+1 Das Eigentum ist gewährleistet.
+2 Enteignungen und Eigentumsbeschränkungen, die einer Enteignung gleichkom-
 
-Die Wähler in ihrer Gesamtheit bilden den Generalrat; dieser hält
-keine Beratungen.
-Art. 47
+men, werden voll entschädigt.
+Art. 35
 
-Zuständigkeiten
+Wirtschaftsfreiheit
 
-1 Der Generalrat wählt direkt die Legislative, die Exekutive, die Ge-
+1 Die Wirtschaftsfreiheit ist gewährleistet.
+2 Sie umfasst insbesondere die freie Wahl des Berufes und des Arbeitsplatzes sowie
 
-richtsbehörden und den Rechnungshof.21
-2 Seiner
+den freien Zugang zu einer privatwirtschaftlichen Betätigung und deren freie Ausübung.
+Art. 36
 
-Abstimmung unterliegen die Änderungen und Zusätze zur
-Verfassung, sowie die Änderungen der Bundesverfassung22.
+Koalitionsfreiheit
 
-Art. 48
-Abstimmungen
-und Wahlen
+1 Die Koalitionsfreiheit ist gewährleistet.
+2 Niemand darf wegen seiner Mitgliedschaft oder Tätigkeit in einer Arbeitnehmeror-
 
-1 Bei allen Abstimmungen und Wahlen übt der Wähler sein Stimm-
+ganisation benachteiligt werden.
+3 Informationen der Arbeitnehmerorganisationen sind an den Arbeitsstellen zugäng-
 
-recht in derjenigen Gemeinde aus, in deren Stimmregister er eingetragen ist.
-2 Der Wähler kann in einem Stimmlokal, mittels brieflicher Stimm-
+lich.
+4 Konflikte werden in erster Linie durch Verhandlung oder Mediation geregelt.
 
-abgabe oder, soweit es das Gesetz vorsieht, mittels elektronischer
-Stimmabgabe abstimmen.23
-3 Die kantonalen Wahlen finden in geheimer Listenwahl statt.24
-4 Die
+Art. 37
 
-Abstimmungen werden durch eine zentrale Wahlkommission
-kontrolliert, die vom Staatsrat ernannt wird.25
+Streikrecht
 
-20
+1 Das Recht auf Streik und das Recht auf Aussperrung sind gewährleistet, wenn sie
 
-21
-22
-23
-24
-25
+die Arbeitsbeziehungen betreffen und wenn keine Verpflichtungen entgegenstehen,
+den Arbeitsfrieden zu wahren oder Schlichtungsverhandlungen zu führen.
+2 Das Gesetz kann bestimmten Kategorien von Personen den Streik verbieten oder
 
-Aufgehoben in der Volksabstimmung vom 15. Juni 1980, mit Wirkung seit 5. Juli 1980.
-Gewährleistungsbeschluss vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8, 1980 III
-1137).
-Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 26. Jan. 2006.
-Gewährleistungsbeschluss vom 15. März 2007 (BBl 2007 2555, 2006 8785).
-SR 101
-Angenommen in der Volksabstimmung vom 8. Febr. 2009, in Kraft seit 1. Jan. 2010.
-Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
-Ursprünglich: Abs. 2
-Angenommen in der Volksabstimmung vom 8. Febr. 2009, in Kraft seit 1. Jan. 2010.
-Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
+das Recht auf Streik einschränken, um Mindestdienstleistungen sicherzustellen.
+Art. 38
+
+Recht auf Wohnung
+
+Das Recht auf Wohnung ist gewährleistet. Jede Person, die in Not ist, hat Anspruch
+auf angemessene Unterkunft.
+Art. 39
+
+Recht auf einen angemessenen Lebensstandard
+
+1 Jede Person hat Anspruch auf die Deckung ihres Lebensbedarfs zur Förderung
+
+ihrer sozialen und beruflichen Integration.
+2 Jede Person hat Anspruch auf die persönliche Pflege und Unterstützung, die sie
+
+wegen ihrer Gesundheit, ihres Alters oder einer Behinderung benötigt.
 
 7
 
 131.234
+Art. 40
 
 Kantonsverfassungen
 
-5 Die Staatskanzlei ist mit der Erwahrung der Abstimmungsresultate
+Verfahrensgarantien
 
-beauftragt und führt im Übrigen bei Wahlen eine zentralisierte Auszählung durch.26
-6 Das Ergebnis der Abstimmung wird durch den Staatsrat festgestellt,
+1 Jede Person hat in Verfahren Anspruch auf gleiche und gerechte Behandlung und
 
-der es nach Massgabe seiner Zuständigkeit als gültig erklärt.27
-Art. 4928
-Amtsantritt.
-Ergänzungswahlen. Abstimmungen
+auf Beurteilung innert angemessener Frist.
+2 Das rechtliche Gehör ist gewährleistet.
+3 Jede Person, die nicht über die erforderlichen Mittel verfügt, hat Anspruch auf
 
-1 Die Mitglieder des Grossen Rates, des Staatsrates, der Gerichtsbe-
+unentgeltliche Rechtspflege, wenn ihr Rechtsbegehren nicht aussichtslos erscheint.
+Art. 41
 
-hörden und des Rechnungshofs sowie die Mitglieder des Gemeinderats
-und der kommunalen Behörden treten ihr Amt nach der Vereidigung
-an. Die Vereidigung findet spätestens 30 Tage nach der Wahl statt,
-sofern nicht ein berechtigter Hinderungsgrund gegeben ist.29
-2 Die Ergänzungswahlen sind innert kürzester Frist durchzuführen.
-3 Die kantonalen und kommunalen Abstimmungen sind innert kürzes-
+Verwirklichung
 
-ter Frist durchzuführen, und zwar, spätestens innerhalb eines Jahres:
+1 Die Grundrechte müssen beachtet und geschützt werden und in der ganzen Rechts-
+
+ordnung zur Geltung kommen.
+2 Wer öffentliche Aufgaben wahrnimmt, ist an die Grundrechte gebunden und ver-
+
+pflichtet, sie zu schützen und zu verwirklichen.
+3 Soweit sie sich dazu eignen, gelten die Grundrechte auch unter Privaten.
+4 Der Staat vermittelt eine Erziehung zur Achtung der Menschenwürde und der
+
+Grundrechte.
+Art. 42
+
+Überprüfung
+
+Die Verwirklichung der Grundrechte ist Gegenstand einer regelmässigen unabhängigen Überprüfung.
+Art. 43
+
+Einschränkungen
+
+1 Einschränkungen
+
+von Grundrechten bedürfen einer gesetzlichen Grundlage.
+Schwerwiegende Einschränkungen müssen im Gesetz selbst vorgesehen sein. Ausgenommen sind Fälle ernster, unmittelbarer und nicht anders abwendbarer Gefahr.
+
+2 Einschränkungen von Grundrechten müssen durch ein öffentliches Interesse oder
+
+durch den Schutz von Grundrechten Dritter gerechtfertigt sein.
+3 Sie müssen verhältnismässig sein.
+4 Der Kerngehalt der Grundrechte ist unantastbar.
+
+3. Titel: Politische Rechte
+1. Kapitel: Allgemeine Bestimmungen
+Art. 44
+
+Garantie
+
+1 Die politischen Rechte sind gewährleistet.
+2 Die Garantie der politischen Rechte schützt die freie Willensbildung und die unverfälschte Stimmabgabe.
+3 Das Gesetz sorgt für die Unversehrtheit und Sicherheit der Stimmen und die Wah-
+
+rung des Stimmgeheimnisses.
+8
+
+131.234
+
+Genf
+
+Art. 45
+
+Gegenstand
+
+1 Gegenstand der politischen Rechte sind die Beteiligung an Wahlen und Abstim-
+
+mungen, die Wählbarkeit sowie das Unterzeichnen von Initiativen und Referendumsbegehren.
+2 Das Gesetz gewährleistet, dass jede Person mit politischen Rechten diese auch
+
+ausüben kann.
+Art. 46
+
+Abstimmungen
+
+1 Der Staatsrat organisiert und beaufsichtigt die Abstimmungen.
+2 Die Abstimmungen werden innert kürzester Frist durchgeführt, und zwar spätes-
+
+tens innert eines Jahres:
 a.
 
 nach der Annahme eines Verfassungsgesetzes durch den Grossen Rat;
 
 b.
 
-nach der Ablehnung einer Initiative, welcher kein Gegenvorschlag gegenübergestellt wurde oder nach Annahme eines
-Gegenvorschlags, sofern die Initiative nicht zurückgezogen
-wurde;
+nach der Ablehnung einer Initiative, welcher kein Gegenvorschlag gegenübergestellt wurde, oder nach Annahme eines Gegenvorschlags, sofern die
+Initiative nicht zurückgezogen wurde;
 
 c.
 
-nach Ablauf der von der Verfassung festgelegten Frist für die
-Behandlung einer Initiative;
+nach Ablauf der von der Verfassung festgelegten Frist für die Behandlung
+einer Initiative;
 
 d.
 
-nachdem der Regierungsrat das Ergebnis eines Referendumsbegehrens festgestellt hat.30
+nachdem der Staatsrat das Zustandekommen eines Referendumsbegehrens
+festgestellt hat.
 
-Art. 5031
-Gewählte
-Kandidaten.
-Stille Wahl
+Art. 47
 
-26
-27
-28
+Recht auf Unterschriftensammlung
 
-29
-30
+Das Recht auf unentgeltliche Nutzung des öffentlichen Grunds zur Sammlung von
+Unterschriften für Initiativen oder Referendumsbegehren ist gewährleistet.
+Art. 48
 
-31
+Stimmberechtigung
 
-8
+1 Stimmberechtigt in kantonalen Angelegenheiten sind die Personen mit Schweizer
 
-1 In allen nach dem Majorzsystem durchgeführten Wahlen sind jene
+Bürgerrecht, die das achtzehnte Lebensjahr zurückgelegt haben und im Kanton
+wohnhaft sind, sowie die im Ausland wohnhaften Personen, die ihre politischen
+Rechte in eidgenössischen Angelegenheiten im Kanton ausüben.
+2 Stimmberechtigt in kommunalen Angelegenheiten sind die Personen mit Schwei-
 
-Kandidaten gewählt, welche das relative Mehr erhalten haben, sofern
-dieses Mehr mindestens einem Drittel der gültigen Stimmzettel gleichkommt.
+zer Bürgerrecht, die das achtzehnte Lebensjahr zurückgelegt haben und in der Gemeinde wohnhaft sind.
+3 Berechtigt,
 
-Angenommen in der Volksabstimmung vom 8. Febr. 2009, in Kraft seit 1. Jan. 2010.
-Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
-Ursprünglich: Abs. 4
-Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
-325).
-Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 26. Jan. 2006.
-Gewährleistungsbeschluss vom 15. März 2007 (BBl 2007 2555, 2006 8785).
-Angenommen in der Volksabstimmung vom 7. März 1993, in Kraft seit 27. März 1993.
-Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6,
-1993 IV 465).
-Angenommen in der Volksabstimmung vom 28. Mai 1961, in Kraft seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961
-(BBl 1961 II 661 325).
+in kommunalen Angelegenheiten zu wählen, abzustimmen sowie
+Initiativen und Referendumsbegehren zu unterzeichnen, sind die Personen mit
+ausländischem Bürgerrecht, die ihr achtzehntes Lebensjahr zurückgelegt haben und
+ihren rechtmässigen Wohnsitz seit mindestens acht Jahren in der Schweiz haben.
 
-131.234
+4 Die
 
-Genf
-
-2 Wird ein zweiter Wahlgang nötig, so entscheidet das relative Mehr.
-3 Bei Stimmengleichheit gilt der ältere Kandidat als gewählt. Bei Stim-
-
-mengleichheit von Kandidaten gleichen Alters entscheidet das Los.
-4 Stimmt in einer Ergänzungswahl die Zahl der Kandidaten mit jener
-
-der zu bestellenden Sitze überein, so erklärt der Staatsrat sämtliche
-Kandidaten ohne Wahlgang als gewählt.
-5 Wenn bei den Gesamterneuerungswahlen der Magistratspersonen der
-
-richterlichen Gewalt oder der gewerblichen Schiedsgerichte die Zahl
-der für einen Gerichtssprengel oder in einer Kategorie einer Gruppe
-aufgestellten Kandidaten nicht die Zahl der zu besetzenden Sitze überschreitet, so erklärt der Staatsrat sämtliche Kandidaten ohne Wahlgang
-als gewählt.32
-6 Übersteigt bei der Wahl in den Rechnungshof die Anzahl der Kandi-
-
-dierenden die Anzahl der zu Wählenden nicht, so erfolgt eine stille
-Wahl. Der Staatsrat erklärt alle Kandidierenden ohne Abstimmung als
-gewählt. Ist ein Mitglied vor Ablauf der Amtsdauer neu zu bestimmen,
-so wird innerhalb von drei Monaten eine Wahl für dieses Mitglied
-durchgeführt.33
-Art. 51
-Wahl der
-Abgeordneten in
-den Ständerat
-
-1 Die Abgeordneten des Kantons Genf im Ständerat werden durch die
-
-Gesamtheit der in kantonalen Angelegenheiten im Kanton stimmfähigen Bürger und nach dem für die Wahl des Staatsrates geltenden Verfahren gewählt.34
-2 Sie werden für vier Jahre ernennt und sind sofort wieder wählbar.
-
-Art. 52
-Ausführende
-Gesetzesbestimmungen
-
-32
-33
-34
-
-Die weitern Vorschriften betreffend die Abstimmungen und Wahlen
-werden durch das Gesetz geregelt.
-
-Angenommen in der Volksabstimmung vom 3. Mai 1970, in Kraft seit 21. Mai 1970
-(RG 156 116 128). Gewährleistungsbeschluss vom 17. Dez. 1970 (BBl 1970 II 1660 1353).
-Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 26. Jan. 2006.
-Gewährleistungsbeschluss vom 15. März 2007 (BBl 2007 2555, 2006 8785).
-Angenommen in der Volksabstimmung vom 6. März 1960, in Kraft seit 6. Sept. 1960
-(RG 146 52 67). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 229 I 1559).
+politischen Rechte von dauernd urteilsunfähigen Personen können durch
+Verfügung einer richterlichen Behörde entzogen werden.
 
 9
 
 131.234
+Art. 49
 
 Kantonsverfassungen
 
-Sechster Titel: Referendum und Initiative
-I. Kapitel: Kantonales Referendum
-Art. 5335
-Allgemeines
+Vorbereitung auf das Bürgerrecht
 
-Die vom Grossen Rat verabschiedeten Gesetze unterstehen der Volksabstimmung, sofern das Referendum innerhalb von 40 Tagen nach
-ihrer Veröffentlichung und unter den nachfolgenden Vorbehalten von
-mindestens 7000 Stimmbürgern verlangt wird.
-Art. 53 A36
+Der Staat trägt zur Vorbereitung auf das Bürgerrecht bei.
+Art. 50
 
-Obligatorisches
-Referendum
+Vertretung von Frauen und Männern
 
-1 Gesetze, welche eine neue Steuer oder die Änderung des Steuersatzes
+1 Der Staat fördert eine ausgewogene Vertretung von Frauen und Männern in den
 
-oder des Steuerobjekts betreffen, sind der obligatorischen Zustimmung
-der Generalrat (die Stimmberechtigten) unterstellt.
-2 Ebenfalls dem Generalrat obligatorisch zur Genehmigung zu unter-
+Behörden.
+2 Er trifft die Massnahmen, die erforderlich sind, damit die gewählten Personen ihr
 
-breiten ist jede Änderung eines der in Artikel 160 F aufgezählten
-Gesetze zum Schutz der Mieter und der Quartierbewohner.37
-Art. 53 B38
-Obligatorisches
-Referendum für
-finanzielle
-Sanierungsmassnahmen
+Privat-, Familien- und Berufsleben mit ihrem Mandat vereinbaren können.
+Art. 51
 
-1 Finanzielle Sanierungsmassnahmen, welche Änderungen auf Gesetzesstufe erforderlich machen, müssen dem Volk obligatorisch zur Abstimmung unterbreitet werden. In der Abstimmung muss einer solchen
-Massnahme, die eine Senkung der Belastung zur Folge hat, eine Steuererhöhung mit gleichartiger Wirkung gegenübergestellt werden.
-2 Das Stimmvolk muss eine Wahl treffen. Es kann der vorgeschlage-
+Politische Parteien
 
-nen Alternative kein doppeltes Ja und kein doppeltes Nein gegenüberstellen.
-Art. 54
-Budget
+1 Der
 
-1 Das Referendum findet keine Anwendung gegen das jährliche Gesetz
+Beitrag der politischen Parteien zum Funktionieren der Demokratie wird
+anerkannt.
+2 Der Staat legt die für sie geltenden Transparenzvorschriften fest und kann sie
 
-über die Ausgaben und Einnahmen als Ganzes genommen.
-2 Es können dem Referendum nur unterstellt werden die speziellen
+finanziell unterstützen.
 
-Bestimmungen dieses Gesetzes39 betreffend:
+2. Kapitel: Wahlen
+Art. 52
 
-35
-36
-37
-38
-39
+Kantonale Wahlen
+
+1 Die Stimmberechtigten des Kantons wählen:
+
+a.
+
+den Grossen Rat;
+
+b.
+
+den Staatsrat;
+
+c.
+
+die Magistratspersonen der richterlichen Gewalt;
+
+d.
+
+den Rechnungshof;
+
+e.
+
+die Genfer Deputation in den Ständerat.
+
+2 Die Wahl in den Ständerat erfolgt zum selben Zeitpunkt wie die Wahl in den
+
+Nationalrat, für eine Amtszeit von vier Jahren und gemäss den Modalitäten für die
+Wahl des Staatsrats.
+3 Bei einer Wahl in den Staats- oder den Ständerat müssen Personen mit Wohnsitz
+
+im Ausland im Kanton Wohnsitz nehmen.
+Art. 53
+
+Gemeindewahlen
+
+Die Stimmberechtigten der Gemeinde wählen:
 
 10
 
-Angenommen in der Volksabstimmung vom 7. März 1982, in Kraft seit 27. März 1982.
-Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 4 765).
-Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 1. Jan. 2002.
-Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 7, 2002 6686).
-Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 20. Jan. 2007.
-Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 4 5961).
-Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 7. Sept. 2006.
-Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-Das jährliche Gesetz über die Ausgaben und Einnahmen.
+a.
+
+den Gemeinderat;
+
+b.
+
+die Gemeindeexekutive.
 
 131.234
 
 Genf
 
-a.40 eine neue Steuer einführen oder den Satz oder das Objekt einer
-bestehenden ändern;
-b.
+Art. 54
 
-eine Ausgabe von Staatsschuldscheinen oder ein Anleihen in
-anderer Form.
+Proporzwahlverfahren
 
-3 Der Grosse Rat bestimmt im Gesetz über das Budget die Artikel,
+1 Die Wahlen nach dem Grundsatz des Proporzes erfolgen in einem einzigen Wahl-
 
-welche erst nach Ablauf von 40 Tagen in Kraft gesetzt werden.41
-Art. 5542
-Dringlichkeitsklausel
+kreis.
+2 Listen, die weniger als sieben Prozent der gültig abgegebenen Stimmen auf sich
 
-1 Das Referendum kann ebenfalls nicht verlangt werden gegen Gesetze
+vereinigen, erhalten keinen Sitz.
+Art. 55
 
-von ausnahmsweiser Dringlichkeit.
-2 Der Entscheid über die Dringlichkeit liegt ausschliesslich in der Be-
+Majorzwahlverfahren
 
-fugnis des Grossen Rates.
-Art. 5643
-Finanzreferendum
+1 Die Wahlen nach dem Grundsatz des Majorzes erfolgen in einem einzigen Wahl-
 
-1 Dem fakultativen Referendum müssen alle Gesetze unterstellt wer-
+kreis.
+2 Gewählt sind im ersten Wahlgang die Kandidatinnen und Kandidaten, die am
 
-den, die für den Kanton und für den gleichen Gegenstand eine einmalige Ausgabe von mehr als 125 000 Franken oder eine jährliche Ausgabe von mehr als 60 000 Franken nach sich ziehen.44
-2 Im Falle des Referendums, müssen diese Gesetze gleichzeitig mit
-den Vorschlägen über ihre finanzielle Deckung dem Volke zur Abstimmung vorgelegt werden.
+meisten Stimmen, aber mindestens die absolute Mehrheit der gültigen Stimmen
+einschliesslich der leeren Wahlzettel erzielt haben.
+3 Wird ein zweiter Wahlgang nötig, so entscheidet das relative Mehr.
+4 Bei einer Vakanz während der Amtszeit wird innert kürzester Frist eine Ergän-
 
-Art. 5745
-Ausnahmen von
-der Dringlichkeit
+zungswahl durchgeführt. Das Gesetz kann Ausnahmen vorsehen.
+5 Entspricht die Anzahl der Kandidierenden der Anzahl zu besetzender Sitze, so
 
-40
-41
-42
-43
-44
-45
+erfolgt die Besetzung in stiller Wahl. Diese Regel gilt nicht für den ersten Wahlgang
+der Wahlen für den Staatsrat, die Genfer Deputation in den Ständerat und die Gemeindeexekutive.
 
-Mit Ausnahme von Gesetzen über Anleihen können die im vorhergehenden Artikel vorgesehenen Gesetze vom Grossen Rate nicht dringlich erklärt werden.
+3. Kapitel: Kantonale Volksinitiative
+Art. 56
 
-Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 1. Jan. 2002.
-Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 7, 2002 6686).
-Angenommen in der Volksabstimmung vom 7. März 1982, in Kraft seit 27. März 1982.
-Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 4 765).
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-Angenommen in der Volksabstimmung vom 2. Febr. 1986, in Kraft seit 8. März 1986.
-Gewährleistungsbeschluss vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965).
-Angenommen in der Volksabstimmung vom 7. Febr. 1960, in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
+Verfassungsinitiative
+
+1 Vier Prozent der Stimmberechtigten können dem Grossen Rat einen Vorschlag auf
+
+Totalrevision oder Teilrevision der Verfassung unterbreiten.
+2 Der
+
+Vorschlag kann die Form eines ausgearbeiteten Entwurfs (ausformulierte
+Initiative) oder einer allgemeinen Anregung haben, die nach der Formulierung für
+eine Verfassungsrevision geeignet sein kann (nicht ausformulierte Initiative). Eine
+teilweise formulierte Initiative gilt als nicht ausformulierte Initiative.
+
+3 Eine Verfassungsinitiative kann nach der Veröffentlichung der Lancierung nicht in
+
+eine Gesetzesinitiative umgewandelt werden.
+Art. 57
+
+Gesetzesinitiative
+
+1 Drei Prozent der Stimmberechtigten können dem Grossen Rat einen Gesetzesvor-
+
+schlag in all jenen Bereichen unterbreiten, die in die Kompetenz seiner Mitglieder
+fallen.
+2 Die Gesetzesinitiative kann als ausformulierte oder nicht ausformulierte Initiative
+
+eingereicht werden. Eine teilweise formulierte Initiative gilt als nicht ausformulierte
+Initiative.
 
 11
 
 131.234
+Art. 58
 
 Kantonsverfassungen
 
-Art. 5846
-Abstimmung
+Rückzugsklausel
 
-1 Wenn die Zahl von 7000 gültigen Unterschriften nach der Verfas-
+Die Initiative weist auf die Zusammensetzung des Initiativkomitees hin, das für den
+Rückzug der Initiative zuständig ist.
+Art. 59
 
-sung erreicht ist, unterbreitet der Staatsrat das Gesetz der Volksabstimmung.47
-2 Das
+Frist
 
-Gesetz ist angenommen, wenn die absolute Mehrheit zugestimmt hat.
+Die Unterschriften einer Initiative sind innert vier Monaten ab der Veröffentlichung
+der Lancierung der Initiative einzureichen.
+Art. 60
 
-II. Kapitel: Gemeindereferendum
-Art. 5948
-Allgemeines
+Prüfung der Gültigkeit
 
-1 Die Beschlüsse der Grossen Gemeinderäte sind der Gemeindeab-
+1 Der Grosse Rat überprüft die Gültigkeit der Initiative.
+2 Eine Initiative, die die Einheit der Initiativart nicht wahrt, wird für ungültig erklärt.
+3 Eine Initiative, die die Einheit der Materie nicht wahrt, wird aufgeteilt oder für
 
-stimmung zu unterbreiten, wenn das Referendum ergriffen wird von:
+teilweise ungültig erklärt, je nach dem, ob die einzelnen Teile selbst gültig sind oder
+nicht. Wenn kein Teil gültig ist oder von vornherein feststeht, dass die Einheit der
+Materie nicht gewahrt wird, wird die Initiative für ungültig erklärt.
+4 Wenn eine Initiative in einem Teil rechtswidrig ist und der oder die verbleibenden
+
+Teile selbst gültig sind, wird sie für teilweise ungültig erklärt. Wenn kein Teil gültig
+ist, wird die Initiative für ungültig erklärt.
+Art. 61
+
+Stellungnahme
+
+1 Der Grosse Rat nimmt Stellung zur Initiative.
+2 Er kann einer Verfassungsinitiative einen ausformulierten Gegenvorschlag gegen-
+
+überstellen.
+3 Wenn er eine Gesetzesinitiative ablehnt, kann er ihr einen ausformulierten Gegen-
+
+vorschlag gegenüberstellen.
+4 Wenn er einer nicht ausformulierten Initiative zustimmt, konkretisiert er diese in
+
+einem ausgearbeiteten Entwurf.
+Art. 62
+
+Verfahren und Fristen
+
+1 Das Gesetz regelt das Verfahren so, dass vom Zeitpunkt des Zustandekommens der
+
+Initiative an folgende Fristen eingehalten werden:
 a.
 
-30 Prozent der Stimmberechtigten in den Gemeinden mit
-höchstens 500 Stimmberechtigten;
+höchstens 4 Monate für den Entscheid über die Gültigkeit der Initiative;
 
 b.
 
-20 Prozent der Stimmberechtigten in den Gemeinden mit 501–
-5000 Stimmberechtigten, aber von wenigstens 150 Stimmberechtigten;
+höchstens 12 Monate für die Abgabe einer Stellungnahme;
 
 c.
 
-10 Prozent der Stimmberechtigten in den Gemeinden mit
-5001–30 000 Stimmberechtigten, aber von wenigstens 1000
-Stimmberechtigten;
+höchstens 24 Monate für das gesamte Verfahren, wenn der Grosse Rat einer
+nicht ausformulierten Initiative zugestimmt hat oder sich entschieden hat,
+einer Initiative einen Gegenvorschlag gegenüberzustellen.
 
-d.
+2 Diese Fristen sind zwingend. Im Falle einer Beschwerde werden sie bis zur Urteils-
 
-3000 Stimmberechtigten in. den Gemeinden mit über 30 000
-Stimmberechtigten, ausgenommen die Stadt Genf;
-
-e.
-
-4000 Stimmberechtigten in der Stadt Genf.
-
-2 Das
-
-Referendum muss innerhalb von folgenden Fristen ergriffen
-werden:
-
-46
-47
-48
-
-49
+fällung unterbrochen.
 
 12
 
-a.
-
-21 Tage nach Anschlag des Beschlusses in den Gemeinden mit
-höchstens 1000 Stimmbürgern;
-
-b.
-
-30 Tage nach Anschlag in den anderen Gemeinden mit Ausnahme der Stadt Genf;
-
-c.
-
-40 Tage nach Anschlag in der Stadt Genf.49
-
-Angenommen in der Volksabstimmung vom 7. Febr. 1960, in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-Angenommen in der Volksabstimmung vom 6. März 1960, in Kraft seit 6. Sept. 1960
-(RG 146 52 67). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 229 I 1559).
-Angenommen in der Volksabstimmung vom 28. Mai 1961, in Kraft seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961
-BBl 1961 II 661 325).
-Angenommen in der Volksabstimmung vom 7. März 1982, in Kraft seit 27. März 1982.
-Gewährleistungsbeschluss vom 16. Dez. 1982 (BBl 1982 III 1150 Art. 1 Ziff. 4 765).
+131.234
 
 Genf
 
-131.234
-
-Budget
-
-1 Gegen den Gemeindevoranschlag in seiner Gesamtheit kann kein
-
-Art. 60
-Referendumsbegehren gestellt werden.
-2 Nur
-
-solche Budgetbestimmungen, durch die eine neue Einnahme
-oder Ausgabe eingeführt oder die Höhe der Einnahmen beziehungsweise Ausgaben des vorangehenden Rechnungsjahres abgeändert
-wird, können dem Referendum unterstellt werden.
-Art. 61
-
-Dringlichkeit
-
-Gegen Beschlüsse von ausnahmsweise dringlicher Natur ist kein
-Referendumsbegehren zulässig. Der Entscheid über die Dringlichkeit
-liegt in der Kompetenz des Gemeinderates, unter Vorbehalt der Genehmigung des Staatsrates.
-
-Abstimmung
-
-1 Wenn die gemäss Verfassung vorgeschriebene Zahl der Unterschrif-
-
-Art. 62
-ten erreicht ist, unterbreitet der Staatsrat den Beschluss der Volksabstimmung.
-2 Der Beschluss ist angenommen, wenn die absolute Mehrheit zuge-
-
-stimmt hat.
 Art. 63
-Referendumsfrist.
 
-Der Staatsrat genehmigt Gemeinderatsbeschlüsse erst nach Ablauf der
-Referendumsfrist; gesetzeswidrige Beschlüsse jedoch werden von ihm
-ohne weiteres aufgehoben.
+Volksabstimmung
 
-III. Kapitel:50 Kantonale Initiative
+1 Eine
+
+vom Grossen Rat abgelehnte Initiative wird den Stimmberechtigten zur
+Abstimmung unterbreitet, sofern sie nicht zurückgezogen wird.
+
+2 Eine Initiative, die nach Ablauf der Frist nach Artikel 62 Absatz 1 Buchstabe b
+
+oder c noch nicht behandelt worden ist, wird den Stimmberechtigten zur Abstimmung unterbreitet.
+3 Der Gegenvorschlag des Grossen Rates zu einer Initiative wird den Stimmberech-
+
+tigten zur Abstimmung unterbreitet, sofern die Initiative nicht zurückgezogen wird.
+Diese äussern sich unabhängig zur Initiative und zum Gegenvorschlag und geben in
+einer Unterfrage an, welcher der beiden Vorlagen sie den Vorzug geben.
 Art. 64
-Grundsatz
 
-50
+Konkretisierung einer nicht ausformulierten Initiative
 
-10 000 Stimmberechtigte haben das Recht, dem Grossen Rat einen
-Vorschlag zu unterbreiten. Eine umfassende und bedingungslose
-Rückzugsklausel ist vorgeschrieben.
+Wenn die Stimmberechtigten eine nicht formulierte Initiative annehmen, so hat der
+Grosse Rat diese innert zwölf Monaten in einem ausgearbeiteten Entwurf zu konkretisieren.
 
-Angenommen in der Volksabstimmung vom 7. März 1993, in Kraft seit 27. März 1993.
-Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6,
-1993 IV 465).
+4. Kapitel: Kantonales Referendum
+Art. 65
+
+Obligatorisches Referendum
+
+Verfassungsrevisionen sind den Stimmberechtigten obligatorisch zur Abstimmung
+zu unterbreiten.
+Art. 66
+
+Referendum für finanzielle Sanierungsmassnahmen
+
+1 Das Gesetz kann vorsehen, dass Massnahmen auf Gesetzesstufe im Rahmen von
+
+Massnahmen zur finanziellen Sanierung den Stimmberechtigten obligatorisch zur
+Abstimmung unterbreitet werden.
+2 Hat eine solche Massnahme eine Senkung der Belastung zur Folge, so muss ihr in
+
+der Abstimmung eine Steuererhöhung mit gleichartiger Wirkung gegenübergestellt
+werden.
+3 Jede Person, die sich an der Abstimmung beteiligt, muss eine Wahl treffen; sie
+
+kann der vorgeschlagenen Alternative weder ein doppeltes Ja noch ein doppeltes
+Nein gegenüberstellen.
+Art. 67
+
+Fakultatives Referendum
+
+1 Gesetze sowie andere Erlasse des Grossen Rates, die Ausgaben vorsehen, werden
+
+den Stimmberechtigten zur Abstimmung unterbreitet, wenn drei Prozent der Stimmberechtigten das Referendum ergreifen.
 
 13
 
@@ -888,131 +859,139 @@ Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6,
 
 Kantonsverfassungen
 
-Art. 65
-Art und Form.
-Nicht formulierte
-Initiative
+2 Wenn
 
-Die Initiative kann in der Form einer allgemeinen Anregung eingereicht werden und nach der Formulierung sowohl für eine Verfassungs- als auch für eine Gesetzesrevision geeignet sein; diese Wahl
-steht dem Grossen Rat zu.
-Art. 65 A
-
-Verfassungsinitiative
-
-Mit einer Initiative kann eine Totalrevision oder eine Teilrevision der
-Verfassung in der Form eines ausgearbeiteten Entwurfs beantragt
-werden.
-Art. 65 B
-
-Gesetzesinitiative
-
-Die Initiative kann einen ausformulierten Gesetzesentwurf in all jenen
-Bereichen vorschlagen, die in die Kompetenz der Parlamentarier
-fallen.
-Art. 66
-
-Ungültigkeitserklärung
-
-1 Der Grosse Rat erklärt eine Initiative für ungültig, welche nicht der
-
-Einheit der Form entspricht oder nicht einheitlicher Initiativart ist.
-2 Eine Initiative, welche den Grundsatz der Einheit der Materie nicht
-
-respektiert, teilt er auf oder erklärt sie für teilweise ungültig, je nach
-dem, ob die einzelnen Teile selbst ungültig sind oder nicht; andernfalls
-wird die ganze Initiative für ungültig erklärt.
-3 Er erklärt eine Initiative für teilweise ungültig, welche in einem Teil
-
-klarerweise rechtswidrig ist, der oder die verbleibenden Teile selbst
-aber gültig sind; andernfalls erklärt er die ganze Initiative für ungültig.
-Art. 67
-Stellungnahme
-
-Der Grosse Rat nimmt Stellung zur Initiative. Wenn er sie ablehnt,
-kann er ihr einen Gegenentwurf der gleichen Art und Form gegenüberstellen.
-
-Verfahren und
-Frist
-
-1 Das Gesetz regelt das Verfahren für die kantonale Initiative so, dass
-
-Art. 67 A
-
-14
-
-vom Zeitpunkt der Feststellung des Ergebnisses an folgende Fristen
-eingehalten werden:
+500 Stimmberechtigte das Referendum ergreifen, werden ebenfalls zur
+Abstimmung unterbreitet:
 a.
 
-maximal 9 Monate für den Entscheid über eine eventuelle Ungültigkeit;
+die Gesetze, die eine neue Steuer oder die Änderung des bestehenden Steuersatzes oder Steuerobjekts betreffen;
 
 b.
 
-maximal 18 Monate für die Abgabe einer Stellungnahme;
+die Gesetze, die einschliesslich der betreffenden Rechtsmittel eine Änderung
+der Gesetzgebung zum Wohnungswesen, zum Mieterschutz und zum Wohnraum beinhalten.
 
-131.234
+3 Die Gegenstände nach diesem Artikel werden den Stimmberechtigten ebenfalls zur
 
-Genf
-
-c.
-
-maximal 30 Monate für das gesamte Prüfungsverfahren, wenn
-der Grosse Rat einer Initiative in der Form der allgemeinen
-Anregung zugestimmt hat oder sich entschieden hat, einer Initiative einen Gegenvorschlag gegenüberzustellen.
-
-2 Diese
-
-Fristen sind zwingend; im Falle einer Beschwerde an das
-Bundesgericht werden sie bis zur Urteilsfällung unterbrochen.
+Abstimmung unterbreitet, wenn der Grosse Rat mit Zweidrittelmehrheit der abgegebenen Stimmen ohne die Stimmenhaltungen, aber mindestens die Mehrheit der
+Mitglieder dies beschliesst.
 Art. 68
 
-Volksabstimmung
+Frist
 
-1 Eine vom Grossen Rat abgelehnte Initiative wird der Volksabstim-
+1 Die Unterschriften für das Referendumsbegehren sind innert vierzig Tagen ab
 
-mung unterstellt, sofern sie nicht zurückgezogen wird. Dasselbe gilt
-für eine Initiative, welche nach Ablauf der in Artikel 67 A Buchstabe b
-oder c festgelegten Fristen noch nicht behandelt worden ist.
-2 Der Gegenvorschlag des Grossen Rates zu einer Initiative wird der
+Veröffentlichung des Erlasses einzureichen.
+2 Diese Frist wird vom 15. Juli bis und mit 15. August und vom 23. Dezember bis
 
-Volksabstimmung unterstellt, sofern die Initiative nicht zurückgezogen
-wird. Das Volk äussert sich unabhängig zu jeder der beiden Fragen
-und gibt dann in einer Unterfrage an, welcher der beiden Vorlagen es
-den Vorzug gibt.
-3 Wenn das Volk eine Initiative in der Form der allgemeinen Anregung
+und mit 3. Januar unterbrochen.
+Art. 69
 
-oder den Gegenvorschlag annimmt, so hat der Grosse Rat innerhalb
-eines Jahres einen entsprechenden Gesetzesentwurf auszuarbeiten.
+Budget
 
-IV. Kapitel: Gemeindeinitiative51
-Art. 68 A52
-Grundsatz
+Gegen das jährliche Gesetz über die Ausgaben und Einnahmen als Ganzes kann kein
+Referendum ergriffen werden; davon ausgenommen sind die besonderen Bestimmungen zur Einführung einer neuen Steuer oder zur Änderung des Steuersatzes oder
+des Steuerobjekts.
+Art. 70
 
-1 Die Wähler einer Gemeinde haben das Recht, auf Gemeindeebene
+Dringlichkeitsklausel
 
-Volksbegehren zu den vom Gesetz umschriebenen Gegenständen zu
-stellen.
-2 Das Volksbegehren ist an den Gemeinderat zu richten und soll von
+1 Gesetze, deren Inkrafttreten keinen Aufschub duldet, können durch Entscheid des
 
-ihm die Behandlung eines bestimmten Gegenstandes verlangen.
-Art. 68 B53
-Voraussetzungen 1 Ein Volksbegehren kann gestellt werden von:
+Grossen Rates mit Zweidrittelmehrheit der abgegebenen Stimmen ohne die Stimmenthaltungen, aber mindestens der Mehrheit der Mitglieder, dringlich erklärt werden.
+Sie treten sofort in Kraft.
+2 Wird zu einem dringlich erklärten Gesetz das Referendum ergriffen, so tritt dieses
+
+ein Jahr nach seinem Inkrafttreten ausser Kraft, wenn es nicht innert dieser Frist von
+den Stimmberechtigten angenommen wird. Das hinfällig gewordene Gesetz kann
+nicht im Dringlichkeitsverfahren erneuert werden.
+
+5. Kapitel: Kommunale Volksinitiative
+Art. 71
+
+Grundsätze
+
+1 Vom Gemeinderat die Beratung eines bestimmten Gegenstands verlangen können:
 
 a.
 
-51
-52
-53
+14
 
-30 Prozent der Stimmberechtigten in den Gemeinden mit
-höchstens 500 Stimmberechtigten;
+20 Prozent der Stimmberechtigten in den Gemeinden mit weniger als
+5000 Stimmberechtigten;
 
-Angenommen in der Volksabstimmung vom 10. Mai 1981, in Kraft seit 30. Mai 1981.
-Gewährleistungsbeschluss vom 15. Dez. 1981 (BBl 1981 III 1129 Art. 1 Ziff. 8 909).
-Angenommen in der Volksabstimmung vom 10. Mai 1981, in Kraft seit 30. Mai 1981.
-Gewährleistungsbeschluss vom 15. Dez. 1981 (BBl 1981 III 1129 Art. 1 Ziff. 8 909).
-Angenommen in der Volksabstimmung vom 10. Mai 1981, in Kraft seit 30. Mai 1981.
-Gewährleistungsbeschluss vom 15. Dez. 1981 (BBl 1981 III 1129 Art. 1 Ziff. 8 909).
+Genf
+
+131.234
+
+b.
+
+10 Prozent, aber mindestens 1000 der Stimmberechtigten in den Gemeinden
+mit 5000 bis 30 000 Stimmberechtigten;
+
+c.
+
+5 Prozent, aber mindestens 3000 und höchstens 4000 der Stimmberechtigten
+in den Gemeinden mit mehr als 30 000 Stimmberechtigten.
+
+2 Das Gesetz bestimmt die Bereiche, in denen das Initiativrecht ausgeübt werden
+
+kann.
+3 Die Artikel 58 und 59 sind anwendbar.
+
+Art. 72
+
+Prüfung der Gültigkeit
+
+1 Der Grosse Rat überprüft die Gültigkeit der Initiative.
+2 Eine Initiative, die die Einheit der Materie nicht wahrt, wird aufgeteilt oder für
+
+teilweise ungültig erklärt, je nach dem, ob die einzelnen Teile selbst gültig sind oder
+nicht. Wenn kein Teil gültig ist oder von vornherein feststeht, dass die Einheit der
+Materie nicht gewahrt wird, wird die Initiative für ungültig erklärt.
+3 Wenn eine Initiative in einem Teil rechtswidrig ist und der oder die verbleibenden
+
+Teile selbst gültig sind, wird sie für teilweise ungültig erklärt. Wenn kein Teil gültig
+ist, wird die Initiative für ungültig erklärt.
+Art. 73
+
+Stellungnahme
+
+1 Der Gemeinderat nimmt Stellung zur Initiative.
+2 Wenn er der Initiative zustimmt, konkretisiert er sie durch eine Vorlage.
+3 Wenn er die Initiative ablehnt, kann er ihr einen Gegenvorschlag gegenüberstellen.
+
+Art. 74
+
+Verfahren und Fristen
+
+1 Das Gesetz regelt das Verfahren so, dass vom Zeitpunkt des Zustandekommens der
+
+Initiative an folgende Fristen eingehalten werden:
+a.
+
+höchstens 4 Monate für den Entscheid über die Gültigkeit der Initiative;
+
+b.
+
+höchstens 12 Monate für die Abgabe einer Stellungnahme;
+
+c.
+
+höchstens 24 Monate für das gesamte Verfahren, wenn der Gemeinderat einer Initiative zugestimmt hat oder sich entschieden hat, ihr einen Gegenvorschlag gegenüberzustellen.
+
+2 Diese Fristen sind zwingend. Im Falle einer Beschwerde werden sie bis zur Urteils-
+
+fällung unterbrochen.
+Art. 75
+
+Volksabstimmung
+
+1 Eine
+
+vom Gemeinderat abgelehnte Initiative wird den Stimmberechtigten zur
+Abstimmung unterbreitet, sofern sie nicht zurückgezogen wird.
 
 15
 
@@ -1020,437 +999,384 @@ Gewährleistungsbeschluss vom 15. Dez. 1981 (BBl 1981 III 1129 Art. 1 Ziff. 8 90
 
 Kantonsverfassungen
 
+2 Eine Initiative, die nach Ablauf der Frist nach Artikel 74 Absatz 1 Buchstabe b
+
+oder c noch nicht behandelt worden ist, wird den Stimmberechtigten zur Abstimmung unterbreitet.
+3 Der Gegenvorschlag des Gemeinderats zu einer Initiative wird den Stimmberech-
+
+tigten zur Abstimmung unterbreitet, sofern die Initiative nicht zurückgezogen wird.
+Diese äussern sich unabhängig zur Initiative und zum Gegenvorschlag und geben in
+einer Unterfrage an, welcher der beiden Vorlagen sie den Vorzug geben.
+Art. 76
+
+Konkretisierung
+
+Wenn die Stimmberechtigten eine Initiative oder einen nicht ausformulierten Gegenvorschlag annehmen, so muss der Gemeinderat innert zwölf Monaten eine entsprechende Vorlage verabschieden.
+
+6. Kapitel: Gemeindereferendum
+Art. 77
+
+Beschlüsse der Gemeinderäte
+
+1 Beschlüsse
+
+der Gemeinderäte sind den Stimmberechtigten der Gemeinde zur
+Abstimmung zu unterbreiten, wenn das Referendum ergriffen wird von:
+a.
+
+20 Prozent der Stimmberechtigten in den Gemeinden mit weniger als
+5000 Stimmberechtigten;
+
 b.
 
-20 Prozent der Stimmberechtigten in den Gemeinden mit 501
-bis 5000 Stimmberechtigten, mindestens aber von 150 Stimmberechtigten;
+10 Prozent, aber mindestens 1000 der Stimmberechtigten in Gemeinden mit
+5000 bis 30 000 Stimmberechtigten;
 
 c.
 
-10 Prozent der Stimmberechtigten in den Gemeinden mit 5001
-bis 30 000 Stimmberechtigten, mindestens aber von 1000
-Stimmberechtigten;
+5 Prozent, aber mindestens 3000 und höchstens 4000 der Stimmberechtigten
+in Gemeinden mit mehr als 30 000 Stimmberechtigten.
 
-d.
+2 Artikel 68 ist anwendbar.
 
-3000 Stimmberechtigten in den Gemeinden mit mehr als
-30 000 Stimmberechtigten, mit Ausnahme der Stadt Genf;
+Art. 78
 
-e.
+Budget
 
-4000 Stimmberechtigten in der Stadt Genf.
+1 Gegen das Gemeindebudget als Ganzes kann kein Referendum ergriffen werden.
+2 Es kann ausschliesslich gegen Budgetbestimmungen ergriffen werden, durch die
 
-2 Das Volksbegehren muss mit einer Klausel für einen vollständigen
+eine neue Einnahme oder Ausgabe eingeführt oder der Steuersatz beziehungsweise
+die Höhe der Ausgaben des vorangehenden Rechnungsjahres abgeändert wird.
+Art. 79
 
-und vorbehaltlosen Rückzug versehen sein.
-Art. 68 C54
-Ungültigkeitserklärung
+Dringlichkeitsklausel
 
-1 Der Gemeinderat erklärt eine Initiative für ungültig, welche nicht der
+1 Beschlüsse, deren Ausführung keinen Aufschub duldet, können durch Entscheid
 
-Einheit der Form entspricht oder nicht einheitlicher Initiativart ist.
-2 Eine Initiative, welche den Grundsatz der Einheit der Materie nicht
+des Gemeinderats mit Zweidrittelmehrheit der abgegebenen Stimmen ohne die
+Stimmenthaltungen, aber mindestens der Mehrheit der Mitglieder dringlich erklärt
+werden.
+2 Wird zu einem Beschluss betreffend ein Reglement oder eine allgemeinverbindli-
 
-respektiert, teilt er auf oder erklärt sie für teilweise ungültig, je nach
-dem, ob die einzelnen Teile selbst ungültig sind oder nicht; andernfalls
-erklärt er die ganze Initiative für ungültig.
-3 Er erklärt eine Initiative für teilweise ungültig, welche in einem Teil
-
-klarerweise rechtswidrig ist und der oder die verbleibenden Teile
-selbst gültig sind; andernfalls erklärt er die ganze Initiative für ungültig.
-Art. 68 D55
-Stellungnahme
-
-Der Gemeinderat nimmt Stellung zur Initiative. Wenn er sie ablehnt,
-kann er ihr einen Gegenvorschlag der gleichen Art und Form gegenüberstellen.
-Art. 68 E56
-
-Verfahren und
-Fristen
-
-54
-
-55
-
-56
-
-16
-
-1 Das Gesetz regelt das Verfahren für die kommunale Initiative so,
-
-dass vom Zeitpunkt der Feststellung des Ergebnisses an folgende
-Fristen eingehalten werden:
-
-Angenommen in der Volksabstimmung vom 7. März 1993, in Kraft seit 27. März 1993.
-Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6,
-1993 IV 465).
-Angenommen in der Volksabstimmung vom 7. März 1993, in Kraft seit 27. März 1993.
-Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6,
-1993 IV 465).
-Angenommen in der Volksabstimmung vom 7. März 1993, in Kraft seit 27. März 1993.
-Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6,
-1993 IV 465).
+che Verfügung das Referendum ergriffen, so tritt der Beschluss ein Jahr nach seinem
+Inkrafttreten ausser Kraft, wenn er nicht innert dieser Frist von den Stimmberechtig16
 
 131.234
 
 Genf
 
+ten angenommen wird. Der hinfällig gewordene Beschluss kann nicht im Dringlichkeitsverfahren erneuert werden. Gegen andere dringlich erklärte Beschlüsse kann
+kein Referendum ergriffen werden.
+
+4. Titel: Behörden
+1. Kapitel: Grosser Rat
+1. Abschnitt: Grundsatz
+Art. 80
+
+Gesetzgebende Gewalt
+
+Der Grosse Rat übt die gesetzgebende Gewalt aus.
+
+2. Abschnitt: Zusammensetzung
+Art. 81
+
+Wahl
+
+1 Der Grosse Rat besteht aus hundert Abgeordneten.
+2 Er wird alle fünf Jahre abwechselnd mit den Gemeindewahlen nach dem Grundsatz
+
+des Proporzes gewählt.
+Art. 82
+
+Stellvertretung
+
+Der Grosse Rat umfasst die Abgeordneten und die stellvertretenden Abgeordneten.
+Art. 83
+
+Unvereinbarkeit
+
+1 Das Mandat des Mitglieds des Grossen Rates ist unvereinbar mit:
+
 a.
 
-maximal 9 Monate für den Entscheid über eine eventuelle Ungültigkeit;
+einem Mandat im Nationalrat oder im Ständerat;
 
 b.
 
-maximal 18 Monate für die Abgabe einer Stellungnahme;
+einem Wahlmandat im Ausland;
 
 c.
 
-maximal 24 Monate für das gesamte Prüfungsverfahren, wenn
-der Gemeinderat der Initiative zustimmt oder ihr einen Gegenvorschlag gegenüberstellt.
+einem Amt als Magistratsperson der richterlichen Gewalt oder Mitglied des
+Rechnungshofs.
 
-2 Diese
+2 Es ist auch unvereinbar mit folgenden Ämtern:
 
-Fristen sind zwingend; im Falle einer Beschwerde an das
-Bundesgericht werden sie bis zur Urteilsfällung unterbrochen.
-Art. 68 F57
+a.
 
-Volksabstimmung
+Mitarbeiterin oder Mitarbeiter im unmittelbaren Umfeld der Mitglieder des
+Staatsrats und der Staatskanzlerin oder des Staatskanzlers;
 
-1 Eine vom Gemeinderat abgelehnte Initiative wird der Volksabstim-
+b.
 
-mung unterstellt, sofern sie nicht zurückgezogen wird. Dasselbe gilt
-für eine Initiative, welche nach Ablauf der in Artikel 68 E, Buchstabe
-b oder c festgelegten Fristen noch nicht behandelt worden ist.
-2 Der Gegenvorschlag des Gemeinderates zu einer Initiative wird der
+Mitarbeiterin oder Mitarbeiter des Generalsekretariats des Grossen Rates;
 
-Volksabstimmung unterstellt, sofern die Initiative nicht zurückgezogen
-wird. Die Stimmberechtigten äussern sich unabhängig zu jeder der
-beiden Fragen und geben dann in einer Unterfrage an, welcher der
-beiden Vorlagen sie den Vorzug geben.
-3 Wenn die Stimmberechtigten eine Initiative oder einen Gegenvor-
+c.
 
-schlag annehmen, so muss der Gemeinderat innerhalb von 12 Monaten
-eine entsprechende Vorlage verabschieden.
-Art. 69
-Gesetzliche
-Bestimmungen
-zur Ausführung
-
-Ein Gesetz regelt alles, was die Ausführung dieses Titels betrifft.
-
-Siebenter Titel: Grosser Rat
-I. Kapitel:
-Zusammensetzung und Wahl des Grossen Rates
-Art. 70
-Allgemeines
-
-57
-
-Die gesetzgebende Gewalt wird durch einen Grossen Rat ausgeübt, der
-aus hundert Mitgliedern besteht, die vom Generalrat durch Listenwahl
-in einem einzigen Wahlkreis nach dem um ein Quorum von 7 Prozent
-gemilderten Grundsatz der Verhältniswahl gewählt werden.
-
-Angenommen in der Volksabstimmung vom 7. März 1993, in Kraft seit 27. März 1993.
-Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6,
-1993 IV 465).
+höheres Kader in der Kantonsverwaltung und in den selbstständigen öffentlich-rechtlichen Anstalten.
 
 17
 
 131.234
-
-Kantonsverfassungen
-
-Art. 7158
-Wahl und Dauer
-des Mandats
-
-1 Der Grosse Rat wird alle 4 Jahre gesamthaft gewählt.
-2 Seine Mitglieder sind sofort wieder wählbar.
-
-Art. 7259
-Wählbarkeit
-
-Wählbar sind alle stimm- und wahlberechtigten Bürger weltlichen
-Standes.
-Art. 7360
-Art. 7461
-
-Unvereinbarkeit
-
-1 Mit dem Mandat als Parlamentsmitglied sind folgende Ämter nicht
-
-vereinbar:
-a.
-
-Staatsrat und Staatskanzler;
-
-b.
-
-Mitarbeiter im unmittelbaren Umfeld der Staatsräte und des
-Staatskanzlers;
-
-c.
-
-Mitarbeiter des Parlamentsdienstes;
-
-d.
-
-höheres Kader im öffentlichen Dienst;
-
-e.62 Mitglied der Gerichtsbehörden;
-f.
-
-Mitglieder des Rechnungshofs.63
-
-2 Die
-
-nach Absatz l betroffenen Personen sind dennoch wählbar,
-müssen sich jedoch nach der Wahl für eines der beiden Mandate
-entscheiden.
-Art. 75
-
-Gültigkeit der
-Wahl
-
-58
-
-59
-
-60
-
-61
-
-62
-63
-
-18
-
-Über die Gültigkeit der Wahl seiner Mitglieder entscheidet der Grosse
-Rat selbst.
-
-Angenommen in der Volksabstimmung vom 28. Mai 1961, in Kraft seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961
-(BBl 1961 II 661 325).
-Angenommen in der Volksabstimmung vom 8. Dez. 1968 und in Kraft seit 31 Dez. 1968
-(RG 154 302 339 340). Gewährleistungsbeschluss vom 21. März 1969 (BBl 1969 I 640
-305).
-Aufgehoben in der Volksabstimmung vom 29. Nov. 1998, mit Wirkung seit
-24. Dez. 1998. Gewährleistungsbeschluss vom 21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5,
-1999 5397).
-Angenommen in der Volksabstimmung vom 29. Nov. 1998, in Kraft seit
-24. Dez. 1998. Gewährleistungsbeschluss vom 21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5,
-1999 5397).
-Angenommen in der Volksabstimmung vom 21. Mai 2006, in Kraft seit 7. Sept. 2006.
-Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 26. Jan. 2006.
-Gewährleistungsbeschluss vom 15. März 2007 (BBl 2007 2555, 2006 8785).
-
-131.234
-
-Genf
-
-Art. 76
-Gesetzliche
-Ausführungsbestimmungen
-
-Das Gesetz regelt:
-a.
-
-die Ausgestaltung der Wahllisten;
-
-b.
-
-die Art der Ersetzung der verstorbenen oder ausgetretenen Abgeordneten;
-
-c.
-
-die den Abgeordneten eingeräumte Frist zur Wahlannahme;
-
-d.
-
-das zu verfolgende Verfahren bei den Wahlen.
-
-II. Kapitel: Befugnisse des Grossen Rates
-Art. 77
-Begnadigung
-
-1 Das Recht der Begnadigung steht dem Grossen Rate zu. Er kann
-
-dieses Recht an eine aus seiner Mitte gebildete Kommission delegieren.
-2 Das Gesetz bestimmt den Rahmen dieser Delegation und legt fest, in
-
-welcher Form das Recht der Begnadigung ausgeübt wird.
-3 Zur Beurteilung eines neuen Begnadigungsgesuches, das die gleiche
-
-Verurteilung betrifft, ist der Grosse Rat allein zuständig.
-Art. 7864
-Beratungen
-
-Der Grosse Rat billigt, ändert oder verwirft die Vorlagen, die ihm
-durch die Abgeordneten oder den Staatsrat unterbreitet werden.
-Art. 79
-
-Amnestie
-
-Zu allgemeiner oder teilweisen Amnestieerteilungen ist nur der Grosse
-Rat befugt.
-Art. 80
-
-Steuern und
-Abgaben
-
-64
-
-Der Grosse Rat beschliesst die Steuern, die Ausgaben, Anleihen und
-Veräusserungen von Staatsgut, empfängt die Staatsrechnungen und
-schliesst sie ab; dieselben müssen veröffentlicht und der Prüfung einer
-Kommission unterstellt werden.
-
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-
-19
-
-131.234
-
-Kantonsverfassungen
-
-Art. 80 A65
-Veräusserung
-von Liegenschaften
-
-1 Die Veräusserung von Liegenschaften, die Privateigentum des Staa-
-
-tes, einer öffentlichen Körperschaft, einer öffentlichen Anstalt oder
-einer öffentlichrechtlichen Stiftung sind, an juristische oder natürliche
-Personen, ausgenommen an öffentliche Körperschaften, öffentliche
-Anstalten oder öffentlichrechtliche Stiftungen, untersteht der Genehmigung des Grossen Rates.
-2 Hingegen bleibt der Staatsrat zuständig für die Genehmigung der
-
-Veräusserung von Liegenschaften, die Eigentum der «Services industriels», einer Gemeinde oder einer öffentlichrechtlichen Stiftung
-einer Gemeinde sind, sowie für Tausch- und Übertragungsgeschäfte
-im Rahmen von Raumplanungsmassnahmen, von Landumlegungen,
-von Strassenbauprojekten oder von Vorhaben, die als gemeinnützig
-erklärt worden sind.
-3 Die Genfer Kantonalbank bleibt zuständig für die Veräusserung von
-
-Liegenschaften, die in ihrem Eigentum stehen.66
-Art. 81
-Budgetbeschluss
-
-Der Grosse Rat kann die vom Staatsrat festgesetzte Gesamtsumme der
-jährlichen Ausgaben nicht überschreiten, ohne gleichzeitig für diese
-Überschreitung die entsprechende Deckung vorzusehen. Eine Anleihe
-gilt nicht als finanzielle Deckung.
-Art. 82
-
-Rechenschaftsbericht
-
-Der Grosse Rat lässt sich alljährlich vom Staatsrat einen Rechenschaftsbericht über die gesamte Verwaltung erstatten; er überweist
-denselben an eine Kommission und verfügt das Angemessene auf
-deren Bericht hin.
-Art. 83
-
-Besoldung der
-Staatsbeamten
-
-Der Grosse Rat bestimmt durch Gesetz die Gehalte der Staatsbeamten,
-wo dies nicht bereits durch die Verfassung geschehen ist.
 Art. 84
 
-Imperatives
-Mandat
+Kantonsverfassungen
 
-65
-66
+Unabhängigkeit
 
-20
+1 Die Mitglieder des Grossen Rates üben ihr Mandat frei aus. Sie legen ihre Verbin-
 
-Den Abgeordneten dürfen keine bindenden Weisungen erteilt werden.
+dungen zu Interessengruppen offen.
+2 Sie unterlassen es, an der Verhandlung und der Abstimmung über einen Gegens-
 
-Angenommen in der Volksabstimmung vom 10. März 1985, in Kraft seit 28. März 1985.
-Gewährleistungsbeschluss vom 21. März 1986 (BBl 1986 I 893 Art. 1 Ziff. 7 113).
-Angenommen in der Volksabstimmung vom 6. Juni 1993, in Kraft seit 1. Jan. 1994.
-Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6,
-1993 IV 465).
+tand teilzunehmen, bei dem sie in einem Interessenkonflikt stehen oder wenn sie als
+Mitglied der Kantonsverwaltung an der Ausarbeitung des Vorschlags oder der
+Stellungnahme des Staatsrats beteiligt waren.
+Art. 85
 
-131.234
+Immunität
 
-Genf
+Die Mitglieder des Grossen Rates und des Staatsrats äussern sich im Parlament frei.
+Sie können unter Vorbehalt der im Gesetz vorgesehenen Ausnahmen für ihre Äusserungen im Rat rechtlich nicht zur Verantwortung gezogen werden.
 
-III. Kapitel:
-Sitzungen und Beratungsweise des Grossen Rates
-Art. 8567
-Der Grosse Rat tritt auf dem Gebiet der Republik zusammen.
+3. Abschnitt: Organisation
+Art. 86
 
-Ort
-
-Art. 85 A68
-Ordentliche
 Sitzungen
 
-1 Die erste Sitzung der Legislaturperiode findet innert einer Frist von
+1 Der Grosse Rat tritt regelmässig zu ordentlichen Sitzungen zusammen.
+2 Wenn dreissig seiner Mitglieder oder der Staatsrat es verlangen, tritt er zu einer
 
-30 Tagen statt, vom Datum der Wahl des Grossen Rates an gerechnet.
-2 In den nachfolgenden Jahren versammelt sich der Grosse Rat min-
+ausserordentlichen Sitzung zusammen.
+3 Die Mitglieder des Staatsrats wohnen den Sitzungen bei und sind berechtigt, an
 
-destens zweimal im Jahr, im Januar und im September.
-Art. 8669
-Ausserordentliche Sessionen
+den Verhandlungen teilzunehmen.
+4 Die Sitzungen sind öffentlich. Der Grosse Rat kann hinter geschlossenen Türen
 
-1 Der Grosse Rat wird von seinem Präsidenten zu ausserordentlichen
-
-Sitzungen einberufen:
-a.
-
-nach Rücksprache mit dem Büro;
-
-b.
-
-auf schriftliches Begehren von 30 Abgeordneten;
-
-c.
-
-auf Begehren des Staatsrates.70
-
-2 In den ausserordentlichen Sitzungen darf sich der Grosse Rat nur mit
-
-den Gegenständen befassen, zu deren Behandlung er einberufen worden ist.
-Art. 8771
-Der Grosse Rat wählt aus seiner Mitte für eine vom Gesetz festgelegte
-Dauer einen Präsidenten, zwei Vizepräsidenten sowie Sekretäre,
-sodass jede Parlamentsfraktion im Büro vertreten ist.
+tagen, um einen bestimmten Gegenstand zu beraten.
+Art. 87
 
 Büro
 
+1 Der Grosse Rat wählt aus seiner Mitte für eine vom Gesetz festgelegte Dauer das
+
+Präsidium und die anderen Mitglieder des Büros.
+2 Jede Parlamentsfraktion ist im Büro vertreten.
+
 Art. 88
-Gesetzgebungskommission
 
-67
+Sekretariat
 
-68
-69
+Der Grosse Rat verfügt über seine eigenen Verwaltungsmittel.
+Art. 89
 
-70
-71
+Beziehung zur Verwaltung
 
-1 Der Grosse Rat wählt jeweilen auf seine Erneuerung eine Gesetz-
+Der Staatsrat vermittelt dem Grossen Rat die zur Wahrnehmung seiner Aufgaben
+sachdienlichen Auskünfte.
 
-gebungskommission, welcher die von einzelnen seiner Mitglieder
+18
 
-Angenommen in der Volksabstimmung vom 3. Mai 1970, in Kraft seit 21. Mai 1970
-(RG 156 116 125 126). Gewährleistungsbeschluss vom 17. Dez. 1970
-(BBl 1970 II 1660 1353).
-Angenommen in der Volksabstimmung vom 2. Febr. 1986, in Kraft seit 8. März 1986.
-Gewährleistungsbeschluss vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965).
-Angenommen in der Volksabstimmung vom 3. Mai 1970, in Kraft seit 21. Mai 1970
-(RG 156 116 125 126). Gewährleistungsbeschluss vom 17. Dez. 1970
-(BBl 1970 II 1660 1353).
-Angenommen in der Volksabstimmung vom 2. Febr. 1986, in Kraft seit 8. März 1986.
-Gewährleistungsbeschluss vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965).
-Angenommen in der Volksabstimmung vom 27. Sept. 1998, in Kraft seit 22. Okt. 1998.
-Gewährleistungsbeschluss vom 21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5, 1999 5397).
+131.234
+
+Genf
+
+Art. 90
+
+Kommissionen
+
+1 Der Grosse Rat bildet zur Vorbereitung seiner Verhandlungen Kommissionen. Das
+
+Gesetz beschränkt deren Zahl.
+2 Er kann bestimmte Entscheide durch Gesetz den Kommissionen übertragen. Er
+
+kann immer ein bestimmtes Geschäft an sich ziehen.
+3 Die Kommissionen verfügen über das Personal und die technischen Mittel zur
+
+Erfüllung ihrer Aufgabe.
+4 Sie können Informationen beschaffen, Einsicht in Unterlagen nehmen, Untersu-
+
+chungen durchführen und die aktive Mitwirkung der vollziehenden Gewalt einfordern.
+
+4. Abschnitt: Zuständigkeiten
+Art. 91
+
+Parlamentarisches Verfahren
+
+1 Der Grosse Rat erlässt die Gesetze.
+2 Jedes Mitglied des Grossen Rates übt sein Vorschlagsrecht aus, indem es einen
+
+Gesetzesentwurf, eine Motion, eine Resolution, ein Postulat oder eine schriftliche
+Anfrage unterbreitet.
+3 Bei Revisionen der Verfassung ist das Gesetzgebungsverfahren anwendbar.
+
+Art. 92
+
+Auswärtige Beziehungen
+
+In allen Fällen, in denen sich der Grosse Rat über auswärtige oder eidgenössische
+Angelegenheiten auszusprechen hat, ist die Begutachtung des Staatsrats erforderlich.
+Art. 93
+
+Interkantonale Verträge
+
+1 Der Grosse Rat billigt durch Gesetz die Ratifizierung interkantonaler Verträge.
+2 Die interkantonalen Verträge sind Gegenstand einer regelmässigen Überprüfung.
+3 Auf
+
+interkantonale Verträge zu Gegenständen auf Reglementsstufe ist dieser
+Artikel nicht anwendbar.
+Art. 94
+
+Oberaufsicht
+
+Der Grosse Rat übt die Oberaufsicht über den Staatsrat, die Verwaltung und die
+öffentlich-rechtlichen kantonalen Institutionen sowie die Geschäftsführung und
+Verwaltung der richterlichen Gewalt und des Rechnungshofs aus.
+Art. 95
+
+Strafverfolgung
+
+Die Strafverfolgung der Mitglieder des Staatsrats, der Magistratspersonen der richterlichen Gewalt und der Mitglieder des Rechnungshofs wegen Straftaten in Ausübung ihres Amtes bedarf der vorgängigen Bewilligung durch den Grossen Rat.
+19
+
+131.234
+Art. 96
+
+Kantonsverfassungen
+
+Finanzen
+
+Der Grosse Rat verabschiedet das jährliche Budget, genehmigt die Ausgaben und
+nimmt die Jahresrechnung ab. Er legt die Steuern fest.
+Art. 97
+
+Budgetbeschluss
+
+Bei der Verabschiedung des Budgets darf der Grosse Rat die Gesamtsumme der
+Ausgaben, die im ihm unterbreiteten Entwurf aufgeführt sind, nicht überschreiten,
+ohne gleichzeitig für diese Überschreitung die entsprechende Deckung vorzusehen.
+Eine Anleihe gilt nicht als finanzielle Deckung.
+Art. 98
+
+Veräusserung von Liegenschaften
+
+1 Die Veräusserung von Liegenschaften im Eigentum des Staates oder einer öffent-
+
+lich-rechtlichen juristischen Person an natürliche oder juristische Personen, die nicht
+öffentlich-rechtliche juristische Personen sind, wird durch Gesetz vom Grossen Rat
+genehmigt.
+2 Davon ausgenommen und durch den Staatsrat zu genehmigen sind:
+
+a.
+
+die Veräusserung von Liegenschaften im Eigentum der Industriellen Betriebe, der Gemeinden oder der öffentlich-rechtlichen Stiftungen der Gemeinden;
+
+b.
+
+die Tausch- und Übertragungsgeschäfte im Rahmen von Raumplanungsmassnahmen, von Landumlegungen, von Strassenbauprojekten und von
+Vorhaben, die als gemeinnützig erklärt worden sind.
+
+3 Die Veräusserung von Liegenschaften im Eigentum der Kantonalbank unterliegt
+
+nicht der Genehmigung.
+Art. 99
+
+Begnadigung
+
+1 Der Grosse Rat übt das Recht auf Begnadigung aus.
+2 Ein
+
+Begnadigungsgesuch, das die gleiche Verurteilung betrifft, kann erneuert
+werden.
+Art. 100
+
+Amnestie
+
+Der Grosse Rat kann durch Gesetz die allgemeine oder teilweise Amnestie erteilen.
+
+2. Kapitel: Staatsrat
+1. Abschnitt: Grundsatz
+Art. 101
+
+Vollziehende Gewalt
+
+Der Staatsrat übt die vollziehende Gewalt aus.
+
+20
+
+131.234
+
+Genf
+
+2. Abschnitt: Zusammensetzung
+Art. 102
+
+Wahl
+
+1 Der Staatsrat setzt sich aus sieben Staatsrätinnen und Staatsräten zusammen.
+2 Er wird alle fünf Jahre nach dem Grundsatz des Majorzes gewählt. Der erste
+
+Wahlgang findet gleichzeitig mit der Wahl des Grossen Rates statt.
+Art. 103
+
+Unvereinbarkeit
+
+1 Das Mandat des Mitglieds des Staatsrats ist unvereinbar mit:
+
+a.
+
+jedem anderen Wahlmandat;
+
+b.
+
+jeder anderen Erwerbstätigkeit.
+
+2 Das Unternehmen, das einem Mitglied des Staatsrats gehört oder in dem dieses
+
+direkt oder durch Vermittlung eines Dritten einen ausschlaggebenden Einfluss
+ausübt, darf weder direkte noch indirekte geschäftliche Beziehungen mit dem Staat
+unterhalten.
+Art. 104
+
+Unabhängigkeit
+
+Die Mitglieder des Staatsrats üben ihr Mandat frei aus. Sie legen ihre Verbindungen
+zu Interessengruppen offen.
+
+3. Abschnitt: Organisation
+Art. 105
+
+Kollegialität und Präsidium
+
+1 Der Staatsrat ist eine Kollegialbehörde.
+2 Er ernennt eines seiner Mitglieder für die Legislaturperiode zur Präsidentin oder
+
+zum Präsidenten.
+Art. 106
+
+Departemente
+
+1 Der Staatsrat organisiert die Kantonsverwaltung in Departementen und leitet sie.
+2 Jede Änderung der Zusammensetzung der Departemente ist dem Grossen Rat zur
+
+Genehmigung zu unterbreiten. Dieser fasst seinen Entscheid durch Resolution an der
+auf den Vorschlag des Staatsrats folgenden Sitzung.
+3 Die Präsidentin oder der Präsident des Staatsrats leitet das Präsidialdepartement.
+
+Dieses Departement ist namentlich zuständig für die auswärtigen Beziehungen, die
+Beziehungen zum «Genève internationale» und die Kohärenz der Regierungstätigkeit.
 
 21
 
@@ -1458,146 +1384,117 @@ Gewährleistungsbeschluss vom 21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5, 1999 5
 
 Kantonsverfassungen
 
-verlangten oder eingereichten Gesetzesentwürfe aufgetragen, beziehungsweise überwiesen werden können.
-2 Wer einen Vorschlag einbringt, hat zu der Gesetzgebungskommis-
+4. Abschnitt: Zuständigkeiten
+Art. 107
 
-sion behufs diesfälliger Mitberatung Zutritt.
-Art. 8972
-Vorschlagsrecht
-der Mitglieder
-des Grossen
-Rates
+Legislaturplanung
 
-Die Mitglieder des Grossen Rates üben ihr Vorschlagsrecht aus, indem
-sie unterbreiten:
-a.
+1 Der Staatsrat legt dem Grossen Rat innert sechs Monaten nach Amtsantritt die
 
-einen Gesetzesentwurf;
+Legislaturplanung vor.
+2 Der Grosse Rat fasst innert zwei Monaten einen Entscheid durch Resolution.
+3 Jeweils auf Jahresbeginn legt der Staatsrat dem Grossen Rat einen Bericht über den
 
-b.
+Stand der Umsetzung der Legislaturplanung vor.
+4 Er kann die Planung während der Legislatur anpassen. Er unterrichtet den Grossen
 
-den Vorschlag einer Resolution;
+Rat darüber.
+5 Der Staatsrat stellt eine Betrachtung auf lange Sicht, über die Legislatur hinaus,
 
-c.
+sicher.
+Art. 108
 
-eine Motion;
+Budget und Rechnungslegung
 
-d.
+Der Staatsrat legt dem Grossen Rat alljährlich das Budget der Einnahmen und Ausgaben vor. Er erteilt ihm Rechenschaft über die Finanzen und die Tätigkeiten der
+Verwaltung.
+Art. 109
 
-eine Interpellation;
+Gesetzgebungsverfahren
 
-e.
+1 Der Staatsrat leitet die Vorbereitungsphase des Gesetzgebungsverfahrens.
+2 Er kann dem Grossen Rat Gesetzesentwürfe, Änderungsanträge und Vorschläge
 
-eine schriftliche Anfrage.
+vorlegen.
+3 In den Berichten zuhanden des Grossen Rates nennt er die langfristigen Auswir-
 
-Art. 90
-Rechte der
-Staatsräte
+kungen der Gesetzesvorlagen auf die Volkswirtschaft, die Finanzen, die Umwelt und
+die Gesellschaft.
+4 Er veröffentlicht die Gesetze. Er ist für deren Vollzug zuständig und erlässt dazu
 
-Die Staatsräte wohnen den Sitzungen des Grossen Rates bei und sind
-berechtigt, sich an den Verhandlungen zu beteiligen, Gesetzesentwürfe
-einzureichen, Abänderungsanträge zu stellen und jede Art von Vorschlägen zu machen.
-Art. 91
+die nötigen Reglemente und Verfügungen.
+5 Wenn der Grosse Rat einen Gesetzesentwurf annimmt, der nicht vom Staatsrat
 
-Entwurfsrückzug
+eingereicht worden ist, so kann dieser denselben vor der Veröffentlichung des Gesetzes mit Bemerkungen versehen innert sechs Monaten dem Grossen Rat zurücküberweisen. Wenn der Grosse Rat nach erneuerter Beratung den vorher ausgearbeiteten Entwurf wieder annimmt, so hat der Staatsrat das Gesetz zu veröffentlichen.
+Art. 110
 
-Wenn der Staatsrat, in Ausübung seines Vorschlagsrechts, einen Entwurf einreicht, so steht es ihm bis zur endgültigen Abstimmung darüber frei, denselben wieder zurückzuziehen.
-Art. 9273
+Vernehmlassung
 
-Motion
-
-Der Staatsrat muss eine an ihn gerichtete Motion in einem Zeitraum
-von sechs Monaten beantworten, wobei er die Ablehnung zu begründen hat, wenn er dem Vorschlag nicht zustimmt.
-Art. 9374
-
-Vorschlag ohne
-Beteiligung des
-Staatsrates
-
-72
-73
-74
+Die Gemeinden, die politischen Parteien und die repräsentativen Kreise werden bei
+der Vorbereitung von Gesetzeserlassen, wichtigen interkantonalen Verträgen und
+anderen Vorhaben von grosser Tragweite zur Stellungnahme eingeladen.
 
 22
-
-Wenn der Grosse Rat ein Gesetz durch eine Kommission, ohne Beteiligung des Staatsrates, entwerfen lässt, so wird dieser Entwurf nach
-den gewöhnlichen Formen durchberaten und im Falle der Annahme
-
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
 
 131.234
 
 Genf
 
-durch die Versammlung dem Staatsrate mit dem Auftrage überwiesen,
-das so Angenommene als Gesetz zu promulgieren.
-Art. 94
-Neue Beratung
-auf Verlangen
-des Staatsrates
+Art. 111
 
-1 In dem durch vorstehenden Artikel bezeichneten Falle steht es dem
+Aussenpolitik
 
-Staatsrat frei, vor Promulgation des gesetzlichen Erlasses, denselben,
-mit Bemerkungen begleitet, in der Frist von sechs Monaten dem
-Grossen Rate zurückzuüberweisen.
-2 Wenn der Grosse Rat nach erneuerter Beratung den in der vorherge-
+1 Der Staatsrat führt die Aussenpolitik des Kantons.
+2 Er unterbreitet dem Grossen Rat einen Aktionsplan für die Legislatur.
 
-henden Session ausgearbeiteten Entwurf wieder annimmt, so hat der
-Staatsrat das so zu Stande gekommene Gesetz zu promulgieren und
-unverzüglich in Vollziehung zu setzen.
-Art. 9575
-Ausschliessung
-von Dringlichkeit in Finanzsachen
+Art. 112
 
-Gesetze über die Erhebung einer neuen oder die Erhöhung einer bestehenden Steuer können nicht mit der Dringlichkeitsklausel versehen
-und damit dem fakultativen Referendum entzogen werden.
-Art. 9676
+Sicherheit
 
-Neue Ausgabe77
+1 Der Staatsrat ist zuständig für die Sicherheit und die öffentliche Ordnung. Er darf
 
-1 Jeder von einem Abgeordneten eingereichte Entwurf zu einem Ge-
+zu diesem Zweck ausschliesslich gesetzlich organisierte Truppen einsetzen.
+2 Er kann zu zivilen Zwecken die Unterstützung der Armee, anderer Stellen des
 
-setz, der auf eine neue Ausgabe abzielt, muss die finanzielle Deckung
-dieser Ausgabe durch eine entsprechende Einnahme vorsehen.
-2 Jeder
+Bundes oder anderer Kantone anfordern.
+Art. 113
 
-vom Staatsrat unterbreitete Gesetzesentwurf, der eine neue
-Ausgabe bringt, muss eine entsprechende Finanzierung vorsehen,
-wenn diese Ausgabe 60 000 Franken überschreitet. Diese Bestimmung
-wird auch auf Gruppen neuer Ausgaben angewendet, die den gleichen
-Gegenstand betreffen und deren Gesamtbetrag 30 000 Franken überschreitet.78
+Notstand
 
-3 Die Aufnahme einer Anleihe gilt nicht als Finanzierung im Sinne
+1 Bei Katastrophen oder in anderen ausserordentlichen Lagen ergreift der Staatsrat
 
-dieses Artikels.
-Art. 97
-Finanzielle
-Deckung
+die zum Schutz der Bevölkerung erforderlichen Massnahmen. Er unterrichtet den
+Grossen Rat darüber.
+2 Sofern der Grosse Rat sich versammeln kann, stellt er die ausserordentliche Lage
 
-75
-76
-77
-78
+fest.
+3 Stimmt der Grosse Rat den Notstandsmassnahmen zu, bleiben sie gültig. Andern-
 
-1 Der Grosse Rat kann eine neue Ausgabe, die 60 000 Franken über-
+falls treten sie spätestens nach einem Jahr ausser Kraft.
+Art. 114
 
-schreitet, nur mit der entsprechenden Finanzierung beschliessen. Diese
-Bestimmung wird auch auf Gruppen neuer Ausgaben angewendet, die
+Staatskanzlei
 
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-Angenommen in der Volksabstimmung vom 7. Febr. 1960 und in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-Angenommen in der Volksabstimmung vom 2. Febr. 1986, in Kraft seit 8. März 1986.
-Gewährleistungsbeschluss vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965)
-Angenommen in der Volksabstimmung vom 2. Febr. 1986, in Kraft seit 8. März 1986.
-Gewährleistungsbeschluss vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965)
+1 Die Staatskanzlei untersteht der Präsidentin oder dem Präsidenten des Staatsrats.
+
+Sie steht im Dienst der Departemente und gewährleistet die Kommunikation der
+Informationen in die Departemente.
+2 Der Staatsrat ernennt die Kanzlerin oder den Kanzler.
+3 Die Kanzlerin oder der Kanzler leitet die Staatskanzlei und hat in den Sitzungen
+
+des Staatsrats beratende Stimme.
+4 Artikel 103 ist anwendbar.
+
+Art. 115
+
+Ombudsstelle
+
+1 Eine unabhängige Ombudsstelle ist zuständig für die aussergerichtliche Beilegung
+
+von Streitigkeiten zwischen der Verwaltung und den Bürgerinnen und Bürgern.
+2 Der Grosse Rat wählt nach Anhörung des Staatsrats die für die Ombudsstelle
+
+verantwortliche Person für die Legislaturperiode.
 
 23
 
@@ -1605,133 +1502,134 @@ Gewährleistungsbeschluss vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 
 
 Kantonsverfassungen
 
-den gleichen Gegenstand betreffen und deren Gesamtbetrag 60 000
-Franken überschreitet.79
-2 Die Aufnahme einer Anleihe gilt in keinem Fall als finanzielle De-
+3. Kapitel: Richterliche Gewalt
+1. Abschnitt: Grundsätze
+Art. 116
 
-ckung.
-Art. 9880
+Organisation
+
+1 Die richterliche Gewalt wird ausgeübt durch:
+
+a.
+
+die Staatsanwaltschaft;
+
+b.
+
+die Verfassungs-, Verwaltungs-, Zivil- und Strafgerichte.
+
+2 Ausnahmegerichte sind untersagt.
+3 Es wird mit Umsicht Recht gesprochen.
+
+Art. 117
+
+Unabhängigkeit
+
+1 Die Selbstständigkeit der richterlichen Gewalt ist gewährleistet.
+2 Die Magistratspersonen sind unabhängig.
+
+Art. 118
+
 Öffentlichkeit
-der Sitzungen
 
-Die Sitzungen des Grossen Rates sind öffentlich. Er kann jedoch hinter
-geschlossenen Türen tagen, um über einen bestimmten Gegenstand zu
-verhandeln.
-Art. 99
+Die Öffentlichkeit der Gerichtsverhandlungen und der Urteile ist gewährleistet. Das
+Gesetz sieht die Ausnahmen vor.
+Art. 119
 
-Konkordate und
-Verträge
+Abweichende Meinungen
 
-Der Grosse Rat genehmigt oder verwirft, innerhalb der durch die
-Bundesverfassung81 gezogenen Schranken, die Konkordate und Verträge.
-Art. 100
+Die Entscheide der Gerichte zweiter Instanz können abweichende Meinungen umfassen.
+Art. 120
 
-Reglement
+Schlichtung
 
-Der Grosse Rat regelt durch ein Reglement die Form seiner Beratungen.
+Der Staat fördert die Schlichtung und andere aussergerichtliche Streitbeilegungsverfahren.
+Art. 121
 
-Achter Titel: Staatsrat
-I. Kapitel:
-Zusammensetzung und Wahl des Staatsrats
-Art. 101
-Allgemeines
+Budget und Rechnungslegung
 
-Die Vollziehungsgewalt und die allgemeine Verwaltung des Kantons
-sind einem, aus sieben Mitgliedern bestehenden Staatsrat übertragen.
-Art. 10282
+Die richterliche Gewalt erstellt jährlich ein Betriebsbudget, das im Budget des
+Kantons unter einer eigenen Rubrik aufgeführt wird; sie erstellt ausserdem die
+Rechnung und einen Geschäftsbericht. Diese unterliegen der Genehmigung durch
+den Grossen Rat.
 
-Wahlverfahren
-und Dauer des
-Mandats
+2. Abschnitt: Wahl
+Art. 122
 
-1 Der Staatsrat wird vom Generalrat in einem einzigen Wahlkreis nach
+Grundsätze
 
-dem Majorzsystem gewählt.
-2 Der Staatsrat wird alle 4 Jahre gesamthaft erneuert.
-3 Die aus dem Amte tretenden Staatsräte sind sofort wieder wählbar.
+1 Die Magistratspersonen der richterlichen Gewalt werden alle sechs Jahre nach dem
 
-79
-80
-81
-82
+Grundsatz des Majorzes gewählt.
 
 24
-
-Angenommen in der Volksabstimmung vom 2. Febr. 1986, in Kraft seit 8. März 1986.
-Gewährleistungsbeschluss vom 7. Okt. 1986 (BBl 1986 III 401 Art. 1 Ziff. 3, II 965)
-Angenommen in der Volksabstimmung vom 7. Febr. 1960, in Kraft seit 19. Febr. 1960
-(RG 146 27 31 33). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 227 I 1205).
-SR 101
-Angenommen in der Volksabstimmung vom 28. Mai 1961, in Kraft seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961
-(BBl 1961 II 661 325).
 
 131.234
 
 Genf
 
-Art. 10383
-Art. 104
-Wählbarkeit
+2 Das Gesetz kann vorsehen, dass sie ausserhalb der Gesamterneuerungswahlen und
 
-Wählbar in den Staatsrat sind alle Wähler weltlichen Standes, die das
-27. Altersjahr erfüllt haben.
-Art. 10584
+der Errichtung neuer Gerichte vom Grossen Rat gewählt werden.
+Art. 123
 
-Unvereinbarkeit
-aus verwandtschaftlichen
-Gründen
+Arbeitsrichter
 
-Ehegatten, Verwandte in gerader Linie, Geschwister sowie Verschwägerte ersten Grades können nicht gleichzeitig dem Staatsrat angehören.
-Art. 10685
+1 Die Arbeitsrichter werden vom Grossen Rat gewählt. Die Wahl erfolgt paritätisch
 
-Andere Unvereinbarkeiten
+und nach Berufsgruppen.
+2 Ausländerinnen und Ausländer, die ihre Berufstätigkeit seit mindestens acht Jahren
 
-1 Das Mandat des Staatsrates ist unvereinbar:
+in der Schweiz und davon mindestens das letzte Jahr im Kanton ausgeübt haben,
+sind wählbar.
 
+3. Abschnitt: Verfassungsgerichtshof
+Art. 124
+
+Zuständigkeiten
+
+Der Verfassungsgerichtshof:
 a.
 
-mit jeder andern besoldeten öffentlichen Tätigkeit;
+überprüft auf Begehren die Übereinstimmung kantonaler Vorschriften mit
+dem übergeordneten Recht; das Gesetz legt die Beschwerdebefugnis fest;
 
 b.
 
-mit jeder besoldeten Anstellung oder mit der Ausübung einer
-Erwerbstätigkeit;
+beurteilt Streitigkeiten betreffend die Ausübung der politischen Rechte in
+kantonalen und kommunalen Angelegenheiten;
 
-c.86 mit dem Mandat eines Nationalrates oder eines Ständerates.
-2 Das Unternehmen, das einem Staatsrat gehört oder in dem er direkt
+c.
 
-oder durch Vermittlung eines Dritten einen ausschlaggebenden Einfluss ausübt, darf weder direkte noch indirekte geschäftliche Beziehungen mit dem Staate unterhalten.
-3 Dagegen können die Staatsräte als Vertreter der öffentlichen Gewalt
+entscheidet über Zuständigkeitskonflikte unter Behörden.
 
-Verwaltungsräten von öffentlich-rechtlichen Institutionen, von Gesellschaften oder Stiftungen angehören, an denen der Bund, der Staat oder
-die Gemeinden im Sinne von Artikel 762 des Obligationenrechts87
-interessiert sind.
-4 und 5…88
-6 Innerhalb von 6 Monaten nach Verkündung ihrer Wahl haben die
+4. Abschnitt: Aufsichtsrat der Gerichte
+Art. 125
 
-Staatsräte auf jede mit den Bestimmungen dieses Artikels unvereinbare Tätigkeit zu verzichten.
+Grundsätze
 
-83
+1 Die Magistratspersonen der richterlichen Gewalt sind der Aufsicht des Aufsichts-
 
-84
-85
-86
-87
-88
+rats der Gerichte unterstellt.
+2 Das Gesetz kann die Aufgaben des Aufsichtsrats der Gerichte einer interkantona-
 
-Aufgehoben in der Volksabstimmung vom 28. Mai 1961, mit Wirkung seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961
-(BBl 1961 II 661 325).
-Angenommen in der Volksabstimmung vom 6. März 1960, in Kraft seit 6. Sept. 1960
-(RG 146 52 67). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 229 I 1559).
-Angenommen in der Volksabstimmung vom 8. Dez. 1974, in Kraft seit 19. Dez. 1977.
-Gewährleistungsbeschluss vom 18. Juni 1975 (BBl 1975 II 204 Art. 1 Ziff. 4, I 1625).
-Angenommen in der Volksabstimmung vom 8. Febr. 2009, in Kraft seit 1. Jan. 2010.
-Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
-SR 220
-Aufgehoben in der Volksabstimmung vom 8. Febr. 2009, mit Wirkung seit 1. Jan. 2010.
-Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
+len Instanz übertragen.
+Art. 126
+
+Zusammensetzung
+
+1 Der Aufsichtsrat der Gerichte setzt sich aus sieben bis neun Mitgliedern zusam-
+
+men. Er kann Ersatzmitglieder umfassen. Das Gesetz legt das Verfahren für deren
+Ernennung fest.
+2 Eine Minderheit der Mitglieder entstammt der richterlichen Gewalt.
+
+Art. 127
+
+Stellungnahme
+
+Vor jeder Wahl der richterlichen Gewalt beurteilt der Aufsichtsrat der Gerichte die
+Kompetenzen der Kandidatinnen und Kandidaten. Er gibt eine Stellungnahme ab.
 
 25
 
@@ -1739,196 +1637,198 @@ Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
 
 Kantonsverfassungen
 
-7 Die als Staatsräte gewählten Kantons- und Gemeindebeamten sind
+4. Kapitel: Rechnungshof
+Art. 128
 
-während der Dauer ihres Mandates zu beurlauben.
-Art. 107
-Auswärtige
-Orden und
-Pensionen
+Grundsätze
 
-Orden und Pensionen, die von einer auswärtigen Macht herrühren,
-dürfen von keinem Staatsrate getragen, beziehungsweise bezogen
-werden, selbst wenn der Betreffende jene Vergünstigungen vor seiner
-Ernennung angenommen hat.
-Art. 10889
-Art. 109
+1 Der Rechnungshof gewährleistet die unabhängige und selbstständige Überprüfung
 
-Wahlannahme,
-Ersatzwahl
+der kantonalen Verwaltung, der Gemeinden, der öffentlich-rechtlichen Institutionen
+sowie der privaten Organisationen, die Subventionen erhalten oder in denen die
+öffentliche Hand einen ausschlaggebenden Einfluss ausübt.
+2 Er entscheidet frei, welche Prüfungen er durchführt, und veröffentlicht dazu Be-
 
-1 Die vom Generalrat erwählten Staatsräte haben
+richte, die Empfehlungen enthalten können. Der Staatsrat, der Grosse Rat und die
+überprüfte Institution werden über die Berichte in Kenntnis gesetzt.
+3 Die Überprüfung durch den Rechnungshof richtet sich nach den Gesichtspunkten
 
-wenn sie im Kanton
-anwesend sind, in den acht Tagen nach ihrer Erwählung, und in Abwesenheitsfällen binnen Monatsfrist sich über die Annahme des ihnen
-übertragenen Amtes zu erklären.
+der Rechtmässigkeit der Tätigkeiten, der Ordnungsmässigkeit der Buchführung und
+der angemessenen Verwendung der öffentlichen Mittel. Aufgabe des Rechnungshofs
+ist auch die Beurteilung der staatlichen Massnahmen.
+Art. 129
 
-2 Bei Ablehnungs-, Todes- oder Demissionsfällen sind die abgehenden
+Wahl
 
-Mitglieder des Staatsrates zu ersetzen. Ein neues Staatsratsmitglied
-wird für den Rest der Amtsdauer des zu ersetzenden gewählt.
-3 Sollte in den drei Monaten vor der Erneuerung des Staatsrates nur
+Der Rechnungshof wird alle sechs Jahre nach dem Grundsatz des Majorzes gewählt.
+Art. 130
 
-eine Vakanz vorkommen, so bleibt der Sitz unbesetzt.
-Art. 11090
-Amtseid
+Budget und Rechnungslegung
 
-1 Innert acht Tagen nach Validierung der Wahl des Staatsrates legen
+Der Rechnungshof erstellt jährlich ein Betriebsbudget, das im Budget des Kantons
+unter einer eigenen Rubrik aufgeführt wird; er erstellt ausserdem die Rechnung und
+einen Geschäftsbericht. Diese unterliegen der Genehmigung durch den Grossen Rat.
+Art. 131
 
-dessen Mitglieder vor dem im Temple de Saint-Pierre vereinigten
-Grossen Rat den Amtseid ab.
-2 Die Eidesformel lautet:
+Amtsgeheimnis
 
-Ich schwöre oder gelobe feierlich:
-Republik und Kanton Genf treu zu dienen, Verfassung und Gesetze
-gewissenhaft zu befolgen oder befolgen zu lassen, und mir stets bewusst zu sein; dass mir mein Amt von der Volkshoheit verliehen ist;
-die Unabhängigkeit und Ehre der Republik sowie die Sicherheit und
-Freiheit aller Burger zu wahren;
-den Sitzungen des Rates emsig beizuwohnen und dort meine Ansicht
-unparteiisch und ohne Ansehen der Person zu vertreten;
+1 Dem Rechnungshof kann kein Amtsgeheimnis entgegengehalten werden. Vorbe-
 
-89
+halten bleiben das Steuergeheimnis und andere gesetzlich verankerte Geheimhaltungspflichten.
+2 Der Rechnungshof kann mittels eines begründeten Gesuchs, das den Umfang und
 
-90
+den Zweck der Untersuchung festlegt, die Entbindung von gesetzlich vorgesehenen
+Geheimhaltungspflichten beantragen.
+
+5. Titel: Territoriale Organisation und auswärtige Beziehungen
+1. Kapitel: Gemeinden
+1. Abschnitt: Allgemeine Bestimmungen
+Art. 132
+
+Status
+
+1 Die Gemeinden sind öffentliche Gebietskörperschaften mit eigener Rechtspersön-
+
+lichkeit.
+2 Ihre Autonomie ist in den Schranken von Verfassung und Gesetz gewährleistet.
 
 26
-
-Aufgehoben in der Volksabstimmung vom 28. Mai 1961, mit Wirkung seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961
-(BBl 1961 II 661 325).
-Angenommen in der Volksabstimmung vom 28. Mai 1961, in Kraft seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961
-(BBl 1961 II 661 325).
 
 131.234
 
 Genf
 
-alle Verpflichtungen, die uns die Einheit mit der Schweizerischen
-Eidgenossenschaft auferlegt, zu beachten und deren Ehre, Unabhängigkeit und Wohlergehen mit meiner ganzen Kraft zu bewahren.
-Art. 11191
-Amtsantritt
+Art. 133
 
-1 Der Staatsrat tritt sein Amt unmittelbar nach der Eidesleistung an.
-2 Die gemäss Artikel 109, Absatz 2, gewählten Staatsräte treten ihr
+Aufgaben
 
-Amt unmittelbar nach der Eidesleistung vor dem Grossen Rate an.
-Art. 112
-Proklamation
+1 Die Aufgabenteilung richtet sich nach den Grundsätzen der Bürgernähe, Subsidia-
 
-Bei Amtsantritt richtet der Staatsrat eine Bekanntmachung an die
-Bürger.
+rität, Transparenz und Effizienz.
+2 Das Gesetz legt fest, welche Aufgaben dem Kanton und welche den Gemeinden
 
-Besoldung
+zugewiesen werden. Es bestimmt die gemeinsamen und die ergänzenden Aufgaben.
+3 Der Kanton übernimmt die Aufgaben, die die Kraft der Gemeinden übersteigen.
 
-1 Die Mitglieder des Staatsrates werden für ihre Amtsbesorgung ent-
+Art. 134
 
-Art. 113
-schädigt.
-2 Der Gehalt des der Staatsräte wird durch Gesetz festgelegt.
+Mitwirkung
 
-II. Kapitel: Organisation und Befugnisse des Staatsrates
-Art. 114
-1 Jedes Jahr wählt der Staatsrat aus seiner Mitte einen Präsidenten und
+Die Gemeinden ermutigen die Bevölkerung, bei der Ausarbeitung der Planung und
+der Gemeindebeschlüsse mitzuwirken. Die Behörden legen in der Begründung ihrer
+Beschlüsse darüber Rechenschaft ab.
+Art. 135
 
-Büro
+Absprache
 
-einen Vizepräsidenten.
-2 Der Präsident ist nach einer Zwischenzeit von einem Jahre wieder
+1 Der Kanton beachtet bei seinem Handeln die Auswirkungen auf die Gemeinden.
+2 Er richtet ab Beginn des Planungs- und Entscheidverfahrens ein Verfahren zur
 
-wählbar.
-Art. 115
-Provisorische
-Verfügungen
+Absprache mit den Gemeinden ein.
+Art. 136
 
-Dem Präsidenten und in seiner Abwesenheit dem Vizepräsidenten
-steht eine provisorische Verfügungsbefugnis zu, mit der Obliegenheit,
-beförderlichst über das Verfügte dem Staatsrat Bericht zu erstatten.
-Art. 116
+Zusammenarbeit unter Gemeinden
 
-Promulgation
-und Ausführung
-der Gesetze
+1 Die Gemeinden können zur Erfüllung ihrer Aufgaben untereinander und mit den
 
-91
+benachbarten Körperschaften jenseits der kantonalen oder nationalen Grenze zusammenarbeiten.
+2 Das Gesetz legt die Mittel für die Zusammenarbeit unter den Gemeinden fest.
+3 Es gewährleistet die demokratische Kontrolle der interkommunalen Strukturen. Es
 
-Der Staatsrat promulgiert die Gesetze; ihm obliegt deren Vollzug und
-er erlässt dazu die nötigen Reglemente und Verfügungen.
+kann die Möglichkeit der Volksinitiative und des Referendums auf interkommunaler
+Ebene vorsehen.
+Art. 137
 
-Angenommen in der Volksabstimmung vom 28. Mai 1961, in Kraft seit 1. Juli 1961
-(RG 147 471 477 478) Gewährleistungsbeschluss vom 29. Sept. 1961
-(BBl 1961 II 661 325).
+Aufsicht
+
+Die Gemeinden unterstehen der Aufsicht des Staatsrats; er sorgt dafür, dass sie ihre
+Kompetenzen nach Massgabe des Gesetzes wahrnehmen.
+
+2. Abschnitt: Zusammenschluss, Aufteilung, Neueinteilung
+Art. 138
+
+Grundsätze
+
+1 Der Kanton fördert und begünstigt den Zusammenschluss von Gemeinden.
+2 Er trifft dafür Anreizmassnahmen, insbesondere finanzieller Art.
 
 27
 
 131.234
+Art. 139
 
 Kantonsverfassungen
 
-Art. 117
-Budget- und
-Rechnungsvorlage
+Verfahren
 
-1 Der Staatsrat legt dem Grossen Rat alljährlich den Voranschlag der
+1 Ein Zusammenschluss von Gemeinden kann von den Gemeindebehörden, in einer
 
-Einnahmen und Ausgaben vor.
-2 Ebenso erteilt er ihm alljährlich, gemäss den Artikeln 80 und 82,
-
-Rechenschaft über die Staatsverwaltung und die Finanzen.
-Art. 118
-Verwaltung,
-Staatskanzlei
-
-1 Die Staatsverwaltung zerfällt in Departemente, von denen jedes von
-
-einem verantwortlichen Staatsrat geleitet wird.
+Volksinitiative oder vom Kanton vorgeschlagen werden.
 2 Der
 
-Staatskanzlei steht ein Kanzler vor, der durch den Staatsrat
-ausserhalb seiner Mitte gewählt wird. Dieser hat in den Sitzungen des
-Staatsrates beratende Stimme.
-Art. 119
+Zusammenschluss, die Aufteilung und die Neueinteilung von Gemeinden
+unterstehen der Annahme durch die Stimmberechtigten jeder betroffenen Gemeinde.
+Es bedarf einer Mehrheit in jeder Gemeinde.
 
-Organisation
+3. Abschnitt: Behörden
+Art. 140
 
-Der Staatsrat ordnet den Geschäftskreis und die Organisation der
-Büros jedes Departements: er bestimmt die Zahl und Obliegenheiten
-der Angestellten und setzt deren Gehalte, unter Vorbehalt der Zustimmung des Grossen Rates, in den Jahresbudgets fest.
-Art. 120
+Gemeinderat
 
-Beamte und
-Angestellte
+1 Der Gemeinderat ist die beschliessende Behörde der Gemeinde.
+2 Das Gesetz legt die Anzahl Mitglieder des Gemeinderats gemäss der Bevölkerung
 
-Dem Staatsrat steht die Ernennung und Abberufung der Beamten und
-Angestellten zu, deren Wahl nicht durch Verfassung oder Gesetz
-andern Behörden vorbehalten ist.
-Art. 121
+der Gemeinde fest.
+3 Der Gemeinderat wird alle fünf Jahre nach dem Grundsatz des Proporzes gewählt.
 
-Zusammenfallende
-Besoldungen
+Art. 141
 
-Ausser in den vom Gesetze bezeichneten Fällen, darf niemand vom
-Staate doppelte Besoldung beziehen.
-Art. 122
+Gemeindeexekutive
 
-Untere Behörden 1 Der Staatsrat beaufsichtigt und leitet die untern Behörden.
-und deren
-Ordnung
-2 Er bestimmt den Vorrang in den vom Gesetze nicht bestimmten
+1 Die Gemeindeexekutive ist eine Kollegialbehörde, die sich selbstständig organi-
 
-Fällen selbst.
-Art. 123
-Zeitweilige
-Kommissionen
+siert.
+2 Sie setzt sich zusammen aus:
 
-Als Hilfskommissionen kann der Staatsrat nur solche zuziehen, welche
-für vorübergehende Zeit bestellt sind.
-Art. 124
+a.
 
-Aufsicht über die 1 Unbeschadet der Vorschriften über die innere Organisation und die
-Gerichte
+einem administrativen Rat aus 5 Mitgliedern in Gemeinden mit mehr als
+50 000 Einwohnerinnen und Einwohnern;
 
-Tätigkeit der Gerichte und unter Vorbehalt der disziplinarischen Be-
+b.
+
+einem administrativen Rat aus 3 Mitgliedern in Gemeinden mit mehr als
+3000 Einwohnerinnen und Einwohnern;
+
+c.
+
+einer Gemeindepräsidentin oder einem Gemeindepräsidenten und 2 Adjunktinnen und Adjunkten in den anderen Gemeinden.
+
+3 Sie wird alle fünf Jahre nach dem Grundsatz des Majorzes gewählt. Der erste
+
+Wahlgang findet gleichzeitig mit der Wahl des Gemeinderats statt.
+Art. 142
+
+Unvereinbarkeit
+
+1 Niemand darf gleichzeitig Mitglied des Gemeinderats und der Gemeindeexekutive
+
+sein.
+2 Das Mandat des Mitglieds des Gemeinderats ist mit folgenden Ämtern unverein-
+
+bar:
+a.
+
+Mitarbeiterin oder Mitarbeiter im unmittelbaren Umfeld der Mitglieder der
+Exekutive;
+
+b.
+
+höheres Kader in der Gemeindeverwaltung.
+
+3 Das Mandat des Mitglieds der Gemeindeexekutive ist mit einem Amt in der Ge-
+
+meindeverwaltung unvereinbar. Das Gesetz regelt die weiteren Unvereinbarkeiten.
 
 28
 
@@ -1936,306 +1836,333 @@ Tätigkeit der Gerichte und unter Vorbehalt der disziplinarischen Be-
 
 Genf
 
-fugnisse des Aufsichtsrates über die Gerichte wacht der Staatsrat
-darüber, dass die Gerichte ihre Obliegenheiten sorgfältig erfüllen.
-2 und 3 …92
+4. Abschnitt: Finanzen
+Art. 143
 
-Art. 125
-Polizeiverordnungen
+Grundsätze
 
-1 Der Staatsrat erlässt, innert den durch das Gesetz gezogenen Schran-
+1 Bei der Aufteilung der Finanzierungsverantwortung wird der Grundsatz berück-
 
-ken, die erforderlichen Polizeiverordnungen.
-2 Er verfügt und überwacht deren Vollziehung.
+sichtigt, wonach Aufgaben von denjenigen öffentlich-rechtlichen Körperschaften zu
+finanzieren sind, die sie anordnen und denen sie nützen.
+2 Im Übrigen gelten die Bestimmungen nach dem 6. Titel 2. Kapitel.
 
-Art. 125 A93
-1 Polizeigewalt wird im ganzen Kanton von einem einzigen Polizei-
+2. Kapitel: Auswärtige Beziehungen
+Art. 144
 
-korps wahrgenommen, das unter der Oberaufsicht des Staatsrates steht.
-2 Das Gesetz regelt alles, was die Ausübung der Polizeigewalt betrifft,
+Grundsätze
 
-namentlich die Aufgaben, die Organisation und die Eingriffsformen
-der Polizei.
-3 Im
+1 Die Republik und der Kanton Genf ist offen gegenüber Europa und der Welt.
+2 Bei der Umsetzung der Aussenpolitik arbeitet sie eng mit dem Bund, den anderen
 
-Gesetz können beschränkte Polizeibefugnisse an qualifiziertes
-Personal der Gemeinden delegiert werden.
-Art. 126
+Kantonen und den angrenzenden Regionen zusammen. Sie unterstützt Initiativen der
+Gemeinden und Partnerschaften zwischen öffentlichen und privaten Akteuren.
+3 Die demokratischen Mitspracherechte sind gewährleistet.
 
-Waffengewalt
+Art. 145
 
-1 Zu Handhabung der öffentlichen Ordnung und der Sicherheit des
+Regionalpolitik
 
-Staates verfügt der Staatsrat über die erforderliche Waffengewalt,
-wobei er jedoch nur gesetzlich organisierte Truppen verwenden darf.
-2 Er organisiert die kantonalen Truppen und ernennt deren Offiziere.
+1 Die Regionalpolitik verfolgt das Ziel einer nachhaltigen, ausgewogenen und soli-
 
-Art. 127
-Ausserordentlicher Aktivdienst
+darischen Entwicklung der Region Genf-Waadt-Frankreich.
+2 Der Kanton fördert die grenzüberschreitende ständige, kohärente und demokrati-
 
-Wenn der Staatsrat mehr als 300 Mann zu einem, über vier Tage
-andauernden, ausserordentlichen Aktivdienste aufbietet, so hat er in
-den acht Tagen, die auf den Tag des Aufgebots folgen, dem Grossen
-Rat darüber Rechenschaft zugeben.
+sche Zusammenarbeit der Institutionen unter Beteiligung der öffentlich-rechtlichen
+Körperschaften, der gesellschaftlichen und wirtschaftlichen Kreise sowie des Vereinswesens.
+Art. 146
 
-Auswärtige
-Beziehungen
+Internationale Zusammenarbeit
 
-1 Dem Staatsrat obliegt, innert den Grenzen der Bundesverfassung94,
+1 Der Staat unterstützt die internationale Berufung Genfs zum Zentrum des Dialogs,
 
-Art. 128
-die Pflege der auswärtigen Beziehungen.
-2 In allen Fällen, in denen sich der Grosse Rat über auswärtige oder
+der Entscheidungen und der internationalen Zusammenarbeit auf der Grundlage der
+humanitären Tradition und des Rechts sowie der Werte des Friedens und der Solidarität.
+2 Er betreibt eine Politik der internationalen Solidarität, die die Wahrung und Ver-
 
-eidgenössische Angelegenheiten auszusprechen hat, ist die Begutachtung des Staatsrates erforderlich.
-92
-93
-94
+wirklichung der Menschenrechte, den Frieden, humanitäre Tätigkeiten und die
+Entwicklungszusammenarbeit unterstützt.
+3 In Koordination mit dem Bund ergreift er dazu die geeigneten Initiativen und stellt
 
-Aufgehoben in der Volksabstimmung vom 7. Juni 1998, mit Wirkung seit 27. Juni 1998.
-Gewährleistungsbeschluss vom 21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5, 1999 5397).
-Angenommen in der Volksabstimmung vom 13. Juni 1999, in Kraft seit 3. Juli 1999.
-Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 8 1107).
-SR 101
+Mittel zur Verfügung.
 
 29
 
 131.234
+Art. 147
 
 Kantonsverfassungen
 
-Art. 129
-Verantwortlichkeit
+Empfang
 
-1 Der Staatsrat ist für seine Amtshandlungen verantwortlich.
-2 Das Gesetz regelt diese Verantwortlichkeit.
+1 Der Staat bietet günstige Voraussetzungen für den Empfang der Akteure der inter-
 
-Neunter Titel: Richterliche Gewalt
-I. Kapitel: Allgemeine Bestimmungen
-Art. 130
-Trennung
+nationalen Zusammenarbeit.
+2 Er erleichtert die Entwicklung von Kompetenzzentren und fördert die Interaktion,
 
-Die richterliche Gewalt ist von der gesetzgebenden und der vollziehenden Gewalt getrennt.
-Art. 131
+die Forschung und die Bildung.
+3 Er unterstützt Massnahmen für die Gastfreundschaft, Verständigung, Sensibilisie-
 
-Ständige
-Gerichte
+rung und Erziehung, die zur Wahrung des guten Einvernehmens in der Bevölkerung
+beitragen.
 
-1 Das Gesetz schafft ständige Gerichte, die über alle Zivil-, Straf- und
-Verwaltungsrechtsfälle entscheiden.95
-2 Es bestimmt deren Zahl, Organisation und Zuständigkeit, sofern das
+6. Titel: Öffentliche Aufgaben und Finanzen
+1. Kapitel: Allgemeine Bestimmungen
+Art. 148
 
-Bundesrecht in dieser Hinsicht nichts anderes vorschreibt.96
-3 …97
-4 Zeitweilige
+Grundsätze
 
-Ausnahmegerichte dürfen in keinem Falle eingesetzt
+1 Die Staatsaufgaben werden vom Kanton und nach Massgabe von Verfassung und
 
-werden.98
-Art. 13299
-Richterliche
-Gewalt
+Gesetz von den Gemeinden und den öffentlich-rechtlichen Institutionen erfüllt.
+2 Der Staat erfüllt seine Aufgaben mit Beflissenheit, Wirkungskraft und Transpa-
 
-1 Die Gerichtspersonen, ausgenommen jene der gewerblichen Schieds-
+renz.
+3 Er organisiert sich auf strukturierte Weise. Er legt die Verantwortlichkeiten seiner
 
-gerichte, werden vom Generalrat in einem einzigen Wahlkreis nach
-dem Majorzsystem gewählt.
-2 Die Generalwahl findet alle 6 Jahre statt.
-3 Die aus dem Amte tretenden Magistraten sind sofort wieder wählbar.
-4 Das Gesetz regelt den Vollzug dieses Artikels sowie, selbst in Ab-
+Beamtinnen und Beamten fest und stützt sich auf ihre Selbstständigkeit und ihre
+Kompetenzen.
+Art. 149
 
-weichung vom verfassungsmässigen Prinzip, das Verfahren für die
-Neubesetzung der zwischen den Generalwahlen eintretenden Vakanzen.
+Sozialziele
 
-95
-96
-97
-98
-99
+1 Der Staat setzt sich dafür ein, dass jede Person:
 
+a.
+
+ihren eigenen Lebensunterhalt und jenen ihrer Familie durch eine geeignete
+Arbeit zu angemessenen Bedingungen bestreiten kann;
+
+b.
+
+die notwendige Hilfe erhält, wenn sie in Not ist, namentlich wegen Alters,
+Krankheit oder einer Behinderung.
+
+2 Er
+
+unterbindet Schwelleneffekte, die die Anreiz- und Integrationsmassnahmen
+beeinträchtigen könnten.
+Art. 150
+
+Service public
+
+Zum Service public gehören Aufgaben, bei denen ein Handeln der öffentlichen
+Hand erforderlich ist.
+Art. 151
+
+Überprüfung
+
+1 Der Staat überprüft regelmässig die Sachdienlichkeit, Wirksamkeit und Effizienz
+
+seines Handelns.
+2 Er stellt sicher, dass die finanziellen Auswirkungen seines Handelns unter Kon-
+
+trolle sind.
 30
-
-Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-Aufgehoben in der Volksabstimmung vom 26. Sept. 2010, mit Wirkung seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 9 4467).
-Ursprünglich Abs. 2.
-Angenommen in der Volksabstimmung vom 28. Mai 1961, in Kraft seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961
-(BBl 1961 II 661 325).
 
 131.234
 
 Genf
 
-Art. 133100
-Unvereinbarkeiten
+2. Kapitel: Öffentliche Finanzen
+Art. 152
 
-1 Die vollzeitlich ausgeübten Funktionen eines Richters, eines Gene-
+Grundsätze
 
-ralstaatsanwaltes oder einer anderen Magistratsperson der Staatsanwaltschaft sind mit jeglicher bezahlten Tätigkeit unvereinbar.
-2 Das Gesetz kann Ausnahmen vorsehen.
+1 Der Staat betreibt eine umfassende Finanzplanung.
+2 Die Führung des öffentlichen Haushalts erfolgt mit Wirtschaftlichkeit und Wirk-
 
-Art. 134101
-Art. 135
-Aufsichtsrat über 1 Unbeschadet der Bestimmungen des gemeinen Rechts, des Art. 124
-die Gerichte
+samkeit.
+3 In der Regel ist das Budget der laufenden Rechnung des Staates ausgeglichen.
+4 Der Staat berücksichtigt die Konjunkturlage und bildet antizyklische Reserven.
 
-der Verfassung und der Vorschriften über die innere Organisation und
-der Tätigkeit der Gerichte sind die Justizbeamten während ihrer Amtsdauer der Aufsicht eines Aufsichtsrates über die Gerichte unterstellt,
-dessen Zusammensetzung und disziplinarische Befugnisse durch das
-Gesetz bestimmt werden.
+Defizite sind mittelfristig auszugleichen.
+5 Das Budget und die Rechnung des Kantons, der Gemeinden und der öffentlich-
 
-2 Der Aufsichtsrat über die Gerichte wacht über den guten Gang der
+rechtlichen Institutionen werden veröffentlicht.
+Art. 153
 
-Rechtspflege und insbesondere darüber, dass die Justizbeamten ihr
-Amt würdig versehen.
-Art. 136 und 137102
-Art. 138103
+Öffentliches Vermögen
 
-II. Kapitel:104
-Gewerbliches Schiedsgericht (Arbeitsgericht)
-Art. 139
-Zuständigkeit
+Der Staat verwaltet, bewahrt, schützt und mehrt das öffentliche Vermögen.
+Art. 154
 
-100
-101
-102
-103
-104
+Mittelbeschaffung
 
-Das gewerbliche Schiedsgericht (Arbeitsgericht) ist nach Massgabe
-und im Rahmen des Gesetzes zuständig für die Beurteilung:
+1 Der Staat beschafft seine Mittel namentlich aus:
 
-Angenommen in der Volksabstimmung vom 17. Mai 2009, in Kraft seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-Aufgehoben in der Volksabstimmung vom 17. Mai 2009, mit Wirkung seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-Aufgehoben in der Volksabstimmung vom 17. Mai 2009, mit Wirkung seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 8. Dez. 2010 (BBl 2011 257 Art. 1 Ziff. 4, 2010 4901).
-Aufgehoben in der Volksabstimmung vom 6. März 1960, in Kraft seit 6. Sept. 1960
-(RG 146 52 67). Gewährleistungsbeschluss vom 24. Juni 1960 (BBl 1960 II 229 I 1559).
-Ursprünglich: III. Kapitel. Angenommen in der Volksabstimmung vom 26. Sept. 1999,
-in Kraft seit 16. Okt. 1999. Gewährleistungsbeschluss vom 27. Sept. 2000
-(BBl 2000 5158 Art. 1 Ziff. 4 3529).
+a.
 
+Steuern und anderen Abgaben;
+
+b.
+
+Erträgen aus dem Vermögen;
+
+c.
+
+Leistungen des Bundes und Dritter;
+
+d.
+
+Schenkungen und Vermächtnissen.
+
+2 Der Staat kann Anleihen aufnehmen.
+
+Art. 155
+
+Steuern
+
+1 Die Ausgestaltung der Steuern richtet sich nach den Grundsätzen der Gesetzmäs-
+
+sigkeit, Allgemeinheit, Gleichmässigkeit und der Besteuerung nach der wirtschaftlichen Leistungsfähigkeit.
+2 Die Steuern der natürlichen Personen sind so auszugestalten, dass die wirtschaft-
+
+lich Schwachen geschont werden, der Leistungswille erhalten bleibt und die Selbstvorsorge gefördert wird.
+3 Die Steuern der juristischen Personen sind so auszugestalten, dass die Wettbe-
+
+werbsfähigkeit gewahrt wird und die Anstrengungen zur Sicherung und zum Ausbau
+der Vollbeschäftigung berücksichtigt werden.
+4 Der Staat bekämpft den Steuerbetrug und die Steuerhinterziehung.
+
+Art. 156
+
+Schuldenbremse
+
+1 Der Staat hält die Verschuldung unter Kontrolle und in einem Rahmen, der die
+
+Interessen der künftigen Generationen nicht gefährdet.
 31
 
 131.234
 
 Kantonsverfassungen
 
-a.
+2 Für die Genehmigung eines defizitären Budgets der laufenden Rechnung ist die
 
-von Streitigkeiten zwischen Arbeitgebern und Arbeitnehmern;
+Mehrheit der Mitglieder des Grossen Rates erforderlich.
+3 Der Staat prüft periodisch, ob die von ihm erbrachten Leistungen und die von ihm
 
-b.
+gewährten Subventionen wirksam, notwendig und finanziell tragbar sind. Er verzichtet auf Leistungen und Subventionen, die diesen Erfordernissen nicht entsprechen.
 
-jeder anderen Streitigkeit, die diesem Gericht durch Gesetz
-oder Verordnung zugewiesen wird.
+3. Kapitel: Öffentliche Aufgaben
+1. Abschnitt: Umwelt
+Art. 157
 
-Art. 140
-1 Das
+Grundsätze
 
-Gesetz legt die Anzahl der im gewerblichen Schiedsgericht
-vertretenen Berufsgruppen sowie die Anzahl der jeder Berufsgruppe
-zustehenden Arbeitsrichter fest.
+1 Der Staat schützt die Menschen und ihre Umwelt.
+2 Er bekämpft jegliche Form der Verschmutzung und handelt nach den Grundsätzen
 
-Wahl
+der Prävention, der Behutsamkeit und der Kostentragung durch die Verursacher.
+3 Die Nutzung der natürlichen Ressourcen, namentlich des Wassers, der Luft, des
 
-2 Die Arbeitsrichter werden vom Grossen Rat für die Dauer von sechs
+Bodens, des Untergrundes, des Waldes, der Biodiversität und der Landschaft, muss
+mit deren Nachhaltigkeit vereinbar sein.
+Art. 158
 
-Jahren gewählt. Es werden ebenso viele Arbeitsrichter der Arbeitgeber
-wie der Arbeitnehmer gewählt. Sie sind wieder wählbar.
-3 Für die Wahl eines Arbeitsrichters sind zwei Drittel der abgegebenen
+Klima
 
-Stimmen erforderlich. Wird diese Zahl nicht erreicht, so findet für die
-nicht besetzten Posten eine Wahl durch die Arbeitgeber und Arbeitnehmer jeder Berufsgruppe statt, die ihre Arbeitsrichter separat im
-Majorzverfahren wählen.
-4 Stehen nicht mehr Kandidaten als Posten zur Auswahl, so wird eine
+Der Staat setzt Massnahmen zur Reduktion der Treibhausgase um.
+Art. 159
 
-stille Wahl durchgeführt.
-5 Wählen und gewählt werden können alle Arbeitgeber und Arbeit-
+Wasser
 
-nehmer schweizerischer Nationalität, die mindestens 18 Jahre alt sind
-und während mindestens einem Jahr ihre berufliche Tätigkeit im
-Kanton ausgeübt haben. Wählbar sind ausserdem ausländische Arbeitgeber und Arbeitnehmer, die ihre Berufstätigkeit seit mindestens zehn
-Jahren in der Schweiz und davon mindestens das letzte Jahr im Kanton
-ausgeübt haben.
-6 Das Gesetz regelt die Wahlmodalitäten sowie die Wahlvoraussetzun-
+1 Die Wasserversorgung in genügender Menge und Qualität ist gewährleistet. Diese
 
-gen für die Arbeitsrichter der Arbeitgeber und Arbeitnehmer. Es regelt
-ebenfalls die Organisation des gewerblichen Schiedsgerichts (Arbeitsgerichts).
+Ressource muss bewahrt und sparsam gebraucht werden.
+2 Unter Vorbehalt gültig begründeter Privatrechte sind der See, die Fliessgewässer,
 
-Neunter Titel A: Richterliche Gewalt
-Art. 141105
-Rechnungshof
+das Hauptgrundwasser und das tiefe Grundwasser gemäss der Definition im Gesetz
+im öffentlichen Eigentum und zu schützen.
+Art. 160
 
-105
+Natur- und Heimatschutz
+
+1 Der Staat schützt die Natur und die Landschaft.
+2 Er bestimmt die Schutzgebiete und fördert deren Vernetzung.
+
+Art. 161
+
+Industrieökologie
+
+1 Der Staat beachtet die industrieökologischen Grundsätze.
+2 Er verfolgt eine Politik der Verminderung des Abfalls an der Quelle, insbesondere
+
+des umweltschädlichsten Abfalls.
 
 32
-
-1 Der
-
-Rechnungshof überprüft in unabhängiger und selbstständiger
-Weise die kantonale Verwaltung, die öffentlich-rechtlichen kantonalen
-Institutionen, die Organisationen, welche Subventionen erhalten,
-sowie das Generalsekretariat des Verfassungsrates. Er entscheidet frei,
-welche Prüfungen er durchführt, und erstattet dem Staatsrat, dem
-
-Angenommen in der Volksabstimmung vom 27. Nov. 2005, in Kraft seit 26. Jan. 2006.
-Gewährleistungsbeschluss vom 15. März 2007, mit Ausnahme der Bedingung des
-weltlichen Standes in Abs. 3 (BBl 2007 2555, 2006 8785).
 
 131.234
 
 Genf
 
-Grossen Rat und der überprüften Institution Bericht; der Bericht wird
-veröffentlicht und kann Empfehlungen enthalten.106
-2 Der Rechnungshof wird vom Generalrat im Majorzsystem auf einer
+Art. 162
 
-gemeinsamen Liste gewählt.
-3 Wählbar sind die Wahlberechtigten weltlichen Standes, die im Besitz
+Jagd
 
-der bürgerlichen Ehren und Rechte stehen und das 27. Altersjahr vollendet haben. Die übrigen Wählbarkeitsvoraussetzungen werden im
-Gesetz festgelegt.
-4 Nach sechs Jahren findet eine Gesamterneuerungswahl des Rech-
+Die Jagd auf Säugetiere und Vögel ist verboten. Amtliche Massnahmen zur Regulierung des Tierbestands bleiben vorbehalten.
 
-nungshofs statt. Die amtierenden Mitglieder sind wiederwählbar. Sie
-treten ihr Amt an, sobald sie vor dem Grossen Rat vereidigt worden
-sind.
-5 Der Rechnungshof erstellt jährlich ein Betriebsbudget, das im Voran-
+2. Abschnitt: Raumplanung
+Art. 163
 
-schlag des Kantons unter einer eigenen Rubrik aufgeführt wird; er
-erstellt ausserdem die Rechnung und einen Geschäftsbericht, die dem
-Grossen Rat zur Genehmigung unterbreitet werden.
-6 Der Grosse Rat übt die Oberaufsicht über den Rechnungshof aus.
-7 Das Gesetz legt die Befugnisse des Rechnungshofs fest und bestimmt
+Grundsätze
 
-die Anzahl der Mitglieder; mindestens drei Mitglieder müssen vollamtlich tätig sein und mindestens ein stellvertretendes Mitglied ist
-vorzusehen. Das Gesetz enthält Ausführungsregelungen zu diesem
-Artikel.
-Art. 142 und 143107
+1 Der Staat sorgt für eine Raumplanung nach den Grundsätzen einer kompakten,
 
-Zehnter Titel: Organisation der Gemeinden
-I. Kapitel: Gemeinden und Gemeindebehörden
-Art. 144108
-Gemeindegrenzen
+multipolaren und grünen Agglomeration. Er schützt die landwirtschaftlichen Nutzflächen und die Schutzzonen.
+2 Er
 
-Die Grenzen einer Gemeinde können nur durch Gesetz geändert werden, wobei ein zustimmender Beschluss über die Änderung durch das
-Parlament der betroffenen Gemeinde oder die Parlamente der betroffenen Gemeinden vorausgehen muss.
+verfolgt eine regionale grenzüberschreitende Raumordnung und fördert die
+soziale und generationenübergreifende Durchmischung.
 
-106
+3 Er gewährleistet eine sinnvolle Nutzung des Bodens durch eine verbesserte Ver-
 
-Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 9 4467).
-107 Aufgehoben in der Volksabstimmung vom 26. Sept. 1999, mit Wirkung seit 16. Okt. 1999
-Gewährleistungsbeschluss vom 27. Sept. 2000 (BBl 2000 5158 Art. 1 Ziff. 4 3529).
-108 Angenommen in der Volksabstimmung vom 26. Nov. 2000, in Kraft seit 16. Dez. 2000.
-Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 8 4879).
+dichtung des Siedlungsraums.
+Art. 164
+
+Naherholungsräume
+
+Der Staat gewährleistet die Entwicklung von Naherholungsräumen für Sport, Kultur
+und Freizeit.
+Art. 165
+
+Nachhaltige Quartiere
+
+Der Staat fördert die Gestaltung nachhaltiger Quartiere.
+Art. 166
+
+Uferzugang
+
+Der Staat gewährleistet unter Wahrung der Umweltverträglichkeit sowie der überwiegenden öffentlichen und privaten Interessen den freien Zugang zu den Seeufern
+und Fliessgewässern.
+
+3. Abschnitt: Energie
+Art. 167
+
+Grundsätze
+
+1 Die Energiepolitik des Staates richtet sich nach den Grundsätzen:
+
+a.
+
+der Energieversorgung;
+
+b.
+
+des Energiesparens;
+
+c.
+
+der vorrangigen Entwicklung erneuerbarer und einheimischer Energie;
+
+d.
+
+der Schonung der Umwelt;
+
+e.
+
+der Förderung der Forschung auf diesen Gebieten.
 
 33
 
@@ -2243,134 +2170,116 @@ Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 8 4879).
 
 Kantonsverfassungen
 
-Art. 145
-Wähler
+2 Die öffentlich-rechtlichen Körperschaften und Institutionen sind an die Ziele dieses
 
-Niemand ist in mehr als einer Gemeinde oder einem Bezirke stimmberechtigt.
-Art. 146
+Abschnitts gebunden, namentlich hinsichtlich ihrer Investitionen und bei der Ausübung ihrer Rechte als Gesellschafter.
+3 Zum Erreichen dieser Ziele wird die Zusammenarbeit zwischen Staat und privaten
 
-Verwaltung
+Unternehmen gefördert.
+Art. 168
 
-1 Die
+Industrielle Betriebe
 
-Gemeindeverwaltung wird in den Gemeinden mit über 3000
-Einwohnern, ausser der Stadt Genf, von einem administrativen Rat
-ausgeübt. Dieser besteht aus drei Mitgliedern, die von der Gesamtheit
-der Stimmberechtigten der Gemeinde gewählt werden.
+1 Die Wasser- und Stromversorgung und -verteilung sowie die Ableitung und Be-
 
-2 In den übrigen Gemeinden ist die Gemeindeverwaltung einem Ge-
+handlung von Abwasser sind, soweit es das Bundesrecht zulässt, ein Kantonsmonopol.
+2 Das Monopol kann auf eine öffentlich-rechtliche Institution übertragen werden.
 
-meindepräsidenten und zwei Adjunkten übertragen.
-3 Die Befugnisse der Gemeindeverwaltung werden durch das Gesetz
+Diese bietet auch weitere industrielle Dienstleistungen an, namentlich die Versorgung mit Gas und thermischer Energie sowie die Behandlung der Abfälle.
+3 Sie kauft die von Privatpersonen oder Unternehmen produzierte erneuerbare Ener-
 
-bestimmt.
-Art. 147
-Gemeinderäte
+gie zu angemessenen Bedingungen ab.
+4 Sie gestaltet keine degressiven Tarife, die nicht den energiepolitischen Zielen des
 
-1 Die Gemeinderäte werden alle vier Jahre gänzlich erneuert.
-2 Die austretenden Mitglieder des Gemeinderates sind sofort wieder
+Staates entsprechen.
+Art. 169
 
-wählbar.
-Art. 148
-Wahl
+Kernenergie
 
-Die Mitglieder der Gemeinderäte werden in jeder Gemeinde nach
-Listenwahl durch eine Wahlversammlung, bestehend aus allein in der
-Gemeinde Wahlberechtigten gewählt:
-a.
+Die kantonalen Behörden wenden sich mit allen ihnen zur Verfügung stehenden
+Mitteln und im Rahmen ihrer Kompetenzen gegen die Errichtung von Kernkraftwerken, von Lagerstätten für radioaktive Abfälle sowie von Wiederaufbereitungsanlagen auf dem Gebiet des Kantons und in seiner Nachbarschaft. Für Einrichtungen,
+die diesen Standortbedingungen nicht entsprechen, wird die Stellungnahme des
+Kantons durch den Grossen Rat in Form eines Gesetzes verabschiedet.
+Art. 170
 
-in den Gemeinden mit mehr als 800 Einwohnern nach dem
-durch ein Quorum von 7 Prozent gemilderten Grundsatze der
-Verhältniswahl,
+Untergrund und Erdwärme
 
-b.
+1 Dem Kanton steht die ausschliessliche Nutzung des Untergrunds und der Erdwär-
 
-in den Gemeinden mit 800 und weniger Einwohnern nach dem
-Grundsatz der Mehrheitswahl.
+me zu.
+2 Er kann diese Befugnisse selbst ausnützen oder auf Dritte übertragen.
 
-Art. 149
-Zusammensetzung
+4. Abschnitt: Gesundheit
+Art. 171
 
-1 Das Gesetz bestimmt die Zahl der Mitglieder der Gemeinderäte.
-2 Die Mitglieder der Gemeinderäte müssen in der Gemeinde stimm-
+Grundsätze
 
-berechtigt sein.
-3 Sind sie in der Gemeinde, in der sie gewählt wurden, nicht mehr
+1 Der Staat gewährleistet den Zugang zu Gesundheitsversorgung und Pflege.
+2 Er ist zuständig für die umfassende Gesundheitsplanung und die Abdeckung des
 
-stimmberechtigt, so gelten sie als ihres Amtes enthoben.
-Art. 150
-Öffentlichkeit
-der Sitzungen
+Bedarfs im Bereich der Spitäler und ambulanten Behandlungen, der medizinischen
+und sozial-medizinischen Einrichtungen und der Pflegeeinrichtungen sowie der
+Hilfe und Pflege zu Hause.
+3 Die Patientenrechte sind gewährleistet.
 
 34
-
-Die Verhandlungen der Gemeinderäte sind öffentlich; sofern die Gemeinderäte es jedoch als erforderlich erachten, können die Verhandlungen unter Ausschluss der Öffentlichkeit stattfinden.
 
 131.234
 
 Genf
 
-Art. 151
-Rechte der
-Gemeindebeamten
+Art. 172
 
-Die Mitglieder der administrativen Räte, die Gemeindepräsidenten und
-Adjunkte, die dem Gemeinderat nicht angehören, haben in diesem
-beratende Stimme; ihnen steht das Vorschlagsrecht zu, dagegen sind
-sie nicht stimmberechtigt.
-Art. 152109
+Förderung der Gesundheit
 
-Administrative
-Räte, Gemeindepräsidenten und
-Adjunkte
+1 Der Staat ergreift gesundheitsfördernde und präventive Massnahmen. Er sorgt für
 
-Die administrativen Räte, die Gemeindepräsidenten und die Adjunkte
-werden von der Gesamtheit der Stimmberechtigten der Gemeinde nach
-dem Majorzsystem für 4 Jahre gewählt.
-Art. 153
+die Verminderung der Auswirkungen der gesundheitsschädlichen Faktoren in Umwelt und Gesellschaft.
+2 Er unterstützt die Diversifikation der Gesundheitsdienstleistungen und die umfas-
 
-Gesetzliche
-Ausführungsbestimmungen
+sende Betreuung der Patientinnen und Patienten.
+3 Er koordiniert die Akteure des Gesundheitswesens und unterstützt deren Zusam-
 
-Das Gesetz setzt, unter Vorbehalt nachfolgender Bestimmungen, fest:
-a.
+menarbeit mit dem Ziel, unter dem Gesichtspunkt der Effizienz qualitativ hochstehende Dienstleistungen anzubieten.
+Art. 173
 
-die Bestimmungen über die Wahl, die Wählbarkeit und die
-Beeidigung der Mitglieder der administrativen Räte, der Gemeindepräsidenten, Adjunkte und der Mitglieder der Gemeinderäte;
+Gesundheitsberufe
 
-b.
+1 Die Pflege erfolgt durch entsprechend qualifizierte Angehörige der Gesundheits-
 
-in welchen Fällen und von welcher Behörde die Mitglieder der
-administrativen Räte, die Gemeindepräsidenten und Adjunkte
-abberufen werden können;
+berufe.
+2 Der Staat ist zuständig für die Aufsicht über ihre Ausbildung und Tätigkeit. Die
 
-c.
+Aufsicht kann nicht übertragen werden.
+3 Der Staat unterstützt die Tätigkeit betreuender Familienangehöriger.
 
-in welchen Fällen und durch welche Behörde die Gemeinderäte in ihren Funktionen eingestellt oder aufgelöst werden
-können.
+Art. 174
 
-II. Kapitel:
-Besondere Bestimmungen betreffend die Stadt Genf
-Art. 154
-Gemeinderat
+Öffentliche medizinische Einrichtungen
 
-Die Stadt Genf hat einen Gemeinderat von 80 Mitgliedern.
-Art. 155110
+1 Die öffentlich-rechtlichen medizinischen Einrichtungen bieten je nach Spezifizie-
 
-Administrativer
-Rat
+rung Dienstleistungen in den Bereichen Pflege, Lehre und Forschung an.
+2 Das Betriebsdefizit der öffentlich-rechtlichen medizinischen Einrichtungen wird
 
-1 Mit der Verwaltung der Stadt Genf ist ein administrativer Rat von
+durch eine jährlich im Staatsbudget auszuweisende Subvention gedeckt.
+Art. 175
 
-fünf Mitgliedern betraut, der von der Gesamtheit der Stimmberechtigten der Stadt Genf in einem Wahlkreis gewählt wird. Der administrative Rat verteilt die Geschäfte unter seinen Mitgliedern.
+Wahlfreiheit
 
-109
+Der Staat gewährleistet die freie Wahl der medizinischen Fachperson.
+Art. 176
 
-Angenommen in der Volksabstimmung vom 28. Mai 1961 und in Kraft seit 1. Juli 1961
-(RG 147 471 477 478). Gewährleistungsbeschluss vom 29. Sept. 1961 (BBl 1961 II 661
-325).
-110 Angenommen in der Volksabstimmung vom 8. Dez. 1974, in Kraft seit 19. Dez. 1977.
-Gewährleistungsbeschluss vom 18. Juni 1975 (BBl 1975 II 204 Art. 1 Ziff. 4, I 1625).
+Schutz vor Passivrauchen
+
+Es ist verboten, im Innern von öffentlichen Anlagen oder in öffentlich zugänglichen
+geschlossenen Räumen zu rauchen, besonders in solchen, für die eine Betriebsbewilligung erforderlich ist.
+Art. 177
+
+Gefährliche Hunde
+
+Gefährliche Hunde oder Hunde, die sogenannten Kampfhunderassen angehören,
+sowie deren Kreuzungen sind im Kantonsgebiet verboten.
 
 35
 
@@ -2378,188 +2287,187 @@ Gewährleistungsbeschluss vom 18. Juni 1975 (BBl 1975 II 204 Art. 1 Ziff. 4, I 1
 
 Kantonsverfassungen
 
-2 Die
+5. Abschnitt: Wohnungswesen
+Art. 178
 
-Bestimmungen des ersten Kapitels über Wählbarkeit, Wahl,
-Amtsdauer und Abberufung der Gemeindebehörden sind auf die
-Mitglieder des administrativen Rates der Stadt anwendbar.
+Grundsätze
 
-3 Die administrativen Räte haben im Gemeinderat beratende Stimme
+1 Der Staat trifft Massnahmen, damit jede Person für sich und ihre Familie eine
 
-und Initiativrecht, jedoch kein Stimmrecht.
-4 Das Mandat des administrativen Rates ist unvereinbar:
+angemessene Wohnung zu tragbaren Bedingungen finden kann.
+2 Er setzt eine soziale, Anreize schaffende und abgestimmte Wohnungspolitik um.
+3 Zur
 
-a.
+Behebung des Wohnungsmangels fördert er die Schaffung von genügend
+Wohnungen, die den verschiedenen Bedürfnissen der Bevölkerung entsprechen.
 
-mit jedem andern besoldeten öffentlichen Amt;
+4 Er verfolgt eine aktive Politik zur Bereitstellung von günstigen Wohnungen, die
 
-b.
+dem massgeblichen Bedarf der Bevölkerung entsprechen.
+5 Er bekämpft die Bodenspekulation.
 
-mit jeder besoldeten Anstellung oder mit der Ausübung einer
-Erwerbstätigkeit.
+Art. 179
 
-5 Das Unternehmen, das einem Mitglied des administrativen Rates ge-
+Wohnungsbau
 
-hört, oder in dem er einen massgeblichen Einfluss ausübt, darf weder
-direkte noch indirekte geschäftliche Beziehungen mit der Stadt Genf
-und den von ihr abhängigen Institutionen unterhalten.
-6 Dagegen können die administrativen Räte als Vertreter der öffentli-
+1 Der kantonale Richtplan sieht die Bereitstellung von genügend Bauland und eine
 
-chen Gewalt Verwaltungsräten von öffentlich-rechtlichen Institutionen,
-von Gesellschaften oder Stiftungen angehören, an denen der Bund, der
-Staat oder die Gemeinden im Sinne von Artikel 762 des Obligationenrechts111 interessiert sind.
-7 Sie können auch Grossräte, Nationalräte oder Ständeräte sein. Jedoch
+angemessene Verdichtung vor.
+2 Die Vorschriften zu Rückzonung, Bau, Umbau und Erneuerung sehen einfache
 
-dürfen unter ihnen höchstens zwei Grossräte, ein Nationalrat und ein
-Ständerat sein; die Häufung von drei Ämtern ist verboten.
-8 Wenn die im Absatz 7 festgesetzte Zahl überschritten wird und ein
+Verfahren vor, damit Bauvorhaben rasch verwirklicht werden können.
+3 Die Suche nach Lösungen für energieeffiziente Bauten wird unterstützt.
+4 Der Staat verfolgt eine aktive Landerwerbspolitik, namentlich zum Bau gemein-
 
-freiwilliger Verzicht auf das eine oder andere Mandat nicht vorliegt,
-haben bei einer Wahl in den administrativen Rat die amtsältesten
-administrativen Räte den Vorrang und bei einer Wahl in den Grossrat
-oder in die Bundesversammlung die bisherigen Grossräte, Nationalräte
-oder Ständeräte, dann die amtsältesten administrativen Räte. Bei
-gleichem Amtsalter hat der Älteste den Vortritt.
-9 Innerhalb von sechs Monaten nach Verkündung ihrer Wahl haben die
+nütziger Wohnungen durch öffentlich-rechtliche Institutionen oder Institutionen
+ohne gewinnorientierten Zweck wie Wohnbaugenossenschaften.
+Art. 180
 
-administrativen Räte auf jede mit den Bestimmungen dieses Artikels
-unvereinbare Tätigkeit zu verzichten.
-Art. 156
-Zuständigkeiten
+Zugang zu Wohneigentum
 
-1 Die Befugnisse des Gemeinderates und des administrativen Rates der
+Der Staat fördert den Zugang zu Wohneigentum.
+Art. 181
 
-Stadt werden durch ein Gesetz umschrieben.
-2 …112
+Unterstützung der Gemeinden
 
-111
-112
+1 Der
+
+Kanton gewährt Gemeinden, die Raum für neue Wohnungen, namentlich
+gemeinnützige Wohnungen, bieten, finanzielle Unterstützung.
+
+2 Er unterstützt den Bau neuer Infrastrukturen.
+
+Art. 182
+
+Weitere Massnahmen
+
+1 Der Staat ergreift geeignete Massnahmen, um Wohnungen, die zu Spekulations-
+
+zwecken leer stehen, wieder dem Wohnungsmarkt zuzuführen.
+2 Er setzt sich für einen dauerhaften Anteil an Sozialwohnungen ein.
+3 Er ergreift geeignete Massnahmen, um Obdachlosigkeit zu verhindern, insbeson-
+
+dere in Fällen von Zwangsräumungen.
 
 36
-
-SR 220
-Aufgehoben in der Volksabstimmung vom 13. Juni 1999, mit Wirkung seit 3. Juli 1999.
-Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 8 1107).
 
 131.234
 
 Genf
 
-Art. 157
-Ausgaben
+6. Abschnitt: Sicherheit
+Art. 183
 
-1 Die Ausgaben für im Gebiete der Stadt ausgeführte Arbeiten werden
+Grundsatz
 
-von dieser getragen.
-2 Sofern das kantonale Strassengesetz nichts anderes bestimmt, sind
+Der Staat gewährleistet die Sicherheit und die öffentliche Ordnung.
+Art. 184
 
-diese Ausgaben dem Gemeinderat der Stadt zur Genehmigung zu
-unterbreiten.
+Öffentliche Gewalt
 
-Zehnter Titel A:113 Industrielle Betriebe von Genf
-Art. 158114
-Grundsätze.
-Zweck. Sitz
+1 Das Monopol der öffentlichen Gewalt liegt beim Kanton.
+2 Das Gesetz regelt die Übertragung beschränkter Polizeibefugnisse auf qualifizier-
 
-1 Die Wasserversorgung und -verteilung sind ein Staatsmonopol, das
+tes Personal der Gemeinden.
+3 Konfliktsituationen sind in erster Linie so zu handhaben, dass nicht oder nur be-
 
-durch die Industriellen Betriebe von Genf ausgeübt wird.
-2 Die Stromversorgung und -verteilung sind ein Staatsmonopol, das
+schränkt Gewalt angewendet wird. Die betroffenen Personen müssen ihren Beitrag
+dazu leisten.
 
-durch die Industriellen Betriebe von Genf ausgeübt wird.
-3 Die Industriellen Betriebe von Genf (nachstehend: Industrielle Be-
+7. Abschnitt: Wirtschaft
+Art. 185
 
-triebe) sind eine öffentlich-rechtliche Anstalt mit eigener Rechtspersönlichkeit, die im Rahmen der vorliegenden Verfassungsbestimmungen und des Gesetzes, das ihren Status bestimmt, autonom ist; sie haben den Zweck, den Kanton Genf mit Wasser, Gas, Strom und thermischer Energie zu versorgen, unter Einhaltung von Artikel 160 E, der
-die Energiepolitik des Kantons festlegt, sowie Abfälle zu behandeln.
-Den Industriellen Betrieben obliegt auch die Aufgabe der Abwasserbeseitigung und -behandlung in dem vom Gesetz festgelegten Rahmen;
-diese Tätigkeit darf nicht auf Dritte übertragen werden. Sie können
-auch in Bereichen tätig werden, die mit dem oben genannten Zweck
-im Zusammenhang stehen; sie können ausserhalb des Kantons tätig
-werden und Dienstleistungen im Bereich der Telekommunikation
-anbieten.
-4 Ihr Sitz befindet sich in Genf.
-5 Sie sind der Aufsicht des Staatsrates unterstellt.
+Grundsätze
 
-Art. 158 A115
-Dotationskapital
+1 Der Staat schafft ein günstiges Umfeld für eine freie, verantwortungsvolle, diversi-
 
-1 Den Industriellen Betrieben wird ein Dotationskapital gewidmet. Das
+fizierte und solidarische Wirtschaft.
+2 Er strebt die Vollbeschäftigung an.
+3 Er fördert die Gründung und Erhaltung von innovativen, dynamischen, Arbeits-
 
-Gesetz bestimmt seine Höhe.
-113
+plätze und Wohlstand schaffenden Unternehmen, die langfristig und auf die Bedürfnisse der Region ausgerichtet sind.
+Art. 186
 
-Angenommen in der Volksabstimmung vom 23. Sept. 1973, in Kraft seit 27. Sept. 1973.
-Gewährleistungsbeschluss vom 28. Juni 1974 (BBl 1974 II 169 Art. 1 Ziff. 5, I 1269).
-114 Angenommen in der Volksabstimmung vom 16. Dez. 2007, in Kraft seit 29. Jan. 2008.
-Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 5, 2008 6053).
-Die Gewährleistung in Bezug auf Abs. 2 ist befristet bis zum 31. Dez. 2008, da er im
-Widerspruch zu bundesrechtlichen Bestimmungen steht, die am 1. Jan. 2009 in Kraft
-treten.
-115 Angenommen in der Volksabstimmung vom 23. Sept. 1973, in Kraft seit 27. Sept. 1973.
-Gewährleistungsbeschluss vom 28. Juni 1974 (BBl 1974 II 169 Art. 1 Ziff. 5, I 1269).
+Beschäftigung
+
+1 Der Staat verfolgt eine aktive Beschäftigungspolitik und trifft Massnahmen zur
+
+Vermeidung der Arbeitslosigkeit. Er fördert die berufliche Wiedereingliederung.
+2 Er fördert den Dialog der Sozialpartner und den Abschluss von Gesamtarbeitsver-
+
+trägen.
+Art. 187
+
+Landwirtschaft
+
+1 Der
+
+Staat fördert eine qualitativ hochstehende, vielfältige, umweltverträgliche
+Landwirtschaft in nächster Nähe.
+
+2 Er fördert landwirtschaftliche Produkte aus dem Kanton.
+3 Er unterstützt die Ausbildung und Beschäftigung in der Landwirtschaft.
+
+Art. 188
+
+Konsumentenschutz
+
+Der Staat sorgt für die Information und den Schutz der Konsumentinnen und Konsumenten.
 
 37
 
 131.234
+Art. 189
 
 Kantonsverfassungen
 
-2 Das
+Kantonalbank
 
-Dotationskapital trägt jährliche Zinsen zu einem im Gesetz
-festgelegten Zinsfuss.
+1 Die Genfer Kantonalbank ist eine öffentlich-rechtliche Aktiengesellschaft; ihr Ziel
 
-3 Der Kanton trägt mit 55 Prozent zur Bildung des Dotationskapitals
+ist die Unterstützung der wirtschaftlichen Entwicklung des Kantons und der Region.
+2 Der Kanton und die Gemeinden haben die Mehrheit der Aktienstimmen der Bank.
 
-bei, die Stadt Genf mit 30 Prozent und die übrigen Gemeinden mit 15
-Prozent, die unter ihnen im Verhältnis der Bevölkerung der einzelnen
-Gemeinden zur Gesamtbevölkerung aufgeteilt werden.
-4 Die Höhe der Beteiligungen dieser übrigen Gemeinden wird vom
+8. Abschnitt: Mobilität
+Art. 190
 
-Staatsrat beschlossen.
-5 Wird das Dotationskapital erhöht, so wird die neue Aufteilung nach
+Grundsätze
 
-den gleichen Grundsätzen vorgenommen. Jedenfalls können die Anteile an der den übrigen Genfer Gemeinden ohne Genf zugewiesenen
-Beteiligung von 15 Prozent nicht vermindert werden.
-Art. 158 B116
-Eigentum.
-Verantwortlichkeit
+1 Der Staat erarbeitet durch die Abstimmung der Raumplanungs-, Energie-, Umwelt-
 
-1 Die Industriellen Betriebe sind Eigentümer der Güter und Inhaber der
+schutz- und Verkehrspolitik eine umfassende Mobilitätspolitik.
+2 Er erleichtert die Fortbewegung mit dem Ziel der gegenseitigen Ergänzung, der
 
-Rechte, die ihnen für ihre Aufgabe gewidmet sind, unter Vorbehalt der
-Grundstücke und der Anlage von Cheneviers, derjenigen der Kanalisations- und Kläranlagen sowie derjenigen der Anlage zur Grundwasseranreicherung des Genevois. Sie haften persönlich und ausschliesslich
-für ihre Schulden und Verpflichtungen.117
-2 Im Falle der Beendigung der Widmung wegen Auflösung der Indus-
+Sicherheit und der Flüssigkeit des Verkehrs der verschiedenen öffentlichen und
+privaten Verkehrsmittel.
+3 Er gewährleistet die persönliche Freiheit bei der Wahl des Verkehrsmittels.
+4 Er fördert den Langsamverkehr.
 
-triellen Betriebe fällt das Nettoergebnis der Liquidation an den Kanton, die Stadt Genf und die übrigen Genfer Gemeinden im Verhältnis
-ihrer Anteile am Dotationskapital.
-Art. 158 C118
-Benutzung von
-Gemeingut und
-Abgaben
+Art. 191
 
-1 Die Industriellen Betriebe können gegen jährliche Abgaben Gemein-
+Öffentlicher Verkehr
 
-gut für die Einrichtung ihrer Transport- und Verteilungsnetze benützen.
-2 Das Gesetz regelt die Voraussetzungen der Benutzung und die Be-
+1 Der Staat entwickelt das Netz des öffentlichen Verkehrs und das Angebot in der
 
-rechnungsweise der Abgaben näher.
-Art. 159119
-Organisation
+Agglomeration.
+2 Er fördert die Benutzung des umweltschonenden öffentlichen Verkehrs.
+3 Er sorgt dafür, dass der öffentliche Verkehr für die gesamte Bevölkerung zugäng-
 
-116
+lich ist und ihren massgeblichen Bedarf abdeckt.
+4 Eine selbstständige öffentlich-rechtliche Anstalt führt die öffentlichen Verkehrsbe-
 
-Die Organisation der Versorgungsbetriebe wird im Gesetz geregelt.
+triebe.
+Art. 192
 
-Angenommen in der Volksabstimmung vom 23. Sept. 1973, in Kraft seit 27. Sept. 1973.
-Gewährleistungsbeschluss vom 28. Juni 1974 (BBl 1974 II 169 Art. 1 Ziff. 5, I 1269).
-117 Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 5. Juli 2007.
-Gewährleistungsbeschluss vom 18. Dez. 2008 (BBl 2009 555 Art. 1 Ziff. 5, 2008 6053).
-118 Angenommen in der Volksabstimmung vom 23. Sept. 1973, in Kraft seit 27. Sept. 1973.
-Gewährleistungsbeschluss vom 28. Juni 1974 (BBl 1974 II 169 Art. 1 Ziff. 5, I 1269).
-119 Angenommen in der Volksabstimmung vom 27. Sept. 1998, in Kraft seit 22. Okt. 1998.
-Gewährleistungsbeschluss vom 21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5, 1999 5397).
+Infrastruktur
+
+1 Der Kanton plant die für die Entwicklung der Agglomeration erforderliche Infra-
+
+struktur auf lange Sicht und verwirklicht sie.
+2 Auf Wohnen, Arbeit, Handel und Freizeit ausgerichtete Bauvorhaben gehen mit
+
+der Planung und Verwirklichung der Verkehrswege, der Infrastruktur für den öffentlichen Verkehr und den Langsamverkehr einher.
+3 Der Staat kann Partnerschaften mit der Privatwirtschaft abschliessen.
 
 38
 
@@ -2567,79 +2475,70 @@ Gewährleistungsbeschluss vom 21. Dez. 1999 (BBl 2000 131 Art. 1 Ziff. 5, 1999 5
 
 Genf
 
-Art. 160120
-Genehmigungsrecht des
-Grossen Rates
-und des Staatsrates
+9. Abschnitt: Lehre und Forschung
+Art. 193
 
-1 Der Genehmigung durch den Grossen Rat unterliegen:
+Grundsätze
 
-a.
+1 Der Staat organisiert und finanziert den öffentlichen, weltlichen und qualitativ
 
-die jährlichen Voranschläge für Betrieb und Investitionen. Gegen das diesbezügliche Gesetz als Ganzes oder in einzelnen
-Teilen kann das Referendum nicht ergriffen werden;
-
-b.
-
-der jährliche Geschäftsbericht mit Einschluss der Gewinn- und
-Verlustrechnung und der Bilanz;
-
-c.
-
-Änderungen am Dotationskapital.
-
-2 Der Genehmigung durch den Staatsrat unterliegen:
+hochstehenden Unterricht.
+2 Die wesentlichen Ziele des öffentlichen Unterrichts sind:
 
 a.
 
-die Verkaufstarife und die Bedingungen der Abonnementsverträge;
+die Vermittlung und der Erwerb von Kenntnissen und Fähigkeiten;
 
 b.
 
-der Amortisationsplan für die Güter;
+die Förderung der humanistischen Werte und der wissenschaftlichen Kultur;
 
 c.
 
-Investitionsausgaben ausserhalb des Voranschlags und Verpflichtungen, die diese Wirkung haben;
+die Entwicklung eines staatsbürgerlichen Bewusstseins und eines kritischen
+Verstands.
 
-d.
+Art. 194
 
-Geldaufnahme von einer Höhe oder Dauer, die die im Gesetz
-festgelegten Grenzen übersteigt;
+Obligatorische Bildung
 
-e.
+1 Die Bildung ist mindestens bis zur Mündigkeit obligatorisch.
+2 Nach der obligatorischen Schule kann sie in Form von Unterricht oder in einem
 
-Veräusserung von Immobilien, auch über Aktienverkauf;
+beruflichen Umfeld absolviert werden.
+Art. 195
 
-f.
+Zugang zu Bildung
 
-Rahmenverträge mit Gemeinden;
+1 Der Staat erleichtert den Zugang zur Bildung und fördert die Chancengleichheit.
+2 Er bekämpft den Illettrismus und den Analphabetismus.
 
-g.
+Art. 196
 
-das Personalreglement;
+Hochschulunterricht
 
-h.
+1 Der Hochschulunterricht wird von der Universität und den Fachhochschulen er-
 
-die Ernennung in vom Personalreglement vorgesehene höhere
-Stellungen der Verwaltung.
+teilt.
+2 Diese streben nach einem hohen Qualitätsstandard und internationaler Anerken-
 
-Zehnter Titel B: Verkehr121
-I. Kapitel:122 Freiheit der Wahl des Verkehrsmittels
-Art. 160 A
-Wahl des
-Verkehrsmittels
+nung. Sie fördern die Interdisziplinarität. Sie tragen zur Entwicklung des wissenschaftlichen, kulturellen, wirtschaftlichen und sozialen Lebens der Allgemeinheit
+bei.
+Art. 197
 
-Die individuelle Freiheit der Wahl des Verkehrsmittels ist gewährleistet.
+Forschung
 
-120
+Der Staat unterstützt die Grundlagenforschung und die angewandte Forschung.
+Art. 198
 
-Angenommen in der Volksabstimmung vom 23. Sept. 1973, in Kraft seit 27. Sept. 1973.
-Gewährleistungsbeschluss vom 28. Juni 1974 (BBl 1974 II 169 Art. 1 Ziff. 5, I 1269).
-121 Angenommen in der Volksabstimmung vom 2. Juni 2002, in Kraft seit 29. Juni 2002.
-Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 5 3388).
-122 Angenommen in der Volksabstimmung vom 2. Juni 2002, in Kraft seit 29. Juni 2002.
-Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 5 3388).
+Weiterbildung
+
+Der Staat unterstützt die Weiterbildung und die berufliche Weiterentwicklung.
+Art. 199
+
+Privatunterricht
+
+Private Anstalten tragen zum Bildungsangebot bei. Das Gesetz regelt die Bewilligung und die Aufsicht.
 
 39
 
@@ -2647,57 +2546,64 @@ Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 5 3388)
 
 Kantonsverfassungen
 
-II. Kapitel:123 Privatverkehr
-Art. 160 B
-Grundsätze, Ziel, 1 Das Strassenverkehrsnetz der Gemeinden und des Kantons ist innerMittel
+10. Abschnitt:
+Betreuung im Vorschulalter und schulergänzende Betreuung
+Art. 200
 
-halb der Grenzen des Bundesrechts so zu gestalten und auszubauen,
-dass ein Gleichgewicht zwischen den verschiedenen Verkehrsmitteln
-gesichert ist. Es muss durch eine gute Erreichbarkeit der städtischen
-Agglomeration und des gesamten Kantonsgebiets den Mobilitätsbedürfnissen der Bevölkerung, der Unternehmen und der Besucher
-entsprechen.
+Betreuung im Vorschulalter
 
-2 Das Strassenverkehrsnetz der Gemeinden und des Kantons ist von
+Das Angebot an Tagesbetreuungsplätzen für Kinder im Vorschulalter wird am
+Bedarf ausgerichtet.
+Art. 201
 
-den kantonalen Behörden innerhalb der Grenzen des Bundesrechts so
-zu gestalten und auszubauen, dass ein möglichst flüssiger Privatverkehr sowie eine optimale Zugänglichkeit des Stadtzentrums in Ergänzung zum öffentlichen Verkehr gesichert sind.
-3 Das in Absatz 2 genannte Ziel ist auf folgende Weise zu verwirkli-
+Organisation
 
-chen:
-a. und b. …124
-c.
+1 Der Kanton und die Gemeinden organisieren die Tagesbetreuung von Kindern im
 
-das Parkieren von Automobilen ist in einer Weise zu ordnen,
-welche den besonderen Bedürfnissen der verschiedenen Arten
-von Benutzern entspricht.
+Vorschulalter.
+2 Sie klären den Bedarf ab und planen, koordinieren und fördern die Schaffung von
 
-III. Kapitel: Öffentlicher Verkehr125
-Art. 160 C126
-Organisation und 1 Der Staat trifft innert der Schranken des Bundesrechts die zur OrgaEntwicklung.
-Ziel. Anstalt des nisation und zur Entwicklung des Liniennetzes der öffentlichen Veröffentlichen
-kehrsbetriebe nötigen Massnahmen.
-Rechts. Leistungsvertrag.
-2 Mit dem Ziel, günstige Rahmenbedingungen für die wirtschaftliche
-Finanzierung.
-Gesetzliche
-und soziale Entwicklung in Genf und der Region zu schaffen, fördert
-Ausführungsder Staat die Benutzung des umweltschonenden öffentlichen Verkehrs
-bestimmungen
+Tagesbetreuungsplätzen.
+3 Der Kanton ist für die Überwachung der Standorte der Tagesbetreuungsplätze
 
-im Sinne einer Ergänzung der verschiedenen Arten der Fortbewegung.
+verantwortlich.
+Art. 202
 
-123
+Finanzierung
 
-Angenommen in der Volksabstimmung vom 2. Juni 2002, in Kraft seit 29. Juni 2002.
-Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 5 3388).
-124 Diese Bst. wurden mit Beschluss des Grossen Rates vom 17.03.2000 für ungültig erklärt,
-die gegen diesen Beschluss erhobene Beschwerde wurde mit Bundesgerichtsurteil vom
-26.01.2001 abgewiesen.
-125 Angenommen in der Volksabstimmung vom 2. Juni 2002, in Kraft seit 29. Juni 2002.
-Gewährleistungsbeschluss vom 24. Sept. 2003 (BBl 2003 6875 Art. 1 Ziff. 5 3388).
-126 Ursprünglich Art. 160 A. Angenommen in der Volksabstimmung vom 10. März 1996, in
-Kraft seit 1. Jan. 1996. Gewährleistungsbeschluss vom 5. Juni 1997 (BBl 1997 III 955
-Art. 1 Ziff. 6, I 1393).
+1 Die Gemeinden und Gemeindeverbände finanzieren Bau und Unterhalt der Tages-
+
+betreuungsstrukturen.
+2 Der Kanton, die Gemeinden und die Gemeindeverbände finanzieren deren Betrieb,
+
+nach Abzug der Elternbeteiligung und eventueller anderer Einnahmen.
+Art. 203
+
+Partnerschaft
+
+1 Der Kanton und die Gemeinden fördern die Schaffung und den Betrieb von priva-
+
+ten Tagesbetreuungsstrukturen, namentlich von Krippenplätzen der Unternehmen.
+2 Sie fördern Partnerschaften zwischen öffentlichen und privaten Akteuren.
+
+Art. 204
+
+Schulergänzende Betreuung
+
+1 Der Staat ist zuständig für die schulergänzende Betreuung.
+2 Kinder, die während ihrer obligatorischen Schulzeit an einer öffentlichen Schule
+
+unterrichtet werden, können an allen Schultagen eine Tagesbetreuung in Anspruch
+nehmen.
+
+11. Abschnitt: Gesellschaftlicher Zusammenhalt
+Art. 205
+
+Familie
+
+1 Der Staat verfolgt eine Familienpolitik. Er anerkennt die gesellschaftliche, erziehe-
+
+rische und wirtschaftliche Rolle der Familien.
 
 40
 
@@ -2705,53 +2611,64 @@ Art. 1 Ziff. 6, I 1393).
 
 Genf
 
-3 Eine Anstalt des öffentlichen Rechts ist mit der Betriebsführung der
+2 Er legt den Mindestbetrag der Familienzulagen fest.
+3 Er gewährleistet ergänzend zur Bundesgesetzgebung einen Versicherungsschutz
 
-öffentlichen Verkehrsbetriebe beauftragt. Diese Anstalt untersteht der
-Aufsicht des Staatsrates.
-4 Das Verhältnis zwischen dem Staat und der Anstalt wird in, einem
+von mindestens sechzehn Wochen bei Mutterschaft oder Adoption.
+Art. 206
 
-öffentlichrechtlichen Vertrag festgehalten, der in den Schranken des
-Gesetzes insbesondere die Leistungen der Anstalt, die Bedingungen
-für den Betrieb des Verkehrsnetzes und die Beiträge des Staates für
-eine Dauer von mehreren Jahren festlegt.
-5 Der
+Solidarität zwischen den Generationen
 
-Leistungsvertrag untersteht der Genehmigung des Grossen
-Rates. Das Referendum kann gegen das entsprechende Gesetz, welches die Beiträge zulasten des Staatsbudgets für die Dauer des Vertrags enthält, nicht ergriffen werden.
+Bei der Bestimmung seiner Politik und seines Handelns berücksichtigt der Staat die
+Solidarität zwischen den Generationen.
+Art. 207
 
-6 Das Gesetz regelt den Vollzug dieses Titels.
+Jugend
 
-Zehnter Titel C:127 Umweltschutz
-Art. 160 D
-Grundsatz.
-Mittel. Mitwirkung
+1 Der Staat verfolgt eine Jugendpolitik, die die Bedürfnisse und Interessen der Kin-
 
-1 Der Staat sorgt dafür, dass das Gleichgewicht zwischen den Erfor-
+der und Jugendlichen berücksichtigt, namentlich in den Bereichen Bildung, Arbeit,
+Wohnungswesen und Gesundheit.
+2 Er fördert den Zugang der Kinder und Jugendlichen zum Kunstunterricht und zur
+Kultur.
+3 Er regt sie an, Sport zu treiben.
 
-dernissen des wirtschaftlichen und sozialen Lebens und der Erhaltung
-des natürlichen Lebensraumes aufrechterhalten wird, und dass eine
-gesunde Umwelt und eine gute Lebensqualität gewahrt wird.
-2 Er schützt im besonderen die Tier- und Pflanzenwelt, den Wald und
+Art. 208
 
-die Landschaft. Er bekämpft die Schädigungen und die Verschmutzungen, die den Menschen und seine Umwelt, die Luft, das Wasser
-und den Boden bedrohen.
-3 Er fördert einen sinnvollen und sparsamen Gebrauch der Rohstoffe.
-4 Er stellt die Mittel für eine umfassende, präventive und koordinierte
+Ältere Personen
 
-Politik bereit; er überwacht im Besonderen die Entwicklung der Umwelt.
-5 Er sorgt insbesondere für:
+1 Der Staat trägt der Alterung der Bevölkerung Rechnung.
+2 Er kommt den Bedürfnissen der älteren Personen nach, namentlich in den Berei-
 
-a.128 die Koordination der Tätigkeit der Stellen, die mit dem Schutz
-des Wassers, der Luft, des Bodens und des Untergrundes gegen Verschmutzungen sowie mit der Bewirtschaftung von Abfällen und der Bekämpfung von Lärm, Energie- und Rohstoffverschwendung beauftragt sind;
+chen der Pflege zu Hause, der sozial-medizinischen Einrichtungen, der Freizeit- und
+der Vereinsaktivitäten sowie der Freiwilligenarbeit.
+Art. 209
 
-127
+Behinderte
 
-Ursprünglich Art. 160 B. Angenommen in der Volksabstimmung vom 7. März 1982,
-in Kraft seit 27. März 1982. Gewährleistungsbeschluss vom 16. Dez. 1982
-(BBl 1982 III 1150 Art. 1 Ziff. 4 765).
-128 Angenommen in der Volksabstimmung vom 26. Nov. 2000, in Kraft seit 16. Dez. 2000.
-Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 8 4879).
+1 Der Staat fördert die wirtschaftliche und soziale Integration Behinderter.
+2 Bei Neubauten werden die Wohnungen und Arbeitsplätze für die Behinderten
+
+zugänglich gemacht und können an ihre Bedürfnisse angepasst werden. Bei Erneuerungen werden ihre Bedürfnisse angemessen berücksichtigt.
+Art. 210
+
+Ausländische Bevölkerung
+
+1 Der Staat erleichtert die Aufnahme, die Teilhabe und die Integration der ausländi-
+
+schen Personen.
+2 Er erleichtert ihre Einbürgerung. Das Verfahren ist einfach und rasch. Für das
+
+Verfahren darf nur eine kostendeckende Gebühr erhoben werden.
+Art. 211
+
+Vereine und Freiwilligenarbeit
+
+1 Der Staat anerkennt und unterstützt die Rolle der Vereine und der Freiwilligenar-
+
+beit im gesellschaftlichen Leben.
+2 Er beachtet die Eigenständigkeit der Vereine.
+3 Für gemeinnützige Tätigkeiten kann er Partnerschaften eingehen.
 
 41
 
@@ -2759,174 +2676,193 @@ Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 8 4879).
 
 Kantonsverfassungen
 
-b.
+12. Abschnitt: Sozialwesen
+Art. 212
 
-die Abklärung, ob die Projekte von Bauten und Anlagen den
-Anforderungen des Umweltschutzes, der sinnvollen Nutzung
-des Bodens und des sparsamen Energieverbrauchs entsprechen.
-
-6 Er kann die interessierten Vereinigungen und Kreise anhören und sie
-
-gegebenenfalls an den getroffenen Massnahmen beteiligen.
-
-Zehnter Titel D:129 Energie
-Art. 160 E
 Grundsätze
 
-1 Die kantonale Politik im Bereiche der Versorgung, Umwandlung,
+1 Der Staat kümmert sich um die Bedürftigen.
+2 Er fördert die Vorsorge und die Selbsthilfe, bekämpft die Ursachen der Armut und
 
-Verteilung und Verwendung von Energie gründet sich im Rahmen des
-Bundesrechts auf das Energiesparen, die vorrangige Entwicklung erneuerbarer Energiequellen und die Schonung der Umwelt.
-2 Diese Politik wird von den kantonalen und kommunalen Behörden,
+beugt sozialen Notlagen vor.
+3 Er sorgt für die Integration verletzlicher Personen.
 
-der Verwaltung und den öffentlichen Anstalten im Rahmen ihrer
-Zuständigkeiten verwirklicht.
-3 Energie ist insbesondere zu sparen:
+Art. 213
 
-a.
+Sozialhilfe
 
-129
+1 Die Sozialhilfe ist für Personen bestimmt, die Schwierigkeiten haben oder denen
+
+die Mittel zur Deckung ihres Lebensbedarfs und ihrer persönlichen Bedürfnisse
+fehlen.
+2 Sie ist subsidiär gegenüber anderen eidgenössischen, kantonalen oder kommunalen
+Sozialleistungen und gegenüber denen der Sozialversicherungen.
+3 Der Staat arbeitet im Sozialwesen und in der Sozialhilfe mit den öffentlichen und
+
+privaten Institutionen zusammen.
+Art. 214
+
+Hospice général
+
+1 Das «Hospice général» ist eine selbstständige öffentlich-rechtliche Anstalt.
+2 Es ist für die Sozialhilfe zuständig, namentlich die finanzielle Unterstützung, die
+
+Begleitung und die Wiedereingliederung. Das Gesetz kann ihm weitere Aufgaben
+übertragen.
+Art. 215
+
+Finanzierung
+
+1 Das «Hospice général» bewahrt seine Vermögenswerte; diese bleiben von denen
+
+des Kantons getrennt und dürfen ihrer Zweckbestimmung nicht entzogen werden.
+2 Die Einkünfte aus seinem Vermögen sowie seine anderen Mittel sind für die Erfül-
+
+lung seiner Aufgaben bestimmt.
+3 Der Kanton gewährleistet die Leistungen des «Hospice général». Er gewährt ihm
+
+die Mittel zur Erfüllung seiner Aufgaben und deckt seine Aufwandüberschüsse
+durch einen jährlich im Budget des Kantons auszuweisenden Kredit.
+
+13. Abschnitt: Kultur, kulturelles Erbe und Freizeit
+Art. 216
+
+Kunst und Kultur
+
+1 Der Staat fördert das künstlerische und das kulturelle Schaffen. Er sorgt für deren
+
+Vielfalt und Zugänglichkeit.
 
 42
-
-im Immobiliensektor:
-1. durch den Erlass spezifischer Normen über den Energieverbrauch, wie zum Beispiel den Energieverbrauch pro
-geheizten m3 und pro Jahr,
-2. durch Vorschriften und Förderungsmassnahmen, die einen
-tiefen spezifischen Verbrauch gewährleisten,
-3. durch Vorschriften und Förderungsmassnahmen, welche
-die Wärmedämmung und die Wirkungsgradverbesserung
-von Anlagen für Heizung, Warmwasseraufbereitung und
-Lüftung in allen Gebäuden sowie die Wärmerückgewinnung begünstigen,
-4. durch eine adäquate Kostenverteilung beim Wärmeverbrauch, insbesondere durch individuelle Heizkostenabrechnung in allen Gebäuden und durch individuelle
-Heiz- und Warmwasserkostenabrechnung in neuen oder
-einer grösseren Renovation unterzogenen Gebäuden,
-5. durch Einführung eines Ausnahmebewilligungsverfahrens
-oder eines Verbots für Klimaanlagen,
-6. durch Vorschriften über die rationelle Verwendung von
-Primärenergie, insbesondere durch die Einführung eines
-
-Ursprünglich Art. 160 C. Angenommen in der Volksabstimmung vom 7. Dez. 1986, in
-Kraft seit 25. Dez. 1986. Gewährleistungsbeschluss vom 20. Juni 1988 unter dem
-Vorbehalt, dass Art. 160 C Abs. 5 in Übereinstimmung mit Art. 24quinquies BV und der
-darauf gestützten Bundesgesetzgebung anzuwenden ist (BBl 1988 II 1159 I 249; BS 1 3).
-Siehe heute die Bundesverfassung vom 18. April 1999 (SR 101).
 
 131.234
 
 Genf
 
-7.
+2 Zu
 
-Ausnahmebewilligungsverfahrens oder eines Verbots für
-elektrische Widerstandsheizungen,
-durch die Förderung von Forschung und Versuchen im
-Bereiche des Energiesparens in Gebäuden;
+diesem Zweck stellt er angemessene Mittel, Räume und Arbeitsmittel zur
+Verfügung.
 
-b.
+3 Er fördert den kulturellen Austausch.
 
-im Transportsektor durch Begünstigung der Fortbewegung mit
-öffentlichen Verkehrsmitteln, mit dem Fahrrad oder zu Fuss,
-insbesondere auf dem Gebiet der Investitionen und der Einrichtungen;
+Art. 217
 
-c.
+Kulturelles Erbe
 
-im industriellen Sektor:
-1. durch die Zusammenarbeit zwischen Behörden, öffentlichen Diensten und Industrie im Hinblick auf eine optimale Nutzung der Primärenergie, insbesondere durch die
-Einrichtung von Anlagen zur Wärme-Kraft-Koppelung
-und zur Wärmerückgewinnung,
-2. durch die Rückgewinnung und Wiederverwertung von
-Materialien und Abfällen, wenn daraus eine angemessene
-Energieeinsparung erfolgt,
-3. durch Förderungsmassnahmen zugunsten einer Verbesserung der Dauerhaftigkeit der produzierten Gegenstände;
+1 Der Staat sorgt für die Erhaltung und Aufwertung des kulturellen Erbes.
+2 Er kann einen Beitrag an die Erhaltung und Erneuerung geschützter religiöser
 
-d.
+Gebäude leisten.
+Art. 218
 
-im Sektor der Energieversorgung und -umwandlung:
-1. durch die Verpflichtung, den in Werken der Sektoren
-Landwirtschaft, Immobilien und Industrie produzierten
-Strom zu angemessenen Bedingungen zurückzukaufen,
-2. durch das Verbot degressiver Tarife, die nicht durch, die
-Grundsätze der kantonalen Energiepolitik gerechtfertigt
-werden, sowie durch eine Tarifgestaltung, die diesen
-Grundsätzen entspricht.
+Kirchengebäude
 
-4 Erneuerbare Energiequellen sind insbesondere zu entwickeln:
+1 Kirchengebäude, die von den Gemeinden in das Eigentum der Kirchen übertragen
 
-a.
+worden sind, behalten ihre religiöse Bestimmung. Sie dürfen nicht gegen Entgelt zur
+Verfügung gestellt werden. Das Gesetz kann Ausnahmen vorsehen.
+2 Die Kathedrale Saint-Pierre ist Eigentum der protestantischen Kirche von Genf.
 
-durch die Förderung von Einrichtungen, die solche Energiequellen nutzen, sowie durch Massnahmen im Bauwesen und
-der Raumplanung, die den gegenwärtigen oder zukünftigen
-Gebrauch solcher Energiequellen erlauben,
+Der Staat verfügt darüber für offizielle Feiern.
+Art. 219
 
-b.
+Freizeit und Sport
 
-durch die Förderung der Nutzung von Umgebungswärme, insbesondere durch den optimalen Einbezug von Umgebungswärmequellen des Sees, der Wasserläufe, des Grundwassers
-und der Reflektionswärme in die Energieversorgung.
+1 Der Staat fördert den Zugang der Bevölkerung zu vielfältigen Freizeitaktivitäten.
+2 Er fördert und unterstützt den Sport in den Formen des Schul-, Breiten- und Spit-
 
-c.
+zensports.
+Art. 220
 
-durch die Berücksichtigung erneuerbarer. Energiequellen bei
-der Fernheizung, insbesondere im Hinblick auf Temperatur
-und Dimensionierung des Netzes,
+Information
 
-d.
+1 Der Staat anerkennt die Bedeutung eines vielfältigen Informationsangebots und
 
-durch die Förderung von Forschung und Versuchen im Bereiche der erneuerbaren Energiequellen.
+fördert die Medienvielfalt.
+2 Er fördert den Zugang zur digitalen Information. Er darf sie weder stören, manipu-
 
-5 Die kantonalen Behörden wenden sich mit allen ihnen zur Verfü-
+lieren noch verhindern.
 
-gung stehenden rechtlichen und politischen Mitteln gegen die Errich43
+4. Kapitel: Aufsichtsorgane
+Art. 221
+
+Interne Kontrolle und Revision
+
+1 Der Staatsrat organisiert in jedem Departement eine interne Kontrolle. Die Ge-
+
+meinden und öffentlich-rechtlichen Institutionen tun dies ebenfalls.
+2 Ein
+
+internes Revisionsorgan deckt die gesamte Kantonsverwaltung ab. Es ist
+administrativ dem Staatsrat unterstellt und bestimmt unabhängig, welche Sachverhalte es untersucht. Seine Berichte werden dem Staatsrat und den zuständigen
+Kommissionen des Grossen Rates bekanntgegeben.
+
+3 Das Gesetz bestimmt, welche Gemeinden und öffentlich-rechtlichen Institutionen
+
+ein solches Organ schaffen müssen.
+
+43
 
 131.234
+Art. 222
 
 Kantonsverfassungen
 
-tung von Kernkraftwerken, von Lagerstätten für Abfälle von hoher und
-mittlerer Radioaktivität sowie gegen Wiederaufbereitungsanlagen auf
-dem Gebiet des Kantons und in seiner Nachbarschaft. Für Einrichtungen, die diesen Standortbedingungen nicht entsprechen, wird die
-Stellungnahme des Kantons durch den Grossen Rat in Form eines
-Gesetzes verabschiedet.
-6 Die Investitionen der Körperschaften des öffentlichen Rechts richten
+Externe Kontrolle und Revision
 
-sich nach den Zielen dieses Artikels. Die Anstalten des öffentlichen
-Rechts sind in der Ausübung gesellschaftlicher Rechte an die Ziele
-dieses Artikels gebunden.
-7 Das Gesetz regelt alles, was den Vollzug dieses Artikels anbelangt.
+1 Die externe Kontrolle des Staates wird vom Rechnungshof wahrgenommen.
+2 Die Revision der Staatsrechnung wird durch ein externes und unabhängiges Organ
 
-Zehnter Titel E:130
-Wohnungswesen sowie Schutz der Mieter und Bewohner
-Art. 160 F
-Obligatorisches
-Referendum
+gewährleistet, das vom Grossen Rat bestimmt wird. Es kann sich um den Rechnungshof handeln.
+Art. 223
 
-Zur Durchsetzung des Volkswillens und zur Gewährleistung der Wirkungen des in der Vergangenheit ausgeübten Initiativrechts muss jede
-Änderung der nachstehenden Gesetze, die vom Volk aufgrund einer
-Volksinitiative angenommen oder vom Grossen Rat im Gefolge des
-Rückzugs einer Volksinitiative erlassen worden sind, obligatorisch
-dem Volk zur Abstimmung unterbreitet werden. Es handelt sich um
-die folgenden Gesetze in der Fassung am Tage der Einreichung der
-Volksinitiative, die dem vorliegenden Artikel zugrunde liegt:
-a.131 das Gerichtsorganisationsgesetz vom 26. September 2010, soweit es die Schlichtungsstelle in Mietsachen oder die Kompetenzen und die Zusammensetzung des Mietgerichtes betrifft,
-nämlich die Artikel 1 Buchstabe b, Ziffern 2 und 3, 83 Absätze 3 und 4, 88–90, 117 Absatz 3, 121 und 122;
-b.132 das Gesetz vom 28. November 2010 betreffend die Organisation der Schlichtungsstelle in Mietsachen;
+Amtsgeheimnis
 
-130
+Artikel 131 gilt sinngemäss für die interne Kontrolle und Revision sowie für die
+Revision der Staatsrechnung.
 
-c.
+6. Titel: Schluss- und Übergangsbestimmungen
+1. Kapitel: Allgemeine Bestimmungen
+Art. 224
 
-das allgemeine Gesetz vom 4. Dezember 1977 über das Wohnungswesen und den Mieterschutz;
+Inkrafttreten
 
-d.
+1 Diese Verfassung tritt am 1. Juni 2013 in Kraft.
+2 Artikel 229 Absatz 2 und Artikel 231 treten in Kraft, sobald diese Verfassung von
 
-das Gesetz vom 25. Januar 1996 über den Abbruch, den Umbau und die Renovation von Wohnhäusern (Unterstützungsmassnahmen zugunsten der Mieter und der Beschäftigung);
+den Stimmberechtigten angenommen worden ist.
+Art. 225
 
-Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 20. Jan. 2007.
-Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 4 5961).
-131 Angenommen in der Volksabstimmung vom 15. Mai 2011, in Kraft seit 30. Aug. 2011.
-Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 7, 2012 8513).
-132 Angenommen in der Volksabstimmung vom 15. Mai 2011, in Kraft seit 30. Aug. 2011.
-Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 7, 2012 8513).
+Aufhebung bisherigen Rechts
+
+1 Die Verfassung der Republik und des Kantons Genf vom 24. Mai 1847 wird auf-
+
+gehoben.
+2 Bestimmungen des bisherigen Rechts, die den direkt anwendbaren Bestimmungen
+
+dieser Verfassung widersprechen, werden aufgehoben.
+3 Im Übrigen bleibt das bisherige Recht bis zum Erlass der nach dieser Verfassung
+
+erforderlichen Ausführungsgesetzgebung in Kraft.
+Art. 226
+
+Ausführungsgesetzgebung
+
+1 Die nach dieser Verfassung erforderlichen Gesetzesänderungen werden unverzüg-
+
+lich, spätestens aber innert fünf Jahren ab Inkrafttreten der Verfassung verabschiedet.
+2 Zu diesem Zweck unterbreitet der Staatsrat dem Grossen Rat vor dem 1. Januar
+
+2014 ein Gesetzgebungsprogramm.
+Art. 227
+
+Behörden
+
+1 Die vor dem Inkrafttreten dieser Verfassung gewählten Behörden beenden ihr
+
+Mandat nach bisherigem Recht.
+2 Ihre Erneuerung richtet sich nach dem neuen Recht.
 
 44
 
@@ -2934,174 +2870,151 @@ Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 7, 2012
 
 Genf
 
-e.
+2. Kapitel: Besondere Bestimmungen
+Art. 228
 
-das Gesetz vom 26. Juni 1983 über die Nutzungspläne, nämlich die Artikel 15 A–15 G des Gesetzes über den Ausbau der
-Verkehrswege und die Gestaltung der Quartiere und Ortschaften;
+Übergangsbestimmung zu Art. 48 Abs. 4
+(Stimmberechtigung)
 
-f.133 die Artikel 10, 17 Absatz 1 und 26 des Einführungsgesetzes
-vom 28. November 2010 zum Schweizerischen Zivilgesetzbuch und anderer Bundesgesetze in Zivilsachen.
+1 Bis zum Erlass eines Ausführungsgesetzes kann die für den Erwachsenenschutz
 
-Elfter Titel: Öffentlicher Unterricht
-Art. 161
-Allgemeines
+zuständige richterliche Behörde die politischen Rechte gestützt auf Artikel 48 Absatz 4 entziehen. Sie entscheidet über den Umfang des Entzugs.
+2 Personen, denen die politischen Rechte vor dem Inkrafttreten dieser Verfassung
 
-1 Die Organisation der, ganz oder teilweise vom Staate unterhaltenen,
+entzogen worden sind, bleiben bis zu einer Verfügung einer richterlichen Behörde,
+aber längstens während drei Jahren ohne politische Rechte. Sie können sich jederzeit
+an die Behörde nach dem vorangehenden Absatz oder an die im Ausführungsgesetz
+bestimmte richterliche Behörde wenden, die über den weiteren Entzug der politischen Rechte und gegebenenfalls dessen Umfang entscheiden wird.
+Art. 229
 
-öffentlichen Unterrichtsanstalten unterliegt dem Gesetz.
-2 Diese Anstalten bilden ein Ganzes und umfassen:
+Übergangsbestimmung zu Art. 56–64 und 71–76
+(Volksinitiativen)
 
+1 Für Volksinitiativen, deren Lancierung vor dem Inkrafttreten dieser Verfassung
+
+veröffentlicht worden ist, gilt das bisherige Recht.
+2 Hängige
+
+Verfassungsinitiativen werden vom Grossen Rat in eine Vorlage zur
+Revision dieser Verfassung umgewandelt.
+Art. 230
+
+Übergangsbestimmung zu Art. 65–70 und 77–79
+(Referenden)
+
+1 Für Referendumsbegehren zu Erlassen, die vor dem Inkrafttreten dieser Verfas-
+
+sung verabschiedet worden sind, gilt das bisherige Recht.
+2 Die Gesetzgebung nach Artikel 67 Absatz 2 Buchstabe b umfasst zum Zeitpunkt
+
+des Inkrafttretens dieser Verfassung folgende Gesetze:
 a.
 
-den Primarunterricht;
+das Gerichtsorganisationsgesetz vom 26. September 2010, soweit es die
+Schlichtungsstelle in Mietsachen oder die Kompetenzen und die Zusammensetzung des Mietgerichtes betrifft, nämlich die Artikel 1 Buchstabe b Ziffern 2 und 3, 83 Absätze 3 und 4, 88–90, 117 Absatz 3, 121 und 122;
 
 b.
 
-den Sekundarunterricht;
+das Gesetz vom 28. November 2010 betreffend die Organisation der
+Schlichtungsstelle in Mietsachen;
 
 c.
 
-den höhern, akademischen und Universitätsunterricht.
+das allgemeine Gesetz vom 4. Dezember 1977 über das Wohnungswesen
+und den Mieterschutz;
 
-Art. 162
-Primarunterricht
+d.
 
-1 Jede Gemeinde soll mit Anstalten für den Primarunterricht ausgestat-
+das Gesetz vom 25. Januar 1996 über den Abbruch, den Umbau und die Renovation von Wohnhäusern (Unterstützungsmassnahmen zugunsten der
+Mieter und der Beschäftigung);
 
-tet sein und hat die Kosten der Errichtung und Unterhaltung derselben
-gemeinschaftlich mit dem Staate zu bestreiten.
-2 Der Unterricht in den Primarschulen ist unentgeltlich.
+e.
 
-Art. 163
-Religionsunterricht
-
-133
-
-Der Religionsunterricht wird, im Interesse des Zutritts aller Kinder zu
-den verschiedenen öffentlichen Unterrichtsanstalten des Kantons, von
-den andern Lehrfächern abgesondert.
-
-Angenommen in der Volksabstimmung vom 15. Mai 2011, in Kraft seit 30. Aug. 2011.
-Gewährleistungsbeschluss vom 11. März 2013 (BBl 2013 2617 Art. 1 Ziff. 7, 2012 8513).
+das Gesetz vom 26. Juni 1983 über die Nutzungspläne, nämlich die Artikel
+15A–15G des Gesetzes über den Ausbau der Verkehrswege und die Gestaltung der Quartiere und Ortschaften;
 
 45
 
 131.234
+f.
 
 Kantonsverfassungen
 
-Zwölfter Titel: Kirchenwesen
-Art. 164
-Kultusfreiheit
+die Artikel 10, 17 Absatz 1 und 26 des Ausführungsgesetzes vom
+28. November 2010 zum Schweizerischen Zivilgesetzbuch und zu anderen
+Bundesgesetzen in Zivilsachen.
 
-1 Die Kultusfreiheit ist gewährleistet.
-2 Der Staat und die Gemeinden unterhalten oder unterstützen keinen
+Art. 231
 
-Kultus.
-3 Niemand kann gehalten werden, durch eine Steuer an die Kosten
+Übergangsbestimmung zu Art. 56 Abs. 1, 57 Abs. 1, 67 Abs. 1,
+71 Abs. 1 und 77 Abs. 1
 
-eines Kultus beizutragen.
-Art. 165
-Organisation der
-Kirchen
+Spätestens dreissig Tage vor dem Inkrafttreten dieser Verfassung legt der Staatsrat
+fest, wie viele Unterschriften für das Zustandekommen einer Initiative oder eines
+Referendumsbegehrens nach den Artikeln 56 Absatz 1, 57 Absatz 1, 67 Absatz 1,
+71 Absatz 1 und 77 Absatz 1 erforderlich sind.
+Art. 232
 
-1 Die Kulte können ausgeübt werden und die Kirchen können sich
+Übergangsbestimmung zu Art. 81 Abs. 2 und 102 Abs. 2
+(Zeitpunkt der kantonalen Wahlen)
 
-organisieren kraft der Vereins- und Versammlungsfreiheit. Ihre Anhänger haben sich den allgemeinen Gesetzen, sowie den Polizeireglementen über die öffentlichen Kultushandlungen zu fügen.
-2 Die Kirchen können, gemäss den Vorschriften des schweizerischen
+1 Die Wahl des Grossen Rates und der erste Wahlgang der Wahl des Staatsrats
 
-Obligationenrechts134, die juristische Persönlichkeit mit allen ihren
-rechtlichen Folgen erwerben. Sie können sich als Stiftungen organisieren.
-Art. 166
-Religiöse Bauten 1 Die Tempel, Kirchen, Klöster und Pfarrhäuser, welche Gemeinde-
+finden am Ende der laufenden Legislatur im Oktober 2013 statt.
+2 Die nächsten Wahlen finden zwischen März und Mai 2018 statt.
 
-eigentum sind, behalten ihre religiöse Bestimmung. Sie bleiben wie
-bisher kostenlos den Kulten gewidmet, die am 1. Januar 1909 darin
-ausgeübt wurden. Die Mitbenutzung kann nur mit Zustimmung der im
-Besitz befindlichen Religionsgenossenschaft stattfinden.
-2 Unter Vorbehalt der Genehmigung des Staatsrates können die Ge-
+Art. 233
 
-meinden das Eigentumsrecht an diesen Gebäuden, mit der Verpflichtung zu ihrem Unterhalt, auf die Vertreter derjenigen Kultusgemeinschaft übertragen, die sie besitzt. Diese Übertragung erfolgt kostenlos
-und frei von Handänderungsgebühren.
-3 Im Fall der Übertragung des Eigentums an den vorgenannten Gebäu-
+Übergangsbestimmung zu Art. 82
+(Stellvertretung)
 
-den durch die Gemeinden muss vereinbart werden, dass die Gebäude
-ihre religiöse Bestimmung beibehalten und dass über sie nicht gegen
-Entgelt verfügt werden könne.
-Art. 167
-Kirche St-Pierre
+Solange keine Ausführungsgesetzgebung erlassen worden ist, werden die stellvertretenden Abgeordneten nach folgenden Grundsätzen gewählt:
+a.
 
-134
+jede Liste, die Sitze gewonnen hat, hat Anspruch auf die Anzahl stellvertretender Abgeordneter, die einem Drittel ihrer Sitze entspricht;
+
+b.
+
+stellvertretende Abgeordnete sind die Kandidatinnen und Kandidaten mit
+den meisten Stimmen hinter der letzten gewählten Person der Liste;
+
+c.
+
+fehlt ein Mitglied des Grossen Rates anlässlich einer Sitzung im Plenum
+oder einer Kommission, so kann es sich von einer stellvertretenden Abgeordneten oder einem stellvertretenden Abgeordneten vertreten lassen.
+
+Art. 234
+
+Übergangsbestimmung zu Art. 126
+(Ernennung des Aufsichtsrats der Gerichte)
+
+Wenn die Ausführungsgesetzgebung in der Zwischenzeit noch nicht verabschiedet
+worden ist, erfolgt die erste Erneuerung des Aufsichtsrats der Gerichte nach Inkrafttreten dieser Verfassung nach bisherigem Recht.
+Art. 235
+
+Übergangsbestimmung zu Art. 138 und 139
+(Zusammenschluss von Gemeinden)
+
+Der Grosse Rat verabschiedet die Ausführungsbestimmungen zu den Artikeln 138
+und 139 innert drei Jahren ab Inkrafttreten dieser Verfassung.
 
 46
-
-SR 220
-
-Die Kirche St-Pierre bleibt dem protestantischen Kultus gewidmet.
-Der Staat wird auch in Zukunft über sie für nationale Feierlichkeiten
-verfügen können, selbst im Fall, dass das Eigentumsrecht an ihr gemäss Art. 166 dieses Gesetzes übertragen werden sollte.
 
 131.234
 
 Genf
 
-Dreizehnter Titel: Öffentliche Fürsorge
-Art. 168135
-Grundsatz und
-verantwortliche
-Behörde
+Art. 236
 
-1 Die öffentliche Fürsorge ist dazu bestimmt. Personen zu unterstützen,
+Übergangsbestimmung zu Art. 200–203
+(Betreuung im Vorschulalter)
 
-die soziale Schwierigkeiten haben oder denen die notwendigen Mittel
-zur Befriedigung ihrer unentbehrlichen Bedürfnisse fehlen.
-2 Sie ist subsidiär gegenüber anderen eidgenössischen, kantonalen oder
+Das Angebot an Tagesbetreuungsplätzen entspricht innert vier Jahren ab Inkrafttreten dieser Verfassung dem Bedarf.
+Art. 237
 
-kommunalen Sozialleistungen und gegenüber denen der Sozialversicherungen.
-3 Die öffentliche Fürsorge steht unter der allgemeinen Leitung und der
+Öffentlichkeit der Verhandlungen des Verfassungsrats
 
-Aufsicht des Staatsrates und im Besonderen unter der Kontrolle der
-Departemente, die er damit beauftragt.
-Art. 169136
-Organe
-
-Die mit der öffentlichen Fürsorge beauftragten Organe sind:
-a.
-
-Das Allgemeine Spital als genferisches Sozialhilfswerk;
-
-b.
-
-andere öffentliche oder private Organe, denen das Gesetz solche Aufgaben überträgt.
-
-Art. 170137
-Hospice général
-
-1 Das
-
-Hospice général (kantonale Sozialhilfeinstitution) wird durch
-eine Verwaltungskommission geführt.
-
-2 Es bewahrt die ihm dienenden Vermögenswerte, die sein Gesamt-
-
-vermögen ausmachen; diese dürfen ihrer Zweckbestimmung nicht
-entzogen werden und müssen von denen des Staates getrennt bleiben.
-3 Die Einkünfte, welche aus diesem Vermögen herrühren sowie die
-
-ändern ihm anfallenden Mittel sind für die soziale Unterstützung und
-Hilfe bestimmt.
-
-135
-
-Angenommen in der Volksabstimmung vom 15. Juni 1980, in Kraft seit 5. Juli 1980.
-Gewährleistungsbeschluss vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8,
-1980 III 1137).
-136 Angenommen in der Volksabstimmung vom 15. Juni 1980, in Kraft seit 5. Juli 1980.
-Gewährleistungsbeschluss vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8,
-1980 III 1137).
-137 Angenommen in der Volksabstimmung vom 15. Juni 1980, in Kraft seit 5. Juli 1980.
-Gewährleistungsbeschluss vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8,
-1980 III 1137).
+Die Protokolle der Kommissionen des Verfassungsrats sind öffentlich.
 
 47
 
@@ -3109,133 +3022,87 @@ Gewährleistungsbeschluss vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8,
 
 Kantonsverfassungen
 
-Art. 170 A138
-Deckung des
-Defizits
+Inhaltsverzeichnis
+1. Titel: Allgemeine Bestimmungen
+Republik und Kanton Genf ............................................................ Art. 1
+Ausübung der Souveränität............................................................ Art. 2
+Weltlicher Stand ............................................................................ Art. 3
+Gebiet ............................................................................................. Art. 4
+Sprache .......................................................................................... Art. 5
+Bürgerrecht .................................................................................... Art. 6
+Wappen und Devise ....................................................................... Art. 7
+Ziele ............................................................................................... Art. 8
+Grundsätze staatlichen Handelns ................................................... Art. 9
+Nachhaltigkeit .............................................................................. Art. 10
+Information .................................................................................. Art. 11
+Haftung ........................................................................................ Art. 12
+Eigenverantwortung ..................................................................... Art. 13
 
-Das Defizit der mit der öffentlichen Fürsorge beauftragten Organe
-wird durch einen jährlich im Staatsvoranschlag auszuweisenden Kredit
-gedeckt.
-Art. 170 B139
-
-Ausführungsgesetzgebung
-
-Das Gesetz regelt alles, was die Anwendung dieses Titels anbelangt.
-
-Dreizehnter Titel A:
-Medizinische Versorgung und öffentliche medizinische
-Einrichtungen140
-Art. 171141
-Grundsatz und
-verantwortliche
-Behörde
-
-1 Die medizinische Versorgung wird durch die, öffentlichen medizini-
-
-schen Einrichtungen und durch die Personen vermittelt, denen die
-Ausübung eines Medizinal- oder Pflegeberufes gestattet ist.
-2 Die Tätigkeit jedes dieser medizinischen Bereiche und die Art ihrer
-
-Zusammenarbeit werden durch das Gesetz umschrieben.
-3 Die
-
-öffentlichen medizinischen Einrichtungen stehen unter der
-allgemeinen Leitung und der Aufsicht des Staatsrates und im Besonderen unter der Kontrolle der Departemente, die er damit beauftragt.
-Art. 172142
-
-Institutionen
-
-138
-
-139
-
-140
-
-141
-
-142
-
+2. Titel: Grundrechte
+Menschenwürde ........................................................................... Art. 14
+Rechtsgleichheit ........................................................................... Art. 15
+Rechte der Behinderten................................................................ Art. 16
+Willkürverbot und Schutz von Treu und Glauben ....................... Art. 17
+Recht auf Leben und auf Unversehrtheit ..................................... Art. 18
+Recht auf eine gesunde Umwelt .................................................. Art. 19
+Persönliche Freiheit ..................................................................... Art. 20
+Schutz der Privatsphäre ............................................................... Art. 21
+Ehe, Familie und andere Lebensformen ...................................... Art. 22
+Rechte des Kindes........................................................................ Art. 23
+Recht auf Ausbildung .................................................................. Art. 24
+Glaubens- und Gewissensfreiheit ................................................ Art. 25
+Meinungsfreiheit .......................................................................... Art. 26
+Medienfreiheit.............................................................................. Art. 27
+Informationsrecht ......................................................................... Art. 28
+Kunstfreiheit ................................................................................ Art. 29
+Wissenschaftsfreiheit ................................................................... Art. 30
+Vereinigungsfreiheit .................................................................... Art. 31
+Versammlungs- und Kundgebungsfreiheit .................................. Art. 32
+Petitionsrecht ............................................................................... Art. 33
 48
-
-Die öffentlichen medizinischen Einrichtungen werden durch das
-Gesetz umschrieben.
-
-Angenommen in der Volksabstimmung vom 15. Juni 1980, in Kraft seit 5. Juli 1980.
-Gewährleistungsbeschluss vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8,
-1980 III 1137).
-Angenommen in der Volksabstimmung vom 15. Juni 1980, in Kraft seit 5. Juli 1980.
-Gewährleistungsbeschluss vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8,
-1980 III 1137).
-Angenommen in der Volksabstimmung vom 15. Juni 1980, in Kraft seit 5. Juli 1980.
-Gewährleistungsbeschluss vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8,
-1980 III 1137).
-Angenommen in der Volksabstimmung vom 15. Juni 1980, in Kraft seit 5. Juli 1980.
-Gewährleistungsbeschluss vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8,
-1980 III 1137).
-Angenommen in der Volksabstimmung vom 15. Juni 1980, in Kraft seit 5. Juli 1980.
-Gewährleistungsbeschluss vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8,
-1980 III 1137).
 
 131.234
 
 Genf
 
-Art. 173143
-Verwaltung.
-Deckung des
-Defizits
+Eigentumsgarantie ........................................................................Art. 34
+Wirtschaftsfreiheit ........................................................................Art. 35
+Koalitionsfreiheit ..........................................................................Art. 36
+Streikrecht.....................................................................................Art. 37
+Recht auf Wohnung ......................................................................Art. 38
+Recht auf einen angemessenen Lebensstandard ...........................Art. 39
+Verfahrensgarantien .....................................................................Art. 40
+Verwirklichung .............................................................................Art. 41
+Überprüfung .................................................................................Art. 42
+Einschränkungen ..........................................................................Art. 43
 
-1 Jede öffentliche medizinische Einrichtung wird durch eine besondere
+3. Titel: Politische Rechte
+1. Kapitel: Allgemeine Bestimmungen
+Garantie ........................................................................................Art. 44
+Gegenstand ...................................................................................Art. 45
+Abstimmungen .............................................................................Art. 46
+Recht auf Unterschriftensammlung ..............................................Art. 47
+Stimmberechtigung.......................................................................Art. 48
+Vorbereitung auf das Bürgerrecht ................................................Art. 49
+Vertretung von Frauen und Männern ...........................................Art. 50
+Politische Parteien ........................................................................Art. 51
 
-Kommission verwaltet; sie ernennt und entlässt die Angestellten der
-Einrichtung, unter Vorbehalt der Zustimmung des Staatsrates, wenn es
-das Gesetz vorsieht.
-2 Jede Einrichtung bewahrt die ihr dienenden Vermögenswerte; diese
+2. Kapitel: Wahlen
+Kantonale Wahlen ........................................................................Art. 52
+Gemeindewahlen ..........................................................................Art. 53
+Proporzwahlverfahren ..................................................................Art. 54
+Majorzwahlverfahren....................................................................Art. 55
 
-dürfen ihrer Zweckbestimmung nicht entzogen werden und müssen
-von denen des Staates getrennt bleiben.
-3 Das
-
-Betriebsdefizit der öffentlichen medizinischen Einrichtungen
-wird durch eine jährlich im Staatsvoranschlag auszuweisende Subvention gedeckt.
-Art. 174
-
-Ausführungsgesetzgebung
-
-Das Gesetz regelt alles, was die Anwendung dieses Titels anbelangt.
-
-Vierzehnter Titel:
-Verschiedene Bestimmungen
-Art. 174 A144
-Haushaltsführung
-
-1 Die
-
-Haushaltsführung muss wirtschaftlich und wirksam sein; sie
-beachtet das Subsidiaritätsprinzip, namentlich im Hinblick auf die
-Gemeinden und die Einzelnen.
-
-2 Der Staat gibt sich eine vierteljährliche Finanzplanung.
-3 Für die Genehmigung eines defizitären Voranschlags der laufenden
-
-Rechnung ist die absolute Mehrheit der Mitglieder des Grossen Rates
-erforderlich.
-4 Jede
-
-staatliche Leistung oder Subvention muss auf einer Rechtsgrundlage beruhen.
-
-5 Der Staat prüft periodisch, ob die von ihm erbrachten Leistungen und
-
-die von ihm gewährten Subventionen wirksam, notwendig und finanziell tragbar sind. Er verzichtet auf Leistungen und Subventionen, die
-diesen Erfordernissen nicht entsprechen.
-
-143
-
-Angenommen in der Volksabstimmung vom 15. Juni 1980, in Kraft seit 5. Juli 1980.
-Gewährleistungsbeschluss vom 4. März 1981 (BBl 1981 I 832 Art. 1 Ziff. 8,
-1980 III 1137).
-144 Angenommen in der Volksabstimmung vom 30. Nov. 2008, in Kraft seit 13. Jan. 2009.
-Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 4 5961).
+3. Kapitel: Kantonale Volksinitiative
+Verfassungsinitiative ....................................................................Art. 56
+Gesetzesinitiative ..........................................................................Art. 57
+Rückzugsklausel ...........................................................................Art. 58
+Frist ...............................................................................................Art. 59
+Prüfung der Gültigkeit ..................................................................Art. 60
+Stellungnahme ..............................................................................Art. 61
+Verfahren und Fristen ...................................................................Art. 62
+Volksabstimmung .........................................................................Art. 63
+Konkretisierung einer nicht ausformulierten Initiative ................Art. 64
 
 49
 
@@ -3243,1238 +3110,312 @@ Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 4 5961).
 
 Kantonsverfassungen
 
-Art. 174 B145
-Verwaltungsorganisation
+4. Kapitel: Kantonales Referendum
+Obligatorisches Referendum ....................................................... Art. 65
+Referendum für finanzielle Sanierungsmassnahmen................... Art. 66
+Fakultatives Referendum ............................................................. Art. 67
+Frist .............................................................................................. Art. 68
+Budget .......................................................................................... Art. 69
+Dringlichkeitsklausel ................................................................... Art. 70
 
-1 Die Verwaltung des Kantons Genf und der Gemeinden ist funktionell
+5. Kapitel: Kommunale Volksinitiative
+Grundsätze ................................................................................... Art. 71
+Prüfung der Gültigkeit ................................................................. Art. 72
+Stellungnahme ............................................................................. Art. 73
+Verfahren und Fristen .................................................................. Art. 74
+Volksabstimmung ........................................................................ Art. 75
+Konkretisierung ........................................................................... Art. 76
 
-und wirksam zu organisieren, so dass Verzögerungen vermieden
-werden, verhindert wird, dass Arbeiten doppelt gemacht werden und
-ganz allgemein Ausgaben vermieden werden, welche in keinem Verhältnis zum angestrebten Ziel stehen.
-2 Der Regierungsrat beauftragt zu diesem Zweck und wann immer er
+6. Kapitel: Gemeindereferendum
+Beschlüsse der Gemeinderäte ...................................................... Art. 77
+Budget .......................................................................................... Art. 78
+Dringlichkeitsklausel ................................................................... Art. 79
 
-es als notwendig erachtet einen Treuhänder, welcher eine umfassende
-oder bereichsweise Prüfung (Audit) vornimmt, um
-a.
+4. Titel: Behörden
+1. Kapitel: Grosser Rat
+1. Abschnitt: Grundsatz
+Gesetzgebende Gewalt................................................................. Art. 80
 
-zu untersuchen, ob die Struktur den in Absatz l genannten Kriterien entspricht;
+2. Abschnitt: Zusammensetzung
+Wahl ............................................................................................. Art. 81
+Stellvertretung.............................................................................. Art. 82
+Unvereinbarkeit ........................................................................... Art. 83
+Unabhängigkeit ............................................................................ Art. 84
+Immunität ..................................................................................... Art. 85
 
-b.
-
-zu prüfen, ob die Verwaltungskosten der Bedeutung des Vorhabens entsprechen;
-
-c.
-
-die Beamtenordnung zu überprüfen und insbesondere zu prüfen, ob die Besoldung für jede untersuchte Stelle den Qualifikationen und verlangten Leistungen entspricht;
-
-d.
-
-zu ermitteln, ob eine bestimmte Staatsaufgabe kostengünstiger
-von einem Privatunternehmen erfüllt werden könnte.
-
-3 Die Beamten sind gegenüber dem Treuhänder vom Amtsgeheimnis
-
-entbunden.
-4 Der Experte lässt bei der Ablieferung seines Berichts im offiziellen
-
-Amtsblatt das Datum der Ablieferung des Berichts veröffentlichen.
-5 Eine umfassende oder bereichsweise Prüfung (Audit) kann ebenfalls
-
-vom Grossen Rat oder mittels einer Volksinitiative gemäss Artikel 65
-der Verfassung angeordnet werden.
-Übergangsbestimmungen
-In dem der Abstimmung folgenden Monat beauftragt der Regierungsrat einen bedeutenden nationalen Treuhänder, der im
-Rahmen einer umfassenden Prüfung (Audit) eine generelle
-Überprüfung aller dem Staat unterstellen öffentlichen Dienste
-durchzuführen hat.
-Art. 175
-Öffentliche
-Stiftungen
-
-145
+3. Abschnitt: Organisation
+Sitzungen ..................................................................................... Art. 86
+Büro ............................................................................................. Art. 87
+Sekretariat .................................................................................... Art. 88
+Beziehung zur Verwaltung .......................................................... Art. 89
+Kommissionen ............................................................................. Art. 90
 
 50
-
-Eine öffentliche Stiftung kann nur auf Grund eines Gesetzes errichtet
-werden.
-
-Ursprünglich 174 A. Angenommen in der Volksabstimmung vom 25. Juni 1995, in Kraft
-seit 25. Juli 1995. Gewährleistungsbeschluss vom 16. Sept. 1996 (BBl 1996 IV 864 Art. 1
-Ziff. 7, I 1301).
 
 131.234
 
 Genf
 
-Art. 176
-Korporationen
+4. Abschnitt: Zuständigkeiten
+Parlamentarisches Verfahren ........................................................Art. 91
+Auswärtige Beziehungen ..............................................................Art. 92
+Interkantonale Verträge ................................................................Art. 93
+Oberaufsicht .................................................................................Art. 94
+Strafverfolgung .............................................................................Art. 95
+Finanzen .......................................................................................Art. 96
+Budgetbeschluss ...........................................................................Art. 97
+Veräusserung von Liegenschaften ................................................Art. 98
+Begnadigung .................................................................................Art. 99
+Amnestie .....................................................................................Art. 100
 
-1 Keine
+2. Kapitel: Staatsrat
+1. Abschnitt: Grundsatz
+Vollziehende Gewalt ..................................................................Art. 101
 
-Korporation oder Ordensverbindung kann sich im Kanton
-niederlassen, ohne die Bewilligung des Grossen Rates, welcher auf
-Begutachtung des Staatsrates entscheidet.
+2. Abschnitt: Zusammensetzung
+Wahl ...........................................................................................Art. 102
+Unvereinbarkeit ..........................................................................Art. 103
+Unabhängigkeit...........................................................................Art. 104
 
-2 Diese Bewilligung ist jederzeit widerruflich.
+3. Abschnitt: Organisation
+Kollegialität und Präsidium ........................................................Art. 105
+Departemente ..............................................................................Art. 106
 
-Art. 177146
-Genfer
-Kantonalbank
+4. Abschnitt: Zuständigkeiten
+Legislaturplanung .......................................................................Art. 107
+Budget und Rechnungslegung ....................................................Art. 108
+Gesetzgebungsverfahren.............................................................Art. 109
+Vernehmlassung .........................................................................Art. 110
+Aussenpolitik ..............................................................................Art. 111
+Sicherheit ....................................................................................Art. 112
+Notstand ......................................................................................Art. 113
+Staatskanzlei ...............................................................................Art. 114
+Ombudsstelle ..............................................................................Art. 115
 
-1 Die Genfer Kantonalbank, welche durch Zusammenschluss der 1816
-
-gegründeten Caisse d’épargne de la République et canton de Genève
-und der 1847 gegründeten Banque hypothécaire du canton de Genève
-geschaffen wurde, ist eine öffentlichrechtliche Aktiengesellschaft.
-2 Das Hauptziel der Genfer Kantonalbank ist die Unterstützung der
-
-wirtschaftlichen Entwicklung des Kantons und der Region.
-3 Der Kanton und die Gemeinden haben die Mehrheit der Aktienstim-
-
-men der Bank.
-4 Das Gesetz und die Statuten regeln die Organisation und die Tätig-
-
-keiten der Bank.
-Art. 178
-Ausländische
-Titel und Orden
-
-1 Ohne besondere Erlaubnis dürfen die Mitglieder des Grossen Rates,
-
-sowie die vom Staate besoldeten Beamten oder Angestellten, von einer
-auswärtigen Regierung weder Titel oder Orden, noch Gehalte oder
-Pensionen annehmen.
-2 Den Mitgliedern des Grossen Rates wird diese Erlaubnis von ihm
-
-selbst, den öffentlichen Angestellten und Beamten vom Staatsrat erteilt.
-Art. 178 A147
-Jagd
-
-1 Die Jagd auf Säugetiere und Vögel ist in allen ihren Ausgestaltungen
-
-auf dem gesamten Gebiet des Kantons Genf verboten.
-2 Auf Stellungnahme einer aus Vertretern der Tier- und Naturschutz-
-
-vereinigungen gebildeten Kommission hin kann der Staatsrat das
-Verbot aufheben, um eine Selektion und einen besseren Gesundheitszustand der Tierwelt sicherzustellen oder um schädliche Arten auszumerzen.
-
-146
-
-Angenommen in der Volksabstimmung vom 6. Juni 1993, in Kraft seit 1. Jan. 1994.
-Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6,
-1993 IV 465).
-147 Angenommen in der Volksabstimmung vom 19. Mai 1974, in Kraft seit 1. Juni 1974.
-Gewährleistungsbeschluss vom 17. Dez. 1976 (BBl 1976 III 1547 Art. 1 Ziff. 6 1021).
-
+3. Kapitel: Richterliche Gewalt
+1. Abschnitt: Grundsätze
+Organisation ...............................................................................Art. 116
+Unabhängigkeit...........................................................................Art. 117
+Öffentlichkeit ..............................................................................Art. 118
 51
 
 131.234
 
 Kantonsverfassungen
 
-Art. 178 B148
-Schutz der
-öffentlichen
-Hygiene und der
-Gesundheit.
-Passivrauchen
+Abweichende Meinungen .......................................................... Art. 119
+Schlichtung ................................................................................ Art. 120
+Budget und Rechnungslegung ................................................... Art. 121
 
-1 Angesichts des öffentlichen Interesses an der Beachtung der öffentli-
+2. Abschnitt: Wahl
+Grundsätze ................................................................................. Art. 122
+Arbeitsrichter ............................................................................. Art. 123
 
-chen Hygiene und am Schutz der Gesundheit wird der Staatsrat beauftragt, Massnahmen zu treffen gegen die Beeinträchtigung der Hygiene
-und der Gesundheit der Bevölkerung, die sich aus der Exposition
-gegenüber dem Tabakrauch ergibt, von der wissenschaftlich erwiesen
-ist, dass sie zu Krankheit, Invalidität und Tod führt.
-2 Zum Schutz der Gesamtbevölkerung ist es verboten, im Innern von
+3. Abschnitt: Verfassungsgerichtshof
+Zuständigkeiten.......................................................................... Art. 124
 
-öffentlichen Anlagen oder in öffentlich zugänglichen geschlossenen
-Räumen zu rauchen, besonders in solchen, für die eine Betriebsbewilligung erforderlich ist.
-3 Dies gilt für:
+4. Abschnitt: Aufsichtsrat der Gerichte
+Grundsätze ................................................................................. Art. 125
+Zusammensetzung ..................................................................... Art. 126
+Stellungnahme ........................................................................... Art. 127
 
-a.
+4. Kapitel: Rechnungshof
+Grundsätze ................................................................................. Art. 128
+Wahl ........................................................................................... Art. 129
+Budget und Rechnungslegung ................................................... Art. 130
+Amtsgeheimnis .......................................................................... Art. 131
 
-alle Gebäude oder öffentlichen Räume des Staates, der Gemeinden sowie aller anderen Institutionen mit öffentlichem
-Charakter;
+5. Titel: Territoriale Organisation und
+auswärtige Beziehungen
+1. Kapitel: Gemeinden
+1. Abschnitt: Allgemeine Bestimmungen
+Status.......................................................................................... Art. 132
+Aufgaben.................................................................................... Art. 133
+Mitwirkung ................................................................................ Art. 134
+Absprache .................................................................................. Art. 135
+Zusammenarbeit unter Gemeinden ............................................ Art. 136
+Aufsicht...................................................................................... Art. 137
 
-b.
+2. Abschnitt: Zusammenschluss, Aufteilung,
+Neueinteilung
+Grundsätze ................................................................................. Art. 138
+Verfahren ................................................................................... Art. 139
 
-alle öffentlich zugänglichen Gebäude oder Räume, namentlich
-solche, die folgenden Zwecken dienen: medizinische Versorgung, Pflege in Spitälern oder anderen Gesundheitseinrichtungen, Kultur, Erholung, Sport, Bildung, Freizeit, Begegnung,
-Ausstellungen;
-
-c.
-
-alle öffentlichen Einrichtungen im Sinne der Gesetzgebung
-über die Gaststätten, den Getränkeausschank und die Beherbergung;
-
-d.
-
-den öffentlichen Verkehr sowie die übrigen gewerbsmässigen
-Personentransporte;
-
-e.
-
-andere öffentlich zugängliche Räume, die das Gesetz vorsieht.
-
-Art. 178 C149
-Gefährliche
-Hunde. Verbote
-und Sicherheitsmassnahmen
-
-1 Um die öffentliche Sicherheit zu gewährleisten, werden Hunde, die
-
-gemäss einer vom Staatsrat aufzustellenden Liste sogenannten Kampfhunderassen angehören oder als gefährlich eingestuft werden, sowie
-Kreuzungen mit solchen Rassen im ganzen Kantonsgebiet verboten.
-2 Dieses Verbot gilt auch für sämtliche anderen Hunde, die zum An-
-
-griff abgerichtet worden sind, ein aggressives oder gefährliches Verhalten an den Tag legen oder von irgendeiner Zuchtlinie stammen,
-deren genetische Eigenschaften Aggressivität oder Gefährlichkeit sind.
-
-148
-
-Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Juli 2008.
-Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 4 1191).
-149 Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Juli 2008.
-Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 4 1191).
-
+3. Abschnitt: Behörden
+Gemeinderat ............................................................................... Art. 140
+Gemeindeexekutive ................................................................... Art. 141
+Unvereinbarkeit ......................................................................... Art. 142
 52
 
 131.234
 
 Genf
 
-3 Grosse Hunde mit einem Körpergewicht von über 25 Kilogramm, die
+4. Abschnitt: Finanzen
+Grundsätze ..................................................................................Art. 143
 
-deswegen potenziell gefährlich sind, müssen gemeldet und angemessen erzogen werden und brauchen eine Haltebewilligung der zuständigen Behörde. Diese wird aufgrund einer Prüfung erteilt, die zum Ziel
-hat, das Verhalten des Tieres und die Fähigkeit des Halters, dieses in
-jeder Situation unter Kontrolle zu halten, zu beurteilen.
-4 Polizeibeamte
+2. Kapitel: Auswärtige Beziehungen
+Grundsätze ..................................................................................Art. 144
+Regionalpolitik ...........................................................................Art. 145
+Internationale Zusammenarbeit ..................................................Art. 146
+Empfang .....................................................................................Art. 147
 
-und Grenzwächter mit entsprechender Ausbildung
-dürfen Hunde der sogenannten Kampfhunderassen einsetzen. Der
-Staatsrat erlässt Regelungen für den Einsatz von Hunden durch Polizeikräfte.
+6. Titel: Öffentliche Aufgaben und Finanzen
+1. Kapitel: Allgemeine Bestimmungen
+Grundsätze ..................................................................................Art. 148
+Sozialziele...................................................................................Art. 149
+Service public .............................................................................Art. 150
+Überprüfung ...............................................................................Art. 151
 
-5 Jede Widerhandlung gegen die Absätze 1 und 2 sowie gegen Artikel
+2. Kapitel: Öffentliche Finanzen
+Grundsätze ..................................................................................Art. 152
+Öffentliches Vermögen ..............................................................Art. 153
+Mittelbeschaffung .......................................................................Art. 154
+Steuern ........................................................................................Art. 155
+Schuldenbremse ..........................................................................Art. 156
 
-182 Absatz 2 kann mit einer Übertretungsstrafe geahndet werden und
-zieht die Beschlagnahme sowie gegebenenfalls die Einschläferung des
-Tieres nach sich. Die zuständige Behörde kann Beschwerden, die
-gegen solche Massnahmen eingereicht werden, die aufschiebende
-Wirkung entziehen; die Massnahmen sind auch anwendbar auf grosse
-Hunde im Sinne von Absatz 3, die nicht Gegenstand einer Haltebewilligung sind.
-6 Der
+3. Kapitel: Öffentliche Aufgaben
+1. Abschnitt: Umwelt
+Grundsätze ..................................................................................Art. 157
+Klima ..........................................................................................Art. 158
+Wasser ........................................................................................Art. 159
+Natur- und Heimatschutz ............................................................Art. 160
+Industrieökologie ........................................................................Art. 161
+Jagd .............................................................................................Art. 162
 
-Vollzug der Bestimmungen dieses Artikels wird einer vom
-Staatsrat bezeichneten Behörde übertragen; diese muss dem Grossen
-Rat jährlich einen Tätigkeitsbericht erstatten.
+2. Abschnitt: Raumplanung
+Grundsätze ..................................................................................Art. 163
+Naherholungsräume ....................................................................Art. 164
+Nachhaltige Quartiere .................................................................Art. 165
+Uferzugang .................................................................................Art. 166
 
-Fünfzehnter Titel: Revisionsverfahren
-Art. 179
-Verfahren
-
-1 Jeder Entwurf einer Abänderung der Verfassung soll vorerst, mit
-
-Einhaltung der für die ordentlichen Gesetze vorgeschriebenen Formen,
-durchberaten und genehmigt werden.
-2 Hierauf ist derselbe der Gutheissung des Generalrats zu unterstellen.
-3 Über Annahme oder Verwerfung entscheidet die absolute Mehrheit
-
-der Stimmenden.
-Art. 180150
-
-150
-
-Aufgehoben in der Volksabstimmung vom 7. März 1993, mit Wirkung seit 27. März 1993.
-Gewährleistungsbeschluss vom 9. Juni 1994 (BBl 1994 III 319 Art. 1 Ziff. 6,
-1993 IV 465).
-
+3. Abschnitt: Energie
+Grundsätze ..................................................................................Art. 167
+Industrielle Betriebe ...................................................................Art. 168
 53
 
 131.234
 
 Kantonsverfassungen
 
-Sechzehnter Titel: Schlussbestimmungen
-Art. 181
-Aufhebungsklausel
+Kernenergie................................................................................ Art. 169
+Untergrund und Erdwärme ........................................................ Art. 170
 
-Aufgehoben sind folgende Verfassungsgesetze:
-a.
+4. Abschnitt: Gesundheit
+Grundsätze ................................................................................. Art. 171
+Förderung der Gesundheit ......................................................... Art. 172
+Gesundheitsberufe ..................................................................... Art. 173
+Öffentliche medizinische Einrichtungen ................................... Art. 174
+Wahlfreiheit ............................................................................... Art. 175
+Schutz vor Passivrauchen .......................................................... Art. 176
+Gefährliche Hunde ..................................................................... Art. 177
 
-über die persönliche Freiheit und die Unverletzlichkeit der
-Wohnung vom 21. März 1849;
+5. Abschnitt: Wohnungswesen
+Grundsätze ................................................................................. Art. 178
+Wohnungsbau ............................................................................ Art. 179
+Zugang zu Wohneigentum ......................................................... Art. 180
+Unterstützung der Gemeinden ................................................... Art. 181
+Weitere Massnahmen................................................................. Art. 182
 
-b.
+6. Abschnitt: Sicherheit
+Grundsatz ................................................................................... Art. 183
+Öffentliche Gewalt..................................................................... Art. 184
 
-betreffend die Errichtung eines allgemeines Spitals vom 26.
-August 1868;
+7. Abschnitt: Wirtschaft
+Grundsätze ................................................................................. Art. 185
+Beschäftigung ............................................................................ Art. 186
+Landwirtschaft ........................................................................... Art. 187
+Konsumentenschutz ................................................................... Art. 188
+Kantonalbank ............................................................................. Art. 189
 
-c.
+8. Abschnitt: Mobilität
+Grundsätze ................................................................................. Art. 190
+Öffentlicher Verkehr .................................................................. Art. 191
+Infrastruktur ............................................................................... Art. 192
 
-über das fakultative Referendum vom 26. April 1879;
-
-d.
-
-betreffend die Einführung gewerblicher Schiedsgerichte vom
-4. Oktober 1882;
-
-e.
-
-betreffend die Einführung des fakultativen Referendums in
-Gemeindeangelegenheiten vom 12. Januar 1895;
-
-f.
-
-betreffend die Abänderung der Organisation der öffentlichen
-Armenunterstützung vom 29. Oktober 1898;
-
-g.
-
-betreffend Inkompatibilitäten vom 31. März 1901;
-
-h.
-
-über die Aufhebung und Ersetzung des Verfassungsgesetzes
-vom 6. Juni 1891 über das Recht der Initiative vom 17. Juni
-1905;
-
-i.
-
-betreffend die Abschaffung des Kulturbudgets vom 15. Juni
-1907;
-
-j.
-
-die Unvereinbarkeit der Stellung eines Staatsrates und eines
-Richters (mit Ausnahme eines Richters am Kassationshof, eines Ersatzrichters, Gerichtsbeisitzers und eines Mitgliedes des
-Gewerbegerichts) mit dem Mandate eines Abgeordneten in den
-Grossen Rat und der Aufhebung des Art. 69 der Verfassung
-vom 24. Mai 1847, vom 13. März 1926;
-
-k.
-
-betreffend Aufhebung des Verfassungsgesetzes über das obligatorische Finanzreferendum vom 9. März 1927 und Ersetzung
-durch neue Bestimmungen, vom 21. Februar 1931;
-
-l.
-
-über die Aufhebung des Verfassungsgesetzes vom 13. September 1919 über die Volkswahl der Abgeordneten in den
-Ständerat und Ersetzung durch neue Bestimmungen, vom 9.
-Mai 1931.
-
-Art. 182151
-Übergangsbestimmungen
-
-151
+9. Abschnitt: Lehre und Forschung
+Grundsätze ................................................................................. Art. 193
+Obligatorische Bildung .............................................................. Art. 194
+Zugang zu Bildung .................................................................... Art. 195
+Hochschulunterricht ................................................................... Art. 196
+Forschung .................................................................................. Art. 197
 
 54
 
-1 Die Aufhebung von Artikel 156 Absatz 2 tritt erst in Kraft, wenn das
-
-Ausführungsgesetz zu Artikel 125 A angenommen ist, welches die
-
-Angenommen in der Volksabstimmung vom 13. Juni 1999, in Kraft seit 3. Juli 1999.
-Gewährleistungsbeschluss vom 14. Juni 2000 (BBl 2000 3643 Art. 1 Ziff. 8, 1107).
+131.234
 
 Genf
 
-131.234
-Beziehungen zwischen dem Kanton und der Stadt Genf bezüglich der
-Delegation von beschränkten Polizeibefugnissen an die Stadt regelt.
-2 Die in Artikel 160 F bezeichneten Gesetzesänderungen, die zwischen
+Weiterbildung .............................................................................Art. 198
+Privatunterricht ...........................................................................Art. 199
 
-der dem Artikel 160 F zugrunde liegenden Einreichung der Initiative
-und dem Inkrafttreten dieses Artikels angenommen worden sind, sind
-innerhalb von vier Monaten nach der Annahme der Initiative dem
-obligatorischen Referendum zu unterstellen. Andernfalls werden sie
-von Rechts wegen ungültig.152
-3 Führt die in Absatz 2 vorgesehene Volksabstimmung zu einer Ungül-
+10. Abschnitt: Betreuung im Vorschulalter und
+schulergänzende Betreuung
+Betreuung im Vorschulalter .......................................................Art. 200
+Organisation ...............................................................................Art. 201
+Finanzierung ...............................................................................Art. 202
+Partnerschaft ...............................................................................Art. 203
+Schulergänzende Betreuung .......................................................Art. 204
 
-tigkeit der Gesetzesänderung, so tritt sie am Abstimmungsdatum in
-Kraft. Sie findet auf die hängigen Verfahren vor den Verwaltungsbehörden Anwendung sowie auf die noch nicht in Kraft getretenen
-Verfügungen, namentlich auf solche in Beschwerdesachen. Gleiches
-gilt für den Fall der Ungültigkeit einer Gesetzesänderung von Rechts
-wegen.153
-4 Das Verbot gefährlicher Hunde im Sinne von Artikel 178 C Absät-
+11. Abschnitt: Gesellschaftlicher Zusammenhalt
+Familie ........................................................................................Art. 205
+Solidarität zwischen den Generationen ......................................Art. 206
+Jugend .........................................................................................Art. 207
+Ältere Personen ..........................................................................Art. 208
+Behinderte...................................................................................Art. 209
+Ausländische Bevölkerung .........................................................Art. 210
+Vereine und Freiwilligenarbeit ...................................................Art. 211
 
-ze 1 und 2 gilt nicht für Tiere, die sich schon vor dessen Annahme
-durch das Volk rechtmässig im Kantonsgebiet befunden haben. Nach
-dem Inkrafttreten des Verbots müssen die Halter von Hunden im Sinne
-der Absätze 1–3 diese Tiere jedoch der zuständigen Behörde melden
-und innerhalb eines Jahres eine Haltebewilligung im Sinne von Absatz 3 erlangen. Überdies müssen Hunde nach den Absätzen 1 und 2
-an der Leine geführt und mit einem Maulkorb versehen werden, wenn
-sie nicht eingesperrt sind, und müssen kastriert oder sterilisiert werden,
-damit sie sich nicht fortpflanzen können.154
-5 Artikel 106 Absatz 1 Buchstabe c gilt erstmals für die erste Er-
+12. Abschnitt: Sozialwesen
+Grundsätze ..................................................................................Art. 212
+Sozialhilfe ...................................................................................Art. 213
+Hospice général ..........................................................................Art. 214
+Finanzierung ...............................................................................Art. 215
 
-neuerungswahl des Staatsrates, die auf die Annahme dieses Artikels
-folgt.155
-6 Die Übergangsbestimmungen im Gesetz vom 9. Oktober 2009 über
+13. Abschnitt: Kultur, kulturelles Erbe und Freizeit
+Kunst und Kultur ........................................................................Art. 216
+Kulturelles Erbe ..........................................................................Art. 217
+Kirchengebäude ..........................................................................Art. 218
+Freizeit und Sport .......................................................................Art. 219
+Information .................................................................................Art. 220
 
-die Gerichtsorganisation, welche die richterlichen Behörden betreffen,
-können, in dem zu diesem Zeitpunkt gültigen Wortlaut, vorsehen, dass
-Magistratspersonen der richterlichen Gewalt, in Abweichung vom
-verfassungsmässigen Grundsatz der Wahl durch den Generalrat, vom
-Grossen Rat gewählt werden oder rechtmässig in ihrem Amt verbleiben oder einer anderen richterlichen Behörde zugewiesen werden
-können.156
-152
-153
-154
-155
-156
+4. Kapitel: Aufsichtsorgane
+Interne Kontrolle und Revision ..................................................Art. 221
+Externe Kontrolle und Revision .................................................Art. 222
+Amtsgeheimnis ...........................................................................Art. 223
 
-Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 20. Jan. 2007.
-Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 4 5961).
-Angenommen in der Volksabstimmung vom 24. Sept. 2006, in Kraft seit 20. Jan. 2007.
-Gewährleistungsbeschluss vom 10. Dez. 2009 (BBl 2009 9137 Art. 1 Ziff. 4 5961).
-Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Juli 2008.
-Gewährleistungsbeschluss vom 28. Mai 2009 (BBl 2009 4801 Art. 1 Ziff. 4 1191).
-Angenommen in der Volksabstimmung vom 8. Febr. 2009, in Kraft seit 1. Jan. 2010.
-Gewährleistungsbeschluss vom 8. Juni 2010 (BBl 2010 4365 Art. 1 Ziff. 6 2153).
-Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011.
-Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 9 4467).
-
+6. Titel: Schluss- und Übergangsbestimmungen
+1. Kapitel: Allgemeine Bestimmungen
+Inkrafttreten ................................................................................Art. 224
+Aufhebung bisherigen Rechts.....................................................Art. 225
 55
 
 131.234
 
 Kantonsverfassungen
 
-Verfassungsgesetz vom 4. Mai 2007
-zur Änderung der Verfassung der Republik und des Kantons
-Genf (Eine neue Verfassung für Genf) (A 2 01)157
+Ausführungsgesetzgebung ......................................................... Art. 226
+Behörden .................................................................................... Art. 227
 
-Einziger Artikel
-Die Verfassung der Republik und des Kantons Genf vom 24. Mai 1847
-wird durch das Verfassungsgesetz «Eine neue Verfassung für Genf»
-wie folgt ergänzt:
-Art. 1
-Totalrevision
-
-Die Verfassung der Republik und des Kantons Genf vom 24. Mai 1847
-wird einer Totalrevision unterzogen.
-Art. 2
-
-Verfassungsrat
-
-Die Totalrevision wird von einem Verfassungsrat vorbereitet, der
-spätestens ein Jahr nach Inkrafttreten dieses Verfassungsgesetzes
-gewählt wird.
-Art. 3
-
-Verfahren
-
-Spätestens vier Jahre nach seiner Wahl unterbreitet der Verfassungsrat
-dem Generalrat einen Entwurf einer neuen Verfassung. Wird die
-Zustimmung verweigert, so ist die Totalrevision gescheitert.
-Art. 4
-
-Wahl
-
-157
+2. Kapitel: Besondere Bestimmungen
+Übergangsbestimmung zu Art. 48 Abs. 4
+(Stimmberechtigung) ................................................................. Art. 228
+Übergangsbestimmung zu Art. 56–64 und 71–76
+(Volksinitiativen) ....................................................................... Art. 229
+Übergangsbestimmung zu Art. 65–70 und 77–79
+(Referenden) .............................................................................. Art. 230
+Übergangsbestimmung zu Art. 56 Abs. 1, 57 Abs. 1, 67
+Abs. 1, 71 Abs. 1 und 77 Abs. 1 ................................................ Art. 231
+Übergangsbestimmung zu Art. 81 Abs. 2 und 102 Abs. 2
+(Zeitpunkt der kantonalen Wahlen) ........................................... Art. 232
+Übergangsbestimmung zu Art. 82
+(Stellvertretung) ......................................................................... Art. 233
+Übergangsbestimmung zu Art. 126
+(Ernennung des Aufsichtsrats der Gerichte) .............................. Art. 234
+Übergangsbestimmung zu Art. 138 und 139
+(Zusammenschluss von Gemeinden) ......................................... Art. 235
+Übergangsbestimmung zu Art. 200–203
+(Betreuung im Vorschulalter) .................................................... Art. 236
+Öffentlichkeit der Verhandlungen des Verfassungsrats ............ Art. 237
 
 56
-
-Für die Wahl des Verfassungsrates gelten die Vorschriften für die
-Wahl des Grossen Rates, unter Vorbehalt der nachfolgenden Bestimmungen:
-a.
-
-Der Verfassungsrat setzt sich aus 80 Mitgliedern zusammen.
-
-b.
-
-Das Quorum beträgt 3 Prozent.
-
-c.
-
-Listenverbindungen sind ausgeschlossen.
-
-d.
-
-Die Bestimmungen über die Unvereinbarkeiten und die Amtsdauer finden keine Anwendung.
-
-e.
-
-Die Amtsdauer beginnt mit der konstitutiven Sitzung und endet mit der Annahme der neuen Verfassung oder mit dem
-Scheitern der Totalrevision.
-
-Angenommen in der Volksabstimmung vom 24. Febr. 2008, in Kraft seit 1. Juli 2008.
-Gewährleistungsbeschluss vom 2. März 2011 (BBl 2011 2927 Art. 1 Ziff. 4, 2010 7945).
-
-131.234
-
-Genf
-
-Art. 5
-Konstituierende
-Sitzung,
-Geschäftsreglement
-
-1 Der Staatsrat beruft die Mitglieder des Verfassungsrates zur konstitu-
-
-ierenden Sitzung ein; diese wird durch das jüngste Mitglied des Verfassungsrates präsidiert.
-2 Der Verfassungsrat konstituiert sich selber und erlässt ein Geschäfts-
-
-reglement. Er organisiert sich in Form von Kommissionen; eine davon
-ist die Redaktionskommission.
-Art. 6
-Funktionieren
-
-1 Der Verfassungsrat verfügt über ein Generalsekretariat, welches für
-
-die notwendige Unterstützung der Arbeiten sorgt. Das Generalsekretariat setzt sich aus einem Generalsekretär oder einer Generalsekretärin,
-einem juristischen Sekretär oder einer juristischen Sekretärin sowie
-dem Sekretariatspersonal zusammen.
-2 Der Verfassungsrat stellt den Beizug von Sachverständigen sicher.
-3 Der Grosse Rat spricht jährlich im Rahmen des Staatsbudgets die
-
-notwendigen Mittel für das Funktionieren des Verfassungsrates.
-4 Die Mitglieder des Verfassungsrates erhalten die gleichen Entschädi-
-
-gungen wie die Mitglieder des Grossen Rates.
-Art. 7
-Beziehungen zur
-Öffentlichkeit
-
-1 Der Verfassungsrat hört die für Genf repräsentativen Bevölkerungs-
-
-schichten und Gruppierungen an.
-2 Die Sitzungen des Verfassungsrates sind öffentlich. Die Kommissi-
-
-onssitzungen und deren Protokolle sind nicht öffentlich.
-3 Der Verfassungsrat orientiert die Öffentlichkeit regelmässig über das
-
-Ergebnis der Arbeiten.
-Art. 8
-Beziehungen zu
-den Behörden
-
-1 Der Verfassungsrat hat ein Einsichtsrecht in alle für seine Arbeit
-
-notwendigen Dokumente.
-2 Er kann Mitglieder kantonaler und kommunaler Behörden, Magist-
-
-ratspersonen der richterlichen Gewalt und des Rechnungshofes sowie
-die Beamten des Staates und der Gemeinden anhören und von ihnen
-Berichte zu einzelnen Punkten verlangen.
-3 Er informiert regelmässig den Staatsrat sowie den Grossen Rat über
-
-den Fortschritt der Arbeiten.
-
-57
-
-131.234
-
-Kantonsverfassungen
-
-Art. 9
-Stellung des
-Staatsrats
-
-1 Die Mitglieder des Staatsrates können nicht Mitglieder des Verfas-
-
-sungsrates sein.
-2 Sie können an den Sitzungen mit beratender Stimme teilnehmen und
-
-verfügen über ein Antragsrecht.
-Art. 10
-Bestimmungen
-der genferischen
-Verfassung
-
-Die Bestimmungen der Verfassung der Republik und des Kantons
-Genf zur Totalrevision der Verfassung finden während der Amtsdauer
-des Verfassungsrates keine Anwendung.
-
-Inkrafttreten
-
-1 Das vorliegende Verfassungsgesetz wird dem Generalrat unterbreitet.
-
-Art. 11
-2 Es tritt am Folgetag seiner Veröffentlichung im offiziellen Amtsblatt
-
-in Kraft.
-3 Es tritt mit dem Inkrafttreten der neuen Verfassung oder bei einem
-
-Scheitern der Totalrevision ausser Kraft.
-
-58
-
-131.234
-
-Genf
-
-Sachregister
-Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
-
-Abfälle
-– Behandlung durch die SIG 1583
-– Bewirtschaftung 160 D5
-Abstimmung
-– Ausländerstimmrecht 42
-– elektronische Stimmabgabe 48
-– Entzug des Stimmrechts 43
-– in der Gemeinde Wahlberechtigte 145,
-148
-– Rechtsausübung, Generalrat 46–52
-– Stimmrecht 41
-– Volksabstimmungen s. Referendum
-– Wahlen s. Wahlen
-Abwasser, Beseitigung durch das SIG 1583
-Alter
-– Bedingung für die Ausübung der politischen Rechte 41
-– Wählbarkeit in den Grossen Rat72
-– Wählbarkeit in den Staatsrat 104
-Amnestie
-– Kompetenz des Grossen Rats 79
-Amt, öffentliches
-– Amtsantritt 49
-– Amtseid des Staatsrats 110
-– Amtsdauer
-– Grosser Rat 71
-– Staatsrat 102
-– Gerichtspersonen 132
-– Gemeinderäte 147
-– Unvereinbarkeiten s. Unvereinbarkeiten
-– Wählbarkeit s. Wählbarkeit
-Anleihen
-– Kompetenz des Grossen Rats 80, 81
-– Unterscheidung zwischen Einnahme und
-Anleihe 96
-– Referendum gegen finanzielle Sanierungsmassnahmen 54 B
-– Unterscheidung zwischen Finanzierung
-und Anleihe 97
-Anstalten
-– der Industriellen Betriebe Genf 158
-– der öffentlichen Fürsorge 168–170 B
-
-– der öffentlichen medizinischen Einrichtungen 171–173
-– der öffentlichen Verkehrsbetriebe 160 C
-– für öffentlichen Unterricht 161–163
-Arbeitsgericht
-– Allgemeines 139, 140
-– Aufhebung des Gesetzes betreffend die
-Einführung gewerblicher Schiedsgerichte
-181d
-Aufsicht
-– durch den Aufsichtsrate über die Gerichte
-– Justizbeamte135
-– durch den Grossen Rat
-– Industrielle Betriebe von Genf (SIG)
-160
-– Kantonsverwaltung 82
-– Rechnungshof 141
-– durch den Staatsrat
-– Industrielle Betriebe von Genf (SIG)
-158, 158 A, 160
-– Gemeinderat 63
-– Gerichte 124
-– untergeordnete Behörden 122
-– öffentliche Fürsorge 168
-– öffentliche medizinische Einrichtungen
-1713
-– öffentlicher Verkehr 160 C
-Ausgaben
-– Ausgaben der Stadt Genf 157
-– Gemeindereferendum gegen neue Ausgaben 60
-– Haushaltsführung 174 A
-– Kantonsreferendum gegen das jährliche
-Gesetz über die Ausgaben und Einnahmen
-54
-– Kompetenz des Grossen Rats 80
-– Kultus, keine staatliche Unterstütung 164
-– neue Ausgaben 96, 97
-– Vorlage des Voranschlags durch den
-Staatsrat 117
-Ausländer
-– Bewilligungspflicht für Lehrer 10
-– politische Rechte auf Gemeindeebene 42
-– politische Rechte der Niedergelassenen
-43b
-– Wählbarkeit als Arbeitsrichter 140
-
-59
-
-131.234
-
-Beamte
-– ausländische Titel und Orden 178
-– Aufsicht 122
-– Ernennung und Abberufung 120
-– Organisation der Departemente, Zahl und
-Obliegenheiten der Angestellten 119
-– Unvereinbarkeiten mit den Gerichtsbehörden 133
-– Zusammenfallende Besoldungen 121
-Begnadigung
-– Kompetenz des Grossen Rats 77
-Begründung
-– bei der Ablehnung einer Motion durch den
-Staatsrat 92
-Budget
-– Abschaffung des Kulturbudgets 181i
-– Beiträge des Staates an die öffentlichen
-Verkehrsbetriebe 160 C
-– Budgetbeschluss durch den Grossen Rat
-81
-– Budget- und Rechnungsvorlage durch den
-Staatsrat 117
-– Finanzierung der öffentlichen Fürsorge
-170 A
-– Finanzierung der öffentlichen medizinischen Einrichtungen 173
-– Genehmigungskompetenzen für Budget
-und Ausgaben 160
-– Neue Ausgaben 96, 97
-Bürger
-– Ausübung der Souveränität 1
-– Ausübung des Stimmrechts 46–52
-– Entzug der politischen Rechte 43
-– Gleichheit vor dem Gesetz 2
-– Gleichheit zwischen Mann und Frau 2 A
-– Niederlassungsfreiheit 9
-– Politische Rechte 41
-Cheneviers 158 B1
-Dekrete, Verordnungen s. Gesetze
-Departemente
-– des Staatsrats, Organisation 119
-Eidgenossenschaft
-– Abstimmung bei Änderungen der Bundesverfassung 47
-– Beziehungen zur Eidgenossenschaft 128
-– Kanton als Kanton der - 1
-– Wahl der Abgeordneten des Staats Genf
-im Ständerat 51
-
-60
-
-Kantonsverfassungen
-
-Eigentum
-– Eigentumsübertragung durch die
-Gemeinde 166
-– Garantie 6
-Elektronische Stimmabgabe 48
-Energie 158, 160 E
-Enteignung 6
-Entschädigung
-– bei Enteignung (zwangsweise Abtretung) 6
-Familie 2 B
-Fürsorge, öffentlichen Armenunterstützung
-– Allgemeines 168–170 B
-– Aufhebung der Organisation der öffentlichen Armenunterstützung von 1898 181f
-Gas 158
-Gemeinden
-– Amtsantritt 49
-– Begrenzte Polizeigewalt 125 A3
-– Beziehung zwischen den Gemeinden und
-den Kirchen 164
-– Dividenden der Genfer Kantonalbank 177
-– Gemeindeorganisation
-– Gemeinden und Behörden 144–53
-– Stadt Genf 154–160
-– Öffentlicher Unterricht 162
-Generalrat
-– Allgemeines 46–52
-Gerichte
-– Allgemeines 130–135
-– Aufsicht 124
-– Ausländische Titel und Orden 178
-– verfassungsmässiger Richter,
-Gerichtsstand 5
-Gesetze
-– Aufhebung von Verfassungsgesetzen 181
-– Ausarbeitung der Gesetze 93
-– Ergänzungswahlen 49
-– Gemeindeinitiative 68 A–68 E
-– Gemeindereferendum 59–63
-– Gesetzgebungskommission 88
-– Gesetzgebungsprozess im Grossen Rat
-85–100
-– Gleichheit vor dem Gesetz loi 2
-– Initiative der Mitglieder des Grossen Rats
-89
-– Initiative der Mitglieder des Staatsrats 90
-
-131.234
-
-Genf
-
-– Kantonsinitiative 64–68
-– Kantonsreferendum 53–58
-– Polizeiverordnungen 125
-– Promulgation und Ausführung der Gesetze
-116
-– Volksabstimmungen 48
-Gesundheit und Hygiene 178 B
-Gewalten, Behörden
-– Amtseid des Staatsrats 110
-– Aufsicht s. Aufsicht
-– Ausübung der Souveränität 1
-– Behörden
-– Gerichtsbehörden 130–140
-– Grosser Rat 70–100
-– Staatsrat 101–129
-– Gemeindebehörden 144–153
-– Gewaltentrennung s. Gewaltentrennung
-– Stadt Genf 154–160
-– Verwaltungsbehörden
-– Aufteilung in Departemente 118
-– Beamte s. Beamte
-– Direktionen, interne Aufsicht der Behörden 122
-– Organisation 119
-– Staatskanzlei 118
-Gewaltentrennung
-– Anwesenheitsrecht der Mitglieder der
-administrativen Räte, der Gemeindepräsidenten und Adjunkte bei den Sitzungen
-des Gemeinderats 151
-– Anwesenheitsrecht des Staatsrats bei den
-Sitzungen des Grossen Rats 90
-– Aufsicht s. Aufsicht
-– Stadt Genf 155
-– Unvereinbarkeiten zwischen den Gewalten
-– Gerichtsgewalt und Gesetzgebungsgewalt, Vollziehungsgewalt 130
-– Grosser Rat und öffentliche Ämter 74
-– Grosser Rat und Vollziehungsgewalt,
-Gerichtsgewalt 74
-– Staatsrat und besoldete öffentliche Ämter 106
-Gewerbefreiheit 9
-Gleichheit
-– Gleichheit vor dem Gesetz 2
-– Gleichheit zwischen Mann und Frau 2 A
-Grosser Rat
-– Allgemeines 70–100
-– Sitzungen und Beratungsweise 85–100
-– Zusammensetzung und Wahl 70–76
-– Zuständigkeiten 77–84
-– Amtsantritt des Grossen Rats 49
-
-– Amtseid des Staatsrats, Anwesenheit des
-Grossen Rats 110
-– Aufsicht s. Aufsicht
-– ausländische Titel und Orden 178
-– ausserordentlicher Aktivdienst, Rechenschaftsbericht zu Handen des Grossen
-Rats 127
-– Begutachtung des Staatsrats bei den
-auswärtigen Beziehungen 128
-– Bewilligung für Korporationen oder
-Ordensverbindungen 176
-– Gewaltentrennung s. Gewaltentrennung
-– Organisation der Departemente, Genehmigung des Grossen Rats 119
-– Rechenschaftsbericht des Staatsrats 117
-Haft s. Persönliche Freiheit 12, 38, 39
-Haushaltsführung 174 A
-Hunde, gefährliche 178 C, 1822
-Hygiene und Gesundheit 178 B
-Industrielle Betriebe Genf (SIG) 158–160
-Initiative
-– Aufhebung des Verfassungsgesetzes über
-das Recht der Initiative 181h
-– der Mitglieder des Grossen Rats 89
-– der Mitglieder des Staatsrats 90
-– Ergänzungswahlen 49
-– Gemeindeinitiative 68 A–68 F
-– kantonale 64–68
-– Verfassungsrevision 179
-Jagd
-– Verbot und Ausnahme 178 A
-Kanton
-– Souveränität 1
-– Bürger s. Bürger
-– Kantonsverfassung s. Verfassung
-Kirche
-– Allgemeines 164–167
-– Abschaffung des Kulturbudgets, Schlussbestimmungen 181i
-– Niederlassung von Korporationen oder
-Ordensverbindungen 176
-– Religionsunterricht 163
-Kommissionen
-– Begnadigungskommission 77
-– Geschäftsprüfungskommission des Grossen Rats 80
-– Gesetzgebungskommission 88
-– Kommission des Grossen Rats zur Prüfung der Staatsverwaltung 82
-
-61
-
-131.234
-– Kommissionen bei der Ausarbeitung der
-Gesetze 93
-– Verwaltungskommission der kantonalen
-Sozialhilfeinstitution 1701
-– Verwaltungskommission der öffentlichen
-medizinischen Einrichtungen 1731
-– Kommissionen des Staatsrats 123
-– zentrale Wahlkommission 48
-Konkordate, Verträge
-– Kompetenz des Grossen Rats 99
-Korporationen,Ordensverbindungen 176
-Legislaturperiode s. öffentliches Amt
-Leistungsvertrag
-– Öffentlicher Verkehr 160 C
-Liegenschaften, Veräusserung 80 A
-Medizinische Versorgung 171–173
-Mehrheit (Majorzwahlsystem)
-– Annahme eines Gesetzes durch das Volk
-– Gemeindereferendum 62
-– Kantonsreferendum 58
-– Prinzip 68
-– Verfassungsrevision 179, 1–11 Verfassungsgesetz
-– Wahl der Abgeordneten des Staats Genf
-im Ständerat 51
-– Wahl der administrativen Räte, die Gemeindepräsidenten und die Adjunkte 152
-– Wahl der Kandidaten im Majorzwahlsystem 50
-– Wahl der Magistraten der Gerichtsgewalt
-132
-– Wahl des Arbeitsgerichts 140
-– Wahl des Gemeinderats 148
-– Wahl des Staatsrats 102
-Militär
-– obligatorischer Militärdienst 45
-– Verfügung über die Waffengewalt 126
-Niederlassung
-– Bedingung für das Stimmrecht
-– in der Gemeinde 145, 148
-– kantonal 40, 48
-– Niederlassungsfreiheit 9
-– Verpflichtung zum Militärdienst 45
-– von Ordensverbindungen 176
-Öffentlichkeit
-– Sitzungen des Gemeinderats 150
-– Sitzungen des Grossen Rats 98
-
-62
-
-Kantonsverfassungen
-
-Organisation
-– der Industriellen Betriebe von Genf (SIG)
-159
-Passivrauchen 178 B
-Petition, Recht 11
-Polizei
-– Ausübung der Polizeigewalt 125 A
-– Polizeiverordnungen 125
-Pressefreiheit 8
-Promulgation
-– Veröffentlichung, Referendumsfrist 53
-Publikation
-– der Staatsrechnung 80
-– des Budgets 54
-– Promulgation von Gesetzen 53, 116
-– Referendumsfrist, Genehmigung von
-Gemeinderatsbeschlüssen 63
-– Vorschläge ohne Beteiligung des Staatsrats 93
-Rechenschaftsbericht
-– Budget- und Rechnungsvorlage an den
-Grossen Rat durch den Staatsrat 117
-– des Staatsrats
-– Staatsrechnung, Prüfung durch den
-Grossen Rat 80
-– Staatsverwaltung, Prüfung durch den
-Grossen Rat 82
-– Rechnungshof 141
-Rechnungshof 47, 49, 74, 141
-Rechte
-– der Gemeindebeamten 151
-– des Staatsrats, zur Anwesenheit bei den
-Sitzungen des Grossen Rats 90
-– Gewaltentrennung s. Gewalten
-– Öffentlichkeit der Debatten 98, 150
-– politische
-– obligatorische Volksentscheide 47, 179
-– Referendum, Initiative s. Referendum,
-Initiative
-– Stimm- und Bürgerrechte 40–45
-– Wahl des Grossen Rats 47, 49, 70
-– Wahl des Staatsrats 47, 102
-– Wahl des Ständerats 51
-– Wählbarkeit s. Wählbarkeit
-– verfassungsmässige
-– Eigentumsgarantie 6
-– Gleichheit vor dem Gesetz 2
-
-Genf
-
-– Gleichheit zwischen Mann und Frau
-2A
-– Konfiszierung von Vermögen 7
-– Kultusfreiheit 164
-– Niederlassungsfreiheit 9
-– Persönliche Freiheit 3, 12, 13, 38, 39
-– Petitionsrecht 11
-– Pressefreiheit 8
-– Recht auf Wohnung 10 B
-– Tagesbetreuung 10 A
-– Unschuldsvermutung 4
-– Unterrichtsfreiheit 10
-– Unverletzlichkeit der Wohnung 13
-– Verbot von Ausnahmegerichten 131
-– verfassungsmässiger Richter 5
-– Wahl des Verkehrsmittels 160 A
-Rechtsprechung
-– Arbeitsgericht 139, 140
-Referendum
-– Annahme eines Referendumsbegehrens 49
-– Aufhebung des Verfassungsgesetzes
-betreffend die Einführung des fakultativen
-Referendums in Gemeindeangelegenheiten 181e
-– Aufhebung des Verfassungsgesetzes über
-das fakultative Referendum 181c
-– Aufhebung des Verfassungsgesetzes über
-das obligatorische Finanzreferendum 181k
-– Dringlichkeitsklausel 95
-– Finanzreferendum 54, 60
-– finanzielle Sanierungsmassnahmen 53 B
-– Gemeindereferendum 59–63
-– Kantonsreferendum 53–58
-– Verfassung 47, 49
-Religion
-– Allgemeines 164–167
-– Korporationen und Ordensverbindungen
-176
-– Religionsunterricht 163
-Revision
-– der Bundesverfassung 47
-– der Kantonsverfassung
-– neue Verfassung 1–11 Verfassungsgesetz
-– Prinzip 47
-– Verfahren 179
-Richter
-– Allgemeines s. Gerichte
-– verfassungsmässiger Richter,
-Gerichtsstand 5
-Sanierungsmassnahmen, finanzielle 53 B
-Schule s. Unterricht
-
-131.234
-
-Sitzungen und Beratungsweise
-– der Gemeinderäte 150, 151
-– des Grossen Rats, Allgemeines 85–100
-– Recht der Staatsräte, sich an den Verhandlungen des Grossen Rats zu beteiligen 90
-Staat
-– Allgemeines
-– Genfer Kantonalbank 177
-– Kirchen und Staat 164–67, 176
-– öffentliche Fürsorge 168–170 B
-– öffentliche Stiftungen 175
-– öffentlicher Unterricht 161–163
-– Souveränität 1
-– Aufsicht durch den Staat s. Aufsicht
-– Gewalten, Behörden s. Gewalten
-– Staatsrechnung
-– Annahme durch den Grossen Rat 80
-– Vorlage durch den Staatsrat 117
-– Staatssteuern
-– Abstimmung durch den Grossen Rat 80
-– Dringlichkeit in Finanzsachen 95
-– Referendum gegen ein Steuergesetz
-542a
-Staatskanzlei
-– Allgemeines 118
-– Erwahrung der Abstimmungsresultate 48
-– Unterbreitung einer Initiative 65, 67
-Staatsrat
-– Wahl durch das Volk, Verfahren 47–49
-– Organisation und Zuständigkeiten 114–
-129
-– Amtseid 110
-– Aufsicht der Industrielle Betriebe von
-Genf (SIG) 158, 158 A, 160
-– ausländische Titel und Orden 178
-– Bewilligung für Unterricht durch Ausländer 10
-– Gutachten zur Bewilligung einer Korporation oder Ordensverbindung 176
-– Kompetenzen bei der Erarbeitung von
-Erlassen 92–96
-– Kompetenzen bei einem Gemeindereferendum 61–63
-– Leitung und Aufsicht der öffentlichen
-Fürsorge 168
-– Leitung und Aufsicht der öffentlichen
-medizinischen Einrichtungen 1713,
-1731
-– Rechte der Staatsräte 90
-– Verfahren beim Referendum 58
-– Zusammensetzung und Wahl 101–113
-Ständerat
-– Wahl 51
-– Aufhebung des Verfassungsgesetzes über
-die Volkswahl der Abgeordneten 181l
-
-63
-
-131.234
-
-Steuern
-– Abstimmung durch den Grossen Rat 80
-– Dringlichkeit in Finanzsachen 95
-– Kirchensteuer (freiwillig) 164
-– obligatorisches Referendum gegen ein
-Steuergesetz 53 A
-– Referendum gegen ein Steuergesetz 542a
-Strafsachen
-– ständige Gerichte 131
-– strafrechtlichen Massnahmen gegen
-Kinder und Jugendliche 39e
-Stromversorgung 158
-Tagesbetreuung 10 A
-Telekommunikation
-– Leistungen der Industriellen Betriebe von
-Genf (SIG) 1583
-Truppen Verfügung 126
-Umwelt
-– öffentlicher Verkehr 160 C
-– Umweltschutz 160 D
-Unterricht, öffentlicher
-– Allgemeines 161–163
-– Unterrichtsfreiheit 10
-Unvereinbarkeiten
-– Administrativer Rat (der Stadt Genf)
-– besoldetes öffentliches Amt, besoldete
-Anstellung, Erwerbstätigkeit 155
-– Aufhebung des Verfassungsgesetzes über
-Unvereinbarkeiten 181g
-– Gerichtsgewalt
-– jegliche bezahlte Tätigkeit 133
-– Grosser Rat
-– öffentliches Amt 74
-– Mitglied der Gerichtsbehörden oder des
-Rechnungshofs 74
-– Staatsrat
-– auswärtige Orden und Pensionen 107
-– besoldetes öffentliches Amt, besoldete
-Anstellung, Erwerbstätigkeit, Nationalund Ständeräte 106, 182
-Verantwortlichekeit
-– des Staatsrats 129
-Verfassung
-– neue Verfassung 1–11 Verfassungsgesetz
-– Verfassungsrevision 179
-– Volksentscheide zur Kantonsverfassung
-und der Bundesverfassung 47
-
-64
-
-Kantonsverfassungen
-
-Verfassungsrat 1–11 Verfassungsgesetz
-Verhaftung
-– Allgemeines 12, 13, 38, 39
-– Schlussbestimmungen, Aufhebung des
-Verfassungsgesetzes über die persönliche
-Freiheit und die Unverletzlichkeit der
-Wohnung 181a
-Verhältnismässige Vertretung
-– Wahl des Gemeinderats 148
-– Wahl des Grossen Rats 70
-Verkehr
-– Freiheit der Wahl des Verkehrsmittels
-160 A
-– öffentlicher Verkehr 160 C
-– Privatverkehr 160 B
-Verträge, Konkordate
-– Kompetenz des Grossen Rats 99
-Verwaltung
-– Aufsicht s. Aufsicht
-– Beamte, Angestellte
-s. Beamte
-– Rechenschaftsbericht zu Handen des
-Grossen Rats 82
-– Verwaltungsbehörden s. Gewalten
-– der richterlichen Gewalt 130–140
-– Allgemeines 130–135
-– Arbeitsgericht 139, 140
-– Aufsicht der Gerichte 124
-– Stille Wahl der Magistratspersonen der
-Gerichtsgewalt und des Arbeitsgerichts
-50
-– Titel und Orden 178
-– Unvereinbarkeiten zwischen dem Grossen Rat und den Gerichtsbehörden 74
-– Vollzug der Gesetze 116
-– Verwaltung der kantonalen Sozialhilfeinstitution 170
-– Verwaltung der öffentlichen medizinischen Einrichtungen 1731
-– Verwaltungsorganisation 174A
-Verwandtschaft
-– Unvereinbarkeiten 105
-Volk
-– Annahme durch das Volk, Wahlen
-– Allgemeines 47–51
-– Verfassungsgeschäfte 179
-– Ausübung der Souveränität: Generaltrat
-46–52
-– Souveränität 1
-– Volksbegehren s. Initiative
-
-131.234
-
-Genf
-
-Vollzug
-– Ausführung der Gesetze 116
-– Gemeindeverwaltung 146
-– Polizeiverordnungen 125
-– Stadt Genf 155
-– Vollziehungsgewalt des Staatsrats 101–
-129
-Wählbarkeit
-– Arbeitsgericht 140
-– Gerichtspersonen 132
-– Grosser Rat 72
-– Mitglieder der administrativen Räte, der
-Gemeindepräsidenten, Adjunkte und der
-Mitglieder der Gemeinderäte 153a, 155
-– Rechnungshof 141
-– Staatsrat 104
-– Unvereinbarkeiten s. Unvereinbarkeiten
-– Wiederwahl möglich:
-– Gemeinderäte 147
-– Gerichtspersonen 132
-– Grosser Rat 71
-– Staatsrat 102
-– Wiederwahl nicht möglich:
-– Präsident des Staatsrats 114
-– Präsident, Vizepräsident des Grossen
-Rats 87
-Wahlen, Ernennungen
-– durch das Volk
-– Administrativer Rat (der Stadt Genf)
-155
-– Ausnahme (UeBest.) 1826
-– der Abgeordneten des Staats Genf im
-Ständerat 51
-– Gemeinderat 148
-
-– Gemeindeverwaltung 146
-– Gerichtspersonen 47, 132
-– Grosser Rat 47, 70
-– Rechnungshof 141
-– Staatsrat 47, 102
-– durch den Grossen Rat
-– Begnadigungskommission 77
-– Gesetzgebungskommission 88
-– Präsident, Vizepräsindet und Sekretäre
-des Grossen Rats 87
-– Rechtsprechung des Arbeitsgerichts
-140
-– durch den Staatsrat
-– Beamte, Angestellte 120
-– Offiziere der Truppen 126
-– Präsident und Vizepräsident des Staatsrats 114
-– Staatskanzlei 118
-– zeitweilige Kommissionen 123
-– zentrale Wahlkommission 48
-– durch die Beamten und Angestellten
-– Rechtsprechung durch das gewerbliche
-Schiedsgericht (Arbeitsgericht) 140
-Wasser
-– Wasserversorgung 158
-Wohnung
-– Allgemeines s. Niederlassung
-– obligatorisches Referendum 53 A
-– Recht auf Wohnung 10 B
-– Schutz der Mieter und Bewohner 160 F
-– Unverletzlichkeit 13
-Zensur Verbot 8
-
-65
-
-131.234
-
-66
-
-Kantonsverfassungen
