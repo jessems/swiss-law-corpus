@@ -4,8 +4,8 @@ sr: "131.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga"
 title: "Costituzione del Cantone di Soletta, dell'8 giugno 1986"
 lang: "it"
-version: "2013-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20130311/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20130311-it-pdf-a.pdf"
+version: "2013-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20130923/it/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20130923-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 del Cantone di Soletta
-dell’8 giugno 1986 (Stato 11 marzo 2013)2
+dell’8 giugno 1986 (Stato 23 settembre 2013)2
 
 Il Popolo del Cantone di Soletta,
 conscio della sua responsabilità dinanzi a Dio nei confronti dell’essere umano, della
@@ -953,6 +953,10 @@ siglio di Stato o membro di una di queste autorità e del Tribunale cantonale.
 
 istituti cantonali incaricati di compiti amministrativi, nonché i funzionari dirigenti
 degli altri istituti cantonali non possono essere membri del Gran Consiglio.
+4 Non possono essere membri del Gran Consiglio neppure i giudici non di carriera e i
+
+giudici supplenti dei tribunali cantonali che sottostanno alla vigilanza diretta del
+Gran Consiglio.28
 Art. 59
 
 Eleggibilità
@@ -974,16 +978,22 @@ Periodo amministrativo
 1 Il periodo amministrativo per tutti i funzionari e per tutte le autorità del Cantone e
 
 dei Comuni è di quattro anni.
-2 Tutte le elezioni avvengono per un periodo amministrativo o per il periodo ammi-
 
-nistrativo ancora restante.
+28
+
+Accettato nella votazione popolare del 23 set. 2012, in vigore dal 1° ago. 2013. Garanzia
+dell’AF del 23 set. 2013 (FF 2013 6761art. 1 n. 2 3267).
 
 15
 
 131.221
-Art. 6228
 
 Costituzioni cantonali
+
+2 Tutte le elezioni avvengono per un periodo amministrativo o per il periodo ammi-
+
+nistrativo ancora restante.
+Art. 6229
 
 Promessa solenne
 
@@ -1022,7 +1032,7 @@ Art. 66
 
 Statuto
 
-Il Gran Consiglio è l’autorità legislativa e la suprema autorità di vigilanza del Cantone. Si compone di 100 membri.29
+Il Gran Consiglio è l’autorità legislativa e la suprema autorità di vigilanza del Cantone. Si compone di 100 membri.30
 Art. 67
 
 Elezione e ripartizione dei seggi
@@ -1031,8 +1041,7 @@ Elezione e ripartizione dei seggi
 2 La ripartizione dei seggi tra i circondari elettorali avviene secondo un decreto del
 
 Gran Consiglio, sulla base della statistica demografica più recente. È determinante il
-rapporto tra la popolazione residente dei circondari elettorali e la popolazione residente del Cantone.30
-28
+
 29
 30
 
@@ -1042,13 +1051,12 @@ Accettato nella votazione popolare del 4 mar. 2001, in vigore dal 1° ago. 2001.
 dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 4 4365).
 Accettato nella votazione popolare del 3 mar. 2002, in vigore dal 1° mag. 2004. Garanzia
 dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 4, 2002 5948).
-Accettato nella votazione popolare del 3 mar. 2002, in vigore dal 4 mar. 2003. Garanzia
-dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 4, 2002 5948).
 
 131.221
 
 Soletta
 
+rapporto tra la popolazione residente dei circondari elettorali e la popolazione residente del Cantone.31
 Art. 68
 
 Indipendenza
@@ -1064,15 +1072,15 @@ La legge definisce le linee fondamentali dell’organizzazione del Gran Consigli
 suoi rapporti con il Consiglio di Stato e i tribunali cantonali supremi.
 Art. 70
 
-Rapporti con il Consiglio di Stato31
+Rapporti con il Consiglio di Stato32
 
 1 Il Gran Consiglio può conferire mandati al Consiglio di Stato. Questi, nella sua sfe-
 
-ra di competenze, può, in casi giustificati, scostarsi dal mandato ricevuto.32
+ra di competenze, può, in casi giustificati, scostarsi dal mandato ricevuto.33
 2 I membri del Consiglio di Stato partecipano alle sedute del Gran Consiglio; vi han-
 
 no voto consultivo e possono presentare proposte sugli oggetti in deliberazione.
-Art. 70bis 33
+Art. 70bis 34
 
 Partecipazione del presidente del Tribunale cantonale
 
@@ -1090,21 +1098,16 @@ importanti. Può partecipare alla preparazione della legislazione.
 sposizioni di esecuzione relative a leggi e decreti federali. Nel singolo caso, può delegare questa competenza al Consiglio di Stato.
 3 Il Gran Consiglio può presentare un’iniziativa parlamentare vertente su un mandato
 
-o una decisione programmatica rimasti inadempiuti. La legge disciplina i particolari.34
-Art. 72
-
-Trattati internazionali e intercantonali
-
-1 Fatti salvi i diritti popolari, il Gran Consiglio approva i trattati internazionali e i
-
-trattati intercantonali, eccetto che il Consiglio di Stato sia autorizzato per legge a
-concluderli definitivamente.
+o una decisione programmatica rimasti inadempiuti. La legge disciplina i particolari.35
 
 31
 32
 33
 34
+35
 
+Accettato nella votazione popolare del 3 mar. 2002, in vigore dal 4 mar. 2003. Garanzia
+dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 4, 2002 5948).
 Accettato nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia
 dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
 Accettato nella votazione popolare del 16 mag. 2004, in vigore dall’8 mar. 2005. Garanzia
@@ -1117,13 +1120,20 @@ dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
 17
 
 131.221
+Art. 72
 
 Costituzioni cantonali
 
+Trattati internazionali e intercantonali
+
+1 Fatti salvi i diritti popolari, il Gran Consiglio approva i trattati internazionali e i
+
+trattati intercantonali, eccetto che il Consiglio di Stato sia autorizzato per legge a
+concluderli definitivamente.
 2 Il Gran Consiglio può partecipare alla preparazione di importanti trattati interna-
 
 zionali o intercantonali che sottostiano alla sua approvazione.
-Art. 7335
+Art. 7336
 
 Programmazione politica
 
@@ -1136,7 +1146,7 @@ prende atto.
 gere un compito statale in una data direzione.
 Art. 74
 
-Gestione delle prestazioni e delle finanze36
+Gestione delle prestazioni e delle finanze37
 
 1 Il Gran Consiglio:
 
@@ -1145,59 +1155,57 @@ a.
 decide in materia di nuove spese, ferma restando la competenza del Popolo
 secondo gli articoli 35 e 36;
 
-b.37 determina periodicamente la struttura e il grado di precisione del bilancio
+b.38 determina periodicamente la struttura e il grado di precisione del bilancio
 pubblico, decide sulle questioni importanti relative al budget globale e approva il bilancio di previsione;
-c.38 approva il rapporto di gestione.
+c.39 approva il rapporto di gestione.
 2 Il Gran Consiglio connette le decisioni finanziarie alle prestazioni da fornire. Si
 
-assicura dell’efficacia di tutte le misure cantonali.39
+assicura dell’efficacia di tutte le misure cantonali.40
 3 La legge può conferire alla Commissione delle finanze l’autorizzazione provvisoria
 
-di procedere a una spesa che non consenta dilazioni. L’autorizzazione richiede l’approvazione del Gran Consiglio.40
+di procedere a una spesa che non consenta dilazioni. L’autorizzazione richiede l’approvazione del Gran Consiglio.41
 Art. 75
 
 Nomine
 
 1 Il Gran Consiglio nomina:
 
-35
+a.
 36
 37
 38
 39
 40
+41
 
 18
 
-a.
-
 il cancelliere dello Stato e il suo supplente;
+Accettato nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia
+dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
+Accettato nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia
+dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
+Accettata nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia
+dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
+Accettata nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia
+dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
+Accettato nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia
+dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
+Accettato nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia
+dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
+
+Soletta
+
+131.221
 
 b.
 
 i membri e i giudici supplenti dei tribunali, per quanto la Costituzione o la
 legge non ne affidi l’elezione al Popolo;
 
-Accettato nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia
-dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
-Accettato nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia
-dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
-Accettata nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia
-dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
-Accettata nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia
-dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
-Accettato nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia
-dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
-Accettato nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia
-dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
-
-131.221
-
-Soletta
-
-c.41 il procuratore pubblico superiore e il suo sostituto;
-d.42 i procuratori pubblici;
-e.43 il procuratore in capo dei minorenni e gli altri procuratori dei minorenni;
+c.42 il procuratore pubblico superiore e il suo sostituto;
+d.43 i procuratori pubblici;
+e.44 il procuratore in capo dei minorenni e gli altri procuratori dei minorenni;
 f.
 
 il capo del Controllo delle finanze.
@@ -1220,7 +1228,7 @@ b.
 
 può aggregare ai dipartimenti commissioni peritali consultive permanenti;
 
-c.44
+c.45
 
 ...
 
@@ -1240,7 +1248,7 @@ tribunale;
 g.
 
 esercita i diritti di partecipazione che la Costituzione federale accorda ai
-Cantoni (art. 86, 89, 89bis e 93 Cost.45);
+Cantoni (art. 86, 89, 89bis e 93 Cost.46);
 
 h.
 
@@ -1252,11 +1260,11 @@ federali in sede di procedure di consultazione.
 
 sioni importanti.
 
-41
 42
 43
 44
 45
+46
 
 Accettata nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia
 dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
@@ -1297,7 +1305,7 @@ Compiti governativi
 
 termina gli obiettivi e i mezzi principali dell’operato statale. Pianifica e coordina le
 attività dello Stato.
-2 All’inizio di ogni legislatura, il Consiglio di Stato elabora un programma di legislatura e un piano integrato dei compiti e delle finanze.46 Alla fine della legislatura, fa
+2 All’inizio di ogni legislatura, il Consiglio di Stato elabora un programma di legislatura e un piano integrato dei compiti e delle finanze.47 Alla fine della legislatura, fa
 rapporto al Gran Consiglio sulla loro realizzazione.
 
 Art. 79
@@ -1313,7 +1321,7 @@ internazionali e dei trattati intercantonali.
 3 17 membri del Gran Consiglio possono, entro 60 giorni, opporsi a un’ordinanza o a
 
 una modifica di ordinanza decisa dal Consiglio di Stato. Se l’opposizione è confermata dalla maggioranza dei membri presenti del Gran Consiglio, il testo contestato è
-rinviato al Consiglio di Stato. La legge sul Gran Consiglio precisa la procedura.47
+rinviato al Consiglio di Stato. La legge sul Gran Consiglio precisa la procedura.48
 4 Il Consiglio di Stato può altresì emanare ordinanze per far fronte ai disordini già in
 
 atto o imminenti che minaccino l’ordine e la sicurezza pubblici, nonché a situazioni
@@ -1326,10 +1334,10 @@ Attribuzioni finanziarie
 
 1 Il Consiglio di Stato può decidere nuove spese uniche sino a un importo di 250 000
 
-franchi e spese annue ricorrenti sino a un importo di 50 000 franchi.48
-46
+franchi e spese annue ricorrenti sino a un importo di 50 000 franchi.49
 47
 48
+49
 
 20
 
@@ -1356,7 +1364,7 @@ Direzione dell’amministrazione
 1 Il Consiglio di Stato determina l’organizzazione appropriata dell’amministrazione,
 
 nei limiti fissati dalla Costituzione e dalla legge. Provvede ad assicurare un servizio
-pubblico conforme al diritto e improntato all’efficienza.49
+pubblico conforme al diritto e improntato all’efficienza.50
 2 Il Consiglio di Stato pronuncia sui ricorsi amministrativi laddove previsto dalla legge. L’articolo 88 capoverso 3 è applicabile per analogia.
 
 Art. 82
@@ -1385,7 +1393,7 @@ e.
 
 procede a nomine, per quanto esse non siano di competenza di altri organi;
 
-f.50
+f.51
 
 conferisce la cittadinanza cantonale.
 
@@ -1410,8 +1418,8 @@ competenze, decidono autonomamente in questioni amministrative.
 nale amministrativo, per quanto la legge non dichiari competente un’altra autorità o
 abiliti il dipartimento a pronunciare definitivamente sul ricorso.
 
-49
 50
+51
 
 Accettato nella votazione popolare del 16 mag. 2004, in vigore dal 1° ago. 2005. Garanzia
 dell’AF del 14 mar. 2005 (FF 2005 2127 art. 1 n. 2, 2004 4981).
@@ -1454,7 +1462,7 @@ a.
 
 i fondamenti dell’organizzazione del Consiglio di Stato e dei dipartimenti;
 
-b.51
+b.52
 
 le linee fondamentali della normativa applicabile ai rapporti di servizio del
 personale dello Stato;
@@ -1491,7 +1499,7 @@ Giurisdizione civile
 1 La giurisdizione civile è esercitata da:
 
 a.
-51
+52
 
 22
 
@@ -1511,7 +1519,7 @@ c.
 
 i tribunali circondariali;
 
-d.52
+d.53
 
 ...
 
@@ -1519,7 +1527,7 @@ e.
 
 il Tribunale cantonale;
 
-f.53
+f.54
 
 altri tribunali e autorità di conciliazione ai sensi della legge.
 
@@ -1532,12 +1540,12 @@ Giurisdizione penale
 
 1 La giurisdizione penale è esercitata da:
 
-a. e b.54 ...
+a. e b.55 ...
 c.
 
 i presidenti dei tribunali dei minorenni;
 
-d.55
+d.56
 
 il tribunale dei minorenni;
 
@@ -1553,21 +1561,20 @@ g.
 
 il Tribunale cantonale;
 
-h.56
+h.57
 
 il giudice dell’arresto;
 
-i.57 ...
+i.58 ...
 2 Le autorità incaricate del perseguimento penale sono il pubblico ministero, il pub-
 
-blico ministero dei minorenni, la polizia e i giudici di pace.58
+blico ministero dei minorenni, la polizia e i giudici di pace.59
 3 La legge disciplina la competenza decisionale penale del procuratore pubblico
 
 superiore, dei procuratori pubblici, dei procuratori dei minorenni, dei funzionari
 istruttori e dei giudici di pace, nonché la facoltà delle autorità amministrative
-d’infliggere pene.59
+d’infliggere pene.60
 
-52
 53
 54
 55
@@ -1575,6 +1582,7 @@ d’infliggere pene.59
 57
 58
 59
+60
 
 Abrogata nella votazione popolare del 26 set. 2010, con effetto dal 1° gen. 2011. Garanzia
 dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
@@ -1618,12 +1626,12 @@ d.
 
 la Commissione di stima;
 
-e.60 ...
+e.61 ...
 f.
 
 altri tribunali speciali, per quanto previsti dalla legge.
 
-Art. 91bis 61
+Art. 91bis 62
 
 Amministrazione giudiziaria
 
@@ -1653,8 +1661,8 @@ zione da catastrofi o eventi bellici.
 
 Consiglio di Stato poteri che deroghino alle disposizioni costituzionali sulla ripartizione delle competenze.
 
-60
 61
+62
 
 24
 
@@ -1805,7 +1813,7 @@ Scuole pubbliche
 
 1 I Comuni politici istituiscono e gestiscono le scuole di base; la scuola d’infanzia è
 
-parte integrante della scuola di base.62
+parte integrante della scuola di base.63
 2 Il Cantone istituisce e gestisce le altre scuole pubbliche.
 3 Tutte le scuole pubbliche sottostanno alla vigilanza del Cantone.
 
@@ -1856,7 +1864,7 @@ Sussidi alla formazione
 
 Il Cantone accorda sussidi alla formazione.
 
-62
+63
 
 Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° ago. 2012. Garanzia
 dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
@@ -1867,7 +1875,7 @@ dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 5 4015).
 
 Costituzioni cantonali
 
-Art. 11163
+Art. 11164
 Art. 112
 
 Istruzione civica
@@ -1913,7 +1921,7 @@ Approvvigionamento energetico
 
 Il Cantone e i Comuni possono prendere provvedimenti per assicurare un approvvigionamento energetico rispettoso dell’ambiente ed economico, nonché un’utilizzazione moderata dell’energia.
 
-63
+64
 
 28
 
@@ -1967,7 +1975,7 @@ sue proprie attività che rivestano un’importanza economica.
 5 Esso prende provvedimenti per limitare quanto possibile la densità normativa e
 
 l’onere amministrativo per le imprese, segnatamente le piccole e medie imprese
-(PMI).64
+(PMI).65
 Art. 122
 
 Agricoltura
@@ -1978,7 +1986,7 @@ impatto ambientale.
 2 Esso sostiene provvedimenti volti a conservare e promuovere le aziende familiari
 
 indipendenti.
-64
+65
 
 Accettato nella votazione popolare dell’11 mar. 2009, in vigore dall’11 mar. 2009.
 Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 1 195).
@@ -2021,7 +2029,7 @@ ne. Rimangono salvi i diritti privati già esistenti.
 
 nomicamente l’attività di cui si tratta. Il Cantone può esercitare esso stesso questi
 diritti o delegarli a terzi.
-Art. 12765
+Art. 12766
 Art. 128
 
 Prescrizioni di polizia economica
@@ -2043,7 +2051,7 @@ conforme alla sua destinazione.
 
 mercato, tenuto conto dell’interesse pubblico.
 
-65
+66
 
 30
 
@@ -2160,12 +2168,12 @@ Principi per la riscossione delle imposte
 
 1 Tutti i contribuenti sono tenuti a partecipare alle spese del Cantone proporzional-
 
-mente ai loro mezzi. I redditi straordinari e non periodici possono essere tassati separatamente.66 Occorre preservare la volontà produttiva del singolo e l’efficienza
+mente ai loro mezzi. I redditi straordinari e non periodici possono essere tassati separatamente.67 Occorre preservare la volontà produttiva del singolo e l’efficienza
 dell’economia.
 2 Le imposte delle persone fisiche devono essere calcolate in modo da non comporta-
 
 re oneri supplementari importanti in caso di matrimonio; sono fatti salvi gli sgravi
-fiscali di cui all’articolo 134.67
+fiscali di cui all’articolo 134.68
 3 Nell’imposizione del reddito e della sostanza devono essere applicati i principi di
 
 un’adeguata progressività. Questi principi possono essere applicati anche ad altre
@@ -2210,8 +2218,8 @@ Perequazione finanziaria
 Mediante la perequazione finanziaria devono essere create condizioni equilibrate nel
 carico fiscale e nelle prestazioni dei Comuni.
 
-66
 67
+68
 
 32
 
@@ -2299,7 +2307,7 @@ Art. 141
 
 Abrogazioni
 
-1 La Costituzione del Cantone di Soletta del 23 ottobre 188768 è abrogata. I suoi
+1 La Costituzione del Cantone di Soletta del 23 ottobre 188769 è abrogata. I suoi
 
 articoli 24, 26, 27 e 28 rimangono tuttavia applicabili a titolo transitorio, ma al massimo fino al rinnovo integrale del Gran Consiglio nel 1993.
 2 Le disposizioni del diritto attualmente in vigore il cui contenuto risulti contrario al-
@@ -2345,7 +2353,7 @@ Domande di acquisto della cittadinanza
 
 Se pendenti al momento dell’entrata in vigore della presente Costituzione, le domande di acquisto della cittadinanza presentate da Svizzeri sono trattate dal Consiglio di
 Stato.
-68
+69
 
 34
 
@@ -2382,7 +2390,7 @@ b.
 
 i coniugi, nonché mogli e mariti di fratelli e sorelle.
 
-Art. 14969
+Art. 14970
 
 Privatizzazione della Banca cantonale
 
@@ -2394,7 +2402,7 @@ Stato prende definitivamente tutte le decisioni necessarie.
 
 nario della Banca cantonale solettese, fermo stante il suo diritto di approvazione.
 
-69
+70
 
 Accettato nella votazione popolare del 4 dic. 1994, in vigore dal 14 mar. 1996. Garanzia
 dell’AF del 14 mar. 1996 (FF 1996 I 1159 art. 1 n. 5, 1995 III 1241).
@@ -2881,6 +2889,7 @@ Giudice (i)
 – Corte criminale 147
 – dell’arresto 90
 – di pace 89, 90
+– divisione dei poteri 58
 – elezione popolare dei giudici circondariali
 27
 – incompatibilità per i 148
@@ -2901,7 +2910,7 @@ Gran Consiglio 66 ss
 – compiti governativi 78
 – delibera definitiva in materia di spese 40
 – divisione dei poteri 58
-– eleggibilità 59
+– eleggibilità 58, 59
 – elezione del 27
 – elezioni del 67
 – esclusione della votazione popolare facoltativa 37
@@ -2928,12 +2937,12 @@ confini dei Comuni 47
 – piano integrato dei compiti e delle finanze
 73
 – presidente del Tribunale cantonale 70bis
-– presentazione di una proposta scritto al 34
 
 40
 
 Costituzioni cantonali
 
+– presentazione di una proposta scritto al 34
 – programma di legislatura 73
 – programmazione politica 73
 – promessa solenne 62
