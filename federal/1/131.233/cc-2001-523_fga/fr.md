@@ -4,18 +4,18 @@ sr: "131.233"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/523_fga"
 title: "Constitution de la République et Canton de Neuchâtel, du 24 septembre 2000"
 lang: "fr"
-version: "2013-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20130311/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-523_fga-20130311-fr-pdf-a.pdf"
+version: "2013-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20130923/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2001-523_fga-20130923-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Constitution
 de la République et Canton de Neuchâtel
-du 24 septembre 2000 (Etat le 11
+du 24 septembre 2000 (Etat le 23
 
 131.233
 
-mars 2013)1
+septembre 2013)1
 
 Le peuple du canton de Neuchâtel,
 conscient de ses responsabilités à l’égard de la personne humaine,
@@ -657,11 +657,11 @@ populaire
 les signatures doivent être réunies dans un délai de six mois.6
 
 Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 20 avril 2011.
-Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8, 4149).
+Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8 4149).
 Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 20 avril 2011.
-Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8, 4149).
+Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8 4149).
 Accepté en votation populaire du 26 sept. 2010, en vigueur depuis le 20 avril 2011.
-Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8, 4149).
+Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8 4149).
 
 9
 
@@ -738,11 +738,11 @@ d’autres actes du Grand Conseil, si trente-cinq de ses membres
 en décident ainsi.9
 
 Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 15 août 2007.
-Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4, 1265).
+Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4 1265).
 Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 15 août 2007.
-Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4, 1265).
+Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4 1265).
 Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 15 août 2007.
-Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4, 1265).
+Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4 1265).
 Anciennement al. 2.
 
 131.233
@@ -943,22 +943,26 @@ importantes pour le canton, une diminution ou une augmentation
 importante de ses recettes fiscales. La loi définit les notions de dépense
 nouvelle importante, de diminution et d’augmentation importantes des
 recettes fiscales.11
+3bis Doivent de même être votés à la majorité de trois cinquièmes des
+membres du Grand Conseil les lois et décrets qui entraînent des économies importantes pour le canton, lorsqu’ils sont adoptés en vue de
+respecter les dispositions prévues par la loi en matière de limite à
+l’endettement. La loi définit la notion d’économies importantes.12
 4 La même majorité est requise pour l’adoption de tout budget annuel
 
 dérogeant aux dispositions prévues par la loi en matière de limite de
-l’endettement.12
+l’endettement.13
 Art. 58
 Planification
 
 Le Grand Conseil exerce les compétences de planification que la loi
 lui attribue.
-Art. 5913
 
 Haute
 surveillance
 
 1 Le
 
+Art. 5914
 Grand Conseil exerce la haute surveillance sur l’activité du
 Conseil d’Etat et de l’administration.
 
@@ -980,6 +984,7 @@ Art. 61
 11
 12
 13
+14
 
 14
 
@@ -993,6 +998,19 @@ b.
 donne l’avis du canton prévu par la législation fédérale au sujet
 de l’implantation d’une installation atomique;
 
+Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er juil. 2005. Garantie
+de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 6 2725).
+Accepté en votation populaire du 17 juin 2012, en vigueur depuis le 1er sept. 2012.
+Garantie de l’Ass. féd. du 23 sept. 2013 (FF 2013 7048 art. 1 ch. 6 3447).
+Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er juil. 2005. Garantie
+de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 6 2725).
+Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 1er janv. 2008.
+Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4 1265).
+
+131.233
+
+Neuchâtel
+
 c.
 
 donne, s’il le veut, son avis lors d’autres consultations fédérales;
@@ -1001,17 +1019,6 @@ d.
 
 traite les initiatives populaires et statue, en particulier, sur leur
 validité matérielle;
-
-Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er juil. 2005. Garantie
-de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 6, 2725).
-Accepté en votation populaire du 5 juin 2005, en vigueur depuis le 1er juil. 2005. Garantie
-de l’Ass. féd. du 12 juin 2006 (FF 2006 5853 art. 1 ch. 6, 2725).
-Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 1er janv. 2008.
-Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4, 1265).
-
-131.233
-
-Neuchâtel
 
 e.
 
@@ -1072,19 +1079,19 @@ mune.
 
 réservées les dispositions sur l’initiative populaire et sur la
 motion populaire.
-Art. 65
-
-Publicité des
-délibérations
-
-Les délibérations du Grand Conseil sont publiques. La loi règle les
-exceptions.
 
 15
 
 131.233
 
 Constitutions cantonales
+
+Art. 65
+Publicité des
+délibérations
+
+Les délibérations du Grand Conseil sont publiques. La loi règle les
+exceptions.
 
 Chapitre 3 Le Conseil d’Etat
 A. Composition
@@ -1137,17 +1144,16 @@ un traité approuvé par le Grand Conseil n’en dispose autrement.
 intentions en matière de politique extérieure et notamment des traités
 qu’il se propose de conclure. La loi prévoit les cas dans lesquels il
 consulte le Grand Conseil ou l’une de ses commissions.
-Art. 71
-Finances
-
 16
-
-1 Le Conseil d’Etat prépare le projet de budget et présente les comptes.
 
 131.233
 
 Neuchâtel
 
+Art. 71
+Finances
+
+1 Le Conseil d’Etat prépare le projet de budget et présente les comptes.
 2 Il décide des dépenses ainsi que des acquisitions et des aliénations du
 domaine public dans les limites fixées par la loi.
 
@@ -1220,13 +1226,14 @@ Autonomie du
 Conseil d’Etat
 
 1 Le Conseil d’Etat s’organise de manière autonome.
-2 Il élit chaque année sa présidente ou son président.
 
 17
 
 131.233
 
 Constitutions cantonales
+
+2 Il élit chaque année sa présidente ou son président.
 
 Art. 77
 Administration
@@ -1288,8 +1295,6 @@ lui adresser un rapport ou un projet.
 2 Par la recommandation, le Grand Conseil peut inviter le Conseil
 
 d’Etat à prendre une mesure qui relève de la compétence législative de
-celui-ci. La proposition de recommandation doit être signée par vingt
-membres du Grand Conseil.
 
 18
 
@@ -1297,6 +1302,8 @@ membres du Grand Conseil.
 
 Neuchâtel
 
+celui-ci. La proposition de recommandation doit être signée par vingt
+membres du Grand Conseil.
 Art. 82
 Participation du
 Conseil d’Etat
@@ -1322,7 +1329,7 @@ tribunaux
 2 Les litiges civils, pénaux et administratifs sont tranchés par des tri-
 
 bunaux.
-3 La loi règle la surveillance sur les autorités judiciaires.14
+3 La loi règle la surveillance sur les autorités judiciaires.15
 
 Art. 84
 Magistrats de
@@ -1346,10 +1353,21 @@ Art. 86
 
 Droit applicable
 
+15
+
 Les tribunaux appliquent le droit fédéral et le droit cantonal. Ils
 n’appliquent pas les dispositions législatives ou réglementaires qui
 sont contraires à un droit supérieur. Sont réservées les règles du droit
 fédéral relatives à l’application des lois fédérales.
+
+Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 1er janv. 2008.
+Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4 1265).
+
+19
+
+131.233
+
+Constitutions cantonales
 
 Titre V
 Chapitre 1
@@ -1362,17 +1380,6 @@ Fonctions
 
 1 Les districts sont des divisions territoriales du canton.
 2 La loi en détermine le rôle.
-
-14
-
-Accepté en votation populaire du 17 juin 2007, en vigueur depuis le 1er janv. 2008.
-Garantie de l’Ass. féd. du 12 juin 2008 (FF 2008 5263 art. 1 ch. 4, 1265).
-
-19
-
-131.233
-
-Constitutions cantonales
 
 Art. 88
 Nombre et
@@ -1428,6 +1435,12 @@ syndicats ou d’autres types de regroupements.
 
 collaboration peut être imposée dans certains domaines, lorsqu’elle est nécessaire à l’accomplissement des tâches des communes.
 
+20
+
+131.233
+
+Neuchâtel
+
 3 Dans
 
 son fonctionnement, la collaboration intercommunale doit
@@ -1439,18 +1452,12 @@ et péréquation
 financière
 intercommunale
 
-20
-
 1 Le pouvoir fiscal des communes est déterminé par la loi.
 2 La loi institue une péréquation financière qui atténue l’inégalité des
 
 capacités financières des communes.
-
-131.233
-
-Neuchâtel
-
 Art. 94
+
 Garantie
 de l’autonomie
 des communes
@@ -1491,6 +1498,12 @@ des actes communaux.
 été dûment invitées, ne prendraient pas les mesures que la législation
 leur impose.
 
+21
+
+131.233
+
+Constitutions cantonales
+
 Titre VI
 Etat, Eglises reconnues et autres communautés religieuses
 Art. 97
@@ -1505,13 +1518,6 @@ Il peut toutefois les reconnaître comme institutions d’intérêt public.
 3 L’indépendance des Eglises et des autres communautés religieuses
 
 est garantie.
-
-21
-
-131.233
-
-Constitutions cantonales
-
 Art. 98
 Eglises
 reconnues
@@ -1554,6 +1560,13 @@ tiellement.
 2 La révision partielle doit respecter le principe de l’unité de la matiè-
 
 re.
+
+22
+
+131.233
+
+Neuchâtel
+
 Art. 101
 Révision totale
 
@@ -1575,13 +1588,6 @@ constituante ou par le Grand Conseil.
 3 Si la révision doit être élaborée par une Assemblée constituante,
 
 celle-ci est composée conformément à l’art. 52.
-
-22
-
-131.233
-
-Neuchâtel
-
 Art. 102
 Révision
 partielle
@@ -1623,6 +1629,12 @@ Constitution ne peut entrer en vigueur que si elle a été acceptée, en
 vote populaire, par la majorité des électrices et des électeurs qui se
 sont prononcés.
 
+23
+
+131.233
+
+Constitutions cantonales
+
 Titre VIII
 
 Dispositions finales
@@ -1644,12 +1656,6 @@ c.
 
 le décret constitutionnel concernant l’application de la loi fédérale sur l’utilisation pacifique de l’énergie atomique et la protection contre les radiations, du 29 janvier 1979.
 
-23
-
-131.233
-
-Constitutions cantonales
-
 Art. 106
 Adaptations
 formelles
@@ -1668,22 +1674,22 @@ Entrée en
 vigueur
 
 1 La présente Constitution est soumise au vote du peuple.
-2 Le Grand Conseil fixe la date de son entrée en vigueur.15
+2 Le Grand Conseil fixe la date de son entrée en vigueur.16
 
 Disposition transitoire concernant la modification du
-26 septembre 201016
+26 septembre 201017
 L’élection de la députation du canton au Conseil des Etats suisse selon
 le système de la représentation proportionnelle a lieu en même temps
 que la prochaine élection au Conseil national suisse.
 
-15
 16
+17
 
 24
 
 Elle entre en vigueur le 1er janv. 2002 (Décret du Grand Conseil du 19 juin 2001).
 Acceptée en votation populaire du 26 sept. 2010, en vigueur depuis le 20 avril 2011.
-Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8, 4149).
+Garantie de l’Ass. féd. du 29 sept. 2011 (FF 2011 7019 art. 1 ch. 8 4149).
 
 131.233
 
@@ -1843,12 +1849,12 @@ télécommunications 11
 – – conditions minimales d’existence 13
 – – de l’enfant 14
 – – liberté d’établissement 15
+– – liberté religieuse 16
 
 26
 
 Constitutions cantonales
 
-– – liberté religieuse 16
 – – liberté de communication et
 d’information 17
 – – à l’information 18
@@ -1869,6 +1875,7 @@ liberté 30
 – – garanties pénales 31
 – – champ d’application 32
 – – restrictions 33
+Economie importante 573bis
 Egalité
 – de droit 8
 – femme - homme 82, 35
@@ -1905,10 +1912,10 @@ Eligibilité
 – – ordre judiciaire 84
 Emploi
 – libre choix 262
-– création 51
 
 Neuchâtel
 
+– création 51
 Emprunts
 – compétence du Grand Conseil 57
 Endettement
@@ -1962,10 +1969,9 @@ Grand Conseil
 – compétences 55 à 61
 – organisation 62 à 65
 – rapports avec le Conseil d’Etat 79 à 82
-– révision de la constitution 101 à 103
 
 131.233
-
+– révision de la constitution 101 à 103
 Grève
 – droit 273
 Handicapés 36
@@ -2018,19 +2024,19 @@ Lois
 – clause d’urgence 43
 – législation 55, 69
 Mariage
-– droit 12
 
 27
 
 131.233
-
+– droit 12
 Majorité
 – votation finale de la constitution 104
 – des deux tiers du Grand Conseil, clause
 d’urgence 43
 – des trois cinquièmes du Grand Conseil,
 nouvelle dépense, modification
-importantes de recettes fiscales 57
+importantes de recettes fiscales, limite à
+l’endettement 57
 Minorités
 – protection 5
 Motion
@@ -2075,13 +2081,13 @@ peuple 1
 – fiscal 93
 Privation de liberté 30
 Procédure
-– annonce de vote populaire 422
-– garanties 28
 
 28
 
 Constitutions cantonales
 
+– annonce de vote populaire 422
+– garanties 28
 – juridique 29, 304, 372
 – exclusion du référendum 424
 Profession
@@ -2132,11 +2138,11 @@ Salaire
 – minimum 34a
 Santé
 – tâche de l’Etat 51
-Science et recherche
-– tâche de l’Etat 51
 
 Neuchâtel
 
+Science et recherche
+– tâche de l’Etat 51
 Sécurité et ordre publics
 – tâche de l’Etat 51, 74
 Séparation des pouvoirs 46
@@ -2162,11 +2168,11 @@ Territoire
 – modification du - 44
 – districts 87, 88
 – des communes 89, 90, 91
-Torture
-– interdiction 72
 
 131.233
 
+Torture
+– interdiction 72
 Traités
 – référendum 42, 44
 – approbation 56

@@ -4,8 +4,8 @@ sr: "131.233"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/523_fga"
 title: "Costituzione della Repubblica e Cantone di Neuchâtel, del 24 settembre 2000"
 lang: "it"
-version: "2013-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20130311/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-523_fga-20130311-it-pdf-a.pdf"
+version: "2013-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20130923/it/pdf-a/fedlex-data-admin-ch-eli-cc-2001-523_fga-20130923-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 della Repubblica e Cantone di Neuchâtel
-del 24 settembre 2000 (Stato 11 marzo 2013)2
+del 24 settembre 2000 (Stato 23 settembre 2013)2
 
 Il Popolo del Cantone di Neuchâtel,
 conscio delle sue responsabilità verso l’essere umano, la collettività, l’ambiente
@@ -913,16 +913,21 @@ Costituzioni cantonali
 fiscale cantonale richiedono l’approvazione della maggioranza dei tre
 quinti dei membri del Gran Consiglio. La legge definisce le nozioni di
 nuova spesa importante, nonché di diminuzione e di aumento importanti del gettito fiscale.12
+3bis L’approvazione della maggioranza dei tre quinti dei membri del
+Gran Consiglio è richiesta anche per leggi e decreti che permettono al
+Cantone di realizzare economie importanti e sono adottati nell’ottica di
+rispettare le disposizioni previste dalla legge in materia di limite
+dell’indebitamento. La legge definisce la nozione di economia importante.13
 4 La stessa maggioranza è richiesta per la delibera di qualsiasi budget
 
 annuo che deroghi alle disposizioni previste dalla legge in materia di
-limite dell’indebitamento.13
+limite dell’indebitamento.14
 Art. 58
 Pianificazione
 
 Il Gran Consiglio esercita le competenze pianificatorie attribuitegli
 dalla legge.
-Art. 5914
+Art. 5915
 
 Alta vigilanza
 
@@ -948,6 +953,7 @@ Art. 61
 12
 13
 14
+15
 
 14
 
@@ -959,6 +965,19 @@ b.
 
 dà il parere del Cantone che la legislazione federale prevede in
 merito all’installazione di un impianto nucleare;
+
+Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° lug. 2005. Garanzia
+dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 6 2609).
+Accettato nella votazione popolare del 17 giu. 2012, in vigore dal 1° set. 2012. Garanzia
+dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 6 3267).
+Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° lug. 2005. Garanzia
+dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 6 2609).
+Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 1° gen. 2008. Garanzia
+dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 4 1187).
+
+Neuchâtel
+
+131.233
 
 c.
 
@@ -977,15 +996,6 @@ f.
 
 decide l’amnistia e accorda la grazia;
 
-Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° lug. 2005. Garanzia
-dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 6 2609).
-Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° lug. 2005. Garanzia
-dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 6 2609).
-Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 1° gen. 2008. Garanzia
-dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 4 1187).
-
-Neuchâtel
-
 g.
 
 risolve i conflitti di competenza tra autorità cantonali;
@@ -993,8 +1003,6 @@ risolve i conflitti di competenza tra autorità cantonali;
 h.
 
 esercita le altre competenze attribuitegli dalle leggi.
-
-131.233
 
 2 Il Gran Consiglio assume inoltre i compiti statali che non siano at-
 
@@ -1035,17 +1043,18 @@ singoli Comuni.
 3 Sono fatte salve le disposizioni sull’iniziativa popolare e sulla mo-
 
 zione popolare.
-Art. 65
-Pubblicità delle
-deliberazioni
-
-Le deliberazioni del Gran Consiglio sono pubbliche. La legge disciplina le eccezioni.
 
 15
 
 131.233
 
 Costituzioni cantonali
+
+Art. 65
+Pubblicità delle
+deliberazioni
+
+Le deliberazioni del Gran Consiglio sono pubbliche. La legge disciplina le eccezioni.
 
 Capitolo 3: Consiglio di Stato
 A. Composizione
@@ -1098,20 +1107,21 @@ ge o un trattato approvato dal Gran Consiglio disponga altrimenti.
 sue intenzioni in materia di politica estera e segnatamente sui trattati
 che intende concludere. La legge stabilisce i casi in cui consulta il
 Gran Consiglio o una delle commissioni parlamentari.
-Art. 71
-Finanze
-
-1 Il Consiglio di Stato prepara il progetto di bilancio di previsione e
-
-presenta i conti.
 16
 
 Neuchâtel
 
 131.233
 
-2 Decide in materia di spese, nonché di acquisti e alienazioni del demanio pubblico nei limiti fissati dalla legge.
+Art. 71
+Finanze
 
+1 Il Consiglio di Stato prepara il progetto di bilancio di previsione e
+
+presenta i conti.
+2 Decide in materia di spese, nonché di acquisti e alienazioni del de-
+
+manio pubblico nei limiti fissati dalla legge.
 Art. 72
 Esecuzione
 
@@ -1172,6 +1182,12 @@ prende i provvedimenti necessari per proteggere la popolazione.
 
 riunirsi.
 
+17
+
+131.233
+
+Costituzioni cantonali
+
 C. Organizzazione
 Art. 76
 Autonomia del
@@ -1180,12 +1196,6 @@ Stato
 
 1 Il Consiglio di Stato si organizza autonomamente.
 2 Esso elegge ogni anno il proprio presidente.
-
-17
-
-131.233
-
-Costituzioni cantonali
 
 Art. 77
 Amministrazione 1 Il Consiglio di Stato dirige l’amministrazione cantonale.
@@ -1233,6 +1243,13 @@ fare nel corso della legislatura. Allega al programma un piano finanziario.
 2 Il Gran Consiglio prende atto del programma e del piano. Procede a
 
 un dibattito in merito.
+
+18
+
+Neuchâtel
+
+131.233
+
 Art. 81
 Mozione e
 raccomandazione
@@ -1245,13 +1262,6 @@ Stato di sottoporgli un rapporto o un progetto.
 di Stato a prendere un provvedimento che rientri nella competenza
 normativa del medesimo. La proposta di raccomandazione dev’essere
 firmata da almeno 20 membri del Gran Consiglio.
-
-18
-
-Neuchâtel
-
-131.233
-
 Art. 82
 Partecipazione
 del Consiglio di
@@ -1271,7 +1281,7 @@ tribunali
 
 1 L’organizzazione giudiziaria è disciplinata dalla legge.
 2 Le controversie civili, penali e amministrative sono giudicate da tribunali.
-3 La legge disciplina la vigilanza sulle autorità giudiziarie.15
+3 La legge disciplina la vigilanza sulle autorità giudiziarie.16
 
 Art. 84
 Magistrati
@@ -1298,20 +1308,12 @@ Art. 86
 
 Diritto applicabile
 
+16
+
 I tribunali applicano il diritto federale e il diritto cantonale. Non danno
 attuazione alle disposizioni legislative o regolamentari contrarie al
 diritto di rango superiore. Sono fatte salve le norme del diritto federale
 relative all’applicazione delle leggi federali.
-
-Titolo quinto: Distretti e Comuni
-Capitolo 1: Distretti
-Art. 87
-Funzioni
-
-1 I Distretti sono suddivisioni territoriali del Cantone.
-2 La legge ne determina la funzione.
-
-15
 
 Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 1° gen. 2008. Garanzia
 dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 4 1187).
@@ -1321,6 +1323,14 @@ dell’AF del 12 giu. 2008 (FF 2008 5085 art. 1 n. 4 1187).
 131.233
 
 Costituzioni cantonali
+
+Titolo quinto: Distretti e Comuni
+Capitolo 1: Distretti
+Art. 87
+Funzioni
+
+1 I Distretti sono suddivisioni territoriali del Cantone.
+2 La legge ne determina la funzione.
 
 Art. 88
 Numero e
@@ -1368,6 +1378,13 @@ consorzi o di altri tipi di raggruppamento.
 2 La collaborazione può essere imposta in certi settori, se è necessaria
 
 per l’adempimento dei compiti dei Comuni.
+
+20
+
+Neuchâtel
+
+131.233
+
 3 Nel suo funzionamento, la collaborazione intercomunale deve atte-
 
 nersi alle procedure democratiche.
@@ -1377,18 +1394,12 @@ e perequazione
 finanziaria
 intercomunale
 
-20
-
 1 Il potere fiscale dei Comuni è determinato dalla legge.
 2 La legge istituisce una perequazione finanziaria che attenui le di-
 
 sparità di capacità finanziaria dei Comuni.
-
-Neuchâtel
-
-131.233
-
 Art. 94
+
 Garanzia
 dell’autonomia
 dei Comuni
@@ -1426,6 +1437,12 @@ atti comunali.
 
 richiamo, non prendano i provvedimenti loro imposti dalla legislazione.
 
+21
+
+131.233
+
+Costituzioni cantonali
+
 Titolo sesto:
 Stato, Chiese riconosciute e altre comunità religiose
 Art. 97
@@ -1440,13 +1457,6 @@ tuttavia riconoscerle come istituzioni d’interesse pubblico.
 3 L’indipendenza delle Chiese e delle altre comunità religiose è garan-
 
 tita.
-
-21
-
-131.233
-
-Costituzioni cantonali
-
 Art. 98
 Chiese
 riconosciute
@@ -1485,6 +1495,13 @@ parzialmente.
 2 La revisione parziale deve rispettare il principio dell’unità della ma-
 
 teria.
+
+22
+
+Neuchâtel
+
+131.233
+
 Art. 101
 Revisione totale
 
@@ -1505,13 +1522,6 @@ dal Gran Consiglio.
 3 Se la revisione dev’essere elaborata da una Costituente, questa è
 
 composta conformemente all’articolo 52.
-
-22
-
-131.233
-
-Neuchâtel
-
 Art. 102
 Revisione
 parziale
@@ -1548,7 +1558,13 @@ finale
 In tutti i casi, la nuova Costituzione o la sua parte riveduta può entrare
 in vigore soltanto se, in votazione popolare, è stata accettata dalla maggioranza dei votanti.
 
+23
+
+131.233
+
 Titolo ottavo:
+
+Costituzioni cantonali
 
 Disposizioni finali
 
@@ -1578,12 +1594,6 @@ formali
 
 modifiche della Costituzione della Repubblica e Cantone di Neuchâtel,
 del 21 novembre 1858, accettate dal Popolo dopo il 25 aprile 2000.
-23
-
-131.233
-
-Costituzioni cantonali
-
 2 Esso adatta formalmente alla presente Costituzione le modifiche co-
 
 stituzionali proposte dopo tale data.
@@ -1593,15 +1603,15 @@ Art. 107
 Entrata in vigore
 
 1 La presente Costituzione è sottoposta al voto del Popolo.
-2 Il Gran Consiglio ne determina l’entrata in vigore.16
+2 Il Gran Consiglio ne determina l’entrata in vigore.17
 
 Disposizione transitoria della modifica del 26 settembre
-2010 17
+2010 18
 L’elezione della deputazione del Cantone al Consiglio degli Stati si
 svolge secondo il sistema proporzionale simultaneamente alla prossima elezione del Consiglio nazionale.
 
-16
 17
+18
 
 24
 
@@ -1662,7 +1672,7 @@ Cantone 1
 – Comuni 1
 – diritto di voto cantonale 37
 
-– Distretti 1, 87, 88
+– distretti 1, 87, 88
 – lingua ufficiale 1
 – obbiettivi e mandati sociali 34 ss
 – abitazione 34
@@ -1843,6 +1853,8 @@ Distretti 1, 87, 88
 Divisione dei poteri 46
 Dovere d'informazione 51
 Durata della carica 67
+Economie importanti
+– importanti 57
 Eleggibilità 47
 Elezioni
 – del Consiglio comunale 95
@@ -1874,6 +1886,8 @@ Garanzia
 – della proprietà 25
 Garanzie procedurali giudiziarie 29
 Gran Consiglio 2, 46
+– approvazione
+– di economie importanti 57
 – competenze 55 ss
 – alta vigilanza 59
 – elezione 60
@@ -1884,11 +1898,11 @@ Gran Consiglio 2, 46
 – iniziative popolari 61
 – legislazione 55
 – pianificazione 58
+
 – trattati intercantonali 56
 – trattati internazionali 56
 – composizione 52
 – deliberazioni 63, 65
-
 – durata legislatura 53, 67
 – eleggibilità 47
 – elezione 38, 52
@@ -1913,8 +1927,9 @@ Gruppi parlamentari 63
 Imposte 98
 Immunità 50
 Imparzialità 84
-Indennità 25
 Incompatibilità 48
+Indebitamento 57
+Indennità 25
 Informazione
 – diritto alla 17, 18, 79
 – diritto del Gran Consiglio alle 79
@@ -1939,15 +1954,14 @@ Iniziativa
 Insegnamento religioso 17
 Istruzione pubblica
 – compiti dello Stato 5
-– garanzia alla 34
-Interesse pubblico 18, 33
-Lavoratori 27
-Legislatura 53
 
 27
 
 131.233
-
+– garanzia alla 34
+Interesse pubblico 18, 33
+Lavoratori 27
+Legislatura 53
 Libertà
 – d'esercizio dell'attività economica 26
 – d'espressione artistica 23
@@ -1971,6 +1985,7 @@ Libertà
 – di riunione 20
 – economica 26
 – sindacale 27
+Limite dell’indebitamento 57
 Lingua ufficiale 4
 Maggioritario
 – Consiglio di Stato 66
@@ -1996,16 +2011,16 @@ Municipio
 – organizzazione del 95
 Naturalizzazione 74
 Neuchâtel 1
-Nomine
-– del cancelliere 78
-– del personale dell'amministrazione 77
-– del presidente del Consiglio di Stato 76
-– del presidente del Gran Consiglio 63
 
 28
 
 Constituzioni cantonali
 
+Nomine
+– del cancelliere 78
+– del personale dell'amministrazione 77
+– del presidente del Consiglio di Stato 76
+– del presidente del Gran Consiglio 63
 v. anche Elezioni
 Obbiettivi sociali 34 ss
 Ordine pubblico 74
@@ -2051,13 +2066,13 @@ Protezione
 – delle minoranze 5
 – di un diritto fondamentale 33
 – sociale 5
+
+Neuchâtel
+
 Pubblicità delle deliberazioni 64
 Raccomandazione 81
 Referendum
 – popolare facoltativo 40, 42
-
-Neuchâtel
-
 – contenuto 42
 – procedura 42
 – popolare obbligatorio 44, 103
@@ -2093,10 +2108,10 @@ Tortura 7
 Trattamento (i)
 – degradanti 7
 – in modo arbitrario 9
-– inumani 7
-Tribunale (i)
 
 131.233
+– inumani 7
+Tribunale (i)
 – amministrativi 83
 – astensione 49
 – cantonale 83
