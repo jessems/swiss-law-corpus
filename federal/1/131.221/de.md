@@ -4,8 +4,8 @@ sr: "131.221"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga"
 title: "Verfassung des Kantons Solothurn, vom 8. Juni 1986"
 lang: "de"
-version: "2013-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20130311/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20130311-de-pdf-a.pdf"
+version: "2013-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/2_642_626_526_fga/20130923/de/pdf-a/fedlex-data-admin-ch-eli-cc-1987-2_642_626_526_fga-20130923-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Solothurn
 
 131.221
 
-vom 8. Juni 1986 (Stand am 11. März 2013)1
+vom 8. Juni 1986 (Stand am 23. September 2013)1
 
 Das Volk des Kantons Solothurn,
 im Bewusstsein seiner Verantwortung vor Gott für Mensch, Gemeinschaft
@@ -974,11 +974,22 @@ getrennt. Keine dieser Behörden darf in den durch Verfassung oder Gesetz festge
 2 Niemand darf gleichzeitig Mitglied des Kantonsrates und des Regierungsrates oder
 
 Mitglied einer dieser Behörden und des Obergerichtes sein.
-3 Dem Kantonsrat dürfen Beamte und Angestellte der kantonalen Verwaltung, der
+4 Dem Kantonsrat ausserdem nicht angehören dürfen die nebenamtlichen Mitglieder
 
-Gerichte und der kantonalen Anstalten mit Verwaltungsaufgaben sowie die leitenden
-Funktionäre der übrigen kantonalen Anstalten nicht angehören.
+und Ersatzmitglieder kantonaler Gerichte, die der direkten Aufsicht des Kantonsrates
+unterstehen.27
+
+27
+
+Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Aug. 2013.
+Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 2 3931).
+
+15
+
+131.221
 Art. 59
+
+Kantonsverfassungen
 
 Wählbarkeit
 
@@ -988,12 +999,7 @@ rungsrat und in die Gerichte, soweit das Gesetz nicht zusätzliche Voraussetzung
 verlangt.
 2 Das Gesetz regelt die Wählbarkeit der übrigen Behördemitglieder und der Beamten.
 
-15
-
-131.221
 Art. 60
-
-Kantonsverfassungen
 
 Ämterbesetzung
 
@@ -1009,7 +1015,7 @@ Amtsperiode
 beträgt vier Jahre.
 2 Alle Wahlen erfolgen für eine Amtsperiode oder den Rest der Amtsperiode.
 
-Art. 6227
+Art. 6228
 
 Amtsgelöbnis
 
@@ -1043,8 +1049,7 @@ des Kantonsrates und des Regierungsrates rechtlich nicht verantwortlich gemacht
 werden. Der Kantonsrat kann jedoch mit der Zustimmung von zwei Dritteln der
 anwesenden Mitglieder die Immunität aufheben, wenn sie offensichtlich missbraucht
 wird.
-
-27
+28
 
 16
 
@@ -1061,7 +1066,7 @@ Art. 66
 Stellung
 
 Der Kantonsrat ist die gesetzgebende und oberste aufsichtführende Behörde des
-Kantons. Er zählt 100 Mitglieder.28
+Kantons. Er zählt 100 Mitglieder.29
 Art. 67
 
 Wahl und Sitzverteilung
@@ -1070,7 +1075,7 @@ Wahl und Sitzverteilung
 2 Die Zuteilung der Sitze an die Wahlkreise erfolgt durch Beschluss des Kantonsra-
 
 tes aufgrund der letzten per Stichtag nachgeführten kantonalen Bevölkerungsstatistik. Massgebend ist das Verhältnis der Einwohnerzahl der Wahlkreise zu derjenigen
-des Kantons.29
+des Kantons.30
 Art. 68
 
 Unabhängigkeit
@@ -1086,21 +1091,21 @@ Organisation und Verfahren
 Das Gesetz regelt die Grundzüge der Organisation des Kantonsrates und des Geschäftsverkehrs mit dem Regierungsrat und den obersten kantonalen Gerichten.
 Art. 70
 
-Verhältnis zum Regierungsrat30
+Verhältnis zum Regierungsrat31
 
 1 Der Kantonsrat kann dem Regierungsrat Aufträge erteilen. Im eigenen Zuständig-
 
-keitsbereich kann der Regierungsrat in begründeten Fällen vom Auftrag abweichen.31
+keitsbereich kann der Regierungsrat in begründeten Fällen vom Auftrag abweichen.32
 2 Die Mitglieder des Regierungsrates nehmen an den Sitzungen des Kantonsrates
 
 teil; sie haben beratende Stimme und können zu einer in Beratung stehenden Sache
 Anträge stellen.
 
-28
-
 29
+
 30
 31
+32
 
 Zweiter Satz angenommen in der Volksabstimmung vom 3. März 2002, in Kraft seit
 1. Mai 2004. Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1
@@ -1115,7 +1120,7 @@ Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004
 17
 
 131.221
-Art. 70bis 32
+Art. 70bis 33
 
 Kantonsverfassungen
 
@@ -1135,7 +1140,7 @@ gesetzen und Bundesbeschlüssen in Form der Verordnung. Er kann diese Befugnis
 im Einzelfall dem Regierungsrat übertragen.
 3 Zum Gegenstand eines nicht erfüllten Auftrags oder Planungsbeschlusses kann der
 
-Kantonsrat eine parlamentarische Initiative ergreifen. Das Gesetz regelt die Einzelheiten.33
+Kantonsrat eine parlamentarische Initiative ergreifen. Das Gesetz regelt die Einzelheiten.34
 Art. 72
 
 Staatsverträge und Konkordate
@@ -1147,7 +1152,7 @@ Abschluss ermächtigt ist.
 2 Der Kantonsrat kann an der Vorbereitung wichtiger Staatsverträge und Konkordate,
 
 die seiner Genehmigung unterliegen, teilnehmen.
-Art. 7334
+Art. 7335
 
 Politische Planung
 
@@ -1160,16 +1165,16 @@ nimmt davon Kenntnis.
 wicklung einer Staatsaufgabe in bestimmter Richtung.
 Art. 74
 
-Steuerung von Leistungen und Finanzen35
+Steuerung von Leistungen und Finanzen36
 
 1 Der Kantonsrat
 
 a.
 
-32
 33
 34
 35
+36
 
 18
 
@@ -1189,17 +1194,17 @@ Gewährleistungsbeschluss vom 14. März 2005 (BBl 2005 2355 Art. 1 Ziff. 2, 2004
 
 Solothurn
 
-b.36 setzt periodisch die Struktur und den Bestimmtheitsgrad der Budgetierung
+b.37 setzt periodisch die Struktur und den Bestimmtheitsgrad der Budgetierung
 fest, entscheidet über die wichtigen Fragen der Globalbudgets und beschliesst den Voranschlag;
-c.37 genehmigt den Geschäftsbericht.
+c.38 genehmigt den Geschäftsbericht.
 2 Der Kantonsrat verknüpft Beschlüsse über Finanzen mit den Leistungen, die dafür
 
-zu erbringen sind. Er achtet auf die Wirksamkeit aller Massnahmen des Kantons.38
+zu erbringen sind. Er achtet auf die Wirksamkeit aller Massnahmen des Kantons.39
 3 Durch
 
 Gesetz kann die vorläufige Bewilligung einer Ausgabe, welche keinen
 Aufschub erträgt, an die für die Finanzen zuständige Kommission delegiert werden.
-Die Bewilligung ist dem Kantonsrat zur Genehmigung vorzulegen.39
+Die Bewilligung ist dem Kantonsrat zur Genehmigung vorzulegen.40
 
 Art. 75
 
@@ -1216,9 +1221,9 @@ b.
 die Mitglieder und Ersatzrichter der Gerichte, soweit ihre Wahl nicht durch
 Verfassung oder Gesetz dem Volk übertragen ist;
 
-c.40 den Oberstaatsanwalt und dessen Stellvertreter;
-d.41 die Staatsanwälte;
-e.42 den leitenden und die weiteren Jugendanwälte;
+c.41 den Oberstaatsanwalt und dessen Stellvertreter;
+d.42 die Staatsanwälte;
+e.43 den leitenden und die weiteren Jugendanwälte;
 f.
 
 den Chef der Finanzkontrolle.
@@ -1232,13 +1237,13 @@ Weitere Befugnisse
 
 1 Der Kantonsrat
 
-36
 37
 38
 39
 40
 41
 42
+43
 
 a.
 
@@ -1271,7 +1276,7 @@ Kantonsverfassungen
 
 c.
 
-…43
+…44
 
 d.
 
@@ -1287,7 +1292,7 @@ entscheidet über Kompetenzkonflikte, soweit nicht ein Gericht zuständig ist;
 
 g.
 
-übt die den Kantonen in der Bundesverfassung44 eingeräumten Mitwirkungsrechte aus (Art. 86, 89, 89bis und 93 BV);
+übt die den Kantonen in der Bundesverfassung45 eingeräumten Mitwirkungsrechte aus (Art. 86, 89, 89bis und 93 BV);
 
 h.
 
@@ -1321,14 +1326,14 @@ Kantonsrates, die wichtigen Ziele und Mittel des staatlichen Handelns. Er plant 
 koordiniert die staatlichen Tätigkeiten.
 2 Er erstellt zu Beginn jeder Amtsperiode einen Legislaturplan und einen integrierten
 
-Aufgaben- und Finanzplan.45 Am Ende der Amtsperiode berichtet er dem Kantonsrat
+Aufgaben- und Finanzplan.46 Am Ende der Amtsperiode berichtet er dem Kantonsrat
 über die Ausführung.
-
-43
 
 44
 
 45
+
+46
 
 20
 
@@ -1359,7 +1364,7 @@ Gesetze, Staatsverträge und Konkordate.
 
 ne Verordnung oder Verordnungsänderung Einspruch einlegen. Wird der Einspruch
 durch die Mehrheit der anwesenden Kantonsräte bestätigt, so ist die Vorlage an den
-Regierungsrat zurückzuweisen. Das Kantonsratsgesetz regelt das nähere Verfahren.46
+Regierungsrat zurückzuweisen. Das Kantonsratsgesetz regelt das nähere Verfahren.47
 4 Der Regierungsrat kann überdies Verordnungen erlassen, um eingetretenen oder
 
 unmittelbar drohenden Störungen der öffentlichen Ordnung und Sicherheit sowie
@@ -1371,7 +1376,7 @@ Finanzbefugnisse
 1 Der Regierungsrat kann neue einmalige Ausgaben bis zum Betrag von 250 000
 
 Franken und jährlich wiederkehrende Ausgaben bis zum Betrag von 50 000 Franken
-beschliessen.47
+beschliessen.48
 2 Er kann Anleihen aufnehmen und erneuern.
 3 Er verfügt über das Finanzvermögen. Finanzielle Beteiligungen an privatrecht-
 
@@ -1383,7 +1388,7 @@ Leitung der Verwaltung
 
 1 Der Regierungsrat bestimmt im Rahmen von Verfassung und Gesetz die zweck-
 
-mässige Organisation der Verwaltung. Er sorgt für einen rechtmässigen und wirkungsorientierten Dienst an der Öffentlichkeit.48
+mässige Organisation der Verwaltung. Er sorgt für einen rechtmässigen und wirkungsorientierten Dienst an der Öffentlichkeit.49
 2 Er entscheidet nach Massgabe des Gesetzes über Verwaltungsbeschwerden. Artikel
 
 88 Absatz 3 gilt sinngemäss.
@@ -1393,9 +1398,9 @@ Weitere Zuständigkeiten
 
 1 Der Regierungsrat
 
-46
 47
 48
+49
 
 a.
 
@@ -1431,7 +1436,7 @@ e.
 
 nimmt Wahlen vor, soweit diese nicht anderen Organen übertragen sind;
 
-f.49
+f.50
 
 verleiht das Kantonsbürgerrecht.
 
@@ -1480,7 +1485,7 @@ sowie ausnahmsweise Privaten oder privatrechtlichen Organisationen übertragen.
 
 gestellt sein. Das Gesetz sorgt für eine angemessene Mitwirkung des Kantonsrates.
 
-49
+50
 
 22
 
@@ -1501,7 +1506,7 @@ a.
 
 die Grundlage der Organisation des Regierungsrates und der Departemente;
 
-b.50 die Grundzüge des Dienstrechts;
+b.51 die Grundzüge des Dienstrechts;
 c.
 
 das Verwaltungsverfahren und die Verwaltungsrechtspflege.
@@ -1546,13 +1551,13 @@ die Amtsgerichte;
 
 d.
 
-…51;
+…52;
 
 e.
 
 das Obergericht;
 
-f.52
+f.53
 
 weitere Gerichte und Schlichtungsbehörden nach Massgabe des Gesetzes.
 
@@ -1560,9 +1565,9 @@ weitere Gerichte und Schlichtungsbehörden nach Massgabe des Gesetzes.
 
 gebung zulässig.
 
-50
 51
 52
+53
 
 Angenommen in der Volksabstimmung vom 4. März 2001, in Kraft seit 1. Aug. 2001.
 Gewährleistungsbeschluss vom 11. Dez. 2001 (BBl 2001 6542 Art. 1 Ziff. 4 4879).
@@ -1582,12 +1587,12 @@ Strafgerichtsbarkeit
 
 1 Die Strafgerichtsbarkeit wird ausgeübt durch
 
-a. und b. …53;
+a. und b. …54;
 c.
 
 die Jugendgerichtspräsidenten;
 
-d.54
+d.55
 
 das Jugendgericht;
 
@@ -1603,31 +1608,31 @@ g.
 
 das Obergericht;
 
-h.55 den Haftrichter;
-…56.
+h.56 den Haftrichter;
+…57.
 
 i.
 
 2 Strafverfolgungsbehörden sind die Staatsanwaltschaft, die Jugendanwaltschaft, die
 
-Polizei und die Friedensrichter.57
+Polizei und die Friedensrichter.58
 3 Das Gesetz regelt die Strafbefehlskompetenz des Oberstaatsanwalts, der Staatsan-
 
 wälte, der Jugendanwälte, der Untersuchungsbeamten, der Friedensrichter sowie die
-Befugnis von Verwaltungsbehörden, Strafen zu verfügen.58
+Befugnis von Verwaltungsbehörden, Strafen zu verfügen.59
 Art. 91
 
 Verwaltungsgerichtsbarkeit
 
 Die Verwaltungsgerichtsbarkeit wird ausgeübt durch
 
-53
 54
 55
 56
 57
 58
 59
+60
 
 24
 
@@ -1649,7 +1654,7 @@ die Schätzungskommission;
 
 e.
 
-…59
+…60
 
 f.
 
@@ -1674,7 +1679,7 @@ Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 2 2891).
 
 Solothurn
 
-Art. 91bis 60
+Art. 91bis 61
 
 Gerichtsverwaltung
 
@@ -1727,7 +1732,7 @@ Ausländer
 Kanton und Gemeinden fördern in Zusammenarbeit mit privaten Organisationen
 Wohlfahrt und Eingliederung der Ausländer.
 
-60
+61
 
 Angenommen in der Volksabstimmung vom 28. Nov. 2004, in Kraft seit 1. Aug. 2005.
 Gewährleistungsbeschluss vom 6. Okt. 2005 (BBl 2005 5995 Art. 1 Ziff. 2 2891).
@@ -1850,7 +1855,7 @@ Art. 105
 
 1 Die Einwohnergemeinden errichten und führen die Volksschulen; der Kindergarten
 
-ist Teil der Volksschule.61
+ist Teil der Volksschule.62
 2 Der Kanton errichtet und führt die übrigen öffentlichen Schulen.
 3 Alle öffentlichen Schulen stehen unter der Aufsicht des Kantons.
 
@@ -1868,7 +1873,7 @@ beteiligen.
 
 Erwachsenenbildung.
 
-61
+62
 
 Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Aug. 2012.
 Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 5 4467).
@@ -1912,7 +1917,7 @@ Art. 110
 Ausbildungsbeiträge
 
 Der Kanton gewährt Ausbildungsbeiträge.
-Art. 11162
+Art. 11163
 Art. 112
 
 Staatsbürgerliche Bildung
@@ -1933,7 +1938,7 @@ Umweltschutz
 
 für den Schutz des Menschen und seiner natürlichen Umwelt vor schädlichen und
 lästigen Einwirkungen.
-62
+63
 
 28
 
@@ -2016,7 +2021,7 @@ der soziale Friede sind zu berücksichtigen.
 die Ziele der kantonalen Wirtschafts- und Sozialpolitik aus.
 5 Der Kanton trifft Massnahmen, um die Regelungsdichte und die administrative
 
-Belastung für Unternehmen, insbesondere für die kleinen und mittleren Unternehmen (KMU), so gering wie möglich zu halten.63
+Belastung für Unternehmen, insbesondere für die kleinen und mittleren Unternehmen (KMU), so gering wie möglich zu halten.64
 Art. 122
 
 Landwirtschaft
@@ -2057,7 +2062,7 @@ Regalien
 1 Dem Kanton stehen das Salz-, Jagd-, Fischerei- und Bergbauregal zu. Bestehende
 
 Privatrechte bleiben vorbehalten.
-63
+64
 
 30
 
@@ -2071,7 +2076,7 @@ Solothurn
 2 Die Regalien geben dem Kanton das ausschliessliche Recht zur wirtschaftlichen
 
 Betätigung und Nutzung. Er kann diese Rechte selber ausüben oder auf Dritte übertragen.
-Art. 12764
+Art. 12765
 Art. 128
 
 Wirtschaftspolizeiliche Vorschriften
@@ -2129,7 +2134,7 @@ allfällige weitere Einnahmen.
 2 Zweckverbände finanzieren ihre Ausgaben aus Leistungen der Mitglieder sowie
 
 aus Gebühren und Beiträgen. Sie erheben keine Steuern.
-64
+65
 
 Aufgehoben in der Volksabstimmung vom 4. Dez. 1994, mit Wirkung seit 16. Dez. 1994.
 Gewährleistungsbeschluss vom 14. März 1996 (BBl 1996 I 1357 Art. 1 Ziff. 5,
@@ -2204,19 +2209,19 @@ Grundsätze der Steuererhebung
 1 Alle Steuerpflichtigen sollen im Verhältnis ihrer Mittel an die Ausgaben des Kan-
 
 tons beitragen. Ausserordentliche und nicht periodische Einkünfte können getrennt
-vom übrigen Einkommen besteuert werden.65 Der Leistungswille des einzelnen und
+vom übrigen Einkommen besteuert werden.66 Der Leistungswille des einzelnen und
 die wirtschaftliche Leistungsfähigkeit müssen erhalten bleiben.
 2 Die Steuern der natürlichen Personen sind so zu bemessen, dass durch die Ehe-
 
-schliessung keine wesentliche Mehrbelastung entsteht; vorbehalten sind Steuererleichterungen nach Artikel 134.66
+schliessung keine wesentliche Mehrbelastung entsteht; vorbehalten sind Steuererleichterungen nach Artikel 134.67
 3 Bei der Besteuerung von Einkommen und Vermögen sind die Grundsätze einer
 
 angemessenen Progression anzuwenden. Diese Grundsätze können auch auf andere
 Steuern angewendet werden. Die kalte Progression ist periodisch auszugleichen.
 
-65
-
 66
+
+67
 
 32
 
@@ -2339,7 +2344,7 @@ Art. 141
 
 Aufhebung bisherigen Rechts
 
-1 Die Verfassung des Kantons Solothurn vom 23. Oktober 188767 ist aufgehoben.
+1 Die Verfassung des Kantons Solothurn vom 23. Oktober 188768 ist aufgehoben.
 
 Davon ausgenommen sind die Artikel 24, 26, 27 und 28, die längstens bis zur Gesamterneuerung des Kantonsrates im Jahre 1993 in Kraft bleiben.
 2 Bestimmungen im bisherigen Recht, die der vorliegenden Verfassung widerspre-
@@ -2358,7 +2363,7 @@ Verfassung nicht mehr zulässigen Verfahren geschaffen worden sind, gelten weite
 gung, welche dieser Verfassung widersprechen, entfallen spätestens nach Ablauf von
 fünf Jahren.
 
-67
+68
 
 34
 
@@ -2427,7 +2432,7 @@ Ehegatten sowie Ehegatten von Geschwistern.
 35
 
 131.221
-Art. 14968
+Art. 14969
 
 Kantonsverfassungen
 
@@ -2443,7 +2448,7 @@ Der Regierungsrat trifft abschliessend alle dazu notwendigen Entscheide.
 
 rechtes an den ausserordentlichen Bankrat der Solothurner Kantonalbank delegieren.
 
-68
+69
 
 36
 
@@ -2590,7 +2595,7 @@ Gesetze s. Rechtsetzung
 Gesundheitswesen 100
 Gewaltenteilung
 – funktionelle 581
-– personelle 582, 3
+– personelle 582, 3, 4
 Gewissensfreiheit 10
 Glaubensfreiheit 10
 Gleichheit 5, 7
@@ -2665,7 +2670,7 @@ Kantonsgebiet 41
 Kantonalbank 149
 Kantonale Behörden 58 ff.
 Kantonsrat
-– Wählbarkeit 591
+– Wählbarkeit 58, 591
 – Sitzungen 63
 – Funktion 66
 – Wahl 671
