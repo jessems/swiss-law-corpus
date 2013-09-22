@@ -4,8 +4,8 @@ sr: "131.233"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/523_fga"
 title: "Verfassung von Republik und Kanton Neuenburg, vom 24. September 2000"
 lang: "de"
-version: "2013-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20130311/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-523_fga-20130311-de-pdf-a.pdf"
+version: "2013-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/523_fga/20130923/de/pdf-a/fedlex-data-admin-ch-eli-cc-2001-523_fga-20130923-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfassung
 von Republik und Kanton Neuenburg
-vom 24. September 2000 (Stand am 11. März 2013)2
+vom 24. September 2000 (Stand am 23. September 2013)2
 
 Das Volk des Kantons Neuenburg,
 im Bewusstsein seiner Verantwortung gegenüber dem Menschen, der Gemeinschaft,
@@ -925,18 +925,15 @@ ausschliessliche Zuständigkeit des Staatsrates fallen.
 oder eine bedeutende Verringerung oder Erhöhung der Steuereinnahmen nach sich ziehen, müssen mit einer Mehrheit von drei Fünfteln
 der Mitglieder des Grossen Rates beschlossen werden. Das Gesetz
 umschreibt die Begriffe «neue bedeutende Ausgabe» sowie «bedeutende Verringerung und Erhöhung der Steuereinnahmen».12
-4 Die gleiche Mehrheit ist notwendig für die Annahme eines jährlichen
-
-Budgets, das den gesetzlichen Bestimmungen über die Begrenzung der
-Verschuldung widerspricht.13
+3bis Ebenfalls mit einer Mehrheit von drei Fünfteln der Mitglieder des
+Grossen Rates beschlossen werden müssen Gesetze und Dekrete, die
+bedeutende Einsparungen für den Kanton zur Folge haben, wenn sie
+im Hinblick auf die Einhaltung der gesetzlichen Bestimmungen über
 
 12
-13
 
 14
 
-Angenommen in der Volksabstimmung vom 5. Juni 2005, in Kraft seit 1. Juli 2005.
-Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 6 2813).
 Angenommen in der Volksabstimmung vom 5. Juni 2005, in Kraft seit 1. Juli 2005.
 Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 6 2813).
 
@@ -944,12 +941,18 @@ Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 6 2813).
 
 Neuenburg
 
+die Begrenzung der Verschuldung angenommen werden. Das Gesetz
+umschreibt den Begriff der «bedeutenden Einsparung».13
+4 Die gleiche Mehrheit ist notwendig für die Annahme eines jährlichen
+
+Budgets, das den gesetzlichen Bestimmungen über die Begrenzung der
+Verschuldung widerspricht.14
 Art. 58
 Planung
 
 Der Grosse Rat übt die Planungsbefugnisse aus, die das Gesetz ihm
 überträgt.
-Art. 5914
+Art. 5915
 
 Oberaufsicht
 
@@ -971,6 +974,11 @@ Befugnisse
 1 Der Grosse Rat:
 
 Art. 61
+
+13
+14
+15
+
 a.
 
 übt die Mitwirkungsrechte aus, die das Bundesrecht den Kantonen einräumt;
@@ -997,6 +1005,19 @@ f.
 
 beschliesst über Amnestie und Begnadigungen;
 
+Angenommen in der Volksabstimmung vom 17. Juni 2012, in Kraft seit 1. Sept. 2012.
+Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 6 3931).
+Angenommen in der Volksabstimmung vom 5. Juni 2005, in Kraft seit 1. Juli 2005.
+Gewährleistungsbeschluss vom 12. Juni 2006 (BBl 2006 6127 Art. 1 Ziff. 6 2813).
+Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 1. Jan. 2008.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417)
+
+15
+
+131.233
+
+Kantonsverfassungen
+
 g.
 
 entscheidet Zuständigkeitskonflikte zwischen kantonalen Behörden;
@@ -1009,17 +1030,6 @@ erfüllt die übrigen Aufgaben, die ihm die Gesetze übertragen.
 
 nimmt ferner diejenigen staatlichen Aufgaben wahr, die nicht
 einer anderen kantonalen Behörde übertragen sind.
-
-14
-
-Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 1. Jan. 2008.
-Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417)
-
-15
-
-131.233
-
-Kantonsverfassungen
 
 C. Organisation
 Art. 62
@@ -1055,8 +1065,14 @@ Art. 65
 Öffentlichkeit
 der Beratungen
 
+16
+
 Die Beratungen des Grossen Rates sind öffentlich. Das Gesetz regelt
 die Ausnahmen.
+
+131.233
+
+Neuenburg
 
 3. Kapitel: Staatsrat
 A. Zusammensetzung
@@ -1069,13 +1085,6 @@ bestehenden Staatsrat übertragen.
 2 Der Staatsrat wird nach dem Mehrheitswahlverfahren in zwei Wahl-
 
 gängen vom Volk gewählt. Das Panaschieren ist gestattet. Das Kantonsgebiet bildet einen einzigen Wahlkreis.
-
-16
-
-131.233
-
-Neuenburg
-
 Art. 67
 Amtsdauer
 
@@ -1112,6 +1121,12 @@ Grossen Rat oder eine von dessen Kommissionen zu konsultieren hat.
 Art. 71
 Finanzen
 
+17
+
+131.233
+
+Kantonsverfassungen
+
 1 Der Staatsrat entwirft den Voranschlag und legt die Staatsrechnung
 
 vor.
@@ -1123,14 +1138,8 @@ Vollzug
 
 Der Staatsrat sorgt für die korrekte Anwendung des kantonalen Rechts
 sowie für diejenige des Bundesrechts, soweit sie dem Kanton obliegt.
-
-17
-
-131.233
-
-Kantonsverfassungen
-
 Art. 73
+
 Aufsicht über
 die Gemeinden
 
@@ -1186,6 +1195,12 @@ sind.
 
 er sich versammeln kann.
 
+18
+
+131.233
+
+Neuenburg
+
 C. Organisation
 Art. 76
 Autonomie des
@@ -1202,17 +1217,9 @@ Departementseinteilung
 2 Er wählt jährlich eine Präsidentin oder einen Präsidenten.
 
 Art. 77
-
-18
-
 2 Die kantonale Verwaltung ist in Departemente gegliedert. Jedes Mit-
 
 glied des Staatsrates steht einem oder mehreren Departementen vor.
-
-131.233
-
-Neuenburg
-
 3 Der
 
 Staatsrat ernennt das Verwaltungspersonal; dieses untersteht
@@ -1252,6 +1259,12 @@ Art. 81
 Motion und
 Empfehlung
 
+19
+
+131.233
+
+Kantonsverfassungen
+
 1 Mit einer Motion kann der Grosse Rat den Staatsrat beauftragen, ihm
 
 einen Bericht oder einen Entwurf zu unterbreiten.
@@ -1272,12 +1285,6 @@ Die Mitglieder des Staatsrates können an den Sitzungen des Grossen
 Rates und an denjenigen seiner Kommissionen teilnehmen; sie haben
 das Recht, das Wort zu ergreifen und Anträge zu stellen.
 
-19
-
-131.233
-
-Kantonsverfassungen
-
 5. Kapitel: Richterliche Behörden
 Art. 83
 Gerichtsorganisation und
@@ -1289,7 +1296,7 @@ Gerichte
 straf- und verwaltungsrechtliche Streitigkeiten werden von
 Gerichten entschieden.
 
-3 Das Gesetz regelt die Aufsicht über die richterlichen Behörden.15
+3 Das Gesetz regelt die Aufsicht über die richterlichen Behörden.16
 
 Art. 84
 Mitglieder der
@@ -1313,8 +1320,19 @@ Art. 86
 Anwendbares
 Recht
 
+16
+
+20
+
 Die Gerichte wenden das Bundesrecht und das kantonale Recht an. Sie
 wenden Gesetzes- oder Verordnungsbestimmungen, die gegen übergeordnetes Recht verstossen, nicht an. Die bundesrechtlichen Regelungen über die Anwendung der Bundesgesetze bleiben vorbehalten.
+
+Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 1. Jan. 2008.
+Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417).
+
+131.233
+
+Neuenburg
 
 Fünfter Titel: Bezirke und Gemeinden
 1. Kapitel: Bezirke
@@ -1323,17 +1341,6 @@ Aufgaben
 
 1 Die Bezirke sind territoriale Einheiten des Kantons.
 2 Das Gesetz legt ihre Rolle fest.
-
-15
-
-20
-
-Angenommen in der Volksabstimmung vom 17. Juni 2007, in Kraft seit 1. Jan. 2008.
-Gewährleistungsbeschluss vom 12. Juni 2008 (BBl 2008 5787 Art. 1 Ziff. 4 1417).
-
-131.233
-
-Neuenburg
 
 Art. 88
 Zahl und Gebiet
@@ -1367,6 +1374,13 @@ Bestandesgarantie
 
 Gebietsübertragungen zwischen Gemeinden nur mit Zustimmung der
 betroffenen Gemeinden vorgenommen werden.
+
+21
+
+131.233
+
+Kantonsverfassungen
+
 Art. 92
 Interkommunale
 Zusammenarbeit
@@ -1386,23 +1400,17 @@ interkommunaler
 Finanzausgleich 2 Das Gesetz schafft einen Finanzausgleich, der die Ungleichheiten in
 
 der Finanzkraft der Gemeinden mildert.
-21
-
-131.233
-
-Kantonsverfassungen
-
 Art. 94
 Garantie der
 Gemeindeautonomie
 
 Die Autonomie der Gemeinden ist im Rahmen der kantonalen Gesetzgebung gewährleistet.
-Art. 95
 
 Organisation
 
 1 Jede Gemeinde hat einen Generalrat als gesetzgebende Behörde und
 
+Art. 95
 einen Gemeinderat als vollziehende Behörde.
 2 Generalrat und Gemeinderat werden für vier Jahre gewählt.
 3 Der Generalrat wird vom Volk der Gemeinde gewählt; die Wahl
@@ -1432,6 +1440,12 @@ prüft, ob die Tätigkeit der Gemeindebehörden dem Recht
 entspricht. Das Gesetz kann die Aufsicht des Staates in bestimmten
 Bereichen auf die Prüfung der Zweckmässigkeit der Gemeindebeschlüsse ausdehnen.
 
+22
+
+131.233
+
+Neuenburg
+
 3 Ergreift eine Gemeindebehörde eine Massnahme, zu der die Gesetz-
 
 gebung sie verpflichtet, trotz gebührender Aufforderung nicht, so kann
@@ -1454,12 +1468,6 @@ Staat ist von den Kirchen und den anderen Religionsgemeinschaften getrennt. Er k
 3 Die Unabhängigkeit der Kirchen und der anderen Religionsgemein-
 
 schaften ist gewährleistet.
-22
-
-131.233
-
-Neuenburg
-
 Art. 98
 Anerkannte
 Kirchen
@@ -1492,6 +1500,12 @@ Andere Religionsgemeinschaften können darum ersuchen, als Institutionen von öf
 regelt auch deren Wirkungen, sofern diese nicht Gegenstand eines
 Konkordats sind.
 
+23
+
+131.233
+
+Kantonsverfassungen
+
 Siebter Titel: Verfassungsrevision
 Art. 100
 Grundsätze
@@ -1521,13 +1535,6 @@ Rat ausgearbeitet werden soll.
 3 Soll die Revision von einem Verfassungsrat ausgearbeitet werden, so
 
 gilt für dessen Zusammensetzung Artikel 52.
-
-23
-
-131.233
-
-Kantonsverfassungen
-
 Art. 102
 Teilrevision
 
@@ -1557,12 +1564,18 @@ Art. 103
 Zweimalige
 Lesung
 
+24
+
 Jede Verfassungsrevision, ob Total- oder Teilrevision, muss vom
 Grossen Rat zweimal beraten werden; am Ende jeder Lesung steht eine
 Abstimmung des Grossen Rates. Die zweite Lesung darf erst einen
 Monat nach der ersten stattfinden.
-Art. 104
 
+131.233
+
+Neuenburg
+
+Art. 104
 Abschliessende
 Volksabstimmung
 
@@ -1571,8 +1584,6 @@ Auf jeden Fall tritt die neue Verfassung oder die Teilrevision der Verfassung er
 Achter Titel: Schlussbestimmungen
 Art. 105
 Aufhebung bisherigen Rechts
-
-24
 
 Es werden aufgehoben:
 a.
@@ -1589,16 +1600,12 @@ c.
 das Verfassungsdekret vom 29. Januar 1979 betreffend die Anwendung des Bundesgesetzes über die friedliche Verwendung
 der Atomenergie und den Strahlenschutz.
 
-Neuenburg
-
-131.233
-
+Art. 106
 Formelle
 Anpassungen
 
 1 Der Grosse Rat passt diese Verfassung formell den Änderungen der
 
-Art. 106
 Verfassung von Republik und Kanton Neuenburg vom 21. November
 1858 an, denen das Volk nach dem 25. April 2000 zugestimmt hat.
 2 Er
@@ -1611,16 +1618,16 @@ Art. 107
 Inkrafttreten
 
 1 Diese Verfassung wird dem Volk zur Abstimmung unterbreitet.
-2 Der Grosse Rat bestimmt das Inkrafttreten.16
+2 Der Grosse Rat bestimmt das Inkrafttreten.17
 
 Übergangsbestimmung zur Änderung vom
-26. September 201017
+26. September 201018
 Die Wahl der Deputation des Kantons im schweizerischen Ständerat
 gemäss dem Proporzwahlsystem findet gleichzeitig mit der nächsten
 Wahl in den Nationalrat statt.
 
-16
 17
+18
 
 Sie tritt am 1. Jan. 2002 in Kraft (Dekret des Grossen Rats vom 19. Juni 2001).
 Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 20. April 2011.
@@ -1660,7 +1667,7 @@ Ausbildung
 – Rechte des Kindes 142
 – Massnahmen 341
 Ausgaben
-– Kompetenzen des Grossen Rates 572
+– Kompetenzen des Grossen Rates 57
 – Kompetenzen des Staatsrates 712
 Ausländer
 – Aufnahme und Integration 5
@@ -1715,6 +1722,7 @@ Eidgenossenschaft
 Eigentum
 – Eigentumsgarantie, Enteignung 25
 Einbürgerung 74
+Einsparung 573bis
 Empfehlung
 – des Grossen Rates 812
 Energie
