@@ -4,62 +4,60 @@ sr: "131.234"
 eli: "https://fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga"
 title: "Costituzione della Repubblica e Cantone di Ginevra, del 24 maggio 1847"
 lang: "it"
-version: "2013-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga/20130311/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1_1425_1433_453_fga-20130311-it-pdf-a.pdf"
+version: "2013-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1959/1_1425_1433_453_fga/20130923/it/pdf-a/fedlex-data-admin-ch-eli-cc-1959-1_1425_1433_453_fga-20130923-it-pdf-a.pdf"
 format: "pdf"
 ---
 
-131.234
-
-Traduzione1
-
 Costituzione
 della Repubblica e Cantone di Ginevra
-del 24 maggio 1847 (Stato 11 marzo 2013)2
 
-Il Popolo ginevrino si è dato la presente Costituzione:
+131.234
 
-Titolo I
+(Cost.-GE)
+del 14 ottobre 2012 (Stato 20 marzo 2014)1
 
-Statuto politico
+Preambolo
+Il Popolo di Ginevra,
+cosciente del proprio retaggio umanistico, spirituale, culturale e scientifico e della
+propria appartenenza alla Confederazione Svizzera,
+conscio della ricchezza costituita dagli apporti consecutivi e dalla diversità dei
+propri membri,
+determinato a rinnovare il contratto sociale al fine di preservare la giustizia e la pace
+e a garantire il benessere delle generazioni attuali e future,
+convinto dell’apertura di Ginevra al mondo, della sua vocazione umanitaria e dei
+principi della Dichiarazione universale dei diritti dell’uomo,
+determinato a consolidare una repubblica fondata sulle decisioni della maggioranza
+e sul rispetto delle minoranze,
+nel rispetto del diritto federale e di quello internazionale,
+adotta la presente Costituzione:
 
+Titolo primo:
 Art. 1
-Sovranità
 
-1 La Repubblica di Ginevra è uno dei Cantoni sovrani della Confede-
+Disposizioni generali
 
-razione Svizzera.
-2 La sovranità risiede nel Popolo; tutti i poteri politici e tutte le funzio-
+Repubblica e Cantone di Ginevra
 
-ni pubbliche non sono altro che una delega della suprema autorità del
-Popolo.
-3 Il Popolo si compone dell’insieme dei cittadini.
-4 La forma di governo è una democrazia rappresentativa.
+1 La Repubblica di Ginevra è uno Stato di diritto democratico fondato sulla libertà,
 
-Titolo II
+sulla giustizia, sulla responsabilità e sulla solidarietà.
+2 È uno dei Cantoni sovrani della Confederazione Svizzera ed esercita tutte le com-
 
-Dichiarazione dei diritti individuali
-
+petenze che la Costituzione federale non attribuisce alla Confederazione.
 Art. 2
-Uguaglianza
-giuridica
 
-1 Tutti i Ginevrini sono uguali dinanzi alla legge.
-2 Il Popolo ginevrino rinuncia a qualsiasi distinzione di territori e a
-qualsiasi disparità di diritti che dovessero risultare da trattati o da una
-diversità di origine tra i cittadini del Cantone.
+Esercizio della sovranità
 
-Aggiornata il 7 nov. 1958, accettata nella votazione popolare del 7 dic. 1958, in vigore il 19 dic.
-1958 (Recueil authentique des lois et actes du Gouvernement de la République et Canton de
-Genève, RG, 144 217 298). Garanzia dell’AF del 12 giu. 1959, con la riserva che gli art. 10, 21,
-43, 107, 127, 176 e 178 siano applicati conformemente al diritto federale, segnatamente agli art.
-12, 19, 43, 60 e 69ter Cost. (FF 1959 558 453; CS 1 3). Vedi ora la Costituzione federale del 18
-apr. 1999 (RS 101).
+1 La sovranità appartiene al Popolo, che l’esercita direttamente o per il tramite dei
+
+suoi rappresentanti eletti. Tutti i poteri politici e tutte le funzioni pubbliche non sono
+altro che una delega della suprema autorità del Popolo.
+
+Accettata nella votazione popolare del 14 ott. 2012, in vigore dal 1° giu. 2013. Garanzia
+federale del 20 mar. 2014 (FF 2014 2701, 2013 7969 7977).
 1
-Il testo nella lingua originale è pubblicato sotto lo stesso numero nell’ediz. franc. della
-presente Raccolta.
-2
-La presente pubblicazione si basa sulle modifiche contenute nei messaggi concernenti il
+La presente pubblicazione si basa sulle mod. contenute nei messaggi concernenti il
 conferimento della garanzia federale pubblicati nel FF. Può divergere temporaneamente
 dalla versione pubblicata nella raccolta cantonale delle leggi. Lo stato corrisponde quindi
 alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubblicato nel FF.
@@ -70,286 +68,266 @@ alla data dell’ultimo decreto dell’AF che accorda la garanzia federale pubbl
 
 Costituzioni cantonali
 
-Art. 2 A3
-Parità dei sessi
+2 Le strutture e l’autorità dello Stato sono fondate sul principio della divisione dei
 
-1 L’uomo e la donna hanno pari diritti.
-2 È compito delle autorità legislative ed esecutive prendere provvedi-
+poteri.
+3 Le autorità collaborano per conseguire gli scopi dello Stato.
 
-menti per garantire l’attuazione di questo principio, e compito delle
-autorità giudiziarie vigilare sul suo rispetto.
-Art. 2 B4
-Famiglia
-
-La famiglia è la cellula fondamentale della società. Il suo ruolo in seno
-alla comunità va rafforzato.
 Art. 3
 
-Libertà individuale
+Laicità
 
-1 La libertà individuale è garantita.
-2 …5
+1 Lo Stato è laico. Osserva la neutralità religiosa.
+2 Non stipendia né sovvenziona alcuna attività di culto.
+3 Le autorità curano le relazioni con le comunità religiose.
 
-Art. 46
-Presunzione
-d’innocenza
+Art. 4
 
-Chiunque sia accusato di un reato è presunto innocente fintanto che la
-sua colpevolezza non sia stata legalmente accertata.
+Territorio
+
+Il Cantone comprende il territorio che gli è garantito dalla Confederazione. È costituito da Comuni.
 Art. 5
 
-Foro naturale
+Lingua
 
-Nessuno può essere sottratto ai suoi giudici naturali.
+1 La lingua ufficiale è il francese.
+2 Lo Stato promuove l’insegnamento e l’uso della lingua francese. Ne garantisce la
 
-Inviolabilità
-della proprietà
-
-1 La proprietà è inviolabile.
-
+tutela.
 Art. 6
-2 Tuttavia, nell’interesse dello Stato o di un Comune, la legge può esi-
 
-gere l’alienazione di una proprietà fondiaria, previa corresponsione di
-una giusta indennità. In tal caso, l’utilità pubblica o comunale è dichiarata dal potere legislativo e l’indennità stabilita dai tribunali.
-Art. 77
-Confisca
+Diritto di cittadinanza
 
-3
-4
-5
-6
-7
+La legge disciplina l’acquisto e la perdita della cittadinanza ginevrina.
 
-2
+Art. 7
 
-La confisca generale dei beni è inammissibile.
+Stemma e motto
 
-Accettato nella votazione popolare del 6 dic. 1987, in vigore dal 14 dic. 1987. Garanzia
-dell’AF del 21 giu. 1989 (FF 1989 II 774 art. 1 n. 4, 1988 III 441).
-Originario art. 2 A. Accettato nella votazione popolare del 2 dic. 1984, in vigore dal
-30 dic. 1984. Garanzia dell’AF del 3 ott. 1985 (FF 1985 II 1217 art. 1 n. 2 493).
-Abrogato nella votazione popolare del 25 set. 1977, con effetto dal 1° gen. 1978. Garanzia
-dell’AF del 20 giu. 1978 (FF 1978 I 1522 art. 1 n. 6 1197).
-Accettato nella votazione popolare del 25 set. 1977, in vigore dal 1° gen. 1978. Garanzia
-dell’AF del 20 giu. 1978 (FF 1978 I 1522 art. 1 n. 6 1197).
-Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia
-dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 4, 2010 4295).
+1 Lo stemma della Repubblica e Cantone di Ginevra rappresenta la
 
-131.234
-
-Ginevra
+fusione dell’aquila nera con testa coronata su fondo giallo e della
+chiave d’oro su fondo rosso. Il cimiero rappresenta un sole che si leva
+sul bordo superiore e che riporta il trigramma IHS in lettere greche.
+2 Il motto è «Post tenebras lux».
 
 Art. 8
-Libertà della
-stampa
 
-1 La libertà della stampa è pienamente riconosciuta.
-2 La legge ne reprime l’abuso.
-3 La censura preliminare è inammissibile.
-4 Le pubblicazioni della stampa non possono essere gravate da misure
+Scopi
 
-fiscali.
+La Repubblica e Cantone di Ginevra garantisce i diritti fondamentali e s’impegna
+per la prosperità comune, la coesione e la pace sociale, la sicurezza e la salvaguardia
+delle basi naturali della vita.
 Art. 9
-Libertà
-di domicilio
 
-1 A tutti i cittadini è garantita la libertà di domicilio.
-2 Lo stesso vale per la libertà d’industria, con le eventuali modifiche
+Principi dell’attività pubblica
 
-introdotte dalla legge nell’interesse generale.
-Art. 10
-Libertà
-d’insegnamento
+1 Lo Stato agisce al servizio della collettività, in complemento all’iniziativa privata e
 
-1 La libertà d’insegnamento è garantita a tutti i Ginevrini, ferme re-
+alla responsabilità individuale.
+2 L’attività pubblica è fondata sul diritto ed è nell’interesse pubblico. È proporziona-
 
-stando le disposizioni prescritte dalle leggi nell’interesse dell’ordine
-pubblico o dei buoni costumi.
-2 Gli stranieri possono accedere all’insegnamento solo previa autoriz-
-
-zazione del Consiglio di Stato.
-Art. 10 A8
-Custodia diurna
-
-1 Durante la scolarità obbligatoria le famiglie i cui figli frequentano la
-
-scuola pubblica possono ricorrere alla custodia diurna tutti i giorni di
-apertura scolastica. Le attività e le prestazioni devono essere differenziate a seconda che siano destinate a fanciulli o ad adolescenti. La
-frequentazione della custodia diurna è facoltativa.
-2 La custodia diurna completa l’orario scolastico.
-3 A dipendenza del livello scolastico, l’organizzazione e il finanzia-
-
-mento della custodia diurna spettano ai Comuni o allo Stato. La custodia diurna è svolta in collaborazione con le organizzazioni, gli enti o le
-associazioni pubbliche o private riconosciute dallo Stato e dai Comuni.
-Lo Stato assicura la diversificazione e la qualità dell’offerta su tutto il
-territorio cantonale.
-4 Ai genitori è chiesta una partecipazione finanziaria.
-
-8
-
-Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 21 dic. 2010. Garanzia
-dell’AF del 6 mar. 2012 (FF 2012 3443 art. 1 n. 7, 2011 7145).
-
-3
-
-131.234
-
-Costituzioni cantonali
-
-Art. 10 B9
-Diritto
-all’alloggio
-
-1 Il diritto all’alloggio è garantito.
-2 Lo Stato e i Comuni promuovono mediante misure appropriate la
-
-realizzazione di alloggi, in locazione o in proprietà, consoni ai bisogni
-della popolazione.
-3 A tal fine e nei limiti del diritto federale, essi attuano una politica so-
-
-ciale dell’alloggio, segnatamente mediante:
-a.
-
-la lotta alla speculazione fondiaria;
-
-b.
-
-la costruzione e il sovvenzionamento di alloggi, con priorità
-alle abitazioni a bassa pigione;
-
-c.
-
-una politica attiva di acquisizione di terreni;
-
-d.
-
-la concessione di diritti di superficie a enti che desiderino costruire abitazioni popolari e non abbiano fini di lucro;
-
-e.
-
-incentivi alla ricerca di soluzioni edilizie economiche;
-
-f.
-
-misure atte a rimettere sul mercato alloggi lasciati vuoti per fini speculativi;
-
-g.
-
-misure atte ad evitare che persone vengano a trovarsi senza un
-alloggio, segnatamente in caso di evacuazione forzata;
-
-h.
-
-una politica attiva di concertazione in caso di conflitti in materia di alloggi.10
-
-Art. 11
-Diritto di
-petizione
-
-1 Il diritto di rivolgere petizioni al Gran Consiglio e alle altre autorità
-costituite è garantito.
-2 La legge ne disciplina l’esercizio.
-
-Titolo III11
-Libertà individuale e inviolabilità del domicilio
-Art. 1212
-Libertà
-individuale
-
-9
-10
-11
-12
-
-4
-
-Nessuno può essere privato della sua libertà, se non alle condizioni
-previste dalla legge.
-
-Originario art. 10 A. Accettato nella votazione popolare del 16 feb. 1992, in vigore dal
-7 mar. 1992. Garanzia dell’AF del 17 dic. 1992 (FF 1994 III 819 art. 1 n. 4, 1992 V 973).
-Accettato nella votazione popolare del 28 nov. 1993, in vigore dal 18 dic. 1993. Garanzia
-dell’AF del 14 dic. 1994 (FF 1995 I 10 art. 1 n. 3, 1994 II 1241).
-Accettato nella votazione popolare del 25 set. 1977, in vigore dal 1° gen. 1978. Garanzia
-dell’AF del 20 giu. 1978 (FF 1978 I 1522 art. 1 n. 6 1197).
-Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia
-dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 4, 2010 4295).
+ta allo scopo prefissato.
+2
 
 131.234
 
 Ginevra
 
+3 È esercitata in maniera trasparente, secondo i principi della buona fede, nel rispetto
+
+del diritto federale e del diritto internazionale.
+4 Deve essere pertinente, efficace ed efficiente.
+
+Art. 10
+
+Sviluppo sostenibile
+
+L’attività pubblica si svolge nell’ambito di uno sviluppo equilibrato e sostenibile.
+Art. 11
+
+Informazione
+
+1 Lo Stato informa in modo ampio, consulta in modo regolare e appronta quadri di
+
+concertazione.
+2 Le norme di diritto sono pubblicate. Le relative direttive sono pubblicate, a meno
+
+che un interesse pubblico preponderante non vi si opponga.
+Art. 12
+
+Responsabilità
+
+1 Lo Stato risponde dei danni illecitamente causati dai propri agenti nell’esercizio
+
+delle attività ufficiali.
+2 La legge stabilisce a quali condizioni lo Stato risponde dei danni che i suoi agenti
+
+causano lecitamente nell’esercizio delle attività ufficiali.
 Art. 13
-Inviolabilità
-del domicilio
 
-Il domicilio è inviolabile.
-Art. 14 a 3713
-Art. 38
+Responsabilità individuale
 
-Arresto personale per debiti
+1 Tutti devono rispettare l’ordinamento giuridico.
+2 Ognuno assume la propria parte di responsabilità verso se stesso, la propria fami-
 
-L’arresto personale per debiti è vietato.
-Art. 3914
+glia, gli altri, la collettività, le generazioni future e l’ambiente.
 
-Ambito disciplinato dalla legge
+Titolo secondo: Diritti fondamentali
+Art. 14
 
-La legge disciplina quanto concerne:
-a.
+Dignità
 
-le visite domiciliari necessarie alla salvaguardia della salute e
-della salubrità pubblica;
+1 La dignità umana è inviolabile.
+2 La pena di morte è vietata.
 
-b.
+Art. 15
 
-le visite domiciliari in caso di costruzioni pericolose o nocive
-per il pubblico;
+Uguaglianza giuridica
 
-c.
+1 Tutti sono uguali davanti alla legge.
+2 Nessuno deve essere discriminato, in particolare a causa dell’origine, della situa-
 
-le misure amministrative relative agli alienati, agli alcolisti e ai
-tossicodipendenti;
+zione sociale, dell’orientamento sessuale, delle convinzioni o di una disabilità.
+3 Donne e uomini hanno pari diritti. La legge ne assicura l’uguaglianza, di diritto e
 
-d.
+di fatto, in particolare per quanto concerne la famiglia, la formazione e il lavoro.
+4 Donne e uomini hanno diritto a un salario uguale per un lavoro di uguale valore.
 
-i controlli d’identità;
+3
 
-e.
+131.234
+Art. 16
 
-le misure penali applicabili ai fanciulli e agli adolescenti;
+Costituzioni cantonali
 
-f.
+Diritti dei disabili
 
-i provvedimenti di espulsione e di estradizione.
+1 Per i disabili, l’accesso a edifici, impianti e attrezzature, nonché la fruizione di
 
-Titolo IV
+prestazioni destinate al pubblico sono garantiti.
+2 Nei rapporti con lo Stato, i disabili hanno il diritto di ricevere informazioni e di
 
-Qualità di cittadino
+comunicare in forma adeguata alle loro esigenze e capacità.
+3 La lingua dei segni è riconosciuta.
 
-Art. 4015
-Cittadinanza
+Art. 17
 
-13
-14
-15
+Divieto dell’arbitrarietà e tutela della buona fede
 
-Sono cittadini ginevrini, senza distinzione di sesso:
-a.
+Ognuno ha il diritto di essere trattato in modo non arbitrario e secondo il principio
+della buona fede.
+Art. 18
 
-coloro che sono riconosciuti tali dalle leggi politiche anteriori;
+Diritto alla vita e all’integrità
 
-b.
+1 Ognuno ha il diritto alla protezione della propria vita e della propria integrità fisica
 
-coloro che acquistano la cittadinanza ginevrina conformemente
-al diritto federale e alle disposizioni cantonali in materia.
+e psichica.
+2 La tortura nonché ogni altro genere di trattamento o punizione crudele, inumano o
 
-Abrogati nella votazione popolare del 17 mag. 2009, con effetto dal 1° gen. 2011.
-Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 4, 2010 4295).
-Accettato nella votazione popolare del 26 set. 1982, in vigore dal 16 ott. 1982. Garanzia
-dell’AF del 22 giu. 1983 (FF 1983 II 688 art. 1 n. 4 433).
-Accettato nella votazione popolare del 27 set. 1992, in vigore dal 17 ott. 1992. Garanzia
-dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 10, II 163).
+degradante sono vietati.
+3 Nessuno può essere rinviato in uno Stato in cui rischia la tortura o un altro genere
+
+di trattamento o punizione crudele o inumano o altri gravi danni alla propria integrità.
+Art. 19
+
+Diritto a un ambiente sano
+
+Ognuno ha il diritto di vivere in un ambiente sano.
+Art. 20
+
+Libertà personale
+
+Ognuno ha diritto alla libertà personale, alla sicurezza e alla libertà di movimento.
+Art. 21
+
+Protezione della sfera privata
+
+1 Ognuno ha diritto al rispetto della sua vita privata e familiare, del suo domicilio,
+
+della sua corrispondenza e delle sue comunicazioni.
+2 Ognuno ha diritto d’essere protetto da un impiego abusivo dei suoi dati personali.
+
+Art. 22
+
+Matrimonio, famiglia e altri modi di vita
+
+Ognuno ha il diritto di contrarre matrimonio, di costituire un’unione domestica
+registrata, di fondare una famiglia o di scegliere un altro modo di vita, da solo o in
+comune.
+Art. 23
+
+Diritti dei fanciulli
+
+1 I diritti fondamentali dei fanciulli devono essere rispettati.
+
+4
+
+131.234
+
+Ginevra
+
+2 L’interesse preminente del fanciullo e il suo diritto di essere sentito sono garantiti
+
+per le decisioni e le procedure che lo concernono.
+3 Il fanciullo è protetto contro ogni forma di maltrattamento, di sfruttamento, di
+
+trasferimento illecito o di prostituzione.
+4 Il diritto a un assegno di nascita o di adozione e a un assegno mensile per ogni
+
+fanciullo è garantito.
+Art. 24
+
+Diritto alla formazione
+
+1 Il diritto all’istruzione, alla formazione e al perfezionamento è garantito.
+2 Ognuno ha diritto a una formazione iniziale pubblica gratuita.
+3 Chiunque
+
+sia sprovvisto delle risorse finanziarie necessarie a una formazione
+riconosciuta ha il diritto di ottenere un aiuto dallo Stato.
+Art. 25
+
+Libertà di credo e di coscienza
+
+1 La libertà di credo e di coscienza è garantita.
+2 Ognuno ha il diritto di scegliere liberamente le proprie convinzioni religiose o
+
+filosofiche e di professarle individualmente o in comunità.
+3 Ognuno ha il diritto di aderire a una comunità religiosa e di uscirne.
+4 Nessuno può essere tenuto a contribuire alle spese di un culto.
+
+Art. 26
+
+Libertà di opinione e di espressione
+
+1 Ognuno ha il diritto di formarsi una propria opinione, di esprimerla e di diffonderla
+
+liberamente.
+2 Ognuno ha il diritto di ricevere liberamente informazioni, nonché di procurarsele
+
+presso fonti accessibili a tutti e di diffonderle.
+3 Chiunque, in buona fede e per salvaguardare l’interesse generale, riveli agli organi
+
+competenti comportamenti illegali constatati in maniera lecita beneficia di una
+protezione adeguata.
+Art. 27
+
+Libertà dei media
+
+1 La libertà dei media e il segreto delle fonti sono garantiti.
+2 La censura è vietata.
+
+Art. 28
+
+Diritto all’informazione
+
+1 Il diritto all’informazione è garantito.
+2 Ognuno ha il diritto di prendere conoscenza delle informazioni e di consultare i
+
+documenti ufficiali, a meno che interessi preponderanti non vi si oppongano.
+3 L’accesso ai media di servizio pubblico è garantito.
 
 5
 
@@ -357,578 +335,552 @@ dell’AF del 14 dic. 1993 (FF 1993 IV 548 art. 1 n. 10, II 163).
 
 Costituzioni cantonali
 
-Art. 4116
-Diritti
-politici
+4 Ognuno ha il diritto a un’informazione sufficiente e pluralista che gli permetta di
 
-I cittadini, senza distinzione di sesso, che hanno compiuto i 18 anni di
-età possono esercitare i diritti politici, eccetto che rientrino in uno dei
-casi previsti dall’articolo 43.
-Art. 4217
+partecipare pienamente alla vita politica, economica, sociale e culturale.
+Art. 29
 
-Diritto degli
-stranieri di
-votare e firmare
-iniziative e
-referendum in
-materia comunale
+Libertà dell’arte
 
-1 Gli stranieri legalmente domiciliati in Svizzera da almeno 8 anni
+La libertà dell’arte e della creazione artistica è garantita.
+Art. 30
 
-esercitano il diritto di votare e firmare iniziative e referendum in materia comunale nel loro luogo di domicilio.
-2 Per il resto, si applicano le legislazioni federale e cantonale pertinen-
+Libertà della scienza
 
-ti.
-Art. 43
+La libertà della ricerca e dell’insegnamento scientifici è garantita.
+Art. 31
 
-Privazione dei
-diritti politici18
+Libertà d’associazione
 
-Non possono esercitare diritti politici nel Cantone:
-a.19 gli interdetti per infermità o debolezza mentali;
-b.
+La libertà d’associazione è garantita.
+Art. 32
 
-coloro che esercitano diritti politici fuori del Cantone;
+Libertà di riunione e di manifestazione
 
-c.
+1 La libertà di riunione e di manifestazione è garantita.
+2 La legge può sottoporre ad autorizzazione le riunioni e le manifestazioni su suolo
 
-coloro che sono al servizio di una potenza straniera.
+pubblico.
+Art. 33
 
-Art. 4420
-Art. 45
-Servizio
-militare
+Diritto di petizione
 
-Ogni Svizzero che abiti nel Cantone di Ginevra è tenuto a prestare
-servizio militare, salvi i casi di dispensa determinati dalla legge.
+1 Ognuno ha il diritto, senza che gliene derivino pregiudizi, di rivolgere petizioni
 
-Titolo V
+alle autorità e di raccogliere firme a tal fine.
+2 Le autorità esaminano le petizioni loro rivolte. Forniscono una risposta al più
 
-Consiglio generale
+presto.
+Art. 34
 
-Art. 46
-Consiglio
-generale
+Garanzia della proprietà
 
-16
-17
-18
-19
-20
+1 La proprietà è garantita.
+2 In caso d’espropriazione o di restrizione equivalente della proprietà è dovuta piena
+
+indennità.
+Art. 35
+
+Libertà economica
+
+1 La libertà economica è garantita.
+2 Include in particolare la libera scelta della professione e dell’impiego, il libero
+
+accesso a un’attività economica privata e il suo libero esercizio.
+Art. 36
+
+Libertà sindacale
+
+1 La libertà sindacale è garantita.
+2 Nessuno deve subire pregiudizi a causa della sua appartenenza a un sindacato o a
+
+causa della sua attività sindacale.
 
 6
-
-Il Consiglio generale è costituito dal corpo elettorale, quando agisce
-collettivamente; esso non ha funzione deliberativa.
-
-Accettato nella votazione popolare del 15 giu. 1980, in vigore dal 5 lug. 1980. Garanzia
-dell’AF del 4 mar. 1981 (FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
-Accettato nella votazione popolare del 24 apr. 2005, in vigore dal 2 giu. 2005. Garanzia
-dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 7 2609).
-Accettato nella votazione popolare del 15 giu. 1980, in vigore dal 5 lug. 1980. Garanzia
-dell’AF del 4 mar. 1981 (FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
-Accettata nella votazione popolare del 15 giu. 1980, in vigore dal 5 lug. 1980. Garanzia
-dell’AF del 4 mar. 1981 (FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
-Abrogato nella votazione popolare del 15 giu. 1980, con effetto dal 5 lug. 1980. Garanzia
-dell’AF del 4 mar. 1981 (FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
 
 131.234
 
 Ginevra
 
-Art. 47
-Competenze
+3 Le informazioni sindacali sono consultabili sul posto di lavoro.
+4 I conflitti sono innanzitutto composti in via negoziale o conciliativa.
 
-1 Il Consiglio generale elegge direttamente il potere legislativo, il pote-
+Art. 37
 
-re esecutivo, il potere giudiziario e la Corte dei conti.21
-2 Esso vota su tutte le modifiche e aggiunte alla presente Costituzione,
+Diritto di sciopero
 
-nonché sulle modifiche della Costituzione federale.22
-Art. 48
-Votazioni ed
-elezioni
+1 Il diritto di sciopero e il diritto di serrata sono garantiti se si riferiscono ai rapporti
 
-1 In tutte le votazioni ed elezioni, l’elettore esercita il diritto di voto nel
+di lavoro e sono conformi agli obblighi di preservare la pace del lavoro o di ricorrere
+alla conciliazione.
+2 La legge può vietare lo sciopero a determinate categorie di persone o limitarne
 
-Comune sui cui registri elettorali è iscritto.
-2 L’elettore può votare presso un seggio elettorale, per corrispondenza
+l’uso per garantire un servizio minimo.
+Art. 38
 
-o, nella misura prevista dalla legge, per via elettronica.23
-3 Le elezioni cantonali si svolgono a scrutinio segreto e di lista.24
-4 Le operazioni elettorali sono controllate da una commissione eletto-
+Diritto all’alloggio
 
-rale centrale nominata dal Consiglio di Stato.25
-5 La Cancelleria dello Stato è incaricata di accertare i risultati delle
+Il diritto all’alloggio è garantito. Chiunque si trovi in stato di bisogno ha il diritto di
+essere alloggiato in modo appropriato.
+Art. 39
 
-votazioni e inoltre, per le elezioni, di procedere a uno spoglio centralizzato.26
-6 Il risultato delle operazioni elettorali è accertato dal Consiglio di Sta-
+Diritto a un livello di vita adeguato
 
-to che, nell’ambito della propria competenza, ne pronuncia la validità.27
-Art. 4928
-Entrata
-in funzione.
-Elezioni
-complementari.
-Votazioni
+1 Ognuno ha il diritto alla copertura del proprio fabbisogno vitale per favorire la
 
-1 I deputati al Gran Consiglio, i membri del Consiglio di Stato, i magi-
+propria integrazione sociale e professionale.
+2 Ognuno ha il diritto di ricevere le cure e l’assistenza personale necessarie al suo
 
-strati del potere giudiziario, i magistrati della Corte dei conti, i consiglieri comunali, i sindaci, gli assessori e i municipali entrano in funzione dopo aver prestato giuramento. Il giuramento è prestato entro 30
-giorni a decorrere dalla data dell’elezione, salvo in caso di giustificata
-impossibilità.29
-2 Le elezioni complementari devono svolgersi il più presto possibile.
+stato di salute, all’età o a una disabilità.
+Art. 40
 
-21
-22
-23
-24
-25
-26
-27
-28
-29
+Garanzie procedurali
 
-Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 26 gen. 2006. Garanzia
-dell’AF del 15 mar. 2007 (FF 2007 2345, 2006 8069).
-RS 101
-Accettato nella votazione popolare dell’8 feb. 2009, in vigore dal 1° gen. 2010. Garanzia
-dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 6 1905).
-Originario cpv. 2.
-Accettato nella votazione popolare dell’8 feb. 2009, in vigore dal 1° gen. 2010. Garanzia
-dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 6 1905).
-Accettato nella votazione popolare dell’8 feb. 2009, in vigore dal 1° gen. 2010. Garanzia
-dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 6 1905).
-Originario cpv. 4.
-Accettato nella votazione popolare del 28 mag. 1961, in vigore dal 1° lug. 1961
-(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 1301 1149).
-Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 26 gen. 2006. Garanzia
-dell’AF del 15 mar. 2007 (FF 2007 2345, 2006 8069).
+1 Ognuno ha diritto che la sua causa sia trattata con imparzialità ed entro un termine
+
+ragionevole.
+2 Il diritto d’essere sentiti è garantito.
+
+Chi non dispone dei mezzi necessari ha diritto alla gratuità della procedura se la
+sua causa non sembra priva di probabilità di successo.
+
+3
+
+Art. 41
+
+Attuazione dei diritti fondamentali
+
+1I
+
+diritti fondamentali devono essere rispettati e protetti e devono improntare
+l’intero ordinamento giuridico.
+
+2 Chi svolge compiti pubblici è tenuto a rispettare, proteggere e attuare i diritti
+
+fondamentali.
+3 Per quanto vi si prestino, i diritti fondamentali sono realizzati anche nelle relazioni
+
+tra privati.
+4 Lo Stato dispensa l’educazione al rispetto della dignità umana e dei diritti fonda-
+
+mentali.
 
 7
 
 131.234
+Art. 42
 
 Costituzioni cantonali
 
-3 Le votazioni cantonali e comunali devono svolgersi il più presto possibile, ma il più tardi entro un anno:
+Valutazione
 
-a.
+L’attuazione dei diritti fondamentali è valutata periodicamente in maniera indipendente.
+Art. 43
 
-dall’adozione di una legge costituzionale da parte del Gran
-Consiglio;
+Limitazioni dei diritti fondamentali
 
-b.
+1 Qualsiasi limitazione dei diritti fondamentali deve avere una base legale. Le limi-
 
-dal rifiuto di un’iniziativa senza controprogetto o dall’adozione
-di un controprogetto per quanto l’iniziativa non sia ritirata;
+tazioni gravi devono essere previste da una legge. Sono fatti salvi i casi di pericolo
+serio, diretto e imminente.
+2 Le limitazioni dei diritti fondamentali devono essere giustificate da un interesse
 
-c.
+pubblico o dalla protezione di diritti fondamentali altrui.
+3 La
 
-dalla scadenza del termine stabilito dalla Costituzione per la
-trattazione di un’iniziativa;
+limitazione di un diritto fondamentale dev’essere proporzionata allo scopo
+prefissato.
 
-d.
+4 L’essenza dei diritti fondamentali è inviolabile.
 
-dall’accertamento da parte del Consiglio di Stato della riuscita
-formale di una domanda di referendum.30
+Titolo terzo: Diritti politici
+Capitolo 1: Disposizioni generali
+Art. 44
 
-Art. 5031
-Candidati eletti.
-Elezione tacita
+Garanzia
 
-1 In tutte le elezioni a sistema maggioritario, sono eletti i candidati che
+1 I diritti politici sono garantiti.
+2 La
 
-hanno ottenuto la maggioranza relativa dei suffragi, a condizione che
-tale maggioranza non sia inferiore a un terzo delle schede valide.
-2 Se è necessario per completare l’elezione, il ballottaggio si svolge a
-maggioranza relativa.
-3 In caso di parità di voti, è eletto il candidato più anziano. In caso di
+garanzia dei diritti politici protegge la libera formazione dell’opinione e
+l’espressione fedele e sicura del voto.
 
-parità di voti tra candidati della stessa età, decide la sorte.
-4 Se in un’elezione complementare il numero dei candidati è pari al
+3 La legge provvede all’integrità, alla sicurezza e al segreto del voto.
 
-numero dei seggi da assegnare, il Consiglio di Stato proclama eletti
-tutti i candidati senza che si proceda a una votazione.
-5 Nelle elezioni generali dei magistrati del potere giudiziario o dei tri-
+Art. 45
 
-bunali dei probiviri, se il numero dei candidati proposti per una giurisdizione o in una categoria di un gruppo non supera quello dei seggi da
-assegnare, il Consiglio di Stato proclama eletti tutti i candidati senza
-che si proceda a una votazione.32
-6 Nell’elezione della Corte dei conti, se il numero dei candidati non su-
+Oggetto
 
-pera quello dei magistrati da eleggere, l’elezione si svolge tacitamente.
-Il Consiglio di Stato proclama eletti tutti i candidati senza che si proceda a una votazione. In caso di vacanza nell’intervallo fino alla prossima elezione, si procede entro tre mesi a un’elezione parziale.33
+1 I diritti politici hanno per oggetto la partecipazione alle elezioni e alle votazioni,
 
-30
-31
-32
-33
+l’eleggibilità e la firma delle domande d’iniziativa e di referendum.
+2 La legge garantisce che chi è in possesso dei diritti politici possa effettivamente
+
+esercitarli.
+Art. 46
+
+Operazioni elettorali
+
+1 Il Consiglio di Stato organizza e sorveglia le operazioni elettorali.
+2 Le votazioni hanno luogo il più presto possibile, ma al più tardi un anno dopo:
 
 8
 
-Accettato nella votazione popolare del 7 mar. 1993, in vigore dal 27 mar. 1993. Garanzia
-dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 6, 1993 IV 409).
-Accettato nella votazione popolare del 28 mag. 1961, in vigore dal 1° lug. 1961
-(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 1301 1149).
-Accettato nella votazione popolare del 3 mag. 1970, in vigore dal 21 mag. 1970
-(RG 156 116 128). Garanzia dell’AF del 17 dic. 1970 (FF 1970 II 1378 1113).
-Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 26 gen. 2006. Garanzia
-dell’AF del 15 mar. 2007 (FF 2007 2345, 2006 8069).
+a)
+
+l’adozione di una legge costituzionale da parte del Gran Consiglio;
+
+b)
+
+il rifiuto di un’iniziativa senza controprogetto o l’adozione di un controprogetto laddove l’iniziativa non sia ritirata;
+
+c)
+
+la scadenza del termine stabilito dalla Costituzione per la trattazione di
+un’iniziativa;
 
 131.234
 
 Ginevra
 
+d)
+
+l’accertamento da parte del Consiglio di Stato della riuscita formale di una
+domanda di referendum.
+
+Art. 47
+
+Diritto di raccogliere firme
+
+Il diritto di utilizzare gratuitamente il suolo pubblico per la raccolta di firme per
+iniziative o domande di referendum è garantito.
+Art. 48
+
+Titolarità
+
+1 Sono titolari dei diritti politici a livello cantonale le persone di nazionalità svizzera
+
+che hanno compiuto 18 anni e sono domiciliate nel Cantone, nonché le persone
+domiciliate all’estero che esercitano i propri diritti politici federali nel Cantone.
+2 Sono titolari dei diritti politici a livello comunale le persone di nazionalità svizzera
+
+che hanno compiuto 18 anni e sono domiciliate nel Comune.
+3 Sono titolari del diritto di eleggere, votare e firmare iniziative e domande di refe-
+
+rendum a livello comunale le persone di nazionalità straniera che hanno compiuto
+18 anni e sono legalmente domiciliate in Svizzera da almeno otto anni.
+4 I diritti politici delle persone permanentemente incapaci di discernimento possono
+
+essere sospesi mediante decisione di un’autorità giudiziaria.
+Art. 49
+
+Preparazione alla cittadinanza
+
+Lo Stato contribuisce alla preparazione alla cittadinanza.
+Art. 50
+
+Rappresentanza femminile e maschile
+
+1 Lo Stato promuove un’equilibrata rappresentanza d’ambo i sessi in seno alle auto-
+
+rità.
+2 Prende misure affinché le persone elette possano conciliare la loro vita professio-
+
+nale e familiare con il loro mandato.
 Art. 51
-Elezione dei
-deputati al
-Consiglio degli
-Stati
 
-1 I deputati di Ginevra al Consiglio degli Stati sono eletti dall’insieme
+Partiti politici
 
-degli elettori che nel Cantone hanno diritto di voto in materia cantonale e secondo le modalità previste per l’elezione del Consiglio di Stato.34
-2 Essi sono nominati per quattro anni e sono immediatamente rieleggi-
+1 Il contributo dei partiti politici al funzionamento della democrazia è riconosciuto.
+2 Lo Stato fissa i requisiti di trasparenza richiesti ai partiti e può sostenerli finanzia-
 
-bili.
+riamente.
+
+Capitolo 2: Elezioni
 Art. 52
-Disposizioni
-legislative
-di esecuzione
 
-Le altre disposizioni in materia di votazioni ed elezioni sono disciplinate dalla legge.
+Elezioni cantonali
 
-Titolo VI
-Capitolo I
+1 Il corpo elettorale cantonale elegge:
 
-Referendum e iniziativa
-Referendum cantonale
+a)
 
-Art. 5335
-In genere
+il Gran Consiglio;
 
-Le leggi votate dal Gran Consiglio sono sottoposte a votazione popolare quando il referendum sia chiesto da almeno 7000 elettori entro 40
-giorni da quello della pubblicazione, fatte salve le disposizioni qui
-appresso.
-Art. 53 A36
+b)
 
-Referendum
-obbligatorio in
-materia fiscale
-
-1 Le leggi il cui oggetto sia una nuova imposta o la modifica dell’ali-
-
-quota d’imposta o della base d’imposizione sono sottoposte obbligatoriamente al voto del Consiglio generale (corpo elettorale).
-2 È altresì sottoposta obbligatoriamente al voto del Consiglio generale
-
-(corpo elettorale) qualsiasi modifica di una delle leggi di protezione
-degli inquilini e degli abitanti di quartiere elencate nell’articolo 160
-F.37
-
-34
-35
-36
-37
-
-Accettato nella votazione popolare del 6 mar. 1960, in vigore dal 6 set. 1960
-(RG 146 52 67). Garanzia dell’AF del 24 giu. 1960 (FF 1960 952 753).
-Accettato nella votazione popolare del 7 mar. 1982, in vigore dal 27 mar. 1982. Garanzia
-dell’AF del 16 dic. 1982 (FF 1982 III 1083 art. 1 n. 4 721).
-Accettato nella votazione popolare del 2 dic. 2001, in vigore dal 1° gen. 2002. Garanzia
-dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 7, 2002 5948).
-Accettato nella votazione popolare del 24 set. 2006, in vigore dal 20 gen. 2007. Garanzia
-dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 4 5165).
-
+il Consiglio di Stato;
 9
 
 131.234
 
 Costituzioni cantonali
 
-Art. 53 B38
-Referendum
-obbligatorio in
-materia di
-risanamento
-finanziario
+c)
 
-1 Le misure di risanamento finanziario che richiedono modifiche a li-
+i magistrati del potere giudiziario;
 
-vello legislativo sottostanno obbligatoriamente all’approvazione del
-Consiglio generale (corpo elettorale). Nella votazione relativa a ciascuna di queste misure che comporti una riduzione degli oneri, alla modifica legislativa proposta è contrapposto un aumento d’imposte di effetto equivalente.
-2 Il Consiglio generale deve operare una scelta. Non può opporre una
+d)
 
-doppia accettazione o un doppio rifiuto all’alternativa proposta.
+la Corte dei conti;
+
+e)
+
+la deputazione ginevrina al Consiglio degli Stati.
+
+2 L’elezione per il Consiglio degli Stati ha luogo insieme a quella per il Consiglio
+
+nazionale, per un mandato di quattro anni, secondo le modalità di elezione del Consiglio di Stato.
+3 In caso di elezione al Consiglio di Stato o al Consiglio degli Stati, le persone
+
+domiciliate all’estero sono tenute a prendere domicilio nel Cantone.
+Art. 53
+
+Elezioni comunali
+
+Il corpo elettorale comunale elegge:
+a)
+
+il Consiglio comunale;
+
+b)
+
+l’Esecutivo comunale.
+
 Art. 54
-Legge finanziaria
 
-1 Il referendum non può essere chiesto contro la legge annuale sulle
+Sistema proporzionale
 
-entrate e sulle uscite considerata nel suo complesso.
-2 Possono essere sottoposte a referendum unicamente le disposizioni
-speciali di tale legge39 che stabiliscono:
+1 Le elezioni secondo il sistema proporzionale hanno luogo in un’unica circoscri-
 
-a.40 una nuova imposta o la modifica dell’aliquota o della base
-d’imposizione di un’imposta;
-b.
+zione.
+2 Le liste che hanno raccolto meno del sette per cento dei suffragi validi emessi non
 
-un’emissione di buoni del tesoro o un prestito sotto altra forma.
+ottengono alcun seggio.
+Art. 55
 
-3 Il Gran Consiglio indica, nella legge finanziaria, gli articoli che devono attendere il termine di 40 giorni per essere promulgati.41
+Sistema maggioritario
 
-Art. 5542
-Clausola
-d’urgenza
+1 Le elezioni secondo il sistema maggioritario hanno luogo in un’unica circoscri-
 
-1 Inoltre, il referendum non può essere chiesto contro le leggi di ec-
+zione.
+2 Sono eletti al primo turno i candidati che hanno ottenuto il maggior numero di voti,
 
-cezionale urgenza.
-2 La decisione che costata l’urgenza è di competenza esclusiva del
+ma almeno la maggioranza assoluta delle schede valide, comprese quelle lasciate in
+bianco.
+3 Se è necessario per completare l’elezione, il ballottaggio si svolge a maggioranza
 
-Gran Consiglio.
-Art. 5643
-Referendum
-finanziario
+relativa.
+4 Se un seggio diventa vacante durante un mandato, si procede al più presto a
 
-38
-39
-40
-41
-42
-43
+un’elezione complementare. La legge può prevedere eccezioni.
+5 Se il numero di candidature è uguale al numero di seggi da assegnare, l’elezione è
 
-10
+tacita. Tale regola non si applica al primo turno dell’elezione del Consiglio di Stato,
+della deputazione ginevrina al Consiglio degli Stati e dell’Esecutivo comunale.
 
-1 Sono sottoposte obbligatoriamente a referendum facoltativo tutte le
-
-leggi che comportino, per il Cantone e per un medesimo oggetto, una
-
-Accettato nella votazione popolare del 21 mag. 2006, in vigore dal 7 set. 2006. Garanzia
-dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 4, 2010 4295).
-Ossia la legge annuale sulle entrate e sulle uscite.
-Accettata nella votazione popolare del 2 dic. 2001, in vigore dal 1° gen. 2002. Garanzia
-dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 7, 2002 5948).
-Accettato nella votazione popolare del 7 mar. 1982, in vigore dal 27 mar. 1982. Garanzia
-dell’AF del 16 dic. 1982 (FF 1982 III 1083 art. 1 n. 4 721).
-Accettato nella votazione popolare del 7 feb. 1960, in vigore dal 19 feb. 1960
-(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 954 753).
-Accettato nella votazione popolare del 7 feb. 1960, in vigore dal 19 feb. 1960
-(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 954 753).
-
-131.234
-
-Ginevra
-
-spesa unica superiore a 125 000 franchi o una spesa annuale superiore
-a 60 000 franchi.44
-2 In caso di referendum, tali leggi sono sottoposte a votazione popolare
-insieme alla relativa copertura finanziaria.
-
-Art. 5745
-Esclusione
-dell’urgenza
-
-L’urgenza non può essere pronunciata dal Gran Consiglio per le leggi
-di cui all’articolo precedente, fatta eccezione per le leggi relative a un
-prestito.
-Art. 5846
-
-Votazione
-
-1 Se è raggiunto il numero di 7000 firme valide richiesto dalla Costituzione, il Consiglio di Stato sottopone la legge a votazione popolare.47
-2 La legge è adottata se è accettata a maggioranza assoluta.
-
-Capitolo II Referendum comunale
-Art. 5948
-In genere
-
-1 Le delibere dei Consigli comunali sono sottoposte al voto degli elettori del Comune quando il referendum è chiesto:
-
-a.
-
-dal 30 per cento degli elettori nei Comuni con non oltre 500
-elettori;
-
-b.
-
-dal 20 per cento degli elettori nei Comuni da 501 a 5000 elettori, ma almeno da 150 elettori;
-
-c.
-
-dal 10 per cento degli elettori nei Comuni da 5001 a 30 000
-elettori, ma almeno da 1000 elettori;
-
-d.
-
-da 3000 elettori nei Comuni con oltre 30 000 elettori, ad eccezione della città di Ginevra;
-
-e.
-
-da 4000 elettori nella città di Ginevra.
-
-2 Il referendum deve essere chiesto entro:
-
-44
-45
-46
-47
-48
-
-Accettato nella votazione popolare del 2 feb. 1986, in vigore dall’8 mar. 1986. Garanzia
-dell’AF del 7 ott. 1986 (FF 1986 III 333 art. 1 n. 3, II 781).
-Accettato nella votazione popolare del 7 feb. 1960, in vigore dal 19 feb. 1960
-(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 954 753).
-Accettato nella votazione popolare del 7 feb. 1960, in vigore dal 19 feb. 1960
-(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 954 753).
-Accettato nella votazione popolare del 6 mar. 1960, in vigore dal 6 set. 1960
-(RG 146 52 67). Garanzia dell’AF del 24 giu. 1960 (FF 1960 952 753).
-Accettato nella votazione popolare del 28 mag. 1961, in vigore dal 1° lug. 1961
-(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 1301 1149).
-
-11
-
-131.234
-
-Costituzioni cantonali
-
-a.
-
-21 giorni dopo l’affissione della delibera, nei Comuni con almeno 1000 elettori;
-
-b.
-
-30 giorni dopo l’affissione della delibera, negli altri Comuni ad
-eccezione della città di Ginevra;
-
-c.
-
-40 giorni dopo l’affissione della delibera, nella città di Ginevra.49
-
-Art. 60
-Bilancio di
-previsione
-
-1 Il referendum non può essere chiesto contro il bilancio di previsione
-
-comunale nel suo insieme.
-2 Possono essere sottoposte a referendum soltanto le disposizioni del
-
-bilancio di previsione che prevedano una nuova entrata o una nuova
-uscita o che modifichino l’importo di un’entrata o di un’uscita dell’esercizio precedente.
-Art. 61
-Clausola
-d’urgenza
-
-Il referendum non può essere chiesto contro le delibere di eccezionale
-urgenza. La decisione che costata l’urgenza è di competenza del Consiglio comunale, fatta salva l’approvazione del Consiglio di Stato.
-
-Votazione
-
-1 Se è raggiunto il numero di firme richiesto dalla Costituzione, il Con-
-
-Art. 62
-siglio di Stato sottopone la delibera a votazione popolare.
-2 La delibera è adottata se è accettata a maggioranza assoluta.
-
-Art. 63
-Termine di
-referendum
-
-Il Consiglio di Stato approva le delibere dei Consigli comunali soltanto
-dopo la scadenza del termine di referendum; tuttavia, annulla immediatamente le delibere contrarie alle leggi.
-
-Capitolo III50
-
-Iniziativa cantonale
-
-Art. 64
-Principio
-
-49
-50
-
-12
-
-10 000 elettori hanno il diritto di sottoporre una proposta al Gran Consiglio. La proposta dev’essere corredata di una clausola di ritiro totale
-e incondizionato.
-
-Accettato nella votazione popolare del 7 mar. 1982, in vigore dal 27 mar. 1982. Garanzia
-dell’AF del 16 dic. 1982 (FF 1982 III 1083 art. 1 n. 4 721).
-Accettato nella votazione popolare del 7 mar. 1993, in vigore dal 27 mar. 1993. Garanzia
-dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 6, 1993 IV 409).
-
-131.234
-
-Ginevra
-
-Art. 65
-Genere e forma.
-Iniziativa
-generica
-
-L’iniziativa può rivestire la forma di proposta generica, da elaborare
-mediante una revisione della Costituzione o mediante una legge, a
-scelta del Gran Consiglio.
-Art. 65 A
+Capitolo 3: Iniziativa popolare cantonale
+Art. 56
 
 Iniziativa costituzionale
 
-L’iniziativa in forma di progetto elaborato può proporre una revisione
-totale o parziale della Costituzione.
-Art. 65 B
+1 Il quattro per cento dei titolari dei diritti politici può presentare al Gran Consiglio
 
-Iniziativa
-legislativa
+una proposta di revisione totale o parziale della Costituzione.
+10
 
-L’iniziativa in forma di progetto elaborato può altresì proporre un
-disegno di legge in qualsiasi materia di competenza dei deputati.
+131.234
 
-Dichiarazione di
-nullità
+Ginevra
 
-1 Il Gran Consiglio dichiara nulla l’iniziativa che non rispetti l’unità
+2 La
 
+proposta può rivestire la forma di progetto elaborato (iniziativa elaborata)
+oppure una forma generica, da elaborare mediante una revisione della Costituzione
+(iniziativa non elaborata). Un’iniziativa parzialmente elaborata è considerata come
+non elaborata.
+
+3 Dopo la sua pubblicazione, un’iniziativa costituzionale non può essere trasformata
+
+in iniziativa legislativa.
+Art. 57
+
+Iniziativa legislativa
+
+1 Il tre per cento dei titolari dei diritti politici può presentare al Gran Consiglio una
+
+proposta legislativa riguardante qualsiasi materia di competenza dei suoi membri.
+2 L’iniziativa
+
+può essere elaborata o non elaborata. Un’iniziativa parzialmente
+elaborata è considerata come non elaborata.
+Art. 58
+
+Clausola di ritiro
+
+L’iniziativa indica la composizione del comitato d’iniziativa che ha facoltà di ritirarla.
+Art. 59
+
+Termine
+
+Le firme a sostegno di un’iniziativa devono essere depositate entro quattro mesi
+dalla sua pubblicazione.
+Art. 60
+
+Esame della validità
+
+1 La validità dell’iniziativa è esaminata dal Consiglio di Stato.
+2 L’iniziativa che non rispetta l’unità del genere è dichiarata nulla.
+3 L’iniziativa che non rispetta l’unità della materia è scissa o dichiarata parzialmente
+
+nulla, a seconda che le diverse parti dell’iniziativa siano o no valide in se stesse. Se
+non lo sono o se il mancato rispetto dell’unità della materia era manifesto sin
+dall’inizio, l’iniziativa è dichiarata nulla.
+4 L’iniziativa una cui parte non è conforme al diritto è dichiarata parzialmente nulla
+
+se la parte o le parti restanti sono valide in se stesse. In caso contrario, l’iniziativa è
+dichiarata nulla.
+Art. 61
+
+Pronuncia sull’iniziativa
+
+1 Il Gran Consiglio si pronuncia sull’iniziativa.
+2 Può opporre un controprogetto elaborato a un’iniziativa costituzionale.
+3 Se rifiuta un’iniziativa legislativa, può opporle un controprogetto elaborato.
+4 Se accetta un’iniziativa non elaborata, la concretizza mediante un progetto elabo-
+
+rato.
+
+11
+
+131.234
+Art. 62
+
+Costituzioni cantonali
+
+Procedura e termini
+
+1 La legge disciplina la procedura in modo da rispettare i termini qui appresso,
+
+appena sia accertata la riuscita formale dell’iniziativa:
+a)
+
+4 mesi al massimo per decidere se l’iniziativa è valida;
+
+b)
+
+12 mesi al massimo per decidere se prenderla in considerazione;
+
+c)
+
+24 mesi al massimo per l’insieme della procedura, se il Gran Consiglio ha
+approvato un’iniziativa generica o deciso di elaborare un controprogetto.
+
+2 Tali termini sono imperativi. In caso di impugnazione sono sospesi fino al pronun-
+
+ciamento.
+Art. 63
+
+Votazione
+
+1 Se non è ritirata, l’iniziativa respinta dal Gran Consiglio è sottoposta al corpo
+
+elettorale.
+2 L’iniziativa non ancora trattata dopo la scadenza del termine di cui all’articolo 62
+
+capoverso 1 lettera b o c è sottoposta al corpo elettorale.
+3 Il controprogetto che il Gran Consiglio oppone a un’iniziativa è sottoposto al corpo
+
+elettorale se l’iniziativa non è ritirata. Il corpo elettorale si pronuncia separatamente
+sull’iniziativa e sul controprogetto, poi indica la propria preferenza rispondendo a
+una domanda sussidiaria.
+Art. 64
+
+Concretizzazione di un’iniziativa non elaborata
+
+Se il corpo elettorale accetta un’iniziativa non elaborata, il Gran Consiglio è tenuto a
+concretizzarla entro 12 mesi mediante un progetto elaborato.
+
+Capitolo 4: Referendum cantonale
+Art. 65
+
+Referendum obbligatorio
+
+Le revisioni della Costituzione sono sottoposte d’ufficio al corpo elettorale.
 Art. 66
-della forma o del genere.
-2 Esso scinde o dichiara parzialmente nulla l’iniziativa che non rispetti
 
-l’unità della materia, a seconda che le diverse parti dell’iniziativa siano
-o no valide in se stesse; altrimenti, dichiara nulla l’iniziativa.
-3 Dichiara parzialmente nulla l’iniziativa una cui parte non sia manifestamente conforme al diritto, se la parte o le parti restanti sono valide
-in se stesse; altrimenti, dichiara nulla l’iniziativa.
+Referendum in materia di risanamento finanziario
+
+1 Nel quadro delle misure necessarie al risanamento finanziario, la legge può preve-
+
+dere che misure a livello legislativo siano sottoposte d’ufficio al corpo elettorale.
+2 Nella votazione relativa a ciascuna misura che comporti una riduzione degli oneri,
+
+alla modifica legislativa proposta è contrapposto un aumento d’imposte di effetto
+equivalente.
+3 Ogni votante deve operare una scelta e non può opporre una doppia accettazione o
+
+un doppio rifiuto all’alternativa proposta.
+
+12
+
+131.234
+
+Ginevra
 
 Art. 67
-Pronuncia
-sull’iniziativa
 
-Il Gran Consiglio si pronuncia sull’iniziativa. Se la respinge, può opporle un controprogetto di medesimo genere e di medesima forma.
-Art. 67 A
+Referendum facoltativo
 
-Procedura
-e termini
+1 Le leggi e gli altri atti del Gran Consiglio che prevedono spese sono sottoposti al
 
-1 La legge disciplina le modalità della procedura relativa all’iniziativa
+corpo elettorale se il referendum è chiesto dal tre per cento dei titolari dei diritti
+politici.
+2 Se il referendum è chiesto da 500 titolari dei diritti politici, sono sottoposti al corpo
 
-cantonale in modo da rispettare i termini qui appresso, appena ne sia
-accertata la riuscita formale:
-a.
+elettorale anche:
+a)
 
-9 mesi al massimo per deciderne l’eventuale nullità;
+le leggi il cui oggetto sia una nuova imposta o una modifica dell’aliquota
+d’imposta o della base d’imposizione esistente;
 
-b.
+b)
 
-18 mesi al massimo per decidere se prenderla in considerazione;
+le leggi che comportano una modifica della legislazione sugli alloggi, sulla
+protezione degli inquilini e sul contesto abitativo, comprese le vie legali in
+merito.
 
-c.
+3 Gli atti di cui al presente articolo sono sottoposti al corpo elettorale anche quando
 
-30 mesi al massimo per l’insieme della procedura d’esame, se
-il Gran Consiglio ha approvato un’iniziativa generica o deciso
-di elaborare un controprogetto.
+il Gran Consiglio lo decide a maggioranza dei due terzi dei voti espressi, senza tener
+conto delle astensioni, ma almeno a maggioranza dei membri.
+Art. 68
 
-2 Tali termini sono imperativi; in caso di impugnazione mediante ri-
+Termini
 
-corso al Tribunale federale, sono sospesi fino al pronunciamento.
+1 Le firme a sostegno di una domanda di referendum devono essere depositate entro
+
+40 giorni dalla pubblicazione dell’atto.
+2 Il termine di scadenza è sospeso dal 15 luglio al 15 agosto compreso e dal 23 di-
+
+cembre al 3 gennaio compreso.
+Art. 69
+
+Bilancio di previsione
+
+È escluso il referendum contro la legge annuale sulle entrate e sulle uscite considerata nel suo complesso, salvo per ciò che concerne le disposizioni speciali che stabiliscono una nuova imposta o che modificano il tasso o la base d’imposizione.
+Art. 70
+
+Clausola d’urgenza
+
+1 Le leggi la cui entrata in vigore non possa essere ritardata possono essere dichiara-
+
+te urgenti con una decisione del Gran Consiglio presa a maggioranza dei due terzi
+dei voti espressi, senza contare le astensioni, ma almeno a maggioranza dei membri.
+Tali leggi entrano in vigore immediatamente.
+2 Se è chiesto il referendum, la legge decade un anno dopo essere entrata in vigore, a
+
+meno che nel frattempo non sia stata accettata dal corpo elettorale. La legge decaduta non può essere rinnovata secondo la procedura d’urgenza.
 
 13
 
@@ -936,151 +888,146 @@ corso al Tribunale federale, sono sospesi fino al pronunciamento.
 
 Costituzioni cantonali
 
-Voto degli
-elettori
+Capitolo 5: Iniziativa popolare comunale
+Art. 71
 
-1 L’iniziativa respinta dal Gran Consiglio è sottoposta a votazione po-
+Principi
 
-Art. 68
-polare, a condizione che non sia ritirata. Lo stesso vale per l’iniziativa
-non ancora trattata dopo la scadenza del termine di cui all’articolo
-67 A, lettera b o c.
-2 Il controprogetto del Gran Consiglio è sottoposto a votazione popola-
+1 Può chiedere al Consiglio comunale di deliberare su un oggetto determinato:
 
-re, a condizione che l’iniziativa non sia ritirata. Il Popolo si pronuncia
-separatamente su ciascuna delle due domande, e poi indica la propria
-preferenza rispondendo a una domanda sussidiaria.
-3 Se il Popolo accetta l’iniziativa generica o il relativo controprogetto,
+a)
 
-il Gran Consiglio è tenuto ad adottare entro 12 mesi un disegno di
-legge conforme.
+il 20 per cento dei titolari dei diritti politici nei Comuni con meno di 5000
+titolari dei diritti politici;
 
-Capitolo IV Iniziativa comunale51
-Art. 68 A52
-Principio
+b)
 
-1 Gli elettori di un Comune dispongono del diritto d’iniziativa in ma-
+il 10 per cento dei titolari dei diritti politici, ma almeno 1000 di loro, nei
+Comuni in cui si contano da 5000 a 30 000 titolari dei diritti politici;
 
-teria comunale sugli oggetti definiti dalla legge.
-2 L’iniziativa consiste in una richiesta rivolta al Consiglio comunale di
+c)
 
-deliberare su un oggetto determinato.
-Art. 68 B53
-Modalità
+il 5 per cento dei titolari dei diritti politici, ma almeno 3000 e al massimo
+4000 di loro, nei Comuni con più di 30 000 titolari dei diritti politici.
 
-1 L’iniziativa dev’essere proposta:
+2 La legge definisce gli ambiti in cui può essere esercitato il diritto di iniziativa.
+3 Sono applicabili gli articoli 58 e 59.
 
-a.
+Art. 72
 
-dal 30 per cento degli elettori nei Comuni con non oltre 500
-elettori;
+Esame della validità
 
-b.
+1 La validità dell’iniziativa è esaminata dal Consiglio di Stato.
+2 L’iniziativa che non rispetta l’unità della materia è scissa o dichiarata parzialmente
 
-dal 20 per cento degli elettori nei Comuni da 501 a 5000 elettori, ma almeno da 150 elettori;
+nulla, a seconda che le diverse parti dell’iniziativa siano o no valide in se stesse. Se
+non lo sono o se il mancato rispetto dell’unità della materia era manifesto sin
+dall’inizio, l’iniziativa è dichiarata nulla.
+3 L’iniziativa una cui parte non è conforme al diritto è dichiarata parzialmente nulla
 
-c.
+se la parte o le parti restanti sono valide in se stesse. In caso contrario, l’iniziativa è
+dichiarata nulla.
+Art. 73
 
-dal 10 per cento degli elettori nei Comuni da 5001 a 30 000
-elettori, ma almeno da 1000 elettori;
+Pronuncia sull’iniziativa
 
-d.
+1 Il Consiglio comunale si pronuncia sull’iniziativa.
+2 Se l’accetta, la concretizza mediante delibera.
+3 Se la rifiuta, può opporvi un controprogetto.
 
-da 3000 elettori nei Comuni con oltre 30 000 elettori, ad eccezione della città di Ginevra;
+Art. 74
 
-e.
+Procedura e termini
 
-da 4000 elettori nella città di Ginevra.
+1 La legge disciplina la procedura in modo da rispettare i termini qui appresso,
 
-2 L’iniziativa dev’essere corredata di una clausola di ritiro totale e in-
+appena sia accertata la riuscita formale dell’iniziativa:
+a)
 
-condizionato.
-51
-52
-53
+4 mesi al massimo per decidere se l’iniziativa è valida;
+
+b)
+
+12 mesi al massimo per decidere se prenderla in considerazione;
+
+c)
+
+24 mesi al massimo per l’insieme della procedura, se il Consiglio comunale
+ha approvato l’iniziativa o ha deciso di opporvi un controprogetto.
+
+2 Tali termini sono imperativi. In caso di impugnazione sono sospesi fino al pronun-
+
+ciamento.
 
 14
-
-Accettato nella votazione popolare del 10 mag. 1981, in vigore dal 30 mag. 1981.
-Garanzia dell’AF del 15 dic. 1981 (FF 1981 III 1057 art. 1 n. 8 853).
-Accettato nella votazione popolare del 10 mag. 1981, in vigore dal 30 mag. 1981.
-Garanzia dell’AF del 15 dic. 1981 (FF 1981 III 1057 art. 1 n. 8 853).
-Accettato nella votazione popolare del 10 mag. 1981, in vigore dal 30 mag. 1981.
-Garanzia dell’AF del 15 dic. 1981 (FF 1981 III 1057 art. 1 n. 8 853).
 
 131.234
 
 Ginevra
 
-Art. 68 C54
-Dichiarazione di
-nullità
+Art. 75
 
-1 Il Consiglio comunale dichiara nulla l’iniziativa che non rispetti l’u-
+Votazione
 
-nità della forma o del genere.
-2 Esso scinde o dichiara parzialmente nulla l’iniziativa che non rispetti
+1 Se non è ritirata, l’iniziativa respinta dal Consiglio comunale è sottoposta al corpo
 
-l’unità della materia, a seconda che le diverse parti dell’iniziativa siano
-o no valide in se stesse; altrimenti, dichiara nulla l’iniziativa.
-3 Dichiara parzialmente nulla l’iniziativa una cui parte non sia manifestamente conforme al diritto, se la parte o le parti restanti sono valide
-in se stesse; altrimenti, dichiara nulla l’iniziativa.
+elettorale.
+2 L’iniziativa non ancora trattata dopo la scadenza del termine di cui all’articolo 74
 
-Art. 68 D55
-Pronuncia
-sull’iniziativa
+capoverso 1 lettera b o c è sottoposta al corpo elettorale.
+3 Il controprogetto che il Consiglio comunale oppone a un’iniziativa è sottoposto al
 
-Il Consiglio comunale si pronuncia sull’iniziativa. Se la respinge, può
-opporle un controprogetto.
-Art. 68 E56
+corpo elettorale se l’iniziativa non è ritirata. Il corpo elettorale si pronuncia separatamente sull’iniziativa e sul controprogetto, poi indica la propria preferenza rispondendo a una domanda sussidiaria.
+Art. 76
 
-Procedura e
-termini
+Concretizzazione
 
-1 La legge disciplina le modalità della procedura relativa all’iniziativa
+Se il corpo elettorale accetta un’iniziativa o un controprogetto non elaborati, il
+Consiglio comunale è tenuto ad adottare una delibera conforme entro 12 mesi.
 
-comunale in modo da rispettare i termini qui appresso, appena ne sia
-accertata la riuscita formale:
-a.
+Capitolo 6: Referendum comunale
+Art. 77
 
-9 mesi al massimo per deciderne l’eventuale nullità;
+Delibere dei Consigli comunali
 
-b.
+1 Le delibere dei Consigli comunali sono sottoposte al voto del corpo elettorale
 
-18 mesi al massimo per decidere se prenderla in considerazione;
+comunale quando il referendum è chiesto dal:
+a)
 
-c.
+20 per cento dei titolari di diritti politici nei Comuni con meno di 5000 titolari di diritti politici;
 
-24 mesi al massimo per l’insieme della procedura d’esame, se
-il Consiglio comunale ha approvato l’iniziativa o deciso di elaborare un controprogetto.
+b)
 
-2 Tali termini sono imperativi; in caso di impugnazione mediante ri-
+10 per cento dei titolari di diritti politici, ma almeno 1000 di loro, nei
+Comuni in cui si contano da 5000 a 30 000 titolari di diritti politici;
 
-corso al Tribunale federale, sono sospesi fino al pronunciamento.
-Art. 68 F57
-Voto degli
-elettori
+c)
 
-1 L’iniziativa respinta dal Consiglio comunale è sottoposta a votazione
+5 per cento dei titolari di diritti politici, ma almeno 3000 e al massimo 4000
+di loro, nei Comuni con più di 30 000 titolari di diritti politici.
 
-popolare, a condizione che non sia ritirata. Lo stesso vale per l’iniziativa non ancora trattata dopo la scadenza del termine di cui all’articolo
-68 E, lettera b o c.
-2 Il controprogetto del Consiglio comunale è sottoposto a votazione
+2 È applicabile l’articolo 68.
 
-popolare, a condizione che l’iniziativa non sia ritirata. Gli elettori si
-54
-55
-56
-57
+Art. 78
 
-Accettato nella votazione popolare del 7 mar. 1993, in vigore dal 27 mar. 1993. Garanzia
-dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 6, 1993 IV 409).
-Accettato nella votazione popolare del 7 mar. 1993, in vigore dal 27 mar. 1993. Garanzia
-dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 6, 1993 IV 409).
-Accettato nella votazione popolare del 7 mar. 1993, in vigore dal 27 mar. 1993. Garanzia
-dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 6, 1993 IV 409).
-Accettato nella votazione popolare del 7 mar. 1993, in vigore dal 27 mar. 1993. Garanzia
-dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 6, 1993 IV 409).
+Bilancio di previsione
+
+1 Il referendum è escluso contro il bilancio di previsione comunale nel suo com-
+
+plesso.
+2 Può essere chiesto solo contro le disposizioni del bilancio di previsione che preve-
+
+dono una nuova entrata o una nuova uscita o che modificano l’aliquota di
+un’imposta o l’importo di un’uscita dell’esercizio precedente.
+Art. 79
+
+Clausola d’urgenza
+
+1 Le delibere la cui esecuzione non possa essere ritardata possono essere dichiarate
+
+urgenti con una decisione del Consiglio comunale presa a maggioranza dei due terzi
+dei voti espressi, senza contare le astensioni, ma almeno a maggioranza dei membri.
 
 15
 
@@ -1088,279 +1035,263 @@ dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 6, 1993 IV 409).
 
 Costituzioni cantonali
 
-pronunciano separatamente su ciascuna delle due domande, e poi indicano la propria preferenza rispondendo a una domanda sussidiaria.
-3 Se gli elettori accettano l’iniziativa o il controprogetto, il Consiglio
+2 Se è chiesto il referendum contro una delibera che verte su un regolamento o un
 
-comunale è tenuto a procedere entro 12 mesi a una delibera conforme.
-Art. 69
-Disposizioni
-legislative di
-esecuzione
+decreto di portata generale, la delibera decade un anno dopo essere entrata in vigore,
+a meno che nel frattempo non sia stata accettata dal corpo elettorale. La delibera
+decaduta non può essere rinnovata secondo la procedura d’urgenza. Contro le altre
+delibere dichiarate urgenti è escluso il referendum.
 
-La legge disciplina tutto quanto concerne l’esecuzione del presente titolo.
+Titolo quarto: Autorità
+Capitolo 1: Gran Consiglio
+Sezione 1: Principio
+Art. 80
 
-Titolo VII
-Capitolo I
+Potere legislativo
 
-Gran Consiglio
-Composizione ed elezione del Gran Consiglio
+Il Gran Consiglio esercita il potere legislativo.
 
-Art. 70
-In genere
+Sezione 2:
 
-Il potere legislativo è esercitato da un Gran Consiglio composto di 100
-membri eletti dal Consiglio generale a scrutinio di lista, in un unico
-collegio, secondo il sistema proporzionale, moderato da un quorum del
-7 per cento.
-Art. 7158
+Composizione
 
-Elezione e durata 1 Il Gran Consiglio è rinnovato integralmente ogni quattro anni.
-del mandato
-2 I suoi membri sono immediatamente rieleggibili.
+Art. 81
 
-Art. 7259
-Eleggibilità
+Elezione
 
-Sono eleggibili tutti i cittadini laici che godano dei diritti elettorali.
-Art. 7360
-Art. 7461
+1 Il Gran Consiglio si compone di 100 deputati.
+2 È eletto ogni cinque anni, in alternanza con le elezioni comunali, secondo il siste-
+
+ma proporzionale.
+Art. 82
+
+Supplenza
+
+Il Gran Consiglio comprende i deputati supplenti.
+Art. 83
 
 Incompatibilità
 
-58
-59
-60
-61
+1 Il mandato di membro del Gran Consiglio è incompatibile con:
+
+a)
+
+un mandato al Consiglio nazionale o al Consiglio degli Stati;
+
+b)
+
+ogni mandato elettivo all’estero;
+
+c)
+
+una funzione in seno alla magistratura del potere giudiziario e della Corte
+dei conti.
+
+2 È altresì incompatibile con le seguenti funzioni:
 
 16
 
-1 Sono incompatibili con il mandato di deputato le funzioni di:
+a)
 
-a.
+stretto collaboratore dei consiglieri di Stato e del cancelliere dello Stato;
 
-consigliere di Stato e cancelliere dello Stato;
+b)
 
-b.
+collaboratore della segreteria generale del Gran Consiglio;
 
-stretto collaboratore dei consiglieri di Stato e del cancelliere
-dello Stato;
+c)
 
-Accettato nella votazione popolare del 28 mag. 1961, in vigore dal 1° lug. 1961
-(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 1301 1149).
-Accettato nella votazione popolare dell’8 dic. 1968, in vigore dal 31 dic. 1968
-(RG 154 302 339 340). Garanzia dell’AF del 21 mar. 1969 (FF 1969 I 485 200).
-Abrogato nella votazione popolare del 29 nov. 1998, con effetto dal 24 dic. 1998. Garanzia
-dell’AF del 21 dic. 1999 (FF 2000 121 art. 1 n. 5, 1999 4649).
-Accettato nella votazione popolare del 29 nov. 1998, in vigore dal 24 dic. 1998. Garanzia
-dell’AF del 21 dic. 1999 (FF 2000 121 art. 1 n. 5, 1999 4649).
+quadro superiore dell’amministrazione cantonale e degli istituti autonomi di
+diritto pubblico.
 
 131.234
 
 Ginevra
 
-c.
+Art. 84
 
-collaboratore del Servizio del Gran Consiglio;
+Indipendenza
 
-d.
+1 I membri del Gran Consiglio esercitano liberamente il loro mandato. Rendono
 
-quadro superiore della funzione pubblica;
+pubblici i loro legami con gruppi d’interesse.
+2 Si astengono dal partecipare al dibattito e al voto su un oggetto riguardo al quale
 
-e.62 magistrato del potere giudiziario;
-f.
+hanno un conflitto di interessi oppure quando hanno collaborato all’elaborazione
+della proposta o del parere del Consiglio di Stato in veste di membri dell’amministrazione cantonale.
+Art. 85
 
-magistrato della Corte dei conti.63
+Immunità
 
-2 Le persone di cui al capoverso 1 sono nondimeno eleggibili, ma, do-
+I membri del Gran Consiglio e del Consiglio di Stato si esprimono liberamente in
+Gran Consiglio. Non incorrono in alcuna responsabilità giuridica per quanto vi
+dichiarano, salvo eccezioni previste dalla legge.
 
-po le elezioni, devono optare per l’uno o l’altro dei mandati.
-Art. 75
-Convalida
-dell’elezione
+Sezione 3:
 
-Il Gran Consiglio delibera sulla validità dell’elezione dei suoi membri.
-Art. 76
+Organizzazione
 
-Disposizioni
-legislative di
-esecuzione
+Art. 86
 
-La legge disciplina quanto concerne:
-a.
+Sedute
 
-la compilazione delle liste elettorali;
+1 Il Gran Consiglio si riunisce periodicamente in seduta ordinaria.
+2 Si riunisce in seduta straordinaria su richiesta di 30 dei suoi membri o del Consi-
 
-b.
+glio di Stato.
+3 I membri del Consiglio di Stato assistono alle sedute e possono partecipare ai
 
-le modalità di sostituzione dei deputati deceduti o dimissionari;
+dibattiti.
+4 Le sedute sono pubbliche. Il Gran Consiglio può riunirsi a porte chiuse per delibe-
 
-c.
+rare su determinati oggetti.
+Art. 87
 
-il termine entro il quale un deputato eletto deve accettare la nomina;
+Ufficio
 
-d.
+1 Il Gran Consiglio elegge fra i suoi membri il presidente e gli altri membri del suo
 
-le forme da osservare nelle elezioni.
+ufficio per la durata prevista dalla legge.
+2 Ogni gruppo parlamentare è rappresentato nell’ufficio.
 
-Capitolo II Attribuzioni del Gran Consiglio
-Art. 77
-Diritto di grazia
+Art. 88
 
-1 Il diritto di grazia compete al Gran Consiglio. Il Gran Consiglio può
+Segreteria
 
-delegarlo a una commissione costituita al proprio interno.
-2 La legge determina l’estensione di tale delega e stabilisce in qual for-
+Il Gran Consiglio dispone di mezzi amministrativi propri.
+Art. 89
 
-ma si esercita il diritto di grazia.
-3 Il Gran Consiglio mantiene la competenza esclusiva per pronunciare
+Rapporti con l’amministrazione
 
-su una nuova domanda di grazia concernente la medesima condanna.
-Art. 7864
-Deliberazioni
+Il Consiglio di Stato fornisce al Gran Consiglio tutte le informazioni utili per
+l’esercizio delle sue funzioni.
+Art. 90
 
-62
-63
-64
+Commissioni
 
-Il Gran Consiglio adotta, emenda o respinge i progetti che gli sono
-sottoposti dai deputati o dal Consiglio di Stato.
+1 Il Gran Consiglio costituisce commissioni al fine di preparare i propri dibattiti. La
 
-Accettata nella votazione popolare del 21 mag. 2006, in vigore dal 7 set. 2006. Garanzia
-dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 4, 2010 4295).
-Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 26 gen. 2006. Garanzia
-dell’AF del 15 mar. 2007 (FF 2007 2345, 2006 8069).
-Accettato nella votazione popolare del 7 feb. 1960, in vigore dal 19 feb. 1960
-(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 954 753).
-
+legge ne limita il numero.
 17
 
 131.234
 
 Costituzioni cantonali
 
-Art. 79
-Amnistie
+2 Per via legislativa può delegare determinate decisioni alle commissioni. Può sempre proporre un determinato oggetto.
+3 Le commissioni dispongono del personale e dei mezzi tecnici necessari allo svol-
 
-Il Gran Consiglio ha diritto esclusivo di accordare amnistie generali o
-particolari.
-Art. 80
+gimento del loro mandato.
+4 Possono procurarsi informazioni, consultare documenti, svolgere indagini e ottene-
 
-Entrate e uscite
+re la collaborazione attiva del potere esecutivo.
 
-Il Gran Consiglio vota le imposte, decide le spese, i prestiti e le alienazioni del demanio pubblico, riceve e chiude i conti dello Stato, i quali
-sono resi pubblici e devono necessariamente essere sottoposti all’esame di una commissione.
-Art. 80 A65
+Sezione 4:
 
-Alienazione di
-beni fondiari
+Competenze
 
-1 L’alienazione di beni fondiari di proprietà privata dello Stato, di enti
+Art. 91
 
-pubblici, di istituti pubblici o di fondazioni di diritto pubblico a persone giuridiche o fisiche che non siano enti pubblici, istituti pubblici o
-fondazioni di diritto pubblico sottostà all’approvazione del Gran Consiglio.
-2 Rimangono tuttavia di competenza del Consiglio di Stato l’appro-
+Procedura parlamentare
 
-vazione dell’alienazione di beni fondiari di proprietà dei Servizi industriali, di un Comune o di una fondazione di diritto pubblico comunale,
-nonché gli scambi e i trasferimenti effettuati nell’ambito di operazioni
-di pianificazione territoriale, di ricomposizione fondiaria e di progetti
-stradali o progetti dichiarati di pubblica utilità.
-3 L’alienazione dei beni fondiari di proprietà della Banca cantonale di
+1 Il Gran Consiglio emana le leggi.
+2 Ogni membro del Gran Consiglio esercita il proprio diritto d’iniziativa presentando
 
-Ginevra rimane di competenza della Banca medesima.66
-Art. 81
-Voto del bilancio
-di previsione
+un progetto di legge, una mozione, una risoluzione, un postulato o una domanda
+scritta.
+3 Alle revisioni della Costituzione si applica la procedura legislativa.
 
-Nel votare il bilancio di previsione annuale, il Gran Consiglio non può
-superare l’importo totale delle spese previste dal Consiglio di Stato, se
-non prevede nel contempo la relativa copertura finanziaria. Il prestito
-non può essere considerato una copertura finanziaria.
-Art. 82
+Art. 92
 
-Rendiconto
+Relazioni esterne
 
-65
-66
+Il preavviso del Consiglio di Stato è richiesto nei casi in cui il Gran Consiglio è
+chiamato a deliberare sulle relazioni esterne e sugli affari federali.
+Art. 93
+
+Convenzioni intercantonali
+
+1 Il Gran Consiglio autorizza per via legislativa la ratifica delle convenzioni inter-
+
+cantonali.
+2 Le convenzioni intercantonali sono sottoposte periodicamente a valutazione.
+3 Il presente articolo non si applica alle convenzioni intercantonali che riguardano
+
+oggetti di rango regolamentare.
+Art. 94
+
+Alta vigilanza
+
+Il Gran Consiglio esercita l’alta vigilanza sul Consiglio di Stato, sull’amministrazione, sulle istituzioni cantonali di diritto pubblico e sulla gestione e l’amministrazione del potere giudiziario e della Corte dei conti.
+Art. 95
+
+Perseguimento penale
+
+Il perseguimento penale dei membri del Consiglio di Stato, dei magistrati del potere
+giudiziario e della Corte dei conti per infrazioni commesse nell’esercizio delle loro
+funzioni è sottoposta a previa autorizzazione del Gran Consiglio.
 
 18
-
-Il Gran Consiglio riceve annualmente il rendiconto del Consiglio di
-Stato relativo a tutte le parti dell’amministrazione. Ne rinvia l’esame a
-una commissione, sul cui rapporto decide.
-
-Accettato nella votazione popolare del 10 mar. 1985, in vigore dal 28 mar. 1985. Garanzia
-dell’AF del 21 mar. 1986 (FF 1986 I 747 art. 1 n. 7 109).
-Accettato nella votazione popolare del 6 giu. 1993, in vigore dal 1° gen. 1994. Garanzia
-dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 6, 1993 IV 409).
 
 131.234
 
 Ginevra
 
-Art. 83
-Retribuzione dei
-funzionari
+Art. 96
 
-Il Gran Consiglio delibera per legge sulle retribuzioni dei funzionari
-pubblici, qualora tali retribuzioni non siano stabilite dalla Costituzione.
-Art. 84
+Finanze
 
-Mandati
-imperativi
+Il Gran Consiglio adotta il bilancio di previsione, autorizza le spese e approva i conti
+annuali. Stabilisce le imposte.
+Art. 97
 
-I deputati non possono essere vincolati da mandati imperativi.
+Voto del bilancio di previsione
 
-Capitolo III
-Sessioni e modalità di deliberazione del Gran Consiglio
-Art. 8567
-Luogo
+Nel votare il bilancio di previsione, il Gran Consiglio non può superare l’importo
+totale delle spese indicate nel progetto che gli è presentato se non prevede nel contempo la relativa copertura finanziaria. Il prestito non può essere considerato una
+copertura finanziaria.
+Art. 98
 
-Il Gran Consiglio si riunisce sul territorio della Repubblica.
-Art. 85 A68
+Alienazione di beni fondiari
 
-Sedute ordinarie
+1 Il Gran Consiglio approva in via legislativa l’alienazione di beni fondiari di pro-
 
-1 La prima seduta della legislatura si svolge entro 30 giorni dall’e-
+prietà dello Stato o di una persona giuridica di diritto pubblico a persone fisiche o
+giuridiche non di diritto pubblico.
+2 Fanno eccezione e sono sottoposti all’approvazione del Consiglio di Stato:
 
-lezione del Gran Consiglio.
-2 Negli anni successivi, il Gran Consiglio si riunisce almeno due volte
+a)
 
-all’anno, in gennaio e settembre.
-Art. 8669
-Sedute straordinarie
+l’alienazione di beni fondiari di proprietà dei Servizi industriali, di un Comune o di una fondazione comunale di diritto pubblico;
 
-1 Il Gran Consiglio è convocato in seduta straordinaria dal suo presi-
+b)
 
-dente:
-a.
+gli scambi e i trasferimenti effettuati nell’ambito di operazioni di pianificazione territoriale, di ricomposizione fondiaria e di progetti stradali o altri
+progetti dichiarati di pubblica utilità.
 
-dopo consultazione dell’Ufficio;
+3 L’alienazione di beni fondiari di proprietà della Banca cantonale non è sottoposta
 
-b.
+ad autorizzazione.
+Art. 99
 
-su richiesta scritta di 30 deputati; o
+Diritto di grazia
 
-c.
+1 Il Gran Consiglio esercita il diritto di grazia.
+2 È possibile rinnovare una domanda di grazia concernente la medesima condanna.
 
-su richiesta del Consiglio di Stato.70
+Art. 100
 
-2 Nelle sedute straordinarie, il Gran Consiglio può occuparsi solo degli
+Amnistia
 
-oggetti per i quali è stato convocato.
+Il Gran Consiglio può concedere l’amnistia generale o particolare in via legislativa.
 
-67
-68
-69
-70
+Capitolo 2: Consiglio di Stato
+Sezione 1: Principio
+Art. 101
 
-Accettato nella votazione popolare del 3 mag. 1970, in vigore dal 21 mag. 1970
-(RG 156 116 125 126). Garanzia dell’AF del 17 dic. 1970 (FF 1970 II 1378 1113).
-Accettato nella votazione popolare del 2 feb. 1986, in vigore dall’8 mar. 1986. Garanzia
-dell’AF del 7 ott. 1986 (FF 1986 III 333 art. 1 n. 3, II 781).
-Accettato nella votazione popolare del 3 mag. 1970, in vigore dal 21 mag. 1970
-(RG 156 116 125 126). Garanzia dell’AF del 17 dic. 1970 (FF 1970 II 1378 1113).
-Accettato nella votazione popolare del 2 feb. 1986, in vigore dall’8 mar. 1986. Garanzia
-dell’AF del 7 ott. 1986 (FF 1986 III 333 art. 1 n. 3, II 781).
+Potere esecutivo
+
+Il Consiglio di Stato esercita il potere esecutivo.
 
 19
 
@@ -1368,288 +1299,265 @@ dell’AF del 7 ott. 1986 (FF 1986 III 333 art. 1 n. 3, II 781).
 
 Costituzioni cantonali
 
-Art. 8771
-Ufficio
+Sezione 2
 
-Il Gran Consiglio nomina tra i suoi membri, per la durata stabilita dalla
-legge, un presidente, due vicepresidenti e dei segretari, in modo tale
-che ciascun gruppo parlamentare sia rappresentato nell’Ufficio.
-Art. 88
+Composizione
 
-Commissione
-legislativa
+Art. 102
 
-1 Ad ogni rinnovazione, il Gran Consiglio nomina una commissione
+Elezione
 
-legislativa, a cui può sottoporre i progetti di legge chiesti o presentati
-individualmente dai suoi membri.
-2 L’autore di una proposta è sempre ammesso nella commissione le-
+1 Il Consiglio di Stato si compone di sette consiglieri di Stato.
+2 È eletto ogni cinque anni con il sistema maggioritario. Il primo scrutinio ha luogo
 
-gislativa per partecipare alla deliberazione.
-Art. 8972
-Iniziativa
-dei membri
-del Gran Consiglio
+insieme all’elezione del Gran Consiglio.
+Art. 103
 
-I membri del Gran Consiglio esercitano il loro diritto di iniziativa presentando:
-a.
+Incompatibilità
 
-un progetto di legge;
+1 Il mandato di membro del Consiglio di Stato è incompatibile con:
 
-b.
+a)
 
-una proposta di risoluzione;
+ogni altro mandato elettivo;
 
-c.
+b)
 
-una mozione;
+ogni altra attività lucrativa.
 
-d.
+2 L’impresa appartenente a un consigliere di Stato o in cui un consigliere di Stato
 
-una richiesta di interpellanza;
+esercita un’influenza preponderante, direttamente o per interposta persona, non può
+intrattenere relazioni commerciali, dirette o indirette, con lo Stato.
+Art. 104
 
-e.
+Indipendenza
 
-un’interrogazione scritta.
+I membri del Consiglio di Stato esercitano liberamente il loro mandato. Rendono
+pubblici i loro legami con gruppi d’interesse.
 
-Art. 90
-Diritto dei
-consiglieri di
-Stato
+Sezione 3:
 
-I consiglieri di Stato assistono alle sedute del Gran Consiglio e hanno
-il diritto di partecipare alle discussioni, di presentare disegni di legge
-ed emendamenti, nonché di fare qualsiasi proposta.
-Art. 91
+Organizzazione
 
-Ritiro di un
-progetto
+Art. 105
 
-Qualora abbia presentato un progetto di moto proprio, il Consiglio di
-Stato ha facoltà di ritirarlo fino al momento del voto definitivo.
-Art. 9273
+Collegialità e presidenza
 
-Mozione
+1 Il Consiglio di Stato è un’autorità collegiale.
+2 Nomina tra i suoi membri un presidente per la durata della legislatura.
 
-71
-72
-73
+Art. 106
+
+Dipartementi
+
+1 Il Consiglio di Stato provvede all’organizzazione dell’amministrazione cantonale
+
+in dipartimenti e la dirige.
+2 Ogni modifica della composizione dei dipartimenti è sottoposta all’approvazione
+
+del Gran Consiglio. Esso si esprime mediante decisione durante la seduta che segue
+la proposta del Consiglio di Stato.
+3 Il presidente del Consiglio di Stato dirige il dipartimento presidenziale. Tale dipar-
+
+timento è incaricato in particolare di curare le relazioni esterne, le relazioni con la
+Ginevra internazionale e la coerenza dell’operato governativo.
 
 20
-
-Qualora gli sia stata rivolta una proposta mediante mozione, il Consiglio di Stato è tenuto a rispondere entro sei mesi, motivando il rifiuto
-se non aderisce alla proposta.
-
-Accettato nella votazione popolare del 27 set. 1998, in vigore dal 22 ott. 1998. Garanzia
-dell’AF del 21 dic. 1999 (FF 2000 121 art. 1 n. 5, 1999 4649).
-Accettato nella votazione popolare del 7 feb. 1960, in vigore dal 19 feb. 1960
-(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 954 753).
-Accettato nella votazione popolare del 7 feb. 1960, in vigore dal 19 feb. 1960
-(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 954 753).
 
 131.234
 
 Ginevra
 
-Art. 9374
-Progetto
-preparato senza
-l’intermediazione del Consiglio
-di Stato
+Sezione 4:
 
-Quando il Gran Consiglio faccia preparare un progetto di legge da una
-commissione, senza l’intermediazione del Consiglio di Stato, la deliberazione su tale progetto avviene secondo le forme ordinarie e il progetto, se è adottato dal plenum, è trasmesso al Consiglio di Stato per essere promulgato come legge.
-Art. 94
+Competenza
 
-Riesame su
-richiesta del
-Consiglio di
-Stato
+Art. 107
 
-1 Nel caso previsto dall’articolo precedente, il Consiglio di Stato può,
-prima della promulgazione, risottoporre il progetto di legge al Gran
-Consiglio con le sue osservazioni, entro il termine di sei mesi.
-2 Se, dopo nuova deliberazione, il Gran Consiglio adotta il progetto
+Programma di legislatura
 
-elaborato nella sessione precedente, il Consiglio di Stato promulga la
-legge così votata e la rende immediatamente esecutiva.
-Art. 9575
-Esclusione della
-clausola d’urgenza in materia
-fiscale
+1 Il Consiglio di Stato presenta il programma di legislatura al Gran Consiglio entro
 
-Le leggi che introducono una nuova imposta o stabiliscono l’aumento
-di un’imposta già esistente non possono essere dichiarate urgenti, ossia
-sottratte al referendum facoltativo.
-Art. 9676
+sei mesi dalla propria entrata in funzione.
+2 Il Gran Consiglio si esprime mediante decisione entro due mesi.
+3 All’inizio di ogni anno, il Consiglio di Stato riferisce al Gran Consiglio sullo stato
+di attuazione del programma di legislatura.
+4 Il Consiglio di Stato può modificare il programma nel corso della legislatura.
 
-Nuova spesa77
+Presenta le modifiche al Gran Consiglio.
+5 Il Consiglio di Stato garantisce un’analisi sul lungo periodo, indipendentemente
 
-1 Se un deputato presenta un progetto di legge che comporti una nuova
+dalla durara della legislatura.
+Art. 108
 
-spesa, tale progetto deve prevederne la copertura finanziaria mediante
-un’entrata corrispondente.
-2 Qualsiasi disegno di legge presentato dal Consiglio di Stato che com-
+Bilancio di previsione e rendiconto
 
-porti una nuova spesa superiore a 60 000 franchi deve prevedere
-un’entrata corrispondente. La medesima disposizione si applica a un
-gruppo di spese concernenti uno stesso oggetto il cui importo totale superi i 60 000 franchi.78
-3 Il prestito non può essere considerato un’entrata ai sensi del presente
+Il Consiglio di Stato sottopone ogni anno al Gran Consiglio il bilancio di previsione
+delle entrate e delle uscite. Gli sottopone altresì un resoconto sullo stato delle finanze e sulle attività dell’amministrazione.
+Art. 109
 
-articolo.
+Procedura legislativa
 
-74
-75
-76
-77
-78
+1 Il Consiglio di Stato dirige la fase preparatoria della procedura legislativa.
+2 Può presentare progetti di legge, emendamenti e proposte al Gran Consiglio.
+3 Nei rapporti al Gran Consiglio, illustra le conseguenze economiche, finanziarie,
 
-Accettato nella votazione popolare del 7 feb. 1960, in vigore dal 19 feb. 1960
-(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 954 753).
-Accettato nella votazione popolare del 7 feb. 1960, in vigore dal 19 feb. 1960
-(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 954 753).
-Accettato nella votazione popolare del 7 feb. 1960, in vigore dal 19 feb. 1960
-(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 954 753).
-Accettato nella votazione popolare del 2 feb. 1986, in vigore dall’8 mar. 1986. Garanzia
-dell’AF del 7 ott. 1986 (FF 1986 III 333 art. 1 n. 3, II 781).
-Accettato nella votazione popolare del 2 feb. 1986, in vigore dall’8 mar. 1986. Garanzia
-dell’AF del 7 ott. 1986 (FF 1986 III 333 art. 1 n. 3, II 781).
+ecologiche e sociali a lungo termine dei progetti legislativi.
+4 Promulga le leggi. È incaricato della loro esecuzione e a tal fine emana i regola-
+
+menti e i decreti necessari.
+5 Se il Gran Consiglio adotta un progetto di legge che non è stato presentato dal
+
+Consiglio di Stato, quest’ultimo, prima di promulgare la legge, può sottoporlo nuovamente al Gran Consiglio con le proprie osservazioni, entro il termine di sei mesi.
+Se, dopo nuova deliberazione, il Gran Consiglio adotta il progetto elaborato in
+precedenza, il Consiglio di Stato promulga la legge.
+Art. 110
+
+Consultazione
+
+I Comuni, i partiti politici e le cerchie rappresentative sono invitati a esprimersi
+nell’ambito dei lavori preparatori concernenti atti legislativi e convenzioni intercantonali importanti nonché sugli altri progetti di ampia portata.
+Art. 111
+
+Politica estera
+
+1 Il Consiglio di Stato attua la politica estera del Cantone.
+2 Sottopone al Gran Consiglio un piano d’azione per la durata della legislatura.
 
 21
 
 131.234
+Art. 112
 
 Costituzioni cantonali
 
-Copertura
-finanziaria
+Sicurezza
 
-1 Il Gran Consiglio può votare una nuova spesa superiore a 60 000
+1 Il Consiglio di Stato è responsabile della sicurezza e dell’ordine pubblico. A tal
 
-Art. 97
-franchi soltanto assieme alla rispettiva copertura finanziaria. La medesima disposizione si applica a un gruppo di nuove spese concernenti
-uno stesso oggetto il cui importo totale superi i 60 000 franchi.79
-2 Il prestito non può in nessun caso essere considerato una copertura fi-
+fine, può avvalersi soltanto di corpi organizzati dalla legge.
+2 Può chiedere il sostegno dell’esercito, di altri servizi federali o di altri Cantoni a
 
-nanziaria.
-Art. 9880
-Pubblicità della
-sedute
+fini civili.
+Art. 113
 
-Le sedute del Gran Consiglio sono pubbliche. Tuttavia, per deliberazioni su oggetti determinati possono essere decise le porte chiuse.
-Art. 99
+Stato di necessità
 
-Trattati intercantonali e internazionali
+1 In caso di catastrofe o di altre situazioni straordinarie, il Consiglio di Stato prende i
 
-Il Gran Consiglio approva o respinge i trattati intercantonali o internazionali nei limiti tracciati dalla Costituzione federale81.
-Art. 100
+provvedimenti necessari per proteggere la popolazione. Ne informa il Gran Consiglio.
+2 Se può riunirsi, il Gran Consiglio constata la situazione straordinaria.
+3 Le misure disposte in stato di necessità permangono valide se il Gran Consiglio le
 
-Regolamento
+approva. Altrimenti, decadono al più tardi un anno dopo.
+Art. 114
 
-Il Gran Consiglio stabilisce in un regolamento la forma delle proprie
-deliberazioni.
+Cancelleria di Stato
 
-Titolo VIII Consiglio di Stato
-Capitolo I
-Composizione ed elezione del Consiglio di Stato
-Art. 101
-In genere
+1 La cancelleria di Stato è sottoposta all’autorità del presidente del Consiglio di
 
-Il potere esecutivo e l’amministrazione generale del Cantone sono affidati a un Consiglio di Stato composto di 7 membri.
-Art. 10282
+Stato. È al servizio di tutti i dipartimenti e garantisce la trasversalità delle informazioni.
+2 Il Consiglio di Stato nomina il cancelliere.
+3 Il cancelliere dirige la cancelleria di Stato e ha voto consultivo durante le sedute
 
-Modo di
-elezione e durata
-del mandato
+del Consiglio di Stato.
+4 È applicabile l’articolo 103.
 
-1 Il Consiglio di Stato è eletto dal Consiglio generale in un unico col-
+Art. 115
 
-legio, secondo il sistema maggioritario.
-2 È rinnovato integralmente ogni quattro anni.
-3 I consiglieri di Stato uscenti sono immediatamente rieleggibili.
+Organo di mediazione
 
-79
-80
-81
-82
+1 Un organo di mediazione indipendente è competente del trattamento extragiudizia-
+
+le delle divergenze tra l’amministrazione e gli amministrati.
+2 Il Gran Consiglio elegge la persona responsabile dell’organo di mediazione per la
+
+durata della legislatura dopo essersi consultato con il Consiglio di Stato.
+
+Capitolo 3: Potere giudiziario
+Sezione 1: Principi
+Art. 116
+
+Organizzazione
+
+1 La giustizia è amministrata da:
 
 22
 
-Accettato nella votazione popolare del 2 feb. 1986, in vigore dall’8 mar. 1986. Garanzia
-dell’AF del 7 ott. 1986 (FF 1986 III 333 art. 1 n. 3, II 781).
-Accettato nella votazione popolare del 7 feb. 1960, in vigore dal 19 feb. 1960
-(RG 146 27 31 33). Garanzia dell’AF del 24 giu. 1960 (FF 1960 954 753).
-RS 101
-Accettato nella votazione popolare del 28 mag. 1961, in vigore dal 1° lug. 1961
-(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 1301 1149).
+a)
+
+il pubblico ministero;
+
+b)
+
+le giurisdizioni in materia costituzionale, amministrativa, civile e penale.
 
 131.234
 
 Ginevra
 
-Art. 10383
-Art. 104
-Eleggibilità
+2 I tribunali d’eccezione sono vietati.
+3 La giustizia è amministrata con diligenza.
 
-Sono eleggibili al Consiglio di Stato gli elettori laici che hanno compiuto il 27° anno di età.
-Art. 10584
+Art. 117
 
-Incompatibilità
-d’ordine
-familiare
+Indipendenza
 
-Non possono essere simultaneamente membri del Consiglio di Stato
-coniugi, parenti in linea retta, fratelli, sorelle, fratelli e sorelle, nonché
-affini di primo grado.
-Art. 10685
+1 L’autonomia del potere giudiziario è garantita.
+2 I magistrati sono indipendenti.
 
-Altre incompatibilità
+Art. 118
 
-1 La carica di consigliere di Stato è incompatibile:
+Pubblicità
 
-a.
+Il carattere pubblico delle udienze e delle sentenze è garantito. La legge stabilisce le
+eccezioni.
+Art. 119
 
-con qualsiasi altra funzione pubblica stipendiata;
+Opinioni divergenti
 
-b.
+Le decisioni delle giurisdizioni di secondo grado possono comportare opinioni
+divergenti.
+Art. 120
 
-con qualsiasi impiego retribuito o con l’esercizio di un’attività
-lucrativa;
+Mediazione
 
-c.86 con il mandato di consigliere nazionale o di consigliere agli
-Stati.
-2 L’impresa appartenente a un consigliere di Stato o in cui un consi-
+Lo Stato incoraggia la mediazione e le altre modalità di risoluzione extragiudiziale
+delle controversie.
+Art. 121
 
-gliere di Stato esercita un’influenza preponderante, direttamente o per
-interposta persona, non può intrattenere relazioni commerciali, dirette
-o indirette, con lo Stato.
-3 I consiglieri di Stato possono tuttavia appartenere, in veste di delegati
+Bilancio di previsione e rendiconto
 
-dei poteri pubblici, ai consigli di istituzioni di diritto pubblico, di società o di fondazioni in cui sono interessati la Confederazione, lo Stato
-o i Comuni, ai sensi dell’articolo 762 del Codice delle obbligazioni87.
-4 e 5 … 88
-6 Nei sei mesi successivi alla proclamazione dell’elezione, i consiglieri
+Il potere giudiziario allestisce ogni anno il proprio preventivo di funzionamento,
+iscritto nel bilancio di previsione cantonale in un’apposita rubrica, nonché i conti e
+un rapporto di gestione. Questi ultimi sono sottoposti per approvazione al Gran
+Consiglio.
 
-di Stato devono rinunciare a qualsiasi attività incompatibile con le disposizioni del presente articolo.
+Sezione 2:
 
-83
-84
-85
-86
-87
-88
+Elezioni
 
-Abrogato nella votazione popolare del 28 mag. 1961, con effetto dal 1° lug. 1961
-(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 1301 1149).
-Accettato nella votazione popolare del 6 mar. 1960, in vigore dal 6 set. 1960
-(RG 146 52 67). Garanzia dell’AF del 24 giu. 1960 (FF 1960 952 753).
-Accettato nella votazione popolare dell’8 dic. 1974, in vigore dal 19 dic. 1977. Garanzia
-dell’AF del 18 giu. 1975 (FF 1975 II 205 art. 1 n. 4, I 1617).
-Accettata nella votazione popolare dell’8 feb. 2009, in vigore dal 1° gen. 2010. Garanzia
-dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 6 1905).
-RS 220
-Abrogati nella votazione popolare dell’8 feb. 2009, con effetto dal 1° gen. 2010. Garanzia
-dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 6 1905).
+Art. 122
+
+Principi
+
+1 I magistrati del potere giudiziario sono eletti ogni sei anni con il sistema maggiori-
+
+tario.
+2 La legge può prevedere che sia il Gran Consiglio a eleggerli, eccetto per le elezioni
+
+generali e la creazione di nuove giurisdizioni.
+Art. 123
+
+Giudici probiviri
+
+1 I giudici probiviri sono eletti dal Gran Consiglio. L’elezione è paritaria e per
+
+gruppi professionali.
+2 Possono essere eletti stranieri che hanno esercitato la propria attività professionale
+
+in Svizzera per almeno otto anni, di cui almeno l’ultimo nel Cantone.
 
 23
 
@@ -1657,431 +1565,488 @@ dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 6 1905).
 
 Costituzioni cantonali
 
-7 I funzionari cantonali o comunali eletti alla carica di consigliere di
+Sezione 3:
 
-Stato devono poter fruire di un congedo per tutta la durata del mandato.
-Art. 107
-Decorazioni
-e pensioni estere
+Corte costituzionale
 
-Nessun consigliere di Stato può portare decorazioni, né ricevere pensioni, conferitegli da una potenza straniera, quand’anche le avesse accettate prima della nomina.
-Art. 10889
-Art. 109
+Art. 124
 
-Accettazione e
-sostituzione
+Competenze
 
-1 I consiglieri di Stato nominati dal Consiglio generale devono comu-
+La Corte costituzionale:
+a)
 
-nicare se accettano il mandato, entro otto giorni dall’elezione se sono
-presenti nel Cantone ed entro un mese se sono assenti.
-2 In caso di mancata accettazione del mandato, di morte o di dimissio-
+controlla su richiesta la conformità delle norme cantonali con il diritto di
+rango superiore; la legge definisce la legittimazione attiva;
 
-ni, si procede alla sostituzione del seggio vacante. Il consigliere neoeletto rimane in carica per il rimanente periodo durante il quale il consigliere sostituito avrebbe dovuto esercitare le proprie funzioni.
-3 Se nei tre mesi prima della rinnovazione del Consiglio di Stato si
+b)
 
-verifica una sola vacanza, il seggio non è riassegnato.
-Art. 11090
-Giuramento
+tratta le controversie relative all’esercizio dei diritti politici in materia cantonale e comunale;
 
-1 Negli otto giorni dopo quello di convalida dell’elezione, i membri del
+c)
 
-Consiglio di Stato prestano giuramento davanti al Gran Consiglio
-riunito nel tempio di Saint-Pierre.
-2 La formula del giuramento è la seguente:
+risolve i conflitti di competenza tra autorità.
 
-Giuro o prometto solennemente
-di essere fedele alla Repubblica e Cantone di Ginevra, di osservare e
-far osservare scrupolosamente la Costituzione e le leggi, senza mai
-perdere di vista il fatto che le mie funzioni non sono altro che una
-delega della suprema autorità del Popolo;
-di mantenere l’indipendenza e l’onore della Repubblica, come pure
-la sicurezza e la libertà di tutti i cittadini;
-di partecipare assiduamente alle sedute del Consiglio e di esprimervi
-il mio parere imparzialmente e senza favoritismi personali;
-di adempiere tutti i doveri che ci impone la nostra unione alla Confederazione Svizzera e di preservarne, nei limiti del potere conferitomi, l’onore, l’indipendenza e la prosperità.
-89
-90
+Sezione 4:
+
+Consiglio superiore della magistratura
+
+Art. 125
+
+Principi
+
+1 I magistrati del potere giudiziario sottostanno alla vigilanza del Consiglio superiore
+
+della magistratura.
+2 La legge può affidare le funzioni di Consiglio superiore della magistratura a un
+
+organo intercantonale.
+Art. 126
+
+Composizione
+
+1 Il Consiglio superiore della magistratura si compone di un minimo di sette e di un
+
+massimo di nove membri. Può comprendere membri supplenti. La legge stabilisce la
+modalità di designazione.
+2 Una minoranza dei suoi membri proviene dal potere giudiziario.
+
+Art. 127
+
+Preavviso
+
+Prima di ogni elezione del potere giudiziario, il Consiglio superiore della magistratura valuta le competenze dei candidati. Formula un preavviso.
+
+Capitolo 4: Corte dei conti
+Art. 128
+
+Principi
+
+1 La Corte dei conti garantisce un controllo indipendente e autonomo dell’ammini-
+
+strazione cantonale, dei Comuni, delle istituzioni di diritto pubblico e degli organi
+privati sovvenzionati o nei quali i poteri pubblici esercitano un’influenza preponderante.
+2 I controlli operati dalla Corte avvengono a sua libera scelta e sono oggetto di
+
+relazioni rese pubbliche che possono comportare raccomandazioni. Le relazioni
+sono comunicate al Consiglio di Stato, al Gran Consiglio e all’ente controllato.
 
 24
-
-Abrogato nella votazione popolare del 28 mag. 1961, con effetto dal 1° lug. 1961
-(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 1301 1149).
-Accettato nella votazione popolare del 28 mag. 1961, in vigore dal 1° lug. 1961
-(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 1301 1149).
 
 131.234
 
 Ginevra
 
-Art. 11191
-Entrata in
-funzione
+3 La Corte dei conti esercita il proprio controllo in base ai criteri della legalità delle
 
-1 Il Consiglio di Stato entra in funzione subito dopo aver prestato giu-
+attività, della regolarità dei conti e del buon impiego dei fondi pubblici. È anche
+incaricata di valutare le politiche pubbliche.
+Art. 129
 
-ramento.
-2 I consiglieri di Stato eletti in virtù dell’articolo 109 capoverso 2 en-
+Elezione
 
-trano in funzione subito dopo aver prestato giuramento davanti al Gran
+La Corte dei conti è eletta ogni sei anni secondo il sistema maggioritario.
+Art. 130
+
+Bilancio di previsione e rendiconto
+
+La Corte dei conti allestisce ogni anno il proprio preventivo di funzionamento,
+iscritto nel bilancio di previsione cantonale in un’apposita rubrica, nonché i conti e
+un rapporto di gestione. Questi ultimi sono sottoposti per approvazione al Gran
 Consiglio.
-Art. 112
-Proclama
+Art. 131
 
-Nell’entrare in funzione, il Consiglio di Stato rivolge un proclama ai
-cittadini.
+Segreto d’ufficio
 
-Retribuzione
+1 Nessuno può far valere il segreto d’ufficio di fronte alla Corte dei conti. Sono fatti
 
-1 I membri del Consiglio di Stato sono retribuiti.
+salvi il segreto fiscale e gli altri segreti istituiti dalla legge.
+2 La Corte dei conti può chiedere lo scioglimento dai segreti previsti dalla legge
 
-Art. 113
-2 La retribuzione è fissata dalla legge.
+mediante richiesta motivata che fissi i limiti e le finalità dell’indagine.
 
-Capitolo II
-Organizzazione e attribuzioni del Consiglio di Stato
-Art. 114
-Ufficio presiden- 1 Il Consiglio di Stato nomina ogni anno tra i propri membri il presiziale
+Titolo quinto : Organizzazioni territoriali e relazioni esterne
+Capitolo 1: Comuni
+Sezione 1: Disposizioni generali
+Art. 132
 
-dente e il vicepresidente.
+Statuto
 
-2 Il presidente è rieleggibile soltanto dopo un intervallo di un anno.
+1 I Comuni sono enti territoriali di diritto pubblico dotati di personalità giuridica.
+2 La loro autonomia è garantita nei limiti fissati dalla Costituzione e dalla legge.
 
-Art. 115
-Potere contingibile urgente
+Art. 133
 
-Il presidente o, in sua assenza, il vicepresidente, ha il potere di prendere direttamente provvedimenti in caso di urgenza o necessità, a condizione di riferirne appena possibile al Consiglio di Stato.
-Art. 116
+Compiti
 
-Promulgazione
-ed esecuzione
-delle leggi
+1 La ripartizione dei compiti è improntata ai principi di prossimità, sussidiarietà,
 
-Il Consiglio di Stato promulga le leggi; è incaricato della loro esecuzione e a tal fine emana i regolamenti e i decreti necessari.
+trasparenza ed efficacia.
+2 La legge fissa i compiti attribuiti al Cantone e quelli che sono di competenza dei
 
-Bilancio di
-previsione e
-rendiconto
+Comuni. Definisce i compiti congiunti e i compiti complementari.
+3 Il Cantone si assume i compiti che superano la capacità dei Comuni.
 
-1 Il Consiglio di Stato sottopone ogni anno al Gran Consiglio il bilan-
+Art. 134
 
-Art. 117
-cio di previsione delle entrate e delle uscite.
-2 Ogni anno, sottopone altresì al Gran Consiglio un resoconto sull’am-
+Partecipazione
 
-ministrazione e sulle finanze, conformemente agli articoli 80 e 82.
-91
-
-Accettato nella votazione popolare del 28 mag. 1961, in vigore dal 1° lug. 1961
-(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 1301 1149).
+I Comuni promuovono la partecipazione della popolazione all’elaborazione della
+pianificazione e delle decisioni comunali. Le autorità riferiscono in merito nella
+motivazione delle loro decisioni.
 
 25
 
 131.234
+Art. 135
 
 Costituzioni cantonali
 
-Art. 118
-Amministrazione. Cancelleria
-dello Stato
+Concertazione
 
-1 L’amministrazione dello Stato è suddivisa in Dipartimenti, ciascuno
+1 Il Cantone tiene conto delle ripercussioni della sua attività sui Comuni.
+2 Mette in atto un processo di concertazione con i Comuni fin dall’inizio della pro-
 
-dei quali diretto da un consigliere di Stato.
-2 La cancelleria dello Stato è affidata a un cancelliere scelto al di fuori
+cedura di pianificazione e di decisione.
+Art. 136
 
-del Consiglio di Stato e nominato da quest’ultimo. Il cancelliere ha voto consultivo nelle sedute del Consiglio di Stato.
-Art. 119
-Organizzazione
+Collaborazione intercomunale
 
-Il Consiglio di Stato regola le attribuzioni e l’organizzazione degli uffici di ciascun Dipartimento; determina il numero e le incombenze dei
-dipendenti; ne fissa gli emolumenti, fatta salva l’approvazione del
-Gran Consiglio nell’ambito dei bilanci di previsione annuali.
-Art. 120
+1 Per lo svolgimento dei propri compiti, i Comuni possono collaborare tra loro o con
 
-Funzionari e
-impiegati
+collettività vicine situate oltre il confine cantonale o nazionale.
+2 La legge definisce gli strumenti della collaborazione intercomunale.
+3 Garantisce il controllo democratico delle strutture intercomunali. Può prevedere
 
-Il Consiglio di Stato nomina e revoca i funzionari e gli impiegati la cui
-elezione non sia riservata ad altri organi dalla Costituzione o dalla legge.
-Art. 121
+l’esercizio dell’iniziativa popolare e del referendum a livello intercomunale.
+Art. 137
 
-Doppia retribuzione
+Vigilanza
 
-Salvo nei casi previsti dalla legge, nessuno può ricevere due retribuzioni dallo Stato.
-Art. 122
+I Comuni sottostanno alla vigilanza del Consiglio di Stato che provvede affinché
+esercitino le loro competenze conformemente a quanto stabilito dalla legge.
+
+Sezione 2:
+
+Aggregazione, divisione e riassetto
+
+Art. 138
+
+Principi
+
+1 Il Cantone promuove e agevola l’aggregazione di Comuni.
+2 A tale scopo prevede incentivi, in particolare finanziari.
+
+Art. 139
+
+Procedura
+
+1 Un’aggregazione può essere proposta dalle autorità comunali, mediante un’inizia-
+
+tiva popolare o dal Cantone.
+2 L’aggregazione, la divisione e il riassetto di Comuni richiedono il consenso del
+
+corpo elettorale di tutti i Comuni coinvolti. È richiesta la maggioranza in ogni Comune.
+
+Sezione 3:
 
 Autorità
-inferiori e
-precedenze
 
-1 Il Consiglio di Stato vigila sulle autorità inferiori e le dirige.
-2 Disciplina l’ordine di precedenza nei casi non prestabiliti dalla legge.
+Art. 140
 
-Art. 123
-Commissioni
-temporanee
+Consiglio comunale
 
-Il Consiglio di Stato può farsi assistere, in veste di comitati ausiliari,
-soltanto da commissioni nominate temporaneamente.
+1 Il Consiglio comunale è l’autorità deliberativa del Comune.
+2 La legge fissa il numero dei membri del Consiglio comunale in base alla popola-
 
-Vigilanza sui
-tribunali
-
-1 Impregiudicate le norme relative all’organizzazione interna e al fun-
-
-Art. 124
-zionamento dei tribunali e fatte salve le competenze disciplinari del
-Consiglio superiore della magistratura, il Consiglio di Stato vigila sui
-tribunali assicurandosi ch’essi adempiano correttamente le loro funzioni.
-2 e 3 …92
-
-92
+zione del Comune.
+3 Il Consiglio comunale è eletto ogni cinque anni secondo il sistema proporzionale.
 
 26
-
-Abrogati nella votazione popolare del 7 giu. 1998, con effetto dal 27 giu. 1998. Garanzia
-dell’AF del 21 dic. 1999 (FF 2000 121 art. 1 n. 5, 1999 4649).
 
 131.234
 
 Ginevra
 
-Art. 125
-Regolamenti di
-polizia
+Art. 141
 
-1 Il Consiglio di Stato emana i regolamenti di polizia nei limiti stabiliti
+Esecutivo comunale
 
-dalla legge.
-2 Ne ordina e controlla l’esecuzione.
+1 L’Esecutivo comunale è un organo collegiale che si organizza liberamente.
+2 È costituito:
 
-Art. 125 A93
-1 La funzione di polizia è esercitata in tutto il Cantone da un unico cor-
+a)
 
-po di polizia posto sotto l’alta vigilanza del Consiglio di Stato.
-2 La legge disciplina quanto concerne l’esercizio di tale funzione, se-
+di un Municipio composto di cinque membri nei Comuni con più di 50 000
+abitanti;
 
-gnatamente le attribuzioni, l’organizzazione e le modalità d’intervento
-della polizia.
-3 La legge può altresì delegare a personale comunale qualificato poteri
+b)
 
-di polizia limitati.
-Art. 126
-Forza armata
+di un Municipio composto di tre membri nei Comuni con più di 3000 abitanti;
 
-1 Il Consiglio di Stato dispone della forza armata per mantenere l’or-
+c)
 
-dine pubblico e la sicurezza dello Stato. A tal fine, può avvalersi soltanto di corpi organizzati dalla legge.
-2 Esso organizza le truppe cantonali e ne nomina gli ufficiali.
+di un sindaco e di due assessori negli altri Comuni.
 
-Art. 127
-Servizio attivo
-straordinario
+3 Il Municipio è eletto ogni cinque anni secondo il sistema maggioritario. Il primo
 
-Qualora chiami in servizio attivo straordinario un corpo di truppe superiore a 300 uomini e per una durata di oltre quattro giorni, il Consiglio di Stato è tenuto a renderne conto al Gran Consiglio entro otto
-giorni da quello dell’ordine di chiamata.
-Art. 128
+turno ha luogo contemporaneamente all’elezione del Consiglio comunale.
+Art. 142
 
-Relazioni esterne 1 Il Consiglio di Stato è incaricato delle relazioni esterne nei limiti della Costituzione federale94.
-2 In tutti i casi in cui il Gran Consiglio è chiamato a deliberare sulle re-
+Incompatibilità
 
-lazioni esterne e su affari federali, è necessario il preavviso del Consiglio di Stato.
-Art. 129
-Responsabilità
+1 Nessuno può essere nel contempo membro del Consiglio comunale e dell’Esecu-
 
-1 Il Consiglio di Stato è responsabile delle proprie azioni.
-2 La legge disciplina quanto attiene a tale responsabilità.
+tivo comunale.
+2 Il mandato di membro del Consiglio comunale è incompatibile con le funzioni
 
-93
-94
+seguenti:
+a)
 
-Accettato nella votazione popolare del 13 giu. 1999, in vigore dal 3 lug. 1999. Garanzia
-dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 8 990).
-RS 101
+stretto collaboratore dei membri dell’Esecutivo;
+
+b)
+
+quadro superiore dell’amministrazione comunale.
+
+3 Il mandato di membro dell’Esecutivo comunale è incompatibile con una funzione
+
+nell’amministrazione comunale. La legge definisce le altre incompatibilità.
+
+Sezione 4:
+
+Finanze
+
+Art. 143
+
+Principi
+
+1 La ripartizione delle responsabilità finanziarie tiene conto del principio secondo il
+
+quale i compiti sono finanziati dall’ente pubblico che li dispone e ne beneficia.
+2 Per il resto, si applicano le disposizioni di cui al titolo sesto capitolo 2 .
+
+Capitolo 2: Relazioni esterne
+Art. 144
+
+Principi
+
+1 La Repubblica e Cantone di Ginevra è aperta all’Europa e al mondo.
+2 Nell’attuare la sua politica estera collabora strettamente con la Confederazione, gli
+
+altri Cantoni e le regioni confinanti. Promuove le iniziative comunali e i partenariati
+tra attori pubblici e privati.
+3 I diritti di partecipazione democratica sono garantiti.
 
 27
 
 131.234
+Art. 145
 
 Costituzioni cantonali
 
-Titolo IX
-Capitolo I
+Politica regionale
 
-Potere giudiziario
-Disposizioni generali
+1 La politica regionale si prefigge uno sviluppo sostenibile, equilibrato e solidale
 
-Art. 130
-Separazione
+della regione franco-vodese-ginevrina.
+2 Il
 
-Il potere giudiziario è separato dal potere legislativo e dal potere esecutivo.
-Art. 131
+Cantone promuove una stabile collaborazione istituzionale transfrontaliera,
+coerente e democratica, con la partecipazione degli enti pubblici, dei settori socioeconomici e dell’ambito associativo.
+Art. 146
 
-Tribunali
-permanenti
+Cooperazione internazionale
 
-1 La legge istituisce tribunali permanenti per giudicare tutte le cause
+1 Lo Stato sostiene la vocazione internazionale di Ginevra in quanto centro di dialo-
 
-civili, penali e amministrative.95
-2 Essa ne disciplina il numero, l’organizzazione e la competenza, per
+go, di decisione e di cooperazione internazionale fondato sulla tradizione umanitaria
+e sul diritto, nonché sui valori della pace e della solidarietà.
+2 Conduce
 
-quanto il diritto federale non imponga regole in merito.96
-3 ...97
-4 In nessun caso possono essere istituiti tribunali temporanei eccezionali.98
+una politica improntata alla solidarietà internazionale sostenendo la
+protezione e la realizzazione dei diritti umani, la pace, l’azione umanitaria e la
+cooperazione allo sviluppo.
 
-Art. 13299
-Potere giudiziario
+3
+Prende tutte le iniziative utili a tal fine e mette a disposizione i relativi mezzi,
+coordinando le proprie attività con la Confederazione.
 
-1 I magistrati del potere giudiziario, ad eccezione dei giudici probiviri,
+Art. 147
 
-sono eletti dal Consiglio generale, in un unico collegio, secondo il sistema maggioritario.
-2 L’elezione generale si svolge ogni sei anni.
-3 I magistrati uscenti sono immediatamente rieleggibili.
-4 La legge disciplina tutto quanto concerne l’esecuzione del presente
+Accoglienza
 
-articolo, nonché, foss’anche in deroga al principio costituzionale, il
-modo per sopperire alle funzioni che diventano vacanti nell’intervallo
-tra le elezioni generali.
-Art. 133100
-Incompatibilità
+1 Lo Stato offre condizioni d’accoglienza favorevoli agli operatori della cooperazio-
 
-1 Le funzioni di giudice, di procuratore generale o di altro magistrato
+ne internazionale.
+2 Agevola lo sviluppo di centri di competenze e favorisce l’interazione, la ricerca e
 
-del Pubblico ministero esercitate a tempo pieno sono incompatibili con
-qualsiasi altra attività lucrativa.
-95
+la formazione.
+3 Sostiene le misure di ospitalità, concertazione, sensibilizzazione ed educazione che
 
-Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia
-dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 4, 2010 4295).
-96
-Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia
-dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 4, 2010 4295).
-97
-Abrogato nella votazione popolare del 26 set. 2010, con effetto dal 1° gen. 2011. Garanzia
-dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 9 4015).
-98
-Originario cpv. 2
-99
-Accettato nella votazione popolare del 28 mag. 1961, in vigore dal 1° lug. 1961
-(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 1301 1149).
-100 Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 1° gen. 2011. Garanzia
-dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 4, 2010 4295).
+permettono di garantire una buona intesa tra la popolazione.
+
+Titolo sesto: Compiti e finanze pubbliche
+Capitolo 1: Disposizioni generali
+Art. 148
+
+Principi
+
+1 I compiti dello Stato sono assolti dal Cantone e, in conformità alla Costituzione e
+
+alla legge, dai Comuni e dagli enti di diritto pubblico.
+2 Lo Stato svolge i suoi compiti con diligenza, efficacia e trasparenza.
+3 Si organizza in maniera strutturata. Definisce le responsabilità dei suoi agenti e si
+
+avvale della loro autonomia e delle loro competenze.
+Art. 149
+
+Obiettivi sociali
+
+1 Lo Stato prende tutte le misure necessarie per permettere a ognuno di:
+
+a)
 
 28
+
+sopperire ai propri bisogni e a quelli della propria famiglia con un lavoro appropriato, svolto in condizioni eque;
 
 131.234
 
 Ginevra
 
-2 La legge può prevedere eccezioni.
+b)
 
-Art. 134101
-Art. 135
-Consiglio
-superiore della
-magistratura
+beneficiare dell’aiuto necessario quando si trovi in stato di bisogno per ragioni di età, infermità o deficienza fisica, mentale o psichica.
 
-1 Impregiudicate le norme del diritto comune, la disposizione dell’ar-
+2 Contrasta gli effetti soglia che potrebbero ostacolare l’efficacia degli incentivi e
 
-ticolo 124 della presente Costituzione e le norme relative all’organizzazione interna e al funzionamento dei tribunali, i magistrati dell’ordine giudiziario sono sottoposti per la durata delle loro funzioni alla
-vigilanza di un Consiglio superiore della magistratura, la cui composizione e le cui competenze disciplinari sono stabilite dalla legge.
-2 Il Consiglio superiore della magistratura vigila sul corretto funzio-
+delle misure di inserimento.
+Art. 150
 
-namento dei tribunali, controllando segnatamente che i magistrati
-dell’ordine giudiziario esercitino le loro funzioni con dignità.
-Art. 136 e 137102
-Art. 138103
+Servizio pubblico
 
-Capitolo II104
-Giurisdizione dei probiviri (giurisdizione del lavoro)
-Art. 139
-Competenza
+Il servizio pubblico si fa carico dei compiti per i quali è necessario un intervento dei
+poteri pubblici.
+Art. 151
 
-La giurisdizione dei probiviri (giurisdizione del lavoro) è competente a
-giudicare, nella misura e alle condizioni previste dalla legge:
-a.
+Valutazione
 
-le controversie tra datori di lavoro e lavoratori;
+1 Lo Stato valuta regolarmente la pertinenza, l’efficacia e l’efficenza della propria
 
-b.
+azione.
+2 Si assicura
 
-qualsiasi controversia attribuitale da una legge o da un regolamento.
+che le ripercussioni finanziarie della propria attività siano sotto con-
 
-Art. 140
-Elezione
+trollo.
 
-1 La legge stabilisce il numero di gruppi professionali rappresentati
+Capitolo 2: Finanze pubbliche
+Art. 152
 
-nella giurisdizione dei probiviri, nonché il numero di giudici probiviri
-provenienti da ciascun gruppo professionale.
+Principi
 
-101
+1 Lo Stato predispone una pianificazione finanziaria globale.
+2 La gestione delle finanze pubbliche è oculata ed efficace.
+3 Di regola, lo Stato provvede all’equilibrio corrente delle proprie finanze.
+4 Tiene conto della situazione congiunturale e si dota di riserve anticicliche. I deficit
 
-Abrogato nella votazione popolare del 17 mag. 2009, con effetto dal 1° gen. 2011.
-Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 4, 2010 4295).
-102 Abrogati nella votazione popolare del 17 mag. 2009, con effetto dal 1° gen. 2011.
-Garanzia dell’AF dell’8 dic. 2010 (FF 2011 253 art. 1 n. 4, 2010 4295).
-103 Abrogato nella votazione popolare del 6 mar. 1960, con effetto dal 6 set. 1960
-(RG 146 52 67). Garanzia dell’AF del 24 giu. 1960 (FF 1960 952 753).
-104 Originario Cap. III. Accettato nella votazione popolare del 26 set. 1999, in vigore dal
-16 ott. 1999. Garanzia dell’AF del 27 set. 2000 (FF 2000 4495 art. 1 n. 4 3123).
+devono essere compensati a medio termine.
+5 Il bilancio di previsione e i conti del Cantone, dei Comuni e degli enti di diritto
+
+pubblico sono pubblici.
+Art. 153
+
+Patrimonio pubblico
+
+Lo Stato amministra, conserva, protegge e sviluppa il patrimonio pubblico.
+Art. 154
+
+Risorse
+
+1 Le risorse dello Stato sono segnatamente:
+
+a)
+
+le imposte e altri tributi;
+
+b)
+
+i redditi patrimoniali;
+
+c)
+
+le prestazioni della Confederazione e di terzi;
+
+d)
+
+le donazioni e i legati.
+
+2 Lo Stato può far ricorso a prestiti.
 
 29
 
 131.234
+Art. 155
 
 Costituzioni cantonali
 
-2 I giudici probiviri sono eletti per una durata di sei anni dal Gran Con-
+Fiscalità
 
-siglio, in numero uguale per i datori di lavoro e per i lavoratori di ciascun gruppo professionale. Sono immediatamente rieleggibili.
-3 Per essere eletto, un giudice proboviro deve ottenere i due terzi dei
+1 Il regime fiscale si fonda sui principi di legalità, universalità, uguaglianza e capaci-
 
-voti emessi. I posti non assegnati sono oggetto di un’elezione da parte
-dei datori di lavoro e dei lavoratori di ciascun gruppo professionale, i
-quali eleggono separatamente i rispettivi probiviri con elezione a scrutinio di lista e a maggioranza relativa.
-4 Le elezioni sono tacite se il numero dei candidati non supera quello
+tà economica.
+2 Le imposte sulle persone fisiche sono concepite in modo da non pesare in modo
 
-dei posti da assegnare.
-5 Sono elettori ed eleggibili i datori di lavoro e i lavoratori di cittadi-
+eccessivo sui contribuenti economicamente più deboli, salvaguardare lo spirito di
+iniziativa del singolo e promuovere la previdenza individuale.
+3 Le imposte sulle persone giuridiche sono concepite in modo da preservare la
 
-nanza svizzera e di 18 anni compiuti che abbiano esercitato la loro attività professionale nel Cantone per almeno un anno. Sono parimenti
-eleggibili i datori di lavoro e i lavoratori stranieri che abbiano esercitato la loro attività professionale in Svizzera per almeno dieci anni, di
-cui almeno l’ultimo nel Cantone.
-6 La legge disciplina le modalità di elezione, nonché i requisiti per es-
+competitività di queste ultime tenendo conto dei loro sforzi intesi a salvaguardare e
+sviluppare la piena occupazione.
+4 Lo Stato combatte la frode e la sottrazione fiscale.
 
-sere eletto giudice datore di lavoro o lavoratore. La legge stabilisce altresì l’organizzazione della giurisdizione dei probiviri (giurisdizione
-del lavoro).
+Art. 156
 
-Titolo IX A
-Art. 141105
+Freno all’indebitamento
 
-Corte dei conti
-Corte dei conti
+1 Lo Stato tiene sotto controllo l’indebitamento e lo mantiene a un livello che non
 
-1 A una Corte dei conti è affidato un controllo indipendente e autono-
+costituisca una minaccia per gli interessi delle generazioni future.
+2 Un preventivo di funzionamento deficitario può essere approvato solo dalla mag-
 
-mo dell’amministrazione cantonale, delle istituzioni cantonali di diritto
-pubblico e degli enti sovvenzionati, nonché della segreteria generale
-della Costituente. I controlli operati dalla Corte avvengono a sua libera
-scelta e sono oggetto di relazioni rese pubbliche che possono comportare raccomandazioni a destinazione del Consiglio di Stato, del Gran
-Consiglio e dell’ente controllato.106
-2 La Corte dei conti è eletta dal Consiglio generale in un unico colle-
+gioranza dei membri del Gran Consiglio.
+3 Lo Stato verifica periodicamente l’efficacia, la necessità e la sostenibilità finanzia-
 
-gio, secondo il sistema maggioritario.
-3 Sono eleggibili alla Corte dei conti gli elettori laici che godano dei
+ria delle prestazioni che fornisce e delle sovvenzioni che accorda. Rinuncia alle
+prestazioni e alle sovvenzioni che non dovessero soddisfare tali condizioni.
 
-diritti civici e abbiano compiuto il 27° anno di età. Le altre condizioni
-di eleggibilità sono stabilite dalla legge.
+Capitolo 3: Compiti pubblici
+Sezione 1: Ambiente
+Art. 157
 
-105
+Principi
 
-Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 26 gen. 2006. Garanzia
-dell’AF del 15 mar. 2007, ad eccezione della clausola di laicità di cui al cpv. 3 (FF 2007
-2345, 2006 8069).
-106 Accettato nella votazione popolare del 26 set. 2010, con effetto dal 1° gen. 2011. Garanzia
-dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 9 4015).
+1 Lo Stato tutela gli esseri umani e il loro ambiente.
+2 Combatte tutte le forme di inquinamento e mette in atto i principi di prevenzione,
+
+precauzione e attribuzione dei costi ai responsabili dell’inquinamento.
+3 Lo sfruttamento delle risorse naturali, segnatamente acqua, aria, suolo, sottosuolo,
+
+foreste, biodiversità e paesaggio, deve essere sostenibile.
+Art. 158
+
+Clima
+
+Lo Stato mette in atto politiche volte a ridurre i gas a effetto serra.
+Art. 159
+
+Acqua
+
+1 L’approvvigionamento
+
+idrico è garantito in modo che la qualità e la quantità
+dell’acqua siano sufficienti. La risorsa idrica deve essere preservata ed economizzata.
 
 30
 
@@ -2089,55 +2054,66 @@ dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 9 4015).
 
 Ginevra
 
-4 La Corte dei conti è rinnovata integralmente ogni sei anni. I magi-
+2 Fatti salvi i diritti privati validamente costituiti, il lago, i corsi d’acqua, le falde
 
-strati uscenti sono immediatamente rieleggibili. Entrano in funzione
-appena abbiano prestato giuramento dinanzi al Gran Consiglio.
-5 La Corte dei conti allestisce ogni anno il proprio preventivo di fun-
+freatiche sotterranee principali e profonde, così come sono definiti dalla legge, sono
+beni pubblici e devono essere salvaguardati.
+Art. 160
 
-zionamento, iscritto nel bilancio di previsione dello Stato in un’apposita rubrica, nonché i conti e un rapporto di gestione, che vengono sottoposti per approvazione al Gran Consiglio.
-6 Il Gran Consiglio esercita l’alta vigilanza sulla Corte dei conti.
-7 La legge stabilisce le competenze e il numero dei membri della Corte
+Protezione della natura e del paesaggio
 
-dei conti, che è composta di almeno tre magistrati a tempo pieno e di
-almeno un supplente. Essa disciplina l’esecuzione del presente articolo.
-Art. 142 e 143107
+1 Lo Stato tutela la natura e il paesaggio.
+2 Definisce le zone protette e ne promuove l’interconnessione.
 
-Titolo X
-Capitolo I
+Art. 161
 
-Organizzazione dei Comuni
-Comuni e autorità comunali
+Ecologia industriale
 
-Art. 144108
-Limiti
-territoriali
+1 Lo Stato rispetta i principi dell’ecologia industriale.
+2 Mette in atto una politica di riduzione alla fonte dei rifiuti, in particolare quelli più
 
-I confini di un Comune possono essere modificati soltanto mediante
-una legge, preceduta da una deliberazione di accettazione da parte del
-Consiglio comunale del Comune o dei Comuni implicati.
-Art. 145
+nocivi per l’ambiente.
+Art. 162
 
-Elettori
+Caccia
 
-Nessuno può essere elettore in più di un Comune o in più di un circondario.
-Art. 146
+La caccia a mammiferi e uccelli è vietata. Sono fatti salvi i provvedimenti ufficiali di
+regolazione della fauna.
 
-Amministrazione 1 Nei Comuni con più di 3000 abitanti, eccettuata la città di Ginevra,
+Sezione 2:
 
-l’amministrazione comunale è affidata a un Municipio composto di tre
-membri eletti dall’insieme degli elettori del Comune.
-2 Negli altri Comuni, l’amministrazione comunale è affidata a un sindaco e a due assessori.
-3 Le attribuzioni dell’amministrazione comunale sono stabilite dalla
+Pianificazione del territorio
 
-legge.
+Art. 163
 
-107
+Principi
 
-Abrogati nella votazione popolare del 26 set. 1999, con effetto dal 16 ott. 1999. Garanzia
-dell’AF del 27 set. 2000 (FF 2000 4495 art. 1 n. 4 3123).
-108 Accettato nella votazione popolare del 26 nov. 2000, in vigore dal 16 dic. 2000. Garanzia
-dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 8 4365).
+1 Lo Stato si assicura che la pianificazione del territorio rispetti i principi di un
+
+agglomerato compatto, multipolare e verde. Preserva la superficie agricola utile e le
+zone protette.
+2 Organizza il territorio in una prospettiva regionale transfrontaliera e promuove la
+mescolanza sociale e intergenerazionale.
+3 Garantisce un uso razionale del suolo ottimizzando la densità delle zone urbaniz-
+
+zate.
+Art. 164
+
+Spazi di prossimità
+
+Lo Stato garantisce lo sviluppo di spazi di prossimità destinati alla pratica dello
+sport, alla cultura e ad attività ricreative.
+Art. 165
+
+Quartieri sostenibili
+
+Lo Stato promuove la realizzazione di quartieri sostenibili.
+Art. 166
+
+Accesso alle rive
+
+Lo Stato garantisce il libero accesso alle rive del lago e dei corsi d’acqua nel rispetto
+dell’ambiente e degli interessi pubblici e privati preponderanti.
 
 31
 
@@ -2145,339 +2121,342 @@ dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 8 4365).
 
 Costituzioni cantonali
 
-Art. 147
-Consigli
-comunali
+Sezione 3
 
-1 I Consigli comunali sono rinnovati integralmente ogni quattro anni.
-2 I consiglieri comunali uscenti sono immediatamente rieleggibili.
+Energie
 
-Art. 148
-Elezione
+Art. 167
 
-In ciascun Comune, i membri dei Consigli comunali sono eletti a scrutinio di lista da un collegio composto di tutti gli elettori comunali:
-a.
+Principi
 
-per i Comuni con oltre 800 abitanti, secondo il sistema proporzionale, moderato da un quorum del 7 per cento;
+1 La politica energetica dello Stato si fonda sui principi seguenti:
 
-b.
+a)
 
-per i Comuni con 800 abitanti o meno, secondo il sistema maggioritario.
+approvvigionamento energetico;
 
-Art. 149
-Composizione
+b)
 
-1 La legge determina il numero dei membri dei Consigli comunali.
-2 I consiglieri comunali devono essere scelti tra gli elettori del Comu-
+forme di risparmio energetico;
 
-ne.
-3 Essi sono considerati dimissionari quando cessano di essere elettori
+c)
 
-nel Comune in cui sono stati eletti.
-Art. 150
-Pubblicità delle
-sedute
+sviluppo prioritario delle energie rinnovabili e locali;
 
-Le sedute dei Consigli comunali sono pubbliche; tuttavia, i Consigli
-comunali deliberano a porte chiuse ove lo ritengano opportuno.
-Art. 151
+d)
 
-Diritti dei
-municipali, dei
-sindaci e degli
-assessori
+rispetto dell’ambiente;
 
-I municipali, i sindaci e gli assessori che non fanno parte del Consiglio
-comunale hanno, in tale Consiglio, voto consultivo e diritto d’iniziativa, ma non voto deliberativo.
-Art. 152109
+e)
 
-Municipali,
-sindaci e
-assessori
+promozione della ricerca in questi campi.
 
-I municipali, i sindaci e gli assessori sono eletti per quattro anni, secondo il sistema maggioritario, dall’insieme degli elettori del Comune.
-Art. 153
+2 Le collettività e gli enti pubblici sono vincolati dagli obiettivi della presente sezio-
 
-Disposizioni
-legislative di
-esecuzione
+ne, in particolare per quanto riguarda gli investimenti e l’esercizio dei loro diritti
+sociali.
+3 La collaborazione tra lo Stato e le imprese private per il conseguimento di tali
 
-109
+obiettivi è incoraggiata.
+Art. 168
+
+Servizi industriali
+
+1 L’approvvigionamento e la distribuzione di acqua ed elettricità, nonché l’evacua-
+
+zione e la depurazione delle acque reflue, costituiscono un monopolio cantonale nei
+limiti di quanto consentito dal diritto federale.
+2 Tale monopolio può essere delegato a un ente di diritto pubblico. Quest’ultimo
+
+offre anche prestazioni nel campo dei servizi industriali, in particolare la fornitura di
+gas ed energia termica e lo smaltimento dei rifiuti.
+3 L’ente di diritto pubblico acquista a condizioni eque l’energia prodotta da privati o
+
+imprese attraverso fonti rinnovabili.
+4 Non pratica tariffe decrescenti non conformi agli obiettivi della politica energetica
+
+dello Stato.
+Art. 169
+
+Energia nucleare
+
+Le autorità cantonali si oppongono con ogni mezzo di cui dispongono e nei limiti
+delle loro competenze all’installazione di centrali nucleari, di depositi di rifiuti
+radioattivi e di impianti di ritrattamento sul territorio cantonale e nelle sue vicinanze.
+Per gli impianti non conformi a tali condizioni di ubicazione, il preavviso del Cantone è dato dal Gran Consiglio sotto forma di legge.
+Art. 170
+
+Sottosuolo e geotermia
+
+1 Il Cantone ha il diritto esclusivo di sfruttare le risorse del sottosuolo e la geotermia.
+2 Può esercitarlo direttamente o incaricare terzi.
 
 32
-
-Fatte salve le disposizioni di cui sopra, la legge stabilisce:
-a.
-
-le condizioni di elezione, di eleggibilità e di giuramento dei
-municipali, dei sindaci, degli assessori e dei consiglieri comunali;
-
-Accettato nella votazione popolare del 28 mag. 1961, in vigore dal 1° lug. 1961
-(RG 147 471 477 478). Garanzia dell’AF del 29 set. 1961 (FF 1961 1301 1149).
 
 131.234
 
 Ginevra
 
-b.
+Sezione 4:
 
-in quale caso e da quale autorità i municipali, i sindaci e gli assessori possono essere revocati;
+Sanità
 
-c.
+Art. 171
 
-in quale caso e da quale autorità i Consigli comunali possono
-essere sospesi o sciolti.
+Principi
 
-Capitolo II
-Disposizioni speciali concernenti la città di Ginevra
-Art. 154
-Consiglio
-comunale
+1 Lo Stato garantisce l’accesso al sistema sanitario e alle cure mediche.
+2 È responsabile della pianificazione sanitaria generale e del soddisfacimento delle
 
-La città di Ginevra ha un Consiglio comunale di 80 membri.
-Art. 155110
+esigenze in materia ospedaliera e ambulatoriale, di strutture sanitarie e sociosanitarie, di case di cura, nonché di assistenza e cura a domicilio.
+3 I diritti dei pazienti sono garantiti.
 
-Municipio
+Art. 172
 
-1 L’amministrazione della città di Ginevra è affidata a un Municipio di
-5 membri, nominato dal corpo elettorale della città di Ginevra riunito
-in un unico collegio. Il Municipio ripartisce le sue funzioni tra i suoi
-membri.
-2 Le disposizioni di cui al capitolo I concernenti l’eleggibilità, l’ele-
+Promozione della salute
 
-zione, la durata delle funzioni e la revoca dei municipali, dei sindaci e
-degli assessori degli altri Comuni sono applicabili ai membri del Municipio della città.
-3 Nel Consiglio comunale i municipali hanno voto consultivo e diritto
+1 Lo Stato mette in atto misure di prevenzione e promozione della salute. Si adopera
 
-d’iniziativa, ma non voto deliberativo.
-4 La carica di municipale è incompatibile:
+per ridurre l’impatto di fattori ambientali e sociali nocivi per la salute.
+2 Sostiene la diversificazione delle prestazioni sanitarie e un concetto di assistenza
 
-a.
+globale ai pazienti.
+3 Coordina gli operatori del sistema sanitario e ne promuove la collaborazione affin-
 
-con qualsiasi altra funzione pubblica stipendiata;
+ché siano offerte prestazioni di qualità in un’ottica di efficienza.
+Art. 173
 
-b.
+Professioni del settore sanitario
 
-con qualsiasi impiego retribuito o con l’esercizio di un’attività
-lucrativa.
+1 Le cure sono dispensate da membri delle professioni sanitarie debitamente qualifi-
 
-5 L’impresa appartenente a un municipale o in cui un municipale eser-
+cati.
+2 La vigilanza sulla loro formazione e la loro attività è di competenza dello Stato.
 
-cita un’influenza considerevole non può intrattenere relazioni commerciali, dirette o indirette, con la città di Ginevra e con le istituzioni che
-ne dipendono.
-6 Tuttavia, i municipali possono appartenere, in veste di delegati dei
+Non può essere delegata.
+3 Lo Stato sostiene chi assiste membri della famiglia.
 
-poteri pubblici, ai consigli di istituzioni di diritto pubblico, di società o
-di fondazioni in cui sono interessati la Confederazione, lo Stato o i Comuni, ai sensi dell’articolo 762 del Codice delle obbligazioni111.
-7 Essi possono essere altresì deputati al Gran Consiglio o ricoprire la
+Art. 174
 
-carica di consiglieri nazionali o agli Stati. Tuttavia, solo due di essi al
-massimo possono essere deputati al Gran Consiglio e uno solo consi110
+Strutture sanitarie pubbliche
 
-Accettato nella votazione popolare dell’8 dic. 1974, in vigore dal 19 dic. 1977. Garanzia
-dell’AF del 18 giu. 1975 (FF 1975 II 205 art. 1 n. 4, I 1617).
-111 RS 220
+1 Le strutture sanitarie di diritto pubblico forniscono, a seconda delle proprie caratte-
+
+ristiche specifiche, prestazioni di cura, insegnamento e ricerca.
+2 Il disavanzo d’esercizio delle strutture sanitarie pubbliche è coperto da una sov-
+
+venzione iscritta ogni anno nel preventivo dello Stato.
+Art. 175
+
+Libera scelta
+
+Lo Stato garantisce la libera scelta dell’operatore sanitario.
+Art. 176
+
+Protezione contro il fumo passivo
+
+È vietato fumare nei luoghi pubblici interni o chiusi, in particolare quelli che sottostanno a un’autorizzazione di esercizio.
 
 33
 
 131.234
+Art. 177
 
 Costituzioni cantonali
 
-gliere nazionale e uno solo consigliere agli Stati, il cumulo delle tre cariche rimanendo vietato.
-8 Se è superato il numero stabilito nel capoverso 7 e se non vi è rinun-
+Cani pericolosi
 
-cia volontaria all’uno o all’altro dei mandati, la precedenza spetta, in
-caso di elezione al Municipio, ai municipali più anziani e, in caso di
-elezione al Gran Consiglio o all’Assemblea federale, ai deputati al
-Gran Consiglio o ai consiglieri nazionali o agli Stati uscenti, e successivamente ai municipali più anziani. A parità di anzianità di servizio,
-la precedenza spetta al più anziano per età.
-9 Nei sei mesi successivi alla proclamazione della loro elezione, i mu-
+I cani pericolosi o appartenenti a razze dette d’attacco, nonché i loro incroci, sono
+vietati sul territorio cantonale.
 
-nicipali devono rinunciare a qualsiasi attività incompatibile con le disposizioni del presente articolo.
-Art. 156
-Competenze
+Sezione 5:
 
-1 Le competenze del Consiglio comunale e del Municipio della città
+Alloggio
 
-sono stabilite dalla legge.
-2 …112
+Art. 178
 
-Art. 157
-Spese
+Principi
 
-1 Le spese derivanti dai lavori eseguiti nel territorio urbano sono a ca-
+1 Lo Stato prende tutte le misure necessarie per permettere a ognuno di trovare, per
 
-rico della città.
-2 Esse sono sottoposte all’approvazione del Consiglio comunale della
+se stesso e per la propria famiglia, un’abitazione adeguata e a condizioni sopportabili.
+2 Mette in atto una politica sociale dell’alloggio, concertata e basata su incentivi.
+3 Per contrastare la penuria di alloggi, promuove la costruzione in numero sufficien-
 
-città, salvo diversa disposizione della legge cantonale sulle strade.
+te di abitazioni che rispondano alle diverse esigenze della popolazione.
+4 Conduce una politica attiva di offerta di alloggi a buon mercato che rispondano alle
 
-Titolo X A113
+esigenze primarie della popolazione.
+5 Lotta contro la speculazione fondiaria.
 
-Servizi industriali di Ginevra
+Art. 179
 
-Art. 158114
-Principi. Scopo.
-Sede. Nuova
-vigilanza
+Costruzione di abitazioni
 
-1 L’approvvigionamento e la distribuzione di acqua sono un monopolio
-pubblico esercitato dai Servizi industriali di Ginevra.
-2 L’approvvigionamento e la distribuzione di elettricità sono un monopolio pubblico esercitato dai Servizi industriali di Ginevra.
-3 I Servizi industriali di Ginevra (detti qui di seguito «Servizi industriali»), ente di diritto pubblico con personalità giuridica, autonomo
+1 Il piano direttore cantonale prevede la messa a disposizione di sufficienti terreni
 
-112
+edificabili e un’adeguata densità urbanistica.
+2 La regolamentazione in materia di dezonamento, costruzione, trasformazione e
 
-Abrogato nella votazione popolare del 13 giu. 1999, in vigore dal 3 lug. 1999. Garanzia
-dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 8 990).
-113 Accettato nella votazione popolare del 23 set. 1973, in vigore dal 27 set. 1973. Garanzia
-dell’AF del 28 giu. 1974 (FF 1974 II 170 art. 1 n. 5, I 1217).
-114 Accettato nella votazione popolare del 16 dic. 2007, in vigore dal 29 gen. 2008. Garanzia
-dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 5, 2008 5277). La garanzia federale
-accordata alle modifiche che instaurano un monopolio dell’elettricità è limitata al 31 dic.
-2008 poiché queste modifiche sono contrarie al diritto federale che entrerà in vigore dal 1°
-gen. 2009.
+ristrutturazione prevede procedure semplici che permettano una rapida realizzazione
+dei progetti.
+3 È incentivata la ricerca di soluzioni costruttive a basso consumo energetico.
+4 Lo Stato conduce una politica attiva di acquisizione di terreni, da destinare in
 
+primo luogo alla costruzione di abitazioni d’utilità pubblica attraverso enti di diritto
+pubblico o senza scopo di lucro come le cooperative di costruzione.
+Art. 180
+
+Accesso alla proprietà
+
+Lo Stato promuove l’accesso alla proprietà dell’abitazione.
+Art. 181
+
+Sostegno ai Comuni
+
+1 Il Cantone sostiene finanziariamente i Comuni che accolgono nuove abitazioni,
+
+segnatamente d’utilità pubblica, sul proprio territorio.
+2 Sostiene la costruzione di nuove infrastrutture.
+
+Art. 182
+
+Altre misure
+
+1 Lo Stato prende le misure necessarie a rimettere sul mercato alloggi lasciati vuoti a
+
+fini speculativi.
 34
 
 131.234
 
 Ginevra
 
-nei limiti delle presenti disposizioni costituzionali e della legge che ne
-determina lo statuto, hanno lo scopo di fornire nel Cantone di Ginevra
-l’acqua, il gas, l’elettricità e l’energia termica, nel rispetto dell’articolo
-160 E relativo alla politica energetica del Cantone, nonché di gestire i
-rifiuti. I Servizi industriali hanno inoltre il compito di evacuare e
-trattare le acque luride nell’ambito stabilito dalla legge; tale attività
-non può essere subappaltata a terzi. I Servizi industriali possono altresì
-sviluppare attività in settori connessi allo scopo descritto qui sopra,
-esercitare le loro attività all’esterno del Cantone e fornire prestazioni e
-servizi in materia di telecomunicazioni.
-4 La loro sede è a Ginevra.
-5 Sono posti sotto la vigilanza del Consiglio di Stato.
+2 Vigila affinché sia sempre disponibile un numero minimo di abitazioni popolari.
+3 Prende tutte le misure atte a evitare che le persone vengano a trovarsi senza un
+alloggio, segnatamente in caso di evacuazione forzata.
 
-Art. 158 A115
-Capitale di
-dotazione
+Sezione 6:
 
-1 Ai Servizi industriali è assegnato un capitale di dotazione. La legge
+Sicurezza
 
-ne stabilisce l’importo.
-2 Il capitale di dotazione frutta un interesse annuo al saggio stabilito
+Art. 183
 
-dalla legge.
-3 Lo Stato di Ginevra partecipa alla costituzione del capitale di dota-
+Principio
 
-zione per il 55 per cento, la città di Ginevra per il 30 per cento e gli altri Comuni ginevrini per il 15 per cento, suddiviso tra loro proporzionalmente al numero degli abitanti di ciascun Comune rispetto alla popolazione totale di tali Comuni.
-4 L’importo delle partecipazioni di tali altri Comuni è stabilito dal
+Lo Stato garantisce la sicurezza e l’ordine pubblico.
+Art. 184
 
-Consiglio di Stato.
-5 In caso di aumento del capitale di dotazione, si procede alla nuova ri-
+Forze dell’ordine
 
-partizione secondo i medesimi principi. Tuttavia, per quanto concerne
-il 15 per cento attribuito ai Comuni ginevrini che non siano la città di
-Ginevra, le partecipazioni non possono essere ridotte.
-Art. 158 B116
-Propriétà.
-Responsabilità
+1 Il Cantone ha il monopolio della forza pubblica.
+2 La legge disciplina la delega di poteri di polizia limitati al personale qualificato dei
 
-1 I Servizi industriali sono proprietari dei beni e titolari dei diritti de-
+Comuni.
+3 Le situazioni conflittuali sono trattate in via prioritaria in modo da evitare o limita-
 
-stinati al conseguimento del loro scopo, eccettuati i terreni dell’officina dei Cheneviers, di quelli degli impianti della rete primaria e di quelli della stazione di rialimentazione della falda del Genevois, che rimangono di proprietà dello Stato. Rispondono personalmente ed esclusivamente dei loro debiti e impegni.117
+re il ricorso alla forza. Le persone interessate sono tenute a dare il loro contributo in
+tal senso.
 
-115
+Sezione 7:
 
-Accettato nella votazione popolare del 23 set. 1973, in vigore dal 27 set. 1973. Garanzia
-dell’AF del 28 giu. 1974 (FF 1974 II 170 art. 1 n. 5, I 1217).
-116 Accettato nella votazione popolare del 23 set. 1973, in vigore dal 27 set. 1973. Garanzia
-dell’AF del 28 giu. 1974 (FF 1974 II 170 art. 1 n. 5, I 1217).
-117 Accettato nella votazione popolare del 17 giu. 2007, in vigore dal 5 lug. 2007. Garanzia
-dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 5, 2008 5277).
+Economia
+
+Art. 185
+
+Principi
+
+1 Lo Stato crea condizioni quadro favorevoli a un’economia libera, responsabile,
+
+diversificata e solidale.
+2 Punta alla piena occupazione.
+3 Promuove la creazione e la conservazione di imprese innovative, dinamiche, che
+creano posti di lavoro e ricchezza e che operano in un’ottica di lungo periodo e
+secondo i bisogni della regione.
+
+Art. 186
+
+Impiego
+
+1 Lo Stato conduce una politica attiva nell’ambito dell’impiego e prende misure atte
+
+a prevenire la disoccupazione. Favorisce il reinserimento professionale.
+2 Promuove il dialogo tra le parti sociali e la conclusione di contratti collettivi di
+
+lavoro.
+Art. 187
+
+Agricoltura
+
+1 Lo Stato promuove un’agricoltura diversificata e di qualità, rispettosa dell’am-
+
+biente e di prossimità.
+2 Promuove i prodotti agricoli del Cantone.
+3 Sostiene la formazione e l’impiego nell’agricoltura.
 
 35
 
 131.234
+Art. 188
 
 Costituzioni cantonali
 
-2 Qualora tale destinazione venga meno in seguito allo scioglimento
+Consumo
 
-dei Servizi industriali, il prodotto netto della liquidazione spetta allo
-Stato, alla città di Ginevra e agli altri Comuni ginevrini proporzionalmente alla loro partecipazione al capitale di dotazione.
-Art. 158 C118
-Utilizzazione
-del demanio
-pubblico
-e canoni
+Lo Stato assicura l’informazione e la tutela dei consumatori.
+Art. 189
 
-1 I Servizi industriali possono utilizzare il demanio pubblico ginevrino
+Banca cantonale
 
-per installarvi le loro reti di trasporto e distribuzione dietro corresponsione di canoni annui.
-2 La legge precisa le condizioni di tale utilizzazione e il modo di cal-
+1 La Banca cantonale di Ginevra è una società anonima di diritto pubblico il cui
 
-colo dei canoni.
-Art. 159119
-Organizzazione
+scopo è contribuire allo sviluppo economico del Cantone e della regione.
+2 Il Cantone e i Comuni detengono la maggioranza dei voti connessi al capitale
 
-L’organizzazione dei Servizi industriali è disciplinata dalla legge.
-Art. 160120
+sociale della Banca.
 
-1 Sono sottoposti all’approvazione del Gran Consiglio:
-Poteri di
-approvazione del
-Gran Consiglio e
-a. i bilanci di previsione annuali concernenti l’esercizio e gli indel Consiglio di
-vestimenti. Il referendum non può essere chiesto contro la relaStato
+Sezione 8:
 
-tiva legge, né nel suo complesso, né limitatamente all’una o
-all’altra delle sue rubriche;
-b.
+Mobilità
 
-il rapporto annuale di gestione includente il conto profitti e
-perdite e il bilancio;
+Art. 190
 
-c.
+Principi
 
-le modifiche del capitale di dotazione.
+1 Lo Stato elabora una politica globale della mobilità coordinando le politiche piani-
 
-2 Sono sottoposti all’approvazione del Consiglio di Stato:
+ficatorie, energetiche, di protezione dell’ambiente e della circolazione.
+2 Agevola
 
-118
+gli spostamenti puntando alla complementarietà, alla sicurezza e alla
+fluidità dei diversi mezzi di trasporto pubblici e privati.
 
-a.
+3 Garantisce la libertà individuale di scelta del modo di trasporto.
+4 Promuove la mobilità dolce.
 
-le tariffe di vendita e le condizioni dei contratti di abbonamento;
+Art. 191
 
-b.
+Trasporti pubblici
 
-il piano degli ammortamenti industriali dei beni;
+1 Lo Stato sviluppa la rete dei trasporti pubblici e l’offerta a livello di agglomerato.
+2 Favorisce l’utilizzo di trasporti pubblici rispettosi dell’ambiente.
+3 Si adopera affinché siano accessibili all’insieme della popolazione e rispondano
 
-c.
+alle esigenze preponderanti di quest’ultima.
+4 Un ente autonomo di diritto pubblico gestisce i trasporti pubblici.
 
-le spese per investimenti fuori preventivo o impegni aventi tali
-effetti;
+Art. 192
 
-d.
+Insfrastrutture
 
-i prestiti di importo o durata superiori alle norme stabilite dalla
-legge;
+1 Il Cantone pianifica a lungo termine e realizza le infrastrutture necessarie allo
 
-e.
+sviluppo dell’agglomerato.
+2 La concezione e la realizzazione delle vie di comunicazione, delle infrastrutture di
 
-l’alienazione dei beni fondiari, anche mediante vendita di azioni;
-
-f.
-
-le convenzioni generali con i Comuni;
-
-Accettato nella votazione popolare del 23 set. 1973, in vigore dal 27 set. 1973. Garanzia
-dell’AF del 28 giu. 1974 (FF 1974 II 170 art. 1 n. 5, I 1217).
-119 Accettato nella votazione popolare del 27 set. 1998, in vigore dal 22 ott. 1998. Garanzia
-dell’AF del 21 dic. 1999 (FF 2000 121 art. 1 n. 5, 1999 4649).
-120 Accettato nella votazione popolare del 23 set. 1973, in vigore dal 27 set. 1973. Garanzia
-dell’AF del 28 giu. 1974 (FF 1974 II 170 art. 1 n. 5, I 1217).
+trasporto pubblico e di mobilità dolce sono complementari ai progetti di costruzione
+di abitazioni e a quelli relativi all’impiego, al commercio e alle attività ricreative.
+3 Lo Stato può concludere accordi di partenariato con il settore privato.
 
 36
 
@@ -2485,61 +2464,70 @@ dell’AF del 28 giu. 1974 (FF 1974 II 170 art. 1 n. 5, I 1217).
 
 Ginevra
 
-g.
+Sezione 9:
 
-lo statuto del personale;
+Insegnamento e ricerca
 
-h.
+Art. 193
 
-le nomine alle funzioni superiori dell’amministrazione designate dallo statuto del personale.
+Principi
 
-Titolo X B
-Capitolo I122
+1 Lo Stato organizza e finanzia un insegnamento pubblico, laico e di qualità.
+2 L’insegnamento pubblico ha come obiettivi principali:
 
-Trasporti 121
-Libera scelta del modo di trasporto
+a)
 
-Art. 160 A
-Scelta del modo
-di trasporto
+la trasmissione e l’acquisizione di conoscenze e di competenze;
 
-La libera scelta individuale del modo di trasporto è garantita.
+b)
 
-Capitolo II123
+la promozione dei valori umanistici e della cultura scientifica;
 
-Trasporti privati
+c)
 
-Art. 160 B
-Principi.
-Obiettivo.
-Mezzi
+lo sviluppo dello spirito civico e critico.
 
-1 La rete stradale dei Comuni e del Cantone è concepita e organizzata,
+Art. 194
 
-nei limiti del diritto federale, in modo da assicurare un equilibrio tra i
-diversi modi di trasporto. Deve rispondere ai bisogni di mobilità della
-popolazione, delle imprese e dei visitatori grazie a una buona accessibilità dell’agglomerato urbano e dell’insieme del territorio cantonale.
-2 La rete stradale dei Comuni e del Cantone è concepita e organizzata
+Formazione obbligatoria
 
-dalle autorità cantonali, nei limiti del diritto federale, in modo da assicurare la miglior fluidità possibile del traffico privato, nonché un’accessibilità ottimale al centro città, in complemento all’offerta dei trasporti pubblici.
-3 L’obiettivo di cui al capoverso 2 è attuato nel modo seguente:
+1 La formazione è obbligatoria almeno fino al raggiungimento della maggiore età.
+2 Dopo la scolarità obbligatoria può proseguire sotto forma di insegnamento o in
 
-a. e b.124 …
-c.
+ambito professionale.
+Art. 195
 
-lo stazionamento degli autoveicoli è organizzato in modo da
-rispondere ai bisogni specifici dei diversi tipi di utenti.
+Accesso alla formazione
 
-121
+1 Lo Stato agevola l’accesso alla formazione e promuove le pari opportunità.
+2 Contrasta l’illetteratismo e l’analfabetismo.
 
-Accettato nella votazione popolare del 2 giu. 2002, in vigore dal 29 giu. 2002. Garanzia
-dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 5 2908).
-122 Accettato nella votazione popolare del 2 giu. 2002, in vigore dal 29 giu. 2002. Garanzia
-dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 5 2908).
-123 Accettato nella votazione popolare del 2 giu. 2002, in vigore dal 29 giu. 2002. Garanzia
-dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 5 2908).
-124 Lettere dichiarate nulle con decisione del Gran Consiglio del 17.03.2000; il ricorso
-interposto contro questa decisione è stato respinto dal Tribunale federale il 26.01.2001.
+Art. 196
+
+Insegnamento superiore
+
+1 L’insegnamento superiore è dispensato dall’università e dalle scuole universitarie
+
+professionali.
+2 Esse puntano a un elevato livello qualitativo e al riconoscimento internazionale.
+
+Promuovono l’interdisciplinarietà. Contribuiscono allo sviluppo della vita scientifica, culturale, economica e sociale della collettività.
+Art. 197
+
+Ricerca
+
+Lo Stato sostiene la ricerca di base e applicata.
+Art. 198
+
+Formazione continua
+
+Lo Stato sostiene la formazione continua e il perfezionamento professionale.
+Art. 199
+
+Insegnamento privato
+
+Gli istituti privati contribuiscono all’offerta di formazione. La legge ne disciplina la
+procedura di autorizzazione e la vigilanza.
 
 37
 
@@ -2547,66 +2535,63 @@ interposto contro questa decisione è stato respinto dal Tribunale federale il 2
 
 Costituzioni cantonali
 
-Capitolo III
+Sezione 10: Custodia prescolastica e parascolastica
+Art. 200
 
-Trasporti pubblici125
+Custodia prescolatica
 
-Art. 160 C126
-Organizzazione e 1 Nei limiti del diritto federale, lo Stato prende le misure necessarie
-sviluppo.
-all’organizzazione e allo sviluppo della rete delle linee dei trasporti
-Obiettivo.
-Ente di diritto
-pubblici.
-pubblico.
-Contratto di
-2 Al fine di creare condizioni quadro favorevoli allo sviluppo della vita
-prestazioni.
-Finanziamento.
-economica e sociale a Ginevra e nella regione, lo Stato favorisce l’utiDisposizioni
-lizzazione di trasporti pubblici rispettosi dell’ambiente, in una prospetlegislative di
-esecuzione
-tiva di complementarità tra i diversi modi di trasporto.
-3 Un ente di diritto pubblico è incaricato della gestione dei trasporti
-pubblici. Tale ente è sottoposto alla vigilanza del Consiglio di Stato.
-4 I rapporti tra lo Stato e l’ente sono oggetto di un contratto di diritto
+L’offerta di posti di custodia diurna per bambini in età prescolare è adeguata alle
+necessità.
+Art. 201
 
-pubblico che, nei limiti della legge, determina in particolare le prestazioni dell’ente, le condizioni di gestione della rete e i contributi finanziari dello Stato per un periodo pluriennale.
-5 Il
+Organizzazione
 
-contratto di prestazioni è sottoposto all’approvazione del Gran
-Consiglio. Il referendum non può essere chiesto contro la relativa legge, che comprende i contributi a carico del bilancio preventivo dello
-Stato per tutta la durata del contratto.
+1 Il Cantone e i Comuni organizzano la custodia prescolastica.
+2 Valutano le necessità, pianificano, coordinano e favoriscono la creazione di posti
 
-6 La legge disciplina tutto quanto concerne l’esecuzione del presente
+di custodia.
+3 Il Cantone è responsabile del controllo degli spazi di custodia diurna.
 
-titolo.
+Art. 202
 
-Titolo X C127
+Finanziamento
 
-Protezione dell’ambiente
+1 I Comuni o associazioni di Comuni finanziano la costruzione e la manutenzione
 
-Art. 160 D
-Principi. Mezzi.
-Partecipazione
+delle strutture di custodia diurna.
+2 Il Cantone e i Comuni o associazioni di Comuni ne finanziano la gestione previa
 
-1 Lo Stato provvede a mantenere l’equilibrio tra le esigenze della vita
+deduzione dei contributi delle famiglie e di eventuali altre entrate.
+Art. 203
 
-economica e sociale e la preservazione dell’ambiente naturale, nonché
-ad assicurare un ambiente sano e una buona qualità di vita.
-2 Esso protegge in particolare la fauna, la flora, i boschi, i siti e il pae-
+Partenariato
 
-saggio. Lotta contro gli elementi nocivi e gli inquinamenti che colpiscono l’uomo e il suo ambiente, l’aria, l’acqua e il suolo.
-3 Lo Stato favorisce un uso razionale ed economo delle risorse.
+1 Il Cantone e i Comuni promuovono la creazione e la gestione di strutture di custo-
 
-125
+dia diurna private, in particolare gli asili nido presso le imprese.
+2 Favoriscono lo sviluppo di partenariati tra operatori pubblici e privati.
 
-Accettato nella votazione popolare del 2 giu. 2002, in vigore dal 29 giu. 2002. Garanzia
-dell’AF del 24 set. 2003 (FF 2003 5989 art. 1 n. 5 2908).
-126 Originario art. 160 A. Accettato nella votazione popolare del 10 mar. 1996, in vigore dal
-1° gen. 1996. Garanzia dell’AF del 5 giu. 1997 (FF 1997 III 811 art. 1 n. 6, I 1268).
-127 Originario art. 160 B. Accettato nella votazione popolare del 7 mar. 1982, in vigore dal 27
-mar. 1982. Garanzia dell’AF del 16 dic. 1982 (FF 1982 III 1083 art. 1 n. 4 721).
+Art. 204
+
+Custodia parascolastica
+
+1 Lo Stato è responsabile della custodia parascolastica.
+2 I bambini che frequentano la scuola dell’obbligo pubblica beneficiano della custo-
+
+dia diurna tutti i giorni di apertura della scuola.
+
+Sezione 11: Coesione sociale
+Art. 205
+
+Famiglia
+
+1 Lo Stato attua una politica familiare. Riconosce il ruolo sociale, educativo ed
+
+economico delle famiglie.
+2 Fissa l’ammontare minimo degli assegni familiari.
+3 Garantisce, a complemento di quanto previsto dal diritto federale, un congedo di
+
+almeno 16 settimane in caso di maternità o di adozione.
 
 38
 
@@ -2614,54 +2599,62 @@ mar. 1982. Garanzia dell’AF del 16 dic. 1982 (FF 1982 III 1083 art. 1 n. 4 721
 
 Ginevra
 
-4 Esso si dota dei mezzi per attuare una politica globale, preventiva e
+Art. 206
 
-concertata; controlla in particolare l’evoluzione delle condizioni ambientali.
-5 Lo Stato provvede segnatamente a:
+Solidarietà intergenerazionale
 
-a.128 coordinare le attività dei servizi incaricati della protezione
-dell’acqua, dell’aria, del suolo e del sottosuolo contro gli inquinamenti, della gestione dei rifiuti, nonché della lotta al rumore e allo spreco di energia e delle risorse;
-b.
+Lo Stato tiene conto delle esigenze della solidarietà intergenerazionale nella definizione delle sue politiche e nella sua azione.
+Art. 207
 
-valutare la conformità dei progetti di costruzione e di impianti
-con le esigenze della protezione dell’ambiente, della pianificazione razionale del territorio e della conservazione dell’energia.
+Giovani
 
-6 Lo Stato può sentire i gruppi e gli ambienti interessati e, all’occor-
+1 Lo Stato attua una politica della gioventù che tiene conto delle esigenze e degli
 
-renza, coinvolgerli nelle misure decise.
+interessi dei fanciulli e dei giovani, in particolare nel campo della formazione,
+dell’impiego, dell’alloggio e della salute.
+2 Agevola
 
-Titolo X D129
+l’accesso dei fanciulli e dei giovani all’insegnamento artistico e alla
 
-Energia
+cultura.
+3 Promuove la pratica sportiva di fanciulli e giovani.
 
-Art. 160 E
-Principi
+Art. 208
 
-1 La politica cantonale in materia di approvvigionamento, trasforma-
+Anziani
 
-zione, distribuzione e utilizzazione dell’energia si fonda, nei limiti del
-diritto federale, sulla conservazione dell’energia, sullo sviluppo prioritario delle fonti energetiche rinnovabili e sul rispetto dell’ambiente.
-2 Tale politica è realizzata dalle autorità cantonali e comunali, dall’am-
+1 Lo Stato tiene conto dell’invecchiamento della popolazione.
+2 Risponde ai bisogni degli anziani, in particolare nel campo dell’assistenza a domi-
 
-ministrazione e dagli enti pubblici nell’ambito delle loro attribuzioni.
-3 La conservazione dell’energia si ottiene segnatamente:
+cilio, delle case di cura, delle attività ricreative e associative e del volontariato.
+Art. 209
 
-a.
+Disabili
 
-nel settore immobiliare mediante:
-1. la definizione di specifiche norme di consumo, per esempio consumo energetico per m³ riscaldato e per anno,
-2. esigenze e incentivi atti a garantire bassi consumi specifici,
-3. esigenze e incentivi atti a favorire l’isolamento termico e
-l’ottimizzazione degli impianti di riscaldamento, di preparazione dell’acqua calda e di ventilazione di tutti gli edifici e il recupero del calore,
+1 Lo Stato promuove l’integrazione economica e sociale dei disabili.
+2 Nel caso di nuove costruzioni, le abitazioni e i posti di lavoro sono resi accessibili
+e adattabili alle necessità delle persone disabili. Nel caso di ristrutturazioni, le loro
+esigenze sono prese adeguatamente in considerazione.
 
-128
+Art. 210
 
-Accettata nella votazione popolare del 26 nov. 2000, in vigore dal 16 dic. 2000. Garanzia
-dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 8 4365).
-129 Originario art. 160 C. Accettato nella votazione popolare del 7 dic. 1986, in vigore dal
-25 dic. 1986. Garanzia dell’AF del 20 giu. 1988, con la riserva che l’art. 160 C cpv. 5 sia
-applicato in conformità dell’art. 24quinquies Cost. e della legislazione federale che ne risulta
-(FF 1988 II 1031, I 217; CS 1 3). Vedi ora la nuova Cost. del 18 apr. 1999 (RS 101).
+Popolazione straniera
+
+1 Lo Stato agevola l’accoglienza, la partecipazione e l’integrazione degli stranieri.
+2 Facilita la loro naturalizzazione. La procedura è semplice e rapida. Può essere
+
+richiesto un emolumento solo a copertura delle spese.
+Art. 211
+
+Associazioni e volontariato
+
+1 Lo Stato riconosce e sostiene il ruolo delle associazioni e del volontariato nella vita
+
+collettiva.
+2 Rispetta l’autonomia delle associazioni.
+3
+
+Può stringere partenariati per attività di interesse generale.
 
 39
 
@@ -2669,317 +2662,344 @@ applicato in conformità dell’art. 24quinquies Cost. e della legislazione fede
 
 Costituzioni cantonali
 
-4.
+Sezione 12: Azione sociale
+Art. 212
 
-5.
-6.
+Principi
 
-7.
+1 Lo Stato si prende cura delle persone nel bisogno.
+2 Promuove la previdenza e la mutua assistenza, combatte le cause della povertà e
 
-un’adeguata ripartizione delle spese di consumo del calore, segnatamente mediante il computo individuale del riscaldamento per tutti gli edifici e mediante il computo individuale del riscaldamento e dell’acqua calda per gli edifici nuovi o sottoposti a importante rinnovo,
-l’assoggettamento della climatizzazione a un regime di
-autorizzazione eccezionale o di divieto,
-esigenze di utilizzazione razionale dell’energia primaria,
-segnatamente sottoponendo il riscaldamento «100 per
-cento elettrico» a resistenza a un regime di autorizzazione
-eccezionale o di divieto,
-l’incentivazione di ricerche ed esperienze nel campo del
-risparmio energetico nell’edilizia;
+previene le situazioni di emergenza sociale.
+3 Si adopera per l’integrazione delle persone vulnerabili.
 
-b.
+Art. 213
 
-nel settore dei trasporti, favorendo gli spostamenti con i trasporti pubblici, in bicicletta e a piedi, segnatamente sul piano
-degli investimenti e delle infrastrutture;
+Aiuto sociale
 
-c.
+1 L’aiuto sociale è destinato a persone che hanno delle difficoltà o sono prive dei
 
-nel settore industriale mediante:
-1. la collaborazione tra autorità pubbliche, servizi pubblici e
-industrie in vista di un’utilizzazione ottimale dell’energia
-primaria, segnatamente mediante l’installazione di produzione calore-forza e il recupero del calore,
-2. il recupero ed il riciclaggio dei materiali e dei rifiuti quando ne derivi un risparmio energetico apprezzabile,
-3. l’incentivazione al miglioramento della durevolezza degli
-oggetti manufatti;
+mezzi necessari per soddisfare i loro bisogni vitali e personali.
+2 È sussidiario rispetto alle altre prestazioni sociali federali, cantonali o comunali e a
 
-d.
+quelle delle assicurazioni sociali.
+3 Lo Stato mette in atto la propria azione sociale e offre aiuto sociale in collabora-
 
-nel settore dell’approvvigionamento e della trasformazione
-dell’energia mediante:
-1. l’obbligo di riacquistare a condizioni adeguate la corrente
-prodotta dalle centrali del settore agricolo, immobiliare e
-industriale,
-2. il divieto di tariffe decrescenti che non siano giustificate
-dai fondamenti della politica cantonale in materia energetica e mediante una tariffazione conforme a questi ultimi.
+zione con le istituzioni pubbliche e private.
+Art. 214
 
-4 Lo sviluppo di fonti energetiche rinnovabili è realizzato in particola-
+Ospizio generale
 
-re:
+1 L’Ospizio generale è un ente autonomo di diritto pubblico.
+2È
+
+incaricato dell’aiuto sociale, segnatamente finanziario, dell’assistenza e del
+reinserimento. La legge può affidargli altri compiti.
+Art. 215
+
+Finanziamento
+
+1 L’Ospizio generale conserva i suoi beni, che rimangono separati da quelli del
+
+Cantone e non possono essere distolti dalla loro destinazione.
+2 I redditi provenienti dai suoi beni e da altre risorse servono allo svolgimento dei
+
+suoi compiti.
+3 Il Cantone garantisce le prestazioni dell’Ospizio generale. Gli fornisce i mezzi per
+
+assolvere i suoi compiti e copre le eccedenze di spesa con un credito iscritto ogni
+anno nel bilancio di previsione cantonale.
+
+Sezione 13: Cultura, patrimonio e tempo libero
+Art. 216
+
+Arte e cultura
+
+1 Lo Stato promuove la creazione artistica e le attività culturali.
+
+Garantisce la loro
+
+diversificazione e accessibilità.
+2 A tale scopo mette a disposizione mezzi finanziari, spazi e strumenti di lavoro
+
+adeguati.
+3 Incoraggia gli scambi culturali.
 
 40
 
-a.
-
-promuovendo gli impianti che utilizzino tali energie e misure
-che ne consentano l’utilizzazione, immediata o futura, nell’architettura e nella pianificazione del territorio;
-
-b.
-
-promuovendo il calore dell’ambiente, segnatamente integrando
-in modo ottimale nell’approvvigionamento energetico le fonti
-di calore dell’ambiente del lago, dei corsi d’acqua, della falda
-freatica e degli scarichi di calore;
-
 131.234
 
 Ginevra
 
-c.
+Art. 217
 
-prendendo in considerazione le fonti energetiche rinnovabili
-nel riscaldamento a distanza, segnatamente per quanto concerne la sua temperatura e il dimensionamento della rete;
+Patrimonio culturale
 
-d.
+1 Lo Stato provvede alla conservazione e alla valorizzazione del patrimonio cultu-
 
-promovendo ricerche ed esperienze nel campo delle energie
-rinnovabili.
+rale.
+2 Può contribuire alle spese di conservazione e di ristrutturazione degli edifici reli-
 
-5 Le autorità cantonali si oppongono con ogni mezzo giuridico e politi-
+giosi protetti.
+Art. 218
 
-co di cui dispongono all’installazione di centrali nucleari, di depositi di
-rifiuti altamente e mediamente radioattivi e di impianti di ritrattamento
-sul territorio cantonale e nelle sue vicinanze. Per gli impianti non conformi a tali condizioni di ubicazione, il preavviso del Cantone è dato
-dal Gran Consiglio sotto forma di legge.
-6 Gli investimenti energetici degli enti pubblici rientrano negli obiettivi
+Edifici ecclesiastici
 
-del presente articolo. Gli istituti pubblici sono vincolati da tali obiettivi
-nell’esercizio dei loro diritti sociali.
-7 La legge disciplina tutto quanto concerne l’esecuzione del presente
+1 Gli edifici ecclesiastici la cui proprietà è stata trasferita alle chiese dai Comuni
 
-articolo.
+conservano la loro destinazione religiosa. Non se ne può disporre a titolo oneroso.
+La legge può prevedere eccezioni.
+2 Il tempio di Saint-Pierre è di proprietà della Chiesa protestante di Ginevra. Lo
 
-Titolo X E130
-Alloggio e protezione degli inquilini e degli abitanti
-Art. 160 F
-Referendum
-obbligatorio
+Stato ne dispone per le cerimonie ufficiali.
+Art. 219
 
-Per garantire la volontà popolare e gli effetti del diritto d’iniziativa
-esercitato in passato, qualsiasi modifica delle leggi elencate qui sotto,
-approvate dal Popolo in seguito a un’iniziativa popolare o adottate dal
-Gran Consiglio con conseguente ritiro di un’iniziativa popolare,
-dev’essere sottoposta obbligatoriamente a votazione popolare. Trattasi
-delle leggi seguenti, nel loro stato esecutorio il giorno del deposito
-dell’iniziativa popolare all’origine del presente articolo:
-a.131 legge sull’organizzazione giudiziaria, del 26 settembre 2010,
-per quanto essa concerna la Commissione di conciliazione in
-materia di locazioni e pigioni oppure le competenze e la composizione del Tribunale delle locazioni e delle pigioni, segnatamente gli articoli 1 lettera b numeri 2 e 3, 83 capoversi 3 e 4,
-88–90, 117 capoverso 3, 121 e 122;
-b.132 legge sull’organizzazione della Commissione di conciliazione
-in materia di locazioni e pigioni, del 28 novembre 2010;
+Attività ricreative e sport
 
-130
+1 Lo Stato agevola l’accesso della popolazione ad attività ricreative diversificate.
+2 Promuove e sostiene lo sport nelle sue pratiche educative, popolari e di alto livello.
 
-Accettato nella votazione popolare del 24 set. 2006, in vigore dal 20 gen. 2007. Garanzia
-dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 4, 5165).
-131 Accettato nella votazione popolare del 15 mag. 2011, in vigore dal 30 ago. 2011. Garanzia
-dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 7, 2012 7501).
-132 Accettato nella votazione popolare del 15 mag. 2011, in vigore dal 30 ago. 2011. Garanzia
-dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 7, 2012 7501).
+Art. 220
 
+Informazione
+
+1 Lo Stato riconosce l’importanza di un’informazione ampia e diversificata e pro-
+
+muove il pluralismo dei media.
+2 Favorisce l’accesso all’informazione digitale. Non può disturbarla, manipolarla o
+
+vietarla.
+
+Capitolo 4: Organi di vigilanza
+Art. 221
+
+Controllo e verifiche interni
+
+1 Il Consiglio di Stato organizza in ogni dipartimento un sistema di controllo interno.
+
+Lo stesso fanno i Comuni e gli enti di diritto pubblico.
+2 Un organo di verifica interno vigila sull’intera amministrazione cantonale. Aggre-
+
+gato sotto il profilo amministrativo al Consiglio di Stato, definisce liberamente gli
+ambiti da sottoporre a verifica. I suoi rapporti sono trasmessi al Consiglio di Stato e
+alle commissioni competenti del Gran Consiglio.
+3 La legge stabilisce quali Comuni ed enti di diritto pubblico devono istituire un tale
+organo.
+
+Art. 222
+
+Controllo esterno e revisione
+
+1 Il controllo esterno dello Stato è assicurato dalla Corte dei Conti.
+2 La revisione dei conti dello Stato è assicurata da un organo esterno indipentente
+
+designato dal Gran Consiglio. Può trattarsi della Corte dei Conti.
 41
 
 131.234
+Art. 223
 
 Costituzioni cantonali
 
-c.
+Segreto d’ufficio
 
-legge generale sull’alloggio e sulla protezione degli inquilini,
-del 4 dicembre 1977;
+L’articolo 131 si applica per analogia al controllo e alla verifica interni oltre che alla
+revisione dei conti dello Stato.
 
-d.
+Titolo settimo: Disposizioni finali e transitorie
+Capitolo 1: Disposizioni generali
+Art. 224
 
-legge sulle demolizioni, trasformazioni e rinnovazioni di case
-d’abitazione (misure di sostegno in favore degli inquilini e
-dell’impiego), del 25 gennaio 1996;
+Entrata in vigore
 
-e.
+1 La presente Costituzione entra in vigore il 1° giugno 2013.
+2 Gli articoli 229 capoverso 2 e 231 entrano in vigore al momento dell’approvazione
 
-legge sui piani di utilizzazione del suolo, ossia articoli da 15 A
-a 15 G della legge sull’estensione delle vie di comunicazione e
-la sistemazione dei quartieri o delle località, del 26 giugno
-1983;
+della presente Costituzione da parte del corpo elettorale.
+Art. 225
 
-f.133 gli articoli 10, 17 capoverso 1 e 26 della legge di applicazione
-del Codice civile svizzero e altre leggi federali in materia civile, del 28 novembre 2010.
+Abrogazione del diritto anteriore
 
-Titolo XI
+1 La Costituzione della Repubblica e Cantone di Ginevra del 24 maggio 1847 è
 
-Pubblica educazione
+abrogata.
+2 Sono parimenti abrogate le disposizioni del diritto anteriore contrarie alle norme
 
-Art. 161
-In genere
+direttamente applicabili della presente Costituzione.
+3 Per il resto, il diritto anteriore rimane in vigore fintanto che non sia stata emanata
 
-1 La legge disciplina l’organizzazione degli istituti di pubblica educa-
+la legislazione di applicazione richiesta dalla presente Costituzione.
+Art. 226
 
-zione che sono totalmente o parzialmente a carico dello Stato.
-2 Tali istituti formano un insieme che comprende:
+Legislazione di applicazione
 
-a.
+1 Le modifiche di legge richieste dalla presente Costituzione sono emanate senza
 
-l’insegnamento elementare;
+indugio, ma al più tardi entro cinque anni dalla sua entrata in vigore.
+2 A tal fine, il Consiglio di Stato sottopone al Gran Consiglio un programma legisla-
 
-b.
+tivo prima del 1° gennaio 2014.
+Art. 227
 
-l’insegnamento secondario;
+Autorità
 
-c.
+1 Le autorità elette prima dell’entrata in vigore della presente Costituzione portano a
 
-l’insegnamento superiore e universitario.
+termine il loro mandato conformemente al diritto anteriore.
+2 Il loro rinnovo è retto dal nuovo diritto.
 
-Art. 162
-Insegnamento
-elementare
+Capitolo 2: Disposizioni particolari
+Art. 228
 
-1 Ciascun Comune deve disporre di istituti per l’istruzione elementare
+Disposizione transitoria dell’articolo 48 capoverso 4
+(Titolarità)
 
-e, insieme allo Stato, sovviene alle spese relative alla loro creazione e
-manutenzione.
-2 Nelle scuole elementari l’istruzione è gratuita.
+1 Nell’attesa di una legge di applicazione, l’autorità giudiziaria competente in mate-
 
-Art. 163
-Insegnamento
-religioso
-
-133
-
+ria di protezione degli adulti può sospendere i diritti politici giusta l’articolo 48
+capoverso 4. Decide in merito all’entità della sospensione.
 42
-
-L’insegnamento religioso è distinto dalle altre parti dell’istruzione, onde permettere a qualsiasi allievo di essere ammesso nei diversi istituti
-di pubblica educazione del Cantone.
-
-Accettato nella votazione popolare del 15 mag. 2011, in vigore dal 30 ago. 2011. Garanzia
-dell’AF dell’11 mar. 2013 (FF 2013 2249 art. 1 n. 7, 2012 7501).
 
 131.234
 
 Ginevra
 
-Titolo XII
+2 Le persone private dei diritti politici al momento dell’entrata in vigore della pre-
 
-Culti
+sente Costituzione restano prive di tali diritti fino alla decisione di un’autorità giudiziaria, ma al massimo per tre anni. Possono rivolgersi in qualsiasi momento all’autorità indicata nel capoverso precedente o all’autorità giudiziaria designata dalla legge
+di applicazione, che deciderà sulla sospensione o meno dei diritti politici e, se del
+caso, della sua entità.
+Art. 229
 
-Art. 164
-Libertà di culto
+Disposizione transitoria degli articoli 56‒64 e 71‒76
+(Iniziative popolari)
 
-1 La libertà di culto è garantita.
-2 Lo Stato e i Comuni non retribuiscono né sovvenzionano alcun culto.
-3 Nessuno può essere tenuto a contribuire alle spese di un culto me-
+1
 
-diante l’imposta.
-Art. 165
-Organizzazione
-delle Chiese
+Alle iniziative popolari pubblicate prima dell’entrata in vigore della presente
+Costituzione si applica il diritto anteriore.
 
-1 I culti si esercitano e le Chiese si organizzano in virtù della libertà di
+2
 
-riunione e del diritto di associazione. I loro aderenti sono tenuti a conformarsi alle leggi generali e ai regolamenti di polizia concernenti il
-loro esercizio esterno.
-2 Conformandosi alle disposizioni del Codice delle obbligazioni134, le
+Le iniziative costituzionali pendenti sono trasformate dal Gran Consiglio in progetti di revisione della presente Costituzione.(a)
 
-Chiese possono acquisire la personalità civile con tutte le conseguenze
-giuridiche che ne derivano. Esse possono costituirsi in fondazione.
-Art. 166
-Edifici religiosi
+Art. 230
 
-1 I templi, le chiese, le canoniche o i presbiteri di proprietà comunale
+Disposizione transitoria degli articoli 65‒70 e 77‒79
+(Referendum)
 
-conservano la loro destinazione religiosa. Essi rimangono come in
-passato destinati gratuitamente al culto che vi si esercitava prima del
-1° gennaio 1909. Il co-godimento è possibile solo previo consenso
-della comunità occupante.
-2 Fatta salva l’approvazione del Consiglio di Stato, i Comuni hanno la
+1 Alle richieste di referendum riguardanti atti adottati prima dell’entrata in vigore
 
-facoltà di trasferire la proprietà di tali edifici ai rappresentanti del culto
-che li occupa, con l’onere per costoro di provvedere alla manutenzione. Tale cessione è gratuita ed esente da tasse di mutazione.
-3 Qualora i Comuni trasferiscano la proprietà degli edifici summenzio-
+della presente Costituzione si applica il diritto anteriore.
+2 All’entrata in vigore della presente Costituzione, la legislazione di cui all’artico-
 
-nati, è stipulato che questi devono conservare la destinazione religiosa
-e che non se ne potrà disporre a titolo oneroso.
-Art. 167
-Tempio di
-Saint-Pierre
+lo 67 capoverso 2 lettera b comprende le seguenti leggi:
+a)
 
-134
+la legge sull’organizzazione giudiziaria, del 26 settembre 2010, nella misura
+in cui concerne la Commissione di conciliazione in materia di locazioni e
+pigioni oppure le competenze e la composizione del Tribunale delle locazioni e delle pigioni, ossia gli articoli 1 lettera b numeri 2 e 3, 83 capoversi 3
+e 4, 88‒90, 117 capoverso 3, 121 e 122;
 
-Il tempio di Saint-Pierre è destinato al culto protestante. Lo Stato continua a disporne per le cerimonie nazionali, anche se la proprietà è
-trasferita in virtù dell’articolo 166 della presente Costituzione.
+b)
 
-RS 220
+la legge sull’organizzazione della Commissione di conciliazione in materia
+di locazioni e pigioni, del 28 novembre 2010;
 
+c)
+
+la legge generale sull’alloggio e sulla protezione degli inquilini, del
+4 dicembre 1977;
+
+d)
+
+la legge sulle demolizioni, trasformazioni e rinnovazioni di case d’abitazione
+(misure di sostegno in favore degli inquilini e dell’impiego), del 25 gennaio
+1996;
+
+e)
+
+la legge sui piani di utilizzazione del suolo, ossia gli articoli 15A‒15G della
+legge sull’estensione delle vie di comunicazione e la sistemazione dei quartieri o delle località, del 26 giugno 1983;
+
+f)
+
+gli articoli 10, 17 capoverso 1 e 26 della legge di applicazione del Codice
+civile svizzero e altre leggi federali in materia civile, del 28 novembre 2010.
+
+Art. 231
+
+(a)
+
+Disposizione transitoria degli articoli 56 capoverso 1, 57 capoverso 1, 67 capoverso 1, 71 capoverso 1 e 77 capoverso 1
+
+Entro 30 giorni dall’entrata in vigore della presente Costituzione, il Consiglio di
+Stato definisce il numero di firme richieste per la riuscita di un’iniziativa o di una
 43
 
 131.234
 
 Costituzioni cantonali
 
-Titolo XIII
+domanda di referendum conformememente agli articoli 56 capoverso 1, 57 capoverso 1, 67 capoverso 1, 71 capoverso 1 e 77 capoverso 1.
+Art. 232
 
-Assistenza pubblica
+Disposizione transitoria degli articoli 81 capoverso 2 e 102
+capoverso 2 (Data delle elezioni cantonali)
 
-Art. 168135
-Principio e
-autorità responsabile
+1 L’elezione del Gran Consiglio e il primo turno per l’elezione del Consiglio di Stato
 
-1 L’assistenza pubblica è destinata ad aiutare le persone che versano in
+hanno luogo nel mese di ottobre 2013, alla fine della legislatura in corso.
+2 Le elezioni successive hanno luogo tra i mesi di marzo e di maggio 2018.
 
-difficoltà sociali o sono prive dei mezzi necessari per soddisfare i fabbisogni vitali e personali indispensabili.
-2 Essa è sussidiaria rispetto alle altre prestazioni sociali federali, canto-
+Art. 233
 
-nali o comunali e a quelle delle assicurazioni sociali.
-3 L’assistenza pubblica è posta sotto la direzione generale e la vigilan-
+Disposizione transitoria dell’articolo 82
+(Supplenza)
 
-za del Consiglio di Stato e, più specificamente, sotto il controllo dei
-Dipartimenti a cui esso ne affida l’incarico.
-Art. 169136
-Organismi
+Fino all’emanazione di una legislazione di applicazione, i deputati supplenti sono
+eletti conformemente ai seguenti principi:
+a)
 
-Gli organismi incaricati dell’assistenza pubblica sono:
-a.
+ogni lista che ha ottenuto dei seggi ha diritto a un numero di deputati supplenti pari a un terzo del numero di tali seggi;
 
-l’Ospizio generale, istituzione ginevrina di intervento sociale;
+b)
 
-b.
+sono deputati supplenti i candidati che hanno ottenuto il maggior numero di
+suffragi dopo l’ultimo eletto della lista;
 
-gli altri organismi pubblici o privati cui la legge attribuisce simili compiti.
+c)
 
-Art. 170137
-Ospizio generale
+in caso di assenza in occasione di una seduta plenaria o di commissione, un
+membro del Gran Consiglio può farsi sostituire da un deputato supplente.
 
-1 L’Ospizio generale è gestito da una commissione amministrativa.
-2 Esso conserva i beni che gli sono propri e che ne costituiscono il
+Art. 234
 
-patrimonio; questi beni non possono essere distolti dalla loro destinazione e devono rimanere separati da quelli dello Stato.
-3 I redditi provenienti dai beni propri e le altre risorse di spettanza
+Disposizione transitoria dell’articolo 126
+(Designazione del Consiglio superiore della magistratura)
 
-dell’Ospizio sono destinati all’assistenza e all’aiuto sociale.
-Art. 170 A138
-Copertura del
-disavanzo
+Nel caso non fosse stata ancora emanata la legislazione di applicazione, il primo
+rinnovo del Consiglio superiore della magistratura dopo l’entrata in vigore della
+presente Costituzione sottostà al diritto anteriore.
+Art. 235
 
-135
+Disposizione transitoria degli articoli 138 e 139
+(Aggregazione di Comuni)
 
-Il disavanzo degli organismi incaricati dell’assistenza pubblica è coperto da un credito iscritto ogni anno nel bilancio di previsione dello
-Stato.
+Il Gran Consiglio adotta le disposizioni di applicazione degli articoli 138 e 139 entro
+tre anni dall’entrata in vigore della presente Costituzione.
+Art. 236
 
-Accettato nella votazione popolare del 15 giu. 1980, in vigore dal 5 lug. 1980. Garanzia
-dell’AF del 4 mar. 1981 (FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
-136 Accettato nella votazione popolare del 15 giu. 1980, in vigore dal 5 lug. 1980. Garanzia
-dell’AF del 4 mar. 1981 (FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
-137 Accettato nella votazione popolare del 15 giu. 1980, in vigore dal 5 lug. 1980. Garanzia
-dell’AF del 4 mar. 1981 (FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
-138 Accettato nella votazione popolare del 15 giu. 1980, in vigore dal 5 lug. 1980. Garanzia
-dell’AF del 4 mar. 1981 (FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
+Disposizione transitoria degli articoli 200‒203
+(Custodia prescolastica)
+
+L’offerta di posti di custodia diurna è adeguata alle necessità entro quattro anni
+dall’entrata in vigore della presente Costituzione.
+Art. 237
+
+Pubblicità delle sedute dell’Assemblea costituente
+
+I verbali delle Commissioni dell’Assemblea costituente sono pubblici.
 
 44
 
@@ -2987,140 +3007,87 @@ dell’AF del 4 mar. 1981 (FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
 
 Ginevra
 
-Art. 170 B139
-Disposizioni
-legislative
-di esecuzione
+Indice
+Titolo primo: Disposizioni generali
+Repubblica e Cantone di Ginevra ...................................................Art. 1
+Esercizio della sovranità .................................................................Art. 2
+Laicità .............................................................................................Art. 3
+Territorio.........................................................................................Art. 4
+Lingua .............................................................................................Art. 5
+Diritto di cittadinanza .....................................................................Art. 6
+Stemma e motto ..............................................................................Art. 7
+Scopi ...............................................................................................Art. 8
+Principi dell’attività pubblica .........................................................Art. 9
+Sviluppo sostenibile......................................................................Art. 10
+Informazione.................................................................................Art. 11
+Responsabilità...............................................................................Art. 12
+Responsabilità individuale............................................................Art. 13
 
-La legge disciplina tutto quanto concerne l’applicazione del presente
-titolo.
-
-Titolo XIII A
-
-Cure mediche e istituti pubblici medici140
-
-Art. 171141
-Principio e
-autorità responsabile
-
-1 Le cure mediche sono dispensate dagli istituti pubblici medici e dalle
-
-persone autorizzate all’esercizio di una professione medica o paramedica.
-2 L’attività di ciascuno di tali settori medici e le modalità della loro
-
-collaborazione sono definite dalla legge.
-3 Gli istituti pubblici medici sono posti sotto la direzione generale e la
-
-vigilanza del Consiglio di Stato e, più specificamente, sotto il controllo
-dei Dipartimenti a cui esso ne affida l’incarico.
-Art. 172142
-Istituti
-
-Gli istituti pubblici medici sono quelli definiti dalla legge.
-Art. 173143
-
-1 Ogni istituto pubblico medico è amministrato da un’apposita comAmministrazione. Copertura del
-missione; questa commissione nomina e revoca i dipendenti dell’istidisavanzo
-
-tuto, fatta salva l’approvazione del Consiglio di Stato, quando la legge
-lo preveda.
-
-2 Ciascun istituto conserva i beni che gli sono propri; tali beni non
-
-possono essere distolti dalla loro destinazione e devono rimanere separati da quelli dello Stato.
-3 Il disavanzo di esercizio degli istituti pubblici medici è coperto da
-
-una sovvenzione iscritta ogni anno nel bilancio di previsione dello
-Stato.
-
-139
-140
-141
-142
-143
-
-Accettato nella votazione popolare del 15 giu. 1980, in vigore dal 5 lug. 1980. Garanzia
-dell’AF del 4 mar. 1981 (FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
-Accettato nella votazione popolare del 15 giu. 1980, in vigore dal 5 lug. 1980. Garanzia
-dell’AF del 4 mar. 1981 (FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
-Accettato nella votazione popolare del 15 giu. 1980, in vigore dal 5 lug. 1980. Garanzia
-dell’AF del 4 mar. 1981 (FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
-Accettato nella votazione popolare del 15 giu. 1980, in vigore dal 5 lug. 1980. Garanzia
-dell’AF del 4 mar. 1981 (FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
-Accettato nella votazione popolare del 15 giu. 1980, in vigore dal 5 lug. 1980. Garanzia
-dell’AF del 4 mar. 1981 (FF 1981 I 778 art. 1 n. 8, 1980 III 1041).
-
+Titolo secondo: Diritti fondamentali
+Dignità ..........................................................................................Art. 14
+Uguaglianza giuridica ...................................................................Art. 15
+Diritti dei disabili ..........................................................................Art. 16
+Divieto dell’arbitrarietà e tutela della buona fede ........................Art. 17
+Diritto alla vita e all’integrità .......................................................Art. 18
+Diritto a un ambiente sano ............................................................Art. 19
+Libertà personale ..........................................................................Art. 20
+Protezione della sfera privata .......................................................Art. 21
+Matrimonio, famiglia e altri modi di vita .....................................Art. 22
+Diritti dei fanciulli ........................................................................Art. 23
+Diritto alla formazione .................................................................Art. 24
+Libertà di credo e di coscienza .....................................................Art. 25
+Libertà di opinione e di espressione .............................................Art. 26
+Libertà dei media ..........................................................................Art. 27
+Diritto all’informazione ................................................................Art. 28
+Libertà dell’arte ............................................................................Art. 29
+Libertà della scienza .....................................................................Art. 30
+Libertà d’associazione ..................................................................Art. 31
+Libertà di riunione e di manifestazione ........................................Art. 32
+Diritto di petizione ........................................................................Art. 33
 45
 
 131.234
 
 Costituzioni cantonali
 
-Art. 174
-Disposizioni
-legislative
-di esecuzione
+Garanzia della proprietà ............................................................... Art. 34
+Libertà economica ....................................................................... Art. 35
+Libertà sindacale .......................................................................... Art. 36
+Diritto di sciopero ........................................................................ Art. 37
+Diritto all’alloggio ....................................................................... Art. 38
+Diritto a un livello di vita adeguato ............................................. Art. 39
+Garanzie procedurali .................................................................... Art. 40
+Attuazione dei diritti fondamentali .............................................. Art. 41
+Valutazione .................................................................................. Art. 42
+Limitazioni dei diritti fondamentali ............................................. Art. 43
 
-La legge disciplina tutto quanto concerne l’applicazione del presente
-titolo.
+Titolo terzo: Diritti politici
+Capitolo 1: Disposizioni generali
+Garanzia ....................................................................................... Art. 44
+Oggetto ........................................................................................ Art. 45
+Operazioni elettorali .................................................................... Art. 46
+Diritto di raccogliere firme .......................................................... Art. 47
+Titolarità ...................................................................................... Art. 48
+Preparazione alla cittadinanza ..................................................... Art. 49
+Rappresentanza femminile e maschile......................................... Art. 50
+Partiti politici ............................................................................... Art. 51
 
-Titolo XIV
+Capitolo 2: Elezioni
+Elezioni cantonali ........................................................................ Art. 52
+Elezioni comunali ........................................................................ Art. 53
+Sistema proporzionale ................................................................. Art. 54
+Sistema maggioritario .................................................................. Art. 55
 
-Disposizioni varie
-
-Art. 174 A144
-Gestione dello
-Stato
-
-1 La gestione dello Stato dev’essere economa ed efficace; rispetta il
-
-principio di sussidiarietà, segnatamente riguardo ai Comuni e ai privati.
-2 Lo Stato si dota di una pianificazione finanziaria quadriennale.
-3 L’approvazione di un preventivo di funzionamento deficitario richie-
-
-de la maggioranza assoluta dei membri del Gran Consiglio.
-4 Qualsivoglia prestazione o sovvenzione deve poggiare su una base
-
-legale.
-5 Lo Stato verifica periodicamente che le prestazioni da esso fornite e
-
-le sovvenzioni da esso accordate siano efficaci, necessarie e finanziariamente sostenibili. Rinuncia alle prestazioni e sovvenzioni che non
-soddisfacciano a tali condizioni.
-Art. 174 B145
-Organizzazione
-amministrativa
-
-1 L’amministrazione dello Stato di Ginevra e dei Comuni deve essere
-
-funzionale, efficace e strutturata in modo da evitare lentezze, doppioni
-e, in generale, spese senza relazione con il risultato ricercato.
-2 A tal fine e ogni qualvolta lo ritenga necessario, il Consiglio di Stato
-
-incarica una fiduciaria di procedere a una revisione generale o settoriale per:
-
-144
-
-a.
-
-verificare che la struttura corrisponda ai criteri di cui al capoverso 1;
-
-b.
-
-verificare che le spese di amministrazione corrispondano
-all’importanza degli obiettivi;
-
-c.
-
-verificare lo statuto del personale e, segnatamente, che le retribuzioni corrispondano alle qualifiche e alle prestazioni richieste per ogni posto considerato;
-
-d.
-
-determinare se tale o tal altra funzione dello Stato potrebbe essere svolta a costi inferiori da un’impresa privata.
-
-Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 13 gen. 2009. Garanzia
-dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 4, 5165).
-145 Originario art. 174 A. Accettato nella votazione popolare del 25 giu. 1995, in vigore dal 25
-lug. 1995. Garanzia dell’AF del 16 set. 1996 (FF 1996 IV 749 art. 1 n. 7, I 1101).
+Capitolo 3: Iniziativa popolare cantonale
+Iniziativa costituzionale ............................................................... Art. 56
+Iniziativa legislativa ..................................................................... Art. 57
+Clausola di ritiro .......................................................................... Art. 58
+Termine ........................................................................................ Art. 59
+Esame della validità ..................................................................... Art. 60
+Pronuncia sull’iniziativa .............................................................. Art. 61
+Procedura e termini ...................................................................... Art. 62
+Votazione ..................................................................................... Art. 63
+Concretizzazione di un’iniziativa non elaborata.......................... Art. 64
 
 46
 
@@ -3128,62 +3095,45 @@ lug. 1995. Garanzia dell’AF del 16 set. 1996 (FF 1996 IV 749 art. 1 n. 7, I 11
 
 Ginevra
 
-3 I funzionari sono liberati dal segreto d’ufficio rispetto alla fiduciaria.
-4 Quando consegna il proprio rapporto, l’esperto fa pubblicare sul Fo-
+Capitolo 4: Referendum cantonale
+Referendum obbligatorio ..............................................................Art. 65
+Referendum in materia di risanamento finanziario ......................Art. 66
+Referendum facoltativo ................................................................Art. 67
+Termini .........................................................................................Art. 68
+Bilancio di previsione ...................................................................Art. 69
+Clausola d’urgenza .......................................................................Art. 70
 
-glio ufficiale cantonale la data di deposito del rapporto.
-5 Una revisione generale o parziale può essere altresì ordinata dal Gran
+Capitolo 5: Iniziativa popolare comunale
+Principi .........................................................................................Art. 71
+Esame della validità ......................................................................Art. 72
+Pronuncia sull’iniziativa ...............................................................Art. 73
+Procedura e termini.......................................................................Art. 74
+Votazione ......................................................................................Art. 75
+Concretizzazione ..........................................................................Art. 76
 
-Consiglio o su iniziativa popolare secondo l’articolo 65.
-Disposizione transitoria
-Nel mese successivo all’adozione dell’articolo 174 A da parte
-del Popolo, il Consiglio di Stato affida a un’importante fiduciaria nazionale, nell’ambito di una revisione globale, il controllo generale di tutti i servizi pubblici che dipendono dallo
-Stato.
-Art. 175
-Fondazioni di
-diritto pubblico
+Capitolo 6: Referendum comunale
+Delibere dei Consigli comunali ....................................................Art. 77
+Bilancio di previsione ...................................................................Art. 78
+Clausola d’urgenza .......................................................................Art. 79
 
-Una fondazione di diritto pubblico può essere istituita soltanto mediante una legge.
+Titolo quarto: Autorità
+Capitolo 1: Gran Consiglio
+Sezione 1: Principio
+Potere legislativo ..........................................................................Art. 80
 
-Congregazioni
+Sezione 2: Composizione
+Elezione ........................................................................................Art. 81
+Supplenza .....................................................................................Art. 82
+Incompatibilità ..............................................................................Art. 83
+Indipendenza.................................................................................Art. 84
+Immunità.......................................................................................Art. 85
 
-1 Nel Cantone non può stabilirsi alcuna corporazione o congregazione
-
-Art. 176
-senza l’autorizzazione del Gran Consiglio, il quale delibera dopo avere
-sentito il parere del Consiglio di Stato.
-2 Tale autorizzazione è sempre revocabile.
-
-Art. 177146
-Banca cantonale
-di Ginevra
-
-1 La Banca cantonale di Ginevra, sorta dalla fusione tra la Caisse d’é-
-
-pargne de la République et canton de Genève, fondata nel 1816, e la
-Banque hypothécaire du canton de Genève, fondata nel 1847, è una
-società anonima di diritto pubblico.
-2 Essa ha lo scopo principale di contribuire allo sviluppo economico
-
-del Cantone e della regione.
-3 Il Cantone e i Comuni detengono la maggioranza dei voti connessi al
-
-capitale sociale della Banca.
-4 La legge e lo statuto disciplinano l’organizzazione e le attività della
-
-Banca.
-Art. 178
-Decorazioni e
-titoli esteri
-
-146
-
-1 Senza previa autorizzazione, nessun membro del Gran Consiglio e
-
-nessun funzionario o impiegato stipendiato dello Stato possono accettare titoli, decorazioni, emolumenti o pensioni da un governo straniero.
-
-Accettato nella votazione popolare del 6 giu. 1993, in vigore dal 1° gen. 1994. Garanzia
-dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 6, 1993 IV 409).
+Sezione 3: Organizzazione
+Sedute ...........................................................................................Art. 86
+Ufficio...........................................................................................Art. 87
+Segreteria ......................................................................................Art. 88
+Rapporti con l’amministrazione ...................................................Art. 89
+Commissioni .................................................................................Art. 90
 
 47
 
@@ -3191,124 +3141,94 @@ dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 6, 1993 IV 409).
 
 Costituzioni cantonali
 
-2 L’autorizzazione è concessa dal Gran Consiglio per quanto riguarda i
+Sezione 4: Competenze
+Procedura parlamentare ............................................................... Art. 91
+Relazioni esterne .......................................................................... Art. 92
+Convenzioni intercantonali .......................................................... Art. 93
+Alta vigilanza ............................................................................... Art. 94
+Perseguimento penale .................................................................. Art. 95
+Finanze ......................................................................................... Art. 96
+Voto del bilancio di previsione .................................................... Art. 97
+Alienazione di beni fondiari ........................................................ Art. 98
+Diritto di grazia ............................................................................ Art. 99
+Amnistia ..................................................................................... Art. 100
 
-propri membri e dal Consiglio di Stato per quanto riguarda i funzionari
-e gli impiegati pubblici.
-Art. 178 A147
-Caccia
+Capitolo 2: Consiglio di Stato
+Sezione 1: Principio
+Potere esecutivo ......................................................................... Art. 101
 
-1 Su tutto il territorio del Cantone di Ginevra è vietata in tutte le sue
+Sezione 2 Composizione
+Elezione ..................................................................................... Art. 102
+Incompatibilità ........................................................................... Art. 103
+Indipendenza .............................................................................. Art. 104
 
-forme la caccia ai mammiferi e agli uccelli.
-2 Su parere di una commissione formata di rappresentanti delle asso-
+Sezione 3: Organizzazione
+Collegialità e presidenza ............................................................ Art. 105
+Dipartementi .............................................................................. Art. 106
 
-ciazioni di protezione degli animali e della natura, il Consiglio di Stato
-può togliere il divieto per assicurare una selezione e un migliore stato
-sanitario della fauna o per distruggere le specie nocive.
-Art. 178 B148
-Protezione
-dell’igiene
-pubblica e della
-salute; fumo
-passivo
+Sezione 4: Competenza
+Programma di legislatura ........................................................... Art. 107
+Bilancio di previsione e rendiconto ........................................... Art. 108
+Procedura legislativa .................................................................. Art. 109
+Consultazione ............................................................................ Art. 110
+Politica estera ............................................................................. Art. 111
+Sicurezza .................................................................................... Art. 112
+Stato di necessità........................................................................ Art. 113
+Cancelleria di Stato .................................................................... Art. 114
+Organo di mediazione ................................................................ Art. 115
 
-1 Visto l’interesse pubblico al rispetto dell’igiene pubblica e alla pro-
-
-tezione della salute, il Consiglio di Stato è incaricato di prendere provvedimenti per preservare l’igiene e la salute della popolazione dagli effetti nocivi dell’esposizione al fumo del tabacco, la quale, come è
-scientificamente dimostrato, è causa di malattia, invalidità e morte.
-2 Onde proteggere l’insieme della popolazione, è vietato fumare nei
-
-luoghi pubblici interni o chiusi, in special modo in quelli che sottostanno a un’autorizzazione di esercizio.
-3 Il divieto concerne:
-
-147
-
-a.
-
-tutti gli edifici o locali pubblici che dipendono dallo Stato o dai
-Comuni, nonché da qualsiasi altra istituzione di carattere pubblico;
-
-b.
-
-tutti gli edifici o locali aperti al pubblico, segnatamente quelli
-adibiti ad attività mediche, ospedaliere, paraospedaliere, culturali, ricreative o sportive, nonché ad attività di formazione o di
-svago, incontri o esposizioni;
-
-c.
-
-tutti gli esercizi pubblici ai sensi della legislazione sulla ristorazione, sulla mescita di bevande e sull’attività alberghiera;
-
-d.
-
-i trasporti pubblici e gli altri trasporti professionali di persone;
-
-e.
-
-gli altri luoghi aperti al pubblico quali definiti dalla legge.
-
-Accettato nella votazione popolare del 19 mag. 1974, in vigore dal 1° giu. 1974. Garanzia
-dell’AF del 17 dic. 1976 (FF 1976 III 1539 art. 1 n. 6 1051).
-148 Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° lug. 2008. Garanzia
-dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 4 931).
-
+Capitolo 3: Potere giudiziario
+Sezione 1: Principi
+Organizzazione .......................................................................... Art. 116
+Indipendenza .............................................................................. Art. 117
+Pubblicità ................................................................................... Art. 118
 48
 
 131.234
 
 Ginevra
 
-Art. 178 C149
-Cani pericolosi.
-Divieti e misure
-di sicurezza
+Opinioni divergenti .....................................................................Art. 119
+Mediazione .................................................................................Art. 120
+Bilancio di previsione e rendiconto ............................................Art. 121
 
-1 In vista di garantire la sicurezza pubblica, i cani appartenenti a razze
+Sezione 2: Elezioni
+Principi .......................................................................................Art. 122
+Giudici probiviri .........................................................................Art. 123
 
-dette di attacco o ritenute pericolose, elencate nella lista compilata dal
-Consiglio di Stato, nonché gli incroci nati da una di queste razze sono
-proibiti sull’intero territorio del Cantone.
-2 Questo divieto si applica a qualsiasi altro cane addestrato all’attacco
+Sezione 3: Corte costituzionale
+Competenze ................................................................................Art. 124
 
-o avente un comportamento aggressivo o pericoloso, nonché ai cani discendenti da stirpi con caratteristiche genetiche di aggressività e pericolosità.
-3 I cani di grossa taglia, di peso superiore ai 25 chilogrammi e pertanto
+Sezione 4: Consiglio superiore della magistratura
+Principi .......................................................................................Art. 125
+Composizione .............................................................................Art. 126
+Preavviso ....................................................................................Art. 127
 
-potenzialmente pericolosi, devono essere dichiarati ed essere sottoposti
-a un addestramento adeguato e a un’autorizzazione di detenzione rilasciata dall’autorità competente. L’autorizzazione è rilasciata in base a
-un esame di valutazione del comportamento dell’animale e della capacità del detentore di tenerlo a bada in qualsiasi circostanza.
-4 Le forze dell’ordine e le guardie di confine che dispongano di una
+Capitolo 4: Corte dei conti
+Principi .......................................................................................Art. 128
+Elezione ......................................................................................Art. 129
+Bilancio di previsione e rendiconto ............................................Art. 130
+Segreto d’ufficio .........................................................................Art. 131
 
-formazione adeguata sono autorizzate a utilizzare cani di razze dette di
-attacco. Il Consiglio di Stato disciplina l’utilizzazione di cani da parte
-delle forze dell’ordine.
-5 Qualsiasi violazione dei capoversi 1 e 2, nonché dell’articolo 182
+Titolo quinto : Organizzazioni territoriali e relazioni
+esterne
+Capitolo 1: Comuni
+Sezione 1: Disposizioni generali
+Statuto .........................................................................................Art. 132
+Compiti .......................................................................................Art. 133
+Partecipazione.............................................................................Art. 134
+Concertazione .............................................................................Art. 135
+Collaborazione intercomunale ....................................................Art. 136
+Vigilanza.....................................................................................Art. 137
 
-capoverso 2 è passibile di una pena di polizia e comporta il sequestro
-e, se del caso, la soppressione indolore dell’animale. L’autorità competente può togliere l’effetto sospensivo ai ricorsi interposti contro queste misure, parimenti applicabili ai cani di grossa taglia ai sensi del capoverso 3 che non siano stati oggetto di un’autorizzazione di detenzione.
-6 L’applicazione delle disposizioni del presente articolo è affidata a
+Sezione 2: Aggregazione, divisione e riassetto
+Principi .......................................................................................Art. 138
+Procedura ....................................................................................Art. 139
 
-un’autorità designata dal Consiglio di Stato, la quale deve presentare
-ogni anno al Gran Consiglio un rapporto sulle sue attività.
-
-Titolo XV
-
-Modo di revisione
-
-Art. 179
-Procedura
-
-1 Qualsiasi progetto di cambiamento della Costituzione è anzitutto de-
-
-liberato e votato secondo le forme stabilite per le leggi ordinarie.
-2 Esso è successivamente sottoposto al voto del Consiglio generale.
-3 La maggioranza assoluta dei votanti decide dell’accettazione o del ri-
-
-fiuto.
-
-149
-
-Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° lug. 2008. Garanzia
-dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 4 931).
+Sezione 3: Autorità
+Consiglio comunale ....................................................................Art. 140
+Esecutivo comunale ....................................................................Art. 141
+Incompatibilità ............................................................................Art. 142
 
 49
 
@@ -3316,132 +3236,95 @@ dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 4 931).
 
 Costituzioni cantonali
 
-Art. 180150
+Sezione 4: Finanze
+Principi ....................................................................................... Art. 143
 
-Titolo XVI
+Capitolo 2: Relazioni esterne
+Principi ....................................................................................... Art. 144
+Politica regionale ....................................................................... Art. 145
+Cooperazione internazionale ..................................................... Art. 146
+Accoglienza ............................................................................... Art. 147
 
-Disposizioni finali
+Titolo sesto: Compiti e finanze pubbliche
+Capitolo 1: Disposizioni generali
+Principi ....................................................................................... Art. 148
+Obiettivi sociali .......................................................................... Art. 149
+Servizio pubblico ....................................................................... Art. 150
+Valutazione ................................................................................ Art. 151
 
-Art. 181
-Clausola
-abrogatoria
+Capitolo 2: Finanze pubbliche
+Principi ....................................................................................... Art. 152
+Patrimonio pubblico................................................................... Art. 153
+Risorse ....................................................................................... Art. 154
+Fiscalità ...................................................................................... Art. 155
+Freno all’indebitamento ............................................................. Art. 156
 
-150
+Capitolo 3: Compiti pubblici
+Sezione 1: Ambiente
+Principi ....................................................................................... Art. 157
+Clima.......................................................................................... Art. 158
+Acqua ......................................................................................... Art. 159
+Protezione della natura e del paesaggio ..................................... Art. 160
+Ecologia industriale ................................................................... Art. 161
+Caccia ........................................................................................ Art. 162
 
+Sezione 2: Pianificazione del territorio
+Principi ....................................................................................... Art. 163
+Spazi di prossimità ..................................................................... Art. 164
+Quartieri sostenibili ................................................................... Art. 165
+Accesso alle rive ........................................................................ Art. 166
+
+Sezione 3 Energie
+Principi ....................................................................................... Art. 167
+Servizi industriali ....................................................................... Art. 168
 50
-
-Sono abrogate le leggi costituzionali:
-a.
-
-sulla libertà individuale e sull’inviolabilità del domicilio, del
-21 marzo 1849;
-
-b.
-
-sull’istituzione di un ospizio generale, del 26 agosto 1868;
-
-c.
-
-sul referendum facoltativo, del 26 aprile 1879;
-
-d.
-
-istitutiva dei Consigli dei probiviri, del 4 ottobre 1882;
-
-e.
-
-che introduce il referendum facoltativo in materia comunale,
-del 12 gennaio 1895;
-
-f.
-
-che modifica l’organizzazione dell’assistenza pubblica, del 29
-ottobre 1898;
-
-g.
-
-sulle incompatibilità, del 31 marzo 1901;
-
-h.
-
-che abroga e sostituisce la legge costituzionale del 6 giugno
-1891 sul diritto d’iniziativa, del 17 giugno 1905;
-
-i.
-
-che sopprime il bilancio preventivo dei culti, del 15 giugno
-1907;
-
-j.
-
-che dichiara l’incompatibilità delle funzioni di consigliere di
-Stato e di quelle dei magistrati dell’ordine giudiziario (ad eccezione dei giudici della Corte di cassazione, dei giudici supplenti, dei giudici assessori e dei giudici dei Consigli dei probiviri) con il mandato di deputato al Gran Consiglio e che
-abroga l’articolo 69 della Costituzione del 24 maggio 1847, del
-13 marzo 1926;
-
-k.
-
-che abroga la legge costituzionale sul referendum obbligatorio
-in materia finanziaria del 9 marzo 1927 e la sostituisce con altre disposizioni, del 21 febbraio 1931;
-
-l.
-
-che abroga la legge costituzionale del 13 settembre 1919 per
-l’elezione dei deputati al Consiglio degli Stati da parte del Popolo e la sostituisce con nuove disposizioni, del 9 maggio
-1931.
-
-Abrogato nella votazione popolare del 7 mar. 1993, con effetto dal 27 mar. 1993. Garanzia
-dell’AF del 9 giu. 1994 (FF 1994 III 320 art. 1 n. 6, 1993 IV 409).
 
 131.234
 
 Ginevra
 
-Art. 182151
-Disposizioni
-transitorie
+Energia nucleare .........................................................................Art. 169
+Sottosuolo e geotermia ...............................................................Art. 170
 
-1 L’abrogazione dell’articolo 156 capoverso 2 entra in vigore soltanto
+Sezione 4: Sanità
+Principi .......................................................................................Art. 171
+Promozione della salute ..............................................................Art. 172
+Professioni del settore sanitario ..................................................Art. 173
+Strutture sanitarie pubbliche .......................................................Art. 174
+Libera scelta................................................................................Art. 175
+Protezione contro il fumo passivo ..............................................Art. 176
+Cani pericolosi ............................................................................Art. 177
 
-allorché la legge adottata in applicazione dell’articolo 125 A capoverso
-3 avrà disciplinato i rapporti tra lo Stato e la città di Ginevra in materia
-di delega a quest’ultima di poteri di polizia limitati.
-2 Le modifiche delle leggi di cui all’articolo 160 F adottate tra il deposito dell’iniziativa popolare all’origine di tale articolo e l’entrata in vigore del medesimo sono sottoposte a votazione popolare nei quattro
-mesi successivi all’accettazione dell’iniziativa. Altrimenti, esse decadono automaticamente.152
-3 Se il responso della votazione popolare prevista nel capoverso 2 è
+Sezione 5: Alloggio
+Principi .......................................................................................Art. 178
+Costruzione di abitazioni ............................................................Art. 179
+Accesso alla proprietà.................................................................Art. 180
+Sostegno ai Comuni ....................................................................Art. 181
+Altre misure ................................................................................Art. 182
 
-l’annullamento della modifica di legge, tale annullamento ha effetto
-dal giorno della votazione popolare e si applica ai procedimenti pendenti dinanzi all’autorità amministrativa e alle decisioni che non siano
-passate in giudicato, segnatamente perché impugnate. Lo stesso vale in
-caso di decadenza automatica della modifica in questione.153
-4 Il divieto di tenere cani pericolosi, ai sensi dell’articolo 178 C capo-
+Sezione 6: Sicurezza
+Principio .....................................................................................Art. 183
+Forze dell’ordine ........................................................................Art. 184
 
-versi 1 e 2, non è applicabile agli animali che si trovano legalmente sul
-territorio del Cantone prima della sua accettazione da parte del Popolo.
-Tuttavia, a partire dalla sua entrata in vigore, i detentori di cani ai sensi
-dei capoversi da 1 a 3 devono dichiarare questi cani all’autorità competente e ottenere, entro un anno, un’autorizzazione di detenzione ai
-sensi del capoverso 3. Inoltre, i cani di cui ai capoversi 1 e 2 devono
-essere tenuti al guinzaglio e muniti di museruola quando non sono rinchiusi, e devono essere castrati o sterilizzati per evitare che si riproducano.154
-5 L’articolo 106 capoverso 1 lettera c si applica per la prima volta in
+Sezione 7: Economia
+Principi .......................................................................................Art. 185
+Impiego .......................................................................................Art. 186
+Agricoltura ..................................................................................Art. 187
+Consumo .....................................................................................Art. 188
+Banca cantonale ..........................................................................Art. 189
 
-occasione del primo rinnovo del Consiglio di Stato dopo la sua accettazione da parte del Popolo.155
+Sezione 8: Mobilità
+Principi .......................................................................................Art. 190
+Trasporti pubblici .......................................................................Art. 191
+Insfrastrutture .............................................................................Art. 192
 
-151
-152
-153
-154
-155
-
-Accettato nella votazione popolare del 13 giu. 1999, in vigore dal 3 lug. 1999. Garanzia
-dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 8 990).
-Accettato nella votazione popolare del 24 set. 2006, in vigore dal 20 gen. 2007. Garanzia
-dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 4, 5165).
-Accettato nella votazione popolare del 24 set. 2006, in vigore dal 20 gen. 2007. Garanzia
-dell’AF del 10 dic. 2009 (FF 2009 7985 art. 1 n. 4, 5165).
-Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° lug. 2008. Garanzia
-dell’AF del 28 mag. 2009 (FF 2009 4167 art. 1 n. 4 931).
-Accettato nella votazione popolare dell’8 feb. 2009, in vigore dal 1° gen. 2010. Garanzia
-dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 6 1905).
+Sezione 9: Insegnamento e ricerca
+Principi .......................................................................................Art. 193
+Formazione obbligatoria .............................................................Art. 194
+Accesso alla formazione .............................................................Art. 195
+Insegnamento superiore ..............................................................Art. 196
+Ricerca ........................................................................................Art. 197
+Formazione continua ..................................................................Art. 198
 
 51
 
@@ -3449,1216 +3332,77 @@ dell’AF dell’8 giu. 2010 (FF 2010 3839 art. 1 n. 6 1905).
 
 Costituzioni cantonali
 
-6 Le disposizioni transitorie della legge del 9 ottobre 2009 concernente
+Insegnamento privato................................................................. Art. 199
 
-l’organizzazione giudiziaria, relative alle diverse giurisdizioni, possono prevedere, nel testo in vigore a tale data, che, in deroga al principio
-costituzionale dell’elezione da parte del Consiglio generale, i magistrati del potere giudiziario vengano eletti dal Gran Consiglio oppure
-rimangano in carica o possano essere attribuiti di diritto a un’altra
-giurisdizione.156
+Sezione 10: Custodia prescolastica e parascolastica
+Custodia prescolatica ................................................................. Art. 200
+Organizzazione .......................................................................... Art. 201
+Finanziamento............................................................................ Art. 202
+Partenariato ................................................................................ Art. 203
+Custodia parascolastica .............................................................. Art. 204
 
-156
+Sezione 11: Coesione sociale
+Famiglia ..................................................................................... Art. 205
+Solidarietà intergenerazionale ................................................... Art. 206
+Giovani ...................................................................................... Art. 207
+Anziani ....................................................................................... Art. 208
+Disabili ....................................................................................... Art. 209
+Popolazione straniera ................................................................. Art. 210
+Associazioni e volontariato........................................................ Art. 211
+
+Sezione 12: Azione sociale
+Principi ....................................................................................... Art. 212
+Aiuto sociale .............................................................................. Art. 213
+Ospizio generale ........................................................................ Art. 214
+Finanziamento............................................................................ Art. 215
+
+Sezione 13: Cultura, patrimonio e tempo libero
+Arte e cultura ............................................................................. Art. 216
+Patrimonio culturale................................................................... Art. 217
+Edifici ecclesiastici .................................................................... Art. 218
+Attività ricreative e sport ........................................................... Art. 219
+Informazione .............................................................................. Art. 220
+
+Capitolo 4: Organi di vigilanza
+Controllo e verifiche interni....................................................... Art. 221
+Controllo esterno e revisione ..................................................... Art. 222
+Segreto d’ufficio ........................................................................ Art. 223
+
+Titolo settimo: Disposizioni finali e transitorie
+Capitolo 1: Disposizioni generali
+Entrata in vigore ........................................................................ Art. 224
+Abrogazione del diritto anteriore ............................................... Art. 225
+Legislazione di applicazione...................................................... Art. 226
 
 52
-
-Accettato nella votazione popolare del 26 set. 2010, in vigore dal 1° gen. 2011. Garanzia
-dell’AF del 29 set. 2011 (FF 2011 6777 art. 1 n. 9 4015).
 
 131.234
 
 Ginevra
 
-Legge costituzionale del 4 maggio 2007 che modifica la
-Costituzione della Repubblica e Cantone di Ginevra
-(Una nuova Costituzione per Ginevra) (A 2 01)157
+Autorità .......................................................................................Art. 227
 
-Articolo unico
-La Costituzione della Repubblica e Cantone di Ginevra, del 24 maggio
-1847, è completata dalla seguente legge costituzionale «Una nuova
-Costituzione per Ginevra»:
-Art. 1
-Revisione totale
-
-La Costituzione della Repubblica e Cantone di Ginevra, del 24 maggio
-1847, è sottoposta a revisione totale.
-Art. 2
-
-Costituente
-
-La revisione totale è operata da una Costituente, eletta il più tardi un
-anno dopo l’entrata in vigore della presente legge costituzionale.
-Art. 3
-
-Procedura
-
-Il più tardi quattro anni dopo essere stata eletta, la Costituente sottopone al Consiglio generale un progetto di nuova Costituzione. In caso di
-rifiuto, la revisione totale si ha per non riuscita.
-Art. 4
-
-Elezione
-
-157
-
-La Costituente è eletta come il Gran Consiglio, ferme restando le
-disposizioni seguenti:
-a.
-
-essa si compone di 80 membri;
-
-b.
-
-il quorum è pari al 3 per cento;
-
-c.
-
-è vietata la congiunzione di liste;
-
-d.
-
-le disposizioni relative alle incompatibilità e alla durata delle
-funzioni non sono applicabili;
-
-e.
-
-la durata delle funzioni si estende dalla seduta costitutiva
-all’accettazione della nuova Costituzione o alla non riuscita
-della revisione totale.
-
-Accettata nella votazione popolare del 24 feb. 2008, in vigore dal 1° lug. 2008. Garanzia
-dell’AF del 2 mar. 2011 (FF 2011 2667 art. 1 n. 4, 2010 7007).
+Capitolo 2: Disposizioni particolari
+Disposizione transitoria dell’articolo 48 capoverso 4 (Titolarità)...........................................................................................Art. 228
+Disposizione transitoria degli articoli 56‒64 e 71‒76 (Iniziative popolari) ..........................................................................Art. 229
+Disposizione transitoria degli articoli 65‒70 e 77‒79 (Referendum) ...................................................................................Art. 230
+(a)
+Disposizione transitoria degli articoli 56 capoverso 1,
+57 capoverso 1, 67 capoverso 1, 71 capoverso 1 e 77 capoverso 1 ....................................................................................Art. 231
+Disposizione transitoria degli articoli 81 capoverso 2 e 102
+capoverso 2 (Data delle elezioni cantonali)................................Art. 232
+Disposizione transitoria dell’articolo 82 (Supplenza) ................Art. 233
+Disposizione transitoria dell’articolo 126 (Designazione
+del Consiglio superiore della magistratura) ................................Art. 234
+Disposizione transitoria degli articoli 138 e 139 (Aggregazione di Comuni) ........................................................................Art. 235
+Disposizione transitoria degli articoli 200‒203 (Custodia
+prescolastica) ..............................................................................Art. 236
+Pubblicità delle sedute dell’Assemblea costituente ....................Art. 237
 
 53
 
 131.234
 
-Costituzioni cantonali
-
-Art. 5
-Seduta costitutiva, regolamento
-
-1 Il Consiglio di Stato convoca i membri della Costituente alla seduta
-
-costitutiva, presieduta dal membro più giovane.
-2 La Costituente si costituisce da sé ed emana un regolamento. Si orga-
-
-nizza in commissioni, fra cui una commissione di redazione.
-Art. 6
-Funzionamento
-
-1 La Costituente dispone di un segretariato generale, che le fornisce il
-
-sostegno necessario per l’esecuzione dei lavori. Il segretariato generale
-consta di un segretario generale, di un segretario giurista e di personale
-amministrativo.
-2 La Costituente si avvale della consulenza di esperti.
-3 Il Gran Consiglio stanzia annualmente, nell’ambito del bilancio di
-
-previsione dello Stato, i mezzi occorrenti al funzionamento della Costituente.
-4 I membri della Costituente hanno diritto alle stesse indennità corri-
-
-sposte ai deputati al Gran Consiglio.
-Art. 7
-Relazioni con il
-pubblico
-
-1 La Costituente procede ad indagini conoscitive presso gli ambienti e
-
-gruppi rappresentativi della vita ginevrina.
-2 Le sedute della Costituente sono pubbliche. Le sedute delle commis-
-
-sioni e i loro processi verbali non sono pubblici.
-3 La Costituente informa periodicamente il pubblico sull’andamento
-
-dei lavori.
-Art. 8
-Relazioni con le
-autorità
-
-1 La Costituente ha il diritto di consultare tutti i documenti necessari ai
-
-suoi lavori.
-2 Essa può interpellare i membri delle autorità cantonali e comunali, i
-
-magistrati del potere giudiziario e della Corte dei conti, nonché i funzionari dello Stato e dei Comuni, e chiedere loro rapporti su oggetti
-determinati.
-3 La Costituente informa periodicamente il Consiglio di Stato e il Gran
-
-Consiglio sull’andamento dei lavori.
-
 54
-
-131.234
-
-Ginevra
-
-Art. 9
-Posizione del
-Consiglio di
-Stato
-
-1 I membri del Consiglio di Stato non possono far parte della Costitu-
-
-ente.
-2 Possono assistere alle sedute con voto consultivo e hanno diritto di
-
-proposta.
-Art. 10
-Disposizioni
-della Costituzione ginevrina
-
-Le disposizioni della Costituzione della Repubblica e Cantone di Ginevra concernenti la revisione totale della Costituzione non sono applicabili fintanto che è in funzione la Costituente.
-
-Entrata in vigore
-
-1 La presente legge costituzionale è sottoposta al Consiglio generale.
-
-Art. 11
-2 Essa entra in vigore il giorno dopo essere stata promulgata con pub-
-
-blicazione nel Foglio ufficiale del Cantone.
-3 Cessa d’essere in vigore con l’entrata in vigore della nuova Costitu-
-
-zione o in caso di non riuscita della revisione totale.
-
-55
-
-131.234
-
-Costituzioni cantonali
-
-Indice delle materie
-I numeri indicano gli art. e parti di art. della Costituzione
-Amministrazione
-– composizione dell' 101
-– copertura del disavanzo 173
-– Corte dei conti 141
-– della città di Ginevra 155
-– funzionalità della 174 B
-– dello Stato 118
-– Cancelleria 118
-– Dipartimenti 118
-– nomine alle funzioni superiori dell’
-160
-– organizzazione dei Comuni 146
-– rendiconto del Consiglio di Stato
-relativo a tutte le parti dell’ 82
-– resoconto sull’ 117
-Amnistia 79
-– diritto esclusivo di accordare
-amnistie
-– generali 79
-– particolari 79
-Arresto
-– divieto d'arresto personale per
-debiti 38
-Associazione (i)
-– custodia diurna 10 A
-– di protezione
-– degli animali 178 A
-– della natura 178 A
-– organizzazione delle Chiese 165
-Autorità
-– assistenza pubblica 168
-– cani pericolosi 178 C
-– comunali 144 ss
-– cure mediche 171
-– diritto di petizione 11
-– giudiziarie 2 B
-– giuramento 110
-– istituti pubblici medici 171
-– parità dei sessi 2 A
-– politica cantonale in materia di
-– approvvigionamento 160 E
-– distribuzione 160 E
-– trasformazione 160 E
-– utilizzazione dell’energia 160 E
-– rete stradale 160 B
-– revoca
-– degli assessori 153
-– dei sindaci 153
-– sciolti dei Consigli comunali 153
-– sospensione dei Consigli comunali
-153
-– sovranità 1
-– trasporti 160 B
-
-56
-
-– vigilanza sulle autorità inferiori 122
-Banca cantonale
-– alienazione dei beni fondiari di
-proprietà della 80 A
-– attività della 177
-– organizzazione della 177
-– scopo della 177
-– società anonima di diritto pubblico
-177
-Bilancio
-– bilancio di previsione 60
-– contratto di prestazioni 160 C
-– copertura del disavanzo 170 A, 173
-– Corte dei conti 141
-– organizzazione del Consiglio di
-Stato 119
-– presentazione
-– al Gran Consiglio da parte del
-Consiglio di Stato del 117
-– all’approvazione del Gran Consiglio 160
-– referendum 60
-– voto del bilancio di previsione
-annuale 81
-Cantone
-– accettazione consiglieri di Stato
-nominati 109
-– amministrazione generale del 101
-– Banca cantonale di Ginevra 177
-– caccia 178 A
-– cani pericolosi 178 C
-– congregazioni 176
-– disposizioni transitorie 182
-– elezione dei deputati al Consiglio
-degli Stati 51
-– giuramento del membri del Consiglio di Stato 110
-– giurisdizione del lavoro 140
-– insegnamento religioso 163
-– polizia 125 A
-– privazione dei diritti politici 43
-– probiviri 140
-– referendum finanziario 56
-– rete stradale del 160 B
-– servizi industriali di Ginevra 158
-– servizio militare 45
-– sostituzione consiglieri di Stato
-nominati 109
-– sviluppo di fonti energetiche
-rinnovabili 160 E
-– trasporti privati 160 B
-– uguaglianza giuridica 2
-
-131.234
-
-Ginevra
-
-Chiese
-– edifici religiosi
-– organizzazione delle 165
-Cittadinanza 40
-– elezioni 140
-Commissione (i)
-– caccia 178 A
-– commissione legislativa 88
-– controllo delle operazioni elettorali
-48
-– diritto di grazia 77
-– entrate 80
-– istituto pubblico medico 173
-– ospizio generale 170
-– preparazione di un progetto di
-legge da parte di una 93
-– referendum obbligatorio 160 F
-– rendiconto 82
-– temporanee 123
-– uscite 80
-– votazioni ed elezioni 48
-Compiti
-– acque luride 158
-– organismi incaricati dell’assistenza
-pubblica 169
-– parità dei sessi 2 A
-– servizi industriali 158
-Comune (i)
-– amministrazione comunale 146
-– approvazione dell’alienazione di
-beni fondiari di proprietà di un
-Comune 80 A
-– autorità comunali 144 ss
-– banca cantonale di Ginevra 177
-– composizione dei 149
-– Consigli comunali 147
-– Consiglio superiore della magistratura 135
-– convenzioni generali con i 160
-– custodia diurna 10 A
-– diritti
-– degli assessori 151
-– dei municipali 151
-– dei sindaci 151
-– diritto
-– all’alloggio 10 B
-– degli stranieri di
-– firmare
-– iniziative in materia
-comunale 42
-– referendum in materia
-comunale 42
-– votare
-– iniziative in materia
-comunale 42
-– referendum in materia
-comunale 42
-
-– disposizioni speciali concernenti la
-città di Ginevra 154 ss
-– edifici religiosi 166
-– elettori 145
-– elezione membri dei Consigli
-comunali 148
-– elezioni 48
-– energia 160 E
-– famiglia 2 B
-– fumo passivo 178 B
-– gestione dello Stato 174 A
-– incompatibilità 106
-– iniziativa comunale 68 A
-– insegnamento elementare 162
-– inviolabilità della proprietà 6
-– la legge può esigere l’alienazione
-di una 6
-– limiti territoriali 144
-– norme del diritto 135
-– organizzazione
-– amministrativa dei 174 B
-– autorità comunali 144 ss
-– dei 144 ss
-– personale comunale 125 A
-– principio di sussidiarietà 174 A
-– protezione
-– dell’igiene pubblica 178 B
-– della salute 178 B
-– pubblicità delle sedute 150
-– referendum comunale 59 ss
-– rete stradale dei 160 B
-– retribuzione di culto 164
-– sovvenzione di culto 164
-– termie di
-– assessori 152
-– municipali 152
-– sindaci 152
-– votazioni 48
-Confederazione svizzera
-– Ginevra quale Cantoni sovrano
-della 1
-– giuramento 110
-– incompatibilità 106
-– Municipio 155
-Consiglio degli Stati
-– durata del mandato dei 51
-– elezione dei deputati al 51
-Consiglio generale 46 ss
-– composizione del 46
-– competenze del 47
-Consiglio superiore della magistratura 135
-– i magistrati dell’ordine giudiziario
-sono sottoposti, per la durata delle
-loro funzioni, alla vigilanza di un
-135
-– vigilanza del 135
-– vigilanza sui tribunali 124
-
-57
-
-131.234
-
-Costituzioni cantonali
-
-Consiglio di Stato 101 ss
-– alienazione di beni fondiari 80 A
-– assistenza pubblica
-– direzione generale da parte del
-168
-– vigilanza da parte del 168
-– bilancio di previsione 116
-– caccia 178 A
-– cani pericolosi 178 C
-– clausola d’urgenza 61
-– commissioni temporanee 123
-– composizione del 101
-– congregazioni 176
-– Corte dei conti 141
-– cure mediche 171
-– decorazioni e titoli esteri 178
-– deliberazioni del Gran Consiglio 78
-– disposizioni transitorie 182
-– edifici religiosi 166
-– eleggibilità al 104
-– elezione dei deputati al Consiglio
-degli Stati 51
-– elezione del 102
-– elezione tacita 50
-– elezioni 48
-– elezioni complementari 49
-– emanazione dei regolamenti di
-polizia 125
-– ente di diritto pubblico incaricato
-della gestione dei trasporti pubblici 160 C
-– entrata in funzione 49
-– entrata in funzione del 111
-– esercizio della funzione di polizia
-125 A
-– forza armata 126
-– giuramento 110
-– incompatibilità d’ordine familiare
-105
-– istituti pubblici medici 171 ss
-– leggi
-– esecuzione delle 116
-– promulgazione delle 11
-– libertà d’insegnamento 10
-– mozione 92
-– nomina
-– degli impiegati 120
-– dei funzionari 120
-– nuova spesa 96
-– organizzazione amministrativa 174
-B
-– organizzazione del 119
-– potere urgente 115
-– poteri d'approvazione del 160
-– proclama ai cittadini 112
-– progetto di legge preparato senza
-l’intermediazione del 93
-– protezione
-– dell’igiene pubblica 178 B
-
-58
-
-– della salute 178 B
-– relazioni esterne 128
-– rendiconto 116
-– rendiconto annuale del 82
-– responsabilità del 129
-– retribuzione dei membri del 113
-– revoca
-– degli impiegati 120
-– dei funzionari 120
-– rassegnazione 109
-– riesame su richiesta del 94
-– ritiro di un progetto 91
-– scelta del Cancelliere di Stato 118
-– seduta straordinaria dal Gran
-Consiglio richiesta del 86
-– servizi industriali di Ginevra 158
-– servizio attivo straordinario 127
-– termine di referendum 63
-– vigilanza e direzione sulle autorità
-inferiori 122
-– vigilanza sui tribunali 124
-– votazione 58
-– votazione popolare 62
-– votazioni 48
-– voto del bilancio di previsione 81
-Consigliere Nazionale
-– incompatibilità 106
-– Municipio 155
-Corpo elettorale
-– Consiglio generale 46
-– Municipio 155
-– referendum obbligatorio in materia
-di
-– risanamento finanziario 53 B
-– fiscale 53 A
-Costituente
-– Corte dei conti 141
-Costituzione
-– Consiglio generale 47
-– Consiglio superiore della magistratura 135
-– giuramento 110
-– iniziativa cantonale
-– costituzionale 65 A
-– generica 65
-– nomina
-– degli impiegati 120
-– dei funzionari 120
-– progetto di cambiamento della 179
-– referendum cantonale 62
-– relazioni esterne 128
-– retribuzione dei funzionari 83
-– revoca
-– degli impiegati 120
-– dei funzionari 120
-– servizi industriali di Ginevra 158 A
-– tempio di Saint-Pierre 167
-– trattati
-
-131.234
-
-Ginevra
-
-– intercantonali 99
-– internazionali 99
-– votazioni
-– cantonali 49
-– comunali 49
-Dignità
-– Consiglio superiore della magistratura 135
-Dritti individuali 2 ss
-Diritto (i)
-– acquisizione della cittadinanza
-ginevrina 40
-– alienazione di beni fondiari di
-proprietà privata dello Stato 80 A
-– all’alloggio 10 B
-– Banca cantonale di Ginevra 177
-– Consiglio superiore della magistratura 135
-– controllo da parte della Corte dei
-conti 141
-– degli assessori 151
-– degli stranieri di
-– firmare
-– iniziative in materia comunale 42
-– referendum in materia comunale 42
-– votare
-– iniziative in materia comunale 452
-– referendum in materia comunale 42
-– dei consiglieri di Stato 90 di
-– fare qualsiasi proposta al Gran
-Consiglio 90
-– partecipare alle discussioni del
-Gran Consiglio 90
-– presentare
-– disegni di emendamenti al
-Gran Consiglio 90
-– legge al Gran Consiglio 90
-– dei municipali 151
-– dei sindaci 151
-– di amnistie 79
-– di grazia 77
-– di iniziativa comunale 68 A
-– di iniziativa dei membri del Gran
-Consiglio 89
-– di petizione 11
-– di voto 48
-– dichiarazione di nullità di iniziativa
-66
-– dichiarazione di nullità di iniziativa comunale 68 C
-– diritto, dei municipali nel Consiglio
-comunale, d'iniziativa 155
-– eleggibilità al Gran Consiglio 72
-
-– elezione dei deputati al Consiglio
-degli Stati 51
-– energia 160 E
-– esercizio del diritto di voto 48
-– federale 10 B, 40
-– incompatibilità 106
-– iniziativa cantonale 64
-– istituzione di fondazioni di diritto
-pubblico 175
-– organizzazione delle Chiese 165
-– referendum obbligatorio 160 F
-– servizi industriali di Ginevra 158 ss
-– enti di diritto pubblico 158
-– responsabilità dei 158 B
-– trasporti
-– privati 160 B
-– pubblici 160 C
-– Tribunali permanenti 131
-Disposizioni transitorie 182
-Durata
-– Consiglio superiore della magistratura 135
-– del mandato
-– dei giudici probiviri 140
-– dei municipali della città di Ginevra 154
-– del Consiglio di Stato 102
-– Gran Consiglio 71
-– presidente del Gran Consiglio 86
-– prestiti 160
-– servizio attivo straordinario 127
-– trasporti pubblici 160 C
-Edifici religiosi 166
-– conservazione della destinazione
-religiosa 166
-Eleggibilità
-– al
-– Consiglio di Stato 104
-– Gran Consiglio 72
-– alla Corte dei conti 141
-– degli assessori 153
-– dei
-– consiglieri comunali 153
-– membri del Municipio 155
-– municipali 153 sindaci 153
-Elezione (i)
-– accertamento dei risultati delle 48
-– accettazione da parte dei consiglieri
-di Stato nominati 109
-– al Consiglio generale 48
-– complementari 49
-– convalida dell’elezione del Gran
-Consiglio 75
-– degli
-– assessori 49, 153
-– impiegati 120
-– dei
-– consiglieri comunali 49, 153
-
-59
-
-131.234
-
-Costituzioni cantonali
-
-– deputati al Gran Consiglio 49
-– funzionari 120
-– magistrati del potere giudiziario
-49, 132
-– magistrati della Corte dei conti
-49
-– membri municipali 49, 152, 155
-– membri dei Consigli comunali
-148
-– probiviri 140 sindaci 49, 153
-– dei deputati al Consiglio degli Stati
-51
-– del
-– Consiglio di Stato 49, 101 ss
-– Gran Consiglio 71
-– del Gran Consiglio 71
-– della Corte dei conti 50
-– disciplinamento legale 52
-– esercita il diritto di voto 48
-– giuramento 49, 110
-– incompatibilità 74, 106
-– parziale 50
-– sessioni del Gran Consiglio 85 A
-– svolgimento a scrutinio segreto e di
-lista 48
-– tacita 50
-Famiglia 2 B
-Giudice/i
-– giudici probiviri 132
-– incompatibilità 133
-– nessuno può essere sottratto ai suoi
-giudici naturali 5
-– potere giudiziario 132
-– probiviri 140
-Gran Consiglio 70 ss
-– amministrazione della città di
-Ginevra 155
-– attribuzioni del 77
-– alienazione di beni fondiari 80 A
-– amnistie 79
-– deliberazioni 78
-– diritto di grazia 77
-– entrate e uscite 80
-– mandati imperativi 84
-– rendiconto 82 retribuzione dei
-funzionari 83
-– voto del bilancio di previsione
-81
-– bilancio di previsione 117
-– clausola
-– abrogatoria 181
-– d’urgenza 55
-– convalida dell’elezione del Gran
-Consiglio 75
-– decorazioni e titoli esteri 178
-– dichiarazione di nullità dell'iniziativa cantonale 66
-– diritto di rivolgere petizioni al 11
-
-60
-
-– elezione e durata del mandato 71
-– energia 160 E
-– entrata in funzione 111
-– entrata in funzione deputati al 49
-– esercizio del potere legislativo 70
-– giuramento 110
-– incompatibilità 74
-– iniziativa cantonale 64
-– legge finanziaria 54
-– modalità di deliberazione del 85 ss
-– organizzazione
-– amministrativa
-– dei Comuni 174 B
-– dello Stato di Ginevra 174 B
-– del 119
-– poteri di approvazione del 160
-– pronuncia sull’iniziativa 67
-– referendum
-– cantonale 53
-– obbligatorio 160 F
-– relazioni
-– della Corte dei conti 141
-– sterne 128
-– rendiconto 117
-– servizio attivo straordinario 127
-– sessioni del 85 ss
-– urgenza 57
-– vigilanza sulla Corte dei conti 141
-– voto degli elettori 68
-Imposta (e)
-– entrate 80
-– esclusione della clausola d’urgenza
-in materia fiscale 95
-– imposta di culto 164
-– legge finanziaria 54
-– referendum obbligatorio in materia
-di
-– risanamento finanziario 53 B
-– fiscale 53 A
-– uscite 80
-Indennità
-– inviolabilità della proprietà 6
-– nel caso di richiesta d’alienazione
-della proprietà fondiaria 5
-Iniziativa
-– cantonale 64 ss
-– costituzionale 65 A
-– dichiarazione di nullità 66
-– generica 65, 67 A
-– legislativa 65 B
-– pronuncia sull’iniziativa 67
-– voto degli elettori 68
-– comunale 68 A ss
-– dichiarazione di nullità dell' 68
-A
-– pronuncia sull’iniziativa 68 D
-– procedura e termini 68 E voto
-degli elettori 68 F
-
-131.234
-
-Ginevra
-
-– degli assessori 151
-– dei
-– membri del Gran Consiglio 89
-– sindaci 151
-– diritto degli stranieri di firmare
-– iniziative in materia comunale
-42
-– votare e iniziative in materia
-comunale 42
-– diritto dei municipali nel Consiglio
-comunale 155
-– effetti del diritto d’iniziativa 160 F
-– organizzazione amministrativa 174
-B
-– referendum obbligatorio 160 F
-Insegnamento religioso 163
-– libertà d’insegnamento 10
-Istruzione 163
-– elementare 162
-– gratuità dell' 162
-– insegnamento religioso 163
-Interesse
-– capitale di dotazione 158 A
-– dello Stato 6
-– di un Cantone 6
-– d'ordine pubblico 10
-– protezione
-– dal fumo passivo 178 B
-– dell’igiene pubblica 178 B della
-salute 178 B
-– pubblico 178 B
-Interesse generale
-– libertà di domicilio 9
-Inviolabilità del domicilio 13
-Legge/i
-– adozione di una 49
-– ambito disciplinato dalla 39
-– amministrazione 173
-– Banca cantonale di Ginevra 177
-– cittadini 40
-– clausola d’urgenza 55
-– commissione legislativa 88
-– competenze del
-– Consiglio comunale 156
-– Municipio della città 156
-– Comuni 144 ss
-– amministrazione dei 146
-– limiti territoriali 144
-– Consiglio superiore della magistratura 135
-– Corte dei conti 141
-– cure mediche 171
-– diritto
-– dei consiglieri di Stato 90
-– del Gran Consiglio, di grazia 77
-– di petizione 11
-– doppia retribuzione 121
-
-– elezioni 48
-– energia 160 E
-– esclusione
-– dell’urgenza 95
-– della clausola d’urgenza in materia fiscale 95
-– esecuzione delle 116
-– esercizio della funzione di polizia
-125 A
-– finanziaria 54
-– fondazioni di diritto pubblico 175
-– forza armata 126
-– giuramento 110
-– igiene 178 B
-– incompatibilità 133
-– iniziativa
-– cantonale 64 ss
-– generica 65 legislativa 65 B
-– comunale 68 A ss
-– iniziativa dei membri del Gran
-Consiglio 89
-– istituti pubblici medici 171, 172
-– libertà
-– d'insegnamento 10
-– della stampa 8
-– di domicilio 9
-– individuale 12
-– numero dei membri dei Consigli
-comunali 149
-– nuova spesa 96
-– ordine di precedenza 122
-– organismi incaricati dell’assistenza
-pubblica 169
-– organizzazione delle Chiese 165
-– potere giudiziario 132
-– probiviri 139
-–
-progetto
-preparato
-senza
-l’intermediazione del Consiglio di
-Stato 93
-– promulgazione delle 116
-– pubblica educazione 161
-– referendum
-– finanziario 56
-– obbligatorio 160 F
-– obbligatorio in materia fiscale
-53 A
-– regolamenti di polizia 125
-– responsabilità del Consiglio di
-Stato 129
-– retribuzione dei
-– funzionari pubblici 83
-– membri del 113
-– revisione della Costituzione 179
-– revoca di
-– funzionari 120
-– impiegati 120
-– riesame su richiesta del Consiglio
-di Stato 94
-– servizi industriali di Ginevra 158 ss
-
-61
-
-131.234
-
-Costituzioni cantonali
-
-– capitale di dotazione 158 A
-– organizzazione dei 159
-– utilizzazione dei canoni pubblici
-158 C
-– del demanio pubblico 158 C
-– servizio militare 45
-– termine di referendum 63
-– trasporti pubblici 160 C
-– tribunali permanenti 131
-– ufficio del Gran Consiglio 87
-– uguaglianza dinanzi alla 2
-– votazione 58
-– votazioni 48
-Libertà
-– d’insegnamento 10
-– del domicilio 13
-– della stampa 8
-– di culto 164
-– di domicilio 9
-– di riunione 165
-– di tutti i cittadini 110
-– individuale 3, 12
-Maggioritario
-– candidati eletti 50
-– corte dei conti 141
-– durata del mandato 102
-– elezione 148 di
-– assessori 152
-– municipali 152 sindaci 152
-– modo di elezione 102
-– potere giudiziario 132
-– sistema 50, 102, 132, 148, 152
-Municipio
-– amministrazione 146
-– della città di Ginevra 155
-– competenze del 156
-Nomine
-– accettazione 109
-– amministrazione di istituto pubblico 173
-– approvazione del Consiglio di Stato
-160
-– commissioni temporanee 123
-– decorazioni e pensioni estere 107
-– degli impiegati 120
-– degli ufficiali 126
-– dei deputati al Consiglio degli Stato
-51
-– dei due vicepresidenti del Gran
-Consiglio 87
-– dei funzionari 120
-– dei segretari del Gran Consiglio 87
-– del cancelliere 118
-– del Municipio 155
-– del
-– presidente del Consiglio di Stato
-114
-– Gran Consiglio 87
-
-62
-
-– vicepresidente del Consiglio di
-Stato 114
-– della commissione elettorale
-centrale da parte del Consiglio di
-Stato 48
-– della una commissione legislativa
-del Gran Consiglio 88
-– sostituzione 109
-– termine di accettazione dell'elezione 76
-Ordine pubblico
-– forza armata 126
-– libertà d’insegnamento 10
-Organizzazione/i
-– amministrativa 174 B
-– Consiglio superiore della magistratura 135
-– degli istituti di pubblica educazione
-161
-– dei Comuni 144 ss
-– dei Servizi industriali 159
-– del Consiglio di Stato 119
-– dell’assistenza pubblica 181
-– della Banca cantonale di Ginevra
-177
-– della custodia diurna 10 A
-– della giurisdizione dei probiviri 140
-– della rete delle linee dei trasporti
-pubblici 160 C
-– delle Chiese 165
-– funzione di polizia 125 A
-– organizzazione giudiziaria 160 F,
-182
-– Tribunali permanenti 131
-– vigilanza sui tribunali 124
-Periodo 109
-– pluriennale 160 C
-Petizione
-– diritto di 11
-Popolo
-– accettazione di
-– controprogetto 68
-– iniziativa generica 68
-– composizione del 1
-– giuramento 110
-– referendum obbligatorio 160 F
-– rinuncia a qualsiasi
-– disparità 2
-– distinzione 2
-– sovranità del 1
-Potere giudiziario 130 ss
-Presunzione d’innocenza 4
-Progetti
-– alienazione di beni fondiari 80 A
-– commissione legislativa 88
-
-131.234
-
-Ginevra
-
-– controprogetto 49, 67, 67 A, 68, 68
-D, 68 E, 68 F
-– deliberazioni del Gran Consiglio 78
-– di cambiamento della Costituzione
-179
-– di costruzione 160 D
-– iniziativa
-– costituzionale in forma di 65 A
-– legislativa in forma di progetto
-elaborato 65 B
-– iniziativa dei membri del Gran
-Consiglio 89
-– nuova spesa 96
-–
-progetto
-preparato
-senza
-l’intermediazione del Consiglio di
-Stato 93
-– riesame su richiesta del Consiglio
-di Stato 94
-– ritiro di un 91
-Proposta generica
-– iniziativa in forma di 65
-Proporzionale
-– elezione
-– dei membri dei Consigli comunali 148
-– del Gran Consiglio 70
-– sistema 70, 148
-Proprietà
-– alienazione di beni fondiari 80 A
-– corresponsione di una giusta
-indennità in caso di espropriazione
-della 6
-– diritto all’alloggio 10 B
-– edifici religiosi 166
-– espropriazione 6
-– inviolabilità della 6
-– responsabilità 158 B
-– tempio di Saint-Pierre 167
-Pubblicità
-– delle sedute
-– dei Consigli comunali 150
-– del Gran Consiglio 98
-Referendum
-– accertamento della riuscita formale
-di una domanda di referendum 49
-– cantonale 53 ss
-– obbligatorio in materia di risanamento finanziario 53 B, 56
-– fiscale 53 A
-– clausola d’urgenza 55, 61
-– comunale 59 ss
-– diritto degli stranieri di firmare
-referendum in materia comunale
-42
-– facoltativo 95
-– legge finanziaria 54
-– obbligatorio 160 F
-
-Responsabilità
-– dei Servizi industriali 158 B
-– del Consiglio di Stato per le proprie
-azioni 129
-Revisione della Costituzione 65
-Scuola (e)
-– custodia diurna 10 A
-Sede
-– dei Servizi industriali di Ginevra
-158
-Sesso
-– cittadini ginevrini 40
-– diritti politici 41
-Sistema
-– Candidati eletti 50
-– elezione
-– degli assessori 152
-– dei
-– magistrati 132
-– membri dei Consigli comunali 148
-– del
-– Consiglio di Stato 102
-– Gran Consiglio 70
-– della Corte dei conti 141
-– maggioritario 50, 102, 132, 140,
-141, 152
-– proporzionale 70, 148
-Sovranità 1
-Stato
-– alienazione di beni fondiari di
-proprietà privata dello 80 A
-– amministrazione amministrativa
-dello 174 B
-– amministrazione dello 118
-– bilancio di previsione dello 141
-– cancelleria dello 48, 118
-– capitale di dotazione dei Servizi
-industriali 158 A
-– chiusura dei conti dello 80
-– copertura del disavanzo 170 A
-– copertura del disavanzo 173
-– Corte dei conti 141
-– custodia diurna 10 A
-– decorazioni e titoli esteri 178
-– diritto all’alloggio 10 B
-– doppia retribuzione 121
-– edifici che dipendono dallo 178 B
-– entrate 80
-– gestione dello 174 A
-– insegnamento elementare 162
-– inviolabilità della proprietà 6
-– libertà di culto 164
-– locali pubblici che dipendono dallo
-178 B
-– municipio 155
-
-63
-
-131.234
-
-Costituzioni cantonali
-
-– ospizio generale 170
-– propriétà dello 158 B
-– protezione dell’ambiente 160 C
-– pubblica educazione 161
-– ricezione dei conti dello 80
-– sicurezza dello 126
-– Tempio di Saint-Pierre 167
-– trasporti pubblici 160 C
-– uscite 80
-Territorio
-– caccia 178 A
-– cani pericolosi 78 C
-– cantonale 10 A, 160 B
-– custodia diurna 10 A
-– luogo di riunione del Gran Consiglio 85
-– pianificazione razionale del 160 D,
-160 E
-– spese 157
-– urbano 157
-Trasporti 160 A ss
-– privati 160 B
-– pubblici 160 C
-Tribunale (i)
-– Consiglio superiore della magistratura 135
-– dei probiviri 50
-– indennità stabilita dai 6
-– permanenti 131
-– referendum obbligatorio 160 F
-– temporanei eccezionali 131
-– Tribunale federale 67 A
-– vigilanza sui 124
-Uguaglianza
-– giuridica 2
-Vigilanza (alta vigilanza)
-– del
-– Consiglio superiore della magistratura 135
-– Gran Consiglio 141
-– sui magistrati dell’ordine giudiziario 135
-– sui tribunali 124
-– sulla Corte dei conti 141
-– sulla polizia 125 A
-Voto
-– degli assessori che non fanno parte
-del Consiglio comunale 151
-– dei municipali 155
-– dei municipali che non fanno
-parte del Consiglio comunale
-151
-– dei sindaci che non fanno parte del
-Consiglio comunale 151
-– del bilancio di previsione 81
-– del cancelliere dello Stato 118
-– diritto
-
-64
-
-– dei deputati di Ginevra al Consiglio degli Stati 51
-– dell'elettore di 48
-– iniziativa
-– cantonale 68
-– comunale 68 F
-– progetto di cambiamento della
-Costituzione 179
-– referendum comunale 59
-– referendum obbligatorio in materia
-fiscale 53 A
-– ritiro di un progetto 91
-
-Genève
-
-131.234
-
-65
-
-131.234
-
-66
 
 Costituzioni cantonali
