@@ -4,8 +4,8 @@ sr: "131.227"
 eli: "https://fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga"
 title: "Costituzione del Cantone di Argovia, del 25 giugno 1980"
 lang: "it"
-version: "2013-03-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga/20130311/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2_249_249_253_fga-20130311-it-pdf-a.pdf"
+version: "2013-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1981/2_249_249_253_fga/20130923/it/pdf-a/fedlex-data-admin-ch-eli-cc-1981-2_249_249_253_fga-20130923-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Traduzione1
 
 Costituzione
 del Cantone di Argovia
-del 25 giugno 1980 (Stato 11 marzo 2013)2
+del 25 giugno 1980 (Stato 23 settembre 2013)2
 
 Il Popolo argoviese,
 nell’intento di
@@ -755,13 +755,14 @@ captazione e utilizzazione di acque, sorgenti di acque minerali e acque termali 
 
 f.
 
-assicurazione contro gli incendi degli edifici.
+assicurazione contro gli incendi degli edifici;
 
+g.20 sfruttamento del sottosuolo profondo.
 2 Il Cantone può esercitare esso stesso queste attribuzioni o delegarle a terzi median-
 
 te una legge o una concessione. Rimangono salvi i diritti privati esistenti su beni
 soggetti a regalìa.
-§ 55bis 20
+§ 55bis 21
 
 fbis) Lotterie
 
@@ -785,14 +786,16 @@ i) Partecipazioni
 
 Per adempiere i suoi compiti, il Cantone può, se la legge lo prevede, partecipare a
 imprese a economia mista o private.
-
 19
 20
+21
 
 12
 
 Accettato nella votazione popolare del 27 set. 1998, in vigore dal 1° set. 1999. Garanzia
 dell’AF del 10 giu. 1999 (FF 1999 4488 art. 1 n. 8 2157).
+Accettato nella votazione popolare del 23 set. 2012, in vigore dal 23 set. 2012. Garanzia
+dell’AF del 23 set. 2013 (FF 2013 6761 art. 1 n. 5 3267).
 Accettato nella votazione popolare del 24 set. 2000, in vigore dal 1° lug. 2002. Garanzia
 dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 6 4365).
 
@@ -809,7 +812,7 @@ Diritto di voto
 
 anni, risiedono nel Cantone di Argovia e non sono sottoposti a curatela generale né
 rappresentati da una persona che hanno designato con mandato precauzionale a
-causa di durevole incapacità di discernimento.21
+causa di durevole incapacità di discernimento.22
 2 Il diritto di voto autorizza e obbliga a partecipare alle elezioni e votazioni, nonché
 alle assemblee comunali.
 
@@ -844,10 +847,10 @@ d.
 
 i deputati al Consiglio degli Stati;
 
-e.22 i presidenti dei tribunali distrettuali e i giudici distrettuali, eccettuati i giudici
+e.23 i presidenti dei tribunali distrettuali e i giudici distrettuali, eccettuati i giudici
 specializzati dei tribunali distrettuali;
-f.23 i giudici di pace;
-g.24 ...
+f.24 i giudici di pace;
+g.25 ...
 h.
 
 le autorità comunali conformemente alle disposizioni della presente Costituzione e della legge;
@@ -859,12 +862,12 @@ le altre autorità e gli altri funzionari designati dalla legge.
 2 Il Gran Consiglio, la Costituente e i Consigli comunali sono eletti secondo lo
 
 stesso sistema proporzionale. Per l’elezione del Gran Consiglio e della Costituente la
-legge può stabilire un quorum.25
-21
+legge può stabilire un quorum.26
 22
 23
 24
 25
+26
 
 Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013.
 Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
@@ -883,7 +886,7 @@ dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 4, 2008 5277).
 
 Costituzioni cantonali
 
-3 Tutte le altre autorità sono elette secondo il sistema maggioritario.26
+3 Tutte le altre autorità sono elette secondo il sistema maggioritario.27
 
 § 62
 
@@ -895,7 +898,7 @@ a.
 
 le modifiche della presente Costituzione;
 
-b27. le leggi che non siano state accettate dalla maggioranza assoluta di tutti i
+b28. le leggi che non siano state accettate dalla maggioranza assoluta di tutti i
 membri del Gran Consiglio; se questo quorum è raggiunto, un quarto di tutti
 i membri del Gran Consiglio può nondimeno sottoporre la legge al voto del
 Popolo;
@@ -909,7 +912,7 @@ d.
 le iniziative popolari che chiedono l’emanazione, la modifica o l’abrogazione di disposizioni costituzionali o di leggi, qualora il Gran Consiglio decida
 di non dare loro seguito o opponga loro un controprogetto;
 
-e28. le decisioni del Gran Consiglio secondo il § 63 capoverso 1, lettere b–d e f,
+e29. le decisioni del Gran Consiglio secondo il § 63 capoverso 1, lettere b–d e f,
 quando non siano state accettate dalla maggioranza assoluta di tutti i membri
 del Gran Consiglio; se questo quorum è raggiunto, un quarto di tutti i membri del Gran Consiglio può nondimeno sottoporre la decisione al voto del
 Popolo.
@@ -924,10 +927,10 @@ Votazioni popolari facoltative
 
 a.
 
-26
 27
 28
 29
+30
 
 14
 
@@ -951,7 +954,7 @@ le decisioni del Gran Consiglio di far ricorso a capitali di terzi, se comportan
 
 f.
 
-altre decisioni del Gran Consiglio designate dalla legge.29
+altre decisioni del Gran Consiglio designate dalla legge.30
 Accettato nella votazione popolare del 24 feb. 2008, in vigore dal 1° lug. 2008. Garanzia
 dell’AF del 18 dic. 2008 (FF 2009 455 art. 1 n. 4, 2008 5277).
 Accettata nella votazione popolare del 2 giu. 2002, in vigore dal 1° gen. 2003. Garanzia
@@ -980,12 +983,12 @@ per le costruzioni cantonali, l’opera e l’ubicazione sono fissati; o
 
 c.
 
-per i sussidi di costruzione, le opere sono designate.30
+per i sussidi di costruzione, le opere sono designate.31
 
 3 Per uno scopo speciale, il Gran Consiglio ha facoltà di far capo a capitali di terzi, a
 
 condizione che il relativo importo sia fissato in una legge o in una decisione del
-Gran Consiglio sottostante a votazione popolare.31
+Gran Consiglio sottostante a votazione popolare.32
 4 Le decisioni dell’Assemblea comunale o del Consiglio comunale sottostanno a
 
 votazione popolare facoltativa per quanto previsto dalla legge e dal regolamento comunale.
@@ -1018,8 +1021,8 @@ Popolo decide se esso debba nondimeno conformarvisi.
 
 lo si pronuncia simultaneamente sui due testi, in una votazione principale sull’iniziativa e in una votazione eventuale sul controprogetto.
 
-30
 31
+32
 
 Accettata nella votazione popolare del 2 giu. 2002, in vigore dal 1° gen. 2003. Garanzia
 dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 6, 2002 5948).
@@ -1070,13 +1073,13 @@ Eleggibilità, incompatibilità e astensione
 1 Sono eleggibili al Gran Consiglio, al Consiglio di Stato, nei tribunali e alle cariche
 
 istituite dalla presente Costituzione gli aventi diritto di voto nel Cantone. La legge
-determina le eccezioni applicabili ai tribunali.32
+determina le eccezioni applicabili ai tribunali.33
 2 Per le cariche che richiedono conoscenze speciali possono essere previste condi-
 
 zioni di eleggibilità supplementari.
 3 Nessuno può essere simultaneamente membro del Gran Consiglio e del Consiglio
 
-di Stato, né membro di una di queste autorità e del Tribunale cantonale o del Tribunale della magistratura. Ulteriori incompatibilità sono stabilite dalla legge.33
+di Stato, né membro di una di queste autorità e del Tribunale cantonale o del Tribunale della magistratura. Ulteriori incompatibilità sono stabilite dalla legge.34
 4 Chi si trova in un rapporto di servizio di diritto pubblico sottostante al diritto
 
 cantonale non può far parte del Gran Consiglio. Le eccezioni compatibili con il
@@ -1085,8 +1088,8 @@ principio della divisione dei poteri sono determinate dalla legge.
 
 no direttamente.
 
-32
 33
+34
 
 16
 
@@ -1101,19 +1104,19 @@ Argovia
 
 § 70
 
-Periodo amministrativo e rapporti d’impiego34
+Periodo amministrativo e rapporti d’impiego35
 
 1 La durata delle funzioni delle autorità è di quattro anni.
 2 Tenuto conto del § 61 della presente Costituzione, la legge determina i collaborato-
 
-ri eletti per un periodo amministrativo e quelli assunti su base contrattuale.35
+ri eletti per un periodo amministrativo e quelli assunti su base contrattuale.36
 § 71
 
 Sede ufficiale
 
 La sede del Gran Consiglio, del Consiglio di Stato e del Tribunale cantonale è Aarau.
 
-§ 71a36
+§ 71a37
 
 Lingua ufficiale
 
@@ -1125,8 +1128,8 @@ al procedimento.
 
 Pubblicità
 
-1 Ognuno ha diritto di consultare gli incartamenti ufficiali.37
-2 Le deliberazioni del Gran Consiglio e dei tribunali sono pubbliche.38
+1 Ognuno ha diritto di consultare gli incartamenti ufficiali.38
+2 Le deliberazioni del Gran Consiglio e dei tribunali sono pubbliche.39
 3 La legge determina le eccezioni che si impongono a tutela di interessi pubblici e
 
 privati.
@@ -1150,11 +1153,11 @@ Responsabilità
 1 Il Cantone e i Comuni rispondono dei danni causati illecitamente a terzi dalle loro
 
 autorità o dai loro funzionari o altri collaboratori nell’esercizio della loro attività
-34
 35
 36
 37
 38
+39
 
 Accettato nella votazione popolare del 24 set. 2000, in vigore dal 1° lug. 2002. Garanzia.
 Garanzia dell’AF dell’11 dic. 2001 (FF 2001 5802 art. 1 n. 6 4365).
@@ -1175,15 +1178,15 @@ Costituzioni cantonali
 
 ufficiale. Rispondono parimenti dei danni causati lecitamente se singoli ne risultano
 gravemente lesi e non si può ragionevolmente pretendere ch’essi abbiano a sopportare il danno da sé. La legge può prevedere eccezioni e disciplina l’esercizio della
-pretesa di risarcimento.39
+pretesa di risarcimento.40
 2 Le organizzazioni o persone incaricate di compiti pubblici rispondono con il pro-
 
 prio patrimonio del danno da esse causato illecitamente; se questo patrimonio non
 basta alla copertura del danno, l’ente pubblico che ha affidato loro il mandato risponde per lo scoperto. La legge può prevedere eccezioni e disciplina l’esercizio
-della pretesa di risarcimento.40
+della pretesa di risarcimento.41
 3 La legge disciplina il regresso del Cantone e dei Comuni nei confronti di chi ha
 
-causato il danno ai sensi dei capoversi 1 e 2.41
+causato il danno ai sensi dei capoversi 1 e 2.42
 4 I membri del Gran Consiglio non possono essere tenuti a rispondere in giudizio di
 
 quanto da essi dichiarato in Gran Consiglio e nelle sue commissioni. Il Gran Consiglio può tuttavia levare tale immunità nei casi di abuso manifesto.
@@ -1196,7 +1199,7 @@ B. Gran Consiglio
 1 Il Gran Consiglio è l’autorità legislativa e la suprema autorità di vigilanza del Can-
 
 tone.
-2 Esso si compone di 140 membri.42
+2 Esso si compone di 140 membri.43
 
 § 77
 
@@ -1205,17 +1208,17 @@ tone.
 1 Il Gran Consiglio è eletto dal Popolo secondo il sistema proporzionale.
 2 I circondari elettorali sono i distretti. I seggi sono assegnati ai gruppi politici in
 
-funzione della rispettiva forza elettorale nel Cantone.43
+funzione della rispettiva forza elettorale nel Cantone.44
 3 I mandati sono ripartiti tra i circondari elettorali proporzionalmente alla popola-
 
-zione residente.44
+zione residente.45
 
-39
 40
 41
 42
 43
 44
+45
 
 18
 
@@ -1245,7 +1248,7 @@ a) Attività normativa
 
 mente quelle che definiscono i diritti e i doveri dei cittadini o le linee fondamentali
 dell’organizzazione del Cantone e dei Comuni. Esso disciplina mediante legge
-l’esecuzione del diritto federale, eccetto che il diritto federale, la presente Costituzione o una legge disponga altrimenti.45
+l’esecuzione del diritto federale, eccetto che il diritto federale, la presente Costituzione o una legge disponga altrimenti.46
 2 Il Gran Consiglio può emanare decreti d’esecuzione per quanto le leggi lo autoriz-
 
 zino espressamente. Tali decreti non sottostanno al voto del Popolo.
@@ -1254,11 +1257,11 @@ zino espressamente. Tali decreti non sottostanno al voto del Popolo.
 
 immediatamente in vigore se la maggioranza assoluta di tutti i membri del Gran
 Consiglio lo decide. Queste leggi sottostanno poi al voto del Popolo conformemente
-ai §§ 62 capoverso 1 lettera b o 63 capoverso 1 lettera a della presente Costituzione.46
+ai §§ 62 capoverso 1 lettera b o 63 capoverso 1 lettera a della presente Costituzione.47
 5 La legge può prevedere l’applicabilità di disposizioni d’esecuzione private. Essa
 
-disciplina le condizioni e i limiti di tale applicabilità.47
-§ 7948
+disciplina le condizioni e i limiti di tale applicabilità.48
+§ 7949
 
 b) Pianificazione
 
@@ -1274,18 +1277,18 @@ Il Gran Consiglio esercita l’alta vigilanza su tutte le autorità e su tutti g
 svolgono compiti cantonali.
 § 81
 
-d) Adozione del bilancio di previsione e rapporto49
+d) Adozione del bilancio di previsione e rapporto50
 
 1 Il Gran Consiglio adotta il bilancio di previsione e approva il rapporto di gestione
 
-con il consuntivo annuale.50
+con il consuntivo annuale.51
 
-45
 46
 47
 48
 49
 50
+51
 
 Accettato nella votazione popolare del 2 giu. 2002, in vigore dal 1° gen. 2003. Garanzia
 dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 6, 2002 5948).
@@ -1321,8 +1324,8 @@ approva i trattati internazionali e intercantonali, salvo che per la loro conclu
 
 b.
 
-esercita i diritti di partecipazione confederale che la Costituzione federale51
-conferisce ai Cantoni (art. 86, 89, 89bis e 9352);
+esercita i diritti di partecipazione confederale che la Costituzione federale52
+conferisce ai Cantoni (art. 86, 89, 89bis e 9353);
 
 c.
 
@@ -1347,7 +1350,7 @@ g.
 emana i piani cantonali di obbligatorietà generale concernenti l’utilizzazione
 del territorio;
 
-h.53 elegge:
+h.54 elegge:
 1. i presidenti e i membri dei tribunali competenti per l’intero territorio
 cantonale, eccettuati il giudice dei provvedimenti coercitivi e l’autorità
 di conciliazione in materia di parità dei sessi,
@@ -1361,7 +1364,7 @@ k.
 
 esercita il diritto di grazia;
 
-l54. disciplina gli appalti pubblici mediante decreto.
+l55. disciplina gli appalti pubblici mediante decreto.
 2 La legge può attribuire al Gran Consiglio ulteriori competenze, sempre che non
 
 siano di natura normativa.
@@ -1369,10 +1372,10 @@ siano di natura normativa.
 
 zionale o intercantonale devono essere attuate prima dell’approvazione o della conclusione definitiva del trattato medesimo.
 
-51
 52
 53
 54
+55
 
 20
 
@@ -1394,7 +1397,7 @@ Argovia
 a) Presidenza
 
 La presidenza del Gran Consiglio consta di un presidente e di due vicepresidenti. Il
-presidente e i due vicepresidenti sono eletti per la durata di un anno.55
+presidente e i due vicepresidenti sono eletti per la durata di un anno.56
 § 84
 
 b) Commissioni e gruppi parlamentari
@@ -1409,7 +1412,7 @@ libero di avocare a sé singoli affari.
 3 I membri del Gran Consiglio possono formare gruppi. Ai gruppi sono versati sus-
 
 sidi.
-§ 8556
+§ 8557
 
 c) Diritto di proporre nuovi oggetti
 
@@ -1423,7 +1426,7 @@ diritto di sottoporre nuovi oggetti al Gran Consiglio per deliberazione.
 1 Per quanto la presente Costituzione non disponga altrimenti, le linee fondamentali
 
 dell’organizzazione del Gran Consiglio e dei rapporti tra il Gran Consiglio e il
-Consiglio di Stato o la Direzione della magistratura sono disciplinate dalla legge.57
+Consiglio di Stato o la Direzione della magistratura sono disciplinate dalla legge.58
 2 Il Gran Consiglio disciplina in un regolamento interno le altre disposizioni relative
 
 alla gestione degli affari parlamentari.
@@ -1436,9 +1439,9 @@ C. Consiglio di Stato
 1 Il Consiglio di Stato è la suprema autorità direttoriale e esecutiva del Cantone.
 2 Esso si compone di cinque membri.
 
-55
 56
 57
+58
 
 Accettato nella votazione popolare del 5 giu. 2005, in vigore dal 1° ago. 2005. Garanzia
 dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
@@ -1500,12 +1503,12 @@ incaricati di compiti pubblici.
 efficace e, nei limiti della Costituzione e della legge, fa in modo che l’amministrazione sia organizzata in modo appropriato.
 3 Nei limiti dei fondi disponibili per i settori gestionali del Gran Consiglio, stabilisce
 
-i fondi occorrenti per i settori gestionali che gli sono attribuiti.58
+i fondi occorrenti per i settori gestionali che gli sono attribuiti.59
 4 Il Consiglio di Stato decide sui ricorsi amministrativi deferitigli in virtù della leg-
 
-ge.59
+ge.60
 5 Esso non dà attuazione agli atti normativi che contraddicano al diritto federale, al
-diritto costituzionale cantonale o alle leggi cantonali.60
+diritto costituzionale cantonale o alle leggi cantonali.61
 
 § 91
 
@@ -1514,9 +1517,9 @@ c) Attività normativa
 1 Il Consiglio di Stato presenta al Gran Consiglio disegni di modifiche costituzionali,
 
 di leggi e di decreti.
-58
 59
 60
+61
 
 22
 
@@ -1544,7 +1547,7 @@ laddove il diritto federale determini il contenuto delle disposizioni d’esecuz
 
 b.
 
-negli altri casi, quando vi è urgenza; le disposizioni di tali ordinanze decadono il più tardi due anni dopo essere entrate in vigore.61
+negli altri casi, quando vi è urgenza; le disposizioni di tali ordinanze decadono il più tardi due anni dopo essere entrate in vigore.62
 
 3 Il Consiglio di Stato emana le ordinanze richieste da trattati internazionali e inter-
 
@@ -1587,7 +1590,7 @@ istituti
 1 Per quanto la presente Costituzione non contenga disposizioni in materia, le linee
 
 fondamentali dell’organizzazione del Consiglio di Stato, dell’amministrazione cantonale e dell’ordinamento dei funzionari sono disciplinate dalla legge.
-61
+62
 
 Accettata nella votazione popolare del 2 giu. 2002, in vigore dal 1° gen. 2003. Garanzia
 dell’AF del 12 mar. 2003 (FF 2003 2514 art. 1 n. 6, 2002 5948).
@@ -1615,12 +1618,12 @@ D. Tribunali
 diritto federale, al diritto costituzionale cantonale o alle leggi cantonali.
 § 96
 
-2. Amministrazione della giustizia62
+2. Amministrazione della giustizia63
 
 1 L’amministrazione della giustizia è di competenza dei tribunali. Ferma restando la
 
 competenza di altre autorità, la Direzione della magistratura pianifica l’attività dei
-tribunali, stabilisce l’importo dei fondi loro assegnati ed esercita la vigilanza. Rappresenta i tribunali nei rapporti con altre autorità.63
+tribunali, stabilisce l’importo dei fondi loro assegnati ed esercita la vigilanza. Rappresenta i tribunali nei rapporti con altre autorità.64
 2 Non più di due membri del Tribunale cantonale possono far parte dell’Assemblea
 federale.
 
@@ -1631,7 +1634,7 @@ a) In genere
 
 1 I tribunali sono strutturati in modo chiaro e semplice nella legge. Occorre assicura-
 
-re che la giustizia sia amministrata in modo affidabile e con celerità.64
+re che la giustizia sia amministrata in modo affidabile e con celerità.65
 2 Il Cantone provvede affinché vi siano uffici d’informazioni giuridiche gratuite.
 3 Vi sono tribunali per la giurisdizione civile, penale e amministrativa. Un tribunale
 
@@ -1641,9 +1644,9 @@ può essere istituito per più giurisdizioni.
 I lodi possono essere impugnati dinanzi a tribunali statali nella misura prevista dalla
 legge.
 
-62
 63
 64
+65
 
 24
 
@@ -1660,14 +1663,14 @@ Argovia
 
 5 La Direzione della magistratura può emanare un regolamento sull’organizzazione
 
-interna dei tribunali. La legge o un decreto determina lo scopo e i principi contenutistici cui si impronta il regolamento.65
+interna dei tribunali. La legge o un decreto determina lo scopo e i principi contenutistici cui si impronta il regolamento.66
 § 98
 
 b) Tribunali civili
 
 1 La giurisdizione civile è esercitata da:
 
-a66. le autorità di conciliazione;
+a67. le autorità di conciliazione;
 b.
 
 i presidenti dei tribunali distrettuali;
@@ -1676,27 +1679,27 @@ c.
 
 i tribunali distrettuali;
 
-cbis67. i giudici unici del Tribunale cantonale;
+cbis68. i giudici unici del Tribunale cantonale;
 d.
 
 il Tribunale cantonale.
 
 2 Le controversie in materia di diritto del lavoro, di diritto commerciale, di diritto di
 
-locazione e di diritto assicurativo possono essere attribuite a tribunali speciali.68
+locazione e di diritto assicurativo possono essere attribuite a tribunali speciali.69
 § 99
 
 c) Tribunali penali
 
 1 La giurisdizione penale è esercitata da:
 
-a.69 il giudice dei provvedimenti coercitivi;
-abis.70 i presidenti dei tribunali distrettuali;
+a.70 il giudice dei provvedimenti coercitivi;
+abis.71 i presidenti dei tribunali distrettuali;
 b.
 
 i tribunali distrettuali;
 
-c.71 ...
+c.72 ...
 d.
 
 il Tribunale cantonale.
@@ -1707,9 +1710,8 @@ fliggere multe di lieve entità.
 3 La legge può altresì conferire alle autorità fiscali e ai tribunali amministrativi la
 
 competenza d’infliggere le multe di diritto penale fiscale previste dal diritto federale
-per violazione degli obblighi procedurali e per sottrazione d’imposta.72
+per violazione degli obblighi procedurali e per sottrazione d’imposta.73
 
-65
 66
 67
 68
@@ -1717,6 +1719,7 @@ per violazione degli obblighi procedurali e per sottrazione d’imposta.72
 70
 71
 72
+73
 
 Accettato nella votazione popolare dell’11 mar. 2012, in vigore dal 1° gen. 2013.
 Garanzia dell’AF dell’11 mar. 2013 (FF 2013 2251 art. 1 n. 5 195).
@@ -1737,7 +1740,7 @@ dell’AF del 14 giu. 2000 (FF 2000 3232 art. 1 n. 5 990).
 25
 
 131.227
-§ 10073
+§ 10074
 
 Costituzioni cantonali
 
@@ -1774,7 +1777,7 @@ La legge può istituire l’Ufficio del difensore civico cantonale.
 
 Capitolo 6: Suddivisione del Cantone
 A. Distretti
-§ 10274
+§ 10275
 
 Statuto e compiti
 
@@ -1791,11 +1794,11 @@ fenburg, Lenzburg, Muri, Rheinfelden, Zofingen e Zurzach.
 2 L’assegnazione dei Comuni ai distretti e le modifiche di confine sono decise con
 
 decreto dopo aver sentito i Comuni coinvolti. Se un Comune contesta
-l’assegnazione, la decisione del Gran Consiglio è sottoposta a referendum facoltativo.75
+l’assegnazione, la decisione del Gran Consiglio è sottoposta a referendum facoltativo.76
 
-73
 74
 75
+76
 
 26
 
@@ -1859,17 +1862,17 @@ comunale o il Consiglio comunale, il Municipio e il sindaco.
 limiti fissati dalla Costituzione e dalla legge.
 § 108
 
-Collaborazione intercomunale; aggregazioni76
+Collaborazione intercomunale; aggregazioni77
 
 1 Il Cantone promuove e disciplina la collaborazione intercomunale. Può sostenere
 
-l’aggregazione di Comuni.77
+l’aggregazione di Comuni.78
 2 Al fine di svolgere determinati compiti, più Comuni possono associarsi in consor-
 
 zi. L’organizzazione consortile è disciplinata in uno statuto sottostante
 all’approvazione del Consiglio di Stato.
-76
 77
+78
 
 Accettata nella votazione popolare del 30 nov. 2003, in vigore dal 1° gen. 2004. Garanzia
 dell’AF del 12 giu. 2006 (FF 2006 5653 art. 1 n. 4 2609).
@@ -2132,13 +2135,13 @@ Entrata in vigore
 
 1 La presente Costituzione entra in vigore il 1° gennaio dell’anno successivo a quello
 
-in cui l’Assemblea federale le avrà conferito la garanzia federale.78
+in cui l’Assemblea federale le avrà conferito la garanzia federale.79
 2 A tale data sarà abrogata la Costituzione del Cantone di Argovia del 23 aprile
 
-188579.
+188580.
 
-78
 79
+80
 
 Garanzia conferita dall’AF il 15 dic. 1981 (FF 1981 III 1059 art. 1 II 253).
 [Raccolta delle leggi del Canton Argovia, AGS 1 1]
@@ -2146,7 +2149,7 @@ Garanzia conferita dall’AF il 15 dic. 1981 (FF 1981 III 1059 art. 1 II 253).
 31
 
 131.227
-§ 126a80
+§ 126a81
 
 Costituzioni cantonali
 
@@ -2180,7 +2183,7 @@ dei trattati internazionali e intercantonali attualmente in vigore.
 
 decisioni secondo il § 63 della presente Costituzione sono trattate secondo il diritto
 anteriore se ancora pendenti dinanzi al Gran Consiglio al momento dell’entrata in
-vigore della modifica costituzionale del 18 dicembre 2001.81
+vigore della modifica costituzionale del 18 dicembre 2001.82
 § 129
 
 Termini transitori per competenze conferite alle autorità
@@ -2196,8 +2199,8 @@ mediante decreti o ordinanze ai sensi dei §§ 78 capoverso 2 e 91 capoverso 2, 
 adattamenti sottostanno al voto del Popolo conformemente ai §§ 63 capoverso 1 e
 131 della presente Costituzione.
 
-80
 81
+82
 
 32
 
@@ -2229,7 +2232,7 @@ Per quanto concerne il diritto di chiedere votazioni popolari facoltative ai sen
 63 capoverso 1 della presente Costituzione, sino alla promulgazione delle pertinenti
 disposizioni di legge si applica quanto segue:
 
-82
+83
 
 a.
 
@@ -2246,7 +2249,7 @@ c.
 ogni lista di firme deve indicare l’atto normativo o la decisione sottoposti a
 referendum, la data di adozione da parte del Gran Consiglio e il Comune politico del firmatario avente diritto di voto, nonché menzionare che chiunque
 altera il numero delle firme a sostegno della domanda di referendum si rende
-punibile (art. 282 CP82);
+punibile (art. 282 CP83);
 
 d.
 
@@ -2302,19 +2305,19 @@ delle firme nulle.
 
 Disposizioni transitorie diverse
 
-1 a 3 ...83
+1 a 3 ...84
 4 Il periodo amministrativo dei membri delle autorità di cui al § 61 cpv. 1 lett. a, c, e
 
 ed f, dei giudici specializzati dei tribunali distrettuali e dei consiglieri scolastici, che
 inizia nel 2013, dura fino al 31 dicembre 2016. Il periodo amministrativo successivo
-inizia il 1° gennaio 2017 e dura quattro anni.84
+inizia il 1° gennaio 2017 e dura quattro anni.85
 5 Il periodo amministrativo delle autorità e dei collaboratori del Cantone eletti dal
 
-Gran Consiglio, che inizia nel 2013, dura fino al 31 dicembre 2018. Il periodo amministrativo successivo inizia il 1° gennaio 2019 e dura quattro anni.85
+Gran Consiglio, che inizia nel 2013, dura fino al 31 dicembre 2018. Il periodo amministrativo successivo inizia il 1° gennaio 2019 e dura quattro anni.86
 
-83
 84
 85
+86
 
 34
 
