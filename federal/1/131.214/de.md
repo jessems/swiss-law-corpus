@@ -4,8 +4,8 @@ sr: "131.214"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga"
 title: "Verfassung des Kantons Uri, vom 28. Oktober 1984"
 lang: "de"
-version: "2012-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20120306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20120306-de-pdf-a.pdf"
+version: "2013-09-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/2_621_625_589_fga/20130923/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-2_621_625_589_fga-20130923-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ des Kantons Uri
 
 131.214
 
-vom 28. Oktober 1984 (Stand am 6. März 2012)
+vom 28. Oktober 1984 (Stand am 23. September 2013)1
 
 Im Namen Gottes!
 Das Volk von Uri,
@@ -58,9 +58,11 @@ Bürgerrecht
 1 Kantons- und Gemeindebürgerrecht sind untrennbar miteinander verbunden.
 2 Die Gesetzgebung regelt die Erteilung des Gemeinde- und Kantonsbürgerrechts.
 
-Angenommen in der Volksabstimmung vom 28. Okt. 1984, in Kraft seit 1. Jan. 1985. (Urner
-Rechtsbuch, RB 1.1101). Gewährleistungsbeschluss vom 3. Okt. 1985 (BBl 1985 II 1343
-Art. 1, 621).
+Angenommen in der Volksabstimmung vom 28. Okt. 1984. (Urner Rechtsbuch, RB 1.1101).
+Gewährleistungsbeschluss vom 3. Okt. 1985 (BBl 1985 II 1343 Art. 1, 621).
+1
+Diese Veröffentlichung basiert auf jenen der Änderungen im Rahmen der Gewährleistungsbotschaften im BBl. Sie kann vorübergehend von der Veröffentlichung in der kantonalen Gesetzessammlung abweichen. Der Stand bezeichnet daher das Datum des letzten
+im BBl veröffentlichten Gewährleistungsbeschlusses der Bundesversammlung.
 
 1
 
@@ -249,7 +251,7 @@ a. allgemein
 1 Stimmberechtigt sind alle Schweizerinnen und Schweizer, die das 18. Altersjahr
 
 zurückgelegt haben, im Kanton Uri wohnen und nicht wegen Geisteskrankheit oder
-Geistesschwäche entmündigt sind.1
+Geistesschwäche entmündigt sind.2
 2 In kirchlichen Angelegenheiten sind nur die Kirchenangehörigen und in Angele-
 
 genheiten der Ortsbürgergemeinde nur die Ortsbürger stimmberechtigt.
@@ -268,12 +270,12 @@ b. Ausdehnung
 chen Angelegenheiten Stimmberechtigten ausdehnen.
 2 Die Landeskirchen können diese Befugnis den Kirchgemeinden übertragen.
 
-1
+2
 
 4
 
-Angenommen in der Volksabstimmung vom 5. März 1989. Gewährleistungsbeschluss
-vom 4. Dez. 1989 (BBl 1989 III 1720 Art. 1 Ziff. 1 719).
+Angenommen in der Volksabstimmung vom 5. März 1989, in Kraft seit 5. März 1989.
+Gewährleistungsbeschluss vom 4. Dez. 1989 (BBl 1989 III 1720 Art. 1 Ziff. 1 719).
 
 131.214
 
@@ -321,7 +323,7 @@ b. bezirksweise
 
 Die Stimmberechtigten des Gerichtsbezirks Uri wählen das Landgericht Uri, jene
 des Gerichtsbezirks Ursern das Landgericht Ursern.
-Art. 232
+Art. 233
 
 Obligatorische Volkswahl.
 c. in der Gemeinde
@@ -336,12 +338,12 @@ Obligatorische Volksabstimmung des Kantons
 Der kantonalen Volksabstimmung unterliegen:
 a.
 
-2
+3
 
 die Verfassungsänderungen;
 
-Angenommen in der Volksabstimmung vom 21. Mai 2000. Gewährleistungsbeschluss
-vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
 
 5
 
@@ -352,8 +354,8 @@ Kantonsverfassungen
 
 die kantonalen Gesetze;
 
-c.3 neue Ausgaben des Kantons von mehr als einer Million Franken;
-d.4 neue Ausgaben des Kantons von mehr als hunderttausend Franken, wenn sie
+c.4 neue Ausgaben des Kantons von mehr als einer Million Franken;
+d.5 neue Ausgaben des Kantons von mehr als hunderttausend Franken, wenn sie
 während mindestens zehn Jahren wiederkehrend sind;
 e.
 
@@ -375,7 +377,7 @@ Fakultative Volksabstimmung des Kantons
 
 1 Volksreferenden unterliegen der kantonalen Volksabstimmung, wenn sie von min-
 
-destens vierhundertfünfzig Stimmberechtigten unterzeichnet sind, deren Stimmberechtigung amtlich beglaubigt ist.5
+destens vierhundertfünfzig Stimmberechtigten unterzeichnet sind, deren Stimmberechtigung amtlich beglaubigt ist.6
 2 Volksreferenden sind zulässig gegen:
 
 a.
@@ -386,8 +388,8 @@ b.
 
 Konkordate des Landrates;
 
-c.6 neue Ausgaben des Kantons von mehr als fünfhunderttausend Franken;
-d.7 neue Ausgaben des Kantons von mehr als fünfzigtausend Franken, wenn sie
+c.7 neue Ausgaben des Kantons von mehr als fünfhunderttausend Franken;
+d.8 neue Ausgaben des Kantons von mehr als fünfzigtausend Franken, wenn sie
 während mindestens zehn Jahren wiederkehrend sind;
 e.
 
@@ -399,6 +401,37 @@ dumsvorlage einzureichen.
 4 Der Landrat kann von sich aus weitere Beschlüsse der Volksabstimmung unterstel-
 
 len.
+
+4
+
+5
+
+6
+7
+
+8
+
+6
+
+Angenommen in der Volksabstimmung vom 28. Nov. 1993, in Kraft seit 1. Jan. 1994.
+Gewährleistungsbeschluss vom 14. Dez. 1994 (BBl 1995 I 10 Art. 1 Ziff. 2; 1994 II
+1377).
+Angenommen in der Volksabstimmung vom 28. Nov. 1993, in Kraft seit 1. Jan. 1994.
+Gewährleistungsbeschluss vom 14. Dez. 1994 (BBl 1995 I 10 Art. 1 Ziff. 2; 1994 II
+1377).
+Angenommen in der Volksabstimmung vom 8. Juni 1997, in Kraft seit 1. Okt. 1997.
+Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
+Angenommen in der Volksabstimmung vom 28. Nov. 1993, in Kraft seit 1. Jan. 1994.
+Gewährleistungsbeschluss vom 14. Dez. 1994 (BBl 1995 I 10 Art. 1 Ziff. 2; 1994 II
+1377).
+Angenommen in der Volksabstimmung vom 28. Nov. 1993, in Kraft seit 1. Jan. 1994.
+Gewährleistungsbeschluss vom 14. Dez. 1994 (BBl 1995 I 10 Art. 1 Ziff. 2; 1994 II
+1377).
+
+131.214
+
+Uri
+
 Art. 26
 
 Volksabstimmung der Gemeinde
@@ -406,30 +439,6 @@ Volksabstimmung der Gemeinde
 1 Im Rahmen der Verfassung und der Gesetzgebung bestimmt die Gemeindesatzung,
 
 welche gemeindlichen Geschäfte offen und welche an der Urne zu beschliessen sind.
-
-3
-4
-5
-6
-7
-
-6
-
-Angenommen in der Volksabstimmung vom 28. Nov. 1993. Gewährleistungsbeschluss
-vom 14. Dez. 1994 (BBl 1995 I 10 Art. 1 Ziff. 2; 1994 II 1377).
-Angenommen in der Volksabstimmung vom 28. Nov. 1993. Gewährleistungsbeschluss
-vom 14. Dez. 1994 (BBl 1995 I 10 Art. 1 Ziff. 2; 1994 II 1377).
-Angenommen in der Volksabstimmung vom 8. Juni 1997. Gewährleistungsbeschluss vom
-3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
-Angenommen in der Volksabstimmung vom 28. Nov. 1993. Gewährleistungsbeschluss
-vom 14. Dez. 1994 (BBl 1995 I 10 Art. 1 Ziff. 2; 1994 II 1377).
-Angenommen in der Volksabstimmung vom 28. Nov. 1993. Gewährleistungsbeschluss
-vom 14. Dez. 1994 (BBl 1995 I 10 Art. 1 Ziff. 2; 1994 II 1377).
-
-131.214
-
-Uri
-
 2 Als offen gilt ein Verfahren, dessen Ergebnis entweder durch Handmehr oder da-
 
 durch ermittelt wird, dass Stimm- oder Wahlzettel an der Versammlung abgegeben
@@ -455,7 +464,7 @@ in der Form der allgemeinen Anregung zulässig.
 2 Kantonale Volksinitiativen müssen sich auf einen einheitlichen Regelungsbereich
 
 beschränken und dürfen weder übergeordnetem Recht widersprechen noch aus tatsächlichen Gründen unmöglich oder inhaltlich unbestimmt sein. Sie müssen von
-mindestens sechshundert Stimmberechtigten unterzeichnet sein, deren Stimmberechtigung amtlich beglaubigt ist.8
+mindestens sechshundert Stimmberechtigten unterzeichnet sein, deren Stimmberechtigung amtlich beglaubigt ist.9
 3 Kantonale Volksinitiativen sind spätestens anderthalb Jahre nach ihrer Einreichung
 
 dem Volk zur Abstimmung vorzulegen. Der Landrat kann der Volksinitiative einen
@@ -477,10 +486,10 @@ Abstimmung vorzulegen.
 
 3 Im Übrigen gelten die Bestimmungen für kantonale Volksinitiativen.
 
-8
+9
 
-Angenommen in der Volksabstimmung vom 8. Juni 1997. Gewährleistungsbeschluss vom
-3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
+Angenommen in der Volksabstimmung vom 8. Juni 1997, in Kraft seit 1. Okt. 1997.
+Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
 
 7
 
@@ -499,7 +508,7 @@ Urne getroffen.
 2 Wahlen und Abstimmungen der Gemeinden werden durch die Gemeindeversamm-
 
 lung mit Handmehr getroffen, sofern die Gemeindesatzung nichts anderes bestimmt.
-Landratswahlen nach dem Verhältniswahlsystem erfolgen an der Urne.9
+Landratswahlen nach dem Verhältniswahlsystem erfolgen an der Urne.10
 3 Die offene Gemeindeversammlung ist spätestens acht Tage vor ihrem Zusammen-
 
 tritt mit Bezeichnung der Verhandlungsgegenstände öffentlich auszukünden. für Abstimmungen, die an der Urne getroffen werden, bleibt die Gesetzgebung vorbehalten.
@@ -531,23 +540,24 @@ Art. 33
 Der Kanton und die Gemeinden schaffen geeignete Voraussetzungen, damit alle
 Kinder und Jugendlichen ihren Anlagen entsprechend an öffentlichen Volks-, Mittel- und Berufsschulen unterrichtet werden können.
 
-9
+10
 
 8
 
-Angenommen in der Volksabstimmung vom 24. Sept. 1989. Gewährleistungsbeschluss
-vom 14. Dez. 1990 (BBl 1990 III 1799 Art. 1 Ziff. 2 II 473).
+Angenommen in der Volksabstimmung vom 24. Sept. 1989, in Kraft seit 24. Sept. 1989.
+Gewährleistungsbeschluss vom 14. Dez. 1990 (BBl 1990 III 1799 Art. 1 Ziff. 2 II 473).
 
 131.214
 
 Uri
 
-Art. 3410
+Art. 3411
 
 Volksschulen.
 a. Schulbesuch
 
-Der Besuch der Volksschule ist unentgeltlich und mit Ausnahme der Kindergartenstufe obligatorisch.
+Der Besuch der Volkschule ist unentgeltlich und, soweit die Gesetzgebung nichts
+anderes bestimmt, obligatorisch.
 Art. 35
 
 Volksschulen.
@@ -563,7 +573,7 @@ Volksschulen.
 c. Sonderschulen
 
 Der Kanton führt oder unterstützt Sonderschulen und Heime. Er kann die Gemeinden zu angemessenen Leistungen beiziehen.
-Art. 3711
+Art. 3712
 
 Kindergärten
 
@@ -593,13 +603,13 @@ Erwachsenenbildung und Freizeitbeschäftigung
 Der Kanton und die Gemeinden können die Erwachsenenbildung und Bestrebungen
 für eine sinnvolle Freizeitgestaltung unterstützen.
 
-10
 11
+12
 
-Angenommen in der Volksabstimmung vom 2. März 1997. Gewährleistungsbeschluss
-vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
-Angenommen in der Volksabstimmung vom 2. März 1997. Gewährleistungsbeschluss
-vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
+Angenommen in der Volksabstimmung vom 23. Sept. 2012, in Kraft seit 1. Aug. 2016.
+Gewährleistungsbeschluss vom 23. Sept. 2013 (BBl 2013 7827 Art. 1 Ziff. 1 3931).
+Angenommen in der Volksabstimmung vom 2. März 1997, in Kraft seit 1. Aug. 1998.
+Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
 
 9
 
@@ -724,7 +734,7 @@ Tätigkeiten.
 11
 
 131.214
-Art. 5412
+Art. 5413
 
 Kantonsverfassungen
 
@@ -782,14 +792,14 @@ Mittelbeschaffung
 1 Der Kanton und die Gemeinden beschaffen sich die notwendigen Mittel durch
 
 a.
-12
+13
 
 12
 
 die Erhebung von Steuern, Gebühren und Beiträgen;
 
-Angenommen in der Volksabstimmung vom 2. Dez. 2001. Gewährleistungsbeschluss
-vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 2, 2002 6686).
+Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 1. Sept. 2003.
+Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 2, 2002 6686).
 
 131.214
 
@@ -1034,17 +1044,17 @@ b.
 
 dem Engeren Rat einer Korporation anzugehören;
 
-c.13 vollamtlicher Angestellter des Kantons oder einer Gemeinde zu sein;
+c.14 vollamtlicher Angestellter des Kantons oder einer Gemeinde zu sein;
 d.
 
-13
+14
 
 16
 
 als Rechtsanwalt vor einem urnerischen Gericht aufzutreten.
 
-Angenommen in der Volksabstimmung vom 21. Mai 2000. Gewährleistungsbeschluss
-vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
 
 131.214
 
@@ -1052,9 +1062,7 @@ Uri
 
 3 Vollamtlichen Angestellten des Kantons ist es untersagt, dem Landrat als Mitglied
 
-anzugehören.14
-Übergangsbestimmung
-Die durch diese Verfassung geschaffenen Unvereinbarkeiten sind auf Ende der laufenden Amtsdauer zu beheben.
+anzugehören.15
 Art. 77
 
 Verwandtenausschluss
@@ -1072,11 +1080,11 @@ Verwandte im ersten und zweiten Grad;
 c.
 
 Ehegatten von Verwandten im ersten und zweiten Grad, eingetragene Partnerinnen oder Partner von Verwandten im ersten und zweiten Grad sowie
-Personen, die mit Verwandten im ersten und zweiten Grad in dauernder Lebensgemeinschaft leben.15
+Personen, die mit Verwandten im ersten und zweiten Grad in dauernder Lebensgemeinschaft leben.16
 
 2 Diese Bestimmung gilt nicht für den Landrat.
 
-Art. 7816
+Art. 7817
 
 Ausstand
 
@@ -1099,38 +1107,39 @@ Beschlussfähigkeit
 Mitglieder anwesend sind.
 2 Vorbehalten bleiben die Bestimmungen des Gerichtsorganisationsgesetzes und die
 
-Fälle des gesetzlichen Ausstandes.17
-
-14
-15
-16
-17
-
-Angenommen in der Volksabstimmung vom 21. Mai 2000. Gewährleistungsbeschluss
-vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-Angenommen in der Volksabstimmung vom 26. Nov. 2006. Gewährleistungsbeschluss
-vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 1, 2007 7663).
-Angenommen in der Volksabstimmung vom 21. Mai 2000. Gewährleistungsbeschluss
-vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-Angenommen in der Volksabstimmung vom 17. Mai 1992. Gewährleistungsbeschluss
-vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
-
-17
-
-131.214
+Fälle des gesetzlichen Ausstandes.18
 Art. 81
-
-Kantonsverfassungen
 
 Beschlussfassung
 
 1 Sofern die Gesetzgebung nichts anderes bestimmt, bedürfen Beschlüsse zu ihrer
 
 Gültigkeit der absoluten Mehrheit der Stimmenden.
+
+15
+16
+17
+18
+
+Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+Angenommen in der Volksabstimmung vom 26. Nov. 2006, in Kraft seit 1. Jan. 2007.
+Gewährleistungsbeschluss vom 6. März 2008 (BBl 2008 2493 Art. 1 Ziff. 1, 2007 7663).
+Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
+Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+
+17
+
+131.214
+
+Kantonsverfassungen
+
 2 Die Präsidenten stimmen nicht, ausser bei Wahlen. Sie geben den Stichentscheid.
 
 Bei Wahlen entscheidet das Los.
-Art. 8218
+Art. 8219
 
 Vereidigung
 
@@ -1143,12 +1152,12 @@ Amtsdauer
 
 mann und den Landesstatthalter zwei Jahre. Für Angestellte des Kantons, die vom
 Volk gewählt werden, gilt ebenfalls die vierjährige Amtsdauer, soweit der Landrat
-nicht abweichende Bestimmungen dazu erlässt.19
+nicht abweichende Bestimmungen dazu erlässt.20
 2 Für
 
 Behörden und Angestellte der Gemeinden gilt die zweijährige Amtsdauer,
 wenn die Gemeindesatzung nichts anderes bestimmt. Diese kann für bestimmte
-Angestelltengruppen insbesondere auf die periodische Wiederwahl verzichten.20
+Angestelltengruppen insbesondere auf die periodische Wiederwahl verzichten.21
 
 3 Disziplinarmassnahmen bleiben vorbehalten.
 
@@ -1177,18 +1186,19 @@ Information der Öffentlichkeit
 
 Die Behörden unterrichten die Öffentlichkeit über wichtige Probleme, Vorhaben und
 Beschlüsse, sofern nicht entgegenstehende Interessen überwiegen.
-18
+
 19
 20
+21
 
 18
 
-Angenommen in der Volksabstimmung vom 21. Mai 2000. Gewährleistungsbeschluss
-vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-Angenommen in der Volksabstimmung vom 21. Mai 2000. Gewährleistungsbeschluss
-vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-Angenommen in der Volksabstimmung vom 21. Mai 2000. Gewährleistungsbeschluss
-vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
 
 131.214
 
@@ -1212,7 +1222,10 @@ Wahl
 1 Jede Einwohnergemeinde wählt so viele Landräte, als ihr zustehen. für Gemeinden,
 
 denen drei oder mehr Landräte zustehen, gilt das System der Verhältniswahl, für die
-übrigen das System der Mehrheitswahl. Das Nähere regelt das Gesetz.21
+übrigen das System der Mehrheitswahl. Das Nähere regelt das Gesetz.22
+Übergangsbestimmung
+Das Gesetz ist dem Volk innert zwei Jahren seit der Annahme dieser Verfassungsänderung zur Abstimmung vorzulegen. Bis zum Inkrafttreten dieses Gesetzes wird der
+Landrat nach dem System der Mehrheitswahl gewählt.
 2 Die 64 Sitze verteilen sich auf die Einwohnergemeinden nach ihrer schweizeri-
 
 schen Wohnbevölkerung gemäss jeweils neuester eidgenössischer Volkszählung. Es
@@ -1245,10 +1258,10 @@ Vizepräsidenten.
 
 teil.
 
-21
+22
 
-Angenommen in der Volksabstimmung vom 24. Sept. 1989. Gewährleistungsbeschluss
-vom 14. Dez. 1990 (BBl 1990 III 1799 Art. 1 Ziff. 2 II 473).
+Angenommen in der Volksabstimmung vom 24. Sept. 1989, in Kraft seit 24. Sept. 1989.
+Gewährleistungsbeschluss vom 14. Dez. 1990 (BBl 1990 III 1799 Art. 1 Ziff. 2 II 473).
 
 19
 
@@ -1303,15 +1316,15 @@ den Erziehungsrat, ausser dem Präsidenten;
 
 c.
 
-…22
+…23
 
 d.
 
 den Kommandanten des Urner Bataillons nach den Bundesvorschriften;
 
-e.23 die Angestellten des Kantons, soweit deren Wahl nicht dem Regierungsrat
+e.24 die Angestellten des Kantons, soweit deren Wahl nicht dem Regierungsrat
 vorbehalten ist;
-f.24 den Bankrat.
+f.25 den Bankrat.
 Art. 93
 
 Zuständigkeiten.
@@ -1320,20 +1333,20 @@ d. weitere Zuständigkeiten
 Der Landrat
 a.
 
-22
 23
 24
+25
 
 20
 
 genehmigt rechtsetzende Konkordate;
 
-Aufgehoben in der Volksabstimmung vom 21. Mai 2000. Gewährleistungsbeschluss vom
-20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-Angenommen in der Volksabstimmung vom 21. Mai 2000. Gewährleistungsbeschluss
-vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
-Angenommen in der Volksabstimmung vom 2. Dez. 2001. Gewährleistungsbeschluss
-vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 2, 2002 6686).
+Aufgehoben in der Volksabstimmung vom 21. Mai 2000, mit Wirkung seit 1. Juni 2000.
+Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+Angenommen in der Volksabstimmung vom 2. Dez. 2001, in Kraft seit 1. Sept. 2003.
+Gewährleistungsbeschluss vom 12. März 2003 (BBl 2003 2887 Art. 1 Ziff. 2, 2002 6686).
 
 131.214
 
@@ -1345,11 +1358,11 @@ genehmigt die Rechenschaftsberichte des Regierungsrates und des Obergerichtes;
 
 c.
 
-übt die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89bis und 93 Bundesverfassung25);
+übt die den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte aus (Art. 86, 89, 89bis und 93 Bundesverfassung26);
 
 d.
 
-…26
+…27
 
 e.
 
@@ -1402,15 +1415,15 @@ c. Organisation
 des Bundes und des Kantons werden Direktionen geschaffen, die im Rahmen ihrer
 Zuständigkeit selbständig entscheiden.
 
-25
-
 26
+
+27
 
 [BS 1 3; AS 1949 1511, 1977 807 2228]. Den genannten Bestimmungen entsprechen
 heute die Art. 45, 136, 140, 141, 151, 159, 160 und 165 der BV vom 18. April 1999
 (SR 101).
-Aufgehoben in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
-vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
+Aufgehoben in der Volksabstimmung vom 28. Nov. 2010, mit Wirkung seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
 
 21
 
@@ -1448,7 +1461,7 @@ e.
 Wahlen zu treffen, soweit diese Befugnisse nicht andern Organen übertragen
 sind;
 
-f.27 im Rahmen der Gesetzgebung das Kantonsbürgerrecht zu erteilen;
+f.28 im Rahmen der Gesetzgebung das Kantonsbürgerrecht zu erteilen;
 g.
 
 dem Landrat regelmässig den Voranschlag, die Staatsrechnung und den Rechenschaftsbericht über die Regierungs- und Verwaltungstätigkeit vorzulegen;
@@ -1489,12 +1502,12 @@ Der Erziehungsrat
 
 sieben Mitgliedern. Der Erziehungsdirektor amtet als Präsident.
 
-27
+28
 
 22
 
-Angenommen in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
-vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
+Angenommen in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
 
 131.214
 
@@ -1517,7 +1530,7 @@ cher Aufgaben betraut werden, sofern die Mitwirkungsrechte und der Rechtsschutz
 der Bürger sowie die Aufsicht durch den Regierungsrat sichergestellt sind.
 
 3. Unterabschnitt: Die richterlichen Behörden
-Art. 10228
+Art. 10229
 
 Grundsatz
 
@@ -1533,7 +1546,7 @@ Uri.
 3 Die Verwaltungsbehörden erfüllen Aufgaben der Rechtsprechung soweit die Ge-
 
 setzgebung ihnen solche überträgt.
-Art. 10329
+Art. 10330
 
 Organisation, Aufgaben und Verfahren
 
@@ -1542,17 +1555,17 @@ Organisation, Aufgaben und Verfahren
 Behörden. Es kann für einzelne Gerichte Abteilungen und Kommissionen vorsehen.
 2 Soweit die Gesetzgebung nichts anderes vorsieht, sind die Zuständigkeiten und
 
-Verfahren in einer Verordnung zu regeln.30
-Art. 10431
+Verfahren in einer Verordnung zu regeln.31
+Art. 10432
 
 Zivilgerichtsbarkeit
 
 1 Die Zivilgerichtsbarkeit wird ausgeübt durch:
 
-28
 29
 30
 31
+32
 
 a.
 
@@ -1562,14 +1575,14 @@ b.
 
 die Landgerichtspräsidien Uri und Ursern;
 
-Angenommen in der Volksabstimmung vom 17. Mai 1992. Gewährleistungsbeschluss
-vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
-Angenommen in der Volksabstimmung vom 17. Mai 1992. Gewährleistungsbeschluss
-vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
-Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
-vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
-Angenommen in der Volksabstimmung vom 17. Mai 1992. Gewährleistungsbeschluss
-vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
+Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
+Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
+Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
+Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
 
 23
 
@@ -1583,14 +1596,14 @@ die Landgerichte Uri und Ursern;
 
 d.
 
-das Obergericht.32
+das Obergericht.33
 
 2 Die Gesetzgebung kann bestimmte Zivilstreitigkeiten besonderen Organen zuwei-
 
 sen.
-3 …33
+3 …34
 
-Art. 10534
+Art. 10535
 
 Strafgerichtsbarkeit
 
@@ -1614,7 +1627,7 @@ die Landgerichte Uri und Ursern;
 
 e.
 
-das Obergericht.35
+das Obergericht.36
 
 2 Organe der Jugendstrafrechtspflege sind:
 
@@ -1634,17 +1647,17 @@ die Jugendgerichtskommission des Obergerichts.
 
 stellen ermächtigen, geringfügige Bussen auszufällen. Der Weiterzug an ein Gericht
 bleibt gewährleistet.
-Art. 105a36
+Art. 105a37
 
 Verwaltungsgerichtsbarkeit
 
 Die Verwaltungsgerichtsbarkeit wird ausgeübt durch:
 
-32
 33
 34
 35
 36
+37
 
 24
 
@@ -1656,16 +1669,16 @@ b.
 
 weitere Behörden und Organe, denen die Gesetzgebung Aufgaben der Verwaltungsrechtsprechung überträgt.
 
-Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
-vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
-Aufgehoben in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
-vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
-Angenommen in der Volksabstimmung vom 17. Mai 1992. Gewährleistungsbeschluss
-vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
-Angenommen in der Volksabstimmung vom 26. Sept. 2010. Gewährleistungsbeschluss
-vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
-Angenommen in der Volksabstimmung vom 17. Mai 1992. Gewährleistungsbeschluss
-vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
+Aufgehoben in der Volksabstimmung vom 26. Sept. 2010, mit Wirkung seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
+Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
+Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
+Angenommen in der Volksabstimmung vom 26. Sept. 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 29. Sept. 2011 (BBl 2011 7619 Art. 1 Ziff. 2 4467).
+Angenommen in der Volksabstimmung vom 17. Mai 1992, in Kraft seit 1. Juni 1995.
+Gewährleistungsbeschluss vom 14. Dez. 1993 (BBl 1993 IV 599 Art. 1 Ziff. 2 II 180).
 
 131.214
 
@@ -1681,7 +1694,7 @@ Selbständigkeit
 
 selber zu organisieren, ihre Behörden und Angestellten zu wählen, ihre Aufgaben
 nach eigenem Ermessen zu erfüllen und ihre öffentlichen Sachen selbständig zu
-verwalten.37
+verwalten.38
 2 Der Regierungsrat übt die Aufsicht über die Gemeinden aus.
 
 Art. 107
@@ -1727,10 +1740,10 @@ berechtigten an.
 
 chenrat und jede Ortsbürgergemeinde einen Ortsbürgerrat zu wählen. Für besondere
 
-37
+38
 
-Angenommen in der Volksabstimmung vom 21. Mai 2000. Gewährleistungsbeschluss
-vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
+Angenommen in der Volksabstimmung vom 21. Mai 2000, in Kraft seit 1. Jan. 2001.
+Gewährleistungsbeschluss vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
 
 25
 
@@ -1739,7 +1752,7 @@ vom 20. März 2001 (BBl 2001 1374 Art. 1 Ziff. 2, 2000 5255).
 Kantonsverfassungen
 
 Aufgaben können weitere Behörden, insbesondere ein Schulrat und ein Sozialrat,
-gewählt werden.38
+gewählt werden.39
 3 Die Organisation der Korporationsbürgergemeinden richtet sich nach dem Recht
 
 der Korporationen.
@@ -1772,9 +1785,9 @@ die Abgaben der Gemeinde festzulegen;
 
 d.
 
-…39
+…40
 
-e.40 die Landräte, den Gemeinderat, den Schulrat und den Sozialrat und, sofern
+e.41 die Landräte, den Gemeinderat, den Schulrat und den Sozialrat und, sofern
 keine Kirchgemeinde besteht, den Ortspfarrer zu wählen;
 f.
 
@@ -1795,23 +1808,23 @@ Gemeinderat
 
 1 Der Gemeinderat besteht aus dem Präsidenten, dem Vizepräsidenten, dem Ver-
 
-walter, der Sozialvorsteherin oder dem Sozialvorsteher und einem bis drei Mitgliedern.41
+walter, der Sozialvorsteherin oder dem Sozialvorsteher und einem bis drei Mitgliedern.42
 
-38
 39
 40
 41
+42
 
 26
 
-Angenommen in der Volksabstimmung vom 28. Sept. 1997. Gewährleistungsbeschluss
-vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
-Aufgehoben in der Volksabstimmung vom 28. Nov. 2010. Gewährleistungsbeschluss
-vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
-Angenommen in der Volksabstimmung vom 28. Sept. 1997. Gewährleistungsbeschluss
-vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
-Angenommen in der Volksabstimmung vom 28. Sept. 1997. Gewährleistungsbeschluss
-vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
+Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 1. Jan. 1998.
+Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
+Aufgehoben in der Volksabstimmung vom 28. Nov. 2010, in Kraft seit 1. Jan. 2011.
+Gewährleistungsbeschluss vom 6. März 2012 (BBl 2012 3861 Art. 1 Ziff. 1, 2011 8041).
+Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 1. Jan. 1998.
+Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
+Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 1. Jan. 1998.
+Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
 
 131.214
 
@@ -1868,7 +1881,7 @@ d.
 
 die Geschäfte der Gemeindeversammlung über das Schulwesen vorzubereiten.
 
-Art. 11342
+Art. 11343
 
 Sozialrat
 
@@ -1877,7 +1890,7 @@ Sozialrat
 und zwei bis vier Mitgliedern.
 2 Er hat namentlich
 
-42
+43
 
 a.
 
@@ -1896,8 +1909,8 @@ d.
 
 die Geschäfte der Gemeindeversammlung über die Sozialhilfe vorzubereiten.
 
-Angenommen in der Volksabstimmung vom 28. Sept. 1997. Gewährleistungsbeschluss
-vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
+Angenommen in der Volksabstimmung vom 28. Sept. 1997, in Kraft seit 1. Jan. 1998.
+Gewährleistungsbeschluss vom 3. Dez. 1998 (BBl 1999 219 Art. 1 Ziff. 1, 1998 3945).
 
 27
 
@@ -1994,7 +2007,7 @@ Art. 122
 
 Aufhebung bisherigen Rechts
 
-Die Verfassung des Kantons Uri vom 6. Mai 188843 wird aufgehoben.
+Die Verfassung des Kantons Uri vom 6. Mai 188844 wird aufgehoben.
 Art. 123
 
 Inkrafttreten
@@ -2022,7 +2035,7 @@ Amtsdauer, längstens bis zum 31. Dezember 1988, im Amt.
 2 Bestehende Behörden, die sich nicht mehr auf eine Verfassungsgrundlage stützen
 
 können, werden auf das Ende der laufenden Amtsdauer aufgelöst.
-43
+44
 
 [AB 1888 nach 108]
 
@@ -2031,22 +2044,6 @@ können, werden auf das Ende der laufenden Amtsdauer aufgelöst.
 131.214
 
 Kantonsverfassungen
-
-Übergangsbestimmung zu den revidierten Artikeln 30 Absatz 2
-und 88 Absatz 144
-Das Gesetz ist dem Volk innert zwei Jahren seit der Annahme dieser Verfassungsänderung zur Abstimmung vorzulegen. Bis zum Inkrafttreten dieses Gesetzes wird der
-Landrat nach dem System der Mehrheitswahl gewählt.
-
-44
-
-30
-
-Angenommen in der Volksabstimmung vom 24. Sept. 1989. Gewährleistungsbeschluss
-vom 14. Dez. 1990 (BBl 1990 III 1799 Art. 1 Ziff. 2 II 473).
-
-131.214
-
-Uri
 
 Sachregister
 Die Zahlen verweisen auf die Artikel und Artikelteile der Verfassung
@@ -2095,6 +2092,8 @@ Bürgerrecht
 Einwohnergemeinde
 – Aufgaben 1071
 – Begriff 641a
+
+30
 
 – Gemeinderat 111
 – Gemeindeversammlung 110
@@ -2145,9 +2144,8 @@ Gerichte
 – Obergericht s. Obergericht
 – Öffentlichkeit der Verhandlungen 79
 
-31
+Uri
 
-131.214
 – Organisation 103
 – Sitze 632
 – Strafgerichtsbarkeit 105
@@ -2201,9 +2199,7 @@ Konkordate
 972d
 – Genehmigung durch den Landrat 93a
 
-32
-
-Kantonsverfassungen
+131.214
 
 Korporationen
 – Rechtsnatur 72
@@ -2257,8 +2253,9 @@ Ortsbürgergemeinde
 – Aufgaben 1073
 – Ausscheidung 69
 
-Uri
+31
 
+131.214
 – Begriff 641c
 – Gemeindeversammlung 116
 – Organisation 1082
@@ -2309,7 +2306,9 @@ s. auch Gesundheitswesen
 Staatsanwaltschaft 1051a
 Staatshaftung 4
 
-131.214
+32
+
+Kantonsverfassungen
 
 Staatsrechnung
 – Abnahme durch den Landrat 91c
@@ -2363,13 +2362,11 @@ Volksinitiative (Volksbegehren)
 – Form und Verfahren 28
 – in der Gemeinde 29
 
-33
-
-131.214
+Uri
 
 Volksschulen
 – Grundsätze in Gesetzen 43
-– Schulbesuch 34
+– obligatorischer Schulbesuch 34
 – Sonderschulen 36
 – Trägerschaft, Aufsicht 35
 Volkswahlen s. Wahlen
@@ -2379,9 +2376,7 @@ Voranschlag (Budget)
 Vormundschaftswesen s. Sozialhilfe
 Wählbarkeit 17–19
 
-34
-
-Kantonsverfassungen
+131.214
 
 Wahlen
 – Abstimmungsordnung 30
@@ -2397,3 +2392,11 @@ Wirtschaft
 s. auch Kantonalbank. Regalrechte
 Zusammenarbeit bei der Erfüllung
 öffentlicher Aufgaben 31
+
+33
+
+131.214
+
+34
+
+Kantonsverfassungen
