@@ -1,304 +1,204 @@
 ---
 jurisdiction: "UR"
 number: "70.1611"
-title: "WIRTSCHAFTSFÖRDERUNGSGESETZ"
+title: "Wirtschaftsförderungsgesetz"
 lang: "de"
-version: "1998-11-29"
-source: "https://www.lexfind.ch/tolv/89905/de"
+version: "2013-09-23"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/70.1611/versions/1022/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18127"
-format: "pdf"
+format: "lexwork"
 ---
 
 70.1611
-WIRTSCHAFTSFÖRDERUNGSGESETZ (WFG)
-(vom 29. November 1998 1 ; Stand am 1. Januar 2007)
+
+Wirtschaftsförderungsgesetz
+
+(WFG)
+
+Vom 29.11.1998 (Stand 23.09.2013)
 
 Das Volk des Kantons Uri,
-gestützt auf Artikel 51, 52, 53 und 90 Absatz 1 der Kantonsverfassung 2 sowie auf die Bundesgesetzgebung zur Förderung der Gesamtwirtschaft im
-Berggebiet 3 ,
+
+gestützt auf Artikel 51, 52, 53 und 90 Absatz 1 der Kantonsverfassung (RB 1.1101) sowie auf die Bundesgesetzgebung zur Förderung der Gesamtwirtschaft im Berggebiet (SR 901.1, SR 901.2, SR 901.3, SR 935.12),
+
 beschliesst:
-1. Kapitel:
 
-ZIEL UND GRUNDSÄTZE
+# 1 Ziel und Grundsätze
 
-Artikel 1
+###### Artikel 1 Ziel
 
-Ziel
+<sup>1</sup> Dieses Gesetz bezweckt, die Wirtschaftskraft und die Wettbewerbsfähigkeit im Kanton zu erhalten, zu entwickeln und zu unterstützen, um so eine ausgeglichene Wirtschaftsentwicklung und eine strukturell und regional ausgewogene Wirtschaft zu erzielen sowie Arbeitsplätze zu erhalten, zu sichern und neue zu schaffen.
 
-Dieses Gesetz bezweckt, die Wirtschaftskraft und die Wettbewerbsfähigkeit
-im Kanton zu erhalten, zu entwickeln und zu unterstützen, um so eine ausgeglichene Wirtschaftsentwicklung und eine strukturell und regional ausgewogene Wirtschaft zu erzielen sowie Arbeitsplätze zu erhalten, zu sichern
-und neue zu schaffen.
-Artikel 2
+###### Artikel 2 Grundsätze
 
-Grundsätze
+<sup>1</sup> Der Kanton verfolgt die Ziele dieses Gesetzes insbesondere, indem er:
 
-1 Der Kanton verfolgt die Ziele dieses Gesetzes insbesondere, indem er
+- a) sich für gute Rahmenbedingungen für die urnerische Wirtschaft einsetzt
+- b) die Innovation, die Öffnung nach aussen sowie strukturelle Verbesserungen unterstützt
+- c) die Zusammenarbeit mit dem Bund und den anderen Kantonen fördert
 
-a) sich für gute Rahmenbedingungen für die urnerische Wirtschaft einsetzt;
-b) die Innovation, die Öffnung nach aussen sowie strukturelle Verbesserungen unterstützt;
-c) die Zusammenarbeit mit dem Bund und den anderen Kantonen fördert.
-2 Er stellt die Eigenverantwortung der Unternehmungen in den Vordergrund.
+<sup>2</sup> Er stellt die Eigenverantwortung der Unternehmungen in den Vordergrund.
 
-___________
-1
-2
-3
+# 2 Massnahmen
 
-AB vom 23. Oktober 1998
-RB 1.1101
-SR 901.1; 901.2; 901.3; 935.12
+## 2.1 Allgemeine Massnahmen
 
-1
+###### Artikel 3 Rahmenbedingungen
 
-70.1611
-2. Kapitel:
+<sup>1</sup> Der Kanton und die Gemeinden berücksichtigen bei ihrer Gesetzgebungs- und Verwaltungstätigkeit die Ziele dieses Gesetzes.
 
-MASSNAHMEN
+<sup>2</sup> Sie sorgen für gute Rahmenbedingungen insbesondere im Bereich der Aus- und Weiterbildung, der Steuern, des Verkehrs, der Erschliessung, der Telekommunikation und der Raumplanung.
 
-1. Abschnitt:
+###### Artikel 4 Förderung der Regionen
 
-Allgemeine Massnahmen
+<sup>1</sup> Der Kanton fördert die wirtschaftliche Entwicklung der Regionen gemäss den Zielen des Entwicklungskonzepts (SR 901.1).
 
-Artikel 3
+<sup>2</sup> Er führt die Bundesmassnahmen zur regionalen Wirtschaftsförderung, namentlich zur Förderung der Gesamtwirtschaft im Berggebiet, durch.
 
-Rahmenbedingungen
+<sup>3</sup> Der Kanton unterstützt die Bundesmassnahmen durch finanzielle Leistungen, soweit die Gesetzgebung des Bundes ihre Leistungen davon abhängig macht. Er kann Bedingungen und Auflagen verfügen.
 
-1 Der Kanton und die Gemeinden berücksichtigen bei ihrer Gesetzgebungs-
+###### Artikel 5 Zusammenarbeit mit Dritten
 
-und Verwaltungstätigkeit die Ziele dieses Gesetzes.
-sorgen für gute Rahmenbedingungen insbesondere im Bereich der
-Aus- und Weiterbildung, der Steuern, des Verkehrs, der Erschliessung, der
-Telekommunikation und der Raumplanung.
+<sup>1</sup> Der Kanton kann mit Dritten zusammenarbeiten oder diese unterstützen oder beauftragen, um die Ziele dieses Gesetzes zu erreichen.
 
-2 Sie
+<sup>2</sup> Finanzielle Leistungen dürfen nur aufgrund einer Vereinbarung gewährt werden, die das Ziel und die Aktivitäten sowie die finanziellen Leistungen des Kantons festlegt.
 
-Artikel 4
+###### Artikel 6 Kontaktstelle
 
-Förderung der Regionen
+<sup>1</sup> Der Kanton führt eine Kontaktstelle für Anliegen der Wirtschaft.
 
-1 Der Kanton fördert die wirtschaftliche Entwicklung der Regionen gemäss
+<sup>2</sup> Sie hat namentlich:
 
-den Zielen des Entwicklungskonzepts 4 .
-2 Er führt die Bundesmassnahmen zur regionalen Wirtschaftsförderung,
-namentlich zur Förderung der Gesamtwirtschaft im Berggebiet, durch.
-3 Der Kanton unterstützt die Bundesmassnahmen durch finanzielle Leistungen, soweit die Gesetzgebung des Bundes ihre Leistungen davon abhängig
-macht. Er kann Bedingungen und Auflagen verfügen.
-Artikel 5
+- a) den Kontakt zwischen der Wirtschaft und der Verwaltung zu fördern
+- b) die erforderlichen Verfahren einzuleiten, zu koordinieren und möglichst zu beschleunigen
+- c) neue Unternehmen bei der Standortwahl aktiv zu unterstützen
+- d) die Zusammenarbeit und den Erfahrungsaustausch zu fördern
 
-Zusammenarbeit mit Dritten
+<sup>3</sup> Die Kontaktstelle hat das Recht, von anderen kantonalen Stellen Auskünfte über hängige Verwaltungsverfahren einzuholen.
 
-1 Der Kanton kann mit Dritten zusammenarbeiten oder diese unterstützen
+## 2.2 Massnahmen zu Gunsten einzelner Unternehmen
 
-oder beauftragen, um die Ziele dieses Gesetzes zu erreichen.
-Leistungen dürfen nur aufgrund einer Vereinbarung gewährt
-werden, die das Ziel und die Aktivitäten sowie die finanziellen Leistungen
-des Kantons festlegt.
+###### Artikel 7 Finanzielle Leistungen: Grundsatz
 
-2 Finanzielle
+<sup>1</sup> Der Kanton kann finanzielle Beiträge gewähren, um Vorhaben zu unterstützen, die neue Ausbildungs- und Arbeitsplätze schaffen oder bestehende langfristig erhalten können und die auf Innovation oder Diversifikation ausgerichtet sind.
 
-Artikel 6
+<sup>2</sup> Innovativ sind insbesondere Vorhaben, die:
 
-Kontaktstelle
+- a) bestehende Produktions- und Managementmethoden modernisieren
+- b) Produkte und Dienstleistungen entwickeln und verbessern
+- c) neuartige Lösungen anbieten für Produktionsprozesse oder für den Marktzutritt oder
+- d) auf strukturelle Reformen ausgerichtet sind
 
-1 Der Kanton führt eine Kontaktstelle für Anliegen der Wirtschaft.
-2 Sie hat namentlich
+<sup>3</sup> Solche Beiträge können sowohl für Vorhaben von bestehenden Unternehmen im Kanton Uri als auch für die Ansiedlung oder Gründung neuer Unternehmen gewährt werden.
 
-a) den Kontakt zwischen der Wirtschaft und der Verwaltung zu fördern;
-b) die erforderlichen Verfahren einzuleiten, zu koordinieren und möglichst
-zu beschleunigen;
-c) neue Unternehmen bei der Standortwahl aktiv zu unterstützen;
-d) die Zusammenarbeit und den Erfahrungsaustausch zu fördern.
-3 Die Kontaktstelle hat das Recht, von anderen kantonalen Stellen Auskünfte über hängige Verwaltungsverfahren einzuholen.
-___________
-4
+<sup>4</sup> Beiträge sind ausgeschlossen für:
 
-SR 901.1
+- a) eine unerwünschte Strukturerhaltung
+- b) reine Sitzverlegungen innerhalb der Schweiz
+- c) Sanierungen und Nachholinvestitionen
+- d) Investitionen zur Erfüllung gesetzlicher Auflagen
 
-2
+###### Artikel 8 Finanzielle Leistungen: Beitragsart und Beitragshöhe
 
-70.1611
-2. Abschnitt:
+<sup>1</sup> Die finanziellen Beiträge können à fonds perdu-Beiträge, Darlehen, Zinsvergünstigungen, Bürgschaften, Vermittlung von Grundstücken oder Betriebsstätten zu Vorzugsbedingungen, befristete Steuererleichterungen nach den Vorschriften der Steuergesetzgebung, Risikokapitalfinanzierungen, Beteiligung an einer Risikokapitalgesellschaft oder andere geldwerte Leistungen sein.
 
-Massnahmen zu Gunsten einzelner Unternehmen
+<sup>2</sup> Die Höhe der finanziellen Beiträge und deren Art richten sich nach der Bedeutung des Vorhabens für die Wirtschaft des Kantons.
 
-Artikel 7
+###### Artikel 9 Finanzielle Leistungen: Bedingungen, Auflagen und Kriterien
 
-Finanzielle Leistungen
-a) Grundsatz
+<sup>1</sup> Unterstützt werden nur Vorhaben, die erfolgversprechend und den Zielen dieses Gesetzes förderlich sind.
 
-1 Der Kanton kann finanzielle Beiträge gewähren, um Vorhaben zu unter-
+<sup>2</sup> Finanzielle Beiträge sind in der Regel zu befristen. Sie müssen mit Bedingungen und Auflagen verbunden oder mit einer Vereinbarung gekoppelt werden. Namentlich können sie von Eigenleistungen der Unternehmung oder von Beiträgen Dritter abhängig gemacht werden.
 
-stützen, die neue Ausbildungs- und Arbeitsplätze schaffen oder bestehende
-langfristig erhalten können und die auf Innovation oder Diversifikation ausgerichtet sind.
-2 Innovativ sind insbesondere Vorhaben, die
-a) bestehende Produktions- und Managementmethoden modernisieren;
-b) Produkte und Dienstleistungen entwickeln und verbessern;
-c) neuartige Lösungen anbieten für Produktionsprozesse oder für den
-Marktzutritt; oder
-d) auf strukturelle Reformen ausgerichtet sind.
-3 Solche Beiträge können sowohl für Vorhaben von bestehenden Unternehmen im Kanton Uri als auch für die Ansiedlung oder Gründung neuer
-Unternehmen gewährt werden.
-4 Beiträge sind ausgeschlossen für:
-a) eine unerwünschte Strukturerhaltung;
-b) reine Sitzverlegungen innerhalb der Schweiz;
-c) Sanierungen und Nachholinvestitionen;
-d) Investitionen zur Erfüllung gesetzlicher Auflagen.
-Artikel 8
+<sup>3</sup> Im Rahmen des Gesetzes erlässt der Regierungsrat Kriterien, die unterstützungswürdige Vorhaben auszeichnen.
 
-b) Beitragsart und Beitragshöhe
+###### Artikel 10 Grundstücke
 
-1 Die finanziellen Beiträge können à fonds perdu-Beiträge, Darlehen, Zins-
+<sup>1</sup> Der Kanton kann Grundstücke und Betriebsstätten für die Weiterentwicklung bestehender sowie für die Ansiedlung neuer Unternehmen erwerben, vermitteln, veräussern oder in einer anderen Rechtsform zur Verfügung stellen.
 
-vergünstigungen, Bürgschaften, Vermittlung von Grundstücken oder Betriebsstätten zu Vorzugsbedingungen, befristete Steuererleichterungen nach
-den Vorschriften der Steuergesetzgebung, Risikokapitalfinanzierungen, Beteiligung an einer Risikokapitalgesellschaft oder andere geldwerte Leistungen sein.
-2 Die Höhe der finanziellen Beiträge und deren Art richten sich nach der
-Bedeutung des Vorhabens für die Wirtschaft des Kantons.
-Artikel 9
+<sup>2</sup> Kantonseigene Grundstücke im Finanzvermögen kann er für die Ziele der Wirtschaftsförderung einsetzen.
 
-c) Bedingungen, Auflagen und Kriterien
+## 2.3 Empfänger oder Empfängerin
 
-1 Unterstützt werden nur Vorhaben, die erfolgversprechend und den Zielen
+###### Artikel 11 Rechtsanspruch
 
-dieses Gesetzes förderlich sind.
-2 Finanzielle Beiträge sind in der Regel zu befristen. Sie müssen mit Bedin-
+<sup>1</sup> Niemand hat einen Rechtsanspruch auf Leistungen nach diesem Gesetz.
 
-gungen und Auflagen verbunden oder mit einer Vereinbarung gekoppelt
-werden. Namentlich können sie von Eigenleistungen der Unternehmung
-oder von Beiträgen Dritter abhängig gemacht werden.
-3
+###### Artikel 12 Auskunftspflicht, Sanktionen
 
-70.1611
-3 Im Rahmen des Gesetzes erlässt der Regierungsrat Kriterien, die unter-
+<sup>1</sup> Wer um Hilfe nach diesem Gesetz ersucht, muss der zuständigen Behörde alle Auskünfte, die im Zusammenhang mit dem Vorhaben stehen, wahr, klar und vollständig erteilen.
 
-stützungswürdige Vorhaben auszeichnen.
-Artikel 10
+<sup>2</sup> Wer die Auskunftspflicht verletzt, verliert die zugesicherte Hilfe. Bereits geleistete Unterstützungsbeiträge sind, je nach den Umständen, ganz oder teilweise zurückzuerstatten.
 
-Grundstücke
+# 3 Finanzielle Bestimmungen
 
-1 Der Kanton kann Grundstücke und Betriebsstätten für die Weiterentwick-
+###### Artikel 13 Wirtschaftsförderungsfonds
 
-lung bestehender sowie für die Ansiedlung neuer Unternehmen erwerben,
-vermitteln, veräussern oder in einer anderen Rechtsform zur Verfügung stellen.
-2 Kantonseigene Grundstücke im Finanzvermögen kann er für die Ziele der
-Wirtschaftsförderung einsetzen.
-3. Abschnitt:
+<sup>1</sup> Um finanzielle Leistungen nach diesem Gesetz zeit- und fallgerecht zu erbringen, äufnet der Kanton einen Wirtschaftsförderungsfonds.
 
-Empfänger oder Empfängerin
+<sup>2</sup> Die Ausgabenbefugnis des Volkes zur Äufnung dieses Fonds wird dem Landrat übertragen. Dieser bestimmt im Rahmen des Voranschlages die jährlichen Zuwendungen an den Wirtschaftsförderungsfonds.
 
-Artikel 11
+###### Artikel 14 Ausgabenbefugnis
 
-Rechtsanspruch
+<sup>1</sup> Finanzielle Leistungen, die der Kanton einzelnen Unternehmen oder Dritten nach diesem Gesetz erbringt, gehen grundsätzlich zulasten des Wirtschaftsförderungsfonds. Der Regierungsrat verfügt über den Fonds.
 
-Niemand hat einen Rechtsanspruch auf Leistungen nach diesem Gesetz.
-Artikel 12
+<sup>2</sup> Beiträge, die der Kanton leistet, um Bundeshilfen zur Förderung der Gesamtwirtschaft im Berggebiet auszulösen, beschliesst der Regierungsrat bis zu einer Höhe von 1'000'000 Franken (à fonds perdu) oder 5'000'000 Franken (Darlehen). Höhere Beiträge fallen in den Kompetenzbereich des Landrats. Sie werden dem ordentlichen Staatshaushalt belastet. \*
 
-Auskunftspflicht, Sanktionen
+<sup>3</sup> Weitere finanzielle Förderungsmassnahmen richten sich nach den ordentlichen Finanzkompetenzen der Kantonsverfassung.
 
-1 Wer um Hilfe nach diesem Gesetz ersucht, muss der zuständigen Behör-
+# 4 Organisation und Zuständigkeit
 
-de alle Auskünfte, die im Zusammenhang mit dem Vorhaben stehen, wahr,
-klar und vollständig erteilen.
-2 Wer die Auskunftspflicht verletzt, verliert die zugesicherte Hilfe. Bereits
-geleistete Unterstützungsbeiträge sind, je nach den Umständen, ganz oder
-teilweise zurückzuerstatten.
-3. Kapitel:
+###### Artikel 15 Regierungsrat
 
-FINANZIELLE BESTIMMUNGEN
+<sup>1</sup> Der Regierungsrat erfüllt die Aufgaben, die dieses Gesetz ihm überträgt. Er kann seine Befugnisse ganz oder teilweise der zuständigen Direktion[^1] übertragen, unter Wahrung seines Aufsichtsrechts.
 
-Artikel 13
+<sup>2</sup> Der Regierungsrat führt eine Erfolgskontrolle über die Massnahmen zu Gunsten einzelner Unternehmen und erstattet dem Landrat darüber periodisch Bericht.
 
-Wirtschaftsförderungsfonds
+<sup>3</sup> Der Regierungsrat erarbeitet das Entwicklungskonzept. Er passt es in regelmässigen Abständen den veränderten Verhältnissen an.
 
-1 Um
+###### Artikel 16 Zuständige Direktion[^2]
 
-finanzielle Leistungen nach diesem Gesetz zeit- und fallgerecht zu
-erbringen, äufnet der Kanton einen Wirtschaftsförderungsfonds.
-2 Die Ausgabenbefugnis des Volkes zur Äufnung dieses Fonds wird dem
-Landrat übertragen. Dieser bestimmt im Rahmen des Voranschlages die
-jährlichen Zuwendungen an den Wirtschaftsförderungsfonds.
-Artikel 14
+<sup>1</sup> Die zuständige Direktion[^3] vollzieht dieses Gesetz, soweit es nicht ausdrücklich eine andere Instanz als zuständig erklärt.
 
-Ausgabenbefugnis
+<sup>2</sup> Insbesondere:
 
-1 Finanzielle Leistungen, die der Kanton einzelnen Unternehmen oder Drit-
+- a) nimmt sie die Standortpromotion des Kantons Uri wahr
+- b) betreibt sie die Kontaktstelle
+- c) erarbeitet und vollzieht sie Massnahmen zu Gunsten einzelner Unternehmen
+- d) vollzieht sie die Bundesmassnahmen zur regionalen Wirtschaftsförderung, namentlich zur Förderung der Gesamtwirtschaft im Berggebiet
 
-ten nach diesem Gesetz erbringt, gehen grundsätzlich zulasten des Wirtschaftsförderungsfonds. Der Regierungsrat verfügt über den Fonds.
-2 Beiträge, die der Kanton leistet, um Bundeshilfen zur Förderung der Gesamtwirtschaft im Berggebiet auszulösen, beschliesst der Regierungsrat.
-Sie werden dem ordentlichen Staatshaushalt belastet.
-4
+# 5 Schlussbestimmungen
 
-70.1611
-3 Weitere finanzielle Förderungsmassnahmen richten sich nach den ordent-
+###### Artikel 17 Aufhebung bisherigen Rechts
 
-lichen Finanzkompetenzen der Kantonsverfassung.
-4. Kapitel:
+<sup>1</sup> Es werden aufgehoben:
 
-ORGANISATION UND ZUSTÄNDIGKEIT
+- a) das Gesetz über die Förderung der urnerischen Volkswirtschaft vom 28. September 1980
+- b) das Reglement über den Wirtschaftsförderungsfonds vom 28. November 1983
 
-Artikel 15
+###### Artikel 18 Inkrafttreten
 
-Regierungsrat
+<sup>1</sup> Dieses Gesetz unterliegt der Volksabstimmung.
 
-1 Der Regierungsrat erfüllt die Aufgaben, die dieses Gesetz ihm überträgt.
+<sup>2</sup> Es tritt mit der Annahme durch das Volk in Kraft[^4].
 
-Er kann seine Befugnisse ganz oder teilweise der zuständigen Direktion 5
-übertragen, unter Wahrung seines Aufsichtsrechts.
-2 Der Regierungsrat führt eine Erfolgskontrolle über die Massnahmen zu
-Gunsten einzelner Unternehmen und erstattet dem Landrat darüber periodisch Bericht.
-3 Der Regierungsrat erarbeitet das Entwicklungskonzept. Er passt es in regelmässigen Abständen den veränderten Verhältnissen an.
-Artikel 16
+AB 23.10.1998
 
-Zuständige Direktion 6
+# Änderungstabelle - Nach Beschluss
 
-zuständige Direktion 7 vollzieht dieses Gesetz, soweit es nicht ausdrücklich eine andere Instanz als zuständig erklärt.
-2 Insbesondere
-a) nimmt sie die Standortpromotion des Kantons Uri wahr;
-b) betreibt sie die Kontaktstelle;
-c) erarbeitet und vollzieht sie Massnahmen zu Gunsten einzelner Unternehmen;
-d) vollzieht sie die Bundesmassnahmen zur regionalen Wirtschaftsförderung, namentlich zur Förderung der Gesamtwirtschaft im Berggebiet.
-1 Die
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 29.11.1998 | 29.11.1998 | Erlass | Erstfassung | AB 23.10.1998 |
+| 22.09.2013 | 23.09.2013 | Artikel 14 Abs. 2 | geändert | AB 01.03.2013 |
 
-5. Kapitel:
+# Änderungstabelle - Nach Artikel
 
-SCHLUSSBESTIMMUNGEN
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 29.11.1998 | 29.11.1998 | Erstfassung | AB 23.10.1998 |
+| Artikel 14 Abs. 2 | 22.09.2013 | 23.09.2013 | geändert | AB 01.03.2013 |
 
-Artikel 17
-
-Aufhebung bisherigen Rechts
-
-Es werden aufgehoben:
-a) das Gesetz über die Förderung der urnerischen Volkswirtschaft vom
-28. September 1980 8 ;
-b) das Reglement über den Wirtschaftsförderungsfonds vom 28 November
-1983.
-___________
-5
-
-Volkswirtschaftsdirektion, siehe Organisationsreglement (RB 2.3322).
-Volkswirtschaftsdirektion, siehe Organisationsreglement (RB 2.3322).
-7
-Volkswirtschaftsdirektion, siehe Organisationsreglement (RB 2.3322).
-8
-RB 70.1611
-6
-
-5
-
-70.1611
-Artikel 18
-
-Inkrafttreten
-
-1 Dieses Gesetz unterliegt der Volksabstimmung.
-2 Es tritt mit der Annahme durch das Volk in Kraft 9 .
-
-Im Namen des Volkes
-Der Landammann: Peter Mattli
-Der Kanzleidirektor: Dr. Peter Huber
-
-___________
-9
-
-Angenommen an der VA vom 29. November 1998.
-
-6
+[^1]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^2]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^3]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
+[^4]: Angenommen an der VA vom 29. November 1998.
