@@ -4,8 +4,8 @@ sr: "916.443.102"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/609"
 title: "Ordinanza dell'UFV del 12 settembre 2013 che istituisce provvedimenti per evitare l'introduzione dell'influenza aviaria dall'Italia"
 lang: "it"
-version: "2013-09-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/609/20130913/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-609-20130913-it-pdf-a.pdf"
+version: "2013-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/609/20130925/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-609-20130925-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordinanza dell’UFV
 che istituisce provvedimenti per evitare l’introduzione
 dell’influenza aviaria dall’Italia
-del l2 settembre 2013 (Stato 13 settembre 2013)
+del l2 settembre 2013 (Stato 25 settembre 2013)
 
 L’Ufficio federale di veterinaria (UFV),
 visto l’articolo 24 capoverso 3 lettera a della legge del 1° luglio 19661
@@ -36,24 +36,24 @@ Art. 2
 Importazione di carni di pollame non trattate termicamente
 
 L’importazione di carni di pollame non trattate termicamente provenienti dalle aree
-dell’Italia elencate nell’allegato 1 è vietata.
+dell’Italia definite3 nell’allegato 1 è vietata.
 Art. 3
 
 Importazione di uova da tavola
 
-1 L’importazione di uova da tavola provenienti dalle aree dell’Italia elencate negli
+1 L’importazione di uova da tavola provenienti dalle aree dell’Italia definite negli
 
 allegati 1 e 2 è vietata.
 2 È fatta salva l’importazione di uova da tavola:
 
 a.
 
-provenienti dalle aree elencate nell’allegato 1, se l’importatore è in grado di
-dimostrare che sono soddisfatte le condizioni di cui all’articolo 26 paragrafo 2 della direttiva 2005/94/CE3;
+provenienti dalle aree definite nell’allegato 1, se l’importatore è in grado di
+dimostrare che sono soddisfatte le condizioni di cui all’articolo 26 paragrafo 2 della direttiva 2005/94/CE4;
 
 b.
 
-provenienti dalle aree elencate nell’allegato 2, se l’importatore è in grado di
+provenienti dalle aree definite nell’allegato 2, se l’importatore è in grado di
 dimostrare che sono soddisfatte le condizioni di cui all’articolo 30 lettera c)
 punti V e VI della direttiva 2005/94/CE.
 
@@ -63,6 +63,9 @@ RS 916.40
 2
 RS 916.443.10
 3
+Nuova espressione giusta il n. I dell’O dell’UFV del 24 set. 2013, in vigore dal 25 set.
+2013 (RU 2013 3243). Di detta modifica é tenuto conto in tutto il presente testo.
+4
 Direttiva 2005/94/CE del Consiglio, del 20 dicembre 2005, relativa a misure comunitarie
 di lotta contro lʼinfluenza aviaria e che abroga la direttiva 92/40/CEE, GU L 10 del
 14.1.2006, pag. 16.
@@ -72,19 +75,19 @@ di lotta contro lʼinfluenza aviaria e che abroga la direttiva 92/40/CEE, GU L 1
 916.443.102
 Art. 4
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
 Importazione di pollame vivo, pollastre, pulcini di un giorno e
 uova da cova
 
 1 L’importazione di pollame vivo, pollastre, pulcini di un giorno e uova da cova
 
-provenienti dalle aree dell’Italia elencate negli allegati 1, 2 e 3 è vietata.
+provenienti dalle aree dell’Italia definite negli allegati 1, 2 e 3 è vietata.
 2 È fatta salva l’importazione di:
 
 a.
 
-pulcini di un giorno provenienti dalle aree elencate nellʼallegato 3 se:
+pulcini di un giorno provenienti dalle aree definite nellʼallegato 3 se:
 1. i pulcini sono nati da uova da cova di aziende avicole ubicate al di fuori
 delle zone elencate negli allegati 1 e 2,
 2. i pulcini sono trasportati per via diretta, e
@@ -93,7 +96,7 @@ avuto alcun contatto con uova da cova o pulcini di un giorno di allevamenti avic
 
 b.
 
-uova da cova provenienti dalle aree elencate nellʼallegato 3 se:
+uova da cova provenienti dalle aree definite nellʼallegato 3 se:
 1. le uova sono trasportate per via diretta verso un incubatoio munito di
 autorizzazione d’esercizio,
 2. le uova e i relativi imballaggi sono stati disinfettati prima della spedizione, e
@@ -125,81 +128,188 @@ La presente ordinanza entra in vigore il 13 settembre 2013.
 Provvedimenti per evitare l’introduzione dell’influenza aviaria dall’Italia
 
 916.443.102
-Allegato 1
+Allegato 15
 (art. 2, 3 e 4)
 
 Zone di protezione
 Sono state definite zone di protezione le seguenti aree dell’Italia:
-1.
+Codice postale
 
-i comuni di Mordano e Bagnara di Romagna;
+Comune / parte del comune
 
-2.
+Termine ultimo
+di applicazione
 
-la parte del territorio del comune di:
-a. Imola, situata a est della strada statale 610 e a nord della strada statale 9
-(«Via Emilia»),
-b. Solarolo, situata a nord del raccordo autostradale verso Ravenna
-dell’A14,
-c. Bondeno, situata a sud della strada statale 496 e a ovest del fiume
-Panaro,
-d. Finale Emilia, situata a nord della strada statale 468, a est della strada
-provinciale 9 e a ovest del fiume Panaro.
+40027
+48010
+40026
+
+Mordano
+Bagnara di Romagna
+Parte del comune di Imola, situata a est della
+strada statale 610 e a nord della strada statale 9
+(«Via Emilia»)
+Parte del comune di Solarolo, situata a nord del
+raccordo autostradale dell’A14 verso Ravenna
+
+29.9.2013
+
+Parte del comune di Bondeno, situata a sud della
+strada statale 496 e a ovest del fiume Panaro
+Parte del comune di Finale Emilia, situata a nord della
+strada statale 468, a est della strada provinciale 9 e
+a ovest del fiume Panaro
+
+26.9.2013
+
+48027
+44012
+41034
+
+5
+
+Nuovo testo giusta il n. II dell’O dell’UFV del 24 set. 2013, in vigore dal 25 set. 2013
+(RU 2013 3243).
 
 3
 
 916.443.102
 
-Produzione, importazione, esportazione e smercio
+Produzione agricola
 
-Allegato 2
+Allegato 26
 (art. 3 e 4)
 
 Zone di sorveglianza
 Sono state definite zone di sorveglianza le seguenti aree dell’Italia:
+Codice postale
+
+Comune / parte del comune
+
+Termine ultimo
+di applicazione
+
+44011
+44022
+44020
+44027
+44020
+44020
+44015
+44039
+44123
+
+Argenta
+Comacchio
+Masi Torello
+Migliarino
+Migliaro
+Ostellato
+Portomaggiore
+Tresigallo
+Parte del comune di Ferrara, situata a est della strada
+statale 15 («Via Pomposa») e della strada provinciale
+«Via Ponte Assa»
+
+26.9.2013
+
+48010
+48014
+40023
+48017
+48010
+48018
+40026
+48022
+48024
+40059
+40027
+48020
+48027
+
+Bagnara di Romagna
+Castelbolognese
+Castelguelfo
+Conselice
+Cotignola
+Faenza
+Imola
+Lugo
+Massalombarda
+Medicina
+Mordano
+Sant’Agata sul Saterno
+Solarolo
+
+8.10.2013
+
+44012
+41034
+44043
+44047
+
+Bondeno
+Finale Emilia
+Mirabello
+Sant’Agostino
+
+5.10.2013
+
+6
 
 4
 
-1.
-
-i comuni di Argenta, Bondeno, Cento, Comacchio, Finale Emilia, Migliarino, Migliaro, Mirabello, Ostellato, Portomaggiore, Tresigallo, Castelbolognese, Castelguelfo, Conselice, Cotignola, Faenza, Imola (territorio restante
-del comune), Lugo, Massalombarda, Medicina, Sant’Agata sul Santerno,
-SantʼAgostino, Solarolo (territorio restante del comune), Masi Torello;
-
-2.
-
-la parte del territorio del comune di:
-a. Ferrara, situata a est della strada statale 15 («Via Pomposa») e della
-strada provinciale «Via Ponte Assa»,
-b. Crevalcore, situata a nord della «via Provanone» e a est della strada
-provinciale 9 («Via Provane»),
-c. Mirandola, situata a est della linea ferroviaria Modena-Verona,
-d. San Felice sul Panaro, situata a est della linea ferroviaria ModenaVerona,
-e. Sermide, situata a sud della strada provinciale 35 («Via Pole») e a ovest
-della strada provinciale 37,
-f. Felonica, situata a sud della strada provinciale 35 («Via Pole»).
+Nuovo testo giusta il n. II dell’O dell’UFV del 24 set. 2013, in vigore dal 25 set. 2013
+(RU 2013 3243).
 
 Provvedimenti per evitare l’introduzione dell’influenza aviaria dall’Italia
 
 916.443.102
-Allegato 3
-(art. 4)
 
-Ulteriori zone di restrizione
-Sono state definite ulteriori zone di restrizione le seguenti aree dell’Italia:
-1.
+Codice postale
 
-i comuni di Alfonsine, Ariano nel Polesine, Bagnacavallo, Berra, Brisighella, Bertinoro, Casola Valsenio, Castrocaro Terme e Terra del Sole,
-Cervia, Cesena, Cesenatico, Codigoro, Corbola, Dovadola, Forlimpopoli,
-Forlì, Fusignano, Gambettola, Gatteo, Goro, Jolanda di Savoia, Lagosanto,
-Longiano, Massa Fiscaglia, Meldola, Mesola, Modigliana, Papozze, Porto
-Tolle, Porto Viro, Predappio, Ravenna, Riolo Terme, Russi, San Mauro
-Pascoli, Savignano sul Rubicone, Taglio di Po.
+Comune / parte del comune
+
+Termine ultimo
+di applicazione
+
+44042
+40014
+
+Cento
+Parte del comune di Crevalcore, situata a nord di
+«Via Provanone» e ad est della strada provinciale 9
+(«Via Provane»)
+Parte del comune di Mirandola, situata a est della linea
+ferroviaria Modena–Verona
+Parte del comune di San Felice sul Panaro, situata a est
+della linea ferroviaria Modena–Verona
+Parte del comune di Sermide, situata a sud della strada
+provinciale 35 («Via Pole») e a ovest della strada
+provinciale 37
+Parte del comune di Felonica, situata a sud della strada
+provinciale 35 («Via Pole»)
+
+41037
+41038
+46028
+46022
 
 5
 
 916.443.102
 
+Produzione agricola
+
+Allegato 37
+(art. 4)
+
+Ulteriori zone di restrizione
+Attualmente non vi sono zone di restrizione.
+
+7
+
 6
 
-Produzione, importazione, esportazione e smercio
+Nuovo testo giusta il n. II dell’O dell’UFV del 24 set. 2013, in vigore dal 25 set. 2013
+(RU 2013 3243).
