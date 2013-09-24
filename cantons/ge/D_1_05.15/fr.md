@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2012-12-19"
-source: "https://www.lexfind.ch/tolv/179879/fr"
+version: "2013-09-25"
+source: "https://www.lexfind.ch/tolv/179881/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -103,10 +103,9 @@ Art. 11 Organe de révision
 sur les indemnités et les aides financières, du 15 décembre 2005, est équivalente à celle du contrôle ordinaire pour les sociétés anonymes, au sens des articles 728a et 728b du code
 des obligations, applicables par analogie à titre de droit cantonal supplétif.
 2 Une disposition cantonale ou fédérale, de même qu'une demande expresse du département de tutelle, peuvent régler la durée du mandat de l’organe de révision.
-Art. 12 Gestion des risques des entités consolidées
-Les entités faisant partie du périmètre de consolidation transmettent chaque année au département des finances, au plus tard le 31 décembre :
-a) leur cartographie des risques pouvant avoir une incidence sur leurs comptes;
-b) leur plan financier à moyen terme, approuvé par leurs organes compétents.
+Art. 12(1) Transmission de plan financier
+Les entités faisant partie du périmètre de consolidation transmettent chaque année au département des finances, au plus tard le 31 décembre, leur plan financier à moyen terme,
+approuvé par leurs organes compétents.
 
 Section 2 Dispositions applicables à certaines entités
 Art. 13 Entreprises publiques
@@ -428,10 +427,17 @@ D 1 05.15
 
 R sur l'établissement des états financiers
 
-Modification : néant
+Modification :
+1. n.t. : 12
 
 Date d'adoption
-12.12.2012
 
 Entrée en vigueur
+
+12.12.2012
+
 19.12.2012
+
+18.09.2013
+
+25.09.2013
