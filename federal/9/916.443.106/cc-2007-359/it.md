@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordinanza del DFI del 16 maggio 2007 sul controllo dell'importazione e del transito di animali e prodotti animali (Ordinanza sui controlli OITE)"
 lang: "it"
-version: "2013-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130904/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130904-it-pdf-a.pdf"
+version: "2013-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130925/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130925-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ di animali e prodotti animali
 916.443.106
 
 (Ordinanza sui controlli OITE)
-del 16 maggio 2007 (Stato 4 settembre 2013)
+del 16 maggio 2007 (Stato 25 settembre 2013)
 
 Il Dipartimento federale dell’interno (DFI)1,
 visti gli articoli 39 capoverso 1 e 52 capoverso 2 lettera a dell’ordinanza del
@@ -76,7 +76,7 @@ Introdotta dal n. I dell’O del DFI dell’8 apr. 2009, in vigore dal 1° mag. 
 916.443.106
 Art. 38
 
-Agricoltura
+Produzione agricola
 
 Condizioni di importazione e transito
 
@@ -198,7 +198,7 @@ Abrogato dal n. I dell’O del DFI del 31 ott. 2008, con effetto dal 1° gen. 20
 
 916.443.106
 
-Agricoltura
+Produzione agricola
 
 Allegato 118
 (art. 3 cpv. 1)
@@ -222,7 +222,7 @@ Regolamento (UE) n. 206/2010 della Commissione, del
 loro parti autorizzati a introdurre nell’Unione europea determinati animali e carni fresche e che definisce le condizioni di
 certificazione veterinaria, GU L 73 del 20.3.2010, pag. 1;
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 780/2013, GU L 219 del 15.8.2013, pag. 1.
+n. 854/2013, GU L 237 del 5.9.2013, pag. 1.
 Decisione 2007/453/CE della Commissione, del
 29 giugno 2007, che fissa la qualifica sanitaria con riguardo
 alla BSE di uno Stato membro, di un paese terzo o di una
@@ -264,8 +264,8 @@ giu. 2012 (RU 2012 3469), del 16 nov. 2012 (RU 2012 6439), del 29 nov. 2012 (RU 
 6883), del 28 feb. 2013 (RU 2013 801), del 26 mar. 2013 (RU 2013 1061), del 22 apr.
 2013 (RU 2013 1263), del 5 giu. 2013 (RU 2013 1755), del 26 giu. 2013 (RU 2013
 2129), del 15 lug. 2013 (RU 2013 2443), del 6 ago. 2013 (RU 2013 2487), del 14 ago.
-2013 (RU 2013 2697), del 21 ago. 2013 (RU 2013 2783) e del 20 ago. 2013, in vigore dal
-4 set. 2013 (RU 2013 2701).
+2013 (RU 2013 2697), del 21 ago. 2013 (RU 2013 2783) e del 19 set. 2013, in vigore dal
+25 set. 2013 (RU 2013 3249).
 
 916.443.106
 
@@ -341,7 +341,7 @@ modificata in ultimo dalla decisione di esecuzione
 
 916.443.106
 
-Agricoltura
+Produzione agricola
 
 Categoria
 
@@ -495,7 +495,7 @@ del Consiglio, GU L 70 del 17.3.2011, pag. 40;
 
 Categoria
 
-Agricoltura
+Produzione agricola
 
 Testo normativo dell’UE
 
@@ -636,7 +636,7 @@ GU L 158 del 10.6.2013, pag. 74.
 
 Categoria
 
-Agricoltura
+Produzione agricola
 
 Testo normativo dell’UE
 
@@ -719,7 +719,7 @@ Categoria
 Testo normativo dell’UE
 
 modificato in ultimo dal regolamento di esecuzione (UE)
-n. 780/2013, GU L 219 del 15.8.2013, pag. 1.
+n. 854/2013, GU L 237 del 5.9.2013, pag. 1.
 Decisione 2005/290/CE della Commissione, del 4 aprile 2005,
 che stabilisce certificati semplificati per l’importazione di
 sperma della specie bovina e di carni fresche della specie
@@ -776,7 +776,7 @@ GU L 158 del 10.6.2013, pag. 74.
 
 916.443.106
 
-Agricoltura
+Produzione agricola
 
 Categoria
 
@@ -929,7 +929,7 @@ modificato in ultimo dal regolamento di esecuzione
 
 916.443.106
 
-Agricoltura
+Produzione agricola
 
 Categoria
 
@@ -1080,7 +1080,7 @@ modificato in ultimo dal regolamento di esecuzione (UE)
 
 Categoria
 
-Agricoltura
+Produzione agricola
 
 Testo normativo dell’UE
 
@@ -1219,7 +1219,7 @@ modificata in ultimo dalla decisione di esecuzione
 
 916.443.106
 
-Agricoltura
+Produzione agricola
 
 Categoria
 
@@ -1364,7 +1364,7 @@ della GU L 55 del 25.2.2006, pag. 44.
 
 916.443.106
 
-Agricoltura
+Produzione agricola
 
 Allegato 219
 
@@ -1449,7 +1449,7 @@ n. 294/2013, GU L 98 del 6.4.2013, pag. 1.
 
 Fonte
 
-Agricoltura
+Produzione agricola
 
 valido dal
 
@@ -1598,7 +1598,7 @@ derivati del latte
 
 916.443.106
 
-Agricoltura
+Produzione agricola
 
 Voce di tariffa
 
@@ -1803,4 +1803,4 @@ al massimo 10 kg per persona
 
 26
 
-Agricoltura
+Produzione agricola
