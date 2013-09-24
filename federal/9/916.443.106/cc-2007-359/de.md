@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2013-09-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130904/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130904-de-pdf-a.pdf"
+version: "2013-09-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130925-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 4. September 2013)
+vom 16. Mai 2007 (Stand am 25. September 2013)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -216,7 +216,7 @@ Gebiete und Teile davon, aus denen das Verbringen bestimmter Tiere und bestimmte
 Union zulässig ist, und zur Festlegung der diesbezüglichen
 Veterinärbescheinigungen, ABl. L 73 vom 20.3.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 780/2013, ABl. L 219 vom 15.8.2013, S. 1.
+Nr. 854/2013, ABl. L 237 vom 5.9.2013, S. 1.
 Entscheidung 2007/453/EG der Kommission vom
 29. Juni 2007 zur Festlegung des BSE-Status von Mitgliedstaaten, Drittländern oder Gebieten davon nach ihrem
 BSE-Risiko, ABl. L 172 vom 30.6.2007, S. 84;
@@ -257,7 +257,7 @@ vom 26. März 2013 (AS 2013 1061), Ziff. I Abs. 1 der V des BVET vom 22. April 2
 (AS 2013 1263), Ziff. I der V des BVET vom 5. Juni 2013 (AS 2013 1755), vom 26. Juni
 2013 (AS 2013 2129), vom 15. Juli 2013 (AS 2013 2343), vom 6. Aug. 2013 (AS 2013
 2487), vom 14. Aug. 2013 (AS 2013 2697), vom 21. Aug. 2013 (AS 2013 2783) und vom
-20. Aug. 2013, in Kraft seit 4. Sept. 2013 (AS 2013 2701).
+19. Sept. 2013, in Kraft seit 25. Sept. 2013 (AS 2013 3249).
 
 916.443.106
 
@@ -701,7 +701,7 @@ bestimmter Tiere und bestimmten frischen Fleisches in die
 Europäische Union zulässig ist, und zur Festlegung der diesbezüglichen Veterinärbescheinigungen, ABl. L 73 vom
 20.3.2010, S. 1;
 zuletzt geändert durch Durchführungsverordnung (EU)
-Nr. 780/2013, ABl. L 219 vom 15.8.2013, S. 1.
+Nr. 854/2013, ABl. L 237 vom 5.9.2013, S. 1.
 Entscheidung 2005/290/EG der Kommission vom
 4. April 2005 über vereinfachte Veterinärbescheinigungen für
 die Einfuhr von Rindersperma und frischem Schweinefleisch
