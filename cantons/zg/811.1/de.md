@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "811.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/110328/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/110334/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20628"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Einführungsgesetz zum Bundesgesetz über den
 Umweltschutz
 (EG USG)
-Vom 29. Januar 1998 (Stand 1. Januar 2012)
+Vom 29. Januar 1998 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf Art. 36 und 65 Abs. 1 des Bundesgesetzes über den Umweltschutz vom 7. Oktober 19831) sowie § 41 Bst. b und e der Kantonsverfassung2),
@@ -40,13 +40,12 @@ SR 814.01; USG
 BGS 111.1
 SR 814.01; USG
 Luftreinhalte-Verordnung vom 16. Dez. 1985 (SR 814.318.142.1; LRV); Verordnung über
-Belastungen des Bodens vom 1. Juli 1998 (SR 814.12; VBBo); Verordnung über den Verkehr mit Abfällen vom 22. Juni 2005 (SR 814.610; VeVA); Lärmschutzverordnung vom
-15. Dez. 1986 (SR 814.41; LSV); Verordnung über die Umweltverträglichkeitsprüfung vom
-19. Okt. 1988 (SR 814.011; UVPV); Verordnung über Getränkeverpackungen vom 5. Juli
-2000 (SR 814.621; VGV); Technische Verordnung über Abfälle vom 10. Dez. 1990 (SR
-814.600; TVA); Verordnung über den Schutz vor Störfällen vom 27. Febr. 1991 (SR
-814.012; StFV); Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 28. Febr. 2007 (SR
-814.49; SLV).
+Belastungen des Bodens vom 1. Juli 1998 (SR 814.12; VBBo); Verordnung über den Verkehr mit Abfällen vom 22. Juni 2005 (SR 814.610; VeVA); Lärmschutzverordnung vom 15.
+Dez. 1986 (SR 814.41; LSV); Verordnung über die Umweltverträglichkeitsprüfung vom 19.
+Okt. 1988 (SR 814.011; UVPV); Verordnung über Getränkeverpackungen vom 5. Juli 2000
+(SR 814.621; VGV); Technische Verordnung über Abfälle vom 10. Dez. 1990 (SR 814.600;
+TVA); Verordnung über den Schutz vor Störfällen vom 27. Febr. 1991 (SR 814.012; StFV);
+Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 28. Febr. 2007 (SR 814.49; SLV).
 
 GS 26, 45
 
@@ -76,7 +75,8 @@ Der Regierungsrat regelt das Verfahren auf dem Verordnungsweg.
 § 5
 Information
 1
-Im kantonalen Zuständigkeitsbereich informiert das Amt für Umweltschutz, im kommunalen informieren die Gemeinden die Öffentlichkeit sachgerecht5).
+Im kantonalen Zuständigkeitsbereich informiert das Amt für Umweltschutz, im kommunalen informieren die Gemeinden die Öffentlichkeit
+sachgerecht5).
 2
 Alle Umweltinformationen sind öffentlich, sofern keine überwiegenden
 öffentlichen oder privaten Interessen entgegenstehen. *
@@ -184,9 +184,9 @@ tragende Sträucher.
 
 Art. 10 USG; Verordnung über den Schutz vor Störfällen vom 27. Febr. 1991 (SR 814.012;
 Störfallverordnung, StFV); vgl. Gesetz betreffend Massnahmen für Notlagen vom 22. Dez.
-1983 (BGS 541.1; Notorganisationsgesetz) sowie Verordnung über die Notorganisation
-vom 15. Jan. 1985 (BGS 541.11); zur Strahlenwehr: Strahlenschutzgesetz vom 22. März
-1991 (SR 814.50); Strahlenschutzverordnung vom 22. Juni 1994 (SR 814.501; StSV).
+1983 (BGS 541.1; Notorganisationsgesetz) sowie Verordnung über die Notorganisation vom
+15. Jan. 1985 (BGS 541.11); zur Strahlenwehr: Strahlenschutzgesetz vom 22. März 1991
+(SR 814.50); Strahlenschutzverordnung vom 22. Juni 1994 (SR 814.501; StSV).
 SR 814.318.142.1; LRV
 Art. 3, 6, 7 und 13 LRV
 
@@ -214,7 +214,8 @@ Wer die amtliche Feuerungskontrolle durchführt, muss im Besitz des eidgenössis
 § 12
 Immissionen
 1
-Der Regierungsrat erlässt einen Massnahmenplan, falls übermässige Immissionen, verursacht durch mehrere Anlagen, zu erwarten sind oder auftreten5). Er stellt dem Bundesrat Antrag, falls Massnahmen in die Zuständigkeit des Bundes fallen.
+Der Regierungsrat erlässt einen Massnahmenplan, falls übermässige Immissionen, verursacht durch mehrere Anlagen, zu erwarten sind oder auftreten5). Er stellt dem Bundesrat Antrag, falls Massnahmen in die Zuständigkeit
+des Bundes fallen.
 2
 Als neue Massnahmen zum Immissionsschutz gelten insbesondere: *
 a) Der Regierungsrat kann in Zusammenarbeit mit den Gemeinden und
@@ -264,7 +265,7 @@ c) vollziehen die Vorschriften über den Schallschutz an neuen Gebäuden
 und bei wesentlichen Änderungen bestehender Gebäude im Baubewilligungsverfahren. Sie müssen einen Lärmschutznachweis 3) verlangen,
 wenn die Immissionsgrenzwerte überschritten sind. Sie holen die
 kantonale Zustimmung ein4); sie beantragen Erleichterungen;
-d) verpflichten die Eigentümer von bestehenden Gebäuden zu Schallschutzmassnahmen, wenn die Immissionen von gemeindlichen Anlagen nicht durch Emissionsbegrenzungen unter den Alarmwert herabgesetzt werden können5), und ordnen Sanierungen von privaten ortsfesten Anlagen zur Herabsetzung übermässiger Immissionen an. 6)
+d) verpflichten die Eigentümer von bestehenden Gebäuden zu Schallschutzmassnahmen, wenn die Immissionen von gemeindlichen Anlagen nicht durch Emissionsbegrenzungen unter den Alarmwert herabgesetzt werden können5), und ordnen Sanierungen von privaten ortsfesten Anlagen zur Herabsetzung übermässiger Immissionen an.6)
 1)
 2)
 3)
@@ -349,8 +350,9 @@ und die Industrie über die Vermeidung, Verwertung und Entsorgung von
 Siedlungsabfällen.
 2
 Sie sorgen dafür,
-a) dass Siedlungsabfälle vorschriftsgemäss entsorgt1) und mit kostendeckenden, verursachergerechten Gebühren belegt werden. Die Gemeinden koordinieren ihre Gebührentarife;
-b) * dass kleine Mengen von Sonderabfällen aus Haushalt und Kleingewerbe getrennt gesammelt und behandelt werden 2). Sie richten gemeindliche Sammelstellen ein. Für grössere Mengen von Sonderabfällen bleibt die kantonale Zuständigkeit vorbehalten.
+a) dass Siedlungsabfälle vorschriftsgemäss entsorgt 1) und mit kostendeckenden, verursachergerechten Gebühren belegt werden. Die Gemeinden koordinieren ihre Gebührentarife;
+b) * dass kleine Mengen von Sonderabfällen aus Haushalt und Kleingewerbe getrennt gesammelt und behandelt werden 2). Sie richten
+gemeindliche Sammelstellen ein. Für grössere Mengen von Sonderabfällen bleibt die kantonale Zuständigkeit vorbehalten.
 3
 Kann der Inhaber nicht ermittelt werden oder ist er zahlungsunfähig, tragen die Gemeinden für Siedlungsabfälle und kleine Mengen von Sonderabfällen, der Kanton für die übrigen Abfälle die Entsorgungskosten3). *
 § 19
@@ -523,7 +525,8 @@ an der Sanierung von Störfällen mit dem Selbstbehalt. Bei Nichtgebrauch
 fallen die für diesen Zweck bereitgestellten Mittel an den Deponieinhaber
 zurück.
 5
-Nach Ablauf der Frist von 15 Jahren übernimmt der Kanton die ordentliche Nachsorge vollständig, sofern sich der Inhaber an der Äufnung der Spezialfinanzierung (§ 29 ff.) beteiligt hat.
+Nach Ablauf der Frist von 15 Jahren übernimmt der Kanton die ordentliche Nachsorge vollständig, sofern sich der Inhaber an der Äufnung der
+Spezialfinanzierung (§ 29 ff.) beteiligt hat.
 § 29
 
 Finanzierung der vom Kanton auszuführenden Nachsorge –
@@ -624,9 +627,9 @@ Art. 80 Abs. 2 Bundesgesetz über Schuldbetreibung und Konkurs3).
 Gesetzliche Grundpfandrechte
 1
 Der verfügenden Behörde steht für sämtliche Forderungen auf Grund der
-Bestimmungen dieses Gesetzes und seiner Ausführungserlasse ein Anspruch auf Errichtung eines gesetzlichen Grundpfandrechts gemäss § 137
-Abs. 1 des Einführungsgesetzes des Schweizerischen Zivilgesetzbuches 4)
-zu. *
+Bestimmungen dieses Gesetzes und seiner Ausführungserlasse ein Anspruch
+auf Errichtung eines gesetzlichen Grundpfandrechts gemäss § 137 Abs. 1
+des Einführungsgesetzes des Schweizerischen Zivilgesetzbuches 4) zu. *
 1)
 2)
 3)
@@ -648,8 +651,7 @@ BGS 211.1; EG ZGB
 Strafbestimmung
 1
 Wer den Vorschriften dieses Gesetzes und seiner Ausführungserlasse oder
-der darauf gestützten Beschlüsse und Verfügungen zuwiderhandelt, wird
-gemäss § 8 des Polizeistrafgesetzes1) bestraft. Vorbehalten bleiben die Strafbestimmungen des Umweltschutzgesetzes2).
+der darauf gestützten Beschlüsse und Verfügungen zuwiderhandelt, wird gemäss Übertretungsstrafgesetz1) bestraft. Vorbehalten bleiben die Strafbestimmungen des Umweltschutzgesetzes2). *
 
 11. Übergangs- und Schlussbestimmungen
 § 39
@@ -658,7 +660,7 @@ Nachrüstung von Geräten, Maschinen und Fahrzeugen im
 stationären Einsatz im Massnahmenplangebiet *
 1
 Geräte, Maschinen und Fahrzeuge im stationären Einsatz mit einem selbstzündenden Verbrennungsmotor mit mehr als 37 kW Leistung müssen im
-Massnahmenplangebiet mit einem Partikelfilter- 3) oder einem gleichwertigen System nachgerüstet werden *
+Massnahmenplangebiet mit einem Partikelfilter-3) oder einem gleichwertigen System nachgerüstet werden *
 a) * innert fünf Jahren nach In-Kraft-Treten der Gesetzesrevision, soweit
 solche Systeme bei In-Kraft-Treten der Gesetzesrevision verfügbar
 sind
@@ -686,7 +688,7 @@ Der Kantonsratsbeschluss betreffend Einrichtung einer Kehrichtumladestation in S
 5)
 6)
 
-BGS 311.1
+BGS 312.1
 Art. 60 ff. USG
 Konformitätsnachweise nach Anhang 4 Ziff. 32 LRV
 Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht dargestellt.
@@ -755,6 +757,7 @@ Beschluss
 27.10.2011
 27.10.2011
 27.10.2011
+23.05.2013
 
 Inkrafttreten
 01.07.1998
@@ -788,6 +791,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.10.2013
 
 Element
 Erlass
@@ -821,6 +825,7 @@ Titel 6.
 § 1 Abs. 1, a)
 § 36 Abs. 1
 § 37
+§ 38 Abs. 1
 
 Änderung
 Erstfassung
@@ -854,6 +859,7 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 26, 45
@@ -887,6 +893,7 @@ GS 31, 221
 GS 31, 377
 GS 31, 377
 GS 31, 377
+GS 2013/052
 
 17
 
@@ -920,6 +927,7 @@ Titel 6.
 § 33 Abs. 1
 § 36 Abs. 1
 § 37
+§ 38 Abs. 1
 § 39
 § 39 Abs. 1
 § 39 Abs. 1, a)
@@ -955,6 +963,7 @@ Beschluss
 22.12.1998
 27.10.2011
 27.10.2011
+23.05.2013
 05.05.2011
 05.05.2011
 05.05.2011
@@ -988,6 +997,7 @@ Inkrafttreten
 01.01.1999
 01.01.2012
 01.01.2012
+01.10.2013
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1021,6 +1031,7 @@ aufgehoben
 geändert
 geändert
 aufgehoben
+geändert
 Titel geändert
 geändert
 eingefügt
@@ -1054,6 +1065,7 @@ GS 31, 181
 GS 26, 191
 GS 31, 377
 GS 31, 377
+GS 2013/052
 GS 31, 181
 GS 31, 181
 GS 31, 181
