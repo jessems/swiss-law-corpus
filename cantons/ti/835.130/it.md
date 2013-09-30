@@ -1,258 +1,268 @@
 ---
 jurisdiction: "TI"
 number: "835.130"
-title: "Decreto esecutivo concernente la pulizia periodica degli impianti calorici a combustione"
+title: "Regolamento concernente la pulizia periodica degli impianti calorici a combustione"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/110404/it"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/110407/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20635"
 format: "pdf"
 ---
 
 9.2.2.2
-Decreto esecutivo
-concernente la pulizia periodica degli impianti
-calorici a combustione
-(del 19 settembre 1979)
+Regolamento
+concernente la pulizia periodica degli impianti calorici
+a combustione
+(dell’11 settembre 2013)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
-1
-
-vista la legge edilizia cantonale del 13 marzo 1991, segnatamente gli art. 41a e segg.;
+visti gli articoli 41f e 41g della legge edilizia cantonale del 13 marzo 1991 (LE),
 decreta:
-
-Obbligo di pulizia
-1È fatto obbligo ai proprietari di stabili di far eseguire la pulizia periodica degli impianti
+Scopo e campo di applicazione
+1Gli impianti a combustione, costituiti da aggregato di combustione e impianto di
 Art. 1
-calorici a combustione.
-2Sottostanno in particolare alla pulizia periodica obbligatoria le caldaie e le canne fumarie degli impianti
-di riscaldamento e degli impianti ad uso industriale e artigianale.
-Frequenza minima
-1La frequenza della pulizia degli impianti dev’essere adeguata all’uso e alla natura degli
+evacuazione dei gas combusti, devono essere controllati periodicamente e, se necessario, puliti
+allo scopo di prevenire pericolosi malfunzionamenti e/o l’innesco di incendi.
+2Il presente regolamento non si applica agli impianti d’incenerimento di rifiuti solidi urbani e di rifiuti
+speciali.
+Frequenza minima dei controlli
+1I controlli e le pulizie devono avvenire con intervalli adeguati. In caso di due pulizie
 Art. 2
-impianti.
-2La frequenza minima stabilita è di una volta all’anno.
-3Fanno eccezione:
-a) gli impianti in esercizio meno di due mesi all’anno in abitazioni secondarie o in case di vacanza,
-per i quali la pulizia periodica obbligatoria è fissata a una volta ogni due anni;
-b) gli impianti non in funzione per i quali non è fatto obbligo della pulizia periodica.
-Controllo della pulizia periodica; vigilanza
-2
-1Il controllo in ordine alla frequenza della pulizia periodica degli impianti incombe ai
+all’anno, almeno una deve essere eseguita nel periodo in cui l’impianto è in funzione.
+2La frequenza minima dei controlli e delle pulizie è indicata nell’allegato 1. Essa si riferisce ad un
+funzionamento non perturbato dell’impianto a combustione, per un tempo di utilizzo ordinario ed in
+condizioni di insudiciamento normalmente prevedibili.
+Vigilanza
+1La vigilanza sulla frequenza dei controlli e della pulizia degli impianti spetta ai
 Art. 3
-Comuni.
-2Essi elaborano e aggiornano il catasto degli impianti e provvedono a registrare l’avvenuta pulizia sulla
-scorta delle copie delle fatture inviate dallo spazzacamino.
-3I Comuni possono ordinare pulizie e controlli supplementari.
-4In caso di inadempienza del proprietario le spese d’intervento sono a carico di quest’ultimo.
+municipi.
+2Essi aggiornano il catasto degli impianti secondo le disposizioni cantonali e provvedono a
+registrare l’avvenuto controllo o pulizia sulla scorta della certificazione rilasciata dallo
+spazzacamino o tramite copie delle fatture.
+3Lo spazzacamino, ad ogni intervento, ha l’obbligo di trasmettere al municipio la certificazione
+dell’avvenuto controllo o pulizia o la copia delle fatture.
+4I municipi possono ordinare controlli e pulizie supplementari.
 Persone autorizzate
-3
-1La pulizia degli impianti deve venire eseguita da uno spazzacamino autorizzato dal
 Art. 4
-Dipartimento dell’Ambiente (in seguito Dipartimento); lo spazzacamino autorizzato può venire
-4
-coadiuvato da un apprendista spazzacamino o da un aiuto spazzacamino.
-2L’autorizzazione a esercitare la professione di spazzacamino sul territorio del Cantone viene rilasciata
-dal Dipartimento ai richiedenti domiciliati, o con sede della ditta o della succursale, nel Cantone:
-a) in possesso di diploma di maestro spazzacamino o dell’attestato federale di capacità nella
-professione di spazzacamino;
-b) ai praticanti non tenuti all’esame di abilitazione professionale in virtù della deroga relativa all’età al
-momento dell’entrata in vigore del presente decreto (1980).
-3I praticanti tenuti all’esame di qualificazione professionale che non hanno seguito i corsi organizzati
-negli anni 1980 e 1981 della Società maestri spazzacamini o che non hanno superato l’esame
-possono continuare a lavorare nella professione solo in qualità di aiuto.
-1
-
-Ingresso modificato dal R 17.5.2005; in vigore dal 1.1.2006 - BU 2005, 341; precedente modifica: BU 2001,
-269.
-2
-Art. modificato dal DE 11.6.1985; in vigore dal 1.7.1985 - BU 1985, 257; precedente modifica: BU 1982,
-133.
-3
-Art. modificato dal DE 22.6.1982; in vigore dal 1.7.1982 - BU 1982, 133.
-4
-Cpv. modificato dal DE 8.10.1985; in vigore dal 1.1.1986 - BU 1985, 376.
-
-1
-
-Obblighi
-1Lo spazzacamino chiamato ad eseguire la pulizia di un impianto controlla anche la corretta
+Il controllo e la pulizia devono essere svolti:
+a) per gli aggregati di combustione e gli impianti di evacuazione dei gas combusti, da
+spazzacamini autorizzati ai sensi dell’art. 5;
+b) per gli aggregati di combustione alimentati automaticamente con combustibili solidi (stufe a
+pellet, impianti a pellet o a cippato, ecc.), da spazzacamini autorizzati che abbiano
+frequentato i corsi specifici sui relativi tipi di impianto, organizzati dalle associazioni specifiche
+e riconosciute dal Dipartimento del territorio (in seguito Dipartimento);
+c) per gli aggregati di combustione alimentati a gas, da spazzacamini abilitati in possesso della
+certificazione rilasciata dalla SSIGA per il controllo e i lavori di pulizia sugli impianti di
+riscaldamento a gas.
+Rilascio dell’autorizzazione
+1L’autorizzazione ad esercitare le attività di controllo e pulizia degli impianti a
 Art. 5
-applicazione delle direttive dell’Associazione svizzera degli istituti cantonali di assicurazione contro gli
-incendi e notifica al proprietario ed al Municipio le inosservazioni riscontrate.
-2Per la frequenza della pulizia minima richiesta ed il relativo controllo valgono le norme prevalenti di cui
-5
-agli art. 2 e 3 del presente decreto .
+combustione sul territorio cantonale è rilasciata dal Dipartimento.
+2Il rilascio dell’autorizzazione è subordinato al possesso dell’attestato federale di capacità nella
+professione di spazzacamino o di un attestato almeno equipollente e, per il controllo e pulizia di
+aggregati di combustione alimentati a gas, dell’ulteriore certificazione SSIGA.
+3L’elenco delle persone autorizzate ad esercitare la professione è tenuto dal Dipartimento ed
+aggiornato una volta all’anno. Tutti i cambiamenti che intervengono rispetto alla lista ufficiale
+devono essere segnalati dagli interessati al Dipartimento.
+4L’elenco viene pubblicato una volta all’anno sul Foglio ufficiale cantonale.
+Obblighi
+
+1Il proprietario dell’impianto è tenuto ad adottare tutte le misure atte a garantire un
 Art. 6
+corretto funzionamento ed un’adeguata manutenzione, in conformità con l’allegato 1.
+2Lo spazzacamino chiamato ad eseguire la pulizia di un impianto segnala, nell’ambito specifico, al
+proprietario ed al municipio eventuali inosservanze riscontrate rispetto alla corretta applicazione
+delle direttive dell’Associazione svizzera degli istituti cantonali di assicurazione contro gli incendi.
+3Il municipio ordina l’esecuzione degli interventi di pulizia omessi e/o il ripristino dello stato di
+sicurezza degli impianti calorici a combustione e dei locali che li ospitano. In caso di inadempienza
+del proprietario le spese dell’intervento sostitutivo sono a carico di quest’ultimo.
+4Le acque risultanti dalla pulizia delle caldaie devono essere smaltite come rifiuti speciali
+conformemente ai disposti dell'Ordinanza sul traffico dei rifiuti del 22 giugno 2005 (OTRif) oppure
+devono essere pretrattate; in tal caso il loro scarico nella canalizzazione pubblica può avvenire
+solo previa autorizzazione della Sezione protezione aria, acqua e suolo.
+5Per lo smaltimento dei rifiuti speciali o altri rifiuti soggetti a controllo conformemente ai disposti
+dell’OTRif deve essere richiesta l’assegnazione di un numero di esercizio VEVA alla Sezione
+protezione aria, acqua e suolo.
 
-6
-
-...
-
-Tariffa massima
-7
-1La tariffa massima applicabile per le prestazioni dello spazzacamino è la seguente:
+Tariffa
 Art. 7
-1.
+La tariffa massima applicabile per le prestazioni dello spazzacamino è stabilita
+all’allegato 2.
+Norma transitoria
+Art. 8
+Per gli spazzacamini non ancora in possesso dei requisiti previsti dall’art. 4 lett. b) e c),
+è concesso un termine di due anni dall’entrata in vigore del presente regolamento per ottenere le
+rispettive certificazioni.
+Disposizioni finali
+1Il Decreto esecutivo concernente la pulizia periodica degli impianti calorici a
+Art. 9
+combustione del 19 settembre 1979 è abrogato.
+2Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi ed
+entra in vigore il 1 ottobre 2013.
+
+Pubblicato nel BU 2013, 387.
+
+Allegato 1
+Numero minimo di controlli o pulizie
+I
+
+Impianti a combustione destinati al riscaldamento di locali o di acqua sanitaria oppure
+alla cottura di cibi (esclusi i fornelli a gas)
+
+1 Impianti alimentati con combustibili solidi
+1.1 Installazioni di riscaldamento primario
+1.2 Installazioni di riscaldamento secondario
+2 Impianti alimentati con combustibili liquidi
+2.1 Impianti ad evaporazione d’olio (stufe a nafta)
+2.2 Impianti ad aria soffiata con potenza termica
+nominale ≤ 70 kW
+2.3 Impianti ad aria soffiata con potenza termica
+nominale > 70 kW
+3 Impianti alimentati con combustibili gassosi
+3.1 Impianti ad aria soffiata con potenza termica
+nominale ≤ 70 kW
+3.2 Impianti ad aria soffiata con potenza termica
+nominale > 70 kW
+3.3 Impianti con bruciatore atmosferico
+4 Impianti funzionanti con 2 combustibili
+
+2 volte all’anno
+1 volta all’anno*
+2 volte all’anno
+1 volta all’anno
+2 volte all’anno
+
+1 volta ogni 2 anni
+1 volta all’anno
+1 volta ogni 2 anni
+I termini d’intervento indicati alle
+cifre I.1, I.2 e I.3 sono applicabili
+per analogia, in funzione della
+durata di esercizio per ciascun
+combustibile.
+
+* In caso di accensioni sporadiche la necessità di intervento è da concordare col proprietario, il
+suo rappresentante o l’usufruttuario dell’impianto.
+II Impianti a combustione professionali ed industriali
+
+Si fa riferimento a impianti che non ricadono sotto la precedente classificazione, come gli
+affumicatoi, le caldaie per la produzione di formaggi, i forni di pasticceria o di pizzeria, le caldaie a
+vapore, i forni per la smaltatura, gli essiccatoi, ecc.
+Gli intervalli d’intervento devono essere concordati con la direzione dell’impresa e attuati almeno
+secondo la periodicità prevista alla cifra I.
+Allegato 2
+Tariffa massima applicabile per singolo intervento per le prestazioni dello spazzacamino
+1
 1.1
+1.2
+2
+2.1
+2.2
+2.3
+2.4
+2.5
+2.6
+2.7
+2.8
+3
+3.1
+3.2
+4
+4.1
+4.2
+4.3
+4.4
+4.5
+4.6
+5
+6
+6.1
+6.2
+6.3
+6.4
+7
+7.1
+7.2
+7.3
+8
+
+9
 
 Canna fumaria
 Canna fumaria fino a tre piani
-Fr. 23.10
-Supplemento per ogni piano in più
-Fr. 1.90
-1.2
+fr. 23.15
+Supplemento per ogni piano
+fr. 1.90
 Canne fumarie industriali
 a regia oraria
-2.
 Stufe
-2.1
-Stufe a legna utilizzata per il riscaldamento
-di locali
-Fr. 48.35
-2.2
+Stufa a legna utilizzata per il riscaldamento di locali
+fr. 48.45
 Stufa economica
-Fr. 30.50
-2.3
+fr. 30.55
 Stufa alberghiera
 a regia oraria
-2.4
 Stufa ad aria calda
-Fr. 70.40
-2.5
-Stufa a nafta (pulizia filtro compresa)
-Fr. 60.95
-2.6
-Caminetto compreso canna fumaria
-(lavoro eseguito assieme ad altri lavori di pulizia)
+fr. 70.55
+Stufa a nafta compreso filtro
+fr. 61.05
+Caminetto compreso canna fumaria (lavoro eseguito
 a regia oraria
-2.7
-Caminetto compreso canna fumaria
-(considerato quale unico lavoro di pulizia)
-Fr. 79.50
-2.8
-Supplemento per smontaggio, pulizia e rimontaggio a regia oraria
+assieme ad altri lavori di pulizia)
+Caminetto compreso canna fumaria (considerato quale fr. 79.65
+unico lavoro di pulizia)
+Supplemento per smontaggio, pulizia e rimontaggio
+a regia oraria
 inserti
-3.
 Tubi e canali
-3.1
-Tubi smontabili al metro
-Fr. 3.50
-3.2
+Tubi smontabili, al metro
+fr. 3.50
 Canali laterali (non accessibili)
-Fr. 3.50
-4.
+fr. 3.50
 Riscaldamenti
-4.1
 Tariffa di base
-Fr. 59.90
-4.2
+fr. 60.00
 Fino a 150 kW, ogni kW
-Fr. 0.70
-4.3
+fr. 0.70
 Da 151 kW fino a 250 kW, ogni kW
-Fr. 0.50
-4.4
+fr. 0.50
 Oltre 250 kW, ogni kW
-Fr. 0.15
-4.5
+fr. 0.15
 Trattamento chimico
 a regia oraria
-4.6
 Lavaggio chimico
 a regia oraria
-5.
 Impianti artigianali
 a regia oraria
-6.
-Lavori a regia oraria
-6.1
+Lavori
+a regia oraria
 Maestro spazzacamino
-Fr. 80.40
-6.2
-Spazzacamino qualificato
-Fr. 66.70
-6.3
+fr. 80.55
+Spazzacamino
+fr. 66.70
 Aiuto spazzacamino
-Fr. 47.40
-6.4
+fr. 47.50
 Apprendista
-1° anno
-Fr. 25.80
-2° anno
-Fr. 35.15
-3° anno
-Fr. 42.05
-La fatturazione a regia può venir applicata solo per il controllo e la pulizia degli impianti a
-gas e per i lavori la cui durata non è prevedibile.
-7.
+1° anno fr. 25.85
+2° anno fr. 35.20
+3° anno fr. 42.15
 Lavori festivi e fuori orario
-7.1
 Sabato secondo contratto lavorativo
 aumento del 50%
-7.2
 Giorni festivi
 aumento del 100%
-7.3
 Lavori notturni (18.00 alle 06.00)
 aumento del 50%
-8.
 Fatturazione minima
-Il totale della fattura per un intervento è al minimo
-Fr. 66.–
-9.
-Fatturazione e spostamento
-Nessun costo deve essere fatturato al cliente.
-2Lo spazzacamino invia periodicamente all’autorità comunale copia delle fatture emesse, a comprova
-
-dell’avvenuta pulizia degli impianti.
-5
-
-Cpv. modificato dal DE 11.6.1985; in vigore dal 1.7.1985 - BU 1985, 257; introdotto il 22.6.1982 - BU 1982,
-133.
-6
-Art. abrogato dal DE 8.7.1980; in vigore dal 1.7.1980 - BU 1980, 151.
-7
-Art. modificato dal DE 21.6.2005; in vigore dal 24.6.2005 - BU 2005, 199; precedenti modifiche: BU 1982,
-133; BU 1985, 257; BU 1989, 219; BU 1991, 127; BU 1993, 353; BU 2001, 204.
-
-2
-
-Inadempienze; sanzioni
-1Le inadempienze dei doveri previsti dal presente decreto sono punite con una multa da fr.
-Art. 8
-50.-- a fr. 1’000.--.
-2La multa è applicata dal Municipio interessato secondo la procedura prevista dalla legge organica
-comunale.
-3Le inadempienze gravi da parte dello spazzacamino comportano pure la revoca dell’autorizzazione
-cantonale all’esercizio della professione. La revoca è di competenza del Dipartimento.
-Elenco degli spazzacamini autorizzati
-1Il Dipartimento tiene aggiornato l’elenco degli spazzacamini autorizzati ad esercitare la
-Art. 9
-professione nel Cantone.
-2L’elenco viene pubblicato sul Foglio ufficiale del Cantone ed esposto all’albo comunale.
-Formazione degli spazzacamini non diplomati
-1L’Associazione padronale interessata, in collaborazione con il Dipartimento della pubblica
-Art. 10
-educazione, organizza corsi di qualificazione professionale per gli spazzacamini che esercitano la
-professione nel Cantone senza essere in possesso dell’attestato federale di capacità professionale.
-2Possono inscriversi agli esami tutti i candidati che soddisfano i requisiti chiesti dall’art. 41 della Legge
-federale sulla formazione professionale.
-Norma transitoria
-1Fino al 31.12.1981 il Dipartimento può autorizzare spazzacamini non diplomati a
-Art. 11
-continuare l’esercizio della professione se i richiedenti offrono le necessarie garanzie d’esperienza e di
-serietà professionale e risultano iscritti o intendono iscriversi ai corsi di abilitazione di cui all’art.
-precedente e che saranno organizzati negli anni 1980 e 1981.
-2A contare dal 1° gennaio 1982, l’autorizzazione a continuare l’esercizio della professione non verrà
-rilasciata ai richiedenti che non saranno in possesso dell’attestato federale di capacità professionale, a
-meno che gli stessi già avevano compiuto il 50esimo anno di età nell’anno dell’entrata in vigore del
-presente decreto.
-Entrata in vigore
-Art. 12
-Il presente decreto è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi e
-entra in vigore il 1° luglio 1980.
-
-Pubblicato nel BU 1979, 241.
-
-3
+Il totale della fattura
+per un intervento è al
+minimo di fr. 66.15
+Spostamento
+Nessun costo deve
+essere fatturato al
+cliente
+La fatturazione a regia può essere applicata solo per il
+controllo e la pulizia degli impianti a gas atmosferici,
+per gli impianti a combustibili solidi alimentati
+automaticamente e per i lavori la cui durata non è
+prevedibile.
