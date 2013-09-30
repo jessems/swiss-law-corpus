@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "432.1"
 title: "Gesetz über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/432.1/versions/673/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/432.1/versions/1231/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19978"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über den Natur- und Landschaftsschutz
 
-Vom 1. Juli 1993 (Stand 1. Januar 2012)
+Vom 1. Juli 1993 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -209,7 +209,7 @@ beschliesst:
 
 ###### § 25 Strafbestimmungen
 
-<sup>1</sup> Wer diesem Gesetz zuwiderhandelt oder gegen kantonale Schutzbestimmungen für Pflanzen und Tiere verstösst, wird gemäss § 8 des Polizeistrafgesetzes[^8] bestraft. Die Bestrafung gemäss den Bestimmungen des Bundesrechts bleibt vorbehalten.
+<sup>1</sup> Wer diesem Gesetz zuwiderhandelt oder gegen kantonale Schutzbestimmungen für Pflanzen und Tiere verstösst, wird gemäss Übertretungsstrafgesetz[^8] bestraft. Die Bestrafung gemäss den Bestimmungen des Bundesrechts bleibt vorbehalten. \*
 
 <sup>2</sup> Wer ein aufgrund des Gesetzes geschütztes Objekt schädigt, kann verpflichtet werden, die widerrechtlich getroffenen Massnahmen auf eigene Kosten rückgängig zu machen oder die Wiederherstellungskosten zu übernehmen.
 
@@ -243,6 +243,7 @@ GS 24, 273
 | 30.06.2011 | 01.01.2012 | § 3 Abs. 2, a) | geändert | GS 31, 221 |
 | 30.06.2011 | 01.01.2012 | § 3 Abs. 2, h) | geändert | GS 31, 221 |
 | 30.06.2011 | 01.01.2012 | § 3 Abs. 2, j) | eingefügt | GS 31, 221 |
+| 23.05.2013 | 01.10.2013 | § 25 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -258,6 +259,7 @@ GS 24, 273
 | § 4 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 8 Abs. 2 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 15 Abs. 2 | 26.11.2006 | 01.01.2008 | geändert | GS 29, 33 |
+| § 25 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
 [^1]: SR 451
 [^2]: BGS 111.1
@@ -266,7 +268,7 @@ GS 24, 273
 [^5]: SR 922.0
 [^6]: BGS 721.11 (Fassung gemäss § 75 Bst. c PBG)
 [^7]: BGS 162.1
-[^8]: BGS 311.1
+[^8]: BGS 312.1
 [^9]: Die Änderungen sind in den entsprechenden Erlassen eingebaut und werden nicht abgedruckt.
 [^10]: GS 22, 329; GS 23, 267
 [^11]: GS 22, 329; GS 23, 267
