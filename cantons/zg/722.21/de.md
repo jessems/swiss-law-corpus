@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "722.21"
 title: "Gesetz über den Feuerschutz"
 lang: "de"
-version: "2009-12-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/722.21/versions/792/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/722.21/versions/1236/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20578"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über den Feuerschutz
 
-Vom 15. Dezember 1994 (Stand 1. Dezember 2009)
+Vom 15. Dezember 1994 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -469,7 +469,9 @@ beschliesst:
 
 ###### § 61 Strafandrohung
 
-<sup>1</sup> Widerhandlungen gegen Vorschriften dieses Gesetzes und die dazugehörenden Ausführungsvorschriften werden gemäss den Bestimmungen des Polizeistrafgesetzes[^5] geahndet, soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden.
+<sup>1</sup> Widerhandlungen gegen Vorschriften dieses Gesetzes und die dazugehörenden Ausführungsvorschriften werden gemäss Übertretungsstrafgesetz[^5] bestraft, soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden. \*
+
+<sup>2</sup> Fahrlässigkeit ist strafbar. \*
 
 ###### § 62 Generalklausel
 
@@ -538,6 +540,8 @@ GS 25, 39
 | 29.01.2009 | 01.12.2009 | § 65 Abs. 2 | geändert | GS 30, 91 |
 | 29.01.2009 | 01.12.2009 | § 65 Abs. 3 | aufgehoben | GS 30, 91 |
 | 29.01.2009 | 01.12.2009 | § 65 Abs. 4 | aufgehoben | GS 30, 91 |
+| 23.05.2013 | 01.10.2013 | § 61 Abs. 1 | geändert | GS 2013/052 |
+| 23.05.2013 | 01.10.2013 | § 61 Abs. 2 | eingefügt | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -577,6 +581,8 @@ GS 25, 39
 | § 54 Abs. 3 | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
 | § 59 | 29.01.2009 | 01.12.2009 | totalrevidiert | GS 30, 91 |
 | § 60 | 29.01.2009 | 01.12.2009 | aufgehoben | GS 30, 91 |
+| § 61 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
+| § 61 Abs. 2 | 23.05.2013 | 01.10.2013 | eingefügt | GS 2013/052 |
 | § 65 Abs. 2 | 29.01.2009 | 01.12.2009 | geändert | GS 30, 91 |
 | § 65 Abs. 3 | 29.01.2009 | 01.12.2009 | aufgehoben | GS 30, 91 |
 | § 65 Abs. 4 | 29.01.2009 | 01.12.2009 | aufgehoben | GS 30, 91 |
@@ -585,6 +591,6 @@ GS 25, 39
 [^2]: Gemäss § 3 DelV (BGS 153.3) genehmigt die Sicherheitsdirektion das Reglement. Vorbehalten bleibt die teilweise Genehmigung resp. Nichtgenehmigung durch den Regierungsrat.
 [^3]: BGS 162.1
 [^4]: BGS 162.1
-[^5]: BGS 311.1
+[^5]: BGS 312.1
 [^6]: GS 15, 615; GS 17, 119
 [^7]: Die Änderungen sind in den entsprechenden Erlassen aufgenommen und werden hier nicht publiziert.
