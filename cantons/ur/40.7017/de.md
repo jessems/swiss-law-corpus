@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "40.7017"
 title: "REGLEMENT über die Umweltverträglichkeitsprüfung"
 lang: "de"
-version: "2007-08-01"
-source: "https://www.lexfind.ch/tolv/90373/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/90374/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18200"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 40.7017
 REGLEMENT
 über die Umweltverträglichkeitsprüfung (UVPR)
-(vom 10. Juli 2007 1 ; Stand am 1. August 2007)
+(vom 10. Juli 2007 1 ; Stand am 1. Oktober 2013)
 
 Der Regierungsrat des Kantons Uri,
 gestützt auf Artikel 10a ff. des Bundesgesetzes vom 7. Oktober 1983 über
@@ -37,16 +37,14 @@ es nicht durch Bundesrecht geordnet ist. Der Anhang ist Bestandteil des
 Reglements.
 2 Vorbehalten bleibt das besondere Verfahren gemäss den Absätzen 3 und
 4 hiernach.
-3 Wird für eine UVP-pflichtige Anlage ein Sondernutzungsplan, insbesondere ein Quartierplan nach Baugesetz 6 erlassen, und ist in diesem Verfahren
-eine umfassende UVP möglich, gilt der Planerlass als massgebliches Verfahren.
+3 Wird für eine UVP-pflichtige Anlage ein Sondernutzungsplan, insbesondere ein Quartierplan nach Planungs- und Baugesetz 6 erlassen, und ist in diesem Verfahren eine umfassende UVP möglich, gilt der Planerlass als massgebliches Verfahren. 7
 4 Lässt ein Planerlass noch keine umfassende UVP zu, wird die Anlage jedoch durch den Plan derart vorbestimmt, dass das Projekt in dem gemäss
-Anhang massgeblichen Verfahren nicht mehr umfassend überprüft werden
-kann, findet eine mehrstufige UVP statt.
 ___________
 1
 
 AB vom 20. Juli 2007
 SR 814.01
+3
 SR 814.011
 4
 RB 40.7011
@@ -54,15 +52,17 @@ RB 40.7011
 RB 1.1101
 6
 RB 40.1111
+7
+Fassung gemäss RRB vom 3. September 2013, in Kraft gesetzt auf den 1. Oktober 2013
+(AB vom 20. September 2013).
 2
-3
 
 1
 
 40.7017
-5 Die Behörde, die im Rahmen des massgeblichen Verfahrens gemäss An-
-
-hang über die Umweltverträglichkeit entscheidet, bestimmt nach Anhören
+Anhang massgeblichen Verfahren nicht mehr umfassend überprüft werden
+kann, findet eine mehrstufige UVP statt.
+5 Die Behörde, die im Rahmen des massgeblichen Verfahrens gemäss Anhang über die Umweltverträglichkeit entscheidet, bestimmt nach Anhören
 des Amts für Umweltschutz als kantonale Umweltschutzfachstelle, ob das
 besondere Verfahren gemäss Absatz 2 und 3 Anwendung findet.
 6 Bei Meinungsverschiedenheiten über das massgebliche Verfahren versuchen die betroffenen Behörden, sich zu einigen. Gelingt das nicht, entscheidet der Regierungsrat.
@@ -112,14 +112,14 @@ Artikel 7
 
 Änderung bisherigen Rechts
 
-7
+8
 
 Artikel 8
 
 Inkrafttreten
 
 1 Dieses Reglement tritt am 1. August 2007 in Kraft.
-2 Es bedarf der Genehmigung des Bundes 8 .
+2 Es bedarf der Genehmigung des Bundes 9 .
 
 Im Namen des Regierungsrats
 Der Landammann: Dr. Markus Stadler
@@ -130,8 +130,8 @@ Massgebliches Verfahren nach kantonalem Recht für die Durchführung der
 UVP
 
 ___________
-7
 8
+9
 
 Die Änderung wurde in den entsprechenden Erlass eingefügt.
 Vom Bund genehmigt am 10. September 2007.
@@ -139,13 +139,13 @@ Vom Bund genehmigt am 10. September 2007.
 3
 
 40.7017
-Anhang
+Anhang 10
 (Artikel 2 Absatz 1)
 Massgebliches Verfahren nach kantonalem Recht für die Durchführung
-der UVP 9
+der UVP 11
 Nr.
 
-Anlagetyp 10
+Anlagetyp 12
 
 1
 
@@ -168,7 +168,7 @@ und HVS)
 11.4
 
 Parkhäuser und -plätze für mehr
-als 300 Motorwagen
+als 500 Motorwagen
 
 13
 
@@ -177,38 +177,44 @@ Schifffahrt
 13.2
 
 Industriehafen mit ortsfesten
-Lade- und Entladeeinrichtungen
+Lade- und Entlade-Einrichtungen
 
-Massgebliches Verfahren 11
+13.3
+
+Bootshafen mit mehr als 100
+Bootsplätzen in Seen oder mehr
+als 50 Bootsplätzen in Fliessgewässern
+
+Massgebliches Verfahren 13
 
 Plangenehmigungsverfahren
 (nach Artikel 15 Strassenbaugesetz des Kantons Uri - RB
 50.1111)
 
 Baubewilligungsverfahren
-(Artikel 13 Baugesetz des Kantons Uri - RB 40.1111)
+(Artikel 102 Planungs- und
+Baugesetz - RB 40.1111)
 
 Baubewilligungsverfahren
-(Artikel 13 Baugesetz des Kantons Uri - RB 40.1111)
+(Artikel 102 Planungs- und
+Baugesetz - RB 40.1111)
 
 ___________
-9
+10
 
-Unter Vorbehalt von Art. 2 Abs. 3 und 4
-Betrifft das Vorhaben einen mit *) gekennzeichneten Anlagetyp, so muss im massgeblichen Verfahren auch das Bundesamt für Umwelt angehört werden.
+Fassung gemäss RRB vom 3. September 2013, in Kraft gesetzt auf den 1. Oktober
+2013 (AB vom 20. September 2013).
 11
+Unter Vorbehalt von Art. 2 Abs. 3 und 4
+12
+Betrifft das Vorhaben einen mit *) gekennzeichneten Anlagetyp, so muss im massgeblichen Verfahren auch das Bundesamt für Umwelt angehört werden.
+13
 Das in dieser Spalte erwähnte kantonale Verfahren gilt für alle Vorhaben bis zum
 nächsten Trennstrich, soweit nichts anderes bestimmt ist.
-10
 
 4
 
 40.7017
-13.3
-
-Bootshafen mit mehr als 100
-Bootsplätzen
-
 2
 
 Energie
@@ -219,26 +225,29 @@ Erzeugung von Energie
 
 21.2
 
-*) Thermische Anlagen zur
+*) Anlagen zur thermischen
 Energieerzeugung mit einer
-Feuerleistung von mehr als
-100 MWth
+Feuerungsleistung von
+- mehr als 100 MWth bei fossilen Energieträgern
+- mehr als 20 MWth bei erneuerbaren Energieträgern
+- mehr als 20 MWth bei kombinierten Energieträgern (fossil
+und erneuerbar)
 
-Plangenehmigungsverfahren
-(Artikel 7 Arbeitsgesetz - SR
-822.11); falls kein Plangenehmigungsverfahren durchgeführt
-werden muss:
-Baubewilligungsverfahren (Artikel 13 Baugesetz des Kantons
-Uri - RB 40.1111)
+21.2a
+
+Vergärungsanlagen mit einer
+Behandlungskapazität von mehr
+als 5 000 t Substrat (Frischsubstanz) pro Jahr
 
 21.3
 
-*) Speicher- und Laufwerke sowie Pumpspeicherwerke mit
+*) Speicher- und Laufwerke sowie Pumpspeicherwerke mit einer installierten Leistung von
 mehr als 3 MW
 
-Mehrstufige UVP 2. Stufe 12 :
+Mehrstufige UVP 2. Stufe 14 :
 Baubewilligungsverfahren
-(Artikel 13 Baugesetz des Kantons Uri - RB 40.1111)
+(Artikel 102 Planungs- und
+Baugesetz - RB 40.1111)
 
 21.4
 
@@ -248,30 +257,46 @@ als 5 MWth
 Konzessionsverfahren
 (Artikel 40 Gewässernutzungsgesetz - RB 40.4101)
 
-21.5
-
-Gaswerke, Kokereien, Kohleverflüssigungsanlagen
-
-Baubewilligungsverfahren
-(Artikel 13 Baugesetz des Kantons Uri - RB 40.1111)
-
 21.6
 
 *) Erdölraffinerien
+
+Baubewilligungsverfahren
+(Artikel 102 Planungs- und
+Baugesetz - RB 40.1111)
 
 21.7
 
 Anlagen zur Gewinnung von
 Erdöl, Erdgas oder Kohle
 
+Plangenehmigungsverfahren
+(Artikel 7 Arbeitsgesetz - SR
+822.11); falls kein Plangenehmigungsverfahren durchgeführt
+werden muss:
+Baubewilligungsverfahren
+(Artikel 102 Planungs- und
+Baugesetz - RB 40.1111)
+
+21.8
+
+Anlagen zur Nutzung der Windenergie mit einer installierten
+Leistung von mehr als 5 MW
 ___________
-12
+
+14
 
 Die 1. Stufe richtet sich nach dem Bundesrecht.
 
 5
 
 40.7017
+21.9
+
+Fotovoltaikanlagen mit einer installierten Leistung von mehr als
+5 MW, die nicht an Gebäuden
+angebracht sind
+
 22
 
 Übertragung und Lagerung von Energie
@@ -282,11 +307,6 @@ Lager für Gas-, Brennstoffe und
 Treibstoff, die bei Normalbedingungen mehr als 50 000 m3 Gas
 bzw. 5 000 m3 Flüssigkeit enthalten
 
-22.4
-
-Kohlenlager mit mehr als
-50 000 m3 Lagerkapazität
-
 3
 
 Wasserbau
@@ -295,13 +315,13 @@ Wasserbau
 
 Werke zur Regulierung des
 Wasserstands oder des Abflusses von natürlichen Seen von
-mehr als 0,5 km2 mittlerer Seeoberfläche einschliesslich Betriebsvorschriften
+mehr als 3 km2 mittlerer Seeoberfläche einschliesslich Betriebsvorschriften
 
 30.2
 
 Wasserbauliche Massnahmen
 wie: Verbauungen, Eindämmungen, Korrektionen, Geschiebeund Hochwasserrückhalteanlagen im Kostenvoranschlag von
-mehr als 15 Millionen Franken
+mehr als 10 Millionen Franken
 
 30.3
 
@@ -325,7 +345,8 @@ Ausbeutung öffentlicher Gewässer - RB 40.4111)
 6
 
 Baubewilligungsverfahren
-(Artikel 13 Baugesetz des Kantons Uri - RB 40.1111)
+(Artikel 102 Planungs- und
+Baugesetz - RB 40.1111)
 
 Plangenehmigungsverfahren
 (Artikel 12 Wasserbaugesetz RB 40.1211)
@@ -335,21 +356,11 @@ Plangenehmigungsverfahren
 
 Entsorgung
 
-40.3
-
-Autoshredder-Anlagen
-
-Baubewilligungsverfahren
-(Artikel 13 Baugesetz des Kantons Uri - RB 40.1111)
-
 40.4
 
 Inertstoffdeponien mit einem
 Deponievolumen von mehr als
 500 000 m3
-
-Deponiebewilligungsverfahren
-(Artikel 30e USG - SR 814.01)
 
 40.5
 
@@ -361,14 +372,23 @@ Reststoffdeponien
 
 40.7
 
-Anlagen zum Sortieren, Behandeln, Verwerten oder Verbrennen von Abfällen mit einer Behandlungskapazität von mehr als
-1 000 t pro Jahr
+Abfallanlagen:
+a. Anlagen für die Trennung oder
+mechanische Behandlugn von
+mehr als 10 000 t Abfällen pro
+Jahr
+b. Anlagen für die biologische
+Behandlung von mehr als
+5 000 t Abfällen pro Jahr
+c. Anlagen für die thermische
+oder chemische Behandlung
+von mehr als 1 000 t Abfällen
+pro Jahr
 
 40.8
 
 Zwischenlager für mehr als
-1 000 t flüssige oder mehr als
-5 000 t feste oder schlammförmige Sonderabfälle
+5 000 t Sonderabfälle
 
 40.9
 
@@ -376,52 +396,40 @@ Abwasserreinigungsanlagen für
 eine Kapazität von mehr als
 20 000 Einwohnergleichwerten
 
-50
-
-Militärische Bauten und Anlagen
-
-50.5
-
-300-m-Schiessanlagen mit mehr
-als 15 Scheiben
-
-Baubewilligungsverfahren
-(Artikel 13 Baugesetz des Kantons Uri - RB 40.1111)
-
-Baubewilligungsverfahren
-(Artikel 13 Baugesetz des Kantons Uri - RB 40.1111)
-
-7
-
-40.7017
 6
 
 Sport, Tourismus und Freizeit
 
-60.1
-
-Seilbahnen mit kantonaler Bewilligung
-- für die touristische Erschliessung neuer Skigebiete und
-neuer Geländekammern in
-bestehenden Skigebieten
-- für den Zusammenschluss
-von Skigebieten
-
 60.2
 
-Pistenanlagen für motorsportliche Veranstaltungen
+Skilifte zur Erschliessung neuer
+Geländekammern oder für den
+Zusammenschluss von
+Schneesportgebieten
 
 60.3
 
-Skipisten mit Terrainveränderungen von mehr als 2 000 m2,
-die nicht im Verfahren über Luftseilbahnen oder Skilifte beurteilt
-worden sind
+Terrainveränderungen von mehr
+als 5 000 m2 für Schneesportanlagen
 
+Deponiebewilligungsverfahren
+(Artikel 30e USG - SR 814.01)
+
+Baubewilligungsverfahren
+(Artikel 13 Baugesetz des Kantons Uri - RB 40.1111)
+
+Baubewilligungsverfahren
+(Artikel 102 Planungs- und
+Baugesetz – RB 40.1111)
+
+7
+
+40.7017
 60.4
 
 Beschneiungsanlagen, sofern
-die beschneite Fläche über 5 ha
-beträgt
+die beschneibare Fläche über
+5 000 000 m2 beträgt
 
 60.5
 
@@ -439,12 +447,10 @@ für eine Kapazität von mehr als
 Golfplätze mit neun und mehr
 Löchern
 
-8
+60.8
 
-Baubewilligungsverfahren
-(Artikel 13 Baugesetz des Kantons Uri - RB 40.1111)
+Pistenanlagen für motorsportliche Veranstaltungen
 
-40.7017
 7
 
 Industrielle Betriebe
@@ -468,23 +474,36 @@ Verhüttung von Schrott und Altmetallen
 
 70.5
 
-Anlagen zur Synthese von chemischen Produkten mit mehr als
-5 000 m2 Betriebsfläche oder
-einer Produktionskapazität von
-mehr als 1 000 t pro Jahr
+Anlagen mit mehr als 5 000 m2
+Betriebsfläche oder einer Produktionskapazität von mehr als
+1 000 t pro Jahr zur Synthese
+
+8
+
+Plangenehmigungsverfahren
+(Artikel 7 Arbeitsgesetz –
+SR 822.11); falls kein Plangenehmigungsverfahren durchgeführt werden muss:
+Baubewilligungsverfahren
+(Artikel 102 Planungs- und
+Baugesetz - RB 40.1111)
+
+40.7017
+von chemischen Produkten
+70.5a
+
+Anlagen mit einer ProduktionsKapazität von mehr als 100 t pro
+Jahr zur Synthese von Pflanzenschutzmittel-, Biozid- und Arzneimittelwirkstoffen
 
 70.6
 
-Anlagen für die Verarbeitung von
-chemischen Produkten mit mehr
-als 5 000 m2 Betriebsfläche oder
-einer Produktionskapazität von
-mehr als 10 000 t pro Jahr
+Anlagen mit mehr als 5 000 m2
+Betriebsfläche oder einer Produktionskapazität von mehr als
+10 000 t pro Jahr für die Verarbeitung von chemischen Produkten nach den Anlagetypen Nrn.
+70.5 und 70.5a
 
 70.7
 
-Chemikalienlager mit einer Lagerkapazität von mehr als
-1 000 t
+Chemikalienlager mit einer Lagerkapazität von mehr als 1 000 t
 
 70.8
 
@@ -492,24 +511,15 @@ Sprengstoff- und Munitionsfabriken
 
 70.9
 
-Schlächtereien und fleischverarbeitende Betriebe mit einer Pro-
-
-Plangenehmigungsverfahren
-(Artikel 7 Arbeitsgesetz - SR
-822.11); falls kein Plangenehmigungsverfahren durchgeführt
-werden muss:
-Baubewilligungsverfahren
-(Artikel 13 Baugesetz des Kantons Uri - RB 40.1111)
-
-9
-
-40.7017
-duktionskapazität von mehr als
+Schlächtereien und fleischverarbeitende Betriebe mit einer Produktionskapazität von mehr als
 5 000 t im Jahr
+
 70.10
 
 Zementfabriken
 
+70.10a Belagswerke mit einer Produktionskapazität von mehr als
+20 000 t im Jahr
 70.11
 
 Glashütten mit einer Produktionskapazität von mehr als
@@ -517,118 +527,102 @@ Glashütten mit einer Produktionskapazität von mehr als
 
 70.12
 
-Zellstoff- (Zellulose-) Fabriken
-mit einer Produktionskapazität
-von mehr als 50 000 t im Jahr
-
-70.13
-
-Betriebe zur Gewinnung und
-Verarbeitung von Asbest und
-asbesthaltigen Materialien
+Zellstoff- (Zellulose-) Fabriken mit
+einer Produktionskapazität von
+mehr als 50 000 t im Jahr
 
 70.14
 
 Spanplattenwerke
+9
 
-70.15
-
-Weitere Anlagen, deren Rohgasmassenstrom (bei Ausfall der
-Rauchgasreinigung) im Volllastbetrieb die Grenzwerte nach
-Luftreinhalte-Verordnung
-a) für Stoffe nach Anhang 1
-Ziffer 5 um mehr als das
-20-fache oder
-b) für andere Stoffe nach Anhang 1 um mehr als das
-100-fache überschreitet
-
+40.7017
 8
 
 Andere Anlagen
 
 80.1
 
-Gesamtmeliorationen, d. h. Güterzusammenlegungen von mehr
-als 400 ha oder mit kulturtechnischen Massnahmen, wie Bewässerungen und Entwässerungen von Kulturland von mehr als
-20 ha oder mit Terrainverände-
+Gesamtmeliorationen:
+Gesamtmeliorationen von mehr
+als 400 ha
+Gesamtmeliorationen mit
+Bewässerungen oder Entwässerungen von Kulturland von mehr
+als 20 ha oder Terrainveränderungen von mehr als 5 ha
+Landwirtschaftliche Gesamterschliessungsprojekte von mehr
+als 400 ha
+
+80.2
+
+Forstliche Erschliessungsprojekte
+von mehr als 400 ha
+
+80.3
+
+Kies- und Sandgruben, Steinbrüche und andere, nicht der Energiegewinnung dienende Materialentnahmen aus dem Boden mit
+einem abbaubaren Gesamtvolumen von mehr als 300 000 m3
+
+80.4
+
+Anlagen für die Haltung landwirtschaftlicher Nutztiere, wenn die
+Gesamtkapazität des Betriebs
+125 Grossvieheinheiten (GVE)
+übersteigt. Ausgenommen sind
+Alpställe. Raufutter verzehrende
+Tiere zählen nur mit dem halben
+GVE-Faktor gemäss der Landwirtschaftlichen Begriffsverordnung, LBV vom 7. Dezember
+1998 15
+
+80.5
+
+Einkaufszentren und Fachmärkte
+mit einer Verkaufsfläche von
+mehr als 7 500 m2
+
+___________
+15
+
+SR 910.91
 
 10
 
 Baubewilligungsverfahren
-(Artikel 13 Baugesetz des Kantons Uri - RB 40.1111)
+(Artikel 102 Planungs- und
+Baugesetz - RB 40.1111)
 
 40.7017
-rungen von mehr als 5 ha sowie
-generelle landwirtschaftliche
-Gesamterschliessungsprojekte
-von mehr als 400 ha
-80.2
-
-Generelle Waldzusammenlegungsprojekte und generelle
-forstliche Gesamterschliessungsprojekte von mehr als 400
-ha
-
-80.3
-
-Kies- und Sandgruben, Steinbrüche und andere, nicht der
-Energiegewinnung dienende
-Materialentnahmen aus dem
-Boden mit einem abbaubaren
-Gesamtvolumen von mehr als
-300 000 m3
-
-80.4
-
-Anlagen für die Haltung landwirtschaftlicher Nutztiere mit mehr
-als
-- 125 Plätzen für Grossvieh
-(ausgenommen Alpställe)
-oder
-- 100 Plätzen für Mastkälber
-oder
-- 75 Plätzen für Mutterschweine oder
-- 500 Plätzen für Mastschweine oder
-- 6 000 Plätzen für Leghennen
-oder
-- 6 000 Plätzen für Mastpoulets oder
-- 1 500 Masttruten
-
-80.5
-
-Einkaufszentren mit mehr als
-5 000 m2 Verkaufsfläche
-
 80.6
 
-Güterumschlagsplätze und Verteilzentren mit mehr als
-20 000 m2 Lagerfläche
-11
-
-40.7017
 80.7
-
-Ortsfeste Funkanlagen (nur
-Sendeeinrichtungen) mit 500 kW
-oder mehr Leistung
 
 80.8
 
-Betriebe, in denen mit gentechnisch veränderten oder pathogenen Organismen eine Tätigkeit
-der Klassen 3 oder 4 nach der
-Einschliessungsverordnung vom
-25. August 1999 13 durchgeführt
-werden soll
-
-___________
-13
-
-814.912
-
-12
+Güterumschlagsplätze und Verteilzentren mit einer Lagerfläche
+von mehr als 20 000 m2 oder
+einem Lagervolumen von mehr
+als 120 000 m3
+Ortsfeste Funkanlagen 16 (nur
+Sendeeinrichtungen) mit 500 kW
+oder mehr Senderleistung
+Betriebe, in denen mit gentechnisch veränderten, pathogenen
+oder gebietsfremden Organismen
+eine Tätigkeit der Klassen 3 oder
+4 nach der Einschliessungsverordnung vom 9. Mai 2012 17
+durchgeführt werden soll
 
 Plangenehmigungsverfahren
 (Artikel 7 Arbeitsgesetz - SR
 822.11); falls kein Plangenehmigungsverfahren durchgeführt
 werden muss:
 Baubewilligungsverfahren
-(Artikel 13 Baugesetz des Kantons Uri - RB 40.1111)
+(Artikel 102 Planungs- und
+Baugesetz - RB 40.1111)
+
+___________
+16
+
+Für die Begriffsbestimmung vergleiche Art. 2 der Vo vom 14. Juni 2002 über Fernmeldeanlagen (SR 784.101.2).
+17
+814.912
+
+11
