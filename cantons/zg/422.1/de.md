@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "422.1"
 title: "Filmgesetz"
 lang: "de"
-version: "2004-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/422.1/versions/714/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/422.1/versions/1229/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20346"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Filmgesetz
 
-Vom 6. Juli 1972 (Stand 1. Januar 2004)
+Vom 6. Juli 1972 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -164,7 +164,7 @@ beschliesst:
 
 ###### § 24 Übertretungen
 
-<sup>1</sup> Übertretungen dieses Gesetzes sowie der gestützt darauf erlassenen Verfügungen werden, soweit nicht Strafbestimmungen des Bundes zur Anwendung kommen, mit Busse gemäss § 8 des Polizeistrafgesetzes[^6] bestraft.
+<sup>1</sup> Übertretungen dieses Gesetzes sowie der gestützt darauf erlassenen Verfügungen werden, soweit nicht Strafbestimmungen des Bundes zur Anwendung kommen, gemäss Übertretungsstrafgesetz[^6] bestraft. \*
 
 <sup>2</sup> In leichten Fällen kann ein Verweis erteilt werden.
 
@@ -201,6 +201,7 @@ GS 20, 183
 | 22.12.1998 | 01.01.1999 | § 23 Abs. 1 | geändert | GS 26, 191 |
 | 23.11.1999 | 01.01.2000 | § 13 Abs. 3 | geändert | GS 26, 471 |
 | 28.08.2003 | 01.01.2004 | § 15 | aufgehoben | GS 27, 847 |
+| 23.05.2013 | 01.10.2013 | § 24 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -225,11 +226,12 @@ GS 20, 183
 | § 18 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 19 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 23 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 24 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
 [^1]: BGS 111.1
 [^2]: SR 443.1
 [^3]: SR 311.0
 [^4]: BGS 311.1
 [^5]: KRB vom 11. März 1974 über die Gebühren in Verwaltungs- und Zivilsachen, Verwaltungsgebührentarif (BGS 641.1).
-[^6]: BGS 311.1
+[^6]: BGS 312.1
 [^7]: BGS 111.1
