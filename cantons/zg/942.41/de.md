@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "942.41"
 title: "Gesetz über Lotterien und gewerbsmässige Wetten"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/108469/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/108481/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20436"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über Lotterien und gewerbsmässige Wetten
 (Lotteriegesetz)
-Vom 6. Juli 1978 (Stand 1. Januar 2009)
+Vom 6. Juli 1978 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1) sowie in Vollziehung des
@@ -50,7 +50,9 @@ GS 21, 159
 
 942.41
 3. * Gesuche um Durchführungsbewilligungen für interkantonal oder gesamtschweizerisch durchgeführte Lotterien und Wetten (Art. 15 der
-Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung und Ertragsverwendung von interkantonal oder gesamtschweizerisch durchgeführten Lotterien und Wetten)3).
+Interkantonalen Vereinbarung über die Aufsicht sowie die Bewilligung
+und Ertragsverwendung von interkantonal oder gesamtschweizerisch
+durchgeführten Lotterien und Wetten)3).
 § 2
 Regierungsrat
 1
@@ -66,7 +68,10 @@ Bewilligungsvoraussetzungen
 Die Bewilligung zur Ausgabe einer Lotterie wird nur erteilt, wenn ein Bedürfnis für einen gemeinnützigen, wohltätigen oder kulturellen Zweck nachgewiesen ist und im Übrigen die Bedingungen des Bundesgesetzes erfüllt
 sind.
 2
-Für Geldlotterien gilt die weitere Einschränkung, dass es sich um eine gemeinnützige oder wohltätige Unternehmung von mindestens kantonaler Bedeutung handelt und der Zweck durch eine Gabenlotterie nicht erreicht werden könnte.
+Für Geldlotterien gilt die weitere Einschränkung, dass es sich um eine
+gemeinnützige oder wohltätige Unternehmung von mindestens kantonaler
+Bedeutung handelt und der Zweck durch eine Gabenlotterie nicht erreicht
+werden könnte.
 § 4*
 Verhältnis zu anderen Lotterien und Wetten
 1
@@ -212,11 +217,10 @@ Die Bewilligung ist zu verweigern:
 Organisationen, deren Zweck vorwiegend kommerzieller Natur ist
 oder allein in der Durchführung von Lotterien besteht;
 2.
-wenn der verantwortliche Vertreter des Veranstalters keine Gewähr
-für die korrekte Durchführung der Lotterie bietet;
+wenn der verantwortliche Vertreter des Veranstalters keine Gewähr für
+die korrekte Durchführung der Lotterie bietet;
 3.
-wenn der Veranstalter im gleichen Kalenderjahr bereits eine oder
-mehrere Lotterien mit einer Spielsumme von zusammen Fr. 20 000.–
+wenn der Veranstalter im gleichen Kalenderjahr bereits eine oder mehrere Lotterien mit einer Spielsumme von zusammen Fr. 20 000.–
 durchgeführt hat.
 2
 Gegen den Entscheid des Gemeinde- oder Regierungsrates kann nach den
@@ -264,8 +268,7 @@ Die Gewinnsumme muss mindestens 50 Prozent der Spielsumme betragen.
 Der Wert der Gewinne richtet sich nach ihrem Marktwert. Die Bewilligungsbehörde kann auf Kosten des Veranstalters eine amtliche Schätzung
 der Gewinne anordnen.
 3
-Den Naturalgaben gleichgestellt sind Gutscheine für nach Art und Wert
-genau bezeichnete Waren oder Dienstleistungen.
+Den Naturalgaben gleichgestellt sind Gutscheine für nach Art und Wert genau bezeichnete Waren oder Dienstleistungen.
 4
 Bei Beginn einer Veranstaltung muss eine Liste der zu gewinnenden Naturalgaben mit ihrem Wert vorhanden sein. Diese Liste ist der Bewilligungsbehörde oder den Kontrollorganen vorzuweisen und der Abrechnung beizulegen.
 5
@@ -309,8 +312,8 @@ Spielbedingungen
 1
 Der Wetteinsatz darf Fr. 5.– nicht übersteigen.
 2
-Vom Gesamtbetrag des Wetteinsatzes sind 70 Prozent an die Wettenden
-zu verteilen.
+Vom Gesamtbetrag des Wetteinsatzes sind 70 Prozent an die Wettenden zu
+verteilen.
 3
 Der Reinerlös ist für die Deckung der Unkosten der Veranstaltung, zur
 Förderung des Sportes oder für einen gemeinnützigen Zweck zu verwenden.
@@ -327,8 +330,7 @@ aber Franken 50.–.
 § 26
 Interne Vereinsveranstaltungen
 1
-Vereine und Organisationen, die in geschlossenem Kreise Glücks- und
-Unterhaltungsspiele durchführen, bedürfen hierzu keiner Bewilligung.
+Vereine und Organisationen, die in geschlossenem Kreise Glücks- und Unterhaltungsspiele durchführen, bedürfen hierzu keiner Bewilligung.
 § 27
 Öffentliche Anlässe
 1
@@ -370,7 +372,7 @@ BGS 417.1
 § 28
 Strafen
 1
-Übertretungen dieses Gesetzes sowie der gestützt darauf erlassenen Verfügungen werden, soweit nicht Strafbestimmungen des Bundes zur Anwendung gelangen, mit Busse gemäss § 8 des Polizeistrafgesetzes1) bestraft. *
+Übertretungen dieses Gesetzes sowie der gestützt darauf erlassenen Verfügungen werden, soweit nicht Strafbestimmungen des Bundes zur Anwendung gelangen, mit Busse gemäss Übertretungsstrafgesetz1) bestraft. *
 2
 In leichten Fällen kann die Bewilligungsbehörde einen Verweis erteilen.
 § 29
@@ -399,7 +401,7 @@ Gleichzeitig wird die kantonale Vollziehungsverordnung zum Bundesgesetz betreffe
 4)
 5)
 
-BGS 311.1
+BGS 312.1
 GS 12, 53
 GS 17, 181
 GS 17, 367
@@ -438,6 +440,7 @@ Beschluss
 30.11.2006
 28.08.2009
 28.08.2009
+23.05.2013
 
 10
 
@@ -469,6 +472,7 @@ Inkrafttreten
 01.01.2008
 01.01.2009
 01.01.2009
+01.10.2013
 
 Element
 Erlass
@@ -498,6 +502,7 @@ Titel 4.
 § 16 Abs. 4
 § 21 Abs. 1
 § 21 Abs. 3
+§ 28 Abs. 1
 
 Änderung
 Erstfassung
@@ -525,6 +530,7 @@ eingefügt
 geändert
 aufgehoben
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -556,6 +562,7 @@ GS 29, 33
 GS 29, 33
 GS 29, 933
 GS 29, 933
+GS 2013/052
 
 942.41
 
@@ -588,6 +595,7 @@ Erlass
 Titel 4.
 § 27bis
 § 28 Abs. 1
+§ 28 Abs. 1
 
 Beschluss
 06.07.1978
@@ -617,6 +625,7 @@ Beschluss
 04.05.2006
 04.05.2006
 22.12.2005
+23.05.2013
 
 Inkrafttreten
 06.07.1978
@@ -646,6 +655,7 @@ Inkrafttreten
 15.07.2006
 15.07.2006
 01.01.2007
+01.10.2013
 
 Änderung
 Erstfassung
@@ -674,6 +684,7 @@ aufgehoben
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 GS Fundstelle
@@ -704,5 +715,6 @@ GS 26, 191
 GS 28, 723
 GS 28, 723
 GS 28, 635
+GS 2013/052
 
 11
