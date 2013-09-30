@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Bundesgesetz vom 20. Juni 1986 über die Jagd und den Schutz wildlebender Säugetiere und Vögel (Jagdgesetz, JSG)"
 short: "JSG"
 lang: "de"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20081212/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20081212-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ wildlebender Säugetiere und Vögel
 922.0
 
 (Jagdgesetz, JSG)
-vom 20. Juni 1986 (Stand am 12. Dezember 2008)
+vom 20. Juni 1986 (Stand am 1. Oktober 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 24sexies Absatz 4, 24septies, 25 und 25bis
@@ -71,7 +71,7 @@ entsprechen heute Art. 74, 78 Abs. 4, 79 und 80 der BV vom 18. April 1999 (SR 10
 2
 Fassung gemäss Ziff. VIII 1 des BG vom 24. März 2000 über die Schaffung und die
 Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
-1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
+1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
 3
 BBl 1983 II 1197
 
@@ -357,7 +357,7 @@ und Gebiete.6
 
 Fassung zweiter Satz gemäss Ziff. II 31 des BG vom 6. Okt. 2006 zur Neugestaltung des
 Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft
-seit 1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 5
 
@@ -414,15 +414,15 @@ ein eidgenössisches Jagdbanngebiet zurückzuführen ist.10
 
 Fassung gemäss Anh. Ziff. II 11 des BG vom 22. März 2002 über die Anpassung von
 Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
-(AS 2003 187 188; BBl 2001 3845).
+(AS 2003 187; BBl 2001 3845).
 Eingefügt durch Anh. Ziff. II 11 des BG vom 22. März 2002 über die Anpassung von
 Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
-(AS 2003 187 188; BBl 2001 3845).
+(AS 2003 187; BBl 2001 3845).
 Fassung gemäss Anh. Ziff. II 11 des BG vom 22. März 2002 über die Anpassung von
 Organisationsbestimmungen des Bundesrechts, in Kraft seit 1. Febr. 2003
-(AS 2003 187 188; BBl 2001 3845).
+(AS 2003 187; BBl 2001 3845).
 Fassung gemäss Ziff. II 31 des BG vom 6. Okt. 2006 zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779 5817; BBl 2005 6029).
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 922.0
 
@@ -556,11 +556,11 @@ gung:15
 
 SR 221.229.1
 Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst.d).
+(AS 2008 5499 5405 Art. 2 Bst.d; BBl 2006 2713).
 Fassung gemäss Anhang Ziff. 2 des BG vom 22. Juni 2007, in Kraft seit 12. Dez. 2008
-(AS 2008 5499 5405 Art. 2 Bst.d).
+(AS 2008 5499 5405 Art. 2 Bst.d; BBl 2006 2713).
 Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
-13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459).
+13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 
 922.0
 
@@ -652,17 +652,20 @@ Art. 21
 Strafverfolgung
 
 1 Die Verfolgung und Beurteilung von Widerhandlungen ist Sache der Kantone.
-2 Widerhandlungen bei der Ein-, Durch- und Ausfuhr verfolgt und beurteilt das
+2 Das Bundesamt für Veterinärwesen verfolgt und beurteilt Widerhandlungen bei der
 
-Bundesamt für Veterinärwesen. Liegt gleichzeitig eine Widerhandlung gegen das
-Zollgesetz vom 18. März 200517 vor, so führt die Zollverwaltung die Untersuchung
-durch und erlässt den Strafbescheid.18
-3 Stellt eine Handlung gleichzeitig eine nach Absatz 2 sowie eine durch die gleiche
+Ein-, Durch- und Ausfuhr. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März 200517 oder das Mehrwertsteuergesetz vom 12. Juni 200918 vor,
+so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.19
+3 Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die
 
-Verwaltungsbehörde des Bundes zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 9. März 197819, das Zollgesetz, das Lebensmittelgesetz vom
-8. Dezember 190520 oder das Tierseuchengesetz vom 1. Juli 196621 dar, so wird die
-für die schwerste Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.
-Art. 2222
+gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom
+16. März 201220 über den Verkehr mit Tieren und Pflanzen geschützter Arten, das
+Tierschutzgesetz vom 16. Dezember 200521, das Zollgesetz vom 18. März 2005, das
+Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 9. Oktober
+199222 oder das Tierseuchengesetz vom 1. Juli 196623 dar, so wird die für die
+schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen
+erhöht werden.24
+Art. 2225
 
 Mitteilungspflicht
 
@@ -678,11 +681,7 @@ Jagdberechtigung auf ihrem Gebiet zu gewährleisten.
 Bundesamt darf diese Daten in einer elektronischen Datensammlung aufbewahren. Nach Ablauf des Entzugs der Jagdberechtigung löscht es die elektronischen Einträge und vernichtet die entsprechenden kantonalen Verfügungen. Es darf
 letztere in anonymisierter Form zu wissenschaftlichen oder statistischen Zwecken
 aufbewahren.
-Art. 23
 
-Schadenersatz
-
-In Pachtgebieten ist der Pächter, in den übrigen Gebieten der Kanton oder die Gemeinde berechtigt, für den durch ein Jagdvergehen oder eine Übertretung entstandenen Schaden Ersatz zu verlangen. Im Übrigen gelten die Bestimmungen des Obligationenrechts23.
 17
 18
 19
@@ -690,38 +689,48 @@ In Pachtgebieten ist der Pächter, in den übrigen Gebieten der Kanton oder die 
 20
 21
 22
-
 23
+24
+
+25
 
 10
 
 SR 631.0
-Fassung des zweiten Satzes gemäss Anhang Ziff. 18 des BG vom 18. März 2005, in Kraft
-seit 1. Mai 2007 (SR 631.0).
-[AS 1981 562, 1991 2345, 1992 288 Anhang Ziff. 19, 1995 1469 Art. 59 Ziff. 1, 2003
-4181 4803 Anhang Ziff. 3, 2006 1425 2197 Anhang Ziff. 45. AS 2008 2965 Art. 44].
-Siehe heute: das Tierschutzgesetz vom 16. Dez. 2005 (SR 455).
-[BS 4 475; AS 1979 1758, 1985 1992 Ziff. I 1, 1991 362 Ziff. II 404. AS 1995 1469
-Art. 58 Bst. a]. Siehe heute: das Lebensmittelgesetz vom 9. Okt. 1992 (SR 817.0).
+SR 641.20
+Fassung gemäss Anhang 1 Ziff. 5 des BG vom 16. März 2012 über den Verkehr mit
+Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3095;
+BBl 2011 6985).
+SR 453
+SR 455
+SR 817.0
 SR 916.40
+Fassung gemäss Anhang 1 Ziff. 5 des BG vom 16. März 2012 über den Verkehr mit
+Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3095;
+BBl 2011 6985).
 Fassung gemäss Ziff. VIII 1 des BG vom 24. März 2000 über die Schaffung und die
 Anpassung gesetzlicher Grundlagen für die Bearbeitung von Personendaten, in Kraft seit
-1. Sept. 2000 (AS 2000 1891 1914; BBl 1999 9005).
-SR 220
+1. Sept. 2000 (AS 2000 1891; BBl 1999 9005).
 
 922.0
 
 Bundesgesetz
 
-9. Abschnitt: Vollzug und Verfahren24
+Art. 23
+
+Schadenersatz
+
+In Pachtgebieten ist der Pächter, in den übrigen Gebieten der Kanton oder die Gemeinde berechtigt, für den durch ein Jagdvergehen oder eine Übertretung entstandenen Schaden Ersatz zu verlangen. Im Übrigen gelten die Bestimmungen des Obligationenrechts26.
+
+9. Abschnitt: Vollzug und Verfahren27
 Art. 24
 
-Vollzug durch den Bund25
+Vollzug durch den Bund28
 
 Der Bundesrat erlässt die Ausführungsbestimmungen.
 Art. 25
 
-Vollzug durch die Kantone26
+Vollzug durch die Kantone29
 
 1 Die Kantone vollziehen dieses Gesetz unter der Aufsicht des Bundes. Sie erteilen
 
@@ -732,11 +741,11 @@ ist.
 Einschränkung der Liste der jagdbaren Arten (Art. 5 Abs. 4), zum Schutz der Tiere
 vor Störung (Art. 7 Abs. 4), zum Schutz der Muttertiere, Jungtiere und Altvögel
 (Art. 7 Abs. 5) sowie zu den Selbsthilfemassnahmen (Art. 12 Abs. 3) bedürfen zur
-Gültigkeit der Genehmigung des Bundes.27
+Gültigkeit der Genehmigung des Bundes30.
 3 Alle kantonalen Erlasse über die Jagd sind vor ihrem Inkrafttreten dem Bundesamt
 
 mitzuteilen.
-Art. 25a28
+Art. 25a31
 Art. 26
 
 Durchsuchungsrecht und Beschlagnahme
@@ -745,34 +754,25 @@ Die Kantone regeln für den Vollzug dieses Gesetzes die Durchsuchung von Räumen
 und Einrichtungen sowie die Beschlagnahme von Gegenständen. Sie verleihen den
 Vollzugsorganen die Eigenschaft von Beamten der gerichtlichen Polizei.
 
-10. Abschnitt: Schlussbestimmungen
-Art. 27
-
-Aufhebung und Änderung von Bundesgesetzen
-
-1. Das Bundesgesetz vom 10. Juni 192529 über Jagd und Vogelschutz
-wird aufgehoben.
-24
-25
 26
 27
 28
-
 29
+30
+31
 
+SR 220
 Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003,
-in Kraft seit 1. Jan. 2004 (SR 814.91).
+in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003,
-in Kraft seit 1. Jan. 2004 (SR 814.91).
+in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Fassung gemäss Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003,
-in Kraft seit 1. Jan. 2004 (SR 814.91).
+in Kraft seit 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
-Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
+Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
 Eingefügt durch Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003
-(SR 814.91). Aufgehoben durch Anhang Ziff. 128 des Verwaltungsgerichtsgesetzes vom
-17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (SR 173.32).
-[BS 9 544; AS 1954 559 Ziff. I 7, 1959 931 Art. 11 Bst. c, 1962 794, 1971 852,
-1977 1907 Art. 1, 2, 1981 497 Art. 1]
+(AS 2003 4803; BBl 2000 2391). Aufgehoben durch Anhang Ziff. 128 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069;
+BBl 2001 4202).
 
 11
 
@@ -780,14 +780,15 @@ Eingefügt durch Anhang Ziff. 10 des Gentechnikgesetzes vom 21. März 2003
 
 Jagd
 
-2. Das Bundesgesetz vom 1. Juli 196630 über den Natur- und Heimatschutz
-wird wie folgt geändert:
-Art. 23
-…
-3. Das Obligationenrecht31 wird wie folgt geändert:
-Art. 56 Abs. 3
-Aufgehoben
-Art. 2832
+10. Abschnitt: Schlussbestimmungen
+Art. 27
+
+Aufhebung und Änderung von Bundesgesetzen
+
+1. Das Bundesgesetz vom 10. Juni 192532 über Jagd und Vogelschutz
+wird aufgehoben.
+2. und 3. …33
+Art. 2834
 Art. 29
 
 Referendum und Inkrafttreten
@@ -795,17 +796,18 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. April 198833
+Datum des Inkrafttretens: 1. April 198835
 
-30
-31
 32
 33
+34
+35
 
 12
 
-SR 451. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-SR 220
+[BS 9 544; AS 1954 559 Ziff. I 7, 1959 931 Art. 11 Bst. c, 1962 794, 1971 852,
+1977 1907 Art. 1, 2, 1981 497 Art. 1]
+Die Änd. können unter AS 1988 506 konsultiert werden.
 Aufgehoben durch Ziff. II 50 des BG vom 20. März 2008 zur formellen Bereinigung des
-Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437 3452; BBl 2007 6121).
-BRB vom 29. Febr. 1988 (AS 1988 516).
+Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+BRB vom 29. Febr. 1988
