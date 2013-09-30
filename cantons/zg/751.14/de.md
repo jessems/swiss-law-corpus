@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.14"
 title: "Gesetz über Strassen und Wege"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.14/versions/1041/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.14/versions/1238/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20208"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Strassen und Wege
 
 (GSW)
 
-Vom 30. Mai 1996 (Stand 1. Januar 2012)
+Vom 30. Mai 1996 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -336,7 +336,7 @@ beschliesst:
 
 ###### § 41 Strafbestimmungen
 
-<sup>1</sup> Vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 17, 18 Abs. 1, 19 bzw. diesen §§ ausführende Bestimmungen, 21, 22, 23 und 29 werden gemäss § 8 Polizeistrafgesetz vom 26. Februar 1981[^8] bestraft.
+<sup>1</sup> Vorsätzliche oder fahrlässige Widerhandlungen gegen die §§ 17, 18 Abs. 1, 19 bzw. diesen §§ ausführende Bestimmungen, 21, 22, 23 und 29 werden gemäss Übertretungsstrafgesetz[^8] bestraft. \*
 
 <sup>2</sup> Anstiftung und Gehilfenschaft sind strafbar.
 
@@ -393,6 +393,7 @@ GS 25, 319
 | 30.06.2011 | 01.01.2012 | § 11 | aufgehoben | GS 31, 221 |
 | 30.06.2011 | 01.01.2012 | § 18a | eingefügt | GS 31, 221 |
 | 30.06.2011 | 01.01.2012 | § 43 Abs. 1 | geändert | GS 31, 221 |
+| 23.05.2013 | 01.10.2013 | § 41 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -412,6 +413,7 @@ GS 25, 319
 | § 35 Abs. 1 | 05.07.2007 | 01.01.2008 | geändert | GS 29, 333 |
 | § 36 | 05.07.2007 | 01.01.2008 | totalrevidiert | GS 29, 333 |
 | § 37 Abs. 1 | 05.07.2007 | 01.01.2008 | geändert | GS 29, 333 |
+| § 41 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 | § 43 Abs. 1 | 30.06.2011 | 01.01.2012 | geändert | GS 31, 221 |
 
 [^1]: SR 725.11
@@ -421,7 +423,7 @@ GS 25, 319
 [^5]: SR 725.11
 [^6]: BGS 721.11
 [^7]: BGS 721.11
-[^8]: BGS 311.1
+[^8]: BGS 312.1
 [^9]: GS 19, 463 (BGS 751.12)
 [^10]: Die Änderungen sind in den entsprechenden Erlassen aufgenommen und werden hier nicht abgedruckt.
 [^11]: GS 4, 257
