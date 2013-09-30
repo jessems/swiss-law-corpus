@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "921.1"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, die landwirtschaftliche Pacht und das bäuerliche Bodenrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/921.1/versions/401/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/921.1/versions/1242/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20649"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, die landwirts
 
 (EG Landwirtschaft)
 
-Vom 29. Juni 2000 (Stand 1. Januar 2011)
+Vom 29. Juni 2000 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -253,7 +253,7 @@ beschliesst:
 
 ###### § 32 Strafbestimmungen
 
-<sup>1</sup> Die Übertretung der Vorschriften wird gemäss § 8 des Polizeistrafgesetzes[^22] geahndet, sofern nicht bundesrechtliche Strafbestimmungen zur Anwendung gelangen.
+<sup>1</sup> Die Übertretung der Vorschriften wird gemäss Übertretungsstrafgesetz[^22] geahndet, sofern nicht bundesrechtliche Strafbestimmungen zur Anwendung gelangen. \*
 
 # 10. Schlussbestimmungen
 
@@ -298,6 +298,7 @@ GS 26, 709
 | 26.08.2010 | 01.01.2011 | § 2 Abs. 1, f) | aufgehoben | GS 30, 619 |
 | 26.08.2010 | 01.01.2011 | § 28 | totalrevidiert | GS 30, 619 |
 | 26.08.2010 | 01.01.2011 | § 30 | aufgehoben | GS 30, 619 |
+| 23.05.2013 | 01.10.2013 | § 32 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -313,6 +314,7 @@ GS 26, 709
 | § 30 | 26.08.2010 | 01.01.2011 | aufgehoben | GS 30, 619 |
 | § 31 Abs. 2 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 933 |
 | § 31 Abs. 3 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 933 |
+| § 32 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
 [^1]: SR 910.1
 [^2]: SR 221.213.2
@@ -335,7 +337,7 @@ GS 26, 709
 [^19]: SR 211.412.11
 [^20]: BGS 161.1
 [^21]: SR 910.1
-[^22]: BGS 311.1
+[^22]: BGS 312.1
 [^23]: GS 24, 329
 [^24]: GS 20, 41
 [^25]: GS 13, 85
