@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "436.1"
 title: "Vollziehungsverordnung zum Tierschutzgesetz"
 lang: "de"
-version: "2013-05-18"
-source: "https://bgs.zg.ch/api/de/texts_of_law/436.1/versions/1153/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/436.1/versions/1254/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20434"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollziehungsverordnung zum Tierschutzgesetz
 
-Vom 19. Februar 1985 (Stand 18. Mai 2013)
+Vom 19. Februar 1985 (Stand 1. Oktober 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -139,7 +139,7 @@ beschliesst:
 
 ###### § 15 Strafbestimmungen
 
-<sup>1</sup> Wer dieser Verordnung zuwiderhandelt, wird gemäss § 8 des Polizeistrafgesetzes[^11] bestraft.
+<sup>1</sup> Wer dieser Verordnung zuwiderhandelt, wird gemäss Übertretungsstrafgesetz[^11] bestraft. \*
 
 <sup>2</sup> Strafbar ist auch die fahrlässige Tatbegehung. Strafbar macht sich insbesondere auch derjenige, der die Mitwirkung gemäss § 12 verweigert.
 
@@ -228,6 +228,7 @@ GS 22, 685
 | 14.05.2013 | 18.05.2013 | § 12 Abs. 1, c) | geändert | GS 2013/018 |
 | 14.05.2013 | 18.05.2013 | § 14 Abs. 1 | geändert | GS 2013/018 |
 | 14.05.2013 | 18.05.2013 | § 14 Abs. 2 | geändert | GS 2013/018 |
+| 03.09.2013 | 01.10.2013 | § 15 Abs. 1 | geändert | GS 2013/053 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -308,6 +309,7 @@ GS 22, 685
 | § 14 Abs. 2 | 09.12.1998 | 01.01.1999 | geändert | GS 26, 251 |
 | § 14 Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 71 |
 | § 14 Abs. 2 | 14.05.2013 | 18.05.2013 | geändert | GS 2013/018 |
+| § 15 Abs. 1 | 03.09.2013 | 01.10.2013 | geändert | GS 2013/053 |
 
 [^1]: SR 455
 [^2]: SR 455.1
@@ -319,4 +321,4 @@ GS 22, 685
 [^8]: SR 455.1
 [^9]: SR 455.1
 [^10]: BGS 162.1
-[^11]: BGS 311.1
+[^11]: BGS 312.1
