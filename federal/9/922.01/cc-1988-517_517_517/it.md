@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordinanza del 29 febbraio 1988 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Ordinanza sulla caccia, OCP)"
 short: "OCP"
 lang: "it"
-version: "2012-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20120715/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20120715-it-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20131001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ e degli uccelli selvatici
 922.01
 
 (Ordinanza sulla caccia, OCP)
-del 29 febbraio 1988 (Stato 15 luglio 2012)
+del 29 febbraio 1988 (Stato 1° ottobre 2013)
 
 Il Consiglio federale svizzero,
 vista la legge del 20 giugno 19861 sulla caccia (Legge sulla caccia);
@@ -158,11 +158,11 @@ Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 
-Protezione dei mammiferi e degli uccelli selvatici. O
+922.01
+
+Ordinanza
 
 Art. 3
-
-922.01
 
 Autorizzazioni eccezionali
 
@@ -340,9 +340,9 @@ La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 
-Protezione dei mammiferi e degli uccelli selvatici. O
-
 922.01
+
+Ordinanza
 
 definire zone di tranquillità per la selvaggina e i percorsi e sentieri utilizzabili al loro
 interno.
@@ -456,10 +456,10 @@ Commercio di animali protetti
 animali nati in cattività per i quali esiste un attestato di allevamento oppure che sono
 adeguatamente contrassegnati nonché gli stambecchi catturati giusta l’articolo 4
 capoverso 4.
-2 Sono salve le disposizioni dell’ordinanza del 19 agosto 198121 sulla conservazione
-delle specie relative all’importazione, al transito e all’esportazione.
+2 Sono fatte salve le disposizioni dell’ordinanza del 4 settembre 201321 sulla circolazione delle specie di fauna e di flora protette relative all’importazione, al transito e
+all’esportazione.22
 
-Art. 822
+Art. 823
 
 Messa in libertà di animali indigeni
 
@@ -488,22 +488,22 @@ L’autorizzazione è rilasciata solo se sono adempiute le condizioni di cui al 
 3 Gli animali messi in libertà devono essere marcati e annunciati (art. 13 cpv. 4).
 
 21
-
 22
+23
 
 6
 
-[RU 1981 1248 2072, 1987 1480, 1988 517 art. 20 n. 1, 1990 867, 1991 1635, 1998 708 n.
-II 1822 art. 27, 2000 312, 2001 1191 art. 51 n. 1, 2006 4705 n. II 33, 2007 1469 all. 4 n.8.
-RU 2007 2661 art. 42]. Vedi ora l’O del 18 apr. 2007 (RS 453).
+RS 453.0
+Nuovo testo giusta il n. II 5 dell’all. all’O del 4 sett. 2013 sulla circolazione delle specie di
+fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
 Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
 (RU 2012 3683).
 
-Protezione dei mammiferi e degli uccelli selvatici. O
-
-Art. 8bis 23
-
 922.01
+
+Ordinanza
+
+Art. 8bis 24
 
 Gestione di animali non indigeni
 
@@ -543,11 +543,11 @@ Misure di autodifesa contro gli animali di specie protette
 
 1 Possono essere prese misure di autodifesa contro gli animali delle seguenti specie:
 
-stornelli e merli.24
+stornelli e merli.25
 2 I Cantoni designano i mezzi autorizzati e determinano chi può prendere misure di
 
 autodifesa, in quale regione e in quale momento.
-Art. 1025
+Art. 1026
 
 Risarcimento e prevenzione dei danni
 
@@ -555,9 +555,9 @@ Risarcimento e prevenzione dei danni
 
 danni causati dalla selvaggina:
 
-23
 24
 25
+26
 
 a.
 
@@ -587,10 +587,10 @@ costi rimanenti.
 nati alla prevenzione dei danni da selvaggina causati da linci, orsi o lupi..
 5 L’UFAM può ordinare misure contro castori, lontre e aquile che causano danni
 
-rilevanti.26
-6 ...27
+rilevanti.27
+6 ...28
 
-Art. 10bis 28
+Art. 10bis 29
 
 Strategie di tutela di singole specie animali
 
@@ -643,9 +643,9 @@ a condizioni.
 la pratica, di biologia della fauna selvatica e d’ornitologia, in particolare le ricerche
 sulla protezione delle specie, sui pregiudizi arrecati ai biotopi, sui danni della selvaggina e sulle malattie degli animali selvatici.
 
-26
 27
 28
+29
 
 8
 
@@ -654,9 +654,9 @@ Nuovo testo giusta il n. I dell’O del 15 gen. 2003, in vigore dal 1° feb. 200
 Abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 15 lug. 2012 (RU 2012 3683).
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 
-Protezione dei mammiferi e degli uccelli selvatici. O
-
 922.01
+
+Ordinanza
 
 3 Per promuovere la ricerca scientifica, l’UFAM può, d’intesa con gli organi canto-
 
@@ -694,20 +694,20 @@ cacciatore è di 2 milioni di franchi.
 Sezione 6: Esecuzione
 Art. 15
 
-Esecuzione della legge sulla caccia29 da parte dei Cantoni
+Esecuzione della legge sulla caccia30 da parte dei Cantoni
 
 I Cantoni emanano disposizioni d’esecuzione entro cinque anni dall’entrata in vigore
 della legge sulla caccia.
 
-29
+30
 
 Nuova espressione giusta il n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012
-(RU 2012 3683). Di detta mod. é tenuto conto in tutto il presente testo.
+(RU 2012 3683). Di detta mod. é tenuto conto in tutto il testo.
 
 9
 
 922.01
-Art. 15a30
+Art. 15a31
 
 Caccia
 
@@ -716,7 +716,7 @@ Esecuzione della legge sulla caccia da parte della Confederazione
 Nell’applicare altre leggi federali, accordi internazionali o decisioni internazionali
 concernenti punti disciplinati dalla presente ordinanza, le autorità federali eseguono
 in tal ambito anche la presente ordinanza. Esse consultano i Cantoni prima di prendere una decisione. La collaborazione dell’UFAM è retta dagli articoli 62a e 62b
-della legge federale del 21 marzo 199731 sull’organizzazione del Governo e dell’Amministrazione.
+della legge federale del 21 marzo 199732 sull’organizzazione del Governo e dell’Amministrazione.
 Art. 16
 
 Statistica federale della caccia
@@ -744,19 +744,19 @@ UFAM
 1 L’UFAM vigila sull’esecuzione della legge sulla caccia.
 2 Esso emana le disposizioni secondo l’articolo 10 capoversi 1 e 3 e l’articolo 11
 
-capoverso 1.32
+capoverso 1.33
 3 Esso stabilisce i modelli di geodati e i modelli di rappresentazione minimi per i
 
 geodati di base ai sensi della presente ordinanza per i quali è designato quale servizio
 specializzato della Confederazione nell’allegato 1 dell’ordinanza del 21 maggio
-200833 sulla geoinformazione.34
-
-30
+200834 sulla geoinformazione.35
 
 31
+
 32
 33
 34
+35
 
 10
 
@@ -770,11 +770,11 @@ RS 510.620
 Introdotto dal n. 14 dell’all. 2 all’O del 21 mag. 2008 sulla geoinformazione, in vigore
 dal 1° lug. 2008 (RU 2008 2809).
 
-Protezione dei mammiferi e degli uccelli selvatici. O
-
-Art. 18bis 35
-
 922.01
+
+Ordinanza
+
+Art. 18bis 36
 
 Modifica degli elenchi di cui agli allegati 1 e 2
 
@@ -787,24 +787,24 @@ Art. 19
 
 Diritto previgente: abrogazione
 
-L’ordinanza d’esecuzione, del 7 giugno 197136, della legge federale su la caccia e la
+L’ordinanza d’esecuzione, del 7 giugno 197137, della legge federale su la caccia e la
 protezione degli uccelli è abrogata.
 Art. 20
 
 Modificazione del diritto vigente
 
-…37
-Art. 2138
+…38
+Art. 2139
 Art. 22
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° aprile 1988.
 
-35
 36
 37
 38
+39
 
 Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 [RU 1971 851]
@@ -817,7 +817,7 @@ Abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 15 lug. 2012 (RU 20
 
 Caccia
 
-Allegato 139
+Allegato 140
 (art. 8bis cpv. 2)
 
 Specie animali non indigene la cui importazione e detenzione
@@ -871,12 +871,12 @@ Parrocchetto monaco
 Parrocchetto dal collare
 Ibridi fra animali selvatici e
 animali domestici che secondo l’articolo 86
-dell’ordinanza del 23 aprile 200840 sulla
+dell’ordinanza del 23 aprile 200841 sulla
 protezione degli animali sono equiparati agli
 animali selvatici.
 
-39
 40
+41
 
 12
 
@@ -885,9 +885,9 @@ RS 455.1
 
 922.01
 
-Protezione dei mammiferi e degli uccelli selvatici. O
+Ordinanza
 
-Allegato 241
+Allegato 242
 (art. 8bis cpv. 2)
 
 Specie animali non indigene la cui importazione e
@@ -903,7 +903,7 @@ Scoiattolo grigio
 Gobbo della Giamaica
 Ibridi di rapace
 
-41
+42
 
 Introdotto dall’O del 27 giu. 2012, in vigore dal 15 lug. 2012 (RU 2012 3683).
 
