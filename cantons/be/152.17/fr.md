@@ -3,289 +3,418 @@ jurisdiction: "BE"
 number: "152.17"
 title: "Verordnung über die Klassifizierung, die Veröffentlichung und die Archivierung von Dokumenten zu Regierungsratsgeschäften"
 lang: "fr"
-version: "2011-05-01"
-source: "https://www.lexfind.ch/tolv/132565/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/132581/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23615"
 format: "pdf"
 ---
 
+1
+
 152.17
-16 décembre 2009
 
 Ordonnance
-sur la classification, la publication et l'archivage des arrêtés du
-Conseil-exécutif et des rapports y relatifs (Ordonnance sur la
-classification, OCACE)
+sur la classification, la publication et l'archivage des documents relatifs
+aux affaires du Conseil-exécutif (Ordonnance sur la classification,
+OCACE)
+du 13.03.2013 (état au 01.10.2013)
+
 Le Conseil-exécutif du canton de Berne,
-vu l'article 36, alinéa 1 de la loi du 2 novembre 1993 sur l'information du public (loi sur l'information; LIn)
-[RSB 107.1] , l'article 50, lettre a de la loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de
-l'administration (loi d'organisation, LOCA) [RSB 152.01] et l'article 38 de la loi du 19 février 1986 sur la
-protection des données (LCPD) [RSB 152.04],
-sur proposition de la Chancellerie d'Etat,
+vu l’article 36, alinéa 1 de la loi du 2 novembre 1993 sur l’information du public
+(loi sur l’information; LIn)1), l’article 50, lettre a de la loi du 20 juin 1995 sur
+l’organisation du Conseil-exécutif et de l’administration (loi d’organisation,
+LOCA)2) et l’article 38 de la loi du 19 février 1986 sur la protection des données
+(LCPD)3),
+sur proposition de la Chancellerie d’Etat,
 arrête:
-1. Objet et but
+
+1 Objet et but
 Art. 1
-1 La présente ordonnance fixe les mesures requises pour la classification et l’archivage des arrêtés du
+1
+La présente ordonnance fixe les mesures requises pour la classification et
+l’archivage des documents relatifs aux affaires du Conseil-exécutif, et règle
+l’accès du public à ceux-ci.
+2
 
-Conseil-exécutif ainsi que des rapports y relatifs, et réglemente notamment leur publication.
-2 Elle garantit au public l’accès aux arrêtés du Conseil-exécutif et aux rapports y relatifs et assure la
+Dans les limites de la législation sur la protection de l’information et sur la
+protection des données, elle garantit l’accès du public aux documents relatifs
+aux affaires du Conseil-exécutif et assure la protection des informations non
+destinées au public, notamment des données personnelles, et la protection du
+principe de collégialité.
+3
 
-protection des informations non destinées au public, notamment des données personnelles.
-2. Classification
+Constituent une affaire du Conseil-exécutif tous les arrêtés du Conseilexécutif, les documents qui servent à justifier les propositions et les autres
+documents éventuels qui concernent l’affaire.
+
+1)
+
+RSB 107.1
+RSB 152.01
+3)
+RSB 152.04
+* Tableaux des modifications à la fin du document
+13-19
+2)
+
+152.17
+
+2
+
+2 Classification
 Art. 2
 Catégories de classification
-1 Tous les arrêtés du Conseil-exécutif sont classés dans l’une des catégories suivantes en fonction du
-
-niveau de protection de leur contenu:
+1
+Les documents relatifs aux affaires du Conseil-exécutif sont classés dans
+l’une des catégories suivantes en fonction du niveau de protection de leur
+contenu:
 a
-
-catégorie A (secret),
-
 b
-
-catégorie B (confidentiel),
-
 c
 
-catégorie C (public).
-
-2 La même catégorie de classification s’applique à l’arrêté et au rapport y relatif.
-
+«secret»,
+«confidentiel»,
+«interne».
+2
+Des catégories de classification différentes peuvent être appliquées à
+l’intérieur d’une même affaire si le besoin de protection diffère d’un document à
+l’autre.
 Art. 3
-Catégorie A
-1 Sont classés dans la catégorie A (secret) notamment les arrêtés du Conseil-exécutif et les rapports dont
-
-le contenu ne peut être connu que d’un nombre très réduit de personnes, parce que
+Documents secrets
+1
+Sont classés secrets les documents relatifs aux affaires du Conseil-exécutif
+dont le contenu ne peut être connu que d’un nombre très réduit de personnes,
+parce que
 a
 
-sa révélation à des personnes non autorisées pourrait considérablement entraver ultérieurement
-le processus de décision du Conseil-exécutif,
-
+sa révélation à des personnes non autorisées pourrait considérablement
+entraver ultérieurement le processus de décision du Conseil-exécutif;
 b
-
-sa révélation à des personnes non autorisées pourrait compromettre considérablement la
-sécurité publique ou la sécurité de particuliers,
-
+sa révélation à des personnes non autorisées pourrait compromettre
+considérablement la sécurité publique ou la sécurité de particuliers;
 c
-
-les documents contiennent des informations boursières sur des entreprises dont le canton détient
-des participations, ou
-
+les documents contiennent des informations boursières sur des
+entreprises dont le canton détient des participations, ou
 d
-
-sa révélation à des personnes non autorisées pourrait d’autres manières encore causer des
-dommages considérables.
-
-2 Sont également classés dans la catégorie A (secret) les arrêtés du Conseil-exécutif qui
-
+sa révélation à des personnes non autorisées pourrait d’autres manières
+encore causer des dommages considérables.
+2
+Sont également classés secrets les documents relatifs aux affaires du
+Conseil-exécutif qui
 a
-
-doivent être rangés dans cette catégorie en raison d’obligations légales ou contractuelles de
-garder le secret, ou
-
 b
 
-se basent sur des documents que des autorités étrangères, fédérales ou cantonales et
-communales ont classés dans une catégorie comparable.
+doivent être rangés dans cette catégorie en raison d’obligations légales
+ou contractuelles de garder le secret, ou
+se basent sur des documents que des autorités étrangères, fédérales ou
+cantonales et communales ont classés dans une catégorie comparable.
 
 Art. 4
-Catégorie B
-1 Sont classés dans la catégorie B (confidentiel) les arrêtés du Conseil-exécutif et les rapports
-
+Documents confidentiels
+1
+Sont classés confidentiels les documents relatifs aux affaires du Conseilexécutif
 a
 
-dont la révélation à des personnes non autorisées pourrait sensiblement entraver le processus
-de décision d'une autorité ou la mise en oeuvre conforme aux objectifs de mesures concrètes
-décidées par une autorité,
+dont la révélation à des personnes non autorisées pourrait sensiblement
+entraver le processus de décision d’une autorité ou la mise en œuvre
+conforme aux objectifs de mesures concrètes décidées par une autorité;
+
+3
+
+152.17
 
 b
 
-dont la révélation à des personnes non autorisées compromettrait la sécurité publique ou la
-sécurité de particuliers,
-
+dont la révélation à des personnes non autorisées compromettrait la
+sécurité publique ou la sécurité de particuliers;
 c
-
-qui contiennent des données personnelles particulièrement dignes de protection au sens de
-l'article 3 LCPD [RSB 152.04],
-
+qui contiennent des données personnelles particulièrement dignes de
+protection au sens de l’article 3 LCPD;
 d
-
-qui contiennent des données sur la situation familiale ou financière de particuliers,
-
+qui contiennent des données dignes de protection sur la situation familiale
+ou financière de particuliers;
 e
-
-... [Abrogée le 2. 3. 2011]
-
+qui contiennent des secrets d’affaires, des secrets professionnels ou des
+secrets de fabrication, ou
 f
-
-qui contiennent des secrets d'affaires, des secrets professionnels ou des secrets de fabrication,
-ou
-
-g
-
-qui concernent des procédures de recours.
-
-2 Sont également classés dans la catégorie B (confidentiel) les arrêtés du Conseil-exécutif qui
-
+qui concernent des procédures administratives et de recours.
+2
+Sont également classés confidentiels les documents relatifs aux affaires du
+Conseil-exécutif qui
 a
-
-doivent être rangés dans cette catégorie en raison d'obligations légales ou contractuelles de
-garder le secret, ou
-
 b
 
-se basent sur des documents que des autorités étrangères, fédérales ou cantonales et
-communales ont classés dans une catégorie comparable.
+doivent être rangés dans cette catégorie en raison d’obligations légales
+ou contractuelles de garder le secret, ou
+se basent sur des documents que des autorités étrangères, fédérales ou
+cantonales et communales ont classés dans une catégorie comparable.
 
 Art. 5
-Catégorie C
-1 Sont classés dans la catégorie C (public) tous les arrêtés du Conseil-exécutif et tous les rapports qui ne
+Documents internes
+1
+Sont classés internes les documents relatifs aux affaires du Conseil-exécutif
+qui ne relèvent ni de la catégorie «secret», ni de la catégorie «confidentiel»,
+mais dont le contenu n’est pas publiable en raison d’intérêts dignes de
+protection.
+2
 
-relèvent ni de la catégorie A, ni de la catégorie B.
-2 Sont classés dans la catégorie C (public)
+Les documents qui servent à motiver la proposition faite au Conseil-exécutif
+et à forger l’avis de ses membres sont en principe classés au minimum dans la
+catégorie «interne» et ne sont pas publiés. En font en particulier partie la fiche
+signalétique signée par le membre du Conseil-exécutif compétent, les
+éventuelles lettres d’accompagnement et l’ensemble des documents du
+corapport.
+3
 
-a
-
-les actes législatifs,
-
-b
-
-les affaires de crédit à l'intention du Grand Conseil,
-
-c
-
-les réponses données aux interventions parlementaires.
-
-3 Sont généralement classés dans la catégorie C (public)
-
-a
-
-les arrêtés de dépenses, [Teneur du 2. 3. 2011]
-
-b
-
-les arrêtés sur les nominations, les élections et les démissions,
-
-c
-
-les arrêtés sur les délégations du Conseil-exécutif.
-
+La classification de documents dans la catégorie «interne» tient compte des
+principes de la législation sur l’information et la protection des données.
 Art. 6
-Compétences
-1 Les Directions et la Chancellerie d’Etat sont responsables de la classification des arrêtés dans leurs
+Documents non classifiés
+1
+Les documents relatifs aux affaires du Conseil-exécutif non classifiés ou dont
+la classification, limitée dans le temps, est échue sont publics.
 
-domaines de compétences respectifs.
-2 Elles fixent leurs compétences de classification dans leur règlement.
-3 Si plusieurs Directions présentent une proposition conjointe, sa classification incombe à la Direction en
+152.17
 
-charge.
+4
+
 Art. 7
-Prescriptions de traitement
-1 Les Directions et la Chancellerie d’Etat mentionnent la catégorie de classification sur les projets
+Compétences
+1
+Les Directions et la Chancellerie d’Etat sont responsables de la classification
+et du marquage des documents relatifs aux affaires du Conseil-exécutif dans
+leurs domaines de compétences respectifs. Elles proposent au Conseilexécutif un marquage approprié des documents.
+2
 
-d’arrêtés.
-2 Les arrêtés de catégorie A (secret) et les rapports y relatifs sont remis aux membres du Conseil-exécutif
+Elles définissent leurs compétences de classification dans leur règlement et
+enseignent les règles de traitement des documents relatifs aux affaires du
+Conseil-exécutif classifiés aux personnes qui y ont accès.
+3
 
-et au chancelier ou à la chancelière sous forme d’exemplaires numérotés. Leur remise est consignée dans
-un procès-verbal.
-3 La Chancellerie d’Etat peut fixer des prescriptions de traitement supplémentaires dans des instructions
-
-internes.
+Si plusieurs Directions présentent une proposition conjointe, sa classification
+incombe à la Direction en charge.
 Art. 8
-Limitation de durée
-La classification d’un arrêté dans la catégorie A (secret) ou B (confidentiel) peut être limitée dans le
-temps.
-3. Publication et consultation
-Art. 9 [Teneur du 2. 3. 2011]
+Prescriptions de traitement
+1
+Les Directions et la Chancellerie d’Etat indiquent la catégorie de classification
+sur les documents relatifs aux affaires du Conseil-exécutif. Les documents non
+classifiés ne portent aucune marque distinctive.
+2
+
+Les documents secrets sont remis aux membres du Conseil-exécutif et au
+chancelier ou à la chancelière sous forme d’exemplaires numérotés, dans une
+enveloppe scellée, libellée à leur nom.
+3
+
+Les documents confidentiels sont remis aux membres du Conseil-exécutif, au
+secrétaire général ou à la secrétaire générale, au chancelier ou à la
+chancelière, au vice-chancelier ou à la vice-chancelière et au chef ou à la
+cheffe de l’Office de la communication soit au format électronique à l’aide d’un
+système respectant les mesures de sécurité informatique appropriées, soit sur
+papier, dans une enveloppe scellée, libellée à leur nom.
+4
+
+L’établissement de documents relatifs aux affaires du Conseil-exécutif secrets
+ou confidentiels, leur communication et le fait de les rendre accessibles doivent
+être limités à un strict minimum. Les personnes habilitées à recevoir ces
+documents les transmettent avec retenue et sous leur propre responsabilité.
+5
+
+Les documents internes relatifs aux affaires du Conseil-exécutif peuvent,
+d’après la législation sur la protection des données, être modifiés, transmis et
+conservés dans la mesure où la préparation et le suivi des affaires du Conseilexécutif l’exigent. Les autorités compétentes au sens de l’article 7 fixent la
+répartition et les droits d’accès dans leurs domaines de responsabilités.
+6
+
+La Chancellerie d’Etat peut fixer des prescriptions
+supplémentaires dans des instructions internes.
+
+de
+
+traitement
+
+5
+
+152.17
+
+3 Publication et consultation
+Art. 9
 Principe
-1 Les arrêtés du Conseil-exécutif de catégorie C (public) sont publiés sur Internet.
-2 Les rapports concernant les actes législatifs sont également publiés sur Internet.
-3 Les Directions et la Chancellerie d'Etat décident de l'accès du public aux autres rapports. Sur demande
+1
+Les documents relatifs aux affaires du Conseil-exécutif non classifiés sont
+accessibles sur Internet après la décision.
+2
 
-des Directions, la Chancellerie d'Etat peut publier des rapports de catégorie C (public) sur Internet.
-4 Le Conseil-exécutif peut, sur demande de la Direction compétente ou de la Chancellerie d'Etat,
-
-ordonner la publication de ses arrêtés et de ses rapports de catégorie B (confidentiel) si [Ancien alinéa 2]
+Le Conseil-exécutif peut, sur proposition de la Direction compétente ou de la
+Chancellerie d’Etat, ordonner la publication sur Internet de ses arrêtés et de
+documents s’y rapportant confidentiels ou internes si
 a
-
-l'arrêté est d'une importance fondamentale,
-
 b
-
-toutes les informations dignes de protection (notamment les données à caractère personnel)
-peuvent être facilement supprimées de l'arrêté, et
-
 c
 
-que l'arrêté n'en perde pas sa teneur informative essentielle.
+l’arrêté est d’une importance fondamentale;
+toutes les informations dignes de protection (notamment les données à
+caractère personnel) peuvent être facilement supprimées de l’arrêté, et
+que l’arrêté n’en perde pas sa teneur informative essentielle.
 
 Art. 10
-Protection des données
-1 Avant la classification d’un arrêté ou d’un rapport contenant des données personnelles, les services
-
-compétents au sens de l’article 6 vérifient si la publication sur Internet pourrait engendrer des risques
-particuliers pour les personnes concernées. Il sera renoncé à la publication si une personne concernée
-rend préalablement vraisemblable un intérêt privé ou public prépondérant qui s’y oppose.
-2 Les personnes concernées peuvent faire valoir leurs droits au sens des articles 13 et 20 ss LCPD [RSB
-
-152.04], notamment le droit de blocage, le droit d’accès et le droit d'exiger la rectification de données
-
-inexactes.
+Délai de communicabilité
+1
+Lorsque le contenu de documents non classifiés est digne de protection pour
+une durée définie après la décision, un délai de communicabilité doit être
+prévu.
 Art. 11
-Compétences
-1 La publication sur Internet est du ressort de la Chancellerie d'Etat.
-2 Les Directions sont responsables de la préparation, pour leur publication sur Internet, des arrêtés et des
+Protection des données
+1
+Avant la classification de documents relatifs aux affaires du Conseil-exécutif
+contenant des données personnelles, les services compétents au sens de
+l’article 7 vérifient si la publication sur Internet pourrait engendrer un risque
+particulier pour les personnes concernées. Il sera renoncé à la publication si
+une personne concernée rend préalablement vraisemblable un intérêt privé ou
+public prépondérant qui s’y oppose.
+2
 
-rapports qui relèvent de leurs domaines de compétences, notamment dans le cas d'une publication au
-sens de l'article 9, alinéa 4. Elles mettent à disposition de la Chancellerie d'Etat une version électronique
-du document à publier. [Teneur du 2. 3. 2011]
+Les personnes concernées peuvent faire valoir leurs droits au sens des
+articles 13 et 20 ss LCPD, notamment le droit de blocage, le droit d’accès et le
+droit d’exiger la rectification de données inexactes.
 Art. 12
-Réserve de la publication officielle
-La publication officielle est réservée, dans la mesure où elle est prévue.
+Compétences
+1
+La publication sur Internet est du ressort de la Chancellerie d’Etat.
+2
+
+Les Directions sont responsables de la préparation, pour leur publication sur
+Internet, des documents relatifs aux affaires du Conseil-exécutif qui relèvent de
+leurs domaines de compétences. Elles mettent les documents à disposition de
+la Chancellerie d’Etat au format électronique.
+
+152.17
+
+6
+
 Art. 13
 Consultation
-1 La consultation des arrêtés du Conseil-exécutif des catégories A (secret) et B (confidentiel) et des
+1
+La consultation des documents relatifs aux affaires du Conseil-exécutif
+classifiés est régie par les dispositions sur la consultation des dossiers (Art. 27
+ss LIn).
+2
 
-rapports y relatifs est régie par les dispositions sur la consultation des dossiers (art. 27 ss LIn [RSB 107.1]).
+Le droit de consulter les documents relatifs aux affaires du Conseil-exécutif
+classés secrets est accordé, en dérogation à l’article 7 de l’ordonnance du 26
+octobre 1994 sur l’information du public (ordonnance sur l’information; OIn) 1),
+par le conseiller ou la conseillère d’Etat compétent ou par le chancelier ou la
+chancelière.
 
-2 Le droit de consulter les arrêtés du Conseil-exécutif de catégorie A (secret) est accordé, en dérogation à
-
-l’article 7 de l’ordonnance du 26 octobre 1994 sur l’information du public (ordonnance sur l’information;
-OIn) [RSB 107.111], par le chef ou la cheffe de la Direction compétente.
-4. Enregistrement et archivage
+4 Enregistrement et archivage
 Art. 14
 Enregistrement
-1 La Chancellerie d’Etat peut enregistrer les arrêtés du Conseil-exécutif et les rapports des trois
+1
+La Chancellerie d’Etat enregistre les affaires et les documents confidentiels et
+internes dans des systèmes électroniques prévus à cet effet.
+2
 
-catégories dans des systèmes électroniques prévus à cet effet.
-2 Elle édicte des instructions sur les mesures organisationnelles et techniques nécessaires à la protection
-
-des informations confidentielles et secrètes. Elle tient notamment compte des articles 4 et suivants de
-l’ordonnance du 22 octobre 2008 sur la protection des données (OPD) [RSB 152.040.1] .
+Elle édicte des instructions sur les mesures organisationnelles et techniques
+nécessaires à la protection des informations classifiées. Elle tient notamment
+compte des articles 4 et suivants de l’ordonnance du 22 octobre 2008 sur la
+protection des données (OPD)2).
 Art. 15
 Archivage
-1 La Chancellerie d’Etat assure l’archivage intermédiaire des arrêtés du Conseil-exécutif sur support
+1
+La Chancellerie d’Etat assure l’archivage intermédiaire des arrêtés du
+Conseil-exécutif sur support papier, à l’exception des arrêtés classés secrets.
+2
 
-papier.
-2 La conservation permanente des arrêtés du Conseil-exécutif, des rapports et des autres dossiers sur
+La conservation permanente des arrêtés du Conseil-exécutif est régie par la
+législation sur l’archivage.
 
-lesquels se basent les décisions est régie par la législation sur l’archivage.
-5. Dispositions finales
+5 Dispositions finales
 Art. 16
-Modification d’un acte législatif
-L’ordonnance du 26 octobre 1994 sur l’information du public (ordonnance sur l’information; OIn) [RSB
-107.111] est modifié comme suit:
+Modification d’actes législatifs
+1
+Les textes législatifs suivants sont modifiés:
+1.
+2.
+
+1)
+2)
+3)
+4)
+
+Ordonnance du 26 juin 1996 sur les procédures de consultation et de
+corapport (OPC)3)):
+Ordonnance du 18 octobre 1995 sur l’organisation du Conseil-exécutif
+(Ordonnance d’organisation CE; OO CE)4):
+RSB 107.111
+RSB 152.040.1
+RSB 152.025
+RSB 152.11
+
+7
+
+152.17
 
 Art. 17
+Abrogation d’un acte législatif
+1
+L’ordonnance du 16 décembre 2009 sur la classification, la publication et
+l’archivage des arrêtés du Conseil-exécutif et des rapports y relatifs
+(ordonnance sur la classification, OCACE) (RSB 152.17) est abrogée.
+Art. 18
 Entrée en vigueur
-La présente ordonnance entre en vigueur le 1er juin 2010.
-Berne, le 16 décembre 2009
+1
+La présente ordonnance entre en vigueur le 1er octobre 2013.
+
+Berne, le 13 mars 2013
+
 Au nom du Conseil-exécutif,
-le président: Käser
+le président: Rickenbacher
 le chancelier: Nuspliger
-Appendice
-16.12.2009 O
-ROB 10–7; en vigueur dès le 1. 6. 2010
+
+152.17
+
+8
+
+Tableau des modifications par date de décision
+Décision
+13.03.2013
+
+Entrée en
+vigueur
+01.10.2013
+
+Elément
+
 Modification
-2.3.2011 O
-ROB 11–27; en vigueur dès le 1. 5. 2011
+
+Référence ROB
+
+Texte législatif
+
+première version
+
+13-19
+
+9
+
+152.17
+
+Tableau des modifications par disposition
+Elément
+
+Décision
+
+Texte législatif
+
+13.03.2013
+
+Entrée en
+vigueur
+01.10.2013
+
+Modification
+
+Référence ROB
+
+première version
+
+13-19
