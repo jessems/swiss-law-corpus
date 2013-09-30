@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "231.31"
 title: "Ergänzende Verordnung über das Arbeitsverhältnis der Lehrpersonen an Berufs- und Weiterbildungszentren"
 lang: "de"
-version: "2012-08-01"
-source: "https://www.lexfind.ch/tolv/79286/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/79293/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15968"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Ergänzende Verordnung über das Arbeitsverhältnis der
 Lehrpersonen an Berufs- und Weiterbildungszentren*
-vom 8. März 2005 (Stand 19. Juni 2012)
+vom 8. März 2005 (Stand 1. Oktober 2013)
 
 Die Regierung
 erlässt
@@ -30,18 +30,17 @@ Art. 1*
 
 Geltung
 
-1
-
 Dieser Erlass gilt für das Arbeitsverhältnis der Lehrpersonen an kantonalen Berufs- und Weiterbildungszentren (im Folgenden BWZ) sowie sachgemäss an Berufsfachschulen von nichtstaatlichen Trägern nach Art. 9 Abs. 3 des Einführungsgesetzes zur Bundesgesetzgebung über die Berufsbildung vom 23. September
 20074.
+1
+
 2
 
 Soweit er keine Regelung enthält, gilt das Personalgesetz vom 25. Januar 20115.
 
 3
 
-Dieser Erlass gilt nicht für Lehrpersonen an Weiterbildungsabteilungen der
-BWZ.
+Dieser Erlass gilt nicht für Lehrpersonen an Weiterbildungsabteilungen der BWZ.
 
 II. Arbeitsverhältnis*
 Art. 2*
@@ -50,10 +49,9 @@ Art. 2*
 
 Zuständigkeit
 
-1
-
 Das Schulreglement des BWZ regelt die Zuständigkeit für das Arbeitsverhältnis,
 soweit dieser Erlass nichts Besonderes bestimmt.
+1
 
 1
 2
@@ -63,7 +61,8 @@ soweit dieser Erlass nichts Besonderes bestimmt.
 
 Aufgehoben durch Personalgesetz, sGS 143.1.
 sGS 140.1.
-Abgekürzt EVA-MS. Art. 8 Abs. 2 zweiter Satz in Vollzug ab 1. Januar 2006 für Beförderun gen auf 1. Januar 2007, übrige Bestimmungen in Vollzug ab 1. August 2005.
+Abgekürzt EVA-BS. Art. 8 Abs. 2 zweiter Satz in Vollzug ab 1. Januar 2006 für Beförderungen
+auf 1. Januar 2007, übrige Bestimmungen in Vollzug ab 1. August 2005.
 sGS 231.1
 sGS 143.1.
 
@@ -74,11 +73,11 @@ Art. 3*
 
 Unbefristetes oder befristetes Arbeitsverhältnis
 
+Einen unbefristeten Arbeitsvertrag erhält, wer die Aus- und Weiterbildung für
+eine Laufbahn nach dem Anhang zu diesem Erlass nachweist und wem für voraussichtlich zwei Jahre Jahreswochenlektionen nach Art. 10 dieses Erlasses zugesichert
+werden können. Ein neues Arbeitsverhältnis kann in den ersten zwei Jahren befristet werden.
 1
 
-Einen unbefristeten Arbeitsvertrag erhält, wer die Aus- und Weiterbildung für
-eine Laufbahn nach dem Anhang zu diesem Erlass nachweist und wem für voraussichtlich zwei Jahre Jahreswochenlektionen nach Art. 10 dieses Erlasses zugesichert werden können. Ein neues Arbeitsverhältnis kann in den ersten zwei Jahren
-befristet werden.
 2
 
 In den übrigen Fällen wird befristet angestellt.
@@ -86,8 +85,6 @@ In den übrigen Fällen wird befristet angestellt.
 Art. 4*
 
 Berufsauftrag
-
-1
 
 Der Berufsauftrag umfasst die Arbeitsfelder:
 a) Unterrichten mit den Bereichen:
@@ -99,6 +96,8 @@ b) Schule mit den Bereichen:
 1. Gestalten und Entwickeln der Schule;
 2. Mitwirkung bei der Gestaltung des täglichen Schullebens;
 c) Lehrperson mit dem Bereich der beruflichen und persönlichen Weiterbildung.
+1
+
 2
 
 Das Bildungsdepartement regelt die Einzelheiten.
@@ -108,32 +107,28 @@ Art. 5*
 Lohn
 a) Grundsatz
 
+Der Lohn richtet sich nach der möglichen Laufbahn nach dem Anhang zu diesem Erlass.
 1
 
-Der Lohn richtet sich nach der möglichen Laufbahn nach dem Anhang zu diesem Erlass.
 Art. 6
 
 b) Laufbahnjahre
-
-1
 
 Voll als Laufbahnjahr nach dem Anhang zu diesem Erlass werden angerechnet:
 a) Unterricht an einer öffentlichen oder öffentlich anerkannten Schule nach abgeschlossener Ausbildung von wenigstens 400 Lektionen je Jahr;
 b) Berufstätigkeit mit Bezug zum Berufsauftrag nach Erlangung eines Universitäts- oder Fachhochschulabschlusses oder eines höheren Berufsabschlusses
 wie Technikerschule oder Meisterprüfung zu wenigstens 50 Prozent.
-2
+1
 
 Zur Hälfte als Laufbahnjahr nach dem Anhang zu diesem Erlass werden angerechnet:
 1. Unterricht an einer öffentlichen oder öffentlich anerkannten Schule nach abgeschlossener Ausbildung von weniger als 400 Lektionen je Jahr;
 2. Berufstätigkeit ohne Bezug zum Berufsauftrag zu wenigstens 50 Prozent;
+3. Erziehungs- und Betreuungsarbeit.
+2
 
 2
 
 231.31
-3.
-
-Erziehungs- und Betreuungsarbeit.
-
 3
 
 Berücksichtigt wird nur eine Tätigkeit je Kalenderjahr.
@@ -146,24 +141,24 @@ Art. 7
 
 c) Marktzulage
 
-1
-
 Erfordert es der Arbeitsmarkt, kann das Amt für Berufsbildung auf Antrag der
 anstellenden Stelle im Einzelfall eine einmalige Zulage von höchstens Fr. 10 000.–
 bewilligen.
+1
+
 Art. 8*
 
 d) Beförderung
 
-1
-
 Innerhalb der Lohnklassen einer Laufbahn nach dem Anhang zu diesem Erlass
 wird befördert, wer gute Leistungen erbringt.
-2
+1
 
 In die höhere Lohnklasse einer Laufbahn nach dem Anhang zu diesem Erlass
 kann befördert werden, wer gute oder besonders gute Leistungen erbringt. Das
 Amt für Berufsbildung regelt das Verfahren zur Feststellung.
+2
+
 3
 
 Vorbehalten bleibt Art. 71 der Personalverordnung vom 13. Dezember 20116.
@@ -172,22 +167,22 @@ Art. 8bis*
 
 Dienstjahre für die Treueprämien
 
-1
-
 Für die Treueprämien werden die an einer öffentlichen Schule des Kantons oder
 einer St.Galler Gemeinde geleisteten Dienstjahre angerechnet.
+1
+
 Art. 9*
 
 Kündigung und Übertritt in den Ruhestand
 
+Das unbefristete Arbeitsverhältnis und das befristete Arbeitsverhältnis, das länger
+als ein Semester dauert, können bis Ende Oktober oder Ende April schriftlich auf
+Semesterende gekündigt werden.
 1
-
-Das unbefristete Arbeitsverhältnis und das befristete Arbeitsverhältnis, das länger als ein Semester dauert, können bis Ende Oktober oder Ende April schriftlich
-auf Semesterende gekündigt werden.
-2
 
 Der Übertritt in den Ruhestand erfolgt nach dem Personalgesetz vom 25. Januar
 2011.7
+2
 
 III. Unterrichtsverpflichtung
 Art. 10*
@@ -196,10 +191,10 @@ Art. 10*
 
 Volle Unterrichtsverpflichtung
 
-1
-
 Die volle Unterrichtsverpflichtung richtet sich nach den Laufbahnen nach dem
 Anhang zu diesem Erlass.
+1
+
 6
 7
 
@@ -209,32 +204,43 @@ sGS 143.1.
 3
 
 231.31
+Bei reduzierter Unterrichtsverpflichtung kann in der Arbeitsvertrag eine Bandbreite von höchstens fünf Jahreswochenlektionen bestimmt werden.
 2
 
-Bei reduzierter Unterrichtsverpflichtung kann in der Arbeitsvertrag eine Bandbreite von höchstens fünf Jahreswochenlektionen bestimmt werden.
+Ab dem Semester nach Erfüllung des 60. Altersjahrs erfolgt bei voller Unterrichtsverpflichtung eine Altersentlastung um drei Jahreswochenlektionen. Bei reduzierter Unterrichtsverpflichtung erfolgt die Altersentlastung anteilmässig.
 3
 
-Ab dem Semester nach Erfüllung des 60. Altersjahrs erfolgt bei voller Unterrichtsverpflichtung eine Altersentlastung um drei Jahreswochenlektionen. Bei reduzierter Unterrichtsverpflichtung erfolgt die Altersentlastung anteilmässig.
 Art. 11*
 
 Zusätzliche Lektionen
 
-1
-
 Wer keine Altersentlastung bezieht, kann verpflichtet werden, über die volle Unterrichtsverpflichtung hinaus im Jahresdurchschnitt höchstens drei zusätzliche
 Lektionen zu erteilen.
-2
+1
 
 Zusätzlich erteilte Lektionen werden in der Regel innert dreier Jahre durch Reduktion der Unterrichtsverpflichtung kompensiert. Werden sie ausnahmsweise
 entschädigt, ist der Grundlohn massgebend. Das Amt für Berufsbildung erlässt
 Richtlinien.
+2
+
+Art. 11a*
+
+Zu wenige Lektionen
+
+Zu wenige erteilte Lektionen werden innert dreier Jahre durch zusätzliche Lektionen kompensiert.
+1
+
+Ist eine Kompensation nicht möglich, wird der entsprechende Anteil am Lohn in
+sachgemässer Anwendung von Art. 11 Abs. 2 dieses Erlasses mit der Lohnzahlung
+verrechnet.
+2
+
 Art. 12
 
 Entlastung
 
-1
-
 Das Amt für Berufsbildung regelt die Entlastung von der Unterrichtsverpflichtung für besondere Aufgaben.
+1
 
 IV. Aus- und Weiterbildung
 Art. 13*
@@ -243,46 +249,44 @@ Art. 13*
 
 Voraussetzungen zum Arbeitsverhältnis.
 
-1
-
 Die Lehrperson erlangt die Voraussetzungen zum Arbeitsverhältnis nach
 Art. 3 Abs. 1 erstem Satz erstem Satzteil dieses Erlasses auf eigene Kosten.
-2
+1
 
 Das Amt für Berufsbildung kann ausnahmsweise eine Kostenbeteiligung bewilligen.
+2
+
 Art. 14
 
 Weiterbildung
 
-1
-
 Die Lehrperson ist zu fachlicher und pädagogischer Weiterbildung berechtigt
 und verpflichtet.
-2
-
-Sie besucht Kurse in der Regel in der unterrichtsfreien Zeit. Das Schulreglement
-des BWZ regelt die Beurlaubung für den Besuch von Kursen bis längstens vier
-Wochen.
+1
 
 4
 
 231.31
+Sie besucht Kurse in der Regel in der unterrichtsfreien Zeit. Das Schulreglement
+des BWZ regelt die Beurlaubung für den Besuch von Kursen bis längstens vier Wochen.
+2
+
 Art. 15*
 
 Intensivweiterbildung
-
-1
 
 Die Berufsschulkommission kann:
 a) einer Lehrperson der Laufbahn A, B oder E nach dem Anhang zu diesem Erlass nach wenigstens zehnjährigem Unterricht an einem BWZ im Kanton
 St.Gallen und vor Vollendung des 58. Altersjahrs entlöhnte Intensivweiterbildung von insgesamt höchstens sechs Monaten gestatten. Sie kann Auflagen
 machen;
 b) Intensivweiterbildung anordnen.
-2
+1
 
 Die Lehrperson bezahlt die Kosten der Intensivweiterbildung. Sie zahlt den Lohn
 in der Regel anteilmässig zurück, wenn das Arbeitsverhältnis innert fünf Jahren
 seit Abschluss einer Intensivweiterbildung durch Kündigung aufgelöst wird.
+2
+
 3
 
 Das Amt für Berufsbildung erlässt Richtlinien.
@@ -302,24 +306,17 @@ Aufhebung bisherigen Rechts
 
 (5.)
 
-1
-
 Die Dienst- und Besoldungsordnung für die Lehrer an Berufsschulen vom
 29. April 198610 wird aufgehoben.
+1
+
 Art. 19*
 
 Übergangsbestimmungen
 
-1
-
 Das Amt für Berufsbildung bestimmt für Lehrpersonen, die am 31. Juli 2005 angestellt sind, Laufbahn und Einreihung am 1. August 2005 nach dem Anhang zu
 diesem Erlass.
-2
-
-Die Einreihung erfolgt in die Klasse und Stufe, welche dem gleichen oder nächsttieferen Lohn im Vergleich zum bisherigen Lohn entspricht. Eine Differenz zum
-bisherigen Lohn wird mit einer Korrekturzulage ausgeglichen, bis der Lohn nach
-neuem Recht den Lohn nach bisherigem Recht überschreitet. Verlorene Dienstjahre nach bisherigem Recht werden wieder angerechnet, soweit die Laufbahn
-nach neuem Recht Laufbahnjahre ohne Lohnerhöhung vorsieht.
+1
 
 8
 9
@@ -332,11 +329,18 @@ nGS 28–44 (sGS 231.31).
 5
 
 231.31
+Die Einreihung erfolgt in die Klasse und Stufe, welche dem gleichen oder nächsttieferen Lohn im Vergleich zum bisherigen Lohn entspricht. Eine Differenz zum
+bisherigen Lohn wird mit einer Korrekturzulage ausgeglichen, bis der Lohn nach
+neuem Recht den Lohn nach bisherigem Recht überschreitet. Verlorene Dienstjahre nach bisherigem Recht werden wieder angerechnet, soweit die Laufbahn
+nach neuem Recht Laufbahnjahre ohne Lohnerhöhung vorsieht.
+2
+
+Wer am 31. Juli 2005 angestellt ist und nach bisherigem Recht die Anforderungen
+für hauptamtliche Lehrpersonen der Sekundarstufe II erfüllt, wird in Laufbahn A
+oder B nach dem Anhang zu diesem Erlass eingereiht.
 3
 
-Wer am 31. Juli 2005 angestellt ist und nach bisherigem Recht die Anforderun gen für hauptamtliche Lehrpersonen der Sekundarstufe II erfüllt, wird in Laufbahn A oder B nach dem Anhang zu diesem Erlass eingereiht.
 Art. 20
-1
 
 Vollzug
 
@@ -344,6 +348,7 @@ Dieser Erlass wird wie folgt angewendet:
 a) Art. 8 Abs. 2 zweiter Satz ab 1. Januar 2006 für Beförderungen auf 1. Januar
 2007;
 b) die übrigen Bestimmungen ab 1. August 2005.
+1
 
 6
 
@@ -364,6 +369,7 @@ Art. 8bis
 Art. 9
 Art. 10
 Art. 11
+Art. 11a
 Art. 13
 Art. 15
 Art. 18
@@ -383,6 +389,7 @@ eingefügt
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -402,6 +409,7 @@ nGS-Fundstelle
 47–32
 47–32
 47–88
+2013-015
 47–32
 47–32
 47–32
@@ -421,6 +429,7 @@ Erlassdatum
 13.12.2011
 13.12.2011
 19.06.2012
+03.09.2013
 13.12.2011
 13.12.2011
 13.12.2011
@@ -440,6 +449,7 @@ keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
+01.10.2013
 keine Angabe
 keine Angabe
 keine Angabe
@@ -461,6 +471,7 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 nGS-Fundstelle
 40–38
@@ -468,6 +479,7 @@ nGS-Fundstelle
 47–32
 47–32
 47-32
+47–32
 47–32
 47–32
 47–32
@@ -496,9 +508,11 @@ Erlassdatum
 13.12.2011
 13.12.2011
 13.12.2011
+13.12.2011
 
 Vollzugsbeginn
 01.08.2005
+keine Angabe
 keine Angabe
 keine Angabe
 keine Angabe
@@ -530,27 +544,30 @@ Art. 10
 Art. 13
 Art. 15
 Art. 18
+Art. 19
 
 7
 
 231.31
-Erlassdatum Vollzugsbeginn Bestimmung
-13.12.2011
-keine Angabe
-Art. 19
+Erlassdatum Vollzugsbeginn
 19.06.2012
 keine Angabe
-Art. 11
+03.09.2013
+01.10.2013
 
 8
 
+Bestimmung
+Art. 11
+Art. 11a
+
 Änderungstyp
 geändert
-geändert
+eingefügt
 
 nGS-Fundstelle
-47–32
 47–88
+2013-015
 
 231.31
 Anhang1
