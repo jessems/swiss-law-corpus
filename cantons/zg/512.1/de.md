@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/512.1/versions/1132/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/512.1/versions/1232/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19802"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Polizeigesetz
 
-Vom 30. November 2006 (Stand 1. Januar 2013)
+Vom 30. November 2006 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 <sup>3</sup> Die Polizei vollzieht \*
 
-- a) \* das Ordnungsbussengesetz des Bundes und die dazugehörende Ordnungsbussenverordnung;
+- a) \* das Bundes- und das kantonale Ordnungsbussenrecht, soweit nichts anderes bestimmt ist;
 - b) \* die Interkantonale Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von Gewaltdelikten vom 2. April 2009 (ViCLAS-Konkordat).
 
 <sup>4</sup> Zum Schutz privater Rechte wird die Polizei ausnahmsweise tätig, wenn
@@ -496,6 +496,7 @@ GS 29, 11
 | 29.09.2011 | 10.12.2011 | § 16 Abs. 3 | eingefügt | GS 31, 329 |
 | 29.09.2011 | 10.12.2011 | § 45 Abs. 2 | geändert | GS 31, 329 |
 | 26.01.2012 | 01.01.2013 | § 18 Abs. 5 | geändert | GS 31, 441 |
+| 23.05.2013 | 01.10.2013 | § 1 Abs. 3, a) | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -504,6 +505,7 @@ GS 29, 11
 | Erlass | 30.11.2006 | 01.01.2008 | Erstfassung | GS 29, 11 |
 | § 1 Abs. 3 | 24.02.2011 | 01.06.2011 | geändert | GS 31, 131 |
 | § 1 Abs. 3, a) | 24.02.2011 | 01.06.2011 | eingefügt | GS 31, 131 |
+| § 1 Abs. 3, a) | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 | § 1 Abs. 3, b) | 24.02.2011 | 01.06.2011 | eingefügt | GS 31, 131 |
 | § 10a | 07.07.2011 | 07.09.2011 | eingefügt | GS 31, 249 |
 | § 16 Abs. 1 | 29.09.2011 | 10.12.2011 | geändert | GS 31, 329 |
