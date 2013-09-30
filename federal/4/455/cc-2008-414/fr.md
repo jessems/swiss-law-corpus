@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
 title: "Loi fédérale du 16 décembre 2005 sur la protection des animaux (LPA)"
 short: "LPA"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20130101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-414-20130101-fr-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-414-20131001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la protection des animaux
 455
 
 (LPA)
-du 16 décembre 2005 (Etat le 1er janvier 2013)
+du 16 décembre 2005 (Etat le 1er octobre 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 80, al. 1 et 2, et 120, al. 2, de la Constitution1,
@@ -331,17 +331,16 @@ Art. 14
 
 Conditions, restrictions et interdictions19
 
-1 Pour des raisons relevant de la protection des animaux et de la conservation des
+1 Le Conseil fédéral peut, pour des raisons relevant de la protection des animaux,
 
-espèces, le Conseil fédéral peut subordonner à certaines conditions l’importation,
-l’exportation et le transit d’animaux et de produits d’origine animale, les limiter ou
-les interdire. L’importation de viande kascher et de viande halal pour assurer un
-approvisionnement suffisant des communautés juive et musulmane en viande de ce
-type est réservée. Le droit d’importer et le droit de se procurer de la viande kascher
-ou halal sont réservés aux membres de ces communautés ainsi qu’aux personnes
-morales et aux sociétés de personnes qui leur sont affiliées.
+soumettre l’importation, le transit et l’exportation d’animaux et de produits d’origine
+animale à certaines conditions, les limiter ou les interdire.20 L’importation de viande
+kascher et de viande halal pour assurer un approvisionnement suffisant des communautés juive et musulmane en viande de ce type est réservée. Le droit d’importer et
+le droit de se procurer de la viande kascher ou halal sont réservés aux membres de
+ces communautés ainsi qu’aux personnes morales et aux sociétés de personnes qui
+leur sont affiliées.
 2 L’importation, le transit, l’exportation et le commerce de peaux de chat ou de chien
-et de produits fabriqués à partir de telles peaux sont interdits.20
+et de produits fabriqués à partir de telles peaux sont interdits.21
 
 Section 4
 
@@ -349,7 +348,7 @@ Transports d’animaux
 
 Art. 15
 
-Principes21
+Principes22
 
 1 Les transports d’animaux doivent être effectués avec ménagement et sans retard
 
@@ -364,6 +363,7 @@ personnel chargé des transports effectués à titre professionnel.
 19
 20
 21
+22
 
 6
 
@@ -373,6 +373,8 @@ Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
 Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+Nouvelle teneur selon le ch. 2 de l’annexe 1 à la LF du 16 mars 2012 sur les espèces
+protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).
 Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
 Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013
@@ -380,7 +382,7 @@ Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 
 
 Protection des animaux. LF
 
-Art. 15a22
+Art. 15a23
 
 455
 
@@ -435,7 +437,7 @@ expériences sur les animaux.
 les établissements qui détiennent des animaux destinés à l’expérimentation doivent
 tenir un registre des animaux.
 
-22
+23
 
 Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013
 (RO 2012 6279; FF 2011 6505).
@@ -476,9 +478,9 @@ animaux d’un rang moins élevé, et pour autant qu’il n’existe pas de mét
 substitution appropriée.
 3 Le Conseil fédéral fixe les autres exigences relatives à l’exécution des expériences.
 
-Art. 20a23
+Art. 20a24
 
-Section 6a24
+Section 6a25
 Système d’information dans le domaine de l’expérimentation animale
 Art. 20b
 
@@ -490,8 +492,8 @@ plissement des tâches légales de la Confédération et des cantons dans le dom
 l’expérimentation animale.
 2 Le système d’information contient les données personnelles suivantes:
 
-23
 24
+25
 
 8
 
@@ -675,10 +677,10 @@ d’élever des animaux.
 territoire suisse.
 3 L’OVF tient un registre des interdictions qui ont été prononcées. Ce registre peut
 
-être consulté par les services cantonaux spécialisés visés à l’art. 33 pour l’accomplissement de leurs tâches légales.25
+être consulté par les services cantonaux spécialisés visés à l’art. 33 pour l’accomplissement de leurs tâches légales.26
 4 Le Conseil fédéral peut conclure des traités internationaux d’échange d’informa-
 
-tions sur les interdictions prononcées. Il peut prévoir que les interdictions prononcées à l’étranger sont applicables sur le territoire suisse.26
+tions sur les interdictions prononcées. Il peut prévoir que les interdictions prononcées à l’étranger sont applicables sur le territoire suisse.27
 Art. 24
 
 Intervention de l’autorité
@@ -694,10 +696,10 @@ effet, elle peut faire appel aux organes de police.
 de procédure.
 3 Les autorités chargées de l’exécution dénoncent toutes les infractions à la présente
 
-loi qu’elles ont constatées.27
-4 Dans les cas de peu de gravité, elles peuvent renoncer à dénoncer l’infraction.28
+loi qu’elles ont constatées.28
+4 Dans les cas de peu de gravité, elles peuvent renoncer à dénoncer l’infraction.29
 
-Art. 2529
+Art. 2530
 
 Droit de recours des autorités
 
@@ -707,11 +709,11 @@ ves à l’expérimentation animale en utilisant les voies de recours du droit c
 du droit fédéral.
 2 Les autorités cantonales notifient immédiatement leurs décisions à l’OVF.
 
-25
 26
 27
 28
 29
+30
 
 Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
 1er janv. 2013 (RO 2012 6279; FF 2011 6505).
@@ -740,7 +742,7 @@ Mauvais traitements infligés aux animaux
 
 1 Est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécu-
 
-niaire quiconque, intentionnellement:30
+niaire quiconque, intentionnellement:31
 a.
 
 maltraite un animal, le néglige ou le surmène inutilement ou porte atteinte à
@@ -767,19 +769,13 @@ exploitation, dans l’intention de s’en défaire.
 
 2 Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-
 
-amende au plus.31
-Art. 2732
+amende au plus.32
+Art. 2733
 
 Infractions en matière de circulation d’animaux et de produits
 d’origine animale
 
-1 Quiconque, intentionnellement, en violation de la convention du 3 mars 1973 sur le
-
-commerce international des espèces de faune et de flore sauvages menacées
-d’extinction33, importe, fait transiter ou exporte des animaux ou des produits
-d’origine animale mentionnés dans les annexes I à III de cette convention, ou en
-prend possession, est puni d’une peine privative de liberté de trois ans au plus ou
-d’une peine pécuniaire. Si l’auteur agit par négligence, il est puni d’une peine pécuniaire de 180 jours-amende au plus.
+1…
 2 Quiconque,
 
 intentionnellement, contrevient à l’art. 14 soumettant à certaines
@@ -787,33 +783,21 @@ conditions, limitant ou interdisant la circulation d’animaux ou de produits d�
 animale est puni d’une amende de 20 000 francs au plus. La tentative, la complicité
 et l’instigation sont punissables. Si l’auteur agit par négligence, il est puni de
 l’amende.
-
-30
-31
-32
-33
-
-12
-
-Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-RS 0.453
-
-Protection des animaux. LF
-
 Art. 28
-
-455
 
 Autres infractions
 
 1 Sous réserve de l’art. 26, est puni d’une amende de 20 000 francs au plus qui-
 
 conque, intentionnellement:34
+
+31
+32
+33
+34
+
+12
+
 a.
 
 contrevient aux dispositions concernant la détention d’animaux;
@@ -821,6 +805,19 @@ contrevient aux dispositions concernant la détention d’animaux;
 b.
 
 contrevient aux dispositions concernant l’élevage ou la production d’animaux;
+
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a.
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+
+Protection des animaux. LF
+
+455
 
 c.
 
@@ -861,30 +858,6 @@ Prescription
 
 Pour les contraventions, l’action pénale se prescrit par cinq ans, la peine par quatre
 ans.
-
-34
-35
-36
-37
-38
-
-Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6279; FF 2011 6505).
-Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6279; FF 2011 6505).
-Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-
-13
-
-455
-
-Protection de la nature et du paysage
-
 Art. 30
 
 Personnes morales et sociétés commerciales
@@ -898,6 +871,31 @@ Poursuite pénale
 2 L’OVF poursuit et juge les infractions visées à l’art. 27, al. 1. Il poursuit et juge les
 
 infractions visées à l’art. 27, al. 2, qui sont constatées lors de l’importation, du
+35
+36
+37
+38
+39
+40
+
+Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6279; FF 2011 6505).
+Introduite par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6279; FF 2011 6505).
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+RS 313.0
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+
+13
+
+455
+
+Protection de la nature et du paysage
+
 transit ou de l’exportation d’animaux ou de produits d’origine animale aux postes
 d’inspection frontaliers agréés. S’il y a simultanément infraction à la loi du 18 mars
 2005 sur les douanes41 ou à la loi du 12 juin 2009 sur la TVA42, l’Administration
@@ -931,35 +929,6 @@ Exécution par la Confédération et les cantons
 1 Le Conseil fédéral édicte les dispositions d’exécution. Il peut autoriser l’OVF à
 
 édicter des dispositions de caractère technique.47
-
-39
-40
-41
-42
-43
-44
-45
-46
-47
-
-14
-
-RS 313.0
-Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-RS 631.0
-RS 641.20
-RS 817.0
-RS 916.40
-RS 922.0
-RS 923.0
-Nouvelle teneur de la phrase selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-
-Protection des animaux. LF
-
-455
-
 2 Si la loi n’en dispose pas autrement, l’exécution incombe aux cantons. Ces derniers
 
 peuvent régionaliser l’exécution.
@@ -972,6 +941,33 @@ qu’ils ont effectués.48
 d’animaux doivent être contrôlés et comment l’exécution des expériences sur les
 animaux doit être surveillée. Le contrôle des lieux servant à la détention des animaux et le relevé des données sur l’exploitation doivent être coordonnés avec ceux
 qu’exige la législation sur l’agriculture, les épizooties et les denrées alimentaires.
+
+41
+42
+43
+44
+45
+46
+47
+48
+
+14
+
+RS 631.0
+RS 641.20
+RS 817.0
+RS 916.40
+RS 922.0
+RS 923.0
+Nouvelle teneur de la phrase selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a.
+Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6279; FF 2011 6505).
+
+Protection des animaux. LF
+
+455
+
 4 Le Conseil fédéral réglemente la formation et la formation continue des personnes
 
 qui exercent des fonctions dans le cadre de l’exécution de la présente loi.49
@@ -1000,31 +996,6 @@ Art. 33
 Service cantonal spécialisé
 
 Chaque canton institue un service spécialisé placé sous la responsabilité du vétérinaire cantonal et à même d’assurer l’exécution de la présente loi et celle des dispositions édictées sur la base de celle-ci.
-48
-49
-50
-51
-52
-53
-
-Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6279; FF 2011 6505).
-Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-RS 0.453
-Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
-1er janv. 2013 (RO 2012 6279; FF 2011 6505).
-Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6279; FF 2011 6505).
-Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6279; FF 2011 6505).
-
-15
-
-455
-
-Protection de la nature et du paysage
-
 Art. 34
 
 Commissions cantonales pour les expériences sur les animaux
@@ -1037,6 +1008,29 @@ dans laquelle les organisations de protection des animaux sont adéquatement rep
 
 de délivrer les autorisations. Elle est appelée à participer au contrôle des établissements qui détiennent des animaux destinés à l’expérimentation et de l’exécution des
 expériences. Les cantons peuvent lui confier d’autres tâches.
+
+49
+50
+51
+52
+53
+
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6279; FF 2011 6505).
+RS 0.453
+Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
+1er janv. 2013 (RO 2012 6279; FF 2011 6505). Voir aussi l’art. 45a.
+Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6279; FF 2011 6505).
+Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6279; FF 2011 6505).
+
+15
+
+455
+
+Protection de la nature et du paysage
+
 Art. 35
 
 Commission fédérale pour les expériences sur animaux
@@ -1072,6 +1066,21 @@ Convention d’objectifs
 
 Le Conseil fédéral peut conclure avec les cantons des conventions d’objectifs dans
 certains domaines relevant de l’exécution de la présente loi.
+Art. 38
+
+Participation d’organisations et d’entreprises
+
+1 La Confédération et les cantons peuvent associer des organisations et des entrepri-
+
+ses à l’exécution de la présente loi ou créer des organisations appropriées à cet effet.
+2 Ils surveillent la participation de ces organisations et de ces entreprises. L’autorité
+
+compétente définit leurs tâches et leurs attributions dans un mandat de prestations.
+Leur gestion et leurs comptes sont soumis à l’approbation de cette autorité. Le
+contrôle parlementaire de la Confédération et des cantons est réservé.
+3 Le Conseil fédéral et les cantons peuvent autoriser les organisations et les entrepri-
+
+ses mandatées à facturer des émoluments pour leur activité.
 
 54
 55
@@ -1088,24 +1097,9 @@ Nouvelle teneur selon le ch. I de la LF du 15 juin 2012, en vigueur depuis le
 
 Protection des animaux. LF
 
-Art. 38
+Art. 39
 
 455
-
-Participation d’organisations et d’entreprises
-
-1 La Confédération et les cantons peuvent associer des organisations et des entrepri-
-
-ses à l’exécution de la présente loi ou créer des organisations appropriées à cet effet.
-2 Ils surveillent la participation de ces organisations et de ces entreprises. L’autorité
-
-compétente définit leurs tâches et leurs attributions dans un mandat de prestations.
-Leur gestion et leurs comptes sont soumis à l’approbation de cette autorité. Le
-contrôle parlementaire de la Confédération et des cantons est réservé.
-3 Le Conseil fédéral et les cantons peuvent autoriser les organisations et les entrepri-
-
-ses mandatées à facturer des émoluments pour leur activité.
-Art. 39
 
 Droit d’accès
 
@@ -1152,18 +1146,6 @@ plémentaires, les cantons sont tenus d’édicter la réglementation nécessair
 
 de l’intérieur.
 
-57
-
-Nouvelle expression selon le ch. I 14 de l’O du 15 juin 2012 (Réorganisation des
-départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte
-de cette mod. dans tout le texte.
-
-17
-
-455
-
-Protection de la nature et du paysage
-
 Section 2
 
 Abrogation du droit en vigueur et dispositions transitoires
@@ -1179,6 +1161,23 @@ Disposition transitoire concernant l’art. 16
 
 La castration chirurgicale des porcelets sans anesthésie est interdite à compter du
 1er janvier 2009. Si aucune méthode de substitution praticable n’est disponible à
+
+57
+
+58
+
+Nouvelle expression selon le ch. I 14 de l’O du 15 juin 2012 (Réorganisation des
+départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte
+de cette mod. dans tout le texte.
+[RO 1981 562 1064, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3,
+2006 2197 annexe ch. 45]
+
+17
+
+455
+
+Protection de la nature et du paysage
+
 cette date, le Conseil fédéral peut reporter l’entrée en vigueur de cette interdiction de
 deux ans au plus.
 Art. 45
@@ -1198,61 +1197,7 @@ Quel que soit l’ordre dans lequel la loi fédérale du 16 mars 2012 sur les es
 protégées61 ou la modification du 15 juin 2012 de la LPA entrent en vigueur, à
 l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur simultanée,
 les art. 27, al. 1, 31 et 32, al. 5, LPA sont modifiés comme suit:
-Art. 27, al. 1
-Abrogé
-Art. 31
-
-Poursuite pénale
-
-1 La poursuite et le jugement des infractions sont du ressort des cantons.
-2 L’OVF poursuit et juge les infractions visées à l’art. 27, al. 2, qui sont constatées
-
-lors de l’importation, du transit ou de l’exportation d’animaux ou de produits
-d’origine animale aux postes d’inspection frontaliers agréés. S’il y a simultanément
-infraction à la loi du 18 mars 2005 sur les douanes62 ou à la loi du 12 juin 2009 sur
-la TVA63, l’Administration fédérale des douanes poursuit et juge les infractions.
-58
-59
-60
-61
-62
-63
-
-18
-
-[RO 1981 562 1064, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3,
-2006 2197 annexe ch. 45]
-RS 173.32. Cette loi est entrée en vigueur le 1er janv. 2007
-Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013
-(RO 2012 6279; FF 2011 6505).
-FF 2012 3227
-RS 631.0
-RS 641.20
-
-Protection des animaux. LF
-
-455
-
-3 En
-
-cas d’importation, de transit ou d’exportation d’animaux ou de produits
-d’origine animale en dehors des postes d’inspection frontaliers agréés, l’Administration fédérale des douanes poursuit et juge les infractions s’il y a simultanément
-infraction à la loi du 18 mars 2005 sur les douanes ou à la loi du 12 juin 2009 sur la
-TVA.
-
-4 Si un acte constitue à la fois une infraction visée aux al. 1 à 3 et une infraction à la
-
-loi fédérale du 16 mars 2012 sur les espèces protégées64, à la loi du 18 mars 2005
-sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 9 octobre 1992 sur
-les denrées alimentaires65, à la loi du 1er juillet 1966 sur les épizooties66, à la loi du
-20 juin 1986 sur la chasse67 ou à la loi fédérale du 21 juin 1991 sur la pêche68 et
-qu’elles sont poursuivies par la même autorité, la peine prévue pour l’infraction la
-plus grave est appliquée; cette peine peut être augmentée de manière appropriée.
-Art. 32, al. 5
-5 L’exécution de la procédure d’autorisation visée à l’art. 7, al. 2, et la surveillance
-
-de l’importation, du transit et de l’exportation d’animaux et de produits d’origine
-animale aux postes d’inspection frontaliers agréés sont du ressort de la Confédération.
+…62
 
 Section 3
 
@@ -1263,31 +1208,24 @@ Art. 46
 2 Elle sera publiée dans la Feuille fédérale si l’initiative «Pour une conception mo-
 
 derne de la protection des animaux (Oui à la protection des animaux!)» est retirée ou
-rejetée69.
+rejetée63.
 3 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er septembre 200870
+Date de l’entrée en vigueur: 1er septembre 200864
 
+59
+60
+61
+62
+63
 64
-65
-66
-67
-68
-69
-70
 
+18
+
+RS 173.32. Cette loi est entrée en vigueur le 1er janv. 2007.
+Introduit par le ch. I de la LF du 15 juin 2012, en vigueur depuis le 1er janv. 2013
+(RO 2012 6279; FF 2011 6505).
 FF 2012 3227
-RS 817.0
-RS 916.40
-RS 922.0
-RS 923.0
+Les mod. peuvent être consultées au RO 2012 6279).
 L’initiative populaire a été retirée (voir FF 2006 377).
 ACF du 23 avril 2008
-
-19
-
-455
-
-20
-
-Protection de la nature et du paysage
