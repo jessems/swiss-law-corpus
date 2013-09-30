@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "331.1"
 title: "Verordnung über die Strafanstalt Zug"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/114195/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/114203/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21036"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über die Strafanstalt Zug
-Vom 6. Mai 2003 (Stand 1. Januar 2011)
+Vom 6. Mai 2003 (Stand 1. Oktober 2013)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 115 des Gesetzes über die Organisation der Zivil- und Strafrechtspflege vom 26. August 20101), auf die Bestimmungen des Konkordats
@@ -107,8 +107,9 @@ Polizei
 1
 Die Polizei übernimmt im Auftrag und in der Verantwortung der Anstaltsleitung den reduzierten Aufsichtsdienst ausserhalb der Betriebszeiten. *
 2
-Sie organisiert und koordiniert im Auftrag der Anstaltsleitung gegen Kostenfolge die Begleitung und Aufsicht des Transports von Insassinnen und
-Insassen, die extern vorgeführt oder zu einem Arzttermin oder in Spitalbehandlung gebracht werden müssen und nicht urlaubsberechtigt sind.
+Sie organisiert und koordiniert im Auftrag der Anstaltsleitung gegen
+Kostenfolge die Begleitung und Aufsicht des Transports von Insassinnen
+und Insassen, die extern vorgeführt oder zu einem Arzttermin oder in Spitalbehandlung gebracht werden müssen und nicht urlaubsberechtigt sind.
 3
 Sie organisiert und koordiniert im Auftrag der Anstaltsleitung oder des
 Amts für Migration gegen Kostenfolge die Begleitung und Aufsicht des
@@ -191,8 +192,8 @@ Polizei ein Verbot oder eine Einschränkung der Mediennutzung verfügen. *
 § 19
 Kontrollen
 1
-Das Personal kann die Insassinnen und Insassen sowie die Zellen und Gemeinschaftsräume jederzeit einer Kontrolle unterziehen und nach unerlaubten und von der Hausordnung oder der Anstaltsleitung nicht zugelassenen
-Gegenständen durchsuchen.
+Das Personal kann die Insassinnen und Insassen sowie die Zellen und
+Gemeinschaftsräume jederzeit einer Kontrolle unterziehen und nach unerlaubten und von der Hausordnung oder der Anstaltsleitung nicht zugelassenen Gegenständen durchsuchen.
 § 20
 Arbeit
 1
@@ -284,8 +285,8 @@ Interesse der Betriebsführung notwendig ist. Die Anordnung ist von der Anstalts
 3.4. Entlassung
 § 27
 1
-Die Entlassung durch die Anstaltsleitung erfolgt nach Verbüssung der
-Freiheitsstrafe oder aufgrund einer schriftlichen Verfügung der einweisenden Behörde.
+Die Entlassung durch die Anstaltsleitung erfolgt nach Verbüssung der Freiheitsstrafe oder aufgrund einer schriftlichen Verfügung der einweisenden
+Behörde.
 2
 Über Insassinnen und Insassen im Strafvollzug wird zuhanden der einweisenden Behörde ein Entlassungsbericht erstellt.
 3
@@ -305,15 +306,15 @@ nicht zugelassene Gegenstände durchsucht.
 Drittpersonen, die die Anstalt ohne Bewilligung der Anstaltsleitung oder
 des Personals betreten oder unter Umgehung der Kontrolle mit Insassinnen
 oder Insassen Kontakt aufnehmen oder diesen etwas zukommen lassen,
-werden gemäss § 8 des Polizeistrafgesetzes1) bestraft.
+werden gemäss Übertretungsstrafgesetz1) bestraft. *
 
 4. Schlussbestimmungen
 § 29
 Aufhebung bisherigen Rechts
 1
-Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über
-Betrieb und Leitung der Strafanstalt und des Untersuchungsgefängnisses
-vom 2. April 19632) aufgehoben.
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über Betrieb
+und Leitung der Strafanstalt und des Untersuchungsgefängnisses vom 2.
+April 19632) aufgehoben.
 § 30
 Inkrafttreten
 1
@@ -324,7 +325,7 @@ Diese Verordnung tritt am 15. Mai 2003 in Kraft. Sie ist in die Gesetzessammlung
 
 8
 
-BGS 311.1
+BGS 312.1
 GS 18, 443
 
 331.1
@@ -341,6 +342,7 @@ Beschluss
 11.12.2007
 11.12.2007
 14.12.2010
+03.09.2013
 
 Inkrafttreten
 15.05.2003
@@ -353,6 +355,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2011
+01.10.2013
 
 Element
 Erlass
@@ -365,9 +368,11 @@ Erlass
 § 22 Abs. 5
 § 27 Abs. 3
 Ingress
+§ 28 Abs. 2
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -389,6 +394,7 @@ GS 29, 557
 GS 29, 557
 GS 29, 557
 GS 30, 801
+GS 2013/053
 
 9
 
@@ -406,6 +412,7 @@ Ingress
 § 18 Abs. 1
 § 22 Abs. 5
 § 27 Abs. 3
+§ 28 Abs. 2
 
 10
 
@@ -420,6 +427,7 @@ Beschluss
 11.12.2007
 11.12.2007
 11.12.2007
+03.09.2013
 
 Inkrafttreten
 15.05.2003
@@ -432,9 +440,11 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.10.2013
 
 Änderung
 Erstfassung
+geändert
 geändert
 geändert
 geändert
@@ -456,3 +466,4 @@ GS 29, 557
 GS 29, 557
 GS 29, 557
 GS 29, 557
+GS 2013/053
