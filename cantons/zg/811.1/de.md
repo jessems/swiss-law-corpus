@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "811.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Umweltschutz"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/811.1/versions/2603/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/811.1/versions/2604/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20628"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über den Umweltschutz
 
 (EG USG)
 
-Vom 29. Januar 1998 (Stand 1. Januar 2012)
+Vom 29. Januar 1998 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -377,7 +377,7 @@ sind im Landwirtschaftsgebiet im Einvernehmen mit der Volkswirtschaftsdirektion,
 
 ###### § 38 Strafbestimmung
 
-<sup>1</sup> Wer den Vorschriften dieses Gesetzes und seiner Ausführungserlasse oder der darauf gestützten Beschlüsse und Verfügungen zuwiderhandelt, wird gemäss § 8 des Polizeistrafgesetzes[^41] bestraft. Vorbehalten bleiben die Strafbestimmungen des Umweltschutzgesetzes[^42].
+<sup>1</sup> Wer den Vorschriften dieses Gesetzes und seiner Ausführungserlasse oder der darauf gestützten Beschlüsse und Verfügungen zuwiderhandelt, wird gemäss Übertretungsstrafgesetz[^41] bestraft. Vorbehalten bleiben die Strafbestimmungen des Umweltschutzgesetzes[^42]. \*
 
 # 11. Übergangs- und Schlussbestimmungen
 
@@ -444,6 +444,7 @@ GS 26, 45
 | 30.06.2011 | 01.01.2012 | § 16 Abs. 2 | aufgehoben | GS 31, 221 |
 | 27.10.2011 | 01.01.2012 | § 36 Abs. 1 | geändert | GS 31, 377 |
 | 27.10.2011 | 01.01.2012 | § 37 | aufgehoben | GS 31, 377 |
+| 23.05.2013 | 01.10.2013 | § 38 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -474,6 +475,7 @@ GS 26, 45
 | § 33 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 36 Abs. 1 | 27.10.2011 | 01.01.2012 | geändert | GS 31, 377 |
 | § 37 | 27.10.2011 | 01.01.2012 | aufgehoben | GS 31, 377 |
+| § 38 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 | § 39 | 05.05.2011 | 01.01.2012 | Titel geändert | GS 31, 181 |
 | § 39 Abs. 1 | 05.05.2011 | 01.01.2012 | geändert | GS 31, 181 |
 | § 39 Abs. 1, a) | 05.05.2011 | 01.01.2012 | eingefügt | GS 31, 181 |
@@ -520,7 +522,7 @@ GS 26, 45
 [^38]: SR 814.12; VBBo
 [^39]: SR 281.1; SchKG
 [^40]: BGS 211.1; EG ZGB
-[^41]: BGS 311.1
+[^41]: BGS 312.1
 [^42]: Art. 60 ff. USG
 [^43]: Konformitätsnachweise nach Anhang 4 Ziff. 32 LRV
 [^44]: Die Änderungen sind in den entsprechenden Erlassen publiziert und werden hier nicht dargestellt.
