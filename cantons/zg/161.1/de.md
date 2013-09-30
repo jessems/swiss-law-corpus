@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "161.1"
 title: "Gesetz über die Organisation der Zivil- und Strafrechtspflege"
 lang: "de"
-version: "2011-12-10"
-source: "https://bgs.zg.ch/api/de/texts_of_law/161.1/versions/870/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/161.1/versions/1225/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20357"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Zivil- und Strafrechtspflege
 
 (Gerichtsorganisationsgesetz, GOG)
 
-Vom 26. August 2010 (Stand 10. Dezember 2011)
+Vom 26. August 2010 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -596,6 +596,8 @@ beschliesst:
 
 <sup>4</sup> Fälle, in denen Zivilansprüche geltend gemacht werden, sind der Staatsanwaltschaft zu überweisen.
 
+<sup>5</sup> Bussenerträge fallen in die jeweilige Gemeindekasse. \*
+
 ## 2.4. Justizverwaltungsbehörden
 
 ###### § 54 Oberleitung der Zivil- und Strafrechtspflege
@@ -1081,7 +1083,7 @@ beschliesst:
 
 ###### § 102
 
-<sup>1</sup> Die StPO findet auf die Verfolgung von Straftaten des Übertretungsstrafrechts Anwendung, das Behörden des Kantons Zug in Anwendung von Art.335 StGB erlassen haben, insbesondere auf das Polizeistrafgesetz[^23]. Vorbehalten bleiben besondere Bestimmungen, insbesondere die Bestimmungen über das Ordnungsbussenverfahren. \*
+<sup>1</sup> Die StPO[^23] und die JStPO[^24] finden auf die Verfolgung von Straftaten des Übertretungsstrafrechts Anwendung, das Behörden des Kantons Zug in Anwendung von Art. 335 StGB[^25] erlassen haben, insbesondere auf das Übertretungsstrafgesetz[^26]. Vorbehalten bleiben davon abweichende Bestimmungen, insbesondere das Ordnungsbussenverfahren. \*
 
 ## 7.2. Ermächtigung zur Strafverfolgung
 
@@ -1097,14 +1099,14 @@ beschliesst:
 
 ###### § 104 Zuständigkeit
 
-<sup>1</sup> Die Polizei ist zuständig für das Erheben von Ordnungsbussen
+<sup>1</sup> Die Zuständigkeit für das Erheben strafrechtlicher Ordnungsbussen richtet sich nach dem Polizeigesetz[^27] und nach dem Übertretungsstrafgesetz[^28]. \*
 
-- a) nach dem Ordnungsbussengesetz (OBG) vom 24. Juni 1970[^24] und den zugehörigen Verordnungen;
-- b) nach den Ordnungsbussenvorschriften in kantonalen Gesetzen oder in gemeindlichen Reglementen.
+- a) \* …
+- b) \* …
 
-<sup>2</sup> Die Ordnungsbussen für disziplinwidriges Verhalten im Verfahren gemäss ZPO, StPO und JStPO werden vom zuständigen Gericht oder von der Staatsanwaltschaft erhoben.
+<sup>2</sup> Die Ordnungsbussen für disziplinwidriges Verhalten im Verfahren gemäss ZPO[^29], StPO[^30] und JStPO[^31] werden vom zuständigen Gericht oder von der Staatsanwaltschaft erhoben. \*
 
-###### § 105 Erheben von Bussen in Zivil
+###### § 105 Erhebung von Ordnungsbussen gemäss Ordnungsbussengesetz (OBG) \*
 
 <sup>1</sup> Die Polizeiorgane, zu denen auch die Sicherheitsassistentinnen und -assistenten sowie die Mitarbeitenden des Verkehrskontrolldienstes gehören, sind zum Erheben von Ordnungsbussen nur befugt, wenn sie Dienstuniform tragen.
 
@@ -1112,7 +1114,7 @@ beschliesst:
 
 ###### § 106 Verfahren
 
-<sup>1</sup> Auf alle Ordnungsbussen im Sinne von § 104 Abs. 1 finden die Bestimmungen des OBG über das Verfahren Anwendung.
+<sup>1</sup> Das Verfahren für den Vollzug des Bundes-Ordnungsbussenrechts richtet sich nach den Bestimmungen des OBG[^32], dasjenige für den Vollzug des kantonalen Ordnungsbussenrechts nach den Bestimmungen des Übertretungsstrafgesetzes[^33]. \*
 
 <sup>2</sup> Lehnt die Täterin oder der Täter das Ordnungsbussenverfahren ab oder bezahlt die Busse nicht innert der Bedenkfrist, so übermitteln die Polizeiorgane die Akten gemäss Art. 307 Abs. 3 StPO an die Staatsanwaltschaft, in den Fällen, in welchen die Übertretungsstrafbehörde der Gemeinde zuständig ist (§ 53), an diese.
 
@@ -1120,7 +1122,7 @@ beschliesst:
 
 <sup>1</sup> Die Einnahmen aus Ordnungsbussen fallen in die Staatskasse.
 
-<sup>2</sup> Die im Auftrag der Einwohnergemeinden von den Sicherheitsassistentinnen und -assistenten sowie den Mitarbeitenden des Verkehrskontrolldienstes erhobenen Ordnungsbussen wegen Verletzung von Verkehrsregeln im ruhenden Verkehr auf privaten Parkplätzen fallen in die jeweilige Gemeindekasse.
+<sup>2</sup> Hat der Gemeinderat mit der Polizei eine Verwaltungsvereinbarung über den Beizug von Sicherheitsassistentinnen und -assistenten sowie von Mitarbeitenden des Verkehrskontrolldienstes abgeschlossen, fallen die von ihnen erhobenen Ordnungsbussen wegen Verletzung von Verkehrsregeln im ruhenden Verkehr auf öffentlichen Parkplätzen in die jeweilige Gemeindekasse. \*
 
 ## 7.4. Begnadigung
 
@@ -1142,7 +1144,7 @@ beschliesst:
 
 ###### § 111 Verfahren vor dem Kantonsrat
 
-<sup>1</sup> Das Verfahren vor dem Kantonsrat richtet sich nach der Geschäftsordnung des Kantonsrats[^25].
+<sup>1</sup> Das Verfahren vor dem Kantonsrat richtet sich nach der Geschäftsordnung des Kantonsrats[^34].
 
 ###### § 112 Widerruf
 
@@ -1197,7 +1199,7 @@ beschliesst:
 
 <sup>2</sup> Es kann das Konkursamt oder geeignete Dritte mit der Verwertung gemäss Abs. 1 Bst. c beauftragen.
 
-<sup>3</sup> Es ist zuständige kantonale Behörde nach dem Bundesgesetz über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 2004[^26].
+<sup>3</sup> Es ist zuständige kantonale Behörde nach dem Bundesgesetz über die Teilung eingezogener Vermögenswerte (TEVG) vom 19. März 2004[^35].
 
 ###### § 117 Kostenteilung
 
@@ -1215,7 +1217,7 @@ beschliesst:
 
 ###### § 119a \* ViCLAS-Konkordat: Meldung
 
-<sup>1</sup> Die Polizei meldet der Leitung der vom Regierungsrat bezeichneten Stelle jene Personen, die im ViCLAS verzeichnet sind und bei welchen eine Freiheitsstrafe oder stationäre Massnahme bevorsteht. Die Leitung meldet den ViCLAS-Koordinierenden der Polizei den Beginn und das Ende von Freiheitsstrafen oder stationären Massnahmen (Art. 13 Abs. 3 in Verbindung mit Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat[^27]).
+<sup>1</sup> Die Polizei meldet der Leitung der vom Regierungsrat bezeichneten Stelle jene Personen, die im ViCLAS verzeichnet sind und bei welchen eine Freiheitsstrafe oder stationäre Massnahme bevorsteht. Die Leitung meldet den ViCLAS-Koordinierenden der Polizei den Beginn und das Ende von Freiheitsstrafen oder stationären Massnahmen (Art. 13 Abs. 3 in Verbindung mit Art. 13 Abs. 1 Bst. d ViCLAS-Konkordat[^36]).
 
 ## 7.7. Straf- und Massnahmenvollzug bei Jugendlichen
 
@@ -1265,7 +1267,7 @@ beschliesst:
 
 ## 8.2. Änderung bisherigen Rechts
 
-###### § 128 [^28]
+###### § 128 [^37]
 
 ## 8.3. Aufhebung bisherigen Rechts
 
@@ -1273,21 +1275,21 @@ beschliesst:
 
 <sup>1</sup> Die folgenden Erlasse werden aufgehoben:
 
-- a) Gesetz über die Organisation der Gerichtsbehörden vom 3. Oktober 1940[^29];
-- b) Zivilprozessordnung für den Kanton Zug vom 3. Oktober 1940[^30];
-- c) Strafprozessordung für den Kanton Zug vom 3. Oktober 1940[^31];
-- d) Einführungsgesetz zum Bundesgesetz über internationale Rechtshilfe in Strafsachen vom 31. Januar 1985[^32];
-- e) Einführungsgesetz über die Behörden und das Verfahren in Mietsachen vom 25. Januar 2001[^33];
-- f) Gesetz betreffend Ablösung von Dienstbarkeiten vom 21. Juni 1900[^34].
+- a) Gesetz über die Organisation der Gerichtsbehörden vom 3. Oktober 1940[^38];
+- b) Zivilprozessordnung für den Kanton Zug vom 3. Oktober 1940[^39];
+- c) Strafprozessordung für den Kanton Zug vom 3. Oktober 1940[^40];
+- d) Einführungsgesetz zum Bundesgesetz über internationale Rechtshilfe in Strafsachen vom 31. Januar 1985[^41];
+- e) Einführungsgesetz über die Behörden und das Verfahren in Mietsachen vom 25. Januar 2001[^42];
+- f) Gesetz betreffend Ablösung von Dienstbarkeiten vom 21. Juni 1900[^43].
 
 <sup>2</sup> Der Beitritt zu folgenden interkantonalen Verträgen wird aufgehoben bzw. gekündigt:
 
-- a) Konkordat über die Rechtshilfe und interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^35];
-- b) Konkordat betreffend die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten (cautio judicatum solvi) vom 5./20. November 1903[^36];
-- c) Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 26. April 1974 bzw. 8./9. November 1974[^37];
-- d) Konkordat über die Vollstreckung von Zivilurteilen vom 10. März 1977[^38];
-- e) Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche vom 28. Oktober 1971[^39];
-- f) Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969[^40].
+- a) Konkordat über die Rechtshilfe und interkantonale Zusammenarbeit in Strafsachen vom 5. November 1992[^44];
+- b) Konkordat betreffend die Befreiung von der Verpflichtung zur Sicherheitsleistung für die Prozesskosten (cautio judicatum solvi) vom 5./20. November 1903[^45];
+- c) Konkordat über die Gewährung gegenseitiger Rechtshilfe in Zivilsachen vom 26. April 1974 bzw. 8./9. November 1974[^46];
+- d) Konkordat über die Vollstreckung von Zivilurteilen vom 10. März 1977[^47];
+- e) Konkordat über die Gewährung gegenseitiger Rechtshilfe zur Vollstreckung öffentlich-rechtlicher Ansprüche vom 28. Oktober 1971[^48];
+- f) Konkordat über die Schiedsgerichtsbarkeit vom 27. März 1969[^49].
 
 ## 8.4. Inkrafttreten
 
@@ -1295,7 +1297,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 KV.
 
-<sup>2</sup> Es tritt zum gleichen Zeitpunkt wie die ZPO, StPO und JStPO in Kraft[^41].
+<sup>2</sup> Es tritt zum gleichen Zeitpunkt wie die ZPO, StPO und JStPO in Kraft[^50].
 
 GS 30, 619
 
@@ -1308,6 +1310,15 @@ GS 30, 619
 | 24.02.2011 | 01.06.2011 | § 119a | eingefügt | GS 31, 131 |
 | 24.02.2011 | 01.06.2011 | § 123 Abs. 1 | geändert | GS 31, 131 |
 | 23.09.2011 | 10.12.2011 | § 102 Abs. 1 | geändert | GS 31, 334 |
+| 23.05.2013 | 01.10.2013 | § 53 Abs. 5 | eingefügt | GS 2013/052 |
+| 23.05.2013 | 01.10.2013 | § 102 Abs. 1 | geändert | GS 2013/052 |
+| 23.05.2013 | 01.10.2013 | § 104 Abs. 1 | geändert | GS 2013/052 |
+| 23.05.2013 | 01.10.2013 | § 104 Abs. 1, a) | aufgehoben | GS 2013/052 |
+| 23.05.2013 | 01.10.2013 | § 104 Abs. 1, b) | aufgehoben | GS 2013/052 |
+| 23.05.2013 | 01.10.2013 | § 104 Abs. 2 | geändert | GS 2013/052 |
+| 23.05.2013 | 01.10.2013 | § 105 | Titel geändert | GS 2013/052 |
+| 23.05.2013 | 01.10.2013 | § 106 Abs. 1 | geändert | GS 2013/052 |
+| 23.05.2013 | 01.10.2013 | § 107 Abs. 2 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1315,7 +1326,16 @@ GS 30, 619
 |---|---|---|---|---|
 | Erlass | 26.08.2010 | 01.01.2011 | Erstfassung | GS 30, 619 |
 | § 33 Abs. 2 | 24.02.2011 | 01.06.2011 | eingefügt | GS 31, 131 |
+| § 53 Abs. 5 | 23.05.2013 | 01.10.2013 | eingefügt | GS 2013/052 |
 | § 102 Abs. 1 | 23.09.2011 | 10.12.2011 | geändert | GS 31, 334 |
+| § 102 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
+| § 104 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
+| § 104 Abs. 1, a) | 23.05.2013 | 01.10.2013 | aufgehoben | GS 2013/052 |
+| § 104 Abs. 1, b) | 23.05.2013 | 01.10.2013 | aufgehoben | GS 2013/052 |
+| § 104 Abs. 2 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
+| § 105 | 23.05.2013 | 01.10.2013 | Titel geändert | GS 2013/052 |
+| § 106 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
+| § 107 Abs. 2 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 | § 119a | 24.02.2011 | 01.06.2011 | eingefügt | GS 31, 131 |
 | § 123 Abs. 1 | 24.02.2011 | 01.06.2011 | geändert | GS 31, 131 |
 
@@ -1341,22 +1361,31 @@ GS 30, 619
 [^20]: BGS 154.21
 [^21]: BGS 171.1
 [^22]: SR 362.2
-[^23]: BGS 311.1
-[^24]: SR 741.03
-[^25]: BGS 141.1
-[^26]: SR 312.4
-[^27]: BGS 511.2
-[^28]: Die Änderungen sind in den entsprechenden Erlassen publiziert. Sie werden hier nicht abgedruckt.
-[^29]: GS 14, 187 (BGS 161.1)
-[^30]: GS 14, 219 (BGS 222.1)
-[^31]: GS 14, 297 (BGS 321.1)
-[^32]: GS 22, 633 (BGS 332.61)
-[^33]: GS 27, 81 (BGS 216.3)
-[^34]: GS 8, 249 (BGS 215.21)
-[^35]: GS 24, 359 (BGS 332.2)
-[^36]: SH III S. 286
-[^37]: GS 21, 439 (BGS 231.5)
-[^38]: GS 21, 433 (BGS 231.4)
-[^39]: GS 20, 307 (BGS 231.2)
-[^40]: GS 22, 73 (BGS 222.4)
-[^41]: In-Kraft-Treten am 1. Jan. 2011
+[^23]: SR 312.0
+[^24]: SR 311.1
+[^25]: SR 311.0
+[^26]: BGS 312.1
+[^27]: BGS 512.1
+[^28]: BGS 312.1
+[^29]: SR 272
+[^30]: SR 312.0
+[^31]: SR 312.1
+[^32]: SR 741.03
+[^33]: BGS 312.1
+[^34]: BGS 141.1
+[^35]: SR 312.4
+[^36]: BGS 511.2
+[^37]: Die Änderungen sind in den entsprechenden Erlassen publiziert. Sie werden hier nicht abgedruckt.
+[^38]: GS 14, 187 (BGS 161.1)
+[^39]: GS 14, 219 (BGS 222.1)
+[^40]: GS 14, 297 (BGS 321.1)
+[^41]: GS 22, 633 (BGS 332.61)
+[^42]: GS 27, 81 (BGS 216.3)
+[^43]: GS 8, 249 (BGS 215.21)
+[^44]: GS 24, 359 (BGS 332.2)
+[^45]: SH III S. 286
+[^46]: GS 21, 439 (BGS 231.5)
+[^47]: GS 21, 433 (BGS 231.4)
+[^48]: GS 20, 307 (BGS 231.2)
+[^49]: GS 22, 73 (BGS 222.4)
+[^50]: In-Kraft-Treten am 1. Jan. 2011
