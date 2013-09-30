@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "731.1"
 title: "Gesetz über die Gewässer"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/731.1/versions/2598/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/731.1/versions/2599/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20544"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Gewässer
 
 (GewG)
 
-Vom 25. November 1999 (Stand 1. Januar 2012)
+Vom 25. November 1999 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -781,7 +781,7 @@ beschliesst:
 
 ###### § 96 Strafbestimmung
 
-<sup>1</sup> Wer den Vorschriften dieses Gesetzes und seiner Ausführungserlasse zuwiderhandelt, wird gemäss § 8 Polizeistrafgesetz[^33] bestraft. Vorbehalten bleiben die Strafbestimmungen der eidgenössischen Spezialgesetzgebung.
+<sup>1</sup> Wer den Vorschriften dieses Gesetzes und seiner Ausführungserlasse zuwiderhandelt, wird gemäss Übertretungsstrafgesetz[^33] bestraft. Vorbehalten bleiben die Strafbestimmungen der eidgenössischen Spezialgesetzgebung. \*
 
 ###### § 97 Änderung[^34] und Aufhebung bisherigen Rechts
 
@@ -886,6 +886,7 @@ GS 26, 591
 | 30.06.2011 | 01.01.2012 | § 93 Abs. 2 | aufgehoben | GS 31, 221 |
 | 30.06.2011 | 01.01.2012 | § 93 Abs. 3 | aufgehoben | GS 31, 221 |
 | 27.10.2011 | 01.01.2012 | § 92 Abs. 1 | geändert | GS 31, 377 |
+| 23.05.2013 | 01.10.2013 | § 96 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -975,6 +976,7 @@ GS 26, 591
 | § 95 Abs. 5 | 30.10.2008 | 01.01.2009 | geändert | GS 30, 39 |
 | § 95 Abs. 5, a) | 30.10.2008 | 01.01.2009 | eingefügt | GS 30, 39 |
 | § 95 Abs. 5, b) | 30.10.2008 | 01.01.2009 | eingefügt | GS 30, 39 |
+| § 96 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
 [^1]: BGS 111.1
 [^2]: Bundesgesetz über die Wasserbaupolizei vom 22. Juni 1877 (SR 721.10), über die Nutzbarmachung der Wasserkräfte vom 22. Dez. 1916 (SR 721.80), über die Landwirtschaft vom 3. Okt. 1951 (SR 910.1), über den Schutz der Gewässer vom 24. Jan. 1991 (SR 814.20), über den Wasserbau vom 21. Juni 1991 (SR 721.100), über die Fischerei vom 21. Juni 1991 (SR 923.0), über den Wald vom 4. Okt.1991 (SR 921.0) und über die Binnenschiffahrt vom 3. Okt. 1975 (SR 747.201).
@@ -1008,7 +1010,7 @@ GS 26, 591
 [^30]: GS 24, 27
 [^31]: Übereinkommen zwischen dem Kanton Zug und der Einwohnergemeinde Baar betreffend Benützung und Unterhalt der von Kanton und Gemeinde erstellten Dorfbach- und Marktgasskanalisation sowie der von der Gemeinde mit Beitrag des Kantons erstellten Ableitung des Katzenbaches in die Bahndammkanalisation und Weiterführung der Dorf- und Bahndammkanalisation in die Lorze vom 6./11. Sept. 1929 (BGS 751.161).
 [^32]: Vertrag zwischen dem Kanton und der Einwohnergemeinde Zug über die Kanalisation in der Baarerstrasse vom 12. Nov. 1954 (BGS 751.162).
-[^33]: BGS 311.1
+[^33]: BGS 312.1
 [^34]: Die Änderung der entsprechenden Erlasse sind dort publiziert und werden hier nicht mehr aufgeführt.
 [^35]: GS 19, 637
 [^36]: GS 23, 11
