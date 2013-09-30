@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "423.11"
 title: "Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/109902/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/109910/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20599"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über Denkmalpflege, Archäologie und Kulturgüterschutz
 (Denkmalschutzgesetz)
-Vom 26. April 1990 (Stand 1. Januar 2013)
+Vom 26. April 1990 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1) sowie in Vollziehung von
@@ -108,7 +108,7 @@ Bodenfunde sowie der wissenschaftlichen Bearbeitung und Veröffentlichung der Mu
 Kulturgüterschutz bei bewaffneten Konflikten
 1
 Die Sicherung und Respektierung von Kulturgütern bei bewaffneten Konflikten ist im Sinne des Bundesgesetzes über den Schutz der Kulturgüter bei
-bewaffneten Konflikten vom 6. Oktober 19661) und der Kulturgüterschutzverordnung vom 17. Oktober 19842) zu gewährleisten.
+bewaffneten Konflikten vom 6. Oktober 1966 1) und der Kulturgüterschutzverordnung vom 17. Oktober 19842) zu gewährleisten.
 
 2. Zuständigkeiten
 § 10
@@ -149,11 +149,8 @@ SR 451
 3
 
 Sie beschliesst über die Unterstellung von Denkmälern, deren Änderung
-oder Aufhebung sowie die Ausrichtung von kantonalen Beiträgen an die
-Restaurierung. Diese Zuständigkeit betrifft nur Denkmäler, bei denen der
-mutmassliche erstmalige Kantonsbeitrag an die Restaurierung in Folge der
-Unterschutzstellung den Betrag von Fr. 200 000.– nicht übersteigen wird
-und die Standortgemeinde damit einverstanden ist. *
+oder Aufhebung sowie die Ausrichtung von kantonalen Beiträgen an die Restaurierung. Diese Zuständigkeit betrifft nur Denkmäler, bei denen der mutmassliche erstmalige Kantonsbeitrag an die Restaurierung in Folge der Unterschutzstellung den Betrag von Fr. 200 000.– nicht übersteigen wird und
+die Standortgemeinde damit einverstanden ist. *
 § 12
 Denkmalkommission – Organisation
 1
@@ -211,8 +208,8 @@ Gemeinden
 1
 Die Gemeinden wirken beim Vollzug dieses Gesetzes mit.
 2
-Sie haben dem Amt für Denkmalpflege und Archäologie Bauermittlungsund Baugesuche sowie geplante bauliche Veränderungen zur Stellungnahme zu unterbreiten, wenn diese sich auf Objekte und deren Umgebung beziehen, die in einer archäologischen Fundstätte oder in einer Ortsbildschutzzone liegen, unter Schutz gestellt oder im Inventar der schützenswerten
-Denkmäler aufgeführt sind.
+Sie haben dem Amt für Denkmalpflege und Archäologie Bauermittlungsund Baugesuche sowie geplante bauliche Veränderungen zur Stellungnahme
+zu unterbreiten, wenn diese sich auf Objekte und deren Umgebung beziehen, die in einer archäologischen Fundstätte oder in einer Ortsbildschutzzone liegen, unter Schutz gestellt oder im Inventar der schützenswerten Denkmäler aufgeführt sind.
 3
 Der Gemeinderat kann der Direktion des Innern die Aufnahme von Objekten von regionaler und lokaler Bedeutung in das Denkmalverzeichnis oder
 in das Inventar der schützenswerten Denkmäler beantragen.
@@ -237,12 +234,10 @@ Archäologische Forschungen
 1
 Archäologische Grabungen und Bauuntersuchungen bedürfen der Zustimmung der Direktion des Innern.
 2
-Vor Grabungen und Untersuchungen sind Abklärungen vorzunehmen.
-Lassen diese wertvolle Ergebnisse erwarten, ist ein Zeitplan für die weiteren
+Vor Grabungen und Untersuchungen sind Abklärungen vorzunehmen. Lassen diese wertvolle Ergebnisse erwarten, ist ein Zeitplan für die weiteren
 Abklärungen zu erstellen und dem Grundeigentümer und dem Besitzer der
 Liegenschaft sowie der Gemeinde zu unterbreiten. Die Direktion des Innern
-hat auf Verlangen des Betroffenen den Zeitplan mit einem anfechtbaren
-Entscheid festzulegen, namentlich wenn die Liegenschaft in ein Baubewilligungsverfahren einbezogen ist. Ein allfälliger Beschwerdeentscheid ist in
+hat auf Verlangen des Betroffenen den Zeitplan mit einem anfechtbaren Entscheid festzulegen, namentlich wenn die Liegenschaft in ein Baubewilligungsverfahren einbezogen ist. Ein allfälliger Beschwerdeentscheid ist in
 der Regel innert 30 Tagen zu treffen.
 § 19
 
@@ -253,7 +248,8 @@ Kulturgüter von nationaler und regionaler Bedeutung, welche bei bewaffneten Kon
 sind nach Massgabe des Bundesrechts zu bezeichnen, zu dokumentieren
 und wo nötig mit baulichen Massnahmen zu sichern.
 2
-Der Regierungsrat bestimmt nach Anhörung der Eigentümer und der Gemeinden die betreffenden Objekte. Er kann das Zusammenlegen von
+Der Regierungsrat bestimmt nach Anhörung der Eigentümer und der
+Gemeinden die betreffenden Objekte. Er kann das Zusammenlegen von
 Schutzbauten vorschreiben.
 § 20
 Massnahmen des Ortsbildschutzes
@@ -392,7 +388,8 @@ das Denkmal, bei Gebäuden mit Einschluss eines angemessenen Umgeländes, vom Ka
 Enteignung trifft. Der Erwerbspreis entspricht der Entschädigung, die bei
 Enteignung zu leisten wäre.
 3
-Bei Denkmälern von lokaler Bedeutung kann im Heimschlagsfall die Gemeinde an die Stelle des Kantons treten.
+Bei Denkmälern von lokaler Bedeutung kann im Heimschlagsfall die
+Gemeinde an die Stelle des Kantons treten.
 
 1)
 2)
@@ -469,7 +466,7 @@ bewilligen, wenn sie pro Objekt und Grabung 2 Mio. Franken übersteigen.
 Rechtsschutz
 1
 Ein nach diesem Gesetz getroffener behördlicher Entscheid kann von den
-Parteien gemäss Verwaltungsrechtspflegegesetz 2) mit Beschwerden an den
+Parteien gemäss Verwaltungsrechtspflegegesetz2) mit Beschwerden an den
 Regierungsrat bzw. an das Verwaltungsgericht weitergezogen werden.
 2
 Das Beschwerderecht gegen Entscheide des Regierungsrates im Verfahren
@@ -488,11 +485,11 @@ BGS 162.1
 § 40
 Strafbestimmung
 1
-Wer eine in diesem Gesetz angeordnete Meldepflicht verletzt, wer ein
-Verbot missachtet, das der Regierungsrat gestützt auf dieses Gesetz erlassen
+Wer eine in diesem Gesetz angeordnete Meldepflicht verletzt, wer ein Verbot missachtet, das der Regierungsrat gestützt auf dieses Gesetz erlassen
 hat, wer eine bei der Gewährung eines Beitrages an die Erhaltung oder Instandstellung eines geschützten Denkmals gestellte Bedingung nicht erfüllt,
-wird nach § 8 des Polizeistrafgesetzes1) bestraft. Die Bestrafung gemäss
-dem Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 19662) bleibt vorbehalten.
+wird gemäss Übertretungsstrafgesetz1) bestraft. Die Bestrafung gemäss dem
+Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten
+vom 6. Oktober 19662) bleibt vorbehalten. *
 § 41
 Bedeutung der bisherigen Verzeichnisse
 1
@@ -564,6 +561,7 @@ Beschluss
 30.06.2011
 27.10.2011
 29.03.2012
+23.05.2013
 
 14
 
@@ -584,6 +582,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2013
+01.10.2013
 
 Element
 Erlass
@@ -602,6 +601,7 @@ Erlass
 § 6 Abs. 1
 § 27
 § 5a
+§ 40 Abs. 1
 
 Änderung
 Erstfassung
@@ -620,6 +620,7 @@ geändert
 geändert
 aufgehoben
 eingefügt
+geändert
 
 GS Fundstelle
 GS 23, 545
@@ -638,6 +639,7 @@ GS 29, 925
 GS 31, 221
 GS 31, 377
 GS 31, 507
+GS 2013/052
 
 423.11
 
@@ -659,6 +661,7 @@ Erlass
 § 27
 § 27 Abs. 3
 § 34 Abs. 2
+§ 40 Abs. 1
 
 Beschluss
 26.04.1990
@@ -677,6 +680,7 @@ Beschluss
 27.10.2011
 29.08.2006
 02.06.2005
+23.05.2013
 
 Inkrafttreten
 01.01.1991
@@ -695,6 +699,7 @@ Inkrafttreten
 01.01.2012
 01.01.2007
 01.01.2006
+01.10.2013
 
 Änderung
 Erstfassung
@@ -711,6 +716,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -731,5 +737,6 @@ GS 26, 471
 GS 31, 377
 GS 28, 779
 GS 28, 415
+GS 2013/052
 
 15
