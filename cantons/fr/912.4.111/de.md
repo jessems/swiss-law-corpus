@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "912.4.111"
 title: "Verordnung über die Reben und den Wein"
 lang: "de"
-version: "2011-07-01"
-source: "https://www.lexfind.ch/tolv/30698/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/30699/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6367"
 format: "pdf"
 ---
@@ -14,7 +14,6 @@ Verordnung
 vom 1. Oktober 2009
 
 über die Reben und den Wein
-
 Die Direktion
 Forstwirtschaft
 
@@ -110,12 +109,10 @@ nicht.
 
 Reben und Wein – V
 
-Art. 6
-
 912.4.111
 
+Art. 6
 c) Gültigkeitserklärung der Daten
-
 Die erforderlichen Daten werden im Rebbaukataster erst eingetragen oder
 erfasst, nachdem sie vom Amt für Landwirtschaft (das Amt) für gültig
 erklärt worden sind.
@@ -133,11 +130,8 @@ Bewirtschafter der Rebgrundstücke müssen dem Amt laufend, spätestens
 jedoch bis zum 30. Juni jedes Jahres, jede Änderung von Angaben nach
 Artikel 5 melden.
 Art. 9
-
 Pflanzungen
-
 1 Wer neue Reben im Sinne von Artikel 2 der Weinverordnung des Bundes
-
 anpflanzt, muss vorgängig bei der Direktion der Institutionen und der Landund Forstwirtschaft (die Direktion) eine Bewilligung einholen.
 2 Grundsätzlich können Neuanpflanzungen für die Weinerzeugung nur in
 der Rebbauzone bewilligt werden.
@@ -149,14 +143,15 @@ deren Erzeugnisse ausschliesslich dem Eigengebrauch der Bewirtschafterin
 oder des Bewirtschafters dienen, ist keine Bewilligung erforderlich, sofern
 die Bewirtschafterin oder der Bewirtschafter keine anderen Reben besitzt
 oder bewirtschaftet.
-
 Art. 10
 Erneuerung von Rebflächen
-1 Jede Erneuerung von Rebflächen im Sinne von Artikel 3 der
+Jede Erneuerung von Rebflächen im Sinne von Artikel 3 der
 Weinverordnung des Bundes innerhalb der Rebbauzone muss dem Amt
 gemeldet werden, damit sie im Rebbaukataster eingetragen werden kann.
 2 Das Amt erstellt die entsprechenden Musterformulare, die die für die
 Registrierung im Rebbaukataster wesentlichen Daten enthalten.
+1
+
 Art. 11
 
 Anbaumethoden
@@ -170,8 +165,6 @@ Bundes und die Empfehlungen der betreffenden Fachstellen geregelt.
 Reben und Wein – V
 
 912.4.111
-
-2
 
 Insbesondere ist jede Bewirtschafterin und jeder Bewirtschafter und
 gegebenenfalls die Eigentümerin oder der Eigentümer gehalten:
@@ -190,14 +183,19 @@ darstellen, zu vernichten.
 3 Werden diese Anforderungen nicht erfüllt, so kann das Amt anordnen,
 dass die nötigen Arbeiten auf Kosten der betreffenden Personen von Dritten
 ausgeführt werden.
+2
+
 Art. 12
 
 Rebsortenwahl
 
 1 Erlaubt sind die Rebsorten im Rebsortenverzeichnis des Bundes.
-2 Das Anpflanzen nicht erlaubter Rebsorten kann von der Direktion zu
+
+Das Anpflanzen nicht erlaubter Rebsorten kann von der Direktion zu
 Versuchszwecken gestattet werden. Die Bewilligung kann an Bedingungen
 geknüpft werden.
+
+2
 
 3. KAPITEL
 Bezeichnung
@@ -205,16 +203,14 @@ Art. 13
 
 Kontrollierte Ursprungsbezeichnung (KUB/AOC)
 a) Anerkannte Bezeichnungen
+
 Die folgenden Bezeichnungen werden anerkannt:
 a) für den Rebberg Vully die Bezeichnung « Vully Appellation d’origine
 contrôlée »;
 b) für den Rebberg Cheyres/Font die Bezeichnung « Cheyres Appellation
 d’origine contrôlée ».
-
 Art. 14
-
 b) Rebsorten
-
 Die Rebsorten, die für die Herstellung von Wein mit kontrollierter
 Ursprungsbezeichnung zugelassen sind, sind im Anhang aufgeführt.
 Art. 15
@@ -226,33 +222,21 @@ c) Qualität
 technischen Weisungen angebaut werden, können die kontrollierte
 Ursprungsbezeichnung erhalten.
 2 Sie müssen ausserdem die Anforderungen der Artikel 16–19 erfüllen.
+
 4
 
 Reben und Wein – V
 
 912.4.111
 
-3
-
-Ausserdem ist die Bewässerung der Reben ab dem Beginn des
-Farbumschlags der Beeren verboten.
 Art. 16
-
 d) Produktionsgebiete
-
-1
-
 Die in Artikel 13 festgelegten Bezeichnungen dürfen nur für Weine
 verwendet werden, die aus Trauben der Produktionsgebiete des Rebberges
 Vully bzw. des Rebberges Cheyres/Font hergestellt werden.
-2 Der Rebberg Vully umfasst die Traubenproduktionsgebiete der Freiburger
-Gemeinden Bas-Vully und Haut-Vully sowie der Waadtländer Gemeinde
-Vully-les-Lacs.
 Art. 17
 
 e) Zuckergehalt und Ertrag
-
-1
 
 Die
 natürlichen
@@ -261,29 +245,18 @@ und
 die
 Produktionseinschränkungen, die jedes Jahr von der Direktion nach Artikel
 10 LandwR festgelegt werden, müssen eingehalten werden.
-2 Für den Rebberg Vully gelten folgende natürliche Mindestzuckergehalte:
-– Chasselas
-64° Oechsle
-– Übrige weisse Trauben
-70° Oechsle
-– Pinot noir
-75° Oechsle
-– Übrige rote Trauben
-70° Oechsle
 Art. 18
-
 f) Weinbereitung
-
 1 Die Methoden der Weinbereitung müssen den zulässigen önologischen
-
 Verfahren und Behandlungen entsprechen.
 2 Für den Erhalt einer kontrollierten Ursprungsbezeichnung gilt
 insbesondere, dass die Moste in separaten Behältern aufbewahrt werden
 müssen, auf denen der Ursprung und die Herkunft des Weins gut sichtbar
 angegeben sind.
 2bis Für den Verschnitt dürfen nur Schweizer Weine der gleichen Farbe und
-der gleichen Klasse verwendet werden.
+der gleichen Kategorie verwendet werden.
 3 Die Verwendung von Eichenholzstücken zur Aromatisierung ist untersagt.
+
 Art. 19
 g) Organoleptische Qualität
 Die Weine, die eine kontrollierte Ursprungsbezeichnung erhalten sollen,
@@ -291,17 +264,8 @@ werden einer Analyse und einer organoleptischen Prüfung unterzogen, die
 von der in Artikel 31 vorgesehenen Degustationskommission gemäss einem
 von Önologen allgemein anerkannten Qualitätsstandard durchgeführt
 werden.
-
-5
-
-Reben und Wein – V
-
 Art. 20
-
-912.4.111
-
 Allgemeine Bedingungen
-
 Die Bezeichnungen nach den Artikeln 21–25 gelten nur für Traubenposten,
 die die AOC-Kriterien nach den Artikeln 13–19 erfüllen.
 Art. 21
@@ -320,9 +284,18 @@ Katasterbezeichnung
 
 sofern er aus Trauben von Parzellen hergestellt wird, die unter diesem
 Namen im Kataster aufgeführt sind.
-2 Die Katasterbezeichnung kann auf eine oder mehrere angrenzende
+5
+
+Reben und Wein – V
+
+912.4.111
+
+Die Katasterbezeichnung kann auf eine oder mehrere angrenzende
 Parzellen ausgedehnt werden, sofern diese dieselbe Bodenqualität und
 Exposition aufweisen.
+
+2
+
 Art. 23
 
 Flurbezeichnung
@@ -336,7 +309,9 @@ Domaine
 1 Die Bezeichnung «Domaine» wird verwendet für eine Ernte aus einer
 
 oder mehreren Parzellen, die eine Betriebseinheit bilden.
+
 2 Die Bezeichnung wird gebildet aus dem Ausdruck «Domaine» und dem
+
 Namen des Betriebsgebäudes, der Flurbezeichnung des Gebiets, in dem
 sich die Reben befinden, der Katasterbezeichnung der Parzelle oder der
 Parzellen, die das Weingut bilden, oder einem vom Bewirtschafter
@@ -351,14 +326,10 @@ Clos
 1 Die Bezeichnung «Clos» wird für die Traubenernte einer oder mehrerer
 
 Parzellen verwendet, die als solche im Kataster eingetragen sind.
+
 2 Die Bezeichnung setzt sich aus dem Katasternamen und dem Wort «Clos»
+
 zusammen.
-
-6
-
-Reben und Wein – V
-
-912.4.111
 
 4. KAPITEL
 Kontrollen
@@ -376,9 +347,19 @@ b) Weinlesekontrolle
 1 Für die Durchführung der Kontrollen engagiert die Direktion auf Antrag
 
 der Weinbaukommissäre nach Bedarf amtliche Weinlesekontrolleure.
+
 2 Die amtlichen Weinlesekontrolleure werden vom Oberamtmann vereidigt.
+
+6
+
+Reben und Wein – V
+
+912.4.111
+
 3 Die Weinbaukommissäre bilden die amtlichen Weinlesekontrolleure aus
+
 und beaufsichtigen deren Tätigkeit.
+
 Art. 28
 
 c) Quantitative Festlegung der Produktion
@@ -396,25 +377,20 @@ Die gelieferte Menge wird auch vom Einkellerer bestätigt.
 3 Die Quotenformulare müssen dem Amt am angegebenen Datum
 zurückgesandt werden.
 Art. 29
+
 d) Bestimmung der Qualität der Traubenernte
-1 Die amtlichen Weinlesekontrolleure bestimmen den natürlichen
+
+Die amtlichen Weinlesekontrolleure bestimmen den natürlichen
 Zuckergehalt auf der Grundlage eines repräsentativen Musters jedes
 Traubenpostens mit einem vom Amt für Lebensmittelsicherheit und
 Veterinärwesen kontrollierten und zugelassenen Refraktometer.
 2 Die Ergebnisse werden auf einem Formular zur Bestätigung der
 Stichprobenüberprüfung, das auch die nötigen Angaben zur Identifizierung
 des Traubenpostens enthält, festgehalten.
-
-7
-
-Reben und Wein – V
+1
 
 Art. 30
-
-912.4.111
-
 Weinhandelskontrolle
-
 Die Weinhandelskontrolle richtet sich nach den besonderen Bestimmungen
 der Gesetzgebung über die Lebensmittelsicherheit.
 Art. 31
@@ -431,8 +407,17 @@ gegenüber der Weinproduktion der Rebberge Vully und Cheyres
 unabhängig sein.
 3 Die Mitglieder müssen aus den betreffenden Berufskreisen stammen und
 über die nötigen Fachkenntnisse verfügen.
-4 Die Einzelheiten zur Organisation der Degustationen sind in einer
+7
+
+Reben und Wein – V
+
+912.4.111
+
+Die Einzelheiten zur Organisation der Degustationen sind in einer
 getrennten Verordnung festgelegt.
+
+4
+
 Art. 32
 b) Regelmässigkeit
 Das Amt sorgt dafür, dass die Produktion jedes Kellers im Durchschnitt
@@ -448,34 +433,29 @@ Abs. 4 der Weinverordnung des Bundes zuständig.
 5. KAPITEL
 Schlussbestimmungen
 Art. 35
+
 Nachführung des Rebbaukatasters
-1 Die Nachführung des Rebbaukatasters durch das Amt erfolgt bis
+
+Die Nachführung des Rebbaukatasters durch das Amt erfolgt bis
 spätestens Ende 2015.
 2 Rebflächen ausserhalb der Rebbauzone, denen keine Bewilligung erteilt
 werden kann, müssen beseitigt werden.
-
-8
-
-Reben und Wein – V
-
-912.4.111
-
 3 Den Flächen, auf denen vor Inkrafttreten dieser Verordnung rechtmässig
-
 gewerblicher Weinbau betrieben wurde, wird jedoch eine Bewilligung
 erteilt.
-Art. 35a
+1
 
-Anerkannte Bezeichnungen
-
+Art. 35a Anerkannte Bezeichnungen
 Die Bezeichnungen «Vully AOC» und «Cheyres AOC» dürfen für Weine
 aus der Weinlese 2009 und aus früheren Weinlesen verwendet werden, bis
 die Vorräte aufgebraucht sind.
 Art. 36
+
 Inkrafttreten
+
 Diese Verordnung tritt am 1. Oktober 2009 in Kraft.
 
-9
+8
 
 912.4.111
 
@@ -489,50 +469,77 @@ Weisswein-Sorten
 Rotwein-Sorten
 
 Auxerrois
-Bouvier
-Chardonnay
-Charmont
-Chasselas
-Doral
-Freiburger
-Gewürztraminer
-Johanniter
-Kerner
-Muscat
-Pinot Blanc
-Pinot Gris
-Riesling-Sylvaner
-Sauvignon blanc
-Savagnin blanc
-Seyval blanc
-Solaris
-Viognier
 
 Cabernet Dorsa
+
+Chardonnay
+
 Cabernet franc
+
+Charmont
+
+Cabernet Jura
+
+Chasselas
+
 Cabernet-Sauvignon
+
+Doral
+
 Carminoir
+
+Freiburger
+
 Dakapo
+
+Gewürztraminer
+
 Diolinoir
-Dornfelder
+
+Johanniter
+
+Divico
+
+Muscat
+
 Dunkelfelder
+
+Pinot Blanc
+
 Gallota
+
+Pinot Gris
+
 Gamaret
+
+Riesling
+
 Gamay
+
+Riesling-Sylvaner
+
 Garanoir
+
+Sauvignon blanc
+
 Malbec
+
+Sauvignon Gris
+
 Mara (C41)
+
+Solaris
+
 Merlot
+
+Sylvaner
+
 Pinot Noir
+
+Viognier
+
 Regent
-Saint-Laurent
+Siramé
 Syrah
-Zweigelt
 
-10
-
-Reben und Wein – V
-
-912.4.111
-
-11
+9
