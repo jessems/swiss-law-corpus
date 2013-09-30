@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.1"
 title: "Gesetz über das Gesundheitswesen im Kanton Zug"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/110648/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/110656/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20655"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über das Gesundheitswesen im Kanton Zug
 (Gesundheitsgesetz; GesG)
-Vom 30. Oktober 2008 (Stand 1. Januar 2013)
+Vom 30. Oktober 2008 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -136,12 +136,11 @@ Ausnahmen
 1
 Angehörige universitärer Medizinalberufe und anderer Berufe im Gesundheitswesen, die über eine Berufsausübungsbewilligung eines anderen
 Kantons oder eines EU-/EFTA-Staates verfügen, dürfen ihren Medizinalbzw. Gesundheitsberuf während längstens 90 Tagen pro Kalenderjahr im
-Kanton Zug ausüben. Einschränkungen und Auflagen ihrer Bewilligung
-gelten auch für diese Tätigkeit. Diese Personen müssen sich vorgängig bei
-der Gesundheitsdirektion melden.
+Kanton Zug ausüben. Einschränkungen und Auflagen ihrer Bewilligung gelten auch für diese Tätigkeit. Diese Personen müssen sich vorgängig bei der
+Gesundheitsdirektion melden.
 2
-Keiner Berufsausübungsbewilligung bedürfen fachlich ausgebildete Personen, die unselbstständig tätig sind und unter der Verantwortung und direkten Aufsicht einer Fachperson mit der entsprechenden Bewilligung stehen.
-Vorbehalten bleiben die besonderen Ausführungsbestimmungen über die
+Keiner Berufsausübungsbewilligung bedürfen fachlich ausgebildete Personen, die unselbstständig tätig sind und unter der Verantwortung und direkten
+Aufsicht einer Fachperson mit der entsprechenden Bewilligung stehen. Vorbehalten bleiben die besonderen Ausführungsbestimmungen über die
 Assistenzen.
 § 8
 Bewilligungsfreie Tätigkeiten
@@ -200,9 +199,9 @@ mitzuteilen.
 § 12
 Verbot zur Ausübung der Tätigkeit
 1
-Entsteht bei bewilligungsfreien Tätigkeiten gemäss § 8 eine Gesundheitsgefährdung, kann die Gesundheitsdirektion der Verursacherin oder dem
-Verursacher verbieten, diese Heiltätigkeit auszuüben oder weiterhin im Bereich des Gesundheitswesens tätig zu sein. Verbote können auch gegenüber
-Personen ausgesprochen werden, die gemäss § 7 von der Bewilligungspflicht ausgenommen sind.
+Entsteht bei bewilligungsfreien Tätigkeiten gemäss § 8 eine Gesundheitsgefährdung, kann die Gesundheitsdirektion der Verursacherin oder dem Verursacher verbieten, diese Heiltätigkeit auszuüben oder weiterhin im Bereich
+des Gesundheitswesens tätig zu sein. Verbote können auch gegenüber Personen ausgesprochen werden, die gemäss § 7 von der Bewilligungspflicht
+ausgenommen sind.
 2
 Die Verwaltungs- und Strafverfolgungsbehörden sowie die Gerichte teilen
 der Gesundheitsdirektion Wahrnehmungen mit, die für ein Verbot erheblich
@@ -245,8 +244,7 @@ Anzeigepflicht und Melderecht
 1
 Die Inhaberin oder der Inhaber einer Bewilligung hat ungeachtet der
 Schweigepflicht unverzüglich den Strafverfolgungsbehörden oder der Kantonsärztin bzw. dem Kantonsarzt zu melden
-a) aussergewöhnliche Todesfälle, insbesondere bei Unfall, Delikt,
-Selbsttötung, Fehldiagnose oder Fehlbehandlung;
+a) aussergewöhnliche Todesfälle, insbesondere bei Unfall, Delikt, Selbsttötung, Fehldiagnose oder Fehlbehandlung;
 
 6
 
@@ -281,7 +279,8 @@ Tarife
 Die Vergütung der Leistungen von Angehörigen der Berufe im Gesundheitswesen bleibt der ausdrücklichen oder stillschweigenden Vereinbarung
 überlassen.
 2
-Der Regierungsrat kann nach Anhören der betreffenden Berufsorganisation Tarife festsetzen, die bei Fehlen einer Vereinbarung gelten.
+Der Regierungsrat kann nach Anhören der betreffenden Berufsorganisation
+Tarife festsetzen, die bei Fehlen einer Vereinbarung gelten.
 3
 Vorbehalten bleiben die Bestimmungen des Sozialversicherungsrechts.
 
@@ -297,7 +296,8 @@ und Tierärzte üben universitäre Medizinalberufe aus.
 821.1
 2
 
-Vorbehalten bleibt die Bezeichnung weiterer universitärer Medizinalberufe durch den Bund.
+Vorbehalten bleibt die Bezeichnung weiterer universitärer Medizinalberufe
+durch den Bund.
 § 22
 Privatapotheke
 1
@@ -315,8 +315,7 @@ von Arzneimitteln an Patientinnen und Patienten sowie die Abgabe in Notfällen u
 5
 Die Patientinnen und Patienten sowie die Tierhalterinnen und Tierhalter
 können verlangen, dass sie die Arzneimittel in einer öffentlichen Apotheke
-oder in einem anderen Arzneimittelgeschäft beziehen können. Sie sind darüber in geeigneter Weise zu informieren und dürfen dadurch keinerlei
-Nachteile erleiden.
+oder in einem anderen Arzneimittelgeschäft beziehen können. Sie sind darüber in geeigneter Weise zu informieren und dürfen dadurch keinerlei Nachteile erleiden.
 § 23
 Notfalldienste
 1
@@ -330,8 +329,7 @@ ungenügend, kann die Gesundheitsdirektion die erforderlichen Massnahmen
 verfügen.
 3
 Die Berufsverbände sind ermächtigt, bei notfalldienstpflichtigen Ärztinnen
-und Ärzten, Zahnärztinnen und Zahnärzten, Tierärztinnen und Tierärzten
-sowie Apothekerinnen und Apothekern, welche aus wichtigen Gründen ausnahmsweise keinen Notfalldienst leisten, eine jährliche Ersatzabgabe von
+und Ärzten, Zahnärztinnen und Zahnärzten, Tierärztinnen und Tierärzten sowie Apothekerinnen und Apothekern, welche aus wichtigen Gründen ausnahmsweise keinen Notfalldienst leisten, eine jährliche Ersatzabgabe von
 2 000 bis 10 000 Franken zu erheben.
 4
 Der Kanton legt die finanzielle Beteiligung an den Ausrüstungs- und Weiterbildungskosten der ärztlichen Notfalldienste fest.
@@ -352,8 +350,8 @@ Ausführungsrecht
 1
 Der Regierungsrat bestimmt die andern Berufe des Gesundheitswesens,
 die der Bewilligungspflicht nach § 6 dieses Gesetzes unterstehen. Er regelt
-das Nähere durch Verordnung, namentlich die fachlichen Anforderungen
-für die Bewilligung, die besonderen Rechte und Pflichten bei der Berufsausübung, das Verfahren und die Zulassung von Assistenzen und Stellvertretungen sowie die Aufzeichnungspflicht und die Auskündungen.
+das Nähere durch Verordnung, namentlich die fachlichen Anforderungen für
+die Bewilligung, die besonderen Rechte und Pflichten bei der Berufsausübung, das Verfahren und die Zulassung von Assistenzen und Stellvertretungen sowie die Aufzeichnungspflicht und die Auskündungen.
 
 4. Spitäler, Pflegeheime und andere Betriebe im
 Gesundheitswesen
@@ -393,8 +391,7 @@ a) den angebotenen Leistungen entsprechend eingerichtet ist;
 b) über das für eine fachgerechte Versorgung der Patientinnen und Patienten notwendige Personal verfügt;
 c) eine geeignete Qualitätssicherung eingeführt bzw. umgesetzt hat;
 d) das fachliche Leitungspersonal bezeichnet hat, das für die Einhaltung
-der gesundheitspolizeilichen Vorschriften verantwortlich ist; diese
-Personen müssen über Bewilligungen gemäss § 6 ff. verfügen;
+der gesundheitspolizeilichen Vorschriften verantwortlich ist; diese Personen müssen über Bewilligungen gemäss § 6 ff. verfügen;
 e) auf den Zeitpunkt der Betriebsaufnahme eine der Art und dem Risiko
 angemessene Betriebshaftpflichtversicherung abgeschlossen hat.
 2
@@ -404,8 +401,7 @@ den §§ 6 ff.
 Im Übrigen gelten für die Bewilligungserteilung, den Bewilligungsentzug
 und die Publikation die allgemeinen Bestimmungen für die Berufe im Gesundheitswesen sinngemäss.
 4
-Der Regierungsrat regelt das Nähere durch Verordnung, namentlich die
-besonderen Dienstleistungs- und Infrastrukturvoraussetzungen, die Voraussetzungen zur Beschäftigung von Assistenzen und die Auskündung.
+Der Regierungsrat regelt das Nähere durch Verordnung, namentlich die besonderen Dienstleistungs- und Infrastrukturvoraussetzungen, die Voraussetzungen zur Beschäftigung von Assistenzen und die Auskündung.
 § 28
 Beistands- und Aufnahmepflicht
 1
@@ -536,8 +532,7 @@ Es sind die erforderlichen sicherheitstechnischen Massahmen zu treffen,
 damit nur Berechtigte Zugang zu den Aufzeichnungen haben.
 4
 Die Dokumentation ist während mindestens zehn Jahren nach Abschluss
-der letzten Behandlung aufzubewahren, sofern sie nicht vorzeitig der Patientin oder dem Patienten übergeben wird. Vorbehalten bleiben längere Fristen nach Bundesrecht1). Spätestens zwanzig Jahre nach der letzten Behandlung ist sie unaufgefordert zu vernichten. Das Archivgesetz 2) kommt zur
-Anwendung, soweit dieser Paragraph nicht besondere Bestimmungen enthält.
+der letzten Behandlung aufzubewahren, sofern sie nicht vorzeitig der Patientin oder dem Patienten übergeben wird. Vorbehalten bleiben längere Fristen nach Bundesrecht1). Spätestens zwanzig Jahre nach der letzten Behandlung ist sie unaufgefordert zu vernichten. Das Archivgesetz2) kommt zur Anwendung, soweit dieser Paragraph nicht besondere Bestimmungen enthält.
 5
 Die Patientinnen und Patienten können die Dokumentation kostenlos einsehen oder eine Kopie verlangen. Nach Ablauf der Mindestaufbewahrungsfrist von zehn Jahren haben sie Anspruch auf kostenlose Herausgabe der
 Dokumentation und weiterer Unterlagen im Original (ohne Rückbehaltung
@@ -714,8 +709,7 @@ Nichtraucherschutz
 1
 In geschlossenen Räumen, die öffentlich zugänglich sind, ist das Rauchen
 verboten. In davon baulich abgetrennten und entsprechend gekennzeichneten Räumen mit ausreichender Lüftung kann das Rauchen gestattet werden.
-Der Regierungsrat regelt das Nähere durch Verordnung, namentlich das
-proportionale Verhältnis von Nichtraucher- zu Raucherräumen.
+Der Regierungsrat regelt das Nähere durch Verordnung, namentlich das proportionale Verhältnis von Nichtraucher- zu Raucherräumen.
 2
 Der zuständige Gemeinderat bewilligt auf Gesuch hin Restaurationsbetriebe als Raucherlokale, wenn der Betrieb
 a) eine dem Publikum zugängliche Gesamtfläche von höchstens 80 Quadratmetern hat;
@@ -780,7 +774,8 @@ Massnahmen leisten.
 § 55
 Allgemeine Hygiene
 1
-Die Gemeinden wachen über die Erhaltung der Hygiene auf ihrem Gemeindegebiet. Sie führen Kontrollen durch und treffen die notwendigen
+Die Gemeinden wachen über die Erhaltung der Hygiene auf ihrem
+Gemeindegebiet. Sie führen Kontrollen durch und treffen die notwendigen
 Massnahmen. Die Kosten gehen zu Lasten der Verursacherinnen und Verursacher.
 § 56
 Massnahmen gegen übertragbare Krankheiten – Zuständigkeit
@@ -796,7 +791,8 @@ Krankheiten des Menschen (Epidemiengesetz)1).
 Die Gesundheitsdirektion kann die Durchführung von Massnahmen zur
 Verhütung und Bekämpfung übertragbarer Krankheiten den Gesundheitsbehörden der Gemeinden, den Ärztinnen und Ärzten, Tierärztinnen und
 Tierärzten sowie Apothekerinnen und Apothekern übertragen oder andere
-Organisationen damit beauftragen. Der Kanton leistet Beiträge an die Kosten, die den Beauftragten dadurch entstehen.
+Organisationen damit beauftragen. Der Kanton leistet Beiträge an die
+Kosten, die den Beauftragten dadurch entstehen.
 4
 Der Regierungsrat kann Institutionen unterstützen, die sich der Verhütung
 und Bekämpfung übertragbarer und anderer Krankheiten widmen.
@@ -910,9 +906,7 @@ Gegen Verfügungen der gemeindlichen Gesundheitskommission, die gestützt auf di
 kann beim Gemeinderat Beschwerde erhoben werden.
 2
 Entscheide des Gemeinderates, der Gesundheitsdirektion, der Ethikkommission und Veranlagungsverfügungen der Berufsverbände im Bereich der
-Notfalldienst-Ersatzabgaben sowie Verfügungen von Amtsstellen und
-Amtspersonen, die der Gesundheitsdirektion unterstellt sind, können mit
-Beschwerde an den Regierungsrat weitergezogen werden.
+Notfalldienst-Ersatzabgaben sowie Verfügungen von Amtsstellen und Amtspersonen, die der Gesundheitsdirektion unterstellt sind, können mit Beschwerde an den Regierungsrat weitergezogen werden.
 3
 Das Verfahren richtet sich nach dem Gesetz über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)3).
 
@@ -946,11 +940,9 @@ Wird eine Zwangsmassnahme im Rahmen einer fürsorgerischen Freiheitsentziehung g
 § 68
 Massgebendes Recht
 1
-Sofern nicht bundesrechtliche Tatbestände oder Tatbestände der §§ 17, 29
-oder 30 des Polizeistrafgesetzes erfüllt sind, werden Widerhandlungen gegen dieses Gesetz und dessen Ausführungserlasse gemäss § 8 des Polizeistrafgesetzes2) geahndet.
+Sofern nicht bundesrechtliche Tatbestände erfüllt sind, werden Widerhandlungen gegen dieses Gesetz und dessen Ausführungserlasse gemäss Übertretungsstrafgesetz2) geahndet. *
 2
-Bei Widerhandlungen gegen §§ 48 bis 50 dieses Gesetzes ist auch die
-fahrlässige Tat strafbar.
+Bei Widerhandlungen gegen §§ 48 bis 50 dieses Gesetzes ist auch die fahrlässige Tat strafbar.
 
 11. Übergangs- und Schlussbestimmungen
 § 69
@@ -964,7 +956,7 @@ um Verlängerung der Bewilligung einreichen.
 2)
 
 SR 210
-BGS 311.1
+BGS 312.1
 
 23
 
@@ -1047,6 +1039,7 @@ Beschluss
 26.01.2012
 26.01.2012
 26.01.2012
+23.05.2013
 
 Inkrafttreten
 01.03.2009
@@ -1071,6 +1064,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.10.2013
 
 Element
 Erlass
@@ -1095,6 +1089,7 @@ Erlass
 § 40 Abs. 2
 § 40 Abs. 3
 § 41 Abs. 1
+§ 68 Abs. 1
 
 Änderung
 Erstfassung
@@ -1118,6 +1113,7 @@ Titel geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 geändert
 
 GS Fundstelle
@@ -1143,6 +1139,7 @@ GS 31, 441
 GS 31, 441
 GS 31, 441
 GS 31, 441
+GS 2013/052
 
 25
 
@@ -1172,6 +1169,7 @@ Erlass
 § 40 Abs. 2
 § 40 Abs. 3
 § 41 Abs. 1
+§ 68 Abs. 1
 
 26
 
@@ -1198,6 +1196,7 @@ Beschluss
 26.01.2012
 26.01.2012
 26.01.2012
+23.05.2013
 
 Inkrafttreten
 01.03.2009
@@ -1222,6 +1221,7 @@ Inkrafttreten
 01.01.2013
 01.01.2013
 01.01.2013
+01.10.2013
 
 Änderung
 Erstfassung
@@ -1245,6 +1245,7 @@ Titel geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 geändert
 
 GS Fundstelle
@@ -1270,3 +1271,4 @@ GS 31, 441
 GS 31, 441
 GS 31, 441
 GS 31, 441
+GS 2013/052
