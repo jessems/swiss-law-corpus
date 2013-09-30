@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.11"
 title: "Verordnung über die Organisation des Regierungsrates"
 lang: "fr"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/128007/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/128010/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22832"
 format: "pdf"
 ---
@@ -85,10 +85,11 @@ inscrire à l'ordre du jour de la séance de la semaine suivante. Elle y joint l
 
 Art. 7
 Mode de traitement des affaires
-1 Les affaires sont en principe traitées sur la base des rapports et des projets écrits d'arrêtés des
+1 Les affaires sont traitées sur la base de la proposition (fiche signalétique) et des documents pertinents,
 
-Directions ou de la Chancellerie d'Etat. Les rapports et les projets d'arrêtés sont signés par le directeur ou
-la directrice, ou par le chancelier ou la chancelière.
+comme les projets d'arrêté et les rapports. La fiche signalétique porte la signature manuscrite ou
+numérique du directeur ou de la directrice qui a fait la proposition, ou du chancelier ou de la chancelière.
+[Teneur du 13. 3. 2013]
 2 Les affaires qui peuvent être traitées d'une manière groupée ne donnent pas lieu à un rapport. En outre,
 
 certains objets peuvent être mis à l'ordre du jour à des fins de discussion ne débouchant pas sur un arrêté.
@@ -116,24 +117,24 @@ données par le chancelier ou la chancelière ou la personne qui le ou la rempla
 des affaires ainsi que des précisions éventuelles sur leur traitement.
 4 La collection des arrêtés du Conseil-exécutif tient lieu de procès-verbal de décisions.
 
-Art. 10
-Signature et notification des décisions
-1 Les arrêtés du Conseil-exécutif constitués par des lettres sont signés par le président ou la présidente et
+Art. 10 [Teneur du 13. 3. 2013]
+Signature des décisions
+1 Les arrêtés du Conseil-exécutif ne sont signés que lorsqu'ils sont édictés sous forme de lettres.
+2 Les arrêtés édictés sous forme de lettres sont signés en principe par le président ou la présidente du
 
-par le chancelier ou la chancelière. Les arrêtés relatifs à des actes législatifs portent le nom du président
-ou de la présidente ainsi que du chancelier ou de la chancelière. Tous les autres arrêtés sont signés par le
-chancelier ou la chancelière.
-2 Seul l'exemplaire de l'arrêté destiné au dossier est signé à la main. Les autres exemplaires ou les
+Conseil-exécutif et par le chancelier ou la chancelière.
+3 Les décisions administratives délivrées sous forme de lettres sont signées par le chancelier ou la
 
-extraits portent la signature en fac-similé.
-3 Les lettres du Conseil-exécutif sont expédiées par la Chancellerie d'Etat. Les autres arrêtés du Conseil-
-
-exécutif sont transmis avec le dossier par la Chancellerie d'Etat à la Direction qui a fait la proposition; cette
-dernière les notifie aux destinataires.
+chancelière.
+Art. 10a [Introduit le 13. 3. 2013]
+Notification des décisions
+La Chancellerie d'Etat transmet les arrêtés du Conseil-exécutif à la Direction qui a fait la proposition; cette
+dernière les notifie aux destinataires. Les lettres du Conseil-exécutif sont expédiées par la Chancellerie
+d'Etat.
 Art. 11
+
 Information du public
 1 Le Conseil-exécutif informe régulièrement le public sur ses décisions et ses délibérations.
-
 2 En règle générale, le ou la chef de l'Office de la communication [Teneur du 2. 7. 2008] participe aux
 
 séances du Conseil-exécutif. L'Office de la communication [Teneur du 2. 7. 2008] soumet au Conseilexécutif des propositions relatives à l'organisation de conférences de presse et à la communication
@@ -239,8 +240,8 @@ suit:
 Art. 26
 Abrogation d'actes législatifs
 Les actes législatifs suivants sont abrogés:
-1. Règlement du 29 décembre 1942 sur le Conseil-exécutif,
 
+1. Règlement du 29 décembre 1942 sur le Conseil-exécutif,
 2. Ordonnance du 15 mai 1970 concernant la délégation d'attributions administratives du Conseilexécutif (Modifications des prescriptions légales fixant la compétence).
 Art. 27
 Entrée en vigueur
@@ -257,7 +258,10 @@ Modifications
 ROB 08–73 (II.); O sur l'organisation et les tâches de la Chancellerie d'Etat (O d'organisation CHA, OO
 CHA); en vigueur dès le 1. 8. 2008
 29.10.2008 O
-ROB 08–122; O sur l’adaptation d’ordonnances à la modification de la loi sur la procédure et la juridiction
+ROB 08–122; O sur l'adaptation d'ordonnances à la modification de la loi sur la procédure et la juridiction
 administratives; en vigueur dès le 1. 1. 2009
 2.12.2009 O
 ROB 10–1 (II.); O sur les procédures de consultation et de corapport (OPC); en vigueur dès le 1. 2. 2010
+13.3.2013 O
+ROB 13–19 (art. 16); O sur la classification, la publication et l'archivage des documents relatifs aux affaires
+du Conseil-exécutif (O sur la classification, OCACE); en vigueur dès le 1. 10. 2013
