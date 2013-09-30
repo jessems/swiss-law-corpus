@@ -3,55 +3,57 @@ jurisdiction: "FR"
 number: "191.0.11"
 title: "Statut der katholischen kirchlichen Körperschaften des Kantons Freiburg"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/26846/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/26850/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5830"
 format: "pdf"
 ---
 
 191.0.11
-Statut der katholischen kirchlichen Körperschaften des
-Kantons Freiburg (Katholisches Kirchenstatut)
+Statut
 vom 14. Dezember 1996
 
+der katholischen kirchlichen Körperschaften des Kantons
+Freiburg (Katholisches Kirchenstatut)
+
 PRÄAMBEL
-Die Katholiken * des Kantons Freiburg, Gemeinschaft der in Jesus Christus
-versammelten Gläubigen, eins mit dem Diözesanbischof und dem
-Nachfolger Petri, geben sich
-– in Treue zur Lehre des II. Vatikanischen Konzils, insbesondere zum
-Verständnis der Kirche als Volk Gottes,
-– im Anschluss an die Erklärung der Freiburger Delegation bei der
-Diözesansynode (30. November 1975), in der die Freiburger Katholiken
-aufgefordert wurden, sich auf kantonaler Ebene zu organisieren,
-– nach Annahme des Gesetzes vom 26. September 1990 über die
-Beziehungen zwischen den Kirchen und dem Staat (nachstehend KSG)
-durch das Freiburgervolk,
-– im Bestreben, ihre finanziellen Möglichkeiten der gegenwärtigen und
-zukünftigen Entwicklung der Seelsorge in ihren kirchlichen und
-sozialen Dimensionen anzupassen,
-folgendes Kirchenstatut.
-* Die im Statut verwendeten Personenbezeichnungen gelten gleichermassen für
+
+Die Katholiken *) des Kantons Freiburg, Gemeinschaft der in
+Jesus Christus versammelten Gläubigen, eins mit dem
+Diözesanbischof und dem Nachfolger Petri,
+*) Die im Statut verwendeten Personenbezeichnungen gelten gleichermassen für
+
 beide Geschlechter. Die besonderen kirchenrechtlichen Bestimmungen bleiben
 vorbehalten.
 
-1. KAPITEL
+In Treue zur Lehre des II. Vatikanischen Konzils, insbesondere zum
+Verständnis der Kirche als Volk Gottes;
+Im Anschluss an die Erklärung der Freiburger Delegation bei der
+Diözesansynode (30. November 1975), in der die Freiburger Katholiken
+aufgefordert wurden, sich auf kantonaler Ebene zu organisieren;
+Nach Annahme des Gesetzes vom 26. September 1990 über die
+Beziehungen zwischen den Kirchen und dem Staat (KSG) durch das
+Freiburgervolk;
+Im Bestreben, ihre finanziellen Möglichkeiten der gegenwärtigen und
+zukünftigen Entwicklung der Seelsorge in ihren kirchlichen und sozialen
+Dimensionen anzupassen,
+
+geben sich folgendes Kirchenstatut:
+KAPITEL 1
 Allgemeine Bestimmungen
 Art. 1
-
 Gegenstand
-
 1 Das vorliegende Statut legt die wichtigsten Regeln für die Organisation
-
 und die Verwaltung der katholischen kirchlichen Körperschaften des
 Kantons Freiburg fest und bestimmt die Beziehungen dieser Körperschaften
 untereinander.
-2 Der Anwendungsbereich des kanonischen Rechts bleibt vorbehalten.
-
 1
 
 Katholisches Kirchenstatut
 
 191.0.11
+
+2 Der Anwendungsbereich des kanonischen Rechts bleibt vorbehalten.
 
 Art. 2
 
@@ -64,7 +66,7 @@ Gerechtigkeit sowie den Dienst an der Einheit.
 2 Sie sorgen für die Finanzierung der kirchlichen Aufgaben. In
 Wahrnehmung der katholischen, das heisst weltweiten Verantwortung jedes
 Gläubigen und jeder Gemeinschaft, sei es eine Pfarrei oder eine andere
-Gemeinschaft, legen sie die Zuteilung der finanziellen Mittel im einzelnen
+Gemeinschaft, legen sie die Zuteilung der finanziellen Mittel im Einzelnen
 fest.
 3 Zur Förderung des Austauschs innerhalb der kirchlichen Gemeinschaft
 zwischen Laien, Ordensleuten, Diakonen, Priestern, dem Bischof und dem
@@ -80,16 +82,17 @@ b) Arten
 
 1 Kirchliche Körperschaften sind:
 
-a) die pfarreilichen kirchlichen Körperschaften (nachstehend: Pfarreien);
-b) die kantonale kirchliche Körperschaft (nachstehend: kantonale
-Körperschaft).
+a) die pfarreilichen kirchlichen Körperschaften (Pfarreien);
+b) die kantonale kirchliche Körperschaft (kantonale Körperschaft).
 2 Kirchliche Körperschaften sind auch die Pfarreiverbände, die gemäss
 diesem Statut gebildet werden.
-2. KAPITEL
+KAPITEL 2
 Mitglieder
 I. Zugehörigkeit
 Art. 4
+
 Grundsatz
+
 Jede Person, die ihren Wohnsitz im Kanton hat und nach Kirchenrecht der
 römisch-katholischen Kirche angehört, ist Mitglied der Pfarrei ihres
 Wohnsitzes und der kantonalen Körperschaft.
@@ -107,28 +110,56 @@ Dauer
 Die Zugehörigkeit zu einer Pfarrei und zur kantonalen Körperschaft besteht
 so lange, als das Mitglied seinen Wohnsitz nicht ausserhalb des Kantons
 verlegt oder in der vorgeschriebenen Form seinen Austritt erklärt hat.
+II. Pfarreiregister
 Art. 6
-
 Pfarreiregister
-
-1 Jede Pfarrei führt ein Register ihrer Mitglieder. Dieses Register wird in
-
-erster Linie aufgrund der Angaben der Gemeinden (Art. 24 Abs. 1 KSG)
-erstellt.
+1 Jede Pfarrei führt ein Register ihrer Mitglieder. Dieses Register wird
+aufgrund der Angaben des Staates und der Gemeinden (Art. 24 Abs. 1
+KSG), der Pfarreien und der Mitglieder erstellt.
 2 Jede Pfarrei führt ausserdem ein Stimmregister und ein Register der
 Steuerpflichtigen.
-II. Stimmrecht und Wählbarkeit
-Art. 7
+Art. 6a
+
+Rolle der kantonalen Körperschaft
+
 1
 
-Jedes Mitglied, das seinen Wohnsitz im Pfarreigebiet hat und das
+Die kantonale Körperschaft schafft und unterhält eine kantonale
+Informatikplattform, auf der die Pfarreien ihre Daten verwalten können.
+2 Die kantonale Körperschaft kann für statistische Zwecke auf die Daten
+zugreifen, die sich auf der kantonalen Informatikplattform befinden.
+Art. 6b
+
+Benutzung des Mitgliederregisters zu seelsorgerischen Zwecken
+
+1 Das Mitgliederregister kann zu seelsorgerischen Zwecken benutzt werden.
+
+Diese Nutzung wird in einer Vereinbarung zwischen der kantonalen
+Körperschaft und der Diözesanbehörde geregelt.
+2
+In dieser Vereinbarung werden die Zweckbestimmung der
+Datenübertragung und die für die Bearbeitung der Daten durch die
+Pastoralorgane geltenden Regeln genauer bestimmt.
+III. Stimmrecht und Wählbarkeit
+Art. 7
+Bedingungen für die Ausübung der Rechte
+1 Jedes Mitglied, das seinen Wohnsitz im Pfarreigebiet hat und das
 sechzehnte Lebensjahr vollendet hat, ist stimm- und wahlberechtigt. Es ist
 ausserdem berechtigt, kirchliche Referendumsbegehren und Initiativen zu
 unterzeichnen.
 2 Es ist ab dem vollendeten achtzehnten Lebensjahr wählbar.
 3 Es übt seine Rechte in der Pfarrei seines Wohnsitzes aus.
-III. Austritt *
-* Diese Bestimmungen präjudizieren weder die kirchenrechtliche Tragweite,
+
+3
+
+Katholisches Kirchenstatut
+
+191.0.11
+
+IV. Austritt *)
+*) Diese
+
+Bestimmungen präjudizieren weder die kirchenrechtliche Tragweite,
 welche die kirchliche Behörde generell oder in jedem Einzelfall der
 Austrittserklärung und deren Widerruf beimisst, noch die seelsorgerlichen
 Konsequenzen, die sie daran knüpft.
@@ -137,32 +168,23 @@ Art. 8
 
 Grundsatz
 
-Die Zugehörigkeit zu den kirchlichen Körperschaften endet mit dem
-Austritt aus der römisch-katholischen Kirche.
+Die Zugehörigkeit zu den kirchlichen Körperschaften endet mit der
+Austrittserklärung in der vorgeschriebenen Form.
 Art. 9
 
-Erklärung
+Form
 
-1
+1 Der Austritt muss schriftlich erklärt werden. Die Erklärung muss dem
 
-Wer aus der Kirche austreten will, hat dies mit einer schriftlichen
-Erklärung zu bezeugen, die dem Pfarreirat entweder von der kirchlichen
-Behörde, die sie erhalten hat, oder direkt vom Erklärenden mitgeteilt wird.
+Pfarreirat entweder von der kirchlichen Behörde, die sie erhalten hat, oder
+direkt vom Erklärenden zugestellt werden.
 2 Im letzteren Fall wird ein Exemplar der Erklärung dem Pfarrer übergeben.
-
-3
-
-Katholisches Kirchenstatut
-
 Art. 10
-
-191.0.11
 
 Erklärender
 
-1 Der Urheber der
+1 Der Urheber der Erklärung muss das sechzehnte Lebensjahr vollendet
 
-Erklärung muss das sechzehnte Lebensjahr vollendet
 haben und urteilsfähig sein.
 2 Der Inhaber der elterlichen oder vormundschaftlichen Gewalt ist
 zuständig, das Austrittsrecht im Namen seiner Kinder oder Mündel unter
@@ -176,20 +198,32 @@ Verfahren
 
 1 Der Pfarreirat bietet der betreffenden Person die Möglichkeit zu einem
 
-Gespräch mit dem Pfarrer oder mit einem seiner Mitglieder.
+Gespräch mit dem Pfarrer oder einem Seelsorger, der die ihm zugeteilten
+Aufgaben mitträgt, oder auch mit einem seiner Mitglieder.
 2 Er lässt ihr innert dreissig Tagen nach Empfang der Erklärung ein
 Dokument zukommen, in dem von der Erklärung Kenntnis genommen wird
 und die öffentlich-rechtlichen Folgen des Austritts erläutert werden.
+2bis
+Der Pfarreirat teilt den Austritt der Einwohnerkontrolle und der
+Kantonalen Steuerverwaltung sowie der Diözesanbehörde mit.
 3 Die Erklärung gilt rückwirkend ab dem Zeitpunkt ihrer Abgabe.
 Art. 12
 Widerruf der Erklärung
 1 Die Austrittserklärung kann jederzeit widerrufen werden.
-2 Die Wiedereingliederung in die römisch-katholische Kirche infolge eines
-solchen Widerrufs zieht auch die Wiedereingliederung in die kirchlichen
+
+4
+
+Katholisches Kirchenstatut
+
+191.0.11
+
+2
+
+Der Widerruf zieht die Wiedereingliederung in die kirchlichen
 Körperschaften nach sich.
-3 Die Bestimmungen der Artikel 9 und 11, Abs. 2 und 3, sind sinngemäss
+3 Die Bestimmungen der Artikel 9 und 11 Abs. 2 und 3 sind sinngemäss
 anwendbar.
-3. KAPITEL
+KAPITEL 3
 Pfarreien
 I. Allgemeine Bestimmungen
 Art. 13
@@ -200,35 +234,21 @@ a) Grundsatz
 entsprechen denjenigen der kirchenrechtlichen Pfarreien.
 2 Der Bestand der Pfarreien ist im Anhang zu diesem Statut verzeichnet.
 
-4
-
-Katholisches Kirchenstatut
-
 Art. 14
-
-191.0.11
-
 b) Abänderungen
-
-1 Für die Änderung von Pfarreigrenzen sowie für die Zusammenlegung oder
-
-die Teilung von Pfarreien ist die Diözesanbehörde zuständig; diese
+1 Für die Änderung von Pfarreigrenzen sowie für den Zusammenschluss
+oder die Teilung von Pfarreien ist die Diözesanbehörde zuständig; diese
 entscheidet im Einvernehmen mit den betroffenen Pfarreien.
 2 Solche Änderungen sind Gegenstand einer zwischen den betroffenen
 Pfarreien abgeschlossenen Vereinbarung, die der kantonalen Körperschaft
 zur Genehmigung unterbreitet wird.
 Art. 15
-
 Autonomie
-
 1 Die Pfarrei ist autonom unter Vorbehalt der abweichenden Bestimmungen
-
 dieses Statuts und der Reglemente.
 2 Sie untersteht der Oberaufsicht der kantonalen Körperschaft.
 Art. 16
-
 Personalpfarrei
-
 Wird eine kanonische Personalpfarrei errichtet, so regelt die kantonale
 Körperschaft die Stellung und die Finanzierung der Aufgaben dieser
 Pfarrei.
@@ -238,22 +258,8 @@ Pfarreileitung
 
 1 Für die Seelsorge in der Pfarrei ist der Pfarrer verantwortlich.
 2 Betraut die Diözesanbehörde ausnahmsweise eine andere Person als den
-Pfarrer mit der Leitung der Pfarrei, so verfügt diese über die gleichen
+Pfarrer mit der Leitung der Pfarrei, so verfügt dieser über die gleichen
 Rechte, wie sie nach diesem Statut dem Pfarrer zustehen.
-
-II. Aufgaben und Mittel
-Art. 18
-Aufgaben
-1 Die Pfarrei hat folgende Aufgaben:
-a) sie kommt für die Bedürfnisse der Kirche auf Pfarreiebene auf und
-fördert die seelsorgerische Tätigkeit in der Pfarrgemeinschaft;
-insbesondere:
-1. trägt sie die Kosten für Gottesdienst und Seelsorge;
-2. gewährleistet sie die Entlöhnung der Priester und der anderen mit
-einem kirchlichen Amt oder Dienst betrauten Personen;
-3. stellt sie die erforderlichen Gebäude und Räumlichkeiten zur
-Verfügung und unterhält sie;
-b) sie trägt zur Finanzierung der überpfarreilichen Aufgaben bei;
 
 5
 
@@ -261,16 +267,25 @@ Katholisches Kirchenstatut
 
 191.0.11
 
-c) sie unterstützt Werke des Apostolats und Hilfswerke, vorab jene der
+II. Aufgaben und Mittel
+Art. 18
+Aufgaben
+1 Die Pfarrei hat folgende Aufgaben:
+a) Sie kommt für die Bedürfnisse der Kirche auf Pfarreiebene auf und
+fördert die seelsorgerische Tätigkeit in der Pfarrgemeinschaft;
+insbesondere:
+1. trägt sie die Kosten für Gottesdienst und Seelsorge;
+2. gewährleistet sie die Entlöhnung der Priester und der anderen mit
+einem kirchlichen Amt oder Dienst betrauten Personen;
+3. stellt sie die erforderlichen Gebäude und Räumlichkeiten zur
+Verfügung und unterhält sie.
+b) Sie trägt zur Finanzierung der überpfarreilichen Aufgaben bei.
+c) Sie unterstützt Werke des Apostolats und Hilfswerke, vorab jene der
 Kirche.
 2 Die Pfarrei verwaltet ihre Güter.
 Art. 19
-
 Mittel
-
-1 Die
-
-Pfarrei beschafft sich die notwendigen Mittel zur Erfüllung ihrer
+1 Die Pfarrei beschafft sich die notwendigen Mittel zur Erfüllung ihrer
 Aufgaben. Zu diesem Zweck kann sie gemäss den Bestimmungen des KSG
 Kirchensteuern erheben.
 2 Muss beim Bezug der Kirchensteuer der Zahlungspflichtige gemahnt
@@ -280,80 +295,65 @@ befindet, dass ihre Bezahlung für ihn eine zu grosse Härte bedeuten würde.
 III. Organisation
 A. Organe
 Art. 20
-Die Organe der Pfarrei * sind:
+
+Arten von Organen
+
+Die Organe der Pfarrei *) sind:
 a) die Pfarreiversammlung;
 b) der Pfarreirat.
-* Gemäss bischöflichem Dekret vom 28. November 1994 umfasst die kirchliche
-Organisation der Pfarrei namentlich den Pfarreiseelsorgerat.
+*) Gemäss bischöflichem Dekret vom 28. November 1994 umfasst die kirchliche
 
-B. Pfarreiversammlung
-Art. 21
-
-Zusammensetzung
-
-Die Pfarreiversammlung besteht aus allen Mitgliedern der Pfarrei, die das
-Stimmrecht haben.
-Art. 22
-
-Mitwirkung des Pfarrers
-
-1 Der Pfarrer nimmt an der Versammlung teil. Ist er verhindert oder hat er
-
-mehrere Pfarreien zu betreuen, so kann er sich durch eine an seiner
-Seelsorgeaufgabe beteiligte Person vertreten lassen.
-2 Der Pfarrer oder sein Vertreter ist in der Pfarrei stimmberechtigt, in der er
-seinen Wohnsitz hat. In den anderen ihm anvertrauten Pfarreien hat er
-beratende Stimme.
+Organisation der Pfarrei namentlich den Pfarreiseelsorgerat. In den
+Dokumenten der Pastoralplanung werden die Begriffe Seelsorgerat auf der
 
 6
 
 Katholisches Kirchenstatut
 
-Art. 23
-
 191.0.11
 
+Ebene der Seelsorgeeinheit und Pastoralgruppe auf der pfarreilichen Ebene
+benutzt.
+
+B. Die Pfarreiversammlung
+Art. 21
+Zusammensetzung
+Die Pfarreiversammlung besteht aus allen Mitgliedern der Pfarrei, die das
+Stimmrecht haben.
+Art. 22
+Mitwirkung des Pfarrers
+1 Der Pfarrer nimmt an der Versammlung teil. Wenn er verhindert ist oder
+mehrere Pfarreien zu betreuen hat, kann er sich durch einen Seelsorger, der
+die ihm zugeteilten Aufgaben mitträgt, vertreten lassen.
+2 Der Pfarrer oder sein Vertreter ist in der Pfarrei stimmberechtigt, in der er
+seinen Wohnsitz hat. In den anderen ihm anvertrauten Pfarreien hat er
+beratende Stimme.
+Art. 23
 Befugnisse
-
-1
-
-Die Pfarreiversammlung ist das oberste Organ der Pfarrei. Sie hat
+1 Die Pfarreiversammlung ist das oberste Organ der Pfarrei. Sie hat
 folgende Befugnisse:
-a) sie genehmigt und überwacht die administrative und finanzielle
-Geschäftsführung;
-b) sie beschliesst den Voranschlag und genehmigt die Jahresrechnung;
-c) sie beschliesst Kirchensteuern;
-d) sie entscheidet über Liegenschaftsgeschäfte;
-e) sie genehmigt die Vereinbarungen, an denen die Pfarrei beteiligt ist,
-namentlich jene betreffend das Pfarreigebiet und die überpfarreiliche
-Zusammenarbeit;
-f) sie nimmt die Statuten der Verbände an, in denen die Pfarrei Mitglied
-ist, und beschliesst über den Austritt der Pfarrei aus einem Verband;
-g) sie legt die Anzahl der Pfarreiräte fest;
-h) sie bezeichnet die Kandidaten für die Wahl der Mitglieder der
-Versammlung der kantonalen Körperschaft;
-i) sie setzt eine Finanzkommission ein und ernennt deren Mitglieder.
+a) Sie genehmigt und überwacht die administrative und finanzielle
+Geschäftsführung.
+b) Sie beschliesst den Voranschlag und genehmigt die Jahresrechnung.
+c) Sie beschliesst Kirchensteuern.
+d) Sie entscheidet über Liegenschaftsgeschäfte.
+e) Sie genehmigt die Vereinbarungen, an denen die Pfarrei beteiligt ist,
+namentlich
+jene
+betreffend
+das
+Pfarreigebiet
+und
+die
+zwischenpfarreiliche *) Zusammenarbeit.
+f) Sie nimmt die Statuten der Verbände an, in denen die Pfarrei Mitglied
+ist, und beschliesst über den Austritt der Pfarrei aus einem Verband.
+g) Sie legt die Anzahl der Pfarreiräte fest.
+h) Sie bezeichnet die Kandidaten für die Wahl der Mitglieder der
+Versammlung der kantonalen Körperschaft.
+i) Sie setzt eine Finanzkommission ein und ernennt deren Mitglieder.
 2 Sie übt die weiteren Befugnisse aus, die ihr durch das Statut oder die
 Reglemente übertragen werden.
-Art. 24
-
-Einberufung
-
-1 Die Pfarreiversammlung wird vom Pfarreirat mindestens einmal im Jahr
-
-einberufen.
-Sie ist innert dreissig Tagen abzuhalten, wenn ein Zehntel der
-stimmberechtigten Pfarreiangehörigen, mindestens aber deren zehn, es
-verlangen.
-3 Die Einberufung enthält die vom Pfarreirat erstellte Traktandenliste.
-4 Die Einzelheiten der Einberufung werden in einem Reglement festgelegt.
-2
-
-Art. 25
-Organisation
-1 Den Vorsitz der Pfarreiversammlung führt der Präsident des Pfarreirates.
-2 Die Organisation der Versammlung und das Verfahren werden in einem
-Reglement festgelegt.
 
 7
 
@@ -361,48 +361,77 @@ Katholisches Kirchenstatut
 
 191.0.11
 
-C. Pfarreirat
+*) Der Ausdruck «überpfarreiliche Zusammenarbeit» wurde vom Exekutivrat mit
+
+Beschluss vom 26. November 2013 korrigiert, um dem französischen Ausdruck
+«collaboration interparoissiale» zu entsprechen.
+
+Art. 24
+
+Einberufung
+
+1 Die Pfarreiversammlung wird vom Pfarreirat mindestens einmal im Jahr
+
+einberufen.
+2 Sie ist innert dreissig Tagen abzuhalten, wenn ein Zehntel der
+stimmberechtigten Pfarreiangehörigen, mindestens aber deren zehn, es
+verlangen.
+3 Die Einberufung enthält die vom Pfarreirat erstellte Traktandenliste.
+4 Die Einzelheiten der Einberufung werden in einem Reglement festgelegt.
+Art. 25
+
+Organisation
+
+1 Den Vorsitz der Pfarreiversammlung führt der Präsident des Pfarreirates.
+2 Die Organisation der Versammlung und das Verfahren werden in einem
+
+Reglement festgelegt.
+C. Der Pfarreirat
 Art. 26
+
 Zusammensetzung
-1 Der Pfarreirat besteht aus mindestens fünf und höchstens neun
+
+1
+
+Der Pfarreirat besteht aus mindestens fünf und höchstens neun
 Mitgliedern.
 2 Die Mitgliederzahl des Pfarreirates ist so festzulegen, dass eine gewisse
 territorial ausgewogene Vertretung ermöglicht wird.
 Art. 27
+
 Teilnahme des Pfarrers
+
 Der Pfarrer nimmt mit beratender Stimme an den Sitzungen des Pfarreirates
 teil. Er hat das Recht, Anträge zu stellen. Er kann sich durch eine an seiner
 Seelsorgeaufgabe beteiligte Person vertreten lassen.
 Art. 28
-
 Funktionsweise
-
 1 Der Pfarreirat ist eine Kollegialbehörde.
 2 Er kann Beschlüsse nur fassen, wenn seine Mitglieder und der Pfarrer
-
 ordnungsgemäss einberufen wurden und die Mehrheit seiner Mitglieder
 anwesend ist.
 3 Ein Mitglied des Pfarreirates darf der Behandlung eines Geschäftes nicht
 beiwohnen, an dem es selbst oder eine Person, zu der es in einem engen
 Verwandtschafts-, Schwägerschafts-, Pflicht- oder Abhängigkeitsverhältnis
 steht, ein besonderes Interesse hat.
+8
+
+Katholisches Kirchenstatut
+
 Art. 29
+
+191.0.11
 
 Wahl
 
 1 Die Mitglieder des Pfarreirates werden für die Dauer von fünf Jahren
 
 gewählt.
-Die Organisation der Wahlen, die Art und die Durchführung des
+2 Die Organisation der Wahlen, die Art und die Durchführung des
 Wahlgangs sowie die Ausstandsgründe werden in einem Reglement
 festgelegt.
-
-2
-
 Art. 30
-
 Vereidigung
-
 Die Pfarreiräte legen den Eid vor dem Bischofsvikar oder seinem
 Stellvertreter und einem Mitglied des Exekutivrates der kantonalen
 Körperschaft ab.
@@ -415,14 +444,7 @@ Konstituierung
 Der Pfarreirat wählt aus seiner Mitte den Präsidenten und den
 Vizepräsidenten.
 2 Er bestimmt seinen Sekretär.
-
-8
-
-Katholisches Kirchenstatut
-
 Art. 32
-
-191.0.11
 
 Befugnisse
 
@@ -431,75 +453,83 @@ Befugnisse
 a) besorgt er die administrative und finanzielle Geschäftsführung der
 Pfarrei;
 b) übt er alle Befugnisse aus, die auf Pfarreiebene nicht durch das Statut
-oder die Reglemente einem andern Organ übertragen sind,
+oder die Reglemente einem andern Organ übertragen sind.
 2 Er hat, unter Vorbehalt der Befugnisse der Pfarreiversammlung,
 namentlich folgende Obliegenheiten:
-a) er bereitet die Geschäfte der Pfarreiversammlung vor und vollzieht
-deren Beschlüsse;
-b) er verwaltet die Pfarreigüter;
-c) er stellt das Pfarreipersonal an, setzt dessen Besoldung fest und
-überwacht seine Tätigkeit;
-d) er schliesst die Vereinbarungen ab, an denen die Pfarrei beteiligt ist;
-e) er vertritt die Pfarrei in Verfahren, in denen sie Partei ist;
-f) er unterrichtet die Pfarreiangehörigen über Pfarreiangelegenheiten von
-allgemeinem Interesse;
-g) er übt im Namen der Pfarrei das Initiativ- und das Referendumsrecht
-aus;
-h) er legt ein Archiv an und sorgt für die Aufbewahrung der zu
+a) Er bereitet die Geschäfte der Pfarreiversammlung vor und vollzieht
+deren Beschlüsse.
+b) Er verwaltet die Pfarreigüter.
+c) Er stellt das Pfarreipersonal an, setzt dessen Besoldung fest und
+überwacht seine Tätigkeit.
+d) Er schliesst die Vereinbarungen ab, an denen die Pfarrei beteiligt ist.
+e) Er vertritt die Pfarrei in Verfahren, in denen sie Partei ist.
+f) Er unterrichtet die Pfarreiangehörigen über Pfarreiangelegenheiten von
+allgemeinem Interesse.
+g) Er übt im Namen der Pfarrei das Initiativ- und das Referendumsrecht
+aus.
+h) Er legt ein Archiv an und sorgt für die Aufbewahrung der zu
 archivierenden und die Verwaltung der archivierten Akten.
-3 Er nimmt ferner die Aufgaben wahr, die ihm durch eine zwischen der
-Diözesanbehörde und der kantonalen Körperschaft abgeschlossenen
-Vereinbarung über die Verwaltung der Kirchengüter übertragen werden
-(Art. 25 KSG).
-Art. 33
-
-Zusammenarbeit mit den Pastoralorganen
-
-1
-
-Bei der Ausübung seiner Befugnisse arbeitet der Pfarreirat mit dem
-Pfarrer, den an seiner Seelsorgeaufgabe beteiligten Personen und dem
-Pfarreiseelsorgerat zusammen. Er beteiligt den Pfarreiseelsorgerat
-insbesondere an der Ausarbeitung des Voranschlags, der für die Erfüllung
-der seelsorgerischen Aufgaben bestimmt ist.
-2 Um die Zusammenarbeit mit den Pastoralorganen zu fördern, bezeichnet
-er eines seiner Mitglieder als Vertreter im Pfarreiseelsorgerat.
-3 Er holt in allen Angelegenheiten, welche die Amtsführung des Pfarrers
-berühren, dessen Stellungnahme ein.
-
 9
 
 Katholisches Kirchenstatut
 
 191.0.11
 
+3 Er nimmt ferner die Aufgaben wahr, die ihm durch eine zwischen der
+
+Diözesanbehörde und der kantonalen Körperschaft abgeschlossenen
+Vereinbarung über die Verwaltung der Kirchengüter übertragen werden
+(Art. 25 KSG).
+
+Art. 33
+Zusammenarbeit mit den Pastoralorganen
+1 Bei der Ausübung seiner Befugnisse arbeitet der Pfarreirat mit dem
+Pfarrer, den Seelsorgern, welche die ihm zugeteilten Aufgaben mittragen,
+und, soweit eine solche besteht, der Pastoralgruppe der Pfarrei zusammen.
+Er hört diese seelsorgerischen Kreise der Pfarrei an, insbesondere vor der
+Ausarbeitung des Voranschlags, der für die Erfüllung der seelsorgerischen
+Aufgaben bestimmt ist.
+2 Um die Zusammenarbeit mit den Pastoralorganen zu fördern, bezeichnet
+er eines seiner Mitglieder als Vertreter in der Pastoralgruppe.
+3 Er holt in allen Angelegenheiten, welche die Amtsführung des Pfarrers
+berühren, dessen Stellungnahme ein.
 D. Verwaltung und Geschäftsführung
 Art. 34
+Regeln
 1 Die Regeln betreffend Verwaltung und Geschäftsführung der Pfarrei
 werden in einem Reglement festgelegt.
 2 Solange der Voranschlag nicht verabschiedet ist, dürfen nur diejenigen
 Ausgaben getätigt werden, die für einen geordneten Verwaltungsablauf
 unerlässlich sind.
 IV. Zusammenarbeit von Pfarreien
+A. Allgemeine Bestimmungen
 Art. 35
-
 Grundsatz
-
-1 Die
-
-Pfarreien können zur Erfüllung von Aufgaben von gemeinsamem
+1 Die Pfarreien können zur Erfüllung von Aufgaben von gemeinsamem
 Interesse zusammenarbeiten.
 2 Sie sind gehalten zusammenzuarbeiten, wenn:
 a) die Sorge für mehrere Pfarreien einem einzigen Pfarrer oder mehreren
 Priestern gemeinsam übertragen wird;
 b) die Erfüllung einer seelsorgerischen Aufgabe zwischenpfarreilich
 organisiert wird.
+
+10
+
+Katholisches Kirchenstatut
+
+191.0.11
+
+3
+
+Die Zusammenarbeit zwischen Pfarreien, die kirchlicherseits eine
+Seelsorgeeinheit bilden, wird in den Bestimmungen der Artikel 38a–38d
+geregelt.
 Art. 36
 
 Formen
 a) Vereinbarung
 Die Pfarreien regeln ihre Zusammenarbeit durch Abschluss einer
-Vereinbarung, die namentlich den Gegenstand der Zusammenarbeit, den
+Vereinbarung, die namentlich den Gegenstand der Zusammenarbeit-, den
 Kostenverteilschlüssel und die Auflösungsbedingungen festlegt.
 Art. 37
 
@@ -515,59 +545,28 @@ Pfarreien.
 durch die kantonale Körperschaft.
 4 Im Übrigen wird die Organisation der Pfarreiverbände bei Bedarf in
 einem Reglement festgelegt.
-
-10
-
-Katholisches Kirchenstatut
-
 Art. 38
-
-191.0.11
 
 Zusammenarbeit im seelsorgerischen Bereich
 
 Im Falle von zwischenpfarreilicher Zusammenarbeit regeln die
 diesbezügliche Vereinbarung oder die entsprechenden Statuten auch die
-Zusammenarbeit mit den Pfarreiseelsorgeräten.
-V. Finanzierung der kirchlichen Ämter auf Pfarreiebene
-Art. 39
-Besoldungskosten
-1 Priester, Diakone und Laien, die berufsmässig im Seelsorgedienst stehen
-(nachstehend: Seelsorger) und für eine Pfarrei oder für eine Gruppe von
-Pfarreien tätig sind, werden von der Diözesanbehörde entlöhnt.
-2 Die Ausgaben für diese Seelsorger werden von der betreffenden Pfarrei
-oder Gruppe von Pfarreien getragen, unter Vorbehalt der nachstehenden
-Bestimmungen über den Finanzausgleich.
-3 Haben mehrere Pfarreien für die Kosten aufzukommen, so werden diese
-im Verhältnis zu dem von der Diözesanbehörde für die einzelnen Pfarreien
-bestimmten Tätigkeitsgrad oder ansonsten im Verhältnis zur Anzahl der
-Pfarreiangehörigen der einzelnen Pfarreien aufgeteilt.
-Art. 40
-
-Finanzausgleich
-a) Grundsätze
-1 Die Pfarreien gewährleisten den zur Abschwächung der finanziellen
-Ungleichheiten unter ihnen erforderlichen Finanzausgleich.
-2 Vom Finanzausgleich erfasst wird ein Betrag, der einem Zwanzigstel der
-den Seelsorgern von der Diözesanbehörde ausbezahlten Lohnsumme
-entspricht. Dieser Betrag wird den ausgleichsberechtigten Pfarreien von
-den ausgleichspflichtigen Pfarreien geschuldet.
-3 Die Pfarreien, deren Finanzkraft über dem kantonalen Durchschnitt liegt,
-beteiligen sich an der Finanzierung des Finanzausgleichs; sie werden als
-ausgleichspflichtige Pfarreien bezeichnet.
-4 Die Pfarreien, deren Finanzkraft unter dem kantonalen Durchschnitt liegt,
-erhalten
-einen
-Finanzausgleichsbeitrag;
-sie
-werden
-als
-ausgleichsberechtigte Pfarreien bezeichnet.
-5 Die
-Beteiligung der Pfarreien am Finanzausgleich oder der
-Finanzausgleichsbeitrag, den sie erhalten, wird zu den Kosten, die die
-Pfarreien gemäss Artikel 39 übernehmen, hinzugerechnet oder davon
-abgezogen.
+Zusammenarbeit mit den Pastoralorganen.
+B. Zusammenarbeit innerhalb der Seelsorgeeinheiten
+Art. 38a Organisation
+1
+Die Pfarreien, die kirchlicherseits in einer Seelsorgeeinheit
+zusammengefasst sind, bilden einen Verband oder schliessen eine
+Vereinbarung ab.
+2
+Wenn sie einen Verband bilden, verfügt dieser über eine
+Delegiertenversammlung und einen Administrationsrat.
+3 Im Falle einer Vereinbarung sieht diese einen Administrationsrat vor, der
+die laufenden Geschäfte, welche die beteiligten Pfarreien gemeinsam
+betreffen, führt und zu ihren Handen den Voranschlag vorbereitet.
+4 Kommt zwischen den Pfarreien keine Einigung zustande, so legt der
+Exekutivrat die Bedingungen für die Zusammenarbeit nach Anhörung der
+betroffenen Pfarreien provisorisch fest.
 
 11
 
@@ -575,109 +574,160 @@ Katholisches Kirchenstatut
 
 191.0.11
 
-Art. 41
+Art. 38b
 
-b) Finanzkraft der Pfarreien
-1. Im Allgemeinen
-1 Zur Berechnung der Finanzkraft einer Pfarrei wird der kantonale
-Steuerertrag der Katholiken der Pfarrei (nachstehend: KStEK) durch die
-Zahl der Katholiken dieser Pfarrei geteilt.
-2 Der kantonale Steuerertrag ist die Summe der kantonalen Steuer auf dem
-Einkommen und dem Vermögen der natürlichen Personen sowie auf dem
-Gewinn und dem Kapital der juristischen Personen.
-3 Die Pfarrei liefert die für den Ausgleich nötigen Angaben bis zum 31.
-Mai. Wenn die von der Pfarrei gelieferten Angaben um mehr als 5 Prozent
-von den von der Kantonalen Steuerverwaltung veröffentlichten Daten
-abweichen, muss die Pfarrei die Differenz rechtfertigen.
-4 Liefert die Pfarrei keine Angaben, so wird zur Berechnung ihrer
-Finanzkraft der kantonale Steuerertrag in den Gemeinden, die die Pfarrei
-bilden, durch die Zahl der Einwohner dieser Gemeinden geteilt.
-Art. 42
+Gemeinsame Kosten
+a) Definition
+1 Die Pfarreien der Seelsorgeeinheit tragen gemeinsam die Kosten für die
+seelsorgerische Tätigkeit auf der Ebene der Einheit (gemeinsame Kosten).
+2 Diese Kosten umfassen namentlich die Entlöhnung der Seelsorger, die
+Ausgaben in Zusammenhang mit der Tätigkeit des Seelsorgeteams und
+seiner Mitglieder sowie die Sekretariatskosten.
+3 Die Pfarreien listen in den Statuten des Verbands oder in der
+Vereinbarung die Kosten auf, die gemeinsam getragen werden.
+4 Die Übernahme gewisser besonderer Kosten kann in einem kantonalen
+Reglement geregelt werden.
+Art. 38c b) Verteilung
+1 Die gemeinsamen Kosten werden auf die Pfarreien nach dem in den
+Statuten oder in der Vereinbarung festgelegten Schlüssel aufgeteilt.
+2 Dieser Verteilschlüssel kann, im Geiste der Solidarität, die Situation der
+finanziell schwächsten Pfarreien berücksichtigen.
+3 Einigen sich die Pfarreien nicht, so werden die gemeinsamen Kosten
+proportional zur Anzahl Pfarreimitglieder jeder Pfarrei aufgeteilt.
+Art. 38d
 
-2. Erträge einer Pfarr- oder Kaplaneipfründe
+Zusammenarbeit mit den Pastoralorganen
 
-1
+1 Bei der Ausübung seiner Befugnisse arbeitet der Administrationsrat der
 
-Der KStEK der Pfarreien, denen Erträge einer Pfarr- oder
-Kaplaneipfründe zugute kommen, wird um den zehnfachen Betrag der für
-die kirchlichen Ämter verwendeten Einkünfte aus der Pfarr- oder
-Kaplaneipfründe erhöht, und zwar umgekehrt proportional zum Prozentsatz
-der Katholiken der Pfarrei.
-2 Dasselbe gilt für den KStEK der Pfarreien, die über andere kirchliche
-Güter verfügen, deren Ertrag für die kirchlichen Ämter verwendet wird.
-Geringfügige Erträge werden nicht berücksichtigt.
-3 Der Reinertrag einer Pfarr- oder Kaplaneipfründe kann dazu dienen, den
-Finanzausgleichsanteil der Pfarrei an die kirchlichen Ämter auf
-Pfarreiebene zu bezahlen.
-Art. 43
+Seelsorgeeinheit mit dem Pfarrer (Moderator), dem Seelsorgeteam und dem
+Seelsorgerat zusammen. Er beteiligt diese Organe insbesondere an der
+Ausarbeitung des Voranschlags, der für die Finanzierung der Aufgaben der
+Seelsorgeeinheit bestimmt ist.
+2 Um die Zusammenarbeit mit den Pastoralorganen zu fördern, bezeichnet
+er eines seiner Mitglieder als Vertreter im Seelsorgerat.
+3 Er holt in allen Angelegenheiten, welche die Amtsführung des Pfarrers
+(Moderators) betreffen, dessen Stellungnahme ein.
+V. Finanzierung der kirchlichen Ämter auf Pfarreiebene
+Art. 39
 
-c) Berechnung der Finanzausgleichsbeteiligungen und -beiträge
+Besoldungskosten
 
-1 Die Summe der Finanzausgleichsbeteiligungen ist gleich der Summe der
+1 Seelsorger, die berufsmässig für eine Pfarrei oder für eine Gruppe von
 
-Finanzausgleichsbeiträge.
-2 Die Finanzausgleichsbeteiligung einer ausgleichspflichtigen Pfarrei und
-der Finanzausgleichsbeitrag an eine ausgleichsberechtigte Pfarrei
-berechnen sich durch Anwendung eines Gewichtungskoeffizienten auf den
-KStEK der betreffenden Pfarrei, mit dem ihre Finanzkraft im Sinne von
-Artikel 41 gemessen wird; dieser Koeffizient berechnet sich gemäss Artikel
-72 Abs. 1.
-3 Bestehen innerhalb einer Gemeinde mehrere Pfarreien, so werden diese
-zusammen wie eine einzige Pfarrei behandelt. Die betreffenden Pfarreien
+Pfarreien tätig sind, werden von der Besoldungskasse an Stelle der
+Diözesanbehörde entlöhnt (Art. 40 ff.).
+
 12
 
 Katholisches Kirchenstatut
 
 191.0.11
 
-beschliessen in gegenseitigem Einvernehmen einen Verteilschlüssel für die
-geschuldete Beteiligung oder für den ihnen zustehenden Beitrag. Kommt es
-zu keiner Einigung, so werden diese Beträge je Pfarrei so berechnet, als ob
-jede dieser Pfarreien eine Gemeinde wäre, die eine Pfarrei bildet.
-Art. 44
+2 Die Ausgaben für diese Seelsorger werden von der betreffenden Pfarrei
+
+oder Gruppe von Pfarreien getragen, unter Vorbehalt der nachstehenden
+Bestimmungen über den Finanzausgleich.
+3 Haben mehrere Pfarreien für die Kosten aufzukommen und können sie
+sich über deren Verteilung nicht einigen, so werden die Kosten proportional
+zur Anzahl Mitglieder jeder Pfarrei aufgeteilt.
+Art. 40
 
 Kasse für die Besoldung der Pfarreiseelsorger
 a) Ordentliche Aufgaben
-1 Es wird eine Kasse für die Besoldung der Pfarreiseelsorger (nachstehend:
-Kasse) errichtet, die folgende Aufgaben hat:
-a) sie zieht von den Pfarreien, für Rechnung der Diözesanbehörde, die
-Beträge der Gehälter ein, die den Seelsorgern ausgerichtet werden;
-b) sie berechnet und führt den Finanzausgleich unter den Pfarreien durch,
-indem sie die Ausgleichswirkung auf die einzuziehenden Beträge
-überträgt.
-2 Der Beitritt zur Kasse ist für alle Pfarreien des Kantons obligatorisch.
-Art. 45
+1 Es wird eine Kasse für die Besoldung der Pfarreiseelsorger (KBP)
+errichtet, welche die Aufgabe hat, von den Pfarreien, an Stelle der
+Diözesanbehörde, die Beträge der Gehälter einzuziehen, die den
+Seelsorgern ausgerichtet werden.
+2 Alle Pfarreien des Kantons haben der KBP beizutreten.
+Art. 41
 
-b) Besondere Hilfe
+b) Verwaltung
 
-1 Die Kasse kann Massnahmen ergreifen, um die Deckung der Ausgaben
+1 Die KBP wird von der kantonalen Körperschaft verwaltet.
+2 Die Versammlung der KBP wird allein aus den Vertretern der Pfarreien in
 
-für die Seelsorge in besonders finanzschwachen Pfarreien sicherzustellen,
-sofern die Zahl der Seelsorger den Bedürfnissen der Pfarrei angemessen ist.
-2 Die besondere Hilfe und ihre Finanzierung werden in einem Reglement
-festgelegt.
-Art. 46
-c) Verwaltung
-1 Die Kasse wird von der kantonalen Körperschaft verwaltet.
-2 Indessen wird die Versammlung der Kasse allein aus den Vertretern der
-Pfarreien in der Versammlung der kantonalen Körperschaft (Art. 54 Bst. a)
-gebildet.
-3 Organisation und Verwaltung werden im übrigen durch ein von der
-Versammlung der Kasse angenommenes Reglement näher bestimmt.
-4. KAPITEL
-Kantonale Kirchliche Körperschaft
-I. Allgemeine Bestimmungen
-Art. 47
-Sitz
-Die kantonale Körperschaft hat ihren Sitz in Freiburg.
+der Versammlung der kantonalen Körperschaft (Art. 54 Bst. a) gebildet.
+3 Organisation und Verwaltung werden im Übrigen durch ein Reglement,
+das von der Versammlung der KBP erlassen wird, näher bestimmt.
+VI. Finanzausgleich
+
+Art. 42
+Grundsätze
+1 Die Pfarreien gewährleisten den erforderlichen Finanzausgleich, um die
+finanziellen Ungleichheiten unter ihnen abzuschwächen.
+2 Der Finanzausgleich umfasst einen bestimmten Prozentsatz des
+Gesamtbetrags:
+a) der Pfarreisteuern auf dem Einkommen und dem Vermögen der
+natürlichen Personen, auf dem Gewinn und dem Kapital der juristischen
+Personen
+sowie
+auf
+den
+Kapitalleistungen
+und
+den
+Liquidationsgewinnen;
+b) des Ertrags der Pfarrpfründe im selben Zeitraum (Art. 44 Abs. 2).
+3 Die Versammlung setzt den Prozentsatz per Beschluss in der Regel zu
+Beginn der Legislaturperiode fest. Er beträgt am 1. Januar 2013 2,5 %.
 
 13
 
 Katholisches Kirchenstatut
 
-Art. 48
+191.0.11
+
+Art. 43
+
+Ausgleichspflichtige Pfarreien und ausgleichsberechtigte
+Pfarreien
+1 Die Pfarreien, deren Finanzkraft über dem kantonalen Durchschnitt liegt,
+beteiligen sich im Verhältnis zu ihrer Finanzkraft an der Finanzierung des
+Ausgleichs, und zwar proportional zur Differenz zwischen ihrer Finanzkraft
+und dem kantonalen Durchschnitt.
+2 Die Pfarreien, deren Finanzkraft unter dem kantonalen Durchschnitt liegt,
+erhalten einen Ausgleichsbeitrag, und zwar proportional zur Differenz
+zwischen ihrer Finanzkraft und dem kantonalen Durchschnitt.
+Art. 44
+Finanzkraft
+1 Für die Bedürfnisse des Finanzausgleichs wird die Finanzkraft einer
+Pfarrei wie folgt bestimmt:
+a) Für jede in Artikel 42 Abs. 2 aufgezählte Einnahmequelle wird ein
+potentieller Steuerertrag je katholischen Einwohner auf der Grundlage
+eines für alle Pfarreien identischen Standardsteuerfusses festgelegt.
+b) Dieser Ertrag wird durch den entsprechenden kantonalen Ertrag je
+katholischen Einwohner geteilt.
+c) Von den derart erhaltenen Indizes wird ein Mittelwert errechnet, wobei
+sie nach den kantonalen Erträgen jeder Einnahmequelle gewichtet
+werden.
+2 Die potentiellen Erträge je Katholik werden mit dem Durchschnitt der
+letzten drei Jahre bestimmt, für welche die offizielle Steuerstatistik des
+Kantons Freiburg veröffentlicht wurde.
+3 Der Standardsteuerfuss für jede Steuerart ist jener, der für den Kanton den
+gleichen Gesamtsteuerbetrag ergäbe, wenn alle Pfarreien den gleichen
+Steuerfuss anwenden würden.
+Art. 45
+Umsetzung
+Die Beteiligung der ausgleichspflichtigen Pfarreien und der Beitrag an die
+ausgleichsberechtigten Pfarreien werden zum Grundbeitrag nach Artikel 70
+hinzugezählt beziehungsweise von diesem abgezogen.
+Art. 46
+...
+
+14
+
+Katholisches Kirchenstatut
 
 191.0.11
+
+KAPITEL 4
+Kantonale kirchliche Körperschaft
+I. Allgemeine Bestimmungen
+Art. 47
+Sitz
+Die kantonale Körperschaft hat ihren Sitz in Freiburg.
+Art. 48
 
 Offizielle Sprachen
 
@@ -689,9 +739,9 @@ Art. 49
 Im Allgemeinen
 
 Die kantonale Körperschaft hat folgende Aufgaben:
-a) sie erfüllt die ihr vom Statut übertragenen gesetzgeberischen,
-vollziehenden und richterlichen Aufgaben;
-b) sie sorgt für die Finanzierung der überpfarreilichen Aufgaben, wobei
+a) Sie erfüllt die ihr vom Statut übertragenen gesetzgeberischen,
+vollziehenden und richterlichen Aufgaben.
+b) Sie sorgt für die Finanzierung der überpfarreilichen Aufgaben, wobei
 sie die Besonderheiten der beiden Sprachgruppen im Kanton
 berücksichtigt.
 Art. 50
@@ -702,14 +752,10 @@ erlässt die Ausführungsbestimmungen.
 Sie sorgt für die Anwendung des Statuts und seiner
 Ausführungsbestimmungen und entscheidet über diesbezügliche
 Streitigkeiten.
-3 Sie hat die Oberaufsicht über die Verwaltung der Pfarreien. Sie kann
-subsidiär
-Bestimmungen
-über
-das
-Anstellungsverhältnis
-der
-Pfarreimitarbeiter erlassen, die nicht Seelsorger sind.
+3 Sie hat die Oberaufsicht über die Verwaltung der Pfarreien und der
+Pfarreiverbände. Sie kann subsidiär Bestimmungen über das
+Anstellungsverhältnis deren Mitarbeiter erlassen, sofern sie nicht
+Seelsorger sind.
 4 Sie unterhält die Beziehungen zur Diözesanbehörde und zum Staat.
 Art. 51
 
@@ -717,34 +763,38 @@ Finanzierung der überpfarreilichen Aufgaben
 a) Gegenstand
 1 Die kantonale Körperschaft trägt die Kosten der überpfarreilichen Ämter
 und Dienste.
-2 Sie entrichtet den freiburgischen Anteil an die Finanzierung der
+
+15
+
+Katholisches Kirchenstatut
+
+191.0.11
+
+2
+
+Sie entrichtet den freiburgischen Anteil an die Finanzierung der
 diözesanen und interdiözesanen Aufgaben.
 3 Sie unterstützt die von der Diözesanbehörde mit der Erfüllung von
 apostolischen und karitativen Aufgaben auf kantonaler Ebene betrauten
 Organisationen.
 4 Sie kann die Erfüllung anderer sozialer und karitativer Aufgaben
 finanziell unterstützen.
-
-14
-
-Katholisches Kirchenstatut
-
 Art. 52
-
-191.0.11
 
 b) Bedingungen
 
 1
 
 Die kantonale Körperschaft finanziert nur Aufgaben, die nicht auf
-Pfarreiebene wahrgenommen werden können.
+Pfarreiebene oder zwischenpfarreilicher Ebene wahrgenommen werden
+können.
 2 Sie finanziert in der Regel nur nicht aufteilbare Aufgaben.
 3 Sie beschliesst die Übernahme der Finanzierung einer Aufgabe, indem sie
 ein Reglement erlässt, das deren Inhalt, Zweck und Umfang festlegt.
 III. Organisation
 A. Organe
 Art. 53
+Arten von Organen
 1 Die Organe der kantonalen Körperschaft sind:
 a) die Versammlung;
 b) der Exekutivrat;
@@ -754,12 +804,19 @@ Sprachgruppen vertreten sind.
 B. Die Versammlung
 Art. 54
 Zusammensetzung
-Die Versammlung besteht aus neunzig Mitgliedern, die sich wie folgt
-verteilen:
+Die Versammlung besteht aus neunzig im Kanton wohnhaften Mitgliedern,
+die sich wie folgt verteilen:
 a) sechzig Mitglieder, welche die Pfarreien vertreten und in den
-Pastoralsektoren gewählt werden;
+Wahlkreisen gewählt werden;
 b) zehn Priester, Diakone oder Laienseelsorger, die von ihresgleichen
 gewählt werden;
+
+16
+
+Katholisches Kirchenstatut
+
+191.0.11
+
 c) fünf Vertreter der Ordensgemeinschaften, die von den im Kanton
 wohnhaften Ordensangehörigen gewählt werden;
 d) fünf Vertreter der von der Diözesanbehörde anerkannten Bewegungen,
@@ -767,49 +824,54 @@ die von den Organen dieser Bewegungen gewählt werden;
 e) zehn vom Bischof bezeichnete Delegierte.
 Art. 55
 
-Wahlen
+Wahl der Mitglieder
 
 1 Die Mitglieder der Versammlung werden für eine Dauer von fünf Jahren
 
 gewählt oder bezeichnet.
-15
-
-Katholisches Kirchenstatut
-
-191.0.11
-
-2 Für
-
-die Wahl der Vertreter der Pfarreien wird das Kantonsgebiet in
-Wahlkreise eingeteilt, die den Pastoralsektoren entsprechen. Jeder Sektor
-wählt eine Anzahl Vertreter im Verhältnis zur Zahl der Katholiken mit
-Wohnsitz auf seinem Gebiet.
+2 Für die Wahl der Vertreter der Pfarreien wird das Kantonsgebiet in
+Wahlkreise eingeteilt, die der kirchlichen Organisation zum Zeitpunkt der
+Wahl entsprechen. Jeder Kreis wählt eine Anzahl Vertreter im Verhältnis
+zur Zahl der ihm zugehörigen Katholiken.
+2bis In den interkantonalen Einheiten bilden die freiburgischen Pfarreien
+einen Kreis.
 3 Die Vertreter der Pfarreien werden gemäss folgendem System gewählt:
-1. jede Pfarreiversammlung bezeichnet auf Vorschlag des Pfarreirates und
-des
-Pfarreiseelsorgerates
-Kandidaten;
-jedes
-Mitglied
-der
-Pfarreiversammlung kann weitere Vorschläge unterbreiten;
-2. die so bezeichneten Kandidaten versammeln sich sektorenweise und
-wählen aus ihren Reihen die jedem Sektor zustehende Anzahl Vertreter.
+1. Jede Pfarreiversammlung bezeichnet auf Vorschlag des Pfarreirates und
+der Pastoralgruppe der Pfarrei Kandidaten; jedes Mitglied der
+Pfarreiversammlung kann weitere Vorschläge unterbreiten. Nur diese
+Kandidaten sind wählbar.
+2. Wahlorgan ist:
+a) die Delegiertenversammlung, wenn der Wahlkreis einem Verband
+entspricht;
+b) der Administrationsrat, wenn die Pfarreien ihre Zusammenarbeit in
+einer Vereinbarung geregelt haben;
+c) die Pfarreiversammlung selber, wenn die Pfarrei einem Wahlkreis
+entspricht.
+3bis In zweisprachigen Wahlkreisen ist auf eine ausgewogene Vertretung
+beider Sprachgemeinschaften zu achten.
 4 Die berufsmässig tätigen Seelsorger und die Angestellten der kantonalen
 Körperschaft können die Pfarreien in der Versammlung nicht vertreten.
 5 Die Modalitäten für die Wahl der Pfarreivertreter sowie Art und
 Durchführung des Wahlgangs werden in einem Reglement festgelegt.
 Art. 56
-
 Organisation
-
 1 Die Versammlung wählt für fünf Jahre aus ihrer Mitte den Präsidenten,
-
 zwei Vizepräsidenten sowie Stimmenzähler.
-2 Die Geschäftsordnung der Versammlung wird in einem Reglement
+
+17
+
+Katholisches Kirchenstatut
+
+191.0.11
+
+2
+
+Die Geschäftsordnung der Versammlung wird in einem Reglement
 festgelegt.
 Art. 57
+
 Mitwirkung der Diözesanbehörde
+
 Der Diözesanbischof und die Bischofsvikare haben das Recht, an den
 Beratungen der Versammlung teilzunehmen und Anträge zu stellen.
 Art. 58
@@ -818,33 +880,44 @@ Befugnisse
 
 1 Die Versammlung hat folgende Befugnisse:
 
-a) sie nimmt die Revision des Statuts nach den dafür geltenden
-Bestimmungen vor;
-b) sie erlässt, in Form von allgemeinverbindlichen Reglementen, die
-Ausführungsbestimmungen zum Statut;
-c) sie genehmigt die Vereinbarungen, an denen die kantonale Körperschaft
-beteiligt ist;
-d) sie nimmt die Wahlen und die Ernennungen vor, die das Statut, ein
-Reglement oder eine Vereinbarung in ihre Zuständigkeit legt;
-e) sie setzt eine Geschäftsprüfungskommission ein und ernennt deren
-Mitglieder;
-f) sie kann weitere Kommissionen sowie Arbeitsgruppen einsetzen;
-16
+a) Sie nimmt die Revision des Statuts nach den dafür geltenden
+Bestimmungen vor.
+b) Sie erlässt, in Form von allgemeinverbindlichen Reglementen, die
+Ausführungsbestimmungen zum Statut.
+c) Sie genehmigt die Vereinbarungen, an denen die kantonale
+Körperschaft beteiligt ist.
+d) Sie nimmt die Wahlen und die Ernennungen vor, die das Statut, ein
+Reglement oder eine Vereinbarung in ihre Zuständigkeit legt.
+e) Sie setzt eine Geschäftsprüfungskommission ein und ernennt deren
+Mitglieder.
+f) Sie kann weitere Kommissionen sowie Arbeitsgruppen einsetzen.
+g) Sie beschliesst den Voranschlag und genehmigt die Jahresrechnung.
+h) Sie genehmigt die Geschäftsberichte des Exekutivrates und der
+Justizkommission.
+i) Sie beschliesst die Ausgaben in den in einem Reglement vorgesehenen
+Fällen und bewilligt die Anleihen.
+j) Sie entscheidet über Liegenschaftsgeschäfte, unter Vorbehalt von
+Artikel 62 Abs. 2.
+k) Sie setzt zu Beginn der Legislaturperiode den Betrag für die
+Kompetenzdelegation an den Exekutivrat fest.
+2 Sie übt die weiteren Befugnisse aus, die ihr durch das Statut oder die
+Reglemente übertragen werden.
+3 Sie informiert die Öffentlichkeit über ihre Tätigkeit und ihre Beschlüsse.
+Art. 58a
+
+Rolle der Mitglieder der Versammlung
+
+Die Mitglieder der Versammlung gewährleisten die Verbindung zwischen
+den Organen, die sie gewählt oder bezeichnet haben, und der kantonalen
+Körperschaft. Sie informieren diese Organe über ihre Tätigkeit.
+
+18
 
 Katholisches Kirchenstatut
 
-191.0.11
-
-g) sie beschliesst den Voranschlag und genehmigt die Jahresrechnung;
-h) sie genehmigt die Geschäftsberichte des Exekutivrates und der
-Justizkommission;
-i) sie beschliesst die Ausgaben in den in einem Reglement vorgesehenen
-Fällen und bewilligt die Anleihen;
-j) sie entscheidet über Liegenschaftsgeschäfte, unter Vorbehalt von
-Artikel 62 Abs. 2.
-2 Sie übt die weiteren Befugnisse aus, die ihr durch das Statut oder die
-Reglemente übertragen werden.
 Art. 59
+
+191.0.11
 
 Referendum
 
@@ -877,64 +950,57 @@ Befugnisse
 
 1 Der Exekutivrat hat folgende Befugnisse:
 
-a) er leitet und verwaltet die kantonale Körperschaft und vertritt sie nach
-aussen;
-
-17
+a) Er leitet und verwaltet die kantonale Körperschaft und vertritt sie nach
+aussen.
+b) Er bereitet die Geschäfte der Versammlung vor und führt deren
+Beschlüsse aus.
+c) Er wendet das Statut und die Reglemente an.
+d) Er schliesst die Vereinbarungen ab, an denen die kantonale
+Körperschaft beteiligt ist.
+e) Er stellt das Personal der kantonalen Körperschaft an.
+f) Er übt die Oberaufsicht über die Verwaltung der Pfarreien und der
+Pfarreiverbände aus, genehmigt die ihm zu unterbreitenden
+Pfarreibeschlüsse und ergreift nötigenfalls die in den Reglementen
+vorgesehenen Massnahmen.
+19
 
 Katholisches Kirchenstatut
 
 191.0.11
 
-b) er bereitet die Geschäfte der Versammlung vor und führt deren
-Beschlüsse aus;
-c) er wendet das Statut und die Reglemente an;
-d) er schliesst die Vereinbarungen ab, an denen die kantonale
-Körperschaft beteiligt ist;
-e) er stellt das Personal der kantonalen Körperschaft an;
-f) er übt die Oberaufsicht über die Verwaltung der Pfarreien aus,
-genehmigt die ihm zu unterbreitenden Pfarreibeschlüsse und ergreift
-nötigenfalls die in den Reglementen vorgesehenen Massnahmen;
-g) er übt alle Befugnisse aus, die nicht einem anderen Organ übertragen
+fbis) Er informiert die Pfarreien regelmässig über die Tätigkeit und die
+Beschlüsse der kantonalen Körperschaft und sorgt für die Information
+der Öffentlichkeit.
+g) Er übt alle Befugnisse aus, die nicht einem anderen Organ übertragen
 sind.
-2 Ferner entscheidet der Exekutivrat in eigener Kompetenz über die
-Ausgaben und die finanziellen oder juristischen Geschäfte jeder Art bis zu
-einem von der Versammlung zu Beginn der Legislaturperiode festgesetzten
-Betrag.
+2 Der Exekutivrat entscheidet in eigener Kompetenz über die Ausgaben und
+die finanziellen oder juristischen Geschäfte jeder Art bis zu dem von der
+Versammlung zu Beginn der Legislaturperiode festgesetzten Betrag.
 Art. 63
 
 Zusammenarbeit mit den Pastoralorganen
 
-1 In
+1
 
-der Ausübung seiner Befugnisse arbeitet der Exekutivrat mit den
+In der Ausübung seiner Befugnisse arbeitet der Exekutivrat mit den
 Bischofsvikaren und mit den kantonalen Seelsorgeräten zusammen.
 2 Er beteiligt die Bischofsvikare an der Ausarbeitung des Voranschlags der
 kantonalen Körperschaft.
 D. Die Justizkommission
 Art. 64
 Zusammensetzung und Wahl
-Justizkommission besteht aus fünf Mitgliedern. Zwei Mitglieder,
+1 Die Justizkommission besteht aus fünf Mitgliedern. Zwei Mitglieder,
 unter ihnen der Präsident, müssen Lizentiaten der Rechte sein, wovon
 mindestens einer in Schweizer Recht; ein Mitglied muss eine theologische
 Ausbildung haben.
 2 Der Präsident und die übrigen Mitglieder werden von der Versammlung
 für eine Amtsdauer von fünf Jahren gewählt.
-1 Die
-
 Art. 65
 Unvereinbarkeit
 Die Mitglieder der Justizkommission dürfen mit Ausnahme der
 Pfarreiversammlung keinem anderen Organ einer kirchlichen Körperschaft
 angehören.
-
-18
-
-Katholisches Kirchenstatut
-
 Art. 66
-
-191.0.11
 
 Befugnisse
 
@@ -947,6 +1013,13 @@ KSG).
 2 Die Justizkommission beurteilt insbesondere:
 a) Beschwerden gegen Entscheide der kirchlichen Körperschaften
 gegenüber ihren Mitgliedern;
+
+20
+
+Katholisches Kirchenstatut
+
+191.0.11
+
 b) Streitigkeiten betreffend die Ausübung der politischen Rechte und die
 Gültigkeit von Wahlen und Abstimmungen einschliesslich
 Beschwerden gegen Beschlüsse der Pfarreiversammlung;
@@ -956,18 +1029,14 @@ d) Streitigkeiten zwischen kirchlichen Körperschaften.
 3 Die Zuständigkeit der kirchlichen Gerichte bleibt vorbehalten.
 E. Verwaltung und Geschäftsführung
 Art. 67
+Regeln
 Die Vorschriften betreffend Verwaltung und Geschäftsführung der
 kantonalen Körperschaft werden in einem Reglement festgelegt.
 IV. Finanzierung
 Art. 68
-
 Im Allgemeinen
-
-1 Zur Erfüllung ihrer Aufgaben verfügt die kantonale Körperschaft über die
-
-Beiträge der Pfarreien und sonstige Mittel.
-2 Die sonstigen Mittel werden, unter Vorbehalt von Artikel 74, in einem
-Reglement festgelegt.
+Die Finanzierung der Aufgaben der kantonalen Körperschaft wird durch
+Beiträge der Pfarreien sowie durch sonstige Mittel sichergestellt.
 A. Beiträge der Pfarreien
 Art. 69
 Grundsätze
@@ -976,150 +1045,66 @@ Aufgaben deckt den Teil des Budgetbedarfs, der nicht durch andere
 Einnahmen gedeckt ist.
 2 Er ist nicht an die Erfüllung einer bestimmten Aufgabe gebunden.
 3 Er wird jährlich berechnet.
-19
-
-Katholisches Kirchenstatut
-
-191.0.11
-
 Art. 70
 
-Berechnungsmodus
-a) Grundbeitrag
-1 Der Grundbeitrag der Pfarreien ist direkt proportional zum Verhältnis
-zwischen dem kantonalen Steuerertrag in der Pfarrei und dem Steuerertrag
-KStEK aller Pfarreien des Kantons.
+Berechnung des Grundbeitrags jeder Pfarrei
+
+1
+
+Der Grundbeitrag jeder Pfarrei ist direkt proportional zum Verhältnis
+zwischen dem kantonalen Steuerertrag der Katholiken der Pfarrei (KStEK)
+und dem Steuerertrag KStEK aller Pfarreien des Kantons.
 2 Liegen mehrere Pfarreien auf dem Gebiet einer einzigen Gemeinde, so
 wird ihr Grundbeitrag pauschal berechnet. Die betreffenden Pfarreien
 beschliessen einvernehmlich einen Verteilschlüssel, gemäss dem sie ihren
 Grundbeitrag unter sich aufteilen. Kommt keine Einigung zustande, wird
 der Grundbeitrag jeder Pfarrei im Verhältnis zur Anzahl Einwohner
 berechnet, die ihr Steuerdomizil innerhalb des Pfarreigebietes haben.
-3 Der kantonale Steuerertrag ist die Summe der kantonalen Steuer auf dem
-Einkommen und dem Vermögen der natürlichen Personen sowie auf dem
-Gewinn und dem Kapital der juristischen Personen.
-Art. 71
-
-b) Finanzausgleich
-1. Grundsatz
-1 Der Grundbeitrag der Pfarreien wird in einem Finanzausgleichssystem
-modifiziert, um die finanziellen Ungleichheiten zwischen den Pfarreien
-abzuschwächen.
-2 Die Pfarreien, deren kantonaler Steuerertrag je Einwohner über dem
-kantonalen Durchschnitt liegt, werden als ausgleichspflichtige Pfarreien
-bezeichnet. Ihr Grundbeitrag an die Finanzierung der überpfarreilichen
-Aufgaben wird erhöht.
-3 Die Pfarreien, deren kantonaler Steuerertrag je Einwohner unter dem
-kantonalen Durchschnitt liegt, werden als ausgleichsberechtigte Pfarreien
-bezeichnet. Ihr Grundbeitrag an die Finanzierung der überpfarreilichen
-Aufgaben wird herabgesetzt.
-
-Art. 72
-2. Schlüssel
-Gewichtung ist direkt proportional zum Verhältnis zwischen dem
-kantonalen Steuerertrag je Katholik in der Pfarrei und dem Durchschnitt
-aller Pfarreien des Kantons (Gewichtungskoeffizient).
-2 Die Finanzausgleichswirkung kann verstärkt oder abgeschwächt werden,
-indem dem modifizierten Betrag ein Verstärkungs- oder ein
-Abschwächungskoeffizient von höchstens zehn Prozent zugeordnet wird.
-1 Die
-
-Art. 73
-c) Budgetberichtigung
-1
-Auf die modifizierten und gegebenenfalls verstärkten oder
-abgeschwächten Pfarreibeiträge wird ein Berichtigungskoeffizient
-
-20
-
-Katholisches Kirchenstatut
-
-191.0.11
-
-angewendet, um den erhaltenen Gesamtbetrag dem ganzen oder einem Teil
-des Budgetbedarfs der kantonalen Körperschaft anzugleichen.
-2 Der zu deckende Teil des Budgetbedarfs und der Berichtigungskoeffizient
-werden jedes Jahr von der Versammlung festgesetzt.
-B. Sonstige Mittel
-Art. 74
-1 Die kantonale Körperschaft hat Anspruch auf mindestens zwei Drittel des
-jährlichen Ertrags der vom Kanton für Rechnung der Pfarreien erhobenen
-Quellensteuer.
-2 Die Versammlung setzt den anwendbaren Prozentsatz jährlich über den
-Voranschlag fest.
-5. KAPITEL
-Verschiedene Bestimmungen
-Art. 75
-
-Seelsorgestellen
-
-1 Das Anstellungsverhältnis der berufsmässig tätigen Seelsorger wird von
-
-der Diözesanbehörde festgelegt.
-2 Eine zwischen der kantonalen Körperschaft und der Diözesanbehörde
-abgeschlossene Vereinbarung regelt:
-a) die Mitwirkung der kirchlichen Körperschaften bei der Festlegung der
-Normen betreffend die Entlöhnung und die Vorsorgeregelung der
-Priester und der übrigen Seelsorger;
-b) die Modalitäten der Finanzierung der Seelsorgestellen durch die
-kirchlichen Körperschaften;
-c) das Verfahren für die Schaffung und die Aufhebung von
-Seelsorgestellen;
-d) die Anhörung der betreffenden kirchlichen Körperschaften bei der
-Besetzung von Seelsorgestellen.
-3 Die Pfarreien sind bei der Ausarbeitung der Vereinbarung anzuhören.
-4 Die Vereinbarung bedarf der Zustimmung sowohl der Versammlung der
-kantonalen Körperschaft in ihrer ordentlichen Zusammensetzung (Art. 54)
-als auch der Versammlung der Kasse für die Besoldung der
-Pfarreiseelsorger (Art. 46).
-
 21
 
 Katholisches Kirchenstatut
 
 191.0.11
 
-Art. 76
+3 Der kantonale Steuerertrag ist die Summe der kantonalen Steuer auf dem
 
-Kulturelle Aufgaben
-a) der Pfarreien
-Im kulturellen Bereich haben die Pfarreien insbesondere folgende
-Aufgaben:
-a) sie tragen zur Förderung der kulturellen Tätigkeiten mit religiösem
-Charakter bei;
-b) sie gewährleisten den Schutz ihrer Kulturgüter gemäss der kantonalen
-Gesetzgebung und den Ausführungsbestimmungen zu diesem Statut;
-c) sie stellen beim Bau und bei der Renovation ihrer Gebäude, die
-seelsorgerischen Aufgaben gewidmet sind, einen angemessenen Betrag
-für die künstlerische Gestaltung zur Verfügung.
-Art. 77
-b) der kantonalen Körperschaft
-1 Die kantonale Körperschaft unterstützt die Förderung der kulturellen
-Tätigkeiten mit religiösem Charakter, die für den gesamten Kanton von
-Interesse sind.
-2 In bezug auf den Schutz der religiösen Kulturgüter arbeitet sie mit den
-zuständigen kantonalen Behörden zusammen.
-Art. 78
+Einkommen und dem Vermögen der natürlichen Personen und auf dem
+Gewinn und dem Kapital der juristischen Personen sowie auf den
+Kapitalleistungen und auf den Liquidationsgewinnen.
 
-Verwaltungsverfahren und Verwaltungsgerichtsbarkeit
+Art. 71
+Ausgabenbremse
+1 Die Gesamtheit der von den Pfarreien für ein Jahr verlangten Beiträge
+darf nicht höher sein als 12,5 % der Gesamtheit der Steuern nach Artikel 42
+Abs. 2 Bst. a.
+2 Im Falle einer Änderung der von der kantonalen Körperschaft finanzierten
+Aufgaben kann die Versammlung diesen Prozentsatz mit einem Beschluss
+ändern, der vor der Behandlung des Voranschlags gefasst wird.
+Art. 72
+...
+Art. 73
+...
+B. Sonstige Mittel
+Art. 74
 
-Ein Reglement bestimmt:
-a) das auf Verfügungen, die von den Organen der kirchlichen
-Körperschaften zu erlassen sind, anwendbare Verfahren;
-b) das auf Streitigkeiten, die der Justizkommission unterbreitet werden,
-anwendbare Verfahren.
-Art. 79
-Datenschutz
-1 Ein Reglement legt den Schutz der Rechte von Personen fest, über die
-Daten bearbeitet werden.
-2 Die Kantonale Behörde für Öffentlichkeit und Datenschutz wird bei der
-Ausarbeitung des Reglements zu Rate gezogen.
-Art. 80
+Quellensteuer
 
-Veröffentlichung der amtlichen Erlasse
+1 Die kantonale Körperschaft hat Anspruch auf mindestens zwei Drittel des
 
-Ein Reglement regelt die Veröffentlichung der amtlichen Erlasse der
-Organe der kirchlichen Körperschaften.
+jährlichen Ertrags der vom Kanton für Rechnung der Pfarreien erhobenen
+Quellensteuer.
+2 Die Versammlung setzt den anwendbaren Prozentsatz jährlich mit einem
+Beschluss fest, der vor der Behandlung des Voranschlags gefasst wird.
+Art. 74a Sonstige Mittel
+Die sonstigen Mittel werden in einem Reglement festgelegt.
+KAPITEL 5
+Verschiedene Bestimmungen
+Art. 75
+Seelsorgestellen – Vereinbarung
+1 Das Anstellungsverhältnis der berufsmässig tätigen Seelsorger wird von
+der Diözesanbehörde festgelegt.
+2 Eine zwischen der kantonalen Körperschaft und der Diözesanbehörde
+abgeschlossene Vereinbarung regelt:
 
 22
 
@@ -1127,39 +1112,123 @@ Katholisches Kirchenstatut
 
 191.0.11
 
-6. KAPITEL
+a) die Mitwirkung der kirchlichen Körperschaften bei der Festlegung der
+Normen betreffend die Entlöhnung und die Vorsorgeregelung der
+Priester und der übrigen Seelsorger;
+b) die Modalitäten der Finanzierung der Seelsorgestellen durch die
+kirchlichen Körperschaften;
+c) das Verfahren für die Schaffung, die Änderung und die Aufhebung von
+Seelsorgestellen;
+d) die Anhörung der betreffenden kirchlichen Körperschaften bei der
+Besetzung von Seelsorgestellen.
+3 Die Pfarreien sind bei der Ausarbeitung der Vereinbarung anzuhören.
+4 Die Vereinbarung bedarf der Zustimmung sowohl der Versammlung der
+kantonalen Körperschaft in ihrer ordentlichen Zusammensetzung (Art. 54)
+als auch der Versammlung der Kasse für die Besoldung der
+Pfarreiseelsorger (Art. 41).
+5 Sie sieht ein Schiedsverfahren für die Bereinigung von Unstimmigkeiten
+bei ihrer Interpretation und ihrer Anwendung vor.
+Art. 76
+
+Kulturelle Aufgaben
+a) der Pfarreien
+Im kulturellen Bereich haben die Pfarreien insbesondere folgende
+Aufgaben:
+a) Sie tragen zur Förderung der kulturellen Tätigkeiten mit religiösem
+Charakter bei.
+b) Sie gewährleisten den Schutz ihrer Kulturgüter gemäss der kantonalen
+Gesetzgebung und den Ausführungsbestimmungen zu diesem Statut.
+c) Sie stellen beim Bau und bei der Renovation ihrer Gebäude, die
+seelsorgerischen Aufgaben gewidmet sind, einen angemessenen Betrag
+für die künstlerische Gestaltung zur Verfügung.
+Art. 77
+
+b) der kantonalen Körperschaft
+
+1
+
+Die kantonale Körperschaft unterstützt die Förderung der kulturellen
+Tätigkeiten mit religiösem Charakter, die für den gesamten Kanton von
+Interesse sind.
+2 In Bezug auf den Schutz der religiösen Kulturgüter arbeitet sie mit den
+zuständigen kantonalen Behörden zusammen.
+Art. 78
+
+Verwaltungsverfahren und Verwaltungsgerichtsbarkeit
+
+Ein Reglement bestimmt:
+
+23
+
+Katholisches Kirchenstatut
+
+191.0.11
+
+a) das auf Verfügungen, die von den Organen der kirchlichen
+Körperschaften zu erlassen sind, anwendbare Verfahren;
+b) das auf Streitigkeiten, die der Justizkommission unterbreitet werden,
+anwendbare Verfahren.
+Art. 79
+
+Datenschutz
+
+1 Ein Reglement legt den Schutz der Rechte von Personen fest, über die
+
+Daten bearbeitet werden.
+2 Die kantonale Aufsichtsbehörde für Öffentlichkeit und Datenschutz wird
+bei der Ausarbeitung des Reglements zu Rate gezogen.
+
+Art. 80
+Veröffentlichung der amtlichen Erlasse
+Ein Reglement regelt die Veröffentlichung der amtlichen Erlasse der
+Organe der kirchlichen Körperschaften.
+KAPITEL 6
 Revision des Statuts
 Art. 81
+
 Revision
+
 1 Das Statut kann ganz oder teilweise revidiert werden.
 2 Das Revisionsverfahren wird eingeleitet:
+
 a) wenn die Versammlung es beschliesst;
 b) wenn 5000 stimmberechtigte Mitglieder oder fünfzehn Pfarreien es mit
 einer Initiative verlangen.
 Art. 82
-
-Teilrevision
-
+Teilrevision – Referendum
 1 Die Teilrevision kann entweder in der Einführung neuer Bestimmungen
-
 oder in der Änderung oder Aufhebung bisheriger Bestimmungen bestehen.
 2 Das Initiativbegehren für eine Teilrevision kann in der Form einer
 allgemeinen Anregung oder in der Form eines ausgearbeiteten Entwurfs
 eingereicht werden. Es muss den Grundsatz der Einheit der Materie
 wahren.
-3 Nimmt die Versammlung die Initiative an, so wird das Statut entsprechend
-geändert. Die geänderten Bestimmungen unterstehen der kirchlichen
-Volksabstimmung.
+3 Nimmt die Versammlung die Initiative an, so wird das Statut
+entsprechend geändert. Die geänderten Bestimmungen unterstehen der
+kirchlichen Volksabstimmung.
 4 Lehnt die Versammlung die Initiative in der Form einer allgemeinen
 Anregung ab, so wird diese einer kirchlichen Volksabstimmung
 unterbreitet. Wird die Initiative angenommen, so muss die Versammlung
 die entsprechende Revision des Statuts vornehmen. Die geänderten
+24
+
+Katholisches Kirchenstatut
+
+191.0.11
+
 Bestimmungen unterstehen einer erneuten kirchlichen Volksabstimmung.
 Lehnt die Versammlung die Initiative in der Form eines ausgearbeiteten
 Entwurfs ab, so wird dieser einer kirchlichen Volksabstimmung
 unterbreitet.
-5 Wird die Revision von der Versammlung beschlossen, so muss der
-Entwurf einer kirchlichen Volksabstimmung unterbreitet werden.
+5 Wird die Revision von der Versammlung beschlossen, so werden die
+geänderten
+Bestimmungen
+auf
+Verlangen
+einer
+kirchlichen
+Volksabstimmung (fakultatives Referendum) unterbreitet. Das Begehren
+muss von 5000 stimmberechtigten Mitgliedern oder fünfzehn Pfarreien
+gestellt werden.
 Art. 83
 
 Totalrevision
@@ -1168,22 +1237,15 @@ Totalrevision
 
 die in einem Zusatz zum Statut zu regeln sind, wird in einer kirchlichen
 Volksabstimmung entschieden.
-2 Das total revidierte Statut untersteht der kirchlichen Volksabstimmung.
-
-23
-
-Katholisches Kirchenstatut
-
+2 Das totalrevidierte Statut untersteht der kirchlichen Volksabstimmung.
 Art. 84
-
-191.0.11
 
 Initiativverfahren
 
 Das Verfahren für die Initiative sowie die Organisation und die
 Durchführung der kirchlichen Volksabstimmung werden in einem
 Reglement festgelegt.
-7. KAPITEL
+KAPITEL 7
 Übergangsbestimmungen
 Art. 85
 Pfarreiräte
@@ -1202,12 +1264,19 @@ Kantonale Organe
 1 Bis zur Einsetzung der ordentlichen Organe der kantonalen Körperschaft
 
 übt die provisorische Kirchenversammlung die der Versammlung durch das
-Statut übertragenen Funktionen aus, und das Büro der provisorischen
-Kirchenversammlung jene Funktionen, die das Statut dem Exekutivrat
-überträgt.
+Statut übertragenen Funktionen aus und das Büro der provisorischen
+Kirchenversammlung diejenigen Funktionen, die das Statut dem
+Exekutivrat überträgt.
+25
+
+Katholisches Kirchenstatut
+
+191.0.11
+
 2 Die provisorische Kirchenversammlung beschliesst innerhalb von zwei
+
 Monaten nach dem Inkrafttreten des Statuts in einem Erlass, der nicht dem
-Gesetzesreferendum untersteht:
+Gesetzesreferendum untersteht,
 a) Bestimmungen über die Organisation und die Durchführung der ersten
 Pfarreiratswahlen;
 b) Bestimmungen über die Organisation und die Durchführung der ersten
@@ -1215,19 +1284,12 @@ Wahl der Mitglieder der Versammlung der kantonalen Körperschaft.
 3 Die provisorische Kirchenversammlung hat ferner:
 a) Bestimmungen zu erlassen, welche die Veröffentlichung von amtlichen
 Erlassen der kirchlichen Körperschaften sowie die Ausübung des
-Referendumsrechts provisorisch bis zum Inkrafttreten der
+Referendumsrechtes provisorisch bis zum Inkrafttreten der
 massgeblichen Ausführungserlasse regeln;
 b) eine aus fünf Mitgliedern bestehende Kommission zu ernennen, die bis
 zur Einsetzung der Justizkommission über die Streitigkeiten
 entscheidet, die das Statut in deren Zuständigkeit legt.
-24
-
-Katholisches Kirchenstatut
-
-191.0.11
-
 4 Das Büro der provisorischen Kirchenversammlung:
-
 a) gewährleistet die Durchführung der ersten Pfarreiratswahlen innert
 sechs Monaten nach dem Inkrafttreten des Statuts;
 b) führt innert neun Monaten nach dem Inkrafttreten des Statuts die erste
@@ -1254,6 +1316,12 @@ Anwendbares Recht
 die kirchlichen Körperschaften auf sämtliche im Statut nicht geregelten
 Fragen das bisherige Recht an.
 2 Sie wenden insbesondere an:
+26
+
+Katholisches Kirchenstatut
+
+191.0.11
+
 a) die Bestimmungen des Gesetzes vom 25. September 1980 über die
 Gemeinden und seines Ausführungsreglements hinsichtlich der
 Verwaltung und der Geschäftsführung der Pfarreien, der Organisation
@@ -1262,35 +1330,47 @@ Verwaltung der Pfarreien;
 b) die Bestimmungen des Gesetzes vom 23. Mai 1991 über die
 Verwaltungsrechtspflege hinsichtlich des Verfahrens für die Entscheide
 der Organe der kirchlichen Körperschaften.
-3 Bis zum Inkrafttreten der in Artikel 75 vorgesehenen Vereinbarung bleibt
-in bezug auf das Anstellungsverhältnis der Seelsorger die bisherige
+3 Bis zum Inkrafttreten der in Artikel 75 vorgesehenen Vereinbarung, bleibt
+in Bezug auf das Anstellungsverhältnis der Seelsorger die bisherige
 Regelung in Kraft.
+KAPITEL 8
+Schlussbestimmungen
+Art. 89
+Genehmigungen, Abstimmung und Inkrafttreten
+1 Dieses Statut wird dem Staatsrat und der Diözesanbehörde zur
+Genehmigung unterbreitet (Art. 7 KSG).
+2 Es muss in der Folge den Aktivbürgern römisch-katholischer Konfession
+zur Abstimmung unterbreitet werden (Art. 34 Abs. 3 und Art. 8 KSG).
+3 Es tritt gleichzeitig mit der ständigen Ordnung des Gesetzes vom 26.
+September 1990 über die Beziehungen zwischen den Kirchen und dem
+Staat in Kraft. 1)
+1) Datum des Inkrafttretens : 1. Januar 1998
 
-25
+Art. 90
+Gestaffelte Einführung des Finanzausgleichs
+Das neue System der Berechnung des Finanzausgleichs wird schrittweise in
+drei Jahren eingeführt.
+
+Genehmigung
+Dieses Statut ist vom Staatsrat am 8.4.1997 und von der Diözesanbehörde
+am 11.3.1997 genehmigt worden.
+Die Änderung von 16.6.2012 ist vom Staatsrat am 16.4.2013 und von der
+Diözesanbehörde am 11.4.2013 genehmigt worden.
+
+27
 
 Katholisches Kirchenstatut
 
 191.0.11
 
-8. KAPITEL
-Schlussbestimmungen
-Art. 89
-1 Dieses Statut wird dem Staatsrat und der Diözesanbehörde zur
-Genehmigung unterbreitet (Art. 7 KSG).
-2 Es muss in der Folge den Aktivbürgern römisch-katholischer Konfession
-zur Abstimmung unterbreitet werden (Art. 8 und 34 Abs. 3 KSG).
-3 Es tritt gleichzeitig mit der ständigen Ordnung des Gesetzes vom
-26. September 1990 über die Beziehungen zwischen den Kirchen und dem
-Staat in Kraft. 1)
-1) Datum des Inkrafttretens: 1. Januar 1998.
-
-Genehmigung
-Dieses Statut ist vom Staatsrat am 8.4.1997 und von der Diözesanbehörde
-am 11.3.1997 genehmigt worden.
-
-Anhang
+ANHANG 1)
 Bestand der Pfarreien
-Artikel 13 des Katholischen Kirchenstatuts
+(Artikel 13 des Katholischen Kirchenstatuts)
+1) Im
+
+Anschluss an die Änderung vom 16.6.2012 muss dieser Anhang nach
+Rücksprache mit der Diözesanbehörde nachgeführt werden.
+
 Pfarreien
 
 1
@@ -1302,25 +1382,6 @@ Pfarreien
 7
 8
 9
-
-Albeuve
-Alterswil
-Arconciel
-Attalens
-Aumont
-Autigny
-Avry-devant-Pont
-Barberêche
-Belfaux
-
-26
-
-Katholisches Kirchenstatut
-
-191.0.11
-
-Pfarreien
-
 10
 11
 12
@@ -1336,22 +1397,16 @@ Pfarreien
 22
 23
 24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
-38
-39
 
+Albeuve
+Alterswil
+Arconciel
+Attalens
+Aumont
+Autigny
+Avry-devant-Pont
+Barberêche
+Belfaux
 Berlens
 Billens
 Bonnefontaine
@@ -1367,6 +1422,44 @@ Charmey
 Châtel-Saint-Denis
 Châtonnaye
 Cheyres
+28
+
+Katholisches Kirchenstatut
+
+191.0.11
+
+Pfarreien
+
+25
+26
+27
+28
+29
+30
+31
+32
+33
+34
+35
+36
+37
+38
+39
+40
+41
+42
+43
+44
+45
+46
+47
+48
+49
+50
+51
+52
+53
+
 Corbières
 Corpataux
 Corserey
@@ -1382,45 +1475,6 @@ Düdingen
 Echarlens
 Ecuvillens
 Enney
-
-27
-
-Katholisches Kirchenstatut
-
-191.0.11
-
-Pfarreien
-
-40
-41
-42
-43
-44
-45
-46
-47
-48
-49
-50
-51
-52
-53
-54
-55
-56
-57
-58
-59
-60
-61
-62
-63
-64
-65
-66
-67
-68
-
 Ependes
 Estavannens
 Estavayer-le-Gibloux
@@ -1436,23 +1490,8 @@ St. Moritz
 St. Niklaus
 St. Peter
 St. Theres von Lisieux
-Giffers
-Givisiez
-Gletterens
-Grandvillard
-Grangettes
-Grolley
-Gruyères
-Gurmels
-Hauteville
-Heitenried
-Jaun
-La Joux
-La Roche
-La Tour-de-Trême
-Le Châtelard
 
-28
+29
 
 Katholisches Kirchenstatut
 
@@ -1460,6 +1499,21 @@ Katholisches Kirchenstatut
 
 Pfarreien
 
+54
+55
+56
+57
+58
+59
+60
+61
+62
+63
+64
+65
+66
+67
+68
 69
 70
 71
@@ -1475,22 +1529,22 @@ Pfarreien
 81
 82
 83
-84
-85
-86
-87
-88
-89
-90
-91
-92
-93
-94
-95
-96
-97
-98
 
+Giffers
+Givisiez
+Gletterens
+Grandvillard
+Grangettes
+Grolley
+Gruyères
+Gurmels
+Hauteville
+Heitenried
+Jaun
+La Joux
+La Roche
+La Tour-de-Trême
+Le Châtelard
 Léchelles
 Lentigny
 Le Crêt
@@ -1506,23 +1560,8 @@ Mézières
 Middes–Torny–Pittet
 Montagny–Tours
 Montbovon
-Montbrelloz
-Montet
-Morlon
-Murist
-Murten
-Neirivue
-Neyruz
-Nuvilly
-Onnens
-Orsonnens
-Plaffeien
-Plasselb
-Ponthaux
-Pont-la-Ville
-Porsel
 
-29
+30
 
 Katholisches Kirchenstatut
 
@@ -1530,6 +1569,21 @@ Katholisches Kirchenstatut
 
 Pfarreien
 
+84
+85
+86
+87
+88
+89
+90
+91
+92
+93
+94
+95
+96
+97
+98
 99
 100
 101
@@ -1545,22 +1599,22 @@ Pfarreien
 111
 112
 113
-114
-115
-116
-117
-118
-119
-120
-121
-122
-123
-124
-125
-126
-127
-128
 
+Montbrelloz
+Montet
+Morlon
+Murist
+Murten
+Neirivue
+Neyruz
+Nuvilly
+Onnens
+Orsonnens
+Plaffeien
+Plasselb
+Ponthaux
+Pont-la-Ville
+Porsel
 Praroman
 Prez-vers-Noréaz
 Progens
@@ -1576,23 +1630,8 @@ St. Antoni
 Saint-Aubin
 Saint-Martin
 St. Silvester
-St. Ursen
-Sâles
-Schmitten
-Seiry
-Semsales
-Siviriez
-Sommentier
-Sorens
-Surpierre
-Tafers
-Torny-le-Grand
-Treyvaux
-Ueberstorf
-Ursy
-Vaulruz
 
-30
+31
 
 Katholisches Kirchenstatut
 
@@ -1600,6 +1639,21 @@ Katholisches Kirchenstatut
 
 Pfarreien
 
+114
+115
+116
+117
+118
+119
+120
+121
+122
+123
+124
+125
+126
+127
+128
 129
 130
 131
@@ -1615,8 +1669,22 @@ Pfarreien
 141
 142
 143
-144
 
+St. Ursen
+Sâles
+Schmitten
+Seiry
+Semsales
+Siviriez
+Sommentier
+Sorens
+Surpierre
+Tafers
+Torny-le-Grand
+Treyvaux
+Ueberstorf
+Ursy
+Vaulruz
 Villaraboud
 Villarepos
 Villarimboud
@@ -1632,6 +1700,17 @@ Vuissens
 Vuisternens-devant-Romont
 Vuisternens-en-Ogoz
 Wallenried
+
+32
+
+Katholisches Kirchenstatut
+
+191.0.11
+
+Pfarreien
+
+144
+
 Wünnewil-Flamatt
 
-31
+33
