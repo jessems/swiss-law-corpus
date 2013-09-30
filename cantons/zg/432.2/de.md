@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "432.2"
 title: "Verordnung zur Erhaltung und Förderung der Hecken und Feldgehölze"
 lang: "de"
-version: "1999-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/432.2/versions/718/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/432.2/versions/1253/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20234"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zur Erhaltung und Förderung der Hecken und Feldgehölze
 
 (Heckenverordnung)
 
-Vom 24. März 1992 (Stand 1. Januar 1999)
+Vom 24. März 1992 (Stand 1. Oktober 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -61,7 +61,7 @@ beschliesst:
 
 ###### § 7 Strafbestimmung
 
-<sup>1</sup> Wer dieser Verordnung zuwiderhandelt, wird gemäss § 8 des Polizeistrafgesetzes für den Kanton Zug vom 26. Februar 1981[^4] bestraft. Die Bestrafung gemäss den Bestimmungen des Bundesrechts bleibt vorbehalten.
+<sup>1</sup> Wer dieser Verordnung zuwiderhandelt, wird gemäss Übertretungsstrafgesetz[^4] bestraft. Die Bestrafung gemäss den Bestimmungen des Bundesrechts bleibt vorbehalten. \*
 
 ###### § 8 Aufhebung bisherigen Rechts
 
@@ -79,6 +79,7 @@ GS 24, 17
 |---|---|---|---|---|
 | 24.03.1992 | 01.04.1992 | Erlass | Erstfassung | GS 24, 17 |
 | 22.12.1998 | 01.01.1999 | § 5 Abs. 3 | geändert | GS 26, 191 |
+| 03.09.2013 | 01.10.2013 | § 7 Abs. 1 | geändert | GS 2013/053 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -86,9 +87,10 @@ GS 24, 17
 |---|---|---|---|---|
 | Erlass | 24.03.1992 | 01.04.1992 | Erstfassung | GS 24, 17 |
 | § 5 Abs. 3 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
+| § 7 Abs. 1 | 03.09.2013 | 01.10.2013 | geändert | GS 2013/053 |
 
 [^1]: BGS 432.1
 [^2]: SR 921.01
 [^3]: RRB vom 24. März 1992
-[^4]: BGS 311.1
+[^4]: BGS 312.1
 [^5]: GS 23, 447
