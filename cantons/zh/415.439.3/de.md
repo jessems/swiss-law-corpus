@@ -1,413 +1,197 @@
 ---
 jurisdiction: "ZH"
 number: "415.439.3"
-title: "Gebührenordnung des Instituts für Rechtsmedizin der Universität Zürich"
+title: "Gebührenverordnung des Instituts für Rechtsmedizin der Universität Zürich"
 lang: "de"
-version: "2003-10-01"
-source: "https://www.lexfind.ch/tolv/124033/de"
+version: "2013-10-01"
+source: "https://zh.odat.ch/cc/415.439.3-082.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22296"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gebührenordnung des Instituts für Rechtsmedizin
+Gebührenverordnung des Instituts für Rechtsmedizin der Universität Zürich
 
-415.439.3
+(vom 24. Juni 2013)[^1][^2]
 
-Gebührenordnung
-des Instituts für Rechtsmedizin der Universität Zürich
-(vom 29. September 2003)1
 Der Universitätsrat beschliesst:
-§ 1. Für die vom Institut für Rechtsmedizin der Universität vorgenommenen Untersuchungen werden die Gebühren gemäss Leistungseinheiten erhoben.
-Eine Leistungseinheit entspricht Fr. 4.95.
-Unter den unten aufgeführten Artikelnummern werden folgende
-Leistungen mit den dazugehörigen Leistungseinheiten verrechnet:
-Artikelnummer
 
-005
-006
-007
-008
-009
-010
-011
-012
-013
-014
-015
-016
-017
-018
-019
-020
-021
-022
-023
-024
-025
-051
+###### § 1 Geltungsbereich
 
-Leistungseinheit
+Für die vom Institut für Rechtsmedizin der Universität Zürich vorgenommenen Untersuchungen und Dienstleistungen (Leistungen) werden Gebühren erhoben.
 
-Bericht, Stufe 0
-Bericht, Stufe 1
-Bericht, Stufe 2
-Bericht, Stufe 3
-Bericht, Stufe 4
-Gutachten Typ A0
-Gutachten Typ A1
-Gutachten Typ A2
-Gutachten Typ A3
-Gutachten Typ A4
-Gutachten Typ B0
-Gutachten Typ B1
-Gutachten Typ B2
-Gutachten Typ B3
-Gutachten Typ B4
-Gutachten Typ C0
-Gutachten Typ C1
-Gutachten Typ C2
-Gutachten Typ C3
-Gutachten Typ C4
-Gutachten Typ D
-Zeugnis
+###### § 2 Höhe der Gebühren, des Administrativaufwands und der Spesen
 
-1. 1. 04 - 43
+<sup>1</sup> Die Gebühr der Leistungen gemäss Anhang berechnet sich durch die Multiplikation der Anzahl Leistungseinheiten mit Fr. 4.95, ist mit einem pauschalen Geldbetrag angegeben oder wird nach effektivem Aufwand verrechnet. Zur Gebühr wird der benötigte Administrativaufwand, in diesem Zusammenhang entstandene Spesen und allfällige Mehrwertsteuer erhoben.
 
-12
-17
-25
-35
-47
-20
-30
-45
-65
-90
-120
-140
-170
-210
-260
-320
-360
-420
-500
-600
-> 600
-8
+<sup>2</sup> Kosten für Leistungen Dritter, über deren Auftragserteilung der Kunde informiert ist, werden nach effektivem Aufwand in Rechnung gestellt.
 
-1
+###### § 3 Zuschläge
 
-415.439.3
+<sup>1</sup> Falls die Leistungen ausserhalb der ordentlichen Arbeitszeit von Montag bis Freitag von 8 bis 17 Uhr erbracht werden, sind nachfolgende Zuschläge auf Gebühren zu bezahlen:
 
-Gebührenordnung des Instituts für Rechtsmedizin
+- a. bei Leistungen der Forensischen Medizin und Bildgebung 25%,
+- b. bei Leistungen der Forensischen Genetik von Montag bis Freitag 50%, an Wochenenden und Feiertagen 100%,
+- c. bei der Einbalsamierung (Artikel-Nrn. 482 und 483) 100%.
 
-Artikelnummer
+<sup>2</sup> Bei Expressleistungen der Forensischen Pharmakologie und Toxikologie innerhalb der ordentlichen Arbeitszeit wird ein Zuschlag von 50% erhoben; ausserhalb von 100%.
 
-056
-057
-062
-064
-076
-101
-102
-105
-111
-114
-252
-253
-302
+# Anhang
 
-305
-306
-310
-320
-325
-330
-380
-400
-405
-410
-411
-420
-430
-432
-470
-480
-485
-490
-491
+| Artikel | Leistungen | LE Fr. |
+|---|---|---|
+| 005 | Bericht, Stufe 0<sup>1, 2, 3,</sup><sup>4</sup> | 12 |
+| 006 | Bericht, Stufe 1<sup>1, 2, 3,</sup><sup>4</sup> | 17 |
+| 007 | Bericht, Stufe 2<sup>1, 2, 3,</sup><sup>4</sup> | 25 |
+| 008 | Bericht, Stufe 3<sup>1, 2, 3,</sup><sup>4</sup> | 36 |
+| 009 | Bericht, Stufe 4<sup>1, 2, 3,</sup><sup>4</sup> | 48 |
+| 010 | Gutachten Typ A0<sup>1, 2, 3, 4,</sup><sup>5</sup> | 20 |
+| 011 | Gutachten Typ A1<sup>1, 2, 3, 4,</sup><sup>5</sup> | 30 |
+| 012 | Gutachten Typ A2<sup>1, 2, 3, 4,</sup><sup>5</sup> | 45 |
+| 013 | Gutachten Typ A3<sup>1, 2, 3, 4,</sup><sup>5</sup> | 65 |
+| 014 | Gutachten Typ A4<sup>1, 2, 3, 4,</sup><sup>5</sup> | 90 |
+| 015 | Gutachten Typ B0<sup>1, 2, 3, 4,</sup><sup>6</sup> | 120 |
+| 016 | Gutachten Typ B1<sup>1, 2, 3, 4,</sup><sup>6</sup> | 140 |
+| 017 | Gutachten Typ B2<sup>1, 2, 3, 4,</sup><sup>6</sup> | 170 |
+| 018 | Gutachten Typ B3<sup>1, 2, 3, 4,</sup><sup>6</sup> | 210 |
+| 019 | Gutachten Typ B4<sup>1, 2, 3, 4,</sup><sup>6</sup> | 260 |
 
-2
+<sup>1</sup> Leistungen der Forensischen Medizin und Bildgebung.
 
-Leistungseinheit
+<sup>2</sup> Leistungen der Forensischen Genetik.
 
-Bericht zur Legalinspektion
-Zusammenfassender Untersuchungsbericht
-Beweiswertberechnung/Biostatistik
-Abstammungsgutachten, inklusive administrative/
-technische Aufwendungen
-Leichenpass
-Ärztlicher Bericht zur Blutalkoholanalyse
-Beurteilung auf Formular
-Verkehrsmedizinischer Kurzbericht
-Verkehrsmedizinisches Kurzgutachten
-Verkehrsmedizinisches Gutachten
-Ärztliches Gespräch [pro 15 min]
-Expertentätigkeit [pro 15 min]
-Ärztliche Untersuchung bei Verdacht
-auf Angetrunkenheit und/oder Drogen/
-Medikamenten-Wirkung (Probenahme inklusiv)
-Ärztliche Untersuchung
-Ärztliche Teiluntersuchung
-Kognitiver Leistungstest
-Kontrollfahrt
-Bewerberpauschale/Kontrolluntersuchung
-Probenahme am Lebenden [pro Probe]
-Identitäts-Überprüfung [pro Person]
-Legalinspektion
-Zahnstatus
-Obduktion, Standard
-Obduktion, Körperregion [pro Region]
-Zweiter Obduzent
-Probenahme am Leichnam [pro Probe]
-Kiefer-Asservation
-Medizinisch-Technischer Assistent
-Einsargung und Vorkehrungen im Todesfall
-Bezirksärztlicher Aufwand
-Formalin/Trockeneis
-Mazeration [pro Objekt]
+<sup>3</sup> Leistungen der Forensischen Pharmakologie und Toxikologie.
 
-20
-20
-40
-60
-8
-6
-8
-20
-35
-60
-10
-10
+<sup>4</sup> Leistungen der Verkehrsmedizin und Forensischen Psychiatrie.
 
-40
-10
-7
-40
-60
-40
-5
-2
-34
-15
-150
-50
-40
-10
-25
-40
-20
-30
-15
-15
+<sup>5</sup> Gutachten Typ A: Kurzes Aktenstudium, klare Befunde. Die Stufen 1–4 stehen für den zeitlichen Aufwand innerhalb des Typus.
 
-Gebührenordnung des Instituts für Rechtsmedizin
+<sup>6</sup> Gutachten Typ B: Gutachten mit mittlerem Schwierigkeitsgrad. Würdigung der Vorbefunde, Diskussion differenzialdiagnostischer und/oder differenzialätiologischer Probleme, schwierige Beurteilung und Beantwortung der Fragen, einfache Recherche. Die Stufen 1–4 stehen für den zeitlichen Aufwand innerhalb des Typus.
 
-415.439.3
+<sup>7</sup> Gutachten Typ C: Gutachten mit hohem Schwierigkeitsgrad. Mehrschichtige Problematik, Würdigung von Vorbefunden und Vorgutachten, schwierige Beantwortung eines umfangreichen Fragenkataloges, aufwendige Recherchen. Die Stufen 1–4 stehen für den zeitlichen Aufwand innerhalb des Typus.
 
-Artikelnummer
+<sup>8</sup> Gutachten Typ D: Gutachten mit sehr hohem Schwierigkeitsgrad. Komplexe Aktenlage mit zahlreichen Vorbefunden und schwieriger Würdigung von Vorgutachten, Beantwortung eines umfangreichen und anspruchsvollen Fragenkatalogs, sehr aufwendige Recherchen.
 
-501
-502
-503
-504
-510
-520
-521
-530
-550
-560
-570
-581
-582
-600
-601
-602
-607
-612
-621
-622
-624
-630
-631
-650
-660
-661
-700
-705
-711
-712
-720
-721
-750
-755
+| Artikel | Leistungen | LE Fr. |
+|---|---|---|
+| 020 | Gutachten Typ C0<sup>1, 2, 3, 4, 7</sup> | 320 |
+| 021 | Gutachten Typ C1<sup>1, 2, 3, 4, 7</sup> | 360 |
+| 022 | Gutachten Typ C2<sup>1, 2, 3, 4, 7</sup> | 420 |
+| 023 | Gutachten Typ C3<sup>1, 2, 3, 4, 7</sup> | 500 |
+| 024 | Gutachten Typ C4<sup>1, 2, 3, 4, 7</sup> | 600 |
+| 025 | Gutachten Typ D <sup>1, 2, 3, 4, 8</sup> | >600 |
+| 051 | Zeugnis<sup>1</sup> | 10 |
+| 056 | Bericht zur Legalinspektion<sup>1</sup> | 25 |
+| 058 | Ergänzende rechtsmedizinische Untersuchung einschliesslich Bildgebung<sup>1</sup> | 120 |
+| 064 | Abstammungsgutachten Standardfall<sup>2</sup> | 60 |
+| 065 | Abstammungsgutachten, komplexer Verwandtschaftsfall<sup>2</sup> | 80 |
+| 066 | Beweiswertberechnung/Biostatistik Stufe 0<sup>2</sup> | 40 |
+| 067 | Beweiswertberechnung/Biostatistik Stufe 1<sup>2</sup> | 60 |
+| 068 | Beweiswertberechnung/Biostatistik Stufe 2<sup>2</sup> | 80 |
+| 076 | Leichenpass<sup>1</sup> | 10 |
+| 080 | Todesbescheinigung<sup>1</sup> | 25 |
+| 102 | Beurteilung auf Formular: Untersuchung Verkehrszulassungsverordnung (VZV)<sup>4</sup> | 9 |
+| 103 | Beurteilung auf Formular: Beurteilung eines Verlaufsberichtes<sup>4</sup> | 9 |
+| 104 | Beurteilung auf Formular: Verkehrsmedizinische Beurteilung<sup>4</sup> | 25 |
+| 105 | Verkehrsmedizinischer Kurzbericht/Aktengutachten<sup>4</sup> | 27 |
+| 111 | Verkehrsmedizinisches Kurzgutachten<sup>4</sup> | 45 |
+| 113 | Verkehrsmedizinisches Gutachten mit geringem Aufwand<sup>4</sup> | 70 |
+| 114 | Verkehrsmedizinisches Gutachten<sup>4</sup> | 100 |
+| 252 | Ärztliches Gespräch [pro 15 min]<sup>1, 4</sup> | 10 |
+| 253 | Expertentätigkeit [pro 15 min]<sup>1</sup> | 12 |
+| 302 | Ärztliche Untersuchung bei Verdacht auf Angetrunkenheit und/oder Drogen/Medikamenten-Wirkung (Probenahme einschliesslich) | 80 |
+| 305 | Ärztliche Untersuchung [pro 15 min]<sup>1</sup> | 12 |
+| 306 | Ärztliche Teiluntersuchung<sup>1, 4</sup> | 10 |
+| 320 | Kontrollfahrt, Besprechung und Bericht auf Formular<sup>4</sup> | 70 |
+| 321 | Kontrollfahrt, Besprechung und Kurzgutachten<sup>4</sup> | 105 |
+| 330 | Probenahme am Lebenden [pro Probe]<sup>1, 2</sup> | 5 |
+| 380 | Identitäts-Überprüfung [pro Person]<sup>2</sup> | 5 |
+| 400 | Legalinspektion<sup>1</sup> | 40 |
+| 405 | Zahnstatus [pro 15 min]<sup>1</sup> | 12 |
+| 410 | Obduktion, Standard<sup>1</sup> | 150 |
+| 411 | Obduktion, Körperregion [pro Region]<sup>1</sup> | 50 |
+| 420 | Zweiter Obduzent (für die ersten 3 Stunden)<sup>1</sup> | 40 |
+| 430 | Probenahme am Leichnam [pro Probe]<sup>1</sup> | 10 |
+| 431 | Rückenweichteilsektion<sup>1</sup> | 20 |
+| 432 | Kiefer-Asservation<sup>1</sup> | 25 |
+| 433 | Thrombosenachweis<sup>1</sup> | 10 |
+| 434 | Ossäre Entnahme (pro Knochen) ¹ | 10 |
+| 470 | Medizinisch-technischer Radiologieassistent/ Humanpräparator (erste 3 Stunden)<sup>1</sup> | 40 |
+| 471 | Medizinisch-technischer Radiologieassistent/ Humanpräparator zusätzliche Tätigkeiten [pro 15 min]<sup>1</sup> | 8 |
+| 480 | Einsargung und Vorkehrungen im Todesfall<sup>1</sup> | 20 |
+| 482 | Einbalsamierung (komplett über das Gefässsystem)<sup>1</sup> | 450 |
+| 483 | Einfache Transportbalsamierung durch Formalin- injektionen<sup>1</sup> | 150 |
+| 485 | Bezirksärztlicher Aufwand / Einlötung<sup>1</sup> | 60 |
+| 490 | Formalin/Trockeneis<sup>1</sup> | 20 |
+| 491 | Mazeration [pro Objekt]<sup>1</sup> | 20 |
+| 504 | Röntgen, Spezial<sup>1</sup> | 30 |
+| 505 | CT Gesamtkörperdokumentation<sup>1</sup> | 120 |
+| 506 | CT Angiografie (Kontrastmitteldarstellung)<sup>1</sup> | 120 |
+| 507 | Nadelbiopsie<sup>1</sup> | 20 |
+| 511 | Magnetresonanztomografie (MRI)<sup>1</sup> | 120 |
+| 516 | 3D-Oberflächenscan Ganzkörper<sup>1</sup> | 120 |
+| 517 | 3D-Oberflächenscan pro Region<sup>1</sup> | 40 |
+| 520 | Histologie, Standard<sup>1</sup> | 40 |
+| 521 | Histologie, Spezial (pro Kassette)<sup>1</sup> | 10 |
+| 530 | Mikroskopie (pro Objektträger)<sup>1, 2</sup> | 30 |
+| 550 | Asservaten-Dokumentation und Aufbereitung (Standard)<sup>2</sup> | 20 |
 
-Leistungseinheit
+| Artikel | Leistungen | LE | Fr. |
+|---|---|---|---|
+| 551 | Asservaten-Dokumentation und Aufbereitung (einfach) | <sup>2</sup>10 |  |
+| 560 | Vortest<sup>2</sup> |  | 50 |
+| 570 | Zusätzliche DNA-Extraktion<sup>2</sup> |  | 50 |
+| 581 | Blut-Extraktion<sup>3</sup> | 8 |  |
+| 582 | Dialyse<sup>3</sup> | 13 |  |
+| 600 | Quantitative Analyse [pro Substanz]<sup>3</sup> | 40 |  |
+| 602 | Alkoholanalyse, Blut (4-fach-Bestimmung)<sup>3</sup> | 40 |  |
+| 607 | Alkoholanalyse, Urin (4-fach-Bestimmung)<sup>3</sup> | 40 |  |
+| 612 | Alkoholanalyse, Organ (4-fach-Bestimmung)<sup>3</sup> | 65 |  |
+| 615 | Quantitative Analyse [Einfachbestimmung]<sup>3</sup> | 20 |  |
+| 622 | Immunochemische Analyse (Normaltarif)<sup>3</sup> | 9 |  |
+| 630 | Haaranalyse<sup>3</sup> | 40 |  |
+| 631 | Haaranalyse (Zusatzsegment)<sup>3</sup> | 20 |  |
+| 632 | Haaranalyse (pro zusätzliche Substanz)<sup>3</sup> | 15 |  |
+| 633 | Analyse Waschwasser Haare<sup>3</sup> | 20 |  |
+| 645 | Haaranalyse EtG<sup>3</sup> |  | 250 |
+| 646 | Haaranalyse Drogen<sup>3</sup> |  | 350 |
+| 647 | Haaranalyse Medikamente<sup>3</sup> |  | 350 |
+| 650 | Quantitative Spezialanalyse [pro Substanz]<sup>3</sup> | 40–100 |  |
+| 660 | Kohlenmonoxid-Analyse im Blut [UV oder GC]<sup>3</sup> | 60 |  |
+| 661 | Kohlenmonoxid-Analyse im Blut [Oximeter]<sup>3</sup> | 30 |  |
+| 700 | Qualitative Analyse [pro Substanz]<sup>3</sup> | 40 |  |
+| 711 | Tox-Screening LC-MS<sup>3</sup> | 70 |  |
+| 712 | Tox-Screening GC-MS<sup>3</sup> | 70 |  |
+| 721 | Haaranalyse Zuschlag LC-MS (>10 LE)<sup>3</sup> | >10 |  |
+| 750 | Qualitative Spezialanalyse [pro Substanz ]<sup>3</sup> | 60 |  |
+| 770 | DNA-Abstammungsanalyse, Fallpauschale [bis maximal 3 Personen]<sup>2</sup> |  | 900 |
+| 772 | DNA-Abstammungsanalyse, 2-fach-Bestimmung, Standardfall [pro Person]<sup>2</sup> |  | 300 |
+| 773 | DNA-Abstammungsanalyse komplexer Verwandtschaftsfall [pro Person]<sup>2</sup> |  | 450 |
+| 783 | Zusätzliche PCR-Analyse [pro System]<sup>2</sup> |  | 50 |
+| 784 | Präf. Lyse einschliesslich Amplifikation<sup>2</sup> |  | 200 |
+| 785 | Mehraufwand bei schwierigen Spuren<sup>2</sup> |  | 400 |
+| 790 | Grundleistung DNA-Profil [pro Spur]<sup>2</sup> |  | 450 |
+| 794 | DNA-Analyse ohne Ergebnis [pro Spur]<sup>2</sup> |  | 250 |
+| 795 | DNA-Profil [pro Person]<sup>2</sup> |  | 220 |
+| 830 | Nichteinhalten Termin bei Aufgebot<sup>4</sup> |  | 70 |
+| 831 | Aufbewahrung [pro Tag]<sup>1</sup> | 12 |  |
+| 849 | Diversa in LE<sup>1, 2, 3, 4</sup> |  | var. |
+| 850 | Zusätzlicher Zeitaufwand (Reise- und Wartezeit) [pro 15 min] <sup>1, 2, 3, 4</sup> | 7 |  |
+| 880 | Urinscreening<sup>4</sup> |  | 70 |
+| 881 | Urintest [pro Einzeltest]<sup>4</sup> |  | 8 |
+| 890 | Schutzanzug |  | 30 |
+| 891 | Fotos/Digiprints/Schemata/Folien [pro Stück] |  | 5 |
+| 892 | Erstellen Bildmappe [pro Seite]<sup>1</sup> | 3 |  |
+| 894 | Asservateverwaltung (Jahr) Typ S<sup>1, 2</sup> |  | 12 |
+| 895 | Asservateverwaltung (Jahr) Typ M<sup>1, 2</sup> |  | 48 |
+| 896 | Asservateverwaltung (Jahr) Typ L<sup>1, 2</sup> |  | 96 |
+| 897 | Administrativaufwand <sup>1, 2, 3, 4</sup> |  | 20–400 |
+| 899 | Diversa in Fr.<sup>1, 2, 3, 4</sup> |  | var. |
+| 931 | Ärztlicher Bericht zur Blutalkoholanalyse<sup>1</sup> | 12 |  |
+| 950 | Fahrspesen Pauschal (pro Einsatz im Stadtgebiet Zürich)<sup>1, 2, 3, 4</sup> |  | 40 |
+| 951 | Fahrspesen Auto pro km (bei Einsätzen ausserhalb des Stadtgebiets Zürich) <sup>1, 2, 3, 4</sup> |  | 0.70 |
+| 979 | Diverse Spesen (gemäss Spesenreglement UZH)<sup>1, 2, 3, 4</sup> |  | var. |
+| 990 | Fremdrechnung<sup>1, 2, 3, 4</sup> |  | var. |
 
-Röntgen, klein (18×24)
-Röntgen, mittel (24×30)
-Röntgen, gross (35×43)
-Röntgen, spezial
-EKG
-Histologie, Standard
-Histologie, Spezial
-Mikroskopie, Standard
-Asservaten-Dokumentation und Aufbereitung
-Vorproben
-DNA-Extraktion, Quantifizierung und Artspezifität
-Blut-Extraktion
-Dialyse
-Quantitative Analyse [pro Substanz]
-Alkoholanalyse, klinisch (2fach-Bestimmung)
-Alkoholanalyse, Blut (4fach-Bestimmung)
-Alkoholanalyse, Urin (4fach-Bestimmung)
-Alkoholanalyse, Organ (4fach-Bestimmung)
-Immunochemische Analyse (1fach-Bestimmung)
-Immunochemische Analyse (2fach-Bestimmung)
-Zuschlag für Opiat-Quantifizierung
-Haaranalyse [pro Segment und Substanz]
-Waschwasseranalyse bei Haaren
-Quantitative Spezialanalyse [pro Substanz]
-Kohlenmonoxid-Analyse im Blut [UV oder GC]
-Kohlenmonoxid-Analyse im Blut [Oximeter]
-Qualitative Analyse [pro Substanz]
-Qualitative Analyse [pro Material]
-Tox-Screening, basisch oder sauer
-Tox-Screening, basisch und sauer
-Zuschlag für DC-Scanner-Analyse
-Zuschlag für GC-MS-Analyse
-Qualitative Spezialanalyse [pro Substanz]
-Qualitative Spezialanalyse [pro Material]
-
-1. 1. 04 - 43
-
-12
-18
-24
-27
-7
-35
-5
-35
-20
-20
-35
-6
-10
-40
-19
-38
-38
-60
-4
-8
-20
-40
-20
-40–60
-50
-25
-35
-25
-40
-60
-20
-욷 10
-50
-40
-
-3
-
-415.439.3
-
-Gebührenordnung des Instituts für Rechtsmedizin
-
-Artikelnummer
-
-770
-772
-782
-790
-791
-795
-796
-830
-831
-849
-850
-880
-881
-890
-891
-897
-899
-
-Leistungseinheit
-
-DNA-Abstammungsanalyse, Fallpauschale
-[bis maximal 3 Personen]
-DNA-Abstammungsanalyse, 2fach-Bestimmung
-[pro Person]
-DNA-Analyse [pro Einzelsystem]
-DNA-Profil [pro Spur]
-DNA-Profil EDNAIS [pro Spur]
-DNA-Profil [pro Person]
-DNA-Profil EDNAIS [pro WSA]
-Nichteinhalten Termin bei Aufgebot
-Aufbewahrung [pro Tag]
-Diversa in LE
-Zusätzlicher Zeitaufwand [pro 15 min]
-Urinscreening
-Urintest [pro Einzeltest]
-Schutzanzug
-Fotos/Digiprints/Schemata/Folien
-Administrativaufwand
-Diversa in CHF
-
-Fr. 2100
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-Fr.
-
-700
-75
-693
-693
-295
-295
-8
-12
-var
-5
-Fr. 70
-Fr.
-8
-Fr. 25
-Fr.
-2
-Fr. 10–150
-var
-
-§ 2. Die Gebührenordnung tritt auf den 1. Oktober 2003 in Kraft.
-Auf den gleichen Zeitpunkt wird die Gebührenordnung des Instituts für Rechtsmedizin der Universität Zürich vom 30. Juli 1997 mit
-seitherigen Änderungen aufgehoben.
-
-1
-
-4
-
-OS 58, 226.
+[^1]: OS 68, 330; Begründung siehe ABl 2013-07-12.
+[^2]: Inkrafttreten: 1. Oktober 2013.
