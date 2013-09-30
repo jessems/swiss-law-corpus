@@ -4,8 +4,8 @@ sr: "172.220.115"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/850"
 title: "Regolamento della Commissione della Cassa PUBLICA del 6 novembre 2009 sul personale della Cassa pensioni della Confederazione PUBLICA (Regolamento del personale di PUBLICA)"
 lang: "it"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20110101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20110101-it-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20131001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,13 +17,13 @@ della Confederazione PUBLICA
 172.220.115
 
 (Regolamento del personale di PUBLICA)
-del 6 novembre 2009 (Stato 1° gennaio 2011)
+del 6 novembre 2009 (Stato 1° ottobre 2013)
 Approvato dal Consiglio federale il 16 dicembre 2009
 
 La Commissione della Cassa PUBLICA,
-visti gli articoli 27 capoverso 2, 28 capoverso 3 e 37 capoverso 3 della legge
-del 24 marzo 20001 sul personale federale (LPers);
-visto l’articolo 2a capoverso 2 dell’ordinanza quadro LPers del 20 dicembre 20002,
+visti gli articoli 27 capoverso 2, 27c capoverso 7, 28 capoverso 3 e 37 capoverso 3
+della legge del 24 marzo 20001 sul personale federale (LPers);
+visto l’articolo 2a capoverso 2 dell’ordinanza quadro LPers del 20 dicembre 20002,3
 emana il seguente regolamento:
 
 Sezione 1: Oggetto e campo d’applicazione
@@ -37,7 +37,7 @@ liari, i praticanti, i collaboratori con un rapporto di lavoro di durata determi
 membri del Comitato direttivo.
 3 Il rapporto di tirocinio presso PUBLICA è disciplinato dal Codice delle obbliga-
 
-zioni3 e dalla legge del 13 dicembre 20024 sulla formazione professionale.
+zioni4 e dalla legge del 13 dicembre 20025 sulla formazione professionale.
 4 La Direzione emana segnatamente i seguenti regolamenti:
 
 a.
@@ -67,8 +67,11 @@ RS 172.220.1
 2
 RS 172.220.11
 3
-RS 220
+Nuovo testo giusta il n. I del R della Commissione della Cassa PUBLICA dell’11 apr.
+2013, approvato dal CF il 13 set. 2013, in vigore dal 1° ott. 2013 (RU 2013 3089).
 4
+RS 220
+5
 RS 412.10
 
 1
@@ -167,6 +170,21 @@ seguente e stabiliscono eventuali misure di sviluppo.
 servono ai superiori per il loro sviluppo personale e organizzativo.
 
 Sezione 3: Rapporto di lavoro
+Art. 6a6
+
+Messa a concorso
+
+1 PUBLICA mette pubblicamente a concorso i posti vacanti.
+2 Può rinunciare a mettere a concorso i posti:
+
+a.
+
+di durata limitata a un anno al massimo; oppure
+
+b.
+
+che devono essere occupati da collaboratori o ex apprendisti.
+
 Art. 7
 
 Costituzione del rapporto di lavoro e competenza
@@ -182,7 +200,7 @@ Art. 8
 
 Periodo di prova
 
-1 Il periodo di prova è di tre mesi.
+1 Il periodo di prova è di tre mesi, fatti salvi i capoversi 3 e 4.7
 2 Se viene effettivamente ridotto in seguito a malattia, infortunio o adempimento di
 
 un obbligo legale non assunto volontariamente, il periodo di prova è prolungato di
@@ -190,6 +208,83 @@ un periodo equivalente.
 3 Se il contratto è di durata determinata, PUBLICA può rinunciare al periodo di
 
 prova o concordarne uno più breve.
+4 PUBLICA può stabilire che il periodo di prova è di sei mesi al massimo per:
+
+6
+7
+
+Introdotto dal n. I del R della Commissione della Cassa PUBLICA dell’11 apr. 2013,
+approvato dal CF il 13 set. 2013, in vigore dal 1° ott. 2013 (RU 2013 3089).
+Nuovo testo giusta il n. I del R della Commissione della Cassa PUBLICA dell’11 apr.
+2013, approvato dal CF il 13 set. 2013, in vigore dal 1° ott. 2013 (RU 2013 3089).
+
+3
+
+172.220.115
+
+Personale federale
+
+a.
+
+le persone che, in base alla loro funzione, sono assicurate nel piano di previdenza 2 della Cassa di previdenza PUBLICA;
+
+b.
+
+le persone con una funzione negli ambiti gestione patrimoniale, valutazione
+dei rischi, finanze e diritto che esige conoscenze specifiche.8
+
+Art. 8a9
+
+Termini di disdetta
+
+1 Durante il periodo di prova il rapporto di lavoro può essere disdetto:
+
+a.
+
+nei primi due mesi per la fine della settimana che segue la disdetta;
+
+b.
+
+a partire dal terzo mese per la fine del mese che segue la disdetta.
+
+2 Dopo il periodo di prova, il rapporto di lavoro può essere disdetto per la fine di
+
+ogni mese. Occorre rispettare i seguenti termini di preavviso:
+a.
+
+tre mesi nei primi cinque anni di servizio;
+
+b.
+
+quattro mesi a partire dal sesto fino al decimo anno di servizio compreso;
+
+c.
+
+sei mesi a partire dall’undicesimo anno di servizio.
+
+3 Il numero degli anni di servizio corrisponde alla durata d’impiego ininterrotta
+
+presso PUBLICA; il periodo di formazione secondo la legislazione sulla formazione
+professionale e i congedi non pagati di durata superiore a un mese non sono computati.
+Art. 8b10
+
+Impiego oltre l’età ordinaria di pensionamento
+
+1 PUBLICA può:
+
+a.
+
+proseguire il rapporto lavorativo con gli impiegati che hanno raggiunto il
+limite d’età secondo l’articolo 21 della legge federale del 20 dicembre
+194611 sull’assicurazione per la vecchiaia e per i superstiti (LAVS);
+
+b.
+
+assumere persone dopo il raggiungimento del limite d’età secondo l’articolo 21 LAVS.
+
+2 Se un tale rapporto di lavoro è di durata indeterminata, esso cessa senza disdetta
+
+alla fine del mese in cui il collaboratore compie 70 anni.
 Art. 9
 
 Misure di sostegno
@@ -197,6 +292,25 @@ Misure di sostegno
 1 Se in seguito a motivi economici o aziendali occorre licenziare un numero ingente
 
 di collaboratori, PUBLICA adotta, dopo avere consultato le associazioni del personale della Confederazione (art. 57), misure di sostegno a favore delle persone impiegate interessate.
+8
+9
+10
+11
+
+4
+
+Introdotto dal n. I del R della Commissione della Cassa PUBLICA dell’11 apr. 2013,
+approvato dal CF il 13 set. 2013, in vigore dal 1° ott. 2013 (RU 2013 3089).
+Introdotto dal n. I del R della Commissione della Cassa PUBLICA dell’11 apr. 2013,
+approvato dal CF il 13 set. 2013, in vigore dal 1° ott. 2013 (RU 2013 3089).
+Introdotto dal n. I del R della Commissione della Cassa PUBLICA dell’11 apr. 2013,
+approvato dal CF il 13 set. 2013, in vigore dal 1° ott. 2013 (RU 2013 3089).
+RS 831.10
+
+R del personale di PUBLICA
+
+172.220.115
+
 2 Queste misure comprendono le prestazioni per la protezione sociale del personale,
 
 in particolare il sostegno in caso di riorientamento professionale o prestazioni per il
@@ -205,13 +319,6 @@ pensionamento anticipato.
 
 mente al più presto a 55 anni compiuti, sempre che non abbiano rifiutato un altro
 posto di lavoro ragionevolmente esigibile.
-
-3
-
-172.220.115
-
-Personale federale
-
 4 Per
 
 il pensionamento anticipato occorre che una delle seguenti condizioni sia
@@ -231,8 +338,8 @@ sensi dell’articolo 3 LPers è computato.
 
 erogate una rendita di vecchiaia di PUBLICA e una rendita transitoria non rimborsabile ai sensi del regolamento di previdenza per gli impiegati e i beneficiari di
 rendite della Cassa di previdenza di PUBLICA (regolamento di previdenza di
-PUBLICA)5. Questa rendita di vecchiaia è calcolata come una rendita d’invalidità ai
-sensi dell’articolo 59 del regolamento di previdenza di PUBLICA.
+PUBLICA)12. Questa rendita di vecchiaia è calcolata come una rendita d’invalidità
+ai sensi dell’articolo 59 del regolamento di previdenza di PUBLICA.
 7 Il datore di lavoro PUBLICA trasferisce alla Cassa pensioni della Confederazione
 
 PUBLICA il capitale di copertura necessario per il finanziamento della rendita di
@@ -257,51 +364,32 @@ persona impiegata se:
 
 a.
 
-PUBLICA risolve il rapporto per uno dei motivi menzionati nell’articolo 12
-capoversi 6 lettere a–d o 7 LPers; oppure
+PUBLICA risolve il rapporto per uno dei motivi menzionati nell’articolo 10
+capoversi 3 lettere a–d o 4 LPers; oppure
 
 b.
 
 il collaboratore rifiuta di svolgere, presso PUBLICA o un datore di lavoro
-secondo l’articolo 3 LPers, un altro lavoro ragionevolmente esigibile.
+secondo l’articolo 3 LPers, un altro lavoro ragionevolmente esigibile.13
 
 3 L’indennità di cui al capoverso 1 può essere versata anche in caso di cessazione di
 comune accordo del rapporto di lavoro.
-4 Se la disdetta è annullata secondo l’articolo 14 capoverso 1 o 3 lettera a LPers, la
-persona interessata riceve un’indennità se, per motivi che non le possono essere
-imputati, non può essere impiegata presso un datore di lavoro di cui all’articolo 3
-LPers.
-5 Se la disdetta è annullata secondo l’articolo 14 capoverso 3 lettera b LPers, la
 
-persona interessata riceve un’indennità se PUBLICA non può offrirle lo stesso
-impiego.
-
-5
-
-4
+12
+13
 
 Non pubblicato nella RU (vedi FF 2009 7995). Il R di previdenza è ottenibile presso
 PUBLICA; il testo è disponibile su Internet all’indirizzo www.publica.ch.
+Nuovo testo giusta il n. I del R della Commissione della Cassa PUBLICA dell’11 apr.
+2013, approvato dal CF il 13 set. 2013, in vigore dal 1° ott. 2013 (RU 2013 3089).
+
+5
 
 172.220.115
 
-R del personale di PUBLICA
+Personale federale
 
-6 Non è versata alcuna indennità a persone che:
-
-a.
-
-vengono occupate presso un datore di lavoro giusta l’articolo 3 LPers;
-
-b.
-
-ricevono una rendita d’invalidità dell’assicurazione invalidità, infortuni o
-militare oppure di PUBLICA;
-
-c.
-
-ricevono una rendita di vecchiaia di PUBLICA.
-
+4 a 6 ...14
 7 Le persone che sono assunte da uno dei datori di lavoro giusta l’articolo 3 LPers
 
 entro un anno dalla risoluzione del rapporto di lavoro, devono restituire l’indennità
@@ -309,7 +397,7 @@ in proporzione del numero di mesi di assunzione nell’anno in questione presso 
 nuovo datore di lavoro.
 8 I capoversi 1 e 7 non sono applicabili agli impiegati che sottostanno all’ordinanza
 
-del 19 dicembre 20036 sulla retribuzione dei quadri.
+del 19 dicembre 200315 sulla retribuzione dei quadri.
 Art. 11
 
 Ammontare dell’indennità
@@ -327,11 +415,11 @@ dal 26° anno di servizio
 4 stipendi mensili
 5 stipendi mensili
 
-2 Il
+2 Il numero degli anni di servizio corrisponde alla durata d’impiego ininterrotta
 
-numero degli anni di servizio corrisponde alla durata d’impiego presso
-PUBLICA; il periodo di formazione secondo la legislazione sulla formazione professionale e i congedi non pagati della durata superiore a un mese non sono computati.
-
+presso PUBLICA; il periodo di formazione secondo la legislazione sulla formazione
+professionale e i congedi non pagati della durata superiore a un mese non sono
+computati.16
 3 L’indennità di cui all’articolo 10 capoverso 1 lettera b ammonta a:
 Età
 
@@ -348,19 +436,28 @@ dal 61° anno di età
 4 Se i presupposti secondo l’articolo 10 capoverso 1 lettere a e b sono adempiuti, le
 
 indennità sono sommate conformemente ai capoversi 1 e 3.
-5 L’indennità di cui all’articolo 10 capoversi 3, 4 e 5 non può superare lo stipendio
+5 L’indennità di cui all’articolo 10 capoverso 3 non può superare lo stipendio per tre
 
-per tre mesi.
+mesi.17
+
+14
+15
+16
+17
 
 6
 
+Abrogati dal n. I del R della Commissione della Cassa PUBLICA dell’11 apr. 2013,
+approvato dal CF il 13 set. 2013, con effetto dal 1° ott. 2013 (RU 2013 3089).
 RS 172.220.12
+Nuovo testo giusta il n. I del R della Commissione della Cassa PUBLICA dell’11 apr.
+2013, approvato dal CF il 13 set. 2013, in vigore dal 1° ott. 2013 (RU 2013 3089).
+Nuovo testo giusta il n. I del R della Commissione della Cassa PUBLICA dell’11 apr.
+2013, approvato dal CF il 13 set. 2013, in vigore dal 1° ott. 2013 (RU 2013 3089).
 
-5
+R del personale di PUBLICA
 
 172.220.115
-
-Personale federale
 
 Sezione 4: Stipendio e assegni
 Art. 12
@@ -424,13 +521,12 @@ importante per la funzione. Non è computato il periodo di formazione.
 
 nuovamente stabilita.
 
-6
-
-R del personale di PUBLICA
-
-Art. 15
+7
 
 172.220.115
+Art. 15
+
+Personale federale
 
 Parte variabile relativa alla prestazione
 
@@ -478,8 +574,8 @@ Assegno familiare
 
 1 Per ogni figlio, PUBLICA versa ai collaboratori l’assegno familiare ai sensi della
 
-legge del 24 marzo 20067 sugli assegni familiari e dell’ordinanza del 31 ottobre
-20078 sugli assegni familiari.
+legge del 24 marzo 200618 sugli assegni familiari e dell’ordinanza del 31 ottobre
+200719 sugli assegni familiari.
 2 L’assegno familiare e le prestazioni integrative di PUBLICA sono disciplinate
 
 nell’allegato 2.
@@ -492,22 +588,21 @@ Premi di fedeltà
 premio di fedeltà è attribuito dopo ogni cinque anni di servizio presso
 PUBLICA. Esso si basa sullo stipendio determinante il giorno dell’esigibilità
 (art. 13–15) e consiste:
+a.
 
-7
+18
+19
+
 8
+
+in un quarto dello stipendio mensile, dopo cinque anni;
 
 RS 836.2
 RS 836.21
 
-7
+R del personale di PUBLICA
 
 172.220.115
-
-Personale federale
-
-a.
-
-in un quarto dello stipendio mensile, dopo cinque anni;
 
 b.
 
@@ -521,11 +616,11 @@ d.
 
 in uno stipendio mensile, dopo venti anni e dopo ulteriori cinque anni.
 
-2 Il
+2 Il numero degli anni di servizio corrisponde alla durata d’impiego ininterrotta
 
-numero degli anni di servizio corrisponde alla durata d’impiego presso
-PUBLICA; il periodo di formazione secondo la legislazione sulla formazione professionale e i congedi non pagati della durata superiore a un mese non sono computati.
-
+presso PUBLICA; il periodo di formazione secondo la legislazione sulla formazione
+professionale e i congedi non pagati della durata superiore a un mese non sono
+computati.20
 3 D’intesta con il superiore, i collaboratori possono prendere integralmente o par-
 
 zialmente, ma soltanto in blocchi settimanali, il premio di fedeltà sotto forma di
@@ -563,14 +658,17 @@ di fiducia, il pagamento dello stipendio per l’incapacità lavorativa non cont
 5 Le prestazioni di assicurazioni obbligatorie sono computate alla continuazione del
 
 pagamento dello stipendio.
+20
 
-8
+Nuovo testo giusta il n. I del R della Commissione della Cassa PUBLICA dell’11 apr.
+2013, approvato dal CF il 13 set. 2013, in vigore dal 1° ott. 2013 (RU 2013 3089).
 
-R del personale di PUBLICA
-
-Art. 21
+9
 
 172.220.115
+Art. 21
+
+Personale federale
 
 Continuazione del pagamento dello stipendio in caso
 di adempimento di obblighi legali oppure di esercizio di una carica
@@ -631,16 +729,16 @@ mane prima della data prevista per il parto.
 3 Se il diritto allo stipendio di cui al capoverso 1 termina prima che sia terminato il
 
 diritto all’indennità di maternità conformemente agli articoli 16b–16h della legge
-federale del 25 settembre 19529 sulle indennità di perdita di guadagno, poiché il
-9
+federale del 25 settembre 195221 sulle indennità di perdita di guadagno, poiché il
+21
+
+10
 
 RS 834.1
 
-9
+R del personale di PUBLICA
 
 172.220.115
-
-Personale federale
 
 versamento di tale indennità è stato differito, durante il periodo compreso tra la fine
 del diritto allo stipendio e la fine del diritto all’indennità di maternità alla collaboratrice è versata soltanto l’indennità di maternità.
@@ -670,7 +768,7 @@ Assicurazione
 1 I collaboratori di PUBLICA sono assicurati presso PUBLICA conformemente alle
 
 disposizioni sulla previdenza professionale della LPers e della legge del 20 dicembre
-200610 su PUBLICA.
+200622 su PUBLICA.
 2 È considerato stipendio determinante e assicurato presso PUBLICA, nel quadro
 
 delle disposizioni regolamentari, lo stipendio di cui agli articoli 12–17.
@@ -691,22 +789,21 @@ Settore RU.
 6 Per
 
 il resto si applicano le disposizioni del regolamento di previdenza di
-PUBLICA11.
+PUBLICA23.
 
-10
-11
-
-10
+22
+23
 
 RS 172.222.1
 Non pubblicato nella RU (vedi FF 2009 7995). Il R di previdenza è ottenibile presso
 PUBLICA; il testo è disponibile su Internet all’indirizzo www.publica.ch.
 
-R del personale di PUBLICA
-
-Art. 26
+11
 
 172.220.115
+Art. 26
+
+Personale federale
 
 Rendita transitoria
 
@@ -723,10 +820,11 @@ nell’allegato 3.
 
 cinque anni, PUBLICA quale datore di lavoro partecipa ai costi nella misura del
 25 per cento.
-4 Il
+4 Il numero degli anni di servizio corrisponde alla durata d’impiego ininterrotta
 
-numero degli anni di servizio corrisponde alla durata d’impiego presso
-PUBLICA; il periodo di formazione secondo la legislazione sulla formazione professionale e i congedi non pagati della durata superiore a un mese non sono computati.
+presso PUBLICA; il periodo di formazione secondo la legislazione sulla formazione
+professionale e i congedi non pagati della durata superiore a un mese non sono
+computati.24
 
 Sezione 7: Altre prestazioni del datore di lavoro
 Art. 27
@@ -761,7 +859,19 @@ nale, sempre che non siano rifuse da terzi.
 2 I collaboratori impiegati a tempo parziale ricevono le stesse indennità delle persone
 
 impiegate a tempo pieno.
+
+24
+
+12
+
+Nuovo testo giusta il n. I del R della Commissione della Cassa PUBLICA dell’11 apr.
+2013, approvato dal CF il 13 set. 2013, in vigore dal 1° ott. 2013 (RU 2013 3089).
+
+R del personale di PUBLICA
+
 Art. 29
+
+172.220.115
 
 Proposte di miglioramento
 
@@ -771,12 +881,7 @@ di miglioramento in relazione all’attività aziendale di PUBLICA.
 2 La realizzazione di miglioramenti può essere ricompensata con un premio in natura
 
 conformemente al sistema di gestione della qualità (SGQ).
-11
-
-172.220.115
 Art. 30
-
-Personale federale
 
 Premi spontanei
 
@@ -823,20 +928,20 @@ Vacanze
 
 diritto a sei settimane di vacanze i collaboratori a partire dall’anno civile in cui
 compiono il 50° anno di età e i giovani di età inferiore ai 20 anni.
+
+13
+
+172.220.115
+
+Personale federale
+
 2 Le vacanze devono essere prese nel corso dell’anno civile in cui nasce il diritto e
 
 comprendere almeno due settimane consecutive.
 3 I collaboratori concordano le vacanze con il superiore diretto e in considerazione
 
 degli interessi aziendali.
-
-12
-
-R del personale di PUBLICA
-
 Art. 35
-
-172.220.115
 
 Riduzione delle vacanze
 
@@ -892,7 +997,13 @@ distruggerli immediatamente.
 4 Sono salve le disposizioni della legislazione sulla protezione dei dati in merito al
 
 diritto d’informazione.
+14
+
+R del personale di PUBLICA
+
 Art. 38
+
+172.220.115
 
 Pubblicazione e trasmissione di dati
 
@@ -900,12 +1011,6 @@ Pubblicazione e trasmissione di dati
 
 rete interna (Intranet), in un organo di pubblicazione interno o su un albo soltanto
 con il consenso scritto del collaboratore interessato.
-13
-
-172.220.115
-
-Personale federale
-
 2 È lecito trasmettere dati a terzi, segnatamente a nuovi datori di lavoro, a istituti
 
 bancari o di credito o a locatori, soltanto con il consenso scritto del collaboratore
@@ -959,29 +1064,28 @@ cinque anni dopo il test.
 
 6 Una volta scaduto il termine di conservazione, è applicabile la procedura di cui
 
-all’articolo 21 della legge del 19 giugno 199212 sulla protezione dei dati (LPD).
-
-12
-
-14
+all’articolo 21 della legge del 19 giugno 199225 sulla protezione dei dati (LPD).
+25
 
 RS 235.1
 
-R del personale di PUBLICA
+15
 
 172.220.115
+
+Personale federale
 
 7 I dati relativi alle candidature respinte, ad eccezione della lettera di candidatura,
 
 sono restituiti ai candidati entro i tre mesi successivi al termine della procedura di
 selezione, sempre che non sia stato convenuto altrimenti; sono fatte salve le disposizioni contrarie concordate con i candidati. Possono essere conservati più a lungo se
 sono necessari al trattamento dei ricorsi secondo l’articolo 13 capoverso 2 della
-legge federale del 24 marzo 199513 sulla parità dei sessi.
+legge federale del 24 marzo 199526 sulla parità dei sessi.
 Art. 40
 
 Accesso ai dati con la procedura di richiamo
 
-Ad eccezione dei dati personali degni di particolare protezione ai sensi dell’articolo 3 lettera c LPD14 e dei profili della personalità di cui all’articolo 3 lettera d
+Ad eccezione dei dati personali degni di particolare protezione ai sensi dell’articolo 3 lettera c LPD27 e dei profili della personalità di cui all’articolo 3 lettera d
 LPD, può essere previsto l’accesso ai dati con la procedura di richiamo per:
 a.
 
@@ -1004,7 +1108,7 @@ Sicurezza dei dati
 2 PUBLICA gestisce un proprio sistema d’informazione sul personale che riunisce
 
 dati relativi agli impiegati attuali o precedenti presso PUBLICA. Conformemente
-all’articolo 16 dell’ordinanza del 14 giugno 199315 relativa alla legge federale sulla
+all’articolo 16 dell’ordinanza del 14 giugno 199328 relativa alla legge federale sulla
 protezione dei dati PUBLICA ha notificato questa collezione dei dati all’Incaricato
 federale della protezione dei dati e della trasparenza.
 Art. 42
@@ -1013,9 +1117,11 @@ Sistema d’informazione sul personale
 
 1 Il sistema d’informazione sul personale si prefigge i seguenti scopi:
 
-13
-14
-15
+26
+27
+28
+
+16
 
 a.
 
@@ -1041,11 +1147,9 @@ RS 151.1
 RS 235.1
 RS 235.11
 
-15
+R del personale di PUBLICA
 
 172.220.115
-
-Personale federale
 
 2 Il sistema d’informazione sul personale contiene i seguenti dati degni di particolare
 
@@ -1112,11 +1216,11 @@ dare la reputazione e la credibilità di PUBLICA.
 
 qualora non possano essere evitati.
 
-16
-
-R del personale di PUBLICA
+17
 
 172.220.115
+
+Personale federale
 
 3 Svolgono con diligenza il lavoro loro impartito, adempiono secondo scienza e
 
@@ -1182,12 +1286,13 @@ deve attribuire a breve termine.
 competenze della Commissione della Cassa e per tutti gli altri collaboratori in quelle
 della Direzione.
 
-17
+18
 
-172.220.115
+R del personale di PUBLICA
+
 Art. 48
 
-Personale federale
+172.220.115
 
 Accettazione di regali, reddito da attività a favore di terzi
 nell’ambito del rapporto di lavoro, obbligo di fornire il reddito
@@ -1210,7 +1315,9 @@ in cui esso supera il 10 per cento dello stipendio lordo individuale di cui agli
 5 Se l’attività esercitata a favore di terzi riveste un notevole interesse per PUBLICA,
 i collaboratori possono essere esentati del tutto o in parte dall’obbligo di fornire il
 reddito conseguito.
+6 Per il resto si applicano le disposizioni del regolamento di conformità (compliance)
 
+emanato dalla Commissione della Cassa.29
 Art. 49
 
 Affari per conto proprio
@@ -1223,12 +1330,16 @@ Segreto professionale, d’affari e di ufficio
 
 I collaboratori sono tenuti al segreto professionale, al segreto d’affari e al segreto di
 ufficio. Essi hanno l’obbligo di tacere in merito a tutto ciò di cui vengono a conoscenza nell’esercizio della loro attività. Tale obbligo sussiste anche dopo la cessazione del rapporto di lavoro.
-Art. 50a16
+Art. 50a30
 
 Indipendenza
 
 I collaboratori devono ricusarsi quando adottano una decisione o quando partecipano
 a un processo decisionale che riguarda:
+
+29
+30
+
 a.
 
 lo statuto giuridico di un datore di lavoro da cui hanno ricevuto o accettato
@@ -1239,24 +1350,23 @@ b.
 una parte rappresentata da una persona che negli ultimi due anni ha operato
 presso PUBLICA.
 
+Introdotto dal n. I del R della Commissione della Cassa PUBLICA dell’11 apr. 2013,
+approvato dal CF il 13 set. 2013, in vigore dal 1° ott. 2013 (RU 2013 3089).
+Introdotto dal n. I del R della Commissione della Cassa PUBLICA del 26 ago. 2010,
+approvato dal CF il 13 set. 2013, in vigore dal 1° ott. 2013 (RU 2010 5987).
+
+19
+
+172.220.115
 Art. 51
+
+Personale federale
 
 Sicurezza informatica
 
 I collaboratori sono obbligati a rispettare le disposizioni sulla sicurezza informatica
 emanate dalla Direzione.
-16
-
-18
-
-Introdotto dal n. I del R della Commissione della Cassa PUBLICA del 26 ago. 2010,
-approvato dal CF il 24 nov. 2010 ed in vigore dal 1° gen. 2011 (RU 2010 5987).
-
-R del personale di PUBLICA
-
 Art. 52
-
-172.220.115
 
 Testimonianze nell’ambito di procedure
 
@@ -1287,19 +1397,19 @@ esterne a PUBLICA.
 2 Con la cessazione del rapporto di lavoro termina anche il procedimento discipli-
 
 nare.
-3 Se non sussiste alcun motivo di disdetta ai sensi dell’articolo 12 LPers, l’autorità
+3 Se non sussiste alcun motivo di disdetta ai sensi dell’articolo 10 LPers, l’autorità
 
 competente può, sulla base dell’esito dell’inchiesta, disporre le seguenti misure
 disciplinari:
 a.
 
-in caso di violazione degli obblighi: avvertimento o ammonizione;
+in caso di violazione degli obblighi: avvertimento;
 
 b.
 
 in caso di violazione degli obblighi intenzionale o per negligenza grave:
-oltre alle misure di cui alla lettera a, la riduzione dello stipendio fino al
-10 per cento durante un anno al massimo.
+oltre all’avvertimento secondo la lettera a, la riduzione dello stipendio fino
+al 10 per cento durante un anno al massimo.31
 
 4 Se lo stesso fatto conduce a un procedimento penale (art. 55), il procedimento
 disciplinare può essere sospeso fino al termine del procedimento penale.
@@ -1312,24 +1422,24 @@ deciso su rimedi di diritto esercitati in un procedimento penale o disciplinare.
 6 Le misure disciplinari non incidono sulla responsabilità per danni e sulla responsa-
 
 bilità penale.
+31
+
+20
+
+Nuovo testo giusta il n. I del R della Commissione della Cassa PUBLICA dell’11 apr.
+2013, approvato dal CF il 13 set. 2013, in vigore dal 1° ott. 2013 (RU 2013 3089).
+
+R del personale di PUBLICA
+
 Art. 54
+
+172.220.115
 
 Responsabilità patrimoniale
 
 La responsabilità patrimoniale per danni di PUBLICA e dei suoi collaboratori è
-disciplinata dalla legge sulla responsabilità del 14 marzo 195817 e dall’articolo 52
-
-17
-
-RS 170.32
-
-19
-
-172.220.115
-
-Personale federale
-
-della legge federale del 25 giugno 198218 sulla previdenza professionale per la
+disciplinata dalla legge sulla responsabilità del 14 marzo 195832 e dall’articolo 52
+della legge federale del 25 giugno 198233 sulla previdenza professionale per la
 vecchiaia, i superstiti e l’invalidità.
 Art. 55
 
@@ -1384,29 +1494,28 @@ confronti di PUBLICA. Esse sono consultate prima di modificare il presente regol
 
 con i rappresentanti delle associazioni del personale federale.
 
-18
+32
+33
 
-20
-
+RS 170.32
 RS 831.40
 
-R del personale di PUBLICA
+21
 
 172.220.115
+
+Personale federale
 
 Sezione 13: Amministrazione della giustizia
 Art. 58
 
 Tutela giurisdizionale e procedura
 
-1 Le decisioni inerenti al diritto del lavoro sono impugnabili dinanzi alle autorità
+1 Le decisioni di PUBLICA inerenti al diritto del lavoro possono essere impugnate
 
-interne di ricorso designate dalla Commissione della Cassa conformemente
-all’articolo 11 capoverso 2 lettera h della legge su PUBLICA del 20 dicembre
-200619.
-2 Le decisioni di ricorso dell’autorità interna di ricorso possono essere impugnate
+mediante ricorso al Tribunale amministrativo federale.34
+2 ... 35
 
-mediante ricorso al Tribunale amministrativo federale.
 Art. 59
 
 Prescrizione
@@ -1455,18 +1564,23 @@ Entrata in vigore
 
 Il presente regolamento entra in vigore il 1° gennaio 2010.
 
-19
+34
+35
 
-RS 172.222.1
+22
 
-21
+Nuovo testo giusta il n. I del R della Commissione della Cassa PUBLICA dell’11 apr.
+2013, approvato dal CF del 13 set. 2013 ed in vigore dal 1° ott. 2013 (RU 2013 3089).
+Abrogato dal n. I del R della Commissione della Cassa PUBLICA dell’11 apr. 2013,
+approvato dal CF il 13 set. 2013, con effetto dal 1° ott. 2013 (RU 2013 3089).
 
 172.220.115
 
-Personale federale
+R del personale di PUBLICA
 
 Allegato 1
 (art. 12 cpv. 3)
+
 Tabella degli stipendi (stato il 1.1.2010)
 Fascia
 salariale
@@ -1495,8 +1609,6 @@ salariale
 22
 23
 24
-
-22
 
 Valore medio
 
@@ -1581,12 +1693,15 @@ superiore
 292 375
 330 000
 
+23
+
 172.220.115
 
-R del personale di PUBLICA
+Personale federale
 
 Allegato 2
 (art. 18 cpv. 2)
+
 Assegno familiare (stato il 1.1.2009)
 All’anno
 
@@ -1605,14 +1720,15 @@ il 16° anno di età e segue una formazione
 
 360
 
-23
+24
 
 172.220.115
 
-Personale federale
+R del personale di PUBLICA
 
 Allegato 3
 (art. 26 cpv. 2)
+
 Partecipazione di PUBLICA alla rendita transitoria
 Età al momento
 del pensionamento
@@ -1659,4 +1775,10 @@ Fasce salariali
 50 %
 50 %
 
-24
+25
+
+172.220.115
+
+26
+
+Personale federale

@@ -4,8 +4,8 @@ sr: "172.220.115"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/850"
 title: "Reglement der Kassenkommission PUBLICA vom 6. November 2009 für das Personal der Pensionskasse des Bundes PUBLICA (PUBLICA-Personalreglement)"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20110101-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,13 +14,13 @@ Reglement
 der Kassenkommission PUBLICA
 für das Personal der Pensionskasse des Bundes PUBLICA
 (PUBLICA-Personalreglement)
-vom 6. November 2009 (Stand am 1. Januar 2011)
+vom 6. November 2009 (Stand am 1. Oktober 2013)
 vom Bundesrat genehmigt am 16. Dezember 2009
 
 Die Kassenkommission PUBLICA,
-gestützt auf die Artikel 27 Absatz 2, 28 Absatz 3 und 37 Absatz 3 des
-Bundespersonalgesetzes vom 24. März 20001 (BPG)
-und Artikel 2a Absatz 2 der Rahmenverordnung BPG vom 20. Dezember 20002,
+gestützt auf die Artikel 27 Absatz 2, 27c Absatz 7, 28 Absatz 3 und 37 Absatz 3
+des Bundespersonalgesetzes vom 24. März 20001 (BPG)
+und Artikel 2a Absatz 2 der Rahmenverordnung BPG vom 20. Dezember 20002,3
 erlässt folgendes Reglement:
 
 1. Abschnitt: Gegenstand und Geltungsbereich
@@ -32,8 +32,8 @@ Pensionskasse des Bundes PUBLICA (PUBLICA).
 
 Aushilfen, Praktikantinnen und Praktikanten, Mitarbeitenden mit einem befristeten
 Anstellungsverhältnis und der Mitglieder der Geschäftsleitung.
-3 Das Lehrverhältnis bei PUBLICA richtet sich nach dem Obligationenrecht3 und
-dem Berufsbildungsgesetz vom 13. Dezember 20024.
+3 Das Lehrverhältnis bei PUBLICA richtet sich nach dem Obligationenrecht4 und
+dem Berufsbildungsgesetz vom 13. Dezember 20025.
 4 Die Direktion erlässt namentlich die folgenden Reglemente:
 
 a.
@@ -62,8 +62,12 @@ SR 172.220.1
 2
 SR 172.220.11
 3
-SR 220
+Fassung gemäss Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
+11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit 1. Okt. 2013
+(AS 2013 3089).
 4
+SR 220
+5
 SR 412.10
 
 1
@@ -162,6 +166,22 @@ legen mögliche Entwicklungsmassnahmen fest.
 vorgesetzten Person. Die Rückmeldungen dienen den Vorgesetzten für ihre persönliche und organisationsspezifische Entwicklung.
 
 3. Abschnitt: Arbeitsverhältnis
+Art. 6a6
+
+Stellenausschreibung
+
+1 PUBLICA schreibt offene Stellen öffentlich aus.
+2 Sie kann auf die Ausschreibung verzichten bei Stellen, die:
+
+a.
+
+maximal auf ein Jahr befristet sind; oder
+
+b.
+
+durch Mitarbeitende oder Lehrabgängerinnen und Lehrabgänger besetzt
+werden.
+
 Art. 7
 
 Entstehung des Arbeitsverhältnisses und Zuständigkeit
@@ -181,7 +201,25 @@ Art. 8
 
 Probezeit
 
-1 Die Probezeit dauert drei Monate.
+1 Die Probezeit dauert drei Monate. Die Absätze 3 und 4 bleiben vorbehalten.7
+
+6
+
+7
+
+Eingefügt durch Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
+11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit 1. Okt. 2013
+(AS 2013 3089).
+Fassung gemäss Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
+11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit 1. Okt. 2013
+(AS 2013 3089).
+
+3
+
+172.220.115
+
+Bundespersonal
+
 2 Bei
 
 einer effektiven Verkürzung der Probezeit infolge Krankheit, Unfall oder
@@ -190,6 +228,94 @@ Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht wird die Pr
 3 Bei befristeten Arbeitsverhältnissen kann PUBLICA auf eine Probezeit verzichten
 
 oder sie verkürzen.
+4 PUBLICA kann die Probezeit auf maximal sechs Monate festlegen für:
+
+a.
+
+Personen, die aufgrund ihrer Funktionen im Vorsorgeplan 2 des Vorsorgewerks PUBLICA versichert werden;
+
+b.
+
+Personen in einer Funktion in den Bereichen Vermögensverwaltung, Risikobeurteilung, Finanzen und Recht, die besondere Kenntnisse voraussetzt.8
+
+Art. 8a9
+
+Kündigungsfristen
+
+1 Während der Probezeit kann das Arbeitsverhältnis gekündigt werden:
+
+a.
+
+in den ersten zwei Monaten auf das Ende der der Kündigung folgenden
+Woche;
+
+b.
+
+ab dem dritten Monat auf das Ende des der Kündigung folgenden Monats.
+
+2 Nach Ablauf der Probezeit kann das Arbeitsverhältnis auf das Ende jedes Monats
+
+gekündigt werden. Es gelten folgende Fristen:
+a.
+
+drei Monate in den ersten fünf Dienstjahren;
+
+b.
+
+vier Monate im sechsten bis und mit zehnten Dienstjahr;
+
+c.
+
+sechs Monate ab dem elften Dienstjahr.
+
+3 Die Zahl der Dienstjahre entspricht der ununterbrochenen Anstellungsdauer bei
+
+PUBLICA, wobei die Ausbildungszeit nach der Gesetzgebung über die Berufsbildung und unbezahlte Urlaube von mehr als einem Monat nicht mitgezählt werden.
+Art. 8b10
+
+Beschäftigung nach dem ordentlichen Rentenalter
+
+1 PUBLICA kann:
+
+a.
+
+8
+
+9
+
+10
+
+11
+
+4
+
+Angestellte, die die Altersgrenze nach Artikel 21 des Bundesgesetzes vom
+20. Dezember 194611 über die Alters- und Hinterlassenenversicherung
+(AHVG) erreicht haben, weiterbeschäftigen;
+
+Eingefügt durch Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
+11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit 1. Okt. 2013
+(AS 2013 3089).
+Eingefügt durch Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
+11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit 1. Okt. 2013
+(AS 2013 3089).
+Eingefügt durch Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
+11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit 1. Okt. 2013
+(AS 2013 3089).
+SR 831.10
+
+PUBLICA-Personalreglement
+
+b.
+
+172.220.115
+
+Personen, die die Altersgrenze nach Artikel 21 AHVG bereits erreicht
+haben, anstellen.
+
+2 Ist ein solches Arbeitsverhältnis nicht befristet, so endet es ohne Kündigung am
+
+Ende des Monats, in dem das 70. Altersjahr vollendet wird.
 Art. 9
 
 Unterstützende Massnahmen
@@ -203,13 +329,6 @@ angestellten Personen.
 2 Diese Massnahmen umfassen Leistungen zur sozialen Sicherung, insbesondere die
 
 Unterstützung bei beruflicher Umorientierung oder Leistungen bei vorzeitiger Pensionierung.
-
-3
-
-172.220.115
-
-Bundespersonal
-
 3 Im
 
 Rahmen von Umstrukturierungen können Mitarbeiterinnen und Mitarbeiter
@@ -233,7 +352,7 @@ kommen wird angerechnet.
 6 Werden Mitarbeitende nach Absatz 3 vorzeitig pensioniert, so werden eine Alters-
 
 rente von PUBLICA und eine nicht rückzahlbare Überbrückungsrente gemäss Vorsorgereglement für die Angestellten und die Rentenbeziehenden des Vorsorgewerks
-PUBLICA (Vorsorgereglement PUBLICA)5 ausgerichtet. Diese Altersrente wird
+PUBLICA (Vorsorgereglement PUBLICA)12 ausgerichtet. Diese Altersrente wird
 wie eine Invalidenrente nach Artikel 59 des Vorsorgereglements PUBLICA berechnet.
 7 Die Arbeitgeberin PUBLICA überweist der Pensionskasse des Bundes PUBLICA
 
@@ -245,6 +364,9 @@ Entschädigungsansprüche
 1 Hat PUBLICA das Arbeitsverhältnis gekündigt, ohne dass die betroffene Person
 
 daran ein Verschulden trifft, so erhält diese eine Entschädigung wenn:
+
+12
+
 a.
 
 das Arbeitsverhältnis mindestens 15 Jahre gedauert hat; oder
@@ -253,64 +375,38 @@ b.
 
 die Person das 51. Altersjahr vollendet hat.
 
+In der AS nicht veröffentlicht (siehe BBl 2009 9147). Das Vorsorgereglement kann bei
+PUBLICA bezogen oder im Internet eingesehen werden (www.publica.ch).
+
+5
+
+172.220.115
+
+Bundespersonal
+
 2 Die Auflösung des Arbeitsverhältnisses gilt als verschuldet, wenn:
 
 a.
 
-es durch PUBLICA aus einem Grund nach Artikel 12 Absätze 6 Buchstaben a–d oder 7 BPG aufgelöst wird; oder
+es durch PUBLICA aus einem Grund nach Artikel 10 Absätze 3 Buchstaben a–d oder 4 BPG aufgelöst wird; oder
 
 b.
 
 die Mitarbeiterin oder der Mitarbeiter zumutbare andere Arbeit bei
-PUBLICA oder einem anderen Arbeitgeber nach Artikel 3 BPG ablehnt.
+PUBLICA oder einem anderen Arbeitgeber nach Artikel 3 BPG ablehnt.13
 
 3 Die
 
 Entschädigung nach Absatz 1 kann auch bei Beendigung des Arbeitsverhältnisses im gegenseitigen Einvernehmen ausgerichtet werden.
 
-4 Wird die Kündigung nach Artikel 14 Absatz 1 oder 3 Buchstabe a BPG aufge-
-
-hoben, so erhält die betroffene Person eine Entschädigung, wenn sie aus Gründen,
-die nicht sie zu verantworten hat, nicht bei einem Arbeitgeber nach Artikel 3 des
-BPG weiterbeschäftigt wird.
-
-5
-
-4
-
-In der AS nicht veröffentlicht (siehe BBl 2009 9147). Das Vorsorgereglement kann bei
-PUBLICA bezogen oder im Internet eingesehen werden (www.publica.ch).
-
-172.220.115
-
-PUBLICA-Personalreglement
-
-5 Wird die Kündigung nach Artikel 14 Absatz 3 Buchstabe b BPG aufgehoben, so
-
-erhält die betroffene Person eine Entschädigung, wenn PUBLICA sie nicht mit der
-bisherigen Arbeit weiterbeschäftigen kann.
-6 Keine Entschädigung wird an Personen ausgerichtet, die:
-
-a.
-
-bei einem Arbeitgeber nach Artikel 3 BPG weiterbeschäftigt werden;
-
-b.
-
-eine Invalidenrente der Invaliden-, Unfall- oder Militärversicherung oder
-von PUBLICA beziehen;
-
-c.
-
-eine Altersrente von PUBLICA beziehen.
-
+4 – 6 …14
 7 Personen, die innerhalb eines Jahres nach der Auflösung des Arbeitsverhältnisses
 
 bei einem Arbeitgeber nach Artikel 3 BPG angestellt werden, müssen die Entschädigung entsprechend der in dieses Jahr fallenden Anzahl Anstellungsmonate beim
 neuen Arbeitgeber anteilsmässig zurückerstatten.
 8 Die Absätze 1 und 7 finden keine Anwendung für Angestellte, die der Kaderlohn-
 
-verordnung vom 19. Dezember 20036 unterstehen.
+verordnung vom 19. Dezember 200315 unterstehen.
 Art. 11
 
 Höhe der Entschädigung
@@ -328,10 +424,9 @@ ab dem 26. Dienstjahr
 4 Monatslöhne
 5 Monatslöhne
 
-2 Die Zahl der Dienstjahre entspricht der Anstellungsdauer bei PUBLICA, wobei die
+2 Die Zahl der Dienstjahre entspricht der ununterbrochenen Anstellungsdauer bei
 
-Ausbildungszeit nach der Gesetzgebung über die Berufsbildung und unbezahlte
-Urlaube von mehr als einem Monat nicht mitgezählt werden.
+PUBLICA, wobei die Ausbildungszeit nach der Gesetzgebung über die Berufsbildung und unbezahlte Urlaube von mehr als einem Monat nicht mitgezählt werden.16
 3 Die Höhe der Entschädigung nach Artikel 10 Absatz 1 Buchstabe b beträgt:
 Alter
 
@@ -345,22 +440,36 @@ ab dem 61. Altersjahr
 3 Monatslöhne
 4 Monatslöhne
 
-4 Sind die Voraussetzungen nach Artikel 10 Absatz 1 Buchstaben a und b erfüllt, so
+13
 
-werden die Entschädigungen nach den Absätzen 1 und 3 addiert.
-5 Die Entschädigung nach Artikel 10 Absätze 3, 4 und 5 darf den Lohn für 3 Monate
+14
 
-nicht übersteigen.
+15
+16
 
 6
 
+Fassung gemäss Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
+11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit 1. Okt. 2013
+(AS 2013 3089).
+Aufgehoben durch Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
+11. April 2013, vom BR genehmigt am 13. Sept. 2013 und mit Wirkung seit 1. Okt. 2013
+(AS 2013 3089).
 SR 172.220.12
+Fassung gemäss Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
+11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit 1. Okt. 2013
+(AS 2013 3089).
 
-5
+PUBLICA-Personalreglement
 
 172.220.115
 
-Bundespersonal
+4 Sind die Voraussetzungen nach Artikel 10 Absatz 1 Buchstaben a und b erfüllt, so
+
+werden die Entschädigungen nach den Absätzen 1 und 3 addiert.
+5 Die Entschädigung nach Artikel 10 Absatz 3 darf den Lohn für drei Monate nicht
+
+übersteigen.17
 
 4. Abschnitt: Lohn und Zulagen
 Art. 12
@@ -410,6 +519,18 @@ Kommunikationserfordernisse, Selbständigkeitsgrad, Aufgabenvielfalt, Führungsu
 Betriebsergebnis und das Image des Unternehmens bewertet und einem Lohnband
 zugewiesen.
 
+17
+
+Fassung gemäss Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
+11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit 1. Okt. 2013
+(AS 2013 3089).
+
+7
+
+172.220.115
+
+Bundespersonal
+
 2 Die Zuordnung zum Lohnband erfolgt für die Direktion durch die Kassenkommis-
 
 sion und für die übrigen Mitarbeitenden durch die Direktion.
@@ -424,13 +545,7 @@ Lebenserfahrung. Die Ausbildungszeit wird nicht angerechnet.
 
 2 Bei einem internen Funktionswechsel wird der Erfahrungsanteil neu festgesetzt.
 
-6
-
-PUBLICA-Personalreglement
-
 Art. 15
-
-172.220.115
 
 Variabler Leistungsanteil
 
@@ -479,8 +594,21 @@ Familienzulage
 
 1 PUBLICA richtet den Mitarbeitenden für jedes Kind die Familienzulage nach dem
 
-Familienzulagengesetz vom 24. März 20067 und der Familienzulagenverordnung
-vom 31. Oktober 20078 aus.
+Familienzulagengesetz vom 24. März 200618 und der Familienzulagenverordnung
+vom 31. Oktober 200719 aus.
+
+18
+19
+
+8
+
+SR 836.2
+SR 836.21
+
+PUBLICA-Personalreglement
+
+172.220.115
+
 2 Die Familienzulage und die ergänzenden Leistungen von PUBLICA richten sich
 
 nach Anhang 2.
@@ -492,19 +620,6 @@ Treueprämie
 
 Sie richtet sich nach dem am Tag der Fälligkeit massgebenden Lohn (Art. 13–15)
 und beträgt:
-
-7
-8
-
-SR 836.2
-SR 836.21
-
-7
-
-172.220.115
-
-Bundespersonal
-
 a.
 
 einen Viertel des Monatslohns nach 5 Jahren;
@@ -521,10 +636,9 @@ d.
 
 einen Monatslohn nach 20 sowie jeweils 5 weiteren Jahren.
 
-2 Die Zahl der Dienstjahre entspricht der Anstellungsdauer bei PUBLICA, wobei die
+2 Die Zahl der Dienstjahre entspricht der ununterbrochenen Anstellungsdauer bei
 
-Ausbildungszeit nach der Gesetzgebung über die Berufsbildung und unbezahlte
-Urlaube von mehr als einem Monat nicht mitgezählt werden.
+PUBLICA, wobei die Ausbildungszeit nach der Gesetzgebung über die Berufsbildung und unbezahlte Urlaube von mehr als einem Monat nicht mitgezählt werden.20
 3 Die Mitarbeitenden können die Treueprämie im Einverständnis mit der vorgesetz-
 
 ten Person ganz oder teilweise, jedoch nur wochenweise, als bezahlten Urlaub
@@ -553,6 +667,19 @@ Lohnfortzahlung bei Krankheit oder Unfall
 oder Unfall arbeitsunfähig und hat das Arbeitsverhältnis mehr als drei Monate
 gedauert oder wurde es für mehr als drei Monate eingegangen, so besteht bis zur
 Wiedererlangung der Arbeitsfähigkeit während 12 Monaten Anspruch auf Fortzahlung des bisherigen Lohnes und der Familienzulage (Lohnfortzahlung).
+
+20
+
+Fassung gemäss Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
+11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit 1. Okt. 2013
+(AS 2013 3089).
+
+9
+
+172.220.115
+
+Bundespersonal
+
 2 Die Lohnfortzahlung kann bis zum Abschluss der medizinischen Abklärungen oder
 
 bis zur Ausrichtung einer Rente, längstens aber um weitere 12 Monate, weitergeführt werden.
@@ -567,14 +694,7 @@ die geltend gemachte Arbeitsunfähigkeit keine Lohnfortzahlung geleistet.
 5 Leistungen von obligatorischen Versicherungen werden an die Lohnfortzahlung
 
 angerechnet.
-
-8
-
-PUBLICA-Personalreglement
-
 Art. 21
-
-172.220.115
 
 Lohnfortzahlung bei Erfüllung gesetzlicher Pflichten oder
 Ausübung eines öffentlichen Amtes
@@ -620,7 +740,13 @@ noch nicht erreicht hat.
 5 Die Familienzulage wird ungekürzt ausgerichtet.
 6 Die Lohnfortzahlung endet in jedem Fall mit dem Ende des Arbeitsverhältnisses.
 
+10
+
+PUBLICA-Personalreglement
+
 Art. 23
+
+172.220.115
 
 Lohnfortzahlung bei Mutterschaft und Adoption
 
@@ -635,18 +761,8 @@ die Arbeit aussetzen.
 3 Endet der Lohnanspruch nach Absatz 1 vor Ablauf des Anspruchs auf Mutter-
 
 schaftsentschädigung nach den Artikeln 16b–16h des Erwerbsersatzgesetzes vom
-25. September 19529, weil diese Entschädigung aufgeschoben wurde, so wird der
+25. September 195221, weil diese Entschädigung aufgeschoben wurde, so wird der
 Mitarbeiterin zwischen dem Ende des Lohnanspruchs und dem Ablauf des Anspruchs auf Mutterschaftsentschädigung nur diese ausbezahlt.
-9
-
-SR 834.1
-
-9
-
-172.220.115
-
-Bundespersonal
-
 4 Bei Aufnahme von Kleinkindern zwecks späterer Adoption können Mitarbeiterin-
 
 nen und Mitarbeiter, die das erste Dienstjahr vollendet haben, die Arbeit während
@@ -672,7 +788,7 @@ Versicherung
 1 Die Mitarbeiterinnen und Mitarbeiter von PUBLICA werden nach den Bestim-
 
 mungen über die berufliche Vorsorge des BPG und des PUBLICA-Gesetzes vom
-20. Dezember 200610 bei PUBLICA versichert.
+20. Dezember 200622 bei PUBLICA versichert.
 2 Der Lohn nach den Artikeln 12–17 gilt als massgebender Lohn und wird bei
 
 PUBLICA im Rahmen der reglementarischen Bestimmungen versichert.
@@ -684,6 +800,18 @@ unangemessen gering erscheint. Zuständig für den Entscheid ist die Kassenkommi
 
 als zwei Monaten, so vereinbaren die Mitarbeiterin oder der Mitarbeiter und die
 direkt vorgesetzte Person zusammen mit dem Bereich HR, ob und in welchem
+21
+22
+
+SR 834.1
+SR 172.222.1
+
+11
+
+172.220.115
+
+Bundespersonal
+
 Umfang die Versicherung ab dem dritten Urlaubsmonat weiter bestehen bleiben soll
 sowie die Finanzierung der Beiträge.
 5 Reduziert eine Mitarbeiterin oder ein Mitarbeiter nach Vollendung des 60. und vor
@@ -692,22 +820,9 @@ Vollendung des 65. Altersjahres den Beschäftigungsgrad und soll die Versicherun
 in vollem Umfang aufrechterhalten bleiben, so vereinbaren die Mitarbeiterin oder
 der Mitarbeiter und die direkt vorgesetzte Person zusammen mit dem Bereich HR
 die Finanzierung der Beiträge.
-6 Im Übrigen gelten die Bestimmungen des Vorsorgereglements PUBLICA11.
-
-10
-11
-
-10
-
-SR 172.222.1
-In der AS nicht veröffentlicht (siehe BBl 2009 9147). Das Vorsorgereglement kann bei
-PUBLICA bezogen oder im Internet eingesehen werden (www.publica.ch).
-
-PUBLICA-Personalreglement
+6 Im Übrigen gelten die Bestimmungen des Vorsorgereglements PUBLICA23.
 
 Art. 26
-
-172.220.115
 
 Überbrückungsrente
 
@@ -720,10 +835,9 @@ mindestens fünf Jahre gedauert hat.
 3 Hat das Arbeitsverhältnis vor dem Altersrücktritt weniger als fünf Jahre gedauert,
 
 so beteiligt sich PUBLICA als Arbeitgeberin mit 25 Prozent an den Kosten.
-4 Die Zahl der Dienstjahre entspricht der Anstellungsdauer bei PUBLICA, wobei die
+4 Die Zahl der Dienstjahre entspricht der ununterbrochenen Anstellungsdauer bei
 
-Ausbildungszeit nach der Gesetzgebung über die Berufsbildung sowie unbezahlte
-Urlaube von mehr als einem Monat nicht mitgezählt werden.
+PUBLICA, wobei die Ausbildungszeit nach der Gesetzgebung über die Berufsbildung sowie unbezahlte Urlaube von mehr als einem Monat nicht mitgezählt werden.24
 
 7. Abschnitt: Weitere Leistungen der Arbeitgeberin
 Art. 27
@@ -745,6 +859,22 @@ das Wahlpaket: Aus dem Wahlpaket können die Mitarbeitenden ein wertmässig defi
 2 Für die Vergünstigungen stehen insgesamt höchstens 2,5 Prozent des Personal-
 
 budgets zur Verfügung.
+
+23
+24
+
+12
+
+In der AS nicht veröffentlicht (siehe BBl 2009 9147). Das Vorsorgereglement kann bei
+PUBLICA bezogen oder im Internet eingesehen werden (www.publica.ch).
+Fassung gemäss Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
+11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit 1. Okt. 2013
+(AS 2013 3089).
+
+PUBLICA-Personalreglement
+
+172.220.115
+
 3 Die Direktion bestimmt jährlich den Umfang und die Art der Vergünstigungen
 
 unter Berücksichtigung der finanziellen Lage von PUBLICA.
@@ -767,13 +897,7 @@ die im Zusammenhang mit der betrieblichen Tätigkeit von PUBLICA stehen.
 2 Die Verwirklichung von Verbesserungen kann mit einer Naturalprämie gemäss
 
 Qualitätsmanagementsystem (QMS) belohnt werden.
-
-11
-
-172.220.115
 Art. 30
-
-Bundespersonal
 
 Spontanprämien
 
@@ -807,6 +931,13 @@ Arbeitsfreie Tage und Feiertage
 2 Als Feiertage gelten: Neujahr, Berchtoldstag, Karfreitag, Ostermontag, Auffahrt,
 
 Pfingstmontag, Bundesfeiertag, Heiligabend, Weihnachten, Stephanstag und Silvester.
+
+13
+
+172.220.115
+
+Bundespersonal
+
 3 Feiertage, die in eine Abwesenheit wegen Krankheit, Unfalls oder obligatorischen
 
 Dienstes fallen, gelten als bezogen.
@@ -823,14 +954,7 @@ Anspruch auf sechs Wochen Ferien haben Mitarbeitende vom Beginn des Kalenderjahr
 3 Die Mitarbeitenden legen die Ferien nach Rücksprache mit der direkt vorgesetzten
 
 Person und unter Berücksichtigung der betrieblichen Interessen fest.
-
-12
-
-PUBLICA-Personalreglement
-
 Art. 35
-
-172.220.115
 
 Ferienkürzung
 
@@ -872,7 +996,14 @@ arbeitenden zur Kenntnis gebracht.
 5 Die Mitarbeitenden oder die Personalverbände (Art. 57), die sie vertreten, werden
 
 vor der Einführung oder der Änderung einer Datensammlung angehört.
+
+14
+
+PUBLICA-Personalreglement
+
 Art. 37
+
+172.220.115
 
 Auskunftsrecht und Datenberichtigung
 
@@ -890,13 +1021,7 @@ umgehend berichtigen oder vernichten.
 4 Die Bestimmungen der Datenschutzgesetzgebung über das Auskunftsrecht bleiben
 
 vorbehalten.
-
-13
-
-172.220.115
 Art. 38
-
-Bundespersonal
 
 Veröffentlichung und Weitergabe von Daten
 
@@ -936,9 +1061,13 @@ zung der Fähigkeiten sowie des beruflichen und persönlichen Potenzials der Mit
 
 sowie über die Verwendung der Ergebnisse und den Personenkreis, der von den
 Testresultaten in Kenntnis gesetzt wird.
-5 Für die Aufbewahrung der Daten gelten folgende Fristen:
+15
 
-14
+172.220.115
+
+Bundespersonal
+
+5 Für die Aufbewahrung der Daten gelten folgende Fristen:
 
 a.
 
@@ -957,24 +1086,20 @@ d.
 
 für die Ergebnisse von Persönlichkeits- oder Abklärungstests zur Potenzialerfassung: fünf Jahre nach dem Test.
 
-PUBLICA-Personalreglement
-
-172.220.115
-
 6 Nach Ablauf der Aufbewahrungsfrist ist nach Artikel 21 des Datenschutzgesetzes
 
-vom 19. Juni 199212 (DSG) zu verfahren.
+vom 19. Juni 199225 (DSG) zu verfahren.
 7 Daten
 
 von nicht berücksichtigten Stellenbewerberinnen und Stellenbewerbern
 werden mit Ausnahme des Bewerbungsschreibens ohne anderslautende Vereinbarung innerhalb von drei Monaten nach Beendigung des Bewerbungsverfahrens
 zurückgesandt; vorbehalten bleiben anderslautende Vereinbarungen mit Stellenbewerberinnen und Stellenbewerbern. Sie können länger aufbewahrt werden, wenn sie
-für die Behandlung von Beschwerden nach Artikel 13 Absatz 2 des Gleichstellungsgesetzes vom 24. März 199513 benötigt werden.
+für die Behandlung von Beschwerden nach Artikel 13 Absatz 2 des Gleichstellungsgesetzes vom 24. März 199526 benötigt werden.
 Art. 40
 
 Datenzugriff im Abrufverfahren
 
-Mit Ausnahme von besonders schützenswerten Personendaten im Sinne von Artikel 3 Buchstabe c DSG14 und von Persönlichkeitsprofilen nach Artikel 3 Buchstabe d DSG kann der Datenzugriff im Abrufverfahren vorgesehen werden für:
+Mit Ausnahme von besonders schützenswerten Personendaten im Sinne von Artikel 3 Buchstabe c DSG27 und von Persönlichkeitsprofilen nach Artikel 3 Buchstabe d DSG kann der Datenzugriff im Abrufverfahren vorgesehen werden für:
 a.
 
 die Zentrale Ausgleichsstelle der Alters- und Hinterlassenenversicherung
@@ -997,18 +1122,31 @@ Datensicherheit
 
 führt ein eigenes Personalinformationssystem, das Daten über die
 Angestellten und ehemaligen Angestellten von PUBLICA enthält. Gestützt auf
-Artikel 16 der Verordnung vom 14. Juni 199315 zum Bundesgesetz über den Datenschutz hat PUBLICA diese Datensammlung dem eidgenössischen Datenschutz- und
+Artikel 16 der Verordnung vom 14. Juni 199328 zum Bundesgesetz über den Daten-
+
+25
+26
+27
+28
+
+16
+
+SR 235.1
+SR 151.1
+SR 235.1
+SR 235.11
+
+PUBLICA-Personalreglement
+
+172.220.115
+
+schutz hat PUBLICA diese Datensammlung dem eidgenössischen Datenschutz- und
 Öffentlichkeitsbeauftragten gemeldet.
 Art. 42
 
 Personalinformationssystem
 
 1 Das Personalinformationssystem dient folgenden Zwecken:
-
-12
-13
-14
-15
 
 a.
 
@@ -1024,17 +1162,8 @@ c.
 
 die Verwaltung der Personaldaten in das Finanz- und Rechnungswesen zu
 integrieren;
-SR 235.1
-SR 151.1
-SR 235.1
-SR 235.11
 
-15
-
-172.220.115
 d.
-
-Bundespersonal
 
 im Einvernehmen mit den Mitarbeitenden Daten zu verwalten, die für die
 Managemententwicklung relevant sind.
@@ -1087,6 +1216,12 @@ geschlossenes System sein; es darf an kein anderes elektronisches Datenverarbeit
 
 trauensärztin oder der Vertrauensarzt von PUBLICA der Auffassung, der Inhalt der
 medizinischen Akten könnte der Mitarbeiterin oder dem Mitarbeiter schaden, so
+17
+
+172.220.115
+
+Bundespersonal
+
 können die darin enthaltenen Daten der Vertrauensärztin oder dem Vertrauensarzt
 mitgeteilt werden, die oder der von der Mitarbeiterin oder vom Mitarbeiter bezeichnet wurde.
 4 Der Bereich HR gibt nur die Beurteilung der Vertrauensärztin oder des Vertrau-
@@ -1095,12 +1230,6 @@ ensarztes von PUBLICA weiter. Der Inhalt der medizinischen Akten wird dem
 Bereich HR oder Dritten nur dann weitergegeben, wenn die betroffene Person ihre
 schriftliche Einwilligung erteilt hat. Die Direktion kann die Ermächtigung zur Weitergabe von Gesundheitsdaten erteilen, wenn keine Zustimmung der betroffenen
 Person vorliegt (Art. 28 Abs. 3 und 4 BPG).
-
-16
-
-PUBLICA-Personalreglement
-
-172.220.115
 
 10. Abschnitt: Allgemeine Pflichten
 Art. 44
@@ -1141,7 +1270,14 @@ Wochen ein neues Arztzeugnis einzureichen.
 3 Das Vorliegen des Arztzeugnisses sowie die Befolgung der ärztlichen Anordnun-
 
 gen sind Voraussetzung für die Lohnfortzahlung nach Artikel 20.
+
+18
+
+PUBLICA-Personalreglement
+
 Art. 47
+
+172.220.115
 
 Nebenbeschäftigung
 
@@ -1164,12 +1300,6 @@ aufgrund der Art der Tätigkeit die Gefahr eines Konfliktes mit den dienstlichen
 
 die Bewilligung verweigert. Interessenkonflikte können insbesondere bei folgenden
 Tätigkeiten bestehen:
-17
-
-172.220.115
-
-Bundespersonal
-
 a.
 
 Beratung oder Vertretung von Dritten in Angelegenheiten, die zu den Aufgaben von PUBLICA gehören;
@@ -1207,7 +1337,21 @@ beitsverhältnisses mit PUBLICA zugunsten Dritter ausüben, an PUBLICA abzuliefe
 
 Interesse, so können die Mitarbeitenden von der Ablieferungspflicht ganz oder
 teilweise befreit werden.
+6 Im Übrigen gelten die Bestimmungen des von der Kassenkommission erlassenen
+
+Compliance-Reglements.29
+29
+
+Eingefügt durch Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
+11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit 1. Okt. 2013
+(AS 2013 3089).
+
+19
+
+172.220.115
 Art. 49
+
+Bundespersonal
 
 Eigengeschäfte
 
@@ -1220,25 +1364,12 @@ Die Mitarbeitenden unterstehen dem Berufs-, Geschäfts- und Amtsgeheimnis. Sie
 sind verpflichtet, über alles, was sie bei der Ausübung ihrer Tätigkeit erfahren,
 Stillschweigen zu bewahren. Diese Verpflichtung besteht auch nach Auflösung des
 Arbeitsverhältnisses weiter.
-Art. 50a16
+Art. 50a30
 
 Unabhängigkeit
 
 Mitarbeitende treten in den Ausstand, wenn sie einen Entscheid zu treffen oder als
 Entscheidträger oder Entscheidträgerin bei einem Entscheid mitzuwirken haben, der:
-
-16
-
-18
-
-Eingefügt durch Ziff. I des Reglements der Kassenkommission PUBLICA vom
-26. Aug. 2010, vom Bundesrat genehmigt am 24. Nov. 2010 und in Kraft seit 1. Jan. 2011
-(AS 2010 5987).
-
-PUBLICA-Personalreglement
-
-172.220.115
-
 a.
 
 die Rechtsstellung eines Arbeitgebers betrifft, wenn sie vom betreffenden
@@ -1266,6 +1397,10 @@ ihrer Funktion gemacht haben und die sich auf ihre dienstlichen Aufgaben beziehe
 nur mit schriftlicher Ermächtigung äussern.
 2 Zuständig für die Ermächtigung ist:
 
+30
+
+20
+
 a.
 
 die Kassenkommission für die Mitglieder der Direktion;
@@ -1273,6 +1408,14 @@ die Kassenkommission für die Mitglieder der Direktion;
 b.
 
 die Direktion für die übrigen Mitarbeitenden.
+
+Eingefügt durch Ziff. I des Reglements der Kassenkommission PUBLICA vom
+26. Aug. 2010, vom Bundesrat genehmigt am 24. Nov. 2010 und in Kraft seit 1. Jan. 2011
+(AS 2010 5987).
+
+PUBLICA-Personalreglement
+
+172.220.115
 
 11. Abschnitt: Verantwortlichkeit der Mitarbeitenden
 Art. 53
@@ -1285,17 +1428,18 @@ nach Artikel 7 zuständige Stelle ein Disziplinarverfahren. Sie bezeichnet die P
 die sie mit der Untersuchung beauftragt. Sie kann auch Personen ausserhalb von
 PUBLICA mit der Untersuchung beauftragen.
 2 Eine Beendigung des Arbeitsverhältnisses beendet auch das Disziplinarverfahren.
-3 Sofern kein Kündigungsgrund nach Artikel 12 BPG vorliegt, kann die zuständige
+3 Sofern kein Kündigungsgrund nach Artikel 10 BPG vorliegt, kann die zuständige
 
 Stelle gestützt auf das Ergebnis der Untersuchung folgende Disziplinarmassnahmen
 treffen:
 a.
 
-bei fahrlässig begangenen Pflichtverletzungen: Verwarnung oder Verweis;
+bei fahrlässig begangenen Pflichtverletzungen: Verwarnung;
 
 b.
 
-bei vorsätzlich oder grobfahrlässig begangenen Pflichtverletzungen: zusätzlich zu den Massnahmen nach Buchstabe a eine Lohnkürzung bis zu 10 Prozent während längstens eines Jahres.
+bei vorsätzlich oder grobfahrlässig begangenen Pflichtverletzungen: zusätzlich zur Verwarnung nach Buchstabe a eine Lohnkürzung bis zu 10 Prozent
+während längstens eines Jahres.31
 
 4 Führt der gleiche Sachverhalt auch zu einem Strafverfahren (Art. 55), so kann das
 
@@ -1304,13 +1448,6 @@ Disziplinarverfahren bis zur Beendigung des Strafverfahrens sistiert werden.
 
 Pflichten, spätestens jedoch drei Jahre nach der letzten Pflichtverletzung, können
 keine Massnahmen mehr angeordnet werden. Die Verjährung ruht, solange wegen
-
-19
-
-172.220.115
-
-Bundespersonal
-
 des gleichen Sachverhalts ein Strafverfahren durchgeführt wird oder solange über
 Rechtsmittel im Straf- oder Disziplinarverfahren noch nicht entschieden ist.
 6 Die Haftung für Schaden und die strafrechtliche Verantwortlichkeit werden durch
@@ -1321,8 +1458,8 @@ Art. 54
 Vermögensrechtliche Verantwortlichkeit
 
 Die vermögensrechtliche Haftung von PUBLICA und ihren Mitarbeitenden für
-Schäden richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 195817 und
-nach Artikel 52 des Bundesgesetzes vom 25. Juni 198218 über die berufliche Alters-,
+Schäden richtet sich nach dem Verantwortlichkeitsgesetz vom 14. März 195832 und
+nach Artikel 52 des Bundesgesetzes vom 25. Juni 198233 über die berufliche Alters-,
 Hinterlassenen- und Invalidenvorsorge.
 Art. 55
 
@@ -1331,6 +1468,23 @@ Strafrechtliche Verantwortlichkeit
 Kommt bei einer Verletzung der arbeitsrechtlichen Pflichten zugleich der Tatbestand
 einer strafbaren Handlung nach eidgenössischem oder kantonalem Strafrecht in
 Betracht, so überweist die nach Artikel 7 zuständige Stelle die Akten mit den Einvernahmeprotokollen der Bundesanwaltschaft.
+
+31
+
+32
+33
+
+Fassung gemäss Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
+11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit 1. Okt. 2013
+(AS 2013 3089).
+SR 170.32
+SR 831.40
+
+21
+
+172.220.115
+
+Bundespersonal
 
 12. Abschnitt: Mitwirkung und Sozialpartnerschaft
 Art. 56
@@ -1363,19 +1517,7 @@ Anregungen zu Gesundheits- und Ausbildungsfragen.
 
 5 Sie wirkt bei der Überarbeitung des PUBLICA-Leitbildes mit.
 
-17
-18
-
-20
-
-SR 170.32
-SR 831.40
-
-PUBLICA-Personalreglement
-
 Art. 57
-
-172.220.115
 
 Verbände des Bundespersonals
 
@@ -1393,18 +1535,35 @@ Rechtsschutz und Verfahren
 
 1 Arbeitsrechtliche
 
-Verfügungen von PUBLICA unterliegen der Beschwerde an
-die nach Artikel 11 Absatz 2 Buchstabe h des PUBLICA-Gesetzes vom 20. Dezember 200619 von der Kassenkommission bestimmte interne Beschwerdeinstanz.
+Verfügungen von PUBLICA können mit Beschwerde beim
+Bundesverwaltungsgericht angefochten werden.34
 
-2 Die Beschwerdeentscheide der internen Beschwerdeinstanz können mit Beschwer-
+2 …35
 
-de beim Bundesverwaltungsgericht angefochten werden.
 Art. 59
 
 Verjährung
 
 Die Verjährung für Forderungen aus dem Arbeitsvertrag tritt unabhängig vom
 Zeitpunkt der Beendigung des Arbeitsverhältnisses ein:
+
+34
+
+35
+
+22
+
+Fassung gemäss Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
+11. April 2013, vom BR genehmigt am 13. Sept. 2013 und in Kraft seit 1. Okt. 2013
+(AS 2013 3089).
+Aufgehoben durch Ziff. I des Beschlusses der Kassenkommission PUBLICA vom
+11. April 2013, vom BR genehmigt am 13. Sept. 2013 und mit Wirkung seit 1. Okt. 2013
+(AS 2013 3089).
+
+PUBLICA-Personalreglement
+
+172.220.115
+
 a.
 
 nach Ablauf von fünf Jahren seit der Fälligkeit eines Anspruchs;
@@ -1429,8 +1588,6 @@ der oberen Bandbreite nach Anhang 1 liegt, haben während eines Jahres Anspruch
 auf den bisherigen Lohn.
 3 Die Direktion kann diese Frist verlängern:
 
-19
-
 a.
 
 für Personen, die ein bestimmtes Alter erreicht haben;
@@ -1438,14 +1595,6 @@ für Personen, die ein bestimmtes Alter erreicht haben;
 b.
 
 um Härtefälle zu vermeiden.
-
-SR 172.222.1
-
-21
-
-172.220.115
-
-Bundespersonal
 
 4 Die nach bisherigem Recht entstandenen Saldi an Ferien-, Bandbreiten- und Aus-
 
@@ -1458,14 +1607,15 @@ Inkrafttreten
 
 Dieses Reglement tritt am 1. Januar 2010 in Kraft.
 
-22
+23
 
 172.220.115
 
-PUBLICA-Personalreglement
+Bundespersonal
 
 Anhang 1
 (Art. 12 Abs. 3)
+
 Lohntabelle (Stand 1. 1. 2010)
 Lohnband
 
@@ -1575,14 +1725,15 @@ Obere Bandbreite
 292 375
 330 000
 
-23
+24
 
 172.220.115
 
-Bundespersonal
+PUBLICA-Personalreglement
 
 Anhang 2
 (Art. 18 Abs. 2)
+
 Familienzulage (Stand 1. 1. 2009)
 Im Jahr
 
@@ -1601,14 +1752,15 @@ Für jedes zulagenberechtigte Kind, welches das
 
 360
 
-24
+25
 
 172.220.115
 
-PUBLICA-Personalreglement
+Bundespersonal
 
 Anhang 3
 (Art. 26 Abs. 2)
+
 Beteiligung von PUBLICA an der Überbrückungsrente
 Alter
 bei Rücktritt
@@ -1655,10 +1807,4 @@ Lohnbänder
 50 %
 50 %
 
-25
-
-172.220.115
-
 26
-
-Bundespersonal
