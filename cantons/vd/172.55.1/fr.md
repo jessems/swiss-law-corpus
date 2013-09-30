@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2011-04-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/1d36f244-0471-4721-9865-dc10e3c64106/html"
+version: "2013-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/ecd96724-f66c-4214-a5bb-6cb1e67db42f/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "portal-html"
 ---
@@ -33,7 +33,7 @@ arrête
 
 | 1. | Duplicata d'un livret de service |  |  | Fr. 50.- |  | à | Fr. 100.- |  |
 |---|---|---|---|---|---|---|---|---|
-| 1a | Deuxième sommation ensuite de non-paiement de la taxe d'exemption de l'obligation de servir |  |  |  |  |  | Fr. 50.- |  |
+| 1a | ... |  |  |  |  |  |  |  |
 | 2. | Permis d'achat de matières explosibles |  |  |  |  |  |  |  |
 |  | a) | jusqu'à 25 kg |  | Fr. 10.- |  | à | Fr. 80.- |  |
 |  | b) | plus de 25 kg: |  |  |  |  |  |  |
