@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "921.1"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Landwirtschaft, die landwirtschaftliche Pacht und das bäuerliche Bodenrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/110572/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/110585/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20649"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Einführungsgesetz zu den Bundesgesetzen über die
 Landwirtschaft, die landwirtschaftliche Pacht und das
 bäuerliche Bodenrecht
 (EG Landwirtschaft)
-Vom 29. Juni 2000 (Stand 1. Januar 2011)
+Vom 29. Juni 2000 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf Art. 178 des Bundesgesetzes über die Landwirtschaft (LwG)
@@ -85,7 +85,8 @@ soweit nicht eine andere Behörde bestimmt ist.
 4
 Die Gemeinden unterstützen den Kanton bei der Durchführung von agrarpolitischen Massnahmen, namentlich bei der Erhebung von Daten und bei
 Kontrollen. Der Gemeinderat bezeichnet eine sachverständige Person für
-landwirtschaftliche Belange. Ihre Entschädigung geht zu Lasten der Gemeinde.
+landwirtschaftliche Belange. Ihre Entschädigung geht zu Lasten der
+Gemeinde.
 
 2. Produktion, Qualität, Absatz und Versicherung
 § 3
@@ -145,8 +146,9 @@ Er kann weitere Massnahmen und Projekte im Bereich der Absatzförderung unterst�
 Versicherbare und nicht versicherbare Kultur- und
 Elementarschäden
 1
-Der Kanton leistet an die Prämien für die Versicherung landwirtschaftlicher Kulturen gegen Hagelschlag einen Beitrag von 25 Prozent der Prämiensumme. Der Beitrag wird nur geleistet, wenn die Versicherung einem
-zum Geschäftsbetrieb in der Schweiz zugelassenen Versicherungsunternehmen angeschlossen ist.
+Der Kanton leistet an die Prämien für die Versicherung landwirtschaftlicher Kulturen gegen Hagelschlag einen Beitrag von 25 Prozent der Prämiensumme. Der Beitrag wird nur geleistet, wenn die Versicherung einem zum
+Geschäftsbetrieb in der Schweiz zugelassenen Versicherungsunternehmen
+angeschlossen ist.
 2
 Der Kanton kann in Härtefällen für nicht versicherbare Kultur- und Elementarschäden Beiträge in der Höhe von maximal 50 000 Franken pro Ereignis innerhalb eines jährlichen Gesamtkostendachs von 500 000 Franken
 leisten.
@@ -194,8 +196,9 @@ Gemeinschaftliche Unternehmen
 1
 Grundeigentümerinnen und Grundeigentümer, die an einem Bodenverbesserungsunternehmen nach Art. 703 ZGB1) beteiligt sind, bilden eine öffentlich-rechtliche Bodenverbesserungsgenossenschaft.
 2
-Das Verfahren für die Durchführung von Bodenverbesserungsunternehmen richtet sich sinngemäss nach den Art. 100 und 101 LwG2) sowie nach
-den einschlägigen Bestimmungen des Planungs- und Baugesetzes3).
+Das Verfahren für die Durchführung von Bodenverbesserungsunternehmen
+richtet sich sinngemäss nach den Art. 100 und 101 LwG2) sowie nach den
+einschlägigen Bestimmungen des Planungs- und Baugesetzes3).
 3
 Die Verteilung der Kosten erfolgt nach der Grösse des Nutzens, welcher
 der pflichtigen Liegenschaft aus dem Unternehmen entsteht, und dem Wert
@@ -209,8 +212,8 @@ Baugesetz4) zu publizieren.
 § 15
 Verfahrensbestimmungen, Auflagen und Bedingungen
 1
-Verfahrensbestimmungen, Auflagen und Bedingungen des Bundes im
-Zusammenhang mit der Gewährung von Investitionshilfen gelten sinngemäss auch für kantonale Leistungen.
+Verfahrensbestimmungen, Auflagen und Bedingungen des Bundes im Zusammenhang mit der Gewährung von Investitionshilfen gelten sinngemäss
+auch für kantonale Leistungen.
 
 1)
 2)
@@ -292,7 +295,7 @@ Der Normalarbeitsvertrag umfasst Bestimmungen über das Arbeitsverhältnis der l
 Vorpachtrecht
 1
 Wird ein Gewerbe verpachtet, das ganz oder zum wertvolleren Teil im
-Kanton liegt, haben die Nachkommen der Eigentümerin bzw. des Eigentümers das Vorpachtrecht im Sinne des LPG 1), wenn sie das Gewerbe selber
+Kanton liegt, haben die Nachkommen der Eigentümerin bzw. des Eigentümers das Vorpachtrecht im Sinne des LPG1), wenn sie das Gewerbe selber
 bewirtschaften wollen und für die Bewirtschaftung geeignet sind.
 § 23
 Meldepflicht
@@ -363,8 +366,9 @@ Kantonale Vorkaufsrechte
 1
 Es werden folgende, in dieser Reihenfolge prioritäre, kantonale Vorkaufsrechte vorgesehen:
 a) an Nutzungs- und Anteilsrechten an einer Allmend, Alp oder Weide
-für Körperschaften wie Allmend- und Alpgenossenschaften, die Eigentümerinnen und Eigentümer dieser Allmend, Alp oder Weide sind
-(Art. 56 Abs.1 Bst. c BGBB1));
+für Körperschaften wie Allmend- und Alpgenossenschaften, die
+Eigentümerinnen und Eigentümer dieser Allmend, Alp oder Weide
+sind (Art. 56 Abs.1 Bst. c BGBB1));
 b) an landwirtschaftlichen Grundstücken für Körperschaften, die zum
 Zweck von Bodenverbesserungen gegründet worden sind, sofern das
 Grundstück in ihrem Einzugsgebiet liegt und der Erwerb dem Zweck
@@ -411,7 +415,9 @@ Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz. *
 § 32
 Strafbestimmungen
 1
-Die Übertretung der Vorschriften wird gemäss § 8 des Polizeistrafgesetzes1) geahndet, sofern nicht bundesrechtliche Strafbestimmungen zur Anwendung gelangen.
+Die Übertretung der Vorschriften wird gemäss Übertretungsstrafgesetz 1)
+geahndet, sofern nicht bundesrechtliche Strafbestimmungen zur Anwendung
+gelangen. *
 
 10. Schlussbestimmungen
 § 33
@@ -445,7 +451,7 @@ landwirtschaftlichen Bauten (Meliorationsgesetz) vom 27. Oktober
 
 10
 
-BGS 311.1
+BGS 312.1
 GS 24, 329
 GS 20, 41
 GS 13, 85
@@ -503,6 +509,7 @@ Beschluss
 26.08.2010
 26.08.2010
 26.08.2010
+23.05.2013
 
 12
 
@@ -517,6 +524,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.10.2013
 
 Element
 Erlass
@@ -529,6 +537,7 @@ Erlass
 § 2 Abs. 1, f)
 § 28
 § 30
+§ 32 Abs. 1
 
 Änderung
 Erstfassung
@@ -541,6 +550,7 @@ geändert
 aufgehoben
 totalrevidiert
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 26, 709
@@ -553,6 +563,7 @@ GS 29, 933
 GS 30, 619
 GS 30, 619
 GS 30, 619
+GS 2013/052
 
 921.1
 
@@ -568,6 +579,7 @@ Erlass
 § 30
 § 31 Abs. 2
 § 31 Abs. 3
+§ 32 Abs. 1
 
 Beschluss
 29.06.2000
@@ -580,6 +592,7 @@ Beschluss
 26.08.2010
 28.08.2008
 28.08.2008
+23.05.2013
 
 Inkrafttreten
 01.01.2001
@@ -592,6 +605,7 @@ Inkrafttreten
 01.01.2011
 01.01.2009
 01.01.2009
+01.10.2013
 
 Änderung
 Erstfassung
@@ -602,6 +616,7 @@ Titel geändert
 geändert
 totalrevidiert
 aufgehoben
+geändert
 geändert
 geändert
 
@@ -616,5 +631,6 @@ GS 30, 619
 GS 30, 619
 GS 29, 933
 GS 29, 933
+GS 2013/052
 
 13
