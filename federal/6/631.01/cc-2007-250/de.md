@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/250"
 title: "Zollverordnung vom 1. November 2006 (ZV)"
 short: "ZV"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20130101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20130101-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Zollverordnung
 631.01
 
 (ZV)
-vom 1. November 2006 (Stand am 1. Januar 2013)
+vom 1. November 2006 (Stand am 1. Oktober 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf das Zollgesetz vom 18. März 20051 (ZG)
@@ -3700,8 +3700,6 @@ Transitverfahren
 Im Linienluftverkehr kann die Anmeldung zum Transitverfahren im Zollgebiet auf
 Grund des Manifests nach Artikel 111 des Übereinkommens vom 20. Mai 198762
 über ein gemeinsames Versandverfahren erfolgen.
-
-…
 Art. 145–15063
 
 61
@@ -6067,7 +6065,9 @@ Kraft.111
 SR 910.1
 Fassung gemäss Ziff. I der V vom 27. Juni 2012, in Kraft seit 1. Aug. 2012
 (AS 2012 3837).
-110 SR 783.0
+110 [AS 1997 2452, 2000 2355 Anhang Ziff. 23, 2003 4297, 2006 2197 Anhang Ziff. 85,
+2007 5645. AS 2012 4993 Anhang Ziff. I]. Siehe heute: das Postgesetz vom
+17. Dez. 2010 (SR 783.1).
 111 Am 1. Mai 2007.
 
 83
@@ -6153,7 +6153,7 @@ dazugehörigen Munition
 
 Zollordnung im Allgemeinen
 
-Anhang 2
+Anhang 2112
 (Art. 182 Abs. 2)
 
 Sensible Waren
@@ -6161,36 +6161,38 @@ Als sensible Waren gelten:
 
 112
 113
-
 114
 115
 116
 117
 118
+119
 
 86
 
 1.
 
-Waren, unabhängig von der Menge, mit erhöhtem Betrugsrisiko nach Anhang I des Übereinkommens vom 20. Mai 1987112 über ein gemeinsames
+Waren, unabhängig von der Menge, mit erhöhtem Betrugsrisiko nach Anhang I des Übereinkommens vom 20. Mai 1987113 über ein gemeinsames
 Versandverfahren
 
 2.
 
-Tiere, Pflanzen und Waren nach Artikel 1 Absätze 1 und 2 der Artenschutzverordnung vom 19. August 1981113
+Tiere und Pflanzen, Teile solcher Tiere und Pflanzen sowie Erzeugnisse, die
+daraus hergestellt sind, nach Artikel 1 der Verordnung vom 4. September
+2013114 über den Verkehr mit Tieren und Pflanzen geschützter Arten
 
 3.
 
-Kriegsmaterial nach Artikel 5 des Kriegsmaterialgesetzes vom 13. Dezember 1996114
+Kriegsmaterial nach Artikel 5 des Kriegsmaterialgesetzes vom 13. Dezember 1996115
 
 4.
 
 Waffen, Waffenzubehör und Munition nach Artikel 4 des Waffengesetzes
-vom 20. Juni 1997115
+vom 20. Juni 1997116
 
 5.
 
-folgende Waren im Sinne des ZTG116:
+folgende Waren im Sinne des ZTG117:
 – Banknoten und Wertpapiere der Tarifnummer 4907
 – Münzen der Tarifnummer 7118
 – Perlen, Diamanten, Edelsteine, Schmucksteine, Edelmetalle und Edelmetallplattierungen sowie Waren daraus (ex Zolltarifkapitel 71)
@@ -6206,17 +6208,16 @@ Zur Ausfuhr veranlagte Waren nach Artikel 65 Absatz 2 ZG
 7.
 
 Nukleare Güter und radioaktive Abfälle nach Artikel 3 Buchstaben h und i
-des Kernenergiegesetzes vom 21. März 2003117
+des Kernenergiegesetzes vom 21. März 2003118
 
 8.
 
-Betäubungsmittel nach Artikel 1 des Betäubungsmittelgesetzes vom 3. Oktober 1951118
+Betäubungsmittel nach Artikel 1 des Betäubungsmittelgesetzes vom 3. Oktober 1951119
 
+Bereinigt gemäss Anhang Ziff. II 1 der V vom 4. Sept. 2013 über den Verkehr mit Tieren
+und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
 SR 0.631.242.04
-[AS 1981 1248 2072, 1987 1480, 1988 517 Art. 20 Ziff. 1, 1990 867, 1991 1635,
-1993 879 Anhang 3 Ziff. 11, 1998 708 Ziff. II 1822 Art. 27, 2000 312, 2001 1191 Art. 51
-Ziff. 1, 2006 4705 Ziff. II 33. AS 2007 2661 Art. 42]. Siehe heute: V vom 18. April 2007
-(SR 453).
+SR 453.0
 SR 514.51
 SR 514.54
 SR 632.10
@@ -6230,27 +6231,27 @@ Zollverordnung
 631.01
 
 Vorläuferchemikalien und andere Chemikalien nach den Artikeln 1 und 2
-der Vorläuferverordnung Swissmedic vom 8. November 1996119
+der Vorläuferverordnung Swissmedic vom 8. November 1996120
 
 10. Arzneimittel nach Artikel 4 Absatz 1 Buchstabe a des Heilmittelgesetzes
-vom 15. Dezember 2000120
+vom 15. Dezember 2000121
 11. Sprengstoffe, Zündmittel, pyrotechnische Gegenstände und Schiesspulver
 nach den Artikeln 5, 6, 7 und 7a des Sprengstoffgesetzes vom 25. März
-1977121
-12. Güter nach Artikel 3 der Güterkontrollverordnung vom 25. Juni 1997122
+1977122
+12. Güter nach Artikel 3 der Güterkontrollverordnung vom 25. Juni 1997123
 13. Waren, für die der Bundesrat Zwangsmassnahmen nach Artikel 184 Absatz
-3 der Bundesverfassung123 und nach Artikel 2 des Embargogesetzes vom
-22. März 2002124 erlassen hat
+3 der Bundesverfassung124 und nach Artikel 2 des Embargogesetzes vom
+22. März 2002125 erlassen hat
 14. Kulturgüter nach Artikel 2 Absatz 1 des Kulturgütertransfergesetzes vom
-20. Juni 2003125
+20. Juni 2003126
 
-119
 120
 121
 122
 123
 124
 125
+126
 
 [AS 1997 211, 2001 3159 3160, 2005 4839, 2010 1239. AS 2011 2561 Art. 86]. Siehe
 heute: die V vom 25. Mai 2011 über die Betäubungsmittelkontrolle (SR 812.121.1).
@@ -6274,50 +6275,49 @@ Aufhebung bisherigen Rechts
 Folgende Erlasse werden aufgehoben:
 1.
 
-Verordnung vom 10. Juli 1926126 zum Zollgesetz
+Verordnung vom 10. Juli 1926127 zum Zollgesetz
 
 2.
 
-Verordnung vom 3. Februar 1999127 über die Zollabfertigung mit elektronischer Datenübermittlung
+Verordnung vom 3. Februar 1999128 über die Zollabfertigung mit elektronischer Datenübermittlung
 
 3.
 
-Bundesratsbeschlüsse vom 29. April 1892128, 15. Juni 1892129 und 3. März
-1911130 über den Ausschluss von Samnaun und Sampuoir aus der Zollinie
+Bundesratsbeschlüsse vom 29. April 1892129, 15. Juni 1892130 und 3. März
+1911131 über den Ausschluss von Samnaun und Sampuoir aus der Zollinie
 
 4.
 
-Bundesratsbeschluss vom 21. Juli 1942131 betreffend Ermächtigung des Eidgenössischen Finanz- und Zolldepartements zur Schaffung unterschiedlicher
+Bundesratsbeschluss vom 21. Juli 1942132 betreffend Ermächtigung des Eidgenössischen Finanz- und Zolldepartements zur Schaffung unterschiedlicher
 Ansätze für gewisse Waren
 
 5.
 
-Verordnung vom 13. Januar 1993132 über das Zollverfahren für zugelassene
+Verordnung vom 13. Januar 1993133 über das Zollverfahren für zugelassene
 Versender und Empfänger
 
 6.
 
-Verordnung vom 17. Mai 1995133 über das Zollverfahren für offene Zolllager
+Verordnung vom 17. Mai 1995134 über das Zollverfahren für offene Zolllager
 
 7.
 
-Verordnung vom 30. Januar 2002134 über Abgabenerleichterungen im Reisendenverkehr
+Verordnung vom 30. Januar 2002135 über Abgabenerleichterungen im Reisendenverkehr
 
 8.
 
-Verordnung vom 19. Juli 1960135 über die Zwischenabfertigung von Strassenfahrzeugen
+Verordnung vom 19. Juli 1960136 über die Zwischenabfertigung von Strassenfahrzeugen
 
 9.
 
-Eisenbahnzollordnung vom 6. Dezember 1926136
+Eisenbahnzollordnung vom 6. Dezember 1926137
 
-10. Schiffszollordnung vom 1. November 1940137
-11. Luftzollordnung vom 7. Juli 1950138
-12. Postzollordnung vom 2. Februar 1972139
-
-126
+10. Schiffszollordnung vom 1. November 1940138
+11. Luftzollordnung vom 7. Juli 1950139
+12. Postzollordnung vom 2. Februar 1972140
 
 127
+
 128
 129
 130
@@ -6330,6 +6330,7 @@ Eisenbahnzollordnung vom 6. Dezember 1926136
 137
 138
 139
+140
 
 88
 
@@ -6354,20 +6355,20 @@ Zollverordnung
 
 631.01
 
-13. Bundesratsbeschluss vom 28. September 1962140 über Zollerleichterungen
+13. Bundesratsbeschluss vom 28. September 1962141 über Zollerleichterungen
 für frische Milch aus der ausländischen Wirtschaftszone
-14. Bundesratsbeschluss vom 26. August 1958141 über die Einfuhr von Leuchtgas in die schweizerische Wirtschaftszone
-15. Bundesratsbeschluss vom 21. Februar 1968142 über die zinsfreie Transitlagerung von Waren in den Rheinhäfen
-16. Verordnung vom 9. Mai 1990143 über Vereinfachungen im Zollverfahren
-17. Verordnung vom 18. Mai 2005144 über die Zuständigkeit der Oberzolldirektion im Bereich der höheren Berufsbildung für das Personal der Zollverwaltung
-18. Bundesratsbeschluss vom 31. Mai 1966145 über die Zollfreiheit von Treibstoffen für nichtgewerbsmässige Auslandflüge
+14. Bundesratsbeschluss vom 26. August 1958142 über die Einfuhr von Leuchtgas in die schweizerische Wirtschaftszone
+15. Bundesratsbeschluss vom 21. Februar 1968143 über die zinsfreie Transitlagerung von Waren in den Rheinhäfen
+16. Verordnung vom 9. Mai 1990144 über Vereinfachungen im Zollverfahren
+17. Verordnung vom 18. Mai 2005145 über die Zuständigkeit der Oberzolldirektion im Bereich der höheren Berufsbildung für das Personal der Zollverwaltung
+18. Bundesratsbeschluss vom 31. Mai 1966146 über die Zollfreiheit von Treibstoffen für nichtgewerbsmässige Auslandflüge
 
-140
 141
 142
 143
 144
 145
+146
 
 [AS 1962 1113]
 [AS 1958 590]
@@ -6387,9 +6388,9 @@ Anhang 4
 
 Änderung bisherigen Rechts
 Die nachstehenden Verordnungen werden wie folgt geändert:
-…146
+…147
 
-146
+147
 
 90
 
@@ -6399,7 +6400,7 @@ Die Änderungen können unter AS 2007 1469 konsultiert werden.
 
 Zollverordnung
 
-Anhang 5147
+Anhang 5148
 (Art. 112h Abs. 2)
 
 Entsprechung von Bestimmungen des schweizerischen und
@@ -6408,27 +6409,26 @@ schweizerisches Recht
 
 liechtensteinisches Recht
 
-Art. 662–670 Obligationenrecht148
+Art. 662–670 Obligationenrecht149
 
 Art. 1048–1121 Personen- und
-Gesellschaftsrecht149
+Gesellschaftsrecht150
 Art. 1045–1062a Personen- und
 Gesellschaftsrecht
 Art. 5–15 Verordnung zum Personen- und
-Gesellschaftsrecht151
-Art. 6–9 Konkursordnung153
-Art. 1–3 Nachlassvertragsgesetz154
-Art. 2a Kundmachungsgesetz155 i. V. m.
+Gesellschaftsrecht152
+Art. 6–9 Konkursordnung154
+Art. 1–3 Nachlassvertragsgesetz155
+Art. 2a Kundmachungsgesetz156 i. V. m.
 Art. 96–98 ZV
 
 Art. 957–963 Obligationenrecht
 Geschäftsbücherverordnung
-vom 24. April 2002150
-Art. 166 und 190–193 SchKG152
+vom 24. April 2002151
+Art. 166 und 190–193 SchKG153
 Art. 293 SchKG
 Art. 96–98 ZV
 
-147
 148
 149
 150
@@ -6437,6 +6437,7 @@ Art. 96–98 ZV
 153
 154
 155
+156
 
 Eingefügt durch Ziff. II der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 (AS 2009 6233).
