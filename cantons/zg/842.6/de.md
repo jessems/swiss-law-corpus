@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.6"
 title: "Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/105324/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/105333/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20130"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 betreffend individuelle Prämienverbilligung in der
 Krankenpflegeversicherung
-Vom 15. Dezember 1994 (Stand 1. Januar 2012)
+Vom 15. Dezember 1994 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf den Bundesbeschluss über befristete Massnahmen gegen die
@@ -149,7 +149,8 @@ Personen, welche wirtschaftliche Sozialhilfe gemäss §§ 19 und 20 des Gesetzes
 Bürgergemeinden ausstehende oder laufende Prämien im Durchführungsjahr bezahlen müssen, höchstens jedoch bis zur massgebenden Prämie. *
 4
 Frauen, welche Mutterschaftsbeiträge gemäss dem Gesetz über die Ausrichtung kantonaler Mutterschaftsbeiträge2) erhalten, werden die massgebenden Prämien während dem Bezug der Beiträge voll vergütet. *
-§ 7bis * Kinder und junge Erwachsene in Ausbildung
+§ 7bis *
+Kinder und junge Erwachsene in Ausbildung
 1
 Junge Erwachsene in Ausbildung haben zusammen mit ihren Eltern einen
 Gesamtanspruch auf Prämienverbilligung, sofern für sie in der massgebenden Steuerveranlagung ein Kinderabzug gewährt wird. *
@@ -201,7 +202,10 @@ die Prämienverbilligung erforderlichen Ausweise über die Prämien der gesetzli
 Auskunfts- und Schweigepflicht
 1
 Personen, die Anspruch auf Prämienverbilligung erheben, ihre gesetzlichen oder bevollmächtigten Vertreter sowie die Krankenversicherer haben
-den zuständigen Organen die nötigen Auskünfte wahrheitsgetreu zu erteilen, nötigenfalls zu belegen und eingetretene Änderungen mitzuteilen. Soweit erforderlich, haben sie Behörden und Institutionen zur Auskunfterteilung zu ermächtigen.
+den zuständigen Organen die nötigen Auskünfte wahrheitsgetreu zu erteilen,
+nötigenfalls zu belegen und eingetretene Änderungen mitzuteilen. Soweit
+erforderlich, haben sie Behörden und Institutionen zur Auskunfterteilung zu
+ermächtigen.
 2
 Die Verwaltungs- und Rechtspflegeorgane des Kantons und der Gemeinden, die Versicherer sowie Stellen oder Personen, die anspruchsberechtigte
 Personen unterstützen, haben den Organen der Prämienverbilligung kostenlos die erforderlichen Auskünfte zu erteilen und die nötigen Unterlagen einzureichen.
@@ -238,8 +242,9 @@ jener Gemeinde ein, wo sie am 1. Januar des Jahres Wohnsitz hatten. *
 Für Personen, die auf der Liste nach Art. 64a Abs. 7 KVG verzeichnet
 sind, kann die zuständige Gemeinde1) das Gesuch stellvertretend einreichen. *
 2
-Die Frist zur Gesuchstellung kann im Einzelfall durch die zuständige Gemeindestelle aus wichtigen Gründen bis 30. Juni des Jahres, für welches der
-Anspruch geltend gemacht wird, mit dem schriftlichen Hinweis verlängert werden, dass Ansprüche verwirken, wenn sie nach Ablauf dieser
+Die Frist zur Gesuchstellung kann im Einzelfall durch die zuständige
+Gemeindestelle aus wichtigen Gründen bis 30. Juni des Jahres, für welches
+der Anspruch geltend gemacht wird, mit dem schriftlichen Hinweis verlängert werden, dass Ansprüche verwirken, wenn sie nach Ablauf dieser
 Frist geltend gemacht werden.
 § 12
 Vorprüfung des Gesuches
@@ -278,7 +283,8 @@ gleichzeitig den Krankenversicherern, der zuständigen Gemeindestelle sowie allf
 § 15
 Auszahlung durch die Ausgleichskasse
 1
-Die Ausgleichskasse zahlt die Prämienbeiträge nach Rechtskraft der Verfügungen den zuständigen Versicherern zur Verbilligung der Prämien gemäss § 16 dieses Gesetzes aus.
+Die Ausgleichskasse zahlt die Prämienbeiträge nach Rechtskraft der Verfügungen den zuständigen Versicherern zur Verbilligung der Prämien gemäss
+§ 16 dieses Gesetzes aus.
 2
 In besonderen Fällen kann die Auszahlung an die versicherten Personen
 direkt oder an Dritte, welche die Prämien bevorschusst haben, erfolgen.
@@ -316,7 +322,7 @@ auch für die Verwirkung der Rückforderung massgebend.
 § 19
 Strafbestimmung
 1
-Zuwiderhandlungen gegen dieses Gesetz sind gemäss § 8 des Polizeistrafgesetzes vom 26. Februar 19811) strafbar.
+Zuwiderhandlungen gegen dieses Gesetz sind gemäss Übertretungsstrafgesetz1) strafbar. *
 
 4. Rechtspflege
 § 20
@@ -351,7 +357,7 @@ Kantonsverfassung am 1. Januar 1995 in Kraft.
 
 8
 
-BGS 311.1
+BGS 312.1
 GS 20, 125
 GS 15, 469; die Änderung ist mit dem StG vom 25. Mai 2000 obsolet.
 
@@ -382,6 +388,7 @@ Beschluss
 29.05.2008
 27.10.2011
 27.10.2011
+23.05.2013
 
 Inkrafttreten
 01.01.1995
@@ -407,6 +414,7 @@ Inkrafttreten
 01.01.2009
 01.01.2012
 01.01.2012
+01.10.2013
 
 Element
 Erlass
@@ -432,6 +440,7 @@ Erlass
 § 7bis Abs. 1
 § 9 Abs. 4
 § 11 Abs. 1bis
+§ 19 Abs. 1
 
 Änderung
 Erstfassung
@@ -457,6 +466,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 25, 31
@@ -482,6 +492,7 @@ GS 29, 996
 GS 29, 996
 GS 31, 389
 GS 31, 389
+GS 2013/052
 
 9
 
@@ -512,6 +523,7 @@ Erlass
 § 10 Abs. 3
 § 11 Abs. 1
 § 11 Abs. 1bis
+§ 19 Abs. 1
 
 10
 
@@ -539,6 +551,7 @@ Beschluss
 27.05.2004
 27.05.2004
 27.10.2011
+23.05.2013
 
 Inkrafttreten
 01.01.1995
@@ -564,6 +577,7 @@ Inkrafttreten
 01.01.2005
 01.01.2005
 01.01.2012
+01.10.2013
 
 Änderung
 Erstfassung
@@ -589,6 +603,7 @@ eingefügt
 geändert
 geändert
 eingefügt
+geändert
 
 GS Fundstelle
 GS 25, 31
@@ -614,3 +629,4 @@ GS 31, 389
 GS 28, 191
 GS 28, 191
 GS 31, 389
+GS 2013/052
