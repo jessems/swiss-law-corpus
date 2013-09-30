@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.04"
 title: "Règlement sur le régime intérieur de la prison et le statut des personnes incarcérées"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/170193/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/170194/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30920"
 format: "pdf"
 ---
@@ -23,8 +23,7 @@ Le CONSEIL D’ÉTAT de la République et canton de Genève,
 vu les articles 74 à 92, 320 et 321 du code pénal suisse, du 21 décembre 1937;
 vu les articles 18, alinéa 1, 212, alinéa 3, 214, alinéa 1, 220 à 236, 439 et 440 du code de procédure pénale suisse, du 5 octobre 2007;
 vu l’article 1, alinéas 3 et 4, de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984;
-vu les articles 2 à 4 du règlement sur le service de probation et d’insertion, du 7 janvier 2009;
-vu les articles 11 et 12 du règlement de l’institut universitaire de médecine légale, du 18 juillet 1984, (7)
+vu les articles 2 à 4 du règlement sur le service de probation et d’insertion, du 7 janvier 2009,
 arrête :
 
 Titre I Dispositions générales
@@ -89,8 +88,8 @@ c) les adolescents.
 Art. 14 Classement
 1 La direction donne au personnel les ordres relatifs au classement des détenus. Demeurent réservées les instructions spéciales émanant de la direction générale de l'office cantonal
 de la détention ou de l'autorité judiciaire.(8)
-
 2 En règle générale et indépendamment des dispositions de l’article 13, le classement s’effectue d’après l’âge des détenus, la gravité et la nature des actes qui leur sont imputés.
+
 Art. 15 Locaux de détention
 1 Chaque cellule est équipée de manière à permettre une vie décente et conforme aux exigences de la salubrité.
 2 Le détenu est responsable du bon entretien de la cellule et de l’équipement mis à sa disposition.
@@ -338,6 +337,7 @@ Entrée en vigueur
 07.10.2009
 06.04.2011
 19.12.2012
+25.09.2013
 
 27.04.2000
 09.05.2002
@@ -346,6 +346,7 @@ Entrée en vigueur
 31.10.2009
 14.04.2011
 01.01.2013
+01.10.2013
 
 Modifications :
 1. n.t. : 8/1, 10/1, 12/1, 26/4, 28, 30/2, 50, 52;
@@ -357,3 +358,4 @@ a. : 27/2
 6. a. : 43
 7. n.t. : cons., 1/3a, 36/1, 37/3, 48, 49, 50/1, 54, 56/1, 59, 60
 8. n.t. : 6/1, 14/1, 40/3, 42, 47/5, 50/1, 52/2, 59, 60, 63
+9. a. : 5°cons.
