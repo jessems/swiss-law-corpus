@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/414"
 title: "Legge federale del 16 dicembre 2005 sulla protezione degli animali (LPAn)"
 short: "LPAn"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-414-20130101-it-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/414/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-414-20131001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione degli animali
 455
 
 (LPAn)
-del 16 dicembre 2005 (Stato 1° gennaio 2013)
+del 16 dicembre 2005 (Stato 1° ottobre 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 80 capoversi 1 e 2 nonché 120 capoverso 2 della Costituzione
@@ -307,9 +307,10 @@ Art. 14
 
 Condizioni, restrizioni e divieti18
 
-1 Il Consiglio federale può, per motivi inerenti alla protezione degli animali e delle
+1 Il Consiglio federale può, per motivi inerenti alla protezione degli animali, vinco-
 
-specie, vincolare a condizioni, limitare o vietare l’importazione, il transito e l’esportazione di animali e di prodotti animali. È fatta salva l’importazione di carne koscher
+lare a condizioni, limitare o vietare l’importazione, il transito e l’esportazione di
+
 16
 17
 18
@@ -327,16 +328,19 @@ Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 201
 
 Protezione della natura e del paesaggio
 
-e di carne halal, al fine di assicurare un approvvigionamento sufficiente di tale carne
-alle comunità ebraica e musulmana. Unicamente i membri di queste comunità nonché le persone giuridiche e le società di persone loro appartenenti hanno diritto d’importare e acquistare carne koscher e carne halal.
+animali e di prodotti animali.19 È fatta salva l’importazione di carne koscher e di
+carne halal, al fine di assicurare un approvvigionamento sufficiente di tale carne alle
+comunità ebraica e musulmana. Unicamente i membri di queste comunità nonché le
+persone giuridiche e le società di persone loro appartenenti hanno diritto d’importare
+e acquistare carne koscher e carne halal.
 2 L’importazione, il transito, l’esportazione e il commercio di pelli di cane e di gatto
 
-nonché di loro derivati sono vietati.19
+nonché di loro derivati sono vietati.20
 
 Sezione 4: Trasporti di animali
 Art. 15
 
-Principi20
+Principi21
 
 1 I trasporti di animali devono svolgersi con le debite cure e senza inutili ritardi. Il
 
@@ -346,7 +350,7 @@ federale disciplina le eccezioni.
 
 materia di formazione e perfezionamento del personale a cui è affidato il trasporto
 professionale di animali.
-Art. 15a21
+Art. 15a22
 
 Trasporti internazionali di animali
 
@@ -365,13 +369,17 @@ Art. 16
 Gli interventi dolorosi possono essere eseguiti soltanto sotto anestesia totale o locale
 e da persone esperte. Il Consiglio federale stabilisce le eccezioni. Determina altresì
 quali persone sono considerate esperte. Sono fatte salve le disposizioni della presente legge concernenti gli esperimenti sugli animali.
-
 19
+
 20
 21
+22
 
 6
 
+Nuovo testo giusta il n. 2 dell’all 1 alla LF del 16 mar. 2012 sulla circolazione
+delle specie di fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3095;
+FF 2011 6219).
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6279; FF 2011 6287).
 Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
@@ -450,9 +458,9 @@ Protezione della natura e del paesaggio
 3 Il Consiglio federale definisce le altre esigenze in materia di svolgimento degli
 
 esperimenti.
-Art. 20a22
+Art. 20a23
 
-Sezione 6a:23
+Sezione 6a:24
 Sistema d’informazione nell’ambito della sperimentazione animale
 Art. 20b
 
@@ -502,8 +510,8 @@ Diritti di accesso
 dati personali degni di particolare protezione e profili della personalità, nonché
 accedere a tali dati mediante procedura di richiamo:
 
-22
 23
+24
 
 8
 
@@ -632,10 +640,10 @@ per altri motivi è incapace di tenere o allevare animali.
 3 L’UFV tiene un registro dei divieti pronunciati. Il registro può essere consultato
 
 dai servizi specializzati cantonali di cui all’articolo 33 per l’adempimento dei loro
-compiti legali.24
+compiti legali.25
 4 Il Consiglio federale può concludere trattati internazionali relativi allo scambio
 reciproco di informazioni sui divieti pronunciati. Può inoltre rendere applicabili in
-Svizzera divieti emanati all’estero.25
+Svizzera divieti emanati all’estero.26
 
 Art. 24
 
@@ -647,8 +655,8 @@ trascurati o tenuti in condizioni del tutto inadeguate. Essa può sequestrare ca
 2 Il ricavo della realizzazione, dedotte le spese di procedura, spetta al detentore degli
 
 animali.
-24
 25
+26
 
 10
 
@@ -663,11 +671,11 @@ Protezione degli animali. LF
 
 3 Se sono accertate violazioni delle prescrizioni della presente legge, le autorità
 
-competenti per l’esecuzione sporgono denuncia penale.26
+competenti per l’esecuzione sporgono denuncia penale.27
 4 Nei casi poco gravi, le autorità competenti per l’esecuzione possono rinunciare a
 
-sporgere denuncia.27
-Art. 2528
+sporgere denuncia.28
+Art. 2529
 
 Ricorso delle autorità
 
@@ -684,7 +692,7 @@ Maltrattamento di animali
 
 1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
 
-que, intenzionalmente:29
+que, intenzionalmente:30
 a.
 
 maltratta un animale, lo trascura, lo sottopone inutilmente a sforzi eccessivi
@@ -707,18 +715,17 @@ conseguire lo scopo previsto;
 e.
 
 abbandona o lascia andare un animale che teneva in casa o nell’azienda,
-nell’intento di disfarsene,
+nell’intento di disfarsene.
 
-è punito con la detenzione o con la multa.
 2 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria fino a 180 ali-
 
-quote giornaliere.30
+quote giornaliere.31
 
-26
 27
 28
 29
 30
+31
 
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6279; FF 2011 6287).
@@ -737,16 +744,11 @@ Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 201
 
 Protezione della natura e del paesaggio
 
-Art. 2731
+Art. 2732
 
 Infrazioni in materia di circolazione di animali e prodotti animali
 
-1 È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiun-
-
-que, intenzionalmente, violando la Convenzione del 3 marzo 197332 sul commercio
-internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione,
-importa, fa transitare, esporta o prende in possesso animali o prodotti animali menzionati negli allegati I–III di detta Convenzione. Se l’autore ha agito per negligenza,
-la pena è una pena pecuniaria fino a 180 aliquote giornaliere.
+1 ... 33
 2 È punito con la multa fino a 20 000 franchi chiunque, intenzionalmente, viola le
 
 condizioni, le restrizioni o i divieti in materia di circolazione di animali e di prodotti
@@ -759,7 +761,7 @@ Altre infrazioni
 1È
 
 punito con la multa sino a 20 000 franchi, sempre che non sia applicabile
-l’articolo 26, chiunque intenzionalmente:33
+l’articolo 26, chiunque intenzionalmente:34
 a.
 
 viola le prescrizioni sulla detenzione di animali;
@@ -790,44 +792,46 @@ g.
 intraprende con gli animali altre pratiche vietate dalla legge o
 dall’ordinanza;
 
-h.34 viola le prescrizioni sul commercio professionale di animali;
-i.35 viola le prescrizioni sull’utilizzazione di animali vivi per la pubblicità,
-è punito con l’arresto o con la multa, sempre che non sia applicabile l’articolo 26.
+h.35 viola le prescrizioni sul commercio professionale di animali;
+i.36 viola le prescrizioni sull’utilizzazione di animali vivi per la pubblicità.
 2 Il tentativo, la complicità e l’istigazione sono punibili. Se l’autore ha agito per
 
-negligenza, la pena è della multa.36
+negligenza, la pena è della multa.37
+3 È punito con la multa chiunque, intenzionalmente o per negligenza, contravviene a
 
-31
+una prescrizione d’esecuzione la cui inosservanza è stata dichiarata punibile oppure
+a una decisione notificatagli sotto comminatoria della pena prevista nel presente
+articolo.38
+
 32
 33
 34
 35
 36
+37
+38
 
 12
 
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6279; FF 2011 6287).
-RS 0.453
+Vedi art. 45a qui appresso.
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6279; FF 2011 6287).
 Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
 FF 2011 6287).
 Introdotta dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
 FF 2011 6287).
+Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6279; FF 2011 6287).
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6279; FF 2011 6287).
 
 Protezione degli animali. LF
 
-455
-
-3 È punito con la multa chiunque, intenzionalmente o per negligenza, contravviene a
-
-una prescrizione d’esecuzione la cui inosservanza è stata dichiarata punibile oppure
-a una decisione notificatagli sotto comminatoria della pena prevista nel presente
-articolo.37
 Art. 29
+
+455
 
 Prescrizione
 
@@ -837,35 +841,32 @@ Art. 30
 
 Persone giuridiche e società commerciali
 
-L’articolo 6 della legge federale del 22 marzo 197438 sul diritto penale amministrativo è applicabile.
-Art. 3139
+L’articolo 6 della legge federale del 22 marzo 197439 sul diritto penale amministrativo è applicabile.
+Art. 3140
 
 Perseguimento penale
 
 1 Il perseguimento e il giudizio dei reati spettano ai Cantoni.
-2 L’UFV persegue e giudica le infrazioni di cui all’articolo 27 capoverso 1. Inoltre,
+2 L’UFV persegue e giudica le infrazioni di cui all’articolo 27 capoverso 2 com-
 
-persegue e giudica le infrazioni di cui all’articolo 27 capoverso 2 commesse all’atto
-dell’importazione, del transito e dell’esportazione di animali e di prodotti animali e
-accertate presso i posti d’ispezione frontalieri riconosciuti. Se vi è simultaneamente
-un’infrazione alla legge del 18 marzo 200540 sulle dogane o alla legge del 12 giugno
-200941 sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione
-federale delle dogane.
+messe all’atto dell’importazione, del transito e dell’esportazione di animali e di
+prodotti animali e accertate presso i posti d’ispezione frontalieri riconosciuti. Se vi è
+simultaneamente un’infrazione alla legge del 18 marzo 200541 sulle dogane o alla
+legge del 12 giugno 200942 sull’IVA, le infrazioni sono perseguite e giudicate
+dall’Amministrazione federale delle dogane.
 3 Se in caso di importazione, transito ed esportazione di animali e di prodotti animali
 
 al di fuori dei posti d’ispezione frontalieri riconosciuti vi è simultaneamente
 un’infrazione alla legge del 18 marzo 2005 sulle dogane o alla legge del 12 giugno
-2009 sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione
-federale delle dogane.
+2009 sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.
 4 Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1,
-2 o 3 e un’infrazione alla legge del 18 marzo 2005 sulle dogane, alla legge del
-12 giugno 2009 sull’IVA, alla legge del 9 ottobre 199242 sulle derrate alimentari,
-alla legge del 1° luglio 196643 sulle epizoozie, alla legge del 20 giugno 198644 sulla
-caccia o alla legge federale del 21 giugno 199145 sulla pesca, perseguibile dalla
-stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; la
-pena può essere adeguatamente aumentata.
-37
-38
+2 o 3 e un’infrazione alla legge federale del 16 marzo 201243 sulla circolazione delle
+specie di fauna e di flora protette, alla legge del 18 marzo 2005 sulle dogane, alla
+legge del 12 giugno 2009 sull’IVA, alla legge del 9 ottobre 199244 sulle derrate
+alimentari, alla legge del 1° luglio 196645 sulle epizoozie, alla legge del 20 giugno
+198646 sulla caccia o alla legge federale del 21 giugno 199147 sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più
+grave; la pena può essere adeguatamente aumentata.
+
 39
 40
 41
@@ -873,14 +874,15 @@ pena può essere adeguatamente aumentata.
 43
 44
 45
+46
+47
 
-Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287).
 RS 313.0
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287).
+(RU 2012 6279; FF 2011 6287). Vedi art. 45a qui appresso.
 RS 631.0
 RS 641.20
+FF 2012 3081
 RS 817.0
 RS 916.40
 RS 922.0
@@ -900,40 +902,44 @@ Esecuzione da parte di Confederazione e Cantoni
 
 1 Il Consiglio federale emana le prescrizioni d’esecuzione. Può autorizzare l’UFV a
 
-emanare prescrizioni esecutive di natura tecnica.46
+emanare prescrizioni esecutive di natura tecnica.48
 2 L’esecuzione spetta ai Cantoni, se la presente legge non prevede altrimenti. I
 
 Cantoni possono prevedere un’esecuzione a livello regionale.
 2bis Il Consiglio federale può obbligare i Cantoni a informare la Confederazione sulle
 
-misure esecutive adottate e sui risultati dei controlli e degli esami effettuati.47
+misure esecutive adottate e sui risultati dei controlli e degli esami effettuati.49
 3 Il Consiglio federale determina in qual misura i centri di detenzione di animali
 
 devono essere controllati e secondo quali modalità dev’essere sorvegliato lo svolgimento degli esperimenti sugli animali. Il controllo delle aziende di detenzione degli
 animali e i relativi rilevamenti di dati devono essere coordinati con i controlli richiesti dalla legislazione sull’agricoltura, sulle epizoozie e sulle derrate alimentari.
 4 Il Consiglio federale disciplina la formazione e il perfezionamento delle persone
 
-che svolgono funzioni nell’ambito dell’esecuzione della presente legge.48
-5 L’esecuzione della procedura di autorizzazione secondo l’articolo 7 capoverso 2, la
+che svolgono funzioni nell’ambito dell’esecuzione della presente legge.50
+5 L’esecuzione della procedura di autorizzazione secondo l’articolo 7 capoverso 2 e
 
-sorveglianza dell’importazione, del transito e dell’esportazione di animali e di prodotti animali presso i posti d’ispezione frontalieri riconosciuti, nonché la sorveglianza del commercio internazionale di animali e di piante di specie protette
-secondo la Convenzione del 3 marzo 197349 sul commercio internazionale delle
-specie di fauna e di flora selvatiche minacciate di estinzione, sono di competenza
-della Confederazione.50
-Art. 32a51
+la sorveglianza dell’importazione, del transito e dell’esportazione di animali e di
+prodotti animali presso i posti d’ispezione frontalieri riconosciuti sono di competenza della Confederazione.51
+Art. 32a52
 
 Cooperazione internazionale
 
 Il Consiglio federale può concludere trattati internazionali sulla formazione, lo
 svolgimento di controlli e lo scambio di informazioni nell’ambito della protezione
 degli animali.
+Art. 32b53
 
-46
-47
+Opposizione
+
+1 Le decisioni dell’UFV possono essere impugnate con opposizione.
+2 L’effetto sospensivo di un’opposizione può essere revocato.
+3 Il termine di opposizione è di 10 giorni.
 48
 49
 50
 51
+52
+53
 
 14
 
@@ -943,25 +949,18 @@ Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2
 FF 2011 6287).
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6279; FF 2011 6287).
-RS 0.453
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287).
+(RU 2012 6279; FF 2011 6287). Vedi art. 45a qui appresso.
+Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
+FF 2011 6287).
 Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
 FF 2011 6287).
 
 Protezione degli animali. LF
 
-Art. 32b52
+Art. 33
 
 455
-
-Opposizione
-
-1 Le decisioni dell’UFV possono essere impugnate con opposizione.
-2 L’effetto sospensivo di un’opposizione può essere revocato.
-3 Il termine di opposizione è di 10 giorni.
-
-Art. 33
 
 Servizi specializzati cantonali
 
@@ -986,11 +985,11 @@ Commissione federale per gli esperimenti sugli animali
 
 1 Il Consiglio federale istituisce una commissione per gli esperimenti sugli animali
 
-composta di specialisti. La commissione presta consulenza all’UFV ed è a disposizione dei Cantoni per questioni di principio e per casi controversi.53
+composta di specialisti. La commissione presta consulenza all’UFV ed è a disposizione dei Cantoni per questioni di principio e per casi controversi.54
 2 La Commissione federale per gli esperimenti sugli animali collabora con la Com-
 
 missione federale d’etica per la biotecnologia nel settore non umano.
-Art. 35a54
+Art. 35a55
 
 Commissioni d’esame
 
@@ -1006,16 +1005,24 @@ formale.
 3 Il Consiglio federale può delegare ai Cantoni la competenza di organizzare tali
 
 esami.
-52
-53
-54
+Art. 36
 
-Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
-FF 2011 6287).
+Statistica degli esperimenti sugli animali
+
+L’UFV pubblica annualmente una statistica su tutti gli esperimenti sugli animali
+eseguiti in Svizzera.56 Informa il pubblico in merito alle questioni concernenti gli
+esperimenti sugli animali e alle modificazioni genetiche sugli animali.
+
+54
+55
+56
+
 Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
 (RU 2012 6279; FF 2011 6287).
 Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
 FF 2011 6287).
+Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
+(RU 2012 6279; FF 2011 6287).
 
 15
 
@@ -1023,13 +1030,6 @@ FF 2011 6287).
 
 Protezione della natura e del paesaggio
 
-Art. 36
-
-Statistica degli esperimenti sugli animali
-
-L’UFV pubblica annualmente una statistica su tutti gli esperimenti sugli animali
-eseguiti in Svizzera.55 Informa il pubblico in merito alle questioni concernenti gli
-esperimenti sugli animali e alle modificazioni genetiche sugli animali.
 Art. 37
 
 Convenzioni sugli obiettivi
@@ -1065,7 +1065,7 @@ Art. 40
 Alta vigilanza della Confederazione
 
 L’alta vigilanza della Confederazione sull’esecuzione della presente legge da parte
-dei Cantoni è esercitata dal Dipartimento federale dell’interno56.
+dei Cantoni è esercitata dal Dipartimento federale dell’interno57.
 Art. 41
 
 Emolumenti
@@ -1075,11 +1075,6 @@ Emolumenti
 emolumenti.
 2 I Cantoni sono autorizzati a riscuotere emolumenti per:
 
-55
-56
-
-16
-
 a.
 
 le autorizzazioni e le decisioni;
@@ -1088,24 +1083,26 @@ b.
 
 i controlli che hanno dato luogo a contestazioni;
 
-Nuovo testo giusta il n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013
-(RU 2012 6279; FF 2011 6287).
-Nuova espr. giusta il n. I 14 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
-in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il
-presente testo.
-
-Protezione degli animali. LF
-
 c.
-
-455
 
 le prestazioni speciali che hanno causato un onere superiore all’ordinaria
 attività ufficiale.
 
 3 Il Consiglio federale fissa il quadro tariffale degli emolumenti cantonali.
 
+57
+
+16
+
+Nuova espr. giusta il n. I 14 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti),
+in vigore dal 1° gen. 2013 (RU 2012 3655). Di detta mod. è tenuto conto in tutto il
+presente testo.
+
+Protezione degli animali. LF
+
 Art. 42
+
+455
 
 Disposizioni cantonali
 
@@ -1122,7 +1119,7 @@ Art. 43
 
 Diritto previgente: abrogazione
 
-La legge del 9 marzo 197857 sulla protezione degli animali è abrogata.
+La legge del 9 marzo 197858 sulla protezione degli animali è abrogata.
 Art. 44
 
 Disposizione transitoria dell’articolo 16
@@ -1134,30 +1131,33 @@ Art. 45
 
 Disposizione transitoria concernente la protezione giuridica
 
-Fino all’entrata in vigore della legge del 17 giugno 200558 sul Tribunale amministrativo federale, la protezione giuridica è disciplinata come segue, a complemento delle
+Fino all’entrata in vigore della legge del 17 giugno 200559 sul Tribunale amministrativo federale, la protezione giuridica è disciplinata come segue, a complemento delle
 disposizioni generali della procedura federale: la Commissione di ricorso DFE
 giudica i ricorsi contro le decisioni dell’UFV.
-Art. 45a59
+Art. 45a60
 
 Disposizione di coordinamento
 
 Indipendentemente dal fatto che entri prima in vigore la legge federale del 16 marzo
-201260 sulla circolazione delle specie di fauna e di flora protette (LF-CITES) o la
+201261 sulla circolazione delle specie di fauna e di flora protette (LF-CITES) o la
 modifica del 15 giugno 2012 della LPAn, alla seconda di queste entrate in vigore o
 in caso di entrata in vigore simultanea delle due leggi, gli articoli 27 capoverso 1, 31
 e 32 capoverso 5 LPAn saranno modificati come segue:
+...62
 
-57
 58
 59
 60
+61
+62
 
-[RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3, 2006
-2197 all. n. 45]
+[RU 1981 562 1064, 1991 2345, 1995 1469 art. 59 n. 1, 2003 4181 4803 all. n. 3,
+2006 2197 all. n. 45]
 RS 173.32. La L è entrata in vigore il 1° gen. 2007.
 Introdotto dal n. I della LF del 15 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 6279;
 FF 2011 6287).
 FF 2012 3081
+Le mod. possono essere consultate alla RU 2012 6279.
 
 17
 
@@ -1165,82 +1165,21 @@ FF 2012 3081
 
 Protezione della natura e del paesaggio
 
-Art. 27 cpv. 1
-Abrogato
-Art. 31
-
-Perseguimento penale
-
-1 Il perseguimento e il giudizio dei reati spettano ai Cantoni.
-2 L’UFV persegue e giudica le infrazioni di cui all’articolo 27 capoverso 2 com-
-
-messe all’atto dell’importazione, del transito e dell’esportazione di animali e di
-prodotti animali e accertate presso i posti d’ispezione frontalieri riconosciuti. Se vi è
-simultaneamente un’infrazione alla legge del 18 marzo 200561 sulle dogane o alla
-legge del 12 giugno 200962 sull’IVA, le infrazioni sono perseguite e giudicate
-dall’Amministrazione federale delle dogane.
-3 Se in caso di importazione, transito ed esportazione di animali e di prodotti animali
-
-al di fuori dei posti d’ispezione frontalieri riconosciuti vi è simultaneamente
-un’infrazione alla legge del 18 marzo 2005 sulle dogane o alla legge del 12 giugno
-2009 sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.
-4 Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1,
-2 o 3 e un’infrazione alla legge federale del 16 marzo 201263 sulla circolazione delle
-specie di fauna e di flora protette, alla legge del 18 marzo 2005 sulle dogane, alla
-legge del 12 giugno 2009 sull’IVA, alla legge del 9 ottobre 199264 sulle derrate
-alimentari, alla legge del 1° luglio 196665 sulle epizoozie, alla legge del 20 giugno
-198666 sulla caccia o alla legge federale del 21 giugno 199167 sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più
-grave; la pena può essere adeguatamente aumentata.
-
-Art. 32 cpv. 5
-5 L’esecuzione della procedura di autorizzazione secondo l’articolo 7 capoverso 2 e
-
-la sorveglianza dell’importazione, del transito e dell’esportazione di animali e di
-prodotti animali presso i posti d’ispezione frontalieri riconosciuti sono di competenza della Confederazione.
-
-61
-62
-63
-64
-65
-66
-67
-
-18
-
-RS 631.0
-RS 641.20
-FF 2012 3081
-RS 817.0
-RS 916.40
-RS 922.0
-RS 923.0
-
-Protezione degli animali. LF
-
-455
-
 Sezione 3: Referendum ed entrata in vigore
 Art. 46
 1 La presente legge sottostà a referendum facoltativo.
 2 Questa verrà pubblica nel Foglio federale qualora l’iniziativa popolare «Per una
 
 protezione degli animali al passo con i tempi (Sì alla protezione degli animali!)» sarà
-stata ritirata, oppure respinta in votazione popolare68.
+stata ritirata, oppure respinta in votazione popolare63.
 3 Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° settembre 200869
+Data dell’entrata in vigore: 1° settembre 200864
 
-68
-69
+63
+64
+
+18
 
 L’iniziativa popolare è stata ritirata (vedi FF 2006 341).
 DCF del 23 apr. 2008.
-
-19
-
-455
-
-20
-
-Protezione della natura e del paesaggio
