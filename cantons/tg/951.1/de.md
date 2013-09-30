@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "951.1"
 title: "Gesetz über die Thurgauer Kantonalbank"
 lang: "de"
-version: "2011-10-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/951.1/versions/232/show_as_json"
+version: "2013-10-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/951.1/versions/2329/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17776"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gesetz über die Thurgauer Kantonalbank
 
-vom 21.03.1988 (Stand 01.10.2011)
+(TKB-G)
+
+vom 21.03.1988 (Stand 01.10.2013)
 
 # 1. Allgemeines
 
@@ -35,13 +37,13 @@ vom 21.03.1988 (Stand 01.10.2011)
 
 ###### § 3 Grundkapital
 
-<sup>1</sup> Der Kanton stellt der Bank das erforderliche Grundkapital zur Verfügung. Dieses ist aus dem Reingewinn zu marktüblichen Ansätzen zu verzinsen; § 24 Absatz 2 bleibt vorbehalten.
+<sup>1</sup> Der Kanton stellt der Bank das erforderliche Grundkapital zur Verfügung. Dieses ist aus dem Reingewinn zu marktüblichen Ansätzen zu verzinsen; § 24 Abs. 2 bleibt vorbehalten.
 
 <sup>2</sup> Die Höhe des Grundkapitals wird vom Grossen Rat festgesetzt.
 
 ###### § 4 Partizipationskapital
 
-<sup>1</sup> Die Bank kann durch Ausgabe von Partizipationsscheinen zusätzliche eigene Mittel beschaffen. Das Partizipationskapital darf die Hälfte des Grundkapitals nicht übersteigen.
+<sup>1</sup> Die Bank kann durch Ausgabe von Partizipationsscheinen eigene Mittel beschaffen. Das Partizipationskapital darf die Hälfte des Grundkapitals nicht übersteigen. \*
 
 <sup>2</sup> Die Partizipationsscheine lauten auf den Inhaber. Sie geben im Rahmen der gesetzlichen Bestimmungen Anrecht auf eine Dividende, den Bezug neuer Partizipationsscheine gemäss jeweiligem Beschluss des Bankrates und einen verhältnismässigen Anteil am Ergebnis einer allfälligen Liquidation. Mit den Partizipationsscheinen sind keine Mitwirkungsrechte verbunden.
 
@@ -198,30 +200,28 @@ vom 21.03.1988 (Stand 01.10.2011)
 
 ###### § 23 Gewinnverwendung
 
-<sup>1</sup> Nach Vornahme der Abschreibungen und Rückstellungen sind aus dem Reingewinn das Grundkapital zu verzinsen und die Dividende auf dem Partizipationskapital auszuschütten. Der verbleibende Überschuss wird unter Berücksichtigung eines angemessenen Gewinnvortrages wie folgt verwendet: \*
+<sup>1</sup> Nach Vornahme der Abschreibungen und Rückstellungen sind aus dem Bilanzgewinn die Staatsgarantie abzugelten, das Grundkapital zu verzinsen und die Dividende auf dem Partizipationskapital auszuschütten. Der verbleibende Überschuss wird unter Berücksichtigung eines angemessenen Gewinnvortrages wie folgt verwendet: \*
 
-- 1. 10 Prozent, jedoch höchstens 3,0 Mio. Franken, für die Politischen Gemeinden ohne Bankniederlassung mit eigenem Rechnungsabschluss;
-- 2. der Restbetrag wird wie folgt verwendet:
-  -  40 Prozent für die Staatskasse;
-  -  60 Prozent für den Reservefonds.
+- 1. \* 10 Prozent, jedoch höchstens 3 Millionen Franken, für die Politischen Gemeinden ohne Bankniederlassung mit eigenem Rechnungsabschluss;
+- 2. \* der Restbetrag wird aufgeteilt in eine Zuweisung an die gesetzliche Reserve und eine Ablieferung an den Kanton. Die Zuständigkeit liegt beim Bankrat. Dieser berücksichtigt dabei die zwingenden gesetzlichen und regulatorischen Bestimmungen, insbesondere § 4 Abs. 3 des vorliegenden Gesetzes, sowie die Vorgaben zur Eigenmittelausstattung gemäss Eigentümerstrategie.
 
 ###### § 24 Reservefonds
 
 <sup>1</sup> Der Reservefonds wird durch Einlagen aus dem Reingewinn und aus dem Agio bei der Ausgabe von Partizipationsscheinen geäufnet.
 
-<sup>2</sup> Muss der Reservefonds beansprucht werden, ist er aus dem Reingewinn folgender Jahre auf die frühere Höhe zu ergänzen, bevor das Grundkapital verzinst wird und Ausschüttungen auf dem Partizipationskapital sowie an die Staatskasse und an die Ortsgemeinden erfolgen.
+<sup>2</sup> Muss der Reservefonds beansprucht werden, ist er aus dem Reingewinn folgender Jahre auf die frühere Höhe zu ergänzen, bevor das Grundkapital verzinst wird und Ausschüttungen auf dem Partizipationskapital sowie an die Staatskasse und an die Ortsgemeinden[^3] erfolgen.
 
 # 6. Übergangs- und Schlussbestimmungen
 
 ###### § 25 Übergangsbestimmung
 
-<sup>1</sup> Die Wahlen gemäss den §§ 14 und 18 erfolgen 1991 für eine Amtsdauer von fünf Jahren und alsdann für die Amtsdauer der staatlichen Behörden.
+<sup>1</sup> Die Wahlen gemäss § 14 und § 18 erfolgen 1991 für eine Amtsdauer von fünf Jahren und alsdann für die Amtsdauer der staatlichen Behörden.
 
-###### § 26 ...[^3]
+###### § 26 ...[^4]
 
 ###### § 27 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft[^4].
+<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft[^5].
 
 ABl. 14/1988
 
@@ -230,6 +230,7 @@ ABl. 14/1988
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
 | Erlass | 21.03.1988 | 01.01.1989 | Erstfassung | ABl. 14/1988 |
+| § 4 Abs. 1 | 17.04.2013 | 01.10.2013 | geändert | ABl. 17/2013 |
 | § 5 | 16.02.2011 | 01.10.2011 | geändert | ABl. 8/2011 |
 | § 12 | 16.02.2011 | 01.10.2011 | geändert | ABl. 8/2011 |
 | § 12a | 16.02.2011 | 01.10.2011 | eingefügt | ABl. 8/2011 |
@@ -248,8 +249,14 @@ ABl. 14/1988
 | § 18 | 23.05.1995 | 01.01.1996 | aufgehoben | ABl. 21/1995 |
 | § 21 Abs. 1 | 23.05.1995 | 01.01.1996 | geändert | ABl. 21/1995 |
 | § 23 Abs. 1 | 19.04.2006 | 01.09.2006 | geändert | ABl. 17/2006 |
+| § 23 Abs. 1 | 17.04.2013 | 01.10.2013 | geändert | ABl. 17/2013 |
+| § 23 Abs. 1, 1. | 17.04.2013 | 01.10.2013 | geändert | ABl. 17/2013 |
+| § 23 Abs. 1, 2. | 17.04.2013 | 01.10.2013 | geändert | ABl. 17/2013 |
+| § 23 Abs. 1, 2., 2.1. | 17.04.2013 | 01.10.2013 | aufgehoben | ABl. 17/2013 |
+| § 23 Abs. 1, 2., 2.2. | 17.04.2013 | 01.10.2013 | aufgehoben | ABl. 17/2013 |
 
 [^1]: SR 952.0
 [^2]: Jetzt Eidgenössische Finanzmarktaufsicht.
-[^3]: Aufhebung bisherigen Rechtes, ABl. 1988, Seite 546.
-[^4]: In Kraft gesetzt auf den 1. Januar 1989.
+[^3]: Jetzt Politische Gemeinden.
+[^4]: Aufhebung bisherigen Rechtes, ABl. 1988, Seite 546.
+[^5]: In Kraft gesetzt auf den 1. Januar 1989.
