@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "943.11"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern"
 lang: "de"
-version: "2009-01-01"
-source: "https://www.lexfind.ch/tolv/102668/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/102678/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19868"
 format: "pdf"
 ---
@@ -17,10 +17,10 @@ Gesetz
 über das Gastgewerbe und den Kleinhandel mit
 gebrannten Wassern
 (Gastgewerbegesetz)
-Vom 25. Januar 1996 (Stand 1. Januar 2009)
+Vom 25. Januar 1996 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
-gestützt auf Art. 31 und 32quater der Bundesverfassung1), auf das Bundesgesetz über gebrannte Wasser vom 21. Juni 1932 2) sowie auf § 41 Bst. b der
+gestützt auf Art. 31 und 32quater der Bundesverfassung1), auf das Bundesgesetz über gebrannte Wasser vom 21. Juni 19322) sowie auf § 41 Bst. b der
 Kantonsverfassung3),
 beschliesst:
 
@@ -68,7 +68,8 @@ Die Einwohnergemeinden vollziehen dieses Gesetz.
 § 5
 Aufsicht
 1
-Die Sicherheitsdirektion übt die Aufsicht über den Vollzug dieses Gesetzes aus. *
+Die Sicherheitsdirektion übt die Aufsicht über den Vollzug dieses Gesetzes
+aus. *
 
 2. Bewilligungspflichtige gastgewerbliche Tätigkeiten
 2.1. Bewilligungswesen
@@ -265,8 +266,7 @@ Verwaltungssachen (Verwaltungsrechtspflegegesetz1)). *
 § 27
 Einsprache
 1
-Gegen Entscheide des Polizeiamtes und des Gemeinderates kann Einsprache erhoben werden mit Ausnahme von Verfahren gemäss § 13 Abs. 1
-bis 3.
+Gegen Entscheide des Polizeiamtes und des Gemeinderates kann Einsprache erhoben werden mit Ausnahme von Verfahren gemäss § 13 Abs. 1 bis 3.
 § 28 *
 
 …
@@ -275,8 +275,9 @@ bis 3.
 § 29
 Strafandrohung
 1
-Widerhandlungen gegen Vorschriften dieses Gesetzes werden gemäss den
-Bestimmungen des Polizeistrafgesetzes2) geahndet, soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden.
+Widerhandlungen gegen Vorschriften dieses Gesetzes werden gemäss
+Übertretungsstrafgesetz2) geahndet, soweit nicht Strafbestimmungen des
+Bundesrechts Anwendung finden. *
 2
 Geeignete Verwaltungsmassnahmen können unabhängig vom Ausgang eines allfälligen Strafverfahrens angeordnet werden.
 § 30
@@ -296,7 +297,7 @@ vom 21. Oktober 19764), § 4 des Gesetzes über die Förderung des Fremdenverkeh
 6)
 
 BGS 162.1
-BGS 311.1
+BGS 312.1
 GS 22, 519
 GS 20, 747
 GS 20, 565
@@ -323,8 +324,9 @@ Gesetz ersetzt.
 Bei Inkrafttreten dieses Gesetzes hängige Verfahren sind nach neuem
 Recht zu behandeln.
 2
-Hängige Verfahren bei einer nach neuem Recht unzuständigen Instanz
-sind von Amtes wegen und unter Mitteilung an die Betroffenen der zuständigen Behörde weiterzuleiten.
+Hängige Verfahren bei einer nach neuem Recht unzuständigen Instanz sind
+von Amtes wegen und unter Mitteilung an die Betroffenen der zuständigen
+Behörde weiterzuleiten.
 § 34
 Inkrafttreten
 1
@@ -345,30 +347,35 @@ Beschluss
 22.12.1998
 28.08.2008
 28.08.2008
+23.05.2013
 
 Inkrafttreten
 01.07.1996
 01.01.1999
 01.01.2009
 01.01.2009
+01.10.2013
 
 Element
 Erlass
 § 5 Abs. 1
 § 26 Abs. 1
 § 28
+§ 29 Abs. 1
 
 Änderung
 Erstfassung
 geändert
 geändert
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 25, 229
 GS 26, 191
 GS 29, 933
 GS 29, 933
+GS 2013/052
 
 9
 
@@ -380,6 +387,7 @@ Erlass
 § 5 Abs. 1
 § 26 Abs. 1
 § 28
+§ 29 Abs. 1
 
 10
 
@@ -388,21 +396,25 @@ Beschluss
 22.12.1998
 28.08.2008
 28.08.2008
+23.05.2013
 
 Inkrafttreten
 01.07.1996
 01.01.1999
 01.01.2009
 01.01.2009
+01.10.2013
 
 Änderung
 Erstfassung
 geändert
 geändert
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 25, 229
 GS 26, 191
 GS 29, 933
 GS 29, 933
+GS 2013/052
