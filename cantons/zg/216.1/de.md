@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "216.1"
 title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/109959/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/109969/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20604"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Einführungsgesetz zum Schweizerischen Obligationenrecht
 (EG OR)
-Vom 28. August 2003 (Stand 1. Januar 2011)
+Vom 28. August 2003 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 in Vollziehung von Art. 52 der Einführungs- und Übergangsbestimmungen
@@ -68,8 +68,8 @@ Soweit nicht anders bestimmt, ist der Regierungsrat die zuständige Behörde.
 2
 Der Regierungsrat
 a) kann bei gegebenem öffentlichen Interesse des Kantons oder mehrerer
-Gemeinden den Auflagenvollzug einer Schenkung verlangen oder
-eine Direktion damit beauftragen (Art. 246 Abs. 2 OR);
+Gemeinden den Auflagenvollzug einer Schenkung verlangen oder eine
+Direktion damit beauftragen (Art. 246 Abs. 2 OR);
 b) ist bei Rahmenmietverträgen zuständig für deren Allgemeinverbindlicherklärung und deren Aufhebung, sofern sich deren Geltungsbereich auf das Kantonsgebiet oder auf einen Teil dessen beschränkt
 (Art. 7 und Art. 14 BG über die Rahmenmietverträge und deren Allgemeinverbindlicherklärung1));
 c) ist zuständig für den Erlass oder für die Aufhebung der Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen (Art. 356 ff. OR), sofern sich deren Geltungsbereich auf das Kantonsgebiet oder auf einen
@@ -83,7 +83,7 @@ Direktionen
 Die vom Regierungsrat bezeichnete Direktion
 a) führt das Verfahren gemäss dem Bundesgesetz über die Rahmenmietverträge und deren Allgemeinverbindlicherklärung3) durch;
 b) führt das Verfahren und die Massnahmen gemäss dem Bundesgesetz
-über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen4)
+über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen 4)
 durch;
 c) * erteilt Bewilligungen für die Gewährung und Vermittlung von
 Konsumkrediten für die private Nutzung (Art. 39 und 40 KKG5));
@@ -106,8 +106,8 @@ SR 221.214.1
 d)
 
 erteilt Bewilligungen für den Handel mit Sprengmitteln und pyrotechnischen Gegenständen und überwacht deren Verkehr (Art. 10 ff. BG
-über explosionsgefährliche Stoffe1));
-vollzieht das Bundesgesetz über das Gewerbe der Reisenden2).
+über explosionsgefährliche Stoffe2));
+vollzieht das Bundesgesetz über das Gewerbe der Reisenden3).
 
 e)
 
@@ -117,18 +117,19 @@ e)
 Das Amt für Wirtschaft und Arbeit
 a) erteilt Bewilligungen für die berufsmässige Ehe- oder Partnerschaftsvermittlung von Personen oder an Personen im Ausland und führt die
 Aufsicht über die Vermittlungstätigkeit (Art. 406 c Abs. 1 OR);
-b) ist zuständig für den Vollzug des Bundesgesetzes über die Heimarbeit3);
+b) ist zuständig für den Vollzug des Bundesgesetzes über die Heimarbeit4);
 c) erteilt die im Schweizerischen Handelsamtsblatt zu veröffentlichende
 Bewilligung zur Ausgabe von Warenpapieren an Lagerhaltende
 (Art. 482 OR);
-d) büsst Lagerhaltende, die Warenpapiere ausstellen, ohne die gesetzliche Bewilligung zu besitzen (Art. 1155 OR).
+d) büsst Lagerhaltende, die Warenpapiere ausstellen, ohne die gesetzliche
+Bewilligung zu besitzen (Art. 1155 OR).
 2
-Das Handelsregisteramt führt das Handelsregister für das ganze Kantonsgebiet (Art. 1 Abs. 1 und 2 HregV4)) und ist zuständig zur Ausfällung von
-Ordnungsbussen (Art. 2 HregV5)).
+Das Handelsregisteramt führt das Handelsregister für das ganze Kantonsgebiet (Art. 1 Abs. 1 und 2 HregV5)) und ist zuständig zur Ausfällung von
+Ordnungsbussen (Art. 2 HregV6)).
 3
 Die Kantonstierärztin bzw. der Kantonstierarzt leitet das Vorverfahren bei
 der Gewährleistung im Viehhandel (Art. 5 VO betreffend das Verfahren bei
-der Gewährleistung im Viehhandel6)). *
+der Gewährleistung im Viehhandel7)). *
 § 8
 Gemeinderat
 1
@@ -137,12 +138,12 @@ a) kann bei gegebenem öffentlichen Interesse der Gemeinde den Auflagenvollzug e
 b) ist Wahlbehörde der Gantbeamtung.
 § 9*
 
-1)
 2)
 3)
 4)
 5)
 6)
+7)
 
 …
 
@@ -184,9 +185,9 @@ Die kantonalen Gerichte stellen der Schlichtungsbehörde die mietrechtlichen Urt
 § 10c *
 Beratung in Mietsachen
 1
-Die Volkswirtschaftsdirektion organisiert eine kantonale Beratung in
-Mietsachen, welche ihre Dienste unabhängig von der Schlichtungsbehörde
-in Mietsachen anbietet. Ort und Zeit der Beratung werden öffentlich bekannt gemacht. Die Kosten gehen zu Lasten des Kantons.
+Die Volkswirtschaftsdirektion organisiert eine kantonale Beratung in Mietsachen, welche ihre Dienste unabhängig von der Schlichtungsbehörde in
+Mietsachen anbietet. Ort und Zeit der Beratung werden öffentlich bekannt
+gemacht. Die Kosten gehen zu Lasten des Kantons.
 § 10d *
 Amtliche Formulare
 1
@@ -233,8 +234,8 @@ Kostenvorschusses abhängig gemacht werden.
 Die Annahme von Gegenständen, deren Versteigerung nicht zumutbar ist,
 kann verweigert werden.
 3
-Die Auftraggebenden haben der Gantbeamtung ein Verzeichnis des Steigerungsgutes einzureichen. Diese versteigert die Gegenstände gestützt auf
-die erhaltenen Angaben.
+Die Auftraggebenden haben der Gantbeamtung ein Verzeichnis des Steigerungsgutes einzureichen. Diese versteigert die Gegenstände gestützt auf die
+erhaltenen Angaben.
 
 5
 
@@ -313,13 +314,13 @@ Nach Beendigung der Versteigerung haben Protokollführende und Steigerungsleiten
 § 20
 Strafbestimmung
 1
-Verstösse gegen die Vorschriften dieses Gesetzes werden gemäss § 8 des
-Polizeistrafgesetzes1) mit Busse geahndet. Vorbehalten bleibt die Androhung von Bestrafung wegen Ungehorsams gemäss Art. 292 StGB2).
+Verstösse gegen die Vorschriften dieses Gesetzes werden gemäss Übertretungsstrafgesetz1) bestraft. Vorbehalten bleibt die Androhung von Bestrafung
+wegen Ungehorsams gemäss Art. 292 StGB2). *
 
 1)
 2)
 
-BGS 311.1
+BGS 312.1
 SR 311.0
 
 7
@@ -334,7 +335,7 @@ Erlasse aufgehoben, insbesondere:
 a) das Gesetz betreffend die Einführung des Schweizerischen Obligationenrechts für den Kanton Zug vom 30. Juni 19381);
 b) Gesetz über den Markt- und Hausierverkehr sowie über den Gewerbebetrieb im Kanton Zug vom 22. August 19012);
 2
-Der Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 11.März 1974 3) wird wie folgt geändert:4)
+Der Kantonsratsbeschluss über die Gebühren in Verwaltungs- und Zivilsachen (Verwaltungsgebührentarif) vom 11.März 19743) wird wie folgt geändert:4)
 3
 Das Gesetz über die öffentliche Beurkundung und die Beglaubigung in Zivilsachen vom 3. Juni 19465) wird wie folgt geändert:6)
 § 22
@@ -382,6 +383,7 @@ Beschluss
 26.08.2010
 26.08.2010
 26.08.2010
+23.05.2013
 
 Inkrafttreten
 01.01.2004
@@ -401,6 +403,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
+01.10.2013
 
 Element
 Erlass
@@ -420,6 +423,7 @@ Titel 2
 § 10c
 § 10d
 § 10e
+§ 20 Abs. 1
 
 Änderung
 Erstfassung
@@ -439,6 +443,7 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 27, 837
@@ -458,6 +463,7 @@ GS 30, 619
 GS 30, 619
 GS 30, 619
 GS 30, 619
+GS 2013/052
 
 9
 
@@ -482,6 +488,7 @@ Titel 2
 § 10d
 § 10e
 § 19
+§ 20 Abs. 1
 
 10
 
@@ -503,6 +510,7 @@ Beschluss
 26.08.2010
 26.08.2010
 28.08.2008
+23.05.2013
 
 Inkrafttreten
 01.01.2004
@@ -522,6 +530,7 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2009
+01.10.2013
 
 Änderung
 Erstfassung
@@ -541,6 +550,7 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 27, 837
@@ -560,3 +570,4 @@ GS 30, 619
 GS 30, 619
 GS 30, 619
 GS 29, 933
+GS 2013/052
