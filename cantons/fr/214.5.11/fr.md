@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.5.11"
 title: "Ausführungsreglement zum Gesetz über das Grundbuch"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/26467/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/26470/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5779"
 format: "pdf"
 ---
@@ -210,9 +210,13 @@ Art. 21
 
 …
 Art. 22
+
 3. Collaboration des propriétaires (Art. 16 LRF)
+
 1 Les propriétaires concernés par l’exécution des travaux d’établissement
+
 du registre foncier fédéral peuvent être tenus notamment
+
 a) de fournir les documents utiles qui sont en leur possession,
 b) d’indiquer les noms et les adresses des titulaires de droits réels limités
 sur leurs immeubles, et
@@ -222,7 +226,6 @@ c) de contribuer à la délimitation de l’assiette de servitudes.
 payer les frais supplémentaires résultant de son refus ; l’article 292 du code
 pénal suisse est réservé.
 II. Procédure des reconnaissances
-
 Art. 23
 1. Programme (Art. 23 LRF)
 Après avoir complété le cadastre transitoire, le conservateur ou la
@@ -267,9 +270,9 @@ a) Droits non inscrits
 Le conservateur ou la conservatrice peut se dispenser de solliciter les
 consentements nécessaires aux inscriptions de droits produits antérieurs à
 l’entrée en vigueur du code civil lorsque ces droits
+
 a) n’existent manifestement pas, ou
 b) ne peuvent pas être portés au registre foncier en raison de leur nature.
-
 Art. 28
 
 b) Défaut de consentement
@@ -377,10 +380,8 @@ Art. 36
 
 1. Décision (Art. 35 LRF)
 a) Proposition
-Lorsque toutes les décisions sur réclamation sont rendues, le conservateur
-ou la conservatrice adresse à la Direction, à l’intention du Conseil d’Etat, la
-proposition de mise en vigueur du registre foncier fédéral pour la commune
-ou partie de commune concernée.
+
+…
 Art. 37
 b) Publication
 1 La décision de mise en vigueur du registre foncier fédéral et la mise en
@@ -416,18 +417,19 @@ conservatrice reporte, sur les titres et actes hypothécaires produits, la
 désignation des immeubles telle qu’elle résulte du registre transitoire.
 2 Il ou elle y ajoute une nouvelle attestation d’inscription et, au besoin, une
 nouvelle déclaration de rang.
+3 S’il apparaît que des titres sont perdus, le conservateur ou la conservatrice
+attire l’attention des créanciers gagistes ou des créancières gagistes
+concernés sur les possibilités légales d’annulation de ces titres.
 8
 
 Registre foncier – R
 
 214.5.11
 
-3 S’il apparaît que des titres sont perdus, le conservateur ou la conservatrice
-
-attire l’attention des créanciers gagistes ou des créancières gagistes
-concernés sur les possibilités légales d’annulation de ces titres.
 4 Si la clarté l’exige, le conservateur ou la conservatrice peut établir de
+
 nouveaux titres.
+
 TITRE TROISIEME
 Tenue du registre foncier fédéral
 CHAPITRE PREMIER
@@ -442,15 +444,16 @@ a) Principe
 a) les communes des districts de la Broye, de la Glâne, de la Sarine et de
 la Veveyse,
 b) les communes du district de la Gruyère, à l’exception de la commune de
-Jaun (Bellegarde), et
+Jaun, et
 c) les communes suivantes du district du Lac : Barberêche, Bas-Vully,
-Courgevaux, Courtepin, Cressier, Haut-Vully, Meyriez, MiseryCourtion, Villarepos et Wallenried.
+Courgevaux, Courtepin (secteur Courtepin), Cressier, Haut-Vully,
+Meyriez, Misery-Courtion, Villarepos et Wallenried.
 2 Cette langue est l’allemand pour
 
 a) les communes du district de la Singine,
-b) la commune de Bellegarde, et
-c) les communes du district du Lac, à l’exception de celles qui sont citées
-à l’alinéa 1.
+b) la commune de Jaun, et
+c) les communes du district du Lac, à l’exception des communes et
+secteurs de commune cités à l’alinéa 1.
 Art. 44
 
 b) Traduction
@@ -459,19 +462,24 @@ Lorsqu’une traduction des registres d’une commune est ordonnée, la
 Direction désigne, sur la proposition de l’Autorité de surveillance, un
 traducteur ou une traductrice chargé-e de ces travaux.
 Art. 45
+
 bb) Procédure
-1 Lorsque la traduction est effectuée à l’occasion d’une procédure
+
+Lorsque la traduction est effectuée à l’occasion d’une procédure
 d’établissement du registre foncier fédéral, elle a lieu en même temps que
 la préparation des reconnaissances (art. 17 à 22 et art. 39 de la loi) ; elle fait
+également l’objet de l’enquête du registre foncier fédéral (art. 28 à 34 de la
+loi) ou du registre transitoire (art. 41 de la loi).
+1
+
 9
 
 Registre foncier – R
 
 214.5.11
 
-également l’objet de l’enquête du registre foncier fédéral (art. 28 à 34 de la
-loi) ou du registre transitoire (art. 41 de la loi).
 2 Dans les autres cas, la traduction est suivie d’une enquête publique, qui a
+
 pour objet la conformité des inscriptions des feuillets nouvellement traduits
 avec celles qui figurent sur les registres en vigueur ; les articles 29, 30 et 32
 à 35 de la loi sont applicables par analogie à la publication, à la durée et au
@@ -484,7 +492,9 @@ a) Plan (Art. 50 LRF)
 
 Les numéros des immeubles correspondent aux numéros figurant au plan.
 Art. 47
+
 b) Pièces justificatives (Art. 51 LRF)
+
 Le conservateur ou la conservatrice porte sur les pièces justificatives la date
 de la réquisition et le numéro correspondant du journal.
 Art. 48
@@ -499,9 +509,13 @@ a) Registre des propriétaires
 Le registre des propriétaires est tenu conformément aux instructions de
 l’Autorité de surveillance.
 Art. 50
+
 b) Registre des créanciers ou créancières
+
 1 Le registre des créanciers ou créancières est tenu sous forme de fiches ou
+
 par traitement électronique des données.
+
 2 Les fiches sont insérées dans les feuillets correspondants du grand livre.
 3 L’existence d’une fiche doit être indiquée sur le feuillet du grand livre.
 
@@ -520,6 +534,14 @@ Art. 53
 d) Registre de la correspondance
 
 …
+Art. 54
+
+e) Registre des inscriptions provisoires
+
+Lorsque le conservateur ou la conservatrice opère une inscription
+provisoire, au sens de l’article 961 CC, il ou elle peut soit porter au grand
+
+1
 
 10
 
@@ -527,10 +549,6 @@ Registre foncier – R
 
 214.5.11
 
-Art. 54
-e) Registre des inscriptions provisoires
-1 Lorsque le conservateur ou la conservatrice opère une inscription
-provisoire, au sens de l’article 961 CC, il ou elle peut soit porter au grand
 livre, outre l’indication « I.P. » (inscription provisoire), la référence au
 registre des inscriptions provisoires, soit opérer l’annotation complète dans
 le grand livre.
@@ -545,7 +563,7 @@ c) la durée de l’inscription, et
 d) la référence à la pièce justificative.
 Art. 54a
 
-4. Traitement électronique des données (Art. 53a LRF)
+4. Traitement électronique des données (Art. 46 al. 3 LRF)
 a) Principe
 Le registre foncier tenu par traitement électronique des données est
 progressivement introduit dans toutes les communes du canton.
@@ -570,29 +588,34 @@ civil).
 Art. 54c c) Mise en vigueur
 1 Dans le cas visé à l’article 54b al. 1 let. a, la mise en vigueur a lieu
 conformément aux articles 35 et 44 de la loi.
+2 Dans les cas visés à l’article 54b al. 1 let. b et c, la mise en vigueur des
+données informatiques du grand livre s’effectue lors de la validation par le
+conservateur ou la conservatrice.
 11
 
 Registre foncier – R
 
 214.5.11
 
-2 Dans les cas visés à l’article 54b al. 1 let. b et c, la mise en vigueur des
+3 Par
 
-données informatiques du grand livre s’effectue lors de la validation par le
-conservateur ou la conservatrice.
-3 Par validation, on entend le transfert dans le grand livre des données
+validation, on entend le transfert dans le grand livre des données
 introduites dans la base de saisie initiale.
-Art. 54d d) Avis
-Lorsque des inscriptions ne sont pas reportées sur le support informatique
-en application de l’article 54b al. 2, le conservateur ou la conservatrice en
-avise les personnes concernées.
-Art. 54e e) Immatriculation des parts de copropriété
-Les parts de copropriété peuvent ne pas être immatriculées au registre
-foncier comme immeubles lorsqu’elles sont détenues par des conjoints ou
-des partenaires enregistrés ou lorsqu’elles ne confèrent à leur titulaire que
-l’utilisation d’une place de parc, d’un garage, d’une cave ou d’un local
-analogue.
-Art. 54f f) Données personnelles
+
+Art. 54d
+
+d) Avis
+
+…
+Art. 54e
+
+e) Immatriculation des parts de copropriété
+
+…
+Art. 54f
+
+f) Données personnelles
+
 Un registre des personnes (propriétaires et autres ayants droit) est créé. Il
 peut contenir les données suivantes :
 a) le numéro de contribuable ;
@@ -603,72 +626,74 @@ e) le nom de célibataire ;
 f) le prénom de la personne liée par mariage ou par partenariat enregistré
 à la personne inscrite ;
 g) l’adresse postale.
-Art. 54g
-
-g) Accès aux données moyennant autorisation
-
-1 L’accès
-
-direct aux données a lieu dans une base de données séparée,
+Art. 54g g) Accès étendu aux données
+1 L’accès direct aux données a lieu dans une base de données séparée,
 destinée à la consultation.
-2 Les géomètres officiels ont droit à l’accès direct aux données du grand
-livre qui leur sont nécessaires pour accomplir les tâches de la mensuration
-officielle dont ils ou elles sont chargés.
-3 Ont également droit à l’accès direct :
+2 Ont un accès étendu, sur la base de conventions particulières :
 
+a) les personnes habilitées à dresser des actes authentiques dans le canton,
+les ingénieur-e-s géomètres officiels, les autorités fiscales et d’autres
+autorités, s’agissant des données dont ils ont besoin pour accomplir
+leurs tâches légales ;
+b) les banques, la Poste suisse, les caisses de pensions, les assurances et
+les institutions reconnues par la Confédération conformément à l’article
+76 al. 1 let. a de la loi fédérale du 4 octobre 1991 sur le droit foncier
+rural (LDFR), s’agissant des données dont elles ont besoin pour
+accomplir leurs tâches dans le domaine hypothécaire ;
+c) des personnes déterminées, s’agissant des données concernant les
+immeubles qui leur appartiennent, ou concernant les immeubles sur
+lesquels elles ont des droits, dans la mesure où ces données sont
+nécessaires à l’exercice de leur activité ou à la défense de leurs intérêts.
 12
 
 Registre foncier – R
 
 214.5.11
 
-a) les notaires habilités à dresser des actes authentiques dans le canton et
-les autorités fiscales, s’agissant des données qui leur sont nécessaires
-pour accomplir leurs tâches ;
-b) les autres autorités cantonales et communales ainsi que les
-établissements de droit public, s’agissant des données descriptives et
-des données concernant les rapports de propriété sur les immeubles, si
-elles leur sont nécessaires pour accomplir leurs tâches ;
-c) des personnes déterminées, s’agissant des données concernant les
-immeubles qui leur appartiennent et de données déterminées concernant
-les immeubles sur lesquels ces personnes ont des droits.
-4 Le Conseil d’Etat peut permettre l’accès direct à d’autres autorités,
-s’agissant des données descriptives et des données concernant les rapports
-de propriété sur les immeubles si elles leur sont nécessaires pour accomplir
-leurs tâches.
-5 S’agissant de l’accès indirect, l’article 970 du code civil s’applique.
+3 En ce qui concerne l’accès indirect aux données, l’article 970 du code
 
+civil s’applique.
 Art. 54h
 
 h) Modalités d’accès
-aux données a lieu au moyen d’une clé informatique. Il peut
-s’agir d’un mot de passe, d’une carte magnétique ou de tout autre moyen
+
+1 L’accès aux données a lieu par authentification informatique. Il peut s’agir
+
+d’un mot de passe, d’une carte magnétique ou de tout autre moyen
 technique permettant à l’utilisateur ou à l’utilisatrice l’accès direct au
 système informatique.
 
-1 L’accès
-
 2…
 3 Toute interrogation par les personnes qui ont un accès direct est contrôlée
+
 automatiquement et fait l’objet d’un procès-verbal.
+
 4 L’accès aux données entraîne la perception d’un émolument forfaitaire ou
+
 calculé par interrogation. Dans ce dernier cas, le décompte se fait
-automatiquement, sur la base du procès-verbal d’accès. L’ordonnance du
-29 avril 2002 fixant les émoluments du registre foncier est applicable.
-
-Art. 54i
-
-i) Autorisation d’accès
-
-1 L’accès doit être autorisé par le conservateur ou la conservatrice.
+automatiquement, sur la base du procès-verbal d’accès. Le tarif du 26
+octobre 2010 des émoluments fixes du registre foncier est applicable.
+Art. 54i i) Convention
+1 L’accès aux données est réglé dans une convention conclue entre
+l’utilisateur ou l’utilisatrice et le conservateur ou la conservatrice.
 2 Le conservateur compétent ou la conservatrice compétente est :
 
 a) celui ou celle de l’arrondissement où se situe l’immeuble ou les
 immeubles en cas de demande portant sur un seul arrondissement ;
 b) le premier ou la première saisi-e en cas de demande portant sur
 plusieurs arrondissements.
-3 Le conservateur ou la conservatrice contrôle régulièrement le respect de
-l’article 54g et, en cas d’abus, retire l’autorisation.
+3 Le conservateur ou la conservatrice contrôle régulièrement le respect des
+conditions d’accès et, en cas d’abus, limite ou retire le droit d’accès.
+4 Le refus, la limitation et le retrait du droit d’accès sont des décisions
+sujettes à recours, dans les trente jours dès leur notification, auprès de
+l’Autorité de surveillance du registre foncier. Celle-ci statue sous réserve
+de recours au Tribunal cantonal.
+Art. 54j j) Accès libre aux données (Art. 53a LRF)
+1 Toute personne peut accéder, par Internet, à l’état descriptif de
+l’immeuble, aux nom et prénom(s) du ou de la propriétaire et à la forme de
+propriété.
+2 L’accès aux données ne peut avoir lieu qu’en relation avec un immeuble
+déterminé. Le système d’information est protégé contre les appels en série.
 
 13
 
@@ -676,16 +701,6 @@ Registre foncier – R
 
 214.5.11
 
-4 L’autorisation d’accès
-
-et le retrait de l’autorisation sont des décisions
-sujettes à recours auprès de l’Autorité de surveillance du registre foncier,
-dans le délai de trente jours. Celle-ci statue, sous réserve de recours au
-Tribunal cantonal.
-Art. 54j j) Accès libre aux données (Art. 53a LRF)
-Toute personne peut accéder, par Internet, à partir du numéro de
-l’immeuble, à l’état descriptif de l’immeuble et aux nom et prénom du ou
-de la propriétaire.
 CHAPITRE 2
 Opérations au registre foncier
 Art. 55
@@ -717,22 +732,12 @@ mensuration officielle.
 4 L’article 944 CC est réservé.
 
 Art. 58
-
 b) Immeubles du domaine public
-
 1 Les immeubles du domaine public sont immatriculés avec l’indication
-
 « D.P. » (domaine public).
-
 2 Ils sont immatriculés au nom
 
 a) de l’Etat de Fribourg, s’il s’agit du domaine public cantonal, et
-14
-
-Registre foncier – R
-
-214.5.11
-
 b) de la commune concernée, s’il s’agit du domaine public communal.
 3…
 
@@ -746,6 +751,13 @@ Art. 60
 d) Signature des fiches
 
 …
+
+14
+
+Registre foncier – R
+
+214.5.11
+
 Art. 61
 e) Division ou réunion d’immeubles
 En cas de division ou de réunion d’immeubles, le conservateur ou la
@@ -768,19 +780,14 @@ d) …
 e) aux communes concernées.
 3 Le contenu précis de ces avis est déterminé par l’Autorité de surveillance.
 4 Les avis imposés par le droit fédéral sont réservés.
-5 Le Service du cadastre et de la géomatique est informé, par voie
+
+Le Service du cadastre et de la géomatique est informé, par voie
 informatique, de l’état de traitement des verbaux déposés au Registre
 foncier.
+5
 
 Art. 63 et 64
 …
-
-15
-
-Registre foncier – R
-
-214.5.11
-
 CHAPITRE 3
 Conditions des opérations au registre foncier
 Art. 65
@@ -797,47 +804,47 @@ aa) Réquisition
 1 Lorsqu’un gage doit grever des immeubles situés dans plusieurs
 arrondissements du canton, les documents remis au conservateur ou à la
 conservatrice doivent immédiatement faire apparaître cette situation.
-2 Il sera produit autant d’exemplaires de la pièce justificative qu’il y a
-d’arrondissements concernés.
-
-Art. 67
-bb) Procédure
-Le conservateur ou la conservatrice requis-e en premier informe
-immédiatement, notamment par téléphone, les autres conservateurs ou
-conservatrices concernés.
-Art. 68
-
-cc) Titres – émoluments
-
-1 Les titres hypothécaires sont établis par le premier conservateur ou la
-
-première conservatrice requis-e.
-
-2 Les émoluments proportionnels sont facturés par le premier conservateur
-
-ou la première conservatrice requis-e.
-
-Art. 69
-2. Décisions d’irrecevabilité et rejets (Art. 66 LRF)
-La nature et la date de la décision d’irrecevabilité ou de rejet sont
-consignées au journal ; le conservateur ou la conservatrice fait en outre un
-renvoi au dossier des rejets.
-CHAPITRE 4
-Recours à l’Autorité de surveillance
-Art. 70
-
-1. Avis au conservateur concerné (Art. 69 LRF)
-
-L’Autorité de surveillance saisie d’un recours contre une décision de rejet
-en informe immédiatement le conservateur ou la conservatrice concerné–e.
-
-16
+15
 
 Registre foncier – R
 
-Art. 71
-
 214.5.11
+
+2 Il sera produit autant d’exemplaires de la pièce justificative qu’il
+
+d’arrondissements concernés.
+
+y a
+
+Art. 67
+bb) Procédure
+Le conservateur ou la conservatrice requis-e informe immédiatement,
+notamment par téléphone, les autres conservateurs ou conservatrices
+concernés.
+Art. 68
+
+cc) Emoluments
+
+Les émoluments proportionnels sont facturés par le conservateur ou la
+conservatrice requis-e.
+Art. 69
+
+2. Décision d’irrecevabilité ou de rejet
+
+1
+
+La nature et la date de la décision d’irrecevabilité ou de rejet sont
+consignées au journal ; le conservateur ou la conservatrice fait en outre un
+renvoi au dossier des rejets.
+2 La décision est notifiée par écrit, avec accusé de réception.
+
+CHAPITRE 4
+Recours à l’Autorité de surveillance
+Art. 70
+1. Avis au conservateur concerné (Art. 69 LRF)
+L’Autorité de surveillance saisie d’un recours contre une décision de rejet
+en informe immédiatement le conservateur ou la conservatrice concerné–e.
+Art. 71
 
 2. Contenu de la décision (Art. 74 LRF)
 
@@ -853,6 +860,12 @@ f) les considérants de droit,
 g) le dispositif sur le fond et les frais,
 h) la date de la décision et la signature du président ou de la présidente et
 du ou de la secrétaire, et
+16
+
+Registre foncier – R
+
+214.5.11
+
 i) s’il y a lieu, l’indication de l’autorité et du délai de recours.
 Art. 72
 
@@ -867,15 +880,12 @@ b) les frais de chancellerie.
 CHAPITRE 5
 Emoluments
 Art. 72a
+1
 Pour chaque cas soumis au prélèvement de l’émolument proportionnel, le
 montant ne dépassera pas 5000 francs.
-
-17
-
-Registre foncier – R
-
-214.5.11
-
+2 Pour les transferts exonérés selon l’article 103 de la loi fédérale du 3
+octobre 2003 sur la fusion, la scission, la transformation et le transfert de
+patrimoine, l’émolument proportionnel ne dépassera pas 1000 francs.
 TITRE QUATRIEME
 Dispositions transitoires et finales
 CHAPITRE PREMIER
@@ -891,6 +901,12 @@ mise sur fiches de cadastres cantonaux.
 2 Les fiches précisent qu’il s’agit du cadastre cantonal.
 3 Les inscriptions sont reportées sans modifications du libellé.
 4…
+
+17
+
+Registre foncier – R
+
+214.5.11
 
 CHAPITRE 2
 Dispositions finales
@@ -919,12 +935,6 @@ f) l’arrêté du 12 août 1911 concernant l’inscription des servitudes et au
 droits réels au registre foncier,
 g) l’arrêté du 24 octobre 1911 instituant une commission pour surveiller
 l’établissement du registre des servitudes,
-18
-
-Registre foncier – R
-
-214.5.11
-
 h) l’arrêté du 12 juin 1914 concernant la fusion des bureaux de
 conservation du registre foncier de Bulle et de Gruyères,
 i) l’arrêté du 11 août 1919 concernant la fusion des bureaux du registre
@@ -939,6 +949,12 @@ m) l’arrêté du 16 septembre 1957 concernant l’Autorité de surveillance du
 registre foncier,
 n) l’arrêté du 3 mars 1967 concernant les sûretés à fournir par les
 conservateurs du registre foncier, et
+18
+
+Registre foncier – R
+
+214.5.11
+
 o) l’arrêté du 13 mai 1968 supprimant le bureau du registre foncier de
 Domdidier.
 Art. 75
@@ -947,6 +963,7 @@ Art. 75
 
 1 Ce règlement entre en vigueur le 1er janvier 1987.
 2 Il est publié dans la Feuille officielle, inséré dans le Bulletin des lois et
+
 imprimé en livrets.
 
 Approbation
@@ -960,5 +977,7 @@ canton de Fribourg l’autorisation de tenir le registre foncier informatisé
 (cf. FO 2000/20)
 3. l’ordonnance du 22.2.2005 : approuvé par le Département fédéral de
 justice et police le 13.4.2005
+4. l’ordonnance du 20.8.2013 : approuvé par le Département fédéral de
+justice et police le 9.11.2013
 
 19
