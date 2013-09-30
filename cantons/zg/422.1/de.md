@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "422.1"
 title: "Filmgesetz"
 lang: "de"
-version: "2004-01-01"
-source: "https://www.lexfind.ch/tolv/107482/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/107488/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20346"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Zug
 422.1
 
 Filmgesetz
-Vom 6. Juli 1972 (Stand 1. Januar 2004)
+Vom 6. Juli 1972 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1), und zur Vollziehung des
@@ -80,7 +80,9 @@ Liegen Einsprachen vor, so findet ein schriftliches Vernehmlassungsverfahren sta
 § 6
 Entscheid
 1
-Nach Abschluss des Prüfungsverfahrens fällt die Sicherheitsdirektion ihren Entscheid und eröffnet ihn dem Bewerber und allfällig weiteren Beteiligten in Form einer schriftlichen und begründeten Verfügung. *
+Nach Abschluss des Prüfungsverfahrens fällt die Sicherheitsdirektion ihren
+Entscheid und eröffnet ihn dem Bewerber und allfällig weiteren Beteiligten
+in Form einer schriftlichen und begründeten Verfügung. *
 2
 Mit der Bewilligung können im Rahmen des Bundesgesetzes Bedingungen
 und Auflagen verbunden werden.
@@ -102,8 +104,7 @@ Filmvorführung bedürfen keiner neuen Bewilligung.
 § 9
 Einleitung des Verfahrens
 1
-Das Verfahren zum dauernden oder vorübergehenden Entzug einer Vorführungsbewilligung im Sinne von Art. 19 des Bundesgesetzes wird durch
-Verfügung der Sicherheitsdirektion eröffnet. *
+Das Verfahren zum dauernden oder vorübergehenden Entzug einer Vorführungsbewilligung im Sinne von Art. 19 des Bundesgesetzes wird durch Verfügung der Sicherheitsdirektion eröffnet. *
 § 10
 Ermittlung des Sachverhaltes
 1
@@ -230,7 +231,7 @@ KRB vom 11. März 1974 über die Gebühren in Verwaltungs- und Zivilsachen, Verw
 § 24
 Übertretungen
 1
-Übertretungen dieses Gesetzes sowie der gestützt darauf erlassenen Verfügungen werden, soweit nicht Strafbestimmungen des Bundes zur Anwendung kommen, mit Busse gemäss § 8 des Polizeistrafgesetzes1) bestraft.
+Übertretungen dieses Gesetzes sowie der gestützt darauf erlassenen Verfügungen werden, soweit nicht Strafbestimmungen des Bundes zur Anwendung kommen, gemäss Übertretungsstrafgesetz1) bestraft. *
 2
 In leichten Fällen kann ein Verweis erteilt werden.
 
@@ -248,7 +249,7 @@ Der Regierungsrat hat dieses Gesetz zu vollziehen.
 
 6
 
-BGS 311.1
+BGS 312.1
 BGS 111.1
 
 422.1
@@ -274,6 +275,7 @@ Beschluss
 22.12.1998
 23.11.1999
 28.08.2003
+23.05.2013
 
 Inkrafttreten
 06.07.1972
@@ -295,6 +297,7 @@ Inkrafttreten
 01.01.1999
 01.01.2000
 01.01.2004
+01.10.2013
 
 Element
 Erlass
@@ -316,6 +319,7 @@ Erlass
 § 23 Abs. 1
 § 13 Abs. 3
 § 15
+§ 24 Abs. 1
 
 Änderung
 Erstfassung
@@ -337,6 +341,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 20, 183
@@ -358,6 +363,7 @@ GS 26, 191
 GS 26, 191
 GS 26, 471
 GS 27, 847
+GS 2013/052
 
 7
 
@@ -384,6 +390,7 @@ Erlass
 § 18 Abs. 3
 § 19 Abs. 1
 § 23 Abs. 1
+§ 24 Abs. 1
 
 8
 
@@ -407,6 +414,7 @@ Beschluss
 22.12.1998
 22.12.1998
 22.12.1998
+23.05.2013
 
 Inkrafttreten
 06.07.1972
@@ -428,6 +436,7 @@ Inkrafttreten
 01.01.1999
 01.01.1999
 01.01.1999
+01.10.2013
 
 Änderung
 Erstfassung
@@ -444,6 +453,7 @@ geändert
 geändert
 geändert
 aufgehoben
+geändert
 geändert
 geändert
 geändert
@@ -470,3 +480,4 @@ GS 26, 191
 GS 26, 191
 GS 26, 191
 GS 26, 191
+GS 2013/052
