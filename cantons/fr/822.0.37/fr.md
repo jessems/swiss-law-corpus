@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.37"
 title: "Verordnung über die Referenztarife der Spitäler und Geburtshäuser"
 lang: "fr"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/31607/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/31609/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6502"
 format: "pdf"
 ---
@@ -15,6 +15,7 @@ du 3 avril 2012
 
 fixant les tarifs de référence des hôpitaux et des maisons de
 naissance
+
 Le Conseil d’Etat du canton de Fribourg
 Vu la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal) ;
 Vu l’ordonnance du 14 février 2012 fixant les tarifs provisoires des
@@ -56,57 +57,42 @@ a) pour les prestations qui peuvent être fournies par un
 hôpital ou une maison de naissance du canton de
 Fribourg répertoriés dans la liste hospitalière
 fribourgeoise
-
-9 700.–
-
 b) pour les autres prestations
 
-11 200.–
+9 700.–
+10 800.–
 
 Art. 1a
 Le tarif de référence selon l’article 41 al. 1bis, 2e phr., LAMal pour les
 hospitalisations somatiques aiguës à la Aeskulap-Klinik, à Brunnen
 (Schwytz), est de 6596 francs par cas.
 Art. 2
-1 Les tarifs de référence selon l’article 41 al. 1 bis, 2e phr., LAMal pour les
+1 Les tarifs de référence selon l’article 41 al. 1bis, 2e phr., LAMal pour les
 
 hospitalisations somatiques non aiguës sont des forfaits journaliers et sont
 fixés comme il suit :
-
 Fr.
 
 a) réadaptation générale, générale de type neurologique et
 pulmonaire
-
 673.–
-
 b) réadaptation gériatrique
-
 670.–
-
 c) réadaptation cardio-vasculaire
-
 636.–
-
 d) réadaptation en paraplégie
-
 1 319.–
-
 e) neuroréhabilitation intensive
-
 763.–
-
-r) autres formes de réadaptation
-
+f) autres formes de réadaptation
 673.–
-
 g) soins palliatifs
 710.–
 2 Le jour d’admission et tous les jours du séjour hospitalier, sans le jour de
 sortie et sans les jours entiers de congé, font partie de la durée du séjour
 (application des règles et définitions pour la facturation SwissDRG).
 Art. 3
-1 Les tarifs de référence selon l’article 41 al. 1 bis, 2e phr., LAMal pour les
+1 Les tarifs de référence selon l’article 41 al. 1bis, 2e phr., LAMal pour les
 hospitalisations psychiatriques sont des forfaits journaliers et sont fixés
 comme il suit :
 Fr.
