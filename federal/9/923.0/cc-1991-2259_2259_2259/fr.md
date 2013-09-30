@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259"
 title: "Loi fédérale du 21 juin 1991 sur la pêche (LFSP)"
 short: "LFSP"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20100801-fr-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/2259_2259_2259/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1991-2259_2259_2259-20131001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la pêche
 923.0
 
 (LFSP1)
-du 21 juin 1991 (Etat le 1er août 2010)
+du 21 juin 1991 (Etat le 1er octobre 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 78, al. 4, et 79 de la Constitution2,3
@@ -163,7 +163,7 @@ longueurs minimales.
 
 923.0
 
-Loi fédérale
+LF
 
 Art. 5
 
@@ -231,12 +231,12 @@ Autorisation pour les interventions techniques
 
 ou le fond des eaux est soumise à une autorisation de l’autorité cantonale compétente en matière de pêche (autorisation relevant du droit de la pêche), si elle est de
 nature à compromettre la pêche.
-2 ...5
+2 …5
 
 5
 
 Abrogé par le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la simplification des
-procédures de décision (RO 1999 3071; FF 1998 2221).
+procédures de décision, avec effet au 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 
 3
 
@@ -338,7 +338,7 @@ RS 814.20
 
 923.0
 
-Loi fédérale
+LF
 
 2 Si, lors de l’examen d’un projet tendant à modifier les eaux, leur régime, leur
 cours, les rives ou le fond des eaux, on ne peut trouver aucune mesure permettant
@@ -390,14 +390,14 @@ la flore aquatiques.
 2 Les aides financières de la Confédération sont fixées en fonction de l’importance
 des mesures au sens de l’al. 1, let. a à c, relatives à la protection et à l’exploitation
 des poissons et des écrevisses; elles représentent au maximum 40 % des frais.8
-3 ...9
+3 …9
 
 7
 8
 
 9
 
-Nouvelle teneur selon le ch. 12 de l’annexe à la loi du 9 oct. 1992 sur la statistique
+Nouvelle teneur selon le ch. 12 de l’annexe à la LF du 9 oct. 1992 sur la statistique
 fédérale, en vigueur depuis le 1er août 1993 (RO 1993 2080; FF 1992 I 353).
 Nouvelle teneur selon le ch. II 32 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
@@ -446,7 +446,7 @@ utilisés le plus rapidement possible pour réparer le dommage.
 
 Section 7
 
-Dispositions pénales13
+Dispositions pénales
 
 Art. 16
 
@@ -454,15 +454,13 @@ Délits
 
 1 Sera puni d’une peine pécuniaire de 180 jours-amende au plus celui qui, intention-
 
-nellement, aura nui aux peuplements de poissons ou d’écrevisses ou en aura compromis l’existence: 14
+nellement, aura nui aux peuplements de poissons ou d’écrevisses ou en aura compromis l’existence:13
 
 10
 11
 
 12
 13
-
-14
 
 6
 
@@ -481,15 +479,12 @@ Nouvelle teneur selon le ch. I 18 de la LF du 18 juin 1999 sur la coordination e
 simplification des procédures de décision, en vigueur depuis le 1er janv. 2000
 (RO 1999 3071; FF 1998 2221).
 RS 836.1
-A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
-de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
 Nouvelle teneur selon le ch. II 4 de la LF du 19 mars 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3233; FF 2009 4887).
 
 923.0
 
-Loi fédérale
+LF
 
 c.
 
@@ -504,12 +499,12 @@ race ou de variété étrangère au pays ou à la région (art. 6, al. 4).
 
 2 Si l’auteur a agi par négligence, il sera passible d’une amende de 20 000 francs au
 
-plus.15
+plus.14
 Art. 17
 
 Contraventions
 
-1 Sera puni d’une amende de 20 000 francs au plus celui qui, intentionnellement:16
+1 Sera puni d’une amende de 20 000 francs au plus celui qui, intentionnellement:15
 
 a.
 
@@ -520,7 +515,7 @@ b.
 aura acquis, reçu en don ou écoulé des poissons, des écrevisses ou des organismes leur servant de pâture s’il savait ou devait présumer qu’ils avaient été
 obtenus par un acte punissable;
 
-c.17 aura contrevenu d’une autre manière aux dispositions de la présente loi, aux
+c.16 aura contrevenu d’une autre manière aux dispositions de la présente loi, aux
 prescriptions du Conseil fédéral qui prévoient la punissabilité de l’infraction
 ou à une décision individuelle faisant référence au présent article.
 2 La tentative et la complicité sont punissables.
@@ -530,7 +525,7 @@ Art. 18
 
 Application du droit pénal administratif
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif18
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif17
 s’appliquent par analogie aux actes punissables en vertu de la présente loi.
 Art. 19
 
@@ -543,10 +538,10 @@ graves ou réitérées.
 2 Le retrait administratif du droit de pêche par l’autorité cantonale compétente est
 réservé.
 
+14
 15
 16
 17
-18
 
 Nouvelle teneur selon le ch. II 4 de la LF du 19 mars 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3233; FF 2009 4887).
@@ -566,17 +561,18 @@ Pêche
 Poursuite pénale
 
 1 La poursuite pénale et le jugement des infractions sont du ressort des cantons.
-2 L’Office vétérinaire fédéral poursuit et juge les infractions en rapport avec l’impor-
+2 L’Office vétérinaire fédéral poursuit et juge les infractions commises lors de
+l’importation. S’il y a simultanément infraction à la loi du 18 mars 2005 sur les
+douanes18 ou à la loi du 12 juin 2009 sur la TVA19, l’Administration fédérale des
+douanes poursuit et juge ces infractions.20
+3 Si un acte constitue à la fois une infraction visée à l’al. 2 et une infraction à la loi
 
-tation. S’il y a simultanément infraction à la loi fédérale du 1er octobre 1925 sur les
-douanes19, l’enquête est menée par l’Administration fédérale des douanes, qui
-décerne aussi le mandat de répression.
-3 Si un acte constitue à la fois une infraction selon l’al. 2 et une infraction à la loi
-
-fédérale du 9 mars 1978 sur la protection des animaux20, à la loi fédérale du
-1er octobre 1925 sur les douanes, à la loi fédérale du 8 décembre 1905 sur le commerce des denrées alimentaires et de divers objets usuels21 ou à la loi du 1er juillet
-1966 sur les épizooties22, qui doivent être poursuivies par les mêmes autorités administratives, la peine encourue est celle qui est prévue pour l’infraction la plus grave;
-cette peine peut être augmentée de façon appropriée.
+fédérale du 16 mars 2012 sur les espèces protégées21, à la loi fédérale du
+16 décembre 2005 sur la protection des animaux22, à la loi du 18 mars 2005 sur les
+douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 9 octobre 1992 sur les
+denrées alimentaires23 ou à la loi du 1er juillet 1966 sur les épizooties24 et qu’elles
+sont poursuivies par la même autorité, la peine prévue pour l’infraction la plus grave
+est appliquée; cette peine peut être augmentée de manière appropriée.25
 
 Section 8
 
@@ -596,32 +592,31 @@ cantonaux chargés de la surveillance de la pêche dans les eaux frontière suis
 dans l’accomplissement de cette tâche, responsable également de l’application de la
 loi sur la pêche. Avant de rendre sa décision, elle consulte les cantons concernés.
 L’office et les autres services fédéraux concernés collaborent à l’exécution conformément aux art. 62a et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du
-gouvernement et de l’administration23.24
+gouvernement et de l’administration26.27
 
+18
 19
-
 20
-
 21
-
 22
 23
 24
+25
+26
+27
 
 8
 
-[RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
-1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2
-ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1
-art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131
-al. 1]. Voir actuellement la loi du 18 mars 2005 sur les douanes (RS 631.0).
-[RO 1981 562 1064, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3,
-2006 2197 annexe ch. 45. RO 2008 2665 art. 43]. Voir actuellement la LF du 16 déc.
-2005 (RS 455).
-[RS 4 475; RO 1979 1758, 1985 1992 ch. I 1, 1991 362 ch. II 404. RO 1995 1469
-art. 58 let. a]. Voir actuellement la loi du 9 oct. 1992 sur les denrées alimentaires
-(RS 817.0)
+RS 631.0
+RS 641.20
+Nouvelle teneur selon le ch. 6 de l’annexe 1 à la LF du 16 mars 2012 sur les espèces
+protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).
+RS 453
+RS 455
+RS 817.0
 RS 916.40
+Nouvelle teneur selon le ch. 6 de l’annexe 1 à la LF du 16 mars 2012 sur les espèces
+protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).
 RS 172.010
 Introduit par le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
@@ -629,11 +624,11 @@ FF 1998 2221).
 
 923.0
 
-Loi fédérale
+LF
 
 5 Si la procédure définie à l’al. 4 n’est pas adaptée à certaines tâches, le Conseil
 
-fédéral réglemente l’exécution de celles-ci par les services fédéraux concernés.25
+fédéral réglemente l’exécution de celles-ci par les services fédéraux concernés.28
 Art. 22
 
 Cantons
@@ -643,7 +638,7 @@ Cantons
 combe pas à la Confédération.
 2 Ils édictent les dispositions nécessaires.
 
-Art. 22a26
+Art. 22a29
 
 Information et conseils
 
@@ -691,15 +686,15 @@ Approbation d’actes législatifs cantonaux
 cantons soumettent à l’approbation de la Confédération leurs dispositions
 d’exécution concernant:
 
-25
+28
 
-26
+29
 
 Introduit par le ch. I 18 de la LF du 18 juin 1999 sur la coordination et la simplification
 des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071;
 FF 1998 2221).
 Introduit par le ch. 3 de l’annexe à la LF du 21 déc. 1995, en vigueur depuis
-le 1er juillet 1997 (RO 1997 1155; FF 1993 II 1337).
+le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 
 9
 
@@ -722,8 +717,8 @@ les espèces et les races menacées (art. 5).
 2 Les actes législatifs dont la durée de validité n’excède pas trois mois ne sont pas
 
 soumis à l’approbation.
-Art. 26a27
-Art. 26b28
+Art. 26a30
+Art. 26b31
 
 Section 9
 
@@ -733,9 +728,9 @@ Art. 27
 
 Abrogation et modification de lois fédérales
 
-1. La loi fédérale du 14 décembre 1973 sur la pêche29 est abrogée.
-2. et 3. ...30
-Art. 2831
+1. La loi fédérale du 14 décembre 1973 sur la pêche32 est abrogée.
+2. et 3. …33
+Art. 2834
 Art. 29
 
 Référendum et entrée en vigueur
@@ -754,29 +749,29 @@ qui suit un délai de deux ans après l’acceptation de la loi par le peuple.
 3 L’art. 6 entre en vigueur après l’échéance du délai référendaire ou lorsque la loi a
 
 été acceptée par le peuple.
-Date de l’entrée en vigueur32: 1er janvier 1994
+Date de l’entrée en vigueur35: 1er janvier 1994
 Art. 6: 1er octobre 1991
-27
-
-28
-
-29
 30
+
 31
+
 32
+33
+34
+35
 
 10
 
-Introduit par le ch. 11 de l’annexe à la loi du 21 mars 2003 sur le génie génétique
-(RO 2003 4803; FF 2000 2283). Abrogé par le ch. 129 de l’annexe à la loi du 17 juin
-2005 sur le Tribunal administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF
-2001 4000).
+Introduit par le ch. 11 de l’annexe à la LF du 21 mars 2003 sur le génie génétique
+(RO 2003 4803; FF 2000 2283). Abrogé par le ch. 129 de l’annexe à la LF du
+17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069;
+FF 2001 4000).
 Anciennement art. 26a. Introduit par le ch. I 18 de la LF du 18 juin 1999 sur la
 coordination et la simplification des procédures de décision (RO 1999 3071;
-FF 1998 2221). Abrogé par le ch. 129 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, avec effet au 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
+FF 1998 2221). Abrogé par le ch. 129 de l’annexe à la LF du 17 juin 2005 sur le TAF,
+avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
 [RO 1975 2345 2589, 1985 660 ch. I 81, 1992 1860 art. 75 ch. 1]
-Les modifications peuvent être consultées au RO 1991 2259.
+Les mod. peuvent être consultées au RO 1991 2259.
 Abrogé par le ch. II 51 de la LF du 20 mars 2008 relative à la mise à jour formelle du
 droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
 ACF du 1er oct. 1991
