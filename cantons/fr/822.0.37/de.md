@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "822.0.37"
 title: "Verordnung über die Referenztarife der Spitäler und Geburtshäuser"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/31607/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/31609/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6502"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ werden können
 
 b) für alle übrigen Leistungen
 
-11 200.–
+10 800.–
 
 Art. 1a
 Der Referenztarif gemäss Artikel 41 Abs. 1bis, 2. Satz, KVG für
