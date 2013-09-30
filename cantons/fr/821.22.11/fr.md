@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.22.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über Betäubungsmittel"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/25030/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/25032/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5568"
 format: "pdf"
 ---
@@ -175,7 +175,7 @@ la lettre S, marquée au crayon rouge.
 2 Il en est de même des copies insérées au registre des ordonnances.
 
 Art. 14
-1 Les pharmaciens sont tenus d’établir, au 1 er janvier de chaque année, le
+1 Les pharmaciens sont tenus d’établir, au 1er janvier de chaque année, le
 relevé exact des stocks de stupéfiants qu’ils détiennent.
 2 A cet effet, ils remplissent et signent les formules d’inventaires et de
 mouvements remises par le pharmacien cantonal et les lui renvoient
@@ -245,6 +245,12 @@ Art. 21
 Les infractions au présent arrêté, qui ne sont pas prévues aux articles 19 à
 28 de la loi fédérale, sont passibles de l’amende infligée par le juge
 ordinaire.
+Art. 21a
+
+Amendes d’ordre
+
+Les agents de la Police cantonale sont compétents pour infliger les amendes
+d’ordre au sens de l’article 28b de la loi fédérale.
 Art. 22
 
 Disposition abrogatoire
