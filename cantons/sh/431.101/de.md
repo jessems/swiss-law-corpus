@@ -3,16 +3,17 @@ jurisdiction: "SH"
 number: "431.101"
 title: "Verordnung über das Einwohnerregister"
 lang: "de"
-version: "2009-10-01"
-source: "https://www.lexfind.ch/tolv/74665/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/74666/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14796"
 format: "pdf"
 ---
 
 431.101
+
 Verordnung
 über das Einwohnerregister
-vom 22. September 2009
+vom 2. Juli 2013
 
 Der Regierungsrat des Kantons Schaffhausen,
 gestützt auf Art. 96a des Gemeindegesetzes vom 17. August 1998,
@@ -20,1747 +21,211 @@ verordnet:
 
 1.
 
-Allgemeine Bestimmungen
+Einwohnerregister
 
 §1
-1
-Die Gemeinden führen im Einwohnerregister die Daten, die ge- Inhalt des
-mäss Art. 6 des Registerharmonisierungsgesetzes und Art. 88 des Einwohnerregisters
+1 Die Gemeinden führen im Einwohnerregister die Daten, die geInhalt des Einmäss Art. 6 des Registerharmonisierungsgesetzes und Art. 88 des wohnerregisters
 Gemeindegesetzes obligatorisch sind.
-2
-Die Merkmalsausprägungen der Daten sowie die Nomenklaturen
+2 Die Merkmalsausprägungen der Daten sowie die Nomenklaturen
 und Kodierschlüssel richten sich nach dem amtlichen Katalog des
 Volkswirtschaftsdepartementes, soweit sie nicht durch das Bundesamt für Statistik festgelegt worden sind.
+
 §2
-Die Leitung von Kollektivhaushalten gemäss Art. 2 der Register- Meldepflicht der
-harmonisierungsverordnung, insbesondere von Spitälern, Alters- Kollektivhaushalte
-und Pflegeheimen, Wohn- und Erziehungsheimen für Kinder und
-Jugendlichen oder Institutionen für behinderte Personen, Einrichtungen für den Straf- und Massnahmenvollzug etc., meldet der das
-Einwohnerregister führenden Stelle jeweilen bis 15. Januar des
-Folgejahres alle Personen, die sich im vorangehenden Jahr mehr
-als drei Monate in der Einrichtung aufgehalten haben oder sich seit
-mehr als drei Monaten aufhalten.
-2
-Die Meldung umfasst:
-a) Versichertennummer nach Art. 50c des Bundesgesetzes vom
-20. Dezember 1946 über die Alters- und Hinterlassenenversicherung;
-b) amtlicher Name;
-c) Vorname;
 1
-
-Amtsblatt 2009, S. 1393
-Schaffhauser Rechtsbuch 1997
-
-1/2010
-
-1
-
-431.101
-
-Verordnung über das Einwohnerregister
-
-d) Geburtsdatum;
-e) Geschlecht;
-f) Zivilstand;
-g) Staatsangehörigkeit;
-h) Zuzugsdatum;
-i) Wegzugsdatum;
-j) Gemeinde des Hauptwohnsitzes;
-k) Wohnadresse.
-
-Nachführung
-von Daten von
-Amtes wegen
-
-Nachführung
-des eidgenössischen
-Gebäude- und
-Wohnungsregisters
-
-Heimatausweis
-
-2
-
-§3
-1
-Die registerführende Stelle kann Änderungen von Daten, die ihr zu
-Kenntnis gelangen, im Register nachführen.
+Die registerführende Stelle führt Änderungen von Daten, die ihr Nachführung
+zur Kenntnis gelangen, im Register nach, sobald alle benötigten von Daten
+Mutationsmerkmale vorliegen.
 2
 Änderungen im Personenstand gemäss Art. 39 ZGB dürfen nur
 aufgrund von Mitteilungen der zivilstandsamtlichen Behörden im
 Register eingetragen werden, Änderungen des Berufes nur, wenn
 es die betroffene Person verlangt.
-§4
-1
-Die Baupolizeibehörde der Gemeinde führt das eidgenössische
-Gebäude- und Wohnungsregister nach und bereinigt Eintragungen,
-die nicht mehr zutreffen.
-2
-Sie trägt insbesondere ins eidgenössische Gebäude und Wohnungsregister ein:
-a) Gebäude, die ganz oder teilweise für Wohnzwecke neu genutzt
-beziehungsweise umgenutzt werden, spätestens einen Monat
-nach Baubeginn;
-b) neu erstellte Wohnungen einen Monat vor dem Bezug, spätestens aber mit der baupolizeilichen Abnahme der Baute.
-§5
-Wer sich vorübergehend ausserhalb der Gemeinde, in der er niedergelassen ist, aufhalten will, kann die Ausstellung eines Heimatausweises verlangen.
 
+§3
+1
+Die Leitung von Kollektivhaushalten gemäss Art. 2 der Register- Meldepflicht der
+harmonisierungsverordnung, insbesondere von Spitälern, Alters- Kollektivhaus-
+
+halte
+
+Amtsblatt 2013, S. 961
 Schaffhauser Rechtsbuch 1997
+
+1/2014
+
+1
 
 431.101
 
 Verordnung über das Einwohnerregister
 
+und Pflegeheimen, Wohn- und Erziehungsheimen für Kinder und
+Jugendliche oder Institutionen für behinderte Personen, Einrichtungen für den Straf- und Massnahmenvollzug, meldet der registerführenden Stelle jeweils bis 15. Januar des Folgejahres alle Personen,
+die sich im vorangehenden Jahr mehr als drei Monate in der Einrichtung aufgehalten haben oder sich seit mehr als drei Monaten
+aufhalten.
+2 Die Leitung von Kollektivhaushalten kann, im Einverständnis mit
+dem Bundesamt für Statistik, dem Bundesamt die Meldung direkt
+zustellen.
+§4
+Heimatausweis
+
+Wer sich vorübergehend ausserhalb der Gemeinde, in der er niedergelassen ist, aufhalten will, kann bei der registerführenden Stelle die Ausstellung eines Heimatausweises verlangen.
+
 2.
 
-Bekanntgabe und Nutzung von Registerdaten
+Kantonale Personendatenplattform
 
+§5
+Koordinationsstelle
+
+Das Amt für Justiz und Gemeinden ist die gemäss Art. 9 des Registerharmonisierungsgesetzes (RHG) zuständige kantonale Koordinationsstelle.
 §6
-Der Gemeinderat legt die kommunalen Stellen fest, denen die An- Nutzung der
-meldungen und die das Register betreffenden Änderungen für die Einwohnerregisterdaten für
-Erfüllung ihrer Aufgaben bekannt zu geben sind. Vorbehalten bleibt kommunale
-Zwecke
-das Datenschutzgesetz.
-§7
-1
-Die registerführende Stelle gibt dem Amt für Justiz und Gemein- Mitteilungen an
-den die Todesfälle von Personen mit letztem Wohnsitz in der Ge- andere
-Amtsstellen
-meinde bekannt.
+
+Bezugsberechtigte Stellen
+
 2
-Sie nimmt die Meldungen über Militärdienstpflichtige und Personen, die sich freiwillig zum Militärdienst gemeldet haben, an den
-Kreiskommandanten gemäss Art. 28 der Verordnung über das mili1)
-tärische Kontrollwesen vom 10. Dezember 2004 vor.
+
+1
+Kantonale Stellen, welche zur Erfüllung ihrer Aufgaben Personendaten benötigen, beziehen diese von der kantonalen Personendatenplattform, sofern keine besonderen Register oder Datensammlungen vorhanden sind. Als kantonale Stellen gelten die kantonalen Justiz- und Strafverfolgungsbehörden gemäss Justizge1)
+setz und die Dienststellen im engeren Sinn der Organisationsver2)
+ordnung .
+2
+Haben Gemeinden eigenen Stellen die Einsicht auf das Einwohnerregister gewährt, können diese Stellen die Daten der eigenen
+Gemeinde auch von der Personendatenplattform beziehen. Liegt
+ein Zusammenarbeitsvertrag gestützt auf Art. 110 ff. des Gemeindegesetzes vor, so erhält die beauftragte Stelle das Recht, die Daten der Personendatenplattform im selben Umfang zu beziehen,
+wie die ursprüngliche Stelle. Der Zusammenarbeitsvertrag ist dem
+Amt für Justiz und Gemeinden vor der personenbezogenen Freischaltung einzureichen.
+3
+Anerkannte Kirchgemeinden sowie die den Departementen bloss
+zugeordneten Anstalten, Trägerschaften, Fachstellen und Verwal-
+
+Schaffhauser Rechtsbuch 1997
+
+Verordnung über das Einwohnerregister
+
+431.101
+
+tungseinheiten können beim Amt für Justiz und Gemeinden ein
+Gesuch zum Bezug der Daten für ihre Zwecke stellen. Der Kreis
+der zugriffsberechtigten Personen ist genau zu bezeichnen.
+4 Die Berechtigung umfasst die Merkmale und Merkmalsausprägungen. Die Freigabe folgender Merkmale erfolgt jedoch nur aufgrund einer nachgewiesenen Rechtsgrundlage in einem Gesetz im
+formellen Sinn:
+a) Versichertennummer (AHVN13);
+b) Konfessionszugehörigkeit;
+c) Beschränkung der Handlungsfähigkeit;
+d) Stimm- und Wahlrecht;
+e) ZAR-/ZEMIS-Nummer.
+§7
+Wer verpflichtet ist, der Einwohnergemeinde eine Änderung des Nutzung der
+Wohn- oder Aufenthaltsortes sowie einen Umzug innerhalb der PersonendaGemeinde bekannt zu geben, hat seine Meldepflicht auch gegen- tenplattform im
+Sinne von Art.
+über folgenden Stellen erfüllt:
+89a Gemeindegesetz
+a) kantonale Steuerverwaltung;
+b) Amt für Militär und Zivilschutz.
 §8
-Die im Anhang bezeichneten kantonalen Stellen sind berechtigt, Nutzung der
-die Daten der kantonalen Plattform «Personendaten» für Verwal- kantonalen
-Plattform
-tungszwecke im festgelegten Umfang einzusehen beziehungswei- «Personendaten»
-se zu nutzen.
+1
+Der Antrag auf Zugang zur Personendatenplattform geht an das Freischaltung
+Amt für Justiz und Gemeinden. Es prüft die Berechtigung und kann der Personendaten
+diesbezüglich Unterlagen einfordern.
+2 Der Antrag enthält die Bezeichnung der Mutationsereignisse gemäss eCH-0020 sowie der benötigten Merkmale. Eine Liste mit den
+möglichen Mutationsereignissen kann beim Amt für Justiz und Gemeinden oder beim Informatikunternehmen von Kanton und Stadt
+Schaffhausen (KSD) bezogen werden. Weiter ist anzugeben, wie
+die Datenlieferungen erfolgen sollen. Es bestehen folgende Möglichkeiten:
+a) Einzelabfragen;
+b) Meldungen anhand von Listen;
+c) automatische Überführung der Daten in ein bei der Dienststelle
+vorhandenes System.
+3 Ist eine gesetzliche Grundlage für die Aufgabenerfüllung nachgewiesen und die Stelle ins kantonale Informatiknetz integriert, erteilt
+das Amt für Justiz und Gemeinden der KSD den Auftrag zur personenbezogenen Freischaltung für die Merkmale und Merkmalsausprägungen. Die Freischaltung bei Personalwechsel innerhalb der-
+
+Schaffhauser Rechtsbuch 1997
+
+1/2014
+
+3
+
+431.101
+
+Verordnung über das Einwohnerregister
+
+selben kantonalen oder kommunalen Stelle erfolgt durch die KSD,
+die Freischaltung von Personen von Kirchgemeinden und zugeordneten Organisationen im Sinn von § 6 Abs. 3 und der Merkmale
+gemäss § 6 Abs. 4 jedoch nur im Einverständnis mit dem Amt für
+Justiz und Gemeinden.
+4 Tritt das Mutationsereignis ein, werden der berechtigten Stelle die
+mit dem Mutationsereignis zusammenhängenden Merkmale geliefert. Die Daten werden über eine geschützte Leitung medienbruchfrei an die nachgelagerten Systeme übermittelt.
 §9
-Die Einwohnerregisterdaten können für kantonale statistische Zwe- Nutzung zu
-cke genutzt werden. Vorbehalten bleibt Art. 12 des kantonalen Da- statistischen
-Zwecken
-tenschutzgesetzes. Die Art. 14 bis 16 des Bundesstatistikgesetzes
-gelten sinngemäss.
+Gebühren
+
+Für den Bezug von Daten von der kantonalen Personendatenplattform werden keine Gebühren erhoben.
+§ 10
+
+Datenschutz
+
+Die berechtigten Stellen dürfen die Daten ausschliesslich für die
+Erfüllung ihrer Aufgaben einsehen und nutzen.
+2 Die Einwohnerregisterdaten können für kantonale statistische
+Zwecke genutzt werden. Vorbehalten bleibt Art. 12 des kantonalen
+Datenschutzgesetzes. Die Art. 14 bis 16 des Bundesstatistikgesetzes gelten sinngemäss.
+3 Im Übrigen ist die Weitergabe der Daten an Dritte Sache der registerführenden Gemeinde und richtet sich nach dem Datenschutzgesetz.
+4 Der Datenverkehr über die Personendatenplattform kann durch
+die KSD zu Kontrollzwecken aufgezeichnet werden.
+1
+
+§ 11
+Verzeichnis
+
+Das Amt für Justiz und Gemeinden führt ein Verzeichnis.
+Es enthält diejenigen Stellen, welche die Daten der Personendatenplattform einsehen oder im Sinne von Art. 89a des Gemeindegesetzes nutzen sowie die Merkmale und Mutationsereignisse.
+3
+Das Amt für Justiz und Gemeinden stellt das Verzeichnis auf Anfrage zu.
+1
+2
 
 3.
 
 Schlussbestimmungen
 
-§ 10
-1
-Inkrafttreten
-Diese Verordnung tritt am 1. Oktober 2009 in Kraft.
-2
-Sie ist im Amtsblatt zu veröffentlichen 2) und in die kantonale Gesetzessammlung aufzunehmen.
-Fussnoten:
-1) SR 511.22.
-2) Amtsblatt 2009, S. 1393.
-
-Schaffhauser Rechtsbuch 1997
-
-1/2010
-
-3
-
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-
-X
-X
-X
-
-X
-
-lit. i) Heimatort
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-lit. j) Geschlecht
-X
-
-lit. k) Zivilstand
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-lit. h) Geburtsdatum und -ort
-
-X
-
-X
-
-X
-
-X
-
-lit. g) Wohn- und Zustelladresse
-
-X
-X
-
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
-X
-X
-X
-X
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-lit. f) Vornamen
-
-X
-X
-
-X
-
-lit. e) Amtlicher Name
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-X
-X
-
-X
-X
-X
-
-X
-
-X
-X
-
-X
-X
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-lit. r) Wegzugsdatum und Zielgemeinde
-X
-
-lit. q) Zuzugsdatum und Herkunftsgemeinde
-X
-X
-
-lit. p) Niederlassungs- / Aufenthaltsgemeinde
-X
-
-lit. o) Niederlassung / Aufenthalt
-lit. m) Staatsangehörigkeit
-
-X
-X
-
-X
-
-lit. s) Umzugsdatum in der Gemeinde
-lit. n) Art des Ausländerausweises
-X
-X
-
-lit. l) Zugehörigkeit Religionsgemeinschaft
-
-lit. t) Stimm- und Wahlrechte
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-X
-
-X
-
-lit. e) Krankenversicherung
-
-X
-
-lit. f) Feuerwehrpflicht
-
-X
-X
-X
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-X
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-lit. h) ZAR- beziehungsweise ZEMIS-Nummer
-
-X
-X
-
-lit. g) Haushalt- und/oder Familiennummer
-
-X
-
-lit. i) Beruf und Art der Erwerbstätigkeit
-
-Art. 88 Gemeindegesetz
-
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-lit. d) Gesetzliche Vertretung
-X
-
-X
-
-X
-X
-X
-
-lit. c) Beschränkung der Handlungsfähikgeit
-X
-X
-X
-
-X
-
-lit. b) Name und Vornamen der Eltern
-X
-
-X
-
-X
-X
-
-lit. a) Andere Vor- und Nachnamen
-X
-X
-
-lit. u) Todesdatum
-
-Anhang zur Verordnung über das Einwohnerregister vom 22. September 2009
-Art. 6 RHG
-
-Berechtigung zum elektronischen Bezug
-der Daten und zur Nutzung für
-Verwaltungszwecke
-Staatskanzlei
-Staatskanzlei
-Departement des Innern
-Sozialversicherungsamt
-Gewerbepolizei / Jagd und Fischerei
-Ausländeramt / Passbüro / Asylbüro
-Rechtsdienst DI
-Sozialamt
-Erziehungsdepartement
-Berufsbildung
-Kantonsschule
-Schulverwaltungen Gemeinden und Kanton
-Baudepartement
-Planungs- und Naturschutzamt
-
-lit. d) Wohnungsidentifikator
-
-lit. b) Gemeindenummer
-
-Finanzdepartement
-Amt für Militär und Zivilschutz
-Kantonale Steuerverwaltung
-Kantonale Pensionskasse
-Schaffhauser Polizei
-Verkehrsstrafamt
-
-Volkswirtschaftsdepartement
-Amt für Grundstückschätzungen
-Amt für Justiz und Gemeinden
-Arbeitsamt - FLAM und BGSA-Inspektorat
-Arbeitsamt - RAV
-Arbeitsamt - Arbeitsbewilligungen
-Landwirtschaftsamt
-Staatsanwaltschaft
-Wirtschaftsamt
-
-lit. c) Gebäudeidentifikator
-
-lit. a) Versichertennummer
-
-Justiz
-Betreibungsämter / Konkursamt
-
-Schaffhauser Rechtsbuch 1997
+§ 12
+Aufhebung bisherigen Rechts
 
 4
 
-Verordnung über das Einwohnerregister
-
-431.101
-
-431.101
-
-Verordnung über das Einwohnerregister
-
-lit. b) Gemeindenummer
-
-X
-
-lit. c) Gebäudeidentifikator
-
-X
-
-lit. d) Wohnungsidentifikator
-X
-X
-X
-
-X
-
-X
-
-X
-X
-X
-
-X
-
-lit. f) Vornamen
-
-X
-
-X
-X
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-X
-X
-
-X
-
-lit. i) Heimatort
-
-X
-X
-X
-
-X
-
-lit. j) Geschlecht
-
-X
-
-X
-
-lit. e) Amtlicher Name
-
-lit. g) Wohn- und Zustelladresse
-X
-
-lit. h) Geburtsdatum und -ort
-
-X
-X
-
-X
-X
-X
-
-X
-
-lit. k) Zivilstand
-
-X
-
-X
-X
-X
-
-X
-
-X
-
-X
-
-lit. l) Zugehörigkeit Religionsgemeinschaft
-
-Anhang zur Verordnung über das Einwohnerregister vom 22. September 2009
-Art. 6 RHG
-
-X
-
-Elektronische Meldung bestimmter
-Ereignisse
-Departement des Innern
-Sozialversicherungsamt
-Ausländeramt
-
-Erziehungsdepartement
-Berufsbildung
-Schulverwaltungen Gemeinden und Kanton X
-
-X
-X
-
-Volkswirtschaftsdepartement
-Amt für Justiz und Gemeinden
-
-X
-X
-
-Finanzdepartement
-Amt für Militär und Zivilschutz
-Kantonale Steuerverwaltung
-Schaffhauser Polizei
-
-Justiz
-Besondere Schlichtungsstellen
-Betreibungsämter / Konkursamt
-
-lit. a) Versichertennummer
-
-lit. m) Staatsangehörigkeit
-
-X
-
-lit. n) Art des Ausländerausweises
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-X
-
-lit. r) Wegzugsdatum und Zielgemeinde
-
-X
-X
-
-X
-
-X
-X
-
-lit. s) Umzugsdatum in der Gemeinde
-
-X
-
-X
-
-X
-X
-X
-
-X
-X
-
-X
-
-X
-X
-
-X
-X
-X
-
-lit. q) Zuzugsdatum und Herkunftsgemeinde
-
-lit. o) Niederlassung / Aufenthalt
-lit. p) Niederlassungs- / Aufenthaltsgemeinde
-
-lit. t) Stimm- und Wahlrechte
-X
-X
-
-X
-
-X
-X
-X
-
-X
-
-lit. u) Todesdatum
-
-X
-X
-X
-
-lit. a) Andere Vor- und Nachnamen
-
-X
-
-lit. c) Beschränkung der Handlungsfähikgeit
-X
-X
-
-X
-
-X
-X
-
-lit. d) Gesetzliche Vertretung
-lit. e) Krankenversicherung
-
-X
-
-lit. f) Feuerwehrpflicht
-
-X
-
-lit. g) Haushalt- und/oder Familiennummer
-
-X
-
-Art. 88 Gemeindegesetz
-
-X
-
-X
-X
-X
-
-lit. b) Name und Vornamen der Eltern
-
-lit. h) ZAR- beziehungsweise ZEMIS-Nummer
-X
-
-X
-X
-
-X
+Mit dem Inkrafttreten dieser Verordnung wird die Verordnung über
+das Einwohnerregister vom 22. September 2009 aufgehoben.
 
 Schaffhauser Rechtsbuch 1997
 
-lit. i) Beruf und Art der Erwerbstätigkeit
+Verordnung über das Einwohnerregister
 
-1/2010
+§ 13
+§ 7 tritt ein Jahr nach Inkrafttreten der Verordnung in Kraft.
+
+431.101
+
+Übergangsbestimmungen
+
+§ 14
+1 Diese Verordnung tritt am 1. Oktober 2013 in Kraft.
+Inkrafttreten
+2 Sie ist im Amtsblatt zu veröffentlichen 3) und in die kantonale Gesetzessammlung aufzunehmen.
+
+Fussnoten:
+1) SHR 173.200.
+2) SHR 172.101.
+3) Amtsblatt 2013, S. 961.
+
+Schaffhauser Rechtsbuch 1997
+
+1/2014
 
 5
 
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-lit. b) Gemeindenummer
-X
-
-lit. a) Versichertennummer
-X
-X
-
-X
-
-X
-
-X
-
-lit. d) Wohnungsidentifikator
-
-X
-
-lit. c) Gebäudeidentifikator
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-X
-
-X
-
-X
-
-X
-X
-X
-X
-
-X
-
-lit. e) Amtlicher Name
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-X
-
-X
-
-X
-
-X
-X
-X
-X
-
-X
-
-lit. f) Vornamen
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-X
-
-X
-
-X
-
-X
-X
-X
-X
-
-X
-
-lit. g) Wohn- und Zustelladresse
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-X
-
-X
-
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-lit. i) Heimatort
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-X
-
-X
-
-X
-
-X
-X
-X
-X
-
-lit. j) Geschlecht
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-X
-
-X
-X
-
-X
-
-X
-X
-
-X
-
-lit. h) Geburtsdatum und -ort
-
-X
-
-X
-
-X
-X
-
-lit. l) Zugehörigkeit Religionsgemeinschaft
-
-X
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-X
-
-X
-
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-
-X
-X
-X
-X
-
-X
-
-X
-X
-X
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-X
-
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-X
-
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-X
-
-X
-
-X
-X
-
-X
-X
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-
-X
-X
-X
-
-X
-X
-X
-X
-
-lit. n) Art des Ausländerausweises
-X
-X
-X
-
-lit. r) Wegzugsdatum und Zielgemeinde
-X
-X
-X
-
-lit. q) Zuzugsdatum und Herkunftsgemeinde
-X
-X
-X
-
-lit. p) Niederlassungs- / Aufenthaltsgemeinde
-X
-X
-X
-X
-
-lit. s) Umzugsdatum in der Gemeinde
-lit. o) Niederlassung / Aufenthalt
-lit. m) Staatsangehörigkeit
-
-lit. t) Stimm- und Wahlrechte
-X
-
-lit. k) Zivilstand
-
-X
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-
-X
-X
-
-X
-
-lit. e) Krankenversicherung
-
-X
-
-lit. f) Feuerwehrpflicht
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-
-X
-
-X
-X
-X
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-X
-
-lit. h) ZAR- beziehungsweise ZEMIS-Nummer
-
-X
-X
-X
-X
-
-lit. g) Haushalt- und/oder Familiennummer
-
-X
-
-lit. i) Beruf und Art der Erwerbstätigkeit
-
-Art. 88 Gemeindegesetz
-
-X
-X
-X
-X
-
-X
-
-X
-X
-X
-
-X
-
-X
-X
-X
-X
-
-X
-X
-
-X
-
-X
-
-X
-X
-
-X
-
-X
-
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-X
-X
-
-X
-X
-X
-X
-X
-
-X
-X
-X
-
-X
-X
-X
-X
-X
-X
-X
-X
-X
-X
-
-X
-X
-X
-
-X
-X
-X
-X
-
-lit. d) Gesetzliche Vertretung
-X
-X
-X
-X
-
-lit. a) Andere Vor- und Nachnamen
-
-X
-
-lit. c) Beschränkung der Handlungsfähikgeit
-X
-
-lit. b) Name und Vornamen der Eltern
-lit. u) Todesdatum
-
-Anhang zur Verordnung über das Einwohnerregister vom 22. September 2009
-Art. 6 RHG
-
-Online Abfrage (Berechtigung zur
-Einsicht)
-Staatskanzlei
-Staatskanzlei
-Departement des Innern
-Sozialversicherungsamt
-Gewerbepolizei / Jagd und Fischerei
-Ausländeramt / Passbüro / Asylbüro
-Rechtsdienst DI
-Erziehungsdepartement
-Berufsbildung
-Baudepartement
-Planungs- und Naturschutzamt
-Strassenverkehrs- und Schifffahrtsamt
-Volkswirtschaftsdepartement
-Amt für Justiz und Gemeinden
-Arbeitsamt - Kantonale Amtstelle
-Arbeitsamt - Arbeitsbewilligungen
-Gefängnis
-Grundbuchamt
-Handelsregisteramt
-Staatsanwaltschaft
-Finanzdepartement
-Amt für Militär und Zivilschutz
-Kantonale Steuerverwaltung
-Finanzverwaltung
-Schaffhauser Polizei
-Verkehrsstrafamt
-Justiz
-Obergericht
-Kantonsgericht
-Untersuchungsrichteramt
-Besondere Schlichtungsstellen
-
-Schaffhauser Rechtsbuch 1997
+431.101
 
 6
 
 Verordnung über das Einwohnerregister
 
-431.101
+Schaffhauser Rechtsbuch 1997
