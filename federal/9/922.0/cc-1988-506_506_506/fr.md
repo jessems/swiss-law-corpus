@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/506_506_506"
 title: "Loi fédérale du 20 juin 1986 sur la chasse et la protection des mammifères et oiseaux sauvages (Loi sur la chasse, LChP)"
 short: "LChP"
 lang: "fr"
-version: "2008-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20081212/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20081212-fr-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/506_506_506/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-506_506_506-20131001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et oiseaux sauvages
 922.0
 
 (Loi sur la chasse, LChP)
-du 20 juin 1986 (Etat le 12 décembre 2008)
+du 20 juin 1986 (Etat le 1er octobre 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 24sexies, al. 4, 24septies, 25 et 25bis de la constitution1,2
@@ -79,12 +79,12 @@ le castor, la marmotte et l’écureuil.
 
 RO 1988 506
 1
-[RS 1 3; RO 1962 783, 1971 905, 1974 721]. Aux dispositions mentionnées correspondent
-actuellement les art. 74, 78, al. 4, 79 et 80 de la Constitution du 18 avril 1999 (RS 101).
+[RS 1 3; RO 1962 783, 1971 905, 1974 721]. Aux disp. mentionnées correspondent
+actuellement les art. 74, 78, al. 4, 79 et 80 de la Cst du 18 avril 1999 (RS 101).
 2
 Nouvelle teneur selon le ch. VIII 1 de la LF du 24 mars 2000 sur la création et
 l’adaptation de bases légales concernant le traitement de données personnelles, en vigueur
-depuis le 1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381).
+depuis le 1er sept. 2000 (RO 2000 1891; FF 1999 8381).
 3
 FF 1983 II 1229
 
@@ -165,11 +165,11 @@ du 1er janvier au 30 septembre
 
 2
 
-Loi fédérale
+922.0
+
+LF
 
 g.
-
-922.0
 
 la marmotte
 du 16 octobre au 31 août
@@ -311,7 +311,7 @@ l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 
 922.0
 
-Loi fédérale
+LF
 
 Art. 9
 
@@ -376,7 +376,7 @@ base de conventions-programmes, des indemnités globales pour les frais de surve
 
 Nouvelle teneur de la phrase selon le ch. II 31 de la LF du 6 oct. 2006 sur la réforme de la
 péréquation financière et de la répartition des tâches entre la Confédération et les cantons
-(RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+(RPT), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 5
 
@@ -437,21 +437,21 @@ fédéraux.10
 6
 
 Nouvelle teneur selon le ch. II 11 de l’annexe à la LF du 22 mars 2002 sur l’adaptation de
-dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
-(RO 2003 187 188; FF 2001 3657).
-Introduit par le ch. II 11 de l’annexe à la LF du 22 mars 2002 sur l’adaptation de
-dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
-(RO 2003 187 188; FF 2001 3657).
+disp. du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
+(RO 2003 187; FF 2001 3657).
+Introduit par le ch. II 11 de l’annexe à la LF du 22 mars 2002 sur l’adaptation de disp. du
+droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003 (RO 2003 187;
+FF 2001 3657).
 Nouvelle teneur selon le ch. II 11 de l’annexe à la LF du 22 mars 2002 sur l’adaptation de
-dispositions du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
-(RO 2003 187 188; FF 2001 3657).
+disp. du droit fédéral en matière d’organisation, en vigueur depuis le 1er fév. 2003
+(RO 2003 187; FF 2001 3657).
 Nouvelle teneur selon le ch. II 31 de la LF du 6 oct. 2006 sur la réforme de la péréquation
 financière et de la répartition des tâches entre la Confédération et les cantons (RPT), en
-vigueur depuis le 1er janv. 2008 (RO 2007 5779 5818; FF 2005 5641).
+vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
 
 922.0
 
-Loi fédérale
+LF
 
 4 La Confédération et les cantons participent à l’indemnisation des dommages causés
 
@@ -572,7 +572,7 @@ h.
 
 enfume, gaze, noie ou empale des renards, des blaireaux et des marmottes;
 
-i. 14 aura utilisé des moyens et engins de chasse prohibés.15
+i. 14 aura utilisé des moyens et engins de chasse prohibés.
 2 Si le délinquant a agi par négligence, il sera puni de l’amende.
 
 Art. 18
@@ -581,7 +581,7 @@ Contraventions
 
 1 Est puni de l’amende jusqu’à 20 000 francs quiconque, intentionnellement et sans
 
-raison valable:
+raison valable:15
 a.
 
 12
@@ -595,15 +595,15 @@ capture, tient en captivité ou s’approprie des espèces pouvant être chassé
 ou les importe dans le but de les lâcher;
 RS 221.229.1
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-12 déc. 2008 (RO 2008 5499 5405 art. 2 let. d).
+12 déc. 2008 (RO 2008 5499 art. 2 let. d; FF 2006 2643).
 Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 22 juin 2007, en vigueur depuis le
-12 déc. 2008 (RO 2008 5499 5405 art. 2 let. d).
+12 déc. 2008 (RO 2008 5499 art. 2 let. d; FF 2006 2643).
 Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
+13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
 
 922.0
 
-Loi fédérale
+LF
 
 b.
 
@@ -633,7 +633,7 @@ brûle sur de grandes surfaces des talus, des lisières de champs ou des pâtura
 
 h.
 
-entrave l’exercice de la chasse.16
+entrave l’exercice de la chasse.
 
 2 La tentative et la complicité sont punissables.
 3 Si le délinquant a agi par négligence dans les cas visés à l’al. 1, let. a à g, il sera
@@ -650,7 +650,7 @@ Art. 19
 
 Application aux personnes morales et aux sociétés commerciales
 
-L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif17 est applicable.
+L’art. 6 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif16 est applicable.
 Art. 20
 
 Retrait et refus de l’autorisation de chasser
@@ -674,10 +674,7 @@ refus de celle-ci. Les dispositions administratives édictées à ce sujet ne so
 que pour le canton concerné.
 
 16
-17
 
-Nouvelle teneur selon l’art. 333 du code pénal (RS 311.0), dans la teneur de la LF du
-13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459).
 RS 313.0
 
 9
@@ -695,18 +692,21 @@ Art. 21
 Poursuite pénale
 
 1 La poursuite pénale et le jugement des infractions sont du ressort des cantons.
-2 L’Office vétérinaire fédéral poursuit et juge les infractions en rapport avec l’im-
+2 L’Office
 
-portation, le transit ou l’exportation. S’il y a simultanément infraction à la loi du
-18 mars 2005 sur les douanes18, l’enquête est menée par l’Administration fédérale
-des douanes, qui décerne aussi le mandat de répression.19
-3 Si un acte constitue à la fois une infraction selon l’al. 2 et une infraction à la loi
+vétérinaire fédéral poursuit et juge les infractions commises lors de
+l’importation, du transit ou de l’exportation. S’il y a simultanément infraction à la loi
+du 18 mars 2005 sur les douanes17 ou à la loi du 12 juin 2009 sur la TVA18,
+l’Administration fédérale des douanes poursuit et juge ces infractions.19
 
-fédérale du 9 mars 1978 sur la protection des animaux20, à la loi fédérale du 1er octobre 1925 sur les douanes, à la loi fédérale du 8 décembre 1905 sur le commerce des
-denrées alimentaires et de divers objets usuels21 ou à la loi fédérale du 1er juillet
-1966 sur les épizooties22, qui doivent être poursuivies par les mêmes autorités administratives, la peine encourue est celle qui est prévue pour l’infraction la plus grave;
-cette peine peut être augmentée de façon appropriée.
-Art. 2223
+3 Si un acte constitue à la fois une infraction visée à l’al. 2 et une infraction à la loi
+
+fédérale du 16 mars 2012 sur les espèces protégées20, à la loi fédérale du
+16 décembre 2005 sur la protection des animaux21, à la loi du 18 mars 2005 sur les
+douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 9 octobre 1992 sur les denrées alimentaires22 ou à la loi du 1er juillet 1966 sur les épizooties23 et qu’elles sont
+poursuivies par la même autorité fédérale, la peine prévue pour l’infraction la plus
+grave est appliquée; cette peine peut être augmentée de manière appropriée.24
+Art. 2225
 
 Communication obligatoire
 
@@ -727,64 +727,65 @@ Dommages-intérêts
 
 Le locataire de la chasse, dans les régions où la chasse est affermée, le canton ou la
 commune, dans les autres régions, ont le droit d’exiger la réparation du dommage
-causé par un délit de chasse ou par une contravention. Pour le reste, les dispositions
-du code des obligations24 sur les actes illicites sont applicables.
+
+17
 18
 19
 20
-
 21
 22
 23
-
 24
+25
 
 10
 
 RS 631.0
-Nouvelle teneur de la phrase selon le ch. 18 de l’annexe à la loi du 18 mars 2005 sur les
-douanes, en vigueur depuis le 1er mai 2007 (RS 631.0).
-[RO 1981 562 1064, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3,
-2006 2197 annexe ch. 45. RO 2008 2965 art. 43]. Voir actuellement la LF du 16 déc. 2005
-(RS 455).
-[RS 4 475; RO 1979 1758, 1985 1992 ch. I 1, 1991 362 ch. II 404. RO 1995 1469 art. 58
-let. a]. Voir actuellement la loi du 9 oct. 1992 sur les denrées alimentaires (RS 817.0).
+RS 641.20
+Nouvelle teneur selon le ch. 5 de l’annexe 1 à la LF du 16 mars 2012 sur les espèces
+protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).
+RS 453
+RS 455
+RS 817.0
 RS 916.40
+Nouvelle teneur selon le ch. 5 de l’annexe 1 à la LF du 16 mars 2012 sur les espèces
+protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).
 Nouvelle teneur selon le ch.VIII 1 de la LF du 24 mars 2000 sur la création et l’adaptation
 de bases légales concernant le traitement de données personnelles, en vigueur depuis le
-1er sept. 2000 (RO 2000 1891 1914; FF 1999 8381)
-RS 220
+1er sept. 2000 (RO 2000 1891; FF 1999 8381)
 
 922.0
 
-Loi fédérale
+LF
+
+causé par un délit de chasse ou par une contravention. Pour le reste, les dispositions
+du code des obligations26 sur les actes illicites sont applicables.
 
 Chapitre 9
 
-Exécution et procédure25
+Exécution et procédure27
 
 Art. 24
 
-Exécution par la Confédération26
+Exécution par la Confédération28
 
 Le Conseil fédéral édicte les dispositions d’exécution.
 Art. 25
 
-Exécution par les cantons27
+Exécution par les cantons29
 
 1 Les cantons exécutent la présente loi, sous la surveillance de la Confédération. Ils
-
 délivrent toutes autorisations qui ne ressortissent pas à une autorité fédérale en vertu
 de la loi.
 2 Les dispositions cantonales d’exécution concernant la prolongation de la période de
 
 protection, la réduction de la liste des espèces pouvant être chassées (art. 5, al. 4), la
 protection des animaux contre les dérangements (art. 7, al. 4), la protection des jeunes animaux, de leurs mères et des oiseaux adultes (art. 7, al. 5), ainsi que les mesures individuelles de protection (art. 12, al. 3) ne produisent effet qu’après avoir été
-approuvées par la Confédération28.
+approuvées par la Confédération30.
 3 Toutes les prescriptions légales des cantons relatives à la chasse seront communi-
 
 quées à l’Office fédéral avant leur entrée en vigueur.
-Art. 25a29
+Art. 25a31
 Art. 26
 
 Droit de perquisition et confiscation
@@ -794,25 +795,28 @@ confisquer les véhicules et objets, afin d’assurer l’exécution de la prés
 confèrent aux personnes chargées de l’exécution la qualité de fonctionnaires de la
 police judiciaire.
 
-25
 26
 27
 28
-
 29
+30
 
-Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 21 mars 2003 sur le génie
-génétique, en vigueur depuis le 1er janv. 2004 (RS 814.91).
-Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 21 mars 2003 sur le génie
-génétique, en vigueur depuis le 1er janv. 2004 (RS 814.91).
-Nouvelle teneur selon le ch. 10 de l’annexe à la loi du 21 mars 2003 sur le génie
-génétique, en vigueur depuis le 1er janv. 2004 (RS 814.91).
+31
+
+RS 220
+Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 21 mars 2003 sur le génie
+génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 21 mars 2003 sur le génie
+génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+Nouvelle teneur selon le ch. 10 de l’annexe à la LF du 21 mars 2003 sur le génie
+génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs
-des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369;
+des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362;
 FF 1988 II 1293).
-Introduit par le ch. 10 de l’annexe à la loi du 21 mars 2003 sur le génie génétique
-(RS 814.91). Abrogé par le ch. 128 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, avec effet au 1er janv. 2007 (RS 173.32).
+Introduit par le ch. 10 de l’annexe à la LF du 21 mars 2003 sur le génie génétique
+(RO 2003 4803; FF 2000 2283). Abrogé par le ch. 128 de l’annexe à la LF du
+17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069;
+FF 2001 4000).
 
 11
 
@@ -825,16 +829,11 @@ Art. 27
 
 Abrogation et modification de lois fédérales
 
-1. La loi fédérale du 10 juin 1925 sur la chasse et la protection des oiseaux30
+1. La loi fédérale du 10 juin 1925 sur la chasse et la protection des oiseaux32
 est abrogée.
-2. La loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage31
-est modifiée comme il suit:
-Art. 23
-...
-3. Le code des obligations32 est modifié comme il suit:
-Art. 56, al. 3
-Abrogé
-Art. 2833
+2. et 3.
+…33
+Art. 2834
 Art. 29
 
 Référendum et entrée en vigueur
@@ -842,20 +841,18 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er avril 198834
+Date de l’entrée en vigueur: 1er avril 198835
 
-30
-31
 32
 33
 34
+35
 
 12
 
 [RS 9 535; RO 1954 573 ch. I 7, 1959 961 art. 11 let. c, 1962 832, 1971 854, 1977 1907
 art. 1, 2, 1981 497 art. 1]
-RS 451. La modification mentionnée ci-dessous est insérée dans ladite loi.
-RS 220
+Les mod. peuvent être consultées au RO 1988 506.
 Abrogé par le ch. II 50 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit
-fédéral, avec effet au 1er août 2008 (RO 2008 3437 3452; FF 2007 5789).
-ACF du 29 fév. 1988 (RO 1988 516)
+fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+ACF du 29 fév. 1988.
