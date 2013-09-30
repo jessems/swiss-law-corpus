@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "171.1"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2013-08-03"
-source: "https://bgs.zg.ch/api/de/texts_of_law/171.1/versions/1206/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/171.1/versions/1226/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20976"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation und die Verwaltung der Gemeinden
 
 (Gemeindegesetz)
 
-Vom 4. September 1980 (Stand 3. August 2013)
+Vom 4. September 1980 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -520,7 +520,7 @@ beschliesst:
 
 ###### § 57d \* Strafbestimmung
 
-<sup>1</sup> Wer der Melde- und Auskunftspflicht nicht nachkommt oder trotz Aufforderung die Schriften nicht hinterlegt, wird gemäss § 8 des Polizeistrafgesetzes[^11] mit Busse bestraft.
+<sup>1</sup> Wer der Melde- und Auskunftspflicht nicht nachkommt oder trotz Aufforderung die Schriften nicht hinterlegt, wird gemäss Übertretungsstrafgesetz[^11] bestraft. \*
 
 ###### § 57e \* Einwohnerkontrolle
 
@@ -1344,6 +1344,7 @@ GS 22, 95
 | 23.05.2013 | 03.08.2013 | § 39 Abs. 3 | aufgehoben | GS 2013/042 |
 | 23.05.2013 | 03.08.2013 | § 49 | Titel geändert | GS 2013/042 |
 | 23.05.2013 | 03.08.2013 | § 49 Abs. 1 | geändert | GS 2013/042 |
+| 23.05.2013 | 01.10.2013 | § 57d Abs. 1 | geändert | GS 2013/052 |
 | 23.05.2013 | 03.08.2013 | § 57e<sup>bis</sup> | eingefügt | GS 2013/042 |
 | 23.05.2013 | 03.08.2013 | § 57f | Titel geändert | GS 2013/042 |
 | 23.05.2013 | 03.08.2013 | § 57f Abs. 1 | aufgehoben | GS 2013/042 |
@@ -1488,6 +1489,7 @@ GS 22, 95
 | § 57b | 30.10.2008 | 01.01.2009 | eingefügt | GS 30, 31 |
 | § 57c | 30.10.2008 | 01.01.2009 | eingefügt | GS 30, 31 |
 | § 57d | 30.10.2008 | 01.01.2009 | eingefügt | GS 30, 31 |
+| § 57d Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 | § 57e | 30.10.2008 | 01.01.2009 | eingefügt | GS 30, 31 |
 | § 57e<sup>bis</sup> | 23.05.2013 | 03.08.2013 | eingefügt | GS 2013/042 |
 | § 57f | 30.10.2008 | 01.01.2009 | eingefügt | GS 30, 31 |
@@ -1585,7 +1587,7 @@ GS 22, 95
 [^8]: BGS 162.1
 [^9]: BGS 111.1
 [^10]: SR 431.02
-[^11]: BGS 311.1
+[^11]: BGS 312.1
 [^12]: BGS 111.1
 [^13]: BGS 111.1
 [^14]: BGS 131.1
