@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/250"
 title: "Ordinanza del 1° novembre 2006 sulle dogane (OD)"
 short: "OD"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20130101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20130101-it-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/250/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-250-20131001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza sulle dogane
 631.01
 
 (OD)
-del 1° novembre 2006 (Stato 1° gennaio 2013)
+del 1° novembre 2006 (Stato 1° ottobre 2013)
 
 Il Consiglio federale svizzero,
 vista la legge del 18 marzo 20051 sulle dogane (LD);
@@ -1613,7 +1613,7 @@ possono rivestire importanza ai fini dell’esecuzione dell’articolo 15 LD.
 
 Nuovo testo giusta il n. II dell’ O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6265).
-RS 916.121.10; RU 2007 6265
+RS 916.121.10
 Nuovo testo giusta il n. II dell’ O del 14 nov. 2007, in vigore dal 1° gen. 2008
 (RU 2007 6265).
 
@@ -4247,19 +4247,20 @@ Revoca dell’autorizzazione
 (art. 64 cpv. 1 LD)
 
 L’Amministrazione delle dogane revoca l’autorizzazione, se il titolare del deposito:
-a.
 
 58
 
+a.
+
 non adempie più i requisiti di cui all’articolo 64 capoverso 2 LD;
-
-631.01
-
-O sulle dogane
 
 b.
 
 non rispetta le condizioni e gli oneri fissati nell’autorizzazione; o
+
+631.01
+
+O sulle dogane
 
 c.
 
@@ -6089,7 +6090,8 @@ La presente ordinanza entra in vigore simultaneamente alla legge del 18 marzo
 RS 910.1
 Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° ago. 2012
 (RU 2012 3837).
-113 RS 783.0
+113 [RU 1997 2452, 2000 2355 all. n. 23, 2003 4297, 2006 2197 all. n. 85, 2007 5645.
+RU 2012 4993 all. n. I]. Vedi ora la LF del 17 dic. 2010 (RS 783.0).
 114 Entra in vigore il 1° mag. 2007.
 
 82
@@ -6172,11 +6174,10 @@ rispettive munizioni
 
 84
 
-631.01
-
 O sulle dogane
 
-Allegato 2
+631.01
+Allegato 2115
 (art. 182 cpv. 2)
 
 Merci sensibili
@@ -6184,7 +6185,6 @@ Per merci sensibili s’intendono:
 
 115
 116
-
 117
 118
 119
@@ -6195,25 +6195,27 @@ Per merci sensibili s’intendono:
 
 merci, indipendentemente dalla quantità, che presentano ingenti rischi di
 frode conformemente all’allegato I della Convenzione del 20 maggio
-1987115 relativa ad un regime comune di transito;
+1987116 relativa ad un regime comune di transito;
 
 2.
 
-animali, piante e merci conformemente all’articolo 1 capoversi 1 e 2 dell’ordinanza del 19 agosto 1981116 sulla conservazione delle specie;
+animali e piante, parti di tali animali o piante, nonché loro derivati ai sensi
+dell’articolo 1 dell’ordinanza del 4 settembre 2013117 sulla circolazione delle
+specie di fauna e di flora protette;
 
 3.
 
 materiale bellico conformemente all’articolo 5 della legge federale del
-13 dicembre 1996117 sul materiale bellico;
+13 dicembre 1996118 sul materiale bellico;
 
 4.
 
 armi, accessori di armi e munizione conformemente all’articolo 4 della legge
-del 20 giugno 1997118 sulle armi;
+del 20 giugno 1997119 sulle armi;
 
 5.
 
-le seguenti merci conformemente alla legge del 9 ottobre 1986119 sulla tariffa delle dogane:
+le seguenti merci conformemente alla legge del 9 ottobre 1986120 sulla tariffa delle dogane:
 – biglietti di banca e titoli della voce di tariffa 4907,
 – monete della voce di tariffa 7118,
 – perle, diamanti, pietre preziose, pietre sintetiche, metalli preziosi e
@@ -6234,42 +6236,42 @@ LD;
 7.
 
 materiali nucleari e scorie radioattive conformemente all’articolo 3 lettere h
-e i della legge federale del 21 marzo 2003120 sull’energia nucleare;
+e i della legge federale del 21 marzo 2003121 sull’energia nucleare;
 
-8.
-
-stupefacenti conformemente all’articolo 1 della legge del 3 ottobre 1951121
-sugli stupefacenti;
-
+Aggiornato dal n. II 1 dell’all. all’O del 4 set. 2013 sulla circolazione delle specie di fauna
+e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
 RS 0.631.242.04
-[RU 1981 1248 2072, 1987 1480, 1988 517 art. 20 n. 1, 1990 867, 1991 1635,
-1998 708 n. II 1822 art. 27, 2000 312, 2001 1191 art. 51 n. 1, 2006 4705 n. II 33.
-RU 2007 2661 art. 42]. Vedi ora l’O del 18 apr. 2007 (RS 453).
+RS 453.0
 RS 514.51
 RS 514.54
 RS 632.10
 RS 732.1
-RS 812.121
 
 85
 
 631.01
-9.
 
 Ordinamento generale
 
-precursori e altre sostanze chimiche conformemente agli articoli 1 e 2 dell’ordinanza Swissmedic dell’8 novembre 1996122 sui precursori;
+8.
+
+stupefacenti conformemente all’articolo 1 della legge del 3 ottobre 1951122
+sugli stupefacenti;
+
+9.
+
+precursori e altre sostanze chimiche conformemente agli articoli 1 e 2 dell’ordinanza Swissmedic dell’8 novembre 1996123 sui precursori;
 
 10. medicamenti conformemente all’articolo 4 capoverso 1 lettera a della legge
-del 15 dicembre 2000123 sugli agenti terapeutici;
+del 15 dicembre 2000124 sugli agenti terapeutici;
 11. materie esplosive, mezzi d’innesco, pezzi pirotecnici e polvere da fuoco conformemente agli articoli 5, 6, 7 e 7a della legge federale del 25 marzo
-1977124 sugli esplosivi;
-12. beni conformemente all’articolo 3 dell’ordinanza del 25 giugno 1997125 sul
+1977125 sugli esplosivi;
+12. beni conformemente all’articolo 3 dell’ordinanza del 25 giugno 1997126 sul
 controllo dei beni a duplice impiego;
-13. merci per le quali il Consiglio federale ha emanato misure coercitive conformemente all’articolo 184 capoverso 3 della Costituzione federale126 e
-all’articolo 2 della legge del 22 marzo 2002127 sugli embarghi;
+13. merci per le quali il Consiglio federale ha emanato misure coercitive conformemente all’articolo 184 capoverso 3 della Costituzione federale127 e
+all’articolo 2 della legge del 22 marzo 2002128 sugli embarghi;
 14. beni culturali conformemente all’articolo 2 capoverso 1 della legge del
-20 giugno 2003128 sul trasferimento dei beni culturali.
+20 giugno 2003129 sul trasferimento dei beni culturali.
 
 122
 123
@@ -6278,9 +6280,11 @@ all’articolo 2 della legge del 22 marzo 2002127 sugli embarghi;
 126
 127
 128
+129
 
 86
 
+RS 812.121
 [RU 1997 211, 2001 3159 3160, 2005 4839, 2010 1239. RU 2011 2561 art. 86]. Vedi
 ora l’O del 25 mag. 2011 sul controllo degli stupefacenti (RS 812.121.1).
 RS 812.21
@@ -6301,51 +6305,50 @@ Diritto previgente: abrogazione
 I seguenti atti sono abrogati:
 1.
 
-Ordinanza del 10 luglio 1926129 della legge sulle dogane
+Ordinanza del 10 luglio 1926130 della legge sulle dogane
 
 2.
 
-Ordinanza del 3 febbraio 1999130 concernente lo sdoganamento con trasmissione elettronica di dati
+Ordinanza del 3 febbraio 1999131 concernente lo sdoganamento con trasmissione elettronica di dati
 
 3.
 
-Decreti del Consiglio federale del 29 aprile 1892131, del 15 giugno 1892132 e
-del 3 marzo 1911133 concernenti l’esclusione di Samnaun e di Sampuoir dalla linea doganale
+Decreti del Consiglio federale del 29 aprile 1892132, del 15 giugno 1892133 e
+del 3 marzo 1911134 concernenti l’esclusione di Samnaun e di Sampuoir dalla linea doganale
 
 4.
 
-Decreto del Consiglio federale del 21 luglio 1942134 che delega al Dipartimento federale delle finanze e delle dogane il diritto di istituire per certe
+Decreto del Consiglio federale del 21 luglio 1942135 che delega al Dipartimento federale delle finanze e delle dogane il diritto di istituire per certe
 merci dei dazi differenziali
 
 5.
 
-Ordinanza del 13 gennaio 1993135 concernente la procedura doganale applicabile agli speditori e ai destinatari autorizzati
+Ordinanza del 13 gennaio 1993136 concernente la procedura doganale applicabile agli speditori e ai destinatari autorizzati
 
 6.
 
-Ordinanza del 17 maggio 1995136 concernente la procedura doganale applicabile ai depositi doganali aperti
+Ordinanza del 17 maggio 1995137 concernente la procedura doganale applicabile ai depositi doganali aperti
 
 7.
 
-Ordinanza del 30 gennaio 2002137 concernente le agevolazioni tributarie nel
+Ordinanza del 30 gennaio 2002138 concernente le agevolazioni tributarie nel
 traffico viaggiatori
 
 8.
 
-Ordinanza del 19 luglio 1960138 concernente lo sdoganamento intermedio di
+Ordinanza del 19 luglio 1960139 concernente lo sdoganamento intermedio di
 veicoli stradali
 
 9.
 
-Ordinanza del 6 dicembre 1926139 sullo sdoganamento degli invii per ferrovia
+Ordinanza del 6 dicembre 1926140 sullo sdoganamento degli invii per ferrovia
 
-10. Ordinanza del 1° novembre 1940140 sul trattamento doganale degli invii per
+10. Ordinanza del 1° novembre 1940141 sul trattamento doganale degli invii per
 via d’acqua
-11. Ordinanza doganale del 7 luglio 1950141 sulla navigazione aerea
-
-129
+11. Ordinanza doganale del 7 luglio 1950142 sulla navigazione aerea
 
 130
+
 131
 132
 133
@@ -6357,6 +6360,7 @@ via d’acqua
 139
 140
 141
+142
 
 [CS 6 523; RU 1957 1040, 1960 267, 1961 1226, 1965 917, 1972 160, 1973 651, 1974
 1949, 1975 1209, 1993 1054, 1995 1818, 1997 1630 2779 n. II 35, 1999 704 n. II 15,
@@ -6380,25 +6384,25 @@ Non pubblicato nella RU.
 
 Ordinamento generale
 
-12. Ordinanza del 2 febbraio 1972142 concernente lo sdoganamento degli invii
+12. Ordinanza del 2 febbraio 1972143 concernente lo sdoganamento degli invii
 postali
-13. Decreto del Consiglio federale del 28 settembre 1962143 che istituisce delle
+13. Decreto del Consiglio federale del 28 settembre 1962144 che istituisce delle
 agevolezze doganali a favore del latte fresco proveniente dalla zona economica estera
-14. Decreto del Consiglio federale del 26 agosto 1958144 concernente l’importazione di gas illuminante nella zona economica svizzera
-15. Decreto del Consiglio federale del 21 febbraio 1968145 concernente il deposito in transito di merci, esente da interesse, nei porti renani
-16. Ordinanza del 9 maggio 1990146 sulle semplificazioni nelle operazioni
+14. Decreto del Consiglio federale del 26 agosto 1958145 concernente l’importazione di gas illuminante nella zona economica svizzera
+15. Decreto del Consiglio federale del 21 febbraio 1968146 concernente il deposito in transito di merci, esente da interesse, nei porti renani
+16. Ordinanza del 9 maggio 1990147 sulle semplificazioni nelle operazioni
 doganali
-17. Ordinanza del 18 maggio 2005147 concernente la competenza della Direzione generale delle dogane nel campo della formazione professionale superiore per il personale dell’amministrazione delle dogane
-18. Decreto del Consiglio federale del 31 maggio 1966148 concernente
+17. Ordinanza del 18 maggio 2005148 concernente la competenza della Direzione generale delle dogane nel campo della formazione professionale superiore per il personale dell’amministrazione delle dogane
+18. Decreto del Consiglio federale del 31 maggio 1966149 concernente
 l’esenzione dal dazio sui carburanti impiegati per compiere voli non professionali a destinazione dell’estero.
 
-142
 143
 144
 145
 146
 147
 148
+149
 
 88
 
@@ -6418,9 +6422,9 @@ Allegato 4
 
 Modifica del diritto vigente
 Le seguenti ordinanze sono modificate come segue:
-…149
+…150
 
-149
+150
 
 Le mod. possono essere consultate alla RU 2007 1469.
 
@@ -6430,7 +6434,7 @@ Le mod. possono essere consultate alla RU 2007 1469.
 
 Ordinamento generale
 
-Allegato 5150
+Allegato 5151
 (art. 112h cpv. 2)
 
 Equivalenze tra le disposizioni del diritto svizzero e quello del
@@ -6440,27 +6444,26 @@ Diritto svizzero
 Diritto del Principato del Liechtenstein
 
 Art. 662–670 Codice delle
-obbligazioni151
+obbligazioni152
 Art. 957–963 Codice delle
 obbligazioni
-Ordinanza del 24 aprile 2002153
+Ordinanza del 24 aprile 2002154
 sui libri di commercio
-Art. 166 e 190–193 LEF155
+Art. 166 e 190–193 LEF156
 Art. 293 LEF
 Art. 96–98 OD
 
 Art. 1048–1121 Personen- und
-Gesellschaftsrecht152
+Gesellschaftsrecht153
 Art. 1045–1062a Personen- und
 Gesellschaftsrecht
 Art. 5–15 Verordnung zum Personen- und
-Gesellschaftsrecht154
-Art. 6–9 Konkursordnung156
-Art. 1–3 Nachlassvertragsgesetz157
-Art. 2a Kundmachungsgesetz158 i. V. m.
+Gesellschaftsrecht155
+Art. 6–9 Konkursordnung157
+Art. 1–3 Nachlassvertragsgesetz158
+Art. 2a Kundmachungsgesetz159 i. V. m.
 Art. 96–98 ZV
 
-150
 151
 152
 153
@@ -6469,6 +6472,7 @@ Art. 96–98 ZV
 156
 157
 158
+159
 
 90
 
