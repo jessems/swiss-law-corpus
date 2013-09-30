@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.20"
 title: "Verordnung über die Wahl der Kirchensynode"
 lang: "de"
-version: "2010-07-01"
-source: "https://www.lexfind.ch/tolv/133391/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/133392/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23774"
 format: "pdf"
 ---
@@ -26,8 +26,7 @@ beschliesst:
 chensynode.
 § 2. 1 Wahlleitende Behörde ist der Kirchenrat.
 Wahlleitung
-2 Der Kirchenrat kann die Aufgabe der Wahlleitung der zuständigen
-Stelle des Kantons übertragen.
+2 Der Kirchenrat kann die Aufgabe der Wahlleitung der zuständigen Stelle des Kantons übertragen.
 § 3. Die Wahlen in die Kirchensynode erfolgen in den Wahlkrei- Wahlkreise
 sen, die gemäss dem Gesetz über die politischen Rechte2 für die Kan- a. Einteilung
 tonsratswahlen bestehen.
@@ -45,7 +44,7 @@ c. der Mitgliedschaft in der Rekurskommission,
 d. einer Anstellung in den Gesamtkirchlichen Diensten, ausgenommen die Tätigkeit als Pfarrerin oder Pfarrer in Institutionen gemäss
 Art. 123 Abs. 1 KO.
 
-1. 7. 10 - 69
+1. 10. 13 - 82
 
 1
 
@@ -92,29 +91,29 @@ Frist von 40 Tagen an, binnen welcher Wahlvorschläge bei ihm eingereicht werden
 
 b. Inhalt
 
-§ 12. 1 Auf einem Wahlvorschlag dürfen höchstens so viele wählbare Personen genannt sein, als im Wahlkreis Sitze zu besetzen sind.
-2 Jede Person darf höchstens auf einem Wahlvorschlag und dort
-höchstens einmal genannt sein.
-3 Vorgeschlagene erklären auf dem entsprechenden Wahlvorschlag,
-ob sie als Pfarrerin, Pfarrer, Angestellte oder Angestellter im Dienste
-einer Kirchgemeinde oder der Landeskirche stehen.
+§ 12.5 1 Auf einem Wahlvorschlag dürfen höchstens so viele wählbare Personen genannt sein, als im Wahlkreis Sitze zu besetzen sind.
+2 Jede Person darf höchstens auf einem Wahlvorschlag und dort nur
+einmal genannt sein.
+3 Vorgeschlagene erklären auf dem entsprechenden Wahlvorschlag
+unterschriftlich, ob sie als Pfarrerin, Pfarrer, Angestellte oder Angestellter im Dienste einer Kirchgemeinde oder der Landeskirche stehen.
+
 2
 
 Synodalwahlverordnung
 
 181.20
 
-§ 13. 1 Auf dem Wahlvorschlag wird für jede vorgeschlagene Per- c. Gestaltung
+§ 13.5 1 Auf dem Wahlvorschlag wird für jede vorgeschlagene Per- c. Gestaltung
 son aufgeführt:
 a. Name, Vorname und Geschlecht,
 b. Geburtsdatum,
 c. Beruf,
 d. Angabe gemäss § 12 Abs. 3 dieser Verordnung,
-e. Adresse.
-2 Zudem kann angegeben werden:
-a. Rufname,
-b. Hinweis, ob die vorgeschlagene Person der Kirchensynode schon
+e. Adresse,
+f. Hinweis, ob die vorgeschlagene Person der Kirchensynode schon
 bisher angehört hat.
+2 Zudem kann auf dem Wahlvorschlag der Rufname angegeben
+werden.
 3 Personen, die einen Wahlvorschlag unterzeichnen, geben Namen,
 Vornamen, Geburtsdatum und Adresse an und fügen ihre Unterschrift
 hinzu.
@@ -129,21 +128,17 @@ Unterzeichnung kann nicht zurückgezogen werden.
 zur Vertretung ermächtigte Person, so gilt die erstunterzeichnende
 Person und, wenn diese verhindert ist, die zweitunterzeichnende Person als berechtigt, den Wahlvorschlag zurückzuziehen oder andere
 Erklärungen abzugeben.
-§ 15. 1 Der Kirchenrat prüft, ob die Wahlvorschläge den massge- e. Prüfung
-benden Vorschriften entsprechen, insbesondere ob die vorgeschlagenen Personen wahlfähig sind, die Angaben gemäss § 13 Abs. 1 lit. a, b
-und e dieser Verordnung mit jenen im Stimmregister übereinstimmen
-und die Unterzeichnenden stimmberechtigt sind.
+§ 15. 1 Der Kirchenrat prüft, ob die Wahlvorschläge den mass- e. Prüfung
+gebenden Vorschriften entsprechen, insbesondere ob die vorgeschlagenen Personen gemäss Art. 20 Abs. 2 der Kirchenordnung4 wählbar
+sind, die Angaben gemäss § 13 Abs. 1 lit. a, b und e dieser Verordnung
+mit jenen im Stimmregister übereinstimmen und die Unterzeichnenden stimmberechtigt sind.5
 2 Bei einem Mangel setzt der Kirchenrat eine Frist von vier Tagen
 zur Verbesserung an. Wird ein Mangel binnen Frist nicht behoben, ist
 der Wahlvorschlag ganz oder teilweise ungültig.
 3 Weist ein Wahlvorschlag auch nach der Verbesserung zu viele
 Namen auf, werden die Überzähligen von unten nach oben gestrichen.
-§ 16. 1 Der Kirchenrat veröffentlicht die Namen der vorgeschla- f. Zweite Frist
-genen Personen amtlich und setzt eine Frist von sieben Tagen an,
-binnen welcher frühere Wahlvorschläge geändert oder zurückgezogen
-oder neue Wahlvorschläge eingereicht werden können.
 
-1. 7. 10 - 69
+1. 10. 13 - 82
 
 3
 
@@ -151,6 +146,12 @@ oder neue Wahlvorschläge eingereicht werden können.
 
 Synodalwahlverordnung
 
+f. Zweite Frist
+
+§ 16. 1 Der Kirchenrat veröffentlicht die Namen der vorgeschlagenen Personen geordnet nach Wahlkreisen und in alphabetischer
+Reihenfolge amtlich und setzt eine Frist von sieben Tagen an, binnen
+welcher frühere Wahlvorschläge geändert oder zurückgezogen oder
+neue Wahlvorschläge eingereicht werden können.5
 2 Nach Ablauf der zweiten Frist können die Wahlvorschläge nicht
 mehr verändert werden.
 3 Der Kirchenrat prüft auch die definitiven Wahlvorschläge.
@@ -167,13 +168,14 @@ zustande kommen.
 4. Abschnitt: Wahlen
 Wahlzettel
 
-§ 18. 1 Sind weniger oder gleich viele Personen zur Wahl vorgeschlagen, wie Sitze im Wahlkreis zu besetzen sind, werden alle vorgeschlagenen Personen in alphabetischer Reihenfolge auf einen amtlichen Wahlzettel gedruckt.
+§ 18. 1 Sind gleich viele oder weniger Personen zur Wahl vorgeschlagen, wie Sitze im Wahlkreis zu besetzen sind, werden alle vorgeschlagenen Personen in alphabetischer Reihenfolge auf einen amtlichen Wahlzettel gedruckt.5
 2 Auf dem Wahlzettel werden für jede vorgeschlagene Person angegeben:
 a. Name und Vorname,
 b. Geburtsjahr,
 c. Wohnort,
 d. Beruf,
-e. die ergänzenden Angaben gemäss § 13 Abs. 2 dieser Verordnung.
+e.5 die Angaben gemäss § 13 Abs. 1 lit. f sowie § 13 Abs. 2 und 4 dieser
+Verordnung.
 3 Sind mehr Personen zur Wahl vorgeschlagen, als Sitze zu besetzen
 sind, wird ein leerer Wahlzettel verwendet und dazu ein Beiblatt verschickt, auf dem die Vorgeschlagenen in alphabetischer Reihenfolge
 sowie die allfällige Bezeichnung des Wahlvorschlages gemäss § 13 Abs. 4
@@ -181,22 +183,19 @@ dieser Verordnung aufgeführt sind. Das Beiblatt ist so zu gestalten,
 dass eine Verwechslung mit dem amtlichen Wahlzettel ausgeschlossen
 werden kann.
 4 Die Stimmberechtigten erhalten eine Wahlanleitung.
-
-Stimmabgabe,
-Auswertung
-der Wahlzettel,
-Ermittlung
-des Wahlergebnisses
-
-§ 19. Auf die Stimmabgabe, die Auswertung der Wahlzettel und die
-Ermittlung des Wahlergebnisses sind die Bestimmungen des Gesetzes
-und der Verordnung über die politischen Rechte3 subsidiär anwendbar.
-
 4
 
 Synodalwahlverordnung
 
 181.20
+
+§ 19. Auf die Stimmabgabe, die Auswertung der Wahlzettel und die Stimmabgabe,
+Ermittlung des Wahlergebnisses sind die Bestimmungen des Gesetzes Auswertung
+Wahlzettel,
+und der Verordnung über die politischen Rechte3 subsidiär anwend- der
+Ermittlung
+bar.
+des Wahlergebnisses
 
 § 20. 1 Der Kirchenrat teilt den gewählten Personen die Wahl Mitteilung
 und Veröffentunverzüglich mit. Er weist sie hin auf
@@ -222,17 +221,13 @@ b. Haben mehr Personen das absolute Mehr erreicht, als Sitze zu
 besetzen sind, so ist die Wahl jener Pfarrerinnen, Pfarrer und Angestellten, die im Dienst einer Kirchgemeinde oder der Landeskirche stehen, mit den tiefsten Stimmenzahlen ungültig. Die weiteren Personen, die das absolute Mehr erreicht haben, rücken nach.
 2 Können auf diese Weise nicht alle Sitze besetzt werden, so findet
 für die freien Sitze ein Wahlgang gemäss § 23 dieser Verordnung statt.
-§ 22. Lehnt eine Person die Wahl ab oder kann ein Sitz aus ande- Nicht besetzte
-ren Gründen nicht besetzt werden, findet ein zweiter Wahlgang statt. Sitze
-§ 23. Beim zweiten Wahlgang gelten die Vorschriften für den Zweiter
-ersten Wahlgang mit folgenden Abweichungen und Besonderheiten: Wahlgang
-a. Die Anordnung des zweiten Wahlganges wird mindestens 22 Tage
-vor dem Wahlgang amtlich veröffentlicht.
-b. Das Vorverfahren gemäss §§ 11–17 dieser Verordnung findet nicht
-statt. Die stille Wahl ist ausgeschlossen. Die Stimmberechtigten
-erhalten einen leeren Wahlzettel.
+§ 22.5 1 Lehnt eine Person die Wahl ab, so gilt diejenige Person als Nicht besetzte
+gewählt, die in diesem Wahlkreis unter den gewählten, aber als über- Stellen
+zählig ausgeschiedenen Personen das beste Resultat erzielt hat.
+2 Kann ein Sitz nicht besetzt werden, findet ein zweiter Wahlgang
+statt.
 
-1. 7. 10 - 69
+1. 10. 13 - 82
 
 5
 
@@ -240,9 +235,20 @@ erhalten einen leeren Wahlzettel.
 
 Synodalwahlverordnung
 
+Zweiter
+Wahlgang
+
+§ 23. Beim zweiten Wahlgang gelten die Vorschriften für den
+ersten Wahlgang mit folgenden Abweichungen und Besonderheiten:
+a. Die Anordnung des zweiten Wahlganges wird mindestens 22 Tage
+vor dem Wahlgang amtlich veröffentlicht.
+b. Das Vorverfahren gemäss §§ 11–17 dieser Verordnung findet nicht
+statt. Die stille Wahl ist ausgeschlossen. Die Stimmberechtigten
+erhalten einen leeren Wahlzettel.
 c. Es können auch Personen gewählt werden, die im ersten Wahlgang
 nicht zur Wahl standen.
 d. Entscheidend ist das relative Mehr.
+
 Erwahrung
 
 § 24. 1 Nach Abschluss des Wahlverfahrens erstattet der Kirchenrat der Kirchensynode Antrag und Bericht. Der Bericht enthält die
@@ -279,17 +285,16 @@ b. die zunächst Vorgeschlagenen mit den definitiv Vorgeschlagenen
 2 Für die nicht besetzten Sitze wird ein Wahlgang mit einem leeren
 Wahlzettel durchgeführt.
 
-d. Erwahrung
-
-§ 28. 1 Nach Abschluss des Wahlverfahrens erstattet der Kirchenrat der Kirchensynode Antrag und Bericht. Der Bericht enthält das
-Ergebnis der Wahl.
-2 Die Kirchensynode entscheidet über die gegen die Wahl erhobenen Rechtsmittel und erwahrt das Ergebnis der Wahl.
-
 6
 
 Synodalwahlverordnung
 
 181.20
+
+§ 28. 1 Nach Abschluss des Wahlverfahrens erstattet der Kirchen- d. Erwahrung
+rat der Kirchensynode Antrag und Bericht. Der Bericht enthält das
+Ergebnis der Wahl.
+2 Die Kirchensynode entscheidet über die gegen die Wahl erhobenen Rechtsmittel und erwahrt das Ergebnis der Wahl.
 
 5. Abschnitt: Rechtsschutz
 § 29. Mit Stimmrechtsrekurs an die Kirchensynode können Hand- Stimmrechtslungen und Unterlassungen des Kirchenrates und der von ihm gemäss rekurs
@@ -319,8 +324,7 @@ angeordnet, wenn Gründe dafür bestehen, dass die Unregelmässigkeit
 den Ausgang der Wahl oder Abstimmung mit einer gewissen Wahrscheinlichkeit beeinflusst hat.
 § 34. Rekurskosten werden nur dann erhoben, wenn der Rekurs Kosten
 offensichtlich aussichtslos ist.
-
-1. 7. 10 - 69
+1. 10. 13 - 82
 
 7
 
@@ -332,19 +336,14 @@ Synodalwahlverordnung
 Aufhebung bisherigen Rechts
 
 § 35. Dieser Verordnung widersprechende Verordnungen, Richtlinien, Weisungen und Beschlüsse der Kirchensynode und des Kirchenrates werden mit dem Inkrafttreten dieser Verordnung aufgehoben.
-
-Bezirk Zürich
-
-§ 36. Die Bezirke Zürich links der Limmat und Zürich rechts der
-Limmat gelten für die Gesamterneuerungswahlen der Kirchensynode
-im Jahr 2011 als ein Bezirk im Sinn von § 3 dieser Verordnung.
+§ 36.6
 
 Ersatzwahlen
 
-§ 37. 1 Ab dem Inkrafttreten dieser Verordnung werden bis zu
-den Gesamterneuerungswahlen der Kirchensynode im Jahr 2011 keine
-Ersatzwahlen mehr durchgeführt.
-2 Im Zeitpunkt des Inkrafttretens dieser Verordnung laufende Ersatzwahlen werden nach bisherigem Recht zu Ende geführt.
+§ 37. 1 . . .6
+2 Im Zeitpunkt des Inkrafttretens dieser Verordnung und ihrer
+Änderungen laufende Ersatzwahlen werden nach bisherigem Recht zu
+Ende geführt.5
 § 38. Diese Verordnung tritt am 1. Juli 2010 in Kraft.
 
 Inkrafttreten
@@ -355,6 +354,10 @@ OS 65, 172.
 LS 161.
 3 LS 161.1.
 4 LS 181.10.
+5 Fassung gemäss B vom 12. März 2013 (OS 68, 306; ABl 2013-04-26). In Kraft
+seit 1. Oktober 2013.
+6 Aufgehoben durch B vom 12. März 2013 (OS 68, 306; ABl 2013-04-26). In
+Kraft seit 1. Oktober 2013.
 2
 
 8
