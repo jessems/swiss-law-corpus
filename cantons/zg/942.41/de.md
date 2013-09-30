@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "942.41"
 title: "Gesetz über Lotterien und gewerbsmässige Wetten"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/942.41/versions/322/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/942.41/versions/1244/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20436"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Lotterien und gewerbsmässige Wetten
 
 (Lotteriegesetz)
 
-Vom 6. Juli 1978 (Stand 1. Januar 2009)
+Vom 6. Juli 1978 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -256,7 +256,7 @@ beschliesst:
 
 ###### § 28 Strafen
 
-<sup>1</sup> Übertretungen dieses Gesetzes sowie der gestützt darauf erlassenen Verfügungen werden, soweit nicht Strafbestimmungen des Bundes zur Anwendung gelangen, mit Busse gemäss § 8 des Polizeistrafgesetzes[^9] bestraft. \*
+<sup>1</sup> Übertretungen dieses Gesetzes sowie der gestützt darauf erlassenen Verfügungen werden, soweit nicht Strafbestimmungen des Bundes zur Anwendung gelangen, mit Busse gemäss Übertretungsstrafgesetz[^9] bestraft. \*
 
 <sup>2</sup> In leichten Fällen kann die Bewilligungsbehörde einen Verweis erteilen.
 
@@ -309,6 +309,7 @@ GS 21, 159
 | 30.11.2006 | 01.01.2008 | § 16 Abs. 4 | aufgehoben | GS 29, 33 |
 | 28.08.2009 | 01.01.2009 | § 21 Abs. 1 | geändert | GS 29, 933 |
 | 28.08.2009 | 01.01.2009 | § 21 Abs. 3 | geändert | GS 29, 933 |
+| 23.05.2013 | 01.10.2013 | § 28 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -341,6 +342,7 @@ GS 21, 159
 | Titel 4. | 04.05.2006 | 15.07.2006 | geändert | GS 28, 723 |
 | § 27<sup>bis</sup> | 04.05.2006 | 15.07.2006 | eingefügt | GS 28, 723 |
 | § 28 Abs. 1 | 22.12.2005 | 01.01.2007 | geändert | GS 28, 635 |
+| § 28 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
 [^1]: BGS 111.1
 [^2]: SR 935.51
@@ -350,7 +352,7 @@ GS 21, 159
 [^6]: BGS 942.42
 [^7]: BGS 641.1
 [^8]: BGS 417.1
-[^9]: BGS 311.1
+[^9]: BGS 312.1
 [^10]: GS 12, 53
 [^11]: GS 17, 181
 [^12]: GS 17, 367
