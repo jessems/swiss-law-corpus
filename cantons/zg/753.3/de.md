@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "753.3"
 title: "Verordnung über die Inbetriebnahme und das Stationieren von Booten"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/102940/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/102952/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19895"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verordnung
 über die Inbetriebnahme und das Stationieren von Booten
-Vom 17. Dezember 1974 (Stand 1. Januar 2008)
+Vom 17. Dezember 1974 (Stand 1. Oktober 2013)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf §§ 67 bis 88 des Gesetzes über die Gewässer vom 22. Dezember19691), im Rahmen von Art. 9 der Allgemeinen Gewässerschutzverordnung des Bundesrats vom 19. Juni 19722) und von Art. 2 Abs. 2,
@@ -28,9 +28,10 @@ Diese Verordnung gilt für die öffentlichen Gewässer des Kantons Zug.
 § 2
 Inbetriebnahme von Wasserfahrzeugen
 1
-Eine neue Betriebsbewilligung für ein Wasserfahrzeug darf nur dann erteilt werden, wenn das Wasserfahrzeug die Voraussetzungen der Art. 5 bis 8
-der Interkantonalen Verordnung über die Schifffahrt auf dem Zugersee erfüllt und wenn für das Wasserfahrzeug ein bewilligter Standplatz vorhanden
-ist.
+Eine neue Betriebsbewilligung für ein Wasserfahrzeug darf nur dann erteilt
+werden, wenn das Wasserfahrzeug die Voraussetzungen der Art. 5 bis 8 der
+Interkantonalen Verordnung über die Schifffahrt auf dem Zugersee erfüllt
+und wenn für das Wasserfahrzeug ein bewilligter Standplatz vorhanden ist.
 2
 Betriebsbewilligungspflichtige motorisierte Wasserfahrzeuge, die weder
 eine Betriebsbewilligung des Kantons Zug noch der Kantone Luzern und
@@ -63,9 +64,9 @@ c) Bootsanlegeplätze und andere ähnliche Einrichtungen;
 d) Lagerstellen im Uferbereich an Land;
 e) * Lagerplätze auf Binnengrundstücken, sofern Gewähr geboten ist, dass
 das Schiff nach jedem Gebrauch an den gemäss § 5 bezeichneten Stellen aus dem Wasser genommen und an einem geeigneten Ort (Garage,
-Unterstand, privater Platz usw.) abgestellt werden kann. Diese Abstellplätze haben den öffentlichen Interessen zu genügen, insbesondere
-jenen der Raumplanung sowie des Natur-, Gewässer- und Landschaftsschutzes.
-§ 3bis * Ausserkantonale Schiffe
+Unterstand, privater Platz usw.) abgestellt werden kann. Diese Abstellplätze haben den öffentlichen Interessen zu genügen, insbesondere jenen der Raumplanung sowie des Natur-, Gewässer- und Landschaftsschutzes.
+§ 3bis *
+Ausserkantonale Schiffe
 1
 Schiffe mit ausserkantonalem Standort bedürfen für die Stationierung und
 den Verkehr auf einem schiffbaren Gewässer des Kantons einer speziellen
@@ -119,7 +120,8 @@ Konzessionsgesuche sind der Baudirektion einzureichen. *
 Verwendung von Einheitsbojen
 1
 Für Bojenfelder und Einzelbojen sind Einheitsbojen zu verwenden. Diese
-werden von der Baudirektion zur Verfügung gestellt. Sie bleiben im Eigentum des Kantons.
+werden von der Baudirektion zur Verfügung gestellt. Sie bleiben im
+Eigentum des Kantons.
 2
 Die Bojen werden von der Polizei gesetzt. Allfällige Schäden an Bojen,
 die nicht auf die natürliche Abnützung zurückzuführen sind, werden auf
@@ -135,7 +137,8 @@ Bojenfelder usw.) steht das Recht zu, die einzelnen Plätze zu vermieten. Pro
 Bootshalter darf nur ein Platz vermietet werden; ausnahmsweise können an
 Wassersportvereine oder Bootsunternehmungen und dergleichen mehrere
 Plätze vermietet werden. Die Namen der Bootshalter müssen spätestens 30
-Tage nach Vermietung der Baudirektion sowie der Polizei gemeldet werden. Der Polizei ist über dies eine Kopie des Ausweises über die Betriebsbewilligung für den Kanton Zug beizulegen. *
+Tage nach Vermietung der Baudirektion sowie der Polizei gemeldet werden.
+Der Polizei ist über dies eine Kopie des Ausweises über die Betriebsbewilligung für den Kanton Zug beizulegen. *
 
 1)
 
@@ -195,8 +198,10 @@ vom Bewilligungsinhaber ohne ausreichende Begründung nicht mehr benützt wird.
 
 Wechselt eine konzessionierte Anlage den Besitzer, bedarf eine Konzessionsübertragung der Zustimmung der Baudirektion.
 4
-Konzessionen oder Bewilligungen können jederzeit entschädigungslos widerrufen werden, wenn öffentliche Interessen es erfordern, ferner bei Verstoss gegen die Bestimmungen dieser Verordnung, insbesondere bei missbräuchlicher Verwendung oder mangelhaftem Unterhalt der Anlage oder
-des Bootes, bei unerlaubter Untervermietung, bei Nichtbezahlung oder verspäteter Bezahlung der Gebühren, bei Vermietung zu übersetzten Mietzinsen oder wenn ein Boot von der Seepolizei in Verwahrung genommen werden muss.
+Konzessionen oder Bewilligungen können jederzeit entschädigungslos widerrufen werden, wenn öffentliche Interessen es erfordern, ferner bei Verstoss gegen die Bestimmungen dieser Verordnung, insbesondere bei missbräuchlicher Verwendung oder mangelhaftem Unterhalt der Anlage oder des
+Bootes, bei unerlaubter Untervermietung, bei Nichtbezahlung oder verspäteter Bezahlung der Gebühren, bei Vermietung zu übersetzten Mietzinsen
+oder wenn ein Boot von der Seepolizei in Verwahrung genommen werden
+muss.
 § 12
 Gebühren
 1
@@ -249,7 +254,7 @@ Verwaltungssachen (Verwaltungsrechtspflegegesetz).
 Strafbestimmungen
 1
 Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss
-§ 8 des Polizeistrafgesetzes1) mit Busse bestraft. *
+Übertretungsstrafgesetz1) mit Busse bestraft. *
 2
 Vorbehalten bleiben die Strafbestimmungen des Bundes. *
 § 17
@@ -273,7 +278,7 @@ Sie ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen
 
 6
 
-BGS 311.1
+BGS 312.1
 
 753.3
 
@@ -297,6 +302,7 @@ Beschluss
 11.12.2007
 11.12.2007
 11.12.2007
+03.09.2013
 
 Inkrafttreten
 01.01.1975
@@ -317,6 +323,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.10.2013
 
 Element
 Erlass
@@ -337,6 +344,7 @@ Erlass
 § 15
 § 16 Abs. 1
 § 16 Abs. 2
+§ 16 Abs. 1
 
 Änderung
 Erstfassung
@@ -355,6 +363,7 @@ geändert
 geändert
 geändert
 totalrevidiert
+geändert
 geändert
 geändert
 
@@ -377,6 +386,7 @@ GS 29, 557
 GS 29, 557
 GS 29, 557
 GS 29, 557
+GS 2013/053
 
 7
 
@@ -400,6 +410,7 @@ Erlass
 § 14 Abs. 4
 § 15
 § 16 Abs. 1
+§ 16 Abs. 1
 § 16 Abs. 2
 § 17 Abs. 1
 
@@ -422,6 +433,7 @@ Beschluss
 11.12.2007
 11.12.2007
 11.12.2007
+03.09.2013
 11.12.2007
 17.04.2000
 
@@ -442,6 +454,7 @@ Inkrafttreten
 01.01.2008
 01.01.2008
 01.01.2008
+01.10.2013
 01.01.2008
 01.05.2000
 
@@ -464,6 +477,7 @@ totalrevidiert
 geändert
 geändert
 geändert
+geändert
 
 GS Fundstelle
 GS 20, 483
@@ -482,5 +496,6 @@ GS 29, 557
 GS 29, 557
 GS 29, 557
 GS 29, 557
+GS 2013/053
 GS 29, 557
 GS 26, 635
