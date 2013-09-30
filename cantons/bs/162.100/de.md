@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "162.100"
 title: "Personalgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.100/versions/2682/show_as_json"
+version: "2013-10-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/162.100/versions/2712/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3603"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Personalgesetz
 
-Vom 17. November 1999 (Stand 1. Januar 2012)
+Vom 17. November 1999 (Stand 1. Oktober 2013)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -55,7 +55,7 @@ beschliesst:
 
 - a) das Gewinnen und Erhalten der zur Erfüllung der Aufgaben des Kantons geeigneten Mitarbeiterinnen und Mitarbeiter ermöglichen;
 - b) eine effiziente und bürgernahe Erfüllung der Staatsaufgaben im Rahmen der gesetzlichen Bestimmungen und der Leistungsaufträge fördern;
-- c) das Entwickeln und Realisieren von zeitgemässen Organisationsstrukturen, teamorientierten Führungsmodellen und flexiblen Arbeitszeitregelungen, insbesondere die Schaffung von Teilzeitstellen in allen Bereichen und auf allen hierarchischen Stufen, fördern;[^1]
+- c) \* das Entwickeln und Realisieren von zeitgemässen Organisationsstrukturen, teamorientierten Führungsmodellen und flexiblen Arbeitszeitregelungen, insbesondere die Schaffung von Teilzeitstellen in allen Bereichen und auf allen hierarchischen Stufen, fördern;
 - d) den Bedürfnissen der Mitarbeiterinnen und Mitarbeiter Rechnung tragen und deren Aus- und Weiterbildung sowie berufliche Entwicklung unterstützen;
 - e) die Chancengleichheit für Frauen und Männer gewährleisten;
 - f) eine gut funktionierende Sozialpartnerschaft anstreben und damit ein Klima der Offenheit, des Vertrauens und der Fairness schaffen;
@@ -115,7 +115,7 @@ beschliesst:
 
 ###### § 13 Ferien und Urlaub
 
-<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter haben jährlich mindestens 4 Wochen Ferien. Vom Kalenderjahr an, in dem das 50. bzw. 60. Altersjahr vollendet wird, beträgt der Anspruch mindestens fünf bzw. sechs Wochen. Der Regierungsrat kann für bestimmte Berufsgruppen weitergehende Ferienansprüche festsetzen.[^2]
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter haben jährlich mindestens 4 Wochen Ferien. Vom Kalenderjahr an, in dem das 50. bzw. 60. Altersjahr vollendet wird, beträgt der Anspruch mindestens fünf bzw. sechs Wochen. Der Regierungsrat kann für bestimmte Berufsgruppen weitergehende Ferienansprüche festsetzen. \*
 
 <sup>2</sup> In Ausnahmefällen können zusätzliche Ferien bewilligt werden. Ausserdem kann in besonderen Fällen bezahlter oder unbezahlter Urlaub gewährt werden. Der Regierungsrat regelt die Voraussetzungen und legt die Zuständigkeiten fest.
 
@@ -139,7 +139,7 @@ beschliesst:
 
 <sup>2</sup> In Fällen sexueller Belästigung am Arbeitsplatz können die von einer Belästigung betroffenen Personen bei der Personalrekurskommission schriftlich Beschwerde führen und geeignete Massnahmen beantragen. Die Personalrekurskommission erstattet der vorgesetzten Behörde gemäss Abs. 1 Bericht und empfiehlt allfällige Massnahmen. Das Beschwerderecht verjährt innert eines Jahres seit Vorfall; sofern die Belästigung ein Verbrechen oder ein Vergehen darstellt, ist die im Strafgesetz festgelegte Verjährung massgebend.
 
-<sup>3</sup> Die Entscheide über Beschwerden gemäss den Abs. 1 und 2 können von der Beschwerdeführerin und vom Beschwerdeführer sowie von der Person, gegen die sich die Beschwerde richtet, jeweils bei der nächsthöheren Behörde mit Rekurs angefochten werden.[^3]
+<sup>3</sup> Die Entscheide über Beschwerden gemäss den Abs. 1 und 2 können von der Beschwerdeführerin und vom Beschwerdeführer sowie von der Person, gegen die sich die Beschwerde richtet, jeweils bei der nächsthöheren Behörde mit Rekurs angefochten werden. \*
 
 <sup>4</sup> Für Beschwerden, die Diskriminierungsstreitigkeiten im Sinne des Bundesgesetzes über die Gleichstellung von Frau und Mann betreffen, sind die Bestimmungen des kantonalen Einführungsgesetzes zum Bundesgesetz über die Gleichstellung von Frau und Mann anwendbar.
 
@@ -163,6 +163,16 @@ beschliesst:
 <sup>2</sup> Diese Verpflichtung bleibt auch nach Beendigung des Arbeitsverhältnisses bestehen.
 
 <sup>3</sup> … \*
+
+###### § 19a \* Meldung von Missständen
+
+<sup>1</sup> Mitarbeitende sind berechtigt, der kantonalen Ombudsstelle Missstände zu melden. Zulässig sind nur Meldungen, die in gutem Glauben erfolgen.
+
+<sup>2</sup> Der Regierungsrat regelt die Einzelheiten.
+
+<sup>3</sup> Zulässige Meldungen verstossen nicht gegen die Verschwiegenheitspflicht gemäss § 19 Personalgesetz und stellen keine Amtsgeheimnisverletzung im Sinne von Art. 320 Strafgesetzbuch dar.
+
+<sup>4</sup> Mitarbeitende dürfen aufgrund von zulässigen Meldungen im Anstellungsverhältnis nicht benachteiligt werden.
 
 ###### § 20 Nebenbeschäftigung
 
@@ -214,7 +224,7 @@ beschliesst:
 
 # V. Die Beendigung des Arbeitsverhältnisses
 
-###### § 27 Beendigungsarten \*
+###### § 27 \* Beendigungsarten
 
 <sup>1</sup> Das Arbeitsverhältnis endet durch:
 
@@ -269,17 +279,17 @@ beschliesst:
 
 <sup>1</sup> Das Arbeitsverhältnis kann in gegenseitigem Einvernehmen jederzeit aufgelöst werden.
 
-###### § 34 Beendigung des Arbeitsverhältnisses infolge Invalidität oder länger dauernder Arbeitsverhinderung
+###### § 34 Beendigung des Arbeitsverhältnisses infolge Invalidität oder länger dauernder Arbeitsverhinderung \*
 
-<sup>1</sup> [^4]Mit Beginn von Rentenzahlungen der Eidg. IV, spätestens jedoch nach 16-monatiger ganzer oder teilweiser Arbeitsverhinderung wegen Krankheit oder Unfall endet das Arbeitsverhältnis im entsprechenden Umfang ohne Kündigung.
+<sup>1</sup> Mit Beginn von Rentenzahlungen der Eidg. IV, spätestens jedoch nach 16-monatiger ganzer oder teilweiser Arbeitsverhinderung wegen Krankheit oder Unfall endet das Arbeitsverhältnis im entsprechenden Umfang ohne Kündigung. \*
 
 <sup>2</sup> Bei der Zusprechung einer Teilinvalidenrente ist das Arbeitsverhältnis den neuen Umständen anzupassen. Ist dies nicht möglich, so ist eine Umschulung im Sinne des IV-Gesetzes anzustreben. Wird eine zumutbare Umschulung abgelehnt, so kann das Arbeitsverhältnis auch gänzlich aufgehoben werden.
 
-###### § 35 Beendigung des Arbeitsverhältnisses infolge Alter und vorzeitiger Ruhestand
+###### § 35 Beendigung des Arbeitsverhältnisses infolge Alter und vorzeitiger Ruhestand \*
 
-<sup>1</sup> [^5]Falls keine anders lautende Abmachung zwischen Arbeitgeber und Arbeitnehmer bzw. Arbeitnehmerin getroffen wurde, endet das Arbeitsverhältnis grundsätzlich am letzten Tag des Monats, in dem die Mitarbeiterin oder der Mitarbeiter das 63. Altersjahr vollendet hat.
+<sup>1</sup> Falls keine anders lautende Abmachung zwischen Arbeitgeber und Arbeitnehmer bzw. Arbeitnehmerin getroffen wurde, endet das Arbeitsverhältnis grundsätzlich am letzten Tag des Monats, in dem die Mitarbeiterin oder der Mitarbeiter das 63. Altersjahr vollendet hat. \*
 
-<sup>2</sup> In personal-, arbeitsmarkt- und finanzpolitisch ausserordentlichen Situationen kann der Regierungsrat Mitarbeiterinnen und Mitarbeiter, welche das 58. Altersjahr vollendet haben, vorzeitig pensionieren. Die vorzeitige Pensionierung erfolgt zu den Bedingungen, wie wenn die versicherte Person das 63. Altersjahr erreicht hätte. Der Arbeitgeber vergütet der Pensionskasse die Mehrbelastung im Deckungskapital.
+<sup>2</sup> In personal-, arbeitsmarkt- und finanzpolitisch ausserordentlichen Situationen kann der Regierungsrat Mitarbeiterinnen und Mitarbeiter, welche das 58. Altersjahr vollendet haben, vorzeitig pensionieren. Die vorzeitige Pensionierung erfolgt zu den Bedingungen, wie wenn die versicherte Person das 63. Altersjahr erreicht hätte. Der Arbeitgeber vergütet der Pensionskasse die Mehrbelastung im Deckungskapital. \*
 
 <sup>3</sup> Erfolgt die vorzeitige Pensionierung im gegenseitigen Einvernehmen, so kann der Arbeitgeber zwecks Erhöhung der Rentenansprüche gegenüber der Pensionskasse eine Einmaleinlage zugunsten der versicherten Person leisten. Die Zuständigkeit liegt beim Regierungsrat.
 
@@ -318,11 +328,13 @@ beschliesst:
 
 ###### § 40 Allgemeine Vorschriften
 
-<sup>1</sup> [^6]Verfügungen gemäss den §§ 24 und 25 sowie betreffend Kündigung, fristlose Auflösung des Arbeitsverhältnisses und Abfindungen nach § 36 Abs. 1 können mittels Rekurs bei der Personalrekurskommission und deren Entscheid nach § 43 beim Verwaltungsgericht angefochten werden. Der Rekurs ist innert 10 Tagen nach der Zustellung der Verfügung schriftlich anzumelden. Zudem ist binnen 30 Tagen, vom gleichen Zeitpunkt an gerechnet, eine schriftliche Rekursbegründung einzureichen. Diese Fristen sind nicht erstreckbar.
+<sup>1</sup> Verfügungen gemäss den §§ 24 und 25 sowie betreffend Kündigung, fristlose Auflösung des Arbeitsverhältnisses und Abfindungen nach § 36 Abs. 1 können mittels Rekurs bei der Personalrekurskommission und deren Entscheid nach § 43 beim Verwaltungsgericht angefochten werden. Der Rekurs ist innert 10 Tagen nach der Zustellung der Verfügung schriftlich anzumelden. Zudem ist binnen 30 Tagen, vom gleichen Zeitpunkt an gerechnet, eine schriftliche Rekursbegründung einzureichen. Diese Fristen sind nicht erstreckbar.
+
+\*
 
 <sup>2</sup> Ein Entscheid über den Entzug oder die Wiederherstellung der aufschiebenden Wirkung auf Antrag einer Partei kann nicht mittels Rekurses selbständig angefochten werden.
 
-<sup>3</sup> Die Anstellungsbehörde kann gegen einen Entscheid der Personalrekurskommission selbständig Rekurs beim Verwaltungsgericht erheben.
+<sup>3</sup> Die Anstellungsbehörde kann gegen einen Entscheid der Personalrekurskommission selbständig Rekurs beim Verwaltungsgericht erheben. \*
 
 <sup>4</sup> Der Rechtsschutz vor allen Rekursinstanzen soll den Grundsatz eines raschen und einfachen Verfahrens befolgen. Das Verfahren ist kostenlos, ausser bei Mutwilligkeit.
 
@@ -330,7 +342,7 @@ beschliesst:
 
 ###### § 41 Personalrekurskommission
 
-<sup>1</sup> [^7]Der Regierungsrat wählt auf seine Amtszeit eine weisungsunabhängige, paritätisch aus Vertreterinnen und Vertretern der Arbeitgeber- sowie der Arbeitnehmerschaft bestehende Personalrekurskommission, deren Präsidentin oder Präsidenten sowie mindestens zwei weitere Mitglieder als Stellvertretung. Die Mitglieder des Präsidiums verfügen über eine juristische Ausbildung.
+<sup>1</sup> Der Regierungsrat wählt auf seine Amtszeit eine weisungsunabhängige, paritätisch aus Vertreterinnen und Vertretern der Arbeitgeber- sowie der Arbeitnehmerschaft bestehende Personalrekurskommission, deren Präsidentin oder Präsidenten sowie mindestens zwei weitere Mitglieder als Stellvertretung. Die Mitglieder des Präsidiums verfügen über eine juristische Ausbildung.
 
 <sup>2</sup> Die Präsidentin oder der Präsident der Personalrekurskommission trifft ohne Verzug die erforderlichen Anordnungen für die Durchführung des Verfahrens und stellt den Rekurs der Behörde, welche die angefochtene Verfügung erlassen hat, zur Stellungnahme zu. Bei komplizierten Sachverhalten kann ein weiterer Schriftenwechsel angeordnet werden.
 
@@ -338,11 +350,11 @@ beschliesst:
 
 <sup>4</sup> Die Personalrekurskommission stellt den Sachverhalt von Amtes wegen fest. Sie entscheidet mit freier Kognition unter Einschluss der Angemessenheit jeweils mit drei Mitgliedern. Die Präsidentin oder der Präsident führt den Vorsitz, die beiden anderen Mitglieder vertreten je die Arbeitgeber- und die Arbeitnehmerschaft.
 
-<sup>5</sup> Die Personalrekurskommission trifft ihren Entscheid nach geheimer Beratung. Beurteilt sie eine Kündigung oder eine fristlose Auflösung des Arbeitsverhältnisses als widerrechtlich, so ordnet sie die Weiterbeschäftigung an. Der Entscheid wird unter kurzer Begründung den Parteien mündlich eröffnet.
+<sup>5</sup> Die Personalrekurskommission trifft ihren Entscheid nach geheimer Beratung. Beurteilt sie eine Kündigung oder eine fristlose Auflösung des Arbeitsverhältnisses als widerrechtlich, so ordnet sie die Weiterbeschäftigung an. Der Entscheid wird unter kurzer Begründung den Parteien mündlich eröffnet. \*
 
-<sup>6</sup> Nach der Verhandlung wird den Parteien ein Dispositiv des Entscheids zugestellt. Wird beim Verwaltungsgericht gegen den Entscheid Rekurs erhoben, wird die schriftliche Begründung des mündlichen Entscheids nachgeholt.
+<sup>6</sup> Nach der Verhandlung wird den Parteien ein Dispositiv des Entscheids zugestellt. Wird beim Verwaltungsgericht gegen den Entscheid Rekurs erhoben, wird die schriftliche Begründung des mündlichen Entscheids nachgeholt. \*
 
-<sup>7</sup> Nach Erhalt des begründeten Entscheids, welcher von der Personalrekurskommission zugestellt wird, hat die bzw. der Rekurrierende innert 30 Tagen beim Verwaltungsgericht die Rekursbegründung einzureichen. Diese Frist ist nicht erstreckbar.
+<sup>7</sup> Nach Erhalt des begründeten Entscheids, welcher von der Personalrekurskommission zugestellt wird, hat die bzw. der Rekurrierende innert 30 Tagen beim Verwaltungsgericht die Rekursbegründung einzureichen. Diese Frist ist nicht erstreckbar. \*
 
 <sup>8</sup> Erscheint die Partei, welche Rekurs erhoben hat, unentschuldigt nicht zur Verhandlung, so wird das Verfahren als erledigt abgeschrieben.
 
@@ -352,7 +364,7 @@ beschliesst:
 
 ###### § 43 Verwaltungsgericht
 
-<sup>1</sup> Das Verwaltungsgericht ist zuständig zur Beurteilung von Rekursen gegen Entscheide der Personalrekurskommission.[^8]
+<sup>1</sup> Das Verwaltungsgericht ist zuständig zur Beurteilung von Rekursen gegen Entscheide der Personalrekurskommission. \*
 
 <sup>2</sup> Das Verwaltungsgericht entscheidet mit drei Mitgliedern in einem einfachen und raschen Verfahren über den Rekurs. In der Regel findet bloss ein einfacher Schriftenwechsel statt. In einfachen Fällen kann das instruierende Mitglied des Gerichts die Parteien nach Eingang des Rekurses direkt in eine Verhandlung laden. Die Parteien können in jedem Fall auf eine Verhandlung verzichten.
 
@@ -360,7 +372,7 @@ beschliesst:
 
 ###### § 44 Aufhebung und Änderung bisherigen Rechts
 
-<sup>1</sup> [^9]
+<sup>1</sup> [^1]
 
 - a) Das Gesetz betreffend die Dienstverhältnisse der Beamten und Angestellten des Kantons Basel-Stadt sowie betreffend die Haftbarkeit von Behörden und Staat (Beamtengesetz) vom 25. April 1968 wird aufgehoben.
 
@@ -380,7 +392,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz ist zu publizieren; es unterliegt dem Referendum.
 
-<sup>2</sup> Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^10]
+<sup>2</sup> Der Regierungsrat bestimmt nach Eintritt der Rechtskraft den Zeitpunkt der Wirksamkeit.[^2]
 
 KB 20.11.1999
 
@@ -389,30 +401,52 @@ KB 20.11.1999
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 17.11.1999 | 01.07.2000 | Erlass | Erstfassung | KB 20.11.1999 |
-| 17.01.2007 | 04.03.2007 | § 1 Abs. 3 | geändert | - |
-| 28.06.2007 | 01.01.2008 | § 27 | Titel geändert | - |
+| 18.01.2006 | 01.01.2006 | § 40 Abs. 3 | geändert | - |
+| 18.01.2006 | 01.01.2006 | § 41 Abs. 5 | geändert | - |
+| 17.01.2007 | 04.03.2007 | § 1 Abs. 3 | eingefügt | - |
+| 28.06.2007 | 01.01.2008 | § 27 | totalrevidiert | - |
+| 28.06.2007 | 01.01.2008 | § 34 | Titel geändert | - |
+| 28.06.2007 | 01.01.2008 | § 34 Abs. 1 | geändert | - |
+| 28.06.2007 | 01.01.2008 | § 35 | Titel geändert | - |
+| 28.06.2007 | 01.01.2008 | § 35 Abs. 1 | geändert | - |
+| 28.06.2007 | 01.01.2008 | § 35 Abs. 2 | geändert | - |
+| 14.01.2009 | 01.01.2009 | § 13 Abs. 1 | geändert | - |
+| 14.10.2009 | 29.11.2009 | § 16 Abs. 3 | geändert | - |
+| 14.10.2009 | 29.11.2009 | § 40 Abs. 1 | geändert | - |
+| 14.10.2009 | 29.11.2009 | § 41 Abs. 6 | eingefügt | - |
+| 14.10.2009 | 29.11.2009 | § 41 Abs. 7 | geändert | - |
 | 14.10.2009 | 29.11.2009 | § 42 | aufgehoben | - |
+| 14.10.2009 | 29.11.2009 | § 43 Abs. 1 | geändert | - |
+| 09.12.2009 | 24.01.2010 | § 5 Abs. 2, lit. c) | geändert | - |
 | 09.06.2010 | 01.01.2012 | § 19 Abs. 1 | geändert | - |
 | 09.06.2010 | 01.01.2012 | § 19 Abs. 3 | aufgehoben | - |
+| 10.04.2013 | 01.10.2013 | § 19a | eingefügt | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 17.11.1999 | 01.07.2000 | Erstfassung | KB 20.11.1999 |
-| § 1 Abs. 3 | 17.01.2007 | 04.03.2007 | geändert | - |
+| § 1 Abs. 3 | 17.01.2007 | 04.03.2007 | eingefügt | - |
+| § 5 Abs. 2, lit. c) | 09.12.2009 | 24.01.2010 | geändert | - |
+| § 13 Abs. 1 | 14.01.2009 | 01.01.2009 | geändert | - |
+| § 16 Abs. 3 | 14.10.2009 | 29.11.2009 | geändert | - |
 | § 19 Abs. 1 | 09.06.2010 | 01.01.2012 | geändert | - |
 | § 19 Abs. 3 | 09.06.2010 | 01.01.2012 | aufgehoben | - |
-| § 27 | 28.06.2007 | 01.01.2008 | Titel geändert | - |
+| § 19a | 10.04.2013 | 01.10.2013 | eingefügt | - |
+| § 27 | 28.06.2007 | 01.01.2008 | totalrevidiert | - |
+| § 34 | 28.06.2007 | 01.01.2008 | Titel geändert | - |
+| § 34 Abs. 1 | 28.06.2007 | 01.01.2008 | geändert | - |
+| § 35 | 28.06.2007 | 01.01.2008 | Titel geändert | - |
+| § 35 Abs. 1 | 28.06.2007 | 01.01.2008 | geändert | - |
+| § 35 Abs. 2 | 28.06.2007 | 01.01.2008 | geändert | - |
+| § 40 Abs. 1 | 14.10.2009 | 29.11.2009 | geändert | - |
+| § 40 Abs. 3 | 18.01.2006 | 01.01.2006 | geändert | - |
+| § 41 Abs. 5 | 18.01.2006 | 01.01.2006 | geändert | - |
+| § 41 Abs. 6 | 14.10.2009 | 29.11.2009 | eingefügt | - |
+| § 41 Abs. 7 | 14.10.2009 | 29.11.2009 | geändert | - |
 | § 42 | 14.10.2009 | 29.11.2009 | aufgehoben | - |
+| § 43 Abs. 1 | 14.10.2009 | 29.11.2009 | geändert | - |
 
-[^1]: § 5 Abs. 2 lit. c in der Fassung des GRB vom 9. 12. 2009 (wirksam seit 24. 1. 2010, Ratschlag Nr. 09.1796.01).
-[^2]: § 13 Abs. 1 in der Fassung des GRB vom 14. 1. 2009 (wirksam seit 1. 1. 2009; publiziert am 17. 1. 2009; Ratschlag Nr. 08.0948.01, Kommissionsbericht Nr. 08.0948.02).
-[^3]: § 16 Abs. 3 in der Fassung von Abschn. II Ziff. 2 des GRB vom 14. 10. 2009 (wirksam seit 29. 11. 2009; Ratschlag Nr. 08.2094.01).
-[^4]: § 34: Titel und Abs. 1 in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes vom 28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
-[^5]: § 35: Titel sowie Abs. 1 und 2 in der Fassung von § 61 Abs. 2 Ziff. 1 des Pensionskassengesetzes vom 28. 6. 2007 (wirksam seit 1. 1. 2008; Ratschlag Nr. 05.1314.01, Kommissionsbericht Nr. 05.1314.02).
-[^6]: § 40: Abs. 1 in der Fassung von Abschn. II Ziff. 2 des GRB vom 14. 10. 2009 (wirksam seit 29. 11. 2009; Ratschlag Nr. 08.2094.01); Abs. 3 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2006, publiziert am 21. 1. 2006; Ratschlag Nr. 04.0683.01).
-[^7]: § 41: Abs. 5 in der Fassung des GRB vom 18. 1. 2006 (wirksam seit 1. 1. 2006, publiziert am 21. 1. 2006; Ratschlag Nr. 04.0683.01); Abs. 6 und 7 (beigefügt durch GRB vom 18. 1. 2006) in der Fassung von Abschn. II Ziff. 2 des GRB vom 14. 10. 2009 (wirksam seit 29. 11. 2009; Ratschlag Nr. 08.2094.01); durch den vorgenannten GRB vom 18. 1. 2006 wurden die bisherigen Abs. 6 und 7 zu Abs. 8 und 9.
-[^8]: § 43 Abs. 1 in der Fassung von Abschn. II Ziff. 2 des GRB vom 14. 10. 2009 (wirksam seit 29. 11. 2009; Ratschlag Nr. 08.2094.01).
-[^9]: § 44 lit. b–p enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen und Ergänzungen anderer Erlasse.
-[^10]: Wirksam seit 1. 7. 2000.
+[^1]: § 44 lit. b–p enthält hier nicht abgedruckte, sondern an Ort und Stelle berücksichtigte Änderungen und Ergänzungen anderer Erlasse.
+[^2]: Wirksam seit 1. 7. 2000.
