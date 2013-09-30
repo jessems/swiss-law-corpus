@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "214.5.11"
 title: "Ausführungsreglement zum Gesetz über das Grundbuch"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/26467/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/26470/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5779"
 format: "pdf"
 ---
@@ -391,14 +391,15 @@ Art. 36
 
 1. Beschluss (Art. 35 GBG)
 a) Antrag
-Sobald alle Entscheide über die Einsprachen gefällt sind, beantragt die
-Grundbuchverwalterin oder der Grundbuchverwalter über die Direktion
-dem Staatsrat, das eidgenössische Grundbuch für die betreffende Gemeinde
-oder für Teile dieser Gemeinde in Kraft zu setzen.
+
+…
 Art. 37
 b) Veröffentlichung
 Der Beschluss zur Inkraftsetzung des eidgenössischen Grundbuchs und die
 Inkraftsetzung der Vermessungsdokumente werden einmal veröffentlicht.
+2 Der Beschluss zur Inkraftsetzung des eidgenössischen Grundbuches wird
+zudem dem Eidgenössischen Amt für Grundbuch- und Bodenrecht
+mitgeteilt.
 
 8
 
@@ -406,10 +407,6 @@ Grundbuch – R
 
 214.5.11
 
-2 Der Beschluss zur Inkraftsetzung des eidgenössischen Grundbuches wird
-
-zudem dem Eidgenössischen Amt für Grundbuch- und Bodenrecht
-mitgeteilt.
 Art. 38 und 39 2. Nachführung der Grundpfandtitel (Art. 35 GBG)
 …
 Art. 40
@@ -445,13 +442,6 @@ Grundpfandgläubigerinnen oder Grundpfandgläubiger auf die gesetzliche
 Möglichkeit der Kraftloserklärung aufmerksam.
 4 Erfordert es die Klarheit, so kann die Grundbuchverwalterin oder der
 Grundbuchverwalter neue Grundpfandtitel ausstellen.
-
-9
-
-Grundbuch – R
-
-214.5.11
-
 DRITTER TITEL
 Führung des eidgenössischen Grundbuches
 1. KAPITEL
@@ -461,19 +451,26 @@ Art. 43
 1. Sprache der Register (Art. 47 GBG)
 a) Grundsatz
 
-1 Die Register werden in französischer Sprache geführt für die Gemeinden
+1 Die Register werden in französischer Sprache geführt für
 
-a) des Broye-, Glane-, Saane- und Vivisbachbezirks;
-b) des Greyerzbezirks mit Ausnahme von Jaun, und
-c) des Seebezirks:
-Barberêche, Bas-Vully, Courgevaux, Courtepin, Cressier, Haut-Vully,
+a) die Gemeinden des Broye-, des Glane-, des Saane- und des
+Vivisbachbezirks;
+9
+
+Grundbuch – R
+
+214.5.11
+
+b) die Gemeinden des Greyerzbezirks mit Ausnahme von Jaun, und
+c) die folgenden Gemeinden des Seebezirks: Barberêche, Bas-Vully,
+Courgevaux, Courtepin (Sektor Courtepin), Cressier, Haut-Vully,
 Meyriez, Misery-Courtion, Villarepos und Wallenried.
-2 In deutscher Sprache werden die Register geführt für die Gemeinden
+2 In deutscher Sprache werden die Register geführt für
 
 a) des Sensebezirks;
-b) Jaun (Bellegarde), und
-c) des Seebezirks mit Ausnahme der unter Absatz 1 aufgeführten
-Gemeinden.
+b) die Gemeinde Jaun, und
+c) die Gemeinden des Seebezirks mit Ausnahme der unter Absatz 1
+aufgeführten Gemeinden und Gemeindesektoren.
 Art. 44
 
 b) Übersetzung
@@ -482,8 +479,11 @@ Wird die Übersetzung der Register für eine Gemeinde angeordnet, so
 bestimmt die Direktion auf Antrag der Aufsichtsbehörde eine Übersetzerin
 oder einen Übersetzer.
 Art. 45
+
 bb) Vorgehen
+
 1 Wird das Grundbuch bei der Anlegung des eidgenössischen Grundbuches
+
 übersetzt, so geschieht dies bei der Vorbereitung der Anerkennung (Art. 17
 bis 22 und Art. 39 GBG). Die Übersetzung ist ebenfalls Gegenstand der
 Auflage des eidgenössischen Grundbuches (Art. 28 bis 34 GBG) oder des
@@ -494,12 +494,6 @@ Blätter mit dem noch rechtskräftigen Register. Die Artikel 29, 30, 32 bis 35
 GBG sind sinngemäss anwendbar auf die Veröffentlichung, die Dauer, die
 Auflageakten, die Einsprachen und die Beschwerden sowie auf die
 Inkraftsetzung der Blätter.
-10
-
-Grundbuch – R
-
-214.5.11
-
 Art. 46
 
 2. Ergänzende Dokumente
@@ -517,6 +511,12 @@ Art. 48
 c) Liegenschaftsbeschreibung (Art. 52 GBG)
 
 …
+10
+
+Grundbuch – R
+
+214.5.11
+
 Art. 49
 
 3. Hilfsregister (GBG Art. 53)
@@ -557,27 +557,25 @@ Zivilgesetzbuches entweder im Hauptbuch mit der Angabe «V.E.»
 (Vorläufige Eintragung) und mit dem Verweis auf das Register der
 vorläufigen Eintragungen oder trägt die vollständige Vormerkung im
 Hauptbuch ein.
-11
-
-Grundbuch – R
-
-214.5.11
-
-Erfolgt die Eintragung im Register der vorläufigen Eintragungen, so
+2 Erfolgt die Eintragung im Register der vorläufigen Eintragungen, so
 müssen dort ebenfalls eingetragen werden:
 a) der Gegenstand der Eintragung, insbesondere bei Bau- und
 Handwerkerpfandrechten: den Namen der Gläubigerin oder des
 Gläubigers und der Schuldnerin oder des Schuldners, den durch das
 Grundpfand gesicherten Betrag und das Total der vorangehenden
 Forderungen;
-2
-
 b) die Nummer des betreffenden Grundstückes;
 c) die Dauer der Eintragung, und
 d) die Nummer des Beleges.
+11
+
+Grundbuch – R
+
 Art. 54a
 
-4. Elektronische Datenverarbeitung (Art. 53a GBG)
+214.5.11
+
+4. Elektronische Datenverarbeitung (Art. 46 Abs. 3 GBG)
 a) Grundsatz
 
 Das EDV-Grundbuch wird nach und nach in allen Gemeinden eingeführt.
@@ -599,42 +597,38 @@ verloren haben, werden nicht ins EDV-Grundbuch übernommen (Art. 976
 ZGB).
 3 Für die Fälle nach Absatz 1 Bst. b erstellt die Grundbuchverwalterin oder
 der Grundbuchverwalter eine Planung im Einvernehmen mit der Direktion.
-Art. 54c
-
-c) Inkraftsetzung
-
+Art. 54c c) Inkraftsetzung
 1 Für die Fälle nach Artikel 54b Abs. 1 Bst. a erfolgt die Inkraftsetzung
-
 nach Artikel 35 und 44 des Gesetzes über das Grundbuch.
 2 Für die Fälle nach Artikel 54b Abs. 1 Bst. b und c erfolgt die
 Inkraftsetzung des EDV-Grundbuchs mit der Gültigerklärung durch die
 Grundbuchverwalterin oder den Grundbuchverwalter.
 3 Unter Gültigerklärung wird der Übergang der Ersterfassungsdaten in das
 EDV-Hauptbuch verstanden.
+Art. 54d
 
+d) Mitteilung
+
+…
+Art. 54e
+
+e) Aufnahme von Miteigentumsanteilen
+
+…
+Art. 54f
+
+f) Persönliche Daten
+
+Es wird ein Personenregister (Eigentümerinnen und Eigentümer sowie
+andere Berechtigte) erstellt. Dieses kann die folgenden Daten enthalten:
+a) Steuernummer;
+b) AHV-Nummer;
 12
 
 Grundbuch – R
 
 214.5.11
 
-Art. 54d d) Mitteilung
-Werden Eintragungen in Anwendung von Artikel 54b Abs. 2 nicht ins
-EDV-Grundbuch übernommen, so teilt die Grundbuchverwalterin oder der
-Grundbuchverwalter dies den betroffenen Personen mit.
-Art. 54e
-
-e) Aufnahme von Miteigentumsanteilen
-
-Miteigentumsanteile an Grundstücken im Miteigentum von Ehegatten oder
-von eingetragenen Partnerinnen oder Partnern sowie für Parkplätze,
-Garagen, Keller oder ähnliche Lokale müssen nicht als Grundstücke
-aufgenommen werden.
-Art. 54f f) Persönliche Daten
-Es wird ein Personenregister (Eigentümerinnen und Eigentümer sowie
-andere Berechtigte) erstellt. Dieses kann die folgenden Daten enthalten:
-a) Steuernummer;
-b) AHV-Nummer;
 c) Handelsregisternummer;
 d) Abstammung;
 e) Ledigenname;
@@ -643,21 +637,42 @@ oder in eingetragener Partnerschaft lebt;
 g) Postadresse.
 Art. 54g
 
-g) Bewilligungspflichtiger Datenzugriff
+g) Erweiterter Zugang zu den Daten
 
 1 Der direkte Datenzugriff erfolgt auf einer separaten Auskunftsdatenbank.
-2 Die amtlichen Geometerinnen und Geometer dürfen direkt auf die Daten
-des Hauptbuchs zugreifen, die sie zur Erfüllung ihrer Aufgaben in der
-amtlichen Vermessung benötigen.
-3 Direkten Zugriff haben auch:
+2 Einen erweiterten Zugriff auf der Grundlage besonderer Vereinbarungen
 
-a) die Steuerbehörden und die im Kanton Freiburg zugelassenen
-Notarinnen und Notare für Daten, die sie zur Erfüllung ihrer Aufgaben
+haben:
+a) im Kanton zugelassene Urkundspersonen, amtliche IngenieurGeometerinnen und -Geometer, Steuerbehörden sowie andere Behörden
+zu den Daten, die sie zur Erfüllung ihrer gesetzlichen Aufgaben
 benötigen;
-b) Kantons- und Gemeindebehörden sowie öffentlich-rechtliche Anstalten
-auf beschreibende Daten und Daten über die Eigentumsverhältnisse an
-Grundstücken, sofern sie diese Daten zur Erfüllung ihrer Aufgaben
-benötigen;
+b) Banken, die Schweizerische Post, Pensionskassen, Versicherungen und
+vom Bund anerkannte Institutionen nach Artikel 76 Abs. 1 Bst. a des
+Bundesgesetzes vom 4. Oktober 1991 über das bäuerliche Bodenrecht
+(BGBB) zu den Daten, die sie zur Erfüllung ihrer Aufgaben im
+Hypothekargeschäft benötigen;
+c) bestimmte Personen zu den Daten der Grundstücke, die ihnen gehören,
+oder der Grundstücke, an denen ihnen Rechte zustehen, sofern sie die
+Daten zur Ausübung ihrer Geschäftstätigkeit oder der Wahrnehmung
+ihrer Rechte benötigen.
+3 Für den indirekten Zugriff gilt Artikel 970 des Schweizerischen
+Zivilgesetzbuchs.
+Art. 54h
+
+h) Art und Weise des Zugriffs
+
+1 Der Datenzugriff erfolgt über elektronische Authentifizierung. Es kann
+
+sich dabei um ein Passwort, eine Magnetkarte oder um ein anderes
+technisches Hilfsmittel handeln, das den direkten Zugriff auf das
+Informatiksystem ermöglicht.
+
+2…
+3 Jede Abfrage von Berechtigten, die direkt Zugriff haben, wird automatisch
+
+aufgezeichnet und protokolliert.
+4 Für den direkten Zugriff wird eine Pauschalgebühr oder eine pro Abfrage
+speziell berechnete Gebühr erhoben. Bei der Gebühr pro Abfrage erfolgt
 
 13
 
@@ -665,37 +680,12 @@ Grundbuch – R
 
 214.5.11
 
-c) genau bestimmte Personen auf die Daten der Grundstücke, deren
-Eigentümerin oder Eigentümer sie sind, sowie auf bestimmte Daten
-derjenigen Grundstücke, an denen ihnen Rechte zustehen.
-4 Der Staatsrat kann den direkten Zugriff auf beschreibende Daten und
-Daten über die Eigentumsverhältnisse an Grundstücken weiteren Behörden
-gestatten, sofern sie diese Daten zur Erfüllung ihrer Aufgaben benötigen.
-5 Für den indirekten Zugriff gilt der Artikel 970 des Schweizerischen
-Zivilgesetzbuchs.
-Art. 54h
-
-h) Art und Weise des Zugriffs
-
-1 Der Datenzugriff erfolgt über einen informatischen Schlüssel. Es kann
-
-sich dabei um ein Passwort, eine Magnetkarte oder um ein anderes
-technisches Hilfsmittel handeln, das den direkten Zugriff auf das
-Informatiksystem ermöglicht.
-2…
-3 Jede Abfrage von Berechtigten, die direkt Zugriff haben, wird automatisch
-
-aufgezeichnet und protokolliert.
-
-4 Für den direkten Zugriff wird eine Pauschalgebühr oder eine pro Abfrage
-
-speziell berechnete Gebühr erhoben. Bei der Gebühr pro Abfrage erfolgt
-die Abrechnung automatisch anhand des Zugriffsprotokolls. Die
-Verordnung vom 29. April 2002 über die Grundbuchgebühren ist
-anwendbar.
-Art. 54i i) Zugriffsbewilligung
-1 Die Zugriffsbewilligung wird von der Grundbuchverwalterin oder dem
-Grundbuchverwalter erteilt.
+die Abrechnung automatisch anhand des Zugriffsprotokolls. Es gilt der
+Tarif vom 26. Oktober 2010 der festen Grundbuchgebühren.
+Art. 54i i) Vereinbarung
+1 Die Zugriffsbewilligung wird in einer Vereinbarung zwischen der
+Benutzerin oder dem Benutzer und der Grundbuchverwalterin oder dem
+Grundbuchverwalter geregelt.
 2 Zuständig ist:
 
 a) für Anfragen, die einen Kreis betreffen, die Grundbuchverwalterin oder
@@ -704,24 +694,24 @@ liegen;
 b) für Anfragen, die mehrere Kreise betreffen, die zuerst angefragte
 Grundbuchverwalterin oder der zuerst angefragte Grundbuchverwalter.
 3 Die Grundbuchverwalterin oder der Grundbuchverwalter kontrolliert in
-regelmässigen Abständen die Einhaltung von Artikel 54g und entzieht bei
-Missbrauch die Zugriffsbewilligung.
-4 Gegen den Entscheid über die Zugriffsbewilligung und gegen den Entzug
-der Zugriffsbewilligung kann innert dreissig Tagen nach Zustellung des
+regelmässigen Abständen die Einhaltung der Zugangsbedingungen und
+beschränkt oder entzieht bei Missbrauch die Zugriffsbewilligung.
+4 Gegen die Verweigerung, die Beschränkung und den Entzug der
+Zugriffsbewilligung kann innert dreissig Tagen nach Zustellung des
 Entscheids bei der Aufsichtsbehörde über das Grundbuch Beschwerde
-
-14
-
-Grundbuch – R
-
-214.5.11
-
 erhoben werden. Sie entscheidet unter Vorbehalt der Beschwerde an das
 Kantonsgericht.
-Art. 54j j) Freier Datenzugriff (Art. 53a GBG)
-Via Internet besteht über die Grundstücksnummer die Möglichkeit des
-freien Zugriffs auf die Liegenschaftsbeschreibung und den Namen und
-Vornamen der Eigentümerin oder des Eigentümers.
+Art. 54j
+
+j) Freier Datenzugriff (Art. 53a GBG)
+
+1 Via Internet besteht für jede Person die Möglichkeit des freien Zugriffs
+
+auf die Grundstücksbeschreibung, den Namen und den (die) Vornamen der
+Eigentümerin oder des Eigentümers und die Eigentumsform.
+2 Es kann jeweils nur auf die Daten eines bestimmten Grundstücks
+zugegriffen werden. Das Informationssystem ist gegen Serienabfragen
+geschützt.
 2. KAPITEL
 Grundbuchliche Verrichtungen
 Art. 55
@@ -735,6 +725,12 @@ Art. 56
 b) Bezeichnung der natürlichen Personen
 
 ...
+14
+
+Grundbuch – R
+
+214.5.11
+
 Art. 57
 
 2. Aufnahme (Art. 54 GBG)
@@ -755,20 +751,12 @@ Katastervermessung nur mit übermässigen Kosten möglich ist.
 
 Art. 58
 b) Grundstücke im öffentlichen Eigentum
-Grundstücke im öffentlichen Eigentum werden mit der Bezeichnung
+1 Grundstücke im öffentlichen Eigentum werden mit der Bezeichnung
 «Ö.E.» (Öffentliches Eigentum) aufgenommen.
-1
-
 2 Sie werden aufgenommen auf den Namen
 
 a) des Staates Freiburg, wenn es sich um eine öffentliche Sache des
 Kantons handelt;
-15
-
-Grundbuch – R
-
-214.5.11
-
 b) der betroffenen Gemeinde, wenn es sich um eine öffentliche Sache
 einer Gemeinde handelt.
 3…
@@ -784,12 +772,17 @@ d) Unterzeichnung der Blätter
 
 …
 Art. 61
-
 e) Teilung oder Vereinigung von Grundstücken
-
 Werden mehrere Grundstücke geteilt oder vereinigt, so verweist die
 Grundbuchverwalterin oder der Grundbuchverwalter auf dem neuen Blatt
 auf die alten Nummern.
+
+15
+
+Grundbuch – R
+
+214.5.11
+
 Art. 62
 3. Anzeigen (Art. 57 GBG)
 1 Die Grundbuchverwalterin oder der Grundbuchverwalter teilt lediglich
@@ -803,21 +796,16 @@ c) der Kantonalen Gebäudeversicherung;
 d) …
 e) den betreffenden Gemeinden.
 3 Der Inhalt dieser Anzeigen wird von der Aufsichtsbehörde festgelegt.
-4 Die von der Bundesgesetzgebung vorgesehenen Anzeigen bleiben
+
+Die von der Bundesgesetzgebung vorgesehenen Anzeigen bleiben
 vorbehalten.
 5 Das Amt für Vermessung und Geomatik wird auf elektronischem Weg
 über den Bearbeitungsstand der auf dem Grundbuchamt abgegebenen
 Verbale informiert.
+4
 
 Art. 63 und 64
 …
-
-16
-
-Grundbuch – R
-
-214.5.11
-
 3. KAPITEL
 Voraussetzungen für grundbuchliche Verrichtungen
 Art. 65
@@ -842,10 +830,16 @@ Grundbuchverwalterin oder dem Grundbuchverwalter übergebenen
 Urkunden auf diesen Umstand hinzuweisen.
 2 Für jeden Grundbuchkreis ist eine Urkundenausfertigung einzureichen.
 
+16
+
+Grundbuch – R
+
+214.5.11
+
 Art. 67
 bb) Verfahren
-Die Grundbuchverwalterin oder der Grundbuchverwalter, bei der oder dem
-die Anmeldung zuerst eingereicht wird, benachrichtigt sofort,
+Die Grundbuchverwalterin oder der Grundbuchverwalter, bei der oder bei
+dem die Anmeldung eingereicht wurde, benachrichtigt sofort,
 beispielsweise
 telefonisch,
 die
@@ -853,25 +847,24 @@ anderen
 betroffenen
 Grundbuchverwalterinnen und Grundbuchverwalter.
 Art. 68
-cc) Titel, Gebühren
-1 Die Grundbuchverwalterin oder der Grundbuchverwalter, bei der oder
-dem die Anmeldung zuerst eingetroffen ist, fertigt die Pfandtitel aus.
-2 Die Grundbuchverwalterin oder der Grundbuchverwalter, bei der oder
-dem die Anmeldung zuerst eingereicht wurde, fakturiert die
-verhältnismässigen Gebühren.
+cc) Gebühren
+Die Grundbuchverwalterin oder der Grundbuchverwalter, bei der oder dem
+die Anmeldung eingereicht wurde, fakturiert die verhältnismässigen
+Gebühren.
 Art. 69
-
 2. Entscheide über Unzulässigkeit oder Abweisung
-(Art. 66 GBG)
-Art und Datum des Entscheids über Unzulässigkeit oder Abweisung werden
-im Tagebuch eingetragen. Zudem verweist die Grundbuchverwalterin oder
-der Grundbuchverwalter auf den Ordner der abgewiesenen Anmeldungen.
-
-17
-
-Grundbuch – R
-
-214.5.11
+1
+Art und Datum des Entscheids über Unzulässigkeit oder Abweisung
+werden
+im
+Tagebuch
+eingetragen.
+Zudem
+verweist
+die
+Grundbuchverwalterin oder der Grundbuchverwalter auf den Ordner der
+abgewiesenen Anmeldungen.
+2 Der Entscheid wird schriftlich mit einer Empfangsbestätigung eröffnet.
 
 4. KAPITEL
 Beschwerde an die Aufsichtsbehörde
@@ -896,6 +889,12 @@ d) die Begehren der Beschwerde führenden Person;
 e) die festgestellten Tatsachen;
 f) die rechtlichen Erwägungen;
 g) die Entscheidformel in der Sache selbst und in bezug auf die Kosten;
+17
+
+Grundbuch – R
+
+214.5.11
+
 h) das Datum des Entscheides und die Unterschriften der Präsidentin oder
 des Präsidenten und der Sekretärin oder des Sekretärs, und
 i) die Rechtsmittelinstanz sowie die Rechtsmittelfrist.
@@ -908,20 +907,25 @@ Art. 72
 a) einer Gebühr zwischen 50 und 1000 Franken, und
 b) den Kanzleikosten.
 2 Wird die Beschwerde zurückgezogen, so setzt die Präsidentin oder der
-
 Präsident die Gebühren zwischen 50 und 500 Franken fest.
 KAPITEL 5
 Gebühren
-
 Art. 72a
+1
+
 Die verhältnismässigen Gebühren betragen für alle Fälle, in denen sie
 erhoben werden, höchstens 5000 Franken pro Fall.
-18
-
-Grundbuch – R
-
-214.5.11
-
+2 Bei Übertragungen, die gemäss Artikel 103 des Bundesgesetzes vom 3.
+Oktober
+2003
+über
+Fusion,
+Spaltung,
+Umwandlung
+und
+Vermögensübertragung von den Handänderungssteuern befreit sind,
+betragen die verhältnismässigen Gebühren höchstens 1000 Franken pro
+Fall.
 VIERTER TITEL
 Übergangs- und Schlussbestimmungen
 1. KAPITEL
@@ -937,6 +941,12 @@ kantonale Kataster auf lose Blätter übertragen werden.
 2 Die Blätter tragen den Vermerk: kantonaler Kataster.
 3 Die Übertragung erfolgt ohne Änderung des Wortlauts.
 4…
+
+18
+
+Grundbuch – R
+
+214.5.11
 
 2. KAPITEL
 Schlussbestimmungen
@@ -965,13 +975,6 @@ d) Beschluss vom 24. Juni 1879 betreffend Katasterberichtigungen,
 e) Beschluss vom 9. August 1881 betreffend Eintragung von
 Liegenschaften in den Kataster, welche Eisenbahngesellschaften
 angehören,
-
-19
-
-214.5.11
-
-Grundbuch – R
-
 f) Beschluss vom 12. August 1911 betreffend die Eintragung von
 Dienstbarkeiten und anderen dinglichen Rechten im Grundbuch,
 g) Beschluss vom 24. Oktober 1911 zur Bezeichnung einer Kommission
@@ -986,6 +989,12 @@ k) Beschluss vom 9. November 1923 zur Aufhebung des Grundbuchamtes
 des XII. Kreises (Surpierre),
 l) Beschluss vom 29. November 1935 zur Aufhebung des
 Grundbuchamtes Favernach,
+19
+
+214.5.11
+
+Grundbuch – R
+
 m) Beschluss vom 16. September 1957 betreffend die Aufsichtsbehörde
 über das Grundbuch,
 n) Beschluss vom 3. März 1967 betreffend die von den
@@ -1012,15 +1021,11 @@ Folgende Änderungen sind genehmigt worden:
 Polizeidepartement genehmigt am 3.1.1996
 2. Beschluss vom 14.3.2000, vom Eidgenössischen Justiz- und
 Polizeidepartement genehmigt am 10.5.2000; gleichzeitig erteilte das
-20
-
-Grundbuch – R
-
-214.5.11
-
 Departement dem Kanton Freiburg die Bewilligung, das Grundbuch mit
 EDV zu führen (vgl. ABl 2000/20)
 3. Verordnung vom 22.2.2005, vom Eidgenössischen Justiz- und
 Polizeidepartement genehmigt am 13.4.2005
+4. Verordnung vom 20.8.2013, vom Eidgenössischen Justiz- und
+Polizeidepartement genehmigt am 9.11.2013
 
-21
+20
