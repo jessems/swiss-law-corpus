@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 03"
 title: "Loi sur la santé"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/178812/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/178813/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31738"
 format: "pdf"
 ---
@@ -102,8 +102,8 @@ Art. 11 Instance de médiation
 Art. 12 Autorité supérieure de levée du secret professionnel
 1 Il est institué une commission chargée de statuer sur les demandes de levée du secret professionnel (ci-après : la commission du secret professionnel) conformément à l’article 321
 chiffre 2 du code pénal suisse.
-2 Elle est composée de 3 membres dont un médecin de l’Institut universitaire de médecine légale, qui assume la présidence, un représentant de la direction générale de la santé et un
-représentant d’organisations se vouant statutairement à la défense des droits des patients.
+2 Elle est composée de 3 membres dont un médecin du Centre universitaire romand de médecine légale, qui assume la présidence, un représentant de la direction générale de la
+santé et un représentant d’organisations se vouant statutairement à la défense des droits des patients. (12)
 3 Les membres sont nommés par le Conseil d’Etat. Il est procédé à la désignation d’un suppléant pour chacun d’eux.
 4 En cas de requête en levée du secret professionnel présentant un caractère d’extrême urgence, le président peut statuer à titre provisionnel.
 5 Les décisions de cette commission du secret professionnel peuvent faire l'objet d'un recours dans les 10 jours qui suivent leur notification auprès de la chambre administrative de la
@@ -409,16 +409,17 @@ Art. 67(11) Stérilisation des personnes incapables de discernement
 Avant de procéder à toute intervention sur une personne incapable de discernement provoquant une interruption permanente de la fécondité, le médecin concerné doit le signaler au
 Tribunal de protection de l'adulte et de l'enfant.
 Art. 68 Constatation de la mort
-1 Le permis d’inhumation et d’incinération d’une personne décédée ne peut être délivré que sur la base d’un certificat de décès établi par un médecin.
+1 La confirmation de l'annonce d'un décès par l'arrondissement de l'état civil ne peut être délivrée que sur la base d'un certificat de décès original établi par un médecin. (12)
 2 En cas de mort suspecte, violente ou sur la voie publique et en cas de mort par maladie transmissible présentant un risque grave de santé publique, le médecin concerné doit refuser
 le certificat de décès. Il délivre alors un simple constat de décès et avise les autorités compétentes pour procéder à la levée de corps.
-Art. 69 Sort du cadavre et sépulture
-Le Conseil d’Etat fixe les conditions de levée de corps, d’octroi du permis d’inhumation et d’incinération, de transport, d’inhumation et d’exhumation des cadavres ainsi que les
-interventions qui peuvent être pratiquées sur eux. Il fixe également les conditions auxquelles une personne peut faire don de son corps à la science, à des fins d’enseignement ou de
-recherche.
+Art. 69(12) Sort du cadavre et sépulture
+1 Les autorisations d'incinérer, de transporter ou d'exhumer un corps sont délivrées conformément aux dispositions de la loi sur les cimetières, du 20 septembre 1876, et de son
+règlement d'exécution.
+2 Le Conseil d'Etat fixe les conditions de levée de corps ainsi que les interventions qui peuvent être pratiquées sur des cadavres. Il fixe également les conditions auxquelles une
+personne peut faire don de son corps à la science, à des fins d'enseignement ou de recherche.
+
 Art. 70 Autopsie
 1 Une autopsie ou un prélèvement sur un cadavre ne peut être pratiqué que si la personne décédée ou ses proches y ont expressément consenti, la volonté de la personne décédée
-
 devant toujours être respectée.
 2 Les proches peuvent être informés des conclusions de l’autopsie par le truchement d’un médecin, à moins que la personne décédée ne s’y soit opposée.
 3 Si l’intérêt de la santé publique l’exige, la direction générale de la santé peut ordonner une autopsie, même contre la volonté de la personne décédée ou de ses proches.
@@ -495,9 +496,9 @@ Art. 84 Compétences et responsabilité
 1 Le professionnel de la santé ne peut fournir que les soins pour lesquels il a la formation et l’expérience nécessaires.
 2 Il doit s’abstenir de tout acte superflu ou inapproprié, même sur requête du patient ou d’un autre professionnel de la santé.
 3 Il ne peut déléguer des soins à un autre professionnel de la santé que si ce dernier possède la formation et les compétences pour fournir ces soins.
+
 4 Lorsque les soins exigés par l’état de santé du patient excèdent ses compétences, le professionnel de la santé est tenu de s’adjoindre le concours d’un autre professionnel habilité à
 fournir ces soins ou d’adresser le patient à un professionnel compétent.
-
 Art. 85(4) Assurance responsabilité civile
 1 Les professionnels de la santé qui entendent exercer à titre indépendant ou dépendant sous leur propre responsabilité doivent être couverts par une assurance responsabilité civile
 professionnelle.
@@ -658,8 +659,8 @@ Art. 113 Prescription de médicaments
 1 Seuls les médecins, les dentistes, les chiropraticiens et les vétérinaires autorisés à pratiquer peuvent prescrire des médicaments, dans les limites de leurs compétences et compte
 tenu de la législation fédérale en la matière. Le département peut également établir une liste de médicaments pouvant être prescrits par les personnes exerçant la profession de sagefemme et à quelles conditions.(4)
 2 Les ordonnances médicales sont exécutées sous la responsabilité d’un pharmacien dans une officine.
-3 Les professionnels de la santé sont tenus de contribuer à la lutte contre l’usage inadéquat et dangereux des produits thérapeutiques.
 
+3 Les professionnels de la santé sont tenus de contribuer à la lutte contre l’usage inadéquat et dangereux des produits thérapeutiques.
 Art. 114 Professionnels de la santé autorisés à remettre des médicaments
 1 Les professionnels de la santé habilités à remettre des médicaments, dans la mesure fixée par le droit fédéral, doivent posséder une autorisation délivrée par le département.
 2 Cette autorisation n’est accordée qu’aux personnes qui possèdent les titres, les qualifications et les connaissances nécessaires tels que fixés par le Conseil d’Etat, les compétences
@@ -745,7 +746,6 @@ Institutions de santé
 
 3 En cas de violation des dispositions de la présente loi, les autorités compétentes pour prononcer des sanctions administratives à l’encontre des exploitants et des responsables des
 institutions de santé sont les suivantes :
-
 a) la commission de surveillance, s’agissant des avertissements, des blâmes et des amendes jusqu’à 50 000 F;
 b) le département, s’agissant de la limitation ou du retrait de l’autorisation d’exploitation, de la limitation ou du retrait des autorisations en matière de produits thérapeutiques;
 c) le médecin cantonal et le pharmacien cantonal, s’agissant d’amendes n’excédant pas 10 000 F.
@@ -833,10 +833,10 @@ qui peuvent faire l'objet d'un recours préalable dans les 10 jours auprès de l
 
 Chapitre XII Dispositions finales et transitoires
 Art. 136 Clause abrogatoire
+
 Sont abrogées :
 a) la loi instituant un plan directeur des prestations sanitaires, du 30 mars 1995;
 b) la loi concernant la constatation des décès et les interventions sur les cadavres humains, du 16 septembre 1988;
-
 c) la loi sur les prélèvements et les transplantations d’organes et de tissus, du 28 mars 1996; (a)
 d) la loi concernant les rapports entre membres des professions de la santé et patients, du 6 décembre 1987;
 e) la loi sur l’exercice des professions de la santé, les établissements médicaux et diverses entreprises du domaine médical, du 11 mai 2001.
@@ -884,6 +884,7 @@ Entrée en vigueur
 27.05.2011
 23.09.2011
 12.10.2012
+26.04.2013
 
 01.04.2010
 01.01.2011
@@ -892,6 +893,7 @@ Entrée en vigueur
 27.09.2011
 01.01.2012
 01.01.2013
+01.10.2013
 
 Modifications et commentaire :
 a. ad 59, 136/c : (autre date d’entrée en vigueur)
@@ -908,3 +910,4 @@ a. : 75/1d, 76, 77
 9. n.t. : 134/4
 10. n. : (d. : 28/2-4 >> 28/3-5) 28/2; n.t. : 28/3
 11. n.t. : 35, 38/2, 47, 48, 49, 50/1, 50/2, 51/2, 59, 67
+12. n.t. : 12/2, 68/1, 69
