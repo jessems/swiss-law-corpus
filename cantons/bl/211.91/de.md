@@ -3,649 +3,419 @@ jurisdiction: "BL"
 number: "211.91"
 title: "Verordnung über das Fundwesen und das Verwertungswesen"
 lang: "de"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/16064/de"
+version: "2013-10-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/211.91/versions/1495/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3742"
-format: "pdf"
+format: "lexwork"
 ---
-
-1
 
 211.91
 
-Verordnung
-über das Fundwesen und das Verwertungswesen
-Vom 17. Juli 2007
+Verordnung<br>über das Fundwesen und das Verwertungswesen
+
+Vom 17.07.2007 (Stand 01.10.2013)
+
+Der Regierungsrat des Kantons Basel-Landschaft,
+
+gestützt auf § 74 Absatz 2 der Kantonsverfassung vom 17. Mai 1984[^1], § 124 Absatz 2 des Gesetzes vom 16. November 2006[^2] über die Einführung des Zivilgesetzbuches (EG ZGB), § 2 Absatz 3 des Einführungsgesetzes vom 19. September 1996[^3] über Schuldbetreibung und Konkurs (EG SchKG) sowie § 33 Absatz 3 des Polizeigesetzes vom 28. November 1996[^4] (PolG), \*
+
+beschliesst:
+
+###### § 1 Zuständigkeiten
+
+<sup>1</sup> Beim Generalsekretariat der Sicherheitsdirektion ist das Ressort Fundbüro und Verwertungsdienst zuständig für: \*
+
+- a. die Verwahrung, Herausgabe und Verwertung von Fundsachen;
+- b. die Verwahrung und Verwertung von Fahrnis aus Pfändungs- und Konkursmassen im Auftrag der Betreibungs- und Konkursämter;
+- c. \* die Verwahrung und Verwertung von sichergestellten Sachen gemäss Polizeigesetz[^5] im Auftrag der Polizei Basel-Landschaft;
+- d. \* die Verwahrung und Verwertung von beschlagnahmten oder eingezogenen Gütern gemäss der Schweizerischen Strafprozessordnung im Auftrag der verfahrensleitenden Staatsanwaltschaft, Jugendanwaltschaft und Gerichte (kurz: Verfahrensleitung);
+- e. die Vernichtung und Entsorgung nicht verwertbarer Güter.
+- f. \* die Verwahrung und Verwertung von Fahrnis für die zivil- und verwaltungsgerichtlichen Behörden sowie für die Behörde für den Vollzug zivil- und verwaltungsrechtlicher Entscheide;
+- g. \* die Verwertung von Fahrnis für die Direktionen und deren Dienststellen.
+- h. \* die Verwertung von Fahrnis im Auftrag ausserkantonaler staatlicher Stellen.
+
+<sup>2</sup> Die Volkswirtschafts- und Gesundheitsdirektion bezeichnet die Meldestelle für verlorene Tiere. \*
+
+###### § 2 Gemeinsame Datenbank der beteiligten Behörden
+
+<sup>1</sup> Die Betreibungs- und Konkursämter erfassen die Fahrnis und die Polizei Basel-Landschaft die Fundsachen in einer gemeinsamen Datenbank, wenn sie diese dem Fundbüro oder Verwertungsdienst zur Aufbewahrung und Verwertung übergeben. \*
+
+<sup>2</sup> Die Polizei Basel-Landschaft und die Verfahrensleitung erfassen die sichergestellten und beschlagnahmten Güter in der gemeinsamen Datenbank, wenn sie diese im Untersuchungsverfahren der nachfolgenden Behörde oder dem Verwertungsdienst übergeben. \*
+
+<sup>3</sup> Die beteiligten Behörden sind befugt, die mit Verwahrung und Verwertung der Güter in Verbindung stehenden Personendaten bekannt zu geben.
+
+<sup>4</sup> Fundbüro und Verwertungsdienst bearbeiten die Geschäftsfälle betreffend Verwahrung und Verwertung der übergebenen Güter in der gemeinsamen Datenbank.
+
+###### § 2a \* Online-Dienstleistungen
+
+<sup>1</sup> Es bestehen Online-Dienstleistungen für:
+
+- a. die Suche von Fundsachen,
+- b. die Erstellung von Verlustanzeigen.
+
+###### § 3 Verwertung und Entsorgung
+
+<sup>1</sup> Es ist die Verwertungsart zu wählen, die den besten Erlös ermöglicht.
+
+<sup>2</sup> Verwertungsarten sind:
+
+- a. die öffentliche Versteigerung,
+- b. der freihändige Verkauf,
+- c. die Internet-Versteigerung,
+- d. die Übergabe zur Verwertung an spezialisierte Firmen.
+- e. \* der Verkauf zu festen Preisen im hauseigenen Laden des Fundbüros und Verwertungsdienstes.
+
+<sup>3</sup> Nicht verwertbare Sachen sind sach- und umweltgerecht zu entsorgen oder anerkannten gemeinnützigen Institutionen zu übergeben.
+
+<sup>4</sup> Gegenstände, die durch die berechtigten Personen trotz Aufforderung nicht abgeholt werden, können verwertet oder entsorgt werden.
+
+<sup>5</sup> Für die Verwertung von Fahrnis aus Pfändungs- und Konkursmassen sind die Bestimmungen des Bundesgesetzes über Schuldbetreibung und Konkurs[^6] anwendbar.
+
+###### § 4 Verbotene Rechtsgeschäfte
+
+<sup>1</sup> Der freihändige Verkauf von Gütern an Mitarbeitende, die der Personalgesetzgebung des Kantons unterstellt sind, ist untersagt.
+
+<sup>2</sup> Dem Personal des Fundbüros und des Verwertungsdienstes ist der freihändige Erwerb von Gütern sowohl für sich selbst als auch für Dritte untersagt.
+
+###### § 5 Gebühren
+
+<sup>1</sup> Im Fundwesen hat die Eigentümerin oder der Eigentümer oder die Finderin oder der Finder bei Aushändigung der Fundsache an sie oder ihn folgende Gebühren zu entrichten:
+
+- a. \* ...
+- b. übrige Gegenstände: CHF 100;
+- c. Gegenstände mit mehr als 100 kg Gewicht oder mehr als 1 m³ Volumen oder mit aufwändiger Lagerung: Zeitaufwand nach Stundenansatz gemäss Absatz 4.
+
+<sup>2</sup> Für die Verwahrung von sichergestellten, beschlagnahmten und eingezogenen Gütern werden folgende Gebühren erhoben:
+
+- a. Zeitaufwand nach Stundenansatz gemäss Absatz 4;
+- b. \* für Autos: gedeckter Abstellplatz CHF 100 pro Monat;
+- c. \* Lagerraum Kategorie A (Standardlagerraum, beheizt):
+  -  für Gegenstände bis 10 cm² : CHF 1.00 pro Monat
+  -  für Gegenstände bis 25 cm² : CHF 2.50 pro Monat
+  -  für Gegenstände bis 50 cm² : CHF 5.00 pro Monat
+- d. \* Lagerraum Kategorie B (Lagerhalle, unbeheizt): CHF 9.00 pro m² pro Monat.
+
+<sup>2 <sup>bis</sup></sup> Angebrochene Monate sind tageweise zu verrechnen. \*
+
+<sup>2<sup>ter</sup></sup> Für die Verwahrung und Verwertung von Fahrnis aus Pfändungs- und Konkursmassen ist die Gebührenverordnung zum Bundesgesetz über Schuldbetreibung und Konkurs anwendbar. \*
+
+<sup>3</sup> Für die Verwertung und den Transport von sichergestellten, beschlagnahmten und eingezogenen Gütern wird eine Gebühr nach dem Zeitaufwand erhoben. Der Stundenansatz richtet sich nach Absatz 4. \*
+
+<sup>4</sup> Die Stundenansätze betragen für:
+
+- a. die Abteilungsleiterin oder den Abteilungsleiter CHF 100;
+- b. die Sachbearbeiterin oder den Sachbearbeiter CHF 80;
+- c. das Lagerpersonal CHF 65.
+
+<sup>4 <sup>bis</sup></sup> Werden mehrere Gegenstände zusammen transportiert bzw. verwertet, werden die Kosten für Transport bzw. Verwertung anteilmässig verrechnet. \*
+
+<sup>5</sup> Für die Verwahrung von Gebrauchs- oder Verbrauchsgegenständen ist Absatz 2 anwendbar. \*
+
+<sup>6</sup> Auslagen wie externe Verwahrung, Abklärungen, Expertisen oder andere Beanspruchung Externer werden zusätzlich in Rechnung gestellt.
+
+###### § 6 Fundsachen auf öffentlichem Boden
+
+<sup>1</sup> Fundsachen, die auf öffentlichem Boden verloren gehen, werden bei jedem Polizeiposten entgegengenommen.
+
+<sup>2</sup> Die Polizei Basel-Landschaft erfasst die Fundanzeige und die Verlustanzeige in der gemeinsamen Datenbank gemäss § 2. \*
+
+<sup>2 <sup>bis</sup></sup> Die Polizei Basel-Landschaft ist während 14 Tagen nach Entgegennahme der Fundsache Ansprechstelle. Sie händigt der Eigentümerin oder dem Eigentümer die Fundsache aus. \*
+
+<sup>3</sup> Die Polizei Basel-Landschaft übergibt nach Ablauf von 14 Tagen unter Vorbehalt von Absatz 4 die Fundsachen dem Fundbüro zur Verwahrung und Verwertung. \*
+
+<sup>4</sup> Offensichtlich wertlose oder defekte Fundsachen entsorgt die Polizei.
+
+###### § 7 Herrenlose Fahrzeuge \*
+
+<sup>1</sup> Herrenlose Fahrzeuge, Motorfahrzeuge, Fahrräder, Motorfahrräder sowie Motorräder, die auf öffentlichem Grund abgestellt wurden und verwertbar sind, werden durch die Polizei Basel-Landschaft bzw. durch die Gemeindepolizei eingesammelt und dem Verwertungsdienst zur Verwahrung und Verwertung übergeben. \*
+
+<sup>1 <sup>bis</sup></sup> Der Verwertungsdienst erfasst die herrenlosen Fahrzeuge in der gemeinsamen Datenbank gemäss § 2. \*
+
+<sup>2</sup> Nach Ablauf von 3 Monaten seit der Verwahrung werden die herrenlosen Fahrräder, Motorfahrräder und Motorräder verwertet, sofern sich keine Eigentümerin oder kein Eigentümer meldet.
+
+<sup>3</sup> Der Erlös verfällt der Staatskasse.
+
+###### § 7a \* Sachen verdächtiger und unbekannter Herkunft
+
+<sup>1</sup> Sachen verdächtiger Herkunft, welche die Polizei Basel-Landschaft nicht einem Strafverfahren zuordnen kann, leitet sie an den Verwertungsdienst zur Verwahrung und Verwertung weiter. \*
+
+<sup>2</sup> Sachen unbekannter Herkunft, die verwertbar sind, leitet die Polizei Basel-Landschaft an den Verwertungsdienst zur Verwahrung und Verwertung weiter. \*
+
+<sup>3</sup> Der Verwertungsdienst erfasst diese Sachen in der gemeinsamen Datenbank gemäss § 2.
+
+<sup>4</sup> Nach Ablauf von 3 Monaten seit der Verwahrung werden die Sachen verwertet oder entsorgt.
+
+<sup>5</sup> Der Erlös verfällt der Staatskasse.
+
+###### § 8 Fundsachen in öffentlichen Gebäuden oder Anstalten
+
+<sup>1</sup> Fundsachen, die in öffentlichen Gebäuden oder Anstalten verloren gehen, werden durch deren Hausherrin bzw. Hausherr oder Nutzerin bzw. Nutzer verwahrt und der Eigentümerin oder dem Eigentümer ausgehändigt. \*
+
+<sup>2</sup> Spätestens nach Ablauf von 6 Monaten können diese Fundsachen unter Vorbehalt von Absatz 3 dem Fundbüro zur Verwahrung und Verwertung übergeben werden. \*
+
+<sup>2 <sup>bis</sup></sup> Werden die Fundsachen dem Fundbüro gemäss Absatz 2 übergeben, schliesst die Sicherheitsdirektion mit der Hausherrin bzw. dem Hausherrn oder der Nutzerin bzw. dem Nutzer der öffentlichen Gebäude oder Anstalten eine Leistungsvereinbarung ab. \*
+
+<sup>3</sup> Offensichtlich wertlose oder defekte Sachen werden durch die Hausherrin oder den Hausherr bzw. die Nutzerin oder den Nutzer entsorgt.
+
+<sup>4</sup> Nach Ablauf eines Jahres seit der Verwahrung gemäss Absatz 1 wird die Fundsache verwertet.
+
+<sup>5</sup> Der Erlös verfällt der Staatskasse.
+
+###### § 9 Fundsachen in öffentlichen Verkehrsbetrieben
+
+<sup>1</sup> Fundsachen, die in öffentliche Verkehrsbetrieben verloren gehen, werden durch diese entgegengenommen. Die öffentlichen Verkehrsbetriebe können die Fundsachen unter Vorbehalt Absatz 3 dem Fundbüro zur Aufbewahrung und Verwertung übergeben.
+
+<sup>2</sup> ... \*
+
+<sup>3</sup> Offensichtlich wertlose oder defekte Sachen werden durch die öffentlichen Verkehrsbetriebe entsorgt.
+
+<sup>4</sup> Nach Ablauf eines Jahres seit der Verwahrung gemäss Absatz 1 wird die Fundsache verwertet.
+
+<sup>5</sup> Werden die Fundsachen dem Fundbüro gemäss Absatz 1 übergeben, schliesst die Sicherheitsdirektion mit den öffentlichen Verkehrsbetrieben Leistungsvereinbarungen ab. \*
+
+<sup>6</sup> Der Erlös verfällt der Staatskasse. \*
+
+###### § 9a \* Fundsachen in privaten Gebäuden oder Anstalten
+
+<sup>1</sup> Fundsachen, die in privaten Gebäuden oder Anstalten verloren gehen, werden durch deren Hausherrin bzw. Hausherr oder Nutzerin bzw. Nutzer verwahrt und der Eigentümerin oder dem Eigentümer ausgehändigt.
+
+<sup>2</sup> Private Anstalten und Institutionen können dem Fundbüro die Fundsachen zur Verwahrung und Verwertung übergeben.
+
+<sup>3</sup> Werden die Fundsachen dem Fundbüro gemäss Absatz 2 übergeben, schliesst die Sicherheitsdirektion mit den privaten Anstalten und Institutionen Leistungsvereinbarungen ab.
+
+<sup>4</sup> Der Erlös verfällt der Staatskasse.
+
+###### § 10 Herausgabe der Fundsache an Eigentümerin oder Eigentümer
+
+<sup>1</sup> Das Fundbüro veröffentlicht die Fundsachen im Internet in anonymisierter Form. ... \*
+
+<sup>2</sup> Wer eine Fundsache als Eigentümerin oder Eigentümer beansprucht, hat sich beim Fundbüro durch eine genaue Beschreibung der Sache und der Umstände des Verlustes auszuweisen.
+
+<sup>3</sup> Ist der Nachweis gemäss Absatz 2 erbracht, wird die Fundsache der Ansprecherin oder dem Ansprecher ausgehändigt, nachdem diese oder dieser den Finderlohn von in der Regel 10% des Wertes der Fundsache, die Auslagen sowie die Gebühren ersetzt hat.
+
+<sup>3 <sup>bis</sup></sup> Wird der Finderlohn nicht abgeholt, verfällt dieser nach Ablauf von 5 Jahren der Staatskasse. \*
+
+<sup>4</sup> Erachtet das Fundbüro den Nachweis gemäss Absatz 2 für nicht erbracht, erlässt es eine Verfügung.
+
+<sup>5</sup> Ist die Eigentümerin oder der Eigentümer dem Fundbüro bekannt, hat sie oder er die Fundsache innert 3 Monaten abzuholen. Bei Nichtabholung innert dieser Frist wird die Fundsache verwertet.
+
+###### § 11 Herausgabe der Fundsache an Finderin oder Finder, Verwertung
+
+<sup>1</sup> Meldet sich keine Ansprecherin oder kein Ansprecher nach Ablauf eines Jahres seit der Verwahrung, wird die Fundsache der Finderin oder dem Finder ausgehändigt.
+
+<sup>2</sup> Die Finderin oder der Finder wird verpflichtet, den Fundgegenstand der Eigentümerin oder dem Eigentümer während weiterer 4 Jahre zur Verfügung zu halten. Will sie oder er diese Verpflichtung nicht eingehen oder meldet sie oder er sich nicht, wird die Fundsache verwertet.
+
+<sup>2 <sup>bis</sup></sup> Die Finderin oder der Finder, die oder der nach Ablauf eines Jahres den Fundgegenstand nicht übernimmt, ist ausdrücklich darauf aufmerksam zu machen, dass sie oder er dadurch auf den Fundgegenstand oder aber den Verwertungserlös verzichtet. \*
+
+<sup>3</sup> Erfordert die Fundsache einen kostspieligen Unterhalt oder ist sie raschem Verderben ausgesetzt, wird sie mit Genehmigung der Sicherheitsdirektion vorzeitig verwertet. \*
+
+<sup>4</sup> Meldet sich innert weiterer 4 Jahre nach der Verwertung eine Person, die den Nachweis für ihren Anspruch erbringt, wird dieser der Erlös nach Abzug des Finderlohns und der Auslagen der Finderin oder des Finders sowie der Gebühren und Auslagen ausgehändigt.
+
+<sup>5</sup> ... \*
+
+<sup>6</sup> Nach Ablauf von 5 Jahren seit der Bekanntmachung oder Anzeige an die Eigentümerin oder den Eigentümer verfällt der Erlös der Staatskasse. \*
+
+<sup>7</sup> Nicht verwertbare Fundsachen, die weder der Finderin oder dem Finder noch der Ansprecherin oder dem Ansprecher ausgehändigt werden können, werden entsorgt.
+
+###### § 12 Verwahrung und Verwertung von Fahrnis aus Pfändungs- und Konkursmassen
+
+<sup>1</sup> Das Betreibungs- und das Konkursamt erfassen die Fahrnis, welche sie dem Verwertungsdienst zur Verwahrung und Verwertung übergeben, in der gemeinsamen Datenbank gemäss § 2.
+
+<sup>2</sup> Das Betreibungs- und das Konkursamt übergeben dem Verwertungsdienst die Fahrnis zur Verwahrung und Verwertung.
+
+<sup>3</sup> Über Verwahrung und Verwertung entscheiden das Betreibungs- und das Konkursamt.
+
+<sup>4</sup> Wird der Verwahrungsauftrag vom Betreibungs- und Konkursamt zurückgezogen, erstellt der Verwertungsdienst die Abrechnung und händigt die Fahrnis nach Bezahlung der Gebühren und Auslagen direkt der Schuldnerin oder dem Schuldner aus.
+
+<sup>5</sup> Nach Durchführung der Verwertung erstellt der Verwertungsdienst die Abrechnung und händigt den Erlös nach Abzug der Gebühren und Auslagen dem zuständigen Betreibungs- oder Konkursamt aus.
+
+###### § 13 \* Verwahrung, Verwertung und Entsorgung von sichergestellten Sachen
+
+<sup>1</sup> Die Polizei Basel-Landschaft erfasst die sichergestellten Sachen in der gemeinsamen Datenbank gemäss § 2.
+
+<sup>2</sup> Die Polizei Basel-Landschaft übergibt dem Verwertungsdienst unter Vorbehalt der Absätze 3 und 4 die sichergestellten Sachen zur Verwahrung, Verwertung und Entsorgung.
+
+<sup>3</sup> Sichergestellte Geldmittel und börsenkotierte Wertpapiere werden durch die Polizei Basel-Landschaft vereinnahmt. Sichergestellte Betäubungsmittel, Waffen und Waffenbestandteile, pyrotechnische Gegenstände, Sprengstoffe, gefährliche Stoffe sowie spurentragende Beweismittel werden durch die Polizei Basel-Landschaft verwahrt und vernichtet.
+
+<sup>4</sup> Offensichtlich wertlose Sachen entsorgt die Polizei Basel-Landschaft.
+
+<sup>5</sup> Über die Verwertung, Entsorgung und Herausgabe der sichergestellten Sachen entscheidet die Polizei Basel-Landschaft.
+
+<sup>6</sup> Wenn die sichergestellte Sache schneller Wertverminderung ausgesetzt ist oder die Aufbewahrung mit unverhältnismässig hohen Kosten verbunden ist oder die Verjährungsfrist abgelaufen ist, kann der Verwertungsdienst mit Genehmigung der Polizei Basel-Landschaft die Sachen verwerten.
+
+<sup>7</sup> Wird der Verwahrungsauftrag durch die Polizei Basel-Landschaft aufgehoben, erstellt der Verwertungsdienst die Abrechnung und händigt die sicherstellten Sachen nach Bezahlung der Gebühren und Auslagen direkt der berechtigten Person aus.
+
+<sup>8</sup> Nach Durchführung der Verwertung wird der Erlös nach Abzug der Gebühren und Auslagen der Polizei Basel-Landschaft ausgehändigt, die über die Herausgabe oder über die Überweisung an die Staatskasse entscheidet.
+
+<sup>9</sup> Wird kein oder kein ausreichender Erlös erzielt, werden die Gebühren und Auslagen der Polizei Basel-Landschaft in Rechnung gestellt.
+
+###### § 14 Verwahrung, Verwertung und Entsorgung von beschlagnahmten oder eingezogenen Gütern
+
+<sup>1</sup> Die Verfahrensleitung erfasst die beschlagnahmten oder eingezogenen Güter in der gemeinsamen Datenbank gemäss § 2.
+
+<sup>2</sup> Die Verfahrensleitung übergibt dem Verwertungsdienst die beschlagnahmten oder eingezogenen Güter unter Vorbehalt der Absätze 3 und 4 zur Verwahrung, Verwertung und Entsorgung.
+
+<sup>3</sup> Beschlagnahmte und eingezogene Geldmittel und börsenkotierte Wertpapiere werden durch die Verfahrensleitung vereinnahmt. Beschlagnahmte und eingezogene Betäubungsmittel, Waffen und Waffenbestandteile, Sprengstoffe, pyrotechnische Gegenstände, gefährliche Stoffe sowie spurentragende Beweismittel werden im Auftrag der Verfahrensleitung durch die Polizei Basel-Landschaft verwahrt und entsorgt. \*
+
+<sup>4</sup> Offensichtlich wertlose Sachen entsorgt die Polizei Basel-Landschaft. \*
+
+<sup>5</sup> Über die Verwertung und Herausgabe der beschlagnahmten oder eingezogenen Güter entscheidet die Verfahrensleitung.
+
+<sup>6</sup> Droht die Zerstörung oder die erhebliche Entwertung der beschlagnahmten oder eingezogenen Güter oder ist die Verjährungsfrist abgelaufen, werden sie mit Genehmigung der Verfahrensleitung verwertet.
+
+<sup>7</sup> Wird der Verwahrungsauftrag von der Verfahrensleitung aufgehoben, erstellt der Verwertungsdienst die Abrechnung und händigt die beschlagnahmten oder eingezogenen Sachen nach Bezahlung der Gebühren und Auslagen direkt der berechtigten Person aus.
+
+<sup>8</sup> Nach Durchführung der Verwertung wird der Erlös nach Abzug der Gebühren und Auslagen der Verfahrensleitung ausgehändigt, die über die Herausgabe oder über die Überweisung an die Staatskasse entscheidet.
+
+<sup>9</sup> Wird kein oder kein ausreichender Erlös erzielt, werden die Gebühren und Auslagen der Verfahrensleitung in Rechnung gestellt.
+
+###### § 14a \* Abrechnung der Gebühren für beschlagnahmte und eingezogene Güter
+
+<sup>1</sup> Die Gebühren für beschlagnahmte und eingezogene Güter gemäss § 5 Absätze 2 bis 4 gelten als Kosten des Strafverfahrens und werden der jeweiligen verfahrensleitenden Instanz in Rechnung gestellt.
+
+<sup>2</sup> Ab Rechtskraft des Entscheids oder Urteils werden bis zur Verwertung keine Gebühren für die Verwahrung mehr in Rechnung gestellt.
+
+<sup>3</sup> Der Verwertungsdienst teilt der verfahrensleitenden Instanz auf Anfrage hin die ungefähren Verwertungskosten mit. Allfällig höhere Verwertungskosten, die nicht durch den Verwertungserlös gedeckt sind, werden der verfahrensleitenden Instanz in Rechnung gestellt, welche diese dem Ausgleichskonto belastet, dem die der Staatskasse verfallenen Verwertungserlöse gemäss § 14 Absatz 8 gutgeschrieben werden.
+
+###### § 14b \* Verwertung für Gerichte und Direktionen
+
+<sup>1</sup> In den Fällen von § 1 Absatz 1 Buchstaben f und g verwahrt bzw. verwertet der Verwertungsdienst die Sachen gemäss Anordnung bzw. Auftrag dieser Stellen.
+
+<sup>2</sup> Die Gebühren richten sich nach § 5 Absätze 2 bis 4.
+
+<sup>3</sup> Der Verwertungserlös wird nach Abzug der Auslagen und Gebühren diesen Stellen ausgehändigt.
+
+###### § 15 Änderung der Dienstordnung des Generalsekretariates der Justiz-, Polizei- und Militärdirektion
+
+<sup>1</sup> Die Dienstordnung vom 12. Dezember 2000[^7] des Generalsekretariates der Justiz-, Polizei- und Militärdirektion wird wie folgt geändert: ...[^8]
+
+###### § 16 \* …
+
+###### § 17 Übergangsbestimmung betreffend Fundwesen
+
+<sup>1</sup> Die sich bei Inkrafttreten der Verordnung auf den Statthalterämtern befindlichen Fundsachen werden auf einer Liste erfasst und dem Verwertungsdienst zur weiteren Verfügung übergeben.
+
+###### § 18 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. August 2007 in Kraft.
 
 GS 36.0236
 
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2 der
-Kantonsverfassung vom 17. Mai 1984 1 , § 124 Absatz 2 des Gesetzes vom 16.
-November 2006 2 über die Einführung des Zivilgesetzbuches (EG ZGB), § 2
-Absatz 3 des Einführungsgesetzes vom 19. September 1996 3 über Schuldbetreibung und Konkurs (EG SchKG) sowie § 33 Absatz 3 des Polizeigesetzes
-vom 28. November 1996 4 (PolG), beschliesst:5
-§1
-Zuständigkeiten
-Beim Generalsekretariat der Sicherheitsdirektion ist das Ressort Fundbüro und
-Verwertungsdienst zuständig für6 :
-a. die Verwahrung, Herausgabe und Verwertung von Fundsachen;
-b. die Verwahrung und Verwertung von Fahrnis aus Pfändungs- und Konkursmassen im Auftrag der Betreibungs- und Konkursämter;
-c.7 die Verwahrung und Verwertung von sichergestellten Sachen gemäss Polizeigesetz8 im Auftrag der Polizei Basel-Landschaft;
-9
-d. die Verwahrung und Verwertung von beschlagnahmten oder eingezogenen
-Gütern gemäss der Schweizerischen Strafprozessordnung im Auftrag der
-verfahrensleitenden Staatsanwaltschaft, Jugendanwaltschaft und Gerichte
-(kurz: Verfahrensleitung);
-e. die Vernichtung und Entsorgung nicht verwertbarer Güter.
-f.10 die Verwahrung und Verwertung von Fahrnis für die zivil- und verwaltungsgerichtlichen Behörden sowie für die Behörde für den Vollzug zivil- und
-verwaltungsrechtlicher Entscheide;
-g.11 die Verwertung von Fahrnis für die Direktionen und deren Dienststellen.
-
-1
-
-1 GS 29.276, SGS 100
-2 GS 36.153, SGS 211
-3 GS 32.753, SGS 233
-4 GS 32.778, SGS 700
-5 Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
-6 Fassung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-7 Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
-8 GS 32.778, SGS 700
-9 Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
-10 Ergänzung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-11 Ergänzung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-
-91 - 1.9.2013
-
-2
-
-211.91
-
-2
-
-Die Volkswirtschafts- und Gesundheitsdirektion bezeichnet die Meldestelle für
-verlorene Tiere.1
-§2
-Gemeinsame Datenbank der beteiligten Behörden
-1
-Die Betreibungs- und Konkursämter erfassen die Fahrnis und die Polizei BaselLandschaft die Fundsachen in einer gemeinsamen Datenbank, wenn sie diese
-dem Fundbüro oder Verwertungsdienst zur Aufbewahrung und Verwertung
-übergeben.2
-2
-Die Polizei Basel-Landschaft und die Verfahrensleitung erfassen die sichergestellten und beschlagnahmten Güter in der gemeinsamen Datenbank, wenn
-sie diese im Untersuchungsverfahren der nachfolgenden Behörde oder dem
-Verwertungsdienst übergeben.3
-3
-Die beteiligten Behörden sind befugt, die mit Verwahrung und Verwertung der
-Güter in Verbindung stehenden Personendaten bekannt zu geben.
-4
-Fundbüro und Verwertungsdienst bearbeiten die Geschäftsfälle betreffend
-Verwahrung und Verwertung der übergebenen Güter in der gemeinsamen
-Datenbank.
-§ 2a4
-Online-Dienstleistungen
-Es bestehen Online-Dienstleistungen für:
-a. die Suche von Fundsachen,
-b. die Erstellung von Verlustanzeigen.
-§3
-Verwertung und Entsorgung
-Es ist die Verwertungsart zu wählen, die den besten Erlös ermöglicht.
-2
-Verwertungsarten sind:
-a. die öffentliche Versteigerung,
-b. der freihändige Verkauf,
-c. die Internet-Versteigerung,
-d. die Übergabe zur Verwertung an spezialisierte Firmen.
-
-1
-
-3
-Nicht verwertbare Sachen sind sach- und umweltgerecht zu entsorgen oder
-anerkannten gemeinnützigen Institutionen zu übergeben.
-4
-Gegenstände, die durch die berechtigten Personen trotz Aufforderung nicht
-abgeholt werden, können verwertet oder entsorgt werden.
-5
-Für die Verwertung von Fahrnis aus Pfändungs- und Konkursmassen sind die
-Bestimmungen des Bundesgesetzes über Schuldbetreibung und Konkurs 5
-anwendbar.
-
-1
-2
-3
-4
-5
-
-Fassung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
-Ergänzung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-SR 281.1
-
-91 - 1.9.2013
-
-3
-
-211.91
-
-§4
-Verbotene Rechtsgeschäfte
-1
-Der freihändige Verkauf von Gütern an Mitarbeitende, die der Personalgesetzgebung des Kantons unterstellt sind, ist untersagt.
-2
-Dem Personal des Fundbüros und des Verwertungsdienstes ist der freihändige
-Erwerb von Gütern sowohl für sich selbst als auch für Dritte untersagt.
-§5
-Gebühren
-1
-Im Fundwesen hat die Eigentümerin oder der Eigentümer oder die Finderin
-oder der Finder bei Aushändigung der Fundsache an sie oder ihn folgende
-Gebühren zu entrichten:
-a. Kleingegenstände: 20 Fr. ;
-b. übrige Gegenstände: 100 Fr. ;
-c. Gegenstände mit mehr als 100 kg Gewicht oder mehr als 1 m 3 Volumen oder
-mit aufwändiger Lagerung: Zeitaufwand nach Stundenansatz gemäss Absatz 4.
-2
-
-Für die Verwahrung von sichergestellten, beschlagnahmten und eingezogenen
-Gütern werden folgende Gebühren erhoben:
-a. Zeitaufwand nach Stundenansatz gemäss Absatz 4;
-b.1 für Autos: gedeckter Abstellplatz 100 Fr. pro Monat;
-c.2 Lagerraum Kategorie A (Standardlagerraum, beheizt):
-für Gegenstände bis 10 cm 2 : 1.00 Fr. pro Monat
-für Gegenstände bis 25 cm 2 : 2.50 Fr. pro Monat
-für Gegenstände bis 50 cm 2 : 5.00 Fr. pro Monat
-3
-d. Lagerraum Kategorie B (Lagerhalle, unbeheizt): 9.00 Fr. pro m2 pro Monat.
-
-2 bis
-
-Angebrochene Monate sind tageweise zu verrechnen.4
-Für die Verwertung und den Transport von sichergestellten, beschlagnahmten
-und eingezogenen Gütern wird eine Gebühr nach dem Zeitaufwand erhoben. Der
-Stundenansatz richtet sich nach Absatz 4.5
-4
-Die Stundenansätze betragen für:
-a. die Abteilungsleiterin oder den Abteilungsleiter 100 Fr.;
-b. die Sachbearbeiterin oder den Sachbearbeiter 80 Fr.;
-c. das Lagerpersonal 65 Fr.
-3
-
-4 bis
-
-W erden mehrere Gegenstände zusammen transportiert bzw. verwertet,
-werden die Kosten für Transport bzw. Verwertung anteilmässig verrechnet.6
-5
-Für die Verwahrung von Gebrauchs- oder Verbrauchsgegenständen ist Absatz
-2 anwendbar.7
-1
-2
-3
-4
-5
-6
-7
-
-Fassung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Fassung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Fassung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Ergänzung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Fassung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Ergänzung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Fassung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-
-91 - 1.9.2013
-
-4
-
-211.91
-
-6
-
-Auslagen wie externe Verwahrung, Abklärungen, Expertisen oder andere
-Beanspruchung Externer werden zusätzlich in Rechnung gestellt.
-
-§6
-Fundsachen auf öffentlichem Boden
-Fundsachen, die auf öffentlichem Boden verloren gehen, werden bei jedem
-Polizeiposten entgegengenommen.
-2
-Die Polizei Basel-Landschaft erfasst die Fundanzeige und die Verlustanzeige
-in der gemeinsamen Datenbank gemäss § 2.1
-2 bis
-Die Polizei Basel-Landschaft ist während 14 Tagen nach Entgegennahme
-der Fundsache Ansprechstelle. Sie händigt der Eigentümerin oder dem Eigentümer die Fundsache aus.2
-3
-Die Polizei Basel-Landschaft übergibt nach Ablauf von 14 Tagen unter Vorbehalt von Absatz 4 die Fundsachen dem Fundbüro zur Verwahrung und Verwertung.3
-4
-Offensichtlich wertlose oder defekte Fundsachen entsorgt die Polizei.
-
-1
-
-§7
-Herrenlose Fahrzeuge4
-1
-Herrenlose Fahrzeuge, Motorfahrzeuge, Fahrräder, Motorfahrräder sowie
-Motorräder werden durch die Polizei Basel-Landschaft eingesammelt und dem
-Verwertungsdienst zur Verwahrung und Verwertung übergeben.5
-1 bis
-Der Verwertungsdienst erfasst die herrenlosen Fahrzeuge in der gemeinsamen Datenbank gemäss § 2.6
-2
-Nach Ablauf von drei Monaten seit der Verwahrung werden die herrenlosen
-Fahrräder, Motorfahrräder und Motorräder verwertet, sofern sich keine Eigentümerin oder kein Eigentümer meldet.
-3
-Der Erlös verfällt der Staatskasse.
-§ 7a 7
-Sachen verdächtiger und unbekannter Herkunft
-1
-Sachen verdächtiger Herkunft, welche die Polizei Basel-Landschaft nicht einem
-Strafverfahren zuordnen kann, leitet sie an den Verwertungsdienst zur Verwahrung und Verwertung weiter.8
-2
-Sachen unbekannter Herkunft leitet die Polizei Basel-Landschaft an den Verwertungsdienst zur Verwahrung und Verwertung weiter.9
-3
-Der Verwertungsdienst erfasst diese Sachen in der gemeinsamen Datenbank
-gemäss § 2.
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
-Fassung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
-Ergänzung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Ergänzung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
-
-91 - 1.9.2013
-
-5
-
-211.91
-
-4
-
-Nach Ablauf von drei Monaten seit der Verwahrung werden die Sachen verwertet oder entsorgt.
-5
-Der Erlös verfällt der Staatskasse.
-
-§8
-Fundsachen in öffentlichen Gebäuden oder Anstalten
-1
-Fundsachen, die in öffentlichen Gebäuden oder Anstalten verloren gehen,
-werden durch deren Hausherrin bzw. Hausherr oder Nutzerin bzw. Nutzer verwahrt und der Eigentümerin oder dem Eigentümer ausgehändigt.1
-2
-Spätestens nach Ablauf von sechs Monaten können diese Fundsachen unter
-Vorbehalt von Absatz 3 dem Fundbüro zur Verwahrung und Verwertung übergeben werden.2
-2 bis
-W erden die Fundsachen dem Fundbüro gemäss Absatz 2 übergeben,
-schliesst die Sicherheitsdirektion mit der Hausherrin bzw. dem Hausherrn oder
-der Nutzerin bzw. dem Nutzer der öffentlichen Gebäude oder Anstalten eine
-Leistungsvereinbarung ab.3
-3
-Offensichtlich wertlose oder defekte Sachen werden durch die Hausherrin oder
-den Hausherr bzw. die Nutzerin oder den Nutzer entsorgt.
-4
-Nach Ablauf eines Jahres seit der Verwahrung gemäss Absatz 1 wird die
-Fundsache verwertet.
-5
-Der Erlös verfällt der Staatskasse.
-
-§9
-Fundsachen in öffentlichen Verkehrsbetrieben
-1
-Fundsachen, die in öffentliche Verkehrsbetrieben verloren gehen, werden
-durch diese entgegengenommen. Die öffentlichen Verkehrsbetriebe können die
-Fundsachen unter Vorbehalt Absatz 3 dem Fundbüro zur Aufbewahrung und
-Verwertung übergeben.
-2
-...4
-3
-Offensichtlich wertlose oder defekte Sachen werden durch die öffentlichen
-Verkehrsbetriebe entsorgt.
-4
-Nach Ablauf eines Jahres seit der Verwahrung gemäss Absatz 1 wird die
-Fundsache verwertet.
-5
-W erden die Fundsachen dem Fundbüro gemäss Absatz 1 übergeben, schliesst
-die Sicherheitsdirektion mit den öffentlichen Verkehrsbetrieben Leistungsvereinbarungen ab.5
-6
-Der Erlös verfällt der Staatskasse.6
-
-1
-2
-3
-4
-5
-6
-
-Fassung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Fassung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Ergänzung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Aufgehoben am 21. April 2009 (GS 36.1087), mit Wirkung ab 1. Juli 2009.
-Fassung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Ergänzung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-
-91 - 1.9.2013
-
-6
-
-211.91
-
-§ 9a1
-Fundsachen in privaten Gebäuden oder Anstalten
-Fundsachen, die in privaten Gebäuden oder Anstalten verloren gehen, werden
-durch deren Hausherrin bzw. Hausherr oder Nutzerin bzw. Nutzer verwahrt und
-der Eigentümerin oder dem Eigentümer ausgehändigt.
-2
-Private Anstalten und Institutionen können dem Fundbüro die Fundsachen zur
-Verwahrung und Verwertung übergeben.
-3
-W erden die Fundsachen dem Fundbüro gemäss Absatz 2 übergeben, schliesst
-die Sicherheitsdirektion mit den privaten Anstalten und Institutionen Leistungsvereinbarungen ab.
-4
-Der Erlös verfällt der Staatskasse.
-
-1
-
-§ 10
-Herausgabe der Fundsache an Eigentümerin oder Eigentümer
-Das Fundbüro veröffentlicht die Fundsachen im Internet in anonymisierter
-Form. ...2
-2
-W er eine Fundsache als Eigentümerin oder Eigentümer beansprucht, hat sich
-beim Fundbüro durch eine genaue Beschreibung der Sache und der Umstände
-des Verlustes auszuweisen.
-3
-Ist der Nachweis gemäss Absatz 2 erbracht, wird die Fundsache der Ansprecherin oder dem Ansprecher ausgehändigt, nachdem diese oder dieser den
-Finderlohn von in der Regel 10% des W ertes der Fundsache, die Auslagen
-sowie die Gebühren ersetzt hat.
-3 bis
-W ird der Finderlohn nicht abgeholt, verfällt dieser nach Ablauf von 5 Jahren
-der Staatskasse.3
-4
-Erachtet das Fundbüro den Nachweis gemäss Absatz 2 für nicht erbracht,
-erlässt es eine Verfügung.
-5
-Ist die Eigentümerin oder der Eigentümer dem Fundbüro bekannt, hat sie oder
-er die Fundsache innert drei Monaten abzuholen. Bei Nichtabholung innert
-dieser Frist wird die Fundsache verwertet.
-
-1
-
-§ 11
-
-Herausgabe der Fundsache an Finderin oder Finder,
-Verwertung
-1
-Meldet sich keine Ansprecherin oder kein Ansprecher nach Ablauf eines Jahres
-seit der Verwahrung, wird die Fundsache der Finderin oder dem Finder ausgehändigt.
-2
-Die Finderin oder der Finder wird verpflichtet, den Fundgegenstand der Eigentümerin oder dem Eigentümer während weiterer vier Jahre zur Verfügung zu
-halten.W ill sie oder er diese Verpflichtung nicht eingehen oder meldet sie oder er
-sich nicht, wird die Fundsache verwertet.
-2 bis
-Die Finderin oder der Finder, die oder der nach Ablauf eines Jahres den
-Fundgegenstand nicht übernimmt, ist ausdrücklich darauf aufmerksam zu ma1
-2
-3
-
-Ergänzung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Aufgehoben am 21. April 2009 (GS 36.1087), mit Wirkung ab 1. Juli 2009.
-Ergänzung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-
-91 - 1.9.2013
-
-7
-
-211.91
-
-chen, dass sie oder er dadurch auf den Fundgegenstand oder aber den Verwertungserlös verzichtet.1
-3
-Erfordert die Fundsache einen kostspieligen Unterhalt oder ist sie raschem
-Verderben ausgesetzt, wird sie mit Genehmigung der Sicherheitsdirektion vorzeitig verwertet.2
-4
-Meldet sich innert weiterer vier Jahre nach der Verwertung eine Person, die
-den Nachweis für ihren Anspruch erbringt, wird dieser der Erlös nach Abzug des
-Finderlohns und der Auslagen der Finderin oder des Finders sowie der Gebühren und Auslagen ausgehändigt.
-5
-...3
-6
-Nach Ablauf von fünf Jahren seit der Bekanntmachung oder Anzeige an die
-Eigentümerin oder den Eigentümer verfällt der Erlös der Staatskasse.4
-7
-Nicht verwertbare Fundsachen, die weder der Finderin oder dem Finder noch
-der Ansprecherin oder dem Ansprecher ausgehändigt werden können, werden
-entsorgt.
-§ 12
-
-Verwahrung und Verwertung von Fahrnis aus Pfändungs- und
-Konkursmassen
-1
-Das Betreibungs- und das Konkursamt erfassen die Fahrnis, welche sie dem
-Verwertungsdienst zur Verwahrung und Verwertung übergeben, in der gemeinsamen Datenbank gemäss § 2.
-2
-Das Betreibungs- und das Konkursamt übergeben dem Verwertungsdienst die
-Fahrnis zur Verwahrung und Verwertung.
-3
-Über Verwahrung und Verwertung entscheiden das Betreibungs- und das
-Konkursamt.
-4
-W ird der Verwahrungsauftrag vom Betreibungs- und Konkursamt zurückgezogen, erstellt der Verwertungsdienst die Abrechnung und händigt die Fahrnis
-nach Bezahlung der Gebühren und Auslagen direkt der Schuldnerin oder dem
-Schuldner aus.
-5
-Nach Durchführung der Verwertung erstellt der Verwertungsdienst die Abrechnung und händigt den Erlös nach Abzug der Gebühren und Auslagen dem
-zuständigen Betreibungs- oder Konkursamt aus.
-§ 135
-
-Verwahrung, Verwertung und Entsorgung von sichergestellten
-Sachen
-1
-Die Polizei Basel-Landschaft erfasst die sichergestellten Sachen in der gemeinsamen Datenbank gemäss § 2.
-2
-Die Polizei Basel-Landschaft übergibt dem Verwertungsdienst unter Vorbehalt
-der Absätze 3 und 4 die sichergestellten Sachen zur Verwahrung, Verwertung
-und Entsorgung.
-1
-2
-3
-4
-5
-
-Ergänzung vom 4. März 2008 (GS 36.537), in Kraft seit 1. April 2008.
-Fassung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Aufgehoben am 4. März 2008 (GS 36.537), mit Wirkung ab 1. April 2008.
-Fassung vom 4. März 2008 (GS 36.537), in Kraft seit 1. April 2008.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
-
-91 - 1.9.2013
-
-8
-
-211.91
-
-3
-
-Sichergestellte Geldmittel und börsenkotierte W ertpapiere werden durch die
-Polizei Basel-Landschaft vereinnahmt. Sichergestellte Betäubungsmittel, Waffen
-und W affenbestandteile, pyrotechnische Gegenstände, Sprengstoffe, gefährliche
-Stoffe sowie spurentragende Beweismittel werden durch die Polizei BaselLandschaft verwahrt und vernichtet.
-4
-Offensichtlich wertlose Sachen entsorgt die Polizei Basel-Landschaft.
-5
-Über die Verwertung, Entsorgung und Herausgabe der sichergestellten Sachen
-entscheidet die Polizei Basel-Landschaft.
-6
-W enn die sichergestellte Sache schneller W ertverminderung ausgesetzt ist
-oder die Aufbewahrung mit unverhältnismässig hohen Kosten verbunden ist oder
-die Verjährungsfrist abgelaufen ist, kann der Verwertungsdienst mit Genehmigung der Polizei Basel-Landschaft die Sachen verwerten.
-7
-W ird der Verwahrungsauftrag durch die Polizei Basel-Landschaft aufgehoben,
-erstellt der Verwertungsdienst die Abrechnung und händigt die sicherstellten
-Sachen nach Bezahlung der Gebühren und Auslagen direkt der berechtigten
-Person aus.
-8
-Nach Durchführung der Verwertung wird der Erlös nach Abzug der Gebühren
-und Auslagen der Polizei Basel-Landschaft ausgehändigt, die über die Herausgabe oder über die Überweisung an die Staatskasse entscheidet.
-9
-W ird kein oder kein ausreichender Erlös erzielt, werden die Gebühren und
-Auslagen der Polizei Basel-Landschaft in Rechnung gestellt.
-§ 14
-
-Verwahrung, Verwertung und Entsorgung von
-beschlagnahmten oder eingezogenen Gütern
-1
-Die Verfahrensleitung erfasst die beschlagnahmten oder eingezogenen Güter
-in der gemeinsamen Datenbank gemäss § 2.
-2
-Die Verfahrensleitung übergibt dem Verwertungsdienst die beschlagnahmten
-oder eingezogenen Güter unter Vorbehalt der Absätze 3 und 4 zur Verwahrung,
-Verwertung und Entsorgung.
-3
-Beschlagnahmte und eingezogene Geldmittel und börsenkotierte W ertpapiere
-werden durch die Verfahrensleitung vereinnahmt. Beschlagnahmte und eingezogene Betäubungsmittel, Waffen und Waffenbestandteile, Sprengstoffe, pyrotechnische Gegenstände, gefährliche Stoffe sowie spurentragende Beweismittel
-werden im Auftrag der Verfahrensleitung durch die Polizei Basel-Landschaft
-verwahrt und entsorgt.1
-4
-Offensichtlich wertlose Sachen entsorgt die Polizei Basel-Landschaft.2
-5
-Über die Verwertung und Herausgabe der beschlagnahmten oder eingezogenen Güter entscheidet die Verfahrensleitung.
-6
-Droht die Zerstörung oder die erhebliche Entwertung der beschlagnahmten
-oder eingezogenen Güter oder ist die Verjährungsfrist abgelaufen, werden sie
-mit Genehmigung der Verfahrensleitung verwertet.
-1
-2
-
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
-Fassung vom 8. November 2011 (mit GS 37.681), in Kraft seit 1. Januar 2012.
-
-91 - 1.9.2013
-
-9
-
-211.91
-
-7
-
-W ird der Verwahrungsauftrag von der Verfahrensleitung aufgehoben, erstellt
-der Verwertungsdienst die Abrechnung und händigt die beschlagnahmten oder
-eingezogenen Sachen nach Bezahlung der Gebühren und Auslagen direkt der
-berechtigten Person aus.
-8
-Nach Durchführung der Verwertung wird der Erlös nach Abzug der Gebühren
-und Auslagen der Verfahrensleitung ausgehändigt, die über die Herausgabe
-oder über die Überweisung an die Staatskasse entscheidet.
-9
-W ird kein oder kein ausreichender Erlös erzielt, werden die Gebühren und
-Auslagen der Verfahrensleitung in Rechnung gestellt.
-§ 14a 1
-
-Abrechnung der Gebühren für beschlagnahmte und
-eingezogene Güter
-1
-Die Gebühren für beschlagnahmte und eingezogene Güter gemäss § 5 Absätze 2 bis 4 gelten als Kosten des Strafverfahrens und werden der jeweiligen
-verfahrensleitenden Instanz in Rechnung gestellt.
-2
-Ab Rechtskraft des Entscheids oder Urteils werden bis zur Verwertung keine
-Gebühren für die Verwahrung mehr in Rechnung gestellt.
-3
-Der Verwertungsdienst teilt der verfahrensleitenden Instanz auf Anfrage hin die
-ungefähren Verwertungskosten mit. Allfällig höhere Verwertungskosten, die nicht
-durch den Verwertungserlös gedeckt sind, werden der verfahrensleitenden
-Instanz in Rechnung gestellt, welche diese dem Ausgleichskonto belastet, dem
-die der Staatskasse verfallenen Verwertungserlöse gemäss § 14 Absatz 8
-gutgeschrieben werden.
-§ 14b 2
-Verwertung für Gerichte und Direktionen
-In den Fällen von § 1 Absatz 1 Buchstaben f und g verwahrt bzw. verwertet der
-Verwertungsdienst die Sachen gemäss Anordnung bzw. Auftrag dieser Stellen.
-2
-Die Gebühren richten sich nach § 5 Absätze 2 bis 4.
-3
-Der Verwertungserlös wird nach Abzug der Auslagen und Gebühren diesen
-Stellen ausgehändigt.
-
-1
-
-§ 15
-
-Änderung der Dienstordnung des Generalsekretariates der
-Justiz-, Polizei- und Militärdirektion
-Die Dienstordnung vom 12. Dezember 2000 3 des Generalsekretariates der
-Justiz-, Polizei- und Militärdirektion wird wie folgt geändert: ...4
-§ 165
-
-1
-2
-3
-4
-5
-
-Ergänzung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-Ergänzung vom 21. April 2009 (GS 36.1087), in Kraft seit 1. Juli 2009.
-GS 33.1454, SGS 145.12
-GS 36.242
-Aufgehoben am 15. Januar 2013 (wg. GS 38.12), mit Wirkung ab 1. März 2013.
-
-91 - 1.9.2013
-
-10
-
-211.91
-
-§ 17
-Übergangsbestimmung betreffend Fundwesen
-Die sich bei Inkrafttreten der Verordnung auf den Statthalterämtern befindlichen
-Fundsachen werden auf einer Liste erfasst und dem Verwertungsdienst zur
-weiteren Verfügung übergeben.
-§ 18
-Inkrafttreten
-Diese Verordnung tritt am 1. August 2007 in Kraft.
-
-91 - 1.9.2013
-
-11
-
-211.91
-
-Vademekum
-Erlasstitel
-
-Verordnung
-über das Fundwesen und das Verwertungswesen
-
-SGS-Nr.
-
-211.91
-
-GS-Nr.
-
-36.0236
-
-Erlass-Datum
-
-17. Juli 2007
-
-In Kraft seit
-
-1. August 2007
-
-Inkrafttreten der
-letzten Änderung
-
-1. März 2013
-
-> Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
-
-91 - 1.9.2013
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 17.07.2007 | 01.08.2007 | Erlass | Erstfassung | GS 36.0236 |
+| 04.03.2008 | 01.04.2008 | § 11 Abs. 2 <sup>bis</sup> | eingefügt | GS 36.537 |
+| 04.03.2008 | 01.04.2008 | § 11 Abs. 5 | aufgehoben | GS 36.537 |
+| 04.03.2008 | 01.04.2008 | § 11 Abs. 6 | geändert | GS 36.537 |
+| 21.04.2009 | 01.07.2009 | § 1 Abs. 1 | geändert | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 1 Abs. 1, Bst. f. | eingefügt | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 1 Abs. 1, Bst. g. | eingefügt | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 1 Abs. 2 | geändert | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 2a | eingefügt | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 5 Abs. 2, Bst. b. | geändert | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 5 Abs. 2, Bst. c. | geändert | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 5 Abs. 2, Bst. d. | geändert | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 5 Abs. 2 <sup>bis</sup> | eingefügt | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 5 Abs. 3 | geändert | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 5 Abs. 4 <sup>bis</sup> | eingefügt | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 5 Abs. 5 | geändert | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 7 | Titel geändert | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 7 Abs. 1 <sup>bis</sup> | eingefügt | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 7a | eingefügt | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 8 Abs. 1 | geändert | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 8 Abs. 2 | geändert | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 8 Abs. 2 <sup>bis</sup> | eingefügt | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 9 Abs. 2 | aufgehoben | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 9 Abs. 5 | geändert | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 9 Abs. 6 | eingefügt | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 9a | eingefügt | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 10 Abs. 1 | aufgehoben | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 10 Abs. 3 <sup>bis</sup> | eingefügt | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 11 Abs. 3 | geändert | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 14a | eingefügt | GS 36.1087 |
+| 21.04.2009 | 01.07.2009 | § 14b | eingefügt | GS 36.1087 |
+| 08.11.2011 | 01.01.2012 | Ingress | geändert | mit GS 37.681 |
+| 08.11.2011 | 01.01.2012 | § 1 Abs. 1, Bst. c. | geändert | mit GS 37.681 |
+| 08.11.2011 | 01.01.2012 | § 1 Abs. 1, Bst. d. | geändert | mit GS 37.681 |
+| 08.11.2011 | 01.01.2012 | § 2 Abs. 1 | geändert | mit GS 37.681 |
+| 08.11.2011 | 01.01.2012 | § 2 Abs. 2 | geändert | mit GS 37.681 |
+| 08.11.2011 | 01.01.2012 | § 6 Abs. 2 | geändert | mit GS 37.681 |
+| 08.11.2011 | 01.01.2012 | § 6 Abs. 2 <sup>bis</sup> | geändert | mit GS 37.681 |
+| 08.11.2011 | 01.01.2012 | § 6 Abs. 3 | geändert | mit GS 37.681 |
+| 08.11.2011 | 01.01.2012 | § 7a Abs. 1 | geändert | mit GS 37.681 |
+| 08.11.2011 | 01.01.2012 | § 13 | totalrevidiert | mit GS 37.681 |
+| 08.11.2011 | 01.01.2012 | § 14 Abs. 3 | geändert | mit GS 37.681 |
+| 08.11.2011 | 01.01.2012 | § 14 Abs. 4 | geändert | mit GS 37.681 |
+| 15.01.2013 | 01.03.2013 | § 16 | aufgehoben | wg. GS 38.12 |
+| 20.08.2013 | 01.10.2013 | § 1 Abs. 1, Bst. h. | eingefügt | GS 38.235 |
+| 20.08.2013 | 01.10.2013 | § 3 Abs. 2, Bst. e. | eingefügt | GS 38.235 |
+| 20.08.2013 | 01.10.2013 | § 5 Abs. 1, Bst. a. | aufgehoben | GS 38.235 |
+| 20.08.2013 | 01.10.2013 | § 5 Abs. 2<sup>ter</sup> | eingefügt | GS 38.235 |
+| 20.08.2013 | 01.10.2013 | § 7 Abs. 1 | geändert | GS 38.235 |
+| 20.08.2013 | 01.10.2013 | § 7a Abs. 2 | geändert | GS 38.235 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 17.07.2007 | 01.08.2007 | Erstfassung | GS 36.0236 |
+| Ingress | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| § 1 Abs. 1 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 1 Abs. 1, Bst. c. | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| § 1 Abs. 1, Bst. d. | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| § 1 Abs. 1, Bst. f. | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
+| § 1 Abs. 1, Bst. g. | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
+| § 1 Abs. 1, Bst. h. | 20.08.2013 | 01.10.2013 | eingefügt | GS 38.235 |
+| § 1 Abs. 2 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 2 Abs. 1 | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| § 2 Abs. 2 | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| § 2a | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
+| § 3 Abs. 2, Bst. e. | 20.08.2013 | 01.10.2013 | eingefügt | GS 38.235 |
+| § 5 Abs. 1, Bst. a. | 20.08.2013 | 01.10.2013 | aufgehoben | GS 38.235 |
+| § 5 Abs. 2, Bst. b. | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 5 Abs. 2, Bst. c. | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 5 Abs. 2, Bst. d. | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 5 Abs. 2 <sup>bis</sup> | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
+| § 5 Abs. 2<sup>ter</sup> | 20.08.2013 | 01.10.2013 | eingefügt | GS 38.235 |
+| § 5 Abs. 3 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 5 Abs. 4 <sup>bis</sup> | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
+| § 5 Abs. 5 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 6 Abs. 2 | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| § 6 Abs. 2 <sup>bis</sup> | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| § 6 Abs. 3 | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| § 7 | 21.04.2009 | 01.07.2009 | Titel geändert | GS 36.1087 |
+| § 7 Abs. 1 | 20.08.2013 | 01.10.2013 | geändert | GS 38.235 |
+| § 7 Abs. 1 <sup>bis</sup> | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
+| § 7a | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
+| § 7a Abs. 1 | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| § 7a Abs. 2 | 20.08.2013 | 01.10.2013 | geändert | GS 38.235 |
+| § 8 Abs. 1 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 8 Abs. 2 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 8 Abs. 2 <sup>bis</sup> | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
+| § 9 Abs. 2 | 21.04.2009 | 01.07.2009 | aufgehoben | GS 36.1087 |
+| § 9 Abs. 5 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 9 Abs. 6 | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
+| § 9a | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
+| § 10 Abs. 1 | 21.04.2009 | 01.07.2009 | aufgehoben | GS 36.1087 |
+| § 10 Abs. 3 <sup>bis</sup> | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
+| § 11 Abs. 2 <sup>bis</sup> | 04.03.2008 | 01.04.2008 | eingefügt | GS 36.537 |
+| § 11 Abs. 3 | 21.04.2009 | 01.07.2009 | geändert | GS 36.1087 |
+| § 11 Abs. 5 | 04.03.2008 | 01.04.2008 | aufgehoben | GS 36.537 |
+| § 11 Abs. 6 | 04.03.2008 | 01.04.2008 | geändert | GS 36.537 |
+| § 13 | 08.11.2011 | 01.01.2012 | totalrevidiert | mit GS 37.681 |
+| § 14 Abs. 3 | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| § 14 Abs. 4 | 08.11.2011 | 01.01.2012 | geändert | mit GS 37.681 |
+| § 14a | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
+| § 14b | 21.04.2009 | 01.07.2009 | eingefügt | GS 36.1087 |
+| § 16 | 15.01.2013 | 01.03.2013 | aufgehoben | wg. GS 38.12 |
+
+[^1]: SGS 100, GS 29.276
+[^2]: SGS 211, GS 36.0153
+[^3]: SGS 233, GS 32.753
+[^4]: SGS 700, GS 32.778
+[^5]: SGS 700, GS 32.778
+[^6]: SR 281.1
+[^7]: SGS 145.12, GS 33.1454
+[^8]: GS 36.242
