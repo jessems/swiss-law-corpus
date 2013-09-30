@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604"
 title: "Tierseuchengesetz vom 1. Juli 1966 (TSG)"
 short: "TSG"
 lang: "de"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20130501/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20130501-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,12 +15,12 @@ Tierseuchengesetz
 916.40
 
 (TSG)1
-vom 1. Juli 1966 (Stand am 1. Mai 2013)
+vom 1. Juli 1966 (Stand am 1. Oktober 2013)
 
-Der Schweizerische Bundesrat,
+Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 95 Absatz 1 und 118 Absatz 2 Buchstabe b
 der Bundesverfassung2,3
-verordnet:
+beschliesst:
 
 I.4 Grundsätze und Ziele
 Art. 1
@@ -88,7 +88,7 @@ Fassung des zweiten Satzes gemäss Ziff. I des BG vom 16. März 2013, in Kraft s
 916.40
 c.
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 der Auswirkungen auf den innerstaatlichen oder internationalen Handel mit
 Tieren und tierischen Produkten.
@@ -239,7 +239,7 @@ Aufgehoben durch Ziff. I des BG vom 16. März 2013, mit Wirkung seit 1. Mai 2013
 
 916.40
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 umschreiben. Über ihre Tätigkeit im Rahmen der staatlichen Aufträge haben sie
 dieser Behörde Rechenschaft abzulegen.
@@ -371,7 +371,7 @@ Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995
 
 916.40
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 2 Der Bund kann:
 
@@ -497,7 +497,7 @@ Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999
 
 916.40
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Art. 1436
 
@@ -640,7 +640,7 @@ Fassung gemäss Ziff. I des BG vom 26. Juni 1998, in Kraft seit 1. Juli 1999
 916.40
 Art. 2044
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Viehhandel
 
@@ -780,7 +780,7 @@ Fassung gemäss Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
 
 916.40
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 3 Ist eine Prüfung von Erzeugnissen im Sinne von Absatz 2 vorgeschrieben, so hat
 
@@ -917,7 +917,7 @@ Eingefügt durch Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995
 
 916.40
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 träge. Verständigungen zwischen den Kantonen bleiben vorbehalten. In Streitfällen
 entscheidet der Bundesrat als einzige Instanz.
@@ -1056,7 +1056,7 @@ Aufgehoben durch Ziff. I des BG vom 20. Juni 1980, mit Wirkung seit 1. Jan. 1981
 
 916.40
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Art. 4172
 Art. 4273
@@ -1202,7 +1202,7 @@ Fassung gemäss Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
 
 916.40
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 2 In schweren Fällen ist die Strafe Freiheitsstrafe bis zu einem Jahr oder Geldstrafe.
 3 Handelt der Täter fahrlässig, so ist die Strafe Busse.
@@ -1285,19 +1285,65 @@ Strafverfolgung
 
 1 Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
 2 Das BVET verfolgt und beurteilt Widerhandlungen bei der Ein-, Durch- und
-Ausfuhr von Tieren und Tierprodukten, die an den zugelassenen Grenzkontrollstellen festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz
-vom 18. März 200589 oder das Mehrwertsteuergesetz vom 12. Juni 200990 vor, so
-verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
+Ausfuhr. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz vom 18. März
+200589 oder das Mehrwertsteuergesetz vom 12. Juni 200990 vor, so verfolgt und
+beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen. Bilden Fleisch
+und Fleischerzeugnisse Gegenstand der Widerhandlung, so ist ausschliesslich die
+Eidgenössische Zollverwaltung zuständig.91
+2bis Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die
+gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz
+vom 16. März 201292 über den Verkehr mit Tieren und Pflanzen geschützter Arten,
+das Tierschutzgesetz vom 16. Dezember 200593, das Zollgesetz vom 18. März 2005,
+das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom
+9. Oktober 199294, das Jagdgesetz vom 20. Juni 198695 oder das Bundesgesetz vom
+21. Juni 199196 über die Fischerei dar, so wird die für die schwerste Widerhandlung
+angedrohte Strafe angewendet; diese kann angemessen erhöht werden.97
 3 Liegt bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten ausserhalb
 
 der zugelassenen Grenzkontrollstellen gleichzeitig eine Widerhandlung gegen das
 Zollgesetz vom 18. März 2005 oder das Mehrwertsteuergesetz vom 12. Juni 2009
 vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
 4 Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1, 2 oder 3 sowie eine
-durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom 16. Dezember 200591, das Zollgesetz vom 18. März 2005, das
+durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Tier87
+88
+89
+90
+91
+
+92
+93
+94
+95
+96
+97
+
+SR 311.0
+Fassung gemäss Anhang 2 des BG vom 16. März 2012 über den Verkehr mit Tieren und
+Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3095; BBl 2011 6985).
+SR 631.0
+SR 641.20
+Fassung gemäss Anhang 1 Ziff. 4 des BG vom 16. März 2012 über den Verkehr mit
+Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3095;
+BBl 2011 6985).
+SR 453
+SR 455
+SR 817.0
+SR 922.0
+SR 923.0
+Eingefügt durch Anhang 1 Ziff. 4 des BG vom 16. März 2012 über den Verkehr mit
+Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3095;
+BBl 2011 6985).
+
+19
+
+916.40
+
+Landwirtschaftliche Produktion
+
+schutzgesetz vom 16. Dezember 200598, das Zollgesetz vom 18. März 2005, das
 Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 9. Oktober
-199292, das Jagdgesetz vom 20. Juni 198693 oder das Bundesgesetz vom 21. Juni
-199194 über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.
+199299, das Jagdgesetz vom 20. Juni 1986100 oder das Bundesgesetz vom 21. Juni
+1991101 über die Fischerei dar, so wird die für die schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht werden.
 
 VII. Vollzugs-, Schluss- und Übergangsbestimmungen
 Art. 53
@@ -1306,43 +1352,15 @@ Befugnisse des Bundesrates
 
 1 Der Bundesrat erlässt zum Vollzug dieses Gesetzes die erforderlichen Vorschrif-
 
-ten.95
-87
-88
-89
-90
-91
-92
-93
-94
-95
-
-SR 311.0
-Fassung gemäss Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-SR 631.0
-SR 641.20
-SR 455
-SR 817.0
-SR 922.0
-SR 923.0
-Fassung gemäss Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-
-19
-
-916.40
-
-Landwirtschaft
-
-1bis Er regelt die Aus- und Weiterbildung der Personen, die Funktionen beim Vollzug dieses Gesetzes wahrnehmen.96
+ten.102
+1bis Er regelt die Aus- und Weiterbildung der Personen, die Funktionen beim Vollzug dieses Gesetzes wahrnehmen.103
 2 Der Bundesrat übt die Aufsicht aus über den Vollzug dieses Gesetzes durch die
 
 Kantone.
 3 Er kann die Kantone verpflichten, den Bund über Vollzugsmassnahmen und über
 
-Kontroll- und Untersuchungsergebnisse zu informieren.97
-Art. 53a98
+Kontroll- und Untersuchungsergebnisse zu informieren.104
+Art. 53a105
 
 Übernahme international harmonisierter Vorschriften
 und Normen
@@ -1361,7 +1379,33 @@ anwendbar erklärten Vorschriften und Normen nachzuführen.
 
 bar erklärten Vorschriften und Normen festlegen und bestimmen, dass auf eine
 Übersetzung in die Amtssprachen verzichtet wird.
-Art. 53b99
+
+98
+99
+100
+101
+102
+
+SR 455
+SR 817.0
+SR 922.0
+SR 923.0
+Fassung gemäss Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027).
+103 Eingefügt durch Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027).
+104 Eingefügt durch Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027).
+105 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
+(AS 2008 2269; BBL 2006 6337).
+
+20
+
+Tierseuchengesetz
+
+Art. 53b106
+
+916.40
 
 Internationale Zusammenarbeit
 
@@ -1381,38 +1425,16 @@ Vollzug
 
 vorsehen, ist der Vollzug Sache der Kantone; für die Ein-, Durch- und Ausfuhr von
 Tieren und Tierprodukten an den zugelassenen Grenzkontrollstellen ist er Sache des
-Bundes.100
-96
-
-Eingefügt durch Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-97
-Eingefügt durch Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-98
-Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
-(AS 2008 2269; BBL 2006 6337).
-99
-Eingefügt durch Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-100 Fassung gemäss Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-
-20
-
-Tierseuchengesetz
-
-916.40
-
+Bundes.107
 1bis Werden strafbare Verstösse gegen die Vorschriften dieses Gesetzes festgestellt,
-so erstatten die für den Vollzug zuständigen Behörden Strafanzeige.101
+so erstatten die für den Vollzug zuständigen Behörden Strafanzeige.108
 1ter In leichten Fällen kann die für den Vollzug zuständige Behörde auf eine Straf-
 
-anzeige verzichten.102
+anzeige verzichten.109
 2 Massnahmen eines Kantons, die den Verkehr mit andern Kantonen betreffen, sind
 
-nur mit Zustimmung des Eidgenössischen Departements des Innern (EDI)103 zulässig.
-Art. 54a104
+nur mit Zustimmung des Eidgenössischen Departements des Innern (EDI)110 zulässig.
+Art. 54a111
 
 Zentrales Informationssystem
 
@@ -1425,6 +1447,34 @@ seuchen, Tierschutz und Lebensmittelhygiene erforderlichen Daten.
 3 Im Rahmen ihrer gesetzlichen Aufgaben dürfen die Vollzugsbehörden besonders
 
 schützenswerte Personendaten sowie Persönlichkeits- und Betriebsprofile bearbeiten.
+
+106
+107
+108
+109
+110
+
+111
+
+Eingefügt durch Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027).
+Fassung gemäss Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027).
+Eingefügt durch Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027).
+Eingefügt durch Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027).
+Ausdruck gemäss Ziff. I 29 der V vom 15. Juni 2012 (Neugliederung der Departemente),
+in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
+(AS 2008 2269; BBl 2006 6337).
+
+21
+
+916.40
+
+Landwirtschaftliche Produktion
+
 4 Zugriff auf besonders schützenswerte Daten im Abrufverfahren (Online-Zugriff)
 
 haben die Vollzugsbehörden für die Erfüllung ihrer gesetzlichen Aufgaben.
@@ -1454,23 +1504,6 @@ die Verantwortlichkeiten für die Datenbearbeitung;
 d.
 
 die Zugriffsrechte, namentlich den Umfang der Online-Zugriffe;
-
-101
-
-Eingefügt durch Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-102 Eingefügt durch Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-103 Ausdruck gemäss Ziff. I 29 der V vom 15. Juni 2012 (Neugliederung der Departemente),
-in Kraft seit 1. Jan. 2013 (AS 2012 3655). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-104 Eingefügt durch Ziff. I des BG vom 5. Okt. 2007, in Kraft seit 1. Juni 2008
-(AS 2008 2269; BBl 2006 6337).
-
-21
-
-916.40
-
-Landwirtschaft
 
 e.
 
@@ -1503,10 +1536,17 @@ fest.
 schen Stoffen an der Zollgrenze sowie für die Prüfung der Erzeugnisse gemäss
 Artikel 27 Absatz 3 erhoben werden, sind zur Deckung der dem Bunde aus diesem
 Gesetze erwachsenden Ausgaben bestimmt.
+
+22
+
+Tierseuchengesetz
+
+916.40
+
 3 Die Kantone erheben Gebühren für die Kontrollen zur Überwachung des schweize-
 
-rischen Viehbestandes (Art. 57 Abs. 3 Bst. c), die zu Beanstandungen geführt haben.105
-Art. 57106
+rischen Viehbestandes (Art. 57 Abs. 3 Bst. c), die zu Beanstandungen geführt haben.112
+Art. 57113
 
 Befugnisse des BVET
 
@@ -1518,26 +1558,8 @@ a.
 zeitlich beschränkte Vorschriften erlassen, wenn überraschend eine bisher
 nicht geregelte Tierseuche auftritt oder auf die Schweiz überzugreifen droht;
 
-b.107 vorübergehende Massnahmen nach Artikel 10 Absatz 1 Ziffern 4 und 6 landesweit oder für bestimmte Gebiete anordnen, wenn eine hochansteckende
-Seuche auftritt oder auf die Schweiz überzugreifen droht.108
-
-105
-
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4237; BBl 2002 4534).
-106 Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995
-(AS 1995 3711; BBl 1993 I 805).
-107 Fassung gemäss Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-108 Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-AS 2003 4237; BBl 2002 4534).
-
-22
-
-Tierseuchengesetz
-
-916.40
-
+b.114 vorübergehende Massnahmen nach Artikel 10 Absatz 1 Ziffern 4 und 6 landesweit oder für bestimmte Gebiete anordnen, wenn eine hochansteckende
+Seuche auftritt oder auf die Schweiz überzugreifen droht.115
 3 Das BVET:
 
 a.
@@ -1546,20 +1568,49 @@ nimmt die durch die internationale Zusammenarbeit bedingten Aufgaben
 wahr; es erstattet namentlich die notwendigen Meldungen, leistet Amtshilfe
 und beteiligt sich an amtlichen Inspektionen;
 
-b.109 fördert die Tierseuchenprävention; insbesondere kann es Früherkennungsund Überwachungsprogramme durchführen;
-c.110 bestimmt jährlich im Einvernehmen mit den Kantonen die Betriebe, die von
+b.116 fördert die Tierseuchenprävention; insbesondere kann es Früherkennungsund Überwachungsprogramme durchführen;
+c.117 bestimmt jährlich im Einvernehmen mit den Kantonen die Betriebe, die von
 den Kantonen im Rahmen der Überwachung des schweizerischen Viehbestandes kontrolliert werden müssen; es legt die Kriterien der Kontrolle fest
 und schreibt vor, was ihm zu melden ist.
 4 Das BVET kann die Durchführung von Früherkennungs- und Überwachungspro-
 
 grammen an Dritte übertragen. Es kann ihnen für die Erfüllung dieser Aufgabe
-Abgeltungen ausrichten.111
+Abgeltungen ausrichten.118
 Art. 58
 
 Militärische Vorschriften
 
 Die Vorschriften des Bundes über Tiere, die in militärischen Kursen, Truppenübungen oder Aufgeboten verwendet oder mitgeführt werden, bleiben vorbehalten.
+
+112
+113
+114
+115
+116
+117
+118
+
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4237; BBl 2002 4534).
+Fassung gemäss Ziff. I des BG vom 18. Juni 1993, in Kraft seit 1. Sept. 1995
+(AS 1995 3711; BBl 1993 I 805).
+Fassung gemäss Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027).
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+AS 2003 4237; BBl 2002 4534).
+Fassung gemäss Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027).
+Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4237; BBl 2002 4534).
+Eingefügt durch Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027).
+
+23
+
+916.40
 Art. 59
+
+Landwirtschaftliche Produktion
 
 Erlass kantonaler Vorschriften
 
@@ -1571,7 +1622,7 @@ auf dem Verordnungswege erlassen.
 
 ein Kanton die notwendigen Anordnungen nicht rechtzeitig getroffen, so
 erlässt der Bundesrat vorläufig die erforderlichen Verordnungen anstelle des Kantons.
-Art. 59a112
+Art. 59a119
 
 Ersatzvornahme
 
@@ -1581,24 +1632,7 @@ gen, die nach Bundesrecht zur Seuchenbekämpfung notwendig sind.
 2 Das BVET verfügt anstelle säumiger kantonaler Vollzugsorgane im Einzelfall die
 
 notwendigen Massnahmen.
-
-109
-
-Fassung gemäss Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-110 Eingefügt durch Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4237; BBl 2002 4534).
-111 Eingefügt durch Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-112 Eingefügt durch Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981
-(AS 1980 1776; BBl 1980 I 477).
-
-23
-
-916.40
-Art. 59b113
-
-Landwirtschaft
+Art. 59b120
 
 Einsprache
 
@@ -1608,7 +1642,7 @@ Einsprache
 gewährt werden.
 3 Die Einsprachefrist beträgt 10 Tage.
 
-Art. 60114
+Art. 60121
 
 Mitteilung
 
@@ -1620,13 +1654,36 @@ Inkraftsetzung, Aufhebung bisherigen Rechtes
 1 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 2 Auf den nämlichen Zeitpunkt sind alle diesem Gesetz widersprechenden Vorschrif-
 
-ten aufgehoben, insbesondere das Bundesgesetz vom 13. Juni 1917115 betreffend die
-Bekämpfung von Tierseuchen und das Bundesgesetz vom 28. September 1962116
+ten aufgehoben, insbesondere das Bundesgesetz vom 13. Juni 1917122 betreffend die
+Bekämpfung von Tierseuchen und das Bundesgesetz vom 28. September 1962123
 über die Bekämpfung der Rindertuberkulose.
 3 Die aufgehobenen Bestimmungen bleiben auf alle während ihrer Gültigkeitsdauer
 
 eingetretenen Tatsachen anwendbar.
-Art. 62117
+
+119
+120
+121
+122
+123
+
+24
+
+Eingefügt durch Ziff. I des BG vom 20. Juni 1980, in Kraft seit 1. Jan. 1981
+(AS 1980 1776; BBl 1980 I 477).
+Eingefügt durch Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
+(AS 2013 907; BBl 2011 7027).
+Fassung gemäss Ziff. II 53 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
+Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
+[BS 9 261; AS 1950 II 1482 Art. 12 Abs. 2 1523, 1954 559 Ziff. I 1 937 Art. 1 Abs. 1,
+1956 134 Art. 1 1203, 1959 620]
+[AS 1963 185]
+
+Tierseuchengesetz
+
+Art. 62124
+
+916.40
 
 Übergangsbestimmungen zur Änderung
 vom 20. Juni 2003
@@ -1647,102 +1704,51 @@ Beiträge an.
 
 abfälle in zugelassenen Entsorgungsbetrieben entsorgt worden sind. Der Schlachtbetrieb muss dies anhand von Verträgen und der Rechnungen der Entsorgungsbetriebe
 belegen.
-113
-114
-115
-116
-117
-
-24
-
-Eingefügt durch Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
-(AS 2013 907; BBl 2011 7027).
-Fassung gemäss Ziff. II 53 des BG vom 15. Dez. 1989 über die Genehmigung kantonaler
-Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362; BBl 1988 II 1333).
-[BS 9 261; AS 1950 II 1482 Art. 12 Abs. 2 1523, 1954 559 Ziff. I 1 937 Art. 1 Abs. 1,
-1956 134 Art. 1 1203, 1959 620]
-[AS 1963 185]
-Eingefügt durch Ziff. I des BG vom 20. Juni 1980 (AS 1980 1776; BBl 1980 I 477).
-Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
-(AS 2003 4237; BBl 2002 4534).
-
-Tierseuchengesetz
-
-916.40
-
 5 Die Summe der Beiträge darf die Einnahmen aus der Versteigerung der Zollkon-
 
 tingente für Schlachtvieh und Fleisch nach Artikel 48 des Landwirtschaftsgesetzes
-vom 29. April 1998118 nicht übersteigen.
+vom 29. April 1998125 nicht übersteigen.
 6 Die Bundesämter für Landwirtschaft, Veterinärwesen und Gesundheit legen einen
 
 Massnahmenplan vor, der die Wiederverwertung tierischer Abfälle erlaubt.
-Art. 62a119
+Art. 62a126
 
 Koordinationsbestimmung
 
-Unabhängig davon, ob das Bundesgesetz vom 16. März 2012120 über den Verkehr
+Unabhängig davon, ob das Bundesgesetz vom 16. März 2012127 über den Verkehr
 mit Tieren und Pflanzen geschützter Arten (BGCITES) oder die Änderung vom
 16. März 2012 des TSG zuerst in Kraft tritt, wird Artikel 52 TSG mit Inkrafttreten
 des später in Kraft tretenden Gesetzes sowie bei gleichzeitigem Inkrafttreten wie
 folgt geändert:
-Art. 52
+…128
+Datum des Inkrafttretens:
+Art. 53 Abs. 1: 1. Jan. 1967129
+die übrigen Bestimmungen: 1. Januar 1968130
 
-Strafverfolgung
-
-1 Verfolgung und Beurteilung strafbarer Handlungen sind Sache der Kantone.
-2 Das BVET verfolgt und beurteilt Widerhandlungen bei der Ein-, Durch- und
-Ausfuhr von Tieren und Tierprodukten, die an den zugelassenen Grenzkontrollstellen festgestellt werden. Liegt gleichzeitig eine Widerhandlung gegen das Zollgesetz
-vom 18. März 2005121 oder das Mehrwertsteuergesetz vom 12. Juni 2009122 vor, so
-verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
-3 Liegt bei der Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten ausserhalb
-
-der zugelassenen Grenzkontrollstellen gleichzeitig eine Widerhandlung gegen das
-Zollgesetz vom 18. März 2005 oder das Mehrwertsteuergesetz vom 12. Juni 2009
-vor, so verfolgt und beurteilt die Eidgenössische Zollverwaltung die Widerhandlungen.
-4 Stellt eine Widerhandlung gleichzeitig eine nach Absatz 1, 2 oder 3 sowie eine
-durch die gleiche Bundesbehörde zu verfolgende Widerhandlung gegen das Bundesgesetz vom 16. März 2012123 über den Verkehr mit Tieren und Pflanzen geschützter
-Arten, das Tierschutzgesetz vom 16. Dezember 2005124, das Zollgesetz vom
-18. März 2005, das Mehrwertsteuergesetz vom 12. Juni 2009, das Lebensmittelgesetz vom 9. Oktober 1992125, das Jagdgesetz vom 20. Juni 1986126 oder das Bundesgesetz vom 21. Juni 1991127 über die Fischerei dar, so wird die für die schwerste
-Widerhandlung angedrohte Strafe angewendet; diese kann angemessen erhöht
-werden.
-
-118
-119
-120
-121
-122
-123
 124
+
 125
 126
 127
+128
+129
+130
 
+Eingefügt durch Ziff. I des BG vom 20. Juni 1980 (AS 1980 1776; BBl 1980 I 477).
+Fassung gemäss Ziff. I des BG vom 20. Juni 2003, in Kraft seit 1. Jan. 2004
+(AS 2003 4237; BBl 2002 4534).
 SR 910.1
 Eingefügt durch Ziff. I des BG vom 16. März 2013, in Kraft seit 1. Mai 2013
 (AS 2013 907; BBl 2011 7027).
 SR 453; BBl 2012 3465
-SR 631.0
-SR 641.20
-SR 453; BBl 2012 3465
-SR 455
-SR 817.0
-SR 922.0
-SR 923.0
+Die Änd. kann unter AS 2013 907 konsultiert werden.
+BRB vom 16. Dez. 1966
+BRB vom 15. Dez. 1967 (AS 1967 2115)
 
 25
 
 916.40
-Datum des Inkrafttretens:
-Art. 53 Abs. 1: 1. Jan. 1967128
-die übrigen Bestimmungen: 1. Januar 1968129
-
-128
-129
 
 26
 
-BRB vom 16. Dez. 1966
-BRB vom 15. Dez. 1967 (AS 1967 2115)
-
-Landwirtschaft
+Landwirtschaftliche Produktion
