@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.717"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich der individuellen Kostenübernahmegarantien"
 lang: "de"
-version: "2011-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.717/versions/506/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.717/versions/1222/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21308"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich der individuellen Kostenübernahmegarantien
 
-Vom 27. Juni 2011 (Stand 1. August 2011)
+Vom 27. Juni 2011 (Stand 1. Oktober 2013)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -27,7 +27,7 @@ verfügt:
 
 ###### Ziff. 2
 
-<sup>1</sup> Bei längerer Abwesenheit der Leiterin oder des Leiters des kantonalen Sozialamtes obliegt die Gewährung einer befristeten individuellen Kostenübernahmegarantie gemäss Ziffer 1 der oder dem für das kantonale Sozialamt zuständigen Juristin oder Juristen im Direktionssekretariat der Direktion des Innern.
+<sup>1</sup> Bei längerer Abwesenheit der Leiterin oder des Leiters des kantonalen Sozialamtes obliegt die Gewährung einer befristeten individuellen Kostenübernahmegarantie gemäss Ziffer 1 der Stellvertreterin oder dem Stellvertreter der Leiterin oder des Leiters des kantonalen Sozialamtes. \*
 
 ###### Ziff. 3
 
@@ -40,12 +40,14 @@ GS 31, 215
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 27.06.2011 | 01.08.2011 | Erlass | Erstfassung | GS 31, 215 |
+| 06.09.2013 | 01.10.2013 | Ziff. 2 Abs. 1 | geändert | GS 2013/056 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.06.2011 | 01.08.2011 | Erstfassung | GS 31, 215 |
+| Ziff. 2 Abs. 1 | 06.09.2013 | 01.10.2013 | geändert | GS 2013/056 |
 
 [^1]: BGS 153.1
 [^2]: BGS 861.5
