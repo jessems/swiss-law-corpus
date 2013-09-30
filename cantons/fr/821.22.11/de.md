@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "821.22.11"
 title: "Ausführungsbeschluss zur Bundesgesetzgebung über Betäubungsmittel"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/25030/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/25032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5568"
 format: "pdf"
 ---
@@ -310,6 +310,9 @@ Art. 21
 Zuwiderhandlungen gegen diesen Beschluss, die in den Artikeln 19 bis 28
 des Bundesgesetzes nicht vorgesehen sind, werden mit Busse durch den
 ordentlichen Richter bestraft.
+Art. 21a Ordnungsbussen
+Die Beamten der Kantonspolizei sind zuständig für die Verhängung der
+Ordnungsbussen im Sinne von Artikel 28b des Bundesgesetzes.
 Art. 22
 Aufhebungsbestimmung
 Die Ausführungsverordnung vom 6. Februar 1960 zum Bundesgesetz über
@@ -319,6 +322,13 @@ Art. 23
 Vollzug
 
 ...
+
+6
+
+Betäubungsmittel – B
+
+821.22.11
+
 Art. 24
 Inkrafttreten
 1 Dieser Beschluss tritt nach dessen Genehmigung durch den Bundesrat in
@@ -326,12 +336,6 @@ Kraft.
 2
 Er ist im Amtsblatt zu veröffentlichen, in die Amtliche
 Gesetzessammlung aufzunehmen und im Sonderdruck herauszugeben.
-
-6
-
-Betäubungsmittel – B
-
-821.22.11
 
 Genehmigung
 Dieser Beschluss ist vom Bundesrat am 16.3.1979 genehmigt worden.
