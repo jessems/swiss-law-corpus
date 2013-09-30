@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.1"
 title: "Polizeigesetz"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/101818/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/101822/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19802"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Zug
 512.1
 
 Polizeigesetz
-Vom 30. November 2006 (Stand 1. Januar 2013)
+Vom 30. November 2006 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -36,7 +36,8 @@ von Straftaten und wirkt bei der Strafuntersuchung mit;
 c) erfüllt sie andere ihr durch die Gesetzgebung übertragene Aufgaben.
 3
 Die Polizei vollzieht *
-a) * das Ordnungsbussengesetz des Bundes und die dazugehörende Ordnungsbussenverordnung;
+a) * das Bundes- und das kantonale Ordnungsbussenrecht, soweit nichts
+anderes bestimmt ist;
 b) * die Interkantonale Vereinbarung (bzw. Konkordat) über die computergestützte Zusammenarbeit der Kantone bei der Aufklärung von
 Gewaltdelikten vom 2. April 2009 (ViCLAS-Konkordat).
 4
@@ -386,7 +387,8 @@ Massnahme gemäss Strafgesetzbuch verhängt wurde, sofern keine aktuellen erkenn
 512.1
 c)
 
-die sich in Auslieferungshaft oder in ausländerrechtlicher Administrativhaft befindet, sofern keine aktuellen erkennungsdienstlichen Unterlagen verfügbar sind.
+die sich in Auslieferungshaft oder in ausländerrechtlicher
+Administrativhaft befindet, sofern keine aktuellen erkennungsdienstlichen Unterlagen verfügbar sind.
 
 § 22
 Mittel
@@ -749,6 +751,7 @@ Beschluss
 29.09.2011
 29.09.2011
 26.01.2012
+23.05.2013
 
 Inkrafttreten
 01.01.2008
@@ -768,6 +771,7 @@ Inkrafttreten
 10.12.2011
 10.12.2011
 01.01.2013
+01.10.2013
 
 Element
 Erlass
@@ -787,6 +791,7 @@ Erlass
 § 16 Abs. 3
 § 45 Abs. 2
 § 18 Abs. 5
+§ 1 Abs. 3, a)
 
 Änderung
 Erstfassung
@@ -804,6 +809,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 geändert
 geändert
 
@@ -825,6 +831,7 @@ GS 31, 329
 GS 31, 329
 GS 31, 329
 GS 31, 441
+GS 2013/052
 
 19
 
@@ -834,6 +841,7 @@ GS 31, 441
 Element
 Erlass
 § 1 Abs. 3
+§ 1 Abs. 3, a)
 § 1 Abs. 3, a)
 § 1 Abs. 3, b)
 § 10a
@@ -856,6 +864,7 @@ Beschluss
 30.11.2006
 24.02.2011
 24.02.2011
+23.05.2013
 24.02.2011
 07.07.2011
 29.09.2011
@@ -875,6 +884,7 @@ Inkrafttreten
 01.01.2008
 01.06.2011
 01.06.2011
+01.10.2013
 01.06.2011
 07.09.2011
 10.12.2011
@@ -894,6 +904,7 @@ Inkrafttreten
 Erstfassung
 geändert
 eingefügt
+geändert
 eingefügt
 eingefügt
 geändert
@@ -913,6 +924,7 @@ GS Fundstelle
 GS 29, 11
 GS 31, 131
 GS 31, 131
+GS 2013/052
 GS 31, 131
 GS 31, 249
 GS 31, 329
