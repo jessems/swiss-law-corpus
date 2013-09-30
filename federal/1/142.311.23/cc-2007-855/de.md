@@ -4,32 +4,34 @@ sr: "142.311.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/855"
 title: "Verordnung des EJPD vom 24. November 2007 über den Betrieb von Unterkünften des Bundes im Asylbereich"
 lang: "de"
-version: "2008-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/855/20080101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-855-20080101-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/855/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-855-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung des EJPD
-zum Betrieb von Unterkünften des Bundes
-im Asylbereich
+über den Betrieb von Unterkünften des Bundes
+im Asylbereich1
 
 142.311.23
 
-vom 24. November 2007 (Stand am 1. Januar 2008)
+vom 24. November 2007 (Stand am 1. Oktober 2013)
 
-Das Eidgenössische Justiz- und Polizeidepartement,
-gestützt auf Artikel 26 Absatz 3 des Asylgesetzes vom 26. Juni 19981 (AsylG),
-Artikel 12 Absatz 2 und Artikel 18 der Asylverordnung 1 vom 11. August 19992
+Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
+gestützt auf Artikel 26 Absatz 3 und 112b Absatz 2 des Asylgesetzes
+vom 26. Juni 19982 (AsylG)3 und
+Artikel 12 Absatz 2 und Artikel 18 der Asylverordnung 1 vom 11. August 19994
 über Verfahrensfragen (AsylV 1),
 verordnet:
 
 1. Abschnitt: Allgemeine Bestimmungen
-Art. 1
+Art. 15
 
 Geltungsbereich
 
-Diese Verordnung gilt für die vom Bund geführten Empfangs- und Aussenstellen
-sowie die Unterkünfte an den internationalen Flughäfen Genf-Cointrin und ZürichKloten (Unterkünfte des Bundes).
+Diese Verordnung gilt für die Empfangsstellen, die besonderen Zentren nach Artikel 26 Absatz 1bis AsylG, die im Rahmen von Testphasen betriebenen Zentren des
+Bundes, die vom Bund betriebenen Aussenstellen sowie die Unterkünfte an den
+internationalen Flughäfen Genf-Cointrin und Zürich-Kloten (Unterkünfte des Bundes).
 Art. 2
 
 Zutritt
@@ -43,21 +45,22 @@ Abnahme von Gegenständen
 
 Sicherheitspersonal darf Asylsuchende und Schutzbedürftige sowie deren
 mitgeführte Sachen auf Reise- und Identitätspapiere, gefährliche Gegenstände,
-Vermögenswerte im Sinne von Artikel 87 Absatz 2 Buchstabe c AsylG und Artikel 16 Absatz 4 der Asylverordnung 2 vom 11. August 19993 über Finanzierungsfragen (AsylV 2), elektronische Geräte, welche die Ruhe stören, alkoholische Getränke, Betäubungsmittel sowie Lebensmittel hin durchsuchen und diese
-sicherstellen. Verbotene Waffen und Betäubungsmittel werden umgehend der Polizei übergeben.
-2 Asylsuchende und Schutzbedürftige dürfen nur von Personen gleichen Geschlechts
-
-durchsucht werden.
-3 Das Bundesamt für Migration (BFM) nimmt die Reisepapiere und Identitätsaus-
-
-weise zu den Akten.
-
+Vermögenswerte im Sinne von Artikel 87 Absatz 2 Buchstabe c AsylG und Artikel 16 Absatz 4 der Asylverordnung 2 vom 11. August 19996 über Finanzierungsfragen (AsylV 2), elektronische Geräte, welche die Ruhe stören, alkoholische Getränke, Betäubungsmittel sowie Lebensmittel hin durchsuchen und diese
 AS 2007 6621
 1
-SR 142.31
+Fassung gemäss Ziff. I der V des EJPD vom 28. Aug. 2013, in Kraft vom 1. Okt. 2013 bis
+zum 28. Sept. 2015 (AS 2013 3071).
 2
-SR 142.311
+SR 142.31
 3
+Fassung gemäss Ziff. I der V des EJPD vom 28. Aug. 2013, in Kraft vom 1. Okt. 2013 bis
+zum 28. Sept. 2015 (AS 2013 3071).
+4
+SR 142.311
+5
+Fassung gemäss Ziff. I der V des EJPD vom 28. Aug. 2013, in Kraft vom 1. Okt. 2013 bis
+zum 28. Sept. 2015 (AS 2013 3071).
+6
 SR 142.312
 
 1
@@ -66,6 +69,13 @@ SR 142.312
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
+sicherstellen. Verbotene Waffen und Betäubungsmittel werden umgehend der Polizei übergeben.
+2 Asylsuchende und Schutzbedürftige dürfen nur von Personen gleichen Geschlechts
+
+durchsucht werden.
+3 Das Bundesamt für Migration (BFM) nimmt die Reisepapiere und Identitätsaus-
+
+weise zu den Akten.
 4 Beim
 
 Austritt aus den Unterkünften des Bundes werden die sichergestellten
@@ -97,6 +107,81 @@ Art. 6
 Hausarbeiten
 
 Asylsuchende und Schutzbedürftige sind verpflichtet, auf Anordnung des Betreuungspersonals bei Hausarbeiten mitzuhelfen.
+Art. 6a7
+
+Beschäftigungsprogramme
+
+1 Asylsuchende und Schutzbedürftige, die mindestens 16 Jahre alt sind, können an
+
+Beschäftigungsprogrammen teilnehmen, die eine Tagesstruktur schaffen und damit
+das Zusammenleben erleichtern.
+2 Ein Anspruch auf Teilnahme an Beschäftigungsprogrammen besteht nicht. Bei
+
+Knappheit werden die Plätze nach dem Rotationsprinzip vergeben. In den Transitbereichen der internationalen Flughäfen Genf-Cointrin und Zürich-Kloten werden
+keine Beschäftigungsprogramme angeboten.
+
+7
+
+2
+
+Eingefügt durch Ziff. I der V des EJPD vom 28. Aug. 2013, in Kraft vom 1. Okt. 2013 bis
+zum 28. Sept. 2015 (AS 2013 3071).
+
+Betrieb von Unterkünften des Bundes im Asylbereich
+
+142.311.23
+
+3 Die Beschäftigungsprogramme müssen einem allgemeinen lokalen oder regionalen
+
+Interesse des Kantons oder der Gemeinde entsprechen oder ein besseres Zusammenleben mit der ansässigen Wohnbevölkerung fördern. Sie dürfen die Privatwirtschaft
+nicht konkurrenzieren.
+4 Den asylsuchenden oder schutzbedürftigen Personen kann eine Motivationsent-
+
+schädigung ausgerichtet werden. Personen, die sich in einem besonderen Zentrum
+aufhalten, erhalten die Motivationsentschädigung nur in Form von Sachleistungen.
+5 Die
+
+Teilnahme der asylsuchenden oder schutzbedürftigen Personen an den
+Beschäftigungsprogrammen darf notwendige Verfahrensschritte nicht behindern.
+
+6 Das BFM kann Beiträge für die Durchführung von Beschäftigungsprogrammen
+
+ausrichten bis zu dem dafür vorgesehenen und im Budget festgelegten jährlichen
+Höchstbetrag.
+Art. 6b8
+
+Vereinbarung über ein Beschäftigungsprogramm
+
+1 Das
+
+BFM schliesst mit dem Standortkanton, der Standortgemeine oder einem
+beauftragten Dritten eine Leistungsvereinbarung mit namentlich dem folgenden
+Inhalt ab:
+a.
+
+Konkreter Zweck und Dauer des Beschäftigungsprogramms;
+
+b.
+
+Inhalt der Leistungen des Standortkantons, der Standortgemeinde oder des
+beauftragten Dritten und deren vollständige oder teilweise Finanzierung
+durch den Bund;
+
+c.
+
+Höchstzahl der Teilnehmerinnen und Teilnehmer;
+
+d.
+
+Betrag der allfälligen Motivationsentschädigung pro Tag oder Stunde und
+Teilnehmerin oder Teilnehmer.
+
+2 Das Unternehmen, das den Betrieb einer Empfangsstelle, eines besonderen Zent-
+
+rums, eines im Rahmen von Testphasen betriebenen Zentrums des Bundes oder
+einer Aussenstelle sicherstellt, ist verantwortlich für die Umsetzung der mit dem
+BFM vereinbarten Beschäftigungsprogramme. Das Unternehmen handelt unter der
+Leitung des BFM.
 Art. 7
 
 Kommunikationsmöglichkeiten
@@ -112,8 +197,18 @@ stellen und Rechtsvertretungen frei zugänglich.
 3 Mitteilungen von Rechtsberatungsstellen sowie Rechtsvertretungen und Postsen-
 
 dungen für Asylsuchende und Schutzbedürftige werden weitergeleitet.
+8
 
-2. Abschnitt: Empfangs- und Aussenstellen
+Eingefügt durch Ziff. I der V des EJPD vom 28. Aug. 2013, in Kraft vom 1. Okt. 2013 bis
+zum 28. Sept. 2015 (AS 2013 3071).
+
+3
+
+142.311.23
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+2. Abschnitt: Empfangsstellen, besondere Zentren und Aussenstellen9
 Art. 8
 
 Öffnungszeiten
@@ -122,13 +217,6 @@ Art. 8
 
 Schutzbedürftigen von Montag bis Freitag durchgehend von 08.00 bis 17.00 Uhr
 geöffnet.
-
-2
-
-Betrieb von Unterkünften des Bundes im Asylbereich
-
-142.311.23
-
 2 Ausserhalb der Öffnungszeiten werden Asylsuchende und Schutzbedürftige bei
 
 Vorliegen besonderer Umstände aufgenommen, insbesondere wenn sie ihr Gesuch
@@ -174,6 +262,17 @@ nal den Asylsuchenden und Schutzbedürftigen eine schriftliche Ausgangsbewilligu
 2 Mit der Bewilligung können Asylsuchende und Schutzbedürftige die Empfangs-
 
 und Aussenstellen in der Regel wie folgt verlassen:
+9
+
+4
+
+Fassung gemäss Ziff. I der V des EJPD vom 28. Aug. 2013, in Kraft vom 1. Okt. 2013 bis
+zum 28. Sept. 2015 (AS 2013 3071).
+
+Betrieb von Unterkünften des Bundes im Asylbereich
+
+142.311.23
+
 a.
 
 von Montag bis Freitag von 09.00 bis 17.00 Uhr;
@@ -182,6 +281,8 @@ b.
 
 an Wochenenden von Freitag um 09.00 Uhr bis Sonntag um 19.00 Uhr.
 
+2bis Asylsuchende und Schutzbedürftige, die in einem besonderen Zentrum untergebracht sind, können mit Bewilligung das Zentrum von Montag bis Sonntag von
+09.00 bis 17.00 Uhr verlassen.10
 3 Dieselben Bestimmungen wie an Wochenenden gelten an den anerkannten Feier-
 
 tagen ab 09.00 Uhr des letzten vorangehenden Arbeitstages.
@@ -192,13 +293,6 @@ Verweigerung der Ausgangsbewilligung
 1 Die Ausgangsbewilligung kann Asylsuchenden und Schutzbedürftigen verweigert
 
 werden, wenn sie:
-
-3
-
-142.311.23
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
 a.
 
 sich an diesem Tag zur Durchführung des Asyl- und Wegweisungsverfahrens zur Verfügung halten müssen;
@@ -230,6 +324,17 @@ Anordnungen des Personals zu befolgen, können für maximal 24 Stunden aus den
 Empfangs- und Aussenstellen ausgeschlossen werden.
 2 Der Ausschluss aus den Empfangs- und Aussenstellen erfolgt mit einer Verfügung.
 
+10
+
+Eingefügt durch Ziff. I der V des EJPD vom 28. Aug. 2013, in Kraft vom 1. Okt. 2013 bis
+zum 28. Sept. 2015 (AS 2013 3071).
+
+5
+
+142.311.23
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 3. Abschnitt:
 Unterkünfte an den internationalen Flughäfen Genf-Cointrin und
 Zürich-Kloten
@@ -258,13 +363,6 @@ Zutritt für Drittpersonen
 1 Seelsorgerinnen und Seelsorger haben nach vorgängiger Akkreditierung Zutritt zu
 
 den Unterkünften. Sie melden sich beim Betreuungspersonal an und ab.
-
-4
-
-Betrieb von Unterkünften des Bundes im Asylbereich
-
-142.311.23
-
 2 Der persönliche Kontakt mit einer Rechtsvertretung wird ermöglicht. Sie infor-
 
 miert das Betreuungspersonal über den Termin des Gesprächs mit der asylsuchenden
@@ -275,7 +373,7 @@ Art. 17
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung des EJPD vom 14. März 20014 zum Betrieb von Empfangsstellen
+Die Verordnung des EJPD vom 14. März 200111 zum Betrieb von Empfangsstellen
 wird aufgehoben.
 Art. 18
 
@@ -283,14 +381,8 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2008 in Kraft.
 
-4
-
-[AS 2001 891, 2004 1655, 2006 5609]
-
-5
-
-142.311.23
+11
 
 6
 
-Bürgerrecht. Niederlassung. Aufenthalt
+[AS 2001 891, 2004 1655, 2006 5609]
