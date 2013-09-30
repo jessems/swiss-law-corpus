@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.21"
 title: "Verordnung über den Strassenverkehr und die Strassensignalisation"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/113016/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/113023/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20910"
 format: "pdf"
 ---
@@ -15,10 +15,10 @@ Kanton Zug
 
 Verordnung
 über den Strassenverkehr und die Strassensignalisation
-Vom 22. Februar 1977 (Stand 1. August 2011)
+Vom 22. Februar 1977 (Stand 1. Oktober 2013)
 
 Der Regierungsrat des Kantons Zug,
-gestützt auf § 47 Bst. b und d der Kantonsverfassung1), in Vollziehung des
+gestützt auf § 47 Bst. b und d der Kantonsverfassung 1), in Vollziehung des
 Bundesgesetzes über den Strassenverkehr vom 19. Dezember 19582) und
 dessen Ausführungsvorschriften sowie des Gesetzes über die Steuern im
 Strassenverkehr vom 30. Oktober 19863),
@@ -33,7 +33,8 @@ Die Sicherheitsdirektion übt die Aufsicht über den Vollzug der Vorschriften ü
 Zuger Polizei *
 1
 Die Zuger Polizei überwacht und regelt den Verkehr auf öffentlichen
-Strassen und Plätzen; sie übt die Funktion der Verkehrspolizei nach den Bestimmungen des Strassenverkehrsgesetzes und der entsprechenden Vollzugsvorschriften aus. *
+Strassen und Plätzen; sie übt die Funktion der Verkehrspolizei nach den Bestimmungen des Strassenverkehrsgesetzes und der entsprechenden
+Vollzugsvorschriften aus. *
 2
 Der Zuger Polizei obliegen insbesondere folgende Aufgaben: *
 1.
@@ -57,7 +58,8 @@ GS 21, 13
 751.21
 3. * der vorläufige Entzug der Ausweise und die Sicherstellung der Fahrzeuge in den vom Gesetz vorgesehenen Fällen (Art. 54 SVG; Art. 38
 VZV)1);
-4. * die Kontrolle der Arbeits- und Ruhezeit der berufsmässigen Motorfahrzeugführer nach den Vorschriften der Chauffeurverordnung2);
+4. * die Kontrolle der Arbeits- und Ruhezeit der berufsmässigen
+Motorfahrzeugführer nach den Vorschriften der Chauffeurverordnung2);
 5.
 die Führung der Strafkontrolle;
 6.
@@ -74,7 +76,8 @@ der Baudirektion;
 Strassenverkehrsamt *
 1
 Das Strassenverkehrsamt führt die Kontrolle über die Motorfahrzeuge und
-vollzieht die Erlasse des Bundes und des Kantons im Gebiet des Motorfahrzeugverkehrs, soweit nicht eine andere Amtsstelle zuständig ist. *
+vollzieht die Erlasse des Bundes und des Kantons im Gebiet des
+Motorfahrzeugverkehrs, soweit nicht eine andere Amtsstelle zuständig ist. *
 2
 Dem Strassenverkehrsamt obliegen insbesondere folgende Aufgaben: *
 1.
@@ -90,9 +93,9 @@ der Spezialbewilligungen wie Ausnahmen vom Sonntags- und Nachtfahrverbot, soweit
 die Abgabe der Schilder und Kennzeichen;
 5.
 die Meldung der Motorfahrzeuge an die militärischen Stellen.
-6. * die Ernennung der Vertrauensärzte gemäss Art. 11a und 27 Abs. 1
-Bst. a und c VZV3) sowie der zu Untersuchungen gemäss Art. 27 Abs.
-1 Bst. b berechtigten behandelnden Ärzte im Einvernehmen mit dem
+6. * die Ernennung der Vertrauensärzte gemäss Art. 11a und 27 Abs. 1 Bst.
+a und c VZV3) sowie der zu Untersuchungen gemäss Art. 27 Abs. 1
+Bst. b berechtigten behandelnden Ärzte im Einvernehmen mit dem
 Kantonsarzt.
 
 1)
@@ -128,8 +131,7 @@ Die Ärzte gemäss Abs. 1 müssen über eine gültige Berufsausübungsbewilligun
 § 4b *
 Ernennungsverfahren
 1
-Ernennungsgesuche sind schriftlich mit Nachweis der gültigen Berufsausübungsbewilligung des Kantons Zug als Arzt unter Beilage einer Unbedenklichkeitserklärung (Certificate of Good Standing) der Aufsichtsbehörde
-sowie der absolvierten Weiterbildung an das Strassenverkehrsamt zu richten.
+Ernennungsgesuche sind schriftlich mit Nachweis der gültigen Berufsausübungsbewilligung des Kantons Zug als Arzt unter Beilage einer Unbedenklichkeitserklärung (Certificate of Good Standing) der Aufsichtsbehörde sowie der absolvierten Weiterbildung an das Strassenverkehrsamt zu richten.
 2
 Die Ernennung ist auf fünf Jahre befristet.
 3
@@ -146,13 +148,14 @@ der Vertrauensärzte und publiziert diese.
 § 5
 Dauernde Verkehrsbeschränkungen
 1
-Fahrverbote, Verkehrsbeschränkungen und Anordnungen zur Regelung
-des Verkehrs gemäss Art. 3 SVG werden nach Anhören der Baudirektion
-für Kantonsstrassen und Nationalstrassen von der Sicherheitsdirektion, für
+Fahrverbote, Verkehrsbeschränkungen und Anordnungen zur Regelung des
+Verkehrs gemäss Art. 3 SVG werden nach Anhören der Baudirektion für
+Kantonsstrassen und Nationalstrassen von der Sicherheitsdirektion, für
 Gemeindestrassen vom zuständigen Gemeinderat erlassen. *
 2
 Soweit eine Gemeinde nicht über eine eigene Gemeindepolizei verfügt,
 bedürfen gemeindliche Anordnungen der Genehmigung der Sicherheitsdirektion. *
+
 3
 
 751.21
@@ -174,11 +177,11 @@ Kennzeichnung und Publikation
 Die Anordnungen zur Regelung des Verkehrs sind nach den Vorschriften
 des Bundes über die Strassensignalisation zu kennzeichnen.
 2
-Dauernde Verkehrsbeschränkungen wie auch voraussehbare vorübergehende Verkehrsbeschränkungen sind zudem im Amtsblatt mit dem Hinweis
-auf die möglichen strafrechtlichen Sanktionen zu veröffentlichen.
+Dauernde Verkehrsbeschränkungen wie auch voraussehbare vorübergehende Verkehrsbeschränkungen sind zudem im Amtsblatt mit dem Hinweis auf
+die möglichen strafrechtlichen Sanktionen zu veröffentlichen.
 
-3. Verwendung von Motorfahrzeugen ausserhalb der
-öffentlichen Strassen und Wege
+3. Verwendung von Motorfahrzeugen ausserhalb der öffentlichen
+Strassen und Wege
 § 8
 Grundsatz
 1
@@ -210,8 +213,9 @@ Zufahrten innerhalb privater Grundstücke.
 2
 Vom Verbot ausgenommen ist ferner der Einsatz von Fahrzeugen zur Pistenbearbeitung, wenn sie mit Kontrollschildern versehen sind und der Führer den erforderlichen Führerausweis besitzt.
 3
-Die Sicherheitsdirektion kann überdies auf Antrag des zuständigen Gemeinderates ausnahmsweise den Zubringerdienst zu abgelegenen Gebäuden
-gestatten, die nicht auf öffentlichen Strassen erreichbar sind, sofern die Eigentümer der befahrenen Grundstücke ihre Zustimmung erteilen. *
+Die Sicherheitsdirektion kann überdies auf Antrag des zuständigen
+Gemeinderates ausnahmsweise den Zubringerdienst zu abgelegenen Gebäuden gestatten, die nicht auf öffentlichen Strassen erreichbar sind, sofern die
+Eigentümer der befahrenen Grundstücke ihre Zustimmung erteilen. *
 
 4. Besondere Bewilligungen
 § 10
@@ -387,7 +391,7 @@ BGS 162.1
 1
 Wer die auf Grund dieser Verordnung erlassenen Vorschriften oder Verfügungen übertritt, wer insbesondere das Verbot betreffend die Verwendung
 von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege missachtet, wird, falls auf die Tat nicht eine bundesrechtliche Strafbestimmung
-anwendbar ist, gemäss § 8 des Polizeistrafgesetzes1) bestraft.
+anwendbar ist, gemäss Übertretungsstrafgesetz1) bestraft. *
 
 9. Schlussbestimmungen
 § 26
@@ -405,7 +409,7 @@ Die Verordnung ist in die Gesetzessammlung aufzunehmen und im Amtsblatt zu publi
 2)
 3)
 
-BGS 311.1
+BGS 312.1
 GS 17, 139
 GS 13, 451
 
@@ -612,30 +616,35 @@ Beschluss
 12.07.2011
 12.07.2011
 12.07.2011
+03.09.2013
 
 Inkrafttreten
 01.08.2011
 01.08.2011
 01.08.2011
 01.08.2011
+01.10.2013
 
 Element
 § 2 Abs. 2, 4.
 § 4 Abs. 2, 6.
 § 4a
 § 4b
+§ 25 Abs. 1
 
 Änderung
 geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 31, 199
 GS 31, 199
 GS 31, 199
 GS 31, 199
+GS 2013/053
 
 11
 
@@ -840,23 +849,27 @@ Element
 § 22
 § 23
 § 24 Abs. 1
+§ 25 Abs. 1
 
 Beschluss
 14.12.2010
 03.06.2008
 03.06.2008
 29.04.1980
+03.09.2013
 
 Inkrafttreten
 01.01.2011
 01.01.2009
 01.01.2009
 02.05.1980
+01.10.2013
 
 Änderung
 geändert
 totalrevidiert
 aufgehoben
+geändert
 geändert
 
 GS Fundstelle
@@ -864,5 +877,6 @@ GS 30, 801
 GS 29, 947
 GS 29, 947
 GS 21, 407
+GS 2013/053
 
 13
