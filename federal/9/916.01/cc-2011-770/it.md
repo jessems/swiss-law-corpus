@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130901-it-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20131001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° settembre 2013)
+del 26 ottobre 2011 (Stato 1° ottobre 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -69,7 +69,7 @@ RS 632.10
 916.01
 Art. 3
 
-Agricoltura
+Produzione agricola
 
 Invii di domande, notifiche e offerte
 
@@ -196,7 +196,7 @@ RS 531
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Art. 9
 
@@ -339,7 +339,7 @@ commercio.
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Art. 17
 
@@ -475,7 +475,7 @@ attribuitagli, nel successivo periodo di contingentamento gli viene attribuita a
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Sezione 5:
 Attribuzione in funzione dell’ordine di accettazione delle dichiarazioni
@@ -600,7 +600,7 @@ RS 631.0
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 e.
 
@@ -729,7 +729,7 @@ RS 0.631.256.934.953
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Art. 36
 
@@ -872,7 +872,7 @@ le spedizioni di prodotti agricoli della voce di tariffa ex1209.9100.
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Art. 45
 
@@ -998,7 +998,7 @@ dell’UFAG i dati concernenti le quantità di prodotti agricoli importate.
 916.01
 Art. 53
 
-Agricoltura
+Produzione agricola
 
 Abrogazione e modifica del diritto vigente
 
@@ -1086,13 +1086,14 @@ Contingente doganale
 01
 
 Aggiornato dai n. I delle O del DEFR del 17 set. 2012 (RU 2012 5059), del 31 ott. 2012
-(RU 2012 6229) e del 18 mar. 2013, in vigore dal 1° apr. 2013 (RU 2013 901).
+(RU 2012 6229), del 18 mar. 2013 (RU 2013 901) e del 17 set. 2013, in vigore dal 1° ott.
+2013 (RU 2013 3185).
 
 17
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 2. Disciplinamento del mercato: animali da allevamento e da reddito,
 nonché sperma di bovini
@@ -1391,7 +1392,7 @@ ex 0202.2091
 
 20
 
-Agricoltura
+Produzione agricola
 
 Aliquota di dazio
 [1] (CHF)
@@ -1764,7 +1765,7 @@ ex 0206.2910
 
 22
 
-Agricoltura
+Produzione agricola
 
 Aliquota di dazio
 [1] (CHF)
@@ -2139,7 +2140,7 @@ ex 0210.2010
 
 24
 
-Agricoltura
+Produzione agricola
 
 Aliquota di dazio
 [1] (CHF)
@@ -2425,7 +2426,7 @@ Fontal»): CHF 50.– per 100 kg lordi.
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 [4-3]
 
@@ -2793,7 +2794,7 @@ Informazioni complementari
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Voce di tariffa
 
@@ -3059,7 +3060,7 @@ Voce di tariffa
 
 0603.1928
 
-Agricoltura
+Produzione agricola
 
 Aliquota di dazio
 per 100 kg lordi
@@ -3337,7 +3338,7 @@ Le importazioni nel traffico turistico sono disciplinate all’articolo 47 e all
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Le prescrizioni specifiche di disciplinamento del mercato sono contenute
 nell’OIEVFF (RS 916.121.10). Le voci di tariffa senza obbligo di PGI non sono
@@ -3742,7 +3743,7 @@ Voce di tariffa
 
 34
 
-Agricoltura
+Produzione agricola
 
 Aliquota
 di dazio
@@ -4134,7 +4135,7 @@ ex 0706.9090
 0708.1021
 0708.1029
 
-Agricoltura
+Produzione agricola
 
 Aliquota
 di dazio
@@ -4533,7 +4534,7 @@ completo
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 11. Disciplinamento del mercato: ortaggi o legumi congelati
 Per l’importazione dei prodotti di seguito elencati è necessario un PGI. Le deroghe
@@ -4865,7 +4866,7 @@ completo
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Voce di tariffa
 
@@ -5144,7 +5145,7 @@ animali)
 Gruppo 10
 Gruppo 11
 
-Agricoltura
+Produzione agricola
 
 2304.0010 (residui solidi di soia/panelli di soia,
 per l’alimentazione di animali)
@@ -5502,7 +5503,7 @@ PGI non necessario
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Voce di tariffa
 
@@ -5932,7 +5933,7 @@ PGI non necessario
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Voce di tariffa
 
@@ -6359,7 +6360,7 @@ PGI non necessario
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Voce di tariffa
 
@@ -6789,7 +6790,7 @@ PGI non necessario
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Voce di tariffa
 
@@ -7238,7 +7239,7 @@ franche secondo il regolamento del 22 dicembre 1933 concernente le importazioni 
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Svizzera dei prodotti delle zone franche (RS 0.631.256.934.953) non sottostanno
 all’obbligo di PGI. Ulteriori deroghe sono indicate nelle colonne 3 e 5.
@@ -7296,32 +7297,32 @@ per 100 kg lordi
 1103.1992
 
 1.00
-13.90
-13.90
+18.00
+18.00
 Allegato 2
 Allegato 2
 Allegato 2
-13.90
-13.90
-13.90
-13.90
-13.90
-13.90
-13.90
-56.00
-45.20
-22.90
-45.20
-45.20
+18.00
+18.00
+18.00
+18.00
+18.00
+18.00
+18.00
+63.80
+50.70
+23.20
+50.70
+50.70
 25.60
-45.20
+50.70
 23.40
-45.20
-24.00
-45.20
+50.70
+24.50
+50.70
 20.00
 26.10
-45.20
+50.70
 
 52
 
@@ -7470,31 +7471,31 @@ per 100 kg lordi
 1207.7091
 1207.7099
 
-45.20
-45.20
-45.20
-45.20
+50.70
+50.70
+50.70
+50.70
 20.00
-45.20
-22.30
-45.20
-45.20
+50.70
+23.60
+50.70
+50.70
 20.00
-25.60
-47.00
-45.20
-45.20
-22.30
-45.20
-45.20
-45.20
-45.20
-45.20
-45.20
-45.20
-45.20
-45.20
-45.20
+26.30
+52.90
+50.70
+50.70
+23.60
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
 0.10
 0.10
 0.10
@@ -7628,7 +7629,7 @@ complementari
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Voce di tariffa
 
@@ -7880,7 +7881,7 @@ Informazioni complementari
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Voce di tariffa
 
@@ -8130,7 +8131,7 @@ PGI non necessario
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 19. Disciplinamento del mercato: vino, succo d’uva e mosto
 Per l’importazione dei prodotti di seguito elencati è necessario un PGI. Le importazioni dalle zone franche secondo il regolamento del 22 dicembre 1933 concernente
@@ -8273,7 +8274,7 @@ necessario un PGI
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Allegato 219
 (art. 4 e 28)
@@ -8351,62 +8352,62 @@ lordi
 
 4.70
 3.70
-3.00 *
+3.00
 4.85
-3.00 *
+3.00
 0.35
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 0.35
-0.30 *
+0.30
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-11.00 *
-13.00 *
+11.00
+12.00 *
 28.35
 51.50
 2.55
 1.65
 45.90
 43.00
-13.00 *
-13.00 *
+12.00 *
+12.00 *
 0.00
 3.35
-13.00 *
-13.00 *
-13.00 *
-13.00 *
-13.00 *
-13.00 *
+12.00 *
+12.00 *
+12.00 *
+12.00 *
+12.00 *
+12.00 *
 
 4.70
-2.00 *
-0.30 *
-3.00 *
+2.00
+0.30
+3.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-3.00 *
+3.00
 0.35
 0.00
 0.00
@@ -8414,42 +8415,42 @@ lordi
 0.00
 3.70
 11.90
-1.10 *
-11.00 *
-13.00 *
+1.10
+11.00
+12.00 *
 0.95
 51.00
 42.00
-13.00 *
+12.00 *
 0.85
-9.00 *
+12.00 *
 0.00
 3.35
-13.00 *
-7.00 *
+12.00 *
+7.00
 3.00
 0.00
 3.00
-11.00 *
-11.00 *
+11.00
+11.00
 
 0.00
-9.00 *
+12.00 *
 1.25
-0.30 *
-2.00 *
+0.30
+2.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 0.35
-0.20 *
-3.00 *
+0.20
+3.00
 4.85
-3.00 *
+3.00
 0.00
 0.00
 0.00
@@ -8457,18 +8458,18 @@ lordi
 0.00
 3.35
 40.00
-1.10 *
+1.10
 12.00
 5.50
-13.00 *
+12.00 *
 0.95
 0.00
-2.25 *
-0.90 *
+3.00 *
+1.20 *
 0.95
-13.00 *
+12.00 *
 0.00
-0.20 *
+0.20
 0.10
 0.00
 0.10
@@ -8609,28 +8610,28 @@ lordi
 [1]
 
 3.70
-9.00 *
-3.00 *
+12.00 *
+3.00
 0.35
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 0.35
-0.30 *
-3.00 *
+0.30
+3.00
 4.85
 0.00
 0.00
 0.00
 0.00
 3.70
-13.00 *
+12.00 *
 28.35
 55.00
 1.20
@@ -8640,7 +8641,7 @@ lordi
 0.00
 45.90
 0.95
-13.00 *
+12.00 *
 0.00
 0.95
 0.95
@@ -8650,8 +8651,8 @@ lordi
 0.95
 57.00
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 20 ago. 2013, in vigore dal 1° set. 2013
-(RU 2013 2693).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 17 set. 2013, in vigore dal 1° ott. 2013
+(RU 2013 3189).
 
 916.01
 
@@ -8721,23 +8722,9 @@ lordi
 (CHF)
 [1]
 
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
 28.35
 0.95
-16.00 *
+16.00
 17.00
 4.85
 4.85
@@ -8788,114 +8775,6 @@ lordi
 0.10
 50.05
 10.70
-
-13.00 *
-13.00 *
-13.00 *
-15.00
-16.00 *
-14.00 *
-7.70 *
-18.00 *
-18.00
-10.70 *
-19.00
-10.70 *
-15.00 *
-19.00
-2.70
-10.70
-0.00
-0.00
-10.35
-6.35
-6.35
-10.35
-24.35
-0.00
-43.75
-0.10
-0.10
-77.15
-0.10
-0.10
-45.75
-0.10
-0.10
-45.75
-0.10
-0.10
-49.55
-0.10
-0.10
-53.20
-0.10
-0.10
-57.15
-0.10
-0.10
-21.50
-0.10
-0.10
-64.65
-0.10
-0.10
-42.90
-0.10
-
-13.00 *
-11.00 *
-11.00 *
-1.70
-38.00
-38.00
-4.85
-37.00
-10.35
-37.00
-10.35
-10.35
-10.35
-10.35
-10.35
-5.70 *
-1.70
-3.70
-0.00
-0.00
-3.70
-4.70
-18.65
-5.70
-0.10
-61.80
-6.70
-0.10
-50.05
-0.00
-0.10
-60.00
-0.00
-0.10
-60.00
-0.00
-0.10
-65.60
-1.70
-0.10
-28.65
-8.70
-0.10
-71.40
-0.00
-0.10
-35.75
-10.70
-0.10
-57.15
-4.70
-0.10
-71.85
 
 1008.6041
 1008.9035
@@ -8950,6 +8829,128 @@ lordi
 1207.9117
 1207.9924
 1207.9983
+
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+12.00 *
+12.00 *
+13.00
+15.00
+16.00
+17.00 *
+7.70
+18.00
+18.00
+10.70
+19.00
+10.70
+15.00
+19.00
+2.70
+10.70
+0.00
+0.00
+10.35
+6.35
+6.35
+10.35
+24.35
+0.00
+43.75
+0.10
+0.10
+77.15
+0.10
+0.10
+45.75
+0.10
+0.10
+45.75
+0.10
+0.10
+49.55
+0.10
+0.10
+53.20
+0.10
+0.10
+57.15
+0.10
+0.10
+21.50
+0.10
+0.10
+64.65
+0.10
+0.10
+42.90
+0.10
+
+11.00 *
+11.00
+14.00 *
+1.70
+38.00
+38.00
+4.85
+37.00
+10.35
+37.00
+10.35
+10.35
+10.35
+10.35
+10.35
+5.70
+1.70
+3.70
+0.00
+0.00
+3.70
+4.70
+18.65
+5.70
+0.10
+61.80
+6.70
+0.10
+50.05
+0.00
+0.10
+60.00
+0.00
+0.10
+60.00
+0.00
+0.10
+65.60
+1.70
+0.10
+28.65
+8.70
+0.10
+71.40
+0.00
+0.10
+35.75
+10.70
+0.10
+57.15
+4.70
+0.10
+71.85
 
 1008.6049
 1008.9037
@@ -9066,20 +9067,20 @@ lordi
 (CHF)
 [1]
 
-1.30 *
+1.10 *
 0.35
-16.00 *
-16.00 *
-16.00 *
+14.00 *
+16.00
+16.00
 18.00
 0.00
-16.00 *
-18.00 *
-16.00 *
-22.00 *
+16.00
+18.00
+16.00
+22.00
 9.70
 0.70
-21.00 *
+21.00
 0.00
 0.00
 0.00
@@ -9163,7 +9164,7 @@ tariffa
 2309.9089
 3823.1110
 
-Agricoltura
+Produzione agricola
 
 Aliquota di Voce di
 dazio per tariffa
@@ -9204,8 +9205,8 @@ lordi
 0.00
 0.00
 0.00
-6.10 *
-6.10 *
+6.80 *
+6.80 *
 0.00
 
 1207.9987
@@ -9357,12 +9358,12 @@ lordi
 8.70
 0.00
 0.00
+1.00 *
 0.00
 0.00
 0.00
-0.00
-2.00
-161.10
+6.00 *
+161.15 *
 11.70
 0.00
 
@@ -9412,7 +9413,7 @@ lordi
 13.70
 5.70
 0.00
-4.00
+2.00 *
 0.00
 0.00
 0.00
@@ -9440,7 +9441,7 @@ lordi
 0.00
 2.70
 0.00
-6.10 *
+6.80 *
 17.70
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
@@ -9527,16 +9528,16 @@ Volume del contingente doganale (capi)
 
 21
 
-Aggiornato dai n. I delle O dell’UFAG del 23 mag. 2012 (RU 2012 3437), del
-12 apr. 2013 (RU 2013 1099), del 10 giu. 2013 (RU 2013 1735) e del 15 lug. 2013, in
-vigore dal 1° ago. 2013 (RU 2013 2341).
+Aggiornato dai n. I delle O dell’UFAG del 23 mag. 2012 (RU 2012 3437), del 12 apr.
+2013 (RU 2013 1099), del 10 giu. 2013 (RU 2013 1735), del 15 lug. 2013 (RU 2013
+2341) e del 17 set. 2013, in vigore dal 1° ott. 2013 (RU 2013 3193).
 con effetto dal 1° lug. 2012
 
 63
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 3. Disciplinamento del mercato: animali da macello, carni di animali
 delle specie bovina, equina, ovina, caprina e suina nonché pollame
@@ -9752,7 +9753,7 @@ Altri latticini
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Contingente
 doganale n.
@@ -9874,12 +9875,15 @@ Aumento temporaneo del contingente doganale
 per il 2013
 Aumento temporaneo del contingente doganale
 per il 2013
+Aumento temporaneo del contingente doganale
+per il 2013
 Prodotti a base di patate
 
 14.1
 14.1.1
 14.1.2
 14.1.3
+14.1.4
 14.2
 
 Volume del contingente doganale
@@ -9891,6 +9895,7 @@ Volume del contingente doganale
 6 000
 3 000
 9 500
+25 000
 4 000
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni
@@ -9938,7 +9943,7 @@ Volume del contingente doganale
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 10. Disciplinamento del mercato: frutta fresca
 Contingente
@@ -10096,7 +10101,7 @@ computate sul contingente da ripartire.
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Allegato 4
 (art. 31)
@@ -10218,7 +10223,7 @@ In totale
 
 916.01
 
-Agricoltura
+Produzione agricola
 
 Allegato 6
 (art. 50)
@@ -10286,4 +10291,4 @@ Le mod. possono essere consultate alla RU 2011 5325.
 
 74
 
-Agricoltura
+Produzione agricola
