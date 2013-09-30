@@ -4,8 +4,8 @@ sr: "172.220.115"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/850"
 title: "Règlement de la Commission de la caisse PUBLICA du 6 novembre 2009 relatif au personnel de la Caisse fédérale de pensions PUBLICA (Règlement sur le personnel de PUBLICA)"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20110101-fr-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/850/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-850-20131001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,13 +15,13 @@ de la Commission de la caisse PUBLICA
 relatif au personnel de la Caisse fédérale de pensions
 PUBLICA
 (Règlement sur le personnel de PUBLICA)
-du 6 novembre 2009 (Etat le 1er janvier 2011)
+du 6 novembre 2009 (Etat le 1er octobre 2013)
 approuvé par le Conseil fédéral le 16 décembre 2009
 
 La Commission de la caisse PUBLICA,
-vu les art. 27, al. 2, 28, al. 3, et 37, al. 3, de la loi du 24 mars 2000 sur le personnel
-de la Confédération (LPers)1,
-vu l’art. 2a, al. 2, de l’ordonnance-cadre LPers du 20 décembre 20002,
+vu les art. 27, al. 2, 27c, al. 7, 28, al. 3, et 37, al. 3, de la loi du 24 mars 2000
+sur le personnel de la Confédération (LPers)1,
+vu l’art. 2a, al. 2, de l’ordonnance-cadre LPers du 20 décembre 20002,3
 édicte le présent règlement:
 
 Section 1
@@ -38,7 +38,7 @@ aux stagiaires, aux personnes employées pour une durée déterminée et aux mem
 du Comité directeur; l’al. 3 est réservé.
 3 Les rapports d’apprentissage avec PUBLICA sont régis par le code des obliga-
 
-tions3 et par la loi fédérale du 13 décembre 2002 sur la formation professionnelle4.
+tions4 et par la loi fédérale du 13 décembre 2002 sur la formation professionnelle5.
 4 La Direction arrête notamment les règlements suivants:
 
 a.
@@ -57,25 +57,28 @@ d.
 
 règlement sur la disponibilité sur appel;
 
-e.
-
-règlement sur la Commission du personnel.
-
 RO 2009 7055
 1
 RS 172.220.1
 2
 RS 172.220.11
 3
-RS 220
+Nouvelle teneur selon le ch. I du R de la Commission de la caisse PUBLICA du
+11 avril 2013, approuvé par le CF le 13 sept. 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 3089).
 4
+RS 220
+5
 RS 412.10
 
 1
 
 172.220.115
+e.
 
 Personnel fédéral
+
+règlement sur la Commission du personnel.
 
 Section 2
 
@@ -91,7 +94,7 @@ conditions de travail conformes aux conditions du marché. Elle adopte une polit
 du personnel qui lui permette de recruter et de fidéliser ses collaborateurs.
 2 La Direction crée des instruments permettant de mener à bien la politique du
 
-personnel, édicte des directives en vue de leur mise en oeuvre et rend compte périodiquement à la Commission de la caisse de la réalisation des objectifs fixés.
+personnel, édicte des directives en vue de leur mise en œuvre et rend compte périodiquement à la Commission de la caisse de la réalisation des objectifs fixés.
 Art. 3
 
 Développement du personnel
@@ -146,7 +149,6 @@ d.
 tions peuvent demander son examen au supérieur hiérarchique de leur supérieur
 direct; la demande doit être présentée par écrit dans les 14 jours qui suivent la réception de l’évaluation. Après s’être entretenu avec l’employé et son supérieur direct, le
 supérieur de ce dernier rend une décision dans les 14 jours.
-
 2
 
 Règlement sur le personnel de PUBLICA
@@ -174,6 +176,24 @@ Section 3
 
 Rapports de travail
 
+Art. 6a6
+
+Mise au concours des postes
+
+1 Les postes à pourvoir font l’objet d’une mise au concours publique de la part de
+
+PUBLICA.
+2 PUBLICA peut renoncer à mettre au concours les postes:
+
+a.
+
+qui sont limités à une durée maximum d’un an; ou
+
+b.
+
+qui doivent être pourvus par des employés ou des personnes ayant achevé
+leur apprentissage.
+
 Art. 7
 
 Naissance des rapports de travail et compétence
@@ -191,15 +211,117 @@ Art. 8
 
 Période d’essai
 
-1 La période d’essai dure trois mois.
+1 La période d’essai dure trois mois. Sont réservés les al. 3 et 4.7
 2 Lorsque, pendant le temps d’essai, le travail est interrompu par suite de maladie,
 
 d’accident ou d’accomplissement d’une obligation légale incombant au travailleur
 sans qu’il ait demandé de l’assumer, le temps d’essai est prolongé en conséquence.
+6
+7
+
+Introduit par le ch. I du R de la Commission de la caisse PUBLICA du 11 avril 2013,
+approuvé par le CF le 13 sept. 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 3089).
+Nouvelle teneur selon ch. I du R de la Commission de la caisse PUBLICA du
+11 avril 2013, approuvé par le CF le 13 sept. 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 3089).
+
+3
+
+172.220.115
+
+Personnel fédéral
+
 3 Si le contrat est de durée déterminée, PUBLICA peut renoncer à fixer une période
 
 d’essai ou raccourcir cette période.
+4 PUBLICA peut fixer la période d’essai à six mois au maximum:
+
+a.
+
+pour les personnes qui, en raison de leurs fonctions, sont assurées dans le
+plan de prévoyance 2 de la caisse de prévoyance de PUBLICA;
+
+b.
+
+pour les personnes exerçant dans les domaines de la gestion de fortune, de
+l’évaluation des risques, des finances ou du droit une fonction qui exige des
+connaissances spécifiques.8
+
+Art. 8a9
+
+Délais de congé
+
+1 Pendant la période d’essai, les rapports de travail peuvent être résiliés:
+
+a.
+
+pour la fin de la semaine qui suit celle où le congé a été notifié, pendant les
+deux premiers mois d’essai;
+
+b.
+
+pour la fin du mois qui suit celui où le congé a été notifié, à partir du troisième mois d’essai.
+
+2 Après la période d’essai, les rapports de travail peuvent être résiliés pour la fin du
+
+mois. Le délai de congé est de:
+a.
+
+trois mois durant les cinq premières années de service;
+
+b.
+
+quatre mois de la sixième à la dixième année de service comprise;
+
+c.
+
+six mois à partir de la onzième année de service.
+
+3 Le
+
+nombre des années de service correspond à la durée ininterrompue de
+l’engagement chez PUBLICA, la période de formation au sens de la législation sur
+la formation professionnelle et les congés non payés de plus de un mois n’étant pas
+comptabilisés dans cette durée.
+Art. 8b10
+
+Activité au-delà de l’âge ordinaire de la retraite
+
+1 PUBLICA peut:
+
+a.
+
+continuer à employer les membres de son personnel même après l’âge limite
+fixé à l’art. 21 de la loi fédérale du 20 décembre 1946 sur l’assurancevieillesse et survivants (LAVS)11;
+
+b.
+
+engager des personnes même après l’âge limite fixé à l’art. 21 LAVS.
+
+2 Si ces rapports de travail ne sont pas limités dans le temps, ils prennent fin sans
+
+résiliation à la fin du mois qui suit le 70e anniversaire.
+
+8
+9
+10
+11
+
+4
+
+Introduit par le ch. I du R de la Commission de la caisse PUBLICA du 11 avril 2013,
+approuvé par le CF le 13 sept. 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 3089).
+Introduit par le ch. I du R de la Commission de la caisse PUBLICA du 11 avril 2013,
+approuvé par le CF le 13 sept. 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 3089).
+Introduit par le ch. I du R de la Commission de la caisse PUBLICA du 11 avril 2013,
+approuvé par le CF le 13 sept. 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 3089).
+RS 831.10
+
+Règlement sur le personnel de PUBLICA
+
 Art. 9
+
+172.220.115
 
 Mesures de soutien
 
@@ -212,13 +334,6 @@ de la Confédération (art. 57).
 
 mesures de soutien à la réorientation professionnelle ou des prestations en cas de
 retraite anticipée.
-
-3
-
-172.220.115
-
-Personnel fédéral
-
 3 En cas de restructuration, les collaborateurs peuvent faire l’objet d’une mise à la
 
 retraite anticipée, au plus tôt à l’âge de 55 ans révolus, pour autant qu’ils n’aient pas
@@ -240,7 +355,7 @@ d’un employeur au sens de l’art. 3 LPers.
 6 Si des employés font l’objet d’une mise à la retraite anticipée en vertu de l’al. 3,
 
 PUBLICA leur verse une rente de vieillesse et une rente transitoire non remboursable, conformément au règlement de prévoyance pour les employés et les bénéficiaires de rentes de la caisse de prévoyance PUBLICA (Règlement de prévoyance
-PUBLICA)5. Cette rente de vieillesse est calculée comme une rente d’invalidité
+PUBLICA)12. Cette rente de vieillesse est calculée comme une rente d’invalidité
 selon l’art. 59 du règlement de prévoyance PUBLICA.
 7 L’employeur PUBLICA verse à la Caisse fédérale de pensions PUBLICA le capi-
 
@@ -267,53 +382,30 @@ s’il est âgé d’au moins 51 ans.
 l’employé:
 a.
 
-lorsque PUBLICA les résilie pour l’un des motifs cités à l’art. 12, al. 6, let. a
-à d, ou 7, LPers, ou
+12
 
-b.
-
-lorsque l’employé refuse un autre travail pouvant raisonnablement être exigé
-de lui qui lui est proposé auprès de PUBLICA ou d’un autre employeur au
-sens de l’art. 3 LPers.
-
-3 L’indemnité prévue à l’al. 1 peut aussi être versée lorsqu’il est mis fin aux rapports
-
-de travail d’un commun accord.
-4 Si la résiliation est annulée en vertu de l’art. 14, al. 1, let. a, ou 3, let. a, LPers,
-
-l’employé reçoit une indemnité lorsqu’il n’est pas réintégré auprès d’un employeur
-au sens de l’art. 3 LPers pour des motifs qui ne lui sont pas imputables.
-
-5
-
-4
+lorsque PUBLICA les résilie pour l’un des motifs cités à l’art. 10, al. 3, let. a
+à d, ou 4, LPers; ou
 
 Non publié au RO (voir FF 2009 8305). Le règlement de prévoyance peut être obtenu
 auprès de PUBLICA; il peut être téléchargé sur Internet à l’adresse suivante:
 www.publica.ch.
 
+5
+
 172.220.115
-
-Règlement sur le personnel de PUBLICA
-
-5 Si la résiliation est annulée en vertu de l’art. 14, al. 3, let. b, LPers, l’employé
-reçoit une indemnité lorsque PUBLICA ne peut le réintégrer dans l’emploi qu’il
-occupait jusqu’alors.
-6 Aucune indemnité n’est versée aux personnes:
-
-a.
-
-auxquelles un emploi est assuré auprès d’un employeur au sens de l’art. 3
-LPers;
-
 b.
 
-qui perçoivent une rente d’invalidité de l’assurance-invalidité, de l’assurance-accidents, de l’assurance militaire ou de PUBLICA;
+Personnel fédéral
 
-c.
+lorsque l’employé refuse un autre travail pouvant raisonnablement être exigé
+de lui chez PUBLICA ou chez un autre employeur au sens de l’art. 3
+LPers.13
 
-qui perçoivent une rente de vieillesse de PUBLICA.
+3 L’indemnité prévue à l’al. 1 peut aussi être versée lorsqu’il est mis fin aux rapports
 
+de travail d’un commun accord.
+4 à 6 …14
 7 Les personnes qui sont engagées auprès d’un employeur au sens de l’art. 3 LPers
 
 dans l’année qui suit la résiliation des rapports de travail doivent rembourser
@@ -321,7 +413,7 @@ l’indemnité qu’elles ont perçue au prorata du nombre de mois de travail d�
 8 Les
 
 al. 1 et 7 ne s’appliquent pas aux employés soumis à l’ordonnance du
-19 décembre 2003 sur les salaires des cadres6.
+19 décembre 2003 sur les salaires des cadres15.
 
 Art. 11
 
@@ -344,11 +436,13 @@ de la 21e à la 25e année de service accomplie
 4 mois de salaire
 5 mois de salaire
 
-2 Le nombre d’années de service correspond à la durée d’engagement auprès de
+2 Le
 
-PUBLICA; la durée de la formation effectuée conformément à la législation sur la
-formation professionnelle et les congés non payés de plus d’un mois ne sont pas
-comptabilisés.
+nombre des années de service correspond à la durée ininterrompue de
+l’engagement chez PUBLICA, la période de formation au sens de la législation sur
+la formation professionnelle et les congés non payés de plus de un mois n’étant pas
+comptabilisés dans cette durée.16
+
 3 Le
 
 montant de l’indemnité à laquelle l’employé a droit dans les cas visés à
@@ -366,22 +460,34 @@ de 56 à 60 ans révolus
 3 mois de salaire
 4 mois de salaire
 
+13
+
+14
+15
+16
+
 6
 
+Nouvelle teneur selon ch. I du R de la Commission de la caisse PUBLICA du
+11 avril 2013, approuvé par le CF le 13 sept. 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 3089).
+Abrogés par le ch. I du R de la Commission de la caisse PUBLICA du 11 avril 2013,
+approuvé par le CF le 13 sept. 2013, avec effet au 1er oct. 2013 (RO 2013 3089).
 RS 172.220.12
+Nouvelle teneur selon ch. I du R de la Commission de la caisse PUBLICA du
+11 avril 2013, approuvé par le CF le 13 sept. 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 3089).
 
-5
+Règlement sur le personnel de PUBLICA
 
 172.220.115
-
-Personnel fédéral
 
 4 Si l’employé remplit à la fois les conditions prévues à l’art. 10, al. 1, let. a et les
 conditions prévues à l’art. 10, al. 1, let. b, les indemnités perçues en vertu des al. 1 et
 3 s’additionnent.
-5 L’indemnité perçue en vertu de l’art. 10, al. 3, 4 ou 5 ne doit pas dépasser trois
+5 L’indemnité perçue en vertu de l’art. 10, al. 3, ne doit pas dépasser trois mois de
 
-mois de salaire.
+salaire.17
 
 Section 4
 
@@ -433,18 +539,23 @@ Part de la fonction et évaluation de la fonction
 rience professionnelle, exigences en matière de communication, niveau d’indépendance, diversité des tâches, compétences en matière de conduite, responsabilité
 en matière de coûts et de résultat, influence sur le résultat de l’entreprise et sur son
 image. Elles sont ensuite affectées à une plage salariale.
+17
+
+Nouvelle teneur selon ch. I du R de la Commission de la caisse PUBLICA du
+11 avril 2013, approuvé par le CF le 13 sept. 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 3089).
+
+7
+
+172.220.115
+
+Personnel fédéral
+
 2 L’affectation des fonctions de la Direction à une plage salariale est effectuée par la
 
 Commission de la caisse; l’affectation à une plage salariale des fonctions des autres
 employés est effectuée par la Direction.
-
-6
-
-Règlement sur le personnel de PUBLICA
-
 Art. 14
-
-172.220.115
 
 Part de l’expérience
 
@@ -501,24 +612,24 @@ Allocation familiale
 
 1 PUBLICA verse à ses employés, pour chacun de leurs enfants, l’allocation familia-
 
-le prévue par la loi fédérale du 24 mars 2006 sur les allocations familiales7 et
-l’ordonnance du 31 octobre 2007 sur les allocations familiales8.
-2 L’allocation familiale et les autres prestations complémentaires de PUBLICA sont
+le prévue par la loi fédérale du 24 mars 2006 sur les allocations familiales18 et
+l’ordonnance du 31 octobre 2007 sur les allocations familiales19.
+18
+19
 
-fixées à l’annexe 2.
-
-7
 8
 
 RS 836.2
 RS 836.21
 
-7
+Règlement sur le personnel de PUBLICA
 
 172.220.115
-Art. 19
 
-Personnel fédéral
+2 L’allocation familiale et les autres prestations complémentaires de PUBLICA sont
+
+fixées à l’annexe 2.
+Art. 19
 
 Prime de fidélité
 
@@ -544,11 +655,11 @@ d.
 un salaire mensuel après 20 ans, puis après chaque nouvelle tranche de cinq
 ans.
 
-2 Le nombre d’années de service correspond à la durée d’engagement auprès de
+2 Le nombre des années de service correspond à la durée ininterrompue de l’enga-
 
-PUBLICA; la durée de formation effectuée conformément à la législation sur la
-formation professionnelle et les congés non payés de plus d’un mois ne sont pas
-comptabilisés.
+gement chez PUBLICA, la période de formation au sens de la législation sur la
+formation professionnelle et les congés non payés de plus de un mois n’étant pas
+comptabilisés dans cette durée.20
 3 Avec l’accord de son supérieur hiérarchique, l’employé peut percevoir tout ou
 
 partie de la prime de fidélité sous forme de congés payés; ces derniers ne peuvent
@@ -580,17 +691,22 @@ d’une maladie ou d’un accident et que ses rapports de travail ont duré plus
 mois ou que le contrat de travail a été conclu pour une durée de plus de trois mois, il
 a droit au salaire qu’il percevait jusqu’alors et à l’allocation familiale jusqu’à ce
 qu’il retrouve sa capacité de travail, mais pendant douze mois au maximum.
+20
+
+Nouvelle teneur selon ch. I du R de la Commission de la caisse PUBLICA du
+11 avril 2013, approuvé par le CF le 13 sept. 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 3089).
+
+9
+
+172.220.115
+
+Personnel fédéral
+
 2 Le versement du salaire peut se poursuivre jusqu’à l’issue des examens médicaux
 
 ou jusqu’à l’octroi d’une rente, mais pendant douze mois supplémentaires au maximum.
 3 Il prend fin dans tous les cas avec la cessation des rapports de travail.
-
-8
-
-Règlement sur le personnel de PUBLICA
-
-172.220.115
-
 4 Après discussion avec le supérieur direct, le service des Ressources humaines peut
 
 ordonner l’examen du collaborateur par le médecin-conseil de PUBLICA aux fins
@@ -643,7 +759,14 @@ dant cinq jours au maximum tant que le total des jours d’astreinte n’a pas a
 6 Le versement du salaire prend fin dans tous les cas avec la cessation des rapports
 
 de travail.
+
+10
+
+Règlement sur le personnel de PUBLICA
+
 Art. 23
+
+172.220.115
 
 Maintien du salaire en cas de maternité et d’adoption
 
@@ -651,19 +774,13 @@ Maintien du salaire en cas de maternité et d’adoption
 
 trice percevait jusqu’alors et l’allocation familiale continuent de lui être versés
 pendant quatre mois.
-9
-
-172.220.115
-
-Personnel fédéral
-
 2 La collaboratrice peut, si elle le souhaite, cesser de travailler deux semaines au plus
 
 avant la date présumée de l’accouchement.
 3 Si le droit au salaire visé à l’al. 1 prend fin avant l’expiration du droit à l’allocation
 
 de maternité prévue par les art. 16b à 16h de la loi fédérale du 25 septembre 1952
-sur les allocations pour perte de gain9 en raison de l’ajournement du versement de
+sur les allocations pour perte de gain21 en raison de l’ajournement du versement de
 cette allocation, seule l’allocation de maternité prévue par la LAPG est versée à la
 collaboratrice pendant la période comprise entre la fin du droit au salaire et la fin du
 droit à l’allocation.
@@ -695,7 +812,7 @@ Assurance
 1 Le personnel de PUBLICA est assuré auprès de PUBLICA conformément aux
 
 dispositions de la LPers sur la prévoyance professionnelle et à la loi du 20 décembre
-2006 relative à PUBLICA10.
+2006 relative à PUBLICA22.
 2 Le salaire au sens des art. 12 à 17 est considéré comme salaire déterminant et est
 assuré auprès de PUBLICA dans le cadre des dispositions réglementaires.
 3 PUBLICA peut, en tant qu’employeur, participer au rachat réglementaire si la
@@ -703,32 +820,32 @@ assuré auprès de PUBLICA dans le cadre des dispositions réglementaires.
 couverture de prévoyance de la personne à engager semble inadéquate au moment
 de son engagement. La décision en la matière est du ressort de la Commission de la
 caisse.
+
+21
+22
+
+RS 834.1
+RS 172.222.1
+
+11
+
+172.220.115
+
+Personnel fédéral
+
 4 Si PUBLICA accorde un congé non payé ou un congé partiellement payé de plus
 
 de deux mois, l’employé et son supérieur direct déterminent conjointement, après
 entente avec le service des Ressources humaines, si l’assurance sera maintenue
 au-delà du troisième mois de vacances et dans quelle mesure elle le sera; ils
 conviennent aussi du financement des cotisations.
-
-9
-10
-
-10
-
-RS 834.1
-RS 172.222.1
-
-Règlement sur le personnel de PUBLICA
-
-172.220.115
-
 5 Si l’employé réduit son temps de travail après 60 ans et avant d’atteindre l’âge de
 65 ans et que l’assurance doit être maintenue dans son intégralité, il convient du
 financement des cotisations avec son supérieur direct après entente avec le service
 des Ressources humaines.
-6 Au surplus, les dispositions du règlement de prévoyance de PUBLICA11 sont
-
+6 Au surplus, les dispositions du règlement de prévoyance de PUBLICA23 sont
 applicables.
+
 Art. 26
 
 Rente transitoire
@@ -741,11 +858,11 @@ travail aient duré au moins cinq ans avant le départ à la retraite.
 3 Si les rapports de travail ont duré moins de cinq ans avant le départ à la retraite,
 
 PUBLICA participe aux coûts, en tant qu’employeur, à hauteur de 25 %.
-4 Le nombre des années de service correspond à la durée d’engagement auprès de
+4 Le nombre des années de service correspond à la durée ininterrompue de l’enga-
 
-PUBLICA; la durée de la formation effectuée conformément à la législation sur la
-formation professionnelle et les congés non payés de plus d’un mois ne sont pas
-comptabilisés.
+gement chez PUBLICA, la période de formation au sens de la législation sur la
+formation professionnelle et les congés non payés de plus de un mois n’étant pas
+comptabilisés dans cette durée.24
 
 Section 7
 
@@ -769,6 +886,24 @@ l’offre modulable: elle permet aux employés de composer une offre définie
 en fonction de leurs besoins individuels.
 
 2 Les rabais s’élèvent au maximum à 2,5 % du budget du personnel.
+
+23
+
+24
+
+12
+
+Non publié au RO (voir FF 2009 8305). Le règlement de prévoyance peut être obtenu
+auprès de PUBLICA; il peut être téléchargé sur Internet à l’adresse suivante:
+www.publica.ch.
+Nouvelle teneur selon ch. I du R de la Commission de la caisse PUBLICA du
+11 avril 2013, approuvé par le CF le 13 sept. 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 3089).
+
+Règlement sur le personnel de PUBLICA
+
+172.220.115
+
 3 Chaque année, la Direction définit le volume et la nature des rabais en fonction de
 la situation financière de PUBLICA.
 
@@ -779,19 +914,6 @@ Frais
 1 PUBLICA rembourse aux employés les frais inhérents à l’exercice de leur activité
 
 professionnelle, pour autant qu’ils ne soient pas pris en charge par des tiers.
-
-11
-
-Non publié au RO (voir FF 2009 8305). Le règlement de prévoyance peut être obtenu
-auprès de PUBLICA; il peut être téléchargé sur Internet à l’adresse suivante:
-www.publica.ch.
-
-11
-
-172.220.115
-
-Personnel fédéral
-
 2 Les employés qui travaillent à temps partiel perçoivent les mêmes indemnités que
 
 les employés travaillant à temps plein.
@@ -843,20 +965,20 @@ Jours de congé et jours fériés
 
 le lundi de Pâques, l’Ascension, le lundi de Pentecôte, la Fête nationale, la veille de
 Noël, Noël, la Saint-Etienne et la Saint-Sylvestre.
+
+13
+
+172.220.115
+
+Personnel fédéral
+
 3 Les jours fériés qui tombent pendant une période où l’employé est absent pour
 
 cause de maladie, d’accident ou de service obligatoire sont considérés comme pris.
 4 Les jours fériés qui tombent pendant les vacances ne sont pas considérés comme
 
 des jours de vacances.
-
-12
-
-Règlement sur le personnel de PUBLICA
-
 Art. 34
-
-172.220.115
 
 Vacances
 
@@ -915,7 +1037,14 @@ sance du personnel.
 5 Les employés, ou les associations du personnel (art. 57) qui les représentent, sont
 
 consultés avant la mise en place ou la modification d’une base de données.
+
+14
+
+Règlement sur le personnel de PUBLICA
+
 Art. 37
+
+172.220.115
 
 Droit d’accès et rectification des données
 
@@ -925,12 +1054,6 @@ une base de données. Ce renseignement leur est communiqué gratuitement.
 2 Ils peuvent autoriser par écrit des tiers à consulter leur dossier ou à être renseignés
 
 sur les données traitées qui les concernent.
-13
-
-172.220.115
-
-Personnel fédéral
-
 3 Si des données sont inexactes ou incomplètes, ou si elles ne correspondent pas au
 
 but en vue duquel elles ont été traitées, le maître du fichier doit les rectifier ou les
@@ -976,17 +1099,17 @@ s’ils y ont préalablement consenti.
 4 Les employés doivent être informés au préalable du but du test ainsi que de
 
 l’utilisation qui sera faite des résultats et des personnes qui en prendront connaissance.
+15
+
+172.220.115
+
+Personnel fédéral
+
 5 Les délais suivants sont applicables en matière de conservation des données:
 
 a.
 
-14
-
 pour les dossiers généraux relatifs au personnel: dix ans après la fin des rapports de travail;
-
-Règlement sur le personnel de PUBLICA
-
-172.220.115
 
 b.
 
@@ -1007,7 +1130,7 @@ ans après le test.
 
 expiration du délai de conservation, les données doivent être traitées
 conformément à l’art. 21 de la loi du 19 juin 1992 sur la protection des données
-(LPD)12.
+(LPD)25.
 
 7 Lorsque la candidature d’une personne est rejetée, toutes les données concernant le
 
@@ -1015,12 +1138,12 @@ candidat, à l’exception de la lettre de candidature, lui sont renvoyées dans
 mois qui suivent la fin de la procédure de recrutement; les dispositions contraires
 convenues avec les candidats sont réservées. Ces données peuvent être conservées
 plus longtemps si elles sont nécessaires au traitement des recours visés à l’art. 13,
-al. 2, de la loi du 24 mars 1995 sur l’égalité13.
+al. 2, de la loi du 24 mars 1995 sur l’égalité26.
 Art. 40
 
 Accès en ligne aux données
 
-A l’exception des données sensibles au sens de l’art. 3, let. c, LPD14 et des profils de
+A l’exception des données sensibles au sens de l’art. 3, let. c, LPD27 et des profils de
 personnalité au sens de l’art. 3, let. d, LPD, l’accès aux données par procédure
 d’appel peut être envisagé pour:
 a.
@@ -1047,25 +1170,24 @@ Sécurité des données
 
 système contient des données relatives aux personnes qui sont employées ou ont été
 employées par PUBLICA. Conformément à l’art. 16 de l’ordonnance du 14 juin
-1993 relative à la loi fédérale sur la protection des données15, PUBLICA a déclaré ce
-fichier au Préposé fédéral à la protection des données et à la transparence.
 
-12
-13
-14
-15
+25
+26
+27
+
+16
 
 RS 235.1
 RS 151.1
 RS 235.1
-RS 235.11
 
-15
+Règlement sur le personnel de PUBLICA
 
 172.220.115
-Art. 42
 
-Personnel fédéral
+1993 relative à la loi fédérale sur la protection des données28, PUBLICA a déclaré ce
+fichier au Préposé fédéral à la protection des données et à la transparence.
+Art. 42
 
 Système informatique de gestion du personnel
 
@@ -1138,19 +1260,23 @@ système électronique de traitement des données.
 3 Le droit d’accès des employés est régi par l’art. 37. Si le médecin-conseil de
 
 PUBLICA estime que le contenu du dossier médical pourrait être préjudiciable au
+
+28
+
+RS 235.11
+
+17
+
+172.220.115
+
+Personnel fédéral
+
 collaborateur, les données contenues dans ce dossier peuvent être communiquées au
 médecin-conseil désigné par le collaborateur.
 4 Seule l’appréciation du médecin-conseil de PUBLICA est communiquée au service
 
 des Ressources humaines. Le contenu du dossier médical n’est communiqué au
 service des Ressources humaines ou à des tiers que si la personne concernée a donné
-
-16
-
-Règlement sur le personnel de PUBLICA
-
-172.220.115
-
 préalablement son consentement écrit. Si la personne concernée n’a pas donné son
 consentement, la Direction peut autoriser la communication de données relatives à
 sa santé (art. 28, al. 3 et 4, LPers).
@@ -1201,7 +1327,14 @@ fournir un nouveau certificat médical toutes les trois semaines.
 
 qu’il fournisse un certificat médical et qu’il se conforme aux recommandations du
 médecin.
+
+18
+
+Règlement sur le personnel de PUBLICA
+
 Art. 47
+
+172.220.115
 
 Activité accessoire
 
@@ -1211,13 +1344,6 @@ et les activités rétribuées qu’ils exercent en dehors de leurs rapports de 
 2 Les activités exercées en dehors des rapports de travail nécessitent une autorisa-
 
 tion, si elles:
-
-17
-
-172.220.115
-
-Personnel fédéral
-
 a.
 
 mobilisent l’employé dans une mesure susceptible de compromettre ses
@@ -1267,7 +1393,21 @@ travail si ces revenus représentent plus de 10 % du salaire au sens des art. 13
 5 Si l’exercice d’une activité en faveur de tiers présente un intérêt essentiel pour
 
 PUBLICA, les employés peuvent être libérés totalement ou partiellement de l’obligation de rétrocéder les revenus provenant d’activités en faveur de tiers.
+6 Par ailleurs, les dispositions du règlement concernant la compliance édicté par la
+
+Commission de la caisse s’appliquent.29
+
+29
+
+Introduit par ch. I du R de la Commission de la caisse PUBLICA du 11 avril 2013,
+approuvé par le CF le 13 sept. 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 3089).
+
+19
+
+172.220.115
 Art. 49
+
+Personnel fédéral
 
 Affaires conclues par les employés pour
 leur propre compte
@@ -1282,13 +1422,7 @@ Les employés sont soumis au secret professionnel, au secret d’affaires et au 
 fonction. Ils sont tenus de garder le secret sur tout ce dont ils ont à connaître dans
 l’exercice de leur activité. Cette obligation subsiste après la résiliation des rapports
 de travail.
-18
-
-Règlement sur le personnel de PUBLICA
-
-Art. 50a16
-
-172.220.115
+Art. 50a30
 
 Indépendance
 
@@ -1339,31 +1473,33 @@ Responsabilité disciplinaire
 1 En cas de manquement d’un collaborateur aux obligations découlant du contrat de
 
 travail, le service compétent selon l’art. 7 ouvre une procédure disciplinaire. Il
+30
+
+20
+
+Introduit par le ch. I du R de la Commission de la caisse PUBLICA du 26 août 2010,
+approuvé par le CF le 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5987).
+
+Règlement sur le personnel de PUBLICA
+
+172.220.115
+
 désigne la personne qui sera chargée de l’enquête. Il peut confier l’enquête à des
 personnes extérieures à PUBLICA.
 2 La fin des rapports de travail met également fin à la procédure disciplinaire.
 3 Pour autant qu’il n’existe aucun motif de résiliation du contrat de travail selon
 
-l’art. 12 LPers, le service compétent peut, sur la base des résultats de l’enquête,
+l’art. 10 LPers, le service compétent peut, sur la base des résultats de l’enquête,
 ordonner les mesures disciplinaires suivantes:
 a.
 
-16
+avertissement, lorsque l’employé a manqué à ses obligations par négligence;
 
-avertissement ou blâme, lorsque l’employé a manqué à ses obligations professionnelles par négligence;
-
-Introduit par le ch. I du R de la Commission de la caisse PUBLICA du 26 août 2010,
-approuvé par le CF le 24 nov. 2010 et en vigueur depuis le 1er janv. 2011
-(RO 2010 5987).
-
-19
-
-172.220.115
 b.
 
-Personnel fédéral
-
-réduction du salaire de 10 % pendant un an au maximum, en plus des mesures prévues à la let. a, lorsque l’employé a manqué à ses obligations professionnelles intentionnellement ou par suite d’une négligence grave.
+réduction du salaire pouvant aller jusqu’à 10 % pendant un an au maximum,
+en plus de l’avertissement prévu à la let. a, lorsque l’employé a manqué à ses
+obligations intentionnellement ou par négligence grave.31
 
 4 Si les mêmes faits donnent lieu à une procédure pénale (art. 55), la décision rela-
 
@@ -1384,8 +1520,8 @@ Art. 54
 Responsabilité financière
 
 La responsabilité financière de PUBLICA et de ses employés pour les dommages
-causés est régie par la loi fédérale du 14 mars 1958 sur la responsabilité17 et par
-l’art. 52 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité18.
+causés est régie par la loi fédérale du 14 mars 1958 sur la responsabilité32 et par
+l’art. 52 de la loi fédérale du 25 juin 1982 sur la prévoyance professionnelle vieillesse, survivants et invalidité33.
 Art. 55
 
 Responsabilité pénale
@@ -1394,6 +1530,23 @@ Lorsque le manquement aux obligations professionnelles constitue en même temps
 une infraction au droit pénal fédéral ou cantonal, le service compétent selon l’art. 7
 transmet le dossier de l’enquête et les procès-verbaux d’interrogatoire au Ministère
 public de la Confédération.
+
+31
+
+32
+33
+
+Nouvelle teneur selon ch. I du R de la Commission de la caisse PUBLICA du
+11 avril 2013, approuvé par le CF le 13 sept. 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 3089).
+RS 170.32
+RS 831.40
+
+21
+
+172.220.115
+
+Personnel fédéral
 
 Section 12
 
@@ -1415,18 +1568,8 @@ nel et renforce les droits de participation des employées.
 4 La Commission du personnel rend des avis à l’attention du Comité directeur sur:
 
 a.
-17
-18
-
-20
 
 des questions générales relatives au personnel;
-RS 170.32
-RS 831.40
-
-Règlement sur le personnel de PUBLICA
-
-172.220.115
 
 b.
 
@@ -1460,20 +1603,33 @@ Art. 58
 
 Protection juridique et procédure
 
-1 Un recours peut être formé contre les décisions de PUBLICA relevant du droit du
+1 Un recours contre les décisions de PUBLICA qui relèvent du droit du travail peut
 
-travail auprès de l’organe interne de recours désigné par la Commission de la caisse
-conformément à l’art. 11, al. 2, let. h, de la loi du 20 décembre 2006 relative à
-PUBLICA19.
-2 Les décisions sur recours rendues par l’organe interne de recours sont susceptibles
+être formé devant le Tribunal administratif fédéral.34
+2 …35
 
-de recours auprès du Tribunal fédéral administratif.
 Art. 59
 
 Prescription
 
 Les créances découlant des rapports de travail se prescrivent, quelle que soit la date
 à laquelle les rapports de travail ont pris fin:
+34
+
+35
+
+22
+
+Nouvelle teneur selon ch. I du R de la Commission de la caisse PUBLICA du
+11 avril 2013, approuvé par le CF le 13 sept. 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 3089).
+Abrogé par le ch. I du R de la Commission de la caisse PUBLICA du 11 avril 2013,
+approuvé par le CF le 13 sept. 2013, avec effet au 1er oct. 2013 (RO 2013 3089).
+
+Règlement sur le personnel de PUBLICA
+
+172.220.115
+
 a.
 
 après cinq ans, à compter de l’échéance de la prétention;
@@ -1497,16 +1653,6 @@ nouveau droit dès que le présent règlement entre en vigueur.
 2 Les employés dont le salaire déterminant au moment de l’entrée en vigueur du
 
 présent règlement dépasse la limite supérieure de la fourchette établie à l’annexe 1
-19
-
-RS 172.222.1
-
-21
-
-172.220.115
-
-Personnel fédéral
-
 ont droit, pendant un an à compter de l’entrée en vigueur de ce règlement, au salaire
 qu’ils percevaient jusqu’alors.
 3 La Direction peut prolonger ce délai:
@@ -1530,14 +1676,15 @@ Entrée en vigueur
 
 Le présent règlement entre en vigueur le 1er janvier 2010.
 
-22
+23
 
 172.220.115
 
-Règlement sur le personnel de PUBLICA
+Personnel fédéral
 
 Annexe 1
 (art. 12, al. 3)
+
 Tableau des salaires (état au 1. 1. 2010)
 Plage
 salariale
@@ -1565,6 +1712,8 @@ salariale
 21
 22
 23
+24
+
 24
 
 Moyenne
@@ -1650,14 +1799,13 @@ Limite supérieure
 292 375
 330 000
 
-23
-
 172.220.115
 
-Personnel fédéral
+Règlement sur le personnel de PUBLICA
 
 Annexe 2
 (art. 18, al. 2)
+
 Allocation familiale (état au 1. 1. 2009)
 Par année
 
@@ -1676,14 +1824,15 @@ atteint l’âge de 16 ans et est en formation.
 
 360
 
-24
+25
 
 172.220.115
 
-Règlement sur le personnel de PUBLICA
+Personnel fédéral
 
 Annexe 3
 (art. 26, al. 2)
+
 Participation de PUBLICA à la rente transitoire
 Âge au moment
 du départ
@@ -1731,10 +1880,4 @@ Plages salariales
 50 %
 50 %
 
-25
-
-172.220.115
-
 26
-
-Personnel fédéral
