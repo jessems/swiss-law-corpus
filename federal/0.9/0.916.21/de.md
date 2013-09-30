@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Rotterdamer Übereinkommen vom 10. September 1998 über das Verfahren der vorherigen Zustimmung nach Inkenntnissetzung für bestimmte gefährliche Chemikalien sowie Pestizide im internationalen Handel (mit Anlagen)"
 lang: "de"
-version: "2012-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20121128/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20121128-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 26. September 20012
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Januar 2002
 In Kraft getreten für die Schweiz am 24. Februar 2004
 
-(Stand am 28. November 2012)
+(Stand am 1. Oktober 2013)
 
 Die Vertragsparteien dieses Übereinkommens,
 im Bewusstsein der schädlichen Wirkungen bestimmter gefährlicher Chemikalien
@@ -57,7 +57,7 @@ AS 2004 3463
 
 0.916.21
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 in Anbetracht des spezifischen Informationsbedarfs mancher Länder betreffend
 Transitverkehr,
@@ -150,7 +150,7 @@ Mitgliedstaaten die Zuständigkeit für die durch dieses Übereinkommen geregelt
 
 0.916.21
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 fahren ordnungsgemäss ermächtigt ist, dieses Übereinkommen zu unterzeichnen, zu ratifizieren, anzunehmen, zu genehmigen oder ihm beizutreten;
 i.
@@ -286,7 +286,7 @@ Pflanzenschutz- und Schädlingsbekämpfungsmittel-Formulierung in Anlage III
 
 0.916.21
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 vorschlagen. Für die Erarbeitung eines Vorschlags kann die Vertragspartei fachliche
 Hilfe aus jeder einschlägigen Quelle in Anspruch nehmen. Der Vorschlag muss auch
@@ -392,7 +392,7 @@ diese Antwort, so legt sie dem Sekretariat die geänderte Antwort unverzüglich 
 
 0.916.21
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 3 Nach Ablauf der in Absatz 2 genannten Frist übermittelt das Sekretariat einer
 
@@ -516,7 +516,7 @@ sechs Monate nach dem Zeitpunkt in Kraft, zu dem das Sekretariat die Vertragspar
 
 0.916.21
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 übermittelt hat, die keine vorläufige Entscheidung enthält; sie gelten für die Dauer
 eines Jahres.
@@ -657,7 +657,7 @@ Gefahrenklassen, der Art des Risikos und der einschlägigen Sicherheitshinweise;
 0.916.21
 e.
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 die Zusammenfassung der Ergebnisse der toxikologischen und ökotoxikologischen Prüfungen.
 
@@ -778,7 +778,7 @@ Grundlage einer ausgewogenen geografischen Verteilung ernannt, wobei
 
 0.916.21
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 auch ein ausgewogenes Verhältnis zwischen Industrie- und Entwicklungsländern gewährleistet sein muss;
 b.
@@ -906,7 +906,7 @@ wird den Vertragsparteien mindestens sechs Monate vor der Tagung, auf der die
 
 0.916.21
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Änderung zur Beschlussfassung vorgeschlagen wird, vom Sekretariat übermittelt.
 Das Sekretariat übermittelt vorgeschlagene Änderungen auch den Unterzeichnern
@@ -1029,7 +1029,7 @@ Verwahrer hinterlegt.
 
 0.916.21
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 2 Jede Organisation der regionalen Wirtschaftsintegration, die Vertragspartei dieses
 
@@ -1105,7 +1105,7 @@ Geschehen zu Rotterdam am 10. September 1998.
 
 0.916.21
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Anlage I
 
@@ -1191,7 +1191,7 @@ Technologien.
 
 0.916.21
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Anlage II
 
@@ -1255,7 +1255,7 @@ vom 10. Nov. 2004 (SR 814.82).
 
 0.916.21
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Anlage IV
 
@@ -1385,7 +1385,7 @@ für die Aufnahme einer Formulierung in Anlage III ist.
 
 0.916.21
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Anlage V
 
@@ -1473,7 +1473,7 @@ Eingefügt durch den Beschluss Nr. RC-1/11 der Vertragsparteienkonferenz vom
 
 0.916.21
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 5. Ergibt sich zwischen den Parteien vor der Ernennung des Vorsitzenden des
 Schiedsgerichts keine Einigung über den Streitgegenstand, so wird der Streitgegenstand durch das Schiedsgericht festgelegt.
@@ -1543,7 +1543,7 @@ oder abweichende Stellungnahme beifügen.
 
 0.916.21
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Art. 16
 Der Schiedsspruch ist für die Streitparteien bindend. Die im Schiedsspruch dargelegte Auslegung des Übereinkommens ist auch für Vertragsparteien bindend, die
@@ -1608,9 +1608,9 @@ und legt den Streitparteien eine Schlussabrechnung vor.
 
 0.916.21
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
-Geltungsbereich am 28. November 20125
+Geltungsbereich am 1. Oktober 20135
 Vertragsstaaten
 
 Ratifikation
@@ -1618,6 +1618,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Afghanistan
 Albanien
 Antigua und Barbuda
 Äquatorialguinea
@@ -1656,6 +1657,8 @@ Europäische Union
 Finnland
 Frankreich
 
+6. März
+2013 B
 9. August
 2010 B
 23. August
@@ -1723,6 +1726,8 @@ Frankreich
 17. Februar
 2004
 
+4. Juni
+2013
 7. November 2010
 21. November 2010
 24. Februar
@@ -1794,8 +1799,8 @@ Frankreich
 32
 
 AS 2004 3465, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243,
-2011 3559 und 2012 415. Eine aktualisierte Fassung des Geltungsbereiches findet sich
-auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+2011 3559, 2013 415 und 3535. Eine aktualisierte Fassung des Geltungsbereiches findet
+sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 0.916.21
 
@@ -1819,6 +1824,7 @@ Guinea-Bissau
 Guyana
 Honduras
 Indien
+Indonesien
 Iran
 Irland
 Israel*
@@ -1827,6 +1833,7 @@ Jamaika
 Japan
 Jemen
 Jordanien
+Kambodscha
 Kamerun
 Kanada
 Kap Verde
@@ -1870,6 +1877,7 @@ Luxemburg
 26. September 2011 B
 24. Mai
 2005 B
+24. September 2013
 26. August
 2004
 10. Juni
@@ -1886,6 +1894,8 @@ Luxemburg
 2006 B
 22. Juli
 2002 B
+1. März
+2013 B
 20. Mai
 2002
 26. August
@@ -1947,6 +1957,7 @@ Luxemburg
 25. Dezember 2011
 22. August
 2005
+23. Dezember 2013
 24. November 2004
 8. September 2005
 1. Januar
@@ -1960,6 +1971,8 @@ Luxemburg
 2006
 24. Februar
 2004
+30. Mai
+2013
 24. Februar
 2004
 24. Februar
@@ -2005,12 +2018,11 @@ Luxemburg
 2004
 24. Februar
 2004
-
 33
 
 0.916.21
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Vertragsstaaten
 
@@ -2056,6 +2068,7 @@ Rumänien
 Russland
 Sambia
 Samoa
+São Tomé und Príncipe
 Saudi-Arabien
 Schweden
 Schweiz
@@ -2063,7 +2076,6 @@ Senegal
 Serbien
 Simbabwe
 Singapur
-Slowakei
 
 22. September 2004
 27. Februar
@@ -2131,6 +2143,8 @@ Slowakei
 2011 B
 30. Mai
 2002 B
+23. Mai
+2013 B
 7. September 2000 B
 10. Oktober
 2003
@@ -2144,8 +2158,6 @@ Slowakei
 2012 B
 24. Mai
 2005 B
-26. Januar
-2007 B
 
 21. Dezember 2004
 28. Mai
@@ -2214,6 +2226,8 @@ Slowakei
 2011
 24. Februar
 2004
+21. August
+2013
 24. Februar
 2004
 24. Februar
@@ -2228,8 +2242,6 @@ Slowakei
 2012
 22. August
 2005
-26. April
-2007
 
 34
 
@@ -2244,6 +2256,7 @@ Beitritt (B)
 
 Inkrafttreten
 
+Slowakei
 Slowenien
 Somalia
 Spanien
@@ -2272,6 +2285,8 @@ Vereinigtes Königreich
 Vietnam
 Zypern
 
+26. Januar
+2007 B
 17. November 1999
 26. Juli
 2010 B
@@ -2319,6 +2334,8 @@ Zypern
 2007 B
 17. Dezember 2004
 
+26. April
+2007
 24. Februar
 2004
 24. Oktober
@@ -2389,4 +2406,4 @@ Für das Königreich in Europa.
 
 36
 
-Landwirtschaft
+Landwirtschaftliche Produktion
