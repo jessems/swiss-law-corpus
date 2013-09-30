@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "821.1"
 title: "Gesetz über das Gesundheitswesen im Kanton Zug"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/821.1/versions/1134/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/821.1/versions/1240/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20655"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Gesundheitswesen im Kanton Zug
 
 (Gesundheitsgesetz; GesG)
 
-Vom 30. Oktober 2008 (Stand 1. Januar 2013)
+Vom 30. Oktober 2008 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -630,7 +630,7 @@ beschliesst:
 
 ###### § 68 Massgebendes Recht
 
-<sup>1</sup> Sofern nicht bundesrechtliche Tatbestände oder Tatbestände der §§ 17, 29 oder 30 des Polizeistrafgesetzes erfüllt sind, werden Widerhandlungen gegen dieses Gesetz und dessen Ausführungserlasse gemäss § 8 des Polizeistrafgesetzes[^18] geahndet.
+<sup>1</sup> Sofern nicht bundesrechtliche Tatbestände erfüllt sind, werden Widerhandlungen gegen dieses Gesetz und dessen Ausführungserlasse gemäss Übertretungsstrafgesetz[^18] geahndet. \*
 
 <sup>2</sup> Bei Widerhandlungen gegen §§ 48 bis 50 dieses Gesetzes ist auch die fahrlässige Tat strafbar.
 
@@ -690,6 +690,7 @@ GS 30, 1
 | 26.01.2012 | 01.01.2013 | § 40 Abs. 2 | aufgehoben | GS 31, 441 |
 | 26.01.2012 | 01.01.2013 | § 40 Abs. 3 | aufgehoben | GS 31, 441 |
 | 26.01.2012 | 01.01.2013 | § 41 Abs. 1 | geändert | GS 31, 441 |
+| 23.05.2013 | 01.10.2013 | § 68 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -717,6 +718,7 @@ GS 30, 1
 | § 40 Abs. 2 | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
 | § 40 Abs. 3 | 26.01.2012 | 01.01.2013 | aufgehoben | GS 31, 441 |
 | § 41 Abs. 1 | 26.01.2012 | 01.01.2013 | geändert | GS 31, 441 |
+| § 68 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
 [^1]: BGS 111.1
 [^2]: KVG, SR 832.10; KVV, SR 832.102
@@ -735,7 +737,7 @@ GS 30, 1
 [^15]: SR 813.1
 [^16]: BGS 162.1
 [^17]: SR 210
-[^18]: BGS 311.1
+[^18]: BGS 312.1
 [^19]: Die Änderungen sind in den entsprechenden Erlassen publiziert.
 [^20]: GS 19, 749
 [^21]: BGS 111.1
