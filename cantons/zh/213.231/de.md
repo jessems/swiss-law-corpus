@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "213.231"
 title: "Reglement der Direktion der Justiz und des Innern über die Organisation und die Tätigkeit der Prüfungskommission für die Staatsanwaltschaften"
 lang: "de"
-version: "2006-02-01"
-source: "https://www.lexfind.ch/tolv/126387/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/126389/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22607"
 format: "pdf"
 ---
@@ -44,7 +44,7 @@ e. Vertretung der Kommission und der Subkommissionen gegenüber
 der Oberstaatsanwaltschaft und Dritten,
 f. Genehmigung der Abrechnungen der Kommissionsmitglieder,
 
-1. 4. 06 - 52
+1. 10. 13 - 82
 
 1
 
@@ -68,7 +68,9 @@ gefasst werden.
 Administration
 
 § 5. Die Oberstaatsanwaltschaft führt das Sekretariat der Prüfungskommission und stellt ihr die notwendige Infrastruktur sowie die
-erforderlichen Räumlichkeiten zur Verfügung. Die Kommission erstellt einen Voranschlag und legt der Oberstaatsanwaltschaft zuhanden der Direktion Rechnung ab.
+erforderlichen Räumlichkeiten zur Verfügung. Die Kommission erstellt
+einen Voranschlag und legt der Oberstaatsanwaltschaft zuhanden der
+Direktion Rechnung ab.
 
 II. Zulassungsverfahren
 Anmeldung
@@ -77,29 +79,26 @@ Anmeldung
 Kandidatur sind der Oberstaatsanwaltschaft einzureichen:
 a. eine Bescheinigung über den Abschluss eines juristischen Studiums
 im Sinne von § 81 Abs. 2 GVG3,
-b. Beurteilungen, Zeugnisse und Referenzen zum Nachweis der
-erfolgreichen Berufstätigkeit,
+b. Beurteilungen, Zeugnisse und Referenzen zum Nachweis der erfolgreichen Berufstätigkeit,
 c. ein Handlungsfähigkeitszeugnis der Wohngemeinde,
 d. ein kurzer Lebenslauf.
 2 Mit dem Gesuch ist die Oberstaatsanwaltschaft ausdrücklich zur
-Einholung von Referenzauskünften und Akten zur Person zu ermächtigen, eingeschlossen Abfragen in eidgenössischen und kantonalen
-Registern.
+Einholung von Referenzauskünften, Akten zur Person sowie zur Durchführung einer Abklärung der persönlichen Eignung und Sozialkompetenz
+zu ermächtigen. Eingeschlossen ist das Abfragen in eidgenössischen und
+kantonalen Registern.5
 
-Zulassung
-
-§ 7. 1 Die Oberstaatsanwaltschaft entscheidet gestützt auf die
-gemäss § 6 vorgelegten und eingeholten Informationen über die Zulassung zur Fähigkeitsprüfung und zur Kandidatur sowie über den teilweisen oder vollständigen Erlass.
 2
 
 Reglement – Prüfungskommission für die Staatsanwaltschaften
 
 213.231
 
+§ 7. 1 Die Oberstaatsanwaltschaft entscheidet gestützt auf die Zulassung
+gemäss § 6 vorgelegten und eingeholten Informationen über die Zulassung zur Fähigkeitsprüfung und zur Kandidatur sowie über den teilweisen oder vollständigen Erlass.
 2 Ein teilweiser oder vollständiger Erlass kann insbesondere dann
 bewilligt werden, wenn die Bewerberin oder der Bewerber während
 mehrerer Jahre in der Strafverfolgung oder der Strafjustiz eines anderen Kantons oder des Bundes erfolgreich tätig war.
 3 Die Oberstaatsanwaltschaft meldet der Kommission unter Beilage der Bewerbungsakten die von ihr zugelassenen Personen.
-
 § 8. 1 Die Präsidentin oder der Präsident setzt die Verfahrens- Gebühren und
 Zuteilung
 gebühr fest und stellt entsprechend Rechnung.
@@ -124,18 +123,23 @@ Gebiete:
 – Untersuchungsführung,
 – Anklagevertretung vor erster Instanz,
 – Rechtsmittel;
-– Behördenorganisation in Bund und Kanton Zürich;
-– Verfassungsrecht, insbesondere Grundrechte;
-– Anwaltsrecht;
-– Polizeirecht.
 
-1. 4. 06 - 52
+1. 10. 13 - 82
 
 3
 
 213.231
+–
+–
+–
+–
 
 Reglement – Prüfungskommission für die Staatsanwaltschaften
+
+Behördenorganisation in Bund und Kanton Zürich;
+Verfassungsrecht, insbesondere Grundrechte;
+Anwaltsrecht;
+Polizeirecht.
 
 Abnahme und
 Beurteilung
@@ -180,35 +184,34 @@ Prüfung
 § 15. Innerhalb von drei Monaten nach Bestehen der schriftlichen und der mündlichen Prüfung ist die praktische Prüfung abzulegen. Sie dauert höchstens acht Stunden und besteht in der Bearbeitung
 mehrerer Verfahrensdossiers. Dabei sind die sich aus der jeweiligen
 Sach- und Rechtslage in diesen Dossiers ergebenden Untersuchungshandlungen durchzuführen und Verfügungen zu erarbeiten.
-
-Antragstellung
-
-§ 16. Erklärt die Subkommission alle Teilprüfungen für bestanden, erstattet sie zuhanden der Oberstaatsanwaltschaft einen Kurzbericht mit Antrag auf Erteilung des Wahlfähigkeitszeugnisses.
-
 4
 
 Reglement – Prüfungskommission für die Staatsanwaltschaften
 
 213.231
 
-§ 17. Besteht eine Bewerberin oder ein Bewerber einen Prü- Wiederholung
-fungsteil nicht, kann sie oder er diesen innert dreier Monate seit von TeilKenntnis des Ergebnisses wiederholen. Hierfür wird eine zusätzliche prüfungen
-Prüfungsgebühr erhoben. Fällt auch diese zweite Prüfung ungenügend
-aus, beantragt die Subkommission zuhanden der Oberstaatsanwaltschaft die Nichterteilung des Wahlfähigkeitszeugnisses.
-§ 18. 1 Kann eine Bewerberin oder ein Bewerber auf Grund Nachprüfung
-höherer Gewalt einen Prüfungsteil nicht ablegen, hat sie oder er der bei VerhindePräsidentin oder dem Präsidenten unmittelbar nach Wegfall des rung
-Verhinderungsgrundes ein schriftliches Gesuch um Nachholung der
-Prüfung einzureichen. Dem Gesuch sind die Unterlagen beizulegen,
-welche die Verhinderung dokumentieren.
+§ 16. Erklärt die Subkommission alle Teilprüfungen für bestan- Antragstellung
+den, erstattet sie zuhanden der Oberstaatsanwaltschaft einen Kurzbericht mit Antrag auf Erteilung des Wahlfähigkeitszeugnisses.
+§ 17. Besteht eine Bewerberin oder ein Bewerber einen Prüfungs- Wiederholung
+teil nicht, kann sie oder er diesen innert dreier Monate seit Kenntnis von Teildes Ergebnisses wiederholen. Hierfür wird eine zusätzliche Prüfungs- prüfungen
+gebühr erhoben. Fällt auch diese zweite Prüfung ungenügend aus,
+beantragt die Subkommission zuhanden der Oberstaatsanwaltschaft
+die Nichterteilung des Wahlfähigkeitszeugnisses.
+§ 18. 1 Kann eine Bewerberin oder ein Bewerber aufgrund höhe- Nachprüfung
+rer Gewalt einen Prüfungsteil nicht ablegen, hat sie oder er der Präsi- bei Verhindedentin oder dem Präsidenten unmittelbar nach Wegfall des Verhinde- rung
+rungsgrundes ein schriftliches Gesuch um Nachholung der Prüfung
+einzureichen. Dem Gesuch sind die Unterlagen beizulegen, welche die
+Verhinderung dokumentieren.
 2 Liegt kein relevanter Verhinderungsgrund vor, gilt der Prüfungsteil als nicht bestanden. Andernfalls setzt die Präsidentin oder der
 Präsident Termin und Modalitäten der Nachholung fest.
 § 19. Bedient sich eine Bewerberin oder ein Bewerber im Verlauf Unredliches
 der Prüfung unerlaubter Hilfsmittel, gilt der entsprechende Prüfungs- Verhalten
 teil als nicht bestanden und kann nicht wiederholt werden.
 § 20. 1 Abgewiesene Bewerberinnen und Bewerber können sich Neuanmeldung
-frühestens drei Jahre nach der rechtskräftigen Nichterteilung des zur Prüfung
-Wahlfähigkeitszeugnisses zu einer neuen Fähigkeitsprüfung anmelden, unter Wiederholung des Anmelde- und Zulassungsverfahrens. Sie
-haben die ganze Prüfung zu bestehen.
+frühestens drei Jahre nach der rechtskräftigen Nichterteilung des Wahl- zur Prüfung
+fähigkeitszeugnisses zu einer neuen Fähigkeitsprüfung anmelden, unter
+Wiederholung des Anmelde- und Zulassungsverfahrens. Sie haben die
+ganze Prüfung zu bestehen.
 2 Die Wartefrist gilt auch, wenn die Anmeldung nach Beginn der
 Prüfungen zurückgezogen wird.
 
@@ -216,12 +219,11 @@ IV. Kandidatur
 § 21. Die Bestimmungen über Ziel, Inhalt und Beurteilungskrite- Allgemeines
 rien bei der Fähigkeitsprüfung gelten für die Kandidatur sinngemäss.
 § 22. Die Kandidatin oder der Kandidat legt der ihr zugeteilten Vorlage von
-Begleitperson auf deren Anweisung hin von ihr oder ihm erstellte ArbeitsEinvernahmeprotokolle, Verfügungen betreffend Zwangsmassnahmen, ergebnissen
+Begleitperson auf deren Anweisung hin von ihr oder ihm erstellte Ein- Arbeitsvernahmeprotokolle, Verfügungen betreffend Zwangsmassnahmen, ergebnissen
 Haftanträge, Einstellungsverfügungen, Strafbefehle, Anklageschriften
 und Berufungsanregungen vor, soweit sie oder er Gelegenheit hatte,
 solche Untersuchungshandlungen vorzunehmen.
-
-1. 4. 06 - 52
+1. 10. 13 - 82
 
 5
 
@@ -257,10 +259,8 @@ Antragstellung
 ein Kurzprotokoll und legt ihre Einschätzung periodisch der Subkommission vor. Diese kann die Kandidatin oder den Kandidaten anhören.
 2 Erklärt die Subkommission die Kandidatur für bestanden, erstattet sie zuhanden der Oberstaatsanwaltschaft einen Kurzbericht mit
 Antrag auf Erteilung des Wahlfähigkeitszeugnisses.
-3 Erachtet die Subkommission die Dauer der Kandidatur als zu
-kurz, um eine schlüssige Beurteilung vorzunehmen, beantragt sie der
-Oberstaatsanwaltschaft deren Verlängerung um höchstens sechs
-Monate.
+3 Erachtet die Subkommission die Dauer der Kandidatur als zu kurz,
+um eine schlüssige Beurteilung vorzunehmen, beantragt sie der Oberstaatsanwaltschaft deren Verlängerung um höchstens sechs Monate.
 
 V. Erteilung des Fähigkeitsausweises
 Zuständigkeit
@@ -268,23 +268,26 @@ Zuständigkeit
 § 28. Die Oberstaatsanwaltschaft stellt das Fähigkeitszeugnis auf
 Antrag der Prüfungskommission aus.
 
+VI. Entschädigungen
+Mitglieder
+ausserhalb der
+Staatsanwaltschaften
+
+§ 29. Mitglieder der Prüfungskommission, welche nicht Angehörige einer Staatsanwaltschaft sind, werden für ihre Tätigkeit zulasten
+der Rechnung der Oberstaatsanwaltschaft gemäss § 55 Abs. 2 VVO2
+entschädigt. Sie erstellen hierfür ihre Abrechnungen zuhanden der
+Präsidentin oder des Präsidenten.
 6
 
 Reglement – Prüfungskommission für die Staatsanwaltschaften
 
 213.231
 
-VI. Entschädigungen
-§ 29. Mitglieder der Prüfungskommission, welche nicht Angehö- Mitglieder
-rige einer Staatsanwaltschaft sind, werden für ihre Tätigkeit zu Lasten ausserhalb der
-der Rechnung der Oberstaatsanwaltschaft gemäss § 55 Abs. 2 VVO2 Staatsanwaltschaften
-entschädigt. Sie erstellen hierfür ihre Abrechnungen zuhanden der
-Präsidentin oder des Präsidenten.
 § 30. Mitgliedern der Prüfungskommission, welche Angehörige Angehörige der
 einer Staatsanwaltschaft sind, steht nur die Entschädigung von Fahr- Staatsanwaltund anderen Spesen im Zusammenhang mit ihrer Tätigkeit für die schaften
 Prüfungskommission zu. Sie sind hierfür jedoch soweit möglich zu entlasten.
-§ 31. Die Präsidentin oder der Präsident wird für die Wahr- Präsidium
-nehmung präsidialer Aufgaben, soweit diese nicht an andere Kommissionsmitglieder delegiert werden, und für die Vorbereitung der Prüfungen pauschal mit Fr. 8000 pro Jahr entschädigt.
+§ 31. Die Präsidentin oder der Präsident wird für die Wahrneh- Präsidium
+mung präsidialer Aufgaben, soweit diese nicht an andere Kommissionsmitglieder delegiert werden, und für die Vorbereitung der Prüfungen pauschal mit Fr. 8000 pro Jahr entschädigt.
 
 VII. Schlussbestimmungen
 § 32. Dieses Reglement tritt auf den 1. Februar 2006 in Kraft.
@@ -297,8 +300,10 @@ OS 61, 50.
 LS 177.111.
 3 LS 211.1.
 4 LS 213.23.
+5 Fassung gemäss Vfg. vom 19. Juli 2013 (OS 68, 310; ABl 2013-08-02). In Kraft
+seit 1. Oktober 2013.
 2
 
-1. 4. 06 - 52
+1. 10. 13 - 82
 
 7
