@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 65.01"
 title: "Règlement d’exécution de la loi sur les cimetières"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/170586/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/170587/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30960"
 format: "pdf"
 ---
@@ -33,14 +33,16 @@ Art. 1 Tranquillité
 3 Nul ne peut, sans autorisation, y cueillir des fleurs, y couper de l’herbe ou en emporter des objets quelconques.
 Art. 2 Entrée
 L’entrée des cimetières est interdite aux enfants non accompagnés de personnes adultes.
-Art. 3 Fossoyeurs
-Les fossoyeurs chargés des inhumations sont placés sous la surveillance immédiate des maires ou de leurs délégués. Ils doivent veiller au bon ordre et à l’entretien des cimetières.
+Art. 3 (14) Personnel responsable des inhumations
+Le personnel responsable des inhumations est placé sous la surveillance du magistrat communal chargé des cimetières. Il pourvoit au bon ordre et à l'entretien des cimetières.
 Art. 4 Fosses
 1 Les fosses doivent toujours être prêtes au moment de l’ensevelissement.
-2 Lorsque la tombe est recouverte, il est posé sur l’emplacement qu’elle occupe un piquet portant le numéro d’ordre du registre du cimetière.
+2 Lorsque la tombe est recouverte, il est posé sur l'emplacement qu'elle occupe un support portant le numéro d'ordre du registre du cimetière. (14)
 3 L’ouverture des fosses en vue de nouvelles inhumations ne peut avoir lieu que tous les 20 ans au moins.
 4 Les fosses doivent avoir 0,80 m de largeur, 2,10 m de longueur et 1,70 m de profondeur.
 5 La distance entre les fosses doit être de 0,25 m à 0,50 m dans la largeur et de 0,15 m à 0,30 m dans la longueur.
+6 Les communes peuvent autoriser l'inhumation de 2 personnes de la même famille dans une même tombe, pour autant qu'elles utilisent un système de cuve en béton à double
+niveau.(14)
 Art. 5 Sépultures d’enfants
 1 Les sépultures d’enfants âgés de moins de 13 ans ont lieu dans une partie du cimetière qui leur est spécialement affectée.
 2 Les fosses des enfants de 3 à 13 ans doivent avoir 1,75 m de longueur, 0,60 m de largeur et 1,25 m de profondeur.
@@ -49,114 +51,93 @@ Art. 6 Ordre des fosses
 1 Les inhumations doivent avoir lieu dans des fosses établies à la suite les unes des autres, dans un ordre régulier et déterminé d’avance, sans distinction de culte ni autre quelconque.
 2 Ne sont pas compris dans cette règle :
 a) les dispositions adoptées pour séparer les adultes des enfants et respecter les concessions accordées par l’autorité municipale;
-b) les systèmes de sépulture, tels que caveaux, monuments et tombeaux. (1)
+b) les systèmes de sépulture, tels que caveaux, monuments et tombeaux; (1)
+c) les systèmes de sépulture nécessitant une orientation ou un aménagement des fosses différents, qui peuvent être autorisés par le Conseil d'Etat, à l'initiative de la commune
+concernée, dans un ou plusieurs quartiers réservés aux concessions.(14)
 Art. 7 Concessions
 1 Par autorisation des conseils municipaux, l’ordre des sépultures peut être interrompu dans les cas suivants :
 a) lorsqu’une personne vivante désire qu’une place lui soit réservée;
 b) lorsqu’au décès d’une personne, la famille désire que son corps soit enterré dans une place déterminée autre que celle qu’elle doit occuper dans l’ordre régulier;
 c) lorsque la famille désire que le terrain occupé par la tombe de la personne décédée soit réservé pour un terme plus long que le tour régulier des inhumations, soit 20 ans.
-2 Il ne peut être accordé de concessions au-delà de 99 ans.
-3 L’octroi d’une concession fait l’objet d’un émolument perçu par l’autorité municipale.
+2 L’octroi d’une concession fait l’objet d’un émolument perçu par l’autorité municipale. (14)
 Cimetière de Plainpalais
 
-4 Lorsqu’une concession du cimetière de Plainpalais arrive à l’échéance de 99 ans et que les circonstances le justifient, le Conseil d’Etat peut, d’accord avec le Conseil administratif de
-la Ville de Genève, décider le maintien d’une tombe pour une durée déterminée, sous réserve de prorogation. Cette décision ne donne pas lieu à la perception d’un émolument.(3)
+3 Lorsqu’une concession du cimetière de Plainpalais arrive à l’échéance de 99 ans et que les circonstances le justifient, le Conseil d’Etat peut, d’accord avec le Conseil administratif de
+la Ville de Genève, décider le maintien d’une tombe pour une durée déterminée, sous réserve de prorogation. Cette décision ne donne pas lieu à la perception d’un émolument.(14)
 Art. 8 Monuments et décorations
 1 Il ne peut être établi de caveaux, monuments, grilles ou décorations quelconques sans une autorisation spéciale de l’autorité municipale.
 2 Les plantations d’arbres de haute futaie sont interdites.
 3 Les monuments et objets de décoration ont la durée des concessions. Si la concession n’est pas renouvelée, ces objets sont enlevés d’office.
 4 Le prix des concessions et généralement tous les revenus des cimetières font partie des recettes communales.
-Art. 9 Cérémonie funèbre
-Les ministres des cultes et en général toutes autres personnes sont libres de faire, lors de l’inhumation d’un corps, les cérémonies, offices ou discours qui leur sont demandés par les
-parents ou amis du défunt.
+Art. 9 (14)
 
 Chapitre II(2) Inhumation et incinération
-Art. 10(2) Déclaration de décès
-Aucun corps ne peut être inhumé ou incinéré avant la déclaration du décès à l’office de l’état civil.
+Art. 10(14)
 Art. 11(2) Certificat de décès
 En général
 
 1 Le déclarant doit produire un certificat de décès établi par un médecin autorisé à pratiquer dans le canton de Genève, sur la base d’un examen du corps.
-Hôpital cantonal et policliniques
+Hôpitaux universitaires de Genève
 
-2 Pour les décès survenus à l’hôpital cantonal et aux policliniques ou constatés par ces dernières, le certificat est établi par le chef de service, son chef de clinique, son chef de clinique
-adjoint ou un assistant.
-Clinique psychiatrique
-
-3 Pour les décès survenus à la clinique psychiatrique de Bel-Air, le certificat est établi par le directeur, le sous-directeur médical, un médecin adjoint ou un assistant.
+2 Pour les décès survenus aux Hôpitaux universitaires de Genève ou constatés par ces derniers, le certificat est établi par le chef de service, le chef de clinique ou un interne. (14)
 Levée de corps
 
-4 En cas de levée de corps, le certificat de décès est établi par le médecin appelé sur les lieux.
-5 Si la police ordonne le transfert du corps à l’Institut de médecine légale, le certificat est alors établi par cet institut.
+3 En cas de levée de corps, le certificat de décès est établi par le médecin appelé sur les lieux. (14)
+4 Si la police ou le Ministère publicordonne le transfert du corps au Centre universitaire romand de médecine légale (ci-après : centre), le certificat est alors établi par le centre. (14)
 Refus
 
-6 Le médecin doit refuser ce certificat lorsqu’il aperçoit quelque indice ou signe de mort violente ou que le décès ne lui semble pas être de cause naturelle.
-7 Dans ce cas, l’examen du corps est fait par un médecin vérificateur des décès.
-8 Si ses constatations le lui permettent, le médecin vérificateur délivre le certificat de décès et établit un rapport avec un diagnostic détaillé à l’intention du directeur de l’Institut de
-médecine légale. Sinon, il en informe la police.
-Art. 12(9) Confirmation de l'annonce d'un décès
-L'officier de l'état civil délivre la confirmation de l'annonce d'un décès sur la base du certificat de décès et de la déclaration de décès.
+5 Le médecin doit refuser ce certificat lorsqu’il aperçoit quelque indice ou signe de mort violente ou que le décès ne lui semble pas être de cause naturelle. (14)
+6 Dans ce cas, l'examen du corps est fait par un médecin du centre. (14)
+7 Si ses constatations le lui permettent, le médecin du centre délivre le certificat de décès et en informe la police et le Ministère public. (14)
+Art. 12(14) Confirmation de l'annonce d'un décès
+L'officier de l'état civil délivre la confirmation de l'annonce d'un décès sur la base des originaux du certificat de décès et de l'annonce de décès.
 Art. 13(2) Inhumation
+1 L’heure de l’inhumation est fixée par l’administration municipale du lieu de sépulture, selon l’ordre chronologique des décès. (14)
+2 Le personnel responsable des inhumations doit toujours exiger la confirmation de l'annonce d'un décès délivrée par l'officier de l'état civil et la retourner ensuite à la mairie. (14)
 
-1 L’inhumation ne peut avoir lieu que 48 heures après le décès, sauf en cas d’urgence et sur décision du département de la sécurité (13) (ci-après : département).
-2 L’heure de l’inhumation est fixée par l’administration municipale du lieu de sépulture, selon l’ordre chronologique des décès.
-3 Le fossoyeur doit toujours exiger la confirmation de l'annonce d'un décès délivrée par l'office de l'état civil et la retourner ensuite à la mairie. (9)
-Art. 14(2) Incinération
-1 L’incinération doit être autorisée par un médecin vérificateur des décès qui se prononce sur la base du certificat de décès du médecin ayant constaté la mort et du préavis de ce
-même médecin au sujet de l’incinération.
-2 L’incinération ne peut avoir lieu que dans les crématoires officiels et au moins 48 heures après le décès, sauf en cas d’urgence et sur décision du département.
-3 L’heure de l’incinération est fixée par l’administration du crématoire, selon l’ordre chronologique des décès, sur présentation du permis d’inhumation et de l’autorisation d’incinérer.
-Art. 15(2) Médecins vérificateurs des décès
-Les médecins vérificateurs des décès dépendent administrativement du département et exercent leurs fonctions sous leur propre responsabilité, mais sous le contrôle du directeur de
-l’Institut de médecine légale.
+Art. 14(14) Incinération
+1 L'incinération doit être autorisée par un médecin du centre sur la base des informations médicales confidentielles contenues dans le volet du certificat de décès destiné au centre et,
+en cas de doute, sur présentation du corps du défunt.
+2 La confirmation de l'annonce de décès et l'autorisation d'incinérer sont remises à l'administration du crématoire, qui fixe la date et l'heure de l'incinération.
+Art. 15(14)
 Art. 15A(7) Frais de funérailles
-Dans les cas visés à l’article 4A, alinéa 3, de la loi sur les cimetières, il appartient à la commune de s’adresser à l’entreprise de pompes funèbres de son choix.
+Dans les cas visés à l’article 4A, alinéa 3, de la loi sur les cimetières, du 20 septembre 1876, il appartient à la commune de s’adresser à l’entreprise de pompes funèbres de son choix.
 
 Chapitre III(2)
 [Art. 16, 17] (2)
 
 Chapitre IV Exhumation et transport de cadavres
-Art. 18 Généralités
-1 Aucune exhumation ne peut avoir lieu sans l’approbation de la mairie et l’autorisation du département (11).
-2 Toute autorisation pour changement de cimetière est soumise au paiement d’un émolument perçu par l’autorité communale.
+Art. 18(14) Généralités
+Si l'exhumation est demandée avant l'échéance du délai légal prévu à l'article 4, alinéa 4, de la loi sur les cimetières, du 20 septembre 1876, la demande doit indiquer la destination de
+la dépouille et les conditions de la nouvelle inhumation ou de l'incinération.
 Art. 19 Moyen de transport
 Aucun transport de cadavre ne peut avoir lieu dans le canton autrement que dans une voiture fermée, fourgon ou corbillard.
 Art. 20 Transport hors du canton
-1 Aucun transport de cadavre hors du canton ne peut avoir lieu sans l’observation des formalités prévues par l’ordonnance du Conseil fédéral sur le transport et la sépulture de
-cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l’étranger, du 17 juin 1974.(4)
-2 Le laissez-passer est délivré par le département (11).
-3 Le département (11) délègue à cet effet un fonctionnaire qui assiste, s’il y a lieu, à la mise en bière et délivre un certificat constatant que toutes les formalités prévues par les lois et
-règlements ont été observées.
-Art. 21 Ouverture d’un cercueil
-1 Il est interdit de procéder à l’ouverture d’un cercueil sans l’autorisation du département (11).
-2 Le département (11) délègue un fonctionnaire pour assister à l’opération, laquelle fait l’objet d’un procès-verbal.
-Art. 22(6) Transport à l’étranger
-1 Les transports de cadavres à destination des Etats qui ont ratifié l’accord sur le transfert des corps des personnes décédées, conclu à Strasbourg, le 26 octobre 1973, et entré en
-vigueur pour la Suisse, le 18 janvier 1980, sont régis par cet accord. Les transports vers les autres pays sont effectués en respectant les dispositions prévues aux articles 3 à 7 du
-même accord.
-2 Les dispositions résultant d’accords bilatéraux, concernant notamment les transferts entre régions frontalières, sont expressément réservées.
+1 Le laissez-passer est délivré sur demande par le département de la sécurité (ci-après : département). (14)
+2 Le département (11) délègue à cet effet un fonctionnaire qui assiste, s’il y a lieu, à la mise en bière et délivre un certificat constatant que toutes les formalités prévues par les lois et
+règlements ont été observées.(14)
+Art. 21(14) Ouverture d’un cercueil
+1 Le cercueil, fermé pendant le transport, peut être rouvert au lieu d'exposition du corps et pour la tenue de la cérémonie funèbre. Il est ensuite définitivement fermé.
+2 La réouverture d'un cercueil définitivement fermé ne peut avoir lieu qu'en présence d'un fonctionnaire du département pour assister à l'opération qui fait l'objet d'un procès-verbal.
+Art. 22(14)
 
 Chapitre V(2)
 Art. 23(2)
 
 Chapitre VI Pompes funèbres
-Art. 24 Généralités
-Nul ne peut exploiter une entreprise de pompes funèbres sans en avoir fait préalablement la déclaration au département (11) et s’être engagé à se conformer aux instructions de ce
-département en vue de la décence et de l’organisation convenable des convois.
+Art. 24(14)
 Art. 25 Registre
 1 L’entrepreneur tient régulièrement à jour un registre des personnes décédées de l’inhumation desquelles il est chargé.
 2 Ce registre doit contenir :
 a) les nom, prénoms, profession, âge et domicile de la personne décédée;
 b) le lieu du décès;
 c) la date et le lieu de l’inhumation.
-Art. 26 Publicité
-Il est interdit aux entreprises de pompes funèbres ou à leurs agents d’offrir leurs services sur la voie publique aux parents du défunt.
+Art. 26(14)
 Art. 27 Avis du décès
 Tout entrepreneur de pompes funèbres chargé de faire la déclaration d’un décès à l’officier de l’état civil doit présenter une procuration écrite.
 
 Chapitre VII Dispositions finales et transitoires
-Art. 28 Dispositions pénales
-Les contrevenants aux dispositions de la loi du 20 septembre 1876 sur les cimetières et du présent règlement sont passibles des peines de police.
+Art. 28(14)
 Art. 29 Clause abrogatoire
 Sont abrogés :
 a) le règlement de police du 23 janvier 1877, concernant les cimetières, les inhumations et les convois funèbres;
@@ -168,13 +149,13 @@ RSG
 
 Intitulé
 
-K 1 65.01
-
-R d’exécution de la loi sur les cimetières
-
 Date d'adoption
 
 Entrée en vigueur
+
+K 1 65.01
+
+R d’exécution de la loi sur les cimetières
 
 16.06.1956
 
@@ -199,6 +180,7 @@ Entrée en vigueur
 18.05.2010
 27.07.2011
 03.09.2012
+21.08.2013
 
 18.08.1966
 20.02.1975
@@ -211,6 +193,7 @@ Entrée en vigueur
 18.05.2010
 30.08.2011
 03.09.2012
+01.10.2013
 
 Modifications :
 1. n.t. : 6/2b
@@ -228,3 +211,6 @@ a. : chap. III, 16-17, chap. V, 23
 11. n.t. : rectification selon 7C/1, B 2 05 (13/1, 18/1, 20/2, 20/3, 21/1, 21/2, 24)
 12. a. : 2/2
 13. n.t. : rectification selon 7C/1, B 2 05 (13/1)
+14. n. : 4/6, 6/2c;
+n.t. : 3, 4/2, 11/2, 11/4, 11/6, 11/7, 12, 13/2, 14, 18, 20/1, 21;
+a. : 7/2 (d. : 7/3-4 >> 7/2-3), 9, 10, 11/3 ( d. : 11/4-8 >> 11/3-7), 13/1 ( d. : 13/2-3 >> 13/1-2), 15, 20/1 ( d. : 20/2-3 >> 20/1‑2), 22, 24, 26, 28
