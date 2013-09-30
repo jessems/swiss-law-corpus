@@ -5,77 +5,76 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Ordonnance du 29 octobre 2003 concernant le sport militaire"
 short: "OAHST"
 lang: "fr"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20100701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20100701-fr-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20131001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordonnance
-concernant les activités hors du service
-de la troupe
+concernant le sport militaire1
 
 512.38
 
-(OAHST)
-du 29 octobre 2003 (Etat le 1er juillet 2010)
+du 29 octobre 2003 (Etat le 1er octobre 2013)
 
 Le Conseil fédéral suisse,
-vu les art. 62, al. 3, et 150, al. 1, de la loi du 3 février 1995 sur l’armée1,
+vu l’art. 30, al. 1, de la loi fédérale du 17 juin 2011 sur l’encouragement du sport et
+de l’activité physique2,
+vu les art. 62, al. 3, et 150, al. 1, de la loi du 3 février 1995 sur l’armée3,4
 arrête:
 
 Chapitre 1
 
 Dispositions générales
 
-Art. 1
+Art. 15
 
-But
+Sport militaire pour les militaires
 
-Les cours et les concours hors du service de la troupe ont pour but de développer les
-qualités physiques et militaires du soldat et de cultiver l’esprit de camaraderie.
-Art. 2
+1 Le sport militaire vise à encourager les qualités physiques et militaires ainsi que
 
-Champ d’application
+l’esprit de camaraderie des militaires.
+2 A cet effet, la troupe organise ou participe à des cours et à des concours.
 
-Les cours et les concours hors du service de la troupe comprennent:
-a.
+Art. 26
 
-les championnats de l’armée;
+Service militaire visant à améliorer les performances
+des sportifs d’élite
 
-b.
-
-les concours de tir de l’armée;
-
-c.
-
-les activités du «Conseil International du Sport Militaire» (CISM);
-
-d.
-
-les concours internationaux de l’armée;
-
-e.
-
-les cours de sport militaire facultatifs;
-
-f.
-
-les cours alpins facultatifs;
-
-g.
-
-les concours militaires lors de fêtes cantonales de tir.
-
+Le service militaire doit offrir aux sportifs d’élite la possibilité d’améliorer leurs
+performances.
 Art. 3
 
 Compétence
 
-Les cours et les concours hors du service de la troupe relèvent de la compétence du
+1 Les cours et les concours hors du service de la troupe relèvent de la compétence du
+
 Groupement Défense.
+2 Le Groupement Défense est responsable des services militaires visant à améliorer
+
+les performances des sportifs d’élite. L’Office fédéral du sport conseille et soutient
+le Groupement Défense dans le domaine sportif.7
 
 RO 2003 4019
 1
+Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+2
+RS 415.0
+3
 RS 510.10
+4
+Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+5
+Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+6
+Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+7
+Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
 
 1
 
@@ -101,7 +100,7 @@ l’armée.
 2 Le concours de tir de l’armée a lieu dans le cadre de la Fête fédérale de tir.
 3 Le Groupement Défense désigne les commandants.
 
-Art. 52
+Art. 58
 
 Participation
 
@@ -111,20 +110,9 @@ bres du Corps des gardes-frontière.
 2 Lors de la publication, des contingents peuvent être attribués à chaque groupe de
 
 participants.
-Art. 5a3
+3 La participation est possible au plus jusqu’à l’âge de 65 ans révolus.9
 
-Solde et imputation aux services d’instruction obligatoires
-
-Seront soldés et imputés aux services d’instruction obligatoire:
-a.
-
-la participation aux championnats d’armée;
-
-b.
-
-la participation de militaires en service d’instruction à un concours militaire
-de tir.
-
+Art. 5a10
 Art. 6
 
 Frais d’organisation
@@ -132,38 +120,46 @@ Frais d’organisation
 Le décompte des frais d’organisation doit être établi dans le cadre des crédits budgétisés et accordés.
 
 Section 2
-Activités du «Conseil International du Sport Militaire» (CISM)
+Conseil International du Sport Militaire11
 Art. 7
 
 Activités du CISM
 
-1 La Suisse, en sa qualité de membre du CISM, participe aux concours de cette
+1 La Suisse, en sa qualité de membre du Conseil International du Sport Militaire
 
-organisation.
+(CISM), participe aux concours de cette organisation.12
 2 Des cours d’entraînement peuvent être organisés pour préparer les concours du
 
 CISM.
-3 Le Groupement Défense désigne le chef de délégation et nomme les délégués suis-
 
-ses ainsi que les représentants dans les différents comités et commissions.
+8
+9
+10
+11
+12
+
 2
-3
 
-2
-
-Nouvelle teneur selon le ch. I de l'O du 4 juin 2010, en vigueur depuis le 1er juillet 2010
+Nouvelle teneur selon le ch. I de l’O du 4 juin 2010, en vigueur depuis le 1er juil. 2010
 (RO 2010 2667).
-Introduit par le ch. I de l'O du 4 juin 2010, en vigueur depuis le 1er juillet 2010
-(RO 2010 2667).
+Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+Introduit par le ch. I de l’O du 4 juin 2010 (RO 2010 2667). Abrogé par le ch. I de
+l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
 
 Activité hors du service de la troupe
 
 512.38
 
-4 La
+3 Le Groupement Défense désigne le chef de délégation et nomme les délégués suis-
 
-participation aux activités du CISM est soldée et imputée comme service
-d’instruction des formations sur la durée totale des jours de service à accomplir lorsque les jours de service sont accomplis sur la base d’une convocation militaire.
+ses ainsi que les représentants dans les différents comités et commissions.
+4 …13
+
 Art. 8
 
 Organisation de concours du CISM en Suisse
@@ -183,10 +179,7 @@ a.
 
 Patrouille des Glaciers (PDG);
 
-b.
-
-Swiss Raid Commando (SRC);
-
+b.14 …
 c.
 
 Swiss Tank Challenge (STC);
@@ -204,15 +197,40 @@ Art. 11
 
 Participation
 
-1 La participation n’est pas soldée et n’est pas imputée sur la durée totale des jours
+1 Les grandes manifestations internationales de sport militaire sont ouvertes à tous
 
-de service à accomplir. Fait exception la participation de militaires à un concours
-pendant un service d’instruction.
+les militaires.15
 2 Les
 
 organisateurs peuvent former des catégories d’invités pour les militaires
 d’armées étrangères, pour d’anciens militaires, pour les membres du Corps des gardes-frontière et ceux des corps de police.
+
+3 Lors de la publication, des contingents peuvent être attribués à chaque groupe de
+
+participants.16
+4 La participation est possible au plus jusqu’à l’âge de 65 ans révolus.17
+
+13
+14
+15
+16
+17
+
+Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+Abrogée par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+
+3
+
+512.38
 Art. 12
+
+Instruction
 
 Frais d’organisation
 
@@ -230,15 +248,7 @@ Participation à des concours d’armées étrangères
 1 Le Groupement Défense décide, dans le cadre des crédits autorisés, de la partici-
 
 pation de délégations de l’armée à des concours d’armées étrangères.
-3
-
-512.38
-
-Instruction
-
-2 La participation autorisée à des concours d’armées étrangères est soldée mais n’est
-
-pas imputée sur la durée totale des jours de service à accomplir.
+2 …18
 
 Section 4
 
@@ -262,17 +272,27 @@ Art. 16
 Participants
 
 1 Les cours de sport militaire sont ouverts à tous les militaires.
-2 Lorsque des places sont disponibles, d’anciens militaires peuvent également être
+2 Lorsque des places sont disponibles, d’anciens militaires âgés de moins de 65 ans
 
-admis en participant aux frais.
-3 La participation est soldée; elle n’est toutefois imputée sur la durée totale des jours
-
-de service à accomplir que pour les participants qui sont actifs comme maître de
-classe ou qui exercent des fonctions de cadre dans l’état-major du cours.
+révolus peuvent également être admis en participant aux frais.19
+3 …20
 4 La participation à un cours de sport militaire d’été et à un cours de sport militaire
 
 d’hiver est autorisée, avec toutefois un maximum de deux cours facultatifs, au sens
 des art. 15 et 17, par année.
+
+18
+19
+20
+
+4
+
+Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+
+Activité hors du service de la troupe
 
 Section 5
 
@@ -281,6 +301,8 @@ Cours alpins facultatifs
 Art. 17
 
 Organisation
+
+512.38
 
 1 Le Centre de compétences du Service alpin de l’armée peut organiser des cours
 
@@ -298,18 +320,10 @@ Participation
 1 Les cours sont ouverts à tous les militaires qui disposent de l’instruction militaire
 
 adéquate.
-2 Lorsque des places sont disponibles, d’anciens militaires peuvent également être
+2 Lorsque des places sont disponibles, d’anciens militaires âgés de moins de 65 ans
 
-admis en participant aux frais.
-4
-
-Activité hors du service de la troupe
-
-512.38
-
-3 La participation est soldée; elle n’est toutefois imputée sur la durée totale des jours
-de service à accomplir que pour les participants qui sont actifs comme maître de
-classe ou qui exercent des fonctions de cadre dans l’état-major du cours.
+révolus peuvent également être admis en participant aux frais.21
+3 …22
 4 La participation à un cours alpin d’été et à un cours alpin d’hiver est autorisée,
 
 avec toutefois un maximum de deux cours facultatifs, au sens des art. 15 et 17, par
@@ -325,18 +339,33 @@ Organisation
 
 Des concours militaires peuvent être organisés dans le cadre de fêtes cantonales de
 tir.
-Art. 20
+Art. 2023
 
 Participation
 
-La participation n’est pas soldée et n’est pas imputée sur la durée totale des jours de
-service à accomplir.
+La participation est possible au plus jusqu’à l’âge de 65 ans révolus.
 Art. 21
 
 Subvention de la Confédération
 
 La Confédération verse, dans le cadre des crédits autorisés, une subvention de dix
 francs pour la subsistance de chaque militaire participant.
+
+21
+22
+23
+
+Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+Abrogé par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+
+5
+
+512.38
+
+Instruction
 
 Section 7
 Personnel nécessaire à l’organisation des cours et des concours
@@ -348,9 +377,9 @@ Recrutement des commissaires et du personnel de service
 
 dans les cours et dans les concours. Ils peuvent accomplir ce service également sur
 base facultative.
-2 D’anciens militaires peuvent, au besoin, être engagés comme commissaires volon-
+2 D’anciens militaires âgés de moins de 65 ans révolus peuvent, au besoin, être
 
-taires ou comme personnel de service.
+engagés comme commissaires volontaires ou comme personnel de service.24
 Art. 23
 
 Conditions-cadres pour les commissaires et pour le personnel
@@ -364,15 +393,52 @@ nent d’une troupe en service qui assure leur subsistance, seule l’indemnité
 gés pour l’organisation de concours, la subsistance des militaires concernés doit être
 assurée par la cuisine de troupe.
 
-5
+Section 8
+
+Solde, imputation, matériel et assurance25
+
+Art. 23a26
+
+Solde et imputation
+
+1 Les militaires qui participent à des activités visées au présent chapitre dans le cadre
+
+d’un service d’instruction de base ou d’un service de perfectionnement de la troupe
+touchent une solde pour les jours correspondants.
+2 Les autres militaires qui participent à des activités visées au présent chapitre tou-
+
+chent dix jours de solde au plus par année. La participation au concours de tir de
+l’armée ou à des concours militaires lors de fêtes cantonales de tir ne donne droit à
+aucune solde.
+3 Les jours donnant droit à une solde sont imputés aux services d’instruction obliga-
+
+toires des militaires qui n’ont pas encore accompli la durée totale des services
+d’instruction, dans la mesure où ces jours ne sont pas effectués dans le cadre d’un
+service volontaire.
+4 Ne peuvent prétendre à aucune solde:
+
+a.
+24
+25
+26
+
+6
+
+les anciens militaires;
+Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+Nouvelle teneur selon le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+
+Activité hors du service de la troupe
+
+b.
 
 512.38
 
-Instruction
-
-Section 8
-
-Matériel, assurance militaire et responsabilité civile
+les autres participants.
 
 Art. 24
 
@@ -399,7 +465,7 @@ Art. 26
 Assurance militaire
 
 Quiconque en tant que militaire ou ancien militaire participe ou prend part aux activités hors du service au sens de la présente ordonnance est assuré dans les limites de
-la loi fédérale du 19 juin 1992 sur l’assurance militaire4.
+la loi fédérale du 19 juin 1992 sur l’assurance militaire27.
 Art. 27
 
 Assurance-accidents
@@ -409,22 +475,93 @@ conclut une assurance-accidents pour les personnes qui ne sont pas assurées par
 l’assurance militaire et qui ont la permission de participer à des activités hors du
 service au sens de la présente ordonnance.
 
+Chapitre 2a28
+Art. 27a
+
+Sport d’élite au service militaire
+
+Sélection
+
+1 Le Département fédéral de la défense, de la protection de la population et des
+
+sports définit les critères sportifs en vue de la sélection comme soldat de sport ou
+soldat CISM. Pour ce faire, il consulte au préalable la fédération faîtière du sport
+suisse et les fédérations sportives nationales concernées.
+2 Le Groupement Défense décide de la sélection des soldats de sport et des soldats
+
+CISM sur proposition des fédérations sportives nationales concernées.
+Art. 27b
+
+Services militaires
+
+1 Les soldats de sport peuvent accomplir l’école de recrues pour sportifs d’élite.
+27
+28
+
+RS 833.1
+Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+
+7
+
+512.38
+
+Instruction
+
+2 Les soldats de sport et les soldats CISM peuvent chaque année:
+
+a.
+
+consacrer au plus 30 jours de service militaire soldés et imputés sur les services d’instruction obligatoires à la pratique du sport d’élite dans le cadre de
+services de perfectionnement de la troupe;
+
+b.
+
+accomplir en outre un maximum de 100 jours de service militaire soldés
+mais non imputés sur les services d’instruction obligatoires.
+
+3 Les al. 1 et 2 ne s’appliquent pas aux soldats de sport ni aux soldats CISM engagés
+
+comme militaires contractuels.
+4 Les militaires engagés comme entraîneurs, accompagnateurs ou fonctionnaires au
+
+profit de soldats de sport ou de soldats CISM peuvent, après avoir accompli la durée
+totale des services d’instruction et au plus jusqu’à la fin de l’année au cours de
+laquelle ils atteignent l’âge de 65 ans, accomplir chaque année un maximum de
+100 jours de service militaire soldés.
+Art. 27c
+
+Entraînement et concours
+
+Dans le cadre des services militaires visés à l’art. 27b ou de l’engagement en qualité
+de militaire contractuel, il est possible:
+a.
+
+pour les soldats de sport, d’effectuer des jours de préparation en vue de
+concours internationaux (par ex. Jeux olympiques, championnats du monde
+et d’Europe) et de participer à ces concours;
+
+b.
+
+pour les soldats CISM, d’effectuer des cours d’entraînement en vue de
+concours CISM et de participer à ces concours.
+
 Chapitre 3
 
 Dispositions finales
 
-Art. 285
+Art. 2829
 Art. 29
 
 Exécution
 
-Le Groupement Défense est chargé de l’exécution de la présente ordonnance et
+1 Le Groupement Défense est chargé de l’exécution de la présente ordonnance et
+
 d’émettre les prescriptions nécessaires. Il fixe notamment les détails concernant:
 
-4
-5
+29
 
-6
+8
 
 a.
 
@@ -435,33 +572,44 @@ b.
 l’invitation de délégations d’armées étrangères et le décompte des coûts
 imputables;
 
-RS 833.1
+c.
+
+la participation à des concours d’armées étrangères, la sélection, la délégation et le décompte des coûts imputables;
+
 Abrogé par le ch. II 38 de l’O du 8 nov. 2006 portant adaptation d’ordonnances du
 Conseil fédéral à la révision totale de la procédure fédérale, avec effet au 1er janv. 2007
 (RO 2006 4705).
 
 Activité hors du service de la troupe
 
-512.38
-
-c.
-
-la participation à des concours d’armées étrangères, la sélection, la délégation et le décompte des coûts imputables;
-
 d.
+
+512.38
 
 l’organisation et la participation à des concours militaires lors de fêtes cantonales de tir;
 
-e.
+e.30 …
+2 Il désigne un service central responsable de:
 
-la durée maximale des prestations du personnel en faveur de l’organisation
-des cours et des concours.
+a.
 
+gérer les besoins en cours et concours hors du service de la troupe;
+
+b.
+
+faire respecter les prescriptions relatives à la solde et à l’imputation des
+cours et des concours hors du service de la troupe aux services d’instruction
+obligatoires.31
+
+3 Il remet au chef de l’armée un rapport annuel sur les cours et les concours hors du
+
+service de la troupe, dans lequel il évalue les besoins de l’armée en la matière et le
+profit qu’elle en retire.32
 Art. 30
 
 Abrogation du droit en vigueur
 
-L’ordonnance du 28 février 1996 sur les activités hors du service de la troupe6 est
+L’ordonnance du 28 février 1996 sur les activités hors du service de la troupe33 est
 abrogée.
 Art. 31
 
@@ -469,14 +617,22 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er janvier 2004.
 
-6
+30
+31
+32
+33
 
+Abrogée par le ch. I de l’O du 21 août 2013, avec effet au 1er oct. 2013 (RO 2013 2761).
+Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
+Introduit par le ch. I de l’O du 21 août 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 2761).
 [RO 1996 1026, 1999 1295]
 
-7
+9
 
 512.38
 
-8
+10
 
 Instruction

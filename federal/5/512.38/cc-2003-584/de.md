@@ -5,75 +5,74 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Verordnung vom 29. Oktober 2003 über den Militärsport"
 short: "VATT"
 lang: "de"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20100701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20100701-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
 Verordnung
-über die ausserdienstliche Tätigkeit
-der Truppe
+über den Militärsport1
 
 512.38
 
-(VATT)
-vom 29. Oktober 2003 (Stand am 1. Juli 2010)
+vom 29. Oktober 2003 (Stand am 1. Oktober 2013)
 
 Der Schweizerische Bundesrat,
-gestützt auf die Artikel 62 Absatz 3 und 150 Absatz 1 des Militärgesetzes
-vom 3. Februar 19951,
+gestützt auf Artikel 30 Absatz 1 des Sportförderungsgesetzes vom 17. Juni 20112
+und auf die Artikel 62 Absatz 3 und 150 Absatz 1 des Militärgesetzes vom
+3. Februar 19953,4
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+Art. 15
 
-Zweck
+Militärsport für Angehörige der Armee
 
-Die ausserdienstliche Kurs- und Wettkampftätigkeit der Truppe soll die körperliche
-und die militärische Leistungsfähigkeit sowie die Kameradschaft der Angehörigen
-der Armee fördern.
-Art. 2
+1 Der Militärsport soll die körperliche und die militärische Leistungsfähigkeit sowie
 
-Geltungsbereich
+die Kameradschaft von Angehörigen der Armee fördern.
+2 Die Truppe führt hierzu Kurse und Wettkämpfe durch oder nimmt daran teil.
 
-Die ausserdienstliche Kurs- und Wettkampftätigkeit der Truppe umfasst:
-a.
+Art. 26
 
-die Armeemeisterschaften;
+Militärdienst für die Leistungsentwicklung im Spitzensport
 
-b.
-
-den Armeewettkampf im Schiessen;
-
-c.
-
-die Tätigkeiten des «Conseil International du Sport Militaire, CISM»;
-
-d.
-
-die internationale Wettkampftätigkeit der Armee;
-
-e.
-
-die freiwilligen Militärsportkurse;
-
-f.
-
-die freiwilligen Gebirgskurse;
-
-g.
-
-die Militärwettkämpfe an kantonalen Schützenfesten.
-
+Spitzensportlerinnen und Spitzensportlern soll der Militärdienst die Möglichkeit
+bieten, ihre Leistungen zu entwickeln.
 Art. 3
 
 Zuständigkeit
 
-Die ausserdienstliche Kurs- und Wettkampftätigkeit der Truppe untersteht der Gruppe Verteidigung.
+1 Die
+
+ausserdienstliche Kurs- und Wettkampftätigkeit der Truppe untersteht der
+Gruppe Verteidigung.
+
+2 Die Gruppe Verteidigung ist verantwortlich für die Militärdienste für die Leis-
+
+tungsentwicklung im Spitzensport. Das Bundesamt für Sport berät und unterstützt
+die Gruppe Verteidigung in den sportlichen Belangen.7
 
 AS 2003 4019
 1
+Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+2
+SR 415.0
+3
 SR 510.10
+4
+Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+5
+Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+6
+Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+7
+Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
 
 1
 
@@ -94,7 +93,7 @@ Durchführung
 zenfestes statt.
 3 Die Gruppe Verteidigung bezeichnet die Kommandanten.
 
-Art. 52
+Art. 58
 
 Teilnahme
 
@@ -104,19 +103,9 @@ rige des Grenzwachtkorps teilnehmen.
 2 Für die einzelnen Teilnehmergruppen können bei der Ausschreibung Kontingente
 
 bestimmt werden.
-Art. 5a3
+3 Die Teilnahme ist längstens bis zur Vollendung des 65. Altersjahres möglich.9
 
-Besoldung und Anrechnung an die Ausbildungsdienstpflicht
-
-Besoldet und an die Ausbildungsdienstpflicht angerechnet wird:
-a.
-
-die Teilnahme an Armeemeisterschaften;
-
-b.
-
-die Teilnahme von Angehörigen der Armee am Armeewettkampf im Schiessen während eines Ausbildungsdienstes.
-
+Art. 5a10
 Art. 6
 
 Organisationskosten
@@ -124,37 +113,47 @@ Organisationskosten
 Die Organisationskosten sind im Rahmen der budgetierten und bewilligten Kredite
 abzurechnen.
 
-2. Abschnitt:
-Tätigkeiten des «Conseil International du Sport Militaire» (CISM)
+2. Abschnitt: Conseil International du Sport Militaire11
 Art. 7
 
 CISM-Tätigkeiten
 
-1 Die Schweiz nimmt als Mitglied des CISM an dessen Wettkämpfen teil.
+1 Die
+
+Schweiz nimmt als Mitglied des Conseil International du Sport Militaire
+(CISM) an dessen Wettkämpfen teil.12
+
 2 Zur
 
 Vorbereitung auf CISM-Wettkämpfe können Trainingskurse durchgeführt
 werden.
 
-3 Die Gruppe Verteidigung bezeichnet den Delegationschef und wählt die schweizerischen Delegierten sowie die Vertreterinnen und Vertreter in den verschiedenen
-Komitees und Kommissionen.
-
-2
-3
+8
+9
+10
+11
+12
 
 2
 
 Fassung gemäss Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2667).
-Eingefügt durch Ziff. I der V vom 4. Juni 2010, in Kraft seit 1. Juli 2010 (AS 2010 2667).
+Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+Eingefügt durch Ziff. I der V vom 4. Juni 2010 (AS 2010 2667). Aufgehoben durch Ziff. I
+der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013 (AS 2013 2761).
+Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
 
 Ausserdienstliche Tätigkeit der Truppe
 
 512.38
 
-4 Die Teilnahme an CISM-Tätigkeiten ist besoldet und wird als Ausbildungsdienst
+3 Die Gruppe Verteidigung bezeichnet den Delegationschef und wählt die schweizerischen Delegierten sowie die Vertreterinnen und Vertreter in den verschiedenen
+Komitees und Kommissionen.
+4 …13
 
-der Formationen an die Ausbildungsdienstpflicht angerechnet, wenn die Diensttage
-auf Grund eines militärischen Aufgebots bestanden werden.
 Art. 8
 
 Durchführung von CISM-Wettkämpfen in der Schweiz
@@ -174,7 +173,7 @@ Patrouille des Glaciers (PDG);
 
 b.
 
-Swiss Raid Commando (SRC);
+…14
 
 c.
 
@@ -193,13 +192,40 @@ Art. 11
 
 Teilnahme
 
-1 Die Teilnahme ist unbesoldet und wird nicht an die Ausbildungsdienstpflicht ange-
+1 Die internationalen militärsportlichen Grossanlässe stehen allen Angehörigen der
 
-rechnet. Davon ausgenommen sind Angehörige der Armee, die während eines Ausbildungsdienstes an einem Wettkampf teilnehmen.
+Armee offen.15
 2 Die Organisatoren können Gästekategorien für Angehörige ausländischer Armeen,
 
 ehemalige Angehörige der Armee, Grenzwachtkorps und Polizeikorps bilden.
+3 Für die einzelnen Teilnehmergruppen können bei der Ausschreibung Kontingente
+
+bestimmt werden.16
+4 Die Teilnahme ist längstens bis zur Vollendung des 65. Altersjahres möglich.17
+
+13
+14
+15
+16
+17
+
+Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013
+(AS 2013 2761).
+Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013
+(AS 2013 2761).
+Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+
+3
+
+512.38
 Art. 12
+
+Ausbildung
 
 Organisationskosten
 
@@ -218,16 +244,7 @@ Teilnahme an Meisterschaften ausländischer Armeen
 1 Die Gruppe Verteidigung entscheidet im Rahmen der bewilligten Kredite über die
 
 Teilnahme von Delegationen der Armee an Meisterschaften ausländischer Armeen.
-
-3
-
-512.38
-
-Ausbildung
-
-2 Die bewilligte Teilnahme an Meisterschaften ausländischer Armeen ist besoldet
-
-und wird nicht an die Ausbildungsdienstpflicht angerechnet.
+2 …18
 
 4. Abschnitt: Freiwillige Militärsportkurse
 Art. 15
@@ -245,19 +262,37 @@ theoretischer Form zu erfolgen.
 
 Art. 16
 
-Kursteilnehmer
+Kursteilnehmerinnen und Kursteilnehmer19
 
 1 Die Militärsportkurse stehen allen Angehörigen der Armee offen.
 2 Wenn freie Plätze zur Verfügung stehen, können auch ehemalige Angehörige der
 
-Armee gegen Kostenbeteiligung teilnehmen.
-3 Die Teilnahme ist besoldet; sie wird jedoch nur Teilnehmerinnen und Teilnehmern,
-
-die als Klassenlehrerinnen oder Klassenlehrer tätig sind oder im Kursstab eine
-Kaderfunktion ausüben, an die Ausbildungsdienstpflicht angerechnet.
+Armee, die das 65. Altersjahr noch nicht vollendet haben, gegen Kostenbeteiligung
+teilnehmen.20
+3 …21
 4 Pro Jahr dürfen ein Sommer- und ein Wintermilitärsportkurs, höchstens jedoch
 
 zwei freiwillige Kurse nach den Artikeln 15 und 17 besucht werden.
+
+18
+19
+20
+21
+
+4
+
+Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013
+(AS 2013 2761).
+Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013
+(AS 2013 2761).
+
+Ausserdienstliche Tätigkeit der Truppe
+
+512.38
 
 5. Abschnitt: Freiwillige Gebirgskurse
 Art. 17
@@ -281,18 +316,9 @@ Teilnahme
 militärische Ausbildung verfügen.
 2 Wenn freie Plätze zur Verfügung stehen, können auch ehemalige Angehörige der
 
-Armee gegen Kostenbeteiligung teilnehmen.
-
-4
-
-Ausserdienstliche Tätigkeit der Truppe
-
-512.38
-
-3 Die Teilnahme ist besoldet; sie wird jedoch nur Teilnehmerinnen und Teilnehmern,
-
-die als Klassenlehrerinnen oder Klassenlehrer tätig sind oder im Kursstab eine
-Kaderfunktion ausüben, an die Ausbildungsdienstpflicht angerechnet.
+Armee, die das 65. Altersjahr noch nicht vollendet haben, gegen Kostenbeteiligung
+teilnehmen.22
+3 …23
 4 Pro Jahr dürfen ein Sommer- und ein Wintergebirgskurs, höchstens jedoch zwei
 
 freiwillige Kurse nach den Artikeln 15 und 17 besucht werden.
@@ -304,16 +330,33 @@ Durchführung
 
 Im Rahmen von kantonalen Schützenfesten können Militärwettkämpfe durchgeführt
 werden.
-Art. 20
+Art. 2024
 
 Teilnahme
 
-Die Teilnahme ist unbesoldet und wird nicht an die Ausbildungsdienstpflicht angerechnet.
+Die Teilnahme ist längstens bis zur Vollendung des 65. Altersjahres möglich.
 Art. 21
 
 Beitrag des Bundes
 
 Der Bund richtet im Rahmen der bewilligten Kredite pro teilnehmenden Angehörigen der Armee zehn Franken an die Kosten der Verpflegung aus.
+
+22
+23
+24
+
+Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013
+(AS 2013 2761).
+Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+
+5
+
+512.38
+
+Ausbildung
 
 7. Abschnitt:
 Personal für die Organisation der Kurse und Wettkämpfe
@@ -326,9 +369,12 @@ des Dienstpersonals
 
 Dienstpersonal Angehörige der Armee einzusetzen. Diese können den Dienst auch
 freiwillig leisten.
-2 Ehemalige Angehörige der Armee können nach Bedarf als freiwillige Funktionä-
+2 Ehemalige
 
-rinnen oder Funktionäre sowie als Dienstpersonal beigezogen werden.
+Angehörige der Armee können längstens bis zur Vollendung des
+65. Altersjahres nach Bedarf als freiwillige Funktionärinnen oder Funktionäre sowie
+als Dienstpersonal beigezogen werden.25
+
 Art. 23
 
 Rahmenbedingungen für Funktionärinnen und Funktionäre
@@ -343,14 +389,53 @@ verrechnet werden.
 
 eingesetzt, so sind die betreffenden Angehörigen der Armee von der truppeneigenen
 Küche zu verpflegen.
-5
+
+8. Abschnitt: Sold, Anrechnung, Material und Versicherung26
+Art. 23a27
+
+Sold und Anrechnung
+
+1 Angehörige der Armee, die im Rahmen eines Grundausbildungsdienstes oder eines
+
+Fortbildungsdienstes der Truppe an Tätigkeiten nach diesem Kapitel teilnehmen,
+erhalten für die entsprechenden Tage Sold.
+2 Die übrigen Angehörigen der Armee erhalten für jährlich insgesamt höchstens
+
+zehn Tage der Teilnahme an Tätigkeiten nach diesem Kapitel Sold. Die Teilnahme
+am Armeewettkampf im Schiessen und an Militärwettkämpfen an kantonalen Schützenfesten wird nicht besoldet.
+3 Angehörigen
+
+der Armee, die ihre Ausbildungsdienstpflicht noch nicht erfüllt
+haben, werden die besoldeten Tage an die Ausbildungsdienstpflicht angerechnet,
+soweit sie diese nicht im Rahmen von freiwilligen Diensten leisten.
+
+4 Keinen Anspruch auf Sold haben:
+25
+26
+27
+
+6
+
+Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+Fassung gemäss Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+
+Ausserdienstliche Tätigkeit der Truppe
+
+a.
+
+ehemalige Angehörige der Armee;
+
+b.
+
+übrige Teilnehmerinnen und Teilnehmer.
+
+Art. 24
 
 512.38
-
-Ausbildung
-
-8. Abschnitt: Armeematerial, Militär- und Unfallversicherung
-Art. 24
 
 Armeematerial
 
@@ -377,7 +462,7 @@ Militärversicherung
 
 Wer als Angehöriger der Armee oder als ehemaliger Angehöriger der Armee an den
 ausserdienstlichen Tätigkeiten nach dieser Verordnung teilnimmt oder mitwirkt, ist
-im Rahmen des Bundesgesetzes vom 19. Juni 19924 über die Militärversicherung
+im Rahmen des Bundesgesetzes vom 19. Juni 199228 über die Militärversicherung
 versichert.
 Art. 27
 
@@ -387,34 +472,103 @@ Die Gruppe Verteidigung schliesst im Einvernehmen mit der Eidgenössischen
 Finanzverwaltung eine Unfallversicherung ab für nicht militärversicherte Personen,
 die an ausserdienstlichen Tätigkeiten nach dieser Verordnung teilnehmen dürfen.
 
+2a. Kapitel:29 Spitzensport im Militärdienst
+Art. 27a
+
+Selektion
+
+1 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport
+
+legt die sportlichen Kriterien für die Selektion als Sportsoldat oder CISM-Soldat
+fest. Es konsultiert dazu vorgängig den Dachverband des Schweizer Sports und die
+jeweiligen nationalen Sportverbände.
+2 Die Gruppe Verteidigung entscheidet auf Antrag der jeweiligen nationalen Sport-
+
+verbände über die Selektion der Sportsoldaten und der CISM-Soldaten.
+
+28
+29
+
+SR 833.1
+Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+
+7
+
+512.38
+
+Ausbildung
+
+Art. 27b
+
+Militärdienste
+
+1 Sportsoldaten können die Spitzensport-Rekrutenschule absolvieren.
+2 Sportsoldaten und CISM-Soldaten können jährlich:
+
+a.
+
+höchstens 30 Tage besoldeten Militärdienst im Rahmen von Fortbildungsdiensten der Truppe mit Anrechnung an die Ausbildungsdienstpflicht für den
+Spitzensport nutzen;
+
+b.
+
+zusätzlich höchstens 100 Tage besoldeten Militärdienst ohne Anrechnung an
+die Ausbildungsdienstpflicht leisten.
+
+3 Auf Sportsoldaten und CISM-Soldaten, die als Zeitmilitär angestellt sind, sind die
+
+Absätze 1 und 2 nicht anwendbar.
+4 Angehörige
+
+der Armee, die als Trainerinnen und Trainer, Betreuerinnen und
+Betreuer oder Funktionärinnen und Funktionäre für Sportsoldaten oder CISMSoldaten eingesetzt werden, können nach Erfüllung der Ausbildungsdienstpflicht
+längstens bis zum Ende des Jahres, in dem sie das 65. Altersjahr vollenden, jährlich
+höchstens 100 Tage besoldeten Militärdienst leisten.
+Art. 27c
+
+Training und Wettkämpfe
+
+Im Rahmen der Militärdienste nach Artikel 27b oder der Anstellung als Zeitmilitär
+können:
+a.
+
+Sportsoldaten die Vorbereitungstage für internationale Wettkämpfe (wie
+Olympische Spiele, Welt- und Europameisterschaften) sowie die Wettkämpfe absolvieren;
+
+b.
+
+CISM-Soldaten Trainingskurse für CISM-Wettkämpfe sowie die CISMWettkämpfe absolvieren.
+
 3. Kapitel: Schlussbestimmungen
-Art. 285
+Art. 2830
 Art. 29
 
 Vollzug
 
-Die Gruppe Verteidigung vollzieht diese Verordnung und erlässt die nötigen Weisungen. Sie legt insbesondere die Einzelheiten fest über:
+1 Die Gruppe Verteidigung vollzieht diese Verordnung und erlässt die nötigen Wei-
+
+sungen. Sie legt insbesondere die Einzelheiten fest über:
+
+30
+
+8
+
 a.
 
-4
-5
-
-6
-
 die Trainingskurs- und Wettkampftätigkeit von Kadern sowie Wettkämpferinnen und Wettkämpfern in den verschiedenen Disziplinen des CISM;
-
-SR 833.1
-Aufgehoben durch Ziff. II 38 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan.
-2007 (AS 2006 4705).
-
-Ausserdienstliche Tätigkeit der Truppe
-
-512.38
 
 b.
 
 die Einladung von ausländischen Armeedelegationen und die Abrechnung
 der anrechenbaren Kosten;
+
+Aufgehoben durch Ziff. II 38 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit
+1. Jan. 2007 (AS 2006 4705).
+
+Ausserdienstliche Tätigkeit der Truppe
+
+512.38
 
 c.
 
@@ -428,14 +582,28 @@ Schützenfesten;
 
 e.
 
-die Maximaldauer der Dienstleistungen von Personal für die Organisation
-der Kurse und Wettkämpfe.
+…31
 
+2 Sie bezeichnet eine zentrale Stelle, die verantwortlich ist für:
+
+a.
+
+die Steuerung des Bedarfs an ausserdienstlichen Kurs- und Wettkampftätigkeiten der Truppe;
+
+b.
+
+die Einhaltung der Vorschriften über die Besoldung und die Anrechnung an
+die Ausbildungsdienstpflicht von ausserdienstlichen Kurs- und Wettkampftätigkeiten der Truppe.32
+
+3 Sie erstattet dem Chef der Armee jährlich Bericht über die ausserdienstlichen
+
+Kurs- und Wettkampftätigkeiten der Truppe und beurteilt darin deren weiteren
+Bedarf und Nutzen für die Armee.33
 Art. 30
 
 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 28. Februar 19966 über die ausserdienstliche Tätigkeit der
+Die Verordnung vom 28. Februar 199634 über die ausserdienstliche Tätigkeit der
 Truppe wird aufgehoben.
 Art. 31
 
@@ -443,14 +611,23 @@ Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 2004 in Kraft.
 
-6
+31
+32
+33
+34
 
+Aufgehoben durch Ziff. I der V vom 21. Aug. 2013, mit Wirkung seit 1. Okt. 2013
+(AS 2013 2761).
+Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
+Eingefügt durch Ziff. I der V vom 21. Aug. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 2761).
 [AS 1996 1026, 1999 1295]
 
-7
+9
 
 512.38
 
-8
+10
 
 Ausbildung
