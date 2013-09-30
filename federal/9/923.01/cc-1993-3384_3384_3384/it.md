@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Ordinanza del 24 novembre 1993 concernente la legge federale sulla pesca (OLFP)"
 short: "OLFP"
 lang: "it"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20110601/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20110601-it-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20131001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordinanza
 concernente la legge federale sulla pesca
 (OLFP)
-del 24 novembre 1993 (Stato 1° giugno 2011)
+del 24 novembre 1993 (Stato 1° ottobre 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 4 capoversi 1 e 2, 5 capoverso 1, 6 capoverso 3 e 21 capoverso 1
@@ -82,6 +82,8 @@ Nuovo testo giusta il n. I dell’O dell’8 nov. 2000, in vigore dal 1° gen. 2
 923.01
 
 Pesca
+
+Settimane
 
 Alborella (Alburnus arborella)
 Gamberi indigeni (Reptantia)
@@ -463,8 +465,8 @@ Procedura
 
 1 L’autorizzazione di importare e conseguentemente di immettere specie, razze e
 
-varietà di pesci e di gamberi d’altri Paesi o d’altre regioni è retta dall’articolo 12
-dell’ordinanza del 18 aprile 200733 sulla conservazione delle specie.34
+varietà di pesci e di gamberi d’altri Paesi è retta dall’articolo 20 dell’ordinanza del
+4 settembre 201333 sulla circolazione delle specie di fauna e di flora protette.34
 2 Un’autorizzazione dell’Ufficio federale dell’ambiente35 (Ufficio federale) è neces-
 
 saria per l’immissione di specie, razze e varietà di pesci e di gamberi d’altri Paesi o
@@ -515,9 +517,9 @@ b.
 
 l’esercizio degli impianti, qualora incida sui biotopi della fauna acquatica;
 
-RS 453
-Nuovo testo giusta il n. 18 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, in vigore dal 1° ott. 2008 (RU 2008 4377).
+RS 453.0
+Nuovo testo giusta il n. II 6 dell’all. all’O del 4 set. 2013 sulla circolazione delle specie di
+fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
 La designazione dell’unità amministrativa è stata adattata in applicazione
 dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
 Introdotta dal n. 18 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
@@ -891,6 +893,7 @@ in tal ambito anche la presente ordinanza. La collaborazione dell’Ufficio fede
 dei Cantoni è retta dall’articolo 21 capoverso 4 della legge; sono salve le disposizioni legali sull’obbligo di tutela del segreto.
 
 51
+
 52
 
 53
@@ -898,9 +901,10 @@ dei Cantoni è retta dall’articolo 21 capoverso 4 della legge; sono salve le d
 12
 
 Abrogato dal n. II 22 dell’O del 2 feb. 2000 relativa alla legge federale sul coordinamento
-e la semplificazione delle procedure d’approvazione dei piani (RU 2000 703).
-Introdotto dal n. II 22 dell’O del 2 feb. 2000 relativa alla legge federale sul
-coordinamento e la semplificazione delle procedure d’approvazione dei piani
+e la semplificazione delle procedure d’approvazione dei piani, con effetto dal 1° mar.
+2000 (RU 2000 703).
+Introdotto dal n. II 22 dell’O del 2 feb. 2000 relativa alla legge federale sulcoordinamento
+e la semplificazione delle procedure d’approvazione dei piani, in vigore dal 1° mar. 2000
 (RU 2000 703).
 Introdotta dal n. 3 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 2011
 (RU 2011 1955).
@@ -991,6 +995,22 @@ Art. 1964
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 1994.
+
+62
+63
+64
+
+14
+
+[RU 1977 1974, 1980 1010]
+Abrogato dal n. 18 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
+nell’ambiente, con effetto dal 1° ott. 2008 (RU 2008 4377).
+Originario art. 14.
+
+923.01
+
+Ordinanza
+
 Allegato 165
 (art. 2a, 5, 5b, 6–8)
 
@@ -1000,8 +1020,8 @@ Nome italiano/locale
 Nome scientifico
 
 Acipenseridae:
-Acipenser sturio
 Storione comune
+Acipenser sturio
 Anguillidae:
 Anguilla
 Anguilla anguilla
@@ -1009,10 +1029,10 @@ Blenniidae:
 Salaria fluviatilis
 Cagnetta
 Clupeidae:
-Alosa agone
 Agone
-Alosa
+Alosa agone
 Alosa alosa
+Alosa
 Cheppia
 Alosa fallax
 Cobitidae:
@@ -1038,23 +1058,19 @@ Barbo
 Blicca
 Naso
 Savetta
-62
-63
-64
+Carpa
+Gobione
+Alburno di Heckel
+Leucisco
+Naso occidentale
+Sanguinerola italiana
+Sanguinerola
+Rodeo amaro
+Triotto
+Pigo
+Leucisco rosso
+Scardola
 65
-
-14
-
-Abramis brama
-Alburnoides bipunctatus
-Alburnus alburnus
-Alburnus arborella
-Barbus barbus
-Barbus caninus
-Barbus plebejus
-Blicca bjoerkna
-Chondrostoma nasus
-Chondrostoma soetta
 
 Bacini imbriferi naturalia
 
@@ -1092,66 +1108,41 @@ Specifico dei laghi
 
 Reno, Rodano, Doubs, Ticino, 4
 Inn
+
+Abramis brama
 Reno, Rodano, Doubs
+NM
+Alburnoides bipunctatus
 Reno, Rodano, Doubs, Inn
-Reno, Rodano, Doubs
-Ticino
-Reno, Rodano, Doubs
-Ticino
-Ticino
-Reno
-Reno
-Ticino
-
-NM
 3, E
+Alburnus alburnus
+Reno, Rodano, Doubs
 NM
+Alburnus arborella
+Ticino
 2, E
+Barbus barbus
+Reno, Rodano, Doubs
 4
+Barbus caninus
+Ticino
 3
+Barbus plebejus
+Ticino
 3, E
+Blicca bjoerkna
+Reno
 4
+Chondrostoma nasus
+Reno
 1, E
+Chondrostoma soetta
+Ticino
 1, E
-
-[RU 1977 1974, 1980 1010]
-Abrogato dal n. 18 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
-nell’ambiente, con effetto dal 1° ott. 2008 (RU 2008 4377).
-Originario art. 14.
-Nuovo testo giusta il n. 3 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 2011
-(RU 2011 1955).
-
-923.01
-
-Ordinanza
-
-Nome italiano/locale
-
-Nome scientifico
-
-Carpa
-Gobione
-Alburno di Heckel
-Leucisco
-Naso occidentale
-Sanguinerola italiana
-Sanguinerola
-Rodeo amaro
-Triotto
-Pigo
-Leucisco rosso
-Scardola
-Scardola italiana
-Cavedano
-Cavedano italiano
-Strigione
-Vairone
-Tinca
-
 Cyprinus carpio
 Reno, Rodano, Doubs, Ticino 3
-Reno, Rodano, Doubs, Ticino NM
 Gobio gobio
+Reno, Rodano, Doubs, Ticino NM
 Leucaspius delineatus
 Reno
 4, E
@@ -1177,24 +1168,48 @@ Ticino
 Rutilus rutilus
 Reno, Rodano, Doubs
 NM
+NM
 Scardinius erythrophthalmus Reno, Rodano, Doubs, Inn
-NM
+
+Nuovo testo giusta il n. 3 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 2011
+(RU 2011 1955).
+
+15
+
+923.01
+
+Pesca
+
+Nome italiano/locale
+
+Nome scientifico
+
+Bacini imbriferi naturalia
+
+Scardola italiana
+Cavedano
+Cavedano italiano
+Strigione
+Vairone
+Tinca
+
 Scardinius hesperidicus
-Ticino
-DI
-Reno, Rodano, Doubs
-NM
 Squalius cephalus
 Squalius squalus
+Telestes muticellus
+Telestes souffia
+Tinca tinca
+
 Ticino
 DI
-Telestes muticellus
+Reno, Rodano, Doubs
+NM
+Ticino
+DI
 Ticino
 3, E
 Reno, Rodano, Doubs
 3, E
-Telestes souffia
-Tinca tinca
 Reno, Rodano, Doubs, Ticino, NM
 Inn
 
@@ -1269,21 +1284,6 @@ Trota adriatica
 Salmo trutta cenerinus
 Trota di ruscello
 Salmo trutta fario
-Trota di lago
-Trota marmorata
-Truite zébrée
-Trota di mare
-Salmerino jaunet
-Tiefseesaibling
-
-Salmo trutta lacustris
-Salmo trutta marmoratus
-Salmo trutta rhodanensis
-Salmo trutta trutta
-Salvelinus neocomensis
-Salvelinus profundus
-
-Bacini imbriferi naturalia
 
 Alto Reno
 Reno, Doubs
@@ -1317,17 +1317,19 @@ Lago di Neuchâtel
 Lago di Costanza
 DI
 
-15
+Trota di lago
+Trota marmorata
+Truite zébrée
+Trota di mare
+Salmerino jaunet
+Tiefseesaibling
 
-923.01
-
-Pesca
-
-Nome italiano/locale
-
-Nome scientifico
-
-Bacini imbriferi naturalia
+Salmo trutta lacustris
+Salmo trutta marmoratus
+Salmo trutta rhodanensis
+Salmo trutta trutta
+Salvelinus neocomensis
+Salvelinus profundus
 
 Salmerino alpino
 Temolo
@@ -1356,23 +1358,35 @@ Reno, Rodano, Doubs, Inn
 
 3, E
 
-Austropotamobius pallipes
-
-Reno, Rodano, Doubs, Ticino 2, E
-
 Astacidae:
 Gambero europeo o
 gambero dai piedi
 rossi
+
+16
+
+923.01
+
+Ordinanza
+
+Nome italiano/locale
+
+Nome scientifico
+
+Bacini imbriferi naturalia
+
 Gambero di fiume o
 gambero dai piedi
 bianchi
 Gambero di torrente
+
+Austropotamobius pallipes
+
+Reno, Rodano, Doubs, Ticino 2, E
+
 a
 
 b
-
-16
 
 Austropotamobius torrentium Reno
 
@@ -1389,9 +1403,11 @@ Gradi di protezione: 0 = estinto, 1 = minacciato di estinzione, 2 = fortemente m
 3 = minacciato, 4 = potenzialmente minacciato, NM = non minacciato, DI = dati insufficienti, E = protetto a livello europeo secondo la Convenzione di Berna, S = fortemente
 protetto a livello europeo secondo la Convenzione di Berna.
 
+17
+
 923.01
 
-Ordinanza
+Pesca
 
 Allegato 266
 (art. 7 e 8)
@@ -1447,6 +1463,8 @@ Cyprinus carpio
 
 66
 
+18
+
 Carassius carassius
 Carassius auratus
 Carassius gibelio
@@ -1459,11 +1477,9 @@ artificiali
 Nuovo testo giusta il n. 3 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 2011
 (RU 2011 1955).
 
-17
-
 923.01
 
-Pesca
+Ordinanza
 
 Allegato 367
 (art. 7, 8 e 9a)
@@ -1499,14 +1515,15 @@ Reptantia senza Astacus astacus, Austropotamobius pallipes e Austropotamobius to
 
 67
 
-18
-
 Nuovo testo giusta il n. 3 dell’all. all’O del 4 mag. 2011, in vigore dal 1° giu. 2011
 (RU 2011 1955).
 
-Ordinanza
+19
 
 923.01
+
+Pesca
+
 Allegato 468
 (art. 9b)
 
@@ -1534,6 +1551,8 @@ zione definitiva contenente:
 
 68
 
+20
+
 a.
 
 un elenco delle centrali idroelettriche i cui detentori sono tenuti ad adottare
@@ -1557,13 +1576,4 @@ nello stesso bacino imbrifero causano un pregiudizio sensibile e se non è ancor
 
 Abrogato dal n. 18 dell’all. 5 all’O del 10 set. 2008 sull’emissione deliberata
 nell’ambiente (RU 2008 4377). Nuovo testo giusta il n. 3 dell’all. all’O del 4 mag. 2011,
-in vigore dal
-1° giu. 2011 (RU 2011 1955).
-
-19
-
-923.01
-
-20
-
-Pesca
+in vigore dal 1° giu. 2011 (RU 2011 1955).

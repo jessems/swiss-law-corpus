@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Ordonnance du 24 novembre 1993 relative à la loi fédérale sur la pêche (OLFP)"
 short: "OLFP"
 lang: "fr"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20110601/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20110601-fr-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20131001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Ordonnance
 relative à la loi fédérale sur la pêche
 (OLFP1)
-du 24 novembre 1993 (Etat le 1er juin 2011)
+du 24 novembre 1993 (Etat le 1er octobre 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 4, al. 1 et 2, 5, al. 1, 6, al. 3, et 21, al. 1, de la loi fédérale du 21 juin 1991
@@ -93,7 +93,7 @@ semaines
 
 10
 4
-40. 11
+40 .11
 
 2 Les cantons déterminent le début et la fin de chacune de ces périodes de manière à
 
@@ -132,7 +132,7 @@ cm
 28
 12
 9
-9. 12
+9 .12
 
 2 Les poissons sont mesurés du bout du museau à l’extrémité de la nageoire caudale
 
@@ -481,10 +481,11 @@ Art. 9
 
 Procédure
 
-1 L’autorisation pour l’importation et la première introduction d’espèces, de races et
+1 L’autorisation d’importer et d’introduire pour la première fois dans les eaux suisses
 
-de variétés de poissons et d’écrevisses étrangers au pays ou à la région est régie par
-l’art. 12 de l’ordonnance du 18 avril 2007 sur la conservation des espèces34.35
+des espèces, des races ou des variétés de poissons ou d’écrevisses étrangères au pays
+est régie par l’art. 20 de l’ordonnance du 4 septembre 2013 sur la circulation des
+espèces de faune et de flore protégées34.35
 2 Une
 
 autorisation de l’Office fédéral de l’environnement36 (Office fédéral) est
@@ -502,7 +503,6 @@ Art. 9a
 
 pays énumérés à l’annexe 3 qui sont parvenus dans les eaux ne se propagent pas;
 dans la mesure du possible, ils les retirent.
-2 L’Office fédéral coordonne ces mesures si nécessaire.
 
 33
 34
@@ -512,9 +512,9 @@ dans la mesure du possible, ils les retirent.
 
 Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
-RS 453
-Nouvelle teneur selon le ch. 18 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
-dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
+RS 453.0
+Nouvelle teneur selon le ch. II 6 de l’O du 4 sept. 2013 sur la circulation des espèces de
+faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Introduite par le ch. 18 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination dans
@@ -525,6 +525,8 @@ l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 923.01
 
 Pêche
+
+2 L’Office fédéral coordonne ces mesures si nécessaire.
 
 Section 2b38
 Mesures de protection des biotopes dans le cas d’installations existantes
@@ -579,22 +581,22 @@ vérifie si le projet respecte les exigences de l’appendice 1.7, ch. 2, OEne.
 ordre de l’autorité, les détenteurs de centrales hydroélectriques vérifient
 l’efficacité des mesures prises.
 
-4 Les cantons veillent à ce que les mesures en vertu de l’art. 10 de la loi soient
-
-réalisées jusqu’au 31 décembre 2030.
-
 38
 39
 
 8
 
-Introduite par le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
-1er juin 2011 (RO 2011 1955).
+Introduite par le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le 1er juin 2011
+(RO 2011 1955).
 RS 730.01
 
 923.01
 
 Ordonnance
+
+4 Les cantons veillent à ce que les mesures en vertu de l’art. 10 de la loi soient
+
+réalisées jusqu’au 31 décembre 2030.
 
 Section 3
 Collecte de données et encouragement de la pêche
@@ -818,13 +820,13 @@ Ac. du 2 nov. 1977 entre la Confédération suisse et le Pays de Bade-Wurtemberg
 sur la pêche dans le lac Inférieur de Constance et le Rhin lacustre (RS 0.923.411).
 Nouvelle teneur selon le ch. I de l’O du 30 août 2006, en vigueur depuis le 1er janv. 2007
 (RO 2006 3951).
-Précédemment «Rhin supérieur».
-Conv. du 18 mai 1887 entre la Suisse, le Grand-Duché de Bade et l’Alsace-Lorraine
-arrêtant des dispositions uniformes sur la pêche dans le Rhin et ses affluents, y compris le
-lac de Constance (RS 0.923.412); Conv. du 1er novembre 1957 entre la Suisse et le pays
-de Bade-Wurtemberg sur la pêche dans les retenues du Rhin près de l’usine de Rheinau
-(RS 0.923.413); Conv. du 30 juin 1885 entre la Suisse, l’Allemagne et les Pays-Bas pour
-régulariser la pêche du saumon dans le bassin du Rhin (RS 0.923.414).
+Précédemment «Rhin supérieur». Conv. du 18 mai 1887 entre la Suisse, le Grand-Duché
+de Bade et l’Alsace-Lorraine arrêtant des dispositions uniformes sur la pêche dans le Rhin
+et ses affluents, y compris le lac de Constance (RS 0.923.412); Conv. du 1er novembre
+1957 entre la Suisse et le pays de Bade-Wurtemberg sur la pêche dans les retenues du
+Rhin près de l’usine de Rheinau (RS 0.923.413); Conv. du 30 juin 1885 entre la Suisse,
+l’Allemagne et les Pays-Bas pour régulariser la pêche du saumon dans le bassin du Rhin
+(RS 0.923.414).
 
 11
 
@@ -938,17 +940,20 @@ pêche.
 tation minimaux pour les géodonnées de base visées par la présente ordonnance,
 lorsqu’il est désigné comme service spécialisé de la Confédération dans l’annexe 1
 de l’ordonnance du 21 mai 2008 sur la géoinformation56.57
-
 53
+
 54
+
 55
 56
 57
 
 Abrogé par le ch. II 22 de l’O du 2 fév. 2000 relative à la loi fédérale sur la coordination
-et la simplification des procédures de décision (RO 2000 703).
-Introduite par le ch. II 22 de l’O du 2 fév. 2000 relative à la loi fédérale
-sur la coordination et la simplification des procédures de décision (RO 2000 703).
+et la simplification des procédures de décision, avec effet au 1er mars 2000
+(RO 2000 703).
+Introduite par le ch. II 22 de l’O du 2 fév. 2000 relative à la loi fédérale sur la
+coordination et la simplification des procédures de décision, en vigueur depuis le 1er mars
+2000 (RO 2000 703).
 Introduit par le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
 1er juin 2011 (RO 2011 1955).
 RS 510.620
@@ -1083,7 +1088,8 @@ Sanguinerola italiana
 Vairon
 Bouvière
 Triotto
-
+Pigo
+Gardon
 67
 
 Dénomination scientifique
@@ -1168,6 +1174,8 @@ Phoxinus lumaireul
 Phoxinus phoxinus
 Rhodeus amarus
 Rutilus aula
+Rutilus pigus
+Rutilus rutilus
 
 Rhin, Rhône, Doubs
 Rhin, Rhône, Doubs, Inn
@@ -1205,11 +1213,15 @@ Tessin
 Rhin, Rhône, Doubs, Inn
 Rhin
 Tessin
+Tessin
+Rhin, Rhône, Doubs
 
 DI
 NM
 2, E
 3
+3, E
+NM
 
 Nouvelle teneur selon le ch. 3 de l’annexe à l’O du 4 mai 2011, en vigueur depuis le
 1er juin 2011 (RO 2011 1955).
@@ -1229,8 +1241,6 @@ Bassins versants naturelsa
 Statut de
 menaceb
 
-Pigo
-Gardon
 Rotengle
 Scardola italiana
 Chevaine
@@ -1239,8 +1249,6 @@ Strigione
 Blageon
 Tanche
 
-Rutilus pigus
-Rutilus rutilus
 Scardinius erythrophthalmus
 Scardinius hesperidicus
 Squalius cephalus
@@ -1249,8 +1257,6 @@ Telestes muticellus
 Telestes souffia
 Tinca tinca
 
-Tessin
-Rhin, Rhône, Doubs
 Rhin, Rhône, Doubs, Inn
 Tessin
 Rhin, Rhône, Doubs
@@ -1260,8 +1266,6 @@ Rhin, Rhône, Doubs
 Rhin, Rhône, Doubs, Tessin,
 Inn
 
-3, E
-NM
 NM
 DI
 NM
@@ -1400,46 +1404,10 @@ Silure glâne
 
 Silurus glanis
 
-16
-
 Haut-Rhin, Aar, lacs au pied
 du Jura, Lac de Constance
 
-1, S
-
-2
-1
-DI
-0
-0
-DI
-3
-3, E
 4, E
-
-923.01
-
-Ordonnance
-
-Nom vernaculaire /local
-
-Astacidae:
-Ecrevisse à
-pattes rouges
-Ecrevisse à
-pattes blanches
-Ecrevisse
-des torrents
-a
-
-b
-
-Dénomination scientifique
-
-Bassins versants naturelsa
-
-Statut de
-menaceb
 
 Astacus astacus
 
@@ -1453,7 +1421,46 @@ Rhin, Rhône, Doubs, Tessin
 
 2, E
 
+Astacidae:
+Ecrevisse à
+pattes rouges
+Ecrevisse à
+pattes blanches
+
+16
+
+1, S
+
+2
+1
+DI
+0
+0
+DI
+3
+3, E
+
+923.01
+
+Ordonnance
+
+Nom vernaculaire /local
+
+Dénomination scientifique
+
+Ecrevisse
+des torrents
+
 Austropotamobius torrentium Rhin
+
+a
+
+b
+
+Bassins versants naturelsa
+
+Statut de
+menaceb
 
 2, E
 

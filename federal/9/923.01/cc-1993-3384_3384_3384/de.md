@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384"
 title: "Verordnung vom 24. November 1993 zum Bundesgesetz über die Fischerei (VBGF)"
 short: "VBGF"
 lang: "de"
-version: "2011-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20110601/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20110601-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/3384_3384_3384/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1993-3384_3384_3384-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ format: "pdf"
 Verordnung
 zum Bundesgesetz über die Fischerei
 (VBGF)
-vom 24. November 1993 (Stand am 1. Juni 2011)
+vom 24. November 1993 (Stand am 1. Oktober 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 4 Absätze 1 und 2, 5 Absatz 1, 6 Absatz 3 und 21 Absatz 1
@@ -214,9 +214,9 @@ Fassung des zweiten Satzes gemäss Anhang 6 Ziff. II 4 der Tierschutzverordnung 
 April 2008, in Kraft seit 1. Jan. 2009 (AS 2008 2985).
 Eingefügt durch Ziff. I der V vom 8. Nov. 2000 (AS 2001 93). Fassung gemäss Ziff. I der
 V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2009 (AS 2006 3951).
-Eingefügt durch Ziff. I der V vom 8. Nov. 2000 (AS 2001 93). Fassung gemäss Anhang 6
-Ziff. II 4 der Tierschutzverordnung vom 23. April 2008, in Kraft seit 1. Jan. 2009 (AS
-2008 2985).
+Eingefügt durch Ziff. I der V vom 8. Nov. 2000 (AS 2001 93). Fassung gemäss
+Anhang 6 Ziff. II 4 der Tierschutzverordnung vom 23. April 2008, in Kraft seit
+1. Jan. 2009 (AS 2008 2985).
 SR 455.1
 
 3
@@ -458,10 +458,12 @@ Art. 9
 
 Verfahren
 
-1
+1 Die
 
-Die Bewilligung für das Einführen und nachfolgende Einsetzen landes- oder standortfremder Arten, Rassen und Varietäten von Fischen und Krebsen richtet sich nach
-Artikel 12 der Artenschutzverordnung vom 18. April 200733.34
+Bewilligung für das Einführen und nachfolgende Einsetzen landesfremder
+Arten, Rassen und Varietäten von Fischen und Krebsen richtet sich nach Artikel 20
+der Verordnung vom 4. September 201333 über den Verkehr mit Tieren und Pflanzen
+geschützter Arten.34
 
 2 Eine Bewilligung des Bundesamtes für Umwelt35 (Bundesamt) ist erforderlich für
 
@@ -487,9 +489,9 @@ Anhang 3, die in Gewässer gelangt sind, sich nicht ausbreiten; soweit möglich 
 
 Fassung gemäss Ziff. I der V vom 30. Aug. 2006, in Kraft seit 1. Jan. 2007
 (AS 2006 3951).
-SR 453
-Fassung gemäss Anhang 5 Ziff. 18 der Freisetzungsverordnung vom 10. Sept. 2008,
-in Kraft seit 1. Okt. 2008 (AS 2008 4377).
+SR 453.0
+Fassung gemäss Anhang Ziff. II 6 der V vom 4. Sept. 2013 über den Verkehr mit Tieren
+und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
 Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
 Publikationsverordnung vom 17. Nov. 2004 (SR 170.512.1) angepasst.
 Eingefügt gemäss Anhang 5 Ziff. 18 der Freisetzungsverordnung vom 10. Sept. 2008,
@@ -861,7 +863,8 @@ nach Artikel 14 Absätze 3–5 werden nach den Artikeln 16–19 des Gesetzes gea
 
 12
 
-Aufgehoben durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Aufgehoben durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. März 2000
+(AS 2000 703).
 
 923.01
 
@@ -907,12 +910,14 @@ in ihrem Kanton; dabei informieren sie über die Massnahmen zugunsten der Fische
 und Krebse sowie deren Wirksamkeit.
 
 52
+
 53
 54
 55
 56
 
-Eingefügt durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren (AS 2000 703).
+Eingefügt durch Ziff. II 22 der V vom 2. Febr. 2000 zum Bundesgesetz über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000
+(AS 2000 703).
 Eingefügt durch Anhang Ziff. 3 der V vom 4. Mai 2011, in Kraft seit 1. Juni 2011
 (AS 2011 1955).
 SR 510.620
@@ -1229,8 +1234,8 @@ Gasterosteidae:
 Gasterosteus gymnurus
 Stichling
 Gobiidae:
-Padogobius bonelli
 Ghiozzo
+Padogobius bonelli
 Nemacheilidae:
 Schmerle, Bartgrundel Barbatula barbatula
 Percidae:
@@ -1238,8 +1243,6 @@ Kaulbarsch
 Gymnocephalus cernua
 Flussbarsch, Egli
 Perca fluviatilis
-
-Rhein, Rhone, Ticino
 
 NG
 
@@ -1254,17 +1257,6 @@ Ticino
 Rhein, Rhone, Doubs, Inn
 
 NG
-
-Rhonestreber
-Petromyzontidae:
-Flussneunauge
-Bachneunauge
-Piccola lampreda
-Salmonidae:
-Huchen
-Lachs
-Trota adriatica
-Bachforelle
 
 Zingel asper
 
@@ -1292,11 +1284,36 @@ Salmo salar
 Salmo trutta cenerinus
 Salmo trutta fario
 
+Inn
+Hochrhein
+Ticino
+Rhein, Rhone, Doubs, Ticino,
+Inn
+seespezifisch
+Ticino
+Doubs
+Hochrhein
+Neuenburgersee
+Bodensee
+seespezifisch
+Rhein, Rhone, Doubs, Ticino,
+Inn
+
 0, E
 0, E
 DU
 4
 
+Rhonestreber
+Petromyzontidae:
+Flussneunauge
+Bachneunauge
+Piccola lampreda
+Salmonidae:
+Huchen
+Lachs
+Trota adriatica
+Bachforelle
 Seeforelle
 Trota marmorata
 Truite zébrée
@@ -1315,27 +1332,14 @@ Salvelinus profundus
 Salvelinus umbla
 Thymallus thymallus
 
-Inn
-Hochrhein
-Ticino
-Rhein, Rhone, Doubs, Ticino,
-Inn
-seespezifisch
-Ticino
-Doubs
-Hochrhein
-Neuenburgersee
-Bodensee
-seespezifisch
-Rhein, Rhone, Doubs, Ticino,
-Inn
-
 Siluridae:
 Wels
 
 Silurus glanis
 
 16
+
+Rhein, Rhone, Ticino
 
 Hochrhein, Aare,
 Jurarandseen, Bodensee
