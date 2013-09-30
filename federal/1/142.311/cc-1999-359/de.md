@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1)"
 short: "AsylV 1"
 lang: "de"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20110101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20110101-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 1
 142.311
 
 (Asylverordnung 1, AsylV 1)
-vom 11. August 1999 (Stand am 1. Januar 2011)
+vom 11. August 1999 (Stand am 1. Oktober 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 119 des Asylgesetzes vom 26. Juni 19981 (AsylG2),
@@ -112,11 +112,10 @@ einer anderen Amtssprache mächtig ist;
 b.
 
 dies unter Berücksichtigung der Gesuchseingänge oder der Personalsituation
-vorübergehend für eine effiziente und fristgerechte Gesuchserledigung
-erforderlich ist;
+vorübergehend für eine effiziente und fristgerechte Gesuchserledigung erforderlich ist;
 
-c.9 die asylsuchende Person nach Artikel 29 Absatz 4 AsylG in einer Empfangsstelle direkt angehört und einem Kanton mit einer anderen Amtssprache
-zugewiesen wird.
+c.9 die asylsuchende Person nach Artikel 29 Absatz 4 AsylG in einer Empfangsstelle oder in einem besonderen Zentrum nach Artikel 26 Absatz 1bis AsylG
+direkt angehört und einem Kanton mit einer anderen Amtssprache zugewiesen wird.
 
 5
 6
@@ -134,8 +133,9 @@ Ausdruck gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5577). Die Anpassung wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V vom 8. Mai 2002, in Kraft seit 2. Aug. 2002
 (AS 2002 2046).
-Eingefügt durch Ziff. I der V vom 8. Mai 2002, in Kraft seit 2. Aug. 2002
-(AS 2002 2046).
+Eingefügt durch Ziff. I der V vom 8. Mai 2002 (AS 2002 2046). Fassung gemäss Ziff. I
+der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum 28. Sept. 2015
+(AS 2013 3065).
 
 Asylverordnung 1
 
@@ -184,23 +184,7 @@ den Minderjährigen die Ernennung der Vertrauensperson und sämtliche vormundsch
 5 Personen, die minderjährige asylsuchende Personen anhören, tragen den besonde-
 
 ren Aspekten der Minderjährigkeit Rechnung.
-
-10
-
-11
-
-Fassung gemäss Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im
-Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit
-1. Jan. 2007 (AS 2006 4869).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
-
-3
-
-142.311
 Art. 7a12
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Zugang zu Rechtsberatung und Rechtsvertretung
 (Art. 17 Abs. 4 AsylG)
@@ -208,24 +192,44 @@ Zugang zu Rechtsberatung und Rechtsvertretung
 1 Das BFM orientiert die Asylsuchenden bei Einreichung eines Asylgesuches am
 
 Flughafen und in den Empfangsstellen schriftlich oder in anderer geeigneter Weise
+10
+
+11
+12
+
+Fassung gemäss Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im
+Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit
+1. Jan. 2007 (AS 2006 4869).
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5577).
+Eingefügt durch Ziff. I 1 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV (AS 2006 4739). Fassung gemäss Ziff. I der V vom
+24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5577).
+
+3
+
+142.311
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 in einer ihnen verständlichen Sprache über die Möglichkeit, sich verbeiständen zu
 lassen oder sich an eine Rechtsberatung zu wenden.
-2 Das BFM stellt den Asylsuchenden am Flughafen und in den Empfangsstellen die
+2 Das BFM stellt den Asylsuchenden am Flughafen, in den Empfangsstellen und in
 
-Mittel zur Kontaktaufnahme mit einer Rechtsberatung oder Rechtsvertretung zur
-Verfügung.
-3 Der persönliche Kontakt zwischen der Rechtsvertretung oder Rechtsberatung und
+den besonderen Zentren nach Artikel 26 Absatz 1bis AsylG unverzüglich die Mittel
+zur Kontaktaufnahme mit einer Rechtsberatung oder Rechtsvertretung zur Verfügung.13
+3 Das Departement erlässt in einer Verordnung Bestimmungen über die Ausgestal-
 
-ihrer Mandantin oder ihrem Mandanten ist im Rahmen der Verordnung des EJPD
-vom 24. November 200713 zum Betrieb von Unterkünften des Bundes im Asylbereich zu ermöglichen.
-Art. 7b14
+tung des persönlichen Kontakts zwischen der Rechtsberatung oder Rechtsvertretung
+und ihrer Mandantin oder ihrem Mandanten.14
+Art. 7b15
 
 Gebühren für Dienstleistungen
 (Art. 17a AsylG)
 
 Das BFM erhebt für Dienstleistungen zu Gunsten der Behörden des Bundes, der
 Kantone und der Gemeinden keine Gebühren und stellt keine Auslagen in Rechnung, sofern die Behörden diese Dienstleistungen für sich selbst in Anspruch nehmen.
-Art. 7c15
+Art. 7c16
 
 Gebühren für Wiedererwägungs- und Mehrfachgesuche
 (Art. 17b AsylG)
@@ -239,21 +243,30 @@ beträgt der Gebührenzuschlag bis zu 50 Prozent der Gebühr.
 herangezogen werden.
 4 Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestim-
 
-mungen der Allgemeinen Gebührenverordnung vom 8. September 200416.
+mungen der Allgemeinen Gebührenverordnung vom 8. September 200417.
 
-12
+2. Abschnitt: Asylgesuch und Einreise
+Art. 8
+
+Einreichung
+(Art. 19 Abs. 1 AsylG)
+
+1 Meldet sich eine ausländische Person bei einer kantonalen oder eidgenössischen
+
+Behörde, so:
 
 13
 14
 15
 16
+17
 
 4
 
-Eingefügt durch Ziff. I 1 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
-KVG und des BG über die AHV (AS 2006 4739). Fassung gemäss Ziff. I der V vom
-24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5577).
-SR 142.311.23
+Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065).
+Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065).
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5577).
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
@@ -263,15 +276,6 @@ SR 172.041.1
 Asylverordnung 1
 
 142.311
-
-2. Abschnitt: Asylgesuch und Einreise
-Art. 8
-
-Einreichung
-(Art. 19 Abs. 1 AsylG)
-
-1 Meldet sich eine ausländische Person bei einer kantonalen oder eidgenössischen
-Behörde, so:
 
 a.
 
@@ -294,54 +298,9 @@ durch die kantonalen Behörden entgegenzunehmen.
 4 Kinder unter 14 Jahren, die ihren Eltern in die Schweiz nachreisen, stellen ihr
 
 Asylgesuch direkt bei den Behörden des Aufenthaltskantons ihrer Eltern.
-Art. 9
-
-Anwesenheitsbewilligung
-(Art. 19 Abs. 2 AsylG)
-
-Die Gesuchseinreichung bei den kantonalen Behörden setzt unter Vorbehalt von
-Artikel 8 Absätze 3 und 4 eine noch gültige Aufenthalts- oder Niederlassungsbewilligung voraus.
-Art. 10
-
-Verfahren bei der schweizerischen Vertretung im Ausland
-(Art. 20 Abs. 1 AsylG)
-
-1 Die schweizerische Vertretung im Ausland führt mit der asylsuchenden Person in
-
-der Regel eine Befragung durch.
-2 Ist dies nicht möglich, so wird die asylsuchende Person von der schweizerischen
-
-Vertretung aufgefordert, ihre Asylgründe schriftlich festzuhalten.
-3 Die schweizerische Vertretung überweist dem BFM das Befragungsprotokoll oder
-
-das schriftliche Asylgesuch sowie weitere zweckdienliche Unterlagen und einen
-ergänzenden Bericht, der ihre Beurteilung des Asylgesuchs enthält.
-4 Stellt
-
-eine Person, die einem Staat angehört, der durch keines der DublinAssoziierungsabkommen17 gebunden ist, bei der schweizerischen Vertretung in
-einem Staat, der durch eines der Dublin-Assoziierungsabkommen gebunden ist, ein
-Asylgesuch, so setzt die Vertretung das BFM anhand eines Formulars darüber in
-Kenntnis. Das BFM übermittelt das Asylgesuch unverzüglich dem Staat, auf dessen
-Hoheitsgebiet sich die asylsuchende Person aufhält, und informiert die asylsuchende
-
-17
-
-Die Dublin-Assoziierungsabkommen sind im Anhang aufgeführt.
-
-5
-
-142.311
-
-Bürgerrecht. Niederlassung. Aufenthalt
-
-Person schriftlich über Datum und Inhalt der Übermittlung nach Artikel 4 Absatz 4
-der Verordnung (EG) Nr. 343/200318.19
-5 Das BFM kann ausnahmsweise entscheiden, das Gesuch zu behandeln, und der
-
-betreffenden Person die Einreise in die Schweiz aus humanitären Gründen bewilligen. Es kann den Staat, in welchem sich die Person befindet, darüber informieren,
-wenn diese bereits ein Asylgesuch in diesem Staat gestellt hat.20
-Art. 1121
-Art. 11a22
+Art. 9 und 1018
+Art. 1119
+Art. 11a20
 
 Asylgesuch und Einreisebewilligung am Flughafen
 (Art. 21–23 AsylG)
@@ -351,6 +310,13 @@ Asylgesuch und Einreisebewilligung am Flughafen
 welchem der Abflug in die Schweiz erfolgt ist, als Land der direkten Einreise.
 2 Das BFM kann die Einreise auch bewilligen, wenn:
 
+18
+19
+20
+21
+
+22
+
 a.
 
 die asylsuchende Person enge Beziehungen zu Personen hat, die in der
@@ -358,37 +324,13 @@ Schweiz leben; oder
 
 b.
 
-die Schweiz für die Durchführung des Asylverfahrens aufgrund der Verordnung (EG) Nr. 343/200323 zuständig ist und die asylsuchende Person nicht
+die Schweiz für die Durchführung des Asylverfahrens aufgrund der Verordnung (EG) Nr. 343/200321 zuständig ist und die asylsuchende Person nicht
 direkt aus ihrem Heimat- oder Herkunftsstaat an die Schweizer Grenze gelangt ist, aber glaubhaft macht, dass sie diesen Staat aus einem Grund nach
 Artikel 3 Absatz 1 AsylG verlassen hat und ohne Verzug an die Schweizer
-Grenze gelangt ist.24
+Grenze gelangt ist.22
 
-3 Das BFM kann eine Einreise aus humanitären Gründen bewilligen; dies gilt auch
-
-dann, wenn die Zuständigkeit der Schweiz für die Durchführung des Asylverfahrens
-aufgrund der Verordnung (EG) Nr. 343/2003 nicht feststeht.25
-
-18
-
-19
-20
-21
-22
-23
-
-24
-25
-
-6
-
-Verordnung (EG) Nr. 343/2003 des Rates vom 18. Febr. 2003 zur Festlegung der
-Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines
-von einem Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig
-ist (ABl. L 50 vom 25.2.2003, S. 4).
-Eingefügt durch Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
-Eingefügt durch Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
+Aufgehoben durch Ziff. I der V vom 4. Sept. 2013, mit Wirkung vom 1. Okt. 2013 bis
+zum 28. Sept. 2015 (AS 2013 3065).
 Aufgehoben durch Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin),
 mit Wirkung seit 12. Dez. 2008 (AS 2008 5421).
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
@@ -399,14 +341,18 @@ von einem Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags 
 ist (ABl. L 50 vom 25.2.2003, S. 1).
 Fassung gemäss Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
-Eingefügt durch Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
 
-Asylverordnung 1
-
-Art. 1226
+5
 
 142.311
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
+3 Das BFM kann eine Einreise aus humanitären Gründen bewilligen; dies gilt auch
+
+dann, wenn die Zuständigkeit der Schweiz für die Durchführung des Asylverfahrens
+aufgrund der Verordnung (EG) Nr. 343/2003 nicht feststeht.23
+Art. 1224
 
 Verfahren, Aufenthalt und Unterkunft am Flughafen
 (Art. 22 AsylG)
@@ -414,19 +360,17 @@ Verfahren, Aufenthalt und Unterkunft am Flughafen
 1 Die für die Grenzkontrolle zuständige Behörde meldet dem BFM unverzüglich
 
 Asylgesuche, die in einem schweizerischen Flughafen eingereicht werden.
-2 Die Verordnung des EJPD vom 24. November 200727 zum Betrieb von Unterkünf-
+2 Das Departement erlässt in einer Verordnung Bestimmungen über den Betrieb von
 
-ten des Bundes im Asylbereich regelt den Betrieb von Unterkünften am Flughafen,
-insbesondere den Ort, an welchem sich die Asylsuchenden am Flughafen aufhalten,
-die Unterkunft, die Modalitäten der Zimmerbelegung, den Spaziergang im Freien
-und die Verwahrung von Gegenständen dieser Personen.
+Unterkünften am Flughafen, insbesondere den Ort, an welchem sich die Asylsuchenden am Flughafen aufhalten, die Unterkunft, die Modalitäten der Zimmerbelegung, den Spaziergang im Freien und die Verwahrung von Gegenständen dieser
+Personen.25
 3 Das BFM kann mit den zuständigen Behörden der Flughäfen Zürich-Kloten und
 
 Genf-Cointrin oder Dritten Vereinbarungen über die Führung des Betriebs am Flughafen abschliessen.
-Art. 13-1528
+Art. 13–1526
 
 3. Abschnitt: Das erstinstanzliche Verfahren
-Art. 1629
+Art. 1627
 
 Aufenthalt in der Empfangsstelle
 (Art. 26 AsylG)
@@ -436,8 +380,35 @@ Aufenthalt in der Empfangsstelle
 gung zu halten.
 2 Die Dauer des Aufenthalts beträgt höchstens 90 Tage. Liegen triftige Gründe vor,
 
-so kann der Aufenthalt um einige Tage verlängert werden.30
-Art. 16a31
+so kann der Aufenthalt um einige Tage verlängert werden.28
+
+23
+24
+25
+26
+27
+28
+
+6
+
+Eingefügt durch Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5577).
+Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065).
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5577).
+Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
+(AS 2004 1653).
+Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
+(AS 2010 5773).
+
+Asylverordnung 1
+
+Art. 16a29
+
+142.311
 
 Unterbringung in Aussenstellen bei besonderen Situationen
 (Art. 26 Abs. 1 AsylG)
@@ -446,24 +417,58 @@ Unterbringung in Aussenstellen bei besonderen Situationen
 
 dauerhaft ansteigt, so können die Empfangsstellen zur Sicherstellung der Unterbringung zusätzlich Aussenstellen wie Transitzentren, Notschlafstellen oder Notunterkünfte führen. In diesen Aussenstellen können keine Asylgesuche eingereicht
 werden.
+2 Der Aufenthalt in den Aussenstellen kann bis zum Zeitpunkt dauern, in welchem
 
-26
-27
-28
+die kantonalen Behörden über die notwendigen Strukturen verfügen, maximal jedoch zwölf Monate.
+Art. 16b30
+
+Zuweisung in ein besonderes Zentrum
+(Art. 26 Abs. 1bis und 1ter AsylG)
+
+1 Das BFM kann eine asylsuchende Person, die sich in einer Empfangsstelle befindet
+
+und die öffentliche Sicherheit und Ordnung gefährdet oder durch ihr Verhalten den
+ordentlichen Betrieb der Empfangsstelle erheblich stört, einem besonderen Zentrum
+zuweisen. Es berücksichtigt dabei den Grundsatz der Einheit der Familie.
+2 Eine Gefährdung der öffentlichen Sicherheit und Ordnung liegt vor, wenn konkrete
+
+Anhaltspunkte dafür bestehen, dass das Verhalten der asylsuchenden Person mit
+erheblicher Wahrscheinlichkeit zu einem Verstoss gegen die öffentliche Sicherheit
+und Ordnung führt.
+3 Eine erhebliche Störung des Betriebs einer Empfangsstelle liegt insbesondere vor,
+
+wenn die asylsuchende Person:
+a.
+
+die Hausordnung der Empfangsstelle grob verletzt, insbesondere weil sie
+Waffen oder Betäubungsmittel besitzt oder aufbewahrt, oder ein Ausgangsverbot wiederholt missachtet;
+
+b.
+
+sich den Verhaltensanweisungen des Leiters oder der Leiterin der Empfangsstelle oder der Stellvertretung widersetzt und dadurch insbesondere das
+Personal oder andere Asylsuchende wiederholt belästigt, bedroht oder
+gefährdet; oder
+
+c.
+
+wiederholt den ordentlichen Betrieb der Empfangsstelle behindert, insbesondere durch die Verweigerung von Hausarbeiten oder die Missachtung der
+Nachtruhe.
+
+4 Das BFM informiert die für die Anordnung einer Ein- oder Ausgrenzung nach
+
+Artikel 74 des Ausländergesetzes vom 16. Dezember 200631 (AuG) zuständige
+kantonale Behörde unverzüglich über die Gründe der Zuweisung in ein besonderes
+Zentrum.
+
 29
 30
 31
 
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
-SR 142.311.23
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5577).
-Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
-Fassung gemäss Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011
-(AS 2010 5773).
 Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5577).
+Eingefügt durch Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065).
+SR 142.20
 
 7
 
@@ -471,49 +476,52 @@ Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-2 Der Aufenthalt in den Aussenstellen kann bis zum Zeitpunkt dauern, in welchem
+5 Das BFM ist verpflichtet, der zuständigen kantonalen Behörde unverzüglich mit-
 
-die kantonalen Behörden über die notwendigen Strukturen verfügen, maximal
-jedoch zwölf Monate.
-Art. 1732
+zuteilen, wenn nach seiner Auffassung die Voraussetzungen für die Anordnung einer
+Ein- oder Ausgrenzung nach Artikel 74 AuG erfüllt sein könnten.
+6 Der Entscheid über die Zuweisung in ein besonderes Zentrum kann nur durch
 
-Führung der Empfangs- und Aussenstellen
-(Art. 26 Abs. 1 AsylG)
+Beschwerde gegen die Endverfügung angefochten werden.
+Art. 16c32
 
-Das BFM kann zur Sicherstellung des Betriebs der Empfangs- und Aussenstellen
-Dritte mit nicht hoheitlichen Aufgaben beauftragen. Diese unterstehen der gleichen
-Verschwiegenheitspflicht wie das Bundespersonal.
-Art. 1833
+Aufenthalt in einem besonderen Zentrum
+(Art. 26 Abs. 1bis und 1ter AsylG)
 
-Betrieb der Empfangs- und Aussenstellen
+1 Während
+
+ihres Aufenthalts im besonderen Zentrum hat sich die asylsuchende
+Person den Behörden zur Verfügung zu halten.
+
+2 Nachdem der Wegweisungsentscheid rechtskräftig geworden ist, kann der Aufent-
+
+halt im besonderen Zentrum durch das BFM verlängert werden. Die Höchstdauer
+des Aufenthalts beträgt 140 Tage ab dem Datum der Zuweisung.
+Art. 1733
+
+Führung der Aussenstellen
+(Art. 26 Abs. 2ter AsylG)
+
+Das BFM kann zur Sicherstellung des Betriebs der Aussenstellen Dritte mit nicht
+hoheitlichen Aufgaben beauftragen. Diese unterstehen der gleichen Verschwiegenheitspflicht wie das Bundespersonal.
+Art. 1834
+
+Betrieb der Empfangsstellen, der besonderen Zentren
+und der Aussenstellen
 (Art. 26 Abs. 3 AsylG)
 
-Die Verordnung des EJPD vom 24. November 200734 zum Betrieb von Unterkünften des Bundes im Asylbereich regelt den Betrieb der Empfangs- und Aussenstellen,
-insbesondere die Öffnungszeiten, das Zutrittsrecht, die Ein- und Austrittsbedingungen und die Verwahrung von Gegenständen der Asylsuchenden.
+Das Departement erlässt in einer Verordnung Bestimmungen über den Betrieb der
+Empfangsstellen, der besonderen Zentren nach Artikel 26 Absatz 1bis AsylG und der
+Aussenstellen, insbesondere über die Öffnungszeiten, das Zutrittsrecht, die Ein- und
+Austrittsbedingungen und die Verwahrung von Gegenständen der Asylsuchenden.
 Art. 1935
 
 Überprüfung der Identität und summarische Befragung
-(Art. 26 Abs. 2 AsylG)
+(Art. 26 Abs. 1ter und 2 AsylG)36
 
 1 Zur Überprüfung der Identität der asylsuchenden Person können in den Empfangs-
 
-oder Aussenstellen weitere Abklärungen durchgeführt werden.
-2 Für die summarische Befragung wird sofern notwendig eine Dolmetscherin oder
-
-ein Dolmetscher beigezogen. Das Befragungsprotokoll wird der asylsuchenden
-Person rückübersetzt und von den Beteiligten unterzeichnet. Die summarische
-Befragung kann durch die Anhörung zu den Asylgründen nach Artikel 29 AsylG
-ersetzt werden.
-Art. 2036
-Art. 21
-
-Verteilung auf die Kantone
-(Art. 22 Abs. 6, 23 Abs. 2 und 27 AsylG)37
-
-1 In Empfangsstellen oder in schweizerischen Flughäfen registrierte Asylsuchende
-
-werden vom BFM nach folgendem Schlüssel auf die Kantone verteilt:
-
+stellen, den besonderen Zentren oder den Aussenstellen weitere Abklärungen durchgeführt werden.37
 32
 33
 34
@@ -523,22 +531,38 @@ werden vom BFM nach folgendem Schlüssel auf die Kantone verteilt:
 
 8
 
+Eingefügt durch Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065).
+Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065).
+Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065).
 Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
 (AS 2007 5577).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
-SR 142.311.23
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5577).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
+Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065).
+Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065).
 
 142.311
 
 Asylverordnung 1
 
+2 Für die summarische Befragung wird sofern notwendig eine Dolmetscherin oder
+
+ein Dolmetscher beigezogen. Das Befragungsprotokoll wird der asylsuchenden
+Person rückübersetzt und von den Beteiligten unterzeichnet. Die summarische
+Befragung kann durch die Anhörung zu den Asylgründen nach Artikel 29 AsylG
+ersetzt werden.
+Art. 2038
+Art. 21
+
+Verteilung auf die Kantone
+(Art. 22 Abs. 6, 23 Abs. 2 und 27 AsylG)39
+
+1 In Empfangsstellen oder in schweizerischen Flughäfen registrierte Asylsuchende
+
+werden vom BFM nach folgendem Schlüssel auf die Kantone verteilt:
 in Prozent
 
 Zürich
@@ -597,17 +621,41 @@ Jura
 3,9
 2,4
 5,6
-1,0.38
+1,0.40
 
-2 Asylsuchende, die ihr Gesuch nach Artikel 19 Absatz 2 AsylG bei einer kantonalen
-Behörde einreichen, werden wie zugewiesene Asylsuchende gezählt.
-3 Personen, deren Wegweisung ab der Empfangsstelle vollzogen wird, werden dem
-Standortkanton der Empfangsstelle zugewiesen.39
+2 …41
+3 Personen,
 
+deren Wegweisung ab einer Empfangsstelle oder einem besonderen
+Zentrum nach Artikel 26 Absatz 1bis AsylG vollzogen wird, werden dem Standortkanton der Empfangsstelle oder des besonderen Zentrums zugewiesen.42
+
+38
+39
+40
+41
+42
+
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5577).
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5577).
+Fassung gemäss Ziff. I der V vom 13. Dez. 1999, in Kraft seit 1. Jan. 2000 (AS 2000 64).
+Siehe dazu die SchlB am Ende des Textes.
+Aufgehoben durch Ziff. I der V vom 4. Sept. 2013, mit Wirkung vom 1. Okt. 2013 bis
+zum 28. Sept. 2015 (AS 2013 3065).
+Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1653). Fassung gemäss Ziff. I
+der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum 28. Sept. 2015 (AS 2013
+3065).
+
+9
+
+142.311
 Art. 22
 
+Bürgerrecht. Niederlassung. Aufenthalt
+
 Verteilung durch das BFM
-(Art. 27 Abs. 3 und 4 AsylG)40
+(Art. 27 Abs. 3 und 4 AsylG)43
 
 1 Das
 
@@ -618,32 +666,15 @@ betreuungsintensiver Fälle möglichst gleichmässig auf die Kantone.
 2 Ein Kantonswechsel wird vom BFM nur bei Zustimmung beider Kantone, bei
 
 Anspruch auf Einheit der Familie oder bei schwerwiegender Gefährdung der asylsuchenden Person oder anderer Personen verfügt.
-Art. 2341
+Art. 2344
 
 Meldung im Kanton
 (Art. 22 Abs. 6, 23 Abs. 2 und 27 AsylG)
 
-Die Kantone bezeichnen die Stelle, bei der sich die asylsuchende Person nach Verlassen der Empfangsstelle oder des Flughafens zu melden hat. Die Asylsuchenden
-müssen sich dort innerhalb von 24 Stunden melden.
-
-38
-39
-40
-41
-
-Fassung gemäss Ziff. I der V vom 13. Dez. 1999 (AS 2000 64). Siehe dazu
-die SchlB am Ende des Textes.
-Eingefügt durch Ziff. I der V vom 24. März 2004 (AS 2004 1653).
-Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
-
-9
-
-142.311
-Art. 23a42
-
-Bürgerrecht. Niederlassung. Aufenthalt
+Die Kantone bezeichnen die Stelle, bei der sich die asylsuchende Person nach Verlassen der Empfangsstelle, des besonderen Zentrums nach Artikel 26 Absatz 1bis
+AsylG oder des Flughafens zu melden hat. Die Asylsuchenden müssen sich dort
+innerhalb von 24 Stunden melden.
+Art. 23a45
 
 Anhörung zu den Asylgründen
 (Art. 29 Abs. 4 AsylG)
@@ -678,6 +709,23 @@ Mitteilung der Anhörungstermine
 
 Flüchtlingshilfe oder einer von dieser bezeichneten Stelle in der Regel mindestens
 fünf Arbeitstage im Voraus mitgeteilt.
+43
+44
+45
+
+10
+
+Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
+(AS 2004 1653).
+Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065).
+Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5577).
+
+Asylverordnung 1
+
+142.311
+
 2 Leistet die Vertretung der Hilfswerke der Einladung keine Folge oder erscheint sie
 
 nicht rechtzeitig zur Anhörung, so kann die Anhörung ohne deren Anwesenheit
@@ -697,21 +745,9 @@ Rechtsvertretung oder an Dritte dürfen erst nach Abschluss des erstinstanzliche
 Verfahrens und nur mit dem Einverständnis der asylsuchenden Person erfolgen.
 3 Verhindert
 
-die Vertretung der Hilfswerke durch ihr Verhalten eine ordnungsgemässe Durchführung der Anhörung, so wird sie von der befragenden Person ermahnt. Zeigt die Mahnung keine Wirkung, so kann die befragende Person die Vertretung der Hilfswerke von der Anhörung ausschliessen. Die Gründe eines allfälli-
-
-42
-
-10
-
-Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
-
-Asylverordnung 1
-
-142.311
-
-gen Ausschlusses werden im Protokoll festgehalten. Die Vertretung der Hilfswerke
+die Vertretung der Hilfswerke durch ihr Verhalten eine ordnungsgemässe Durchführung der Anhörung, so wird sie von der befragenden Person ermahnt. Zeigt die Mahnung keine Wirkung, so kann die befragende Person die Vertretung der Hilfswerke von der Anhörung ausschliessen. Die Gründe eines allfälligen Ausschlusses werden im Protokoll festgehalten. Die Vertretung der Hilfswerke
 kann zum Vorfall Stellung nehmen.
+
 4 Wird die Vertretung der Hilfswerke von der Anhörung ausgeschlossen, so kann die
 
 Anhörung ohne deren Anwesenheit zu Ende geführt werden. Die Anhörung entfaltet
@@ -730,34 +766,39 @@ Informationsaustausch zwischen dem BFM und den Kantonen.
 2 Wird gegen den Entscheid, den ein Kanton vorbereitet hat, Beschwerde erhoben
 
 und ordnet das Bundesverwaltungsgericht einen Schriftenwechsel an, so kann das
-BFM beim Kanton eine Stellungnahme einholen.43
+BFM beim Kanton eine Stellungnahme einholen.46
 3 Alle Personen, die vom Kanton mit der Vorbereitung von Asylentscheiden betraut
 
 werden, unterliegen der gleichen Sorgfalts- und Verschwiegenheitspflicht wie das
 Bundespersonal. In fachlicher Hinsicht sind sie an die Anordnungen des BFM gebunden.
-Art. 2844
+
+46
+
+Fassung gemäss Ziff. II 4 der V über die Anpassung von Bundesratsverordnungen an die
+Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
+
+11
+
+142.311
+Art. 2847
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Stellungnahme des Hochkommissariates der Vereinten Nationen
 für die Flüchtlinge
 (Art. 32–35a und 41 AsylG)
 
 Zur Abklärung von Asylgesuchen kann das BFM die Stellungnahme des Hochkommissariates der Vereinten Nationen für die Flüchtlinge einholen.
-Art. 28a45
+Art. 28a48
 
 Zusätzliche Abklärungen
 (Art. 32 Abs. 3 Bst. c AsylG)
 
 Nicht als zusätzliche Abklärungen zur Feststellung der Flüchtlingseigenschaft oder
 eines Wegweisungsvollzugshindernisses gelten:
-
-43
-44
-45
-
 a.
 
-Massnahmen des BFM zur Feststellung der Identität der asylsuchenden Person, namentlich linguistische Analysen, Länderwissenstests, Knochenaltersanalysen, Echtheitsprüfungen von Dokumenten oder daktyloskopische
-Abklärungen;
+Massnahmen des BFM zur Feststellung der Identität der asylsuchenden Person, namentlich linguistische Analysen, Länderwissenstests, Knochenaltersanalysen, Echtheitsprüfungen von Dokumenten oder daktyloskopische Abklärungen;
 
 b.
 
@@ -768,26 +809,14 @@ c.
 
 amtsinterne Überprüfungen von Urkunden.
 
-Fassung gemäss Ziff. II 4 der V über die Anpassung von Bundesratsverordnungen an die
-Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4705).
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
-Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
-
-11
-
-142.311
-Art. 28b46
-
-Bürgerrecht. Niederlassung. Aufenthalt
+Art. 28b49
 
 Zusammenarbeit bei der Ermittlung des Sachverhalts
 (Art. 41 Abs. 3 AsylG)
 
 Vereinbarungen über die Zusammenarbeit bei der Ermittlung des Sachverhaltes
 gewährleisten die Einhaltung von Artikel 98 AsylG.
-Art. 2947
+Art. 2950
 
 Verfahren bei Wiederaufnahme
 (Art. 35a AsylG)
@@ -800,14 +829,36 @@ weiterhin zuständig.
 
 eine asylsuchende Person nach einem Abschreibungsbeschluss an ihrem
 früheren Asylgesuch fest oder stellt sie ein neues Asylgesuch, ist die Wiederaufnahme des Asylverfahrens in einer Zwischenverfügung festzustellen.
-Art. 29a48
+
+47
+48
+49
+50
+
+12
+
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5577).
+Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5577).
+Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5577).
+Aufgehoben durch Ziff. I 1 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV (AS 2006 4739). Fassung gemäss Ziff. I der V vom
+24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5577).
+
+Asylverordnung 1
+
+Art. 29a51
+
+142.311
 
 Zuständigkeitsprüfung nach Dublin
 (Art. 34 Abs. 2 Bst. d AsylG)
 
 1 Das BFM prüft die Zuständigkeit zur Behandlung eines Asylgesuchs nach den
 
-Kriterien, die in der Verordnung (EG) Nr. 343/200349 geregelt sind.
+Kriterien, die in der Verordnung (EG) Nr. 343/200352 geregelt sind.
 2 Ergibt die Prüfung, dass ein anderer Staat für die Behandlung des Asylgesuches
 
 zuständig ist, und hat dieser Staat der Aufnahme oder Wiederaufnahme der asylsuchenden Person zugestimmt, so fällt das BFM einen Nichteintretensentscheid.
@@ -816,37 +867,7 @@ zuständig ist, und hat dieser Staat der Aufnahme oder Wiederaufnahme der asylsu
 die Prüfung ergeben hat, dass ein anderer Staat dafür zuständig ist.
 4 Das Verfahren für die Aufnahme oder Wiederaufnahme der asylsuchenden Person
 
-durch den zuständigen Staat richtet sich nach der Verordnung (EG) Nr. 1560/200350.
-
-46
-47
-
-48
-49
-
-50
-
-12
-
-Eingefügt durch Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
-Aufgehoben durch Ziff. I 1 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
-KVG und des BG über die AHV (AS 2006 4739). Fassung gemäss Ziff. I der V vom
-24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5577).
-Eingefügt durch Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
-12. Dez. 2008 (AS 2008 5421).
-Verordnung (EG) Nr. 343/2003 des Rates vom 18. Febr. 2003 zur Festlegung der
-Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines
-von einem Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig
-ist (ABl. L 50 vom 25.2.2003, S. 1).
-Verordnung (EG) Nr. 1560/2003 der Kommission vom 2. Sept. 2003 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 343/2003 des Rates zur Festlegung der
-Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines
-von einem Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig
-ist (ABl. L 222 vom 5.9.2003, S. 3).
-
-Asylverordnung 1
-
-142.311
+durch den zuständigen Staat richtet sich nach der Verordnung (EG) Nr. 1560/200353.
 
 4. Abschnitt: Stellung während des Asylverfahrens
 Art. 30
@@ -866,8 +887,30 @@ werden.
 lassen muss oder verlässt oder wenn ihr Anwesenheitsverhältnis fremdenpolizeilich
 geregelt wird.
 
+51
+52
+
+53
+
+Eingefügt durch Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
+12. Dez. 2008 (AS 2008 5421).
+Verordnung (EG) Nr. 343/2003 des Rates vom 18. Febr. 2003 zur Festlegung der
+Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines
+von einem Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig
+ist (ABl. L 50 vom 25.2.2003, S. 1).
+Verordnung (EG) Nr. 1560/2003 der Kommission vom 2. Sept. 2003 mit Durchführungsbestimmungen zur Verordnung (EG) Nr. 343/2003 des Rates zur Festlegung der
+Kriterien und Verfahren zur Bestimmung des Mitgliedstaats, der für die Prüfung eines
+von einem Drittstaatsangehörigen in einem Mitgliedstaat gestellten Asylantrags zuständig
+ist (ABl. L 222 vom 5.9.2003, S. 3).
+
+13
+
+142.311
+
+Bürgerrecht. Niederlassung. Aufenthalt
+
 5. Abschnitt: Wegweisung
-Art. 3151
+Art. 3154
 Art. 32
 
 Wegweisung
@@ -882,28 +925,10 @@ b.
 
 von einer Auslieferungsverfügung betroffen ist; oder
 
-c.52 von einer Wegweisungsverfügung nach Artikel 121 der Bundesverfassung53
+c.55 von einer Wegweisungsverfügung nach Artikel 121 der Bundesverfassung56
 betroffen ist.
-Art. 3354
-
-51
-52
-53
-54
-
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5577).
-Fassung gemäss Ziff. I der V vom 24. März 2004 (AS 2004 1653).
-SR 101
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5577).
-
-13
-
-142.311
+Art. 3357
 Art. 34
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Vollzug
 (Art. 46 AsylG)
@@ -911,18 +936,45 @@ Vollzug
 1 Lassen mehrere Mitglieder einer Familie, die von der gleichen Wegweisungsverfü-
 
 gung betroffen sind, die Ausreisefrist unbenutzt verstreichen, so kann die Wegweisung falls nötig gestaffelt vollzogen werden.
-1bis Absatz 1 gilt für die eingetragenen Partnerschaften sinngemäss.55
+1bis Absatz 1 gilt für die eingetragenen Partnerschaften sinngemäss.58
 2 Die kantonale Behörde meldet dem BFM den Vollzug der Wegweisung, die kon-
 
 trollierte Ausreise, das Feststellen des Untertauchens oder die Regelung des Anwesenheitsverhältnisses innerhalb von 14 Tagen.
 Art. 35
 
 Ausschreibung im automatisierten Polizeifahndungssystem
-(RIPOL)56
+(RIPOL)59
 (Art. 47 AsylG)
 
 Die Kantone richten ihre Gesuche um polizeiliche Ausschreibung direkt an das
 Bundesamt für Polizeiwesen.
+
+54
+55
+56
+57
+58
+
+59
+
+14
+
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5577).
+Fassung gemäss Ziff. I der V vom 24. März 2004, in Kraft seit 1. April 2004
+(AS 2004 1653).
+SR 101
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5577).
+Eingefügt durch Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im
+Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit
+1. Jan. 2007 (AS 2006 4869).
+Fassung gemäss Ziff. I 5 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
+(AS 2008 4943).
+
+Asylverordnung 1
+
+142.311
 
 3. Kapitel: Asylgewährung und Rechtsstellung der Flüchtlinge
 1. Abschnitt: Asylgewährung
@@ -940,7 +992,7 @@ gelten.
 Jahren insgesamt nicht länger als sechs Monate im Ausland weilten. Bei längerer
 Abwesenheit gilt der Aufenthalt nur dann als ununterbrochen, wenn zwingende
 Gründe für die Abwesenheit vorliegen.
-Art. 3757
+Art. 3760
 
 Einbezug in die Flüchtlingseigenschaft
 (Art. 17 Abs. 2 und Art. 51 AsylG)
@@ -948,27 +1000,6 @@ Einbezug in die Flüchtlingseigenschaft
 Ein Einbezug in die Flüchtlingseigenschaft eines Ehegatten, einer eingetragenen
 Partnerin oder eines eingetragenen Partners oder eines Elternteils nach Artikel 51
 Absatz 1 AsylG erfolgt erst, wenn in Anwendung von Artikel 5 festgestellt wurde,
-55
-
-56
-
-57
-
-14
-
-Eingefügt durch Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im
-Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit
-1. Jan. 2007 (AS 2006 4869).
-Fassung gemäss Ziff. I 5 der V vom 15. Okt. 2008 über die Anpassungen an das Bundesgesetz über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008
-(AS 2008 4943).
-Fassung gemäss Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im
-Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit
-1. Jan. 2007 (AS 2006 4869).
-
-Asylverordnung 1
-
-142.311
-
 dass die einzubeziehende Person die Flüchtlingseigenschaft nicht selbstständig nach
 Artikel 3 AsylG erfüllt.
 Art. 38
@@ -979,8 +1010,28 @@ Familienasyl
 Andere nahe Angehörige sind insbesondere dann zu berücksichtigen, wenn sie
 behindert sind oder aus einem anderen Grund auf die Hilfe einer Person, die in der
 Schweiz lebt, angewiesen sind.
-Art. 3958
-Art. 4059
+Art. 3961
+Art. 4062
+
+60
+
+61
+
+62
+
+Fassung gemäss Ziff. I 3 der V vom 15. Nov. 2006 über Anpassungen im
+Migrationsbereich im Zusammenhang mit dem Partnerschaftsgesetz, in Kraft seit
+1. Jan. 2007 (AS 2006 4869).
+Aufgehoben durch Ziff. I 1 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
+KVG und des BG über die AHV, mit Wirkung seit 1. Jan. 2007 (AS 2006 4739).
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5577).
+
+15
+
+142.311
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 2. Abschnitt: Rechtsstellung der Flüchtlinge
 Art. 41
@@ -993,7 +1044,7 @@ Regelung der Anwesenheit
 Kanton geregelt, dem sie als asylsuchende Person nach ihrer Einreise zugewiesen
 wurde. Wurde sie während des Asylverfahrens vom BFM nach Artikel 22 Absatz 2
 einem anderen Kanton zugewiesen, so ist dieser Kanton zuständig.
-2 …60
+2 …63
 
 Art. 42
 
@@ -1001,32 +1052,9 @@ Zulassung zu den eidgenössischen Medizinalprüfungen
 (Art. 62 AsylG)
 
 Für die Zulassung von Flüchtlingen zu den eidgenössischen Medizinalprüfungen
-gelten die Allgemeine Medizinalprüfungsverordnung vom 19. November 198061
-sowie die Verordnung vom 21. Februar 197962 über die Zulassung von Flüchtlingen
+gelten die Allgemeine Medizinalprüfungsverordnung vom 19. November 198064
+sowie die Verordnung vom 21. Februar 197965 über die Zulassung von Flüchtlingen
 zu den eidgenössischen Medizinalprüfungen.
-
-58
-
-59
-60
-61
-62
-
-Aufgehoben durch Ziff. I 1 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des
-KVG und des BG über die AHV, mit Wirkung seit 1. Jan. 2007 (AS 2006 4739).
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5577).
-Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
-(AS 2007 5577).
-[AS 1982 563, 1995 4367, 1999 2643. AS 2008 6007 Anhang 1 Ziff. 1]. Siehe heute: die
-V über die eidgenössischen Prüfungen der universitären Medizinalberufe (SR 811.113.3).
-[AS 1979 1298. AS 2008 6007 Anhang 1 Ziff. 9]. Siehe heute: die V über die eidgenössischen Prüfungen der universitären Medizinalberufe (SR 811.113.3).
-
-15
-
-142.311
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 3. Abschnitt: Beendigung des Asyls
 Art. 43
@@ -1044,6 +1072,22 @@ Art. 44
 Neu eingereiste Personen, denen nach Artikel 68 Absatz 1 oder Artikel 69 Absatz 2
 AsylG vorübergehender Schutz gewährt wurde, werden gemäss Verteilschlüssel
 nach Artikel 21 Absatz 1 auf die Kantone verteilt. Die Verteilung erfolgt getrennt
+63
+64
+65
+
+16
+
+Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008
+(AS 2007 5577).
+[AS 1982 563, 1995 4367, 1999 2643. AS 2008 6007 Anhang 1 Ziff. 1]. Siehe heute: die
+V über die eidgenössischen Prüfungen der universitären Medizinalberufe (SR 811.113.3).
+[AS 1979 1298. AS 2008 6007 Anhang 1 Ziff. 9]. Siehe heute: die V über die eidgenössischen Prüfungen der universitären Medizinalberufe (SR 811.113.3).
+
+Asylverordnung 1
+
+142.311
+
 von jener der Asylsuchenden. Die Verteilung und ein allfälliger Kantonswechsel
 richten sich sinngemäss nach Artikel 22.
 
@@ -1065,22 +1109,15 @@ werden.
 
 lassen muss oder verlässt oder wenn ihr Anwesenheitsverhältnis fremdenpolizeilich
 geregelt wird.
-
-16
-
-Asylverordnung 1
-
 Art. 46
-
-142.311
 
 Aufenthaltsbewilligung
 (Art. 74 Abs. 2 AsylG)
 
 1 Schutzbedürftige mit einer Aufenthaltsbewilligung nach Artikel 33 des Bundes-
 
-gesetzes vom 16. Dezember 200563 über die Ausländerinnen und Ausländer erhalten
-einen auf höchstens ein Jahr befristeten Ausweis B. Der Aufenthaltskanton verlängert ihn unter Vorbehalt von Absatz 2 in der Regel um jeweils höchstens ein Jahr.64
+gesetzes vom 16. Dezember 200566 über die Ausländerinnen und Ausländer erhalten
+einen auf höchstens ein Jahr befristeten Ausweis B. Der Aufenthaltskanton verlängert ihn unter Vorbehalt von Absatz 2 in der Regel um jeweils höchstens ein Jahr.67
 2 Die Aufenthaltsbewilligung ist nur so lange gültig, wie der vorübergehende Schutz
 
 besteht. Sie erlischt in dem Zeitpunkt, den der Bundesrat für die Aufhebung des
@@ -1097,7 +1134,20 @@ Aufhebung des vorübergehenden Schutzes
 
 Die Allgemeinverfügung über die Aufhebung des vorübergehenden Schutzes wird
 im Bundesblatt veröffentlicht.
+
+66
+67
+
+SR 142.20
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5577).
+
+17
+
+142.311
 Art. 48
+
+Bürgerrecht. Niederlassung. Aufenthalt
 
 Gewährung des rechtlichen Gehörs bei Aufhebung
 des vorübergehenden Schutzes
@@ -1125,19 +1175,7 @@ Aufenthalt im Heimat- oder Herkunftsstaat
 (Art. 78 Abs. 1 Bst. c AsylG)
 
 Längere Zeit bedeutet in der Regel 15 Tage.
-63
-64
-
-SR 142.20
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
-
-17
-
-142.311
 Art. 52
-
-Bürgerrecht. Niederlassung. Aufenthalt
 
 Verzicht auf die Anhörung bei Widerruf des vorübergehenden
 Schutzes
@@ -1148,7 +1186,7 @@ Schutzes nach den Artikeln 29 und 30 AsylG angehört, so wird ihr an Stelle eine
 weiteren Anhörung das rechtliche Gehör gewährt. Die Gewährung des rechtlichen
 Gehörs erfolgt in der Regel schriftlich.
 
-5. Kapitel:65 Beschwerdefrist
+5. Kapitel:68 Beschwerdefrist
 Art. 53
 
 Berechnung der Beschwerdefrist
@@ -1157,26 +1195,45 @@ Bei der Berechnung der Frist für Beschwerden nach Artikel 108 Absatz 2 AsylG
 gelten Samstage, Sonntage, Feiertage des Bundes sowie nach kantonalem Recht am
 Wohnsitz oder Sitz der Partei oder ihrer Vertretung anerkannte Feiertage nicht als
 Arbeitstage.
+
+68
+
+18
+
+Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
+(AS 2007 5577).
+
+Asylverordnung 1
+
 Art. 53a
+
+142.311
 
 Beginn der Beschwerdefrist bei Verfügungen an unbegleitete
 minderjährige Asylsuchende
 
-Verfügt die unbegleitete minderjährige asylsuchende Person nicht über einen Vormund, eine Beistandschaft oder Rechtsvertretung, so ist die erstinstanzliche Verfügung der minderjährigen Person sowie der Vertrauensperson zu eröffnen. Die
-Beschwerdefrist beginnt an dem auf die spätere Eröffnung dieser Verfügung folgenden Tag zu laufen.
+Verfügt die unbegleitete minderjährige asylsuchende Person nicht über einen Vormund, eine Beistandschaft oder Rechtsvertretung, so ist die erstinstanzliche Verfügung der minderjährigen Person sowie der Vertrauensperson zu eröffnen. Die Beschwerdefrist beginnt an dem auf die spätere Eröffnung dieser Verfügung folgenden
+Tag zu laufen.
 
 6. Kapitel: Schlussbestimmungen
 Art. 54
 
 Aufhebung bisherigen Rechts
 
-Die Asylverordnung 1 vom 22. Mai 199166 wird aufgehoben.
+Die Asylverordnung 1 vom 22. Mai 199169 wird aufgehoben.
 Art. 55
 
 Übergangsbestimmung
 
 Bis zum Inkrafttreten von Artikel 21 gilt betreffend dieser Bestimmung das bisherige
 Recht.
+Art. 55bis70
+
+Übergangsbestimmung zur Änderung vom 4. September 2013
+
+Für alle Asylgesuche, die vor dem 29. September 2012 bei einer schweizerischen
+Vertretung im Ausland eingereicht wurden gilt Artikel 10 in der Fassung vom
+12. Dezember 200871.
 Art. 56
 
 Inkrafttreten
@@ -1184,26 +1241,20 @@ Inkrafttreten
 1 Diese Verordnung tritt mit Ausnahme von Artikel 21 am 1. Oktober 1999 in Kraft.
 2 Artikel 21 tritt am 1. Januar 2000 in Kraft.
 
-65
-66
-
-18
-
-Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008
-(AS 2007 5577).
-[AS 1991 1138, 1992 1618, 1995 5043, 1997 2775]
-
-Asylverordnung 1
-
-142.311
-
-Schlussbestimmung zur Änderung vom 13. Dezember 199967
+Schlussbestimmung zur Änderung vom 13. Dezember 199972
 Im Jahr 2000 werden dem Kanton Genf 5,4 Prozent und dem Kanton Waadt
 8,6 Prozent der in Empfangsstellen oder in schweizerischen Flughäfen registrierten
 Asylsuchenden zugeteilt.
 
-67
+69
+70
+71
+72
 
+[AS 1991 1138, 1992 1618, 1995 5043, 1997 2775]
+Eingefügt durch Ziff. I der V vom 4. Sept. 2013, in Kraft vom 1. Okt. 2013 bis zum
+28. Sept. 2015 (AS 2013 3065).
+AS 2008 5421
 AS 2000 64
 
 19
@@ -1212,56 +1263,49 @@ AS 2000 64
 
 Bürgerrecht. Niederlassung. Aufenthalt
 
-Anhang 368
+Anhang73
 (Art. 1 Abs. 2)
 
-Schengen-Assoziierungsabkommen
-Die Schengen-Assoziierungsabkommen umfassen:
+Dublin-Assoziierungsabkommen
+Die Dublin-Assoziierungsabkommen umfassen:
 
-68
-69
-70
-71
-72
 73
+74
+75
+76
+77
 
 20
 
 a.
 
-Abkommen vom 26. Oktober 200469 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung
-und Entwicklung des Schengen-Besitzstands (SAA);
+Abkommen vom 26. Oktober 200474 zwischen der Schweizerischen Eidgenossenschaft und der Europäischen Gemeinschaft über die Kriterien und
+Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in
+einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags (DAA);
 
 b.
 
-Abkommen vom 26. Oktober 200470 in Form eines Briefwechsels zwischen
-dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-
-c.
-
-Übereinkommen vom 17. Dezember 200471 zwischen der Schweizerischen
+Übereinkommen vom 17. Dezember 200475 zwischen der Schweizerischen
 Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über
 die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands
 und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
 
+c.
+
+Protokoll vom 28. Februar 200876 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft
+und der Europäischen Gemeinschaft über die Kriterien und Verfahren zur
+Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der Schweiz gestellten Asylantrags;
+
 d.
 
-Abkommen vom 28. April 200572 zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung
-und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf
-Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen
-Gemeinschaft basieren;
-
-e.
-
-Protokoll vom 28. Februar 200873 zwischen der Europäischen Union, der
-Europäischen Gemeinschaft, der Schweizerischen Eidgenossenschaft und
-dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zum Abkommen zwischen der Europäischen Union, der Europäischen
-Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+Protokoll vom 28. Februar 200877 zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen
+zwischen der Schweizerischen Eidgenossenschaft und der Europäischen
+Gemeinschaft über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in einem Mitgliedstaat oder in der
+Schweiz gestellten Asylantrags.
 
 Eingefügt durch Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit
 12. Dez. 2008 (AS 2008 5421).
-SR 0.360.268.1
-SR 0.360.268.10
-SR 0.360.598.1
-SR 0.360.314.1
-SR 0.360.514.1; noch nicht publiziert.
+SR 0.142.392.68
+SR 0.362.32
+SR 0.142.393.141
+SR 0.142.395.141
