@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "fr"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/128268/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/128283/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
@@ -265,38 +265,42 @@ le Tribunal administratif,
 
 f
 
-les Eglises nationales,
+le Parquet général, [Teneur du 13. 3. 2013]
 
 g
 
-la Communauté d'intérêt des communautés israélites du canton de Berne,
+les Eglises nationales, [Anciennes lettres f à o]
 
 h
 
-les associations des communes bernoises,
+la Communauté d'intérêt des communautés israélites du canton de Berne, [Anciennes lettres f à o]
 
 i
 
-les communes de plus de 10 000 habitants,
+les associations des communes bernoises, [Anciennes lettres f à o]
 
 k
 
-les conférences régionales, [Teneur du 25. 2. 2009]
+les communes de plus de 10 000 habitants, [Anciennes lettres f à o]
 
 l
 
-l'Association des préfets bernois, [Anciennes lettres k à n]
+les conférences régionales, [Anciennes lettres f à o]
 
-m les partis politiques représentés au Grand Conseil, [Anciennes lettres k à n]
+m l'Association des préfets bernois, [Anciennes lettres f à o]
 n
 
-les associations faîtières patronales et syndicales du canton de Berne et [Anciennes lettres k à n]
+les partis politiques représentés au Grand Conseil, [Anciennes lettres f à o]
 
 o
 
-les associations faîtières des organisations féminines bernoises. [Anciennes lettres k à n]
+les associations faîtières patronales et syndicales du canton de Berne et [Anciennes lettres f à o]
 
-2 La Chancellerie d’Etat publie la liste des destinataires. [Teneur du 17. 5. 2006]
+p
+
+les associations faîtières des organisations féminines bernoises. [Anciennes lettres f à o]
+
+2 La Chancellerie d'Etat publie la liste des destinataires. [Teneur du 17. 5. 2006]
 3 Chaque Direction et la Chancellerie d'Etat peuvent compléter cette liste avec les noms des autres
 
 autorités et organisations à consulter dans leurs domaines.
@@ -316,8 +320,8 @@ Les organisations et les particuliers qui ne figurent pas sur la liste des desti
 peuvent également déposer un avis par écrit.
 Art. 17b [Introduit le 17. 5. 2006]
 Traitement des avis
-1 Il est pris connaissance des avis exprimés, qui sont pondérés et évalués.
 
+1 Il est pris connaissance des avis exprimés, qui sont pondérés et évalués.
 2 Le dépôt d’un avis ne confère pas le droit de recevoir une réponse ni d’être consulté une seconde fois.
 
 2.1.5 Frais
@@ -379,11 +383,12 @@ dans des cas particuliers avant que ne soit décidée l'ouverture d'une procédu
 3 La procédure de corapport a lieu juste avant que la Direction ou la Chancellerie d'Etat soumette le projet
 
 au Conseil-exécutif pour décision, indépendamment de toute consultation durant la procédure préliminaire.
-Art. 23 [Teneur du 17. 5. 2006]
+Art. 23 [Teneur du 13. 3. 2013]
 Forme
-1 La procédure de corapport se déroule en principe par écrit.
-2 Elle peut se dérouler sur support papier ou par voie électronique concernant les actes législatifs.
+1 La procédure de corapport se déroule par écrit, sur support papier ou électronique.
+2 Si la Direction des finances est la seule à être consultée conformément à la législation sur les finances
 
+cantonales, les documents sont envoyés sur support papier.
 Art. 24
 Délai
 1 Le délai de réponse est d’au moins trois semaines. Il est prolongé dans une mesure appropriée lorsqu’il
@@ -405,10 +410,10 @@ Résultat
 La lettre au Conseil-exécutif concernant l’inscription du projet à l’ordre du jour présente le résultat de la
 procédure de corapport. Elle indique les modifications apportées au projet suite au corapport ainsi que les
 opinions divergentes.
-Art. 25a [Introduit le 2. 12. 2009]
+Art. 25a [Teneur du 13. 3. 2013]
 Confidentialité
-Les avis des membres du Conseil-exécutif, des Directions et de la Chancellerie d’Etat dans la procédure
-de corapport ainsi que les informations sur le résultat de la procédure de corapport sont confidentiels.
+Les avis des membres du Conseil-exécutif, des Directions et de la Chancellerie d'Etat dans la procédure
+de corapport ainsi que les informations sur le résultat de la procédure de corapport ne sont pas publics.
 4. Projets de la Confédération
 Art. 26
 1 Sous réserve des droits de participation de la population et du Grand Conseil, le Conseil-exécutif est
@@ -442,7 +447,6 @@ Berne, 26 juin 1996
 Au nom du Conseil-exécutif,
 le président: Lauri
 le chancelier: Nuspliger
-
 Annexe à l'ordonnance sur les procédures de consultation et de corapport [Abrogée le 17. 5. 2006]
 Appendice
 26.6.1996 O
@@ -459,3 +463,6 @@ ROB 08–119 (art. 17); O sur la protection des données (OPD); en vigueur dès 
 ROB 09–29; en vigueur dès le 1. 5. 2009
 2.12.2009 O
 ROB 10–1; en vigueur dès le 1. 2. 2010
+13.3.2013 O
+ROB 13–19 (art. 16); O sur la classification, la publication et l'archivage des documents relatifs aux affaires
+du Conseil-exécutif (O sur la classification, OCACE); en vigueur dès le 1. 10. 2013
