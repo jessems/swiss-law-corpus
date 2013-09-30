@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "331.1"
 title: "Verordnung über die Strafanstalt Zug"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/331.1/versions/921/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/331.1/versions/1251/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21036"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Strafanstalt Zug
 
-Vom 6. Mai 2003 (Stand 1. Januar 2011)
+Vom 6. Mai 2003 (Stand 1. Oktober 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -216,7 +216,7 @@ beschliesst:
 
 <sup>1</sup> Drittpersonen, die Insassinnen oder Insassen besuchen, durchlaufen bei ihrem Eintritt einen Detektionsbogen. Die von ihnen mitgebrachten Waren werden auf unerlaubte und von der Hausordnung oder der Anstaltsleitung nicht zugelassene Gegenstände durchsucht.
 
-<sup>2</sup> Drittpersonen, die die Anstalt ohne Bewilligung der Anstaltsleitung oder des Personals betreten oder unter Umgehung der Kontrolle mit Insassinnen oder Insassen Kontakt aufnehmen oder diesen etwas zukommen lassen, werden gemäss § 8 des Polizeistrafgesetzes[^4] bestraft.
+<sup>2</sup> Drittpersonen, die die Anstalt ohne Bewilligung der Anstaltsleitung oder des Personals betreten oder unter Umgehung der Kontrolle mit Insassinnen oder Insassen Kontakt aufnehmen oder diesen etwas zukommen lassen, werden gemäss Übertretungsstrafgesetz[^4] bestraft. \*
 
 # 4. Schlussbestimmungen
 
@@ -244,6 +244,7 @@ GS 27, 731
 | 11.12.2007 | 01.01.2008 | § 22 Abs. 5 | geändert | GS 29, 557 |
 | 11.12.2007 | 01.01.2008 | § 27 Abs. 3 | geändert | GS 29, 557 |
 | 14.12.2010 | 01.01.2011 | Ingress | geändert | GS 30, 801 |
+| 03.09.2013 | 01.10.2013 | § 28 Abs. 2 | geändert | GS 2013/053 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -259,9 +260,10 @@ GS 27, 731
 | § 18 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
 | § 22 Abs. 5 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
 | § 27 Abs. 3 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
+| § 28 Abs. 2 | 03.09.2013 | 01.10.2013 | geändert | GS 2013/053 |
 
 [^1]: BGS 161.1
 [^2]: BGS 332.33
 [^3]: BGS 122.5
-[^4]: BGS 311.1
+[^4]: BGS 312.1
 [^5]: GS 18, 443
