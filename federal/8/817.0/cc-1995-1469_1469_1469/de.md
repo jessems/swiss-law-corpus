@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469"
 title: "Bundesgesetz vom 9. Oktober 1992 über Lebensmittel und Gebrauchsgegenstände (Lebensmittelgesetz, LMG)"
 short: "LMG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20120101-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 817.0
 
 (Lebensmittelgesetz, LMG)
-vom 9. Oktober 1992 (Stand am 1. Januar 2012)
+vom 9. Oktober 1992 (Stand am 1. Oktober 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 32ter, 64 und 69bis der Bundesverfassung1,2
@@ -284,8 +284,8 @@ vom 21. März 200311.
 
 Fassung gemäss Anhang Ziff. II 5 des Heilmittelgesetzes vom 15. Dez. 2000, in Kraft seit
 1. Jan. 2002 (AS 2001 2790; BBl 1999 3452).
-Fassung gemäss Anhang Ziff. 5 des Landwirtschaftsgesetzes vom 29. April 1998,
-in Kraft seit 1. Jan. 1999 (AS 1998 3033; BBl 1996 IV 1).
+Fassung gemäss Anhang Ziff. 5 des Landwirtschaftsgesetzes vom 29. April 1998, in Kraft
+seit 1. Jan. 1999 (AS 1998 3033; BBl 1996 IV 1).
 SR 910.1
 Fassung gemäss Anhang Ziff. 6 des Gentechnikgesetzes vom 21. März 2003, in Kraft seit
 1. Jan. 2004 (AS 2003 4803; BBl 2000 2391).
@@ -1388,15 +1388,18 @@ Strafverfolgung
 
 Bundes zuständige Bundesamt kann die kantonalen Behörden verpflichten, eine
 Untersuchung einzuleiten.
-2 Die Zollverwaltung untersucht und beurteilt Widerhandlungen gegen die auf dieses
+2 Die Zollverwaltung verfolgt und beurteilt Widerhandlungen gegen die auf dieses
 
-Gesetz gestützten Vorschriften über die Einfuhr, Durchfuhr und Ausfuhr.
+Gesetz gestützten Vorschriften über die Einfuhr, Durchfuhr und Ausfuhr.48
 3 Stellt eine Widerhandlung gleichzeitig eine nach Absatz 2 sowie eine durch die
 
-Zollverwaltung zu verfolgende Widerhandlung gegen das Tierschutzgesetz vom
-9. März 197848, das Zollgesetz vom 1. Oktober 192549, das Tierseuchengesetz vom
-1. Juli 196650, das Jagdgesetz vom 20. Juni 198651 oder das Bundesgesetz vom
-14. Dezember 197352 über die Fischerei dar, so wird die für die schwerste Widerhandlung verwirkte Strafe angewendet; diese kann angemessen erhöht werden.
+Zollverwaltung zu verfolgende Widerhandlung gegen das Bundesgesetz vom
+16. März 201249 über den Verkehr mit Tieren und Pflanzen geschützter Arten, das
+Tierschutzgesetz vom 16. Dezember 200550, das Zollgesetz vom 18. März 200551,
+das Tierseuchengesetz vom 1. Juli 196652, das Jagdgesetz vom 20. Juni 198653 oder
+das Bundesgesetz vom 21. Juni 199154 über die Fischerei dar, so wird die für die
+schwerste Widerhandlung angedrohte Strafe angewendet; diese kann angemessen
+erhöht werden.55
 4 Die Kantone verleihen den Vollzugsorganen der Lebensmittelkontrolle die Eigen-
 
 schaft von Beamten der gerichtlichen Polizei.
@@ -1410,26 +1413,28 @@ Der Verurteilte trägt die Verfahrenskosten, einschliesslich der Kosten des Verw
 48
 
 49
-
 50
 51
 52
+53
+54
+55
 
 20
 
 SR 313.0
-[AS 1981 562, 1991 2345, 1995 1469 Art. 59 Ziff. 1, 2003 4181 4803 Anhang Ziff. 3,
-2003 4181, 2006 2197 Anhang Ziff. 45. AS 2008 2965 Art. 43]. Siehe heute: das BG vom
-16. Dez. 2005 (SR 455).
-[BS 6 465; AS 1956 587, 1959 1343 Art. 11 Ziff. III, 1973 644, 1974 1857 Anhang Ziff.
-7, 1980 1793 Ziff. I 1, 1992 1670 Ziff. III, 1994 1634 Ziff. I 3, 1995 1816, 1996 3371
-Anhang 2 Ziff. 2, 1997 2465 Anhang Ziff. 13, 2000 1300 Art. 92 1891 Ziff. VI 6,
-2002 248 Ziff. I 1 Art. 41, 2004 4763 Anhang Ziff. II 1, 2006 2197 Anhang Ziff. 50.
-AS 2007 1411 Art. 131 Abs. 1]. Heute: das BG vom 18. März 2005 (SR 631.0).
+Fassung gemäss Anhang 1 Ziff. 3 des BG vom 16. März 2012 über den Verkehr mit
+Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3095;
+BBl 2011 6985).
+SR 453
+SR 455
+SR 631.0
 SR 916.40
 SR 922.0
-[AS 1975 2345, 1985 660 Ziff. I 81, 1991 362 Ziff. III, 1992 1860 Art. 75 Ziff. 1.
-AS 1991 2259 Art. 27 Ziff. 1]. Heute: das BG vom 21. Juni 1991 (SR 923.0).
+SR 923.0
+Fassung gemäss Anhang 1 Ziff. 3 des BG vom 16. März 2012 über den Verkehr mit
+Tieren und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3095;
+BBl 2011 6985).
 
 Lebensmittelgesetz
 
@@ -1451,7 +1456,7 @@ Recht im Rahmen dieses Gesetzes.
 2 Sie setzen eine Beschwerdeinstanz ein, die Verfügungen, einschliesslich des Er-
 
 messens ihrer Vollzugsorgane, nach diesem Gesetz überprüfen kann.
-Art. 5453
+Art. 5456
 
 Bundesrechtspflege
 
@@ -1487,7 +1492,7 @@ Die Körperschaft haftet für den Schaden, wenn ihre Behörde beim Vollzug diese
 Gesetzes widerrechtlich:
 a.
 
-53
+56
 
 einen Entscheid über die vorsorglichen Massnahmen getroffen hat (Art. 30
 und 56);
@@ -1523,22 +1528,22 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 
-das Bundesgesetz vom 8. Dezember 190554 betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
+das Bundesgesetz vom 8. Dezember 190557 betreffend den Verkehr mit Lebensmitteln und Gebrauchsgegenständen;
 
 b.
 
-das Bundesgesetz vom 24. Juni 191055 betreffend das Absinthverbot;
+das Bundesgesetz vom 24. Juni 191058 betreffend das Absinthverbot;
 
 c.
 
-das Bundesgesetz vom 7. März 191256 betreffend das Verbot von Kunstwein
+das Bundesgesetz vom 7. März 191259 betreffend das Verbot von Kunstwein
 und Kunstmost.
 
 Art. 59
 
 Änderung bisherigen Rechts
 
-...57
+...60
 Art. 60
 
 Übergangsbestimmung
@@ -1546,7 +1551,7 @@ Art. 60
 Bis zum Erlass besonderer Bestimmungen über Werbebeschränkungen in diesem
 Gesetz kann der Bundesrat die Werbung für alkoholische Getränke und für Tabak,
 welche sich speziell an die Jugend richtet, einschränken. Vorbehalten bleiben die
-Werbebeschränkungen nach dem Bundesgesetz vom 21. Juni 199158 über Radio und
+Werbebeschränkungen nach dem Bundesgesetz vom 21. Juni 199161 über Radio und
 Fernsehen.
 Art. 61
 
@@ -1555,14 +1560,14 @@ Referendum und Inkrafttreten
 1 Dieses Gesetz untersteht dem fakultativen Referendum.
 2 Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juli 199559
+Datum des Inkrafttretens: 1. Juli 199562
 
-54
-55
-56
 57
 58
 59
+60
+61
+62
 
 22
 

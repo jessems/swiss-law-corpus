@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469"
 title: "Loi fédérale du 9 octobre 1992 sur les denrées alimentaires et les objets usuels (Loi sur les denrées alimentaires, LDAI)"
 short: "LDAl"
 lang: "fr"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20120101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20120101-fr-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/1469_1469_1469/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-1469_1469_1469-20131001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur les denrées alimentaires et les objets usuels
 817.0
 
 (Loi sur les denrées alimentaires, LDAl)1
-du 9 octobre 1992 (Etat le 1er janvier 2012)
+du 9 octobre 1992 (Etat le 1er octobre 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 32ter, 64 et 69bis de la constitution2,3
@@ -363,7 +363,7 @@ par d’autres institutions.
 Nouvelle teneur selon le ch. 6 de l’annexe à la loi du 21 mars 2003 sur le génie génétique,
 en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 RS 814.91
-Rectifié par la Commission de rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
+Rectifié par la CdR de l’Ass. féd. (art. 33 LREC; RO 1974 1051).
 Abrogé par le ch. I de la LF du 18 juin 2004, avec effet au 1er mars 2005
 (RO 2005 971; FF 2004 1333 1343).
 
@@ -519,7 +519,7 @@ doivent être conformes à la réalité.
 16
 17
 
-Introduit par le ch. II de la LF du 16 déc. 2005, en vigueur depuis le 1er juillet 2006
+Introduit par le ch. II de la LF du 16 déc. 2005, en vigueur depuis le 1er juil. 2006
 (RO 2006 2363; FF 2005 421).
 Abrogés par le ch. I de la LF du 5 oct. 2007, avec effet au 1er avril 2008 (RO 2008 785;
 FF 2006 6027).
@@ -1343,10 +1343,7 @@ fabriqué, traité, entreposé, transporté ou distribué des objets usuels de t
 façon que, lors de leur emploi conforme à leur destination ou habituellement
 présumé, ils mettent la santé en danger;
 
-d.
-
-...44
-
+d.44 ...
 e.
 
 importé ou exporté des denrées alimentaires et des objets usuels dangereux
@@ -1401,8 +1398,8 @@ f.
 soustrait à l’examen, par les organes de contrôle, des denrées alimentaires,
 des additifs, des objets usuels, des locaux, des installations, des véhicules et
 des procédés de fabrication, ainsi que des animaux, des plantes, des minéraux ou des terrains utilisés pour la fabrication de denrées alimentaires, empêché ou entravé ce contrôle;
-Abrogée par le ch. I de la LF du 18 juin 2004, avec effet au 1er mars 2005
-(RO 2005 97; FF 2004 1333 1343).
+Abrogée par le ch. I de la LF du 18 juin 2004, avec effet au 1er mars 2005 (RO 2005 97;
+FF 2004 1333 1343).
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
 (RO 2008 785; FF 2006 6027).
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er avril 2008
@@ -1487,13 +1484,13 @@ Loi sur les denrées alimentaires
 
 817.0
 
-3 Si un acte constitue à la fois une infraction selon l’al. 2, ainsi qu’une infraction à la
+3 Si un acte constitue à la fois une infraction visée à l’al. 2 et une infraction à la loi
 
-loi fédérale du 9 mars 1978 sur la protection des animaux52, à la loi fédérale du
-1er octobre 1925 sur les douanes53, à la loi du 1er juillet 1966 sur les épizooties54, à la
-loi du 20 juin 1986 sur la chasse55 ou à la loi du 14 décembre 1973 sur la pêche56,
-poursuivie par l’Administration des douanes, la peine encourue pour l’infraction la
-plus grave sera appliquée; cette peine pourra être augmentée de façon appropriée.
+fédérale du 16 mars 2012 sur les espèces protégées52, à la loi fédérale du 16 décembre 2005 sur la protection des animaux53, à la loi du 18 mars 2005 sur les douanes54,
+à la loi du 1er juillet 1966 sur les épizooties55, à la loi du 20 juin 1986 sur la chasse56
+ou à la loi fédérale du 21 juin 1991 sur la pêche57 et qu’elles sont poursuivies par
+l’Administration des douanes, la peine prévue pour l’infraction la plus grave est
+appliquée; cette peine peut être augmentée de manière appropriée.58
 4 Les cantons confèrent aux organes d’exécution du contrôle des denrées alimentai-
 
 res la qualité de fonctionnaire de la police judiciaire.
@@ -1523,34 +1520,31 @@ de recours selon le droit cantonal.
 2 Ils instituent une autorité de recours appelée à vérifier si les décisions prises par
 
 leurs organes d’exécution, y compris le pouvoir d’appréciation de ceux-ci, sont conformes à la présente loi.
-Art. 5457
+Art. 5459
 
 Procédure fédérale
 
 Sauf disposition contraire de la présente loi, la procédure d’opposition et la procédure de recours sont régies par les dispositions générales de la procédure fédérale.
+
 52
-
 53
-
 54
 55
 56
 57
+58
+59
 
-[RO 1981 562, 1991 2345, 1995 1469 art. 59 ch. 1, 2003 4181 4803 annexe ch. 3,
-2003 4181, 2006 2197 annexe ch. 45. RO 2008 2965 art. 43]. Voir actuellement la LF du
-16 déc. 2005 (RS 455).
-[RS 6 469; RO 1956 635, 1959 1397 art. 11 ch. III, 1973 644, 1974 1857 annexe ch. 7,
-1980 1793 ch. I 1, 1992 1670 ch. III, 1994 1634 ch. I 3, 1995 1816, 1996 3371 annexe 2
-ch. 2, 1997 2465 appendice ch. 13, 2000 1300 art. 92 1891 ch. VI 6, 2002 248 ch. I 1
-art. 41, 2004 4763 annexe ch. II 1, 2006 2197 annexe ch. 50. RO 2007 1411 art. 131
-al. 1]. Voir actuellement la LF du 18 mars 2005 (RS 631.0).
+RS 453
+RS 455
+RS 631.0
 RS 916.40
 RS 922.0
-[RO 1975 2345 2589, 1985 660, 1992 186. RO 1991 2259 art. 27 ch. 1]. Voir
-actuellement la LF du 21 juin 1991 (RS 923.0).
-Nouvelle teneur selon le ch. 94 de l’annexe à la loi du 17 juin 2005 sur le Tribunal
-administratif fédéral, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069;
+RS 923.0
+Nouvelle teneur selon le ch. 3 de l’annexe 1 à la LF du 16 mars 2012 sur les espèces
+protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).
+Nouvelle teneur selon le ch. 94 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
+vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069;
 FF 2001 4000).
 
 21
@@ -1613,24 +1607,24 @@ Abrogation du droit en vigueur
 
 Sont abrogées:
 
-58
-59
 60
+61
+62
 
 22
 
 a.
 
 la loi du 8 décembre 1905 sur le commerce des denrées alimentaires et de
-divers objets usuels58;
+divers objets usuels60;
 
 b.
 
-la loi fédérale du 24 juin 1910 sur l’interdiction de l’absinthe59;
+la loi fédérale du 24 juin 1910 sur l’interdiction de l’absinthe61;
 
 c.
 
-la loi fédérale du 7 mars 1912 prohibant le vin artificiel et le cidre artificiel60.
+la loi fédérale du 7 mars 1912 prohibant le vin artificiel et le cidre artificiel62.
 
 [RS 4 475; RO 1979 1758, 1985 1992 ch. I 1, 1991 362 ch. II 404]
 [RS 4 687]
@@ -1644,14 +1638,14 @@ Art. 59
 
 Modification du droit en vigueur
 
-...61
+...63
 Art. 60
 
 Disposition transitoire
 
 Le Conseil fédéral peut restreindre la publicité en faveur des boissons alcooliques et
 du tabac destinée spécialement aux jeunes, jusqu’à ce que des dispositions particulières soient introduites dans la présente loi. Les restrictions à la réclame fixées par
-la loi fédérale du 21 juin 1991 sur la radio et la télévision62 sont réservées.
+la loi fédérale du 21 juin 1991 sur la radio et la télévision64 sont réservées.
 Art. 61
 
 Référendum et entrée en vigueur
@@ -1659,11 +1653,11 @@ Référendum et entrée en vigueur
 1 La présente loi est sujette au référendum facultatif.
 2 Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1er juillet 199563
+Date de l’entrée en vigueur: 1er juillet 199565
 
-61
-62
 63
+64
+65
 
 Les mod. peuvent être consultées au RO 1995 1469.
 RS 784.40
