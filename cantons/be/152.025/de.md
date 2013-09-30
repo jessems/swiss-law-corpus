@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.025"
 title: "Verordnung über das Vernehmlassungs- und das Mitberichtsverfahren"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/128268/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/128283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22869"
 format: "pdf"
 ---
@@ -242,9 +242,9 @@ Ergebnis des Vernehmlassungsverfahrens. [Eingefügt am 17. 5. 2006; entspricht d
 2.1.4 Adressaten
 Art. 16
 Adressatenliste
-1 Die Staatskanzlei führt eine Liste der Adressaten, welche in jedem Vernehmlassungsverfahren
+1 Die Staatskanzlei führt eine Liste der Adressaten, die in jedem Vernehmlassungsverfahren anzuhören
 
-anzuhören sind. In diese Liste werden aufgenommen
+sind. In diese Liste werden aufgenommen
 a
 
 die Direktionen und die Staatskanzlei,
@@ -267,41 +267,48 @@ das Verwaltungsgericht,
 
 f
 
-die Landeskirchen,
+die Generalstaatsanwaltschaft, [Fassung vom 13. 3. 2013]
 
 g
 
-die Interessengemeinschaft der jüdischen Gemeinden des Kantons Bern,
+die Landeskirchen, [Die Buchstaben g bis p entsprechen den bisherigen Buchstaben f bis o]
 
 h
 
-die Interessenverbände bernischer Gemeinden,
+die Interessengemeinschaft der jüdischen Gemeinden des Kantons Bern, [Die Buchstaben g bis p
+entsprechen den bisherigen Buchstaben f bis o]
 
 i
 
-die Gemeinden mit über 10 000 Einwohnerinnen und Einwohnern,
+die Interessenverbände bernischer Gemeinden, [Die Buchstaben g bis p entsprechen den
+bisherigen Buchstaben f bis o]
 
 k
 
-die Regionalkonferenzen, [Fassung vom 25. 2. 2009]
+die Gemeinden mit über 10 000 Einwohnerinnen und Einwohnern, [Die Buchstaben g bis p
+entsprechen den bisherigen Buchstaben f bis o]
 
 l
 
-der Verein bernischer Regierungsstatthalter, [Die Buchstaben l bis o entsprechen den bisherigen
-Buchstaben k bis n]
+die Regionalkonferenzen, [Die Buchstaben g bis p entsprechen den bisherigen Buchstaben f bis o]
 
-m die im Grossen Rat vertretenen politischen Parteien, [Die Buchstaben l bis o entsprechen den
-bisherigen Buchstaben k bis n]
+m der Verein bernischer Regierungsstatthalter, [Die Buchstaben g bis p entsprechen den bisherigen
+Buchstaben f bis o]
 
 n
 
-die Dachverbände der bernischen Arbeitgeber- und Arbeitnehmerorganisationen, [Die
-Buchstaben l bis o entsprechen den bisherigen Buchstaben k bis n]
+die im Grossen Rat vertretenen politischen Parteien, [Die Buchstaben g bis p entsprechen den
+bisherigen Buchstaben f bis o]
 
 o
 
-die Dachverbände bernischer Frauenorganisationen. [Die Buchstaben l bis o entsprechen den
-bisherigen Buchstaben k bis n]
+die Dachverbände der bernischen Arbeitgeber- und Arbeitnehmerorganisationen, [Die
+Buchstaben g bis p entsprechen den bisherigen Buchstaben f bis o]
+
+p
+
+die Dachverbände bernischer Frauenorganisationen. [Die Buchstaben g bis p entsprechen den
+bisherigen Buchstaben f bis o]
 
 2 Die Staatskanzlei veröffentlicht die Adressatenliste. [Fassung vom 17. 5. 2006]
 3 Die Direktionen und die Staatskanzlei können diese Liste mit den in ihren Fachgebieten zusätzlich
@@ -318,10 +325,10 @@ angefochten werden.
 
 sind an die fachlich zuständige Direktion bzw. an die Staatskanzlei zu richten. Es besteht kein Anspruch
 auf Aufnahme in diese Listen.
+
 Art. 17a [Eingefügt am 17. 5. 2006]
 Übrige Teilnehmer
 Organisationen und Einzelpersonen, die nicht zum Adressatenkreis gemäss Artikel 16 gehören, können
-
 ebenfalls eine schriftliche Stellungnahme einreichen.
 Art. 17b [Eingefügt am 17. 5. 2006]
 Behandlung der Stellungnahmen
@@ -385,13 +392,12 @@ in besonderen Fällen vor dem Beschluss über die Einleitung eines Vernehmlassun
 3 Die Durchführung des Mitberichtsverfahrens erfolgt unmittelbar vor der Antragstellung der Direktion oder
 
 der Staatskanzlei an den Regierungsrat, unabhängig von einer Konsultation im Vorverfahren.
-Art. 23 [Fassung vom 17. 5. 2006]
+Art. 23 [Fassung vom 13. 3. 2013]
 Form
+1 Das Mitberichtsverfahren wird in Papierform oder in elektronischer Form schriftlich durchgeführt.
+2 Wird in einem Mitberichtsverfahren gemäss Finanzhaushaltgesetzgebung nur die Finanzdirektion zur
 
-1 Das Mitberichtsverfahren wird grundsätzlich schriftlich durchgeführt.
-2 Für Erlasse kann das Mitberichtsverfahren in Papierform oder in elektronischer Form durchgeführt
-
-werden.
+Stellungnahme eingeladen, erfolgt der Versand in Papierform.
 Art. 24
 Frist
 1 Die Frist zur Stellungnahme beträgt mindestens drei Wochen. Sie ist während der sitzungsfreien Zeit
@@ -412,10 +418,11 @@ Ergebnis
 Der Regierungsrat ist in einem Begleitschreiben zur Traktandierung der Vorlage über das Ergebnis des
 Mitberichtsverfahrens zu unterrichten. Es sind ihm die Änderungen der Vorlage aufgrund des
 Mitberichtsverfahrens sowie abweichende Meinungen aufzuzeigen.
-Art. 25a [Eingefügt am 2. 12. 2009]
+Art. 25a [Fassung vom 13. 3. 2013]
 Vertraulichkeit
 Stellungnahmen der einzelnen Mitglieder des Regierungsrates, der Direktionen und der Staatskanzlei im
-Mitberichtsverfahren sowie Informationen über das Ergebnis des Mitberichtsverfahrens sind vertraulich.
+Mitberichtsverfahren sowie Informationen über das Ergebnis des Mitberichtsverfahrens sind nicht
+öffentlich.
 4. Vorlagen des Bundes
 Art. 26
 1 Unter Vorbehalt [Fassung vom 17. 5. 2006] der Mitwirkungsrechte der Bevölkerung und des Grossen
@@ -440,11 +447,11 @@ Die Verordnung vom 22. Februar 1995 über die Gebühren der Kantonsverwaltung [B
 (Gebührenverordnung, GebV) wird wie folgt geändert:
 Art. 28
 Aufhebung eines Erlasses
+
 Die Verordnung vom 24. Februar 1993 über das Vernehmlassungsverfahren (VvV) wird aufgehoben.
 Art. 29
 Inkrafttreten
 Diese Verordnung tritt am 1. August 1996 in Kraft.
-
 Bern, 26. Juni 1996
 Im Namen des Regierungsrates,
 Der Präsident: Lauri
@@ -466,3 +473,6 @@ Datenschutzverordnung, BAG 08–119 (Art. 17), in Kraft am 1. 1. 2009
 BAG 09–29, in Kraft am 1. 5. 2009
 2.12.2009 V
 BAG 10–1, in Kraft am 1. 2. 2010
+13.3.2013 V
+über die Klassifizierung, die Veröffentlichung und die Archivierung von Dokumenten zu
+Regierungsratsgeschäften, BAG 13–19 (Art. 16), in Kraft am 1. 10. 2013
