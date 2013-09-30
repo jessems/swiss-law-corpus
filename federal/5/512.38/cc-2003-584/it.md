@@ -5,80 +5,78 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/584"
 title: "Ordinanza del 29 ottobre 2003 sullo sport militare"
 short: "OATFS"
 lang: "it"
-version: "2010-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20100701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20100701-it-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/584/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-584-20131001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 Ordinanza
-sulle attività della truppa fuori del servizio
+sullo sport militare1
 
 512.38
 
-(OATFS)
-del 29 ottobre 2003 (Stato 1° luglio 2010)
+del 29 ottobre 2003 (Stato 1° ottobre 2013)
 
 Il Consiglio federale svizzero,
+visto l’articolo 30 capoverso 1 della legge federale del 17 giugno 20112
+sulla promozione dello sport;
 visti gli articoli 62 capoverso 3 e 150 capoverso 1 della legge militare
-del 3 febbraio 19951,
+del 3 febbraio 19953,4
 ordina:
 
 Capitolo 1: Disposizioni generali
-Art. 1
+Art. 15
 
-Scopo
+Sport militare per militari
 
-I corsi e le gare della truppa fuori del servizio perseguono lo scopo di sviluppare le
-capacità militari e fisiche del militare, nonché di promuovere la camerateria.
-Art. 2
+1 Lo sport militare persegue lo scopo di sviluppare le capacità militari e fisiche dei
 
-Campo d’applicazione
+militari, nonché di promuovere il cameratismo.
+2 A tal fine la truppa svolge corsi e gare o vi partecipa.
 
-I corsi e le gare della truppa fuori del servizio comprendono:
-a.
+Art. 26
 
-i campionati dell’esercito;
+Servizio militare per lo sviluppo del livello competitivo nello sport
+di punta
 
-b.
-
-le gare di tiro dell’esercito;
-
-c.
-
-le attività del «Conseil International du Sport Militaire» (CISM);
-
-d.
-
-le gare internazionali dell’esercito;
-
-e.
-
-i corsi volontari di sport militare;
-
-f.
-
-i corsi volontari di alpinismo;
-
-g.
-
-le gare militari alle feste cantonali di tiro.
-
+Il servizio militare offre agli sportivi di punta la possibilità di sviluppare il loro
+livello competitivo.
 Art. 3
 
 Competenza
 
-I corsi e le gare della truppa fuori del servizio sono subordinati all’Aggruppamento
+1 I corsi e le gare della truppa fuori del servizio sono subordinati all’Aggruppamento
+
 Difesa.
 
 RU 2003 4019
 1
+Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013
+(RU 2013 2761).
+2
+RS 415.0
+3
 RS 510.10
+4
+Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013
+(RU 2013 2761).
+5
+Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013
+(RU 2013 2761).
+6
+Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013
+(RU 2013 2761).
 
 1
 
 512.38
 
 Istruzione
+
+2 L’Aggruppamento Difesa è responsabile dei servizi militari volti allo sviluppo del
+
+livello competitivo nello sport di punta. L’Ufficio federale dello sport fornisce
+consulenza e appoggio all’Aggruppamento Difesa nelle questioni di carattere sportivo. 7
 
 Capitolo 2: Corsi e gare fuori del servizio
 Sezione 1: Campionati dell’esercito e gara di tiro dell’esercito
@@ -90,67 +88,62 @@ Organizzazione
 2 La gara di tiro dell’esercito si svolge nell’ambito della Festa federale di tiro.
 3 L’Aggruppamento Difesa designa i comandanti.
 
-Partecipazione
+Art. 58
 
-Art. 52
+Partecipazione
 
 1 Possono partecipare i militari, gli ex militari e i membri del Corpo delle guardie di
 
 confine.
 2 Nel bando possono essere stabiliti contingenti per i singoli gruppi di partecipanti.
+3 La partecipazione è possibile al massimo fino al compimento del 65° anno d’età.9
 
-Art. 5a3
-
-Diritto al soldo e computo sul totale obbligatorio di giorni di servizio
-d’istruzione
-
-Danno diritto al soldo e sono computate sul totale obbligatorio di giorni di servizio
-d’istruzione:
-a.
-
-la partecipazione ai campionati dell’esercito;
-
-b.
-
-la partecipazione di militari alla gara di tiro dell’esercito durante un servizio
-d’istruzione.
-
+Art. 5a10
 Art. 6
 
 Spese d’organizzazione
 
 Il conteggio delle spese d’organizzazione avviene nell’ambito dei crediti preventivati e concessi.
 
-Sezione 2:
-Attività del «Conseil International du Sport Militaire» (CISM)
+Sezione 2: Consiglio Internazionale dello Sport Militare11
 Art. 7
 
 Attività del CISM
 
-1 La Svizzera, in quanto membro del CISM, partecipa alle sue gare.
+1 La Svizzera, in quanto membro del Consiglio Internazionale dello Sport Militare
+
+(CISM), partecipa alle sue gare.12
+7
+8
+9
+10
+11
+12
+
+2
+
+Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 1° lug. 2010
+(RU 2010 2667).
+Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+Introdotto dal n. I dell’O del 4 giu. 2010 (RU 2010 2667). Abrogato dal n. I dell’O del
+21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013
+(RU 2013 2761).
+Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013
+(RU 2013 2761).
+
+Attività della truppa fuori del servizio
+
+512.38
+
 2 Per la preparazione alle gare del CISM possono essere organizzati corsi d’allena-
 
 mento.
 3 L’Aggruppamento Difesa designa il capo della delegazione e nomina i delegati
 
 svizzeri nonché i rappresentanti nei differenti comitati e nelle commissioni.
-
-2
-3
-
-2
-
-Nuovo testo giusta il n. I dell'O del 4 giu. 2010, in vigore dal 1° lug. 2010
-(RU 2010 2667).
-Introdotto dal n. I dell'O del 4 giu. 2010, in vigore dal 1° lug. 2010 (RU 2010 2667).
-
-Attività della truppa fuori del servizio
-
-512.38
-
-4 La partecipazione alle attività del CISM dà diritto al soldo ed è computata come
-servizio d’istruzione delle formazioni sul totale obbligatorio di giorni di servizio
-d’istruzione se i giorni di servizio sono compiuti sulla base di una chiamata militare.
+4 ...13
 
 Art. 8
 
@@ -169,10 +162,7 @@ a.
 
 la Patrouille des Glaciers (PDG);
 
-b.
-
-lo Swiss Raid Commando (SRC);
-
+b.14 ...
 c.
 
 lo Swiss Tank Challenge (STC);
@@ -190,19 +180,39 @@ Art. 11
 
 Partecipazione
 
-1 La partecipazione non dà diritto al soldo e non è computata sul totale obbligatorio
+1 La partecipazione a grandi manifestazioni internazionali di sport militare è aperta a
 
-di giorni di servizio d’istruzione. Sono eccettuati i militari che partecipano a una
-gara durante un servizio d’istruzione.
+tutti i militari.15
 2 Gli organizzatori possono definire categorie di ospiti per i militari di eserciti stra-
 
 nieri, gli ex militari, il Corpo delle guardie di confine e i corpi di polizia.
+3 Nel bando possono essere stabiliti contingenti per i singoli gruppi di partecipanti.16
+4 La partecipazione è possibile al massimo fino al compimento del 65° anno d’età.17
+
 Art. 12
 
 Spese d’organizzazione
 
 Il conteggio delle spese d’organizzazione avviene nell’ambito dei crediti preventivati e concessi.
+13
+14
+15
+16
+17
+
+Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+Abrogata dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013
+(RU 2013 2761).
+Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+
+3
+
+512.38
 Art. 13
+
+Istruzione
 
 Partecipazione di delegazioni di eserciti stranieri
 
@@ -215,16 +225,7 @@ Partecipazione a campionati di eserciti stranieri
 1 L’Aggruppamento Difesa decide, nell’ambito dei crediti concessi, in merito alla
 
 partecipazione di delegazioni dell’esercito a campionati di eserciti stranieri.
-
-3
-
-512.38
-
-Istruzione
-
-2 La partecipazione autorizzata a campionati di eserciti stranieri dà diritto al soldo e
-
-non è computata sul totale obbligatorio di giorni di servizio d’istruzione.
+2 ... 18
 
 Sezione 4: Corsi volontari di sport militare
 Art. 15
@@ -245,12 +246,10 @@ Art. 16
 Partecipanti ai corsi
 
 1 La partecipazione ai corsi di sport militare è aperta a tutti i militari.
-2 Se vi sono posti liberi, possono partecipare anche ex militari, previo versamento di
+2 Se vi sono posti liberi, possono partecipare anche ex militari che non hanno ancora
 
-un contributo alle spese.
-3 La partecipazione dà diritto al soldo, ma è computata sul totale obbligatorio di
-
-giorni di servizio d’istruzione soltanto nel caso dei partecipanti attivi come capiclasse o che esercitano una funzione di quadro nello stato maggiore del corso.
+compiuto 65 anni, previo versamento di un contributo alle spese.19
+3 ... 20
 4 Annualmente è consentito partecipare a un corso di sport militare estivo e a uno
 
 invernale, ma al massimo a due corsi volontari ai sensi degli articoli 15 e 17.
@@ -264,6 +263,22 @@ Organizzazione
 
 tari d’alpinismo estivi e invernali. Le date dei corsi sono pubblicate annualmente
 nella tabella dei corsi.
+
+18
+19
+20
+
+4
+
+Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013
+(RU 2013 2761).
+Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+
+Attività della truppa fuori del servizio
+
+512.38
+
 2 In tali corsi esso trasmette parti dell’istruzione alpinistica. L’istruzione avviene in
 
 forma pratica e teorica.
@@ -277,18 +292,10 @@ Partecipazione
 1 La partecipazione ai corsi è aperta a tutti i militari che dispongono di un’adeguata
 
 istruzione militare.
-2 Se vi sono posti liberi, possono partecipare anche ex militari, previo versamento di
+2 Se vi sono posti liberi, possono partecipare anche ex militari che non hanno ancora
 
-un contributo alle spese.
-4
-
-Attività della truppa fuori del servizio
-
-512.38
-
-3 La partecipazione dà diritto al soldo, ma è computata sul totale obbligatorio di
-
-giorni di servizio d’istruzione soltanto nel caso dei partecipanti attivi come capiclasse o che esercitano una funzione di quadro nello stato maggiore del corso.
+compiuto 65 anni, previo versamento di un contributo alle spese.21
+3 ... 22
 4 Annualmente è consentito partecipare a un corso d’alpinismo estivo e a uno inver-
 
 nale, ma al massimo a due corsi volontari ai sensi degli articoli 15 e 17.
@@ -299,12 +306,11 @@ Art. 19
 Organizzazione
 
 Nell’ambito delle feste cantonali di tiro possono essere organizzate gare militari.
-Art. 20
+Art. 2023
 
 Partecipazione
 
-La partecipazione non dà diritto al soldo e non è computata sul totale obbligatorio di
-giorni di servizio d’istruzione.
+La partecipazione è possibile al massimo fino al compimento del 65° anno d’età.
 Art. 21
 
 Contributo della Confederazione
@@ -320,9 +326,27 @@ Reclutamento dei funzionari di gara e del personale di servizio
 1 Come funzionari e personale di servizio per i corsi e le gare sono impiegati mili-
 
 tari. Essi possono prestare il servizio anche su base volontaria.
-2 Se necessario, è possibile impiegare ex militari come funzionari di gara volontari o
 
-personale di servizio volontario.
+21
+22
+23
+
+Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013
+(RU 2013 2761).
+Abrogato dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013
+(RU 2013 2761).
+
+5
+
+512.38
+
+Istruzione
+
+2 Se necessario e al più tardi fino al compimento del 65° anno d’età, è possibile
+
+impiegare ex militari come funzionari di gara volontari o personale di servizio
+volontario. 24
 Art. 23
 
 Condizioni quadro per i funzionari di gara e il personale di servizio
@@ -337,14 +361,31 @@ giorni.
 scuole interi, i militari interessati ricevono la sussistenza dalla cucina della propria
 truppa.
 
-5
+Sezione 8: Soldo, computo, materiale e assicurazione25
+Art. 23a26
 
-512.38
+Soldo e computo
 
-Istruzione
+1 I militari che partecipano ad attività secondo il presente capitolo nel quadro di un
 
-Sezione 8:
-Materiale dell’esercito, assicurazione militare e contro gli infortuni
+servizio d’istruzione di base o di un servizio di perfezionamento della truppa
+ricevono il soldo per i corrispondenti giorni.
+2 Gli altri militari che partecipano ad attività secondo il presente capitolo ricevono il
+soldo per complessivamente 10 giorni al massimo l’anno. La partecipazione a gare
+di tiro dell’esercito e a gare militari alle feste cantonali di tiro non dà diritto al soldo.
+3 Ai militari che non hanno ancora adempiuto il totale obbligatorio di giorni di
+
+servizio d’istruzione, i giorni con diritto al soldo sono computati sul totale obbligatorio di giorni d’istruzione se non sono prestati nel quadro di servizi volontari.
+4 Non hanno diritto al soldo:
+
+a.
+
+gli ex militari;
+
+b.
+
+gli altri partecipanti.
+
 Art. 24
 
 Materiale dell’esercito
@@ -355,7 +396,24 @@ per l’organizzazione di corsi e gare.
 2 L’Aggruppamento Difesa decide in merito alla consegna di materiale per grandi
 
 manifestazioni internazionali di sport militare.
+
+24
+25
+26
+
+6
+
+Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013
+(RU 2013 2761).
+Nuovo testo giusta il n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013
+(RU 2013 2761).
+Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+
+Attività della truppa fuori del servizio
+
 Art. 25
+
+512.38
 
 Materiale privato
 
@@ -369,7 +427,7 @@ Assicurazione militare
 
 I militari e gli ex militari che partecipano o collaborano alle attività fuori del servizio
 secondo la presente ordinanza sono assicurati nell’ambito della legge federale del
-19 giugno 19924 sull’assicurazione militare.
+19 giugno 199227 sull’assicurazione militare.
 Art. 27
 
 Assicurazione contro gli infortuni
@@ -378,32 +436,85 @@ L’Aggruppamento Difesa, d’intesa con l’Amministrazione federale delle fina
 conclude un’assicurazione contro gli infortuni per le persone non assicurate presso
 l’assicurazione militare che sono autorizzate a partecipare ad attività fuori del servizio secondo la presente ordinanza.
 
+Capitolo 2a:28 Sport di punta in servizio militare
+Art. 27a
+
+Selezione
+
+1 Il Dipartimento federale della difesa, della protezione della popolazione e dello
+
+sport definisce i criteri sportivi per la selezione quale soldato sport o soldato CISM.
+A tal fine consulta in via preliminare l’associazione mantello dello sport svizzero e
+le rispettive federazioni sportive nazionali.
+2 L’Aggruppamento Difesa decide, su proposta delle rispettive federazioni sportive
+
+nazionali, in merito alla selezione dei soldati sport e dei soldati CISM.
+Art. 27b
+
+Servizi militari
+
+1 I soldati sport possono assolvere la scuola reclute per sportivi di punta.
+2 I soldati sport e i soldati CISM possono ogni anno:
+
+27
+28
+
+a.
+
+utilizzare per lo sport di punta, nel quadro di servizi di perfezionamento della truppa e con computo sul totale obbligatorio di giorni di servizio d’istruzione, al massimo 30 giorni di servizio militare con diritto al soldo;
+
+b.
+
+in via supplementare, prestare, senza computo sul totale obbligatorio di
+giorni di servizio d’istruzione, al massimo 100 giorni l’anno di servizio militare con diritto al soldo.
+
+RS 833.1
+Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+
+7
+
+512.38
+
+Istruzione
+
+3 I capoversi 1 e 2 non sono applicabili ai soldati sport e ai soldati CISM assunti
+
+come militari a contratto temporaneo.
+4 I militari che, dopo aver assolto il totale obbligatorio di giorni di servizio d’istru-
+
+zione, sono impiegati come allenatori, assistenti o funzionari per soldati sport o
+soldati CISM, possono prestare, senza computo sul totale obbligatorio di giorni di
+servizio d’istruzione e al più tardi sino alla fine dell’anno in cui compiono 65 anni,
+al massimo 100 giorni l’anno di servizio militare con diritto al soldo.
+Art. 27c
+
+Allenamenti e gare
+
+Nel quadro dei servizi militari secondo l’articolo 27b o dell’assunzione come militare a contratto temporaneo:
+a.
+
+i soldati sport possono svolgere le giornate di preparazione a gare sportive
+internazionali (quali Giochi olimpici, campionati mondiali e campionati
+europei) nonché le gare;
+
+b.
+
+i soldati CISM possono svolgere corsi d’allenamento per la preparazione alle
+gare CISM nonché le gare CISM.
+
 Capitolo 3: Disposizioni finali
-Art. 285
+Art. 2829
 Art. 29
 
 Esecuzione
 
-L’Aggruppamento Difesa è incaricato dell’esecuzione della presente ordinanza ed
+1 L’Aggruppamento Difesa è incaricato dell’esecuzione della presente ordinanza ed
+
 emana le istruzioni necessarie. Esso disciplina segnatamente i dettagli concernenti:
 a.
 
-4
-5
-
-6
-
 l’attività dei quadri e dei concorrenti nei corsi d’allenamento e nelle gare
 delle differenti discipline del CISM;
-
-RS 833.1
-Abrogato dal n. II 38 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
-Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
-con effetto dal 1° gen. 2007 (RU 2006 4705).
-
-Attività della truppa fuori del servizio
-
-512.38
 
 b.
 
@@ -419,30 +530,62 @@ d.
 l’organizzazione e la partecipazione a gare militari nelle feste cantonali di
 tiro;
 
-e.
+e.30 ...
+2 Esso definisce un organo centrale responsabile:
 
-la durata massima dei servizi del personale per l’organizzazione dei corsi e
-delle gare.
+29
 
+30
+
+8
+
+Abrogato dal n. II 38 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del
+Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale,
+con effetto dal 1° gen. 2007 (RU 2006 4705).
+Abrogata dal n. I dell’O del 21 ago. 2013, con effetto dal 1° ott. 2013 (RU 2013 2761).
+
+Attività della truppa fuori del servizio
+
+512.38
+
+a.
+
+della gestione del fabbisogno di corsi e gare della truppa fuori del servizio;
+
+b.
+
+dell’osservanza delle prescrizioni concernenti il soldo e il computo sul totale
+obbligatorio di giorni di servizio d’istruzione di corsi e gare della truppa
+fuori del servizio.31
+
+3 Esso presenta annualmente al capo dell’esercito un rapporto sui corsi e le gare
+
+della truppa fuori del servizio e ne valuta in tale sede l’ulteriore fabbisogno e
+l’ulteriore utilità per l’esercito.32
 Art. 30
 
 Diritto previgente: abrogazione
 
-L’ordinanza del 28 febbraio 19966 sull’attività della truppa fuori del servizio è abrogata.
+L’ordinanza del 28 febbraio 199633 sull’attività della truppa fuori del servizio è
+abrogata.
 Art. 31
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1º gennaio 2004.
 
-6
+31
+32
+33
 
+Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
+Introdotto dal n. I dell’O del 21 ago. 2013, in vigore dal 1° ott. 2013 (RU 2013 2761).
 [RU 1996 1026, 1999 1295]
 
-7
+9
 
 512.38
 
-8
+10
 
 Istruzione
