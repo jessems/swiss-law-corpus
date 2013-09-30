@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.11"
 title: "Schulgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/110218/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/110225/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20621"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Zug
 412.11
 
 Schulgesetz
-Vom 27. September 1990 (Stand 1. August 2013)
+Vom 27. September 1990 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf die §§ 4 und 41 Bst. b der Kantonsverfassung1),
@@ -45,6 +45,7 @@ verantwortungsbewusst handeln.
 3
 Die Schule vermittelt den Schülern Kenntnisse, Fähigkeiten, Fertigkeiten
 sowie Werthaltungen für ihre persönliche und berufliche Zukunft; sie fördert deren Fachkompetenzen sowie deren Lern-, Selbst- und Sozialkompetenzen. Bildung ist auf lebenslanges Lernen ausgerichtet. *
+
 1)
 
 BGS 111.1
@@ -79,8 +80,8 @@ In besonderen Fällen kann ein Schüler auf Gesuch der Erziehungsberechtigten od
 § 6
 Schuleintritt
 1
-Kinder, die bis Ende Februar das fünfte Altersjahr erfüllen, haben auf Beginn des folgenden Schuljahres den obligatorischen Kindergarten zu besuchen. Erfüllen sie bis Ende Mai das fünfte Altersjahr, sind sie zum Eintritt
-in den obligatorischen Kindergarten berechtigt. *
+Kinder, die bis Ende Februar das fünfte Altersjahr erfüllen, haben auf Beginn des folgenden Schuljahres den obligatorischen Kindergarten zu besuchen. Erfüllen sie bis Ende Mai das fünfte Altersjahr, sind sie zum Eintritt in
+den obligatorischen Kindergarten berechtigt. *
 2
 In besonderen Fällen kann auf Gesuch der Erziehungsberechtigten ein früherer oder späterer Schuleintritt bewilligt werden. *
 3
@@ -157,7 +158,8 @@ Fällen können für den Mittwochnachmittag Ausnahmen bewilligt werden.
 3
 Für die Blockzeiten auf der Kindergarten- und Primarstufe gelten besondere Bestimmungen.
 4
-Auf der Kindergartenstufe bieten die Gemeinden am Vormittag vor Beginn des eigentlichen Unterrichts eine Auffangzeit von 15 Minuten an.
+Auf der Kindergartenstufe bieten die Gemeinden am Vormittag vor Beginn
+des eigentlichen Unterrichts eine Auffangzeit von 15 Minuten an.
 § 11b *
 Stundenplan
 1
@@ -281,8 +283,8 @@ durch diese selber. *
 § 15
 Schulversuche *
 1
-Mit dem Einverständnis der betreffenden Gemeinde können auf Antrag
-des Bildungsrats Schulversuche bewilligt werden. *
+Mit dem Einverständnis der betreffenden Gemeinde können auf Antrag des
+Bildungsrats Schulversuche bewilligt werden. *
 2
 Diese Schulversuche müssen befristet sein, begleitet und ausgewertet werden. Die Erziehungsberechtigen sind über diese Versuche zu informieren.
 3
@@ -352,11 +354,12 @@ ihres Kindes und unter Berücksichtigung seiner Neigungen den Ausbildungsgang zu
 Sie haben insbesondere Anspruch darauf,
 a) von der Schule alle Informationen zu erhalten, die zur Erfüllung ihrer
 elterlichen Rechte und Pflichten notwendig sind;
-b) nach Absprache mit dem Lehrer Einzelgespräche zu führen und
-Schulbesuche zu machen;
-c) über Anordnungen, die ihr Kind betreffen, von der zuständigen Instanz benachrichtigt zu werden;
+b) nach Absprache mit dem Lehrer Einzelgespräche zu führen und Schulbesuche zu machen;
+c) über Anordnungen, die ihr Kind betreffen, von der zuständigen Instanz
+benachrichtigt zu werden;
 d) in die bewerteten Leistungen des eigenen Kindes Einsicht zu nehmen;
-e) über Besonderheiten des Unterrichts, neue Unterrichtsformen und -gegenstände, neue Lehrmittel und -methoden, Schulversuche und Reformen rechtzeitig und angemessen informiert zu werden.
+e) über Besonderheiten des Unterrichts, neue Unterrichtsformen und
+-gegenstände, neue Lehrmittel und -methoden, Schulversuche und Reformen rechtzeitig und angemessen informiert zu werden.
 1)
 
 BGS 412.31
@@ -368,8 +371,7 @@ BGS 412.31
 
 Elternorganisationen können sich an der Gestaltung des Schullebens beteiligen und bei der Entwicklung ihrer Schule mitwirken.
 3a
-Der Kanton kann eine Elternorganisation, welche auf kantonaler Ebene
-tätig ist, finanziell unterstützen. Die Rechte und Pflichten werden durch eine
+Der Kanton kann eine Elternorganisation, welche auf kantonaler Ebene tätig ist, finanziell unterstützen. Die Rechte und Pflichten werden durch eine
 Subventionsvereinbarung festgelegt. *
 4
 Die Zusammenarbeit zwischen Schule, Erziehungsberechtigten und Elternorganisationen ist im Rahmen der gemeindlichen Schulordnung zu regeln.
@@ -440,8 +442,8 @@ Disziplinarmassnahmen
 Gegen Schüler, deren Verhalten zu Beanstandungen Anlass gibt, können
 Disziplinarmassnahmen angeordnet werden.
 2
-Sie sollen erzieherisch sinnvoll sein, dürfen die Würde des Menschen
-nicht verletzen und sollen nicht im Affekt vollzogen werden.
+Sie sollen erzieherisch sinnvoll sein, dürfen die Würde des Menschen nicht
+verletzen und sollen nicht im Affekt vollzogen werden.
 3
 Einem Schüler kann der Ausschluss aus der Schule angedroht werden. Er
 kann befristet oder unbefristet von der Schule ausgeschlossen werden. *
@@ -454,7 +456,9 @@ wird. *
 
 412.11
 2.2. Gemeindliche Schulen
-§ 24bis * …
+§ 24bis *
+
+…
 
 2.2.1. Kindergartenstufe *
 § 25 *
@@ -517,9 +521,8 @@ ist durch gezielte Massnahmen zu gewährleisten. *
 § 31 *
 Kooperative Oberstufe
 1
-Die Sekundar- und Realschule arbeiten als kooperative Oberstufe
-zusammen. In einzelnen Fächern sind schulartenübergreifende Niveaukurse
-mit unterschiedlichen Leistungsanforderungen zu führen.
+Die Sekundar- und Realschule arbeiten als kooperative Oberstufe zusammen. In einzelnen Fächern sind schulartenübergreifende Niveaukurse mit
+unterschiedlichen Leistungsanforderungen zu führen.
 2
 Die Gemeinden können die Werkschule in die kooperative Oberstufe einbeziehen.
 3
@@ -545,7 +548,9 @@ BGS 413.113
 11
 
 412.11
-§ 32bis * …
+§ 32bis *
+
+…
 
 2.2.4. Sonderpädagogik *
 § 33 *
@@ -573,9 +578,8 @@ Es gelten besondere Bestimmungen1). *
 § 34 *
 Sonderschulung
 1
-Die Gemeinden sorgen dafür, dass Kinder, die aus intellektuellen, sozialen, psychischen, physischen Gründen in den gemeindlichen Schulen nicht
-angemessen gefördert werden können, eine entsprechende Sonderschulung
-erhalten.
+Die Gemeinden sorgen dafür, dass Kinder, die aus intellektuellen, sozialen,
+psychischen, physischen Gründen in den gemeindlichen Schulen nicht angemessen gefördert werden können, eine entsprechende Sonderschulung erhalten.
 
 1)
 
@@ -660,8 +664,7 @@ heilpädagogischen Früherziehung entschieden. *
 § 37bis * Talentförderung in Kunst und Sport
 1
 Die Gemeinden sorgen dafür, dass besonders begabte Jugendliche der Sekundarstufe I zur Vorbereitung auf eine Laufbahn im musischen Bereich
-oder auf den Spitzensport im Sinne der entsprechenden interkantonalen
-Vereinbarung Schulen mit angepassten schulorganisatorischen Rahmenbedingungen besuchen können.
+oder auf den Spitzensport im Sinne der entsprechenden interkantonalen Vereinbarung Schulen mit angepassten schulorganisatorischen Rahmenbedingungen besuchen können.
 2
 Der Kanton entscheidet nach der Konsultation von Fachpersonen über die
 Mitfinanzierung der Schulgeldkosten. *
@@ -764,8 +767,8 @@ BGS 412.31
 § 45a *
 Entzug der Lehrberechtigung
 1
-Einer Lehrperson kann bei Vorliegen wichtiger Gründe auf Antrag der Gemeinde die Lehrberechtigung für den Unterricht im Kanton Zug entzogen
-werden.
+Einer Lehrperson kann bei Vorliegen wichtiger Gründe auf Antrag der
+Gemeinde die Lehrberechtigung für den Unterricht im Kanton Zug entzogen werden.
 § 46
 Anstellung
 1
@@ -848,8 +851,7 @@ Unterrichtszeit durchführen. *
 § 54 *
 Beurteilung des beruflichen Auftrages
 1
-Die Erfüllung des beruflichen Auftrags und der vereinbarten Ziele wird
-periodisch beurteilt.
+Die Erfüllung des beruflichen Auftrags und der vereinbarten Ziele wird periodisch beurteilt.
 2
 Die Beurteilung erfolgt im Rahmen von Mitarbeitergesprächen. *
 § 55 *
@@ -890,7 +892,8 @@ Sinn hat er insbesondere folgende Aufgaben:
 a) er genehmigt die Schul- und Leitungsstruktur;
 b) er trifft eine Leistungsvereinbarung mit der Schulleitung und überprüft
 deren Erfüllung;
-c) * er wählt den Rektor und bestimmt die Zuständigkeit für die Anstellung von Prorektoren, Schulleitern sowie von Lehrpersonen.
+c) * er wählt den Rektor und bestimmt die Zuständigkeit für die Anstellung
+von Prorektoren, Schulleitern sowie von Lehrpersonen.
 2
 Er erstattet dem Bildungsrat jährlich Bericht über die Zielerreichung und
 Qualitätsentwicklung der Schule.
@@ -919,8 +922,8 @@ Erziehungsberechtigte mit schulpflichtigen Kindern sind in der Schulkommission a
 § 62 *
 Schulpräsidium
 1
-Der Schulpräsident überwacht den Vollzug der Gesetze, der Beschlüsse
-der kantonalen Schulbehörden und des Gemeinderates.
+Der Schulpräsident überwacht den Vollzug der Gesetze, der Beschlüsse der
+kantonalen Schulbehörden und des Gemeinderates.
 2
 Er gehört dem Gemeinderat an und ist in dessen Vertretung Verbindungsorgan zwischen den gemeindlichen und kantonalen Schulbehörden. Er ist
 Vorgesetzter des Rektors.
@@ -928,7 +931,8 @@ Vorgesetzter des Rektors.
 Er leitet die Sitzungen der Schulkommission. In dringenden Fällen handelt
 er für die Schulkommission und orientiert sie anschliessend über die getroffenen Massnahmen.
 4
-Die Direktion für Bildung und Kultur arbeitet mit der Konferenz der gemeindlichen Schulpräsidenten zusammen.
+Die Direktion für Bildung und Kultur arbeitet mit der Konferenz der
+gemeindlichen Schulpräsidenten zusammen.
 § 63 *
 Schulleitung
 1
@@ -954,7 +958,8 @@ e) * beurteilt die Schulleiter;
 
 412.11
 f) * bewilligt Gesuche für die Intensivweiterbildung;
-g) * bewilligt den Besuch der öffentlichen Schule in einer anderen Gemeinde;
+g) * bewilligt den Besuch der öffentlichen Schule in einer anderen
+Gemeinde;
 h) * entscheidet über den früheren oder späteren Schuleintritt, den Übertritt
 von der Kindergartenstufe in die Primarstufe, die Promotion auf der
 Primarstufe, die Niveauwechsel sowie den Wechsel der Schulart auf
@@ -1008,8 +1013,7 @@ und der mit der heilpädagogischen Früherziehung beauftragten Institution ab;
 entscheidet über die an anerkannte Privatschulen zu gewährenden Beiträge;
 entscheidet über die finanzielle Hilfe an die Auslandschweizerschule;
 legt das wöchentliche Unterrichtspflichtpensum der Schüler fest;
-legt jene Leistungen und Aufwendungen fest, für die Elternbeiträge
-erhoben werden können;
+legt jene Leistungen und Aufwendungen fest, für die Elternbeiträge erhoben werden können;
 legt fest, in welchen Fächern der kooperativen Oberstufe Niveaukurse
 geführt werden;
 entscheidet über Beiträge an Zuger Studierende einer weiterführenden
@@ -1040,12 +1044,16 @@ c) beschliesst Rahmenbedingungen zum Qualitätsentwicklungskonzept
 der gemeindlichen Schulen und überprüft die Einhaltung;
 d) legt die Schwerpunkte für die externe Evaluation fest;
 e) * …
-f) * legt den entsprechenden Weiterbildungsbedarf für die Lehrpersonen
-fest und ordnet notwendige Nachqualifikationen der amtierenden
-Lehrpersonen für bestimmte Lehrtätigkeiten an;
+
 22
 
 412.11
+e1) erlässt für die gemeindlichen Schulen die Lehrpläne mit Stundentafeln
+und genehmigt die Lehrpläne mit Stundentafeln der ersten zwei
+Jahreskurse des 6-jährigen Gymnasiums1);
+f) * legt den entsprechenden Weiterbildungsbedarf für die Lehrpersonen
+fest und ordnet notwendige Nachqualifikationen der amtierenden
+Lehrpersonen für bestimmte Lehrtätigkeiten an;
 g) * legt die Anzahl Wochenlektionen für den Religionsunterricht fest;
 h) * legt für die öffentlich-rechtlichen Schulen die Schulferien fest;
 i) * erteilt Ausnahmebewilligungen für Konferenzen der Lehrpersonen
@@ -1067,8 +1075,7 @@ Beschlüsse, die erhebliche wiederkehrende finanzielle Auswirkungen haben, bedü
 § 66 *
 Direktion für Bildung und Kultur
 1
-Die Direktion für Bildung und Kultur erfüllt alle Aufgaben im Bereich
-Bildung, soweit nicht andere kantonalen Stellen dafür zuständig sind.
+Die Direktion für Bildung und Kultur erfüllt alle Aufgaben im Bereich Bildung, soweit nicht andere kantonalen Stellen dafür zuständig sind.
 2
 Sie stellt dem Regierungsrat und Bildungsrat die entsprechenden Anträge.
 3
@@ -1078,16 +1085,23 @@ Koordination im Schulwesen;
 b) plant und koordiniert mit den gemeindlichen Schulen die Qualitätsentwicklung im Schulwesen und bearbeitet die damit zusammenhängenden Fragen;
 c) bewilligt Schulversuche;
 d) führt die kantonalen Schulentwicklungsprojekte;
-e) ist zuständig für die fachliche Aussensicht der Schulen (externe Evaluation) und erstattet dem Bildungsrat Bericht;
+1)
+
+§ 65 Abs. 3 Bst. e1) wurde bei der Bereinigung der Vorlage Nr. 2198, Laufnummer 14285
+aus Versehen entfernt. Von der Staatskanzlei formlos berichtigt am 19. Mai 2014.
+
+23
+
+412.11
+e)
+
+ist zuständig für die fachliche Aussensicht der Schulen (externe Evaluation) und erstattet dem Bildungsrat Bericht;
 f)
 unterstützt und berät die gemeindlichen Schulbehörden und Schulen;
 g) beschliesst für die obligatorische Schulzeit die Lehrmittel und die dazugehörigen Unterrichtshilfen;
 h) * prüft die Umsetzung der gesetzlichen Bestimmungen;
 i) * entscheidet über befristete oder unbefristete Lehrbewilligungen und
 den Entzug der Lehrberechtigung;
-23
-
-412.11
 j) * bewilligt die Überschreitung der Höchstzahl der Klassengrösse;
 k) * bewilligt die Führung der Sekundarstufe I ohne Aufteilung in Schularten;
 l) * entscheidet über die Mitfinanzierung bei einer Sonderschulung und
@@ -1120,6 +1134,7 @@ Anlagen sowie das erforderliche Schulmobiliar zur Verfügung zu stellen.
 
 24
 
+412.11
 § 70 *
 
 …
@@ -1128,7 +1143,6 @@ Anlagen sowie das erforderliche Schulmobiliar zur Verfügung zu stellen.
 
 …
 
-412.11
 3. Weiterführende Schulen und Hochschulen
 § 72
 Weiterführende Schulen
@@ -1156,6 +1170,13 @@ Der Kanton schafft die Voraussetzungen für den Zugang von Zuger Studenten zu de
 Zu diesem Zweck beteiligt er sich an der Interkantonalen Vereinbarung
 über Hochschulbeiträge1).
 
+1)
+
+SR 414.23
+
+25
+
+412.11
 4. Privatschulen und Privatschulung *
 § 74
 Zulassung
@@ -1164,15 +1185,7 @@ Die Errichtung von Privatschulen ist gewährleistet. Die Privatschulen bedürfen
 2
 Privatschulung ist zulässig, wenn besondere Gründe vorliegen. Sie bedarf
 der Bewilligung. Es gelten dafür besondere Bestimmungen. *
-1)
-
-SR 414.23
-
-25
-
-412.11
 3
-
 Für die Anerkennung privater Sonderschulen gilt zusätzlich § 35 dieses
 Gesetzes. *
 § 75 *
@@ -1194,6 +1207,14 @@ Die Privatschulen haben zu Beginn des Schuljahres und bei einem Neueintritt dem 
 6
 Privatschulen und Privatschulung für ausländische Kinder können anerkannt bzw. bewilligt werden, wenn der Unterricht nach den Lehrplänen des
 Herkunftslands erteilt wird. *
+
+1)
+
+26
+
+BGS 412.112
+
+412.11
 § 76 *
 Andere Schulen
 1
@@ -1207,16 +1228,7 @@ Massnahmen und Entzug
 1
 Unter Androhung des Entzugs werden Massnahmen angeordnet, wenn *
 a) Missstände vorliegen;
-1)
-
-26
-
-BGS 412.112
-
-412.11
-b)
-
-gesetzliche Vorschriften sowie Weisungen kantonaler und gemeindlicher Behörden nicht beachtet werden;
+b) gesetzliche Vorschriften sowie Weisungen kantonaler und gemeindlicher Behörden nicht beachtet werden;
 c) das Lehrziel am Ende der obligatorischen Schulzeit nicht erreicht
 wird;
 d) der Unterricht aus andern Gründen gefährdet ist.
@@ -1241,7 +1253,18 @@ Auslandschweizerschulen
 Der Kanton kann im Sinne des Bundesgesetzes über die Förderung der
 Auslandschweizerschulen2) das Patronat über eine Auslandschweizerschule
 übernehmen.
+
+1)
+2)
+
+BGS 412.31
+SR 418.0
+
+27
+
+412.11
 2
+
 Die Qualität der Schule wird periodisch durch eine fachliche Aussensicht
 geprüft, und es werden Massnahmen zur Qualitätsentwicklung vorgeschlagen (externe Evaluation). *
 3
@@ -1252,15 +1275,6 @@ Ihr kann finanzielle Hilfe gewährt werden. *
 Grundsatz
 1
 Die Allgemeine Weiterbildung bietet Gelegenheit, ausserhalb der schulischen und beruflichen Grundausbildung Kenntnisse und Fähigkeiten zu erwerben oder zu vermehren.
-1)
-2)
-
-BGS 412.31
-SR 418.0
-
-27
-
-412.11
 § 81 *
 Zuständigkeit
 1
@@ -1286,6 +1300,14 @@ Grundsatz
 Die Rechtspflege richtet sich nach den Bestimmungen des Gesetzes über
 den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) 1),
 soweit dieses Gesetz nicht ausdrücklich eine Ausnahme vorsieht.
+
+1)
+
+28
+
+BGS 162.1
+
+412.11
 § 84 *
 Einsprache
 1
@@ -1298,14 +1320,6 @@ Promotion hat.
 b) * einzelne Beurteilungen im Abschlusszeugnis oder die Verweigerung
 des Diploms bei Mittelschulabschlussprüfungen bei der zuständigen
 Prüfungskommission. Der Entscheid ist endgültig, wenn die angefochtene Beurteilung keinen Einfluss auf die Abschlussprüfung hat.
-
-1)
-
-28
-
-BGS 162.1
-
-412.11
 § 85 *
 Verwaltungsbeschwerde
 1
@@ -1334,52 +1348,37 @@ Verwaltungsgerichtsbeschwerde
 Beschwerden gegen Entscheide der zuständigen Direktion gemäss
 § 85 Abs. 1 Bst. a sind in Abweichung von § 83 dieses Gesetzes beim Verwaltungsgericht einzureichen. Die Beschwerdefrist beträgt 30 Tage.
 
+29
+
+412.11
 7. Straf-, Übergangs- und Schlussbestimmungen
 § 87
 Strafbestimmungen
 1
 Soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden,
-wird mit Busse gemäss § 8 des Polizeistrafgesetzes1) bestraft:
+wird gemäss Übertretungsstrafgesetz1) bestraft: *
 a) wer ein Kind an der Erfüllung der Schulpflicht hindert;
 b) wer als gesetzlicher Vertreter ein Kind vorsätzlich oder fahrlässig
 nicht zum Schulbesuch oder zur Befolgung von Anordnungen der
 Schulbehörden anhält;
 c) wer sonstwie diesem Gesetz oder dessen Ausführungsbestimmungen
 zuwiderhandelt.
-
-1)
-
-BGS 311.1
-
-29
-
-412.11
 2
-
 Eine Anzeige an die zuständige kantonale Behörde erfolgt durch den Präsidenten der Schulkommission. In leichten Fällen kann dieser auf eine Anzeige verzichten.
 § 88
 Aufgehobene Erlasse
 1
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden folgende Erlasse aufgehoben:
-a) das Schulgesetz für den Kanton Zug vom 31. Oktober 19681);
+a) das Schulgesetz für den Kanton Zug vom 31. Oktober 19682);
 b) das Gesetz betreffend Förderung freiwilliger Hauswirtschaftskurse
-vom 17. Dezember 19812);
-c) der Kantonsratsbeschluss über die Genehmigung der mit den zugerischen Seminaren und dem Evangelischen Lehrerseminar Zürich abgeschlossenen Verträge vom 17. September 19703);
-d) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten am Lehrerseminar St. Michael, Zug, vom 5. Juli 19734);
-e) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten an den Lehrerseminaren Bernarda Menzingen und Heiligkreuz Cham vom 28. November 19855);
+vom 17. Dezember 19813);
+c) der Kantonsratsbeschluss über die Genehmigung der mit den zugerischen Seminaren und dem Evangelischen Lehrerseminar Zürich abgeschlossenen Verträge vom 17. September 19704);
+d) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten am Lehrerseminar St. Michael, Zug, vom 5. Juli 19735);
+e) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten an den Lehrerseminaren Bernarda Menzingen und Heiligkreuz Cham vom 28. November 19856);
 f)
 der Kantonsratsbeschluss über die Erhöhung der Studienbeiträge an
 die Lehramtskandidaten der Lehrerinnenseminare Bernarda Menzingen und Heiligkreuz Cham sowie des Evangelischen Lehrerseminars
-Zürich vom 5. Juli 19736);
-g) der Kantonsratsbeschluss betreffend Beiträge an ausserkantonale höhere Schulen vom 23. Februar 19787).
-§ 89 *
-Übergangsbestimmungen
-1
-Änderung vom 17. Dezember 1998:
-a) Diese Änderung tritt am 1. August 2000 in Kraft;
-b) Die Einführung der neuen Organisationsform auf der Sekundarstufe I
-erfolgt gestaffelt ab dem 7. Schuljahr;
-c) Der Regierungsrat kann den Gemeinden für die dreijährige Einführungsphase einen Stundenpool für die subventionsberechtigte Freistellung der am Projekt beteiligten Lehrpersonen bewilligen.
+Zürich vom 5. Juli 19737);
 1)
 2)
 3)
@@ -1390,17 +1389,28 @@ c) Der Regierungsrat kann den Gemeinden für die dreijährige Einführungsphase 
 
 30
 
+BGS 312.1
 GS 19, 481
 GS 22, 197
 GS 19, 775
 GS 20, 319
 GS 22, 719
 GS 20, 321
-GS 21, 115
 
 412.11
-2
+g)
 
+der Kantonsratsbeschluss betreffend Beiträge an ausserkantonale höhere Schulen vom 23. Februar 19781).
+
+§ 89 *
+Übergangsbestimmungen
+1
+Änderung vom 17. Dezember 1998:
+a) Diese Änderung tritt am 1. August 2000 in Kraft;
+b) Die Einführung der neuen Organisationsform auf der Sekundarstufe I
+erfolgt gestaffelt ab dem 7. Schuljahr;
+c) Der Regierungsrat kann den Gemeinden für die dreijährige Einführungsphase einen Stundenpool für die subventionsberechtigte Freistellung der am Projekt beteiligten Lehrpersonen bewilligen.
+2
 Änderung in Zusammenhang mit dem Beitritt zum Konkordat über die
 Pädagogische Hochschule Zentralschweiz vom 27. September 2001: Die
 Aufhebung von § 56 Abs. 3, § 57 und § 65 Abs. 3 Bst. e) tritt am 1. August
@@ -1408,14 +1418,13 @@ Aufhebung von § 56 Abs. 3, § 57 und § 65 Abs. 3 Bst. e) tritt am 1. August
 § 89bis * Übergangsbestimmung zum NFA
 1
 Kantonsbeiträge an den Bau, Umbau oder die Erweiterung von gemeindlichen Schulanlagen und deren Erstausstattung werden nur noch für jene Bauvorhaben gewährt,
-a) für welche das vollständige Gesuch um Projektgenehmigung und Beitragszusicherung vor Inkrafttreten der Gesetzesänderung im
-Zusammenhang mit dem 2. Paket der ZFA bei der zuständigen Behörde eingereicht wurde und
+a) für welche das vollständige Gesuch um Projektgenehmigung und Beitragszusicherung vor Inkrafttreten der Gesetzesänderung im Zusammenhang mit dem 2. Paket der ZFA bei der zuständigen Behörde eingereicht wurde und
 b) sofern innert eines Jahres seit der rechtskräftigen Zusicherung mit der
 Ausführung begonnen wird.
 In diesen Fällen gelten die Bestimmungen über das Genehmigungsverfahren
 und die Höhe der Beiträge des bisherigen Rechts (GS 22, 693) weiter.
 2
-...1)
+...2)
 § 90
 Inkrafttreten
 1
@@ -1423,7 +1432,9 @@ Dieses Gesetz tritt unter dem Vorbehalt des Referendums gemäss § 34 der
 Kantonsverfassung auf den 1. August 1991 in Kraft.
 
 1)
+2)
 
+GS 21, 115
 Hinfällige Übergangsbestimmung
 
 31
@@ -2691,6 +2702,7 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
+23.05.2013
 
 38
 
@@ -2721,6 +2733,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.10.2013
 
 Element
 § 74 Abs. 2
@@ -2749,6 +2762,7 @@ Element
 § 85 Abs. 1, a), 6.
 § 85 Abs. 1, a), 7.
 § 85 Abs. 1, a), 8.
+§ 87 Abs. 1
 
 Änderung
 geändert
@@ -2777,6 +2791,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 2013/046
@@ -2805,6 +2820,7 @@ GS 2013/046
 GS 2013/046
 GS 2013/046
 GS 2013/046
+GS 2013/052
 
 412.11
 
@@ -4067,6 +4083,7 @@ Titel 5.
 § 85 Abs. 1, a), 7.
 § 85 Abs. 1, a), 8.
 § 86
+§ 87 Abs. 1
 § 89
 § 89bis
 
@@ -4095,6 +4112,7 @@ Beschluss
 23.05.2013
 23.05.2013
 03.05.2007
+23.05.2013
 27.09.2001
 30.08.2007
 
@@ -4123,6 +4141,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2007
+01.10.2013
 08.12.2001
 01.01.2008
 
@@ -4151,6 +4170,7 @@ eingefügt
 eingefügt
 eingefügt
 totalrevidiert
+geändert
 eingefügt
 eingefügt
 
@@ -4179,6 +4199,7 @@ GS 2013/046
 GS 2013/046
 GS 2013/046
 GS 29, 255
+GS 2013/052
 GS 27, 251
 GS 29, 370
 
