@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 4 10"
 title: "Loi d’application du code pénal suisse et d’autres lois fédérales en matière pénale"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/170222/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/170223/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30922"
 format: "pdf"
 ---
@@ -244,7 +244,7 @@ Art. 24 Protection de personnes en dehors de la procédure
 2 A cet effet, il peut requérir l’intervention ou l’assistance d’autres services de l’Etat.
 Art. 25 Experts officiels
 Revêtent la qualité d’experts officiels (art. 183, al. 2, CPP) :
-a) les spécialistes rattachés à l’institut universitaire de médecine légale;
+a) les spécialistes rattachés au Centre universitaire romand de médecine légale; (6)
 b) les spécialistes travaillant au sein d’un laboratoire reconnu par l’autorité compétente pour effectuer les analyses médicolégales du sang et des urines;
 c) les experts reconnus par l’autorité compétente pour apprécier les résultats de l’analyse du sang et des urines;
 d) les spécialistes travaillant au sein d’un laboratoire désigné par l’autorité compétente comme étant habilité à procéder à des analyses de l’ADN;
@@ -383,7 +383,7 @@ Art. 48 Instruction
 1 Le juge du Tribunal des mineurs est compétent pour procéder à l’instruction (art. 6, al. 2, lettre a, PPMin).
 2 Il exerce les attributions que la procédure pénale applicable aux mineurs confère à l’autorité d’instruction.
 Art. 49 Frais d’exécution
-1 L’office de l’enfance et de la jeunesse (6) fixe la participation des parents du prévenu mineur aux frais des mesures de protection et de l’observation (art. 45, al. 5, PPMin).
+1 L’office de l’enfance et de la jeunesse (7) fixe la participation des parents du prévenu mineur aux frais des mesures de protection et de l’observation (art. 45, al. 5, PPMin).
 2 Il décide si et dans quelle mesure le prévenu mineur disposant d’un revenu régulier de par son travail ou d’une fortune doit participer aux frais d’exécution (art. 45, al. 6, PPMin).
 3 La loi sur la procédure administrative, du 12 septembre 1985, s’applique.
 
@@ -655,12 +655,14 @@ Entrée en vigueur
 11.10.2012
 21.02.2013
 04.03.2013
+26.04.2013
 03.06.2013
 
 03.09.2012
 01.01.2013
 01.06.2013
 04.03.2013
+01.10.2013
 03.06.2013
 
 Modifications :
@@ -671,4 +673,5 @@ a. : 3/ze, 11/5
 3. n.t. : 3/j
 4. n. : 10A
 5. n.t. : rectification selon 7C/1, B 2 05 (4/3b, 4/4)
-6. n.t. : rectification selon 7C/1, B 2 05 (49/1)
+6. n.t. : 25/a
+7. n.t. : rectification selon 7C/1, B 2 05 (49/1)
