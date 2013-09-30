@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convention de Rotterdam du 10 septembre 1998 sur la procédure de consentement préalable en connaissance de cause applicable à certains produits chimiques et pesticides dangereux qui font l'objet d'un commerce international (avec annexes)"
 lang: "fr"
-version: "2012-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20121128/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20121128-fr-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20131001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 26 septembre 20011
 Instrument de ratification déposé par la Suisse le 10 janvier 2002
 Entrée en vigueur pour la Suisse le 24 février 2004
 
-(Etat le 28 novembre 2012)
+(Etat le 1er octobre 2013)
 
 Les Parties à la Convention,
 conscientes des incidences néfastes qu’ont sur la santé des personnes et sur
@@ -54,7 +54,7 @@ RO 2004 3463
 
 0.916.21
 
-Agriculture
+Production agricole
 
 désireuses de veiller à ce que les produits chimiques exportés à partir de leur territoire soient emballés et étiquetés de manière à protéger convenablement la santé des
 personnes et l’environnement, conformément aux principes énoncés dans les Directives de Londres et dans le Code international de conduite,
@@ -173,7 +173,7 @@ aux préparations pesticides extrêmement dangereuses.
 
 0.916.21
 
-Agriculture
+Production agricole
 
 2 Sont exclus du champ d’application de la présente Convention:
 
@@ -305,7 +305,7 @@ vertu du par. 2.
 
 0.916.21
 
-Agriculture
+Production agricole
 
 4 Si les dispositions des par. 2 et 3 ci-dessus ont été appliquées en ce qui concerne
 
@@ -416,7 +416,7 @@ l’étude;
 
 0.916.21
 
-Agriculture
+Production agricole
 
 3.
 
@@ -539,7 +539,7 @@ considéré.
 
 0.916.21
 
-Agriculture
+Production agricole
 
 4 La Partie importatrice accuse réception de la première notification d’exportation
 
@@ -671,7 +671,7 @@ l’adoption d’une législation nationale ou de mesures administratives, ou le
 
 0.916.21
 
-Agriculture
+Production agricole
 
 a.
 
@@ -793,7 +793,7 @@ qu’observateurs. Tout organe ou institution, à caractère national ou interna
 
 0.916.21
 
-Agriculture
+Production agricole
 
 gouvernemental ou non gouvernemental, compétent dans les domaines traités par la
 Convention et ayant informé le Secrétariat de son souhait d’être représenté à une
@@ -915,7 +915,7 @@ d’acceptation ou d’approbation.
 
 0.916.21
 
-Agriculture
+Production agricole
 
 5 La ratification, l’acceptation ou l’approbation d’un amendement est notifiée par
 écrit au Dépositaire. Un amendement adopté conformément au par. 3 entre en vigueur pour les Parties l’ayant accepté le quatre-vingt-dixième jour à compter de la
@@ -1038,7 +1038,7 @@ cas, l’organisation et ses Etats membres ne sont pas habilités à exercer con
 
 0.916.21
 
-Agriculture
+Production agricole
 
 3 Dans leurs instruments de ratification, d’acceptation, d’approbation ou d’adhésion,
 
@@ -1104,7 +1104,7 @@ Fait à Rotterdam, le dix septembre mil neuf cent quatre-vingt dix-huit.
 
 0.916.21
 
-Agriculture
+Production agricole
 
 Annexe I
 
@@ -1191,7 +1191,7 @@ leurs risques respectifs, par exemple:
 
 0.916.21
 
-Agriculture
+Production agricole
 
 Annexe II
 
@@ -1240,23 +1240,23 @@ d.
 
 tient compte du fait qu’un abus intentionnel ne constitue pas en soi une raison suffisante pour inscrire un produit chimique à l’annexe III.
 
+0.916.21
+
 Produits chimiques et pesticides dangereux qui font l’objet du commerce
 international. Procédure de consentement préalable
-
-0.916.21
 
 Annexe III2
 
 2
 
-Ne paraîtra pas dans le RS (RO 2006 3451). Voir l’annexe 2 de l’ordonnance PIC du
+Ne paraîtra pas au RS (RO 2006 3451). Voir l’annexe 2 de l’ordonnance PIC du
 10 nov. 2004 (RS 814.82).
 
 23
 
 0.916.21
 
-Agriculture
+Production agricole
 
 Annexe IV
 
@@ -1387,7 +1387,7 @@ pour inscrire une préparation à l’annexe III.
 
 0.916.21
 
-Agriculture
+Production agricole
 
 Annexe V
 
@@ -1479,7 +1479,7 @@ pour la Suisse depuis le 11 janv. 2006 (RO 2006 3445).
 
 0.916.21
 
-Agriculture
+Production agricole
 
 Art. 3
 1. Si, dans un délai de deux mois après la date de réception de la notification
@@ -1558,7 +1558,7 @@ son opinion individuelle ou dissidente.
 
 0.916.21
 
-Agriculture
+Production agricole
 
 Art. 16
 La sentence est obligatoire pour les parties au différend. Elle lie également toute
@@ -1625,14 +1625,15 @@ et en fournit un état final aux parties.
 
 0.916.21
 
-Agriculture
+Production agricole
 
-Champ d’application le 28 novembre 20124
+Champ d’application le 1er octobre 20134
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Afghanistan
 Afrique du Sud
 Albanie
 Allemagne
@@ -1653,6 +1654,7 @@ Brésil
 Bulgarie
 Burkina Faso
 Burundi
+Cambodge
 Cameroun
 Canada
 Cap-Vert
@@ -1670,9 +1672,8 @@ Costa Rica
 Côte d’Ivoire
 Croatie
 Cuba
-Danemarka
-Djibouti
 
+6 mars
 4 septembre
 9 août
 11 janvier
@@ -1693,6 +1694,7 @@ Djibouti
 25 juillet
 11 novembre
 23 septembre
+1er mars
 20 mai
 26 août
 1er mars
@@ -1710,8 +1712,6 @@ Djibouti
 20 janvier
 16 novembre
 22 février
-15 janvier
-10 novembre
 
 4
 
@@ -1719,6 +1719,7 @@ Djibouti
 
 Entrée en vigueur
 
+2013 A
 2002 A
 2010 A
 2001
@@ -1739,6 +1740,7 @@ Entrée en vigueur
 2000 A
 2002
 2004 A
+2013 A
 2002
 2002 A
 2006 A
@@ -1756,9 +1758,8 @@ Entrée en vigueur
 2004
 2007 A
 2008
-2004
-2004 A
 
+4 juin
 24 février
 7 novembre
 24 février
@@ -1779,6 +1780,7 @@ Entrée en vigueur
 24 février
 24 février
 22 décembre
+30 mai
 24 février
 24 février
 30 mai
@@ -1796,9 +1798,8 @@ Entrée en vigueur
 19 avril
 14 février
 22 mai
-14 avril
-8 février
 
+2013
 2004
 2010
 2004
@@ -1819,6 +1820,7 @@ Entrée en vigueur
 2004
 2004
 2004
+2013
 2004
 2004
 2006
@@ -1836,12 +1838,11 @@ Entrée en vigueur
 2004
 2008
 2008
-2004
-2005
 
 RO 2004 3491, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243,
-2011 3559 et 2013 415. Une version du champ d’application mise à jour est publiée sur le
-site web du DFAE (www.dfae.admin.ch/traites).
+2011 3559, 2013 415 3535.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 Produits chimiques et pesticides dangereux qui font l’objet du commerce
 international. Procédure de consentement préalable
@@ -1851,6 +1852,8 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Danemarka
+Djibouti
 Dominique
 El Salvador
 Emirats arabes unis
@@ -1876,6 +1879,7 @@ Hongrie
 Iles Cook
 Iles Marshall
 Inde
+Indonésie
 Iran
 Irlande
 Israël*
@@ -1892,10 +1896,9 @@ Lesotho
 Lettonie
 Liban
 Libéria
-Libye
-Liechtenstein
-Lituanie
 
+15 janvier
+10 novembre
 30 décembre
 8 septembre
 10 septembre
@@ -1921,6 +1924,7 @@ Lituanie
 29 juin
 27 janvier
 24 mai
+24 septembre
 26 août
 10 juin
 3 octobre
@@ -1937,14 +1941,13 @@ Lituanie
 23 avril
 13 novembre
 22 septembre
-9 juillet
-18 juin
-17 mars
 
 0.916.21
 
 Entrée en vigueur
 
+2004
+2004 A
 2005 A
 1999
 2002 A
@@ -1970,6 +1973,7 @@ Entrée en vigueur
 2004 A
 2003 A
 2005 A
+2013
 2004
 2005 A
 2011
@@ -1986,10 +1990,9 @@ Entrée en vigueur
 2003 A
 2006 A
 2004 A
-2002 A
-2004 A
-2004 A
 
+14 avril
+8 février
 30 mars
 24 février
 24 février
@@ -2015,6 +2018,7 @@ Entrée en vigueur
 27 septembre
 24 février
 22 août
+23 décembre
 24 novembre
 8 septembre
 1er janvier
@@ -2031,10 +2035,9 @@ Entrée en vigueur
 24 février
 11 février
 21 décembre
-24 février
-16 septembre
-15 juin
 
+2004
+2005
 2006
 2004
 2004
@@ -2060,6 +2063,7 @@ Entrée en vigueur
 2004
 2004
 2005
+2013
 2004
 2005
 2012
@@ -2076,20 +2080,20 @@ Entrée en vigueur
 2004
 2007
 2004
-2004
-2004
-2004
 33
 
 0.916.21
 
-Agriculture
+Production agricole
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Libye
+Liechtenstein
+Lituanie
 Luxembourg
 Macédoine
 Madagascar
@@ -2132,10 +2136,10 @@ Rwanda
 Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
 Samoa
-Sénégal
-Serbie
-Singapour
 
+9 juillet
+18 juin
+17 mars
 28 août
 12 août
 22 septembre
@@ -2178,14 +2182,14 @@ Singapour
 14 août
 29 octobre
 30 mai
-20 juillet
-31 juillet
-24 mai
 
 34
 
 Entrée en vigueur
 
+2002 A
+2004 A
+2004 A
 2002
 2010 A
 2004
@@ -2199,7 +2203,7 @@ Entrée en vigueur
 2005 A
 2005 A
 2001
-2011A
+2011 A
 2010 A
 2005
 2007 A
@@ -2228,10 +2232,10 @@ Entrée en vigueur
 2012 A
 2010 A
 2002 A
-2001
-2009 A
-2005 A
 
+24 février
+16 septembre
+15 juin
 24 février
 10 novembre
 21 décembre
@@ -2274,11 +2278,11 @@ Entrée en vigueur
 12 novembre
 27 janvier
 24 février
-24 février
-29 octobre
-22 août
 
 2004
+2004
+2004
+2004
 2010
 2004
 2004
@@ -2320,9 +2324,6 @@ Entrée en vigueur
 2012
 2011
 2004
-2004
-2009
-2005
 
 Produits chimiques et pesticides dangereux qui font l’objet du commerce
 international. Procédure de consentement préalable
@@ -2332,6 +2333,10 @@ Etats parties
 Ratification
 Adhésion (A)
 
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Singapour
 Slovaquie
 Slovénie
 Somalie
@@ -2357,6 +2362,10 @@ Yémen
 Zambie
 Zimbabwe
 
+23 mai
+20 juillet
+31 juillet
+24 mai
 26 janvier
 17 novembre
 26 juillet
@@ -2392,6 +2401,10 @@ c
 
 Entrée en vigueur
 
+2013 A
+2001
+2009 A
+2005 A
 2007 A
 1999
 2010 A
@@ -2417,6 +2430,10 @@ Entrée en vigueur
 2011 A
 2012 A
 
+21 août
+24 février
+29 octobre
+22 août
 26 avril
 24 février
 24 octobre
@@ -2442,6 +2459,10 @@ Entrée en vigueur
 28 avril
 30 mai
 
+2013
+2004
+2009
+2005
 2007
 2004
 2010
@@ -2483,4 +2504,4 @@ Pour le Royaume en Europe.
 
 36
 
-Agriculture
+Production agricole
