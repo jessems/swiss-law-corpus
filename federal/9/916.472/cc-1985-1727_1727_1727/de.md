@@ -4,8 +4,8 @@ sr: "916.472"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727"
 title: "Verordnung vom 30. Oktober 1985 über die Gebühren des Bundesamtes für Lebensmittelsicherheit und Veterinärwesen (Gebührenverordnung BLV)"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20120101-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1727_1727_1727/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1985-1727_1727_1727-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ für Veterinärwesen
 916.472
 
 (Gebührenverordnung BVET)1
-vom 30. Oktober 1985 (Stand am 1. Januar 2012)
+vom 30. Oktober 1985 (Stand am 1. Oktober 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 7 Absatz 2 des Tierschutzgesetzes vom 16. Dezember 20052,
@@ -24,18 +24,23 @@ Artikel 45 Absatz 2 des Lebensmittelgesetzes vom 9. Oktober 19923,
 Artikel 56 des Tierseuchengesetzes vom 1. Juli 19664,
 Artikel 46a des Regierungs- und Verwaltungsorganisationsgesetzes
 vom 21. März 19975,
-Artikel 65 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20006 und
-Anhang 11 des Abkommens vom 21. Juni 19997 zwischen der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über den Handel mit landwirtschaftlichen Erzeugnissen,8
+Artikel 65 Absatz 1 des Heilmittelgesetzes vom 15. Dezember 20006,
+Artikel 20 Absatz 4 des Bundesgesetzes vom 16. März 20127 über den Verkehr
+mit Tieren und Pflanzen geschützter Arten und
+Anhang 11 des Abkommens vom 21. Juni 19998 zwischen der Schweizerischen
+Eidgenossenschaft und der Europäischen Gemeinschaft über den Handel
+mit landwirtschaftlichen Erzeugnissen,9
 verordnet:
 
 1. Kapitel: Allgemeine Bestimmungen
-Art. 19
+Art. 110
 
 Geltungsbereich
 
 Diese Verordnung regelt die Gebühren für Verfügungen und Dienstleistungen des
-Bundesamtes für Veterinärwesen (Bundesamt) in den Bereichen Tiergesundheit,
-Lebensmittel, Tierschutz sowie Artenschutz im internationalen Handel.
+Bundesamtes für Veterinärwesen (BVET) in den Bereichen Tiergesundheit,
+Lebensmittel, Tierschutz sowie im Verkehr mit Tieren und Pflanzen geschützter
+Arten.
 
 AS 1985 1727
 1
@@ -52,26 +57,27 @@ SR 172.010
 6
 SR 812.21
 7
-SR 0.916.026.81
+SR 453
 8
-Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische
-Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2011
-(AS 2010 3953).
+SR 0.916.026.81
 9
-Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
-(AS 2006 2709).
+Fassung gemäss Anhang Ziff. II 4 der V vom 4. Sept. 2013 über den Verkehr mit Tieren
+und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
+10
+Fassung gemäss Anhang Ziff. II 4 der V vom 4. Sept. 2013 über den Verkehr mit Tieren
+und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
 
 1
 
 916.472
-Art. 210
+Art. 211
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Anwendbarkeit der Allgemeinen Gebührenverordnung
 
-Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200411 (AllgGebV).
-Art. 312
+Soweit diese Verordnung keine besondere Regelung enthält, gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 200412 (AllgGebV).
+Art. 313
 
 Gebührenbemessung
 
@@ -84,32 +90,35 @@ des finanziellen Interesses der gebührenpflichtigen Person bemessen.
 Gebühr nach Zeitaufwand bemessen.
 3 Für die Berechnung nach Zeitaufwand gilt ein Stundenansatz von 140 Franken.
 
-Art. 413
+Art. 414
 
 Gebührenzuschlag
 
-Das Bundesamt kann für Verfügungen und Dienstleistungen von aussergewöhnlichem Umfang, besonderer Schwierigkeit oder Dringlichkeit einen Zuschlag bis zu
-50 Prozent der Gebühr erheben.
-Art. 514
+Das BVET15 kann für Verfügungen und Dienstleistungen von aussergewöhnlichem
+Umfang, besonderer Schwierigkeit oder Dringlichkeit einen Zuschlag bis zu 50
+Prozent der Gebühr erheben.
+Art. 516
 
 Auslagen
 
-Über die Auslagen nach Artikel 6 AllgGebV15 hinaus werden folgende Auslagen in
+Über die Auslagen nach Artikel 6 AllgGebV17 hinaus werden folgende Auslagen in
 Rechnung gestellt:
 
-10
 11
 12
 13
 14
 15
+
 16
+17
+18
 
 2
 
 a.
 
-Honorare nach der Verordnung vom 12. Dezember 199616 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen;
+Honorare nach der Verordnung vom 12. Dezember 199618 über die Taggelder und Vergütungen der Mitglieder ausserparlamentarischer Kommissionen;
 
 b.
 
@@ -128,14 +137,18 @@ Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2709).
 Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2709).
+Ausdruck gemäss Anhang Ziff. II 4 der V vom 4. Sept. 2013 über den Verkehr mit Tieren
+und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111). Die Änd.
+wurde im ganzen Text vorgenommen.
 Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2709).
 SR 172.041.1
-SR 172.311
+[AS 1997 167. AS 2009 6137 Ziff. II 2]. Siehe heute: die Art. 8l-8t der Regierungs- und
+Verwaltungsorganisationsverordnung vom vom 25. Nov. 1998 (SR 172.010.1).
 
-Gebühren des Bundesamtes für Veterinärwesen
+Gebührenverordnung BVET
 
-Art. 617
+Art. 619
 
 916.472
 
@@ -143,7 +156,7 @@ Gebühren für grenztierärztliche Untersuchungen
 
 1 Das Zollamt setzt die Gebühr für die grenztierärztliche Untersuchung (Art. 15–18)
 
-nach den für den Zoll geltenden Vorschriften fest. Die Artikel 12 und 14 AllgGebV18 sind nicht anwendbar.
+nach den für den Zoll geltenden Vorschriften fest. Die Artikel 12 und 14 AllgGebV20 sind nicht anwendbar.
 2 Für die Abfertigung ausserhalb der ordentlichen Abfertigungszeiten werden zusätz-
 
 lich zur Pauschalgebühr nach den Ansätzen im 2. Kapitel die Gebühr nach Zeitaufwand und die Reisekosten erhoben.
@@ -151,7 +164,7 @@ lich zur Pauschalgebühr nach den Ansätzen im 2. Kapitel die Gebühr nach Zeita
 
 Gebühr für die grenztierärztliche Untersuchung wird für jede zur Untersuchung angenommene Sendung erhoben, unabhängig davon, ob diese zur Einfuhr
 zugelassen, zurückgewiesen oder sonst wie beanstandet wird.
-Art. 719
+Art. 721
 
 Gebührenbezug
 
@@ -162,7 +175,7 @@ Gebührenzuschlag (Art. 4) wird vom Zollamt zusammen mit der Gebühr für die
 grenztierärztliche Untersuchung nach den für den Zoll geltenden Vorschriften bezogen.
 3 Gebühren bis zu 200 Franken können per Nachnahme bezogen werden.
 
-Art. 820
+Art. 822
 
 Rechtsmittel
 
@@ -171,16 +184,16 @@ Rechtsmittel
 verwaltungsrechtspflege Beschwerde erhoben werden.
 2 Wird eine vom Zollamt erhobene Gebühr (Art. 6) zusammen mit der Zollveranla-
 
-gung angefochten oder bezieht sich die Beschwerde lediglich auf einen Rechnungsfehler, so richten sich Zuständigkeit und Verfahren nach Artikel 109 des Zollgesetzes vom 1. Oktober 192521.
-Art. 9–1422
+gung angefochten oder bezieht sich die Beschwerde lediglich auf einen Rechnungsfehler, so richten sich Zuständigkeit und Verfahren nach Artikel 109 des Zollgesetzes vom 1. Oktober 192523.
+Art. 9–1424
 
-17
-18
 19
 20
 21
-
 22
+23
+
+24
 
 Fassung gemäss Ziff. I der V vom 16. Juni 2006, in Kraft seit 1. Aug. 2006
 (AS 2006 2709).
@@ -202,18 +215,17 @@ Aufgehoben durch Ziff. I der V vom 16. Juni 2006, mit Wirkung seit 1. Aug. 2006
 
 916.472
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 2. Kapitel: Gebührenansätze
-1. Abschnitt: Kontrolle bei der Ein- und Durchfuhr23
-Art. 1524
+1. Abschnitt: Kontrolle bei der Ein- und Durchfuhr25
+Art. 1526
 
 Einfuhrsendungen
 
-1 Die Gebühren für die Kontrollen von Tieren und Tierprodukten bei der Einfuhr
+1 Die Gebühren für die Kontrollen von Sendungen durch den grenztierärztlichen
 
-durch den grenztierärztlichen Dienst und durch die Kontrollorgane nach Artikel 29
-Absatz 1 der Artenschutzverordnung vom 18. April 200725 betragen:
+Dienst bei der Einfuhr von Tieren und Tierprodukten betragen:27
 Fr.
 
 a.
@@ -237,29 +249,40 @@ für Sendungen mit einem Gewicht von über 46 Tonnen
 2 Als
 
 Gewicht gilt das Bruttogewicht (Rohmasse) gemäss Zolltarifgesetz vom
-9. Oktober 198626. Die Gebühr wird proportional mit Bemessungseinheit «je 100 kg
+9. Oktober 198628. Die Gebühr wird proportional mit Bemessungseinheit «je 100 kg
 brutto» berechnet.
-Art. 1627
 
-Durchfuhrsendungen nach einem Mitgliedstaat der
-Europäischen Union
+3 Die Gebühren für die Kontrollen von Sendungen durch die Kontrollorgane nach
 
-Für Durchfuhrsendungen nach der Europäischen Union werden die Ansätze nach
-Artikel 15 erhoben.
-Art. 1728
+Artikel 41 Absatz 1 der Verordnung vom 4. September 201329 über den Verkehr mit
+Tieren und Pflanzen geschützter Arten (VCITES) bei der Einfuhr von Tierexemplaren richten sich nach den Absätzen 1 und 2.30
+4 Die Gebühren für die Kontrollen von Sendungen durch die Kontrollorgane nach
 
-Durchfuhrsendungen aus Drittstaaten nach Drittstaaten
+Artikel 41 Absatz 1 VCITES bei der Einfuhr von Pflanzenexemplaren betragen:
+a.
 
-Für Sendungen aus Drittstaaten, die für Drittstaaten bestimmt sind, beträgt die
-Gebühr pro Sendung 48 Franken; zusätzlich wird je Viertelstunde 32 Franken pro
-Person, die an der Kontrolle beteiligt ist, in Rechnung gestellt.
+für lebende Pflanzen: 30 Franken pro Sendung für die Dokumentenkontrolle
+und 30 Franken pro Sendung für die Identitäts- und die physische Kontrolle;
 
-23
-24
+b.
+
+für Teile von Pflanzen und Erzeugnisse pflanzlicher Herkunft: 60 Franken
+pro Sendung.31
+
+5 Wird bei der Einfuhr lebender Pflanzen eine Gebühr für die Kontrolle nach Arti-
+
+kel 17 der Pflanzenschutzverordnung vom 27. Oktober 201032 erhoben, so wird auf
+die Erhebung der Gebühr nach Absatz 4 Buchstabe a verzichtet.33
+
 25
 26
 27
 28
+29
+30
+31
+32
+33
 
 4
 
@@ -267,80 +290,68 @@ Fassung gemäss Ziff. I der V vom 18. April 2007, in Kraft seit 1. Juli 2007
 (AS 2007 2785).
 Fassung gemäss Ziff. I der V vom 18. April 2007, in Kraft seit 1. Juli 2007
 (AS 2007 2785).
-SR 453
+Fassung gemäss Anhang Ziff. II 4 der V vom 4. Sept. 2013 über den Verkehr mit Tieren
+und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
 SR 632.10
-Fassung gemäss Ziff. I der V vom 18. April 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2785).
-Fassung gemäss Ziff. I der V vom 18. April 2007, in Kraft seit 1. Juli 2007
-(AS 2007 2785).
+SR 453.0
+Eingefügt durch Anhang Ziff. II 4 der V vom 4. Sept. 2013 über den Verkehr mit Tieren
+und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
+Eingefügt durch Anhang Ziff. II 4 der V vom 4. Sept. 2013 über den Verkehr mit Tieren
+und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
+SR 916.20
+Eingefügt durch Anhang Ziff. II 4 der V vom 4. Sept. 2013 über den Verkehr mit Tieren
+und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
+
+Gebührenverordnung BVET
+
+Art. 1634
 
 916.472
 
-Gebühren des Bundesamtes für Veterinärwesen
+Durchfuhrsendungen nach einem Mitgliedstaat der
+Europäischen Union
 
-Art. 17a29
+Für Durchfuhrsendungen nach der Europäischen Union werden die Ansätze nach
+Artikel 15 erhoben.
+Art. 1735
+
+Durchfuhrsendungen aus Drittstaaten nach Drittstaaten
+
+Für Sendungen aus Drittstaaten, die für Drittstaaten bestimmt sind, beträgt die
+Gebühr pro Sendung 48 Franken; zusätzlich wird je Viertelstunde 32 Franken pro
+Person, die an der Kontrolle beteiligt ist, in Rechnung gestellt.
+Art. 17a36
 
 Ein- und Durchfuhrsendungen ohne Voranmeldung
 
 Für Sendungen, die ohne die nach Artikel 4 Buchstabe a der Verordnung vom
-18. April 200730 über die Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr oder nach Artikel 4 Buchstabe a der Verordnung vom 27. August 200831
+18. April 200737 über die Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr oder nach Artikel 4 Buchstabe a der Verordnung vom 27. August 200838
 über die Ein- und Durchfuhr von Tierprodukten aus Drittstaaten im Luftverkehr
 erforderliche Voranmeldung ein- oder durchgeführt werden, wird für die Umtriebe
 eine Zusatzgebühr von 150 Franken erhoben.
-Art. 1832
+Art. 1839
 
 Bewilligungen
 
 Die Gebühren für das Ausstellen von Bewilligungen sind in den Ansätzen nach den
 Artikeln 15–17 inbegriffen.
 
-2. Abschnitt:33 Ausfuhrbescheinigungen
+2. Abschnitt:40 Ausfuhrbescheinigungen
 Art. 19
 Die Gebühren für Ausfuhrbescheinigungen betragen 10–60 Franken.
 
-3. Abschnitt:
-Bewilligung von Aufstallungssystemen und Stalleinrichtungen
-Art. 20
-1 Für die Behandlung eines Bewilligungsgesuchs für Aufstallungssysteme und Stall-
+34
+35
+36
+37
+38
+39
+40
 
-einrichtungen werden die folgenden Gebühren erhoben:
-Fr.
-
-29
-30
-31
-32
-33
-
-a.
-
-eine Grundgebühr für Bewilligungen, die ohne
-besondere Abklärungen ohne weiteres erteilt werden
-können
-
-b.
-
-eine Gebühr für zusätzliche Abklärungen bis zu einem
-halben Tag, ohne Betriebsbesuch
-
-100.—
-
-c.
-
-eine Gebühr für zusätzliche Abklärungen bis zu einem
-halben Tag, mit Betriebsbesuch
-
-150.—
-
-d.
-
-eine Gebühr für zusätzliche Abklärungen pro Tag, mit
-oder ohne Betriebsbesuch
-
-350.—
-
-20.— bis 50.—
-
+Fassung gemäss Ziff. I der V vom 18. April 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2785).
+Fassung gemäss Ziff. I der V vom 18. April 2007, in Kraft seit 1. Juli 2007
+(AS 2007 2785).
 Eingefügt durch Ziff. I der V vom 27. Aug. 2008, in Kraft seit 1. Okt. 2008
 (AS 2008 4193).
 SR 916.443.12
@@ -354,28 +365,90 @@ Fassung gemäss Ziff. I der V vom 18. April 2007, in Kraft seit 1. Juli 2007
 
 916.472
 
-Landwirtschaft
+Landwirtschaftliche Produktion
+
+3. Abschnitt:
+Bewilligung von Aufstallungssystemen und Stalleinrichtungen
+Art. 20
+1 Für die Behandlung eines Bewilligungsgesuchs für Aufstallungssysteme und Stall-
+
+einrichtungen werden die folgenden Gebühren erhoben:
+Fr.
+
+a.
+
+eine Grundgebühr für Bewilligungen, die ohne
+besondere Abklärungen ohne weiteres erteilt werden
+können
+
+b.
+c.
+d.
+
+20.— bis 50.—
+
+eine Gebühr für zusätzliche Abklärungen bis zu einem
+halben Tag, ohne Betriebsbesuch
+
+100.—
+
+eine Gebühr für zusätzliche Abklärungen bis zu einem
+halben Tag, mit Betriebsbesuch
+
+150.—
+
+eine Gebühr für zusätzliche Abklärungen pro Tag, mit
+oder ohne Betriebsbesuch
+
+350.—
 
 2 Zusätzlich zu den Gebühren werden die folgenden Auslagen in Rechnung gestellt:
 
 a.
 
 die Auslagen für Übernachtungen bei mehrtägigen Betriebsbesuchen nach
-der Beamtenordnung (1) vom 10. November 195934;
+der Beamtenordnung (1) vom 10. November 195941;
 
 b.
 
 die Auslagen für Material;
 
-c.35
+c.42
 
-die Auslagen für die praktische Prüfung (Art. 82 Abs. 2 der Tierschutzverordnung vom 23. April 200836).
+die Auslagen für die praktische Prüfung (Art. 82 Abs. 2 der Tierschutzverordnung vom 23. April 200843).
 
-3a. Abschnitt:37 Genehmigung der Pläne für Schlachtanlagen
+3a. Abschnitt:44 Genehmigung der Pläne für Schlachtanlagen
 Art. 20a
-1 Das Bundesamt erhebt für die Genehmigung der Pläne von Schlachtanlagen die
+1 Das BVET erhebt für die Genehmigung der Pläne von Schlachtanlagen die folgen-
 
-folgenden Gebühren und Auslagen:
+den Gebühren und Auslagen:
+
+41
+
+42
+
+43
+44
+
+6
+
+[AS 1959 1103, 1962 279 1229, 1964 595, 1968 111 1615, 1971 70, 1973 133 320,
+1974 1, 1976 2699, 1977 1413 Ziff. I und II 2155, 1979 1287, 1982 938, 1984 394 1285,
+1986 193 2091, 1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145
+1380 1642, 1992 3, 1993 820 Anhang Ziff. 1 1565 Art. 13 Abs. 1 2812, 1994 2 269 364,
+1995 3 3867 Anhang Ziff. 8 5067, 1997 230 299, 1998 726, 2000 419 Anhang
+Ziff. 1 2953. AS 2001 2197 Anhang Ziff. I 2]
+Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische
+Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2011
+(AS 2010 3953).
+SR 455.1
+Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995, in Kraft seit
+1. Juli 1995 (AS 1995 1666).
+
+916.472
+
+Gebührenverordnung BVET
+
 Fr.
 
 a.
@@ -402,40 +475,14 @@ für die Plangenehmigung
 
 ausserhalb des Genehmigungsverfahrens.
 
-34
-
-35
-
-36
-37
-
-6
-
-[AS 1959 1103, 1962 279 1229, 1964 595, 1968 111 1615, 1971 70, 1973 133 320,
-1974 1, 1976 2699, 1977 1413 Ziff. I und II 2155, 1979 1287, 1982 938, 1984 394 1285,
-1986 193 2091, 1987 941, 1988 7, 1989 8 1217, 1990 102 1736, 1991 1075 1078 1145
-1380 1642, 1992 3, 1993 820 Anhang Ziff. 1 1565 Art. 13 Abs. 1 2812, 1994 2 269 364,
-1995 3 3867 Anhang Ziff. 8 5067, 1997 230 299, 1998 726, 2000 419 Anhang
-Ziff. 1 2953. AS 2001 2197 Anhang Ziff. I 2]
-Fassung gemäss Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische
-Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2011
-(AS 2010 3953).
-SR 455.1
-Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995, in Kraft seit
-1. Juli 1995 (AS 1995 1666).
-
-916.472
-
-Gebühren des Bundesamtes für Veterinärwesen
-
 4. Abschnitt:
-Kontrollen für die Ausfuhr von Tieren und tierischen Erzeugnissen38
-Art. 2139
-Art. 21a40
+Kontrollen für die Ausfuhr von Tieren und tierischen Erzeugnissen45
+Art. 2146
+Art. 21a47
 
-Dienstleistungen des Bundesamtes
+Dienstleistungen des BVET
 
-Das Bundesamt erhebt für seine Dienstleistungen die folgenden Gebühren:
+Das BVET erhebt für seine Dienstleistungen die folgenden Gebühren:
 Fr.
 
 a.
@@ -456,11 +503,32 @@ Gebühr nach Zeitaufwand zuzüglich Auslagen für:
 1. Prüfen von Bauplänen,
 2. Übersichtsuntersuchungen.
 
-5. Abschnitt:41 Prüfung immunologischer Erzeugnisse
+5. Abschnitt:48 Prüfung immunologischer Erzeugnisse
 Art. 22
 1 Die Gebühren für die Prüfungen und Kontrollen immunologischer Erzeugnisse
 
 nach der Heilmittel- und der Tierseuchengesetzgebung betragen für:
+
+45
+46
+47
+48
+
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1422).
+Aufgehoben durch Ziff. I der V vom 18. April 2007, mit Wirkung seit 1. Juli 2007
+(AS 2007 2785).
+Eingefügt durch Art. 89 Ziff. 6 der EDAV vom 20. April 1988 (AS 1988 800). Fassung
+gemäss Ziff. I der V vom 18. April 2007, in Kraft seit 1. Juli 2007 (AS 2007 2785).
+Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
+(AS 2002 1422).
+
+7
+
+916.472
+
+Landwirtschaftliche Produktion
+
 Fr.
 
 a.
@@ -486,55 +554,49 @@ die Kontrolle eines Herstellungssatzes
 
 dert in Rechnung gestellt.
 
-38
-39
-40
-41
-
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1422).
-Aufgehoben durch Ziff. I der V vom 18. April 2007, mit Wirkung seit 1. Juli 2007
-(AS 2007 2785).
-Eingefügt durch Art. 89 Ziff. 6 der EDAV vom 20. April 1988 (AS 1988 800). Fassung
-gemäss Ziff. I der V vom 18. April 2007, in Kraft seit 1. Juli 2007 (AS 2007 2785).
-Fassung gemäss Ziff. I der V vom 8. März 2002, in Kraft seit 1. Juni 2002
-(AS 2002 1422).
-
-7
-
-916.472
-
-Landwirtschaft
-
-6. Abschnitt:42 …
+6. Abschnitt:49 …
 Art. 23
 
-7. Abschnitt:43 …
+7. Abschnitt:50 …
 Art. 24
 
-8. Abschnitt:44
+8. Abschnitt:51
 Weiterbildung und Prüfung für Funktionen im öffentlichen
-Veterinärwesen45
+Veterinärwesen52
 Art. 24a
-1 Das
+1 Das BVET erhebt für die Weiterbildung im öffentlichen Veterinärwesen höchstens
 
-Bundesamt erhebt für die Weiterbildung im öffentlichen Veterinärwesen
-höchstens folgende Gebühr:46
-Fr.
+folgende Gebühr:53
 
-42
-43
-44
+49
+50
+51
 
-45
+52
 
-46
-
-47
-
-48
+53
 
 8
+
+Aufgehoben durch Ziff. I der V vom 27. Aug. 2008, mit Wirkung seit 1. Okt. 2008
+(AS 2008 4193).
+Aufgehoben durch Ziff. I der V vom 8. März 2002, mit Wirkung seit 1. Juni 2002
+(AS 2002 1422).
+Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995 (AS 1995 1666).
+Fassung gemäss Anhang 2 Ziff. 6 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
+(AS 2007 561).
+Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
+Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
+
+Gebührenverordnung BVET
+
+916.472
+Fr.
 
 a.
 
@@ -554,39 +616,15 @@ für amtliche Fachexpertinnen und Fachexperten
 
 2500.–
 
-d.47 für amtliche Fachassistentinnen und Fachassistenten
+d.54 für amtliche Fachassistentinnen und Fachassistenten
 Schlachttier- und Fleischuntersuchung
 
 1000.–
 
-e.48 für amtliche Fachassistentinnen und Fachassistenten
+e.55 für amtliche Fachassistentinnen und Fachassistenten
 für weitere Aufgaben
 
 1000.–
-
-Aufgehoben durch Ziff. I der V vom 27. Aug. 2008, mit Wirkung seit 1. Okt. 2008
-(AS 2008 4193).
-Aufgehoben durch Ziff. I der V vom 8. März 2002 (AS 2002 1422).
-Eingefügt durch Ziff. I der Fleischhygieneverordnung vom 1. März 1995 (AS 1995 1666).
-Fassung gemäss Anhang 2 Ziff. 6 der V vom 24. Jan. 2007 über die Aus-, Weiter- und
-Fortbildung der Personen im öffentlichen Veterinärdienst, in Kraft seit 1. April 2007
-(AS 2007 561).
-Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
-Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
-(AS 2011 5803).
-Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
-Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
-(AS 2011 5803).
-Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
-Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
-(AS 2011 5803).
-Eingefügt durch Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
-Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
-(AS 2011 5803).
-
-Gebühren des Bundesamtes für Veterinärwesen
-
-916.472
 
 2 Es erhebt für die Prüfung folgende Gebühren:
 
@@ -608,12 +646,12 @@ für amtliche Fachexpertinnen und Fachexperten
 
 600.–
 
-d.49 für amtliche Fachassistentinnen und Fachassistenten
+d.56 für amtliche Fachassistentinnen und Fachassistenten
 Schlachttier- und Fleischuntersuchung
 
 400.–
 
-e.50 für amtliche Fachassistentinnen und Fachassistenten
+e.57 für amtliche Fachassistentinnen und Fachassistenten
 für weitere Aufgaben
 
 400.–
@@ -622,11 +660,44 @@ für weitere Aufgaben
 
 eine Gebühr von 50 Franken.
 
-9. Abschnitt:51 Benutzung des Informationssystems E-Tierversuche
+9. Abschnitt:58 Benutzung des Informationssystems E-Tierversuche
 Art. 24b
-1 Das Bundesamt erhebt für die Benutzung des Informationssystems E-Tierversuche
+1 Das BVET erhebt für die Benutzung des Informationssystems E-Tierversuche von
 
-von den Kantonen folgende Gebühren:
+den Kantonen folgende Gebühren:
+
+54
+
+55
+
+56
+
+57
+
+58
+
+Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
+Eingefügt durch Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
+Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
+Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
+Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
+(AS 2011 5803).
+Eingefügt durch Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische
+Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2012
+(AS 2010 3953).
+
+9
+
+916.472
+
+Landwirtschaftliche Produktion
+
 Fr.
 
 a.
@@ -665,32 +736,9 @@ Fortbildung
 
 60.– bis 80.–
 
-2 Übernimmt das Bundesamt die Aufgaben eines Kantons, der selbst nicht mit dem
-
+2 Übernimmt das BVET die Aufgaben eines Kantons, der selbst nicht mit dem
 Informationssystem E-Tierversuche arbeitet, so beträgt die Gebühr das Zweifache
 des Betrages nach Absatz 1.
-
-49
-
-50
-
-51
-
-Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
-Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
-(AS 2011 5803).
-Fassung gemäss Anhang 2 Ziff. II 8 der V vom 16. Nov. 2011 über die Aus-, Weiter- und
-Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012
-(AS 2011 5803).
-Eingefügt durch Anhang 2 Ziff. 2 der V vom 1. Sept. 2010 über das elektronische
-Informationssystem zur Verwaltung der Tierversuche, in Kraft seit 1. Jan. 2012
-(AS 2010 3953).
-
-9
-
-916.472
-
-Landwirtschaft
 
 3. Kapitel: Schlussbestimmungen
 Art. 25
@@ -701,11 +749,11 @@ Es werden aufgehoben:
 1.
 
 die Gebührenverordnung des Bundesamtes für Veterinärwesen vom 13. Juni
-197752;
+197759;
 
 2.
 
-der Gebührentarif vom 1. April 197253 für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach
+der Gebührentarif vom 1. April 197260 für die grenztierärztliche Untersuchung von vorübergehend in die Bundesrepublik Deutschland oder nach
 Österreich ausgeführtem Sömmerungs- und Winterungsvieh.
 
 Art. 26
@@ -713,16 +761,16 @@ Art. 26
 Übergangsbestimmung
 
 Für Dienstleistungen, die vor dem Inkrafttreten dieser Verordnung erbracht worden
-sind, gilt die bisherige Gebührenverordnung54.
+sind, gilt die bisherige Gebührenverordnung61.
 Art. 27
 
 Inkrafttreten
 
 Diese Verordnung tritt am 1. Januar 1986 in Kraft.
 
-52
-53
-54
+59
+60
+61
 
 10
 
@@ -732,12 +780,12 @@ Diese Verordnung tritt am 1. Januar 1986 in Kraft.
 [AS 1977 1230, 1979 2634 Art. 2 Ziff. 7, 1981 1248 Art. 24 Ziff. 2,
 1986 1408 Art. 72 Ziff. 5]
 
-Gebühren des Bundesamtes für Veterinärwesen
+Gebührenverordnung BVET
 
 916.472
-Anhang55
+Anhang62
 
-55
+62
 
 Eingefügt durch Ziff. II der V vom 8. März 2002 (AS 2002 1422). Aufgehoben durch
 Ziff. I der V vom 18. April 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2785).
@@ -748,4 +796,4 @@ Ziff. I der V vom 18. April 2007, mit Wirkung seit 1. Juli 2007 (AS 2007 2785).
 
 12
 
-Landwirtschaft
+Landwirtschaftliche Produktion
