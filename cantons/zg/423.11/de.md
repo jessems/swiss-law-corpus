@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "423.11"
 title: "Gesetz über Denkmalpflege, Archäologie und Kulturgüterschutz"
 lang: "de"
-version: "2013-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/423.11/versions/1070/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/423.11/versions/1230/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20599"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über Denkmalpflege, Archäologie und Kulturgüterschutz
 
 (Denkmalschutzgesetz)
 
-Vom 26. April 1990 (Stand 1. Januar 2013)
+Vom 26. April 1990 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -284,7 +284,7 @@ beschliesst:
 
 ###### § 40 Strafbestimmung
 
-<sup>1</sup> Wer eine in diesem Gesetz angeordnete Meldepflicht verletzt, wer ein Verbot missachtet, das der Regierungsrat gestützt auf dieses Gesetz erlassen hat, wer eine bei der Gewährung eines Beitrages an die Erhaltung oder Instandstellung eines geschützten Denkmals gestellte Bedingung nicht erfüllt, wird nach § 8 des Polizeistrafgesetzes[^16] bestraft. Die Bestrafung gemäss dem Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966[^17] bleibt vorbehalten.
+<sup>1</sup> Wer eine in diesem Gesetz angeordnete Meldepflicht verletzt, wer ein Verbot missachtet, das der Regierungsrat gestützt auf dieses Gesetz erlassen hat, wer eine bei der Gewährung eines Beitrages an die Erhaltung oder Instandstellung eines geschützten Denkmals gestellte Bedingung nicht erfüllt, wird gemäss Übertretungsstrafgesetz[^16] bestraft. Die Bestrafung gemäss dem Bundesgesetz über den Schutz der Kulturgüter bei bewaffneten Konflikten vom 6. Oktober 1966[^17] bleibt vorbehalten. \*
 
 ###### § 41 Bedeutung der bisherigen Verzeichnisse
 
@@ -328,6 +328,7 @@ GS 23, 545
 | 30.06.2011 | 01.01.2012 | § 6 Abs. 1 | geändert | GS 31, 221 |
 | 27.10.2011 | 01.01.2012 | § 27 | aufgehoben | GS 31, 377 |
 | 29.03.2012 | 01.01.2013 | § 5a | eingefügt | GS 31, 507 |
+| 23.05.2013 | 01.10.2013 | § 40 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -349,6 +350,7 @@ GS 23, 545
 | § 27 | 27.10.2011 | 01.01.2012 | aufgehoben | GS 31, 377 |
 | § 27 Abs. 3 | 29.08.2006 | 01.01.2007 | geändert | GS 28, 779 |
 | § 34 Abs. 2 | 02.06.2005 | 01.01.2006 | geändert | GS 28, 415 |
+| § 40 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
 [^1]: BGS 111.1
 [^2]: SR 451
