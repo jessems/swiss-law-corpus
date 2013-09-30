@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "943.11"
 title: "Gesetz über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern"
 lang: "de"
-version: "2009-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/943.11/versions/324/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/943.11/versions/1246/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19868"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Gastgewerbe und den Kleinhandel mit gebrannten Wassern
 
 (Gastgewerbegesetz)
 
-Vom 25. Januar 1996 (Stand 1. Januar 2009)
+Vom 25. Januar 1996 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -216,7 +216,7 @@ beschliesst:
 
 ###### § 29 Strafandrohung
 
-<sup>1</sup> Widerhandlungen gegen Vorschriften dieses Gesetzes werden gemäss den Bestimmungen des Polizeistrafgesetzes[^6] geahndet, soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden.
+<sup>1</sup> Widerhandlungen gegen Vorschriften dieses Gesetzes werden gemäss Übertretungsstrafgesetz[^6] geahndet, soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden. \*
 
 <sup>2</sup> Geeignete Verwaltungsmassnahmen können unabhängig vom Ausgang eines allfälligen Strafverfahrens angeordnet werden.
 
@@ -252,6 +252,7 @@ GS 25, 229
 | 22.12.1998 | 01.01.1999 | § 5 Abs. 1 | geändert | GS 26, 191 |
 | 28.08.2008 | 01.01.2009 | § 26 Abs. 1 | geändert | GS 29, 933 |
 | 28.08.2008 | 01.01.2009 | § 28 | aufgehoben | GS 29, 933 |
+| 23.05.2013 | 01.10.2013 | § 29 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -261,13 +262,14 @@ GS 25, 229
 | § 5 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 26 Abs. 1 | 28.08.2008 | 01.01.2009 | geändert | GS 29, 933 |
 | § 28 | 28.08.2008 | 01.01.2009 | aufgehoben | GS 29, 933 |
+| § 29 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
 [^1]: SR 101
 [^2]: SR 680
 [^3]: BGS 111.1
 [^4]: BGS 641.1
 [^5]: BGS 162.1
-[^6]: BGS 311.1
+[^6]: BGS 312.1
 [^7]: GS 22, 519
 [^8]: GS 20, 747
 [^9]: GS 20, 565
