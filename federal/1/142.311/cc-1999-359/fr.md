@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1)"
 short: "OA 1"
 lang: "fr"
-version: "2011-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20110101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20110101-fr-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-359-20131001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’asile relative à la procédure
 142.311
 
 (Ordonnance 1 sur l’asile, OA 1)
-du 11 août 1999 (Etat le 1er janvier 2011)
+du 11 août 1999 (Etat le 1er octobre 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 119 de la loi du 26 juin 1998 sur l’asile1 (LAsi2),
@@ -67,8 +67,7 @@ RO 1999 2302
 RS 142.31
 2
 Nouvelle expression selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 5577). Il a été tenu compte de cette modification dans tout le
-présent texte.
+1er janv. 2008 (RO 2007 5577). Il a été tenu compte de cette mod. dans tout le texte.
 3
 Nouvelle teneur selon le ch. I 4 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
 depuis le 12 déc. 2008 (RO 2008 5421).
@@ -121,13 +120,12 @@ lorsqu’une telle mesure s’avère provisoirement nécessaire pour traiter les
 demandes d’asile de façon particulièrement efficace et rapide en raison du
 nombre des requêtes ou de la situation sur le plan du personnel;
 
-c.8 lorsque, conformément à l’art. 29, al. 4, de la loi, le requérant est directement
-entendu sur ses motifs au centre d’enregistrement et attribué à un canton où
-une autre langue officielle est parlée.
+c.8 lorsque, conformément à l’art. 29, al. 4, LAsi, le requérant est directement
+entendu sur ses motifs au centre d’enregistrement ou dans un centre spécifique visé à l’art. 26, al. 1bis, LAsi et attribué à un canton où une autre langue
+officielle est parlée.
 
 5
 6
-
 7
 8
 
@@ -136,12 +134,12 @@ une autre langue officielle est parlée.
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
 Nouvelle expression selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 5577). Il a été tenu compte de cette modification dans tout le
-présent texte.
+1er janv. 2008 (RO 2007 5577). Il a été tenu compte de cette mod. dans tout le texte.
 Nouvelle teneur selon le ch. I de l’O du 8 mai 2002, en vigueur depuis le 2 août 2002
 (RO 2002 2046).
-Introduite par le ch. I de l’O du 8 mai 2002, en vigueur depuis le 2 août 2002
-(RO 2002 2046).
+Introduite par le ch. I de l’O du 8 mai 2002 (RO 2002 2046). Nouvelle teneur selon le
+ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015
+(RO 2013 3065).
 
 142.311
 
@@ -189,9 +187,9 @@ des aspects particuliers de la minorité.
 
 10
 
-Nouvelle teneur selon le ch. I 3 de l’O du 15 nov. 2006 sur les modifications dans le
-domaine des migrations en relation avec la loi sur le partenariat, en vigueur depuis le
-1er janv. 2007 (RO 2006 4869).
+Nouvelle teneur selon le ch. I 3 de l’O du 15 nov. 2006 sur les mod. dans le domaine des
+migrations en relation avec la loi sur le partenariat, en vigueur depuis le 1er janv. 2007
+(RO 2006 4869).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5577).
 
@@ -210,15 +208,15 @@ Droit à un conseiller juridique et à un représentant légal
 ou dans un centre d’enregistrement, par écrit ou d’une autre manière appropriée et
 dans une langue qui leur est compréhensible, de la possibilité qu’ils ont de faire
 appel à un conseiller juridique ou à un représentant légal.
-2 L’ODM donne aux requérants d’asile, dans les aéroports et les centres d’enregis-
+2 L’ODM donne aux requérants d’asile, dans les aéroports, les centres d’enregistre-
 
-trement, les moyens de recourir à un conseiller juridique ou à un représentant légal.
-3 Les contacts entre le conseiller juridique ou le représentant légal et son mandant
+ment et les centres spécifiques visés à l’art. 26, al. 1bis, LAsi, les moyens de faire
+appel à un conseiller juridique ou à un représentant légal.12
+3 Le département édicte dans une ordonnance des dispositions sur les modalités des
 
-doivent être permis dans le cadre de l’ordonnance du DFJP du 24 novembre 2007
-relative à l’exploitation des logements de la Confédération dans le domaine de
-l’asile12.
-Art. 7b13
+contacts personnels entre le conseiller juridique ou le représentant légal et son
+mandant.13
+Art. 7b14
 
 Emoluments pour prestations
 (art. 17a LAsi)
@@ -227,7 +225,7 @@ L’ODM ne perçoit aucun émolument pour les prestations qu’il fournit à d�
 autorités fédérales, de même qu’aux autorités cantonales ou communales, et ne
 facture aucun frais, dans la mesure où ces autorités font elles-mêmes usage de ces
 prestations.
-Art. 7c14
+Art. 7c15
 
 Emoluments pour demandes de réexamen et demandes multiples
 (art. 17b LAsi)
@@ -241,7 +239,7 @@ procédures d’une durée extraordinaire ou d’une difficulté particulière.
 3 Les taxes spéciales ne peuvent servir à couvrir l’avance de frais.
 4 Pour autant que la présente ordonnance ne prévoie pas de réglementation spéciale,
 
-les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments15
+les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments16
 s’appliquent.
 
 11
@@ -250,15 +248,18 @@ s’appliquent.
 13
 14
 15
+16
 
 4
 
-Introduit par le ch. I 1 de l’O du 8 nov. 2006 sur la modification d’ordonnances liée
-à l’entrée en vigueur partielle des modifications du 16 déc. 2005 de la loi sur l’asile, de la
-LF sur l’assurance-maladie et de la LF sur l’assurance-vieillesse et survivants,
-(RO 2006 4739). Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis
-le 1er janv. 2008 (RO 2007 5577).
-RS 142.311.23
+Introduit par le ch. I 1 de l’O du 8 nov. 2006 sur la mod. d’O liée à l’entrée en vigueur
+partielle des mod. du 16 déc. 2005 de la LF sur l’asile, de la LF sur l’assurance-maladie et
+de la LF sur l’assurance-vieillesse et survivants, (RO 2006 4739). Nouvelle teneur selon
+le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5577).
+Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
+28 sept. 2015 (RO 2013 3065).
+Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
+28 sept. 2015 (RO 2013 3065).
 Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5577).
 Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
@@ -301,49 +302,9 @@ purgent une peine doivent être adressées aux autorités cantonales.
 
 leur demande d’asile directement auprès des autorités du canton de séjour de ces
 derniers.
-Art. 9
-
-Autorisation de résidence
-(art. 19, al. 2, LAsi)
-
-La personne qui dépose une demande d’asile auprès des autorités cantonales est supposée posséder, sous réserve de l’art. 8, al. 3 et 4, une autorisation d’établissement
-ou de séjour encore valable.
-Art. 10
-
-Procédure auprès de la représentation suisse à l’étranger
-(art. 20, al. 1, LAsi)
-
-1 La représentation suisse à l’étranger procède, en règle générale, à l’audition du
-
-requérant d’asile.
-2 Si cela n’est pas possible, la représentation suisse invite le requérant d’asile à lui
-
-exposer par écrit ses motifs d’asile.
-3 La représentation suisse transmet à l’ODM le procès-verbal de l’audition ou la
-
-demande d’asile écrite, ainsi que tous les autres documents utiles et un rapport
-complémentaire dans lequel elle se prononce sur la requête.
-
-5
-
-142.311
-
-Droit de cité. Etablissement. Séjour
-
-4 Si un ressortissant d’un pays non lié par les accords d’association à Dublin16 dépose une demande d’asile depuis un Etat lié par ces accords, la représentation suisse en
-informe l’ODM au moyen d’un formulaire. L’ODM transmet sans délai la demande
-d’asile à l’Etat sur le territoire duquel séjourne le requérant et informe ce dernier par
-écrit de cette transmission et de la date à laquelle elle a eu lieu conformément à l’art.
-4, par. 4, du Règlement (CE) no 343/200317.18
-5 L’ODM
-
-peut exceptionnellement décider de traiter la demande et autoriser la
-personne concernée à entrer en Suisse si des motifs humanitaires le justifient. Il peut
-en informer l’Etat sur le territoire duquel se trouve le requérant, notamment lorsque
-celui-ci a déjà déposé une demande d’asile dans cet Etat.19
-
-Art. 1120
-Art. 11a21
+Art. 9 et 1017
+Art. 1118
+Art. 11a19
 
 Demande d’asile déposée à l’aéroport et autorisation d’entrée
 accordée sur place
@@ -354,59 +315,45 @@ accordée sur place
 parti pour venir en Suisse est assimilé au pays d’entrée directe en Suisse.
 2 L’ODM peut également autoriser l’entrée en Suisse:
 
-16
 17
-
 18
 19
 20
-21
-22
-
-23
-
-6
 
 a.
 
 lorsque le requérant d’asile a des liens étroits avec des personnes vivant en
-Suisse, ou
+Suisse; ou
 
 b.
 
-lorsque la Suisse est compétente pour mener la procédure d’asile en application du Règlement (CE) no 343/200322 et que le requérant d’asile ne s’est pas
-rendu directement de son Etat d’origine ou de provenance à la frontière suisse, mais rend vraisemblable qu’il a quitté cet Etat pour l’un des motifs énoncés à l’art. 3, al. 1, LAsi et qu’il a cherché à atteindre la frontière suisse sans
-tarder.23
+lorsque la Suisse est compétente pour mener la procédure d’asile en application du Règlement (CE) no 343/200320 et que le requérant d’asile ne s’est pas
+rendu directement de son Etat d’origine ou de provenance à la frontière suis-
 
-Les accords d’association à Dublin sont mentionnés dans l’annexe.
-Règlement (CE) no 343/2003 du Conseil du 18 fév. 2003 établissant les critères et
-mécanismes de détermination de l’Etat membre responsable de l’examen d’une demande
-d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays tiers (JO L
-50 du 25.2.2003, p. 4).
-Introduit par le ch. I 4 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
-12 déc. 2008 (RO 2008 5421).
-Introduit par le ch. I 4 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
-12 déc. 2008 (RO 2008 5421).
+Abrogés par le ch. I de l’O du 4 sept. 2013, avec effet du 1er oct. 2013 au 28 sept. 2015
+(RO 2013 3065).
 Abrogé par le ch. I 4 de l’O du 22 oct. 2008 (Schengen et Dublin), avec effet au
 12 déc. 2008 (RO 2008 5421).
 Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5577).
-Règlement (CE) no 343/2003 du Conseil du 18 fév. 2003 établissant les critères et
-mécanismes de détermination de l’Etat membre responsable de l’examen d’une demande
-d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays tiers
-(JO L 50 du 25.2.2003, p. 1).
-Nouvelle teneur selon le ch. I 4 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
-depuis le 12 déc. 2008 (RO 2008 5421).
+R (CE) no 343/2003 du Conseil du 18 fév. 2003 établissant les critères et mécanismes de
+détermination de l’Etat membre responsable de l’examen d’une demande d’asile
+présentée dans l’un des Etats membres par un ressortissant d’un pays tiers (JO L 50 du
+25.2.2003, p. 1).
+
+5
 
 142.311
 
-O 1 sur l’asile
+Droit de cité. Etablissement. Séjour
 
+se, mais rend vraisemblable qu’il a quitté cet Etat pour l’un des motifs énoncés à l’art. 3, al. 1, LAsi et qu’il a cherché à atteindre la frontière suisse sans
+tarder.21
 3 L’ODM peut autoriser l’entrée pour des motifs humanitaires, même si sa compé-
 
 tence pour mener la procédure d’asile en application du Règlement (CE)
-no 343/2003 n’est pas établie.24
-Art. 1225
+no 343/2003 n’est pas établie.22
+Art. 1223
 
 Procédure, séjour et hébergement à l’aéroport
 (art. 22 LAsi)
@@ -414,22 +361,22 @@ Procédure, séjour et hébergement à l’aéroport
 1 L’autorité compétente pour le contrôle à la frontière communique immédiatement à
 
 l’ODM les demandes d’asile déposées dans un aéroport suisse.
-2 L’ordonnance du DFJP du 24 novembre 2007 relative à l’exploitation des loge-
+2 Le département édicte dans une ordonnance des dispositions concernant l’exploi-
 
-ments de la Confédération dans le domaine de l’asile26 réglemente l’exploitation des
-logements situés dans les aéroports, notamment l’utilisation des locaux dans lesquels
-les requérants d’asile séjournent, l’hébergement, l’occupation des chambres, la
-possibilité de se promener à l’air libre et la garde des objets appartenant aux requérants.
+tation des logements situés dans les aéroports, notamment l’utilisation des locaux
+dans lesquels les requérants d’asile séjournent, l’hébergement, l’occupation des
+chambres, la possibilité de se promener à l’air libre et la garde des objets appartenant
+aux requérants.24
 3 L’ODM peut conclure des règlements d’exploitation des logements de la Confédé-
 
 ration avec les autorités compétentes des aéroports de Zurich-Kloten et de GenèveCointrin ou des tiers.
-Art. 13 à 1527
+Art. 13 à 1525
 
 Section 3
 
 Procédure de première instance
 
-Art. 1628
+Art. 1626
 
 Séjour au centre d’enregistrement
 (art. 26, LAsi)
@@ -439,31 +386,37 @@ Séjour au centre d’enregistrement
 disposition des autorités.
 2 La durée du séjour ne dépasse pas 90 jours. Pour de justes motifs, elle peut être
 
-prolongée de quelques jours.29
+prolongée de quelques jours.27
 
+21
+22
+23
 24
 25
 26
 27
-28
-29
 
+6
+
+Nouvelle teneur selon le ch. I 4 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur
+depuis le 12 déc. 2008 (RO 2008 5421).
 Introduit par le ch. I 4 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
 Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5577).
-RS 142.311.23
+Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
+28 sept. 2015 (RO 2013 3065).
 Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 (RO 2004 1653).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avril 2004
+(RO 2004 1653).
 Nouvelle teneur selon le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011
 (RO 2010 5773).
 
-7
-
 142.311
-Art. 16a30
 
-Droit de cité. Etablissement. Séjour
+O 1 sur l’asile
+
+Art. 16a28
 
 Hébergement dans des sites délocalisés en cas de situation
 particulière
@@ -479,63 +432,136 @@ pas possible d’y déposer une demande d’asile.
 
 que les autorités cantonales disposent des infrastructures nécessaires, mais au plus
 pendant douze mois.
-Art. 1731
+Art. 16b29
 
-Gestion des centres d’enregistrement et des sites délocalisés
-(art. 26, al. 1, LAsi)
+Assignation à un centre spécifique
+(art. 26, al. 1bis et 1ter LAsi)
 
-L’ODM peut, en vue d’assurer le fonctionnement des centres d’enregistrement et des
-sites délocalisés, confier à des tiers des tâches qui ne relèvent pas de la souveraineté
-de l’Etat. Ces derniers sont soumis à l’obligation de garder le secret au même titre
-que le personnel de la Confédération.
-Art. 1832
+1 L’ODM peut assigner à un centre spécifique le requérant d’asile qui se trouve dans
 
-Exploitation des centres d’enregistrement et des sites délocalisés
-(art. 26, al. 3, LAsi)
+un centre d’enregistrement et menace la sécurité et l’ordre publics ou, par son comportement, porte sensiblement atteinte au fonctionnement du centre d’enregistrement. L’ODM tient compte du principe de l’unité de la famille.
+2 La sécurité et l’ordre publics sont menacés lorsque des éléments concrets indi-
 
-L’ordonnance du DFJP du 24 novembre 2007 relative à l’exploitation des logements
-de la Confédération dans le domaine de l’asile33 réglemente l’exploitation des centres d’enregistrement et des sites délocalisés, notamment les heures d’ouverture, le
-droit d’accès, les conditions d’entrée et de sortie, ainsi que la garde des objets appartenant aux requérants d’asile.
-Art. 1934
+quentque le comportement du requérant d’asile conduit selon toute vraisemblance à
+une atteinte à la sécurité et à l’ordre publics.
+3 Il y a notamment une atteinte sensible au fonctionnement d’un centre d’enregistre-
 
-Vérification de l’identité et audition sommaire
-(art. 26, al. 2, LAsi)
+ment lorsque le requérant d’asile:
+a.
 
-1 Il est possible de procéder à d’autres éclaircissements dans le centre d’enregistre-
+viole gravement le règlement intérieur du centre d’enregistrement, notamment parce qu’il possède ou conserve des armes ou des stupéfiants, ou
+enfreint, de manière répétée, une interdiction de sortie;
 
-ment ou les sites délocalisés afin de vérifier l’identité du requérant d’asile.
-2 L’audition sommaire se déroule, si nécessaire, en présence d’un interprète. Le
+b.
 
-procès-verbal de l’audition est retraduit au requérant d’asile et signé par toutes les
-personnes qui ont pris part à l’audition. L’audition sommaire peut être remplacée par
-l’audition sur les motifs d’asile au sens de l’art. 29 LAsi.
+ne respecte pas les consignes de comportement du responsable du centre
+d’enregistrement ou de son représentant et, de ce fait, harcèle, menace ou
+met en danger, de manière répétée, le personnel ou d’autres requérants
+d’asile;
+
+c.
+
+entrave, de manière répétée, le bon fonctionnement du centre d’enregistrement, notamment en refusant de participer aux travaux domestiques ou en ne
+respectant pas la période de repos nocturne.
+
+4 L’ODM
+
+informe immédiatement l’autorité cantonale compétente en matière
+d’assignation d’un lieu de résidence et d’interdiction de pénétrer dans une région
+déterminée visées à l’art. 74 de la loi fédérale du 16 décembre 2006 sur les étrangers
+(LEtr)30 des motifs de l’assignation à un centre spécifique.
+
+28
+29
 30
-31
-32
-33
-34
-
-8
 
 Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
 (RO 2007 5577).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
-RS 142.311.23
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
+Introduit par le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015
+(RO 2013 3065).
+RS 142.20
+
+7
+
+142.311
+
+Droit de cité. Etablissement. Séjour
+
+5 Lorsque l’ODM est d’avis que les conditions pour l’assignation d’un lieu de rési-
+
+dence ou l’interdiction de pénétrer dans une région déterminée au sens de l’art. 74
+LEtr pourraient être remplies, il doit le communiquer immédiatement à l’autorité
+cantonale compétente.
+6 La décision d’assignation à un centre spécifique ne peut être attaquée que dans le
+
+cadre d’un recours contre la décision finale.
+Art. 16c31
+
+Séjour dans un centre spécifique
+(art. 26, al. 1bis et 1ter, LAsi)
+
+1 Pendant son séjour dans le centre spécifique, le requérant d’asile doit se tenir à la
+
+disposition des autorités.
+2 Après l’entrée en force de la décision d’exécution du renvoi, le séjour dans le
+
+centre spécifique peut être prolongé par l’ODM. La durée du séjour ne dépasse pas
+140 jours à compter de l’assignation.
+Art. 1732
+
+Gestion des sites délocalisés
+(art. 26, al. 2ter, LAsi)
+
+L’ODM peut, en vue d’assurer le fonctionnement des sites délocalisés, confier à des
+tiers des tâches qui ne relèvent pas de la puissance publique. Ces derniers sont
+soumis à l’obligation de garder le secret au même titre que le personnel de la Confédération.
+Art. 1833
+
+Exploitation des centres d’enregistrement, des centres spécifiques et
+des sites délocalisés
+(art. 26, al. 3, LAsi)
+
+Le département édicte dans une ordonnance des dispositions sur l’exploitation des
+centres d’enregistrement, des centres spécifiques visés à l’art. 26, al. 1bis, LAsi et des
+sites délocalisés, notamment sur les heures d’ouverture, le droit d’accès, les conditions d’entrée et de sortie, ainsi que la garde des objets appartenant aux requérants
+d’asile.
+
+31
+32
+33
+
+8
+
+Introduit par le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015
+(RO 2013 3065).
+Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
+28 sept. 2015 (RO 2013 3065).
+Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
+28 sept. 2015 (RO 2013 3065).
 
 142.311
 
 O 1 sur l’asile
 
-Art. 2035
+Art. 1934
+
+Vérification de l’identité et audition sommaire
+(art. 26, al. 1ter et 2, LAsi)35
+
+1 Il est possible de procéder à d’autres éclaircissements dans les centres d’enregistre-
+
+ment, les centres spécifiques ou les sites délocalisés afin de vérifier l’identité du
+requérant d’asile.36
+2 L’audition sommaire se déroule, si nécessaire, en présence d’un interprète. Le
+
+procès-verbal de l’audition est retraduit au requérant d’asile et signé par toutes les
+personnes qui ont pris part à l’audition. L’audition sommaire peut être remplacée par
+l’audition sur les motifs d’asile au sens de l’art. 29 LAsi.
+Art. 2037
 Art. 21
 
 Répartition entre les cantons
-(art. 22, al. 6, 23, al. 2, et 27 LAsi)36
+(art. 22, al. 6, 23, al. 2, et 27 LAsi)38
 
 1 Les requérants d’asile enregistrés dans les centres d’enregistrement ou dans les
 
@@ -599,19 +625,45 @@ Jura
 3,9
 2,4
 5,6
-1,0.37
+1,0
 
-2 Les requérants d’asile qui, conformément à l’art. 19, al. 2, de la loi, déposent leur
+.39
 
-demande auprès d’une autorité cantonale sont inclus dans le contingent attribué à ce
-canton.
-3 Les personnes dont le renvoi est exécuté à partir du centre d’enregistrement sont
+2 …40
 
-attribuées au canton dans lequel se situe le centre.38
+34
+35
+36
+37
+38
+39
+
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5577).
+Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
+28 sept. 2015 (RO 2013 3065).
+Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
+28 sept. 2015 (RO 2013 3065).
+Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5577).
+Nouvelle teneur selon le ch. I de l’O du 13 déc. 1999, en vigueur depuis le 1er janv. 2000
+(RO 2000 64). Voir aussi la disp. fin. de cette mod. à la fin du texte.
+
+9
+
+142.311
+
+Droit de cité. Etablissement. Séjour
+
+3 Les personnes dont le renvoi est exécuté à partir d’un centre d’enregistrement ou
+
+d’un centre spécifique visé à l’art. 26, al. 1bis, LAsi sont attribuées au canton dans
+lequel se situe ce centre.41
 Art. 22
 
 Répartition effectuée par l’ODM
-(art. 27, al. 3 et 4, LAsi)39
+(art. 27, al. 3 et 4, LAsi)42
 
 1 L’ODM
 
@@ -623,32 +675,14 @@ leur nationalité et, tout particulièrement, de leur besoin d’encadrement.
 
 tons concernés y consentent, suite à une revendication du principe de l’unité de la
 famille ou en cas de menace grave pesant sur l’intéressé ou sur d’autres personnes.
-35
-36
-37
-38
-39
-
-Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
-Nouvelle teneur selon le ch. I de l’O du 13 déc. 1999 (RO 2000 64). Voir aussi la disp.
-fin. de cette modification, à la fin du présent texte.
-Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1653).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 (RO 2004 1653).
-
-9
-
-142.311
-Art. 2340
-
-Droit de cité. Etablissement. Séjour
+Art. 2343
 
 Obligation de se présenter auprès d’une autorité cantonale
 (art. 22, al. 6, 23, al. 2, et 27 LAsi)
 
-Les cantons désignent l’autorité auprès de laquelle le requérant d’asile doit se présenter dans les 24 heures après avoir quitté le centre d’enregistrement ou l’aéroport.
-Art. 23a41
+Les cantons désignent l’autorité auprès de laquelle le requérant d’asile doit se présenter dans les 24 heures après avoir quitté le centre d’enregistrement, le centre
+spécifique visé à l’art. 26, al. 1bis, LAsi ou l’aéroport.
+Art. 23a44
 
 Audition sur les motifs de la demande d’asile
 (art. 29, al. 4, LAsi)
@@ -657,7 +691,7 @@ L’ODM peut s’entendre avec les cantons sur le déroulement des auditions sur
 motifs des demandes d’asile, notamment:
 a.
 
-sur le moment où les autorités cantonales mènent les auditions, et
+sur le moment où les autorités cantonales mènent les auditions; et
 
 b.
 
@@ -671,6 +705,30 @@ Art. 24
 1 Les œuvres d’entraide suisses affiliées à l’Organisation suisse d’aide aux réfugiés
 
 au moment de l’entrée en vigueur de la présente ordonnance sont considérées comme autorisées.
+
+40
+41
+42
+43
+44
+
+10
+
+Abrogé par le ch. I de l’O du 4 sept. 2013, avec effet du 1er oct. 2013 au 28 sept. 2015
+(RO 2013 3065).
+Introduit par le ch. I de l’O du 24 mars 2004 (RO 2004 1653). Nouvelle teneur selon le
+ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015 (RO 2013 3065).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avril 2004
+(RO 2004 1653).
+Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au
+28 sept. 2015 (RO 2013 3065).
+Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5577).
+
+142.311
+
+O 1 sur l’asile
+
 2 D’autres œuvres d’entraide suisses peuvent bénéficier d’une autorisation si elles
 
 garantissent qu’elles sont à même d’assumer durablement les tâches définies à
@@ -697,21 +755,6 @@ Participation du représentant des œuvres d’entraide à l’audition
 
 règle générale deux heures avant l’audition, du contenu des procès-verbaux
 d’audition déjà dressés.
-
-40
-41
-
-10
-
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
-Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
-
-142.311
-
-O 1 sur l’asile
-
 2 Il peut prendre des notes manuscrites sur les observations qu’il fait durant l’audi-
 
 tion. Ces notes ne peuvent cependant être remises au requérant d’asile qu’à la fin de
@@ -736,38 +779,13 @@ tion des décisions en matière d’asile quant au fond et à l’organisation e
 l’échange d’informations entre l’ODM et les cantons.
 2 Lorsqu’un recours est interjeté contre une décision préparée par un canton et que le
 
-Tribunal administratif fédéral ordonne un échange d’écritures, l’ODM peut demander l’avis du canton.42
-3 Toute personne chargée par un canton de préparer des décisions en matière d’asile
+Tribunal administratif fédéral ordonne un échange d’écritures, l’ODM peut demander l’avis du canton.45
 
-est soumise au devoir de diligence et à l’obligation de garder le secret au même titre
-que le personnel de la Confédération. Pour les questions d’ordre technique, elle doit
-se conformer aux instructions de l’ODM.
-Art. 2843
+45
 
-Avis du Haut Commissariat des Nations Unies pour les réfugiés
-(art. 32 à 35a et 41 LAsi)
-
-Lorsqu’il instruit les demandes d’asile, l’ODM peut demander l’avis du Haut Commissariat des Nations Unies pour les réfugiés.
-Art. 28a44
-
-Mesures d’instruction supplémentaires
-(art. 32, al. 3, let. c, LAsi)
-
-Ne sont pas considérés comme des mesures d’instruction supplémentaires destinées
-à constater la qualité de réfugié ou un obstacle à l’exécution du renvoi:
-
-42
-
-43
-44
-
-Nouvelle teneur selon le ch. II 4 de l’O du 8 nov. 2006 portant adaptation d’ordonnances
-du Conseil fédéral à la révision totale de la procédure fédérale, en vigueur depuis le
-1er janv. 2007 (RO 2006 4705).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
-Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
+Nouvelle teneur selon le ch. II 4 de l’O du 8 nov. 2006 portant adaptation d’O du CF à la
+révision totale de la procédure fédérale, en vigueur depuis le 1er janv. 2007
+(RO 2006 4705).
 
 11
 
@@ -775,6 +793,24 @@ Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 
 
 Droit de cité. Etablissement. Séjour
 
+3 Toute personne chargée par un canton de préparer des décisions en matière d’asile
+
+est soumise au devoir de diligence et à l’obligation de garder le secret au même titre
+que le personnel de la Confédération. Pour les questions d’ordre technique, elle doit
+se conformer aux instructions de l’ODM.
+Art. 2846
+
+Avis du Haut Commissariat des Nations Unies pour les réfugiés
+(art. 32 à 35a et 41 LAsi)
+
+Lorsqu’il instruit les demandes d’asile, l’ODM peut demander l’avis du Haut Commissariat des Nations Unies pour les réfugiés.
+Art. 28a47
+
+Mesures d’instruction supplémentaires
+(art. 32, al. 3, let. c, LAsi)
+
+Ne sont pas considérés comme des mesures d’instruction supplémentaires destinées
+à constater la qualité de réfugié ou un obstacle à l’exécution du renvoi:
 a.
 
 les mesures prises par l’ODM en vue d’établir l’identité d’un requérant
@@ -790,14 +826,14 @@ c.
 
 les examens de documents réalisés en interne.
 
-Art. 28b45
+Art. 28b48
 
 Coopération lors de l’établissement des faits
 (art. 41, al. 3, LAsi)
 
 Des accords relatifs à la coopération lors de l’établissement des faits garantissent le
 respect de l’art. 98 LAsi.
-Art. 2946
+Art. 2949
 
 Réouverture de la procédure
 (art. 35a LAsi)
@@ -806,18 +842,41 @@ Réouverture de la procédure
 
 re antérieure, le canton en question reste compétent en cas de réouverture de la
 procédure.
+
+46
+47
+48
+49
+
+12
+
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5577).
+Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5577).
+Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5577).
+Abrogé par le ch. I 1 de l’O du 8 nov. 2006 sur la mod. d’O liée à l’entrée en vigueur
+partielle des mod. du 16 déc. 2005 de la LF sur l’asile, de la LF sur l’assurance-maladie et
+de la LF sur l’assurance-vieillesse et survivants (RO 2006 4739). Nouvelle teneur par le
+ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5577).
+
+142.311
+
+O 1 sur l’asile
+
 2 Si un requérant d’asile maintient sa demande suite à une décision de classement ou
 
 en dépose une nouvelle, la réouverture de la procédure doit être consignée dans une
 décision incidente.
-Art. 29a47
+Art. 29a50
 
 Examen de la compétence selon Dublin
 (art. 34, al. 2, let. d, LAsi)
 
 1 L’ODM examine la compétence relative au traitement d’une demande d’asile selon
 
-les critères fixés dans le Règlement (CE) no 343/200348.
+les critères fixés dans le Règlement (CE) no 343/200351.
 2 S’il ressort de cet examen qu’un autre Etat est responsable du traitement de la
 
 demande d’asile, l’ODM rend une décision de non-entrée en matière après que l’Etat
@@ -825,35 +884,9 @@ requis a accepté la prise ou la reprise en charge du requérant d’asile.
 3 L’ODM peut, pour des raisons humanitaires, également traiter la demande lorsqu’il
 
 ressort de l’examen qu’un autre Etat est compétent.
-45
-46
-
-47
-48
-
-12
-
-Introduit par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
-Abrogé par le ch. I 1 de l’O du 8 nov. 2006 sur la modification d’ordonnances liée à
-l’entrée en vigueur partielle des modifications du 16 déc. 2005 de la loi sur l’asile, de la
-LF sur l’assurance-maladie et de la LF sur l’assurance-vieillesse et survivants,
-(RO 2006 4739). Nouvelle teneur par le ch. I de l’O du 24 oct. 2007, en vigueur depuis le
-1er janv. 2008 (RO 2007 5577).
-Introduit par le ch. I 4 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
-12 déc. 2008 (RO 2008 5421).
-Règlement (CE) no 343/2003 du Conseil du 18 fév. 2003 établissant les critères et
-mécanismes de détermination de l’Etat membre responsable de l’examen d’une demande
-d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays tiers
-(JO L 50 du 25.2.2003, p. 1).
-
-142.311
-
-O 1 sur l’asile
-
 4 La procédure de prise et de reprise en charge du requérant d’asile par l’Etat compé-
 
-tent se déroule selon le Règlement (CE) no 1560/200349.
+tent se déroule selon le Règlement (CE) no 1560/200352.
 
 Section 4
 
@@ -874,11 +907,33 @@ de ce document.
 
 non ou lorsque ses conditions de résidence sont réglementées par la police des étrangers.
 
+50
+51
+
+52
+
+Introduit par le ch. I 4 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
+12 déc. 2008 (RO 2008 5421).
+R (CE) no 343/2003 du Conseil du 18 fév. 2003 établissant les critères et mécanismes de
+détermination de l’Etat membre responsable de l’examen d’une demande d’asile
+présentée dans l’un des Etats membres par un ressortissant d’un pays tiers
+(JO L 50 du 25.2.2003, p. 1).
+R (CE) no 1560/2003 de la Commission du 2 sept. 2003 portant modalités d’application
+du R (CE) no 343/2003 du Conseil établissant les critères et mécanismes de détermination
+de l’Etat membre responsable de l’examen d’une demande d’asile présentée dans l’un des
+Etats membres par un ressortissant d’un pays tiers (JO L 222 du 5.9.2003, p. 3).
+
+13
+
+142.311
+
 Section 5
+
+Droit de cité. Etablissement. Séjour
 
 Renvoi
 
-Art. 3150
+Art. 3153
 Art. 32
 
 Renvoi
@@ -893,30 +948,8 @@ b.
 
 fait l’objet d’une décision d’extradition; ou
 
-c.51 fait l’objet d’une décision de renvoi conformément à l’art. 121 de la Constitution52.
-
-49
-
-50
-51
-52
-
-Règlement (CE) no 1560/2003 de la Commission du 2 sept. 2003 portant modalités
-d’application du Règlement (CE) no 343/2003 du Conseil établissant les critères et
-mécanismes de détermination de l’Etat membre responsable de l’examen d’une demande
-d’asile présentée dans l’un des Etats membres par un ressortissant d’un pays tiers
-(JO L 222 du 5.9.2003, p. 3).
-Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
-Nouvelle teneur selon le ch. I de l’O du 24 mars 2004 (RO 2004 1653).
-RS 101
-
-13
-
-142.311
-
-Droit de cité. Etablissement. Séjour
-
-Art. 3353
+c.54 fait l’objet d’une décision de renvoi conformément à l’art. 121 de la Constitution55.
+Art. 3356
 Art. 34
 
 Exécution des renvois
@@ -926,7 +959,7 @@ Exécution des renvois
 
 ne tiennent pas compte du délai de départ imparti, il est possible, si nécessaire,
 d’exécuter leur renvoi par étapes.
-1bis L’al. 1 s’applique par analogie aux partenariats enregistrés.54
+1bis L’al. 1 s’applique par analogie aux partenariats enregistrés.57
 2 L’autorité cantonale communique à l’ODM, dans les 14 jours, tous les renvois
 
 exécutés, les départs effectués sous contrôle, les passages à la clandestinité constatés
@@ -939,14 +972,33 @@ Inscription au système de recherches informatisées de police
 
 Les cantons adressent leurs demandes d’inscription au système de recherches informatisées de police directement à l’Office fédéral de la police.
 
+53
+54
+55
+56
+57
+
+14
+
+Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
+Nouvelle teneur selon le ch. I de l’O du 24 mars 2004, en vigueur depuis le 1er avril 2004
+(RO 2004 1653).
+RS 101
+Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
+Introduit par le ch. I 3 de l’O du 15 nov. 2006 sur les mod. dans le domaine des
+migrations en relation avec la LF sur le partenariat, en vigueur depuis le 1er janv. 2007
+(RO 2006 4869).
+
+142.311
+
+O 1 sur l’asile
+
 Chapitre 3
 Section 1
+Art. 36
 
 Octroi de l’asile et statut des réfugiés
 Octroi de l’asile
-
-Art. 36
-
 Second asile
 (art. 50, LAsi)
 
@@ -958,22 +1010,7 @@ dispositions applicables aux étrangers en général.
 années, le réfugié n’a pas vécu plus de six mois au total à l’étranger. En cas
 d’absence plus longue, le séjour n’est considéré comme ininterrompu que lorsqu’il
 s’explique par des raisons impérieuses.
-
-53
-54
-
-14
-
-Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
-Introduit par le ch. I 3 de l’O du 15 nov. 2006 sur les modifications dans le domaine des
-migrations en relation avec la loi sur le partenariat, en vigueur depuis le 1er janv. 2007
-(RO 2006 4869).
-
-142.311
-
-O 1 sur l’asile
-
-Art. 3755
+Art. 3758
 
 Extension de la qualité de réfugié
 (art. 17, al. 2 et art. 51, LAsi)
@@ -988,13 +1025,35 @@ Octroi de l’asile aux familles
 
 Il y a lieu de prendre en considération d’autres proches parents, en particulier lorsqu’ils sont handicapés ou ont, pour un autre motif, besoin de l’aide d’une personne
 vivant en Suisse.
-Art. 3956
-Art. 4057
+Art. 3959
+Art. 4060
+
+58
+
+59
+
+60
+
+Nouvelle teneur selon le ch. I 3 de l’O du 15 nov. 2006 sur les mod. dans le domaine des
+migrations en relation avec la loi sur le partenariat, en vigueur depuis le 1er janv. 2007
+(RO 2006 4869).
+Abrogé par le ch. I 1 de l’O du 8 nov. 2006 sur la modification d’O liée à l’entrée en
+vigueur partielle des mod. du 16 déc. 2005 de la LF sur l’asile, de la LF sur l’assurancemaladie et de la LF sur l’assurance-vieillesse et survivants, avec effet au 1er janv. 2007
+(RO 2006 4739).
+Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
+
+15
+
+142.311
+
+Droit de cité. Etablissement. Séjour
 
 Section 2
-Art. 41
 
 Statut des réfugiés
+
+Art. 41
+
 Réglementation des conditions de résidence
 (art. 60, LAsi)
 
@@ -1004,38 +1063,16 @@ réglementées par le canton auquel cette personne a, une fois entrée en Suisse
 attribuée en tant que requérant d’asile. Si, au cours de la procédure d’asile, ladite
 personne a, conformément à l’art. 22, al. 2, été attribuée par l’ODM à un autre
 canton, la compétence en la matière revient à ce dernier.
-2 …58
+2 …61
 
-55
-
-56
-
-57
-58
-
-Nouvelle teneur selon le ch. I 3 de l’O du 15 nov. 2006 sur les modifications dans le
-domaine des migrations en relation avec la loi sur le partenariat, en vigueur depuis le
-1er janv. 2007 (RO 2006 4869).
-Abrogé par le ch. I 1 de l’O du 8 nov. 2006 sur la modification d’ordonnances liée à
-l’entrée en vigueur partielle des modifications du 16 déc. 2005 de la loi sur l’asile, de la
-LF sur l’assurance-maladie et de la LF sur l’assurance-vieillesse et survivants,
-avec effet au 1er janv. 2007 (RO 2006 4739).
-Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
-Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
-
-15
-
-142.311
 Art. 42
-
-Droit de cité. Etablissement. Séjour
 
 Admission des réfugiés aux examens fédéraux
 pour les professions médicales
 (art. 62, LAsi)
 
 L’admission des réfugiés aux examens fédéraux pour les professions médicales est
-régie par l’ordonnance générale du 19 novembre 1980 concernant les examens fédéraux des professions médicales59 et par l’ordonnance du 21 février 1979 sur l’admission de réfugiés aux examens fédéraux des professions médicales60.
+régie par l’ordonnance générale du 19 novembre 1980 concernant les examens fédéraux des professions médicales62 et par l’ordonnance du 21 février 1979 sur l’admission de réfugiés aux examens fédéraux des professions médicales63.
 
 Section 3
 
@@ -1049,6 +1086,22 @@ Art. 43
 ciaire, demander à l’ODM si, à son avis, d’éventuels empêchements n’y feraient pas
 obstacle.
 
+61
+62
+63
+
+16
+
+Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5577).
+[RO 1982 563, 1995 4367, 1999 2643. RO 2008 6007 annexe 1 ch. 1]. Voir actuellement
+l’O du 26 nov. 2008 concernant les examens LPMéd (RS 811.113.3).
+[RO 1979 1298. RO 2008 6007 annexe 1 ch. 9]. Voir actuellement l’O du 26 nov. 2008
+concernant les examens LPMéd (RS 811.113.3).
+
+142.311
+
+O 1 sur l’asile
+
 Chapitre 4
 Octroi de la protection provisoire aux personnes à protéger
 Section 1
@@ -1061,11 +1114,9 @@ cantons selon la clé de répartition figurant à l’art. 21, al. 1. La répart
 que tout changement de canton sont régis par l’art. 22, applicable par analogie.
 
 Section 2
-
-Statut
-
 Art. 45
 
+Statut
 Pièce de légitimation
 (art. 74, LAsi)
 
@@ -1073,20 +1124,6 @@ Pièce de légitimation
 
 soire, les personnes à protéger reçoivent un livret S, dont la validité, limitée à un an
 au maximum, peut être prorogée. Ce document tient lieu de pièce de légitimation
-59
-60
-
-16
-
-[RO 1982 563, 1995 4367, 1999 2643. RO 2008 6007 annexe 1 ch. 1]. Voir actuellement
-l’O du 26 nov. 2008 concernant les examens LPMéd (RS 811.113.3).
-[RO 1979 1298. RO 2008 6007 annexe 1 ch. 9]. Voir actuellement l’O du 26 nov. 2008
-concernant les examens LPMéd (RS 811.113.3).
-
-142.311
-
-O 1 sur l’asile
-
 devant toutes les autorités fédérales et cantonales. Il ne les autorise toutefois pas à
 franchir la frontière.
 2 Le livret S ne confère aucun droit de résidence, quelle que soit la durée de validité
@@ -1101,20 +1138,36 @@ Autorisation de séjour
 
 1 Les personnes à protéger titulaires d’une autorisation de séjour en vertu de l’art. 33
 
-de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)61 obtiennent un livret
+de la loi fédérale du 16 décembre 2005 sur les étrangers (LEtr)64 obtiennent un livret
 B, délivré pour une durée maximale d’un an. Sous réserve de l’al. 2, le canton de
-séjour prolonge la validité de ce document, en règle générale, pour une durée maximale d’un an à chaque fois.62
+séjour prolonge la validité de ce document, en règle générale, pour une durée maximale d’un an à chaque fois.65
 2 L’autorisation de séjour n’est valable que pour la durée de l’admission provisoire.
 
 Elle prend fin à la date que fixe le Conseil fédéral dans sa décision de lever la protection provisoire.
+
+64
+65
+
+RS 142.20
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5577).
+
+17
+
+142.311
+
+Droit de cité. Etablissement. Séjour
+
 3 Le séjour de l’étranger jusqu’à l’exécution du renvoi est, par analogie, régi par les
 
 art. 42 et 43 de la loi.
 
 Section 3
-Art. 47
 
 Fin de la protection provisoire
+
+Art. 47
+
 Levée de la protection provisoire
 (art. 76, al. 1, LAsi)
 
@@ -1135,19 +1188,7 @@ de réfugié
 
 Par la décision de renvoi, toute éventuelle demande de reconnaissance de la qualité
 de réfugié, encore en suspens, devient sans objet et doit être classée.
-61
-62
-
-RS 142.20
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
-
-17
-
-142.311
 Art. 50
-
-Droit de cité. Etablissement. Séjour
 
 Décision de renvoi
 (art. 76, al. 4, LAsi)
@@ -1171,8 +1212,14 @@ d’obtenir la protection provisoire ne fait pas l’objet d’une autre auditio
 possibilité d’exercer son droit d’être entendu. Ce droit est exercé, en règle générale,
 par écrit.
 
-Chapitre 563 Délai de recours
-Art. 5364
+18
+
+142.311
+
+O 1 sur l’asile
+
+Chapitre 566 Délai de recours
+Art. 5367
 
 Calcul du délai de recours
 
@@ -1197,28 +1244,19 @@ Art. 54
 
 Abrogation du droit en vigueur
 
-L’ordonnance 1 du 22 mai 1991 sur l’asile est abrogée65.
-63
-64
-65
-
-18
-
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
-Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
-(RO 2007 5577).
-[RO 1991 1138, 1992 1618, 1995 5043, 1997 2775]
-
-142.311
-
-O 1 sur l’asile
-
+L’ordonnance 1 du 22 mai 1991 sur l’asile est abrogée68.
 Art. 55
 
 Disposition transitoire
 
 Le droit actuel s’applique jusqu’à l’entrée en vigueur de l’art. 21.
+Art. 55bis 69
+
+Disposition transitoire de la modification du 4 septembre 2013
+
+Pour toutes les demandes d’asile déposées auprès d’une représentation suisse à
+l’étranger avant le 29 septembre 2012, l’art. 10 est applicable dans sa teneur du
+12 décembre 200870.
 Art. 56
 
 Entrée en vigueur
@@ -1228,14 +1266,20 @@ Entrée en vigueur
 1999.
 2 L’art. 21 entre en vigueur le 1er janvier 2000.
 
-Dispositions finales de la modification du 13 décembre 199966
-En l’an 2000, le canton de Genève se verra attribuer 5,4 % et le canton de Vaud
-8,6 % des requérants d’asile qui sont enregistrés dans les centres d’enregistrement
-ou dans les aéroports suisses.
-
 66
+67
+68
+69
+70
 
-RO 2000 64
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5577).
+Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008
+(RO 2007 5577).
+[RO 1991 1138, 1992 1618, 1995 5043, 1997 2775]
+Introduit par le ch. I de l’O du 4 sept. 2013, en vigueur du 1er oct. 2013 au 28 sept. 2015
+(RO 2013 3065).
+RO 2008 5421
 
 19
 
@@ -1243,26 +1287,38 @@ RO 2000 64
 
 Droit de cité. Etablissement. Séjour
 
-Annexe67
+Dispositions finales de la modification du 13 décembre 199971
+En l’an 2000, le canton de Genève se verra attribuer 5,4 % et le canton de Vaud
+8,6 % des requérants d’asile qui sont enregistrés dans les centres d’enregistrement
+ou dans les aéroports suisses.
+
+71
+
+20
+
+RO 2000 64
+
+O 1 sur l’asile
+
+142.311
+Annexe72
 (art. 1, al. 2)
 
 Accords d’association à Dublin
 Les accords d’association à Dublin comprennent les accords suivants:
 
-67
-68
-69
-70
-71
-
-20
+72
+73
+74
+75
+76
 
 a.
 
 Accord du 26 octobre 2004 entre la Confédération suisse et la Communauté
 européenne relatif aux critères et aux mécanismes permettant de déterminer
 l’Etat responsable de l’examen d’une demande d’asile introduite dans un
-Etat membre ou en Suisse (AAD)68;
+Etat membre ou en Suisse (AAD)73;
 
 b.
 
@@ -1270,21 +1326,21 @@ Accord du 17 décembre 2004 entre la Confédération suisse, la République
 d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le
 développement de l’acquis de Schengen et sur les critères et les mécanismes
 permettant de déterminer l’Etat responsable de l’examen d’une demande
-d’asile introduite en Suisse, en Islande ou en Norvège69;
+d’asile introduite en Suisse, en Islande ou en Norvège74;
 
 c.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein à l’accord entre la Confédération suisse et la Communauté européenne relatif aux critères et mécanismes
 de détermination de l’Etat responsable de l’examen d’une demande d’asile
-présentée dans un Etat membre ou en Suisse70;
+présentée dans un Etat membre ou en Suisse75;
 
 d.
 
 Protocole du 28 février 2008 entre la Confédération suisse, la Communauté
 européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Communauté européenne et la Confédération suisse relatif aux critères et mécanismes de détermination de l’Etat
 responsable de l’examen d’une demande d’asile présentées dans un Etat
-Membre ou en Suisse71.
+Membre ou en Suisse76.
 
 Introduite par le ch. I 4 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le
 12 déc. 2008 (RO 2008 5421).
@@ -1292,3 +1348,11 @@ RS 0.142.392.68
 RS 0.362.32
 RS 0.142.393.141
 RS 0.142.395.141
+
+21
+
+142.311
+
+22
+
+Droit de cité. Etablissement. Séjour
