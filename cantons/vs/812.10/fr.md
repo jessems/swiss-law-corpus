@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "812.10"
 title: "Verordnung über suchtbedingte Abhängigkeiten"
 lang: "fr"
-version: "2012-06-29"
-source: "https://www.lexfind.ch/tolv/96950/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/96951/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19084"
 format: "pdf"
 ---
@@ -293,10 +293,15 @@ applicables les dispositions du titre 11e de la loi sur la santé du 14 février
 handicapées du 31 janvier 1991.
 2
 La poursuite et le jugement des infractions à la LStup sont régis par le Code
-de procédure pénale suisse.
+de procédure pénale suisse, sous réserve de l'alinéa 3. 1
 
 812.10
--6Art. 17
+-6La poursuite pénale et la répression des infractions à la LStup soumises à la
+procédure relative aux amendes d'ordre sont régies par la LStup. Les agents de
+la police cantonale sont habilités à infliger des amendes d'ordre. 1
+3
+
+Art. 17
 Abrogation
 Sont abrogées toutes les dispositions contraires à la présente ordonnance
 notamment l’ordonnance sur les toxicomanies du 20 novembre 1996.
@@ -311,13 +316,25 @@ Entrée en vigueur
 Le Département est chargé de l'application de la présente ordonnance.
 2
 Celle-ci sera publiée au Bulletin officiel et entrera en vigueur dès sa
-publication.1
+publication.
 Ainsi adopté en Conseil d’Etat, à Sion, le 30 mai 2012.
 La présidente du Conseil d’Etat: Esther Waeber-Kalbermatten
 Le chancelier d’Etat: Philipp Spörri
-
+Intitulé et modifications
+Ordonnance sur les addictions du 30 mai
+2012
 1
+Modification du 19.06.2013
 
 Powered by TCPDF (www.tcpdf.org)
 
-Entrée en vigueur le 29 juin 2012
+Publication
+RO/VS 2012,130
+
+Entrée en
+vigueur
+29.06.2012
+
+BO No 26/2013
+
+01.10.2013
