@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "171.1"
 title: "Gesetz über die Organisation und die Verwaltung der Gemeinden"
 lang: "de"
-version: "2013-08-03"
-source: "https://www.lexfind.ch/tolv/113744/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/113746/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20976"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über die Organisation und die Verwaltung der Gemeinden
 (Gemeindegesetz)
-Vom 4. September 1980 (Stand 3. August 2013)
+Vom 4. September 1980 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b und § 76 der Kantonsverfassung1),
@@ -781,7 +781,8 @@ SR 431.02
 § 57d *
 Strafbestimmung
 1
-Wer der Melde- und Auskunftspflicht nicht nachkommt oder trotz Aufforderung die Schriften nicht hinterlegt, wird gemäss § 8 des Polizeistrafgesetzes2) mit Busse bestraft.
+Wer der Melde- und Auskunftspflicht nicht nachkommt oder trotz Aufforderung die Schriften nicht hinterlegt, wird gemäss Übertretungsstrafgesetz 2)
+bestraft. *
 § 57e *
 Einwohnerkontrolle
 1
@@ -825,7 +826,7 @@ in den Wirkungskreis einer anderen Gemeinde gehören.
 
 18
 
-BGS 311.1
+BGS 312.1
 
 171.1
 § 59
@@ -2356,7 +2357,7 @@ Inkrafttreten
 03.08.2013
 03.08.2013
 03.08.2013
-03.08.2013
+01.10.2013
 03.08.2013
 03.08.2013
 03.08.2013
@@ -2397,6 +2398,7 @@ Element
 § 39 Abs. 3
 § 49
 § 49 Abs. 1
+§ 57d Abs. 1
 § 57ebis
 § 57f
 § 57f Abs. 1
@@ -2419,7 +2421,6 @@ Element
 § 69 Abs. 1, 4.
 § 69 Abs. 1, 10a.
 § 72 Abs. 1
-§ 72 Abs. 3
 
 Änderung
 geändert
@@ -2438,6 +2439,7 @@ geändert
 aufgehoben
 Titel geändert
 geändert
+geändert
 eingefügt
 Titel geändert
 aufgehoben
@@ -2459,7 +2461,6 @@ geändert
 aufgehoben
 geändert
 eingefügt
-geändert
 geändert
 
 GS Fundstelle
@@ -2479,7 +2480,7 @@ GS 2013/042
 GS 2013/042
 GS 2013/042
 GS 2013/042
-GS 2013/042
+GS 2013/052
 GS 2013/042
 GS 2013/042
 GS 2013/042
@@ -2591,6 +2592,7 @@ Inkrafttreten
 03.08.2013
 
 Element
+§ 72 Abs. 3
 § 75 Abs. 3
 § 76 Abs. 2
 § 77 Abs. 3
@@ -2629,48 +2631,47 @@ Titel 2.2.9.
 § 99 Abs. 1
 § 100
 § 101
-§ 101 Abs. 1, 2.
 
 Änderung
-aufgehoben
-geändert
-geändert
-geändert
-eingefügt
-geändert
-aufgehoben
-Titel geändert
 geändert
 aufgehoben
 geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 Titel geändert
 geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
 
 GS Fundstelle
 GS 2013/042
@@ -2720,6 +2721,7 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
+23.05.2013
 
 Inkrafttreten
 03.08.2013
@@ -2727,8 +2729,10 @@ Inkrafttreten
 03.08.2013
 03.08.2013
 03.08.2013
+03.08.2013
 
 Element
+§ 101 Abs. 1, 2.
 § 107 Abs. 2
 § 107 Abs. 3
 § 111 Abs. 1, 2.
@@ -2741,8 +2745,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 GS Fundstelle
+GS 2013/042
 GS 2013/042
 GS 2013/042
 GS 2013/042
@@ -2984,9 +2990,9 @@ Element
 § 57b
 § 57c
 § 57d
+§ 57d Abs. 1
 § 57e
 § 57ebis
-§ 57f
 
 Beschluss
 31.08.2006
@@ -3025,9 +3031,9 @@ Beschluss
 30.10.2008
 30.10.2008
 30.10.2008
-30.10.2008
 23.05.2013
 30.10.2008
+23.05.2013
 
 Inkrafttreten
 01.01.2007
@@ -3066,9 +3072,9 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.10.2013
 01.01.2009
 03.08.2013
-01.01.2009
 
 Änderung
 totalrevidiert
@@ -3107,7 +3113,7 @@ totalrevidiert
 eingefügt
 eingefügt
 eingefügt
-eingefügt
+geändert
 eingefügt
 eingefügt
 
@@ -3148,14 +3154,15 @@ GS 30, 31
 GS 30, 31
 GS 30, 31
 GS 30, 31
+GS 2013/052
 GS 30, 31
 GS 2013/042
-GS 30, 31
 
 49
 
 171.1
 Element
+§ 57f
 § 57f
 § 57f Abs. 1
 § 57f Abs. 4
@@ -3194,11 +3201,11 @@ Element
 § 81 Abs. 2
 § 81 Abs. 3
 § 84 Abs. 1
-§ 84 Abs. 2
 
 50
 
 Beschluss
+30.10.2008
 23.05.2013
 23.05.2013
 23.05.2013
@@ -3237,9 +3244,9 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
-28.09.2006
 
 Inkrafttreten
+01.01.2009
 03.08.2013
 03.08.2013
 03.08.2013
@@ -3278,9 +3285,9 @@ Inkrafttreten
 03.08.2013
 03.08.2013
 03.08.2013
-16.12.2006
 
 Änderung
+eingefügt
 Titel geändert
 aufgehoben
 aufgehoben
@@ -3319,9 +3326,9 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
 
 GS Fundstelle
+GS 30, 31
 GS 2013/042
 GS 2013/042
 GS 2013/042
@@ -3360,10 +3367,10 @@ GS 24, 211
 GS 2013/042
 GS 2013/042
 GS 2013/042
-GS 28, 904
 
 171.1
 Element
+§ 84 Abs. 2
 § 85 Abs. 3
 § 87
 § 87 Abs. 1
@@ -3402,9 +3409,9 @@ Titel 2.2.9.
 § 107 Abs. 3
 § 111 Abs. 1, 2.
 § 113 Abs. 1
-§ 114 Abs. 3
 
 Beschluss
+28.09.2006
 23.05.2013
 23.05.2013
 23.05.2013
@@ -3443,9 +3450,9 @@ Beschluss
 23.05.2013
 23.05.2013
 26.11.1992
-28.09.2006
 
 Inkrafttreten
+16.12.2006
 03.08.2013
 03.08.2013
 03.08.2013
@@ -3484,43 +3491,42 @@ Inkrafttreten
 03.08.2013
 03.08.2013
 26.11.1992
-16.12.2006
 
 Änderung
-aufgehoben
-Titel geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-Titel geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
 geändert
 aufgehoben
 Titel geändert
 geändert
+aufgehoben
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+Titel geändert
+geändert
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+Titel geändert
 geändert
 geändert
 geändert
@@ -3528,6 +3534,7 @@ geändert
 geändert
 
 GS Fundstelle
+GS 28, 904
 GS 2013/042
 GS 2013/042
 GS 2013/042
@@ -3566,12 +3573,12 @@ GS 2013/042
 GS 2013/042
 GS 2013/042
 GS 24, 211
-GS 28, 904
 
 51
 
 171.1
 Element
+§ 114 Abs. 3
 § 120 Abs. 1, 2.
 § 133 Abs. 1
 § 133 Abs. 2
@@ -3581,6 +3588,7 @@ Element
 52
 
 Beschluss
+28.09.2006
 26.01.2012
 28.09.2006
 28.09.2006
@@ -3588,6 +3596,7 @@ Beschluss
 23.05.2013
 
 Inkrafttreten
+16.12.2006
 01.01.2013
 16.12.2006
 16.12.2006
@@ -3597,11 +3606,13 @@ Inkrafttreten
 Änderung
 geändert
 geändert
+geändert
 aufgehoben
 geändert
 geändert
 
 GS Fundstelle
+GS 28, 904
 GS 31, 441
 GS 28, 905
 GS 28, 905
