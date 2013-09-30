@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "942.48"
 title: "Gesetz über Spielautomaten und Spiellokale"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/942.48/versions/323/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/942.48/versions/1245/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21051"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über Spielautomaten und Spiellokale
 
-Vom 25. Februar 1982 (Stand 1. Januar 2008)
+Vom 25. Februar 1982 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -267,7 +267,7 @@ beschliesst:
 
 ###### § 29 Strafandrohung
 
-<sup>1</sup> Wer diesem Gesetz zuwiderhandelt, wird gemäss § 8 des Polizeistrafgesetzes bestraft.
+<sup>1</sup> Wer diesem Gesetz zuwiderhandelt, wird gemäss Übertretungsstrafgesetz[^2] bestraft. \*
 
 <sup>2</sup> Strafbar ist auch die fahrlässige Übertretung, soweit sie durch den Automatenaufsteller, den Bewilligungsinhaber oder dessen Stellvertreter begangen wird. \*
 
@@ -279,7 +279,7 @@ beschliesst:
 
 ###### § 31 Aufgehobene Erlasse
 
-<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere die Verordnung über die Spiellokale vom 26. November 1954[^2].
+<sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in Widerspruch stehenden Bestimmungen aufgehoben, insbesondere die Verordnung über die Spiellokale vom 26. November 1954[^3].
 
 ###### § 32 Inkrafttreten
 
@@ -316,6 +316,7 @@ GS 22, 265
 | 28.08.2003 | 01.01.2004 | § 18 Abs. 2 | aufgehoben | GS 27, 847 |
 | 30.11.2006 | 01.01.2008 | § 16 | aufgehoben | GS 29, 33 |
 | 30.11.2006 | 01.01.2008 | § 25 | totalrevidiert | GS 29, 33 |
+| 23.05.2013 | 01.10.2013 | § 29 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -345,7 +346,9 @@ GS 22, 265
 | § 26 Abs. 1 | 22.12.1998 | 01.01.1999 | geändert | GS 26, 191 |
 | § 27 Abs. 1 | 06.12.1993 | 01.01.1994 | geändert | GS 24, 325 |
 | § 27 Abs. 2 | 06.12.1993 | 01.01.1994 | geändert | GS 24, 325 |
+| § 29 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 | § 29 Abs. 2 | 30.01.1986 | 30.01.1986 | geändert | GS 22, 737 |
 
 [^1]: BGS 111.1
-[^2]: GS 17, 174
+[^2]: BGS 312.1
+[^3]: GS 17, 174
