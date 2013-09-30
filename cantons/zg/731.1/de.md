@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "731.1"
 title: "Gesetz über die Gewässer"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/109328/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/109340/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20544"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über die Gewässer
 (GewG)
-Vom 25. November 1999 (Stand 1. Januar 2012)
+Vom 25. November 1999 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b und e der Kantonsverfassung1),
@@ -38,6 +38,7 @@ Generelle Zuständigkeit
 1
 Die Baudirektion vollzieht das eidgenössische und kantonale Gewässerrecht, soweit die Zuständigkeit in diesem Gesetz nicht anders geregelt oder
 vom Regierungsrat nicht einer anderen Instanz zugewiesen ist.
+
 1)
 2)
 
@@ -75,7 +76,8 @@ Er erlässt Vorschriften über:
 a) die zulässigen Nutzungen innerhalb des Gewässerabstandes von Bauten und Anlagen (§ 23 und § 24 Abs. 1);
 b) die Dünge- und Nutzungsbeschränkungen innerhalb des Gewässerraumes (§ 64);
 c) * …
-§ 5bis * Programmvereinbarungen
+§ 5bis *
+Programmvereinbarungen
 1
 Der Regierungsrat ist zuständig für den Abschluss von Programmvereinbarungen im Sinne der Bundesgesetze über den Wasserbau vom 21. Juni
 19911) sowie des Gewässerschutzgesetzes vom 24. Januar 19912).
@@ -104,7 +106,8 @@ SR 814.20
 1
 Öffentlich sind:
 a) die seit unvordenklicher Zeit als Gemeingut geltenden Gewässer;
-b) die im Verfahren der Öffentlicherklärung dem Gemeingut gewidmeten Gewässer;
+b) die im Verfahren der Öffentlicherklärung dem Gemeingut gewidmeten
+Gewässer;
 c) alle Grundwasservorkommen, wobei das Quelleneigentum gewahrt
 bleibt.
 2
@@ -133,8 +136,9 @@ auf welchen sie sich befinden.
 § 10 *
 Private Gewässer – Einleitungsrecht des Gemeinwesens
 1
-Den Gemeinden und dem Kanton steht das Recht zu, Siedlungs- und Strassenentwässerungen sowie Hochwasserentlastungen in die öffentlichen und
-privaten Gewässer einzuleiten, soweit es der Gewässerschutz zulässt.
+Den Gemeinden und dem Kanton steht das Recht zu, Siedlungs- und
+Strassenentwässerungen sowie Hochwasserentlastungen in die öffentlichen
+und privaten Gewässer einzuleiten, soweit es der Gewässerschutz zulässt.
 1)
 
 § 4 Gesetz über Strassen und Wege vom 30. Mai 1996 (GSW; BGS 751.14).
@@ -169,7 +173,8 @@ Bauzonen auf den Kanal, ausserhalb der Bauzonen auf den Kanal sowie einen Landst
 § 14
 Gewässerlinienpläne
 1
-Der Erlass von Gewässerlinien an öffentlichen Gewässern fällt in die Zuständigkeit des Regierungsrates, an privaten in die Zuständigkeit des Gemeinderates.
+Der Erlass von Gewässerlinien an öffentlichen Gewässern fällt in die Zuständigkeit des Regierungsrates, an privaten in die Zuständigkeit des
+Gemeinderates.
 2
 Für das Verfahren gilt sinngemäss das Planungs- und Baugesetz1).
 
@@ -242,8 +247,8 @@ Seeregulierung
 Für eigene Wehre erstellt der Kanton nach Anhörung der Anrainerkantone
 ein Wehrreglement.
 2
-Für private Wehre an öffentlichen Gewässern erstellen die Berechtigten
-ein Wehrreglement. Es ist vom Kanton zu genehmigen.
+Für private Wehre an öffentlichen Gewässern erstellen die Berechtigten ein
+Wehrreglement. Es ist vom Kanton zu genehmigen.
 3
 Bei der Festlegung der Wasserstandshöhen und Abflussganglinien ist insbesondere den Interessen des Hochwasser- und des Uferschutzes, der
 Wasserkraftnutzung, der Anrainer, der Fischerei, der Landwirtschaft, des
@@ -405,7 +410,8 @@ Bauten und Anlagen beim Unterhalt unterliegen dem Baubewilligungsverfahren.
 Der Kanton erteilt nach Anhörung der betroffenen Gemeinden, nach Anhörung der Grundeigentümerinnen und Grundeigentümer sowie nach Abschluss des Einspracheverfahrens die Baubewilligung für Massnahmen an
 öffentlichen Gewässern, an privaten Gewässern ausserhalb der Bauzonen
 sowie an Kanälen, welche mit Wasser aus öffentlichen Gewässern oder aus
-privaten Gewässern ausserhalb der Bauzonen gespiesen werden, der Gemeinderat für Massnahmen an privaten Gewässern innerhalb der Bauzonen.
+privaten Gewässern ausserhalb der Bauzonen gespiesen werden, der
+Gemeinderat für Massnahmen an privaten Gewässern innerhalb der Bauzonen.
 3
 Vorbehalten bleiben die kantonale Zustimmung für Bauten und Anlagen
 ausserhalb der Bauzonen1) sowie die fischereirechtliche Bewilligung2).
@@ -437,7 +443,7 @@ Bundesgesetz über die Fischerei vom 21. Juni 1991 (SR 923.0)
 Die Schätzungskommission entscheidet über die Entschädigung von öffentlich-rechtlichen Eigentumsbeschränkungen bei privaten Gewässern,
 wenn sich die betroffenen Grundeigentümerinnen und Grundeigentümer mit
 der zuständigen Behörde nicht freihändig einigen können. Dabei sind die
-Vorschriften über die materielle Enteignung massgebend3).
+Vorschriften über die materielle Enteignung massgebend1).
 
 3.7. Planung und Rechenschaft *
 § 34b *
@@ -465,7 +471,7 @@ befristete Nutzung, jede Werkleitungsquerung und jede andere unerhebliche
 Inanspruchnahme öffentlicher sowie jede Nutzung privater Gewässer, namentlich zur Energiegewinnung, zu Heiz- und Kühlzwecken oder zur Bewässerung, bedarf einer kantonalen Bewilligung.
 2
 Die unregelmässige Wasserentnahme aus Fliessgewässern ist der kantonalen Behörde anzuzeigen.
-3)
+1)
 2)
 
 § 56 f. PBG (BGS 721.11)
@@ -537,7 +543,8 @@ b) bestehende Nutzungsrechte nicht beeinträchtigt werden.
 Mehrzahl von Gesuchstellerinnen oder Gesuchstellern
 1
 Liegen mehrere Konzessionsgesuche vor, ist jener Bewerberin oder jenem
-Bewerber der Vorzug zu geben, deren oder dessen Unternehmen für das Gemeinwohl den grössten Vorteil hat.
+Bewerber der Vorzug zu geben, deren oder dessen Unternehmen für das
+Gemeinwohl den grössten Vorteil hat.
 2
 Sind mehrere Bewerberinnen oder Bewerber oder bestehende und künftige
 Nutzungen auf dasselbe Wasservorkommen angewiesen und sind bei getrennten Anlagen erhebliche gegenseitige Beeinträchtigungen, eine unwirtschaftliche Nutzung oder andere wesentliche Nachteile zu befürchten, so
@@ -573,15 +580,13 @@ Jahre beträgt und für andere Nutzungen in der Regel 30 Jahre nicht
 c) über die Sicherungs- und Wiederherstellungsarbeiten nach Ablauf der
 Konzession. Die Konzessionärin oder der Konzessionär kann verpflichtet werden, für diese Arbeiten Sicherheit zu leisten.
 d) * über die Ausübung des Heimfalls nach Beendigung der Konzession
-für Wasserkraftwerke in Bezug auf die Stau- und Fassungsanlagen,
-die Pumpanlagen, die Turbinen sowie die für den Betrieb dieser Anlagen notwendigen Installationen, Einrichtungen und Gebäude durch
-Zeitablauf, Verzicht oder Verwirkung. Bei grenzüberschreitenden
-Wasserkraftwerken werden die Anlagen und Transportleitungen vom
-Heimfall erfasst, soweit sie im Eigentum der Konzessionärin oder des
-Konzessionärs sind oder Zugehör des Werkes bilden, von dem sie ausgehen. Die Konzessionsbehörde kann auf den Heimfall verzichten,
-wenn die Konzessionärin bzw. der Konzessionär die Anlagen weiterhin nutzen will.
+für Wasserkraftwerke in Bezug auf die Stau- und Fassungsanlagen, die
+Pumpanlagen, die Turbinen sowie die für den Betrieb dieser Anlagen
+notwendigen Installationen, Einrichtungen und Gebäude durch Zeitablauf, Verzicht oder Verwirkung. Bei grenzüberschreitenden Wasserkraftwerken werden die Anlagen und Transportleitungen vom Heimfall erfasst, soweit sie im Eigentum der Konzessionärin oder des Konzessionärs sind oder Zugehör des Werkes bilden, von dem sie ausgehen. Die Konzessionsbehörde kann auf den Heimfall verzichten, wenn
+die Konzessionärin bzw. der Konzessionär die Anlagen weiterhin nutzen will.
 2
-Erfordern konzessionspflichtige Bauten und Anlagen ein Baubewilligungsverfahren, so sind das Konzessions- und das Baubewilligungsverfahren zu koordinieren. *
+Erfordern konzessionspflichtige Bauten und Anlagen ein Baubewilligungsverfahren, so sind das Konzessions- und das Baubewilligungsverfahren zu
+koordinieren. *
 § 44
 Gesetzliche Beschränkungen des Inhalts der Konzession
 1
@@ -610,11 +615,11 @@ auf Schadenersatz.
 § 45
 Haftung
 1
-Verändert eine Wassernutzungsanlage die Qualität, die Abflussverhältnisse oder die Geschiebeführung des Gewässers und werden dadurch oder
-durch andere von der Konzessionärin oder vom Konzessionär verursachte
-Eingriffe, insbesondere das Gewässer, dessen Sohle, die Ufer oder die Fischerei nachteilig beeinflusst, hat die Konzessionärin oder der Konzessionär
-bzw. die Grundeigentümerin oder der Grundeigentümer für den Schaden
-aufzukommen.
+Verändert eine Wassernutzungsanlage die Qualität, die Abflussverhältnisse
+oder die Geschiebeführung des Gewässers und werden dadurch oder durch
+andere von der Konzessionärin oder vom Konzessionär verursachte Eingriffe, insbesondere das Gewässer, dessen Sohle, die Ufer oder die Fischerei
+nachteilig beeinflusst, hat die Konzessionärin oder der Konzessionär bzw.
+die Grundeigentümerin oder der Grundeigentümer für den Schaden aufzukommen.
 2
 Die Konzessionsbehörde ordnet die Beseitigung der Schäden auf Kosten
 der Konzessionärin oder des Konzessionärs bzw. der Grundeigentümerin
@@ -701,10 +706,10 @@ Es wird ein Entwässerungsplan für Kantons- und Nationalstrassen erstellt.
 Dieser Plan ist dem jeweiligen Stand anzupassen.
 2
 Die Gemeinden erstellen einen generellen Entwässerungsplan (GEP) und
-passen ihn dem jeweiligen Stand der Siedlungsentwicklung an. Der GEP
-bedarf der kantonalen Genehmigung.
+passen ihn dem jeweiligen Stand der Siedlungsentwicklung an. Der GEP bedarf der kantonalen Genehmigung.
 3
-Die Inhaber einer zentralen Abwasserreinigungsanlage für mehrere Gemeinden erstellen, bezogen auf ihren Zuständigkeitsbereich, einen Entwässerungsplan2). Er bedarf der Genehmigung durch die Kantone der angeschlossenen Gemeinden.
+Die Inhaber einer zentralen Abwasserreinigungsanlage für mehrere
+Gemeinden erstellen, bezogen auf ihren Zuständigkeitsbereich, einen Entwässerungsplan2). Er bedarf der Genehmigung durch die Kantone der angeschlossenen Gemeinden.
 
 1)
 2)
@@ -743,10 +748,12 @@ der Öffentlicherklärung gemäss Gesetz über Strassen und Wege als öffentlich
 3
 Private Eigentümerinnen und Eigentümer öffentlicher Leitungen müssen
 Bau- und Unterhaltsarbeiten durch das Gemeinwesen dulden. Sie können
-öffentlich erklärte Leitungen gegen Entschädigung an das zuständige Gemeinwesen abtreten. Für das Verfahren gelten die Vorschriften über den
+öffentlich erklärte Leitungen gegen Entschädigung an das zuständige
+Gemeinwesen abtreten. Für das Verfahren gelten die Vorschriften über den
 Heimschlag gemäss § 55 PBG. *
 4
-Soweit die Gemeinde nicht Eigentümerin ist, strebt sie den Erwerb des Eigentums des öffentlichen Zwecken dienenden Abwassernetzes an. *
+Soweit die Gemeinde nicht Eigentümerin ist, strebt sie den Erwerb des
+Eigentums des öffentlichen Zwecken dienenden Abwassernetzes an. *
 § 56
 Gemeindliches Abwasserreglement
 1
@@ -817,7 +824,8 @@ wenn das verschmutzte Abwasser für die Behandlung in einer Abwasserreinigungsan
 § 60
 Baubewilligung für öffentliche Abwasserleitungen
 1
-Grössere Neu- und Ausbauten von Abwasserleitungen bedürfen einer gemeindlichen Baubewilligung.
+Grössere Neu- und Ausbauten von Abwasserleitungen bedürfen einer
+gemeindlichen Baubewilligung.
 § 61
 Kontrolle der gemeindlichen Abwasseranlagen
 1
@@ -1254,16 +1262,15 @@ a) * verfügt die Behörde vor Konzessionsende, welche Sicherungs- und
 Wiederherstellungsmassnahmen die Konzessionärin oder der Konzessionär nach Ablauf der Konzession auszuführen hat. Sie hält die Konzessionärin oder den Konzessionär zu Sicherheitsleistungen an;
 b) * erklärt die Behörde den Heimfall bei Wasserkraftwerken spätestens 10
 Jahre vor Beendigung der Konzession durch Zeitablauf, Verzicht oder
-Verwirkung in Bezug auf die Stau- und Fassungsanlagen, die Pumpanlagen, die Turbinen sowie die für den Betrieb dieser Anlagen notwendigen Installationen, Einrichtungen und Gebäude. Bei grenzüberschreitenden Wasserkraftwerken werden die Anlagen und Transportleitungen vom Heimfall erfasst, soweit sie im Eigentum der Konzessionärin oder des Konzessionärs sind oder Zugehör des Werkes bilden, von dem sie ausgehen. Die Konzessionsbehörde kann auf den
-Heimfall verzichten, wenn die Konzessionärin bzw. der Konzessionär
-die Anlagen weiterhin nutzen will.
+Verwirkung in Bezug auf die Stau- und Fassungsanlagen, die Pumpanlagen, die Turbinen sowie die für den Betrieb dieser Anlagen notwendigen Installationen, Einrichtungen und Gebäude. Bei grenzüberschreitenden Wasserkraftwerken werden die Anlagen und Transportleitungen vom Heimfall erfasst, soweit sie im Eigentum der Konzessionärin oder des Konzessionärs sind oder Zugehör des Werkes bilden,
+von dem sie ausgehen. Die Konzessionsbehörde kann auf den Heimfall verzichten, wenn die Konzessionärin bzw. der Konzessionär die
+Anlagen weiterhin nutzen will.
 
 8.2. Schlussbestimmungen
 § 96
 Strafbestimmung
 1
-Wer den Vorschriften dieses Gesetzes und seiner Ausführungserlasse zuwiderhandelt, wird gemäss § 8 Polizeistrafgesetz3) bestraft. Vorbehalten
-bleiben die Strafbestimmungen der eidgenössischen Spezialgesetzgebung.
+Wer den Vorschriften dieses Gesetzes und seiner Ausführungserlasse zuwiderhandelt, wird gemäss Übertretungsstrafgesetz3) bestraft. Vorbehalten bleiben die Strafbestimmungen der eidgenössischen Spezialgesetzgebung. *
 
 1)
 
@@ -1278,7 +1285,7 @@ Benützung und Unterhalt der von Kanton und Gemeinde erstellten Dorfbach- und Ma
 des Katzenbaches in die Bahndammkanalisation und Weiterführung der Dorf- und Bahndammkanalisation in die Lorze vom 6./11. Sept. 1929 (BGS 751.161).
 Vertrag zwischen dem Kanton und der Einwohnergemeinde Zug über die Kanalisation in
 der Baarerstrasse vom 12. Nov. 1954 (BGS 751.162).
-BGS 311.1
+BGS 312.1
 
 731.1
 Änderung1) und Aufhebung bisherigen Rechts
@@ -1735,6 +1742,7 @@ Beschluss
 30.06.2011
 30.06.2011
 30.06.2011
+23.05.2013
 
 34
 
@@ -1747,6 +1755,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.10.2013
 
 Element
 § 55
@@ -1757,6 +1766,7 @@ Element
 § 93 Abs. 1
 § 93 Abs. 2
 § 93 Abs. 3
+§ 96 Abs. 1
 
 Änderung
 Titel geändert
@@ -1767,6 +1777,7 @@ eingefügt
 geändert
 aufgehoben
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 31, 221
@@ -1777,6 +1788,7 @@ GS 31, 221
 GS 31, 221
 GS 31, 221
 GS 31, 221
+GS 2013/052
 
 731.1
 
@@ -2191,6 +2203,7 @@ Element
 § 95 Abs. 5
 § 95 Abs. 5, a)
 § 95 Abs. 5, b)
+§ 96 Abs. 1
 
 Beschluss
 30.06.2011
@@ -2201,6 +2214,7 @@ Beschluss
 30.10.2008
 30.10.2008
 30.10.2008
+23.05.2013
 
 Inkrafttreten
 01.01.2012
@@ -2211,6 +2225,7 @@ Inkrafttreten
 01.01.2009
 01.01.2009
 01.01.2009
+01.10.2013
 
 Änderung
 geändert
@@ -2221,6 +2236,7 @@ geändert
 geändert
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 31, 221
@@ -2231,5 +2247,6 @@ GS 30, 39
 GS 30, 39
 GS 30, 39
 GS 30, 39
+GS 2013/052
 
 37
