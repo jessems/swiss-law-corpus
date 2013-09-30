@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.2"
 title: "Gesetz über die Organisation der Polizei"
 lang: "de"
-version: "2011-12-10"
-source: "https://bgs.zg.ch/api/de/texts_of_law/512.2/versions/591/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/512.2/versions/1233/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21138"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Organisation der Polizei
 
 (Polizei-Organisationsgesetz)
 
-Vom 30. November 2006 (Stand 10. Dezember 2011)
+Vom 30. November 2006 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -163,7 +163,7 @@ beschliesst:
 
 <sup>2</sup> Der Gemeinderat schliesst mit der Polizei Verwaltungsvereinbarungen ab über den Beizug von
 
-- a) Sicherheitsassistentinnen und Sicherheitsassistenten für den Vollzug des Ordnungsbussengesetzes des Bundes und der dazugehörenden Ordnungsbussenverordnung im Bereich des ruhenden Verkehrs sowie für die Durchführung polizeilicher Massnahmen;
+- a) \* Sicherheitsassistentinnen und -assistenten für den Vollzug des Ordnungsbussengesetzes des Bundes[^4] und der dazugehörenden Ordnungsbussenverordnung[^5] im Bereich des ruhenden Verkehrs, für den Vollzug des Übertretungsstrafgesetzes[^6], soweit Widerhandlungen gegen Strafbestimmungen in allgemeinverbindlichen Gemeindereglementen mit Ordnungsbusse geahndet werden, sowie für die Durchführung polizeilicher Massnahmen.
 - b) Mitarbeitenden des Verkehrskontrolldienstes für den Vollzug des Ordnungsbussengesetzes des Bundes und der dazugehörenden Ordnungsbussenverordnung im Bereich des ruhenden Verkehrs.
 
 <sup>3</sup> Der Einsatz des Verkehrskontrolldienstes und der Sicherheitsassistentinnen und Sicherheitsassistenten in den Gemeinden erfolgt gemäss den in den Verwaltungsvereinbarungen vom Gemeinderat festgelegten Leistungen.
@@ -218,7 +218,7 @@ beschliesst:
 
 ###### § 21
 
-<sup>1</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten[^4].
+<sup>1</sup> Soweit dieses Gesetz nichts anderes regelt, gelten die Bestimmungen des Gesetzes über die Verantwortlichkeit der Gemeinwesen, Behördemitglieder und Beamten[^7].
 
 ## 7.2. Abweichende Regelungen
 
@@ -262,7 +262,7 @@ beschliesst:
 - e) \* für welche die Polizei Personentransporte (Gefangenentransporte) tätigt; davon ausgenommen sind Personentransporte im Auftrag von Verwaltung oder Rechtspflegeinstanzen des Kantons, welche nicht an Dritte weiterverrechnet werden können;
 - f) \* die aufgrund einer angeordneten fürsorgerischen Freiheitsentziehung in eine geeignete Anstalt transportiert werden.
 
-<sup>4</sup> Der Kostenersatz für die polizeilichen Leistungen gemäss den Absätzen 2 und 3 Bst. a–e entspricht einer Stundenpauschale pro eingesetzte Person; der Regierungsrat setzt die Pauschale fest. Der Kostenersatz für die polizeilichen Leistungen gemäss Absatz 3 Bst. f richtet sich nach dem für die Benützung des Rettungsdienstes jeweils geltenden Gebührentarif.[^5] \*
+<sup>4</sup> Der Kostenersatz für die polizeilichen Leistungen gemäss den Absätzen 2 und 3 Bst. a–e entspricht einer Stundenpauschale pro eingesetzte Person; der Regierungsrat setzt die Pauschale fest. Der Kostenersatz für die polizeilichen Leistungen gemäss Absatz 3 Bst. f richtet sich nach dem für die Benützung des Rettungsdienstes jeweils geltenden Gebührentarif.[^8] \*
 
 <sup>5</sup> Die Polizei stellt die Kosten in Rechnung und zieht diese ein. \*
 
@@ -284,13 +284,13 @@ beschliesst:
 
 ###### § 27 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, namentlich die §§ 2 bis und mit 16 des Gesetzes über die Kantonspolizei vom 31. Oktober 1966[^6].
+<sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden alle widersprechenden Bestimmungen aufgehoben, namentlich die §§ 2 bis und mit 16 des Gesetzes über die Kantonspolizei vom 31. Oktober 1966[^9].
 
-###### § 28 Änderung bisherigen Rechts[^7]
+###### § 28 Änderung bisherigen Rechts[^10]
 
 ###### § 29 Inkrafttreten
 
-<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten[^8].
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum gemäss § 34 der Kantonsverfassung. Der Regierungsrat bestimmt das Inkrafttreten[^11].
 
 GS 29, 33
 
@@ -318,12 +318,14 @@ GS 29, 33
 | 29.09.2011 | 10.12.2011 | § 25 Abs. 5 | eingefügt | GS 31, 335 |
 | 29.09.2011 | 10.12.2011 | § 25 Abs. 6 | eingefügt | GS 31, 335 |
 | 29.09.2011 | 10.12.2011 | § 26a | eingefügt | GS 31, 335 |
+| 23.05.2013 | 01.10.2013 | § 17 Abs. 2, a) | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.11.2006 | 01.01.2008 | Erstfassung | GS 29, 33 |
+| § 17 Abs. 2, a) | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 | § 18a | 29.09.2011 | 10.12.2011 | eingefügt | GS 31, 335 |
 | § 25 Abs. 2 | 29.09.2011 | 10.12.2011 | geändert | GS 31, 335 |
 | § 25 Abs. 2, a) | 29.09.2011 | 10.12.2011 | geändert | GS 31, 335 |
@@ -347,8 +349,11 @@ GS 29, 33
 [^1]: BGS 111.1
 [^2]: BGS 154.212
 [^3]: Bundesgesetz über Massnahmen zur Wahrung der inneren Sicherheit vom 21. März 1997 (BWIS, SR 120).
-[^4]: BGS 154.11
-[^5]: BGS 826.192
-[^6]: GS 19, 233
-[^7]: Die Änderungen werden hier nicht abgedruckt. Sie sind bei den entsprechenden Erlassen publiziert.
-[^8]: Inkrafttreten am 1. Jan. 2008.
+[^4]: SR 741.03
+[^5]: SR 741.031
+[^6]: BGS 312.1
+[^7]: BGS 154.11
+[^8]: BGS 826.192
+[^9]: GS 19, 233
+[^10]: Die Änderungen werden hier nicht abgedruckt. Sie sind bei den entsprechenden Erlassen publiziert.
+[^11]: Inkrafttreten am 1. Jan. 2008.
