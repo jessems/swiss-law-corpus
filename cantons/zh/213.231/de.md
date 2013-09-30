@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "213.231"
 title: "Reglement der Direktion der Justiz und des Innern über die Organisation und die Tätigkeit der Prüfungskommission für die Staatsanwaltschaften"
 lang: "de"
-version: "2006-02-01"
-source: "https://zh.odat.ch/cc/213.231-052.html"
+version: "2013-10-01"
+source: "https://zh.odat.ch/cc/213.231-082.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22607"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -70,7 +70,7 @@ Die Oberstaatsanwaltschaft führt das Sekretariat der Prüfungskommission und st
 - c. ein Handlungsfähigkeitszeugnis der Wohngemeinde,
 - d. ein kurzer Lebenslauf.
 
-<sup>2</sup> Mit dem Gesuch ist die Oberstaatsanwaltschaft ausdrücklich zur Einholung von Referenzauskünften und Akten zur Person zu ermächtigen, eingeschlossen Abfragen in eidgenössischen und kantonalen Registern.
+<sup>2</sup> Mit dem Gesuch ist die Oberstaatsanwaltschaft ausdrücklich zur Einholung von Referenzauskünften, Akten zur Person sowie zur Durchführung einer Abklärung der persönlichen Eignung und Sozialkompetenz zu ermächtigen. Eingeschlossen ist das Abfragen in eidgenössischen und kantonalen Registern.[^4]
 
 ###### § 7 Zulassung
 
@@ -155,7 +155,7 @@ Besteht eine Bewerberin oder ein Bewerber einen Prüfungsteil nicht, kann sie od
 
 ###### § 18 Nachprüfung bei Verhinderung
 
-<sup>1</sup> Kann eine Bewerberin oder ein Bewerber auf Grund höherer Gewalt einen Prüfungsteil nicht ablegen, hat sie oder er der Präsidentin oder dem Präsidenten unmittelbar nach Wegfall des Verhinderungsgrundes ein schriftliches Gesuch um Nachholung der Prüfung einzureichen. Dem Gesuch sind die Unterlagen beizulegen, welche die Verhinderung dokumentieren.
+<sup>1</sup> Kann eine Bewerberin oder ein Bewerber aufgrund höherer Gewalt einen Prüfungsteil nicht ablegen, hat sie oder er der Präsidentin oder dem Präsidenten unmittelbar nach Wegfall des Verhinderungsgrundes ein schriftliches Gesuch um Nachholung der Prüfung einzureichen. Dem Gesuch sind die Unterlagen beizulegen, welche die Verhinderung dokumentieren.
 
 <sup>2</sup> Liegt kein relevanter Verhinderungsgrund vor, gilt der Prüfungsteil als nicht bestanden. Andernfalls setzt die Präsidentin oder der Präsident Termin und Modalitäten der Nachholung fest.
 
@@ -215,7 +215,7 @@ Die Oberstaatsanwaltschaft stellt das Fähigkeitszeugnis auf Antrag der Prüfung
 
 ###### § 29 Mitglieder ausserhalb der Staatsanwaltschaften
 
-Mitglieder der Prüfungskommission, welche nicht Angehörige einer Staatsanwaltschaft sind, werden für ihre Tätigkeit zu Lasten der Rechnung der Oberstaatsanwaltschaft gemäss § 55 Abs. 2 VVO[^4] entschädigt. Sie erstellen hierfür ihre Abrechnungen zuhanden der Präsidentin oder des Präsidenten.
+Mitglieder der Prüfungskommission, welche nicht Angehörige einer Staatsanwaltschaft sind, werden für ihre Tätigkeit zulasten der Rechnung der Oberstaatsanwaltschaft gemäss § 55 Abs. 2 VVO[^5] entschädigt. Sie erstellen hierfür ihre Abrechnungen zuhanden der Präsidentin oder des Präsidenten.
 
 ###### § 30 Angehörige der Staatsanwaltschaften
 
@@ -234,4 +234,5 @@ Dieses Reglement tritt auf den 1. Februar 2006 in Kraft.
 [^1]: OS 61, 50.
 [^2]: LS 213.23.
 [^3]: LS 211.1.
-[^4]: LS 177.111.
+[^4]: Fassung gemäss Vfg. vom 19. Juli 2013 (OS 68, 310; ABl 2013-08-02). In Kraft seit 1. Oktober 2013.
+[^5]: LS 177.111.
