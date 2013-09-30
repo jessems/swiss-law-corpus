@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Verordnung vom 18. April 2007 über die Einfuhr von Heimtieren (EHtV)"
 short: "EHtV"
 lang: "de"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20130701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20130701-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 916.443.14
 
 (EHtV)
-vom 18. April 2007 (Stand am 1. Juli 2013)
+vom 18. April 2007 (Stand am 1. Oktober 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 Absatz 1 des Tierseuchengesetzes vom 1. Juli 19661,
@@ -78,16 +78,16 @@ Ausdruck gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012
 
 916.443.14
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 3 Soweit diese Verordnung keine besondere Regelung enthält, sind die Tierseuchen-
 
 verordnung vom 27. Juni 19955, die Verordnung vom 18. April 20076 über die Ein-,
 Durch- und Ausfuhr von Tieren und Tierprodukten und die Verordnung vom
 18. April 20077 über die Ein- und Durchfuhr von Tieren aus Drittstaaten im Luftverkehr anwendbar.
-4 Die Bestimmungen der Tierschutzverordnung vom 23. April 20088 und der Arten-
+4 Die Bestimmungen der Tierschutzverordnung vom 23. April 20088 und der Verordnung vom 4. September 20139 über den Verkehr mit Tieren und Pflanzen
+geschützter Arten bleiben vorbehalten.10
 
-schutzverordnung vom 18. April 20079 bleiben vorbehalten.10
 Art. 3
 
 Begriffe
@@ -134,9 +134,9 @@ SR 916.401
 SR 916.443.10
 SR 916.443.12
 SR 455.1
-SR 453
-Fassung gemäss Anhang 6 Ziff. II 2 der Tierschutzverordnung vom 23. April 2008,
-in Kraft seit 1. Sept. 2008 (AS 2008 2985).
+SR 453.0
+Fassung gemäss Anhang Ziff. II 3 der V vom 4. Sept. 2013 über den Verkehr mit Tieren
+und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
 SR 916.443.10
 Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2865).
 Aufgehoben durch Ziff. I der V vom 9. Mai 2012, mit Wirkung seit 1. Juni 2012
@@ -218,7 +218,7 @@ Die aufgeführten Normen können eingesehen oder bezogen werden bei der Schweize
 
 916.443.14
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Angaben, die auf diese hinweisen, durch die Angaben über das betreffende Land
 ersetzt werden.19
@@ -369,7 +369,7 @@ SR 916.401
 
 916.443.14
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 3 Hunde und Katzen unter drei Monaten können ohne Impfung eingeführt werden,
 sofern für sie ein Heimtierpass und eine tierärztliche Bescheinigung mitgeführt
@@ -390,6 +390,7 @@ Hunde, Katzen und Frettchen aus anderen Staaten und Territorien
 mit günstiger Seuchenlage bezüglich Tollwut
 
 1 Hunde, Katzen und Frettchen aus Staaten und Territorien nach Artikel 1 Absatz 1
+
 Buchstabe c müssen von einer Veterinärbescheinigung begleitet sein.
 2 An den Tieren muss eine gültige Tollwutimpfung nach Artikel 12 vorgenommen
 
@@ -418,6 +419,7 @@ Hunde, Katzen und Frettchen aus Staaten und Territorien,
 in denen urbane Tollwut nicht ausgeschlossen werden kann
 
 1 Hunde, Katzen und Frettchen aus Staaten und Territorien nach Artikel 1 Absatz 1
+
 Buchstabe d müssen von einer Veterinärbescheinigung begleitet sein.
 2 In der Veterinärbescheinigung muss bestätigt werden, dass:
 
@@ -500,7 +502,7 @@ Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 20
 
 916.443.14
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 4. Abschnitt:
 Einfuhr von Heimtieren, die nach Mitgliedstaaten
@@ -597,7 +599,7 @@ Fassung gemäss Ziff. I der V vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 20
 
 916.443.14
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Anhang 140
 (Art. 1 Abs. 2)
@@ -685,7 +687,7 @@ Wallis und Futuna
 
 916.443.14
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Anhang 242
 (Art. 3 Abs. 2)
@@ -814,7 +816,7 @@ Nr. 519/2013, ABl. L 158 vom 10.6.2013, S. 74.
 
 3
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Einfuhr von Heimtieren, die nach Mitgliedstaaten
 der EU verbracht werden (Art. 18)
@@ -858,4 +860,4 @@ www.oie.int/fr/normes-internationales/manuel-terrestre/acces-en-ligne/
 
 16
 
-Landwirtschaft
+Landwirtschaftliche Produktion
