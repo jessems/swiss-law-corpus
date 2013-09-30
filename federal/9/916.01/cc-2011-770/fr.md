@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130901-fr-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20131001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur l’importation de produits agricoles
 916.01
 
 (Ordonnance sur les importations agricoles, OIAgr)
-du 26 octobre 2011 (Etat le 1er septembre 2013)
+du 26 octobre 2011 (Etat le 1er octobre 2013)
 
 Le Conseil fédéral suisse,
 vu les art. 20, al. 1 à 3, 21, al. 2 et 4, 24, al. 1, 177 et 185, al. 3, de la loi
@@ -73,7 +73,7 @@ RS 632.10
 916.01
 Art. 3
 
-Agriculture
+Production agricole
 
 Transmission de demandes, d’annonces et d’offres
 
@@ -201,7 +201,7 @@ RS 531
 
 916.01
 
-Agriculture
+Production agricole
 
 Art. 9
 
@@ -340,7 +340,7 @@ contingents.
 
 916.01
 
-Agriculture
+Production agricole
 
 Section 2
 
@@ -474,7 +474,7 @@ RS 611.01
 916.01
 Art. 23
 
-Agriculture
+Production agricole
 
 Attribution le jour de l’épuisement du contingent tarifaire
 
@@ -590,7 +590,7 @@ RS 631.0
 
 916.01
 
-Agriculture
+Production agricole
 
 2 L’OFAG peut autoriser les moulins suisses à orge, à avoine et à maïs à importer
 
@@ -714,7 +714,7 @@ caséines, caséinates, autres dérivés de caséine et colles de caséine des n
 
 916.01
 
-Agriculture
+Production agricole
 
 Art. 35
 
@@ -863,7 +863,7 @@ contingentaire concernée.
 
 916.01
 
-Agriculture
+Production agricole
 
 3 Les organisations et les entreprises doivent être en mesure d’attester les prestations
 
@@ -992,7 +992,7 @@ RS 631.011
 916.01
 Art. 51
 
-Agriculture
+Production agricole
 
 Mesures de sauvegarde
 
@@ -1119,15 +1119,15 @@ l’élevage (OE; RS 916.310).
 
 18
 
-Mise à jour selon le ch. I de l’O du DEFR du 17 sept. 2012 (RO 2012 5059),
-de l’O du 31 oct. 2012 (RO 2012 6229) et de l’O du DEFR du 18 mars 2013,
-en vigueur depuis le 1er avril 2013 (RO 2013 901).
+Mise à jour selon le ch. I de l’O du DEFR du 17 sept. 2012 (RO 2012 5059), de l’O du
+31 oct. 2012 (RO 2012 6229), de l’O du DEFR du 18 mars 2013, (RO 2013 901) et du
+17 sept. 2013, en vigueur depuis le 1er oct. 2013 (RO 2013 3185).
 
 17
 
 916.01
 
-Agriculture
+Production agricole
 
 Les dispositions spécifiques au marché, telles que l’attribution des contingents
 tarifaires, sont réglées dans l’ordonnance précitée.
@@ -1361,7 +1361,7 @@ tarifaire (partiel) complémentaires
 
 916.01
 
-Agriculture
+Production agricole
 
 Numéro tarifaire Droit de douane
 [1] (CHF)
@@ -1710,7 +1710,7 @@ tarifaire (partiel) complémentaires
 
 916.01
 
-Agriculture
+Production agricole
 
 Numéro tarifaire Droit de douane
 [1] (CHF)
@@ -2073,7 +2073,7 @@ tarifaire (partiel) complémentaires
 
 916.01
 
-Agriculture
+Production agricole
 
 Numéro tarifaire Droit de douane
 [1] (CHF)
@@ -2374,7 +2374,7 @@ concernant les éléments mobiles applicables à l’importation de produits agr
 
 916.01
 
-Agriculture
+Production agricole
 
 [4-3] Les produits importés sous le contingent tarifaire partiel no 7.3 ne doivent être
 utilisés que pour l’alimentation humaine.
@@ -2714,7 +2714,7 @@ Informations complémentaires
 
 916.01
 
-Agriculture
+Production agricole
 
 Numéro tarifaire
 
@@ -2977,7 +2977,7 @@ tarifaire
 
 0603.1928
 
-Agriculture
+Production agricole
 
 Droit de douane
 par 100 kg brut
@@ -3250,7 +3250,7 @@ concernés par les dispositions de l’OIELFP [10-4].
 
 916.01
 
-Agriculture
+Production agricole
 
 [1]
 
@@ -3608,7 +3608,7 @@ en période d’auto-approvisionnement
 Numéro
 tarifaire
 
-Agriculture
+Production agricole
 
 Droit de
 douane
@@ -3991,7 +3991,7 @@ en période d’auto-approvisionnement
 Numéro
 tarifaire
 
-Agriculture
+Production agricole
 
 Droit de
 douane
@@ -4319,7 +4319,7 @@ Informations complémentaires
 
 916.01
 
-Agriculture
+Production agricole
 
 12. Marché des fruits frais
 L’importation des produits mentionnés ci-après requiert un PGI. L’importation à
@@ -4671,7 +4671,7 @@ Numéro tarifaire
 2206.0011
 2206.0019
 
-Agriculture
+Production agricole
 
 Droit de douane
 par 100 kg brut
@@ -4853,7 +4853,7 @@ brut, conformément aux dispositions de la LAP (RS 531)
 
 916.01
 
-Agriculture
+Production agricole
 
 Fourchette
 Les prix-seuils et les valeurs indicatives d’importation fixés dans la présente annexe
@@ -5276,7 +5276,7 @@ non soumis au régime du PGI
 
 916.01
 
-Agriculture
+Production agricole
 
 Numéro tarifaire
 
@@ -5711,7 +5711,7 @@ non soumis au régime du PGI
 
 916.01
 
-Agriculture
+Production agricole
 
 Numéro tarifaire
 
@@ -6135,7 +6135,7 @@ Informations complémentaires
 
 916.01
 
-Agriculture
+Production agricole
 
 Numéro tarifaire
 
@@ -6596,7 +6596,7 @@ non soumis au régime du PGI
 
 916.01
 
-Agriculture
+Production agricole
 
 Numéro tarifaire
 
@@ -6923,12 +6923,12 @@ par 100 kg brut
 [1] (CHF)
 
 1.00
-13.90
-13.90
+18.00
+18.00
 Annexe 2
 Annexe 2
 Annexe 2
-13.90
+18.00
 
 Nombre de kg brut non soumis au
 régime du PGI
@@ -7028,57 +7028,57 @@ tarifaire
 
 52
 
-Agriculture
+Production agricole
 
 Droit de douane
 par 100 kg brut
 [1] (CHF)
 
-13.90
-13.90
-13.90
-13.90
-13.90
-13.90
-56.00
-45.20
-22.90
-45.20
-45.20
+18.00
+18.00
+18.00
+18.00
+18.00
+18.00
+63.80
+50.70
+23.20
+50.70
+50.70
 25.60
-45.20
+50.70
 23.40
-45.20
-24.00
-45.20
+50.70
+24.50
+50.70
 20.00
 26.10
-45.20
-45.20
-45.20
-45.20
-45.20
+50.70
+50.70
+50.70
+50.70
+50.70
 20.00
-45.20
-22.30
-45.20
-45.20
+50.70
+23.60
+50.70
+50.70
 20.00
-25.60
-47.00
-45.20
-45.20
-22.30
-45.20
-45.20
-45.20
-45.20
-45.20
-45.20
-45.20
-45.20
-45.20
-45.20
+26.30
+52.90
+50.70
+50.70
+23.60
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
 0.10
 0.10
 0.10
@@ -7423,7 +7423,7 @@ Numéro tarifaire
 
 54
 
-Agriculture
+Production agricole
 
 Droit de douane par 100 kg brut
 [1] (CHF)
@@ -7604,7 +7604,7 @@ Les dispositions spécifiques au marché sont réglées dans l’ordonnance du
 
 [1]
 
-Agriculture
+Production agricole
 
 Seuls les droits de douanes qui dérogent au tarif général sont indiqués.
 Le tarif d’usage publié sur www.tares.ch contient d’autres droits de
@@ -7871,7 +7871,7 @@ Numéro tarifaire
 2204.2942
 2204.3000
 
-Agriculture
+Production agricole
 
 Droit de douane
 par 100 litres
@@ -7993,45 +7993,45 @@ douane par tarifaire
 
 4.70
 3.70
-3.00 *
+3.00
 4.85
-3.00 *
+3.00
 0.35
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 0.35
-0.30 *
+0.30
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-11.00 *
-13.00 *
+11.00
+12.00 *
 28.35
 51.50
 2.55
 1.65
 45.90
 43.00
-13.00 *
-13.00 *
+12.00 *
+12.00 *
 0.00
 3.35
-13.00 *
-13.00 *
-13.00 *
-13.00 *
-13.00 *
-13.00 *
+12.00 *
+12.00 *
+12.00 *
+12.00 *
+12.00 *
+12.00 *
 28.35
 
 0508.0091
@@ -8084,21 +8084,21 @@ douane par tarifaire
 [1]
 
 4.70
-2.00 *
-0.30 *
-3.00 *
+2.00
+0.30
+3.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-3.00 *
+3.00
 0.35
 0.00
 0.00
@@ -8106,25 +8106,25 @@ douane par tarifaire
 0.00
 3.70
 11.90
-1.10 *
-11.00 *
-13.00 *
+1.10
+11.00
+12.00 *
 0.95
 51.00
 42.00
-13.00 *
+12.00 *
 0.85
-9.00 *
+12.00 *
 0.00
 3.35
-13.00 *
-7.00 *
+12.00 *
+7.00
 3.00
 0.00
 3.00
-11.00 *
-11.00 *
-13.00 *
+11.00
+11.00
+12.00 *
 
 0511.9110
 0709.9991
@@ -8176,22 +8176,22 @@ douane par tarifaire
 [1]
 
 0.00
-9.00 *
+12.00 *
 1.25
-0.30 *
-2.00 *
+0.30
+2.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 0.35
-0.20 *
-3.00 *
+0.20
+3.00
 4.85
-3.00 *
+3.00
 0.00
 0.00
 0.00
@@ -8199,24 +8199,24 @@ douane par tarifaire
 0.00
 3.35
 40.00
-1.10 *
+1.10
 12.00
 5.50
-13.00 *
+12.00 *
 0.95
 0.00
-2.25 *
-0.90 *
+3.00 *
+1.20 *
 0.95
-13.00 *
+12.00 *
 0.00
-0.20 *
+0.20
 0.10
 0.00
 0.10
 0.35
 0.35
-13.00 *
+11.00 *
 
 0511.9911
 0712.9070
@@ -8268,28 +8268,28 @@ douane par
 [1]
 
 3.70
-9.00 *
-3.00 *
+12.00 *
+3.00
 0.35
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 0.35
-0.30 *
-3.00 *
+0.30
+3.00
 4.85
 0.00
 0.00
 0.00
 0.00
 3.70
-13.00 *
+12.00 *
 28.35
 55.00
 1.20
@@ -8299,7 +8299,7 @@ douane par
 0.00
 45.90
 0.95
-13.00 *
+12.00 *
 0.00
 0.95
 0.95
@@ -8308,10 +8308,10 @@ douane par
 0.95
 0.95
 57.00
-1.30 *
+1.10 *
 
-Nouvelle teneur selon le ch. I de l’O de l’OFAG du 20 août 2013, en vigueur depuis le
-1er sept. 2013 (RO 2013 2693).
+Nouvelle teneur selon le ch. I de l’O de l’OFAG du 17 sept. 2013, en vigueur depuis le
+1er oct. 2013 (RO 2013 3189).
 
 59
 
@@ -8377,7 +8377,7 @@ tarifaire
 
 60
 
-Agriculture
+Production agricole
 
 Droit de Numéro
 douane par tarifaire
@@ -8386,7 +8386,7 @@ douane par tarifaire
 [1]
 
 0.95
-16.00 *
+16.00
 17.00
 4.85
 4.85
@@ -8501,18 +8501,18 @@ douane par tarifaire
 (CHF)
 [1]
 
-13.00 *
-13.00 *
+12.00 *
+13.00
 15.00
-16.00 *
-14.00 *
-7.70 *
-18.00 *
+16.00
+17.00 *
+7.70
 18.00
-10.70 *
+18.00
+10.70
 19.00
-10.70 *
-15.00 *
+10.70
+15.00
 19.00
 2.70
 10.70
@@ -8617,8 +8617,8 @@ douane par tarifaire
 (CHF)
 [1]
 
-11.00 *
-11.00 *
+11.00
+14.00 *
 1.70
 38.00
 38.00
@@ -8631,7 +8631,7 @@ douane par tarifaire
 10.35
 10.35
 10.35
-5.70 *
+5.70
 1.70
 3.70
 0.00
@@ -8734,18 +8734,18 @@ douane par
 [1]
 
 0.35
-16.00 *
-16.00 *
-16.00 *
+14.00 *
+16.00
+16.00
 18.00
 0.00
-16.00 *
-18.00 *
-16.00 *
-22.00 *
+16.00
+18.00
+16.00
+22.00
 9.70
 0.70
-21.00 *
+21.00
 0.00
 0.00
 0.00
@@ -8866,8 +8866,8 @@ douane par tarifaire
 0.00
 0.00
 0.00
-6.10 *
-6.10 *
+6.80 *
+6.80 *
 0.00
 
 1209.9991
@@ -9009,12 +9009,12 @@ douane par tarifaire
 8.70
 0.00
 0.00
+1.00 *
 0.00
 0.00
 0.00
-0.00
-2.00
-161.10
+6.00 *
+161.15 *
 11.70
 0.00
 
@@ -9059,7 +9059,7 @@ douane par
 
 5.70
 0.00
-4.00
+2.00 *
 0.00
 0.00
 0.00
@@ -9087,7 +9087,7 @@ douane par
 0.00
 2.70
 0.00
-6.10 *
+6.80 *
 17.70
 
 Les droits de douane peuvent s’écarter du tarif général. Les droits de douane modifiés
@@ -9097,7 +9097,7 @@ sont signalés par un astérisque («*»).
 
 916.01
 
-Agriculture
+Production agricole
 
 Annexe 320
 (art. 10)
@@ -9176,8 +9176,9 @@ Semences de taureaux (doses ou unités d’utilisation)
 62
 
 Mise à jour selon le ch. I de l’O du 23 mai 2012 (RO 2012 3437), le ch. I des O de
-l’OFAG du 12 avril 2013 (RO 2013 1099), du 10 juin 2013 (RO 2013 1735) et du
-15 juil. 2013, en vigueur depuis le 1er août 2013 (RO 2013 2341).
+l’OFAG du 12 avril 2013 (RO 2013 1099), du 10 juin 2013 (RO 2013 1735), du 15 juil.
+2013 (RO 2013 2341) et du 17 sept. 2013, en vigueur depuis le 1er oct. 2013 (RO 2013
+3193).
 Applicable à partir du 1er juil. 2012.
 
 Ordonnance sur les importations agricoles
@@ -9293,7 +9294,7 @@ Contingent tarifaire
 
 916.01
 
-Agriculture
+Production agricole
 
 Numéro du
 Désignation de la marchandise
@@ -9480,7 +9481,7 @@ Contingent tarifaire
 
 916.01
 
-Agriculture
+Production agricole
 
 7. Marché des pommes de terre, y compris
 pommes de terre de semence et produits à base de pommes de terre
@@ -9492,6 +9493,7 @@ Numéro du contingent tarifaire
 14.1.1
 14.1.2
 14.1.3
+14.1.4
 14.2
 
 Désignation de la marchandise
@@ -9506,6 +9508,8 @@ Augmentation temporaire du contingent tarifaire
 pour 2013
 Augmentation temporaire du contingent tarifaire
 pour 2013
+Augmentation temporaire du contingent tarifaire pour
+2013
 Produits à base de pommes de terre
 
 Contingent tarifaire
@@ -9517,6 +9521,7 @@ Contingent tarifaire
 6 000
 3 000
 9 500
+25 000
 4 000
 
 [1] Les indications qui dérogent au tarif général sont imprimées en caractères gras.
@@ -9555,7 +9560,6 @@ Désignation de la marchandise
 
 Légumes congelés
 
-10. Marché des fruits frais
 66
 
 Contingent tarifaire
@@ -9565,6 +9569,9 @@ Contingent tarifaire
 
 Ordonnance sur les importations agricoles
 
+916.01
+
+10. Marché des fruits frais
 Numéro du contingent tarifaire
 
 Désignation de la marchandise
@@ -9581,8 +9588,6 @@ Abricots, cerises, prunes et prunelles
 19
 
 Autres fruits, frais
-
-916.01
 
 Contingent tarifaire
 (en tonnes)
@@ -9641,7 +9646,7 @@ Contingent tarifaire
 
 916.01
 
-Agriculture
+Production agricole
 
 12. Marchés du blé dur, du blé panifiable et des
 céréales secondaires destinés à l’alimentation humaine
@@ -9735,7 +9740,7 @@ du 1er octobre au 31 décembre
 
 916.01
 
-Agriculture
+Production agricole
 
 Annexe 5
 (art. 47)
@@ -9886,12 +9891,13 @@ dédouané (CHF)
 
 916.01
 
-Agriculture
+Production agricole
 
 Annexe 7
 (art. 53)
 
 Modification du droit en vigueur
+Les ordonnances mentionnées ci-après sont modifiées comme suit:
 …22
 
 22

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2013-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20130901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20130901-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. September 2013)
+vom 26. Oktober 2011 (Stand am 1. Oktober 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -66,7 +66,7 @@ SR 632.10
 916.01
 Art. 3
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Eingaben von Gesuchen, Meldungen und Steigerungsgeboten
 
@@ -192,7 +192,7 @@ SR 531
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Art. 9
 
@@ -321,7 +321,7 @@ die Art und Menge der innerhalb des Kontingentsanteils tatsächlich eingeführte
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 2. Abschnitt: Versteigerung
 Art. 16
@@ -447,7 +447,7 @@ SR 611.01
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Art. 23
 
@@ -573,7 +573,7 @@ SR 631.0
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 c.
 
@@ -705,7 +705,7 @@ SR 0.631.256.934.953
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 4 Das Teilzollkontingent Nr. 07.4 von 100 Tonnen wird versteigert. Butter im Rah-
 
@@ -847,7 +847,7 @@ gentsanteilsberechtigt, die diese Produkte im eigenen Betrieb weiterverarbeiten.
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 5. Kapitel:
 Ausnahmen von der Einfuhrbewilligungspflicht, Einfuhrtoleranzen
@@ -967,7 +967,7 @@ SR 631.011
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 4 Für
 
@@ -1077,8 +1077,8 @@ in der TZV geregelt.
 18
 
 Bereinigt gemäss Ziff. I der V des WBF vom 17. Sept. 2012 (AS 2012 5059), vom
-31. Okt. 2012 (AS 2012 6229) und vom 18. März. 2013, in Kraft seit 1. April 2013
-(AS 2013 901).
+31. Okt. 2012 (AS 2012 6229), vom 18. März. 2013 (AS 2013 901) und vom 17. Sept.
+2013, in Kraft seit 1. Okt. 2013 (AS 2013 3185).
 
 17
 
@@ -1086,7 +1086,7 @@ Bereinigt gemäss Ziff. I der V des WBF vom 17. Sept. 2012 (AS 2012 5059), vom
 
 [1]
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Aufgeführt sind vom Generaltarif abweichende Zollansätze.
 Im Gebrauchstarif www.tares.ch sind weitere anwendbare Zollansätze
@@ -1404,7 +1404,7 @@ ex 0202.3091
 
 20
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Zollansatz [1]
 (CHF)
@@ -1778,7 +1778,7 @@ ex 0206.8010
 
 22
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Zollansatz [1]
 (CHF)
@@ -2161,7 +2161,7 @@ ex 0210.2010
 
 24
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Zollansatz [1]
 (CHF)
@@ -2490,7 +2490,7 @@ ex 0406.9051
 
 26
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Zollansatz
 je 100 kg brutto
@@ -2803,7 +2803,7 @@ Ergänzungen
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 6. Lebende Pflanzen
 Für die Einfuhr der aufgeführten Erzeugnisse ist keine GEB erforderlich.
@@ -3066,7 +3066,7 @@ ab 01.01.2017
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Tarifnummer
 
@@ -3345,7 +3345,7 @@ Sugo-Peretti-Tomaten, eingeführt vom 20. August bis 23. September
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Die Tarifnummern-Gruppe nach Artikel 4 VEAGOG ist in der 5. Spalte angegeben.
 [10-2.1]
@@ -3814,7 +3814,7 @@ Tarifnummer
 
 34
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Zollansatz je
 100 kg brutto
@@ -4216,7 +4216,7 @@ Tarifnummer
 0709.9980
 0709.9999
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Zollansatz je
 100 kg brutto
@@ -4501,7 +4501,7 @@ bei Vollversorgung
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Tarifnummer
 
@@ -4814,7 +4814,7 @@ Die Zollansätze sind in Anhang 2 aufgeführt.
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Schwellenpreise je Produktegruppe in CHF je 100 kg brutto
 Gruppe 1
@@ -5147,7 +5147,7 @@ keine GEB-Pflicht
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Tarifnummer
 
@@ -5583,7 +5583,7 @@ keine GEB-Pflicht
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Tarifnummer
 
@@ -6018,7 +6018,7 @@ keine GEB-Pflicht
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Tarifnummer
 
@@ -6447,7 +6447,7 @@ keine GEB-Pflicht
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Tarifnummer
 
@@ -6925,7 +6925,7 @@ Gruppe 6
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 15. Marktordnung Getreide und verschiedene Samen und Früchte
 zur menschlichen Ernährung
@@ -6982,29 +6982,29 @@ Zollansatz je
 1103.1919
 
 1.00
-13.90
-13.90
+18.00
+18.00
 Anhang 2
 Anhang 2
 Anhang 2
-13.90
-13.90
-13.90
-13.90
-13.90
-13.90
-13.90
-56.00
-45.20
-22.90
-45.20
-45.20
+18.00
+18.00
+18.00
+18.00
+18.00
+18.00
+18.00
+63.80
+50.70
+23.20
+50.70
+50.70
 25.60
-45.20
+50.70
 23.40
-45.20
-24.00
-45.20
+50.70
+24.50
+50.70
 
 50
 
@@ -7148,32 +7148,32 @@ Zollansatz je
 
 20.00
 26.10
-45.20
-45.20
-45.20
-45.20
-45.20
+50.70
+50.70
+50.70
+50.70
+50.70
 20.00
-45.20
-22.30
-45.20
-45.20
+50.70
+23.60
+50.70
+50.70
 20.00
-25.60
-47.00
-45.20
-45.20
-22.30
-45.20
-45.20
-45.20
-45.20
-45.20
-45.20
-45.20
-45.20
-45.20
-45.20
+26.30
+52.90
+50.70
+50.70
+23.60
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
+50.70
 0.10
 0.10
 0.10
@@ -7306,7 +7306,7 @@ Ergänzungen
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Tarifnummer
 
@@ -7560,7 +7560,7 @@ Ergänzungen
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Tarifnummer
 
@@ -7811,7 +7811,7 @@ keine GEB-Pflicht
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 19. Marktordnung Wein, Traubensaft und -most
 Für die Einfuhr der aufgeführten Erzeugnisse ist eine GEB erforderlich. Einfuhren
@@ -7954,7 +7954,7 @@ keine GEB erforderlich
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Anhang 219
 (Art. 4 und 28)
@@ -8163,63 +8163,63 @@ brutto
 
 4.70
 3.70
-3.00 *
+3.00
 4.85
-3.00 *
+3.00
 0.35
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 0.35
-0.30 *
+0.30
 0.00
 0.00
 0.70
 0.70
 3.70
 0.00
-11.00 *
-13.00 *
+11.00
+12.00 *
 28.35
 51.50
 2.55
 1.65
 45.90
 43.00
-13.00 *
-13.00 *
+12.00 *
+12.00 *
 0.00
 3.35
-13.00 *
-13.00 *
-13.00 *
-13.00 *
-13.00 *
-13.00 *
+12.00 *
+12.00 *
+12.00 *
+12.00 *
+12.00 *
+12.00 *
 28.35
 
 4.70
-2.00 *
-0.30 *
-3.00 *
+2.00
+0.30
+3.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-3.00 *
+3.00
 0.35
 0.00
 0.00
@@ -8227,43 +8227,43 @@ brutto
 0.00
 3.70
 11.90
-1.10 *
-11.00 *
-13.00 *
+1.10
+11.00
+12.00 *
 0.95
 51.00
 42.00
-13.00 *
+12.00 *
 0.85
-9.00 *
+12.00 *
 0.00
 3.35
-13.00 *
-7.00 *
+12.00 *
+7.00
 3.00
 0.00
 3.00
-11.00 *
-11.00 *
-13.00 *
+11.00
+11.00
+12.00 *
 
 0.00
-9.00 *
+12.00 *
 1.25
-0.30 *
-2.00 *
+0.30
+2.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 0.35
-0.20 *
-3.00 *
+0.20
+3.00
 4.85
-3.00 *
+3.00
 0.00
 0.00
 0.00
@@ -8271,48 +8271,48 @@ brutto
 0.00
 3.35
 40.00
-1.10 *
+1.10
 12.00
 5.50
-13.00 *
+12.00 *
 0.95
 0.00
-2.25 *
-0.90 *
+3.00 *
+1.20 *
 0.95
-13.00 *
+12.00 *
 0.00
-0.20 *
+0.20
 0.10
 0.00
 0.10
 0.35
 0.35
-13.00 *
+11.00 *
 
 3.70
-9.00 *
-3.00 *
+12.00 *
+3.00
 0.35
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 1.25
-0.20 *
-2.00 *
+0.20
+2.00
 4.85
-2.00 *
+2.00
 0.35
-0.30 *
-3.00 *
+0.30
+3.00
 4.85
 0.00
 0.00
 0.00
 0.00
 3.70
-13.00 *
+12.00 *
 28.35
 55.00
 1.20
@@ -8322,7 +8322,7 @@ brutto
 0.00
 45.90
 0.95
-13.00 *
+12.00 *
 0.00
 0.95
 0.95
@@ -8331,10 +8331,10 @@ brutto
 0.95
 0.95
 57.00
-1.30 *
+1.10 *
 
-Fassung gemäss Ziff. I der V des BLW vom 20. Aug. 2013, in Kraft seit 1. Sept. 2013
-(AS 2013 2693).
+Fassung gemäss Ziff. I der V des BLW vom 17. Sept. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 3189).
 
 916.01
 
@@ -8585,7 +8585,7 @@ brutto
 1209.9911
 
 0.95
-16.00 *
+16.00
 17.00
 4.85
 4.85
@@ -8639,18 +8639,18 @@ brutto
 0.10
 2.70
 
-13.00 *
-13.00 *
+12.00 *
+13.00
 15.00
-16.00 *
-14.00 *
-7.70 *
-18.00 *
+16.00
+17.00 *
+7.70
 18.00
-10.70 *
+18.00
+10.70
 19.00
-10.70 *
-15.00 *
+10.70
+15.00
 19.00
 2.70
 10.70
@@ -8694,8 +8694,8 @@ brutto
 0.10
 6.70
 
-11.00 *
-11.00 *
+11.00
+14.00 *
 1.70
 38.00
 38.00
@@ -8708,7 +8708,7 @@ brutto
 10.35
 10.35
 10.35
-5.70 *
+5.70
 1.70
 3.70
 0.00
@@ -8750,18 +8750,18 @@ brutto
 0.65
 
 0.35
-16.00 *
-16.00 *
-16.00 *
+14.00 *
+16.00
+16.00
 18.00
 0.00
-16.00 *
-18.00 *
-16.00 *
-22.00 *
+16.00
+18.00
+16.00
+22.00
 9.70
 0.70
-21.00 *
+21.00
 0.00
 0.00
 0.00
@@ -8808,7 +8808,7 @@ brutto
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Tarifnummer Zollansatz
 je 100 kg
@@ -9003,8 +9003,8 @@ brutto
 0.00
 0.00
 0.00
-6.10 *
-6.10 *
+6.80 *
+6.80 *
 0.00
 
 14.70
@@ -9066,18 +9066,18 @@ brutto
 8.70
 0.00
 0.00
+1.00 *
 0.00
 0.00
 0.00
-0.00
-2.00
-161.10
+6.00 *
+161.15 *
 11.70
 0.00
 
 5.70
 0.00
-4.00
+2.00 *
 0.00
 0.00
 0.00
@@ -9105,7 +9105,7 @@ brutto
 0.00
 2.70
 0.00
-6.10 *
+6.80 *
 17.70
 
 Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
@@ -9190,15 +9190,15 @@ Umfang des Zollkontingents (Stück)
 21
 
 Bereinigt gemäss Ziff. I der V des BLW vom 23. Mai 2012 (AS 2012 3437), vom
-12. April 2013 (AS 2013 1099), vom 10. Juni 2013 (AS 2013 1735) und vom
-15. Juli 2013, in Kraft seit 1. Aug. 2013 (AS 2013 2341).
+12. April 2013 (AS 2013 1099), vom 10. Juni 2013 (AS 2013 1735), vom 15. Juli 2013
+(AS 2013 2341) und vom 17. Sept. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 3193).
 gültig ab 1. Juli 2012
 
 61
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 3. Marktordnung Schlachttiere, Fleisch von Tieren der Rindvieh-,
 Pferde-, Schaf-, Ziegen- und Schweinegattung sowie Geflügel
@@ -9401,7 +9401,7 @@ Butter und andere Fettstoffe aus der Milch
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Nummer des
 Zollkontingents
@@ -9519,12 +9519,15 @@ Vorübergehende Erhöhung des Zollkontingents
 für 2013
 Vorübergehende Erhöhung des Zollkontingents
 für 2013
+Vorübergehende Erhöhung des Zollkontingents
+für 2013
 Kartoffelprodukte
 
 14.1
 14.1.1
 14.1.2
 14.1.3
+14.1.4
 14.2
 
 [1]
@@ -9537,6 +9540,7 @@ Umfang des Zollkontingents (Tonnen)
 6 000
 3 000
 9 500
+25 000
 4 000
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
@@ -9584,7 +9588,7 @@ Umfang des Zollkontingents (Tonnen)
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 10. Marktordnung Frisches Obst
 Nummer des
@@ -9727,7 +9731,7 @@ der Freizonen in die Schweiz (SR 0.631.256.934.953) werden nicht an die zu verte
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Anhang 4
 (Art. 31)
@@ -9851,7 +9855,7 @@ insgesamt
 
 916.01
 
-Landwirtschaft
+Landwirtschaftliche Produktion
 
 Anhang 6
 (Art. 50)
@@ -9918,4 +9922,4 @@ Die Änderungen können unter AS 2011 5325 konsultiert werden.
 
 72
 
-Landwirtschaft
+Landwirtschaftliche Produktion
