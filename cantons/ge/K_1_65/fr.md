@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 65"
 title: "Loi sur les cimetières"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/175105/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/175106/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31386"
 format: "pdf"
 ---
@@ -20,39 +20,49 @@ du 20 septembre 1876
 
 Le GRAND CONSEIL de la République et canton de Genève
 décrète ce qui suit :
-Art. 1
+Art. 1 Propriétés et autorités communales (9)
 1 Les cimetières sont des propriétés communales.
 2 Ils sont soumis à l’autorité, police et surveillance des administrations municipales.
 3 Les cimetières transfrontaliers déjà utilisés sur territoire étranger au jour de l’entrée en vigueur de la présente disposition peuvent bénéficier, pour leur extension sur le territoire du
 canton, d’une autorisation accordée par le Conseil d’Etat.(6)
-Art. 2
+Art. 2 Surveillance(9)
 Tous les lieux de sépulture sont soumis à la surveillance du département de la sécurité (8) (ci-après : département), pour tout ce qui concerne la police des inhumations.
-Art. 3
+Art. 3 Sépultures extraordinaires (9)
 Aucune inhumation ne peut être faite hors des lieux ordinaires de sépulture sans une autorisation spéciale du Conseil d’Etat.
-Art. 3A (4)
-Aucun corps ne peut être inhumé ou incinéré avant la déclaration du décès à l’office de l’état civil.
-Art. 3B (4)
-1 Le permis d’inhumer est délivré :
-a) par l’officier de l’état civil;
-b) par le département, en cas de transfert du corps à l’Institut universitaire de médecine légale ou de décès survenu à l’étranger.
-2 L’autorisation d’incinérer est délivrée par l’Institut universitaire de médecine légale.
-Art. 3C (4)
-1 Sur demande, l’officier de l’état civil délivre le permis d’inhumer un enfant mort-né, de plus de 6 mois.
-2 Exceptionnellement pour des raisons majeures compte tenu de l’ensemble des circonstances, l’autorité cantonale de surveillance de l’état civil peut délivrer, dans d’autres cas, un
-permis d’inhumer un enfant mort-né et sur présentation d’un certificat de l’Institut universitaire de médecine légale; aucune déclaration de décès et aucune inscription dans les registres
-de l’état civil n’ont lieu.
-Art. 4 (3)
+Art. 3A (9) Autorisations d'inhumer et d'incinérer (9)
+1 Aucun corps ne peut être inhumé ou incinéré avant l'annonce du décès à l'arrondissement de l'état civil ou à l'autorité compétente en cas de décès survenu à l'étranger.
+2 La confirmation de l'annonce d'un décès est délivrée par l'officier de l'état civil.
+3 L'autorisation d'incinérer est délivrée par le Centre universitaire romand de médecine légale (ci-après : centre universitaire) pour les décès survenus ou constatés sur le territoire
+cantonal et par l'autorité compétente dans les autres cas. Lorsque l'Etat sur le territoire duquel le décès est survenu ne délivre pas d'autorisation d'incinérer, cette dernière est délivrée
+par le centre universitaire.
+4 Aucune inhumation ni aucune incinération ne peut avoir lieu dans un délai de moins de 48 heures après le décès.
+Art. 3B (9) Autorisations de transport (9)
+1 Les transports de corps hors des limites du canton ont lieu conformément aux prescriptions du canton de destination et, le cas échéant, à l'ordonnance fédérale sur le transport et la
+sépulture de cadavres présentant un danger de contagion ainsi que le transport des cadavres en provenance ou à destination de l'étranger, du 17 juin 1974.
+2 Les transports de corps à destination des Etats qui ont ratifié l'accord sur le transfert des corps des personnes décédées, conclu à Strasbourg le 26 octobre 1973, et entré en vigueur
+pour la Suisse le 18 janvier 1980, sont régis par cet accord. Les transports vers les autres pays sont effectués en respectant les dispositions prévues aux articles 3 et 7 de ce même
+accord.
+3 Les dispositions résultant d'accords bilatéraux, concernant notamment les transports entre régions frontalières, sont expressément réservées.
+Art. 3C (9) Enfants mort-nés(9)
+1 L'enfant mort-né dont le poids est d'au moins 500 grammes ou dont la gestation a duré au moins 22 semaines fait l'objet d'un certificat de décès établi par un médecin et est enregistré
+auprès de l'arrondissement de l'état civil; sur demande, le centre universitaire délivre une autorisation d'inhumer ou d'incinérer.
+2 L'enfant mort-né de moins de 500 grammes ou dont la gestation a duré moins de 22 semaines ne fait pas l'objet d'un certificat de décès et n'est pas inscrit dans le registre de l'état
+civil; exceptionnellement, pour des raisons majeures, compte tenu de l'ensemble des circonstances, le centre universitaire peut également délivrer une autorisation en vue de son
+inhumation ou de son incinération.
+Art. 4 Sépulture décente(9)
 1 Dans la règle, chaque commune doit avoir un ou plusieurs cimetières afin de pourvoir à la sépulture décente :
 a) de toute personne décédée sur son territoire;
 b) de ses ressortissants;
 c) des personnes nées, domiciliées ou propriétaires sur son territoire.
 2 Le Conseil d’Etat peut autoriser plusieurs communes à avoir un cimetière commun.
 3 Les emplacements sont attribués sans distinction d’origine ou de religion.
-4 Les frais de creusage, de comblement d’une fosse et de mise à disposition d’un emplacement de tombe pendant 20 ans, ou, en cas d’incinération, de mise à disposition d’un
+4 L'ouverture des fosses en vue de nouvelles inhumations ne peut avoir lieu que tous les 20 ans au moins. (9)
+5 Les frais de creusage, de comblement d’une fosse et de mise à disposition d’un emplacement de tombe pendant 20 ans, ou, en cas d’incinération, de mise à disposition d’un
 emplacement pour l’urne cinéraire pendant 20 ans, sont à la charge de chaque commune pour les personnes visées à l’alinéa 1. Le règlement communal fixe le tarif des frais dans les
-autres cas.
-5 Les communes peuvent accorder, dans le terrain réservé aux tombes, des concessions dont la durée et le tarif sont fixés par le règlement communal.
-Art. 4A (3)
+autres cas.(9)
+6 Les communes peuvent accorder, dans le terrain réservé aux tombes, des concessions dont la durée et le tarif sont fixés par le règlement communal. (9)
+7 L'inhumation d'un corps a lieu dans un cercueil fermé. Le règlement fixe les conditions auxquelles il peut être rouvert. (9)
+Art. 4A Frais de funérailles (9)
 1 Les frais de funérailles comprennent la fourniture d’un cercueil, la mise en bière et le transfert au cimetière ou au crématoire et, le cas échéant, la fourniture d’une urne.
 2 Le règlement communal détermine les cas où la commune assure la gratuité des frais de funérailles et sa participation éventuelle à ces frais dans les autres cas.
 3 Au besoin, les frais de funérailles sont avancés dans les limites fixées par le règlement d’exécution :
@@ -62,36 +72,58 @@ c) à défaut de propriété immobilière dans le canton, par la commune d’ori
 d) à défaut de commune d’origine dans le canton, par la commune sur le territoire de laquelle le décès est survenu.
 4 La commune qui a fait l’avance des frais de funérailles visés à l’alinéa 1 peut produire sa créance dans le cadre de la succession du défunt, lorsqu’il ne s’agit pas d’un cas où le
 règlement communal prévoit la gratuité.
-Art. 5
+Art. 5 Lieux de sépulture (9)
 1 Les lieux de sépulture doivent être établis à une distance suffisante de tout groupe important d’habitations et avoir une étendue assez considérable pour que l’ouverture des fosses, en
 vue de nouvelles inhumations, ne puisse avoir lieu que tous les vingt ans au moins.
 2 Ils doivent être pourvus d’une clôture solide et suffisante.
 3 Le choix de l’emplacement d’un nouveau cimetière est toujours soumis à l’approbation du Conseil d’Etat.
 4 Le Conseil d’Etat peut ordonner la fermeture d’un cimetière dont l’existence est reconnue dangereuse pour la salubrité publique.
-Art. 6
-Lorsque l’inhumation se fait dans un cimetière autre que celui de la commune où le décès a eu lieu, le corps ne peut être transporté qu’avec l’autorisation du département.
-Art. 7 (6)
+Art. 6 (9) Incinérations(9)
+1 L'incinération ne peut avoir lieu que dans un crématoire officiel.
+2 L'incinération d'un corps exhumé avant l'échéance du délai légal prévu à l'article 4, alinéa 4, ne peut avoir lieu sans l'autorisation du Ministère public.
+Art. 7 Cérémonies, offices et discours (9)
 Toute personne, et notamment les ministres des cultes, sont libres de faire, dans l’enceinte des cimetières ou à sa proximité immédiate, lors de l’inhumation d’un corps, les cérémonies,
 offices ou discours qui leur sont demandés par les parents ou amis du défunt dans le cadre des prescriptions légales relatives à l’ordre public.
-Art. 8
+Art. 8 Inhumations (9)
 1 Les inhumations doivent avoir lieu dans des fosses établies à la suite les unes des autres, dans un ordre régulier et déterminé d’avance, sans aucune distinction de culte ou autre.
 2 Ne sont pas compris dans cette règle :
 a) les dispositions adoptées pour séparer les adultes des enfants et respecter les concessions accordées par l’autorité municipale;
 b) les systèmes de sépulture, tels que caveaux, monuments ou tombeaux, (1) qui peuvent être autorisés par le Conseil d’Etat;
+
 c) les systèmes de sépulture nécessitant une orientation ou un aménagement des fosses différent, qui peuvent être autorisés par le Conseil d’Etat, à l’initiative de la commune
 concernée, dans un ou plusieurs quartiers réservés aux concessions.(6)
 3 Les cimetières, y compris les quartiers visés à l’alinéa 2, lettre c, sont aménagés sans aucune délimitation particulière entre les différents quartiers qui doivent rester libres d’accès à
 tous les visiteurs et ne comporter aucune construction ou signe distinctif autre que les décorations usuellement admises par l’autorité municipale.(6)
-Art. 9
+4 Les concessions ne peuvent être octroyées pour une durée excédant 99 ans. Les concessions du cimetière de Plainpalais sont réservées. (9)
+Art. 8A (9) Exhumations
+Aucune exhumation d'un corps avant l'échéance du délai légal prévu à l'article 4, alinéa 4, ne peut avoir lieu sans l'approbation de la mairie et l'autorisation du département, qui s'assure
+préalablement qu'aucune procédure n'est en cours auprès du Ministère public.
+Art. 9 Règlements communaux (9)
 Les communes sont tenues d’avoir pour leurs cimetières un règlement établi par l’autorité municipale et approuvé par le Conseil d’Etat.
-Art. 10
+Art. 9A (9) Entreprises de pompes funèbres
+1 Nul ne peut exploiter une entreprise de pompes funèbres sans en avoir préalablement fait la déclaration au département et s'être engagé à se conformer aux lois, règlements et
+instructions en vigueur.
+2 Il est interdit aux entreprises de pompes funèbres ou à leurs agents d'offrir leurs services sur la voie publique.
+Art. 9B (9) Dispositions pénales
+1 Est passible de l'amende tout contrevenant :
+a) à la présente loi;
+b) aux règlements édictés en vertu de la présente loi;
+c) aux ordres et autorisations donnés par la commune dans les limites de la présente loi et de ses règlements d'application.
+2 Il est tenu compte, dans la fixation de l'amende, du degré de gravité de l'infraction. Le montant maximal de l'amende est de 60 000 F.
+Art. 10 Clause abrogatoire (9)
 Sont abrogées toutes les dispositions contraires à la présente loi.
-Art. 11(4)
+Art. 11 Exécution (9)
 Le Conseil d’Etat édicte les dispositions réglementaires nécessaires à l’exécution de la présente loi.
 
 RSG
 
 Intitulé
+
+Date
+d'adoption
+
+Entrée en
+vigueur
 
 K 1 65
 
@@ -99,20 +131,7 @@ L sur les cimetières
 
 20.09.1876
 
-Date d'adoption
 27.09.1876
-
-Entrée en vigueur
-
-1. n.t. : 8/2b
-Création du RSG
-2. n.t. : dénomination du département (2)
-3. n. : 4A; n.t. : 4; a. : 7
-4. n. : 3A-3C, 11
-5. n.t. : rectification selon 7C/1, B 2 05 (2)
-6. n. : 7, 8/2c, 8/3; n.t. : 1/3
-7. n.t. : rectification selon 7C/1, B 2 05 (2)
-8. n.t. : rectification selon 7C/1, B 2 05 (2)
 
 15.11.1958
 
@@ -125,6 +144,7 @@ Création du RSG
 25.05.2007
 18.05.2010
 03.09.2012
+26.04.2013
 
 25.06.1994
 23.08.1997
@@ -133,5 +153,18 @@ Création du RSG
 31.07.2007
 18.05.2010
 03.09.2012
+01.10.2013
 
 Modifications :
+1. n.t. : 8/2b
+Création du RSG
+2. n.t. : dénomination du département (2)
+3. n. : 4A; n.t. : 4; a. : 7
+4. n. : 3A-3C, 11
+5. n.t. : rectification selon 7C/1, B 2 05 (2)
+6. n. : 7, 8/2c, 8/3; n.t. : 1/3
+7. n.t. : rectification selon 7C/1, B 2 05 (2)
+8. n.t. : rectification selon 7C/1, B 2 05 (2)
+9. n. : 1 (note), 2 (note), 3 (note), 3A (note), 3B (note), 3C (note), 4 (note), ( d. : 4/4-5 >> 4/5-6) 4/4, 4/7, 4A (note), 5 (note), 6 (note), 7 (note), 8 (note), 8/4, 8A,
+9 (note), 9A, 9B, 10 (note), 11 (note);
+n.t. : 3A, 3B, 3C, 6
