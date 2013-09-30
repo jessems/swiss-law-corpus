@@ -1,313 +1,211 @@
 ---
 jurisdiction: "GR"
 number: "914.350"
-title: "Gebührentarif für Amtstierärzte, Vieh- und Bieneninspektoren"
+title: "Gebührentarif für Aufgaben im Bereich der Tiergesundheit"
 lang: "de"
-version: "2002-03-01"
-source: "https://www.lexfind.ch/tolv/40340/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/40351/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7806"
 format: "pdf"
 ---
 
 914.350
 
-Gebührentarif für Amtstierärzte, Vieh- und Bieneninspektoren
-Gestützt auf Artikel 75 der kantonalen Veterinärverordnung 1)
-von der Regierung erlassen am 2. Juli 1996
+Gebührentarif für Aufgaben im Bereich der Tiergesundheit
+Vom 3. September 2013 (Stand 1. Oktober 2013)
 
-I.
-
-Allgemeine Bestimmungen
-
+Gestützt auf Art. 45 der Kantonsverfassung1)
+von der Regierung erlassen am 3. September 2013
 Art. 1
-Die Entschädigung erfolgt mit Ausnahme der Wartgelder und Pauschalen Entschädigungsnach Taxpunkten. Der Taxpunktewert basiert auf dem Landesindex der system
-Konsumentenpreise (Basis Mai 1993=100 Punkte, entsprechend 1 Franken je Taxpunkt) und wird jeweils auf den 1. Januar entsprechend dem
-Lohnindex der kantonalen Verwaltung neu festgesetzt.
+Ausrichtung der Entschädigungen
+1
+Die Entschädigungen werden nur ausgerichtet, wenn die Funktionen in Übereinstimmung mit den gesetzlichen Bestimmungen und den Weisungen des Amts ausgeübt werden.
 Art. 2
-Personen-, Funktions- und Berufsbezeichnungen in diesem Erlass bezie- Gleichstellung
-hen sich auf beide Geschlechter, soweit sich aus dem Sinn des Erlasses der Geschlechter
-nicht etwas anderes ergibt.
-
-II.
-
-Bezirks- und Amtstierärzte
-
+Einreichung der Rechnungen
+1
+Die Rechnungen sind von den Tierärztinnen und Tierärzten mit Spezialaufgaben,
+von der Bienenkommissärin oder vom Bienenkommissär sowie von den Bieneninspektorinnen und Bieneninspektoren in der Regel alle zwei Monate nach Abschluss
+der Arbeiten dem Amt einzureichen.
 Art. 3
-Das Wartgeld für Bezirkstierärzte beträgt
-Die Pauschalentschädigung für Inhaber einer amtstierärztlichen Praxis beträgt
 
-Fr. 850.–
-Fr. 600.–
-
-Wartgeld,
-Pauschalentschädigung
-
-Art. 4
-1 Dieser Tarif ist anzuwenden, wenn in einer Gemeinde oder in einer Frak- Bestandesuntertion der Auftrag zur Gesamt- oder Teiluntersuchung der Bestände erteilt suchungen
-wird.
-2 Die Grundtaxe inklusive Wegentschädigung beträgt:
-Taxpunkte
-a) bei der Rindertuberkulosebekämpfung:
-– je Bestand
-52
-– je Stück Rindvieh oder Ziege
-7
-1) BR 914.050
-
-1.7.2002
-
+Tierärztinnen und Tierärzte mit Spezialaufgaben
+1. Grundentschädigung
 1
-
-914.350
-
-Gebührentarif für Amtstierärzte, Vieh- und Bieneninspektoren
+Die jährliche Grundentschädigung beträgt:
+a)
+900 Franken für Alleininhabende einer tierärztlichen Praxis;
 b)
+600 Franken für hälftige Teilinhabende einer tierärztlichen Praxis;
+c)
+400 Franken für Inhabende einer tierärztlichen Praxis mit mehr als zwei Inhabenden.
+Art. 4
+2. Bestandesuntersuchungen
+1
+Der Tarif dieser Bestimmung gilt, wenn in einer Gemeinde oder in einer Fraktion
+der Auftrag zur Gesamt- oder Teiluntersuchung oder einer flächendeckenden Impfung der Bestände erteilt wird.
 
-bei der Erhebung von Bestandesproben für die
-Untersuchung auf Abortus Bang, IBR/IPV,
-Leukose oder andere anzeigepflichtige Seuchen:
-– je Bestand
-26
-– je Blutentnahme
-7
-– je Milchprobe
-5
-– je Sammelmilchprobe von 2-5 Tieren
-7
-3 In diesen Ansätzen ist die Entschädigung für das Markieren der Tiere, für
-das Ausfertigen und Zustellen der Untersuchungs- und Impfberichte sowie
-das Verpacken der Proben an das Untersuchungslabor eingeschlossen. Das
-Porto ist gemäss Artikel 8 Absatz 4 zu verrechnen.
+1)
 
-Einzeluntersuchung bei
-Seuchenverdacht
+BR 110.100
 
-2
+* Änderungstabellen am Schluss des Erlasses
 
-Art. 5
-Der Tarif ist anzuwenden, wenn ein erfolgter Abort oder die Gefahr einer
-ansteckenden anzeigepflichtigen Tierkrankheit den sofortigen, nicht aufschiebbaren Besuch erfordert (z.B. MKS, Tollwut, Milzbrand, IBR/IPV).
-Taxpunkte
-2
-Die Grundtaxe inklusive Besuch beträgt:
-26
-3 Für Reisen ausserhalb des Wohnortes ist gemäss
-Artikel 7 Absatz 1 litera b die Reisezeit zu entschädigen. Zusätzliche Leistungen werden wie
-folgt entschädigt:
-– Blutentnahme
-7
-– Einsenden von Nachgeburtsteilen
-18
-– Milchproben
-5
-– Sammelmilchproben von 2–5 Tieren je Probe
-7
-– Klinische Untersuchung bei Seuchenverdacht
-(z.B. MKS, IBR/IPV, Tollwut)
-15
-– Tuberkulinisieren, eingeschlossen Kontrolle
-des
-1. Tieres und Kontrolle weiterer Tiere
-7
-– Impfung ohne Impfstoff = Injektion
-4
-– Materialentnahme / Tupferproben
-10
-– Kotproben
-7
-– Sammelkotproben, Schlepptupfer
-10
-4 Die Entschädigung für die Sektion, eingeschlossen
-Materialentnahme für Einsenden an ein
-Laboratorium sowie Erstellen des Tierseuchenberichtes beträgt:
-– je Kleintier
-30
-– je Grosstier
-50
-– je Ausstellen eines Exportzeugnisses oder eines anderen Attestes
-7
 1
 
-1.7.2002
+914.350
+2
+
+Die Grundtaxe inklusive Wegentschädigung für die Erhebung von Bestandsproben
+zur Untersuchung von anzeigepflichtigen Seuchen oder Krankheiten oder für die
+Impfung bei Bestandesimpfungen im Rahmen von angeordneten Impfkampagnen
+beträgt (in Taxpunkten):
+a)
+je Bestand: 26
+b)
+je untersuchtes Tier: 7
+c)
+je Blutentnahme: 7
+d)
+je Milchprobe: 5
+e)
+je Sammelmilchprobe von zwei bis fünf Tieren: 7
+f)
+je Ohrstanzprobe: 6
+g)
+je geimpftes Tier: 4
+3
+In diesen Ansätzen ist die Entschädigung für das Markieren der Tiere, für das Ausfertigen und Zustellen der Untersuchungs- und Impfberichte sowie für das Versenden der Proben an das Untersuchungslabor eingeschlossen, wobei die Portokosten
+separat verrechnet werden können.
+Art. 5
+3. Einzeluntersuchung bei Seuchen- oder Krankheitsverdacht
+1
+Der Tarif dieser Bestimmung gilt, wenn die Gefahr oder die Bekämpfung einer
+Seuche oder Krankheit den sofortigen, nicht aufschiebbaren Besuch erfordert.
+2
+Die Grundtaxe für den Besuch beträgt 26 Taxpunkte. Weitere Leistungen werden
+wie folgt entschädigt (in Taxpunkten):
+a)
+Blutentnahme: 7
+b)
+Einsenden von Nachgeburtsteilen: 18
+c)
+Milchproben: 5
+d)
+je Sammelmilchprobe von zwei bis fünf Tieren: 7
+e)
+klinische Untersuchungen: 15
+f)
+Tuberkulinisieren, einschliesslich Kontrolle des ersten Tieres und Kontrolle
+weiterer Tiere: 7
+g)
+Impfung ohne Impfstoff beziehungsweise Injektion: 4
+h)
+Materialentnahme beziehungsweise Tupferproben: 10
+i)
+Kotproben: 7
+k)
+Sammelkotproben, Schlepptupfer: 10
+3
+Die Wegentschädigung beträgt 2 Taxpunkte pro Kilometer. Fahrten ausserhalb des
+zugeteilten Gebiets als Kontrolltierärztin oder Kontrolltierarzt werden nicht entschädigt.
+4
+Weitere Arbeiten im Auftrag des Amts werden nach Zeitaufwand gemäss Artikel 6
+entschädigt.
+5
+Die oben aufgeführten Leistungen schliessen das Zurverfügungstellen des Instrumentariums, das Erstellen des Untersuchungsantrags und das Versenden der Untersuchungsproben ein. Die Portokosten können separat verrechnet werden.
+
+2
 
 914.350
-
-Gebührentarif für Amtstierärzte, Vieh- und Bieneninspektoren
-5
-Die oben aufgeführten Leistungen schliessen das Zurverfügungstellen
-des Instrumentariums, das Erstellen des Untersuchungsantrages, das Verpacken und zur Post bringen der Untersuchungsproben ein. Das Porto ist
-gemäss Artikel 8 Absatz 4 zu verrechnen.
-6
-Sofern Verdacht für das Vorliegen einer anzeigepflichtigen infektiösen
-Tierseuche besteht, die u.a. auch das Einsenden von Organen an ein Untersuchungsinstitut erfordert, muss der Bestand vorsorglich unter Sperre
-gestellt werden, bei gleichzeitiger Orientierung des Viehinspektorates und
-des Veterinäramtes.
-
 Art. 6
-Die Entschädigung beträgt:
+4. Entschädigung nach Zeitaufwand
+1
+Die Entschädigung beträgt (in Taxpunkten):
 a)
-
-für Arbeiten, welche nicht nach den vorstehenden Tarifpositionen abgerechnet werden können je Stunde
-b) für Einsätze der Tierärzte für Bekämpfungsmassnahmen im Anschluss an den Ausbruch
-von gefährlichen Tierseuchen gemäss Aufgebot
-des Veterinäramtes je Stunde
-Für Sonntagsarbeiten wird ein Zuschlag von
-50 Prozent ausgerichtet.
-c) für die Teilnahme an Konferenzen, Fachtagungen oder Kursen, die vom Kantonstierarzt
-angeordnet sind:
-– je ganzer Tag
-– bei Ortsabwesenheit von weniger als 4 Stunden
-d) 1) für amtstierärztliche (blaue) Kontrollen pro
-Betrieb (inkl. Büroarbeit und Fahrzeit) pauschal
-
-Taxpunkte
-120
-
-140
-
-400
-200
-260
-
+für Arbeiten, welche nicht nach den vorstehenden Bestimmungen abgerechnet
+werden können, pro Stunde: 120
+b)
+für Einsätze für Bekämpfungsmassnahmen gegen gefährliche Tierseuchen
+gemäss Aufgebot des Amts, pro Stunde (mit Zuschlag von 50 Prozent bei
+Einsätzen an Sonn- und Feiertagen): 140
+c)
+für die vom Amt angeordnete Teilnahme an Konferenzen, Fachtagungen oder
+Kursen, pro Halbtag: 200
+2
+Die Wegentschädigungen (Dienstfahrten) und die Entschädigung für notwendiges
+auswärtiges Übernachten richten sich nach der Personalverordnung 1).
 Art. 7
-1 Die Fahrkostenentschädigung beträgt:
+Bienenkommissariat und -inspektorat
+1
+Die Bienenkommissärin oder der Bienenkommissär wird mit einem jährlichen
+Grundbetrag von 1000 Franken sowie nach Zeitaufwand mit 50 Taxpunkten pro
+Stunde entschädigt. Für die Teilnahme an Ausbildungskursen und für Fahr- und Portospesen gelten die Absätze 2 und 3.
+2
+Die Bieneninspektorinnen und Bieneninspektoren werden wie folgt entschädigt (in
+Taxpunkten):
 a)
-
-bei Benützen von Bahn und Post: tatsächliche
-Auslagen
-b) bei Benützen von eigenen oder gemieteten Motorfahrzeugen pro Kilometer (Fahrkosten und
-Fahrzeitentschädigung)
+Funktionen bei der Bekämpfung anzeigepflichtiger Bienenkrankheiten, pro
+Stunde: 27
+b)
+Teilnahme an Ausbildungskursen, pro Halbtag: 80
+3
+Die Wegentschädigung (Fahrspesen) richtet sich nach der Personalverordnung.
+Portokosten können separat verrechnet werden.
+Art. 8
+Indexierung
+1
+Der Wert für die in diesem Erlass aufgeführten Taxpunkte basiert auf dem Landes index der Konsumentenpreise (Basis Mai 1993 = 100 Punkte, entsprechend 1 Franken je Taxpunkt) und wird jeweils auf den 1. Januar entsprechend dem Lohnindex
+der kantonalen Verwaltung neu festgesetzt.
+Art. 9
+Aufhebung bisherigen Rechts und Inkrafttreten
+1
+Der Gebührentarif für Amtstierärzte, Vieh- und Bieneninspektoren vom 2. Juli
+1996 wird aufgehoben.
 2
-Das Benützen von Taxifahrzeugen oder dergleichen bedarf einer vorgängigen Bewilligung des Veterinäramtes.
+Dieser Gebührentarif tritt am 1. Oktober 2013 in Kraft.
 
-Arbeiten nach
-Zeitaufwand
+1)
 
-Fahrkosten
-
-Taxpunkte
-
-2
-
-1) Einfügung gemäss RB vom 12. Februar 2002
-
-1.7.2002
+BR 170.410
 
 3
 
 914.350
 
-Besondere
-Bestimmungen
-
-Export
-
-Gebührentarif für Amtstierärzte, Vieh- und Bieneninspektoren
-
-Art. 8
-Entschädigungen nach Artikel 6 Litera b und d sind nur im Einvernehmen mit dem Kantonstierarzt auszurichten.
-2
-Von Kandidaten der Veterinärmedizin ausgeführte Arbeiten gemäss Artikel 4 werden mit höchstens 70 Prozent entschädigt. Auf den Rechnungen
-sind solche Arbeiten besonders zu kennzeichnen.
-3 Die Entschädigung für auswärtiges Übernachten richtet sich nach der
-kantonalen Personalverordnung.
-3 .... 2)
-1 1)
-
-Art. 9
-1 Die Untersuchung der Tiere und das Ausfertigen der Zeugnisse für den
-Export sind gemäss den unter Artikel 5 erwähnten Positionen (Grundtaxe,
-klinischer Untersuch, Blutprobe, Tuberkulinisieren, Ausfertigen des Zeugnisses), eventuell weiterer Leistungen und zusätzlich der Laboruntersuchungskosten, zu verrechnen.
-2 Die Untersuchungskosten sind dem Auftraggeber zu belasten.
-
-III.
-Erheben der
-Sammelmilchproben
-
-Viehinspektoren und andere Beauftragte
-
-Art. 10
-1 Der Tarif hat Gültigkeit für das Erheben der Sammelmilchproben durch
-die Viehinspektoren oder andere Beauftragte im Rahmen von tierseuchenpolizeilichen Bekämpfungsmassnahmen (IBR/IPV, Abortus Bang, Leukose etc.).
-Taxpunkte
-2
-Die Entschädigung beträgt:
-– für die 1. Sammelmilchprobe von 1-5 Kühen
-12
-– für jede weitere Sammelmilchprobe im gleichen Bestand
-7
-3 Die oben angeführten Leistungen schliessen das Erstellen des Protokolls,
-das Verpacken und zur Post bringen der Untersuchungsproben ein. Die effektiven Portospesen sind gemäss Artikel 8 Absatz 4 separat zu verrechnen.
-
-1) Fassung gemäss RB vom 12. Februar 2002
-
-2) Aufgehoben gemäss RB vom 12. Februar 2002
+Änderungstabelle - Nach Beschluss
+Beschluss
+03.09.2013
 
 4
 
-1.7.2002
+Inkrafttreten
+01.10.2013
+
+Element
+Erlass
+
+Änderung
+Erstfassung
+
+AGS Fundstelle
+-
 
 914.350
 
-Gebührentarif für Amtstierärzte, Vieh- und Bieneninspektoren
+Änderungstabelle - Nach Artikel
+Element
+Erlass
 
-IV.
-
-Bieneninspektoren
-
-Art. 11
-Die Bieneninspektoren werden wie folgt entschädigt:
-a) Wartegeld des kantonalen Bienenkommissärs
-b)
-c)
-d)
-
-Funktionen bei der Bekämpfung anzeigepflichtiger Bienenkrankheiten je Stunde
-Teilnahme an Ausbildungskursen:
-– ganzer Tag
-– bei weniger als 4 Stunden Ortsabwesenheit
-Fahr- und Portospesen:
-– Bei Benützung von Bahn oder anderen öffentlichen Transportmitteln werden die effektiven
-Kosten vergütet.
-– Bei Benützung des eigenen Motorfahrzeuges
-richtet sich die Entschädigung nach den vom
-Kanton festgesetzten Ansätzen für die Beamten
-des Veterinäramtes.
-– Die effektiven Portospesen können verrechnet
-werden.
-
-V.
-
-Entschädigung
-
-Fr. 850.–
-Taxpunkte
-27
-150
-80
-
-Schlussbestimmungen
-
-Art. 12
-Die Entschädigungen werden nur ausgerichtet, wenn die Funktionen in Auflagen
-Übereinstimmung mit den gesetzlichen Bestimmungen und den Weisungen des kantonalen Veterinäramtes ausgeübt werden.
-Art. 13
-Die Rechnungen sind von Tierärzten in der Regel alle zwei Monate, von Rechnungstellung
-den Bieneninspektoren vierteljährlich und von den Viehinspektoren oder
-anderen Beauftragten nach Abschluss der Arbeiten jeweils bis zum 15. des
-folgenden Monats beim kantonalen Veterinäramt einzureichen.
-Art.
-
-14
-
-Dieser Gebührentarif tritt auf den 1. Juli 1996 in Kraft 1) und ersetzt jenen
-vom 8. Januar 1991 2).
+Beschluss
+03.09.2013
 
 Inkrafttreten
+01.10.2013
 
-1) Im KA vom 12. Juli 1996 publiziert
-2) AGS 1992, 2633
+Änderung
+Erstfassung
 
-1.7.2002
+AGS Fundstelle
+-
 
 5
