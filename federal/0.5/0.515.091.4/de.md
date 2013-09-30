@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protokoll vom 28. November 2003 über explosive Kriegsmunitionsrückstände zu dem Übereinkommen vom 10. Oktober 1980 über das Verbot oder die Beschränkung des Einsatzes bestimmter konventioneller Waffen, die übermässige Leiden verursachen oder unterschiedslos wirken können (Protokoll V) (mit Anhang)"
 lang: "de"
-version: "2012-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20120806/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20120806-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 9. Mai 20062
 Ratifikationsurkunde von der Schweiz hinterlegt am 12. Mai 2006
 In Kraft getreten für die Schweiz am 12. November 2006
 
-(Stand am 6. August 2012)
+(Stand am 1. Oktober 2013)
 
 Die Hohen Vertragsparteien,
 in der Erkenntnis, dass explosive Kriegsmunitionsrückstände nach Konflikten schwerwiegende humanitäre Probleme verursachen,
@@ -593,7 +593,7 @@ zu verbessern, die grösstmögliche Verlässlichkeit zu erreichen.
 
 Explosive Kriegsmunitionsrückstände. Prot. V
 
-Geltungsbereich am 6. August 20127
+Geltungsbereich am 1. Oktober 20137
 Vertragsstaaten
 
 Ratifikation
@@ -604,6 +604,7 @@ Inkrafttreten
 Albanien
 Argentinien*
 Australien
+Bangladesch
 Belarus
 Belgien
 Bosnien und Herzegowina
@@ -617,6 +618,7 @@ Macau
 Costa Rica
 Dänemark
 Deutschland
+Dominikanische Republik
 Ecuador
 El Salvador
 Estland
@@ -633,6 +635,7 @@ Irland
 Island
 Italien
 Jamaika
+Kamerun
 Kanada
 Katar
 Korea (Süd-)
@@ -644,6 +647,7 @@ Kroatien
 2011
 4. Januar
 2007
+26. September 2013
 29. September 2008
 25. Januar
 2010
@@ -666,6 +670,8 @@ Kroatien
 2005
 3. März
 2005
+21. Juni
+2010
 10. März
 2009
 23. März
@@ -692,6 +698,7 @@ Kroatien
 11. Februar
 2010
 25. September 2008
+7. Dezember 2010
 19. Mai
 2009
 16. November 2009
@@ -705,6 +712,8 @@ Kroatien
 2012
 4. Juli
 2007
+26. März
+2014
 29. März
 2009
 25. Juli
@@ -725,6 +734,7 @@ Kroatien
 2009
 12. November 2006
 12. November 2006
+21. Dezember 2010
 10. September 2009
 12. November 2006
 18. Juni
@@ -752,6 +762,8 @@ Kroatien
 2010
 25. März
 2009
+7. Juni
+2011
 19. November 2009
 16. Mai
 2010
@@ -761,8 +773,8 @@ Kroatien
 
 7
 
-AS 2006 3871, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981 und
-2012 4217. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
+AS 2006 3871, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981, 2012 4217 und
+2013 3527. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -777,6 +789,8 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kuba
+Kuwait
 Laos
 Lettland
 Liberia
@@ -802,6 +816,7 @@ Polen
 Portugal
 Rumänien
 Russland
+Sambia
 Saudi-Arabien
 Schweden
 Schweiz
@@ -820,6 +835,9 @@ Ukraine
 Ungarn
 Uruguay
 
+14. November 2012
+24. Mai
+2013
 2. Februar
 2012
 16. September 2009
@@ -861,6 +879,7 @@ Uruguay
 2008
 21. Juli
 2008
+25. September 2013
 8. Januar
 2010 B
 2. Juni
@@ -892,6 +911,9 @@ Uruguay
 7. August
 2007
 
+14. Mai
+2013
+24. November 2013
 2. August
 2012
 16. März
@@ -932,6 +954,8 @@ Uruguay
 2008
 21. Januar
 2009
+25. März
+2014
 8. Juli
 2010
 12. November 2006

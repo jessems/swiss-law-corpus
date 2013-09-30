@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocollo del 28 novembre 2003 relativo ai residuati bellici esplosivi allegato alla Convenzione del 10 ottobre 1980 sul divieto o la limitazione dell'impiego di talune armi classiche che possono essere ritenute capaci di causare effetti traumatici eccessivi o di colpire in modo indiscriminato (Protocollo V) (con all.)"
 lang: "it"
-version: "2012-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20120806/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20120806-it-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20131001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,14 +24,14 @@ Approvato dall’Assemblea federale il 9 maggio 20062
 Ratificato con strumenti depositati dalla Svizzera il 12 maggio 2006
 Entrato in vigore per la Svizzera il 12 novembre 2006
 
-(Stato 6 agosto 2012)
+(Stato 1° ottobre 2013)
 
 Le Alte Parti contraenti,
 riconoscendo i gravi problemi umanitari causati dopo i conflitti dai residuati bellici
-esplosivi,
+esplosivi;
 coscienti della necessità di concludere un protocollo concernente rimedi generali da
 adottarsi dopo i conflitti allo scopo di ridurre al minimo i rischi e gli effetti dei
-residuati bellici esplosivi,
+residuati bellici esplosivi;
 animate dalla volontà di adottare misure preventive generali applicando, a loro
 discrezione, procedure ottimali specificate in un allegato tecnico, allo scopo di
 migliorare l’affidabilità delle munizioni e quindi di ridurre l’apparizione di residuati
@@ -599,7 +599,7 @@ esplosive che esso intende produrre o di cui intende dotarsi.
 
 Residuati bellici esplosivi. Prot. V
 
-Campo d'applicazione il 6 agosto 20127
+Campo d'applicazione il 1° ottobre 20137
 Stati partecipanti
 
 Ratifica
@@ -609,12 +609,14 @@ Arabia Saudita
 Argentina*
 Australia
 Austria
+Bangladesh
 Belarus
 Belgio
 Bosnia e Erzegovina
 Brasile
 Bulgaria
 Burundi
+Camerun
 Canada
 Ceca, Repubblica
 Cile
@@ -625,7 +627,9 @@ Cipro
 Corea (Sud)
 Costa Rica
 Croazia
+Cuba
 Danimarca
+Dominicana, Repubblica
 Ecuador
 El Salvador
 Emirati Arabi Uniti
@@ -639,20 +643,20 @@ Giamaica
 Guatemala
 Guinea-Bissau
 Honduras
-India
-Irlanda
 
 12 maggio
 8 gennaio
 7 ottobre
 4 gennaio
 1° ottobre
+26 settembre
 29 settembre
 25 gennaio
 28 novembre
 30 novembre
 7 novembre
 13 luglio
+7 dicembre
 19 maggio
 6 giugno
 18 agosto
@@ -663,7 +667,9 @@ Irlanda
 23 gennaio
 27 aprile
 7 febbraio
+14 novembre
 28 giugno
+21 giugno
 10 marzo
 23 marzo
 26 febbraio
@@ -677,8 +683,6 @@ Irlanda
 28 febbraio
 6 agosto
 16 agosto
-18 maggio
-8 novembre
 
 7
 
@@ -689,12 +693,14 @@ Entrata in vigore
 2011
 2007
 2007
+2013
 2008
 2010
 2007
 2010
 2005
 2012
+2010
 2009
 2006
 2009
@@ -705,7 +711,9 @@ Entrata in vigore
 2008
 2009
 2005
+2012
 2005
+2010
 2009
 2006
 2009
@@ -719,20 +727,20 @@ Entrata in vigore
 2008
 2008
 2010
-2005
-2006
 
 12 novembre
 8 luglio
 7 aprile
 4 luglio
 1° aprile
+26 marzo
 29 marzo
 25 luglio
 28 maggio
 30 maggio
 12 novembre
 13 gennaio
+7 giugno
 19 novembre
 6 dicembre
 18 febbraio
@@ -743,7 +751,9 @@ Entrata in vigore
 23 luglio
 27 ottobre
 12 novembre
+14 maggio
 12 novembre
+21 dicembre
 10 settembre
 12 novembre
 26 agosto
@@ -757,20 +767,20 @@ Entrata in vigore
 28 agosto
 6 febbraio
 16 febbraio
-12 novembre
-8 maggio
 
 2006
 2010
 2012
 2007
 2008
+2014
 2009
 2010
 2008
 2011
 2006
 2013
+2011
 2009
 2006
 2010
@@ -781,7 +791,9 @@ Entrata in vigore
 2008
 2009
 2006
+2013
 2006
+2010
 2009
 2006
 2009
@@ -795,10 +807,9 @@ Entrata in vigore
 2008
 2009
 2011
-2006
-2007
 
-RU 2006 3871, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981 e 2012 4217.
+RU 2006 3871, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981, 2012 4217 e
+2013 3527.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
 DFAE (www.dfae.admin.ch/trattati).
 
@@ -812,8 +823,11 @@ Stati partecipanti
 
 Ratifica
 
+India
+Irlanda
 Islanda
 Italia
+Kuwait
 Laos
 Lettonia
 Liberia
@@ -855,8 +869,11 @@ Tunisia
 Turkmenistan
 Ucraina
 
+18 maggio
+8 novembre
 22 agosto
 11 febbraio
+24 maggio
 2 febbraio
 16 settembre
 16 settembre
@@ -902,8 +919,11 @@ Ucraina
 
 Entrata in vigore
 
+2005
+2006
 2008
 2010
+2013
 2012
 2009
 2005
@@ -945,8 +965,11 @@ Entrata in vigore
 2012
 2005
 
+12 novembre
+8 maggio
 22 febbraio
 11 agosto
+24 novembre
 2 agosto
 16 marzo
 12 novembre
@@ -988,8 +1011,11 @@ Entrata in vigore
 23 gennaio
 12 novembre
 
+2006
+2007
 2009
 2010
+2013
 2012
 2010
 2006
@@ -1041,9 +1067,11 @@ Ratifica
 
 Ungheria
 Uruguay
+Zambia
 
 13 novembre
 7 agosto
+25 settembre
 
 *
 
@@ -1053,12 +1081,15 @@ Entrata in vigore
 
 2006
 2007
+2013
 
 13 maggio
 7 febbraio
+25 marzo
 
 2007
 2008
+2014
 
 Riserve e dichiarazioni.
 Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese,

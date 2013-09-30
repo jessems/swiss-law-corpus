@@ -4,8 +4,8 @@ sr: "0.515.091.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2006/581"
 title: "Protocole du 28 novembre 2003 relatif aux restes explosifs de guerre à la Convention du 10 octobre 1980 sur l'interdiction ou la limitation de l'emploi de certaines armes classiques qui peuvent être considérées comme produisant des effets traumatiques excessifs ou comme frappant sans discrimination (Protocole V) (avec annexe)"
 lang: "fr"
-version: "2012-08-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20120806/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20120806-fr-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/581/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2006-581-20131001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Approuvé par l’Assemblée fédérale le 9 mai 20061
 Instrument de ratification déposé par la Suisse le 12 mai 2006
 Entré en vigueur pour la Suisse le 12 novembre 2006
 
-(Etat le 6 août 2012)
+(Etat le 1er octobre 2013)
 
 Les Hautes Parties contractantes,
 reconnaissant les graves problèmes humanitaires posés après les conflits par les
@@ -607,7 +607,7 @@ la plus haute fiabilité possible.
 
 Restes explosifs de guerre. Prot. V
 
-Champ d’application le 6 août 20126
+Champ d’application le 1er octobre 20136
 Etats parties
 
 Ratification
@@ -619,12 +619,14 @@ Arabie Saoudite
 Argentine*
 Australie
 Autriche
+Bangladesh
 Bélarus
 Belgique
 Bosnie et Herzégovine
 Brésil
 Bulgarie
 Burundi
+Cameroun
 Canada
 Chili
 Chine
@@ -634,6 +636,7 @@ Chypre
 Corée (Sud)
 Costa Rica
 Croatie
+Cuba
 Danemark
 El Salvador
 Emirats arabes unis
@@ -656,12 +659,14 @@ Honduras
 7 octobre
 4 janvier
 1er octobre
+26 septembre
 29 septembre
 25 janvier
 28 novembre
 30 novembre
 7 novembre
 13 juillet
+7 décembre
 19 mai
 18 août
 10 juin
@@ -671,6 +676,7 @@ Honduras
 23 janvier
 27 avril
 7 février
+14 novembre
 28 juin
 23 mars
 26 février
@@ -697,12 +703,14 @@ Entrée en vigueur
 2011
 2007
 2007
+2013
 2008
 2010
 2007
 2010
 2005
 2012
+2010
 2009
 2009
 2010
@@ -712,6 +720,7 @@ Entrée en vigueur
 2008
 2009
 2005
+2012
 2005
 2006
 2009
@@ -734,12 +743,14 @@ Entrée en vigueur
 7 avril
 4 juillet
 1er avril
+26 mars
 29 mars
 25 juillet
 28 mai
 30 mai
 12 novembre
 13 janvier
+7 juin
 19 novembre
 18 février
 10 décembre
@@ -749,6 +760,7 @@ Entrée en vigueur
 23 juillet
 27 octobre
 12 novembre
+14 mai
 12 novembre
 12 novembre
 26 août
@@ -771,12 +783,14 @@ Entrée en vigueur
 2012
 2007
 2008
+2014
 2009
 2010
 2008
 2011
 2006
 2013
+2011
 2009
 2010
 2010
@@ -786,6 +800,7 @@ Entrée en vigueur
 2008
 2009
 2006
+2013
 2006
 2006
 2009
@@ -801,9 +816,10 @@ Entrée en vigueur
 2009
 2011
 
-RO 2006 3883, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981 et 2012 4217.
+RO 2006 3883, 2007 3681, 2008 3757, 2009 3199, 2010 1563, 2011 2981, 2012 4217,
+2013 3527.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
 13
 
@@ -821,6 +837,7 @@ Irlande
 Islande
 Italie
 Jamaïque
+Koweït
 Laos
 Lettonie
 Libéria
@@ -844,6 +861,7 @@ Pérou
 Pologne
 Portugal
 Qatar
+République dominicaine
 République tchèque
 Roumanie
 Russie
@@ -857,6 +875,7 @@ Suède
 Suisse
 Tadjikistan
 Tunisie
+Turkménistan
 
 13 novembre
 18 mai
@@ -864,6 +883,7 @@ Tunisie
 22 août
 11 février
 25 septembre
+24 mai
 2 février
 16 septembre
 16 septembre
@@ -887,6 +907,7 @@ Tunisie
 26 septembre
 22 février
 16 novembre
+21 juin
 6 juin
 29 janvier
 21 juillet
@@ -900,6 +921,7 @@ Tunisie
 12 mai
 18 mai
 7 mars
+23 juillet
 
 14
 
@@ -911,6 +933,7 @@ Entrée en vigueur
 2008
 2010
 2008
+2013
 2012
 2009
 2005
@@ -934,6 +957,7 @@ Entrée en vigueur
 2011
 2008
 2009
+2010
 2006
 2008
 2008
@@ -947,6 +971,7 @@ Entrée en vigueur
 2006
 2006
 2008
+2012
 
 13 mai
 12 novembre
@@ -954,6 +979,7 @@ Entrée en vigueur
 22 février
 11 août
 25 mars
+24 novembre
 2 août
 16 mars
 12 novembre
@@ -977,6 +1003,7 @@ Entrée en vigueur
 26 mars
 22 août
 16 mai
+21 décembre
 6 décembre
 29 juillet
 21 janvier
@@ -990,6 +1017,7 @@ Entrée en vigueur
 12 novembre
 18 novembre
 7 septembre
+23 janvier
 
 2007
 2006
@@ -997,6 +1025,7 @@ Entrée en vigueur
 2009
 2010
 2009
+2013
 2012
 2010
 2006
@@ -1020,6 +1049,7 @@ Entrée en vigueur
 2012
 2008
 2010
+2010
 2006
 2008
 2009
@@ -1033,6 +1063,7 @@ Entrée en vigueur
 2006
 2006
 2008
+2013
 
 0.515.091.4
 
@@ -1042,35 +1073,33 @@ Etats parties
 
 Ratification
 
-Turkménistan
+Entrée en vigueur
+
 Ukraine
 Uruguay
+Zambie
 
-23 juillet
 17 mai
+2005
 7 août
+2007
+25 septembre 2013
+
+12 novembre
+7 février
+25 mars
 
 *
 
 a
 
-Entrée en vigueur
-
-2012
-2005
-2007
-
-23 janvier
-12 novembre
-7 février
-
-2013
 2006
 2008
+2014
 
 Réserves et déclarations.
 Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en
-anglais pourront être consultés à l’adresse du site Internet des Nations Unies :
+anglais peuvent être consultés à l’adresse du site Internet des Nations Unies :
 http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 Pour le Royaume en Europe.
