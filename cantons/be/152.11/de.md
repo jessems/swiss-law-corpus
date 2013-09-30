@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "152.11"
 title: "Verordnung über die Organisation des Regierungsrates"
 lang: "de"
-version: "2010-02-01"
-source: "https://www.lexfind.ch/tolv/128007/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/128010/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22832"
 format: "pdf"
 ---
@@ -84,11 +84,11 @@ beizulegen.
 
 Art. 7
 Beratung der Geschäfte
-1 Die Geschäfte werden in der Regel auf der Grundlage von Vorträgen und schriftlichen
+1 Die Geschäfte werden auf der Grundlage des Antrags (Begleitblatt) und der relevanten Unterlagen wie
 
-Beschlussentwürfen der Direktionen oder der Staatskanzlei beraten. Die Vorträge und Beschlussentwürfe
-werden von der Direktorin oder vom Direktor bzw. von der Staatsschreiberin oder vom Staatsschreiber
-unterzeichnet.
+Beschlussentwürfe oder Vorträge beraten. Das Begleitblatt wird von der Antrag stellenden Direktorin oder
+dem Antrag stellenden Direktor bzw. von der Staatsschreiberin oder vom Staatsschreiber handschriftlich
+oder digital unterzeichnet. [Fassung vom 13. 3. 2013]
 2 Für Geschäfte, die gemeinsam behandelt werden können (Blockgeschäfte), brauchen keine Vorträge
 
 erstellt zu werden. Im übrigen können auch Geschäfte traktandiert werden, die der Aussprache dienen und
@@ -118,23 +118,21 @@ an die Staatskanzlei überwiesen.
 sowie allfällige Bemerkungen zu deren Behandlung enthält.
 4 Die Sammlung aller verabschiedeten Regierungsratsbeschlüsse gilt als Beschlussprotokoll.
 
-Art. 10
-Unterzeichnung und Eröffnung der Beschlüsse
-1 Die in Briefform erlassenen Beschlüsse des Regierungsrates werden von der Regierungspräsidentin
+Art. 10 [Fassung vom 13. 3. 2013]
+Unterzeichnung der Beschlüsse
+1 Beschlüsse des Regierungsrates werden nur unterzeichnet, wenn sie in Briefform erlassen werden.
+2 Die in Briefform erlassenen Beschlüsse werden grundsätzlich von der Regierungspräsidentin oder vom
 
-oder vom Regierungspräsidenten und von der Staatsschreiberin oder vom Staatsschreiber unterzeichnet.
-Beschlüsse, die einen Erlass betreffen, tragen den Namen der Regierungspräsidentin oder des
-Regierungspräsidenten sowie jenen der Staatsschreiberin oder des Staatsschreibers. Alle anderen
-Beschlüsse werden von der Staatsschreiberin oder vom Staatsschreiber unterzeichnet.
-2 Handschriftlich unterzeichnet wird nur das Hauptdoppel bei den Akten. Die anderen Auszüge oder
+Regierungspräsidenten und von der Staatsschreiberin oder vom Staatsschreiber unterzeichnet.
+3 Administrative Beschlüsse in Briefform werden von der Staatsschreiberin oder vom Staatsschreiber
 
-Ausfertigungen sind mit der Faksimileunterschrift versehen.
-3 Regierungsrätliche Schreiben werden durch die Staatskanzlei versandt. Die Staatskanzlei stellt die
+unterzeichnet.
+Art. 10a [Eingefügt am 13. 3. 2013]
+Eröffnung der Beschlüsse
+Die Staatskanzlei stellt die Beschlüsse des Regierungsrates den antragstellenden Direktionen zu, die sie
+den Betroffenen eröffnet. Schreiben des Regierungsrates werden durch die Staatskanzlei versandt.
 
-übrigen Beschlüsse des Regierungsrates zusammen mit dem Dossier der antragstellenden Direktion zu,
-welche sie den Betroffenen eröffnet.
 Art. 11
-
 Information der Öffentlichkeit
 1 Der Regierungsrat informiert die Öffentlichkeit regelmässig über seine Beschlüsse und Beratungen.
 2 Der Regierungsrat zieht in der Regel die Vorsteherin oder den Vorsteher des Amts für Kommunikation
@@ -187,7 +185,6 @@ Art. 19
 1 Der Regierungsrat bestellt in der Regel zu Beginn der Legislaturperiode Ausschüsse aus der Mitte
 
 seiner Mitglieder und bestimmt deren Präsidien. Die Ausschüsse können Personen aus der Verwaltung
-
 sowie aussenstehende Dritte zur Teilnahme an den Beratungen einladen.
 2 Die Ausschüsse bereiten die Dossiers vor, die dem Kollegium zur Beschlussfassung vorgelegt werden.
 
@@ -243,8 +240,8 @@ Art. 25
 Änderung eines Erlasses
 Die Verordnung vom 11. November 1987 über den Ratskredit [BSG 152.061]wird wie folgt geändert:
 Art. 26
-Aufhebung von Erlassen
 
+Aufhebung von Erlassen
 Folgende Erlasse werden aufgehoben:
 1. Geschäftsreglement vom 29. Dezember 1942 für den Regierungsrat,
 2. Verordnung vom 15. Mai 1970 über die Delegation von Verwaltungsbefugnissen des
@@ -265,4 +262,7 @@ BAG 95–82, in Kraft am 1. 1. 1996.
 29.10.2008 V
 BAG 08–122, in Kraft am 1. 1. 2009
 2.12.2009 V
-über das Vernehmlassungs- und das Mitberichtsverfahren, BAG 10–1(II.), in Kraft am 1. 2. 2010
+über das Vernehmlassungs- und das Mitberichtsverfahren, BAG 10–1 (II.), in Kraft am 1. 2. 2010
+13.3.2013 V
+über die Klassifizierung, die Veröffentlichung und die Archivierung von Dokumenten zu
+Regierungsratsgeschäften, BAG 13–19 (Art. 16), in Kraft am 1. 10. 2013
