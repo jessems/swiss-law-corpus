@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
 title: "Bundesgesetz vom 1. Juli 1966 über den Natur- und Heimatschutz (NHG)"
 short: "NHG"
 lang: "de"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20120101/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20120101-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 451
 
 (NHG)1
-vom 1. Juli 1966 (Stand am 1. Januar 2012)
+vom 1. Juli 1966 (Stand am 1. Oktober 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf Artikel 24sexies der Bundesverfassung2,3
@@ -364,20 +364,17 @@ Natur- und Heimatschutz
 obligatorischen Begutachtung befreit.27 Sie ist auch nicht verpflichtet,
 Unterlagen für die fakultative Begutachtung zu liefern.
 Art. 1228
-Beschwerderecht
+Beschwerderecht 1 Gegen Verfügungen der kantonalen Behörden
 der Gemeinden
+behörden steht das Beschwerderecht zu:
 und der
 Organisationen
+a. den Gemeinden;
 1. Beschwerdeberechtigung
 
-1 Gegen
-
-Verfügungen der kantonalen Behörden oder der Bundesbehörden steht das Beschwerderecht zu:
-a.
-
-den Gemeinden;
-
 b.
+
+oder der Bundes-
 
 den Organisationen, die sich dem Naturschutz, dem Heimatschutz, der Denkmalpflege oder verwandten Zielen widmen,
 unter folgenden Voraussetzungen:
@@ -426,8 +423,7 @@ Fassung gemäss Anhang Ziff. 6 des Militärgesetzes vom 3. Febr. 1995, in Kraft 
 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
 Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 (AS 2007 2701; BBl 2005 5351 5391). Die Bestimmung über die wirtschaftliche Tätigkeit
-in Abs. 1 Bst. b Ziff. 2 tritt am 1. Juli 2010 in Kraft (siehe Ziff. III Abs. 3 der genannten
-Änd.).
+in Abs. 1 Bst. b Ziff. 2 tritt am 1. Juli 2010 in Kraft.
 Eingefügt durch Ziff. I des BG vom 24. März 1995 (AS 1996 214; BBl 1991 III 1121).
 Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 (AS 2007 2701; BBl 2005 5351 5391).
@@ -436,7 +432,7 @@ Fassung gemäss Ziff. II 1 des BG vom 20. Dez. 2006, in Kraft seit 1. Juli 2007
 
 Bundesgesetz
 
-Art. 12b30
+Art. 12b30g
 3. Eröffnung
 der Verfügung
 
@@ -696,9 +692,8 @@ Fassung gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
 Der Kreis der betroffenen Verwaltungseinheiten wurde in Anwendung von Art. 16 Abs. 3
 der Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst.
 Eingefügt durch Anhang Ziff. 9 des Subventionsgesetzes vom 5. Okt. 1990 (AS 1991 857;
-BBl 1987 I 369). Fassung gemäss Ziff. II 7 des BG vom 6. Okt. 2006 über die
-Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und
-Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+BBl 1987 I 369). Fassung gemäss Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA),
+in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 
 451
 
@@ -989,23 +984,23 @@ Begriff und
 Abgrenzung der
 Moorlandschaften
 
-1 Eine Moorlandschaft ist eine in besonderem Masse durch Moore
-
-geprägte, naturnahe Landschaft. Ihr moorfreier Teil steht zu den Mooren in enger ökologischer, visueller, kultureller oder geschichtlicher
-Beziehung.
-2 Eine Moorlandschaft ist von besonderer Schönheit und von nationa-
-
-ler Bedeutung, wenn sie:
 64
 65
+
 66
 67
 68
 
+1 Eine Moorlandschaft ist eine in besonderem Masse durch Moore
+
+geprägte, naturnahe Landschaft. Ihr moorfreier Teil steht zu den Mooren in enger ökologischer, visueller, kultureller oder geschichtlicher
+Beziehung.
+
 Fassung gemäss Art. 75 Ziff. 2 des Gewässerschutzgesetzes vom 24. Jan. 1991, in Kraft
 seit 1. Nov. 1992 (AS 1992 1860; BBl 1987 II 1061).
 Zweiter Satz aufgehoben durch Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination
-und Vereinfachung von Entscheidverfahren (AS 1999 3071; BBl 1998 2591).
+und Vereinfachung von Entscheidverfahren, mit Wirkung seit 1. Jan. 2000
+(AS 1999 3071; BBl 1998 2591).
 Fassung gemäss Anhang Ziff. 6 des Militärgesetzes vom 3. Febr. 1995, in Kraft seit
 1. Jan. 1996 (AS 1995 4093; BBl 1993 IV 1).
 Fassung gemäss Art. 27 Ziff. 2 des Jagdgesetzes vom 20. Juni 1986, in Kraft seit
@@ -1019,6 +1014,9 @@ Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
 
 Natur- und Heimatschutz
 
+2 Eine Moorlandschaft ist von besonderer Schönheit und von nationa-
+
+ler Bedeutung, wenn sie:
 a.
 
 in ihrer Art einmalig ist; oder
@@ -1065,9 +1063,6 @@ gewähren.70
 5 Die Höhe der Abgeltungen richtet sich nach der Wirksamkeit der
 
 Massnahmen.71
-6 Abgeltungen werden nur gewährt, wenn die Massnahmen wirtschaft-
-
-lich sind und fachkundig durchgeführt werden.72
 
 69
 
@@ -1075,13 +1070,9 @@ lich sind und fachkundig durchgeführt werden.72
 
 71
 
-72
-
 16
 
 Fassung gemäss Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
-1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-Eingefügt durch Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Eingefügt durch Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
@@ -1092,6 +1083,9 @@ Eingefügt durch Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des 
 
 Bundesgesetz
 
+6 Abgeltungen werden nur gewährt, wenn die Massnahmen wirtschaft-
+
+lich sind und fachkundig durchgeführt werden.72
 Art. 23d
 Gestaltung und
 Nutzung der
@@ -1152,6 +1146,10 @@ Tier- und Pflanzenwelt unberührte Lebensräume bietet und der natürlichen Entw
 
 2 In diesem Rahmen dient er auch:
 
+72
+
+73
+
 a.
 
 der Erholung;
@@ -1160,15 +1158,8 @@ b.
 
 der Umweltbildung;
 
-c.
-
-der wissenschaftlichen Forschung, insbesondere über die einheimische Tier- und Pflanzenwelt sowie über die natürliche
-Entwicklung der Landschaft.
-
-3 Er besteht aus:
-
-73
-
+Eingefügt durch Ziff. II 7 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit
+1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
 Eingefügt durch Ziff. I des BG vom 6. Okt. 2006, in Kraft seit 1. Dez. 2007
 (AS 2007 5237; BBl 2005 2151).
 
@@ -1177,6 +1168,13 @@ Eingefügt durch Ziff. I des BG vom 6. Okt. 2006, in Kraft seit 1. Dez. 2007
 451
 
 Natur- und Heimatschutz
+
+c.
+
+der wissenschaftlichen Forschung, insbesondere über die einheimische Tier- und Pflanzenwelt sowie über die natürliche
+Entwicklung der Landschaft.
+
+3 Er besteht aus:
 
 a.
 
@@ -1240,6 +1238,13 @@ Erhaltung von Pärken von nationaler Bedeutung.
 2 Sie sorgen dafür, dass die Bevölkerung in den betroffenen Gemein-
 
 den in geeigneter Weise mitwirken kann.
+
+18
+
+451
+
+Bundesgesetz
+
 Art. 23j
 Park- und
 Produktelabel
@@ -1249,13 +1254,7 @@ Produktelabel
 tone ein Parklabel, wenn der Park:
 a.
 
-18
-
 mit zweckmässigen Massnahmen langfristig gesichert wird;
-
-451
-
-Bundesgesetz
 
 b.
 
@@ -1313,26 +1312,21 @@ d.
 
 die Unterstützung der wissenschaftlichen Forschung über Pärke von nationaler Bedeutung.
 
-Art. 23m
-Bestehender
-Nationalpark
-im Kanton
-Graubünden
-
-74
-
-1 Für den bestehenden Nationalpark im Kanton Graubünden gilt das
-
-Nationalparkgesetz vom 19. Dezember 198074.
-
-SR 454
-
 19
 
 451
 
 Natur- und Heimatschutz
 
+Art. 23m
+Bestehender
+Nationalpark
+im Kanton
+Graubünden
+
+1 Für den bestehenden Nationalpark im Kanton Graubünden gilt das
+
+Nationalparkgesetz vom 19. Dezember 198074.
 2 Der
 
 Bund kann der Stiftung «Schweizerischer Nationalpark» das
@@ -1359,14 +1353,14 @@ oder auf andere Weise zum Absterben bringt;
 
 c.78 im Boden enthaltene Naturkörper oder Altertümer von wissenschaftlichem Wert79 (Art. 724 Abs. 1 ZGB80) zerstört oder
 schwer beschädigt;
-d.81 Pflanzen oder pflanzliche Erzeugnisse nach den Anhängen I–
-III des Übereinkommens vom 3. März 197382 über den internationalen Handel mit gefährdeten Arten frei lebender Tiere
-und Pflanzen entgegen dem Abkommen ein- oder ausführt,
-durch das Land befördert oder in Besitz nimmt.
+d.
+
+…81
+
 2 Handelt der Täter fahrlässig, so ist die Strafe Busse bis zu 40 000
 
-Franken.83
-
+Franken.82
+74
 75
 76
 77
@@ -1375,11 +1369,12 @@ Franken.83
 79
 80
 81
+
 82
-83
 
 20
 
+SR 454
 Fassung gemäss Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
 (AS 1988 254; BBl 1985 II 1445).
 Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
@@ -1391,9 +1386,10 @@ Fassung gemäss Art. 32 Ziff. 4 des Kulturgütertransfergesetzes vom 20. Juni 20
 in Kraft seit 1. Juni 2005 (AS 2005 1869; BBl 2002 535).
 Berichtigt von der Redaktionskommission der BVers (Art. 58 Abs. 1 ParlG – SR 171.10).
 SR 210
-Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997
-(AS 1997 1152; BBl 1995 IV 629).
-SR 0.453
+Eingefügt durch Ziff. I des BG vom 21. Juni 1996 (AS 1997 1152; BBl 1995 IV 629).
+Aufgehoben durch Anhang 1 Ziff. 1 des BG vom 16. März 2012 über den Verkehr mit
+Tieren und Pflanzen geschützter Arten, mit Wirkung seit 1. Okt. 2013 (AS 2013 3095;
+BBl 2011 6985).
 Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom
 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 
@@ -1401,7 +1397,7 @@ Fassung gemäss Art. 333 des Strafgesetzbuches (SR 311.0) in der Fassung des BG 
 
 Bundesgesetz
 
-Art. 24a84
+Art. 24a83
 Übertretungen
 
 Mit Busse bis zu 20 000 Franken wird bestraft, wer:
@@ -1409,47 +1405,43 @@ a.
 
 eine Bedingung oder eine Auflage nicht erfüllt, die unter Hinweis auf diese Strafbestimmung an die Gewährung eines Bundesbeitrages geknüpft wurde;
 
-b.85 gegen eine Ausführungsvorschrift verstösst, die aufgrund der
+b.84 gegen eine Ausführungsvorschrift verstösst, die aufgrund der
 Artikel 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d und 25a erlassen und deren Übertretung als strafbar erklärt worden ist.
 c.
 
 unbefugt eine Handlung vornimmt, für die nach den Artikeln
 19, 22 Absatz 1 oder 23 eine Bewilligung erforderlich ist.
 
-Art. 24b86
+Art. 24b85
 Anwendung
 auf juristische
 Personen und
 Handelsgesellschaften
 
-Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 197487 über das
+Die Artikel 6 und 7 des Bundesgesetzes vom 22. März 197486 über das
 Verwaltungsstrafrecht sind anwendbar.
 
-Art. 24c88
+Art. 24c87
 Einziehung
 
-Artikel 69 des Strafgesetzbuches89 über die Einziehung unrechtmässig
+Artikel 69 des Strafgesetzbuches88 über die Einziehung unrechtmässig
 erlangter Gegenstände und Vermögensvorteile ist anwendbar.
-Art. 24d90
+Art. 24d89
 
 Strafverfolgung
 
 1 Die Strafverfolgung ist Sache der Kantone.
-2 Strafbare Handlungen nach Artikel 24 Absatz 1 Buchstabe d verfolgt
+2 …90
 
-und beurteilt das Bundesamt für Veterinärwesen91 nach dem Bundesgesetz vom 22. März 197492 über das Verwaltungsstrafrecht. Liegt
-gleichzeitig eine Zollwiderhandlung vor, so führt die Zollverwaltung
-
+83
 84
 85
 86
 87
-88
 
+88
 89
 90
-91
-92
 
 Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
 (AS 1988 254; BBl 1985 II 1445).
@@ -1464,9 +1456,10 @@ Fassung gemäss Art. 334 des Strafgesetzbuches (SR 311.0) in der Fassung des BG 
 SR 311.0
 Eingefügt durch Ziff. I des BG vom 19. Juni 1987, in Kraft seit 1. Febr. 1988
 (AS 1988 254; BBl 1985 II 1445).
-Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der
-Publikationsverordnung vom 17. November 2004 (SR 170.512.1) angepasst.
-SR 313.0
+Eingefügt durch Ziff. I des BG vom 21. Juni 1996 (AS 1997 1152; BBl 1995 IV 629).
+Aufgehoben durch Anhang 1 Ziff. 1 des BG vom 16. März 2012 über den Verkehr mit
+Tieren und Pflanzen geschützter Arten, mit Wirkung seit 1. Okt. 2013 (AS 2013 3095;
+BBl 2011 6985).
 
 21
 
@@ -1474,8 +1467,7 @@ SR 313.0
 
 Natur- und Heimatschutz
 
-die Untersuchung durch und erlässt auch den Strafbescheid im abgekürzten Verfahren.93
-Art. 24e94
+Art. 24e91
 Wiederherstellung des
 rechtmässigen
 Zustandes
@@ -1497,9 +1489,9 @@ c.
 angemessenen Ersatz zu leisten, wenn die Wiederherstellung
 nicht möglich ist.
 
-5. Abschnitt: Organisation und Information95
-Art. 2596
-Organisation97
+5. Abschnitt: Organisation und Information92
+Art. 2593
+Organisation94
 
 1 Der Bundesrat bestellt eine oder mehrere beratende Kommissionen
 
@@ -1507,7 +1499,7 @@ für den Naturschutz, den Heimatschutz und die Denkmalpflege.
 2 Die Kantone bezeichnen Fachstellen für den Naturschutz, den Hei-
 
 matschutz und die Denkmalpflege.
-Art. 25a98
+Art. 25a95
 Information
 und Beratung
 
@@ -1519,18 +1511,15 @@ von Natur und Landschaft.
 
 2 Sie empfehlen geeignete Schutz- und Unterhaltsmassnahmen.
 
+91
+
+92
 93
 94
-
 95
-96
-97
-98
 
 22
 
-Eingefügt durch Ziff. I des BG vom 21. Juni 1996, in Kraft seit 1. Juli 1997
-(AS 1997 1152; BBl 1995 IV 629).
 Eingefügt durch Ziff. I des BG vom 19. Juni 1987 (AS 1988 254; BBl 1985 II 1445).
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 214; BBl 1991 III 1121).
@@ -1547,57 +1536,50 @@ Eingefügt durch Anhang Ziff. 1 des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 
 
 Bundesgesetz
 
-6. Abschnitt: Schlussbestimmungen99
-Art. 25b100 101
+6. Abschnitt: Schlussbestimmungen96
+Art. 25b97
 1 Die Kantone bezeichnen die Anlagen, Bauten und BodenverändeWiederherstellung von Mooren
 rungen, die nach dem 1. Juni 1983 innerhalb von Mooren und Moorund Moorlandschaften
 landschaften von besonderer Schönheit und von nationaler Bedeutung
 
 erstellt wurden, den Schutzzielen widersprechen und nicht gestützt auf
-Nutzungszonen, welche dem Raumplanungsgesetz102 entsprechen,
+Nutzungszonen, welche dem Raumplanungsgesetz98 entsprechen,
 rechtskräftig bewilligt worden sind.
 2 In
 
 der Moorlandschaft von Rothenthurm bezeichnen die Kantone
-Schwyz und Zug die Anlagen, Bauten und Bodenveränderungen, welche nach dem 1. Juni 1983 erstellt wurden und unter die Übergangsbestimmung von Artikel 24sexies Absatz 5 der Bundesverfassung103 fallen.
-
+Schwyz und Zug die Anlagen, Bauten und Bodenveränderungen, welche nach dem 1. Juni 1983 erstellt wurden und unter die Übergangsbestimmung von Artikel 24sexies Absatz 5 der Bundesverfassung99 fallen.
 3 Die Wiederherstellung des ursprünglichen Zustandes wird von der-
 
 jenigen kantonalen oder eidgenössischen Behörde verfügt, die für den
 Entscheid über die Bewilligung oder die Ausführung entsprechender
 Vorhaben zuständig wäre. Bei der Wiederherstellung des ursprünglichen Zustandes ist das Prinzip der Verhältnismässigkeit zu beachten.
-Art. 25c104
+Art. 25c100
 Art. 26
-Inkrafttreten105
+Inkrafttreten101
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes. Er erlässt die erforderlichen Ausführungsvorschriften.
-Datum des Inkrafttretens: 1. Januar 1967106
+Datum des Inkrafttretens: 1. Januar 1967102
 
-99
-100
-101
-102
-103
-104
-
-105
-106
+96
 
 Fassung gemäss Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 214; BBl 1991 III 1121).
-Ursprünglich Art. 25a.
-Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
-(AS 1996 214; BBl 1991 III 1121).
+97
+Ursprünglich Art. 25a. Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1.
+Febr. 1996 (AS 1996 214; BBl 1991 III 1121).
+98
 SR 700
+99
 [AS 1988 352]. Der genannten Bestimmung entspricht heute Art. 78 Abs. 5 der BV vom
 18. April 1999 (SR 101).
-Eingefügt durch Anhang Ziff. I des Gentechnikgesetzes vom 21. März 2003
+100 Eingefügt durch Anhang Ziff. I des Gentechnikgesetzes vom 21. März 2003
 (AS 2003 4803; BBl 2000 2391). Aufgehoben durch Anhang Ziff. 43 des
 Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007
 (AS 2006 2197 1069; BBl 2001 4202).
-Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
+101 Eingefügt durch Ziff. I des BG vom 24. März 1995, in Kraft seit 1. Febr. 1996
 (AS 1996 214; BBl 1991 III 1121).
-BRB vom 27. Dez. 1966
+102 BRB vom 27. Dez. 1966
 
 23
 
