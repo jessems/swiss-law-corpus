@@ -3,15 +3,15 @@ jurisdiction: "LU"
 number: "845"
 title: "Kantonale Tierseuchenverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/58599/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/58601/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11077"
 format: "pdf"
 ---
 
 Nr. 845
 Kantonale Tierseuchenverordnung
-vom 22. November 2011* (Stand 1. Januar 2012)
+vom 22. November 2011* (Stand 1. Oktober 2013)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 59 Absatz 1 des Tierseuchengesetzes vom 1. Juli 1966 1, § 32
@@ -85,9 +85,8 @@ Amtliche Tierärztinnen und -ärzte
 
 1
 
-Die amtlichen Tierärztinnen und -ärzte unterstützen die Dienststelle Lebensmittelkontrolle und Veterinärwesen in seuchenpolizeilichen Belangen und sorgen für den
-Vollzug der Vorschriften über die Bekämpfung von Tierseuchen gemäss der Tierseuchengesetzgebung und den Weisungen der Dienststelle Lebensmittelkontrolle und
-Veterinärwesen.
+Die amtlichen Tierärztinnen und -ärzte unterstützen die Dienststelle Lebensmittelkontrolle und Veterinärwesen in seuchenpolizeilichen Belangen und sorgen für den Vollzug
+der Vorschriften über die Bekämpfung von Tierseuchen gemäss der Tierseuchengesetzgebung und den Weisungen der Dienststelle Lebensmittelkontrolle und Veterinärwesen.
 
 2
 
@@ -174,8 +173,7 @@ d. trifft mit Ausnahme der Anordnungen für die seuchenpolizeiliche Überwachung
 für die Durchführung von Viehmärkten, Viehausstellungen und ähnlichen Veranstaltungen notwendigen Massnahmen,
 e. unterstützt die Seuchenbekämpfung, insbesondere mit der Bekanntmachung von
 Massnahmen und der Bereitstellung des erforderlichen Personals und Materials, und
-vollzieht beim Ausbruch von Seuchen die von der Dienststelle Lebensmittelkontrolle und Veterinärwesen oder von den amtlichen Tierärztinnen und -ärzten
-angeordneten Massnahmen.
+vollzieht beim Ausbruch von Seuchen die von der Dienststelle Lebensmittelkontrolle und Veterinärwesen oder von den amtlichen Tierärztinnen und -ärzten angeordneten Massnahmen.
 
 § 10
 
@@ -201,27 +199,36 @@ Lebensmittelkontrolle und Veterinärwesen bekannt.
 
 Nr. 845
 
-§ 12
+§ 12 8
 
 5
 Kennzeichnung und Registrierung der Tiere
 
-Wer Klauentiere, Equiden und Hunde hält, hat diese nach der Tierseuchengesetzgebung
-und den technischen Weisungen des Bundes zu kennzeichnen. Klauentiere und Equiden
-sind von den Tierhalterinnen und -haltern der Tierverkehrsdatenbank zu melden. Die
-Meldung und Registrierung von Hunden richtet sich nach den §§ 7c f. der Verordnung
-über das Halten von Hunden vom 10. Dezember 1973 8.
+1
+
+Wer Klauentiere und Equiden hält, hat diese nach der Tierseuchengesetzgebung und
+den technischen Weisungen des Bundes zu kennzeichnen und der Tierverkehrsdatenbank zu melden.
+2
+
+Bienenstände sind mit den von der Dienststelle Lebensmittelkontrolle und Veterinärwesen zu beziehenden Plaketten nach deren Weisung zu kennzeichnen.
+3
+
+Die Kennzeichnung, Meldung und Registrierung von Hunden richtet sich nach dem
+Gesetz über das Halten von Hunden vom 23. Oktober 1973 9 und der dazugehörigen
+Verordnung vom 10. Dezember 1973 10.
 
 § 13
 
 Begleitdokument
-
 Die Dienststelle Lebensmittelkontrolle und Veterinärwesen ist für die Verteilung des
 Formulars «Begleitdokument für Klauentiere» verantwortlich.
 
 § 14
 
 Viehhandelsgebühren
+
+1
+
 Für ein Viehhandelspatent (Haupt- oder Nebenpatent) sind pro Jahr folgende Gebühren
 zu entrichten:
 a. Grundgebühr
@@ -243,9 +250,8 @@ Fr. –.75
 – für ein Schwein
 Fr. –.40
 
-1
-
 2
+
 Alle Gebühren sind vor der Aushändigung des Patents zu entrichten. Die Höhe der
 Umsatzgebühr wird bei der erstmaligen Aushändigung des Patents nach dem voraussichtlichen Umsatz festgelegt. Für die bisherigen Patentinhaberinnen und -inhaber kann
 die Umsatzgebühr bei der Patenterneuerung nach den Vorjahresumsätzen festgelegt
@@ -253,8 +259,13 @@ werden. Eine allfällige Differenz wird übertragen und definitiv abgerechnet, w
 Patent nicht mehr erneuert wird.
 
 8
+9
 
+Fassung gemäss Änderung vom 3. September 2013, in Kraft seit dem 1. Oktober 2013 (G 2013 393).
+SRL Nr. 848
 SRL Nr. 849
+
+10
 
 6
 
@@ -265,7 +276,7 @@ III. Entsorgung tierischer Nebenprodukte
 
 Grundsatz
 
-Die Entsorgung tierischer Nebenprodukte, insbesondere von Tierkörpern und Speiseresten, richtet sich nach der Verordnung über die Entsorgung von tierischen Nebenprodukten (VTNP) vom 25. Mai 2011 9.
+Die Entsorgung tierischer Nebenprodukte, insbesondere von Tierkörpern und Speiseresten, richtet sich nach der Verordnung über die Entsorgung von tierischen Nebenprodukten (VTNP) vom 25. Mai 2011 11.
 
 § 16
 
@@ -285,7 +296,7 @@ Die Gemeinden beschaffen die für die Zwischenlagerung geeigneten Behälter.
 3
 
 Pläne und Baubeschrieb für regionale Sammelstellen bedürfen der Genehmigung der
-Dienststelle Lebensmittelkontrolle und Veterinärwesen. Im Übrigen finden die Vorschriften zum Baubewilligungsverfahren in den §§ 188 ff. des Planungs- und Baugesetzes vom 7. März 1989 10 Anwendung.
+Dienststelle Lebensmittelkontrolle und Veterinärwesen. Im Übrigen finden die Vorschriften zum Baubewilligungsverfahren in den §§ 188 ff. des Planungs- und Baugesetzes vom 7. März 1989 12 Anwendung.
 
 § 17
 
@@ -306,12 +317,11 @@ Die Verbringung von Grossvieh-Tierkörpern sowie von grösseren Mengen von Klein
 Die Inhaberinnen und Inhaber von Schlachtbetrieben und Metzgereien, die Direktvermarkterinnen und -vermarkter sowie die Halterinnen und Halter von aus wirtschaftlichen Gründen nicht zur Fleischgewinnung getöteten Tieren sind für die vorschriftsgemässe Entsorgung der bei ihnen anfallenden tierischen Nebenprodukte selbst
 verantwortlich.
 
-9
+11
+12
 
 SR 916.441.22. Auf diese Verordnung wird im Folgenden nicht mehr hingewiesen.
 SRL Nr. 735
-
-10
 
 Nr. 845
 
@@ -357,18 +367,18 @@ Für Tierhaltungen im Kanton Luzern sind folgende Beiträge an die Tierseuchenka
 zu leisten:
 a. Beiträge des Kantons
 Fr. 1.– je Einwohner und Einwohnerin
-Fr. 0.– zusätzlicher Beitrag 11
+Fr. 0.– zusätzlicher Beitrag 13
 b. Beitrag der Einwohnergemeinde
-Fr. 1.– je Einwohner und Einwohnerin 12
+Fr. 1.– je Einwohner und Einwohnerin 14
 
-11
+13
 
 Fassung gemäss Änderung vom 21. August 2012, rückwirkend in Kraft seit dem 1. Januar 2012
 (G 2012 218).
 Fassung gemäss Änderung vom 21. August 2012, rückwirkend in Kraft seit dem 1. Januar 2012
 (G 2012 218).
 
-12
+14
 
 8
 
@@ -398,34 +408,32 @@ j.
 
 Beitrag für Lamas und Alpakas
 
-Fr. 4.– je Tier gemäss Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag bzw. für
+Fr. 4.– je Tier gemäss Durchschnittsbestand in den letzten 12 Monaten
+vor dem Stichtag bzw. für
 Bisons je Tier gemäss Bestand
-am Stichtag 13
-Fr. 2.– je Tier gemäss Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag
-Fr. 1.– je Tier gemäss Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag 14
+am Stichtag 15
+Fr. 2.– je Tier gemäss Durchschnittsbestand in den letzten 12 Monaten
+vor dem Stichtag
+Fr. 1.– je Tier gemäss Durchschnittsbestand in den letzten 12 Monaten
+vor dem Stichtag 16
 Fr. 2.– je Tier gemäss Bestand am
-Stichtag 15
-Fr. 1.– je Tier gemäss Bestand am
-Stichtag 16
-Fr. 1.– je Tier gemäss Bestand am
 Stichtag 17
-Fr. 10.– je Tier gemäss Bestand am
+Fr. 1.– je Tier gemäss Bestand am
 Stichtag 18
-Fr. –.05 je Tier gemäss Durchschnittsbestand in den letzten 12 Monaten vor dem Stichtag 19
-Fr. 2.– je Tier gemäss Bestand am
+Fr. 1.– je Tier gemäss Bestand am
+Stichtag 19
+Fr. 10.– je Tier gemäss Bestand am
 Stichtag 20
+Fr. –.05 je Tier gemäss Durchschnittsbestand in den letzten 12 Monaten
+vor dem Stichtag 21
+Fr. 2.– je Tier gemäss Bestand am
+Stichtag 22
 
 2
 
 Die Beiträge der Einwohnergemeinden werden jeweils aufgrund der ständigen Wohnbevölkerung des Vorjahres, jene der Tierhalterinnen und -halter aufgrund der aktuellen
 Daten der Dienststelle Landwirtschaft und Wald festgesetzt. Beiträge unter 20 Franken
 werden nicht eingezogen.
-13
-
-Fassung gemäss Änderung vom 2. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012
-(G 2012 270).
-Fassung gemäss Änderung vom 2. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012
-(G 2012 270).
 15
 Fassung gemäss Änderung vom 2. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012
 (G 2012 270).
@@ -444,7 +452,12 @@ Fassung gemäss Änderung vom 2. November 2012, rückwirkend in Kraft seit dem 1
 20
 Fassung gemäss Änderung vom 2. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012
 (G 2012 270).
-14
+21
+Fassung gemäss Änderung vom 2. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012
+(G 2012 270).
+22
+Fassung gemäss Änderung vom 2. November 2012, rückwirkend in Kraft seit dem 1. Januar 2012
+(G 2012 270).
 
 Nr. 845
 
@@ -469,7 +482,7 @@ Die Entschädigungen für Tierverluste infolge hochansteckender Seuchen werden
 gemäss der eidgenössischen Tierseuchenverordnung vom Bund geleistet.
 2
 
-Für Tierverluste gemäss Artikel 32 des Tierseuchengesetzes vom 1. Juli 1966 21 gelten
+Für Tierverluste gemäss Artikel 32 des Tierseuchengesetzes vom 1. Juli 1966 23 gelten
 folgende Entschädigungen:
 a. 90 Prozent des Schatzungswertes bei Milzbrand, Tollwut, Brucellose, Tuberkulose,
 Enzootischer Leukose der Rinder, IBR-IPV, BVD, BSE und Traberkrankheit, infektiöser Agalaktie der Schafe und Ziegen, Aujeszkyscher Krankheit, PRRS, bösartiger
@@ -492,7 +505,7 @@ Tierverluste wegen anderer seuchenhaft auftretender Krankheiten können auf Gesu
 hin bis zu höchstens 50 Prozent des Schatzungswertes entschädigt werden, sofern keine
 Versicherung besteht und innert kurzer Zeit mehrere Tiere betroffen sind oder ein anderer Härtefall vorliegt. In besonders schwerwiegenden Fällen entscheidet der Regierungsrat über den Entschädigungsansatz und die auszurichtende Entschädigung.
 
-21
+23
 
 SR 916.40. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
 
@@ -538,6 +551,7 @@ Strafbarkeit
 Die Strafbarkeit richtet sich nach den Artikeln 47–52 des Tierseuchengesetzes.
 
 § 27
+
 Meldung an die Dienststelle Lebensmittelkontrolle und Veterinärwesen
 Die Staatsanwaltschaft und die Gerichte melden der Dienststelle Lebensmittelkontrolle
 und Veterinärwesen die Strafurteile in Sachen Tierseuchenpolizei, Viehhandel und
@@ -550,7 +564,7 @@ Nr. 845
 11
 Aufhebung eines Erlasses
 
-Die Vollzugsverordnung zum Bundesgesetz über Tierseuchen (Kantonale Tierseuchenverordnung) vom 14. Dezember 1999 22 wird aufgehoben.
+Die Vollzugsverordnung zum Bundesgesetz über Tierseuchen (Kantonale Tierseuchenverordnung) vom 14. Dezember 1999 24 wird aufgehoben.
 
 § 29
 
@@ -563,6 +577,6 @@ Im Namen des Regierungsrates
 Der Präsident: Marcel Schwerzmann
 Der Staatsschreiber: Markus Hodel
 
-22
+24
 
 G 1999 354 (SRL Nr. 845)
