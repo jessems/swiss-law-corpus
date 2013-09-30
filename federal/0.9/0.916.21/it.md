@@ -4,8 +4,8 @@ sr: "0.916.21"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/466"
 title: "Convenzione di Rotterdam del 10 settembre 1998 concernente la procedura di assenso preliminare con conoscenza di causa per taluni prodotti chimici e pesticidi nel commercio internazionale (con all.)"
 lang: "it"
-version: "2012-11-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20121128/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20121128-it-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/466/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-466-20131001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea nazionale svizzera il 26 settembre 20012
 Ratificata con strumenti depositati dalla Svizzera il 10 gennaio 2002
 Entrata in vigore per la Svizzera il 24 febbraio 2004
 
-(Stato 28 novembre 2012)
+(Stato 1° ottobre 2013)
 
 Le Parti alla presente Convenzione,
 consapevoli degli effetti nocivi che hanno sulla salute umana e sull’ambiente taluni
@@ -58,7 +58,7 @@ RU 2004 3463
 
 0.916.21
 
-Agricoltura
+Produzione agricola
 
 desiderose di garantire che i prodotti chimici pericolosi esportati dal loro territorio
 siano imballati ed etichettati in modo da proteggere adeguatamente la salute umana e
@@ -188,7 +188,7 @@ ai rifiuti;
 
 0.916.21
 
-Agricoltura
+Produzione agricola
 
 d.
 
@@ -306,7 +306,7 @@ preliminare con conoscenza di causa e quindi di includerlo nell’allegato III.
 0.916.21
 Art. 7
 
-Agricoltura
+Produzione agricola
 
 Inclusione di prodotti chimici nell’allegato III
 
@@ -419,7 +419,7 @@ internazionale non devono presentare nuove risposte.
 
 0.916.21
 
-Agricoltura
+Produzione agricola
 
 8 Le Parti rendono note le risposte inviate ai sensi del presente articolo ai soggetti
 
@@ -558,7 +558,7 @@ spedizione rechi, all’atto dell’esportazione, lo stesso codice.
 
 0.916.21
 
-Agricoltura
+Produzione agricola
 
 2 Fatte salve eventuali pretese della Parte importatrice, le Parti esigono che i prodotti
 
@@ -703,7 +703,7 @@ vita.
 0.916.21
 Art. 17
 
-Agricoltura
+Produzione agricola
 
 Violazioni
 
@@ -829,7 +829,7 @@ internazionali competenti, qualora ritenga che il Segretariato non adempie debit
 0.916.21
 Art. 20
 
-Agricoltura
+Produzione agricola
 
 Composizione delle controversie
 
@@ -961,7 +961,7 @@ modifiche;
 0.916.21
 c.
 
-Agricoltura
+Produzione agricola
 
 la decisione di modificare l’allegato III è comunicata immediatamente alle
 Parti dal depositario. La modifica entra in vigore per tutte le Parti alla data
@@ -1078,7 +1078,7 @@ Fatto a Rotterdam il dieci settembre millenovecentonovantotto.
 
 0.916.21
 
-Agricoltura
+Produzione agricola
 
 Allegato I
 
@@ -1171,7 +1171,7 @@ inquinanti.
 
 0.916.21
 
-Agricoltura
+Produzione agricola
 
 Allegato II
 
@@ -1232,7 +1232,7 @@ Non viene pubblicato nella RS (RU 2006 3451). Vedi all. 2 dell’O PIC (OPICChim
 
 0.916.21
 
-Agricoltura
+Produzione agricola
 
 Allegato IV
 
@@ -1362,7 +1362,7 @@ un motivo sufficiente per includere il prodotto nell’allegato III.
 
 0.916.21
 
-Agricoltura
+Produzione agricola
 
 Allegato V
 
@@ -1459,7 +1459,7 @@ per la Svizzera dall’11 gen. 2006 (RU 2006 3445).
 
 0.916.21
 
-Agricoltura
+Produzione agricola
 
 2. Se entro due mesi dalla nomina del secondo arbitro non è stato designato il presidente del tribunale arbitrale, il Segretario generale delle Nazioni Unite procede, su
 richiesta di una delle Parti, alla designazione del presidente entro un nuovo termine
@@ -1537,7 +1537,7 @@ definitiva ai sensi dell’articolo 16 per quanto concerne l’interpretazione o
 
 0.916.21
 
-Agricoltura
+Produzione agricola
 
 B. Regolamento di conciliazione
 La procedura di conciliazione ai sensi dell’articolo 20 paragrafo 6 della Convenzione si svolge nel seguente modo:
@@ -1586,14 +1586,15 @@ ne fornisce un estratto finale alle Parti.
 
 0.916.21
 
-Agricoltura
+Produzione agricola
 
-Campo d'applicazione il 28 novembre 20125
+Campo d'applicazione il 1° ottobre 20135
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Afghanistan
 Albania
 Antigua e Barbuda
 Arabia Saudita
@@ -1612,6 +1613,7 @@ Brasile
 Bulgaria
 Burkina Faso
 Burundi
+Cambogia
 Camerun
 Canada
 Capo Verde
@@ -1630,9 +1632,8 @@ Corea (Sud)
 Costa Rica
 Côte d'Ivoire
 Croazia
-Cuba
-Danimarcaa
 
+6 marzo
 9 agosto
 23 agosto
 7 settembre
@@ -1651,6 +1652,7 @@ Danimarcaa
 25 luglio
 11 novembre
 23 settembre
+1° marzo
 20 maggio
 26 agosto
 1° marzo
@@ -1669,8 +1671,6 @@ Danimarcaa
 13 agosto
 20 gennaio
 16 novembre
-22 febbraio
-15 gennaio
 
 5
 
@@ -1678,6 +1678,7 @@ Danimarcaa
 
 Entrata in vigore
 
+2013 A
 2010 A
 2010 A
 2000 A
@@ -1696,6 +1697,7 @@ Entrata in vigore
 2000 A
 2002
 2004 A
+2013 A
 2002
 2002 A
 2006 A
@@ -1714,9 +1716,8 @@ Entrata in vigore
 2009
 2004
 2007 A
-2008
-2004
 
+4 giugno
 7 novembre
 21 novembre
 24 febbraio
@@ -1735,6 +1736,7 @@ Entrata in vigore
 24 febbraio
 24 febbraio
 22 dicembre
+30 maggio
 24 febbraio
 24 febbraio
 30 maggio
@@ -1753,14 +1755,8 @@ Entrata in vigore
 11 novembre
 19 aprile
 14 febbraio
-22 maggio
-14 aprile
 
-RU 2004 3491, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243,
-2011 3559 e 2013 415
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (www.dfae.admin.ch/trattati).
-
+2013
 2010
 2010
 2004
@@ -1779,6 +1775,7 @@ DFAE (www.dfae.admin.ch/trattati).
 2004
 2004
 2004
+2013
 2004
 2004
 2006
@@ -1797,8 +1794,11 @@ DFAE (www.dfae.admin.ch/trattati).
 2009
 2004
 2008
-2008
-2004
+
+RU 2004 3465, 2005 4569, 2006 855, 2007 29, 2008 4499, 2009 3167, 2010 4243, 2011
+3559, 2013 415 e 3535.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 0.916.21
 
@@ -1811,6 +1811,8 @@ Adesione (A)
 
 Entrata in vigore
 
+Cuba
+Danimarcaa
 Dominica
 Dominicana, Repubblica
 Ecuador
@@ -1839,6 +1841,7 @@ Guinea-Bissau
 Guyana
 Honduras
 India
+Indonesia
 Iran
 Irlanda
 Isole Cook
@@ -1853,10 +1856,11 @@ Laos
 Lesotho
 Lettonia
 Libano
-Liberia
-Libia
-Liechtenstein
 
+22 febbraio
+2008
+15 gennaio
+2004
 30 dicembre 2005 A
 24 marzo
 2006 A
@@ -1905,6 +1909,7 @@ Liechtenstein
 26 settembre 2011 A
 24 maggio
 2005 A
+24 settembre 2013
 26 agosto
 2004
 10 giugno
@@ -1930,12 +1935,9 @@ Liechtenstein
 23 aprile
 2003 A
 13 novembre 2006 A
-22 settembre 2004 A
-9 luglio
-2002 A
-18 giugno
-2004 A
 
+22 maggio
+14 aprile
 30 marzo
 22 giugno
 2 agosto
@@ -1964,6 +1966,7 @@ Liechtenstein
 23 settembre
 25 dicembre
 22 agosto
+23 dicembre
 24 novembre
 8 settembre
 27 settembre
@@ -1978,10 +1981,9 @@ Liechtenstein
 28 agosto
 24 febbraio
 11 febbraio
-21 dicembre
-24 febbraio
-16 settembre
 
+2008
+2004
 2006
 2006
 2004
@@ -2010,6 +2012,7 @@ Liechtenstein
 2007
 2011
 2005
+2013
 2004
 2005
 2004
@@ -2024,20 +2027,20 @@ Liechtenstein
 2008
 2004
 2007
-2004
-2004
-2004
 31
 
 0.916.21
 
-Agricoltura
+Produzione agricola
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Liberia
+Libia
+Liechtenstein
 Lituania
 Lussemburgo
 Macedonia
@@ -2077,13 +2080,13 @@ Russia
 Saint Kitts e Nevis
 Saint Vincent e Grenadine
 Samoa
+São Tomé e Príncipe
 Senegal
 Serbia
-Singapore
-Siria*
-Slovacchia
-Slovenia
 
+22 settembre
+9 luglio
+18 giugno
 17 marzo
 28 agosto
 12 agosto
@@ -2123,17 +2126,17 @@ Slovenia
 14 agosto
 29 ottobre
 30 maggio
+23 maggio
 20 luglio
 31 luglio
-24 maggio
-24 settembre
-26 gennaio
-17 novembre
 
 32
 
 Entrata in vigore
 
+2004 A
+2002 A
+2004 A
 2004 A
 2002
 2010 A
@@ -2173,13 +2176,13 @@ Entrata in vigore
 2012 A
 2010 A
 2002 A
+2013 A
 2001
 2009 A
-2005 A
-2003
-2007 A
-1999
 
+21 dicembre
+24 febbraio
+16 settembre
 15 giugno
 24 febbraio
 10 novembre
@@ -2219,13 +2222,13 @@ Entrata in vigore
 12 novembre
 27 gennaio
 24 febbraio
+21 agosto
 24 febbraio
 29 ottobre
-22 agosto
-24 febbraio
-26 aprile
-24 febbraio
 
+2004
+2004
+2004
 2004
 2004
 2010
@@ -2265,12 +2268,9 @@ Entrata in vigore
 2012
 2011
 2004
+2013
 2004
 2009
-2005
-2004
-2007
-2004
 
 0.916.21
 
@@ -2281,6 +2281,10 @@ Stati partecipanti
 Ratifica
 Adesione (A)
 
+Singapore
+Siria*
+Slovacchia
+Slovenia
 Somalia
 Spagna
 Sri Lanka
@@ -2306,6 +2310,10 @@ Yemen
 Zambia
 Zimbabwe
 
+24 maggio
+24 settembre
+26 gennaio
+17 novembre
 26 luglio
 2 marzo
 19 gennaio
@@ -2339,6 +2347,10 @@ c
 
 Entrata in vigore
 
+2005 A
+2003
+2007 A
+1999
 2010 A
 2004
 2006 A
@@ -2364,6 +2376,10 @@ Entrata in vigore
 2011 A
 2012 A
 
+22 agosto
+24 febbraio
+26 aprile
+24 febbraio
 24 ottobre
 31 maggio
 19 aprile
@@ -2389,6 +2405,10 @@ Entrata in vigore
 28 aprile
 30 maggio
 
+2005
+2004
+2007
+2004
 2010
 2004
 2006
@@ -2429,4 +2449,4 @@ Per il Regno in Europa.
 
 34
 
-Agricoltura
+Produzione agricola
