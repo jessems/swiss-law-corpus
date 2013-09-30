@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400.11"
 title: "Verordnung zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2013-02-01"
-source: "https://www.lexfind.ch/tolv/9065/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/9067/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2497"
 format: "pdf"
 ---
@@ -57,7 +57,7 @@ Kanton und Gemeinden sorgen für die kontinuierliche Nachführung der Richtund N
 GS 29.276, SGS 100
 GS 33.289, SGS 400
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 2
 
@@ -177,7 +177,7 @@ GS 37.1, SGS 211.57
 Ergänzung vom 19. Oktober 2010 (GS 37.227), in Kraft seit 1. Januar 2011.
 Ergänzung vom 19. Oktober 2010 (GS 37.227), in Kraft seit 1. Januar 2011.
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 4
 a.
@@ -288,7 +288,7 @@ a. die Erhaltung und Aufwertung von ökologisch, wissenschaftlich, ästhetisch
 oder kulturell besonders wertvollen Landschaftsteilen und -elementen.
 b. die Erhaltung seltener und gefährdeter Tier- und Pflanzenarten, sowie die
 Sicherung ihrer Lebensräume.
-91 - 1.9.2013
+92 - 1.1.2014
 
 6
 
@@ -400,7 +400,7 @@ Mehrere Anbindungen an den öffentlichen Verkehr sind kumuliert zu beurteilen.
 
 Ergänzung vom 1. Juli 2008 (GS 36.723), in Kraft seit 1. August 2008.
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 8
 
@@ -506,7 +506,7 @@ der Neuzuteilungsarbeiten rechtskräftig sein.
 Bau- und Strassenlinienpläne müssen vor der Auflage des Neuzuteilungsplanes
 rechtskräftig sein.
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 10
 
@@ -614,7 +614,7 @@ Verfahrensschritt ein, der privatrechtlich durchgeführt wurde.
 
 1
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 12
 V.
@@ -655,7 +655,6 @@ Bewilligungspflichtige Mutationsbegehren sind beim Vermessungs- und Meliorations
 Das Amt lädt die Gemeinde und die betroffenen Dienststellen unter Fristansetzung zur Vernehmlassung ein.
 3
 Das Amt trifft sowohl zustimmende als auch ablehnende Entscheide.
-
 § 44
 Auflagen
 Die Gemeinden und Dienststellen, welche eine Auflage als Grundbucheintrag
@@ -721,7 +720,7 @@ Die Zonenvorschriften legen fest, welche Bauten oder Bauteile nicht zur Nutzflä
 
 ORL: Institut für Orts-, Regional- und Landesplanung der ETH Zürich.
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 14
 
@@ -880,7 +879,7 @@ vgl. Anhang 4
 vgl. Anhang 5
 vgl. Anhang 6
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 16
 
@@ -1004,7 +1003,7 @@ kann verlangen, dass die Lärmschutzwände begrünt werden.
 
 3
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 18
 
@@ -1093,7 +1092,7 @@ Die Baubewilligungsbehörde kann mit Zustimmung der Strasseneigentümerin
 bzw. des Strasseneigentümers die Bewilligung erteilen, unter dem Trottoir
 spezielle Kellerräume anzulegen (Tankräume, Einstellhallen etc.), wenn die
 entsprechende Strassenführung endgültigen Charakter hat und genügend Platz
-für Werkleitungen vorhanden ist. Diese Bauten dürfen nach aussen nicht in
+für W erkleitungen vorhanden ist. Diese Bauten dürfen nach aussen nicht in
 Erscheinung treten.
 § 68
 Bauten unterhalb einer Verkehrsfläche
@@ -1124,7 +1123,7 @@ vgl. Anhang 9
 vgl. Anhang 8
 vgl. Anhang 11
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 20
 
@@ -1252,7 +1251,7 @@ Lärmbelästigungen auftreten.
 § 76
 Gebäude an Grenzen
 1
-Bei Gebäuden, die an eine Grenze gebaut werden oder bei zusammengebauten Gebäuden, sind aus statischen und lärmschutztechnischen Gründen Doppel91 - 1.9.2013
+Bei Gebäuden, die an eine Grenze gebaut werden oder bei zusammengebauten Gebäuden, sind aus statischen und lärmschutztechnischen Gründen Doppel92 - 1.1.2014
 
 22
 
@@ -1364,7 +1363,7 @@ Ausnahmen
 Die Baubewilligungsbehörde kann unter der Voraussetzung, dass Sinn und
 Zweck des Raumplanungs- und Baugesetzes erfüllt werden, die Ausnahmen
 städtebaulich begründet sind und keine erheblichen öffentlichen oder privaten
-91 - 1.9.2013
+92 - 1.1.2014
 
 24
 
@@ -1473,7 +1472,7 @@ Bauten bis zu drei Geschossen sind vollständig zu profilieren. Bei Bauten mit
 
 1
 
-91 - 1.9.2013
+92 - 1.1.2014
 
 26
 
@@ -1566,12 +1565,11 @@ f. Unterhaltsarbeiten und Renovationen an Bauten und Anlagen in der Kernzone, in
 g. Umfangreiche Bauplatzinstallationen mit Kantinen und Schlafbaracken.
 2
 
-Für forstliche W aldstrassen und Maschinenwege sowie für nicht-forstliche
+Für forstliche Waldstrassen und Maschinenwege sowie für nicht-forstliche
 Kleinbauten und Kleinanlagen im W aldareal gelten die Vorschriften der kantonalen Waldgesetzgebung.
 
 § 93
 Verfahren
-1
 Gesuche sind mit den für die Beurteilung des Bauvorhabens notwendigen
 Unterlagen (Situationsplan und Baupläne) dem Gemeinderat einzureichen.
 Dieser kann ergänzende Unterlagen nachverlangen.
@@ -1583,7 +1581,9 @@ Die Nachbarschaft kann innert 10 Tagen seit der Orientierung beim Gemeinderat Ei
 4
 Der Gemeinderat entscheidet über die Einsprachen. Gegen diesen Entscheid
 kann innert 10 Tagen bei der Baurekurskommission Beschwerde erhoben werden.
-91 - 1.9.2013
+1
+
+92 - 1.1.2014
 
 28
 
@@ -1617,9 +1617,8 @@ kantonalen Bauhoheit unterliegen.
 b. Unterhaltsarbeiten an Bauten und Anlagen, sofern diese nicht in der Kernzone, innerhalb eines Quartierplanes oder einer Überbauung nach einheitlichem Plan liegen oder an geschützten Gebäuden vorgenommen werden.
 c. Geringfügige bauliche Änderungen im Innern von Gebäuden (ohne Aussenwirkung);
 d. Der Einbau von Haushaltapparaten und von Inneneinrichtungen nicht gewerblicher Art;
-e. Sonnenkollektoren, sofern diese nicht in der Kernzone, innerhalb eines
-Quartierplanes, innerhalb einer Überbauung nach einheitlichem Plan oder an
-einem geschützten Gebäude errichtet werden sollen.
+e.2 Solaranlagen, sofern diese nicht in einer Kernzone, einer Ortsbildschutzzone, einer Denkmalschutzzone oder auf einem Kultur- oder Naturdenkmal von
+kantonaler oder nationaler Bedeutung errichtet werden sollen;
 f. Stützmauern bis maximal 1.20 m Höhe generell sowie geringfügige Terrainveränderungen im Rahmen der ortsüblichen Gartengestaltung. Liegen
 (bewilligungsfreie) Stützmauern an einer Strasse, ist die Zustimmung des
 Strasseneigentümers einzuholen.
@@ -1629,8 +1628,10 @@ wie W ege, Treppen, Brunnen, Teiche, offene, ungedeckte Sitzplätze, Gartenchemi
 1
 
 1
+2
 
 Ergänzung vom 18. Dezember 2012 (GS 37.1252), in Kraft seit 1. Februar 2013.
+Fassung vom 17. September 2013 (GS 38.259), in Kraft seit 1. Oktober 2013.
 
 29
 
@@ -1645,6 +1646,16 @@ anzuzeigen.
 2
 Die Errichtung von baubewilligungsfreien Bauten und Anlagen entbindet nicht
 von der Einhaltung aller übrigen Bauvorschriften.
+
+§ 94a 1
+Meldepflicht für Solaranlagen
+1
+Solaranlagen in Bau- und in Landwirtschaftszonen, die keiner Baubewilligung
+bedürfen, sind meldepflichtig.
+2
+Die Meldung hat mindestens 30 Tage vor Baubeginn schriftlich an das Bauinspektorat zu erfolgen, bei welchem das Formular "Meldung Solaranlage"
+bezogen oder vom Internet unter www.bauinspektorat.bl.ch heruntergeladen
+werden kann.
 
 VI.
 
@@ -1683,34 +1694,29 @@ c. Anträge auf Entzug der aufschiebenden Wirkung.
 2
 3
 
+1
+
 Die übrigen verfahrensleitenden Entscheide trifft das Aktuariat.
 In allen anderen Fällen entscheidet die Kommission.
+Ergänzung vom 17. September 2013 (GS 38.259), in Kraft seit 1. Oktober 2013.
 
-G. Schlussbestimmungen
-§ 98
-Aufhebung bisherigen Rechts
-Durch diese Verordnung werden aufgehoben:
-
-91 - 1.9.2013
+92 - 1.1.2014
 
 30
 
 400.11
 
-a.
-
-die Regierungsverordnung vom 30. Dezember 1968 1 über die Baupolizeivorschriften;
-Verordnung vom 19. Mai 1992 2 über die Reduktionsfaktoren für Autoparkplätze.
-
-b.
-
+G. Schlussbestimmungen
+§ 98
+Aufhebung bisherigen Rechts
+Durch diese Verordnung werden aufgehoben:
+a. die Regierungsverordnung vom 30. Dezember 1968 1 über die Baupolizeivorschriften;
+b. Verordnung vom 19. Mai 19922 über die Reduktionsfaktoren für Autoparkplätze.
 § 99
 Inkrafttreten
 Diese Verordnung tritt am 1. Januar 1999 in Kraft.
 
 Anhang 1-11
-Die Anhänge 1-11 werden in der gedruckten Version nicht publiziert. Sie sind
-unter http://www.baselland/lex diesem Erlass beigefügt.
 
 1
 2
@@ -1722,6 +1728,7 @@ GS 31.54, SGS 400.13
 
 400.11
 
+Vademekum
 Erlasstitel
 
 Verordnung
@@ -1746,8 +1753,8 @@ In Kraft seit
 Inkrafttreten der
 letzten Änderung
 
-1. Februar 2013
+1. Oktober 2013
 
 > Übersicht Systematische Gesetzessammlung BL: http://www.bl.ch/lex
 
-91 - 1.9.2013
+92 - 1.1.2014
