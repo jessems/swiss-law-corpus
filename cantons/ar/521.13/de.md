@@ -3,336 +3,426 @@ jurisdiction: "AR"
 number: "521.13"
 title: "Verordnung über die Gebühren der Kantonspolizei"
 lang: "de"
-version: "2005-01-01"
-source: "https://www.lexfind.ch/tolv/186990/de"
+version: "2013-10-01"
+source: "https://ar.clex.ch/api/de/texts_of_law/521.13/versions/824/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2091"
-format: "pdf"
+format: "lexwork"
 ---
 
-893
-
-Ausserrhodische Gesetzessammlung
-
 521.13
 
-Verordnung
-über die Gebühren der Kantonspolizei
+Verordnung<br>über die Gebühren der Kantonspolizei
+
 (Gebührentarif der Kantonspolizei)
-Änderung vom 30. November 2004
-Der Regierungsrat des Kantons Appenzell A.Rh.
-beschliesst:
-
-I.
-Die Verordnung vom 10. Dezember 2002 über die Gebühren der Kantonspolizei (Gebührentarif der Kantonspolizei) wird wie folgt geändert:
-
-Art. 5
-Innerhalb von Strafverfahren werden Gebühren und Auslagen durch das Erstellen einer Kostennote an die zuständige Behörde weitergeleitet, unabhängig davon, ob die Täterschaft bekannt oder unbekannt ist. In begründeten Fällen, wie beispielsweise einem Teilfreispruch, kann die zuständige Behörde die
-polizeilichen Kosten nachträglich kürzen oder aufheben. Im Anschluss an einen rechtskräftig ergangenen Schuldspruch sind der Kantonspolizei die entsprechenden polizeilichen Kosten zu überweisen.
-1
-
-2
-
-Arbeiten des Kriminaltechnischen Dienstes (KTD) werden separat verrechnet.
-
-(Abs. 3 unverändert)
-
-Art. 7
-(Abs. 1 unverändert)
-Abs. 1bis Einvernahmen:
-a) Einvernahmedauer unter 1 Stunde
-b) Einvernahmedauer 1 bis 2 Stunden
-c) Einvernahmedauer über 2 Stunden
-
-Fr. 30.–
-Fr. 50.–
-Fr. 70.–
-1
 
-521.13
+vom 10.12.2002 (Stand 01.10.2013)
 
-Gebührentarif der Kantonspolizei
-
-Abs. 2 Spezialitäten
-a) Benützung Videoraum
-b) je Spezialfahrzeug (z.B. Einsatzleitfahrzeug)
-c) Ausrücken Kommando-Pikett
-d) Suchlauf Fahrzeugüberprüfungen SVA
-e) Blutprobe/Urinprobe
-f) Demontage Mofas
-g) Erstellung technischer Prüfbericht
-h) je Fotoblatt ohne Beizug KTD
-i) Skizze ohne Beizug KTD
-j) Drogenschnelltest (bei positivem Ergebnis)
-k) Atemlufttest (bei positivem Ergebnis)
-3
-
-893
-
-Fr. 150.–
-Fr. 100.–
-Fr. 120.–
-Fr. 100.–
-je Fr. 80.–
-Fr. 80.–
-Fr. 40.–
-Fr. 20.–
-Fr. 20.–
-Fr. 80.–
-Fr. 60.–
+Der Regierungsrat von Appenzell Ausserrhoden,
 
-Die aufgeführten Spezialitäten sind auch auf die folgenden Artikel anwendbar.
+gestützt auf Art. 46 Abs. 3 des Polizeigesetzes vom 13. Mai 2002[^1],
 
-Art. 8
-(Abs. 1 und 2 unverändert)
-Abs. 3 und 4, aufgehoben
+verordnet:
 
-Art. 9
-1
-ARV:
-(lit. a und b unverändert)
-c) Tachoscheibenauswertung im Auftrag der zuständigen
-Strafverfolgungsbehörde, je Stunde
+# (1.) I. Allgemeine Bestimmungen
 
-Begleitung von Spezialtransporten:
-a) Für jede eingesetzte Person der Kantonspolizei, je Stunde,
-(lit. b unverändert)
-(Abs. 3 unverändert)
+###### Art. 1 Geltungsbereich
 
-Fr. 105.–
-
-2
+<sup>1</sup> Diese Verordnung regelt die Erhebung von Kosten, welche durch polizeiliche Handlungen entstanden sind, soweit nicht besondere eidgenössische oder kantonale Vorschriften bestehen.
 
-Fr. 105.–
-
-Abs. 4
-Verkehrsunfall
-a) einfacher Verkehrsunfall (einfache Aufnahme mit geringem Aufwand, ohne
-weitere Abklärungen und ohne Einvernahme)
-Fr. 150.–
-b) grösserer Verkehrsunfall (aufwändigere Aufnahme mit Abklärungen, aber
-ohne Einvernahmen)
-Fr. 300.–
-c) schwerer Verkehrsunfall (mehrere Beteiligte, Schwerverletzte oder getötete Personen, erhebliche Abklärungen, aber ohne Einvernahmen)
-bis Fr. 600.–
-2
-
-893
-Art. 10
-
-Gebührentarif der Kantonspolizei
+<sup>2</sup> Polizeiliche Kosten bestehen aus Gebühren und allfälligen Auslagen.
 
-521.13
+###### Art. 2 Kostenpflicht
 
-Kriminaltechnischer Dienst (KTD)
+<sup>1</sup> Wer polizeiliche Handlungen verursacht, kann zur Zahlung eines angemessenen Teils der entstandenen Kosten verpflichtet werden.
 
-Grundgebühren des KTD:
-a) Kurzbericht inkl. Ausrücken
-(lit. b unverändert)
-c) Untersuchung im Auftrag der zuständigen Strafverfolgungsbehörde, je Stunde
-1
+<sup>2</sup> Keine Kosten werden erhoben:
 
-Weitere Kostenpunkte des KTD:
-a) Jeder weitere Tag Tatortarbeit, je Fachperson
-(lit. b–e unverändert)
+- a) für Rechtshilfehandlungen, es sei denn, es handle sich um ausserordentliche Kosten[^2];
+- b) Soweit die Angelegenheit durch das Ordnungsbussenverfahren[^3] oder eine Bussenerhebung auf der Stelle[^4] erledigt wurde.
 
-Fr. 120.–
+###### Art. 3 Bemessung
 
-Fr. 120.–
+<sup>1</sup> Innerhalb des Gebührenrahmens sind die Gebühren in der Regel nach dem Zeit- und Arbeitsaufwand festzulegen.
 
-2
+###### Art. 4 Auslagen
 
-Art. 11
+<sup>1</sup> Kleinere Auslagen sind in der Gebühr enthalten.
 
-Fr. 120.–
+<sup>2</sup> Erhebliche Auslagen wie Kosten für Expertisen, das externe Erstellen von Plänen, das Prüfen von Fahrzeugen durch Expertinnen oder Experten usw. werden gesondert in Rechnung gestellt.
 
-Kantonsgefängnis
+###### Art. 5 Form der Rechnungsstellung
 
-Im Kantonsgefängnis sowie in den Zellen auf dem Polizeiposten werden für
-Unterkunft und Verpflegung folgende Tagespauschalen verrechnet:
-a) Untersuchungshaft
-Fr. 110.–
-1
+<sup>1</sup> Innerhalb von Strafverfahren werden Gebühren und Auslagen durch das Erstellen einer Kostennote an die zuständige Behörde weitergeleitet, unabhängig davon, ob die Täterschaft bekannt oder unbekannt ist. In begründeten Fällen, wie beispielsweise einem Teilfreispruch, kann die zuständige Behörde die polizeilichen Kosten nachträglich kürzen oder aufheben. Im Anschluss an einen rechtskräftig ergangenen Schuldspruch sind der Kantonspolizei die entsprechenden polizeilichen Kosten zu überweisen. \*
 
-(lit. b und c unverändert)
-(Abs. 2 und 3 unverändert)
+<sup>2</sup> Arbeiten des Kriminaltechnischen Dienstes (KTD) werden separat verrechnet. \*
 
-Art. 12
-(Abs. 1 unverändert)
-Für Gefangenentransporte, Begleitungen, Vorführungen, Einweisungen in
-Spitäler, Kliniken oder Heime, welche die Kantonspolizei selbst durchführt,
-werden zu Lasten der auftraggebenden Behörde bzw. zuständigen Institution
-folgende Gebühren erhoben:
-2
+<sup>3</sup> Bei Gebühren und Auslagen ausserhalb von Strafverfahren wird durch das Polizeikommando eine Rechnung erstellt. Diese wird der verursachenden Person oder der allenfalls zuständigen bzw. Auftrag gebenden Institution oder Behörde zugestellt.
 
-a) Für jede eingesetzte Person der Kantonspolizei, je Stunde
+###### Art. 6 Mehrwertsteuer
 
-Fr. 105.–
+<sup>1</sup> Eine allfällige Mehrwertsteuer ist in den Gebühren dieses Tarifs nicht enthalten.
 
-(lit. b unverändert)
+# (2.) II. Gebührentarif
 
-3
+###### Art. 7 Tatbestandsaufnahme/Rapportierung
 
-521.13
-Art. 13
+<sup>1</sup> Grundgebühren:
 
-893
+- a) geringer Aufwand (normaler Rapport mit geringem Aufwand, ohne weitere Abklärungen)
+- b) mittlerer Aufwand (z.B. Befragung, einige Abklärungen)
+- c) grosser Aufwand (z.B. viele Beteiligte, erhebliche Abklärungen)
 
-Gebührentarif der Kantonspolizei
-Polizeiliche Einsätze wegen Häuslicher Gewalt
+<sup>1<sup>bis</sup></sup> Einvernahmen: \*
 
-Muss die Kantonspolizei wegen Häuslicher Gewalt intervenieren, so werden
-der verursachenden Person, unabhängig von einer allfälligen Verzeigung oder
-Strafverfolgung, folgende Gebühren verrechnet:
-Geringer Aufwand; in der Regel ohne Wegweisung
-Mittlerer Aufwand; in der Regel mit Wegweisung
-Erheblicher Aufwand; in der Regel mit Wegweisung
-Sehr grosser Aufwand; in der Regel mit Wegweisung
-Begleitung an den Ort der Wegweisung
+- a) Einvernahmedauer unter 1 Stunde
+- b) Einvernahmedauer 1 bis 2 Stunden
+- c) Einvernahmedauer über 2 Stunden
 
-Fr. 150.–
-Fr. 300.–
-Fr. 500.–
-Fr. 800.–
-Fr. 80.–
+<sup>2</sup> Spezialitäten: \*
 
-Art. 14
-Bewilligungen:
-(lit. a und c unverändert)
-b) Mittlerer Anlass
-1
+- a) Benützung Videoraum
+- b) je Spezialfahrzeug (z.B. Einsatzleitfahrzeug)
+- c) Ausrücken Kommando-Pikett
+- d) Suchlauf Fahrzeugüberprüfungen SVA
+- e) Blutprobe/Urinprobe
+- f) Demontage Mofas
+- g) \* Erstellung technischer Prüfbericht
+- h) \* je Fotoblatt ohne Beizug KTD
+- i) \* Skizze ohne Beizug KTD
+- j) \* Drogenschnelltest (bei positivem Ergebnis)
+- k) \* Atemlufttest (bei positivem Ergebnis)
 
-Dienstleistungen bei privaten Veranstaltungen:
-a) Für jede eingesetzte Person der Kantonspolizei, je Stunde
-(lit. b unverändert)
-c) Pauschalen bei Veranstaltungen:
-Geringer Aufwand (4–6 Personen)
-Mittlerer Aufwand (7–12 Personen)
-Mittelgrosser Aufwand (13–18 Personen)
-Grosser Aufwand (19–28 Personen)
-Sehr grosser Aufwand (über 28 Personen)
-d) Anlässe mit grossem Gefährdungspotenzial
-Pro Zuschauer pauschal
+<sup>3</sup> Die aufgeführten Spezialitäten sind auch auf die folgenden Artikel anwendbar. \*
 
-150.–
+###### Art. 8 Kriminalpolizeiliche Ermittlungen
 
-2
+<sup>1</sup> Schlussberichte:
 
-Fr. 105.–
+- a) normaler Bericht, je angeschuldigte Person
+- b) komplexer Bericht, je angeschuldigte Person
 
-Fr. 1 000.–
-Fr. 2 000.–
-Fr. 4 000.–
-Fr. 6 000.–
-Fr. 8 000.–
-Fr.
+<sup>2</sup> Für Verzeigungen, welche zusammen mit dem Schlussbericht erstellt und an das Verhöramt überwiesen werden, sind keine Grundgebühren gemäss Art. 7 zu erheben.
 
-–.50
+<sup>3–4</sup> … \*
 
-3
-Je nach öffentlichem Interesse der Wohnbevölkerung am Anlass kann die
-Gebühr für Dienstleistungen vom Polizeikommando reduziert oder von der Sicherheitsdirektion teilweise oder ganz erlassen werden.
+###### Art. 9 \* Verkehrspolizei
 
-4
+<sup>1</sup> ARV:
 
-893
+- a) Stundenplanbewilligung
+- b) Jährliche Verlängerung der Stundenplanbewilligung
+- c) \* Tachoscheibenauswertung im Auftrag der zuständigen Strafverfolgungsbehörde, je Stunde
 
-Gebührentarif der Kantonspolizei
+<sup>2</sup> Begleitung von Spezialtransporten:
 
-521.13
+- a) \* Für jede eingesetzte Person der Kantonspolizei, je Stunde,
+- b) Für jedes eingesetzte Fahrzeug, je km
 
-Art. 16
-(Abs. 1 unverändert)
-Fehlalarme von aufgeschalteten Alarmanlagen:
-(lit. a unverändert)
-2
+<sup>3</sup> Verkehrstechnik:
 
-b) Bedrohungsalarm
-(Ziff. 1 unverändert)
-2. Zusätzlich je ausgerückte Person der Kantonspolizei
+- a) Bewilligung, geringer Aufwand
+- b) Bewilligung, mittlerer Aufwand
+- c) Bewilligung, grosser Aufwand
 
-Fr. 105.–
+<sup>4</sup> Verkehrsunfall: \*
 
-Fehlalarme von Fremdanlagen (nicht beim Polizeikommando aufgeschaltet):
-(lit. a unverändert)
-b) Für jeden weiteren Fehlalarm
-Fr. 250.–
-3
+- a) einfacher Verkehrsunfall (einfache Aufnahme mit geringem Aufwand, ohne weitere Abklärungen und ohne Einvernahme): Fr. 150.–
+- b) grösserer Verkehrsunfall (aufwändigere Aufnahme mit Abklärungen, aber ohne Einvernahmen): Fr. 300.–
+- c) schwerer Verkehrsunfall (mehrere Beteiligte, Schwerverletzte oder getötete Personen, erhebliche Abklärungen, aber ohne Einvernahmen): bis Fr. 600.–
 
-Art. 16a
-1
+###### Art. 10 \* Kriminaltechnischer Dienst (KTD) \*
 
-Private Sicherheitsdienste1
+<sup>1</sup> Grundgebühren des KTD: \*
 
-Generelle Bewilligung für Firma:
-Erstmaliges Gesuch
-Erneuerung der Bewilligung (jährlich)
-Ergänzung für nachträgliche Zusatztätigkeit
-Angestellten-Bewilligung bis 50 Personen,
-gleichzeitig eingereicht
-Angestellten-Bewilligung über 50 Personen,
-gleichzeitig eingereicht
-(mindestens aber Fr. 500.–)
+- a) \* Kurzbericht inkl. Ausrücken
+- b) Ausführlicher Bericht inkl. Ausrücken
+- c) \* Untersuchung im Auftrag der zuständigen Strafverfolgungsbehörde, je Stunde
 
-Fr. 400.–
-Fr. 100.–
-Fr. 100.–
-je Fr. 10.–
-je Fr.
+<sup>2</sup> Weitere Kostenpunkte des KTD: \*
 
-1bis
+- a) \* Jeder weitere Tag Tatortarbeit, je Fachperson
+- b) Je Fotoblatt
+- c) Skizze
+- d) Chemische Diebesfalle
+- e) Technische Diebesfalle
 
-Bewilligung für Firma bei einmaligen Anlässen
-Angestellten-Bewilligung für einmalige Anlässe pro Person
+###### Art. 11 Kantonsgefängnis \*
 
-1ter
+<sup>1</sup> Im Kantonsgefängnis sowie in den Zellen auf dem Polizeiposten werden für Unterkunft und Verpflegung folgende Tagespauschalen verrechnet: \*
 
-Für die Abmeldung von Angestellten
+- a) \* Untersuchungshaft: Fr. 110.–
+- b) Strafvollzug: gemäss jeweiligem Jahresbeschluss der ostschweizerischen Strafvollzugskommission
+- c) Ausschaffungshaft: gemäss der eidgenössischen Verordnung über den Vollzug der Weg- und Ausweisung von ausländischen Personen[^5]
 
-1quater
+<sup>2</sup> Ankunfts- und Abgangstage werden voll verrechnet.
 
-Die Prüfungsgebühren werden nach Aufwand in Rechnung gestellt.
+<sup>3</sup> Bei Zwischenaufenthalten werden lediglich die effektiven Verpflegungskosten verrechnet.
 
-5.–
+###### Art. 12 \* Transporte/Begleitungen
 
-Fr. 100.–
-Fr. 10.–
-keine Gebühr
+<sup>1</sup> Interkantonale Transporte von verhafteten Personen werden grundsätzlich mittels «Train-Street»[^6] durchgeführt und nicht gesondert verrechnet.
 
-(Abs. 2–4 unverändert)
+<sup>2</sup> Für Gefangenentransporte, Begleitungen, Vorführungen, Einweisungen in Spitäler, Kliniken oder Heime, welche die Kantonspolizei selbst durchführt, werden zu Lasten der Auftrag gebenden Behörde bzw. zuständigen Institution folgende Gebühren erhoben:
 
-Art. 17
-(Abs. 1 unverändert)
-2
+- a) \* Für jede eingesetzte Person der Kantonspolizei, je Stunde
+- b) Fahrzeug, je km
 
-Polizeieinsätze ausserhalb von Strafverfahren
+###### Art. 13 \* Polizeiliche Einsätze wegen Häuslicher Gewalt
 
-1)
+<sup>1</sup> Muss die Kantonspolizei wegen Häuslicher Gewalt intervenieren, so werden der verursachenden Person, unabhängig von einer allfälligen Verzeigung oder Strafverfolgung, folgende Gebühren verrechnet:
 
-Vgl. Verordnung über die privaten polizeiähnlichen Tätigkeiten (bGS 521.14)
+- a) Geringer Aufwand; in der Regel ohne Wegweisung
+- b) Mittlerer Aufwand; in der Regel mit Wegweisung
+- c) Erheblicher Aufwand; in der Regel mit Wegweisung
+- d) Sehr grosser Aufwand; in der Regel mit Wegweisung
+- e) Begleitung an den Ort der Wegweisung
 
-5
+###### Art. 13<sup>bis</sup> \* Stalking
 
-521.13
+<sup>1</sup> Muss die Kantonspolizei ein Annäherungs- oder ein Kontaktaufnahmeverbot aussprechen, so werden der belästigenden Person folgende Gebühren verrechnet:
 
-Gebührentarif der Kantonspolizei
+- a) Geringer Aufwand
+- b) Mittlerer Aufwand
+- c) Erheblicher Aufwand
 
-893
+###### Art. 13<sup>ter</sup> \* Wegweisung und Fernhaltung
 
-a) Ist die Kantonspolizei im Auftrag von Amtsstellen ausserhalb von Strafverfahren tätig oder verursacht eine Person grobfahrlässig oder mutwillig einen Polizeieinsatz, ohne dass anschliessend eine Verzeigung erfolgt, können folgende Gebühren erhoben werden:
-1. Polizeilicher Kurzeinsatz:
-– Pauschalgebühr für «polizeilichen Kurzeinsatz»
-Fr. 80.–
-2. Ausserhalb von polizeilichen Kurzeinsätzen
-– Für jede eingesetzte Person der Kantonspolizei, je Stunde
-Fr. 105.–
-– Für jedes eingesetzte Fahrzeug, je km
-Fr. 1.–
-b) Für Suchaktionen werden in der Regel keine Kosten verrechnet, es sei denn
-der Suchaktion liege ein vorwerfbares Verhalten zu Grunde (z.B. Irreführung
-der Rechtspflege). In diesem Fall kann der verursachenden Person in Anwendung der obigen Ansätze ein dem Verschulden angemessener Teil der
-entstandenen Kosten in Rechnung gestellt werden.
+<sup>1</sup> Muss die Kantonspolizei eine Person vorübergehend von einem Ort wegweisen oder fernhalten, so werden dieser folgende Gebühren verrechnet:
 
-II.
-Diese Änderung tritt am 1. Januar 2005 in Kraft.
+- a) Geringer Aufwand; in der Regel schriftliche Verfügung nach mündlicher Wegweisung/Fernhaltung (ohne Verzeigung)
+- b) Mittlerer Aufwand; in der Regel erste schriftliche Wegweisung/Fernhaltung
 
-6
+###### Art. 14 \* Veranstaltungen
+
+<sup>1</sup> Bewilligungen:
+
+- a) Kleiner Anlass
+- b) \* Mittlerer Anlass
+- c) Grossanlass
+
+<sup>2</sup> Dienstleistungen bei privaten Veranstaltungen:
+
+- a) \* Für jede eingesetzte Person der Kantonspolizei, je Stunde
+- b) Für jedes eingesetzte Fahrzeug, je km
+- c) \* Pauschalen bei Veranstaltungen:
+  -  Geringer Aufwand (4–6 Personen)
+  -  Mittlerer Aufwand (7–12 Personen)
+  -  Mittelgrosser Aufwand (13–18 Personen)
+  -  Grosser Aufwand (19–28 Personen)
+  -  Sehr grosser Aufwand (über 28 Personen)
+- d) \* Anlässe mit grossem Gefährdungspotenzial: Pro Zuschauer pauschal
+
+<sup>3</sup> Je nach öffentlichem Interesse der Wohnbevölkerung am Anlass kann die Gebühr für Dienstleistungen vom Polizeikommando reduziert oder vom Departement Sicherheit und Justiz teilweise oder ganz erlassen werden.
+
+###### Art. 15 Berichte
+
+<sup>1</sup> Für Berichte im Auftrag anderer Amtsstellen werden, soweit es sich nicht um Rechtshilfehandlungen gemäss Art. 2 Abs. 2 handelt, folgende Gebühren erhoben:
+
+- a) Kurzer Bericht (z.B. kurzer Führungsbericht, Abklärungsbericht mit geringem Aufwand)
+- b) Bericht mit durchschnittlichem Aufwand (z.B. ausführlicher Führungsbericht, Abklärungsbericht, Einbürgerungsberichte)
+- c) Aufwändiger Bericht
+
+###### Art. 16 \* Private Alarmanlagen
+
+<sup>1</sup> Beim Polizeikommando aufgeschaltete Alarmanlagen:
+
+- a) Einmalige Anschlussgebühr
+- b) Änderung des Alarmdossiers
+- c) Monatliche Abonnementstaxe
+
+<sup>2</sup> Fehlalarme von aufgeschalteten Alarmanlagen:
+
+- a) Einbruch- und Überfallalarm:
+  -  Erster Fehlalarm je Kalenderjahr
+  -  Zweiter Fehlalarm je Kalenderjahr
+  -  Für jeden weiteren Fehlalarm
+- b) Bedrohungsalarm:
+  -  Grundgebühr je Fehlalarm
+  -  Zusätzlich je ausgerückte Person der Kantonspolizei
+
+<sup>3</sup> Fehlalarme von Fremdanlagen (nicht beim Polizeikommando aufgeschaltet):
+
+- a) Erster Fehlalarm je Kalenderjahr
+- b) \* Für jeden weiteren Fehlalarm
+
+###### Art. 16<sup>bis</sup> \* Private Sicherheitsdienste[^7] \*
+
+<sup>1</sup> Generelle Bewilligung für Firma: \*
+
+- a) \* Erstmaliges Gesuch: Fr. 400.–
+- b) \* Erneuerung der Bewilligung (jährlich): Fr. 100.–
+- c) \* Ergänzung für nachträgliche Zusatztätigkeit: Fr. 100.–
+- d) \* Angestellten-Bewilligung bis 50 Personen, gleichzeitig eingereicht: je Fr. 10.–
+- e) \* Angestellten-Bewilligung über 50 Personen, gleichzeitig eingereicht (mindestens aber Fr. 500.–): je Fr. 5.–
+
+<sup>1<sup>bis</sup></sup> Bewilligung für Firma bei einmaligen Anlässen: Fr. 100.–
+
+Angestellten-Bewilligung für einmalige Anlässe pro Person: Fr. 10.– \*
+
+<sup>1<sup>ter</sup></sup> Für die Abmeldung von Angestellten: keine Gebühr \*
+
+<sup>1<sup>quater</sup></sup> Die Prüfungsgebühren werden nach Aufwand in Rechnung gestellt. \*
+
+<sup>2</sup> Verweigerung/Entzug der Bewilligung: bis Fr. 1 000.–
+
+<sup>3</sup> Verwarnung: Fr. 100.–
+
+<sup>4</sup> Andere Verfügungen: bis Fr. 300.–
+
+###### Art. 16<sup>ter</sup> \* Videoüberwachung
+
+<sup>1</sup> Auswertung je Stunde: Fr. 140.–
+
+###### Art. 17 \* Andere Kostenverrechnungen
+
+<sup>1</sup> Dienstleistungen:
+
+- a) Ausweisverlustanzeige
+- b) Fahrzeugumschreibungen
+- c) Weitere Dienstleistungen
+
+<sup>2</sup> Polizeieinsätze ausserhalb von Strafverfahren
+
+- a) Ist die Kantonspolizei im Auftrag von Amtsstellen ausserhalb von Strafverfahren tätig oder verursacht eine Person grobfahrlässig oder mutwillig einen Polizeieinsatz, ohne dass anschliessend eine Verzeigung erfolgt, können folgende Gebühren erhoben werden:
+  -  Polizeilicher Kurzeinsatz: Pauschalgebühr für "polizeilichen Kurzeinsatz"
+  -  Ausserhalb von polizeilichen Kurzeinsätzen: Für jede eingesetzte Person der Kantonspolizei, je Stunde
+  -  Ausserhalb von polizeilichen Kurzeinsätzen: Für jedes eingesetzte Fahrzeug, je km
+- b) \* Für Suchaktionen werden in der Regel keine Kosten verrechnet, es sei denn, der Suchaktion liege ein vorwerfbares Verhalten zu Grunde (z.B. Irreführung der Rechtspflege). In diesem Fall kann der verursachenden Person in Anwendung der obigen Ansätze ein dem Verschulden angemessener Teil der entstandenen Kosten in Rechnung gestellt werden.
+
+# (3.) III. Schlussbestimmung
+
+###### Art. 18 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2003 in Kraft.
+
+Lf. Nr. / Abl. 821
+
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| 10.12.2002 | 01.01.2003 | Erlass | Erstfassung | 821 |
+| 17.12.2002 | 01.01.2003 | Art. 9 | totalrevidiert | 816 / 2002, S. 1222 |
+| 17.12.2002 | 01.01.2003 | Art. 10 | totalrevidiert | 816 / 2002, S. 1222 |
+| 17.12.2002 | 01.01.2003 | Art. 12 | totalrevidiert | 816 / 2002, S. 1222 |
+| 17.12.2002 | 01.01.2003 | Art. 14 | totalrevidiert | 816 / 2002, S. 1222 |
+| 17.12.2002 | 01.01.2003 | Art. 16 | totalrevidiert | 816 / 2002, S. 1222 |
+| 17.12.2002 | 01.01.2003 | Art. 17 | totalrevidiert | 816 / 2002, S. 1222 |
+| 08.06.2004 | 01.07.2004 | Art. 16<sup>bis</sup> | eingefügt | 898 / 2004, S. 556 |
+| 30.11.2004 | 01.01.2005 | Art. 5 Abs. 1 | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 5 Abs. 2 | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 7 Abs. 1<sup>bis</sup> | eingefügt | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 7 Abs. 2 | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 7 Abs. 2, g) | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 7 Abs. 2, h) | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 7 Abs. 2, i) | eingefügt | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 7 Abs. 2, j) | eingefügt | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 7 Abs. 2, k) | eingefügt | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 7 Abs. 3 | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 8 Abs. 3 | aufgehoben | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 8 Abs. 4 | aufgehoben | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 9 Abs. 1, c) | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 9 Abs. 2, a) | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 9 Abs. 4 | eingefügt | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 10 | Titel geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 10 Abs. 1 | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 10 Abs. 1, a) | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 10 Abs. 1, c) | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 10 Abs. 2 | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 10 Abs. 2, a) | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 11 | Titel geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 11 Abs. 1 | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 11 Abs. 1, a) | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 12 Abs. 2, a) | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 13 | totalrevidiert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 14 Abs. 1, b) | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 14 Abs. 2, a) | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 14 Abs. 2, c) | eingefügt | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 14 Abs. 2, d) | eingefügt | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 16 Abs. 2, b), 2. | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 16 Abs. 3, b) | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 16<sup>bis</sup> | Titel geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 16<sup>bis</sup> Abs. 1 | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 16<sup>bis</sup> Abs. 1, a) | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 16<sup>bis</sup> Abs. 1, b) | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 16<sup>bis</sup> Abs. 1, c) | eingefügt | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 16<sup>bis</sup> Abs. 1, d) | eingefügt | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 16<sup>bis</sup> Abs. 1, e) | eingefügt | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 16<sup>bis</sup> Abs. 1<sup>bis</sup> | eingefügt | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 16<sup>bis</sup> Abs. 1<sup>ter</sup> | eingefügt | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 16<sup>bis</sup> Abs. 1<sup>quater</sup> | eingefügt | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 17 Abs. 2, a), 1. | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 17 Abs. 2, a), 2. | geändert | 893 / 2004, S. 1120 |
+| 30.11.2004 | 01.01.2005 | Art. 17 Abs. 2, b) | geändert | 893 / 2004, S. 1120 |
+| 10.09.2013 | 01.10.2013 | Art. 13<sup>bis</sup> | eingefügt | 1258 / 2013, S. 1004 |
+| 10.09.2013 | 01.10.2013 | Art. 13<sup>ter</sup> | eingefügt | 1258 / 2013, S. 1004 |
+| 10.09.2013 | 01.10.2013 | Art. 16<sup>ter</sup> | eingefügt | 1258 / 2013, S. 1004 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
+|---|---|---|---|---|
+| Erlass | 10.12.2002 | 01.01.2003 | Erstfassung | 821 |
+| Art. 5 Abs. 1 | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 5 Abs. 2 | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 7 Abs. 1<sup>bis</sup> | 30.11.2004 | 01.01.2005 | eingefügt | 893 / 2004, S. 1120 |
+| Art. 7 Abs. 2 | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 7 Abs. 2, g) | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 7 Abs. 2, h) | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 7 Abs. 2, i) | 30.11.2004 | 01.01.2005 | eingefügt | 893 / 2004, S. 1120 |
+| Art. 7 Abs. 2, j) | 30.11.2004 | 01.01.2005 | eingefügt | 893 / 2004, S. 1120 |
+| Art. 7 Abs. 2, k) | 30.11.2004 | 01.01.2005 | eingefügt | 893 / 2004, S. 1120 |
+| Art. 7 Abs. 3 | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 8 Abs. 3 | 30.11.2004 | 01.01.2005 | aufgehoben | 893 / 2004, S. 1120 |
+| Art. 8 Abs. 4 | 30.11.2004 | 01.01.2005 | aufgehoben | 893 / 2004, S. 1120 |
+| Art. 9 | 17.12.2002 | 01.01.2003 | totalrevidiert | 816 / 2002, S. 1222 |
+| Art. 9 Abs. 1, c) | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 9 Abs. 2, a) | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 9 Abs. 4 | 30.11.2004 | 01.01.2005 | eingefügt | 893 / 2004, S. 1120 |
+| Art. 10 | 17.12.2002 | 01.01.2003 | totalrevidiert | 816 / 2002, S. 1222 |
+| Art. 10 | 30.11.2004 | 01.01.2005 | Titel geändert | 893 / 2004, S. 1120 |
+| Art. 10 Abs. 1 | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 10 Abs. 1, a) | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 10 Abs. 1, c) | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 10 Abs. 2 | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 10 Abs. 2, a) | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 11 | 30.11.2004 | 01.01.2005 | Titel geändert | 893 / 2004, S. 1120 |
+| Art. 11 Abs. 1 | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 11 Abs. 1, a) | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 12 | 17.12.2002 | 01.01.2003 | totalrevidiert | 816 / 2002, S. 1222 |
+| Art. 12 Abs. 2, a) | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 13 | 30.11.2004 | 01.01.2005 | totalrevidiert | 893 / 2004, S. 1120 |
+| Art. 13<sup>bis</sup> | 10.09.2013 | 01.10.2013 | eingefügt | 1258 / 2013, S. 1004 |
+| Art. 13<sup>ter</sup> | 10.09.2013 | 01.10.2013 | eingefügt | 1258 / 2013, S. 1004 |
+| Art. 14 | 17.12.2002 | 01.01.2003 | totalrevidiert | 816 / 2002, S. 1222 |
+| Art. 14 Abs. 1, b) | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 14 Abs. 2, a) | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 14 Abs. 2, c) | 30.11.2004 | 01.01.2005 | eingefügt | 893 / 2004, S. 1120 |
+| Art. 14 Abs. 2, d) | 30.11.2004 | 01.01.2005 | eingefügt | 893 / 2004, S. 1120 |
+| Art. 16 | 17.12.2002 | 01.01.2003 | totalrevidiert | 816 / 2002, S. 1222 |
+| Art. 16 Abs. 2, b), 2. | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 16 Abs. 3, b) | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 16<sup>bis</sup> | 08.06.2004 | 01.07.2004 | eingefügt | 898 / 2004, S. 556 |
+| Art. 16<sup>bis</sup> | 30.11.2004 | 01.01.2005 | Titel geändert | 893 / 2004, S. 1120 |
+| Art. 16<sup>bis</sup> Abs. 1 | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 16<sup>bis</sup> Abs. 1, a) | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 16<sup>bis</sup> Abs. 1, b) | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 16<sup>bis</sup> Abs. 1, c) | 30.11.2004 | 01.01.2005 | eingefügt | 893 / 2004, S. 1120 |
+| Art. 16<sup>bis</sup> Abs. 1, d) | 30.11.2004 | 01.01.2005 | eingefügt | 893 / 2004, S. 1120 |
+| Art. 16<sup>bis</sup> Abs. 1, e) | 30.11.2004 | 01.01.2005 | eingefügt | 893 / 2004, S. 1120 |
+| Art. 16<sup>bis</sup> Abs. 1<sup>bis</sup> | 30.11.2004 | 01.01.2005 | eingefügt | 893 / 2004, S. 1120 |
+| Art. 16<sup>bis</sup> Abs. 1<sup>ter</sup> | 30.11.2004 | 01.01.2005 | eingefügt | 893 / 2004, S. 1120 |
+| Art. 16<sup>bis</sup> Abs. 1<sup>quater</sup> | 30.11.2004 | 01.01.2005 | eingefügt | 893 / 2004, S. 1120 |
+| Art. 16<sup>ter</sup> | 10.09.2013 | 01.10.2013 | eingefügt | 1258 / 2013, S. 1004 |
+| Art. 17 | 17.12.2002 | 01.01.2003 | totalrevidiert | 816 / 2002, S. 1222 |
+| Art. 17 Abs. 2, a), 1. | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 17 Abs. 2, a), 2. | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+| Art. 17 Abs. 2, b) | 30.11.2004 | 01.01.2005 | geändert | 893 / 2004, S. 1120 |
+
+[^1]: bGS 521.1
+[^2]: Art. 23 Ziff. 1 des Konkordats über die Rechtshilfe und die Interkantonale Zusammenarbeit in Strafsachen (SR 351.71)
+[^3]: SR 741.03 und 741.031
+[^4]: bGS 323.1
+[^5]: Art. 15 VVWA (SR 142.281)
+[^6]: Gemäss Rahmenvertrag betreffend interkantonaler Häftlingstransporte in der Schweiz vom 14. April 2000.
+[^7]: Vgl. V über die privaten polizeiähnlichen Tätigkeiten (bGS 521.14)
