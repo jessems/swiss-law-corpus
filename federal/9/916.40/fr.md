@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604"
 title: "Loi du 1<sup>er</sup> juillet 1966 sur les épizooties (LFE)"
 short: "LFE"
 lang: "fr"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20130501/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20130501-fr-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20131001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Loi sur le épizooties
 916.40
 
 (LFE)1
-du 1er juillet 1966 (Etat le 1er mai 2013)
+du 1er juillet 1966 (Etat le 1er octobre 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 95, al. 1, et 118, al. 2, let. b, de la Constitution2,3
@@ -77,21 +77,21 @@ RS 101
 Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
 1er mai 2013 (RO 2013 907; FF 2011 6479).
 4
-Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept.
-1995 (RO 1995 3711; FF 1993 I 757).
+Nouvelle teneur selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le
+1er sept. 1995 (RO 1995 3711; FF 1993 I 757).
 5
-Tous les tit. marginaux de la loi ont été transformés en titres selon le ch. I de la
-LF du 16 mars 2012, en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+Les tit. marginaux ont été transformés en tit. selon le ch. I de la LF du 16 mars 2012, en
+vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
 6
-Nouvelle teneur de la phrase selon le ch. I de la LF du 16 mars 2012, en vigueur depuis
-le 1er mai 2013 (RO 2013 907; FF 2011 6479).
+Nouvelle teneur de la phrase selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
+1er mai 2013 (RO 2013 907; FF 2011 6479).
 
 1
 
 916.40
 Art. 1a
 
-Agriculture
+Production agricole
 
 Buts de la lutte contre les épizooties
 
@@ -240,7 +240,7 @@ FF 2011 6479).
 
 916.40
 
-Agriculture
+Production agricole
 
 2 La
 
@@ -384,7 +384,7 @@ Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 
 
 916.40
 
-Agriculture
+Production agricole
 
 2 La Confédération peut:
 
@@ -454,8 +454,8 @@ teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 201
 Introduit par le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981
 (RO 1980 1776; FF 1980 I 477). Nouvelle teneur selon le ch. I de la LF du 16 mars 2012,
 en vigueur depuis le 1er mai 2013 (RO 2013 907; FF 2011 6479).
-Introduit par l’art. 59 ch. 2 de la loi du 9 oct. 1992 sur les denrées alimentaires, en vigueur
-depuis le 1er juil. 1995 (RO 1995 1469; FF 1989 I 849).
+Introduit par l’art. 59 ch. 2 de la LF du 9 oct. 1992 sur les denrées alimentaires, en
+vigueur depuis le 1er juil. 1995 (RO 1995 1469; FF 1989 I 849).
 Nouvelle teneur selon le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008
 (RO 2008 2269; FF 2006 6027).
 
@@ -523,7 +523,7 @@ Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1e
 
 916.40
 
-Agriculture
+Production agricole
 
 2 La Confédération tient un registre de toutes les exploitations détenant des animaux
 des espèces bovine, ovine, caprine et porcine, fondé sur les indications des cantons.
@@ -660,7 +660,7 @@ Nouvelle teneur selon le ch. I de la LF du 26 juin 1998, en vigueur depuis le 1e
 916.40
 Art. 2045
 
-Agriculture
+Production agricole
 
 Commerce du bétail
 
@@ -795,7 +795,7 @@ Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
 1er mai 2013 (RO 2013 907; FF 2011 6479).
 Abrogé par le ch. I de la LF du 16 mars 2012, avec effet au 1er mai 2013 (RO 2013 907;
 FF 2011 6479).
-Abrogé par le ch. II 9 de l’annexe à la loi du 15 déc. 2000 sur les produits thérapeutiques,
+Abrogé par le ch. II 9 de l’annexe à la LF du 15 déc. 2000 sur les produits thérapeutiques,
 avec effet au 1er janv. 2002 (RO 2001 2790; FF 1999 3151).
 Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
 1er mai 2013 (RO 2013 907; FF 2011 6479).
@@ -804,7 +804,7 @@ Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
 
 916.40
 
-Agriculture
+Production agricole
 
 3 Lorsqu’un contrôle des produits visés à l’al. 2 est prescrit, les frais sont à la charge
 
@@ -854,7 +854,7 @@ indemnités pour pertes d’animaux et couvrent tout ou partie des frais de la l
 
 12
 
-Nouvelle teneur selon le ch. II 9 de l’annexe à la loi du 15 déc. 2000 sur les produits
+Nouvelle teneur selon le ch. II 9 de l’annexe à la LF du 15 déc. 2000 sur les produits
 thérapeutiques, en vigueur depuis le 1er janv. 2002 (RO 2001 2790; FF 1999 3151).
 Abrogé par le ch. I de la LF du 26 juin 1998, avec effet au 1er juil. 1999 (RO 1999 1347;
 FF 1996 IV 1).
@@ -948,7 +948,7 @@ Introduit par le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 
 
 916.40
 
-Agriculture
+Production agricole
 
 conventions entre cantons sont réservées. En cas de contestation, le Conseil fédéral
 tranche en instance unique.
@@ -1085,7 +1085,7 @@ Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1e
 
 916.40
 
-Agriculture
+Production agricole
 
 Art. 39 et 4072
 Art. 4173
@@ -1218,12 +1218,12 @@ Abrogé par le ch. I de la LF du 20 juin 1980, avec effet au 1er janv. 1981 (RO 
 FF 1980 I 477).
 Nouvelle teneur selon le ch. I de la LF du 20 juin 1980, en vigueur depuis le
 1er janv. 1981 (RO 1980 1776; FF 1980 I 477).
-Nouvelle teneur selon le ch. 126 de l’annexe à la loi du 17 juin 2005 sur le TAF, en
+Nouvelle teneur selon le ch. 126 de l’annexe à la LF du 17 juin 2005 sur le TAF, en
 vigueur depuis le 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
 selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
 de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-Abrogé par le ch. 126 de l’annexe à la loi du 17 juin 2005 sur le TAF, avec effet au
+Abrogé par le ch. 126 de l’annexe à la LF du 17 juin 2005 sur le TAF, avec effet au
 1er janv. 2007 (RO 2006 2197; FF 2001 4000).
 Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
 1er mai 2013 (RO 2013 907; FF 2011 6479).
@@ -1233,7 +1233,7 @@ Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
 916.40
 c.
 
-Agriculture
+Production agricole
 
 une décision qui lui a été signifiée sous la menace de la peine prévue au présent article.
 
@@ -1336,21 +1336,21 @@ des douanes poursuit et juge les infractions s’il y a simultanément infractio
 du 18 mars 2005 sur les douanes ou à la loi du 12 juin 2009 sur la TVA.
 4 Si un acte constitue à la fois une infraction visée aux al. 1 à 3 et une infraction à la
 
-loi fédérale du 16 décembre 2005 sur la protection des animaux92, à la loi du
-18 mars 2005 sur les douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du
-9 octobre 1992 sur les denrées alimentaires93, à la loi du 20 juin 1986 sur la chasse94
-ou à la loi fédérale du 21 juin 1991 sur la pêche95 et qu’elles sont poursuivies par la
-même autorité, la peine prévue pour l’infraction la plus grave est appliquée; cette
-peine peut être augmentée de manière appropriée.
+loi fédérale du 16 mars 2012 sur les espèces protégées92, à la loi fédérale du
+16 décembre 2005 sur la protection des animaux93, à la loi du 18 mars 2005 sur les
+douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 9 octobre 1992 sur les
+denrées alimentaires94, à la loi du 20 juin 1986 sur la chasse95 ou à la loi fédérale du
+21 juin 1991 sur la pêche96, et qu’elles sont poursuivies par la même autorité, la
+peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être
+augmentée de manière appropriée.
 
 VII. Dispositions d’exécution, finales et transitoires
 Art. 53
 
 Compétence du Conseil fédéral
 
-1 Le Conseil fédéral édicte les dispositions d’exécution.96
-1bis Il réglemente la formation et la formation continue des personnes qui exercent
-des fonctions dans le cadre de l’exécution de la présente loi.97
+1 Le Conseil fédéral édicte les dispositions d’exécution.97
+
 88
 89
 90
@@ -1360,12 +1360,14 @@ des fonctions dans le cadre de l’exécution de la présente loi.97
 94
 95
 96
+97
 
 RS 311.0
-Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
-1er mai 2013 (RO 2013 907; FF 2011 6479).
+Nouvelle teneur selon l’annexe 2 à la LF du 16 mars 2012 sur les espèces protégées, en
+vigueur depuis le 1er oct. 2013 (RO 2013 3095; FF 2011 6439).
 RS 631.0
 RS 641.20
+RS 453; FF 2012 3227
 RS 455
 RS 817.0
 RS 922.0
@@ -1377,13 +1379,15 @@ Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
 
 916.40
 
-Agriculture
+Production agricole
 
+1bis Il réglemente la formation et la formation continue des personnes qui exercent
+des fonctions dans le cadre de l’exécution de la présente loi.98
 2 Le Conseil fédéral surveille l’exécution de la présente loi par les cantons.
 3 Il peut obliger les cantons à informer la Confédération des mesures d’exécution
 
-qu’ils ont prises et des résultats des contrôles et des examens qu’ils ont effectués.98
-Art. 53a99
+qu’ils ont prises et des résultats des contrôles et des examens qu’ils ont effectués.99
+Art. 53a100
 
 Reprise de dispositions et de normes internationales harmonisées
 
@@ -1398,7 +1402,7 @@ dispositions et à ces normes.
 
 tions et des normes déclarées applicables et décider de renoncer à une traduction
 dans les langues officielles.
-Art. 53b100
+Art. 53b101
 
 Collaboration internationale
 
@@ -1417,25 +1421,21 @@ Exécution
 
 fédéral, l’exécution est du ressort des cantons; la surveillance de l’importation, du
 transit et de l’exportation d’animaux et de produits animaux aux postes d’inspection
-frontaliers agréés est du ressort de la Confédération.101
-1bis Toute constatation d’une violation de la présente loi fait l’objet d’une dénonciation pénale par les autorités chargées de l’exécution.102
+frontaliers agréés est du ressort de la Confédération.102
 
-97
-
-Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013
-(RO 2013 907; FF 2011 6479).
 98
+
 Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013
 (RO 2013 907; FF 2011 6479).
 99
-Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008
+Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013
+(RO 2013 907; FF 2011 6479).
+100 Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008
 (RO 2008 2269; FF 2006 6027).
-100 Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013
+101 Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013
 (RO 2013 907; FF 2011 6479).
-101 Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
+102 Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le
 1er mai 2013 (RO 2013 907; FF 2011 6479).
-102 Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013
-(RO 2013 907; FF 2011 6479).
 
 20
 
@@ -1443,13 +1443,14 @@ Loi sur les épizooties
 
 916.40
 
+1bis Toute constatation d’une violation de la présente loi fait l’objet d’une dénonciation pénale par les autorités chargées de l’exécution.103
 1ter Dans les cas de peu de gravité, l’autorité chargée de l’exécution peut renoncer à
 
-une dénonciation pénale.103
+une dénonciation pénale.104
 2 Un canton ne peut prendre des mesures concernant le trafic avec d’autres cantons
 
-sans y avoir été autorisé par le Département fédéral de l’intérieur (DFI)104.
-Art. 54a105
+sans y avoir été autorisé par le Département fédéral de l’intérieur (DFI)105.
+Art. 54a106
 
 Système d’information central
 
@@ -1497,7 +1498,23 @@ e.
 
 les mesures organisationnelles et techniques nécessaires pour assurer la protection et la sécurité des données;
 
+103
+
+Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013
+(RO 2013 907; FF 2011 6479).
+104 Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013
+(RO 2013 907; FF 2011 6479).
+105 Nouvelle expression selon le ch. I 29 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de
+cette mod. dans tout le texte.
+106 Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008
+(RO 2008 2269; FF 2006 6027).
+
+21
+
+916.40
 f.
+
+Production agricole
 
 l’archivage.
 
@@ -1505,22 +1522,6 @@ l’archivage.
 
 cantons qui utilisent le système d’information pour leurs propres tâches
 d’exécution sont tenus de réglementer la protection des données pour leur domaine
-
-103
-
-Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013
-(RO 2013 907; FF 2011 6479).
-104 Nouvelle expression selon le ch. I 29 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655). Il a été tenu compte de
-cette mod. dans tout le texte.
-105 Introduit par le ch. I de la LF du 5 oct. 2007, en vigueur depuis le 1er juin 2008
-(RO 2008 2269; FF 2006 6027).
-
-21
-
-916.40
-
-Agriculture
-
 et de désigner un organe qui surveille le respect de cette réglementation. Ils peuvent
 octroyer les droits d’accès en ligne par un acte législatif formel.
 Art. 55
@@ -1542,9 +1543,9 @@ tions et vérifications opérées à la frontière douanière ou à l’intérie
 produits animaux à la frontière douanière ainsi que pour le contrôle des produits
 visés par l’art. 27, al. 3, est destiné à couvrir les dépenses résultant pour la Confédération de l’exécution des tâches que lui confie la présente loi.
 3 Les cantons perçoivent les taxes pour les contrôles de surveillance du cheptel
-suisse (art. 57, al. 3, let. c) ayant donné lieu à des contestations.106
+suisse (art. 57, al. 3, let. c) ayant donné lieu à des contestations.107
 
-Art. 57107
+Art. 57108
 
 Compétences de l’OVF
 
@@ -1557,46 +1558,40 @@ a.
 jusque-là l’objet d’une réglementation survient brusquement ou menace de
 s’étendre à la Suisse;
 
-b.108 prendre pour l’ensemble du territoire ou certaines régions des mesures temporaires au sens de l’art. 10, al. 1, ch. 4 et 6, lorsqu’une épizootie hautement
-contagieuse survient ou menace de s’étendre à la Suisse.109
+b.109 prendre pour l’ensemble du territoire ou certaines régions des mesures temporaires au sens de l’art. 10, al. 1, ch. 4 et 6, lorsqu’une épizootie hautement
+contagieuse survient ou menace de s’étendre à la Suisse.110
 3 L’OVF:
 
 a.
 
+107
+
 assume les tâches qui lui incombent dans le cadre de la collaboration internationale; il transmet notamment les informations nécessaires, assure
 l’entraide administrative et participe aux inspections officielles;
 
-b.110 encourage la prévention des épizooties; il peut en particulier mener des programmes de détection précoce et de surveillance des épizooties;
-106
-107
-108
-109
-110
+Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv.
+2004 (RO 2003 4237; FF 2002 4395).
+108 Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995
+(RO 1995 3711; FF 1993 I 757).
+109 Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai
+2013 (RO 2013 907; FF 2011 6479).
+110 Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv.
+2004 (RO 2003 4237; FF 2002 4395).
 
 22
-
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv.
-2004 (RO 2003 4237; FF 2002 4395).
-Nouvelle selon le ch. I de la LF du 18 juin 1993, en vigueur depuis le 1er sept. 1995
-(RO 1995 3711; FF 1993 I 757).
-Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai
-2013 (RO 2013 907; FF 2011 6479).
-Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv.
-2004 (RO 2003 4237; FF 2002 4395).
-Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai
-2013 (RO 2013 907; FF 2011 6479).
 
 Loi sur les épizooties
 
 916.40
 
-c.111 détermine chaque année, d’entente avec les cantons, les exploitations qui
+b.111 encourage la prévention des épizooties; il peut en particulier mener des programmes de détection précoce et de surveillance des épizooties;
+c.112 détermine chaque année, d’entente avec les cantons, les exploitations qui
 doivent être contrôlées par les cantons dans le cadre de la surveillance du
 cheptel suisse; il fixe les critères du contrôle et prescrit ce qui doit lui être
 communiqué.
 4 L’OVF peut confier l’exécution de programmes de détection précoce et de surveil-
 
-lance à des tiers. Il peut indemniser ceux-ci pour la réalisation de cette tâche.112
+lance à des tiers. Il peut indemniser ceux-ci pour la réalisation de cette tâche.113
 Art. 58
 
 Prescriptions militaires
@@ -1615,7 +1610,7 @@ faire par voie d’ordonnance.
 2 Si un canton n’a pas pris en temps utile les dispositions indispensables, le Conseil
 
 fédéral édictera provisoirement en lieu et place de ce canton les ordonnances nécessaires.
-Art. 59a113
+Art. 59a114
 
 Substitution
 
@@ -1625,7 +1620,7 @@ Substitution
 2 L’OVF arrête, s’il y a lieu, les mesures requises en lieu et place des organes
 
 d’exécution défaillants des cantons.
-Art. 59b114
+Art. 59b115
 
 Opposition
 
@@ -1634,22 +1629,28 @@ Opposition
 3 Le délai d’opposition est de 10 jours.
 
 111
+112
+113
+114
+115
 
+Nouvelle teneur selon le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai
+2013 (RO 2013 907; FF 2011 6479).
 Introduite par le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004
 (RO 2003 4237; FF 2002 4395).
-112 Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013
+Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013
 (RO 2013 907; FF 2011 6479).
-113 Introduit par le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981
+Introduit par le ch. I de la LF du 20 juin 1980, en vigueur depuis le 1er janv. 1981
 (RO 1980 1776; FF 1980 I 477).
-114 Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013
+Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013
 (RO 2013 907; FF 2011 6479).
 
 23
 
 916.40
-Art. 60115
+Art. 60116
 
-Agriculture
+Production agricole
 
 Communication
 
@@ -1661,12 +1662,12 @@ Entrée en vigueur. Abrogation des dispositions antérieures
 1 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 2 Sont abrogées à cette date toutes les dispositions contraires à cette loi, notamment
 
-la loi fédérale du 13 juin 1917 sur les mesures à prendre pour combattre les épizooties116 et la loi fédérale du 28 septembre 1962 sur la lutte contre la tuberculose
-bovine117.
+la loi fédérale du 13 juin 1917 sur les mesures à prendre pour combattre les épizooties117 et la loi fédérale du 28 septembre 1962 sur la lutte contre la tuberculose
+bovine118.
 3 Les dispositions abrogées restent applicables à tous les faits qui se sont produits
 
 durant leur validité.
-Art. 62118
+Art. 62119
 
 Dispositions transitoires relatives à la modification du 20 juin 2003
 
@@ -1690,18 +1691,18 @@ présentant des contrats et les factures établies par les entreprises d’élim
 5 La somme des contributions ne doit pas dépasser les recettes de la mise aux enchè-
 
 res des contingents tarifaires pour le bétail de boucherie et la viande au sens de l’art.
-48 de la loi du 29 avril 1998 sur l’agriculture119.
+48 de la loi du 29 avril 1998 sur l’agriculture120.
 6 L’Office fédéral de l’agriculture, l’OVF et l’Office fédéral de la santé publique
 
 établissent un plan de mesures qui permet le recyclage des déchets animaux.
 
-115
-
 116
+
 117
 118
-
 119
+
+120
 
 24
 
@@ -1718,66 +1719,31 @@ RS 910.1
 
 Loi sur les épizooties
 
-Art. 62a120
+Art. 62a121
 
 916.40
 
 Disposition de coordination
 
 Quel que soit l’ordre dans lequel la loi fédérale du 16 mars 2012 sur les espèces
-protégées (LCITES)121 ou la modification du 16 mars 2012 de la LFE entrent en
+protégées (LCITES)122 ou la modification du 16 mars 2012 de la LFE entrent en
 vigueur, à l’entrée en vigueur de la seconde de ces lois, ou à leur entrée en vigueur
 simultanée, l’art. 52 LFE est modifié comme suit:
-Art. 52
-
-Poursuite pénale
-
-1 La poursuite et le jugement des infractions sont du ressort des cantons.
-2 L’OVF poursuit et juge les infractions qui sont constatées lors de l’importation, du
-
-transit ou de l’exportation d’animaux ou de produits animaux aux postes d’inspection frontaliers agréés. S’il y a simultanément infraction à la loi du 18 mars 2005 sur
-les douanes122 ou à la loi du 12 juin 2009 sur la TVA123, l’Administration fédérale
-des douanes poursuit et juge les infractions.
-3 En cas d’importation, de transit ou d’exportation d’animaux ou de produits ani-
-
-maux en dehors des postes d’inspection frontaliers agréés, l’Administration fédérale
-des douanes poursuit et juge les infractions s’il y a simultanément infraction à la loi
-du 18 mars 2005 sur les douanes ou à la loi du 12 juin 2009 sur la TVA.
-4 Si un acte constitue à la fois une infraction visée aux al. 1 à 3 et une infraction à la
-
-loi fédérale du 16 mars 2012 sur les espèces protégées124, à la loi fédérale du
-16 décembre 2005 sur la protection des animaux125, à la loi du 18 mars 2005 sur les
-douanes, à la loi du 12 juin 2009 sur la TVA, à la loi du 9 octobre 1992 sur les
-denrées alimentaires126, à la loi du 20 juin 1986 sur la chasse127 ou à la loi fédérale
-du 21 juin 1991 sur la pêche128, et qu’elles sont poursuivies par la même autorité, la
-peine prévue pour l’infraction la plus grave est appliquée; cette peine peut être
-augmentée de manière appropriée.
+…123
 Date de l’entrée en vigueur:
-Art. 53, al. 1: 1er janvier 1967129
-Les autres dispositions: 1er janvier 1968130
+Art. 53, al. 1: 1er janvier 1967124
+Les autres dispositions: 1er janvier 1968125
 
-120
 121
 122
 123
 124
 125
-126
-127
-128
-129
-130
 
 Introduit par le ch. I de la LF du 16 mars 2012, en vigueur depuis le 1er mai 2013
 (RO 2013 907; FF 2011 6479).
 RS 453; FF 2012 3227
-RS 631.0
-RS 641.20
-RS 453; FF 2012 3227
-RS 455
-RS 817.0
-RS 922.0
-RS 923.0
+La mod. peut être consultée au RO 2013 907.
 ACF du 16 déc. 1966
 ACF du 15 déc. 1967
 
@@ -1787,4 +1753,4 @@ ACF du 15 déc. 1967
 
 26
 
-Agriculture
+Production agricole

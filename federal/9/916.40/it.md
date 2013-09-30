@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604"
 title: "Legge del 1<sup>o</sup> luglio 1966 sulle epizoozie (LFE)"
 short: "LFE"
 lang: "it"
-version: "2013-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20130501/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20130501-it-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1565_1621_1604/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1565_1621_1604-20131001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -15,7 +15,7 @@ Legge sulle epizoozie
 916.40
 
 (LFE)
-del 1° luglio 1966 (Stato 1° maggio 2013)
+del 1° luglio 1966 (Stato 1° ottobre 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 95 capoverso 1 e 118 capoverso 2 lettera b della Costituzione
@@ -68,7 +68,9 @@ la loro incidenza sul commercio nazionale o internazionale di animali e di
 prodotti animali.
 
 RU 1966 1604
+1
 RS 101
+2
 Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013
 (RU 2013 907; FF 2011 6259).
 3
@@ -80,14 +82,12 @@ Tutti i tit. marginali della L sono trasformati in rubriche giusta il n. I della
 5
 Nuovo testo del per. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013
 (RU 2013 907; FF 2011 6259).
-1
-2
 
 1
 
 916.40
 
-Agricoltura
+Produzione agricola
 
 Art. 1a
 
@@ -236,7 +236,7 @@ FF 2011 6259).
 
 916.40
 
-Agricoltura
+Produzione agricola
 
 3 La responsabilità degli organi e degli impiegati di queste organizzazioni è retta
 
@@ -391,7 +391,7 @@ FF 1993 I 609).
 916.40
 c.
 
-Agricoltura
+Produzione agricola
 
 dichiarare indenni le regioni in cui non è stata constatata alcuna epizoozia
 durante un lasso di tempo determinato.26
@@ -516,7 +516,7 @@ Nuovo testo giusta il n. I della LF del 26 giu. 1998, in vigore dal 1° lug. 199
 
 916.40
 
-Agricoltura
+Produzione agricola
 
 Art. 1535
 
@@ -659,7 +659,7 @@ Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 200
 
 916.40
 
-Agricoltura
+Produzione agricola
 
 3 Il Consiglio federale disciplina le condizioni per l’esercizio della professione di
 
@@ -796,7 +796,7 @@ in vigore dal 1° gen. 2002 (RU 2001 2790; FF 1999 2959).
 
 916.40
 
-Agricoltura
+Produzione agricola
 
 Art. 2853
 Art. 29
@@ -943,7 +943,7 @@ Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° set. 199
 
 916.40
 
-Agricoltura
+Produzione agricola
 
 2 I Cantoni possono pagare indennità per la perdita di animali, che, con l’autorizza-
 
@@ -1096,7 +1096,7 @@ Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 201
 916.40
 e.
 
-Agricoltura
+Produzione agricola
 
 può prescrivere determinati metodi di esame per la diagnosi di epizoozie;
 
@@ -1242,7 +1242,7 @@ FF 1975 II 105).
 
 916.40
 
-Agricoltura
+Produzione agricola
 
 combenze d’affari o di servizio per terze persone, le disposizioni penali si applicano
 alle persone fisiche che l’hanno commessa.
@@ -1301,8 +1301,8 @@ delle dogane.
 Nuova espr. giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013
 (RU 2013 907; FF 2011 6259). Di detta mod. é tenuto conto in tutto il presente testo.
 RS 311.0
-Nuovo testo giusta il n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013
-(RU 2013 907; FF 2011 6259).
+Nuovo testo giusta l’all. 2 alla LF del 16 mar. 2012 sulla circolazione delle specie di
+fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3095; FF 2011 6219).
 RS 631.0
 RS 641.20
 
@@ -1311,27 +1311,29 @@ Legge sulle epizoozie
 916.40
 
 4 Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1,
-2 o 3 e un’infrazione alla legge federale del 16 dicembre 200590 sulla protezione
-degli animali, alla legge del 18 marzo 2005 sulle dogane, alla legge del 12 giugno
-2009 sull’IVA, alla legge del 9 ottobre 199291 sulle derrate alimentari, alla legge del
-20 giugno 198692 sulla caccia o alla legge federale del 21 giugno 199193 sulla pesca,
-perseguibile dalla stessa autorità federale, è applicata la pena comminata per l’infrazione più grave; tale pena può essere adeguatamente aumentata.
+2 o 3 e un’infrazione alla legge federale del 16 marzo 201290 sulla circolazione delle
+specie di fauna e di flora protette, alla legge federale del 16 dicembre 200591 sulla
+protezione degli animali, alla legge del 18 marzo 2005 sulle dogane, alla legge del
+12 giugno 2009 sull’IVA, alla legge del 9 ottobre 199292 sulle derrate alimentari,
+alla legge del 20 giugno 198693 sulla caccia o alla legge federale del 21 giugno
+199194 sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena
+comminata per l’infrazione più grave; tale pena può essere adeguatamente aumentata.
 
 VII. Disposizioni esecutive, finali e transitorie
 Art. 53
 
 Competenze del Consiglio federale
 
-1 Il Consiglio federale emana le disposizioni esecutive della presente legge.94
+1 Il Consiglio federale emana le disposizioni esecutive della presente legge.95
 1bis Il Consiglio federale disciplina la formazione e il perfezionamento delle persone
-che svolgono funzioni nell’ambito dell’esecuzione della presente legge.95
+che svolgono funzioni nell’ambito dell’esecuzione della presente legge.96
 2 Il Consiglio federale vigila sull’esecuzione della presente legge da parte dei Canto-
 
 ni.
 3 Il Consiglio federale può obbligare i Cantoni a informare la Confederazione sulle
 
-misure esecutive adottate e sui risultati dei controlli e degli esami effettuati.96
-Art. 53a97
+misure esecutive adottate e sui risultati dei controlli e degli esami effettuati.97
+Art. 53a98
 
 Recepimento di prescrizioni e di norme internazionali armonizzate
 
@@ -1347,7 +1349,6 @@ e norme dichiarate applicabili.
 
 particolare delle prescrizioni e norme dichiarate applicabili e decidere di rinunciare
 alla traduzione nelle lingue ufficiali.
-
 90
 91
 92
@@ -1356,7 +1357,9 @@ alla traduzione nelle lingue ufficiali.
 95
 96
 97
+98
 
+RS 453
 RS 455
 RS 817.0
 RS 922.0
@@ -1373,9 +1376,9 @@ FF 2006 5015).
 19
 
 916.40
-Art. 53b98
+Art. 53b99
 
-Agricoltura
+Produzione agricola
 
 Collaborazione internazionale
 
@@ -1394,16 +1397,16 @@ Esecuzione
 
 prescrizioni del Consiglio federale non prevedano deroghe; per quanto concerne
 l’importazione, il transito e l’esportazione di animali e di prodotti animali presso i
-posti d’ispezione frontalieri riconosciuti, essa spetta alla Confederazione.99
+posti d’ispezione frontalieri riconosciuti, essa spetta alla Confederazione.100
 1bis Se sono accertate violazioni delle prescrizioni della presente legge, le autorità
-competenti per l’esecuzione sporgono denuncia penale.100
+competenti per l’esecuzione sporgono denuncia penale.101
 1ter Nei casi poco gravi, l’autorità competente per l’esecuzione può rinunciare a spor-
 
-gere denuncia penale.101
+gere denuncia penale.102
 2 Nessun Cantone può prendere provvedimenti riguardanti il traffico con altri Can-
 
-toni senza il consenso del Dipartimento federale dell’interno (DFI)102.
-Art. 54a103
+toni senza il consenso del Dipartimento federale dell’interno (DFI)103.
+Art. 54a104
 
 Sistema informatico centrale
 
@@ -1421,13 +1424,13 @@ della personalità e profili aziendali.
 
 di richiamo (accesso in linea) alle autorità d’esecuzione nell’adempimento dei loro
 compiti legali.
-98
 99
 100
 101
 102
-
 103
+
+104
 
 20
 
@@ -1511,9 +1514,9 @@ destinate a coprire le spese cagionate alla Confederazione dall’applicazione d
 presente legge.
 3 I Cantoni riscuotono tasse per i controlli ai fini della sorveglianza dell’effettivo del
 
-bestiame svizzero (art. 57 cpv. 3 lett. c), i quali abbiano dato adito a contestazioni.104
+bestiame svizzero (art. 57 cpv. 3 lett. c), i quali abbiano dato adito a contestazioni.105
 
-104
+105
 
 Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 2004
 (RU 2003 4237; FF 2003 3930).
@@ -1522,9 +1525,9 @@ Nuovo testo giusta il n. I della LF del 20 giu. 2003, in vigore dal 1° gen. 200
 
 916.40
 
-Agricoltura
+Produzione agricola
 
-Art. 57105
+Art. 57106
 
 Competenze dell’UFV
 
@@ -1537,7 +1540,7 @@ emanare prescrizioni di durata limitata nel caso in cui dovesse bruscamente
 manifestarsi o minacciasse di estendersi alla Svizzera un’epizoozia che, fino
 a quel momento, non era oggetto di un disciplinamento;
 
-b.106 ordinare provvedimenti temporanei secondo l’articolo 10 capoverso 1 numeri 4 e 6, a livello nazionale o per determinate regioni, se un’epizoozia fortemente contagiosa si manifesta o minaccia di estendersi alla Svizzera.107
+b.107 ordinare provvedimenti temporanei secondo l’articolo 10 capoverso 1 numeri 4 e 6, a livello nazionale o per determinate regioni, se un’epizoozia fortemente contagiosa si manifesta o minaccia di estendersi alla Svizzera.108
 3 L’UFV:
 
 a.
@@ -1545,14 +1548,14 @@ a.
 assume i compiti che gli incombono nel quadro della collaborazione internazionale; segnatamente si occupa di trasmettere le informazioni necessarie,
 assicura l’assistenza amministrativa e partecipa alle ispezioni ufficiali;
 
-b.108 promuove la prevenzione delle epizoozie; può in particolare attuare programmi di riconoscimento precoce e di sorveglianza delle epizoozie;
-c.109 designa ogni anno, d’intesa con i Cantoni, le aziende che devono essere da
+b.109 promuove la prevenzione delle epizoozie; può in particolare attuare programmi di riconoscimento precoce e di sorveglianza delle epizoozie;
+c.110 designa ogni anno, d’intesa con i Cantoni, le aziende che devono essere da
 questi controllate nell’ambito della sorveglianza dell’effettivo del bestiame
 svizzero; fissa i criteri del controllo e prescrive quali informazioni devono
 essergli trasmesse.
 4 L’UFV può affidare l’attuazione di programmi di riconoscimento precoce e di sor-
 
-veglianza a terzi. Può versar loro indennità per l’adempimento di tale compito.110
+veglianza a terzi. Può versar loro indennità per l’adempimento di tale compito.111
 Art. 58
 
 Prescrizioni militari
@@ -1567,12 +1570,12 @@ Emanazione di prescrizioni cantonali
 
 cantonali, i Cantoni sono tenuti a emanarle e possono provvedervi per via di ordinanza.
 
-105
 106
 107
 108
 109
 110
+111
 
 22
 
@@ -1596,7 +1599,7 @@ Legge sulle epizoozie
 2 Se un Cantone non emana per tempo le disposizioni necessarie, esse saranno
 
 provvisoriamente emanate, in sua vece, dal Consiglio federale.
-Art. 59a111
+Art. 59a112
 
 Sostituzione
 
@@ -1607,7 +1610,7 @@ contro le epizoozie.
 2 L’UFV dispone, in luogo degli organi esecutivi cantonali che non vi hanno provvi-
 
 sto, le misure necessarie nel singolo caso.
-Art. 59b112
+Art. 59b113
 
 Opposizione
 
@@ -1617,7 +1620,7 @@ Opposizione
 domanda.
 3 Il termine di opposizione è di dieci giorni.
 
-Art. 60113
+Art. 60114
 
 Comunicazione
 
@@ -1629,19 +1632,19 @@ Entrata in vigore, abrogazione del diritto precedente
 1 Il Consiglio federale stabilisce l’entrata in vigore della presente legge.
 2 Alla stessa data sono abrogate tutte le prescrizioni contrarie a essa, segnatamente la
 
-legge federale del 13 giugno 1917114 sulle misure per combattere le epizoozie e la
-legge federale del 28 settembre 1962115 concernente la lotta contro la tubercolosi dei
+legge federale del 13 giugno 1917115 sulle misure per combattere le epizoozie e la
+legge federale del 28 settembre 1962116 concernente la lotta contro la tubercolosi dei
 bovini.
 3 Le disposizioni abrogate rimangono applicabili ai fatti avvenuti durante la loro
 
 validità.
 
-111
 112
 113
-
 114
+
 115
+116
 
 Introdotto dal n. I della LF del 20 giu. 1980, in vigore dal 1° gen. 1981 (RU 1980 1776;
 FF 1980 I 469).
@@ -1657,9 +1660,9 @@ di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1°
 23
 
 916.40
-Art. 62116
+Art. 62117
 
-Agricoltura
+Produzione agricola
 
 Disposizioni transitorie della modifica del 20 giugno 2003
 
@@ -1681,37 +1684,31 @@ site aziende riconosciute. Il macello deve attestarlo sulla scorta di contratti 
 5 La somma dei contributi non deve eccedere le entrate provenienti dalla vendita
 
 all’asta dei contingenti doganali per il bestiame da macello e per la carne ai sensi
-dell’articolo 48 della legge del 29 aprile 1998117 sull’agricoltura.
+dell’articolo 48 della legge del 29 aprile 1998118 sull’agricoltura.
 6 L’Ufficio federale dell’agricoltura, l’UFV e l’Ufficio federale della sanità pubblica
 
 elaborano un piano di misure che consenta il riutilizzo degli scarti di origine animale.
-Art. 62a118
+Art. 62a119
 
 Disposizione di coordinamento
 
 Indipendentemente dal fatto che entri prima in vigore la legge federale del 16 marzo
-2012119 sulla circolazione delle specie di fauna e di flora protette (LF-CITES) o la
+2012120 sulla circolazione delle specie di fauna e di flora protette (LF-CITES) o la
 modifica del 16 marzo 2012 della LFE, alla seconda di queste entrate in vigore o in
 caso di entrata in vigore simultanea delle due leggi, l’articolo 52 LFE sarà modificato come segue:
-Art. 52
-
-Perseguimento penale
-
-1 Il perseguimento e il giudizio dei reati spettano ai Cantoni.
-2 L’UFV persegue e giudica le infrazioni commesse all’atto dell’importazione, del
-
-transito e dell’esportazione di animali e di prodotti animali accertate presso i posti
-d’ispezione frontalieri riconosciuti. Se vi è simultaneamente un’infrazione alla legge
-del 18 marzo 2005120 sulle dogane o alla legge del 12 giugno 2009121 sull’IVA, le
-infrazioni sono perseguite e giudicate dall’Amministrazione federale delle dogane.
-
-116
+...121
+Data dell’entrata in vigore:
+art. 53 cpv. 1: 1° gennaio 1967122
+le altre disposizioni: 1° gennaio 1968123
 
 117
+
 118
 119
 120
 121
+122
+123
 
 24
 
@@ -1722,50 +1719,6 @@ RS 910.1
 Introdotto dal n. I della LF del 16 mar. 2012, in vigore dal 1° mag. 2013 (RU 2013 907;
 FF 2011 6259).
 RS 453
-RS 631.0
-RS 641.20
-
-Legge sulle epizoozie
-
-916.40
-
-3 Se in caso di importazione, transito ed esportazione di animali e di prodotti animali
-
-al di fuori dei posti d’ispezione frontalieri riconosciuti vi è simultaneamente un’infrazione alla legge del 18 marzo 2005 sulle dogane o alla legge del 12 giugno 2009
-sull’IVA, le infrazioni sono perseguite e giudicate dall’Amministrazione federale
-delle dogane.
-4 Se un’infrazione costituisce simultaneamente un’infrazione secondo il capoverso 1,
-2 o 3 e un’infrazione alla legge federale del 16 marzo 2012122 sulla circolazione
-delle specie di fauna e di flora protette, alla legge federale del 16 dicembre 2005123
-sulla protezione degli animali, alla legge del 18 marzo 2005 sulle dogane, alla legge
-del 12 giugno 2009 sull’IVA, alla legge del 9 ottobre 1992124 sulle derrate alimentari, alla legge del 20 giugno 1986125 sulla caccia o alla legge federale del 21 giugno
-1991126 sulla pesca, perseguibile dalla stessa autorità federale, è applicata la pena
-comminata per l’infrazione più grave; tale pena può essere adeguatamente aumentata.
-
-Data dell’entrata in vigore:
-art. 53 cpv. 1: 1° gennaio 1967127
-le altre disposizioni: 1° gennaio 1968128
-
-122
-123
-124
-125
-126
-127
-128
-
-RS 453
-RS 455
-RS 817.0
-RS 922.0
-RS 923.0
+La mod. può essere consultata alla RU 2013 907.
 Art. 1 cpv. 2 DCF del 16 dic. 1966.
 Art. 1 DCF del 15 dic. 1967 (RU 1967 2092).
-
-25
-
-916.40
-
-26
-
-Agricoltura
