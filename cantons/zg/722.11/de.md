@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "722.11"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/722.11/versions/851/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/722.11/versions/1235/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19921"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die Gebäudeversicherung
 
-Vom 20. Dezember 1979 (Stand 1. Januar 2012)
+Vom 20. Dezember 1979 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -365,7 +365,7 @@ beschliesst:
 
 ###### § 49 Widerhandlungen
 
-<sup>1</sup> Widerhandlungen gegen die Vorschriften dieses Gesetzes und die gestützt darauf erlassenen Ausführungsvorschriften werden gemäss Art. 292 des Strafgesetzbuches[^7] sowie § 8 des Polizeistrafgesetzes[^8] geahndet.
+<sup>1</sup> Widerhandlungen gegen die Vorschriften dieses Gesetzes und die gestützt darauf erlassenen Ausführungsvorschriften werden gemäss Art. 292 des Strafgesetzbuches[^7] sowie gemäss Übertretungsstrafgesetz[^8] bestraft. \*
 
 # 15. Schlussbestimmungen
 
@@ -398,6 +398,7 @@ GS 21, 369
 | 29.08.2006 | 01.01.2007 | § 43 Abs. 4 | geändert | GS 28, 779 |
 | 31.08.2006 | 01.01.2007 | § 2<sup>bis</sup> | eingefügt | GS 28, 819 |
 | 27.10.2011 | 01.01.2012 | § 16 Abs. 1 | geändert | GS 31, 377 |
+| 23.05.2013 | 01.10.2013 | § 49 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -410,6 +411,7 @@ GS 21, 369
 | § 16 Abs. 1 | 27.10.2011 | 01.01.2012 | geändert | GS 31, 377 |
 | § 20 Abs. 1 | 27.11.1997 | 01.01.1998 | geändert | GS 26, 3 |
 | § 43 Abs. 4 | 29.08.2006 | 01.01.2007 | geändert | GS 28, 779 |
+| § 49 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
 [^1]: BGS 111.1
 [^2]: BGS 211.1
@@ -418,7 +420,7 @@ GS 21, 369
 [^5]: Aufgehoben. Es gilt G über den Feuerschutz vom 15. Dez. 1994 (BGS 722.21).
 [^6]: BGS 162.1
 [^7]: SR 311.0
-[^8]: BGS 311.1
+[^8]: BGS 312.1
 [^9]: GS 12, 179
 [^10]: GS 13, 239
 [^11]: GS 15, 35
