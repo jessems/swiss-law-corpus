@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "512.2"
 title: "Gesetz über die Organisation der Polizei"
 lang: "de"
-version: "2011-12-10"
-source: "https://www.lexfind.ch/tolv/115354/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/115357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21138"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 über die Organisation der Polizei
 (Polizei-Organisationsgesetz)
-Vom 30. November 2006 (Stand 10. Dezember 2011)
+Vom 30. November 2006 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -190,8 +190,9 @@ Durchführung der Massnahme nach Zuger Recht.
 § 15
 Kantonsüberschreitender Polizeieinsatz
 1
-Soweit die Möglichkeiten gemäss Konkordat über die polizeiliche
-Zusammenarbeit in der Zentralschweiz ausgeschöpft sind, kann der Regierungsrat auch andere Kantone oder den Bund um den Einsatz von Polizeikräften im Kanton Zug ersuchen.
+Soweit die Möglichkeiten gemäss Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz ausgeschöpft sind, kann der Regierungsrat
+auch andere Kantone oder den Bund um den Einsatz von Polizeikräften im
+Kanton Zug ersuchen.
 2
 Der Regierungsrat kann auf Gesuch hin den Einsatz von Zuger Polizeikräften in Kantonen anordnen, die nicht dem Konkordat über die polizeiliche Zusammenarbeit in der Zentralschweiz angehören.
 3
@@ -230,10 +231,8 @@ Sicherheitsassistenten Verwaltungsvereinbarungen abschliessen.
 2
 Der Gemeinderat schliesst mit der Polizei Verwaltungsvereinbarungen ab
 über den Beizug von
-a) Sicherheitsassistentinnen und Sicherheitsassistenten für den Vollzug
-des Ordnungsbussengesetzes des Bundes und der dazugehörenden
-Ordnungsbussenverordnung im Bereich des ruhenden Verkehrs sowie
-für die Durchführung polizeilicher Massnahmen;
+a) * Sicherheitsassistentinnen und -assistenten für den Vollzug des Ordnungsbussengesetzes des Bundes1) und der dazugehörenden Ordnungsbussenverordnung2) im Bereich des ruhenden Verkehrs, für den
+Vollzug des Übertretungsstrafgesetzes3), soweit Widerhandlungen gegen Strafbestimmungen in allgemeinverbindlichen Gemeindereglementen mit Ordnungsbusse geahndet werden, sowie für die Durchführung polizeilicher Massnahmen.
 b) Mitarbeitenden des Verkehrskontrolldienstes für den Vollzug des Ordnungsbussengesetzes des Bundes und der dazugehörenden Ordnungsbussenverordnung im Bereich des ruhenden Verkehrs.
 3
 Der Einsatz des Verkehrskontrolldienstes und der Sicherheitsassistentinnen und Sicherheitsassistenten in den Gemeinden erfolgt gemäss den in den
@@ -254,8 +253,15 @@ Gemeinderat im gegenseitigen Einvernehmen aufgehoben oder neu eröffnet
 werden.
 3
 Der Betrieb der Polizeidienststellen ist Sache der Polizei.
+1)
+2)
+3)
 
 6
+
+SR 741.03
+SR 741.031
+BGS 312.1
 
 512.2
 6. Private Sicherheitseinrichtungen, Anlässe
@@ -450,6 +456,7 @@ Beschluss
 29.09.2011
 29.09.2011
 29.09.2011
+23.05.2013
 
 Inkrafttreten
 01.01.2008
@@ -472,6 +479,7 @@ Inkrafttreten
 10.12.2011
 10.12.2011
 10.12.2011
+01.10.2013
 
 Element
 Erlass
@@ -494,6 +502,7 @@ Erlass
 § 25 Abs. 5
 § 25 Abs. 6
 § 26a
+§ 17 Abs. 2, a)
 
 Änderung
 Erstfassung
@@ -516,6 +525,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 29, 33
@@ -538,6 +548,7 @@ GS 31, 335
 GS 31, 335
 GS 31, 335
 GS 31, 335
+GS 2013/052
 
 11
 
@@ -546,6 +557,7 @@ GS 31, 335
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 17 Abs. 2, a)
 § 18a
 § 25 Abs. 2
 § 25 Abs. 2, a)
@@ -570,6 +582,7 @@ Erlass
 
 Beschluss
 30.11.2006
+23.05.2013
 29.09.2011
 29.09.2011
 29.09.2011
@@ -592,6 +605,7 @@ Beschluss
 
 Inkrafttreten
 01.01.2008
+01.10.2013
 10.12.2011
 10.12.2011
 10.12.2011
@@ -614,6 +628,7 @@ Inkrafttreten
 
 Änderung
 Erstfassung
+geändert
 eingefügt
 geändert
 geändert
@@ -636,6 +651,7 @@ eingefügt
 
 GS Fundstelle
 GS 29, 33
+GS 2013/052
 GS 31, 335
 GS 31, 335
 GS 31, 335
