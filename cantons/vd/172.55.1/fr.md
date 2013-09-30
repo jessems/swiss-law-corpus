@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "172.55.1"
 title: "RÈGLEMENT fixant les émoluments en matière administrative"
 lang: "fr"
-version: "2011-04-01"
-source: "https://www.lexfind.ch/tolv/103728/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/103732/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19961"
 format: "pdf"
 ---
 
-Adopté le 08.01.2001, entrée en vigueur le 01.01.2001 - Etat au 01.04.2011 (en vigueur)
+Adopté le 08.01.2001, entrée en vigueur le 01.01.2001 - Etat au 01.10.2013 (en vigueur)
 
 RÈGLEMENT
 fixant les émoluments en matière administrative
@@ -33,13 +33,12 @@ R. émoluments en matière administrative
 
 Département de la sécurité et de l'environnement
 
-Art. 1 5, 8, 13, 16, 24
+Art. 1 5, 8, 13, 16, 24, 31
 1
 
 Le Département de la sécurité et de l'environnement perçoit les émoluments suivants :
 1. Duplicata d'un livret de service
-Fr. 50.à Fr. 100.1a Deuxième sommation ensuite de non-paiement
-Fr. 50.de la taxe d'exemption de l'obligation de servir
+Fr. 50.à Fr. 100.1a ...
 2. Permis d'achat de matières explosibles
 a) jusqu'à 25 kg
 Fr. 10.à Fr. 80.b) plus de 25 kg:
@@ -89,12 +88,13 @@ Fr. 100.- à Fr. 200.autorisation d'approbation du matériel
 Fr. 50.à Fr. 100.14c. Emolument annuel calculé sur la base de l'état Fr. 10.à Fr. 30.au 31 décembre de l'année précédente, par
 mais au moinsFr. 500.agent autorisé par le canton de Vaud
 14d. Emoluments applicables en matière d'alarmes:
+a) plan d'intervention (selon importance) Fr. 1000.- à Fr. 3000.-
 
 172.55.1
 
 Administration : procédure et émoluments
 
-a) plan d'intervention (selon importance) Fr. 1000.b) mise à jour d'un plan d'intervention
+b) mise à jour d'un plan d'intervention
 Fr. 500.c) décision de mise hors service d'un
 Fr. 300.dispositif d'alarmes
 14e. Emolument pour décision administrative
@@ -122,7 +122,7 @@ Fr. 20.2. Installations à bois et à charbon d'une
 Fr. 110.puissance supérieure à 70 kW, installations
 à mazout moyen ou lourd
 
-à Fr. 3000.à Fr. 2000.à Fr. 500.-
+à Fr. 2000.à Fr. 500.-
 
 17. a) examen des plans d'enquête, contrôle des
 installations existantes et nouvelles
@@ -189,11 +189,12 @@ par jour
 à Fr. 30.à Fr. 40.Fr. 40.Fr. 45.Fr. 15.Fr. 15.Fr. 135.-
 
 1/2 journée
+1/4 journée
 
-Fr. 80.-
+Fr. 80.Fr. 45.-
 
 172.55.1
-1/4 journée Fr. 45.22. Commerce des toxiques
+22. Commerce des toxiques
 1. Délivrance d'un permis d'utilisation des
 Fr. 50.à Fr. 100.produits de conservation du bois
 2. Délivrance d'un permis d'utilisation de
@@ -260,9 +261,9 @@ Fr. 1000.- maximum
 Fr. 30 000.-)
 31. Analyses effectuées par le laboratoire du
 Selon tarif du laboratoire
-Service des eaux, sols et assainissement
+Service des eaux, sols et assainissementC
 cantonal
-32. Autorisation de construire, d'aménager ou de Fr. 180.- à Fr. 1780.-
+32. Autorisation de construire, d'aménager ou de Fr. 180.- à Fr. 1780.transformer des locaux (ateliers, théâtres,
 
 R. émoluments en matière administrative
 
@@ -279,7 +280,6 @@ Administration : procédure et émoluments
 39.
 40.
 
-transformer des locaux (ateliers, théâtres,
 grandes salles, entrepôts, grands magasins,
 centres d'achats, dépôts de carburants, etc.)
 Autorisation d'installer des chaudières et des Fr. 90.récipients sous pression
@@ -990,7 +990,7 @@ Art. 18
 Les départements sont chargés de l'exécution du présent règlement qui entre en vigueur le 1er janvier 2001.
 
 en vigueur
-Etat au 01.04.2011
+Etat au 01.10.2013
 
 Tableau des modifications ( RE-Adm )
 
@@ -1893,6 +1893,7 @@ lien vers article
 Comm. A : Concordat du 18.10.1996 sur les entreprises de sécurité (RSV 935.91)
 Comm. B : Règlement du 23.03.1995 ﬁxant les frais dus pour certaines interventions de la police
 cantonale (RSV 133.12.1)
+Comm. C : Actuellement Direction générale de l'environnement
 
 Art. 2
 
@@ -1930,10 +1931,10 @@ en cas d’insolvabilité (RS 837.0) a été abrogé par la loi fédérale du 06
 générale du droit des assurances sociales (RS 830.1)
 Comm. D : Loi du 04.03.1985 concernant la démolition, la transformation et la rénovation de maisons
 d'habitation, ainsi que l'utilisation de logements à d'autres fins que l'habitation (RSV 840.15)
+
 Comm. E : Règlement du 06.05.1988 appliquant la loi du 04.03.1985 concernant la démolition, la
 transformation et la rénovation de maisons d'habitation ainsi que l'utilisation de logements à
 d'autres fins que l'habitation (RSV 840.15.1)
-
 Comm. F : Loi du 11.12.1989 concernant l'aliénation d'appartements loués (RSV 840.13)
 
 Art. 7
