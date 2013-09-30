@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Ordinanza del 18 aprile 2007 concernente l'importazione di animali da compagnia (OIAC)"
 short: "OIAC"
 lang: "it"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20130701/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20130701-it-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20131001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordinanza
 concernente l’importazione di animali da compagnia
 (OIAC)
-del 18 aprile 2007 (Stato 1° luglio 2013)
+del 18 aprile 2007 (Stato 1° ottobre 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 25 capoverso 1 della legge del 1° luglio 19661 sulle epizoozie,
@@ -81,7 +81,7 @@ Nuova espr. giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 
 916.443.14
 
-Agricoltura
+Produzione agricola
 
 3 Salvo diversa disposizione della presente ordinanza, l’ordinanza del 27 giugno
 
@@ -91,7 +91,8 @@ transito e l’esportazione di animali e prodotti animali e l’ordinanza del 18
 Paesi terzi sono applicabili.
 4 Sono fatte salve le disposizioni dell’ordinanza del 23 aprile 20088 sulla protezione
 
-degli animali e dell’ordinanza del 18 aprile 20079 sulla conservazione delle specie.10
+degli animali e dell’ordinanza del 4 settembre 20139 sulla circolazione delle specie
+di fauna e di flora protette.10
 Art. 3
 
 Definizioni
@@ -139,9 +140,9 @@ RS 916.401
 RS 916.443.10
 RS 916.443.12
 RS 455.1
-RS 453
-Nuovo testo giusta il n. II 3 dell’all. 6 dell’O del 23 apr. 2008 sulla protezione degli
-animali, in vigore dal 1° set. 2008 (RU 2008 2985).
+RS 453.0
+Nuovo testo giusta il n. II 3 dell’all. all’O del 4 set. 2013 sulla circolazione delle specie di
+fauna e di flora protette, in vigore dal 1° ott. 2013 (RU 2013 3111).
 RS 916.443.10
 Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 (RU 2012 2865).
@@ -226,7 +227,7 @@ Il testo di tali norme può essere ottenuto presso l’Associazione svizzera di 
 
 916.443.14
 
-Agricoltura
+Produzione agricola
 
 che rinviano a essa devono essere sostituiti dai dati concernenti il Paese in questione.19
 2 Le annotazioni nel passaporto per animali da compagnia possono essere effettuate
@@ -384,7 +385,7 @@ RS 916.401
 
 916.443.14
 
-Agricoltura
+Produzione agricola
 
 2 Gli animali devono essere stati sottoposti a vaccinazione antirabbica in corso di
 
@@ -521,7 +522,7 @@ Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 
 916.443.14
 
-Agricoltura
+Produzione agricola
 
 Sezione 4:
 Importazione di animali da compagnia destinati a Stati membri
@@ -620,7 +621,7 @@ Nuovo testo giusta il n. I dell’O del 9 mag. 2012, in vigore dal 1° giu. 2012
 
 916.443.14
 
-Agricoltura
+Produzione agricola
 
 Allegato 140
 (art. 1 cpv. 2)
@@ -706,7 +707,7 @@ Wallis e Futuna
 
 916.443.14
 
-Agricoltura
+Produzione agricola
 
 Allegato 242
 (art. 3 cpv. 2)
@@ -848,7 +849,7 @@ cani da Echinococcus multilocularis, versione della GU L 296 del 15.11.2011, pag
 
 916.443.14
 
-Agricoltura
+Produzione agricola
 
 Allegato 451
 (art. 12 cpv. 1bis lett. c)

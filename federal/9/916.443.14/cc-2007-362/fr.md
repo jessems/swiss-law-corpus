@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/362"
 title: "Ordonnance du 18 avril 2007 concernant l'importation d'animaux de compagnie (OIAC)"
 short: "OIAC"
 lang: "fr"
-version: "2013-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20130701/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20130701-fr-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/362/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-362-20131001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Ordonnance
 concernant l’importation d’animaux de compagnie
 (OIAC)
-du 18 avril 2007 (Etat le 1er juillet 2013)
+du 18 avril 2007 (Etat le 1er octobre 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 25, al. 1, de la loi du 1er juillet 1966 sur les épizooties1,
@@ -84,7 +84,7 @@ Nouvelle expression selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le
 
 916.443.14
 
-Agriculture
+Production agricole
 
 3 Sauf disposition contraire de la présente ordonnance, l’ordonnance du 27 juin 1995
 
@@ -93,7 +93,8 @@ et l’exportation d’animaux et de produits animaux6 et l’ordonnance du 18 a
 concernant l’importation et le transit d’animaux par voie aérienne en provenance de
 pays tiers7 sont applicables.
 4 Les dispositions de l’ordonnance du 23 avril 2008 sur la protection des animaux8 et
-de l’ordonnance du 18 avril 2007 sur la conservation des espèces9 sont réservées.10
+de l’ordonnance du 4 septembre 2013 sur la circulation des espèces de faune et de
+flore protégées9 demeurent réservées.10
 
 Art. 3
 
@@ -146,9 +147,9 @@ RS 916.401
 RS 916.443.10
 RS 916.443.12
 RS 455.1
-RS 453
-Nouvelle teneur selon le ch. II 3 de l’annexe 6 à l’O du 23 avril 2008 sur la protection des
-animaux, en vigueur depuis le 1er sept. 2008 (RO 2008 2985).
+RS 453.0
+Nouvelle teneur selon le ch. II 3 de l’annexe à l’O du 4 sept. 2013 sur la circulation des
+espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
 RS 916.443.10
 Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er juin 2012
 (RO 2012 2865).
@@ -238,7 +239,7 @@ normalisation, Bürglistrasse 29, 8400 Winterthour (www.snv.ch).
 
 916.443.14
 
-Agriculture
+Production agricole
 
 aux exigences définies à l’annexe 3, ch. 1. Dans les passeports établis par les Etats et
 les territoires qui ne sont pas membres de UE, l’emblème de l’UE et les indications
@@ -389,7 +390,7 @@ RS 916.401
 916.443.14
 Art. 14
 
-Agriculture
+Production agricole
 
 Chiens, chats et furets provenant d’Etats membres de l’UE ou
 d’autres Etats européens qui utilisent le passeport pour animal de
@@ -530,7 +531,7 @@ Nouvelle teneur selon le ch. I de l’O du 27 août 2008, en vigueur depuis le 1
 
 Section 3
 
-Agriculture
+Production agricole
 
 Autres animaux de compagnie
 
@@ -649,7 +650,7 @@ Nouvelle teneur selon le ch. I de l’O du 9 mai 2012, en vigueur depuis le 1er 
 
 916.443.14
 
-Agriculture
+Production agricole
 
 Annexe 141
 (art. 1, al. 2)
@@ -738,7 +739,7 @@ Vanuatu
 
 916.443.14
 
-Agriculture
+Production agricole
 
 Annexe 243
 (art. 3, al. 2)
@@ -883,7 +884,7 @@ no 998/2003 du Parlement européen et du Conseil en ce qui concerne les mesures 
 
 916.443.14
 
-Agriculture
+Production agricole
 
 Annexe 452
 (art. 12, al. 1bis, let. c)
