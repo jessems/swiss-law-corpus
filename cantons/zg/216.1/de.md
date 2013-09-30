@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "216.1"
 title: "Einführungsgesetz zum Schweizerischen Obligationenrecht"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/216.1/versions/909/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/216.1/versions/1227/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20604"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Schweizerischen Obligationenrecht
 
 (EG OR)
 
-Vom 28. August 2003 (Stand 1. Januar 2011)
+Vom 28. August 2003 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -182,7 +182,7 @@ beschliesst:
 
 ###### § 20 Strafbestimmung
 
-<sup>1</sup> Verstösse gegen die Vorschriften dieses Gesetzes werden gemäss § 8 des Polizeistrafgesetzes[^17] mit Busse geahndet. Vorbehalten bleibt die Androhung von Bestrafung wegen Ungehorsams gemäss Art. 292 StGB[^18].
+<sup>1</sup> Verstösse gegen die Vorschriften dieses Gesetzes werden gemäss Übertretungsstrafgesetz[^17] bestraft. Vorbehalten bleibt die Androhung von Bestrafung wegen Ungehorsams gemäss Art. 292 StGB[^18]. \*
 
 # 5. Schluss- und Übergangsbestimmungen
 
@@ -224,6 +224,7 @@ GS 27, 837
 | 26.08.2010 | 01.01.2011 | § 10c | eingefügt | GS 30, 619 |
 | 26.08.2010 | 01.01.2011 | § 10d | eingefügt | GS 30, 619 |
 | 26.08.2010 | 01.01.2011 | § 10e | eingefügt | GS 30, 619 |
+| 23.05.2013 | 01.10.2013 | § 20 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -246,6 +247,7 @@ GS 27, 837
 | § 10d | 26.08.2010 | 01.01.2011 | eingefügt | GS 30, 619 |
 | § 10e | 26.08.2010 | 01.01.2011 | eingefügt | GS 30, 619 |
 | § 19 | 28.08.2008 | 01.01.2009 | aufgehoben | GS 29, 933 |
+| § 20 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
 [^1]: SR 210
 [^2]: SR 220
@@ -263,7 +265,7 @@ GS 27, 837
 [^14]: SR 221.411
 [^15]: SR 221.411
 [^16]: SR 221.211.22
-[^17]: BGS 311.1
+[^17]: BGS 312.1
 [^18]: SR 311.0
 [^19]: GS 13, 577 (BGS 216.1)
 [^20]: GS 9, 23 (BGS 942.23)
