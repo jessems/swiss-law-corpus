@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "931.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/105825/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/105832/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20178"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Einführungsgesetz zum Bundesgesetz über den Wald
 (EG Waldgesetz)
-Vom 17. Dezember 1998 (Stand 1. Januar 2012)
+Vom 17. Dezember 1998 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 in Vollziehung von Art. 50 des Bundesgesetzes über den Wald vom 4. Oktober 19911) sowie gestützt auf § 41 Bst. b der Kantonsverfassung2),
@@ -56,8 +56,7 @@ GS 26, 311
 Waldfeststellungsverfahren
 1
 Wer ein schutzwürdiges Interesse nachweist, kann feststellen lassen, ob
-eine Fläche Wald ist. Waldfeststellungsentscheide werden im Amtsblatt
-veröffentlicht.
+eine Fläche Wald ist. Waldfeststellungsentscheide werden im Amtsblatt veröffentlicht.
 2
 Erfolgt die Waldfeststellung im Rahmen eines Vorhabens, das öffentlich
 aufzulegen ist, wird anstelle des Waldfeststellungsentscheides das Waldfeststellungsgesuch veröffentlicht. Die für das Vorhaben geltenden Auflagevorschriften gelangen sinngemäss auch auf das Waldfeststellungsverfahren zur
@@ -114,7 +113,7 @@ Nichtforstliche Kleinbauten und -anlagen werden von der Direktion des
 Innern bewilligt, wenn an ihnen ein öffentliches Interesse besteht und sie
 sowohl bei der Errichtung als auch bei der Benutzung mit dem Wald als naturnaher Lebensgemeinschaft vereinbar sind. *
 3
-Im Übrigen gelten die Vorschriften des Planungs- und Baugesetzes1).
+Im Übrigen gelten die Vorschriften des Planungs- und Baugesetzes2).
 4
 Für den forstlichen Wasserbau ist die Zustimmung der Direktion des Innern notwendig. *
 
@@ -127,18 +126,20 @@ Schutz vor Naturereignissen, soweit Wald betroffen ist oder vom Wald
 Schutzwirkungen ausgehen können. Die kantonalen Planungs- und Baubehörden erarbeiten die Planungsgrundlagen in den übrigen Fällen. Sie sorgen
 für die Koordination mit der Planung des Amtes für Wald und Wild. *
 
-1)
+2)
 
 BGS 721.11
 
 3
 
 931.1
-§ 7bis * Erlass des Schutzwaldperimeters
+§ 7bis *
+Erlass des Schutzwaldperimeters
 1
 Sollen Perimeter über Wälder mit erhöhter oder besonderer Schutzfunktion gegen Naturgefahren erlassen, geändert oder aufgehoben werden, holt
 das Amt für Wald und Wild die erforderlichen Mitberichte ein. Danach legt
-es den bereinigten Entwurf in der betreffenden Gemeinde während 30 Tagen öffentlich auf. Die Betroffenen sind soweit möglich direkt zu benachrichtigen. Für die Gewährleistung des rechtlichen Gehörs ist die Amtsblattpublikation massgebend. *
+es den bereinigten Entwurf in der betreffenden Gemeinde während 30 Tagen
+öffentlich auf. Die Betroffenen sind soweit möglich direkt zu benachrichtigen. Für die Gewährleistung des rechtlichen Gehörs ist die Amtsblattpublikation massgebend. *
 2
 Wer vom Erlass des Perimeters berührt ist und ein schutzwürdiges Interesse nachweist, kann beim Amt für Wald und Wild während der Auflagefrist
 Einsprache erheben. *
@@ -206,6 +207,11 @@ Die Bewilligung wird erteilt, wenn aufgrund der konkreten Umstände keine überm
 Entscheid allfällige weitere betroffene Amtsstellen an. *
 4
 Die Zustimmung der Waldeigentumsberechtigten bleibt für alle Veranstaltungen vorbehalten.
+§ 11a *
+Nachteilige Waldnutzungen
+1
+Nachteilige Nutzungen des Waldes, welche keine Rodung darstellen, jedoch die Funktionen oder die Bewirtschaftung des Waldes gefährden oder
+beeinträchtigen, sind ohne entsprechende Ausnahmebewilligung verboten.
 
 5
 
@@ -215,8 +221,9 @@ Die Zustimmung der Waldeigentumsberechtigten bleibt für alle Veranstaltungen vo
 Waldplanung
 1
 Die Waldplanung umschreibt die Rahmenbedingungen und bezeichnet die
-Zielsetzungen und Massnahmen für die Pflege und Nutzung des Waldes.
-Sie ist auf eine naturnahe, nachhaltige und zugleich wirtschaftliche Waldpflege und -nutzung auszurichten.
+Zielsetzungen und Massnahmen für die Pflege und Nutzung des Waldes. Sie
+ist auf eine naturnahe, nachhaltige und zugleich wirtschaftliche Waldpflege
+und -nutzung auszurichten.
 2
 Sie umfasst das Kapitel Wald im kantonalen Richtplan, den Waldentwicklungsplan und die Waldwirtschaftspläne. *
 3
@@ -262,8 +269,8 @@ und nimmt gesamthaft Stellung. Sie unterbreitet ihren Bericht dem Regierungsrat,
 § 14 *
 Waldwirtschaftspläne
 1
-Die Waldwirtschaftspläne legen die Pflege und Nutzung des Waldes eigentümerverbindlich auf Revier- und Betriebsstufe fest. Sie konkretisieren
-die im Kapitel Wald des kantonalen Richtplanes und die im Waldentwicklungsplan enthaltenen Zielsetzungen und koordinieren die Pflege- und Nutzungsmassnahmen der einzelnen Waldeigentumsberechtigten.
+Die Waldwirtschaftspläne legen die Pflege und Nutzung des Waldes eigentümerverbindlich auf Revier- und Betriebsstufe fest. Sie konkretisieren die
+im Kapitel Wald des kantonalen Richtplanes und die im Waldentwicklungsplan enthaltenen Zielsetzungen und koordinieren die Pflege- und Nutzungsmassnahmen der einzelnen Waldeigentumsberechtigten.
 2
 Für jeden Waldwirtschaftsplan wird die für den gesamten Perimeter zulässige maximale Holznutzungsmenge für einen bestimmten Zeitraum periodisch so festgesetzt, dass der Wald seine Funktionen dauernd, uneingeschränkt und somit nachhaltig erfüllen kann.
 3
@@ -277,7 +284,8 @@ den Anordnungen und Weisungen der Forstbehörden auszuführen.
 Wer Waldarbeiten ausführt, ist verantwortlich für die notwendigen Sicherheitsvorkehren insbesondere zur Gewährleistung der Arbeitssicherheit und
 zum Schutz öffentlicher Verkehrswege.
 3
-Notwendige Verkehrsregelungen oder Sperrungen auf Kantons- oder Gemeindestrassen werden auf Antrag des Amtes für Wald und Wild von der
+Notwendige Verkehrsregelungen oder Sperrungen auf Kantons- oder
+Gemeindestrassen werden auf Antrag des Amtes für Wald und Wild von der
 Polizei und den Strassenunterhaltsdiensten durchgeführt. Die Kosten trägt
 dasjenige Gemeinwesen, auf dessen Strasse der Verkehr geregelt oder gesperrt werden muss. *
 § 16
@@ -303,6 +311,18 @@ kann der Kanton Waldgrundstücke erwerben.
 2
 Gesuche um Veräusserung von gemeindlichem Wald und solche um Teilung von Wald werden von der Direktion des Innern entschieden. Bedarf die
 Veräusserung oder die Teilung zugleich einer Bewilligung nach dem Bundesgesetz über das bäuerliche Bodenrecht 2), entscheidet die Volkswirtschaftsdirektion im Verfahren nach dem Einführungsgesetz zum Bundesgesetz über das bäuerliche Bodenrecht 3). Die Bewilligung bedarf der Zustimmung der Direktion des Innern.
+
+1)
+2)
+3)
+
+8
+
+BGS 932.1
+SR 211.412.11
+BGS 215.13
+
+931.1
 § 18
 Waldreservate
 1
@@ -313,32 +333,14 @@ Mit der Ausscheidung als Waldreservat werden die Rechte und Pflichten
 der betroffenen Waldeigentumsberechtigten festgelegt. Dabei sind die Nutzungsbeschränkungen und besonderen Pflegemassnahmen zu bezeichnen
 und allfällige dafür zu leistende Entschädigungen und Abgeltungen zu bestimmen.
 3
-Das Verfahren richtet sich sinngemäss nach dem Gesetz über den Naturund Landschaftsschutz4). *
+Das Verfahren richtet sich sinngemäss nach dem Gesetz über den Naturund Landschaftsschutz1). *
 § 19
 Naturschutzgebiete im Wald
 1
-Für Naturschutzgebiete im Wald gilt das Gesetz über den Natur- und
-Landschaftsschutz5).
-
-1)
-2)
-3)
-4)
-5)
-
-8
-
-BGS 932.1
-SR 211.412.11
-BGS 215.13
-BGS 432.1
-BGS 432.1
-
-931.1
+Für Naturschutzgebiete im Wald gilt das Gesetz über den Natur- und Landschaftsschutz2).
 2
-
 Finanzielle Leistungen für forstliche Massnahmen richten sich nach der
-Waldgesetzgebung, soweit entsprechende Aufwendungen nicht bereits gestützt auf das Gesetz über den Natur- und Landschaftsschutz 1) abgegolten
+Waldgesetzgebung, soweit entsprechende Aufwendungen nicht bereits gestützt auf das Gesetz über den Natur- und Landschaftsschutz 3) abgegolten
 werden.
 
 6. Förderungsmassnahmen
@@ -356,12 +358,24 @@ Forstpersonal obligatorisch erklären. In diesem Fall tragen die Betriebe die
 Lohnkosten während des Kursbesuchs und der Kanton die nicht vom Bund
 gedeckten Kurskosten und Kursnebenkosten. In den übrigen Fällen kann
 sich der Kanton angemessen an den Kosten beteiligen. *
+
+1)
+2)
+3)
+
+BGS 432.1
+BGS 432.1
+BGS 432.1
+
+9
+
+931.1
 § 21
 Beratung und andere Dienstleistungen
 1
 Zur Förderung der Pflege und Nutzung des Waldes erbringt das Amt für
-Wald und Wild Dienstleistungen in angemessenem Umfang, insbesondere
-in Form von Beratung, Grundlagenbeschaffung, Holzanzeichnung und Mitwirkung beim Holzverkauf. *
+Wald und Wild Dienstleistungen in angemessenem Umfang, insbesondere in
+Form von Beratung, Grundlagenbeschaffung, Holzanzeichnung und Mitwirkung beim Holzverkauf. *
 2
 Diese Dienstleistungen sind für Waldeigentumsberechtigte sowie für
 Forstbetriebe unentgeltlich.
@@ -375,15 +389,7 @@ Verbesserung der Bewirtschaftungsbedingungen
 1
 Im Interesse einer naturnahen und nachhaltigen Bewirtschaftung fördert
 der Kanton eine angemessene Walderschliessung und unterstützt Strukturverbesserungsmassnahmen sowie Massnahmen zur Selbsthilfe.
-1)
-
-BGS 432.1
-
-9
-
-931.1
 2
-
 Für die Bildung von Gemeinschaftsunternehmen, die Einräumung von
 Rechten und die Übernahme von Pflichten gilt – vorbehältlich § 23 – sinngemäss das Gesetz über die Unterstützung von Bodenverbesserungen und
 landwirtschaftlichen Bauten2).
@@ -398,6 +404,14 @@ Grundstück zu dienen, sind die Rechte und Pflichten in das Grundbuch einzutrage
 3
 Soweit der Kanton Walderschliessungsanlagen auf eigene Kosten erstellt,
 beschafft oder unterhält, können von den nutzniessenden Eigentumsberechtigten Kostenbeiträge erhoben werden. Kommt über die Höhe dieser Beiträge keine Einigung zustande, entscheidet die Direktion des Innern im Rahmen eines Perimeterverfahrens.
+
+2)
+
+10
+
+BGS 923.1
+
+931.1
 § 24
 
 Kantonsbeiträge für Massnahmen von besonderem öffentlichem
@@ -408,23 +422,15 @@ Kosten für forstliche Massnahmen, die von den Forstbehörden als von besonderem
 a) * zum Schutz von Menschen oder erheblichen Sachwerten vor Naturereignissen, davon ausgenommen ist der forstliche Wasserbau;
 b) zur minimalen Pflege von Wäldern mit Schutzfunktion;
 c) zur Anlage und Wiederherstellung von Wäldern mit Schutzfunktion;
-d) zur Gewährleistung der Verkehrssicherheit entlang öffentlicher Strassen;
+d) zur Gewährleistung der Verkehrssicherheit entlang öffentlicher
+Strassen;
 e) zur Verhütung und Behebung von Waldschäden;
 f)
 zur Verwirklichung des Natur- und Landschaftsschutzes;
 g) * zur Gewährleistung der Erholungsfunktion.
 2
 Sind keine Bundesbeiträge erhältlich oder sind die Kosten einer Massnahme nach Abs.1 aus anderen Gründen nicht voll gedeckt, kann der Kantonsbeitrag auf über 70 Prozent der beitragsberechtigten Kosten angehoben werden.
-
-2)
-
-10
-
-BGS 923.1
-
-931.1
 3
-
 Erhebliche Mindererträge oder Mehraufwendungen, die Folge einer mit
 Abs. 1 verbundenen Nutzungsbeschränkung sind, werden vom Kanton abgegolten. Liegt die Massnahme vorwiegend im Interesse der Einwohnergemeinde, leistet diese die Abgeltung.
 § 25
@@ -443,6 +449,10 @@ Aus wichtigen Gründen kann der Kantonsbeitrag auf über 50 Prozent der
 beitragsberechtigten Kosten angehoben werden.
 3
 Das Amt für Wald und Wild erstellt eine Prioritätenordnung für die Verwendung der gemäss Staatsvoranschlag zur Verfügung stehenden Mittel. *
+
+11
+
+931.1
 § 26
 Bemessungsgrundsätze und Ausrichtung der Beiträge
 1
@@ -459,25 +469,24 @@ Beitragsempfängerin.
 2
 Die Direktion des Innern erlässt Bewertungsrichtlinien und kann Pauschalansätze festlegen.
 3
-Die Vorschriften der Bundesgesetzgebung über die Beitragsbemessung,
-die Ausrichtung der Beiträge sowie die Folgen von Nichterfüllung, mangelhafter Erfüllung und Zweckentfremdung sind im Übrigen sinngemäss anwendbar.
+Die Vorschriften der Bundesgesetzgebung über die Beitragsbemessung, die
+Ausrichtung der Beiträge sowie die Folgen von Nichterfüllung, mangelhafter Erfüllung und Zweckentfremdung sind im Übrigen sinngemäss anwendbar.
 
-11
-
-931.1
 7. Vollzug
 § 27
 Forstorganisation
 1
-Der Kanton Zug bildet einen Forstkreis. Die Einteilung in Forstreviere erfolgt im Rahmen der forstlichen Planung unter Berücksichtigung der Eigentumsverhältnisse insbesondere der Korporationsgemeinden und der Verteilung der Waldfläche auf die Einwohnergemeinden.
+Der Kanton Zug bildet einen Forstkreis. Die Einteilung in Forstreviere erfolgt im Rahmen der forstlichen Planung unter Berücksichtigung der
+Eigentumsverhältnisse insbesondere der Korporationsgemeinden und der
+Verteilung der Waldfläche auf die Einwohnergemeinden.
 2
 Kantonale Forstbehörden sind der Regierungsrat, die Direktion des Innern
 und das Amt für Wald und Wild. *
 3
 Die Forstreviere werden von den Revierforstleuten des Kantons sowie
 denjenigen der Waldeigentumsberechtigten geleitet. In dieser Stellung sind
-die Revierforstleute ebenfalls Teil der kantonalen Behördenorganisation
-und üben hoheitliche Befugnisse aus.
+die Revierforstleute ebenfalls Teil der kantonalen Behördenorganisation und
+üben hoheitliche Befugnisse aus.
 § 28
 Zuständigkeiten des Regierungsrates
 1
@@ -485,6 +494,9 @@ Der Regierungsrat
 a) * beschliesst den Waldentwicklungsplan;
 abis) *beschliesst die Perimeter der Wälder mit erhöhter oder besonderer
 Schutzfunktion gegen Naturgefahren;
+12
+
+931.1
 b) scheidet Waldreservate aus;
 c) vergibt die Investitionskredite nach Art. 40 des Bundesgesetzes;
 d) * sichert Kantonsbeiträge an bauliche Massnahmen zum Schutz von
@@ -499,14 +511,6 @@ der Holzwirtschaft zu; sofern der Kantonsbeitrag den Betrag von
 Fr. 200 000.– nicht übersteigt, sichert die Direktion des Innern diesen
 zu;
 g) * ist zuständig für den Abschluss von Programmvereinbarungen im Sinne des Waldgesetzes vom 4. Oktober 19911).
-
-1)
-
-12
-
-SR 921
-
-931.1
 § 29
 Zuständigkeiten der Direktion des Innern
 1
@@ -514,7 +518,8 @@ Die Direktion des Innern
 a) nimmt Waldfeststellungen vor, sofern es sich nicht um blosse Waldabgrenzungen handelt;
 b) entscheidet über Rodungsgesuche, sofern nicht der Bund dafür zuständig ist;
 c) entscheidet über Bewilligungsgesuche für forstliche Bauten und Anlagen im Wald;
-d) * entscheidet über Baugesuche für nichtforstliche Kleinbauten und -anlagen im Wald;
+d) * entscheidet über Baugesuche für nichtforstliche Kleinbauten und
+-anlagen im Wald;
 e) ordnet forstliche Massnahmen zum Schutz vor Naturereignissen an;
 f)
 beschränkt dauerhaft den Zugang zum Wald und die Ausübung störender Tätigkeiten im Wald;
@@ -523,6 +528,14 @@ h) entscheidet über Gesuche um Veräusserung oder Teilung von Wald,
 sofern nicht die Volkswirtschaftsdirektion dafür zuständig ist;
 i)
 vergibt Forschungsaufträge und sichert Kantonsbeiträge an Forschungsarbeiten zu.
+
+1)
+
+SR 921
+
+13
+
+931.1
 § 30
 Aufgaben des Amtes für Wald und Wild *
 1
@@ -530,8 +543,7 @@ Das Amt für Wald und Wild überwacht die Entwicklung und sorgt für die
 Erhaltung aller im Kanton Zug gelegenen Waldungen. Es vollzieht die
 Waldgesetzgebung und sichert die Kantonsbeiträge zu, soweit die Zuständigkeit nicht ausdrücklich einer anderen Behörde übertragen ist. *
 2
-Das Amt für Wald und Wild erfüllt insbesondere auch die durch das Bundesrecht den Kantonen übertragenen Aufgaben auf den Gebieten «forstliches Vermehrungsgut», «forstlicher Pflanzenschutz» und «Verwendung
-umweltgefährdender Stoffe im Wald». *
+Das Amt für Wald und Wild erfüllt insbesondere auch die durch das Bundesrecht den Kantonen übertragenen Aufgaben auf den Gebieten «forstliches Vermehrungsgut», «forstlicher Pflanzenschutz» und «Verwendung umweltgefährdender Stoffe im Wald». *
 3
 Das Amt für Wald und Wild erstellt ein Pflichtenheft für den Forstdienst.
 Es kann forsttechnische Weisungen erlassen. *
@@ -545,14 +557,11 @@ Das Amt für Wald und Wild vereinbart mit den Waldeigentumsberechtigten die Inha
 Das Amt für Wald und Wild betreut die kantonseigenen Waldungen. Es
 kann die betriebliche Infrastruktur auf privatrechtlicher Grundlage Dritten
 zur Verfügung stellen. *
-13
-
-931.1
 § 31
 Aufgaben der Revierforstleute
 1
-Die Revierforstleute vollziehen die Waldgesetzgebung unmittelbar vor
-Ort. Insbesondere
+Die Revierforstleute vollziehen die Waldgesetzgebung unmittelbar vor Ort.
+Insbesondere
 a) beraten sie die Waldeigentumsberechtigten bei der Waldpflege, der
 Waldnutzung, der Organisation und der Durchführung von Waldarbeiten, beim Holzverkauf sowie bei der Durchführung von Natur- und
 Landschaftsschutzmassnahmen;
@@ -563,6 +572,10 @@ der Behebung widerrechtlicher Zustände;
 d) arbeiten sie mit bei der Waldplanung und bei wildkundlichen Erhebungen.
 2
 Revierforstleute können mit der Leitung des Forstbetriebes betraut werden.
+
+14
+
+931.1
 § 32
 Enteignungs-, Zutritts- und Zufahrtsrecht
 1
@@ -578,22 +591,10 @@ kann auf die Drittperson zurückgreifen, wenn diese ein Verschulden trifft.
 § 33
 Strafbestimmung
 1
-Wer gestützt auf § 9 Abs. 3 dieses Gesetzes erlassene Einschränkungen
-oder Verbote übertritt oder gegen die Melde- oder Bewilligungspflicht nach
-§ 11 dieses Gesetzes verstösst, wird gemäss § 8 des Polizeistrafgesetzes mit
-Busse bestraft2). Vorbehalten bleibt die ausschliessliche Anwendbarkeit
-bundesrechtlicher Strafbestimmungen. *
-1)
-2)
-
-14
-
-BGS 721.11
-BGS 311.1
-
-931.1
+Widerhandlungen gegen Bestimmungen dieses Gesetzes werden gemäss
+Übertretungsstrafgesetz2) bestraft. Vorbehalten bleibt die ausschliessliche
+Anwendbarkeit bundesrechtlicher Strafbestimmungen. *
 2
-
 Die fahrlässige Tatbegehung ist strafbar.
 
 8. Schlussbestimmungen
@@ -601,11 +602,25 @@ Die fahrlässige Tatbegehung ist strafbar.
 Aufhebung bisherigen Rechts
 1
 Mit dem Inkrafttreten dieses Gesetzes werden aufgehoben:
-a) § 137 Bst. b des Gesetzes betreffend die Einführung des schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 19111);
-b) das Forstgesetz für den Kanton Zug vom 16. Januar 19082).
+a) § 137 Bst. b des Gesetzes betreffend die Einführung des schweizerischen Zivilgesetzbuches für den Kanton Zug vom 17. August 19113);
+b) das Forstgesetz für den Kanton Zug vom 16. Januar 19084).
+
+1)
+2)
+3)
+4)
+
+BGS 721.11
+BGS 312.1
+BGS 211.1
+GS 9, 294 (a.BGS III, 611)
+
+15
+
+931.1
 § 35
 
-Änderung bisherigen Rechts3)
+Änderung bisherigen Rechts1)
 
 § 36
 Inkrafttreten
@@ -617,14 +632,10 @@ in Kraft.
 Vom Bund genehmigt am 8. März 1999 und 21. Dezember 2007.
 
 1)
-2)
-3)
 
-BGS 211.1
-GS 9, 294 (a.BGS III, 611)
+16
+
 Die Änderung ist im entsprechenden Erlass publiziert und wird hier nicht abgedruckt.
-
-15
 
 931.1
 
@@ -667,8 +678,6 @@ Beschluss
 08.03.2011
 08.03.2011
 
-16
-
 Inkrafttreten
 01.04.1999
 14.10.2000
@@ -821,6 +830,8 @@ GS 31, 77
 GS 31, 77
 GS 31, 77
 
+17
+
 931.1
 Beschluss
 08.03.2011
@@ -836,6 +847,10 @@ Beschluss
 08.03.2011
 30.06.2011
 30.06.2011
+23.05.2013
+23.05.2013
+
+18
 
 Inkrafttreten
 01.01.2012
@@ -851,6 +866,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.10.2013
+01.10.2013
 
 Element
 § 25 Abs. 3
@@ -866,6 +883,8 @@ Element
 § 31 Abs. 1, c)
 § 6 Abs. 2
 § 29 Abs. 1, d)
+§ 11a
+§ 33 Abs. 1
 
 Änderung
 geändert
@@ -880,6 +899,8 @@ geändert
 geändert
 geändert
 geändert
+geändert
+eingefügt
 geändert
 
 GS Fundstelle
@@ -896,8 +917,8 @@ GS 31, 77
 GS 31, 77
 GS 31, 221
 GS 31, 221
-
-17
+GS 2013/052
+GS 2013/052
 
 931.1
 
@@ -914,6 +935,7 @@ Erlass
 § 7bis Abs. 2
 § 11 Abs. 1
 § 11 Abs. 3
+§ 11a
 Titel 5.
 § 12 Abs. 2
 § 12 Abs. 3
@@ -938,9 +960,6 @@ Titel 5.
 § 28 Abs. 1, f)
 § 28 Abs. 1, g)
 § 29 Abs. 1, d)
-§ 29 Abs. 1, g)
-
-18
 
 Beschluss
 17.12.1998
@@ -954,6 +973,7 @@ Beschluss
 08.03.2011
 08.03.2011
 08.03.2011
+23.05.2013
 27.09.2007
 27.09.2007
 27.09.2007
@@ -978,7 +998,6 @@ Beschluss
 03.10.2000
 05.07.2007
 30.06.2011
-27.09.2007
 
 Inkrafttreten
 01.04.1999
@@ -992,6 +1011,7 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.10.2013
 01.01.2008
 01.01.2008
 01.01.2008
@@ -1016,7 +1036,6 @@ Inkrafttreten
 14.10.2000
 01.01.2008
 01.01.2012
-01.01.2008
 
 Änderung
 Erstfassung
@@ -1030,6 +1049,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 geändert
 aufgehoben
@@ -1054,7 +1074,6 @@ geändert
 geändert
 eingefügt
 geändert
-geändert
 
 GS Fundstelle
 GS 26, 311
@@ -1068,6 +1087,7 @@ GS 31, 77
 GS 31, 77
 GS 31, 77
 GS 31, 77
+GS 2013/052
 GS 29, 635
 GS 29, 635
 GS 29, 635
@@ -1092,10 +1112,12 @@ GS 26, 731
 GS 26, 731
 GS 29, 336
 GS 31, 221
-GS 29, 635
+
+19
 
 931.1
 Element
+§ 29 Abs. 1, g)
 § 30
 § 30 Abs. 1
 § 30 Abs. 2
@@ -1109,8 +1131,12 @@ Element
 § 31 Abs. 1, b)
 § 31 Abs. 1, c)
 § 33 Abs. 1
+§ 33 Abs. 1
+
+20
 
 Beschluss
+27.09.2007
 08.03.2011
 08.03.2011
 08.03.2011
@@ -1124,8 +1150,10 @@ Beschluss
 08.03.2011
 08.03.2011
 22.12.2005
+23.05.2013
 
 Inkrafttreten
+01.01.2008
 01.01.2012
 01.01.2012
 01.01.2012
@@ -1139,8 +1167,10 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2007
+01.10.2013
 
 Änderung
+geändert
 Titel geändert
 geändert
 geändert
@@ -1154,8 +1184,10 @@ geändert
 geändert
 geändert
 geändert
+geändert
 
 GS Fundstelle
+GS 29, 635
 GS 31, 77
 GS 31, 77
 GS 31, 77
@@ -1169,5 +1201,4 @@ GS 31, 77
 GS 31, 77
 GS 31, 77
 GS 28, 635
-
-19
+GS 2013/052
