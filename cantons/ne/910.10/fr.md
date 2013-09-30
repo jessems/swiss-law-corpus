@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "910.10"
 title: "Règlement général d'exécution de la loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54051/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/54053/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10162"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ l'agriculture (RELPAgr)
 
 Etat au
 er
-1 août 2013
+1 octobre 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi sur la promotion de l'agriculture (LPAgr), du 28 janvier 20091);
@@ -912,16 +912,35 @@ Entrée en vigueur
 et publication
 
 Art. 62
-2
 
 1
 
 Le présent règlement entre en vigueur le 1er juillet 2009.
 
+2
+
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+Modifications temporaires du 16 octobre 201311)
+Pour le blocage-financement des vins de Neuchâtel issus de la récolte 2013, et
+en dérogation à l'article 33, lettre f, tant les vins AOC que les vins de pays
+jugés francs, loyaux et marchands par le service peuvent bénéficier de la
+mesure.
+Pour l'exercice 2013, il est renoncé à la perception de la contribution annuelle
+obligatoire par hectare de vigne auprès des propriétaires de vignes, au sens
+de l'article 59, alinéa 1.
+
+11)
+
 12
+
+Introduit selon A du 16 octobre 2013 (FO 2013 N° 43) avec effet rétroactif au 1
+2013
+
+er
+
+octobre
 
 910.10
 ANNEXE
@@ -929,54 +948,52 @@ ANNEXE
 
 I
 Le règlement général d'exécution de la loi sur la promotion de l'agriculture, du
-17 décembre 199711), et l'arrêté concernant l'assurance de la qualité dans
-l'économie laitière, du 19 juin 199612), sont abrogés.
+17 décembre 199712), et l'arrêté concernant l'assurance de la qualité dans
+l'économie laitière, du 19 juin 199613), sont abrogés.
 
 II
 Les arrêtés ci-après sont modifiés comme suit:
 1.
 
 Règlement concernant la police sanitaire des animaux, du 31 mars
-199913)
-Art. 8, al. 4 (nouveau)14)
-Art. 13, al. 1, 5ème tiret15)
-Art. 2016)
+199914)
+Art. 8, al. 4 (nouveau)15)
+Art. 13, al. 1, 5ème tiret16)
+Art. 2017)
 Art. 52
 Abrogé
 
 2.
 
 Règlement d'exécution de la loi sur les améliorations structurelles
-dans l'agriculture (RELASA), du 19 janvier 200017)
-Art. 2, note marginale et alinéa 118)
-Art. 17, al. 1, chiffre 2, chiffre 8 (nouveau), al. 2 et 3, al. 4 (nouveau)19)
-Art. 18, al. 2 (nouveau)20)
-Art. 37, al. 1 et 321)
-Art. 38, al. 122)
-Art. 39, al. 123)
-Art. 4324)
-Art. 44, note marginale et alinéa 125)
-Art. 4826)
-Art. 52, al. 1 et 2, al. 4 (nouveau)27)
+dans l'agriculture (RELASA), du 19 janvier 200018)
+Art. 2, note marginale et alinéa 119)
+Art. 17, al. 1, chiffre 2, chiffre 8 (nouveau), al. 2 et 3, al. 4 (nouveau)20)
+Art. 18, al. 2 (nouveau)21)
+Art. 37, al. 1 et 322)
+Art. 38, al. 123)
+Art. 39, al. 124)
+Art. 4325)
+Art. 44, note marginale et alinéa 126)
+Art. 4827)
+Art. 52, al. 1 et 2, al. 4 (nouveau)28)
 
-11)
+12)
 
 o
 
 FO 1997 N 98
 FO 1996 N° 46
-13)
-RSN 916.421
 14)
-Texte inséré dans ledit R
+RSN 916.421
 15)
 Texte inséré dans ledit R
 16)
 Texte inséré dans ledit R
 17)
-RSN 913.10
-18)
 Texte inséré dans ledit R
+18)
+RSN 913.10
 19)
 Texte inséré dans ledit R
 20)
@@ -993,21 +1010,23 @@ Texte inséré dans ledit R
 Texte inséré dans ledit R
 26)
 Texte inséré dans ledit R
-12)
+27)
+Texte inséré dans ledit R
+13)
 
 13
 
 910.10
-Art. 53, al. 1, al. 2 (nouveau)28)
-Art. 54, al. 2 à 4, al. 5 (nouveau)29)
+Art. 53, al. 1, al. 2 (nouveau)29)
+Art. 54, al. 2 à 4, al. 5 (nouveau)30)
 Art. 56
 Abrogé
-Art. 7930)
-Art. 8031)
+Art. 7931)
+Art. 8032)
 3.
 
 Règlement d'exécution de la loi cantonale sur l'aménagement du
-territoire (RELCAT), du 16 octobre 199632)
+territoire (RELCAT), du 16 octobre 199633)
 Dans les articles 2 et 73, lettre d, l’expression «service de l'économie
 agricole» est remplacée par l’expression «service de l'agriculture».
 Dans l'article 3, alinéa 2, l'expression «de l'économie agricole» est
@@ -1016,26 +1035,26 @@ remplacée par l’expression «de l'agriculture».
 4.
 
 Règlement organique de l'Ecole cantonale des métiers de la terre et
-de la nature, du 13 décembre 199533)
-Art. 10, al. 334)
+de la nature, du 13 décembre 199534)
+Art. 10, al. 335)
 
 5.
 
 Arrêté relatif à la tenue du registre des vignes pour la gestion des
-droits de production, du 17 septembre 199735)
+droits de production, du 17 septembre 199736)
 Dans les articles 1, 2, 3, et 5, l'expression «service de la viticulture» est
 remplacée par l’expression «service de l'agriculture».
 
 6.
 
-Arrêté relatif aux règles d'encépagement, du 30 avril 199736)
+Arrêté relatif aux règles d'encépagement, du 30 avril 199737)
 Dans les articles 1 et 3, l'expression «service de la viticulture» est
 remplacée par l’expression «service de l'agriculture».
 
 7.
 
 Arrêté relatif à l'inventaire annuel des stocks de vins dans les
-encavages neuchâtelois, du 17 décembre 200337)
+encavages neuchâtelois, du 17 décembre 200338)
 Dans l'article 2, alinéa 1, l’expression «service cantonal de la viticulture»
 est remplacée par l’expression «service de la consommation et des
 affaires vétérinaires».
@@ -1043,29 +1062,29 @@ Dans les articles 2, alinéa 2, et 3, alinéa 4, l'expression «Commission
 fédérale de contrôle du commerce des vins» est remplacée par
 l’expression «Contrôle suisse du commerce des vins».
 
-27)
+28)
 
 Texte inséré dans ledit R
-Texte inséré dans ledit R
-29)
 Texte inséré dans ledit R
 30)
 Texte inséré dans ledit R
 31)
 Texte inséré dans ledit R
 32)
-RSN 701.02
-33)
-RSN 915.25
-34)
 Texte inséré dans ledit R
+33)
+RSN 701.02
+34)
+RSN 915.25
 35)
-RSN 916.120.10
+Texte inséré dans ledit R
 36)
-RSN 916.120.3
+RSN 916.120.10
 37)
+RSN 916.120.3
+38)
 RSN 916.120.4
-28)
+29)
 
 14
 
@@ -1076,14 +1095,14 @@ consommation et des affaires vétérinaires».
 8.
 
 Arrêté sur l'organisation et le fonctionnement d'une commission
-d'experts en matière de cadastre viticole, du 21 juin 199938)
+d'experts en matière de cadastre viticole, du 21 juin 199939)
 Dans les articles 3, alinéa 1, et 4, alinéa 3, l'expression «service de la
 viticulture» est remplacée par l’expression «service de l'agriculture».
 
 9.
 
 Règlement concernant la protection des végétaux, du 17 décembre
-199739)
+199740)
 Dans l'article premier, l’expression «service de l'économie agricole» est
 remplacée par l’expression «service de l'agriculture».
 
@@ -1091,14 +1110,14 @@ remplacée par l’expression «service de l'agriculture».
 
 Arrêté concernant les mesures de lutte contre les campagnols
 terrestres devenant envahissants ou calamiteux, du 27 novembre
-200240)
+200241)
 Dans l'article 2, l’expression «service de l'économie agricole» est
 remplacée par l’expression «service de l'agriculture».
 
 11.
 
 Règlement d'exécution de la loi sur la faune sauvage (RLFS), du 27
-novembre 199641)
+novembre 199642)
 Dans l'article 23, alinéa 1, l’expression «service de l'économie agricole»
 est remplacée par l’expression «service de l'agriculture».
 
@@ -1106,21 +1125,21 @@ est remplacée par l’expression «service de l'agriculture».
 
 Barème pour le calcul de l'indemnité due par l'Etat en cas de
 dommages causés aux cultures et aux pâturages par certaines
-espèces de gibier, du 5 mai 199742)
-Art. 543)
+espèces de gibier, du 5 mai 199743)
+Art. 544)
 
-38)
+39)
 
 RSN 916.120.5
 RSN 916.201
-40)
-RSN 916.201.1
 41)
-RSN 922.101
+RSN 916.201.1
 42)
-RSN 922.105
+RSN 922.101
 43)
+RSN 922.105
+44)
 Texte inséré dans ledit barème
-39)
+40)
 
 15
