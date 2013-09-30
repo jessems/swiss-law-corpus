@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.11"
 title: "Gesetz über die kantonalen Schulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/414.11/versions/1214/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/414.11/versions/1294/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20879"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>über die kantonalen Schulen
 
-Vom 27. September 1990 (Stand 1. August 2013)
+Vom 27. September 1990 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -113,7 +113,7 @@ beschliesst:
 
 <sup>2</sup> Die Schüler können eigene Organisationen schaffen, denen im Rahmen der Schulordnung und der Hausordnung Räume und Einrichtungen der Schulen zur Verfügung gestellt werden können.
 
-<sup>3</sup> Sie sind insbesondere berechtigt, im Schulalltag eine angemessen Mitsprache auszuüben und Mitverantwortung zu tragen sowie die Schuldienste zu benützen. \*
+<sup>3</sup> Sie sind insbesondere berechtigt, im Schulalltag eine angemessene Mitsprache auszuüben und Mitverantwortung zu tragen sowie die Schuldienste zu benützen. \*
 
 <sup>4</sup> Sie sind persönlich anzuhören, wenn gegen sie ein Disziplinarverfahren eingeleitet wird. Ebenso haben die zuständigen Lehrer und Schulbehörden ihre eingereichten Begehren zu behandeln. \*
 
@@ -247,7 +247,7 @@ beschliesst:
 
 ###### § 31 Strafbestimmungen
 
-<sup>1</sup> Soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden, wird mit Busse gemäss § 8 des Polizeistrafgesetzes[^8] bestraft:
+<sup>1</sup> Soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden, wird gemäss Übertretungsstrafgesetz[^8] bestraft: \*
 
 - a) wer ein Kind an der Erfüllung der Schulpflicht oder ausserhalb der Schulpflicht am regelmässigen Schulbesuch hindert;
 - b) wer als gesetzlicher Vertreter ein Kind vorsätzlich oder fahrlässig nicht zum Schulbesuch oder zur Befolgung von Anordnungen der Schulbehörden anhält;
@@ -320,6 +320,7 @@ GS 23, 727
 | 23.05.2013 | 01.08.2013 | Titel 2.4. | aufgehoben | GS 2013/046 |
 | 23.05.2013 | 01.08.2013 | § 28 | aufgehoben | GS 2013/046 |
 | 23.05.2013 | 01.08.2013 | § 29 | aufgehoben | GS 2013/046 |
+| 23.05.2013 | 01.10.2013 | § 31 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -376,6 +377,7 @@ GS 23, 727
 | § 29 Abs. 2 | 30.08.2007 | 01.01.2008 | geändert | GS 29, 373 |
 | § 29 Abs. 3 | 03.05.2007 | 01.08.2007 | aufgehoben | GS 29, 269 |
 | § 30 | 03.05.2007 | 01.08.2007 | aufgehoben | GS 29, 269 |
+| § 31 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
 [^1]: BGS 111.1
 [^2]: BGS 412.11
@@ -384,5 +386,5 @@ GS 23, 727
 [^5]: BGS 411.3
 [^6]: Nummerierung gemäss Änderung vom 27. Sept. 2001 (GS 27, 269).
 [^7]: BGS 414.22
-[^8]: BGS 311.1
+[^8]: BGS 312.1
 [^9]: GS 20, 411
