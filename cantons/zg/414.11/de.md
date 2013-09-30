@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "414.11"
 title: "Gesetz über die kantonalen Schulen"
 lang: "de"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/112742/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/112752/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20879"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Gesetz
 über die kantonalen Schulen
-Vom 27. September 1990 (Stand 1. August 2013)
+Vom 27. September 1990 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf die §§ 4 und 41 Bst. b der Kantonsverfassung1),
@@ -136,17 +136,17 @@ Rechte der Schüler
 1
 Jeder Schüler hat Anspruch auf eine gerechte und wohlwollende Behandlung.
 2
-Die Schüler können eigene Organisationen schaffen, denen im Rahmen
-der Schulordnung und der Hausordnung Räume und Einrichtungen der
-Schulen zur Verfügung gestellt werden können.
+Die Schüler können eigene Organisationen schaffen, denen im Rahmen der
+Schulordnung und der Hausordnung Räume und Einrichtungen der Schulen
+zur Verfügung gestellt werden können.
 
 3
 
 414.11
 3
 
-Sie sind insbesondere berechtigt, im Schulalltag eine angemessen Mitsprache auszuüben und Mitverantwortung zu tragen sowie die Schuldienste zu
-benützen. *
+Sie sind insbesondere berechtigt, im Schulalltag eine angemessene Mitsprache auszuüben und Mitverantwortung zu tragen sowie die Schuldienste
+zu benützen. *
 4
 Sie sind persönlich anzuhören, wenn gegen sie ein Disziplinarverfahren
 eingeleitet wird. Ebenso haben die zuständigen Lehrer und Schulbehörden
@@ -165,8 +165,8 @@ Disziplinarmassnahmen
 Gegen Schüler, deren Verhalten zu Beanstandungen Anlass gibt, können
 Disziplinarmassnahmen angeordnet werden.
 2
-Sie sollen erzieherisch sinnvoll sein, dürfen die Würde des Menschen
-nicht verletzen und sollen nicht im Affekt vollzogen werden.
+Sie sollen erzieherisch sinnvoll sein, dürfen die Würde des Menschen nicht
+verletzen und sollen nicht im Affekt vollzogen werden.
 3
 Als schwerste Massnahme kann die Schulleitung einen Schüler von der
 Schule weisen. Sofern er noch schulpflichtig ist, entscheidet die Schulkommission über den Ausschluss. Der Rektor der Wohnsitzgemeinde hat dafür
@@ -265,8 +265,7 @@ an. Der Eintritt aus der 3. Sekundarklasse ist möglich. *
 § 20 *
 Aufgabe2)
 1
-Die Wirtschaftsmittelschule vermittelt Kenntnisse des kaufmännischen
-Berufs und eine breite Allgemeinbildung.
+Die Wirtschaftsmittelschule vermittelt Kenntnisse des kaufmännischen Berufs und eine breite Allgemeinbildung.
 2
 Sie befähigt die Schüler, in Unternehmungen oder in der Verwaltung eine
 qualifizierte kaufmännische Tätigkeit auszuüben.
@@ -350,7 +349,7 @@ BGS 414.22
 Strafbestimmungen
 1
 Soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden,
-wird mit Busse gemäss § 8 des Polizeistrafgesetzes1) bestraft:
+wird gemäss Übertretungsstrafgesetz1) bestraft: *
 a) wer ein Kind an der Erfüllung der Schulpflicht oder ausserhalb der
 Schulpflicht am regelmässigen Schulbesuch hindert;
 b) wer als gesetzlicher Vertreter ein Kind vorsätzlich oder fahrlässig
@@ -377,7 +376,7 @@ Kantonsverfassung auf den 1. August 1991 in Kraft.
 
 8
 
-BGS 311.1
+BGS 312.1
 GS 20, 411
 
 414.11
@@ -592,6 +591,7 @@ Beschluss
 23.05.2013
 23.05.2013
 23.05.2013
+23.05.2013
 
 10
 
@@ -611,6 +611,7 @@ Inkrafttreten
 01.08.2013
 01.08.2013
 01.08.2013
+01.10.2013
 
 Element
 § 23
@@ -628,6 +629,7 @@ Titel 2.4.
 Titel 2.4.
 § 28
 § 29
+§ 31 Abs. 1
 
 Änderung
 aufgehoben
@@ -645,6 +647,7 @@ aufgehoben
 aufgehoben
 aufgehoben
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 29, 269
@@ -662,6 +665,7 @@ GS 2013/046
 GS 2013/046
 GS 2013/046
 GS 2013/046
+GS 2013/052
 
 414.11
 
@@ -875,6 +879,7 @@ Titel 2.4.
 § 29 Abs. 2
 § 29 Abs. 3
 § 30
+§ 31 Abs. 1
 
 12
 
@@ -894,6 +899,7 @@ Beschluss
 30.08.2007
 03.05.2007
 03.05.2007
+23.05.2013
 
 Inkrafttreten
 01.08.2007
@@ -911,6 +917,7 @@ Inkrafttreten
 01.01.2008
 01.08.2007
 01.08.2007
+01.10.2013
 
 Änderung
 aufgehoben
@@ -928,6 +935,7 @@ geändert
 geändert
 aufgehoben
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 29, 269
@@ -945,3 +953,4 @@ GS 29, 269
 GS 29, 373
 GS 29, 269
 GS 29, 269
+GS 2013/052
