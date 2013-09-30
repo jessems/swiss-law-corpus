@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "722.11"
 title: "Gesetz über die Gebäudeversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/103181/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/103193/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19921"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Gesetz
 über die Gebäudeversicherung
-Vom 20. Dezember 1979 (Stand 1. Januar 2012)
+Vom 20. Dezember 1979 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -25,15 +25,17 @@ beschliesst:
 § 1
 Rechtsstellung
 1
-Die «Gebäudeversicherung Zug», im Nachfolgenden Gebäudeversicherung genannt, ist eine selbstständige Anstalt des öffentlichen Rechts mit eigener Rechtspersönlichkeit und Sitz in Zug. *
+Die «Gebäudeversicherung Zug», im Nachfolgenden Gebäudeversicherung genannt, ist eine selbstständige Anstalt des öffentlichen Rechts mit
+eigener Rechtspersönlichkeit und Sitz in Zug. *
 § 2
 Organisation
 1
-Die Gebäudeversicherung steht unter der Aufsicht des Regierungsrates
-und ist administrativ der Sicherheitsdirektion unterstellt. *
+Die Gebäudeversicherung steht unter der Aufsicht des Regierungsrates und
+ist administrativ der Sicherheitsdirektion unterstellt. *
 2
 Die Geschäftsführung obliegt dem Verwalter.
-§ 2bis * Rechnungsmodell
+§ 2bis *
+Rechnungsmodell
 1
 Der Regierungsrat kann für die Gebäudeversicherung ein vom Finanzhaushaltgesetz abweichendes Rechnungsmodell festlegen.
 
@@ -69,7 +71,8 @@ Die Versicherung beginnt im Zeitpunkt, da die Anmeldung zur Versicherung der Geb
 § 6
 Erlöschen der Versicherungspflicht und der Versicherung
 1
-Versicherungspflicht und Versicherung für ein Gebäude erlöschen mit dessen Abbruch oder nach einem Totalschaden, auch wenn das Gebäude wieder aufgebaut wird.
+Versicherungspflicht und Versicherung für ein Gebäude erlöschen mit dessen Abbruch oder nach einem Totalschaden, auch wenn das Gebäude wieder
+aufgebaut wird.
 
 3. Versicherungswerte
 § 7
@@ -101,7 +104,8 @@ ist, um das Gebäude abzubrechen und das Grundstück zu räumen.
 § 9
 Ermittlung der Versicherungswerte
 1
-Die Gebäudeversicherung ermittelt die Versicherungswerte. Sie stellt dabei auf mittlere ortsübliche Preise ab. Eigenleistungen werden zum gleichen
+Die Gebäudeversicherung ermittelt die Versicherungswerte. Sie stellt dabei
+auf mittlere ortsübliche Preise ab. Eigenleistungen werden zum gleichen
 Ansatz bewertet wie Fremdleistungen.
 § 9bis
 Eröffnung der Versicherungswerte
@@ -125,9 +129,8 @@ um die Schäden zu vergüten, einen Reservefonds gemäss § 20 zu unterhalten, a
 § 12
 Grundprämie, Zuschläge und Rabatte
 1
-Die einheitliche Grundprämie bis zum Ansatz von einem Promille des
-Versicherungswertes wird vom Regierungsrat festgesetzt. Die Festsetzung
-einer höheren Grundprämie bedarf eines einfachen Kantonsratsbeschlusses.
+Die einheitliche Grundprämie bis zum Ansatz von einem Promille des Versicherungswertes wird vom Regierungsrat festgesetzt. Die Festsetzung einer
+höheren Grundprämie bedarf eines einfachen Kantonsratsbeschlusses.
 
 3
 
@@ -319,8 +322,8 @@ entstanden ist.
 § 31
 Bagatellschäden
 1
-Zum Zwecke der Vermeidung eines unverhältnismässigen Verwaltungsaufwandes kann der Regierungsrat auf dem Verordnungswege bestimmen,
-dass geringfügige Schäden nicht vergütet werden.
+Zum Zwecke der Vermeidung eines unverhältnismässigen Verwaltungsaufwandes kann der Regierungsrat auf dem Verordnungswege bestimmen, dass
+geringfügige Schäden nicht vergütet werden.
 § 32
 Selbstbehalt
 1
@@ -368,8 +371,8 @@ nicht offenbar unzweckmässig aufgewendeten Kosten auch dann zu vergüten, wenn 
 § 37
 Ermittlung der Schadenursache
 1
-Zur Ermittlung der Schadenursache und allfälliger Verantwortlichkeiten
-ist in der Regel ein amtlicher Untersuch durchzuführen.
+Zur Ermittlung der Schadenursache und allfälliger Verantwortlichkeiten ist
+in der Regel ein amtlicher Untersuch durchzuführen.
 § 38
 Schadenschätzung
 1
@@ -447,8 +450,9 @@ Sobald der Eigentümer den Nachweis erbracht hat, dass der Ausschlussgrund besei
 4
 Der Ausschluss und die Aufnahme sind dem Eigentümer, den Grundpfandgläubigern und dem Grundbuch- und Vermessungsamt schriftlich mitzuteilen. *
 5
-Bei vollem oder teilweisem Ausschluss eines Gebäudes von der Versicherung bleiben die Rechte des Grundpfandgläubigers bis zur Höhe der versichert gewesenen Leistungen noch für die Dauer eines Jahres gewahrt. Für
-diese Zeit ist die Prämie auch bei vollem Ausschluss ganz geschuldet.
+Bei vollem oder teilweisem Ausschluss eines Gebäudes von der Versicherung bleiben die Rechte des Grundpfandgläubigers bis zur Höhe der
+versichert gewesenen Leistungen noch für die Dauer eines Jahres gewahrt.
+Für diese Zeit ist die Prämie auch bei vollem Ausschluss ganz geschuldet.
 
 11. Freiwillige Versicherung
 § 44
@@ -490,7 +494,8 @@ Einsprache und Beschwerde
 Gegen Verfügungen der Gebäudeversicherung kann innert 20 Tagen seit
 der Mitteilung bei der Gebäudeversicherung Einsprache erhoben werden.
 2
-Gegen Einspracheentscheide der Gebäudeversicherung kann innert 20 Tagen seit der Mitteilung beim Regierungsrat Verwaltungsbeschwerde erhoben werden.
+Gegen Einspracheentscheide der Gebäudeversicherung kann innert 20 Tagen seit der Mitteilung beim Regierungsrat Verwaltungsbeschwerde erhoben
+werden.
 3
 Gegen Entscheide des Regierungsrates kann innert 30 Tagen seit der Mitteilung beim Verwaltungsgericht Verwaltungsgerichtsbeschwerde erhoben
 werden.
@@ -518,7 +523,7 @@ Widerhandlungen
 1
 Widerhandlungen gegen die Vorschriften dieses Gesetzes und die gestützt
 darauf erlassenen Ausführungsvorschriften werden gemäss Art. 292 des
-Strafgesetzbuches1) sowie § 8 des Polizeistrafgesetzes2) geahndet.
+Strafgesetzbuches1) sowie gemäss Übertretungsstrafgesetz2) bestraft. *
 
 15. Schlussbestimmungen
 § 50
@@ -553,7 +558,7 @@ Wohnräume vom 21. Januar 19435) sowie die dazugehörenden Verordnungen und Regi
 5)
 
 SR 311.0
-BGS 311.1
+BGS 312.1
 GS 12, 179
 GS 13, 239
 GS 15, 35
@@ -571,6 +576,7 @@ Beschluss
 29.08.2006
 31.08.2006
 27.10.2011
+23.05.2013
 
 14
 
@@ -582,6 +588,7 @@ Inkrafttreten
 01.01.2007
 01.01.2007
 01.01.2012
+01.10.2013
 
 Element
 Erlass
@@ -591,6 +598,7 @@ Erlass
 § 43 Abs. 4
 § 2bis
 § 16 Abs. 1
+§ 49 Abs. 1
 
 Änderung
 Erstfassung
@@ -599,6 +607,7 @@ geändert
 geändert
 geändert
 eingefügt
+geändert
 geändert
 
 GS Fundstelle
@@ -609,6 +618,7 @@ GS 28, 303
 GS 28, 779
 GS 28, 819
 GS 31, 377
+GS 2013/052
 
 722.11
 
@@ -621,6 +631,7 @@ Erlass
 § 16 Abs. 1
 § 20 Abs. 1
 § 43 Abs. 4
+§ 49 Abs. 1
 
 Beschluss
 20.12.1979
@@ -630,6 +641,7 @@ Beschluss
 27.10.2011
 27.11.1997
 29.08.2006
+23.05.2013
 
 Inkrafttreten
 01.01.1980
@@ -639,12 +651,14 @@ Inkrafttreten
 01.01.2012
 01.01.1998
 01.01.2007
+01.10.2013
 
 Änderung
 Erstfassung
 geändert
 geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -657,5 +671,6 @@ GS 28, 819
 GS 31, 377
 GS 26, 3
 GS 28, 779
+GS 2013/052
 
 15
