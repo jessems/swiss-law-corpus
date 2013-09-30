@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "541.1"
 title: "Gesetz betreffend Massnahmen für Notlagen"
 lang: "de"
-version: "2011-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/541.1/versions/773/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/541.1/versions/1234/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20716"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>betreffend Massnahmen für Notlagen
 
 (Notorganisationsgesetz)
 
-Vom 22. Dezember 1983 (Stand 1. Januar 2011)
+Vom 22. Dezember 1983 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -143,7 +143,7 @@ beschliesst:
 
 ###### § 15 Strafbestimmungen
 
-<sup>1</sup> Wer Vorschriften und Anordnungen der nach diesem Gesetz zuständigen Behörden zuwiderhandelt, wird gemäss § 8 des Polizeistrafgesetzes[^3] mit Busse bestraft.
+<sup>1</sup> Wer Vorschriften und Anordnungen der nach diesem Gesetz zuständigen Behörden zuwiderhandelt, wird gemäss Übertretungsstrafgesetz[^3] bestraft. \*
 
 <sup>2</sup> Weitergehende Strafbestimmungen des Bundes bleiben vorbehalten.
 
@@ -170,6 +170,7 @@ GS 22, 457
 | 25.11.1999 | 01.05.2000 | § 13<sup>bis</sup> | eingefügt | GS 26, 591 |
 | 25.11.1999 | 01.05.2000 | § 13<sup>ter</sup> | eingefügt | GS 26, 591 |
 | 30.09.2010 | 01.01.2011 | § 4 Abs. 3 | aufgehoben | GS 30, 755 |
+| 23.05.2013 | 01.10.2013 | § 15 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -182,8 +183,9 @@ GS 22, 457
 | Titel 6. | 25.11.1999 | 01.05.2000 | eingefügt | GS 26, 591 |
 | § 13<sup>bis</sup> | 25.11.1999 | 01.05.2000 | eingefügt | GS 26, 591 |
 | § 13<sup>ter</sup> | 25.11.1999 | 01.05.2000 | eingefügt | GS 26, 591 |
+| § 15 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
 [^1]: BGS 111.1
 [^2]: Vgl. V zur Sicherstellung der Trinkwasserversorgung in Notlagen; SR 531.32.
-[^3]: BGS 311.1
+[^3]: BGS 312.1
 [^4]: Inkrafttreten am 1. März 1984
