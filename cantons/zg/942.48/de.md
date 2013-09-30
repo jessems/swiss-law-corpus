@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "942.48"
 title: "Gesetz über Spielautomaten und Spiellokale"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.lexfind.ch/tolv/114392/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/114402/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21051"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Gesetz
 über Spielautomaten und Spiellokale
-Vom 25. Februar 1982 (Stand 1. Januar 2008)
+Vom 25. Februar 1982 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -110,8 +110,7 @@ c) Wechsel des Bewilligungsinhabers, Ersatz des Automaten oder Änderung des Ger
 Beim Auswechseln eines Spielautomaten durch ein Gerät des gleichen
 Herstellers und der gleichen Art sowie mit gleichen Eigenschaften behält
 die erteilte Bewilligung für den Rest des angebrochenen Kalenderjahres ihre
-Gültigkeit. Die Sicherheitsdirektion ist innerhalb von 10 Tagen seit der
-Auswechslung des Gerätes zu informieren. *
+Gültigkeit. Die Sicherheitsdirektion ist innerhalb von 10 Tagen seit der Auswechslung des Gerätes zu informieren. *
 § 7
 Entzug der Bewilligung
 1
@@ -261,8 +260,9 @@ Eingang als auch im Spiellokal selbst gut sichtbar angeschlagen sein.
 942.48
 3
 
-Der Bewilligungsinhaber oder sein Stellvertreter sind für die nötigen Kontrollen zur Einhaltung des Spiel- und Zutrittsverbotes verantwortlich. Im
-Zweifelsfall ist ein Altersausweis zu verlangen.
+Der Bewilligungsinhaber oder sein Stellvertreter sind für die nötigen
+Kontrollen zur Einhaltung des Spiel- und Zutrittsverbotes verantwortlich.
+Im Zweifelsfall ist ein Altersausweis zu verlangen.
 § 20
 Standorte für Spielautomaten
 1
@@ -274,9 +274,8 @@ Spielautomaten in Gaststätten
 In Gaststätten dürfen nicht mehr als 2 Spielautomaten, davon nur ein Geldspielautomat, aufgestellt und betrieben werden.
 2
 Diese Automaten müssen in einem Wirtschaftsraum so aufgestellt werden,
-dass sie ohne besondere Vorkehrungen personeller und technischer Art
-ständig vom Bewilligungsinhaber, seinem verantwortlichen Stellvertreter
-oder dem Personal der Gaststätten überwacht werden können.
+dass sie ohne besondere Vorkehrungen personeller und technischer Art ständig vom Bewilligungsinhaber, seinem verantwortlichen Stellvertreter oder
+dem Personal der Gaststätten überwacht werden können.
 3
 Es ist insbesondere verboten, die Automaten in Toilettenräumlichkeiten,
 Gängen, Vorräumen, Garderoben, Treppenhäusern, Gartenwirtschaften, an
@@ -325,7 +324,8 @@ Kontrolle
 1
 Die Polizei überwacht und kontrolliert den Betrieb der diesem Gesetz unterstellten Automaten und der Spiellokale.
 2
-Der Bewilligungsinhaber und seine Mitarbeiter haben den Kontrollorganen jederzeit Zutritt zu gewähren und ihre Arbeit zu erleichtern.
+Der Bewilligungsinhaber und seine Mitarbeiter haben den Kontrollorganen
+jederzeit Zutritt zu gewähren und ihre Arbeit zu erleichtern.
 § 26
 Beschlagnahme
 1
@@ -361,7 +361,8 @@ Ausstehende Gebühren sind trotz eines Entzuges der Bewilligung zu bezahlen.
 § 29
 Strafandrohung
 1
-Wer diesem Gesetz zuwiderhandelt, wird gemäss § 8 des Polizeistrafgesetzes bestraft.
+Wer diesem Gesetz zuwiderhandelt, wird gemäss Übertretungsstrafgesetz 1)
+bestraft. *
 2
 Strafbar ist auch die fahrlässige Übertretung, soweit sie durch den Automatenaufsteller, den Bewilligungsinhaber oder dessen Stellvertreter begangen wird. *
 
@@ -375,10 +376,12 @@ dieses Gesetzes nachzukommen.
 Aufgehobene Erlasse
 1
 Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes sind alle mit ihm in
-Widerspruch stehenden Bestimmungen aufgehoben, insbesondere die Verordnung über die Spiellokale vom 26. November 19541).
+Widerspruch stehenden Bestimmungen aufgehoben, insbesondere die Verordnung über die Spiellokale vom 26. November 19542).
 
 1)
+2)
 
+BGS 312.1
 GS 17, 174
 
 9
@@ -421,6 +424,7 @@ Beschluss
 28.08.2003
 30.11.2006
 30.11.2006
+23.05.2013
 
 Inkrafttreten
 01.07.1982
@@ -448,6 +452,7 @@ Inkrafttreten
 01.01.2004
 01.01.2008
 01.01.2008
+01.10.2013
 
 Element
 Erlass
@@ -475,6 +480,7 @@ Erlass
 § 18 Abs. 2
 § 16
 § 25
+§ 29 Abs. 1
 
 Änderung
 Erstfassung
@@ -502,6 +508,7 @@ geändert
 aufgehoben
 aufgehoben
 totalrevidiert
+geändert
 
 GS Fundstelle
 GS 22, 265
@@ -529,6 +536,7 @@ GS 26, 191
 GS 27, 847
 GS 29, 33
 GS 29, 33
+GS 2013/052
 
 11
 
@@ -560,6 +568,7 @@ Erlass
 § 26 Abs. 1
 § 27 Abs. 1
 § 27 Abs. 2
+§ 29 Abs. 1
 § 29 Abs. 2
 
 12
@@ -589,6 +598,7 @@ Beschluss
 22.12.1998
 06.12.1993
 06.12.1993
+23.05.2013
 30.01.1986
 
 Inkrafttreten
@@ -616,6 +626,7 @@ Inkrafttreten
 01.01.1999
 01.01.1994
 01.01.1994
+01.10.2013
 30.01.1986
 
 Änderung
@@ -640,6 +651,7 @@ geändert
 aufgehoben
 totalrevidiert
 totalrevidiert
+geändert
 geändert
 geändert
 geändert
@@ -670,4 +682,5 @@ GS 29, 33
 GS 26, 191
 GS 24, 325
 GS 24, 325
+GS 2013/052
 GS 22, 737
