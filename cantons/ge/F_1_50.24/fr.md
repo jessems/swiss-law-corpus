@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.24"
 title: "Règlement du centre éducatif de détention et d'observation de la Clairière"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/173829/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/173830/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31277"
 format: "pdf"
 ---
@@ -24,14 +24,13 @@ vu les règles des Nations Unies pour la protection des mineurs privés de liber
 vu la loi fédérale régissant la condition pénale des mineurs, du 20 juin 2003;
 vu les articles 307 et suivants et 314a du code civil suisse, du 10 décembre 1907;
 vu l’article 12 de la constitution de la République et canton de Genève, du 24 mai 1847;
-vu l’article 1, lettre a, du règlement sur la surveillance des mineurs, du 25 mai 1945;
-vu les articles 11 et 12 du règlement de l’institut universitaire de médecine légale, du 18 juillet 1984, (3)
+vu l’article 1, lettre a, du règlement sur la surveillance des mineurs, du 25 mai 1945,
 arrête :
 
 Titre I Dispositions générales
 Art. 1 Affectation
 1 La Clairière est un centre éducatif, de détention et d'observation pour adolescents et adolescentes dans lequel s'exécutent :
-a) la détention préventive;
+a) la détention préventive,
 b) les mandats d'observation en milieu fermé;
 c) les sanctions disciplinaires;
 d) les réintégrations après octroi d'une libération conditionnelle;
@@ -91,8 +90,8 @@ La direction de l'établissement fixe l’horaire des activités éducatives, de
 
 Titre II Régime de l'enfermement
 Chapitre I Principe
-
 Art. 14 Régime ordinaire et exception
+
 1 L'établissement applique un régime d'enfermement différencié en fonction de la nature du placement défini à l'article 1.
 2 Les dispositions des articles 15 à 43 constituent le régime d'enfermement ordinaire.
 3 Lorsque les circonstances l'exigent, une prise en charge individuelle du mineur peut être organisée.
@@ -172,8 +171,8 @@ Art. 28 Frais médicaux
 1 Dans la mesure où ils ne sont pas couverts par l'assurance-maladie du mineur, les frais hospitaliers, médicaux, dentaires et pharmaceutiques sont supportés par ses parents ou ses
 représentants légaux, dans le cadre de leur obligation d'entretien selon les dispositions du code civil, lorsque leur situation de fortune ou de revenu le permet. A défaut, l'autorité de
 placement les prend à sa charge.
-
 2 La prise en charge des coûts des prestations médicales en faveur des mineurs non soumis au droit fédéral (LAMal) est supportée par ses parents ou ses représentants légaux, dans
+
 le cadre de leur obligation d’entretien selon les dispositions du code civil, lorsque leur situation de fortune ou de revenu le permet. A défaut, l’autorité de placement les prend à sa
 charge.
 
@@ -248,8 +247,8 @@ En toute circonstance, les mineurs doivent observer une attitude correcte à l�
 Art. 47 Respect de la tranquillité
 Il est strictement interdit de communiquer en criant à travers les fenêtres.
 Art. 48 Actes prohibés
-
 1 Peuvent faire l'objet de sanctions disciplinaires les infractions au règlement de l'établissement, aux directives complémentaires ou aux instructions de la direction lorsqu'elles
+
 compromettent l'ordre à l'intérieur de l'établissement ainsi que la tranquillité des alentours de l'établissement.
 2 Sont notamment des infractions au sens de l'alinéa 1 :
 a) troubler la tranquillité de l'établissement au sens de l'article 47;
@@ -287,7 +286,7 @@ a) l'avertissement écrit;
 b) la suppression de moments de prise en charge communautaire tels que les repas, les soirées, les loisirs et les ateliers, pour une durée de 1 à 5 jours;
 c) le confinement en cellule avec ou sans prise en charge individuelle pour une durée de 2 à 48 heures;
 d) la mise en cellule d’isolement avec prise en charge individuelle pour une durée de 12 à 48 heures;
-e) la mise en cellule d’isolement sans prise en charge individuelle pour un durée de 12 à 48 heures;
+e) la mise en cellule d’isolement sans prise en charge individuelle pour une durée de 12 à 48 heures;
 f) sur proposition du directeur de l’établissement, le confinement en cellule ou la mise en cellule d’isolement avec ou sans prise en charge individuelle pour une durée de 5 jours
 au plus.
 2 Demeure réservée l’application des lois pénales en cas de crime, délit ou contravention.
@@ -349,14 +348,17 @@ Entrée en vigueur
 01.01.2011
 06.04.2011
 19.12.2012
+25.09.2013
 
 11.11.2008
 01.01.2011
 14.04.2011
 01.01.2013
+01.10.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (5/2, 11/1, 42/3, 51/2, 53/3, 60, 61)
 2. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2, 6/1, 60)
 3. n.t. : cons., 1/2, 2, 6/1, 51/3, 60
 4. n.t. : 4/3, 5/2, 11/1, 42/3, 51/2, 53/3, 60, 61
+5. a. : 6°cons.
