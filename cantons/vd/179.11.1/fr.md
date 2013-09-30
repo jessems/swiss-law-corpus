@@ -1,136 +1,68 @@
 ---
 jurisdiction: "VD"
 number: "179.11.1"
-title: "ARRÊTÉ relatif à l'application de la loi du 20 mai 1957 sur la profession d'agent d'affaires breveté"
+title: "RÈGLEMENT d'application de la loi du 20 mai 1957 sur la profession d'agent d'affaires breveté"
 lang: "fr"
-version: "1982-07-05"
-source: "https://www.lexfind.ch/tolv/111291/fr"
+version: "2013-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/179.11.1?id=1073145c-ef64-4d03-b8fc-c93427b1f7a0"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20717"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 07.09.1973, entrée en vigueur le 07.09.1973 - Etat au 01.04.2004 (en vigueur)
+RÈGLEMENT
 
-ARRÊTÉ
-179.11.1
-relatif à l'application de la loi du 20 mai 1957 sur la profession d'agent d'affaires breveté
-(ALPAg)
-du 7 septembre 1973
+d'application de la loi du 20 mai 1957 sur la profession d'agent d'affaires breveté
 
-LE CONSEIL D'ETAT DU CANTON DE VAUD
+(RLPAg)
 
-vu la loi du 20 mai 1957 sur la profession d'agent d'affaires breveté A
-vu le préavis du Département de la justice, de la police et des affaires militaires B
+du 18 septembre 2013
+
+LE CONSEIL D'ÉTAT DU CANTON DE VAUD
+
+vu la loi du 20 mai 1957 sur la profession d'agent d'affaires breveté (LPAg)[^1]
+
+vu l'article 45 de la loi du 28 octobre 2008 sur la procédure administrative[^2]
+
+vu le préavis du Département de l'intérieur[^3]
+
 arrête
 
-Art. 1
-1
+###### Art. 1
 
-Les présidents des tribunaux d'arrondissement Aet les membres de la Chambre des agents d'affaires brevetés reçoivent une
-indemnité de 40 francs pour chaque inspection des bureaux des agents d'affaires brevetés et, le cas échéant, le paiement de
-leurs frais de déplacement à raison de 40 centimes par km parcouru.
-Art. 2
-1
+<sup>1</sup> Les membres de la Chambre des agents d'affaires brevetés et les tiers chargés d'instruire la procédure disciplinaire (art. 67 al. 3 LPAg[^1] ) sont indemnisés conformément à l'arrêté sur les commissions[^4] .
 
-Les membres de la Chambre des agents d'affaires brevetés reçoivent pour les séances de la Chambre le remboursement de
-leurs frais de déplacement à raison de 40 centimes par km parcouru.
-Art. 3
-1
+###### Art. 2
 
-Les membres de la Chambre et les experts chargés d'une enquête spéciale fournissent des notes détaillées, qui sont visées
-par le président de la Chambre, pour leurs opérations, vacations et déboursés.
-Art. 4
-1
+<sup>1</sup> La Chambre des agents d'affaires brevetés ou son président perçoit un émolument de 100 à 500 francs pour :
 
-Le témoin cité devant la Chambre des agents d'affaires brevetés est indemnisé conformément à l'article 155 du tarif des
-frais en matière judiciaire civile A.
-Art. 5
-1
+- a. l'inscription, la réinscription ou la radiation au tableau des agents d'affaires brevetés ;
+- b. la désignation d'un agent d'affaires breveté suppléant en cas de suspension ou de retrait du droit de pratiquer ;
+- c. toute autre décision.
 
-Les frais d'inspection extraordinaires et d'enquêtes peuvent être mis par le Tribunal cantonal, sur préavis de la Chambre
-des agents d'affaires brevetés, à la charge de l'agent d'affaires breveté qui a provoqué ces mesures.
-Art. 6 1
-1
+<sup>2</sup> L'article 70 LPAg[^1] est réservé.
 
-Les membres de la Commission d'experts sont indemnisés conformément à l'arrêté sur les commissions A.
+###### Art. 3
 
-Art. 7
-1
+<sup>1</sup> Les frais comprennent notamment les honoraires d'experts, les indemnités de témoin et autres dépenses causées par l'administration des preuves.
 
-Le présent arrêté abroge celui du 15 janvier 1946 relatif à l'application de la loi du 18 décembre 1944 sur la profession
-d'agent d'affaires breveté. Il entre en vigueur immédiatement.
+<sup>2</sup> Le témoin cité devant la Chambre des agents d'affaires brevetés est indemnisé conformément à l'article 88 du Tarif des frais judiciaires civils du 28 septembre 2010[^5] .
 
-Tableau des modifications ( ALPAg )
+###### Art. 4
 
-179.11.1
+<sup>1</sup> L'agent d'affaires breveté suppléant établit une note de frais détaillée pour ses opérations, vacations et débours (art. 36 LPAg[^1] ).
 
-en vigueur
-Etat au 01.04.2004
+<sup>2</sup> Si l'indemnisation est prise en charge par l'Etat, elle a lieu conformément à l'arrêté sur les commissions[^4] .
 
-Arrêté relatif à l'application de la loi du 20 mai 1957 sur la profession
-d'agent d'affaires breveté (ALPAg)
+###### Art. 5
 
-179.11.1-01
+<sup>1</sup> L'arrêté du 7 septembre 1973 relatif à l'application de la loi du 20 mai 1957 sur la profession d'agent d'affaires breveté est abrogé.
 
-du 07.09.1973
+###### Art. 6
 
-(RA/FAO 1973 209)
+<sup>1</sup> Le Département de l'intérieur est chargé de l'exécution du présent règlement qui entre en vigueur le 1er octobre 2013.
 
-ev le 07.09.1973
-
-(RA/FAO 1973 209)
-
-modif. en
-
-(RA/FAO 1982 190)
-
-ev le 05.07.1982
-
-(RA/FAO 1982 190)
-
-bloc le 05.07.1982
-Art.
-6
-
-Alinéa(s)
-
-En vigueur le
-
-Etat
-Modification
-
-historique
-
-179.11.1
-
-Tableau des commentaires (ALPAg)
-
-en vigueur
-
-lien vers acte en vigueur
-
-Arrêté relatif à l'application de la loi du 20 mai 1957 sur la profession d'agent
-d'affaires breveté (ALPAg)
-du 07.09.1973
-Préambule
-Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
-Comm. B : Actuellement Département de l'intérieur
-
-Art. 1
-
-lien vers article
-
-Comm. A : Mise à jour par la loi du 17.05.1999 sur l'adaptation terminologique de la législation vaudoise
-ensuite de la réforme de l'organisation judiciaire (RA 1999 159)
-
-Art. 4
-
-lien vers article
-
-Comm. A : Tarif du 28.09.2010 des frais judiciaires civils (RSV 270.11.5)
-
-Art. 6
-
-lien vers article
-
-Comm. A : Arrêté du 19.10.1977 sur les commissions (RSV 172.115.5)
+[^1]: Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (BLV 179.11)
+[^2]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Arrêté du 19.10.1977 sur les commissions (BLV 172.115.5)
+[^5]: Tarif du 28.09.2010 des frais judiciaires civils (BLV 270.11.5)
