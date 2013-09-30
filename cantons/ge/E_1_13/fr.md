@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 1 13"
 title: "Loi sur l’état civil"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/170470/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/170471/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30948"
 format: "pdf"
 ---
@@ -51,8 +51,7 @@ des départements.
 Art. 7 (3) Attributions du département de la sécurité (13)
 Le département est l’autorité compétente dans les cas suivants :
 a) demande de rectification (art. 50, al. 2, ordonnance fédérale); (9)
-b) autorisation d’inhumation, d’incinération ou de transport d’un corps avant l’inscription du décès (art. 86, al. 2, ordonnance fédérale);
-c) communication des changements de bourgeoisie et de nom (art. 131, ordonnance fédérale).
+b) communication des changements de bourgeoisie et de nom (art. 131, ordonnance fédérale). (15)
 Art. 8 (3) Autorité de police
 Le département est l’autorité de police, au sens de l’ordonnance fédérale, dans les cas suivants :
 a) déclaration de naissance (art. 61, al. 3, ordonnance fédérale); (9)
@@ -125,6 +124,7 @@ Entrée en vigueur
 28.11.2010
 03.09.2012
 11.10.2012
+26.04.2013
 
 01.01.2000
 28.02.2006
@@ -132,6 +132,7 @@ Entrée en vigueur
 01.01.2011
 03.09.2012
 01.01.2013
+01.10.2013
 
 Modifications :
 1. n.t. : 7/c, 9
@@ -151,3 +152,4 @@ a. : 3/2
 12. n.t. : 6
 13. n.t. : rectification selon 7C/1, B 2 05 (5, 7 (note))
 14. n.t. : 6
+15. a. : 7/b (d. : 7/c >> 7/b)
