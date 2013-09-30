@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "963.41.1"
 title: "RÈGLEMENT d'application de la loi du 17 novembre 1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels"
 lang: "fr"
-version: "2000-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/e478a8d1-7630-4635-927a-e291ec8d28ce/html"
+version: "2013-10-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a69c3acf-d055-48e5-8aa2-8aac8d2246ed/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20188"
 format: "portal-html"
 ---
@@ -115,9 +115,15 @@ arrête
 
 ###### Art. 16[^12]
 
-<sup>1</sup> Les bâtiments présentant des risques particuliers ou élevés sont exclus de l'assurance à la valeur à neuf prévue à l'article 22 de la loi ou soumis à des conditions particulières fixées par l'Etablissement.
+<sup>1</sup> Les bâtiments présentant des risques particuliers ou élevés sont exclus de l'assurance à la valeur à neuf prévue à l'article 22 de la loi[^1] notamment ceux :
+
+- 1. qui, lors de l'estimation ou après constat sur site, présentent un état d'entretien défectueux ou un degré de vétusté de 30% et plus de la valeur à neuf ;
+- 2. qui sont au bénéfice d'un permis de démolir ;
+- 3. dont la construction n'a pas été achevée ou est interrompue au moment de l'estimation.
 
 <sup>2</sup> …
+
+<sup>3</sup> Lorsque l'Etablissement décide de ne pas assurer un bâtiment en valeur à neuf, il adresse à l'assuré une décision motivée, avec l'indication des voies de recours.
 
 ###### Art. 17[^13]
 
