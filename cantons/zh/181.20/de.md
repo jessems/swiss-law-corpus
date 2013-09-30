@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.20"
 title: "Verordnung über die Wahl der Kirchensynode"
 lang: "de"
-version: "2010-07-01"
-source: "https://zh.odat.ch/cc/181.20-069.html"
+version: "2013-10-01"
+source: "https://zh.odat.ch/cc/181.20-082.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23774"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -88,15 +88,15 @@ Die Bestimmungen des Gesetzes über die politischen Rechte[^3] über die Wahlunt
 
 <sup>2</sup> Die Wahlvorschläge können eingesehen werden.
 
-###### § 12 b. Inhalt
+###### § 12[^4] b. Inhalt
 
 <sup>1</sup> Auf einem Wahlvorschlag dürfen höchstens so viele wählbare Personen genannt sein, als im Wahlkreis Sitze zu besetzen sind.
 
-<sup>2</sup> Jede Person darf höchstens auf einem Wahlvorschlag und dort höchstens einmal genannt sein.
+<sup>2</sup> Jede Person darf höchstens auf einem Wahlvorschlag und dort nur einmal genannt sein.
 
-<sup>3</sup> Vorgeschlagene erklären auf dem entsprechenden Wahlvorschlag, ob sie als Pfarrerin, Pfarrer, Angestellte oder Angestellter im Dienste einer Kirchgemeinde oder der Landeskirche stehen.
+<sup>3</sup> Vorgeschlagene erklären auf dem entsprechenden Wahlvorschlag unterschriftlich, ob sie als Pfarrerin, Pfarrer, Angestellte oder Angestellter im Dienste einer Kirchgemeinde oder der Landeskirche stehen.
 
-###### § 13 c. Gestaltung
+###### § 13[^4] c. Gestaltung
 
 <sup>1</sup> Auf dem Wahlvorschlag wird für jede vorgeschlagene Person aufgeführt:
 
@@ -104,12 +104,10 @@ Die Bestimmungen des Gesetzes über die politischen Rechte[^3] über die Wahlunt
 - b. Geburtsdatum,
 - c. Beruf,
 - d. Angabe gemäss § 12 Abs. 3 dieser Verordnung,
-- e. Adresse.
+- e. Adresse,
+- f. Hinweis, ob die vorgeschlagene Person der Kirchensynode schon bisher angehört hat.
 
-<sup>2</sup> Zudem kann angegeben werden:
-
-- a. Rufname,
-- b. Hinweis, ob die vorgeschlagene Person der Kirchensynode schon bisher angehört hat.
+<sup>2</sup> Zudem kann auf dem Wahlvorschlag der Rufname angegeben werden.
 
 <sup>3</sup> Personen, die einen Wahlvorschlag unterzeichnen, geben Namen, Vornamen, Geburtsdatum und Adresse an und fügen ihre Unterschrift hinzu.
 
@@ -125,7 +123,7 @@ Die Bestimmungen des Gesetzes über die politischen Rechte[^3] über die Wahlunt
 
 ###### § 15 e. Prüfung
 
-<sup>1</sup> Der Kirchenrat prüft, ob die Wahlvorschläge den massgebenden Vorschriften entsprechen, insbesondere ob die vorgeschlagenen Personen wahlfähig sind, die Angaben gemäss § 13 Abs. 1 lit. a, b und e dieser Verordnung mit jenen im Stimmregister übereinstimmen und die Unterzeichnenden stimmberechtigt sind.
+<sup>1</sup> Der Kirchenrat prüft, ob die Wahlvorschläge den massgebenden Vorschriften entsprechen, insbesondere ob die vorgeschlagenen Personen gemäss Art. 20 Abs. 2 der Kirchenordnung[^2] wählbar sind, die Angaben gemäss § 13 Abs. 1 lit. a, b und e dieser Verordnung mit jenen im Stimmregister übereinstimmen und die Unterzeichnenden stimmberechtigt sind.[^4]
 
 <sup>2</sup> Bei einem Mangel setzt der Kirchenrat eine Frist von vier Tagen zur Verbesserung an. Wird ein Mangel binnen Frist nicht behoben, ist der Wahlvorschlag ganz oder teilweise ungültig.
 
@@ -133,7 +131,7 @@ Die Bestimmungen des Gesetzes über die politischen Rechte[^3] über die Wahlunt
 
 ###### § 16 f. Zweite Frist
 
-<sup>1</sup> Der Kirchenrat veröffentlicht die Namen der vorgeschlagenen Personen amtlich und setzt eine Frist von sieben Tagen an, binnen welcher frühere Wahlvorschläge geändert oder zurückgezogen oder neue Wahlvorschläge eingereicht werden können.
+<sup>1</sup> Der Kirchenrat veröffentlicht die Namen der vorgeschlagenen Personen geordnet nach Wahlkreisen und in alphabetischer Reihenfolge amtlich und setzt eine Frist von sieben Tagen an, binnen welcher frühere Wahlvorschläge geändert oder zurückgezogen oder neue Wahlvorschläge eingereicht werden können.[^4]
 
 <sup>2</sup> Nach Ablauf der zweiten Frist können die Wahlvorschläge nicht mehr verändert werden.
 
@@ -151,7 +149,7 @@ Die Bestimmungen des Gesetzes über die politischen Rechte[^3] über die Wahlunt
 
 ###### § 18 Wahlzettel
 
-<sup>1</sup> Sind weniger oder gleich viele Personen zur Wahl vorgeschlagen, wie Sitze im Wahlkreis zu besetzen sind, werden alle vorgeschlagenen Personen in alphabetischer Reihenfolge auf einen amtlichen Wahlzettel gedruckt.
+<sup>1</sup> Sind gleich viele oder weniger Personen zur Wahl vorgeschlagen, wie Sitze im Wahlkreis zu besetzen sind, werden alle vorgeschlagenen Personen in alphabetischer Reihenfolge auf einen amtlichen Wahlzettel gedruckt.[^4]
 
 <sup>2</sup> Auf dem Wahlzettel werden für jede vorgeschlagene Person angegeben:
 
@@ -159,7 +157,7 @@ Die Bestimmungen des Gesetzes über die politischen Rechte[^3] über die Wahlunt
 - b. Geburtsjahr,
 - c. Wohnort,
 - d. Beruf,
-- e. die ergänzenden Angaben gemäss § 13 Abs. 2 dieser Verordnung.
+- e. [^4] die Angaben gemäss § 13 Abs. 1 lit. f sowie § 13 Abs. 2 und 4 dieser Verordnung.
 
 <sup>3</sup> Sind mehr Personen zur Wahl vorgeschlagen, als Sitze zu besetzen sind, wird ein leerer Wahlzettel verwendet und dazu ein Beiblatt verschickt, auf dem die Vorgeschlagenen in alphabetischer Reihenfolge sowie die allfällige Bezeichnung des Wahlvorschlages gemäss § 13 Abs. 4 dieser Verordnung aufgeführt sind. Das Beiblatt ist so zu gestalten, dass eine Verwechslung mit dem amtlichen Wahlzettel ausgeschlossen werden kann.
 
@@ -167,7 +165,7 @@ Die Bestimmungen des Gesetzes über die politischen Rechte[^3] über die Wahlunt
 
 ###### § 19 Stimmabgabe, Auswertung der Wahlzettel, Ermittlung des Wahlergebnisses
 
-Auf die Stimmabgabe, die Auswertung der Wahlzettel und die Ermittlung des Wahlergebnisses sind die Bestimmungen des Gesetzes und der Verordnung über die politischen Rechte[^4] subsidiär anwendbar.
+Auf die Stimmabgabe, die Auswertung der Wahlzettel und die Ermittlung des Wahlergebnisses sind die Bestimmungen des Gesetzes und der Verordnung über die politischen Rechte[^5] subsidiär anwendbar.
 
 ###### § 20 Mitteilung und Veröffentlichung
 
@@ -189,9 +187,11 @@ Auf die Stimmabgabe, die Auswertung der Wahlzettel und die Ermittlung des Wahler
 
 <sup>2</sup> Können auf diese Weise nicht alle Sitze besetzt werden, so findet für die freien Sitze ein Wahlgang gemäss § 23 dieser Verordnung statt.
 
-###### § 22 Nicht besetzte Sitze
+###### § 22[^4] Nicht besetzte Stellen
 
-Lehnt eine Person die Wahl ab oder kann ein Sitz aus anderen Gründen nicht besetzt werden, findet ein zweiter Wahlgang statt.
+<sup>1</sup> Lehnt eine Person die Wahl ab, so gilt diejenige Person als gewählt, die in diesem Wahlkreis unter den gewählten, aber als überzählig ausgeschiedenen Personen das beste Resultat erzielt hat.
+
+<sup>2</sup> Kann ein Sitz nicht besetzt werden, findet ein zweiter Wahlgang statt.
 
 ###### § 23 Zweiter Wahlgang
 
@@ -281,15 +281,13 @@ Rekurskosten werden nur dann erhoben, wenn der Rekurs offensichtlich aussichtslo
 
 Dieser Verordnung widersprechende Verordnungen, Richtlinien, Weisungen und Beschlüsse der Kirchensynode und des Kirchenrates werden mit dem Inkrafttreten dieser Verordnung aufgehoben.
 
-###### § 36 Bezirk Zürich
-
-Die Bezirke Zürich links der Limmat und Zürich rechts der Limmat gelten für die Gesamterneuerungswahlen der Kirchensynode im Jahr 2011 als ein Bezirk im Sinn von § 3 dieser Verordnung.
+###### § 36[^6]
 
 ###### § 37 Ersatzwahlen
 
-<sup>1</sup> Ab dem Inkrafttreten dieser Verordnung werden bis zu den Gesamterneuerungswahlen der Kirchensynode im Jahr 2011 keine Ersatzwahlen mehr durchgeführt.
+1 ... 6
 
-<sup>2</sup> Im Zeitpunkt des Inkrafttretens dieser Verordnung laufende Ersatzwahlen werden nach bisherigem Recht zu Ende geführt.
+<sup>2</sup> Im Zeitpunkt des Inkrafttretens dieser Verordnung und ihrer Änderungen laufende Ersatzwahlen werden nach bisherigem Recht zu Ende geführt.[^4]
 
 ###### § 38 Inkrafttreten
 
@@ -298,4 +296,6 @@ Diese Verordnung tritt am 1. Juli 2010 in Kraft.
 [^1]: OS 65, 172.
 [^2]: LS 181.10.
 [^3]: LS 161.
-[^4]: LS 161.1.
+[^4]: Fassung gemäss B vom 12. März 2013 (OS 68, 306; ABl 2013-04-26). In Kraft seit 1. Oktober 2013.
+[^5]: LS 161.1.
+[^6]: Aufgehoben durch B vom 12. März 2013 (OS 68, 306; ABl 2013-04-26). In Kraft seit 1. Oktober 2013.
