@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "812.10"
 title: "Verordnung über suchtbedingte Abhängigkeiten"
 lang: "de"
-version: "2012-06-29"
-source: "https://www.lexfind.ch/tolv/96950/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/96951/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19084"
 format: "pdf"
 ---
@@ -307,7 +307,12 @@ Februar 2008 und die Artikel 38 und 39 des Gesetzes über die Eingliederung
 behinderter Menschen vom 31. Januar 1991 Anwendung.
 2
 Die Verfolgung und die Beurteilung der Verstösse gegen das BetmG sind in
-der schweizerischen Strafprozessordnung geregelt.
+der schweizerischen Strafprozessordnung geregelt unter Vorbehalt von Absatz
+3. 1
+3
+Die Strafverfolgung und die Ahndung der Verstösse gegen das BetmG
+welche dem Ordnungsbussenverfahren unterliegen, sind im BetmG geregelt.
+Die Agenten der Kantonspolizei sind befugt Ordnungsbussen zu verhängen. 1
 Art. 17
 Aufhebung
 Alle Bestimmungen, die der vorliegenden Verordnung zuwiderlaufen,
@@ -325,13 +330,24 @@ Das Departement ist mit dem Vollzug der vorliegenden Verordnung
 beauftragt.
 2
 Celle-ci sera publiée au Bulletin officiel et entrera en vigueur dès sa
-publication.1
+publication.
 So angenommen im Staatsrat zu Sitten, den 30. Mai 2012.
 Die Präsidentin des Staatsrates: Esther Waeber-Kalbermatten
 Der Staatskanzler: Philipp Spörri
-
+Titel und Änderungen
+Verordnung über suchtbedingte
+Abhängigkeiten vom 19. Juni 2013
 1
+Änderung vom 19.06.2013
 
 Powered by TCPDF (www.tcpdf.org)
 
-Inkrafttreten am 29. Juni 2012
+Veröffentlichung
+GS/VS 2012,145
+
+Inkrafftreten
+29.06.2012
+
+Abl. Nr. 26/2013
+
+01.10.2013
