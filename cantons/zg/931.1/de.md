@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "931.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/931.1/versions/2608/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/931.1/versions/2609/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20178"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Bundesgesetz über den Wald
 
 (EG Waldgesetz)
 
-Vom 17. Dezember 1998 (Stand 1. Januar 2012)
+Vom 17. Dezember 1998 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -129,6 +129,10 @@ beschliesst:
 <sup>3</sup> Die Bewilligung wird erteilt, wenn aufgrund der konkreten Umstände keine übermässige Beeinträchtigung für den Wald als naturnahe Lebensgemeinschaft zu erwarten ist. Die Bewilligung kann mit Auflagen und Bedingungen verbunden werden. Das Amt für Wald und Wild hört vor seinem Entscheid allfällige weitere betroffene Amtsstellen an. \*
 
 <sup>4</sup> Die Zustimmung der Waldeigentumsberechtigten bleibt für alle Veranstaltungen vorbehalten.
+
+###### § 11a \* Nachteilige Waldnutzungen
+
+<sup>1</sup> Nachteilige Nutzungen des Waldes, welche keine Rodung darstellen, jedoch die Funktionen oder die Bewirtschaftung des Waldes gefährden oder beeinträchtigen, sind ohne entsprechende Ausnahmebewilligung verboten.
 
 # 5. Planung, Pflege und Nutzung des Waldes \*
 
@@ -360,7 +364,7 @@ beschliesst:
 
 ###### § 33 Strafbestimmung
 
-<sup>1</sup> Wer gestützt auf § 9 Abs. 3 dieses Gesetzes erlassene Einschränkungen oder Verbote übertritt oder gegen die Melde- oder Bewilligungspflicht nach § 11 dieses Gesetzes verstösst, wird gemäss § 8 des Polizeistrafgesetzes mit Busse bestraft[^14]. Vorbehalten bleibt die ausschliessliche Anwendbarkeit bundesrechtlicher Strafbestimmungen. \*
+<sup>1</sup> Widerhandlungen gegen Bestimmungen dieses Gesetzes werden gemäss Übertretungsstrafgesetz[^14] bestraft. Vorbehalten bleibt die ausschliessliche Anwendbarkeit bundesrechtlicher Strafbestimmungen. \*
 
 <sup>2</sup> Die fahrlässige Tatbegehung ist strafbar.
 
@@ -436,6 +440,8 @@ GS 26, 311
 | 30.06.2011 | 01.01.2012 | § 6 Abs. 2 | geändert | GS 31, 221 |
 | 30.06.2011 | 01.01.2012 | § 29 Abs. 1, d) | geändert | GS 31, 221 |
 | 27.10.2011 | 01.01.2012 | § 18 Abs. 3 | geändert | GS 31, 377 |
+| 23.05.2013 | 01.10.2013 | § 11a | eingefügt | GS 2013/052 |
+| 23.05.2013 | 01.10.2013 | § 33 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -452,6 +458,7 @@ GS 26, 311
 | § 7<sup>bis</sup> Abs. 2 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
 | § 11 Abs. 1 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
 | § 11 Abs. 3 | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
+| § 11a | 23.05.2013 | 01.10.2013 | eingefügt | GS 2013/052 |
 | Titel 5. | 27.09.2007 | 01.01.2008 | geändert | GS 29, 635 |
 | § 12 Abs. 2 | 27.09.2007 | 01.01.2008 | geändert | GS 29, 635 |
 | § 12 Abs. 3 | 27.09.2007 | 01.01.2008 | aufgehoben | GS 29, 635 |
@@ -490,6 +497,7 @@ GS 26, 311
 | § 31 Abs. 1, b) | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
 | § 31 Abs. 1, c) | 08.03.2011 | 01.01.2012 | geändert | GS 31, 77 |
 | § 33 Abs. 1 | 22.12.2005 | 01.01.2007 | geändert | GS 28, 635 |
+| § 33 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
 [^1]: SR 921.0
 [^2]: BGS 111.1
@@ -504,7 +512,7 @@ GS 26, 311
 [^11]: BGS 923.1
 [^12]: SR 921
 [^13]: BGS 721.11
-[^14]: BGS 311.1
+[^14]: BGS 312.1
 [^15]: BGS 211.1
 [^16]: GS 9, 294 (a.BGS III, 611)
 [^17]: Die Änderung ist im entsprechenden Erlass publiziert und wird hier nicht abgedruckt.
