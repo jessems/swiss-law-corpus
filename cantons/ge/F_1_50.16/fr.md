@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 1 50.16"
 title: "Règlement du quartier carcéral psychiatrique"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/172351/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/172352/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31137"
 format: "pdf"
 ---
@@ -24,21 +24,20 @@ vu l’article 3, chiffre 1, lettre d, du concordat sur l’exécution des peine
 vu les articles 1 et 14 de la loi sur l’exécution des peines, la libération conditionnelle et le patronage des détenus libérés, du 22 novembre 1941;
 vu l’article 1, alinéas 3 et 4, de la loi sur l’organisation et le personnel de la prison, du 21 juin 1984;
 vu le règlement sur le régime intérieur de la prison et le statut des personnes incarcérées, du 30 septembre 1985;
-vu la loi sur le régime des personnes atteintes d’affections mentales et sur la surveillance des établissements psychiatriques, du 7 décembre 1979 (ci‑après : la loi);
-vu les articles 11 et 12 du règlement de l’institut universitaire de médecine légale, du 18 juillet 1984,
+vu la loi sur le régime des personnes atteintes d’affections mentales et sur la surveillance des établissements psychiatriques, du 7 décembre 1979 (ci‑après : la loi),
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Rattachement
 1 Le quartier carcéral psychiatrique est une section de la prison de Champ-Dollon. Il est un établissement psychiatrique au sens de la loi.
-2 Il est géré par l’institut universitaire de médecine légale. La surveillance est assurée par le département de la sécurité (4).
+2 Il est géré par le département de santé mentale et de psychiatrie des Hôpitaux universitaires de Genève. La surveillance est assurée par le département de la sécurité. (5)
 Art. 2 But
 Le quartier carcéral psychiatrique dispense des traitements et des soins psychiatriques hospitaliers en milieu pénitentiaire à des malades qui sont détenus ou internés en application de
 l’article 43, chiffre 1, alinéa 2, du code pénal suisse.
 
 Chapitre II Personnel
 Art. 3 Médecins, personnel soignant et administratif
-1 Le directeur de l’institut universitaire de médecine légale désigne :
+1 Le chef du département de santé mentale et de psychiatrie des Hôpitaux universitaires de Genève désigne : (5)
 a) le médecin responsable et les autres médecins;
 b) le personnel soignant et administratif.
 2 En cas de nécessité, les médecins du quartier carcéral psychiatrique peuvent faire appel à des médecins de l’extérieur.
@@ -121,14 +120,17 @@ Entrée en vigueur
 28.02.2006
 18.05.2010
 03.09.2012
+25.09.2013
 
 01.01.1994
 28.02.2006
 18.05.2010
 03.09.2012
+01.10.2013
 
 Modifications :
 1. n.t. : dénomination du département (1/2, 9/3, 14/1-2)
 2. n.t. : rectification selon 7C/1, B 2 05 (1/2, 9/3, 14/1, 14/2)
 3. n.t. : rectification selon 7C/1, B 2 05 (1/2, 9/3, 14/1, 14/2)
 4. n.t. : rectification selon 7C/1, B 2 05 (1/2, 14/1, 14/2)
+5. n.t. : 1/2, 3/1 phr. 1; a. : 7°cons.
