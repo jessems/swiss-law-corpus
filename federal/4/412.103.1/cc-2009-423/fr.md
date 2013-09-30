@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/423"
 title: "Ordonnance du 24 juin 2009 sur la maturité professionnelle fédérale (OMPr)"
 short: "OMPr"
 lang: "fr"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20130801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20130801-fr-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20131001-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sur la maturité professionnelle fédérale
 412.103.1
 
 (OMPr)
-du 24 juin 2009 (Etat le 1er août 2013)
+du 24 juin 2009 (Etat le 1er octobre 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 25, al. 5, de la loi fédérale du 13 décembre 2002 sur la formation
@@ -870,8 +870,8 @@ Commission fédérale de la maturité professionnelle
 
 1 La Commission fédérale de la maturité professionnelle se compose au maximum
 
-de quinze représentants de la Confédération, des cantons, des organisations du
-monde du travail, des écoles professionnelles et des hautes écoles spécialisées.
+de quinze représentants des cantons, des organisations du monde du travail, des
+écoles professionnelles et des hautes écoles spécialisées.5
 2 Elle se constitue elle-même.
 3 Elle assume les tâches et les fonctions définies à l’art. 71 LFPr.
 4 Elle peut présenter des propositions au SEFRI, notamment en ce qui concerne le
@@ -881,10 +881,12 @@ développement ultérieur de la maturité professionnelle.
 
 nelle, notamment avec la Commission fédérale de la formation professionnelle et la
 Commission fédérale pour les responsables de la formation professionnelle.
-
 4
+5
 
 RS 412.101
+Nouvelle teneur selon le ch. I de l’O du 4 sept. 2013, en vigueur depuis le 1er oct. 2013
+(RO 2013 3093).
 
 11
 
@@ -906,10 +908,10 @@ Art. 35
 
 Abrogation et modification du droit en vigueur
 
-1 L’ordonnance du 30 novembre 1998 sur la maturité professionnelle5 est abrogée.
-2 …6
+1 L’ordonnance du 30 novembre 1998 sur la maturité professionnelle6 est abrogée.
+2 …7
 
-Art. 367
+Art. 368
 
 Dispositions transitoires
 
@@ -932,9 +934,9 @@ Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er août 2009.
 
-5
 6
 7
+8
 
 12
 
