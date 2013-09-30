@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "963.41.1"
 title: "RÈGLEMENT d'application de la loi du 17 novembre 1952 concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels"
 lang: "fr"
-version: "2000-01-01"
-source: "https://www.lexfind.ch/tolv/105934/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/105938/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20188"
 format: "pdf"
 ---
 
-Adopté le 13.11.1981, entrée en vigueur le 13.11.1981 - Etat au 01.04.2004 (en vigueur)
+Adopté le 13.11.1981, entrée en vigueur le 13.11.1981 - Etat au 01.10.2013 (en vigueur)
 
 RÈGLEMENT
 963.41.1
@@ -167,11 +167,19 @@ plaque spéciale fournie par l'Etablissement.
 
 Le propriétaire répond de la conservation de cette plaque.
 
-Art. 16 2
+Art. 16 2, 3
 1
 
 Les bâtiments présentant des risques particuliers ou élevés sont exclus de l'assurance à la valeur à neuf prévue à
-l'article 22 de la loi Aou soumis à des conditions particulières fixées par l'Etablissement.
+l'article 22 de la loiA notamment ceux :
+1.
+2.
+3.
+
+qui, lors de l'estimation ou après constat sur site, présentent un état d'entretien défectueux ou un degré de
+vétusté de 30% et plus de la valeur à neuf ;
+qui sont au bénéfice d'un permis de démolir ;
+dont la construction n'a pas été achevée ou est interrompue au moment de l'estimation.
 
 Assurances contre les incendies et les éléments naturels
 
@@ -181,6 +189,10 @@ Assurances contre les incendies et les éléments naturels
 
 …
 
+3
+
+Lorsque l'Etablissement décide de ne pas assurer un bâtiment en valeur à neuf, il adresse à l'assuré une décision motivée,
+avec l'indication des voies de recours.
 Art. 17 2
 1
 
@@ -256,14 +268,14 @@ Art. 28
 
 L'Etablissement peut exiger le renouvellement de toute police datant de plus de dix ans.
 
+963.41.1
+
+R. d'applic. LAIEN
+
 Art. 29
 1
 
 En cas de contestation sur le contenu de la police, l'exemplaire de l'Etablissement fait foi.
-
-963.41.1
-
-R. d'applic. LAIEN
 
 Art. 30 2
 1
@@ -398,7 +410,7 @@ Le Département de la prévoyance sociale et des assurances (Etablissement canto
 du présent règlement qui entre immédiatement en vigueur.
 
 en vigueur
-Etat au 01.04.2004
+Etat au 01.10.2013
 
 Tableau des modifications ( RLAIEN )
 
