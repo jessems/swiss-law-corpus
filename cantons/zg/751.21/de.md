@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "751.21"
 title: "Verordnung über den Strassenverkehr und die Strassensignalisation"
 lang: "de"
-version: "2011-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/751.21/versions/803/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/751.21/versions/1255/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20910"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Strassenverkehr und die Strassensignalisation
 
-Vom 22. Februar 1977 (Stand 1. August 2011)
+Vom 22. Februar 1977 (Stand 1. Oktober 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -232,7 +232,7 @@ beschliesst:
 
 ###### § 25
 
-<sup>1</sup> Wer die auf Grund dieser Verordnung erlassenen Vorschriften oder Verfügungen übertritt, wer insbesondere das Verbot betreffend die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege missachtet, wird, falls auf die Tat nicht eine bundesrechtliche Strafbestimmung anwendbar ist, gemäss § 8 des Polizeistrafgesetzes[^11] bestraft.
+<sup>1</sup> Wer die auf Grund dieser Verordnung erlassenen Vorschriften oder Verfügungen übertritt, wer insbesondere das Verbot betreffend die Verwendung von Motorfahrzeugen ausserhalb der öffentlichen Strassen und Wege missachtet, wird, falls auf die Tat nicht eine bundesrechtliche Strafbestimmung anwendbar ist, gemäss Übertretungsstrafgesetz[^11] bestraft. \*
 
 # 9. Schlussbestimmungen
 
@@ -290,6 +290,7 @@ GS 21, 13
 | 12.07.2011 | 01.08.2011 | § 4 Abs. 2, 6. | eingefügt | GS 31, 199 |
 | 12.07.2011 | 01.08.2011 | § 4a | eingefügt | GS 31, 199 |
 | 12.07.2011 | 01.08.2011 | § 4b | eingefügt | GS 31, 199 |
+| 03.09.2013 | 01.10.2013 | § 25 Abs. 1 | geändert | GS 2013/053 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -335,6 +336,7 @@ GS 21, 13
 | § 22 | 03.06.2008 | 01.01.2009 | totalrevidiert | GS 29, 947 |
 | § 23 | 03.06.2008 | 01.01.2009 | aufgehoben | GS 29, 947 |
 | § 24 Abs. 1 | 29.04.1980 | 02.05.1980 | geändert | GS 21, 407 |
+| § 25 Abs. 1 | 03.09.2013 | 01.10.2013 | geändert | GS 2013/053 |
 
 [^1]: BGS 111.1
 [^2]: SR 741.01
@@ -346,6 +348,6 @@ GS 21, 13
 [^8]: V vom 5. Sept. 1979 über die Strassensignalisation (Signalisationsverordnung) – SSV – (SR 741.21).
 [^9]: SR 741.21
 [^10]: BGS 162.1
-[^11]: BGS 311.1
+[^11]: BGS 312.1
 [^12]: GS 17, 139
 [^13]: GS 13, 451
