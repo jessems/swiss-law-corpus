@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.717"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern im Bereich der individuellen Kostenübernahmegarantien"
 lang: "de"
-version: "2011-08-01"
-source: "https://www.lexfind.ch/tolv/117029/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/117031/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21308"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Verfügung über die Delegation von
 Entscheidungsbefugnissen der Direktion des Innern im
 Bereich der individuellen Kostenübernahmegarantien
-Vom 27. Juni 2011 (Stand 1. August 2011)
+Vom 27. Juni 2011 (Stand 1. Oktober 2013)
 
 Die Direktion des Innern des Kantons Zug,
 gestützt auf §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der
@@ -33,7 +33,8 @@ Aufenthalt in einer sozialen Einrichtung bis zu einer Summe von
 Fr. 50’000.– pro Jahr zu gewähren.
 Ziff. 2
 1
-Bei längerer Abwesenheit der Leiterin oder des Leiters des kantonalen Sozialamtes obliegt die Gewährung einer befristeten individuellen Kostenübernahmegarantie gemäss Ziffer 1 der oder dem für das kantonale Sozialamt zuständigen Juristin oder Juristen im Direktionssekretariat der Direktion des Innern.
+Bei längerer Abwesenheit der Leiterin oder des Leiters des kantonalen Sozialamtes obliegt die Gewährung einer befristeten individuellen Kostenübernahmegarantie gemäss Ziffer 1 der Stellvertreterin oder dem Stellvertreter der Leiterin oder des Leiters des kantonalen Sozialamtes. *
+
 1)
 2)
 3)
@@ -64,18 +65,23 @@ welche vor dem 1. August 2011 beim kantonalen Sozialamt, Abteilung Behindertenhi
 Änderungstabelle - Nach Beschluss
 Beschluss
 27.06.2011
+06.09.2013
 
 Inkrafttreten
 01.08.2011
+01.10.2013
 
 Element
 Erlass
+Ziff. 2 Abs. 1
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 31, 215
+GS 2013/056
 
 3
 
@@ -84,17 +90,22 @@ GS 31, 215
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+Ziff. 2 Abs. 1
 
 4
 
 Beschluss
 27.06.2011
+06.09.2013
 
 Inkrafttreten
 01.08.2011
+01.10.2013
 
 Änderung
 Erstfassung
+geändert
 
 GS Fundstelle
 GS 31, 215
+GS 2013/056
