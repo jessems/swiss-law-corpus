@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/423"
 title: "Verordnung vom 24. Juni 2009 über die eidgenössische Berufsmaturität (Berufsmaturitätsverordnung, BMV)"
 short: "BMV"
 lang: "de"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20130801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20130801-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Verordnung
 412.103.1
 
 (Berufsmaturitätsverordnung, BMV)
-vom 24. Juni 2009 (Stand am 1. August 2013)
+vom 24. Juni 2009 (Stand am 1. Oktober 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 25 Absatz 5 des Berufsbildungsgesetzes vom
@@ -833,8 +833,8 @@ Eidgenössische Berufsmaturitätskommission
 
 1 Die Eidgenössische Berufsmaturitätskommission besteht aus höchstens fünfzehn
 
-Vertreterinnen und Vertretern von Bund, Kantonen, Organisationen der Arbeitswelt,
-Berufsfachschulen und Fachhochschulen.
+Vertreterinnen und Vertretern von Kantonen, Organisationen der Arbeitswelt,
+Berufsfachschulen und Fachhochschulen.5
 2 Sie konstituiert sich selbst.
 3 Sie hat die Aufgaben und Funktionen gemäss Artikel 71 BBG.
 4 Sie
@@ -857,10 +857,10 @@ Art. 35
 
 Aufhebung und Änderung bisherigen Rechts
 
-1 Die Berufsmaturitätsverordnung vom 30. November 19985 wird aufgehoben.
-2 …6
+1 Die Berufsmaturitätsverordnung vom 30. November 19986 wird aufgehoben.
+2 …7
 
-Art. 367
+Art. 368
 
 Übergangsbestimmungen
 
@@ -872,16 +872,14 @@ Berufsmaturandinnen und Berufsmaturanden, die ihre Berufsmaturitätsausbildung v
 
 rigem Recht statt.
 3 Der Rahmenlehrplan wird bis zum 31. Dezember 2012 erlassen.
-4 Die kantonalen Vorschriften werden dieser Verordnung bis zum 31. Dezember
 
-2014 angepasst.
-5 Die Lehrpläne für anerkannte Bildungsgänge werden bis zum 31. Dezember 2014
-
-angepasst.
 5
 6
 7
+8
 
+Fassung gemäss Ziff. I der V vom 4. Sept. 2013, in Kraft seit 1. Okt. 2013
+(AS 2013 3093).
 [AS 1999 1367, 2004 5041]
 Die Änderung kann unter AS 2009 3447 konsultiert werden.
 Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 1. Aug. 2013
@@ -890,9 +888,16 @@ Fassung gemäss Ziff. I der V vom 3. Juli 2013, in Kraft seit 1. Aug. 2013
 11
 
 412.103.1
-Art. 37
 
 Berufsbildung
+
+4 Die kantonalen Vorschriften werden dieser Verordnung bis zum 31. Dezember
+
+2014 angepasst.
+5 Die Lehrpläne für anerkannte Bildungsgänge werden bis zum 31. Dezember 2014
+
+angepasst.
+Art. 37
 
 Inkrafttreten
 

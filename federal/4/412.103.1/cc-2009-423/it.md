@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2009/423"
 title: "Ordinanza del 24 giugno 2009 sulla maturità professionale federale (Ordinanza sulla maturità professionale, OMPr)"
 short: "OMPr"
 lang: "it"
-version: "2013-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20130801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20130801-it-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/423/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2009-423-20131001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla maturità professionale federale
 412.103.1
 
 (Ordinanza sulla maturità professionale, OMPr)
-del 24 giugno 2009 (Stato 1° agosto 2013)
+del 24 giugno 2009 (Stato 1° ottobre 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 25 capoverso 5 della legge del 13 dicembre 20021 sulla formazione
@@ -845,8 +845,8 @@ Commissione federale di maturità professionale
 
 1 La Commissione federale di maturità professionale è composta al massimo di
 
-quindici rappresentanti della Confederazione, dei Cantoni, delle organizzazioni del
-mondo del lavoro, delle scuole professionali e delle scuole universitarie professionali.
+quindici rappresentanti dei Cantoni, delle organizzazioni del mondo del lavoro, delle
+scuole professionali e delle scuole universitarie professionali.5
 2 Essa si costituisce autonomamente.
 3 Essa svolge i compiti e le funzioni secondo l’articolo 71 LFPr.
 4 Essa può presentare proposte alla SEFRI, in particolare per lo sviluppo della matu-
@@ -867,19 +867,22 @@ Art. 35
 
 Abrogazione e modifica del diritto vigente
 
-1 L’ordinanza del 30 novembre 19985 sulla maturità professionale è abrogata.
-2 …6
+1 L’ordinanza del 30 novembre 19986 sulla maturità professionale è abrogata.
+2 …7
 
 5
 6
+7
 
+Nuovo testo giusta il n. I dell’O del 4 set. 2013, in vigore dal 1° ott. 2013
+(RU 2013 3093)
 [RU 1999 1367, 2004 5041]
 La mod. può essere consultata alla RU 2009 3447.
 
 11
 
 412.103.1
-Art. 367
+Art. 368
 
 Istruzione professionale
 
@@ -904,7 +907,7 @@ Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° agosto 2009.
 
-7
+8
 
 12
 
