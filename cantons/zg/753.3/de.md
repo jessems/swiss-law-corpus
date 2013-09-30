@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "753.3"
 title: "Verordnung über die Inbetriebnahme und das Stationieren von Booten"
 lang: "de"
-version: "2008-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/753.3/versions/812/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/753.3/versions/1256/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19895"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Inbetriebnahme und das Stationieren von Booten
 
-Vom 17. Dezember 1974 (Stand 1. Januar 2008)
+Vom 17. Dezember 1974 (Stand 1. Oktober 2013)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -151,7 +151,7 @@ beschliesst:
 
 ###### § 16 Strafbestimmungen
 
-<sup>1</sup> Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss § 8 des Polizeistrafgesetzes[^5] mit Busse bestraft. \*
+<sup>1</sup> Wer gegen die Bestimmungen dieser Verordnung verstösst, wird gemäss Übertretungsstrafgesetz[^5] mit Busse bestraft. \*
 
 <sup>2</sup> Vorbehalten bleiben die Strafbestimmungen des Bundes. \*
 
@@ -193,6 +193,7 @@ GS 20, 483
 | 11.12.2007 | 01.01.2008 | § 15 | totalrevidiert | GS 29, 557 |
 | 11.12.2007 | 01.01.2008 | § 16 Abs. 1 | geändert | GS 29, 557 |
 | 11.12.2007 | 01.01.2008 | § 16 Abs. 2 | geändert | GS 29, 557 |
+| 03.09.2013 | 01.10.2013 | § 16 Abs. 1 | geändert | GS 2013/053 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -214,6 +215,7 @@ GS 20, 483
 | § 14 Abs. 4 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
 | § 15 | 11.12.2007 | 01.01.2008 | totalrevidiert | GS 29, 557 |
 | § 16 Abs. 1 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
+| § 16 Abs. 1 | 03.09.2013 | 01.10.2013 | geändert | GS 2013/053 |
 | § 16 Abs. 2 | 11.12.2007 | 01.01.2008 | geändert | GS 29, 557 |
 | § 17 Abs. 1 | 17.04.2000 | 01.05.2000 | geändert | GS 26, 635 |
 
@@ -221,4 +223,4 @@ GS 20, 483
 [^2]: SR 814. 201
 [^3]: BGS 753.1
 [^4]: BGS 731.1
-[^5]: BGS 311.1
+[^5]: BGS 312.1
