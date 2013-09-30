@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679"
 title: "Legge federale del 1<sup>o</sup> luglio 1966 sulla protezione della natura e del paesaggio (LPN)"
 short: "LPN"
 lang: "it"
-version: "2012-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20120101/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20120101-it-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1966/1637_1694_1679/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1966-1637_1694_1679-20131001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla protezione della natura e del paesaggio
 451
 
 (LPN)1
-del 1° luglio 1966 (Stato 1° gennaio 2012)
+del 1° luglio 1966 (Stato 1° ottobre 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visto l’articolo 24sexies della Costituzione federale2 (Cost.);3
@@ -46,6 +46,7 @@ conservazione dei monumenti storici;
 
 d.8 proteggere la fauna e la flora indigene, nonché la loro diversità
 biologica e il loro spazio vitale naturale;
+
 RU 1966 1679
 1
 Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
@@ -83,7 +84,7 @@ promuovere l’insegnamento e la ricerca nell’ambito della protezione della na
 monumenti storici, nonché la formazione e il perfezionamento
 di specialisti.
 
-Capo I:
+Capo 1:
 Protezione della natura, protezione del paesaggio
 e conservazione dei monumenti storici nell’adempimento
 dei compiti della Confederazione9
@@ -132,8 +133,8 @@ in vigore dal 1° gen. 2004 (RU 2003 4803; FF 2000 2145).
 Nuovo testo giusta il n. 7 dell’all alla LF del 30 apr. 1997 sull’organizzazione dell’azienda
 delle telecomunicazioni della Confederazione, in vigore dal 1° gen. 1998 (RU 1997 2480;
 FF 1996 III 1201).
-Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione delle
-procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
+Introdotto dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
+delle procedure d’approvazione dei piani, in vigore dal 1° gen. 2000 (RU 1999 3071;
 FF 1998 2029).
 
 451
@@ -370,7 +371,6 @@ opere militari
 Per le costruzioni e gli impianti militari esentati dall’obbligo d’autorizzazione giusta l’articolo 126 capoverso 4 della legge militare del
 3 febbraio 199527, l’autorità federale competente non è tenuta a chiedere una perizia.28 Nemmeno è tenuto a fornire documenti per le
 perizie facoltative.
-Art. 1229
 
 Diritto di ricorso
 dei Comuni e
@@ -379,6 +379,7 @@ delle organizzazioni
 
 1 Sono legittimati a ricorrere contro le decisioni delle autorità cantonali
 
+Art. 1229
 o federali:
 a.
 
@@ -428,8 +429,8 @@ RS 510.10
 Nuovo testo giusta il n. 6 dell’all. alla L militare del 3 feb. 1995, in vigore dal
 1° gen. 1996 (RU 1995 4093; FF 1993 IV 1).
 Nuovo testo giusta il n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007
-(RU 2007 2701; FF 2005 4777 4817) e dal 1° lug. 2010 per le attività economiche di cui
-alla lett. b n. 2 (n. III cpv. 3 di detta mod.).
+e dal 1° lug. 2010 per le attività economiche di cui alla lett. b n. 2 (RU 2007 2701;
+FF 2005 4777 4817).
 Introdotto dal n. I della LF del 24 mar. 1995 (RU 1996 224; FF 1991 III 897). Nuovo testo
 giusta il n. II 1 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007(RU 2007 2701;
 FF 2005 4777 4817).
@@ -571,7 +572,7 @@ FF 2005 4777 4817).
 
 Legge federale
 
-Capo II:
+Capo 2:
 Promovimento della protezione della natura,
 della protezione del paesaggio e della conservazione
 dei monumenti storici da parte della Confederazione
@@ -731,7 +732,7 @@ Il Consiglio federale fissa i casi nei quali la commissione competente
 può effettuare una perizia di propria iniziativa o a richiesta di terzi,
 previo consenso dell’autorità cantonale competente.
 
-Capo III: Protezione della fauna e della flora indigene
+Capo 3: Protezione della fauna e della flora indigene
 Art. 18
 Protezione di
 specie animali e
@@ -994,7 +995,7 @@ forestiere a un luogo o al Paese è necessario un permesso del Consiglio
 federale. Questa disposizione non concerne i chiusi, i giardini, i parchi
 né le aziende agricole e forestali.
 
-Capo IIIa:69
+Capo 3a:69
 Paludi e zone palustri di particolare bellezza e
 d’importanza nazionale
 Art. 23a
@@ -1032,13 +1033,15 @@ con i Cantoni i quali, dal canto loro, consultano i proprietari fondiari
 interessati.
 
 66
+
 67
 68
 
 69
 
 Per. abrogato dal n. I 3 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
-delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029).
+delle procedure d’approvazione dei piani, con effetto dal 1° gen. 2000 (RU 1999 3071;
+FF 1998 2029).
 Nuovo testo giusta il n. 6 dell’all. alla L militare del 3 feb. 1995, in vigore dal 1° gen.
 1996 (RU 1995 4093; FF 1993 IV 1).
 Nuovo testo giusta l’art. 27 n. 2 della LF del 20 giu. 1986 su la caccia e la protezione dei
@@ -1143,7 +1146,7 @@ d.
 gli impianti infrastrutturali occorrenti per l’applicazione delle
 lettere a a c.
 
-Capo IIIb:74 Parchi d’importanza nazionale
+Capo 3b:74 Parchi d’importanza nazionale
 Art. 23e
 Definizione e
 categorie
@@ -1379,7 +1382,7 @@ RS 454
 
 Protezione della natura e del paesaggio
 
-Capo IV: Disposizioni penali
+Capo 4: Disposizioni penali
 Art. 2476
 Delitti
 
@@ -1396,13 +1399,15 @@ sensi dell’articolo 21.
 
 c.79 distrugge o danneggia in modo grave una rarità naturale o antichità sotterrate di pregio scientifico80 (art. 724 cpv. 1 Codice
 civile svizzero, CC81).
-d.82 importa o esporta, fa transitare nel Paese o entra in possesso di
-piante o prodotti vegetali menzionati negli allegati I–III della
-Convenzione del 3 marzo 197383 sul commercio internazionale
-delle specie di fauna e di flora selvatiche minacciate di estinzione violandone le disposizioni.
+d.82 ...
 2 Se l’autore ha agito per negligenza, la pena è della multa sino a
 
-40 000 franchi.84
+40 000 franchi.83
+Art. 24a84
+Contravvenzioni
+
+È punito con la multa fino a 20 000 franchi chiunque:
+a.
 
 76
 77
@@ -1413,14 +1418,19 @@ delle specie di fauna e di flora selvatiche minacciate di estinzione violandone 
 80
 81
 82
+
 83
+
 84
 
 20
 
+disattende una condizione o un onere che, richiamata la presente disposizione penale, gli sono imposti nell’assegnazione
+di un sussidio federale;
+
 Nuovo testo giusta il n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988
 (RU 1988 254; FF 1985 II 1261).
-Nuovo testo giusta l'art. 333 del Codice penale (RU 54 799, 57 1408 e CS 3 187; FF 1918
+Nuovo testo giusta l’art. 333 del Codice penale (RU 54 799, 57 1408 e CS 3 187; FF 1918
 II 1), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459;
 FF 1999 1669).
 Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
@@ -1431,27 +1441,20 @@ dal 1° giu. 2005 (RU 2005 1869; FF 2002 457).
 Testo rettificato dalla Commissione di redazione dell’AF (art. 58 cpv. 1 LParl;
 RS 171.10).
 RS 210
-Introdotta dal n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152;
-FF 1995 IV 589)
-RS 0.453
-Nuovo testo giusta l'art. 333 del Codice penale (RU 54 799, 57 1408 e CS 3 187; FF 1918
+Introdotta dal n. I della LF del 21 giu. 1996 (RU 1997 1152; FF 1995 IV 589). Abrogata
+dal n. 1 dell’all. 1 alla LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di
+flora protette, con effetto dal 1° ott. 2013 (RU 2013 3095; FF 2011 6219).
+Nuovo testo giusta l’art. 333 del Codice penale (RU 54 799, 57 1408 e CS 3 187; FF 1918
 II 1), nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459;
 FF 1999 1669).
+Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254;
+FF 1985 II 1261).
 
 451
 
 Legge federale
 
-Art. 24a85
-Contravvenzioni
-
-È punito con la multa fino a 20 000 franchi chiunque:
-a.
-
-disattende una condizione o un onere che, richiamata la presente disposizione penale, gli sono imposti nell’assegnazione
-di un sussidio federale;
-
-b.86 contravviene a una disposizione esecutiva emanata in virtù
+b.85 contravviene a una disposizione esecutiva emanata in virtù
 degli articoli 16, 18, 18a, 18b, 18c, 19, 20, 23c, 23d e 25a e la
 cui violazione è stata dichiarata punibile.
 c.
@@ -1459,7 +1462,7 @@ c.
 senza averne diritto compie un atto sottoposto all’obbligo di un
 permesso giusta gli articoli 19, 22 capoverso 1 o 23.
 
-Art. 24b87
+Art. 24b86
 Applicazione a
 persone
 giuridiche e a
@@ -1467,62 +1470,33 @@ società
 commerciali
 
 Sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo
-197488 sul diritto penale amministrativo.
+197487 sul diritto penale amministrativo.
 
-Art. 24c89
+Art. 24c88
 Confisca
 
-È applicabile l’articolo 69 del Codice penale svizzero90 sulla confisca
+È applicabile l’articolo 69 del Codice penale svizzero89 sulla confisca
 degli oggetti e dei vantaggi pecuniari illecitamente ottenuti.
-Art. 24 d 91
+Art. 24 d 90
 
 Azione penale
 
 1 L’azione penale spetta ai Cantoni.
-2 L’Ufficio federale di veterinaria92 persegue e punisce i reati di cui
+2 ...91
 
-all’articolo 24 capoverso 1 lettera d conformemente alla legge federale
-del 22 marzo 197493 sul diritto penale amministrativo. Se, nel contempo, vi è infrazione doganale, l’inchiesta è condotta dall’Am-
+Art. 24e92
+Ripristino
 
 85
 86
 87
 88
-89
 
+89
 90
 91
+
 92
-93
-
-Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254;
-FF 1985 II 1261).
-Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997
-(RU 1997 1152; FF 1995 IV 589)
-Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254;
-FF 1985 II 1261).
-RS 313.0
-Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo
-testo giusta l'art. 334 del Codice penale (RU 54 799, 57 1408 e CS 3 187; FF 1918 II 1),
-nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459;
-FF 1999 1669).
-RS 311.0
-Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254;
-FF 1985 II 1261).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16
-cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RS 170.512.1).
-RS 313.0
-
-21
-
-451
-
-Protezione della natura e del paesaggio
-
-ministrazione delle dogane che emana anche il decreto penale con
-procedura abbreviata.94
-Art. 24e95
-Ripristino
 
 Indipendentemente da un procedimento penale, chiunque danneggia
 una rarità naturale o un monumento protetti giusta la presente legge,
@@ -1536,14 +1510,39 @@ b.
 
 assumersi i costi per la riparazione dei danni;
 
+Nuovo testo giusta il n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997
+(RU 1997 1152; FF 1995 IV 589)
+Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254;
+FF 1985 II 1261).
+RS 313.0
+Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo
+testo giusta l’art. 334 del Codice penale (RU 54 799, 57 1408 e CS 3 187; FF 1918 II 1),
+nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459;
+FF 1999 1669).
+RS 311.0
+Introdotto dal n. I della LF del 19 giu. 1987, in vigore dal 1° feb. 1988 (RU 1988 254;
+FF 1985 II 1261).
+Introdotto dal n. I della LF del 21 giu. 1996 (RU 1997 1152; FF 1995 IV 589). Abrogato
+dal n. 1 dell’all. 1 alla LF del 16 mar. 2012 sulla circolazione delle specie di fauna e di
+flora protette, con effetto dal 1° ott. 2013 (RU 2013 3095; FF 2011 6219).
+Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo
+testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224;
+FF 1991 III 897).
+
+21
+
+451
+
+Protezione della natura e del paesaggio
+
 c.
 
 fornire un adeguato risarcimento se i danni non possono essere
 riparati.
 
-Capo V: Organizzazione e informazione96
-Art. 2597
-Organizzazione98
+Capo 5: Organizzazione e informazione93
+Art. 2594
+Organizzazione95
 
 1 Il Consiglio federale designa una o più commissioni consultive per la
 
@@ -1552,7 +1551,7 @@ dei monumenti storici.
 2 I Cantoni designano i servizi incaricati della protezione della natura e
 
 del paesaggio e della conservazione dei monumenti storici.
-Art. 25a99
+Art. 25a96
 Informazione e
 consulenza
 
@@ -1566,36 +1565,8 @@ raccomandano misure appropriate di protezione e conserva-
 
 zione.
 
-94
-95
-
-96
-97
-98
-99
-
-22
-
-Introdotto dal n. I della LF del 21 giu. 1996, in vigore dal 1° lug. 1997 (RU 1997 1152;
-FF 1995 IV 589).
-Introdotto dal n. I della LF del 19 giu. 1987 (RU 1988 254; FF 1985 II 1261). Nuovo testo
-giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224;
-FF 1991 III 897).
-Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155; FF 1993 II 1213).
-Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
-(RU 1996 224; FF 1991 III 897).
-Introdotto dal n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155; FF 1993 II 1213).
-Introdotto dal n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
-(RU 1997 1155; FF 1993 II 1213).
-
-451
-
-Legge federale
-
-Capo VI: Disposizioni finali
-Art. 25b100
+Capo 6: Disposizioni finali
+Art. 25b97
 Ripristino di
 paludi e zone
 palustri
@@ -1605,47 +1576,63 @@ palustri
 configurazione del terreno realizzati dopo il 1° giugno 1983 nelle
 paludi e nelle zone palustri di particolare bellezza e d’importanza
 nazionale contrari agli scopi della protezione e non autorizzati con
-decisione passata in giudicata in base a zone d’utilizzazione corrispondenti alla legge federale del 22 giugno 1979101 sulla pianificazione del
+decisione passata in giudicata in base a zone d’utilizzazione corrispondenti alla legge federale del 22 giugno 197998 sulla pianificazione del
 territorio.
 2 Nella zona palustre di Rothenthurm i Cantoni di Svitto e Zugo desi-
 
 gnano gli impianti, le costruzioni e le modifiche della configurazione
+93
+94
+95
+96
+97
+98
+
+22
+
+Nuovo testo giusta il n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
+(RU 1997 1155; FF 1993 II 1213).
+Nuovo testo giusta il n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
+(RU 1996 224; FF 1991 III 897).
+Introdotto dal n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
+(RU 1997 1155; FF 1993 II 1213).
+Introdotto dal n. 1 dell’all. alla LF del 21 dic. 1995, in vigore dal 1° lug. 1997
+(RU 1997 1155; FF 1993 II 1213).
+Originario art. 25a. Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996
+(RU 1996 224; FF 1991 III 897).
+RS 700
+
+451
+
+Legge federale
+
 del terreno realizzati dopo il 1° giugno 1983 e rientranti nell’ambito
-d’applicazione della disposizione transitoria dell’articolo 24sexies capoverso 5 della Costituzione federale102.
+d’applicazione della disposizione transitoria dell’articolo 24sexies capoverso 5 della Costituzione federale99.
 3 Il ripristino dello stato originario è disposto dall’autorità cantonale o
 
 federale che sarebbe competente per decidere circa l’autorizzazione o
 l’esecuzione di corrispondenti progetti. In caso di ripristino dello stato
 originario dev’essere osservato il principio della proporzionalità.
-Art. 25c103
+Art. 25c100
 Art. 26
 Entrata in
-vigore104
+vigore101
 
 Il Consiglio federale stabilisce il giorno dell’entrata in vigore della
 presente legge. Esso dà le disposizioni d’applicazione necessarie.
-Data dell’entrata in vigore: 1° gennaio 1967105
+Data dell’entrata in vigore: 1° gennaio 1967102
 
-100
-101
-102
-103
+99
 
-104
-105
-
-Originariamente art. 25a. Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal
-1° feb. 1996 (RU 1996 224; FF 1991 III 897).
-RS 700
 [CS 1 3; RU 1962 803, 1988 352]. Vedi ora l’art. 78 cpv. 5 della Cost. del 18 apr. 1999
 (RS 101).
-Introdotto dal n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica (RU 2003
+100 Introdotto dal n. 2 dell’all. alla L del 21 mar. 2003 sull’ingegneria genetica (RU 2003
 4803; FF 2000 2145). Abrogato dal n. 43 dell’all. alla L del 17 giu. 2005 sul Tribunale
 amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001
 3764).
-Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224;
+101 Introdotto dal n. I della LF del 24 mar. 1995, in vigore dal 1° feb. 1996 (RU 1996 224;
 FF 1991 III 897).
-DCF del 27 dic. 1966.
+102 DCF del 27 dic. 1966.
 
 23
 
