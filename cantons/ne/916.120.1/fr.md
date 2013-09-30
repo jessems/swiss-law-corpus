@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "916.120.1"
 title: "Arrêté concernant les appellations d'origine contrôlée des vins de Neuchâtel"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/60821/fr"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/60822/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11510"
 format: "pdf"
 ---
@@ -20,7 +20,7 @@ de Neuchâtel
 
 Etat au
 er
-1 août 2013
+1 octobre 2013
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
 vu l’ordonnance sur la viticulture et l'importation de vin (ordonnance sur le vin),
@@ -369,6 +369,12 @@ Le présent arrêté entre immédiatement en vigueur.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
+Modification temporaire du 16 octobre 201311)
+Pour le coupage des vins AOC issus de la récolte 2013, et en dérogation à
+l'article 10, alinéa 2, le coupage des vins blancs AOC autre que Chasselas
+AOC est autorisé jusqu'à concurrence de 10% avec des vins blancs issus du
+même cépage et de même catégorie.
+
 9)
 
 FO 2008 N° 32
@@ -376,7 +382,10 @@ La désignation du département a été adaptée en application de l'article 12 
 attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
 er
 (FO 2013 N° 31), avec effet au 1 août 2013.
-
+11)
+er
+Introduit selon A du 16 octobre 2013 (FO 2013 N° 43) avec effet rétroactif au 1 octobre
+2013
 10)
 
 5
