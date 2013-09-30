@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "842.6"
 title: "Gesetz betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/842.6/versions/366/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/842.6/versions/1241/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20130"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>betreffend individuelle Prämienverbilligung in der Krankenpflegeversicherung
 
-Vom 15. Dezember 1994 (Stand 1. Januar 2012)
+Vom 15. Dezember 1994 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -194,7 +194,7 @@ beschliesst:
 
 ###### § 19 Strafbestimmung
 
-<sup>1</sup> Zuwiderhandlungen gegen dieses Gesetz sind gemäss § 8 des Polizeistrafgesetzes vom 26. Februar 1981[^10] strafbar.
+<sup>1</sup> Zuwiderhandlungen gegen dieses Gesetz sind gemäss Übertretungsstrafgesetz[^10] strafbar. \*
 
 # 4. Rechtspflege
 
@@ -245,6 +245,7 @@ GS 25, 31
 | 29.05.2008 | 01.01.2009 | § 7<sup>bis</sup> Abs. 1 | geändert | GS 29, 996 |
 | 27.10.2011 | 01.01.2012 | § 9 Abs. 4 | eingefügt | GS 31, 389 |
 | 27.10.2011 | 01.01.2012 | § 11 Abs. 1<sup>bis</sup> | eingefügt | GS 31, 389 |
+| 23.05.2013 | 01.10.2013 | § 19 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -273,6 +274,7 @@ GS 25, 31
 | § 10 Abs. 3 | 27.05.2004 | 01.01.2005 | geändert | GS 28, 191 |
 | § 11 Abs. 1 | 27.05.2004 | 01.01.2005 | geändert | GS 28, 191 |
 | § 11 Abs. 1<sup>bis</sup> | 27.10.2011 | 01.01.2012 | eingefügt | GS 31, 389 |
+| § 19 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 
 [^1]: SR 832.112
 [^2]: SR 832.112.4
@@ -283,6 +285,6 @@ GS 25, 31
 [^7]: BGS 826.25
 [^8]: BGS 632.1
 [^9]: § 5 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über die Krankenversicherung (BGS 842.1)
-[^10]: BGS 311.1
+[^10]: BGS 312.1
 [^11]: GS 20, 125
 [^12]: GS 15, 469; die Änderung ist mit dem StG vom 25. Mai 2000 obsolet.
