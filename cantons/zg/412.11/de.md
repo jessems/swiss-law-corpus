@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "412.11"
 title: "Schulgesetz"
 lang: "de"
-version: "2013-08-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/412.11/versions/1211/show_as_json"
+version: "2013-10-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/412.11/versions/1334/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20621"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 27. September 1990 (Stand 1. August 2013)
+Vom 27. September 1990 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 
@@ -675,6 +675,7 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 - c) beschliesst Rahmenbedingungen zum Qualitätsentwicklungskonzept der gemeindlichen Schulen und überprüft die Einhaltung;
 - d) legt die Schwerpunkte für die externe Evaluation fest;
 - e) \* …
+- e1) erlässt für die gemeindlichen Schulen die Lehrpläne mit Stundentafeln und genehmigt die Lehrpläne mit Stundentafeln der ersten zwei Jahreskurse des 6-jährigen Gymnasiums[^14];
 - f) \* legt den entsprechenden Weiterbildungsbedarf für die Lehrpersonen fest und ordnet notwendige Nachqualifikationen der amtierenden Lehrpersonen für bestimmte Lehrtätigkeiten an;
 - g) \* legt die Anzahl Wochenlektionen für den Religionsunterricht fest;
 - h) \* legt für die öffentlich-rechtlichen Schulen die Schulferien fest;
@@ -756,7 +757,7 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 <sup>1</sup> Der Kanton schafft die Voraussetzungen für den Zugang von Zuger Studenten zu den Hochschulen.
 
-<sup>2</sup> Zu diesem Zweck beteiligt er sich an der Interkantonalen Vereinbarung über Hochschulbeiträge[^14].
+<sup>2</sup> Zu diesem Zweck beteiligt er sich an der Interkantonalen Vereinbarung über Hochschulbeiträge[^15].
 
 # 4. Privatschulen und Privatschulung \*
 
@@ -770,7 +771,7 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 ###### § 75 \* Kindergarten, Primarstufe und Sekundarstufe I
 
-<sup>1</sup> Privatschulen und Privatschulung im Bereich des obligatorischen Kindergartens, der Primar- und der Sekundarstufe I werden anerkannt bzw. bewilligt, wenn sie einen Unterricht gewährleisten, der den Anforderungen der öffentlich-rechtlichen Schulen gerecht wird. Für die Bewilligung der Privatschulung müssen besondere Gründe vorliegen. Es gelten besondere Bestimmungen[^15]. \*
+<sup>1</sup> Privatschulen und Privatschulung im Bereich des obligatorischen Kindergartens, der Primar- und der Sekundarstufe I werden anerkannt bzw. bewilligt, wenn sie einen Unterricht gewährleisten, der den Anforderungen der öffentlich-rechtlichen Schulen gerecht wird. Für die Bewilligung der Privatschulung müssen besondere Gründe vorliegen. Es gelten besondere Bestimmungen[^16]. \*
 
 <sup>2</sup> Die Privatschulen prüfen und beurteilen periodisch in eigener Verantwortung auf der Basis von Standards ihre Qualität und legen Rechenschaft über ihre Zielerreichung ab (interne Evaluation).
 
@@ -805,13 +806,13 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 <sup>1</sup> Wenn eine Gemeinde Kinder zur Erfüllung der Schulpflicht einer Privatschule zuweist, gewährt der Kanton der Gemeinde die Normpauschale. \*
 
-<sup>2</sup> Anerkannten Privatschulen, die im Kanton Zug den Unterricht der obligatorischen Schulzeit anbieten, können Beiträge gewährt werden, um die Schulgeldbeiträge der Zuger Schüler zu reduzieren. Der Kantonsbeitrag pro Schüler entspricht der Hälfte der Normpauschale pro Schulkind gemäss § 3 Abs. 1 des Gesetzes über das Dienstverhältnis und die Besoldung von Lehrpersonen an den gemeindlichen Schulen (Lehrpersonalgesetz)[^16]. \*
+<sup>2</sup> Anerkannten Privatschulen, die im Kanton Zug den Unterricht der obligatorischen Schulzeit anbieten, können Beiträge gewährt werden, um die Schulgeldbeiträge der Zuger Schüler zu reduzieren. Der Kantonsbeitrag pro Schüler entspricht der Hälfte der Normpauschale pro Schulkind gemäss § 3 Abs. 1 des Gesetzes über das Dienstverhältnis und die Besoldung von Lehrpersonen an den gemeindlichen Schulen (Lehrpersonalgesetz)[^17]. \*
 
 <sup>3</sup> Diese Schulen können die obligatorischen kantonalen Lehrmittel für die Zuger Schüler zu den gleichen Bedingungen beziehen wie die gemeindlichen Schulen. \*
 
 ###### § 79 Auslandschweizerschulen
 
-<sup>1</sup> Der Kanton kann im Sinne des Bundesgesetzes über die Förderung der Auslandschweizerschulen[^17] das Patronat über eine Auslandschweizerschule übernehmen.
+<sup>1</sup> Der Kanton kann im Sinne des Bundesgesetzes über die Förderung der Auslandschweizerschulen[^18] das Patronat über eine Auslandschweizerschule übernehmen.
 
 <sup>2</sup> Die Qualität der Schule wird periodisch durch eine fachliche Aussensicht geprüft, und es werden Massnahmen zur Qualitätsentwicklung vorgeschlagen (externe Evaluation). \*
 
@@ -841,7 +842,7 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 ###### § 83 Grundsatz
 
-<sup>1</sup> Die Rechtspflege richtet sich nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^18], soweit dieses Gesetz nicht ausdrücklich eine Ausnahme vorsieht.
+<sup>1</sup> Die Rechtspflege richtet sich nach den Bestimmungen des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz)[^19], soweit dieses Gesetz nicht ausdrücklich eine Ausnahme vorsieht.
 
 ###### § 84 \* Einsprache
 
@@ -877,7 +878,7 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 ###### § 87 Strafbestimmungen
 
-<sup>1</sup> Soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden, wird mit Busse gemäss § 8 des Polizeistrafgesetzes[^19] bestraft:
+<sup>1</sup> Soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden, wird gemäss Übertretungsstrafgesetz[^20] bestraft: \*
 
 - a) wer ein Kind an der Erfüllung der Schulpflicht hindert;
 - b) wer als gesetzlicher Vertreter ein Kind vorsätzlich oder fahrlässig nicht zum Schulbesuch oder zur Befolgung von Anordnungen der Schulbehörden anhält;
@@ -889,13 +890,13 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieses Gesetzes werden folgende Erlasse aufgehoben:
 
-- a) das Schulgesetz für den Kanton Zug vom 31. Oktober 1968[^20];
-- b) das Gesetz betreffend Förderung freiwilliger Hauswirtschaftskurse vom 17. Dezember 1981[^21];
-- c) der Kantonsratsbeschluss über die Genehmigung der mit den zugerischen Seminaren und dem Evangelischen Lehrerseminar Zürich abgeschlossenen Verträge vom 17. September 1970[^22];
-- d) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten am Lehrerseminar St. Michael, Zug, vom 5. Juli 1973[^23];
-- e) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten an den Lehrerseminaren Bernarda Menzingen und Heiligkreuz Cham vom 28. November 1985[^24];
-- f) der Kantonsratsbeschluss über die Erhöhung der Studienbeiträge an die Lehramtskandidaten der Lehrerinnenseminare Bernarda Menzingen und Heiligkreuz Cham sowie des Evangelischen Lehrerseminars Zürich vom 5. Juli 1973[^25];
-- g) der Kantonsratsbeschluss betreffend Beiträge an ausserkantonale höhere Schulen vom 23. Februar 1978[^26].
+- a) das Schulgesetz für den Kanton Zug vom 31. Oktober 1968[^21];
+- b) das Gesetz betreffend Förderung freiwilliger Hauswirtschaftskurse vom 17. Dezember 1981[^22];
+- c) der Kantonsratsbeschluss über die Genehmigung der mit den zugerischen Seminaren und dem Evangelischen Lehrerseminar Zürich abgeschlossenen Verträge vom 17. September 1970[^23];
+- d) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten am Lehrerseminar St. Michael, Zug, vom 5. Juli 1973[^24];
+- e) der Kantonsratsbeschluss über die Ausbildung von Zuger Lehramtskandidaten an den Lehrerseminaren Bernarda Menzingen und Heiligkreuz Cham vom 28. November 1985[^25];
+- f) der Kantonsratsbeschluss über die Erhöhung der Studienbeiträge an die Lehramtskandidaten der Lehrerinnenseminare Bernarda Menzingen und Heiligkreuz Cham sowie des Evangelischen Lehrerseminars Zürich vom 5. Juli 1973[^26];
+- g) der Kantonsratsbeschluss betreffend Beiträge an ausserkantonale höhere Schulen vom 23. Februar 1978[^27].
 
 ###### § 89 \* Übergangsbestimmungen
 
@@ -916,7 +917,7 @@ Die Eröffnung neuer und die Aufhebung bestehender Abteilungen sind der Direktio
 
 In diesen Fällen gelten die Bestimmungen über das Genehmigungsverfahren und die Höhe der Beiträge des bisherigen Rechts (GS 22, 693) weiter.
 
-<sup>2</sup> ...[^27]
+<sup>2</sup> ...[^28]
 
 ###### § 90 Inkrafttreten
 
@@ -1185,6 +1186,7 @@ GS 23, 693
 | 23.05.2013 | 01.08.2013 | § 85 Abs. 1, a), 6. | eingefügt | GS 2013/046 |
 | 23.05.2013 | 01.08.2013 | § 85 Abs. 1, a), 7. | eingefügt | GS 2013/046 |
 | 23.05.2013 | 01.08.2013 | § 85 Abs. 1, a), 8. | eingefügt | GS 2013/046 |
+| 23.05.2013 | 01.10.2013 | § 87 Abs. 1 | geändert | GS 2013/052 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1445,6 +1447,7 @@ GS 23, 693
 | § 85 Abs. 1, a), 7. | 23.05.2013 | 01.08.2013 | eingefügt | GS 2013/046 |
 | § 85 Abs. 1, a), 8. | 23.05.2013 | 01.08.2013 | eingefügt | GS 2013/046 |
 | § 86 | 03.05.2007 | 01.08.2007 | totalrevidiert | GS 29, 255 |
+| § 87 Abs. 1 | 23.05.2013 | 01.10.2013 | geändert | GS 2013/052 |
 | § 89 | 27.09.2001 | 08.12.2001 | eingefügt | GS 27, 251 |
 | § 89<sup>bis</sup> | 30.08.2007 | 01.01.2008 | eingefügt | GS 29, 370 |
 
@@ -1461,17 +1464,18 @@ GS 23, 693
 [^11]: BGS 412.31
 [^12]: BGS 412.112
 [^13]: BGS 412.112
-[^14]: SR 414.23
-[^15]: BGS 412.112
-[^16]: BGS 412.31
-[^17]: SR 418.0
-[^18]: BGS 162.1
-[^19]: BGS 311.1
-[^20]: GS 19, 481
-[^21]: GS 22, 197
-[^22]: GS 19, 775
-[^23]: GS 20, 319
-[^24]: GS 22, 719
-[^25]: GS 20, 321
-[^26]: GS 21, 115
-[^27]: Hinfällige Übergangsbestimmung
+[^14]: § 65 Abs. 3 Bst. e1) wurde bei der Bereinigung der Vorlage Nr. 2198, Laufnummer 14285 aus Versehen entfernt. Von der Staatskanzlei formlos berichtigt am 19. Mai 2014.
+[^15]: SR 414.23
+[^16]: BGS 412.112
+[^17]: BGS 412.31
+[^18]: SR 418.0
+[^19]: BGS 162.1
+[^20]: BGS 312.1
+[^21]: GS 19, 481
+[^22]: GS 22, 197
+[^23]: GS 19, 775
+[^24]: GS 20, 319
+[^25]: GS 22, 719
+[^26]: GS 20, 321
+[^27]: GS 21, 115
+[^28]: Hinfällige Übergangsbestimmung
