@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "541.1"
 title: "Gesetz betreffend Massnahmen für Notlagen"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/111276/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/111286/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20716"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Gesetz
 betreffend Massnahmen für Notlagen
 (Notorganisationsgesetz)
-Vom 22. Dezember 1983 (Stand 1. Januar 2011)
+Vom 22. Dezember 1983 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -83,8 +83,7 @@ Der Gemeinderat hat eine gemeindliche Notorganisation aufzubauen.
 § 6
 Ausbildung
 1
-Der Gemeinderat ist für die Ausbildung der Organe der gemeindlichen
-Notorganisation verantwortlich.
+Der Gemeinderat ist für die Ausbildung der Organe der gemeindlichen Notorganisation verantwortlich.
 2
 Der Regierungsrat kann gemeindliche Organe sowie nötigenfalls Hilfsorganisationen und private Personen zu Kursen und Übungen des Kantons
 und des Bundes beiziehen.
@@ -119,7 +118,8 @@ sowie weitere geeignete Personen im Rahmen des koordinierten Sanitätsdienstes a
 § 10
 Obdachlose
 1
-Obdachlose sind von den Gemeinden nach Weisungen des Regierungsrates aufzunehmen und zu betreuen.
+Obdachlose sind von den Gemeinden nach Weisungen des Regierungsrates
+aufzunehmen und zu betreuen.
 2
 Die Gemeinden können neben dem Zivilschutz auch private Organisationen heranziehen.
 3
@@ -139,7 +139,8 @@ Die Kostentragung erfolgt nach Weisung des Bundes.
 § 12
 Aufgabe der Gemeinde
 1
-Die Organisation der Hilfe bei örtlichen Katastrophen obliegt dem Gemeinderat.
+Die Organisation der Hilfe bei örtlichen Katastrophen obliegt dem
+Gemeinderat.
 
 3
 
@@ -190,8 +191,7 @@ Vgl. V zur Sicherstellung der Trinkwasserversorgung in Notlagen; SR 531.32.
 Strafbestimmungen
 1
 Wer Vorschriften und Anordnungen der nach diesem Gesetz zuständigen
-Behörden zuwiderhandelt, wird gemäss § 8 des Polizeistrafgesetzes1) mit
-Busse bestraft.
+Behörden zuwiderhandelt, wird gemäss Übertretungsstrafgesetz1) bestraft. *
 2
 Weitergehende Strafbestimmungen des Bundes bleiben vorbehalten.
 § 16
@@ -213,7 +213,7 @@ Erlasse.
 1)
 2)
 
-BGS 311.1
+BGS 312.1
 Inkrafttreten am 1. März 1984
 
 5
@@ -229,6 +229,7 @@ Beschluss
 25.11.1999
 25.11.1999
 30.09.2010
+23.05.2013
 
 6
 
@@ -240,6 +241,7 @@ Inkrafttreten
 01.05.2000
 01.05.2000
 01.01.2011
+01.10.2013
 
 Element
 Erlass
@@ -249,6 +251,7 @@ Titel 6.
 § 13bis
 § 13ter
 § 4 Abs. 3
+§ 15 Abs. 1
 
 Änderung
 Erstfassung
@@ -258,6 +261,7 @@ eingefügt
 eingefügt
 eingefügt
 aufgehoben
+geändert
 
 GS Fundstelle
 GS 22, 457
@@ -267,6 +271,7 @@ GS 26, 591
 GS 26, 591
 GS 26, 591
 GS 30, 755
+GS 2013/052
 
 541.1
 
@@ -279,6 +284,7 @@ Erlass
 Titel 6.
 § 13bis
 § 13ter
+§ 15 Abs. 1
 
 Beschluss
 22.12.1983
@@ -288,6 +294,7 @@ Beschluss
 25.11.1999
 25.11.1999
 25.11.1999
+23.05.2013
 
 Inkrafttreten
 01.03.1984
@@ -297,6 +304,7 @@ Inkrafttreten
 01.05.2000
 01.05.2000
 01.05.2000
+01.10.2013
 
 Änderung
 Erstfassung
@@ -306,6 +314,7 @@ aufgehoben
 eingefügt
 eingefügt
 eingefügt
+geändert
 
 GS Fundstelle
 GS 22, 457
@@ -315,5 +324,6 @@ GS 26, 591
 GS 26, 591
 GS 26, 591
 GS 26, 591
+GS 2013/052
 
 7
