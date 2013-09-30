@@ -4,8 +4,8 @@ sr: "631.061"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/258"
 title: "Verordnung vom 4. April 2007 über die Bearbeitung von Personendaten in der Eidgenössischen Zollverwaltung (Datenbearbeitungsverordnung für die EZV)"
 lang: "de"
-version: "2012-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/258/20120701/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-258-20120701-de-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/258/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-258-20131001-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ in der Eidgenössischen Zollverwaltung
 631.061
 
 (Datenbearbeitungsverordnung für die EZV)1
-vom 4. April 2007 (Stand am 1. Juli 2012)
+vom 4. April 2007 (Stand am 1. Oktober 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 110 Absatz 3 und 112 Absatz 5 des Zollgesetzes
@@ -151,7 +151,7 @@ Dieses ist für den Betrieb der Informationssysteme verantwortlich.
 die entsprechenden Informationssysteme vernetzt werden, sofern dies für eine effiziente Datenbearbeitung notwendig ist.
 2
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 
@@ -273,7 +273,7 @@ SR 235.11
 [AS 2003 3687, 2007 3401 Art. 22 Abs. 2, 2010 635 Anhang Ziff. 2, 2011 4491]. Siehe
 heute: die V vom 9. Dez. 2011 (SR 172.010.58).
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 
@@ -373,7 +373,7 @@ der Kommandos der Grenzwachtregionen der Zollkreise sowie der Kontrollzollstelle
 
 SR 631.01
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 2
@@ -469,7 +469,7 @@ dürfen sie bearbeiten.
 
 SR 941.31
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 4
@@ -545,7 +545,7 @@ Drucksachen, haben Zugriff auf die Daten und dürfen sie bearbeiten.
 
 SR 641.81
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 6
@@ -646,7 +646,7 @@ des Kommandos GWK haben Zugriff auf die Daten.
 
 SR 641.811
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 818
@@ -755,7 +755,7 @@ d.
 
 Die für die Bekämpfung der Geldwäscherei und der Terrorismusfinanzierung zuständigen Mitarbeiterinnen und Mitarbeiter der Bundeskriminalpolizei haben im Abrufverfahren Zugriff auf die Daten.
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 9
@@ -819,7 +819,9 @@ a. Zugriff auf die Daten des eigenen Informationssystems und dürfen sie
 bearbeiten;
 b. Zugriff auf die Daten der Informationssysteme der Zollstellen des Zollkreises.
 
-SR 172.215.1
+[AS 2001 267, 2003 1801 Art. 19 2122 3687 Anhang Ziff. II 1, 2007 1409,
+2008 2181 Ziff. II 1 5363 Anhang Ziff. 2. AS 2010 635 Art. 28]. Siehe heute Art. 14 der
+V vom 17. Febr. 2010 (SR 172.215.1).
 
 15
 
@@ -846,7 +848,7 @@ Die im Informationssystem enthaltenen Daten werden nach zwei Jahren gelöscht.
 
 16
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 10
@@ -879,7 +881,9 @@ die Daten und dürfen sie bearbeiten.
 
 22
 
-SR 172.215.1
+[AS 2001 267, 2003 1801 Art. 19 2122 3687 Anhang Ziff. II 1, 2007 1409,
+2008 2181 Ziff. II 1 5363 Anhang Ziff. 2. AS 2010 635 Art. 28]. Siehe heute Art. 14 der
+V vom 17. Febr. 2010 (SR 172.215.1).
 
 17
 
@@ -933,7 +937,7 @@ SR 910.1
 
 631.061
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 Anhang A 12
 
@@ -1044,7 +1048,7 @@ gelöscht.
 
 631.061
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 Anhang A 13
 
@@ -1166,7 +1170,7 @@ SR 631.01
 SR 748.0
 SR 748.01
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 15
@@ -1250,7 +1254,7 @@ auf die Daten und dürfen sie bearbeiten.
 SR 631.01
 SR 741.51
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 17
@@ -1333,7 +1337,7 @@ Strassenverkehrsabgaben, haben Zugriff auf die Daten und dürfen sie bearbeiten.
 
 SR 641.811
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 19
@@ -1402,7 +1406,7 @@ SR 747.201.1
 
 631.061
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 Anhang A 21
 
@@ -1523,7 +1527,7 @@ SR 641.31
 
 631.061
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 Anhang A 23
 
@@ -1623,7 +1627,7 @@ Fassung gemäss Art. 44 Ziff. 1 Bst. a der Tabaksteuerverordnung vom 14. Okt. 20
 in Kraft seit 1. Jan. 2010 (AS 2009 5577).
 SR 641.31
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 24a49
@@ -1725,7 +1729,7 @@ Eingefügt durch Art. 44 Ziff. 1 Bst. b der Tabaksteuerverordnung vom 14. Okt. 2
 in Kraft seit 1. Jan. 2010 (AS 2009 5577).
 SR 641.31
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 25
@@ -1811,9 +1815,11 @@ Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, Sektion Mehrwertsteue
 Die Mitarbeiterinnen und Mitarbeiter der EZV haben über Intranet Zugriff
 auf die Daten.
 
-SR 641.20
+[AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
+Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe
+heute Art. 62 und 63 des BG vom 12. Juni 2009 (SR 641.20).
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 27
@@ -1861,7 +1867,9 @@ Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, Sektion Mehrwertsteue
 Die Mitarbeiterinnen und Mitarbeiter der EZV haben über Intranet Zugriff
 auf die Daten.
 
-SR 641.20
+[AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
+Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe
+heute Art. 62 des BG vom 12. Juni 2009 (SR 641.20).
 
 37
 
@@ -1915,9 +1923,11 @@ Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, Sektion Mehrwertsteue
 Die Mitarbeiterinnen und Mitarbeiter der EZV haben über Intranet Zugriff
 auf die Daten.
 
-SR 641.20
+[AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
+Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe
+heute Art. 62 des BG vom 12. Juni 2009 (SR 641.20).
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 29
@@ -1964,7 +1974,9 @@ Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, Sektion Mehrwertsteue
 Die Mitarbeiterinnen und Mitarbeiter der EZV haben über Intranet Zugriff
 auf die Daten.
 
-SR 641.20
+[AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
+Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe
+heute Art. 62 des BG vom 12. Juni 2009 (SR 641.20).
 
 39
 
@@ -2017,9 +2029,11 @@ Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, Sektion Mehrwertsteue
 Die Mitarbeiterinnen und Mitarbeiter der EZV haben über Intranet Zugriff
 auf die Daten.
 
-SR 641.20
+[AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
+Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe
+heute Art. 23 und 62 des BG vom 12. Juni 2009 (SR 641.20).
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 31
@@ -2073,7 +2087,9 @@ Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, Sektion Mehrwertsteue
 Die Mitarbeiterinnen und Mitarbeiter der EZV haben über Intranet Zugriff
 auf die Daten.
 
-SR 641.20
+[AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
+Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe
+heute Art. 24 und 62 des BG vom 12. Juni 2009 (SR 641.20).
 
 41
 
@@ -2126,11 +2142,13 @@ Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, Sektion Mehrwertsteue
 Die Mitarbeiterinnen und Mitarbeiter der EZV haben über Intranet Zugriff
 auf die Daten.
 
-SR 641.20
+[AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
+Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe
+heute Art. 24 und 62 des BG vom 12. Juni 2009 (SR 641.20).
 
 631.061
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 Anhang A 33
 
@@ -2176,7 +2194,9 @@ Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, Sektion Mehrwertsteue
 
 61
 
-SR 641.20
+[AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
+Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe
+heute Art. 24 und 62 des BG vom 12. Juni 2009 (SR 641.20).
 
 43
 
@@ -2224,9 +2244,11 @@ Die zuständigen Mitarbeiterinnen und Mitarbeiter der OZD, Sektion Mehrwertsteue
 Die Mitarbeiterinnen und Mitarbeiter der EZV haben über Intranet Zugriff
 auf die Daten.
 
-SR 641.20
+[AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
+Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe
+heute Art. 75 des BG vom 12. Juni 2009 (SR 641.20).
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 35
@@ -2307,7 +2329,7 @@ Die im Informationssystem enthaltenen Daten werden nach zwei Jahren gelöscht.
 
 46
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 36
@@ -2396,7 +2418,7 @@ Die im Informationssystem enthaltenen Daten werden nach zehn Jahren gelöscht.
 
 631.061
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 Anhang A 3765
 
@@ -2525,7 +2547,7 @@ Die im Informationssystem enthaltenen Daten werden nach zehn Jahren gelöscht.
 SR 641.61
 SR 641.611
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 39
@@ -2641,7 +2663,7 @@ Die im Informationssystem enthaltenen Daten werden nach zehn Jahren gelöscht.
 SR 641.61
 SR 641.611
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 41
@@ -2757,7 +2779,7 @@ Die im Informationssystem enthaltenen Daten werden nach zehn Jahren gelöscht.
 SR 641.61
 SR 641.611
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 43
@@ -2879,7 +2901,7 @@ SR 641.611
 
 631.061
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 Anhang A 45
 
@@ -3007,7 +3029,7 @@ Eingefügt durch Ziff. III 2 der V vom 30. Jan. 2008, in Kraft seit 1. Juli 2008
 SR 641.61
 SR 641.611
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 
@@ -3068,9 +3090,11 @@ dürfen sie bearbeiten.
 60
 
 SR 632.111.72
-SR 632.111.723
+[AS 2005 533, 2006 867 Anhang Ziff. 1, 2007 1469 Anhang 4 Ziff. 16, 2011 3331
+Anhang 3 Ziff. 7. AS 2011 5939 Art. 21]. Siehe heute: die V vom 23. Nov. 2011 (SR
+632.111.723).
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang A 47
@@ -3202,7 +3226,7 @@ Eingefügt durch Ziff. III der V vom 27. Nov. 2009, in Kraft seit 1. Jan. 2010
 SR 0.631.242.05
 SR 631.01
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 
@@ -3285,7 +3309,7 @@ Grenzwachtregionen und der Zollstellen haben Zugriff auf die Daten.
 
 SR 641.811
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang B 2
@@ -3407,7 +3431,7 @@ SR 0.631.256.916.31
 SR 0.631.256.934.99
 SR 0.631.256.945.41
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang B 4
@@ -3495,7 +3519,7 @@ SR 0.631.256.916.31
 SR 0.631.256.934.99
 SR 0.631.256.945.41
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang B 6
@@ -3543,17 +3567,15 @@ ein solches Informationssystem führen.
 4. Zugriff und Bearbeitung
 1.
 
-108
-109
-110
-
 Die zuständigen Mitarbeiterinnen und Mitarbeiter der Zollkreisdirektion haben Zugriff:
 a. auf die Daten des eigenen Informationssystems und dürfen sie bearbeiten;
 b. auf die Daten der Informationssysteme der Zollstellen des Zollkreises.
 
-SR 632.411.3
-SR 632.319
-[AS 2002 1158, 2004 4599 4971, 2005 569, 2006 867 Anhang Ziff. 3 2901 2995
+108 [AS 1997 1382, 2005 2289, 2006 1079, 2007 1469 Anhang 4 Ziff. 21, 2008 1833 Anhang
+Ziff. 2. AS 2012 3477 Art. 21 Abs. 1]. Siehe heute: die V vom 23. Mai 2012 über das
+Ausstellen von Ursprungsnachweisen (SR 946.32).
+109 SR 632.319
+110 [AS 2002 1158, 2004 4599 4971, 2005 569, 2006 867 Anhang Ziff. 3 2901 2995
 Anhang 4 Ziff. II 8 4659, 2007 1469 Anhang 4 Ziff. 22 2273 3417. AS 2008 3519 Art. 7].
 Siehe heute: die Freihandelsverordnung 1 vom 18. Juni 2008 (SR 632.421.0).
 
@@ -3573,7 +3595,7 @@ b. auf die Daten des Informationssystems der übergeordneten Zollkreisdirektion.
 
 631.061
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 Anhang B 7
 
@@ -3700,7 +3722,7 @@ SR 0.631.256.934.953
 
 631.061
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 Anhang C 1
 
@@ -3815,7 +3837,7 @@ Zugriff auf die Daten und dürfen sie bearbeiten.
 
 SR 631.01
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang C 3
@@ -3915,7 +3937,7 @@ Die Passagierlisten werden nach 72 Stunden gelöscht (Art. 151 Abs. 4 ZV).
 
 SR 631.01
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang C 5
@@ -4016,7 +4038,7 @@ SR 631.01
 
 631.061
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 Anhang C 7
 
@@ -4127,7 +4149,7 @@ die Daten und dürfen sie bearbeiten.
 
 SR 631.01
 
-Datenbearbeitungsverordnung EZV
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang C 9
@@ -4187,10 +4209,11 @@ SR 631.01
 
 Zollordnung im Allgemeinen
 
-Anhang C 10
+Anhang C 10126
 
 Artenschutz
-(Art. 95 ZG i.V.m. Art. 3, 17 und 18 der Artenschutzverordnung vom 19. Aug. 1981126)
+(Art. 95 ZG i.V.m. Art. 28, 34–38, 40 und 41 der V vom 4. Sept. 2013127 über den Verkehr mit
+Tieren und Pflanzen geschützter Arten)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstabe g:
@@ -4224,8 +4247,6 @@ dürfen ein Informationssystem betreiben.
 
 126
 
-82
-
 1.
 
 Die zuständigen Mitarbeiterinnen und Mitarbeiter der jeweiligen Zollstelle
@@ -4236,18 +4257,19 @@ haben Zugriff auf die Daten und dürfen sie bearbeiten.
 Die zuständigen Mitarbeiterinnen und Mitarbeiter der Sektion Untersuchung
 der übergeordneten Zollkreisdirektion haben Zugriff auf die Daten.
 
-[AS 1981 1248 2072, 1987 1480, 1988 517 Art. 20 Ziff. 1, 1990 867, 1991 1635,
-1993 879 Anhang 3 Ziff. 11, 1998 708 Ziff. II 1822 Art. 27, 2000 312, 2001 1191 Art. 51
-Ziff. 1, 2006 4705 Ziff. II 33, 2007 1469 Anhang 4 Ziff. 8. AS 2007 2661 Art. 42]. Siehe
-heute: V vom 18. April 2007 (SR 453).
+Bereinigt gemäss Anhang Ziff. II 2 der V vom 4. Sept. 2013 über den Verkehr mit Tieren
+und Pflanzen geschützter Arten, in Kraft seit 1. Okt. 2013 (AS 2013 3111).
+127 SR 453.0
 
-Datenbearbeitungsverordnung EZV
+82
+
+Datenbearbeitungsverordnung für die EZV
 
 631.061
 Anhang C 11
 
 LSVA-Adressliste
-(Art. 5 des Schwerverkehrsabgabegesetzes vom 19. Dez. 1997127)
+(Art. 5 des Schwerverkehrsabgabegesetzes vom 19. Dez. 1997128)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstabe a ZG der
@@ -4266,7 +4288,7 @@ Personalien und Geschäftsadresse der Kontaktperson.
 Jede Zollstelle darf ein Informationssystem führen.
 4. Zugriff und Bearbeitung
 
-127
+128
 
 1.
 
@@ -4292,7 +4314,7 @@ Erhebung der Steuer auf dem Entgelt für den Gebrauch
 eingeführter Gegenstände, die nach dem Zollverfahren
 der vorübergehenden Verwendung für Ausstellungen
 oder Kongresse veranlagt wurden
-(Art. 76 Abs. 1 Bst. g und 82 MWSTG128)
+(Art. 76 Abs. 1 Bst. g und 82 MWSTG129)
 
 1. Zweck
 Das Informationssystem dient gestützt auf Artikel 110 Absatz 2 Buchstaben a und g
@@ -4332,8 +4354,10 @@ Informationssystem.
 Die zuständigen Mitarbeiterinnen und Mitarbeiter der jeweiligen Zollstelle haben
 Zugriff auf die Daten und dürfen sie bearbeiten.
 
-128
+129
 
 84
 
-SR 641.20
+[AS 2000 1300 1134, 2001 3086, 2002 1480, 2004 4719 Anhang Ziff. II 5, 2005 4545
+Anhang Ziff. 2, 2006 2197 Anhang Ziff. 52 2673 5379 Anhang Ziff. II 5, 2007 1411 Anhang Ziff. 7 3425 Anhang Ziff. 1 6637 Anhang Ziff. II 5. AS 2009 5203 Art. 110]. Siehe
+heute Art. 24 und 62 des BG vom 12. Juni 2009 (SR 641.20).
