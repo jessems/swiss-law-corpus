@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "722.21"
 title: "Gesetz über den Feuerschutz"
 lang: "de"
-version: "2009-12-01"
-source: "https://www.lexfind.ch/tolv/109698/de"
+version: "2013-10-01"
+source: "https://www.lexfind.ch/tolv/109705/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20578"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Gesetz
 über den Feuerschutz
-Vom 15. Dezember 1994 (Stand 1. Dezember 2009)
+Vom 15. Dezember 1994 (Stand 1. Oktober 2013)
 
 Der Kantonsrat des Kantons Zug,
 gestützt auf § 41 Bst. b der Kantonsverfassung1),
@@ -101,7 +101,8 @@ Einzelfall die Einhaltung der Vorschriften über den vorbeugenden
 Brandschutz und meldet ihre Feststellungen der zuständigen Behörde;
 d) * überprüft den Vollzug der turnusgemäss durchgeführten Kaminfegearbeiten und, soweit notwendig, die Reinigung von Feuerungsanlagen.
 Die Überprüfung kann mit der ordentlichen Brandschutzkontrolle
-durchgeführt werden. Bei Wohnbauten bis zur Hochhausgrenze erfolgt eine Überprüfung nur stichprobeweise;
+durchgeführt werden. Bei Wohnbauten bis zur Hochhausgrenze erfolgt
+eine Überprüfung nur stichprobeweise;
 e) ordnet die Behebung der von den Kaminfegern oder Kaminfegerinnen
 gemeldeten Mängel an.
 § 8
@@ -121,9 +122,8 @@ Amt für Feuerschutz
 Die im Bereich des Feuerschutzes zu erfüllenden Aufgaben des Kantonswerden vom Amt für Feuerschutz ausgeführt.
 2
 Das Amt für Feuerschutz
-a) erlässt Weisungen und überwacht den Vollzug der Vorschriften im
-Bereich des vorbeugenden Brandschutzes und des Feuerwehrwesens
-und übt die Aufsicht über die Löschwasserversorgung aus;
+a) erlässt Weisungen und überwacht den Vollzug der Vorschriften im Bereich des vorbeugenden Brandschutzes und des Feuerwehrwesens und
+übt die Aufsicht über die Löschwasserversorgung aus;
 b) * entscheidet bei erhöhter Brandgefahr infolge Trockenheit oder
 Wasserknappheit über vorsorgliche Feuerschutzmassnahmen, insbesondere über ein Feuerverbot im Freien und ein Verbot zum Abbrennen von Feuerwerk;
 c) entscheidet, welche Betriebe eine eigene Feuerwehr aufzustellen, auszurüsten und zu unterhalten haben;
@@ -144,16 +144,15 @@ h) erteilt die Bewilligung zur selbstständigen Ausübung des Kaminfegeberufes, 
 i)
 kann Öffentlichkeitsarbeit leisten.
 3
-Das Amt für Feuerschutz ernennt die Feuerwehrinstruktoren oder die
-Feuerwehrinstruktorinnen sowie die Mitglieder des Chemiestabs. Sie unterstehen dem Feuerwehrinspektorat.
+Das Amt für Feuerschutz ernennt die Feuerwehrinstruktoren oder die Feuerwehrinstruktorinnen sowie die Mitglieder des Chemiestabs. Sie unterstehen dem Feuerwehrinspektorat.
 
 2. Vorbeugender Brandschutz
 2.1. Sorgfalts- und Duldungspflichten
 § 10
 Umfang der Sorgfaltspflichten
 1
-Wer mit Feuer, offenen Flammen, Wärme, feuer- oder explosionsgefährlichen Stoffen sowie mit entsprechenden Geräten umgeht, hat die zur Vermeidung eines Brandes oder einer Explosion notwendige Vorsicht walten
-zu lassen.
+Wer mit Feuer, offenen Flammen, Wärme, feuer- oder explosionsgefährlichen Stoffen sowie mit entsprechenden Geräten umgeht, hat die zur Vermeidung eines Brandes oder einer Explosion notwendige Vorsicht walten zu
+lassen.
 2
 Die Sorgfaltspflicht umfasst insbesondere:
 a) die Information und Instruktion von Personen, für die jemand aufgrund seiner persönlichen oder beruflichen Stellung verantwortlich ist;
@@ -276,7 +275,8 @@ Verhältnis zum Amt für Feuerschutz
 Das Amt für Feuerschutz kann der gemeindlichen Feuerschau bestimmte
 Kontrollaufgaben übertragen, wenn organisatorische Vorteile dies rechtfertigen.
 2
-Das Amt für Feuerschutz kann selbst oder durch beauftragtes Fachpersonal Aufgaben der gemeindlichen Feuerschau übernehmen, insbesondere
+Das Amt für Feuerschutz kann selbst oder durch beauftragtes Fachpersonal
+Aufgaben der gemeindlichen Feuerschau übernehmen, insbesondere
 Kontrollen durchführen. Bei Kontrollen des Amtes für Feuerschutz in der
 Gemeinde kann ein Mitglied der gemeindlichen Feuerschau beigezogen
 werden.
@@ -335,14 +335,13 @@ Betriebe mit besonderen Risiken können vom Amt für Feuerschutz verpflichtet we
 § 30
 Reglement
 1
-Gemeinden und Betriebe mit eigener Feuerwehr erlassen ein FeuerwehrReglement. Dieses regelt namentlich die Organisation der Feuerwehr, die
-Aufgaben des Feuerwehrkommandos, die Verantwortlichkeiten sowie die
-Rechte und Pflichten der Feuerwehrleute. Das Reglement bedarf der Genehmigung des Regierungsrates.1)
+Gemeinden und Betriebe mit eigener Feuerwehr erlassen ein Feuerwehr-Reglement. Dieses regelt namentlich die Organisation der Feuerwehr,
+die Aufgaben des Feuerwehrkommandos, die Verantwortlichkeiten sowie
+die Rechte und Pflichten der Feuerwehrleute. Das Reglement bedarf der Genehmigung des Regierungsrates.1)
 § 31
 Stützpunktfeuerwehr
 1
-Die Freiwillige Feuerwehr der Stadt Zug ist gleichzeitig kantonale Stützpunktfeuerwehr und -ölwehr. In diesen Belangen unterstützt sie die
-Feuerwehren im Kanton Zug. *
+Die Freiwillige Feuerwehr der Stadt Zug ist gleichzeitig kantonale Stützpunktfeuerwehr und -ölwehr. In diesen Belangen unterstützt sie die Feuerwehren im Kanton Zug. *
 2
 Die Freiwillige Feuerwehr der Stadt Zug ist ausserdem kantonale Chemieund Strahlenwehr. *
 3
@@ -396,8 +395,9 @@ Die Kosten für Einsätze der Öl-, Chemie- und Strahlenwehr stellt das Amt
 für Feuerschutz der verursachenden Person entsprechend den massgeblichen Bestimmungen in Rechnung. Kann sie nicht ermittelt werden, trägt der
 Kanton die Kosten für den Feuerwehreinsatz.
 3
-Weigert sich die verursachende Person oder deren Versicherung, die Kosten für Einsätze der Öl-, Chemie- und Strahlenwehr zu übernehmen, verfügt
-und eröffnet die Baudirektion die Kostentragung. *
+Weigert sich die verursachende Person oder deren Versicherung, die
+Kosten für Einsätze der Öl-, Chemie- und Strahlenwehr zu übernehmen,
+verfügt und eröffnet die Baudirektion die Kostentragung. *
 4
 Werden Feuerwehren für Dienstleistungen gemäss § 35 eingesetzt, kann
 der Gemeinderat die daraus entstandenen Kosten denjenigen in Rechnung
@@ -406,8 +406,7 @@ stellen, welche die Dienste der Feuerwehr in Anspruch genommen haben.
 Fehl- oder Falschalarme
 1
 Beruht der Feuerwehreinsatz auf einem Fehl- oder Falschalarm, kann der
-Gemeinderat unabhängig von einem Verschulden die Kosten des
-Feuerwehreinsatzes in Rechnung stellen. *
+Gemeinderat unabhängig von einem Verschulden die Kosten des Feuerwehreinsatzes in Rechnung stellen. *
 2
 …*
 § 39
@@ -443,8 +442,8 @@ Befreiung von der Feuerwehrpflicht
 1
 Von der Feuerwehrpflicht befreit
 a) sind werdende Mütter;
-b) ist je Haushalt eine Person, die mindestens ein Kind bis zum vollendeten 16. Altersjahr oder pflegebedürftige Angehörige betreut, soweit
-die Betreuung nicht in Ausübung einer beruflichen Pflicht erfolgt;
+b) ist je Haushalt eine Person, die mindestens ein Kind bis zum vollendeten 16. Altersjahr oder pflegebedürftige Angehörige betreut, soweit die
+Betreuung nicht in Ausübung einer beruflichen Pflicht erfolgt;
 c) sind die wegen körperlicher oder geistiger Gebrechen nicht befähigten
 Personen.
 2
@@ -454,12 +453,9 @@ geleisteten Feuerwehrdienstes von der Feuerwehrpflicht befreien.
 Feuerwehrdienst
 1
 Der Gemeinderat bestimmt
-a) die zur Leistung von Feuerwehrdienst notwendige Zahl von
-Feuerwehrleuten;
+a) die zur Leistung von Feuerwehrdienst notwendige Zahl von Feuerwehrleuten;
 b) wer Feuerwehrdienst leistet, wobei die beruflichen, persönlichen und
-charakterlichen Verhältnisse zu berücksichtigen sind. Er achtet bei
-entsprechenden Bewerbungen und Eignung auf eine angemessene
-Vertretung der Frauen, insbesondere in Kaderpositionen.
+charakterlichen Verhältnisse zu berücksichtigen sind. Er achtet bei entsprechenden Bewerbungen und Eignung auf eine angemessene Vertretung der Frauen, insbesondere in Kaderpositionen.
 2
 Er kann diese Kompetenzen ganz oder teilweise an die Feuerschutzkommission delegieren.
 3
@@ -524,13 +520,13 @@ Die Gebäudeversicherung trägt die Kosten des Amtes für Feuerschutz, insbesond
 § 49
 Gebührentarif
 1
-Für Verrichtungen des Amtes für Feuerschutz erlässt der Regierungsrat
-den Gebührentarif. Die Gebühren fallen in die Kasse der Gebäudeversicherung.
+Für Verrichtungen des Amtes für Feuerschutz erlässt der Regierungsrat den
+Gebührentarif. Die Gebühren fallen in die Kasse der Gebäudeversicherung.
 § 50
 Haftung
 1
-Die Gemeinden und Betriebe mit einer Betriebsfeuerwehr haben die
-Feuerwehrleute gegen Unfall und Krankheit als Folge des Feuerwehreinsatzes sowie gegen Ansprüche Dritter genügend zu versichern.
+Die Gemeinden und Betriebe mit einer Betriebsfeuerwehr haben die Feuerwehrleute gegen Unfall und Krankheit als Folge des Feuerwehreinsatzes
+sowie gegen Ansprüche Dritter genügend zu versichern.
 2
 Sie sind verpflichtet, für die von der Gebäudeversicherung subventionierten neuen Motorfahrzeuge der Feuerwehr während der ersten sieben Jahre
 seit der Anschaffung eine Vollkasko- oder eine andere gleichwertige Versicherung abzuschliessen.
@@ -539,7 +535,8 @@ Feuerschutzbeiträge
 1
 Der Regierungsrat legt die Voraussetzungen und die Beiträge fest:
 a) von 10 bis 60 Prozent an die normalen Kosten von Feuerschutzmassnahmen;
-b) * bis 50 Prozent an den jährlich ausgewiesenen Aufwand, der den Gemeinden aus der Feuerschau entsteht, sofern diese Arbeiten durch
+b) * bis 50 Prozent an den jährlich ausgewiesenen Aufwand, der den
+Gemeinden aus der Feuerschau entsteht, sofern diese Arbeiten durch
 Feuerschauer oder Feuerschauerinnen ausgeführt werden, die jährlich
 mindestens 30 Prozent im Bereich der Feuerschau tätig sind.
 2
@@ -552,14 +549,14 @@ Verfahren
 Das Amt für Feuerschutz prüft die Beitragsgesuche und stellt der Sicherheitsdirektion Antrag. *
 2
 Sind die Voraussetzungen für eine Beitragsleistung erfüllt, sichert die Sicherheitsdirektion den Beitrag zu. *
+
 13
 
 722.21
 3
 
 Gesuche um Ausrichtung von Feuerschutzbeiträgen sind dem Amt für
-Feuerschutz vor Aufnahme der Arbeit am Vorhaben oder vor der Anschaffung von Sachen einzureichen. Ausgenommen sind Anschaffungen von
-Verbrauchs- oder technischem Kleinmaterial.
+Feuerschutz vor Aufnahme der Arbeit am Vorhaben oder vor der Anschaffung von Sachen einzureichen. Ausgenommen sind Anschaffungen von Verbrauchs- oder technischem Kleinmaterial.
 § 53
 Kürzung von Feuerschutzbeiträgen
 1
@@ -589,7 +586,8 @@ Feuerwehren verantwortlich sind, haben sie die entsprechenden Kosten zu
 tragen und die Kursteilnehmer oder Kursteilnehmerinnen zu entschädigen.
 2
 Führt das Amt für Feuerschutz Kurse durch oder ordnet es den Kursbesuch
-an, trägt die Gebäudeversicherung die allgemeinen Kurskosten wie die Kosten für die Lokalmiete, Honorare, Kursunterlagen, Verpflegung.
+an, trägt die Gebäudeversicherung die allgemeinen Kurskosten wie die
+Kosten für die Lokalmiete, Honorare, Kursunterlagen, Verpflegung.
 3
 Die Besoldung der Kursteilnehmer oder Kursteilnehmerinnen ist Sache der
 Gemeinden und Betriebe. Das Amt für Feuerschutz legt die Mindestbesoldung fest, an welche die Gebäudeversicherung einen Beitrag von 50 Prozent
@@ -625,7 +623,10 @@ Gegen die Erhebung der Ersatzabgabe kann Einsprache gemäss Verwaltungsrechtspfl
 § 61
 Strafandrohung
 1
-Widerhandlungen gegen Vorschriften dieses Gesetzes und die dazugehörenden Ausführungsvorschriften werden gemäss den Bestimmungen des Polizeistrafgesetzes3) geahndet, soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden.
+Widerhandlungen gegen Vorschriften dieses Gesetzes und die dazugehörenden Ausführungsvorschriften werden gemäss Übertretungsstrafgesetz 3)
+bestraft, soweit nicht Strafbestimmungen des Bundesrechts Anwendung finden. *
+2
+Fahrlässigkeit ist strafbar. *
 § 62
 Generalklausel
 1
@@ -638,7 +639,7 @@ genannt wird, ist dieser Begriff durch «Amt für Feuerschutz» zu ersetzen.
 
 BGS 162.1
 BGS 162.1
-BGS 311.1
+BGS 312.1
 
 15
 
@@ -881,20 +882,30 @@ GS 30, 91
 722.21
 Beschluss
 29.01.2009
+23.05.2013
+23.05.2013
 
 18
 
 Inkrafttreten
 01.12.2009
+01.10.2013
+01.10.2013
 
 Element
 § 65 Abs. 4
+§ 61 Abs. 1
+§ 61 Abs. 2
 
 Änderung
 aufgehoben
+geändert
+eingefügt
 
 GS Fundstelle
 GS 30, 91
+GS 2013/052
+GS 2013/052
 
 722.21
 
@@ -934,8 +945,8 @@ Titel 2.5.
 § 54 Abs. 3
 § 59
 § 60
-§ 65 Abs. 2
-§ 65 Abs. 3
+§ 61 Abs. 1
+§ 61 Abs. 2
 
 Beschluss
 15.12.1994
@@ -972,8 +983,8 @@ Beschluss
 29.01.2009
 29.01.2009
 29.01.2009
-29.01.2009
-29.01.2009
+23.05.2013
+23.05.2013
 
 Inkrafttreten
 01.01.1995
@@ -1010,8 +1021,8 @@ Inkrafttreten
 01.12.2009
 01.12.2009
 01.12.2009
-01.12.2009
-01.12.2009
+01.10.2013
+01.10.2013
 
 Änderung
 Erstfassung
@@ -1049,7 +1060,7 @@ geändert
 totalrevidiert
 aufgehoben
 geändert
-aufgehoben
+eingefügt
 
 GS Fundstelle
 GS 25, 39
@@ -1086,25 +1097,35 @@ GS 30, 91
 GS 30, 91
 GS 30, 91
 GS 30, 91
-GS 30, 91
-GS 30, 91
+GS 2013/052
+GS 2013/052
 
 19
 
 722.21
 Element
+§ 65 Abs. 2
+§ 65 Abs. 3
 § 65 Abs. 4
 
 20
 
 Beschluss
 29.01.2009
+29.01.2009
+29.01.2009
 
 Inkrafttreten
 01.12.2009
+01.12.2009
+01.12.2009
 
 Änderung
+geändert
+aufgehoben
 aufgehoben
 
 GS Fundstelle
+GS 30, 91
+GS 30, 91
 GS 30, 91
