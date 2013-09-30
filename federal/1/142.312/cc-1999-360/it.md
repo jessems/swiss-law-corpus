@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/360"
 title: "Ordinanza 2 dell' 11 agosto 1999 sull'asilo relativa alle questioni finanziarie (Ordinanza 2 sull'asilo, OAsi 2)"
 short: "OAsi 2"
 lang: "it"
-version: "2013-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20130401/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20130401-it-pdf-a.pdf"
+version: "2013-10-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/360/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-360-20131001-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ relativa alle questioni finanziarie
 142.312
 
 (Ordinanza 2 sull’asilo, OAsi 2)
-dell’11 agosto 1999 (Stato 1° aprile 2013)
+dell’11 agosto 1999 (Stato 1° ottobre 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 119 della legge del 26 giugno 19981 sull’asilo (LAsi),
@@ -123,9 +123,9 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 (RU 2007 5585).
 RS 142.20
 
-142.312
+Ordinanza 2 sull’asilo
 
-O 2 sull’asilo
+142.312
 
 4 Le correzioni sui versamenti di cui al capoverso 2 sono effettuate l’anno successi-
 
@@ -164,7 +164,6 @@ deve annunciarlo secondo le prescrizioni cantonali ogniqualvolta assume un lavor
 copia della decisione passata in giudicato concernente l’asilo o il bisogno di protezione entro il termine impartito per richiedere assegni non percepiti, previsti dal
 diritto cantonale, alle competenti casse di compensazione familiare, agli uffici di
 conteggio o ai datori di lavoro esenti dall’obbligo di affiliazione a una cassa di compensazione familiare.
-
 Art. 7
 
 Versamento degli assegni per figli
@@ -172,11 +171,14 @@ Versamento degli assegni per figli
 1 Gli assegni per figli che sono stati trattenuti sono versati al richiedente l’asilo se
 
 questi:
+a.
 
 10
 11
 12
 13
+
+è stato riconosciuto come rifugiato;
 
 Abrogato dal n. I dell’O del 7 dic. 2012, con effetto dal 1° apr. 2013 (RU 2012 6951).
 Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5585).
@@ -186,11 +188,8 @@ RS 832.10
 3
 
 142.312
-a.
 
 Cittadinanza. Domicilio. Dimora
-
-è stato riconosciuto come rifugiato;
 
 b.14 è ammesso provvisoriamente in virtù dell’articolo 83 capoverso 3 o 4 LStr15
 o ha ottenuto un permesso di dimora giusta l’articolo 14 capoverso 2 LAsi;
@@ -238,6 +237,8 @@ e del prelevamento di valori patrimoniali
 1 I richiedenti l’asilo, le persone bisognose di protezione non titolari di un permesso
 
 di dimora e le persone ammesse provvisoriamente sottostanno all’obbligo di pagare
+il contributo speciale giusta l’articolo 86 LAsi e alle disposizioni sul prelevamento di
+valori patrimoniali giusta l’articolo 87 LAsi.
 14
 15
 16
@@ -252,12 +253,10 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 (RU 2007 5585).
 RS 220
 
+Ordinanza 2 sull’asilo
+
 142.312
 
-O 2 sull’asilo
-
-il contributo speciale giusta l’articolo 86 LAsi e alle disposizioni sul prelevamento di
-valori patrimoniali giusta l’articolo 87 LAsi.
 2 Sono considerate datori di lavoro tutte le persone alle quali potrebbero applicarsi le
 
 disposizioni penali del capitolo 10 LAsi. Si tratta in particolare di membri di consigli
@@ -382,8 +381,6 @@ Deduzioni salariali e loro versamento
 
 mento di salario. Di norma trasferiscono ogni trimestre tali deduzioni salariali sul
 conto giusta l’articolo 11. Sono fatte salve prescrizioni divergenti dell’UFM. Con la
-concessione o la proroga di un’autorizzazione d’esercitare un’attività lucrativa,
-l’autorità cantonale rende attenti a tale obbligo.
 20
 21
 22
@@ -402,10 +399,12 @@ Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 201
 Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
 (RU 2011 6087).
 
-O 2 sull’asilo
+Ordinanza 2 sull’asilo
 
 142.312
 
+concessione o la proroga di un’autorizzazione d’esercitare un’attività lucrativa,
+l’autorità cantonale rende attenti a tale obbligo.
 2 Di regola è considerato reddito del lavoro il salario determinante secondo l’arti-
 
 colo 5 LAVS25.
@@ -456,7 +455,6 @@ avente diritto.
 della pretesa. La pretesa sorge allo scadere del termine di pagamento. Il decorso
 della prescrizione è interrotto da ogni atto dell’autorità quale segnatamente
 l’ingiunzione, la procedura d’esecuzione e l’insinuazione del credito in caso di
-fallimento nonché il riconoscimento di debito da parte del datore di lavoro, in particolare mediante pagamento degli interessi e pagamenti rateali.
 25
 26
 27
@@ -468,9 +466,11 @@ RS 831.20
 7
 
 142.312
-Art. 14
 
 Cittadinanza. Domicilio. Dimora
+
+fallimento nonché il riconoscimento di debito da parte del datore di lavoro, in particolare mediante pagamento degli interessi e pagamenti rateali.
+Art. 14
 
 Informazione sul contributo speciale versato
 (art. 86 cpv. 4 LAsi)
@@ -540,9 +540,9 @@ la multa disciplinare giusta l’articolo 116a LAsi.
 
 RS 142.20
 
-142.312
+Ordinanza 2 sull’asilo
 
-O 2 sull’asilo
+142.312
 
 Sezione 3: Prelevamento di valori patrimoniali
 Art. 16
@@ -603,15 +603,17 @@ la consegna entro i termini stabiliti della carta di frontiera;
 la conferma della partenza, entro i termini stabiliti, sotto il controllo della
 competente autorità cantonale;
 
-3.
-
-la prova del ritorno, entro i termini stabiliti, nel Paese d’origine o di provenienza; o
 9
 
 142.312
-4.
 
 Cittadinanza. Domicilio. Dimora
+
+3.
+
+la prova del ritorno, entro i termini stabiliti, nel Paese d’origine o di provenienza; o
+
+4.
 
 la prova della partenza, entro i termini stabiliti, dalla Svizzera e di un’autorizzazione di soggiorno in uno Stato terzo.
 
@@ -675,11 +677,6 @@ c.
 la persona ha lasciato definitivamente la Svizzera o è partita senza essere
 controllata;
 
-d.
-
-l’ammissione provvisoria ha termine o è revocata con decisione passata in
-giudicato, ma al massimo sette anni dopo l’entrata;
-
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5585).
 Vedi anche le disp. trans. della mod. del 7 dic. 2012 alla fine del presente testo.
@@ -688,7 +685,12 @@ Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
 
 142.312
 
-O 2 sull’asilo
+Ordinanza 2 sull’asilo
+
+d.
+
+l’ammissione provvisoria ha termine o è revocata con decisione passata in
+giudicato, ma al massimo sette anni dopo l’entrata;
 
 e.
 
@@ -736,8 +738,6 @@ Berna
 Friburgo
 Ginevra
 Giura
-Glarona
-Grigioni
 32
 33
 34
@@ -753,8 +753,6 @@ percentuale
 92,8
 102,3
 80,0
-93,5
-100,9
 
 Cantone
 
@@ -767,8 +765,6 @@ Svitto
 Ticino
 Turgovia
 Uri
-Vallese
-Vaud
 
 percentuale
 
@@ -781,8 +777,6 @@ percentuale
 89,4
 94,4
 89,4
-80,0
-95,8
 
 Vedi anche le disp. trans. della mod. del 7 dic. 2012 alla fine del presente testo.
 Vedi anche le disp. fin. delle mod. del 24 ott. 2007, del 12 dic. 2008 e del 7 dic. 2012 alla
@@ -798,21 +792,29 @@ Cittadinanza. Domicilio. Dimora
 
 Cantone
 
+percentuale
+
+Glarona
+Grigioni
 Lucerna
 Neuchâtel
 
-percentuale
-
-Cantone
-
-percentuale
-
+93,5
+100,9
 100,8
 80,0
 
+Cantone
+
+Vallese
+Vaud
 Zugo
 Zurigo
 
+percentuale
+
+80,0
+95,8
 120,0
 113,9
 
@@ -852,25 +854,18 @@ SP = P – ETAS – BETVA
 Nella formula s’intende per:
 P
 
-=
-
-numero di richiedenti l’asilo, persone ammesse provvisoriamente e
-persone bisognose di protezione non titolari di un permesso di dimora,
-residenti nel Cantone il primo giorno del mese.
-
-ETAS
-
-=
-
-numero di richiedenti l’asilo esercitanti attività lucrativa il primo giorno
-del mese (18–60 anni).
-
 35
 36
 37
 38
 
 12
+
+=
+
+numero di richiedenti l’asilo, persone ammesse provvisoriamente e
+persone bisognose di protezione non titolari di un permesso di dimora,
+residenti nel Cantone il primo giorno del mese.
 
 O del DFI sui premi medi dell’assicurazione delle cure medico-sanitarie per il calcolo
 delle prestazioni complementari (RS 831.309.1).
@@ -880,14 +875,21 @@ Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
 Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
 (RU 2012 6951). Vedi anche le disp. trans. della mod. del 7 dic. 2012 alla fine del presente testo.
 
+Ordinanza 2 sull’asilo
+
 142.312
 
-O 2 sull’asilo
+=
+
+numero di richiedenti l’asilo esercitanti attività lucrativa il primo giorno
+del mese (18–60 anni).
 
 BETVA =
 
 numero riveduto di persone ammesse provvisoriamente e persone bisognose di protezione non titolari di un permesso di dimora, esercitanti
 attività lucrativa (18–60 anni).
+
+ETAS
 
 Il numero riveduto è calcolato secondo la formula:
 BETVA = EAVA × (EQCH + ALQCH – ALQKT)
@@ -932,17 +934,13 @@ Durata dell’obbligo di rimborsare le spese
 
 lidi. Versa tali somme forfettarie a contare dall’inizio del mese seguente la decisione
 concernente il riconoscimento della qualità di rifugiato, l’ammissione provvisoria
-del rifugiato o il riconoscimento dello statuto di apolide, fino alla fine del mese in
-cui:41
+
 39
 40
-41
 
 Introdotto dal n. I dell’O del 12 dic. 2008 (RU 2009 235). Abrogato dal n. I dell’O del
 7 dic. 2012, con effetto dal 1° apr. 2013 (RU 2012 6951).
 Vedi anche le disp. fin. della mod. del 7 dic. 2012 alla fine del presente testo.
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
-(RU 2012 6951).
 
 13
 
@@ -950,6 +948,8 @@ Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
 
 Cittadinanza. Domicilio. Dimora
 
+del rifugiato o il riconoscimento dello statuto di apolide, fino alla fine del mese in
+cui:41
 a.
 
 il rifugiato ottiene un permesso di domicilio iniziale o vi ha diritto giusta
@@ -991,6 +991,13 @@ data in cui un tale permesso potrebbe essere rilasciato in virtù dell’articol
 rilascio del permesso di domicilio, ma al massimo fino a che siano divenuti per la
 prima volta economicamente autonomi, per rifugiati beneficiari dell’aiuto sociale
 che:43
+
+41
+42
+43
+
+14
+
 a.
 
 sono stati accolti nell’ambito del programma speciale per disabili organizzato dall’Alto Commissariato delle Nazioni Unite per i rifugiati (ACNUR);
@@ -1001,6 +1008,16 @@ fanno parte di un gruppo di rifugiati ammessi per decisione del Consiglio
 federale o del DFGP ed erano già disabili, malati o anziani al momento del
 loro arrivo e hanno bisogno d’aiuto permanente. È considerato anziano chiunque ha superato il 60° anno d’età;
 
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2012 6951).
+RS 142.20
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2012 6951).
+
+142.312
+
+Ordinanza 2 sull’asilo
+
 c.
 
 in quanto bambini soli o adolescenti non accompagnati, sono accolti in Svizzera fino alla maggiore età o fino al termine normale della formazione primaria, ma non oltre il 25° anno d’età.
@@ -1008,19 +1025,6 @@ in quanto bambini soli o adolescenti non accompagnati, sono accolti in Svizzera 
 5 I Cantoni notificano senza indugio alla Confederazione le persone di cui al capo-
 
 verso 4 che non dipendono più dall’aiuto sociale.
-42
-43
-
-14
-
-RS 142.20
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
-(RU 2012 6951).
-
-142.312
-
-O 2 sull’asilo
-
 Art. 2544
 
 Portata dell’obbligo di rimborsare le spese
@@ -1057,6 +1061,10 @@ Glarona
 Grigioni
 Lucerna
 Neuchâtel
+
+44
+45
+46
 
 percentuale
 
@@ -1106,6 +1114,18 @@ percentuale
 120,0
 113,9
 
+Vedi anche le disp. trans. della mod. del 7 dic. 2012 alla fine del presente testo.
+Vedi anche le disp. fin. delle mod. del 24 ott. 2007 e del 7 dic. 2012 alla fine del presente
+testo.
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2012 6951).
+
+15
+
+142.312
+
+Cittadinanza. Domicilio. Dimora
+
 In caso di cambiamenti sostanziali del mercato immobiliare, l’UFM può adeguare la
 ripartizione tra i Cantoni in base ai dati relativi alle spese di locazione pubblicati
 dall’UST.
@@ -1114,24 +1134,6 @@ dall’UST.
 stabiliti giusta l’articolo 64 LAMal47 nonché in funzione del numero di minorenni,
 giovani adulti e adulti. L’adeguamento è effettuato alla fine di ogni anno per l’anno
 civile seguente.
-44
-45
-46
-47
-
-Vedi anche le disp. trans. della mod. del 7 dic. 2012 alla fine del presente testo.
-Vedi anche le disp. fin. delle mod. del 24 ott. 2007 e del 7 dic. 2012 alla fine del presente
-testo.
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
-(RU 2012 6951).
-RS 832.10
-
-15
-
-142.312
-
-Cittadinanza. Domicilio. Dimora
-
 5 La quota parte per le spese di locazione è di 320,87 franchi, quella per le altre
 
 spese di aiuto sociale è di 845,92 franchi e quella per le spese di assistenza e amministrative è di 275,27 franchi. Le quote si basano sull’indice nazionale dei prezzi al
@@ -1173,11 +1175,30 @@ titolari di un permesso di dimora, esercitanti attività lucrativa
 Il numero riveduto è calcolato secondo la formula:
 BETF = EAF × (EQCH + ALQCH – ALQKT)
 Nella formula s’intende per:
+EAF
+
+47
+48
+49
+
+16
+
 =
 
 numero di rifugiati, apolidi e persone bisognose di protezione titolari di
 un permesso di dimora in età di esercitare un’attività lucrativa il primo
 giorno del mese (18–60 anni).
+
+RS 832.10
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2012 6951).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2012 6951). Vedi anche le disp. fin. della mod. del 7 dic. 2012 alla fine del presente
+testo.
+
+Ordinanza 2 sull’asilo
+
+142.312
 
 EQCH =
 
@@ -1194,23 +1215,6 @@ ALQKT =
 
 tasso di disoccupazione del mese precedente degli stranieri residenti
 nel Cantone secondo la Segreteria di Stato dell’economia (SECO).
-
-EAF
-
-48
-49
-
-16
-
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
-(RU 2012 6951).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
-(RU 2012 6951). Vedi anche le disp. fin. della mod. del 7 dic. 2012 alla fine del presente
-testo.
-
-142.312
-
-O 2 sull’asilo
 
 Sezione 3: Soccorso d’emergenza
 Art. 28
@@ -1263,6 +1267,13 @@ entro la fine dell’anno civile in questione.
 5 Se la comunicazione giusta il capoverso 4 non avviene entro il termine previsto o
 
 se le conferenze non trovano un accordo, il versamento è effettuato in base alla
+
+17
+
+142.312
+
+Cittadinanza. Domicilio. Dimora
+
 chiave di ripartizione di cui all’articolo 21 dell’ordinanza 1 dell’11 agosto 199950
 sull’asilo (OAsi 1).
 Art. 30
@@ -1275,16 +1286,6 @@ stabiliti di comune accordo, l’evoluzione delle spese per il soccorso d’emer
 2 Il DFGP adegua l’ammontare della somma forfettaria per il soccorso d’emergenza
 
 in funzione dei risultati giusta il capoverso 1.
-50
-
-RS 142.311
-
-17
-
-142.312
-
-Cittadinanza. Domicilio. Dimora
-
 3 L’UFM gestisce un sistema d’informazione per il monitoraggio del blocco dell’aiu-
 
 to sociale. Tale sistema contiene i dati seguenti:
@@ -1320,6 +1321,13 @@ di protezione non titolari di un permesso di dimora
 2 La Confederazione partecipa a tali spese versando ogni anno un sussidio forfetta-
 
 rio. L’importo è calcolato secondo la formula P x G x Y:100, ove s’intende:
+
+50
+51
+52
+
+18
+
 P
 
 =
@@ -1339,6 +1347,16 @@ Y
 
 chiave di riparto determinante secondo l’articolo 27 LAsi.
 
+RS 142.311
+Originario avanti l’art. 29. Nuovo testo giusta il n. I dell’O del 24 ott. 2007,
+in vigore dal 1° gen. 2008 (RU 2007 5585).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5585).
+
+Ordinanza 2 sull’asilo
+
+142.312
+
 3 L’importo forfettario di cui al capoverso 2 variabile P ammonta a 1100 franchi
 
 sulla base dell’indice nazionale dei prezzi al consumo (stato: 31 ott. 2007). L’UFM
@@ -1350,21 +1368,6 @@ Procedura d’identificazione
 Per la procedura d’identificazione di un richiedente l’asilo o di una persona bisognosa di protezione la Confederazione rimborsa ai Cantoni somme forfettarie di
 franchi 40 per il rilevamento dattiloscopico e di franchi 15 per la fotografia. Le
 somme forfettarie sono adeguate all’indice salariale (salario nominale dei prestatori
-
-51
-52
-
-18
-
-Originario avanti l’art. 29. Nuovo testo giusta il n. I dell’O del 24 ott. 2007,
-in vigore dal 1° gen. 2008 (RU 2007 5585).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5585).
-
-142.312
-
-O 2 sull’asilo
-
 d’opera sulla base del 1939 = 100 %). Il versamento del rimborso avviene in base
 alle fatture presentate dai Cantoni.
 
@@ -1419,6 +1422,12 @@ d’allacciamento, nella misura in cui, secondo i regolamenti determinanti in
 materia di emolumenti, in caso di agevolazione le stesse non possano essere
 condonate;
 
+19
+
+142.312
+
+Cittadinanza. Domicilio. Dimora
+
 d.
 
 la costruzione, l’ampliamento o la trasformazione degli immobili, a eccezione delle spese di ripristino;
@@ -1438,12 +1447,6 @@ gli interessi del capitale qualora non siano compensati mediante pagamenti
 parziali secondo l’articolo 39 capoverso 2.
 
 2 Non sono considerate spese di costruzione e d’acquisto i costi per:
-
-19
-
-142.312
-
-Cittadinanza. Domicilio. Dimora
 
 a.
 
@@ -1489,6 +1492,18 @@ Assegnazione dell’indennizzo
 1 L’UFM tratta la domanda secondo l’urgenza e la esamina secondo i principi di
 
 necessità, opportunità ed economicità.
+
+53
+
+20
+
+Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5585).
+
+Ordinanza 2 sull’asilo
+
+142.312
+
 2 Nella decisione di assegnazione, esso menziona la base giuridica nonché il genere
 
 e l’ammontare del finanziamento. Stabilisce la limitazione temporale dell’assegnazione, la durata della destinazione dell’alloggio nonché le modalità di rimborso
@@ -1498,17 +1513,6 @@ secondo l’articolo 40.
 lo 33 vanno notificati senza indugio per scritto all’UFM indicandone i motivi. In
 questo caso i rimborsi ancora dovuti ai sensi dell’articolo 40 sono immediatamente
 esigibili.
-
-53
-
-20
-
-Nuova espr. giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5585).
-
-142.312
-
-O 2 sull’asilo
 
 Sezione 3: Versamento e rimborso
 Art. 39
@@ -1540,23 +1544,8 @@ menti conformemente al titolo 3.54
 
 le esigenze minime in materia di rimborso.
 
-Capitolo 4: Altri sussidi
-Art. 41 a 4355
-
-Sezione 1: Istituzioni destinate a persone traumatizzate
-(art. 91 cpv. 3 LAsi)56
-
-Art. 44
-1 L’UFM può versare ogni anno un sussidio alle spese di istituzioni che prendono a
-carico persone traumatizzate.
-
 54
-55
-56
 
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5585).
-Abrogati dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5585).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5585).
 
@@ -1566,19 +1555,107 @@ Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 200
 
 Cittadinanza. Domicilio. Dimora
 
+Capitolo 4: Altri sussidi
+Sezione 1: Spese per la sicurezza55
+(art. 91 cpv. 2ter LAsi)
+
+Art. 4156
+1 Il contributo forfettario della Confederazione alle spese per la sicurezza è definito
+
+in funzione delle dimensioni dei centri della Confederazione. L’aliquota annua di
+riferimento è di 110 000 franchi per 100 posti in un centro di registrazione o per
+50 posti in un centro speciale della Confederazione secondo l’articolo 26 capoverso 1bis LAsi.
+2 Il contributo forfettario per Cantone è versato alla fine di ogni anno ed è calcolato
+
+secondo la formula:
+PB =
+
+(PE x DE x FE + PB x DB x FB) x JA/JT
+
+Nella formula si intende per:
+PB
+
+= contributo forfettario per Cantone
+
+PE
+
+= numero di posti per centro di registrazione della Confederazione nel
+Cantone
+
+PB
+
+= numero di posti per centro speciale della Confederazione nel Cantone
+
+DE
+
+= durata d’esercizio per centro di registrazione in giorni
+
+DB
+
+= durata d’esercizio per centro speciale in giorni
+
+FE
+
+= 0,01 (fattore centro di registrazione)
+
+FB
+
+= 0,02 (fattore centro speciale)
+
+JA
+
+= aliquota annua di riferimento conformemente al capoverso 1
+
+JT
+
+= numero di giorni civili all’anno
+
+3 L’aliquota annua di riferimento conformemente al capoverso 1 si basa sull’indice
+
+nazionale dei prezzi al consumo di 109,0 punti (stato dell’indice: 31 ott. 2012).
+L’UFM adegua l’aliquota a tale indice alla fine di ogni anno per l’anno civile
+seguente.
+4 Il contributo forfettario versato conformemente al capoverso 2 compensa tutte le
+
+spese per la sicurezza dei Cantoni d’ubicazione rimborsabili secondo l’articolo 91
+capoverso 2ter LAsi.
+
+55
+56
+
+22
+
+Introdotta dall’all. dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al 28 set. 2015
+(RU 2013 3065).
+Nuovo testo giusta l’all. dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al
+28 set. 2015 (RU 2013 3065). Vedi anche le disp. trans. di detta mod. alla fine del
+presente testo.
+
+Ordinanza 2 sull’asilo
+
+142.312
+
+Art. 42 e 4357
+
+Sezione 1a: Istituzioni destinate a persone traumatizzate58
+(art. 91 cpv. 3 LAsi)
+
+Art. 44
+1 L’UFM può versare ogni anno un sussidio alle spese di istituzioni che prendono a
+carico persone traumatizzate.
 2 Il sussidio della Confederazione si prefigge in particolare di promuovere l’attività
 
-didattica e di ricerca nell’ambito dell’assistenza speciale alle persone traumatizzate.57
-Art. 4558
+didattica e di ricerca nell’ambito dell’assistenza speciale alle persone traumatizzate.59
+Art. 4560
 
 Sezione 2: Preparazione delle decisioni da parte dei Cantoni
-(art. 31 e 91 cpv. 6 LAsi)59
+(art. 31 e 91 cpv. 6 LAsi)61
 
 Art. 46
 
 Contratto
 
-Nell’ambito delle disposizioni seguenti, il DFGP60 conclude un contratto scritto con
+Nell’ambito delle disposizioni seguenti, il DFGP62 conclude un contratto scritto con
 i Cantoni i cui impiegati preparano, sotto la direzione dell’UFM, le decisioni ai sensi
 degli articoli 32 a 40 della LAsi.
 Art. 47
@@ -1596,6 +1673,30 @@ genze del personale federale.
 cerne la preparazione delle decisioni in materia d’asilo nonché la formazione e il
 perfezionamento professionale degli stessi.
 4 Il DFGP decide in merito agli strumenti informatici da usare.
+57
+58
+59
+60
+61
+62
+
+Abrogati dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5585).
+Nuovo testo giusta l’all. dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al
+28 set. 2015 (RU 2013 3065).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5585).
+Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5585).
+Nuovo testo del rimando giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5585).
+Nuova denominazione giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5585). Di detta mod. é tenuto conto in tutto il presente testo.
+
+23
+
+142.312
+
+Cittadinanza. Domicilio. Dimora
+
 5 L’UFM
 
 fornisce ai Cantoni le informazioni necessarie alla preparazione delle
@@ -1609,26 +1710,8 @@ Spese
 Cantoni:
 a.
 
-57
-58
-59
-60
-
-22
-
 le spese di retribuzione degli impiegati secondo l’ordinamento cantonale dei
 salari proporzionalmente alla parte di lavoro che essi dedicano alla preparazione delle decisioni in materia d’asilo; la Confederazione non prende a carico gli importi eventualmente necessari all’acquisto degli anni d’assicurazione della previdenza professionale;
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5585).
-Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5585).
-Nuovo testo del rimando giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5585).
-Nuova denominazione giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5585). Di detta mod. é tenuto conto in tutto il presente testo.
-
-142.312
-
-O 2 sull’asilo
 
 b.
 
@@ -1685,28 +1768,21 @@ istruzioni dell’UFM.
 2 L’UFM garantisce ogni trimestre pagamenti parziali di un importo minimo pari
 
 all’80 per cento delle spese previste.
+24
+
+Ordinanza 2 sull’asilo
+
+142.312
 
 Sezione 3: Collaborazione internazionale
-(art. 91 cpv. 7 LAsi)61
+(art. 91 cpv. 7 LAsi)63
 
 Art. 51
 
 Sussidi federali
 
-1 ...62
+1 ...64
 2 L’UFM può erogare sussidi per:
-61
-62
-
-Nuovo testo del rimando giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5585).
-Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5585).
-
-23
-
-142.312
-
-Cittadinanza. Domicilio. Dimora
 
 a.
 
@@ -1738,9 +1814,14 @@ Capitolo 5: Spese d’entrata e partenza
 Sezione 1: Spese d’entrata
 Art. 53
 
-Principio63
+Principio65
 
 La Confederazione può assumersi le spese necessarie per l’entrata diretta in Svizzera, segnatamente per:
+
+63
+64
+65
+
 a.
 
 gruppi di rifugiati ai quali è accordato l’asilo su decisione del Consiglio
@@ -1750,28 +1831,24 @@ b.
 
 singole persone accolte su richiesta dell’ACNUR;
 
+Nuovo testo del rimando giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5585).
+Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5585).
+Introdotta dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5585).
+
+25
+
+142.312
 c.
+
+Cittadinanza. Domicilio. Dimora
 
 persone bisognose di protezione che si trovano all’estero, ai sensi dell’articolo 68 della LAsi;
 
-d.64 persone la cui entrata in Svizzera è autorizzata in vista della procedura
-d’asilo giusta l’articolo 20 capoverso 2 LAsi o nel quadro del ricongiungimento familiare di rifugiati riconosciuti giusta l’articolo 51 capoverso 4 LAsi o giusta l’articolo 85 capoverso 7 LStr65.
-
-63
-64
-65
-
-24
-
-Introdotta dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5585).
-Introdotta dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5585).
-RS 142.20
-
-142.312
-
-O 2 sull’asilo
-
-Art. 53a66
+d.66 persone la cui entrata in Svizzera è autorizzata nel quadro del ricongiungimento familiare di rifugiati riconosciuti giusta l’articolo 51 capoverso 4
+LAsi o giusta l’articolo 85 capoverso 7 LStr67;
+e.68 persone la cui entrata in Svizzera è stata autorizzata perché la loro vita o integrità fisica è seriamente e concretamente minacciata.
+Art. 53a69
 
 Spese di alloggio all’aeroporto
 (art. 22 LAsi)
@@ -1812,10 +1889,31 @@ Verifica dell’indigenza
 partenza. Occorre soprattutto tenere conto del reddito del lavoro e dei valori patrimoniali disponibili (conti, cassa pensione, cauzione in garanzia del pagamento della
 pigione, prestazioni dell’assicurazione contro la disoccupazione ecc.). A meno che
 non sussistano indizi concreti, questa verifica è sommaria.
+
+66
+
+67
+68
+69
+
+26
+
+Introdotta dal n. I dell’O del 24 ott. 2007 (RU 2007 5585). Nuovo testo giusta l’all. dell’O
+del 4 set. 2013, in vigore dal 1° ott. 2013 fino al 28 set. 2015 (RU 2013 3065). Vedi anche
+le disp. trans. della mod. del 4 set. 2013 alla fine del presente testo.
+RS 142.20
+Introdotta dall’all. dell’O del 4 set. 2013, in vigore dal 1° ott. 2013 fino al 28 set. 2015
+(RU 2013 3065).
+Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5585).
+
+Ordinanza 2 sull’asilo
+
+142.312
+
 2 Lo straniero è tenuto a pagare le spese di partenza con i mezzi di cui dispone. In
 
 ogni caso gli è lasciato un importo corrispondente all’indennità di viaggio ai sensi
-dell’articolo 59a capoverso 1.67
+dell’articolo 59a capoverso 1.70
 Art. 56
 
 Estensione
@@ -1827,24 +1925,10 @@ spese effettive.
 2 È esclusa ogni assunzione di spese che superino i limiti fissati negli articoli 57 a
 
 60. La deroga a questa norma in circostanze straordinarie necessita dell’approvazione preventiva dell’UFM.
-
-66
-67
-
-Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5585).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
-(RU 2012 6951).
-
-25
-
-142.312
-
-Cittadinanza. Domicilio. Dimora
-
 3 In ogni caso occorre optare per la variante più vantaggiosa purché essa sia ade-
 
 guata alle circostanze (stato di salute, disposizioni applicabili per il transito attraverso Stati terzi e disposizioni per l’ammissione nel Paese di destinazione).
-Art. 5768
+Art. 5771
 
 Acquisizione di documenti di viaggio
 
@@ -1862,13 +1946,18 @@ classe) per recarsi dal suo luogo di domicilio alla più vicina rappresentanza
 consolare competente del pertinente Stato situata sul territorio svizzero,
 sempre che gli sia richiesto di comparire personalmente.
 
-Art. 5869
+Art. 5872
 
 Spese per l’accompagnamento
 
 1
 
 La Confederazione versa un importo forfettario di 200 franchi per ogni accompagnatore quando:
+
+70
+71
+72
+
 a.
 
 uno straniero deve recarsi sotto scorta di polizia dal suo domicilio alla più
@@ -1879,6 +1968,19 @@ b.
 famiglie con bambini o minorenni che viaggiano soli hanno bisogno di un
 accompagnamento sociale da parte delle autorità cantonali per recarsi dal
 domicilio all’aeroporto.
+
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2012 6951).
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 933).
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 933).
+
+27
+
+142.312
+
+Cittadinanza. Domicilio. Dimora
 
 2 Per le persone che devono essere accompagnate da una scorta di polizia durante
 
@@ -1895,27 +1997,10 @@ dall’aeroporto al Paese d’origine o di provenienza oppure in uno Stato terzo
 quale contributo alle spese per i pasti, l’alloggio e altri esborsi. I salari per
 gli accompagnatori nonché eventuali emolumenti o indennità per l’accompagnamento non sono rimborsati.
 
-3 ...70
+3 ...73
 4 Se il luogo di destinazione si trova nello stesso Cantone in cui risiede lo straniero,
 
 l’importo forfettario ai sensi dei capoversi 1 e 2 lettera a è di 50 franchi.
-
-68
-69
-70
-
-26
-
-Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
-(RU 2006 933).
-Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
-(RU 2006 933).
-Abrogato dal n. I dell’O del 7 dic. 2012, con effetto dal 1° gen. 2013 (RU 2012 6951).
-
-142.312
-
-O 2 sull’asilo
-
 5 Se il Cantone intende concedere l’accompagnamento sociale a un gruppo di perso-
 
 ne diverso da quelli di cui al capoverso 1 lettera b e chiedere in seguito un importo
@@ -1924,7 +2009,7 @@ forfettario, deve dapprima ottenere il consenso dell’UFM.
 
 Cantone, in particolare in seguito a ordini giudiziari di comparizione, a spostamento
 in un altro alloggio o a invito a comparire intimato da un servizio cantonale.
-Art. 58a71
+Art. 58a74
 
 Spese per accertare l’identità
 
@@ -1936,8 +2021,9 @@ applicano le tariffe vigenti per le prestazioni nell’ambito della procedura d�
 
 Confederazione versa al Cantone competente per l’esecuzione dell’allontanamento un importo forfettario di 300 franchi, se la persona obbligata a partire
 deve pernottare nella località dell’accertamento dell’identità. Tale importo forfettario comprende la partecipazione alle spese per la carcerazione giusta l’articolo 15
-capoverso 1 dell’ordinanza dell’11 agosto 199972 concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri.
-Art. 5973
+capoverso 1 dell’ordinanza dell’11 agosto 199975 concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri.
+Art. 5976
+
 1
 
 Spese rimborsabili
@@ -1945,79 +2031,96 @@ Spese rimborsabili
 La Confederazione rimborsa le spese per:
 a.
 
-il tragitto più economico e razionale tra il luogo di domicilio in Svizzera e un
-aeroporto internazionale situato nel Paese d’origine o di provenienza, ovvero
-un porto internazionale o una stazione ferroviaria centrale nel Paese
-d’origine o di provenienza;
-
-b.
-
-...74
-
-c.75 il trasporto del bagaglio, fino all’importo di 200 franchi per persona maggiorenne e di 50 franchi per minore, tuttavia soltanto fino a un importo massimo
-di 500 franchi per famiglia;
-
-71
-72
 73
 74
 75
 76
-77
 
-d.
+28
 
-ogni necessario pernottamento nell’apposito reparto del carcere dell’aeroporto mediante un importo forfettario di 300 franchi. Tale importo forfettario
-comprende la partecipazione alle spese per la carcerazione giusta l’articolo
-15 capoverso 1 dell’ordinanza dell’11 agosto 199976 concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri.
-
-e.
-
-...77
-
+il tragitto più economico e razionale tra il luogo di domicilio in Svizzera e un
+aeroporto internazionale situato nel Paese d’origine o di provenienza, ovvero
+un porto internazionale o una stazione ferroviaria centrale nel Paese
+d’origine o di provenienza;
+Abrogato dal n. I dell’O del 7 dic. 2012, con effetto dal 1° gen. 2013 (RU 2012 6951).
 Introdotto dal n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 933).
 RS 142.281
 Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
 (RU 2006 933).
-Abrogata dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5585).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
-(RU 2012 6951).
-RS 142.281
-Abrogata dal n. I dell’O del 7 dic. 2012, con effetto dal 1° gen. 2013 (RU 2012 6951).
 
-27
+Ordinanza 2 sull’asilo
 
 142.312
 
-Cittadinanza. Domicilio. Dimora
+b.77 ...
+c.78 il trasporto del bagaglio, fino all’importo di 200 franchi per persona maggiorenne e di 50 franchi per minore, tuttavia soltanto fino a un importo massimo
+di 500 franchi per famiglia;
+d.
 
+ogni necessario pernottamento nell’apposito reparto del carcere dell’aeroporto mediante un importo forfettario di 300 franchi. Tale importo forfettario
+comprende la partecipazione alle spese per la carcerazione giusta l’articolo
+15 capoverso 1 dell’ordinanza dell’11 agosto 199979 concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri.
+
+e.80 ...
 2 Di norma non sono rimborsate le spese di trasferta nel Paese di destinazione.
 3 Se una persona obbligata a partire non si presenta alla data prevista, l’UFM addebi-
 
 ta le spese di annullamento del volo al Cantone nel caso in cui quest’ultimo avrebbe
 potuto evitare tale annullamento.
-4 ...78
+4 ...81
 5 L’UFM disciplina le modalità per quanto riguarda l’ordinazione dei titoli di viag-
 
 gio e la scelta dell’itinerario.
-Art. 59a79
+Art. 59a82
 
 Spese di viaggio
 
 1 L’UFM può versare a copertura delle esigenze di base durante il viaggio verso il
 
 Paese di origine o di provenienza un importo per le spese di viaggio. Tale importo
-ammonta a 100 franchi per persona maggiorenne e a 50 franchi per minore.80
+ammonta a 100 franchi per persona maggiorenne e a 50 franchi per minore.83
 2 L’UFM può aumentare tale importo a 500 franchi per persona maggiorenne, fino a
-un massimo di 1000 franchi per famiglia, se per motivi particolari, soprattutto specifici al Paese, o per motivi di salute, la partenza controllata può essere incentivata.81
-2bis L’UFM può versare alle persone incarcerate in virtù degli articoli 75–78 LStr82
+un massimo di 1000 franchi per famiglia, se per motivi particolari, soprattutto specifici al Paese, o per motivi di salute, la partenza controllata può essere incentivata.84
+2bis L’UFM può versare alle persone incarcerate in virtù degli articoli 75–78 LStr85
 che si dichiarano disposte a partire autonomamente un importo massimo di
 500 franchi per le spese di viaggio. L’importo è versato previo svolgimento di un
-colloquio sulla partenza secondo l’articolo 59ater.83
+colloquio sulla partenza secondo l’articolo 59ater.86
+
+77
+78
+79
+80
+81
+82
+83
+84
+85
+86
+
+Abrogata dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5585).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2012 6951).
+RS 142.281
+Abrogata dal n. I dell’O del 7 dic. 2012, con effetto dal 1° gen. 2013 (RU 2012 6951).
+Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5585).
+Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5585).
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2012 6951).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2011
+(RU 2011 6087).
+RS 142.20
+Introdotto dal n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013 (RU 2012 6951).
+
+29
+
+142.312
+
+Cittadinanza. Domicilio. Dimora
+
 3 L’UFM versa gli importi forfettari di cui ai capoversi 1, 2 e 2bis direttamente alle
 
-persone interessate.84
-Art. 59abis 85
+persone interessate.87
+Art. 59abis 88
 
 Spese di partenza
 
@@ -2037,37 +2140,11 @@ all’acquisizione dei documenti di viaggio e a lasciare il Paese.
 tal fine, il Cantone indica:
 a.
 
-78
-79
-80
-81
-82
-83
-84
-85
-
-28
-
 di aver intrapreso tempestivamente tutti i passi necessari in vista
 dell’acquisizione dei documenti e di aver condotto con le persone incarcerate
-Abrogato dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5585).
-Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5585).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
-(RU 2012 6951).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2011
-(RU 2011 6087).
-RS 142.20
-Introdotto dal n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013 (RU 2012 6951).
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
-(RU 2012 6951).
-Introdotto dal n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013 (RU 2012 6951).
-
-142.312
-
-O 2 sull’asilo
-
-in virtù degli articoli 75–78 LStr86 un colloquio sulla partenza secondo
+in virtù degli articoli 75–78 LStr89 un colloquio sulla partenza secondo
 l’articolo 59ater; e
+
 b.
 
 che è soddisfatto uno dei presupposti seguenti:
@@ -2083,18 +2160,38 @@ viaggio secondo l’articolo 59a capoverso 2bis.
 5 L’importo per le spese di partenza è versato dalla rappresentanza svizzera nel
 
 Paese d’origine o nel Paese terzo oppure dall’organizzazione internazionale incaricata dall’UFM.
-Art. 59ater 87
+Art. 59ater 90
 
 Colloquio sulla partenza
 
 1 Durante il colloquio sulla partenza, le persone incarcerate in virtù degli articoli
 
-75–78 LStr88 sono informate sulle loro prospettive di ritorno e sulla possibilità di
+75–78 LStr91 sono informate sulle loro prospettive di ritorno e sulla possibilità di
 beneficiare dell’importo per le spese di viaggio o dell’importo per le spese di partenza.
 2 L’UFM può concludere con i Cantoni o con terzi accordi di prestazione relativi
 
 allo svolgimento dei colloqui sulla partenza.
-Art. 59b89
+
+87
+88
+89
+90
+91
+
+30
+
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2012 6951).
+Introdotto dal n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013 (RU 2012 6951).
+RS 142.20
+Introdotto dal n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013 (RU 2012 6951).
+RS 142.20
+
+Ordinanza 2 sull’asilo
+
+Art. 59b92
+
+142.312
 
 Trasporti intercantonali di carcerati
 
@@ -2104,33 +2201,13 @@ cantonali di carcerati.
 2 Il sussidio della Confederazione ammonta a un terzo delle spese complessive del
 
 sistema di trasporto, a prescindere dal numero di persone trasportate su incarico
-della Confederazione. L’UFM versa il sussidio annuale alla CDCGP. 90
+della Confederazione. L’UFM versa il sussidio annuale alla CDCGP. 93
 3 Per il trasporto di persone da parte dei Cantoni che, giusta le norme di prestazione
 
 delle società di trasporto, può essere effettuato tramite trasporti intercantonali di
 carcerati ma che ciò nonostante è effettuato sotto scorta di polizia, l’UFM non versa
 l’importo forfettario per la scorta giusta l’articolo 58 capoverso 2 lettera a.
-
-86
-87
-88
-89
-90
-
-RS 142.20
-Introdotto dal n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013 (RU 2012 6951).
-RS 142.20
-Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5585).
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2011
-(RU 2011 6087).
-
-29
-
-142.312
-
-Cittadinanza. Domicilio. Dimora
-
-Art. 6091
+Art. 6094
 Art. 61
 
 Controllo
@@ -2157,53 +2234,48 @@ dell’articolo 63.
 2 Un ritorno è considerato volontario se la persona interessata decide di lasciare la
 
 Svizzera spontaneamente o in seguito a una corrispondente decisione pronunciata
-nei suoi confronti.92
+nei suoi confronti.95
 3 Le misure di aiuto al ritorno possono comprendere anche prestazioni che sostenga-
 
-no il processo di reinserimento della persona che fa ritorno.93
-4 L’aiuto al ritorno è concesso una sola volta. I beneficiari che non partono o che
-
-ritornano in Svizzera sono tenuti a rimborsare gli importi versati.94
-Art. 6395
-
-Beneficiari
-
-Beneficiari delle prestazioni d’aiuto al ritorno sono persone le cui condizioni di
-residenza sono regolate dalla LAsi o dalle disposizioni sull’ammissione provvisoria
-della LStr96.
-Art. 64
-
-Limitazioni
-
-1 Sono escluse dall’aiuto finanziario al ritorno le persone:97
-
-91
+no il processo di reinserimento della persona che fa ritorno.96
 92
 93
 94
 95
 96
 
-30
-
+Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5585).
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2011
+(RU 2011 6087).
 Abrogato dal n. I dell’O del 1° mar. 2006, con effetto dal 1° apr. 2006 (RU 2006 933).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5585).
 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
 (RU 2007 5585).
-Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5585).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5585).
-RS 142.20
+
+31
 
 142.312
 
-O 2 sull’asilo
+Cittadinanza. Domicilio. Dimora
 
-a.
+4 L’aiuto al ritorno è concesso una sola volta. I beneficiari che non partono o che
 
-...98
+ritornano in Svizzera sono tenuti a rimborsare gli importi versati.97
+Art. 6398
 
+Beneficiari
+
+Beneficiari delle prestazioni d’aiuto al ritorno sono persone le cui condizioni di
+residenza sono regolate dalla LAsi o dalle disposizioni sull’ammissione provvisoria
+della LStr99.
+Art. 64
+
+Limitazioni
+
+1 Sono escluse dall’aiuto finanziario al ritorno le persone:100
+
+a.101 ...
 b.
 
 che hanno commesso un crimine o ripetuti delitti;
@@ -2217,12 +2289,38 @@ che si sono comportate in modo palesemente abusivo, segnatamente se essi:
 3. non accettano un impiego ragionevole;
 4. impiegano illecitamente le prestazioni assistenziali;
 
-d.99 che manifestamente dispongono di sufficienti mezzi finanziari o di importanti valori patrimoniali.
-2 ...100
+d.102 che manifestamente dispongono di sufficienti mezzi finanziari o di importanti valori patrimoniali.
+2 ...103
 3 La riscossione di prestazioni dell’aiuto al ritorno non deve ritardare la partenza.
-4 ...101
+4 ...104
 
-Sezione 2:102 Consulenza per il ritorno
+97
+98
+99
+100
+101
+102
+103
+104
+
+32
+
+Introdotto dal n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5585).
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5585).
+RS 142.20
+Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
+(RU 2006 933).
+Abrogata dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5585).
+Introdotta dal n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 933).
+Abrogato dal n. I dell’O del 1° mar. 2006, con effetto dal 1° apr. 2006 (RU 2006 933).
+Abrogato dal n. I dell’O del 1° mar. 2006, con effetto dal 1° apr. 2006 (RU 2006 933).
+
+142.312
+
+Ordinanza 2 sull’asilo
+
+Sezione 2:105 Consulenza per il ritorno
 (art. 93 cpv. 1 lett. a LAsi)
 
 Art. 65
@@ -2232,7 +2330,7 @@ Art. 66
 Consulenza per il ritorno
 
 I consultori per il ritorno situati nei Cantoni, nei centri di registrazione e negli aeroporti di Zurigo-Kloten e Ginevra-Cointrin diffondono informazioni in merito al
-ritorno e all’aiuto in tal senso destinate alle autorità cantonali, alle pertinenti istituzioni private, alle persone del settore dell’asilo nonché alle persone giusta l’articolo 60 LStr103. I consultori per il ritorno forniscono agli interessati consulenze individuali in vista del ritorno.
+ritorno e all’aiuto in tal senso destinate alle autorità cantonali, alle pertinenti istituzioni private, alle persone del settore dell’asilo nonché alle persone giusta l’articolo 60 LStr106. I consultori per il ritorno forniscono agli interessati consulenze individuali in vista del ritorno.
 Art. 67
 
 Competenze
@@ -2240,30 +2338,6 @@ Competenze
 1 I consultori per il ritorno sono designati dai Cantoni; sono gli unici interlocutori
 
 dell’UFM.
-97
-98
-99
-100
-101
-102
-103
-
-Nuovo testo giusta il n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006
-(RU 2006 933).
-Abrogata dal n. I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5585).
-Introdotta dal n. I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 933).
-Abrogato dal n. I dell’O del 1° mar. 2006, con effetto dal 1° apr. 2006 (RU 2006 933).
-Abrogato dal n. I dell’O del 1° mar. 2006, con effetto dal 1° apr. 2006 (RU 2006 933).
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5585).
-RS 142.20
-
-31
-
-142.312
-
-Cittadinanza. Domicilio. Dimora
-
 2 I Cantoni possono istituire e gestire di comune intesa le strutture necessarie alla
 
 consulenza al ritorno o incaricare terzi a tal fine. Assicurano che i servizi di consulenza al ritorno abbiano accesso ai dati necessari per il loro lavoro, in particolare ai
@@ -2288,6 +2362,41 @@ Cantone
 Argovia
 Appenzello Esterno
 Appenzello Interno
+
+franchi
+
+124 347
+39 419
+30 730
+
+Cantone
+
+Nidvaldo
+Obvaldo
+Sciaffusa
+
+franchi
+
+46 322
+40 172
+43 009
+
+105
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5585).
+106 RS 142.20
+
+33
+
+142.312
+
+Cittadinanza. Domicilio. Dimora
+
+Cantone
+
+franchi
+
 Basilea Campagna
 Basilea Città
 Berna
@@ -2299,11 +2408,6 @@ Giura
 Lucerna
 Neuchâtel
 
-franchi
-
-124 347
-39 419
-30 730
 83 569
 51 002
 251 130
@@ -2317,9 +2421,6 @@ franchi
 
 Cantone
 
-Nidvaldo
-Obvaldo
-Sciaffusa
 Svitto
 Soletta
 San Gallo
@@ -2333,9 +2434,6 @@ Zurigo
 
 franchi
 
-46 322
-40 172
-43 009
 53 972
 74 964
 95 564
@@ -2355,18 +2453,8 @@ che durante l’anno precedente ha lasciato la Svizzera.
 avviene ogni primo trimestre dell’anno civile corrente sui conti di compensazione
 dei Cantoni presso i Servizi federali di cassa e contabilità. Gli importi restanti sono
 versati alla fine dell’anno civile se, conformemente alla legge federale del 5 ottobre
-1990104 sugli aiuti finanziari e le indennità, non sono tagliati o non devono essere
+1990107 sugli aiuti finanziari e le indennità, non sono tagliati o non devono essere
 rimborsati.
-104
-
-32
-
-RS 616.1
-
-142.312
-
-O 2 sull’asilo
-
 6 Presupposto
 
 per l’erogazione dei contributi federali di cui al capoverso 5 è
@@ -2375,7 +2463,7 @@ l’esistenza di un rapporto di attività dei Cantoni per l’anno civile succes
 7 In caso di considerevole aumento o diminuzione delle domande d’asilo il DFGP
 
 può adattare le somme forfettarie di cui ai capoversi 3 e 4.
-Art. 68a105
+Art. 68a108
 
 Contributi federali per compiti supplementari
 
@@ -2392,10 +2480,24 @@ sono disciplinati nel quadro degli accordi tra l’UFM e i Cantoni o terzi.
 
 ai capoversi 1 e 2. L’UFM si esprime in merito all’utilità del progetto e decide in
 merito al suo finanziamento.
+
+107
+108
+
+34
+
+RS 616.1
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2012 6951).
+
+Ordinanza 2 sull’asilo
+
+142.312
+
 Art. 69 e 70
 Abrogati
 
-Sezione 3:106 Programmi all’estero
+Sezione 3:109 Programmi all’estero
 (art. 93 cpv. 1 lett. c LAsi)
 
 Art. 71
@@ -2419,19 +2521,6 @@ b.
 
 il sostegno della reintegrazione scolastica, professionale e sociale.
 
-105
-
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
-(RU 2012 6951).
-106 Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5585).
-
-33
-
-142.312
-
-Cittadinanza. Domicilio. Dimora
-
 3 I programmi all’estero possono includere anche prestazioni d’aiuto sotto forma di
 
 aiuto strutturale a favore delle autorità del Paese d’origine o della popolazione
@@ -2452,7 +2541,18 @@ di cui all’articolo 71.
 affari esteri pianifica e attua i programmi all’estero. A tale scopo agisce d’intesa con
 l’UFM.
 
-Sezione 4:107 Aiuto individuale al ritorno
+109
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5585).
+
+35
+
+142.312
+
+Cittadinanza. Domicilio. Dimora
+
+Sezione 4:110 Aiuto individuale al ritorno
 (art. 93 cpv. 1 lett. d LAsi)
 
 Art. 73
@@ -2481,36 +2581,39 @@ materiale supplementare è concesso fino a un importo massimo di
 3000 franchi per persona o famiglia. Per le persone con esigenze personali, sociali o
 professionali particolari in termini di reintegrazione nello Stato di destinazione,
 l’UFM può aumentare l’aiuto materiale supplementare fino a un importo massimo di
-5000 franchi.108
-
-107
-
-Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
-(RU 2007 5585).
-108 Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
-(RU 2012 6951).
-
-34
-
-142.312
-
-O 2 sull’asilo
+5000 franchi.111
 
 5 In casi di rigore, in particolare in caso di persone considerate vulnerabili a causa
 
 della loro situazione famigliare, dell’età o dello stato di salute, l’aiuto materiale
 supplementare può essere concesso anche a persone che si trattengono in Svizzera
-per meno di tre mesi.109
+per meno di tre mesi.112
 Art. 74a
 
 Rapporto con le spese di partenza
 
-1 ...110
+1 ...113
 2 I costi per la partenza e il versamento delle spese di viaggio sono rimborsati
 dall’UFM indipendentemente dalla concessione dell’aiuto individuale al ritorno
 giusta l’articolo 59 capoverso 1 lettera a e l’articolo 59a.
 
+110
+
+Nuovo testo giusta il n. I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008
+(RU 2007 5585).
+111 Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2012 6951).
+112 Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2012 6951).
+113 Abrogato dal n. I dell’O del 7 dic. 2012, con effetto dal 1° apr. 2013 (RU 2012 6951).
+
+36
+
+Ordinanza 2 sull’asilo
+
 Art. 75
+
+142.312
 
 Aiuto medico per il ritorno
 
@@ -2535,8 +2638,8 @@ autorizzato a soggiornare in maniera prolungata nello Stato terzo.
 2 Non è concesso l’aiuto individuale al ritorno se la persona interessata prosegue il
 
 proprio viaggio a destinazione di uno Stato dell’UE o dell’AELS oppure di uno
-Stato terzo quale Stati Uniti, Canada o Australia, o è cittadina di uno di questi Stati.111
-Art. 76a112
+Stato terzo quale Stati Uniti, Canada o Australia, o è cittadina di uno di questi Stati.114
+Art. 76a115
 
 Partenza a destinazione di uno Stato non soggetto all’obbligo
 del visto
@@ -2549,21 +2652,7 @@ a.
 i cittadini di Stati non soggetti all’obbligo del visto per soggiorni fino a tre
 mesi;
 
-109
-
-Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
-(RU 2012 6951).
-110 Abrogato dal n. I dell’O del 7 dic. 2012, con effetto dal 1° apr. 2013 (RU 2012 6951).
-111 Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
-(RU 2012 6951).
-112 Introdotto dal n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013 (RU 2012 6951).
-
-35
-
-142.312
 b.
-
-Cittadinanza. Domicilio. Dimora
 
 le persone che proseguono il viaggio a destinazione di uno Stato secondo la
 lettera a.
@@ -2582,7 +2671,18 @@ versamento dell’aiuto individuale al ritorno e non sussistano motivi d’esclu
 decidono in merito alla concessione della somma forfettaria in base all’articolo 74.
 2 L’UFM decide su richiesta dei servizi cantonali competenti in merito alla concessione dell’aiuto materiale supplementare di cui all’articolo 74.
 
+114
+
+Nuovo testo giusta il n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013
+(RU 2012 6951).
+115 Introdotto dal n. I dell’O del 7 dic. 2012, in vigore dal 1° apr. 2013 (RU 2012 6951).
+
+37
+
+142.312
 Art. 78
+
+Cittadinanza. Domicilio. Dimora
 
 Versamento
 
@@ -2600,7 +2700,7 @@ Compiti delle istituzioni di soccorso
 1 L’Organizzazione svizzera di aiuto ai rifugiati (OSAR) è responsabile del coordi-
 
 namento e dell’esecuzione dei compiti che sono attribuiti alle organizzazioni di aiuto
-ai rifugiati autorizzate (istituzioni di soccorso) di cui all’articolo 24 OASI 1113.
+ai rifugiati autorizzate (istituzioni di soccorso) di cui all’articolo 24 OASI 1116.
 2 Le istituzioni di soccorso sono competenti in merito all’assunzione, all’istruzione e
 
 al controllo dei loro rappresentanti.
@@ -2614,24 +2714,8 @@ l’articolo 79 capoverso 1 un sussidio forfettario annuo a copertura delle spes
 personale e del posto di lavoro. L’UFM fissa il sussidio forfettario.
 2 Le istituzioni di soccorso sono indennizzate con un sussidio forfettario di fran-
 
-chi 350 per ogni audizione.114 Tale importo forfettario è adeguato al rincaro al
-medesimo indice utilizzato per il personale della Confederazione.115
-
-113
-114
-
-RS 142.311
-Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
-(RU 2011 6087).
-115 Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009
-(RU 2009 1563).
-
-36
-
-142.312
-
-O 2 sull’asilo
-
+chi 350 per ogni audizione.117 Tale importo forfettario è adeguato al rincaro al
+medesimo indice utilizzato per il personale della Confederazione.118
 3 L’OSAR fattura trimestralmente all’UFM i sussidi forfettari previsti nel capoverso
 
 2. L’UFM controlla i conteggi e ordina il pagamento.
@@ -2643,8 +2727,25 @@ Art. 81
 
 Diritto previgente: abrogazione
 
-L’ordinanza 2 del 22 maggio 1991116 sull’asilo è abrogata.
+L’ordinanza 2 del 22 maggio 1991119 sull’asilo è abrogata.
+
+116
+117
+
+RS 142.311
+Nuovo testo giusta il n. I dell’O del 30 nov. 2011, in vigore dal 1° gen. 2012
+(RU 2011 6087).
+118 Nuovo testo giusta il n. I dell’O del 25 mar. 2009, in vigore dal 1° gen. 2009
+(RU 2009 1563).
+119 [RU 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253].
+
+38
+
+Ordinanza 2 sull’asilo
+
 Art. 82
+
+142.312
 
 Disposizioni transitorie
 
@@ -2685,16 +2786,6 @@ L’adeguamento è retto dall’articolo 24 capoverso 2 lettera a.
 b ammonta, allo stato dell’indice nazionale dei prezzi al consumo di 104,4, a franchi
 3,25 fino al 31 dicembre 2001 per richiedenti l’asilo e persone bisognose di protezione non titolari di un permesso di dimora. L’adeguamento è retto dall’articolo 24
 capoverso 2 lettera b.
-116
-
-[RU 1991 1166, 1993 3281, 1994 2494, 1995 5045, 1996 3253].
-
-37
-
-142.312
-
-Cittadinanza. Domicilio. Dimora
-
 8 Il sussidio forfettario a copertura delle spese di servizio sociale e di amministrazione per l’assistenza ai rifugiati ai sensi dell’articolo 31 è concesso pro rata fino al
 trasferimento delle competenze alla rispettiva istituzione di soccorso e, in seguito, al
 rispettivo Cantone. L’erogazione dei sussidi federali alle istituzioni di soccorso fino
@@ -2706,6 +2797,13 @@ al nuovo diritto.
 per le persone, per le quali, nonostante la concessione del permesso di domicilio,
 provvedeva legittimamente alle spese di servizio sociale e d’assistenza al momento
 dell’entrata in vigore della presente ordinanza.
+
+39
+
+142.312
+
+Cittadinanza. Domicilio. Dimora
+
 10 La Confederazione rimborsa ai Cantoni pro rata fino al momento dell’entrata in
 vigore della presente ordinanza le borse di studio concesse e versate.
 11 I sussidi federali concessi ai Cantoni prima dell’entrata in vigore della presente
@@ -2731,34 +2829,40 @@ Entrata in vigore
 41 a 43.
 2 Gli articoli 41 a 43 entrano in vigore il 1° gennaio 2001.
 
-Disposizioni finali della modifica del 24 marzo 2004117
+Disposizioni finali della modifica del 24 marzo 2004120
 La Confederazione versa ai Cantoni le somme forfettarie per le spese d’aiuto sociale
 secondo l’articolo 88 capoverso 1 lettera a della LAsi per le persone oggetto di una
 decisione di non entrata nel merito ai sensi degli articoli 32–34 e di una decisione
-117
-
-38
-
-RU 2004 1657
-
-O 2 sull’asilo
-
-142.312
-
 d’allontanamento ai sensi dell’articolo 44 della LAsi, passate in giudicato prima
 dell’entrata in vigore della presente modifica d’ordinanza, fino al massimo alla
 scadenza del termine di partenza. Se la Confederazione ha garantito ai Cantoni un
 ulteriore rimborso delle spese d’aiuto sociale nel quadro del sostegno all’esecuzione
-ai sensi dell’articolo 22a LDDS118, versa loro le somme forfettarie secondo l’articolo 88 capoverso 1 lettera a della LAsi per nove mesi al massimo dall’entrata in
+ai sensi dell’articolo 22a LDDS121, versa loro le somme forfettarie secondo l’articolo 88 capoverso 1 lettera a della LAsi per nove mesi al massimo dall’entrata in
 vigore della presente modifica di ordinanza. Questo a condizione che i Cantoni
 abbiano inoltrato la domanda di sostegno all’esecuzione, compresa l’assunzione
 delle spese, entro la fine del mese dall’entrata in vigore della presente ordinanza.
+120
+121
 
-Disposizioni finali della modifica del 3 dicembre 2004119
+40
+
+RU 2004 1657
+[CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
+1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
+701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all.
+n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007
+359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri (RS
+142.20).
+
+Ordinanza 2 sull’asilo
+
+142.312
+
+Disposizioni finali della modifica del 3 dicembre 2004122
 Ai sensi dell’articolo 30 capoverso 3 l’importo forfetario per il 2005 è adeguato al
 rincaro sulla base dell’indice nazionale dei prezzi al consumo del 31 ottobre 2004.
 
-Disposizioni finali della modifica del 24 ottobre 2007120
+Disposizioni finali della modifica del 24 ottobre 2007123
 1 La Confederazione versa ai Cantoni un sussidio unico di 15 000 franchi per ogni
 
 persona la cui decisione sull’asilo o sull’allontanamento è passata in giudicato prima
@@ -2783,43 +2887,44 @@ presente ordinanza, si basano sul vecchio diritto.
 6 Per i richiedenti l’asilo, le persone ammesse provvisoriamente e le persone bisognose di protezione non titolari di un permesso di dimora che con l’entrata in vigore
 della presente modifica d’ordinanza sottostanno all’obbligo del contributo speciale
 giusta l’articolo 86 LAsi, il periodo dall’assunzione della prima attività lucrativa
-118
+sottostante all’obbligo di garanzia o il periodo dal passaggio in giudicato della
+decisione relativa a un primo ritiro di valori patrimoniali è computato sulla durata
+dell’obbligo di pagare il contributo speciale.
+7 I rimborsi effettuati in virtù di un conteggio intermedio giusta l’articolo 16 OAsi 2
+nella versione dell’11 agosto 1999124 sono computati interamente sull’obbligo di
+pagare il contributo speciale delle persone sottostanti all’obbligo del contributo
+speciale interessate da tale conteggio intermedio.
+8 Le prestazioni di garanzia giusta gli articoli 86 della LAsi sull’asilo nella versione
 
-[CS 1 117; RU 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 cpv. 2, 1991 362 n. II 11
-1034 n. III, 1995 146, 1999 1111 2253 2262 all. n. 1, 2000 1891 n. IV 2, 2002 685 n. I 1
-701 n. I 1 3988 all. n. 3, 2003 4557 all. n. II 2, 2004 1633 n. I 1 4655 n. I 1, 2005 5685 all.
-n. 2, 2006 979 art. 2 n. 1 1931 art. 18 n. 1 2197 all. n. 3 3459 all. n. 1 4745 all. n. 1, 2007
-359 all. n. 1. RU 2007 5437 all. n. I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri (RS
-142.20).
-119 RU 2004 5007
-120 RU 2007 5585
+del 26 giugno 1998125 e 14c capoverso 6 LDDS126 sono incassate interamente dalla
+Confederazione, tenuto conto degli eventuali rimborsi giusta il capoverso 6, e sono
+122
+123
+124
+125
+126
 
-39
+RU 2004 5007
+RU 2007 5585
+RU 1999 2318
+RU 1999 2262
+RU 1999 2262
+
+41
 
 142.312
 
 Cittadinanza. Domicilio. Dimora
 
-sottostante all’obbligo di garanzia o il periodo dal passaggio in giudicato della
-decisione relativa a un primo ritiro di valori patrimoniali è computato sulla durata
-dell’obbligo di pagare il contributo speciale.
-7 I rimborsi effettuati in virtù di un conteggio intermedio giusta l’articolo 16 OAsi 2
-nella versione dell’11 agosto 1999121 sono computati interamente sull’obbligo di
-pagare il contributo speciale delle persone sottostanti all’obbligo del contributo
-speciale interessate da tale conteggio intermedio.
-8 Le prestazioni di garanzia giusta gli articoli 86 della LAsi sull’asilo nella versione
-
-del 26 giugno 1998122 e 14c capoverso 6 LDDS123 sono incassate interamente dalla
-Confederazione, tenuto conto degli eventuali rimborsi giusta il capoverso 6, e sono
 computate interamente sull’obbligo di pagare il contributo speciale fino all’importo
 massimo di quest’ultimo, ossia 15 000 franchi. Le prestazioni di garanzia che eccedono l’importo di 15 000 franchi sono restituite al titolare del conto oppure sono
 computate sull’obbligo del contributo speciale del coniuge.
 
-Disposizione transitoria della modifica del 12 dicembre 2008124
+Disposizione transitoria della modifica del 12 dicembre 2008127
 Le somme forfettarie previste agli articoli 22 e 23a sono adeguate retroattivamente
 al rincaro (stato: 31 ott. 2007) a partire dal 1° luglio 2008.
 
-Disposizioni transitorie relative alla modifica del 7 dicembre 2012125
+Disposizioni transitorie relative alla modifica del 7 dicembre 2012128
 1 Per il calcolo dell’entità degli importi forfettari ai sensi degli articoli 22, 23 capo-
 
 verso 3 e 26 all’entrata in vigore della presente modifica d’ordinanza, occorre tenere
@@ -2830,16 +2935,22 @@ conto del rincaro fino allo stato dell’indice nazionale dei prezzi al consumo 
 tari secondo gli articoli 20–27 prima dell’entrata in vigore della presente modifica
 d’ordinanza sono retti dal diritto anteriore.
 
-121
-122
-123
-124
-125
+Disposizioni transitorie della modifica del 4 settembre 2013129
+1 Per il calcolo del contributo forfettario di cui all’articolo 41, la Confederazione
+considera il numero di posti disponibili dal 1° gennaio 2013 nei centri della Confederazione.
+2 A tutte le domande d’asilo presentate presso una rappresentanza svizzera all’estero
 
-40
+prima del 29 settembre 2012, si applica l’articolo 53 lettera d nel tenore del
+1° gennaio 2008130.
 
-RU 1999 2318
-RU 1999 2262
-RU 1999 2262
+127
+128
+129
+130
+
+42
+
 RU 2009 235
 RU 2012 6951
+RU 2013 3065
+RU 2007 5585
