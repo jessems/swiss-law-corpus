@@ -4,8 +4,8 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Protocole additionnel du 31 mai 2001 à la Convention des Nations Unies contre la criminalité transnationale organisée, contre la fabrication et le trafic illicites d'armes à feu, de leurs pièces, éléments et munitions"
 lang: "fr"
-version: "2012-12-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20121227/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20121227-fr-pdf-a.pdf"
+version: "2013-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20131002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20131002-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvé par l’Assemblée fédérale le 23 décembre 20111
 Instrument d’adhésion déposé par la Suisse le 27 novembre 2012
 Entré en vigueur pour la Suisse le 27 décembre 2012
 
-(Etat le 27 décembre 2012)
+(Etat le 2 octobre 2013)
 
 Préambule
 Les Etats Parties au présent Protocole,
@@ -599,7 +599,7 @@ gouvernements respectifs, ont signé le présent Protocole.
 
 Répression de certains délits
 
-Champ d’application le 3 décembre 2012
+Champ d’application le 2 octobre 20134
 Etats parties
 
 Ratification
@@ -614,6 +614,7 @@ Antigua-et-Barbuda
 Arabie Saoudite*
 Argentine*
 Arménie**
+Autriche
 Azerbaïdjan*
 Bahamas*
 Belgique*
@@ -627,10 +628,14 @@ Bénin
 Cambodge
 Cap-Vert
 Chili
+Chypre
+Congo (Kinshasa)
 Costa Rica
 Croatie
 Cuba*
+Dominique
 El Salvador*
+Equateur
 Espagne*
 Estonie
 Ethiopie*
@@ -639,16 +644,7 @@ Gabon
 Grenade
 Grèce
 Guatemala*
-Guyana
-Haïti
-Honduras
-Hongrie
-Inde
-Italie
-Jamaïque
-Kazakhstan
-Kenya
-Koweït
+Guinée-Bissau
 
 20 février
 8 février
@@ -657,6 +653,7 @@ Koweït
 11 mars
 18 décembre
 26 janvier
+9 octobre
 3 décembre
 26 septembre
 24 septembre
@@ -670,10 +667,14 @@ Koweït
 12 décembre
 15 juillet
 17 juin
+6 août
+28 octobre
 9 septembre
 7 février
 9 février
+17 mai
 18 mars
+25 septembre
 9 février
 12 mai
 22 juin
@@ -682,16 +683,9 @@ Koweït
 21 mai
 11 janvier
 1er avril
-2 mai
-19 avril
-1er avril
-13 juillet
-5 mai
-2 août
-29 septembre
-31 juillet
-5 janvier
-30 juillet
+24 septembre
+
+4
 
 12
 
@@ -704,6 +698,7 @@ Entrée en vigueur
 2008 A
 2006
 2012 A
+2013
 2004 A
 2008
 2004
@@ -719,8 +714,12 @@ Entrée en vigueur
 2010 A
 2003
 2005 A
+2003
+2005 A
 2007 A
+2013 A
 2004
+2013
 2007 A
 2004
 2012 A
@@ -729,100 +728,89 @@ Entrée en vigueur
 2004 A
 2011
 2004 A
-2008 A
-2011 A
-2008 A
-2011 A
-2011
-2006
-2003
-2008 A
-2005 A
-2007 A
+2013 A
 
 3 juillet
-2005
 9 mars
-2008
 3 juillet
-2005
 27 mai
-2010
 10 avril
-2008
 17 janvier
-2007
 25 février
-2012
+8 novembre
 3 juillet
-2005
 26 octobre
-2008
 3 juillet
-2005
 1er mai
-2008
 30 avril
-2006
 3 juillet
-2005
 3 juillet
-2005
 23 juin
-2012
 3 juillet
-2005
 3 juillet
-2005
 11 janvier
-2006
 3 juillet
-2005
 17 juillet
-2010
 3 juillet
-2005
+27 novembre
 3 juillet
-2005
+3 juillet
 11 mars
-2007
-3 juillet
-2005
-11 mars
-2007
-3 juillet
-2005
-22 juillet
-2012
 16 juin
-2011
+3 juillet
+25 octobre
+11 mars
+3 juillet
+22 juillet
+16 juin
 22 octobre
-2010
 3 juillet
-2005
 10 février
-2011
 3 juillet
+24 octobre
+
 2005
-1er juin
 2008
-19 mai
-2011
-1er mai
-2008
-12 août
-2011
-4 juin
-2011
-1er septembre 2006
-3 juillet
 2005
-30 août
+2010
 2008
-3 juillet
-2005
-29 août
 2007
+2012
+2013
+2005
+2008
+2005
+2008
+2006
+2005
+2005
+2012
+2005
+2005
+2006
+2005
+2010
+2005
+2005
+2005
+2005
+2007
+2013
+2005
+2013
+2007
+2005
+2012
+2011
+2010
+2005
+2011
+2005
+2013
+
+RO 2013 65 3525.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 Fabrication et trafic illicites d’armes à feu, de leurs pièces, éléments et
 munitions. Prot. add. à la Conv. contre la criminalité transnationale organisée
@@ -834,6 +822,17 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Guyana
+Haïti
+Honduras
+Hongrie
+Inde
+Iraq
+Italie
+Jamaïque
+Kazakhstan
+Kenya
+Koweït
 Laos*
 Lesotho
 Lettonie
@@ -865,19 +864,19 @@ Pays-Basa
 Pologne
 Portugal
 Pérou
-Roumanie
-Rwanda
-République centrafricaine
-République dominicaine
-Saint-Kitts-et-Nevis
-Saint-Vincent-et-les Grenadines
-Sao Tomé-et-Principe
-Serbie
-Slovaquie
-Slovénie
-Suisse*
-Suède
+République tchèque
 
+2 mai
+19 avril
+1er avril
+13 juillet
+5 mai
+23 mai
+2 août
+29 septembre
+31 juillet
+5 janvier
+30 juillet
 26 septembre
 24 septembre
 28 juillet
@@ -909,23 +908,23 @@ Suède
 4 avril
 3 juin
 23 septembre
-16 avril
-4 octobre
-6 octobre
-7 avril
-21 mai
-29 octobre
-12 avril
-20 décembre
-21 septembre
-21 mai
-27 novembre
-28 juin
+24 septembre
 
 0.311.544
 
 Entrée en vigueur
 
+2008 A
+2011 A
+2008 A
+2011 A
+2011
+2013 A
+2006
+2003
+2008 A
+2005 A
+2007 A
 2003 A
 2003 A
 2004 A
@@ -957,106 +956,92 @@ Entrée en vigueur
 2005
 2011
 2003 A
-2004 A
-2006 A
-2006 A
-2009
-2004 A
-2010 A
-2006 A
-2005 A
-2004
-2004
-2012 A
-2011
+2013 A
 
-3 juillet
-3 juillet
-3 juillet
-13 décembre
-3 juillet
-3 juillet
-3 juillet
-14 octobre
-15 octobre
-3 juillet
-3 juillet
-8 mai
-3 juillet
-21 août
-3 juillet
-30 mars
-27 juillet
-3 juin
-20 octobre
-11 août
-1er août
-2 avril
-3 juillet
-3 juillet
-3 juillet
-3 juillet
-27 octobre
-3 juillet
-3 juillet
-3 juillet
-3 juillet
-3 juillet
-3 novembre
-5 novembre
-7 mai
-3 juillet
-28 novembre
-12 mai
-19 janvier
-3 juillet
-3 juillet
-27 décembre
-28 juillet
-
-2005
-2005
-2005
-2006
-2005
-2005
-2005
-2007
-2005
-2005
-2005
-2009
-2005
-2005
-2005
-2006
+1er juin
 2008
-2006
-2006
-2012
-2007
-2006
-2005
-2005
-2005
-2005
-2007
-2005
-2005
+19 mai
 2011
+1er mai
+2008
+12 août
+2011
+4 juin
+2011
+22 juin
+2013
+1er septembre 2006
+3 juillet
 2005
+30 août
+2008
+3 juillet
 2005
-2006
-2006
+29 août
+2007
+3 juillet
+2005
+3 juillet
+2005
+3 juillet
+2005
+13 décembre 2006
+3 juillet
+2005
+3 juillet
+2005
+3 juillet
+2005
+14 octobre
+2007
+15 octobre
+2005
+3 juillet
+2005
+3 juillet
+2005
+8 mai
 2009
+3 juillet
 2005
-2010
+21 août
+2005
+3 juillet
+2005
+30 mars
 2006
+27 juillet
+2008
+3 juin
 2006
-2005
-2005
+20 octobre
+2006
+11 août
 2012
+1er août
+2007
+2 avril
+2006
+3 juillet
+2005
+3 juillet
+2005
+3 juillet
+2005
+3 juillet
+2005
+27 octobre
+2007
+3 juillet
+2005
+3 juillet
+2005
+3 juillet
 2011
+3 juillet
+2005
+24 octobre
+2013
 13
 
 0.311.544
@@ -1070,6 +1055,18 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Roumanie
+Rwanda
+République centrafricaine
+République dominicaine
+Saint-Kitts-et-Nevis
+Saint-Vincent-et-les Grenadines
+Sao Tomé-et-Principe
+Serbie
+Slovaquie
+Slovénie
+Suisse*
+Suède
 Swaziland
 Sénégal
 Tanzanie
@@ -1078,9 +1075,22 @@ Trinité-et-Tobago
 Tunisie*
 Turkménistan
 Turquie
+Ukraine
 Uruguay
 Zambie
 
+16 avril
+4 octobre
+6 octobre
+7 avril
+21 mai
+29 octobre
+12 avril
+20 décembre
+21 septembre
+21 mai
+27 novembre
+28 juin
 24 septembre
 7 avril
 24 mai
@@ -1089,6 +1099,7 @@ Zambie
 10 avril
 28 mars
 4 mai
+4 juin
 3 avril
 24 avril
 
@@ -1101,6 +1112,18 @@ a
 
 Entrée en vigueur
 
+2004 A
+2006 A
+2006 A
+2009
+2004 A
+2010 A
+2006 A
+2005 A
+2004
+2004
+2012 A
+2011
 2012
 2006
 2006 A
@@ -1109,9 +1132,22 @@ Entrée en vigueur
 2008
 2005 A
 2004
+2013 A
 2008 A
 2005 A
 
+3 juillet
+3 novembre
+5 novembre
+7 mai
+3 juillet
+28 novembre
+12 mai
+19 janvier
+3 juillet
+3 juillet
+27 décembre
+28 juillet
 24 octobre
 7 mai
 23 juin
@@ -1120,9 +1156,22 @@ Entrée en vigueur
 10 mai
 3 juillet
 3 juillet
+4 juillet
 3 mai
 3 juillet
 
+2005
+2006
+2006
+2009
+2005
+2010
+2006
+2006
+2005
+2005
+2012
+2011
 2012
 2006
 2006
@@ -1131,6 +1180,7 @@ Entrée en vigueur
 2008
 2005
 2005
+2013
 2008
 2005
 

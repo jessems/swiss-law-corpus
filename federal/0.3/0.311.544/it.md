@@ -4,8 +4,8 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Protocollo addizionale del 31 maggio 2001 della Convenzione delle Nazioni Unite contro la criminalità organizzata transnazionale per prevenire, reprimere e punire la fabbricazione e il traffico illeciti di armi da fuoco, loro parti, elementi e munizioni"
 lang: "it"
-version: "2012-12-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20121227/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20121227-it-pdf-a.pdf"
+version: "2013-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20131002/it/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20131002-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -23,25 +23,25 @@ Approvato dall’Assemblea federale il 23 dicembre 20112
 Strumento d’adesione depositato dalla Svizzera il 27 novembre 2012
 Entrato in vigore per la Svizzera il 27 dicembre 2012
 
-(Stato 27 dicembre 2012)
+(Stato 2 ottobre 2013)
 
 Preambolo
 Gli Stati Parte del presente Protocollo,
 consapevoli dell’urgenza di prevenire, combattere ed eliminare la fabbricazione e il
 traffico illeciti di armi da fuoco, loro parti, elementi e munizioni, dato che tali attività sono pregiudizievoli per la sicurezza di ogni Stato, di ogni regione e del mondo
 intero e costituiscono una minaccia per il benessere dei popoli, il loro sviluppo
-sociale ed economico e il loro diritto di vivere in pace,
+sociale ed economico e il loro diritto di vivere in pace;
 convinti, pertanto, della necessità che tutti gli Stati prendano tutte le misure appropriate a tal fine, comprese le attività di cooperazione internazionale e altre misure a
-livello regionale e mondiale,
+livello regionale e mondiale;
 ricordando la risoluzione 53/111 dell’Assemblea generale del 9 dicembre 1998, con
 la quale l’Assemblea ha deciso di istituire un comitato intergovernativo ad hoc a
 composizione universale al fine di elaborare una convenzione internazionale generale contro la criminalità organizzata transnazionale e di esaminare l’elaborazione,
 tra gli altri, di uno strumento internazionale per combattere la fabbricazione e il
-traffico illeciti di armi da fuoco, loro parti, elementi e munizioni,
+traffico illeciti di armi da fuoco, loro parti, elementi e munizioni;
 considerando il principio della parità dei diritti e dell’autodeterminazione dei popoli
 sancito nello Statuto delle Nazioni Unite3 e nella Dichiarazione relativa ai principi di
 diritto internazionale concernenti le relazioni amichevoli e la cooperazione fra gli
-Stati in conformità allo Statuto delle Nazioni Unite,
+Stati in conformità allo Statuto delle Nazioni Unite;
 convinti del fatto che l’integrazione della Convenzione delle Nazioni Unite contro la
 criminalità organizzata transnazionale4 con uno strumento internazionale contro la
 fabbricazione e il traffico illeciti di armi da fuoco, loro parti, elementi e munizioni,
@@ -570,7 +570,7 @@ rispettivi Governi, hanno sottoscritto il presente Protocollo.
 Fabbricazione e traffico illeciti di armi da fuoco, loro parti,
 elementi e munizioni. Prot. addizionale
 
-Campo d’applicazione il 3 dicembre 2012
+Campo d’applicazione il 2 ottobre 20135
 Stati partecipanti
 
 Ratifica
@@ -584,11 +584,12 @@ Antigua e Barbuda
 Arabia Saudita*
 Argentina*
 Armenia**
+Austria
 Azerbaigian*
 Bahamas*
+Belarus
 Belgio*
 Benin
-Bielorussia
 Bosnia ed Erzegovina
 Brasile
 Bulgaria
@@ -596,12 +597,17 @@ Burkina Faso
 Burundi
 Cambogia
 Capo Verde
+Ceca, Repubblica
 Centrafricana, Repubblica
 Cile
+Cipro
+Congo (Kinshasa)
 Costa Rica
 Croazia
 Cuba*
+Dominica
 Dominicana, Repubblica
+Ecuador
 El Salvador*
 Estonia
 Etiopia*
@@ -609,16 +615,6 @@ Finlandia*
 Gabon
 Giamaica
 Grecia
-Grenada
-Guatemala*
-Guyana
-Haiti
-Honduras
-India
-Italia
-Kazakistan
-Kenya
-Kuwait
 
 8 febbraio
 25 agosto
@@ -626,11 +622,12 @@ Kuwait
 11 marzo
 18 dicembre
 26 gennaio
+9 ottobre
 3 dicembre
 26 settembre
+6 ottobre
 24 settembre
 30 agosto
-6 ottobre
 1° aprile
 31 marzo
 6 agosto
@@ -638,12 +635,17 @@ Kuwait
 24 maggio
 12 dicembre
 15 luglio
+24 settembre
 6 ottobre
 17 giugno
+6 agosto
+28 ottobre
 9 settembre
 7 febbraio
 9 febbraio
+17 maggio
 7 aprile
+25 settembre
 18 marzo
 12 maggio
 22 giugno
@@ -651,16 +653,8 @@ Kuwait
 22 settembre
 29 settembre
 11 gennaio
-21 maggio
-1° aprile
-2 maggio
-19 aprile
-1° aprile
-5 maggio
-2 agosto
-31 luglio
-5 gennaio
-30 luglio
+
+5
 
 Entrata in vigore
 
@@ -670,11 +664,12 @@ Entrata in vigore
 2008 A
 2006
 2012 A
+2013
 2004 A
 2008
-2004
-2004
 2004 A
+2004
+2004
 2008 A
 2006
 2002
@@ -682,12 +677,17 @@ Entrata in vigore
 2012 A
 2005 A
 2004 A
+2013 A
 2006 A
 2010 A
 2003
 2005 A
+2003
+2005 A
 2007 A
+2013 A
 2009
+2013
 2004
 2004
 2012 A
@@ -695,16 +695,6 @@ Entrata in vigore
 2010 A
 2003
 2011
-2004 A
-2004 A
-2008 A
-2011 A
-2008 A
-2011
-2006
-2008 A
-2005 A
-2007 A
 
 9 marzo
 3 luglio
@@ -712,6 +702,7 @@ Entrata in vigore
 10 aprile
 17 gennaio
 25 febbraio
+8 novembre
 3 luglio
 26 ottobre
 3 luglio
@@ -724,12 +715,17 @@ Entrata in vigore
 23 giugno
 11 gennaio
 3 luglio
+24 ottobre
 5 novembre
 17 luglio
 3 luglio
+27 novembre
+3 luglio
 3 luglio
 11 marzo
+16 giugno
 7 maggio
+25 ottobre
 3 luglio
 3 luglio
 22 luglio
@@ -737,16 +733,6 @@ Entrata in vigore
 22 ottobre
 3 luglio
 10 febbraio
-3 luglio
-3 luglio
-1° giugno
-19 maggio
-1° maggio
-4 giugno
-1° settembre
-30 agosto
-3 luglio
-29 agosto
 
 2008
 2005
@@ -754,6 +740,7 @@ Entrata in vigore
 2008
 2007
 2012
+2013
 2005
 2008
 2005
@@ -766,12 +753,17 @@ Entrata in vigore
 2012
 2006
 2005
+2013
 2006
 2010
 2005
 2005
+2005
+2005
 2007
+2013
 2009
+2013
 2005
 2005
 2012
@@ -779,16 +771,11 @@ Entrata in vigore
 2010
 2005
 2011
-2005
-2005
-2008
-2011
-2008
-2011
-2006
-2008
-2005
-2007
+
+RU 2013 65 e 3525.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
+
 11
 
 0.311.544
@@ -802,6 +789,18 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Grenada
+Guatemala*
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+India
+Iraq
+Italia
+Kazakistan
+Kenya
+Kuwait
 Laos*
 Lesotho
 Lettonia
@@ -833,19 +832,19 @@ Perù
 Polonia
 Portogallo
 Romania
-Ruanda
-Saint Kitts e Nevis
-Saint Vincent e Grenadine
-Senegal
-Serbia
-Slovacchia
-Slovenia
-Spagna*
-Sudafrica*
-Svezia
-Svizzera*
-Swaziland
 
+21 maggio
+1° aprile
+24 settembre
+2 maggio
+19 aprile
+1° aprile
+5 maggio
+23 maggio
+2 agosto
+31 luglio
+5 gennaio
+30 luglio
 26 settembre
 24 settembre
 28 luglio
@@ -877,23 +876,23 @@ Swaziland
 4 aprile
 3 giugno
 16 aprile
-4 ottobre
-21 maggio
-29 ottobre
-7 aprile
-20 dicembre
-21 settembre
-21 maggio
-9 febbraio
-20 febbraio
-28 giugno
-27 novembre
-24 settembre
 
 12
 
 Entrata in vigore
 
+2004 A
+2004 A
+2013 A
+2008 A
+2011 A
+2008 A
+2011
+2013 A
+2006
+2008 A
+2005 A
+2007 A
 2003 A
 2003 A
 2004 A
@@ -925,19 +924,19 @@ Entrata in vigore
 2005
 2011
 2004 A
-2006 A
-2004 A
-2010 A
-2006
-2005 A
-2004
-2004
-2007 A
-2004
-2011
-2012 A
-2012
 
+3 luglio
+3 luglio
+24 ottobre
+1° giugno
+19 maggio
+1° maggio
+4 giugno
+22 giugno
+1° settembre
+30 agosto
+3 luglio
+29 agosto
 3 luglio
 3 luglio
 3 luglio
@@ -969,19 +968,19 @@ Entrata in vigore
 3 luglio
 3 luglio
 3 luglio
-3 novembre
-3 luglio
-28 novembre
-7 maggio
-19 gennaio
-3 luglio
-3 luglio
-11 marzo
-3 luglio
-28 luglio
-27 dicembre
-24 ottobre
 
+2005
+2005
+2013
+2008
+2011
+2008
+2011
+2013
+2006
+2008
+2005
+2007
 2005
 2005
 2005
@@ -1013,18 +1012,6 @@ Entrata in vigore
 2005
 2011
 2005
-2006
-2005
-2010
-2006
-2006
-2005
-2005
-2007
-2005
-2011
-2012
-2012
 
 0.311.544
 
@@ -1038,25 +1025,51 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Ruanda
+Saint Kitts e Nevis
+Saint Vincent e Grenadine
 São Tomé e Príncipe
+Senegal
+Serbia
+Slovacchia
+Slovenia
+Spagna*
+Sudafrica*
+Svezia
+Svizzera*
+Swaziland
 Tanzania
 Togo
 Trinidad e Tobago
 Tunisia*
 Turchia
 Turkmenistan
+Ucraina
 Uganda
 Ungheria
 Uruguay
 Zambia
 
+4 ottobre
+21 maggio
+29 ottobre
 12 aprile
+7 aprile
+20 dicembre
+21 settembre
+21 maggio
+9 febbraio
+20 febbraio
+28 giugno
+27 novembre
+24 settembre
 24 maggio
 17 luglio
 6 novembre
 10 aprile
 4 maggio
 28 marzo
+4 giugno
 9 marzo
 13 luglio
 3 aprile
@@ -1070,36 +1083,75 @@ a
 Entrata in vigore
 
 2006 A
+2004 A
+2010 A
+2006 A
+2006
+2005 A
+2004
+2004
+2007 A
+2004
+2011
+2012 A
+2012
 2006 A
 2012 A
 2007 A
 2008
 2004
 2005 A
+2013 A
 2005 A
 2011 A
 2008 A
 2005 A
 
+3 novembre
+3 luglio
+28 novembre
 12 maggio
+7 maggio
+19 gennaio
+3 luglio
+3 luglio
+11 marzo
+3 luglio
+28 luglio
+27 dicembre
+24 ottobre
 23 giugno
 16 agosto
 6 dicembre
 10 maggio
 3 luglio
 3 luglio
+4 luglio
 3 luglio
 12 agosto
 3 maggio
 3 luglio
 
 2006
+2005
+2010
+2006
+2006
+2006
+2005
+2005
+2007
+2005
+2011
+2012
+2012
 2006
 2012
 2007
 2008
 2005
 2005
+2013
 2005
 2011
 2008
@@ -1120,6 +1172,12 @@ Art. 10 par. 2 lett. b
 In assenza di opposizione al transito comunicata entro 30 giorni a decorrere dal
 giorno della domanda scritta di non opposizione al transito, lo Stato di transito
 consultato è ritenuto non essersi opposto e aver accordato tacitamente il transito.
+13
+
+0.311.544
+
+Repressione di taluni reati
+
 Art. 10 par. 3
 I dati concernenti gli Stati di transito non saranno menzionati sistematicamente nelle
 autorizzazioni di esportazione né nella corrispondente documentazione di accompagnamento, conformemente alla legislazione svizzera che non esige sempre tale
@@ -1129,10 +1187,4 @@ L’autorità designata dalla Svizzera è l’Ufficio federale di polizia, Uffic
 armi, Nussbaumstrasse 29, CH-3003 Berna, telefono +41 31 324 54 00, fax +41
 31 324 79 48, indirizzo mail zsw@fedpol.admin.ch.
 
-13
-
-0.311.544
-
 14
-
-Repressione di taluni reati
