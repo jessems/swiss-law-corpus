@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Ordonnance du DFI du 16 mai 2007 sur le contrôle de l'importation et du transit d'animaux et de produits animaux (Ordonnance sur les contrôles OITE)"
 lang: "fr"
-version: "2013-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130925/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130925-fr-pdf-a.pdf"
+version: "2013-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131002/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131002-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ d’animaux et de produits animaux
 916.443.106
 
 (Ordonnance sur les contrôles OITE)
-du 16 mai 2007 (Etat le 25 septembre 2013)
+du 16 mai 2007 (Etat le 2 octobre 2013)
 
 Département fédéral de l’intérieur (DFI),1
 vu les art. 39, al. 1, et 52, al. 2, let. a, de l’ordonnance du 18 avril 2007 concernant
@@ -237,8 +237,8 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/422/UE, JO L 209 du 3.8.2013, p. 21.
 
 2. produits à base de viande;
 estomacs, vessies et boyaux
@@ -267,7 +267,8 @@ du 11 juin 2012 (RO 2012 3469), des 16 et 29 nov. 2012 (RO 2012 6439 6883), du
 l’OVF du 22 avril 2013 (RO 2013 1263), le ch. I des O de l’OVF du 5 juin 2013
 (RO 2013 1755), du 26 juin 2013 (RO 2013 2129), du 15 juil. 2013 (RO 2013 2343), du
 6 août 2013 (RO 2013 2487), du 14 août 2013 (RO 2013 2697), du 21 août 2013
-(RO 2013 2783) et du 19 sept. 2013, en vigueur depuis le 25 sept. 2013 (RO 2013 3249).
+(RO 2013 2783), du 19 sept. 2013 (RO 2013 3249) et du 30 sept. 2013, en vigueur depuis
+le 2 oct. 2013 (RO 2013 3265).
 
 Ordonnance sur les contrôles OITE
 
@@ -287,8 +288,8 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/422/UE, JO L 209 du 3.8.2013, p. 21.
 3. équidés; sperme, ovules et
 embryons de l’espèce équine
 
@@ -327,8 +328,8 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/422/UE, JO L 209 du 3.8.2013, p. 21.
 
 5. embryons d’animaux
 de l’espèce bovine
@@ -375,8 +376,8 @@ Décision 2010/472/UE de la Commission du 26 août 2010
 relative aux importations dans l’Union de sperme, d’ovules et
 d’embryons d’ovins et de caprins, JO L 228 du 31.8.2010,
 p. 74;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/470/UE, JO L 252 du 24.9.2013, p. 32.
 
 9. ovules et embryons de
 l’espèce porcine
@@ -420,8 +421,8 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/422/UE, JO L 209 du 3.8.2013, p. 21.
 
 6
 
@@ -449,8 +450,8 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/422/UE, JO L 209 du 3.8.2013, p. 21.
 
 13. sous-produits animaux
 
@@ -504,8 +505,8 @@ Production agricole
 
 Texte législatif de l’UE
 
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74..
+modifiée en dernier lieu par la décision d’exécution
+2013/422/UE, JO L 209 du 3.8.2013, p. 21.
 15. poissons, mollusques,
 crustacés d’aquaculture,
 produits de ces animaux et
@@ -529,8 +530,8 @@ Décision 2011/163/UE de la Commission du 16 mars 2011
 relative à l’approbation des plans soumis par les pays tiers
 conformément à l’art. 29 de la directive 96/23/CE du Conseil,
 JO L 70 du 17.3.2011, p. 40;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/422/UE, JO L 209 du 3.8.2013, p. 21.
 
 16. produits de la pêche,
 mollusques bivalves,
@@ -643,14 +644,16 @@ Production agricole
 
 Texte législatif de l’UE
 
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/470/UE, JO L 252 du 24.9.2013, p. 32.
 Directive 92/65/CEE du Conseil du 13 juillet 1992 définissant
 les conditions de police sanitaire régissant les échanges et les
 importations dans la Communauté d’animaux, de spermes,
 d’ovules et d’embryons non soumis, en ce qui concerne les
 conditions de police sanitaire, aux réglementations communautaires spécifiques visées à l’annexe A section I de la directive
 90/425/CEE, JO L 268 du 14.9.1992, p. 54;
+modifiée en dernier lieu par la décision d’exécution
+2012/112/UE, JO L 50 du 23.2.2012, p. 51.
 7. oiseaux, à l’exclusion
 des volailles
 
@@ -1129,8 +1132,8 @@ Décision 2010/472/UE de la Commission du 26 août 2010
 relative aux importations dans l’Union de sperme, d’ovules et
 d’embryons d’ovins et de caprins, JO L 228 du 31.8.2010,
 p. 74;
-modifiée en dernier lieu par le règlement (UE) no 519/2013,
-JO L 158 du 10.6.2013, p. 74.
+modifiée en dernier lieu par la décision d’exécution
+2013/470/UE, JO L 252 du 24.9.2013, p. 32.
 
 16
 
