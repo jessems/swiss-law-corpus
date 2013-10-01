@@ -4,8 +4,8 @@ sr: "0.311.544"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/14"
 title: "Zusatzprotokoll vom 31. Mai 2001 gegen die unerlaubte Herstellung von Schusswaffen, dazugehörigen Teilen und Komponenten und Munition und gegen den unerlaubten Handel damit zum Übereinkommen der Vereinten Nationen gegen die grenzüberschreitende organisierte Kriminalität"
 lang: "de"
-version: "2012-12-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20121227/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20121227-de-pdf-a.pdf"
+version: "2013-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/14/20131002/de/pdf-a/fedlex-data-admin-ch-eli-cc-2013-14-20131002-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -24,7 +24,7 @@ Von der Bundesversammlung genehmigt am 23. Dezember 20112
 Schweizerische Beitrittsurkunde hinterlegt am 27. November 2012
 In Kraft getreten für die Schweiz am 27. Dezember 2012
 
-(Stand am 27. Dezember 2012)
+(Stand am 2. Oktober 2013)
 
 Präambel
 Die Vertragsstaaten dieses Protokolls,
@@ -604,7 +604,7 @@ Komponenten und Munition und unerlaubter Handel damit. Zusatzprotokoll
 
 0.311.544
 
-Geltungsbereich am 3. Dezember 20125
+Geltungsbereich am 2. Oktober 20135
 Vertragsstaaten
 
 Ratifikation
@@ -631,7 +631,9 @@ Burkina Faso
 Burundi
 Chile
 Costa Rica
+Dominica
 Dominikanische Republik
+Ecuador
 El Salvador*
 Estland
 Finnland*
@@ -639,17 +641,15 @@ Gabun
 Grenada
 Griechenland
 Guatemala*
+Guinea-Bissau
 Guyana
 Haiti
 Honduras
 Indien
+Irak
 Italien
 Jamaika
 Kambodscha
-Kap Verde
-Kasachstan
-Kenia
-Kroatien
 
 8. Februar
 2008 B
@@ -682,8 +682,11 @@ Kroatien
 17. Juni
 2010 B
 9. September 2003
+17. Mai
+2013 B
 7. April
 2009
+25. September 2013
 18. März
 2004
 12. Mai
@@ -697,6 +700,7 @@ Kroatien
 2011
 1. April
 2004 B
+24. September 2013 B
 2. Mai
 2008 B
 19. April
@@ -705,18 +709,12 @@ Kroatien
 2008 B
 5. Mai
 2011
+23. Mai
+2013 B
 2. August
 2006
 29. September 2003
 12. Dezember 2005 B
-15. Juli
-2004 B
-31. Juli
-2008 B
-5. Januar
-2005 B
-7. Februar
-2005 B
 
 9. März
 2008
@@ -754,8 +752,12 @@ Kroatien
 2010
 3. Juli
 2005
+16. Juni
+2013
 7. Mai
 2009
+25. Oktober
+2013
 3. Juli
 2005
 3. Juli
@@ -770,6 +772,8 @@ Kroatien
 2011
 3. Juli
 2005
+24. Oktober
+2013
 1. Juni
 2008
 19. Mai
@@ -778,24 +782,18 @@ Kroatien
 2008
 4. Juni
 2011
+22. Juni
+2013
 1. September 2006
 3. Juli
 2005
 11. Januar
 2006
-3. Juli
-2005
-30. August
-2008
-3. Juli
-2005
-3. Juli
-2005
 
 5
 
-Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (www.eda.admin.ch/vertraege).
+AS 2013 65 3525. Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der
+Internetseite des EDA (www.eda.admin.ch/vertraege).
 
 13
 
@@ -811,6 +809,11 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Kap Verde
+Kasachstan
+Kenia
+Kongo (Kinshasa)
+Kroatien
 Kuba*
 Kuwait
 Laos*
@@ -838,6 +841,7 @@ Niederlandea
 Nigeria
 Norwegen
 Oman
+Österreich
 Panama
 Paraguay
 Peru
@@ -848,13 +852,17 @@ Rumänien
 Sambia
 Saudi-Arabien*
 Schweden
-Schweiz*
-Senegal
-Serbien
-Slowakei
-Slowenien
-Spanien*
 
+15. Juli
+2004 B
+31. Juli
+2008 B
+5. Januar
+2005 B
+28. Oktober
+2005 B
+7. Februar
+2005 B
 9. Februar
 2007 B
 30. Juli
@@ -900,6 +908,8 @@ Spanien*
 23. September 2003
 13. Mai
 2005 B
+9. Oktober
+2013
 18. August
 2004
 27. September 2007 B
@@ -918,16 +928,16 @@ Spanien*
 2008 B
 28. Juni
 2011
-27. November 2012 B
-7. April
-2006
-20. Dezember 2005 B
-21. September 2004
-21. Mai
-2004
-9. Februar
-2007 B
 
+3. Juli
+2005
+30. August
+2008
+3. Juli
+2005
+27. November 2005
+3. Juli
+2005
 11. März
 2007
 29. August
@@ -981,6 +991,7 @@ Spanien*
 2005
 3. Juli
 2005
+8. November 2013
 3. Juli
 2005
 27. Oktober
@@ -1000,17 +1011,6 @@ Spanien*
 2008
 28. Juli
 2011
-27. Dezember 2012
-7. Mai
-2006
-19. Januar
-2006
-3. Juli
-2005
-3. Juli
-2005
-11. März
-2007
 
 14
 
@@ -1027,6 +1027,12 @@ Nachfolgeerklärung (N)
 
 Inkrafttreten
 
+Schweiz*
+Senegal
+Serbien
+Slowakei
+Slowenien
+Spanien*
 St. Kitts und Nevis
 St. Vincent und die Grenadinen
 Swasiland
@@ -1035,14 +1041,26 @@ Südafrika*
 Tansania
 Togo
 Trinidad und Tobago
+Tschechische Republik
 Tunesien*
 Turkmenistan
 Türkei
 Uganda
+Ukraine
 Ungarn
 Uruguay
 Zentralafrikanische Republik
+Zypern
 
+27. November 2012 B
+7. April
+2006
+20. Dezember 2005 B
+21. September 2004
+21. Mai
+2004
+9. Februar
+2007 B
 21. Mai
 2004 B
 29. Oktober
@@ -1057,6 +1075,7 @@ Zentralafrikanische Republik
 17. Juli
 2012 B
 6. November 2007 B
+24. September 2013 B
 10. April
 2008
 28. März
@@ -1065,13 +1084,28 @@ Zentralafrikanische Republik
 2004
 9. März
 2005 B
+4. Juni
+2013 B
 13. Juli
 2011 B
 3. April
 2008 B
 6. Oktober
 2006 B
+6. August
+2003
 
+27. Dezember 2012
+7. Mai
+2006
+19. Januar
+2006
+3. Juli
+2005
+3. Juli
+2005
+11. März
+2007
 3. Juli
 2005
 28. November 2010
@@ -1086,6 +1120,8 @@ Zentralafrikanische Republik
 16. August
 2012
 6. Dezember 2007
+24. Oktober
+2013
 10. Mai
 2008
 3. Juli
@@ -1094,11 +1130,15 @@ Zentralafrikanische Republik
 2005
 3. Juli
 2005
+4. Juli
+2013
 12. August
 2011
 3. Mai
 2008
 5. November 2006
+3. Juli
+2005
 
 *
 **
@@ -1111,8 +1151,8 @@ aufgeführt)
 Einwendungen
 Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht,
 mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf
-der Internet-Seite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Für das Königreich in Europa.
 
 15
