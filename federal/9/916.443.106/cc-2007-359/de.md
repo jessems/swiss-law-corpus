@@ -4,8 +4,8 @@ sr: "916.443.106"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/359"
 title: "Verordnung des EDI vom 16. Mai 2007 über die Kontrolle der Ein- und Durchfuhr von Tieren und Tierprodukten (EDAV-Kontrollverordnung)"
 lang: "de"
-version: "2013-09-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20130925/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20130925-de-pdf-a.pdf"
+version: "2013-10-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/359/20131002/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-359-20131002-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ von Tieren und Tierprodukten
 916.443.106
 
 (EDAV-Kontrollverordnung)
-vom 16. Mai 2007 (Stand am 25. September 2013)
+vom 16. Mai 2007 (Stand am 2. Oktober 2013)
 
 Das Eidgenössische Departement des Innern (EDI)1,
 gestützt auf die Artikel 39 Absatz 1 und 52 Absatz 2 Buchstabe a der Verordnung
@@ -207,7 +207,8 @@ EU-Erlass
 
 1. lebende Paarhufer,
 Unpaarhufer (ohne Equiden) und Rüsseltiere;
-frisches Fleisch von Paarhufern, Unpaarhufern, Equiden und Rüsseltieren;
+frisches Fleisch von Paarhufern, Unpaarhufern,
+Equiden und Rüsseltieren;
 Bienen und Hummeln
 
 Verordnung (EU) Nr. 206/2010 der Kommission vom
@@ -226,8 +227,8 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/422/EU,
+ABl. L 209 vom 3.8.2013, S. 21.
 
 2. Fleischerzeugnisse;
 behandelte Mägen, Blasen
@@ -256,8 +257,9 @@ Nov. 2012 (AS 2012 6883), Ziff. I der V des BVET vom 28. Febr. 2013 (AS 2013 801
 vom 26. März 2013 (AS 2013 1061), Ziff. I Abs. 1 der V des BVET vom 22. April 2013
 (AS 2013 1263), Ziff. I der V des BVET vom 5. Juni 2013 (AS 2013 1755), vom 26. Juni
 2013 (AS 2013 2129), vom 15. Juli 2013 (AS 2013 2343), vom 6. Aug. 2013 (AS 2013
-2487), vom 14. Aug. 2013 (AS 2013 2697), vom 21. Aug. 2013 (AS 2013 2783) und vom
-19. Sept. 2013, in Kraft seit 25. Sept. 2013 (AS 2013 3249).
+2487), vom 14. Aug. 2013 (AS 2013 2697), vom 21. Aug. 2013 (AS 2013 2783), vom 19.
+Sept. 2013 (AS 2013 3249) und vom 30. Sept. 2013, in Kraft seit 2. Okt. 2013 (AS 2013
+3265).
 
 916.443.106
 
@@ -275,8 +277,8 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/422/EU,
+ABl. L 209 vom 3.8.2013, S. 21.
 3. Equiden; Equidensperma,
 -eizellen und -embryonen
 
@@ -291,7 +293,8 @@ zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
 ABl. L 158 vom 10.6.2013, S. 74.
 
 4. Geflügel; Eintagsküken;
-Bruteier; spezifiziert pathogenfreie Eier; Fleisch,
+Bruteier; spezifiziert
+pathogenfreie Eier; Fleisch,
 Hackfleisch und Separatorenfleisch von Geflügel,
 einschliesslich Laufvögeln
 und Wildgeflügel; Eier und
@@ -316,8 +319,8 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/422/EU,
+ABl. L 209 vom 3.8.2013, S. 21.
 
 5. Rinderembryonen
 
@@ -361,8 +364,8 @@ Beschluss 2010/472/EU der Kommission vom 26. August 2010
 über die Einfuhr von Samen, Eizellen und Embryonen von
 Schafen und Ziegen in die Union, ABl. L 228 vom 31.8.2010,
 S. 74;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/470/EU,
+ABl. L 252 vom 24.9.2013, S. 32.
 
 9. Eizellen und Embryonen
 von Schweinen
@@ -416,24 +419,26 @@ Kategorie
 
 EU-Erlass
 
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/422/EU,
+ABl. L 209 vom 3.8.2013, S. 21.
 12. Landschnecken, Froschschenkel, Gelatine, Honig
 und Gelee Royal zum
 menschlichen Verzehr
 
-Entscheidung 2003/812/EG der Kommission vom 17. November 2003 zur Festlegung der Listen von Drittländern, aus denen
-die Mitgliedstaaten die Einfuhr von bestimmten Erzeugnissen
-der Richtlinie 92/118/EWG des Rates zum menschlichen
-Verzehr zulassen, ABl. L 305 vom 22.11.2003, S. 17;
+Entscheidung 2003/812/EG der Kommission vom
+17. November 2003 zur Festlegung der Listen von Drittländern,
+aus denen die Mitgliedstaaten die Einfuhr von bestimmten
+Erzeugnissen der Richtlinie 92/118/EWG des Rates zum
+menschlichen Verzehr zulassen, ABl. L 305 vom 22.11.2003,
+S. 17;
 zuletzt geändert durch Entscheidung 2006/696/EG,
 ABl. L 295 vom 25.10.2006, S. 1.
 Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/422/EU,
+ABl. L 209 vom 3.8.2013, S. 21.
 
 13. tierische Nebenprodukte
 
@@ -484,8 +489,8 @@ EU-Erlass
 
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/422/EU,
+ABl. L 209 vom 3.8.2013, S. 21.
 15. Fische, Weichtiere und
 Krebstiere der Aquakultur
 und ihre Erzeugnisse sowie
@@ -509,8 +514,8 @@ Beschluss 2011/163/EU der Kommission vom 16. März 2011
 zur Genehmigung der von Drittländern gemäss Artikel 29 der
 Richtlinie 96/23/EG des Rates vorgelegten Pläne, ABl. L 70
 vom 17.3.2011, S. 40;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/422/EU,
+ABl. L 209 vom 3.8.2013, S. 21.
 
 16. Fischereierzeugnisse,
 Muscheln, Stachelhäuter,
@@ -620,15 +625,15 @@ Kategorie
 
 EU-Erlass
 
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/470/EU,
+ABl. L 252 vom 24.9.2013, S. 32.
 Richtlinie 92/65/EWG des Rates vom 13. Juli 1992 über die
 tierseuchenrechtlichen Bedingungen für den Handel mit Tieren,
 Samen, Eizellen und Embryonen in der Gemeinschaft sowie für
 ihre Einfuhr in die Gemeinschaft, soweit sie diesbezüglich nicht
 den spezifischen Gemeinschaftsregelungen nach Anhang A
 Abschnitt I der Richtlinie 90/425/EWG unterliegen, ABl. L 268
-vom 14.9.1992, S. 54;
+vom 14.9.1992, S. 54.
 zuletzt geändert durch Durchführungsbeschluss 2012/112/EU,
 ABl. L 50 vom 23.2.2012, S. 51.
 7. andere Vogelarten als
@@ -1098,8 +1103,8 @@ Beschluss 2010/472/EU der Kommission vom
 26. August 2010 über die Einfuhr von Samen, Eizellen und
 Embryonen von Schafen und Ziegen in die Union, ABl. L 228
 vom 31.8.2010, S. 74;
-zuletzt geändert durch Verordnung (EU) Nr. 519/2013,
-ABl. L 158 vom 10.6.2013, S. 74.
+zuletzt geändert durch Durchführungsbeschluss 2013/470/EU,
+ABl. L 252 vom 24.9.2013, S. 32.
 
 26. Honig und andere
 Imkereierzeugnisse
