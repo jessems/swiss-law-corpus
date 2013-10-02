@@ -4,8 +4,8 @@ sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
 title: "Rahmenübereinkommen der Vereinten Nationen vom 9. Mai 1992 über Klimaänderungen (mit Anlagen)"
 lang: "de"
-version: "2013-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20130109/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20130109-de-pdf-a.pdf"
+version: "2013-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20131003/de/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20131003-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 23. September 19932
 Schweizerische Ratifikationsurkunde hinterlegt am 10. Dezember 1993
 In Kraft getreten für die Schweiz am 21. März 1994
 
-(Stand am 9. Januar 2013)
+(Stand am 3. Oktober 2013)
 
 Die Vertragsparteien dieses Übereinkommens,
 in der Erkenntnis, dass Änderungen des Erdklimas und ihre nachteiligen Auswirkungen die ganze Menschheit mit Sorge erfüllen,
@@ -1309,11 +1309,11 @@ Grossbritannien und Nordirland
 
 Schutz des ökologischen Gleichgewichts
 
-Geltungsbereich am 22. Januar 201012
+Geltungsbereich am 3. Oktober 201312
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
+Ratifikation,
+Beitritt (B),
 Nachfolgeerklärung
 (N)
 
@@ -1323,6 +1323,7 @@ Afghanistan
 Ägypten
 Albanien
 Algerien
+Andorra
 Angola
 Antigua und Barbuda
 Äquatorialguinea
@@ -1355,6 +1356,7 @@ Macaua
 Cook-Inseln
 Costa Rica
 Côte d'Ivoire
+Dänemark
 
 19. September 2002
 5. Dezember 1994
@@ -1362,6 +1364,8 @@ Côte d'Ivoire
 1994 B
 9. Juni
 1993
+2. März
+2011 B
 17. Mai
 2000
 2. Februar
@@ -1419,6 +1423,7 @@ Côte d'Ivoire
 26. August
 1994
 29. November 1994
+21. Dezember 1993
 
 18. Dezember 2002
 5. März
@@ -1427,6 +1432,8 @@ Côte d'Ivoire
 1995
 21. März
 1994
+31. Mai
+2011
 15. August
 2000
 21. März
@@ -1484,13 +1491,16 @@ Côte d'Ivoire
 24. November 1994
 27. Februar
 1995
+21. März
+1994
 
 12
 
 26
 
+AS 1994 1052, 2005 1581, 2007 4469, 2010 583 und 2013 3533.
 Eine aktualisierte Fassung des Geltungsbereichs findet sich auf der Internetseite des EDA
-(http://www.eda.admin.ch/vertraege).
+(www.eda.admin.ch/vertraege).
 
 0.814.01
 
@@ -1498,14 +1508,13 @@ Klimaänderungen
 
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
+Ratifikation,
+Beitritt (B),
 Nachfolgeerklärung
 (N)
 
 Inkrafttreten
 
-Dänemark
 Deutschland
 Dominica
 Dominikanische Republik
@@ -1546,8 +1555,11 @@ Kambodscha
 Kamerun
 Kanada
 Kap Verde
+Kasachstan*
+Katar
+Kenia
+Kirgisistan
 
-21. Dezember 1993
 9. Dezember 1993
 21. Juni
 1993 B
@@ -1618,9 +1630,15 @@ Kap Verde
 4. Dezember 1992
 29. März
 1995
-
-21. März
+17. Mai
+1995
+18. April
+1996 B
+30. August
 1994
+25. Mai
+2000 B
+
 21. März
 1994
 21. März
@@ -1692,7 +1710,13 @@ Kap Verde
 1994
 27. Juni
 1995
-
+15. August
+1995
+17. Juli
+1996
+28. November 1994
+23. August
+2000
 27
 
 0.814.01
@@ -1701,17 +1725,13 @@ Schutz des ökologischen Gleichgewichts
 
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
+Ratifikation,
+Beitritt (B),
 Nachfolgeerklärung
 (N)
 
 Inkrafttreten
 
-Kasachstan*
-Katar
-Kenia
-Kirgisistan
 Kiribati
 Kolumbien
 Komoren
@@ -1750,15 +1770,13 @@ Mongolei
 Montenegro
 Mosambik
 Myanmar
+Namibia
+Nauru
+Nepal
+Neuseeland
+Nicaragua
+Niederlandeb *
 
-17. Mai
-1995
-18. April
-1996 B
-30. August
-1994
-25. Mai
-2000 B
 7. Februar
 1995
 22. März
@@ -1822,14 +1840,16 @@ Myanmar
 25. August
 1995
 25. November 1994
-
-15. August
+16. Mai
 1995
-17. Juli
-1996
-28. November 1994
-23. August
-2000
+11. November 1993
+2. Mai
+1994
+16. September 1993
+31. Oktober
+1995
+20. Dezember 1993
+
 8. Mai
 1995
 20. Juni
@@ -1902,6 +1922,18 @@ Myanmar
 23. November 1995
 23. Februar
 1995
+14. August
+1995
+21. März
+1994
+31. Juli
+1994
+21. März
+1994
+29. Januar
+1996
+21. März
+1994
 
 28
 
@@ -1911,19 +1943,13 @@ Klimaänderungen
 
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
+Ratifikation,
+Beitritt (B),
 Nachfolgeerklärung
 (N)
 
 Inkrafttreten
 
-Namibia
-Nauru
-Nepal
-Neuseeland
-Nicaragua
-Niederlandeb*
 Niger
 Nigeria
 Niue
@@ -1960,16 +1986,15 @@ Slowakei*
 Slowenien*
 Somalia
 Spanien
+Sri Lanka
+St. Kitts und Nevis
+St. Lucia
+St. Vincent und die Grenadinen
+Südafrika
+Sudan
+Suriname
+Swasiland
 
-16. Mai
-1995
-11. November 1993
-2. Mai
-1994
-16. September 1993
-31. Oktober
-1995
-20. Dezember 1993
 25. Juli
 1995
 29. August
@@ -2029,19 +2054,20 @@ Spanien
 1. Dezember 1995
 11. September 2009 B
 21. Dezember 1993
-
-14. August
-1995
-21. März
-1994
-31. Juli
-1994
-21. März
-1994
-29. Januar
+23. November 1993
+7. Januar
+1993
+14. Juni
+1993
+2. Dezember 1996 B
+29. August
+1997
+19. November 1993
+14. Oktober
+1997
+7. Oktober
 1996
-21. März
-1994
+
 23. Oktober
 1995
 27. November 1994
@@ -2107,7 +2133,21 @@ Spanien
 10. Dezember 2009
 21. März
 1994
-
+21. März
+1994
+21. März
+1994
+21. März
+1994
+2. März
+1997
+27. November 1997
+21. März
+1994
+12. Januar
+1998
+5. Januar
+1997
 29
 
 0.814.01
@@ -2116,21 +2156,13 @@ Schutz des ökologischen Gleichgewichts
 
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
+Ratifikation,
+Beitritt (B),
 Nachfolgeerklärung
 (N)
 
 Inkrafttreten
 
-Sri Lanka
-St. Kitts und Nevis
-St. Lucia
-St. Vincent und die Grenadinen
-Südafrika
-Sudan
-Suriname
-Swasiland
 Syrien
 Tadschikistan
 Tansania
@@ -2164,19 +2196,6 @@ Jersey
 Kaimaninseln
 Vietnam
 
-23. November 1993
-7. Januar
-1993
-14. Juni
-1993
-2. Dezember 1996 B
-29. August
-1997
-19. November 1993
-14. Oktober
-1997
-7. Oktober
-1996
 4. Januar
 1996 B
 7. Januar
@@ -2234,21 +2253,6 @@ Vietnam
 2007
 16. November 1994
 
-21. März
-1994
-21. März
-1994
-21. März
-1994
-2. März
-1997
-27. November 1997
-21. März
-1994
-12. Januar
-1998
-5. Januar
-1997
 3. April
 1996
 7. April
@@ -2318,8 +2322,8 @@ Klimaänderungen
 
 Vertragsstaaten
 
-Ratifikation
-Beitritt (B)
+Ratifikation,
+Beitritt (B),
 Nachfolgeerklärung
 (N)
 

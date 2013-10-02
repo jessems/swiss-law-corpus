@@ -4,8 +4,8 @@ sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
 title: "Convention-cadre des Nations Unies du 9 mai 1992 sur les changements climatiques (avec annexes)"
 lang: "fr"
-version: "2013-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20130109/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20130109-fr-pdf-a.pdf"
+version: "2013-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20131003/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20131003-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,9 +20,9 @@ Approuvée par l’Assemblée fédérale le 23 septembre 19931
 Instrument de ratification déposé par la Suisse le 10 décembre 1993
 Entrée en vigueur pour la Suisse le 21 mars 1994
 
-(Etat le 9
+(Etat le 3
 
-janvier 2013)
+octobre 2013)
 
 Les Parties à la présente Convention,
 conscientes que les changements du climat de la planète et leurs effets néfastes sont
@@ -55,7 +55,7 @@ RO 1994 1051
 
 0.814.01
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 rappelant que, conformément à la Charte des Nations Unies2 et aux principes du
 droit international, les Etats ont le droit souverain d’exploiter leurs propres ressources selon leur propre politique d’environnement et de développement, et ont le
@@ -138,7 +138,7 @@ sont convenues de ce qui suit:
 0.814.01
 Art. 1
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Définitions
 
@@ -265,7 +265,7 @@ aux problèmes posés par les changements climatiques. Il convient d’éviter
 
 0.814.01
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 que les mesures prises pour lutter contre les changements climatiques, y
 compris les mesures unilatérales, constituent un moyen d’imposer des discriminations arbitraires ou injustifiables sur le plan du commerce international, ou des entraves déguisées à ce commerce.
@@ -383,7 +383,7 @@ d’intégration économique régionale.
 
 0.814.01
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 association avec d’autres Parties et aider d’autres Parties à contribuer à
 l’objectif de la Convention, en particulier à celui du présent alinéa;
@@ -486,7 +486,7 @@ Parties.
 
 0.814.01
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 transfert de technologie – qui doivent être prises dans le cadre de la Convention pour
 répondre aux besoins et préoccupations spécifiques des pays en développement Parties face aux effets néfastes des changements climatiques et à l’impact des mesures
@@ -613,7 +613,7 @@ mandat, les décisions nécessaires pour favoriser l’application effective de 
 
 0.814.01
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 a)
 
@@ -755,7 +755,7 @@ administratives et contractuelles que peut requérir l’accomplissement efficac
 0.814.01
 g)
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 exercer les autres fonctions de secrétariat qui lui sont dévolues par la
 Convention ou par l’un quelconque de ses protocoles, et toutes autres fonctions que la Conférence des Parties peut lui assigner.
@@ -875,7 +875,7 @@ régionale ou multilatérale aux fins de l’application de la Convention.
 0.814.01
 Art. 12
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Communication d’informations concernant l’application
 
@@ -981,7 +981,7 @@ ce qui est de tout différend lié à l’interprétation ou à l’application 
 
 0.814.01
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 elle reconnaît comme obligatoire de plein droit et sans convention spéciale, à l’égard
 de toute Partie acceptant la même obligation:
@@ -1079,7 +1079,7 @@ six mois au moins avant la session.
 
 0.814.01
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 3. Les règles régissant l’entrée en vigueur de tout protocole sont définies par le
 protocole lui-même.
@@ -1181,7 +1181,7 @@ Aucune réserve ne peut être faite à la présente Convention.
 0.814.01
 Art. 25
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Dénonciation
 
@@ -1268,7 +1268,7 @@ en vigueur pour la Suisse depuis le 9 janv. 2013 (RO 2013 2037).
 
 0.814.01
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Annexe II
 Allemagne
@@ -1305,7 +1305,7 @@ Turquie
 
 Changements climatiques
 
-Champ d'application le 22 janvier 201011
+Champ d’application le 3 octobre 201311
 Etats parties
 
 Ratification
@@ -1318,6 +1318,7 @@ Afrique du Sud
 Albanie
 Algérie
 Allemagne
+Andorre
 Angola
 Antigua-et-Barbuda
 Arabie Saoudite
@@ -1348,15 +1349,13 @@ Cameroun
 Canada
 Cap-Vert
 Chili
-Chine
-Hong Kong
-Macaoa
 
 19 septembre
 29 août
 3 octobre
 9 juin
 9 décembre
+2 mars
 17 mai
 2 février
 28 décembre
@@ -1387,9 +1386,6 @@ Macaoa
 4 décembre
 29 mars
 22 décembre
-5 janvier
-8 avril
-15 décembre
 
 11
 
@@ -1400,6 +1396,7 @@ Entrée en vigueur
 1994 A
 1993
 1993
+2011 A
 2000
 1993
 1994 A
@@ -1430,15 +1427,13 @@ Entrée en vigueur
 1992
 1995
 1994
-1993
-2003
-1999
 
 18 décembre
 27 novembre
 1er janvier
 21 mars
 21 mars
+31 mai
 15 août
 21 mars
 28 mars
@@ -1469,15 +1464,13 @@ Entrée en vigueur
 21 mars
 27 juin
 22 mars
-21 mars
-8 avril
-20 décembre
 
 2002
 1997
 1995
 1994
 1994
+2011
 2000
 1994
 1995
@@ -1508,10 +1501,8 @@ Entrée en vigueur
 1994
 1995
 1995
-1994
-2003
-1999
 
+RO 1994 1052, 2005 1581, 2007 4469, 2010 583, 2013 3533.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
@@ -1519,7 +1510,7 @@ Une version du champ d’application mise à jour est publiée sur le site web d
 
 0.814.01
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Etats parties
 
@@ -1528,8 +1519,9 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Entrée en vigueur
-
+Chine
+Hong Kong
+Macaoa
 Chypre
 Colombie
 Comores
@@ -1569,88 +1561,100 @@ Guinée-Bissau
 Guyana
 Haïti
 Honduras
-Hongrie*
-Iles Cook
-Iles Marshall
-Iles Salomon*
-Inde
 
-15 octobre
-1997
-22 mars
-1995
-31 octobre
-1994
-14 octobre
-1996
-9 janvier
-1995
-5 décembre 1994
-14 décembre 1993
-26 août
-1994
-29 novembre 1994
-8 avril
-1996
 5 janvier
-1994
-21 décembre 1993
-27 août
-1995
-21 juin
-1993 A
-5 décembre 1994
-4 décembre 1995
-29 décembre 1995 A
-23 février
-1993
-24 avril
-1995 A
-21 décembre 1993
-27 juillet
-1994
+8 avril
+15 décembre
 15 octobre
-1992
+22 mars
+31 octobre
+14 octobre
+9 janvier
+5 décembre
+14 décembre
+26 août
+29 novembre
+8 avril
+5 janvier
+21 décembre
+27 août
+21 juin
+5 décembre
+4 décembre
+29 décembre
+23 février
+24 avril
+21 décembre
+27 juillet
+15 octobre
 5 avril
-1994
 25 février
-1993
 3 mai
-1994
 25 mars
-1994
 21 janvier
-1998
 10 juin
-1994
 29 juillet
-1994 A
-6 septembre 1995
+6 septembre
 4 août
-1994
 11 août
-1994
-15 décembre 1995
+15 décembre
 7 mai
-1993
 16 août
-2000 A
 27 octobre
-1995
 29 août
-1994
-25 septembre 1996
+25 septembre
 19 octobre
-1995
-24 février
-1994
-20 avril
-1993
-8 octobre
-1992
-28 décembre 1994
-1er novembre 1993
 
+26
+
+Entrée en vigueur
+
+1993
+2003
+1999
+1997
+1995
+1994
+1996
+1995
+1994
+1993
+1994
+1994
+1996
+1994
+1993
+1995
+1993 A
+1994
+1995
+1995 A
+1993
+1995 A
+1993
+1994
+1992
+1994
+1993
+1994
+1994
+1998
+1994
+1994 A
+1995
+1994
+1994
+1995
+1993
+2000 A
+1995
+1994
+1996
+1995
+
+21 mars
+8 avril
+20 décembre
 13 janvier
 20 juin
 29 janvier
@@ -1690,14 +1694,10 @@ Inde
 27 novembre
 24 décembre
 17 janvier
-25 mai
-21 mars
-21 mars
-28 mars
-21 mars
 
-26
-
+1994
+2003
+1999
 1998
 1995
 1995
@@ -1737,11 +1737,6 @@ Inde
 1994
 1996
 1996
-1994
-1994
-1994
-1995
-1994
 
 0.814.01
 
@@ -1754,6 +1749,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Entrée en vigueur
+
+Hongrie*
+Iles Cook
+Iles Marshall
+Iles Salomon*
+Inde
 Indonésie
 Iran
 Iraq
@@ -1791,106 +1793,86 @@ Mauritanie
 Mexique
 Micronésie
 Moldova
-Monaco*
-Mongolie
-Monténégro
-Mozambique
-Myanmar
-Namibie
-Nauru
 
-23 août
-18 juillet
-28 juillet
+24 février
+1994
 20 avril
-16 juin
-4 juin
-15 avril
-6 janvier
-28 mai
-12 novembre
-17 mai
-30 août
-25 mai
-7 février
-28 décembre
-4 janvier
-7 février
-23 mars
-15 décembre
-5 novembre
-14 juin
-22 juin
-24 mars
-9 mai
-28 janvier
-2 juin
-13 juillet
-21 avril
-9 novembre
-28 décembre
-17 mars
-28 décembre
-4 septembre
-20 janvier
-11 mars
-18 novembre
-9 juin
-20 novembre
-30 septembre
-23 octobre
-25 août
-25 novembre
-16 mai
-11 novembre
-
-Entrée en vigueur
-
+1993
+8 octobre
+1992
+28 décembre 1994
+1er novembre 1993
+23 août
 1994
+18 juillet
 1996
+28 juillet
 2009 A
+20 avril
 1994
+16 juin
 1993
+4 juin
 1996
+15 avril
 1994
+6 janvier
 1995
+28 mai
 1993
-1993
+12 novembre 1993
+17 mai
 1995
+30 août
 1994
+25 mai
 2000 A
+7 février
 1995
-1994 A
+28 décembre 1994 A
+4 janvier
 1995 A
+7 février
 1995
+23 mars
 1995
-1994
-2002
+15 décembre 1994
+5 novembre 2002
+14 juin
 1999
+22 juin
 1994
+24 mars
 1995
+9 mai
 1994
+28 janvier
 1998 A
+2 juin
 1999
+13 juillet
 1994
+21 avril
 1994
-1992
+9 novembre 1992
+28 décembre 1994
+17 mars
 1994
+28 décembre 1995
+4 septembre 1992
+20 janvier
 1994
-1995
-1992
-1994
+11 mars
 1993
-1993
+18 novembre 1993
+9 juin
 1995
-1992
-1993
-2006 S
-1995
-1994
-1995
-1993
 
+25 mai
+21 mars
+21 mars
+28 mars
+21 mars
 21 novembre
 16 octobre
 26 octobre
@@ -1928,14 +1910,12 @@ Entrée en vigueur
 21 mars
 21 mars
 7 septembre
-21 mars
-21 mars
-3 juin
-23 novembre
-23 février
-14 août
-21 mars
 
+1994
+1994
+1994
+1995
+1994
 1994
 1996
 2009
@@ -1973,18 +1953,12 @@ Entrée en vigueur
 1994
 1994
 1995
-1994
-1994
-2006
-1995
-1995
-1995
-1994
+
 27
 
 0.814.01
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Etats parties
 
@@ -1993,6 +1967,13 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
+Monaco*
+Mongolie
+Monténégro
+Mozambique
+Myanmar
+Namibie
+Nauru
 Népal
 Nicaragua
 Niger
@@ -2028,16 +2009,14 @@ Iles Falkland
 Jersey
 Russie
 Rwanda
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Saint-Marin
-Saint-Vincent-et-les Grenadines
-Samoa
-Sao Tomé-et-Principe
-Sénégal
-Serbie
-Seychelles
 
+20 novembre
+30 septembre
+23 octobre
+25 août
+25 novembre
+16 mai
+11 novembre
 2 mai
 31 octobre
 25 juillet
@@ -2073,20 +2052,18 @@ Seychelles
 8 décembre
 28 décembre
 18 août
-14 juin
-7 janvier
-28 octobre
-2 décembre
-29 novembre
-29 septembre
-17 octobre
-12 mars
-22 septembre
 
 28
 
 Entrée en vigueur
 
+1992
+1993
+2006 S
+1995
+1994
+1995
+1993
 1994
 1995
 1995
@@ -2122,16 +2099,14 @@ Entrée en vigueur
 1993
 1994
 1998
-1993
-1993
-1994
-1996 A
-1994
-1999
-1994
-2001 A
-1992
 
+21 mars
+21 mars
+3 juin
+23 novembre
+23 février
+14 août
+21 mars
 31 juillet
 29 janvier
 23 octobre
@@ -2167,16 +2142,14 @@ Entrée en vigueur
 21 mars
 28 mars
 16 novembre
-21 mars
-21 mars
-26 janvier
-2 mars
-27 février
-28 décembre
-15 janvier
-12 mars
-21 mars
 
+1994
+1994
+2006
+1995
+1995
+1995
+1994
 1994
 1996
 1995
@@ -2212,15 +2185,6 @@ Entrée en vigueur
 1994
 1995
 1998
-1994
-1994
-1995
-1997
-1995
-1999
-1995
-2001
-1994
 
 0.814.01
 
@@ -2235,6 +2199,15 @@ succession (S)
 
 Entrée en vigueur
 
+Sainte-Lucie
+Saint-Kitts-et-Nevis
+Saint-Marin
+Saint-Vincent-et-les Grenadines
+Samoa
+Sao Tomé-et-Principe
+Sénégal
+Serbie
+Seychelles
 Sierra Leone
 Singapour
 Slovaquie*
@@ -2266,9 +2239,21 @@ Vanuatu
 Venezuela
 Vietnam
 Yémen
-Zambie
-Zimbabwe
 
+14 juin
+1993
+7 janvier
+1993
+28 octobre
+1994
+2 décembre 1996 A
+29 novembre 1994
+29 septembre 1999
+17 octobre
+1994
+12 mars
+2001 A
+22 septembre 1992
 22 juin
 1995
 29 mai
@@ -2322,10 +2307,16 @@ Zimbabwe
 16 novembre 1994
 21 février
 1996
-28 mai
-1993
-3 novembre 1992
 
+21 mars
+21 mars
+26 janvier
+2 mars
+27 février
+28 décembre
+15 janvier
+12 mars
+21 mars
 20 septembre
 27 août
 23 novembre
@@ -2357,15 +2348,16 @@ Zimbabwe
 28 mars
 14 février
 21 mai
-21 mars
-21 mars
 
-*
-
-a
-
-b
-
+1994
+1994
+1995
+1997
+1995
+1999
+1995
+2001
+1994
 1995
 1997
 1994
@@ -2397,6 +2389,42 @@ b
 1995
 1995
 1996
+
+29
+
+0.814.01
+
+Protection de l’équilibre écologique
+
+Etats parties
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+Zambie
+Zimbabwe
+
+28 mai
+3 novembre
+
+*
+
+a
+
+b
+
+30
+
+Entrée en vigueur
+
+1993
+1992
+
+21 mars
+21 mars
+
 1994
 1994
 
@@ -2411,11 +2439,3 @@ devenue une Région administrative spéciale (RAS) de la République populaire d
 En vertu de la déclaration chinoise du 15 déc. 1999, la conv. est également applicable
 à la RAS Macao à partir du 20 déc. 1999.
 Pour le Royaume en Europe
-
-29
-
-0.814.01
-
-30
-
-Protection de l'équilibre écologique
