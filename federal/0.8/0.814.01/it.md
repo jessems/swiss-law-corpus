@@ -4,8 +4,8 @@ sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
 title: "Convenzione quadro delle Nazioni Unite del 9 maggio 1992 sui cambiamenti climatici (con All.)"
 lang: "it"
-version: "2013-01-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20130109/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20130109-it-pdf-a.pdf"
+version: "2013-10-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20131003/it/pdf-a/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20131003-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,27 +20,29 @@ Approvata dall’Assemblea federale il 23 settembre 19932
 Ratificata dalla Svizzera con strumento depositato il 10 dicembre 1993
 Entrata in vigore per la Svizzera il 21 marzo 1994
 
-(Stato 9 gennaio 2013)
+(Stato 3 ottobre 2013)
 
 Le Parti alla Convenzione,
-consapevoli che i cambiamenti di clima del pianeta e i relativi effetti negativi costituiscono un motivo di preoccupazione per il genere umano,
+consapevoli che i cambiamenti di clima del pianeta e i relativi effetti negativi costituiscono un motivo di preoccupazione per il genere umano;
 preoccupate per il fatto che le attività umane hanno notevolmente aumentato le
 concentrazioni atmosferiche di gas ad effetto serra, che questo aumento intensifica
-l’effetto serra naturale e che tale fenomeno provocherà in media un ulteriore riscaldamento della superficie della terra e dell’atmosfera e può avere un’influenza negativa sugli ecosistemi naturali e sul genere umano,
+l’effetto serra naturale e che tale fenomeno provocherà in media un ulteriore riscaldamento della superficie della terra e dell’atmosfera e può avere un’influenza negativa sugli ecosistemi naturali e sul genere umano;
 constatando che sia in passato che attualmente le emissioni mondiali di gas ad effetto serra sono dovute in gran parte ai Paesi sviluppati, che le emissioni pro capite nei
 Paesi in sviluppo sono ancora relativamente basse e che la quota delle emissioni
-mondiali dovute ai Paesi in sviluppo aumenterà fino a che siano soddisfatte le esigenze sociali e di sviluppo,
+mondiali dovute ai Paesi in sviluppo aumenterà fino a che siano soddisfatte le esigenze sociali e di sviluppo;
 consapevoli del ruolo e dell’importanza dei pozzi e dei serbatoi di gas ad effetto
-serra negli ecosistemi terrestri e marini,
+serra negli ecosistemi terrestri e marini;
 constatando che la previsione dei cambiamenti climatici è soggetta a molte incertezze, in particolare per quanto riguarda la collocazione nel tempo, la grandezza e le
-manifestazioni regionali,
+manifestazioni regionali;
 consapevoli che la portata mondiale dei cambiamenti climatici richiede la più vasta
-cooperazione possibile di tutti i Paesi e la loro partecipazione ad un’azione internazionale adeguata ed efficace in rapporto alle loro responsabilità comuni ma differenziate, alle rispettive capacità e alle loro condizioni economiche e sociali,
+cooperazione possibile di tutti i Paesi e la loro partecipazione ad un’azione internazionale adeguata ed efficace in rapporto alle loro responsabilità comuni ma differenziate, alle rispettive capacità e alle loro condizioni economiche e sociali;
 ricordando le pertinenti disposizioni della Dichiarazione della Conferenza delle
-Nazioni Unite sull’ambiente umano adottata a Stoccolma il 16 giugno 1972,
+Nazioni Unite sull’ambiente umano adottata a Stoccolma il 16 giugno 1972;
 ricordando anche che in conformità alla Carta delle Nazioni Unite3 e ai principi del
 diritto internazionale gli Stati hanno il diritto sovrano di sfruttare le loro risorse in
 rapporto alle loro politiche nel campo dell’ambiente e dello sviluppo, e che hanno la
+responsabilità di garantire che le attività svolte nel territorio soggetto alla loro giuri-
+
 RU 1994 1052; FF 1993 II 109
 1
 Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della
@@ -56,39 +58,40 @@ RS 0.120
 
 Protezione dell’equilibrio ecologico
 
-responsabilità di garantire che le attività svolte nel territorio soggetto alla loro giurisdizione o al loro controllo non causino danni all’ambiente di altri Stati o di regioni
-al di fuori della loro giurisdizione nazionale,
-confermando il principio della sovranità degli Stati nella cooperazione internazionale per far fronte ai cambiamenti climatici,
+sdizione o al loro controllo non causino danni all’ambiente di altri Stati o di regioni
+al di fuori della loro giurisdizione nazionale;
+confermando il principio della sovranità degli Stati nella cooperazione internazionale per far fronte ai cambiamenti climatici;
 riconoscendo che gli Stati devono adottare un’efficace normativa ambientale e che le
 norme ambientali, gli obiettivi e le priorità di gestione devono riflettere lo stato
 dell’ambiente e dello sviluppo al quale si applicano, e che le norme applicate da
 alcuni Paesi possono essere inadeguate e possono comportare ingiustificati costi
-economici e sociali nel caso di altri Paesi, in particolare nei Paesi in sviluppo,
+economici e sociali nel caso di altri Paesi, in particolare nei Paesi in sviluppo;
 ricordando le disposizioni della risoluzione dell’Assemblea generale n. 44/228 del
 22 dicembre 1989 relativa alla Conferenza delle Nazioni Unite sull’ambiente e sullo
 sviluppo, e le risoluzioni 43/53 del 6 dicembre 1988, 44/207 del 22 dicembre 1989,
 45/212 del 21 dicembre 1990 e 46/169 del 9 dicembre 1991 sulla protezione del
-clima mondiale per le presenti e future generazioni del genere umano,
+clima mondiale per le presenti e future generazioni del genere umano;
 ricordando anche le disposizioni della risoluzione dell’Assemblea generale n. 44/206
 del 22 dicembre 1989, concernente i possibili effetti negativi dell’aumento del
 livello del mare sulle isole e le zone costiere, in particolare sulle zone costiere di
 basso livello, e le pertinenti disposizioni della risoluzione dell’Assemblea generale
 n. 44/172 del 19 dicembre 1989 sull’attuazione del piano di azione per combattere la
-desertificazione,
+desertificazione;
 ricordando inoltre la Convenzione di Vienna per la protezione dello strato di ozono
 del 19854 e il protocollo di Montreal sulle sostanze che riducono lo strato di ozono
-del 19875, quali adeguati e modificati il 29 giugno 1990,6
+del 19875, quali adeguati e modificati il 29 giugno 19906;
 prendendo atto della dichiarazione ministeriale della seconda Conferenza mondiale
-sul clima, adottata il 7 novembre 1990,
+sul clima, adottata il 7 novembre 1990;
 consapevoli del rilevante lavoro analitico che viene svolto da molti Stati sui cambiamenti climatici, e degli importanti contributi che l’Organizzazione meteorologica
-mondiale, il Programma ambiente delle Nazioni Unite e altri organismi, organizzazioni ed enti delle Nazioni Unite, come pure altre istituzioni internazionali ed intergovernative apportano allo scambio dei risultati della ricerca scientifica e al coordinamento delle ricerche,
+mondiale, il Programma ambiente delle Nazioni Unite e altri organismi, organizzazioni ed enti delle Nazioni Unite, come pure altre istituzioni internazionali ed intergovernative apportano allo scambio dei risultati della ricerca scientifica e al coordinamento delle ricerche;
 riconoscendo che le iniziative necessarie per comprendere e fronteggiare i cambiamenti climatici sono più efficaci sul piano ambientale, economico e sociale, se sono
 basate su pertinenti considerazioni scientifiche, tecniche ed economiche e se sono
-costantemente riesaminate alla luce dei nuovi risultati raggiunti in questi campi,
+costantemente riesaminate alla luce dei nuovi risultati raggiunti in questi campi;
 riconoscendo che le varie azioni necessarie per fronteggiare i cambiamenti climatici
 possono essere di per sé giustificate sul piano economico e che possono inoltre
-essere utili per risolvere altri problemi ambientali,
-
+essere utili per risolvere altri problemi ambientali;
+riconoscendo anche che è necessario che i Paesi sviluppati agiscano immediatamente
+in modo flessibile e sulla base di priorità chiaramente definite, come primo passo
 4
 5
 6
@@ -103,30 +106,28 @@ Cambiamenti climatici
 
 0.814.01
 
-riconoscendo anche che è necessario che i Paesi sviluppati agiscano immediatamente
-in modo flessibile e sulla base di priorità chiaramente definite, come primo passo
 verso strategie generali di intervento sul piano mondiale, nazionale ed eventualmente regionale, che tengano conto di tutti i gas ad effetto serra e prendano nella debita
-considerazione il loro relativo contributo all’aggravamento dell’effetto serra,
+considerazione il loro relativo contributo all’aggravamento dell’effetto serra;
 riconoscendo inoltre che i Paesi situati a basso livello ed i Paesi che sono piccole
 isole, i Paesi con zone costiere situate a basso livello, aride e semiaride oppure con
 zone soggette ad inondazioni, siccità e desertificazione, nonché i Paesi in sviluppo
 con fragili ecosistemi montuosi sono particolarmente vulnerabili agli effetti negativi
-dei cambiamenti climatici,
+dei cambiamenti climatici;
 ammettendo che qualsiasi azione intesa a limitare le emissioni di gas ad effetto serra
 causa gravi difficoltà ai suddetti Paesi e soprattutto ai Paesi in sviluppo, le cui economie dipendono in modo rilevante dalla produzione, dall’uso e dall’esportazione di
-combustibili fossili,
+combustibili fossili;
 convinti che i provvedimenti da adottare per fronteggiare i cambiamenti climatici
 devono essere coordinati in forma integrata con lo sviluppo economico e sociale, al
 fine di evitare effetti negativi su quest’ultimo, e tenendo pienamente conto della
 necessità giustamente prioritaria dei Paesi in sviluppo di raggiungere una crescita
-economica sostenuta e di eliminare la povertà,
+economica sostenuta e di eliminare la povertà;
 riconoscendo che tutti i Paesi e in particolar modo i Paesi in sviluppo devono poter
 accedere alle risorse necessarie per raggiungere uno sviluppo economico e sociale
 sostenibile, e che i Paesi in sviluppo, per realizzare l’obiettivo suddetto, devono
 aumentare i consumi di energia tenendo comunque conto delle possibilità di ottenere
 una maggiore efficienza energetica e di controllare le emissioni di gas ad effetto
 serra in generale, tra l’altro mediante applicazione di nuove tecnologie in condizioni
-che le rendono economicamente e socialmente vantaggiose,
+che le rendono economicamente e socialmente vantaggiose;
 decisi a proteggere il sistema climatico a beneficio della presente e delle future
 generazioni,
 hanno convenuto quanto segue:
@@ -143,6 +144,7 @@ sanità e il benessere del genere umano;
 o indirettamente ad attività umane, il quale altera la composizione dell’atmosfera
 mondiale e si aggiunge alla variabilità naturale del clima osservata in periodi di
 tempo comparabili;
+
 7
 
 I titoli degli art. sono indicati soltanto per facilitare la lettura.
@@ -1246,7 +1248,7 @@ Turchia
 
 Protezione dell’equilibrio ecologico
 
-Campo d'applicazione il 22 gennaio 201013
+Campo d’applicazione il 3 ottobre 201313
 Stati partecipanti
 
 Ratifica
@@ -1257,6 +1259,7 @@ successione (S)
 Afghanistan
 Albania
 Algeria
+Andorra
 Angola
 Antigua e Barbuda
 Arabia Saudita
@@ -1289,13 +1292,11 @@ Capo Verde
 Ceca, Repubblica*
 Ciad
 Cile
-Cina
-Hong Kong
-Macaoa
 
 19 settembre
 3 ottobre
 9 giugno
+2 marzo
 17 maggio
 2 febbraio
 28 dicembre
@@ -1328,9 +1329,6 @@ Macaoa
 7 ottobre
 7 giugno
 22 dicembre
-5 gennaio
-8 aprile
-15 dicembre
 
 13
 
@@ -1341,6 +1339,7 @@ Entrata in vigore
 2002
 1994 A
 1993
+2011 A
 2000
 1993
 1994 A
@@ -1373,13 +1372,11 @@ Entrata in vigore
 1993
 1994
 1994
-1993
-2003
-1999
 
 18 dicembre
 1° gennaio
 21 marzo
+31 maggio
 15 agosto
 21 marzo
 28 marzo
@@ -1412,16 +1409,15 @@ Entrata in vigore
 21 marzo
 5 settembre
 22 marzo
-21 marzo
-8 aprile
-20 dicembre
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet
-del DFAE (http://www.dfae.admin.ch/trattati).
+RU 1994 1052, 2005 1581, 2007 4469, 2010 583, 2013 3533.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 2002
 1995
 1994
+2011
 2000
 1994
 1995
@@ -1454,9 +1450,6 @@ del DFAE (http://www.dfae.admin.ch/trattati).
 1994
 1994
 1995
-1994
-2003
-1999
 
 0.814.01
 
@@ -1469,8 +1462,9 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
-Entrata in vigore
-
+Cina
+Hong Kong
+Macaoa
 Cipro
 Colombia
 Comore
@@ -1510,88 +1504,98 @@ Grenada
 Guatemala
 Guinea
 Guinea equatoriale
-Guinea-Bissau
-Guyana
-Haiti
-Honduras
-India
 
-15 ottobre
-1997
-22 marzo
-1995
-31 ottobre
-1994
-14 ottobre
-1996
-9 gennaio
-1995
-5 dicembre 1994
-14 dicembre 1993
-26 agosto
-1994
-29 novembre 1994
-8 aprile
-1996
 5 gennaio
-1994
-21 dicembre 1993
+8 aprile
+15 dicembre
+15 ottobre
+22 marzo
+31 ottobre
+14 ottobre
+9 gennaio
+5 dicembre
+14 dicembre
+26 agosto
+29 novembre
+8 aprile
+5 gennaio
+21 dicembre
 21 giugno
-1993 A
 7 ottobre
-1998
 23 febbraio
-1993
-5 dicembre 1994
-4 dicembre 1995
-29 dicembre 1995 A
+5 dicembre
+4 dicembre
+29 dicembre
 24 aprile
-1995 A
 27 luglio
-1994
 5 aprile
-1994
 25 febbraio
-1993
 2 agosto
-1994
 3 maggio
-1994
 25 marzo
-1994
 21 gennaio
-1998
 10 giugno
-1994
 29 luglio
-1994 A
-9 dicembre 1993
-6 settembre 1995
+9 dicembre
+6 settembre
 6 gennaio
-1995
 28 maggio
-1993
 27 agosto
-1995
-12 novembre 1993
+12 novembre
 4 agosto
-1994
 11 agosto
-1994
-15 dicembre 1995
+15 dicembre
 7 maggio
-1993
 16 agosto
-2000 A
-27 ottobre
-1995
-29 agosto
-1994
-25 settembre 1996
-19 ottobre
-1995
-1° novembre 1993
 
+Entrata in vigore
+
+1993
+2003
+1999
+1997
+1995
+1994
+1996
+1995
+1994
+1993
+1994
+1994
+1996
+1994
+1993
+1993 A
+1998
+1993
+1994
+1995
+1995 A
+1995 A
+1994
+1994
+1993
+1994
+1994
+1994
+1998
+1994
+1994 A
+1993
+1995
+1995
+1993
+1995
+1993
+1994
+1994
+1995
+1993
+2000 A
+
+21 marzo
+8 aprile
+20 dicembre
 13 gennaio
 20 giugno
 29 gennaio
@@ -1631,12 +1635,10 @@ India
 14 marzo
 21 marzo
 14 novembre
-25 gennaio
-27 novembre
-24 dicembre
-17 gennaio
-21 marzo
 
+1994
+2003
+1999
 1998
 1995
 1995
@@ -1676,11 +1678,7 @@ India
 1996
 1994
 2000
-1996
-1994
-1996
-1996
-1994
+
 25
 
 0.814.01
@@ -1694,6 +1692,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Entrata in vigore
+
+Guinea-Bissau
+Guyana
+Haiti
+Honduras
+India
 Indonesia
 Iran
 Iraq
@@ -1731,108 +1736,86 @@ Messico
 Micronesia
 Moldova
 Monaco*
-Mongolia
-Montenegro
-Mozambico
-Myanmar
-Namibia
-Nauru
-Nepal
 
+27 ottobre
+1995
+29 agosto
+1994
+25 settembre 1996
+19 ottobre
+1995
+1° novembre 1993
 23 agosto
+1994
 18 luglio
+1996
 28 luglio
-20 aprile
-16 giugno
-20 aprile
-8 ottobre
-4 giugno
-15 aprile
-17 maggio
-30 agosto
-25 maggio
-7 febbraio
-28 dicembre
-4 gennaio
-7 febbraio
-23 marzo
-15 dicembre
-5 novembre
-14 giugno
-22 giugno
-24 marzo
-9 maggio
-28 gennaio
-2 giugno
-21 aprile
-13 luglio
-9 novembre
-28 dicembre
-17 marzo
-28 dicembre
-20 gennaio
-4 settembre
-11 marzo
-18 novembre
-9 giugno
-20 novembre
-30 settembre
-23 ottobre
-25 agosto
-25 novembre
-16 maggio
-11 novembre
-2 maggio
-
-26
-
-Entrata in vigore
-
-1994
-1996
 2009 A
+20 aprile
 1994
+16 giugno
 1993
+20 aprile
 1993
+8 ottobre
 1992
+4 giugno
 1996
+15 aprile
 1994
+17 maggio
 1995
+30 agosto
 1994
+25 maggio
 2000 A
+7 febbraio
 1995
-1994 A
+28 dicembre 1994 A
+4 gennaio
 1995 A
+7 febbraio
 1995
+23 marzo
 1995
-1994
-2002
+15 dicembre 1994
+5 novembre 2002
+14 giugno
 1999
+22 giugno
 1994
+24 marzo
 1995
+9 maggio
 1994
+28 gennaio
 1998 A
+2 giugno
 1999
+21 aprile
 1994
+13 luglio
 1994
-1992
+9 novembre 1992
+28 dicembre 1994
+17 marzo
 1994
+28 dicembre 1995
+20 gennaio
 1994
-1995
-1994
-1992
+4 settembre 1992
+11 marzo
 1993
-1993
+18 novembre 1993
+9 giugno
 1995
-1992
-1993
-2006 S
-1995
-1994
-1995
-1993
-1994
+20 novembre 1992
 
+25 gennaio
+27 novembre
+24 dicembre
+17 gennaio
+21 marzo
 21 novembre
 16 ottobre
 26 ottobre
@@ -1870,14 +1853,14 @@ Entrata in vigore
 21 marzo
 7 settembre
 21 marzo
-21 marzo
-3 giugno
-23 novembre
-23 febbraio
-14 agosto
-21 marzo
-31 luglio
 
+26
+
+1996
+1994
+1996
+1996
+1994
 1994
 1996
 2009
@@ -1915,13 +1898,6 @@ Entrata in vigore
 1994
 1995
 1994
-1994
-2006
-1995
-1995
-1995
-1994
-1994
 
 0.814.01
 
@@ -1934,6 +1910,13 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+Mongolia
+Montenegro
+Mozambico
+Myanmar
+Namibia
+Nauru
+Nepal
 Nicaragua
 Niger
 Nigeria
@@ -1969,16 +1952,14 @@ Saint Vincent e Grenadine
 Salomone, Isole*
 Samoa
 San Marino
-São Tomé e Príncipe
-Seicelle
-Senegal
-Serbia
-Sierra Leone
-Singapore
-Siria
-Slovacchia*
-Slovenia*
 
+30 settembre
+23 ottobre
+25 agosto
+25 novembre
+16 maggio
+11 novembre
+2 maggio
 31 ottobre
 25 luglio
 29 agosto
@@ -2014,18 +1995,16 @@ Slovenia*
 28 dicembre
 29 novembre
 28 ottobre
-29 settembre
-22 settembre
-17 ottobre
-12 marzo
-22 giugno
-29 maggio
-4 gennaio
-25 agosto
-1° dicembre
 
 Entrata in vigore
 
+1993
+2006 S
+1995
+1994
+1995
+1993
+1994
 1995
 1995
 1994
@@ -2061,16 +2040,14 @@ Entrata in vigore
 1994
 1994
 1994
-1999
-1992
-1994
-2001 A
-1995
-1997
-1996 A
-1994
-1995
 
+21 marzo
+3 giugno
+23 novembre
+23 febbraio
+14 agosto
+21 marzo
+31 luglio
 29 gennaio
 23 ottobre
 27 novembre
@@ -2106,16 +2083,14 @@ Entrata in vigore
 28 marzo
 27 febbraio
 26 gennaio
-28 dicembre
-21 marzo
-15 gennaio
-12 marzo
-20 settembre
-27 agosto
-3 aprile
-23 novembre
-29 febbraio
 
+1994
+2006
+1995
+1995
+1995
+1994
+1994
 1996
 1995
 1994
@@ -2151,15 +2126,7 @@ Entrata in vigore
 1995
 1995
 1995
-1999
-1994
-1995
-2001
-1995
-1997
-1996
-1994
-1996
+
 27
 
 0.814.01
@@ -2173,6 +2140,15 @@ Adesione (A)
 Dichiarazione di
 successione (S)
 
+São Tomé e Príncipe
+Seicelle
+Senegal
+Serbia
+Sierra Leone
+Singapore
+Siria
+Slovacchia*
+Slovenia*
 Somalia
 Spagna
 Sri Lanka
@@ -2204,9 +2180,16 @@ Vanuatu
 Venezuela
 Vietnam
 Yemen
-Zambia
-Zimbabwe
 
+29 settembre
+22 settembre
+17 ottobre
+12 marzo
+22 giugno
+29 maggio
+4 gennaio
+25 agosto
+1° dicembre
 11 settembre
 21 dicembre
 23 novembre
@@ -2238,19 +2221,20 @@ Zimbabwe
 28 dicembre
 16 novembre
 21 febbraio
-28 maggio
-3 novembre
-
-*
-
-a
-
-b
 
 28
 
 Entrata in vigore
 
+1999
+1992
+1994
+2001 A
+1995
+1997
+1996 A
+1994
+1995
 2009 A
 1993
 1993
@@ -2282,9 +2266,16 @@ Entrata in vigore
 1994
 1994
 1996
-1993
-1992
 
+28 dicembre
+21 marzo
+15 gennaio
+12 marzo
+20 settembre
+27 agosto
+3 aprile
+23 novembre
+29 febbraio
 10 dicembre
 21 marzo
 21 marzo
@@ -2316,9 +2307,16 @@ Entrata in vigore
 28 marzo
 14 febbraio
 21 maggio
-21 marzo
-21 marzo
 
+1999
+1994
+1995
+2001
+1995
+1997
+1996
+1994
+1996
 2009
 1994
 1994
@@ -2350,17 +2348,57 @@ Entrata in vigore
 1995
 1995
 1996
+
+0.814.01
+
+Cambiamenti climatici
+
+Stati partecipanti
+
+Ratifica
+Adesione (A)
+Dichiarazione di
+successione (S)
+
+Zambia
+Zimbabwe
+
+28 maggio
+3 novembre
+
+*
+
+a
+
+b
+
+Entrata in vigore
+
+1993
+1992
+
+21 marzo
+21 marzo
+
 1994
 1994
 
 Riserve e dichiarazioni.
-Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francese ed inglese
-possono essere consultati sul sito internet dell’Organizzazione delle Nazioni Unite:
-http://untreaty.un.org/ oppure ottenuti presso la Direzione del diritto internazionale
-pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
+Le riserve e dichiarazioni non sono pubblicate nella RU.
+Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione
+delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
+internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 Dal 28 giu. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una
 dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata
 una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù
 della dichiarazione cinese de 15 dic. 1999 la Conv. è applicabile dal 20 dic. 1999 anche
 alla RAS Macao.
-La Conv. si applica al Regno in Europa.
+Per il Regno in Europa.
+
+29
+
+0.814.01
+
+30
+
+Protezione dell’equilibrio ecologico
