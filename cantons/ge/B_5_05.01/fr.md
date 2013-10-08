@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 05.01"
 title: "Règlement d’application de la loi générale relative au personnel de l’administration cantonale, du pouvoir judiciaire et des établissements publics médicaux"
 lang: "fr"
-version: "2011-12-29"
-source: "https://www.lexfind.ch/tolv/169608/fr"
+version: "2013-10-09"
+source: "https://www.lexfind.ch/tolv/169610/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30870"
 format: "pdf"
 ---
@@ -156,7 +156,7 @@ bonne marche de leur service.(3)
 7 En cas de divergence, la commission paritaire peut être saisie. (3)
 Art. 19 Réunion de service
 1 Une réunion de service a lieu au moins une fois par an.
-2 L’ordre du jour, qui doit figurer dans la convocation, est communiqué au moins deux semaines à l’avance et comporte, notamment, les points suivants :
+2 L’ordre du jour, qui doit figurer dans la convocation, est communiqué au moins 2 semaines à l’avance et comporte, notamment, les points suivants :
 a) objectifs globaux du service, besoins et moyens à disposition;
 b) propositions.
 3 Un procès-verbal de la réunion est tenu puis remis à chaque participant.
@@ -490,9 +490,9 @@ Art. 53 Principe
 Art. 54 Absence pour cause de maladie ou d’accident
 1 En cas d’absence pour cause de maladie ou d’accident attestée par certificat médical, le traitement est remplacé par une indemnité pour incapacité de travail.
 2 Moyennant une prime payée par le fonctionnaire, ou l’employé dès la 2 e année d’activité, l’Etat garantit la totalité du traitement à concurrence de 730 jours civils (520 jours de travail).
-3 Lorsqu’une absence a dépassé 30 jours civils sur une période d’observation de 3 mois, le médecin-conseil de l’Etat peut prendre contact avec le médecin traitant du fonctionnaire et
-décide de toute mesure pour respecter tant la mission du médecin traitant que l’intérêt de l’Etat. Le médecin-conseil remet à l’intéressé, à l’office du personnel et au chef de service
-intéressé, une attestation d’aptitude, d’aptitude sous conditions ou d’inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation.
+3 Lorsqu’une absence a dépassé 45 jours ininterrompus pour des raisons médicales, la hiérarchie signale le cas au médecin-conseil de l’Etat. Ce dernier peut prendre contact avec le
+médecin traitant du membre du personnel et décide de toute mesure pour respecter tant la mission du médecin traitant que l’intérêt de l’Etat. Le médecin-conseil de l’Etat établit une
+attestation d’aptitude, d’aptitude sous conditions ou d’inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation. (25)
 4 L’indemnité pour incapacité de travail peut être réduite ou supprimée en cas d’abus ou lorsque l’accident ou la maladie sont dus à une faute grave du fonctionnaire.
 5 La durée des prestations prévues à l’alinéa 2 ne peut dépasser 730 jours civils (520 jours de travail) au total sur une période d’observation de 1 095 jours civils (780 jours de travail).
 6 L’Etat récupère les prestations que le fonctionnaire ou l’employé reçoit des assurances sociales cantonales ou fédérales ainsi que les prestations d’une institution de prévoyance.
@@ -568,7 +568,7 @@ Titre IX Dispositions relatives aux apprentis
 Chapitre I Dispositions générales
 Art. 66 Dispositions générales
 1 La situation de la personne en formation au sein de l'administration est réglée par la loi fédérale sur la formation professionnelle, du 13 décembre 2002, et la loi sur la formation
-professionnelle du 15 juin 2007.(12)
+professionnelle, du 15 juin 2007. (12)
 2 Les dispositions des articles 67 à 73 du présent règlement ne sont applicables qu’à titre complémentaire.
 3 Les dispositions du titre X du code des obligations sont applicables à titre supplétif.
 
@@ -788,6 +788,7 @@ vigueur
 08.06.2011
 14.12.2011
 21.12.2011
+02.10.2013
 
 31.08.2010
 15.03.2011
@@ -795,6 +796,7 @@ vigueur
 16.06.2011
 17.12.2011
 29.12.2011
+09.10.2013
 
 a. ad 32/1f : le Jeûne genevois est fixé au jeudi qui suit le premier dimanche du mois de septembre (loi additionnelle à la loi du 28.12.1821 sur les jours de fête légale
 et les jours fériés du 10.05.1844)
@@ -832,3 +834,4 @@ n.t. : 23A (note), 23A/1, 23A/5, 23A/6
 22. a. : 12/4 (d. : 12/5 >> 12/4)
 23. n. : 14A
 24. n. : 52A
+25. n.t. : 54/3
