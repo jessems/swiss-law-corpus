@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 4 05.01"
 title: "Règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/174589/fr"
+version: "2013-10-09"
+source: "https://www.lexfind.ch/tolv/174590/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31343"
 format: "pdf"
 ---
@@ -1088,48 +1088,139 @@ La décision d’évacuer est de la compétence des organisateurs.
 Les expositions périodiques de grande importance peuvent faire l’objet de directives complémentaires aux présentes
 prescriptions.
 
-Directive No 7(9) Prévention et sécurité incendie
+Directive No 7(26) Prévention et sécurité incendie
 Accès
 7.1. Bases légales
-– loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers, du 25 janvier 1990, article
-10, lettres a et d;
-– règlement d’application de la loi sur la prévention des sinistres, l’organisation et l’intervention des sapeurs-pompiers,
-du 25 juillet 1990, articles 4, 5, 9, alinéa 1, et 47(25);(21)
-– règlement d’application de la loi sur les constructions et les installations diverses, du 27 février 1978, article 96;
-– norme de protection incendie et directives de l’Association des établissements cantonaux d’assurance incendie
-(AEAI).(7)
-
-7.2. Définition
-Hormis les villas, toute construction au sens de l’article 96 susmentionné doit être facilement accessible aux engins du
+– loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers, du 25 janvier 1990, article
+10, lettres a, d et e;
+– règlement d'application de la loi sur la prévention des sinistres, l'organisation et l'intervention des sapeurs-pompiers,
+du 25 juillet 1990, articles 4, 5, 9, alinéa 1, et 47;
+– règlement d'application de la loi sur les constructions et les installations diverses, du 27 février 1978, article 96;
+– norme de protection incendie et directives de l'Association des établissements cantonaux d'assurance incendie
+(AEAI).
+7.2. Champ d'application
+Hormis les villas, toute construction au sens de l'article 96 susmentionné doit être facilement accessible aux engins du
 service du feu.
-7.3. Appartements et locaux traversants ou non traversants
+7.3. Accessibilité aux appartements ou compartiments coupe-feu
 Des emplacements résistants doivent être aménagés de façon à permettre aux engins de sauvetage du service du feu
-d’atteindre, par les façades, chaque cellule de la construction.
-7.4. Voies d’accès
-Les chaussées et aires d’accès doivent être construites en matériau dur et supporter une charge de 18 tonnes. La largeur
-minimum est de 3 m et le dégagement en hauteur est de 4 m. L’axe de la chaussée « FEU » ne doit pas être distant de plus
-de 8 m de la façade. Une largeur supérieure à 3 m est recommandée; elle est portée à 3,50 m au minimum, à proximité des
-bâtiments. L’aire d’accès peut être réalisée en « pavés perforés »; dans ce cas, sa largeur est portée à 4 m au minimum et
-ses bordures sont clairement délimitées.
-Rayon de courbure intérieur minimum : 10,50 m pour une largeur de 4 m.
-Pente maximum: 10%.
-Lorsque la situation l’exige, il peut être demandé la création d’une voie de sortie et d’une plate-forme de manœuvre.
-Les chaussées sont signalées par des panneaux rectangulaires, fond rouge, texte « ACCÈS SECOURS INCENDIE » ou
-« ACCÈS FEU » en blanc.
-7.5. Stationnement
-Les chaussées qui n’ont pas d’autre destination que l’accès des engins du service du feu doivent être fermées par des
-potelets, chaînes ou autres dispositifs agréés par le service de la police du feu et pourvus d’une serrure ou d’un cadenas type
-« FEU » des Services industriels de Genève.(17) Leur destination doit être visiblement signalée.
-7.6. Bâtiments publics, établissements privés importants ou présentant des risques particuliers
+d'atteindre, par les façades, les zones définies, selon le type d'affectation des bâtiments :
+a) accès nécessaire à tous les compartiments coupe-feu, notamment, pour les immeubles d'habitation dès 4 niveaux
+ou dont la hauteur du garde-corps du dernier compartiment est supérieure à 8 m, hors bâtiments élevés;
+b) accès nécessaire à une façade, au minimum, notamment, pour :
+– immeubles d'habitations jusqu'à 3 niveaux,
+– bâtiments administratifs,
+– bâtiments artisanaux et industriels,
+– bâtiments commerciaux,
+– bâtiments avec locaux pouvant accueillir un grand nombre de personnes,
+– hôpitaux, EMS, homes, et assimilés,
+– établissements pénitentiaires,
+– hôtels, centres de vacances, et assimilés,
+– écoles,
+– institutions de la petite enfance.
+Pour les bâtiments élevés, seule une place de travail au sens du point 7.5. est nécessaire au pied du bâtiment.
+Le premier niveau correspond au niveau d'accès des engins du service du feu.
+7.4. Voies d'accès
+a) résistance : les chaussées et aires d'accès doivent être construites en matériau dur pouvant supporter une charge
+de 25 tonnes;
+b) forme :
+– la largeur minimale de la chaussée doit être de 3,50 m en ligne droite,
+– les rayons et largeurs de chaussées minimaux en virage doivent être les suivants :
+Rayon intérieur (r) égal ou supérieur à : Largeur minimum de la chaussée (e) :
+7m
+
+5m
+
+9m
+
+4,50 m
+
+13 m
+
+4m
+
+– la hauteur libre de passage doit être de 4,50 m,
+– un dévers de 5% maximum est possible;
+c) déclivité : la pente de la voie d'accès doit être de 15% au maximum;
+d) changement de pente :
+– rayon vertical convexe : min. 15 m,
+– rayon vertical concave : min. 40 m.
+Ces valeurs ne sont valables que dans un seul plan et ne tiennent pas compte des dévers;
+
+e) divers :
+– le passage d'un trottoir ou d'une bordure jusqu'à 12 cm de hauteur est admis, les angles vifs sont interdits,
+– la voie d'accès peut être réalisée en deux bandes de roulement de 1,25 m chacune au minimum et d'une bande
+de verdure centrale de maximum 1 m,
+– si la voie d'accès est réalisée en pavés perforés ou similaire, ses bordures seront clairement délimitées.
+7.5. Place de travail
+
+a) résistance : la résistance du sol de la zone de travail doit être de 8 kg/cm2 (pose des vérins);
+b) forme :
+– la largeur de la zone de travail doit être de 5 m au minimum,
+– la longueur de la zone de travail doit être de 12 m au minimum,
+– pour les bâtiments de grande longueur, plusieurs places de travail doivent être aménagées, elles doivent être
+distantes d'au maximum 20 m,
+– la distance entre l'axe de la place de travail et la façade doit être de :
+– 5 à 12 m pour un bâtiment dont la dernière dalle est < 9 m de hauteur,
+– 5 à 10 m pour un bâtiment dont la dernière dalle est < 22 m,
+– 5 à 8 m pour un bâtiment dont la dernière dalle est < 26 m.
+La dernière dalle correspond à la dernière dalle à atteindre pour le sauvetage.
+c) déclivité : la pente maximum doit être de 11%.
+
+7.6. Stationnement et signalisation
+Les chaussées réservées à l'accès des engins du service du feu doivent être fermées par des potelets ou des chaînes
+pourvus d'une serrure (ou d'un cadenas) type « FEU » des Services industriels de Genève ou d’une clé N° 8 « SCHINDLER »
+de 12 mm triangulaire. Leur destination doit être clairement signalée, par exemple à l'aide de panneaux rectangulaires rouges
+avec la mention « Accès secours » ou « Accès feu » inscrite en blanc dessus.
+7.7. Bâtiments publics, établissements privés importants ou présentant des risques particuliers
 L’accès et l’ouverture des portails doivent permettre une entrée aisée aux engins du service du feu.
 Les barrières de protection fixées sur les trottoirs doivent pouvoir être facilement retirées ou ouvertes au moyen d’une clé
-type « FEU » des Services industriels de Genève, ou d’une clé N° 8 « SCHINDLER » de 12 mm triangulaire, exclusivement.
-7.7. Risques spéciaux
+type « FEU » des Services industriels de Genève ou d’une clé N° 8 « SCHINDLER » de 12 mm triangulaire.
+7.8. Risques spéciaux
 Pour les entreprises et exploitations publiques ou privées présentant des risques spéciaux en matière d’incendie, les
-bâtiments dans lesquels les risques sont les plus grands doivent disposer d’aires de manoeuvre et être facilement accessibles
-aux véhicules du service du feu.
-7.8. Entretien
+bâtiments dans lesquels les risques sont les plus grands doivent disposer d’aires de manœuvre et être facilement accessibles
+aux engins du service du feu.
+7.9. Entretien
 Les chaussées et aires d’accès doivent être en tout temps maintenues dégagées et en bon état.
+La végétation ne doit pas gêner la manœuvre des engins de sauvetage du service du feu.
+7.10. Schémas de principe
+Accessibilité
+
+Légende
+
+a = min. 5 m de largeur (zone de travail)
+b = distance entre la façade et l'axe de la zone de travail :
+– min. 5 m à max. 12 m si h < 9 m
+– min. 5 m à max. 10 m si h < 22 m
+– min. 5 m à max. 8 m si h < 26 m
+c = min. 3,50 m pour les accès en ligne droite
+d = hauteur libre sous obstacle 4,50 m
+r = rayon intérieur de la chaussée
+e = largeur minimale de la chaussée en virage
+h = hauteur du sol à la dernière dalle à atteindre pour le sauvetage
+Déclivité
+
+Chemin d’accès : max. 15%
+En position de travail : max. 11%
+
+Bande de roulement
+
+Largeur d’une bande de roulement :
+min. 1,25 m
+Largeur de la bande de verdure :
+max. 1 m
+Dévers : max. 5%
+
+Changement de pente
+
+Rayon vertical convexe :
+min. 15 m
+Rayon vertical concave :
+min. 40 m
+
+Trottoir ou bordure
+
+Hauteur max. 12 cm
+Angles vifs interdits
 
 Date
 d'adoption
@@ -1342,3 +1433,9 @@ directives 3.4, 3.6, 3.10, 3.13, 3.14, 3.22, 3.23, 4.2, 4.3, 4.4, 4.8, 5.11, 6.1
 03.06.2013
 
 03.06.2013
+
+26. n.t. : directive N° 7
+
+02.10.2013
+
+09.10.2013
