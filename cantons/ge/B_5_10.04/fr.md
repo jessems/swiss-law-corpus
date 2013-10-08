@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 10.04"
 title: "Règlement fixant le statut des membres du corps enseignant primaire, secondaire et tertiaire ne relevant pas des hautes écoles"
 lang: "fr"
-version: "2012-01-25"
-source: "https://www.lexfind.ch/tolv/173801/fr"
+version: "2013-10-09"
+source: "https://www.lexfind.ch/tolv/173802/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31276"
 format: "pdf"
 ---
@@ -520,9 +520,9 @@ Art. 54 Absence pour cause de maladie ou d’accident
 1 En cas d’absence pour cause de maladie ou d’accident attestée par certificat médical, le traitement est remplacé par une indemnité pour incapacité de travail.
 2 Moyennant une prime payée par le fonctionnaire, ou un membre du personnel enseignant sous contrat de droit public, dès la 2 e année d’activité, l’Etat garantit la totalité du traitement
 à concurrence de 730 jours civils.(20)
-3 Lorsqu’une absence a dépassé 30 jours civils sur une période de 3 mois, le médecin-conseil de l’Etat peut prendre contact avec le médecin traitant du fonctionnaire et décide de
-toutes mesures pour respecter tant la mission du médecin traitant que l’intérêt de l’Etat. Le médecin-conseil remet à l’intéressé, au département et à son supérieur direct, une attestation
-d’aptitude, d’aptitude sous conditions ou d’inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation.
+3 Lorsqu’une absence a dépassé 45 jours ininterrompus pour des raisons médicales, la hiérarchie signale le cas au médecin-conseil de l’Etat. Ce dernier peut prendre contact avec le
+médecin traitant du membre du personnel et décide de toutes mesures pour respecter tant la mission du médecin traitant que l’intérêt de l’Etat. Le médecin-conseil de l’Etat établit une
+attestation d’aptitude, d’aptitude sous conditions ou d’inaptitude à occuper la fonction. Il précise les contre-indications qui justifient son attestation. (31)
 4 L’indemnité pour incapacité de travail peut être réduite ou supprimée en cas d’abus ou lorsque l’accident ou la maladie sont dus à une faute grave du fonctionnaire.
 5 La durée des prestations prévues à l’alinéa 2 ne peut dépasser 730 jours civils au total sur une période de 1095 jours civils.
 6 L’Etat récupère les prestations que le fonctionnaire, ou la personne engagée à l’année, reçoit des assurances sociales cantonales ou fédérales ainsi que les prestations d’une
@@ -1455,3 +1455,5 @@ n.t. : 67, titre VII, 113, 114, 152, 159 (note), 159/3
 21.12.2011 29.12.2011
 30. n.t. : 57/2, 57/5, 75A, 78/2, 82/1, 92A/2, 95/2, 110/2, 122/2, 124/2, 137/2, 138/2
 18.01.2012 25.01.2012
+31. n.t. : 54/3
+02.10.2013 09.10.2013
