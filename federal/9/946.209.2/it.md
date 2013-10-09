@@ -4,15 +4,15 @@ sr: "946.209.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/154"
 title: "Ordinanza del 19 marzo 2002 che istituisce provvedimenti nei confronti dello Zimbabwe"
 lang: "it"
-version: "2013-04-19"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20130419/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20130419-it-pdf-a.pdf"
+version: "2013-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/154/20131010/it/pdf-a/fedlex-data-admin-ch-eli-cc-2002-154-20131010-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.209.2
 Ordinanza
 che istituisce provvedimenti nei confronti dello Zimbabwe
-del 19 marzo 2002 (Stato 19 aprile 2013)
+del 19 marzo 2002 (Stato 10 ottobre 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge federale del 22 marzo 20021 sull’applicazione
@@ -365,7 +365,8 @@ sanzioni finanziarie
 
 15
 
-Non pubblicato nella RU (vedi RU 2013 255, 757 e 1219). È possibile ordinare il contenuto dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
+Non pubblicato nella RU (vedi RU 2013 255 757 1219 e 3283). È possibile ordinare il
+contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
 oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
 economica esterna > Sanzioni / Embarghi.
 
