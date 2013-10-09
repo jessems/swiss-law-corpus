@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convenzione doganale del 14 novembre 1975 concernente il trasporto internazionale di merci con libretti TIR (Convenzione TIR) (con allegati)"
 lang: "it"
-version: "2013-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20130215/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20130215-it-pdf-a.pdf"
+version: "2013-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20131010/it/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20131010-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 27 settembre 19772
 Istrumento di ratificazione depositato dalla Svizzera il 3 febbraio 1978
 Entrata in vigore per la Svizzera il 3 agosto 1978
 
-(Stato 15 febbraio 2013)
+(Stato 10 ottobre 2013)
 
 Le Parti Contraenti,
 desiderose di facilitare i trasporti internazionali di merci con veicoli stradali;
@@ -236,29 +236,26 @@ nella prima parte dell’Allegato 9.
 essa prestata copre anche gli obblighi risultanti, in tale Paese, da trasporti di merci
 effettuati sulla scorta di libretti TIR rilasciati da associazioni estere affiliate alla
 medesima organizzazione internazionale cui è affiliata l’associazione garante.
-2bis.24 Un’organizzazione internazionale di cui nel paragrafo 2 è autorizzata dal
-Comitato di gestione ad assumere la responsabilità dell’organizzazione e del funzionamento efficaci di un sistema internazionale di garanzia nella misura in cui accetti
-siffatta responsabilità.
+2bis.24 Un’organizzazione internazionale è autorizzata dal Comitato di gestione ad
+assumere la responsabilità dell’organizzazione e del funzionamento efficaci di un
+sistema internazionale di garanzia. L’autorizzazione è concessa fintanto che l’organizzazione adempie le condizioni e i requisiti di cui alla terza parte dell’allegato 9. Il
+Comitato di gestione può revocare l’autorizzazione qualora vengano meno tali
+condizioni e requisiti.
 3.25 Un’associazione rilascia i libretti TIR unicamente a persone alle quali le autorità competenti delle Parti contraenti sul cui territorio dette persone risiedono o sono
 domiciliate non abbiano rifiutato l’accesso al regime TIR.
 4.26 Le persone che adempiono le condizioni e le prescrizioni minime convenute
 nella seconda parte dell’Allegato 9 alla presente Convenzione possono essere autorizzate ad accedere al regime TIR. Senza pregiudicare le disposizioni dell’articolo 38, l’autorizzazione è revocata qualora non fosse più garantito il rispetto di
 questi criteri.
-5.27 L’accesso al regime TIR è accordato in virtù delle procedure definite nella
-seconda parte dell’allegato 9 alla presente Convenzione.
 
 23
 24
 25
 26
-27
 
 Nuovo testo giusta la mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998
 in vigore dal 17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
-Introdotto dalla mod. approvata dal CF l’8 mar. 2002, in vigore dal 12 mag. 2002
-(RU 2003 915).
-Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998 in vigore dal
-17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
+Introdotto dalla mod. approvata dal CF l’8 mar. 2002 (RU 2003 915). Nuovo testo giusta
+la mod. approvata dal CF il 26 giu. 2013 ed in vigore dal 10 ott. 2013 (RU 2013 2787).
 Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998 in vigore dal
 17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
 Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998 in vigore dal
@@ -270,6 +267,8 @@ Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998 in v
 
 Ordinamento generale
 
+5.27 L’accesso al regime TIR è accordato in virtù delle procedure definite nella
+seconda parte dell’allegato 9 alla presente Convenzione.
 Art. 7
 I moduli di libretti TIR, inviati alle associazioni garanti da associazioni estere con le
 quali sono in relazione o da organizzazioni internazionali, saranno ammessi in esenzione da tributi d’entrata o d’uscita e non saranno assoggettati nè a divieti, nè a
@@ -296,27 +295,27 @@ paragrafi 1 e 2, all’atto dell’accettazione del libretto TIR da parte dell�
 TIR, ma anche delle merci che, pur non essendo menzionate nel libretto TIR, si
 trovassero nella parte piombata di un veicolo stradale o in un contenitore piombato;
 essa non è invece tenuta a rispondere di altre merci.
-6. Per la determinazione dei tributi menzionati ai paragrafi 1 e 2 fanno stato, fino a
-prova contraria, le indicazioni contenute nel libretto TIR.
-7.30 ...
 
+27
 28
 29
-30
 
 6
 
+Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998 in vigore dal
+17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
 Nuovo testo giusta la mod. approvata dal CF l’8 giu. 2012, in vigore dal 13 set. 2012
 (RU 2012 4503).
 Nuovo testo della frase giusta la mod. approvata dal CF l’8 mar. 2002, in vigore dal 12
 mag. 2002 (RU 2003 915).
-Abrogato dalla mod. approvata dal CF l’8 giu. 2012, con effetto dal 13 set. 2012
-(RU 2012 4503).
 
 Conv. TIR 1975
 
 0.631.252.512
 
+6. Per la determinazione dei tributi menzionati ai paragrafi 1 e 2 fanno stato, fino a
+prova contraria, le indicazioni contenute nel libretto TIR.
+7.30 ...
 Art. 9
 1. L’associazione garante fissa la durata di validità del libretto TIR, specificando
 l’ultimo giorno di validità dopo il quale il libretto non può più essere presentato, per
@@ -348,25 +347,19 @@ TIR sia stata falsificata oppure ottenuta abusivamente o fraudolentemente.
 2.34 Qualora il pagamento degli importi di cui all’articolo 8, paragrafi 1 e 2, diventi
 esigibile, le autorità competenti, per quanto possibile, ne faranno richiesta alle
 persone tenute al pagamento prima di rivolgersi all’associazione garante.
-3.35 La richiesta di pagamento delle somme di cui all’articolo 8, paragrafi 1 e 2, è
-inviata all’associazione garante al più presto dopo tre mesi, e al più tardi dopo due
-anni, a decorrere dal giorno in cui si è notificato all’associazione che l’operazione
+30
 31
 32
 33
-34
-35
 
+Abrogato dalla mod. approvata dal CF l’8 giu. 2012, con effetto dal 13 set. 2012
+(RU 2012 4503).
 Nuovo testo giusta la mod. approvata dal CF l’8 mar. 2002, in vigore dal
 12 mag. 2002 (RU 2003 915).
 Nuova espr. giusta la mod. approvata dal CF l’8 giu. 2012, in vigore dal 13 set. 2012
 (RU 2012 4503).
 Nuovo testo giusta la mod. approvata dal CF l’8 giu. 2012, in vigore dal 13 set. 2012
 (RU 2012 4503).
-Introdotto dalla mod. approvata dal CF l’8 giu. 2012, in vigore dal 13 set. 2012
-(RU 2012 4503).
-Originario par. 2. Nuovo testo giusta la mod. approvata dal CF l’8 giu. 2012, in vigore dal
-13 set. 2012 (RU 2012 4503).
 
 7
 
@@ -374,6 +367,9 @@ Originario par. 2. Nuovo testo giusta la mod. approvata dal CF l’8 giu. 2012, 
 
 Ordinamento generale
 
+3.35 La richiesta di pagamento delle somme di cui all’articolo 8, paragrafi 1 e 2, è
+inviata all’associazione garante al più presto dopo tre mesi, e al più tardi dopo due
+anni, a decorrere dal giorno in cui si è notificato all’associazione che l’operazione
 TIR non è stata appurata oppure che l’attestazione della fine dell’operazione TIR è
 stata falsificata oppure ottenuta abusivamente o fraudolentemente. Tuttavia, nei casi
 di operazioni TIR che, durante il succitato termine di due anni, sono soggette a
@@ -401,26 +397,29 @@ Art. 13
 contenitori sono costruiti secondo le norme fissate nell’Allegato 7, Parte I, e se sono
 stati ammessi conformemente alla procedura stabilita nella Parte II di detto Allegato.
 2. Sono reputati conformi alle disposizioni del paragrafo 1 che precede i contenitori
-ammessi al trasporto di merci sotto chiusura doganale in applicazione della Convenzione doganale concernente le casse mobili, del 1956, dei successivi accordi stipulati
-in tale ambito sotto l’egida delle Nazioni Unite, della Convenzione doganale concernente i contenitori, 197238, o di qualsiasi altro trattato internazionale che sostituisse o modificasse detta Convenzione; i succitati contenitori devono essere
-ammessi al trasporto nel regime TIR senza nuova ammissione.
-
+ammessi al trasporto di merci sotto chiusura doganale in applicazione della Conven34
+35
 36
 37
-38
 
 8
 
+Introdotto dalla mod. approvata dal CF l’8 giu. 2012, in vigore dal 13 set. 2012
+(RU 2012 4503).
+Originario par. 2. Nuovo testo giusta la mod. approvata dal CF l’8 giu. 2012, in vigore dal
+13 set. 2012 (RU 2012 4503).
 Originario par. 3. Nuovo testo giusta la mod. approvata dal CF l’8 giu. 2012, in vigore dal
 13 set. 2012 (RU 2012 4503).
 Introdotto dalla mod. approvata dal CF l’8 giu. 2012, in vigore dal 13 set. 2012
 (RU 2012 4503).
-RS 0.631.250.112
 
 Conv. TIR 1975
 
 0.631.252.512
 
+zione doganale concernente le casse mobili, del 1956, dei successivi accordi stipulati
+in tale ambito sotto l’egida delle Nazioni Unite, della Convenzione doganale concernente i contenitori, 197238, o di qualsiasi altro trattato internazionale che sostituisse o modificasse detta Convenzione; i succitati contenitori devono essere
+ammessi al trasporto nel regime TIR senza nuova ammissione.
 Art. 14
 1. Ciascuna Parte contraente si riserva il diritto di rifiutare il riconoscimento della
 validità dell’ammissione dei veicoli stradali o dei contenitori che non soddisfano alle
@@ -446,12 +445,10 @@ devono essere apposte in modo che siano ben visibili; esse devono essere amovibi
 Devono essere amovibili o fissate o concepite in modo da poter essere rigirate,
 ricoperte o piegate o da poter comunque indicare che non è in corso un’operazione
 di trasporto TIR.
-Art. 17
-1. Dev’essere allestito un libretto TIR separatamente per ogni veicolo stradale e
-ogni contenitore. È tuttavia possibile rilasciare un solo libretto TIR per un autotreno,
-risp. per parecchi contenitori caricati su un solo veicolo stradale o su un autotreno.
-In tal caso il manifesto delle merci del libretto TIR deve menzionare separatamente
-il contenuto di ogni veicolo facente parte di un autotreno o di ogni contenitore.
+
+38
+
+RS 0.631.250.112
 
 9
 
@@ -459,6 +456,12 @@ il contenuto di ogni veicolo facente parte di un autotreno o di ogni contenitore
 
 Ordinamento generale
 
+Art. 17
+1. Dev’essere allestito un libretto TIR separatamente per ogni veicolo stradale e
+ogni contenitore. È tuttavia possibile rilasciare un solo libretto TIR per un autotreno,
+risp. per parecchi contenitori caricati su un solo veicolo stradale o su un autotreno.
+In tal caso il manifesto delle merci del libretto TIR deve menzionare separatamente
+il contenuto di ogni veicolo facente parte di un autotreno o di ogni contenitore.
 2. Il libretto TIR è valevole soltanto per un viaggio. Esso deve contenere almeno i
 tagliandi staccabili necessari per il trasporto TIR in questione.39
 Art. 1840
@@ -481,10 +484,6 @@ Art. 22
 1. Sempreché siano intatte, gli uffici doganali di passaggio di ogni Parte contraente
 accetteranno, di regola, le chiusure doganali apposte dalle autorità doganali delle
 altre Parti contraenti, a meno che essi procedano ad una visita delle merci giusta
-l’articolo 5 paragrafo 2. Se necessario agli effetti del controllo, essi possono tuttavia
-apporre, di sopraggiunta, le proprie chiusure doganali.
-2. Le chiusure doganali così accettate da una Parte contraente fruiscono, sul suo territorio, della medesima protezione giuridica prevista per le chiusure doganali nazionali.
-
 39
 40
 
@@ -499,6 +498,9 @@ Conv. TIR 1975
 
 0.631.252.512
 
+l’articolo 5 paragrafo 2. Se necessario agli effetti del controllo, essi possono tuttavia
+apporre, di sopraggiunta, le proprie chiusure doganali.
+2. Le chiusure doganali così accettate da una Parte contraente fruiscono, sul suo territorio, della medesima protezione giuridica prevista per le chiusure doganali nazionali.
 Art. 23
 Solo in casi straordinari le autorità doganali possono
 –
@@ -529,10 +531,7 @@ accetteranno il libretto TIR, per la ripresa del trasporto TIR, sempreché le ch
 doganali e/o i segni di riconoscimento siano rimasti intatti. Se le chiusure doganali
 non sono più intatte, le autorità doganali possono accettare il libretto TIR per la
 ripresa del trasporto TIR conformemente alle disposizioni dell’articolo 25.41
-2. Ciò vale anche per la parte del tragitto durante la quale il libretto TIR non è utilizzato dal titolare del libretto, sul territorio di una Parte contraente, perché può usufruire di procedure doganali di transito più semplici o quando per il transito non è
-richiesta una procedura doganale.
-3. In tali casi gli uffici doganali presso i quali il trasporto TIR è interrotto o ripreso
-saranno reputati uffici di passaggio in uscita, rispettivamente in entrata.
+2. Ciò vale anche per la parte del tragitto durante la quale il libretto TIR non è utilizzato dal titolare del libretto, sul territorio di una Parte contraente, perché può usu-
 
 41
 
@@ -545,6 +544,10 @@ Per. introdotto dalla mod. approvata dal CF il 26 mag. 2004 ed in vigore dal
 
 Ordinamento generale
 
+fruire di procedure doganali di transito più semplici o quando per il transito non è
+richiesta una procedura doganale.
+3. In tali casi gli uffici doganali presso i quali il trasporto TIR è interrotto o ripreso
+saranno reputati uffici di passaggio in uscita, rispettivamente in entrata.
 Art. 27
 Verso riserva delle disposizioni della presente Convenzione, segnatamente dell’articolo 18, l’ufficio doganale di destinazione inizialmente designato può essere sostituito con un altro ufficio doganale di destinazione.
 Art. 2842
@@ -567,9 +570,6 @@ dell’ufficio doganale di partenza reputano che sulla scorta della descrizione 
 dato il caso, gli accessori trasportati contemporaneamente, o se le merci possono
 essere provviste di chiusure doganali e/o segni di riconoscimento, in modo da
 impedire che siano sostituite o sottratte senza lasciare tracce visibili.
-Art. 30
-Sempreché le prescrizioni particolari della presente sezione non prevedano delle
-deroghe, tutte le disposizioni della presente Convenzione sono applicabili al trasporto di merci ponderose o voluminose nel regime TIR.
 
 42
 43
@@ -585,6 +585,9 @@ Conv. TIR 1975
 
 0.631.252.512
 
+Art. 30
+Sempreché le prescrizioni particolari della presente sezione non prevedano delle
+deroghe, tutte le disposizioni della presente Convenzione sono applicabili al trasporto di merci ponderose o voluminose nel regime TIR.
 Art. 31
 L’associazione garante risponde non solo delle merci menzionate nel libretto TIR,
 ma anche delle merci che, pur non essendo annotate nel libretto, si trovassero sulla
@@ -612,18 +615,17 @@ libretto TIR utilizzati nel loro Paese, nelle rispettive matrici e nei rimanenti
 del libretto TIR, le nuove chiusure doganali e/o i nuovi segni di riconoscimento
 apposti.
 
-Capo IV
-Irregolarità
-Art. 36
-Qualsiasi infrazione alle disposizioni della presente Convenzione esporrà il contravventore, nel Paese in cui l’infrazione è stata commessa, alle sanzioni previste dalla
-legislazione di detto Paese.
-
 13
 
 0.631.252.512
 
 Ordinamento generale
 
+Capo IV
+Irregolarità
+Art. 36
+Qualsiasi infrazione alle disposizioni della presente Convenzione esporrà il contravventore, nel Paese in cui l’infrazione è stata commessa, alle sanzioni previste dalla
+legislazione di detto Paese.
 Art. 37
 Allorché non è possibile stabilire dove un’irregolarità è stata commessa, la stessa
 sarà reputata commessa nel territorio della Parte contraente in cui è stata accertata.
@@ -648,13 +650,6 @@ della stesura del suddetto manifesto.
 Art. 40
 Le amministrazioni doganali dei Paesi di partenza e di destinazione non imputeranno
 al titolare del libretto TIR le divergenze eventualmente accertate nei loro Paesi,
-allorché le stesse concernono procedure doganali svoltesi prima, rispettivamente
-dopo un trasporto TIR, cui il titolare del libretto TIR non ha partecipato.
-Art. 41
-Allorché è accertato, a soddisfazione delle autorità doganali, che le merci menzionate nel manifesto di un libretto TIR sono state distrutte o sono irrimediabilmente
-perse a cagione di un incidente o per forza maggiore, oppure che esse mancano per
-cause connesse alla loro natura, sarà accordata l’esenzione dal pagamento dei dazi e
-di altri tributi normalmente esigibili.
 
 44
 
@@ -667,6 +662,13 @@ Conv. TIR 1975
 
 0.631.252.512
 
+allorché le stesse concernono procedure doganali svoltesi prima, rispettivamente
+dopo un trasporto TIR, cui il titolare del libretto TIR non ha partecipato.
+Art. 41
+Allorché è accertato, a soddisfazione delle autorità doganali, che le merci menzionate nel manifesto di un libretto TIR sono state distrutte o sono irrimediabilmente
+perse a cagione di un incidente o per forza maggiore, oppure che esse mancano per
+cause connesse alla loro natura, sarà accordata l’esenzione dal pagamento dei dazi e
+di altri tributi normalmente esigibili.
 Art. 42
 Verso domanda motivata di una Parte contraente, le autorità competenti delle Parti
 contraenti interessate ad un trasporto TIR comunicheranno alla stessa tutte le informazioni disponibili, necessarie per l’applicazione degli articoli 39, 40 e 41 che
@@ -682,16 +684,6 @@ Art. 42b46
 impegni conformemente al paragrafo 1 lettera f) iii) della parte prima dell’Allegato 9.
 2. L’Allegato 10 stabilisce quali informazioni devono essere fornite in casi particolari.
 
-Capo V
-Note esplicative
-Art. 43
-Le note esplicate degli Allegati 6 e 7 (Parte III) contengono l’interpretazione di certe
-disposizioni della presente Convenzione e dei suoi Allegati. Esse menzionano parimenti certe pratiche raccomandate.
-
-Capo VI
-Disposizioni diverse
-Art. 44
-Ciascuna Parte contraente accorderà alle associazioni garanti interessate delle facilitazioni per il trasferimento delle valute necessarie al pagamento:
 45
 46
 
@@ -706,6 +698,16 @@ Introdotto dalla mod. approvata dal CF il 3 mag. 2006, in vigore dal 12 ago. 200
 
 Ordinamento generale
 
+Capo V
+Note esplicative
+Art. 43
+Le note esplicate degli Allegati 6 e 7 (Parte III) contengono l’interpretazione di certe
+disposizioni della presente Convenzione e dei suoi Allegati. Esse menzionano parimenti certe pratiche raccomandate.
+
+Capo VI
+Disposizioni diverse
+Art. 44
+Ciascuna Parte contraente accorderà alle associazioni garanti interessate delle facilitazioni per il trasferimento delle valute necessarie al pagamento:
 a)
 
 delle somme richieste dalle autorità delle Parti contraenti in base alle disposizioni dell’articolo 8 della presente Convenzione; e
@@ -732,6 +734,13 @@ polizia veterinaria o fitopatologica, né la riscossione di somme esigibili in v
 tali ordinamenti.
 2. Le disposizioni della presente Convenzione non impediscono l’applicazione di
 altre prescrizioni nazionali o internazionali disciplinanti i trasporti.
+
+16
+
+0.631.252.512
+
+Conv. TIR 1975
+
 Art. 48
 Le disposizioni della presente Convenzione non pregiudicano il diritto delle Parti
 contraenti, formanti un’unione doganale o economica, di emanare particolari norme
@@ -742,13 +751,6 @@ La presente Convenzione non impedisce l’applicazione di agevolezze più ampie 
 le Parti contraenti accordano o intendessero accordare, sia mediante disposizioni
 unilaterali, sia in virtù di accordi bilaterali o multilaterali, a condizione che tali agevolezze non intralcino l’applicazione delle disposizioni della presente Convenzione,
 segnatamente lo svolgimento delle operazioni TIR.
-
-16
-
-0.631.252.512
-
-Conv. TIR 1975
-
 Art. 50
 Le Parti contraenti si comunicheranno vicendevolmente, verso domanda, le informazioni necessarie all’applicazione delle disposizioni della presente Convenzione,
 segnatamente quelle concernenti l’ammissione dei veicoli stradali o dei contenitori,
@@ -782,6 +784,13 @@ depositando uno strumento d’adesione.
 
 2. La presente Convenzione sarà aperta dal 1° gennaio 1976 al 31 dicembre 1976,
 incluso, presso l’Ufficio delle Nazioni Unite a Ginevra, per la firma da parte degli
+
+17
+
+0.631.252.512
+
+Ordinamento generale
+
 Stati menzionati nel paragrafo 1 del presente articolo. Dopo detta data, essa sarà
 aperta alla loro adesione.
 3. Le unioni doganali o economiche possono parimenti, giusta le disposizioni dei
@@ -794,13 +803,6 @@ Entrata in vigore
 
 1. La presente Convenzione entrerà in vigore nove mesi dopo la data alla quale cinque degli Stati membri menzionati al paragrafo 1 dell’articolo 52 l’avranno firmata
 senza riserva di ratificazione, d’accettazione o d’approvazione, oppure avranno
-
-17
-
-0.631.252.512
-
-Ordinamento generale
-
 depositato il loro strumento di ratificazione, d’accettazione, d’approvazione o d’adesione.
 2. Dopo che cinque degli Stati membri menzionati al paragrafo 1 dell’articolo 52
 l’avranno firmata senza riserva di ratificazione, d’accettazione o d’approvazione,
@@ -822,6 +824,13 @@ Disdetta
 data alla quale ha effetto la disdetta non sarà infirmata dalla disdetta e la garanzia
 prestata dalle associazioni garanti conserverà la sua validità a tenore delle condizioni
 della presente Convenzione.
+
+18
+
+0.631.252.512
+
+Conv. TIR 1975
+
 Art. 55
 
 Abrogazione
@@ -839,17 +848,7 @@ Convenzione TIR (1959)47.
 2. I certificati di nullaosta rilasciati per i veicoli stradali e i contenitori secondo le
 condizioni della Convenzione TIR (1959) saranno accettati dalle Parti contraenti alla
 presente Convenzione, per il trasporto di merci sotto chiusura doganale, nell’ambito
-del loro periodo di validità o verso riserva di rinnovo, sempreché tali veicoli e con47
-
-18
-
-RS 0.631.252.511
-
-0.631.252.512
-
-Conv. TIR 1975
-
-tenitori adempiano ancora le condizioni che avevano inizialmente giustificato la loro
+del loro periodo di validità o verso riserva di rinnovo, sempreché tali veicoli e contenitori adempiano ancora le condizioni che avevano inizialmente giustificato la loro
 ammissione.
 Art. 57
 
@@ -874,7 +873,17 @@ paragrafo 2 avrà forza obbligatoria per le Parti contendenti.
 6. Qualsiasi controversia che potrebbe sorgere tra le Parti contendenti riguardo
 all’interpretazione e all’esecuzione della sentenza arbitrale potrà essere portata, da
 una delle Parti, davanti al tribunale arbitrale che ha emanato la sentenza, per il giudizio da parte di quest’ultimo.
+
+47
+
+RS 0.631.252.511
+
+19
+
+0.631.252.512
 Art. 58
+
+Ordinamento generale
 
 Riserve
 
@@ -886,13 +895,7 @@ del presente articolo, potrà ritirarla in qualsiasi momento mediante notificazi
 Segretario generale dell’Organizzazione delle Nazioni Unite.
 3. Tranne le riserve previste al paragrafo 1 del presente articolo, nessuna riserva è
 ammessa alla presente Convenzione.
-
-19
-
-0.631.252.512
 Art. 58a48
-
-Ordinamento generale
 
 Comitato di gestione
 
@@ -920,13 +923,6 @@ Parti contraenti, per l’accettazione.
 comunicato in applicazione delle disposizioni del paragrafo che precede, entrerà in
 vigore per tutte le Parti contraenti tre mesi dopo la scadenza d’un periodo di dodici
 mesi, a contare dalla data alla quale è stato comunicato, sempreché durante tale
-periodo nessuna obiezione all’emendamento proposto sia stata notificata al
-Segretario generale dell’Organizzazione delle Nazioni Unite da uno Stato che è
-Parte contraente.
-4. Se un’obiezione all’emendamento proposto è stata notificata conformemente alle
-disposizioni del paragrafo 3 del presente articolo, l’emendamento sarà reputato non
-accettato e non avrà alcun effetto.
-
 48
 49
 50
@@ -944,6 +940,12 @@ dal 17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
 
 Conv. TIR 1975
 
+periodo nessuna obiezione all’emendamento proposto sia stata notificata al
+Segretario generale dell’Organizzazione delle Nazioni Unite da uno Stato che è
+Parte contraente.
+4. Se un’obiezione all’emendamento proposto è stata notificata conformemente alle
+disposizioni del paragrafo 3 del presente articolo, l’emendamento sarà reputato non
+accettato e non avrà alcun effetto.
 Art. 60
 
 Procedura speciale d’emendamento degli Allegati 1, 2, 3, 4, 5, 6, 7,
@@ -976,12 +978,7 @@ Segretariato generale dell’Organizzazione delle Nazioni Unite, chiedere la con
 tutti gli Stati menzionati al paragrafo 1 dell’articolo 52, sarà indetta dal Segretario
 generale dell’Organizzazione delle Nazioni Unite allorché entro un termine di sei
 mesi, a decorrere dalla data in cui il Segretario generale dell’Organizzazione delle
-Nazioni Unite avrà trasmesso la notificazione almeno un quarto degli Stati che sono
-Parti contraenti gli avranno comunicato che acconsentono alla domanda.
-3. Una conferenza di revisione, alla quale saranno invitate tutte le Parti contraenti e
-tutti gli Stati menzionati al paragrafo 1 dell’articolo 52, sarà parimenti indetta dal
-Segretario generale dell’Organizzazione delle Nazioni Unite tosto che avrà ricevuto
-una corrispondente richiesta da parte del Comitato di gestione. Il Comitato di gestione deciderà alla maggioranza dei suoi membri presenti e votanti se dev’essere presentata una tale richiesta.
+
 51
 52
 53
@@ -999,6 +996,12 @@ dal 17 feb. 1999 (RU 2003 664 663; FF 1998 3293).
 
 Ordinamento generale
 
+Nazioni Unite avrà trasmesso la notificazione almeno un quarto degli Stati che sono
+Parti contraenti gli avranno comunicato che acconsentono alla domanda.
+3. Una conferenza di revisione, alla quale saranno invitate tutte le Parti contraenti e
+tutti gli Stati menzionati al paragrafo 1 dell’articolo 52, sarà parimenti indetta dal
+Segretario generale dell’Organizzazione delle Nazioni Unite tosto che avrà ricevuto
+una corrispondente richiesta da parte del Comitato di gestione. Il Comitato di gestione deciderà alla maggioranza dei suoi membri presenti e votanti se dev’essere presentata una tale richiesta.
 4. Se una conferenza è indetta in applicazione delle disposizioni del paragrafo 1 o 3
 del presente articolo, il Segretario generale dell’Organizzazione delle Nazioni Unite
 ne informerà tutte le Parti contraenti, invitandole a sottoporre, entro un termine di tre
@@ -1040,17 +1043,25 @@ Dopo il 31 dicembre 1976 l’originale della presente Convenzione sarà deposita
 presso il Segretario generale dell’Organizzazione delle Nazioni Unite, il quale ne
 trasmetterà copie autenticate a ciascuna delle Parti contraenti e a ciascuno degli Stati
 menzionati al paragrafo 1 dell’articolo 52 che non sono Parti contraenti.
-In fede di che, i sottoscritti, a ciò debitamente autorizzati, hanno firmato la presente
-Convenzione.
-Fatto a Ginevra, il quattordici novembre millenovecentosettantacinque in un solo
-esemplare, in francese, inglese e russo, testi che fanno ugualmente fede.
-(Seguono le firme)
 
 22
 
 Conv. TIR 1975
 
 0.631.252.512
+
+In fede di che, i sottoscritti, a ciò debitamente autorizzati, hanno firmato la presente
+Convenzione.
+Fatto a Ginevra, il quattordici novembre millenovecentosettantacinque in un solo
+esemplare, in francese, inglese e russo, testi che fanno ugualmente fede.
+(Seguono le firme)
+
+23
+
+0.631.252.512
+
+Ordinamento generale
+
 Allegato 1 54
 
 Modello del libretto TIR 55
@@ -1078,6 +1089,8 @@ concernenti le categorie di tabacco e di alcool garantite.
 
 55
 
+24
+
 Nuovo testo giusta la mod. approvata dal CF il 16 giu. 1986 (RU 1986 1395). Aggiornato
 giusta le modifiche approvate dal CF il 20 giu. 1988 (RU 1988 1304),
 il 29 giu. 1994 (RU 1994 1921), il 12 mag. 1995 (RU 1997 881), l’8 mar. 2002
@@ -1086,11 +1099,9 @@ Il modello non è pubblicato nella RS, per lo stato attuale vedi le modifiche qu
 essere ottenuto presso la Direzione generale delle dogane, Sezione Franchigia doganale e
 transiti, 3003 Berna.
 
-23
-
 0.631.252.512
 
-Ordinamento generale
+Conv. TIR 1975
 
 Allegato 256
 
@@ -1129,8 +1140,6 @@ Struttura del compartimento riservato al carico
 
 56
 
-24
-
 a)
 
 gli elementi costitutivi del compartimento riservato al carico (pareti, pavimenti, porte, tetto, montanti, telai, traverse, ecc.) devono essere commessi
@@ -1155,11 +1164,12 @@ giu. 1986 (RU 1986 1395), il 23 mag. 1990 (RU 1990 1160), il 1° lug. 1992 (RU 1
 1408), il 29 giu. 1994 (RU 1994 1921), il 2 mag. 2001 (RU 2002 2646) ed il 14 set. 2005
 (RU 2006 2045).
 
+25
+
 0.631.252.512
-
-Conv. TIR 1975
-
 c)
+
+Ordinamento generale
 
 le aperture di aerazione e di scolo vanno provviste di un dispositivo che
 impedisca l’accesso all’interno del compartimento riservato al carico. Tale
@@ -1204,11 +1214,11 @@ tracce visibili.
 15 mm. Le cuciture vanno eseguite conformemente all’illustrazione n. 1 allegata alle
 presenti prescrizioni; tuttavia, se certe parti del copertone non possono essere commesse in tal modo (ad es. trattandosi di raddoppiature e di angoli rinforzati), basterà
 ripiegare l’orlo della parte superiore ed eseguire le cuciture secondo le illustrazioni
-25
+26
+
+Conv. TIR 1975
 
 0.631.252.512
-
-Ordinamento generale
 
 n. 2 o 2a) allegate alle presenti prescrizioni. Una delle due cuciture dev’essere visibile solo dall’interno ed eseguita con filo di colore nettamente diverso da quello
 dell’altra cucitura e dal colore del copertone. Tutte le cuciture saranno eseguite a
@@ -1243,8 +1253,6 @@ almeno 250 mm misurata dal centro degli anelli di fissazione, tranne nei casi
 in cui il veicolo sia già costruito in modo da impedire qualsiasi accesso al
 compartimento riservato al carico.
 
-26
-
 b)
 
 Se l’orlo di un copertone dev’essere fissato durevolmente al veicolo, la commettitura sarà eseguita senza lasciare interstizi e impiegando dispositivi
@@ -1255,10 +1263,11 @@ c)
 Se è utilizzato un dispositivo di chiusura a catenaccio, allo stato chiuso esso
 dovrà unire saldamente il copertone all’esterno del compartimento riservato
 al carico (vedi a titolo d’esempio l’illustrazione n. 6).
-
-Conv. TIR 1975
+27
 
 0.631.252.512
+
+Ordinamento generale
 
 7. Il copertone sarà sorretto da un’adeguata sovrastruttura (montanti, pareti, archi,
 panconcelli, ecc.).
@@ -1305,17 +1314,18 @@ alle presenti prescrizioni).»
 superfici devono essere congiunte. Si potrà far uso dei seguenti sistemi:
 a)
 
+28
+
 I due orli del copertone devono essere sufficientemente sovrapposti. La loro
 chiusura sarà inoltre assicurata mediante:
 i) una raddoppiatura cucita o saldata conformemente ai paragrafi 3 e 4 del
 presente articolo;
 ii) anelli e occhielli rispondenti alle condizioni del paragrafo 8 del presente
 articolo; gli anelli devono essere di metallo; e
-27
 
 0.631.252.512
 
-Ordinamento generale
+Conv. TIR 1975
 
 iii) una cinghia , costituita da materiale idoneo, d’un sol pezzo e inestensibile, d’una larghezza di almeno 20 mm e d’uno spessore di almeno
 3 mm, la quale sarà introdotta negli anelli in modo da riunire entrambi
@@ -1344,9 +1354,6 @@ Veicoli provvisti di copertoni scorrevoli
 2. Copertoni scorrevoli, pavimenti, porte e altri componenti del compartimento di
 carico devono adempiere sia i requisiti prescritti dall’articolo 3 paragrafi 6, 8, 9 e 11
 sia quelli prescritti nelle lettere a)-f) di seguito:
-
-28
-
 a)
 
 copertoni scorrevoli, pavimento, porte e altri componenti del compartimento
@@ -1368,12 +1375,16 @@ commesse in maniera tale da impedire che le porte sottoposte a chiusura
 doganale e le altre parti mobili possano venire aperte o chiuse dall’esterno
 senza lasciare tracce visibili. La guida dei copertoni scorrevoli e tutte le altre
 parti mobili devono essere commesse in maniera tale da impedire l’accesso
-
-Conv. TIR 1975
+29
 
 0.631.252.512
 
+Ordinamento generale
+
 al compartimento di carico senza lasciare tracce visibili. Il sistema è riprodotto nell’illustrazione 9 allegata alle presenti prescrizioni;
+
+30
+
 d)
 
 la distanza orizzontale tra gli anelli per la chiusura doganale dai componenti
@@ -1391,22 +1402,11 @@ f)
 i dispositivi per il fissaggio della fodera di protezione sui componenti fissi
 del veicolo devono soddisfare i requisiti prescritti dall’articolo 3 paragrafo 9.
 
-29
-
-0.631.252.512
-
-Ordinamento generale
-
-Illustrazione n. 1
-Copertone costituito da diversi pezzi connessi mediante cucitura
-
-30
-
 0.631.252.512
 
 Conv. TIR 1975
 
-Illustrazione n. 2
+Illustrazione n. 1
 Copertone costituito da diversi pezzi connessi mediante cucitura
 
 31
@@ -1415,7 +1415,7 @@ Copertone costituito da diversi pezzi connessi mediante cucitura
 
 Ordinamento generale
 
-Illustrazione n. 2a)
+Illustrazione n. 2
 Copertone costituito da diversi pezzi connessi mediante cucitura
 
 32
@@ -1424,8 +1424,8 @@ Copertone costituito da diversi pezzi connessi mediante cucitura
 
 Conv. TIR 1975
 
-Illustrazione n. 3
-Copertone costituito da diversi pezzi connessi mediante saldatura
+Illustrazione n. 2a)
+Copertone costituito da diversi pezzi connessi mediante cucitura
 
 33
 
@@ -1433,17 +1433,17 @@ Copertone costituito da diversi pezzi connessi mediante saldatura
 
 Ordinamento generale
 
-Illustrazione n. 4
-Raccomodatura del copertone
+Illustrazione n. 3
+Copertone costituito da diversi pezzi connessi mediante saldatura
 
 34
 
 Conv. TIR 1975
 
 0.631.252.512
-Illustrazione n. 5
+Illustrazione n. 4
 
-Modello di una ghiera
+Raccomodatura del copertone
 
 35
 
@@ -1451,14 +1451,23 @@ Modello di una ghiera
 
 Ordinamento generale
 
-Illustrazione n. 6
-Esempio di un dispositivo di chiusura a catenaccio per copertoni
+Illustrazione n. 5
+Modello di una ghiera
 
 36
 
+0.631.252.512
+
 Conv. TIR 1975
 
+Illustrazione n. 6
+Esempio di un dispositivo di chiusura a catenaccio per copertoni
+
+37
+
 0.631.252.512
+
+Ordinamento generale
 
 Descrizione
 Il presente dispositivo di chiusura a catenaccio del copertone può essere autorizzato
@@ -1467,33 +1476,33 @@ ovale e di dimensione appena sufficiente per permettere il passaggio dell’anel
 parte visibile dell’anello metallico non supera il doppio del diametro massimo del
 cavo di chiusura allorquando il dispositivo è chiuso.
 
-37
+38
+
+Conv. TIR 1975
 
 0.631.252.512
-
-Ordinamento generale
-
 Illustrazione n. 7
+
 Esempio di copertone fissato ad un’armatura specialmente concepita
 
 Descrizione
 È ammessa la fissazione del copertone ai veicoli sempre che gli anelli siano incastrati nel profilo e la parte esterna non superi la profondità massima del profilo. La
 larghezza del profilo deve essere il più possibile ridotta.
 
-38
-
-0.631.252.512
-
-Conv. TIR 1975
-
-Illustrazione n. 8
-Copertone costituito da diversi pezzi connessi mediante cucitura
-
 39
 
 0.631.252.512
 
 Ordinamento generale
+
+Illustrazione n. 8
+Copertone costituito da diversi pezzi connessi mediante cucitura
+
+40
+
+Conv. TIR 1975
+
+0.631.252.512
 
 Descrizione
 Grazie a questo sistema di chiusura di sicurezza i due orli delle aperture del copertone utilizzate per il caricamento e lo scaricamento sono collegati da un’asta di chiusura di sicurezza in alluminio. Le aperture del copertone sono munite, per l’intera
@@ -1512,11 +1521,11 @@ chiusura di sicurezza bisogna prevedere un’apertura per lasciar passare l’an
 Questa apertura è ovale e deve appena permettere il passaggio dell’anello (v. illustrazione n. 8.4). La corda o il cavo di chiusura TIR vengono fatti passare in questo
 anello per bloccare l’asta di chiusura di sicurezza.
 
-40
+41
 
 0.631.252.512
 
-Conv. TIR 1975
+Ordinamento generale
 
 Illustrazione n. 9
 Esempio della struttura di un veicolo dotato di copertoni
@@ -1577,9 +1586,6 @@ tensionamento
 almeno ¼ dello spazio
 tra le cinghie
 di tensionamento
-
-Compartimento di carico
-
 Il copertone deve sporgere
 almeno 50 mm
 Montante
@@ -1588,15 +1594,16 @@ Occhiello del copertone
 Fune di fissazione
 Anello sul telaio inferiore
 
+42
+
+Compartimento di carico
+
 Telaio inferiore
 Gancio per la cinghia di tensionamento
 
-41
+Conv. TIR 1975
 
 0.631.252.512
-
-Ordinamento generale
-
 Allegato 3
 
 Procedura per l’ammissione dei veicoli stradali
@@ -1641,11 +1648,11 @@ Procedura d’ammissione singola
 detentore o dal rappresentante dell’uno o dell’altro. L’autorità competente procede al
 controllo del veicolo stradale presentato in applicazione delle regole generali previste ai paragrafi 1–7 che precedono, si accerta che il veicolo adempie le condizioni
 
-42
-
-Conv. TIR 1975
+43
 
 0.631.252.512
+
+Ordinamento generale
 
 tecniche prescritte nell’allegato 2 e rilascia, dopo l’ammissione, un certificato conforme al modello dell’allegato 4.
 Procedura d’ammissione secondo il tipo di costruzione (serie di veicoli stradali)
@@ -1696,12 +1703,13 @@ TIR, il titolare del certificato d’ammissione deve completare il certificato c
 l’indicazione del numero d’immatricolazione attribuito al veicolo (rubrica 1),
 o
 
-43
+44
 
-0.631.252.512
+Conv. TIR 1975
+
 –
 
-Ordinamento generale
+0.631.252.512
 
 quando trattasi di un veicolo non soggetto all’immatricolazione,
 l’indicazione del suo nome e della sede della sua azienda (rubrica 8).
@@ -1729,27 +1737,27 @@ autorità competenti.
 del certificato d’ammissione sarà reso attento sui citati difetti e dovrà far riassettare
 il veicolo entro adeguati termini.
 
-44
-
-Conv. TIR 1975
-
-0.631.252.512
-Allegato 4
-
-Modello del certificato d’ammissione d’un veicolo stradale57
-
-57
-
-Il modello non è pubblicato nella RS, vedi RU 1978 1281 1997 881. Può essere ottenuto
-presso la Direzione generale delle dogane, Sezione Franchigia doganale e transiti, 3003
-Berna.
-
 45
 
 0.631.252.512
 
 Ordinamento generale
 
+Allegato 4
+
+Modello del certificato d’ammissione d’un veicolo stradale57
+
+57
+
+46
+
+Il modello non è pubblicato nella RS, vedi RU 1978 1281 1997 881. Può essere ottenuto
+presso la Direzione generale delle dogane, Sezione Franchigia doganale e transiti, 3003
+Berna.
+
+Conv. TIR 1975
+
+0.631.252.512
 Allegato 5
 
 Targhe TIR
@@ -1758,11 +1766,11 @@ Targhe TIR
 tratti una larghezza di almeno 20 mm. Esse saranno di colore bianco su fondo
 azzurro.
 
-46
+47
 
 0.631.252.512
 
-Conv. TIR 1975
+Ordinamento generale
 
 Allegato 658
 
@@ -1809,6 +1817,8 @@ s’intendono tutte le somme diverse dai tributi riscossi dalle Parti con-
 
 58
 
+48
+
 Aggiornato dalle mod. approvate dal CF il 1° ago. 1979 (RU 1979 1258), il 2 giu. 1980
 (RU 1980 1017), l’8 lug. 1981 (RU 1981 1434), l’11 ago. 1982 (RU 1982 1994),
 l’11 apr. 1984 (RU 1984 738), il 14 ago. 1985 (RU 1985 1254), il 16 giu. 1986
@@ -1821,11 +1831,9 @@ approvate dal DFF il 3 ott. 2008 (RU 2009 2507) e il 1° lug. 2009 (RU 2009 4349
 mod. in vigore per la Svizzera dal 1° gen. 2012 (RU 2012 6925) e dalle mod. dei 3 e 4
 feb. 2011, in vigore per la Svizzera dal 13 set. 2012 (RU 2012 4567).
 
-47
-
 0.631.252.512
 
-Ordinamento generale
+Conv. TIR 1975
 
 traenti all’atto dell’importazione o dell’esportazione o in correlazione
 con l’importazione o l’esportazione. Gli importi di tali somme saranno limitati al costo approssimativo dei servizi resi e non dovranno
@@ -1888,11 +1896,11 @@ raccomanda tuttavia alle autorità doganali di rinunciare ad un tale
 documento, sostituendolo con un’annotazione particolare sul libretto
 TIR.
 
-48
+49
 
 0.631.252.512
 
-Conv. TIR 1975
+Ordinamento generale
 
 0.2.2
 
@@ -1949,11 +1957,11 @@ cui essa è in relazione.
 
 Le relazioni tra un’organizzazione internazionale e le sue associazioni membro sono definite in accordi scritti che trattano del funzionamento del sistema di garanzia internazionale.
 
-49
+50
 
 0.631.252.512
 
-Ordinamento generale
+Conv. TIR 1975
 
 0.6.2bis-2
 
@@ -1991,9 +1999,6 @@ seguito ed eccede i valori soglia qui sotto definiti, si raccomanda alle
 Parti contraenti di portare l’importo massimo eventualmente esigibile
 dalle associazioni garanti a una somma corrispondente a 200 000
 dollari degli Stati Uniti:
-
-50
-
 1.
 
 alcool etilico non denaturato ad un titolo alcolometrico
@@ -2013,9 +2018,11 @@ sigari (compresi quelli a punta tagliata) e cigarillos, contenenti tabacco (codi
 
 sigarette contenenti tabacco (codice SH: 2402.20);
 
+51
+
 0.631.252.512
 
-Conv. TIR 1975
+Ordinamento generale
 
 5.
 
@@ -2085,11 +2092,12 @@ Le modalità di notifica sono disciplinate dalla legislazione nazionale.
 Nel tentativo di esigere il pagamento da parte delle persone debitrici,
 le autorità competenti inviano la richiesta di pagamento almeno al
 titolare del libretto TIR, al suo indirizzo indicato sul libretto, o ai terzi
-51
+
+52
 
 0.631.252.512
 
-Ordinamento generale
+Conv. TIR 1975
 
 tenuti al pagamento, se diversi dal titolare, stabiliti conformemente
 alla legislazione nazionale. La richiesta di pagamento al titolare del
@@ -2146,12 +2154,11 @@ scopo di agevolare il controllo doganale del contenuto di un sol
 veicolo o di un sol contenitore. Detta disposizione non deve dunque
 essere interpretata con un rigore tale che qualsiasi differenza tra il
 contenuto effettivo d’un veicolo o d’un contenitore e il contenuto di
-
-52
+53
 
 0.631.252.512
 
-Conv. TIR 1975
+Ordinamento generale
 
 tale veicolo o contenitore, indicato nel manifesto, sia reputata come
 una violazione delle disposizioni della Convenzione. Se, a soddisfazione delle autorità competenti, il trasportatore può comprovare che
@@ -2206,13 +2213,13 @@ partenza deve pure verificare lo stato del veicolo stradale o del
 contenitore e, qualora trattisi di veicoli o contenitori provvisti di
 copertone, lo stato dei copertoni e dei mezzi di fissazione dei copertoni, tali accessori non essendo compresi nel certificato d’ammissione.
 
-53
+54
 
 0.631.252.512
 
-0.20
+Conv. TIR 1975
 
-Ordinamento generale
+0.20
 
 Articolo 20
 Allorché fissano dei termini per il trasporto di merci sul loro territorio, le autorità doganali devono parimenti tener conto, tra altro, dei
@@ -2273,13 +2280,13 @@ altre condizioni fissate in detto articolo per tale genere di trasporto.
 Gli uffici doganali delle altre Parti contraenti accetteranno la decisione presa dall’ufficio doganale di partenza, salvo che la reputino in
 manifesta contraddizione con le disposizioni dell’articolo 29.
 
-54
+55
 
 0.631.252.512
 
-Conv. TIR 1975
-
 0.39
+
+Ordinamento generale
 
 Articolo 39
 L’espressione «errori commessi per negligenza» si riferisce ad atti
@@ -2319,6 +2326,9 @@ Articolo 2
 2.2.1 a)
 
 Paragrafo 1 lettera a) – Commettitura degli elementi costitutivi
+
+56
+
 a)
 
 Se sono impiegati dei congegni di giunzione (ribadini, viti,
@@ -2338,11 +2348,10 @@ b)
 L’autorità competente fissa quali e quanti congegni di
 giunzione devono soddisfare alle condizioni della lettera a)
 della presente nota, accertando inoltre che non sia possibile
-55
 
 0.631.252.512
 
-Ordinamento generale
+Conv. TIR 1975
 
 spostare gli elementi costitutivi così commessi senza lasciare
 tracce visibili. Gli altri congegni di giunzione possono essere
@@ -2396,13 +2405,11 @@ Le cerniere, le bandelle, i cardini e gli altri dispositivi di montaggio delle p
 Inoltre, le diverse parti del dispositivo d’arresto (ad es. lastre,
 perni, cardini), se sono indispensabili a garantire la sicurezza
 doganale del compartimento riservato al carico, saranno
-fissate in modo che, una volta chiuso il compartimento riservato al carico e apposta la chiusura doganale, non possano es-
-
-56
+fissate in modo che, una volta chiuso il compartimento riservato al carico e apposta la chiusura doganale, non possano es57
 
 0.631.252.512
 
-Conv. TIR 1975
+Ordinamento generale
 
 sere tolte o smontate senza lasciare tracce visibili.
 Se invece il dispositivo d’arresto non è accessibile
@@ -2449,15 +2456,13 @@ n. 5 annessa al presente allegato).
 Il termine «compartimento calorifugo riservato al carico»
 dev’essere interpretato come applicabile ai compartimenti frigoriferi e isotermici riservati ai carichi.
 
-57
+58
 
 0.631.252.512
 
+Conv. TIR 1975
+
 2.2.1 c).1
-
-58
-
-Ordinamento generale
 
 d)
 
@@ -2519,10 +2524,11 @@ o d’un’altra materia, fissata all’interno.
 e)
 
 Potranno essere ammessi dei dispositivi analoghi non metallici, a condizione che le dimensioni dei fori e delle maglie
+59
 
 0.631.252.512
 
-Conv. TIR 1975
+Ordinamento generale
 
 siano rispettate e che il materiale impiegato sia sufficientemente resistente in modo che tali fori o maglie non possano
 essere notevolmente ampliati senza visibile deteriorazione.
@@ -2591,13 +2597,13 @@ anelli di fissazione di metallo scorrevoli sulle barre metalliche fissate
 ai veicoli (v. illustrazione n. 2 annessa al presente allegato),
 sempreché
 
-59
+60
 
 0.631.252.512
 
-2.3.6 a).2
+Conv. TIR 1975
 
-Ordinamento generale
+2.3.6 a).2
 
 a)
 
@@ -2657,13 +2663,12 @@ utilizzate per celare degli intagli praticati orizzontalmente nei copertoni e ch
 sostituite con i seguenti dispositivi:
 a)
 
-60
-
 raddoppiature di tensione di genere analogo, fissate all’interno del copertone, oppure
+61
 
 0.631.252.512
 
-Conv. TIR 1975
+Ordinamento generale
 
 b)
 
@@ -2729,11 +2734,11 @@ Per annullare un’annotazione concernente dei difetti dopo che il veicolo è st
 autorità competente apponga, nella rubrica 11, l’annotazione «Difetti
 riparati», il suo nome, la sua firma e il suo bollo.
 
-61
+62
 
 0.631.252.512
 
-Ordinamento generale
+Conv. TIR 1975
 
 8
 
@@ -2787,23 +2792,23 @@ Si raccomanda di istituire dei Comitati nazionali d’autorizzazione
 comprendenti rappresentanti delle autorità competenti, associazioni
 nazionali e altre organizzazioni interessate.
 
-62
-
-Conv. TIR 1975
-
-0.631.252.512
-Illustrazione n. 1
-
-Esempio di cerniera e di dispositivo di chiusura doganale per le parte di veicoli
-provvisti di compartimenti di carico calorifughi
-
 63
 
 0.631.252.512
 
 Ordinamento generale
 
+Illustrazione n. 1
+Esempio di cerniera e di dispositivo di chiusura doganale per le parte di veicoli
+provvisti di compartimenti di carico calorifughi
+
+64
+
+Conv. TIR 1975
+
+0.631.252.512
 Illustrazione n. 1a
+
 Esempio di una cerniera che non ha bisogno di una protezione
 particolare del perno
 La cerniera qui riprodotta è conforme alle prescrizioni della seconda frase del paragrafo b) della nota 2.2.1 b). La struttura della piastra e del ponticello rende superflua
@@ -2811,34 +2816,23 @@ ogni particolare protezione del perno, dato che i becchetti della piastra risalg
 dietro le estremità del ponticello. Questi becchetti impediscono che la porta provvista di chiusura doganale possa essere aperta al livello del dispositivo d’arresto senza
 lasciare tracce visibili anche se il perno non protetto è stato smontato.
 
-64
-
-Conv. TIR 1975
-
-0.631.252.512
-Illustrazione n. 2
-
-Veicolo provvisti di copertoni ad anelli scorrevoli
-
 65
 
 0.631.252.512
 
 Ordinamento generale
 
-Illustrazione n. 2a
-Esempio di anello di fissazione girevole (modello «D»)
+Illustrazione n. 2
+Veicolo provvisti di copertoni ad anelli scorrevoli
 
 66
 
 Conv. TIR 1975
 
 0.631.252.512
-Illustrazione n. 3
+Illustrazione n. 2a
 
-Esempio di dispositivo di fissazione d’un copertone di veicolo
-Il dispositivo riprodotto qui appresso corrisponde alle prescrizioni dell’ultimo capoverso del paragrafo 11a) dell’articolo 3 dell’allegato 2. Esso è pure conforme alle
-prescrizioni del paragrafo 6 dell’articolo 3 dell’allegato 2.
+Esempio di anello di fissazione girevole (modello «D»)
 
 67
 
@@ -2846,26 +2840,37 @@ prescrizioni del paragrafo 6 dell’articolo 3 dell’allegato 2.
 
 Ordinamento generale
 
-Illustrazione n. 4
-Dispositivo di fissazione d’un copertone
-Il dispositivo illustrato qui appresso è conforme alle prescrizioni della lettera a) del
-paragrafo 6 dell’articolo 3 dell’allegato 2.
+Illustrazione n. 3
+Esempio di dispositivo di fissazione d’un copertone di veicolo
+Il dispositivo riprodotto qui appresso corrisponde alle prescrizioni dell’ultimo capoverso del paragrafo 11a) dell’articolo 3 dell’allegato 2. Esso è pure conforme alle
+prescrizioni del paragrafo 6 dell’articolo 3 dell’allegato 2.
 
 68
 
 Conv. TIR 1975
 
 0.631.252.512
-Illustrazione 5
+Illustrazione n. 4
 
-Esempio di dispositivo di fissazione introdotto dall’interno
-della porta isolata
+Dispositivo di fissazione d’un copertone
+Il dispositivo illustrato qui appresso è conforme alle prescrizioni della lettera a) del
+paragrafo 6 dell’articolo 3 dell’allegato 2.
 
 69
 
 0.631.252.512
 
 Ordinamento generale
+
+Illustrazione 5
+Esempio di dispositivo di fissazione introdotto dall’interno
+della porta isolata
+
+70
+
+0.631.252.512
+
+Conv. TIR 1975
 
 Allegato 759
 
@@ -2905,8 +2910,6 @@ Struttura dei contenitori
 
 59
 
-70
-
 a)
 
 gli elementi costitutivi del contenitore (pareti, pavimento, porte, tetto, montanti, telai, traverse, ecc.) devono essere commessi sia mediante dispositivi
@@ -2929,11 +2932,12 @@ Aggiornato dalle mod. approvate dal CF il 4 nov. 1987 (RU 1988 216),
 il 23 mag. 1990 (RU 1990 1160), il 1° lug. 1992 (RU 1992 1408), il 29 giu. 1994
 (RU 1994 1921), il 2 mag. 2001 (RU 2002 2646) ed il 14 set. 2005 (RU 2006 2045).
 
+71
+
 0.631.252.512
-
-Conv. TIR 1975
-
 c)
+
+Ordinamento generale
 
 le aperture di aerazione e di scolo vanno provviste di un dispositivo che
 impedisca l’accesso all’interno del contenitore. Tale dispositivo sarà costruito in modo da non poter essere rimosso e riapplicato dall’esterno senza
@@ -2983,11 +2987,11 @@ inoltre adempiere le condizioni del presente articolo.
 materia plastica, inestensibile e sufficientemente resistente. Esso dev’essere in
 buono stato e confezionato in modo che dopo l’apposizione dei dispositivi di chiusura non sia possibile accedere al carico senza lasciare tracce visibili.
 
-71
+72
+
+Conv. TIR 1975
 
 0.631.252.512
-
-Ordinamento generale
 
 3. Se il copertone è costituito da diversi pezzi, gli orli di quest’ultimi saranno ripiegati l’uno nell’altro e commessi mediante due cuciture distanti tra loro almeno
 15 mm. Le cuciture vanno eseguite conformemente all’illustrazione n. 1; tuttavia, se
@@ -3029,11 +3033,11 @@ almeno 250 mm, misurata dal centro degli anelli di fissazione, tranne nei
 casi in cui il contenitore sia già costruito in modo da impedire qualsiasi
 accesso alle merci.
 
-72
-
-Conv. TIR 1975
+73
 
 0.631.252.512
+
+Ordinamento generale
 
 b)
 
@@ -3094,12 +3098,13 @@ si possa accertare che sono costituiti da un sol pezzo (v. illustrazione n. 5 al
 alle presenti prescrizioni).
 11. Nelle aperture serventi al caricamento e allo scaricamento delle merci, le due
 superfici devono essere congiunte. Si potrà far uso dei seguenti sistemi:
-73
+74
 
 0.631.252.512
-a)
 
-Ordinamento generale
+Conv. TIR 1975
+
+a)
 
 I due orli del copertone devono essere sufficientemente sovrapposti. La loro
 chiusura sarà inoltre assicurata mediante:
@@ -3138,9 +3143,6 @@ Contenitori provvisti di copertoni scorrevoli
 2. Copertoni scorrevoli, pavimento, porte e altri componenti del compartimento di
 carico devono adempiere sia i requisiti prescritti dall’articolo 4 paragrafi 6, 8, 9 e 11
 sia quelli prescritti nelle lettere a)-f) di seguito:
-
-74
-
 a)
 
 copertoni scorrevoli, pavimento e altri componenti del contenitore devono
@@ -3151,14 +3153,18 @@ b)
 
 il copertone deve ricoprire la parte fissa del tetto del contenitore per almeno
 1/4 della distanza effettiva che separa le cinghie di tensionamento. Il copertone deve ricoprire per almeno 50 mm la parte fissa del pavimento del contenitore. L’apertura orizzontale tra copertone e parte fissa del contenitore,
-
-Conv. TIR 1975
+75
 
 0.631.252.512
+
+Ordinamento generale
 
 misurata perpendicolarmente in un punto qualsiasi lungo l’asse longitudinale
 del contenitore, non deve superare i 10 mm nel caso in cui il compartimento
 di carico sia stato sottoposto a chiusura doganale;
+
+76
+
 c)
 
 la guida dei copertoni scorrevoli e tutte le altre parti mobili devono essere
@@ -3184,26 +3190,12 @@ f)
 
 i dispositivi per la fissazione del copertone sui componenti fissi del contenitore devono soddisfare i requisiti prescritti dall’articolo 4 paragrafo 9.
 
-75
-
-0.631.252.512
-
-Ordinamento generale
-
-Parte I – Illustrazione n. 1
-Copertone costituito da diversi pezzi connessi mediante cucitura
-
-76
-
 0.631.252.512
 
 Conv. TIR 1975
 
-Parte I – Illustrazione n. 2
+Parte I – Illustrazione n. 1
 Copertone costituito da diversi pezzi connessi mediante cucitura
-
-Nota: Le cuciture d’angolo effettuate secondo il metodo esposto nell’illustrazione n. 2a
-dell’allegato 2 alla presente Convenzione sono pure ammesse.
 
 77
 
@@ -3211,17 +3203,20 @@ dell’allegato 2 alla presente Convenzione sono pure ammesse.
 
 Ordinamento generale
 
-Parte I – Illustrazione n. 3
-Copertone costituito da diversi pezzi connessi mediante saldatura
+Parte I – Illustrazione n. 2
+Copertone costituito da diversi pezzi connessi mediante cucitura
+
+Nota: Le cuciture d’angolo effettuate secondo il metodo esposto nell’illustrazione n. 2a
+dell’allegato 2 alla presente Convenzione sono pure ammesse.
 
 78
 
+0.631.252.512
+
 Conv. TIR 1975
 
-0.631.252.512
-Parte I – Illustrazione n. 4
-
-Raccomodatura del copertone
+Parte I – Illustrazione n. 3
+Copertone costituito da diversi pezzi connessi mediante saldatura
 
 79
 
@@ -3229,14 +3224,23 @@ Raccomodatura del copertone
 
 Ordinamento generale
 
-Parte I – Illustrazione n. 5
-Modello di una ghiera
+Parte I – Illustrazione n. 4
+Raccomodatura del copertone
 
 80
 
+Conv. TIR 1975
+
+0.631.252.512
+Parte I – Illustrazione n. 5
+
+Modello di una ghiera
+
+81
+
 0.631.252.512
 
-Conv. TIR 1975
+Ordinamento generale
 
 Illustrazione n. 6
 Esempio di un dispositivo di chiusura a catenaccio per copertoni
@@ -3249,25 +3253,15 @@ ovale e di dimensione appena sufficiente per permettere il passaggio dell’anel
 parte visibile dell’anello metallico non supera il doppio del diametro massimo del
 cavo di chiusura quando il dispositivo è chiuso.
 
-81
-
-0.631.252.512
-
-Ordinamento generale
-
-Illustrazione n. 7
-Esempio di copertone fissato ad un’armatura specialmente
-concepita
-
 82
 
 Conv. TIR 1975
 
 0.631.252.512
+Illustrazione n. 7
 
-Descrizione
-È ammessa la fissazione del copertone ai veicoli sempre che gli anelli siano incastrati nel profilo e la parte esterna non superi la profondità massima del profilo. La
-larghezza del profilo deve essere il più possibile ridotta.
+Esempio di copertone fissato ad un’armatura specialmente
+concepita
 
 83
 
@@ -3275,14 +3269,24 @@ larghezza del profilo deve essere il più possibile ridotta.
 
 Ordinamento generale
 
-Illustrazione n. 8
-Copertone con l’apertura per il caricamento e lo scaricamento
+Descrizione
+È ammessa la fissazione del copertone ai veicoli sempre che gli anelli siano incastrati nel profilo e la parte esterna non superi la profondità massima del profilo. La
+larghezza del profilo deve essere il più possibile ridotta.
 
 84
 
 Conv. TIR 1975
 
 0.631.252.512
+Illustrazione n. 8
+
+Copertone con l’apertura per il caricamento e lo scaricamento
+
+85
+
+0.631.252.512
+
+Ordinamento generale
 
 Descrizione
 Grazie a questo sistema di chiusura di sicurezza i due orli delle aperture del copertone utilizzate per il caricamento e lo scaricamento sono collegati da un’asta di chiusura di sicurezza in alluminio. Le aperture del copertone sono munite, per l’intera
@@ -3301,11 +3305,11 @@ chiusura di sicurezza bisogna prevedere un’apertura per lasciar passare l’an
 Questa apertura è ovale e deve appena permettere il passaggio dell’anello (v. illustrazione n. 8.4). La corda o il cavo di chiusura TIR vengono fatti passare in questo
 anello per bloccare l’asta di chiusura di sicurezza.
 
-85
+86
 
 0.631.252.512
 
-Ordinamento generale
+Conv. TIR 1975
 
 Illustrazione n. 9
 Esempio della struttura di un contenitore dotato di copertoni scorrevoli
@@ -3365,6 +3369,9 @@ tensionamento
 almeno ¼ dello spazio
 tra le cinghie
 di tensionamento
+
+Compartimento di carico
+
 Il copertone deve sporgere
 almeno 50 mm
 Montante
@@ -3373,16 +3380,14 @@ Occhiello del copertone
 Fune di fissazione
 Anello sul telaio inferiore
 
-86
-
-Compartimento di carico
-
 Telaio inferiore
 Gancio per la cinghia di tensionamento
 
-Conv. TIR 1975
+87
 
 0.631.252.512
+
+Ordinamento generale
 
 Parte II
 Procedure per l’ammissione dei contenitori che adempiono le
@@ -3440,11 +3445,11 @@ ammissione, prima di riutilizzarlo per il trasporto di merci sotto chiusura doga
 dovrà essere rimesso nello stato che aveva giustificato la sua ammissione, affinché
 adempia nuovamente le condizioni tecniche.
 
-87
+88
+
+Conv. TIR 1975
 
 0.631.252.512
-
-Ordinamento generale
 
 7. La modificazione delle caratteristiche essenziali di un contenitore annulla la
 validità del certificato rilasciato; prima di poterlo utilizzare per il trasporto di merci
@@ -3494,11 +3499,11 @@ ammesso. Il certificato autorizza il costruttore ad apporre, su ogni contenitore
 serie del rispettivo tipo, la targa d’ammissione descritta al paragrafo 5 della presente
 Parte.
 
-88
-
-Conv. TIR 1975
+89
 
 0.631.252.512
+
+Ordinamento generale
 
 Disposizioni particolari per l’ammissione ad uno stadio successivo a quello della
 fabbricazione
@@ -3513,18 +3518,6 @@ quantità di contenitori ammessi. Detto certificato, nel quale devono essere ind
 numeri progressivi di fabbricazione dei rispettivi contenitori, autorizza il richiedente
 ad apporre, su ogni contenitore ammesso, la targa d’ammissione prevista al paragrafo 5 della presente Parte.
 
-89
-
-0.631.252.512
-
-Ordinamento generale
-
-Appendice 1 della parte II
-Modello n. I
-
-Targa d’ammissione
-(testo inglese)
-
 90
 
 Conv. TIR 1975
@@ -3535,7 +3528,7 @@ Appendice 1 della parte II
 Modello n. I
 
 Targa d’ammissione
-(testo francese)
+(testo inglese)
 
 91
 
@@ -3543,33 +3536,161 @@ Targa d’ammissione
 
 Ordinamento generale
 
-Appendice 2 della parte II
-Modello n. II 60
+Appendice 1 della parte II
+Modello n. I
 
-60
+Targa d’ammissione
+(testo francese)
 
 92
 
-Questo modello, pubblicato nella RU 1978 1261, non è riprodotto nella presente
-Raccolta.
+0.631.252.512
 
 Conv. TIR 1975
 
-0.631.252.512
-Appendice 3 della parte II
+Appendice 2 della parte II
+Modello n. II
 
-Modello n. III 61
+Convenzione doganale concernente il trasporto internazionale
+di merci con libretti TIR (1975)
+Certificato d’ammissione secondo il tipo di costruzione
+1. Numero del certificato60____________________________________________
+2. Si attesta che il tipo di contenitore descritto qui appresso è stato ammesso e
+che i contenitori costruiti secondo detto tipo possono essere ammessi per il
+trasporto di merci sotto chiusura doganale.
+3. Genere del contenitore ____________________________________________
+4. Numero o lettere di riconoscimento del tipo di costruzione ________________
+5. Numero di riconoscimento dei disegni di costruzione ____________________
+6. Numero di riconoscimento della descrizione della costruzione _____________
+7. Peso effettivo ____________________________________________________
+8. Dimensioni esterne, in cm __________________________________________
+9. Caratteristiche essenziali di costruzione (genere del materiale, genere di
+costruzione, ecc.)
+________________________________________________________________
+________________________________________________________________
+10. Il presente certificato è valido per tutti i contenitori costruiti secondo i disegni
+e la descrizione suindicati
+11. Rilasciato al _____________________________________________________
+(Nome e indirizzo del costruttore)
 
-61
+il quale è autorizzato ad apporre una targa d’ammissione su ogni contenitore
+costruito secondo il tipo ammesso.
+A ___________________________ , _________________________ 19 ____
+(Luogo)
 
-Questo modello, pubblicato nella RU 1978 1261, non è riprodotto nella presente
-Raccolta.
+(Data)
+
+Da ________________________________________________________________
+(Firma e bollo dell’organizzazione o dell’ufficio di servizio emittente)
+
+(V. avviso a tergo)
+
+60
+
+Iscrivere qui le lettere e le cifre che dovranno essere apposte sulla targa d’ammissione
+(v. lettera b) del paragrafo 5 della Parte II dell’allegato 7 alla Convenzione doganale
+concernente il trasporto internazionale di merci con libretti TIR, 1975).
 
 93
 
 0.631.252.512
 
 Ordinamento generale
+
+Avviso importante
+(Paragrafi 6 e 7 della Parte II dell’allegato 7 della Convenzione doganale concernente il trasporto internazionale di merci con libretti TIR, 1975)
+6. Se un contenitore non adempie più le condizioni tecniche prescritte per la
+sua ammissione, prima di riutilizzarlo per il trasporto di merci sotto chiusura doganale dovrà essere rimesso nello stato che aveva giustificato la
+sua ammissione, affinché adempia nuovamente le condizioni tecniche.
+7. La modificazione delle caratteristiche essenziali di un contenitore annulla
+la validità del certificato rilasciato; prima di poterlo utilizzare per il
+trasporto di merci sotto chiusura doganale, il contenitore dovrà essere
+nuovamente ammesso dall’autorità competente.
+
+94
+
+0.631.252.512
+
+Conv. TIR 1975
+
+Appendice 3 della parte II
+Modello n. III
+
+Convenzione doganale concernente il trasporto internazionale
+di merci con libretti TIR (1975)
+Certificato d’ammissione rilasciato ad uno stadio successivo a quello della
+fabbricazione
+1. Numero del certificato61____________________________________________
+2.
+3.
+
+Si attesta che il (i) contenitore (i) designato (i) qui appresso è (sono) stato (i)
+ammesso (i) per il trasporto di merci sotto chiusura doganale.
+Genere del (dei) contenitore (i) ______________________________________
+
+5.
+
+Numero progressivo di fabbricazione del (dei) contenitore (i) ______________
+Peso effettivo ____________________________________________________
+
+6.
+
+Dimensioni esterne, in cm __________________________________________
+
+7.
+
+Caratteristiche essenziali di costruzione (genere del materiale, genere di costruzione, ecc.)
+
+4.
+
+__________________________________________________________
+__________________________________________________________
+8.
+
+Rilasciato al _____________________________________________________
+(Nome e indirizzo del richiedente)
+
+il quale è autorizzato ad apporre una targa d'ammissione sul (sui) contenitore
+(i).
+___________________________
+, __________________________ 19 ____
+A
+(Luogo)
+
+(Data)
+
+Da_________________________________________________________________
+(Firma e bollo dell’organizzazione o dell’ufficio di servizio emittente)
+
+(V. avviso a tergo)
+
+61
+
+Iscrivere qui le lettere e le cifre che dovranno essere apposte sulla targa d’ammissione
+(v. lettera b) del paragrafo 5 della Parte II dell’allegato 7 alla Convenzione doganale
+concernente il trasporto internazionale di merci con libretti TIR, 1975).
+
+95
+
+0.631.252.512
+
+Ordinamento generale
+
+Avviso importante
+(Paragrafi 6 e 7 della Parte II dell’allegato 7 della Convenzione doganale concernente il trasporto internazionale di merci con libretti TIR, 1975)
+6. Se un contenitore non adempie più le condizioni tecniche prescritte per la
+sua ammissione, prima di riutilizzarlo per il trasporto di merci sotto chiusura doganale dovrà essere rimesso nello stato che aveva giustificato la
+sua ammissione, affinché adempia nuovamente le condizioni tecniche.
+7. La modificazione delle caratteristiche essenziali di un contenitore annulla
+la validità del certificato rilasciato; prima di poterlo utilizzare per il
+trasporto di merci sotto chiusura doganale, il contenitore dovrà essere
+nuovamente ammesso dall’autorità competente.
+
+96
+
+Conv. TIR 1975
+
+0.631.252.512
 
 Parte III
 Note esplicative
@@ -3594,23 +3715,22 @@ ricoperto di un unico copertone e che adempie le condizioni per il trasporto
 sotto chiusura doganale, non si esigerà per tale combinazione un certificato
 d’ammissione separato o una targa d’ammissione separata.
 
-94
-
-Conv. TIR 1975
+97
 
 0.631.252.512
+
+Ordinamento generale
 
 Parte III
 Dispositivo per fissare il copertone attorno ai montanti d’angolo
 Il dispositivo illustrato qui appresso è conforme alle prescrizioni delle lettera a) del
 paragrafo 6 dell’articolo 4 della Parte I
 
-95
+98
+
+Conv. TIR 1975
 
 0.631.252.512
-
-Ordinamento generale
-
 Allegato 8 62
 
 Composizione, funzioni e Regolamento interno del Comitato
@@ -3643,16 +3763,16 @@ il suo vicepresidente.
 
 62
 
-96
-
 Aggiornato dalla mod. approvata dal CF il 14 mar. 1994 (RU 1994 1161), dalla mod. del
 27 giu. 1997, approvata dall’AF il 24 set. 1998 (RU 2003 664 663;
 FF 1998 3293) e dalla mod. approvata dal DFF il 3 ott. 2008 ed entrata in vigore il
 1° gen. 2009 (RU 2009 2507).
 
-Conv. TIR 1975
+99
 
 0.631.252.512
+
+Ordinamento generale
 
 Art. 4
 Il Segretario generale dell’Organizzazione delle Nazioni Unite convoca il Comitato,
@@ -3684,11 +3804,11 @@ della Commissione di controllo TIR è di due anni. I membri della Commissione di
 controllo TIR sono rieleggibili. Il mandato della Commissione di controllo TIR deve
 essere stabilito dal Comitato di gestione.
 
-97
+100
+
+Conv. TIR 1975
 
 0.631.252.512
-
-Ordinamento generale
 
 Art. 10
 La Commissione di controllo TIR:
@@ -3749,11 +3869,11 @@ verificati. La Commissione è rappresentata nel Comitato di gestione dal proprio
 presidente.
 5. La Commissione esamina tutte le informazioni e tutte le questioni che le sono
 trasmesse dal Comitato di gestione, dalle Parti contraenti, dal Segretario della Convenzione TIR, dalle associazioni nazionali e dalle organizzazioni internazionali di
-cui è menzione nell’articolo 6 della Convenzione. Dette organizzazioni internaziona98
-
-Conv. TIR 1975
+cui è menzione nell’articolo 6 della Convenzione. Dette organizzazioni internaziona101
 
 0.631.252.512
+
+Ordinamento generale
 
 li hanno il diritto di partecipare alle sessioni della Commissione di controllo TIR in
 veste di osservatori, sempre che il Presidente non decida altrimenti. Se necessario e
@@ -3772,12 +3892,11 @@ Tale importo deve essere approvato dal Comitato di gestione.
 2. Le modalità di finanziamento del funzionamento della Commissione di controllo
 TIR e del Segretariato TIR devono essere approvate dal Comitato di gestione.
 
-99
+102
+
+Conv. TIR 1975
 
 0.631.252.512
-
-Ordinamento generale
-
 Allegato 963
 
 Accesso al regime TIR
@@ -3830,18 +3949,17 @@ da essa stessa o da associazioni estere affiliate alla medesima organizzazione
 internazionale cui essa stessa è affiliata;
 63
 
-100
+Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998 (RU 2003 664
+663; FF 1998 3293). Aggiornato dalla mod. in vigore per la Svizzera dal 1° apr. 2006
+(RU 2006 1157), dalla mod. in vigore per la Svizzera dal 1° gen. 2012 (RU 2012 6925)
+e dalla mod. in vigore per la Svizzera dal 10 ott. 2013 (RU 2013 2789).
 
-Introdotto dalla mod. del 27 giu. 1997, approvata dall’AF il 24 set. 1998
-(RU 2003 664 663; FF 1998 3293). Aggiornato dalla mod. approvata dal CF il
-21 dic. 2005 (RU 2006 1157) e dalla mod. in vigore per la Svizzera dal 1° gen. 2012
-(RU 2012 6925).
-
-Conv. TIR 1975
-
-v)
+103
 
 0.631.252.512
+v)
+
+Ordinamento generale
 
 coprire le proprie obbligazioni, con soddisfazione delle competenti autorità
 della Parte contraente sul territorio della quale è stabilita, presso una compagnia assicurativa, un gruppo di assicurazioni o un istituto finanziario. Il contratto o i contratti di assicurazione o garanzia finanziaria riguardano tutte le
@@ -3879,13 +3997,13 @@ della revoca.
 6. L’autorizzazione di un’associazione nei termini sopra stabiliti non pregiudica le
 responsabilità e gli obblighi dell’associazione previsti dalla Convenzione.
 7. Le condizioni e i requisiti sopra stabiliti non pregiudicano le condizioni e i requisiti ulteriori che le Parti contraenti possano voler prescrivere.
-101
+104
+
+Conv. TIR 1975
 
 0.631.252.512
 
-Ordinamento generale
-
-Seconda parte
+Parte seconda
 Autorizzazione di persone fisiche e giuridiche a utilizzare i libretti TIR
 Condizioni e prescrizioni minime
 1. Le persone che auspicano accedere al regime TIR devono adempiere le condizioni e le prescrizioni minime qui appresso:
@@ -3934,11 +4052,11 @@ autorità competenti ne inviano copia alla Commissione di controllo TIR.
 6. L’autorizzazione ad accedere al regime TIR non costituisce di per sé un diritto al
 rilascio dei libretti TIR da parte delle associazioni.
 
-102
+105
 
 0.631.252.512
 
-Conv. TIR 1975
+Ordinamento generale
 
 7. L’autorizzazione concessa ad una persona di utilizzare i libretti TIR conformemente alle condizioni e prescrizioni minime di cui sopra, non pregiudica le responsabilità e gli obblighi di detta persona nei confronti della Convenzione.
 
@@ -4018,9 +4136,144 @@ Numero dell’immatricolazione commerciale o numero della licenza di trasporto i
 –
 
 (All’occorrenza) Ritiro dell’autorizzazione precedente, inclusa la data, la
-durata e il genere di tale ritiro.»
+durata e il genere di tale ritiro.
 
-103
+106
+
+Conv. TIR 1975
+
+0.631.252.512
+
+Terza parte
+Autorizzazione di un’organizzazione internazionale, quale indicata
+all’articolo 6, ad assumere la responsabilità dell’organizzazione e del
+funzionamento efficaci di un sistema internazionale di garanzia e a
+stampare e distribuire i carnet TIR
+Condizioni e requisiti
+(1) Le condizioni e i requisiti che un’organizzazione internazionale deve soddisfare
+per essere autorizzata dal Comitato di gestione, in conformità al paragrafo 2bis
+dell’articolo 6 della Convenzione, ad assumere la responsabilità dell’organizzazione
+e del funzionamento efficaci di un sistema internazionale di garanzia e a stampare e
+distribuire i carnet TIR sono i seguenti:
+a)
+
+prova di una solida competenza professionale e di una sana situazione finanziaria ai fini dell’efficace organizzazione e del funzionamento di un sistema
+di garanzia internazionale nonché delle capacità organizzative che consentono di adempiere gli obblighi previsti dalla Convenzione mediante la presentazione annuale di stati finanziari consolidati sottoposti a debita revisione da
+parte di revisori contabili indipendenti riconosciuti a livello internazionale;
+
+b)
+
+assenza di gravi o reiterati reati contro la legislazione doganale o fiscale.
+
+(2) A norma dell’autorizzazione, l’organizzazione internazionale si impegna a:
+a)
+
+fornire alle Parti contraenti della Convenzione TIR, per il tramite delle associazioni nazionali ad essa affiliate, copie certificate conformi del contratto di
+garanzia globale e della prova della copertura della garanzia;
+
+b)
+
+informare gli organi competenti della Convenzione TIR in merito alle norme
+e procedure stabilite per il rilascio dei carnet TIR da parte delle associazioni
+nazionali;
+
+c)
+
+fornire annualmente agli organi competenti della Convenzione TIR dati sulle
+richieste di pagamento presentate, pendenti, liquidate o evase senza pagamento;
+
+d)
+
+informare in modo esaustivo gli organi competenti della Convenzione TIR
+in merito al funzionamento del regime TIR, fornendo in particolare, ma non
+esclusivamente, informazioni fondate e tempestive sulle tendenze rilevate
+nel numero di operazioni TIR non terminate, sulle richieste di pagamento
+presentate, pendenti, liquidate o evase senza pagamento che potrebbero dar
+adito a preoccupazioni sul corretto funzionamento del regime TIR o che
+potrebbero rendere difficile il mantenimento del sistema di garanzia internazionale;
+
+e)
+
+comunicare agli organi competenti della Convenzione TIR dati statistici sul
+numero di carnet TIR distribuiti a ciascuna Parte contraente, ripartiti per
+tipo;
+
+f)
+
+comunicare alla Commissione di controllo TIR informazioni dettagliate sui
+prezzi di distribuzione di ciascun tipo di carnet TIR da essa applicati;
+
+107
+
+0.631.252.512
+
+Ordinamento generale
+
+g)
+
+adottare tutte le misure possibili per ridurre il rischio di falsificazione dei
+carnet TIR;
+
+h)
+
+adottare le misure correttive appropriate qualora siano rilevati errori o lacune
+nel carnet TIR e darne comunicazione alla Commissione di controllo TIR;
+
+j)
+
+partecipare pienamente nei casi in cui la Commissione di controllo TIR è
+chiamata a facilitare la composizione di una controversia;
+
+k)
+
+assicurare che qualsiasi problema dovuto ad attività fraudolente o ad altre
+difficoltà inerenti all’applicazione della Convenzione TIR sia immediatamente portato all’attenzione della Commissione di controllo TIR;
+
+l)
+
+gestire il sistema di controllo dei carnet TIR di cui all’allegato 10 della Convenzione insieme alle associazioni garanti nazionali ad essa affiliate e alle
+autorità doganali e informare le Parti contraenti e gli organi competenti della
+Convenzione in merito a eventuali problemi rilevati nel sistema;
+
+m) fornire agli organi competenti della Convenzione TIR statistiche e dati sui
+risultati ottenuti dalle Parti contraenti con il sistema di controllo di cui
+all’allegato 10;
+n)
+
+concludere, almeno due mesi prima della data provvisoria di entrata in vigore o di rinnovo dell’autorizzazione concessa in conformità al paragrafo 2bis
+dell’articolo 6 della Convenzione, un accordo scritto con il segretariato della
+Commissione economica per l’Europa delle Nazioni Unite, su mandato del
+Comitato di gestione e agendo per conto dello stesso, che comprenda
+l’accettazione da parte dell’organizzazione internazionale dei compiti indicati nel presente paragrafo.
+
+(3) Quando è informata da un’associazione garante in merito a una richiesta di
+pagamento, l’organizzazione internazionale comunica entro tre (3) mesi a tale associazione la propria posizione in merito alla richiesta.
+(4) Tutte le informazioni di natura riservata o ottenute a titolo confidenziale acquisite direttamente o indirettamente dall’organizzazione internazionale in virtù della
+Convenzione sono coperte dal secreto professionale e non sono utilizzate né trattate
+per finalità commerciali o per finalità diverse da quelle per cui sono state fornite, né
+comunicate a terzi senza il permesso esplicito della persona o dell’autorità che le ha
+fornite. Tali informazioni possono tuttavia essere divulgate senza permesso alle
+autorità competenti delle Parti contraenti della presente Convenzione ove esista
+un’autorizzazione o un obbligo in tal senso a norma di disposizioni del diritto
+nazionale o internazionale o nell’ambito di procedure giudiziarie. La divulgazione o
+la comunicazione delle informazioni avviene nel pieno rispetto delle disposizioni
+vigenti in materia di protezione dei dati.
+(5) Il Comitato di gestione ha il diritto di revocare l’autorizzazione concessa a
+norma del paragrafo 2bis dell’articolo 6 in caso di non conformità alle condizioni e ai
+requisiti di cui sopra. Se il Comitato di gestione decide di revocare l’autorizzazione,
+la decisione diviene esecutiva non prima di sei (6) mesi dalla data della revoca.
+
+108
+
+Conv. TIR 1975
+
+0.631.252.512
+
+(6) L’autorizzazione di un’organizzazione internazionale alle condizioni sopra
+enunciate non pregiudica le responsabilità e gli obblighi dell’organizzazione
+previsti dalla Convenzione.
+
+109
 
 0.631.252.512
 
@@ -4068,7 +4321,7 @@ un’organizzazione internazionale:
 
 64
 
-104
+110
 
 Introdotto dalla mod. approvata dal CF il 3 mag. 2006, in vigore dal 12 ago. 2006
 (RU 2007 1187).
@@ -4093,7 +4346,7 @@ Per tutelare gli scambi dei summenzionati dati, le autorità doganali e le assoc
 Un’organizzazione internazionale fornisce alle autorità doganali l’accesso
 alla banca dati rispettivamente dei libretti TIR terminati nonché di quelli invalidati.
 
-105
+111
 
 0.631.252.512
 
@@ -4139,7 +4392,7 @@ di destinazione*
 
 Documenti allegati:
 
-106
+112
 
 □ Libretto TIR
 Numero di
@@ -4280,7 +4533,7 @@ Data:
 I dati si riferiscono all’ufficio doganale di destinazione nel quale si è conclusa
 l’operazione TIR.»
 
-107
+113
 
 0.631.252.512
 
@@ -4368,7 +4621,7 @@ Kuwait*
 
 65
 
-108
+114
 
 Entrata in vigore
 
@@ -4702,7 +4955,7 @@ Ucraina
 1997
 1991
 
-109
+115
 
 0.631.252.512
 
@@ -4751,4 +5004,4 @@ Il testo, in francese e inglese, può essere consultato sul sito Internet dell�
 delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto
 internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.
 
-110
+116
