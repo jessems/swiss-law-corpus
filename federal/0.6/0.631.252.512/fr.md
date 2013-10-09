@@ -4,8 +4,8 @@ sr: "0.631.252.512"
 eli: "https://fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281"
 title: "Convention douanière du 14 novembre 1975 relative au transport international de marchandises sous le couvert de carnets TIR (Convention TIR) (avec annexes)"
 lang: "fr"
-version: "2013-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20130215/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20130215-fr-pdf-a.pdf"
+version: "2013-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1978/1281_1281_1281/20131010/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1978-1281_1281_1281-20131010-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approuvée par l’Assemblée fédérale le 27 septembre 19771
 Instrument de ratification déposé par la Suisse le 3 février 1978
 Entrée en vigueur pour la Suisse le 3 août 1978
 
-(Etat le 15 février 2013)
+(Etat le 10 octobre 2013)
 
 Les Parties contractantes,
 désireuses de faciliter les transports internationaux de marchandises par véhicules
@@ -248,26 +248,27 @@ par-tie de l’annexe 9 ne sont plus respectées.
 2. Une association ne pourra être agréée dans un pays que si sa garantie s’étend
 également aux responsabilités encourues dans ce pays à l’occasion d’opérations sous
 le couvert de carnets TIR délivrés par des associations étrangères affiliées à l’organisation internationale à laquelle elle est elle-même affiliée.
-2bis.23 Une organisation internationale, telle qu’elle est mentionnée au par. 2, sera
-autorisée par le Comité de gestion à assumer la responsabilité de l’organisation et du
-fonctionnement efficaces d’un système de garantie international pour autant qu’elle
-accepte cette responsabilité.
+2bis.23 Une organisation internationale sera autorisée par le comité de gestion à
+assumer la responsabilité de l’organisation et du fonctionnement efficaces d’un
+système de garantie international. Cette autorisation sera maintenue aussi longtemps
+que l’organisation satisfera aux conditions et aux prescriptions définies dans la
+troisième partie de l’annexe 9. Le comité de gestion peut révoquer l’autorisation si
+ces critères ne sont plus remplis.
 3.24 Une association ne délivrera de carnets TIR qu’à des personnes dont l’accès au
 régime TIR n’a pas été refusé par les autorités compétentes des Parties contractantes
 sur le territoire desquelles ces personnes sont établies ou domiciliées.
 4.25 Seules les personnes qui satisfont aux conditions et prescriptions minimales stipulées dans la deuxième partie de l’annexe 9 à la présente Convention pourront être
-habilitées à accéder au régime TIR. Sans préjuger les dispositions de l’art. 38,
-l’habilitation sera révoquée si le respect de ces critères n’est plus assuré.
-
 22
 23
+
 24
 25
 
 Nouvelle teneur selon la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998,
 en vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
 Introduit par la mod. approuvée par le CF le 8 mars 2002, en vigueur depuis le
-12 mai 2002 (RO 2003 915).
+12 mai 2002 (RO 2003 915). Nouvelle teneur selon la mod. approuvée par le CF le
+26 juin 2013, en vigueur pour la Suisse depuis le 10 oct. 2013 (RO 2013 2787).
 Introduit par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en
 vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
 Introduit par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en
@@ -279,6 +280,8 @@ vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
 
 Régime général
 
+habilitées à accéder au régime TIR. Sans préjuger les dispositions de l’art. 38,
+l’habilitation sera révoquée si le respect de ces critères n’est plus assuré.
 5.26 L’accès au régime TIR sera accordé selon la procédure indiquée dans la
 deuxième partie de l’annexe 9 à la présente Convention.
 Art. 7
@@ -307,8 +310,6 @@ commencera lorsque les marchandises entreront dans ces pays ou, en cas de suspen
 lorsque le carnet TIR sera pris en charge par le bureau de douane où le transport TIR
 reprend.28
 5. La responsabilité de l’association garante s’étendra non seulement aux marchandises énumérées sur le carnet TIR, mais aussi aux marchandises qui, tout en n’étant
-pas énumérées sur ce carnet, se trouveraient dans la partie scellée du véhicule routier
-ou dans le conteneur scellé; elle ne s’étendra à aucune autre marchandise.
 
 26
 27
@@ -318,8 +319,8 @@ ou dans le conteneur scellé; elle ne s’étendra à aucune autre marchandise.
 
 Introduit par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998, en
 vigueur depuis le 17 fév. 1999 (RO 2003 664 663; FF 1998 3293).
-Nouvelle teneur selon la mod. approuvée par le CF le 8 juin 2012, en vigueur depuis le 13
-sept. 2012 (RO 2012 4503).
+Nouvelle teneur selon la mod. approuvée par le CF le 8 juin 2012, en vigueur depuis le
+13 sept. 2012 (RO 2012 4503).
 Nouvelle teneur de la phrase selon la mod. approuvée par le CF le 8 mars 2002, en
 vigueur depuis le 12 mai 2002 (RO 2003 915).
 
@@ -327,6 +328,8 @@ Convention TIR 1975
 
 0.631.252.512
 
+pas énumérées sur ce carnet, se trouveraient dans la partie scellée du véhicule routier
+ou dans le conteneur scellé; elle ne s’étendra à aucune autre marchandise.
 6. Pour déterminer les droits et taxes visés aux par. 1 et 2 du présent article, les
 indications relatives aux marchandises figurant au carnet TIR vaudront jusqu’à
 preuve du contraire.
@@ -359,7 +362,6 @@ Les autorités compétentes doivent envoyer la notification à l’association g
 plus tard un an à compter de la date à laquelle elles ont accepté le carnet TIR, ou
 dans un délai de deux ans lorsque le certificat de fin de l’opération TIR a été falsifié
 ou obtenu de façon abusive ou frauduleuse.
-
 29
 30
 31
@@ -371,8 +373,8 @@ Nouvelle expression selon la mod. approuvée par le CF le 8 mars 2002, en vigueu
 le 12 mai 2002 (RO 2003 915).
 Nouvelle expression selon la mod. approuvée par le CF le 8 juin 2012, en vigueur depuis
 le 13 sept. 2012 (RO 2012 4503).
-Nouvelle teneur selon la mod. approuvée par le CF le 8 juin 2012, en vigueur depuis le 13
-sept. 2012 (RO 2012 4503).
+Nouvelle teneur selon la mod. approuvée par le CF le 8 juin 2012, en vigueur depuis le
+13 sept. 2012 (RO 2012 4503).
 
 7
 
@@ -2890,9 +2892,13 @@ comprenant des représentants des autorités compétentes, des associations nati
 
 0.631.252.512
 
-66
-
 Régime général
+
+Croquis no 1
+Exemple de charnière et de dispositif de scellement douanier pour les portes
+de véhicules munis de compartiments de chargements calorifugés
+
+66
 
 Convention TIR 1975
 
@@ -3285,30 +3291,47 @@ Règlement.
 Convention TIR 1975
 
 0.631.252.512
+Première partie – Croquis No 1
+
+Bâche faite de plusieurs pièces
+(Assemblage par couture)
 
 79
 
 0.631.252.512
 
-80
-
 Régime général
+
+Première partie – Croquis No 2
+Bâche faite de plusieurs pièces
+
+80
 
 Convention TIR 1975
 
 0.631.252.512
+Première partie – Croquis No 3
+
+Bâche faite de plusieurs pièces
+(Assemblage par soudure)
 
 81
 
 0.631.252.512
 
-82
-
 Régime général
+
+Première partie – Croquis No 4
+Raccommodage de la bâche
+
+82
 
 Convention TIR 1975
 
 0.631.252.512
+Première partie – Croquis No 5
+
+Spécimen d'embout
 
 83
 
@@ -3584,13 +3607,25 @@ portera le numéro ou les numéros d’ordre du constructeur du conteneur ou des
 
 0.631.252.512
 
-92
-
 Régime général
+
+Appendice 1 de la deuxième partie
+Modèle No I
+
+Plaque d’agrément
+(version anglaise)
+
+92
 
 Convention TIR 1975
 
 0.631.252.512
+Appendice 1 de la deuxième partie
+
+Modèle No I
+
+Plaque d’agrément
+(version française)
 
 93
 
@@ -3599,26 +3634,144 @@ Convention TIR 1975
 Régime général
 
 Appendice 2 de la deuxième partie
-Modèle No II 62
+Modèle No II
+
+Convention douanière relative au transport international de
+marchandises sous le couvert de carnets TIR (1975)
+Certificat d’agrément par type de construction
+1. Numéro du certificat62 _____________________________________________
+2. Il est certifié que le type de conteneur décrit ci-après a été agréé et que les
+conteneurs construits d’après ce type peuvent être admis pour le transport des
+marchandises sous scellement douanier.
+3. Genre du conteneur _______________________________________________
+4. Numéro ou lettres d’identification du type de construction ________________
+5. Numéro d’identification des plans de construction _______________________
+6. Numéro d’identification des spécifications de construction ________________
+7. Tare ___________________________________________________________
+8. Dimensions extérieures, en cm ______________________________________
+9. Caractéristiques essentielles de construction (nature des matériaux, genre de
+construction, etc.)
+_______________________________________________________________
+_______________________________________________________________
+10. Le présent certificat est valable pour tous les conteneurs construits conformément aux plans et spécifications visés ci-dessus.
+11. Délivré à _______________________________________________________
+(Nom et adresse du constructeur)
+
+qui est autorisé à apposer une plaque d’agrément sur chaque conteneur du type
+agréé construit par ses soins.
+A ___________________________ , le _________________________ 19 ____
+(Lieu)
+
+(Date)
+
+Par ________________________________________________________________
+(Signature et cachet de l’organisation ou du service émetteur)
+
+(Voir avis au verso)
 
 62
 
 94
 
-Ce modèle, publié au RO 1978 1281, n’est pas reproduit dans le présent recueil.
+Indiquer les lettres et les chiffres qui seront apposés sur la plaque d’agrément (voir
+alinéa b) du paragraphe 5 de la deuxième partie de l’annexe 7 à la Convention douanière
+relative au transport international de marchandises sous le couvert de carnets TIR, 1975).
 
 Convention TIR 1975
 
 0.631.252.512
-Appendice 3 de la deuxième partie
 
-Modèle No III 63
+Avis important
+(Paragraphes 6 et 7 de la deuxième partie de l’annexe 7 de la Convention douanière
+relative au transport international de marchandises sous carnets TIR, 1975)
+6. Si un conteneur ne satisfait plus aux conditions techniques prescrites pour
+son agrément, il devra, avant de pouvoir être utilisé pour le transport de
+marchandises sous scellement douanier, être remis dans l’état qui lui avait
+valu l’agrément, de manière à satisfaire à nouveau à ces conditions techniques.
+7. Lorsque les caractéristiques essentielles d’un conteneur sont modifiées, ce
+conteneur ne sera plus couvert par l’agrément accordé et devra être agréé
+de nouveau par l’autorité compétente avant de pouvoir être utilisé pour le
+transport de marchandises sous scellement douanier.
+
+95
+
+0.631.252.512
+
+Régime général
+
+Appendice 3 de la deuxième partie
+Modèle No III
+
+Convention douanière relative au transport international de
+marchandises sous le couvert de carnets TIR (1975)
+Certificat d’agrément accordé à un stade postérieur à la fabrication
+1. Numéro du certificat63 _____________________________________________
+2.
+3.
+
+Il est certifié que le(s) conteneur(s) ci-après a (ont) été agréé(s) pour le transport
+de marchandises sous scellement douanier.
+Genre du (des) conteneur(s) ________________________________________
+
+5.
+
+Numéro d’ordre attribué au(x) conteneur(s) par le constructeur _____________
+Tare ___________________________________________________________
+
+6.
+
+Dimensions extérieures, en cm ______________________________________
+
+7.
+
+Caractéristiques essentielles de construction (nature des matériaux, genre de
+construction, etc.)
+
+4.
+
+__________________________________________________________
+__________________________________________________________
+8.
+
+Délivré à _______________________________________________________
+(Nom et adresse du demandeur)
+
+qui est autorisé à apposer une plaque d’agrément sur le(s) conteneur(s) indiqué(s) ci-dessus.
+A ___________________________ , le _________________________ 19_____
+(Lieu)
+
+(Date)
+
+Par ________________________________________________________________
+(Signature et cachet de l’organisation ou du service émetteur)
+
+(Voir avis au verso)
 
 63
 
-Ce modèle, publié au RO 1978 1281, n’est pas reproduit dans le présent recueil.
+96
 
-95
+Indiquer les lettres et les chiffres qui seront apposés sur la plaque d’agrément (voir
+alinéa b) du paragraphe 5 de la deuxième partie de l’annexe 7 à la Convention douanière
+relative au transport international de marchandises sous le couvert de carnets TIR, 1975).
+
+Convention TIR 1975
+
+0.631.252.512
+
+Avis important
+(Paragraphes 6 et 7 de la deuxième partie de l’annexe 7 de la Convention douanière
+relative au transport international de marchandises sous carnets TIR, 1975)
+6. Si un conteneur ne satisfait plus aux conditions techniques prescrites pour
+son agrément, il devra, avant de pouvoir être utilisé pour le transport de
+marchandises sous scellement douanier, être remis dans l’état qui lui avait
+valu l’agrément, de manière à satisfaire à nouveau à ces conditions techniques.
+7. Lorsque les caractéristiques essentielles d’un conteneur sont modifiées, ce
+conteneur ne sera plus couvert par l’agrément accordé et devra être agréé
+de nouveau par l’autorité compétente avant de pouvoir être utilisé pour le
+transport de marchandises sous scellement douanier.
+
+97
 
 0.631.252.512
 
@@ -3646,13 +3799,17 @@ recouvert d’une seule bâche et satisfaisant aux conditions de transport sous
 scellement douanier, il ne sera pas exigé de certificat d’agrément distinct ou
 de plaque d’agrément distincte pour cet ensemble.
 
-96
+98
 
 Convention TIR 1975
 
 0.631.252.512
 
-97
+Troisième partie
+Dispositif de fixation d’une bâche autour des ferrures de coin
+Le dispositif reproduit ci-dessous répond aux prescriptions de l’alinéa a) du paragraphe 6 de l’article 4 de la première partie.
+
+99
 
 0.631.252.512
 
@@ -3694,7 +3851,7 @@ la demande des administrations compétentes d’au moins cinq Etats qui sont Par
 contractantes.
 64
 
-98
+100
 
 Mise à jour selon la mod. approuvée par le CF le 14 mars 1994 (RO 1994 1161), la mod.
 du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998 (RO 2003 664 663;
@@ -3736,7 +3893,7 @@ a)
 supervise l’application de la Convention, y compris le fonctionnement du
 système de garantie, et exerce les fonctions qui lui sont confiées par le Comité de gestion;
 
-99
+101
 
 0.631.252.512
 
@@ -3796,7 +3953,7 @@ est fait référence dans l’art. 6 de la Convention. Ces organisations interna
 le droit de participer aux sessions de la Commission de contrôle TIR en qualité
 d’observateurs, à moins que le Président n’en décide autrement. Si nécessaire, toute
 autre organisation peut, à l’invitation du Président, participer en qualité d’observateur aux sessions de la Commission.
-100
+102
 
 Convention TIR 1975
 
@@ -3815,7 +3972,7 @@ montant doit être approuvé par le Comité de gestion.
 (2) Les modalités du financement du fonctionnement de la Commission de contrôle
 TIR et du secrétariat TIR doivent être approuvées par le Comité de gestion.
 
-101
+103
 
 0.631.252.512
 
@@ -3872,14 +4029,16 @@ iii) vérifier continûment et, en particulier, avant de demander que des person
 soient habilitées à accéder au régime TIR, le respect par ces personnes des
 conditions et prescriptions minimales stipulées dans la deuxième partie de la
 présente annexe;
-
 65
 
-102
+104
 
 Introduite par la mod. du 27 juin 1997, approuvée par l’Ass. féd. le 24 sept. 1998,
-(RO 2003 664; FF 1998 3293). Mise à jour selon la mod. en vigueur pour la Suisse depuis
-le 1er janv. 2012 (RO 2012 6925).
+(RO 2003 663 664; FF 1998 3293). Mise à jour selon la mod. approuvée par le CF le
+21 déc. 2005, en vigueur pour la Suisse depuis le 1er avril 2006 (RO 2006 1157),
+la mod. en vigueur pour la Suisse depuis le 1er janv. 2012 (RO 2012 6925) et la mod.
+approuvée par le DFF le 26 juin 2013, en vigueur pour la Suisse le 10 oct. 2013
+(RO 2013 2789).
 
 Convention TIR 1975
 
@@ -3926,7 +4085,7 @@ elle est établie les auront acceptées.
 à l’art. 11, de verser les sommes visées aux par. 1 et 2 de l’art. 8, elle doit, conformément aux accords écrits visés à la note explicative 0.6.2bis-1 au par. 2bis de l’art. 6,
 informer l’organisation internationale de la réception de la demande.
 
-103
+105
 
 0.631.252.512
 
@@ -3975,7 +4134,7 @@ iii) dans la mesure où la législation nationale le permet, autorisera les asso
 plus restrictives pour l’accès au régime TIR, à moins que les autorités compétentes
 n’en décident autrement.
 
-104
+106
 
 0.631.252.512
 
@@ -4052,7 +4211,7 @@ Pour toute personne faisant l’objet d’une demande d’habilitation transmise
 l’association agréée, les informations ci-après, au minimum, devront être fournies
 aux autorités compétentes:
 
-105
+107
 
 0.631.252.512
 
@@ -4085,7 +4244,133 @@ ou autre (si disponible).
 (Le cas échéant) Retrait d’habilitation précédent, y compris la date, la durée
 et la nature de ce retrait.
 
-106
+Troisième partie
+Habilitation d’une organisation internationale, à laquelle renvoie
+l’art. 6, à assumer la responsabilité de l’organisation et du
+fonctionnement efficaces d’un système de garantie international et
+à imprimer et distribuer des carnets TIR
+Conditions et prescriptions
+(1) Les conditions et les prescriptions auxquelles doit satisfaire une organisation
+internationale pour être autorisée par le Comité de gestion, conformément au
+par. 2bis de l’art. 6 de la Convention, à assumer la responsabilité de l’organisation et
+du fonctionnement efficaces d’un système de garantie international et à imprimer et
+distribuer des carnets TIR sont les suivantes:
+a)
+
+Preuve de sa compétence professionnelle et de sa solidité financière aux fins
+de l’organisation et du fonctionnement efficaces d’un système de garantie
+international, et de ses capacités à s’acquitter de ses obligations au titre de la
+Convention, fournie chaque année en communiquant des états financiers
+consolidés, dûment examinés par des vérificateurs indépendants ayant une
+réputation internationale.
+
+b)
+
+Absence d’infractions graves ou répétées à la législation douanière ou fiscale.
+
+(2) Comme le prévoit l’autorisation, l’organisation internationale s’engage à:
+a)
+
+Fournir aux Parties contractantes à la Convention TIR, par l’intermédiaire
+des associations nationales qui lui sont affiliées, des copies certifiées
+conformes du contrat général de garantie et la preuve de la couverture de la
+garantie.
+
+b)
+
+Informer les organes compétents de la Convention TIR des règles et des procédures de délivrance des carnets TIR par les associations nationales.
+
+108
+
+Convention TIR 1975
+
+0.631.252.512
+
+c)
+
+Fournir tous les ans aux organes compétents de la Convention TIR des données sur les demandes de paiement soumises, en suspens, réglées avec paiement ou réglées sans paiement.
+
+d)
+
+Fournir aux organes compétents de la Convention TIR des informations
+complètes sur le fonctionnement du régime TIR notamment, mais pas seulement des renseignements à jour et bien fondés sur les tendances révélées
+par le nombre d’opérations TIR non terminées et de demandes de paiement
+soumises, en suspens, réglées avec paiement ou réglées sans paiement qui
+pourraient faire douter du bon fonctionnement du régime TIR ou rendre plus
+difficile le maintien en vigueur du système de garantie international.
+
+e)
+
+Fournir aux organes compétents de la Convention TIR des données statistiques sur le nombre de carnets TIR distribués à chaque Partie contractante,
+ventilées par type.
+
+f)
+
+Fournir à la Commission de contrôle TIR des explications détaillées sur les
+prix des carnets TIR appliqués par l’organisation internationale pour chaque
+type de carnet TIR;
+
+g)
+
+Prendre toutes les mesures possibles pour réduire le risque de contrefaçon
+des carnets TIR.
+
+h)
+
+Prendre les mesures correctives appropriées pour remédier aux lacunes ou
+défauts constatés dans les carnets TIR et en rendre compte à la Commission
+de contrôle TIR.
+
+j)
+
+Intervenir en collaborant sans réserve dans les affaires où la Commission de
+contrôle TIR est appelée à faciliter le règlement d’un différend.
+
+k)
+
+Veiller à ce que les problèmes soulevés par une activité frauduleuse ou quelque autre difficulté rencontrée dans l’application de la Convention TIR
+soient immédiatement portés à l’attention de la Commission de contrôle
+TIR.
+
+l)
+
+Gérer le système de contrôle des carnets TIR, prévu à l’annexe 10 de la
+Convention, avec les associations garantes nationales qui lui sont affiliées et
+les autorités douanières, et saisir les Parties contractantes et les organes
+compétents de la Convention TIR des problèmes rencontrés dans le fonctionnement du système.
+
+m) Fournir aux organes compétents de la Convention TIR des données et des
+informations statistiques sur les résultats obtenus par les Parties contractantes avec le système de contrôle prévu à l’annexe 10.
+n)
+
+Conclure, au minimum deux mois avant la date provisoire de l’entrée en
+vigueur ou du renouvellement de l’autorisation accordée en vertu du par. 2bis
+de l’art. 6 de la Convention, avec le secrétariat de la Commission économique des Nations Unies pour l’Europe, mandaté par le Comité de gestion et
+agissant en son nom, un accord écrit qui prévoira l’acceptation par l’organisation internationale de ses fonctions définies dans le présent paragraphe.
+
+109
+
+0.631.252.512
+
+Régime général
+
+(3) Lorsque l’organisation internationale est informée par une association garante
+d’une demande de paiement, elle doit, dans un délai de trois (3) mois, informer
+l’association garante de sa position au sujet de la demande.
+(4) Toute information de nature confidentielle ou fournie à titre confidentiel obtenue directement ou indirectement par l’organisation internationale en vertu de la
+Convention est couverte par le secret professionnel et ne peut être utilisée ou traitée
+à des fins commerciales ni à aucune autre fin que celle pour laquelle elle a été fournie, ni divulguée à des tiers, sans la permission expresse de la personne ou de
+l’autorité qui l’a fournie. Toutefois, cette information peut être transmise sans permission aux autorités compétentes des Parties contractantes à la Convention lorsque
+ces dernières y sont contraintes ou autorisées conformément aux dispositions du
+droit national ou du droit international en vigueur, ou dans le cadre de procédures
+judiciaires. La divulgation ou la communication d’informations doit se dérouler dans
+le respect intégral des dispositions applicables à la protection des données.
+(5) Le Comité de gestion a le droit de révoquer l’autorisation accordée conformément au par. 2bis de l’art. 6 de la Convention en cas de manquement aux conditions
+et prescriptions ci-dessus. Dans le cas où le Comité de gestion déciderait de révoquer l’autorisation, la décision deviendrait effective au plus tôt six (6) mois après la
+date de la révocation.
+(6) L’habilitation d’une organisation internationale dans les conditions énoncées cidessus ne préjuge pas des responsabilités et engagements incombant à cette organisation en vertu de la Convention.
+
+110
 
 Convention TIR 1975
 
@@ -4131,7 +4416,7 @@ h) Numéro de la page.
 Introduite par la mod. approuvée par le CF le 3 mai 2006, en vigueur depuis le
 12 août 2006 (RO 2007 1187).
 
-107
+111
 
 0.631.252.512
 2)
@@ -4158,7 +4443,7 @@ Une organisation internationale donne aux autorités douanières l’accès à l
 base de données des carnets TIR terminés ainsi qu’à celle des carnets TIR
 invalidés.
 
-108
+112
 
 0.631.252.512
 
@@ -4257,7 +4542,7 @@ de colis
 
 Autres:
 
-109
+113
 
 0.631.252.512
 
@@ -4343,7 +4628,7 @@ signature
 Date:
 *
 
-110
+114
 
 Veuillez noter que ces données se réfèrent au bureau de douane de destination où
 l’opération TIR s’est terminée.»
@@ -4538,7 +4823,7 @@ RO 1978 1281, 1979 1258, 1980 1716, 1981 1434, 1982 1445, 1983 246, 1984 570 875
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
 (www.dfae.admin.ch/traites).
 
-111
+115
 
 0.631.252.512
 
@@ -4765,7 +5050,7 @@ Union européenne
 1985
 1983
 
-112
+116
 
 Entrée en vigueur
 
@@ -4808,10 +5093,10 @@ et en anglais pourront être consultés à l’adresse du site Internet des Nati
 http://untreaty.un.org/ ou obtenus à la Direction du droit international public (DDIP),
 Section des traités internationaux, 3003 Berne.
 
-113
+117
 
 0.631.252.512
 
-114
+118
 
 Régime général
