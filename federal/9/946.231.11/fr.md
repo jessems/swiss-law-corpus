@@ -4,8 +4,8 @@ sr: "946.231.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/710"
 title: "Ordonnance du 29 novembre 2002 sur le commerce international des diamants bruts (Ordonnance sur les diamants)"
 lang: "fr"
-version: "2013-07-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20130715/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20130715-fr-pdf-a.pdf"
+version: "2013-10-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/710/20131010/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2002-710-20131010-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -13,7 +13,7 @@ format: "pdf"
 Ordonnance
 sur le commerce international des diamants bruts
 (Ordonnance sur les diamants)
-du 29 novembre 2002 (Etat le 15 juillet 2013)
+du 29 novembre 2002 (Etat le 10 octobre 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos1,
@@ -265,11 +265,12 @@ Israël
 Japon
 Kazakhstan
 Laos
-
 Lesotho
+
 Liban
 Libéria
 Malaisie
+Mali
 Maurice
 Mexique
 Namibie
@@ -304,8 +305,8 @@ du 4 mai 2004 (RO 2004 2415), du 30 juin 2004 (RO 2004 3387), du 13 juil. 2004
 du 28 nov. 2006 (RO 2006 4865), du 19 fév. 2007 (RO 2007 509), du 24 mai 2007
 (RO 2007 2423), du 28 août 2007 (RO 2007 4155), du 11 déc. 2007 (RO 2007 6877),
 du 27 janv. 2009 (RO 2009 489), du 30 janv. 2012 (RO 2012 613), du 26 oct. 2012
-(RO 2012 5835), du 25 mars 2013 (RO 2013 951) et du 1er juin 2013, en vigueur depuis
-le 15 juil. 2013 (RO 2013 2153).
+(RO 2012 5835), du 25 mars 2013 (RO 2013 951), du 1er juin 2013 (RO 2013 2153)
+et du 23 sept. 2013, en vigueur depuis le 10 oct. 2013 (RO 2013 3271).
 
 5
 
