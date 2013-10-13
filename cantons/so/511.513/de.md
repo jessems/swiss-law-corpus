@@ -1,212 +1,245 @@
 ---
 jurisdiction: "SO"
 number: "511.513"
-title: "Vereinbarung zwischen dem Kanton Solothurn und dem Grenzwachtkorps I über die gegenseitige Zusammenarbeit"
+title: "Verwaltungsvereinbarung zwischen dem Kanton Solothurn und der Schweizerischen Eidgenossenschaft, vertreten durch das Finanzdepartement, über die Zusammenarbeit zwischen der Polizei Kanton Solothurn und dem Grenzwachtkorps bzw. der Eidgenössischen Zollverwaltung"
 lang: "de"
-version: "2001-12-14"
-source: "https://www.lexfind.ch/tolv/76483/de"
+version: "2013-10-14"
+source: "https://bgs.so.ch/api/de/texts_of_law/511.513/versions/4210/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15307"
-format: "pdf"
+format: "lexwork"
 ---
 
 511.513
-Vereinbarung zwischen dem Kanton
-Solothurn und dem Grenzwachtkorps I
-über die gegenseitige Zusammenarbeit
-Der Regierungsrat des Kantons Solothurn und die Eidgenössische Oberzolldirektion haben in Übereinstimmung mit den Polizei-, Untersuchungsund Justizbehörden des Kantons Solothurn, nachfolgend die Parteien
-genannt, in Anbetracht,
-- dass an der Grenze die Straftaten nach Strafgesetzbuch, die Widerhandlungen im Ausländerrecht und die Verstösse gegen das Strassenverkehrsgesetz zunehmen,
-- dass für die wirksame Bekämpfung der Rechtsverletzungen eine intensivere Zusammenarbeit sowie die Nutzung von Synergien nötig ist,
-- dass die Schweiz am 11. Mai 1998 mit Frankreich ein Abkommen über
-die grenzüberschreitende Zusammenarbeit in Justiz-, Polizei- und Zollsachen abgeschlossen hat,
-- dass die Schweiz am 28. Oktober 1998 mit Frankreich ein Abkommen
-über die Rückübernahme von Personen mit unbefugtem Aufenthalt
-abgeschlossen hat,
-- dass der Bundesrat das Grenzwachtkorps beauftragt hat, Schwergewichte auf die Grenzfahndung, die Bekämpfung der grenzüberschreitenden Kriminalität, den Migrationsbereich und die Bekämpfung des
-organisierten Betäubungsmittelschmuggels zu setzen,
-- dass der Kanton Solothurn nur beschränkte Mittel für grenzpolizeiliche
-Aufgaben besitzt, um alle in ihren Zuständigkeitsbereich fallenden
-Rechtsverletzungen zu bearbeiten,
-- dass der gegenseitige Wille besteht, die bereits vorhandene Zusammenarbeit zu verstärken und die Modalitäten der Zusammenarbeit
-zwischen der Polizei Kanton Solothurn und dem Grenzwachtkorps I zu
-vereinfachen;
 
-v gestützt auf die gesetzlichen Bestimmungen von
--
+Verwaltungsvereinbarung zwischen dem Kanton Solothurn und der Schweizerischen Eidgenossenschaft, vertreten durch das Finanzdepartement, über die Zusammenarbeit zwischen der Polizei Kanton Solothurn und dem Grenzwachtkorps bzw. der Eidgenössischen Zollverwaltung
 
-Artikel 59 und 137 des Zollgesetzes vom 1. Oktober 1925 (ZG)
-Artikel 1, 2 und 4 des Grenzwachtreglementes vom 31. Dezember 1983
-(GR)
-§ 75 der Strafprozessordnung des Kantons Solothurn vom 7. Juni 1970
-(StPO)
-§ 20 des Gesetzes über die Kantonspolizei vom 23. September 1990
-Artikel 136 und 137 der Verordnung über die Zulassung von Personen
-und Fahrzeugen zum Strassenverkehr vom 27. Oktober 1976 (VZV)
-und die Resolution der Polizeidirektoren des Nordwestschweizer Polizeikonkordates vom 07.09.1998
+Vom 14.10.2013 (Stand 14.10.2013)
 
-folgende Bestimmungen vereinbart:
+# A Allgemeiner Teil: Grundsätze der Zusammenarbeit
 
-1
+###### Artikel 1 Zweck
 
-511.513
-Titel I
-Begriffe und Zielsetzungen der
-Zusammenarbeit
-1. Zuständige Dienststellen
-Die zuständigen Dienststellen im Sinne dieser Vereinbarung sind, soweit
-betroffen:
--
+<sup>1</sup> Diese Vereinbarung regelt die Zusammenarbeit zwischen der Polizei Kanton Solothurn (Kapo) und dem Grenzwachtkorps (GWK) mit dem Ziel, das Sicherheitssystem der Schweiz unter den Abkommen von Schengen und Dublin zu definieren und dabei sicher zu stellen, dass die Synergien, die sich bei der Aufgabenerfüllung beider Parteien erzielen lassen, im Sinne einer Verbesserung der inneren Sicherheit optimal genutzt werden.
 
-für die kantonale Partei:
-- die Polizei Kanton Solothurn;
+###### Artikel 2 Verantwortlichkeiten
 
--
+<sup>1</sup> Die Führungsverantwortung für sicherheitspolizeiliche Aufgaben im Landesinnern liegt beim Kanton Solothurn. Das GWK trägt die Führungsverantwortung für die ihm durch Bundesrecht zugewiesenen Aufgaben.
 
-für die eidgenössische Partei:
-- das Grenzwachtkorps Basel
+<sup>2</sup> Kapo und GWK tragen die Einsatzverantwortung für ihre Angehörigen. Abweichende Regelungen in Bezug auf einzelne Einsätze, Aufgaben oder Personen legen die zuständigen Vorgesetzten beider Seiten im gegenseitigen Einvernehmen fest.
 
-2. Begriffe
-Im Sinne dieser Vereinbarung bedeuten:
-a) „Grenzgebiet": das Gebiet, in dem die zuständigen Territorialeinheiten
-einer der beiden Vertragsparteien gemäss direkt vereinbarten Fällen
-tätig sind und in dem es möglich ist, Überwachungs- und Kontrollmassnahmen vorzunehmen;
-b) „Überwachung": die Anwendung aller gesetzlichen, reglementarischen
-und administrativen Bestimmungen der beiden Vertragsparteien, welche die Wahrung der öffentlichen Sicherheit und Ordnung betreffen,
-insbesondere die Grenzfahndung, die grenzüberschreitende Kriminalität, den Kampf gegen den unerlaubten Handel, die illegale Einwanderung und/oder die illegale Auswanderung.
+<sup>3</sup> Das GWK führt die ihm durch den Kanton Solothurn übertragenen Aufgaben nach Teil B.2 und B.3 im Einsatzraum gemäss Artikel 10 selbständig aus.
 
-3. Zielsetzungen der Zusammenarbeit
-3.1. Die Parteien führen - unter Wahrung der Aufgabe der örtlich zuständigen Verwaltungs- und Justizbehörden - eine intensivere Zusammenarbeit der mit den Polizei- und Zollaufgaben betrauten Dienststellen
-ein.
-3.2. Die Zusammenarbeit wird im Rahmen der bestehenden Strukturen
-und in den durch die Parteien vereinbarten Zuständigkeiten ausgeübt.
+###### Artikel 3 Rechtliche Grundlagen
 
-2
+<sup>1</sup> Die Angehörigen der Kapo und des GWK richten sich bei der Erfüllung ihrer Aufgaben nach dem massgebenden Recht des Bundes und des Kantons Solothurn. Zum Zeitpunkt des Abschlusses der Vereinbarung fallen darunter insbesondere die folgenden Erlasse:
 
-511.513
-Titel II
-Formen der Zusammenarbeit
-4. Erledigung durch das Grenzwachtkorps
-4.1. Personen-, Sach- und Fahrzeugfahndung
-- Insbesondere hinsichtlich Verhaftsbefehl, Fernhaltemassnahmen,
-Eröffnung von Einreisesperren und Aufenthaltsnachforschung.
-4.2. Widerhandlungen gegen das Betäubungsmittelgesetz
-- Anzeigeerstattung von Konsumenten mit Betäubungsmittel zum
-Eigenkonsum.
-4.3. Widerhandlungen gegen das ANAL
-- Insbesondere die Ahndung von illegaler Ein- und Ausreise allenfalls
-mit gefälschten, verfälschten oder nicht zustehenden Ausweispapieren.
-4.4. Widerhandlungen gegen das Strassenverkehrsgesetz
-- Übertretungen, welche im Zusammenhang mit der grenzpolizeilichen Tätigkeit zur Kenntnis gelangen. Insbesondere Fahren ohne
-Versicherungsschutz, Missachtung des Sonntags- und Nachtfahrverbots, Verbotenes Einführen/Mitführen eines Radarwarngerätes
-und nach dem OBG Ziffer 100, 300, 332 und 402.
-4.5. Widerhandlungen gegen das eidg. Waffengesetz
+- 1. Bundesbeschluss vom 17. Dezember 2004 über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin (BBL 2005/7149; Artikel 1 Absatz 3)
+- 2. Zollgesetz vom 18. März 2005 (ZG, Art. 96, 97 und 100ff.)[^1] sowie Ausführungserlasse
+- 3. Bundesgesetz vom 16. Dezember 2005 über die Ausländerinnen und Ausländer (AuG)[^2] sowie eidgenössische und kantonale Ausführungserlasse
+- 4. Asylgesetz vom 26. Juni 1998 (AsylG)[^3] sowie Einführungsverordnung zum Bundesgesetz über Ausländerinnen und Ausländer und zum Asylgesetz (EAuV)[^4]
+- 5. Bundesgesetz über die Verantwortlichkeit des Bundes sowie seiner Behördemitglieder und Beamten (Verantwortlichkeitsgesetz VG) vom 14. März 1958[^5]
+- 6. Verordnung des EFD vom 4. April 2007 über den Einsatz von Bildaufnahme, Bildaufzeichnungs- und anderen Überwachungsgeräten durch die eidgenössische Zollverwaltung
+- 7. Verordnung des EFD vom 4. April 2007 über die Bearbeitung von Personendaten in der Eidgenössischen Zollverwaltung (Datenbearbeitungsverordnung EZV)
+- 8. Schweizerische Strafprozessordnung vom 5. Oktober 2007 (StPO)[^6]
+- 9. Strassenverkehrsgesetz vom 19. Dezember 1958 (SVG)[^7] sowie Ausführungserlasse
+- 10. Ordnungsbussengesetz vom 24. Juni 1970 (OBG)[^8]
+- 11. Strafgesetzbuch vom 21. Dezember 1937 (StGB)[^9]
+- 12. Einführungsgesetz zur Schweizerischen Strafprozessordnung und zur Schweizerischen Jugendstrafprozessordnung vom 10. März 2010 (EG StPO)[^10]
+- 13. Gesetz über die Kantonspolizei vom 23. September 1990 (KapoG)[^11]
+- 14. Verordnung über den Strassenverkehr vom 3. März 1978[^12]
+- 15. Dienstreglement der Kantonspolizei Solothurn vom 21. Mai 1991 (DR)[^13]
+- 16. Informations- und Datenschutzgesetz vom 21. Februar 2001 (InfoDG)[^14]
+- 17. Verantwortlichkeitsgesetz vom 26. Juni 1966[^15]
+- 18. Gesetz über den Rechtsschutz in Verwaltungssachen vom 15. November 1970[^16]
 
-5. Zusammenarbeit auf Ersuchen
-5.1. Die Parteien verpflichten sich dahingehend, dass ihre Dienststellen
-einander nach ihrer jeweiligen Zuständigkeit im Interesse der Prävention, Bekämpfung und der Aufklärung von strafbaren Handlungen
-Hilfe leisten, sofern ein Ersuchen oder dessen Erledigung nicht den
-Polizei- und Justizbehörden vorbehalten ist und die Erledigung nicht
-die Ergreifung von Zwangsmassnahmen durch die ersuchende Partei
-erfordert.
-5.2. Die in Ziffer 1 aufgeführten Dienststellen können im Rahmen ihrer
-jeweiligen Zuständigkeit Ersuchen um Zusammenarbeit betreffend die
-Wahrung der öffentlichen Sicherheit und Ordnung, den Kampf gegen
-den unerlaubten Handel (Betäubungsmittel, Waffen usw.) und die illegale Einwanderung einander direkt übermitteln.
-5.3. Die Übermittlung wird direkt von der Alarmzentrale der Polizei Kanton Solothurn zu einer bezeichneten Einsatzleitstelle des Grenzwachtkorps oder umgekehrt getätigt.
-5.4. Im Alarmwesen arbeiten die Parteien gemäss den bestehenden Weisungen und Vereinbarungen zusammen.
-5.5. Jede Einsatzeinheit sorgt für einen regelmässigen Nachrichtenaustausch mit den ihr entsprechenden Einheiten der anderen Partei.
-5.6. Auf, die Zurverfügungstellung von Grenzwachtbeamten für den Polizeidienst und umgekehrt wird grundsätzlich verzichtet.
+###### Artikel 4 Informationsaustausch und Koordination der Einsätze
 
-3
+<sup>1</sup> Die Kapo und das GWK tauschen Lageanalysen und Erkenntnisse aus, die für die Erfüllung der gemeinsamen Aufgaben im Bereich der inneren Sicherheit von Belang sind.
 
-511.513
-6. Übrige Zusammenarbeit
-In allen nicht durch die Parteien vereinbarten Fällen gemäss Ziffer 4.1 bis
-4.5 dieser Vereinbarung gelten die bisherigen Bestimmungen.
+<sup>2</sup> Die Kapo stellt dem GWK die zur Erfüllung der Aufgaben gem. Artikel 18-23 erforderlichen Weisungen, Dienstbefehle und allgemeinen Informationen zu.
 
-7. Regelmässige Treffen zwischen den Verantwortlichen
-Die Verantwortlichen der sich entsprechenden Parteien treffen sich regelmässig.
+<sup>3</sup> Jede in Anwendung dieser Vereinbarung mitgeteilte Information ist vertraulich zu behandeln. Sie fällt unter das Amtsgeheimnis und geniesst denselben Schutz, den die Partei, welche sie erhalten hat, ähnlichen Informationen zukommen lässt.
 
-Titel III
-Allgemeine Bestimmungen
-8. Verbreitung von Informationen
-Die Dienststellen der Parteien:
-- teilen sich Organigramme und Angaben der in dieser Vereinbarung
-genannten Parteien mit;
-- tauschen ihre Fachpublikationen sowie zur Erfüllung der Aufgaben
-erforderlichen Nachrichtenbulletins
+<sup>4</sup> Die Kapo und das Regionenkommando I des GWK koordinieren die Schwergewichte bei der Einsatzplanung, bei Verkehrs-, Personen- und Zollkontrollen.
 
-9. Regelmässige Besuche und Seminare
--
+<sup>5</sup> Wo die eingesetzte Technik es erlaubt, werden die Fahrzeuge des GWK und der Kapo in den Einsatzzentralen gegenseitig sichtbar gemacht. Wo dies nicht möglich ist, erfolgt die gegenseitige Information über die Standorte der Einsatzmittel über Funk, Telefon oder auf andere geeignete Weise.
 
-Die Parteien organisieren gegenseitige Besuche zwischen den entsprechenden Einheiten.
-Die Leitungen der Parteien können von der anderen Partei bestimmte
-Beamte einladen, an ihren fachlichen Seminaren und anderen Arten der
-Fortbildung teilzunehmen.
+###### Artikel 5 Gemeinsame Aktionen und Kontrollen
 
-10. Datenschutz
--
+<sup>1</sup> Es können gemeinsame oder gemischte Patrouillen eingesetzt werden, welche die Aufgaben beider Seiten erfüllen.
 
--
+<sup>2</sup> Gemeinsame Aktionen und Kontrollen Kapo / GWK werden im Einsatzraum durch die jeweilige Einsatzleitung koordiniert.
 
--
+<sup>3</sup> Auf gemeinsamen oder gemischten Patrouillen, gemeinsamen Aktionen und Kontrollen sind die Angehörigen des GWK zu denselben sicherheitspolizeilichen Amtshandlungen gemäss §§ 2 und 4 des Gesetzes über die Kantonspolizei ermächtigt und verpflichtet wie die Angehörigen der Kapo.
 
-4
+###### Artikel 6 Gegenseitige Unterstützung
 
-Personendaten werden in den von dieser Vereinbarung geregelten
-Zusammenarbeitsbereichen nach Massgabe der international, national
-und kantonal geltenden Datenschutzbestimmungen bearbeitet.
-Jede in Anwendung dieser Vereinbarung mitgeteilte Information ist
-nach den in jeder Partei anwendbaren Regeln vertraulich zu behandeln.
-Sie fällt unter das Amtsgeheimnis und geniesst denselben Schutz, den
-die Partei, welche sie erhalten hat, ähnlichen Informationen zukommen
-lässt.
-Personendaten, das heisst alle Angaben, die sich auf eine bestimmte
-oder bestimmbare natürliche oder juristische Person beziehen, können
-nur zwischen den nach Ziffer 1 zuständigen Dienststellen ausgetauscht
-werden.
+<sup>1</sup> Die Kapo und das GWK unterstützen sich gegenseitig bei der Erfüllung ihrer Aufgaben. Die Einsätze erfolgen nach den Grundsätzen der Gesetz-, Verhältnis- und der Zweckmässigkeit.
 
-511.513
-11. Materielle Ressourcen
--
+###### Artikel 7 Nutzung des Funknetzes Polycom
 
-Für die Erledigung der unter den Parteien gemäss Ziffer 4.1 - 4.5 direkt
-vereinbarten Fälle, stellt der Kanton Solothurn dem Grenzwachtkorps
-die nötige Infrastruktur (z.B. OBG- und Rapportunterlagen usw.) zur
-Verfügung.
+<sup>1</sup> Die Kapo und das GWK nutzen für die Kommunikation zwischen ihren Einsatzkräften, wenn möglich, das Funknetz Polycom.
 
--
+###### Artikel 8 Aus- und Weiterbildung
 
-Hilfsmittel können nach Bedarf gegenseitig zur Verfügung gestellt
-werden.
+<sup>1</sup> Wo dies sinnvoll ist und den Bedürfnissen entspricht, werden Ausbildungsmassnahmen gemeinsam durchgeführt.
 
-12. Finanzielle Bestimmungen
-Die Bestimmungen dieser Vereinbarung gelten im Rahmen und in den
-Grenzen der budgetierten Finanzmittel jeder Partei.
+<sup>2</sup> Die Kommandos der Kapo und des GWK können Mitarbeitende gegenseitig zu Fachseminaren und Weiterbildungskursen einladen.
 
-13. Bestehende Weisungen
-Alle anderen Weisungen älteren Datums, welche die Zusammenarbeit der
-Parteien betreffen und dieser Vereinbarung widersprechen sind aufgehoben.
+###### Artikel 9 Zugriff auf Informationssysteme
 
-Titel IV
-Schlussbestimmungen
-14. Inkrafttreten, Dauer und Kündigung
--
+<sup>1</sup> Das GWK und die Kapo gewähren sich gegenseitig Zugriff auf die Informationssysteme, sofern dies für die Erfüllung der Aufgaben nötig und datenschutzrechtlich erlaubt ist.
 
-Mit der Unterzeichnung beider Parteien tritt diese Vereinbarung in
-Kraft.
+<sup>2</sup> Online-Zugriffe erfolgen nur beim Vorliegen einer entsprechenden formellen gesetzlichen Grundlage.
 
--
+###### Artikel 10 Einsatzraum des GWK
 
-Diese Vereinbarung wird für eine unbeschränkte Dauer abgeschlossen.
-Änderungen dieser Vereinbarung sind jederzeit möglich, müssen aber
-von beiden unterzeichneten Stellen genehmigt werden. Jede Partei
-kann die Vereinbarung, unter Einhaltung einer Frist von sechs Monaten,
-kündigen.
+<sup>1</sup> Der Einsatzraum des GWK erstreckt sich auf die Bezirke Dorneck und Thierstein, die internationalen Züge und Züge mit Grenzbezug auf der Nord-Süd-Achse sowie auf Zügen mit Grenzbezug auf der Achse des Jura-Südfusses (jeweils inkl. unmittelbar dem Bahnverkehr dienende Orte wie Perrons, nicht aber das weitere Bahnhofsareal).
 
-Vom Regierungsrat des Kantons Solothurn genehmigt am 14. Dezember
-2001.
-Von der eidgenössischen Oberzolldirektion genehmigt am 2. Juli 2001.
-Publiziert im Amtsblatt vom 1. März 2002.
+###### Artikel 11 Alarmfahndung
 
-5
+<sup>1</sup> Im Fall einer Alarmfahndung besetzt das GWK die Grenzübergänge nach taktischen Gesichtspunkten und in Absprache mit der Kapo.
+
+###### Artikel 12 Haftung
+
+<sup>1</sup> Für Schäden haftet grundsätzlich jene Partei, die sie verursacht.
+
+<sup>2</sup> Für Schäden, die Angehörige der Kapo oder GWK bei der Zusammenarbeit auf Ersuchen der andern Partei verursachen, haftet die Auftrag gebende Partei, sofern kein grobes Verschulden vorliegt.
+
+###### Artikel 13 Ersatz der Auslagen
+
+<sup>1</sup> Für Kosten und Auslagen, die der Eidgenössischen Zollverwaltung im Zusammenhang mit der gestützt auf diese Vereinbarung erfolgten Einnahmen von Geldern zu Gunsten des Kantons Solothurn entstehen, entrichtet der Kanton Solothurn der Eidgenössischen Zollverwaltung eine Entschädigung in der Höhe von 15% des eingenommenen Betrages.
+
+###### Artikel 14 Geltungsdauer und Kündigung
+
+<sup>1</sup> Diese Vereinbarung wird auf unbestimmte Zeit abgeschlossen.
+
+<sup>2</sup> Änderungen der Bestimmungen erfolgen durch die zeichnenden Vertragsparteien.
+
+<sup>3</sup> Änderungen in den Anhängen der Verwaltungsvereinbarung erfolgen gemäss Art. 16 Abs. 2.
+
+<sup>4</sup> Jede Partei kann diese Vereinbarung unter Einhaltung einer Kündigungsfrist von sechs Monaten auf das Monatsende schriftlich kündigen.
+
+###### Artikel 15 Inkrafttreten
+
+<sup>1</sup> Diese Vereinbarung tritt mit der Unterzeichnung in Kraft und ersetzt die Vereinbarung vom 19.12.2001.
+
+# B Besonderer Teil: Bereiche der Zusammenarbeit
+
+## B.1 Allgemeines
+
+###### Artikel 16 Systematik
+
+<sup>1</sup> Teil B bezeichnet abschliessend diejenigen Aufgabenbereiche, welche der Kanton Solothurn dem GWK bzw. der Eidgenössischen Zollverwaltung (EZV) zur selbständigen Erledigung überträgt sowie das anzuwendende Verfahren. Die Anhänge 1-22 sind integrierter Bestandteil der Verwaltungsvereinbarung und regeln die technischen Einzelheiten der Zusammenarbeit.
+
+<sup>2</sup> Die Anhänge werden vom Kommandant Kapo und dem Chef GWK genehmigt.
+
+###### Artikel 17 Zuständigkeit innerhalb der EZV
+
+<sup>1</sup> Fällt eine im Teil B bezeichnete Aufgabe innerhalb der EZV nicht nur in den Zuständigkeitsbereich des GWK, sondern auch des zivilen Teils der Zollverwaltung, so wird dies nachfolgend durch den Vermerk „(EZV)“ bezeichnet.
+
+## B.2 Selbständige Erledigung durch das GWK
+
+###### Artikel 18 Personen- , Sach- und Fahrzeugfahndung
+
+<sup>1</sup>
+
+- 1. Amtshilfe im Fahndungsbereich
+
+###### Artikel 19 Widerhandlungen gegen die Ausländergesetzgebung
+
+<sup>1</sup>
+
+- 2. Eröffnung und Vollzug von Wegweisungen
+- 3. Rechtswidrige Ein- und Ausreise, rechtswidriger Aufenthalt, Erwerbstätigkeit ohne Bewilligung, Fernhaltemassnahme
+- 4. Schleppertätigkeit
+- 5. Stellenantritt ohne Bewilligung bzw. Kontrolle der Meldepflicht bei Personen mit geregeltem Aufenthalt in der EU
+- 6. Gefälschte, verfälschte oder nicht zustehende Ausweise
+- 7. Ein- und Ausreise mit Ausweis N, F und S
+- 8. Rücküberstellung/Rückübernahme von Personen
+
+###### Artikel 20 Widerhandlung gegen das BetmG (EZV)
+
+<sup>1</sup>
+
+- 9. Kleinstmengen von Betäubungsmitteln (EZV)
+
+###### Artikel 21 Widerhandlung gegen die Waffengesetzgebung (EZV)
+
+<sup>1</sup>
+
+- 10. Ein- und Ausführen sowie Tragen von Waffen und Waffenbestandteilen
+
+###### Artikel 22 Widerhandlungen gegen das Strassenverkehrsrecht (EZV)
+
+<sup>1</sup>
+
+- 11. Ordnungsbussen (EZV)
+- 12. Fahren in fahrunfähigem Zustand (EZV)
+- 13. Fahren ohne Führerausweis, Missachtung von Beschränkungen oder Auflagen (EZV)
+- 14. Nichteinhalten der Arbeits- und Ruhezeitvorschriften (EZV)
+- 15. Fahrzeuge ohne gültige Kontrollschilder (EZV)
+- 16. Abgelaufene Kontrollschilder an Fahrzeugen mit provisorischer Immatrikulation CH oder FL (EZV)
+- 17. Widerhandlungen gegen die ADR/SDR Gesetzgebung (EZV)
+- 18. Nichteinhaltung des Nacht- und Sonntagsfahrverbotes (EZV)
+- 19. Übermasse und Übergewichte (Länge, Höhe, Breite, Gewicht) (EZV)
+- 20. Ein-, Aus- und Durchfuhr von Radarwarngeräten (EZV)
+- 21. Widerhandlungen im Bereich der Betriebssicherheit von Fahrzeugen (EZV)
+- 22. Ladungssicherung (EZV)
+
+###### Artikel 23 Aufgaben im Bahnverkehr i.V.m. Artikel 10
+
+<sup>1</sup>
+
+- 1. Grenzpolizeiliche Aufgaben
+- 2. Aufgaben gemäss Artikel 18-21
+- 3. Sicherheitspolizeiliche Aufgaben
+
+## B.3 Verfahren
+
+###### Artikel 24 Zuführung an die Polizei
+
+<sup>1</sup> Die Zuführung von Personen und/oder die Übergabe von Sachen an die Kapo erfolgt in gegenseitiger Absprache, insbesondere über Zeit und Ort der Übergabe sowie lediglich gestützt auf einen schriftlichen Übergaberapport.
+
+###### Artikel 25 Rapportierung
+
+<sup>1</sup> Das GWK bzw. die EZV rapportieren rechtsgenügend nach ihrem System an die zuständige Behörde.
+
+<sup>2</sup> Originale von Rapporten werden bei der EZV während 5 Jahren aufbewahrt.
+
+Genehmigt mit RRB Nr. 2013/1786 vom 24. September 2013.
+
+Inkrafttreten am 14. Oktober 2013.
+
+Publiziert im Amtsblatt vom 18. Oktober 2013.
+
+GS 2013, 44
+
+# \* Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 14.10.2013 | 14.10.2013 | Erlass | Erstfassung | GS 2013, 44 |
+
+# \* Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 14.10.2013 | 14.10.2013 | Erstfassung | GS 2013, 44 |
+
+[^1]: SR 631.0.
+[^2]: SR 142.20.
+[^3]: SR 142.31.
+[^4]: BGS 512.153.
+[^5]: SR 170.32.
+[^6]: SR 312.0.
+[^7]: SR 741.01.
+[^8]: SR 741.03.
+[^9]: SR 311.0.
+[^10]: BGS 321.3.
+[^11]: BGS 511.11.
+[^12]: BGS 733.11.
+[^13]: BGS 511.12.
+[^14]: BGS 114.1.
+[^15]: BGS 124.21.
+[^16]: BGS 124.11.
