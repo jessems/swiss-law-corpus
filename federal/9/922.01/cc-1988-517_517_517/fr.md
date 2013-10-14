@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordonnance du 29 février 1988 sur la chasse et la protection des mammifères et oiseaux sauvages (Ordonnance sur la chasse, OChP)"
 short: "OChP"
 lang: "fr"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20131001-fr-pdf-a.pdf"
+version: "2013-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20131015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20131015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ et oiseaux sauvages
 922.01
 
 (Ordonnance sur la chasse, OChP)
-du 29 février 1988 (Etat le 1er octobre 2013)
+du 29 février 1988 (Etat le 15 octobre 2013)
 
 Le Conseil fédéral suisse,
 vu la loi du 20 juin 1986 sur la chasse et la protection des mammifères et
@@ -72,10 +72,10 @@ RS 814.01
 3
 RS 455
 4
-Nouvelle teneur selon le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
 5
-Abrogé par le ch. I de l’O du 17 juin 2012, avec effet au 15 juil. 2012 (RO 2012 3683).
+Abrogé par le ch. I de l’O du 27 juin 2012, avec effet au 15 juil. 2012 (RO 2012 3683).
 
 1
 
@@ -156,11 +156,11 @@ b.
 chiens de chasse: leur dressage et leur engagement, en particulier pour la
 recherche, l’arrêt et le rapport, la chasse au terrier et la chasse au sanglier.8
 
-Nouvelle teneur selon le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
-Nouvelle teneur selon le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
-Introduit par le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
 
 922.01
@@ -234,14 +234,14 @@ corneille noire, corbeau freux, pie et geai des chênes: du 16 février au
 31 juillet; les bandes de corneilles noires ne bénéficient d’aucune période de
 protection sur les cultures qu’elles menacent de piller.
 
-Nouvelle teneur selon le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
-Nouvelle teneur selon le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
 Nouvelle teneur selon le ch. 17 de l’annexe 5 à l’O du 10 sept. 2008 sur la dissémination
 dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
 Introduit par le ch. I de l’O du 15 déc. 1997 (RO 1998 708). Nouvelle teneur selon le ch. I
-de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
+de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
 
 3
 
@@ -324,17 +324,17 @@ interventions.
 
 4
 
-Nouvelle teneur selon le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
-Nouvelle teneur selon le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
-Introduite par le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
+Introduite par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
-Introduite par le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
+Introduite par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
 Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avril 2001
 (RO 2001 1005).
-Nouvelle teneur selon le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
 Nouvelle expression selon le ch. 17 de l’annexe 5 à l’O du 10 sept. 2008 sur la
 dissémination dans l’environnement, en vigueur depuis le 1er oct. 2008 (RO 2008 4377).
@@ -418,7 +418,7 @@ le râle des genêts, le courlis cendré, la bécassine des marais;
 
 La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de
 l’O du 17 nov. 2004 sur les publications officielles (RS 170.512.1).
-Introduit par le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
 
 5
@@ -499,7 +499,7 @@ qu’on ne rencontre plus en Suisse. Pour ce faire, il faut que soit prouvé:
 RS 453.0
 Nouvelle teneur selon le ch. II 5 de l’annexe à l’O du 4 sept. 2013 sur la circulation des
 espèces de faune et de flore protégées, en vigueur depuis le 1er oct. 2013 (RO 2013 3111).
-Nouvelle teneur selon le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
 
 922.01
@@ -521,11 +521,11 @@ que le lâcher d’animaux ne portera pas préjudice à la sauvegarde de la dive
 2 L’OFEV peut, avec l’approbation des cantons, autoriser le lâcher d’animaux appar-
 
 tenant à des espèces protégées qu’on rencontre déjà en Suisse et qui sont menacées
-d’extinction. L’autorisation n’est accordée que si les conditions de l’al. 3 sont
-remplies.
+d’extinction. L’autorisation n’est accordée que si les conditions de l’al. 1 sont
+remplies.25
 3 Les animaux lâchés doivent être marqués et annoncés (art. 13, al. 4).
 
-Art. 8bis 25
+Art. 8bis 26
 
 Gestion des animaux non indigènes
 
@@ -567,11 +567,12 @@ appartenant à des espèces protégées
 
 1 Des mesures individuelles peuvent être prises pour lutter contre les animaux appar-
 
-tenant aux espèces suivantes: l’étourneau et le merle noir.26
-
+tenant aux espèces suivantes: l’étourneau et le merle noir.27
 25
+26
 
-Introduit par le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
+Erratum du 15 oct. 2013 (RO 2013 3325).
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
 
 7
@@ -583,7 +584,7 @@ Chasse
 2 Les cantons désignent les moyens et engins autorisés et déterminent qui peut pren-
 
 dre des mesures individuelles de protection, dans quelle région et à quel moment.
-Art. 1027
+Art. 1028
 
 Indemnisation et prévention des dégâts
 
@@ -609,21 +610,21 @@ restants.
 régionaux pour prévenir des dégâts causés par des lynx, des ours ou des loups.
 5 L’OFEV peut ordonner des mesures contre les castors, les loutres et les aigles si ces
 
-animaux causent des dommages importants.28
-6 …29
+animaux causent des dommages importants.29
+6 …30
 
-Art. 10bis 30
+Art. 10bis 31
 
 Plans applicables à certaines espèces animales
 
 L’OFEV établit des plans applicables aux espèces animales énumérées à l’art. 10,
 al. 1. Ceux-ci contiennent notamment des principes régissant:
 
-26
 27
 28
 29
 30
+31
 
 8
 
@@ -657,15 +658,15 @@ g.
 
 la coordination intercantonale et internationale des mesures;
 
-Nouvelle teneur selon le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
+Nouvelle teneur selon le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
 Nouvelle teneur selon le ch. I de l’O du 28 mars 2001, en vigueur depuis le 15 avril 2001
 (RO 2001 1005).
-Nouvelle teneur selon le ch. I de l’O du 15 janv. 2003, en vigueur depuis le 1er février
-2003 (RO 2003 269).
-Abrogé par le ch. I de de l’O du 17 juin 2012, avec effet au 15 juil. 2012 (RO 2012 3683).
-Introduit par le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012
-3683).
+Nouvelle teneur selon le ch. I de l’O du 15 janv. 2003, en vigueur depuis le 1er fév. 2003
+(RO 2003 269).
+Abrogé par le ch. I de de l’O du 27 juin 2012, avec effet au 15 juil. 2012 (RO 2012 3683).
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
+(RO 2012 3683).
 
 922.01
 
@@ -743,17 +744,17 @@ Exécution
 
 Art. 15
 
-Exécution de la loi sur la chasse31 par les cantons
+Exécution de la loi sur la chasse32 par les cantons
 
 Les cantons édictent des dispositions d’exécution dans un délai de cinq ans à dater de
 l’entrée en vigueur de la loi sur la chasse.
-Art. 15a32
+Art. 15a33
 
 Exécution de la loi sur la chasse par la Confédération
 
 Lorsque les autorités fédérales appliquent d’autres lois fédérales, des accords internationaux ou des décisions internationales qui touchent des objets relevant de la présente ordonnance, elles exécutent également la présente ordonnance. Elles consultent
 les cantons avant de rendre leur décision. La collaboration de l’OFEV est régie par
-les art. 62a et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration33.
+les art. 62a et 62b de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration34.
 Art. 16
 
 Statistique fédérale de la chasse
@@ -775,10 +776,10 @@ Retrait de l’autorisation de chasser
 
 L’OFEV remet chaque année aux cantons une liste des personnes auxquelles
 l’autorisation de chasser a été retirée en vertu de l’art. 20, al. 1, de la loi sur la chasse.
-31
 32
-
 33
+
+34
 
 10
 
@@ -798,13 +799,13 @@ Art. 18
 OFEV
 
 1 La surveillance de l’exécution de la loi sur la chasse incombe à l’OFEV.
-2 Il prend les décisions citées aux art. 10, al. 1 et 3, et 11, al. 1.34
+2 Il prend les décisions citées aux art. 10, al. 1 et 3, et 11, al. 1.35
 3 Il prescrit les modèles de géodonnées et les modèles de représentation minimaux
 
 pour les géodonnées de base visées par la présente ordonnance, lorsqu’il est désigné
 comme service spécialisé de la Confédération dans l’annexe 1 de l’ordonnance du 21
-mai 2008 sur la géoinformation35.36
-Art. 18bis 37
+mai 2008 sur la géoinformation36.37
+Art. 18bis 38
 
 Modification des listes aux annexes 1 et 2
 
@@ -820,27 +821,27 @@ Art. 19
 
 Abrogation du droit en vigueur
 
-L’ordonnance d’exécution de la loi fédérale du 7 juin 197138 sur la chasse et la protection des oiseaux est abrogée.
+L’ordonnance d’exécution de la loi fédérale du 7 juin 197139 sur la chasse et la protection des oiseaux est abrogée.
 Art. 20
 
 Modification du droit en vigueur
 
-…39
-Art. 2140
+…40
+Art. 2141
 Art. 22
 
 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1er avril 1988.
 
-34
-
 35
+
 36
 37
 38
 39
 40
+41
 
 Introduit par le ch. I 28 de l’O du 26 juin 1996 sur l’attribution de nouvelles compétences
 de décision dans l’administration fédérale, en vigueur depuis le 1er août 1996
@@ -848,12 +849,11 @@ de décision dans l’administration fédérale, en vigueur depuis le 1er août 
 RS 510.620
 Introduit par le ch. 14 de l’annexe 2 à l’O du 21 mai 2008 sur la géoinformation, en
 vigueur depuis le 1er juil. 2008 (RO 2008 2809).
-Introduit par le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
+Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012
 (RO 2012 3683).
 [RO 1971 850]
 Les mod. peuvent être consultées au RO 1988 517.
-Abrogé par le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 2012
-(RO 2012 3683).
+Abrogé par le ch. I de l’O du 27 juin 2012, avec effet au 15 juil. 2012 (RO 2012 3683).
 
 11
 
@@ -861,7 +861,7 @@ Abrogé par le ch. I de l’O du 17 juin 2012, en vigueur depuis le 15 juil. 201
 
 Chasse
 
-Annexe 141
+Annexe 142
 (art. 8bis, al. 2)
 
 Liste des espèces animales non indigènes dont l’importation et
@@ -916,10 +916,10 @@ Perruche à collier
 Hybrides d’animaux sauvages et domestiques
 assimilés à des animaux sauvages selon l’art. 86
 de l’ordonnance du 23 avril 2008 sur la protection
-des animaux42.
+des animaux43.
 
-41
 42
+43
 
 12
 
@@ -930,7 +930,7 @@ RS 455.1
 
 O
 
-Annexe 243
+Annexe 244
 (art. 8bis, al. 2)
 
 Liste des espèces animales non indigènes dont l’importation et
@@ -946,7 +946,7 @@ Ecureuil gris
 Erismature rousse
 Rapaces hybrides
 
-43
+44
 
 Introduite par l’O du 27 juin 2012, en vigueur depuis le 15 juil. 2012 (RO 2012 3683).
 

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1988/517_517_517"
 title: "Ordinanza del 29 febbraio 1988 sulla caccia e la protezione dei mammiferi e degli uccelli selvatici (Ordinanza sulla caccia, OCP)"
 short: "OCP"
 lang: "it"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20131001-it-pdf-a.pdf"
+version: "2013-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/517_517_517/20131015/it/pdf-a/fedlex-data-admin-ch-eli-cc-1988-517_517_517-20131015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
