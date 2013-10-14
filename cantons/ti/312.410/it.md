@@ -1,19 +1,20 @@
 ---
 jurisdiction: "TI"
 number: "312.410"
-title: "Regolamento della Legge di applicazione e complemento della Legge federale concernente l’aiuto alle vittime di reati"
+title: "Regolamento della legge di applicazione e complemento della legge federale concernente l’aiuto alle vittime di reati"
 lang: "it"
-version: "2010-12-24"
-source: "https://www.lexfind.ch/tolv/103904/it"
+version: "2013-10-15"
+source: "https://www.lexfind.ch/tolv/103911/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19982"
 format: "pdf"
 ---
 
-3.3.3.5.1
+312.410
+
 Regolamento
-della Legge di applicazione e complemento della Legge federale
-concernente l’aiuto alle vittime di reati1
-(RLACLAV)
+della legge di applicazione e complemento della legge federale
+concernente l’aiuto alle vittime di reati
+(RLACLAV)1
 (del 21 dicembre 2010)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
@@ -21,8 +22,7 @@ richiamata
 la Legge di applicazione e complemento della Legge federale concernente l’aiuto alle vittime
 di reati;
 ritenuto che i termini utilizzati in tutto il regolamento sono da intendere sia al maschile che al
-2
-femminile;
+femminile;2
 decreta:
 Capitolo primo
 Competenze
@@ -53,26 +53,29 @@ Vicepresidente.
 3Per quanto non disciplinato diversamente dal presente regolamento valgono le norme del
 Regolamento concernente le commissioni, i gruppi di lavoro e le rappresentanze presso enti di
 nomina del Consiglio di Stato del 6.5.2008.
-Ufficio delle famiglie e dei minorenni (UFaM)
-1L’Ufficio delle famiglie e dei minorenni assicura le prestazioni di consulenza, di aiuto
-Art. 3
-immediato e di aiuto a più lungo termine ai sensi degli art. 12 e segg. LAV ad eccezione delle
-decisioni di contributo alle spese per l’aiuto a più lungo termine ai sensi dell’art. 16 LAV. L’UFaM,
-e per esso il suo Delegato, si avvale al suo interno del servizio per l’aiuto alle vittime di reati.
-2L’UFaM può avvalersi di terzi per l’erogazione delle prestazioni di cui agli art. 12 e segg. LAV.
-3In particolare l’UFaM:
-a) decide sulle richieste di sussidio per le attività di sensibilizzazione, prevenzione, informazione
-e formazione sui problemi legati alla violenza e ai maltrattamenti ai sensi dell’art. 5a LACLAV;
+Ufficio dell’aiuto e della protezione (UAP)3
+1L’Ufficio dell’aiuto e della protezione (UAP) assicura le prestazioni di consulenza, di
+Art. 34
+aiuto immediato e di aiuto a più lungo termine ai sensi degli art. 12 e segg. LAV ad eccezione delle
+decisioni di contributo alle spese per l’aiuto a più lungo termine ai sensi dell’art. 16 LAV. L’UAP e
+per esso il suo Delegato, si avvale al suo interno del servizio per l’aiuto alle vittime di reati.
+2L’UAP può avvalersi di terzi per l’erogazione delle prestazioni di cui agli art. 12 e segg. LAV.
+3In particolare l’UAP:
+Titolo modificato dal R 21.12.2010; in vigore dal 24.12.2010 - BU 2011, 343.
+Ingresso modificato dal R 21.12.2010; in vigore dal 24.12.2010 - BU 2011, 343.
+3 Nota marginale modificata dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 409.
+4 Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 409.
 1
 2
 
-Titolo modificato dal R 21.12.2010; in vigore dal 24.12.2010 - BU 2011, 343.
-Ingresso modificato dal R 21.12.2010; in vigore dal 24.12.2010 - BU 2011, 343.
-
 1
 
+312.410
+a)
 b)
 
+decide sulle richieste di sussidio per le attività di sensibilizzazione, prevenzione, informazione
+e formazione sui problemi legati alla violenza e ai maltrattamenti ai sensi dell’art. 5a LACLAV;
 stipula gli accordi di collaborazione ai sensi dell’art. 4 LACLAV con gli enti o i consulenti
 privati che assicurano le prestazioni di cui all’art. 1 cpv. 1 lett. e LACLAV.
 
@@ -127,20 +130,24 @@ necessaria.
 3Le spese di avvocato sono riconosciute secondo la tariffa sull’assistenza giudiziaria.
 Sussidio per le attività di sensibilizzazione,
 prevenzione, informazione e formazione
-1L’istanza di sussidio va inoltrata all’UFaM e deve contenere:
-Art. 9
+1L’istanza di sussidio va inoltrata all’UAP e deve contenere:
+Art. 95
 a) statuto, composizione degli organi e presentazione dell’ente promotore;
 b) descrizione del progetto;
+5
+
+2
+
+Art. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 409.
+
+312.410
 c) indicazione degli obiettivi;
 d) eventuali collaborazioni con terzi;
 e) mezzi e metodi necessari per raggiungere gli obiettivi;
 f) eventuale quantificazione delle prestazioni;
-
-2
-
 g) preventivo di spesa e piano di finanziamento del progetto;
 h) modalità di valutazione dell’esito.
-2L’UFaM determina le modalità di presentazione dell’istanza e la documentazione necessaria.
+2L’UAP determina le modalità di presentazione dell’istanza e la documentazione necessaria.
 Sostegno immediato dei congiunti ai sensi
 dell’art. 1 cpv. 2 LAV di persone decedute
 a causa di morte violenta
@@ -174,13 +181,10 @@ federale concernente l’aiuto alle vittime di reati dell’8 marzo 1995 (del 26
 Entrata in vigore
 Art. 13
 Il presente regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti
-3
-esecutivi ed entra immediatamente in vigore.
-
+esecutivi ed entra immediatamente in vigore.6
 Pubblicato nel BU 2010, 558.
 
-3
+6
 
 Entrata in vigore: 24 dicembre 2010 - BU 2010, 558.
-
 3
