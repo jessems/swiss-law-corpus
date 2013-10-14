@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/938"
 title: "Europäisches Übereinkommen vom 19. Januar 1996 über die grossen Wasserstrassen von internationaler Bedeutung (AGN) (mit Anhängen)"
 short: "AGN"
 lang: "de"
-version: "2011-06-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20110607/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20110607-de-pdf-a.pdf"
+version: "2013-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/938/20131015/de/pdf-a/fedlex-data-admin-ch-eli-cc-2007-938-20131015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
