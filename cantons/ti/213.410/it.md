@@ -1,144 +1,121 @@
 ---
 jurisdiction: "TI"
 number: "213.410"
-title: "Regolamento concernente il collocamento dei minorenni in vista d’adozione"
+title: "Regolamento concernente l’accoglienza di adottandi"
 lang: "it"
-version: "1989-10-20"
-source: "https://www.lexfind.ch/tolv/113429/it"
+version: "2013-10-15"
+source: "https://www.lexfind.ch/tolv/113431/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20952"
 format: "pdf"
 ---
 
 4.1.2.2.2
 Regolamento
-concernente il collocamento dei minorenni in vista d’adozione
-(dell’8 novembre 1988)
+concernente l’accoglienza di adottandi
+(dell’8 ottobre 2013)
 IL CONSIGLIO DI STATO
-DELLA REPUBBLICA E CANTONE DEL TICINO
+DELLA REPUBBLICA E CANTONE TICINO
 richiamati:
-1
-l’art. 269 c) del Codice civile svizzero (CCS);
-2
-l’Ordinanza federale sull’affiliazione del 19 ottobre 1977 e successive modificazioni;
-3
-l’Ordinanza federale sul collocamento in vista d’adozione del 28 marzo 1973 e successive
-modificazioni;
-l’art. 38 ter della Legge cantonale d’applicazione e complemento del CCS del 18 aprile 1911;
+–
+l’art. 316 del Codice civile svizzero (CC);
+–
+l’ordinanza sull’adozione del 29 giugno 2011 (OAdoz);
+–
+la legge federale relativa alla Convenzione dell’Aia sull’adozione e a provvedimenti per la
+protezione del minore nelle adozioni internazionali del 22 giugno 2001 (LF-CAA);
 decreta:
-Autorità competenti:
-a) Consiglio di Stato
-1Il Consiglio di Stato è l’autorità superiore di vigilanza sul collocamento in vista d’adozione.
+Oggetto
 Art. 1
-2Esso è segnatamente competente - previo avviso della Commissione consultiva - a rilasciare o
-revocare l’autorizzazione a chi si occupa di collocamenti in vista d’adozione a titolo di professione
-principale o accessoria, autonomamente o al servizio altrui, gratuitamente o verso compenso, con o
-senza pubblicità.
-b) Dipartimento di giustizia
-1Il Consiglio di Stato si vale della collaborazione del Dipartimento di giustizia, che vigila
+Il presente regolamento disciplina la procedura di autorizzazione all’accoglienza di
+adottandi e la relativa vigilanza.
+Ufficio dell’aiuto e della protezione (UAP)
+1L’Ufficio dell’aiuto e della protezione (UAP) è l’Autorità cantonale unica ai sensi
 Art. 2
-sull’attività dei collocatori e sul buon andamento dei collocamenti.
-2Il Dipartimento può valersi della consulenza di altri organi specializzati dello Stato e può conferire
-mandati specifici di consulenza anche a professioni ed operatori esterni.
-c) Ufficio del tutore ufficiale
-1L’Ufficio del tutore ufficiale è designato collocatore ai sensi dell’art. 269 c) cpv. 2 CCS.
+dell’art. 316 cpv. 1bis CC e l’Autorità centrale cantonale (ACC) giusta l’art. 3 LF-CAA.
+2L’UAP è competente:
+a) ad adempiere i compiti attribuiti all’Autorità cantonale centrale dall’art. 3 LF-CAA;
+b) a sbrigare la procedura d’autorizzazione per l’accoglienza di adottandi;
+c) a seguire il rapporto d’affiliazione fino all’adozione e vigilare sullo stesso;
+d) ad effettuare gli accertamenti ed elaborare i pareri all’attenzione dell’Ufficio federale di
+giustizia, segnatamente in materia di rilascio delle autorizzazioni per gli uffici di collocamento
+in vista d’adozione (art. 12 OAdoz), fornire dati statistici e stabilire i costi della procedura
+d’adozione.
+Certificato d’idoneità
+a) competenza
 Art. 3
-2L’Ufficio del tutore ufficiale è l’autorità competente per le autorizzazioni di collocamento in vista
-d’adozione ai sensi dell’art. 2 dell’Ordinanza federale sull’affiliazione. Della decisione viene informata la
-Delegazione tutoria competente per assicurare la designazione del rappresentante legale
-4
-dell’adottando.
-3La vigilanza sulle famiglie adottanti e sul rispetto delle condizioni previste dal diritto federale nel
-periodo di collocamento in vista d’adozione è svolta da operatori sociali dipendenti dall’Ufficio del tutore
-ufficiale.
-d) Altri collocatori
+L’UAP, dopo verifica delle condizioni di cui all’art. 5 OAdoz, rilascia il certificato di
+idoneità.
+b) formazione
+1In seno all’esame di valutazione dell’idoneità all’adozione dei futuri genitori adottivi
 Art. 4
-È inoltre competente a disporre i collocamenti a titolo professionale in vista d’adozione,
-previa autorizzazione dell’Ufficio del tutore ufficiale, chi è autorizzato dal Consiglio di Stato in
-conformità del diritto federale.
-Competenze dei collocatori
-1I collocatori sono competenti per ricevere le domande di collocamento in vista d’adozione.
+(art. 5 OAdoz), l’UAP verifica che essi abbiano partecipato al percorso formativo previsto.
+2Per l’organizzazione della formazione, l’UAP può far capo a partner esterni pubblici o privati con
+comprovata esperienza e con i quali concorderà il programma e i contenuti.
+3Su motivata richiesta dei futuri genitori adottivi percorsi di formazione alternativi possono essere
+approvati dall’UAP se ritenuti parificati e idonei.
+4I costi di partecipazione alla formazione sono direttamente a carico dei genitori adottivi.
+c) rinnovo
 Art. 5
-
-1
-
-RS 210
-RS 211.222.338
-3
-RS 211.221.36
-4
-Cpv. modificato dal R 2.8.1989, in vigore dal 20.10.1989 - BU 1989, 269.
-2
-
-1
-
-2I
-
-collocatori effettuano l’indagine preliminare prevista dall’art. 7 cpv. 2 dell’Ordinanza federale
-sull’affiliazione in correlazione con l’art. 9 cpv. 1 dell’Ordinanza federale sul collocamento in vista
-5
-d’adozione .
-3I collocatori esercitano la vigilanza sui collocamenti effettuati in analogia a quanto previsto dall’art. 3
-cpv. 3 o valendosi di operatori sociali qualificati.
-4L’attività dei collocatori deve uniformarsi scrupolosamente alle disposizioni del diritto federale.
-5I collocatori presentano annualmente al Consiglio di Stato un rapporto particolareggiato sull’attività
-svolta.
-Revoca del collocamento
-1L’Ufficio del tutore ufficiale è competente per decidere la revoca dell’autorizzazione al
+Allo scadere della validità, della durata massima di tre anni (art. 6 OAdoz), il certificato
+d’idoneità può essere rinnovato per la durata di ulteriori tre anni, dopo nuovo esame delle
+condizioni di cui all’art. 5 OAdoz.
+Autorizzazione di accoglienza
+a) competenza
 Art. 6
-collocamento in vista d’adozione.
-2Gli altri collocatori sono tenuti ad informare l’Ufficio del tutore ufficiale di ogni circostanza suscettibile
-di determinare la revoca dell’autorizzazione.
-3La Delegazione tutoria competente viene informata della decisione di revoca dell’autorizzazione.
-Decisioni e ricorso
+L’UAP, dopo esame della documentazione di cui all’art. 7 OAdoz, rilascia ai futuri
+genitori adottivi l’autorizzazione per l’accoglienza di un determinato minore.
+b) formazione durante l’accoglienza
 Art. 7
-La concessione, il rifiuto o la revoca del collocamento in vista d’adozione devono essere
-motivati con decisione formale.
-Contro le decisioni dell’Ufficio del tutore ufficiale agli interessati è dato ricorso al Consiglio di Stato nel
-termine di 15 giorni dall’intimazione della decisione. È applicabile la Legge di procedura per le cause
-amministrative del 19 aprile 1966.
-Commissione consultiva
-1Allo scopo di garantire al competente organo di tutela ed agli altri collocatori autorizzati la
+Prima del rilascio dell’autorizzazione, l’UAP verifica che i futuri genitori adottivi si siano
+dichiarati disposti per scritto a seguire il percorso formativo anche durante il primo anno di
+accoglienza del minore.
+
+c) approvazione d’entrata
 Art. 8
-necessaria assistenza tecnica, il Consiglio di Stato nomina ogni quadriennio una speciale
-Commissione consultiva.
-Ne fanno parte:
-il tutore ufficiale, che la presiede;
-un rappresentante degli Enti e delle persone al beneficio di un’autorizzazione al collocamento - in
-vista d’adozione;
-un assistente sociale;
-uno psicologo;
-un giurista.
-Essa può essere completata da rappresentanti di Associazioni qualificate nel settore adozione. Se le
-circostanze lo richiedono può inoltre fare ricorso a consulenti esterni.
-2La Commissione preavvisa, all’intenzione del Consiglio di Stato, il rilascio, il rinnovo o la revoca
-dell’autorizzazione prevista dall’art. 1 cpv. 2 e fornisce in ogni tempo, a richiesta dei collocatori
-interessati, la necessaria consulenza per i casi di collocamenti in vista d’adozione conflittuali o
-problematici.
-3La Commissione organizza il proprio funzionamento e la propria attività. In particolare, può formulare
-proposte all’indirizzo del Dipartimento di giustizia e può svolgere attività di raccolta di documentazione,
-di formazione ed informazione. Può instaurare contatti e collaborazioni con Enti e organi di altri Cantoni
-ed esteri e può svolgere direttamente attività di ricerca.
-Norma abrogativa
+Qualora sia necessaria l’entrata in Svizzera del minore prima del rilascio
+dell’autorizzazione, l’UAP emette una decisione di approvazione d’entrata.
+Obbligo di comunicazione
+1I futuri genitori adottivi hanno l’obbligo di comunicare all’UAP ogni cambiamento
 Art. 9
-Il regolamento concernente il collocamento dei minorenni in vista di adozione del 27
-febbraio 1985 è abrogato.
-Entrata in vigore
-6
-7
+importante della situazione, in particolare i cambiamenti nell’ambito della convivenza o nella
+comunità abitativa, nonché il cambiamento d’abitazione.
+2Essi hanno anche l’obbligo di comunicare entro dieci giorni all’UAP l’arrivo del minore.
+Emolumenti
+1L’UAP in seno alla procedura di autorizzazione, riscuote presso i futuri genitori adottivi
 Art. 10
-Ottenuta l’approvazione del Consiglio federale, il presente regolamento entra in vigore con
-la pubblicazione nel Bollettino ufficiale delle leggi e degli atti esecutivi.
+i seguenti emolumenti:
+–
+costi amministrativi apertura incarto: fr. 150.–
+–
+accertamento sociale: fr. 700.–
+–
+accertamento sociale per adozione del figlio del coniuge: fr. 300.–.
+2Le spese relative ai costi amministrativi vengono fatturate al momento dell’apertura dell’incarto,
+quelle per l’accertamento sociale nella fase di verifica delle condizioni di idoneità.
+3Eventuali spese causate dall’intervento di partner esterni sono poste direttamente a carico dei
+futuri genitori adottivi.
+Sanzioni
+Art. 11
+Le contravvenzioni di cui all’art. 11 OAdoz sono inflitte dalla Divisione dell’azione
+sociale e delle famiglie (DASF). I casi di particolare gravità sono trasmessi al Ministero pubblico.
+Ricorso
+1Contro le decisioni dell’UAP è dato ricorso al Consiglio di Stato nel termine di 15 giorni
+Art. 12
+dall’intimazione.
+2Contro le decisioni del Consiglio di Stato è dato ricorso alla Camera di protezione del Tribunale
+d’appello nel termine di 30 giorni dall’intimazione.
+Norma abrogativa
+Art. 13
+Il regolamento concernente il collocamento dei minorenni in vista d’adozione dell’8
+novembre 1988 è abrogato.
+Entrata in vigore
+Art. 14
+Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
+1
+esecutivi ed entra immediatamente in vigore.
 
-5
+Pubblicato nel BU 2013, 411.
 
-Cpv. modificato dal R 2.8.1989, in vigore dal 20.10.1989 - BU 1989, 269.
-Approvazione federale: 26 gennaio 1989.
-7
-Entrata in vigore: 10 febbraio 1989 - BU 1989, 49.
-6
+1
 
-2
-
-Pubblicato nel BU 1989, 49.
-
-3
+Entrata in vigore: 15 ottobre 2013 - BU 2013, 411.
