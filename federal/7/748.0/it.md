@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Legge federale del 21 dicembre 1948 sulla navigazione aerea (LNA)"
 short: "LNA"
 lang: "it"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20121001/it/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20121001-it-pdf-a.pdf"
+version: "2013-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20131015/it/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20131015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sulla navigazione aerea
 748.0
 
 (LNA1)
-del 21 dicembre 1948 (Stato 1° ottobre 2012)
+del 21 dicembre 1948 (Stato 15 ottobre 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 87 e 92 della Costituzione federale2 (Cost.);3
@@ -3504,8 +3504,8 @@ utenti della strada.
 
 212
 
-Nuovo testo del 2° per. giusta il n. II 4 dell’all. alla LF del 17 dic. 2010 sulle poste, in
-vigore dal 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
+Nuovo testo del secondo per. giusta il n. II 4 dell’all. alla LF del 17 dic. 2010 sulle poste,
+in vigore dal 1° ott. 2012 (RU 2012 4993; FF 2009 4493).
 213 Nuovo testo giusta il n. 18 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
 poste, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
 214 RS 170.32
@@ -3624,7 +3624,7 @@ aeronautici
 1 La Confederazione sostiene l’istruzione e il perfezionamento aero-
 
 nautici di candidati atti a divenire piloti militari, piloti professionisti,
-istruttori o piloti di ricognizione.
+istruttori o esploratori paracadutisti.226
 2 L’istruzione è impartita principalmente in scuole private.
 3 Il Consiglio federale può delegare a organizzazioni della navigazione
 
@@ -3636,15 +3636,21 @@ spese al prezzo di costo. I dettagli sono disciplinati in via contrattuale.
 incaricato di conciliare gli interessi dei servizi interessati.
 
 222
+223
+224
+
+225
+226
 
 Nuovo testo giusta il n. I della LF del 19 mar. 2004, in vigore dal 1° set. 2004
 (RU 2004 3867; FF 2003 5424).
-223 RS 0.748.127.192.68
-224 Nuovo testo giusta il n. II 21 della LF del 6 ott. 2006 (Nuova impostazione della
+RS 0.748.127.192.68
+Nuovo testo giusta il n. II 21 della LF del 6 ott. 2006 (Nuova impostazione della
 perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni),
 in vigore dal 1° gen. 2008 (RU 2007 5779; FF 2005 5349).
-225 Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010;
+Introdotto dal n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995 (RU 1994 3010;
 FF 1992 I 540).
+RU 2013 3323
 
 51
 
@@ -3652,7 +3658,7 @@ FF 1992 I 540).
 
 Navigazione aerea
 
-Art. 103b226
+Art. 103b227
 V. Istruzione e
 perfezionamento,
 ricerca e
@@ -3660,10 +3666,10 @@ sviluppo
 
 La Confederazione promuove l’istruzione e il perfezionamento, nonché la ricerca e lo sviluppo di nuove tecnologie nell’ambito dei vari
 settori dell’aviazione.
-Art. 103c e 103d227
+Art. 103c e 103d228
 
 Parte quarta: Applicazione e disposizioni finali
-Art. 104228
+Art. 104229
 I. Riserva della
 legislazione sulle
 telecomunicazioni
@@ -3701,7 +3707,7 @@ circolazione e
 ordinanza sui
 segnali
 
-226
+227
 
 Il servizio competente del DDPS prende, d’intesa con l’UFAC, i
 provvedimenti necessari affinché gli aeromobili militari osservino le
@@ -3713,9 +3719,9 @@ militari svizzeri.
 Introdotto dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Nuovo testo
 giusta il n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119; FF 2009
 4263).
-227 Introdotti dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogati dal
+228 Introdotti dal n. I della LF del 18 giu. 1993 (RU 1994 3010; FF 1992 I 540). Abrogati dal
 n. I della LF del 1° ott. 2010, con effetto dal 1° apr. 2011 (RU 2011 1119; FF 2009 4263).
-228 Nuovo testo giusta il n. 18 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
+229 Nuovo testo giusta il n. 18 dell’all. alla LF del 30 apr. 1997 sull’organizzazione delle
 poste, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
 
 52
@@ -3724,7 +3730,7 @@ poste, in vigore dal 1° gen. 1998 (RU 1997 2465; FF 1996 III 1201).
 
 Legge federale
 
-Art. 107a229
+Art. 107a230
 IIIa. Protezione
 dei dati
 1. Trattamento
@@ -3790,7 +3796,7 @@ possono comunicare dati personali, inclusi i dati degni di particolare
 protezione e i profili della personalità, alle autorità svizzere o estere
 incaricate di compiti analoghi nonché a organizzazioni internazionali,
 
-229
+230
 
 Introdotto dal n. I 13 della LF del 18 giu. 1999 sul coordinamento e la semplificazione
 delle procedure d’approvazione dei piani (RU 1999 3071; FF 1998 2029). Nuovo testo
@@ -3805,7 +3811,7 @@ Navigazione aerea
 
 se dette autorità e organizzazioni garantiscono un’adeguata protezione
 dei dati trasmessi.
-Art. 107b230
+Art. 107b231
 2. Diritti di
 accesso
 
@@ -3841,12 +3847,12 @@ gli aeromobili a motore senza occupanti;
 d.
 
 gli aeromobili a motore con occupanti e il cui peso o carico
-alare sono minimi.231
+alare sono minimi.232
 
 2 Se è il caso esso può fissare norme speciali per queste categorie di
 
 aeromobili. I provvedimenti del Consiglio federale non possono tuttavia derogare alle disposizioni sulla responsabilità civile e alle disposizioni penali della presente legge.
-Art. 108a232
+Art. 108a233
 IVa. Requisiti
 fondamentali
 relativi alla
@@ -3866,13 +3872,13 @@ adempiuti anche i requisiti fondamentali relativi alla sicurezza.
 e tecniche, in particolare la designazione delle norme tecniche di cui al
 capoverso 2.
 
-230
+231
 
 Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119;
 FF 2009 4263).
-231 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
+232 Nuovo testo giusta il n. I della LF del 18 giu. 1993, in vigore dal 1° gen. 1995
 (RU 1994 3010; FF 1992 I 540).
-232 Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119;
+233 Introdotto dal n. I della LF del 1° ott. 2010, in vigore dal 1° apr. 2011 (RU 2011 1119;
 FF 2009 4263).
 
 54
@@ -3910,12 +3916,12 @@ Con l’entrata in vigore della presente legge sono abrogate tutte le
 disposizioni contrarie ad essa; in particolare:
 a.
 
-il decreto del Consiglio federale del 27 gennaio 1920233 che
+il decreto del Consiglio federale del 27 gennaio 1920234 che
 regola la circolazione aerea in Svizzera e le prescrizioni esecutive emanate dal DATEC e dall’UFAC;
 
 b.
 
-le prescrizioni del Consiglio federale del 24 gennaio 1921234
+le prescrizioni del Consiglio federale del 24 gennaio 1921235
 concernenti la circolazione degli aeromobili sopra e sulle acque.
 
 Art. 111
@@ -3925,11 +3931,11 @@ Esecuzione
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente
 legge; esso è incaricato di eseguirla.
-Data dell’entrata in vigore: 15 giugno 1950235
+Data dell’entrata in vigore: 15 giugno 1950236
 
-233
 234
 235
+236
 
 [RU 36 183]
 [RU 37 84]
@@ -3941,7 +3947,7 @@ DCF del 5 giu. 1950.
 
 Navigazione aerea
 
-Disposizioni finali della modifica del 17 dicembre 1971236
+Disposizioni finali della modifica del 17 dicembre 1971237
 III
 1 Nell’applicazione
 
@@ -3951,11 +3957,11 @@ zone di rumore.
 
 2 Le procedure giusta l’articolo 44 che, al momento dell’entrata in
 
-vigore della presente legge237, sono avviate secondo il diritto cantonale nell’intento di istituire zone di sicurezza o di rumore vanno portate
+vigore della presente legge238, sono avviate secondo il diritto cantonale nell’intento di istituire zone di sicurezza o di rumore vanno portate
 a termine secondo il diritto cantonale.
-IV–V238
+IV–V239
 
-Disposizioni finali della modifica del 26 giugno 1998239
+Disposizioni finali della modifica del 26 giugno 1998240
 1 Le autorizzazioni di esercizio rilasciate in virtù del diritto previgente
 
 rimangono in vigore fino alla scadenza della loro validità. Non possono più essere modificate o rinnovate.
@@ -3967,23 +3973,23 @@ tali diritti venissero pregiudicati da accordi internazionali, non può
 essere preteso alcun indennizzo dalla Confederazione. I diritti in concessione esistenti possono essere revocati o limitati con riserva di
 indennizzo.
 
-Disposizioni finali della modifica del 18 giugno 1999240
+Disposizioni finali della modifica del 18 giugno 1999241
 1 Le procedure di concessione edilizia e di autorizzazione di costru-
 
 zione pendenti al momento dell’entrata in vigore della presente modifica sono continuate come procedure d’approvazione dei piani. Per le
 espropriazioni va, se del caso, attuata a posteriori la procedura d’opposizione.
 2 Ai ricorsi pendenti si applica il diritto procedurale previgente.
 
-236
 237
+238
 
 RU 1973 1738; FF 1971 I 197
 Questa L è entrata in vigore il 1° gen. 1974, salvo l’art. 34 che è entrato in vigore il
 23 nov. 1973 (RU 1973 1750).
-238 Abrogati dal n. II della LF del 18 giu. 1993, con effetto dal 1° gen. 1995 (RU 1994 3010;
+239 Abrogati dal n. II della LF del 18 giu. 1993, con effetto dal 1° gen. 1995 (RU 1994 3010;
 FF 1992 I 540).
-239 RU 1998 2566; FF 1997 III 982
-240 RU 1999 3071; FF 1998 2029
+240 RU 1998 2566; FF 1997 III 982
+241 RU 1999 3071; FF 1998 2029
 
 56
 
@@ -3991,11 +3997,11 @@ FF 1992 I 540).
 
 Legge federale
 
-Disposizioni transitorie della modifica del 1° ottobre 2010241
+Disposizioni transitorie della modifica del 1° ottobre 2010242
 1 Le
 
 procedure pendenti dinanzi alla Commissione federale sugli
-infortuni aeronautici (Commissione; ex art. 26 cpv. 1242) al momento
+infortuni aeronautici (Commissione; ex art. 26 cpv. 1243) al momento
 dell’entrata in vigore della modifica del 1° ottobre 2010 della presente
 legge sono portate a termine in applicazione del diritto anteriore. La
 Commissione resta in funzione fino al termine dell’ultima procedura.
@@ -4010,8 +4016,8 @@ capoverso 4.
 3 Il Consiglio federale stabilisce quali importi possono essere trasferiti
 e tra quali categorie.
 
-241
 242
+243
 
 RU 2011 1119; FF 2009 4263
 RU 1994 3010

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1950/471_491_479"
 title: "Loi fédérale du 21 décembre 1948 sur l'aviation (LA)"
 short: "LA"
 lang: "fr"
-version: "2012-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20121001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20121001-fr-pdf-a.pdf"
+version: "2013-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1950/471_491_479/20131015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1950-471_491_479-20131015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
