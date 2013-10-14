@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "856.110"
 title: "Regolamento sugli assegni di famiglia"
 lang: "it"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/112681/it"
+version: "2013-10-15"
+source: "https://www.lexfind.ch/tolv/112682/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20868"
 format: "pdf"
 ---
@@ -74,8 +74,6 @@ della stessa.
 Nota marginale modificata dal R 23.1.2013; in vigore dal 1.1.2013 - BU 2013, 20.
 Art. introdotto dal R 23.1.2013; in vigore dal 1.1.2013 - BU 2013, 20.
 
-1
-
 3La
 
 pubblicazione avviene sul sito internet dell’Istituto delle assicurazioni, presso il sito del
@@ -141,8 +139,6 @@ G. Controllo dei datori di lavoro
 
 Frase modificata dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
 
-2
-
 (art. 29 Laf)
 1Il controllo si estende agli aspetti contributivi ed al rispetto delle prescrizioni legali nel
 Art. 11
@@ -206,8 +202,6 @@ I. Determinazione dell’aliquota contributiva
 
 Nota marginale modificata dal R 23.1.2013; in vigore dal 1.1.2013 - BU 2013, 20.
 Art. introdotto dal R 23.1.2013; in vigore dal 1.1.2013 - BU 2013, 20.
-
-3
 
 1La spesa degli assegni di cui all’art. 39 cpv. 3 lett. a) Laf considera l’importo totale
 Art. 16
@@ -280,8 +274,6 @@ Capitolo introdotto dal R 23.1.2013; in vigore dal 1.1.2013 - BU 2013, 20.
 Titolo modificato dal R 23.1.2013; in vigore dal 1.1.2013 - BU 2013, 20.
 7
 
-4
-
 1La revisione del diritto materiale è effettuata nel corso dell’anno; la revisione contabile
 Art. 19
 è effettuata alla chiusura dell’esercizio.
@@ -301,8 +293,9 @@ Coabitazione
 Art. 20
 di terzi, in particolare parenti, famiglie diurne, asili nido e istituti.
 2L’affidamento può rivestire la forma giornaliera, settimanale, mensile o anche annuale. In caso di
-affidamento disposto dall’ufficio delle famiglie e dei minorenni il genitore coabita con il figlio se
-esso rientra almeno con un pernottamento settimanale presso l’abitazione del genitore.
+affidamento disposto dall’Ufficio dell’aiuto e della protezione (UAP) il genitore coabita con il figlio
+12
+se esso rientra almeno con un pernottamento settimanale presso l’abitazione del genitore.
 3I motivi dell’affidamento temporaneo sono ininfluenti per la determinazione del diritto all’assegno.
 Capitolo secondo
 Assegno di prima infanzia
@@ -342,14 +335,15 @@ indipendente per motivi equiparabili ad un fallimento
 Art. 24
 a) il genitore che esercita un’attività lucrativa indipendente ha cessato l’attività a causa di
 fallimento o per motivi equiparabili ad un fallimento;
-b) il genitore si iscrive al competente ufficio regionale di collocamento per la ricerca di un posto
+12
+
+Cpv. modificato dal R 8.10.2013; in vigore dal 15.10.2013 - BU 2013, 410.
+
+b)
+
+il genitore si iscrive al competente ufficio regionale di collocamento per la ricerca di un posto
 di lavoro quale salariato;
-
-5
-
-c)
-
-il genitore attesta, su richiesta della Cassa cantonale di compensazione per gli assegni
+c) il genitore attesta, su richiesta della Cassa cantonale di compensazione per gli assegni
 familiari, gli sforzi oggettivamente intrapresi giornalmente per trovare qualsiasi occupazione;
 d) il genitore è disposto ad accettare di svolgere qualsiasi occupazione anche se essa non
 corrisponde alla sua formazione scolastica o professionale.
@@ -364,7 +358,7 @@ l’attività esigibile, tenendo in considerazione tutti i fattori che possono s
 del reddito ipotetico esigibile dal genitore, in particolare:
 a) la formazione scolastica e professionale;
 b) le precedenti esperienze professionali;
-12
+13
 c) le conoscenze e le competenze professionali, generali e specifiche.
 2Ai fini della determinazione del reddito ipotetico computabile per i salariati, la Cassa cantonale di
 compensazione per gli assegni familiari si avvale dei parametri applicati dalla sezione del lavoro.
@@ -403,20 +397,20 @@ sostegno alle attività delle famiglie e di protezione dei minorenni che adempie
 sussidiamento.
 D. Accesso alla scuola dell’infanzia
 (art. 56 cpv. 2 Laf)
-1Il genitore o i genitori dimostrano che il figlio di tre anni, per il quale essi chiedono il
+14
+1La spesa di collocamento è rimborsata al massimo fino alla fine del mese di agosto
 Art. 29
-rimborso della spesa di collocamento, non ha potuto accedere alla scuola dell’infanzia. Allo scopo,
-essi producono una dichiarazione del Comune o del consorzio, rispettivamente dell’ispettorato
-scolastico cantonale.
-12
+dell’anno in cui il figlio può accedere alla scuola dell’infanzia conformemente alla legge sulla
+scuola dell’infanzia e sulla scuola elementare del 7 febbraio 1996.
+13
 
 Cpv. modificato dal R 23.1.2013; in vigore dal 1.1.2013 - BU 2013, 20.
 
-6
+2Il genitore o i genitori dimostrano che il figlio che compie i tre anni entro il 30 settembre, per il
 
-2La spesa di collocamento è rimborsata al massimo fino alla fine del mese di agosto dell’anno in
-
-cui il figlio compie i quattro anni.
+quale essi chiedono il rimborso della spesa di collocamento, non può accedere alla scuola
+15
+dell’infanzia. Allo scopo, essi producono una dichiarazione del Comune o del Consorzio.
 E. Spesa di collocamento rimborsabile
 (art. 57 Laf)
 Art. 30
@@ -469,19 +463,25 @@ Per futuro genitore adottivo si intende il genitore che accoglie il minorenne in
 adozione (art. 264 e segg. CCS).
 C. Impiego conforme
 (art. 62 Laf)
+14
+
+Art. modificato dal R 20.8.2013; in vigore dal 27.8.2013 - BU 2013, 371.
+Norma transitoria introdotta dal R 20.8.2013; in vigore dal 27.8.2013 - BU 2013, 371.
+Norma transitoria dell’art. 29 cpv. 2:
+Per l’anno scolastico 2013/14 la data di riferimento è il 31 ottobre (BU 2011, 653).
+15
+
 1Chi si occupa della cura del figlio presenta una richiesta scritta alla Cassa cantonale di
 Art. 37
 compensazione per gli assegni familiari.
 2La Cassa cantonale di compensazione per gli assegni familiari accerta se la richiesta di
 versamento dell’assegno integrativo a terzi è sufficientemente motivata. La richiesta è motivata se
 il titolare del diritto non utilizza l’assegno integrativo per lo scopo cui esso è destinato. Se il titolare
-
-7
-
 del diritto è d’accordo sul versamento a terzi, la Cassa cantonale può esimersi dall’effettuare
 accertamenti.
 3Il versamento può in ogni caso essere richiesto soltanto per assegni non ancora pagati. Esso
 avviene al più presto a decorrere dal mese seguente alla richiesta.
+
 D. Interruzione del periodo di carenza
 (art. 63 Laf)
 Art. 38
@@ -533,14 +533,12 @@ AVS/AI/IPG per l’amministrazione della Cassa cantonale di compensazione per gl
 familiari.
 4L’importo dell’indennità è stabilito annualmente dalla Cassa cantonale di compensazione per gli
 assegni familiari d’intesa con la Cassa cantonale di compensazione AVS/AI/IPG.
+
 B. Vigilanza
 Art. 45
 La Commissione di vigilanza della Cassa cantonale di compensazione AVS/AI/IPG
 esercita la vigilanza sulla Cassa cantonale di compensazione per gli assegni familiari.
 Capitolo sesto
-
-8
-
 Finanziamento
 A. Contributi per il finanziamento
 dell’assegno integrativo
@@ -574,7 +572,7 @@ d) la data di affiliazione.
 B. Contributi del Cantone per le
 prestazioni familiari cantonali
 (art. 45e cpv. 1, 73 cpv. 1 lett. e), 74 cpv. 1 e
-13
+16
 75 cpv. 1 Laf)
 1Il Cantone versa al fondo di compensazione, su richiesta scritta della Cassa cantonale
 Art. 49
@@ -585,7 +583,7 @@ compensazione per gli assegni familiari ai fini della determinazione del finanzi
 Cantone.
 C. Spese amministrative
 (art. 45e cpv. 2, 73 cpv. 3, 74 cpv. 2, 75 cpv. 2
-14
+17
 e 76 Laf)
 1La Cassa cantonale di compensazione determina entro il 31 marzo l’ammontare delle
 Art. 50
@@ -597,23 +595,19 @@ cantonale di compensazione per gli assegni familiari. Il pagamento a conguaglio 
 compensazione per gli assegni familiari e riferiti all’anno di computo.
 3Per il pagamento degli acconti e del conguaglio, si applicano le disposizioni della legislazione
 federale sull’AVS.
-15
+16
+17
+
+Nota marginale modificata dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
+Nota marginale modificata dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
+
+18
 
 Capitolo settimo
 Diritto a prestazioni familiari ai salariati in malattia
-13
-
-Nota marginale modificata dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
-Nota marginale modificata dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
-15
-Capitolo introdotto dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
-14
-
-9
-
 A. Prestazioni familiari in caso di malattia
 I. Diritto (art. 45a Laf)
-16
+19
 Art. 50a Le prestazioni familiari ai salariati in malattia possono essere riconosciute se:
 a) al momento in cui cade in malattia, il salariato è già titolare del diritto agli assegni ai sensi
 della legislazione federale sugli assegni familiari;
@@ -622,12 +616,12 @@ familiari;
 c) non vi sono altre persone che hanno diritto ad altre prestazioni prioritarie.
 II. Importo delle prestazioni
 (art. 45b cpv. 1 Laf)
-17
+20
 Art. 50b L’importo delle prestazioni familiari ai salariati in malattia equivale all’importo riconosciuto
 ai sensi della legislazione cantonale sugli assegni familiari.
 III. Rapporto con altre prestazioni
 a. Priorità (art. 45b cpv. 2 Laf)
-18
+21
 Art. 50c Sono prioritari rispetto alle prestazioni familiari ai salariati in malattia:
 a) gli assegni familiari ai sensi della legislazione in materia di assegni familiari;
 b) gli assegni familiari ai sensi della legislazione in materia di assegni familiari nell’agricoltura;
@@ -636,12 +630,12 @@ disoccupazione;
 d) la prestazione per i figli ai sensi della legislazione in materia di assicurazione invalidità.
 b. Supplemento
 (art. 8 LAFam)
-19
+22
 Art. 50d Le prestazioni familiari per i salariati in malattia sono versate in aggiunta ai contributi
 alimentari previsti dal diritto di famiglia.
 B. Procedura
 a. Richiesta (art. 45d cpv. 1 Laf)
-20
+23
 Art. 50e 1La richiesta per le prestazioni familiari ai salariati in malattia deve essere inoltrata alla
 Cassa cantonale di compensazione per gli assegni familiari dal salariato cui è stato riconosciuto il
 diritto agli assegni ai sensi della legislazione sugli assegni familiari.
@@ -652,25 +646,18 @@ dalla competente Cassa di compensazione per gli assegni familiari.
 3Su domanda, il salariato deve presentare alla Cassa cantonale di compensazione per gli assegni
 familiari la documentazione per accertare il diritto alle prestazioni familiari ai salariati in malattia.
 b. Pagamento
-21
+24
 Art. 50f 1Il versamento avviene sul conto bancario o postale.
 2Il beneficiario fornisce il relativo numero di conto alla Cassa cantonale di compensazione per gli
 assegni familiari.
 c. Versamento a terzi
 (art. 9 LAFam)
-22
+25
 Art. 50g Le prestazioni familiari per i salariati in malattia possono essere versate a terzi, alle
 condizioni previste dalla legislazione federale sugli assegni familiari.
-TITOLO III
-Disposizione abrogativa e finale
-A. Disposizione abrogativa
-16
-
-Art. introdotto dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
-Art. introdotto dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
 18
-Art. introdotto dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
-19
+
+Capitolo introdotto dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
 Art. introdotto dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
 20
 Art. introdotto dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
@@ -678,19 +665,25 @@ Art. introdotto dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
 Art. introdotto dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
 22
 Art. introdotto dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
-17
+23
+Art. introdotto dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
+24
+Art. introdotto dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
+25
+Art. introdotto dal R 23.11.2010; in vigore dal 1.1.2011 - BU 2010, 475.
+19
 
-10
-
+TITOLO III
+Disposizione abrogativa e finale
+A. Disposizione abrogativa
 Art. 51
-
 Il regolamento della legge sugli assegni di famiglia del 5 febbraio 1997 è abrogato.
-
 B. Entrata in vigore
 1Il regolamento è pubblicato sul Bollettino ufficiale delle leggi e degli atti esecutivi.
 Art. 52
 2Esso entra in vigore retroattivamente al 1° gennaio 2009.
 
 Pubblicato nel BU 2009, 276.
-
-11
+Norma transitoria dell’art. 29 cpv. 2:
+BU 2013, 371 (20 agosto 2013)
+Per l’anno scolastico 2013/14 la data di riferimento è il 31 ottobre (BU 2011, 653).
