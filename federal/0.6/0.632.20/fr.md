@@ -4,8 +4,8 @@ sr: "0.632.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117"
 title: "Accord du 15 avril 1994 instituant l'Organisation mondiale du commerce (avec annexes)"
 lang: "fr"
-version: "2008-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20081120/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20081120-fr-pdf-a.pdf"
+version: "2013-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20131015/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20131015-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Approuvé par l’Assemblée fédérale le 16 décembre 19941
 Instrument de ratification déposé par la Suisse le 1er juin 1995
 Entré en vigueur pour la Suisse le 1er juillet 1995
 
-(Etat le 20 novembre 2008)
+(Etat le 15 octobre 2013)
 
 Les Parties au présent accord,
 Reconnaissant que leurs rapports dans le domaine commercial et économique devraient être orientés vers le relèvement des niveaux de vie, la réalisation du plein
@@ -390,17 +390,17 @@ pourront être adoptés par la Conférence ministérielle sans autre processus d
 7. Tout Membre qui acceptera un amendement au présent accord ou à un Accord
 commercial multilatéral figurant à l’Annexe 1 déposera un instrument d’acceptation
 auprès du Directeur général de l’OMC dans le délai fixé par la Conférence ministérielle pour l’acceptation.
-8. Tout Membre de l’OMC pourra prendre l’initiative d’une proposition d’amendement des dispositions des Accords commerciaux multilatéraux figurant aux
-8
+8. Tout Membre de l’OMC pourra prendre l’initiative d’une proposition d’amendement des dispositions des Accords commerciaux multilatéraux figurant aux An8
 
 Accord instituant l’organisation mondiale du commerce
 
 0.632.20
 
-Annexes 2 et 3 en présentant ladite proposition à la Conférence ministérielle. La
-décision d’approuver des amendements à l’Accord commercial multilatéral figurant
-à l’Annexe 2 sera prise uniquement par consensus et lesdits amendements prendront
-effet à l’égard de tous les Membres dès qu’ils auront été approuvés par la Conférence ministérielle. Les décisions d’approuver des amendements à l’Accord commercial multilatéral figurant à l’Annexe 3 prendront effet à l’égard de tous les Membres dès qu’ils auront été approuvés par la Conférence ministérielle.
+nexes 2 et 3 en présentant ladite proposition à la Conférence ministérielle. La décision d’approuver des amendements à l’Accord commercial multilatéral figurant à
+l’Annexe 2 sera prise uniquement par consensus et lesdits amendements prendront
+effet à l’égard de tous les Membres dès qu’ils auront été approuvés par la Conférence ministérielle. Les décisions d’approuver des amendements à l’Accord commercial
+multilatéral figurant à l’Annexe 3 prendront effet à l’égard de tous les Membres dès
+qu’ils auront été approuvés par la Conférence ministérielle.
 9. La Conférence ministérielle, à la demande des Membres parties à un accord
 commercial, pourra décider exclusivement par consensus d’ajouter cet accord à
 l’Annexe 4. La Conférence ministérielle, à la demande des Membres parties à un
@@ -775,10 +775,8 @@ location ou la réparation des navires en question couverts par cette exemption.
 d)
 
 Un Membre qui considère que cette exemption s’applique d’une façon qui
-justifie une limitation réciproque et proportionnée de l’utilisation, de la
-vente, de la location ou de la réparation de navires construits sur le territoire
-du Membre qui se prévaut de l’exemption sera libre d’introduire une telle
-limitation sous réserve qu’il ait adressé une notification préalable à la Conférence ministérielle.
+justifie une limitation réciproque et proportionnée de l’utilisation, de la vente, de la location ou de la réparation de navires construits sur le territoire du
+Membre qui se prévaut de l’exemption sera libre d’introduire une telle limitation sous réserve qu’il ait adressé une notification préalable à la Conférence ministérielle.
 
 e)
 
@@ -1146,7 +1144,7 @@ par. 5, 6, 7 et 8 de cet article.
 Art. XXIV:5
 2. L’évaluation au titre du par. 5 a) de l’art. XXIV de l’incidence générale des droits
 de douane et autres réglementations commerciales applicables avant et après
-l’établissement d’une union douanière se fera en ce qui concerne les droits de
+l’établissement d’une union douanière se fera en ce qui concerne les droits de doua-
 
 21
 
@@ -1158,7 +1156,7 @@ Accord instituant l’organisation mondiale du commerce
 
 0.632.20
 
-douane et impositions sur la base d’une évaluation globale des taux de droits moyens
+ne et impositions sur la base d’une évaluation globale des taux de droits moyens
 pondérés et des droits de douane perçus. Seront utilisées pour cette évaluation les
 statistiques des importations faites pendant une période représentative antérieure qui
 seront communiquées par l’union douanière, par ligne tarifaire, en valeur et en
@@ -1603,8 +1601,7 @@ d’accorder pendant toute année de la période de mise en œuvre ou
 ensuite (c’est-à-dire les «Niveaux d’engagement consolidés annuels et
 finals»), est celle qui est spécifiée dans la Partie IV de la Liste d’un
 Membre; et
-ii) pour ce qui est du niveau de soutien effectivement accordé pendant
-toute année de la période de mise en œuvre et ensuite (c’est-à-dire la
+ii) pour ce qui est du niveau de soutien effectivement accordé pendant toute année de la période de mise en œuvre et ensuite (c’est-à-dire la
 «MGS totale courante»), est calculée conformément aux dispositions du
 présent accord, y compris l’art. 6, et aux composantes et à la méthodologie utilisées dans les tableaux des données explicatives incorporés par
 renvoi dans la Partie IV de la Liste du Membre;
@@ -2232,17 +2229,15 @@ Examen de la mise en œuvre des engagements
 du programme de réforme issu du Cycle d’Uruguay sera examiné par le Comité de
 l’agriculture.
 2. Ce processus d’examen sera fondé sur les notifications que les Membres présenteront au sujet de questions déterminées et à intervalles fixés, ainsi que sur la documentation que le Secrétariat pourra être invité à élaborer afin de faciliter ce processus.
-3. Outre les notifications qui doivent être présentées au titre du par. 2, toute nouvelle mesure de soutien interne, et toute modification d’une mesure existante, qu’il
-est demandé d’exempter de l’engagement de réduction, seront notifiées dans les
-48
+3. Outre les notifications qui doivent être présentées au titre du par. 2, toute nouvelle mesure de soutien interne, et toute modification d’une mesure existante, qu’il est
+demandé d’exempter de l’engagement de réduction, seront notifiées dans les moin48
 
 Accord instituant l’organisation mondiale du commerce
 
 0.632.20
 
-moindres délais. La notification contiendra des détails sur la nouvelle mesure ou la
-mesure modifiée et sur sa conformité avec les critères convenus énoncés soit à
-l’article 6 soit à l’Annexe 2.
+dres délais. La notification contiendra des détails sur la nouvelle mesure ou la mesure modifiée et sur sa conformité avec les critères convenus énoncés soit à l’article 6
+soit à l’Annexe 2.
 4. Dans le processus d’examen, les Membres prendront dûment en compte l’influence de taux d’inflation excessifs sur la capacité de tout Membre de se conformer
 à ses engagements en matière de soutien interne.
 5. Les Membres conviennent de tenir chaque année des consultations au sein du
@@ -3003,8 +2998,8 @@ c)
 seront généralement établis, pour les produits travaillés et/ou préparés, en
 multipliant l’(les) équivalent(s) tarifaire(s) spécifique(s) correspondant au(x)
 produit(s) agricole(s) primaire(s) par la (les) proportion(s) en valeur ou en
-grandeurs physiques, selon qu’il sera approprié, que le(s) produit(s) agricole(s) primaire(s) représente(nt) dans les produits travaillés et/ou préparés,
-et tiendront compte, dans les cas où cela sera nécessaire, de tout élément
+grandeurs physiques, selon qu’il sera approprié, que le(s) produit(s) agricole(s) primaire(s) représente(nt) dans les produits travaillés et/ou préparés, et
+tiendront compte, dans les cas où cela sera nécessaire, de tout élément
 additionnel offrant alors une protection à la branche de production.
 
 2. Les prix extérieurs seront, en général, les valeurs unitaires c.a.f. moyennes effectives pour le pays importateur. Dans les cas où les valeurs unitaires c.a.f. moyennes
@@ -3214,10 +3209,9 @@ ou de parasites spécifiques; de l’existence de zones exemptes de parasites ou
 maladies; des conditions écologiques et environnementales pertinentes; et des régimes de quarantaine ou autres.
 3. Pour évaluer le risque pour la santé et la vie des animaux ou pour la préservation
 des végétaux et déterminer la mesure à appliquer pour obtenir le niveau approprié de
-protection sanitaire ou phytosanitaire contre ce risque, les Membres tiendront
-compte, en tant que facteurs économiques pertinents: du dommage potentiel en
-termes de perte de production ou de ventes dans le cas de l’entrée, de l’établissement
-ou de la dissémination d’un parasite ou d’une maladie; des coûts de la lutte ou de
+protection sanitaire ou phytosanitaire contre ce risque, les Membres tiendront compte, en tant que facteurs économiques pertinents: du dommage potentiel en termes de
+perte de production ou de ventes dans le cas de l’entrée, de l’établissement ou de la
+dissémination d’un parasite ou d’une maladie; des coûts de la lutte ou de
 l’éradication sur le territoire du Membre importateur; et du rapport coût-efficacité
 d’autres approches qui permettraient de limiter les risques.
 4. Lorsqu’ils détermineront le niveau approprié de protection sanitaire ou phytosanitaire, les Membres devraient tenir compte de l’objectif qui consiste à réduire au
@@ -3398,11 +3392,13 @@ internationales en rapport avec les mesures sanitaires ou phytosanitaires dont i
 déterminera qu’elles ont une incidence majeure sur le commerce. La liste devrait
 comprendre une indication des Membres, précisant les normes, directives ou recommandations internationales qu’ils appliquent en tant que conditions d’importation ou sur la base desquelles les produits importés qui sont conformes à ces normes peuvent avoir accès à leurs marchés. Dans les cas où un Membre n’appliquera
 pas une norme, directive ou recommandation internationale en tant que condition
-d’importation, il devrait en indiquer la raison et, en particulier, préciser s’il considère que la norme n’est pas suffisamment rigoureuse pour assurer le niveau approprié de protection sanitaire ou phytosanitaire. Si un Membre revient sur sa position,
-après avoir indiqué qu’il utilise une norme, une directive ou une recommandation en
-tant que condition d’importation, il devrait expliquer ce changement et en informer
-le Secrétariat ainsi que les organisations internationales compétentes, à moins que
-cette notification et cette explication ne soient présentées conformément aux procédures énoncées à l’Annexe B.
+d’importation, il devrait en indiquer la raison et, en particulier, préciser s’il considère que la norme n’est pas suffisamment rigoureuse pour assurer le niveau approprié
+de protection sanitaire ou phytosanitaire. Si un Membre revient sur sa position, après
+avoir indiqué qu’il utilise une norme, une directive ou une recommandation en tant
+que condition d’importation, il devrait expliquer ce changement et en informer le
+Secrétariat ainsi que les organisations internationales compétentes, à moins que cette
+notification et cette explication ne soient présentées conformément aux procédures
+énoncées à l’Annexe B.
 5. Afin d’éviter une duplication inutile, le Comité pourra décider, selon qu’il sera
 approprié, d’utiliser les renseignements obtenus dans le cadre des procédures, de
 notification en particulier, qui sont en vigueur dans les organisations internationales
@@ -3771,8 +3767,8 @@ les exportateurs ou leurs agents;
 h)
 
 que chaque fois que les spécifications d’un produit seront modifiées après le
-contrôle et l’inspection de ce produit à la lumière des réglementations applicables, la procédure pour le produit modifié soit limitée à ce qui est nécessaire pour déterminer s’il existe une assurance suffisante que le produit
-répond encore aux réglementations en question; et
+contrôle et l’inspection de ce produit à la lumière des réglementations applicables, la procédure pour le produit modifié soit limitée à ce qui est nécessaire pour déterminer s’il existe une assurance suffisante que le produit répond
+encore aux réglementations en question; et
 
 i)
 
@@ -4483,8 +4479,8 @@ initiale suffira pour répondre aux prescriptions énoncées dans le présent pa
 Tout Membre aura la faculté d’adresser des notifications inverses à l’OSpT.
 3. Dans les cas où un Membre considérera qu’un autre Membre n’a pas pris les
 mesures visées au paragraphe 1 et que l’équilibre des droits et obligations découlant
-du présent accord a été rompu, il pourra porter la question devant les organes compétents de l’OMC et en informer l’OSpT. Toute constatation ou conclusion ultérieure formulée par les organes concernés de l’OMC fera partie du rapport général
-de l’OSpT.
+du présent accord a été rompu, il pourra porter la question devant les organes compétents de l’OMC et en informer l’OSpT. Toute constatation ou conclusion ultérieure formulée par les organes concernés de l’OMC fera partie du rapport général de
+l’OSpT.
 Art. 8
 1. Pour superviser la mise en œuvre du présent accord, examiner toutes les mesures
 prises en vertu du présent accord et leur conformité avec celui-ci, et prendre les
@@ -4629,7 +4625,7 @@ Fils de déchets de soie, non conditionnés pour la vente au détail
 Fils de soie ou de déchets de soie, conditionnés pour la vente
 au détail; poil de Messine
 Tissus de bourrette
-Tissus de soie/déchets de soie, >/=85 % de soie/déchets de soie
+Tissus de soie/déchets de soie, /=85 % de soie/déchets de soie
 autres que la bourrette
 Tissus de soie, nda.
 
@@ -4647,30 +4643,30 @@ Laine cardée
 Laine peignée en vrac
 Laine peignée, autre que laine peignée en vrac
 Poils fins, cardés ou peignés
-Fils de laine cardée, >/=85 %, non conditionnés pour la vente
+Fils de laine cardée, /=85 %, non conditionnés pour la vente
 au détail
-Fils de laine cardée, <85 %, non conditionnés pour la vente au
+Fils de laine cardée, 85 %, non conditionnés pour la vente au
 détail
-Fils de laine peignée, >/=85 %, non conditionnés pour la vente
+Fils de laine peignée, /=85 %, non conditionnés pour la vente
 au détail
-Fils de laine peignée, <85 %, non conditionnés pour la vente au
+Fils de laine peignée, 85 %, non conditionnés pour la vente au
 détail
 Fils de poils fins cardés, non conditionnés pour la vente au
 détail
 Fils de poils fins peignés, non conditionnés pour la vente au
 détail
-Fils de laine/poils fins, >/=85 %, conditionnés pour la vente au
+Fils de laine/poils fins, /=85 %, conditionnés pour la vente au
 détail
-Fils de laine/poils fins, <85 %, conditionnés pour la vente au
+Fils de laine/poils fins, 85 %, conditionnés pour la vente au
 détail
 Fils de poils grossiers ou de crin
-Tissus de laine/poils fins cardés, >/=85 %, </=300 g/m2
-Tissus de laine/poils fins cardés, >/=85 %, >300 g/m2
-Tissus de laine/poils fins cardés, >85 %, mélangés avec
+Tissus de laine/poils fins cardés, /=85 %, /=300 g/m2
+Tissus de laine/poils fins cardés, /=85 %, 300 g/m2
+Tissus de laine/poils fins cardés, 85 %, mélangés avec
 filaments synth./art.
-Tissus de laine/poils fins cardés, >85 %, mélangés avec fibres
+Tissus de laine/poils fins cardés, 85 %, mélangés avec fibres
 synth./art.
-Tissus de laine/poils fins cardés, >85 %, nda
+Tissus de laine/poils fins cardés, 85 %, nda
 
 5005.00
 5006.00
@@ -4708,13 +4704,13 @@ Désignation des marchandises
 5112.90
 5113.00
 
-Tissus de laine/poils fins peignés, >/=85 %, </=200 g/m2
-Tissus de laine/poils fins peignés, >/=85 %, >200 g/m2
-Tissus de laine/poils fins peignés, <85 %, mélangés avec
+Tissus de laine/poils fins peignés, /=85 %, /=200 g/m2
+Tissus de laine/poils fins peignés, /=85 %, 200 g/m2
+Tissus de laine/poils fins peignés, 85 %, mélangés avec
 filaments synth./art.
-Tissus de laine/poils fins peignés, <85 %, mélangés avec fibres
+Tissus de laine/poils fins peignés, 85 %, mélangés avec fibres
 synth./art.
-Tissus de laine/poils fins peignés, <85 %, nda
+Tissus de laine/poils fins peignés, 85 %, nda
 Tissus de poils grossiers ou de crin
 
 Ch. 52
@@ -4723,40 +4719,40 @@ Coton
 
 5204.11
 
-Fils à coudre de coton, >/=85 %, non conditionnés pour la
+Fils à coudre de coton, /=85 %, non conditionnés pour la
 vente au détail
-Fils à coudre de coton, <85 %, non conditionnés pour la vente
+Fils à coudre de coton, 85 %, non conditionnés pour la vente
 au détail
 Fils à coudre de coton, conditionnés pour la vente au détail
-Fils de coton, >/=85 %, simples, non peignés, >/=714,29 dtex,
+Fils de coton, /=85 %, simples, non peignés, /=714,29 dtex,
 non conditionnés pour la vente au détail
-Fils de coton, >/=85 %, simples, non peignés, <714,29 mais
->/=232,56 dtex, non conditionnés pour la vente au détail
-Fils de coton, >/=85 %, simples, non peignés, <232,56 mais
->/=192,31 dtex, non conditionnés pour la vente au détail
-Fils de coton, >/=85 %, simples, non peignés, <192,31 mais
->/=125 dtex, non conditionnés pour la vente au détail
-Fils de coton, >/=85 %, simples, non peignés, <125 dtex,
+Fils de coton, /=85 %, simples, non peignés, 714,29 mais
+/=232,56 dtex, non conditionnés pour la vente au détail
+Fils de coton, /=85 %, simples, non peignés, 232,56 mais
+/=192,31 dtex, non conditionnés pour la vente au détail
+Fils de coton, /=85 %, simples, non peignés, 192,31 mais
+/=125 dtex, non conditionnés pour la vente au détail
+Fils de coton, /=85 %, simples, non peignés, 125 dtex,
 non conditionnés pour la vente au détail
-Fils de coton, >/=85 %, simples, peignés, >/=714,29 dtex,
+Fils de coton, /=85 %, simples, peignés, /=714,29 dtex,
 non conditionnés pour la vente au détail
-Fils de coton, >/=85 %, simples, peignés, <714,29 mais
->/=232,56 dtex, non conditionnés pour la vente au détail
-Fils de coton, >/=85 %, simples, peignés, <232,56 mais
->/=192,31 dtex, non conditionnés pour la vente au détail
-Fils de coton, >/=85 %, simples, peignés, <192,31 mais
->/=125 dtex, non conditionnés pour la vente au détail
-Fils de coton, >/=85 %, simples, peignés, <125 dtex, non cond.
+Fils de coton, /=85 %, simples, peignés, 714,29 mais
+/=232,56 dtex, non conditionnés pour la vente au détail
+Fils de coton, /=85 %, simples, peignés, 232,56 mais
+/=192,31 dtex, non conditionnés pour la vente au détail
+Fils de coton, /=85 %, simples, peignés, 192,31 mais
+/=125 dtex, non conditionnés pour la vente au détail
+Fils de coton, /=85 %, simples, peignés, 125 dtex, non cond.
 pour vente détail
-Fils de coton, >/=85 %, retors, non peignés, >/=714,29 dtex,
+Fils de coton, /=85 %, retors, non peignés, /=714,29 dtex,
 non conditionnés pour la vente au détail, nda
-Fils de coton, >/=85 %, retors, non peignés, <714,29 mais
->/=232,56 dtex, non conditionnés pour la vente au détail, nda
-Fils de coton, >/=85 %, retors, non peignés, <232,56 mais
->/=192,31 dtex, non conditionnés pour la vente au détail, nda
-Fils de coton, >/=85 %, retors, non peignés, <192,31 mais
->/=125 dtex, non conditionnés pour la vente au détail, nda
-Fils de coton, >/=85 %, retors, non peignés, <125 dtex,
+Fils de coton, /=85 %, retors, non peignés, 714,29 mais
+/=232,56 dtex, non conditionnés pour la vente au détail, nda
+Fils de coton, /=85 %, retors, non peignés, 232,56 mais
+/=192,31 dtex, non conditionnés pour la vente au détail, nda
+Fils de coton, /=85 %, retors, non peignés, 192,31 mais
+/=125 dtex, non conditionnés pour la vente au détail, nda
+Fils de coton, /=85 %, retors, non peignés, 125 dtex,
 non conditionnés pour la vente au détail, nda
 
 5112.30
@@ -4791,52 +4787,52 @@ Désignation des marchandises
 
 5205.41
 
-Fils de coton, >/=85 %, retors, peignés, >/=714,29 dtex,
+Fils de coton, /=85 %, retors, peignés, /=714,29 dtex,
 non conditionnés pour la vente au détail, nda
-Fils de coton, >/=85 %, retors, peignés, <714,29 mais
->/=232,56 dtex, non conditionnés pour la vente au détail, nda
-Fils de coton, >/=85 %, retors, peignés, <232,56 mais
->/=192,31 dtex, non conditionnés pour la vente au détail, nda
-Fils de coton, >/=85 %, retors, peignés, <192,31 mais
->/=125 dtex, non conditionnés pour la vente au détail, nda
-Fils de coton, >/=85 %, retors, peignés, <125 dtex,
+Fils de coton, /=85 %, retors, peignés, 714,29 mais
+/=232,56 dtex, non conditionnés pour la vente au détail, nda
+Fils de coton, /=85 %, retors, peignés, 232,56 mais
+/=192,31 dtex, non conditionnés pour la vente au détail, nda
+Fils de coton, /=85 %, retors, peignés, 192,31 mais
+/=125 dtex, non conditionnés pour la vente au détail, nda
+Fils de coton, /=85 %, retors, peignés, 125 dtex,
 non conditionnés pour la vente au détail, nda
-Fils de coton, <85 %, simples, non peignés, >/=714,29 dtex,
+Fils de coton, 85 %, simples, non peignés, /=714,29 dtex,
 non conditionnés pour la vente au détail
-Fils de coton, <85 %, simples, non peignés, <714,29 mais
->/=232,56 dtex, non conditionnés pour la vente au détail
-Fils de coton, <85 %, simples, non peignés, <232,56 mais
->/=192,31 dtex, non conditionnés pour la vente au détail
-Fils de coton, <85 %, simples, non peignés, <192,31 mais
->/=125 dtex, non conditionnés pour la vente au détail
-Fils de coton, <85 %, simples, non peignés, <125 dtex,
+Fils de coton, 85 %, simples, non peignés, 714,29 mais
+/=232,56 dtex, non conditionnés pour la vente au détail
+Fils de coton, 85 %, simples, non peignés, 232,56 mais
+/=192,31 dtex, non conditionnés pour la vente au détail
+Fils de coton, 85 %, simples, non peignés, 192,31 mais
+/=125 dtex, non conditionnés pour la vente au détail
+Fils de coton, 85 %, simples, non peignés, 125 dtex,
 non conditionnés pour la vente au détail
-Fils de coton, <85 %, simples, peignés, >/=714,29 dtex,
+Fils de coton, 85 %, simples, peignés, /=714,29 dtex,
 non conditionnés pour la vente au détail
-Fils de coton, <85 %, simples, peignés, <714,29 mais
->/=232,56 dtex, non conditionnés pour la vente au détail
-Fils de coton, <85 %, simples, peignés, <232,56 mais
->/=192,31 dtex, non conditionnés pour la vente au détail
-Fils de coton, <85 %, simples, peignés, <192,31 mais
->/=125 dtex, non conditionnés pour la vente au détail
-Fils de coton, <85 %, simples, peignés, <125 dtex, non cond.
+Fils de coton, 85 %, simples, peignés, 714,29 mais
+/=232,56 dtex, non conditionnés pour la vente au détail
+Fils de coton, 85 %, simples, peignés, 232,56 mais
+/=192,31 dtex, non conditionnés pour la vente au détail
+Fils de coton, 85 %, simples, peignés, 192,31 mais
+/=125 dtex, non conditionnés pour la vente au détail
+Fils de coton, 85 %, simples, peignés, 125 dtex, non cond.
 pour la vente au détail
-Fils de coton, <85 %, retors, non peignés, >/=714,29 dtex,
+Fils de coton, 85 %, retors, non peignés, /=714,29 dtex,
 non conditionnés pour la vente au détail, nda
-Fils de coton, <85 %, retors, non peignés, <714,29 mais
->/=232,56 dtex, non conditionnés pour la vente au détail, nda
-Fils de coton, <85 %, retors, non peignés, <232,56 mais
->/=192,31 dtex, non conditionnés pour la vente au détail, nda
-Fils de coton, <85 %, retors, non peignés, <192,31 mais
->/=125 dtex, non conditionnés pour la vente au détail, nda
-Fils de coton, <85 %, retors, non peignés, <125 dtex,
+Fils de coton, 85 %, retors, non peignés, 714,29 mais
+/=232,56 dtex, non conditionnés pour la vente au détail, nda
+Fils de coton, 85 %, retors, non peignés, 232,56 mais
+/=192,31 dtex, non conditionnés pour la vente au détail, nda
+Fils de coton, 85 %, retors, non peignés, 192,31 mais
+/=125 dtex, non conditionnés pour la vente au détail, nda
+Fils de coton, 85 %, retors, non peignés, 125 dtex,
 non conditionnés pour la vente au détail, nda
-Fils de coton, <85 %, retors, peignés, >/=714,29 dtex,
+Fils de coton, 85 %, retors, peignés, /=714,29 dtex,
 non conditionnés pour la vente au détail, nda
-Fils de coton, <85 %, retors, peignés, <714,29 mais
->/=232,56 dtex, non conditionnés pour la vente au détail, nda
-Fils de coton, <85 %, retors, peignés, <232,56 mais
->/=192,31 dtex, non conditionnés pour la vente au détail, nda
+Fils de coton, 85 %, retors, peignés, 714,29 mais
+/=232,56 dtex, non conditionnés pour la vente au détail, nda
+Fils de coton, 85 %, retors, peignés, 232,56 mais
+/=192,31 dtex, non conditionnés pour la vente au détail, nda
 
 5205.42
 5205.43
@@ -4873,52 +4869,52 @@ Désignation des marchandises
 
 5206.44
 
-Fils de coton, <85 %, retors, peignés, <192,31 mais
->/=125 dtex, non conditionnés pour la vente au détail, nda
-Fils de coton, <85 %, retors, peignés, <125 dtex,
+Fils de coton, 85 %, retors, peignés, 192,31 mais
+/=125 dtex, non conditionnés pour la vente au détail, nda
+Fils de coton, 85 %, retors, peignés, 125 dtex,
 non conditionnés pour la vente au détail, nda
-Fils de coton (autres que fils à coudre), >/=85 %, conditionnés
+Fils de coton (autres que fils à coudre), /=85 %, conditionnés
 pour la vente au détail
-Fils de coton autres que fils à coudre, <85 %, conditionnés
+Fils de coton autres que fils à coudre, 85 %, conditionnés
 pour la vente au détail
-Tissus de coton, >/=85 %, à armure toile, </=100 g/m2, écrus
-Tissus de coton, >/=85 %, à armure toile, >100 g/m2,
-</=200 g/m2, écrus
-Tissus de coton, >/=85 %, à armure sergé, </=200 g/m2, écrus
-Tissus de coton, >/=85 %, </=200 g/m2, écrus, nda
-Tissus de coton, >/=85 %, à armure toile, </=100 g/m2,
+Tissus de coton, /=85 %, à armure toile, /=100 g/m2, écrus
+Tissus de coton, /=85 %, à armure toile, 100 g/m2,
+/=200 g/m2, écrus
+Tissus de coton, /=85 %, à armure sergé, /=200 g/m2, écrus
+Tissus de coton, /=85 %, /=200 g/m2, écrus, nda
+Tissus de coton, /=85 %, à armure toile, /=100 g/m2,
 blanchis
-Tissus de coton, >/=85 %, à armure toile, >100 g/m2,
-</=200 g/m2, blanchis
-Tissus de coton, >/=85 %, à armure sergé, </=200 g/m2,
+Tissus de coton, /=85 %, à armure toile, 100 g/m2,
+/=200 g/m2, blanchis
+Tissus de coton, /=85 %, à armure sergé, /=200 g/m2,
 blanchis
-Tissus de coton, >/=85 %, </=200 g/m2, blanchis, nda
-Tissus de coton, >/=85 %, à armure toile, </=100 g/m2, teints
-Tissus de coton, >/=85 %, à armure toile, >100 g/m2,
-</=200 g/m2, teints
-Tissus de coton, >/=85 %, à armure sergé, </=200 g/m2, teints
-Tissus de coton, >/=85 %, </=200 g/m2, teints, nda
-Tissus de coton, >/=85 %, à armure toile, </=100 g/m2, fils de
+Tissus de coton, /=85 %, /=200 g/m2, blanchis, nda
+Tissus de coton, /=85 %, à armure toile, /=100 g/m2, teints
+Tissus de coton, /=85 %, à armure toile, 100 g/m2,
+/=200 g/m2, teints
+Tissus de coton, /=85 %, à armure sergé, /=200 g/m2, teints
+Tissus de coton, /=85 %, /=200 g/m2, teints, nda
+Tissus de coton, /=85 %, à armure toile, /=100 g/m2, fils de
 diverses couleurs
-Tissus de coton, >/=85 %, à armure toile, >100 g/m2,
-</=200 g/m2, fils de diverses couleurs
-Tissus de coton, >/=85 %, à armure sergé, </=200 g/m2, fils de
+Tissus de coton, /=85 %, à armure toile, 100 g/m2,
+/=200 g/m2, fils de diverses couleurs
+Tissus de coton, /=85 %, à armure sergé, /=200 g/m2, fils de
 diverses couleurs
-Tissus de coton, >/=85 %, </=200 g/m2, fils de diverses
+Tissus de coton, /=85 %, /=200 g/m2, fils de diverses
 couleurs, nda
-Tissus de coton, >/=85 %, à armure toile, </=100 g/m2,
+Tissus de coton, /=85 %, à armure toile, /=100 g/m2,
 imprimés
-Tissus de coton, >/=85 %, à armure toile, >100 g/m2,
-</=200 g/m2, imprimés
-Tissus de coton, >/=85 %, à armure sergé, </=200 g/m2,
+Tissus de coton, /=85 %, à armure toile, 100 g/m2,
+/=200 g/m2, imprimés
+Tissus de coton, /=85 %, à armure sergé, /=200 g/m2,
 imprimés
-Tissus de coton, >/=85 %, </=200 g/m2, imprimés, nda
-Tissus de coton, >/=85 %, à armure toile, >200 g/m2, écrus
-Tissus de coton, >/=85 %, à armure sergé, >200 g/m2, écrus
-Tissus de coton, >/=85 %, >200 g/m2, écrus, nda
-Tissus de coton, >/=85 %, à armure toile, >200 g/m2, blanchis
-Tissus de coton, >/=85 %, à armure sergé, >200 g/m2, blanchis
-Tissus de coton, >/=85 %, >200 g/m2, blanchis, nda
+Tissus de coton, /=85 %, /=200 g/m2, imprimés, nda
+Tissus de coton, /=85 %, à armure toile, 200 g/m2, écrus
+Tissus de coton, /=85 %, à armure sergé, 200 g/m2, écrus
+Tissus de coton, /=85 %, 200 g/m2, écrus, nda
+Tissus de coton, /=85 %, à armure toile, 200 g/m2, blanchis
+Tissus de coton, /=85 %, à armure sergé, 200 g/m2, blanchis
+Tissus de coton, /=85 %, 200 g/m2, blanchis, nda
 
 5206.45
 5207.10
@@ -4965,52 +4961,52 @@ Désignation des marchandises
 5209.39
 5209.41
 
-Tissus de coton, >/=85 %, à armure toile, >200 g/m2, teints
-Tissus de coton, >/=85 %, à armure sergé, >200 g/m2, teints
-Tissus de coton, >/=85 %, >200 g/m2, teints, nda
-Tissus de coton, >/=85 %, à armure toile, >200 g/m2, fils de
+Tissus de coton, /=85 %, à armure toile, 200 g/m2, teints
+Tissus de coton, /=85 %, à armure sergé, 200 g/m2, teints
+Tissus de coton, /=85 %, 200 g/m2, teints, nda
+Tissus de coton, /=85 %, à armure toile, 200 g/m2, fils de
 diverses couleurs
-Tissus de coton dits «Denim», >/=85%, >200 g/m2
-Tissus de coton, >/=85 %, à armure sergé, autres que Denim,
->200 g/m2, fils de diverses couleurs
-Tissus de coton, >/=85 %, >200 g/m2, fils de diverses couleurs,
+Tissus de coton dits «Denim», /=85%, 200 g/m2
+Tissus de coton, /=85 %, à armure sergé, autres que Denim,
+200 g/m2, fils de diverses couleurs
+Tissus de coton, /=85 %, 200 g/m2, fils de diverses couleurs,
 nda
-Tissus de coton, >/=85 %, à armure toile, >200 g/m2, imprimés
-Tissus de coton, >/=85 %, à armure sergé, >200 g/m2,
+Tissus de coton, /=85 %, à armure toile, 200 g/m2, imprimés
+Tissus de coton, /=85 %, à armure sergé, 200 g/m2,
 imprimés
-Tissus de coton, >/=85 %, >200 g/m2, imprimés, nda
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-toile, </=200 g/m2, écrus
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-sergé, </=200 g/m2, écrus
-Tissus de coton, <85 %, mél. avec fibres synth./art.,
-</=200 g/m2, écrus, nda
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-toile, </=200 g/m2, blanchis
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-sergé, </=200 g/m2, blanchis
-Tissus de coton, <85 %, mél. avec fibres synth./art.,
-</=200 g/m2, blanchis, nda
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-toile, </=200 g/m2, teints
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-sergé, </=200 g/m2, teints
-Tissus de coton, <85 %, mél. avec fibres synth./art.,
-</=200 g/m2, teints, nda
-Tissus de coton, <85 %, mél. avec fibres synth../art., armure
-toile, </=200 g/m2, fils de diverses couleurs
-Tissus de coton, <85 %, mél. avec fibres synth../art., armure
-sergé, </=200 g/m2, fils de diverses couleurs
-Tissus de coton, <85 %, mél. avec fibres synth./art.,
-</=200 g/m2, fils de diverses couleurs, nda
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-toile, </=200 g/m2, imprimés
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-sergé, </=200 g/m2, imprimés
-Tissus de coton, <85 %, mél. avec fibres synth./art.,
-</=200 g/m2, imprimés, nda
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-toile, >200 g/m2, écrus
+Tissus de coton, /=85 %, 200 g/m2, imprimés, nda
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+toile, /=200 g/m2, écrus
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+sergé, /=200 g/m2, écrus
+Tissus de coton, 85 %, mél. avec fibres synth./art.,
+/=200 g/m2, écrus, nda
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+toile, /=200 g/m2, blanchis
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+sergé, /=200 g/m2, blanchis
+Tissus de coton, 85 %, mél. avec fibres synth./art.,
+/=200 g/m2, blanchis, nda
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+toile, /=200 g/m2, teints
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+sergé, /=200 g/m2, teints
+Tissus de coton, 85 %, mél. avec fibres synth./art.,
+/=200 g/m2, teints, nda
+Tissus de coton, 85 %, mél. avec fibres synth../art., armure
+toile, /=200 g/m2, fils de diverses couleurs
+Tissus de coton, 85 %, mél. avec fibres synth../art., armure
+sergé, /=200 g/m2, fils de diverses couleurs
+Tissus de coton, 85 %, mél. avec fibres synth./art.,
+/=200 g/m2, fils de diverses couleurs, nda
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+toile, /=200 g/m2, imprimés
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+sergé, /=200 g/m2, imprimés
+Tissus de coton, 85 %, mél. avec fibres synth./art.,
+/=200 g/m2, imprimés, nda
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+toile, 200 g/m2, écrus
 
 5209.42
 5209.43
@@ -5047,35 +5043,35 @@ Désignation des marchandises
 
 5211.12
 
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-sergé, >200 g/m2, écrus
-Tissus de coton, <85 %, mél. avec fibres synth./art., >200 g/m2,
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+sergé, 200 g/m2, écrus
+Tissus de coton, 85 %, mél. avec fibres synth./art., 200 g/m2,
 écrus, nda
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-toile, >200 g/m2, blanchis
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-sergé, >200 g/m2, blanchis
-Tissus de coton, <85 %, mél. avec fibres synth./art., >200 g/m2,
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+toile, 200 g/m2, blanchis
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+sergé, 200 g/m2, blanchis
+Tissus de coton, 85 %, mél. avec fibres synth./art., 200 g/m2,
 blanchis, nda
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-toile, >200 g/m2, teints
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-sergé, >200 g/m2, teints
-Tissus de coton, <85 %, mél. avec fibres synth./art., >200 g/m2,
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+toile, 200 g/m2, teints
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+sergé, 200 g/m2, teints
+Tissus de coton, 85 %, mél. avec fibres synth./art., 200 g/m2,
 teints, nda
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-toile, >200 g/m2, fils de diverses couleurs
-Tissus de coton dits «Denim», <85 %, mél. avec fibres
-synth./art., >200 g/m2
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-sergé, autres que Denim, >200 g/m2, fils de diverses couleurs
-Tissus de coton, <85 %, mél. avec fibres synth./art., >200 g/m2,
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+toile, 200 g/m2, fils de diverses couleurs
+Tissus de coton dits «Denim», 85 %, mél. avec fibres
+synth./art., 200 g/m2
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+sergé, autres que Denim, 200 g/m2, fils de diverses couleurs
+Tissus de coton, 85 %, mél. avec fibres synth./art., 200 g/m2,
 fils de diverses couleurs, nda
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-toile, >200 g/m2, imprimés
-Tissus de coton, <85 %, mél. avec fibres synth./art., armure
-sergé, >200 g/m2, imprimés
-Tissus de coton, <85 %, mél. avec fibres synth./art., >200 g/m2,
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+toile, 200 g/m2, imprimés
+Tissus de coton, 85 %, mél. avec fibres synth./art., armure
+sergé, 200 g/m2, imprimés
+Tissus de coton, 85 %, mél. avec fibres synth./art., 200 g/m2,
 imprimés, nda
 Tissus de coton, d’un poids n’excédant pas 200 g/m2, écrus,
 nda
@@ -5175,9 +5171,9 @@ Fils à haute ténacité de nylon/d’autres polyamides (autres que
 fils à coudre), non conditionnés pour la vente au détail
 Fils à haute ténacité de polyester (autres que fils à coudre),
 non conditionnés pour la vente au détail
-Fils texturés de nylon/d’autres polyamides </=50 tex./fils
+Fils texturés de nylon/d’autres polyamides /=50 tex./fils
 simples, nda, non conditionnés pour la vente au détail
-Fils texturés de nylon/d’autres polyamides >50 tex./fils
+Fils texturés de nylon/d’autres polyamides 50 tex./fils
 simples, nda, non conditionnés pour la vente au détail
 Fils texturés de polyester nda, non conditionnés pour la vente
 au détail
@@ -5223,11 +5219,11 @@ Désignation des marchandises
 Fils de filaments synthétiques, simples, sans torsion, nda,
 non conditionnés pour la vente au détail
 Fils de nylon/d’autres polyamides, simples, torsion
->50 tours/mètre, non conditionnés pour la vente au détail
-Fils de polyester, simples, torsion >50 tours/mètre, non cond.
+50 tours/mètre, non conditionnés pour la vente au détail
+Fils de polyester, simples, torsion 50 tours/mètre, non cond.
 pour la vente au détail
 Fils de filaments synthétiques, simples, torsion
->50 tours/mètre, nda, non conditionnés pour la vente au détail
+50 tours/mètre, nda, non conditionnés pour la vente au détail
 Fils de nylon/d’autres polyamides, retors, nda, non conditionnés pour la vente au détail
 Fils de polyester, retors, nda, non conditionnés pour la vente au
 détail
@@ -5239,7 +5235,7 @@ Fils texturés de filaments artificiels, nda, non conditionnés pour
 la vente au détail
 Fils de rayonne viscose, simples, sans torsion, nda, non cond.
 pour la vente au détail
-Fils de rayonne viscose, simples, torsion >120 tours/mètre, nda,
+Fils de rayonne viscose, simples, torsion 120 tours/mètre, nda,
 non conditionnés pour la vente au détail
 Fils d’acétate de cellulose, simples, nda, non conditionnés pour
 la vente au détail
@@ -5251,11 +5247,11 @@ Fils d’acétate de cellulose, retors, nda, non conditionnés pour la
 vente au détail
 Fils de filaments artificiels, retors, nda, non conditionnés pour
 la vente au détail
-Monofilaments synth., >/=67 dtex, dont la dim. de coupe
+Monofilaments synth., /=67 dtex, dont la dim. de coupe
 transversale n’excède pas 1 mm
 Lames et formes similaires, en matières text. synth., dont la
 largeur n’excède pas 5 mm
-Monofilaments art., >/=67 dtex, dont la dim. de coupe
+Monofilaments art., /=67 dtex, dont la dim. de coupe
 transversale n’excède pas 1 mm; lames en matières text. art.
 dont la largeur n’excède pas 5 mm
 Fils de filaments synthétiques (autres que fils à coudre), cond.
@@ -5302,46 +5298,46 @@ Désignation des marchandises
 Tissus de lames ou formes similaires en matières textiles
 synthétiques
 Tissus visés à la note 9, section XI (nappes de fils syn. parallélisés)
-Tissus de fils de nylon/d’autres polyamides, >/=85 %,
+Tissus de fils de nylon/d’autres polyamides, /=85 %,
 écrus/blanchis, nda
-Tissus de fils de nylon/d’autres polyamides, >/=85 %, teints,
+Tissus de fils de nylon/d’autres polyamides, /=85 %, teints,
 nda
-Tissus de fils de nylon/d’autres polyamides, >/=85 %, fils de
+Tissus de fils de nylon/d’autres polyamides, /=85 %, fils de
 diverses couleurs, nda
-Tissus de fils de nylon/d’autres polyamides, >/=85 %,
+Tissus de fils de nylon/d’autres polyamides, /=85 %,
 imprimés, nda
-Tissus de fils de polyester texturés, >/=85 %, écrus ou blanchis,
+Tissus de fils de polyester texturés, /=85 %, écrus ou blanchis,
 nda
-Tissus de fils de polyester texturés, >/=85 %, teints, nda
-Tissus de fils de polyester texturés, >/=85 %, fils de diverses
+Tissus de fils de polyester texturés, /=85 %, teints, nda
+Tissus de fils de polyester texturés, /=85 %, fils de diverses
 couleurs, nda
-Tissus de fils de polyester texturés, >/=85 %, imprimés, nda
-Tissus de fils de polyester non texturés, >/=85 %, nda
-Tissus de fils synthétiques, >/=85 %, écrus ou blanchis, nda
-Tissus de fils synthétiques, >/=85 %, teints, nda
-Tissus de fils synthétiques, >/=85 %, fils de diverses couleurs,
+Tissus de fils de polyester texturés, /=85 %, imprimés, nda
+Tissus de fils de polyester non texturés, /=85 %, nda
+Tissus de fils synthétiques, /=85 %, écrus ou blanchis, nda
+Tissus de fils synthétiques, /=85 %, teints, nda
+Tissus de fils synthétiques, /=85 %, fils de diverses couleurs,
 nda
-Tissus de fils synthétiques, >/=85 %, imprimés, nda
-Tissus de fils synthétiques, <85 %, mélangés avec du coton,
+Tissus de fils synthétiques, /=85 %, imprimés, nda
+Tissus de fils synthétiques, 85 %, mélangés avec du coton,
 écrus/blanchis, nda
-Tissus de fils synthétiques, <85 %, mélangés avec du coton,
+Tissus de fils synthétiques, 85 %, mélangés avec du coton,
 teints, nda
-Tissus de fils synthétiques, <85 %, mélangés avec du coton,
+Tissus de fils synthétiques, 85 %, mélangés avec du coton,
 fils de diverses couleurs, nda
-Tissus de fils synthétiques, <85 %, mélangés avec du coton,
+Tissus de fils synthétiques, 85 %, mélangés avec du coton,
 imprimés, nda
 Tissus de fils synthétiques, écrus ou blanchis, nda
 Tissus de fils synthétiques, teints, nda
 Tissus de fils synthétiques, fils de diverses couleurs, nda
 Tissus de fils synthétiques, imprimés, nda
 Tissus de fils à haute ténacité de rayonne viscose
-Tissus de fils art. ou de lames en matières text. art., >/=85 %,
+Tissus de fils art. ou de lames en matières text. art., /=85 %,
 écrus ou blanchis, nda
-Tissus de fils art. ou de lames en matières text. art., >/=85 %,
+Tissus de fils art. ou de lames en matières text. art., /=85 %,
 teints, nda
-Tissus de fils art. ou de lames en matières text. art., >/=85 %,
+Tissus de fils art. ou de lames en matières text. art., /=85 %,
 fils de diverses couleurs, nda
-Tissus de fils art. ou de lames en matières text. art., >/=85 %,
+Tissus de fils art. ou de lames en matières text. art., /=85 %,
 imprimés, nda
 
 5407.30
@@ -5384,13 +5380,13 @@ Désignation des marchandises
 
 5408.31
 
-Tissus de fils art. ou de lames en matières text. art., <85 %,
+Tissus de fils art. ou de lames en matières text. art., 85 %,
 écrus ou blanchis, nda
-Tissus de fils art. ou de lames en matières text. art., <85 %,
+Tissus de fils art. ou de lames en matières text. art., 85 %,
 teints, nda
-Tissus de fils art. ou de lames en matières text. art., <85 %, fils
+Tissus de fils art. ou de lames en matières text. art., 85 %, fils
 de diverses couleurs, nda
-Tissus de fils art. ou de lames en matières text. art., <85 %,
+Tissus de fils art. ou de lames en matières text. art., 85 %,
 imprimés, nda
 
 5408.32
@@ -5434,12 +5430,12 @@ Fibres artificielles discontinues, cardées ou peignées
 Fils à coudre de fibres synthétiques discontinues
 Fils à coudre de fibres artificielles discontinues
 Fils de fibres discontinues de nylon/d’autres polyamides,
->/=85 %, simples, non conditionnés pour la vente au détail
+/=85 %, simples, non conditionnés pour la vente au détail
 Fils de fibres discontinues de nylon/d’autres polyamides,
->/=85 %, retors, non conditionnés pour la vente au détail, nda
-Fils de fibres discontinues de polyester, >/=85 %, simples, non
+/=85 %, retors, non conditionnés pour la vente au détail, nda
+Fils de fibres discontinues de polyester, /=85 %, simples, non
 conditionnés pour la vente au détail
-Fils de fibres discontinues de polyester, >/=85 %, retors, non
+Fils de fibres discontinues de polyester, /=85 %, retors, non
 conditionnés pour la vente au détail, nda
 
 5503.20
@@ -5474,13 +5470,13 @@ Désignation des marchandises
 
 5509.31
 
-Fils de fibres discontinues acryliques/modacryliques, >/=85 %,
+Fils de fibres discontinues acryliques/modacryliques, /=85 %,
 simples, non conditionnés pour la vente au détail
-Fils de fibres discontinues acryliques/modacryliques, >/=85 %,
+Fils de fibres discontinues acryliques/modacryliques, /=85 %,
 retors, non conditionnés pour la vente au détail, nda
-Fils de fibres synthétiques discontinues, >/=85 %, simples,
+Fils de fibres synthétiques discontinues, /=85 %, simples,
 non conditionnés pour la vente au détail
-Fils de fibres synthétiques discontinues, >/=85 %, retors,
+Fils de fibres synthétiques discontinues, /=85 %, retors,
 non conditionnés pour la vente au détail, nda
 Fils de fibres discontinues de polyester, mél. avec fibres art.
 disc., non conditionnés pour la vente au détail, nda
@@ -5496,14 +5492,13 @@ Fils de fibres discontinues acryliques, mél. avec coton,
 non conditionnés pour la vente au détail, nda
 Fils de fibres discontinues acryliques, non conditionnés pour la
 vente au détail, nda
-Fils d’autres fibres synthétiques discontinues, mél. avec
-laine/poils fins, nda
+Fils d’autres fibres synthétiques discontinues, mél. avec laine/poils fins, nda
 Fils d’autres fibres synthétiques discontinues, mél. avec coton,
 non conditionnés pour la vente au détail, nda
 Fils d’autres fibres synthétiques discontinues, non cond. pour la
 vente au détail, nda
-Fils de fibres art. discontinues, >/=85 %, simples, non conditionnés pour la vente au détail, nda
-Fils de fibres artificielles discontinues, >/=85 %, retors,
+Fils de fibres art. discontinues, /=85 %, simples, non conditionnés pour la vente au détail, nda
+Fils de fibres artificielles discontinues, /=85 %, retors,
 non conditionnés pour la vente au détail, nda
 Fils de fibres artificielles discontinues, mél. avec laine/poils
 fins, non conditionnés pour la vente au détail, nda
@@ -5512,12 +5507,12 @@ non conditionnés pour la vente au détail, nda
 Fils de fibres artificielles discontinues, non conditionnés pour
 la vente au détail, nda
 Fils de fibres synthétiques discontinues, autres que fils
-à coudre, >/=85 %, conditionnés pour la vente au détail
-Fils de fibres synthétiques discontinues, <85 %, cond. pour la
+à coudre, /=85 %, conditionnés pour la vente au détail
+Fils de fibres synthétiques discontinues, 85 %, cond. pour la
 vente au détail, nda
 Fils de fibres artificielles discontinues, autres que fils à coudre,
 conditionnés pour la vente au détail
-Tissus de fibres discontinues de polyester, >/=85 %, écrus ou
+Tissus de fibres discontinues de polyester, /=85 %, écrus ou
 blanchis
 
 5509.32
@@ -5555,52 +5550,52 @@ Désignation des marchandises
 
 5512.19
 
-Tissus de fibres discontinues de polyester, >/=85 %, autres
+Tissus de fibres discontinues de polyester, /=85 %, autres
 qu’écrus ou blanchis
-Tissus de fibres discontinues acryliques, >/=85 %, écrus ou
+Tissus de fibres discontinues acryliques, /=85 %, écrus ou
 blanchis
-Tissus de fibres discontinues acryliques, >/=85 %, autres
+Tissus de fibres discontinues acryliques, /=85 %, autres
 qu’écrus ou blanchis
-Tissus de fibres synthétiques discontinues, >/=85 %, écrus ou
+Tissus de fibres synthétiques discontinues, /=85 %, écrus ou
 blanchis
-Tissus de fibres synthétiques discontinues, >/=85 %, autres
+Tissus de fibres synthétiques discontinues, /=85 %, autres
 qu’écrus ou blanchis
-Tissus de fibres discontinues de polyester, <85 % mél. avec
-coton, armure toile </=170 g/m2, écrus/blanchis
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, armure sergé </=170 g/m2, écrus/blanchis
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, </=170 g/m2, écrus/blanchis, nda
-Tissus de fibres synthétiques discontinues, <85 %, mél. avec
-coton, </=170 g/m2, écrus/blanchis
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, armure toile, </=170 g/m2, teints
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, armure sergé, </=170 g/m2, teints
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, </=170 g/m2, teints, nda
-Tissus de fibres synthétiques discontinues, <85 %, mél. avec
-coton, </=170 g/m2, teints
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, armure toile, </=170 g/m2, fils de diverses couleurs
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, armure sergé, </=170 g/m2, fils de diverses couleurs
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, </=170 g/m2, fils de diverses couleurs, nda
-Tissus de fibres synthétiques discontinues, <85 %, mél. avec
-coton, </=170 g/m2, fils de diverses couleurs
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, armure toile, </=170 g/m2, imprimés
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, armure sergé, </=170 g/m2, imprimés
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, </=170 g/m2, imprimés, nda
-Tissus de fibres synthétiques discontinues, <85 %, mél. avec
-coton, </=170 g/m2, imprimés
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, armure toile, >170 g/m2, écrus/blanchis
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, armure sergé, >170 g/m2, écrus/blanchis
+Tissus de fibres discontinues de polyester, 85 % mél. avec
+coton, armure toile /=170 g/m2, écrus/blanchis
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, armure sergé /=170 g/m2, écrus/blanchis
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, /=170 g/m2, écrus/blanchis, nda
+Tissus de fibres synthétiques discontinues, 85 %, mél. avec
+coton, /=170 g/m2, écrus/blanchis
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, armure toile, /=170 g/m2, teints
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, armure sergé, /=170 g/m2, teints
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, /=170 g/m2, teints, nda
+Tissus de fibres synthétiques discontinues, 85 %, mél. avec
+coton, /=170 g/m2, teints
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, armure toile, /=170 g/m2, fils de diverses couleurs
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, armure sergé, /=170 g/m2, fils de diverses couleurs
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, /=170 g/m2, fils de diverses couleurs, nda
+Tissus de fibres synthétiques discontinues, 85 %, mél. avec
+coton, /=170 g/m2, fils de diverses couleurs
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, armure toile, /=170 g/m2, imprimés
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, armure sergé, /=170 g/m2, imprimés
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, /=170 g/m2, imprimés, nda
+Tissus de fibres synthétiques discontinues, 85 %, mél. avec
+coton, /=170 g/m2, imprimés
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, armure toile, 170 g/m2, écrus/blanchis
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, armure sergé, 170 g/m2, écrus/blanchis
 
 5512.21
 5512.29
@@ -5637,34 +5632,34 @@ Désignation des marchandises
 
 5514.13
 
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, >170 g/m2, écrus/blanchis, nda
-Tissus de fibres synth. discontinues, <85 %, mél. avec coton,
->170 g/m2, écrus/blanchis
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, armure toile, >170 g/m2, teints
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, armure sergé, >170 g/m2, teints
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, >170 g/m2, teints
-Tissus de fibres synth. discontinues., <85 %, mél. avec coton,
->170 g/m2, teints
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, armure toile, >170 g/m2, fils de diverses couleurs
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, armure sergé, >170 g/m2, fils de diverses couleurs
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, >170 g/m2, fils de diverses couleurs, nda
-Tissus de fibres discontinues synth., <85 %, mél. avec coton,
->170 g/m2, fils de diverses couleurs
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, armure toile, >170 g/m2, imprimés
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, armure sergé, >170 g/m2, imprimés
-Tissus de fibres discontinues de polyester, <85 %, mél. avec
-coton, >170 g/m2, imprimés, nda
-Tissus de fibres synth. discontinues., <85 %, mél. avec coton,
->170 g/m2, imprimés
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, 170 g/m2, écrus/blanchis, nda
+Tissus de fibres synth. discontinues, 85 %, mél. avec coton,
+170 g/m2, écrus/blanchis
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, armure toile, 170 g/m2, teints
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, armure sergé, 170 g/m2, teints
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, 170 g/m2, teints
+Tissus de fibres synth. discontinues., 85 %, mél. avec coton,
+170 g/m2, teints
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, armure toile, 170 g/m2, fils de diverses couleurs
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, armure sergé, 170 g/m2, fils de diverses couleurs
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, 170 g/m2, fils de diverses couleurs, nda
+Tissus de fibres discontinues synth., 85 %, mél. avec coton,
+170 g/m2, fils de diverses couleurs
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, armure toile, 170 g/m2, imprimés
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, armure sergé, 170 g/m2, imprimés
+Tissus de fibres discontinues de polyester, 85 %, mél. avec
+coton, 170 g/m2, imprimés, nda
+Tissus de fibres synth. discontinues., 85 %, mél. avec coton,
+170 g/m2, imprimés
 Tissus de fibres discontinues de polyester, mél. avec fibres
 discontinues de viscose, nda
 Tissus de fibres discontinues de polyester, mél. avec filaments
@@ -5679,8 +5674,7 @@ fins, nda
 Tissus de fibres discontinues acryliques, nda
 Tissus de fibres synthétiques discontinues, mél. avec filaments
 synth./art., nda
-Tissus de fibres synthétiques discontinues, mél. avec
-laine/poils fins, nda
+Tissus de fibres synthétiques discontinues, mél. avec laine/poils fins, nda
 Tissus de fibres synthétiques discontinues, nda
 
 5514.19
@@ -5719,35 +5713,35 @@ Désignation des marchandises
 
 5516.11
 
-Tissus de fibres artificielles discontinues, >/=85 %, écrus ou
+Tissus de fibres artificielles discontinues, /=85 %, écrus ou
 blanchis
-Tissus de fibres artificielles discontinues, >/=85 %, teints
-Tissus de fibres art. discontinues, >/=85 %, fils de diverses
+Tissus de fibres artificielles discontinues, /=85 %, teints
+Tissus de fibres art. discontinues, /=85 %, fils de diverses
 couleurs
-Tissus de fibres artificielles discontinues, >/=85 %, imprimés
-Tissus de fibres art. discontinues, <85 %, mél. avec filaments
+Tissus de fibres artificielles discontinues, /=85 %, imprimés
+Tissus de fibres art. discontinues, 85 %, mél. avec filaments
 synth./art., écrus/blanchis
-Tissus de fibres art. discontinues, <85 %, mél. avec filaments
+Tissus de fibres art. discontinues, 85 %, mél. avec filaments
 synth./art., teints
-Tissus de fibres art. discontinues, <85 %, mél. avec filaments
+Tissus de fibres art. discontinues, 85 %, mél. avec filaments
 synth./art., fils de diverses couleurs
-Tissus de fibres art. discontinues, <85 %, mél. avec filaments
+Tissus de fibres art. discontinues, 85 %, mél. avec filaments
 synth./art., imprimés
-Tissus de fibres art. discontinues, <85 %, mél. avec laine/poils
+Tissus de fibres art. discontinues, 85 %, mél. avec laine/poils
 fins, écrus/blanchis
-Tissus de fibres art. discontinues, <85 %, mél. avec laine/poils
+Tissus de fibres art. discontinues, 85 %, mél. avec laine/poils
 fins, teints
-Tissus de fibres art. discontinues, <85 %, mél. avec laine/poils
+Tissus de fibres art. discontinues, 85 %, mél. avec laine/poils
 fins, fils de diverses couleurs
-Tissus de fibres art. discontinues, <85 %, mél. avec laine/poils
+Tissus de fibres art. discontinues, 85 %, mél. avec laine/poils
 fins, imprimés
-Tissus de fibres art. discontinues, <85 %, mél. avec coton,
+Tissus de fibres art. discontinues, 85 %, mél. avec coton,
 écrus/blanchis
-Tissus de fibres art. discontinues, <85 %, mél. avec coton,
+Tissus de fibres art. discontinues, 85 %, mél. avec coton,
 teints
-Tissus de fibres art. discontinues, <85 %, mél. avec coton, fils
+Tissus de fibres art. discontinues, 85 %, mél. avec coton, fils
 de diverses couleurs
-Tissus de fibres art. discontinues, <85 %, mél. avec coton,
+Tissus de fibres art. discontinues, 85 %, mél. avec coton,
 imprimés
 Tissus de fibres artificielles discontinues, écrus ou blanchis,
 nda
@@ -6010,7 +6004,7 @@ Dentelles à la main, en pièces, en bandes ou en motifs
 Tapisseries tissées à la main et tapisseries à l’aiguille, même
 confectionnées
 Rubanerie de velours, de peluches, de tissus de chenille
-Rubanerie, >/=5 % en poids de fils d’élastomères ou de fils de
+Rubanerie, /=5 % en poids de fils d’élastomères ou de fils de
 caoutchouc, nda
 Rubanerie de coton, nda
 Rubanerie de fibres synthétiques ou artificielles, nda
@@ -6116,9 +6110,9 @@ Tissus pour la fabr. de garnitures de cardes et produits
 analogues pour usage tech.
 Gazes et toiles à bluter, même confectionnées
 Tissus utilisés sur machines à papier/machines similaires,
-<650 g/m2
+650 g/m2
 Tissus utilisés sur machines à papier/machines similaires,
->/=650 g/m2
+/=650 g/m2
 
 5810.91
 5810.92
@@ -6182,11 +6176,11 @@ Velours et peluches, de fibres synthétiques/artificielles, en
 bonneterie, nda
 Velours et peluches, d’autres matières textiles, en bonneterie,
 nda
-Etoffes de bonneterie, >/=5 % fils d’élastomères/caoutchouc,
-larg. </=30 cm, nda
+Etoffes de bonneterie, /=5 % fils d’élastomères/caoutchouc,
+larg. /=30 cm, nda
 Etoffes de bonneterie, d’une largeur n’excédant pas 30 cm, nda
-Etoffes de bonneterie, >/=5 % fils d’élastomères/caoutchouc,
-larg. >30 cm, nda
+Etoffes de bonneterie, /=5 % fils d’élastomères/caoutchouc,
+larg. 30 cm, nda
 Etoffes de bonneterie-chaîne, de laine ou de poils fins, nda
 Etoffes de bonneterie-chaîne, de coton, nda
 Etoffes de bonneterie-chaîne, de fibres synthétques/artificielles,
@@ -6530,9 +6524,9 @@ Vêtements, de coton, en bonneterie, nda
 Vêtements, de fibres synthétiques ou artificielles,
 en bonneterie, nda
 Vêtements, d’autres matières textiles, en bonneterie, nda
-Collants (bas-culottes), de fibres synth., <67 dtex en fils
+Collants (bas-culottes), de fibres synth., 67 dtex en fils
 simples, en bonneterie
-Collants (bas-culottes), de fibres synth., >/=67 dtex en fils
+Collants (bas-culottes), de fibres synth., /=67 dtex en fils
 simples, en bonneterie
 Collants (bas-culottes), d’autres matières textiles, en bonneterie
 Bas et mi-bas de femmes, titrant en fils simples moins de
@@ -7214,13 +7208,13 @@ ex 9404.90
 
 Désignation des marchandises
 
-⎫
-⎬
-⎭
-⎫
-⎬
-⎪
-⎭
+
+
+
+
+
+
+
 
 Ouates, gazes, bandes et articles analogues
 Tissus tissés, tissus de bonneterie ou tissus non tissés enduits
@@ -7287,9 +7281,8 @@ Reconnaissant que rien ne saurait empêcher un pays de prendre les mesures néce
 santé et de la vie des personnes et des animaux, à la préservation des végétaux, à la
 protection de l’environnement, ou à la prévention de pratiques de nature à induire en
 erreur, aux niveaux qu’il considère appropriés, sous réserve que ces mesures ne
-soient pas appliquées de façon à constituer soit un moyen de discrimination arbitraire ou injustifiable entre des pays où les mêmes conditions existent, soit une
-restriction déguisée au commerce international, et qu’elles soient par ailleurs
-conformes aux dispositions du présent accord,
+soient pas appliquées de façon à constituer soit un moyen de discrimination arbitraire ou injustifiable entre des pays où les mêmes conditions existent, soit une restriction déguisée au commerce international, et qu’elles soient par ailleurs conformes
+aux dispositions du présent accord,
 Reconnaissant que rien ne saurait empêcher un pays de prendre les mesures nécessaires à la protection des intérêts essentiels de sa sécurité,
 Reconnaissant la contribution que la normalisation internationale peut apporter au
 transfert de technologie des pays développés vers les pays en développement,
@@ -8364,9 +8357,8 @@ communiqués sur demande en français, en anglais ou en espagnol. Un avis annon�
 ou, selon le cas, régionale concernant les activités de normalisation.
 Le programme de travail indiquera pour chaque norme, conformément aux règles de
 l’ISONET, la classification pertinente de la matière visée, le stade d’élaboration de
-la norme et les références des normes internationales éventuellement utilisées
-comme base de cette norme. Au plus tard lors de la publication de son programme
-de travail, l’organisme à activité normative en notifiera l’existence au Centre
+la norme et les références des normes internationales éventuellement utilisées comme base de cette norme. Au plus tard lors de la publication de son programme de
+travail, l’organisme à activité normative en notifiera l’existence au Centre
 d’information ISO/CEI à Genève.
 La notification indiquera le nom et l’adresse de l’organisme à activité normative,
 ainsi que le nom et le numéro de la publication dans laquelle le programme de
@@ -8585,9 +8577,8 @@ Examen par le Conseil du commerce des marchandises
 Au plus tard cinq ans après la date d’entrée en vigueur de l’Accord sur l’OMC, le
 Conseil du commerce des marchandises examinera le fonctionnement du présent
 accord et, selon qu’il sera approprié, proposera à la Conférence ministérielle des
-amendements au texte dudit accord. Au cours de cet examen, le Conseil du commerce des marchandises déterminera s’il convient de compléter l’accord par des
-dispositions relatives à la politique en matière d’investissement et la politique en
-matière de concurrence.
+amendements au texte dudit accord. Au cours de cet examen, le Conseil du commerce des marchandises déterminera s’il convient de compléter l’accord par des dispositions relatives à la politique en matière d’investissement et la politique en matière de
+concurrence.
 
 54
 
@@ -8787,8 +8778,7 @@ intervenus entre l’importation et la revente, ainsi que des bénéfices. Si, d
 la comparabilité des prix a été affectée, les autorités établiront la valeur normale à un
 niveau commercial équivalant au niveau commercial du prix à l’exportation construit, ou tiendront dûment compte des éléments que le présent paragraphe permet de
 prendre en considération. Les autorités indiqueront aux parties en question quels
-renseignements sont nécessaires pour assurer une comparaison équitable, et la
-charge de la preuve qu’elles imposeront à ces parties ne sera pas déraisonnable.
+renseignements sont nécessaires pour assurer une comparaison équitable, et la charge de la preuve qu’elles imposeront à ces parties ne sera pas déraisonnable.
 
 61
 
@@ -8913,9 +8903,7 @@ les résultats à l’exportation et la productivité de la branche de productio
 3.6 L’effet des importations faisant l’objet d’un dumping sera évalué par rapport à
 la production nationale du produit similaire lorsque les données disponibles permettent d’identifier cette production séparément sur la base de critères tels que le procédé de production, les ventes des producteurs et les bénéfices. S’il n’est pas possible
 d’identifier séparément cette production, les effets des importations qui font l’objet
-d’un dumping seront évalués par examen de la production du groupe ou de la
-gamme de produits le plus étroit, comprenant le produit similaire, pour lequel les
-renseignements nécessaires pourront être fournis.
+d’un dumping seront évalués par examen de la production du groupe ou de la gamme de produits le plus étroit, comprenant le produit similaire, pour lequel les renseignements nécessaires pourront être fournis.
 3.7 La détermination concluant à une menace de dommage important se fondera sur
 des faits, et non pas seulement sur des allégations, des conjectures ou de lointaines
 possibilités. Le changement de circonstances qui créerait une situation où le dumping causerait un dommage doit être nettement prévu et imminent.64 En déterminant
@@ -9269,8 +9257,7 @@ le gouvernement du Membre exportateur; et
 
 iii) un producteur du produit similaire dans le Membre importateur ou un groupement professionnel commercial ou industriel dont la majorité des membres produisent le produit similaire sur le territoire du Membre importateur.
 Cette liste n’empêchera pas les Membres de permettre aux parties nationales ou
-étrangères autres que celles qui sont mentionnées ci-dessus d’être considérées
-comme des parties intéressées.
+étrangères autres que celles qui sont mentionnées ci-dessus d’être considérées comme des parties intéressées.
 6.12 Les autorités ménageront aux utilisateurs industriels du produit faisant l’objet
 de l’enquête, et aux organisations de consommateurs représentatives dans les cas où
 le produit est vendu couramment au stade du détail, la possibilité de fournir des
@@ -9347,8 +9334,9 @@ Accord instituant l’organisation mondiale du commerce
 0.632.20
 
 zone en question à des prix de dumping, de façon que les autorités soient convaincues que l’effet dommageable du dumping est supprimé. Les augmentations de prix
-opérées en vertu de tels engagements ne seront pas plus fortes qu’il ne sera nécessaire pour supprimer la marge de dumping. Il est souhaitable que les augmentations
-de prix soient moindres que la marge de dumping si de telles augmentations suffisent à faire disparaître le dommage causé à la branche de production nationale.
+opérées en vertu de tels engagements ne seront pas plus fortes qu’il ne sera nécessaire pour supprimer la marge de dumping. Il est souhaitable que les augmentations de
+prix soient moindres que la marge de dumping si de telles augmentations suffisent à
+faire disparaître le dommage causé à la branche de production nationale.
 8.2 Des engagements en matière de prix ne seront demandés aux exportateurs, ou
 acceptés de leur part, que si les autorités du Membre importateur ont établi une
 détermination préliminaire positive de l’existence d’un dumping et d’un dommage
@@ -9555,8 +9543,7 @@ porté à la fois sur le dumping et le dommage, ou au titre du présent paragrap
 moins que les autorités ne déterminent, au cours d’un réexamen entrepris avant cette
 date, soit de leur propre initiative, soit à la suite d’une demande dûment justifiée
 présentée par la branche de production nationale ou en son nom, dans un laps de
-temps raisonnable avant cette date, qu’il est probable que le dumping et le dommage76 subsisteront ou se reproduiront si le droit est supprimé. Le droit pourra
-demeurer en vigueur en attendant le résultat de ce réexamen.
+temps raisonnable avant cette date, qu’il est probable que le dumping et le dommage76 subsisteront ou se reproduiront si le droit est supprimé. Le droit pourra demeurer en vigueur en attendant le résultat de ce réexamen.
 11.4 Les dispositions de l’art. 6 concernant les éléments de preuve et la procédure
 s’appliqueront à tout réexamen effectué au titre du présent article. Tout réexamen de
 ce type sera effectué avec diligence et sera normalement terminé dans un délai de
@@ -9758,10 +9745,10 @@ pourra, en vue d’arriver à un règlement mutuellement satisfaisant de la ques
 demander par écrit à tenir des consultations avec le ou les Membres en question.
 Chaque Membre examinera avec compréhension toute demande de consultations
 formulée par un autre Membre.
-17.4 Dans le cas où le Membre qui a demandé l’ouverture de consultations considère que les consultations au titre des dispositions du par. 3 n’ont pas permis
-d’arriver à une solution mutuellement convenue et où les autorités compétentes du
-Membre importateur ont pris des mesures de caractère final en vue de percevoir des
-droits antidumping définitifs ou d’accepter des engagements en matière de prix, ledit
+17.4 Dans le cas où le Membre qui a demandé l’ouverture de consultations considère que les consultations au titre des dispositions du par. 3 n’ont pas permis d’arriver
+à une solution mutuellement convenue et où les autorités compétentes du Membre
+importateur ont pris des mesures de caractère final en vue de percevoir des droits
+antidumping définitifs ou d’accepter des engagements en matière de prix, ledit
 Membre pourra porter la question devant l’Organe de règlement des différends
 («ORD»). Lorsqu’une mesure provisoire a une incidence notable et que le Membre
 qui a demandé des consultations estime que l’adoption de cette mesure est contraire
@@ -10123,8 +10110,7 @@ Art. 2
 
 Si la valeur en douane des marchandises importées ne peut pas être déterminée par application des dispositions de l’article premier, la valeur en douane
 sera la valeur transactionnelle de marchandises identiques, vendues pour
-l’exportation à destination du même pays d’importation et exportées au
-même moment ou à peu près au même moment que les marchandises à évaluer.
+l’exportation à destination du même pays d’importation et exportées au même moment ou à peu près au même moment que les marchandises à évaluer.
 
 b)
 
@@ -10305,8 +10291,8 @@ g)
 
 sur des valeurs arbitraires ou fictives.
 
-3. S’il en fait la demande, l’importateur sera informé par écrit de la valeur en
-douane déterminée par application des dispositions du présent article et de la méthode utilisée pour la déterminer.
+3. S’il en fait la demande, l’importateur sera informé par écrit de la valeur en douane déterminée par application des dispositions du présent article et de la méthode
+utilisée pour la déterminer.
 Art. 8
 1. Pour déterminer la valeur en douane par application des dispositions de l’article
 premier, on ajoutera au prix effectivement payé ou à payer pour les marchandises
@@ -10452,8 +10438,7 @@ a)
 l’expression «marchandises identiques» s’entend des marchandises qui sont
 les mêmes à tous égards, y compris les caractéristiques physiques, la qualité
 et la réputation. Des différences d’aspect mineures n’empêcheraient pas des
-marchandises conformes par ailleurs à la définition d’être considérées
-comme identiques;
+marchandises conformes par ailleurs à la définition d’être considérées comme identiques;
 
 b)
 
@@ -12229,8 +12214,7 @@ Tarifs douaniers
 
 préalable à la détermination du pays d’origine, le respect d’une certaine
 condition non liée à la fabrication ou à l’ouvraison. Toutefois, les coûts non
-directement liés à la fabrication ou à l’ouvraison pourront être pris en
-compte aux fins d’application du critère du pourcentage ad valorem, conformément à l’al. a);
+directement liés à la fabrication ou à l’ouvraison pourront être pris en compte aux fins d’application du critère du pourcentage ad valorem, conformément à l’al. a);
 d)
 
 les règles d’origine qu’ils appliqueront aux importations et aux exportations
@@ -12591,10 +12575,9 @@ exclusivement, d’autres critères, y compris celui du pourcentage ad
 valorem94 et/ou celui de l’opération de fabrication ou d’ouvraison95, lors de l’élaboration de règles d’origine pour des produits
 particuliers ou pour un secteur de produits;
 – pourra fournir des explications concernant ses propositions;
-– fractionnera les travaux susmentionnés par produit en tenant
-compte des chapitres ou sections de la nomenclature du SH, de façon à communiquer les résultats de ses travaux au Comité au
-moins tous les trimestres. Le Comité technique achèvera les travaux susmentionnés dans un délai de deux ans et trois mois à
-compter de la réception de la demande du Comité.
+– fractionnera les travaux susmentionnés par produit en tenant compte des chapitres ou sections de la nomenclature du SH, de façon à
+communiquer les résultats de ses travaux au Comité au moins tous
+les trimestres. Le Comité technique achèvera les travaux susmentionnés dans un délai de deux ans et trois mois à compter de la réception de la demande du Comité.
 Rôle du Comité
 3. Sur la base des principes énoncés au par. 1:
 a)
@@ -13423,10 +13406,9 @@ Groupe d’experts permanent111 (dénommé dans le présent accord le «GEP») p
 qui est de savoir si la mesure en question est une subvention prohibée. Si demande
 lui en est faite, le GEP examinera immédiatement les éléments de preuve concernant
 l’existence et la nature de la mesure en question et ménagera au Membre qui applique ou maintient la mesure la possibilité de démontrer que la mesure en question
-n’est pas une subvention prohibée. Le GEP communiquera ses conclusions au
-groupe spécial dans un délai déterminé par le groupe spécial. Les conclusions du
-GEP sur la question de savoir si la mesure en question est ou non une subvention
-prohibée seront acceptées par le groupe spécial sans modification.
+n’est pas une subvention prohibée. Le GEP communiquera ses conclusions au groupe spécial dans un délai déterminé par le groupe spécial. Les conclusions du GEP
+sur la question de savoir si la mesure en question est ou non une subvention prohibée
+seront acceptées par le groupe spécial sans modification.
 4.6 Le groupe spécial présentera son rapport final aux parties au différend. Ce
 rapport sera communiqué à tous les Membres dans un délai de 90 jours à compter de
 la date à laquelle la composition et le mandat du groupe spécial auront été arrêtés.
@@ -13986,10 +13968,10 @@ aussi, sur demande, aux modifications substantielles d’un programme notifié d
 les mises à jour annuelles visées au par. 3.
 8.5 Si un Membre en fait la demande, la détermination du Comité visée au par. 4,
 ou le fait que le Comité n’est pas parvenu à établir une telle détermination, ainsi que
-le non-respect, dans des cas individuels, des conditions énoncées dans un programme notifié seront soumis à un arbitrage contraignant. L’organe d’arbitrage
-présentera ses conclusions aux Membres dans un délai de 120 jours à compter de la
-date à laquelle il aura été saisi de l’affaire. Sauf disposition contraire du présent
-paragraphe, le Mémorandum d’accord sur le règlement des différends144 s’appliquera aux arbitrages auxquels il sera procédé en vertu du présent paragraphe.
+le non-respect, dans des cas individuels, des conditions énoncées dans un programme notifié seront soumis à un arbitrage contraignant. L’organe d’arbitrage présentera
+ses conclusions aux Membres dans un délai de 120 jours à compter de la date à
+laquelle il aura été saisi de l’affaire. Sauf disposition contraire du présent paragraphe, le Mémorandum d’accord sur le règlement des différends144 s’appliquera aux
+arbitrages auxquels il sera procédé en vertu du présent paragraphe.
 Art. 9
 
 Consultations et voies de recours autorisées
@@ -14291,8 +14273,7 @@ ii)
 un producteur du produit similaire dans le Membre importateur ou un groupement professionnel commercial ou industriel dont la majorité des membres produisent le produit similaire sur le territoire du Membre importateur.
 
 Cette liste n’empêchera pas les Membres de permettre aux parties nationales ou
-étrangères autres que celles qui sont mentionnées ci-dessus d’être considérées
-comme des parties intéressées.
+étrangères autres que celles qui sont mentionnées ci-dessus d’être considérées comme des parties intéressées.
 12.10 Les autorités ménageront aux utilisateurs industriels du produit faisant l’objet
 de l’enquête, et aux organisations de consommateurs représentatives dans les cas où
 le produit est vendu couramment au stade du détail, la possibilité de fournir des
@@ -14897,8 +14878,7 @@ arbitraux ou administratifs afin, entre autres choses, de réviser dans les moin
 délais les mesures administratives se rapportant aux déterminations finales et aux
 réexamens des déterminations au sens de l’art. 21. Ces tribunaux ou procédures
 seront indépendants des autorités chargées de la détermination ou du réexamen en
-question, et ménageront à toutes les parties intéressées qui ont participé à la procédure administrative et qui sont directement et individuellement affectées par les
-mesures administratives la possibilité d’accéder à la procédure de révision.
+question, et ménageront à toutes les parties intéressées qui ont participé à la procédure administrative et qui sont directement et individuellement affectées par les mesures administratives la possibilité d’accéder à la procédure de révision.
 
 Partie VI
 Institutions
@@ -15027,7 +15007,8 @@ Surveillance
 
 26.1 Le Comité examinera, lors de sessions extraordinaires tenues tous les trois ans,
 les notifications nouvelles et complètes présentées en vertu du par. 1 de l’art. XVI du
-GATT de 1994 et du par. 1 de l’art. 25 du présent accord. A chaque réunion ordinaire, le Comité examinera les notifications présentées dans l’intervalle (notifications de mise à jour).
+GATT de 1994 et du par. 1 de l’art. 25 du présent accord. A chaque réunion ordinaire, le Comité examinera les notifications présentées dans l’intervalle (notifications
+de mise à jour).
 26.2 Le Comité examinera à chaque réunion ordinaire les rapports présentés en
 vertu du par. 11 de l’art. 25.
 
@@ -15142,10 +15123,9 @@ d’entrée en vigueur de l’Accord sur l’OMC.
 de minimis au titre du par. 3 de l’art. 15.
 27.13 Les dispositions de la Partie III ne s’appliqueront pas aux annulations directes
 de dettes ni aux subventions destinées à couvrir des coûts sociaux, sous quelque
-forme que ce soit, y compris le renoncement à des recettes publiques et autres transferts de passif, lorsque ces subventions sont accordées dans le cadre d’un programme de privatisation d’un pays en développement Membre et sont directement
-liées à ce programme, à condition que celui-ci, ainsi que les subventions en question,
-soient appliqués pour une durée limitée et notifiés au Comité, et que le programme
-conduise en fin de compte à la privatisation de l’entreprise concernée.
+forme que ce soit, y compris le renoncement à des recettes publiques et autres transferts de passif, lorsque ces subventions sont accordées dans le cadre d’un programme de privatisation d’un pays en développement Membre et sont directement liées à
+ce programme, à condition que celui-ci, ainsi que les subventions en question, soient
+appliqués pour une durée limitée et notifiés au Comité, et que le programme conduise en fin de compte à la privatisation de l’entreprise concernée.
 27.14 Lorsqu’un Membre intéressé en fera la demande, le Comité procédera à un
 examen d’une pratique spécifique de subventionnement à l’exportation d’un pays en
 développement Membre afin de déterminer si cette pratique est conforme aux
@@ -15337,8 +15317,7 @@ produits exportés, dont les montants seraient supérieurs à ceux des exonérat
 des stades antérieurs sur les biens ou services utilisés pour la production de
 produits similaires vendus pour la consommation intérieure; toutefois,
 l’exonération, la remise ou le report des impôts indirects en cascade perçus à
-des stades antérieurs pourront être accordés pour les produits exportés,
-même s’ils ne le sont pas pour les produits similaires vendus pour la
+des stades antérieurs pourront être accordés pour les produits exportés, même s’ils ne le sont pas pour les produits similaires vendus pour la consom-
 
 168
 
@@ -15350,9 +15329,8 @@ Accord instituant l’organisation mondiale du commerce
 
 0.632.20
 
-consommation intérieure, si les impôts indirects en cascade perçus à des stades antérieurs frappent des intrants consommés dans la production du produit exporté (compte tenu de la freinte normale).d) Ce point sera interprété
-conformément aux directives concernant la consommation d’intrants dans le
-processus de production reproduites à l’Annexe II.
+mation intérieure, si les impôts indirects en cascade perçus à des stades antérieurs frappent des intrants consommés dans la production du produit exporté (compte tenu de la freinte normale).d) Ce point sera interprété conformément aux directives concernant la consommation d’intrants dans le processus
+de production reproduites à l’Annexe II.
 i)
 
 Remise ou ristourne d’un montant d’impositions à l’importationb) supérieur à
@@ -15561,9 +15539,9 @@ Les systèmes de ristourne peuvent prévoir le remboursement ou la ristourne des
 impositions à l’importation perçues sur des intrants consommés dans le processus de
 production d’un autre produit lorsque celui-ci tel qu’il est exporté contient des
 intrants d’origine nationale ayant les mêmes qualités et caractéristiques que ceux qui
-sont importés et qu’ils remplacent. Conformément au point i) de la Liste exemplative de subventions à l’exportation figurant à l’Annexe I, les systèmes de ristourne
-sur intrants de remplacement peuvent constituer une subvention à l’exportation dans
-la mesure où ils permettent de ristourner des montants supérieurs aux impositions à
+sont importés et qu’ils remplacent. Conformément au point i) de la Liste exemplative de subventions à l’exportation figurant à l’Annexe I, les systèmes de ristourne sur
+intrants de remplacement peuvent constituer une subvention à l’exportation dans la
+mesure où ils permettent de ristourner des montants supérieurs aux impositions à
 l’importation perçues initialement sur les intrants importés pour lesquels la ristourne
 est demandée.
 II
@@ -16727,13 +16705,11 @@ opérations commerciales substantielles sur le territoire des parties audit acco
 7. a)
 
 Les Membres qui sont parties à tout accord visé au par. 1 notifieront dans les
-moindres délais au Conseil du commerce des services tout accord de ce
-genre et tout élargissement ou toute modification notable d’un tel accord. En
-outre, ils mettront à la disposition du Conseil les renseignements pertinents
-que celui-ci pourra leur demander. Le Conseil pourra établir un groupe de
-travail chargé d’examiner un tel accord ou l’élargissement ou la modification
-d’un tel accord et de lui présenter un rapport sur la compatibilité dudit
-accord avec le présent article.
+moindres délais au Conseil du commerce des services tout accord de ce genre et tout élargissement ou toute modification notable d’un tel accord. En outre, ils mettront à la disposition du Conseil les renseignements pertinents que
+celui-ci pourra leur demander. Le Conseil pourra établir un groupe de travail
+chargé d’examiner un tel accord ou l’élargissement ou la modification d’un
+tel accord et de lui présenter un rapport sur la compatibilité dudit accord
+avec le présent article.
 
 b)
 
@@ -17409,8 +17385,7 @@ Modification des Listes
 
 Un Membre (dénommé dans le présent article le «Membre apportant la
 modification») pourra modifier ou retirer tout engagement figurant sur sa
-Liste, à tout moment après que trois ans se seront écoulés à compter de la
-date à laquelle cet engagement est entré en vigueur, conformément aux dispositions du présent article.
+Liste, à tout moment après que trois ans se seront écoulés à compter de la date à laquelle cet engagement est entré en vigueur, conformément aux dispositions du présent article.
 
 b)
 
@@ -17517,8 +17492,7 @@ du présent accord, ledit Membre pourra recourir au Mémorandum d’accord sur l
 Annexe 2
 Pour ce qui est des accords visant à éviter la double imposition qui existent à la date
 d’entrée en vigueur de l’Accord sur l’OMC, cette question pourra être portée devant le
-Conseil du commerce des services uniquement si les deux parties à un tel accord y
-consentent.
+Conseil du commerce des services uniquement si les deux parties à un tel accord y consentent.
 
 Accord instituant l’organisation mondiale du commerce
 
@@ -18332,8 +18306,8 @@ avec ses filiales, succursales et, sous réserve des lois et réglementations in
 filiales, succursales et sociétés affiliées communiquent entre elles. A ces
 fins, les «filiales», «succursales» et, dans les cas où cela sera applicable,
 «sociétés affiliées», seront celles qui seront définies par chaque Membre.
-L’expression «communications internes des sociétés» utilisée dans la présente annexe ne s’applique pas aux services commerciaux ou non commerciaux qui sont fournis à des sociétés qui ne sont pas des filiales, succursales
-ou sociétés affiliées liées, ou qui sont offerts à des clients ou à des clients potentiels.
+L’expression «communications internes des sociétés» utilisée dans la présente annexe ne s’applique pas aux services commerciaux ou non commerciaux
+qui sont fournis à des sociétés qui ne sont pas des filiales, succursales ou sociétés affiliées liées, ou qui sont offerts à des clients ou à des clients potentiels.
 
 e)
 
@@ -19352,8 +19326,7 @@ les végétaux et les animaux autres que les micro-organismes, et les procédés
 essentiellement biologiques d’obtention de végétaux ou d’animaux, autres
 que les procédés non biologiques et microbiologiques. Toutefois, les Membres prévoiront la protection des variétés végétales par des brevets, par un
 système sui generis efficace, ou par une combinaison de ces deux moyens.
-Les dispositions du présent alinéa seront réexaminées quatre ans après la
-date d’entrée en vigueur de l’Accord sur l’OMC.
+Les dispositions du présent alinéa seront réexaminées quatre ans après la date d’entrée en vigueur de l’Accord sur l’OMC.
 
 Aux fins de cet article, les expressions «activité inventive» et «susceptible d’application
 industrielle» pourront être considérées par un Membre comme synonymes,
@@ -19899,15 +19872,15 @@ Art. 50
 1. Les autorités judiciaires seront habilitées à ordonner l’adoption de mesures provisoires rapides et efficaces:
 a)
 
-pour empêcher qu’un acte portant atteinte à un droit de propriété intellectuelle ne soit commis et, en particulier, pour empêcher l’introduction, dans
-les circuits commerciaux relevant de leur compétence, de marchandises, y
+pour empêcher qu’un acte portant atteinte à un droit de propriété intellectuelle ne soit commis et, en particulier, pour empêcher l’introduction, dans les
+
 385
 
 0.632.20
 
 Tarifs douaniers
 
-compris des marchandises importées immédiatement après leur dédouanement;
+circuits commerciaux relevant de leur compétence, de marchandises, y compris des marchandises importées immédiatement après leur dédouanement;
 b)
 
 pour sauvegarder les éléments de preuve pertinents relatifs à cette atteinte
@@ -19916,8 +19889,7 @@ alléguée.
 2. Les autorités judiciaires seront habilitées à adopter des mesures provisoires sans
 que l’autre partie soit entendue dans les cas où cela sera approprié, en particulier
 lorsque tout retard est de nature à causer un préjudice irréparable au détenteur du
-droit ou lorsqu’il existe un risque démontrable de destruction des éléments de
-preuve.
+droit ou lorsqu’il existe un risque démontrable de destruction des éléments de preuve.
 3. Les autorités judiciaires seront habilitées à exiger du requérant qu’il fournisse
 tout élément de preuve raisonnablement accessible afin d’acquérir avec une certitude
 suffisante la conviction qu’il est le détenteur du droit et qu’il est porté atteinte à son
@@ -20658,9 +20630,9 @@ correspondantes des autres accords visés.
 227
 
 Les dispositions correspondantes des accords visés relatives aux consultations sont les
-suivantes: Accord sur l’agriculture, art. 19; Accord sur l’application des mesures sanitaires et phytosanitaires, par. 1 de l’art. 11; Accord sur les textiles et les vêtements, par. 4 de
-l’art. 8; Accord sur les obstacles techniques au commerce, par. 1 de l’art. 14; Accord sur
-les mesures concernant les investissements et liées au commerce, art. 8; Accord sur la
+suivantes: Accord sur l’agriculture, art. 19; Accord sur l’application des mesures sanitaires et phytosanitaires, par. 1 de l’art. 11; Accord sur les textiles et les vêtements, par. 4
+de l’art. 8; Accord sur les obstacles techniques au commerce, par. 1 de l’art. 14; Accord
+sur les mesures concernant les investissements et liées au commerce, art. 8; Accord sur la
 mise en œuvre de l’art. VI du GATT de 1994, par. 2 de l’art. 17; Accord sur la mise en
 œuvre de l’art. VII du GATT de 1994, par. 2 de l’art. 19; Accord sur l’inspection avant
 expédition, art. 7; Accord sur les règles d’origine, art. 7; Accord sur les procédures de
@@ -21132,10 +21104,10 @@ Délais pour les décisions de l’ORD
 
 A moins que les parties au différend n’en conviennent autrement, le délai entre la
 date à laquelle l’ORD établira le groupe spécial et celle à laquelle il examinera le
-rapport du groupe spécial ou de l’Organe d’appel en vue de son adoption ne dépassera pas, en règle générale, neuf mois dans les cas où il ne sera pas fait appel du rapport ou douze mois dans les cas où il en sera fait appel. Dans les cas où soit le
-groupe spécial, soit l’Organe d’appel, aura pris des dispositions, conformément au
-par. 9 de l’art. 12 ou au par. 5 de l’art. 17, pour prolonger le délai pour la présentation de son rapport, le délai supplémentaire qu’il se sera accordé sera ajouté aux
-périodes susmentionnées.
+rapport du groupe spécial ou de l’Organe d’appel en vue de son adoption ne dépassera pas, en règle générale, neuf mois dans les cas où il ne sera pas fait appel du rapport ou douze mois dans les cas où il en sera fait appel. Dans les cas où soit le groupe spécial, soit l’Organe d’appel, aura pris des dispositions, conformément au par. 9
+de l’art. 12 ou au par. 5 de l’art. 17, pour prolonger le délai pour la présentation de
+son rapport, le délai supplémentaire qu’il se sera accordé sera ajouté aux périodes
+susmentionnées.
 Art. 21
 
 Surveillance de la mise en œuvre des recommandations et décisions
@@ -21173,8 +21145,7 @@ suivant la date d’adoption des recommandations et décisions; ou, en l’absen
 
 c)
 
-un délai déterminé par arbitrage contraignant dans les 90 jours suivant la
-date d’adoption des recommandations et décisions.236 Dans cette procédure
+un délai déterminé par arbitrage contraignant dans les 90 jours suivant la date d’adoption des recommandations et décisions.236 Dans cette procédure
 d’arbitrage, l’arbitre237 devrait partir du principe que le délai raisonnable
 pour la mise en œuvre des recommandations du groupe spécial ou de
 l’Organe d’appel ne devrait pas dépasser quinze mois à compter de la date
@@ -21384,10 +21355,9 @@ a)
 
 ne détermineront pas qu’il y a eu violation, que des avantages ont été annulés ou compromis ou que la réalisation d’un objectif des accords visés a été
 entravée si ce n’est en recourant au règlement des différends conformément
-aux règles et procédures du présent mémorandum d’accord, et établiront
-toute détermination de ce genre au regard des constatations contenues dans
-le rapport du groupe spécial ou de l’Organe d’appel adopté par l’ORD ou
-d’une décision arbitrale rendue au titre du présent mémorandum d’accord;
+aux règles et procédures du présent mémorandum d’accord, et établiront toute détermination de ce genre au regard des constatations contenues dans le
+rapport du groupe spécial ou de l’Organe d’appel adopté par l’ORD ou d’une
+décision arbitrale rendue au titre du présent mémorandum d’accord;
 
 b)
 
@@ -21495,8 +21465,8 @@ des suggestions concernant les moyens d’arriver à un ajustement mutuellement 
 
 d)
 
-nonobstant les dispositions du par. 1 de l’art. 22, la compensation pourra
-faire partie de l’ajustement mutuellement satisfaisant qui réglera définitivement le différend.
+nonobstant les dispositions du par. 1 de l’art. 22, la compensation pourra faire partie de l’ajustement mutuellement satisfaisant qui réglera définitivement
+le différend.
 
 2. Plaintes du type décrit au par. 1 c) de l’art. XXIII du GATT de 1994
 Lorsque les dispositions du par. 1 c) de l’art. XXIII du GATT de 1994 seront applicables à un accord visé, un groupe spécial ne pourra statuer ni faire de recommandations que dans les cas où une partie considérera qu’un avantage résultant pour elle
@@ -21692,7 +21662,7 @@ conformément à l’art. 10, mettront à la disposition du groupe spécial une 
 écrite de leurs déclarations orales.
 10. Afin de garantir une totale transparence, les parties seront présentes lors des
 exposés, réfutations et déclarations dont il est fait mention aux par. 5 à 9. De plus,
-les exposés écrits de chaque partie, y compris les observations sur la partie descrip-
+les exposés écrits de chaque partie, y compris les observations sur la partie descripti-
 
 422
 
@@ -21700,8 +21670,8 @@ Accord instituant l’organisation mondiale du commerce
 
 0.632.20
 
-tive du rapport et les réponses aux questions posées par le groupe spécial, seront mis
-à la disposition de l’autre partie ou des autres parties.
+ve du rapport et les réponses aux questions posées par le groupe spécial, seront mis à
+la disposition de l’autre partie ou des autres parties.
 11. Toute procédure additionnelle propre au groupe spécial.
 12. Calendrier proposé pour le travail du groupe spécial:
 a)
@@ -21972,7 +21942,7 @@ Accord instituant l’organisation mondiale du commerce
 Annexe 4.a
 
 Accord
-relatif aux commerce des aéronefs civils
+relatif au commerce des aéronefs civils
 
 L’Accord relatif au commerce des aéronefs civils, fait à Genève le 12 avril 1979245,
 tel qu’il a été modifié, rectifié ou amendé ultérieurement.
@@ -22025,11 +21995,11 @@ Accord international sur la viande bovine248
 
 [RO 1995 2597. RO 1998 2699]
 
-0.632.20
-
 Accord instituant l’organisation mondiale du commerce
 
-Champ d'application le 20 novembre 2008249
+0.632.20
+
+Champ d’application le 15 octobre 2013249
 Gouvernements
 
 Afrique du Sud
@@ -22065,12 +22035,8 @@ Hong Konga
 Macaob
 Chypre
 Colombie
-Communauté européenne
-(CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
-Corée (Sud)
-Costa Rica
 
 249
 
@@ -22088,8 +22054,8 @@ Statut de Membre
 1er janvier
 1995
 11 décembre 2005
-1995
 1er janvier
+1995
 5 février
 2003
 1er janvier
@@ -22098,14 +22064,14 @@ Statut de Membre
 1995
 1er janvier
 1995
-1995
-1er janvier
 1er janvier
 1995
 1er janvier
 1995
+1er janvier
 1995
 1er janvier
+1995
 22 février
 1996
 13 septembre 1995
@@ -22138,20 +22104,14 @@ Statut de Membre
 1995
 30 avril
 1995
-1er janvier
 27 mars
-1er janvier
-1er janvier
-1er janvier
-
-1995
 1997
+1er janvier
 1997
-1995
-1995
 
-Une version du champ d’’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+RO 1996 112, 2005 1223, 2009 513, 2013 3531.
+Une version du champ d’application mise à jour est publiée sur le site web du DFAE
+(www.dfae.admin.ch/traites).
 
 433
 
@@ -22159,6 +22119,8 @@ Une version du champ d’’application mise à jour est publiée sur le site we
 
 Gouvernements
 
+Corée (Sud)
+Costa Rica
 Côte d'Ivoire
 Croatie
 Cuba
@@ -22199,11 +22161,7 @@ Japon
 Jordanie
 Kenya
 Kirghizistan
-Koweït
-Lesotho
-Lettonie
-Liechtenstein
-Lituanie
+
 434
 
 Tarifs douaniers
@@ -22214,96 +22172,103 @@ Entrée en vigueur
 Statut de Membre
 
 1er janvier
-1995
-30 novembre 2000
-20 avril
-1995
 1er janvier
-1995
+1er janvier
+30 novembre
+20 avril
+1er janvier
 31 mai
-1995
-1995
 1er janvier
 30 juin
-1995
 7 mai
-1995
 10 avril
-1996
 21 janvier
-1996
 1er janvier
-1995
-13 novembre 1999
+13 novembre
 1er janvier
-1995
 14 janvier
-1996
-1995
 1er janvier
 1er janvier
-1995
-1995
 1er janvier
 23 octobre
-1996
 14 juin
-2000
 1er janvier
-1995
 1er janvier
-1995
 22 février
-1996
 21 juillet
-1995
 25 octobre
-1995
 31 mai
-1995
 1er janvier
-1995
 30 janvier
-1996
 1er janvier
-1995
 1er janvier
-1995
 1er janvier
-1995
 1er janvier
-1995
 1er janvier
-1995
 1er janvier
-1995
 21 avril
-1995
 1er janvier
-1995
 9 mars
-1995
 1er janvier
-1995
 11 avril
+1er janvier
+20 décembre
+
+1995
+1995
+1995
 2000
 1995
-1er janvier
-20 décembre 1998
-1er janvier
 1995
-31 mai
 1995
-10 février
+1995
+1995
+1995
+1996
+1996
+1995
 1999
-1er septembre 1995
-31 mai
-2001
+1995
+1996
+1995
+1995
+1995
+1996
+2000
+1995
+1995
+1996
+1995
+1995
+1995
+1995
+1996
+1995
+1995
+1995
+1995
+1995
+1995
+1995
+1995
+1995
+1995
+2000
+1995
+1998
+
+0.632.20
 
 Accord instituant l’organisation mondiale du commerce
 
 Gouvernements
 
+Koweït
+Laos
+Lesotho
+Lettonie
+Liechtenstein
+Lituanie
 Luxembourg
 Macédoine
 Madagascar
@@ -22318,6 +22283,7 @@ Mauritanie
 Mexique
 Moldova
 Mongolie
+Monténégro
 Mozambique
 Myanmar
 Namibie
@@ -22334,8 +22300,101 @@ Panama
 Papouasie-Nouvelle-Guinée
 Paraguay
 Pays-Bas
-Antilles néerlandaises
+Curaçao
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
+Sint Maarten
 Pérou
+
+Ratification
+
+Entrée en vigueur
+Statut de Membre
+
+1er janvier
+1995
+2 février
+2013
+31 mai
+1995
+10 février
+1999
+1er septembre 1995
+31 mai
+2001
+1er janvier
+1995
+4 avril
+2003
+17 novembre 1995
+1er janvier
+1995
+31 mai
+1995
+31 mai
+1995
+31 mai
+1995
+1er janvier
+1995
+1er janvier
+1995
+1er janvier
+1995
+31 mai
+1995
+1er janvier
+1995
+26 juillet
+2001
+29 janvier
+1997
+29 avril
+2012
+26 août
+1995
+1er janvier
+1995
+1er janvier
+1995
+23 avril
+2004
+3 septembre 1995
+13 décembre 1996
+1er janvier
+1995
+1er janvier
+1995
+1er janvier
+1995
+9 novembre 2000
+1er janvier
+1995
+1er janvier
+1995
+6 septembre 1997
+9 juin
+1996
+1er janvier
+1995
+1er janvier
+1995
+1er janvier
+1995
+1er janvier
+1er janvier
+1er janvier
+
+1995
+1995
+1995
+
+435
+
+0.632.20
+
+Gouvernements
+
 Philippines
 Pologne
 Portugal
@@ -22345,115 +22404,11 @@ République dominicaine
 République tchèque
 Roumanie
 Royaume-Uni
+Russie
 Rwanda
 Sainte-Lucie
 Saint-Kitts-et-Nevis
 Saint-Vincent-et-les Grenadines
-
-Ratification
-
-0.632.20
-
-Entrée en vigueur
-Statut de Membre
-
-1er janvier
-4 avril
-17 novembre
-1er janvier
-31 mai
-31 mai
-31 mai
-1er janvier
-1er janvier
-1er janvier
-31 mai
-1er janvier
-26 juillet
-29 janvier
-26 août
-1er janvier
-1er janvier
-23 avril
-3 septembre
-13 décembre
-1er janvier
-1er janvier
-1er janvier
-9 novembre
-1er janvier
-1er janvier
-6 septembre
-9 juin
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er janvier
-1er juillet
-1er janvier
-13 janvier
-31 mai
-9 mars
-1er janvier
-1er janvier
-1er janvier
-22 mai
-1er janvier
-21 février
-1er janvier
-
-1995
-2003
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-2001
-1997
-1995
-1995
-1995
-2004
-1995
-1996
-1995
-1995
-1995
-2000
-1995
-1995
-1997
-1996
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1996
-1995
-1995
-1995
-1995
-1995
-1996
-1995
-1996
-1995
-435
-
-0.632.20
-
-Gouvernements
-
 Salomon, Iles
 Sénégal
 Sierra Leone
@@ -22465,6 +22420,7 @@ Suède
 Suisse
 Suriname
 Swaziland
+Tadjikistan
 Taïwan (Taipei chinois)c
 Tanzanie
 Tchad
@@ -22475,16 +22431,10 @@ Trinité-et-Tobago
 Tunisie
 Turquie
 Ukraine
+Union européenne
 Uruguay
+Vanuatu
 Venezuela
-Vietnam
-Zambie
-Zimbabwe
-a
-
-b
-
-c
 
 436
 
@@ -22499,6 +22449,20 @@ Statut de Membre
 
 1995
 
+1er janvier
+1er juillet
+1er janvier
+13 janvier
+31 mai
+9 mars
+1er janvier
+1er janvier
+1er janvier
+22 août
+22 mai
+1er janvier
+21 février
+1er janvier
 26 juillet
 1er janvier
 23 juillet
@@ -22510,6 +22474,7 @@ Statut de Membre
 1er juillet
 1er janvier
 1er janvier
+2 mars
 1er janvier
 1er janvier
 19 octobre
@@ -22522,10 +22487,23 @@ Statut de Membre
 16 mai
 1er janvier
 1er janvier
-11 janvier
+24 août
 1er janvier
-3 mars
 
+1995
+1995
+1995
+1996
+1995
+1995
+1995
+1995
+1995
+2012
+1996
+1995
+1996
+1995
 1996
 1995
 1995
@@ -22537,6 +22515,7 @@ Statut de Membre
 1995
 1995
 1995
+2013
 2002
 1995
 1996
@@ -22549,6 +22528,33 @@ Statut de Membre
 2008
 1995
 1995
+2012
+1995
+
+0.632.20
+
+Accord instituant l’organisation mondiale du commerce
+
+Gouvernements
+
+Vietnam
+Zambie
+Zimbabwe
+a
+
+b
+
+c
+
+Ratification
+
+Entrée en vigueur
+Statut de Membre
+
+11 janvier
+1er janvier
+3 mars
+
 2007
 1995
 1995
@@ -22565,3 +22571,11 @@ l’OMC en utilisant le nom, Macao, Chine.
 Depuis le 1er janv. 2002, le Territoire douanier distinct Taiwan, Penghu, Kinmen et Matsu
 (Taipei chinois) est membre de l’Organisation mondiale du Commerce (OMC) sous le
 nom de Taipei chinois.
+
+437
+
+0.632.20
+
+438
+
+Tarifs douaniers
