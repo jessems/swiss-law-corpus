@@ -4,8 +4,8 @@ sr: "0.632.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117"
 title: "Accordo del 15 aprile 1994 che istituisce l'Organizzazione mondiale del commercio (con allegati)"
 lang: "it"
-version: "2008-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20081120/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20081120-it-pdf-a.pdf"
+version: "2013-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20131015/it/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20131015-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvato dall’Assemblea federale il 16 dicembre 19942
 Ratificato dalla Svizzera con strumenti depositati il 1° giugno 1995
 Entrato in vigore per la Svizzera il 1° luglio 1995
 
-(Stato 20 novembre 2008)
+(Stato 15 ottobre 2013)
 
 Le Parti del presente Accordo
 riconoscendo che le loro relazioni nel campo del commercio e delle attività economiche dovrebbero essere finalizzate ad innalzare il tenore di vita, a garantire la piena
@@ -7024,13 +7024,13 @@ Designazione delle merci
 
 Ovatte, garze, bende e prodotti analoghi
 
-⎫
-⎬ Stoffe a maglia tessute o non tessute spalmate, ricoperte o laminate
-⎭ con materie plastiche
-⎫
-⎬ Bauli, valigie e valigette con superficie esterna prevalentemente di
-⎪ materie tessili
-⎭
+
+ Stoffe a maglia tessute o non tessute spalmate, ricoperte o laminate
+ con materie plastiche
+
+ Bauli, valigie e valigette con superficie esterna prevalentemente di
+ materie tessili
+
 Calzature con suole e tomaie di feltro di lana
 Tomaie per calzature aventi il 50% o più della superficie esterna di
 materie tessili
@@ -17728,8 +17728,8 @@ Convenzione di Berna per la protezione delle opere letterarie e artistiche, per
 «Convenzione di Berna (1971)» il suo atto di Parigi del 24 luglio 1971 (RS 0.231.15), per
 «Convenzione di Roma» la Convenzione internazionale per la protezione degli artisti
 interpreti o esecutori, dei produttori di fonogrammi e degli organismi di radiodiffusione
-firmata a Roma il 26 ottobre 1961 (RS 0.231.171), per «Trattato sulla proprietà intellettuale in materia di semiconduttori» (Trattato IPIC) il Trattato sulla proprietà intellettuale
-in materia di semiconduttori firmato a Washington il 26 maggio 1989 e per «Accordo
+firmata a Roma il 26 ottobre 1961 (RS 0.231.171), per «Trattato sulla proprietà intellettuale in materia di semiconduttori» (Trattato IPIC) il Trattato sulla proprietà intellettuale in
+materia di semiconduttori firmato a Washington il 26 maggio 1989 e per «Accordo
 OMC» l’accordo che istituisce l’OMC.
 
 353
@@ -18119,7 +18119,8 @@ data di entrata in vigore dell’Accordo OMC.
 4. Nessuna disposizione della presente sezione obbliga un Membro ad impedire
 l’uso continuato e simile di una particolare indicazione geografica di un altro Membro che identifichi vini o alcolici, in relazione a prodotti o servizi, da parte di suoi
 cittadini o di residenti nel suo territorio che abbiano utilizzato tale indicazione geografica in modo continuato per gli stessi prodotti o servizi o per prodotti o servizi ad
-essi affini nel territorio di detto Membro (a) per almeno dieci anni prima del 15 aprile 1994 o (b) in buona fede prima di tale data.
+essi affini nel territorio di detto Membro (a) per almeno dieci anni prima del
+15 aprile 1994 o (b) in buona fede prima di tale data.
 
 361
 
@@ -20684,11 +20685,6 @@ Allegato 4
 Accordi
 commerciali plurilaterali
 
-416
-
-Acc. che istituisce l’organizzazione mondiale del commercio
-
-0.632.20
 Allegato 4.a
 
 Accordo
@@ -20696,46 +20692,29 @@ relativo agli scambi di aeromobili civili
 
 L’Accordo relativo agli scambi di aeromobili civili stipulato a Ginevra il 12 aprile
 1979251, come successivamente modificato, rettificato o emendato.
-
-251
-
-RS 0.632.231.8
-
-417
-
-0.632.20
-
-Tariffe doganali
-
 Allegato 4.b
 
 Accordo
 sugli appalti pubblici252
 
-252
-
-418
-
-RS 0.632.231.422
-
-Acc. che istituisce l’organizzazione mondiale del commercio
-
-0.632.20
 Allegato 4.c
 
 Accordo internazionale
 sui prodotti lattiero-caseari253
 
+251
+252
 253
 
+416
+
+RS 0.632.231.8
+RS 0.632.231.422
 [RU 1995 2555. RU 1998 2698]
 
-419
+Acc. che istituisce l’organizzazione mondiale del commercio
 
 0.632.20
-
-Tariffe doganali
-
 Allegato 4.d
 
 Accordo
@@ -20743,15 +20722,15 @@ internazionale sulle carni bovine254
 
 254
 
-420
-
 [RU 1995 2597. RU 1998 2699]
 
-Acc. che istituisce l’organizzazione mondiale del commercio
+417
 
 0.632.20
 
-Campo d'applicazione il 20 novembre 2008255
+Tariffe doganali
+
+Campo d’applicazione il 15 ottobre 2013255
 Governi
 
 Albania
@@ -20787,14 +20766,16 @@ Hong Konga
 Macaob
 Cipro
 Colombia
-Comunità europe (CE/UE/CEE)
 Congo (Brazzaville)
 Congo (Kinshasa)
 Corea (Sud)
 Costa Rica
 Côte d'Ivoire
+Croazia
 
 255
+
+418
 
 Ratifica
 
@@ -20834,12 +20815,16 @@ Statuto di Membro
 1° gennaio
 30 luglio
 30 aprile
-1° gennaio
 27 marzo
 1° gennaio
 1° gennaio
 1° gennaio
 1° gennaio
+30 novembre
+
+RU 1996 112, 2005 1223, 2009 513, 2013 3531.
+Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
+DFAE (www.dfae.admin.ch/trattati).
 
 2000
 1996
@@ -20874,23 +20859,17 @@ Statuto di Membro
 1995
 1995
 1995
-1995
 1997
 1997
 1995
 1995
 1995
+2000
 
-Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
-
-421
-
-0.632.20
+Acc. che istituisce l’organizzazione mondiale del commercio
 
 Governi
 
-Croazia
 Cuba
 Danimarca
 Dominica
@@ -20930,21 +20909,20 @@ Italia
 Kenya
 Kirghizistan
 Kuwait
+Laos
 Lesotho
 Lettonia
 Liechtenstein
 Lituania
 Lussemburgo
-422
-
-Tariffe doganali
 
 Ratifica
+
+0.632.20
 
 Entrata in vigore
 Statuto di Membro
 
-30 novembre
 20 aprile
 1° gennaio
 1° gennaio
@@ -20984,13 +20962,13 @@ Statuto di Membro
 1° gennaio
 20 dicembre
 1° gennaio
+2 febbraio
 31 maggio
 10 febbraio
 1° settembre
 31 maggio
 1° gennaio
 
-2000
 1995
 1995
 1995
@@ -21030,13 +21008,15 @@ Statuto di Membro
 1995
 1998
 1995
+2013
 1995
 1999
 1995
 2001
 1995
+419
 
-Acc. che istituisce l’organizzazione mondiale del commercio
+0.632.20
 
 Governi
 
@@ -21053,6 +21033,7 @@ Maurizio
 Messico
 Moldova
 Mongolia
+Montenegro
 Mozambico
 Myanmar
 Namibia
@@ -21064,7 +21045,10 @@ Norvegia
 Nuova Zelanda
 Oman
 Paesi Bassi
-Antille olandesi
+Curaçao
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
+Sint Maarten
 Pakistan
 Panama
 Papua Nuova Guinea
@@ -21077,18 +21061,15 @@ Regno Unito
 Rep. Centrafricana
 Romania
 Ruanda
+Russia
 Saint Kitts e Nevis
 Saint Lucia
 Saint Vincent e Grenadine
-Salomone, Isole
-Senegal
-Sierra Leone
-Singapore
-Slovacchia
+420
+
+Tariffe doganali
 
 Ratifica
-
-0.632.20
 
 Entrata in vigore
 Statuto di Membro
@@ -21106,6 +21087,7 @@ Statuto di Membro
 1° gennaio
 26 luglio
 29 gennaio
+29 aprile
 26 agosto
 1° gennaio
 1° gennaio
@@ -21116,26 +21098,6 @@ Statuto di Membro
 1° gennaio
 1° gennaio
 9 novembre
-1° gennaio
-1° gennaio
-1° gennaio
-6 settembre
-9 giugno
-1° gennaio
-1° gennaio
-1° luglio
-1° gennaio
-13 gennaio
-1° gennaio
-31 maggio
-1° gennaio
-22 maggio
-21 febbraio
-1° gennaio
-1° gennaio
-26 luglio
-1° gennaio
-23 luglio
 1° gennaio
 1° gennaio
 
@@ -21152,6 +21114,7 @@ Statuto di Membro
 1995
 2001
 1997
+2012
 1995
 1995
 1995
@@ -21162,6 +21125,28 @@ Statuto di Membro
 1995
 1995
 2000
+1995
+1995
+
+1° gennaio
+1° gennaio
+1° gennaio
+6 settembre
+9 giugno
+1° gennaio
+1° gennaio
+1° luglio
+1° gennaio
+13 gennaio
+1° gennaio
+31 maggio
+1° gennaio
+22 maggio
+22 agosto
+21 febbraio
+1° gennaio
+1° gennaio
+
 1995
 1995
 1995
@@ -21176,20 +21161,22 @@ Statuto di Membro
 1995
 1995
 1996
+2012
 1996
 1995
 1995
-1996
-1995
-1995
-1995
-1995
-423
 
 0.632.20
 
+Acc. che istituisce l’organizzazione mondiale del commercio
+
 Governi
 
+Salomone, Isole
+Senegal
+Sierra Leone
+Singapore
+Slovacchia
 Slovenia
 Spagna
 Sri Lanka
@@ -21199,7 +21186,8 @@ Suriname
 Svezia
 Svizzera
 Swaziland
-Taiwan (Taipei cinese)c
+Taipei cinesec
+Tagikistan
 Tanzania
 Thailandia
 Togo
@@ -21210,7 +21198,9 @@ Turchia
 Ucraina
 Uganda
 Ungheria
+Unione Europea
 Uruguay
+Vanuatu
 Venezuela
 Vietnam
 Zambia
@@ -21221,8 +21211,6 @@ b
 
 c
 
-Tariffe doganali
-
 Ratifica
 
 1° giugno
@@ -21232,6 +21220,11 @@ Statuto di Membro
 
 1995
 
+26 luglio
+1° gennaio
+23 luglio
+1° gennaio
+1° gennaio
 30 luglio
 1° gennaio
 1° gennaio
@@ -21242,6 +21235,7 @@ Statuto di Membro
 1° luglio
 1° gennaio
 1° gennaio
+2 marzo
 1° gennaio
 1° gennaio
 31 maggio
@@ -21254,10 +21248,17 @@ Statuto di Membro
 1° gennaio
 1° gennaio
 1° gennaio
+24 agosto
+1° gennaio
 11 gennaio
 1° gennaio
 3 marzo
 
+1996
+1995
+1995
+1995
+1995
 1995
 1995
 1995
@@ -21268,6 +21269,7 @@ Statuto di Membro
 1995
 1995
 2002
+2013
 1995
 1995
 1995
@@ -21279,6 +21281,8 @@ Statuto di Membro
 1995
 1995
 1995
+1995
+2012
 1995
 2007
 1995
@@ -21298,4 +21302,10 @@ Dal 1° gen. 2002 il Territorio doganale a sé stante Taiwan, Penghu, Kinmen e M
 membro dell’Organizzazione mondiale del commercio (OMC) colla denominazione Taipei
 cinese.
 
-424
+421
+
+0.632.20
+
+422
+
+Tariffe doganali

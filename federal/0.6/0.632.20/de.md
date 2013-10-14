@@ -4,8 +4,8 @@ sr: "0.632.20"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117"
 title: "Abkommen vom 15. April 1994 zur Errichtung der Welthandelsorganisation (mit Anhängen)"
 lang: "de"
-version: "2008-11-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20081120/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20081120-de-pdf-a.pdf"
+version: "2013-10-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/2117_2117_2117/20131015/de/pdf-a/fedlex-data-admin-ch-eli-cc-1995-2117_2117_2117-20131015-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -20,7 +20,7 @@ Von der Bundesversammlung genehmigt am 16. Dezember 19942
 Schweizerische Ratifikationsurkunde hinterlegt am 1. Juni 1995
 Inkrafttreten für die Schweiz am 1. Juli 1995
 
-(Stand am 20. November 2008)
+(Stand am 15. Oktober 2013)
 
 Die Vertragsparteien dieses Abkommens –
 in der Erkenntnis, dass ihre Handels- und Wirtschaftsbeziehungen auf die Erhöhung
@@ -6932,13 +6932,13 @@ ex 9612 10
 Warenbezeichnung
 
 Watte, Mull, Binden und dergleichen
-⎫ Mit Kunststoffen getränkte, bestrichene, überzogene oder mit Lagen
-⎬ von Kunststoffen versehene Gewebe, Gewirke oder Gestricke und
-⎭ Vliesstoffe
-⎫
-⎬ Reisekoffer, Handtaschen, Kosmetikkoffer und ähnliche Waren, mit
-⎪ Aussenseite überwiegend aus Spinnstoffen
-⎭
+ Mit Kunststoffen getränkte, bestrichene, überzogene oder mit Lagen
+ von Kunststoffen versehene Gewebe, Gewirke oder Gestricke und
+ Vliesstoffe
+
+ Reisekoffer, Handtaschen, Kosmetikkoffer und ähnliche Waren, mit
+ Aussenseite überwiegend aus Spinnstoffen
+
 Schuhe mit Laufsohlen und Oberteil aus Spinnstoffen
 Schuhoberteile, deren Aussenseite zu 50 GHT oder mehr aus Spinnstoffen besteht
 Gamaschen und ähnliche Waren, aus Spinnstoffen
@@ -14074,7 +14074,8 @@ des WTO-Abkommens durch dieses Mitglied aufgestellt worden sind und die mit
 diesem Übereinkommen unvereinbar sind:
 a)
 
-werden spätestens 90 Tage nach Inkrafttreten des WTO-Abkommens für dieses Mitglied dem Ausschuss notifiziert; und
+werden spätestens 90 Tage nach Inkrafttreten des WTO-Abkommens für
+dieses Mitglied dem Ausschuss notifiziert; und
 
 b)
 
@@ -15959,7 +15960,8 @@ dass sich die Steuerpflicht Gebietsfremder nach den Besteuerungsgrundlagen
 richtet, die im Hoheitsgebiet des Mitglieds ihren Ursprung haben oder dort gelegen sind, oder
 ii) für Gebietsfremde gelten, um die Festsetzung oder die Erhebung von Steuern im
 Hoheitsgebiet des Mitglieds zu gewährleisten, oder
-iii) für Gebietsfremde oder Gebietsansässige gelten, um Steuervermeidung oder -hinterziehung zu verhindern, einschliesslich Massnahmen, die die Einhaltung der
+iii) für Gebietsfremde oder Gebietsansässige gelten, um Steuervermeidung oder
+-hinterziehung zu verhindern, einschliesslich Massnahmen, die die Einhaltung der
 Rechtsvorschriften gewährleisten, oder
 iv) für Dienstleistungsnutzer gelten, die in dem oder von dem Hoheitsgebiet eines
 anderen Mitglieds aus erbracht werden, um die Besteuerung der Nutzer oder die
@@ -16205,7 +16207,8 @@ Ausgleichsmassnahmen erfolgen auf der Grundlage der Meistbegünstigung.
 
 Erzielen das ändernde Mitglied und ein betroffenes Mitglied vor Ablauf der
 vorgesehenen Verhandlungsfrist keine Einigung, so kann das betroffene
-Mitglied die Angelegenheit einem Schiedsverfahren unterwerfen. Jedes betroffene Mitglied, das einen möglicherweise bestehenden Anspruch auf Ausgleich durchsetzen will, muss an dem Schiedsverfahren teilnehmen.
+Mitglied die Angelegenheit einem Schiedsverfahren unterwerfen. Jedes betroffene Mitglied, das einen möglicherweise bestehenden Anspruch auf
+Ausgleich durchsetzen will, muss an dem Schiedsverfahren teilnehmen.
 
 b)
 
@@ -16500,18 +16503,19 @@ Anhänge
 
 Die Anhänge dieses Abkommens sind Bestandteil des Abkommens.
 
-339
-
-0.632.20
-
-Zolltarife
-
 Anhang über Befreiungen zu Artikel II
 Geltungsbereich
 1. Dieser Anhang führt im einzelnen die Bedingungen auf, unter denen einem
 Mitglied bei Inkrafttreten dieses Abkommens eine Befreiung von seinen Pflichten
 nach Artikel II Absatz 1 gewährt wird.
 2. Alle weiteren nach dem Datum des Inkrafttretens des WTO-Abkommens beantragten Befreiungen werden nach Artikel IX Absatz 3 des WTO-Abkommens behandelt.
+
+339
+
+0.632.20
+
+Zolltarife
+
 Überprüfung
 3. Der Rat für Dienstleistungshandel überprüft alle Befreiungen, die für einen
 Zeitraum von mehr als 5 Jahren gewährt werden. Die erste Überprüfung findet
@@ -17226,15 +17230,14 @@ b)
 Die Mitglieder erkennen die Rolle an, die zwischenstaatliche und nichtstaatliche Organisationen und Übereinkünfte, insbesondere die Internationale
 Fernmeldeunion, für den leistungsfähigen Betrieb inländischer und weltweiter Telekommunikationsdienste spielen. Die Mitglieder treffen gegebenenfalls Vorkehrungen für Konsultationen mit solchen Organisationen zu Fragen, die sich aus der Durchführung dieses Anhangs ergeben.
 
-Anhang zu Verhandlungen über
-Basis-Telekommunikationsdienstleistungen
-
 358
 
 Abkommen zur Errichtung der Welthandelsorganisation
 
 0.632.20
 
+Anhang zu Verhandlungen über
+Basis-Telekommunikationsdienstleistungen
 1. Artikel II und der Anhang über Befreiungen zu Artikel II einschliesslich der
 Vorschrift, im Anhang alle Massnahmen aufzuführen, die mit der Meistbegünstigung unvereinbar sind und die ein Mitglied beibehalten wird, treten in bezug auf
 Basis-Telekommunikationsdienstleistungen erst in Kraft
@@ -17250,15 +17253,15 @@ der Verhandlungsgruppe für Basis-Telekommunikationsdienstleistungen.
 2. Absatz 1 gilt nicht für eine spezifische Verpflichtung in bezug auf BasisTelekommunikationsdienstleistungen, die in der Liste eines Mitglieds aufgeführt
 sind.
 
-Viertes Protokoll
-betreffend den Anhang zu Verhandlungen
-über Basis-Telekommunikationsdienstleistungen
 359
 
 0.632.20
 
 Zolltarife
 
+Viertes Protokoll
+betreffend den Anhang zu Verhandlungen
+über Basis-Telekommunikationsdienstleistungen
 des Allgemeinen Abkommens über den Handel
 mit Dienstleistungen210
 Abgeschlossen in Genf am 15. April 1997
@@ -17294,10 +17297,6 @@ durch alle betroffenen Mitglieder in Kraft treten. Falls es bis am 1. Dezember 1
 können die Mitglieder, die es bis zu diesem Datum angenommen haben, bis
 zum 1. Januar 1998 über dessen Inkrafttreten entscheiden.
 
-4.
-
-Dieses Protokoll wird beim Generaldirektor der WTO hinterlegt. Der Generaldirektor der WTO wird jedem Mitglied der WTO umgehend eine beschei-
-
 210
 211
 
@@ -17313,7 +17312,10 @@ Abkommen zur Errichtung der Welthandelsorganisation
 
 0.632.20
 
-nigte Kopie dieses Protokolls und Notifikationen der Annahmen davon zustellen.
+4.
+
+Dieses Protokoll wird beim Generaldirektor der WTO hinterlegt. Der Generaldirektor der WTO wird jedem Mitglied der WTO umgehend eine bescheinigte Kopie dieses Protokolls und Notifikationen der Annahmen davon zustellen.
+
 5.
 
 Dieses Protokoll wird gemäss den Bestimmungen von Artikel 102 der Charta der Vereinten Nationen registriert.
@@ -18638,13 +18640,11 @@ so braucht es die Bestimmungen dieses Abschnitts an der betreffenden Grenze nich
 Einfuhr von Waren, die in einem anderen Land vom Rechtsinhaber oder mit seiner
 Zustimmung in den Verkehr gebracht wurden, oder auf Transitwaren anzuwenden.
 225 Im Sinne des Abkommens sind:
-a) «nachgeahmte Markenwaren» Waren einschliesslich ihrer Verpackung, die ohne
-Erlaubnis eine Marke tragen, die mit einer rechtsgültig für solche Waren eingetragenen Marke identisch ist oder die sich in ihren wesentlichen Merkmalen nicht
-von einer solchen Marke unterscheiden lässt, und die dadurch nach dem Recht des
-Einfuhrlands die Rechte des Inhabers der betreffenden Marke verletzen;
-b) «unerlaubt hergestellte urheberrechtlich geschützte Waren» Waren, die ohne Zustimmung des Rechtsinhabers oder der vom Rechtsinhaber im Herstellungsland
-ordnungsgemäss bevollmächtigten Person hergestellte Kopien sind, die unmittelbar oder mittelbar von einem Gegenstand gemacht wurden, dessen Kopieren nach
-dem Recht des Einfuhrlands die Verletzung eines Urheberrechts oder eines verwandten Schutzrechts darstellt.
+a) «nachgeahmte Markenwaren» Waren einschliesslich ihrer Verpackung, die ohne Erlaubnis eine Marke tragen, die mit einer rechtsgültig für solche Waren eingetragenen
+Marke identisch ist oder die sich in ihren wesentlichen Merkmalen nicht von einer solchen Marke unterscheiden lässt, und die dadurch nach dem Recht des Einfuhrlands die
+Rechte des Inhabers der betreffenden Marke verletzen;
+b) «unerlaubt hergestellte urheberrechtlich geschützte Waren» Waren, die ohne Zustimmung des Rechtsinhabers oder der vom Rechtsinhaber im Herstellungsland ordnungsgemäss bevollmächtigten Person hergestellte Kopien sind, die unmittelbar oder mittelbar
+von einem Gegenstand gemacht wurden, dessen Kopieren nach dem Recht des Einfuhrlands die Verletzung eines Urheberrechts oder eines verwandten Schutzrechts darstellt.
 
 387
 
@@ -20380,6 +20380,8 @@ der Parteien:
 
 2 Wochen
 
+b)
+
 j)
 
 Übermittlung des Schlussberichts an die Streitparteien:
@@ -20391,8 +20393,6 @@ k)
 Übermittlung des Schlussberichts an die Mitglieder:
 
 3 Wochen
-
-b)
 
 Dieser Zeitplan kann aufgrund unvorhergesehener Entwicklungen geändert werden.
 Wenn nötig werden weitere Tagungen unter Beteiligung der Parteien anberaumt.
@@ -20636,7 +20636,7 @@ Internationale Übereinkunft
 
 Abkommen zur Errichtung der Welthandelsorganisation
 
-Geltungsbereich des Abkommens am 20. November 2008252
+Geltungsbereich am 15. Oktober 2013252
 Regierungen
 
 Ägypten
@@ -20673,12 +20673,11 @@ Dschibuti
 Ecuador
 El Salvador
 Estland
-Europäische Gemeinschaft
+Europäische Union
 Fidschi
 Finnland
 Frankreich
-Gabun
-Gambia
+
 252
 
 Ratifikation
@@ -20724,8 +20723,6 @@ Mitgliederstatus
 14. Januar
 1. Januar
 1. Januar
-1. Januar
-23. Oktober
 
 1995
 2000
@@ -20765,11 +20762,10 @@ Mitgliederstatus
 1996
 1995
 1995
-1995
-1996
 
+AS 1996 112, 2005 1223, 2009 513 und 2013 3531.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 435
 
@@ -20777,6 +20773,8 @@ EDA (http://www.eda.admin.ch/vertraege).
 
 Regierungen
 
+Gabun
+Gambia
 Georgien
 Ghana
 Grenada
@@ -20810,6 +20808,7 @@ Korea (Süd-)
 Kroatien
 Kuba
 Kuwait
+Laos
 Lesotho
 Lettland
 Liechtenstein
@@ -20819,9 +20818,6 @@ Madagaskar
 Malawi
 Malaysia
 Malediven
-Mali
-Malta
-Marokko
 436
 
 Zolltarife
@@ -20831,6 +20827,8 @@ Ratifikation
 Inkrafttreten
 Mitgliederstatus
 
+1. Januar
+23. Oktober
 14. Juni
 1. Januar
 22. Februar
@@ -20864,6 +20862,7 @@ Mitgliederstatus
 30. November
 20. April
 1. Januar
+2. Februar
 31. Mai
 10. Februar
 1. September
@@ -20873,10 +20872,9 @@ Mitgliederstatus
 31. Mai
 1. Januar
 31. Mai
-31. Mai
-1. Januar
-1. Januar
 
+1995
+1996
 2000
 1995
 1996
@@ -20910,13 +20908,11 @@ Mitgliederstatus
 2000
 1995
 1995
+2013
 1995
 1999
 1995
 2001
-1995
-1995
-1995
 1995
 1995
 1995
@@ -20931,12 +20927,16 @@ Regierungen
 
 Ratifikation
 
+Mali
+Malta
+Marokko
 Mauretanien
 Mauritius
 Mazedonien
 Mexiko
 Moldau
 Mongolei
+Montenegro
 Mosambik
 Myanmar
 Namibia
@@ -20944,7 +20944,10 @@ Nepal
 Neuseeland
 Nicaragua
 Niederlande
-Niederländische Antillen
+Curaçao
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
+Sint Maarten
 Niger
 Nigeria
 Norwegen
@@ -20960,6 +20963,7 @@ Polen
 Portugal
 Ruanda
 Rumänien
+Russland
 Salomoninseln
 Sambia
 Saudi-Arabien
@@ -20969,14 +20973,6 @@ St. Vincent und die Grenadinen
 Schweden
 Schweiz
 1. Juni
-Senegal
-Sierra Leone
-Simbabwe
-Singapur
-Slowakei
-Slowenien
-Spanien
-Sri Lanka
 
 Inkrafttreten
 Mitgliederstatus
@@ -20985,16 +20981,42 @@ Mitgliederstatus
 
 31. Mai
 1. Januar
+1. Januar
+31. Mai
+1. Januar
 4. April
 1. Januar
 26. Juli
 29. Januar
+29. April
 26. August
 1. Januar
 1. Januar
 23. April
 1. Januar
 3. September
+1. Januar
+1. Januar
+
+1995
+1995
+1995
+1995
+1995
+2003
+1995
+2001
+1997
+2012
+1995
+1995
+1995
+2004
+1995
+1995
+1995
+1995
+
 1. Januar
 1. Januar
 13. Dezember
@@ -21012,6 +21034,7 @@ Mitgliederstatus
 1. Januar
 22. Mai
 1. Januar
+22. August
 26. Juli
 1. Januar
 11. Dezember
@@ -21020,27 +21043,7 @@ Mitgliederstatus
 1. Januar
 1. Januar
 1. Juli
-1. Januar
-23. Juli
-3. März
-1. Januar
-1. Januar
-30. Juli
-1. Januar
-1. Januar
 
-1995
-1995
-2003
-1995
-2001
-1997
-1995
-1995
-1995
-2004
-1995
-1995
 1995
 1995
 1996
@@ -21058,18 +21061,11 @@ Mitgliederstatus
 1995
 1996
 1995
+2012
 1996
 1995
 2005
 1996
-1995
-1995
-1995
-1995
-1995
-1995
-1995
-1995
 1995
 1995
 1995
@@ -21080,9 +21076,18 @@ Mitgliederstatus
 
 Regierungen
 
+Senegal
+Sierra Leone
+Simbabwe
+Singapur
+Slowakei
+Slowenien
+Spanien
+Sri Lanka
 Südafrika
 Suriname
 Swasiland
+Tadschikistan
 Taiwan (Chinesisches Taipei)c
 Tansania
 Thailand
@@ -21097,6 +21102,7 @@ Uganda
 Ukraine
 Ungarn
 Uruguay
+Vanuatu
 Venezuela
 Vereinigte Arabische Emirate
 Vereinigte Staaten
@@ -21120,8 +21126,17 @@ Inkrafttreten
 Mitgliederstatus
 
 1. Januar
+23. Juli
+3. März
 1. Januar
 1. Januar
+30. Juli
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+1. Januar
+2. März
 1. Januar
 1. Januar
 1. Januar
@@ -21136,6 +21151,7 @@ Mitgliederstatus
 16. Mai
 1. Januar
 1. Januar
+24. August
 1. Januar
 10. April
 1. Januar
@@ -21147,6 +21163,15 @@ Mitgliederstatus
 1995
 1995
 1995
+1995
+1995
+1995
+1995
+1995
+1995
+1995
+1995
+2013
 2002
 1995
 1995
@@ -21161,6 +21186,7 @@ Mitgliederstatus
 2008
 1995
 1995
+2012
 1995
 1996
 1995
@@ -21178,5 +21204,5 @@ Vom 1. Jan. 1995 bis zum 19. Dez. 1999 war Macao ein Gründungsmitglied der WTO 
 Kolonie Portugals. Am 20. Dez. 1999 wurde Macau eine RAS der Volksrepublik China.
 Macau bleibt Mitglied der WTO unter dem Namen Macau, China.
 Seit dem 1. Jan. 2002 ist das gesonderte Zollgebiet Taiwan, Penghu, Kinmen, und Matsu
-(chinesisches Taipei) Mitglied der Welthandelsorganisation (WTO) unter dem Namen
-chinesisches Taipei.
+(Chinesisches Taipei) Mitglied der Welthandelsorganisation (WTO) unter dem Namen
+Chinesisches Taipei.
