@@ -1,81 +1,71 @@
 ---
 jurisdiction: "NE"
 number: "224.2"
-title: "Arrêté d'exécution de la loi d'introduction des titres huitième et huitième bis du code des obligations (bail à loyer et bail à ferme)"
+title: "Arrêté d'exécution de la loi d'introduction du code des obligations (bail à loyer)"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/58834/fr"
+version: "2013-10-16"
+source: "https://www.lexfind.ch/tolv/226047/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11123"
 format: "pdf"
 ---
 
 224.2
-13
+16
 octobre
-1993
+2013
 
-Arrêté d'exécution
-de la loi d'introduction des titres huitième
-et huitième bis du code des obligations
-(bail à loyer et bail à ferme)
+Arrêté
+d'exécution de la loi d'introduction du code des
+obligations (bail à loyer)
 
-Etat au
-er
-1 août 2013
-
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu les articles 27, 29 et 32 de la loi d'introduction des titres huitième et
-huitième bis du code des obligations (bail à loyer et bail à ferme), du 28 juin
-19931);
-sur la proposition du conseiller d'Etat, chef du Département de la santé et de la
-sécurité,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu le code des obligations (CO)1);
+vu la loi d'introduction du code des obligations (LI-CO), du 27 janvier 20102);
+sur la proposition du conseiller d'Etat, chef du Département des finances et de
+la santé,
 arrête:
 
-Intérêt en cas de
-consignation du
-loyer
+Agrément des
+formules officielles
+(art. 3 LI-CO)
 
-Article premier Lorsqu'il atteint 5.000 francs et que la consignation se
-prolonge plus de trois mois, le montant du loyer consigné porte intérêt au taux
-de 2% l'an.
+Article premier Le Département des finances et de la santé est l'autorité
+compétente pour agréer les formules prescrites par le code des obligations
+pour donner congé au locataire (art. 266l CO) et pour lui signifier une
+majoration de loyer (art. 269d CO).
 
 Usage de la
 formule officielle
 lors de la
 conclusion du bail
+(art. 4 LI-CO)
 
-Art. 2 L'usage de la formule officielle mentionnée à l'article 269d du code des
-obligations est obligatoire pour la conclusion de tout nouveau bail d'habitation
-dans les communes soumises à l'application de la loi limitant la vente
-d'appartements loués (LVAL), du 22 mars 19892).
+Art. 2 Les communes dans lesquelles l'usage de la formule officielle
+mentionnée à l'article 269d du code des obligations est obligatoire pour la
+conclusion de tout nouveau bail d'habitation sont les communes soumises à
+l'application de la loi limitant la vente d'appartements loués (LVAL), du 22 mars
+19893).
 
-Taux de référence
-de l'intérêt
-hypothécaire
+Abrogation du droit Art. 3
+en vigueur
 
-Art. 3 Les taux de référence déterminant pour le calcul des augmentations et
-des diminutions de loyer motivées par la variation du taux de l'intérêt
-hypothécaire est le taux pratiqué par la Banque cantonale neuchâteloise pour
-les prêts hypothécaires en premier rang.
+Les arrêtés suivants sont abrogés:
 
-Disposition finale
+a) arrêté d'exécution de la loi d'introduction des titres huitième et huitième bis
+du code des obligations (bail à loyer et bail à ferme), du 13 octobre 19934);
+b) arrêté désignant l'autorité compétente pour agréer les formules officielles de
+congé et de majoration du loyer, du 13 août 20085).
+Entrée en vigueur
 
-Art. 43) Le Département de la justice, de la sécurité et de la culture est chargé
-de l'application du présent arrêté, qui entre en vigueur le 1er novembre 1993,
-sera publié dans la Feuille officielle et inséré au Recueil de la législation
+Art. 4 Le présent arrêté entre en vigueur immédiatement.
+Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-o
-
-FO 1993 N 81
-1)
-RSN 224.1
-2)
-RSN 846.0
-3)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+FO 2013 No 42
+1) RS 220
+2) RSN 224.1
+3) RSN 846.0
+4) FO 1993 N° 81
+5) FO 2008 N° 39
 
 1
