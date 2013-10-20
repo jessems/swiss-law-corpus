@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Convenzione del 29 maggio 1993 sulla protezione dei minori e sulla cooperazione in materia di adozione internazionale (Elenco)"
 lang: "it"
-version: "2011-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20110621/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20110621-it-pdf-a.pdf"
+version: "2013-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20131021/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20131021-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 22 giugno 20012
 Ratificata dalla Svizzera con strumento depositato il 24 settembre 2002
 Entrata in vigore per la Svizzera il 1° gennaio 2003
 
-(Stato 21 giugno 2011)
+(Stato 21 ottobre 2013)
 
 Gli Stati firmatari della presente Convenzione,
 riconoscendo che, per lo sviluppo armonioso della sua personalità, il minore deve
@@ -52,7 +52,7 @@ RS 0.107
 
 0.211.221.311
 
-Diritto civile
+Diritto privato - Procedura civile - Esecuzione
 
 Capitolo I: Sfera di applicazione della Convenzione
 Art. 1
@@ -104,8 +104,8 @@ si sono assicurate:
 l’adozione, sono state assistite con la necessaria consulenza e sono state
 debitamente informate sulle conseguenze del loro consenso, in partico-
 
-Protezione dei minori e cooperazione
-in materia di adozione internazionale. Conv.
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
 
 2)
 3)
@@ -157,7 +157,7 @@ funzioni. Lo Stato che ha nominato più di un’Autorità Centrale designerà l�
 
 0.211.221.311
 
-Diritto civile
+Diritto privato - Procedura civile - Esecuzione
 
 Centrale cui potrà essere indirizzata ogni comunicazione, per la successiva remissione all’Autorità Centrale competente nell’ambito dello Stato medesimo.
 Art. 7
@@ -209,8 +209,8 @@ loro idoneità a svolgere correttamente i compiti che potrebbero essere loro aff
 
 4
 
-Protezione dei minori e cooperazione
-in materia di adozione internazionale. Conv.
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
 
 0.211.221.311
 
@@ -256,7 +256,7 @@ sulle caratteristiche dei minori che essi sarebbero in grado di accogliere.
 
 0.211.221.311
 
-Diritto civile
+Diritto privato - Procedura civile - Esecuzione
 
 Art. 16
 1. Se ritiene che il minore è adottabile, l’Autorità Centrale dello Stato d’origine:
@@ -315,8 +315,8 @@ condizioni fissate dall’articolo 17 si sono verificate.
 
 6
 
-Protezione dei minori e cooperazione
-in materia di adozione internazionale. Conv.
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
 
 0.211.221.311
 
@@ -368,7 +368,7 @@ soddisfino le condizioni di moralità, di competenza professionale, d’esperien
 0.211.221.311
 b)
 
-Diritto civile
+Diritto privato - Procedura civile - Esecuzione
 
 siano, per integrità morale e formazione od esperienza, qualificate ad agire
 nel campo dell’adozione internazionale.
@@ -414,8 +414,8 @@ b)
 
 della responsabilità parentale dei genitori adottivi nei confronti del minore;
 
-Protezione dei minori e cooperazione
-in materia di adozione internazionale. Conv.
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
 
 c)
 
@@ -461,7 +461,7 @@ salvo se l’adozione abbia luogo fra i membri della stessa famiglia o se siano 
 
 0.211.221.311
 
-Diritto civile
+Diritto privato - Procedura civile - Esecuzione
 
 Art. 30
 1. Le autorità competenti di ciascuno Stato contraente conservano con cura le
@@ -495,8 +495,8 @@ modo sollecito.
 
 10
 
-Protezione dei minori e cooperazione
-in materia di adozione internazionale. Conv.
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
 
 0.211.221.311
 
@@ -547,7 +547,7 @@ Non è ammessa alcuna riserva alla Convenzione.
 
 0.211.221.311
 
-Diritto civile
+Diritto privato - Procedura civile - Esecuzione
 
 Art. 41
 La Convenzione è applicabile in ogni caso in cui la domanda, prevista dall’articolo 14, sia pervenuta in epoca successiva all’entrata in vigore della Convenzione nello
@@ -580,8 +580,8 @@ unità territoriali in cui la Convenzione si applica.
 
 12
 
-Protezione dei minori e cooperazione
-in materia di adozione internazionale. Conv.
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
 
 0.211.221.311
 
@@ -639,7 +639,7 @@ le denunce previste dall’articolo 47.
 
 0.211.221.311
 
-Diritto civile
+Diritto privato - Procedura civile - Esecuzione
 
 In fede di che, i sottoscritti, debitamente autorizzati, hanno firmato la presente Convenzione.
 Fatto all’Aia, il 29 maggio 1993, in francese e in inglese, entrambi i testi facenti
@@ -651,8 +651,8 @@ Stati che hanno partecipato a tale Sessione.
 
 14
 
-Protezione dei minori e cooperazione
-in materia di adozione internazionale. Conv.
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
 
 0.211.221.311
 
@@ -751,10 +751,10 @@ Mme Mireille Chervaz Dramé
 7, rue des Granges
 16
 
-Diritto civile
+Diritto privato - Procedura civile - Esecuzione
 
-Protezione dei minori e cooperazione
-in materia di adozione internazionale. Conv.
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
 
 0.211.221.311
 
@@ -806,6 +806,9 @@ Engelbergstrasse 34
 17
 
 0.211.221.311
+
+Diritto privato - Procedura civile - Esecuzione
+
 Telefono 041 618 75 50
 Telefax 041 618 77 15
 
@@ -854,10 +857,8 @@ CH-6501 Bellinzona
 
 18
 
-Diritto civile
-
-Protezione dei minori e cooperazione
-in materia di adozione internazionale. Conv.
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
 
 0.211.221.311
 
@@ -918,14 +919,14 @@ Telefax 043 259 96 08
 
 20
 
-Diritto civile
+Diritto privato - Procedura civile - Esecuzione
+
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
 
 0.211.221.311
 
-Protezione dei minori e cooperazione
-in materia di adozione internazionale. Conv.
-
-Campo di applicazione il 21 giugno 20115
+Campo di applicazione il 21 ottobre 20135
 Stati partecipanti
 
 Ratifica
@@ -962,13 +963,13 @@ Dominicana, Repubblica
 Ecuador
 El Salvador*
 Estonia
+Figi
 Filippine
 Finlandia
 Francia*
 Georgia
 Germania*
 Grecia*
-Guatemalab
 
 12 settembre
 3 gennaio
@@ -1001,13 +1002,13 @@ Guatemalab
 7 settembre
 17 novembre
 22 febbraio
+29 aprile
 2 luglio
 27 marzo
 30 giugno
 9 aprile
 22 novembre
 2 settembre
-26 novembre
 
 5
 
@@ -1044,13 +1045,13 @@ Entrata in vigore
 1995
 1998
 2002 A
+2012 A
 1996
 1997
 1998
 1999 A
 2001
 2009
-2002 A
 
 1° gennaio 2001
 1° maggio
@@ -1099,6 +1100,8 @@ Entrata in vigore
 1999
 1° giugno
 2002
+1° agosto
+2012
 1° novembre 1996
 1° luglio
 1997
@@ -1109,24 +1112,23 @@ Entrata in vigore
 1° marzo
 2002
 1° gennaio 2010
-1° marzo
-2003
 
-RU 2006 1655, 2008 1635, 2010 937 e 2011 3297.
+RU 2006 1655, 2008 1635, 2010 937, 2011 3297 e 2013 3561.
 Una versione aggiornata del campo d’applicazione è pubblicata sul sito Internet del
-DFAE (http://www.dfae.admin.ch/trattati).
+DFAE (www.dfae.admin.ch/trattati).
 
 21
 
 0.211.221.311
 
-Diritto civile
+Diritto privato - Procedura civile - Esecuzione
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Guatemalab
 Guineac
 India
 Irlanda
@@ -1135,6 +1137,7 @@ Israele
 Italia*
 Kazakistan
 Kenya
+Lesothod
 Lettonia*
 Liechtenstein*
 Lituania
@@ -1151,6 +1154,8 @@ Mongolia
 Norvegia*
 Nuova Zelanda
 Paesi Bassi
+Parte caraibica (Bonaire,
+Sant’Eustachio e Saba)
 Panama*
 Paraguay
 Perù*
@@ -1159,20 +1164,17 @@ Portogallo*
 Regno Unito*
 Isola di Man
 Romania
+Ruandae
 San Marino
 Seicelle
+Senegal
 Slovacchia
 Slovenia
 Spagna*
 Sri Lanka*
 Stati Uniti*
-Sudafrica
-Svezia*
-Svizzera*
-Thailandia
-Togo
-Turchia
 
+26 novembre
 21 ottobre
 6 giugno
 28 luglio
@@ -1181,6 +1183,7 @@ Turchia
 18 gennaio
 9 luglio
 12 febbraio
+24 agosto
 9 agosto
 26 gennaio
 29 aprile
@@ -1197,32 +1200,8 @@ Turchia
 25 settembre
 18 settembre
 26 giugno
-29 settembre
-13 maggio
-14 settembre
-12 giugno
-19 marzo
-27 febbraio
-1° luglio
-28 dicembre
-6 ottobre
-26 giugno
-6 giugno
-24 gennaio
-11 luglio
-23 gennaio
-12 dicembre
-21 agosto
-28 maggio
-24 settembre
-29 aprile
-12 ottobre
-27 maggio
 
-22
-
-Entrata in vigore
-
+2002 A
 2003 A
 2003
 2010
@@ -1231,6 +1210,7 @@ Entrata in vigore
 2000
 2010 A
 2007 A
+2012 A
 2002
 2009 A
 1998 A
@@ -1247,28 +1227,9 @@ Entrata in vigore
 1997
 1998 A
 1998
-1999
-1998 A
-1995
-1995
-2004
-2003
-2003
-1994
-2004 A
-2008 A
-2001
-2002
-1995
-1995
-2007
-2003 A
-1997
-2002
-2004
-2009 A
-2004
 
+1° marzo
+2003
 1° febbraio 2004
 1° ottobre
 2003
@@ -1282,6 +1243,7 @@ Entrata in vigore
 1° novembre 2010
 1° giugno
 2007
+1° dicembre 2012
 1° dicembre 2002
 1° maggio
 2009
@@ -1306,6 +1268,46 @@ Entrata in vigore
 1° gennaio 1999
 1° ottobre
 1998
+
+18 ottobre
+29 settembre
+13 maggio
+14 settembre
+12 giugno
+19 marzo
+27 febbraio
+1° luglio
+28 dicembre
+28 marzo
+6 ottobre
+26 giugno
+24 agosto
+6 giugno
+24 gennaio
+11 luglio
+23 gennaio
+12 dicembre
+
+2010
+1999
+1998 A
+1995
+1995
+2004
+2003
+2003
+1994
+2012 A
+2004 A
+2008 A
+2011 A
+2001
+2002
+1995
+1995
+2007
+
+1° febbraio 2011
 1° gennaio 2000
 1° settembre 1998
 1° gennaio 1996
@@ -1318,9 +1320,12 @@ Entrata in vigore
 1° novembre 2003
 1° maggio
 1995
+1° luglio
+2012
 1° febbraio 2005
 1° ottobre
 2008
+1° dicembre 2011
 1° ottobre
 2001
 1° maggio
@@ -1330,51 +1335,86 @@ Entrata in vigore
 1995
 1° aprile
 2008
-1° dicembre 2003
-1° settembre 1997
-1° gennaio 2003
-1° agosto
-2004
-1° febbraio 2010
-1° settembre 2004
+
+22
+
+Entrata in vigore
+
+Protezione dei minori e cooperazione in materia di adozione
+internazionale. Conv.
 
 0.211.221.311
-
-Protezione dei minori e cooperazione
-in materia di adozione internazionale. Conv.
 
 Stati partecipanti
 
 Ratifica
 Adesione (A)
 
+Entrata in vigore
+
+Sudafrica
+Svezia*
+Svizzera*
+Swaziland
+Thailandia
+Togo
+Turchia
 Ungheria*
 Uruguay
 Venezuela*
+Vietnam
 
+21 agosto
+2003 A
+28 maggio
+1997
+24 settembre 2002
+5 marzo
+2013 A
+29 aprile
+2004
+12 ottobre
+2009 A
+27 maggio
+2004
 6 aprile
-3 dicembre
+2005
+3 dicembre 2003
 10 gennaio
+1997
+1° novembre 2011
+
+1° dicembre
+1° settembre
+1° gennaio
+1° luglio
+1° agosto
+1° febbraio
+1° settembre
+1° agosto
+1° aprile
+1° maggio
+1° febbraio
 
 *
 
 a
 b
 c
+d
+e
 
-Entrata in vigore
-
-2005
 2003
 1997
-
-1° agosto
-1° aprile
-1° maggio
-
+2003
+2013
+2004
+2010
+2004
 2005
 2004
 1997
+2012
 
 Riserve e dichiarazioni.
 Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.
@@ -1386,6 +1426,8 @@ Regno Unito.
 L’adesione del Guatemala non è stata accettata dal Canada, dalla Germania, dai Paesi
 Bassi, dal Regno Unito e dalla Spagna.
 L’adesione della Guinea non è stata accettata dalla Germania.
+L’adesione della Lesotho non è stata accettata dalla Germania.
+L’adesione della Ruanda non è stata accettata dalla Germania.
 
 Dichiarazioni
 Svizzera
@@ -1402,4 +1444,4 @@ dell’articolo 39 comma 2.
 
 24
 
-Diritto civile
+Diritto privato - Procedura civile - Esecuzione

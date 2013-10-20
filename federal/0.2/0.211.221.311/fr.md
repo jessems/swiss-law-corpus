@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Convention du 29 mai 1993 sur la protection des enfants et la coopération en matière d'adoption internationale (avec liste)"
 lang: "fr"
-version: "2011-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20110621/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20110621-fr-pdf-a.pdf"
+version: "2013-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20131021/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20131021-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,9 +21,7 @@ Approuvée par l’Assemblée fédérale le 22 juin 20011
 Instrument de ratification déposé par la Suisse le 24 septembre 2002
 Entrée en vigueur pour la Suisse le 1er janvier 2003
 
-(Etat le 21
-
-juin 2011)
+(Etat le 21 octobre 2013)
 
 Les Etats signataires de la présente Convention,
 reconnaissant que, pour l’épanouissement harmonieux de sa personnalité, l’enfant
@@ -55,7 +53,7 @@ RS 0.107
 
 Chapitre I
 
-Droit civil
+Droit des personnes, de la famille et des successions. Droits réels
 
 Champ d’application de la Convention
 
@@ -172,7 +170,7 @@ toute communication peut être adressée en vue de sa transmission à l’Autori
 
 0.211.221.311
 
-Droit civil
+Droit des personnes, de la famille et des successions. Droits réels
 
 Art. 7
 (1) Les Autorités centrales doivent coopérer entre elles et promouvoir une collaboration entre les autorités compétentes de leurs Etats pour assurer la protection des
@@ -273,7 +271,7 @@ prendre en charge.
 
 0.211.221.311
 
-Droit civil
+Droit des personnes, de la famille et des successions. Droits réels
 
 Art. 16
 (1) Si l’Autorité centrale de l’Etat d’origine considère que l’enfant est adoptable,
@@ -396,7 +394,7 @@ noms et adresses de ces organismes et personnes.
 
 0.211.221.311
 
-Droit civil
+Droit des personnes, de la famille et des successions. Droits réels
 
 (4) Un Etat contractant peut déclarer auprès du dépositaire de la Convention que les
 adoptions d’enfants dont la résidence habituelle est située sur son territoire ne peuvent avoir lieu que si les fonctions conférées aux Autorités centrales sont exercées
@@ -497,7 +495,7 @@ transmises.
 
 0.211.221.311
 
-Droit civil
+Droit des personnes, de la famille et des successions. Droits réels
 
 Art. 32
 (1) Nul ne peut tirer un gain matériel indu en raison d’une intervention à l’occasion
@@ -581,7 +579,7 @@ Etrangères du Royaume des Pays-Bas, dépositaire de la Convention.
 
 0.211.221.311
 
-Droit civil
+Droit des personnes, de la famille et des successions. Droits réels
 
 Art. 44
 (1) Tout autre Etat pourra adhérer à la Convention après son entrée en vigueur en
@@ -671,24 +669,16 @@ de droit international privé lors de la dix-septième session, ainsi qu’à ch
 autres Etats ayant participé à cette Session.
 (Suivent les signatures)
 
-Liste des autorités centrales et autorités compétentes chargées de
-satisfaire aux obligations qui lui sont imposées par la Convention
-sur la protection des enfants et la coopération en matière d’adoption
-internationale selon art. 6 et 233
-
-3
-
-La liste des autorités centrales et autorités compétentes étrangères n’est pas publiée au
-RO. Les listes en français et en anglais pouront être consultées à l’adresse du site Internet
-de la Conférence de La Haye:
-http://www.hcch.net/index_fr.php?act=conventions.authorities&cid=69 ou obtenues à la
-Direction du droit international public (DDIP) Section des traités internationaux,
-3003 Berne (voir RO 2008 1635).
-
 13
 
 0.211.221.311
 
+Droit des personnes, de la famille et des successions. Droits réels
+
+Liste des autorités centrales et autorités compétentes chargées de
+satisfaire aux obligations qui lui sont imposées par la Convention
+sur la protection des enfants et la coopération en matière d’adoption
+internationale selon art. 6 et 233
 Suisse
 Autorité centrale fédérale
 Office fédéral de la Justice
@@ -700,7 +690,6 @@ Téléphone +41 (31) 323 8864
 Téléfax +41 (31) 322 7864
 e-mail: kindesschutz@bj.admin.ch
 Autorités centrales cantonales
-
 Argovie
 Departement Volkswirtschaft und Inneres
 Sektion Bürgerrecht und Personenstand
@@ -709,7 +698,6 @@ Postfach 2254
 5001 Aarau
 Telefon 062 835 14 49
 Telefax 062 835 14 59
-
 Appenzell A. Rh.
 Departement Inneres und Kultur
 Zivilstands- und Bürgerrechtsdienst
@@ -717,15 +705,28 @@ Obstmarkt 1
 9102 Herisau
 Telefon 071 353 64 60
 Telefax 071 353 64 59
-
 Appenzell I. Rh.
 Standeskommission des Kantons
 Appenzell Innerrhoden
 Marktgasse 2
+3
+
+14
+
+La liste des autorités centrales et autorités compétentes étrangères n’est pas publiée au
+RO. Les listes en français et en anglais pouront être consultées à l’adresse du site Internet
+de la Conférence de La Haye:
+http://www.hcch.net/index_fr.php?act=conventions.authorities&cid=69 ou obtenues à la
+Direction du droit international public (DDIP) Section des traités internationaux,
+3003 Berne (voir RO 2008 1635).
+
+Protection des enfants et coopération en matière d’adoption. Conv.
+
+0.211.221.311
+
 9050 Appenzell
 Telefon 071 788 93 11
 Telefax 071 788 93 39
-
 Bâle-ville
 Erziehungsdepartement
 Ressort Dienste
@@ -734,14 +735,6 @@ Leimenstrasse 1
 4001 Basel
 Telefon 061 267 84 66
 Telefax 061 267 84 94
-14
-
-Droit civil
-
-Protection des enfants et coopération en matière d’adoption. Conv.
-
-0.211.221.311
-
 Bâle-campagne
 Justiz-, Polizei- und Militärdirektion
 Zivilrechtsabteilung 1
@@ -749,14 +742,12 @@ Rathausstrasse 2
 4410 Liestal
 Telefon 061 925 57 18
 Telefax 061 925 69 31
-
 Berne
 Kantonales Jugendamt Bern
 Gerechtigkeitsgasse 81
 3001 Bern
 Telefon 031 633 76 33
 Telefax 031 633 76 18
-
 Fribourg
 Service de l’Enfance et de la Jeunesse
 Secteur des milieux d’accueil
@@ -765,7 +756,6 @@ Case postale 29
 1705 Fribourg
 Téléphone 026 305 15 30
 Téléfax 026 305 15 59
-
 Genève
 Office de la jeunesse
 Évaluation des lieux de placement
@@ -775,29 +765,29 @@ Mme Mireille Chervaz Dramé
 Téléphone 022 546 10 40
 Téléfax 022 546 12 88
 
+15
+
+0.211.221.311
+
+Droit des personnes, de la famille et des successions. Droits réels
+
 Glaris
 Departement Volkswirtschaft und Inneres
 Zwinglistrasse 6
 8750 Glarus
 Telefon 055 646 66 00
 Telefax 055 646 66 99
-
 Grison
 Kantonales Sozialamt Graubünden
 Gürtelstrasse 89
 7000 Chur
 Telefon 081 257 26 62
 Telefax 081 257 21 48
-15
-
-0.211.221.311
-
 Jura
 Service de l’action sociale
 Faubourg des Capucins 20
 2800 Delémont
 Téléphone 032 420 51 54
-
 Lucerne
 Regierungsstatthalter des Amtes Luzern
 Bundesplatz 14
@@ -805,14 +795,12 @@ Postfach 3439
 6002 Luzern
 Telefon 041 228 58 02
 Telefax 041 228 67 37
-
 Neuchâtel
 Service des mineurs et des tutelles
 Faubourg de l’Hôpital 36
 2000 Neuchâtel
 Téléphone 032 889 66 40
 Téléfax 032 889 60 93
-
 Nidwald
 Gesundheits- und Sozialdirektion Nidwalden
 Kantonales Sozialamt
@@ -821,49 +809,42 @@ Engelbergstrasse 34
 Telefon 041 618 75 50
 Telefax 041 618 77 15
 
+16
+
+Protection des enfants et coopération en matière d’adoption. Conv.
+
+0.211.221.311
+
 Obwald
 Kantonales Sozialamt
 Dorfplatz 4
 6060 Sarnen
 Telefon 041 666 64 16
 Telefax 041 666 64 14
-
 Schaffhouse
 Amt für Justiz und Gemeinden
 Mühlentalstrasse 105
 8201 Schaffhausen
 Telefon 052 632 75 22
 Telefax 052 632 77 85
-
-16
-
-Droit civil
-
-Protection des enfants et coopération en matière d’adoption. Conv.
-
-0.211.221.311
-
 Saint-Gall
 Amt für Soziales des Kantons St.Gallen
 Spisergasse 41
 9001 St. Gallen
 Telefon 071 229 43 51
 Telefax 071 229 45 00
-
 Schwyz
 Departement des Innern
 Postfach 2160
 6431 Schwyz
 Telefon 041 819 16 15
 Telefax 041 819 16 58
-
 Soleure
 Amt für soziale Sicherheit
 Ambassadorenhof
 4509 Solothurn
 Telefon 032 627 22 82
 Telefax 032 627 22 95
-
 Tessin
 Dipartimento della sanità e della socialità
 Divisione dell’azione sociale e delle famiglie
@@ -874,6 +855,12 @@ CH-6501 Bellinzona
 Telèfono 091 814 71 12
 Telefax 091 814 71 19
 
+17
+
+0.211.221.311
+
+Droit des personnes, de la famille et des successions. Droits réels
+
 Turgovie
 Generalsekretariat des Departementes für Justiz und
 Sicherheit des Kantons Thurgau
@@ -881,7 +868,6 @@ Regierungsgebäude
 8510 Frauenfeld
 Telefon 052 724 27 02
 Telefax 052 724 25 85
-
 Uri
 Amt für Justiz
 Abt. Bürgerrecht und Zivilstand
@@ -889,17 +875,12 @@ Rathausplatz 5
 6460 Altdorf
 Telefon 041 875 22 73
 Telefax 041 875 22 53
-17
-
-0.211.221.311
-
 Valais
 Office cantonal pour la protection de l’enfant
 Avenue Ritz 29
 1951 Sion
 Téléphone 027 606 48 40
 Téléfax 027 606 48 24
-
 Vaud
 Service de protection de la Jeunesse
 Bâtiment administratif de la Pontaise
@@ -907,7 +888,6 @@ Av. des Casernes 2
 1014 Lausanne
 Téléphone 021 316 53 04
 Téléfax 021 316 53 30
-
 Zoug
 Direktion des Innern
 Kantonales Sozialamt
@@ -916,24 +896,28 @@ Postfach 146
 6301 Zug
 Telefon 041 728 39 16
 Telefax 041 728 37 17
-
 Zurich
 Amt für Jugend und Berufsberatung
 Kantonale Zentralbehörde Adoption
 Dörflistrasse 120
 8090 Zürich
-Telefon 043 259 96 60
-Telefax 043 259 96 08
 
 18
-
-Droit civil
 
 Protection des enfants et coopération en matière d’adoption. Conv.
 
 0.211.221.311
 
-Champ d’application le 21 juin 20114
+Telefon 043 259 96 60
+Telefax 043 259 96 08
+
+19
+
+0.211.221.311
+
+Droit des personnes, de la famille et des successions. Droits réels
+
+Champ d’application le 21 octobre 20134
 Etats parties
 
 Ratification
@@ -972,12 +956,12 @@ Equateur
 Espagne*
 Estonie
 Etats-Unis*
+Fidji
 Finlande
 France*
 Géorgie
 Grèce*
 Guatemalab
-Guinéec
 
 21 août
 12 septembre
@@ -1012,14 +996,16 @@ Guinéec
 11 juillet
 22 février
 12 décembre
+29 avril
 27 mars
 30 juin
 9 avril
 2 septembre
 26 novembre
-21 octobre
 
 4
+
+20
 
 Entrée en vigueur
 
@@ -1056,12 +1042,12 @@ Entrée en vigueur
 1995
 2002 A
 2007
+2012 A
 1997
 1998
 1999 A
 2009
 2002 A
-2003 A
 
 1er décembre
 1er janvier
@@ -1096,12 +1082,12 @@ Entrée en vigueur
 1er novembre
 1er juin
 1er avril
+1er août
 1er juillet
 1er octobre
 1er août
 1er janvier
 1er mars
-1er février
 
 2003
 2001
@@ -1136,28 +1122,29 @@ Entrée en vigueur
 1995
 2002
 2008
+2012
 1997
 1998
 1999
 2010
 2003
-2004
 
-RO 2006 1655, 2008 1635, 2010 937 et 2011 3297.
+RO 2006 1655, 2008 1635, 2010 937, 2011 3297, 2013 3561.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
-(http://www.dfae.admin.ch/traites).
+(www.dfae.admin.ch/traites).
 
-19
+Protection des enfants et coopération en matière d’adoption. Conv.
 
 0.211.221.311
-
-Droit civil
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Entrée en vigueur
+
+Guinéec
 Hongrie*
 Inde
 Irlande
@@ -1166,6 +1153,7 @@ Israël
 Italie*
 Kazakhstan
 Kenya
+Lesothod
 Lettonie*
 Liechtenstein*
 Lituanie
@@ -1184,6 +1172,8 @@ Nouvelle-Zélande
 Panama*
 Paraguay
 Pays-Bas
+Partie caraïbe (Bonaire,
+Sint Eustatius et Saba)
 Pérou*
 Philippines
 Pologne*
@@ -1193,15 +1183,14 @@ République tchèque
 Roumanie
 Royaume-Uni*
 Ile de Man
+Rwandae
 Saint-Marin
+Sénégal
 Seychelles
 Slovaquie
 Slovénie
-Sri Lanka*
-Suède*
-Suisse*
-Thaïlande
 
+21 octobre
 6 avril
 6 juin
 28 juillet
@@ -1210,6 +1199,7 @@ Thaïlande
 18 janvier
 9 juillet
 12 février
+24 août
 9 août
 26 janvier
 29 avril
@@ -1228,28 +1218,8 @@ Thaïlande
 29 septembre
 13 mai
 26 juin
-14 septembre
-2 juillet
-12 juin
-19 mars
-22 novembre
-11 février
-28 décembre
-27 février
-1er juillet
-6 octobre
-26 juin
-6 juin
-24 janvier
-23 janvier
-28 mai
-24 septembre
-29 avril
 
-20
-
-Entrée en vigueur
-
+2003 A
 2005
 2003
 2010
@@ -1258,6 +1228,7 @@ Entrée en vigueur
 2000
 2010 A
 2007 A
+2012 A
 2002
 2009 A
 1998 A
@@ -1276,24 +1247,8 @@ Entrée en vigueur
 1999
 1998 A
 1998
-1995
-1996
-1995
-2004
-2006 A
-2000
-1994
-2003
-2003
-2004 A
-2008 A
-2001
-2002
-1995
-1997
-2002
-2004
 
+1er février
 1er août
 1er octobre
 1er novembre
@@ -1302,6 +1257,7 @@ Entrée en vigueur
 1er mai
 1er novembre
 1er juin
+1er décembre
 1er décembre
 1er mai
 1er août
@@ -1320,24 +1276,8 @@ Entrée en vigueur
 1er janvier
 1er septembre
 1er octobre
-1er janvier
-1er novembre
-1er octobre
-1er juillet
-1er mars
-1er juin
-1er mai
-1er juin
-1er novembre
-1er février
-1er octobre
-1er octobre
-1er mai
-1er mai
-1er septembre
-1er janvier
-1er août
 
+2004
 2005
 2003
 2010
@@ -1346,6 +1286,7 @@ Entrée en vigueur
 2000
 2010
 2007
+2012
 2002
 2009
 1998
@@ -1364,6 +1305,59 @@ Entrée en vigueur
 2000
 1998
 1998
+
+18 octobre
+14 septembre
+2 juillet
+12 juin
+19 mars
+22 novembre
+11 février
+28 décembre
+27 février
+1er juillet
+28 mars
+6 octobre
+24 août
+26 juin
+6 juin
+24 janvier
+
+2010
+1995
+1996
+1995
+2004
+2006 A
+2000
+1994
+2003
+2003
+2012 A
+2004 A
+2011 A
+2008 A
+2001
+2002
+
+1er février
+1er janvier
+1er novembre
+1er octobre
+1er juillet
+1er mars
+1er juin
+1er mai
+1er juin
+1er novembre
+1er juillet
+1er février
+1er décembre
+1er octobre
+1er octobre
+1er mai
+
+2011
 1996
 1996
 1995
@@ -1373,56 +1367,87 @@ Entrée en vigueur
 1995
 2003
 2003
+2012
 2005
+2011
 2008
 2001
 2002
-1995
-1997
-2003
-2004
+21
 
-Protection des enfants et coopération en matière d’adoption. Conv.
+0.211.221.311
+
+Droit des personnes, de la famille et des successions. Droits réels
 
 Etats parties
 
 Ratification
 Adhésion (A)
 
+Sri Lanka*
+Suède*
+Suisse*
+Swaziland
+Thaïlande
 Togo
 Turquie
 Uruguay
 Venezuela*
+Vietnam
 
+23 janvier
+28 mai
+24 septembre
+5 mars
+29 avril
 12 octobre
 27 mai
 3 décembre
 10 janvier
+1er novembre
 
 *
 
 a
 b
 c
-
-0.211.221.311
+d
+e
 
 Entrée en vigueur
 
+1995
+1997
+2002
+2013 A
+2004
 2009 A
 2004
 2003
 1997
+2011
 
+1er mai
+1er septembre
+1er janvier
+1er juillet
+1er août
 1er février
 1er septembre
 1er avril
 1er mai
+1er février
 
+1995
+1997
+2003
+2013
+2004
 2010
 2004
 2004
 1997
+2012
 
 Réserves et déclarations.
 Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au
@@ -1435,6 +1460,8 @@ le Royaume-Uni.
 L’adhésion du Guatemala n’a pas été acceptée par l’Allemagne, le Canada, l’Espagne,
 les Pays-Bas et le Royaume-Uni.
 L’adhésion de la Guinée n’a pas été acceptée par l’Allemagne.
+L’adhésion du Lesotho n’a pas été accéptée par l’Allemagne.
+L’adhésion du Rwanda n’a pas été accéptée par l’Allemagne.
 
 Déclarations
 Suisse
@@ -1447,10 +1474,4 @@ La Suisse déclare qu’elle ne sera pas tenue de reconnaître en vertu de la Co
 les adoptions faites conformément à un accord conclu en application de l’art. 39
 par. 2 , de celle -ci.
 
-21
-
-0.211.221.311
-
 22
-
-Droit civil
