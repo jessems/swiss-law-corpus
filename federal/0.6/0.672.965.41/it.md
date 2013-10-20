@@ -4,8 +4,8 @@ sr: "0.672.965.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2457_2457_2457"
 title: "Convenzione del 26 settembre 1974 tra la Confederazione Svizzera e il Portogallo intesa ad evitare la doppia imposizione nel campo delle imposte sul reddito e sulla sostanza (con Protocollo add.)"
 lang: "it"
-version: "1975-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2457_2457_2457/19751217/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2457_2457_2457-19751217-it-pdf-a.pdf"
+version: "2013-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2457_2457_2457/20131021/it/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2457_2457_2457-20131021-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Approvata dall’Assemblea federale il 9 giugno 19752
 Istrumenti di ratificazione scambiati il 2 dicembre 1975
 Entrata in vigore il 17 dicembre 1975
 
-(Stato 17 dicembre 1975)
+(Stato 21 ottobre 2013)
 
 Il Consiglio federale svizzero
 e
@@ -42,14 +42,14 @@ Art. 2
 
 Imposte
 
-1. La presente convenzione si applica alle imposte sul reddito e sulla sostanza
+1.3 La presente convenzione si applica alle imposte sul reddito e sulla sostanza
 riscosse per conto di ciascuno degli Stati contraenti, delle sue suddivisioni politiche
-o dei suoi enti locali, qualunque sia il sistema di riscossione.
+o amministrative o dei suoi enti locali, qualunque sia il sistema di riscossione.
 2. Sono considerate imposte sul reddito e sulla sostanza le imposte riscosse sul
 reddito complessivo, sulla sostanza complessiva o su elementi del reddito o della
 sostanza, comprese le imposte sugli utili derivanti dall’alienazione di beni mobili o
-immobili, come anche le imposte sui plusvalori. 3. Le imposte attuali cui s’applica la
-convenzione sono segnatamente:
+immobili, come anche le imposte sui plusvalori.
+3. Le imposte attuali cui s’applica la convenzione sono segnatamente:
 
 RU 1975 2457; FF 1974 II 1048
 1
@@ -57,6 +57,9 @@ Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. fr
 presente Raccolta.
 2
 RU 1975 2456
+3
+Nuovo testo giusta l’art. I del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013 ed
+in vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
 
 1
 
@@ -64,23 +67,12 @@ RU 1975 2456
 
 Imposte
 
-a)
-
-Per quanto concerne il Portogallo:
-(1) Limposta fondiaria (a contribuiçao predial)
-(2) L’imposta sull’industria agricola (o imposto sobre a indústria agricola);
-(3) L’imposta industriale (a contribuiçao industrial);
-(4) L’imposta sui proventi da capitali (o imposto da capitalis);
-(5) L’imposta professionale (o imposto profissional);
-(6) L’imposta complementare (o imposto complementar);
-(7) L’imposta per la difesa e lo sviluppo d’oltremare (o imposto para a defesa e valorizaçao do ultramar);
-(8) L’imposta sul valore aggiunto (o imposto de mais-valias);
-(9) L’imposta sul reddito del petrolio (o imposto sobre o rendimento do petróleo);
-(10) 1 centesimi addizionali riscossi sulle imposte enumerate da (1) a (9);
-(11) Le altre imposte riscosse per il conto di collettività locali il cui ammontare è determinato in funzione delle imposte elencate sotto (1) a (9) e i
-corrispondenti addizionali
+a)4 Per quanto concerne il Portogallo:
+(i) l’imposta sul reddito delle persone fisiche («Imposto sobre o Rendimento das Pessoas Singulares – IRS»),
+(ii) l’imposta sulle società («Imposto sobre o Rendimento das Pessoas
+Colectivas – IRC»), e
+(iii) l’imposta addizionale sull’imposta sulle società («Derramas»);
 (dappresso designate «imposta portoghese»);
-
 b)
 
 Per quanto riguarda la Svizzera:
@@ -107,22 +99,19 @@ In generale
 diversa interpretazione:
 a)
 
-2
-
 Le espressioni «uno Stato contraente» e «l’altro Stato contraente» designano
 il Portogallo o la Svizzera, come il contesto richiede;
 
-Imposte sul reddito e sulla sostanza. Conv. con il Portogallo
+b)5 Il termine «Portogallo», impiegato nel senso geografico, designa il territorio
+della Repubblica portoghese conformemente al diritto internazionale e alla
+legislazione portoghese e comprende le acque interne e le acque territoriali
+nonché tutte le altre zone sulle quali la Repubblica del Portogallo esercita
+diritti sovrani o la sua giurisdizione;
 
-0.672.965.41
+4
+5
 
-b)
-
-Il termine «Portogallo» designa il Portogallo europeo comprendente il territorio continentale e gli arcipelaghi delle Azzorre e di Madera; esso include
-parimente qualsiasi territorio fuori della sovranità marittima del Portogallo
-che è o sarà designato secondo la legge portoghese come riguardante lo zoccolo continentale e conformemente alla legge internazionale come territorio
-nel quale i diritti del Portogallo concernenti il suolo e il sottosuolo del mare
-e delle loro risorse naturali possono essere esercitati;
+2
 
 c)
 
@@ -131,6 +120,16 @@ Il termine «Svizzera» designa la Confederazione Svizzera;*
 d)
 
 Il termine «persona» comprende le persone fisiche, le società e ogni altra unione di persone;
+
+Nuovo testo giusta l’art. I del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013 ed
+in vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+Nuovo testo giusta l’art. II del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013 ed
+in vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+
+Doppia imposizione nel campo delle imposte
+sul reddito e sulla sostanza. Conv. con il Portogallo
+
+0.672.965.41
 
 e)
 
@@ -155,7 +154,7 @@ non richieda un’interpretazione diversa, il significato che ad essa viene attr
 dalla legislazione di detto Stato relativa alle imposte oggetto della convenzione.
 Art. 4
 
-Domicilio fiscale
+Residente6
 
 1. Ai finì della presente convenzione, l’espressione «residente di uno Stato contraente» designa ogni persona che, in virtù della legislazione di detto Stato, è assoggettabile ad imposta nello Stato stesso a motivo del domicilio, della residenza, della
 sede della sua direzione o di ogni altro criterio analogo. Per la Svizzera essa designa
@@ -163,17 +162,14 @@ anche le società in nome collettivo e in accomandita semplice costituite second
 diritto svizzero.
 2. Quando, in base alla disposizione del paragrafo 1, una persona fisica è considerata residente di entrambi gli Stati contraenti, il caso viene risolto secondo le regole
 seguenti:
+
+6
+
 a)
 
 Detta persona è considerata residente dello Stato contraente nel quale ha
 un’abitazione permanente. Tale espressione designa il centro degli interessi
 vitali, vale a dire il luogo con il quale le relazioni personali sono le più strette;
-
-3
-
-0.672.965.41
-
-Imposte
 
 b)
 
@@ -188,7 +184,15 @@ Se detta persona soggiorna abitualmente in entrambi gli Stati contraenti o
 non soggiorna abitualmente in alcuno dei due, essa è considerata residente
 dello Stato contraente del quale ha la nazionalità;
 
+Nuovo testo giusta l’art. III cpv. 1 del Prot. del 25 giu. 2012, approvato dall’AF il
+21 giu. 2013 ed in vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+
+3
+
+0.672.965.41
 d)
+
+Imposte
 
 Se detta persona ha la nazionalità di entrambi gli Stati contraenti, o non ha la
 nazionalità di alcuno di essi, le autorità competenti degli Stati contraenti risolveranno la questione di comune accordo.
@@ -197,11 +201,7 @@ nazionalità di alcuno di essi, le autorità competenti degli Stati contraenti r
 persona fisica è considerata residente di entrambi gli Stati contraenti, si reputa che
 essa è residente dello Stato contraente dove si trova la sede della sua direzione
 effettiva.
-4. La persona fisica che ha trasferito definitivamente il suo domicilio da uno Stato
-contraente all’altro Stato contraente, cessa di essere assoggettata nel primo Stato alle
-imposte per le quali il domicilio è determinante, non appena trascorso il giorno del
-trasferimento del domicilio. L’assoggettamento alle imposte per le quali il domicilio
-è determinante ha inizio nell’altro Stato a contare dalla stessa data.
+4.7 ...
 Art. 5
 
 Stabile organizzazione
@@ -237,9 +237,6 @@ g)
 Un cantiere di costruzione o di montaggio la cui durata superi dodici mesi.
 
 3. Non si considera che vi sia «stabile organizzazione» se:
-
-4
-
 a)
 
 Si fa uso d’installazioni ai soli fini di deposito, di esposizione o di consegna
@@ -257,11 +254,7 @@ d)
 
 Un’istallazione fissa d’affari serve ai soli fini di acquistare merci o di raccogliere informazioni per l’impresa;
 
-Imposte sul reddito e sulla sostanza. Conv. con il Portogallo
-
 e)
-
-0.672.965.41
 
 Un’istallazione fissa d’affari serve, per l’impresa, ai soli fini di pubblicità, di
 fornire informazioni, di ricerche scientifiche o di attività analoghe che abbiano carattere preparatorio o ausiliare.
@@ -270,6 +263,19 @@ fornire informazioni, di ricerche scientifiche o di attività analoghe che abbia
 Stato contraente – diversa da un agente che goda di uno statuto indipendente, di cui
 al paragrafo 5 – è considerata «stabile organizzazione» nel primo Stato se dispone in
 detto Stato di poteri che esercita abitualmente e che le consentono di concludere
+
+7
+
+4
+
+Abrogato dall’art. III cpv. 2 del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013 e
+con effetto dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+
+Doppia imposizione nel campo delle imposte
+sul reddito e sulla sostanza. Conv. con il Portogallo
+
+0.672.965.41
+
 contratti a nome dell’impresa, salvo il caso che l’attività di detta persona sia limitata
 all’acquisto di merci per l’impresa.
 5. Non si considera che un’impresa di uno Stato contraente ha una stabile organizzazione nell’altro Stato contraente per il solo fatto che vi esercita la propria attività
@@ -298,25 +304,29 @@ sfruttamento di giacimenti minerari, sorgenti ed altre ricchezze del suolo. Le n
 battelli e gli aeromobili non sono considerati beni immobili.
 3. Le disposizioni del paragrafo 1 si applicano ai redditi derivanti dall’utilizzazione
 diretta, dalla locazione o dall’affitto, ovvero da qualsiasi altra forma d’utilizzazione
-dei beni immobili. Tali disposizioni s’applicano parimente ai redditi provenienti da
-beni mobili trattati come redditi provenienti da beni immobili dalla legge fiscale
-dello Stato contraente in cui tali beni sono situati.
+dei beni immobili. ...8
 4. Le disposizioni dei paragrafi 1 e 3 si applicano anche ai redditi derivanti da beni
 immobili di un’impresa e ai redditi di beni immobili che servono all’esercizio di una
 libera professione.
-
-5
-
-0.672.965.41
 Art. 7
-
-Imposte
 
 Utili di imprese
 
 1. Gli utili di un’impresa di uno Stato contraente sono imponibili soltanto in detto
 Stato, a meno che l’impresa non svolga la sua attività nell’altro Stato contraente per
 mezzo di una stabile organizzazione ivi situata. Se l’impresa svolge in tal modo la
+
+8
+
+Per. abrogato dall’art. IV del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013 e
+con effetto dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+
+5
+
+0.672.965.41
+
+Imposte
+
 propria attività, gli utili dell’impresa sono imponibili nell’altro Stato, ma soltanto
 nella misura in cui sono attribuibili alla stabile organizzazione.
 2. Quando un’impresa di uno Stato contraente svolge la sua attività nell’altro Stato
@@ -351,24 +361,24 @@ effettiva dell’impresa.
 2. La disposizione del paragrafo 1 si applica parimente agli utili di una impresa
 derivanti da partecipazioni a un fondo comune («pool»), a un esercizio comune o ad
 un’organizzazione internazionale d’esercizio.
-
-6
-
-Imposte sul reddito e sulla sostanza. Conv. con il Portogallo
-
 Art. 9
-
-0.672.965.41
 
 Imprese associate
 
-Quando
+1. Quando
 a)
+
+6
 
 Un’impresa di uno Stato contraente partecipa, direttamente o indirettamente,
 alla direzione, al controllo o al capitale di un’impresa dell’altro Stato contraente, o che
 
+Doppia imposizione nel campo delle imposte
+sul reddito e sulla sostanza. Conv. con il Portogallo
+
 b)
+
+0.672.965.41
 
 le medesime persone partecipano, direttamente o indirettamente, alla direzione, al controllo o al capitale di un’impresa di uno Stato contraente e di
 un’impresa dell’altro Stato contraente,
@@ -377,100 +387,163 @@ e che, nell’uno e nell’altro caso, le due imprese, nelle loro relazioni comm
 finanziarie, sono vincolate da condizioni accettate o imposte, diverse da quelle che
 sarebbero state convenute tra imprese indipendenti, gli utili che, senza tali condizioni, sarebbero stati conseguiti da una delle imprese ma che, a causa di dette condizioni, non sono stati conseguiti, possono essere inclusi negli utili di detta impresa e
 imposti di conseguenza.
-Art. 10
+2.9 Quando uno Stato contraente include negli utili di un’impresa di questo Stato – e
+impone di conseguenza – utili per i quali un’impresa dell’altro Stato contraente è
+imponibile in questo altro Stato contraente e gli utili così inclusi sono utili che
+sarebbero stati conseguiti dall’impresa del primo Stato se le condizioni convenute tra
+le due imprese fossero state quelle fissate tra imprese indipendenti, l’altro Stato
+procede ad un adeguato aggiustamento dell’ammontare d’imposta prelevato su
+questi utili. Per determinare questo aggiustamento occorre tener conto delle altre
+disposizioni della presente convenzione; se necessario, le autorità competenti degli
+Stati contraenti potranno consultarsi.
+Art. 1010
 
 Dividendi
 
 1. I dividendi pagati da una società residente di uno Stato contraente ad un residente
 dell’altro Stato contraente sono imponibili in detto altro Stato.
-2. Tuttavia, tali dividendi possono essere imposti nello Stato contraente di cui la
-società che li paga è residente, in conformità della legislazione di questo Stato, ma
-l’aliquota d’imposta così applicata non può eccedere il:
+2. Tuttavia, tali dividendi possono essere imposti anche nello Stato contraente di cui
+la società che paga i dividendi è residente e in conformità alla legislazione di detto
+Stato, ma se il beneficiario effettivo dei dividendi è un residente dell’altro Stato
+contraente, l’imposta così applicata non può eccedere il:
 a)
 
-Dieci per cento dell’ammontare lordo dei dividendi se il beneficiario di questi ultimi è una società che dispone direttamente di almeno il 25 per cento
-del capitale della società che attribuisce o paga i dividendi;
+5 per cento dell’ammontare lordo dei dividendi, se il beneficiario effettivo è
+una società (diversa da una società di persone) che detiene direttamente
+almeno il 25 per cento del capitale della società che paga i dividendi;
 
 b)
 
-Quindici per cento della somma lorda dei dividendi, in tutti gli altri casi.
+15 per cento dell’ammontare lordo dei dividendi in tutti gli altri casi.
 
-Le autorità competenti degli Stati contraenti disciplinano di comune intesa le modalità d’applicazione di tale limitazione.
-Tale paragrafo non concerne l’imposizione della società per i benefici che servono
-all’attribuzione o al pagamento dei dividendi.
-3. Ai fini del presente articolo il termine «dividendi» designa i redditi derivanti da
-azioni, azioni o buoni di godimento, azioni minerarie, quote di fondatore o altre
-quote di partecipazione agli utili, ad eccezione dei crediti, come anche i redditi di
-altre quote sociali assimilati ai redditi di azioni dalla legislazione fiscale dello Stato
-di cui la società distributrice è residente.
-Nel caso del Portogallo, il termine comprende anche i benefici attribuiti o pagati in
-virtù di un contratto di partecipazione agli utili (conta em participaçao) come anche
-gli utili provenienti:
+3. Nonostante le disposizioni del paragrafo 2:
+
+9
+10
+
 a)
 
-dall’incorporazione di riserve nel capitale di una società la cui sede o sede
-della direzione effettiva si trova nel Portogallo;
+i dividendi pagati da una società residente di uno Stato contraente a un residente dell’altro Stato contraente sono imponibili soltanto in detto altro Stato
+se il beneficiario effettivo è la Banca del Portogallo o la Banca nazionale
+svizzera;
+
+b)
+
+i dividendi pagati da una società residente di uno Stato contraente a una società residente dell’altro Stato contraente sono imponibili soltanto in detto
+altro Stato se la società che riceve tali dividendi detiene direttamente almeno
+
+Introdotto dall’art. V del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013 ed in
+vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+Aggiornato dall’art. VI del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013 ed in
+vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
 
 7
 
 0.672.965.41
-b)
 
 Imposte
 
-dell’emissione di azioni di una società la cui sede o sede della direzione effettiva si trova nel Portogallo se i beneficiari hanno diritto opzionale di sottoscrizione.
-
-4. Le disposizioni dei paragrafi 1 e 2 non si applicano quando il beneficiario dei
-dividendi, residente di uno Stato contraente, ha, nell’altro Stato contraente da dove
-provengono i dividendi, una stabile organizzazione alla quale è effettivamente
-connessa la partecipazione generatrice dei dividendi.
-5. Se una società residente di uno Stato contraente ottiene benefici o redditi
-dell’altro Stato contraente, quest’ultimo Stato non può riscuotere alcuna imposta sui
-dividendi attribuiti o pagati dalla società alle persone che non sono residenti di
-quest’ultimo Stato né prelevare alcuna imposta a titolo d’imposizione di utili non
-distribuiti sugli utili non distribuiti della società anche se gli utili attribuiti o pagati o
-i benefici non distribuiti consistono parzialmente o completamente in benefici o
-redditi provenienti da quest’altro Stato.
-Art. 11
+il 25 per cento del capitale della società che paga i dividendi, per la durata di
+almeno due anni, e queste due società sono soggette all’imposta senza beneficiare di un’esenzione dalle imposte di cui all’articolo 2 della convenzione e
+nessuna delle due società è fiscalmente residente in uno Stato terzo ai sensi
+di una convenzione intesa a evitare le doppie imposizioni conclusa con tale
+Stato terzo ed entrambe le società devono avere la forma giuridica di una
+società di capitali.
+4. Ai fini del presente articolo il termine «dividendi» designa i redditi derivanti da
+azioni, azioni o buoni di godimento, azioni minerarie, quote di fondatore o da altre
+quote di partecipazione agli utili, ad eccezione dei crediti, come pure i redditi di altre
+quote sociali sottoposti al medesimo regime fiscale dei redditi di azioni dalla legislazione dello Stato di cui la società distributrice è residente. Il termine comprende
+anche gli utili attribuiti conformemente a un accordo di partecipazione agli utili
+(«associação em participação»).
+5. Le disposizioni dei paragrafi 1 e 2 e la lettera b del paragrafo 3 non si applicano
+nel caso in cui il beneficiario effettivo dei dividendi, residente di uno Stato contraente, eserciti nell’altro Stato contraente di cui la società che paga i dividendi è residente, sia un’attività industriale o commerciale per mezzo di una stabile organizzazione ivi situata, sia una professione indipendente mediante una base fissa ivi situata,
+e la partecipazione generatrice dei dividendi si ricolleghi effettivamente a detta
+stabile organizzazione o base fissa. In tale ipotesi trovano applicazione, a seconda
+dei casi, le disposizioni dell’articolo 7 o dell’articolo 14.
+6. Qualora una società residente di uno Stato contraente ritragga utili o redditi
+dall’altro Stato contraente, detto altro Stato non può percepire alcuna imposta sui
+dividendi pagati dalla società, a meno che tali dividendi siano pagati ad un residente
+di detto altro Stato o la partecipazione generatrice dei dividendi si ricolleghi effettivamente a una stabile organizzazione o a una base fissa situata in detto altro Stato,
+né prelevare alcuna imposta a titolo di imposizione di utili non distribuiti, sugli utili
+non distribuiti della società, anche se i dividendi pagati o gli utili non distribuiti
+costituiscono in tutto o in parte utili o redditi realizzati in detto altro Stato.
+Art. 1111
 
 Interessi
 
 1. Gli interessi provenienti da uno Stato contraente e pagati a un residente dell’altro
 Stato contraente sono imponibili in detto altro Stato.
-2. Tuttavia, tali interessi possono essere imposti nello Stato contraente da dove
-provengono, in conformità della legislazione di questo Stato, ma l’aliquota
-d’imposta così applicata non può eccedere il 10 per cento dell’ammontare degli
-interessi. Le autorità competenti degli Stati contraenti disciplinano di comune intesa
-le modalità d’applicazione di tale limitazione.
-3. Ai fini del presente articolo il termine «interessi» designa i redditi di prestiti
-pubblici, obbligazioni garantite o no da ipoteca ovvero portanti o no un diritto di
-partecipazione agli utili, di crediti di qualsiasi natura, come anche tutti gli altri
-redditi assimilati ai redditi di somme date in prestito dalla legislazione fiscale dello
-Stato da dove provengono i redditi stessi. Nel caso del Portogallo il termine comprende anche le somme attribuite o pagate a un’impresa in compensazione per la
-sospensione o riduzione delle sue attività.
-4. Le disposizioni dei paragrafi 1 e 2 non si applicano quando il beneficiario degli
-interessi, residente di uno Stato contraente, ha, nell’altro Stato contraente da dove
-provengono gli interessi, una stabile organizzazione alla quale è effettivamente
-connesso il credito generatore degli interessi.
-5. Gli interessi si considerano provenire da uno Stato contraente quando il debitore
-è questo Stato stesso, una sua suddivisione politica, un suo ente locale o un residente
-di detto Stato. Tuttavia, quando il debitore degli interessi, sia esso residente o no di
-uno Stato contraente, ha in uno Stato contraente una stabile organizzazione per le cui
-necessità è stato contratto il mutuo generatore degli interessi, e tali interessi sono a
-carico della stabile organizzazione, gli interessi stessi si considerano provenire dallo
-Stato contraente dove è situata la stabile organizzazione.
-6. Qualora, in conseguenza di relazioni particolari esistenti tra debitore e creditore o
-tra ciascuno di essi e terze persone, l’ammontare degli interessi pagati, tenuto conto
-del credito per il quale sono pagati, ecceda l’ammontare che sarebbe stato convenuto
+2. Tuttavia, tali interessi possono essere imposti anche nello Stato contraente dal
+quale provengono e in conformità alla legislazione di detto Stato, ma, se il beneficiario effettivo degli interessi è un residente dell’altro Stato contraente, l’imposta così
+applicata non può eccedere il 10 per cento dell’ammontare lordo degli interessi. Le
+autorità competenti degli Stati contraenti regolano di comune accordo le modalità
+d’applicazione di tale limitazione.
+
+11
+
 8
 
-Imposte sul reddito e sulla sostanza. Conv. con il Portogallo
+Aggiornato dall’art. VII del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013 ed in
+vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+
+Doppia imposizione nel campo delle imposte
+sul reddito e sulla sostanza. Conv. con il Portogallo
 
 0.672.965.41
 
+3. Nonostante le disposizioni del paragrafo 2, gli interessi provenienti da uno Stato
+contraente e pagati a un residente dell’altro Stato contraente sono imponibili soltanto
+in detto altro Stato:
+a)
+
+se tali interessi sono pagati dal primo Stato o da una sua suddivisione politica o amministrativa, da un suo ente locale o dalla sua banca centrale; o se
+
+b)
+
+tali interessi sono conseguiti dall’altro Stato, da una sua suddivisione politica
+o amministrativa, da un suo ente locale o dalla sua banca centrale, in qualità
+di beneficiario effettivo.
+
+4. Ai fini del presente articolo il termine «interessi» designa i redditi provenienti da
+crediti di ogni natura, garantiti o no da ipoteca ovvero portanti o no un diritto di
+partecipazione agli utili del debitore, e segnatamente i redditi di prestiti pubblici e
+obbligazioni di prestiti, compresi i premi e altri frutti relativi a detti titoli, come
+anche tutti gli altri redditi assimilati ai redditi di somme date in prestito dalla legislazione fiscale dello Stato da dove provengono i redditi stessi.
+5. Le disposizioni dei paragrafi 1 e 2 e 8 non si applicano nel caso in cui il beneficiario effettivo degli interessi, residente di uno Stato contraente, eserciti nell’altro
+Stato contraente dal quale provengono gli interessi, sia un’attività industriale o
+commerciale per mezzo di una stabile organizzazione ivi situata, sia una professione
+indipendente mediante una base fissa ivi situata, e il credito generatore degli interessi si ricolleghi effettivamente a detta stabile organizzazione o base fissa. In tale
+ipotesi trovano applicazione, a seconda dei casi, le disposizioni dell’articolo 7 o
+dell’articolo 14.
+6. Gli interessi si considerano provenire da uno Stato contraente quando il debitore
+è questo Stato stesso, una sua suddivisione politica o amministrativa, un suo ente
+locale o un residente di detto Stato. Tuttavia, quando il debitore degli interessi, sia
+esso residente o no di uno Stato contraente, ha in uno Stato contraente una stabile
+organizzazione per le cui necessità è stato contratto il mutuo generatore degli interessi, e tali interessi sono a carico della stabile organizzazione, gli interessi stessi si
+considerano provenire dallo Stato contraente dove è situata la stabile organizzazione.
+7. Qualora, in conseguenza di relazioni particolari esistenti tra debitore e creditore o
+tra ciascuno di essi e terze persone, l’ammontare degli interessi pagati, tenuto conto
+del credito per il quale sono pagati, ecceda l’ammontare che sarebbe stato convenuto
 tra debitore e creditore in assenza di dette relazioni, le disposizioni del presente
 articolo si applicano soltanto a questo ultimo ammontare. In tal caso, la parte eccedente dei pagamenti resta imponibile in conformità della legislazione di ciascuno
 Stato contraente, tenuto conto delle altre disposizioni della presente convenzione.
+8. Nonostante i paragrafi 1 e 2, gli interessi provenienti da uno Stato contraente e
+pagati tra imprese associate non sono tassati nello Stato della fonte se queste imprese
+sono legate da una partecipazione diretta, per almeno due anni, del 25 per cento
+almeno, oppure sono entrambe detenute da un’impresa terza che detiene direttamente una partecipazione di almeno il 25 per cento nel capitale della prima e della
+seconda impresa durante almeno due anni, e una delle due imprese ha la residenza
+fiscale in uno Stato contraente e l’altra impresa ha la residenza fiscale nell’altro
+Stato contraente, se nessuna delle due imprese ha la residenza fiscale in uno Stato
+9
+
+0.672.965.41
+
+Imposte
+
+terzo ai sensi di una convenzione per evitare la doppia imposizione conclusa con
+detto Stato terzo e se entrambe le imprese sono assoggettate all’imposta sulle società
+senza beneficiare di un’esenzione, in particolare per quanto riguarda i pagamenti di
+interessi, e hanno la forma giuridica di una società di capitali.
 Art. 12
 
 Diritti di licenza
@@ -481,28 +554,62 @@ dell’altro Stato contraente sono imponibili in detto altro Stato.
 così applicata non può eccedere il 5 per cento dell’ammontare lordo dei diritti di
 licenza. Le autorità competenti degli Stati contraenti disciplinano di comune intesa
 le modalità d’applicazione di tale limitazione.
-3. Ai fini del presente articolo il termine «diritti di licenza» designa i compensi di
-qualsiasi specie corrisposti per l’uso o la concessione dell’uso di diritti d’autore su
-opere letterarie, artistiche o scientifiche, comprese le pellicole cinematografiche, di
-brevetti, marchi di fabbrica o di commercio, disegni o modelli, progetti, formule o
-processi segreti, come pure per l’uso o la concessione dell’uso di attrezzature industriali, commerciali o scientifiche e per informazioni concernenti esperienze di
-carattere industriale, commerciale o scientifico.
-4. Le disposizioni dei paragrafi 1 e 2 non si applicano quando il beneficiario dei
-diritti di licenza, residente di uno Stato contraente, ha nell’altro Stato contraente da
-dove provengono i diritti di licenza, una stabile organizzazione alla quale è effettivamente connesso il diritto o il bene generatore dei diritti dì licenza.
+3.12 Ai fini del presente articolo l’espressione «diritti di licenza» designa i compensi
+di qualsiasi natura corrisposti per l’uso o la concessione in uso di un diritto d’autore
+su opere letterarie, artistiche o scientifiche, comprese le pellicole cinematografiche,
+le pellicole e le registrazioni per trasmissioni radiofoniche o televisive, di brevetti,
+marchi di fabbrica o di commercio, disegni o modelli, progetti, formule o procedimenti segreti e per informazioni concernenti esperienze di carattere industriale,
+commerciale o scientifico.
+4.13 Le disposizioni dei paragrafi 1, 2 e 7 non si applicano quando il beneficiario dei
+diritti di licenza, residente di uno Stato contraente, eserciti nell’altro Stato contraente
+dal quale provengono i diritti di licenza, sia un’attività industriale o commerciale per
+mezzo di una stabile organizzazione ivi situata, sia una libera professione mediante
+una base fissa ivi situata, e il diritto o il bene generatore dei diritti di licenza si
+ricolleghi effettivamente a detta stabile organizzazione o base fissa. In tale ipotesi
+trovano applicazione, a seconda dei casi, le disposizioni dell’articolo 7 o dell’articolo 14.
 5. I diritti di licenza si considerano provenire da uno Stato contraente quando il
-debitore è questo Stato stesso, una sua suddivisione politica, un suo ente locale o un
-residente di detto Stato. Tuttavia, quando il debitore dei diritti di licenza, sia esso
-residente o no di uno Stato contraente, ha in uno Stato contraente una stabile organizzazione alla quale è effettivamente connessa la prestazione generatrice dei diritti
-di licenza, e tali diritti sono a carico della stabile organizzazione, i diritti di licenza si
-considerano provenire dallo Stato contraente dove è situata la stabile organizzazione.
+debitore è questo Stato stesso, una sua suddivisione politica o amministrativa14, un
+suo ente locale o un residente di detto Stato. Tuttavia, quando il debitore dei diritti di
+licenza, sia esso residente o no di uno Stato contraente, ha in uno Stato contraente
+una stabile organizzazione alla quale è effettivamente connessa la prestazione generatrice dei diritti di licenza, e tali diritti sono a carico della stabile organizzazione, i
+diritti di licenza si considerano provenire dallo Stato contraente dove è situata la
+stabile organizzazione.
 6. Qualora, in conseguenza di particolari relazioni esistenti tra debitore e creditore o
 tra ciascuno di essi e terze persone, l’ammontare dei diritti di licenza pagati, tenuto
 conto della prestazione per la quale sono versati, ecceda l’ammontare che sarebbe
+12
+13
+14
+
+10
+
+Nuovo testo giusta l’art. VIII cpv. 1 del Prot. del 25 giu. 2012, approvato dall’AF il 21
+giu. 2013 ed in vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+Nuovo testo giusta l’art. VIII cpv. 1 del Prot. del 25 giu. 2012, approvato dall’AF il 21
+giu. 2013 ed in vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+Nuova espr. giusta l’art. VIII cpv. 2 del Prot. del 25 giu. 2012, approvato dall’AF il 21
+giu. 2013 ed in vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+
+Doppia imposizione nel campo delle imposte
+sul reddito e sulla sostanza. Conv. con il Portogallo
+
+0.672.965.41
+
 stato convenuto tra debitore e creditore in assenza dì dette relazioni, le disposizioni
 del presente articolo si applicano soltanto a quest’ultimo ammontare. In tal caso, la
 parte eccedente dei pagamenti resta imponibile in conformità della legislazione di
 ciascuno Stato contraente, tenuto conto delle altre disposizioni della presente convenzione.
+7.15 Nonostante i paragrafi 1 e 2, i diritti di licenza provenienti da uno Stato contraente e pagati tra imprese associate non sono assoggettati all’imposta nello Stato della
+fonte, se queste imprese sono legate da una partecipazione diretta di almeno il 25 per
+cento per almeno due anni oppure sono entrambe detenute da un’impresa terza che
+detiene direttamente una partecipazione di almeno il 25 per cento nel capitale della
+prima e della seconda impresa durante almeno due anni, e una delle due imprese ha
+la residenza fiscale in uno Stato contraente e l’altra impresa ha la residenza fiscale
+nell’altro Stato contraente e nessuna delle due imprese è residente di uno Stato terzo
+ai sensi di una convenzione di doppia imposizione conclusa con detto Stato terzo ed
+entrambe le imprese sono assoggettate all’imposta sulle società senza beneficiare di
+un’esenzione, in particolare per quanto riguarda i pagamenti dei diritti di licenza, e
+hanno la forma giuridica di una società di capitali.
 Art. 13
 
 Profitti da capitali
@@ -510,12 +617,6 @@ Profitti da capitali
 1. I profitti derivanti dall’alienazione di beni immobili, come definiti al capoverso 1
 del paragrafo 2 dell’articolo 6, sono imponibili nello Stato contraente dove detti beni
 sono situati.
-9
-
-0.672.965.41
-
-Imposte
-
 2. I profitti derivanti dall’alienazione di beni mobili facenti parte dell’attivo dì una
 stabile organizzazione che un’impresa di uno Stato contraente ha nell’altro Stato
 contraente, o di beni mobili facenti parte di una sede fissa della quale un residente di
@@ -526,8 +627,28 @@ sono imponibili in questo altro Stato. Tuttavia, i profitti derivanti dall’ali
 dei beni mobili considerati nel paragrafo 3 dell’articolo 22 sono imponibili soltanto
 nello Stato contraente nel quale i beni di cui trattasi sono imponibili secondo le
 disposizioni di detto articolo.
-3. I profitti derivanti dall’afienazione dei beni di cui ai paragrafi 1 e 2 sono imponibili unicamente nello Stato contraente in cui risiede l’alienante.
+3.16 I profitti che un residente di uno Stato contraente ritrae dall’alienazione di
+azioni, il cui valore consiste direttamente o indirettamente per oltre il 50 per cento in
+beni immobili situati nell’altro Stato contraente, sono imponibili in detto altro Stato.
+4.17 I profitti derivanti dall’alienazione di ogni altro bene diverso da quelli indicati
+nei paragrafi 1, 2 e 3 sono imponibili unicamente nello Stato contraente in cui risiede l’alienante.
+15
+16
+17
+
+Introdotto dall’art. VIII cpv. 3 del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu.
+2013 ed in vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+Nuovo testo giusta l’art. IX del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013
+ed in vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+Introdotto dall’art. IX del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013 ed in
+vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+
+11
+
+0.672.965.41
 Art. 14
+
+Imposte
 
 Libera professione
 
@@ -550,9 +671,6 @@ attività non venga svolta nell’altro Stato contraente. In quest’ultimo caso
 2. Nonostante le disposizioni del paragrafo 1, le rimunerazioni che un residente di
 uno Stato contraente riceve in corrispettivo di un’attività dipendente svolta nell’altro
 Stato contraente sono imponibili soltanto nel primo Stato se:
-
-10
-
 a)
 
 Il beneficiario soggiorna nell’altro Stato per un periodo o periodi di non più
@@ -568,48 +686,89 @@ c)
 L’onere delle rimunerazioni non sia sostenuto da una stabile organizzazione
 o sede fissa che il datore di lavoro ha nell’altro Stato.
 
-Imposte sul reddito e sulla sostanza. Conv. con il Portogallo
-
-0.672.965.41
-
 3. Nonostante le disposizioni precedenti del presente articolo, le rimunerazioni
 dovute per attività dipendente svolta a bordo di navi o di aeromobili in traffico
 internazionale o a bordo di battelli adibiti alla navigazione interna sono imponibili
 nello Stato contraente nel quale si trova la direzione effettiva dell’impresa.
-Art. 16
+Art. 1618
 
 Tantièmes
 
-Le partecipazioni agli utili (tantièmes), i gettoni di presenza e le altre retribuzioni
-analoghe che un residente di uno Stato contraente riceve come membro del consiglio
-di amministrazione o di vigilanza di una società residente dell’altro Stato contraente
-sono imponibili in detto altro Stato. Nondimeno, le rimunerazioni pagate da tale
-società o membro del consiglio d’amministrazione per l’esercizio di un’attività
-permanente sono imponibili conformemente alle disposizioni dell’articolo 15.
+Le partecipazioni agli utili, i gettoni di presenza e le altre retribuzioni analoghe che
+un residente di uno Stato contraente riceve come membro del consiglio d’amministrazione o di vigilanza o di un altro organo analogo di una società residente
+dell’altro Stato contraente sono imponibili in detto altro Stato.
+
+18
+
+12
+
+Nuovo testo giusta l’art. X del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013 ed
+in vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+
+Doppia imposizione nel campo delle imposte
+sul reddito e sulla sostanza. Conv. con il Portogallo
+
 Art. 17
+
+0.672.965.41
 
 Artisti e sportivi
 
-Nonostante le disposizioni degli articoli 14 e 15, i redditi che i professionisti dello
-spettacolo, quali artisti di teatro, del cinema, della radio o della televisione, i musicisti e gli sportivi ritraggono come tali dalle loro prestazioni personali, sono imponibili
-nello Stato contraente dove dette attività sono svolte.
+1. Nonostante le disposizioni degli articoli 14 e 15, i redditi che i professionisti
+dello spettacolo, quali artisti di teatro, del cinema, della radio o della televisione, i
+musicisti e gli sportivi ritraggono come tali dalle loro prestazioni personali, sono
+imponibili nello Stato contraente dove dette attività sono svolte.
+2.19 Quando il reddito proveniente da prestazioni personali esercitate da un artista
+dello spettacolo o da uno sportivo in tale qualità è attribuito ad una persona diversa
+dall’artista o dallo sportivo medesimo, detto reddito è imponibile nello Stato contraente dove tali prestazioni sono fornite, nonostante le disposizioni degli articoli 7, 14
+e 15.
 Art. 18
 
 Pensioni
 
 Salve le disposizioni del paragrafo 1 dell’articolo 19, le pensioni e le altre rimunerazioni analoghe pagate a un residente di uno Stato contraente a titolo di cessato impiego, sono imponibili soltanto in questo Stato.
-Art. 19
+Art. 1920
 
 Funzioni pubbliche
 
-1. Le rimunerazioni, comprese le pensioni, pagate da uno Stato contraente o da una
-suddivisione politica o da un suo ente locale, ovvero da una persona giuridica di
-diritto pubblico di detto Stato, sia direttamente, sia mediante prelevamento da un
-fondo speciale, a una persona fisica sua cittadina a titolo di servizi resi presentemente o precedentemente, sono imponibili soltanto nello Stato contraente da dove provengono dette rimunerazioni.
-2. Le disposizioni degli articoli 15, 16 e 18 s’applicano alle rimunerazioni o pensioni versate a titolo di servizi resi nel quadro di un’attività commerciale o industriale
-esercitata da uno degli stati contraenti o una delle sue suddivisioni politiche o dei
-suoi enti locali.
+1. I salari, gli stipendi e le rimunerazioni analoghe pagate da uno Stato contraente,
+da una sua suddivisione politica o amministrativa o da un suo ente locale a una
+persona fisica, in corrispettivo di servizi resi a tale Stato, suddivisione o ente locale,
+sono imponibili soltanto in detto Stato contraente. Tuttavia, tali salari, stipendi e
+altre rimunerazioni sono imponibili soltanto nell’altro Stato contraente qualora i
+servizi siano resi in detto Stato e la persona fisica sia un residente di detto Stato
+contraente che:
+a)
+
+abbia la cittadinanza di detto Stato; o
+
+b)
+
+non sia divenuta residente di detto Stato al solo scopo di rendervi i servizi.
+
+2. Nonostante le disposizioni del paragrafo 1, le pensioni corrisposte da uno Stato
+contraente, da una sua suddivisione politica o amministrativa o da un suo ente locale, direttamente o mediante prelevamento da fondi da essi costituiti, a una persona
+fisica in corrispettivo di servizi resi a tale Stato, suddivisione o ente locale, sono
+imponibili soltanto in questo Stato contraente. Tuttavia, tali pensioni e altre rimunerazioni analoghe sono imponibili soltanto nell’altro Stato contraente qualora la
+persona fisica sia un residente di questo Stato e ne abbia la cittadinanza.
+3. Le disposizioni degli articoli 15, 16, 17 e 18 si applicano ai salari, agli stipendi e
+alle rimunerazioni analoghe versati a titolo di servizi resi nel quadro di un’attività
+industriale o commerciale esercitata da uno Stato contraente, da una sua suddivisione politica o amministrativa o da un suo ente locale.
+
+19
+20
+
+Introdotto dall’art. XI del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013 ed in
+vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+Nuovo testo giusta l’art. XII del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013
+ed in vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+
+13
+
+0.672.965.41
 Art. 20
+
+Imposte
 
 Studenti
 
@@ -619,12 +778,6 @@ continuare i suoi studi o la sua formazione professionale, riceve per sopperire 
 spese di mantenimento, di studio o di formazione, non sono imponibili in questo
 altro Stato, a condizione che esse provengano da fonti situate fuori di detto altro
 Stato.
-11
-
-0.672.965.41
-
-Imposte
-
 2. Una persona fisica che è o che era residente di uno Stato contraente e che soggiorna nell’altro Stato contraente per continuare studi, ricerche o la propria formazione oppure per acquisire un’esperienza tecnica professionale o commerciale e che
 per un periodo o taluni periodi non superiori ai dodici mesi esercita un’attività
 rimunerata in quest’altro Stato, non soggiace all’imposta in quest’altro Stato per le
@@ -657,9 +810,16 @@ dell’impresa.
 4. Ogni altro elemento della sostanza di un residente di uno Stato contraente è
 imponibile soltanto in questo Stato.
 
+14
+
+Doppia imposizione nel campo delle imposte
+sul reddito e sulla sostanza. Conv. con il Portogallo
+
+0.672.965.41
+
 Capitolo V
 Disposizioni per evitare la doppia imposizione
-Art. 23
+Art. 2321
 
 Metodi
 
@@ -667,20 +827,19 @@ Metodi
 della presente convenzione sono imponibili in Svizzera, il Portogallo deduce
 dall’imposta che riscuote sui redditi di tale residente una somma uguale all’imposta
 sul reddito pagato in Svizzera. Nondimeno, la somma così dedotta non può eccedere
-
-12
-
-Imposte sul reddito e sulla sostanza. Conv. con il Portogallo
-
-0.672.965.41
-
 la frazione dell’imposta portoghese calcolata prima della deduzione, corrispondente
 al reddito imposto in Svizzera.
-2. Se un residente della Svizzera riceve redditi o possiede sostanza che, conformemente alle disposizioni della convenzione sono imponibili nel Portogallo, la Svizzera esenta d’imposta tali redditi o tale sostanza con riserva delle disposizioni del
-paragrafo 3 ma può, per calcolare la somma dell’imposta sul resto del reddito della
+2. Se un residente del Portogallo riceve redditi che, conformemente alle disposizioni
+della presente convenzione, sono esenti dall’imposta in Portogallo, il Portogallo può
+nondimeno tener conto di questi redditi esenti dall’imposta per determinare
+l’imposta afferente al rimanente reddito di questo residente.
+3. Se un residente della Svizzera riceve redditi o possiede sostanza che, conformemente alle disposizioni della convenzione sono imponibili nel Portogallo, la Svizzera esenta d’imposta tali redditi o tale sostanza con riserva delle disposizioni del
+paragrafo 4 ma può, per calcolare la somma dell’imposta sul resto del reddito della
 sostanza di tale residente, applicare la stessa aliquota come se il reddito o la sostanza
-di cui si tratta non fossero stati esentati.
-3. Se un residente della Svizzera riceve redditi che conformemente alle disposizioni
+di cui si tratta non fossero stati esentati. Tuttavia, questa esenzione si applica ai
+profitti di cui al paragrafo 3 dell’articolo 13, unicamente se ne è provata la loro
+effettiva imposizione in Portogallo.
+4. Se un residente della Svizzera riceve redditi che conformemente alle disposizioni
 degli articoli 10, 11 e 12 sono imponibili nel Portogallo, la Svizzera accorda uno
 sgravio a tale residente su sua domanda. Lo sgravio consiste:
 a)
@@ -702,13 +861,22 @@ lordo dei redditi ricevuti dal Portogallo.
 
 La Svizzera stabilisce il genere di sgravio e disciplina la procedura secondo le prescrizioni concernenti l’esecuzione delle convenzioni internazionali concluse dalla
 Confederazione per evitare la doppia imposizione.
+
+21
+
+Aggiornato dall’art. XIII del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013 ed
+in vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+
+15
+
+0.672.965.41
+
+Imposte
+
 4. Una società che è residente in Svizzera e riceve dividendi da una società filiale
 che è residente in Portogallo beneficia, per quanto concerne l’imposta svizzera
 concernente tali dividendi, gli stessi vantaggi di quelli di cui beneficerebbe se la
 società filiale che attribuisce o paga i dividendi fosse un residente di Svizzera.
-5. Per l’applicazione delle disposizioni del paragrafo 3, gli interessi beneficianti di
-una riduzione o d’un esenzione dall’imposta portoghese in applicazione della legislazione interna portoghese intesa a promuovere gli investimenti destinati allo sviluppo dell’economia portoghese sono considerate come aver sopportato l’imposta
-portoghese all’aliquota prevista nel paragrafo 2 dell’articolo 11.
 
 Capitolo VI
 Disposizioni speciali
@@ -717,13 +885,6 @@ Art. 24
 Non discriminazione
 
 1. I cittadini di uno Stato contraente non sono assoggettati nell’altro Stato contraente ad alcuna imposizione od obbligo ad essa inerente, diversi o più onerosi di quelli
-
-13
-
-0.672.965.41
-
-Imposte
-
 cui sono o potranno essere assoggettati i cittadini di detto altro Stato trovantisi nella
 medesima situazione.
 2. Il termine «cittadini» designa per ogni Stato contraente:
@@ -742,10 +903,35 @@ Tale disposizione non può essere interpretata nel senso che faccia obbligo ad u
 Stato contraente di concedere ai residenti dell’altro Stato contraente le deduzioni
 personali, gli abbattimenti e le riduzioni d’imposta che concede ai propri residenti in
 relazione alla loro situazione o al loro carichi di famiglia.
-4. Le imprese di uno Stato contraente, il cui capitale è, in tutto o in parte, direttamente o indirettamente, posseduto o controllato da uno o più residenti dall’altro
-Stato contraente, non sono assoggettate nel primo Stato contraente ad alcuna imposizione od obbligo ad essa inerente, diversi o più onerosi di quelli cui sono o potranno
+4.22 Fatta salva l’applicazione delle disposizioni del paragrafo 1 dell’articolo 9, del
+paragrafo 7 dell’articolo 11 o del paragrafo 6 dell’articolo 12, gli interessi, i diritti di
+licenza ed altre spese pagati da un’impresa di uno Stato contraente a un residente
+dell’altro Stato contraente sono deducibili, ai fini della determinazione degli utili
+imponibili di detta impresa, alle stesse condizioni in cui sarebbero deducibili se
+fossero pagati a un residente del primo Stato. Parimenti, i debiti di un’impresa di uno
+Stato contraente nei confronti di un residente dell’altro Stato contraente sono deducibili, ai fini della determinazione del patrimonio imponibile di detta impresa, nelle
+stesse condizioni in cui sarebbero deducibili se fossero contratti nei confronti di un
+residente del primo Stato.
+5.23 Le imprese di uno Stato contraente, il cui capitale è, in tutto o in parte, direttamente o indirettamente, posseduto o controllato da uno o più residenti dall’altro
+Stato contraente, non sono assoggettate nel primo Stato contraente ad alcuna imposi-
+
+22
+23
+
+16
+
+Introdotto dall’art. XIV del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013 ed in
+vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+Originario par. 4.
+
+Doppia imposizione nel campo delle imposte
+sul reddito e sulla sostanza. Conv. con il Portogallo
+
+0.672.965.41
+
+zione od obbligo ad essa inerente, diversi o più onerosi di quelli cui sono o potranno
 essere assoggettate le altre imprese della stessa natura del primo Stato.
-5. Ai fini del presente articolo il termine «imposizione» designa le imposte di ogni
+6.24 Ai fini del presente articolo il termine «imposizione» designa le imposte di ogni
 genere e denominazione.
 Art. 25
 
@@ -770,14 +956,66 @@ la doppia imposizione nei casi non previsti dalla convenzione.
 4. Le autorità competenti degli Stati contraenti possono comunicare direttamente fra
 di loro al fine di pervenire ad un accordo nel senso dei paragrafi precedenti. Se per
 giungere a detto accordo appare consigliabile uno scambio orale dei rispettivi punti
-14
+di vista, esso può aver luogo in seno ad una commissione composta di rappresentanti
+delle autorità competenti degli Stati contraenti.
+Art. 25bis 25
 
-Imposte sul reddito e sulla sostanza. Conv. con il Portogallo
+Scambio di informazioni
+
+1. Le autorità competenti degli Stati contraenti si scambiano le informazioni verosimilmente rilevanti per l’esecuzione della presente convenzione oppure per l’applicazione o l’esecuzione del diritto interno relativo alle imposte considerate dalla convenzione nella misura in cui l’imposizione prevista non sia contraria alla convenzione. Lo scambio di informazioni non è limitato dall’articolo 1.
+2. Le informazioni ottenute in virtù del paragrafo 1 da uno Stato contraente sono
+tenute segrete allo stesso modo di quelle ottenute in applicazione della legislazione
+di questo Stato e sono accessibili soltanto alle persone o autorità (compresi i tribunali e le autorità amministrative) che si occupano dell’accertamento o della riscos24
+25
+
+Originario par. 5.
+Introdotto dall’art. XV del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013 ed in
+vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).Vedi anche l’art. 18 cpv. 2
+lett. c del Prot. di mod. del 25 giu. 2012 alla fine del presente testo.
+
+17
 
 0.672.965.41
 
-di vista, esso può aver luogo in seno ad una commissione composta di rappresentanti
-delle autorità competenti degli Stati contraenti.
+Imposte
+
+sione delle imposte di cui al paragrafo 1, dell’esecuzione o del perseguimento penale
+oppure della decisione di ricorrere a rimedi giuridici inerenti a queste imposte. Tali
+persone o autorità possono utilizzare le informazioni unicamente per questi fini.
+Possono rivelarle nell’ambito di una procedura giudiziaria pubblica o in una decisione giudiziaria. Nonostante le disposizioni precedenti, uno Stato contraente può
+utilizzare ad altri fini le informazioni ricevute, se tali informazioni possono essere
+impiegate per tali altri fini secondo la legislazione di entrambi gli Stati e se le autorità competenti dello Stato richiesto ne hanno approvato l’impiego.
+3. I paragrafi 1 e 2 non possono essere interpretati nel senso che facciano obbligo a
+uno Stato contraente di:
+a)
+
+eseguire misure amministrative in deroga alla sua legislazione e alla sua
+prassi amministrativa o a quelle dell’altro Stato contraente;
+
+b)
+
+fornire informazioni che non possono essere ottenute in virtù della sua legislazione o nell’ambito della sua prassi amministrativa normale oppure di
+quelle dell’altro Stato contraente;
+
+c)
+
+fornire informazioni che potrebbero rivelare segreti commerciali o d’affari,
+industriali o professionali oppure metodi commerciali o informazioni la cui
+comunicazione sarebbe contraria all’ordine pubblico.
+
+4. Qualora, ai sensi del presente articolo, uno Stato contraente chieda informazioni,
+l’altro Stato contraente usa le possibilità a sua disposizione al fine di ottenere le
+informazioni richieste, anche qualora queste informazioni non gli siano utili a fini
+fiscali propri. L’obbligo di cui al periodo precedente è soggetto alle limitazioni previste nel paragrafo 3; esse non sono tuttavia da interpretare come il rifiuto di comunicare informazioni a uno Stato contraente unicamente poggiandosi sul fatto che
+queste ultime non presentano per lui alcun interesse per la sua legislazione fiscale
+nazionale.
+5. In nessun caso le disposizioni del paragrafo 3 devono essere interpretate nel
+senso che permettono a uno Stato contraente di rifiutare di comunicare informazioni
+unicamente perché queste sono detenute da una banca, un altro istituto finanziario,
+un mandatario o una persona operante come agente o fiduciario oppure perché dette
+informazioni si rifanno ai diritti di proprietà di una persona. Nel caso della Svizzera,
+nonostante le disposizioni del paragrafo 3 o le disposizioni contrarie del diritto
+interno, le autorità fiscali dello Stato richiesto sono autorizzate a divulgare le informazioni menzionate in questo paragrafo.
 Art. 26
 
 Funzionari diplomatici e consolari
@@ -789,6 +1027,13 @@ diritto internazionale o di disposizioni di accordi particolari.
 cagione di privilegi fiscali di cui fruiscono i funzionari diplomatici e consolari, in
 virtù di norme generali del diritto internazionale o di disposizioni di accordi internazionali particolari, il reddito o la sostanza non sono imponibili nello Stato presso il
 quale i funzionari di cui trattasi sono accreditati.
+18
+
+Doppia imposizione nel campo delle imposte
+sul reddito e sulla sostanza. Conv. con il Portogallo
+
+0.672.965.41
+
 3. Ai fini della convenzione, i membri di una rappresentanza diplomatica o consolare di uno Stato contraente accreditata presso l’altro Stato contraente o presso uno
 Stato terzo, e che hanno la cittadinanza dello Stato accreditante, sono considerati
 residenti dello Stato accreditante qualora vi siano assoggettati ai medesimi obblighi,
@@ -798,27 +1043,19 @@ o funzionari, né ai membri di una rappresentanza diplomatica o consolare di uno
 Stato terzo che si trovano bensì sul territorio di uno Stato contraente, ma non sono
 trattati come residenti nell’uno o nell’altro Stato contraente, quanto alle imposte sul
 reddito e sulla sostanza.
-Art. 27
+Art. 2726
 
-Estensione territoriale
+Diritto ai vantaggi della convenzione
 
-1. La presente convenzione può essere estesa integralmente o con le modificazioni
-necessarie a tutto o parte del territorio del Portogallo che è implicitamente escluso
-dal campo d’applicazione della convenzione, territorio che riscuote imposte analoghe a quelle cui s’applica la convenzione. Siffatta estensione prende effetto a contare
-dalla data, con le modificazioni e nelle condizioni, comprese quelle relative alla
-cessazione d’applicazione, stabilite di comune intesa tra gli Stati contraenti mediante
-scambio di note diplomatiche o mediante qualsiasi altra procedura conforme alle
-loro disposizioni costituzionali.
-2. Salvo se gli Stati contraenti convengano altrimenti, quando una convenzione è
-disdetta da uno di essi in virtù dell’articolo 29, l’applicazione cessa secondo le
-condizioni previste in detto articolo per tutta o parte del territorio del Portogallo cui
-essa è stata estesa conformemente al presente articolo.
-
-15
-
-0.672.965.41
-
-Imposte
+1. Per quanto concerne le disposizioni della presente convenzione, resta inteso che il
+diritto interno e le procedure degli Stati contraenti in materia di abuso di diritti sono
+applicabili ai fini della lotta contro tali abusi.
+2. Resta inteso che i vantaggi previsti nella presente convenzione non saranno
+concessi a un residente di uno Stato contraente che non è il beneficiario effettivo dei
+redditi provenienti dall’altro Stato contraente.
+3. Resta inteso che le disposizioni della presente convenzione non si applicano se lo
+scopo principale di una persona che crea o conferisce un bene oppure un diritto per
+cui è stato pagato un reddito, è di approfittare dei vantaggi della convenzione attraverso detta creazione o conferimento.
 
 Capitolo VII
 Disposizioni finali
@@ -832,13 +1069,23 @@ scambiati a Lisbona non appena possibile.
 quello dello scambio degli strumenti di ratificazione e le disposizioni saranno applicate:
 a)
 
+26
+
 Al Portogallo:
 (1) Alle imposte alla fonte sorte dopo il 31 dicembre dell’anno dell’entrata
 in vigore della convenzione;
 (2) Alle altre imposte sui redditi concernenti gli anni civili inizianti dopo il
 31 dicembre dell’anno dell’entrata in vigore della convenzione;
 
+Nuovo testo giusta l’art. XVI del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013
+ed in vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+
+19
+
+0.672.965.41
 b)
+
+Imposte
 
 In Svizzera
 (1) Alle imposte riscosse mediante trattenuta alla fonte su redditi il cui pagamento interviene dopo il 31 dicembre dell’anno dell’entrata in vigore
@@ -857,9 +1104,6 @@ La presente convenzione permane in vigore sinché non è stata disdetta da uno d
 Stati contraenti. Ciascuno Stato contraente può disdirla per via diplomatica con un
 preavviso di almeno sei mesi prima della fine di ciascun anno civile. In tal caso, la
 convenzione cessa d’essere applicabile.
-
-16
-
 a)
 
 Al Portogallo:
@@ -876,10 +1120,6 @@ dopo il 31 dicembre dell’anno della disdetta;
 (2) Alle altre imposte svizzere riscosse per gli anni fiscali iniziati dopo il
 31 dicembre dell’anno della disdetta.
 
-Imposte sul reddito e sulla sostanza. Conv. con il Portogallo
-
-0.672.965.41
-
 In fede di che, i plenipotenziari di entrambi gli Stati hanno firmato la presente convenzione e vi hanno apposto i propri sigilli.
 Fatto a Berna, il 26 settembre 1974 in due esemplari nelle lingue francese e portoghese, entrambi i testi facenti parimente fede.
 
@@ -893,13 +1133,15 @@ P. Graber
 
 E. Bugalho
 
-17
+20
+
+Doppia imposizione nel campo delle imposte
+sul reddito e sulla sostanza. Conv. con il Portogallo
 
 0.672.965.41
 
-Imposte
+Protocollo addizionale27
 
-Protocollo addizionale
 All’atto della firma della convenzione conchiusa in data odierna tra la Svizzera e il
 Portogallo, intesa ad evitare la doppia imposizione nel campo delle imposte sul
 reddito e sulla sostanza, i plenipotenziari sottoscritti hanno convenuto le disposizioni
@@ -915,15 +1157,93 @@ b)
 se fosse introdotta nel Portogallo un’imposta sulla sostanza, la convenzione
 s’applicherà a tale imposta.
 
-2. Resta inteso che le disposizioni del paragrafo 5 dell’articolo 10 non infirmano a
+2. Resta inteso che le disposizioni dell’articolo 6 della convenzione si applicano
+parimenti ai redditi provenienti da beni (personali) mobili legati a beni immobili
+nonché dalla fornitura di servizi di manutenzione o di gestione di beni immobili.
+3. Nonostante le disposizioni dei paragrafi 1 e 2 lettera b dell’articolo 10 della convenzione, i dividendi ritratti da una istituzione di previdenza in qualità di beneficiario effettivo, residente di uno Stato contraente, al quale aderiscono persone fisiche
+al fine di assicurarsi la previdenza per il pensionamento, l’invalidità e i superstiti,
+possono essere imposti nello Stato contraente di cui la società che li paga è residente, in conformità alla legislazione di detto Stato, a condizione che tale cassa
+pensione sia costituita, fiscalmente riconosciuta e controllata conformemente alle
+disposizioni statutarie di detto Stato contraente, ma l’imposta così applicata non può
+eccedere il 5 per cento dell’ammontare lordo dei dividendi.
+4. Le disposizioni dei paragrafi 2 e 3 dell’articolo 10 della convenzione e le disposizioni del paragrafo 3 del protocollo addizionale non modificano l’imposizione della
+società per gli utili con i quali sono pagati i dividendi. Le autorità competenti degli
+Stati contraenti regolano di comune accordo le modalità d’applicazione delle limitazioni conformemente alle disposizioni menzionate nel presente paragrafo.
+5. Resta inteso che le disposizioni del paragrafo 6 dell’articolo 10 non infirmano a
 uno Stato l’imposizione dei dividendi concernenti partecipazioni effettivamente
 attinenti a un’organizzazione stabile esercitata in detto Stato da un residente
 dell’altro Stato.
-3. Resta inteso che le rimunerazioni giusta il paragrafo 1 dell’articolo 19 versate da
-uno Stato contraente o da una delle sue suddivisioni politiche o collettività locali a
-una persona fisica di cittadinanza di entrambi gli Stati contraenti sono imponibili
-soltanto nello Stato dal quale provengono le rimunerazioni.
-4. Resta inteso che se fosse un giorno introdotta l’imposta sulla sostanza nel Portogallo, l’imposta svizzera sulla sostanza, riscossa conformemente alle disposizioni
+6. Per quanto concerne il paragrafo 3 dell’articolo 12 della convenzione, resta inteso
+che i pagamenti relativi ai programmi per computer (software) rientrano nella definizione di «diritti di licenza» se i diritti su programmi per computer non vengono
+trasferiti nella loro totalità oppure, se i pagamenti vengono effettuati per la concessione in uso di un diritto d’autore sul software a scopi commerciali (ad eccezione dei
+pagamenti effettuati a titolo di diritto di distribuzione di copie standard del software,
+27
+
+NuAggiornato dall’art. XVII del Prot. del 25 giu. 2012, approvato dall’AF il 21 giu. 2013
+ed in vigore dal 21 ott. 2013 (RU 2013 3573 3571; FF 2012 8061).
+
+21
+
+0.672.965.41
+
+Imposte
+
+che non include né il diritto di personalizzarli né il diritto di riprodurli), o se fanno
+riferimento a software acquistati per uso industriale o commerciale dall’acquirente,
+ma in questo caso i software non devono essere completamente standard ma adattati
+all’acquirente.
+7. Con riferimento al paragrafo 8 dell’articolo 11 e al paragrafo 7 dell’articolo 12
+della convenzione, resta inteso che il protocollo di modifica non potrà essere applicato prima del 1° luglio 2013.
+8. Resta inteso che il termine «pensioni» di cui agli articoli 18 (Pensioni) e 19
+(Funzioni pubbliche) della convenzione non comprende soltanto pagamenti ricorrenti, ma anche prestazioni forfettarie.
+9. Se dopo la firma del presente protocollo di modifica della convenzione il Portogallo accetta di introdurre una clausola arbitrale in una convenzione di doppia imposizione con uno Stato terzo, le autorità competenti portoghesi e svizzere possono
+consultarsi al fine di discutere l’aggiunta all’articolo 25 (Procedura amichevole)
+della convenzione in maniera analoga alla clausola di risoluzione dei conflitti.
+10. Ad articolo 25bis (Scambio di informazioni) della convenzione:
+a)
+
+Resta inteso che lo Stato richiedente domanda uno scambio di informazioni
+solo dopo aver esaurito le fonti abituali di informazioni previste nella sua
+procedura fiscale interna.
+
+b)
+
+Resta inteso che nella richiesta di assistenza amministrativa ai sensi dell’articolo 25bis della convenzione (Scambio di informazioni) le competenti autorità fiscali dello Stato richiedente forniscono le seguenti informazioni alle
+competenti autorità fiscali dello Stato richiesto:
+(i) l’identità della persona oggetto del controllo o dell’inchiesta;
+(ii) il periodo oggetto della domanda;
+(iii) una descrizione delle informazioni richieste che includa la loro natura e
+la forma in cui lo Stato richiedente desidera riceverle dallo Stato richiesto;
+(iv) lo scopo fiscale per cui le informazioni sono state richieste;
+(v) se sono noti, il nome e l’indirizzo del detentore presunto delle informazioni richieste.
+Il riferimento a informazioni «verosimilmente rilevanti» ha lo scopo di
+garantire uno scambio di informazioni in ambito fiscale il più ampio possibile, senza tuttavia consentire agli Stati contraenti di intraprendere una ricerca
+generalizzata e indiscriminata di informazioni («fishing expedition») o di
+domandare informazioni la cui rilevanza in merito agli affari fiscali di un
+determinato contribuente non è verosimile. Sebbene la lettera b contenga
+importanti requisiti procedurali volti a impedire la «fishing expedition», i
+numeri (i)–(v) devono essere interpretati in modo da non ostacolare uno
+scambio effettivo di informazioni.
+
+c)
+
+22
+
+Resta inoltre inteso che, sulla base dell’articolo 25bis (Scambio di informazioni) della convenzione, gli Stati contraenti non sono tenuti a procedere a
+uno scambio di informazioni spontaneo o automatico.
+
+Doppia imposizione nel campo delle imposte
+sul reddito e sulla sostanza. Conv. con il Portogallo
+
+d)
+
+0.672.965.41
+
+Resta inteso che, prima della trasmissione delle informazioni allo Stato
+richiedente, nel caso di uno scambio di informazioni si applicano nello Stato
+richiesto le norme di procedura amministrativa relative ai diritti del contribuente. Resta inoltre inteso che questa disposizione serve a garantire al contribuente una procedura regolare e non mira a ostacolare o ritardare indebitamente gli scambi effettivi di informazioni.
+
+11. Resta inteso che se fosse un giorno introdotta l’imposta sulla sostanza nel Portogallo, l’imposta svizzera sulla sostanza, riscossa conformemente alle disposizioni
 della convenzione, sarebbe dedotta da tale imposta portoghese sulla sostanza secondo le condizioni previste al paragrafo 1 dell’articolo 23.
 Fatto a Berna il 26 settembre 1974 in due esemplari nelle lingue francese e portoghese, entrambi i testi facendo parimente fede.
 
@@ -937,4 +1257,42 @@ P. Graber
 
 E. Bugalho
 
-18
+23
+
+0.672.965.41
+
+Imposte
+
+Art. XVIII cpv. 2 del Prot. di mod. del 25 giugno 201228
+2. Le disposizioni del presente protocollo di modifica si applicano:
+
+28
+
+24
+
+a)
+
+in Portogallo:
+(i) alle imposte prelevate alla fonte sorte a partire dal 1° gennaio dell’anno
+civile successivo a quello dell’entrata in vigore del presente protocollo
+di modifica,
+(ii) alle rimanenti imposte sui redditi concernenti gli anni civili che iniziano
+il 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore
+del presente protocollo di modifica;
+
+b)
+
+in Svizzera:
+(i) alle imposte prelevate alla fonte sui redditi dovuti a partire dal 1° gennaio dell’anno civile successivo a quello dell’entrata in vigore del presente protocollo di modifica,
+(ii) alle rimanenti imposte, per gli anni fiscali che iniziano il 1° gennaio
+dell’anno civile successivo a quello dell’entrata in vigore del presente
+protocollo di modifica;
+
+c)
+
+con riferimento al nuovo articolo 25bis (Scambio di informazioni) della convenzione, a richieste di informazioni presentate dal giorno dell’entrata in
+vigore, relativamente a informazioni che si riferiscono agli anni fiscali che
+iniziano il 1° gennaio dell’anno successivo all’entrata in vigore del presente
+protocollo di modifica.
+
+RU 2013 3573 3571; FF 2012 8061

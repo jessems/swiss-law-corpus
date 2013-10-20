@@ -4,8 +4,8 @@ sr: "0.672.965.41"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/2457_2457_2457"
 title: "Abkommen vom 26. September 1974 zwischen der Schweiz und Portugal zur Vermeidung der Doppelbesteuerung auf dem Gebiete der Steuern vom Einkommen und vom Vermögen (mit Zusatzprotokoll)"
 lang: "de"
-version: "1975-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2457_2457_2457/19751217/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2457_2457_2457-19751217-de-pdf-a.pdf"
+version: "2013-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/2457_2457_2457/20131021/de/pdf-a/fedlex-data-admin-ch-eli-cc-1975-2457_2457_2457-20131021-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -22,7 +22,7 @@ Von der Bundesversammlung genehmigt am 9. Juni 19752
 Ratifikationsurkunden ausgetauscht am 2. Dezember 1975
 In Kraft getreten am 17. Dezember 1975
 
-(Stand am 17. Dezember 1975)
+(Stand am 21. Oktober 2013)
 
 Der Schweizerische Bundesrat
 und
@@ -43,44 +43,38 @@ Art. 2
 
 Unter das Abkommen fallende Steuern
 
-1. Dieses Abkommen gilt, ohne Rücksicht auf die Art der Erhebung, für Steuern
-vom Einkommen und vom Vermögen, die für Rechnung eines der beiden Vertragsstaaten, seiner politischen Unterabteilungen oder seiner lokalen Körperschaften
-erhoben werden.
+1.3 Dieses Abkommen gilt, ohne Rücksicht auf die Art der Erhebung, für Steuern
+vom Einkommen und vom Vermögen, die für Rechnung eines der beiden Vertragsstaaten, seiner politischen oder administrativen Unterabteilungen oder seiner lokalen
+Körperschaften erhoben werden.
 2. Als Steuern vom Einkommen und vom Vermögen gelten alle Steuern, die vom
 Gesamteinkommen, vom Gesamtvermögen oder von Teilen des Einkommens oder
 des Vermögens erhoben werden, einschliesslich der Steuern vom Gewinn aus der
 Veräusserung beweglichen oder unbeweglichen Vermögens, sowie der Steuern vom
 Vermögenszuwachs.
-
 AS 1975 2457; BBl 1974 II 1066
 1
 Der französische Originaltext findet sich unter der gleichen Nummer in der
 entsprechenden Ausgabe dieser Sammlung.
 2
 AS 1975 2456
+3
+Fassung gemäss Art. I des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
 
 1
 
 0.672.965.41
 
-Steuern
+Doppelbesteuerung
 
 3. Zu den zurzeit bestehenden Steuern, für die das Abkommen gilt, gehören insbesondere
-a) in Portugal:
-(1) Die Grundsteuer (a contribuiçao predial);
-(2) die Landwirtschaftssteuer (o imposto sobre a industria agricola);
-(3) die Gewerbesteuer (a contribuiçao industrial);
-(4) die Kapitalertragssteuer (o imposto de capitais);
-(5) die Erwerbseinkommenssteuer (o imposto profissional);
-(6) die Ergänzungssteuer (o imposto complementar);
-(7) die Steuer für die Verteidigung und Entwicklung der überseeischen Gebiete (o imposto para a defesa e valorizaçao do ultra-mar);
-(8) die Kapitalgewinnsteuer (o imposto de maisvalias);
-(9) die Steuer auf dem Mineralölertrag (o imposto sobre o rendimento do
-petroleo);
-(10) die auf den in den Ziffern 1-9 erwähnten Steuern erhobenen Zuschlagssteuern;
-(11) die übrigen für Rechnung der lokalen Körperschaften erhobenen Steuern, deren Höhe sich nach den in den Ziffern 1–9 erwähnten Steuern
-richtet und die entsprechenden Zuschlagssteuern;
-(im folgenden als «portugiesische Steuer» bezeichnet);
+a)4 in Portugal:
+(i) die Einkommenssteuer der natürlichen Personen («Imposto sobre o
+Rendimento das Pessoas Singulares – IRS»),
+(ii) die Unternehmenssteuer («Imposto sobre o Rendimento das Pessoas
+Colectivas – IRC»), und
+(iii) die Zusatzsteuer auf der Unternehmenssteuer («Derramas»),
+(im Folgenden als «portugiesische Steuer» bezeichnet);»
 b)
 
 in der Schweiz:
@@ -97,12 +91,6 @@ zuständigen Behörden der Vertragsstaaten teilen einander zu Beginn eines jeden
 Jahres die in ihren Steuergesetzen im Verlaufe des vorangegangenen Jahres eingetretenen Änderungen mit.
 5. Das Abkommen gilt nicht für die Steuern von Lotteriegewinnen.
 
-2
-
-Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
-
-0.672.965.41
-
 Abschnitt II
 Definitionen
 Art. 3
@@ -115,14 +103,25 @@ a)
 bedeuten die Ausdrücke «ein Vertragsstaat» und «der andere Vertragsstaat»,
 je nach dem Zusammenhang Portugal oder die Schweiz:
 
-b)
+b)5 umfasst der Ausdruck «Portugal», wenn im geografischen Sinne verwendet,
+das Hoheitsgebiet der Portugiesischen Republik in Übereinstimmung mit
+dem Völkerrecht und dem portugiesischen Recht, einschliesslich der Binnengewässer und des Küstenmeeres sowie aller Gebiete, in denen Portugal
+Hoheitsrechte oder die Gerichtsbarkeit ausübt.
 
-bedeutet der Ausdruck «Portugal» Europäisch-Portugal, umfassend das kontinentale Gebiet und die Inselgruppen der Azoren und Madeiras; er schliesst
-ferner das Territorium ausserhalb der portugiesischen Hoheitsgewässer ein,
-welches nach dem portugiesischen Gesetz über den Festlandsockel und in
-Übereinstimmung mit den internationalen Rechtsnormen als ein Territorium
-bezeichnet ist oder bezeichnet wird, in dem Portugal seine Rechte hinsichtlich des Meeresgrundes und des Meeresuntergrundes sowie der natürlichen
-Reichtümer dieser Zonen ausüben darf.
+4
+5
+
+2
+
+Fassung gemäss Art. I des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+Fassung gemäss Art. II des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete
+der Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
+
+0.672.965.41
 
 c)
 
@@ -159,15 +158,9 @@ oder seinen bevollmächtigten Vertreter.
 2. Bei Anwendung des Abkommens durch einen Vertragsstaat hat, wenn der Zusammenhang nichts anderes erfordert, jeder nicht anders definierte Ausdruck die
 Bedeutung, die ihm nach dem Recht dieses Staates über die Steuern zukommt,
 welche Gegenstand des Abkommens sind.
-
-3
-
-0.672.965.41
 Art. 4
 
-Steuern
-
-Steuerlicher Wohnsitz
+Ansässige Person6
 
 1. Im Sinne dieses Abkommens bedeutet der Ausdruck «eine in einem Vertragsstaat
 ansässige Person» eine Person, die nach dem Recht dieses Staates dort auf Grund
@@ -179,10 +172,21 @@ schweizerischem Recht errichteten oder organisierten Kollektiv- und Kommanditges
 gilt folgendes:
 a)
 
+6
+
 Die Person gilt als in dem Vertragsstaat ansässig, in dem sie über eine ständige Wohnstätte verfügt. Verfügt sie in beiden Vertragsstaaten über eine
 ständige Wohnstätte, so gilt sie als in dem Vertragsstaat ansässig, zu dem sie
 die engeren persönlichen und wirtschaftlichen Beziehungen hat (Mittelpunkt
 der Lebensinteressen).
+
+Fassung gemäss Art. III Abs. 1 des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+
+3
+
+0.672.965.41
+
+Doppelbesteuerung
 
 b)
 
@@ -203,10 +207,7 @@ Frage in gegenseitigem Einvernehmen.
 3. Ist nach Absatz 1 eine andere als eine natürliche Person in beiden Vertragsstaaten
 ansässig, so gilt sie als in dem Vertragsstaat ansässig, in dem sich der Ort ihrer
 tatsächlichen Geschäftsleitung befindet.
-4. Bei natürlichen Personen, die ihren Wohnsitz endgültig von einem in den anderen
-Vertragsstaat verlegt haben, endet die Steuerpflicht, soweit sie an den Wohnsitz
-anknüpft, im erstgenannten Staat mit dem Ablauf des Tages, an dem die Wohnsitzverlegung vollzogen worden ist. Im anderen Staat beginnt die Steuerpflicht, soweit
-sie an den Wohnsitz anknüpft, vom gleichen Zeitpunkt an.
+4. …7
 Art. 5
 
 Betriebsstätte
@@ -215,9 +216,6 @@ Betriebsstätte
 Geschäftseinrichtung, in der die Tätigkeit des Unternehmens ganz oder teilweise
 ausgeübt wird.
 2. Der Ausdruck «Betriebsstätte» umfasst insbesondere:
-
-4
-
 a)
 
 einen Ort der Leitung,
@@ -229,10 +227,6 @@ eine Zweigniederlassung,
 c)
 
 eine Geschäftsstelle,
-
-Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
-
-0.672.965.41
 
 d)
 
@@ -252,6 +246,11 @@ g)
 eine Bauausführung oder Montage, deren Dauer zwölf Monate überschreitet.
 
 3. Als Betriebsstätten gelten nicht:
+
+7
+
+4
+
 a)
 
 Einrichtungen, die ausschliesslich zur Lagerung, Ausstellung oder Auslieferung von Gütern oder Waren des Unternehmens benutzt werden;
@@ -266,6 +265,15 @@ c)
 Bestände von Gütern oder Waren des Unternehmens, die ausschliesslich zu
 dem Zweck unterhalten werden, durch ein anderes Unternehmen bearbeitet
 oder verarbeitet zu werden;
+
+Aufgehoben durch Art. III Abs. 2 des Prot. vom 25. Juni 2012, von der BVers genehmigt
+am 21. Juni 2013 und mit Wirkung seit 21. Okt. 2013 (AS 2013 3573 3571;
+BBl 2012 9181).
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete
+der Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
+
+0.672.965.41
 
 d)
 
@@ -291,12 +299,6 @@ anderen Vertragsstaat ansässig ist oder dort (entweder durch eine Betriebsstät
 in anderer Weise) ihre Tätigkeit ausübt, wird eine der beiden Gesellschaften nicht
 zur Betriebsstätte der anderen.
 
-5
-
-0.672.965.41
-
-Steuern
-
 Abschnitt III
 Besteuerung des Einkommens
 Art. 6
@@ -311,11 +313,15 @@ Zugehör zum unbeweglichen Vermögen, das lebende und tote Inventar land- und
 forstwirtschaftlicher Betriebe, die Rechte, auf die die Vorschriften des Privatrechts
 über Grundstücke Anwendung finden, die Nutzungsrechte an unbeweglichem Vermögen sowie die Rechte auf veränderliche oder feste Vergütungen für die Ausbeutung oder das Recht auf Ausbeutung von Mineralvorkommen, Quellen und anderen
 Bodenschätzen; Schiffe und Luftfahrzeuge gelten nicht als unbewegliches Vermögen.
+
+5
+
+0.672.965.41
+
+Doppelbesteuerung
+
 3. Absatz 1 gilt für Einkünfte aus der unmittelbaren Nutzung, der Vermietung oder
-Verpachtung sowie jeder anderen Art der Nutzung unbeweglichen Vermögens. Er
-gilt auch für Einkünfte aus beweglichem Vermögen, die nach dem Steuerrecht des
-Vertragsstaates, in dem das Vermögen liegt, den Einkünften aus unbeweglichem
-Vermögen gleichgestellt sind.
+Verpachtung sowie jeder anderen Art der Nutzung unbeweglichen Vermögens. …8
 4. Die Absätze 1 und 3 gelten auch für Einkünfte aus unbeweglichem Vermögen
 eines Unternehmens und für Einkünfte aus unbeweglichem Vermögen, das der
 Ausübung eines freien Berufes dient.
@@ -336,13 +342,6 @@ gewesen wäre.
 3. Bei der Ermittlung der Gewinne einer Betriebsstätte werden, wie wenn die Betriebsstätte ein selbständiges Unternehmen wäre, alle billigerweise der Betriebsstätte
 zuzurechnenden Aufwendungen, einschliesslich der Geschäftsführungs- und allgemeinen Verwaltungskosten, zum Abzug zugelassen, gleichgültig, ob sie in dem
 Staat, in dem die Betriebsstätte liegt, oder anderswo entstanden sind.
-
-6
-
-Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
-
-0.672.965.41
-
 4. Soweit es in einem Vertragsstaat üblich ist, die einer Betriebsstätte zuzurechnenden Gewinne durch Aufteilung der Gesamtgewinne des Unternehmens auf seine
 einzelnen Teile zu ermitteln, schliesst Absatz 2 nicht aus, dass dieser Vertragsstaat
 die zu besteuernden Gewinne nach der üblichen Aufteilung ermittelt; die Art der
@@ -353,7 +352,21 @@ wird einer Betriebsstätte kein Gewinn zugerechnet.
 6. Bei Anwendung der vorstehenden Absätze sind die der Betriebsstätte zuzurechnenden Gewinne jedes Jahr auf dieselbe Art zu ermitteln, es sei denn, dass ausreichende Gründe dafür bestehen, anders zu verfahren.
 7. Gehören zu den Gewinnen Einkünfte, die in anderen Artikeln dieses Abkommens
 behandelt werden, so werden die Bestimmungen jener Artikel durch die Bestimmungen dieses Artikels nicht berührt.
+
+8
+
+6
+
+Letzter Satz aufgehoben durch Art. IV des Prot. vom 25. Juni 2012, von der BVers
+genehmigt am 21. Juni 2013 und mit Wirkung seit 21. Okt. 2013 (AS 2013 3573 3571;
+BBl 2012 9181).
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete
+der Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
+
 Art. 8
+
+0.672.965.41
 
 Seeschifffahrt und Luftfahrt
 
@@ -364,7 +377,7 @@ Art. 9
 
 Verbundene Unternehmen
 
-Wenn
+1. Wenn
 a)
 
 ein Unternehmen eines Vertragsstaates unmittelbar oder mittelbar an der Geschäftsleitung, der Kontrolle oder am Kapital eines Unternehmens des anderen Vertragsstaates beteiligt ist, oder
@@ -377,96 +390,167 @@ Kontrolle oder am Kapital eines Unternehmens eines Vertragsstaates und eines Unt
 und in diesen Fällen zwischen den beiden Unternehmen hinsichtlich ihrer kaufmännischen oder finanziellen Beziehungen Bedingungen vereinbart oder auferlegt werden, die von denen abweichen, die unabhängige Unternehmen miteinander vereinbaren würden, so dürfen die Gewinne, die eines der Unternehmen ohne diese
 Bedingungen erzielt hätte, wegen dieser Bedingungen aber nicht erzielt hat, den
 Gewinnen dieses Unternehmens zugerechnet und entsprechend besteuert werden.
-Art. 10
+2.9 Werden in einem Vertragsstaat den Gewinnen eines Unternehmens dieses Staats
+Gewinne zugerechnet und entsprechend besteuert, mit denen ein Unternehmen des
+anderen Vertragsstaats in diesem Staat besteuert worden ist, und handelt es sich bei
+den zugerechneten Gewinnen um solche, die das Unternehmen des erstgenannten
+Staats erzielt hätte, wenn die zwischen den beiden Unternehmen vereinbarten Bedingungen die gleichen gewesen wären, die unabhängige Unternehmen miteinander
+vereinbaren würden, so nimmt der andere Staat, sofern er darin übereinstimmt, dass
+die vom erstgenannten Staat vorgenommene Aufrechnung sowohl vom Grundsatz
+als auch im Ausmass gerechtfertigt ist, eine entsprechende Änderung der dort von
+diesen Gewinnen erhobenen Steuer vor. Bei dieser Änderung sind die übrigen Bestimmungen des Abkommens zu berücksichtigen; soweit erforderlich, werden sich
+die zuständigen Behörden der Vertragsstaaten konsultieren.
+
+9
+
+Eingefügt durch Art. V des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+
+7
+
+0.672.965.41
+Art. 1010
+
+Doppelbesteuerung
 
 Dividenden
 
 1. Dividenden, die eine in einem Vertragsstaat ansässige Gesellschaft an eine in
 dem anderen Vertragsstaat ansässige Person zahlt, können in dem anderen Staat
 besteuert werden.
-7
+2. Diese Dividenden können jedoch auch im Vertragsstaat, in dem die die Dividenden zahlende Gesellschaft ansässig ist, nach dem Recht dieses Staates besteuert
+werden; die Steuer darf aber, wenn die zur Nutzung der Dividenden berechtigte
+Person im anderen Vertragsstaat ansässig ist nicht übersteigen:
+a)
+
+5 Prozent des Bruttobetrags der Dividenden, wenn die nutzungsberechtigte
+Person eine Gesellschaft (jedoch keine Personengesellschaft) ist, die unmittelbar über mindestens 25 Prozent des Kapitals der die Dividenden zahlenden Gesellschaft verfügt;
+
+b)
+
+15 Prozent des Bruttobetrags der Dividenden in allen andern Fällen.
+
+3. Ungeachtet der Bestimmungen von Absatz 2:
+a)
+
+können Dividenden, die eine in einem Vertragsstaat ansässige Gesellschaft
+an eine im anderen Vertragsstaat ansässige Person zahlt, nur im anderen
+Staat besteuert werden, wenn die nutzungsberechtigte Person die Bank von
+Portugal oder die Schweizerische Nationalbank ist;
+
+b)
+
+können Dividenden, die eine in einem Vertragsstaat ansässige Gesellschaft
+an eine im anderen Vertragsstaat ansässige Gesellschaft zahlt, nur im anderen Staat besteuert werden, wenn die Gesellschaft, welche die Dividenden
+erhält, direkt und während mindestens zwei Jahren mindestens 25 Prozent
+des Kapitals an der die Dividenden zahlenden Gesellschaft hält, beide Gesellschaften der Steuer unterstellt sind, ohne von einer Steuer nach Artikel 2
+des Abkommens befreit zu sein, keine dieser Gesellschaften gemäss einem
+mit einem Drittstaat abgeschlossenen Doppelbesteuerungsabkommen in diesem Drittstaat ansässig ist und beide Gesellschaften die Rechtsform einer
+Kapitalgesellschaft aufweisen.
+
+4. Der in diesem Artikel verwendete Ausdruck «Dividenden» bedeutet Einkünfte
+aus Aktien, Genussaktien oder Genussscheinen, Kuxen, Gründeranteilen oder andern Rechten, ausgenommen Forderungen, mit Gewinnbeteiligung sowie aus sonstigen Gesellschaftsanteilen stammende Einkünfte, die nach dem Steuerrecht des
+Staates, in dem die ausschüttende Gesellschaft ansässig ist, den Einkünften aus
+Aktien gleichgestellt sind. Dieser Ausdruck umfasst auch Gewinne, die aufgrund
+eines Gewinnbeteiligungsvertrags («associação em participação») bezahlt werden.
+5. Die Absätze 1, 2 und 3 Buchstabe b sind nicht anwendbar, wenn die in einem
+Vertragsstaat ansässige, zur Nutzung der Dividenden berechtigte Person im andern
+Vertragsstaat, in dem die die Dividenden zahlende Gesellschaft ansässig ist, eine
+gewerbliche Tätigkeit durch eine dort gelegene Betriebsstätte oder eine selbständige
+Arbeit durch eine dort gelegene feste Einrichtung ausübt, und wenn die Beteiligung,
+für die die Dividenden gezahlt werden, tatsächlich zu dieser Betriebstätte oder festen
+10
+
+8
+
+Bereinigt gemäss Art. VI des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete
+der Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
 
 0.672.965.41
 
-Steuern
-
-2. Diese Dividenden können jedoch in dem Vertragsstaat, in dem die die Dividenden zahlende Gesellschaft ansässig ist, nach dem Recht dieses Staates besteuert
-werden; die Steuer darf aber nicht übersteigen:
-a)
-
-10 vom Hundert des Bruttobetrages der Dividenden, wenn der Empfänger
-eine Gesellschaft ist, die unmittelbar über mindestens 25 vom Hundert des
-Kapitals der die Dividenden zahlenden Gesellschaft verfügt;
-
-b)
-
-15 vom Hundert des Bruttobetrages der Dividenden in allen anderen Fällen.
-
-Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie diese Begrenzungsbestimmung durchzuführen ist.
-Dieser Absatz berührt nicht die Besteuerung der Gesellschaft in bezug auf die Gewinne, aus denen die Dividenden gezahlt werden.
-3. Der in diesem Artikel verwendete Ausdruck «Dividenden» bedeutet Einkünfte
-aus Aktien, Genussaktien oder Genussscheinen, Kuxen, Gründeranteilen oder anderen Rechten – ausgenommen Forderungen – mit Gewinnbeteiligung sowie aus
-sonstigen Gesellschaftsanteilen stammende Einkünfte, die nach dem Steuerrecht des
-Staates, in dem die ausschüttende Gesellschaft ansässig ist, den Einkünften aus
-Aktien gleichgestellt sind.
-Auf seiten Portugals umfasst dieser Ausdruck auch Gewinne, die aufgrund eines
-Gewinnbeteiligungsvertrages (conta ein participaçao) bezahlt werden, sowie Gewinne aus:
-a)
-
-der Umwandlung von Reserven in Kapital einer Gesellschaft, deren Sitz
-oder tatsächliche Geschäftsleitung sich in Portugal befindet;
-
-b)
-
-der Ausgabe von Aktien einer Gesellschaft, deren Sitz oder tatsächliche Geschäftsleitung sich in Portugal befindet, wenn die Empfänger ein Vorzugs-Bezugsrecht haben.
-
-4. Die Absätze 1 und 2 sind nicht anzuwenden, wenn der in einem Vertragsstaat
-ansässige Empfänger der Dividenden in dem anderen Vertragsstaat, in dem die die
-Dividenden zahlende Gesellschaft ansässig ist, eine Betriebsstätte hat und die Beteiligung, für die die Dividenden gezahlt werden, tatsächlich zu dieser Betriebsstätte
-gehört.
-5. Bezieht eine in einem Vertragsstaat ansässige Gesellschaft Gewinne oder Einkünfte aus dem anderen Vertragsstaat, so darf dieser andere Staat weder die Dividenden besteuern, die die Gesellschaft an nicht in diesem anderen Staat ansässige
-Personen zahlt, noch Gewinne der Gesellschaft einer Steuer für nicht ausgeschüttete
-Gewinne unterwerfen, selbst wenn die gezahlten Dividenden oder die nicht ausgeschütteten Gewinne ganz oder teilweise aus in dem anderen Staat erzielten Gewinnen oder Einkünften bestehen.
-Art. 11
+Einrichtung gehört. In einem solchen Fall ist, je nachdem, Artikel 7 oder Artikel 14
+anwendbar.
+6. Bezieht eine in einem Vertragsstaat ansässige Gesellschaft Gewinne oder Einkünfte aus dem anderen Vertragsstaat, so darf dieser andere Staat weder die von der
+Gesellschaft gezahlten Dividenden besteuern, es sei denn, dass diese Dividenden an
+eine im andern Staat ansässige Person gezahlt werden oder dass die Beteiligung, für
+die die Dividenden gezahlt werden, tatsächlich zu einer im anderen Staat gelegenen
+Betriebsstätte oder festen Einrichtung gehört, noch Gewinne der Gesellschaft einer
+Steuer für nicht ausgeschüttete Gewinne unterwerfen, selbst wenn die gezahlten
+Dividenden oder die nicht ausgeschütteten Gewinne ganz oder teilweise aus im
+anderen Staat erzielten Gewinnen oder Einkünften bestehen.
+Art. 1111
 
 Zinsen
 
 1. Zinsen, die aus einem Vertragsstaat stammen und an eine in dem anderen Vertragsstaat ansässige Person gezahlt werden, können in dem anderen Staat besteuert
 werden.
+2. Diese Zinsen können jedoch auch in dem Vertragsstaat, aus dem sie stammen,
+nach dem Recht dieses Staats besteuert werden; ist aber die zur Nutzung der Zinsen
+berechtigte Person im anderen Vertragsstaat ansässig, so darf die Steuer 10 Prozent
+des Bruttobetrags der Zinsen nicht übersteigen. Die zuständigen Behörden der
+Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie diese Begrenzungsbestimmung durchzuführen ist.
+3. Ungeachtet der Bestimmungen von Absatz 2 können Zinsen, die aus einem
+Vertragsstaat stammen und an eine im anderen Vertragsstaat ansässige nutzungsberechtigte Person gezahlt werden, nur im andern Staat besteuert werden:
+a)
 
-8
+wenn die Zinszahlung durch diesen anderen Staat, eine seiner politischen
+oder administrativen Unterabteilungen, eine seiner. lokalen Körperschaften
+oder die Zentralbank dieses anderen Staates gezahlt werden; oder
 
-Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
+b)
+
+wenn die nutzungsberechtigte Person dieser Zinszahlung dieser andere Staat,
+eine seiner politischen oder administrativen Unterabteilungen, eine seiner
+lokalen Körperschaften oder die Zentralbank dieses anderen Staates ist.
+
+4. Der in diesem Artikel verwendete Ausdruck «Zinsen» bedeutet Einkünfte aus
+Forderungen jeder Art, auch wenn die Forderungen durch Pfandrechte an Grundstücken gesichert oder mit einer Beteiligung am Gewinn des Schuldners ausgestattet
+sind, und insbesondere Einkünfte aus öffentlichen Anleihen und aus Obligationen,
+einschliesslich der damit verbundenen Aufgelder und der Gewinne aus Losanleihen
+sowie alle anderen Erträge, die nach dem Steuerrecht des Staates, aus dem sie stammen, den Einkünften aus Darlehen gleichgestellt sind.
+5. Die Absätze 1, 2 und 8 sind nicht anwendbar, wenn die in einem Vertragsstaat
+ansässige, zur Nutzung der Zinsen berechtigte Person im andern Vertragsstaat, aus
+11
+
+Bereinigt gemäss Art. VII des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+
+9
 
 0.672.965.41
 
-2. Diese Zinsen können jedoch in dem Vertragsstaat, aus dem sie stammen, nach
-dem Recht dieses Staates besteuert werden; die Steuer darf aber 10 vom Hundert des
-Bruttobetrages der Zinsen nicht übersteigen. Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie diese Begrenzungsbestimmung durchzuführen ist.
-3. Der in diesem Artikel verwendete Ausdruck «Zinsen» bedeutet Einkünfte aus
-öffentlichen Anleihen, aus Obligationen, auch wenn sie durch Pfandrechte an
-Grundstücken gesichert oder mit einer Gewinnbeteiligung ausgestattet sind, und aus
-Forderungen jeder Art sowie alle anderen Einkünfte, die nach dem Steuerrecht des
-Staates, aus dem sie stammen, den Einkünften aus Darlehen gleichgestellt sind. Auf
-seiten Portugals umfasst dieser Ausdruck auch Zahlungen, die an ein Unternehmen
-als Entschädigung für die Aufgabe oder Einschränkung seiner Tätigkeit geleistet
-werden.
-4. Die Absätze 1 und 2 sind nicht anzuwenden, wenn der in einem Vertragsstaat
-ansässige Empfänger der Zinsen in dem andern Vertragsstaat, aus dem die Zinsen
-stammen, eine Betriebsstätte hat und die Forderung für die die Zinsen gezahlt werden, tatsächlich zu dieser Betriebsstätte gehört.
-5. Zinsen gelten dann als aus einem Vertragsstaat stammend, wenn der Schuldner
-dieser Staat selbst, eine seiner politischen Unterabteilungen, eine seiner lokalen
-Körperschaften oder eine in diesem Staat ansässige Person ist. Hat aber der Schuldner der Zinsen, ohne Rücksicht darauf, ob er in einem Vertragsstaat ansässig ist oder
-nicht, in einem Vertragsstaat eine Betriebsstätte und ist die Schuld, für die die Zinsen gezahlt werden, für Zwecke der Betriebsstätte eingegangen worden und trägt die
-Betriebsstätte die Zinsen, so gelten die Zinsen als aus dem Vertragsstaat stammend,
-in dem die Betriebsstätte liegt.
-6. Bestehen zwischen Schuldner und Gläubiger oder zwischen jedem von ihnen und
+Doppelbesteuerung
+
+dem die Zinsen stammen, eine gewerbliche Tätigkeit durch eine dort gelegene
+Betriebsstätte oder eine selbständige Arbeit durch eine dort gelegene feste Einrichtung ausübt und wenn die Forderung, für die die Zinsen gezahlt werden, tatsächlich
+zu dieser Betriebstätte oder festen Einrichtung gehört. In einem solchen Fall ist, je
+nachdem, Artikel 7 oder Artikel 14 anwendbar.
+6. Zinsen gelten dann als aus einem Vertragsstaat stammend, wenn der Schuldner
+dieser Staat selbst, eine seiner politischen oder administrativen Unterabteilungen12,
+eine seiner lokalen Körperschaften oder eine in diesem Staat ansässige Person ist.
+Hat aber der Schuldner der Zinsen, ohne Rücksicht darauf, ob er in einem Vertragsstaat ansässig ist oder nicht, in einem Vertragsstaat eine Betriebsstätte und ist die
+Schuld, für die die Zinsen gezahlt werden, für Zwecke der Betriebsstätte eingegangen worden und trägt die Betriebsstätte die Zinsen, so gelten die Zinsen als aus dem
+Vertragsstaat stammend, in dem die Betriebsstätte liegt.
+7. Bestehen zwischen Schuldner und Gläubiger oder zwischen jedem von ihnen und
 einem Dritten besondere Beziehungen und übersteigen deshalb die gezahlten Zinsen,
 gemessen an der zugrundeliegenden Forderung, den Betrag, den Schuldner und
 Gläubiger ohne diese Beziehungen vereinbart hätten, so wird dieser Artikel nur auf
 diesen letzten Betrag angewendet. In diesem Fall kann der übersteigende Betrag
 nach dem Recht jedes Vertragsstaates und unter Berücksichtigung der anderen
 Bestimmungen dieses Abkommens besteuert werden.
+8. Ungeachtet der Absätze 1 und 2 können Zinsen, die aus einem Vertragsstaat
+stammen und unter verbundenen Gesellschaften gezahlt werden, im Quellenstaat
+nicht besteuert werden, wenn diese Gesellschaften mindestens zwei Jahre lang durch
+eine direkte Beteiligung von mindestens 25 Prozent miteinander verbunden sind
+oder sich beide im Besitz einer dritten Gesellschaft befinden, die mindestens zwei
+Jahre lang eine direkte Beteiligung von mindestens 25 Prozent am Gesellschaftskapital der ersten und der zweiten Gesellschaft hält, und die eine Gesellschaft in einem
+Vertragsstaat steuerlich ansässig ist und die andere Gesellschaft im anderen Vertragsstaat steuerlich ansässig ist, und nach den Doppelbesteuerungsabkommen mit
+Drittstaaten keine der Gesellschaften in diesem Drittstaat steuerlich ansässig ist, und
+alle Gesellschaften der Körperschaftssteuer unterliegen ohne, insbesondere für
+Zinszahlungen, befreit zu sein und jede die Form einer Kapitalgesellschaft aufweist.
 Art. 12
 
 Lizenzgebühren
@@ -477,32 +561,65 @@ besteuert werden.
 Hundert des Bruttobetrages der Lizenzgebühren nicht übersteigen. Die zuständigen
 Behörden der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie diese
 Begrenzungsbestimmung durchzuführen ist.
+12
 
-9
+10
+
+Ausdruck gemäss Art. VII des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete
+der Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
 
 0.672.965.41
 
-Steuern
-
-3. Der in diesem Artikel verwendete Ausdruck «Lizenzgebühren» bedeutet Vergütungen jeder Art, die für die Benutzung oder für das Recht auf Benutzung von Urheberrechten an literarischen, künstlerischen oder wissenschaftlichen Werken, einschliesslich kinematographischer Filme sowie’ Filme und Aufzeichnungen für Radio
-und Fernsehsendungen, von Patenten, Marken, Mustern oder Modellen, Plänen,
-geheimen Formeln oder Verfahren oder für die Benutzung oder das Recht auf Benutzung gewerblicher, kaufmännischer oder wissenschaftlicher Ausrüstungen oder
-für die Mitteilung gewerblicher, kaufmännischer oder wissenschaftlicher Erfahrungen gezahlt werden.
-4. Die Absätze 1 und 2 sind nicht anzuwenden, wenn der in einem Vertragsstaat
-ansässige Empfänger der Lizenzgebühren in dem anderen Vertragsstaat, aus dem die
-Lizenzgebühren stammen, eine Betriebsstätte hat und die Rechte oder Vermögenswerte, für die die Lizenzgebühren gezahlt werden, tatsächlich zu dieser Betriebsstätte gehören.
+3.13 Der in diesem Artikel verwendete Ausdruck «Lizenzgebühren» bedeutet Vergütungen jeder Art, die für die Benutzung oder für das Recht auf Benutzung von
+Urheberrechten an literarischen, künstlerischen oder wissenschaftlichen Werken,
+einschliesslich kinematografischer Filme und Filme oder Aufzeichnungen für Radiound Fernsehsendungen, von Patenten, Marken, Mustern oder Modellen, Plänen,
+geheimen Formeln oder Verfahren oder für die Mitteilung gewerblicher, kaufmännischer oder wissenschaftlicher Erfahrungen gezahlt werden.
+4.14 Die Absätze 1, 2 und 7 sind nicht anwendbar, wenn die in einem Vertragsstaat
+ansässige, zur Nutzung der Lizenzgebühren berechtigte Person im anderen Vertragsstaat, aus dem die Lizenzgebühren stammen, eine gewerbliche Tätigkeit durch eine
+dort gelegene Betriebsstätte oder eine selbständige Arbeit durch eine dort gelegene
+feste Einrichtung ausübt und die Rechte oder Vermögenswerte, für die die Lizenzgebühren gezahlt werden, tatsächlich zu dieser Betriebsstätte oder festen Einrichtung
+gehören. In einem solchen Fall ist, je nachdem, Artikel 7 oder Artikel 14 anwendbar.
 5. Lizenzgebühren gelten dann als aus einem Vertragsstaat stammend, wenn der
-Schuldner dieser Staat selbst, eine seiner politischen Unterabteilungen, eine seiner
-lokalen Körperschaften oder eine in diesem Staat ansässige Person ist. Hat aber der
-Schuldner der Lizenzgebühren, ohne Rücksicht darauf, ob er in einem Vertragsstaat
-ansässig ist oder nicht, in einem Vertragsstaat eine Betriebsstätte und hängt die
-Leistung, für die die Lizenzgebühren gezahlt werden, mit der Betriebsstätte zusammen und trägt die Betriebsstätte die Lizenzgebühren, so gelten die Lizenzgebühren
-als aus dem Vertragsstaat stammend, in dem die Betriebsstätte liegt.
+Schuldner dieser Staat selbst, eine seiner politischen oder administrativen Unterabteilungen15, eine seiner lokalen Körperschaften oder eine in diesem Staat ansässige
+Person ist. Hat aber der Schuldner der Lizenzgebühren, ohne Rücksicht darauf, ob er
+in einem Vertragsstaat ansässig ist oder nicht, in einem Vertragsstaat eine Betriebsstätte und hängt die Leistung, für die die Lizenzgebühren gezahlt werden, mit der
+Betriebsstätte zusammen und trägt die Betriebsstätte die Lizenzgebühren, so gelten
+die Lizenzgebühren als aus dem Vertragsstaat stammend, in dem die Betriebsstätte
+liegt.
 6. Bestehen zwischen Schuldner und Gläubiger oder zwischen jedem von ihnen und
 einem Dritten besondere Beziehungen und übersteigen deshalb die gezahlten Lizenzgebühren, gemessen an der zugrundeliegenden Leistung, den Betrag, den
 Schuldner und Gläubiger ohne diese Beziehungen vereinbart hätten, so wird dieser
 Artikel nur auf diesen letzten Betrag angewendet. In diesem Fall kann der übersteigende Betrag nach dem Recht jedes Vertragsstaates und unter Berücksichtigung der
 anderen Bestimmungen dieses Abkommens besteuert werden.
+7.16 Ungeachtet der Absätze 1 und 2 können Lizenzgebühren, die aus einem Vertragsstaat stammen und unter verbundenen Gesellschaften gezahlt werden, im Quellenstaat nicht besteuert werden, wenn diese Gesellschaften mindestens zwei Jahre
+lang durch eine direkte Beteiligung von mindestens 25 Prozent miteinander verbunden sind oder sich beide im Besitz einer dritten Gesellschaft befinden, die mindestens zwei Jahre lang eine direkte Beteiligung von mindestens 25 Prozent am Gesellschaftskapital der ersten und der zweiten Gesellschaft hält, und die eine Gesellschaft
+13
+14
+15
+16
+
+Fassung gemäss Art. VIII Abs. 1 des Prot. vom 25. Juni 2012, von der BVers genehmigt
+am 21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+Fassung gemäss Art. VIII Abs. 1 des Prot. vom 25. Juni 2012, von der BVers genehmigt
+am 21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+Ausdruck gemäss Art. VIII Abs. 2 des Prot. vom 25. Juni 2012, von der BVers genehmigt
+am 21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+Eingefügt durch Art. VIII Abs. 3 des Prot. vom 25. Juni 2012, von der BVers genehmigt
+am 21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+
+11
+
+0.672.965.41
+
+Doppelbesteuerung
+
+in einem Vertragsstaat steuerlich ansässig ist und die andere Gesellschaft im anderen
+Vertragsstaat steuerlich ansässig ist, und nach den Doppelbesteuerungsabkommen
+mit Drittstaaten keine der Gesellschaften in diesem Drittstaat ansässig ist, und alle
+Gesellschaften der Körperschaftssteuer unterliegen ohne, insbesondere für Lizenzgebühren, befreit zu sein und jede die Form einer Kapitalgesellschaft aufweist.
 Art. 13
 
 Gewinne aus der Veräusserung von Vermögen
@@ -520,14 +637,11 @@ Unternehmen) oder einer solchen festen Einrichtung erzielt werden, können in de
 anderen Staat besteuert werden. Jedoch können Gewinne aus der Veräusserung des
 in Artikel 22 Absatz 3 genannten beweglichen Vermögens nur in dem Vertragsstaat
 besteuert werden, in dem dieses bewegliche Vermögen nach dem angeführten Artikel besteuert werden kann.
-10
-
-Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
-
-0.672.965.41
-
-3. Gewinne aus der Veräusserung des in den Absätzen 1 und 2 nicht genannten
-Vermögens können nur in dem Vertragsstaat besteuert werden, in dem der Veräusserer ansässig ist.
+3.17 Gewinne, die eine in einem Vertragsstaat ansässige Person aus der Veräusserung von Aktien erzielt, deren Wert direkt oder indirekt zu mehr als 50 Prozent aus
+im anderen Vertragsstaat gelegenem unbeweglichem Vermögen stammt, können in
+anderen Staat besteuert werden.
+4.18 Gewinne aus der Veräusserung des in den Absätzen 1–3 nicht genannten Vermögens können nur in dem Vertragsstaat besteuert werden, in dem die veräussernde
+Person ansässig ist.
 Art. 14
 
 Selbständige Arbeit
@@ -538,6 +652,22 @@ diesem Staat besteuert werden, es sei denn, dass die Person für die Ausübung i
 Tätigkeit in dem anderen Vertragsstaat regelmässig über eine feste Einrichtung
 verfügt. Verfügt sie über eine solche feste Einrichtung, so können die Einkünfte in
 dem anderen Staat besteuert werden, jedoch nur insoweit, als sie dieser festen Einrichtung zugerechnet werden können.
+
+17
+18
+
+12
+
+Fassung gemäss Art. IX des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+Eingefügt durch Art. IX des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete
+der Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
+
+0.672.965.41
+
 2. Der Ausdruck «freier Beruf» umfasst insbesondere die selbständig ausgeübte
 wissenschaftliche, literarische, künstlerische, erzieherische oder unterrichtende
 Tätigkeit sowie die selbständige Tätigkeit der Ärzte, Rechtsanwälte, Ingenieure,
@@ -571,48 +701,84 @@ getragen werden, die der Arbeitgeber in dem anderen Staat hat.
 3. Ungeachtet der vorstehenden Bestimmungen dieses Artikels können Vergütungen
 für unselbständige Arbeit, die an Bord eines Seeschiffes oder Luftfahrzeuges ausgeübt wird, das ein Unternehmen eines Vertragsstaates im internationalen Verkehr
 betreibt, in diesem Staat besteuert werden.
-Art. 16
+Art. 1619
 
 Aufsichtsrats- und Verwaltungsratsvergütungen
 
 Aufsichtsrats- oder Verwaltungsratsvergütungen und ähnliche Zahlungen, die eine in
-einem Vertragsstaat ansässige Person in ihrer Eigenschaft als Mitglied des Aufsichts- oder Verwaltungsrates einer Gesellschaft bezieht, die in dem anderen Vertragsstaat ansässig ist, können in dem anderen Staat besteuert werden. Jedoch können die von dieser Gesellschaft an ein Verwaltungsratsmitglied für die Ausübung
-11
-
-0.672.965.41
-
-Steuern
-
-einer ständigen Tätigkeit gezahlten Entschädigungen nach Artikel 15 besteuert
-werden.
+einem Vertragsstaat ansässige Person in ihrer Eigenschaft als Mitglied des Aufsichts- oder Verwaltungsrats oder eines ähnlichen Organs einer im anderen Vertragsstaat ansässigen Gesellschaft bezieht, können im anderen Staat besteuert werden.
 Art. 17
 
 Künstler und Sportler
 
-Ungeachtet der Artikel 14 und 15 können Einkünfte, die berufsmässige Künstler,
+1. Ungeachtet der Artikel 14 und 15 können Einkünfte, die berufsmässige Künstler,
 wie Bühnen-, Film-, Rundfunk- oder Fernsehkünstler und Musiker, sowie Sportler
 aus ihrer in dieser Eigenschaft persönlich ausgeübten Tätigkeit beziehen, in dem
 Vertragsstaat besteuert werden, in dem sie diese Tätigkeit ausüben.
+
+19
+
+Fassung gemäss Art. X des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+
+13
+
+0.672.965.41
+
+Doppelbesteuerung
+
+2.20 Fliessen Einkünfte aus einer von einem Künstler oder Sportler in dieser Eigenschaft persönlich ausgeübten Tätigkeit nicht dem Künstler oder Sportler selbst,
+sondern einer anderen Person zu, so können diese Einkünfte ungeachtet der Artikel 7, 14 und 15 im Vertragsstaat besteuert werden, in dem der Künstler oder Sportler seine Tätigkeit ausübt.
 Art. 18
 
 Ruhegehälter
 
 Vorbehältlich des Artikels 19 Absatz 1 können Ruhegehälter und ähnliche Vergütungen, die einer in einem Vertragsstaat ansässigen Person für frühere unselbständige Arbeit gezahlt werden, nur in diesem Staat besteuert werden.
-Art. 19
+Art. 1921
 
 Öffentliche Funktionen
 
-1. Vergütungen, einschliesslich der Ruhegehälter, die von einem Vertragsstaat,
-einer seiner politischen Unterabteilungen oder einer seiner lokalen Körperschaften
-unmittelbar oder aus einem Sondervermögen, das von diesem Staat, der politischen
-Unterabteilung oder der lokalen Körperschaft errichtet wurde oder zu dem sie Beiträge leisten, an eine natürliche Person, welche die Staatsangehörigkeit dieses Staates besitzt, für die diesem Staat, einer seiner politischen Unterabteilungen oder einer
-seiner lokalen Körperschaften in Ausübung öffentlicher Funktionen erbrachten
-Dienste gezahlt werden, können nur in diesem Staat besteuert werden.
-2. Auf Vergütungen oder Ruhegehälter für Dienstleistungen, die im Zusammenhang
-mit einer kaufmännischen oder gewerblichen Tätigkeit eines der Vertragsstaaten
-oder einer seiner politischen Unterabteilungen oder lokalen Körperschaften erbracht
-werden, finden die Artikel 15, 16 und 18 Anwendung.
+1. Gehälter, Löhne und ähnliche Vergütungen, die von einem Vertragsstaat oder
+einer seiner politischen oder administrativen Unterabteilungen oder lokalen Körperschaften an eine natürliche Person für die diesem Staat, der Unterabteilung oder
+Körperschaft geleisteten Dienste gezahlt werden, können nur in diesem Staat besteuert werden. Die Gehälter, Löhne und ähnlichen Vergütungen können jedoch nur im
+anderen Vertragsstaat besteuert werden, wenn die Dienste in diesem Staat geleistet
+werden und die natürliche Person in diesem Staat ansässig ist und:
+a)
+
+Staatsangehörige dieses Staates ist; oder
+
+b)
+
+nicht ausschliesslich in diesem Staat ansässig geworden ist, um die Dienste
+zu leisten.
+
+2. Ungeachtet von Absatz 1 können Ruhegehälter und andere ähnliche Vergütungen, die von einem Vertragsstaat, einer seiner politischen oder administrativen
+Unterabteilungen oder einer seiner lokalen Körperschaften entweder direkt oder aus
+einem von ihnen errichteten Sondervermögen an eine natürliche Person für Dienste
+gezahlt werden, die sie diesem Staat, der Unterabteilung oder der Körperschaft
+geleistet hat, können nur in diesem Staat besteuert werden. Diese Ruhegehälter und
+anderen, ähnlichen Vergütungen können jedoch nur im anderen Vertragsstaat besteuert werden, wenn die natürliche Person in diesem Staat ansässig ist und Staatsangehörige dieses Staates ist.
+3. Auf Gehälter, Bezüge, Ruhegehälter und ähnliche Vergütungen für Dienste, die
+im Zusammenhang mit einer gewerblichen Tätigkeit eines Vertragsstaats, einer
+seiner politischen oder administrativen Unterabteilungen oder einer seiner lokalen
+Körperschaften geleistet werden, ist Artikel 15, 16, 17 oder 18 anwendbar.
+
+20
+21
+
+14
+
+Eingefügt durch Art. XI des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+Fassung gemäss Art. XII des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete
+der Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
+
 Art. 20
+
+0.672.965.41
 
 Studenten
 
@@ -629,13 +795,6 @@ anderen Staat für Vergütungen für diese unselbständige Arbeit nicht zur Steu
 herangezogen, sofern diese Arbeit in direktem Zusammenhang mit ihrem Studium,
 ihrer Forschung, ihrer Ausbildung oder ihrem Erwerb von technischen, beruflichen
 oder geschäftlichen Erfahrungen steht und die Vergütungen aus dieser Arbeit 12 000
-
-12
-
-Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
-
-0.672.965.41
-
 Schweizerfranken oder den zum offiziellen Kurs umgerechneten Gegenwert in
 portugiesischer Währung nicht übersteigen.
 Art. 21
@@ -662,9 +821,15 @@ dieser Schiffe und Luftfahrzeuge dient, können nur in diesem Staat besteuert we
 4. Alle anderen Vermögensteile einer in einem Vertragsstaat ansässigen Person
 können nur in diesem Staat besteuert werden.
 
+15
+
+0.672.965.41
+
+Doppelbesteuerung
+
 Abschnitt V
 Methoden zur Vermeidung der Doppelbesteuerung
-Art. 23
+Art. 2322
 
 Methoden
 
@@ -674,22 +839,26 @@ die vom Einkommen dieser Person zu erhebende Steuer den Betrag an, der der in de
 Schweiz gezahlten Steuer vom Einkommen entspricht. Der anzurechnende Betrag
 darf jedoch den Teil der vor der Anrechnung ermittelten portugiesischen Steuer
 nicht übersteigen, der auf die Einkünfte, die in der Schweiz besteuert werden, entfällt.
-2. Bezieht eine in der Schweiz ansässige Person Einkünfte oder hat sie Vermögen
+2. Einkünfte einer in Portugal ansässigen Person, die nach den Bestimmungen des
+Abkommens von der Besteuerung in Portugal auszunehmen sind, können gleichwohl
+in Portugal bei der Festsetzung der Steuer für das übrige Einkommen der Person
+einbezogen werden.
+3. Bezieht eine in der Schweiz ansässige Person Einkünfte oder hat sie Vermögen
 und können diese Einkünfte oder dieses Vermögen nach diesem Abkommen in
-Portugal besteuert werden, so nimmt die Schweiz, vorbehältlich des Absatzes 3,
+Portugal besteuert werden, so nimmt die Schweiz, vorbehältlich des Absatzes 4,
 diese Einkünfte oder dieses Vermögen von der Besteuerung aus; die Schweiz kann
 aber bei der Festsetzung der Steuer für das übrige Einkommen oder das übrige
-13
-
-0.672.965.41
-
-Steuern
-
 Vermögen dieser ansässigen Person den Steuersatz anwenden, der anzuwenden
 wäre, wenn die betreffenden Einkünfte oder das betreffende Vermögen nicht von der
 Besteuerung ausgenommen wären.
-3. Bezieht eine in der Schweiz ansässige Person Einkünfte, die nach den Artikeln 10, 11 und 12 in Portugal besteuert werden können, so gewährt die Schweiz
+Gewinne nach Artikel 13 Absatz 3 werden indessen nur von der Besteuerung ausgenommen, wenn ihre tatsächliche Besteuerung in Portugal nachgewiesen wird.
+4. Bezieht eine in der Schweiz ansässige Person Einkünfte, die nach den Artikeln 10, 11 und 12 in Portugal besteuert werden können, so gewährt die Schweiz
 dieser ansässigen Person auf Antrag eine Entlastung. Die Entlastung besteht:
+
+22
+
+16
+
 a)
 
 in der Anrechnung der nach den Artikeln 10, 11 und 12 in Portugal erhobenen Steuer auf die vom Einkommen dieser ansässigen Person geschuldete
@@ -708,15 +877,20 @@ c)
 in einer teilweisen Befreiung der betreffenden Einkünfte von der schweizerischen Steuer, mindestens aber im Abzug der in Portugal erhobenen Steuer
 vom Bruttobetrag der aus Portugal bezogenen Einkünfte.
 
+Bereinigt gemäss Art. XIII des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete
+der Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
+
+0.672.965.41
+
 Die Schweiz wird gemäss den Vorschriften über die Durchführung von zwischenstaatlichen Abkommen des Bundes zur Vermeidung der Doppelbesteuerung die Art
 der Entlastung bestimmen und das Verfahren ordnen.
-4. Eine in der Schweiz ansässige Gesellschaft, die Dividenden von einer in Portugal
+Gewinne nach Artikel 13 Absatz 3 werden indessen nur von der Besteuerung ausgenommen, wenn ihre tatsächliche Besteuerung in Portugal nachgewiesen wird.
+5. Eine in der Schweiz ansässige Gesellschaft, die Dividenden von einer in Portugal
 ansässigen Tochtergesellschaft bezieht, geniesst bei der Erhebung der schweizerischen Steuer auf diesen Dividenden die gleichen Vergünstigungen, wie sie ihr zustehen würden, wenn die die Dividenden zahlende Tochtergesellschaft in der Schweiz
 ansässig wäre.
-5. Bei Anwendung des Absatzes 3 wird angenommen, dass von Zinsen, die gestützt
-auf die interne portugiesische Gesetzgebung über die Förderung von Investitionen
-zur Entwicklung der portugiesischen Wirtschaft eine Befreiung oder eine Ermässigung von der portugiesischen Steuer geniessen, die portugiesische Steuer zu dem in
-Artikel 11 Absatz 2 vorgesehenen Satz erhoben worden ist.
 
 Abschnitt VI
 Besondere Bestimmungen
@@ -730,13 +904,6 @@ unterworfen werden, die anders oder belastender sind als die Besteuerung und die
 damit zusammenhängenden Verpflichtungen, denen die Staatsangehörigen des
 anderen Staates unter gleichen Verhältnissen unterworfen sind oder unterworfen
 werden können.
-
-14
-
-Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
-
-0.672.965.41
-
 2. Der Ausdruck «Staatsangehörige» bedeutet:
 a)
 
@@ -755,13 +922,31 @@ ausüben.
 Diese Bestimmung ist nicht so auszulegen, als verpflichte sie einen Vertragsstaat,
 den in dem anderen Vertragsstaat ansässigen Personen Steuerfreibeträge, -vergünstigungen und -ermässigungen auf Grund des Personenstandes oder der Familienlasten
 zu gewähren, die er den in seinem Gebiet ansässigen Personen gewährt.
-4. Die Unternehmen eines Vertragsstaates, deren Kapital ganz oder teilweise, unmittelbar oder mittelbar, einer in dem anderen Vertragsstaat ansässigen Person oder
-mehreren solchen Personen gehört oder ihrer Kontrolle unterliegt, dürfen in dem
-erstgenannten Vertragsstaat weder einer Besteuerung noch einer damit zusammenhängenden Verpflichtung unterworfen werden, die anders oder belastender sind als
-die Besteuerung und die damit zusammenhängenden Verpflichtungen, denen andere
-ähnliche Unternehmen des erstgenannten Staates unterworfen sind oder unterworfen
-werden können.
-5. In diesem Artikel bedeutet der Ausdruck «Besteuerung» Steuern jeder Art und
+4.23 Sofern nicht Artikel 9 Absatz 1, Artikel 11 Absatz 7 oder Artikel 12 Absatz 6
+anwendbar sind, sind Zinsen, Lizenzgebühren und andere Entgelte, die ein Unternehmen eines Vertragsstaats an eine im andern Vertragsstaat ansässige Person zahlt,
+23
+
+Eingefügt durch Art. XIV des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+
+17
+
+0.672.965.41
+
+Doppelbesteuerung
+
+bei der Ermittlung der steuerpflichtigen Gewinne dieses Unternehmens unter den
+gleichen Bedingungen wie Zahlungen an eine im erstgenannten Staat ansässige
+Person zum Abzug zuzulassen. In gleicher Weise sind Schulden, die ein Unternehmen eines Vertragsstaates gegenüber einer im anderen Vertragsstaat ansässigen
+Person hat, bei der Ermittlung des steuerpflichtigen Vermögens dieses Unternehmens unter den gleichen Bedingungen wie Schulden gegenüber einer im erstgenannten Staat ansässigen Person zum Abzug zuzulassen.
+5.24 Die Unternehmen eines Vertragsstaates, deren Kapital ganz oder teilweise,
+unmittelbar oder mittelbar, einer in dem anderen Vertragsstaat ansässigen Person
+oder mehreren solchen Personen gehört oder ihrer Kontrolle unterliegt, dürfen in
+dem erstgenannten Vertragsstaat weder einer Besteuerung noch einer damit zusammenhängenden Verpflichtung unterworfen werden, die anders oder belastender sind
+als die Besteuerung und die damit zusammenhängenden Verpflichtungen, denen
+andere ähnliche Unternehmen des erstgenannten Staates unterworfen sind oder
+unterworfen werden können.
+6.25 In diesem Artikel bedeutet der Ausdruck «Besteuerung» Steuern jeder Art und
 Bezeichnung.
 Art. 25
 
@@ -777,21 +962,87 @@ einer Besteuerung in beiden Staaten, ab der Bekanntgabe der zweiten Besteuerung
 zu unterbreiten.
 2. Hält diese zuständige Behörde die Einwendungen für begründet und ist sie selbst
 nicht in der Lage, eine befriedigende Lösung herbeizuführen, so wird sie sich bemühen, den Fall durch Verständigung mit der zuständigen Behörde des anderen Vertragsstaates so zu regeln, dass eine dem Abkommen nicht entsprechende Besteuerung vermieden wird.
-
-15
-
-0.672.965.41
-
-Steuern
-
 3. Die zuständigen Behörden der Vertragsstaaten werden sich bemühen, Schwierigkeiten oder Zweifel, die bei der Auslegung oder Anwendung des Abkommens entstehen, in gegenseitigem Einvernehmen zu beseitigen. Sie können auch gemeinsam
 darüber beraten, wie eine Doppelbesteuerung in Fällen, die in dem Abkommen nicht
 behandelt sind, vermieden werden kann.
+
+24
+25
+
+18
+
+Ursprünglich: Abs. 4.
+Ursprünglich: Abs. 5.
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete
+der Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
+
+0.672.965.41
+
 4. Die zuständigen Behörden der Vertragsstaaten können zur Herbeiführung einer
 Einigung im Sinne der vorstehenden Absätze unmittelbar miteinander verkehren.
 Erscheint ein mündlicher Meinungsaustausch für die Herbeiführung der Einigung
 zweckmässig, so kann ein solcher Meinungsaustausch in einer Kommission durchgeführt werden, die aus Vertretern der zuständigen Behörden der Vertragsstaaten
 besteht.
+Art. 25bis 26
+
+Informationsaustausch
+
+1. Die zuständigen Behörden der Vertragsstaaten tauschen die Informationen aus,
+die zur Durchführung des Abkommens oder zur Anwendung oder Durchsetzung des
+innerstaatlichen Rechts betreffend die unter das Abkommen fallenden Steuern
+voraussichtlich erheblich sind, soweit die diesem Recht entsprechende Besteuerung
+nicht dem Abkommen widerspricht. Der Informationsaustausch ist durch Artikel 1
+nicht eingeschränkt.
+2. Alle Informationen, die ein Vertragsstaat nach Absatz 1 erhalten hat, sind ebenso
+geheim zu halten wie die aufgrund des innerstaatlichen Rechts dieses Staates beschafften Informationen und dürfen nur den Personen oder Behörden, einschliesslich
+der Gerichte und der Verwaltungsbehörden, zugänglich gemacht werden, die mit der
+Veranlagung oder der Erhebung, mit der Vollstreckung oder der Strafverfolgung
+oder mit der Entscheidung von Rechtsmitteln hinsichtlich der in Absatz 1 genannten
+Steuern befasst sind. Diese Personen und Behörden dürfen die Informationen nur für
+diese Zwecke verwenden. Sie können die Informationen in einem öffentlichen
+Gerichtsverfahren oder in einer Gerichtsentscheidung offenlegen. Ungeachtet der
+vorstehenden Bestimmungen kann ein Vertragsstaat die erhaltenen Informationen
+für andere Zwecke verwenden, wenn solche Informationen nach dem Recht beider
+Staaten für solche andere Zwecke verwendet werden dürfen und die zuständige
+Behörde des übermittelnden Staates dieser anderen Verwendung zustimmt.
+3. Die Absätze 1 und 2 sind nicht so auszulegen, als verpflichteten sie einen Vertragsstaat:
+a)
+
+Verwaltungsmassnahmen durchzuführen, die von den Gesetzen und der
+Verwaltungspraxis dieses oder des anderen Vertragsstaates abweichen;
+
+b)
+
+Informationen zu erteilen, die nach den Gesetzen oder im üblichen Verwaltungsverfahren dieses oder des anderen Vertragsstaates nicht beschafft werden können;
+
+c)
+
+Informationen zu erteilen, die ein Handels-, Geschäfts-, Industrie-, Gewerbeoder Berufsgeheimnis oder ein Geschäftsverfahren preisgeben würden oder
+deren Erteilung dem Ordre public widerspräche.
+
+4. Ersucht ein Vertragsstaat um Informationen nach diesem Artikel, so nutzt der
+andere Vertragsstaat die ihm zur Verfügung stehenden Möglichkeiten zur Beschaffung dieser Informationen, selbst wenn dieser andere Staat sie für seine eigenen
+26
+
+Eingefügt durch Art. XV des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+Siehe auch Art. XVIII Abs. 2 Bst. c des Prot. am Schluss des Textes.
+
+19
+
+0.672.965.41
+
+Doppelbesteuerung
+
+steuerlichen Zwecke nicht benötigt. Die im vorhergehenden Satz enthaltene Verpflichtung unterliegt den Beschränkungen nach Absatz 3, die jedoch in keinem Fall
+so auszulegen sind, dass ein Vertragsstaat die Erteilung von Informationen nur
+deshalb ablehnen kann, weil er kein innerstaatliches steuerliches Interesse an solchen Informationen hat.
+5. Absatz 3 ist in keinem Fall so auszulegen, als könne ein Vertragsstaat die Erteilung von Informationen nur deshalb ablehnen, weil sich die Informationen bei einer
+Bank, einem sonstigen Finanzinstitut, einem Bevollmächtigten, Beauftragten oder
+Treuhänder befinden oder weil sie sich auf Eigentumsrechte an einer Person beziehen. Ungeachtet von Absatz 3 oder entgegenstehender Bestimmungen des innerstaatlichen Rechts verfügen die Steuerbehörden des ersuchten Vertragsstaats im
+Falle der Schweiz über die Befugnis, die Offenlegung der in diesem Absatz genannten Informationen durchzusetzen, sofern dies für die Erfüllung der Verpflichtungen
+unter diesem Absatz erforderlich ist.
 Art. 26
 
 Diplomatische und konsularische Beamte
@@ -809,24 +1060,31 @@ werden.
 oder Beamten sowie nicht für Angehörige diplomatischer oder konsularischer Vertretungen eines dritten Staates, die in einem Vertragsstaat anwesend sind, aber in
 keinem der beiden Vertragsstaaten für Zwecke der Steuern vom Einkommen und
 vom Vermögen als dort ansässig behandelt werden.
-Art. 27
+Art. 2727
 
-Ausdehnung des territorialen Geltungsbereiches
+Anspruch auf die Abkommensvorteile
 
-1. Dieses Abkommen kann entweder als Ganzes oder mit den erforderlichen Änderungen auf jeden Teil des Gebiets von Portugal, der von der Anwendung des Abkommens ausgeschlossen ist und in dem Steuern erhoben werden, die im wesentlichen den Steuern ähnlich sind, für die das Abkommen gilt, ausgedehnt werden. Eine
-solche Ausdehnung wird von dem Zeitpunkt an und mit den Änderungen und Bedingungen, einschliesslich der Bedingungen für das Ausserkrafttreten, wirksam, die
-zwischen den Vertragsstaaten durch auf diplomatischem Weg auszutauschende
-Noten oder auf andere, den Verfassungen dieser Staaten entsprechende Weise vereinbart werden.
+1. Es besteht Einvernehmen darüber, dass die innerstaatlichen Gesetze und Verfahren der Vertragsstaaten zur Vermeidung von Rechtsmissbräuchen hinsichtlich des
+Abkommens anwendbar sind.
 
-16
+27
 
-Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
+20
+
+Fassung gemäss Art. XVI des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete
+der Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
 
 0.672.965.41
 
-2. Haben die beiden Vertragsstaaten nichts anderes vereinbart, so tritt mit der Kündigung durch einen Vertragsstaat nach Artikel 29 das Abkommen in der in dem
-genannten Artikel vorgesehenen Weise auch für jeden Teil des Gebiets von Portugal
-ausser Kraft, auf die es nach diesem Artikel ausgedehnt worden ist.
+2. Es besteht Einvernehmen darüber, dass die Vorteile dieses Abkommens einer in
+einem Vertragsstaat ansässigen Person, die nicht die zur Nutzung der aus dem anderen Vertragsstaat stammenden Einkünfte berechtigte Person ist, nicht gewährt werden.
+3. Es besteht Einvernehmen darüber, dass die Abkommensbestimmungen nicht auf
+eine Person anzuwenden sind, die einen Vermögenswert oder ein Recht, für das die
+Einkünfte gezahlt werden, in erster Linie deswegen schafft oder zuweist, weil sie
+beabsichtigt, dadurch in den Genuss der Abkommensvorteile zu gelangen.
 
 Abschnitt VII
 Schlussbestimmungen
@@ -866,21 +1124,21 @@ Dieses Abkommen bleibt in Kraft, solange es nicht von einem der Vertragsstaaten
 gekündigt worden ist. Jeder Vertragsstaat kann das Abkommen auf diplomatischem
 Wege unter Einhaltung einer Frist von mindestens sechs Monaten zum Ende eines
 Kalenderjahres kündigen. In diesem Fall findet das Abkommen nicht mehr Anwendung
+21
+
+0.672.965.41
+
+Doppelbesteuerung
+
 a)
 
 in Portugal:
 (1) auf die Quellensteuern, deren Erhebung an einen Tatbestand anknüpft,
 der nach dem 31. Dezember des Jahres, in dem die Kündigung erfolgt
 ist, verwirklicht wird;
-
-17
-
-0.672.965.41
-
-Steuern
-
 (2) auf die sonstigen Steuern von Einkünften der Kalenderjahre, die nach
 dem 31. Dezember des Jahres, in dem die Kündigung erfolgt ist, beginnen.
+
 b)
 
 in der Schweiz:
@@ -904,16 +1162,21 @@ P. Graber
 
 E. Bugalho
 
-18
+22
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete
+der Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
 
 0.672.965.41
 
-Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
+Zusatzprotokoll28
 
-Zusatzprotokoll
 Bei der Unterzeichnung des heute zwischen der Schweiz und Portugal abgeschlossenen Abkommens zur Vermeidung der Doppelbesteuerung auf dem Gebiete der
 Steuern vom Einkommen und vom Vermögen haben sich die unterzeichneten Bevollmächtigten auf die folgenden, einen integrierenden Bestandteil des Abkommens
 bildenden ergänzenden Bestimmungen geeinigt:
+
+28
+
 1.
 
 Bezüglich des Artikels 2 besteht Einvernehmen darüber,
@@ -925,20 +1188,114 @@ die künftig in Portugal eingeführt werden sollte.
 
 2.
 
-Es besteht Einvernehmen darüber, dass Artikel 10 Absatz 5 einen Staat nicht
-daran hindert, die Dividenden aus einer Beteiligung zu besteuern, die tatsächlich zu einer Betriebsstätte gehört, die in diesem Staat von einer im anderen Staat ansässigen Person unterhalten wird.
+In Bezug auf Artikel 6 besteht Einvernehmen darüber, dass seine Bestimmungen auch für Einkünfte aus mit unbeweglichem Vermögen verbundenem
+(persönlichem) beweglichem Vermögen gelten sowie für Einkünfte aus
+Dienstleistungen, die für den Unterhalt oder die Verwaltung von Immobilien
+erbracht werden.
 
 3.
 
-Es besteht Einvernehmen darüber, dass die Vergütungen im Sinne von Artikel 19 Absatz 1, die von einem Vertragsstaat, einer seiner politischen Unterabteilungen oder lokalen Körperschaften einer natürlichen Person gezahlt
-werden, die die Nationalität beider Vertragsstaaten besitzt, nur in dem Vertragsstaat besteuert werden können, aus dem diese Vergütungen stammen.
+Ungeachtet von Artikel 10 Absätze 1 und 2 Buchstabe b können Dividenden
+auch in dem Vertragsstaat, in dem die die Dividenden zahlende Gesellschaft
+ansässig ist, nach dem Recht dieses Staates besteuert werden; die Steuer darf
+aber 5 Prozent des Bruttobetrags dieser Dividenden nicht übersteigen, wenn
+die zu Nutzung der Dividenden berechtigte Person eine im anderen Vertragsstaat ansässige Vorsorgeeinrichtung ist, an der natürliche Personen sich
+zur Sicherung der Alters-, Invaliden- und Hinterlassenenvorsorge beteiligen
+und diese Vorsorgeeinrichtung nach dem Recht des anderen Vertragsstaates
+gegründet, für steuerliche Zwecke anerkannt und beaufsichtigt wird.
 
 4.
 
-Es besteht Einvernehmen darüber, dass im Falle einer künftigen Einführung
+Artikel 10 Absätze 2 und 3 des Abkommens sowie Absatz 3 des Zusatzprotokolls berühren nicht die Besteuerung der Gesellschaft in Bezug auf die
+Gewinne, aus denen die Dividenden gezahlt werden. Die zuständigen Behörden der Vertragsstaaten regeln in gegenseitigem Einvernehmen, wie diese
+Begrenzungsbestimmungen durchzuführen sind.
+
+5.
+
+Es besteht Einvernehmen darüber, dass Artikel 10 Absatz 6 einen Staat nicht
+daran hindert, die Dividenden aus einer Beteiligung zu besteuern, die tatsächlich zu einer Betriebsstätte gehört, die in diesem Staat von einer im anderen Staat ansässigen Person unterhalten wird.
+
+Bereinigt gemäss Art. XVII des Prot. vom 25. Juni 2012, von der BVers genehmigt am
+21. Juni 2013 und in Kraft seit 21. Okt. 2013 (AS 2013 3573 3571; BBl 2012 9181).
+
+23
+
+0.672.965.41
+
+Doppelbesteuerung
+
+6.
+
+In Bezug auf Artikel 12 Absatz 3 besteht Einvernehmen darüber, dass Zahlungen für Software unter die Definition der «Lizenzgebühren» fallen, wenn
+nicht alle Rechte an einem Softwareprogramm übertragen werden, sei es,
+weil die Zahlungen im Rahmen der Konzession für das Recht auf Benutzung
+eines Software-Urheberrechts zu kommerziellen Zwecken erfolgen (mit
+Ausnahme der Zahlungen, die für das Recht auf den Vertrieb standardisierter
+Softwarekopien erfolgen), sei es, weil die Zahlungen eine Software betreffen, die zur gewerblichen Nutzung durch den Käufer erworben wurde und
+diese Software nicht vollständig standardisiert, sondern an die Bedürfnisse
+des Käufers angepasst ist.
+
+7.
+
+In Bezug auf Artikel 11 Absatz 8 und Artikel 12 Absatz 7 besteht Einvernehmen darüber, dass das Änderungsprotokoll nicht vor dem 1. Juli 2013
+anwendbar sein wird.
+
+8.
+
+Es besteht Einvernehmen darüber, dass der in Artikel 18 (Ruhegehälter) und
+19 (öffentliche Funktionen) verwendete Begriff «Ruhegehälter» nicht nur
+periodische Zahlungen, sondern auch Kapitalleistungen einschliesst..
+
+9.
+
+Wenn Portugal nach der Unterzeichnung des vorliegenden Änderungsprotokolls zum Abkommen in einem Doppelbesteuerungsabkommen mit einem
+Drittstaat die Einführung einer Schiedsklausel akzeptiert, können sich die
+zuständigen portugiesischen und schweizerischen Behörden konsultieren,
+um über die Ergänzung von Artikel 25 (Verständigungsverfahren) mit einer
+ähnlichen Bestimmung zur Konfliktregelung zu beraten.
+
+10. In Bezug auf Artikel 25bis:
+a) Es besteht Einvernehmen darüber, dass der ersuchende Vertragsstaat
+ein Begehren um Austausch von Informationen erst dann stellt, wenn er
+alle in seinem innerstaatlichen Steuerverfahren vorgesehenen üblichen
+Mittel zur Beschaffung der Informationen ausgeschöpft hat.
+b) Es besteht Einvernehmen darüber, dass die Steuerbehörden des ersuchenden Staates bei der Stellung eines Amtshilfebegehrens nach Artikel 25bis den Steuerbehörden des ersuchten Staates die nachstehenden
+Angaben zu liefern haben:
+(i) die Identität der in eine Prüfung oder Untersuchung einbezogenen
+Person;
+(ii) die Zeitperiode, für welche die Informationen verlangt werden;
+(iii) die Beschreibung der verlangten Informationen sowie Angaben
+hinsichtlich ihrer Natur und der Form, in der der ersuchende Staat
+diese Informationen vom ersuchten Staat zu erhalten wünscht;
+(iv) den Steuerzweck, für den die Informationen verlangt werden;
+(v) sofern bekannt, Namen und Adresse der mutmasslichen Inhaber
+der verlangten Informationen.
+Der Zweck der Verweisung auf Informationen, die voraussichtlich erheblich sind, besteht darin, einen möglichst weit gehenden Informationsaustausch in Steuerbelangen zu gewährleisten, ohne den Vertragsstaaten zu erlauben, «fishing expeditions» zu betreiben oder
+Informationen anzufordern, deren Erheblichkeit hinsichtlich der Steuer24
+
+Vermeidung der Doppelbesteuerung auf dem Gebiete
+der Steuern vom Einkommen und vom Vermögen. Abk. mit Portugal
+
+c)
+d)
+
+0.672.965.41
+
+belange einer steuerpflichtigen Person unwahrscheinlich ist. Der vorliegende Buchstabe b enthält zwar wichtige verfahrenstechnische Anforderungen, die «fishing expeditions» vermeiden sollen, seine Unterabsätze (i) bis (v) sind jedoch so auszulegen, dass sie einen wirksamen
+Informationsaustausch nicht behindern.
+Es besteht im Weiteren Einvernehmen darüber, dass Artikel 25bis die
+Vertragsstaaten nicht dazu verpflichtet, Informationen auf spontaner
+oder automatischer Basis auszutauschen.
+Es besteht Einvernehmen darüber, dass im Falle des Austauschs von Informationen die im ersuchten Staat geltenden Bestimmungen des Verwaltungsverfahrensrechts über die Rechte der Steuerpflichtigen vorbehalten bleiben, bevor die Informationen an den ersuchenden Staat
+übermittelt werden. Es besteht im Weiteren Einvernehmen darüber,
+dass diese Bestimmung dazu dient, der steuerpflichtigen Person ein
+ordnungsgemässes Verfahren zu gewähren, und nicht bezweckt, den
+wirksamen Informationsaustausch in unzulässiger Weise zu verhindern
+oder übermässig zu verzögern.
+
+11. Es besteht Einvernehmen darüber, dass im Falle einer künftigen Einführung
 einer Steuer vom Vermögen in Portugal die nach diesem Abkommen erhobene schweizerische Steuer vorn Vermögen nach Massgabe des Artikels 23
 Absatz 1 auf diese portugiesische Steuer vom Vermögen angerechnet wird.
-
 Geschehen zu Bern am 26. September 1974 in zwei Ausfertigungen in französischer
 und portugiesischer Sprache, wobei jeder Wortlaut gleichermassen authentisch ist.
 
@@ -952,10 +1309,42 @@ P. Graber
 
 E. Bugalho
 
-19
+25
 
 0.672.965.41
 
-20
+Doppelbesteuerung
 
-Steuern
+Artikel XVIII Absatz 2 des Änderungsprotokolls vom 25. Juni 201229
+2. Die Bestimmungen dieses Änderungsprotokolls finden Anwendung:
+
+29
+
+26
+
+a)
+
+in Portugal:
+(i) hinsichtlich der an der Quelle erhobenen Steuern, deren Erhebung an
+einen Tatbestand anknüpft, der am oder nach dem 1. Januar des Kalenderjahres verwirklicht wird, in dem dieses Änderungsprotokoll in Kraft
+tritt,
+(ii) hinsichtlich der übrigen Steuern auf Einkünfte der Kalenderjahre, die
+am oder nach dem 1. Januar des Kalenderjahres beginnen, in dem dieses Änderungsprotokoll in Kraft tritt;
+
+b)
+
+in der Schweiz
+(i) hinsichtlich der an der Quelle erhobenen Steuern auf Einkünfte, die am
+oder nach dem 1. Januar des Jahres fällig werden, in dem dieses Änderungsprotokoll in Kraft tritt,
+(ii) hinsichtlich der übrigen Steuern auf Steuerjahre, die am oder nach dem
+1. Januar des Jahres beginnen, in dem dieses Änderungsprotokoll in
+Kraft tritt;
+
+c)
+
+hinsichtlich des neuen Artikels 25bis auf Auskunftsersuchen, die nach dem
+Datum des Inkrafttretens eingereicht werden betreffend Informationen über
+Steuerperioden, die am oder nach dem 1. Januar des auf das Inkrafttreten des
+Änderungsprotokolls folgenden Kalenderjahres beginnen.
+
+AS 2013 3573 3571; BBl 2012 9181
