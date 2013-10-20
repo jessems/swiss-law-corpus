@@ -4,8 +4,8 @@ sr: "0.211.221.311"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/99"
 title: "Übereinkommen vom 29. Mai 1993 über den Schutz von Kindern und die Zusammenarbeit auf dem Gebiet der Internationalen Adoption (mit Verzeichnis)"
 lang: "de"
-version: "2011-06-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20110621/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20110621-de-pdf-a.pdf"
+version: "2013-10-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/99/20131021/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-99-20131021-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 22. Juni 20012
 Ratifikationsurkunde von der Schweiz hinterlegt am 24. September 2002
 In Kraft getreten für die Schweiz am 1. Januar 2003
 
-(Stand am 21. Juni 2011)
+(Stand am 21. Oktober 2013)
 
 Die Unterzeichnerstaaten dieses Übereinkommens,
 in der Erkenntnis, dass das Kind zur vollen und harmonischen Entfaltung seiner
@@ -46,8 +46,7 @@ haben die folgenden Bestimmungen vereinbart:
 
 AS 2003 415; BBl 1999 5795
 1
-Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe
-dieser Sammlung.
+Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
 2
 AS 2003 414
 3
@@ -57,7 +56,7 @@ SR 0.107
 
 0.211.221.311
 
-Privatrecht
+Personen-, Familien-, Erb- und Sachenrecht
 
 Kapitel I: Anwendungsbereich des Übereinkommens
 Art. 1
@@ -104,8 +103,8 @@ nach gebührender Prüfung der Unterbringungsmöglichkeiten für das Kind
 im Heimatstaat entschieden haben, dass eine internationale Adoption dem
 Wohl des Kindes dient;
 
-Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption. Übereink.
+Schutz von Kindern und die Zusammenarbeit
+auf dem Gebiet der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -155,7 +154,7 @@ entschieden haben, dass dem Kind die Einreise in diesen Staat und der ständige 
 
 0.211.221.311
 
-Privatrecht
+Personen-, Familien-, Erb- und Sachenrecht
 
 Kapitel III: Zentrale Behörden und zugelassene Organisationen
 Art. 6
@@ -206,8 +205,8 @@ c)
 den Aufbau von Diensten zur Beratung während und nach der Adoption in
 ihrem Staat zu fördern;
 
-Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption. Übereink.
+Schutz von Kindern und die Zusammenarbeit
+auf dem Gebiet der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -262,7 +261,7 @@ wenden.
 
 0.211.221.311
 
-Privatrecht
+Personen-, Familien-, Erb- und Sachenrecht
 
 Art. 15
 (1) Hat sich die Zentrale Behörde des Aufnahmestaats davon überzeugt, dass die
@@ -321,8 +320,8 @@ c)
 
 die Zentralen Behörden beider Staaten der Fortsetzung des Adoptionsverfahrens zugestimmt haben und
 
-Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption. Übereink.
+Schutz von Kindern und die Zusammenarbeit
+auf dem Gebiet der Internationalen Adoption. Übereink.
 
 d)
 
@@ -375,7 +374,7 @@ dies erfordert.
 
 0.211.221.311
 
-Privatrecht
+Personen-, Familien-, Erb- und Sachenrecht
 
 (2) Unter Berücksichtigung insbesondere des Alters und der Reife des Kindes ist es
 zu den nach diesem Artikel zu treffenden Massnahmen zu befragen und gegebenenfalls seine Zustimmung dazu einzuholen.
@@ -416,8 +415,8 @@ Identität und Aufgaben der Behörde oder Behörden, die in diesem Staat für di
 Ausstellung der Bescheinigung zuständig sind. Er notifiziert ihm ferner jede Änderung in der Bezeichnung dieser Behörden.
 8
 
-Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption. Übereink.
+Schutz von Kindern und die Zusammenarbeit
+auf dem Gebiet der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -468,7 +467,7 @@ Zweck einer solchen Adoption erteilt worden sind oder werden.
 
 0.211.221.311
 
-Privatrecht
+Personen-, Familien-, Erb- und Sachenrecht
 
 Kapitel VI: Allgemeine Bestimmungen
 Art. 28
@@ -504,8 +503,8 @@ unangemessen hohe Vergütung erhalten.
 
 10
 
-Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption. Übereink.
+Schutz von Kindern und die Zusammenarbeit
+auf dem Gebiet der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -551,7 +550,7 @@ dem Recht dieses Staates ergibt.
 
 0.211.221.311
 
-Privatrecht
+Personen-, Familien-, Erb- und Sachenrecht
 
 Art. 38
 Ein Staat, in dem verschiedene Gebietseinheiten ihre eigenen Rechtsvorschriften auf
@@ -585,8 +584,8 @@ sowie für die anderen Staaten, die an dieser Tagung teilgenommen haben, zur Unt
 
 AS 2008 5909
 
-Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption. Übereink.
+Schutz von Kindern und die Zusammenarbeit
+auf dem Gebiet der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -630,7 +629,7 @@ der in jenem Artikel vorgesehenen Notifikation folgt.
 
 0.211.221.311
 
-Privatrecht
+Personen-, Familien-, Erb- und Sachenrecht
 
 Art. 47
 (1) Jeder Vertragsstaat kann das Übereinkommen durch eine an den Depositar
@@ -676,8 +675,8 @@ Tagung teilgenommen hat, auf diplomatischem Weg eine beglaubigte Abschrift
 
 14
 
-Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption. Übereink.
+Schutz von Kindern und die Zusammenarbeit
+auf dem Gebiet der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -718,10 +717,7 @@ Telefax 071 353 64 59
 
 Die Übersicht über die zentralen und die zuständigen Behörden wird in der AS nicht
 veröffentlicht. Die französische und englische Übersicht kann auf der Internetseite der
-Haager Konferenz:
-http://www.hcch.net/index_fr.php?act=conventions.authorities&cid=69 eingesehen oder
-bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden
-(siehe AS 2008 1635).
+Haager Konferenz: www.hcch.net/index_fr.php?act=conventions.authorities&cid=69 eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden (siehe AS 2008 1635).
 
 15
 
@@ -770,10 +766,10 @@ Téléfax 026 305 15 59
 
 16
 
-Privatrecht
+Personen-, Familien-, Erb- und Sachenrecht
 
-Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption. Übereink.
+Schutz von Kindern und die Zusammenarbeit
+auf dem Gebiet der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -870,10 +866,10 @@ Telefax 032 627 22 95
 
 18
 
-Privatrecht
+Personen-, Familien-, Erb- und Sachenrecht
 
-Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption. Übereink.
+Schutz von Kindern und die Zusammenarbeit
+auf dem Gebiet der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
@@ -941,14 +937,14 @@ Telefax 043 259 96 08
 
 20
 
-Privatrecht
+Personen-, Familien-, Erb- und Sachenrecht
 
-Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption. Übereink.
+Schutz von Kindern und die Zusammenarbeit
+auf dem Gebiet der Internationalen Adoption. Übereink.
 
 0.211.221.311
 
-Geltungsbereich am 21. Juni 20116
+Geltungsbereich am 21. Oktober 20136
 Vertragsstaaten
 
 Ratifikation
@@ -980,6 +976,7 @@ Dominikanische Republik
 Ecuador
 El Salvador*
 Estland
+Fidschi
 Finnland
 Frankreich*
 Georgien
@@ -993,7 +990,6 @@ Israel
 Italien*
 Kambodschac
 Kanada*
-Kap Verde
 
 12. September 2000
 3. Januar
@@ -1034,6 +1030,8 @@ Kap Verde
 17. November 1998
 22. Februar
 2002 B
+29. April
+2012 B
 27. März
 1997
 30. Juni
@@ -1057,7 +1055,6 @@ Kap Verde
 6. April
 2007 B
 19. Dezember 1996
-4. September 2009 B
 
 1. Januar
 2001
@@ -1101,6 +1098,8 @@ Kap Verde
 1999
 1. Juni
 2002
+1. August
+2012
 1. Juli
 1997
 1. Oktober
@@ -1126,20 +1125,18 @@ Kap Verde
 2007
 1. April
 1997
-1. Januar
-2010
 
 6
 
-AS 2006 1655, 2008 1635, 2010 937 und 2011 3297.
+AS 2006 1655, 2008 1635, 2010 937, 2011 3297 und 2013 3561.
 Eine aktualisierte Fassung des Geltungsbereiches findet sich auf der Internetseite des
-EDA (http://www.eda.admin.ch/vertraege).
+EDA (www.eda.admin.ch/vertraege).
 
 21
 
 0.211.221.311
 
-Privatrecht
+Personen-, Familien-, Erb- und Sachenrecht
 
 Vertragsstaaten
 
@@ -1148,10 +1145,12 @@ Beitritt (B)
 
 Inkrafttreten
 
+Kap Verde
 Kasachstan
 Kenia
 Kolumbien*
 Kuba
+Lesothod
 Lettland*
 Liechtenstein*
 Litauen
@@ -1167,6 +1166,8 @@ Monaco
 Mongolei
 Neuseeland
 Niederlande
+Karibische Gebiete (Bonaire,
+Sint Eustatius und Saba)
 Norwegen*
 Österreich*
 Panama*
@@ -1175,25 +1176,22 @@ Peru*
 Philippinen
 Polen*
 Portugal*
+Ruandae
 Rumänien
 San Marino
 Schweden*
 Schweiz*
+Senegal
 Seychellen
 Slowakei
 Slowenien
 Spanien*
 Sri Lanka*
 Südafrika
+Swasiland
 Thailand
-Togo
-Tschechische Republik
-Türkei
-Ungarn*
-Uruguay
-Venezuela*
-Vereinigte Staaten*
 
+4. September 2009 B
 9. Juli
 2010 B
 12. Februar
@@ -1202,6 +1200,8 @@ Vereinigte Staaten*
 1998
 20. Februar
 2007 B
+24. August
+2012 B
 9. August
 2002
 26. Januar
@@ -1228,58 +1228,16 @@ Vereinigte Staaten*
 18. September 1998 B
 26. Juni
 1998
-25. September 1997
-19. Mai
-1999
-29. September 1999
-13. Mai
-1998 B
-14. September 1995
-2. Juli
-1996
-12. Juni
-1995
-19. März
-2004
-28. Dezember 1994
-6. Oktober
-2004 B
-28. Mai
-1997
-24. September 2002
-26. Juni
-2008 B
-6. Juni
-2001
-24. Januar
-2002
-11. Juli
-1995
-23. Januar
-1995
-21. August
-2003 B
-29. April
-2004
-12. Oktober
-2009 B
-11. Februar
-2000
-27. Mai
-2004
-6. April
-2005
-3. Dezember 2003
-10. Januar
-1997
-12. Dezember 2007
 
+1. Januar
+2010
 1. November 2010
 1. Juni
 2007
 1. November 1998
 1. Juni
 2007
+1. Dezember 2012
 1. Dezember 2002
 1. Mai
 2009
@@ -1306,6 +1264,51 @@ Vereinigte Staaten*
 1999
 1. Oktober
 1998
+
+18. Oktober
+2010
+25. September 1997
+19. Mai
+1999
+29. September 1999
+13. Mai
+1998 B
+14. September 1995
+2. Juli
+1996
+12. Juni
+1995
+19. März
+2004
+28. März
+2012 B
+28. Dezember 1994
+6. Oktober
+2004 B
+28. Mai
+1997
+24. September 2002
+24. August
+2011 B
+26. Juni
+2008 B
+6. Juni
+2001
+24. Januar
+2002
+11. Juli
+1995
+23. Januar
+1995
+21. August
+2003 B
+5. März
+2013 B
+29. April
+2004
+
+1. Februar
+2011
 1. Januar
 1998
 1. September 1999
@@ -1319,6 +1322,8 @@ Vereinigte Staaten*
 1995
 1. Juli
 2004
+1. Juli
+2012
 1. Mai
 1995
 1. Februar
@@ -1326,6 +1331,7 @@ Vereinigte Staaten*
 1. September 1997
 1. Januar
 2003
+1. Dezember 2011
 1. Oktober
 2008
 1. Oktober
@@ -1336,8 +1342,57 @@ Vereinigte Staaten*
 1. Mai
 1995
 1. Dezember 2003
+1. Juli
+2013
 1. August
 2004
+
+22
+
+Schutz von Kindern und die Zusammenarbeit
+auf dem Gebiet der Internationalen Adoption. Übereink.
+
+0.211.221.311
+
+Vertragsstaaten
+
+Ratifikation
+Beitritt (B)
+
+Inkrafttreten
+
+Togo
+Tschechische Republik
+Türkei
+Ungarn*
+Uruguay
+Venezuela*
+Vereinigte Staaten*
+Vereinigtes Königreich*
+Insel Man
+Vietnam
+Zypern*
+
+12. Oktober
+2009 B
+11. Februar
+2000
+27. Mai
+2004
+6. April
+2005
+3. Dezember 2003
+10. Januar
+1997
+12. Dezember 2007
+27. Februar
+2003
+1. Juli
+2003
+1. November 2011
+20. Februar
+1995
+
 1. Februar
 2010
 1. Juni
@@ -1351,55 +1406,34 @@ Vereinigte Staaten*
 1997
 1. April
 2008
-
-22
-
-Schutz von Kindern und die Zusammenarbeit auf dem Gebiet
-der Internationalen Adoption. Übereink.
-
-Vertragsstaaten
-
-Ratifikation
-Beitritt (B)
-
-Vereinigtes Königreich*
-Insel Man
-Zypern*
-
-27. Februar
-1. Juli
-20. Februar
+1. Juni
+2003
+1. November 2003
+1. Februar
+2012
+1. Juni
+1995
 
 *
 
 a
 b
 c
-
-0.211.221.311
-
-Inkrafttreten
-
-2003
-2003
-1995
-
-1. Juni
-2003
-1. November 2003
-1. Juni
-1995
+d
+e
 
 Vorbehalte und Erklärungen.
 Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme
 jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite
 der Haager Konferenz: http://hcch.e-vision.nl/index_fr.php eingesehen oder bei der
-Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.
+Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.
 Der Beitritt Guatemalas wurde durch Kanada, Deutschland, den Niederlande, Spanien
 und Vereinigtes Königreich nicht angenommen.
 Der Beitritt Guineas wurde durch Deutschland nicht angenommen.
 Der Beitritt Kambodschas wurde durch Deutschland, die Niederlande und das Vereinigte
 Königreich nicht angenommen.
+Der Beitritt Lesothos wurde durch Deutschland nicht angenommen.
+Der Beitritt Ruandas wurde durch Deutschland nicht angenommen.
 
 Erklärungen
 Schweiz
@@ -1419,4 +1453,4 @@ Absatz 2 geschlossenen Vereinbarung zu Stande gekommen sind.
 
 24
 
-Privatrecht
+Personen-, Familien-, Erb- und Sachenrecht
