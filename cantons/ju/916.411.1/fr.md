@@ -3,215 +3,138 @@ jurisdiction: "JU"
 number: "916.411.1"
 title: "Ordonnance concernant l'organisation, le fonctionnement et l'indemnisation des commissions cantonales d'experts en matière d'appréciation d'animaux"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/50146/fr"
+version: "2013-10-22"
+source: "https://www.lexfind.ch/tolv/50149/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9474"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-916.411.1
+Ordonnance concernant l'organisation, le fonctionnement et l'indemnisation des commissions cantonales d'experts en matière d'appréciation d'animaux
 
-Ordonnance
-concernant l'organisation, le fonctionnement et
-l'indemnisation des commissions cantonales d'experts en
-matière d'appréciation d'animaux
-du 24 octobre 1995
+du 22 octobre 2013
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 14 du décret du 30 novembre 1994 sur l'élevage1),
+
+vu l'article 14 du décret du 20 juin 2001 sur l'élevage[^1],
+
 arrête :
 
-Organisation des
-commissions
-cantonales
-d'experts
+###### Article premier Objet
 
-Article premier 1 Des commissions cantonales, composées d'experts et
-de suppléants, apprécient les animaux des espèces bovine, chevaline,
-caprine, ovine et porcine, dans la mesure où cette tâche n'a pas été
-confiée à des organisations professionnelles en vertu de l'article 14,
-alinéa 2, du décret sur l'élevage.
-2
+La présente ordonnance a pour objet de régler l'organisation, le fonctionnement et l'indemnisation des commissions cantonales d'experts en matière d'appréciation d'animaux (ci-après : "les commissions").
 
-Fonctionnement
-des commissions
+###### Art. 2 Terminologie
 
-Les régions sont équitablement représentées dans les commissions.
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s'appliquent indifféremment aux femmes et aux hommes.
 
-Art. 2 1 Les commissions fonctionnent par groupe de deux à quatre
-experts et suppléants.
-2
+###### Art. 3 Attributions
 
-Les chefs de groupe sont désignés par le Service de l'économie rurale.
+<sup>1</sup> Les commissions apprécient les animaux des espèces bovine, chevaline, caprine, ovine et porcine, dans la mesure où cette tâche n'incombe pas à une autre autorité et n'a pas été confiée à des organisations professionnelles en vertu de l'article 14, alinéa 2, du décret sur l'élevage[^1].
 
-3
+<sup>2</sup> Les experts peuvent être délégués par le Service de l'économie rurale pour fonctionner dans les commissions des fédérations suisses.
 
-Les suppléants apprécient les animaux en compagnie d'un expert.
+###### Art. 4 Composition
 
-4
+<sup>1</sup> Les commissions sont composées d'au moins deux experts.
 
-Une commission de recours, composée de deux à quatre experts
-désignés par le Service de l'économie rurale, statue sur les recours
-contre les décisions d'appréciation. Ses membres sont désignés à
-l'occasion de chaque recours; ils sont choisis parmi les experts
-cantonaux nommés par le Gouvernement ou parmi les experts d'autres
-cantons figurant sur une liste approuvée par le Département de
-l'Economie.
-Modalités
-d'appréciation
+<sup>2</sup> Dans la mesure du possible, les régions sont équitablement représentées.
 
-Art. 3 Les appréciations sont effectuées en application des directives
-établies par les Fédérations suisses d'élevage et le Service de
-l'économie rurale (commission d'élevage).
+###### Art. 5 Nomination
 
-1
+<sup>1</sup> Le Gouvernement nomme les membres des commissions, sur proposition des organisations cantonales d'élevage.
 
-916.411.1
+<sup>2</sup> Il désigne le président et le vice-président de chacune des commissions.
 
-Opposition;
-recours
+###### Art. 6 Eligibilité
 
-Art. 4 1 Les décisions relatives à l'appréciation du bétail sont sujettes à
-opposition. Les oppositions sont liquidées sur place, à l'issue du
-concours, par les groupes d'experts ayant procédé à l'appréciation.
-2
+<sup>1</sup> Ne sont éligibles comme membres des commissions que les personnes qui :
 
-La décision rendue sur opposition peut faire l'objet d'un recours auprès
-de la commission de recours dans les cinq jours suivant le concours. Le
-recours est adressé par écrit au Service de l'économie rurale.
-Membres des
-commissions
-1. Eligibilité
+- a) jouissent d'une bonne réputation;
+- b) bénéficient d'une formation professionnelle adéquate;
+- c) ont fréquenté les cours organisés à l'intention des candidats-experts et ont réussi les tests correspondants.
 
-Art. 5 1 Pour être éligible en qualité d'expert ou de suppléant, il faut :
-a) être domicilié, en principe, dans le Canton;
-b) jouir d'une bonne réputation;
-c) bénéficier d'une formation professionnelle adéquate;
-d) avoir fréquenté les cours organisés à l'intention des candidats-experts
-et avoir réussi les tests correspondants.
-2
+<sup>2</sup> Les membres sont choisis de préférence parmi les personnes domiciliées dans le Canton.
 
-Les personnes détentrices d'une patente de marchand de bétail ou de
-courtier ne sont pas éligibles.
-2. Nomination
+<sup>3</sup> Les personnes qui détiennent une patente de marchand de bétail ou de courtier ne sont pas éligibles.
 
-Art. 6 1 Les experts sont nommés par le Gouvernement; ils sont choisis
-parmi les suppléants.
-2
+###### Art. 7 Formation continue
 
-Les suppléants sont nommés par le Gouvernement sur proposition des
-organisations cantonales d'élevage.
-3
+Les membres des commissions sont tenus de suivre des cours de formation continue conformément aux directives du Service de l'économie rurale.
 
-Le Gouvernement désigne le président et le vice-président de chaque
-commission d'experts.
-3. Durée du
-mandat
+###### Art. 8 Durée du mandat
 
-Art. 7 1 La période de fonction correspond à la législature.
-2
+<sup>1</sup> La période de fonction correspond à la législature.
 
-Les suppléants sont nommés pour une période probatoire d'un an au
-moins.
-3
+<sup>2</sup> Lors de leur première nomination, les membres des commissions sont soumis à une période probatoire d'une année au terme de laquelle ils peuvent être révoqués, sur proposition du Service de l'économie rurale, s'ils ne satisfont pas aux exigences requises.
 
-Au terme de la période probatoire, le Gouvernement décide si le
-suppléant peut être désigné en qualité d'expert.
-4
+###### Art. 9 Démission
 
-Le cas échéant, l'expert est nommé jusqu'à la fin de la législature en
-cours.
-5
+<sup>1</sup> Les membres des commissions qui souhaitent démissionner en cours de période ne peuvent le faire que pour la fin d'une année.
 
-Les experts sont rééligibles deux fois.
+<sup>2</sup> La démission doit être adressée par écrit au Département de l'Economie, en respectant un délai de trois mois au moins.
 
-2
+<sup>3</sup> Le Département de l'Economie peut admettre un autre terme ou un délai plus court suivant les circonstances.
 
-916.411.1
+###### Art. 10 Révocation
 
-6
+<sup>1</sup> Les membres des commissions peuvent, sur proposition du Service de l'économie rurale, être révoqués pour des motifs objectifs tels que :
 
-L'autorité de nomination peur renommer des membres plus de deux fois
-pour des motifs justifiés.4)
-7
+-  fraude et falsification de documents;
+-  inobservation des directives;
+-  absence aux cours de formation continue;
+-  incompétence en matière d'appréciation des animaux;
+-  indisponibilité.
 
-4. Retrait du
-mandat
+<sup>2</sup> Le Service de l'économie rurale requiert, au besoin, un rapport écrit du président ou du vice-président de la commission concernée.
 
-…3)
+###### Art. 11 Fonctionnement
 
-Art. 8 1 Le Gouvernement peut retirer le mandat d'un expert ou d'un
-suppléant, ou ne pas le renouveler, notamment pour les motifs suivants :
-a) la fraude et la falsification de documents;
-b) lorsque les conditions d'éligibilité ne sont plus réunies;
-c) l'inobservation des directives et des dispositions relatives à l'élevage
-du bétail;
-d) l'inobservation des directives relatives à l'exécution du mandat;
-e) l'absence aux cours de formation;
-f) l'incompétence en matière d'appréciation du bétail;
-g) l'indisponibilité.
-2
+<sup>1</sup> Les experts fonctionnent seuls ou en groupes de deux à quatre experts.
 
-Au terme de la période probatoire, le suppléant qui n'a pas fait preuve
-de compétences suffisantes dans l'exécution de sa tâche ne pourra pas
-être nommé expert; si les circonstances le justifient, le Département de
-l'Economie peut prolonger la période probatoire.
-3
+<sup>2</sup> Les chefs de groupe sont désignés par le Service de l'économie rurale.
 
-Les compétences du suppléant sont appréciées notamment sur la base
-d'un rapport écrit établi par le président et le vice-président de la
-commission d'experts ainsi que par les chefs de groupe.
-5. Démission
+<sup>3</sup> Durant leur période probatoire, les experts ne peuvent fonctionner seuls.
 
-Art. 9 La démission d'un expert ou d'un suppléant doit être présentée au
-Département de l'Economie par écrit au moins trois mois avant la fin de
-l'année en cours.
+###### Art. 12 Modalités d'appréciation
 
-Indemnités
+L'appréciation des animaux a lieu conformément aux directives établies par les fédérations suisses d'élevage et par le Service de l'économie rurale.
 
-Art. 10 1 Des indemnités de fonction et de déplacement sont versées aux
-experts et aux suppléants.
-2
+###### Art. 13 Opposition
 
-Les indemnités de fonction s'élèvent à 150 francs par jour pour les
-experts et 100 francs par jour pour les suppléants.
-3
+<sup>1</sup> Les décisions relatives à l'appréciation des animaux peuvent faire l'objet d'une opposition, qui doit être formulée séance tenante.
 
-Pour les demi-journées, la rémunération s'élève à 90 francs pour les
-experts et 60 francs pour les suppléants.
+<sup>2</sup> L'opposition est liquidée sur place, à l'issue du concours, par l'expert ou le groupe d'experts ayant procédé à l'appréciation.
 
-3
+###### Art. 14 Recours
 
-916.411.1
+<sup>1</sup> Les décisions rendues sur opposition peuvent faire l'objet d'un recours, qui doit être adressé par écrit dans les cinq jours au Service de l'économie rurale.
 
-4
+<sup>2</sup> Le recours est tranché par une commission de recours composée de deux à quatre experts.
 
-Les déplacements et la participation aux séances convoquées par le
-Service de l'économie rurale sont indemnisés selon les dispositions de
-l'ordonnance du 11 novembre 1980 concernant les indemnités journalières
-et de déplacements des membres de commissions cantonales2).
-Entrée en
-vigueur
+<sup>3</sup> Les membres de la commission de recours sont désignés de cas en cas par le Service de l'économie rurale, parmi les experts nommés par le Gouvernement conformément à l'article 5 ou parmi les experts d'autres cantons figurant sur une liste approuvée par le Département de l'Economie.
 
-Art. 11 La présente ordonnance entre en vigueur le 1er décembre 1995.
-Delémont, le 24 octobre 1995
+###### Art. 15 Procédure
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Pierre Kohler
-le chancelier : Sigismond Jacquod
+Au surplus sont applicables les dispositions du Code de procédure administrative[^2].
 
-1)
-2)
-3)
+###### Art. 16 Indemnisation
 
-4)
+<sup>1</sup> Lorsqu'ils fonctionnent en tant qu'experts ou qu'ils suivent les cours de formation continue au sens de l'article 7, les membres des commissions et de la commission de recours ont droit à une indemnité de 250 francs par jour et de 125 francs par demi-journée.
 
-RSJU 916.411
-RSJU 172.356
-Abrogé par le ch. l de l’ordonnance du 20 juin 2006, en vigueur depuis le 1er septembre
-2006
-Nouvelle teneur selon le ch. XXVI de l'ordonnance du 29 mai 2012 modifiant les actes
-législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
+<sup>2</sup> Les dispositions de l'ordonnance du 11 novembre 1980 concernant la durée des mandats et les indemnités journalières et de déplacement des membres de commissions cantonales[^3] sont applicables pour le surplus, notamment pour ce qui est des frais de déplacement et pour la participation aux séances convoquées par le Service de l'économie rurale.
 
-4
+###### Art. 17 Abrogation
+
+L'ordonnance du 24 octobre 1995 concernant l'organisation, le fonctionnement et l'indemnisation des commissions cantonales d'experts en matière d'appréciation d'animaux est abrogée.
+
+###### Art. 18 Entrée en vigueur
+
+La présente ordonnance entre en vigueur immédiatement.
+
+Delémont, le 22 octobre 2013
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Michel Probst Le chancelier : Jean-Christophe Kübler
+
+[^1]: RSJU 916.411
+[^2]: RSJU 175.1
+[^3]: RSJU 172.356
