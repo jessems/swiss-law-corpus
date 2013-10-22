@@ -3,13 +3,13 @@ jurisdiction: "AI"
 number: "411.012"
 title: "Landesschulkommissionsbeschluss zum Schulgesetz"
 lang: "de"
-version: "2013-03-12"
-source: "https://www.lexfind.ch/tolv/3263/de"
+version: "2013-10-23"
+source: "https://www.lexfind.ch/tolv/3269/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/997"
 format: "pdf"
 ---
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 1
 
 411.012
@@ -50,8 +50,8 @@ In die Einführungsklasse werden normal begabte Kinder aufgenommen, die voraussi
 1 Mit Revisionen vom 7. Dezember 2005, 30. August 2006, 27. September 2006, 27. Juni 2007,
 28. November 2007, 16. Januar 2008, 16. April 2008, 18. Juni 2008, 5. November 2008, 11. Februar
 2009, 18. März 2009, 28. Oktober 2009, 13. Januar 2010, 30. März 2010, 23. Juni 2010, 30. März
-2011, 25. Mai 2011, 22. Juni 2011, 6. Dezember 2011, 29. Februar 2012, 20. Juni 2012 und
-12. März 2013
+2011, 25. Mai 2011, 22. Juni 2011, 6. Dezember 2011, 29. Februar 2012, 20. Juni 2012, 12. März
+2013 und 23. Oktober 2013.
 2 Abschnitt eingefügt durch LdsKB vom 6. Dezember 2011.
 3 Eingefügt durch LdsKB vom 6. Dezember 2011.
 4 Nummerierung geändert durch LdsKB vom 6. Dezember 2011.
@@ -60,7 +60,7 @@ In die Einführungsklasse werden normal begabte Kinder aufgenommen, die voraussi
 
 Aufnahme
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -124,7 +124,7 @@ Art. 5
 Klassengrösse
 * Die Verwendung der männlichen Bezeichnungen gilt sinngemäss für beide Geschlechter.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 3
 
 411.012
@@ -180,7 +180,7 @@ orientieren.
 
 Schülerbeurteilung und Zeugnisse
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -246,7 +246,7 @@ Die Vorschulklasse kann nicht wiederholt werden.
 2 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
 3 Abgeändert (Abs. 1 und 2) durch LdsKB vom 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 5
 
 411.012
@@ -308,7 +308,7 @@ Die Aufnahme in die Kleinklasse erfolgt in der Regel zu Beginn des Schulsemester
 
 Aufnahmeverfahren
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -368,7 +368,7 @@ Schulische Heilpädagogin eingesetzt.
 2 Abschnitt eingefügt durch LdsKB vom 11. Februar 2009. Nummerierung geändert durch LdsKB vom
 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 7
 
 411.012
@@ -432,7 +432,7 @@ Privatschulen
 und die Erteilung
 von Privatunterricht
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -501,7 +501,7 @@ deutschen Sprache spätestens ein Jahr vor Beginn der Schulpflicht.
 Sie organisieren für diese Kinder Einführungskurse in der deutschen Sprache, die
 im Rahmen des Kindergartens erteilt werden.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 9
 
 411.012
@@ -568,7 +568,7 @@ b) auf Beginn des nächsten Schuljahres in die übernächste Primarklasse überz
 
 Verfahren
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -618,7 +618,7 @@ dergleichen während der Unterrichtszeit.
 2 Eingefügt durch LdsKB vom 23. Juni 2010 (Inkrafttreten: 1. Januar 2011).
 3 Abschnitt eingefügt durch LdsKB vom 22. Juni 2011.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 11
 
 411.012
@@ -676,7 +676,7 @@ und dem Schulrat zu gewährleisten.
 
 Aufgaben der Institution
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -735,7 +735,7 @@ Urlaubsgewährung
 Wird eine Freistellung von Unterrichtslektionen erteilt, entfällt ein weiterer Anspruch
 auf Urlaubstage nach Art. 89 Abs. 2, 4 und 5 dieses Beschlusses.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 13
 
 411.012
@@ -793,7 +793,7 @@ von der Fortbildungspflicht befreien.
 Umfang der
 Fortbildungspflicht
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -805,13 +805,13 @@ Anrechenbarkeit
 1
 
 Kantonale Kursangebote sowie Kurse und Tagungen, die in den Kursprogrammen
-des Kantons St.Gallen und Appenzell A.Rh. ausgeschrieben sind, werden an die
-Fortbildung angerechnet, sofern sie stufenbezogen sind.
+der Kantone St. Gallen und Appenzell A.Rh. ausgeschrieben sind, werden an die
+Fortbildungspflicht angerechnet und sind nicht bewilligungspflichtig, sofern sie unterrichtsspezifisch sind. Für Kurse der Weiterbildung Schweiz (swch) gilt die gleiche
+Regelung mit Ausnahme der bewilligungspflichtigen Kurse. Diese werden den Lehrpersonen mit einer durch das Schulamt erarbeiteten Liste mitgeteilt.
 2
 
-Kurse aus dem Kursprogramm Schule und Weiterbildung Schweiz (swch), alle
-Fremdsprachenaufenthalte und –kurse sowie Kurse und Tagungen weiterer Anbieter sind für die Anrechenbarkeit bewilligungspflichtig. Die Landesschulkommission
-erstellt jährlich eine Liste der nicht bewilligungsfähigen swch-Kurse.
+Alle Fremdsprachenaufenthalte und -kurse sowie Kurse und Tagungen weiterer
+Anbieter sind für die Anrechenbarkeit bewilligungspflichtig.
 3
 
 Die Tätigkeit in schulischen Arbeitsgruppen kann unter folgenden Bedingungen an
@@ -849,9 +849,9 @@ Die Spesenrechnungen der Lehrerschaft sind beim Schulamt einzureichen. Dieses
 visiert die Rechnungen und leitet sie den Schulkassieren zur Auszahlung weiter.
 
 1Abs. 1 geändert, Abs. 2 eingefügt, bisheriger Abs. 2 wird Abs. 3 und Abs. 4 aufgehoben durch LdsKB
-vom 22. Juni 2011.
+vom 22. Juni 2011. Abs. 1 und Abs. 2 geändert durch LdsKB vom 23. Oktober 2013.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 15
 
 411.012
@@ -905,7 +905,7 @@ c) garantierter Platz im Intensivfortbildungskurs der Erziehungsdirektorenkonfer
 
 Voraussetzungen
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -965,7 +965,7 @@ der aufnehmenden Schulgemeinde wird mit dem ordentlichen Ansatz subventioniert.
 
 Bei Nichterfüllung des Programms müssen die Kosten anteilsmässig, gemäss Entscheid der Landesschulkommission, zurückerstattet werden.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 17
 
 411.012
@@ -1017,7 +1017,7 @@ f) Vorlage der Abschlussarbeit.
 
 Vertrag
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -1077,7 +1077,7 @@ Leistungsnoten in der 2. bis 6. Primarklasse:
 
 1 Angefügt (Abs. 2) durch LdsKB vom 6. Dezember 2011.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 19
 
 6 = ausgezeichnet
@@ -1132,7 +1132,7 @@ Angewandtes Rechnen
 Mensch und Umwelt
 Schrift
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -1191,9 +1191,9 @@ Bei wesentlichen Änderungen in der Leistung und im Verhalten orientiert die Leh
 
 1 Eingefügt durch LdsKB vom 15. Dezember 2010 (Inkrafttreten: 1. Januar 2011).
 2 Neue Fassung durch LdsKB vom 28. Oktober 2009 (Inkrafttreten: 1. Februar 2010) und 30. März
-2010
+2010.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 21
 
 411.012
@@ -1255,7 +1255,7 @@ in einem Fach dispensieren. Ein entsprechender Vermerk ist im Zeugnis einzutrage
 Individuelle
 Lernziele
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -1322,7 +1322,7 @@ In Lebenskunde, Religionslehre, Musik und in den Wahlfächern sowie in den natur
 die Notengebung verzichtet werden. In diesem Fall ist "besucht" einzutragen. Unvollständig ausgefüllte Zeugnisse können von den Inhabern der elterlichen Sorge
 zurückgewiesen werden.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 23
 
 411.012
@@ -1381,7 +1381,7 @@ Fremdsprachen, Mathematik sowie Mensch und Umwelt die Note 3,8 nicht erreichen, 
 
 Promotionsordnung in der Sekundarschule
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -1436,7 +1436,7 @@ Eine Repetition auf freiwilliger Basis kann vom Schulrat der schulführenden Sch
 2 Abgeändert durch LdsKB vom 27. Juni 2007.
 3 Eingefügt durch LdsKB vom 30. März 2011 (Inkrafttreten: 1. August 2011).
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 25
 
 411.012
@@ -1502,7 +1502,7 @@ Prüfungselement
 1 Abgeändert (Abs. 1) durch LdsKB vom 30. August 2006 und 28. November 2007. Abs. 4 angefügt
 durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -1554,7 +1554,7 @@ direkt aus der Primarklasse und 10 - 15 % über die 1. Realklasse.
 
 Werden die Grenzwerte unter- oder überschritten, schlägt das Schulamt der Aufnahme- resp. der Landesschulkommission Massnahmen vor.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 27
 
 411.012
@@ -1599,7 +1599,7 @@ LdsKB vom 6. Dezember 2011.
 Aufgaben und
 Zuständigkeiten
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -1656,7 +1656,7 @@ Herbstferien an die Abteilungen mit leichteren Anforderungen zu versetzen.
 
 1 Abs. 2 eingefügt durch LdsKB vom 13. Januar 2010 (Inkrafttreten: 1. August 2010).
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 29
 
 411.012
@@ -1710,7 +1710,7 @@ b) Machbarkeit des Stundenplanes.
 Zuteilungen in
 die Stammklassen
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -1718,8 +1718,9 @@ Gesetzessammlung Appenzell I. Rh. – März 2013
 
 Art. 69d1
 Zuteilungen in
-die Leistungsniveaus und in das
-Gymnasium Appenzell
+die Leistungsniveaus und in
+das Gymnasium
+Appenzell
 
 Die Primarlehrkräfte reichen dem Schulrat nach Rücksprache mit den Inhabern der
 elterlichen Sorge und den Schülern einen Antrag über die Zuteilung in die Leistungsniveaus, bzw. in das Gymnasium Appenzell ein. Dabei berücksichtigen sie:
@@ -1762,12 +1763,12 @@ Mitte November
 Ende des ersten Schulsemesters
 Ende des Schuljahres.
 
-1 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008). Abgeändert (Ingress)
-durch LdsKB vom 12. März 2013.
+1 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008). Abgeändert durch
+LdsKB vom 12. März 2013.
 2 Abgeändert durch LdsKB vom 18. Juni 2008 (Inkrafttreten: 1. August 2008). Abgeändert durch
 LdsKB vom 12. März 2013.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 31
 
 411.012
@@ -1825,7 +1826,7 @@ Der Unterricht in den Kindergärten, der Klein- und Vorschulklassen sowie der Pr
 
 Blockzeiten
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -1893,7 +1894,7 @@ verbleiben in deren Eigentum.
 Art. 78
 Bestellwesen
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 33
 
 411.012
@@ -1949,7 +1950,7 @@ zu publizieren sind.
 
 Besondere Weisungen
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -2008,7 +2009,7 @@ Das Gesuch für eine Schnupperlehre während der Schulzeit ist dem Klassenlehrer
 einzureichen. Über das Gesuch entscheidet der Schulvorsteher zusammen mit dem
 Klassenlehrer.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 35
 
 411.012
@@ -2065,7 +2066,7 @@ Als schulfrei gelten auf jeden Fall:
 
 Urlaubstage
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -2121,7 +2122,7 @@ Für Absenzen aus andern Ursachen als den oben genannten, kann die Lehrkraft
 für je einen Tag Dispens erteilen, für einen Schüler gesamthaft höchstens drei Tage
 in einem Jahr. Dispensgesuche sind vorgängig an die Lehrkraft zu richten.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 37
 
 411.012
@@ -2175,7 +2176,7 @@ Altersstruktur der Lehrkräfte
 
 Kriterien
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -2231,7 +2232,7 @@ Grundbeitrag von Fr. 5'000.--.
 Oberegg
 1 Aufgehoben durch LdsKB vom 25. Mai 2011.
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 39
 
 411.012
@@ -2265,7 +2266,7 @@ Es besteht die Möglichkeit, die Leitungs- mit einer Lehrtätigkeit oder die Leh
 einer Leitungstätigkeit zu ergänzen.
 5
 
-Die mit der Leistungstätigkeit betraute Person kann von einer Schulgemeinde oder
+Die mit der Leitungstätigkeit betraute Person kann von einer Schulgemeinde oder
 mehreren zusammen angestellt sein und ist dieser oder diesen unterstellt.
 Art. 106
 Die Leitungsfunktion für Schulvorsteher kann die folgenden Bereiche umfassen:
@@ -2305,7 +2306,7 @@ Durchführung von Teamentwicklungsprojekten.
 Leitungsbereiche
 und Kompetenzen für Schulleitungen
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
@@ -2352,7 +2353,7 @@ Dieser Beschluss tritt nach Annahme durch die Landesschulkommission auf den
 
 1 Abgeändert (Nummerierung) durch LdsKB vom 20. Juni 2012 (Inkrafttreten: 1. August 2012).
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 41
 
 411.012
@@ -2400,7 +2401,7 @@ Arbeit mit Lerngruppen nach Auftrag der Lehrperson, Lern- und Aufgabenhilfe, Auf
 
 Aufgabenbereich
 
-Gesetzessammlung Appenzell I. Rh. – März 2013
+Gesetzessammlung Appenzell I. Rh. – Oktober 2013
 
 411.012
 
