@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "790.150"
 title: "Regolamento sugli impianti di trasporto in condotta di combustibili e carburanti liquidi o gassosi"
 lang: "it"
-version: "2013-05-17"
-source: "https://www.lexfind.ch/tolv/113912/it"
+version: "2013-10-25"
+source: "https://www.lexfind.ch/tolv/113913/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20991"
 format: "pdf"
 ---
@@ -54,9 +54,10 @@ dell’energia.
 Capitolo terzo
 Impianti di competenza cantonale
 Obbligo di licenza
+4
 Art. 3
 La costruzione e l’esercizio degli impianti sono sottoposti all’obbligo di licenza (art. 42
-LITC), riservata la possibilità di esonero di cui all’art. 13.
+LITC). Sono riservate le procedure speciali previste agli art. 13 e 13a.
 Licenza di costruzione
 a) domanda
 1La domanda di costruzione deve essere presentata in 5 esemplari ai Servizi generali
@@ -64,17 +65,17 @@ Art. 4
 corredata da tutti i documenti previsti dalle direttive emanate dalla Società Svizzera dell’Industria
 del Gas e delle Acque (SSIGA) ed in particolare dalla direttiva G2.
 2I piani devono essere presentati anche in formato digitale.
-b) pubblicazione e opposizioni
 1
 
 RS 746.1
 RS 746.11
 3
 RS 746.12
+4
+Art. modificato dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 436.
 2
 
-1
-
+b) pubblicazione e opposizioni
 1I Servizi generali dispongono la pubblicazione della domanda presso le cancellerie dei
 Art. 5
 Comuni toccati dall’impianto. Il periodo di pubblicazione è di 30 giorni. Della pubblicazione è dato
@@ -84,7 +85,6 @@ opposizione al rilascio della licenza di costruzione presso i Servizi generali. 
 fare opposizione i Comuni e le organizzazioni costituite da almeno 10 anni cui compete, in base
 agli statuti, la salvaguardia dei beni tutelati dalla legge. Chi non fa opposizione è escluso dal
 seguito della procedura.
-
 c) esame della domanda e decisione
 1I Servizi generali raccolgono i preavvisi dei servizi specializzati.
 Art. 6
@@ -133,28 +133,39 @@ b) se non sono o cessano d’essere adempiute le condizioni per il conferimento;
 c) in caso di inosservanza delle prescrizioni in vigore, delle esigenze durante l’esercizio o delle
 istruzioni dell’autorità di vigilanza.
 2Restano inoltre riservate le sanzioni di cui agli art. 44 segg. LITC.
-Esonero dalle licenze di costruzione e
-d’esercizio dell’impianto
+Impianti con pressione d’esercizio fino a 1 bar
+5
 
-2
+5
+
+Nota marginale modificata dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 436.
+
+6
 
 1Per gli impianti con pressione d’esercizio fino a 1 bar, l’impresa di trasporto in
 Art. 13
 condotta (in seguito: impresa) può richiedere ai Servizi generali di essere esonerata dalla
-procedura di licenza di costruzione e d’esercizio dell’impianto ai sensi degli art. 4-9 se:
+procedura di licenza di costruzione e d’esercizio dell’impianto ai sensi degli art. 4, 5, 6 e 9 se:
 a) dispone di un sistema di qualità che gli consente di rispettare le esigenze legali e tecniche in
 materia di sicurezza per la costruzione e l’esercizio della sua rete del gas con una pressione
 di esercizio fino a 5 bar e
 b) fa certificare il sistema di qualità dalla SSIGA almeno ogni tre anni.
-2Per la realizzazione dei singoli impianti è comunque necessaria la procedura di notifica ai sensi
-della legge edilizia cantonale del 13 marzo 1991.
-3L’esonero dalle licenze di costruzione e d’esercizio non dispensa dall’ossequio degli art. 10 - 12
-né da ogni altra procedura di autorizzazione eventualmente necessaria, segnatamente quelle per
-l’uso del suolo pubblico.
-4La SSIGA consegna annualmente, entro il 31 gennaio, ai Servizi generali un rapporto relativo alle
-certificazioni realizzate secondo il cpv. 1. In caso di mancata certificazione ne dà immediato avviso
-ai Servizi generali che revocano l’esonero.
+2L’esonero dalle licenze di costruzione e d’esercizio non dispensa dall’ossequio degli art. 7, 8, 10,
+11 e 12 né da ogni altra procedura di autorizzazione eventualmente necessaria, segnatamente
+quelle per l’uso del suolo pubblico.
+3La SSIGA consegna annualmente, entro il 31 gennaio, ai Servizi generali un rapporto relativo alle
+certificazioni realizzate secondo il cpv. 1 lett. b. In caso di mancata certificazione ne dà immediato
+avviso ai Servizi generali che revocano l’esonero.
 
+Allacciamenti
+7
+Art. 13a 1Per gli allacciamenti alle condotte principali (definite secondo la direttiva G1) lunghi
+fino a 15 ml e aventi un diametro nominale fino a 65 mm (DN 65) l’impresa che adempie
+cumulativamente i requisiti stabiliti all’art. 13 cpv. 1 lett. a) e b) è esonerata dalla procedura di
+licenza di costruzione ai sensi degli art. 4, 5 e 6.
+2L’inizio dei lavori di costruzione è però subordinato all’approvazione della documentazione
+tecnica da parte della SSIGA.
+3La procedura di licenza di esercizio è retta dagli art. 9 e seguenti.
 Tasse e spese
 1Le licenze di costruzione e di esercizio e i successivi controlli tecnici sono soggetti al
 Art. 14
@@ -188,13 +199,14 @@ realizzati sino all’entrata in vigore del presente regolamento.
 Entrata in vigore
 Art. 18
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-4
+8
 esecutivi ed entra immediatamente in vigore.
+6
+
+Art. modificato dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 436.
+Art. introdotto dal R 22.10.2013; in vigore dal 25.10.2013 - BU 2013, 436.
+8
+Entrata in vigore: 17 maggio 2013 - BU 2013, 235.
+7
 
 Pubblicato nel BU 2013, 235.
-
-4
-
-Entrata in vigore: 17 maggio 2013 - BU 2013, 235.
-
-3
