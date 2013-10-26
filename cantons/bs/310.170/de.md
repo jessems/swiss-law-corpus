@@ -1,226 +1,223 @@
 ---
 jurisdiction: "BS"
 number: "310.170"
-title: "Verordnung betreffend Gebühren für Berufsausübende im Gesundheitsbereich und für Bewilligungen für medizinische Institute und Spitäler sowie Alters- und Pflegeheime"
+title: "Verordnung über die Gebühren im Gesundheitswesen"
 lang: "de"
-version: "2007-03-25"
-source: "https://www.lexfind.ch/tolv/19264/de"
+version: "2013-10-27"
+source: "https://www.lexfind.ch/tolv/19269/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4468"
 format: "pdf"
 ---
 
-Gebühren für Medizinalpersonen: Verordnung
+Gebühren im Gesundheitswesen: Verordnung
 
 310.170
 
-Verordnung betreffend Gebühren für Berufsausübende im
-Gesundheitsbereich und für Bewilligungen für medizinische
-Institute und Spitäler sowie Alters- und Pflegeheime
-(Gebührenverordnung Gesundheitsbereich) 1 )
-Vom 15. September 1992 (Stand 25. März 2007)
+Verordnung über die Gebühren im Gesundheitswesen
+Vom 22. Oktober 2013 (Stand 27. Oktober 2013)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf das Gesetz betreffend Ausübung der Berufe der Medizinalpersonen und der Komplementärmedizin vom 26. Mai 1879 2), § 7 des Spitalgesetzes vom 26. März 1981 3) sowie § 4 des Gesetzes über die Verwaltungsgebühren vom 9. März 1972 4),
+gestützt auf Art. 34 Abs. 4 und Art. 65 Abs. 1 des Bundesgesetzes
+über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG)
+vom 15. Dezember 2000 1), §§ 4 und 5 des Gesetzes über die Verwaltungsgebühren vom 9. März 1972 2), § 65 des Gesundheitsgesetzes
+(GesG) vom 21. September 2011 3) und § 51a des Gesetzes über die
+Krankenversicherung im Kanton Basel-Stadt (GKV) vom 15. November 1989 4),
 beschliesst:
 
-§ 1. 5 )
+I. Bewilligungspflichtige Tätigkeiten und Betriebe
+§ 1.
 
-Bewilligungen für Ärztinnen und Ärzte, Zahnärztinnen und Zahnärzte sowie Tierärztinnen und Tierärzte
+Selbstständige Berufsausübung
 
-Für die Bewilligung zur Ausübung des Berufes als Ärztin oder Arzt,
-Zahnärztin oder Zahnarzt, Tierärztin oder Tierarzt werden folgende Gebühren erhoben:
+Die Gebühr für die Bewilligung zur selbstständigen Berufsausübung
+gemäss § 30 GesG beträgt für:
 a)
-Für die freiberufliche Tätigkeit
-CHF 350
+universitäre Medizinalberufe gemäss Art. 2 Bundesgesetz
+über die universitären Medizinalberufe (MedBG) vom 23.
+Juni 2006 sowie Psychologieberufe gemäss Art. 2 Bundesgesetz über die Psychologieberufe (PsyG) vom 18. März 2011 Fr.
+700
 b)
-Für die Tätigkeit als Stellvertreterin oder Stellvertreter bzw. als Assistentin oder Assistent einer freipraktizierenden Ärztin oder eines freipraktizierenden Arztes
-CHF 110
+Berufe und Tätigkeiten in den Gebieten Augenoptik, Dentalhygiene, Drogerie, Ergotherapie, Ernährungsberatung, Logopädie, medizinische Massage, Physiotherapie, Podologie, Gesundheits- und Krankenpflege, Zahnprothetik, Geburtshilfe
+sowie des Rettungswesens
+Fr. 400
 c)
-Für die Tätigkeit an nicht-staatlichen Spitälern
-CHF 150
-d) 6 ) Für die bewilligungspflichtige Tätigkeit der Fortpflanzungsmedizin gemäss Bundesgesetz über die
-medizinisch unterstützte Fortpflanzung (Fortpflanzungsmedizingesetz) vom 18. Dezember 1998
-CHF 350
-e) 7) Für die Inspektion gemäss § 12 Fortpflanzungsmedizingesetz wird je nach Aufwand eine Gebühr erhoben von
-CHF 1'000
-bis
-CHF 3'000
-
+das Führen eines medizinischen Laboratoriums
+Fr. 700
+d)
+nicht ärztliche alternativ- und komplementärmedizinische
+Berufe und Tätigkeiten
+Fr. 400
+2
+Die Gebühren gemäss Abs. 1 gelten auch für die Bewilligung des Erbringens von medizinischen Ferndienstleistungen auf diesen Gebieten
+(§ 30 Abs. 1 Bst. e GesG).
+3
+Ist die Bewilligungsnehmerin oder der Bewilligungsnehmer bereits
+in einem anderen Kanton zugelassen, wird keine Gebühr erhoben.
 1
 
-1)
-
-Titel in der Fassung des RRB vom 13. 7. 1999 (wirksam seit 1. 7. 1999, publiziert
-am 17. 7. 1999).
-2)
-Dieses Gesetz ist aufgehoben.
-3)
-Dieses Gesetz ist aufgehoben.
-4)
+SR 812.21.
 SG 153.800.
-5)
-§ 1: Abs. 1 lit. a in der Fassung des RRB vom 13. 7. 1999 (wirksam seit 1. 7. 1999,
-publiziert am 17. 7. 1999).
-6)
-§ 1 Abs. 1 lit. d beigefügt durch RRB vom 17. 12. 2002 (wirksam seit 22. 12.
-2002).
-7)
-§ 1 Abs. 1 lit. e beigefügt durch RRB vom 17. 12. 2002 (wirksam seit 22. 12.
-2002).
+SG 300.100.
+4)
+SG 834.400.
+1)
+2)
+3)
+
 1
 
 310.170
+§ 2.
 
 Medizinalpersonen / Komplementärmedizin
 
-f) 8
+Eingeschränkte Berufsausübung
 
-Für die Bewilligung zum Detailhandel mit tierärztlichen Arzneimitteln durch Tierärztinnen und Tierärzte wird eine Gebühr erhoben von
-CHF 150
-2
-Bewilligungen zur ärztlichen Tätigkeit an staatlichen Spitälern sowie
-staatlichen Zahnkliniken werden unentgeltlich erteilt.
-§ 2. 9 )
-
-Bewilligungen für Apothekerinnen und Apotheker
-
-Für die Bewilligung zur Ausübung des Berufs als Offizinapothekerin oder
-Offizinapotheker wird eine Gebühr erhoben von CHF 350.
-2
-Für die Visitation einer Apotheke anlässlich ihrer Eröffnung oder nach
-einem Umbau wird je nach Zeitaufwand eine Gebühr erhoben von
-CHF 300 bis CHF 1'500.
+Die Gebühr für die Bewilligung der eingeschränkten Berufsausübung nach § 8 Verordnung über die Fachpersonen und Betriebe im
+Gesundheitswesen (Bewilligungsverordnung) vom 6. Dezember 2011
+beträgt die Hälfte der Gebühren gemäss § 1.
 1
 
 § 3.
 
-Bewilligung für Chiropraktorinnen und Chiropraktoren
+Betriebe
 
-Für die Bewilligung zur Tätigkeit als Chiropraktorin oder als Chiropraktor
-werden folgende Gebühren erhoben:
-CHF 350
-a) 10 ) Für die freiberufliche Tätigkeit
+Die Gebühr für eine Betriebsbewilligung gemäss § 36 GesG beträgt
+für:
+a)
+Spitäler
+Fr. 700-7'000
 b)
-Für die Tätigkeit als Stellvertreterin oder Stellvertreter bzw. als Assistentin oder Assistent einer
-freipraktizierenden Chiropraktorin oder eines
-freipraktizierenden Chiropraktors
-CHF 110
-
+Pflegeheime
+Fr. 700-3'500
+c)
+Organisationen der spitalexternen Gesundheits- und Krankenpflege
+Fr. 400-2'000
+d)
+ambulante Einrichtungen in den Gebieten der universitären
+Medizinalberufe gemäss Art. 2 MedBG sowie der Psychologieberufe gemäss Art. 2 PsyG
+Fr. 700-3'500
+e)
+ambulante Einrichtungen in den Gebieten Augenoptik, Dentalhygiene, Drogerie, Ergotherapie, Ernährungsberatung, Logopädie, medizinische Massage, Physiotherapie, Podologie,
+Zahnprothetik, Geburtshilfe sowie nicht ärztliche Alternativund Komplementärmedizin
+Fr. 400-2'000
+f)
+Geburtshäuser
+Fr. 400-2'000
+g)
+Apotheken
+Fr. 700-3'500
+h)
+medizinische Laboratorien
+Fr. 700-3'500
+i)
+Rettungsdienste
+Fr. 700-3'500
+2
+Die Gebühren gemäss Abs. 1 gelten auch für die Betriebsbewilligung
+von Organisationen, die medizinische Ferndienstleistungen auf diesen
+Gebieten anbieten (§ 36 Abs. 1 Bst. f GesG).
+3
+Ist die Bewilligungsnehmerin oder der Bewilligungsnehmer bereits
+in einem anderen Kanton zugelassen, wird keine Gebühr erhoben.
 1
 
 § 4.
 
-Bewilligung für Psychotherapeutinnen und Psychotherapeuten
+Stellvertretungsbewilligung
 
-Für die Bewilligung zur Tätigkeit als selbständige Psychotherapeutin oder
-selbständiger Psychotherapeut wird eine Gebühr (nach Aufwand) erhoben
-von
-CHF 600 bis CHF 800
-
+Die Gebühr für die Bewilligung der Tätigkeit als Stellvertreterin
+oder Stellvertreter gemäss § 29 Abs. 1 Bewilligungsverordnung beträgt
+Fr. 150.
 1
 
-§ 5. 11 )
+§ 5.
 
-Bewilligungen für nicht-ärztliche Medizinalberufe und für Berufe
-(Medizinsysteme) der Komplementärmedizin
+Herstellungsbewilligung
 
-Für Bewilligungen zur Ausübung eines nicht-ärztlichen Medizinalberufes
-oder eines bewilligungspflichtigen Berufes bzw. Medizinsystems der nichtärztlichen Komplementärmedizin werden folgende Gebühren erhoben:
-a) 12) Für die selbständige Tätigkeit gemäss
-§ 3 der Verordnung über die Ausübung
-nicht-ärztlicher Medizinalberufe vom
-5. Januar 1999
-CHF 150
-
+Die Gebühr für die Bewilligung der Herstellung von Arzneimitteln
+gemäss § 5 Abs. 1 Heilmittelverordnung vom 6. Dezember 2011 beträgt:
+a)
+für die Herstellung von Zytostatika
+Fr. 600
+b)
+für die Herstellung von allen anderen Arzneimitteln Fr. 400
 1
 
-8)
+§ 6.
 
-§ 1 Abs. 1 lit. f eingefügt durch RRB vom 20. 3. 2007 (wirksam seit 25. 3. 2007).
-§ 2 in der Fassung des RRB vom 13. 7. 1999 (wirksam seit 1. 7. 1999, publiziert
-am 17. 7. 1999).
-10)
-§ 3 lit. a in der Fassung des RRB vom 13. 7. 1999 (wirksam seit 1. 7.
-1999, publiziert am 17. 7. 1999).
-11)
-§ 5: Titel und Einleitungssatz in der Fassung des RRB vom 13. 7. 1999
-(wirksam seit 1. 7. 1999, publiziert am 17. 7. 1999).
-12)
-§ 5 lit. a in der Fassung des RRB vom 13. 7. 1999 (wirksam seit 1. 7.
-1999, publiziert am 17. 7. 1999).
-9)
+Detailhandelsbewilligung und Abgabebewilligung
+
+Die Gebühr für die Bewilligung des Detailhandels mit Arzneimitteln
+oder Tierarzneimitteln gemäss § 18 Heilmittelverordnung beträgt
+Fr. 400.
+1
 
 2
+
+Gebühren im Gesundheitswesen: Verordnung
 
 310.170
 
-Gebühren für Medizinalpersonen: Verordnung
-
-b) 13) Für bewilligungspflichtige Berufe bzw.
-Medizinsysteme der Komplementärmedizin gemäss Verordnung über die
-nichtärztliche Komplementärmedizin
-vom 22. Juni 1999:
-Für die selbstständige Tätigkeit
-Für die unselbstständige Tätigkeit
-c) 14) Für die Bewilligung zur Führung einer
-Drogerie werden folgende Gebühren
-erhoben:
-Bewilligung
-Für die Visitation der Drogerie
-Für die Herstellung von Heilmitteln
-nach GMP in kleinen Mengen werden
-folgende Gebühren erhoben:
-Bewilligungsgebühr
-Visitationsgebühr (je nach Aufwand)
-d) 15) Für die Bewilligung zum Detailhandel
-mit tierärztlichen Arzneimitteln in
-Zoo- und Imkerfachgeschäften sowie
-in anderen Detailhandelsgeschäften
-wird eine Gebühr erhoben von
-§ 6.
-
-CHF 300
-CHF 200
-
-CHF 350
-CHF 200 bis CHF 1'000
-
-CHF 350
-CHF 200 bis CHF 1'500
-
-CHF 250
-
-Bewilligungen für medizinische Laboratorien und Institute
-
-Für die Bewilligung zum Betrieb eines medizinischen Laboratoriums oder
-eines therapeutischen Institutes werden folgende Gebühren erhoben:
-a)
-Medizinisch-chemische, hämatologische oder ähnliche Laboratorien:
-Für die allfällige Prüfung über die
-notwendigen Fachkenntnisse inklusive
-Bewilligung (nach Aufwand)
-CHF 560 bis CHF 860
-Für die Bewilligung allein
-CHF 300
-b)
-Therapeutische Institute:
-Für die Bewilligung (nach Aufwand)
-CHF 350 bis CHF 720
+Die Gebühr für die Bewilligung der Abgabe von Heilmitteln an Ausstellungen und Messen gemäss § 23 Heilmittelverordnung beträgt Fr.
+200.
 2
-Für einfache Änderungen solcher Bewilligungen wird eine Gebühr erhoben von
-CHF 80
+
+§ 7.
+
+Versandhandelsbewilligung
+
+Die Gebühr für die Bewilligung des Versandhandels mit Arzneimitteln gemäss § 17 Heilmittelverordnung beträgt Fr. 500 bis 2’000.
 1
 
-13)
+§ 8.
 
-14)
+Betäubungsmittelbewilligung
 
-15)
+Die Gebühr für die Bewilligung des Anbaus, des Bezugs, der Lagerung und der Verwendung von Betäubungsmitteln nach Art. 14
+BetmG beträgt Fr. 200 bis 1'000.
+2
+Die Gebühr für den Bezug von Betäubungsmittelrezeptblöcken beträgt Fr. 30 pro Rezeptblock.
+1
 
-§ 5 lit. b in der Fassung des RRB vom 14. 8. 2001 (wirksam seit 19. 8.
-2001).
-§ 5 lit. c (beigefügt durch RRB vom 7. 9. 2004) in der Fassung des RRB
-vom 20. 3. 2007 (wirksam seit 25. 3. 2007).
-§ 5 lit. d beigefügt durch RRB vom 20. 3. 2007 (wirksam seit 25. 3. 2007).
+§ 9.
+
+Bewilligung zur Lagerung von Blut und Blutprodukten
+
+Die Gebühr für die Bewilligung zur Lagerung von Blut und Blutprodukten gemäss § 16 Heilmittelverordnung beträgt Fr. 400.
+2
+Die Gebühr für die Erneuerung der Bewilligung beträgt Fr. 200.
+1
+
+§ 10.
+
+Fortpflanzungsmedizin
+
+Die Gebühr für die Bewilligung der Tätigkeiten in der Fortpflanzungsmedizin gemäss Art. 8 Bundesgesetz über die medizinisch unterstützte Fortpflanzung (Fortpflanzungsmedizingesetz, FMedG) vom 18.
+Dezember 1998 beträgt Fr. 700.
+1
+
+II. Bewilligungsänderungen
+§ 11.
+
+Veränderte Verhältnisse
+
+Die Gebühr für die Änderung einer Bewilligung aufgrund von veränderten Verhältnissen nach § 20 Abs. 2 Bewilligungsverordnung beträgt:
+a)
+für die selbstständige Berufsausübung
+Fr. 200
+b)
+für Betriebsbewilligungen
+Fr. 200-500
+1
+
+III. Meldungen und Bescheinigungen
+§ 12.
+
+Meldungen
+
+Die Gebühr für Meldungen von Fachpersonen und Betrieben in den
+Gebieten Augenoptik und nicht ärztliche Alternativ- und Komplementärmedizin im bewilligungsfreien Bereich gemäss § 7 Abs. 2 Bewilligungsverordnung beträgt Fr. 100.
+1
 
 3
 
@@ -228,113 +225,109 @@ vom 20. 3. 2007 (wirksam seit 25. 3. 2007).
 
 Medizinalpersonen / Komplementärmedizin
 
-§ 6a. 16 ) Bewilligungen zur gewerbsmässigen Tätigkeit im Bereich der
-spitalexternen Krankenpflege
-Für die Bewilligung zur gewerbsmässigen Tätigkeit im Bereich der spitalexternen Krankenpflege werden folgende Gebühren erhoben:
-a) 17 für die selbständige Tätigkeit einer Einzelperson
-CHF 150
-b)
-für privatwirtschaftlich organisierte
-Institutionen und Betriebe
-(je nach Aufwand)
-CHF 300 bis CHF 800
+Die Gebühr für Meldungen von Stellvertretungen und Assistenzen
+gemäss § 29 Abs. 2 und 3 sowie § 30 Abs. 2 Bewilligungsverordnung
+beträgt Fr. 100.
 2
-Für Änderungen von Bewilligungen wird eine
-Gebühr erhoben von
-CHF 120 bis CHF 300
-1
 
-§6b. 18)
+§ 13.
 
-Bewilligungen für Alters- und Pflegeheime
+Bescheinigungen
 
-Für Bewilligungen für Alters- und Pflegeheime werden folgende Gebühren erhoben:
-a)
-Für die Eröffnung und Führung eines
-Heimes gemäss § 2 der Verordnung
-betreffend den Betrieb von Alters- und
-Pflegeheimen vom 11. Dezember 1990
-CHF 500
-b)
-Für die Änderung einer Bewilligung
-CHF 120 bis CHF 300
-
-1
-
-§ 7. 19)
-
-Spitalbewilligungen
-
-Für die Bewilligung zum Betrieb eines Spitals werden folgende Gebühren
-erhoben:
-a)
-Für die Betriebsaufnahme (je nach
-Aufwand)
-CHF 720 bis CHF 1'500
-b)
-Für einfache Änderungen einer vorhandenen Bewilligung
-CHF 150
+Die Gebühr für die Ausstellung einer Unbedenklichkeitsbescheinigung (Certificate of good standing) beträgt Fr. 75.
 2
-Für die Bewilligung zur Herstellung von Zytostatika in Spitalapotheken
-werden folgende Gebühren erhoben:
-a)
-Bewilligungsgebühr
-CHF 350
-b)
-Visitationsgebühr (je nach Aufwand)
-CHF 1'500 bis CHF 2'500
+Die Gebühr für die Beglaubigung von ärztlichen Zeugnissen oder
+Rezepten beträgt Fr. 30.
 1
 
-16)
+IV. Inspektionen, Kontrollen, Prüfungen
+§ 14.
 
-§ 6a samt Titel beigefügt durch § 19 lit. c der SpitexV vom 1. 2. 1994
-(wirksam seit 6. 2. 1994).
-17)
-§ 6a Abs. 1 lit. a in der Fassung des RRB vom 13. 7. 1999 (wirksam seit
-1. 7. 1999, publiziert am 17. 7. 1999).
-18)
-§ 6b beigefügt durch RRB vom 13. 7. 1999 (wirksam seit 1. 7. 1999,
-publiziert am 17. 7. 1999).
-19)
-§ 7 Abs. 2 beigefügt durch RRB vom 20. 3. 2007 (wirksam seit 25. 3.
-2007).
+Inspektionen und Kontrollen
+
+Die Gebühr für Inspektionen und Kontrollen im Rahmen des
+Vollzugs der eidgenössischen und kantonalen Medizinal- und Heilmittelgesetzgebung richtet sich nach dem Zeitaufwand. Der Stundenansatz beträgt Fr. 200.
+2
+Die Gebühr für Inspektionen gemäss Art. 12 FMedG beträgt
+Fr. 1'000 bis Fr. 3’000. Für alle anderen Inspektionen und Kontrollen
+beträgt die Gebühr Fr. 300 bis Fr. 2'000.
+3
+Wird die Inspektion durch das Regionale Heilmittelinspektorat
+Nordwestschweiz (RHI) durchgeführt, richtet sich die Gebühr nach
+dessen Gebührenreglement vom 22. März 2004.
+1
+
+§ 15.
+
+Prüfungen in nicht ärtzlicher Alternativ- und Komplementärmedizin
+
+Die Gebühr für Prüfungen in nicht ärztlicher Alternativ- und Komplementärmedizin gemäss § 53 Bewilligungsverordnung beträgt:
+a)
+für die schriftliche Prüfung
+Fr. 500
+b)
+für die mündliche Prüfung
+Fr. 500
+1
+
+V. Tarifaufsicht
+§ 16.
+
+Tariffestsetzung sowie Genehmigung und Verlängerung
+von Tarifverträgen
+
+Die Spruchgebühr gemäss § 51a Abs. 3 GKV kann ganz oder teilweise erlassen werden:
+a)
+wenn sie für die am Verfahren beteiligte Partei eine unverhältnismässige wirtschaftliche Belastung darstellt; oder
+b)
+wenn sie für mehrere Verfahren derselben Art geschuldet ist,
+die sich inhaltlich gleichen und in der gleichen Tarifperiode
+rechtshängig gemacht worden sind.
+1
 
 4
 
-Gebühren für Medizinalpersonen: Verordnung
-
-§ 8. 20 )
+Gebühren im Gesundheitswesen: Verordnung
 
 310.170
 
-Ausstellung von Bescheinigungen
-
-Für die Ausstellung einer Bescheinigung über die erfolgreiche Absolvierung eines Kurses oder einer Prüfung durch Ausübende eines nichtärztlichen Medizinalberufes wird vom Gesundheitsdepartement 21) (Gesundheitsdienst 22)) eine Kanzleigebühr von CHF 30 erhoben.
-
-1
-
-§ 9.
-
-Aufhebung bisherigen Rechts und Inkrafttreten
-
-Diese Verordnung ersetzt die Verordnung betreffend Gebühren für Medizinalpersonen und für Bewilligungen für medizinische Institute und Spitäler
-vom 26. Oktober 1982.
+Die Gebühr für die Verfahren der Genehmigung und der Verlängerung von Tarifverträgen gemäss Art. 46 Abs. 4 und Art. 47 Abs. 3 des
+Bundesgesetzes über die Krankenversicherung (KVG) vom 18. März
+1994 beträgt pro Parteiseite des Tarifvertrages Fr. 75.
 2
-Diese Verordnung ist zu publizieren; sie wird sofort wirksam. 23 )
+
+VI. Änderung und Aufhebung bisherigen Rechts
+§ 17.
+Folgende Erlasse werden geändert: 5)
+a)
+Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen (Bewilligungsverordnung) vom 6. Dezember
+2011 6);
+b)
+Heilmittelverordnung vom 6. Dezember 2011 7).
+2
+Folgende Erlasse werden aufgehoben:
+a)
+Verordnung betreffend Gebühren für Berufsausübende im
+Gesundheitsbereich und für Bewilligungen für medizinische
+Institute und Spitäler sowie Alters- und Pflegeheime (Gebührenverordnung Gesundheitsbereich) vom 15. September 1992;
+b)
+Verordnung betreffend Gebühren des Desinfektionsdienstes
+des Gesundheitsamtes Basel-Stadt vom 15. November 1994;
+c)
+Verordnung über die Gebühren der Prüfung in nicht ärztlicher Alternativ- und Komplementärmedizin vom 6. Dezember 2011.
 1
 
-20)
+VII. Schlussbestimmung
 
-§ 8 in der Fassung des RRB vom 13. 7. 1999 (wirksam seit 1. 7. 1999,
-publiziert am 17. 7. 1999).
-§ 8: Umbenennung «Sanitätsdepartement des Kantons Basel-Stadt» in
-«Gesundheitsdepartement des Kantons Basel-Stadt» durch RRB vom 21. 6. 2005
-(wirksam seit 1. 7. 2005).
-22)
-§ 8: Umbenennung des «Gesundheitsamtes» in «Gesundheitsdienste»
-gemäss RRB vom 28. 11. 2000.
-23)
-Wirksam seit 20. 9. 1992.
-21)
+Diese Verordnung ist zu publizieren. Sie wird sofort wirksam. 8)
+
+Diese Änderungen werden hier nicht abgedruckt.
+SG 310.120.
+SG 340.100.
+8)
+Wirksam seit 27. 10. 2013.
+5)
+6)
+7)
 
 5
