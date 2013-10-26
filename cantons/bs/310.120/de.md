@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "310.120"
 title: "Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.120/versions/2471/show_as_json"
+version: "2013-10-27"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/310.120/versions/2829/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4394"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Fachpersonen und Betriebe im Gesundheitswesen
 
 (Bewilligungsverordnung)
 
-Vom 6. Dezember 2011 (Stand 1. Januar 2012)
+Vom 6. Dezember 2011 (Stand 27. Oktober 2013)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -64,7 +64,7 @@ beschliesst:
 - e) Apotheken;
 - f) Drogerien;
 - g) Augenoptikerbetriebe;
-- h) medinzinische Laboratorien;
+- h) medizinische Laboratorien;
 - i) Rettungsdienste.
 
 ###### § 5 Gesundheitsschutz
@@ -603,14 +603,7 @@ beschliesst:
 
 ## XI.1. Gebühren
 
-###### § 54
-
-<sup>1</sup> Bis zu einer Revision der Verordnung betreffend Gebühren für Berufsausübende im Gesundheitsbereich und für Bewilligungen für medizinische Institute und Spitäler sowie Alters- und Pflegeheime (Gebührenverordnung Gesundheitsbereich) vom 15. September 1992 gelten zusätzlich folgende Gebühren:
-
-- a) Die Gebühr für eine Betriebsbewilligung beträgt maximal das Zwanzigfache der Gebühr für eine Bewilligung zur selbstständigen Berufsausübung des jeweiligen Fachgebiets.
-- b) Die Gebühr für die Einschränkung der Bewilligung zur selbstständigen Berufsausübung nach § 8 beträgt die Hälfte der Gebühr für eine Bewilligung zur selbstständigen Berufsausübung des jeweiligen Fachgebiets.
-- c) Die Gebühr für die Entgegennahme und Bearbeitung von Meldungen nach §§ 7 Abs. 2 und 20 Abs. 1 beträgt je nach Aufwand CHF 40 bis CHF 350.
-- d) Die Gebühr für die Bewilligung zur selbstständigen Berufsausübung in den Gebieten der Zahnprothetik und des Rettungswesens beträgt CHF 150; für die Gebühr einer Betriebsbewilligung im entsprechenden Gebiet gilt Bst. a sinngemäss.
+###### § 54 \* …
 
 ## XI.2. Stellvertretung Drogerie
 
@@ -689,12 +682,14 @@ KB 10.12.2011
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 06.12.2011 | 01.01.2012 | Erlass | Erstfassung | KB 10.12.2011 |
+| 22.10.2013 | 27.10.2013 | § 54 | aufgehoben | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.12.2011 | 01.01.2012 | Erstfassung | KB 10.12.2011 |
+| § 54 | 22.10.2013 | 27.10.2013 | aufgehoben | - |
 
 [^1]: SG 300.100.
 [^2]: SR 811.11.
