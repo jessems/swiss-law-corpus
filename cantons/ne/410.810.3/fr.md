@@ -1,134 +1,271 @@
 ---
 jurisdiction: "NE"
 number: "410.810.3"
-title: "Arrêté sur l'orientation scolaire et professionnelle"
+title: "Règlement d'application de la loi sur l'orientation scolaire et professionnelle"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/63860/fr"
+version: "2013-10-30"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/410.810.3.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12200"
-format: "pdf"
+format: "portal-html"
 ---
 
-410.810.3
-14
-décembre
-1981
+30 octobre 2013
 
-Arrêté
-sur l'orientation scolaire et professionnelle1)
+Règlement d'application de la loi sur l'orientation scolaire et professionnelle (RLOSP)
 
-Etat au
-er
-1 août 2013
+[^1]
 
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi fédérale sur la formation professionnelle, du 19 avril 1978 2) et son
-ordonnance d'exécution, du 7 novembre 19793);
-vu la loi sur l'enseignement primaire, du 18 novembre 19084);
-vu la loi sur l'enseignement secondaire, du 22 avril 19195), révisée notamment
-le 10 décembre 1962;
-considérant qu'il y a lieu de préciser les buts et l'organisation de l'orientation
-scolaire et professionnelle;
-sur la proposition du conseiller d'Etat, chef du département de l'Instruction
-publique,
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+
+vu la loi fédérale sur la formation professionnelle (LFPr), du 13 décembre 2002[^2];
+
+vu l'ordonnance fédérale sur la formation professionnelle (OFPr), du 19 novembre 2003[^3];
+
+vu la loi cantonale sur l'organisation scolaire (LOS), du 26 mars 1984[^4];
+
+vu la loi cantonale sur la formation professionnelle (LFP), du 22 février 2005[^5];
+
+vu la loi cantonale sur l'orientation scolaire et professionnelle (LOSP), du 4 novembre 2008[^6];
+
+sur la proposition de la conseillère d'Etat, cheffe du Département de l'éducation et de la famille,
+
 arrête:
 
-But
+# chapitre premier Dispositions générales
 
-Article premier L'orientation scolaire et professionnelle, ci-après: orientation,
-a pour mission d'aider les jeunes gens et les adultes à choisir une voie de
-formation scolaire, professionnelle ou universitaire, un emploi ou une carrière.
+###### Article premier But
 
-Principe
+Le présent règlement fixe les dispositions d'exécution en matière d'orientation scolaire et professionnelle.
 
-Art. 2 L'orientation est facultative et gratuite.
+###### Art. 2 Autorités compétentes
 
-Modalités
+<sup>1</sup> Sous réserve des compétences du Conseil d'Etat, le département en charge de l'enseignement (ci-après: le département) est chargé de l'application des dispositions fédérales et cantonales en matière d'orientation scolaire et professionnelle.
 
-Art. 3 1L'orientation s'exerce par l'élaboration et la diffusion d'une information
-générale et par des consultations individuelles.
-2
+<sup>2</sup> Le service des formations postobligatoires et de l'orientation (ci-après: le service) exerce les compétences dévolues à l'entité cantonale.
 
-Dans le cadre de la scolarité obligatoire, elle peut revêtir la forme de stages
-en entreprise. Par différentes démarches, elle peut également faciliter le
-placement en apprentissage.
-Organisation
+<sup>3</sup> L'office cantonal d'orientation scolaire et professionnelle (ci-après: l'office) est l'office compétent au sens de la loi.
 
-Art. 46) 1Le Département de l'éducation et de la famille (ci-après: le
-département) est chargé de l'orientation.
-2
+# chapitre 2 Structure de l'office
 
-Il confie cette tâche à un service cantonal et à des offices régionaux.
+###### Art. 3 Structure
 
-Service cantonal
+L'office est composé des entités suivantes:
 
-Art. 5 1Le service cantonal coordonne et contrôle l'activité des offices
-régionaux.
+- a) une direction;
+- b) un bureau "orientation scolaire et professionnelle" (OSP) par centre scolaire;
+- c) 2 centres d'orientation professionnelle, universitaire et de carrière (centres OP), sis à La Chaux-de-Fonds et à Neuchâtel.
 
-1)
+###### Art. 4 Direction
 
-Anciennement RSN 410.810; nouvelle numérotation RSN suite à l'entrée en vigueur de la L
-sur l'orientation scolaire et professionnelle (LOSP), du 4 novembre 2008 (FO 2008 N° 52)
-RLN VIII 129
-2)
-RS 412.10; actuellement L du 28 mars 1984
-3)
-RS 412.101
-4)
-RSN 410.10
-5)
-RLN I 369; actuellement L du 19 décembre 1984 (RSN 410.131)
-6)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+La direction a pour but de représenter l'office vis-à-vis des tiers et d'assurer la cohésion entre les différents bureaux et les deux centres.
 
-1
+###### Art. 5 Bureaux OSP
 
-410.810.3
-2
+<sup>1</sup> Les bureaux OSP conseillent les élèves et leurs représentants légaux en matière d'orientation scolaire et professionnelle.
 
-Il diffuse la documentation et les informations nécessaires au fonctionnement
-des offices.
-Art. 6 1Le service cantonal assure la liaison avec les autorités communales,
-les écoles et les milieux économiques.
-2
+<sup>2</sup> A la demande des autorités scolaires, ils fournissent également des préavis utiles à la décision d'orientation.
 
-Il collabore avec les organes responsables de la Confédération et des autres
-cantons.
-Offices régionaux
+###### Art. 6 Centres OP
 
-Art. 7 1Les offices régionaux assument les tâches découlant de l'orientation
-dans les secteurs qui leur sont impartis.
-2
+<sup>1</sup> Les deux centres OP informent et conseillent les jeunes qui ont terminé leur scolarité obligatoire et les adultes en matière d'orientation professionnelle et de carrière.
 
-Ils sont au service des personnes qui demandent conseil. Ils s'abstiennent de
-procéder à toute mesure de sélection à la demande de tiers et de
-communiquer à quiconque le résultat des consultations.
-Personnel
+<sup>2</sup> Outre les conseils et appuis, ils mettent à disposition une importante information sur les métiers, les formations professionnelles et universitaires et la formation continue.
 
-Art. 8 L'orientation est confiée à des conseillers dont la formation est
-reconnue par la Confédération.
+# chapitre 3 Prestations
 
-Financement
+###### Art. 7 Principes
 
-Art. 9 Les dépenses inhérentes à l'orientation sont à la charge de l'Etat.
+L'office offre les prestations suivantes:
 
-Dispositions
-transitoires et
-finales
+- a) information;
+- b) conseil personnalisé;
+- c) orientation scolaire;
+- d) orientation professionnelle, universitaire et de carrière;
+- e) mandats particuliers.
 
-Art. 10 Le présent arrêté abroge le règlement sur l'orientation professionnelle
-et le placement en apprentissage, du 23 mai 19447).
-Art. 118) Le département est chargé de l'exécution du présent arrêté qui entre
-immédiatement en vigueur et qui sera publié dans la Feuille officielle et inséré
-au Recueil de la législation neuchâteloise.
+###### Art. 8 Information
 
-7)
-8)
+<sup>1</sup> L'office a pour tâche d'informer toute personne sur les différentes filières de formations et les professions disponibles par le biais:
 
-2
+- d'un centre d'information ou médiathèque;
+- de séances d'information adressées aux élèves et aux représentants légaux;
+- de l'organisation de stages d'information professionnelle;
+- de séances d'information adressées aux élèves et aux représentants légaux;
+- de moyens d'information informatisés.
 
-RLN I 840
-Teneur selon A du 24 mai 2006 (FO 2006 N° 39)
+<sup>2</sup> L'office rassemble également les informations nécessaires à l'établissement d'enquêtes sur les places d'apprentissage et de statistiques transmises aux autorités concernées.
+
+###### Art. 9 Conseils personnalisés
+
+<sup>1</sup> L'office, par le biais de consultations individuelles, conseille les personnes qui le consultent de manière à leur permettre:
+
+- de découvrir et mettre en valeur leurs motivations personnelles, leurs compétences, leurs connaissances et leurs acquis;
+- d'élaborer un projet exprimant leurs besoins et leurs attentes;
+- de mettre en œuvre les moyens nécessaires pour parvenir à réaliser un projet.
+
+<sup>2</sup> Le conseil en orientation favorise l'insertion ou la réinsertion professionnelle des personnes en tenant compte des possibilités et des réalités du marché du travail. Il comprend l'évaluation des compétences et des aptitudes, la préparation à l'entrée en formation et à la recherche d'emploi, la préparation à la validation des acquis.
+
+###### Art. 10 Orientation scolaire
+
+<sup>1</sup> L'office est consulté et procède à un examen dans les cas suivants:
+
+- avancement en cours de scolarité;
+- avancement, retardement scolaire ou choix d'une orientation dans le cadre d'intégration d'élèves provenant d'un autre canton, d'une école privée ou de l'étranger.
+
+<sup>2</sup> Il peut être consulté dans les cas suivants:
+
+- report de scolarisation;
+- préavis d'orientation scolaire.
+
+<sup>3</sup> Les prestations d'orientation scolaire sont proposées à la demande des autorités scolaires avec l'accord des représentants légaux. Elles visent à rechercher et proposer les solutions les plus adaptées en vue d'anticiper les difficultés sur les plans scolaire, éducatif et psychologique.
+
+###### Art. 11 Bilan d'orientation
+
+Le bilan d'orientation est le principal outil de l'orientation scolaire, professionnelle, universitaire et de carrière. Il peut comprendre, outre les entretiens, les tests, les échanges avec le réseau et les comptes-rendus oraux ou écrits.
+
+###### Art. 12 Mandats particuliers
+
+<sup>1</sup> L'office peut accepter des mandats particuliers qui n'entrent pas dans le cadre des prestations énumérées ci-dessus, tels que prestations élargies ad hoc pour un groupe, évaluation des hauts potentiels intellectuels (HPI), orientation de carrière, cours, coaching, portfolios, bilans de compétences, expertises et rapports détaillés.
+
+<sup>2</sup> Ce mandat fait l'objet d'un contrat écrit qui précise le coût à charge du mandataire et qui est signé par l'office.
+
+###### Art. 13 Psychologie scolaire
+
+Dans le cadre de l'école obligatoire, une entité de psychologues scolaires rattachés à l'OCOSP fournit à la demande des autorités scolaires des prestations de psychologie scolaire, notamment des bilans psychologiques.
+
+# chapitre 4 Qualification des collaborateurs spécialisés
+
+###### Art. 14 Collaborateurs
+
+Dans l'exécution de ses tâches, l'office propose l'engagement des spécialistes suivants:
+
+- a) des conseillers en orientation professionnelle, universitaire et de carrière;
+- b) des psychologues scolaires;
+- c) des documentalistes informateurs;
+- d) des agents en information documentaire.
+
+###### Art. 15 Perfectionnement et formation continue
+
+<sup>1</sup> Les différents spécialistes sont tenus de renouveler leurs connaissances du monde du travail et de la formation professionnelle.
+
+<sup>2</sup> Ils veillent également à maintenir leur niveau de compétences nécessaires à la pratique par le biais de perfectionnement, de supervision et de formation continue.
+
+# chapitre 5 Organes de l'orientation scolaire et professionnelle
+
+###### Art. 16 Conseil d'Etat
+
+Le Conseil d'Etat a les compétences suivantes:
+
+- a) définir périodiquement les grands axes et priorités de l'orientation scolaire et professionnelle, dans les limites de la législation fédérale et des recommandations ou des accords définis par les instances intercantonales de coordination;
+- b) fixer les conditions-cadre permettant aux autorités d'assurer le contrôle et le développement de l'orientation scolaire et professionnelle et de la psychologie scolaire;
+- c) conclure les accords financiers dans le domaine de l'orientation scolaire et professionnelle;
+- d) nommer la direction et les collaborateurs;
+- e) nommer les membres de la commission consultative cantonale de l'orientation scolaire et professionnelle;
+- f) fixer, s'il y a lieu, les dispositions applicables en matière de personnel.
+
+###### Art. 17 Département
+
+Le département a les compétences suivantes:
+
+- a) assurer la réalisation des objectifs fixés par le Conseil d'Etat;
+- b) édicter les dispositions nécessaires à l'application du présent règlement;
+- c) encourager l'orientation scolaire et professionnelle et la psychologie scolaire;
+- d) proposer au Conseil d'Etat la nomination des membres de la commission consultative cantonale d'orientation scolaire et professionnelle.
+
+###### Art. 18 Service
+
+Le service a les compétences suivantes:
+
+- a) proposer l'engagement de la cheffe ou du chef de l'office;
+- b) prendre les mesures appropriées pour assurer l'organisation et la gestion administrative et financière de l'office;
+- c) veiller à ce qu'une information appropriée soit fournie en matière de formation scolaire et professionnelle et de formation continue au niveau cantonal;
+- d) gérer la communication et les relations publiques en lien avec les activités du service.
+
+###### Art. 19 Office
+
+<sup>1</sup> L'office a les compétences suivantes:
+
+- a) représenter l'orientation scolaire et professionnelle dans les instances intercantonales et vis-à-vis des tiers;
+- b) exercer la surveillance directe de l'orientation scolaire et professionnelle et de la psychologie scolaire;
+- c) assurer l'harmonisation des prestations et veiller au respect de la charte de déontologie institutionnelle de l'orientation scolaire et professionnelle suisse;
+- d) proposer l'engagement des collaborateurs de l'office;
+- e) encourager le perfectionnement et la formation continue des collaborateurs.
+
+<sup>2</sup> L'office exerce également toutes les autres compétences en matière d'orientation scolaire et professionnelle et de psychologie scolaire qui sont définies dans la loi.
+
+###### Art. 20 Commission consultative cantonale
+
+<sup>1</sup> La commission consultative cantonale de l'orientation scolaire et professionnelle (CCCOSP) se compose des membres suivants:
+
+- a) la cheffe ou le chef du département;
+- b) la cheffe ou le chef du service;
+- c) la cheffe ou le chef de l'office;
+- d) la cheffe ou le chef du service de l'enseignement obligatoire;
+- e) une représentante ou un représentant des hautes écoles (Université, HE-ARC, HEP);
+- f) une représentante ou un représentant des milieux patronaux (CNCI, UNAM, AIP);
+- g) une représentante ou un représentant des milieux syndicaux;
+- h) une représentante ou un représentant du groupe de pilotage de la collaboration interinstitutionnelle (GPCI).
+
+<sup>2</sup> Elle est présidée par la cheffe ou le chef du département.
+
+###### Art. 21 Compétences
+
+<sup>1</sup> La commission a les compétences suivantes:
+
+- a) conseiller le Conseil d'Etat et le département sur la conduite stratégique de l'orientation scolaire et professionnelle;
+- b) préaviser les prestations offertes en matière d'orientation scolaire et professionnelle;
+- c) assurer la coordination des prestations au niveau régional, cantonal et intercantonal;
+- d) définir la politique de l'orientation scolaire et professionnelle et en assurer sa cohérence et son développement;
+- e) se prononcer sur les modifications législatives et réglementaires liées à l'orientation scolaire et professionnelle.
+
+<sup>2</sup> La commission est également informée et peut se prononcer sur les éléments statistiques et financiers relatifs à l'orientation scolaire et professionnelle.
+
+# chapitre 6 Dispositions financières
+
+###### Art. 22 Gratuité des prestations
+
+Les prestations de base d'information et d'orientation sont offertes gratuitement aux élèves scolarisés dans le canton, ainsi qu'aux jeunes et adultes domiciliés dans le canton.
+
+<sup>2</sup> Sauf disposition intercantonale, les prestations sollicitées par des personnes domiciliées hors canton peuvent faire l'objet d'une facturation.
+
+###### Art. 23 Prêts de documents
+
+L'office facture aux personnes qui ont emprunté des documents et qui ne les ont pas rendus malgré deux rappels le coût du matériel emprunté, ainsi que les frais de rappel.
+
+###### Art. 24 Emoluments
+
+Les prestations mentionnées à l'article 12 font l'objet d'un émolument calculé par heure de travail et adapté par voie d'arrêté selon l'évolution de l'indice des prix à la consommation (base 2013):
+
+|  | CHF / heure |
+|---|---|
+| – bilan de compétences ........................................................................... | 150.- |
+| – rapport détaillé ...................................................................................... immeubles industriels .............................................................................................. | 500.- |
+| – expertise ................................................................................................ | 150.- |
+
+###### Art. 25 Mandats
+
+Les mandats particuliers confiés par des tiers à l'office en vue de l'accomplissement de prestations élargies sont rémunérés. Leur coût est fixé par les partenaires en tenant compte de l'offre du marché. Un contrat est signé entre les parties.
+
+###### Art. 26 Subventions
+
+Des subventions peuvent être attribuées à l'office dans la mise en œuvre de prestations particulières (validation des acquis de l'expérience, cours pour chômeurs, conventions de collaboration interinstitutionnelle,…).
+
+# chapitre 7 Dispositions finales
+
+###### Art. 27 Abrogation
+
+L'arrêté sur l'orientation scolaire et professionnelle, du 14 décembre 1981[^7], est abrogé.
+
+###### Art. 28 Entrée en vigueur
+
+<sup>1</sup> Le présent règlement entre en vigueur à la rentrée scolaire 2013-2014.
+
+<sup>2</sup> Il fera l'objet d'une publication dans la Feuille officielle et sera inséré au Recueil systématique de la législation neuchâteloise.
+
+[^1]: FO 2013 No 44
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: RSN 410.10
+[^5]: RSN 414.10
+[^6]: RSN 410.810
+[^7]: RLN VIII 129
