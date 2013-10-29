@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Übereinkommen vom 18. Dezember 1979 zur Beseitigung jeder Form von Diskriminierung der Frau"
 lang: "de"
-version: "2012-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20120306/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20120306-de-pdf-a.pdf"
+version: "2013-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20131030/de/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20131030-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Von der Bundesversammlung genehmigt am 4. Oktober 19962
 Schweizerische Ratifikationsurkunde hinterlegt am 27. März 1997
 In Kraft getreten für die Schweiz am 26. April 1997
 
-(Stand am 6. März 2012)
+(Stand am 30. Oktober 2013)
 
 Die Vertragsstaaten dieses Übereinkommens –
 im Hinblick darauf, dass die Charta der Vereinten Nationen3 den Glauben an die
@@ -1673,9 +1673,8 @@ Vorbehalte
 Schweiz6
 a. Vorbehalt zu Artikel 7 Buchstabe b:7
 …
-b. Vorbehalt zu Artikel 16 Absatz 1 Buchstabe g:
-Die Anwendung der Bestimmung erfolgt unter Vorbehalt der Regelung betreffend
-den Familiennamen (Art. 160 ZGB8 und Art. 8a SchlT ZGB).
+b. Vorbehalt zu Artikel 16 Absatz 1 Buchstabe g: 8
+…
 c. Vorbehalt zu Artikel 15 Absatz 2 und zu Artikel 16 Absatz 1 Buchstabe h:
 Die Anwendung der Bestimmungen erfolgt unter Vorbehalt gewisser Übergangsbestimmungen des Ehegüterrechts (Art. 9e und 10 SchlT ZGB).
 
@@ -1687,4 +1686,4 @@ Die Anwendung der Bestimmungen erfolgt unter Vorbehalt gewisser Übergangsbestim
 
 Art. 1 Abs. 1 des BB vom 4. Okt. 1996 (AS 1999 1577)
 AS 2004 3651
-SR 210
+AS 2013 4341

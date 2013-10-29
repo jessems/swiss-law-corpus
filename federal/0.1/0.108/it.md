@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Convenzione del 18 dicembre 1979 sull'eliminazione di ogni forma di discriminazione nei confronti della donna"
 lang: "it"
-version: "2012-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20120306/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20120306-it-pdf-a.pdf"
+version: "2013-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20131030/it/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20131030-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approvata dall’Assemblea federale il 4 ottobre 19962
 Ratificata dalla Svizzera con strumento depositato il 27 marzo 1997
 Entrata in vigore per la Svizzera il 26 aprile 1997
 
-(Stato 6 marzo 2012)
+(Stato 30 ottobre 2013)
 
 Gli Stati parte della presente Convenzione,
 Visto lo Statuto delle Nazioni Unite3 che riafferma la fede nei diritti fondamentali
@@ -43,6 +43,8 @@ donne continuano ad essere oggetto di gravi discriminazioni,
 Ricordando che la discriminazione nei confronti della donna viola i principi dell’eguaglianza dei diritti e del rispetto della dignità umana, ostacola la partecipazione
 della donna, alle stesse condizioni dell’uomo, alla vita politica, sociale, economica e
 culturale del suo Paese, rende più difficoltosa la crescita del benessere della società e
+della famiglia ed impedisce alle donne di servire il loro Paese e l’umanità tutta nella
+misura delle loro possibilità,
 
 RU 1999 1579; FF 1995 IV 809
 1
@@ -61,8 +63,6 @@ RS 0.103.1/.2
 
 Diritti dell’uomo e libertà fondamentali
 
-della famiglia ed impedisce alle donne di servire il loro Paese e l’umanità tutta nella
-misura delle loro possibilità,
 Preoccupati del fatto che, nelle zone di povertà le donne non accedono che in misura
 minima agli alimenti, ai servizi medici, all’educazione, alla formazione, alle possibilità di impiego ed alla soddisfazione di altre necessità,
 Convinti che l’instaurazione di un nuovo ordine economico internazionale basato
@@ -1797,8 +1797,8 @@ Riserva
 Svizzera6
 a. Riserva relativa all’articolo 7 lettera b:7
 ...
-b. Riserva relativa all’articolo 16 paragrafo 1 lettera g:
-La disposizione si applica facendo salva la regolamentazione concernente il cognome coniugale (art. 160 e 8a tit. fin. CC).
+b. Riserva relativa all’articolo 16 paragrafo 1 lettera g:8
+...
 c. Riserva relativa all’articolo 15 paragrafo 2 e all’articolo 16 paragrafo 1
 lettera h:
 Le disposizioni si applicano facendo salve determinate disposizioni transitorie del
@@ -1806,9 +1806,11 @@ regime dei beni matrimoniali (art. 9e e 10 tit. fin. CC).
 
 6
 7
+8
 
 Art. 1 cpv. 1 del DF del 4 ott. 1996 (RU 1999 1577).
 RU 2004 3651
+RU 2013 4341
 
 19
 
