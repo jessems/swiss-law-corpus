@@ -4,8 +4,8 @@ sr: "0.108"
 eli: "https://fedlex.data.admin.ch/eli/cc/1999/239"
 title: "Convention du 18 décembre 1979 sur l'élimination de toutes les formes de discrimination à l'égard des femmes"
 lang: "fr"
-version: "2012-03-06"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20120306/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20120306-fr-pdf-a.pdf"
+version: "2013-10-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/239/20131030/fr/pdf-a/fedlex-data-admin-ch-eli-cc-1999-239-20131030-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -21,7 +21,7 @@ Approuvée par l’Assemblée fédérale le 4 octobre 19961
 Instrument de ratification déposé par la Suisse le 27 mars 1997
 Entrée en vigueur pour la Suisse le 26 avril 1997
 
-(Etat le 6 mars 2012)
+(Etat le 30 octobre 2013)
 
 Les Etats parties à la présente Convention,
 notant que la Charte des Nations Unies2 réaffirme la foi dans les droits fondamentaux de l’homme, dans la dignité et la valeur de la personne humaine et dans
@@ -59,7 +59,7 @@ RS 0.103.1/.2
 
 0.108
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 convaincus que l’instauration du nouvel ordre économique international fondé sur
 l’équité et la justice contribuera de façon significative à promouvoir l’égalité entre
@@ -90,7 +90,7 @@ résolus à mettre en œuvre les principes énoncés dans la Déclaration sur l�
 de la discrimination à l’égard des femmes et, pour ce faire, à adopter les mesures
 nécessaires à la suppression de cette discrimination sous toutes ses formes et dans
 toutes ses manifestations,
-Sont convenus de ce qui suit:
+sont convenus de ce qui suit:
 
 Première partie
 Art. 1
@@ -113,58 +113,58 @@ politique tendant à éliminer la discrimination à l’égard des femmes et, à
 s’engagent à:
 a)
 
-Inscrire dans leur Constitution nationale ou toute autre disposition législative
+inscrire dans leur Constitution nationale ou toute autre disposition législative
 appropriée le principe de l’égalité des hommes et des femmes, si ce n’est
 déjà fait, et assurer par voie de législation ou par d’autres moyens appropriés
 l’application effective dudit principe;
 
 b)
 
-Adopter des mesures législatives et d’autres mesures appropriées assorties, y
+adopter des mesures législatives et d’autres mesures appropriées assorties, y
 compris des sanctions en cas de besoin, interdisant toute discrimination à
 l’égard des femmes;
 
 c)
 
-Instaurer une protection juridictionnelle des droits des femmes sur un pied
+instaurer une protection juridictionnelle des droits des femmes sur un pied
 d’égalité avec les hommes et garantir, par le truchement des tribunaux nationaux compétents et d’autres institutions publiques, la protection effective des
 femmes contre tout acte discriminatoire;
 
 d)
 
-S’abstenir de tout acte ou pratique discriminatoire à l’égard des femmes et
+s’abstenir de tout acte ou pratique discriminatoire à l’égard des femmes et
 faire en sorte que les autorités publiques et les institutions publiques se
 conforment à cette obligation;
 
 e)
 
-Prendre toutes mesures appropriées pour éliminer la discrimination pratiquée
+prendre toutes mesures appropriées pour éliminer la discrimination pratiquée
 à l’égard des femmes par une personne, une organisation ou une entreprise
 quelconque;
 
 f)
 
-Prendre toutes les mesures appropriées, y compris des dispositions législatives, pour modifier ou abroger toute loi, disposition réglementaire, coutume
+prendre toutes les mesures appropriées, y compris des dispositions législatives, pour modifier ou abroger toute loi, disposition réglementaire, coutume
 ou pratique qui constitue une discrimination à l’égard des femmes;
 
 g)
 
-Abroger toutes les dispositions pénales qui constituent une discrimination à
+abroger toutes les dispositions pénales qui constituent une discrimination à
 l’égard des femmes.
 
 Art. 3
 Les Etats parties prennent dans tous les domaines, notamment dans les domaines
 politique, social, économique et culturel, toutes les mesures appropriées, y compris
 des dispositions législatives, pour assurer le plein développement et le progrès des
+femmes, en vue de leur garantir l’exercice et la jouissance des droits de l’homme et
+des libertés fondamentales sur la base de l’égalité avec les hommes.
 
 3
 
 0.108
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
-femmes, en vue de leur garantir l’exercice et la jouissance des droits de l’homme et
-des libertés fondamentales sur la base de l’égalité avec les hommes.
 Art. 4
 1. L’adoption par les Etats parties de mesures temporaires spéciales visant à accélérer l’instauration d’une égalité de fait entre les hommes et les femmes n’est pas considérée comme un acte de discrimination tel qu’il est défini dans la présente Convention, mais ne doit en aucune façon avoir pour conséquence le maintien de normes
 inégales ou distinctes; ces mesures doivent être abrogées dès que les objectifs en
@@ -174,14 +174,14 @@ Art. 5
 Les Etats parties prennent toutes les mesures appropriées pour:
 a)
 
-Modifier les schémas et modèles de comportement socio-culturel de
+modifier les schémas et modèles de comportement socio-culturel de
 l’homme et de la femme en vue de parvenir à l’élimination des préjugés et
 des pratiques coutumières, ou de tout autre type, qui sont fondés sur l’idée
 de l’infériorité ou de la supériorité de l’un ou l’autre sexe ou d’un rôle stéréotypé des hommes et des femmes;
 
 b)
 
-Faire en sorte que l’éducation familiale contribue à faire bien comprendre
+faire en sorte que l’éducation familiale contribue à faire bien comprendre
 que la maternité est une fonction sociale et à faire reconnaître la responsabilité commune de l’homme et de la femme dans le soin d’élever leurs enfants
 et d’assurer leur développement, étant entendu que l’intérêt des enfants est la
 condition primordiale dans tous les cas.
@@ -194,26 +194,27 @@ l’exploitation de la prostitution des femmes.
 Deuxième partie
 Art. 7
 Les Etats parties prennent toutes les mesures appropriées pour éliminer la discrimination à l’égard des femmes dans la vie politique et publique du pays et, en particulier, leur assurent, dans des conditions d’égalité avec les hommes, le droit:
-a)
 
 4
 
-De voter à toutes les élections et dans tous les référendums publics et être
+a)
+
+de voter à toutes les élections et dans tous les référendums publics et être
 éligibles à tous les organismes publiquement élus;
-
-Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
-
-0.108
 
 b)
 
-De prendre part à l’élaboration de la politique de l’Etat et à son exécution,
+de prendre part à l’élaboration de la politique de l’Etat et à son exécution,
 occuper des emplois publics et exercer toutes les fonctions publiques à tous
 les échelons du gouvernement;
 
+Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
+
 c)
 
-De participer aux organisations et associations non gouvernementales
+0.108
+
+de participer aux organisations et associations non gouvernementales
 s’occupant de la vie publique et politique du pays.
 
 Art. 8
@@ -237,7 +238,7 @@ en ce qui concerne l’éducation et, en particulier, pour assurer, sur la base 
 de l’homme et de la femme:
 a)
 
-Les mêmes conditions d’orientation professionnelle, d’accès aux études et
+les mêmes conditions d’orientation professionnelle, d’accès aux études et
 d’obtention de diplômes dans les établissements d’enseignement de toutes
 catégories, dans les zones rurales comme dans les zones urbaines, cette égalité devant être assurée dans l’enseignement préscolaire, général, technique,
 professionnel et technique supérieur, ainsi que dans tout autre moyen de
@@ -245,46 +246,46 @@ formation professionnelle;
 
 b)
 
-L’accès aux mêmes programmes, aux mêmes examens, à un personnel enseignant possédant les qualifications de même ordre, à des locaux scolaires et à
+l’accès aux mêmes programmes, aux mêmes examens, à un personnel enseignant possédant les qualifications de même ordre, à des locaux scolaires et à
 un équipement de même qualité;
 
 c)
 
-L’élimination de toute conception stéréotypée des rôles de l’homme et de la
+l’élimination de toute conception stéréotypée des rôles de l’homme et de la
 femme à tous les niveaux et dans toutes les formes d’enseignement en
 encourageant l’éducation mixte et d’autres types d’éducation qui aideront à
 réaliser cet objectif et, en particulier, en révisant les livres et programmes
 scolaires et en adaptant les méthodes pédagogiques;
+
+d)
+
+les mêmes possibilités en ce qui concerne l’octroi de bourses et autres subventions pour les études;
+
 5
 
 0.108
 
-Droits de l'homme et libertés fondamentales
-
-d)
-
-Les mêmes possibilités en ce qui concerne l’octroi de bourses et autres subventions pour les études;
+Droits de l’homme et libertés fondamentales
 
 e)
 
-Les mêmes possibilités d’accès aux programmes d’éducation permanente, y
+les mêmes possibilités d’accès aux programmes d’éducation permanente, y
 compris aux programmes d’alphabétisation pour adultes et d’alphabétisation
 fonctionnelle, en vue notamment de réduire au plus tôt tout écart d’instruction existant entre les hommes et les femmes;
 
 f)
 
-La réduction des taux d’abandon féminin des études et l’organisation de programmes pour les filles et les femmes qui ont quitté l’école prématurément;
+la réduction des taux d’abandon féminin des études et l’organisation de programmes pour les filles et les femmes qui ont quitté l’école prématurément;
 
 g)
 
-Les mêmes possibilités de participer activement aux sports et à l’éducation
+les mêmes possibilités de participer activement aux sports et à l’éducation
 physique;
 
 h)
 
-L’accès à des renseignements spécifiques d’ordre éducatif tendant à assurer
-la santé et le bien-être des familles, y compris l’information et des conseils
-relatifs à la planification de la famille.
+l’accès à des renseignements spécifiques d’ordre éducatif tendant à assurer la
+santé et le bien-être des familles, y compris l’information et des conseils relatifs à la planification de la famille.
 
 Art. 11
 1. Les Etats parties s’engagent à prendre toutes les mesures appropriées pour éliminer la discrimination à l’égard des femmes dans le domaine de l’emploi, afin
@@ -292,62 +293,65 @@ d’assurer, sur la base de l’égalité de l’homme et de la femme, les même
 particulier:
 a)
 
-Le droit au travail en tant que droit inaliénable de tous les êtres humains;
+le droit au travail en tant que droit inaliénable de tous les êtres humains;
 
 b)
 
-Le droit aux mêmes possibilités d’emploi, y compris l’application des
-mêmes critères de sélection en matière d’emploi;
+le droit aux mêmes possibilités d’emploi, y compris l’application des mêmes
+critères de sélection en matière d’emploi;
 
 c)
 
-Le droit au libre choix de la profession et de l’emploi, le droit à la promotion, à la stabilité de l’emploi et à toutes les prestations et conditions de travail, le droit à la formation professionnelle et au recyclage, y compris
+le droit au libre choix de la profession et de l’emploi, le droit à la promotion,
+à la stabilité de l’emploi et à toutes les prestations et conditions de travail, le
+droit à la formation professionnelle et au recyclage, y compris
 l’apprentissage, le perfectionnement professionnel et la formation permanente;
 
 d)
 
-Le droit à l’égalité de rémunération, y compris de prestation, à l’égalité de
+le droit à l’égalité de rémunération, y compris de prestation, à l’égalité de
 traitement pour un travail d’égale valeur aussi bien qu’à l’égalité de traitement en ce qui concerne l’évaluation de la qualité du travail;
 
 e)
 
-Le droit à la sécurité sociale, notamment aux prestations de retraite, de chômage, de maladie, d’invalidité et de vieillesse ou pour toute autre perte de
+le droit à la sécurité sociale, notamment aux prestations de retraite, de chômage, de maladie, d’invalidité et de vieillesse ou pour toute autre perte de
 capacité de travail, ainsi que le droit à des congés payés;
 
 f)
 
-Le droit à la protection de la santé et à la sécurité des conditions de travail, y
+le droit à la protection de la santé et à la sécurité des conditions de travail, y
 compris la sauvegarde de la fonction de reproduction.
 
 2. Afin de prévenir la discrimination à l’égard des femmes en raison de leur mariage
 ou de leur maternité et de garantir leur droit effectif au travail, les Etats parties
 s’engagent à prendre des mesures appropriées ayant pour objet:
-a)
 
 6
 
-D’interdire, sous peine de sanctions, le licenciement pour cause de grossesse
+a)
+
+d’interdire, sous peine de sanctions, le licenciement pour cause de grossesse
 ou de congé de maternité et la discrimination dans les licenciements fondée
 sur le statut matrimonial;
+
+b)
+
+d’instituer l’octroi de congés de maternité payés ou ouvrant droit à des prestations sociales comparables, avec la garantie du maintien de l’emploi antérieur, des droits d’ancienneté et des avantages sociaux;
 
 Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
 
 0.108
 
-b)
-
-D’instituer l’octroi de congés de maternité payés ou ouvrant droit à des prestations sociales comparables, avec la garantie du maintien de l’emploi antérieur, des droits d’ancienneté et des avantages sociaux;
-
 c)
 
-D’encourager la fourniture des services sociaux d’appui nécessaires pour
+d’encourager la fourniture des services sociaux d’appui nécessaires pour
 permettre aux parents de combiner les obligations familiales avec les responsabilités professionnelles et la participation à la vie publique, en particulier
 en favorisant l’établissement et le développement d’un réseau de garderies
 d’enfants;
 
 d)
 
-D’assurer une protection spéciale aux femmes enceintes dont il est prouvé
+d’assurer une protection spéciale aux femmes enceintes dont il est prouvé
 que le travail est nocif.
 
 3. Les lois visant à protéger les femmes dans les domaines visés par le présent article seront revues périodiquement en fonction des connaissances scientifiques et
@@ -367,71 +371,70 @@ et sociale, afin d’assurer, sur la base de l’égalité de l’homme et de la
 mêmes droits et, en particulier:
 a)
 
-Le droit aux prestations familiales;
+le droit aux prestations familiales;
 
 b)
 
-Le droit aux prêts bancaires, prêts hypothécaires et autres formes de crédit
+le droit aux prêts bancaires, prêts hypothécaires et autres formes de crédit
 financier;
 
 c)
 
-Le droit de participer aux activités récréatives, aux sports et à tous les
-aspects de la vie culturelle.
+le droit de participer aux activités récréatives, aux sports et à tous les aspects
+de la vie culturelle.
 
 Art. 14
 1. Les Etats parties tiennent compte des problèmes particuliers qui se posent aux
 femmes rurales et du rôle important que ces femmes jouent dans la survie économique de leurs familles, notamment par leur travail dans les secteurs non monétaires de
-
-7
-
-0.108
-
-Droits de l'homme et libertés fondamentales
-
 l’économie, et prennent toutes les mesures appropriées pour assurer l’application des
 dispositions de la présente Convention aux femmes des zones rurales.
 2. Les Etats parties prennent toutes les mesures appropriées pour éliminer la discrimination à l’égard des femmes dans les zones rurales afin d’assurer, sur la base de
 l’égalité de l’homme et de la femme, leur participation au développement rural et à
 ses avantages et, en particulier, ils leur assurent le droit:
+7
+
+0.108
+
+Droits de l’homme et libertés fondamentales
+
 a)
 
-De participer pleinement à l’élaboration et à l’exécution des plans de développement à tous les échelons;
+de participer pleinement à l’élaboration et à l’exécution des plans de développement à tous les échelons;
 
 b)
 
-D’avoir accès aux services adéquats dans le domaine de la santé, y compris
+d’avoir accès aux services adéquats dans le domaine de la santé, y compris
 aux informations, conseils et services en matière de planification de la
 famille;
 
 c)
 
-De bénéficier directement des programmes de sécurité sociale;
+de bénéficier directement des programmes de sécurité sociale;
 
 d)
 
-De recevoir tout type de formation et d’éducation, scolaires ou non, y compris en matière d’alphabétisation fonctionnelle, et de pouvoir bénéficier de
+de recevoir tout type de formation et d’éducation, scolaires ou non, y compris en matière d’alphabétisation fonctionnelle, et de pouvoir bénéficier de
 tous les services communautaires et de vulgarisation, notamment pour
 accroître leurs compétences techniques;
 
 e)
 
-D’organiser des groupes d’entraide et des coopératives afin de permettre
+d’organiser des groupes d’entraide et des coopératives afin de permettre
 l’égalité de chances sur le plan économique, qu’il s’agisse de travail salarié
 ou de travail indépendant;
 
 f)
 
-De participer à toutes les activités de la communauté;
+de participer à toutes les activités de la communauté;
 
 g)
 
-D’avoir accès au crédit et aux prêts agricoles, ainsi qu’aux services de commercialisation et aux technologies appropriées, et de recevoir un traitement
+d’avoir accès au crédit et aux prêts agricoles, ainsi qu’aux services de commercialisation et aux technologies appropriées, et de recevoir un traitement
 égal dans les réformes foncières et agraires et dans les projets d’aménagement rural;
 
 h)
 
-De bénéficier de conditions de vie convenables, notamment en ce qui concerne le logement, l’assainissement, l’approvisionnement en électricité et en
+de bénéficier de conditions de vie convenables, notamment en ce qui concerne le logement, l’assainissement, l’approvisionnement en électricité et en
 eau, les transports et les communications.
 
 Quatrième partie
@@ -441,60 +444,59 @@ Art. 15
 à tous les stades de la procédure judiciaire.
 3. Les Etats parties conviennent que tout contrat et tout autre instrument privé, de
 quelque type que ce soit, ayant un effet juridique visant à limiter la capacité juridique de la femme doivent être considérés comme nuls.
+4. Les Etats parties reconnaissent à l’homme et à la femme les mêmes droits en ce
+qui concerne la législation relative au droit des personnes à circuler librement et à
+choisir leur résidence et leur domicile.
+Art. 16
+1. Les Etats parties prennent toutes les mesures appropriées pour éliminer la discrimination à l’égard des femmes dans toutes les questions découlant du mariage et
 8
 
 Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
 
 0.108
 
-4. Les Etats parties reconnaissent à l’homme et à la femme les mêmes droits en ce
-qui concerne la législation relative au droit des personnes à circuler librement et à
-choisir leur résidence et leur domicile.
-Art. 16
-1. Les Etats parties prennent toutes les mesures appropriées pour éliminer la discrimination à l’égard des femmes dans toutes les questions découlant du mariage et
 dans les rapports familiaux et, en particulier, assurent, sur la base de l’égalité de
 l’homme et de la femme:
 a)
 
-Le même droit de contracter mariage;
+le même droit de contracter mariage;
 
 b)
 
-Le même droit de choisir librement son conjoint et de ne contracter mariage
+le même droit de choisir librement son conjoint et de ne contracter mariage
 que de son libre et plein consentement;
 
 c)
 
-Les mêmes droits et les mêmes responsabilités au cours du mariage et lors
-de sa dissolution;
+les mêmes droits et les mêmes responsabilités au cours du mariage et lors de
+sa dissolution;
 
 d)
 
-Les mêmes droits et les mêmes responsabilités en tant que parents, quel que
+les mêmes droits et les mêmes responsabilités en tant que parents, quel que
 soit leur état matrimonial, pour les questions se rapportant à leurs enfants;
 dans tous les cas, l’intérêt des enfants est la considération primordiale;
 
 e)
 
-Les mêmes droits de décider librement et en toute connaissance de cause du
+les mêmes droits de décider librement et en toute connaissance de cause du
 nombre et de l’espacement des naissances et d’avoir accès aux informations,
 à l’éducation et aux moyens nécessaires pour leur permettre d’exercer ces
 droits;
 
 f)
 
-Les mêmes droits et responsabilités en matière de tutelle, de curatelle, de
-garde et d’adoption des enfants, ou d’institutions similaires, lorsque ces concepts existent dans la législation nationale; dans tous les cas, l’intérêt des
+les mêmes droits et responsabilités en matière de tutelle, de curatelle, de garde et d’adoption des enfants, ou d’institutions similaires, lorsque ces concepts existent dans la législation nationale; dans tous les cas, l’intérêt des
 enfants est la considération primordiale;
 
 g)
 
-Les mêmes droits personnels au mari et à la femme, y compris en ce qui
+les mêmes droits personnels au mari et à la femme, y compris en ce qui
 concerne le choix du nom de famille, d’une profession et d’une occupation;
 
 h)
 
-Les mêmes droits à chacun des époux en matière de propriété, d’acquisition,
+les mêmes droits à chacun des époux en matière de propriété, d’acquisition,
 de gestion, d’administration, de jouissance et de disposition des biens, tant à
 titre gratuit qu’à titre onéreux.
 
@@ -507,18 +509,19 @@ Cinquième partie
 Art. 17
 1. Aux fins d’examiner les progrès réalisés dans l’application de la présente Convention, il est constitué un Comité pour l’élimination de la discrimination à l’égard
 des femmes (ci-après dénommé le Comité), qui se compose, au moment de l’entrée
-9
-
-0.108
-
-Droits de l'homme et libertés fondamentales
-
 en vigueur de la Convention, de dix-huit, et après sa ratification ou l’adhésion du
 trente-cinquième Etat partie, de vingt-trois experts d’une haute autorité morale et
 éminemment compétents dans le domaine auquel s’applique la présente Convention.
 Ces experts sont élus par les Etats parties parmi leurs ressortissants et siègent à titre
 personnel, compte tenu du principe d’une répartition géographique équitable et de la
 représentation des différentes formes de civilisation ainsi que des principaux systèmes juridiques.
+
+9
+
+0.108
+
+Droits de l’homme et libertés fondamentales
+
 2. Les membres du Comité sont élus au scrutin secret sur une liste de candidats
 désignés par les Etats parties. Chaque Etat partie peut désigner un candidat choisi
 parmi ses ressortissants.
@@ -544,25 +547,25 @@ Comité.
 9. Le Secrétaire général de l’Organisation des Nations Unies met à la disposition du
 Comité le personnel et les moyens matériels qui lui sont nécessaires pour s’acquitter
 efficacement des fonctions qui lui sont confiées en vertu de la présente Convention.
-
-10
-
-Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
-
-0.108
-
 Art. 18
 1. Les Etats parties s’engagent à présenter au Secrétaire général de l’Organisation
 des Nations Unies, pour examen par le Comité, un rapport sur les mesures d’ordre
 législatif, judiciaire, administratif ou autre qu’ils ont adoptées pour donner effet aux
 dispositions de la présente Convention et sur les progrès réalisés à cet égard:
+
+10
+
 a)
 
-Dans l’année suivant l’entrée en vigueur de la Convention dans l’Etat intéressé;
+dans l’année suivant l’entrée en vigueur de la Convention dans l’Etat intéressé;
 
 b)
 
-Puis tous les quatre ans, ainsi qu’à la demande du Comité.
+puis tous les quatre ans, ainsi qu’à la demande du Comité.
+
+Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
+
+0.108
 
 2. Les rapports peuvent indiquer les facteurs et difficultés influant sur la mesure
 dans laquelle sont remplies les obligations prévues par la présente Convention.
@@ -590,24 +593,23 @@ de leurs activités. Le Comité peut inviter les institutions spécialisées à 
 rapports sur l’application de la Convention dans les domaines qui entrent dans le
 cadre de leurs activités.
 
-11
-
-0.108
-
-Droits de l'homme et libertés fondamentales
-
 Sixième partie
 Art. 23
 Aucune des dispositions de la présente Convention ne portera atteinte aux dispositions plus propices à la réalisation de l’égalité de l’homme et de la femme pouvant
 être contenues:
 a)
 
-Dans la législation d’un Etat partie; ou
+dans la législation d’un Etat partie; ou
 
 b)
 
-Dans toute autre convention, tout autre traité ou accord international en
+dans toute autre convention, tout autre traité ou accord international en
 vigueur dans cet Etat.
+11
+
+0.108
+
+Droits de l’homme et libertés fondamentales
 
 Art. 24
 Les Etats parties s’engagent à adopter toutes les mesures nécessaires au niveau national pour assurer le plein exercice des droits reconnus par la présente Convention.
@@ -632,13 +634,6 @@ instrument de ratification ou d’adhésion.
 2. Pour chacun des Etats qui ratifieront la présente Convention ou y adhéreront
 après le dépôt du vingtième instrument de ratification ou d’adhésion, ladite Convention entrera en vigueur le trentième jour après la date du dépôt par cet Etat de son
 instrument de ratification ou d’adhésion.
-
-12
-
-Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
-
-0.108
-
 Art. 28
 1. Le Secrétaire général de l’Organisation des Nations Unies recevra et communiquera à tous les Etats le texte des réserves qui auront été faites au moment de la ratification ou de l’adhésion.
 2. Aucune réserve incompatible avec l’objet et le but de la présente Convention ne
@@ -646,6 +641,13 @@ sera autorisée.
 3. Les réserves peuvent être retirées à tout moment par voie de notification adressée
 au Secrétaire général de l’Organisation des Nations Unies, lequel informe tous les
 Etats parties à la Convention. La notification prendra effet à la date de réception.
+
+12
+
+Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
+
+0.108
+
 Art. 29
 1. Tout différend entre deux ou plusieurs Etats parties concernant l’interprétation ou
 l’application de la présente Convention qui n’est pas réglé par voie de négociation
@@ -669,7 +671,7 @@ Fait à New York le 18 décembre 1979.
 
 0.108
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 Champ d’application le 6 mars 20124
 Etats parties
@@ -715,6 +717,8 @@ Cameroun
 Canada**
 Cap-Vert
 Chili*
+Chine*
+Hong Konga
 
 5 mars
 15 décembre
@@ -752,6 +756,8 @@ Chili*
 10 décembre
 5 décembre
 7 décembre
+4 novembre
+14 octobre
 
 4
 
@@ -795,6 +801,8 @@ Entrée en vigueur
 1981
 1980 A
 1989
+1980
+1996
 
 4 avril
 14 janvier
@@ -832,6 +840,8 @@ Entrée en vigueur
 9 janvier
 3 septembre
 6 janvier
+3 septembre
+13 novembre
 
 2003
 1996
@@ -869,6 +879,8 @@ Entrée en vigueur
 1982
 1981
 1990
+1981
+1996
 
 RO 1999 1592, 2004 2739 3651, 2006 1145, 2007 1169, 2008 649 et 2012 1489.
 Une version du champ d’application mise à jour est publiée sur le site web du DFAE
@@ -883,8 +895,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Chine*
-Hong Konga
 Macaob *
 Chypre
 Colombie
@@ -925,9 +935,11 @@ Guyana
 Haïti
 Honduras
 Hongrie**
+Iles Cook
+Iles Marshall
+Inde*
+Indonésie*
 
-4 novembre
-14 octobre
 19 octobre
 23 juillet
 19 janvier
@@ -968,13 +980,15 @@ Hongrie**
 20 juillet
 3 mars
 22 décembre
+11 août
+2 mars
+9 juillet
+13 septembre
 
 0.108
 
 Entrée en vigueur
 
-1980
-1996
 1999
 1985 A
 1982
@@ -1015,9 +1029,11 @@ Entrée en vigueur
 1981
 1983
 1980
+2006 A
+2006 A
+1993
+1984
 
-3 septembre
-13 novembre
 20 décembre
 22 août
 18 février
@@ -1058,9 +1074,11 @@ Entrée en vigueur
 3 septembre
 2 avril
 3 septembre
+10 septembre
+1er avril
+8 août
+13 octobre
 
-1981
-1996
 1999
 1985
 1982
@@ -1101,12 +1119,15 @@ Entrée en vigueur
 1981
 1983
 1981
-
+2006
+2006
+1993
+1984
 15
 
 0.108
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 Etats parties
 
@@ -1115,10 +1136,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Iles Cook
-Iles Marshall
-Inde*
-Indonésie*
 Iraq*
 Irlande* **
 Islande
@@ -1157,11 +1174,13 @@ Moldova
 Monaco*
 Mongolie
 Monténégro
+Mozambique
+Myanmar*
+Namibie
+Nauru
+Népal
+Nicaragua
 
-11 août
-2 mars
-9 juillet
-13 septembre
 13 août
 23 décembre
 18 juin
@@ -1200,15 +1219,17 @@ Monténégro
 18 mars
 20 juillet
 23 octobre
+21 avril
+22 juillet
+23 novembre
+23 juin
+22 avril
+27 octobre
 
 16
 
 Entrée en vigueur
 
-2006 A
-2006 A
-1993
-1984
 1986 A
 1985 A
 1985
@@ -1247,11 +1268,13 @@ Entrée en vigueur
 2005 A
 1981
 2006 S
+1997 A
+1997 A
+1992 A
+2011 A
+1991
+1981
 
-10 septembre
-1er avril
-8 août
-13 octobre
 12 septembre
 22 janvier
 18 juillet
@@ -1290,11 +1313,13 @@ Entrée en vigueur
 17 avril
 3 septembre
 3 juin
+16 mai
+21 août
+23 décembre
+23 juillet
+22 mai
+26 novembre
 
-2006
-2006
-1993
-1984
 1986
 1986
 1985
@@ -1333,6 +1358,12 @@ Entrée en vigueur
 2005
 1981
 2006
+1997
+1997
+1992
+2011
+1991
+1981
 
 Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
 
@@ -1343,18 +1374,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Mozambique
-21 avril
-Myanmar*
-22 juillet
-Namibie
-23 novembre
-Nauru
-23 juin
-Népal
-22 avril
-Nicaragua
-27 octobre
 Niger*
 8 octobre
 Nigéria
@@ -1424,17 +1443,27 @@ Russie
 23 janvier
 Rwanda
 2 mars
+Sainte-Lucie
+8 octobre
+Saint-Kitts-et-Nevis
+25 avril
+Saint-Vincent-et-les Grenadines
+4 août
+Salomon, Iles
+6 mai
+Samoa
+25 septembre
+Sao Tomé-et-Principe
+3 juin
+Sénégal
+5 février
+Serbie
+12 mars
 
 0.108
 
 Entrée en vigueur
 
-1997 A
-1997 A
-1992 A
-2011 A
-1991
-1981
 1999 A
 1985
 1981
@@ -1451,12 +1480,6 @@ Entrée en vigueur
 1991
 1991
 
-16 mai
-21 août
-23 décembre
-23 juillet
-22 mai
-26 novembre
 7 novembre
 13 juillet
 3 septembre
@@ -1473,12 +1496,6 @@ Entrée en vigueur
 22 août
 22 août
 
-1997
-1997
-1992
-2011
-1991
-1981
 1999
 1985
 1981
@@ -1543,6 +1560,14 @@ Entrée en vigueur
 1986
 1981
 1981
+1982 A
+1985 A
+1981 A
+2002 A
+1992 A
+2003
+1985
+2001 S
 
 7 mai
 7 mai
@@ -1550,6 +1575,14 @@ Entrée en vigueur
 7 mai
 3 septembre
 3 septembre
+7 novembre
+25 mai
+3 septembre
+5 juin
+25 octobre
+3 juillet
+7 mars
+27 avril
 
 1986
 1986
@@ -1557,12 +1590,19 @@ Entrée en vigueur
 1986
 1981
 1981
-
+1982
+1985
+1981
+2002
+1992
+2003
+1985
+1992
 17
 
 0.108
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
 
 Etats parties
 
@@ -1571,14 +1611,6 @@ Adhésion (A)
 Déclaration de
 succession (S)
 
-Sainte-Lucie
-Saint-Kitts-et-Nevis
-Saint-Vincent-et-les Grenadines
-Salomon, Iles
-Samoa
-Sao Tomé-et-Principe
-Sénégal
-Serbie
 Seychelles
 Sierra Leone
 Singapour*
@@ -1607,15 +1639,9 @@ Vanuatu
 Venezuela*
 Vietnam*
 Yémen*
+Zambie
+Zimbabwe
 
-8 octobre
-25 avril
-4 août
-6 mai
-25 septembre
-3 juin
-5 février
-12 mars
 5 mai
 11 novembre
 5 octobre
@@ -1644,19 +1670,18 @@ Yémen*
 2 mai
 17 février
 30 mai
+21 juin
+13 mai
+
+*
+**
+
+a
 
 18
 
 Entrée en vigueur
 
-1982 A
-1985 A
-1981 A
-2002 A
-1992 A
-2003
-1985
-2001 S
 1992
 1988
 1995 A
@@ -1685,15 +1710,9 @@ Entrée en vigueur
 1983
 1982
 1984 A
+1985
+1991 A
 
-7 novembre
-25 mai
-3 septembre
-5 juin
-25 octobre
-3 juillet
-7 mars
-27 avril
 4 juin
 11 décembre
 4 novembre
@@ -1722,15 +1741,9 @@ Entrée en vigueur
 1er juin
 19 mars
 29 juin
+21 juillet
+12 juin
 
-1982
-1985
-1981
-2002
-1992
-2003
-1985
-1992
 1992
 1988
 1995
@@ -1759,41 +1772,6 @@ Entrée en vigueur
 1983
 1982
 1984
-
-Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
-
-Etats parties
-
-Ratification
-Adhésion (A)
-Déclaration de
-succession (S)
-
-Zambie
-Zimbabwe
-
-21 juin
-13 mai
-
-*
-**
-
-a
-
-b
-
-c
-
-0.108
-
-Entrée en vigueur
-
-1985
-1991 A
-
-21 juillet
-12 juin
-
 1985
 1991
 
@@ -1809,6 +1787,24 @@ Hong Kong est devenue une Région administrative spéciale (RAS) de la Républiq
 populaire de Chine. En vertu de la déclaration sino-britannique du 19 déc. 1984,
 les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République
 populaire de Chine demeurent applicables à la RAS.
+
+Elimination de toutes les formes de discrimination à l'égard des femmes. Conv.
+
+Etats parties
+
+b
+
+c
+
+Ratification
+Adhésion (A)
+Déclaration de
+succession (S)
+
+0.108
+
+Entrée en vigueur
+
 Du 27 avril 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base
 d’une déclaration d’extension territoriale du Portugal. A partir du 20 déc. 1999, Macao
 est devenue une Région administrative spéciale (RAS) de la République populaire de
@@ -1819,10 +1815,9 @@ Pour le Royaume en Europe.
 Réserves
 Suisse5
 Réserve portant sur l’art. 7, let. b6
-...
-Réserve portant sur l’art. 16, par. 1, let. g
-Cette disposition est appliquée sous réserve de la réglementation relative au nom de
-famille (art. 160 CC7 et art. 8a, tit. fin., CC).
+…
+Réserve portant sur l’art. 16, par. 1, let. g7
+…
 Réserve portant sur l’art. 15, par. 2, et sur l’art. 16, par. 1, let. h
 Ces dispositions sont appliquées sous réserve de diverses dispositions transitoires du
 régime matrimonial (art. 9e et 10, tit. fin., CC).
@@ -1833,7 +1828,7 @@ régime matrimonial (art. 9e et 10, tit. fin., CC).
 
 Art. 1 al. 1 de l’AF du 4 oct. 1996 (RO 1999 1577).
 RO 2004 3651
-RS 210
+RO 2013 4341
 
 19
 
@@ -1841,4 +1836,4 @@ RS 210
 
 20
 
-Droits de l'homme et libertés fondamentales
+Droits de l’homme et libertés fondamentales
