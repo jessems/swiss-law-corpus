@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "711.31"
 title: "Kantonaler Richtplan, Richtplantext"
 lang: "de"
-version: "2013-09-07"
-source: "https://www.lexfind.ch/tolv/118625/de"
+version: "2013-10-31"
+source: "https://www.lexfind.ch/tolv/118630/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21522"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ BGS 711.31
 
 Kantonaler Richtplan
 Richtplantext
-Rechtskräftige Beschlüsse bis 29. August 2013
+Rechtskräftige Beschlüsse bis 31. Oktober 2013
 
 Amt für Raumplanung
 
@@ -36,7 +36,7 @@ Foto
 Christof Borner
 Baden-Rütihof
 
-Stand der Nachführung: KRB vom 29. August 2013
+Stand der Nachführung: KRB vom 31. Oktober 2013
 
 Vorwort
 Im Januar 2004 hat der Zuger Kantonsrat den kantonalen Richtplan beschlossen (Kantonsratsbeschluss 711.3) und damit die Grundlagen für eine bewusste und geordnete Weiterentwicklung
@@ -872,12 +872,12 @@ mindestens folgenden Punkten auseinander:
 a. Städtebau, Nutzungsart, -verteilung und -mass;
 b. Erschliessung (MIV, ÖV, LV, Mobilitätsmanagement, Energieversorgung);
 c. Freiraum und landschaftliche Einbettung;
-d. Die Gemeinden sichern die Qualitäten des städtebaulichen Verfahrens grundeigentümerverbindlich im Zonenplanverfahren.
+Im Rahmen des Variantenstudiums prüfen die Gemeinden auch die Umnutzung von Arbeits- zu
+Misch- oder Wohnzonen.
+Die Gemeinden sichern die Qualitäten des städtebaulichen Verfahrens grundeigentümerverbindlich im Zonenplanverfahren.
 Die Ausnützungsziffern gelten als Richtwerte, eine Abweichung davon ist gestützt auf die städtebaulichen Studien zulässig:
 a. Gebiete für Verdichtung I: Ausnützungsziffer bis 2;
 b. Gebiete für Verdichtung II: Ausnützungsziffer bis 3.5.
-Im Rahmen des Variantenstudiums prüfen die Gemeinden auch die Umnutzung von Arbeits- zu
-Misch- oder Wohnzonen.
 S 5.2.4
 Der Kanton ist stufengerecht in die städtebaulichen Studien einzubinden.
 S 5.2.5
@@ -1069,61 +1069,65 @@ Vorhaben
 
 Stand
 
-Planquadrat
-
 1
 6
 
 Zug
 Zug
 
-Festsetzung
-Festsetzung
-
-M 10
-K 10
-
 7
 
 Risch
 
-Umnutzung altes Kantonsspital
-Erweiterung kantonale
-Verwaltung an der Aa
-Aufhebung Tanklager
-
-O4
-
 8
+9
 
 Zug
+Menzingen
 
-Vororientierung (Antrag
-Kanton an den Bund)
-Festsetzung
-
-9
 10
 
-Menzingen
 Zug
 
-Festsetzung
-Festsetzung
+11
 
+Cham
+
+12
+
+Zug
+
+Umnutzung altes Kantonsspital
+Festsetzung
+Erweiterung kantonale VerwalFestsetzung
+tung an der Aa
+Aufhebung Tanklager (Antrag
+Vororientierung
+Kanton an den Bund)
+Hofstrasse, Standort Mittelschule Festsetzung
+Institut Bernarda, Standort
+Festsetzung
+Mittelschule
+Neubau Kunsthaus, Areal des
+Festsetzung
+alten Kantonsspitals
+Röhrliberg Allmendhof, Standort Festsetzung
+Mittelschule
+Lüssiweg, Standort Mittelschule Festsetzung
+
+Planquadrat
+M 10
+K 10
+O4
+M 10
 J 15
 M 10
-
-Theilerhausareal /
-Athene (FMS/WMS)
-Institut Bernarda (KGM)
-Neubau Kunsthaus, Areal des
-alten Kantonsspitals
-
-M 10
+J5
+K 11
 
 S 9.2.2
-Bei einer zukünftigen kantonalen Schulraumplanung werden die Ennetseegemeinden entsprechend den Möglichkeiten berücksichtigt.
+Der Kanton optimiert in Zusammenarbeit mit den Betreibern des öffentlichen Verkehrs und den
+Schulleitungen die Erschliessung der Standorte der Mittelschulen.
 
 18
 
@@ -1137,7 +1141,7 @@ Grundsätze
 
 S 10.1.1
 Kanton und Gemeinden unterstützen die Schaffung und den Erhalt von Miet- und Eigentumswohnungen als preisgünstigen Wohnraum. Dazu unterstützen sie unter Berücksichtigung der Interessen der Grundeigentümerinnen und Grundeigentümer u.a.:
-a. Die Förderung des preisgünstigen Wohnraumes bei Arrondierungen der Bauzonen;
+a. die Förderung des preisgünstigen Wohnraums bei Arrondierungen der Bauzonen;
 b. die Verwendung von eigenen Grundstücken (Selbstverpflichtung);
 c. das Fördern einer aktiven Landpolitik des Gemeinwesens;
 d. das vorgängige Festlegen von Anteilen für preisgünstigen Wohnraum bei Umzonungen welche
@@ -2195,7 +2199,7 @@ Lorzenebene
 L 11.3.1
 Die Lorzenebene zwischen Baar, Zug und Steinhausen ist die "grüne Lunge" in der Agglomeration
 Zug. Sie dient der landwirtschaftlichen Produktion von Nahrungsmitteln, den Menschen zur Erholung und bietet der Natur die notwendigen Flächen. Diese drei Nutzungen prägen die Lorzenebene auch in 30 Jahren.
-Um dieses Ziel zu erreichen, setzen Kanton und Gemeinden folgende Massnahmen um:
+Um dieses Ziel zu erreichen, setzen Kanton und Gemeinden unter Berücksichtigung der Interessen der Grundeigentümerinnen und Grundeigentümer folgende Massnahmen um:
 a. Der Kanton erstellt mit Baar, Zug und Steinhausen für die alte Lorze ein Renaturierungskonzept.
 In den Siedlungsgebieten ist die Erholungsnutzung vorrangig, ausserhalb der Siedlungsgebiete die
 naturnahe Aufwertung der alten Lorze. Entlang der alten Lorze ist zu prüfen, ob die heute bestehenden Wege ohne Attraktivitätsverlust zu konzentrieren sind. Die heute den Bachlauf begleitenden Zonen für Freihaltung sind in die Überlegungen einzubeziehen.
