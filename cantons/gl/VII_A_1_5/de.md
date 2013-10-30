@@ -1,0 +1,92 @@
+---
+jurisdiction: "GL"
+number: "VII A/1/5"
+title: "Kantonaler Richtplan Teilbereich Energie"
+lang: "de"
+version: "2013-10-31"
+source: "https://www.lexfind.ch/tolv/39017/de"
+lexfind: "https://www.lexfind.ch/fe/de/tol/7653"
+format: "pdf"
+---
+
+Kanton Glarus
+
+/
+
+"
+
+Kantonaler
+Richtplan
+Teilbereich Energie
+
+"
+
+1: 50`000
+Genehmigungsexemplar
+Vom Regierungsrat erlassen: 16.11.2010 und 4.9.2012
+
+"
+
+Vom Landrat genehmigt und in Kraft gesetzt: 24.08.2011 und 24.10.2012
+Vom Bundesrat genehmigt: 31.10.2013
+
+"
+
+Plan Nr.: 4385 - d
+Format: 89/84
+Gez.: KOB
+Gepr.: AP
+Datum: 05.08.2009
+Revision: d). 15.08.2012
+
+"
+
+Legende:
+Positivgebiet
+Wärmenutzung aus Grundwasser (Grundwasser erhärtet) (E2-4/4)
+Positivgebiet
+Wärmenutzung aus Grundwasser (Grundwasser vermutet) (E2-4/4)
+Grundwasserschutzzone
+keine Wärmenutzung aus Untergrund zulässig (E2-4/4)
+
+"
+
+Ausschlussgebiet für neue
+Wasserkraftanlagen (E2-5/1)
+
+"
+Vorranggebiet Natur- und Landschaftsschutz
+Einschränkung für neue Wasserkraftanlagen (E2-5/1)
+
+"
+
+Wasserkraftnutzung Linth und Sernf
+gem. spezieller Regelung (E2-5/2)
+Intressengebiet
+Windenergienutzung, Zwischenergebnis (E2-4/3)
+Erdgastransportleitung (E2.3)
+
+Elektrische Übertragungsleitung, bestehend (E2.2)
+
+Elektrische Übertragungsleitung, geplant (E2.2)
+
+KVA (E2.4)
+
+ARA (E2.4)
+
+Abwärmequellen (Industrie, Kraftwerke) (E2.4)
+
+"
+
+X
+
+Wasserkraftwerk > 10 MW, bestehend (E2.5)
+
+Y
+
+Wasserkraftwerk > 10 MW, geplant/in Bau (E2.5)
+
+Kantonsgrenze
+
+Kartendaten: PK25 (2009) SWISSTOPO (DV 012446)
+sowie (2009) Kanton Glarus
