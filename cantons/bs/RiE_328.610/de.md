@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 328.610"
 title: "Reglement betreffend die Zahnpflege bei Kindern"
 lang: "de"
-version: "2002-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20328.610/versions/2344/show_as_json"
+version: "2013-10-31"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20328.610/versions/2751/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4962"
 format: "lexwork"
 ---
@@ -15,31 +15,29 @@ Reglement betreffend die Zahnpflege bei Kindern
 
 (Zahnpflegereglement)
 
-Vom 6. Dezember 1994 (Stand 1. Januar 2002)
+Vom 6. Dezember 1994 (Stand 31. Oktober 2013)
 
 Der Gemeinderat Riehen,
 
-gestützt auf §§ 9 und 10 der Ordnung betreffend die Zahnpflege bei Kindern vom 26. Oktober 1994[^1], erlässt folgendes Reglement, wobei Personen- und Funktionsbezeichnungen soweit erforderlich beide Geschlechter einschliessen:
+gestützt auf §§ 9 und 10 der Ordnung betreffend die Zahnpflege bei Kindern vom 26. Oktober 1994[^1], erlässt folgendes Reglement:
 
-###### § 1 Aufgabe
-
-<sup>1</sup> Mit der Durchführung der Schulzahnpflege für Kinder mit Wohnsitz in Riehen wird das Sanitätsdepartement Basel-Stadt beauftragt. Die Einzelheiten werden vom Gemeinderat in einem Vertrag geregelt.
+###### § 1 \* …
 
 ###### § 2 \* Anwendbares Recht
 
-<sup>1</sup> Soweit dieses Reglement nichts Abweichendes festlegt, gelten die Bestimmungen der kantonalen Verordnung zum Gesetz betreffend die öffentliche Zahnpflege (Zahnpflegeverordnung) vom 30. Oktober 2001 sinngemäss auch für die Durchführung der Schulzahnpflege für Kinder mit Wohnsitz in Riehen.
+<sup>1</sup> Soweit dieses Reglement nichts Abweichendes festlegt, gelten die Bestimmungen der Verordnung betreffend die soziale Zahnpflege (Zahnpflegeverordnung) vom 6. Dezember 2011 sinngemäss auch für die Durchführung der Schulzahnpflege für Kinder mit Wohnsitz in Riehen.
 
-###### § 3 \* Behandlungstarif
+###### § 3 Behandlungstarif
 
-<sup>1</sup> Als Basistarife für die zahnärztlichen und zahntechnischen Leistungen in der Schulzahnklinik gelten die Tarife gemäss dem eidgenössischen Unfallversicherungsgesetz (UVG), soweit in Verträgen mit Drittzahlern nicht andere Taxen vereinbart sind.
+<sup>1</sup> Als Basistarife für die zahnärztlichen und zahntechnischen Leistungen der Schulzahnpflege gelten die Tarife gemäss dem eidgenössischen Unfallversicherungsgesetz (UVG), soweit in Verträgen mit Drittzahlern nicht andere Taxen vereinbart sind. \*
 
-<sup>2</sup> Die Rechnungsstellung erfolgt für Kinder, die oder deren Eltern oder Erziehungsberechtigte Wohnsitz in Riehen haben, zum jeweiligen UVG-Taxpunktwert.
+<sup>2</sup> Die Rechnungsstellung erfolgt für Kinder und Jugendliche, deren Eltern oder Erziehungsberechtigte Wohnsitz in Riehen haben, zum jeweiligen UVG-Taxpunktwert. \*
 
 ###### § 4 \* Reduktionsansprüche
 
-<sup>1</sup> Auf den gemäss Behandlungstarif ermittelten Rechnungsbetrag für Leistungen der Schulzahnklinik werden je nach tatsächlichem Einkommen und Vermögen der Eltern oder der erziehungsberechtigten Person Tarifreduktionen gewährt.
+<sup>1</sup> Auf den gemäss Behandlungstarif ermittelten Rechnungsbetrag für Leistungen der Schulzahnpflege werden je nach tatsächlichem Einkommen und Vermögen der Eltern oder erziehungsberechtigten Personen Tarifreduktionen gewährt.
 
-<sup>2</sup> Die Höhe der Reduktionen richtet sich nach den kantonalen Bestimmungen.
+<sup>2</sup> Die Höhe der Reduktionen richtet sich nach § 8 der kantonalen Zahnpflegeverordnung.
 
 ###### § 5 Unentgeltliche Leistungen
 
@@ -47,15 +45,11 @@ gestützt auf §§ 9 und 10 der Ordnung betreffend die Zahnpflege bei Kindern vo
 
 - a) gruppenprophylaktische Massnahmen;
 - b) jährliche Gebisskontrollen;
-- c) ein Übersichtsröntgenbild zur Erfassung von Nichtanlagen der Zähne im neunten Altersjahr;
+- c) \* ein Übersichtsröntgenbild zur Erfassung von Nichtanlagen der Zähne bis zur Schulentlassung;
 - d) Instruktionen über die Zahnreinigung und über die Kariesprophylaxe in den Kindergärten;
 - e) zwei Bissflügelaufnahmen bis zur Schulentlassung.
 
-###### § 6 Härtefälle
-
-<sup>1</sup> Die Verwaltung kann auf Antrag der Klinikleitung in Härtefällen aus medizinischen und/oder sozialen Gründen weitere Reduktionen oder Kostenerlasse gewähren. \*
-
-<sup>2</sup> Entsprechende Reduktionsgesuche sind zu begründen und müssen in der Regel vor Behandlungsbeginn eingereicht werden.
+###### § 6 \* …
 
 ###### § 7 \* Behandlungskosten in Fürsorgefällen
 
@@ -70,20 +64,28 @@ KB 17.12.1994
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 06.12.1994 | 01.01.1995 | Erlass | Erstfassung | KB 17.12.1994 |
-| 04.06.2002 | 01.01.2002 | § 2 | totalrevidiert | - |
-| 04.06.2002 | 01.01.2002 | § 3 | totalrevidiert | - |
-| 04.06.2002 | 01.01.2002 | § 4 | totalrevidiert | - |
+| 04.06.2002 | 01.01.2002 | § 3 Abs. 2 | geändert | - |
 | 04.06.2002 | 01.01.2002 | § 6 Abs. 1 | eingefügt | - |
 | 04.06.2002 | 01.01.2002 | § 7 | aufgehoben | - |
+| 22.10.2013 | 31.10.2013 | § 1 | aufgehoben | - |
+| 22.10.2013 | 31.10.2013 | § 2 | totalrevidiert | - |
+| 22.10.2013 | 31.10.2013 | § 3 Abs. 1 | geändert | - |
+| 22.10.2013 | 31.10.2013 | § 4 | totalrevidiert | - |
+| 22.10.2013 | 31.10.2013 | § 5 Abs. 1, lit. c) | geändert | - |
+| 22.10.2013 | 31.10.2013 | § 6 | aufgehoben | - |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 06.12.1994 | 01.01.1995 | Erstfassung | KB 17.12.1994 |
-| § 2 | 04.06.2002 | 01.01.2002 | totalrevidiert | - |
-| § 3 | 04.06.2002 | 01.01.2002 | totalrevidiert | - |
-| § 4 | 04.06.2002 | 01.01.2002 | totalrevidiert | - |
+| § 1 | 22.10.2013 | 31.10.2013 | aufgehoben | - |
+| § 2 | 22.10.2013 | 31.10.2013 | totalrevidiert | - |
+| § 3 Abs. 1 | 22.10.2013 | 31.10.2013 | geändert | - |
+| § 3 Abs. 2 | 04.06.2002 | 01.01.2002 | geändert | - |
+| § 4 | 22.10.2013 | 31.10.2013 | totalrevidiert | - |
+| § 5 Abs. 1, lit. c) | 22.10.2013 | 31.10.2013 | geändert | - |
+| § 6 | 22.10.2013 | 31.10.2013 | aufgehoben | - |
 | § 6 Abs. 1 | 04.06.2002 | 01.01.2002 | eingefügt | - |
 | § 7 | 04.06.2002 | 01.01.2002 | aufgehoben | - |
 
