@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.131"
 title: "Vollzugsverordnung zur Finanzverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/133441/de"
+version: "2013-11-01"
+source: "https://www.lexfind.ch/tolv/133443/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23786"
 format: "pdf"
 ---
@@ -39,10 +39,10 @@ der Finanzverordnung.
 Verordnung:
 a. für die Kirchgemeinden die Verordnung über den Gemeindehaushalt und das Handbuch des Rechnungswesens der zürcherischen
 Gemeinden,
-b. für die Zentralkasse der Landeskirche der Standard Swiss GAAP
-FER 21.
+b.8 für die Zentralkasse der Landeskirche der Standard Swiss GAAP
+FER.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 1
 
@@ -138,7 +138,7 @@ Art. 29 Abs. 1 der Kirchenordnung5 wahrgenommenen Aufgaben,
 b. die verfolgten und umgesetzten Projekte,
 c. den Stand der Umsetzung von Legislaturzielen und Arbeitsschwerpunkten.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 3
 
@@ -235,7 +235,7 @@ die Änderung einer Zweckbindung gemäss § 16 Abs. 1 beschliessen.
 Aufhebung einer von diesem bewilligten Zweckbindung unverzüglich
 mit. Sie überführt die bei der Aufhebung einer Zweckbindung vorhandenen Mittel in die Erfolgsrechnung der Kirchgemeinde.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 5
 
@@ -333,7 +333,7 @@ für den Teuerungsausgleich und für individuelle Lohnerhöhungen,
 b. Ausgaben, für die aufgrund von § 51 Abs. 1 lit. a–c FiVO eine Kreditüberschreitung bewilligt werden könnte,
 c. Ausgaben für laufende Projekte,
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 7
 
@@ -420,7 +420,7 @@ Kirchensynode zuständig, so beschliesst der Kirchenrat die Ausgaben
 in seinem Zuständigkeitsbereich unter dem Vorbehalt der Zustimmung
 zu den übrigen Ausgaben und stellt gleichzeitig Antrag zur Bewilligung dieser Ausgaben.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 9
 
@@ -506,7 +506,7 @@ werden.
 3 Ausgaben, die durch Unterzeichnung des Rechnungsbelegs durch
 die vom Kirchenrat als berechtigt bezeichnete Person bewilligt werden, bedürfen keiner Kreditabrechnung gemäss § 61 Abs. 2 FiVO.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 11
 
@@ -608,7 +608,7 @@ Anlagekategorien auf:
 a. 20 Jahre für Grundstücke, bestehende Gebäude und Rohbauten,
 entsprechend einem Abschreibungssatz von 5%,
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 13
 
@@ -692,7 +692,7 @@ h. Beteiligungen, die für die Beurteilung der Vermögens- und Ertragslage der L
 i. das Inventar gemäss § 58 über die Vermögenswerte des Finanzvermögens,
 j. weitere Informationen zu den Positionen der Bilanz, der Erfolgsrechnung, der Geldflussrechnung und des Eigenkapitalnachweises,
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 15
 
@@ -780,7 +780,7 @@ Der Steuerkraftabschöpfungssatz wird bei Bedarf angepasst.
 Folgejahres zur Zahlung fällig.
 4 Der Kirchenrat erhebt für zu spät geleistete Beiträge den Verzugszins gemäss § 23 Abs. 3.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 17
 
@@ -872,7 +872,7 @@ Verwendung des Beitrags,
 d. einen entsprechenden Vorbehalt, soweit die Kreditbewilligung im
 Rahmen des Budgets noch aussteht.
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 19
 
@@ -969,7 +969,7 @@ rung oder dauernde Zweckänderung von Kirchen, Kirchgemeindehäusern, Pfarrhäus
 Rückerstattung von Baubeiträgen verpflichten, die ihnen innerhalb
 von 20 Jahren vor der Veräusserung oder dauernden Zweckänderung
 für eine Liegenschaft gewährt wurden.
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 21
 
@@ -1055,8 +1055,9 @@ ABl 2010, 2204 und 2226.
 6 LS 181.13.
 7 Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl
 2011, 3423). In Kraft seit 1. Januar 2012.
+8 Fassung gemäss B des Kirchenrates vom 10. Juli 2013 (OS 68, 340; ABl 201307-26). In Kraft seit 1. November 2013.
 2
 
-1. 1. 12 - 75
+1. 1. 14 - 83
 
 23
