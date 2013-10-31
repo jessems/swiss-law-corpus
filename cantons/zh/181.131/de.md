@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.131"
 title: "Vollzugsverordnung zur Finanzverordnung"
 lang: "de"
-version: "2012-01-01"
-source: "https://zh.odat.ch/cc/181.131-075.html"
+version: "2013-11-01"
+source: "https://zh.odat.ch/cc/181.131-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23786"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -46,7 +46,7 @@ Kirchgemeinden und Landeskirche unterstehen für ihr Verwaltungs- und Finanzverm
 <sup>2</sup> Als Regelwerk im Sinn von § 8 Abs. 1 FiVO gelten unter Vorbehalt abweichender Bestimmungen der Finanzverordnung und dieser Verordnung:
 
 - a. für die Kirchgemeinden die Verordnung über den Gemeindehaushalt und das Handbuch des Rechnungswesens der zürcherischen Gemeinden,
-- b. für die Zentralkasse der Landeskirche der Standard Swiss GAAP FER 21.
+- b. [^3] für die Zentralkasse der Landeskirche der Standard Swiss GAAP FER.
 
 ###### § 5 Haushaltsgleichgewicht (§§ 6 Abs. 1 und 31 Abs. 1 FiVO)
 
@@ -69,7 +69,7 @@ Die Mittelfristigkeit im Sinn von § 6 Abs. 1 und § 31 Abs. 1 FiVO umfasst eine
 
 ###### § 7 b. Finanzcontrolling
 
-<sup>1</sup> Der Kirchenrat beurteilt jährlich die kurz-, mittel- und langfristigen finanziellen Risiken, die sich aus Beteiligungen, Leistungsverpflichtungen und Garantien der Landeskirche sowie aus der Erfüllung der Aufgaben gemäss Kirchenordnung[^3] ergeben.
+<sup>1</sup> Der Kirchenrat beurteilt jährlich die kurz-, mittel- und langfristigen finanziellen Risiken, die sich aus Beteiligungen, Leistungsverpflichtungen und Garantien der Landeskirche sowie aus der Erfüllung der Aufgaben gemäss Kirchenordnung[^4] ergeben.
 
 <sup>2</sup> Das Finanzcontrolling erfolgt insbesondere unter den Gesichtspunkten
 
@@ -80,7 +80,7 @@ Die Mittelfristigkeit im Sinn von § 6 Abs. 1 und § 31 Abs. 1 FiVO umfasst eine
 
 <sup>1</sup> Die Legislaturziele des Kirchenrates orientieren sich am Auftrag und an den Aufgaben der Landeskirche. Sie stellen dar, welche Ziele der Kirchenrat für die Landeskirche unter Berücksichtigung ihrer Bedeutung in der Gesellschaft während der Legislaturperiode anstrebt. Sie geben Auskunft über die Massnahmen zu ihrer Umsetzung und deren finanzielle Auswirkungen.
 
-<sup>2</sup> Die Legislaturziele der Kirchenpflege orientieren sich unter Berücksichtigung der Legislaturziele des Kirchenrates am Auftrag und an den Aufgaben der Kirchgemeinde in den Handlungsfeldern gemäss Art. 29 Abs. 1 der Kirchenordnung[^3].
+<sup>2</sup> Die Legislaturziele der Kirchenpflege orientieren sich unter Berücksichtigung der Legislaturziele des Kirchenrates am Auftrag und an den Aufgaben der Kirchgemeinde in den Handlungsfeldern gemäss Art. 29 Abs. 1 der Kirchenordnung[^4].
 
 <sup>3</sup> Im Legislaturbericht legen der Kirchenrat und die Kirchenpflege am Ende einer Legislaturperiode Rechenschaft ab über
 
@@ -121,7 +121,7 @@ Der Jahresbericht der Landeskirche enthält eine Gesamtsicht der Landeskirche im
 
 Der Jahresbericht der Kirchgemeinde stellt insbesondere dar:
 
-- a. die wesentlichen im Berichtsjahr in den Handlungsfeldern gemäss Art. 29 Abs. 1 der Kirchenordnung[^3] wahrgenommenen Aufgaben,
+- a. die wesentlichen im Berichtsjahr in den Handlungsfeldern gemäss Art. 29 Abs. 1 der Kirchenordnung[^4] wahrgenommenen Aufgaben,
 - b. die verfolgten und umgesetzten Projekte,
 - c. den Stand der Umsetzung von Legislaturzielen und Arbeitsschwerpunkten.
 
@@ -143,9 +143,9 @@ Der Kirchenrat beauftragt den Koordinationsausschuss Finanzen mit der Überprüf
 
 ###### § 14 Tätigkeitsprogramm und Berichterstattung (§ 29 FiVO)
 
-<sup>1</sup> Der Kirchenrat bezeichnet die für die Erstellung des Tätigkeitsprogramms gemäss § 19 Abs. 3 des Kirchengesetzes[^4] sowie die Berichterstattung gemäss § 22 Abs. 1 und § 25 Abs. 2 des Kirchengesetzes[^4] benötigten Unterlagen nach Bedarf. Er gibt den Kirchgemeinden hiervon frühzeitig Kenntnis.
+<sup>1</sup> Der Kirchenrat bezeichnet die für die Erstellung des Tätigkeitsprogramms gemäss § 19 Abs. 3 des Kirchengesetzes[^5] sowie die Berichterstattung gemäss § 22 Abs. 1 und § 25 Abs. 2 des Kirchengesetzes[^5] benötigten Unterlagen nach Bedarf. Er gibt den Kirchgemeinden hiervon frühzeitig Kenntnis.
 
-<sup>2</sup> Die Kirchgemeinden reichen diese Unterlagen dem Kirchenrat bis 30. September des drittletzten Jahres vor Beginn einer Beitragsperiode gemäss § 20 Abs. 1 des Kirchengesetzes[^4] ein. Sie verwenden die vom Kirchenrat zur Verfügung gestellten Formulare.
+<sup>2</sup> Die Kirchgemeinden reichen diese Unterlagen dem Kirchenrat bis 30. September des drittletzten Jahres vor Beginn einer Beitragsperiode gemäss § 20 Abs. 1 des Kirchengesetzes[^5] ein. Sie verwenden die vom Kirchenrat zur Verfügung gestellten Formulare.
 
 <sup>3</sup> Für Kirchgemeinden, die einem Kirchgemeindeverband gemäss § 2 angehören, reicht dieser dem Kirchenrat auf der Grundlage der Unterlagen der Kirchgemeinden eine Zusammenstellung ein.
 
@@ -238,7 +238,7 @@ Der Netto-Kirchensteuerertrag einer Kirchgemeinde entspricht dem Gesamtertrag de
 
 <sup>1</sup> Das Budget der Zentralkasse gliedert sich in eine Erfolgsrechnung und eine Investitionsrechnung.
 
-<sup>2</sup> Die Erfolgsrechnung gliedert sich in einen Teil nach den Handlungsfeldern gemäss Art. 29 Abs. 1 der Kirchenordnung[^3] und einen Teil entsprechend der Aufbauorganisation der Landeskirche.
+<sup>2</sup> Die Erfolgsrechnung gliedert sich in einen Teil nach den Handlungsfeldern gemäss Art. 29 Abs. 1 der Kirchenordnung[^4] und einen Teil entsprechend der Aufbauorganisation der Landeskirche.
 
 <sup>3</sup> Der Budgetkredit der Erfolgsrechnung wird als Saldo zwischen Aufwand und Ertrag angegeben. Aufwand und Ertrag werden separat ausgewiesen. Einlagen in Fonds und Entnahmen aus Fonds werden nicht eingerechnet.
 
@@ -261,7 +261,7 @@ Unerlässliche Ausgaben gemäss § 49 Abs. 3 FiVO sind insbesondere:
 - a. der Personalaufwand für bestehende Arbeitsverhältnisse und für die Wiederbesetzung vakanter Stellen, einschliesslich der Ausgaben für den Teuerungsausgleich und für individuelle Lohnerhöhungen,
 - b. Ausgaben, für die aufgrund von § 51 Abs. 1 lit. a–c FiVO eine Kreditüberschreitung bewilligt werden könnte,
 - c. Ausgaben für laufende Projekte,
-- d. Ausgaben zufolge Verwendung eines Verpflichtungskredits gemäss Art. 215 lit. b der Kirchenordnung[^3],
+- d. Ausgaben zufolge Verwendung eines Verpflichtungskredits gemäss Art. 215 lit. b der Kirchenordnung[^4],
 - e. weitere Ausgaben, wenn ohne ihre Vornahme gegen den Grundsatz der wirtschaftlichen Haushaltsführung oder den Grundsatz von Treu und Glauben verstossen würde.
 
 ###### § 28 Nachtragskredit (§ 50 FiVO)
@@ -315,7 +315,7 @@ Unerlässliche Ausgaben gemäss § 49 Abs. 3 FiVO sind insbesondere:
 
 <sup>1</sup> Als Ausgaben im Sinn von § 54 Abs. 2 FiVO gelten insbesondere:
 
-- a. Verminderungen des Finanzvermögens zwecks Erbringung der durch die Kirchenordnung[^3], weitere Erlasse sowie die Beschlüsse von Kirchensynode und Kirchenrat vorgesehenen Leistungen,
+- a. Verminderungen des Finanzvermögens zwecks Erbringung der durch die Kirchenordnung[^4], weitere Erlasse sowie die Beschlüsse von Kirchensynode und Kirchenrat vorgesehenen Leistungen,
 - b. Umwandlungen von Finanzvermögen in Verwaltungsvermögen,
 - c. Beiträge an den Baubeitragsfonds und projektgebundene Beiträge,
 - d. Darlehen,
@@ -588,7 +588,7 @@ Das kantonale Mittel der Steuerkraft der Kirchgemeinden berechnet sich aus der S
 
 <sup>1</sup> Der Betrag der Steuerkraftabschöpfung einer Kirchgemeinde berechnet sich aufgrund des Netto-Kirchensteuerertrags und des Kirchensteuerfusses des zurückliegenden Rechnungsjahres.
 
-<sup>2</sup> Massgebend ist die Zahl der Mitglieder der Kirchgemeinden und der Landeskirche am 31. Dezember des zurückliegenden Rechnungsjahres gemäss der Erhebung der Wohnbevölkerung nach § 15 der Verordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden[^5].
+<sup>2</sup> Massgebend ist die Zahl der Mitglieder der Kirchgemeinden und der Landeskirche am 31. Dezember des zurückliegenden Rechnungsjahres gemäss der Erhebung der Wohnbevölkerung nach § 15 der Verordnung zum Kirchengesetz und zum Gesetz über die anerkannten jüdischen Gemeinden[^6].
 
 ###### § 63 b. Beitragszahlung (§ 70 Abs. 1 lit. a und b FiVO)
 
@@ -644,7 +644,7 @@ Subventionen sind Beiträge der Landeskirche zur Unterstützung oder Erhaltung v
 
 ###### § 70 d. Wiederkehrende Beiträge
 
-<sup>1</sup> Der Kirchenrat kann einen jährlich wiederkehrenden Beitrag der Landeskirche im Rahmen seiner Zuständigkeit gemäss Art. 221 Abs. 1 der Kirchenordnung[^3] längstens während dreier Jahre gewähren.
+<sup>1</sup> Der Kirchenrat kann einen jährlich wiederkehrenden Beitrag der Landeskirche im Rahmen seiner Zuständigkeit gemäss Art. 221 Abs. 1 der Kirchenordnung[^4] längstens während dreier Jahre gewähren.
 
 <sup>2</sup> Werden Beiträge gemäss Abs. 1 während mehr als drei Jahren gewährt, so weist der Kirchenrat diese im Budget der Landeskirche gesondert aus.
 
@@ -768,7 +768,7 @@ Die Kirchenpflegen und der Kirchenrat erstellen ihre Jahresberichte über das Ja
 
 <sup>3</sup> Die zu Beginn des Jahres 2012 bestehenden Restbuchwerte von der Abschreibung unterstehenden Positionen des Verwaltungsvermögens werden linear abgeschrieben. Die Abschreibung erfolgt über eine Dauer von mindestens fünf und höchstens acht Jahren. Kirchenpflegen und Kirchenrat legen die Dauer im Einzelfall fest.
 
-<sup>4</sup> Ergibt die Abschreibung nach Abs. 3 eine übermässige Belastung für eine Kirchgemeinde, für den Finanzausgleichsfonds, soweit eine Kirchgemeinde aus diesem Leistungen bezieht, oder für die Zentralkasse, so kann der Kirchenrat die Abschreibungsdauer im Einzelfall auf höchstens 20 Jahre verlängern.[^6]
+<sup>4</sup> Ergibt die Abschreibung nach Abs. 3 eine übermässige Belastung für eine Kirchgemeinde, für den Finanzausgleichsfonds, soweit eine Kirchgemeinde aus diesem Leistungen bezieht, oder für die Zentralkasse, so kann der Kirchenrat die Abschreibungsdauer im Einzelfall auf höchstens 20 Jahre verlängern.[^7]
 
 <sup>5</sup> Die Anlagebuchhaltung gemäss § 19 Abs. 2 und § 48 Abs. 2 ist bis spätestens ein Jahr nach Inkrafttreten dieser Verordnung zu erstellen.
 
@@ -798,14 +798,15 @@ Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
 ###### § 91 Inkrafttreten
 
-Diese Verordnung tritt am 1. Januar 2011 in Kraft[^7].
+Diese Verordnung tritt am 1. Januar 2011 in Kraft[^8].
 
 <sup>2226</sup>
 
 [^1]: OS 65, 657.
 [^2]: LS 181.13.
-[^3]: LS 181.10.
-[^4]: LS 180.1.
-[^5]: LS 180.11.
-[^6]: Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl 2011, 3423). In Kraft seit 1. Januar 2012.
-[^7]: ABl 2010, 2204 und.
+[^3]: Fassung gemäss B des Kirchenrates vom 10. Juli 2013 (OS 68, 340; ABl 2013-07-26). In Kraft seit 1. November 2013.
+[^4]: LS 181.10.
+[^5]: LS 180.1.
+[^6]: LS 180.11.
+[^7]: Eingefügt durch B des Kirchenrates vom 9. November 2011 (OS 66, 965; ABl 2011, 3423). In Kraft seit 1. Januar 2012.
+[^8]: ABl 2010, 2204 und.
