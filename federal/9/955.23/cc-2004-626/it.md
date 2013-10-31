@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2004/626"
 title: "Ordinanza del 25 agosto 2004 sull'Ufficio di comunicazione in materia di riciclaggio di denaro (OURD)"
 short: "OURD"
 lang: "it"
-version: "2009-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20090101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20090101-it-pdf-a.pdf"
+version: "2013-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/626/20131101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2004-626-20131101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,48 +17,42 @@ di riciclaggio di denaro
 955.23
 
 (OURD)
-del 25 agosto 2004 (Stato 1° gennaio 2009)
+del 25 agosto 2004 (Stato 1° novembre 2013)
 
 Il Consiglio federale svizzero,
 vista la legge del 10 ottobre 19971 sul riciclaggio di denaro (LRD);
-visti gli articoli 4 capoverso 1, 13 capoverso 1 e 15 della legge federale del 7 ottobre
-19942 sugli Uffici centrali di polizia giudiziaria della Confederazione (LUC),
+visti gli articoli 4 capoverso 1, 13 capoverso 1 e 15 della legge federale
+del 7 ottobre 19942 sugli Uffici centrali di polizia giudiziaria della Confederazione
+(LUC),
 ordina:
 
 Capitolo 1: Compiti
-Art. 1
+Art. 13
 1 L’Ufficio di comunicazione in materia di riciclaggio di denaro (Ufficio di comuni-
 
 cazione) ha i seguenti compiti:
 a.
 
 assistere le autorità di perseguimento penale nella lotta contro il riciclaggio di
-denaro, la criminalità organizzata e il finanziamento del terrorismo;
+denaro, i suoi reati preliminari, la criminalità organizzata e il finanziamento
+del terrorismo;
 
 b.
 
 fungere da ufficio di comunicazione nazionale per le informazioni finanziarie
-nella lotta contro il riciclaggio di denaro, la criminalità organizzata e il
-finanziamento del terrorismo;
+nella lotta contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità
+organizzata e il finanziamento del terrorismo;
 
 c.
 
-sensibilizzare gli intermediari finanziari sui problemi di riciclaggio di denaro,
-di criminalità organizzata e di finanziamento del terrorismo;
+sensibilizzare gli intermediari finanziari sui problemi relativi al riciclaggio di
+denaro, ai suoi reati preliminari, alla criminalità organizzata e al finanziamento del terrorismo;
 
-d
+d.
 
 informare il pubblico sull’evoluzione della lotta contro il riciclaggio di
-denaro, la criminalità organizzata e il finanziamento del terrorismo in Svizzera mediante un rapporto annuale contenente dati statistici anonimizzati.
-
-2 Per adempiere i suoi compiti, l’Ufficio di comunicazione:
-
-a.3 riceve ed esamina le comunicazioni e le denunce degli intermediari finanziari,
-degli organismi di autodisciplina, dell’Autorità federale di vigilanza sui
-mercati finanziari (FINMA) e della Commissione federale delle case da gioco;
-b.
-
-procede agli accertamenti dei fatti che gli sono stati comunicati;
+denaro, i suoi reati preliminari, la criminalità organizzata e il finanziamento
+del terrorismo in Svizzera mediante un rapporto annuale contenente dati statistici anonimizzati.
 
 RU 2004 4181
 1
@@ -66,8 +60,8 @@ RS 955.0
 2
 RS 360
 3
-Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
 
 1
 
@@ -75,36 +69,54 @@ in vigore dal 1° gen. 2009 (RS 956.161).
 
 Riciclaggio di denaro
 
+2 Per adempiere i suoi compiti, l’Ufficio di comunicazione:
+
+a.
+
+riceve ed esamina le comunicazioni degli intermediari finanziari, degli organismi di autodisciplina, dell’Autorità federale di vigilanza sui mercati finanziari (FINMA) e della Commissione federale delle case da gioco;
+
+b.
+
+procede agli accertamenti dei fatti che gli sono stati comunicati;
+
 c.
 
-decide in merito alla trasmissione di comunicazioni, denunce, notificazioni e
-altre informazioni alle autorità cantonali e federali di perseguimento penale;
+decide in merito alla trasmissione di comunicazioni, notificazioni e altre
+informazioni alle autorità cantonali e federali di perseguimento penale;
 
 d.
 
-scambia a livello nazionale e internazionale le informazioni relative al riciclaggio di denaro, alla criminalità organizzata e al finanziamento del terrorismo;
+scambia a livello nazionale e internazionale le informazioni relative al riciclaggio di denaro, ai suoi reati preliminari, alla criminalità organizzata e al
+finanziamento del terrorismo;
 
 e.
 
-gestisce un sistema proprio di trattamento dei dati per la lotta contro il riciclaggio di denaro, la criminalità organizzata e il finanziamento del terrorismo
-(GEWA);
+gestisce un sistema proprio di trattamento dei dati per la lotta contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata e il
+finanziamento del terrorismo (GEWA);
 
 f.
 
-analizza i dati sul riciclaggio di denaro, la criminalità organizzata e il finanziamento del terrorismo e ne allestisce una statistica anonimizzata.
+analizza i dati sul riciclaggio di denaro, i suoi reati preliminari, la criminalità
+organizzata e il finanziamento del terrorismo e ne allestisce una statistica
+anonimizzata.
 
-Capitolo 2: Trattamento di comunicazioni e denunce
+Capitolo 2: Trattamento di comunicazioni e informazioni4
 Sezione 1: Registrazione
-Art. 24
+Art. 25
 
 Provenienza dei dati
 
-L’Ufficio di comunicazione tratta le comunicazioni e le denunce:
-a.
-
-di intermediari secondo l’articolo 9 LRD;
-
+L’Ufficio di comunicazione tratta le comunicazioni e le informazioni:6
+a.7 di intermediari finanziari secondo gli articoli 9 e 11a LRD;
 b.
+
+4
+5
+6
+7
+8
+
+2
 
 di organismi di autodisciplina secondo l’articolo 27 capoverso 4 LRD;
 
@@ -118,42 +130,41 @@ della Commissione federale delle case da gioco secondo l’articolo 16 capoverso
 
 e.
 
-secondo l’articolo 305ter capoverso 2 del Codice penale5 (CP).
+secondo l’articolo 305ter capoverso 2 del Codice penale8 (CP).
 
-Art. 3
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5363).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+RS 311.0
+
+Ufficio di comunicazione
+
+Art. 39
+
+955.23
 
 Contenuto e forma
 
-1 Le comunicazioni e le denunce indicano almeno:
+1 Le comunicazioni indicano almeno:
 
 a.
 
 il nome dell’intermediario finanziario, dell’autorità o della persona secondo
-l’articolo 305ter capoverso 2 CP 6 da cui proviene la comunicazione o la
-denuncia, con l’indicazione di una persona di contatto;
+l’articolo 305ter capoverso 2 CP 10 da cui proviene la comunicazione, con
+l’indicazione di una persona di contatto;
 
-b.7 le autorità di cui all’articolo 12 LRD che esercitano il controllo sull’intermediario finanziario;
+b.
+
+le autorità di cui all’articolo 12 LRD che esercitano il controllo sull’intermediario finanziario;
+
 c.
 
-4
-5
-6
-7
-
-2
-
 i dati che consentono di identificare la controparte dell’intermediario finanziario conformemente all’articolo 3 LRD;
-
-Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
-RS 311.0
-RS 311.0
-Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
-
-Ufficio di comunicazione
-
-955.23
 
 d.
 
@@ -166,57 +177,52 @@ rappresentare la controparte dell’intermediario finanziario;
 
 f.
 
-i valori patrimoniali interessati al momento della comunicazione o della
-denuncia;
+i valori patrimoniali interessati al momento della comunicazione, compreso il
+saldo attuale del conto;
 
 g.
 
-una descrizione per quanto possibile precisa della relazione d’affari;
+una descrizione per quanto possibile precisa della relazione d’affari, compresi
+i numeri dei conti interessati;
 
 h.
 
 una descrizione per quanto possibile precisa degli elementi di sospetto su cui
-si basa la comunicazione o la denuncia;
+si basa la comunicazione, compresi gli estratti conto e i documenti giustificativi dettagliati che documentano le transazioni sospette nonché eventuali
+collegamenti con altre relazioni d’affari.
 
-i.
+2 Le comunicazioni sono redatte sull’apposito modulo stilato dall’Ufficio di comu-
 
-le misure adottate.
-
-2 Le comunicazioni e le denunce sono redatte sull’apposito modulo stilato dall’Uffi-
-
-cio di comunicazione; il modulo può essere inviato via telefax o per posta A.
+nicazione; il modulo può essere inviato via telefax o per posta A.
 3 I documenti relativi alle transazioni finanziarie e agli accertamenti richiesti e tutti gli
 
-altri documenti giustificativi sono allegati alla comunicazione o alla denuncia.
-Art. 4
+altri documenti giustificativi sono allegati alla comunicazione.
+Art. 411
 
 Registrazione
 
-1 Le comunicazioni e le denunce sono registrate nel GEWA con l’indicazione della
+1 Le comunicazioni e le informazioni sono registrate nel GEWA con l’indicazione
 
-data d’invio. La data di registrazione serve al controllo dei termini.
-2 Se la comunicazione o la denuncia riguarda più controparti, l’Ufficio di comunica-
+della data d’invio. La data di registrazione serve al controllo dei termini.
+2 Se
 
-zione può trattare le varie relazioni d’affari separatamente.
+la comunicazione riguarda più controparti, l’Ufficio di comunicazione può
+trattare le varie relazioni d’affari separatamente.
+
 3 L’Ufficio di comunicazione conferma senza indugio il ricevimento di una comu-
 
-nicazione o di una denuncia e stabilisce il periodo durante il quale rimane in vigore il
-blocco dei beni secondo l’articolo 10 capoverso 2 LRD.
+nicazione e stabilisce il periodo durante il quale rimane in vigore il blocco dei beni
+secondo l’articolo 10 capoverso 2 LRD.
 
-Sezione 2: Analisi e accertamenti
-Art. 58
-Art. 6
+9
+10
+11
 
-Ricerca di informazioni
-
-Per adempiere i suoi compiti legali, l’Ufficio di comunicazione può procurarsi le
-informazioni di cui all’articolo 3 lettere a–e LUC.
-
-8
-
-Abrogato dal n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
-sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008
-(RU 2008 4943).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+RS 311.0
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
 
 3
 
@@ -224,6 +230,14 @@ sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic.
 
 Riciclaggio di denaro
 
+Sezione 2: Analisi e accertamenti
+Art. 512
+Art. 6
+
+Ricerca di informazioni ai sensi della LUC13
+
+Per adempiere i suoi compiti legali, l’Ufficio di comunicazione può procurarsi le
+informazioni di cui all’articolo 3 lettere a–e LUC.
 Art. 7
 
 Collaborazione con le autorità e gli uffici
@@ -245,7 +259,7 @@ c.
 
 la persona denunciata ha un domicilio in Svizzera ed è autorizzata a soggiornarvi e a esercitarvi un’attività lucrativa;
 
-d.9 l’intermediario finanziario che ha trasmesso la comunicazione o la denuncia è
+d.14 l’intermediario finanziario che ha trasmesso la comunicazione o la denuncia è
 sottoposto alla FINMA o alla Commissione federale delle case da gioco.
 2 Lo scambio di informazioni avviene oralmente, in forma elettronica o cartacea.
 
@@ -262,7 +276,27 @@ di cui all’articolo 23 capoverso 4 LRD.
 autorità di perseguimento penale ai sensi dell’articolo 23 capoverso 4 LRD possono
 essere trasmesse successivamente in qualsiasi momento se vi sono nuovi elementi in
 base ai quali l’Ufficio di comunicazione ha un sospetto fondato.
+
+12
+
+13
+14
+
+4
+
+Abrogato dal n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui
+sistemi d’informazione di polizia della Confederazione, con effetto dal 5 dic. 2008
+(RU 2008 4943).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5363).
+
+Ufficio di comunicazione
+
 Art. 9
+
+955.23
 
 Informazione dell’intermediario finanziario
 
@@ -272,7 +306,7 @@ intrapresi a condizione che circostanze particolari non vi si oppongano.
 2 Se l’affare è stato trasmesso a un’autorità di perseguimento penale, non può essere
 
 fornita alcuna informazione all’intermediario finanziario senza una previa autorizzazione da parte dell’autorità in questione.
-Art. 1010
+Art. 1015
 
 Informazione
 
@@ -280,22 +314,8 @@ Informazione
 
 a.
 
-9
-10
-
-4
-
 gli intermediari finanziari: sui passi intrapresi se ha avviato le denunce di cui
 all’articolo 2 lettera a;
-
-Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
-Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
-
-Ufficio di comunicazione
-
-955.23
 
 b.
 
@@ -344,15 +364,28 @@ Art. 11
 
 Informazione spontanea delle autorità straniere
 
-1 L’Ufficio di comunicazione può trasmettere spontaneamente alle autorità straniere
+1 L’Ufficio di comunicazione può trasmettere spontaneamente alle seguenti autorità
 
-qui di seguito informazioni relative a sospetti di riciclaggio di denaro o di finanziamento del terrorismo, a condizione che non si tratti di dati relativi all’assistenza
-giudiziaria internazionale, per aiutarle nell’adempimento dei loro compiti legali:
-a.
+straniere informazioni relative a sospetti di riciclaggio di denaro, di suoi reati preliminari, di criminalità organizzata o di finanziamento del terrorismo, a condizione che
+non si tratti di dati relativi all’assistenza giudiziaria internazionale, per aiutarle
+nell’adempimento dei loro compiti legali:16
 
-autorità che assumono compiti analoghi a quelli dell’Ufficio di comunicazione, a condizione che siano adempite le disposizioni di cui all’articolo 32
-capoverso 2 LRD;
+15
+16
 
+Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5363).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+
+5
+
+955.23
+
+Riciclaggio di denaro
+
+a.17 autorità che assumono compiti analoghi a quelli dell’Ufficio di comunicazione, a condizione che siano adempite le disposizioni di cui all’articolo 30
+LRD;
 b.
 
 autorità che assumono compiti di perseguimento penale e di polizia, a condizione che siano adempite le disposizioni di cui all’articolo 13 capoverso 2
@@ -368,25 +401,15 @@ Autorità nazionali
 
 1 Sempre che siano necessarie all’adempimento dei compiti legali in materia di lotta
 
-contro il riciclaggio di denaro, la criminalità organizzata e il finanziamento del
-terrorismo, l’Ufficio di comunicazione tratta le domande provenienti da:
-
-5
-
-955.23
-
-Riciclaggio di denaro
-
+contro il riciclaggio di denaro, i suoi reati preliminari, la criminalità organizzata e il
+finanziamento del terrorismo, l’Ufficio di comunicazione può trasmettere le informazioni alle autorità seguenti:18
 a.
 
 autorità federali e cantonali di perseguimento penale;
 
-b.
-
-autorità federali e cantonali di polizia;
-
-c.11 la FINMA;
-d.12 la Commissione federale delle case da gioco.
+b.19 ...
+c.20 la FINMA;
+d.21 la Commissione federale delle case da gioco.
 2 Se è a conoscenza del fatto che un’autorità di perseguimento penale sta già condu-
 
 cendo un’inchiesta contro una o più persone menzionate nella domanda, l’Ufficio di
@@ -401,12 +424,33 @@ Autorità straniere
 che non si tratti di dati relativi all’assistenza giudiziaria internazionale e che la sua
 domanda di assistenza giudiziaria sia motivata, l’Ufficio di comunicazione può
 scambiare dati personali e informazioni con:
-a.
+a.22 ...
 
-autorità straniere che assolvono compiti analoghi a quelli dell’Ufficio di
-comunicazione, a condizione che siano adempite le disposizioni di cui all’articolo 32 capoverso 2 LRD;
+17
+18
+19
+20
+21
+22
+
+6
+
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+Abrogata dal n. I dell’O del 16 ott. 2013, con effetto dal 1° nov. 2013 (RU 2013 3497).
+Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5363).
+Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5363).
+Abrogata dal n. I dell’O del 16 ott. 2013, con effetto dal 1° nov. 2013 (RU 2013 3497).
+
+Ufficio di comunicazione
 
 b.
+
+955.23
 
 autorità straniere che assolvono compiti di perseguimento penale e di polizia,
 a condizione che siano adempite le disposizioni di cui all’articolo 13 capoverso 2 LUC.
@@ -438,47 +482,27 @@ d.
 collaborare con le autorità straniere analoghe e le autorità di perseguimento
 penale straniere;
 
-e.13 collaborare con la FINMA e la Commissione federale delle case da gioco.
-11
-12
-13
-
-6
-
-Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
-Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
-Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
-
-Ufficio di comunicazione
-
+e.23 collaborare con la FINMA e la Commissione federale delle case da gioco.
 Art. 15
-
-955.23
 
 Provenienza dei dati
 
 I dati memorizzati nel GEWA provengono da:
-a.
-
-comunicazioni e denunce secondo l’articolo 2;
-
+a.24 comunicazioni e informazioni secondo l’articolo 2;
 b.
 
 domande di assistenza amministrativa e giudiziaria secondo gli articoli 12 e
 13;
 
-c.
+c.25 comunicazioni delle autorità di polizia concernenti le indagini effettuate
+prima dell’apertura di un’istruzione;
+d.26 comunicazioni delle autorità federali e cantonali di perseguimento penale
+secondo l’articolo 29a LRD;
 
-comunicazioni delle autorità di polizia concernenti le inchieste condotte
-prima dell’apertura di un’inchiesta di polizia giudiziaria;
-
-d.
-
-comunicazioni delle autorità federali e cantonali di perseguimento penale
-secondo l’articolo 29 capoverso 2 LRD;
+23
+24
+25
+26
 
 e.
 
@@ -490,11 +514,24 @@ f.
 elenchi di persone e società, allegati a risoluzioni del Consiglio di sicurezza
 dell’ONU in relazione a sospetti di riciclaggio di denaro, di appartenenza alla
 criminalità organizzata o di finanziamento del terrorismo;
+Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5363).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+
+7
+
+955.23
+
+Riciclaggio di denaro
 
 g.
 
-elenchi di persone e società sospettate dalle autorità svizzere di riciclare
-denaro, di appartenere alla criminalità organizzata o di finanziare il terrorismo;
+elenchi di persone e società sospettate dalle autorità svizzere di riciclare denaro, di appartenere alla criminalità organizzata o di finanziare il terrorismo;
 
 h.
 
@@ -504,9 +541,9 @@ Art. 16
 
 Dati trattati
 
-1 In materia di lotta contro il riciclaggio di denaro, i dati trattati nel GEWA concer-
+1 In materia di lotta contro il riciclaggio di denaro e i suoi reati preliminari, i dati
 
-nono:
+trattati nel GEWA concernono:27
 a.
 
 le transazioni finanziarie sospette;
@@ -525,9 +562,6 @@ che siano atti preparatori del riciclaggio di denaro.
 2 In materia di lotta contro la criminalità organizzata e il finanziamento del terrorismo,
 
 i dati trattati nel GEWA concernono:
-
-14
-
 a.
 
 le transazioni finanziarie sospette;
@@ -536,21 +570,13 @@ b.
 
 le persone e le società, nei riguardi delle quali esiste il sospetto fondato di
 appartenenza a un’organizzazione criminale ai sensi dell’articolo 260ter
-oppure di finanziamento del terrorismo ai sensi dell’articolo 260quinquies CP14;
+oppure di finanziamento del terrorismo ai sensi dell’articolo 260quinquies CP28;
 
 c.
 
 le persone nei riguardi delle quali esiste il sospetto fondato di preparazione,
 commissione o favoreggiamento di reati dei quali si presume che siano opera
 di un’organizzazione ai sensi della lettera b.
-
-RS 311.0
-
-7
-
-955.23
-
-Riciclaggio di denaro
 
 3 I terzi che non soddisfano le condizioni dei capoversi 1 e 2 possono essere registrati
 
@@ -565,6 +591,11 @@ Art. 18
 Struttura
 
 1 La struttura della banca dati GEWA è modulare. Essa comprende:
+
+27
+28
+
+8
 
 a.
 
@@ -586,6 +617,12 @@ e.
 
 la gestione delle operazioni;
 
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+RS 311.0
+
+Ufficio di comunicazione
+
 f.
 
 la gestione dei parametri;
@@ -602,19 +639,21 @@ i.
 
 la gestione degli utenti.
 
+955.23
+
 2 Il catalogo dei dati che possono essere trattati nel GEWA è oggetto dell’allegato 1.
 
 Art. 19
 
 Sicurezza dei dati e aggiornamento
 
-1 La sicurezza dei dati è retta dall’ordinanza del 14 giugno 199315 relativa alla legge
+1 La sicurezza dei dati è retta dall’ordinanza del 14 giugno 199329 relativa alla legge
 
-federale sulla protezione dei dati e dall’ordinanza del 26 settembre 200316 sull’informatica nell’Amministrazione federale.
+federale sulla protezione dei dati e dall’ordinanza del 9 dicembre 201130 sull’informatica nell’Amministrazione federale.31
 2 L’Ufficio federale di polizia (fedpol) stabilisce in un regolamento di trattamento dei
 
 dati le misure tecniche e organizzative intese a impedire il trattamento non autorizzato
-dei dati e a garantire l’aggiornamento automatico del trattamento dei dati.17
+dei dati e a garantire l’aggiornamento automatico del trattamento dei dati.32
 Art. 20
 
 Accesso al GEWA
@@ -623,32 +662,22 @@ Accesso al GEWA
 
 a.
 
-15
-16
-17
-
-8
-
 le autorità federali e cantonali di polizia e di perseguimento penale, i cui
-compiti legali consistono nella lotta contro il riciclaggio di denaro, la criminalità organizzata e il finanziamento del terrorismo nel quadro delle loro
-inchieste preliminari e delle loro inchieste giudiziarie;
+compiti legali consistono nella lotta contro il riciclaggio di denaro, la criminalità organizzata e il finanziamento del terrorismo nel quadro delle loro inchieste preliminari e delle loro inchieste giudiziarie;
 
-RS 235.11
-RS 172.010.58
-Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
-d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
-
-Ufficio di comunicazione
-
-955.23
-
-b.18 il Servizio di analisi e prevenzione (SAP), per elaborare analisi relative al
+b.33 il Servizio di analisi e prevenzione (SAP), per elaborare analisi relative al
 riciclaggio di denaro, alla criminalità organizzata e al finanziamento del terrorismo;
+
+29
+30
+31
+32
+33
+
 c.
 
-la FINMA, per controllare il rispetto degli obblighi di diligenza e degli
-obblighi in caso di sospetto di riciclaggio di denaro da parte degli intermediari
-finanziari secondo l’articolo 2 capoverso 2 lettere a-d e capoverso 3 LRD;
+la FINMA, per controllare il rispetto degli obblighi di diligenza e degli obblighi in caso di sospetto di riciclaggio di denaro da parte degli intermediari
+finanziari secondo l’articolo 2 capoverso 2 lettere a–d e capoverso 3 LRD;
 
 d.
 
@@ -662,10 +691,24 @@ e.
 l’Incaricato della protezione dei dati dell’Ufficio federale di polizia, per
 adempiere le sue funzioni di controllo;
 
+RS 235.11
+RS 172.010.58
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
+d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+Nuovo testo giusta il n. 23 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
+(RU 2008 6305).
+
+9
+
+955.23
 f.
 
+Riciclaggio di denaro
+
 il responsabile del progetto e le persone addette alla gestione del sistema, per
-le modifiche e gli adeguamenti del sistema.19
+le modifiche e gli adeguamenti del sistema.34
 
 2 I diritti d’accesso individuali sono disciplinati nell’allegato 2.
 
@@ -694,28 +737,15 @@ I terminali utilizzati dai Cantoni rispondono ai requisiti tecnici della Confede
 
 Capitolo 5: Dati statistici e rapporto annuale
 Art. 23
-1 Per valutare le informazioni relative al riciclaggio di denaro, alla criminalità organizzata e al finanziamento del terrorismo, l’Ufficio di comunicazione allestisce una
-statistica anonimizzata:
+1 Per valutare le informazioni relative al riciclaggio di denaro, ai suoi reati prelimi-
 
+nari, alla criminalità organizzata e al finanziamento del terrorismo, l’Ufficio di
+comunicazione allestisce una statistica anonimizzata:35
 a.
-
-18
-19
 
 delle comunicazioni e denunce secondo l’articolo 2, che indichi il numero, il
 contenuto, il tipo, la provenienza, i casi sospetti, la frequenza, i generi di reati
 e le modalità di trattamento di tali informazioni;
-
-Nuovo testo giusta il n. 23 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009
-(RU 2008 6305).
-Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
-in vigore dal 1° gen. 2009 (RS 956.161).
-
-9
-
-955.23
-
-Riciclaggio di denaro
 
 b.
 
@@ -730,7 +760,25 @@ della procedura.
 
 2 L’Ufficio di comunicazione pubblica un rapporto annuale sui progressi compiuti
 
-dalla Svizzera nella lotta contro il riciclaggio di denaro e il finanziamento del terrorismo.
+dalla Svizzera nella lotta contro il riciclaggio di denaro, i suoi reati preliminari, la
+criminalità organizzata e il finanziamento del terrorismo.36
+
+34
+35
+36
+
+10
+
+Nuovo testo giusta il n. 10 dell’all. all’O del 15 ott. 2008 sugli audit dei mercati finanziari,
+in vigore dal 1° gen. 2009 (RU 2008 5363).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+
+Ufficio di comunicazione
+
+955.23
 
 Capitolo 6: Protezione e archiviazione dei dati
 Art. 24
@@ -738,7 +786,7 @@ Art. 24
 Controllo
 
 I dati personali sono trasmessi, su richiesta, alle autorità federali e cantonali di
-vigilanza e all’Incaricato federale della protezione dei dati e della trasparenza20 per
+vigilanza e all’Incaricato federale della protezione dei dati e della trasparenza37 per
 l’esercizio delle loro funzioni di controllo.
 Art. 25
 
@@ -763,33 +811,37 @@ Restrizioni concernenti la comunicazione di dati
 
 1 All’atto della comunicazione di dati provenienti dal GEWA vanno osservati i divieti
 
-di utilizzazione. L’Ufficio di comunicazione può trasmettere ad autorità straniere dati
-concernenti richiedenti l’asilo, rifugiati riconosciuti e persone ammesse provvisoriamente soltanto previa consultazione dell’Ufficio federale della migrazione21.
+di utilizzazione. Se l’Ufficio di comunicazione intende trasmettere al Paese d’origine
+o di provenienza dati di richiedenti l’asilo, rifugiati riconosciuti e persone bisognose
+di protezione che si trovano in Svizzera, si applicano le condizioni di cui all’articolo 2
+dell’ordinanza 3 dell’11 agosto 199938 sull’asilo. L’Ufficio di comunicazione può
+trasmettere al Paese d’origine o di provenienza dati concernenti persone ammesse
+provvisoriamente soltanto alle condizioni previste dall’articolo 6 della legge federale
+del 19 giugno 199239 sulla protezione dei dati e previa consultazione dell’Ufficio
+federale della migrazione.40
 2 L’Ufficio di comunicazione nega la comunicazione di dati del GEWA qualora
 
 interessi preponderanti pubblici o privati vi si oppongano.
 
-20
-21
-
-10
+37
+38
+39
+40
 
 La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3
-dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+RS 142.314
+RS 235.1
+Nuovo testo giusta il n. I dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
 
-Ufficio di comunicazione
-
-Art. 2722
+11
 
 955.23
 
-Informazione delle persone interessate
+Riciclaggio di denaro
 
-Il trattamento delle domande d’informazione concernenti i dati del GEWA è retto
-dall’articolo 8 della legge federale del 13 giugno 200823 sui sistemi d’informazione di
-polizia della Confederazione.
+Art. 2741
 Art. 28
 
 Durata della conservazione e cancellazione dei dati
@@ -806,31 +858,30 @@ Art. 29
 Consegna di dati e documenti all’Archivio federale
 
 La consegna di dati e documenti dell’Ufficio di comunicazione all’Archivio federale
-è disciplinata dalla legge federale del 26 giugno 199824 sull’archiviazione e dalle
-relative ordinanze d’esecuzione25.
+è disciplinata dalla legge federale del 26 giugno 199842 sull’archiviazione e dalle
+relative ordinanze d’esecuzione43.
 
 Capitolo 7: Disposizioni finali
 Art. 30
 
 Abrogazione del diritto vigente
 
-L’ordinanza del 16 marzo 199826 sull’Ufficio di comunicazione in materia di riciclaggio di denaro è abrogata.
-Art. 3127
+L’ordinanza del 16 marzo 199844 sull’Ufficio di comunicazione in materia di riciclaggio di denaro è abrogata.
+Art. 3145
 
 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 2004.
 
-22
-23
-24
-25
-26
-27
+41
+42
+43
+44
+45
 
-Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
-d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
-RS 361
+12
+
+Abrogata dal n. I dell’O del 16 ott. 2013, con effetto dal 1° nov. 2013 (RU 2013 3497).
 RS 152.1
 RS 152.11/.21
 [RU 1998 905, 2000 1369 art. 30 n. 2, 2002 96 art. 30 111 art. 19 n. 2 4362,
@@ -838,13 +889,11 @@ RS 152.11/.21
 Nuovo testo giusta il n. I 20 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi
 d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
 
-11
-
 955.23
 
-Riciclaggio di denaro
+Ufficio di comunicazione
 
-Allegato 1
+Allegato 146
 (art. 18 cpv. 2)
 
 Catalogo dei dati
@@ -857,7 +906,7 @@ Numero di riferimento
 Sottocategoria «dati di base»
 1.
 
-Numero della comunicazione o della denuncia (numerazione progressiva)
+Numero della comunicazione (numerazione progressiva)
 
 2.
 
@@ -898,10 +947,9 @@ Motivo del sospetto
 14. Misure
 15. Decisione dell’Ufficio di comunicazione in materia di riciclaggio di denaro
 Sottocategoria «gestione dell’importo totale»
-
-12
-
 1.
+
+46
 
 Importo
 
@@ -929,9 +977,13 @@ Importo totale in franchi svizzeri
 
 Importo confiscato in franchi svizzeri
 
-Ufficio di comunicazione
+Aggiornato dal n. II dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013 (RU 2013 3497).
+
+13
 
 955.23
+
+Riciclaggio di denaro
 
 Sottocategoria «persone coinvolte»
 1.
@@ -986,7 +1038,7 @@ Tipo di decisione
 
 3.
 
-Testo
+Osservazioni
 
 B. Gestione di altri casi
 1.
@@ -1023,6 +1075,9 @@ Osservazioni
 
 C. Gestione delle persone
 Sottocategoria principale «gestione delle persone» (persone fisiche)
+
+14
+
 1.
 
 Numero della persona (numerazione progressiva)
@@ -1038,11 +1093,8 @@ Nome
 4.
 
 Data di nascita
-13
 
-955.23
-
-Riciclaggio di denaro
+Ufficio di comunicazione
 
 5.
 
@@ -1063,6 +1115,8 @@ Professione
 9.
 
 Indirizzo
+
+955.23
 
 10. Numero postale e località in Svizzera
 11. Numero postale e località all’estero
@@ -1125,9 +1179,6 @@ Fax
 10. Indirizzo e-mail
 11. Osservazioni
 Sottocategoria «gestione delle persone» (legami tra persone)
-
-14
-
 1.
 
 Ruolo
@@ -1136,9 +1187,11 @@ Ruolo
 
 Osservazioni
 
-Ufficio di comunicazione
+15
 
 955.23
+
+Riciclaggio di denaro
 
 D. Gestione degli intermediari finanziari
 1.
@@ -1183,6 +1236,9 @@ Interlocutore
 13. Osservazioni
 
 E. Gestione delle operazioni
+
+16
+
 1.
 
 Cognome
@@ -1191,250 +1247,32 @@ Cognome
 
 Osservazioni
 
-15
-
-16
-
-28
-29
-
-–
-–
-–
-–
-–
-–
-
-A
-A
-A
-A
-A
-
-–
-
-G
-
-A
-
-G
-G
-G
-G
-G
-
-G
-
-G
-
-–
-–
-–
-–
-–
-
-–
-
-–
-
-–
-–
-–
-–
-–
-
-–
-
-–
-
-UGI
-
-–
-–
-–
-–
-–
-
-–
-
-–
-
-DDPS
-SAP
-
-G
-–
-–
-–
-–
-
-–
-
-–
-
-29
-
-G
-–
-–
-–
-–
-
-–
-
-–
-
-FINMA CFCG
-ACRD
-
-CSI-DFG
-P
-
-G
-–
-–
-–
-–
-
-–
-
-–
-
-G
-G
-G
-G
-G
-
-G
-
-G
-
-–
-–
-–
-–
-–
-
-–
-
-–
-
-–
-–
-–
-–
-–
-
-–
-
-–
-
-–
-–
-–
-–
-–
-
-–
-
-–
-
-UGICan. POCA
-
-Allegato 228
-(art. 20 cpv. 2)
-
 955.23
 
-Nuovo testo giusta il n. 23 dell’all. all’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6305).
-La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
-Di detta modifica è tenuto conto in tutto il presente testo.
+Ufficio di comunicazione
 
-Sottocategoria «dati di base»
-Numero della comunicazione o della
-denuncia (numerazione progressiva)
-Data della comunicazione
-Data della registrazione
-Genere di comunicazione
-Modo di trasmissione
-Cantone
+Allegato 247
+(art. 20 cpv. 2)
 
-Sottocategoria «intermediario
-finanziario»
-Numero di riferimento
-
-A. Gestione delle comunicazioni e delle denunce
-
-MPC
-
-MPCan.
-
-FEDPOL
-CPD
-
-FEDPOL
-MROS
-
-FEDPOL
-PGF
-
-Cantoni
-
-Confederazione
+Diritti d’acceso al GEWA
+G
+A
 
 = Get (visualizzare i dati)
 = Add (visualizzare, introdurre, elaborare dati e cancellare i dati introdotti dall’unità amministrativa)
 
 Campo di dati
 
-G
-A
+Confederazione
+FEDPOL
+MROS
 
-Diritti d’acceso al GEWA
+FEDPOL
+PGF
 
-Riciclaggio di denaro
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-A
-A
-
-Sottocategoria «gestione dell’importo
-totale»
-Importo
-Valuta
-Numero del conto
-Tipo di beni
-Osservazioni
-Importo totale in franchi svizzeri
-Importo confiscato in franchi svizzeri
-
-Sottocategoria «persone coinvolte»
-Ruolo
-Compiti
-Data
-Osservazioni
-
-17
+Cantoni
+FEDPOL
+CPD
 
 MPC
 
@@ -1443,256 +1281,195 @@ UGI
 DDPS
 SAP
 
-FINMA CFCG
+FINMA48 CFCG
 
-ACRD
-
-CSI-DFG
-P
-
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-G
-G
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-G
-G
-–
-–
-–
-G
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-G
-G
-–
-–
-–
-G
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-
-G
-G
-–
-–
-–
-G
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-G
-G
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-Cantoni
-FEDPOL
-CPD
+CSI-DFGP
 
 MPCan.
+
+UGICan.
+
+POCA
+
+A. Gestione delle comunicazioni e delle denunce
+Sottocategoria «intermediario
+finanziario»
+Numero di riferimento
+Sottocategoria «dati di base»
+Numero della comunicazione
+(numerazione progressiva)
+Data della comunicazione
+Data della registrazione
+Genere di comunicazione
+Modo di trasmissione
+Cantone
+47
+48
+
+17
+
+A
+
+–
+
+G
+
+–
+
+–
+
+–
+
+–
+
+–
+
+G
+
+–
+
+–
+
+–
+
+G
+
+–
+
+G
+
+–
+
+–
+
+–
+
+–
+
+–
+
+G
+
+–
+
+–
+
+–
+
+A
+A
+A
+A
+A
+
+–
+–
+–
+–
+–
+
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+G
+–
+–
+–
+–
+
+G
+–
+–
+–
+–
+
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+
+Nuovo testo giusta il n. 23 dell’all. all’O del 12 dic. 2008 (RU 2008 6305). Aggiornato dal n. III dell’O del 16 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3497).
+La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512.1).
+Di detta mod. è tenuto conto in tutto il presente testo.
+
+955.23
+
+Riciclaggio di denaro
+
+Campo di dati
+
+Confederazione
+
+Cantoni
+
+FEDPOL
+MROS
 
 FEDPOL
 PGF
 
-Confederazione
-
 FEDPOL
-MROS
+CPD
+
+MPC
+
+UGI
+
+DDPS
+SAP
+
+FINMA
+
+CFCG
+
+CSI-DFGP
+
+MPCan.
+
+UGICan.
+
+POCA
 
 Stato dell’affare
 Categoria
@@ -1704,22 +1481,15 @@ Motivazione
 Misure
 Decisione MROS
 
-Campo di dati
-
-Ufficio di comunicazione
-
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
+A
+A
+A
+A
+A
+A
+A
+A
+A
 
 –
 –
@@ -1731,10 +1501,139 @@ Ufficio di comunicazione
 –
 –
 
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
 –
 –
 –
 –
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+Sottocategoria «gestione dell’importo
+totale»
+Importo
+Valuta
+Numero del conto
+Tipo di beni
+Osservazioni
+Importo totale in franchi svizzeri
+Importo confiscato in franchi svizzeri
+
+A
+A
+A
+A
+A
+A
+A
+
+–
+–
+–
+–
+–
+–
+–
+
+G
+G
+G
+G
+G
+G
+G
 
 –
 –
@@ -1751,24 +1650,175 @@ Ufficio di comunicazione
 –
 –
 –
+
+–
+–
+–
+–
+–
 –
 –
 
-UGICan. POCA
+G
+G
+–
+–
+–
+G
+–
 
-955.23
+G
+G
+–
+–
+–
+G
+–
+
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+Sottocategoria «persone coinvolte»
+Ruolo
+Compiti
+Data
+Osservazioni
+
+A
+A
+A
+A
+
+–
+–
+–
+–
+
+G
+G
+G
+G
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+G
+G
+G
+G
+
+–
+–
+–
+–
+
+–
+–
+–
+–
+
+–
+–
+–
+–
 
 18
 
-Numero del caso (numerazione
-progressiva)
-Data di ricevimento
-Data di registrazione
-Categoria
-Paese
-Cantone
-Riferimento
-Osservazioni
+955.23
+
+Ufficio di comunicazione
+
+Campo di dati
+
+Confederazione
+
+Cantoni
+
+FEDPOL
+MROS
+
+FEDPOL
+PGF
+
+FEDPOL
+CPD
+
+MPC
+
+UGI
+
+DDPS
+SAP
+
+FINMA
+
+CFCG
+
+CSI-DFGP
+
+MPCan.
+
+UGICan.
+
+POCA
+
+A
+A
+A
+A
+A
+A
 
 –
 –
@@ -1776,17 +1826,73 @@ Osservazioni
 –
 –
 –
+
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
 –
 –
 
-A
-A
-A
-A
-A
-A
-A
+–
+–
+–
+–
+–
+–
 
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
 –
 –
 –
@@ -1800,48 +1906,10 @@ A
 Testo
 A
 
-G
-
-–
-–
-–
 –
 –
 –
 
-B. Gestione di altri casi
-
-MPC
-
-UGI
-
-DDPS
-SAP
-
-FINMA CFCG
-
-ACRD
-
-CSI-DFG
-P
-
-G
-G
-G
-G
-G
-G
-G
-
-G
-
-G
-G
-G
-
-G
-G
-G
 G
 G
 G
@@ -1849,32 +1917,9 @@ G
 –
 –
 –
-–
-–
-–
-–
-
-–
 
 –
 –
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-
 –
 
 –
@@ -1884,90 +1929,7 @@ G
 –
 –
 –
-–
-–
-–
 
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-–
-–
 –
 –
 –
@@ -1975,32 +1937,9 @@ G
 G
 G
 G
-G
-G
-G
-G
-
-G
-
-G
-G
-G
-
-G
-G
-G
-G
-G
-G
 
 –
 –
-–
-–
-–
-–
-–
-
 –
 
 –
@@ -2010,23 +1949,30 @@ G
 –
 –
 –
+
+G
+
 –
+
+G
+
 –
+
 –
 
-Cantoni
-FEDPOL
-CPD
+–
 
-MPCan.
+–
 
-FEDPOL
-PGF
+–
 
-Confederazione
+G
 
-FEDPOL
-MROS
+–
+
+–
+
+–
 
 A
 A
@@ -2034,6 +1980,95 @@ A
 A
 A
 A
+A
+
+–
+–
+–
+–
+–
+–
+–
+
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
 
 Sottocategoria «autorità di perseguimento penale competente»
 Abbreviazione
@@ -2043,58 +2078,274 @@ Indirizzo
 NPA e località
 Lingua di corrispondenza
 
-Campo di dati
-
-Riciclaggio di denaro
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-
-UGICan. POCA
-
-955.23
+B. Gestione di altri casi
+Numero del caso (numerazione
+progressiva)
+Data di ricevimento
+Data di registrazione
+Categoria
+Paese
+Cantone
+Riferimento
+Osservazioni
 
 19
 
+955.23
+
+Riciclaggio di denaro
+
+Campo di dati
+
+Confederazione
+
+Cantoni
+
+FEDPOL
+MROS
+
+FEDPOL
+PGF
+
+FEDPOL
+CPD
+
+MPC
+
+UGI
+
+DDPS
+SAP
+
+FINMA
+
+CFCG
+
+CSI-DFGP
+
+MPCan.
+
+UGICan.
+
+POCA
+
+G
+
+–
+
+G
+
+–
+
+–
+
+–
+
+–
+
+–
+
+G
+
+–
+
+–
+
+–
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+C. Gestione delle persone
 Sottocategoria principale «gestione
 delle persone» (persone fisiche)
 Numero della persona
@@ -2115,512 +2366,20 @@ Fax
 Indirizzo e-mail
 Osservazioni
 
-C. Gestione delle persone
-
-Campo di dati
-
-Ufficio di comunicazione
-
-MPC
-
-UGI
-
-DDPS
-SAP
-
-FINMA CFCG
-
-ACRD
-
-CSI-DFG
-P
-
-–
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-G
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-Cantoni
-FEDPOL
-CPD
-
-MPCan.
-
-FEDPOL
-PGF
-
-Confederazione
-
-FEDPOL
-MROS
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-UGICan. POCA
+20
 
 955.23
 
-A
-A
+Ufficio di comunicazione
 
-Sottocategoria «gestione
-delle persone» (legami tra persone)
-Ruolo
-Osservazioni
-–
-–
+Campo di dati
 
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-G
-G
-G
-
-–
-
-A
-A
-A
-
-G
-
-20
-
-MPC
-
-UGI
-
-DDPS
-SAP
-
-FINMA CFCG
-
-ACRD
-
-CSI-DFG
-P
-
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-
-G
-G
-G
-
-–
-–
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-G
-G
-G
-
-–
-–
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-G
-G
-G
-
-–
-–
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-G
-G
-G
-
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-
-G
-G
-G
-
-–
-–
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-G
-G
-G
-
-Cantoni
-FEDPOL
-CPD
-
-MPCan.
-
-FEDPOL
-PGF
-
-Confederazione
-
-FEDPOL
-MROS
-
+Sottocategoria secondaria «gestione
+delle persone» (falsa identità delle
+persone fisiche)
+Cognome
+Nome
+Data di nascita
 Sottocategoria «gestione delle
 persone» (persone giuridiche)
 Numero della persona
@@ -2635,68 +2394,282 @@ Telefono
 Fax
 Indirizzo e-mail
 Osservazioni
-
-Sottocategoria secondaria «gestione
-delle persone» (falsa identità delle
-persone fisiche)
-Cognome
-Nome
-Data di nascita
-
-Campo di dati
-
-Riciclaggio di denaro
-
-–
-–
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-G
-G
-G
-
-–
-–
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-G
-G
-G
-
-UGICan. POCA
-
-955.23
+Sottocategoria «gestione
+delle persone» (legami tra persone)
+Ruolo
+Osservazioni
 
 21
 
-Cognome
-Osservazioni
+Confederazione
 
-E. Gestione delle operazioni
+Cantoni
+
+FEDPOL
+MROS
+
+FEDPOL
+PGF
+
+FEDPOL
+CPD
+
+MPC
+
+UGI
+
+DDPS
+SAP
+
+FINMA
+
+A
+A
+A
+
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+G
+
+G
+
+–
+
+G
+
+–
+
+–
+
+–
+
+–
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+A
+A
+
+–
+–
+
+G
+G
+
+–
+–
+
+–
+–
+
+–
+–
+
+CFCG
+
+CSI-DFGP
+
+MPCan.
+
+UGICan.
+
+POCA
+
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+G
+
+G
+G
+G
+
+–
+
+G
+
+–
+
+–
+
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+–
+
+–
+–
+
+–
+–
+
+G
+G
+
+–
+–
+
+–
+–
+
+–
+–
+
+955.23
+
+Riciclaggio di denaro
+
+Campo di dati
 
 Numero dell’intermediario
 (numerazione progressiva)
@@ -2713,9 +2686,18 @@ Fax
 Indirizzo e-mail
 Osservazioni
 
-Campo di dati
+Confederazione
 
-Ufficio di comunicazione
+Cantoni
+
+FEDPOL
+MROS
+
+FEDPOL
+PGF
+
+FEDPOL
+CPD
 
 MPC
 
@@ -2724,245 +2706,80 @@ UGI
 DDPS
 SAP
 
-FINMA CFCG
+FINMA
 
-ACRD
+CFCG
 
-CSI-DFG
-P
-
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-A
-
-A
-A
-
-–
-
-G
-
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-–
-–
-
-G
-G
-G
-–
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-–
-–
-
-G
-G
-G
-–
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-–
-–
-
-G
-G
-G
-–
-G
-G
-G
-G
-G
-G
-G
-–
-
-–
-
-G
-G
-
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-G
-
-G
-
-–
-–
-
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
-
-–
-
-Cantoni
-FEDPOL
-CPD
+CSI-DFGP
 
 MPCan.
 
-FEDPOL
-PGF
+UGICan.
 
-Confederazione
+POCA
 
-FEDPOL
-MROS
+G
 
 –
-–
+
+G
 
 –
-–
-–
-–
-–
-–
-–
-–
-–
-–
-–
+
 –
 
 –
 
 –
+
 –
+
+G
+
+–
+
+–
+
+–
+
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+A
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
 
 –
 –
@@ -2978,12 +2795,152 @@ MROS
 –
 
 –
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-UGICan. POCA
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
 
-955.23
+G
+G
+G
+–
+G
+G
+G
+G
+G
+G
+G
+–
+
+G
+G
+G
+–
+G
+G
+G
+G
+G
+G
+G
+–
+
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+G
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+–
+
+A
+A
+
+–
+–
+
+G
+G
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+–
+–
+
+G
+G
+
+–
+–
+
+–
+–
+
+–
+–
+
+E. Gestione delle operazioni
+Cognome
+Osservazioni
 
 22
+
+Ufficio di comunicazione
 
 Abbreviazioni:
 FEDPOL MROS
@@ -2994,13 +2951,12 @@ UGI
 DDPS SAP
 FINMA
 CFCG
-ACRD
 CSI-DFGP
 MPCan
 UGICan
 POCA
 
-Riciclaggio di denaro
+23
 
 Ufficio federale di polizia, Ufficio di comunicazione in materia di lotta contro il riciclaggio di denaro
 Ufficio federale di polizia, Polizia giudiziaria federale
@@ -3010,10 +2966,15 @@ Ufficio dei giudici istruttori federali
 Servizio di analisi e prevenzione
 Autorità federale di vigilanza sui mercati finanziari
 Commissione federale delle case da gioco
-Autorità di controllo in materia di lotta contro il riciclaggio di denaro
 Centro del servizio informatico del DFGP
 Ministero pubblico cantonale
 Ufficio dei giudici istruttori cantonali
 Autorità cantonali di polizia
 
 955.23
+
+955.23
+
+24
+
+Riciclaggio di denaro
