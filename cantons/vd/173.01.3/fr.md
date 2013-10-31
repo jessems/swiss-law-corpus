@@ -3,13 +3,13 @@ jurisdiction: "VD"
 number: "173.01.3"
 title: "RÈGLEMENT d'administration de l'ordre judiciaire"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/120476/fr"
+version: "2013-11-01"
+source: "https://www.lexfind.ch/tolv/120503/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21790"
 format: "pdf"
 ---
 
-Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.01.2013 (en vigueur)
+Adopté le 13.11.2007, entrée en vigueur le 01.01.2008 - Etat au 01.11.2013 (en vigueur)
 
 RÈGLEMENT
 d'administration de l'ordre judiciaire
@@ -31,9 +31,7 @@ Champ d'application
 Le présent règlement définit les attributions, les obligations et les procédures régissant les organes de l'ordre judiciaire en
 matière d'administration.
 2
-
 Ces organes sont :
-
 a. la Cour plénière ;
 b. l'autorité de surveillance ;
 c. la Cour administrative ;
@@ -44,16 +42,13 @@ f. les chefs des offices judiciaires.
 L'organisation du Tribunal cantonal, ainsi que les procédures qui régissent son fonctionnement sont définies par le
 règlement organique du Tribunal cantonal A.
 4
-
 Les principes, l'organisation et la procédure en matière d'information sont régis par le règlement de l'ordre judiciaire sur
 l'information B.
 
 Chapitre I
-
-Attributions
-
 SECTION I
 
+Attributions
 DIRECTION DE L'ORDRE JUDICIAIRE
 
 Art. 2
@@ -71,31 +66,30 @@ En général
 1
 La Cour plénière exerce la haute surveillance sur l'administration de la justice et sur la direction de l'ordre judiciaire.
 2
-
 Elle décide des principes généraux en matière de gestion de l'ordre judiciaire.
-
 3
-
 Elle peut donner des injonctions à la Cour administrative en matière de gestion.
-
 4
-
 Pour le cas où la Cour administrative ne donnerait pas suite à ses injonctions, elle peut se saisir elle-même des questions
 sur lesquelles portaient ces dernières.
 Art. 4
 
 Magistrats judiciaires
 a) Nominations au début de la législature
+
 1
+
 Dans le mois de janvier de la première année de chaque législature, la Cour plénière nomme pour cinq ans les magistrats
 judiciaires professionnels énumérés à l'article 17 LOJV A, sur préavis de la Cour administrative.
-b) Nominations en cours de législature
 Art. 5
+
+b) Nominations en cours de législature
+
 1
+
 En cas de vacance au cours des cinq ans, la Cour plénière procède à la nomination des magistrats indiqués à l'article
 précédent, pour la fin de la période, sur préavis de la Cour administrative.
 2
-
 Elle nomme des magistrats ad hoc lorsque la durée du mandat excède la compétence de la Cour administrative
 (art. 63 LOJV Aet 22, al. 2 ci-après).
 Art. 6
@@ -112,32 +106,24 @@ Art. 8
 Autres attributions
 1
 La Cour plénière :
-a.
-b.
-c.
-
-se détermine sur les projets de loi soumis au Tribunal cantonal et donne les avis demandés à celui-ci ;
-examine les questions que la Cour administrative lui soumet ;
-peut demander à la Cour administrative des informations sur les décisions que celle-ci prend et sur la marche
-des affaires de l'ordre judiciaire.
+a. se détermine sur les projets de loi soumis au Tribunal cantonal et donne les avis demandés à celui-ci ;
+b. examine les questions que la Cour administrative lui soumet ;
+c. peut demander à la Cour administrative des informations sur les décisions que celle-ci prend et sur la marche des
+affaires de l'ordre judiciaire.
 
 SECTION III
 
 AUTORITÉ DE SURVEILLANCE
 
 Art. 9
-Compétences 1
+Compétences 1, 5
 1
 L'autorité de surveillance est compétente en matière disciplinaire et de renvoi pour justes motifs en ce qui concerne les
 magistrats (art. 31b, al. 1 LOJV A).
 2
-
 Elle intervient d'office ou sur dénonciation.
-
 3
-
 …
-
 Art. 10
 Organisation et procédure
 1
@@ -154,15 +140,10 @@ En général
 La Cour administrative est composée du président du Tribunal cantonal, du vice-président, d'un membre et d'un suppléant.
 Elle siège à trois. Le secrétaire général assiste aux séances avec voix consultative.
 2
-
 Elle assume la direction générale de l'ordre judiciaire.
-
 3
-
 Elle exerce toutes les attributions qui ne sont pas réservées à la Cour plénière ou dévolues au secrétaire général.
-
 4
-
 Elle définit les activités de l'ordre judiciaire, l'adaptation de l'organisation de celui-ci à l'évolution des besoins et veille à la
 mise à disposition des ressources nécessaires ainsi qu'à l'utilisation optimale de ces dernières.
 Art. 12
@@ -170,17 +151,12 @@ Relations avec la Cour plénière 1
 1
 La Cour administrative soumet à la Cour plénière toute question ou décision lorsqu'elle le juge opportun.
 2
-
 Elle informe régulièrement la Cour plénière des décisions qu'elle prend et de la marche des affaires de l'ordre judiciaire.
-
 3
-
 Elle soumet à la Cour plénière des projets de déterminations relatives aux objets sur lesquels le Tribunal cantonal est
 consulté et des préavis ou projets sur tous autres objets relevant de celle-ci.
 4
-
 …
-
 Art. 13
 Secrétariat général
 1
@@ -190,9 +166,7 @@ Pouvoir réglementaire
 1
 La Cour administrative édicte les circulaires du Tribunal cantonal.
 2
-
 Elle procède aux consultations nécessaires.
-
 Art. 15
 Planification
 1
@@ -207,22 +181,19 @@ Art. 17
 Suppléance des chefs d'office
 1
 La Cour administrative organise la suppléance des chefs d'office.
-
-Organisation judiciaire
-
-173.01.3
-
 Art. 18
 Coordination
 1
 La Cour administrative veille à la coordination de l'ensemble des activités de l'ordre judiciaire.
 2
-
 Elle favorise la communication interne au sein de l'ordre judiciaire, notamment par l'échange d'informations et des
 rencontres.
 3
-
 Elle tranche les différends entre un chef d'office et le secrétaire général.
+
+Organisation judiciaire
+
+173.01.3
 
 4
 
@@ -233,84 +204,80 @@ Contrôle
 1
 La Cour administrative contrôle le fonctionnement et la gestion de l'ensemble de l'ordre judiciaire.
 2
-
 Le contrôle s'exerce notamment par le budget et les comptes, ainsi que par les rapports de gestion périodiques des offices.
-
 3
-
 La Cour administrative peut, en tout temps, procéder à toute vérification ou inspection auprès des autorités et offices
 judiciaires et se faire produire tout renseignement ou document nécessaire (art. 31 et 51 LOJV A).
 4
-
 Elle peut également charger les cours du Tribunal cantonal d'inspections extraordinaires et leur donner des missions
 spéciales.
 Art. 20
 1
 
 La Cour administrative :
-a.
-b.
+a. définit et contrôle la délégation des compétences administratives ;
+b. édicte les règles en matière de signature.
 
-définit et contrôle la délégation des compétences administratives ;
-édicte les règles en matière de signature.
+Art. 21
+1
 
 Nominations 2
 a) Au début de la législature
-1
+
 Dans le mois de janvier de la première année de chaque législature, la Cour administrative nomme pour cinq ans :
-Art. 21
+a. les magistrats judiciaires, à l'exception des magistrats professionnels énumérés à l'article 17 LOJV ;
+b. les experts du Tribunal des baux (art. 4, al. 1, litt. c LJB) ;
+c. les membres de la Chambre des avocats, sur préavis de l'Ordre des avocats (art. 9, al. 3 et 4 LPAv) ;
+d. les membres de la Chambre des agents d'affaires brevetés, sur préavis de l'Association des agents d'affaires brevetés
+(art. 54 LPAg) ;
+e. les membres de la Chambre patrimoniale cantonale (art. 96f, al. 3 LOJV).
 
-a.
-b.
-c.
-d.
-e.
-
-les magistrats judiciaires, à l'exception des magistrats professionnels énumérés à l'article 17 LOJV A ;
-les experts du Tribunal des baux (art. 4, al. 1, litt. c LJB B) ;
-les membres de la Chambre des avocats, sur préavis de l'Ordre des avocats (art. 9, al. 3 et 4 LPAv C) ;
-les membres de la Chambre des agents d'affaires brevetés, sur préavis de l'Association des agents d'affaires
-brevetés (art. 54 LPAg D) ;
-les membres de la Chambre patrimoniale cantonale (art. 96f, al. 3 LOJV).
+Art. 22
 
 b) En cours de législature
-Art. 22
+
 1
+
 En cas de vacance au cours des cinq ans, la Cour administrative procède aux nominations nécessaires.
+Elle nomme des magistrats ad hoc pour une durée de six mois au plus lorsque les circonstances le justifient (art. 63 LOJV
+A).
 2
 
-Elle nomme des magistrats ad hoc pour une durée de six mois au plus lorsque les circonstances le justifient (art. 63 LOJV
-).
-
-A
+Art. 23
 
 c) Charge vacante
-Art. 23
+
 1
+
 En cas de vacance d'une charge de magistrat, la Cour administrative examine l'opportunité de la repourvoir et, le cas
 échéant, en fixe les modalités.
-d) Collaborateurs
 Art. 24
+
+d) Collaborateurs
+
 1
+
 La Cour administrative est l'autorité d'engagement du secrétaire général adjoint, du chargé de communication, des
 préposés aux poursuites et faillites et du préposé au registre du commerce.
 2
-
 Hormis le Tribunal cantonal et le Tribunal neutre, la Cour administrative désigne pour chaque autorité judiciaire
 (art. 2 LOJV A) un chef d'office parmi les magistrats professionnels qui la composent.
 Art. 25
 
 Discipline et surveillance
 a) Magistrats
+
 1
+
 La Cour administrative rappelle à l'ordre les magistrats judiciaires (art. 31, al. 2 LOJV A).
 2
-
 Elle peut soumettre un cas particulier à l'autorité de surveillance.
+Art. 26
 
 b) En matière de LP
-Art. 26
+
 1
+
 La Cour administrative décide de l'ouverture d'une enquête et prononce les peines disciplinaires envers les préposés et
 autres collaborateurs des offices des poursuites et faillites (art. 14 LP Aet 9 LVLP B).
 Art. 27 2
@@ -318,8 +285,6 @@ Art. 27 2
 
 La Cour administrative accorde aux collaborateurs du Tribunal des mineurs les autorisations prévues à
 l'article 9 LVPPMIN A.
-
-173.01.3
 Art. 28
 Activités accessoires et charges publiques
 1
@@ -330,15 +295,15 @@ Description de postes
 1
 La Cour administrative adopte les descriptions de postes du secrétaire général, de ses adjoints, des chefs d'office et de
 leurs remplaçants, ainsi que des premiers greffiers.
+
+173.01.3
 Art. 30
 Formation
 1
 La Cour administrative veille à la détection des besoins de formation des magistrats et des collaborateurs de l'ordre
 judiciaire.
 2
-
 Elle met en oeuvre les actions de formation adéquates (art. 53 ss LOJV A).
-
 Art. 31
 Secret de fonction et déposition en justice 1
 1
@@ -356,92 +321,67 @@ Gestion financière
 1
 La Cour administrative adopte le projet de budget de l'ordre judiciaire (art. 8, al. 5 LOJV A).
 2
-
 Elle ordonne les mesures nécessaires à l'observation du budget.
-
 3
-
 Elle contrôle les comptes de l'ordre judiciaire (art. 15, al. 3 LOJV), avec l'appui du Secrétariat général de l'ordre judiciaire.
-
 Art. 34
 Relations extérieures
 1
 La Cour administrative pourvoit aux relations avec les autres autorités et le public.
 2
-
 Les dispositions du règlement de l'ordre judiciaire sur l'information Asont réservées.
-
 Art. 35
 Examens professionnels
 1
 La Cour administrative nomme, sur proposition des présidents des commissions concernées, les membres des
-commissions d'examens pour l'obtention des brevets d'avocat (art. 27, al. 1 LPAv A) , d'agent d'affaires breveté
-(art. 16 LPAg B) et de préposé aux poursuites et faillites (art. 10 LVLP C), ainsi que de l'autorisation de représenter ou
-d'assister professionnellement les parties conformément à l'article 27, alinéa 2 LP D(art. 5 du règlement sur les représentants
-professionnels autorisés E).
+commissions d'examens pour l'obtention des brevets d'avocat (art. 27, al. 1 LPAv) , d'agent d'affaires breveté
+(art. 16 LPAg) et de préposé aux poursuites et faillites (art. 10 LVLP), ainsi que de l'autorisation de représenter ou d'assister
+professionnellement les parties conformément à l'article 27, alinéa 2 LP (art. 5 du règlement sur les représentants
+professionnels autorisés).
 2
-
 Au vu du rapport de la commission d'examens, elle accorde ou refuse les brevets ou l'autorisation mentionnés à
 l'alinéa 1 (art. 29, al. 1 LPAv, art. 15 LPAg, art. 6 du règlement concernant les représentants professionnels autorisés
 conformément à l'article 27, alinéa 2 LP).
 Art. 36
 
 Avocats, agents d'affaires brevetés et représentants autorisés conformément à l'article 27, alinéa 2,
-LP
+LP 5
 1
 La Cour administrative :
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
-i.
-
-statue sur les requêtes d'inscription au tableau des avocats stagiaires (art. 17 ss LPAv ) et au tableau des
+a. statue sur les requêtes d'inscription au tableau des avocats stagiaires (art. 17 ss LPAv ) et au tableau des
 représentants autorisés conformément à l'article 27, alinéa 2, LP (art. 7 du règlement sur les représentants
 professionnels autorisés) ;
-accorde l'autorisation préalable concernant les modalités du stage (art.21, al.2 LPAv) et statue sur les demandes
+b. accorde l'autorisation préalable concernant les modalités du stage (art.21, al.2 LPAv) et statue sur les demandes
 d'admission aux examens (art.26, al.2bis à 4 LPAv) ;
-dresse la liste des organisations reconnues d'utilité publique (art.31, al.2LPAv) ;
-fait publier dans la Feuille des avis officiels les décisions mentionnées à l'article 11a LPAg ;
-suspend un représentant autorisé conformément à l'article 27, alinéa 2, LP qui a obtenu un sursis concordataire,
-même provisoire ou le radie du tableau lorsque l'une des conditions de l'article 30 LPAg est remplie
-(art. 9 al. 3 du règlement sur les représentants professionnels autorisés) ;
-...
-délie du secret professionnel un avocat (art. 321, ch. 2 CP) ou un représentant autorisé conformément à
-l'article 27, alinéa 2 LP (art. 11 al. 2 du règlement sur les représentants professionnels autorisés) ;
-fixe les indemnités allouées aux membres de la Chambre des avocats (art. 16, al. 2 LPAv) ;
-...
+c. dresse la liste des organisations reconnues d'utilité publique (art.31, al.2LPAv) ;
+d. fait publier dans la Feuille des avis officiels les décisions mentionnées à l'article 11a LPAg ;
+e. suspend un représentant autorisé conformément à l'article 27, alinéa 2, LP qui a obtenu un sursis concordataire,
+même provisoire ou le radie du tableau lorsque l'une des conditions de l'article 30 LPAg est remplie (art. 9 al. 3 du
+règlement sur les représentants professionnels autorisés) ;
+f. ...
+g. délie du secret professionnel un avocat (art. 321, ch. 2 CP) ou un représentant autorisé conformément à l'article 27,
+alinéa 2 LP (art. 11 al. 2 du règlement sur les représentants professionnels autorisés) ;
+h. fixe les indemnités allouées aux membres de la Chambre des avocats (art. 16, al. 2 LPAv) ;
+i. ...
+Art. 37
+Promesses solennelles
+1
+La Cour administrative reçoit les promesses solennelles :
+a. des avocats stagiaires (art. 20 LPAv) ;
+b. des agents d'affaires brevetés (art. 24 LPAg) et des représentants autorisés conformément à l'article 27, alinéa 2 LP
+(art. 6 du règlement sur les représentants professionnels autorisés).
+Art. 38 2
+1
+
+La Cour administrative :
 
 173.01.3
 
 Organisation judiciaire
 
-Art. 37
-Promesses solennelles
-1
-La Cour administrative reçoit les promesses solennelles :
-a.
-b.
-
-des avocats stagiaires (art. 20 LPAv A) ;
-des agents d'affaires brevetés (art. 24 LPAg B) et des représentants autorisés conformément à l'article 27,
-alinéa 2 LP C(art. 6 du règlement sur les représentants professionnels autorisés D).
-
-Art. 38 2
-1
-
-La Cour administrative :
-a.
-b.
-c.
-
-fixe les jours et heures d'ouverture des offices judiciaires (art. 12 LOJV A) ;
-constitue des groupes d'étude selon les besoins ;
-désigne les organisations représentatives de locataires ou de bailleurs (art. 36, al. 2 CDPJ B).
+a. fixe les jours et heures d'ouverture des offices judiciaires (art. 12 LOJV A) ;
+b. constitue des groupes d'étude selon les besoins ;
+c. désigne les organisations représentatives de locataires ou de bailleurs (art. 36, al. 2 CDPJ B).
 
 SECTION V
 
@@ -451,14 +391,10 @@ Art. 39
 1
 
 Le président représente l'ordre judiciaire.
-
-2
-
 Il veille à la bonne exécution des décisions de la Cour plénière et de la Cour administrative.
-
 3
-
 Il préside la Cour plénière et la Cour administrative et les convoque en séances ordinaires ou extraordinaires.
+2
 
 SECTION VI
 
@@ -468,18 +404,12 @@ Art. 40
 1
 
 Le vice-président remplace le président en cas d'empêchement de celui-ci
-
-2
-
 Le suppléant complète la Cour administrative en cas d'absence de l'un de ses membres.
-
 3
-
 La Cour administrative peut confier des missions particulières au suppléant.
-
 4
-
 En cas de besoin, un juge peut être appelé à siéger provisoirement à la Cour administrative.
+2
 
 SECTION VII
 
@@ -490,37 +420,27 @@ En général
 1
 Le secrétaire général assume la direction administrative de l'ordre judiciaire. Il est assisté par des adjoints.
 2
-
 Dans ses domaines de compétence, il exerce les fonctions de chef de service, en particulier au sens de la loi
 du 12 novembre 2001 sur le personnel de l'Etat de Vaud Aet de ses dispositions d'application B.
 3
-
 Le secrétaire général adjoint remplace le secrétaire général en cas d'empêchement de celui-ci.
-
 Art. 42 1
 1
 
 Le secrétaire général fournit aux autres organes de direction de l'ordre judiciaire le support et l'assistance nécessaires au
 fonctionnement et à la gestion des autorités et offices judiciaires ainsi qu'à leur adaptation aux nouveaux besoins.
 2
-
 Il tient les procès-verbaux de la Cour plénière et de la Cour administrative.
-
 3
-
 Il assure le secrétariat de la Chambre des avocats et de la Chambre des agents d'affaires brevetés.
-
 4
-
 Il tient un registre des délégations de compétences (art. 20).
-
 Art. 43
 1
 
 Le secrétaire général reçoit toutes les communications adressées au Tribunal cantonal et qui concernent les attributions de
 la Cour plénière et de la Cour administrative.
 2
-
 Il signe avec le président au nom du Tribunal cantonal, notamment les règlements, les circulaires et les brevets ou
 certificats de capacité.
 Art. 44
@@ -529,17 +449,12 @@ Planification
 Le secrétaire général élabore la planification de l'ordre judiciaire, déterminant les objectifs, les besoins, les ressources à
 obtenir et les délais de réalisation.
 2
-
 Il la soumet à la Cour administrative.
-
 Art. 45
 Coordination
 1
 Le secrétaire général coordonne les activités des offices judiciaires afin d'en harmoniser les pratiques.
-
-173.01.3
 2
-
 Il réunit périodiquement les chefs d'office pour la communication et le partage d'informations et pour la recherche
 commune d'améliorations de méthodes et de pratiques.
 Art. 46
@@ -547,7 +462,6 @@ Contrôle
 1
 Le secrétaire général développe et applique les moyens nécessaires au contrôle de l'activité des offices.
 2
-
 Il peut faire procéder à tout contrôle ou inspection auprès des autorités et offices judiciaires et se faire produire tout
 renseignement ou document nécessaire (art. 31 et 51 LOJV A).
 Art. 47
@@ -563,12 +477,11 @@ Art. 49
 
 Le secrétaire général assure et contrôle l'exploitation du budget.
 
+173.01.3
 2
-
-Il pourvoit à la présentation de demandes de crédits supplémentaires et à leur justification.
-
 3
 
+Il pourvoit à la présentation de demandes de crédits supplémentaires et à leur justification.
 Il informe périodiquement la Cour administrative de l'état des dépenses.
 
 Art. 50
@@ -577,43 +490,46 @@ Art. 50
 Le secrétaire général établit les comptes annuels de l'ordre judiciaire et les soumet à la Cour administrative.
 
 Art. 51
+1
+2
 
 Gestion du personnel
 a) Décisions d'organisation
-1
-Le secrétaire général adopte les décisions d'organisation des offices judiciaires.
-2
 
+Le secrétaire général adopte les décisions d'organisation des offices judiciaires.
 Il organise le secrétariat général et détermine les attributions qu'il délègue à chacun de ses adjoints.
 
-b) Description et niveau des postes
 Art. 52
+
+b) Description et niveau des postes
+
 1
+
 Le secrétaire général établit les descriptions de postes de ses adjoints, des chefs d'office et de leurs remplaçants ainsi que
 des premiers greffiers. Il les soumet à la Cour administrative.
 2
-
 Il adopte les descriptions de postes des autres collaborateurs du Secrétariat général.
+Art. 53
 
 c) Recrutement
-Art. 53
+
 1
+
 Le secrétaire général met en oeuvre et développe des moyens de recrutement et de sélection du personnel.
+Il examine les demandes d'engagement avec les chefs d'office et se prononce sur la procédure de recrutement.
+3
+Il procède à la mise au concours.
 2
 
-Il examine les demandes d'engagement avec les chefs d'office et se prononce sur la procédure de recrutement.
-
-3
-
-Il procède à la mise au concours.
+Art. 54
 
 d) Autorité d'engagement
-Art. 54
+
 1
+
 Le secrétaire général est l'autorité d'engagement des collaborateurs de l'ordre judiciaire sous réserve des compétences de
 la Cour plénière et de la Cour administrative (art.32 RLPers-VD A).
 2
-
 Il ratifie les engagements dont il a délégué la compétence aux chefs d'office, ainsi que les propositions de ces derniers
 relatives à la gestion des emplois.
 Art. 55
@@ -627,50 +543,52 @@ Secret de fonction et déposition en justice
 Sous réserve des dispositions particulières du règlement de l'ordre judiciaire sur l'information A, le secrétaire général délie
 les collaborateurs mentionnés à l'article 54 de leur secret de fonction (art. 18 LInfo B) et les autorise à déposer en justice
 (art. 19 LInfo).
-e) Avances de traitement 1
 Art. 57
 1
+
+e) Avances de traitement 1
+
 Le secrétaire général accorde les avances de traitement.
-f) Formation
+
 Art. 58
+
+f) Formation
+
 1
+
 Le secrétaire général met en œuvre les plans de formation définis par la Cour administrative.
-
-173.01.3
-
-Organisation judiciaire
 2
-
 Il se prononce sur les requêtes particulières.
-
 Art. 59
 Infrastructure
 1
 Le secrétaire général assure la planification, la gestion et le contrôle des locaux et autres moyens matériels nécessaires aux
 autorités et offices judiciaires.
 2
-
 Il fournit aux offices l'assistance technique en la matière.
-
 Art. 60
 Information
 1
 Le secrétaire général assure les moyens d'une information adéquate à l'intérieur et à l'extérieur de l'ordre judiciaire.
 Art. 61
-Rôles et dossiers 1
+Rôles et dossiers 1, 5
 1
 Le secrétaire général tient à jour les rôles et dossiers :
-a.
-
-des juges et des juges suppléants du Tribunal cantonal (avec leur répartition entre les différentes cours et
-sections) ainsi que des assesseurs de la Cour de droit administratif et public et des assesseurs de la Cour des
-assurances sociales ;
+a. des juges et des juges suppléants du Tribunal cantonal (avec leur répartition entre les différentes cours et sections)
+ainsi que des assesseurs de la Cour de droit administratif et public et des assesseurs de la Cour des assurances
+sociales ;
 b. des magistrats et collaborateurs de l'ordre judiciaire, ainsi que des experts du Tribunal des baux ;
 c. des avocats, des avocats-conseils et des stagiaires ;
 d. des agents d'affaires brevetés et des représentants autorisés conformément à l'article 27 LP A ;
 e. des porteurs du certificat de capacité pour l'exercice de la profession d'agent d'affaires breveté ;
 f. des stagiaires d'un agent d'affaires breveté.
+
+173.01.3
+
+Organisation judiciaire
+
 2
+
 Il tient à jour les registres prescrits par la loi sur la profession d'avocat Bet la loi sur la profession d'agent d'affaires breveté
 C.
 Art. 62
@@ -687,126 +605,110 @@ Définition 2
 1
 Sont chefs d'office, au sens de la loi du 12 novembre 2001 sur le personnel de l'Etat de Vaud A, de ses dispositions
 d'application Bet du présent règlement :
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
-i.
-j.
-
-...
-le premier président du Tribunal des mineurs ;
-le premier président du Tribunal des baux ;
-les premiers présidents des tribunaux d'arrondissement ;
-...
-les premiers juges de paix ;
-le premier président du Tribunal des mesures de contrainte et d'application des peines ;
-le premier greffier du Tribunal cantonal ;
-les préposés aux poursuites et faillites ;
-le préposé au registre du commerce.
-
+a. ...
+b. le premier président du Tribunal des mineurs ;
+c. le premier président du Tribunal des baux ;
+d. les premiers présidents des tribunaux d'arrondissement ;
+e. ...
+f. les premiers juges de paix ;
+g. le premier président du Tribunal des mesures de contrainte et d'application des peines ;
+h. le premier greffier du Tribunal cantonal ;
+i. les préposés aux poursuites et faillites ;
+j. le préposé au registre du commerce.
 Art. 64
 En général
 1
 Le chef d'office répond de la bonne marche de son office.
 2
-
 Il veille à informer régulièrement les magistrats ou les cadres de son office. Il les consulte avant d'émettre un préavis.
-
 3
-
 Il l'organise et détermine les délégations de compétences dans les limites des directives qu'il reçoit.
-
 4
-
 Il coordonne et contrôle l'activité de ses collaborateurs.
-
 Art. 65
 Gestion financière
 1
 Le chef d'office assure la gestion financière de l'office dans le cadre des attributions que lui confère le présent règlement
 et des directives du secrétaire général.
 2
-
 Il signale à celui-ci les besoins de son office, en particulier les prévisions d'effectif et de dépenses de fonctionnement, en
 vue de l'élaboration du budget.
 3
-
 Il gère les rubriques budgétaires dont il répond et informe le secrétaire général des écarts par rapport aux crédits alloués.
-
 Art. 66
+1
+2
+
+Le chef d'office participe à l'élaboration de la décision d'organisation de son office.
+Il veille à son application.
+
+Art. 67
+1
 
 Gestion du personnel
 a) Décision d'organisation
-1
-Le chef d'office participe à l'élaboration de la décision d'organisation de son office.
-2
 
-Il veille à son application.
-
-173.01.3
 b) Description des postes
-Art. 67
-1
+
 Le chef d'office établit et tient à jour les descriptions de poste de chacun de ses collaborateurs.
-c) Démarches préalables à l'engagement
+
 Art. 68
+
+c) Démarches préalables à l'engagement
+
 1
+
 Le chef d'office soumet au secrétaire général les demandes d'engagement, avec leur justification.
+Il sélectionne les candidats.
+3
+Il fait fixer leur traitement initial par le Service du personnel.
 2
 
-Il sélectionne les candidats.
-
-3
-
-Il fait fixer leur traitement initial par le Service du personnel.
+Art. 69
 
 d) Engagement
-Art. 69
+
 1
+
 Dans le cadre des compétences qui lui sont déléguées, le chef d'office engage le personnel ainsi que les apprentis, sous
 réserve de l'accord du Service du personnel et de la ratification par le secrétaire général.
 2
-
 Dans les autres cas d'engagement de personnel, il soumet une proposition complète au secrétaire général.
-
-e) Formation
 Art. 70
 1
+
 Le chef d'office veille à la formation professionnelle de ses collaborateurs et à leur bonne insertion dans l'office.
-f) Administration
+
 Art. 71
 1
+
+e) Formation
+f) Administration
+
 Le chef d'office pourvoit à ce que le secrétaire général reçoive à temps toutes les informations nécessaires à
 l'administration du personnel et signale tout fait pouvant influer sur le paiement du traitement.
 2
-
 Il contrôle les absences, vacances, heures supplémentaires, congés et dépenses de service du personnel de l'office.
-
 3
-
 Il tient à jour le tableau des absences.
 
-g) Gestion des emplois
+173.01.3
 Art. 72
+
+g) Gestion des emplois
+
 1
+
 Le chef d'office soumet au secrétaire général, avec ses propositions, les cas d'engagement ainsi que de promotion,
 transfert, cessation de fonction et démission de ses collaborateurs.
 2
-
 Il soumet également au secrétaire général toute situation dans laquelle devrait être envisagée l'ouverture d'une procédure
 d'avertissement, respectivement de résiliation du contrat de travail, à l'encontre d'un collaborateur.
 
 Chapitre II
-
-Procédure de nomination
-
 SECTION I
 
+Procédure de nomination
 MAGISTRATS JUDICIAIRES DE PREMIÈRE INSTANCE
 
 Art. 73
@@ -815,48 +717,34 @@ Annonce publique
 Les magistrats judiciaires sont nommés après une annonce publiée dans la Feuille des avis officiels du Canton de Vaud et,
 le cas échéant, dans d'autres journaux (art. 25 LOJV A).
 Art. 74
-Exception à l'annonce publique 1
+Exception à l'annonce publique1, 6, 7
 1
 Les magistrats ci-après sont nommés sans annonce publique :
-a.
-
-b.
-c.
-d.
-e.
-
-les juges assesseurs et les experts du Tribunal des baux, sur proposition des associations suivantes :
-l'Association suisse des locataires Vaud (ASLOCA), l'Union syndicale vaudoise (USV), la Chambre vaudoise
-immobilière (CVI), l'Union suisse des propriétaires immobiliers, section Vaud (USPI-Vaud) et l'Association
-suisse de l'économie immobilière (SVIT Romandie) ;
-les assesseurs des tribunaux d'expropriation, sur proposition de l'une des associations professionnelles
-suivantes : L'Association des notaires vaudois, la Société vaudoise des ingénieurs géomètres et du génie rural,
-la Société vaudoise des ingénieurs et architectes ;
-les juges assesseurs des tribunaux de prud'hommes, sur proposition des associations suivantes : la Fédération
-patronale vaudoise (FPV), la Chambre vaudoise du commerce et de l'industrie (CVCI), l'Union syndicale
-vaudoise (USV), la Société suisse des employés de commerce (SSEC) ;
-le président du Tribunal de prud'hommes de l'Administration cantonale, après avis aux présidents des tribunaux
+a. les juges assesseurs et les experts du Tribunal des baux, sur proposition des associations suivantes : l'Association
+suisse des locataires Vaud (ASLOCA), la Chambre vaudoise immobilière (CVI), l'Union suisse des professionnels
+de l'immobilier Vaud (USPI-Vaud) et l'Association suisse de l'économie immobilière (SVIT Romandie) ;
+b. les assesseurs des tribunaux d'expropriation, sur proposition de l'une des associations professionnelles suivantes :
+L'Association des notaires vaudois, la Société vaudoise des ingénieurs géomètres et du génie rural, la Société
+vaudoise des ingénieurs et architectes ;
+c. les juges assesseurs des tribunaux de prud'hommes, sur proposition des associations suivantes : la Fédération
+patronale vaudoise (FPV), la Chambre vaudoise du commerce et de l'industrie (CVCI), l'Union syndicale vaudoise
+(USV), la Société suisse des employés de commerce (SSEC) ;
+d. le président du Tribunal de prud'hommes de l'Administration cantonale, après avis aux présidents des tribunaux
 d'arrondissement ;
-les juges assesseurs du Tribunal de prud'hommes de l'Administration cantonale, sur proposition du Conseil
-d'Etat et des associations du personnel (art. 15, al. 6 LPers-VD A).
-
+e. les juges assesseurs du Tribunal de prud'hommes de l'Administration cantonale, sur proposition du Conseil d'Etat et
+des associations du personnel (art. 15, al. 6 LPers-VD A).
 Art. 75 1, 4
 1
 
 Les vice-présidents et juges des tribunaux d'arrondissement sont nommés sur préavis du premier président.
+…
 
 2
-
-…
 
 Art. 76 4
 1
 
 Les assesseurs des justices de paix sont nommés sur préavis du premier juge de paix.
-
-173.01.3
-
-Organisation judiciaire
 
 Art. 77 3
 1
@@ -901,6 +789,11 @@ Heures de travail
 1
 La durée du travail des collaborateurs de l'ordre judiciaire devant tout leur temps ou une fraction déterminée de leur temps
 à leurs fonctions est fixée selon les normes applicables au personnel administratif de l'Etat.
+
+173.01.3
+
+Organisation judiciaire
+
 Art. 83
 Heures supplémentaires
 1
@@ -916,7 +809,6 @@ Absences d'un chef d'office
 Les chefs d'office annoncent leurs absences au secrétaire général et l'informent des dispositions prises pour leur
 suppléance.
 2
-
 L'article 11 de la loi du 18 mai 1955 d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour dettes et
 la faillite Aest réservé en ce qui concerne les préposés aux poursuites et faillites.
 Art. 86
@@ -925,9 +817,7 @@ Voie de service
 Tout acte à transmettre au Tribunal cantonal par la voie de service, conformément à l'article 20 RLPers-VD A, doit être
 remis au chef de l'office, qui le fait suivre au secrétaire général.
 2
-
 Le chef d'office y joint s'il y a lieu son préavis.
-
 Art. 87
 Avis
 1
@@ -937,9 +827,7 @@ Statistiques et rapports annuels
 1
 Les chefs d'office adressent au secrétaire général pour le 15 janvier les tableaux statistiques.
 2
-
 Ils adressent à la Cour administrative pour le 25 janvier leur rapport annuel.
-
 Art. 89
 Activités accessoires et charges publiques (art. 28 et 55)
 1
@@ -947,17 +835,12 @@ Les collaborateurs de l'ordre judiciaire doivent annoncer au secrétaire génér
 même exercée en dehors du temps de travail, ainsi que toute activité accessoire non rémunérée lorsqu'elle peut s'avérer
 incompatible avec la fonction.
 2
-
 La Cour administrative, respectivement le secrétaire général, peuvent interdire l'activité accessoire si elle est incompatible
 avec la fonction du collaborateur ou la subordonner à certaines conditions conformément à l'article 127 RLPers-VD A.
-
-173.01.3
 3
-
 Les collaborateurs de l'ordre judiciaire doivent obtenir l'autorisation de la Cour administrative, respectivement du
 secrétaire général, avant d'accepter une charge publique non obligatoire.
 4
-
 Cette autorisation n'est pas requise pour les charges indiquées à l'article 129 RLPers-VD et pour la charge de conseiller
 communal ou de conseiller général.
 Art. 90 2
@@ -970,11 +853,8 @@ Cessation d'activité
 Le magistrat qui doit prendre sa retraite ou résigner sa charge pour raison d'âge reste en charge jusqu'à la fin du mois au
 cours duquel il atteint l'âge prévu par la loi.
 2
-
 L'application de l'article 48, alinéa 3 LOJV Aest réservée.
-
 3
-
 Dans la mesure où le magistrat résigne sa charge avant d'y être tenu par la loi, il prévient la Cour administrative de la date
 pour laquelle il y renonce moyennant un préavis de six mois.
 
@@ -987,25 +867,29 @@ Tenue d'audience 3
 1
 Un règlement régit la tenue aux audiences des magistrats et des collaborateurs de l'ordre judiciaire.
 2
-
 Lors d'audiences tenues dans les salles d'audience des autorités judiciaires, sauf en matière de poursuites et de faillites, les
 représentants du Ministère public, les avocats et les stagiaires portent la robe ou un vêtement noir.
 Art. 93
 
 Huissiers
 a) Fonction
+
 1
+
 Les huissiers sont chargés du service des audiences, de la notification des exploits, de la circulation et de la transmission
 des dossiers et du service de la poste pour l'autorité et l'office auprès desquels ils sont en fonction.
 2
-
 Ils exécutent les mandats dont ils sont chargés par les présidents, les juges de paix et les chefs d'office pour ce qui
 concerne leur fonction et peuvent être appelés, en tout temps, par les présidents à faire un service extraordinaire.
-b) Tenue
 Art. 94
 1
+
+b) Tenue
+
 Les huissiers portent l'uniforme et la plaque officielle pour le service des audiences tenues dans les salles d'audience. Pour
 les audiences tenues hors des salles d'audience, ils portent la plaque.
+
+173.01.3
 2
 
 Lorsqu'un huissier entre en fonction, le chef d'office veille à ce qu'il reçoive de son prédécesseur les objets dont celui-ci
@@ -1022,17 +906,14 @@ Lorsqu'un chef d'office entre en fonction, la remise par son prédécesseur des 
 registres, des dossiers, du matériel et des archives a lieu sous la présidence du secrétaire général de l'ordre judiciaire ou de
 l'un de ses collaborateurs.
 2
-
 La remise fait l'objet d'un procès-verbal établi en trois exemplaires - dont un pour le Tribunal cantonal - signés par le
 secrétaire général ou son représentant, par le chef d'office entrant en fonction et par le chef d'office quittant ses fonctions,
 son représentant ou celui de ses héritiers.
 3
-
 Ce procès-verbal comprend un état des affaires en cours et de la caisse ainsi que l'inventaire des valeurs déposées, des
 sceaux, registres, dossiers et autres documents, du matériel et du mobilier. S'il y a un grand nombre de dossiers, le
 procès-verbal peut se référer au rôle des affaires.
 4
-
 Les registres et le catalogue des archives sont visés, à la date de la remise, par le chef d'office entrant en fonction et par
 son prédécesseur, son représentant ou celui de ses héritiers.
 Art. 96a
@@ -1043,17 +924,9 @@ Art. 96b
 Greffiers 2
 1
 Sous l'autorité du magistrat en charge du dossier, le greffier a notamment pour tâches :
-a.
-b.
-c.
-
-de veiller à la bonne tenue des procès-verbaux d'audience ;
-de viser et signer, cas échéant, les actes de procédure, pièces ou expédition de jugements ;
-de rédiger les jugements.
-
-173.01.3
-
-Organisation judiciaire
+a. de veiller à la bonne tenue des procès-verbaux d'audience ;
+b. de viser et signer, cas échéant, les actes de procédure, pièces ou expédition de jugements ;
+c. de rédiger les jugements.
 
 Chapitre V
 
@@ -1061,19 +934,17 @@ Disposition finale
 
 Art. 97
 1
-
-Le présent règlement entre en vigueur le 1er janvier 2008.
-
 2
 
+Le présent règlement entre en vigueur le 1er janvier 2008.
 Il abroge le règlement d'administration judiciaire du 7 juillet 1992.
+
+en vigueur
+Etat au 01.11.2013
 
 Tableau des modifications ( RAOJ )
 
 173.01.3
-
-en vigueur
-Etat au 01.01.2013
 
 Règlement d'administration de l'ordre judiciaire (RAOJ)
 
@@ -1088,206 +959,409 @@ ev le 01.01.2008
 (RA/FAO 11.12.2007)
 
 modif. en
+bloc le 02.12.2008
 
 (RA/FAO 16.12.2008)
 
 ev le 01.01.2009
 
 (RA/FAO 16.12.2008)
-
-bloc le 02.12.2008
 Actes liés
+
 Art.
 9
-12
-31
-42
-57
-61
-74
-75
 
 Alinéa(s)
 3
+
+12
+
 4
 
 En vigueur le
 
+31
+42
+
 4
+
+57
+61
+
 1
+
+74
+75
+
 1
 
 173.01.3-02
 
 modif. en
+bloc le 07.12.2010
 
 Etat
 Modification
+
+historique
+
 Abrogation
+
+historique
+
 Modification
+
+historique
+
 Introduction
+
+historique
+
 Modification
+
+historique
+
 Modification
+
+historique
+
 Modification
+
+historique
+
 Modification
+
+historique
 
 (RA/FAO 17.12.2010)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
 
 ev le 01.01.2011
 
 (RA/FAO 17.12.2010)
-
-bloc le 07.12.2010
 Actes liés
+
 Art.
 21
-27
-32
-38
-63
-79
-90
-96a
-96b
 
 Alinéa(s)
 1
 
 En vigueur le
 
+Etat
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+Modification
+
+historique
+
+79
+
+Abrogation
+
+historique
+
+90
+
+Abrogation
+
+historique
+
+96a
+
+Introduction
+
+historique
+
+96b
+
+Introduction
+
+historique
+
+27
+32
+
 1
+
+38
+63
+
 1
 
 173.01.3-03
 
 modif. en
-
-Etat
-Modification
-Modification
-Modification
-Modification
-Modification
-Abrogation
-Abrogation
-Introduction
-Introduction
-
-(RA/FAO 10.05.2011)
-
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-historique
-
-ev le 01.05.2011
-
-(RA/FAO 10.05.2011)
-
 bloc le 19.04.2011
+
+(RA/FAO 10.05.2011)
+
 Art.
 77
-92
 
 Alinéa(s)
 
 En vigueur le
 
+Etat
+Modification
+
+historique
+
+92
+
 2
+
+Modification
+
+historique
 
 173.01.3-04
 
 modif. en
-
-Etat
-Modification
-Modification
+bloc le 14.06.2011
 
 (RA/FAO 20.12.2011)
 
-historique
-historique
+ev le 01.05.2011
 
 ev le 01.07.2012
 
-(RA/FAO 20.12.2011)
+(RA/FAO 10.05.2011)
 
-bloc le 14.06.2011
+(RA/FAO 20.12.2011)
 Actes liés
+
 Art.
 75
-75
-76
 
 Alinéa(s)
 1
+
+75
+76
+
+Etat
+Modification
+
+historique
+
 2
+
+Abrogation
+
+historique
+
 1
+
+Modification
+
+historique
 
 173.01.3-05
 
 En vigueur le
 
 modif. en
-
-Etat
-Modification
-Abrogation
-Modification
+bloc le 20.11.2012
 
 (RA/FAO 14.12.2012)
-
-historique
-historique
-historique
 
 ev le 01.01.2013
 
 (RA/FAO 14.12.2012)
-
-bloc le 20.11.2012
 Actes liés
+
 Art.
 9
-36
 
 Alinéa(s)
 3
-1 a,d,e,g,h
 
 En vigueur le
 
 Etat
 Abrogation
-Modification
 
-historique
 historique
 
 36
-61
 
-1 f,i
-1f
+1 a,d,e,g,h
 
-Abrogation
 Modification
 
 historique
+
+36
+
+1 f,i
+
+Abrogation
+
+historique
+
+61
+
+1f
+
+Modification
+
+historique
+
+173.01.3-06
+
+modif. en
+bloc le 22.10.2013
+
+(RA/FAO 29.10.2013)
+
+ev le 31.10.2013
+
+(RA/FAO 29.10.2013)
+Actes liés
+
+Art.
+74
+
+Alinéa(s)
+1a
+
+173.01.3-07
+
+En vigueur le
+01.11.2013
+
+Etat
+Modification
+
+modif. en
+bloc le 05.11.2013
+
+(RA/FAO 15.11.2013)
+
+historique
+
+ev le 01.11.2013
+
+(RA/FAO 15.11.2013)
+Actes liés
+
+Les modiﬁcations 6 et 7 entrent en vigueur au 1er novembre 2013. Cependant, en raison d'un bug informatique, des dates d'entrée en vigueur
+différentes sont mentionnées.
+Art.
+74
+
+Alinéa(s)
+1a
+
+173.01.3-08
+
+En vigueur le
+
+modif. en
+bloc le 08.12.2015
+
+Etat
+Modification
+
+(RA/FAO 15.12.2015)
+
+historique
+
+ev le 01.01.2016
+
+(RA/FAO 15.12.2015)
+Actes liés
+
+Art.
+5a
+
+Alinéa(s)
+
+21
+
+En vigueur le
+
+Etat
+Introduction
+
+historique
+
+1d
+
+Modification
+
+historique
+
+21
+
+1c
+
+Abrogation
+
+historique
+
+22
+
+3
+
+Introduction
+
+historique
+
+35
+
+1,2
+
+Modification
+
+historique
+
+35
+
+3
+
+Introduction
+
+historique
+
+36
+
+1 a-c,h
+
+Modification
+
+historique
+
+36
+
+1d
+
+Abrogation
+
+historique
+
+37
+
+1
+
+Modification
+
 historique
 
 173.01.3
@@ -1298,6 +1372,7 @@ lien vers acte en vigueur
 
 Règlement d'administration de l'ordre judiciaire (RAOJ)
 du 13.11.2007
+
 Préambule
 Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 Comm. B : Loi du 12.11.2001 sur le personnel de l’Etat de Vaud (RSV 173.31)
@@ -1352,16 +1427,16 @@ lien vers article
 
 Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
 Comm. B : Loi du 16.12.2009 sur la juridiction en matière de bail ( RSV 173.655)
-Comm. C : Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
-Comm. D : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés (RSV 179.11)
+Comm. C : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
 
 Art. 22
 
 lien vers article
 
-Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
-
 en vigueur
+
+Comm. A : Loi du 12.12.1979 d’organisation judiciaire (RSV 173.01)
+Comm. B : Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
 
 Art. 24
 
@@ -1426,26 +1501,27 @@ Art. 35
 
 lien vers article
 
-Comm. A : Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
-Comm. B : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés (RSV 179.11)
-Comm. C : Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale du 11.04.1889 sur la
-poursuite pour dettes et la faillite (RSV 280.05)
-Comm. D : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-Comm. E : Règlement du 15.07.1997 concernant les représentants
+Comm. A : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
+Comm. B : Loi du 18.05.1955 d'application dans le Canton de Vaud de la loi fédérale sur la poursuite pour
+dettes et la faillite (RSV 280.05)
+Comm. C : Règlement du 15.07.1997 concernant les représentants
 conformément à l'article 27, alinéa 2, LP (RSV 280.07.1)
+Comm. D : Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
+
+professionnels
+
+autorisés
 
 Art. 36
 
 lien vers article
 
 Comm. A : Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
-
-professionnels
-
-autorisés
-
+Comm. B : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
 Comm. B : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés (RSV 179.11)
 Comm. C : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
+Comm. C : Arrêté du 17.12.1956 d’exécution de la loi du 18.05.1955 d'application dans le Canton de Vaud
+de la loi fédérale sur la poursuite pour dettes et la faillite (RSV 280.05.1)
 Comm. D : Code pénal suisse du 21.12.1937 (RS 311.0)
 Comm. E : Règlement du 24.06.2003 concernant la garantie
 (RSV 179.11.2). Abrogé par arrêté du 20.11.2012
@@ -1463,16 +1539,11 @@ brevetés
 lien vers article
 
 Comm. A : Loi du 24.09.2002 sur la profession d'avocat ( RSV 177.11)
-Comm. B : Loi du 20.05.1957 sur la profession d'agent d'affaires brevetés (RSV 179.11)
-Comm. C : Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
-Comm. D : Règlement du 15.07.1997 concernant les représentants
-conformément à l'article 27, alinéa 2, LP (RSV 280.07.1)
+Comm. B : Loi du 20.05.1957 sur la profession d'agent d'affaires breveté (RSV 179.11)
+Comm. C : Arrêté du 17.12.1956 d’exécution de la loi du 18.05.1955 d'application dans le Canton de Vaud
+de la loi fédérale sur la poursuite pour dettes et la faillite (RSV 280.05.1)
 
 Art. 38
-
-professionnels
-
-autorisés
 
 lien vers article
 
