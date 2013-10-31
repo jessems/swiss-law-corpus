@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "554.51"
 title: "Hundeverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://www.lexfind.ch/tolv/128368/de"
+version: "2013-11-01"
+source: "https://www.lexfind.ch/tolv/128372/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22888"
 format: "pdf"
 ---
@@ -45,7 +45,7 @@ a. nicht der Rassetypenliste II zuzuordnen sind und
 b. nicht von Elterntieren abstammen, die beide zu einer der im Anhang zu dieser Verordnung genannten oder ähnlich kleinwüchsigen
 Rassen gehören.
 
-1. 1. 10 - 67
+1. 1. 14 - 83
 
 1
 
@@ -79,8 +79,7 @@ Abs. 1 HuG gilt die Haltung eines Hundes der Rassetypenliste II im
 Kanton Zürich.
 2 Als Zucht im Sinne von § 8 Abs. 1 HuG gelten die unter dem
 Begriff Züchten gefassten Handlungen nach Art. 2 Abs. 3 lit. i der
-Tierschutzverordnung vom 23. April 2008 (TSchV)3, sofern die Hündin
-oder der Rüde der Rassetypenliste II angehört.
+Tierschutzverordnung vom 23. April 2008 (TSchV)3, sofern die Hündin oder der Rüde der Rassetypenliste II angehört.
 3 Die Haltung und die Zucht von Hunden der Rassetypenliste II
 sind verboten. Ausgenommen sind
 a. das vorübergehende Halten eines solchen Hundes während höchstens 30 Tagen pro Kalenderjahr,
@@ -124,7 +123,7 @@ sowie bei der Begegnung mit Menschen, Artgenossen und anderen
 Tieren, insbesondere Wildtieren,
 d. eine dem Entwicklungsstand des Hundes angemessene Weiterführung und Vertiefung der Lernziele der Welpenförderung,
 e. die Umsetzung der für ein sicheres Führen des Hundes bedeutsamen Grundsätze im Zusammenleben mit dem Hund.
-1. 1. 10 - 67
+1. 1. 14 - 83
 
 3
 
@@ -208,7 +207,7 @@ b. über vergleichbare Kenntnisse und Fähigkeiten oder über einen
 Beruf mit vergleichbaren Voraussetzungen nach Art. 199 Abs. 3
 TSchV verfügt.
 
-1. 1. 10 - 67
+1. 1. 14 - 83
 
 5
 
@@ -280,19 +279,19 @@ trag nach § 23 Abs. 2 HuG beträgt Fr. 30 pro Hund.
 muss. Gestützt darauf erhebt das Veterinäramt bei den Gemeinden im
 November die Beiträge.
 § 21. Die Halterinnen und Halter von Hunden nach § 25 HuG c. Befreiung
-reichen der Gemeinde die für die Befreiung von der Abgabe erforderlichen Unterlagen ein. Im Einzelnen sind dies
-a. für Dienst- und Militärhunde: Bescheinigung der vorgesetzten
-Amtsstelle,
-b. für Schweiss-, Sanitäts-, Lawinen- und Katastrophenhunde: Leistungsheft der Schweizerischen Kynologischen Gesellschaft sowie
-Nachweis der Einsatzverpflichtung,
-c. für Begleit-, Hilfs- und Therapiehunde: Nachweis der Ausbildungsstätte und Bestätigung der Institution, der Therapeutin oder des
+reichen der Gemeinde die für die Befreiung von der Abgabe erforderlichen Unterlagen ein. Im Einzelnen sind dies5
+a. für Dienst- und Militärhunde: Bescheinigung der vorgesetzten Amtsstelle,
+b. für Sanitäts-, Lawinen- und Katastrophenhunde: Leistungsheft der
+Schweizerischen Kynologischen Gesellschaft sowie Nachweis der
+Einsatzverpflichtung,
+c. für Schweisshunde: von der Fischerei- und Jagdverwaltung der
+Baudirektion ausgestellter Prüfungsnachweis sowie Nachweis der
+Einsatzverpflichtung,
+d. für Begleit-, Hilfs- und Therapiehunde: Nachweis der Ausbildungsstätte und Bestätigung der Institution, der Therapeutin oder des
 Therapeuten oder der motorisch Behinderten, aus der Art und
 Umfang des Einsatzes hervorgehen,
-d. für Blindenführhunde: Nachweis der anerkannten Blindenführhundeschule,
-e. für Hunde nach § 25 lit. f und g HuG: Nachweis der bereits geleisteten Abgabe,
-f. für Hunde nach § 25 lit. h HuG: Bestätigung über den Aufenthalt.
 
-1. 1. 10 - 67
+1. 1. 14 - 83
 
 7
 
@@ -300,44 +299,63 @@ f. für Hunde nach § 25 lit. h HuG: Bestätigung über den Aufenthalt.
 
 Hundeverordnung (HuV)
 
+e. für Blindenführhunde: Nachweis der anerkannten Blindenführhundeschule,
+f. für Hunde nach § 25 lit. f und g HuG: Nachweis der bereits geleisteten Abgabe,
+g. für Hunde nach § 25 lit. h HuG: Bestätigung über den Aufenthalt.
+
 F. Einsichtsrecht
 § 22. Halterinnen oder Halter, deren Hunde einer Wesensbeurteilung nach §§ 17 und 30 HuG sowie nach § 25 Abs. 2 unterzogen wurden, können beim Veterinäramt die elektronischen Bild- und Tonaufzeichnungen einsehen.
 
 G. Strafbestimmungen
 Busse
 
-§ 23. Wer vorsätzlich
-a. das Verbot nach § 8 Abs. 1 oder nach § 9 Abs. 3 HuG missachtet,
-wird mit Busse bis Fr. 5000 bestraft,
-b. gegen die Leinenpflicht nach § 8 Abs. 3 oder § 11 Abs. 2 lit. b–d
-HuG verstösst, wird mit Busse bis Fr. 3000 bestraft,
-c. gegen die Maulkorbpflicht nach § 8 Abs. 3 oder § 12 HuG verstösst,
-wird mit Busse bis Fr. 3000 bestraft,
-d. im Sinne von § 30 Abs. 6 HuG gegen den Leinen- oder Maulkorbzwang verstösst, wird mit Busse bis Fr. 3000 bestraft,
-e. gegen die allgemeinen Pflichten nach § 9 Abs. 1 HuG verstösst,
-wird mit Busse bis Fr. 2000 bestraft,
-f. gegen die Bewilligungspflicht nach § 30 Abs. 1 HuG verstösst oder
-die erteilten Auflagen missachtet, wird mit Busse bis Fr. 2000 bestraft,
-g. die praktische Hundeausbildung nach § 7 Abs. 1 HuG nicht absolviert, wird mit Busse bis Fr. 2000 bestraft,
-h. die Haftpflichtversicherung nach § 6 Abs. 1 HuG nicht abschliesst,
-wird mit Busse bis Fr. 1000 bestraft,
-i. die Abgabe nach § 23 Abs. 1 HuG nicht leistet, wird mit Busse bis
-Fr. 1000 bestraft,
-j. die Meldepflicht nach § 28 dieser Verordnung missachtet, wird mit
-Busse bis Fr. 1000 bestraft.
+a.
+b.
+c.
+d.
+e.
+f.
 
-H. Übergangsbestimmungen
-Praktische
-Hundeausbildung
-
-§ 24. Der Nachweis der praktischen Hundeausbildung ist nur für
-Hunde zu erbringen, die nach dem 31. Dezember 2010 geboren sind.
+g.
+h.
+i.
+j.
 
 8
+
+§ 23. 1 Wer vorsätzlich
+das Verbot nach § 8 Abs. 1 oder nach § 9 Abs. 3 HuG missachtet,
+wird mit Busse bis Fr. 5000 bestraft,
+gegen die Leinenpflicht nach § 8 Abs. 3 oder § 11 Abs. 2 lit. b–d
+HuG verstösst, wird mit Busse bis Fr. 3000 bestraft,
+gegen die Maulkorbpflicht nach § 8 Abs. 3 oder § 12 HuG verstösst,
+wird mit Busse bis Fr. 3000 bestraft,
+im Sinne von § 30 Abs. 6 HuG gegen den Leinen- oder Maulkorbzwang verstösst, wird mit Busse bis Fr. 3000 bestraft,
+gegen die allgemeinen Pflichten nach § 9 Abs. 1 HuG verstösst,
+wird mit Busse bis Fr. 2000 bestraft,
+gegen die Bewilligungspflicht nach § 30 Abs. 1 HuG verstösst oder
+die erteilten Auflagen missachtet, wird mit Busse bis Fr. 2000 bestraft,
+die praktische Hundeausbildung nach § 7 Abs. 1 HuG nicht absolviert, wird mit Busse bis Fr. 2000 bestraft,
+die Haftpflichtversicherung nach § 6 Abs. 1 HuG nicht abschliesst,
+wird mit Busse bis Fr. 1000 bestraft,
+die Abgabe nach § 23 Abs. 1 HuG nicht leistet, wird mit Busse bis
+Fr. 1000 bestraft,
+die Meldepflicht nach § 28 dieser Verordnung missachtet, wird mit
+Busse bis Fr. 1000 bestraft.
 
 Hundeverordnung (HuV)
 
 554.51
+
+2 Wer fahrlässig handelt, wird mit Busse bis zur Hälfte der für die
+vorsätzliche Tatbegehung vorgesehenen maximalen Bussenhöhen bestraft.4
+3 Versuch und Gehilfenschaft sind strafbar.4
+
+H. Übergangsbestimmungen
+§ 24. Der Nachweis der praktischen Hundeausbildung ist nur für Praktische
+Hunde zu erbringen, die nach dem 31. Dezember 2010 geboren sind. Hunde-
+
+ausbildung
 
 § 25. 1 Das Gesuch um Erteilung der Haltebewilligung nach § 30 HaltebewilliHuG ist von der Halterin oder dem Halter gemäss den Vorgaben des gung nach
 Veterinäramtes und unter Beilage folgender Unterlagen einzureichen: § 30 HuG
@@ -362,16 +380,8 @@ Voraussetzungen nach § 30 Abs. 2 lit. a, c und d HuG erfüllt sind. Eine
 unbefristete Haltebewilligung wird erteilt, wenn der Hund die Wesensbeurteilung bestanden hat und die Voraussetzungen nach § 30 Abs. 2
 und 3 HuG erfüllt sind.
 4 Die gesuchstellende Person trägt die Kosten des Bewilligungsverfahrens.
-5 Das Veterinäramt teilt den Entscheid über die Erteilung oder
-Nichterteilung sowie über den Entzug der Bewilligung der Halterin
-oder dem Halter und der Wohnsitzgemeinde mit.
-§ 27. 1 Mit der Haltebewilligung erhält die Halterin oder der Hal- c. Ausweis
-ter einen Ausweis mit folgenden Angaben:
-a. Name, Vorname und Geburtsdatum der Halterin oder des Halters,
-b. Name, Geschlecht, Geburtsdatum, Rassetyp, Fellfarbe und Mikrochip-Nummer des Hundes,
-c. Ort und Datum der Ausstellung sowie Bezeichnung der ausstellenden Behörde,
-d. Datum des Ablaufs von befristeten Bewilligungen.
-1. 1. 10 - 67
+
+1. 1. 14 - 83
 
 9
 
@@ -379,15 +389,26 @@ d. Datum des Ablaufs von befristeten Bewilligungen.
 
 Hundeverordnung (HuV)
 
+5 Das Veterinäramt teilt den Entscheid über die Erteilung oder
+Nichterteilung sowie über den Entzug der Bewilligung der Halterin
+oder dem Halter und der Wohnsitzgemeinde mit.
+
+c. Ausweis
+
+§ 27. 1 Mit der Haltebewilligung erhält die Halterin oder der Halter einen Ausweis mit folgenden Angaben:
+a. Name, Vorname und Geburtsdatum der Halterin oder des Halters,
+b. Name, Geschlecht, Geburtsdatum, Rassetyp, Fellfarbe und Mikrochip-Nummer des Hundes,
+c. Ort und Datum der Ausstellung sowie Bezeichnung der ausstellenden Behörde,
+d. Datum des Ablaufs von befristeten Bewilligungen.
 2 Wer den Hund im öffentlich zugänglichen Raum führt, hat den
 Ausweis auf Verlangen der Polizei und den mit dem Hundewesen
 befassten Behörden vorzuweisen.
 
 d. Meldepflicht
 
-§ 28. Die Inhaberin oder der Inhaber einer Haltebewilligung muss
-dem Veterinäramt die Weitergabe, die neue Halterin oder den neuen
-Halter, den Tod des Hundes sowie eigene Namens- und Adressänderungen melden.
+§ 28. Die Inhaberin oder der Inhaber einer Haltebewilligung
+muss dem Veterinäramt die Weitergabe, die neue Halterin oder den
+neuen Halter, den Tod des Hundes sowie eigene Namens- und Adressänderungen melden.
 
 e. Härtefälle
 
@@ -407,6 +428,10 @@ I. Inkrafttreten
 OS 64, 675; Begründung siehe ABl 2009, 2339.
 LS 554.5.
 3 SR 455.1.
+4 Eingefügt durch RRB vom 10. Juli 2013 (OS 68, 337; ABl 2013-07-19). In
+Kraft seit 1. November 2013.
+5 Fassung gemäss RRB vom 10. Juli 2013 (OS 68, 337; ABl 2013-07-19). In Kraft
+seit 1. November 2013.
 2
 
 10
@@ -515,7 +540,7 @@ Podengo Português pequeno
 Bullartige Miniature Bull Terrier
 Terrier
 
-1. 1. 10 - 67
+1. 1. 14 - 83
 
 11
 
