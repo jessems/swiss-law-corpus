@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "821.5"
 title: "Gebührentarif für die Kantons- und Gemeindeverwaltung"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/81092/de"
+version: "2013-11-01"
+source: "https://www.lexfind.ch/tolv/81093/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16405"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Gesetzessammlung des Kantons St.Gallen
 
 Gebührentarif
 für die Kantons- und Gemeindeverwaltung1
-vom 2. Mai 2000 (Stand 1. Juli 2013)
+vom 2. Mai 2000 (Stand 1. November 2013)
 Die Regierung des Kantons St.Gallen
 erlässt
 in Anwendung von Art. 100 des Gesetzes über die Verwaltungsrechtspflege vom
@@ -57,7 +57,8 @@ ber 2010, nGS 46– 46 (sGS 962.11); Art. 29 der V zum EG-USG vom 13. Dezember 2
 47–22 (sGS 672.11); Art. 18 der Statistikverordnung vom 19. Juni 2012, nGS 47–83 (sGS
 146.11); Art. 20 der VESB vom 11. Dezember 2012, nGS 48–47 (sGS 912.51); Art. 13 VGE
 vom 11. Dezember 2012, nGS 48–37 (sGS 381.11); Art. 53 BehV vom 11. Dezember 2012,
-nGS 48–38 (sGS 381.41); IX. Nachtrag vom 11. Juni 2013, nGS 2013-008.
+nGS 48–38 (sGS 381.41); IX. Nachtrag vom 11. Juni 2013, nGS 2013-008; Art. 6 der V über die
+kantonale Einwohnerdatenplattform vom 8. Oktober 2013, nGS 2013-016 (sGS 453.11).
 5	Die Gebühren verstehen sich ohne Mehrwertsteuer. Sofern eine Gebührenposition der Mehr­
 wertsteuer unterliegt, wird die Gebühr um den Steuerbetrag erhöht.
 
@@ -793,7 +794,7 @@ Bundesgesetz über Erwerb und Verlust
 des Schweizer Bürgerrechts
 vom 29. September 1952 (BüG) 51
 Gesetz über das St.Galler Bürgerrecht
-vom 3. August 2010 (BRG) 52; 53
+vom 3. August 2010 (BRG) 52, 53
 
 22.0154	Entlassung aus dem Schweizer Bürgerrecht
 (Art. 42 bis 47 BüG; Art. 49 BRG) . . . . . . . . .
@@ -1515,7 +1516,7 @@ Spesen)
 …105
 …106
 Verordnung über den Verkehr mit Abfällen
-vom 22. Juni 2005 107; 108
+vom 22. Juni 2005 107, 108
 
 26.60 109	
 Bewilligung für die Entgegennahme von
@@ -2373,13 +2374,12 @@ und Gemeinderatsschreiber
 (oder an ihrer Stelle zuständige Amtsstelle)
 
 Gesetz über das St.Galler Bürgerrecht
-vom 3. August 2010 (BRG) 156; 157
+vom 3. August 2010 (BRG) 156, 157
 
 50.00.01158	Entlassung aus dem Gemeindebürgerrecht
 (Art. 46 Abs. 3 BRG) . . . . . . . . . . . . . . . . . . . .
 50.00.02– 04 159	Erteilung des Gemeindebürgerrechts im Verfahren der Einbürgerung im Allgemeinen
 (Art. 7 ff. BRG):
-50.00.02	– Schweizerinnen und Schweizer (je Gesuch)
 
 153 sGS 735.1.
 154 Fassung gemäss III. Nachtrag.
@@ -2395,15 +2395,12 @@ vom 3. August 2010 (BRG) 156; 157
 
 500.—
 
-100.— bis
-
-800.—
-
 821.5
 Nr.
 
 Fr.
 
+50.00.02	– Schweizerinnen und Schweizer (je Gesuch)
 50.00.03	– Ausländerinnen und Ausländer (Einzelpersonen, einschliesslich unmündige Kinder)
 50.00.04 160	Ausländerinnen und Ausländer (Verheiratete
 und eingetragene Partner, einschliesslich unmündige Kinder) . . . . . . . . . . . . . . . . . . . . . .
@@ -2414,6 +2411,10 @@ Verfahren der Besonderen Einbürgerung
 50.00.05	– Schweizerinnen und Schweizer (je Gesuch)
 50.00.06	– Ausländische und staatenlose Jugendliche
 (je Gesuch)  . . . . . . . . . . . . . . . . . . . . . . . . .
+
+100.— bis
+
+800.—
 
 100.— bis 1800.—
 100.— bis 2500.—
@@ -2440,14 +2441,14 @@ Ausstellung eines Zeugnisses (Art. 35ter) . . .
 60.—
 30.—
 
-Gesetz über die Niederlassung der Schweizer
-vom 5. April 1979 165
+Gesetz über Niederlassung und Aufenthalt
+vom 29. Januar 2013 165
 
 50.08166
 50.09 167
 
-Ausstellung eines Heimatausweises (Art. 17)1
-Verlängerung eines Heimatausweises (Art. 18)1
+Ausstellung eines Heimatausweises (Art. 19)1
+Verlängerung eines Heimatausweises (Art. 20)1
 
 15.—
 10.—
@@ -2460,8 +2461,8 @@ Verlängerung eines Heimatausweises (Art. 18)1
 163 sGS 911.1.
 164 Aufgehoben durch III. Nachtrag ZPV.
 165 sGS 453.1.
-166 Geändert durch VI. Nachtrag StPV.
-167 Geändert durch VI. Nachtrag StPV.
+166 Geändert durch V über die kantonale Einwohnerdatenplattform.
+167 Geändert durch V über die kantonale Einwohnerdatenplattform.
 168	Titel und Nr. 50.13 aufgehoben durch V zur Bundesgesetzgebung über die Ausweise für Schweizer
 Staatsangehörige.
 
@@ -2659,7 +2660,7 @@ Wasserbaugesetz vom 23. März 1969 181
 
 Vollzugsgesetz zur eidgenössischen
 Gewässerschutzgesetzgebung
-vom 11. April 1996 182; 183
+vom 11. April 1996 182, 183
 
 50.32.12.01	Einleitungs- und Versickerungsbewilligung
 (Art. 3bis und 3ter)  . . . . . . . . . . . . . . . . . . . .
@@ -3421,3 +3422,7 @@ b) der Gebührentarif für die Staats- und Gemeindeverwaltung vom 4. Juli 1995 2
 266 nGS 33 –79 (sGS 821.5).
 
 51
+
+821.5
+
+52
