@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.111"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/3113/de"
+version: "2013-11-01"
+source: "https://www.lexfind.ch/tolv/3115/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/971"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Einführungsgesetz zum Bundesgesetz über die
 Krankenversicherung (V EG KVG)
-Vom 20. März 1996 (Stand 1. Januar 2012)
+Vom 20. März 1996 (Stand 1. November 2013)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf Art. 64a des Bundesgesetzes über die Krankenversicherung (KVG) vom
@@ -77,6 +77,7 @@ eigenen Kanton aus medizinischen Gründen wieder möglich ist.
 Die Leistungspflicht Dritter bleibt vorbehalten.
 § 6
 Verfahren; Gesuch
+1
 Der Anspruch ist durch ein Gesuch der Patientin bzw. des Patienten oder in ihrer
 Vertretung durch das ausserkantonale Spital oder die einweisende Ärztin bzw. den
 einweisenden Arzt, unter Verwendung des amtlichen Formulars, bei der Abteilung
@@ -94,8 +95,6 @@ das ärztliche Zeugnis oder eine Kopie des Überweisungsberichts.
 Die Abteilung Gesundheitsdienste setzt für unvollständige Gesuche eine angemessene Nachfrist mit dem Hinweis, dass bei Versäumnis auf das Gesuch nicht eingetreten wird. *
 4
 Der oder die Anspruchsberechtigte trägt die Kosten für den Nachweis des Anspruchs.
-1
-
 § 7
 Fristen
 Das Gesuch ist vor der Hospitalisierung, in Notfällen sofort nach Spitaleintritt
@@ -109,12 +108,49 @@ eines Jahres seit Ende der ausserkantonalen Hospitalisierung die vollständigen 
 
 837.111
 § 8*
-1
 Die Abteilung Gesundheitsdienste entscheidet über das Vorliegen medizinischer
 Gründe. Der gutheissende Entscheid gilt als Kostengutsprache. Die Kostengutsprache kann befristet werden.
 2
 Über die definitive Höhe der Kostenübernahme entscheidet die Abteilung Gesundheitsdienste nach Eingang der vollständigen Abrechnungsunterlagen.
+1
 
+§ 8a * Rückgriffsrecht des Kantons
+Das Departement Gesundheit und Soziales macht im Rahmen der gemäss Art. 41
+und 49a KVG geleisteten Vergütungen das Rückgriffsrecht des Kantons gegenüber
+haftpflichtigen Dritten gemäss Art. 79a KVG geltend.
+1
+
+§ 8b * Übertragung der Geltendmachung und Bewirtschaftung der Regressforderungen
+1
+Das Departement Gesundheit und Soziales kann die Geltendmachung und Bewirtschaftung der gemäss Art. 79a KVG dem Kanton zustehenden Regressforderungen
+durch vom Regierungsrat zu genehmigende Leistungsvereinbarung an Dritte übertragen.
+2
+Personendaten sind nur soweit zu bearbeiten, als dies zur Erfüllung der übertragenen Aufgaben erforderlich ist. Die oder der mit der Ausübung dieser Funktion betraute Dritte ist zu verpflichten, den Schutz und die Sicherheit der anvertrauten Personendaten zu gewährleisten. Sie oder er ist zudem zur Vermeidung von Interessenkollisionen mit anderen Dritten zu verpflichten.
+3
+Die oder der beauftragte Dritte hat insbesondere folgende Aufgaben zu erfüllen:
+a)
+Ermittlung des haftpflichtrechtlichen Sachverhalts,
+b)
+Einholung von Auskünften und Akten bei Dritten, wenn dies zur Aufgabenerfüllung erforderlich ist,
+c)
+Bewirtschaftung von Regressforderungen im Hinblick auf deren Verjährung,
+d)
+Führung von Vergleichsverhandlungen und Abschluss von Vergleichsvereinbarungen mit den Schuldnerinnen und Schuldnern,
+e)
+Führung von haftpflichtrechtlichen Prozessen mit Zustimmung des Departements Gesundheit und Soziales,
+f)
+Inkasso, Mahnung und Vollstreckung der Regressforderungen,
+g)
+Abschreibung von nicht realisierbaren Regressforderungen,
+h)
+Übermittlung der Nettoregresseinnahmen an das Departement Gesundheit und
+Soziales,
+i)
+regelmässige Berichterstattung an das Departement Gesundheit und Soziales.
+
+3
+
+837.111
 4. Prämienverbilligung
 § 9
 Massgebende Prämie
@@ -145,19 +181,21 @@ nach Art. 1 Abs. 2 lit. d und e KVV in der Schweiz obligatorisch für Krankenpfl
 c)
 deren in- und ausländisches Gesamteinkommen und -vermögen die nach § 14
 Abs. 1 EG KVG festgesetzten Grenzbeträge nicht überschreiten.
+§ 10b * Bemessungsgrundlage
+Bei Grenzgängerinnen und Grenzgängern und ihren nicht erwerbstätigen Familienangehörigen mit Bezugsberechtigung gemäss § 10a dieser Verordnung ist für die
+Bemessung der Prämienverbilligung das quellensteuerpflichtige Einkommen massgebend. Dieses wird auf ein steuerbares Gesamteinkommen, wie es sich im ordentlichen Einschätzungsverfahren ergeben würde, sowie in die Kaufkraft des Wohnsitzstaates umgerechnet.
+
+1
 
 1)
 
+4
+
 SR 832.102
 
-3
-
 837.111
-§ 10b * Bemessungsgrundlage
-1
-Bei Grenzgängerinnen und Grenzgängern und ihren nicht erwerbstätigen Familienangehörigen mit Bezugsberechtigung gemäss § 10a dieser Verordnung ist für die
-Bemessung der Prämienverbilligung das quellensteuerpflichtige Einkommen massgebend. Dieses wird auf ein steuerbares Gesamteinkommen, wie es sich im ordentlichen Einschätzungsverfahren ergeben würde, sowie in die Kaufkraft des Wohnsitzstaates umgerechnet.
 2
+
 Bei Bezügerinnen und Bezügern einer Leistung der schweizerischen Arbeitslosenversicherung und ihren nicht erwerbstätigen Familienangehörigen ist für die Bemessung der Prämienverbilligung die Höhe der bezogenen Leistung massgebend. Bei
 zusätzlich quellensteuerpflichtigen Einkommen ist dieses im Sinne von Absatz 1
 hinzu zu rechnen.
@@ -165,42 +203,41 @@ hinzu zu rechnen.
 Bei bezugsberechtigten nicht erwerbstätigen Familienangehörigen von Personen
 mit einer Aufenthaltsbewilligung in der Schweiz sind die Steuerdaten oder das quellensteuerpflichtige Einkommen des oder der sich in der Schweiz aufhaltenden Familienangehörigen massgebend.
 § 10c * Höhe der Prämienverbilligung
+1
 Die Prämien werden gemäss den allgemeinen Bestimmungen zur Prämienverbilligung verbilligt.
-1
-
 § 10d * Geltendmachung des Anspruchs
-1
 Der Antrag auf Prämienverbilligung ist mit den erforderlichen Unterlagen der SVA
 Aargau einzureichen. Er ist nur für das Antragsjahr gültig.
+1
+
 § 10e * Durchführung
 1
 Die Durchführung der Prämienverbilligung für Personen in bescheidenen wirtschaftlichen Verhältnissen mit Wohnsitz in einem EU-Mitgliedstaat, in Island oder
 in Norwegen gemäss Art. 65a KVG obliegt der SVA Aargau.
 § 11
 Mindestbetrag
+1
 Der Mindestbetrag im Sinne von § 15 Abs. 1 EG KVG beträgt Fr. 120.– pro Jahr.
-
-1
-
 § 12 * Gemeinsam besteuerte Personen
-1
 Personen, die gemeinsam besteuert werden, haben einen Gesamtanspruch auf Prämienverbilligung, der im Verhältnis der effektiven Prämien aufgeteilt wird.
+
+1
+
 § 13
 Selbstständig besteuerte Personen in Ausbildung
 Der Anspruch auf Prämienverbilligung steht der selbstständig besteuerten Person
 in Ausbildung nur zu, wenn sie zur Hauptsache selber für ihren Unterhalt aufkommt.
-
-1
-
-4
-
-837.111
 2
-
 Kommt hingegen eine Drittperson zur Hauptsache für den Unterhalt der selbstständig besteuerten Person in Ausbildung auf, so kann sie sich deren Prämien anrechnen lassen und gegebenenfalls die Prämienverbilligung beanspruchen.
 3
 Für die Beurteilung, wer zur Hauptsache für den Unterhalt aufkommt, ist insbesondere die Gewährung respektive Geltendmachung des steuerrechtlichen Kinderabzuges sowie die Steuererklärung der gesuchstellenden Person massgebend.
+1
+
+5
+
+837.111
 4
+
 Im Gesuch ist unter Hinweis auf die Strafandrohung gemäss § 33 EG KVG eigenhändig zu bescheinigen, dass die gesuchstellende Person zur Hauptsache für ihren
 Unterhalt aufkommt.
 § 14
@@ -213,17 +250,15 @@ auf den provisorischen Steuerfaktoren beruhenden abweicht.
 Der Anspruch auf Nachvergütung ist innert 90 Tagen seit Rechtskraft der massgebenden Steuerveranlagung geltend zu machen.
 § 15
 Zuzügerinnen und Zuzüger
+1
 § 21 Abs. 3 EG KVG gilt für Personen, die nach dem 31. März und bis spätestens
 am 31. Dezember im Vorjahr der Auszahlung im Kanton Aargau Wohnsitz begründet haben.
 2
 Sie haben den Anspruch auf Prämienverbilligung bis spätestens 31. März des Auszahlungsjahres geltend zu machen. Nach Ablauf der Frist verfällt der Anspruch.
-1
-
 § 16
 Vergütung
-Sofern die Prämienverbilligung ausbezahlt wird, erfolgt dies in der Regel spätestens im 3. Quartal.
-
 1
+Sofern die Prämienverbilligung ausbezahlt wird, erfolgt dies in der Regel spätestens im 3. Quartal.
 
 4bis Nichtbezahlung von Prämien und Kostenbeteiligungen *
 § 16a * Zuständige kantonale Behörde
@@ -233,12 +268,12 @@ SVA Aargau bezeichnet.
 § 16b * Revisionsstelle
 Als vom Kanton zu bestimmende Revisionsstelle gemäss Art. 64a Abs. 3 KVG
 wird die Revisionsstelle des jeweiligen Versicherers nach Art. 86 KVV bezeichnet.
-
 1
 
-5
+6
 
 837.111
+
 5. Schluss- und Übergangsbestimmungen
 § 17
 Änderung bisherigen Rechts
@@ -250,13 +285,12 @@ Text im betreffenden Erlass eingefügt.
 Die Verordnung zum Bundesgesetz über die Bekämpfung übertragbarer Krankheiten des Menschen vom 2. Juni 1980 2) wird wie folgt geändert:
 Text im betreffenden Erlass eingefügt.
 § 17a * Besitzstand für Bezügerinnen und Bezüger von Ergänzungsleistungen
+1
 Personen, die wegen der Änderung vom 18. März 1994 von Art. 3 Abs. 4 Bst. d
 des Bundesgesetzes über Ergänzungsleistungen zur Alters-, Hinterlassenen- und
 Invalidenversicherung 3) ihren Anspruch auf Ergänzungsleistungen verloren haben,
 erhalten für das Jahr 1996 eine Prämienverbilligung von Amtes wegen im Umfang
 der bezogenen Ergänzungsleistung.
-1
-
 § 18
 Aufhebung bisherigen Rechts
 1
@@ -288,8 +322,6 @@ f)
 8)
 9)
 
-6
-
 AGS Bd. 11 S. 29; aufgehoben (AGS 2006 S. 216)
 SAR 320.111
 AS 1965 537; aufgehoben (AS 2007 6055); AS 1995 1364
@@ -300,13 +332,15 @@ AGS Bd. 10 S. 118
 AGS Bd. 12 S. 87
 AGS Bd. 14 S. 637; aufgehoben (AGS 2009 S. 419)
 
+7
+
 837.111
 § 19
 Publikation und Inkrafttreten
-1
 Diese Verordnung ist in der Gesetzessammlung zu publizieren.
 2
 Sie tritt am 1. Mai 1996 in Kraft.
+1
 
 Aarau, den 20. März 1996
 
@@ -316,7 +350,7 @@ WERTLI
 Staatsschreiber
 GUT
 
-7
+8
 
 837.111
 
@@ -342,8 +376,8 @@ Beschluss
 09.11.2011
 09.11.2011
 09.11.2011
-
-8
+26.06.2013
+26.06.2013
 
 Inkrafttreten
 01.08.1996
@@ -366,6 +400,8 @@ Inkrafttreten
 01.01.2012
 01.01.2012
 01.01.2012
+01.11.2013
+01.11.2013
 
 Element
 § 17a
@@ -388,6 +424,8 @@ Ingress
 Titel 4bis
 § 16a
 § 16b
+§ 8a
+§ 8b
 
 Änderung
 eingefügt
@@ -407,6 +445,8 @@ aufgehoben
 aufgehoben
 aufgehoben
 geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -432,6 +472,10 @@ AGS 2011/6-24
 AGS 2011/6-24
 AGS 2011/6-24
 AGS 2011/6-24
+AGS 2013/6-5
+AGS 2013/6-5
+
+9
 
 837.111
 
@@ -446,6 +490,8 @@ Titel 2.
 § 6 Abs. 3
 § 7 Abs. 2
 §8
+§ 8a
+§ 8b
 § 9 Abs. 2
 § 10a
 § 10b
@@ -458,6 +504,8 @@ Titel 4bis
 § 16b
 § 17a
 
+10
+
 Beschluss
 09.11.2011
 09.03.2011
@@ -468,6 +516,8 @@ Beschluss
 10.08.2005
 10.08.2005
 10.08.2005
+26.06.2013
+26.06.2013
 18.02.2003
 11.01.2006
 11.01.2006
@@ -490,6 +540,8 @@ Inkrafttreten
 01.09.2005
 01.09.2005
 01.09.2005
+01.11.2013
+01.11.2013
 30.03.2003
 01.01.2006
 01.01.2006
@@ -512,6 +564,8 @@ geändert
 geändert
 geändert
 totalrevidiert
+eingefügt
+eingefügt
 geändert
 eingefügt
 eingefügt
@@ -534,6 +588,8 @@ AGS 2005 S. 445
 AGS 2005 S. 445
 AGS 2005 S. 445
 AGS 2005 S. 445
+AGS 2013/6-5
+AGS 2013/6-5
 AGS 2003 S. 65
 AGS 2006 S. 13
 AGS 2006 S. 13
@@ -545,5 +601,3 @@ AGS 2011/6-24
 AGS 2011/6-24
 AGS 2011/6-24
 AGS 1996 S. 140
-
-9
