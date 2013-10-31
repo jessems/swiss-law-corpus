@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.01.3"
 title: "RÈGLEMENT d'administration de l'ordre judiciaire"
 lang: "fr"
-version: "2013-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/5a5d6690-69cc-45d7-8bf2-57de9220300f/html"
+version: "2013-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/api/actes/92b60d5a-57ca-4441-8aeb-a91a6ce69391/html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21790"
 format: "portal-html"
 ---
@@ -530,7 +530,7 @@ arrête
 
 <sup>1</sup> Les magistrats ci-après sont nommés sans annonce publique :
 
-- a. les juges assesseurs et les experts du Tribunal des baux, sur proposition des associations suivantes : l'Association suisse des locataires Vaud (ASLOCA), l'Union syndicale vaudoise (USV), la Chambre vaudoise immobilière (CVI), l'Union suisse des propriétaires immobiliers, section Vaud (USPI-Vaud) et l'Association suisse de l'économie immobilière (SVIT Romandie) ;
+- a. les juges assesseurs et les experts du Tribunal des baux, sur proposition des associations suivantes : l'Association suisse des locataires Vaud (ASLOCA), la Chambre vaudoise immobilière (CVI), l'Union suisse des professionnels de l'immobilier Vaud (USPI-Vaud) et l'Association suisse de l'économie immobilière (SVIT Romandie) ;
 - b. les assesseurs des tribunaux d'expropriation, sur proposition de l'une des associations professionnelles suivantes : L'Association des notaires vaudois, la Société vaudoise des ingénieurs géomètres et du génie rural, la Société vaudoise des ingénieurs et architectes ;
 - c. les juges assesseurs des tribunaux de prud'hommes, sur proposition des associations suivantes : la Fédération patronale vaudoise (FPV), la Chambre vaudoise du commerce et de l'industrie (CVCI), l'Union syndicale vaudoise (USV), la Société suisse des employés de commerce (SSEC) ;
 - d. le président du Tribunal de prud'hommes de l'Administration cantonale, après avis aux présidents des tribunaux d'arrondissement ;
