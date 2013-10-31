@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20131001/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20131001-it-pdf-a.pdf"
+version: "2013-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20131101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20131101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ concernente l’importazione di prodotti agricoli
 916.01
 
 (Ordinanza sulle importazioni agricole, OIAgr)
-del 26 ottobre 2011 (Stato 1° ottobre 2013)
+del 26 ottobre 2011 (Stato 1° novembre 2013)
 
 Il Consiglio federale svizzero,
 visti gli articoli 20 capoversi 1–3, 21 capoversi 2 e 4, 24 capoverso 1, 177 e 185
@@ -8373,24 +8373,24 @@ lordi
 0.70
 3.70
 0.00
-11.00
-12.00 *
+9.00 *
+12.00
 28.35
 51.50
-2.55
-1.65
+2.05 *
+1.35 *
 45.90
 43.00
-12.00 *
-12.00 *
+12.00
+12.00
 0.00
 3.35
-12.00 *
-12.00 *
-12.00 *
-12.00 *
-12.00 *
-12.00 *
+12.00
+12.00
+12.00
+12.00
+12.00
+12.00
 
 4.70
 2.00
@@ -8415,27 +8415,27 @@ lordi
 0.00
 3.70
 11.90
-1.10
-11.00
-12.00 *
+0.90 *
+9.00 *
+12.00
 0.95
 51.00
 42.00
-12.00 *
+12.00
 0.85
-12.00 *
+12.00
 0.00
 3.35
-12.00 *
+12.00
 7.00
 3.00
 0.00
 3.00
-11.00
-11.00
+9.00 *
+9.00 *
 
 0.00
-12.00 *
+12.00
 1.25
 0.30
 2.00
@@ -8458,23 +8458,23 @@ lordi
 0.00
 3.35
 40.00
-1.10
+0.90 *
+10.00 *
+4.50 *
 12.00
-5.50
-12.00 *
 0.95
 0.00
-3.00 *
-1.20 *
+3.00
+1.20
 0.95
-12.00 *
+12.00
 0.00
 0.20
 0.10
 0.00
 0.10
-0.35
-0.35
+0.25 *
+0.25 *
 
 0508.0091
 0708.9010
@@ -8610,7 +8610,7 @@ lordi
 [1]
 
 3.70
-12.00 *
+12.00
 3.00
 0.35
 0.20
@@ -8631,17 +8631,17 @@ lordi
 0.00
 0.00
 3.70
-12.00 *
+12.00
 28.35
 55.00
-1.20
-0.35
-11.00
+1.00 *
+0.25 *
+9.00 *
 0.00
 0.00
 45.90
 0.95
-12.00 *
+12.00
 0.00
 0.95
 0.95
@@ -8651,8 +8651,8 @@ lordi
 0.95
 57.00
 
-Nuovo testo giusta il n. I dell’O dell’UFAG del 17 set. 2013, in vigore dal 1° ott. 2013
-(RU 2013 3189).
+Nuovo testo giusta il n. I dell’O dell’UFAG del 22 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3521).
 
 916.01
 
@@ -8722,10 +8722,24 @@ lordi
 (CHF)
 [1]
 
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
+Aliquota di Voce di
+dazio per tariffa
+100 kg
+lordi
+(CHF)
+[1]
+
 28.35
 0.95
-16.00
-17.00
+14.00 *
+15.00 *
 4.85
 4.85
 10.35
@@ -8775,6 +8789,114 @@ lordi
 0.10
 50.05
 10.70
+
+12.00
+12.00
+11.00 *
+13.00 *
+14.00 *
+17.00
+9.70 *
+16.00 *
+16.00 *
+12.70 *
+17.00 *
+12.70 *
+13.00 *
+17.00 *
+2.70
+10.70
+0.00
+0.00
+10.35
+6.35
+6.35
+10.35
+24.35
+0.00
+43.75
+0.10
+0.10
+77.15
+0.10
+0.10
+45.75
+0.10
+0.10
+45.75
+0.10
+0.10
+49.55
+0.10
+0.10
+53.20
+0.10
+0.10
+57.15
+0.10
+0.10
+21.50
+0.10
+0.10
+64.65
+0.10
+0.10
+42.90
+0.10
+
+9.00 *
+9.00 *
+14.00
+1.70
+38.00
+38.00
+4.85
+37.00
+10.35
+37.00
+10.35
+10.35
+10.35
+10.35
+10.35
+5.70
+1.70
+3.70
+0.00
+0.00
+3.70
+4.70
+18.65
+5.70
+0.10
+61.80
+6.70
+0.10
+50.05
+0.00
+0.10
+60.00
+0.00
+0.10
+60.00
+0.00
+0.10
+65.60
+1.70
+0.10
+28.65
+8.70
+0.10
+71.40
+0.00
+0.10
+35.75
+10.70
+0.10
+57.15
+4.70
+0.10
+71.85
 
 1008.6041
 1008.9035
@@ -8829,128 +8951,6 @@ lordi
 1207.9117
 1207.9924
 1207.9983
-
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-Aliquota di Voce di
-dazio per tariffa
-100 kg
-lordi
-(CHF)
-[1]
-
-12.00 *
-12.00 *
-13.00
-15.00
-16.00
-17.00 *
-7.70
-18.00
-18.00
-10.70
-19.00
-10.70
-15.00
-19.00
-2.70
-10.70
-0.00
-0.00
-10.35
-6.35
-6.35
-10.35
-24.35
-0.00
-43.75
-0.10
-0.10
-77.15
-0.10
-0.10
-45.75
-0.10
-0.10
-45.75
-0.10
-0.10
-49.55
-0.10
-0.10
-53.20
-0.10
-0.10
-57.15
-0.10
-0.10
-21.50
-0.10
-0.10
-64.65
-0.10
-0.10
-42.90
-0.10
-
-11.00 *
-11.00
-14.00 *
-1.70
-38.00
-38.00
-4.85
-37.00
-10.35
-37.00
-10.35
-10.35
-10.35
-10.35
-10.35
-5.70
-1.70
-3.70
-0.00
-0.00
-3.70
-4.70
-18.65
-5.70
-0.10
-61.80
-6.70
-0.10
-50.05
-0.00
-0.10
-60.00
-0.00
-0.10
-60.00
-0.00
-0.10
-65.60
-1.70
-0.10
-28.65
-8.70
-0.10
-71.40
-0.00
-0.10
-35.75
-10.70
-0.10
-57.15
-4.70
-0.10
-71.85
 
 1008.6049
 1008.9037
@@ -9067,20 +9067,20 @@ lordi
 (CHF)
 [1]
 
-1.10 *
-0.35
+0.90 *
+0.25 *
+12.00 *
 14.00 *
-16.00
-16.00
-18.00
+14.00 *
+16.00 *
 0.00
-16.00
-18.00
-16.00
-22.00
+14.00 *
+16.00 *
+14.00 *
+20.00 *
 9.70
 0.70
-21.00
+19.00 *
 0.00
 0.00
 0.00
@@ -9199,14 +9199,14 @@ lordi
 1.70
 0.00
 0.00
-4.00
+1.00 *
 5.00
 0.00
 0.00
 0.00
 0.00
-6.80 *
-6.80 *
+5.85 *
+5.85 *
 0.00
 
 1207.9987
@@ -9358,12 +9358,12 @@ lordi
 8.70
 0.00
 0.00
-1.00 *
+1.00
 0.00
 0.00
 0.00
-6.00 *
-161.15 *
+2.00 *
+161.05 *
 11.70
 0.00
 
@@ -9413,7 +9413,7 @@ lordi
 13.70
 5.70
 0.00
-2.00 *
+2.00
 0.00
 0.00
 0.00
@@ -9441,7 +9441,7 @@ lordi
 0.00
 2.70
 0.00
-6.80 *
+5.85 *
 17.70
 
 [1] Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio
@@ -9530,7 +9530,8 @@ Volume del contingente doganale (capi)
 
 Aggiornato dai n. I delle O dell’UFAG del 23 mag. 2012 (RU 2012 3437), del 12 apr.
 2013 (RU 2013 1099), del 10 giu. 2013 (RU 2013 1735), del 15 lug. 2013 (RU 2013
-2341) e del 17 set. 2013, in vigore dal 1° ott. 2013 (RU 2013 3193).
+2341) e del 17 set. 2013 (RU 2013 3193) e del 14 ott. 2013, in vigore dal 1° nov. 2013
+(RU 2013 3491).
 con effetto dal 1° lug. 2012
 
 63
@@ -9877,6 +9878,8 @@ Aumento temporaneo del contingente doganale
 per il 2013
 Aumento temporaneo del contingente doganale
 per il 2013
+Aumento temporaneo del contingente doganale
+per il 2013
 Prodotti a base di patate
 
 14.1
@@ -9884,6 +9887,7 @@ Prodotti a base di patate
 14.1.2
 14.1.3
 14.1.4
+14.1.5
 14.2
 
 Volume del contingente doganale
@@ -9896,6 +9900,7 @@ Volume del contingente doganale
 3 000
 9 500
 25 000
+1 500
 4 000
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni
@@ -9924,6 +9929,12 @@ zone franche secondo il regolamento del 22 dicembre 1933 concernente le importaz
 computate sul contingente da ripartire.
 [2] È possibile superare la quantità prevista dal contingente doganale
 
+67
+
+916.01
+
+Produzione agricola
+
 9. Disciplinamento del mercato: ortaggi o legumi congelati
 Contingente
 doganale n.
@@ -9938,12 +9949,6 @@ Volume del contingente doganale
 (tonnellate)
 
 4500
-
-67
-
-916.01
-
-Produzione agricola
 
 10. Disciplinamento del mercato: frutta fresca
 Contingente
@@ -9987,10 +9992,6 @@ doganale n.
 
 Prodotto
 
-Volume del contingente doganale
-(tonnellate)
-[1]
-
 [1]
 
 [1]
@@ -10018,6 +10019,16 @@ contingente doganale autonomo
 
 [1] In grassetto le indicazioni che divergono dalla tariffa generale
 
+68
+
+Volume del contingente doganale
+(tonnellate)
+[1]
+
+916.01
+
+Ordinanza sulle importazioni agricole
+
 12. Disciplinamenti del mercato: grano duro, cereali panificabili e
 cereali grezzi
 Contingente
@@ -10025,31 +10036,16 @@ doganale n.
 
 Prodotto
 
+Volume del contingente doganale
+(tonnellate)
+[1]
+
 26
 
 Grano duro, per l’alimentazione umana
 
-68
-
-Volume del contingente doganale
-(tonnellate)
-[1]
-
 110 000
 [2]
-
-916.01
-
-Ordinanza sulle importazioni agricole
-
-Contingente
-doganale n.
-
-Prodotto
-
-Volume del contingente doganale
-(tonnellate)
-[1]
 
 27
 
