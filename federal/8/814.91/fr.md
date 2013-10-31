@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Loi fédérale du 21 mars 2003 sur l'application du génie génétique au domaine non humain (Loi sur le génie génétique, LGG)"
 short: "LGG"
 lang: "fr"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20100801/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20100801-fr-pdf-a.pdf"
+version: "2013-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20131101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20131101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ au domaine non humain
 814.91
 
 (Loi sur le génie génétique, LGG)
-du 21 mars 2003 (Etat le 1er août 2010)
+du 21 mars 2003 (Etat le 1er novembre 2013)
 
 L’Assemblée fédérale de la Confédération suisse,
 vu les art. 74, al. 1, 118, al. 2, let. a, et 120, al. 2, de la Constitution1,
@@ -91,7 +91,7 @@ Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
 
 814.91
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 f.
 
@@ -239,7 +239,7 @@ ne portent pas atteinte, gravement ou à long terme, à des fonctions importante
 
 814.91
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 e.
 
@@ -386,7 +386,7 @@ RS 172.021
 
 814.91
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Art. 13
 
@@ -514,7 +514,7 @@ secret de fabrication et le secret d’affaires sont protégés.
 
 814.91
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Art. 19
 
@@ -653,7 +653,7 @@ Elle présente périodiquement un rapport au Conseil fédéral sur ses activité
 814.91
 Art. 24
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Obligation d’informer; confidentialité
 
@@ -791,7 +791,7 @@ Nouvelle expression selon le ch. I de la LF du 19 mars 2010, en vigueur depuis l
 
 814.91
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 l’organisme soit défectueux. Il répond également des défauts que l’état des connaissances scientifiques et de la technique n’a pas permis de détecter au moment de la
 mise en circulation de l’organisme concerné.
@@ -939,7 +939,7 @@ c.
 sans autorisation, dissémine à titre expérimental des organismes génétiquement modifiés dans l’environnement ou met de tels organismes en circulation (art. 11, al. 1, et 12, al. 1);
 
 A partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés
-selon la clé de conversion de l'art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
+selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur
 de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
 Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
 1er août 2010 (RO 2010 3233; FF 2009 4887).
@@ -948,7 +948,7 @@ Nouvelle teneur selon le ch. I de la LF du 19 mars 2010, en vigueur depuis le
 
 814.91
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 d.
 
@@ -985,7 +985,7 @@ j.
 contrevient à des prescriptions spécifiques concernant l’utilisation
 d’organismes génétiquement modifiés (art. 19).
 
-2 ... 17
+2 … 17
 3 Si l’auteur de l’infraction agit par négligence, la peine est une peine pécuniaire de
 
 180 jours-amende au plus. 18
@@ -1024,10 +1024,10 @@ Art. 37a19
 
 814.91
 
-Délai de transition pour la mise en circulation
-d’organismes génétiquement modifiés
+Délai de transition pour la mise en circulation d’organismes
+génétiquement modifiés
 
-Aucune autorisation ne peut être délivrée pour la période allant jusqu’au 27 novembre 2013 pour la mise en circulation, à des fins agricoles, horticoles ou forestières,
+Aucune autorisation ne peut être délivrée pour la période allant jusqu’au 31 décembre 2017 pour la mise en circulation, à des fins agricoles, horticoles ou forestières,
 de plantes et de parties de plantes génétiquement modifiées, de semences et d’autre
 matériel végétal de multiplication génétiquement modifiés ou d’animaux génétiquement modifiés. D’ici à cette date, le Conseil fédéral édicte les dispositions
 d’exécution nécessaires.
@@ -1044,12 +1044,14 @@ Annexe ch. 3, art. 7a, 7c et 29, ch. 1, let. abis et aquater: 2 mai 200622
 les autres art.: ultérieurement
 
 19
+
 20
 21
 22
 
-Introduit par le ch. I de la LF du 19 mars 2010, en vigueur depuis le 28 nov. 2010
-(RO 2010 3233; FF 2009 4887).
+Introduit par le ch. I de la LF du 19 mars 2010 (RO 2010 3233; FF 2009 4887). Nouvelle
+teneur selon le ch. 7 de l’annexe à la LF du 22 mars 2013, en vigueur depuis le
+1er nov. 2013 (RO 2013 3463; FF 2012 1857).
 ACF du 19 nov. 2003
 RO 2005 2601 2293
 RO 2006 1425
@@ -1058,17 +1060,17 @@ RO 2006 1425
 
 814.91
 
-Protection de l'équilibre écologique
+Protection de l’équilibre écologique
 
 Annexe
 (art. 36)
 
 Modification du droit en vigueur
 Les lois mentionnées ci-après sont modifiées comme suit:
-...23
+…23
 
 23
 
 16
 
-Les modifications peuvent être consultées au RO 2003 4803.
+Les mod. peuvent être consultées au RO 2003 4803.
