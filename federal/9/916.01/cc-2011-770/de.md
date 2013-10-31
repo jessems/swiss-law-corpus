@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20131001/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20131001-de-pdf-a.pdf"
+version: "2013-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20131101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2011-770-20131101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 über die Einfuhr von landwirtschaftlichen Erzeugnissen
 (Agrareinfuhrverordnung, AEV)
-vom 26. Oktober 2011 (Stand am 1. Oktober 2013)
+vom 26. Oktober 2011 (Stand am 1. November 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf die Artikel 20 Absätze 1–3, 21 Absätze 2 und 4, 24 Absatz 1, 177
@@ -8184,24 +8184,24 @@ brutto
 0.70
 3.70
 0.00
-11.00
-12.00 *
+9.00 *
+12.00
 28.35
 51.50
-2.55
-1.65
+2.05 *
+1.35 *
 45.90
 43.00
-12.00 *
-12.00 *
+12.00
+12.00
 0.00
 3.35
-12.00 *
-12.00 *
-12.00 *
-12.00 *
-12.00 *
-12.00 *
+12.00
+12.00
+12.00
+12.00
+12.00
+12.00
 28.35
 
 4.70
@@ -8227,28 +8227,28 @@ brutto
 0.00
 3.70
 11.90
-1.10
-11.00
-12.00 *
+0.90 *
+9.00 *
+12.00
 0.95
 51.00
 42.00
-12.00 *
+12.00
 0.85
-12.00 *
+12.00
 0.00
 3.35
-12.00 *
+12.00
 7.00
 3.00
 0.00
 3.00
-11.00
-11.00
-12.00 *
+9.00 *
+9.00 *
+12.00
 
 0.00
-12.00 *
+12.00
 1.25
 0.30
 2.00
@@ -8271,27 +8271,27 @@ brutto
 0.00
 3.35
 40.00
-1.10
+0.90 *
+10.00 *
+4.50 *
 12.00
-5.50
-12.00 *
 0.95
 0.00
-3.00 *
-1.20 *
+3.00
+1.20
 0.95
-12.00 *
+12.00
 0.00
 0.20
 0.10
 0.00
 0.10
-0.35
-0.35
-11.00 *
+0.25 *
+0.25 *
+9.00 *
 
 3.70
-12.00 *
+12.00
 3.00
 0.35
 0.20
@@ -8312,17 +8312,17 @@ brutto
 0.00
 0.00
 3.70
-12.00 *
+12.00
 28.35
 55.00
-1.20
-0.35
-11.00
+1.00 *
+0.25 *
+9.00 *
 0.00
 0.00
 45.90
 0.95
-12.00 *
+12.00
 0.00
 0.95
 0.95
@@ -8331,10 +8331,10 @@ brutto
 0.95
 0.95
 57.00
-1.10 *
+0.90 *
 
-Fassung gemäss Ziff. I der V des BLW vom 17. Sept. 2013, in Kraft seit 1. Okt. 2013
-(AS 2013 3189).
+Fassung gemäss Ziff. I der V des BLW vom 22. Okt. 2013, in Kraft seit 1. Nov. 2013
+(AS 2013 3521).
 
 916.01
 
@@ -8585,8 +8585,8 @@ brutto
 1209.9911
 
 0.95
-16.00
-17.00
+14.00 *
+15.00 *
 4.85
 4.85
 10.35
@@ -8639,19 +8639,19 @@ brutto
 0.10
 2.70
 
-12.00 *
-13.00
-15.00
-16.00
+12.00
+11.00 *
+13.00 *
+14.00 *
+17.00
+9.70 *
+16.00 *
+16.00 *
+12.70 *
 17.00 *
-7.70
-18.00
-18.00
-10.70
-19.00
-10.70
-15.00
-19.00
+12.70 *
+13.00 *
+17.00 *
 2.70
 10.70
 0.00
@@ -8694,8 +8694,8 @@ brutto
 0.10
 6.70
 
-11.00
-14.00 *
+9.00 *
+14.00
 1.70
 38.00
 38.00
@@ -8749,19 +8749,19 @@ brutto
 0.00
 0.65
 
-0.35
+0.25 *
+12.00 *
 14.00 *
-16.00
-16.00
-18.00
+14.00 *
+16.00 *
 0.00
-16.00
-18.00
-16.00
-22.00
+14.00 *
+16.00 *
+14.00 *
+20.00 *
 9.70
 0.70
-21.00
+19.00 *
 0.00
 0.00
 0.00
@@ -8997,14 +8997,14 @@ brutto
 1.70
 0.00
 0.00
-4.00
+1.00 *
 5.00
 0.00
 0.00
 0.00
 0.00
-6.80 *
-6.80 *
+5.85 *
+5.85 *
 0.00
 
 14.70
@@ -9066,18 +9066,18 @@ brutto
 8.70
 0.00
 0.00
-1.00 *
+1.00
 0.00
 0.00
 0.00
-6.00 *
-161.15 *
+2.00 *
+161.05 *
 11.70
 0.00
 
 5.70
 0.00
-2.00 *
+2.00
 0.00
 0.00
 0.00
@@ -9105,7 +9105,7 @@ brutto
 0.00
 2.70
 0.00
-6.80 *
+5.85 *
 17.70
 
 Die Zollansätze können vom Generaltarif abweichen. Neu festgelegte Zollansätze sind
@@ -9191,7 +9191,8 @@ Umfang des Zollkontingents (Stück)
 
 Bereinigt gemäss Ziff. I der V des BLW vom 23. Mai 2012 (AS 2012 3437), vom
 12. April 2013 (AS 2013 1099), vom 10. Juni 2013 (AS 2013 1735), vom 15. Juli 2013
-(AS 2013 2341) und vom 17. Sept. 2013, in Kraft seit 1. Okt. 2013 (AS 2013 3193).
+(AS 2013 2341), vom 17. Sept. 2013 (AS 2013 3193) und vom 14. Okt. 2013, in Kraft
+seit 1. Nov. 2013 (AS 2013 3491).
 gültig ab 1. Juli 2012
 
 61
@@ -9521,6 +9522,8 @@ Vorübergehende Erhöhung des Zollkontingents
 für 2013
 Vorübergehende Erhöhung des Zollkontingents
 für 2013
+Vorübergehende Erhöhung des Zollkontingents
+für 2013
 Kartoffelprodukte
 
 14.1
@@ -9528,6 +9531,7 @@ Kartoffelprodukte
 14.1.2
 14.1.3
 14.1.4
+14.1.5
 14.2
 
 [1]
@@ -9541,6 +9545,7 @@ Umfang des Zollkontingents (Tonnen)
 3 000
 9 500
 25 000
+1 500
 4 000
 
 [1] Vom Generaltarif abweichende Angaben sind fett gedruckt. Einfuhren aus
