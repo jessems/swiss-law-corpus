@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.320"
 title: "Verordnung über die amtliche Vermessung"
 lang: "de"
-version: "2012-09-01"
-source: "https://www.lexfind.ch/tolv/16030/de"
+version: "2013-11-01"
+source: "https://www.lexfind.ch/tolv/16032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3736"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Amtliche Vermessung: Verordnung
 214.320
 
 Verordnung über die amtliche Vermessung (VOAV)
-Vom 7. August 2012 (Stand 1. September 2012)
+Vom 7. August 2012 (Stand 1. November 2013)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf das Bundesgesetz über Geoinformation (GeoIG) vom
 5. Oktober 2007 1), die Verordnung über Geoinformation (GeoIV)
@@ -25,7 +25,7 @@ April 1911 6) und die Verordnung zum Einführungsgesetz zum
 Schweizerischen Zivilgesetzbuch vom 9. Dezember 1911 7), das Geoinformationsgesetz (KGeoIG) vom 16. November 2011 8), die Verordnung über die Inanspruchnahme der Allmend (Allmendverordnung)
 vom 4. August 2009 9), das Bau- und Planungsgesetz (BPG) vom 17.
 November 1999 10), die Bau- und Planungsverordnung (BPV) vom 19.
-Dezember 2000 11) und Art. 660a und 660b des Schweizerische Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 12),
+Dezember 2000 11) und Art. 660a und 660b des Schweizerische Zivilgesetzbuches (ZGB) vom 10. Dezember 1907 12), 13)
 beschliesst:
 
 A. Allgemeine Bestimmungen
@@ -40,7 +40,7 @@ Die amtliche Vermessung wird nach den Vorschriften des Bundes
 
 SR 510.62.
 SR 510.620.
-SR 562.625.
+SR 510.625.
 4)
 SR 211.432.2.
 5)
@@ -59,6 +59,9 @@ SG 730.100.
 SG 730.110.
 12)
 SR 210.
+13)
+Ingress in der Fassung von Ziff. II des RRB vom 13. 8. 2013 (wirksam seit 1.
+11. 2013).
 1)
 2)
 3)
@@ -165,8 +168,7 @@ Informationsebene Waldgrenzen in Bauzonen, Informationsebene Zonen- und Bebauung
 d)
 Informationsebene Strassenparzellen,
 e)
-die Informationsebene kantonale administrative Einteilungen
-wie die statistischen Einteilungen: politische Wahlkreise,
+die Informationsebene kantonale administrative Einteilungen wie die statistischen Einteilungen: politische Wahlkreise,
 Wohnviertel, Wohnbezirke, Wohnblocks, Verkehrskreise,
 Kirchkreise, Poststellenkreise etc.,
 f)
@@ -246,16 +248,14 @@ Lage der Grenzzeichen (Art. 12 VAV und § 20 KGeoIG)
 
 Zu vermarken sind:
 a)
-die Grenzen der im Grundbuch eingetragenen Liegenschaften
-und der flächenmässig ausgeschiedenen, selbständigen und
-dauernden Rechte;
+die Grenzen der im Grundbuch eingetragenen Liegenschaften und der flächenmässig ausgeschiedenen, selbständigen
+und dauernden Rechte;
 b)
 die Grenzen der öffentlichen Strassen, Plätze und Wege (Allmendgrenzen);
 c)
 die Kantons- und Gemeindegrenzen;
 d)
-die Dienstbarkeitsgrenzen, sofern die Vermarkung vereinbart
-ist oder von den Beteiligten verlangt wird.
+die Dienstbarkeitsgrenzen, sofern die Vermarkung vereinbart ist oder von den Beteiligten verlangt wird.
 
 § 16.
 
@@ -295,8 +295,7 @@ a)
 wenn es durch Hindernisse, deren sofortige Beseitigung nicht
 zumutbar ist, verunmöglicht ist,
 b)
-solange die Grenzzeichen durch laufende oder bevorstehende
-Baumassnahmen gefährdet sind,
+solange die Grenzzeichen durch laufende oder bevorstehende Baumassnahmen gefährdet sind,
 c)
 wenn Grenzänderungen vorgesehen sind.
 1
@@ -355,13 +354,9 @@ Bei der Vergabe von Aufträgen ist das Gesetz über öffentliche Beschaffungen (
 1
 
 VII. Flächenmasse
-§ 23.
+§ 23. 14)
 
 Flächenmass bei der Erneuerung (Art. 5 TVAV)
-
-Bei der Erneuerung ist das aus den Punktkoordinaten errechnete
-und auf den 1/2 m² gerundete Flächenmass in das Grundbuch einzutragen
-1
 
 VIII. Öffentliche Auflage
 § 24.
@@ -382,7 +377,12 @@ Während der Auflagedauer können die Betroffenen schriftlich und
 begründet Einsprache beim Grundbuch- und Vermessungsamt einreichen.
 1
 
+14)
+
 6
+
+§ 23 aufgehoben durch Ziff. II des RRB vom 13. 8. 2013 (wirksam seit 1. 11.
+2013).
 
 Amtliche Vermessung: Verordnung
 
@@ -466,7 +466,8 @@ Gewässerschutzzonen, Bauten und Einrichtungen in der Allmend, Hausnummern und s
 b)
 die Bahnunternehmungen über Bauten in Bahnarealen,
 c)
-die für das Forstwesen zuständige Behörde über Waldgrenzen, Abgrenzungen der Nutzungszonen, Waldwege sowie Rodungen und Aufforstungen,
+die für das Forstwesen zuständige Behörde über Waldgrenzen, Abgrenzungen der Nutzungszonen, Waldwege sowie
+Rodungen und Aufforstungen,
 d)
 das zuständige Departement über Rebgebiete,
 e)
@@ -477,7 +478,8 @@ g)
 die Nomenklaturkommission und die Gemeindebehörden
 über Strassennamen und andere Benennungen,
 h)
-die als Beteiligte dem Leitungskataster angeschlossenen Gemeinden, Behörden und Betriebe sowie Private, welche Leitungen im öffentlichen Raum bauen oder betreiben, über Leitungen mit ihren ober- und unterirdischen baulichen Anlagen.
+die als Beteiligte dem Leitungskataster angeschlossenen Gemeinden, Behörden und Betriebe sowie Private, welche Leitungen im öffentlichen Raum bauen oder betreiben, über
+Leitungen mit ihren ober- und unterirdischen baulichen Anlagen.
 3
 
 § 29.
@@ -486,8 +488,8 @@ Fristen für die Nachführung (Art. 23 und 24 VAV)
 
 Für die laufende Nachführung gelten grundsätzlich folgende Fristen:
 a)
-Informationsebenen «Liegenschaften» und «Servitute»: innert
-Wochenfrist seit der Eintragungsmeldung durch das Grundbuch,
+Informationsebenen «Liegenschaften» und «Servitute»: innert Wochenfrist seit der Eintragungsmeldung durch das
+Grundbuch,
 b)
 bewilligungspflichtige bauliche Veränderungen sowie weitere
 bauliche Veränderungen, die eine Nachführung des Datenbestandes der amtlichen Vermessung erfordern: innert eines
@@ -498,8 +500,9 @@ d)
 alle übrigen Datenebenen: innert Monatsfrist seit der Meldung durch die zuständigen Behörden.
 e)
 Projektierte Mutationen der Informationsebene «Liegenschaften» und «Servitute»: Grundbuchanmeldung innert drei
-Jahren nach Ablieferung der Mutationsakten. Unterbleibt die
-fristgerechte Anmeldung beim Grundbuch, erfolgt die Löschung der projektierten Mutation von Amtes wegen.
+Jahren nach Ablieferung der Mutationsakten. Unterbleibt
+die fristgerechte Anmeldung beim Grundbuch, erfolgt die
+Löschung der projektierten Mutation von Amtes wegen.
 2
 Die periodische Nachführung erfolgt mindestens alle 12 Jahre.
 1
@@ -510,9 +513,6 @@ Nachführung und Grundbuch (Art. 25 VAV)
 
 Das Grundbuch- und Vermessungsamt legt Inhalt und Darstellung
 der Grenzmutations- und Dienstbarkeitsakten fest.
-2
-Es stellt die Übereinstimmung zwischen der amtlichen Vermessung,
-den kantonalen Ergänzungen und dem Grundbuch sicher.
 1
 
 8
@@ -520,6 +520,10 @@ den kantonalen Ergänzungen und dem Grundbuch sicher.
 Amtliche Vermessung: Verordnung
 
 214.320
+
+Es stellt die Übereinstimmung zwischen der amtlichen Vermessung,
+den kantonalen Ergänzungen und dem Grundbuch sicher.
+2
 
 E. Unterhalt (Art. 31 Abs. 1 VAV)
 § 31.
@@ -551,7 +555,8 @@ Es regelt das Verfahren, wenn durch Erneuerung von Hoheitsgrenzen Änderungen an
 
 Grenzzeichen (§ 52 VO EG ZGB)
 
-Die Grundeigentümerinnen und Grundeigentümer tragen die Kosten des Unterhalts für die Grenzzeichen ihrer Grundstücke.
+Die Grundeigentümerinnen und Grundeigentümer tragen die
+Kosten des Unterhalts für die Grenzzeichen ihrer Grundstücke.
 1
 
 § 34.
@@ -585,10 +590,10 @@ Archivierung (Art. 88 TVAV)
 
 Das Grundbuch- und Vermessungsamt übernimmt die Aufbewahrung und Archivierung
 a)
-sämtlicher technischer Dokumente, die nicht der Nachführung
-unterliegen,
+sämtlicher technischer Dokumente, die nicht der Nachführung unterliegen,
 b)
-der abgelösten Bestandteile der amtlichen Vermessung in Absprache mit dem Staatsarchiv.
+der abgelösten Bestandteile der amtlichen Vermessung in
+Absprache mit dem Staatsarchiv.
 1
 
 F. Kantonale Nomenklaturkommission
