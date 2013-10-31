@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "554.51"
 title: "Hundeverordnung"
 lang: "de"
-version: "2010-01-01"
-source: "https://zh.odat.ch/cc/554.51-067.html"
+version: "2013-11-01"
+source: "https://zh.odat.ch/cc/554.51-083.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22888"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -241,14 +241,15 @@ Die jährliche Abgabe nach § 23 Abs. 1 HuG ist bis spätestens Ende März zu en
 
 ###### § 21 c. Befreiung
 
-Die Halterinnen und Halter von Hunden nach § 25 HuG reichen der Gemeinde die für die Befreiung von der Abgabe erforderlichen Unterlagen ein. Im Einzelnen sind dies
+Die Halterinnen und Halter von Hunden nach § 25 HuG reichen der Gemeinde die für die Befreiung von der Abgabe erforderlichen Unterlagen ein. Im Einzelnen sind dies[^4]
 
 - a. für Dienst- und Militärhunde: Bescheinigung der vorgesetzten Amtsstelle,
-- b. für Schweiss-, Sanitäts-, Lawinen- und Katastrophenhunde: Leistungsheft der Schweizerischen Kynologischen Gesellschaft sowie Nachweis der Einsatzverpflichtung,
-- c. für Begleit-, Hilfs- und Therapiehunde: Nachweis der Ausbildungsstätte und Bestätigung der Institution, der Therapeutin oder des Therapeuten oder der motorisch Behinderten, aus der Art und Umfang des Einsatzes hervorgehen,
-- d. für Blindenführhunde: Nachweis der anerkannten Blindenführhundeschule,
-- e. für Hunde nach § 25 lit. f und g HuG: Nachweis der bereits geleisteten Abgabe,
-- f. für Hunde nach § 25 lit. h HuG: Bestätigung über den Aufenthalt.
+- b. für Sanitäts-, Lawinen- und Katastrophenhunde: Leistungsheft der Schweizerischen Kynologischen Gesellschaft sowie Nachweis der Einsatzverpflichtung,
+- c. für Schweisshunde: von der Fischerei- und Jagdverwaltung der Baudirektion ausgestellter Prüfungsnachweis sowie Nachweis der Einsatzverpflichtung,
+- d. für Begleit-, Hilfs- und Therapiehunde: Nachweis der Ausbildungsstätte und Bestätigung der Institution, der Therapeutin oder des Therapeuten oder der motorisch Behinderten, aus der Art und Umfang des Einsatzes hervorgehen,
+- e. für Blindenführhunde: Nachweis der anerkannten Blindenführhundeschule,
+- f. für Hunde nach § 25 lit. f und g HuG: Nachweis der bereits geleisteten Abgabe,
+- g. für Hunde nach § 25 lit. h HuG: Bestätigung über den Aufenthalt.
 
 # F. Einsichtsrecht
 
@@ -260,7 +261,7 @@ Halterinnen oder Halter, deren Hunde einer Wesensbeurteilung nach §§ 17 und 30
 
 ###### § 23 Busse
 
-Wer vorsätzlich
+<sup>1</sup> Wer vorsätzlich
 
 - a. das Verbot nach § 8 Abs. 1 oder nach § 9 Abs. 3 HuG missachtet, wird mit Busse bis Fr. 5000 bestraft,
 - b. gegen die Leinenpflicht nach § 8 Abs. 3 oder § 11 Abs. 2 lit. b–d HuG verstösst, wird mit Busse bis Fr. 3000 bestraft,
@@ -272,6 +273,10 @@ Wer vorsätzlich
 - h. die Haftpflichtversicherung nach § 6 Abs. 1 HuG nicht abschliesst, wird mit Busse bis Fr. 1000 bestraft,
 - i. die Abgabe nach § 23 Abs. 1 HuG nicht leistet, wird mit Busse bis Fr. 1000 bestraft,
 - j. die Meldepflicht nach § 28 dieser Verordnung missachtet, wird mit Busse bis Fr. 1000 bestraft.
+
+<sup>2</sup> Wer fahrlässig handelt, wird mit Busse bis zur Hälfte der für die vorsätzliche Tatbegehung vorgesehenen maximalen Bussenhöhen bestraft.[^5]
+
+<sup>3</sup> Versuch und Gehilfenschaft sind strafbar.[^5]
 
 # H. Übergangsbestimmungen
 
@@ -339,7 +344,7 @@ Liste der kleinwüchsigen Hunderassen (§ 4)
 | Typ | Rasse | Typ | Rasse |
 |---|---|---|---|
 | Terrier | Yorkshire Terrier West Highland White Terrier Welsh Terrier | Stöber- und Wasser-hunde | English Cocker Spaniel American Cocker Spaniel Kooikerhondje |
-| Cairn Terrier Australian Terrier Bedlington Terrier Border Terrier Foxterrier, Glatthaar Foxterrier, Drahthaar | Nordische Hunde | Schwedischer Vallhund; Västgötaspets Norwegischer Buhund Norwegischer Lundehund Islandhund Norrbottenspets |  |
+|  | Cairn Terrier Australian Terrier Bedlington Terrier Border Terrier Foxterrier, Glatthaar Foxterrier, Drahthaar | Nordische Hunde | Schwedischer Vallhund; Västgötaspets Norwegischer Buhund Norwegischer Lundehund Islandhund Norrbottenspets |
 |  | Dandie Dinmont Terrier English Toy Terrier Lakeland Terrier Manchester Terrier Norwich Terrier Scottish Terrier Sealyham Terrier Skye Terrier Australian Silky Terrier Cesky Terrier Deutscher Jagdterrier Parson Russell Terrier | Lauf- und Schweisshunde | Berner Niederlaufhund Jura Niederlaufhund Luzerner Niederlaufhund Schwyzer Niederlaufhund Schwedische Dachsbracke Alpenländische Dachsbracke Westfälische Dachsbracke Basset artésien normand Basset bleu de Gascogne Basset fauve de Bretagne Basset griffon vendéen petit Beagle |
 |  | Brasilianischer Terrier Jack Russell Terrier Japanischer Terrier Norfolk Terrier Irish Glen of Imaal Terrier Westfalenterrier | Schäfer-hunde | Sheltie Welsh Corgi Cardigan Welsh Corgi Pembroke Puli Schipperke Mudi |
 | Patterdale Terrier Biewer Yorkshire Terrier Rat Terrier Ratonero Bodeguero Andaluz Ratier | Urtyp-Hunde | Mexikanischer Nackthund, klein Peruanischer Nackthund, klein Basenji Podengo Português Pequeno – pelo cerdoso (Rauhhaar) |  |
@@ -354,3 +359,5 @@ Liste der kleinwüchsigen Hunderassen (§ 4)
 [^1]: OS 64, 675; Begründung siehe ABl 2009, 2339.
 [^2]: LS 554.5.
 [^3]: SR 455.1.
+[^4]: Fassung gemäss RRB vom 10. Juli 2013 (OS 68, 337; ABl 2013-07-19). In Kraft seit 1. November 2013.
+[^5]: Eingefügt durch RRB vom 10. Juli 2013 (OS 68, 337; ABl 2013-07-19). In Kraft seit 1. November 2013.
