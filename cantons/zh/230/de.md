@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "230"
 title: "Einführungsgesetz zum Schweizerischen Zivilgesetzbuch"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/123086/de"
+version: "2013-11-01"
+source: "https://www.lexfind.ch/tolv/123091/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22160"
 format: "pdf"
 ---
@@ -39,7 +39,7 @@ die Zivilstandskreise fest.
 2 Umfasst ein Kreis das Gebiet mehrerer Gemeinden, so regeln die
 Gemeinden in einem Vertrag, wer die Rechte und Pflichten wahrnimmt, die nach Gesetz der Gemeinde oder einem Gemeindeorgan
 zukommen. Die Verordnung regelt das Nähere.
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 1
 
@@ -116,7 +116,7 @@ das Verzeichnis der Beibehaltungs- und Unterstellungserklärungen
 (Art. 9e und 10b Schlusstitel ZGB20).
 2 Es verwahrt das geschlossene Güterrechtsregister.
 3 Aufsichtsbehörde ist die zuständige Direktion des Regierungsrates28.
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 3
 
@@ -192,7 +192,7 @@ Recht der Persönlichkeit nach Massgabe der besonderen Gesetze und,
 soweit diese nichts bestimmen, sobald der Wille, als Körperschaft zu
 bestehen, aus den Statuten ersichtlich ist.
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 5
 
@@ -259,7 +259,7 @@ PartG22).59
 § 72.53
 §§ 73–75.74
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 7
 
@@ -326,7 +326,7 @@ Gemeinde abzugeben.
 Abis.38
 § 124 a.38
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 9
 
@@ -393,7 +393,7 @@ der Einsprachen einzelner Erben anordnen.
 § 134 a.65 Die Bestellung von Sachverständigen für die Feststellung des Anrechnungswertes von Grundstücken nach Art. 618 ZGB20
 erfolgt durch das Einzelgericht gemäss § 137 lit. k GOG2.
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 11
 
@@ -467,7 +467,7 @@ I. Recht zu bauen und zu graben
 § 168. Wird jemand dadurch, dass ein Grundeigentümer sein
 Eigentumsrecht überschreitet (Art. 679 und 684 ZGB20), geschädigt
 oder mit Schaden bedroht, so kann er zunächst den Schutz der Polizeibehörde anrufen.
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 13
 
@@ -539,7 +539,7 @@ V. Einfriedigung
 Grundeigentümers nicht näher, als die Hälfte ihrer Höhe beträgt,
 jedenfalls aber nicht näher als 60 cm von der Grenze gehalten werden.
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 15
 
@@ -605,7 +605,7 @@ nicht verpflichtet, im Interesse des Fusswegberechtigten, welcher hohe
 Lasten tragen will, die Bäume längs des Fussweges höher als zwei
 Meter aufzustücken.
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 17
 
@@ -674,7 +674,7 @@ und Erschliessungsanlagen, für Beiträge an die Kosten der Erstellung von Priva
 der Pflicht zur Erstellung von Fahrzeugabstellplätzen (§ 246 Planungs- und Baugesetz10) und für Ersatzabgaben für Grundwasseranreicherungsanlagen (§ 71 Wasserwirtschaftsgesetz12),
 a.
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 19
 
@@ -752,7 +752,7 @@ werden.
 2 Der Verpfänder ist berechtigt, das Pfand jederzeit durch Zahlung
 des Darlehens und der Zinsen einzulösen.
 
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 21
 
@@ -817,7 +817,7 @@ Beurkundung herstellen (Art. 948 ZGB20).
 2 Das Obergericht erlässt die näheren Vorschriften über die Art der
 Ausstellung, Prüfung und Unterzeichnung der Pfandtitel6. Es kann für
 die Kontrolle weitere Bestimmungen aufstellen.
-1. 1. 13 - 79
+1. 1. 14 - 83
 
 23
 
@@ -843,13 +843,22 @@ Bemühungen des Mäklers zustande gekommen ist.
 2 Eine Sicherheitsleistung darf 50% des mutmasslichen Mäklerlohnes nicht übersteigen und ist bei Zustandekommen eines Mietvertrages an den Mäklerlohn anzurechnen. Kommt innert sechs Monaten
 nach Abschluss des Mäklervertrages kein Mietvertrag zustande, ist die
 Sicherheitsleistung dem Mietinteressenten zurückzuerstatten.
-§ 229 b.54
+§ 229 b.54, 75 1 Beträgt der Leerwohnungsbestand im Kanton höchstens 1,5%, sind Vermieterinnen und Vermieter von Wohnräumen verpflichtet, beim Abschluss eines Mietvertrages das in Art. 270 Abs. 2
+OR23 vorgesehene Formular zu verwenden.
 
 24
 
 EG ZGB
 
 230
+
+2 Das kantonale statistische Amt ermittelt jeweils per 1. Juni den
+Leerwohnungsbestand im Kanton. Liegt der Leerwohnungsbestand
+gegenüber dem Vorjahr neu unter dem Wert von 1,5%, ordnet der
+Regierungsrat die Pflicht zur Verwendung des Formulars an. Liegt er
+neu über dem Wert von 1,5%, hebt der Regierungsrat diese Pflicht
+wieder auf. Eine entsprechende Änderung der Formularpflicht gilt ab
+1. November des betreffenden Jahres.
 
 C. Ehe- und Partnerschaftsvermittlung66
 § 229 c.51 Die vom Regierungsrat bezeichnete Direktion erteilt
@@ -870,21 +879,24 @@ die Bücher der Börsenagenten und Sensale für die Personen, deren
 Geschäfte sie vermitteln,
 die Geschäftsbücher der Gewerbetreibenden und Handwerker für
 ihre Kunden und Angestellten, Arbeiter und Gesellen.
-§ 233. Gefahr und Kosten der Vorlegung trägt der Gesuchsteller.
+
+1. 1. 14 - 83
+
+25
+
+230
+§ 233.
+
+EG ZGB
+
+Gefahr und Kosten der Vorlegung trägt der Gesuchsteller.
+
 § 234. Der Editionspflichtige haftet für allen Schaden, wenn er
 die Vorlegung ohne zureichenden Grund verweigert oder auf arglistige
 Weise verunmöglicht.
 § 235. Vorbehalten bleiben die besonderen Bestimmungen über
 die Öffentlichkeit der im Schweizerischen Zivilgesetzbuch20 vorgesehenen Register und über die Vorlegung der Geschäftsbücher von
 Kaufleuten.
-1. 1. 13 - 79
-
-25
-
-230
-
-EG ZGB
-
 §§ 235bis–235quater.
 § 235 a.46
 
@@ -905,28 +917,29 @@ Tatsachen und für die Beobachtung der vorgeschriebenen Formen verantwortlich.
 Notar die Identität und gegebenenfalls die Vertretungsbefugnis der
 mitwirkenden Personen, ihre Urteilsfähigkeit und soweit erforderlich
 ihre Handlungsfähigkeit.
-2 Fehlt es an den Voraussetzungen oder erscheinen diese als zweifelhaft, lehnt der Notar die Beurkundung ab. Auf Verlangen der
-Parteien kann er sie gleichwohl vornehmen, hat aber in der Urkunde
-einen entsprechenden Vorbehalt anzubringen.
-3 Der Notar vergewissert sich, dass der Inhalt der von den Parteien
-vorgelegten oder für sie von ihm aufgesetzten Urkunde dem wirklichen Parteiwillen entspricht, und er sorgt dafür, dass die Urkunde
-diesen klar und vollständig zum Ausdruck bringt.
-§ 240. 1 Der Notar verliest den Parteien die Urkunde oder lässt
-sie von diesen unter seiner Aufsicht durchlesen. Die Parteien haben
-ausdrücklich zu erklären, dass die Urkunde ihrem Willen entspreche,
-und diese zu unterzeichnen.
+
 26
 
 EG ZGB
 
 230
 
+2 Fehlt es an den Voraussetzungen oder erscheinen diese als zweifelhaft, lehnt der Notar die Beurkundung ab. Auf Verlangen der
+Parteien kann er sie gleichwohl vornehmen, hat aber in der Urkunde
+einen entsprechenden Vorbehalt anzubringen.
+3 Der Notar vergewissert sich, dass der Inhalt der von den Parteien
+vorgelegten oder für sie von ihm aufgesetzten Urkunde dem wirklichen Parteiwillen entspricht, und er sorgt dafür, dass die Urkunde
+diesen klar und vollständig zum Ausdruck bringt.
+
+§ 240. 1 Der Notar verliest den Parteien die Urkunde oder lässt
+sie von diesen unter seiner Aufsicht durchlesen. Die Parteien haben
+ausdrücklich zu erklären, dass die Urkunde ihrem Willen entspreche,
+und diese zu unterzeichnen.
 2 Sodann vollzieht der Notar die Beurkundung, indem er auf der
 Urkunde erklärt, diese enthalte den ihm mitgeteilten Parteiwillen, sei
 von den Parteien zur Kenntnis genommen, von ihnen genehmigt und
 unterzeichnet worden. Er siegelt und unterzeichnet die Urkunde unter
 Angabe von Ort und Zeit der Beurkundung.
-
 § 241. Beurkundungshandlungen gemäss § 240 haben im Beisein
 aller beteiligten Personen in der Regel im Amtslokal des Notars zu
 geschehen und sind ohne wesentliche Unterbrechung zu Ende zu führen.
@@ -944,6 +957,14 @@ die Abtretung oder Belastung von Grundeigentum abgeschlossen wird.
 die nicht unterzeichnen können, sowie über die Form der Beurkundung und die Aufbewahrung der Urkunden. Es kann für bestimmte
 Beurkundungsgeschäfte abweichende Vorschriften aufstellen.
 
+1. 1. 14 - 83
+
+27
+
+230
+
+EG ZGB
+
 B. Beglaubigungen
 § 246. 1 Jeder Gemeindeammann34 und jeder Notar des Kantons
 ist zur Vornahme von Beglaubigungen ermächtigt.
@@ -952,15 +973,6 @@ andern Stellen übertragen ist, bleibt vorbehalten.
 3 Auf Verlangen beglaubigt die vom Regierungsrat bezeichnete
 Stelle die Unterschriften der in Abs. 1 und 2 aufgeführten Personen
 und bezeugt deren Befugnis, Beglaubigungen vorzunehmen.49
-
-1. 1. 13 - 79
-
-27
-
-230
-
-EG ZGB
-
 § 247. 1 Die Beglaubigung einer Unterschrift oder eines Handzeichens erfolgt nur, wenn die Unterschrift oder das Handzeichen in
 Gegenwart des Beamten vollzogen oder vom Aussteller persönlich
 anerkannt worden ist.
@@ -978,6 +990,13 @@ ist erforderlich,
 der Beglaubigung ausdrücklich zu erwähnen,
 2. dass die Abschrift oder Kopie mit dem Original verglichen wurde.
 2 Finden sich im Original Streichungen, Einschaltungen und dergleichen, so werden diese Umstände in der Abschrift vermerkt.
+
+28
+
+EG ZGB
+
+230
+
 § 249. 1 Bei Auszügen aus Urkunden wird in gleicher Weise verfahren, und es wird in der Abschrift nicht nur vermerkt, dass sie nur
 einen Auszug enthält, sondern es werden auch die Auslassungen hervorgehoben. Ausserdem kann im Zeugnis bescheinigt werden, dass nach
 Ansicht des Beamten nichts zur Sache Gehöriges weggelassen worden
@@ -986,12 +1005,6 @@ sei.
 § 250. Die Sicherung des Datums einer Privaturkunde erfolgt
 durch eine vom Beamten auf die Urkunde zu setzende Bescheinigung,
 wann und durch wen die Urkunde vorgelegt wurde.
-
-28
-
-EG ZGB
-
-230
 
 Dritter Titel: Übergangs- und Schlussbestimmungen
 I. Eheliches Güterrecht
@@ -1010,6 +1023,14 @@ IV. Vormundschaftsrecht
 § 257. Vormundschaften über Personen, deren Aufenthalt unbekannt ist, werden als Beistandschaften fortgeführt.
 § 258.
 
+1. 1. 14 - 83
+
+29
+
+230
+
+EG ZGB
+
 V. Grundpfandrecht
 § 259. 1 Dem Inhaberschuldbrief des neuen Rechts werden gleichgestellt: die Schuldbriefe sowie diejenigen Kaufschuldbriefe, welche die
 Bemerkung enthalten, dass bei dem dem Titel zu Grunde liegenden
@@ -1018,16 +1039,7 @@ Rechtsgeschäft die Nachwährschaft wegbedungen worden ist.
 § 260. 1 Gülten, die unter dem früheren Rechte errichtet worden
 sind, können, auch wo ursprünglich an eine ewige Gült gedacht war,
 nach den für Schuldbriefe geltenden Aufkündigungsfristen und Terminen abgelöst werden.
-1. 1. 13 - 79
-
-29
-
-230
-
-EG ZGB
-
 2 Bei den vor dem Jahre 1601 errichteten Gülten ist in Berücksichtigung der damaligen Veränderung des Münzfusses und des Herkommens ein Zuschlag von 20% des Ablösungskapitals hinzuzurechnen.
-
 § 261. 1 Stehen von mehreren verpfändeten Grundstücken einzelne im Eigentum eines Dritten und gerät der Schuldner in Konkurs
 oder wird er auf Pfandverwertung betrieben oder unterliegen die ihm
 gehörenden Grundstücke aus andern Gründen einer Zwangsversteigerung, so haften die Grundstücke des Dritten (Geschreiten) nur für
@@ -1044,6 +1056,12 @@ oder teilweise zur Befriedigung des Gläubigers verwendet worden, so
 hat der Geschreite das Rückgriffsrecht gegen den eigentlichen Schuldner, nicht aber gegen die Mitgeschreiten.
 §§ 263–265.
 
+30
+
+EG ZGB
+
+230
+
 VI. Einführung des Grundbuches
 § 266. 1 Das Grundbuch wird aufgrund einer amtlichen Vermessung eingeführt. Ausnahmsweise kann das Obergericht da, wo ein Vermessungswerk noch nicht besteht, die Anlegung des Grundbuches gestützt auf Liegenschaftsverzeichnisse bewilligen (Art. 40 Schlusstitel
 ZGB20).
@@ -1051,13 +1069,6 @@ ZGB20).
 Gemeindeteile (§ 217) wird durch das Obergericht bestimmt32; es entscheidet über den Umfang der Bereinigung der bestehenden dinglichen Rechte (Art. 43 Schlusstitel ZGB20) und trifft die erforderlichen
 Anordnungen.
 3 . . .71
-
-30
-
-EG ZGB
-
-230
-
 § 267. Zur Bereinigung der Pfandbelastungen kann vor der Anlegung des Grundbuches die Ablösung aller ältern Pfandrechte, unter
 Beobachtung der gesetzlichen Aufkündigungsfristen und Termine,
 angeordnet werden, auch wenn nach dem Inhalt der Pfandtitel die
@@ -1077,6 +1088,15 @@ entweder abzulösen oder auf das ganze Grundstück auszudehnen.
 § 270. Ist die Anlegung des Grundbuches für einen Grundbuchkreis vollendet, so wird dies nach Anweisung des Obergerichtes öffentlich bekannt gemacht. Damit ist die Anzeige zu verbinden, dass alle
 nicht eingetragenen dinglichen Rechte erlöschen, sofern sie nicht binnen zwei Jahren zur Eintragung gelangen (Art. 44 Abs. 2 Schlusstitel
 ZGB20).
+
+1. 1. 14 - 83
+
+31
+
+230
+
+EG ZGB
+
 § 271.65 1 Streitigkeiten, die sich bei der Anlegung des Grundbuches über die Eintragung dinglicher Rechte ergeben, werden vom
 Grundbuchverwalter, wenn ein von ihm anzustellender Sühnversuch
 erfolglos bleibt, ungeachtet des Streitwerts an das Einzelgericht gewiesen.
@@ -1085,15 +1105,6 @@ erfolglos bleibt, ungeachtet des Streitwerts an das Einzelgericht gewiesen.
 § 273. Die nähern Vorschriften über die Einführung des Grundbuches, insbesondere auch über die Eintragung der Flurwege, werden,
 soweit deren Erlass Sache des Kantons ist, durch eine Verordnung des
 Obergerichts6 festgestellt.
-
-1. 1. 13 - 79
-
-31
-
-230
-
-EG ZGB
-
 § 274. 1 Bis zu dem Zeitpunkt, in welchem das Grundbuch angelegt ist (§ 270), kommt in Bezug auf Entstehung, Übertragung, Umänderung und Untergang der dinglichen Rechte der Eintragung in das
 bisherige Grundprotokoll die Grundbuchwirkung des neuen Rechtes
 zu, mit Ausnahme der Grundbuchwirkung zugunsten des gutgläubigen
@@ -1114,7 +1125,16 @@ denn, dass sich aus dem Zivilgesetzbuch20 oder dem Einführungsgesetz
 der Fortbestand desselben ergibt.
 2 Das kantonale öffentliche Recht bleibt bestehen, soweit sich nicht
 aus dem Zivilgesetzbuch20 oder dem Einführungsgesetz Abänderungen ergeben.
-3 Insbesondere sind aufgehoben:
+
+32
+
+EG ZGB
+
+230
+
+3
+
+Insbesondere sind aufgehoben:
 a. das Privatrechtliche Gesetzbuch vom 4. September 1887,
 b. vom Gesetz betreffend die Einführung des Bundesgesetzes über
 Schuldbetreibung und Konkurs vom 5. Juli 1891 §§ 19–36, 38, 40–
@@ -1126,13 +1146,6 @@ vom 23. Juni 1831,
 e. die Verordnung betreffend die Rekurs- und Appellationsfristen im
 Verwaltungsfach vom 29. Juni 1844,
 f. die Verordnung betreffend die Sicherstellung von Verlassenschaften vom 8. April 1903.
-
-32
-
-EG ZGB
-
-230
-
 § 277.
 § 278. Dieses Gesetz tritt gleichzeitig mit dem Schweizerischen
 Zivilgesetzbuch20 (1. Januar 1912) in Kraft, soweit sich nicht aus seinem Inhalt die frühere Anwendung ergibt.
@@ -1153,8 +1166,19 @@ OS 29, 145 und GS II, 214. Vom Bundesrat genehmigt am 19. Mai 1911.
 LS 211.1.
 3 LS 232.3.
 4 LS 242.
-5 LS 242.2.
-6 LS 252.
+2
+
+1. 1. 14 - 83
+
+33
+
+230
+5
+
+EG ZGB
+
+LS 242.2.
+LS 252.
 7 LS 252.1.
 8 LS 351.
 9 LS 631.1.
@@ -1168,19 +1192,8 @@ LS 211.1.
 17 LS 910.1.
 18 LS 921.1.
 19 LS 954.2.
-2
-
-1. 1. 13 - 79
-
-33
-
-230
-20
-
-EG ZGB
-
-SR 210.
-SR 211.112.2.
+20 SR 210.
+21 SR 211.112.2.
 22 SR 211.231.
 23 SR 220.
 24 SR 221.214.1.
@@ -1205,7 +1218,17 @@ Kraft seit 1. Januar 1983 (OS 48, 618).
 1. Januar 1988.
 40 Fassung gemäss Notariatsgesetz vom 9. Juni 1985 (OS 49, 423). In Kraft seit
 1. Januar 1989 (OS 50, 530).
-41 Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
+6
+
+34
+
+EG ZGB
+
+230
+
+41
+
+Eingefügt durch Staatsbeitragsgesetz vom 1. April 1990 (OS 51, 77). In Kraft
 seit 1. Januar 1991 (OS 51, 350).
 42 Fassung gemäss Wasserwirtschaftsgesetz vom 2. Juni 1991 (OS 51, 707). In
 Kraft seit 1. Januar 1993 (OS 52, 255).
@@ -1221,17 +1244,7 @@ Kraft seit 1. Januar 1993 (OS 52, 255).
 (OS 55, 160).
 49 Fassung gemäss G vom 27. September 1998 (OS 54, 752). In Kraft seit 1. Juli
 1999 (OS 55, 62).
-21
-
-34
-
-EG ZGB
-
-230
-
-50
-
-Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit
+50 Aufgehoben durch G vom 27. September 1998 (OS 54, 752). In Kraft seit
 1. Juli 1999 (OS 55, 62).
 51 Eingefügt durch G betreffend Anpassung des Prozessrechts im Personen- und
 Familienrecht vom 27. März 2000 (OS 56, 187; ABl 1999, 1216). Vom Bund
@@ -1256,7 +1269,17 @@ des Strafgesetzbuches und an das neue Jugendstrafgesetz vom 19. Juni 2006
 Kraft seit 1. Januar 2008.
 60 Fassung gemäss G über die Anpassung des kantonalen Rechts an das Partnerschaftsgesetz des Bundes vom 9. Juli 2007 (OS 62, 429; ABl 2006, 1703). In
 Kraft seit 1. Januar 2008.
-61 Eingefügt durch G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In
+
+1. 1. 14 - 83
+
+35
+
+230
+61
+
+EG ZGB
+
+Eingefügt durch G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In
 Kraft seit 1. Januar 2008.
 62 Fassung gemäss G vom 24. September 2007 (OS 62, 595; ABl 2007, 409). In
 Kraft seit 1. Januar 2008.
@@ -1271,17 +1294,7 @@ In Kraft seit 1. Januar 2011.
 seit 1. Januar 2012.
 67 Fassung gemäss G vom 30. Mai 2011 (OS 66, 643; ABl 2010, 1791). In Kraft
 seit 1. Januar 2012.
-
-1. 1. 13 - 79
-
-35
-
-230
-68
-
-EG ZGB
-
-Eingefügt durch G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011
+68 Eingefügt durch G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011
 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
 69 Fassung gemäss G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011
 (OS 66, 645; ABl 2011, 696). In Kraft seit 1. Januar 2012.
@@ -1295,5 +1308,7 @@ Eingefügt durch G über die BVG- und Stiftungsaufsicht vom 11. Juli 2011
 vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar 2013.
 74 Aufgehoben durch Einführungsgesetz zum Kindes- und Erwachsenenschutzrecht vom 25. Juni 2012 (OS 67, 443; ABl 2011, 2567). In Kraft seit 1. Januar
 2013.
+75 Eingefügt durch G vom 25. November 2012 (OS 68, 311; ABl 2010, 2402). In
+Kraft seit 1. November 2013.
 
 36
