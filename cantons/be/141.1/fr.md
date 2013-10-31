@@ -3,209 +3,195 @@ jurisdiction: "BE"
 number: "141.1"
 title: "Gesetz über die politischen Rechte"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/129195/fr"
+version: "2013-11-01"
+source: "https://www.lexfind.ch/tolv/129203/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22992"
 format: "pdf"
 ---
 
 141.1
-5 mai 1980
+5 juin 2012
 
 Loi
 sur les droits politiques (LDP)
 Le Grand Conseil du canton de Berne,
-vu les articles 43 et 74 de la Constitution fédérale [RS 101], vu les dispositions de la loi fédérale du 17
-décembre 1976 sur les droits politiques [RS 161.1], vu les articles 2 à 9, 19, 33, 46 et 57 de la Constitution
-cantonale [Abrogée par la Constitution du canton de Berne du 6. 6. 1993; RSB 101.1] ,
+en application des articles 55 à 63, 73 et 85 de la Constitution cantonale [RSB 101.1] et vu les articles 6, 7,
+alinéas 1, 2 et 4, 8, alinéa 1, 12, alinéa 3, 21, alinéa 1, 29, alinéa 4, 38, alinéa 5, 49, alinéa 3, 62, alinéa 1,
+67, 83, 84, alinéa 1 et 91, alinéa 2 de la loi fédérale du 17 décembre 1976 sur les droits politiques [RS
+161.1] et les articles 5b et 7 de la loi fédérale du 19 décembre 1975 sur les droits politiques des Suisses de
+l'étranger [RS 161.5],
 sur proposition du Conseil-exécutif,
-décrète:
-I. Champ d'application
-Article premier
-1 La présente loi est applicable aux votations et élections populaires cantonales, ainsi qu'à l'exercice du
+arrête:
+1. Dispositions générales
+Art. 1
+Objet
+1 La présente loi règle le droit de vote en matière cantonale ainsi que l'organisation des votations et des
 
-droit de référendum et d'initiative en matière cantonale.
-2 Elle s'applique à l'organisation des votations fédérales et des élections au Conseil national, ainsi qu'à
+élections.
+2 Le droit de vote comprend le droit
 
-l'exercice du droit de référendum et d'initiative en matière fédérale, pour autant qu'il n'existe pas de
-prescriptions fédérales obligatoires.
-3 Les prescriptions de la loi sur les communes [RSB 170.11] s'appliquent à l'exercice des droits politiques
-
-en matière communale. [Teneur du 14. 3. 1995]
-II. Droit de vote et d'élection
-1. Définition et conditions
-Art. 2
-Définition
-1 Au sens de la présente loi, le droit de vote est le droit de participer aux votations et élections ainsi que
-
-de signer des demandes de référendum et des initiatives.
-2 L'exercice du droit de vote ne peut pas faire l'objet d'une contrainte.
-
-Art. 3 [Teneur du 18. 1. 1994]
-Droit de vote en matière fédérale
-Le droit de vote en matière fédérale est régi par les dispositions y relatives du droit fédéral.
-Art. 4 [Teneur du 18. 1. 1994]
-Droit de vote en matière cantonale
-Le droit de vote en matière cantonale est régi par la Constitution cantonale [RSB 101.1].
-Art. 5 [Teneur du 1. 2. 2012]
-Exclusion du droit de vote [Teneur du 18. 1. 1994]
-Les personnes qui, en raison d'une incapacité durable de discernement, sont protégées par une curatelle
-de portée générale ou par un mandat pour cause d'inaptitude sont privées du droit de vote.
-Art. 6
-Lieu de l'exercice (domicile politique)
-1 Le droit de vote ne peut être exercé qu'au domicile politique.
-2 Le domicile politique est la commune où l'électeur habite et s'est annoncé à l'autorité locale.
-3 Celui qui dépose dans une commune d'autres papiers (attestation d'origine, papier provisoire, etc.) que
-
-son acte d'origine n'y acquiert le domicile politique qu'à condition de prouver par écrit qu'il n'est pas inscrit
-au registre des électeurs du lieu où l'acte d'origine a été déposé.
-
-4 Sont réservées les dispositions sur les droits politiques des Suisses de l'étranger.
-
-Art. 7 [Teneur du 18. 1. 1994]
-Suisses de l'étranger
-Ont le droit de vote en matière cantonale les Suisses et les Suissesses de l'étranger qui ont 18 ans
-révolus et dont la commune de vote, au sens de l'article 5 de la loi fédérale du 19 décembre 1975 sur les
-droits politiques des Suisses de l'étranger [RS 161.5], se situe dans le canton de Berne. Les motifs
-d'exclusion du droit de vote prévus par l'article 5 sont réservés.
-2. Exercice du droit de vote
-Art. 8
-Principes
-1 Le droit de vote s'exerce par la participation à un scrutin selon le mode des urnes, organisé par les
-
-autorités selon les prescriptions de la présente loi.
-2 L’électeur vote soit en se rendant en personne aux urnes au lieu de son domicile politique, soit par
-
-correspondance. Il peut également voter par voie électronique dès que les conditions sont réunies (art.
-11a). [Teneur du 31. 3. 2009]
-3 Pour l'exercice du droit de vote lors de votations, de l’élection du Conseil-exécutif et des membres
-
-bernois du Conseil des Etats selon le mode majoritaire et d’élections selon le mode proportionnel [Teneur
-du 17. 11. 2008], seuls les bulletins de vote et les bulletins électoraux officiels doivent être utilisés. Les
-bulletins de saisie par ordinateur sont assimilés aux bulletins de vote et bulletins électoraux officiels.
-[Teneur du 5. 11. 1990]
-4 L'emploi de bulletins non officiels peut être autorisé par décret du Grand Conseil lors d'élections
-
-d’autorités d’arrondissement selon le mode majoritaire [Teneur du 17. 11. 2008] .
-5 Les bulletins de vote et les bulletins électoraux doivent être remplis à la main. Les bulletins non officiels
-
-lors d'élections selon le mode majoritaire et les bulletins électoraux avec impression lors d'élections selon
-le mode proportionnel ne peuvent être modifiés qu'à la main.
-6 L'électeur doit remettre sa carte de légitimation au bureau électoral, à l'intérieur du local de vote, puis il
-
-doit faire timbrer son ou ses bulletins au verso avant de les glisser personnellement dans l'urne prévue,
-sous la surveillance du bureau électoral. Pour chaque objet, il ne peut faire timbrer qu'un bulletin de vote
-et pour chaque élection qu'un bulletin électoral.
-7 Lors de l'exercice du droit de vote, le secret du vote doit être sauvegardé.
-
-Art. 9
-Ouverture des locaux de vote
-1 Les votations et élections populaires ont lieu aux dates fixées par la loi ou par les autorités.
-2 Le jour du scrutin (dimanche), les locaux de vote seront ouverts pendant une heure au moins et seront
-
-fermés à 12 heures au plus tard. [Teneur du 18. 1. 1994]
-3 Les deux derniers jours précédant le scrutin, les communes ouvriront en outre tous les locaux de vote
-
-ou certains d'entre eux pendant une heure au moins par jour ou donneront la possibilité aux électeurs de
-remettre leur bulletin sous enveloppe fermée dans un service communal pendant les heures de bureau.
-Sur décision du conseil communal, le vote anticipé est également possible le troisième jour précédant le
-scrutin.
-Art. 10 [Teneur du 5. 11. 1990]
-Vote par correspondance
-1. Conditions usuelles [Teneur du 18. 1. 1994]
-1 Celui qui vote par correspondance peut le faire de n'importe quel endroit de Suisse ou de l'étranger
-
-[Teneur du 18. 1. 1994] ou auprès de l'administration communale de son domicile.
-2 Le vote par correspondance est autorisé dès réception du matériel de vote.
-3 Pour le vote par correspondance, les communes mettent à disposition des électeurs une enveloppe-
-
-réponse prévue spécialement à cet effet.
-4 Le Conseil-exécutif peut désigner les arrondissements administratifs ou les communes dans lesquels
-
-les documents seront réclamés par écrit à la commune. [Teneur du 30. 11. 2008]
-
-5 Le Conseil-exécutif peut restreindre le vote par correspondance lorsque la liberté et le secret de vote
-
-sont sérieusement mis en péril.
-Art. 11 [Teneur du 5. 11. 1990]
-2. Ordonné par le Conseil-exécutif
-Le Conseil-exécutif peut ordonner le vote par correspondance généralisé pour tout le canton, pour
-certains arrondissements administratifs ou encore pour certaines communes en lieu et place du scrutin
-aux urnes [Teneur du 30. 11. 2008]
 a
 
-en cas de force majeure, tels les épidémies, les catastrophes, les troubles de l'ordre public par
-agitation, événement de guerre, etc. ou lorsque le scrutin aux urnes est impossible ou rendu
-considérablement difficile, ou
+de participer aux votations et aux élections;
 
 b
 
-lorsqu'il apparaît que la liberté et le secret de vote sont sérieusement mis en péril.
+de se faire élire lors d'un scrutin public aux organes du canton et des arrondissements
+administratifs ainsi qu'au Conseil des Etats;
 
-Art. 11a [Introduit le 31. 3. 2009]
-Vote électronique
-1 Le Conseil-exécutif peut rendre possible le vote par voie électronique si les conditions techniques et
+c
+
+de signer et de déposer des listes de candidatures, des demandes de vote populaire, des projets
+populaires (contre-projets citoyens) et des initiatives.
+
+Art. 2
+Champ d'application
+1 La présente loi est applicable aux votations et élections populaires cantonales, ainsi qu'à l'exercice du
+
+droit de référendum, de projet populaire et d'initiative en matière cantonale.
+2 Elle s'applique à l'organisation des votations fédérales et de l'élection du Conseil national pour autant
+
+qu'il n'existe pas de dispositions fédérales.
+Art. 3
+Principes
+1 Nul n'est contraint d'exercer le droit de vote.
+2 Le secret du vote doit être sauvegardé.
+3 Les actes des autorités du canton et des communes liés à l'exercice des droits politiques sont exempts
+
+d'émolument, sauf disposition contraire de la présente loi.
+2. Droit de vote
+2.1 Conditions
+Art. 4
+Droit de vote en matière fédérale et cantonale
+1 Le droit de vote en matière fédérale est régi par les dispositions du droit fédéral.
+2 Le droit de vote en matière cantonale est régi par la Constitution cantonale.
+
+Art. 5
+
+Suisses et Suissesses de l'étranger
+Ont le droit de vote en matière cantonale les Suisses et les Suissesses de l'étranger qui ont 18 ans
+révolus et dont la commune de vote, au sens de l'article 5 de la loi fédérale sur les droits politiques des
+Suisses de l'étranger, se situe dans le canton de Berne.
+Art. 6
+Exclusion du droit de vote
+1 Les personnes qui, en raison d'une incapacité durable de discernement, sont protégées par une
+
+curatelle de portée générale ou par un mandat pour cause d'inaptitude sont privées du droit de vote.
+2 Pour les Suisses et les Suissesses de l'étranger l'article 4 de la loi fédérale sur les droits politiques des
+
+Suisses de l'étranger est applicable.
+2.2 Domicile politique
+Art. 7
+1 Le domicile politique est une condition d'exercice du droit de vote.
+2 Il est la commune où l'électeur ou l'électrice habite et s'est annoncée à l'autorité locale.
+3 La personne qui dépose dans une commune d'autres papiers (certificat de nationalité, papiers
+
+provisoires, etc.) que son acte d'origine peut y acquérir le domicile politique pour autant qu'elle ne soit pas
+inscrite au registre électoral du lieu où l'acte d'origine a été déposé.
+4 La commune de vote (art. 5) est considérée comme domicile politique pour les Suisses et Suissesses
+
+de l'étranger qui exercent leur droit de vote.
+2.3 Participation aux votations et élections
+Art. 8
+Principes
+1 Les votations et les élections ont lieu aux urnes.
+2 L'électeur ou l'électrice vote en personne aux urnes, par correspondance ou par voie électronique aux
+
+conditions énoncées à l'article 18.
+3 Le Conseil-exécutif peut restreindre le vote par correspondance ou l'ordonner si la garantie de l'exercice
+
+du droit de vote l'exige. Il peut notamment l'ordonner si des cas de force majeure rendent le vote aux urnes
+impossible ou le compromettent fortement.
+4 L'exercice du droit de vote par procuration est interdit.
+
+Art. 9
+Vote des personnes handicapées
+1 L'électeur ou l'électrice capable de discernement qui, pour cause de handicap, n'est pas en mesure
+
+d'accomplir lui-même ou ellemême les opérations de vote peut demander l'aide d'un officiel ou d'une
+officielle.
+2 Le Conseil-exécutif fixe les modalités de détail par voie d'ordonnance, notamment les prestations d'aide
+
+admises.
+Art. 10
+Bulletins officiels
+Le vote ne peut être exercé qu'au moyen des bulletins officiels.
+Art. 11
+Manière de remplir les bulletins et timbrage
+1 Les bulletins ne peuvent être remplis ou modifiés qu'à la main.
+2 Les bulletins remplis doivent être timbrés au verso par le bureau électoral.
+
+2.3.1 Vote en personne aux urnes
+Art. 12
+
+Moment du vote
+Le vote est exercé aux dates fixées par les autorités pour les votations et élections.
+Art. 13
+Examen de la carte de légitimation
+1 L'électeur ou l'électrice atteste de son droit de vote en remettant sa carte de légitimation au bureau
+
+électoral.
+2 Le bureau électoral examine la carte de légitimation. S'il doute que le nom qui y figure corresponde à
+
+celui de la personne qui la présente, il exige la présentation d'une pièce d'identité.
+3 En cas de doute sérieux sur la légitimation, la personne concernée est exclue du scrutin.
+
+2.3.2 Vote par correspondance
+Art. 14
+Moment du vote
+Le vote par correspondance est autorisé dès réception du matériel de vote.
+Art. 15
+Vote
+1 L'électeur ou l'électrice glisse les documents suivants dans l'enveloppe-réponse prévue à cet effet:
+
+a
+
+la carte de légitimation signée de sa main et
+
+b
+
+les bulletins remplis et placés dans une enveloppe distincte ou dans un compartiment distinct de
+l'enveloppe-réponse.
+
+2 L'enveloppe-réponse est remise à la poste ou au service communal compétent.
+
+Art. 16
+Délai de dépôt
+1 Si elle est acheminée par la poste, l'enveloppe-réponse doit parvenir à la commune au plus tard le
+
+samedi qui précède le jour du scrutin.
+2 L'enveloppe-réponse doit être déposée dans la boîte aux lettres de la commune prévue à cet effet au
+
+plus tard le samedi qui précède le jour du scrutin. La commune peut prolonger ce délai. Elle indique l'heure
+de la dernière levée sur la boîte aux lettres.
+3 Le nombre d'enveloppes-réponses parvenues à la commune après le délai fixé est enregistré. Ces
+
+enveloppes-réponses doivent être conservées à part, fermées.
+Art. 17
+Ouverture des enveloppesréponses et examen de la validité des cartes de légitimation
+Le bureau électoral ouvre les enveloppes-réponses parvenues à la commune dans le délai fixé et vérifie
+la validité des cartes de légitimation.
+2.3.3 Vote électronique
+Art. 18
+1 Le Conseil-exécutif peut permettre le vote par voie électronique si les conditions techniques et
 
 organisationnelles sont réunies.
 2 La volonté des électeurs et électrices doit pouvoir être correctement établie et le secret du vote doit être
 
 garanti.
-Art. 12 [Teneur du 5. 11. 1990]
-Vote par procuration
-Le vote par procuration n'est pas autorisé.
-Art. 13
-Ordonnance
-Le Conseil-exécutif édicte par voie d'ordonnance les dispositions d'exécution utiles sur:
-a
+2.4 Nullité du vote
+2.4.1 Bulletins
+Art. 19
+Bulletins non timbrés
 
-le vote par correspondance;
-
-b
-
-le vote anticipé dans un service communal (art. 9, 3e al.);
-
-c
-
-le vote électronique. [Introduite le 31. 3. 2009]
-
-III. Votations
-1. Dispositions communes
-Art. 14 [Teneur du 4. 2. 1985]
-Fixation
-1 Le Conseil-exécutif fixe les jours de scrutin.
-2 Les votations cantonales doivent avoir lieu, autant que possible, le même jour que les votations
-
-fédérales. Seules des votations cantonales présentant un caractère d'urgence peuvent avoir lieu en même
-temps que les élections au Conseil national ou au Grand Conseil.
-3 Les jours des scrutins sont publiés dans la Feuille officielle cantonale et dans les feuilles officielles d'avis
-
-[Teneur du 24. 3. 2010] et sont communiqués aux préfectures et aux Conseils communaux.
-4 Les initiatives et les objets soumis au référendum obligatoire sont soumis sans retard à la votation
-
-populaire, au plus tard toutefois dix mois après avoir été adoptés par le Grand Conseil. Le délai est le
-même pour les objets soumis au référendum facultatif, à compter du jour où le Conseil-exécutif a constaté
-que le référendum a abouti.
-Art. 15 [Teneur du 18. 4. 2005]
-Matériel de vote
-1 Les électeurs doivent recevoir le matériel de vote (art. 77, al. 1, lit. a à c et f) au plus tôt quatre semaines
-
-et au plus tard trois semaines avant le jour du scrutin.
-2 Les jours de grande fête et autres jours fériés officiels qui tombent sur des jours ouvrables ne sont pas
-
-comptés dans le calcul du délai de quatre semaines.
-Art. 16 [Teneur du 31. 3. 2009]
-Exercice du droit de vote
-L’électeur ou l’électrice doit inscrire oui ou non sur le bulletin de vote officiel, pour répondre à la question
-de savoir s’il ou elle accepte le texte ou l’initiative. Les règles régissant le vote électronique sont
-réservées.
-Art. 17
-Nullité des bulletins de vote
-1 Les bulletins de vote non timbrés par le bureau électoral ne sont pas pris en considération.
-2 Les bulletins de vote timbrés sont nuls:
+Les bulletins non timbrés par le bureau électoral ne sont pas pris en considération.
+Art. 20
+Bulletins nuls lors d'une votation
+1 Lors d'une votation, les bulletins timbrés sont nuls
 
 a
 
-s'ils ne sont pas officiels;
+s'ils ne sont pas officiels (art. 45);
 
 b
 
@@ -213,1592 +199,1769 @@ s'ils sont remplis autrement qu'à la main;
 
 c
 
-s'ils n'expriment pas clairement la volonté de l'électeur;
+s'ils n'expriment pas clairement la volonté de l'électeur ou de l'électrice;
 
 d
 
-s'ils contiennent des remarques portant atteinte à l'honneur ou sont marqués de signes.
+s'ils contiennent des remarques portant atteinte à l'honneur;
 
-3 Lorsqu'un bulletin de vote sert à plusieurs objets à la fois, le vote n'est nul que pour l'objet pour lequel il
+e
 
-existe un motif de nullité.
-4 Sont réservés les motifs de nullité propres au vote par correspondance ou au vote électronique. [Teneur
+s'ils sont marqués de signes.
 
-du 31. 3. 2009]
+2 Lorsqu'un bulletin sert à plusieurs objets à la fois, le vote n'est nul que pour l'objet pour lequel il existe
 
-Art. 18
-Détermination et validation des résultats
-1 Les résultats du scrutin sont déterminés par les bureaux électoraux, les préfectures et la Chancellerie
-
-d'Etat selon les dispositions de l'ordonnance prévue à l'article 78, lettre a.
-2 Le Conseil-exécutif constate officiellement les résultats des votations cantonales sur la base d’un
-
-rapport de la Chancellerie d’Etat (validation). [Teneur du 10. 4. 2008]
-3 ... [Abrogé le 10. 4. 2008]
-4 Les résultats validés des votations sont publiés dans la Feuille officielle.
-
-2. Dispositions spéciales pour les votations cantonales
-Art. 19
-Majorité
-1 Un projet cantonal est accepté lorsqu'il a obtenu la majorité des suffrages exprimés valablement dans
-
-tout le canton. Lors du calcul de la majorité, les suffrages blancs ne sont pas pris en considération.
-2 L'article 20 est réservé.
-
-Art. 20
-Initiative populaire avec contreprojet
-1 Un contreprojet est soumis à la votation populaire en même temps que l'initiative. [Teneur du 4. 2. 1985]
-2 Trois questions figurent sur le bulletin de vote:
-
-1. Acceptez-vous l'initiative populaire?
-2. Acceptez-vous le contreprojet?
-3. Si l'initiative populaire comme le contreprojet sont acceptés par le peuple, lequel des deux textes
-doit entrer en vigueur: l'initiative populaire ou le contreprojet?
-Pour la réponse à la troisième question, le champ correspondant devra être coché sur le bulletin de vote.
-[Teneur du 5. 11. 1990]
-3 La majorité est déterminée séparément pour chacune des questions. Les suffrages blancs et les
-
-suffrages nuls ne sont pas pris en considération. [Teneur du 5. 11. 1990]
-
-4 Lorsque tant l'initiative populaire que le contreprojet sont acceptés, le résultat donné par les réponses à
-
-la troisième question emporte la décision. Entre en vigueur le texte qui, à cette question, recueille la
-majorité des suffrages. [Teneur du 5. 11. 1990]
-Art. 20a [Introduit le 18. 1. 1993]
-Publication
-Les actes législatifs et les arrêtés soumis à la votation populaire sont publiés dans la Feuille officielle du
-Jura bernois au moins trois semaines avant la date du scrutin pour autant qu'ils n'aient pas déjé été
-publiés conformément à l'article 54.
-IV. Elections
-1. Elections selon le mode proportionnel
-1.1 Election du Conseil national
+un motif de nullité.
 Art. 21
-Candidatures
-1 La Chancellerie d'Etat annonce l'élection au moins trois mois au préalable par publication dans la Feuille
+Bulletins nuls lors d'une élection
+Lors d'une élection, les bulletins timbrés sont nuls si un motif de nullité selon l'article 20, alinéa 1, lettres a
+et c à e est établi ainsi que
+a
 
-officielle cantonale et mentionne à cette occasion les conditions de dépôt des candidatures.
-2 Le Conseil-exécutif fixe le délai imparti pour le dépôt des candidatures en vertu de la loi fédérale sur les
+s'ils ont été remplis ou modifiés autrement qu'à la main;
 
-droits politiques. [Teneur du 5. 11. 1990]
-3 La Chancellerie d'Etat est l'autorité compétente pour la mise au point des listes et la publication des
+b
 
-candidatures. Les déclarations relatives aux candidatures doivent lui être adressées.
-4 ... [Abrogé le 5. 11. 1990]
-5 ... [Abrogé le 5. 11. 1990]
+s'ils contiennent la dénomination d'une liste électorale mais aucun nom de candidats ou de
+candidates du cercle électoral;
 
+c
+
+si, après mise au point conformément à l'article 23 lors d'une élection selon le mode majoritaire,
+ils contiennent un nombre de noms supérieur à celui des membres de l'autorité à élire.
+
+2.4.2 Vote par correspondance
 Art. 22
-Bulletins électoraux
-1 La Chancellerie d'Etat fait imprimer pour toutes les listes des bulletins électoraux correspondant aux
+1 Le vote par correspondance est nul si
 
-candidatures (listes) définitives, ainsi que des bulletins sans impression.
-2 Elle veille à envoyer en temps voulu aux communes, à l'intention des électeurs, les bulletins électoraux
+a
 
-accompagnés d'une notice explicative publiée par la Chancellerie fédérale.
-3 Les électeurs doivent recevoir le matériel électoral au plus tôt 20 jours et au plus tard dix jours avant le
+le bulletin n'est pas placé dans l'enveloppe-réponse officielle fermée;
 
-jour du scrutin. [Teneur du 18. 4. 2005]
-4 Les jours de grande fête et autres jours fériés officiels qui tombent sur des jours ouvrables ne sont pas
+b
 
-comptés dans le calcul du délai de 20 jours. [Introduit le 18. 4. 2005]
+la carte de légitimation ne porte pas la signature manuscrite de l'électeur ou de l'électrice;
+
+c
+
+l'enveloppe-réponse contient plus d'une carte de légitimation;
+
+d
+
+l'enveloppe-réponse parvient à la commune après le délai fixé.
+
+2 Si, pour la même votation ou élection, l'enveloppe-réponse ou l'enveloppe de vote contient deux ou
+
+plusieurs bulletins remplis différemment, ces bulletins sont nuls.
+3 Si, pour la même votation ou élection, l'enveloppe-réponse ou l'enveloppe de vote contient plusieurs
+
+bulletins remplis de manière identique, seul un de ces bulletins est valable.
+2.5 Détermination et validation des résultats
+2.5.1 Dépouillement
 Art. 23
-Résultat des élections
-1 Les bureaux électoraux font parvenir à la préfecture les procès-verbaux et les bulletins électoraux de
+Mise au point
+1. des bulletins lors d'une élection
+1 Si un nom est porté plusieurs fois sur le même bulletin lors d'une élection selon le mode majoritaire, les
 
-leur circonscription aux fins de contrôle et de mise au point.
-2 La Chancellerie d'Etat détermine les résultats du canton sur la base des procès-verbaux des communes
+répétitions sont biffées.
+2 Si le nom d'un candidat ou d'une candidate figure plus de deux fois sur un bulletin lors d'une élection
 
-mis au point par les préfectures. Elle établit un rapport à l'intention du Conseil-exécutif et communique les
-résultats à la presse ainsi qu'à la radio et à la télévision.
-3 Le Conseil-exécutif veille à ce que les résultats soient portés à la connaissance des élus et du Conseil
+selon le mode proportionnel, les répétitions en surnombre sont biffées.
+3 Si, lors d'une élection selon le mode proportionnel, un bulletin contient plus de noms que de sièges à
 
-fédéral dans les formes prévues et il publie les résultats des élections, en indiquant les voies de recours.
-1.2 Election du Grand Conseil
-Art. 24 [Teneur du 18. 1. 1994]
-Législature [Teneur du 18. 1. 1994]
-1 La législature commence le 1er juin et finit le 31 mai de la quatrième année suivante.
-2 ... [Abrogé le 22. 9. 2002]
+pourvoir, les derniers noms sont biffés; s'il s'agit de bulletins imprimés, les derniers noms imprimés sont
+biffés.
+4 Sont également biffés les noms des personnes qui ne figurent sur aucune liste de candidatures ni
 
-Art. 24a
+aucune liste électorale ou dont la désignation est insuffisante.
+Art. 24
+2. des bulletins lors d'une votation
+Lors d'une votation, les bulletins ne peuvent pas être modifiés par le bureau électoral.
+Art. 25
+Publicité
+Le dépouillement se déroule en public. Le public ne peut pas y participer et ne doit pas perturber le travail.
+Art. 26
+Résultat
+1 Le résultat d'une votation ou d'une élection est la somme de tous les résultats du dépouillement au
 
-... [Abrogé le 22. 9. 2002]
-Art. 24b [Teneur du 30. 11. 2008]
-Cercles électoraux [Teneur du 22. 9. 2002]
-1 Le territoire cantonal est découpé en cercles électoraux comme suit:
+niveau cantonal ou au niveau de l'arrondissement administratif pour l'élection des préfets et préfètes et
+des membres du Conseil du Jura bernois.
+2 Le résultat d'une votation ou d'une élection prend en compte les bulletins que les électeurs et électrices
 
-1. cercle électoral du Jura bernois:
-région administrative du Jura bernois;
-2. cercle électoral de Bienne-Seeland:
-région administrative du Seeland;
-3. cercle électoral de la Haute-Argovie:
-arrondissement administratif de la Haute-Argovie;
-4. cercle électoral de l'Emmental:
-arrondissement administratif de l'Emmental;
-5. cercle électoral du Mittelland septentrional:
-communes municipales énumérées à l'annexe 1;
-6. cercle électoral de Berne:
-commune municipale de Berne;
-7. cercle électoral du Mittelland méridional:
-communes municipales énumérées à l'annexe 2;
-8. cercle électoral de Thoune:
-arrondissement administratif de Thoune;
-9. cercle électoral de l'Oberland:
-arrondissements administratifs du Haut-Simmental-Gessenay, de Frutigen-Bas-Simmental,
-d'Interlaken-Oberhasli.
+ont glissés dans les urnes ou déposés à temps par correspondance ou par voie électronique.
+3 Les bulletins nuls et les bulletins blancs ne sont pas pris en considération. Leur nombre doit toutefois
+
+être indiqué.
+Art. 27
+Recomptage
+1 Les suffrages sont recomptés si le résultat d'une votation ou d'une élection selon le mode majoritaire
+
+conformément à l'article 26, alinéa 1 est très serré.
+2 Le résultat d'une votation est réputé très serré lorsque la différence entre les oui et les non est inférieure
+
+ou égale à 0,1 pour cent des voix valablement exprimées. En cas de votation avec contre-projet ou projet
+populaire (contre-projet citoyen), la différence déterminante entre les réponses à la question subsidiaire
+est la même.
+3 Le résultat d'une élection selon le mode majoritaire est réputé très serré lorsque la différence entre le
+
+résultat d'une personne élue et celui d'une personne non élue est inférieure ou égale à 0,1 pour cent des
+voix recueillies par la personne élue.
+4 Il est également réputé très serré lorsqu'au premier tour, une personne n'est pas élue parce qu'elle n'a
+
+pas atteint la majorité absolue et que la différence entre le nombre de voix qu'elle a recueillies et la
+majorité absolue est inférieure ou égale à 0,1 pour cent de la majorité absolue.
+5 Le Conseil-exécutif fixe les modalités de détail par voie d'ordonnance.
+
+2.5.2 Majorité
+Art. 28
+Votations
+1 Un objet soumis à la votation cantonale est réputé accepté lorsqu'il a obtenu plus de oui que de non.
+2 Lorsque la votation comporte un contre-projet, un projet alternatif ou un projet populaire (contre-projet
+
+citoyen) et que plusieurs projets ont obtenu plus de oui que de non, le résultat des réponses à la question
+subsidiaire au sens des articles 138 et 139 emporte la décision.
+Art. 29
+Elections selon le mode majoritaire
+1. Majorité requise
+1 Sont élus au premier tour les candidats ou candidates qui ont obtenu la majorité absolue des suffrages.
+2 Lorsque le nombre de candidats et candidates ayant obtenu la majorité absolue dépasse celui des
+
+sièges à pourvoir, sont élus ceux qui ont obtenu le plus de suffrages.
+3 Sont élus au second tour (scrutin de ballottage) les candidats et candidates qui ont obtenu la majorité
+
+simple.
+4 Les dispositions sur les garanties de sièges sont réservées.
+
+Art. 30
+2. Majorité absolue et majorité simple
+1 Le quotient du nombre total de suffrages par le double du nombre de sièges à pourvoir, arrondi au
+
+nombre entier immédiatement supérieur, détermine la majorité absolue.
+2 Les candidats ou candidates qui recueillent un nombre de suffrages supérieur à celui des autres
+
+obtiennent la majorité simple.
+Art. 31
+3. Tirage au sort
+En cas d'égalité des suffrages, les candidats ou candidates sont départagés par tirage au sort.
+2.5.3 Information, publication et validation des résultats
+Art. 32
+Information et publication
+1 Une fois déterminés, les résultats d'une votation ou d'une élection sont rendus publics par un
+
+communiqué de presse et sur Internet.
+2 Les personnes élues reçoivent un avis d'élection qui mentionne les dispositions concernant les
+
+incompatibilités et la possibilité de refuser l'élection.
+3 La Chancellerie d'Etat publie les résultats des votations et des élections dans les feuilles officielles
+
+cantonales au plus tard trois semaines après le scrutin.
+Art. 33
+Validation des résultats
+1 La validation des résultats des votations et des élections incombe
+
+a
+
+au Grand Conseil pour son élection,
+
+b
+
+au Conseil-exécutif
+1. pour les votations cantonales,
+2. pour l'élection du Conseil-exécutif et du Conseil des Etats,
+3. pour l'élection des préfets et préfètes,
+
+c
+
+à la Chancellerie d'Etat pour l'élection du Conseil du Jura bernois.
+
+2 L'autorité compétente valide les résultats de la votation ou de l'élection dès qu'il est établi qu'aucun
+
+recours n'a été déposé ou dès que les décisions rendues sur recours ou les jugements ont été prononcés.
+3 Les résultats validés sont publiés dans les feuilles officielles cantonales.
+
+3. Organisation des votations et des élections
+3.1 Autorités
+Art. 34
+Conseil-exécutif, Chancellerie d'Etat, préfectures et communes
+1 Le Conseil-exécutif exerce la surveillance sur le déroulement des votations et élections cantonales et
+
+fédérales.
+2 La Chancellerie d'Etat
+
+a
+
+dirige l'organisation des votations et des élections fédérales et cantonales;
+
+b
+
+surveille l'organisation en collaboration avec les préfectures;
+
+c
+
+accomplit les tâches d'exécution qui lui sont attribuées par la présente loi.
+
+3 Les préfectures
+
+a
+
+coordonnent l'organisation des votations et des élections fédérales et cantonales dans les
+communes;
+
+b
+
+assurent l'information des communes dans ce domaine;
+
+c
+
+accomplissent les tâches d'exécution qui leur sont attribuées par la présente loi.
+
+4 Les communes organisent les votations et élections cantonales et fédérales selon la présente loi.
+
+Art. 35
+Bureaux électoraux
+1. Tâches et désignation
+1 Les communes désignent un bureau électoral pour chaque circonscription politique. Le bureau électoral
+
+compte au moins cinq membres permanents ou non permanents. Le règlement communal en règle la
+composition.
+2 Les bureaux électoraux assurent le service des urnes et dépouillent le scrutin.
+3 Trois membres du bureau électoral décident de l'exclusion d'une personne du scrutin (art. 13, al. 3).
+4 Le Conseil-exécutif règle par voie d'ordonnance l'élection des bureaux électoraux, l'instruction de leurs
+
+membres et d'autres détails concernant leur activité. Par voie d'ordonnance, il peut autoriser des bureaux
+électoraux comptant trois membres permanents ou non permanents dans les petites communes.
+Art. 36
+2. Membres permanents
+Les membres permanents des bureaux électoraux doivent exercer leur charge ou être disponibles lors de
+toutes les votations et élections ayant lieu dans leur circonscription électorale pendant la durée de leur
+mandat.
+Art. 37
+3. Membres non permanents
+1 Les membres non permanents sont désignés pour chaque scrutin parmi les électeurs et électrices de la
+
+commune.
+2 Tout électeur et toute électrice est obligée d'assumer, périodiquement et selon les besoins, la charge de
+
+membre non permanent d'un bureau électoral.
+3 Sont exemptés de l'obligation d'assumer la charge de membre non permanent d'un bureau électoral
+
+a
+
+les juges à titre principal,
+
+b
+
+les membres du Ministère public,
+
+c
+
+les personnes âgées de 60 ans révolus,
+
+d
+
+les personnes qui sont empêchées d'exercer cette fonction ou dont il ne peut raisonnablement
+être exigé qu'elles l'exercent, pour cause de maladie ou pour d'autres justes motifs.
+
+3.2 Circonscriptions politiques
+Art. 38
+1 Chaque commune municipale ou mixte forme une circonscription politique.
+2 Le Conseil-exécutif peut, par voie d'ordonnance, partager une commune en plusieurs circonscriptions
+
+politiques ou l'attribuer à une autre circonscription politique. Les communes concernées doivent être
+entendues au préalable.
+3 Pour les votations populaires régionales au sens de l'article 138, alinéa 4 et de l'article 149 de la loi du
+
+16 mars 1998 sur les communes (LCo) [RSB 170.11], le découpage des circonscriptions politiques est régi
+dans tous les cas par l'alinéa 1.
+3.3 Registre électoral
+Art. 39
+Généralités
+
+1 Seules peuvent exercer leur droit de vote les personnes qui sont inscrites au registre électoral.
+2 Chaque commune municipale et chaque commune mixte tient un registre des électeurs et des électrices
+
+qui ont leur domicile politique dans la commune, ainsi que des Suisses et Suissesses de l'étranger qui
+exercent leur droit de vote dans la commune.
+3 Toute inscription ou radiation y est portée d'office au fur et à mesure.
+4 Le registre électoral peut être consulté par tout électeur et toute électrice.
+5 Au surplus, la tenue du registre électoral est régie par le droit fédéral.
+
+Art. 40
+Informatisation et harmonisation
+Les registres électoraux sont informatisés et harmonisés.
+3.4 Fixation des votations et élections
+Art. 41
+Jours de scrutin
+1 Le Conseil-exécutif fixe les jours des scrutins.
+2 Les votations cantonales ont lieu, autant que possible, le même jour que les votations fédérales.
+
+Art. 42
+Votations obligatoires et votations facultatives
+1 Les objets soumis à la votation obligatoire sont soumis sans retard au vote populaire, au plus tard dix
+
+mois après avoir été traités par le Grand Conseil.
+2 Le délai est le même pour les objets soumis à la votation facultative, à compter du jour où le Conseil-
+
+exécutif a constaté que la demande de vote populaire a abouti ou à compter de l'approbation de l'arrêté du
+Grand Conseil sur la validité du projet populaire (contreprojet citoyen).
+Art. 43
+Communication
+Les dates des scrutins sont publiées dans les feuilles officielles cantonales et sont communiquées aux
+préfectures et aux communes.
+Art. 44
+Information des électeurs et électrices
+1 Le Conseil-exécutif informe les électeurs et les électrices sur les objets soumis à la votation cantonale.
+2 Il respecte les principes de l'exhaustivité, de l'objectivité, de la transparence et de la proportionnalité.
+3 Il expose les principaux avis exprimés lors de la procédure parlementaire.
+4 Il ne défend pas de recommandation de vote différente de celle formulée par le Grand Conseil.
+
+3.5 Matériel de vote et documents de propagande électorale
+Art. 45
+Matériel de vote
+Avant chaque votation ou élection, les électeurs et électrices reçoivent les documents suivants:
+a
+
+une carte de légitimation;
+
+b
+
+les objets soumis à la votation, accompagnés des explications du Conseil fédéral ou du message
+du Grand Conseil (art. 54);
+
+c
+
+pour les votations, les bulletins;
+
+d
+
+pour les élections selon le mode proportionnel, un jeu complet de bulletins imprimés portant les
+noms des candidats et candidates, un bulletin sans impression et une notice explicative;
+
+e
+
+pour les élections selon le mode majoritaire, un bulletin et la liste des noms des candidats et des
+candidates;
+
+f
+
+une enveloppe-réponse et, si nécessaire, une enveloppe de vote pour le vote par
+correspondance.
+
+Art. 46
+Délais d'envoi
+1 Pour une élection, les électeurs et électrices reçoivent le matériel de vote (art. 45, lit. a et d à f) au plus
+
+tôt 20 jours et au plus tard 15 jours avant le jour du scrutin.
+2 En cas de second tour, ils le reçoivent au plus tard dix jours avant le jour du scrutin.
+3 Pour une votation, ils reçoivent le matériel de vote (art. 45, lit. a à c et f) au plus tôt 28 jours et au plus
+
+tard 21 jours avant le jour du scrutin.
+4 Le Conseil-exécutif peut déroger aux délais d'envoi fixés aux alinéas 1 et 3 pour permettre d'envoyer en
+
+même temps tout le matériel de vote en cas de votation et d'élection simultanées.
+5 Lorsque des circonstances particulières le justifient, le Conseilexécutif peut ordonner que seule la carte
+
+de légitimation soit envoyée aux électeurs et électrices et que le bulletin leur soit donné dans le local de
+vote contre remise de la carte de légitimation.
+6 L'électeur ou l'électrice suisse de l'étranger qui a reçu trop tard son matériel de vote bien que celui-ci ait
+
+quitté la Suisse à temps ou dont le bulletin est arrivé trop tard dans la commune de vote ne peut faire
+valoir ce retard.
+Art. 47
+Impression et envoi
+1 La Chancellerie d'Etat fait imprimer le matériel de vote. Le Conseil-exécutif règle les exceptions. En
+
+pareil cas, la Chancellerie d'Etat donne les instructions nécessaires aux services compétents.
+2 La préfecture compétente pour le cercle électoral veille à ce que le matériel de vote soit envoyé à temps
+
+aux communes.
+3 Chaque commune veille à faire parvenir à temps le matériel de vote à ses électeurs et électrices et
+
+supporte les frais d'envoi du matériel de vote.
+Art. 48
+Matériel de propagande électorale
+1. Envoi
+1 Les électeurs et électrices reçoivent le matériel de propagande électorale de tous les participants à
+
+l'élection. Les participants à l'élection sont
+a
+
+les groupements politiques qui présentent des listes électorales dans le cercle électoral
+concerné, dans le cas des élections selon le mode proportionnel;
+
+b
+
+tous les candidats et les candidates dans le cas des élections selon le mode majoritaire.
+
+2 Tous les participants qui se présentent à l'élection dans le cercle électoral ont le droit de prendre part à
+
+l'envoi groupé.
+3 La préfecture compétente pour le cercle électoral organise l'envoi groupé du matériel de propagande
+
+électorale.
+4 Il n'y a pas d'envoi de matériel de propagande électorale pour le second tour.
+5 Le Conseil-exécutif fixe les modalités de détail par voie d'ordonnance, en particulier le délai d'annonce
+
+de la participation à l'envoi groupé et les motifs d'exclusion.
+Art. 49
+2. Financement
+1 Les communes supportent les frais d'envoi des documents de propagande électorale.
+2 Pour toutes les élections exceptées celles des préfets et préfètes, le canton rembourse aux communes
+
+les frais de port pour l'envoi du matériel de propagande électorale.
+
+3.6 Locaux de vote et urnes
+Art. 50
+Local de vote
+Chaque circonscription politique compte au moins un local de vote équipé des urnes nécessaires.
+Art. 51
+Heures d'ouverture
+Le jour du scrutin, les locaux de vote doivent être ouverts durant une heure au moins et fermés au plus
+tard à 12 heures.
+Art. 52
+Vote anticipé
+Les trois derniers jours précédant le scrutin, le conseil communal peut permettre le vote anticipé
+a
+
+en ouvrant le local de vote durant une heure au moins ou
+
+b
+
+en offrant la possibilité aux électeurs et électrices de glisser leur bulletin dans l'urne auprès d'un
+service communal.
+
+3.7 Moyens techniques
+Art. 53
+1 Le canton dispose de programmes informatiques qui aident à la détermination des résultats des
+
+votations et des élections ainsi qu'à l'établissement des relevés statistiques nécessaires.
+2 Des appareils appropriés de comptage des bulletins peuvent être utilisés. Le Conseil-exécutif fixe les
+
+modalités de détail par voie d'ordonnance.
+3 La Chancellerie d'Etat peut autoriser l'utilisation d'appareils servant à la saisie automatisée des bulletins
+
+lors des votations et élections cantonales.
+4 Le Conseil-exécutif peut ordonner l'utilisation d'appareils au sens de l'alinéa 3.
+
+4. Votations
+Art. 54
+Message du Grand Conseil accompagnant les objets soumis à la votation
+1 Le message accompagnant les objets soumis à la votation est adopté par l'organe compétent du Grand
+
+Conseil selon la procédure prescrite par la législation sur le Grand Conseil.
+2 Il doit être bref, objectif et exposer également l'avis d'importantes minorités.
+3 Le comité d'initiative ou les personnes responsables de la demande de vote populaire font part de leurs
+
+arguments à l'organe compétent du Grand Conseil qui en tient compte dans le message. Les
+commentaires portant atteinte à l'honneur, manifestement contraires à la vérité ou trop longs peuvent être
+modifiés ou refusés.
+Art. 55
+Manière de remplir le bulletin
+1 Pour accepter ou refuser l'objet soumis à la votation, l'électeur ou l'électrice inscrit oui ou non sur le
+
+bulletin.
+2 Pour répondre à la question subsidiaire lorsque la votation comporte un contre-projet, un projet alternatif
+
+ou un projet populaire (contre-projet citoyen), il ou elle coche d'une croix la case de son choix.
+3 Les règles régissant le vote électronique (art. 18, al. 1) et l'utilisation de bulletins adaptés à la saisie
+
+automatisée (art. 53, al. 3 et 4) sont réservées.
+5. Elections
+5.1 Dispositions générales
+Art. 56
+
+Conditions d'éligibilité
+1 Est éligible au Grand Conseil, au Conseil-exécutif et au Conseil des Etats toute personne qui dispose du
+
+droit de vote en matière cantonale et dont la candidature a été valablement présentée.
+2 Les conditions d'éligibilité à la charge de préfet ou de préfète sont régies par l'article 2 de la loi du 28
+
+mars 2006 sur les préfets et les préfètes (LPr) [RSB 152.321].
+3 Les conditions d'éligibilité au Conseil du Jura bernois sont régies par l'article 5, alinéa 2 de la loi du 13
+
+septembre 2004 sur le statut particulier du Jura bernois et sur la minorité francophone du district bilingue
+de Bienne (loi sur le statut particulier, LStP) [RSB 102.1].
+Art. 57
+Incompatibilité et exclusion
+1 Lorsqu'une même personne est élue à des charges s'excluant mutuellement, le Conseil-exécutif lui fixe
+
+un délai pour qu'elle déclare quelle élection elle accepte. Faute d'une telle déclaration, il est procédé à un
+tirage au sort (art. 92).
+2 Lorsqu'une personne est élue alors qu'elle exerce déjà une charge incompatible avec la nouvelle, le
+
+Conseil-exécutif lui fixe un délai pour qu'elle déclare quelle charge elle entend exercer. Faute d'une telle
+déclaration, l'élection est invalidée.
+3 Lorsque plusieurs personnes sont simultanément élues membres d'une autorité où elles ne peuvent
+
+siéger conjointement, le Conseilexécutif leur fixe un délai pour qu'elles décident d'un commun accord
+laquelle d'entre elles occupera le siège. Si elles n'arrivent pas à s'entendre, le nom de celle qui sera élue
+est déterminé par tirage au sort (art. 92).
+4 Lorsque, en raison de l'élection d'un tiers, un motif d'exclusion survient pour une personne déjà élue,
+
+l'élection la plus récente est invalidée, à moins que l'une des deux personnes élues ne se désiste.
+Art. 58
+Refus de l'élection et démission
+1 L'élu ou l'élue qui refuse son élection adresse une déclaration écrite dans les huit jours suivant la
+
+réception de l'avis d'élection
+a
+
+au Conseil-exécutif s'il ou elle a été élue au Grand Conseil, au Conseil-exécutif, au Conseil des
+Etats ou en tant que préfet ou préfète;
+
+b
+
+à la Chancellerie d'Etat s'il ou elle a été élue au Conseil du Jura bernois.
+
+2 L'élu ou l'élue qui entend démissionner avant la fin de la mandature adresse une déclaration écrite
+
+a
+
+au président ou à la présidente du Grand Conseil à l'intention du Conseil-exécutif s'il ou elle est
+membre du Grand Conseil;
+
+b
+
+au président ou à la présidente du gouvernement s'il ou elle est membre de celui-ci ou du
+Conseil des Etats;
+
+c
+
+à la Direction de la justice, des affaires communales et des affaires ecclésiastiques s'il est préfet
+ou si elle est préfète;
+
+d
+
+à la Chancellerie d'Etat s'il ou elle est membre du Conseil du Jura bernois.
+
+5.2 Elections selon le mode proportionnel
+5.2.1 Disposition générale
+Art. 59
+Les bulletins portent la dénomination et le numéro d'ordre de la liste électorale, les noms et prénoms,
+année de naissance, profession et domicile des candidats et des candidates, le cas échéant la mention
+«sortant» ou «sortante» ainsi que l'indication de toutes les listes électorales avec lesquelles il y a
+apparentements et sous-apparentements.
+5.2.2 Election du Conseil national
+Art. 60
+Termes
+
+1 La Chancellerie d'Etat annonce la date de l'élection du Conseil national au moins trois mois au préalable
+
+par publication dans les feuilles officielles cantonales et mentionne à cette occasion les dispositions
+applicables au dépôt des candidatures.
+2 Le Conseil-exécutif fixe le terme pour le dépôt des candidatures.
+
+Art. 61
+Candidatures
+1 Les candidatures et les déclarations les concernant doivent être déposées auprès de la Chancellerie
+
+d'Etat.
+2 La Chancellerie d'Etat met au point les candidatures et les publie.
+
+Art. 62
+Résultat de l'élection
+1 Les préfectures déterminent le résultat de l'arrondissement administratif sur la base des résultats des
+
+communes.
+2 La Chancellerie d'Etat détermine les résultats de l'ensemble du canton.
+
+5.2.3 Election du Grand Conseil
+Art. 63
+Cercles électoraux
+1 Pour l'élection du Grand Conseil, le territoire cantonal est découpé en cercles électoraux comme suit:
+
+1. cercle électoral du Jura bernois: région administrative du Jura bernois;
+2. cercle électoral de Bienne-Seeland: région administrative du Seeland;
+3. cercle électoral de la Haute-Argovie: arrondissement administratif de la Haute-Argovie;
+4. cercle électoral de l'Emmental: arrondissement administratif de l'Emmental;
+5. cercle électoral du Mittelland septentrional: communes municipales énumérées à l'annexe 1;
+6. cercle électoral de Berne: commune municipale de Berne;
+7. cercle électoral du Mittelland méridional: communes municipales énumérées à l'annexe 2;
+8. cercle électoral de Thoune: arrondissement administratif de Thoune;
+9. cercle électoral de l'Oberland: arrondissements administratifs du Haut-Simmental-Gessenay, de
+Frutigen-Bas-Simmental, d'Interlaken- Oberhasli.
 2 Le Conseil-exécutif procède aux adaptations de l'annexe 1 ou de l'annexe 2 requises suite à la création,
 
 à la suppression ou à la fusion de communes. Il adapte l'annexe 1 ou l'annexe 2 lorsqu'il approuve le
-changement de nom d'une commune. [Teneur du 23. 9. 2012]
-3 ... [Abrogé le 23. 9. 2012]
-
-Art. 24c
+changement de nom d'une commune.
+Art. 64
 Répartition des mandats entre les cercles électoraux
-1. Procédure [Teneur du 22. 9. 2002]
-1 Les 160 mandats du Grand Conseil sont répartis entre les cercles électoraux selon le mode suivant:
-
-[Teneur du 18. 4. 2005]
+1 Le Conseil-exécutif répartit les 160 mandats du Grand Conseil entre cercles électoraux comme suit:
 
 a
 
 Attribution au cercle électoral du Jura bernois: le cercle électoral du Jura bernois se voit attribuer
-douze mandats; il ne participe plus à la suite de la répartition.* [*Rectifié par la Commission de
-rédaction le 13 décembre 2002 en application de l'article 25 de la loi sur les publications officielles]
+douze mandats; il ne participe plus à la suite de la répartition.
 
 b
 
 Répartition principale: le chiffre actuel de la population des cercles électoraux restants est divisé
 par 148. Chacun de ces cercles électoraux reçoit autant de mandats que le chiffre de sa
-population contient de fois ce quotient.* [*Rectifié par la Commission de rédaction le 13 décembre
-2002 en application de l'article 25 de la loi sur les publications officielles]
+population contient de fois ce quotient.
 
 c
 
 Répartition finale: les cercles électoraux qui ont obtenu les restes les plus élevés se voient
-attribuer chacun un des mandats qui restent. Si deux ou plusieurs cercles électoraux ont les
-mêmes restes, la répartition est faite par tirage au sort. [Teneur du 18. 4. 2005]
+attribuer chacun un des mandats qui restent.
 
-2 Des mandats sont garantis à la population de langue française du cercle électoral de Bienne-Seeland
+2 Si deux ou plusieurs cercles électoraux ont les mêmes restes, la répartition est faite par tirage au sort
+
+(art. 92).
+3 Des mandats sont garantis à la population de langue française du cercle électoral de Bienne-Seeland
 
 proportionnellement à la population totale du cercle électoral. Les décimales sont arrondies au chiffre
-supérieur à partir de 5 dixièmes. [Teneur du 22. 9. 2002]
-Art. 24d [Teneur du 5. 11. 1990]
-2. Publication de la distribution des mandats [Teneur du 5. 11. 1990]
-Le Conseil-exécutif fixe dans un arrêté le nombre de mandats revenant en fonction du nombre d'habitants
-à chaque cercle électoral.
 
-Art. 25
-Eligibilité
-1 Peut se présenter à l'élection du Grand Conseil, toute personne satisfaisant aux conditions énoncées
+supérieur à partir de cinq dixièmes.
+4 La répartition des mandats entre les cercles électoraux est arrêtée et publiée dans les feuilles officielles
 
-par la Constitution et pouvant être valablement présentée.
-2 L'article 29 est réservé.
+cantonales au moins cinq mois avant le scrutin.
+Art. 65
+Listes de candidatures
+1. Dénomination
+1 Chaque liste de candidatures doit porter une dénomination qui la distingue des autres listes.
+2 Un groupement politique qui dépose plusieurs listes en désigne une comme liste souche.
+3 Aucune liste souche ne doit être désignée si les listes se distinguent entre elles par leur référence à une
 
-Art. 26 [Teneur du 22. 9. 2002]
-Date des élections
-Le Conseil-exécutif fixe la date des élections.
-Art. 27
-Candidatures et apparentements
-1 La Chancellerie d'Etat publie sans délai le jour de l'élection dans la Feuille officielle du canton ainsi que
+région.
+Art. 66
+2. Candidats et candidates
+1 Les candidats et candidates doivent remplir les conditions d'éligibilité (art. 56).
+2 Un candidat ou une candidate ne peut se présenter que dans un seul cercle électoral et son nom ne
 
-dans les feuilles officielles d'avis [Teneur du 24. 3. 2010] ou selon les formes prévues par l'usage local. Elle
-requiert par ce moyen le dépôt de candidature et indique le délai utile ainsi que les prescriptions qui
-s'appliquent.
-2 Le Grand Conseil édicte par voie de décret les prescriptions utiles sur le contenu, la signature, le dépôt,
+peut figurer que sur une seule liste.
+3 Une liste ne peut pas porter un nombre de personnes éligibles supérieur au nombre de mandats à
 
-la mise au point et la publication des candidatures ainsi que sur les apparentements. Dans la mesure du
-possible, ces prescriptions doivent correspondre à celles valant pour l'élection du Conseil national.
-Art. 28
-Elections tacites
-1 Lorsque, dans un cercle électoral, il ressort de la mise au point des candidatures qu'il n'y a pas plus de
+pourvoir dans le cercle électoral; aucun nom ne peut y figurer plus de deux fois.
+4 Les listes de candidatures doivent indiquer les nom et prénoms de chaque candidat et de chaque
 
-candidats que de sièges à pourvoir, les candidats sont proclamés élus par le Conseil-exécutif; l'élection
-publique n'a pas lieu. [Teneur du 22. 9. 2002]
-2 Lorsqu'il ressort de la mise au point des candidatures qu'il y a moins de candidats que de sièges à
+candidate, ainsi que sa date de naissance, sa profession, son adresse et son lieu d'origine.
+Art. 67
+3. Signataires et mandataires
+1 Chaque liste de candidatures doit porter la signature manuscrite d'au moins 30 électeurs ou électrices
 
-pourvoir, il faut procéder à une élection publique selon l'article 29 pour pourvoir les sièges restants.
-Art. 29
-Manque de candidatures
-1 Lorsque, dans un cercle électoral, aucune candidature n'est déposée valablement dans les délais ou
+domiciliés dans le cercle électoral.
+2 Dans les cercles électoraux dans lesquels ils ont obtenu au moins un siège lors des dernières élections,
 
-dans la forme prescrits, ou lorsque la mise au point des candidatures fait ressortir qu'il y a moins de
-candidats que de sièges à pourvoir pour le cercle en question, toute autre personne pouvant exercer le
-droit de vote en matière cantonale est éligible aux sièges restants si elle satisfait aux conditions fixées par
-la Constitution et la législation. Est élue la personne qui recueille le plus de voix. En cas d'égalité des voix,
-il sera procédé à un tirage au sort (art. 39).
-2 Dans une publication officielle, le préfet fait état de l'insuffisance du nombre de candidatures; il y donne
+les groupements politiques sont dispensés de présenter des listes signées. La liste de candidatures doit
+désigner un représentant ou une représentante ainsi qu'un suppléant ou une suppléante habilités à la
+représenter.
+3 Un électeur ou une électrice ne peut pas signer plus d'une liste de candidatures. Il ou elle ne peut retirer
 
-connaissance des prescriptions figurant au 1er alinéa.
-Art. 30
-Bulletins électoraux, notice explicative
-1 A moins que les candidats ne soient proclamés élus tacitement, le préfet fait imprimer des bulletins
+sa signature, une fois la liste déposée.
+4 Les signataires de la liste de candidatures désignent un ou une mandataire et son suppléant ou sa
 
-électoraux ainsi qu'une brève notice explicative pour l'élection, conformément au décret mentionné à
-l'article 27.
-2 Pour les élections de renouvellement général, les électeurs doivent recevoir le matériel de vote (art. 77,
+suppléante. S'ils y renoncent, le premier ou la première signataire est considérée comme mandataire et le
+suivant ou la suivante comme son suppléant ou sa suppléante.
+5 Le ou la mandataire a le droit et l'obligation de donner, au nom des signataires de la liste, et de manière
 
-al. 1, lettres a et d à f) au plus tôt 20 jours et au plus tard dix jours avant le jour du scrutin. [Teneur du 18. 4.
-2005]
-3 Les jours de grande fête et autres jours fériés officiels qui tombent sur des jours ouvrables ne sont pas
+à les lier juridiquement, toutes les indications permettant d'éliminer les difficultés qui pourraient se
+produire. En cas d'empêchement du ou de la mandataire, son suppléant ou sa suppléante agit à sa place.
+Art. 68
+4. Dépôt
+Les listes de candidatures peuvent être déposées à partir du 132e jour (le 19e lundi) précédant le scrutin.
+Elles doivent être parvenues à la préfecture compétente pour le cercle électoral au plus tard le 76e jour (le
+11e lundi) précédant le scrutin.
+Art. 69
+5. Candidature déclinée
+Toute personne proposée sur une liste peut décliner sa candidature par déclaration écrite, adressée à la
+préfecture compétente pour le cercle électoral au plus tard le 72e jour (11e vendredi) précédant le scrutin.
+Dans ce cas, son nom est biffé d'office.
+Art. 70
+6. Dans le cercle électoral bilingue de Bienne-Seeland
 
-comptés dans le calcul du délai de 20 jours. [Inroduit le 18. 4. 2005]
-Art. 31
-Vote
-1. Façon de remplir le bulletin électoral
-1 Celui qui utilise un bulletin électoral sans impression peut y inscrire à la main le nom de candidats
+Dans le cercle électoral bilingue de Bienne-Seeland, les groupements politiques peuvent déposer des
+listes de candidatures distinctes en fonction de la langue des candidats et candidates. Dans ce cas, les
+listes de candidatures doivent être apparentées (art. 79).
+Art. 71
+Mise au point des listes de candidatures
+1. Compétence
+1 La mise au point des listes de candidatures incombe, sous réserve de l'alinéa 2, à la préfecture
 
-éligibles et indiquer la dénomination ou le numéro d'ordre d'une liste de son choix.
-2 Celui qui utilise un bulletin électoral avec impression peut biffer le nom imprimé de candidats; il peut y
+compétente pour le cercle électoral.
+2 La Chancellerie d'Etat vérifie qu'aucun nom de candidats ou de candidates ne figure sur les listes de
 
-porter le nom de candidats d'autres listes (panachages); il peut biffer le numéro d'ordre ou la dénomination
-de la liste et y faire figurer ceux d'une autre liste. Toute modification doit être apportée à la main.
-3 L'électeur peut porter deux fois sur le bulletin électoral le nom d'un même candidat (cumul).
+plusieurs cercles électoraux et, le cas échéant, met au point les listes concernées.
+Art. 72
+2. Suppression des vices
+Lorsqu'une liste de candidatures comporte un vice, un délai de trois jours au plus est imparti au ou à la
+mandataire de la liste pour le supprimer.
+Art. 73
+3. Candidatures de remplacement
+1 Le ou la mandataire peut dans le délai (art. 75) proposer des candidatures de remplacement pour les
 
-Art. 32
-2. Nullité des bulletins électoraux
-1 Les bulletins électoraux qui ne sont pas timbrés par le bureau électoral ne sont pas pris en
+candidats et candidates qui ne sont pas éligibles, dont le nom a dû être biffé ou qui ont décliné leur
+candidature. Les personnes proposées à titre de remplacement doivent déclarer par écrit qu'elles
+acceptent leur candidature.
+2 La candidature de remplacement n'est pas retenue si le candidat ou la candidate n'a pas fait sa
 
-considération.
-2 Les bulletins électoraux timbrés sont nuls:
+déclaration d'acceptation, s'il ou elle n'est pas éligible ou si son nom figure déjà sur une autre liste.
+3 Sauf indication contraire du ou de la mandataire de la liste, les candidatures de remplacement sont
+
+ajoutées à la fin de la liste.
+Art. 74
+4. Candidatures multiples
+1 L'autorité compétente enjoint immédiatement le candidat ou la candidate qui figure sur plus d'une liste
+
+dans le même cercle électoral ou qui se présente sur les listes de plusieurs cercles électoraux de déclarer
+avant le 72e jour (11e vendredi) précédant le scrutin sur quelle liste son nom doit être inscrit.
+2 Si le candidat ou la candidate qui figure sur plusieurs listes ne se prononce pas dans le délai imparti,
+
+son nom est biffé de toutes les listes.
+Art. 75
+5. Délai
+Dans le cadre de la mise au point des listes de candidatures, des modifications concernant les listes
+déposées peuvent être demandées au nom des signataires (art. 67, al. 5). Toute demande de modification
+de listes de candidatures doit être parvenue à la préfecture compétente pour le cercle électoral au plus
+tard le 69e jour (10e lundi) précédant le scrutin. Ce délai vaut également pour la suppression des vices
+entachant les listes.
+Art. 76
+6. Liste nulle
+1 Une liste de candidatures est déclarée nulle si elle a été déposée après le terme fixé ou que le vice dont
+
+elle est entachée n'ait pas été supprimé dans le délai imparti.
+2 Si le vice n'entache que certaines candidatures, seuls les noms des candidats ou candidates concernés
+
+sont biffés.
+Art. 77
+7. Manque de candidatures
+1 Lorsque, dans un cercle électoral, aucune candidature n'est déposée dans les délais et dans la forme
+
+prescrits, toute personne disposant du droit de vote en matière cantonale est éligible.
+
+2 Lorsque la mise au point des listes de candidatures fait ressortir qu'il y a moins de candidats et de
+
+candidates que de mandats à pourvoir dans le cercle électoral concerné, les candidats et candidates sont
+déclarés élus par le Conseil-exécutif. Toute autre personne disposant du droit de vote en matière
+cantonale est éligible aux sièges restants.
+3 Est élu le candidat ou la candidate qui recueille le plus de suffrages. En cas d'égalité des suffrages, il
+
+sera procédé à un tirage au sort (art. 92).
+4 Dans une publication officielle, la préfecture compétente pour le cercle électoral fait état de l'insuffisance
+
+du nombre de candidatures; elle y donne connaissance des dispositions figurant aux alinéas 1 ou 2 et 3.
+Art. 78
+8. Election tacite
+Lorsque, dans un cercle électoral, il ressort de la mise au point des listes de candidatures qu'il y a autant
+de candidats et de candidates que de sièges à pourvoir, les candidats et candidates sont déclarés élus
+par le Conseil-exécutif; l'élection publique n'a pas lieu.
+Art. 79
+Listes électorales et apparentements de listes électorales
+1 Les listes de candidatures, une fois mises au point, constituent les listes électorales. Chaque liste est
+
+pourvue d'un numéro d'ordre.
+2 Deux ou plusieurs listes peuvent être apparentées jusqu'au 69e jour (10e lundi) précédant le scrutin par
+
+déclaration concordante des signataires ou de leurs mandataires. Le sous-apparentement est également
+autorisé entre les listes apparentées.
+3 La préfecture compétente pour le cercle électoral publie dès que possible les listes électorales du cercle
+
+électoral dans l'Amtsblatt des Kantons Bern ou dans la Feuille officielle du Jura bernois. La publication
+mentionne tous les apparentements et sous-apparentements de listes électorales.
+Art. 80
+Manière de remplir les bulletins
+1 L'électeur ou l'électrice qui utilise un bulletin sans impression peut y inscrire le nom de candidats ou de
+
+candidates et indiquer la dénomination ou le numéro d'ordre d'une liste de son choix. Le nom de chaque
+candidat ou candidate peut être inscrit deux fois (cumul).
+2 L'électeur ou l'électrice qui utilise un bulletin avec impression peut
 
 a
 
-s'ils ne proviennent pas du jeu de bulletins établi par le préfet (art. 30);
+biffer le nom imprimé de candidats ou de candidates;
 
 b
 
-s'ils contiennent bien la dénomination d'une liste mais aucun nom de l'un des candidats du cercle
-électoral;
+y porter le nom de candidats ou de candidates d'autres listes (panachage);
 
 c
 
-s'ils sont remplis ou modifiés par l'électeur autrement qu'à la main;
+y porter deux fois le nom d'un candidat ou d'une candidate (cumul);
 
 d
 
-s'ils n'expriment pas clairement la volonté de l'électeur;
+biffer la dénomination et le numéro d'ordre de la liste électorale, ou y faire figurer ceux d'une
+autre liste.
 
-e
+Art. 81
+Dépouillement
+1. Suffrages nominatifs
+1 Tout nom figurant valablement sur un bulletin vaut comme suffrage nominatif.
+2 Les suffrages portés sur des candidats ou des candidates décédés depuis la mise au point des listes
 
-s'ils contiennent des remarques portant atteinte à l'honneur ou sont marqués de signes.
+valent également comme tels.
+Art. 82
+2. Suffrages complémentaires
+1 Lorsqu'un bulletin porte moins de suffrages nominatifs valables que de mandats à pourvoir dans le
 
-3 Sont réservés les motifs de nullité propres au vote par correspondance.
-
-Art. 33
-3. Suffrages complémentaires
-Lorsqu'un bulletin électoral porte moins de suffrages nominatifs valables que de sièges à pourvoir dans le
 cercle électoral, les lignes laissées en blanc sont considérées comme autant de suffrages
-complémentaires attribués à la liste dont le numéro d'ordre ou la dénomination sont indiqués sur le
-bulletin. Si le bulletin ne porte ni numéro d'ordre ni dénomination ou s'il porte plus d'une des
-dénominations déposées ou plus d'un des numéros, les lignes laissées en blanc ne sont pas comptées
+complémentaires attribués à la liste électorale dont le numéro d'ordre ou la dénomination sont indiqués sur
+le bulletin.
+2 Les noms qui ne figurent sur aucune liste du cercle électoral sont biffés. Les suffrages portés sur ces
+
+noms comptent toutefois comme suffrages complémentaires lorsque le bulletin porte la dénomination ou le
+
+numéro d'ordre d'une liste électorale.
+3 Si le bulletin ne porte ni dénomination ni numéro d'ordre ou s'il porte plus d'une dénomination ou plus
+
+d'un numéro d'ordre, les suffrages complémentaires au sens des alinéas 1 et 2 ne sont pas comptés
 (suffrages blancs).
-Art. 33a
-... [Abrogé le 22. 9. 2002]
-Art. 34
+4 Lorsque la dénomination de la liste électorale ne concorde pas avec le numéro d'ordre qui lui est
+
+attribué, seule la dénomination compte.
+5 Si un groupement politique a déposé plusieurs listes dans un cercle électoral, les suffrages
+
+complémentaires figurant sur un bulletin désigné par la seule dénomination du groupement politique sont
+attribués à la liste souche. Si un groupement politique a déposé plusieurs listes régionales dans un cercle
+électoral, les suffrages complémentaires sont attribués à la liste de la région dans laquelle le bulletin a été
+déposé.
+Art. 83
 Répartition des sièges
-1. Entre les listes [Teneur du 22. 9. 2002]
+1. Entre les listes électorales
 1 La somme des suffrages nominatifs et des suffrages complémentaires (suffrages de parti) valables de
 
-toutes les listes du cercle électoral est divisée par le nombre des sièges à pourvoir, augmenté d'une unité.
-Le résultat ainsi obtenu et arrondi au nombre entier immédiatement supérieur donne le quotient. Chaque
-liste a droit à autant de sièges que son nombre total de suffrages de parti contient de fois le quotient.
-2 Ensuite, le nombre total des suffrages de parti de chaque liste est divisé par le nombre de sièges obtenu
+toutes les listes du cercle électoral est divisée par le nombre des sièges à pourvoir, plus un. Le nombre
+entier immédiatement supérieur au quotient obtenu constitue le chiffre de répartition. Chaque liste
+électorale a droit à autant de sièges que son nombre total de suffrages de parti contient de fois le chiffre
+de répartition.
+2 Le nombre total des suffrages de parti de chaque liste électorale est ensuite divisé par le nombre de
 
-additionné d'une unité. La liste qui obtient ainsi le nombre le plus élevé a droit à un siège supplémentaire.
-Ce calcul est répété jusqu'à ce que tous les sièges soient répartis.
-Art. 35
-2. Cas particuliers [Teneur du 22. 9. 2002]
-1 Lorsque la répartition effectuée d'après les dispositions de l'article 34, 2e alinéa, donne deux ou
+sièges obtenu, plus un. La liste électorale qui obtient ainsi le nombre le plus élevé a droit à un siège
+supplémentaire. Ce calcul est répété jusqu'à ce que tous les sièges soient répartis.
+Art. 84
+2. Cas particuliers
+1 Si la répartition effectuée selon l'article 83, alinéa 2 donne deux résultats identiques ou plus, un siège
 
-plusieurs résultats semblables, un siège est attribué à la liste qui, au vu du calcul de l'article 34, 1er alinéa,
-avait le plus grand reste.
-2 Au cas où le nombre des suffrages de parti des listes est également semblable, le siège est attribué à
+est attribué à la liste qui, au vu du calcul de l'article 83, alinéa 1, a le plus grand reste.
+2 Si le nombre des suffrages de parti des listes est également identique, le siège est attribué à la liste
 
-celui des candidats en lice qui a personnellement obtenu le plus de voix.
-3 Au cas où les candidats en lice ont obtenu le même nombre de suffrages, il sera procédé à un tirage au
+électorale dont le candidat ou la candidate entrant en ligne de compte a obtenu le plus de suffrages.
+3 En cas d'égalité des suffrages, les candidats ou candidates entrant en ligne de compte sont départagés
 
-sort (art. 39).
-Art. 36
+par tirage au sort (art. 92).
+Art. 85
+3. Répartition entre les listes électorales apparentées
+1 Chaque groupe de listes apparentées est pris en considération comme s'il formait une seule liste
 
-3. Répartition entre les listes apparentées [Teneur du 22. 9. 2002]
-1 Lors de la répartition des sièges, tout groupe de listes apparentées est pris en considération comme s'il
+électorale.
+2 Les sièges ainsi obtenus sont ensuite répartis entre les listes électorales apparentées selon les
 
-formait une seule liste.
-2 Les sièges ainsi obtenus sont ensuite répartis entre les listes apparentées selon les dispositions des
+dispositions des articles 83 et 84.
+Art. 86
+4. Détermination des personnes élues et des viennent-ensuite
+1 Sont élus, jusqu'à concurrence du nombre de sièges attribués à chaque liste, les candidats et
 
-articles 34 et 35.
-Art. 37
-Détermination des élus et des viennent-ensuite [Teneur du 22. 9. 2002]
-1 Sont élus, jusqu'à concurrence du nombre de sièges attribués à chaque liste, les candidats qui ont
+candidates qui ont obtenu le plus grand nombre de suffrages. Les articles 88 et 89 sont réservés.
+2 Les candidats et candidates non élus sont réputés viennent-ensuite dans l'ordre des suffrages obtenus.
+3 En cas d'égalité des suffrages, il est procédé à un tirage au sort (art. 92) pour déterminer l'ordre des
 
-obtenu le plus grand nombre de suffrages. Les articles 39a à 39c et 40a sont réservés. [Teneur du 22. 9.
-2002]
-2 Les candidats non élus sont réputés suppléants dans l'ordre des suffrages obtenus.
-3 En cas d'égalité des suffrages, il convient, sous réserve d'un accord entre les candidats concernés, de
+viennent-ensuite concernés, à moins que ceux-ci ne se mettent d'accord entre eux.
+Art. 87
+5. Sièges en surnombre
+Lorsqu'une liste électorale obtient plus de sièges qu'elle n'a présenté de candidatures, une élection
+complémentaire est organisée pour pourvoir les sièges restants (art. 91).
+Art. 88
+Sièges garantis à la population francophone du cercle électoral de Bienne-Seeland
 
-procéder à un tirage au sort (art. 39).
-Art. 38
-Sièges en surnombre [Teneur du 22. 9. 2002]
-Lorsqu'une liste obtient plus de sièges qu'elle n'a présenté de candidats, une élection complémentaire est
-organisée en vue de repourvoir les sièges restants (art. 40d [Teneur du 22. 9. 2002] ).
-Art. 39
-Tirage au sort [Teneur du 22. 9. 2002]
-Le préfet procède au tirage au sort (art. 29, 1er al., art. 35, 3e al. et 37, 3e al.) en présence des
-mandataires des listes.
-Art. 39a [Introduit le 22. 9. 2002]
-Sièges garantis à la population de langue française du cercle électoral de Bienne-Seeland
 1. Principe
-Si à l'issue de la répartition des sièges au sens des articles 34 à 36 au sein du cercle électoral de BienneSeeland, les listes francophones n'ont pas obtenu les sièges qui leur sont garantis en vertu de l'article 24c,
-2e alinéa, ces sièges sont attribués conformément aux articles 39b et 39c.
-Art. 39b [Introduit le 22. 9. 2002]
-2. Listes francophones et germanophones et apparentements de listes
-Les groupements politiques peuvent déposer des listes de candidats et de candidates francophones. Si
-un groupement politique dépose une liste francophone et une liste germanophone, elles doivent être
-apparentées.
-Art. 39c [Introduit le 22. 9. 2002]
-3. Transferts des sièges
-1 Les transferts des sièges s'effectuent au sein des groupes de listes francophones et germanophones
+1 Si à l'issue de la répartition des sièges au sens des articles 83 à 85 au sein du cercle électoral bilingue
 
-d'un même groupement politique et ne doivent pas modifier le résultat de la répartition des sièges dans le
-cercle électoral.
-2 Les suffrages de parti recueillis par les listes francophones sont tout d'abord divisés par le nombre des
+de Bienne-Seeland, les listes francophones n'ont pas obtenu les sièges qui leur sont garantis en vertu de
+l'article 64, alinéa 3, il est procédé à des transferts de sièges.
+2 Les transferts de sièges s'effectuent au sein des groupes de listes électorales francophones et
 
-sièges obtenus conformément aux articles 34 à 36, plus un. Les suffrages de parti recueillis par les listes
-germanophones sont ensuite divisés par le nombre de sièges obtenus conformément aux articles 34 à 36.
-La division du premier quotient par le second donne pour chaque groupe de listes francophones et
+germanophones d'un même groupement politique (art. 70) et ne doivent pas modifier le résultat de la
+répartition des sièges dans le cercle électoral.
+Art. 89
+2. Transferts de sièges
+1 Les suffrages de parti recueillis par les listes électorales francophones sont tout d'abord divisés par le
+
+nombre des sièges obtenus conformément aux articles 83 à 85, plus un. Les suffrages de parti recueillis
+par les listes électorales germanophones sont ensuite divisés par le nombre de sièges obtenus
+conformément aux articles 83 à 85.
+2 La division du premier quotient par le second donne pour chaque groupe de listes francophones et
+
 germanophones un nombre relatif (double quotient). Les transferts de sièges s'effectuent au sein du
-groupe de listes qui a le nombre relatif le plus élevé. En cas d'égalité des nombres relatifs, il est procédé
-par tirage au sort.
-3 Si plusieurs sièges doivent être transférés, les données de départ sont reconsidérées après chaque
+groupe de listes électorales qui a le nombre relatif le plus élevé.
+3 En cas d'égalité des nombres relatifs, il est procédé à un tirage au sort (art. 92).
+4 Si plusieurs sièges doivent être transférés, les données de départ sont reconsidérées après chaque
 
 transfert.
-4 ... [Abrogé le 30. 11. 2008]
+Art. 90
+Viennent-ensuite
+1 Lorsqu'une personne élue au Grand Conseil refuse son élection, se retire ou décède avant l'expiration
 
-Art. 40 à 40b
+de son mandat, le premier ou la première des viennent-ensuite ou un ou une des autres viennent-ensuite
+sur la liste électorale concernée peut prendre sa place.
+2 Le Conseil-exécutif proclame élu le premier ou la première des viennent-ensuite dans l'ordre de la liste
 
-... [Abrogés le 30. 11. 2008]
-Art. 40c [Teneur du 22. 9. 2002]
-Viennent-ensuite [Teneur du 22. 9. 2002]
-1 Lorsqu'une personne élue au Grand Conseil refuse son élection ou qu'un membre du Grand Conseil
-
-quitte celui-ci avant l'expiration de son mandat, le Conseil-exécutif proclame élu le premier des viennentensuite sur la liste concernée. [Teneur du 30. 11. 2008]
-2 Si le premier des viennent-ensuite ne peut ni ne veut accepter le mandat, la personne qui suit sur la liste
-
-prend sa place.
-3 ... [Abrogé le 30. 11. 2008]
-
-Art. 40d
+électorale qui accepte le mandat.
+Art. 91
 Election complémentaire
-1. Listes avec signataires [Teneur du 18. 4. 2005]
-1 Si, dans le cas des listes avec signataires, le siège devenu vacant ne peut être occupé par un des
+1 Si des sièges en surnombre doivent être pourvus ou si un siège devenu vacant ne peut être occupé par
 
-viennent-ensuite, les signataires de la liste à laquelle appartenait le membre du Grand Conseil dont le
-siège est à repourvoir peuvent présenter, dans un délai fixé par le Conseil-exécutif, une candidature à son
-remplacement. Cette candidature doit obtenir le soutien d’au moins 16 des signataires de la liste initiale.
-[Teneur du 18. 4. 2005]
-2 Après la mise au point de la candidature pour l'élection complémentaire, la personne proposée par les
+un ou une des viennentensuite, au moins 16 des signataires de la liste électorale concernée (art. 67, al. 1)
+ou, dans le cas d'une liste sans signataires (art. 67, al. 2), le comité du groupement politique qui a déposé
+la liste, peuvent présenter, dans un délai imparti par le Conseil-exécutif, respectivement des candidatures
+complémentaires ou une candidature de remplacement.
+2 Après la mise au point des candidatures, le Conseil-exécutif déclare élues la ou les personnes
 
-signataires de la liste est proclamée élue par le Conseil-exécutif. [Teneur du 22. 9. 2002]
-3 Si les signataires de la liste initiale ne font pas usage de leur droit de proposition ou s’ils ne parviennent
+proposées par les signataires de la liste électorale ou le comité du groupement politique.
+3 Si les signataires de la liste électorale ou le comité du groupement politique ne font pas usage de leur
 
-pas à un accord, l’élection complémentaire a lieu par analogie aux dispositions concernant l’élection des
-préfets et des préfètes. [Teneur du 18. 4. 2005]
-Art. 40e [Teneur du 18. 4. 2005]
-2. Listes sans signataires [Teneur du 18. 4. 2005]
-Si, dans le cas des listes sans signataires, le siège devenu vacant ne peut être occupé par un des
-viennent-ensuite, une élection complémentaire est organisée par analogie aux dispositions concernant
-l’élection des préfets et des préfètes.
-Art. 40f [Teneur du 18. 4. 2005]
-Décret
-Le Grand Conseil règle la détermination des résultats électoraux par voie de décret.
-Art. 40g
-... [Abrogé le 22. 9. 2002]
-1.3 Election de l'assemblée constituante
-Art. 41
-Les dispositions sur l'élection du Grand Conseil s'appliquent à l'élection de l'assemblée constituante.
-1.4 Election du Conseil du Jura bernois (CJB) [Introduit le 13. 9. 2004]
-Art. 41a [Introduit le 13. 9. 2004]
-1 Les dispositions sur l’élection du Grand Conseil s’appliquent par analogie à l’élection du Conseil du Jura
+droit de proposition ou s'ils ne parviennent pas à se mettre d'accord sur une ou plusieurs candidatures,
+une élection complémentaire est organisée selon les dispositions concernant l'élection des préfets et des
+préfètes, appliquées par analogie.
+Art. 92
+Tirage au sort
+1 Le tirage au sort prévu par les articles 57, alinéas 1 et 3 et 64, alinéa 2 est effectué en séance du
 
-bernois à l’exception des articles 24b à 25, 39a à 40b et 40c, alinéa 3 et sous réserve des dispositions ciaprès.
-2 En cas d’élection tacite au sens de l’article 28, alinéa 1, d’élection de viennent-ensuite selon l’article 40c,
+Conseil-exécutif par son président ou sa présidente.
+2 Le tirage au sort prévu par les articles 77, alinéa 3, 84, alinéa 3, 86, alinéa 3 et 89, alinéa 3 est effectué
 
-alinéas 1 et 2 ou d’élection complémentaire selon l’article 40d, alinéas 1 et 2, la proclamation des
-personnes élues incombe à la Chancellerie d’Etat en lieu et place du Conseil-exécutif.
-3 La validation des résultats de l’élection au sens de l’article 18 incombe à la Chancellerie d’Etat qui la
+par le préfet ou la préfète compétente pour le cercle électoral en présence des candidats ou candidates
+concernés et des mandataires des listes électorales concernées.
+5.2.4 Election de l'assemblée constituante
+Art. 93
+L'élection de l'assemblée constituante est régie par les dispositions sur l'élection du Grand Conseil.
 
-communique au Conseil-exécutif.
-4 ... [Abrogé le 10. 4. 2008]
+5.2.5 Election du Conseil du Jura bernois
+Art. 94
+1 Sous réserve des alinéas 2 à 4, les dispositions sur l'élection du Grand Conseil s'appliquent par analogie
 
-2. Election selon le mode majoritaire
-2.1 Election du Conseil-exécutif et élection des représentants du canton de Berne au Conseil des
-Etats
-Art. 42
-1 Le canton de Berne forme un seul cercle électoral tant pour l'élection du Conseil-exécutif que pour celle
+à l'élection du Conseil du Jura bernois à l'exception des articles 64, 70, 88 et 89.
+2 Les districts de Courtelary, Moutier et La Neuveville forment les cercles électoraux pour l'élection du
 
-des représentants du canton de Berne au Conseil des Etats.
-2 Les élections ordinaires de renouvellement intégral et les élections complémentaires se déroulent
+Conseil du Jura bernois.
+3 En cas d'élection tacite selon l'article 78, d'élection de viennent-ensuite selon l'article 90 ou d'élection
 
-conformément aux prescriptions de la Constitution cantonale [RSB 101.1] et aux dispositions
-complémentaire du décret [RSB 141.11]. [Teneur du 18. 1. 1994]
-2.2 Election des préfets et des préfètes [Teneur du 11. 6. 2009]
-Art. 43
-... [Abrogé le 11. 6. 2009]
-Art. 43a [Teneur du 11. 6. 2009]
+complémentaire selon l'article 91, la proclamation des personnes élues incombe à la Chancellerie d'Etat.
+4 La Chancellerie d'Etat communique les résultats validés de l'élection (art. 33, al. 1, lit. c) au Conseil-
+
+exécutif.
+5.3 Elections selon le mode majoritaire
+5.3.1 Elections du Conseil-exécutif et des membres bernois du Conseil des Etats
+Art. 95
+Cercle électoral
+Le canton de Berne forme un seul cercle électoral pour l'élection du Conseil-exécutif et pour celle des
+membres bernois du Conseil des Etats.
+Art. 96
+Listes de candidatures
+1. Contenu
+1 Une liste de candidatures ne peut porter un nombre de personnes éligibles supérieur au nombre de
+
+sièges à repourvoir; aucun nom ne peut y figurer plus d'une fois.
+2 Les listes de candidatures doivent indiquer les nom et prénoms de chaque candidat et de chaque
+
+candidate, ainsi que son année de naissance, sa profession, son adresse, son lieu d'origine et, le cas
+échéant, la mention «sortant» ou «sortante».
+3 Une photo-passeport récente de chaque candidat et de chaque candidate doit être jointe sous forme
+
+électronique à la liste de candidatures.
+Art. 97
+2. Signataires et mandataires
+1 Chaque liste de candidatures doit porter la signature manuscrite d'au moins 30 électeurs ou électrices
+
+domiciliés dans le canton.
+2 Un électeur ou une électrice ne peut pas signer plus d'une liste de candidatures. Il ou elle ne peut retirer
+
+sa signature, une fois la liste déposée.
+3 Les signataires de la liste de candidatures désignent un ou une mandataire et son suppléant ou sa
+
+suppléante. S'ils y renoncent, le premier ou la première signataire est considérée comme mandataire et le
+suivant ou la suivante comme son suppléant ou sa suppléante.
+4 Le ou la mandataire a le droit et l'obligation de donner, au nom des signataires de la liste, et de manière
+
+à les lier juridiquement, toutes les indications permettant d'éliminer les difficultés qui pourraient survenir.
+En cas d'empêchement du ou de la mandataire, son suppléant ou sa suppléante agit à sa place.
+Art. 98
+3. Dépôt
+1 Les listes de candidatures doivent être parvenues à la Chancellerie d'Etat au plus tard le 62e jour (le 9e
+
+lundi) précédant le scrutin.
+2 Les personnes proposées, candidats ou candidates sortants exceptés, doivent déclarer par écrit qu'elles
+
+acceptent leur candidature.
+Art. 99
+Mise au point des listes de candidatures
+1. Suppression de vices
+
+1 La Chancellerie d'Etat contrôle et met au point les listes de candidatures.
+2 Lorsqu'une liste de candidatures comporte un vice, un délai de trois jours au plus est imparti au ou à la
+
+mandataire de la liste pour le supprimer.
+Art. 100
+2. Liste nulle
+1 Une liste de candidatures est déclarée nulle si elle a été déposée après le terme fixé ou que le vice dont
+
+elle est entachée n'ait pas été supprimé dans le délai imparti.
+2 Si le vice n'entache que certaines candidatures, seuls les noms des candidats ou candidates concernés
+
+sont biffés.
+Art. 101
+3. Retrait de candidatures
+1 Les retraits de candidatures doivent être parvenus à la Chancellerie d'Etat au plus tard le 58e jour (le 9e
+
+vendredi) précédant le scrutin.
+2 Les candidats ou candidates concernés doivent consentir au retrait par écrit.
+
+Art. 102
+4. Manque de candidatures
+1 Lorsque le nombre des candidats et candidates annoncés dans le délai est inférieur à celui des sièges à
+
+pourvoir, une publication dans les feuilles officielles cantonales en fait état et la procédure fixée aux
+articles 96 à 100 est répétée. Si ensuite le nombre des candidats et candidates annoncés reste inférieur à
+celui des sièges à pourvoir, toute personne qui remplit les conditions d'éligibilité peut être élue.
+2 Le Conseil-exécutif fixe une nouvelle date pour le scrutin (art. 41).
+
+Art. 103
+5. Publication
+La Chancellerie d'Etat publie les noms des candidats et des candidates dans les feuilles officielles
+cantonales.
+Art. 104
+6. Présentation de la liste des noms des candidats et candidates
+1 Les noms des personnes dont la candidature est proposée sont inscrits dans l'ordre suivant sur une liste
+
+qui est jointe au matériel de vote (art. 45, lit. e):
+a
+
+d'abord les candidats et candidates sortants, par ordre alphabétique,
+
+b
+
+puis les candidats et candidates nouveaux, par ordre alphabétique.
+
+2 La liste présente la photo-passeport de chaque personne ainsi que d'autres indications définies par le
+
+Conseil-exécutif.
+3 Elle doit en outre porter l'indication selon laquelle seules sont éligibles les personnes figurant sur la liste.
+
+Art. 105
+Manière de remplir les bulletins
+L'électeur ou l'électrice peut inscrire sur son bulletin autant de noms de candidats et de candidates qu'il y
+a de membres de l'autorité à élire, chaque nom ne pouvant être inscrit qu'une fois.
+Art. 106
+Résultats des élections
+1. Détermination des personnes élues
+La détermination des personnes élues, la communication et la validation des résultats sont régies par les
+articles 23 à 33.
+Art. 107
+2. Représentation du Jura bernois au Conseil-exécuti
+
+1 Le siège réservé au Jura bernois est attribué sur la base de la moyenne géométrique (art. 85, al. 4 de la
+
+Constitution cantonale). Elle se détermine comme suit: les suffrages recueillis par chaque candidat ou
+candidate sont comptés séparément à l'échelle du canton et à celle du Jura bernois, dans le but d'en
+calculer le produit. La moyenne géométrique correspond à la racine carrée de ce produit.
+2 Si le candidat ou la candidate du Jura bernois qui a obtenu la meilleure moyenne géométrique n'atteint
+
+pas la majorité absolue au premier tour, le siège reste vacant lors de la répartition des sièges.
+Art. 108
+Second tour
+1. Principes
+1 Si le nombre des candidats ou des candidates ayant obtenu la majorité absolue au premier tour est
+
+insuffisant, un second tour (scrutin de ballottage) est organisé.
+2 Au second tour, seule la majorité simple entre en considération. En cas d'égalité des suffrages, il est
+
+procédé à un tirage au sort qui est effectué en séance du Conseil-exécutif par son président ou sa
+présidente.
+3 Le second tour a lieu en règle générale cinq semaines après le premier tour.
+
+Art. 109
+2. Eligibilité
+Sont éligibles les personnes dont la candidature a été valablement proposée pour le premier ou le second
+tour.
+Art. 110
+3. Retrait de candidatures
+1 Les retraits de candidatures doivent être parvenus à la Chancellerie d'Etat au plus tard le mardi qui suit
+
+le premier tour.
+2 Les candidats ou candidates concernés doivent consentir par écrit au retrait.
+
+Art. 111
+4. Nouvelles listes de candidatures
+1 Les listes de candidatures de personnes qui n'ont pas pris part au premier tour doivent être parvenues à
+
+la Chancellerie d'Etat au plus tard le jeudi qui suit le premier tour.
+2 Chaque liste de candidatures doit porter la signature manuscrite d'au moins dix électeurs ou électrices
+
+domiciliés dans le canton de Berne.
+3 Au surplus, les articles 96, 97, alinéas 2 à 4, 98, alinéa 2, 99, 100, 102, 103 et 104 sont applicables.
+
+Art. 112
+Election complémentaire
+1 Le Conseil-exécutif ordonne une élection complémentaire en cas de vacance en cours de mandature.
+2 L'organisation de l'élection complémentaire est régie par les dispositions applicables aux élections du
+
+Conseil-exécutif et des membres bernois du Conseil des Etats.
+Art. 113
+Election tacite
+1 Lorsqu'en cas d'élection complémentaire ou de second tour, il ressort de la mise au point des listes de
+
+candidatures qu'il y a autant de candidats et de candidates que de sièges à pourvoir, le Conseil-exécutif
+déclare les candidats et candidates élus; l'élection publique n'a pas lieu.
+2 Si le siège garanti au Jura bernois figure parmi les sièges à pourvoir, une élection tacite n'est possible
+
+que si au moins un des candidats ou une des candidates proposés est éligible à ce siège (art. 84, al. 2 de
+la Constitution cantonale).
+5.3.2 Election des préfets et des préfètes
+Art. 114
+
 Cercles électoraux
-Les préfets et les préfètes sont élus dans les arrondissements administratifs.
-Art. 44 [Teneur du 11. 6. 2009]
-Eligibilité [Teneur du 11. 6. 2009]
-Est éligible toute personne remplissant les conditions constitutionnelles et légales.
-Art. 45
-Date et fixation des élections [Teneur du 14. 3. 1995]
-1 Le Conseil-exécutif fixe la date des élections de renouvellement général et des élections
+Les arrondissements administratifs forment les cercles électoraux pour l'élection des préfets et préfètes.
+Art. 115
+Actes de candidature
+1. Contenu
+1 Chaque acte de candidature désigne le nom d'une seule personne éligible.
+2 Au surplus, l'article 96, alinéas 2 et 3 est applicable.
 
-complémentaires des préfets et préfètes. [Teneur du 31. 3. 2009]
-2 La période de fonctions est de quatre ans. [Teneur du 8. 5. 1995]
-3 ... [Abrogé le 31. 3. 2009]
-4 La procédure d'élection sera fixée dans un décret du Grand Conseil.
+Art. 116
+2. Signataires et mandataires
+1 Chaque acte de candidature doit porter la signature manuscrite d'au moins dix électeurs ou électrices
 
-Art. 45a
-... [Abrogé le 11. 6. 2009]
-2.3 ... [Abrogé le 26. 11. 1998]
-Art. 46
-... [Abrogé le 26. 11. 1998]
-2.4 Dispositions communes pour les élections selon le système majoritaire
-Art. 47
-Détermination du résultat
-La procédure pour la détermination du résultat du scrutin est fixée par l'ordonnance prévue à l'article 78,
-lettre a.
-Art. 48 [Teneur du 13. 9. 2004]
-Validation des résultats
-L’article 18 s’applique par analogie à la validation des élections prévues aux articles 42 et 43.
-Art. 49
-Survenance de motifs d'incompatibilité et d'exclusion
-Le Grand Conseil édicte par voie de décret les prescriptions relatives à la procédure en cas de
+domiciliés dans l'arrondissement administratif.
+2 Au surplus, l'article 97, alinéas 2 à 4 est applicable.
 
-survenance de motifs d'incompatibilité et d'exclusion.
-Art. 50
-Elections complémentaires
-1. Démission
-1 Les membres des autorités [Teneur du 2. 4. 2008] qui ont été élus en vertu des articles 42 à 45a de la
+Art. 117
+3. Dépôt et mise au point des actes de candidature
+Les articles 98 à 101 et 104 s'appliquent au dépôt et à la mise au point des actes de candidature.
+Art. 118
+4. Manque de candidatures
+1 Lorsqu'aucune candidature n'est annoncée dans le délai dans un arrondissement administratif, une
 
-présente loi et qui veulent démissionner avant le terme de leur mandat doivent donner leur démission par
-écrit à l'autorité compétente. [Teneur du 26. 11. 1998]
-2 L'autorité compétente est:
+publication dans l'Amtsblatt des Kantons Bern ou dans la Feuille officielle du Jura bernois en fait état et la
+procédure fixée aux articles 115 à 117 est répétée.
+2 Une nouvelle date de scrutin n'est fixée que si plusieurs actes de candidature ont été déposés.
 
-a
+Art. 119
+Election tacite
+Lorsqu'un seul acte de candidature est déposé pour un poste, le Conseil-exécutif déclare le candidat ou la
+candidate élue.
+Art. 120
+Scrutin
+1 Un scrutin est organisé lorsque plusieurs actes de candidature ont été déposés valablement.
+2 La Chancellerie d'Etat publie les noms des candidats ou candidates dans les feuilles officielles
 
-pour les membres du Conseil-exécutif:
-le président du Conseil-exécutif;
+cantonales.
+Art. 121
+Second tour
+1 Les articles 108 à 110 ainsi que 115 à 119 s'appliquent au second tour.
+2 Les actes de candidature de personnes qui n'ont pas pris part au premier tour doivent être parvenus à la
 
-b
+Chancellerie d'Etat au plus tard le jeudi qui suit le premier tour.
+Art. 122
+Election complémentaire
+1 Le Conseil-exécutif ordonne une élection complémentaire en cas de vacance en cours de mandature.
+2 L'organisation de l'élection complémentaire est régie par les dispositions applicables à l'élection
 
-pour les représentants du canton de Berne au Conseil des Etats et pour les préfets: [Teneur du 2.
-4. 2008]
+ordinaire des préfets et des préfètes.
+6. Demande de vote populaire (référendum), projet populaire (contre-projet citoyen) et initiative
+6.1 Demande de vote populaire (référendum)
+Art. 123
 
-le Conseil-exécutif;
-c
-
-pour les autres membres d'autorité élus en vertu de la présente loi: l'autorité de surveillance.
-[Teneur du 2. 4. 2008]
-
-Art. 51
-2. Elections
-1 L'autorité qui reçoit la démission la transmet à la Chancellerie d'Etat. Le Conseil-exécutif ordonne
-
-l'élection complémentaire. [Teneur du 5. 11. 1990]
-2 Les articles 42 à 50 s'appliquent aux élections complémentaires.
-3 Lorsqu'en suite de démission de membres du Conseil-exécutif avant le terme de leur mandat, le
-
-Conseil-exécutif ne compte plus de représentant du Jura bernois, il faut d'emblée que le siège garanti au
-Jura bernois soit occupé lors des élections complémentaires. [Teneur du 18. 1. 1994]
-V. Référendum et initiative populaire
-1. En matière fédérale
-Art. 52
-Pour les référendums et les initiatives en matière fédérale l'attestation de la qualité d'électeur sur les listes
-et cartes de signatures doit être obtenue et établie en temps utile avant l'écoulement du délai référendaire
-ou du délai de dépôt de l'initiative. Il y a lieu aussi d'examiner et de certifier si, au moment de l'obtention de
-l'attestation, les signataires jouissaient du droit de vote en matière fédérale et de l'attester.
-2. En matière cantonale
-2.1 Référendum
-Art. 53 [Teneur du 18. 1. 1994]
-Objet du référendum
-Le référendum peut être lancé selon les dispositions de la Constitution cantonale [RSB 101.1].
-Art. 54
+Objet
+Le vote populaire peut être demandé conformément aux dispositions de l'article 62 de la Constitution
+cantonale.
+Art. 124
 Publication
-1 Après qu'ils ont été adoptés par le Grand Conseil, les lois et autres textes soumis au référendum sont
+1 La Chancellerie d'Etat publie les titres des lois et des autres objets soumis à la votation facultative dans
 
-publiés par la Chancellerie d'Etat
-a
+les feuilles officielles cantonales après leur adoption par le Grand Conseil. La publication officielle
+intervient au plus tard trois semaines après la clôture de la session.
+2 Le texte intégral des objets soumis à la votation facultative doit être disponible sur Internet en même
 
-dans la Feuille officielle, in extenso;
-
-b
-
-dans les feuilles officielles d'avis [Teneur du 24. 3. 2010] , par leur seul titre.
-
-2 Cette publication a lieu au plus tard trois semaines après la clôture de la session et mentionne:
-
-a
-
-que les électeurs peuvent obtenir le texte auprès de la Chancellerie d'Etat ou de l'administration
-communale, ou encore en demander l'envoi gratuit;
-
-b
-
-que le référendum peut être lancé et quels sont les conditions et délais applicables.
-
-Art. 55
-Forme et contenu de la demande de référendum
-1. Liste et cartes de signatures
-1 Celui qui veut demander le référendum doit signer une liste ou une carte de signatures qui comporte les
+temps que la publication selon l'alinéa 1.
+Art. 125
+Signature d'une demande de vote populaire
+1. Forme des listes de signatures
+1 L'électeur ou l'électrice qui veut demander le vote populaire doit signer une liste qui comporte les
 
 indications suivantes:
 a
 
-la commune où tous les signataires de la liste ou de la carte ont leur domicile politique;
+la commune dans laquelle tous les signataires de la liste doivent avoir leur domicile politique;
 
 b
 
-la désignation du texte sur lequel le référendum est demandé;
+la désignation de l'objet sur lequel le vote populaire est demandé;
 
 c
 
-l'avertissement que quiconque signe d'un nom autre que le sien propre ou falsifie de toute autre
-manière le résultat de la collecte de signatures se rend punissable de l'infraction définie à l'article
-282 du Code pénal suisse [RS 311.0].
+le dernier délai de remise des signatures pour attestation au service responsable de la tenue du
+registre électoral (art. 128, al. 1);
 
-2 Les listes et cartes de signatures peuvent contenir tout autre renseignement de nature juridique utile aux
+d
+
+l'avertissement selon lequel toute personne qui, en particulier, signe d'un nom autre que le sien
+ou falsifie de toute autre manière le résultat de la collecte de signatures est punissable.
+
+2 Les listes de signatures peuvent contenir d'autres renseignements de nature juridique utiles aux
 
 signataires.
-3 La clause de retrait n'est pas autorisée.
+3 Elles ne doivent pas mentionner de clause de retrait.
 
-Art. 56
+Art. 126
 2. Signatures
-1 Ne peuvent apposer leur signature sur une liste ou une carte que les personnes ayant le droit de vote en
+1 Ne peuvent apposer leur signature sur une liste que les personnes disposant du droit de vote en matière
 
-matière cantonale et ayant leur domicile politique dans la commune dont le nom est cité sur la liste ou la
-carte.
-2 L'électeur doit apposer de sa main et lisiblement son nom sur la liste de signatures. Il y adjoint sa
+cantonale et ayant leur domicile politique dans la commune dont le nom est indiqué sur la liste.
+2 La même demande de vote populaire ne peut être signée qu'une fois.
+3 L'électeur ou l'électrice appose de sa main et lisiblement ses nom, prénoms, date de naissance et
 
-signature. [Teneur du 10. 3. 1997]
-3 Il doit donner en outre toutes les indications permettant de vérifier son identité, telles que prénoms,
+adresse sur la liste et y adjoint sa signature.
+4 Les indications personnelles fournies conformément à l'alinéa 3 ne peuvent être utilisées qu'à des fins
 
-année de naissance et adresse.
-4 L'électeur incapable d'écrire peut faire inscrire son nom sur la liste par un électeur de son choix. Ce
+d'identification des signataires et de contrôle de leur capacité civique par les services responsables de la
+tenue du registre électoral et la Chancellerie d'Etat.
+Art. 127
+3. Personnes incapables d'écrire
+L'électeur ou l'électrice incapable d'écrire peut faire inscrire ses nom, prénoms, année de naissance et
+adresse sur la liste par un électeur ou une électrice de son choix. Cette personne appose sa signature à la
+place de celle de la personne incapable d'écrire et garde la confidentialité.
+Art. 128
+Attestation de la qualité d'électeur ou d'électrice
+1. Dépôt des listes de signatures
+1 Les listes de signatures doivent être envoyées pour attestation au service responsable de la tenue du
 
-dernier adjoint sa signature au nom de l'électeur incapable d'écrire et il tait les instructions qu'il a reçues
-de lui. [Teneur du 10. 3. 1997]
-5 La même demande de référendum ne peut être signée qu'une fois. [Introduit le 10. 3. 1997]
+registre électoral au plus tard trois mois après la publication de l'objet soumis à la votation facultative (art.
+124). Le service compétent pour donner l'attestation est celui de la commune dont le nom est mentionné
+sur la liste.
+2 Le service responsable de la tenue du registre électoral indique son nom et la date de réception sur
 
-Art. 57
-Attestation de la qualité d'électeur
-1 Les listes et les cartes de signatures doivent être envoyées pour attestation au préposé au registre des
+chaque liste.
 
-électeurs au plus tard trois mois après la publication du texte ou de l'arrêté soumis à référendum (art. 54,
-1er al., lit. a) [Teneur du 18. 1. 1994] . Le préposé compétent pour donner l'attestation de la qualité d'électeur
-est celui de la commune dont le nom est mentionné sur la liste ou la carte.
-2 Le préposé au registre des électeurs note sur chaque liste et chaque carte le nom de son bureau et la
+Art. 129
+2. Examen et attestation
+1 Le service responsable de la tenue du registre électoral examine si les signataires des listes disposaient
 
-date de réception.
-3 Il examine si les signataires des listes et cartes avaient leur domicile politique dans la commune et
+du droit de vote en matière cantonale et avaient leur domicile politique dans la commune au moment de la
+réception desdites listes.
+2 Il atteste la qualité d'électeur ou d'électrice des signataires. Il raye le nom de tout signataire ne
 
-avaient le droit de vote en matière cantonale au moment de la réception desdites listes et cartes. Il raye
-tout nom de signataire ne remplissant pas ces conditions ou non identifiable, en donnant le motif de la
-radiation, de même que les signatures illisibles, manifestement fausses ou inscrites à plusieurs reprises.
-4 Il atteste la qualité d'électeur des signataires non rayés; il date et signe l'attestation; il ajoute son timbre
+remplissant pas ces conditions ou non identifiable, en donnant le motif de la radiation, de même que les
+signatures illisibles ou manifestement fausses. Si des signatures ont été apposées plusieurs fois, celles en
+surnombre sont rayées.
+3 Les listes de signatures doivent être renvoyées pourvues de l'attestation à leurs expéditeurs au plus tard
 
-ou certifie sa qualité officielle.
-5 L'attestation peut être établie globalement pour plusieurs listes ou cartes.
-6 Les listes et cartes de signatures, pourvues de l'attestation, doivent être renvoyées à leurs expéditeurs
+trois semaines après la date de réception.
+Art. 130
+Remise de la demande de vote populaire
+1 Les listes de signatures pourvues des attestations doivent être remises ou envoyées à la Chancellerie
 
-au plus tard trois semaines après qu'elles auront été reçues.
-Art. 58
-Dépôt de la demande de référendum
-1 Les listes et cartes de signatures pourvues des attestations de la qualité d'électeur doivent être remises
+d'Etat au plus tard 30 jours après l'échéance du délai référendaire.
+2 Une demande de vote populaire ne peut pas être retirée.
+3 Les listes de signatures remises à la Chancellerie d'Etat ne peuvent être ni restituées ni consultées.
 
-à la Chancellerie d'Etat ou envoyées à son adresse d'un bureau de poste suisse par l'un ou plusieurs des
-signataires au plus tard trente jours après l'écoulement du délai référendaire.
-2 Une demande de référendum ne peut pas être retirée.
+Art. 131
+Examen de la demande de vote populaire
+1 La Chancellerie d'Etat examine si la demande de vote populaire satisfait aux conditions de la
 
-3 Les listes et cartes de signatures remises à la Chancellerie ne peuvent être ni restituées ni consultées.
+Constitution et de la législation.
+2 Elle calcule le nombre total des signatures valables.
 
-Art. 59
-Suites de droit
-1 La Chancellerie d'Etat examine si la demande de référendum satisfait aux conditions de la Constitution
+Art. 132
+Constatation de l'aboutissement
+1 Le Conseil-exécutif constate, sur proposition de la Chancellerie d'Etat, que la demande de vote
 
-ou de la législation; elle calcule le nombre total des signatures valables et établit un rapport à l'intention du
-Conseil-exécutif.
-2 Le Conseil-exécutif constate que le référendum a abouti ou non, puis, le cas échéant, ordonne une
+populaire a abouti ou non et ordonne, le cas échéant, la votation populaire.
+2 Dans les autres cas, il constate qu'aucune demande de vote populaire n'a été déposée.
+3 Les arrêtés du Conseil-exécutif selon les alinéas 1 et 2 sont publiés dans les feuilles officielles
 
-votation populaire et publie sa décision.
-3 Si aucune demande de référendum n'est formulée dans le délai prescrit ou s'il est constaté qu'une
+cantonales.
+6.2 Projet populaire (contre-projet citoyen)
+Art. 133
+Objet et forme
+1 Un projet populaire (contre-projet citoyen) peut être présenté conformément aux dispositions de l'article
 
-demande n'a pas abouti valablement, le Conseil-exécutif décide de l'entrée en vigueur du texte concerné.
-2.2 Projet populaire [Titre selon teneur du 18. 1. 1994]
-Art. 59a [Introduit le 18. 1. 1994]
-Principe, contenu
-1 Un projet populaire peut être présenté conformément aux dispositions de la Constitution cantonale [RSB
+63, alinéa 3 de la Constitution cantonale. Il doit être rédigé de toutes pièces.
+2 Un projet populaire (contre-projet citoyen) rédigé en termes généraux doit être invalidé.
 
-101.1].
-2 Il est opposé en bloc au projet du Grand Conseil sous la forme d'un projet rédigé de toutes pièces.
-3 Les articles 53 à 59 s'appliquent par analogie. Les prescriptions particulières ci-après sont réservées.
-
-Art. 59b [Introduit le 18. 1. 1994]
+Art. 134
 Traduction
-Lorsque le projet populaire est présenté dans les deux langues nationales, il y a lieu, avant de
-commencer la récolte de signatures, de soumettre ces textes à la Chancellerie d'Etat qui en vérifie la
-concordance linguistique.
-Art. 59c [Introduit le 18. 1. 1994]
-Conséquences juridiques
-1 Le Conseil-exécutif statue sur l'aboutissement ou le non-aboutissement du projet populaire.
-2 Si le projet populaire a abouti, le Conseil-exécutif le soumet sans retard au Grand Conseil qui statue sur
+1 Lorsqu'un projet populaire (contre-projet citoyen) est présenté dans les deux langues nationales, les
 
-sa validité, dans la mesure du possible, lors de la prochaine session. Les prescriptions sur l'examen de la
-validité des initiatives sont applicables.
-3 L'arrêté du Conseil-exécutif sur l'aboutissement ou le non-aboutissement ainsi que celui du Grand
+deux textes doivent être soumis à la Chancellerie d'Etat avant le début de la collecte des signatures afin
+qu'elle en vérifie la concordance linguistique.
+2 Le projet populaire (contre-projet citoyen) qui n'a pas été soumis au contrôle selon l'alinéa 1 doit être
 
-Conseil statuant sur la validité du projet populaire sont publiés.
-4 Le Grand Conseil peut recommander au corps électoral d'accepter ou de rejeter le projet populaire.
+invalidé si les deux versions linguistiques ne concordent pas.
+Art. 135
+Procédure
+1 Les articles 125 à 132 ainsi que les dispositions particulières ci-après s'appliquent à la procédure.
 
-Art. 59d [Introduit le 18. 1. 1994]
+2 Les listes de signatures indiquent le texte du projet populaire (contre-projet citoyen) et peuvent contenir,
+
+outre des renseignements de nature juridique utiles aux signataires (art. 125, al. 2), des commentaires
+relatifs au projet populaire (contre-projet citoyen).
+Art. 136
+Constatation de la validité, recommandation
+1 Si le projet populaire (contre-projet citoyen) a abouti, le Conseil-exécutif le soumet sans retard au Grand
+
+Conseil qui statue sur sa validité, dans la mesure du possible, lors de la prochaine session. Les
+dispositions sur l'examen de la validité des initiatives sont applicables (art. 59 de la Constitution
+cantonale).
+2 L'arrêté du Grand Conseil statuant sur la validité du projet populaire (contre-projet citoyen) est publié
+
+dans les feuilles officielles cantonales.
+3 Le Grand Conseil peut recommander au corps électoral d'accepter ou de rejeter le projet populaire
+
+(contre-projet citoyen).
+4 Il peut recommander au corps électoral le choix à faire à la question subsidiaire.
+
+Art. 137
 Procédure de vote
-1. avec un seul projet populaire
-Si un seul projet populaire aboutit et qu'il est déclaré valable, le vote a lieu selon la procédure prévue à
-l'article 20.
-Art. 59e [Introduit le 18. 1. 1994]
-2. avec plusieurs projets populaires
-1 En cas de votations comportant plusieurs projets populaires déclarés valables, les questions principales
+1. Généralités
+Le projet populaire (contre-projet citoyen) est opposé en bloc au projet du Grand Conseil. Il est soumis au
+vote populaire en même temps que le projet du Grand Conseil.
+Art. 138
+2. Procédure avec un projet populaire (contreprojet citoyen)
+1 Trois questions figurent sur le bulletin:
 
-et les questions subsidiaires sont soumises au corps électoral sur le même bulletin de vote.
-2 Les questions principales permettent au corps électoral d'indiquer quels projets il accepte ou rejette.
-
-Elles sont formulées comme suit:
 1. Acceptez-vous le projet du Grand Conseil?
-2. Acceptez-vous le projet populaire A?
-3. Acceptez-vous le projet populaire B?
-etc.
+2. Acceptez-vous le projet populaire (contre-projet citoyen)?
+3. Si le projet du Grand Conseil comme le projet populaire (contreprojet citoyen) sont acceptés par
+le peuple, lequel des deux textes doit entrer en vigueur (question subsidiaire): le projet du Grand
+Conseil ou le projet populaire (contre-projet citoyen)?
+2 Pour la réponse à la question subsidiaire, le champ correspondant doit être coché sur le bulletin.
+3 La majorité est déterminée séparément pour chacune des questions.
+4 Si le projet du Grand Conseil et le projet populaire (contre-projet citoyen) sont acceptés, le résultat
 
-3 La majorité est déterminée séparément pour chacune des questions. Les suffrages blancs et les
+donné par les réponses à la question subsidiaire emporte la décision. Le texte qui recueille la majorité des
+voix à cette question entre en vigueur.
+5 En cas d'égalité des voix à la question subsidiaire, la question principale ayant recueilli le plus grand
 
-suffrages nuls ne sont pas pris en considération.
-4 Si deux projets sont acceptés dans les questions principales, le texte qui entre en vigueur est celui qui
+nombre de oui l'emporte. En cas d'égalité de oui dans les questions principales, le plus grand excédent de
+oui dans les questions principales l'emporte.
+Art. 139
+3. Procédure avec plusieurs projets populaires (contre-projets citoyens)
+1 En cas de votation comportant plusieurs projets populaires (contre-projets citoyens) déclarés valables,
 
-l'a emporté dans la question subsidiaire.
-5 Si plus de deux projets sont acceptés dans les questions principales, le texte qui entre en vigueur est
+les questions principales et les questions subsidiaires sont soumises au corps électoral sur le même
+bulletin.
+2 Les questions principales suivantes permettent au corps électoral d'indiquer quels projets il accepte ou
+
+rejette:
+1. Acceptez-vous le projet du Grand Conseil?
+2. Acceptez-vous le projet populaire A (contre-projet citoyen A)?
+3. Acceptez-vous le projet populaire B (contre-projet citoyen B)?
+3 Les questions subsidiaires sont les suivantes:
+
+1. Si le projet du Grand Conseil comme le projet populaire A (contreprojet citoyen A) sont acceptés
+par le peuple, lequel des deux textes doit entrer en vigueur: le projet du Grand Conseil ou le
+projet populaire A (contre-projet citoyen A)?
+2. Si le projet du Grand Conseil comme le projet populaire B (contreprojet citoyen B) sont acceptés
+par le peuple, lequel des deux textes doit entrer en vigueur: le projet du Grand Conseil ou le
+projet populaire B (contre-projet citoyen B)?
+3. Si le projet populaire A (contre-projet citoyen A) comme le projet populaire B (contre-projet
+citoyen B) sont acceptés par le peuple, lequel des deux textes doit entrer en vigueur: le projet
+populaire A (contre-projet citoyen A) ou le projet populaire B (contre-projet citoyen B)?
+4 Pour les réponses aux questions subsidiaires, le champ correspondant doit être coché sur le bulletin.
+5 La majorité est déterminée pour chaque question séparément.
+6 Si deux projets sont acceptés dans les questions principales, le texte qui entre en vigueur est celui qui
+
+l'a emporté dans la question subsidiaire considérée. En cas d'égalité des voix à la question subsidiaire,
+l'article 138, alinéa 5 est applicable.
+7 Si plus de deux projets sont acceptés dans les questions principales, le texte qui entre en vigueur est
 
 celui qui l'a emporté le plus fréquemment dans les questions subsidiaires à considérer; si une égalité
 subsiste, le texte qui entre en vigueur est celui qui a enregistré la plus forte somme de suffrages en sa
 faveur, déterminée sur l'ensemble des questions subsidiaires.
-2.3 Initiative [Titre selon teneur du 18. 1. 1994]
-Art. 60
-Objet et contenu de la proposition
-1 La Constitution cantonale [RSB 101.1] définit les objets sur lesquels peuvent porter les initiatives.
+6.3 Initiative populaire
+Art. 140
+Objet
+Une initiative populaire peut être présentée conformément à l'article 58 de la Constitution cantonale.
+Art. 141
+Unité de la forme et de la matière
+1 Une initiative ne peut être présentée sous la forme conjointe d'une proposition conçue en termes
 
-[Teneur du 18. 1. 1994]
-2 Une initiative ne peut être présentée sous la forme conjointe d'une proposition conçue en termes
+généraux et d'un projet rédigé de toutes pièces.
+2 Lorsque plusieurs objets sont traités dans la même initiative, ils doivent être liés par un rapport
 
-généraux et d'un projet rédigé de toutes pièces. [Teneur du 18. 1. 1994]
-3 Lorsque plusieurs objets sont traités dans la même proposition, il faut qu'il existe un rapport intrinsèque
+intrinsèque.
+Art. 142
+Comité d'initiative
+1 Le comité d'initiative se compose d'au moins sept électeurs ou électrices.
+2 L'initiative doit indiquer les noms et adresses des membres du comité et désigner ceux qui sont habilités
 
-entre eux.
-4 La proposition doit donner le pouvoir au comité d'initiative (art. 61, lettre f) ou à certains de ses membres
-
-de retirer la proposition (clause de retrait).
-Art. 61
-Listes et cartes de signatures
-1. Forme
-Celui qui veut déposer une initiative doit signer une liste ou une carte qui comporte les indications
+à représenter le comité et notamment à retirer l'initiative (clause de retrait).
+Art. 143
+Listes de signatures
+1. Contenu
+L'électeur ou l'électrice qui veut déposer une initiative doit signer une liste qui comporte les indications
 suivantes:
 a
 
-la commune où tous les signataires de la liste ou de la carte ont leur domicile politique;
+la commune dans laquelle tous les signataires de la liste doivent avoir leur domicile politique;
 
 b
 
-le texte intégral de la proposition;
+le titre et le texte intégral de l'initiative;
 
 c
 
-la date de dépôt auprès de la Chancellerie d'Etat (art. 63);
+la date du dépôt des listes de signatures attestée par la Chancellerie d'Etat (art. 145);
 
 d
 
-les noms et adresses d'au moins sept auteurs de l'initiative (comité d'initiative) ainsi que des
-personnes ayant le droit de retirer l'initiative;
+le dernier délai de remise des signatures pour attestation au service responsable de la tenue du
+registre électoral (art. 146, al. 2);
 
 e
 
-l'avertissement que quiconque signe d'un autre nom que le sien propre ou falsifie de toute autre
-manière le résultat de la collecte de signatures se rend punissable de l'infraction définie à l'article
-282 du Code pénal suisse [RS 311.0];
+les noms et adresses d'au moins sept membres du comité d'initiative ainsi que des personnes
+ayant le droit de retirer l'initiative;
 
 f
 
-une clause de retrait qui ne comporte aucune réserve.
-
-Art. 62
-2. Examen préliminaire
-1 Le comité d’initiative, avant de recueillir les signatures, doit soumettre les listes et cartes à l’examen de
-
-la Chancellerie d’Etat; celle-ci est chargée de déterminer si elles sont conformes aux prescriptions légales.
-L’examen préalable de l’initiative régionale au sens de la loi du 13 septembre 2004 sur le statut particulier
-du Jura bernois et sur la minorité francophone du district bilingue de Bienne (loi sur le statut particulier,
-LStP) [RSB 102.1] est réservé. [Teneur du 13. 9. 2004]
-2 Lorsque le titre de l'initiative induit en erreur, contient des éléments de publicité commerciale ou
-
-personnelle ou encore lorsqu'il prête à confusion, il est modifié par décision de la Chancellerie d'Etat.
-3 Lorsque le texte est proposé dans les deux langues nationales, la Chancellerie d'Etat doit examiner la
-
-concordance linguistique des deux textes.
-Art. 63
-3. Dépôt; délai pour recueillir les signatures
-1 Trois exemplaires définitifs des listes et cartes doivent être déposés auprès de la Chancellerie d'Etat
-
-avant le début de la collecte des signatures.
-
-2 Le délai pour demander l'attestation de la qualité d'électeur court dès le jour de ce dépôt (art. 64, 2e al.).
-3 Le comité d'initiative doit indiquer sur les listes et cartes la date du dépôt attestée par la Chancellerie
-
-d'Etat.
-Art. 64
-Signature, attestation de la qualité d'électeur et dépôt
-1 Les articles 56 et 57 s'appliquent par analogie aux signatures de l'initiative et à l'attestation de la qualité
-
-d'électeur des signataires.
-2 Les listes et cartes de signatures doivent toutefois être remises au préposé au registre des électeurs au
-
-plus tard six mois après le dépôt prescrit à l'article 63.
-3 Le comité d'initiative doit remettre les listes et cartes de signatures, pourvues de l'attestation de la
-
-qualité d'électeur, à la Chancellerie d'Etat ou les envoyer à son adresse auprès d'un bureau de poste
-suisse au plus tard sept mois après le dépôt prescrit à l'article 63.
-4 Les listes et cartes de signatures remises à la Chancellerie d'Etat ne peuvent être ni restituées ni
-
-consultées.
-Art. 65 [Teneur du 4. 2. 1985]
-Examen par la Chancellerie d'Etat et le Conseil-exécutif; transmission [Titre marginal selon teneur du 4. 2.
-1985]
-1 La Chancellerie d'Etat examine si les listes et les cartes de signatures ainsi remises correspondent à
-
-celles déposées, si elles ont été remises à temps et si les conditions de forme sont remplies, elle calcule le
-total des signatures valables et établit un rapport à l'intention du Conseil-exécutif.
-2 Le Conseil-exécutif constate l'aboutissement de l'initiative et la soumet au Grand Conseil dans un délai
-
-de 12 mois. Au cas où il présente un contre-projet, ce délai sera porté à 18 mois.
-Art. 65a [Teneur du 18. 1. 1994]
-Publication
-L'arrêté du Conseil-exécutif constatant l'aboutissement ou le non-aboutissement ainsi que celui du Grand
-Conseil statuant sur la validité de l'initiative sont publiés.
-Art. 65b
-... [Abrogé le 18. 1. 1994]
-Art. 65c
-... [Abrogé le 18. 1. 1994]
-Art. 66
-Retrait
-1 Lorsque l'initiative est présentée sous la forme d'une proposition conçue en termes généraux, le retrait
-
-est possible tant que le Grand Conseil n'y a pas donné suite de lui-même.
-2 Dans les autres cas, le retrait est possible jusqu'au moment de la votation populaire.
-
-VI. Organisation
-1. Autorités
-Art. 67
-Conseil-exécutif
-1 Le Conseil-exécutif exerce la haute surveillance sur le déroulement des votations et élections
-
-cantonales et fédérales.
-2 Il édicte les ordonnances et les directives nécessaires à l’exécution de la présente loi, il fixe la date des
-
-votations et élections et il valide les résultats des votations et élections pour autant qu’aucune autre
-autorité ne soit compétente en la matière. [Teneur du 10. 4. 2008]
-Art. 68
-
-Chancellerie d'Etat
-1 La Chancellerie d'Etat remet en temps utile aux préfectures les documents nécessaires à l'exercice des
-
-droits politiques ainsi qu'à l'organisation des votations et élections cantonales et fédérales, à charge pour
-les préfectures de les distribuer aux organes de communes et aux électeurs.
-2 Elle veille aux publications prescrites.
-3 Assistée des préfets, elle surveille le déroulement des votations et élections cantonales et fédérales et
-
-elle donne aux préfectures et aux bureaux électoraux les renseignements juridiques et les directives utiles.
-4 Elle détermine ou contrôle les résultats des votations et élections et s'occupe des communiqués et
-
-rapports prescrits.
-5 Lorsqu'il est nécessaire de recompter les bulletins de vote ou les bulletins électoraux d'une
-
-circonscription, la Chancellerie d'Etat peut exiger du Conseil communal qu'il lui attribue des auxiliaires.
-Art. 69
-Préfet
-1 Le préfet fait parvenir sans retard aux communes le matériel de vote et d'élection qu'il reçoit de la
-
-Chancellerie d'Etat.
-2 Il examine les listes de candidats et les candidatures, dans la mesure où elles doivent lui être remises,
-
-et fait éliminer les vices.
-3 Il surveille la préparation et le déroulement des votations et élections dans son arrondissement
-
-administratif [Teneur du 28. 3. 2006] et il donne aux organes des communes les renseignements juridiques
-et les directives utiles.
-4 Il reçoit les démissions et il indique à la Chancellerie d'Etat les élections complémentaires nécessaires.
-
-Art. 70
-Conseil communal
-1 Dans chaque commune municipale ou commune mixte, le Conseil communal remplit les tâches
-
-suivantes:
-a
-
-il tient à jour le registre des électeurs;
-
-b
-
-il distribue, en temps utile, le matériel de vote aux électeurs;
-
-c
-
-il met à disposition les locaux de vote équipés;
-
-d
-
-il désigne les membres des bureaux électoraux et le cas échéant leur verse une indemnité;
-
-e
-
-il veille à ce que les opérations de dépouillement des élections et votations se déroulent de façon
-rapide et sûre.
-
-2 Lorsqu'une petite commune est englobée dans une autre circonscription électorale (art. 74, 2e al.), le
-
-Conseil-exécutif détermine dans quelle mesure ces tâches incombent encore à son Conseil communal.
-Art. 71
-Bureaux électoraux
-1. Désignation et tâches
-1 Les votations et élections sont placées, dans chaque circonscription électorale, sous la direction d'un
-
-bureau électoral composé d'au moins cinq membres nommés par le Conseil communal.
-2 Le règlement communal détermine si le bureau électoral ou certains de ses membres forment une
-
-commission permanente nommée pour une période déterminée ou si le bureau doit être renouvelé
-intégralement ou partiellement, lors de chaque votation ou élection.
-3 Lors de la désignation des membres du bureau électoral, la constellation politique de la commune sera
-
-respectée. Les personnes choisies seront personnellement informées par écrit de leur nomination. En
-outre, la composition du bureau électoral sera publiée selon les formes prévues par l'usage local.
-4 Le bureau électoral maintient l'ordre et la tranquillité dans le local de vote, il empêche tout acte illicite et
-
-il détermine le résultat du scrutin.
-Art. 72
-2. Membres permanents
-
-Les membres permanents des bureaux électoraux doivent exercer leur charge ou être disponibles à
-toutes les votations et élections ayant lieu dans leur circonscription électorale pendant la durée de leur
-mandat. Au moins un membre permanent du bureau doit assister en permanence aux opérations de
-dépouillement.
-Art. 73
-3. Membres non permanents
-1 Les membres non permanents sont nommés pour chaque scrutin parmi les électeurs de la commune.
-2 Tout électeur est obligé d'assumer, périodiquement et selon les besoins, la charge de membre non
-
-permanent d'un bureau électoral. [Teneur du 16. 3. 1998]
-3 La récusation est possible pour les motifs suivants: [Alinéas 3 et 4, introduits le 16. 3. 1998]
-
-a
-
-charge de juge permanent,
-
-b
-
-charge de procureur,
-
-c
-
-âge de 60 ans révolus,
-
-d
-
-maladie ou autres circonstances importantes qui empêchent la personne désignée d'exercer ses
-fonctions ou qui excluent qu'elle y soit contrainte.
-
-4 La demande de récusation doit être adressée par écrit au conseil communal dans les dix jours à
-
-compter de la réception de l'avis de nomination ou du moment où le motif de récusation est apparu. La
-procédure est régie par la loi sur les communes [RSB 170 .11]. [Alinéas 3 et 4, introduits le 16. 3. 1998]
-2. Organisation
-Art. 74
-Circonscriptions électorales
-1 Chaque commune municipale ou mixte forme, pour toute votation ou élection, une circonscription
-
-électorale.
-2 Le Conseil-exécutif peut, par voie d'ordonnance, partager une commune en plusieurs circonscriptions
-
-électorales ou l'attribuer à une autre circonscription électorale. Les communes concernées doivent être
-entendues au préalable. [Teneur du 19. 11. 2007]
-3 L'article 76 est réservé.
-4 L'alinéa 1 s'applique obligatoirement pour les votations populaires régionales au sens de l'article 138,
-
-alinéa 4 et de l'article 149 de la loi du 16 mars 1998 sur les communes (LC) [RSB 170.11]. [Introduit le 19.
-11. 2007]
-
-Art. 75
-Locaux de vote
-1 Dans chaque circonscription électorale, les communes mettent à disposition au moins un local et les
-
-urnes nécessaires, si possible dans un bâtiment public.
-2 Aucune propagande ne doit être faite à l'intérieur des locaux de vote. Il est en particulier interdit de
-
-distribuer, afficher ou déposer des appels ou des consignes de vote ou d'élection.
-3 Le bureau doit expulser toute personne qui, à l'intérieur ou à l'extérieur du local, importune les électeurs
-
-ou trouble les opérations.
-Art. 76
-Registre des électeurs
-1 Le Conseil communal de chaque commune municipale ou mixte surveille la tenue du registre des
-
-électeurs ayant leur domicile politique (art. 6) dans la commune.
-2 Le registre des électeurs est l'unique document sur la base duquel le droit de vote peut être exercé.
-3 Toute inscription ou radiation y est portée d'office au fur et à mesure.
-4 Avant une votation ou une élection, les inscriptions doivent y être portées jusqu'au cinquième jour qui
-
-précède le scrutin, lorsqu'il est certain que les conditions de participation à la votation ou l'élection seront
-remplies le jour du scrutin.
-
-5 Le registre des électeurs peut être consulté par tout électeur.
-
-Art. 76a [Introduit le 31. 3. 2009]
-Registre électoral des Suisses et Suissesses de l’étranger
-1 Pour l’exercice des droits politiques des Suisses et des Suissesses de l’étranger, un registre électoral
-
-est tenu de manière décentralisée; il doit être harmonisé et informatisé dans tout le canton.
-2 Le Conseil-exécutif règle les détails par voie d’ordonnance.
-
-Art. 77
-Matériel de vote [Teneur du 18. 1. 1994]
-1 Avant toute votation ou élection, chaque électeur et électrice recevra les documents suivants: [Teneur
-
-du 18. 1. 1994]
-
-a
-
-une carte de légitimation; [Teneur du 18. 1. 1994]
-
-b
-
-les textes soumis à votation accompagnés d'un commentaire bref et objectif du Grand Conseil,
-qui tienne également compte des arguments des opposants;
-
-c
-
-les bulletins de vote;
-
-d
-
-pour les élections selon le mode majoritaire, un bulletin électoral officiel, et en plus, pour l’élection
-du Conseil-exécutif et des membres bernois du Conseil des Etats, une liste portant les noms des
-personnes dont l’élection est proposée; [Teneur du 17. 11. 2008]
-
-e
-
-pour les élections selon le mode proportionnel, un jeu complet de bulletins imprimés portant les
-noms des candidats, un bulletin sans impression et la notice explicative (art. 22, 2e al. et art. 30);
-
-f
-
-une enveloppe-réponse pour le vote par correspondance. [Introduite le 5. 11. 1990]
-
-2 Les documents au sens de l’alinéa 1, lettres a à e sont fournis par le canton, l’enveloppe-réponse au
-
-sens de l’alinéa 1, lettre f par la commune. Les communes peuvent affranchir préalablement l’envelopperéponse (correspondance commerciale-réponse). [Teneur du 18. 4. 2005]
-3 Les communes peuvent éditer les cartes de légitimation à leurs frais. [Teneur du 18. 4. 2005]
-4 Lorsque des circonstances particulières le justifient, le Conseil-exécutif peut ordonner que seule la carte
-
-de légitimation soit envoyée aux électeurs et que le bulletin de vote ou le bulletin électoral officiel soit
-donné à ces derniers dans le local de vote contre remise de la carte de légitimation. Dans ce cas, l'emploi
-des bulletins électoraux non officiels n'est pas autorisé. [Ancien alinéa 3]
-Art. 77a [Teneur du 18. 1. 1994]
-Autres bulletins électoraux [Teneur du 17. 11. 2008]
-1 Les bulletins électoraux non officiels dans les élections d’autorités d’arrondissement selon le mode
-
-majoritaire [Teneur du 17. 11. 2008] et les bulletins électoraux supplémentaires préimprimés dans les
-élections selon le mode proportionnel [Teneur du 17. 11. 2008] sont envoyés conjointement avec les
-documents de propagande électorale (art. 77c).
-2 Lorsqu'il n'est pas envoyé de documents de propagande électorale, le matériel de vote non officiel est
-
-joint au matériel de vote officiel.
-Art. 77b [Teneur du 18. 1. 1994]
-Documents de propagande électorale
-1. Envoi
-1 Pour les élections énumérées ci-après, les électeurs et les électrices reçoivent les documents de
-
-propagande électorale de tous les participants, selon la procédure fixée à l'article 77c: [Teneur du 10. 3.
-1997]
-
-a
-
-élection au Conseil national,
-
-b
-
-élection au Conseil des Etats,
-
-c
-
-élection du Grand Conseil,
-
-d
-
-élection du Conseil-exécutif, [Teneur du 13. 9. 2004]
-
-e
-
-élection des autorités d’arrondissement, [Teneur du 28. 3. 2006]
-
-f
-
-élection du Conseil du Jura bernois. [Introduite le 13. 9. 2004]
-
-2 Les scrutins de ballottage ne donnent pas lieu à l'envoi de documents de propagande électorale.
-
-Art. 77c [Ancien article 77b, teneur du 18. 1. 1994]
-2. Procédure
-1 Les participants annoncent aux préfectures qu'ils prennent part à l'envoi groupé. Les règles suivantes
-
-s'appliquent aux délais d'annonce: [Teneur du 10. 3. 1997]
-a
-
-élections concomitantes de renouvellement général du Conseil national et du Conseil des Etats,
-ainsi que du Grand Conseil, du Conseil-exécutif et du Conseil du Jura bernois:
-le délai est le même que celui fixé pour le dépôt des candidatures lors d’une élection selon le
-mode proportionnel; [Teneur du 13. 9. 2004]
-
-b
-
-élections complémentaires au Conseil des Etats et au Conseil-exécutif:
-le délai est fixé par le Conseil-exécutif en même temps qu'il ordonne l'élection;
-
-c
-
-élection des autorités d’arrondissement:
-le délai est fixé par le préfet ou la préfète compétente. [Teneur du 28. 3. 2006]
-
-2 Tous les participants qui se présentent à l'élection dans le cercle électoral ont le droit de prendre part à
-
-l'envoi groupé.
-3 L'envoi groupé est réalisé dans les mêmes conditions pour tous ceux qui y participent.
-4 Les préfectures fixent les modalités des préparatifs et du déroulement de l'envoi groupé. Elles travaillent
-
-en collaboration avec les communes. [Teneur du 10. 3. 1997]
-5 Les participants peuvent être exclus de l'envoi groupé [Alinéa 5 introduit le 10. 3. 1997]
-
-a
-
-s'ils ont omis de s'annoncer ou l'ont fait tardivement,
-
-b
-
-s'ils ont livré tardivement les documents de propagande électorale ou ne les ont pas livrés au bon
-endroit,
-
-c
-
-si les documents de propagande électorale ne répondent pas aux exigences fixées par les
-autorités ou
-
-d
-
-si les documents de propagande électorale comportent une publicité commerciale ou des listes
-destinées à la collecte de signatures.
-
-Art. 77d [Ancien article 77c]
-3. Financement
-1 Les communes supportent les frais d'envoi des documents de propagande électorale lors des élections
-
-citées à l'article 77 b.
-2 Le canton [Teneur du 14. 12. 2004] verse aux communes des subventions pour les frais causés par les
-
-élections énumérées à l'article 77b, 1er alinéa, lettres a à d. [Teneur du 10. 3. 1997]
-3 Le Conseil-exécutif fixe les modalités de détail.
-
-Art. 78
-Ordonnances
-Le Conseil-exécutif édicte des ordonnances sur:
-a
-
-les obligations et compétences particulières de la Chancellerie d'Etat, des préfets, des Conseils
-communaux, des préposés au registre des électeurs ainsi que des bureaux électoraux commis
-lors des votations et élections,
-
-b
-
-l'établissement et la tenue du registre des électeurs.
-
-Art. 79
-Dépouillement anticipé
-1 Le Conseil-exécutif peut habiliter les communes à ouvrir les urnes en vue du dépouillement, le jour de
-
-l’élection ou de la votation, à 8 heures et la veille, de 8 à 18 heures. [Teneur du 31. 3. 2009]
-2 Dans ce cas, le secret du vote doit être sauvegardé.
-
-Art. 80
-Délais
-1. Computation
-1 Lorsqu'un délai se compte par jour et qu'il faut le communiquer aux participants, il commence à courir le
-
-jour suivant celui de la communication.
-2 Lorsque le délai ne doit pas être communiqué aux participants, il court dès le jour suivant celui où il est
-
-fixé.
-3 Lorsque le délai échoit un samedi, un dimanche ou un autre jour reconnu férié par le droit cantonal, le
-
-délai échoit le jour ouvrable suivant.
-Art. 81
-2. Observation, prolongation, forclusion
-1 Les pièces écrites doivent être remises à l'autorité au plus tard le dernier jour du délai ou avoir été
-
-envoyées à leur intention ce jour-là d'un bureau de poste suisse.
-2 Un délai légal ne peut être prolongé. Un délai fixé par une autorité peut être prolongé si des motifs
-
-suffisants le justifient et si un participant requiert cette prolongation avant l'échéance.
-3 L'autorité qui fixe un délai avertit simultanément les participants des suites légales du retard; en cas de
-
-retard, il est seulement tenu compte des suites légales ayant fait l'objet de l'avertissement.
-Art. 82
-Gratuité des actes accomplis dans le cadre de la présente loi
-1 Il ne peut être prélevé aucun émolument pour les actes prévus par la présente loi aux articles 67 à 73,
-
-ainsi que par ses dispositions d'exécution, accomplis par les autorités et le préposé au registre des
-électeurs. Le canton [Teneur du 14. 12. 2004] et les communes supportent les frais de leurs actes
-respectifs.
-2 L'article 95 s'applique aux frais occasionnés par les recours.
-
-VII. Procédure et dispositions pénales
-1. Enquête officielle
-Art. 83
-Sur requête
-1 Tout membre d'un bureau électoral ou trois électeurs peuvent demander au plus tard trois jours après le
-
-scrutin le réexamen des bulletins de vote ou des bulletins électoraux de leur circonscription, en adressant
-une requête motivée au Conseil-exécutif.
-2 S'il se révèle que la demande de réexamen est justifiée, la Chancellerie d'Etat y procède; ce réexamen
-
-est alors concluant pour la détermination du résultat de l'élection ou de la votation dans la circonscription
-électorale concernée, et il est communiqué aux requérants.
-Art. 84
-D'office
-1 Le Conseil-exécutif ordonne de son propre chef une enquête officielle lorsqu'il a connaissance
-
-d'irrégularités survenues lors d'une votation, d'une élection, d'un référendum ou d'une initiative populaire.
-2 Il prend les mesures adéquates pour éliminer les vices constatés, si possible avant la clôture de la
-
-procédure de vote ou d'élection.
-Art. 85
-Procédure et frais
-1 La procédure d'enquête se déroule conformément aux dispositions de la loi sur la procédure et la
-
-juridiction administratives [RSB 155.21]. [Teneur du 5. 11. 1990]
-2 Les frais d'enquête peuvent être mis partiellement ou totalement à la charge de la commune dont les
-
-organes sont responsables des irrégularités constatées.
-2. Recours
-
-Art. 86
-Voies de recours
-1. Recours en matière de droit de vote
-1 Les décisions des autorités communales ou cantonales qui violent le droit de vote peuvent faire l'objet
-
-d'un recours portant notamment sur [Teneur du 18. 1. 1994]
-a
-
-l'inscription au registre des électeurs;
-
-b
-
-l'omission, le refus ou la radiation d'une inscription au registre des électeurs;
-
-c
-
-le refus de mettre à disposition le matériel nécessaire au vote par correspondance ou le retard
-quant à cette remise;
-
-d
-
-... [Abrogé(e) le 5. 11. 1990]
-
-e
-
-la radiation d'un nom sur les listes ou cartes de signatures pour un référendum, un projet
-populaire ou une initiative; [Teneur du 18. 1. 1994]
-
-f
-
-un retard ou des vices quant à l'attestation de la qualité d'électeur;
+l'avertissement que toute personne qui, en particulier, signe d'un nom autre que le sien ou falsifie
+de toute autre manière le résultat de la collecte de signatures est punissable;
 
 g
 
-la modification du titre d'une initiative par la Chancellerie d'Etat, selon l'article 62, 2e alinéa.
+une clause de retrait.
 
-2 ... [Abrogé(e) le 5. 11. 1990]
+Art. 144
+2. Examen préalable
+1 Le comité d'initiative soumet, avant de recueillir les signatures, les listes à la Chancellerie d'Etat qui
 
-Art. 87
-2. Recours en matière de votation
-Le recours en matière de votation a pour but de faire valoir que les autorités communales ou cantonales
-ont violé les dispositions légales lors de la préparation ou du déroulement d'une votation ou lors de la
-détermination des résultats d'un scrutin.
-Art. 88
-3. Recours en matière électorale
-1 Le recours en matière électorale a pour but de faire valoir que les autorités communales ou cantonales
+examine si elles sont conformes aux dispositions légales.
+2 Lorsque le titre de l'initiative induit en erreur, contient des éléments de publicité commerciale ou
 
-ont violé les dispositions légales lors de la préparation ou du déroulement d'une élection ou lors de la
-détermination des résultats d'un scrutin.
-2 Le recours en matière électorale permet également de faire valoir qu'une personne élue ne peut
+personnelle ou prête à confusion, la Chancellerie d'Etat le modifie par voie de décision.
+3 Lorsque l'initiative est présentée dans les deux langues nationales, la Chancellerie d'Etat contrôle la
 
-accepter son mandat ou ne peut plus continuer à l'exercer pour cause d'incompatibilité. [Introduit le 5. 11.
-1990]
-3 Celui qui est concerné par la décision constatant l'incompatibilité a également qualité pour former
+concordance linguistique des deux textes.
+Art. 145
+3. Dépôt et délai de collecte des signatures
+1 Trois exemplaires définitifs des listes de signatures doivent être déposés auprès de la Chancellerie
 
-recours en matière électorale. [Introduit le 5. 11. 1990]
-Art. 89
-Droit d'interjeter recours; délai
-1 Quiconque est particulièrement atteint [Teneur du 10. 4. 2008] par une décision relative à une élection ou
+d'Etat avant le début de la collecte des signatures.
+2 Le délai pour la collecte des signatures court dès le jour du dépôt des exemplaires définitifs des listes de
 
-votation et a un intérêt digne de protection à ce qu'elle soit abrogée ou modifiée, est habilité à interjeter
-recours en matière de droit de vote. Tout électeur peut déposer un recours relatif à une votation ou
-élection.
-2 Le recours doit être formé [Teneur du 10. 4. 2008] dans les trois jours qui suivent la découverte du motif
+signatures (art. 58, al. 2 de la Constitution cantonale, art. 146, al. 2).
+Art. 146
+Signature et attestation de la qualité d'électeur ou d'électrice
+1 Les articles 126 à 129 s'appliquent à la signature des listes et à l'attestation de la qualité d'électeur ou
 
-du recours, et au plus tard trois jours après la publication des résultats de la votation ou de l'élection.
-[Teneur du 5. 11. 1990]
+d'électrice.
+2 Les listes de signatures doivent toutefois être remises au service responsable de la tenue du registre
 
-Art. 90 [Teneur du 5. 11. 1990]
-Mémoire de recours
-L'état de fait sera brièvement décrit dans le mémoire de recours. En cas de recours en matière de
-votation ou en matière électorale au sens des articles 87 et 88, 1er alinéa, il faut rendre en outre plausible
-que les irrégularités alléguées, en raison de leur nature et de leur ampleur, ont influé de manière
-déterminante sur le résultat du scrutin.
-Art. 91 [Teneur du 10. 4. 2008]
-Instruction du recours [Teneur du 10. 4. 2008]
+électoral au plus tard six mois après leur dépôt à la Chancellerie d'Etat (art. 145, al. 1).
+Art. 147
+Remise des listes de signatures
+1 Le comité d'initiative doit remettre ou envoyer les listes de signatures pourvues des attestations à la
 
-Si le Conseil-exécutif est instance de recours, l’instruction du recours incombe à la Chancellerie d’Etat. Si
-des opérations de la Chancellerie d’Etat sont attaquées ou que cette dernière paraisse prévenue en raison
-d’une autre forme de collaboration, l’instruction du recours incombe à la Direction de la justice, des affaires
-communales et des affaires ecclésiastiques.
-Art. 92
-Décision
-1. Recours en matière de droit de vote
-1 En cas de recours en matière de droit de vote, [Alinéa 1 selon teneur du 10. 4. 2008]
+Chancellerie d'Etat au plus tard sept mois après leur dépôt (art. 145, al. 1).
+2 Les listes de signatures remises à la Chancellerie d'Etat ne peuvent être ni restituées ni consultées.
 
-a
+Art. 148
+Examen de l'aboutissement de l'initiative
+1 La Chancellerie d'Etat examine si les listes de signatures remises correspondent à celles déposées et si
 
-le Tribunal administratif tranche lorsque la contestation porte sur le droit de vote en matière
-cantonale seulement, et
+elles ont été remises à temps.
+2 Elle détermine le total des signatures valables.
 
-b
+Art. 149
+Constatation de l'aboutissement et transmission de l'initiative au Grand Conseil
+1 Le Conseil-exécutif constate, sur proposition de la Chancellerie d'Etat, que l'initiative a abouti ou non
 
-le Conseil-exécutif tranche en qualité de dernière instance cantonale lorsque la contestation
-porte sur le droit de vote en matière fédérale.
+dans un délai d'un mois à compter de la remise de l'initiative à la Chancellerie d'Etat (art. 147, al. 1).
+2 Il soumet l'initiative qui a abouti dans un délai de douze mois au Grand Conseil. Au cas où il présente un
 
-2 Lorsque le recours en matière de droit de vote est formé avant le jour du scrutin, la décision doit être
+contre-projet, ce délai est porté à 18 mois.
+Art. 150
+Décision sur la validité et l'acceptation ou le rejet de l'initiative par le Grand Conseil
+Le Grand Conseil dispose d'un délai de six mois à compter de la date à laquelle l'initiative lui a été
+transmise pour statuer sur sa validité et décider s'il l'accepte ou la rejette.
+Art. 151
+Initiative revêtant la forme d'un projet rédigé de toutes pièces
+Si l'initiative revêt la forme d'un projet rédigé de toutes pièces, le délai selon l'article 150 est prolongé de
+six mois si le Grand Conseil décide de son propre chef d'opposer un contre-projet à l'initiative.
 
-rendue à temps pour déployer ses effets lors du scrutin. Si la contestation porte sur le droit de vote en
-matière fédérale, le Conseil-exécutif rend sa décision dans les dix jours à compter de la réception du
-recours. [Teneur du 10. 4. 2008]
-3 Le Tribunal administratif ou le Conseil-exécutif [Teneur du 10. 4. 2008] prend les décisions nécessaires à
+Art. 152
+Initiative conçue en termes généraux
+Si l'initiative est conçue en termes généraux, le délai selon l'article 150 est prolongé de six mois si le
+Grand Conseil décide, contre la proposition du Conseil-exécutif, d'accepter l'initiative ou de lui opposer un
+contre-projet.
+Art. 153
+Respect des délais
+Si, à l'expiration du délai, le Grand Conseil n'a pas arrêté sa décision concernant l'initiative ou un éventuel
+contre-projet, le Conseil-exécutif ordonne la votation populaire sur l'initiative.
+Art. 154
+Délai de mise en oeuvre d'une initiative conçue en termes généraux
+Si le corps électoral accepte une initiative conçue en termes généraux, le Grand Conseil dispose d'un
+délai de deux ans pour arrêter l'acte demandé par l'initiative.
+Art. 155
+Publication
+L'arrêté du Conseil-exécutif constatant l'aboutissement ou le non-aboutissement ainsi que celui du Grand
+Conseil statuant sur la validité de l'initiative sont publiés dans les feuilles officielles cantonales.
+Art. 156
+Retrait de l'initiative
+1. En général
+1 Lorsqu'elle est conçue en termes généraux, l'initiative peut être retirée tant que le Grand Conseil n'a pas
 
-l'élimination des vices qui ont donné lieu à la procédure de recours.
-Art. 93
-2. Recours en matière de votation et d'élection
-2.1 Concernant les votations et élections cantonales
-1 Le Tribunal administratif tranche les recours en matière de votation et d’élection lorsque la préparation,
+décidé d'élaborer le projet demandé.
+2 Dans les autres cas, elle peut être retirée avant que la date de la votation populaire soit fixée.
+3 Le retrait doit être communiqué par écrit à la Chancellerie d'Etat.
+4 Le Conseil-exécutif prend acte du retrait de l'initiative et en informe le Grand Conseil. L'arrêté du
 
-le déroulement ou le résultat du scrutin cantonal sont en cause, ou que des motifs d’incompatibilité sont
-invoqués lors d’une élection cantonale. [Teneur du 10. 4. 2008]
-2 Le recours en matière de votation ou d’élection est irrecevable contre des actes (opérations et
+Conseil-exécutif est publié dans les feuilles officielles cantonales.
+Art. 157
+2. Retrait conditionnel
+1 Lorsque le Grand Conseil oppose un contre-projet soumis à la votation facultative à une initiative
 
-décisions) du Grand Conseil et du Conseil-exécutif. [Teneur du 10. 4. 2008]
-3 ... [Abrogé le 10. 4. 2008]
+revêtant la forme d'un projet rédigé de toutes pièces, le retrait de l'initiative peut être soumis à la condition
+que le vote populaire ne soit pas demandé ou qu'une telle demande n'aboutisse pas.
+2 Le retrait conditionnel doit être déclaré dans les dix jours suivant l'adoption du contre-projet par le Grand
 
-Art. 94
-2.2 Concernant les votations et élections fédérales
-1 Le Conseil-exécutif tranche dans les dix jours à compter de la réception du recours lorsque la
+Conseil.
+3 Si la demande de vote populaire concernant le contre-projet aboutit, la votation porte sur l'initiative et le
 
-préparation, le déroulement ou les résultats d’une votation fédérale ou d’une élection au Conseil national
-sont contestés. Il statue en qualité de dernière instance cantonale. [Teneur du 10. 4. 2008]
-2 Le recours en matière de votation et d’élection est irrecevable contre des actes (opérations et décisions)
+contre-projet. Un projet populaire (contre-projet citoyen) est exclu.
+Art. 158
+Initiative avec contre-projet
+La procédure de vote sur une initiative avec contre-projet est régie par les articles 137 et 138 applicables
+par analogie.
+7. Surveillance et voies de droit
+7.1 Dénonciation et enquête officielle
+Art. 159
+Dénonciation
+1 Toute personne peut dénoncer au Conseil-exécutif des irrégularités ou des vices survenus lors d'une
 
-du Grand Conseil et du Conseil-exécutif. [Teneur du 10. 4. 2008]
-3 Le Conseil-exécutif notifie sa décision conformément aux dispositions de la loi fédérale sur la procédure
+votation ou d'une élection, ou en rapport avec une demande de vote populaire ou une initiative populaire.
 
-administrative [RS 172.021] et en communique un exemplaire à la Chancellerie fédérale.
-Art. 95
-Autres dispositions de procédure; frais
-1 Sous réserve des dispositions qui suivent, les prescriptions de la loi sur la procédure et la juridiction
+2 Le Conseil-exécutif ordonne une enquête officielle si les irrégularités ou les vices dénoncés sont graves
 
-administratives [RSB 155.21] sont applicables aux procédures. [Teneur du 18. 1. 1994]
-2 Pour les procédures devant le Conseil-exécutif selon l'article 92, 1er alinéa, lettre b, et l'article 94, le droit
+ou s'ils ne sont pas manifestes.
+3 Il prend les mesures adéquates pour éliminer les vices constatés, si possible avant la clôture de la
 
-cantonal n'est applicable que pour autant qu'aucune disposition fédérale ne prime (art. 83 de la loi fédérale
-sur les droits politiques [RS 161.1]).
-3 ... [Abrogé le 10. 4. 2008]
-4 La procédure de recours est gratuite. Lorsqu'il s'agit de recours dilatoires ou contraires à la bonne foi
+procédure de votation ou d'élection.
+Art. 160
+Procédure et frais
+1 La procédure d'enquête se déroule conformément aux dispositions de la loi du 23 mai 1989 sur la
 
-[Teneur du 10. 4. 2008] , les frais peuvent être mis à la charge du recourant. [Ancien alinéa 3]
-5 L'article 85, 2e alinéa, s'applique également aux frais de la procédure de recours. [Ancien alinéa 4]
+procédure et la juridiction administratives (LPJA) [RSB 155.21].
+2 Les frais d'enquête peuvent être mis partiellement ou totalement à la charge de la commune dont les
 
-3. Dispositions pénales
-Art. 96
+organes sont responsables des irrégularités constatées.
+7.2 Voies de droit
+Art. 161
+Droit procédural
+1 En matière de votations et d'élections cantonales, la procédure est régie par la LPJA, sauf disposition
 
-1 Les agents [Teneur du 14. 12. 2004] cantonaux ou communaux ainsi que les membres des autorités
+contraire de la présente loi.
+2 En matière de votations et d'élections fédérales, le droit fédéral est applicable. Dans la mesure où celui-
 
-communales ou des bureaux électoraux qui violent les devoirs de fonction que leur imposent la présente
-loi ou ses dispositions d'application, soit intentionnellement soit par négligence grave, seront punis de
-l'amende [Teneur du 14. 12. 2004] .
-2 Quiconque refuse sans motif de récusation d'assumer la charge de membre non permanent d'un bureau
+ci ne contient pas de règles relatives à la procédure de recours devant le Conseil-exécutif, les dispositions
+de la présente loi et, à titre supplétif, celles de la LPJA s'appliquent par analogie.
+Art. 162
+Recours
+1. Objet
+1 Le recours est possible en matière de votations et d'élections, y compris contre les décisions relatives
 
-électoral sera puni d'une amende de 500 francs au plus. [Teneur du 16. 3. 1998]
-3 Sont réservées les dispositions du Code pénal suisse [RS 311.0] sur les infractions contre les devoirs de
+au droit de vote et sur les questions d'incompatibilité.
+2 Le recours contre des actes du Grand Conseil et du Conseil-exécutif est irrecevable. Dans ce cas, le
 
-fonction et les délits contre la volonté populaire.
-VIII. Dispositions transitoires et finales
-Art. 97
-Elections du Grand Conseil et du Conseil-exécutif
-Le renouvellement intégral du Grand Conseil et du Conseil-exécutif aura lieu selon les présentes
-dispositions en 1982 pour la première fois.
-Art. 98
-Durée du mandat des fonctionnaires et jurés
-La durée du mandat des autorités des districts, des fonctionnaires et des jurés élus par le peuple en 1978
-s'étendra dans tous les cas jusqu'au 31 décembre 1982.
-Art. 99
-Modification du droit en vigueur
-Les textes législatifs suivants sont modifiés:
-1. Loi du 31 janvier 1909 sur l'organisation judiciaire [Abrogée, actuellement L du 11. 6. 2009 sur
-l'organisation des autorités judiciaires et du Ministère public (LOJM); RSB 161.1];
-2. Loi du 20 mai 1973 sur les communes [Abrogée par L du 16. 3. 1998 sur les communes; RSB
-170.11];
-3. Loi du 3 décembre 1971 sur les œuvres sociales [ Abrogée par L du 11. 6. 2001 sur l'aide sociale
-(LASoc); RSB 860.1].
-Art. 100
-Abrogation du droit en vigueur
-Les textes qui suivent sont abrogés:
-1. loi du 30 janvier 1921 concernant les votations et élections populaires;
-2. loi du 28 février 1932 sur la simplification de certaines élections de fonctionnaires;
-3. décret du 10 mai 1921 concernant le mode de procéder aux votations et élections populaires;
-4. décret du 16 février 1970 concernant l'exercice des droits populaires prévus par la Constitution
-cantonale;
-5. décret du 17 février 1970 concernant l'exercice du droit de vote par correspondance;
-6. décret du 2 mars 1870 concernant les demandes en révision de la Constitution ou en
-renouvellement intégral extraordinaire du Grand Conseil;
-7. ordonnance du 25 janvier 1922 concernant les élections au Grand Conseil;
-8. ordonnance du 15 mars 1946 concernant la participation des militaires aux votations et élections
-fédérales, cantonales et communales;
-9. ordonnance du 6 janvier 1961 concernant le vote anticipé en matière fédérale et cantonale.
-Art. 101
+recours au Tribunal fédéral est ouvert (art. 88 de la loi du 17 juin 2005 sur le Tribunal fédéral [LTF]) [RS
+173.110].
+Art. 163
+2. Instance de recours
+1 Le Tribunal administratif connaît des recours en matière de votations et d'élections cantonales en qualité
+
+d'instance cantonale unique.
+2 Il connaît des recours qui concernent le droit de vote en matière communale en qualité d'instance
+
+cantonale unique lorsque la contestation porte également sur le droit de vote en matière cantonale.
+3 Le Conseil-exécutif connaît des recours qui concernent le droit de vote en matière cantonale ou en
+
+matière communale en qualité de dernière instance cantonale lorsque la contestation porte également sur
+le droit de vote en matière fédérale.
+Art. 164
+3. Qualité pour recourir
+1 A qualité pour recourir en matière de votations et d'élections cantonales quiconque est particulièrement
+
+atteint par l'acte attaqué et a un intérêt digne de protection à son annulation.
+2 A également qualité pour recourir quiconque dispose du droit de vote dans le canton.
+
+Art. 165
+4. Délais
+1 Le recours doit être formé dans les trois jours qui suivent la découverte du motif du recours, mais au
+
+plus tard trois jours après la publication des résultats de la votation ou de l'élection (art. 32, al. 3).
+2 Le délai de recours commence à courir le jour qui suit celui de la découverte du motif du recours, de la
+
+notification ou de la publication.
+3 Lorsqu'un acte en relation avec la préparation d'une votation ou d'une élection est contesté et que le
+
+délai de recours de trois jours échoit avant le jour du scrutin, le recours doit être formé contre l'acte
+préparatoire.
+Art. 166
+Décision sur recours
+1 L'instance de recours rejette tout recours en matière de votations et d'élections cantonales sans
+
+approfondir l'examen de l'affaire si elle constate que les irrégularités invoquées ne sont ni d'une nature ni
+d'une importance telles qu'elles ont pu influencer de façon déterminante le résultat de la votation ou de
+l'élection (art. 26, al. 1).
+2 Lorsqu'un recours en matière de votations et d'élections cantonales est déposé avant le jour du scrutin,
+
+la décision doit, dans la mesure du possible, être rendue à temps pour déployer ses effets lors du scrutin.
+3 L'instance de recours rend les décisions nécessaires à l'élimination des vices qui ont donné lieu à la
+
+procédure de recours.
+Art. 167
+Frais
+1 Il n'est pas perçu de frais pour les procédures de recours en matière de votations et d'élections
+
+cantonales, sous réserve des cas de recours dilatoire ou téméraire.
+2 Les frais des enquêtes particulières menées dans le cadre de la procédure de recours peuvent être mis
+
+partiellement ou totalement à la charge de la commune dont les organes sont responsables des
+irrégularités constatées.
+8. Exécution
+Art. 168
+Le Conseil-exécutif édicte les dispositions nécessaires à l'exécution de la présente loi.
+9. Dispositions pénales
+Art. 169
+1 Les agents et agentes du canton et des communes ainsi que les membres des autorités communales
+
+ou des bureaux électoraux qui violent intentionnellement les devoirs de fonction que leur imposent la
+présente loi ou ses dispositions d'application ou qui les violent gravement par négligence seront punis de
+l'amende.
+2 Quiconque refuse d'assumer la charge de membre non permanent d'un bureau électoral sans pouvoir
+
+faire valoir un des motifs d'exemption selon l'article 37, alinéa 3 sera puni d'une amende de 1000 francs au
+plus.
+10. Dispositions finales
+Art. 170
+Modification d'actes législatifs
+Les actes législatifs suivants sont modifiés:
+1. Loi du 13 septembre 2004 sur le statut particulier du Jura bernois et sur la minorité francophone
+du district bilingue de Bienne (Loi sur le statut particulier, LStP) [RSB 102.1]:
+2. Loi du 8 novembre 1988 sur le Grand Conseil (LGC) [RSB 151.21]:
+3. Loi du 28 mars 2006 sur les préfets et les préfètes (LPr) [RSB 152.321]:
+4. Loi du 23 mai 1989 sur la procédure et la juridiction administratives (LPJA) [RSB 155.21]:
+5. Loi du 16 mars 1998 sur les communes (LCo) [RSB 170.11]:
+6. Loi du 1er février 2012 sur la protection de l'enfant et de l'adulte (LPEA) [RSB 213.316]:
+7. Loi du 16 septembre 1992 sur les subventions cantonales (LCSu) [RSB 641.1]:
+Art. 171
+Abrogation d'actes législatifs
+
+Les actes législatifs suivants sont abrogés:
+1. loi du 5 mai 1980 sur les droits politiques (LDP) (RSB 141.1),
+2. décret du 5 mai 1980 sur les droits politiques (DDP) (RSB 141.11).
+Art. 172
 Entrée en vigueur
-Le Conseil-exécutif fixe la date de l'entrée en vigueur de la présente loi [1. 1. 1981].
-Berne, 5 mai 1980
-
+Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
+Berne, le 5 juin 2012
 Au nom du Grand Conseil,
-le président: Krähenbühl
-le vice-chancelier: Maeder
-
-Annexe 1 [Introduite le 30. 11. 2008]
-à l'article 24b
-Le cercle électoral du Mittelland septentrional au sens de l'article 24b se compose des communes
-municipales suivantes:
+la présidente: Rufer-Wüthrich
+la vice-chancelière: Aeschmann
+Approuvée par la Chancellerie fédérale le 9 avril 2013 [ROB 13–108]
+ACE no 1170 du 4 septembre 2013:
+La loi sur les droits politiques (LDP), adoptée par le Grand Conseil le 5 juin 2012, entre en vigueur comme
+suit:
+1. au 1er novembre 2013: l'article 68,
+2. au 1er janvier 2014: tous les autres articles.
+1. 2.
+Annexe 1
+à l'article 63, alinéa 1
+Le cercle électoral du Mittelland septentrional au sens de l'article 63, alinéa 1, chiffre 5 se compose des
+communes municipales suivantes:
 1. Allmendingen,
-2. ... [Abrogé le 24. 2. 2009]
-3. Bäriswil,
-4. Bolligen,
-5. Bremgarten bei Bern,
-6. Büren zum Hof,
-7. Clavaleyres,
-8. Deisswil bei Münchenbuchsee,
-9. Diemerswil,
-10. Etzelkofen,
-11. Ferenbalm,
-12. Fraubrunnen,
-13. Frauenkappelen,
-14. Golaten,
-15. Grafenried,
-16. Gurbrü,
-17. Iffwil,
-18. Ittigen,
-19. Jegenstorf,
-20. Kirchlindach,
-21. Kriechenwil,
-22. Laupen,
-23. Limpach,
-24. Mattstetten,
-25. Meikirch,
-26. Moosseedorf,
-27. Mühleberg,
-28. Mülchi,
-29. Münchenbuchsee,
-30. Münchenwiler,
-31. Münchringen,
-32. Muri bei Bern,
-33. Neuenegg,
-34. Ostermundigen,
-35. Schalunen,
+2. Bäriswil,
+3. Bolligen,
+4. Bremgarten bei Bern,
+5. Clavaleyres,
+6. Deisswil bei Münchenbuchsee,
+7. Diemerswil,
+8. Ferenbalm,
+9. Fraubrunnen,
+10. Frauenkappelen,
+11. Golaten,
+12. Gurbrü,
+13. Iffwil,
+14. Ittigen,
+15. Jegenstorf,
+16. Kirchlindach,
+17. Kriechenwil,
+18. Laupen,
+19. Mattstetten,
+20. Meikirch,
+21. Moosseedorf,
+22. Mühleberg,
 
-36. Scheunen,
-37. Stettlen,
-38. Urtenen-Schönbühl,
-39. Vechigen,
-40. Wiggiswil,
-41. Wileroltigen,
-42. Wohlen bei Bern,
-43. Worb,
-44. Zauggenried,
-45. Zollikofen,
-46. Zuzwil (BE).
-Annexe 2 [Introduite le 30. 11. 2008]
-à l'article 24b LDP
-Le cercle électoral du Mittelland méridional au sens de l'article 24b se compose des communes
-municipales suivantes:
-1. ... [Abrogé le 24. 2. 2009]
-2.
+23. Münchenbuchsee,
+24. Münchenwiler,
+25. ... [Abrogé le 13. 11. 2013]
+26. Muri bei Bern,
+27. Neuenegg,
+28. Ostermundigen,
+29. ... [Abrogé le 13. 11. 2013]
+30. Stettlen,
+31. Urtenen-Schönbühl,
+32. Vechigen,
+33. Wiggiswil,
+34. Wileroltigen,
+35. Wohlen bei Bern,
+36. Worb,
+37. Zollikofen,
+38. Zuzwil (BE).
+Annexe 2
+à l'article 63, alinéa 1
+Le cercle électoral du Mittelland méridional au sens de l'article 63, alinéa 1, chiffre 7 se compose des
+communes municipales suivantes:
+1. Arni (BE),
+2. Belp,
+3. Biglen,
+4. Bowil,
+5. Brenzikofen,
+6. Freimettigen,
+7. Gelterfingen,
+8. Gerzensee,
+9. Grosshöchstetten,
+10. Guggisberg,
+11. Häutligen,
+12. Herbligen,
+13. Jaberg,
+14. Kaufdorf,
+15. Kehrsatz,
+16. Kiesen,
+17. Kirchdorf (BE),
+18. Kirchenthurnen,
+19. Köniz,
+20. Konolfingen,
+21. Landiswil,
+22. Linden,
 
-[Abrogé le 19. 10. 2010]
-
-3. Arni (BE),
-4. Belp,
-5. ... [Abrogé le 14. 12. 2011]
-6. Biglen,
-7. Bleiken bei Oberdiessbach,
-8. Bowil,
-9. Brenzikofen,
-10. Freimettigen,
-11. Gelterfingen,
-12. Gerzensee,
-13. Grosshöchstetten,
-14. Guggisberg,
-15. Häutligen,
-16. Herbligen,
-17. Jaberg,
-18. Kaufdorf,
-19. Kehrsatz,
-20. Kiesen,
-21. Kirchdorf (BE),
-22. Kirchenthurnen,
-23. Köniz,
-24. Konolfingen,
-25. Landiswil,
-26. Linden,
-27. Lohnstorf,
-
-28. Mirchel,
-29. Mühledorf (BE),
-30. Mühlethurnen,
-31. Münsingen,
-32. Niederhünigen,
-33. Niedermuhlern,
-34. Noflen,
-35. Oberbalm,
-36. Oberdiessbach,
-37. Oberhünigen,
-38. Oberthal,
-39. Oppligen,
-40. Riggisberg,
-41. Rubigen,
-42. Rüeggisberg,
-43. Rümligen,
-44. Rüschegg,
-45. ... [Abrogé le 24. 2. 2009]
-46. Schlosswil,
-47. Tägertschi,
-48. Toffen,
-49. ... [Abrogé le 7. 11. 2012]
-50. Schwarzenburg, [Teneur du 19. 10. 2010]
-51. Wald (BE),
-52. Walkringen,
-53. Wichtrach,
-54. Zäziwil.
+23. Lohnstorf,
+24. Mirchel,
+25. Mühledorf (BE),
+26. Mühlethurnen,
+27. Münsingen,
+28. Niederhünigen,
+29. Niedermuhlern,
+30. Noflen,
+31. Oberbalm,
+32. Oberdiessbach,
+33. Oberhünigen,
+34. Oberthal,
+35. Oppligen,
+36. Riggisberg,
+37. Rubigen,
+38. Rüeggisberg,
+39. Rümligen,
+40. Rüschegg,
+41. Schlosswil,
+42. Schwarzenburg,
+43. Tägertschi,
+44. Toffen,
+45. Wald (BE),
+46. Walkringen,
+47. Wichtrach,
+48. Zäziwil.
 Appendice
-5.5.1980 L
-BL 1980/64; en vigueur dès le 1. 1. 1981
-Modifications
-27.9.1981 L
-BL 1981/205; en vigueur dès le 1. 1. 1982
-4.2.1985 L
-BL 1985/30; en vigueur dès le 1. 1. 1986
-28.8.1989 L
-BL 1989/365; en vigueur dès le 1. 1. 1990
-5.11.1990 L
-BL 1991/2; en vigueur dès le 1. 7. 1991 [ACE No 1463 du 17. 4. 1991]
-26.9.1993 L
-BL 1993/621; en vigueur dès le 1. 1. 1994 [ACE No 4292 du 15. 12. 1993]
-18.1.1994 L
-ROB 94–67; en vigueur dès le 1. 1. 1995
-
-24.3.1994 L
-ROB 94–90; en vigueur dès le 1. 11. 1994 [ACE No 2818 du 7. 9. 1994]
-8.5.1995 L
-ROB 95–78 (II); L sur le statut général de la fonction publique; en vigueur dès le 1. 1. 1996
-14.3.1995 L
-ROB 95–64 (art. 111); L sur l'organisation des juridictions civile et pénale; en vigueur dès le 1. 1. 1996 ou
-le 1. 1. 1997 [ACE No 2348 du 6. 9. 1995]
-10.3.1997 L
-ROB 97–122; en vigueur dès le 1. 1. 1998
-16.3.1998 L
-ROB 98–57 (art. 140); L sur les communes; en vigueur dès le 1. 1. 1999
-26.11.1998 L
-ROB 99–60 (II.); L sur l'introduction du Code civil suisse; en vigueur dès le 1. 1. 2000
-6.6.2000 L
-ROB 00–121; L sur l'introduction de postes de juge et de procureur ou de procureure à temps partiel; en
-vigueur dès le 1. 1. 2001
-20.11.2002 L
-ROB 03–42 (II.); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 8. 2003
-22.9.2002 L
-ROB 04–10; en vigueur dès le 1. 1. 2006
-13.9.2004 L
-ROB 05–43 (art. 71); L sur le statut particulier du Jura bernois et sur la minorité francophone du district
-bilingue de Bienne (L sur le statut particulier, LStP); en vigueur dès le 1. 1. 2006
-14.12.2004 L
-ROB 06–129 (II.); Code de procédure pénale (CPP); en vigueur dès le 1. 1. 2007
-18.4.2005 L
-ROB 05–113; en vigueur dès le 1. 1. 2006
-28.3.2006 L
-ROB 08–134 (art. 17); L sur les préfets et les préfètes (LPr); en vigueur dès le 1. 1. 2009 [ACE no 2008 du
-3. 12. 2008] et le 1. 1. 2010 (ROB 09–90) [ACE no 1248 du 1. 7. 2009]
-19.11.2007 L
-ROB 08–47; en vigueur dès le 1. 5. 2008
-2.4.2008 L
-ROB 08–108 (II.) L sur le personnel (LPers); en vigueur dès le 1. 1. 2009
-10.4.2008 L
-ROB 08–109 (II.) L sur la procédure et la juridiction administratives (LPJA); en vigueur dès le 1. 1. 2009
-17.11.2008 L
-ROB 09–88; en vigueur dès le 1. 1. 2010
-30.11.2008 L
-ROB 09–85; en vigueur dès le 1. 1. 2010
-La Chancellerie fédérale a approuvé cette modification de loi le 1er décembre 2009. (ROB 10–14)
-24.2.2009 AGC
-ROB 09–27 (ch. 2); AGC concernant la fusion des communes municipales de Ballmoos et de Jegenstorf
-en une commune municipale du nom de Jegenstorf; en vigueur dès le 1. 1. 2010
-31.3.2009 L
-ROB 09–111; en vigueur dès le 1. 1. 2010
-Dispositions transitoires
-1. Si la loi du 11 juin 2009 sur l'organisation des autorités judiciaires et du Ministère public (LOJM)
-n'entre en vigueur qu'après le 1er janvier 2012, les élections de renouvellement général des
-autorités d'arrondissement au sens de l'article 43, lettres b et c LDP ont lieu au cours du premier
-semestre de 2011.
-
-2. La période de fonction de ces autorités d'arrondissement débute le 1er janvier 2012 et prend fin à
-la date d'entrée en vigueur de la LOJM.
-La Chancellerie fédérale a approuvé cette modification de loi le 1er décembre 2009. (ROB 10–14)
-11.6.2009 L
-ROB 09–147 (art. 99); L sur l'organisation des autorités judiciaires et du Ministère public (LOJM); en
-vigueur dès le 1. 1. 2010 [ACE no 1885 du 28 octobre 2009]
-24.3.2010 L
-ROB 10–75 (II.); L sur les communes (LCo); en vigueur dès le 1. 11. 2010
-19.10.2010 AGC
-ROB 10–111 (ch. 2); AGC concernant la fusion des communes municipales de Wahlern et d'Albligen en
-une commune municipale du nom de Schwarzenburg; en vigueur dès le 1. 1. 2011
-14.12.2011 L
-ROB 12–7 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA); en
-vigueur dès le 1. 1. 2012
-1.2.2012 L
-ROB 12–47 (art. 84); L sur la protection de l'enfant et de l'adulte (LPEA); en vigueur dès le 1. 1. 2013
-23.9.2012 L
-ROB 12–83 (II.); L sur les communes (LCo); en vigueur dès le 1. 1. 2013
-7.11.2012 L
-ROB 12–103 (II.); L sur l'organisation du Conseil-exécutif et de l'administration (L d'organisation, LOCA);
-en vigueur dès le 1. 1. 2013
+5.6.2012 L
+ROB 13–68; en vigueur dès le 1. 11. 2013 (art. 68) et le 1. 1. 2014
+Modification
+13.11.2013 L
+ROB 13–100; en vigueur dès le 1. 1. 2014
