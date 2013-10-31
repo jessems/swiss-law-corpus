@@ -3,246 +3,557 @@ jurisdiction: "BE"
 number: "122.20"
 title: "Einführungsgesetz zum Ausländer- und zum Asylgesetz"
 lang: "de"
-version: "2012-01-01"
-source: "https://www.lexfind.ch/tolv/132408/de"
+version: "2013-11-01"
+source: "https://www.lexfind.ch/tolv/132420/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23586"
 format: "pdf"
 ---
 
-122.20
-20. Januar 2009
+1
 
-Einführungsgesetz zum Ausländer- und zum Asylgesetz
-(EG AuG und AsylG)
+122.20
+
+Einführungsgesetz zum Ausländer- und zum Asylgesetz (EG AuG und
+AsylG)
+vom 20.01.2009 (Stand 01.11.2013)
+
 Der Grosse Rat des Kantons Bern,
-in Ausführung von Artikel 12 der Bundesverfassung [SR 101] und Artikel 29 der Kantonsverfassung [BSG
-101.1],
-gestützt auf Artikel 86, 98 Absatz 3 und 124 Absatz 2 des Bundesgesetzes vom 16. Dezember 2005 über
-die Ausländerinnen und Ausländer (AuG [SR 142.20]), Artikel 88 Absatz 1 der Verordnung des
-Bundesrates vom 24. Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE [SR 142.201])
-und Artikel 80 und 82 des Asylgesetzes vom 26. Juni 1998 (AsylG [SR 142.31]),
+in Ausführung von Artikel 12 der Bundesverfassung 1) und Artikel 29 der
+Kantonsverfassung2), gestützt auf Artikel 86, 98 Absatz 3 und 124 Absatz 2 des
+Bundesgesetzes vom 16. Dezember 2005 über die Ausländerinnen und Ausländer (AuG3)), Artikel 88 Absatz 1 der Verordnung des Bundesrates vom 24.
+Oktober 2007 über Zulassung, Aufenthalt und Erwerbstätigkeit (VZAE 4)) und Artikel 80 und 82 des Asylgesetzes vom 26. Juni 1998 (AsylG 5)),
 auf Antrag des Regierungsrates,
 beschliesst:
-1. Gegenstand
+
+1 Gegenstand
 Art. 1
-Dieses Gesetz regelt den Vollzug des AuG und des AsylG auf kantonaler Ebene.
-2. Zuständigkeiten im ausländerrechtlichen Bereich
+1
+Dieses Gesetz regelt den Vollzug des AuG und des AsylG auf kantonaler
+Ebene.
+
+2 Zuständigkeiten im ausländerrechtlichen Bereich
 Art. 2
-1 Der Regierungsrat bestimmt durch Verordnung die für den Vollzug des AuG zuständigen Stellen der
+1
+Der Regierungsrat bestimmt durch Verordnung die für den Vollzug des AuG
+zuständigen Stellen der Polizei- und Militärdirektion und der Volkswirtschaftsdirektion.
+2
 
-Polizei- und Militärdirektion und der Volkswirtschaftsdirektion.
-2 Er bestimmt die Aufgaben, die den Gemeinden zur Unterstützung der kantonalen Behörde zukommen.
-3 Er kann die Verfügungskompetenz beim Vollzug des AuG ganz oder teilweise den Gemeinden
+Er bestimmt die Aufgaben, die den Gemeinden zur Unterstützung der kantonalen Behörde zukommen.
 
-übertragen. Gegen Verfügungen der Gemeindeorgane kann bei der Polizei- und Militärdirektion
-Beschwerde geführt werden. Für das Beschwerdeverfahren gelten die Bestimmungen des Gesetzes vom
-23. Mai 1989 über die Verwaltungsrechtspflege (VRPG [BSG 155.21]).
-3. Sozialhilfe für Personen des Asylbereichs
+1)
+
+SR 101
+BSG 101.1
+3)
+SR 142.20
+4)
+SR 142.201
+5)
+SR 142.31
+* Änderungstabellen am Schluss des Erlasses
+09-78
+2)
+
+122.20
+
+2
+
+3
+
+Er kann die Verfügungskompetenz beim Vollzug des AuG ganz oder teilweise
+den Gemeinden übertragen. Gegen Verfügungen der Gemeindeorgane kann
+bei der Polizei- und Militärdirektion Beschwerde geführt werden. Für das Beschwerdeverfahren gelten die Bestimmungen des Gesetzes vom 23. Mai 1989
+über die Verwaltungsrechtspflege (VRPG6)).
+
+3 Sozialhilfe für Personen des Asylbereichs
 Art. 3
 Zuständigkeiten
-1 Die zuständige Stelle der Polizei- und Militärdirektion ist zuständig für die Gewährung der Sozialhilfe an
-
-folgende Personen:
+1
+Die zuständige Stelle der Polizei- und Militärdirektion ist zuständig für die
+Gewährung der Sozialhilfe an folgende Personen:
 a
+b
+c
 
 Asylsuchende, soweit sie nicht von der Sozialhilfe ausgeschlossen sind,
-
-b
-
 Schutzbedürftige ohne Aufenthaltsbewilligung,
-
-c
-
-vorläufig Aufgenommene, die sich seit weniger als sieben Jahren in der Schweiz aufhalten,
-
+vorläufig Aufgenommene, die sich seit weniger als sieben Jahren in der
+Schweiz aufhalten,
 d
-
-vorläufig Aufgenommene, die sich seit mehr als sieben Jahren in der Schweiz aufhalten, soweit
-sie offensichtlich nicht integriert sind.
-
-2 Der Regierungsrat regelt durch Verordnung
-
+vorläufig Aufgenommene, die sich seit mehr als sieben Jahren in der
+Schweiz aufhalten, soweit sie offensichtlich nicht integriert sind.
+2
+Der Regierungsrat regelt durch Verordnung
 a
+b
+c
 
 die für die Gewährung der Sozialhilfe nach Absatz 1 zuständige Stelle,
-
-b
-
-die Berechnung der Frist von sieben Jahren nach Absatz 1 Buchstaben c und d,
-
-c
-
+die Berechnung der Frist von sieben Jahren nach Absatz 1 Buchstaben c
+und d,
 die Voraussetzungen für die Anwendung von Absatz 1 Buchstabe d.
 
 Art. 4
 Übertragung des Vollzugs
-1 Die Behörde nach Artikel 3 Absatz 2 Buchstabe a kann die Gewährung der Sozialhilfe mit einem
+1
+Die Behörde nach Artikel 3 Absatz 2 Buchstabe a kann die Gewährung der
+Sozialhilfe mit einem Leistungsvertrag an öffentliche oder private Trägerinnen
+oder Träger übertragen. Sie weist ihnen Personen nach Artikel 3 Absatz 1 zu.
+Diese Trägerinnen und Träger können im Rahmen der ihnen übertragenen
+Kompetenzen Verfügungen erlassen. Über Beschwerden entscheidet die Polizei- und Militärdirektion.
+2
 
-Leistungsvertrag an öffentliche oder private Trägerinnen oder Träger übertragen. Sie weist ihnen
+Der Regierungsrat bestimmt durch Verordnung die Minimalbedingungen für
+den Abschluss eines Leistungsvertrages.
+3
 
-Personen nach Artikel 3 Absatz 1 zu. Diese Trägerinnen und Träger können im Rahmen der ihnen
-übertragenen Kompetenzen Verfügungen erlassen. Über Beschwerden entscheidet die Polizei- und
-Militärdirektion.
-2 Der Regierungsrat bestimmt durch Verordnung die Minimalbedingungen für den Abschluss eines
+Die Polizei- und Militärdirektion setzt bei Leistungsverträgen nach Absatz 1
+eine Kommission ein und bestimmt als Kommissionsmitglieder Vertreterinnen
+und Vertreter der betroffenen Gemeinden. Sie bezeichnet die den Trägerinnen
+und Trägern zugewiesenen Gebiete.
+6)
 
-Leistungsvertrages.
-3 Die Polizei- und Militärdirektion setzt bei Leistungsverträgen nach Absatz 1 eine Kommission ein und
+BSG 155.21
 
-bestimmt als Kommissionsmitglieder Vertreterinnen und Vertreter der betroffenen Gemeinden. Sie
-bezeichnet die den Trägerinnen und Trägern zugewiesenen Gebiete.
-4 Die Kommission steht den Trägerinnen und Trägern beratend zur Seite und befasst sich mit allen für die
+3
 
-Gemeinden wesentlichen Fragestellungen, die mit der Umsetzung der Leistungsverträge verbunden sind.
-5 Soweit die Trägerinnen oder Träger nicht genügend Wohnraum auf dem freien Markt beschaffen
+122.20
 
-können, verpflichtet die Kommission die Gemeinden, Wohnraum zur Verfügung zu stellen. Die Verteilung
-erfolgt soweit möglich im Verhältnis zur Wohnbevölkerung. Über Beschwerden gegen Verfügungen der
+4
+
+Die Kommission steht den Trägerinnen und Trägern beratend zur Seite und
+befasst sich mit allen für die Gemeinden wesentlichen Fragestellungen, die mit
+der Umsetzung der Leistungsverträge verbunden sind.
+5
+
+Soweit die Trägerinnen oder Träger nicht genügend Wohnraum auf dem freien Markt beschaffen können, verpflichtet die Kommission die Gemeinden,
+Wohnraum zur Verfügung zu stellen. Die Verteilung erfolgt soweit möglich im
+Verhältnis zur Wohnbevölkerung. Über Beschwerden gegen Verfügungen der
 Kommission entscheidet die Polizei- und Militärdirektion.
 Art. 5
 Bemessung der Sozialhilfeleistungen
-1 Der Ansatz für die Unterstützung der Personen nach Artikel 3 Absatz 1 berücksichtigt die Höhe der
+1
+Der Ansatz für die Unterstützung der Personen nach Artikel 3 Absatz 1 berücksichtigt die Höhe der Beiträge des Bundes und das Verhalten der bedürftigen Person. Er kann von den Ansätzen für die einheimische Bevölkerung abweichen.
+2
 
-Beiträge des Bundes und das Verhalten der bedürftigen Person. Er kann von den Ansätzen für die
-einheimische Bevölkerung abweichen.
-2 Der Regierungsrat erlässt nähere Bestimmungen über die Bemessung der Sozialhilfeleistungen. Er
-
-kann diese Befugnis an die Polizei- und Militärdirektion übertragen.
+Der Regierungsrat erlässt nähere Bestimmungen über die Bemessung der
+Sozialhilfeleistungen. Er kann diese Befugnis an die Polizei- und Militärdirektion übertragen.
 Art. 6
 Kürzung der Sozialhilfeleistungen
-1 Die Sozialhilfeleistungen können gekürzt werden, wenn
-
+1
+Die Sozialhilfeleistungen können gekürzt werden, wenn
 a
 
-die bedürftige Person ihrer Mitwirkungspflicht gegenüber den für das Asylverfahren zuständigen
-Behörden nicht oder nur ungenügend nachkommt oder
-
+die bedürftige Person ihrer Mitwirkungspflicht gegenüber den für das Asylverfahren zuständigen Behörden nicht oder nur ungenügend nachkommt
+oder
 b
-
 ein Tatbestand nach Artikel 83 Absatz 1 AsylG erfüllt ist.
-
-2 Die Leistungskürzung darf den absolut nötigen Existenzbedarf nicht berühren. Sie darf nur die fehlbare
-
-Person selbst treffen.
+2
+Die Leistungskürzung darf den absolut nötigen Existenzbedarf nicht berühren.
+Sie darf nur die fehlbare Person selbst treffen.
 Art. 7
 Besondere Leistungsangebote
-Die für die Gewährung der Sozialhilfe für Personen des Asylbereichs zuständige Behörde kann für diese
-Personen besondere Leistungsangebote zur Vorbereitung und Erleichterung der Rückkehr in die Heimat
-bereitstellen.
+1
+Die für die Gewährung der Sozialhilfe für Personen des Asylbereichs zuständige Behörde kann für diese Personen besondere Leistungsangebote zur Vorbereitung und Erleichterung der Rückkehr in die Heimat bereitstellen.
 Art. 8
 Anrechnung Lastenausgleich
-Die Sozialhilfekosten für Personen nach Artikel 3 Absatz 1 Buchstabe d werden dem Lastenausgleich
-Sozialhilfe zugeführt.
-Art. 8a [Eingefügt am 24. 1. 2011]
+1
+Die Sozialhilfekosten für Personen nach Artikel 3 Absatz 1 Buchstabe d werden dem Lastenausgleich Sozialhilfe zugeführt.
+
+122.20
+
+4
+
+Art. 8a *
 Schweigepflicht, Mitteilungen an Dritte und Auskunftspflichten
-Die Bestimmungen des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz,
-SHG) [BSG 860.1] über die Schweigepflicht, Mitteilungen an Behörden und Private sowie
-Auskunftspflichten gelten beim Vollzug der Sozialhilfe nach diesem Gesetz sinngemäss.
-4. Nothilfe
+1
+Die Bestimmungen des Gesetzes vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG)1) über die Schweigepflicht, Mitteilungen an Behörden und Private sowie Auskunftspflichten gelten beim Vollzug der Sozialhilfe
+nach diesem Gesetz sinngemäss.
+
+4 Nothilfe
 Art. 9
-1 Personen mit rechtskräftigem negativem Asyl- und Wegweisungsentscheid, deren Ausreisefrist
+1
+Personen mit rechtskräftigem negativem Asyl- und Wegweisungsentscheid,
+deren Ausreisefrist abgelaufen ist, sind von der Sozialhilfe ausgeschlossen. Sie
+haben bei Bedarf Anspruch auf Nothilfe.
+2
 
-abgelaufen ist, sind von der Sozialhilfe ausgeschlossen. Sie haben bei Bedarf Anspruch auf Nothilfe.
-2 Die Behörde nach Artikel 3 Absatz 1 ist für die Gewährung der Nothilfe zuständig.
+Die Behörde nach Artikel 3 Absatz 1 ist für die Gewährung der Nothilfe zuständig.
+3
 
-3 Sie kann die Gewährung der Nothilfe mit einem Leistungsvertrag an öffentliche oder private Trägerinnen
+Sie kann die Gewährung der Nothilfe mit einem Leistungsvertrag an öffentliche oder private Trägerinnen oder Träger übertragen.
+4
 
-oder Träger übertragen.
-4 Der Regierungsrat erlässt Bestimmungen über
+Der Regierungsrat erlässt Bestimmungen über
 
 a
 
-die Voraussetzungen für den Zugang zur Nothilfe, insbesondere über die Feststellung der
-Identität,
-
+die Voraussetzungen für den Zugang zur Nothilfe, insbesondere über die
+Feststellung der Identität,
 b
-
-die Haftung für Kosten für Leistungen, die ohne Auftrag an Personen nach Absatz 1 erbracht
-werden, und
-
+die Haftung für Kosten für Leistungen, die ohne Auftrag an Personen nach
+Absatz 1 erbracht werden, und
 c
-
 die Art und den Inhalt der Nothilfeleistungen.
+5
+Die Behörde nach Artikel 3 kann zugunsten von unbegleiteten Minderjährigen
+oder anderen besonders Verletzlichen von den Bestimmungen nach Absatz 4
+Buchstabe c abweichen.
 
-5 Die Behörde nach Artikel 3 kann zugunsten von unbegleiteten Minderjährigen oder anderen besonders
+5 Anordnung der Ausschaffung und Zwangsmassnahmen *
+Art. 10 *
+Anordnung
+1
+Die Anordnung der Ausschaffung, der Durchsuchung und der in Artikel 73 bis
+81 AuG aufgeführten Zwangsmassnahmen obliegt der zuständigen Stelle der
+Polizei- und Militärdirektion (Art. 2 Abs. 1).
+2
 
-Verletzlichen von den Bestimmungen nach Absatz 4 Buchstabe c abweichen.
-5. Ausschaffung und Zwangsmassnahmen
-Art. 10
-Zuständigkeit zur Anordnung der Ausschaffung und von Zwangsmassnahmen
-1 Die Anordnung der Ausschaffung, der Durchsuchung und der in Artikel 73 bis 81 AuG aufgeführten
+Soweit der Regierungsrat nach Artikel 2 Absatz 3 die Verfügungskompetenz
+in ausländerrechtlichen Angelegenheiten an Gemeinden überträgt, kann auch
+die Zuständigkeit für die Anordnung der Ausschaffung und von Zwangsmassnahmen übertragen werden.
+1)
 
-Zwangsmassnahmen obliegt der zuständigen Stelle der Polizei- und Militärdirektion (Art. 2 Abs. 1).
-2 Soweit der Regierungsrat nach Artikel 2 Absatz 3 die Verfügungskompetenz in ausländerrechtlichen
+BSG 860.1
 
-Angelegenheiten an Gemeinden überträgt, kann auch die Zuständigkeit für die Anordnung der
-Ausschaffung und von Zwangsmassnahmen übertragen werden.
+5
+
+122.20
+
 Art. 11
 Verfahren
-1 Zwangsmassnahmen sind schriftlich anzuordnen und zu begründen.
-2 Ausländische Personen, die aufgrund einer Zwangsmassnahme inhaftiert werden, sind in einer ihnen
+1
+Zwangsmassnahmen sind schriftlich anzuordnen und zu begründen.
+2
 
-verständlichen Sprache über die Gründe der Haft und über die ihr zustehenden Rechte zu unterrichten.
-Art. 12 [Fassung vom 11. 6. 2009]
+Ausländische Personen, die aufgrund einer Zwangsmassnahme inhaftiert
+werden, sind in einer ihnen verständlichen Sprache über die Gründe der Haft
+und über die ihr zustehenden Rechte zu unterrichten.
+Art. 12 *
 Rechtsschutz
-1 Zuständige richterliche Behörde gemäss den Artikeln 70 und 73 bis 81 AuG ist das kantonale
+1
+Zuständige richterliche Behörde gemäss den Artikeln 70 und 73 bis 81 AuG
+ist das kantonale Zwangsmassnahmengericht.
+2
 
-Zwangsmassnahmengericht.
-2 Die Entscheide des kantonalen Zwangsmassnahmengerichts können mit Beschwerde beim
+Die Entscheide des kantonalen Zwangsmassnahmengerichts können mit Beschwerde beim Verwaltungsgericht angefochten werden.
+3
 
-Verwaltungsgericht angefochten werden.
-3 Das Verfahren vor dem Verwaltungsgericht richtet sich unter Vorbehalt der nachfolgenden Regelungen
+Das Verfahren vor dem Verwaltungsgericht richtet sich unter Vorbehalt der
+nachfolgenden Regelungen nach dem VRPG: *
+a
+b
+c*
 
+Die Beschwerdefrist beträgt zehn Tage.
+Die Beschwerde hat keine aufschiebende Wirkung.
+…
+
+5a Vollzug freiheitsentziehender Zwangsmassnahmen des
+Ausländerrechts
+Art. 12a * Vollzug
+1
+Die zuständige Stelle der Polizei- und Militärdirektion vollzieht die freiheitsentziehenden Zwangsmassnahmen des Ausländerrechts in geeigneten Räumlichkeiten.
+2
+
+Die inhaftierten Personen sind getrennt von Personen, die sich in Untersuchungshaft oder im Vollzug von Strafen und Massnahmen befinden, unterzubringen.
+3
+
+Den Bedürfnissen von Schutzbedürftigen und Familien mit Kindern ist bei der
+Ausgestaltung der Haft Rechnung zu tragen.
+Art. 12b * Rechte der inhaftierten Personen
+1
+Die inhaftierten Personen haben Anspruch auf Achtung ihrer Persönlichkeit
+und ihrer Menschenwürde.
+2
+
+Ihre verfassungsmässigen und gesetzlichen Rechte dürfen nur soweit beschränkt werden, als es der Zweck der Haft und die Aufrechterhaltung des
+Betriebs der Institution erfordern.
+
+122.20
+
+6
+
+3
+
+Der Vollzug wird so ausgestaltet, dass er den allgemeinen Lebensverhältnissen so weit als möglich entspricht, die Betreuung der inhaftierten Personen
+gewährleistet und schädlichen Folgen des Freiheitsentzugs entgegenwirkt.
+4
+
+Die inhaftierten Personen haben insbesondere Anspruch auf täglichen Aufenthalt an der frischen Luft. Sie haben weiter Anspruch auf gemeinschaftliche Unterbringung und soziale Kontakte, auf nicht überwachte telefonische und briefliche Kontaktaufnahme zur Aussenwelt und nicht überwachten Empfang von Besuch, soweit nicht Gründe der Sicherheit und Ordnung entgegenstehen.
+5
+
+Dauert die Freiheitsentziehung länger als zwei Monate, wird ihnen eine angemessene Arbeit angeboten.
+Art. 12c * Pflichten der inhaftierten Personen
+1
+Die inhaftierten Personen müssen die Vollzugsvorschriften einhalten und den
+Anordnungen der Leitung und des Personals der Institution sowie der zuständigen Stelle der Polizei- und Militärdirektion Folge leisten. Sie haben alles zu unterlassen, was die geordnete Durchführung des Vollzugs und die Aufrechterhaltung von Sicherheit und Ordnung gefährdet.
+2
+
+Neu inhaftierte Personen müssen sich zur Abklärung allfälliger Beeinträchtigungen ihres Gesundheitszustands einer körperlichen Untersuchung durch
+medizinisches Fachpersonal unterziehen.
+Art. 12d * Sicherheit, Ordnung, unmittelbarer Zwang
+1
+Die Bestimmungen über Sicherheit, Ordnung und unmittelbaren Zwang der
+Artikel 55, 57, 58 und 60 des Gesetzes vom 25. Juni 2003 über den Straf- und
+Massnahmenvollzug (SMVG1)) sind für den Vollzug freiheitsentziehender
+Zwangsmassnahmen des Ausländerrechts anwendbar.
+2
+
+Verlegungen gemäss Artikel 58 Absatz 3 SMVG werden durch die Leitung der
+Institution angeordnet.
+Art. 12e * Disziplinarrecht
+1
+Die Bestimmungen über das Disziplinarrecht nach den Artikeln 75 bis 79
+SMVG sind für den Vollzug freiheitsentziehender Zwangsmassnahmen des
+Ausländerrechts anwendbar, soweit sie mit dem Haftzweck vereinbar sind.
+
+1)
+
+BSG 341.1
+
+7
+
+122.20
+
+Art. 12f * Rechtsschutz
+1
+Verfügungen der Leitung der Vollzugsinstitution können mit Beschwerde bei
+der Polizei- und Militärdirektion angefochten werden. Deren Entscheide können
+mit Beschwerde beim Verwaltungsgericht angefochten werden.
+2
+
+Das Verfahren richtet sich unter Vorbehalt der nachfolgenden Regelungen
 nach dem VRPG:
 a
 
-Die Beschwerdefrist beträgt zehn Tage.
-
+Die Beschwerdefrist beträgt in disziplinarischen Angelegenheiten drei
+Tage.
 b
-
 Die Beschwerde hat keine aufschiebende Wirkung.
+3
+Die Beschwerde an die Polizei- und Militärdirektion ist innert der Beschwerdefrist bei der zuständigen Stelle der Polizei- und Militärdirektion einzureichen.
+Diese versucht nach Durchführung eines einfachen Schriftenwechsels eine
+gütliche Einigung herbeizuführen. Gelingt ihr dies nicht innerhalb von 30 Tagen
+seit Beschwerdeeinreichung, leitet sie die Akten zur weiteren Behandlung an
+die Polizei- und Militärdirektion weiter.
+4
 
-c
+Das Einigungsverfahren findet nicht statt, wenn die Erteilung der aufschiebenden Wirkung beantragt wird.
+Art. 12g * Ausführungsbestimmungen
+1
+Der Regierungsrat regelt die Einzelheiten des Vollzugs freiheitsentziehender
+Massnahmen des Ausländerrechts durch Verordnung.
 
-Die Feststellung des Sachverhalts kann nur gerügt werden, wenn sie offensichtlich unrichtig ist
-oder auf einer Rechtsverletzung im Sinne von Artikel 95 des Bundesgesetzes vom 17. Juni 2005
-über das Bundesgericht (Bundesgerichtsgesetz, BGG [SR 173.110]) beruht und wenn die
-Behebung des Mangels für den Ausgang des Verfahrens entscheidend sein kann.
-
-6. Gebühreninkasso
+6 Gebühreninkasso
 Art. 13
-1 Die Gebühren für Verfahren, die sich aus den Zuständigkeiten dieses Gesetzes ergeben, erhebt die
+1
+Die Gebühren für Verfahren, die sich aus den Zuständigkeiten dieses Gesetzes ergeben, erhebt die Behörde nach Artikel 2 in der Regel per Rechnung.
+2
 
-Behörde nach Artikel 2 in der Regel per Rechnung.
-2 Die Gebühren für Verfahren, die sich im Zusammenhang mit Entfernungsmassnahmen ergeben, kann
+Die Gebühren für Verfahren, die sich im Zusammenhang mit Entfernungsmassnahmen ergeben, kann sie per Nachnahme erheben.
 
-sie per Nachnahme erheben.
-7. Übergangs- und Schlussbestimmungen
+122.20
+
+8
+
+7 Übergangs- und Schlussbestimmungen
 Art. 14
-
 Übergangsbestimmung
-Die Umstellung der wirtschaftlichen Hilfe für vorläufig Aufgenommene, die bis spätestens 31. Dezember
-2003 in die Schweiz eingereist sind, auf die ordentliche Bemessung nach Artikel 31 ff. des Gesetzes vom
-11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG [BSG 860.1]) erfolgt bis spätestens
-31. Dezember 2010.
+1
+Die Umstellung der wirtschaftlichen Hilfe für vorläufig Aufgenommene, die bis
+spätestens 31. Dezember 2003 in die Schweiz eingereist sind, auf die ordentliche Bemessung nach Artikel 31 ff. des Gesetzes vom 11. Juni 2001 über die
+öffentliche Sozialhilfe (Sozialhilfegesetz, SHG 1)) erfolgt bis spätestens 31. Dezember 2010.
 Art. 15
 Änderung eines Erlasses
-Das Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG [BSG 860.1]) wird
-wie folgt geändert:
+1
+Das Gesetz vom 11. Juni 2001 über die öffentliche Sozialhilfe (Sozialhilfegesetz, SHG2)) wird wie folgt geändert:
 Art. 16
 Inkrafttreten
+1
 Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
 Bern, 20. Januar 2009
+
 Im Namen des Grossen Rates
 Die Präsidentin: Loosli-Amstutz
 Der Vizestaatsschreiber: Krähenbühl
+
 RRB Nr. 1259 vom 1. Juli 2009:
 Inkraftsetzung auf den 1. Januar 2010
-Anhang
-20.1.2009 EG
-BAG 09–78, in Kraft am 1. 1. 2010
-Änderungen
-11.6.2009 G
-über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft, BAG 09–147 (Art. 99), in Kraft
-am 1. 1. 2011
-24.1.2011 G
-über die öffentliche Sozialhilfe, BAG 11–104 (II.), in Kraft am 1. 1. 2012
+
+1)
+2)
+
+BSG 860.1
+BSG 860.1
+
+9
+
+122.20
+
+Änderungstabelle - nach Beschluss
+Beschluss
+20.01.2009
+11.06.2009
+24.01.2011
+20.03.2013
+20.03.2013
+20.03.2013
+20.03.2013
+20.03.2013
+20.03.2013
+20.03.2013
+20.03.2013
+20.03.2013
+20.03.2013
+20.03.2013
+
+Inkrafttreten
+01.01.2010
+01.01.2011
+01.01.2012
+01.11.2013
+01.11.2013
+01.11.2013
+01.11.2013
+01.11.2013
+01.11.2013
+01.11.2013
+01.11.2013
+01.11.2013
+01.11.2013
+01.11.2013
+
+Element
+Erlass
+Art. 12
+Art. 8a
+Titel 5
+Art. 10
+Art. 12 Abs. 3
+Art. 12 Abs. 3, c
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
+Art. 12e
+Art. 12f
+Art. 12g
+
+Änderung
+Erstfassung
+geändert
+eingefügt
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+09-78
+09-147
+11-104
+13-65
+13-65
+13-65
+13-65
+13-65
+13-65
+13-65
+13-65
+13-65
+13-65
+13-65
+
+122.20
+
+10
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 8a
+Titel 5
+Art. 10
+Art. 12
+Art. 12 Abs. 3
+Art. 12 Abs. 3, c
+Art. 12a
+Art. 12b
+Art. 12c
+Art. 12d
+Art. 12e
+Art. 12f
+Art. 12g
+
+Beschluss
+20.01.2009
+24.01.2011
+20.03.2013
+20.03.2013
+11.06.2009
+20.03.2013
+20.03.2013
+20.03.2013
+20.03.2013
+20.03.2013
+20.03.2013
+20.03.2013
+20.03.2013
+20.03.2013
+
+Inkrafttreten
+01.01.2010
+01.01.2012
+01.11.2013
+01.11.2013
+01.01.2011
+01.11.2013
+01.11.2013
+01.11.2013
+01.11.2013
+01.11.2013
+01.11.2013
+01.11.2013
+01.11.2013
+01.11.2013
+
+Änderung
+Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+09-78
+11-104
+13-65
+13-65
+09-147
+13-65
+13-65
+13-65
+13-65
+13-65
+13-65
+13-65
+13-65
+13-65
