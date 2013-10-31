@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11_Anhang"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung (Anhang: Aufgaben und Gliederung der Direktionen)"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/68046/de"
+version: "2013-11-01"
+source: "https://www.lexfind.ch/tolv/68047/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13265"
 format: "pdf"
 ---
@@ -213,7 +213,7 @@ Auszubildende
 
 4.
 
-Verwaltungsorganisation mit Führungsstruktur und -instrumenten sowie Organisationsentwicklung
+Verwaltungsorganisation mit Führungsstruktur und –instrumenten sowie Organisationsentwicklung
 
 2 Der Finanzdirektion sind zugewiesen:
 
@@ -354,9 +354,11 @@ Natur- und Landschaftsschutz
 
 4. 7
 5.
+6. 9
 
 Geoinformation
 Fusswege
+Projektbewilligungen gemäss Flurgenossenschaftsgesetzgebung
 
 2 Der Baudirektion sind zugewiesen:
 
@@ -545,6 +547,7 @@ Waffen
 Strafregister
 
 Amt für Militär und Bevölkerungsschutz
+
 1.
 
 Militärverwaltung
@@ -682,11 +685,11 @@ Heilpädagogische Schule
 
 Heilpädagogische Früherziehung
 
+c.
+
 4.
 
 Schulpsychologischer Dienst
-
-c.
 
 5.
 
@@ -819,13 +822,14 @@ Förderung der Landwirtschaft
 
 Direktzahlungen und Sömmerungsbeiträge
 
-3.
-
-Strukturverbesserungen (Hoch- und Tiefbau)
-
 c.
 
 d.
+
+3. 9
+
+Strukturverbesserungen (Hoch- und Tiefbau) sowie Flurgenossenschaften unter Vorbehalt von
+Projektbewilligungen
 
 4.
 
@@ -1092,6 +1096,8 @@ Bewährungshilfe
 
 Jugend- und Elternberatung
 
+d.
+
 8.
 
 Suchtberatung
@@ -1099,10 +1105,9 @@ Suchtberatung
 9.
 
 Kleinsteinrichtungen und Wohngemeinschaften für Kinder und Jugendliche, erwachsene Behinderte und
-
 Suchtmittelabhängige
+
 10.
-d.
 
 Koordination der Zusammenarbeit der mit Gewalt, Drohung und Nachstellung befassten Instanzen und
 Beratungsstellen
@@ -1223,11 +1228,11 @@ Eich- und Messwesen
 
 Preisbekanntgabe
 
+c.
+
 9.
 
 Gastgewerbe, Handel mit alkoholischen Getränken
-
-c.
 
 10.
 
@@ -1336,3 +1341,7 @@ Fassung gemäss Regierungsratsbeschluss vom 25. September 2012, A 2012, 1861; in
 8
 
 Fassung gemäss Regierungsratsbeschluss vom 4. Dezember 2012, A 2012, 1851; in Kraft seit 1. Januar 2013
+
+9
+
+Fassung gemäss Regierungsratsbeschluss vom 15. Oktober 2013, A 2013, 1720; in Kraft seit 1. November 2013
