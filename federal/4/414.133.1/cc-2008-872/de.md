@@ -4,759 +4,509 @@ sr: "414.133.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/872"
 title: "Verordnung vom 1. Juli 2008 über das Doktorat an der Eidgenössischen Technischen Hochschule Zürich (Doktoratsverordnung ETH Zürich)"
 lang: "de"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/872/20080901/de/pdf-a/fedlex-data-admin-ch-eli-cc-2008-872-20080901-de-pdf-a.pdf"
-format: "pdf"
+version: "2013-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/872/20131101/de/xml/fedlex-data-admin-ch-eli-cc-2008-872-20131101-de-xml-1.xml"
+format: "akn"
 ---
 
 414.133.1
-Verordnung
-über das Doktorat an der Eidgenössischen Technischen
-Hochschule Zürich
+
+Verordnung<br>über das Doktorat an der Eidgenössischen Technischen Hochschule Zürich
+
 (Doktoratsverordnung ETH Zürich)
-vom 1. Juli 2008 (Stand am 1. September 2008)
+
+vom 1. Juli 2008 (Stand am 1. November 2013)
 
 Die Schulleitung der Eidgenössischen Technischen Hochschule Zürich,
-gestützt auf Artikel 3 Absatz 1 Buchstabe b der ETHZ-ETHL-Verordnung
-vom 13. November 20031,
+
+gestützt auf Artikel 3 Absatz 1 Buchstabe b der ETHZ-ETHL-Verordnung <br>vom 13. November 2003[^1],
+
 verordnet:
 
-1. Kapitel: Allgemeine Bestimmungen
-Art. 1
+# 1. Kapitel: Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Diese Verordnung regelt Bedingungen, Verfahren und Zuständigkeit für die Erteilung des Doktordiploms durch die Eidgenössische Technische Hochschule Zürich
-(ETH Zürich).
-Art. 2
+Diese Verordnung regelt Bedingungen, Verfahren und Zuständigkeit für die Erteilung des Doktordiploms durch die Eidgenössische Technische Hochschule Zürich (ETH Zürich).
 
-Doktorate
+###### Art. 2 Doktorate
 
-1 Die ETH Zürich verleiht:
+<sup>1</sup>
 
-a.
+Die ETH Zürich verleiht:
 
-ordentliche Doktordiplome als Ausweis über die Befähigung zur wissenschaftlichen Forschung von hoher Qualität auf der Basis einer selbstständigen Originalarbeit;
+- a. ordentliche Doktordiplome als Ausweis über die Befähigung zur wissenschaftlichen Forschung von hoher Qualität auf der Basis einer selbstständigen Originalarbeit;
+- b. Ehrendoktordiplome als Anerkennung für hervorragende Verdienste um die Wissenschaften.
 
-b.
+<sup>2</sup> Sie erteilt auf Anfrage hin Auskunft über verliehene Doktordiplome.[^2]
 
-Ehrendoktordiplome als Anerkennung für hervorragende Verdienste um die
-Wissenschaften.
+###### Art. 3 Doktortitel
 
-2 Sie gibt die Verleihung ihrer Doktordiplome öffentlich bekannt.
+<sup>1</sup> Die ETH Zürich verleiht den Doktortitel «Doktor der Wissenschaften (Dr. sc. ETH Zürich)» oder «Doktorin der Wissenschaften (Dr. sc. ETH Zürich)».
 
-Art. 3
+<sup>2</sup> Ehrendoktoren und Ehrendoktorinnen erhalten den Doktortitel mit dem Zusatz «ehrenhalber» oder «honoris causa».
 
-Doktortitel
+###### Art. 4 Doktoratsausschuss
 
-1 Die ETH Zürich verleiht den Doktortitel «Doktor der Wissenschaften (Dr. sc. ETH
+<sup>1</sup> Jedes Departement bildet einen Doktoratsausschuss. Dieser besteht aus mindestens drei Professoren oder Professorinnen.
 
-Zürich)» oder «Doktorin der Wissenschaften (Dr. sc. ETH Zürich)».
-2 Ehrendoktoren und Ehrendoktorinnen erhalten den Doktortitel mit dem Zusatz
+<sup>2</sup> Professoren und Professorinnen im Sinne dieser Verordnung sind Professoren und Professorinnen im Sinne von Artikel 1 Absatz 1 der Professorenverordnung ETH vom 18. September 2003[^3].[^4]
 
-«ehrenhalber» oder «honoris causa».
+<sup>3</sup> Der Doktoratsausschuss wird von der Departementskonferenz für die Dauer von zwei Jahren gewählt. Die Wiederwahl ist zulässig.
 
-AS 2008 6437
-1
-SR 414.110.37
+<sup>4</sup> Die Zusammensetzung des Doktoratsausschusses ist dem Rektor oder der Rektorin zu melden.
 
-1
+# 2. Kapitel: Ordentliche Doktorate
 
-414.133.1
-Art. 4
+## 1. Abschnitt: Zulassung
 
-Hochschule
+###### Art. 5 Grundbedingungen
 
-Doktoratsausschuss
+<sup>1</sup> Bedingung für eine Zulassung zum Doktorat sind gute wissenschaftliche Qualifikationen.
 
-1 Jedes Departement bildet einen Doktoratsausschuss. Dieser besteht aus mindestens
+<sup>2</sup>
 
-drei Professoren oder Professorinnen.
-2 Professoren und Professorinnen im Sinne dieser Verordnung sind:
+Um das Doktorat an der ETH Zürich können sich bewerben:
 
-a.
+- a.
+  Inhaber und Inhaberinnen:
+  - 1. eines Master-Diploms einer ETH[^5],
+  - 2. des eidgenössischen Apothekerdiploms,
+  - 3. eines mathematischen, ingenieur- oder naturwissenschaftlichen Master-Diploms[^6] einer schweizerischen Universität, welche die Voraussetzungen von Artikel 11 Absatz 1 des Universitätsförderungsgesetzes vom 8. Oktober 1999[^7] erfüllt, oder einer Hochschule, mit der ein entsprechendes Abkommen geschlossen wurde;
+- b. Inhaber und Inhaberinnen eines universitären Diploms, das einem Master-Diplom einer ETH nach Inhalt, Umfang und Bedeutung gleichwertig ist;
+- c. Kandidaten und Kandidatinnen, die im Master-Studium[^8] an der ETH Zürich sind und die im entsprechenden Studienreglement des Departements festgelegten Bedingungen für den Fast Track zum Doktorat erfüllen;
+- d. Inhaber und Inhaberinnen eines Master-Diploms einer von der ETH Zürich anerkannten universitären Hochschule in einem anderen als mathematischen, ingenieur- oder naturwissenschaftlichen Lehr- und Forschungsgebiet, jedoch im Lehr- und Forschungsgebiet des Leiters oder der Leiterin der Doktorarbeit;
+- e. Inhaber und Inhaberinnen eines Master-Diploms einer universitären Hochschule, das von der ETH Zürich anerkannt wird;
+- f. Kandidaten und Kandidatinnen mit herausragenden Qualifikationen.
 
-Professoren und Professorinnen im Sinne von Artikel 1 Absatz 1 der Professorenverordnung ETH vom 18. September 20032;
+###### Art. 6 Leiter oder Leiterin der Doktorarbeit
 
-b.
+<sup>1</sup> Bedingung für die Einleitung des Zulassungsverfahrens ist, dass ein Leiter oder eine Leiterin schriftlich zusagt, die Doktorarbeit zu leiten.
 
-Inhaber und Inhaberinnen vom Schweizerischen Nationalfonds (SNF) finanzierter Professuren (SNF-Förderungsprofessoren und -professorinnen).
+<sup>2</sup>
 
-3 Der Doktoratsausschuss wird von der Departementskonferenz für die Dauer von
+Leiter oder Leiterin kann sein:
 
-zwei Jahren gewählt. Die Wiederwahl ist zulässig.
-4 Die Zusammensetzung des Doktoratsausschusses ist dem Rektor oder der Rektorin
+- a. ein Professor oder einer Professorin;
+- b.
+  ein Titularprofessor, eine Titularprofessorin, ein Privatdozent oder eine Privatdozentin der ETH Zürich, unter den Voraussetzungen, dass:[^9]
+  - 1.[^10] er oder sie an der ETH Zürich, an einer Forschungsanstalt des ETH-Bereichs oder in einer gemeinsamen Professur mit der Universität Zürich hauptamtlich tätig ist, und
+  - 2. das betreffende Departement zugestimmt hat.
 
-zu melden.
-
-2. Kapitel: Ordentliche Doktorate
-1. Abschnitt: Zulassung
-Art. 5
-
-Grundbedingungen
-
-1 Bedingung für eine Zulassung zum Doktorat sind gute wissenschaftliche Qualifi-
-
-kationen.
-2 Um das Doktorat an der ETH Zürich können sich bewerben:
-
-2
-3
-
-2
-
-a.
-
-Inhaber und Inhaberinnen:
-1. eines ETH-Masterdiploms,
-2. des eidgenössischen Apothekerdiploms,
-3. eines mathematischen, ingenieur- oder naturwissenschaftlichen Masterdiploms einer schweizerischen Universität, welche die Voraussetzungen von Artikel 11 Absatz 1 des Universitätsförderungsgesetzes vom
-8. Oktober 19993 erfüllt, oder einer Hochschule, mit der ein entsprechendes Abkommen geschlossen wurde;
-
-b.
-
-Inhaber und Inhaberinnen eines universitären Diploms, das einem ETHMasterdiplom nach Inhalt, Umfang und Bedeutung gleichwertig ist;
-
-c.
-
-Kandidaten und Kandidatinnen, die im Masterstudium an der ETH Zürich
-sind und die im entsprechenden Studienreglement des Departements festgelegten Bedingungen für den Fast Track zum Doktorat erfüllen;
-
-SR 172.220.113.40
-SR 414.20
-
-Doktoratsverordnung ETH Zürich
-
-414.133.1
-
-d.
-
-Inhaber und Inhaberinnen eines Masterdiploms einer von der ETH Zürich
-anerkannten universitären Hochschule in einem anderen als mathematischen,
-ingenieur- oder naturwissenschaftlichen Lehr- und Forschungsgebiet, jedoch
-im Lehr- und Forschungsgebiet des Leiters oder der Leiterin der Doktorarbeit;
-
-e.
-
-Inhaber und Inhaberinnen eines Masterdiploms einer universitären Hochschule, das von der ETH Zürich anerkannt wird;
-
-f.
-
-Kandidaten und Kandidatinnen mit herausragenden Qualifikationen.
-
-Art. 6
-
-Leiter oder Leiterin der Doktorarbeit
-
-1 Bedingung für die Einleitung des Zulassungsverfahrens ist, dass ein Leiter oder
-
-eine Leiterin schriftlich zusagt, die Doktorarbeit zu leiten.
-2 Leiter oder Leiterin kann sein:
-
-a.
-
-ein Professor oder einer Professorin;
-
-b.
-
-ein Titularprofessor, eine Titularprofessorin, ein Privatdozent oder eine Privatdozentin, unter den Voraussetzungen, dass:
-1. er oder sie an der ETH Zürich hauptamtlich tätig ist, und
-2. das betreffende Departement zugestimmt hat.
-
-Art. 7
-
-Zulassungsverfahren
+###### Art. 7 Zulassungsverfahren
 
 Das Zulassungsverfahren gliedert sich in zwei Phasen:
-a.
 
-die provisorische Zulassung (Art. 8–10);
+- a. die provisorische Zulassung (Art. 8–10);
+- b.[^11] die definitive Zulassung (Art. 12).
 
-b.
+###### Art. 8 Provisorische Zulassung: Grundsätze
 
-die definitive Zulassung (Art. 13).
+<sup>1</sup> Der Bewerber oder die Bewerberin meldet sich beim Rektorat schriftlich an.
 
-Art. 8
+<sup>2</sup> Das Rektorat bestimmt, welche Beilagen für die Anmeldung erforderlich sind. Es leitet die Bewerbung mit einer Beurteilung des Prorektors oder der Prorektorin für das Doktorat an das vom Leiter oder von der Leiterin bezeichnete Departement weiter.
 
-Provisorische Zulassung: Grundsätze
+<sup>3</sup> Der Doktoratsausschuss des Departements prüft die Bewerbungen und verfasst nach Rücksprache mit dem Leiter oder der Leiterin entsprechende Anträge zuhanden des Departements.
 
-1 Der Bewerber oder die Bewerberin meldet sich beim Rektorat schriftlich an.
-2 Das Rektorat bestimmt, welche Beilagen für die Anmeldung erforderlich sind. Es
-leitet die Bewerbung mit einer Beurteilung des Prorektors oder der Prorektorin für das
-Doktorat an das vom Leiter oder von der Leiterin bezeichnete Departement weiter.
-3 Der Doktoratsausschuss des Departements prüft die Bewerbungen und verfasst
+<sup>4</sup> Das Departement stellt dem Rektor oder der Rektorin Antrag auf Zulassung oder Ablehnung.
 
-nach Rücksprache mit dem Leiter oder der Leiterin entsprechende Anträge zuhanden
-des Departements.
-4 Das Departement stellt dem Rektor oder der Rektorin Antrag auf Zulassung oder
+<sup>5</sup> Kandidaten und Kandidatinnen, welche die Bedingungen von Artikel 5 Absätze 1 und 2 Buchstabe a, b, c oder d erfüllen, werden in der Regel ohne weitere Bedingungen provisorisch zugelassen.
 
-Ablehnung.
-5 Kandidaten und Kandidatinnen, welche die Bedingungen von Artikel 5 Absätze 1
+###### Art. 9 Provisorische Zulassung: Modalitäten
 
-und 2 Buchstabe a, b, c oder d erfüllen, werden in der Regel ohne weitere Bedingungen provisorisch zugelassen.
+<sup>1</sup> Der Prorektor oder die Prorektorin für das Doktorat kann Kandidaten und Kandidatinnen, welche die Bedingungen von Artikel 5 Absätze 1 und 2 Buchstaben a, b, c oder d sowie von Artikel 6 erfüllen, ohne Rücksprache mit dem Departement provisorisch zum Doktorat zulassen. Für dieses verkürzte Verfahren hat eine generelle Zustimmung des Departements vorzuliegen.
 
-3
+<sup>2</sup> Bei Kandidaten und Kandidatinnen, die nach Einschätzung des Prorektors oder der Prorektorin für das Doktorat Artikel 5 Absatz 1 nicht erfüllen oder die unter Artikel 5 Absatz 2 Buchstabe e oder f fallen, überprüft der Doktoratsausschuss des zuständigen Departements die wissenschaftliche Qualifikation anhand des persönlichen Dossiers. Er schlägt im Einvernehmen mit dem Leiter oder der Leiterin die zu erfüllenden zusätzlichen Zulassungsbedingungen vor.
 
-414.133.1
-Art. 9
+<sup>3</sup> Der Rektor oder die Rektorin legt auf Antrag des Departements die zusätzlichen Zulassungsbedingungen fest.
 
-Hochschule
+###### Art. 10 Zusätzliche Zulassungsbedingungen
 
-Provisorische Zulassung: Modalitäten
+<sup>1</sup> Für die Erfüllung der zusätzlichen Zulassungsbedingungen legt das Departement individuell eine Frist fest; diese beträgt in der Regel nicht mehr als ein Jahr.
 
-1 Der Prorektor oder die Prorektorin für das Doktorat kann Kandidaten und Kandi-
+<sup>2</sup> Das Rektorat überprüft, ob die zusätzlichen Zulassungsbedingungen erfüllt sind.
 
-datinnen, welche die Bedingungen von Artikel 5 Absätze 1 und 2 Buchstaben a, b, c
-oder d sowie von Artikel 6 erfüllen, ohne Rücksprache mit dem Departement provisorisch zum Doktorat zulassen. Für dieses verkürzte Verfahren hat eine generelle
-Zustimmung des Departements vorzuliegen.
-2 Bei Kandidaten und Kandidatinnen, die nach Einschätzung des Prorektors oder der
+<sup>3</sup> Verlangen die zusätzlichen Zulassungsbedingungen Prüfungen und werden diese nicht bestanden, so können sie mit Zustimmung des Leiters oder der Leiterin innert sechs Monaten einmal wiederholt werden. Wird eine Prüfung innerhalb dieser Frist nicht angeboten, so kann der Rektor oder die Rektorin auf Antrag des Leiters oder der Leiterin eine Verlängerung der Frist bewilligen. [^12]
 
-Prorektorin für das Doktorat Artikel 5 Absatz 1 nicht erfüllen oder die unter Artikel 5 Absatz 2 Buchstabe e oder f fallen, überprüft der Doktoratsausschuss des
-zuständigen Departements die wissenschaftliche Qualifikation anhand des persönlichen Dossiers. Er schlägt im Einvernehmen mit dem Leiter oder der Leiterin die zu
-erfüllenden zusätzlichen Zulassungsbedingungen vor.
-3 Der Rektor oder die Rektorin legt auf Antrag des Departements die zusätzlichen
+###### Art. 11[^13] Forschungsplan
 
-Zulassungsbedingungen fest.
-Art. 10
+<sup>1</sup>
 
-Zusätzliche Zulassungsbedingungen
+Provisorisch zugelassene Kandidaten und Kandidatinnen erstellen einen Forschungsplan. Dieser formuliert:
 
-1 Für die Erfüllung der zusätzlichen Zulassungsbedingungen legt das Departement
+- a. die Zielsetzungen der Doktorarbeit;
+- b. die Disposition der Doktorarbeit;
+- c. die Pflichten der Doktorierenden.
 
-individuell eine Frist fest; diese beträgt in der Regel nicht mehr als ein Jahr.
-2 Das Rektorat überprüft, ob die zusätzlichen Zulassungsbedingungen erfüllt sind.
-3 Verlangen die zusätzlichen Zulassungsbedingungen Prüfungen und werden diese
+<sup>2</sup> Der Forschungsplan wird dem Leiter oder der Leiterin sowie, nach Möglichkeit, einem Korreferenten oder einer Korreferentin vorgelegt.
 
-nicht bestanden, so können sie mit Zustimmung des Leiters oder der Leiterin innert
-sechs Monaten einmal wiederholt werden.
-Art. 11
+<sup>3</sup> Der Leiter oder die Leiterin legt den Forschungsplan dem Doktoratsausschuss zur Genehmigung vor.
 
-Immatrikulation und Einschreibung
+<sup>4</sup> Der Forschungsplan ist innert zwölf Monaten nach der provisorischen Zulassung vorzulegen. Verlängerungen dieser Frist bedürfen der Genehmigung durch den Doktoratsausschuss.[^14]
 
-1 Nach Eingang der vollständigen Bewerbungsunterlagen und nach positiver Beur-
+###### Art. 12[^15] DefinitiveZulassung
 
-teilung des Kandidaten oder der Kandidatin durch den Prorektor oder die Prorektorin
-für das Doktorat erfolgt eine vorläufige Immatrikulation.
-2 Nach der provisorischen Zulassung zum Doktorat erfolgen Immatrikulation und
+<sup>1</sup>
 
-Einschreibung.
-Art. 12
+Die definitive Zulassung zum Promotionsverfahren erfolgt, wenn:
 
-Forschungsplan
+- a. der Forschungsplan genehmigt worden ist; und
+- b. die im Rahmen der provisorischen Zulassung auferlegten zusätzlichen Zulassungsbedingungen erfüllt sind.
 
-1 Provisorisch
+<sup>2</sup> Kandidaten und Kandidatinnen im Fast Track zum Doktorat werden erst definitiv zugelassen, wenn sie das Master-Diplom erworben haben;
 
-zugelassene Kandidaten und Kandidatinnen erstellen einen Forschungsplan. Dieser formuliert:
-a.
+<sup>3</sup> Die Departemente können weitere allgemein geltende Zulassungsbedingungen festlegen; diese bedürfen der Genehmigung des Rektors oder der Rektorin.
 
-die Zielsetzungen der Doktorarbeit;
+<sup>4</sup> Der Rektor oder die Rektorin entscheidet auf Antrag des Departements über die Zulassung zum Promotionsverfahren.
 
-b.
+## 1a. Abschnitt:[^16] Immatrikulation und Exmatrikulation
 
-die Disposition der Doktorarbeit;
+###### Art. 13 Immatrikulation und Einschreibung
 
-c.
+<sup>1</sup> Nach Eingang der vollständigen Bewerbungsunterlagen und nach positiver Beurteilung des Kandidaten oder der Kandidatin durch den Prorektor oder die Prorektorin für das Doktorat erfolgt eine vorläufige Immatrikulation.
 
-die Pflichten der Doktorierenden.
+<sup>2</sup> Nach der provisorischen Zulassung zum Doktorat erfolgen Immatrikulation und Einschreibung.
 
-2 Der Forschungsplan wird dem Leiter oder der Leiterin sowie, nach Möglichkeit,
+###### Art. 13a Mehrfachimmatrikulationen
 
-einem Korreferenten oder einer Korreferentin vorgelegt.
-3 Der Leiter oder die Leiterin legt den Forschungsplan dem Doktoratsausschuss zur
+<sup>1</sup> Die gleichzeitige Immatrikulationen auf Doktoratsstufe an verschiedenen Hochschulen ist unzulässig. Ausgenommen sind zeitlich befristete Immatrikulationen an anderen Hochschulen im Rahmen der Forschungszusammenarbeit oder im Rahmen eines Mobilitäts- oder Austauschprogramms.
 
-Genehmigung vor.
+<sup>2</sup> Die gleichzeitige Immatrikulation auf der Doktoratsstufe an der ETH Zürich und auf einer anderen Studienstufe an der ETH Zürich oder an einer anderen Hochschule ist dem Leiter oder der Leiterin zu melden.
 
-4
+###### Art. 13b Exmatrikulation
 
-Doktoratsverordnung ETH Zürich
+Durch Exmatrikulation erlöschen alle mit der Immatrikulation erworbenen Rechte.
 
-414.133.1
+###### Art. 13c Exmatrikulation durch die Doktorierenden
 
-4 Der Forschungsplan ist innert zwölf Monaten nach der Einschreibung vorzulegen.
+Doktorierende, die vor Abschluss des Doktorats aus der ETH Zürich austreten wollen, geben schriftlich oder durch persönliche Vorsprache beim Rektorat eine Exmatrikulationserklärung ab.
 
-Verlängerungen dieser Frist bedürfen der Genehmigung durch den Doktoratsausschuss.
-Art. 13
+###### Art. 13d Exmatrikulation durch die ETH Zürich
 
-Definitive Zulassung
+<sup>1</sup> Absolventen und Absolventinnen, die das Doktorat erfolgreich abgeschlossen haben, werden automatisch exmatrikuliert.
 
-1 Die definitive Zulassung zum Promotionsverfahren erfolgt, wenn:
+<sup>2</sup>
 
-a.
+Im Weiteren werden Doktorierende exmatrikuliert, wenn:
 
-der Forschungsplan genehmigt worden ist; und
+- a. sie die Zulassung zum Doktorat gestützt auf unrichtige oder unvollständige Angaben erwirkt haben;
+- b. sie keine Semestereinschreibung vornehmen;
+- c. sie die Zahlungsfristen für das Schulgeld, die obligatorischen Semesterbeiträge und allfällige weitere Gebühren nicht einhalten;
+- d. sie die Frist für die Doktorprüfung nach Artikel 27 Absatz 4 nicht einhalten;
+- e. sie nach Artikel 20 Absatz 2 keinen neuen Leiter oder keine neue Leiterin für die Doktorarbeit gefunden haben; oder
+- f. gegen sie gestützt auf die Disziplinarordnung ETH Zürich vom 2. November 2004[^17] eine entsprechende Disziplinarmassnahme verhängt worden ist.
 
-b.
+###### Art. 13e Wiedereintritt ins Doktorat an der ETH Zürich
 
-die im Rahmen der provisorischen Zulassung auferlegten zusätzlichen Zulassungsbedingungen erfüllt sind.
+Bei einem Wiedereintritt ins Doktorat an der ETH Zürich gilt das reguläre Zulassungsverfahren nach den Artikeln 5–12.
 
-2 Kandidaten und Kandidatinnen im Fast Track zum Doktorat werden erst definitiv
+## 2. Abschnitt: Doktorarbeit
 
-zugelassen, wenn sie das Masterdiplom erworben haben;
-3 Die
+###### Art. 14 Thema
 
-Departemente können weitere allgemein geltende Zulassungsbedingungen
-festlegen; diese bedürfen der Genehmigung des Rektors oder der Rektorin.
+Das Thema der Doktorarbeit muss schwerpunktmässig zum Fachgebiet des Leiters oder der Leiterin der Doktorarbeit gehören. Es kann disziplinübergreifend sein.
 
-4 Der Rektor oder die Rektorin entscheidet auf Antrag des Departements über die
+###### Art. 15 Leitung und Betreuung der Doktorarbeit
 
-Zulassung zum Promotionsverfahren.
+<sup>1</sup> Der Leiter oder die Leiterin der Doktorarbeit bestimmt bei Bedarf zusätzlich einen oder mehrere Betreuer oder Betreuerinnen des oder der Doktorierenden.
 
-2. Abschnitt: Doktorarbeit
-Art. 14
+<sup>2</sup> Der Doktoratsausschuss bestimmt auf Antrag des Leiters oder der Leiterin einen Korreferenten oder eine Korreferentin und meldet ihn oder sie dem Rektor oder der Rektorin. Dies muss bis spätestens drei Jahre nach der provisorischen Zulassung erfolgen. Der Doktoratsausschuss kann im Verlaufe des Promotionsverfahrens von sich aus oder auf Antrag des Leiters oder der Leiterin weitere Korreferenten und Korreferentinnen bestimmen.[^18]
 
-Thema
+<sup>3</sup> Die Doktorierenden erstatten dem Leiter oder der Leiterin auf dessen oder deren Begehren oder von sich aus über den Fortgang ihrer Arbeit jährlich einen schriftlichen Bericht. Der Leiter oder die Leiterin nimmt zum Bericht umgehend schriftlich Stellung.
 
-Das Thema der Doktorarbeit muss schwerpunktmässig zum Fachgebiet des Leiters
-oder der Leiterin der Doktorarbeit gehören. Es kann disziplinübergreifend sein.
-Art. 15
+###### Art. 16 Ausführung der Doktorarbeit
 
-Leitung und Betreuung der Doktorarbeit
+<sup>1</sup> Die Doktorarbeit ist in der Regel an der ETH Zürich oder an einer anderen Institution des ETH-Bereichs auszuführen.[^19]
 
-1 Der Leiter oder die Leiterin der Doktorarbeit bestimmt bei Bedarf zusätzlich einen
+<sup>2</sup> Eine Ausführung ausserhalb des ETH-Bereichs ist möglich, wenn das Thema der Arbeit dies erfordert und die notwendigen Voraussetzungen erfüllt sind; sie bedarf der Genehmigung des Departements.
 
-oder mehrere Betreuer oder Betreuerinnen des oder der Doktorierenden.
-2 Der Doktoratsausschuss bestimmt auf Antrag des Leiters oder der Leiterin einen
+<sup>3</sup> Der Leiter oder die Leiterin der Doktorarbeit kann kurze Forschungsaufenthalte ausserhalb des ETH-Bereichs bewilligen.
 
-Korreferenten oder eine Korreferentin und meldet ihn oder sie dem Rektor oder der
-Rektorin. Dies kann gleichzeitig mit der Genehmigung des Forschungsplanes und
-muss spätestens zwei Jahre nach der provisorischen Zulassung erfolgen. Der Doktoratsausschuss kann im Verlaufe des Promotionsverfahrens weitere Experten und
-Expertinnen bestimmen.
-3 Die Doktorierenden erstatten dem Leiter oder der Leiterin auf dessen oder deren
+<sup>4</sup> In jedem Fall muss der Leiter oder die Leiterin Zutritt zu den benützten Einrichtungen und zu den Versuchsunterlagen haben.
 
-Begehren oder von sich aus über den Fortgang ihrer Arbeit jährlich einen schriftlichen Bericht. Der Leiter oder die Leiterin nimmt zum Bericht umgehend schriftlich
-Stellung.
-Art. 16
+###### Art. 17 Meinungsverschiedenheiten
 
-Ausführung der Doktorarbeit
+<sup>1</sup> Bei schwerwiegenden Meinungsverschiedenheiten zwischen dem Leiter oder der Leiterin und dem oder der Doktorierenden bemüht sich der betreffende Departementsvorsteher oder die Departementsvorsteherin oder eine von ihm oder ihr bezeichnete Person um eine Schlichtung.
 
-1 Die Doktorarbeit ist in der Regel an der ETH Zürich oder an einer Forschungs-
+<sup>2</sup> Bei Bedarf übernimmt der Prorektor oder die Prorektorin die Vermittlerrolle.
 
-anstalt des ETH-Bereichs auszuführen.
+<sup>3</sup> Bleiben die Vermittlungsbemühung erfolglos und will der Leiter oder die Leiterin der Doktorarbeit die Betreuung niederlegen, so beruft der Prorektor oder die Prorektorin für das Doktorat auf Antrag des Doktoranden oder der Doktorandin die Schlichtungskommission ein.
 
-5
+<sup>4</sup> Kommt keine Einigung zustande, so entscheidet der Rektor oder die Rektorin.
 
-414.133.1
+###### Art. 18 Zusammensetzung der Schlichtungskommission
 
-Hochschule
+<sup>1</sup>
 
-2 Eine Ausführung ausserhalb des ETH-Bereichs ist möglich, wenn das Thema der
+Die Schlichtungskommission für das Doktorat besteht aus:
 
-Arbeit dies erfordert und die notwendigen Voraussetzungen erfüllt sind; sie bedarf
-der Genehmigung des Departements.
-3 Der Leiter oder die Leiterin der Doktorarbeit kann kurze Forschungsaufenthalte
+- a. dem Prorektor oder der Prorektorin für das Doktorat (Vorsitz);
+- b. dem Vorsteher oder der Vorsteherin oder in seinem oder ihrem Auftrag einer oder einem Studiendelegierten des betroffenen Departements;
+- c. einem Vertreter oder einer Vertreterin der Akademischen Vereinigung des Mittelbaus an der ETH Zürich (AVETH).
 
-ausserhalb des ETH-Bereichs bewilligen.
-4 In jedem Fall muss der Leiter oder die Leiterin Zutritt zu den benützten Einrich-
+<sup>2</sup> Die AVETH wählt ihre Vertretung in der Schlichtungskommission und deren Stellvertretung alle zwei Jahre. Wiederwahl ist zulässig.
 
-tungen und zu den Versuchsunterlagen haben.
-Art. 17
+<sup>3</sup> Es können keine Personen Einsitz in die Schlichtungskommission nehmen, die an der betroffenen Doktorarbeit beteiligt sind.
 
-Meinungsverschiedenheiten
+###### Art. 19 Verfahren vor der Schlichtungskommission
 
-1 Bei schwerwiegenden Meinungsverschiedenheiten zwischen dem Leiter oder der
+<sup>1</sup> Die Schlichtungskommission hört beide Seiten an und unterbreitet ihnen, wenn sie es für angezeigt hält, einen Vermittlungsvorschlag.
 
-Leiterin und dem oder der Doktorierenden bemüht sich der betreffende Departementsvorsteher oder die Departementsvorsteherin oder eine von ihm oder ihr
-bezeichnete Person um eine Schlichtung.
-2 Bei Bedarf übernimmt der Prorektor oder die Prorektorin die Vermittlerrolle.
-3 Bleiben die Vermittlungsbemühung erfolglos und will der Leiter oder die Leiterin
+<sup>2</sup> Wird kein Vermittlungsvorschlag vorgelegt oder wird ein solcher von einer Partei abgelehnt, so schliesst die Schlichtungskommission das Verfahren ab und übermittelt dem Rektor oder der Rektorin ihre Empfehlung.
 
-der Doktorarbeit die Betreuung niederlegen, so beruft der Prorektor oder die Prorektorin für das Doktorat auf Antrag des Doktoranden oder der Doktorandin die
-Schlichtungskommission ein.
-4 Kommt keine Einigung zustande, so entscheidet der Rektor oder die Rektorin.
+###### Art. 20 Rücktritt und Ausfall des Leiters oder der Leiterin
 
-Art. 18
+<sup>1</sup> Führt der Leiter oder die Leiterin die Doktorarbeit entgegen dem Ergebnis des Verfahrens gemäss Artikel 17 ohne zureichende Gründe nicht weiter oder fällt er oder sie aus, so sorgt das Departement im Rahmen des Möglichen dafür, dass die Doktorarbeit fortgesetzt werden kann.
 
-Zusammensetzung der Schlichtungskommission
+<sup>2</sup> Sind die Bemühungen des Departements erfolglos, hat der oder die Doktorierende die Möglichkeit, innerhalb einer Frist von maximal sechs Monaten selbst einen neuen Leiter oder eine neue Leiterin für die Doktorarbeit zu finden.[^20]
 
-1 Die Schlichtungskommission für das Doktorat besteht aus:
+###### Art. 21 Sprache
 
-a.
+<sup>1</sup> Die Doktorarbeit wird auf Deutsch, Französisch, Italienisch oder Englisch verfasst. Sprachmischungen sind unzulässig.
 
-dem Prorektor oder der Prorektorin für das Doktorat (Vorsitz);
+<sup>2</sup> Der Rektor oder die Rektorin kann auf schriftliches und begründetes Gesuch des oder der Doktorierenden Ausnahmen bewilligen.
 
-b.
+<sup>3</sup> In jedem Fall ist eine Kurzfassung auf Deutsch, Französisch oder Italienisch sowie auf Englisch zu verfassen.
 
-dem Vorsteher oder der Vorsteherin oder in seinem oder ihrem Auftrag einer
-oder einem Studiendelegierten des betroffenen Departements;
+## 3. Abschnitt: Doktoratsstudium
 
-c.
+###### Art. 22[^21] Zweck
 
-einem Vertreter oder einer Vertreterin der Akademischen Vereinigung des
-Mittelbaus an der ETH Zürich (AVETH).
+<sup>1</sup> Die Doktorierenden haben das Recht und die Pflicht, sich im Rahmen eines Doktoratsstudiums weiterzubilden.
 
-2 Die
+<sup>2</sup>
 
-AVETH wählt ihre Vertretung in der Schlichtungskommission und deren
-Stellvertretung alle zwei Jahre. Wiederwahl ist zulässig.
+Ziele des Doktoratsstudiums sind:
 
-3 Es können keine Personen Einsitz in die Schlichtungskommission nehmen, die an
+- a. die Aneignung von Wissen und Können auf dem Gebiet der Doktorarbeit, auf benachbarten Fachgebieten und auf überfachlichen Gebieten;
+- b. die Integration in die wissenschaftliche Gemeinschaft.
 
-der betroffenen Doktorarbeit beteiligt sind.
-Art. 19
+###### Art. 23[^22] Form
 
-Verfahren vor der Schlichtungskommission
+<sup>1</sup>
 
-1 Die Schlichtungskommission hört beide Seiten an und unterbreitet ihnen, wenn sie
+Das Doktoratsstudium erfolgt:
 
-es für angezeigt hält, einen Vermittlungsvorschlag.
-2 Wird kein Vermittlungsvorschlag vorgelegt oder wird ein solcher von einer Partei
+- a. im Rahmen eines individuell zusammengestellten Programms; oder
+- b. innerhalb eines vom Departement vorgegebenen Doktoratsprogramms.
 
-abgelehnt, so schliesst die Schlichtungskommission das Verfahren ab und übermittelt dem Rektor oder der Rektorin ihre Empfehlung.
+<sup>2</sup> Die Doktorierenden stellen das Programm des individuellen Doktoratsstudiums nach Rücksprache mit dem Leiter oder der Leiterin zusammen.
 
-6
+<sup>3</sup> Die Departemente erlassen Detailbestimmungen zum individuellen Doktoratsstudium und zu den Doktoratsprogrammen. Die Detailbestimmungen bedürfen der Genehmigung der Schulleitung.
 
-Doktoratsverordnung ETH Zürich
+<sup>4</sup> Wird die Doktorarbeit ausserhalb des ETH-Bereiches durchgeführt, so entscheidet das Departement auf Antrag des Leiters oder der Leiterin über die Anforderungen für das Doktoratsstudium.
 
-Art. 20
+###### Art. 24[^23] Leistungsnachweis
 
-414.133.1
+<sup>1</sup> Das Doktoratsstudium wird in Form von Kreditpunkten nachgewiesen.
 
-Rücktritt und Ausfall des Leiters oder der Leiterin
+<sup>2</sup> Ein Kreditpunkt entspricht einer Studienleistung von 25–30 Arbeitsstunden.
 
-Führt der Leiter oder die Leiterin die Doktorarbeit entgegen dem Ergebnis des
-Verfahrens gemäss Artikel 17 ohne zureichende Gründe nicht weiter oder fällt er
-oder sie aus, so sorgt das Departement im Rahmen des Möglichen dafür, dass die
-Doktorarbeit fortgesetzt werden kann.
-Art. 21
+###### Art. 25[^24] Anforderungen
 
-Sprache
+<sup>1</sup> Es wird ein Nachweis von mindestens zwölf Kreditpunkten verlangt.
 
-1 Die Doktorarbeit wird auf Deutsch, Französisch, Italienisch oder Englisch verfasst.
+<sup>2</sup> Die Doktorierenden müssen mindestens einen Drittel der nachzuweisenden Kreditpunkte ausserhalb des Forschungsgebietes erwerben.
 
-Sprachmischungen sind unzulässig.
-2 Der Rektor oder die Rektorin kann auf schriftliches und begründetes Gesuch des
+###### Art. 25a[^25] Anrechenbare Leistungen
 
-oder der Doktorierenden Ausnahmen bewilligen.
-3 In jedem Fall ist eine Kurzfassung auf Deutsch, Französisch oder Italienisch sowie
+<sup>1</sup> Kreditpunkte werden nur vergeben, wenn eine Eigenleistung nachgewiesen werden kann.
 
-auf Englisch zu verfassen.
+<sup>2</sup> Aktive Mitarbeit in Gremien und Arbeitsgruppen der ETH Zürich kann in Form von Kreditpunkten angerechnet werden.
 
-3. Abschnitt: Doktoratsstudium
-Art. 22
+<sup>3</sup> Für Prüfungen, die für die Zulassung zum Doktorat abgelegt werden müssen, können im Doktoratsstudium keine Kreditpunkte angerechnet werden.
 
-Zweck, Form und Anforderungen
+## 4. Abschnitt: Promotionsverfahren
 
-1 Die Doktorierenden haben das Recht und die Pflicht, sich weiterzubilden.
-2 Ziele des Doktoratsstudiums sind:
+###### Art. 26 Prüfungskommission
 
-a.
+<sup>1</sup>
 
-die Aneignung von Wissen und Können auf dem Gebiet der Doktorarbeit,
-auf benachbarten Fachgebieten und auf überfachlichen Gebieten;
+Die Prüfungskommission besteht aus:
 
-b.
+- a. einem Vorsitzenden oder einer Vorsitzenden;
+- b. dem Leiter oder der Leiterin der Doktorarbeit als Referent oder Referentin;
+- c. den Korreferenten oder Korreferentinnen;
+- d. sofern ein Abhängigkeitsverhältnis zwischen dem Leiter oder der Leiterin und den Korreferenten oder Korreferentinnen besteht: einer weiteren unabhängigen sachverständigen Person.
 
-die Integration in die wissenschaftliche Gemeinschaft.
+<sup>2</sup> Der Vorsteher oder die Vorsteherin des Departements bestimmt den Vorsitzenden oder die Vorsitzende.
 
-3 Das Doktoratsstudium wird in Form von Kreditpunkten nachgewiesen.
-4 Ein Kreditpunkt entspricht einer Studienleistung von 25–30 Arbeitsstunden. Kre-
+<sup>3</sup> Ist der Leiter oder die Leiterin nicht Professor oder Professorin, so muss mindestens ein Korreferent oder eine Korreferentin Professor beziehungsweise Professorin sein.
 
-ditpunkte werden nur vergeben, wenn eine Eigenleistung nachgewiesen werden
-kann.
-5 Es wird der Nachweis von mindestens zwölf Kreditpunkten verlangt.
-6 Die Doktorierenden müssen mindestens einen Drittel der nachzuweisenden Kredit-
+###### Art. 27 Doktorprüfung
 
-punkte ausserhalb des Forschungsgebietes erwerben.
-7 Aktive Mitarbeit in Gremien und Arbeitsgruppen der ETH Zürich kann in Form
+<sup>1</sup> Die Doktorprüfung besteht aus einer mindestens einstündigen mündlichen Prüfung über das Fachgebiet beziehungsweise die Fachgebiete der Doktorarbeit.
 
-von Kreditpunkten angerechnet werden.
-8 Das Doktoratsstudium erfolgt im Rahmen eines individuell zusammengestellten
+<sup>2</sup> Die Prüfungskommission nimmt die Doktorprüfung ab.
 
-Programms oder innerhalb eines reglementierten Doktoratsprogramms.
-Art. 23
+<sup>3</sup> Die Departementskonferenz legt fest, wie weit die Doktorprüfung öffentlich ist.
 
-Individuelles Doktoratsstudium
+<sup>4</sup> Die Doktorprüfung findet spätestens sechs Jahre nach der provisorischen Zulassung statt. In Ausnahmefällen kann der Rektor oder die Rektorin auf Antrag des Departements eine Verlängerung dieser Frist genehmigen.[^26]
 
-1 Die Doktorierenden können, in Absprache mit dem Leiter oder der Leiterin der
+###### Art. 28 Beurteilung der Doktorarbeit und der mündlichen Prüfung
 
-Doktorarbeit, ihr Doktoratsstudium individuell zusammenstellen.
+<sup>1</sup> Der Referent oder die Referentin sowie jeder Korreferent und jede Korreferentin erstellen je ein schriftliches Gutachten über die Doktorarbeit und reichen dieses dem Departement vor der Prüfung ein.
 
-7
+<sup>2</sup> Die Prüfungskommission bewertet sowohl die Doktorarbeit als auch die mündliche Prüfung als bestanden oder nicht bestanden. Sie erstattet der betreffenden Departementskonferenz Bericht.
 
-414.133.1
+###### Art. 28a[^27] Vertraulichkeit der Gutachten
 
-Hochschule
+<sup>1</sup> Die Gutachten nach Artikel 28 Absatz 1 sind vertraulich.
 
-2 Wird die Doktorarbeit ausserhalb des ETH-Bereiches durchgeführt, so entscheidet
+<sup>2</sup>
 
-das Departement auf Antrag des Leiters oder der Leiterin über die Anforderungen
-für das Doktoratsstudium.
-Art. 24
+Einsicht in die Gutachten haben:
 
-Doktoratsprogramme
+- a. die Mitglieder der Prüfungskommission;
+- b. die Mitglieder von weiteren Gremien, die beauftragt sind, die Doktorarbeit zu beurteilen.
 
-Die Departemente können ihr Lehrangebot für das Doktoratsstudium in Form von
-Doktoratsprogrammen organisieren.
-Art. 25
+<sup>3</sup> Doktorierende haben keinen Anspruch auf Einsicht in Gutachten, die ihre eigene Doktorarbeit betreffen.
 
-Detailbestimmungen
+###### Art. 29 Wiederholung
 
-1 Die
+<sup>1</sup> Doktorierende, die die Doktorprüfung nicht bestehen, können diese innerhalb von sechs Monaten einmal wiederholen.
 
-Departemente erlassen auf Antrag der Unterrichtskommissionen Detailbestimmungen zum individuellen Doktoratsstudium und zu den Doktoratsprogrammen.
+<sup>2</sup> Wurde die Doktorarbeit abgelehnt, so kann sie einmal überarbeitet werden. Die Prüfungskommission legt die Frist für die Überarbeitung fest und informiert den Doktoranden oder die Doktorandin schriftlich über das weitere Vorgehen.[^28]
 
-2 Die Detailbestimmungen bedürfen der Genehmigung des Rektors oder der Rektorin.
+###### Art. 30[^29] Erteilung des Doktordiploms
 
-4. Abschnitt: Promotionsverfahren
-Art. 26
+Die Departementskonferenz des Departements, in dem der oder die Doktorierende eingeschrieben ist, entscheidet aufgrund des Berichts der Prüfungskommission über Erteilung oder Verweigerung des Doktordiploms.
 
-Prüfungskommission
+###### Art. 31 Ausfertigung des Doktordiploms
 
-1 Die Prüfungskommission besteht aus:
+<sup>1</sup>
 
-a.
+Das Doktordiplom trägt:
 
-einem Vorsitzenden oder einer Vorsitzenden;
+- a. den Namen des oder der Doktorierten;
+- b. den Doktortitel;
+- c. den Titel der Doktorarbeit;
+- d. das Datum der Doktorprüfung;
+- e. das Datum, ab dem der Doktortitel geführt werden darf;
+- f. die Unterschriften des Rektors oder der Rektorin und des Departementsvorstehers oder der Departementsvorsteherin, die am Datum, ab dem der Doktortitel geführt werden darf, im Amt sind;
+- g. das Siegel der ETH Zürich.[^30]
 
-b.
+<sup>2</sup> Das Doktordiplom wird dem oder der Doktorierten anlässlich der Promotionsfeier nach Ablieferung der Pflichtexemplare und einer elektronischen Fassung der Doktorarbeit übergeben.
 
-dem Leiter oder der Leiterin der Doktorarbeit als Referent oder Referentin;
+###### Art. 32[^31] Führen des Doktortitels
 
-c.
+Mit Ablieferung der Pflichtexemplare und einer elektronischen Fassung der Doktorarbeit erhält der oder die Doktorierte eine Bestätigung; diese berechtigt zum Führen des Doktortitels.
 
-den Korreferenten oder Korreferentinnen;
-
-d.
-
-sofern ein Abhängigkeitsverhältnis zwischen dem Leiter oder der Leiterin
-und den Korreferenten oder Korreferentinnen besteht: einer weiteren unabhängigen sachverständigen Person.
-
-2 Der Vorsteher oder die Vorsteherin des Departements bestimmt den Vorsitzenden
-
-oder die Vorsitzende.
-3 Ist der Leiter oder die Leiterin nicht Professor oder Professorin, so muss mindes-
-
-tens ein Korreferent oder eine Korreferentin Professor beziehungsweise Professorin
-sein.
-Art. 27
-
-Doktorprüfung
-
-1 Die Doktorprüfung besteht aus einer mindestens einstündigen mündlichen Prüfung
-
-über das Fachgebiet beziehungsweise die Fachgebiete der Doktorarbeit.
-2 Die Prüfungskommission nimmt die Doktorprüfung ab.
-3 Die Departementskonferenz legt fest, wie weit die Doktorprüfung öffentlich ist.
-4 Die Doktorprüfung findet spätestens sechs Jahre nach der Immatrikulation statt. In
-
-Ausnahmefällen kann der Rektor oder die Rektorin auf Antrag des Departements
-eine Verlängerung dieser Frist genehmigen.
-8
-
-Doktoratsverordnung ETH Zürich
-
-Art. 28
-
-414.133.1
-
-Beurteilung der Doktorarbeit und der mündlichen Prüfung
-
-1 Der Referent oder die Referentin sowie jeder Korreferent und jede Korreferentin
-
-erstellen je ein schriftliches Gutachten über die Doktorarbeit und reichen dieses dem
-Departement vor der Prüfung ein.
-2 Die Prüfungskommission bewertet sowohl die Doktorarbeit als auch die mündliche
-
-Prüfung als bestanden oder nicht bestanden. Sie erstattet der betreffenden Departementskonferenz Bericht.
-Art. 29
-
-Wiederholung
-
-1 Doktorierende, die die Doktorprüfung nicht bestehen, können diese innerhalb von
-
-sechs Monaten einmal wiederholen.
-2 Wurde die Doktorarbeit abgelehnt, so kann sie einmal überarbeitet werden. Das
-
-Departement legt in Absprache mit dem Leiter oder der Leiterin die Frist für die
-Überarbeitung fest und informiert den Doktoranden oder die Doktorandin schriftlich
-über das weitere Vorgehen.
-Art. 30
-
-Erteilung des Doktordiploms
-
-1 Die Departementskonferenz des Departements, in dem der oder die Doktorierende
-
-eingeschrieben ist, stellt der Studienkonferenz aufgrund des Berichts der Prüfungskommission Antrag auf Erteilung oder Verweigerung des Doktordiploms.
-2 Die Studienkonferenz entscheidet über die Erteilung oder Verweigerung des Dok-
-
-tordiploms.
-3 Sie entscheidet aufgrund ihrer Bewertung der Doktorarbeit sowie der Ergebnisse
-
-der Doktorprüfung.
-4 Sie entscheidet innerhalb von sechs Monaten nach Einreichung der Doktorarbeit.
-
-Art. 31
-
-Ausfertigung des Doktordiploms
-
-1 Das Doktordiplom trägt:
-
-a.
-
-den Namen des oder der Doktorierten;
-
-b.
-
-den Doktortitel;
-
-c.
-
-die Unterschriften des Rektors oder der Rektorin und des Departementsvorstehers oder der Departementsvorsteherin;
-
-d.
-
-das Siegel der ETH Zürich.
-
-2 Das Doktordiplom wird dem oder der Doktorierten anlässlich der Promotionsfeier
-
-nach Ablieferung der Pflichtexemplare und einer elektronischen Fassung der Doktorarbeit übergeben.
-
-9
-
-414.133.1
-Art. 32
-
-Hochschule
-
-Führen des Doktortitels
-
-Nach Ablieferung der Pflichtexemplare und einer elektronischen Fassung der Doktorarbeit erhält der oder die Doktorierte eine Bestätigung; diese berechtigt zum
-Führen des Doktortitels.
-Art. 33
-
-Gebühr
+###### Art. 33 Gebühr
 
 Für das ordentliche Doktorat wird eine Gebühr erhoben.
 
-3. Kapitel: Rechte an Immaterialgütern
-Art. 34
+# 3. Kapitel: Rechte an Immaterialgütern
 
-Urheberrechte
+###### Art. 34 Urheberrechte
 
-1 Die
+<sup>1</sup> Die Doktorarbeit untersteht unter Vorbehalt von Artikel 35 dem allgemeinen Immaterialgüterrecht.
 
-Doktorarbeit untersteht unter Vorbehalt von Artikel 35 dem allgemeinen
-Immaterialgüterrecht.
+<sup>2</sup> Die Doktorarbeit darf als Ganze erst veröffentlicht werden, wenn die Departementskonferenz sie angenommen hat.[^32]
 
-2 Die Doktorarbeit darf als Ganze erst veröffentlicht werden, wenn die Studienkon-
+<sup>3</sup> In Verträgen mit Dritten, wie Forschungsverträgen, darf die Veröffentlichung nicht über Gebühr verzögert und auf keinen Fall ausgeschlossen werden.
 
-ferenz sie angenommen hat.
-3 In Verträgen mit Dritten, wie Forschungsverträgen, darf die Veröffentlichung nicht
+<sup>4</sup> Die ETH Zürich kann wissenschaftlichen und öffentlichen Einrichtungen Kurzfassungen oder Kopien der Doktorarbeiten zustellen.
 
-über Gebühr verzögert und auf keinen Fall ausgeschlossen werden.
-4 Die ETH Zürich kann wissenschaftlichen und öffentlichen Einrichtungen Kurz-
+<sup>5</sup> Mit der Ablieferung der elektronischen Fassung der Doktorarbeit erhält die ETH Zürich das Recht, diese öffentlich zugänglich zu machen und Archivierungsmassnahmen zu treffen. Vorbehalten bleiben schützenswerte Interessen der Beteiligten, namentlich bei vorgesehenen Patentanmeldungen und laufenden Nachfolgegesuchen bei Institutionen der Forschungsförderung, und entgegenstehende Rechte Dritter.[^33]
 
-fassungen oder Kopien der Doktorarbeiten zustellen.
-5 Mit der Ablieferung der elektronischen Fassung der Doktorarbeit erhält die ETH
-
-Zürich das Recht, sie öffentlich zugänglich zu machen und Archivierungsmassnahmen zu treffen. Vorbehalten bleiben eine anderslautende schriftliche Erklärung des
-oder der Doktorierten oder entgegenstehende Rechte Dritter.
-Art. 35
-
-Erfindungen
+###### Art. 35 Erfindungen
 
 Die Rechte an einer Erfindung, die bei der Dienstausübung im Rahmen der Doktorarbeit gemacht wurde, richten sich nach dem Personalrecht.
 
-4. Kapitel: Ehrendoktorate
-Art. 36
-1 Die ETH Zürich verleiht das Ehrendoktorat, wenn:
+# 4. Kapitel: Ehrendoktorate
 
-a.
+###### Art. 36
 
-die ordentlichen und die ausserordentlichen Professoren und Professorinnen
-sowie die Assistenzprofessoren und -professorinnen eines Departements dies
-ohne Gegenstimme beantragen; und
+<sup>1</sup>
 
-b.
+Die ETH Zürich verleiht das Ehrendoktorat, wenn:
 
-die Departementsvorsteherkonferenz dem Antrag mit einfachem Mehr zustimmt.
+- a. die ordentlichen und die ausserordentlichen Professoren und Professorinnen sowie die Assistenzprofessoren und -professorinnen eines Departements dies ohne Gegenstimme beantragen; und
+- b.[^34] die Departementsvorsteherkonferenz dem Antrag mit der Mehrheit der Stimmberechtigten zustimmt.
 
-2 Die Abstimmungen sind geheim; Stimmenthaltung ist zulässig.
+<sup>2</sup> Die Abstimmungen sind geheim; Stimmenthaltung ist zulässig.
 
-10
+<sup>3</sup> Der Rektor oder die Rektorin regelt das Promotionsverfahren in einer Weisung näher.
 
-Doktoratsverordnung ETH Zürich
+<sup>4</sup> Er oder sie nimmt die Ehrenpromotionen bei einem akademischen Anlass vor.
 
-414.133.1
+# 5. Kapitel: Rechtspflege
 
-3 Der Rektor oder die Rektorin regelt das Promotionsverfahren in einer Weisung
+###### Art. 37
 
-näher.
-4 Er oder sie nimmt die Ehrenpromotionen bei einem akademischen Anlass vor.
+<sup>1</sup> Verfügungen, die aufgrund dieser Verordnung erlassen worden sind, können mit Beschwerde angefochten werden.
 
-5. Kapitel: Rechtspflege
-Art. 37
-1 Verfügungen, die aufgrund dieser Verordnung erlassen worden sind, können mit
+<sup>2</sup> Beschwerdeinstanz ist die ETH-Beschwerdekommission.
 
-Beschwerde angefochten werden.
-2 Beschwerdeinstanz ist die ETH-Beschwerdekommission.
+# 6. Kapitel: Schlussbestimmungen
 
-6. Kapitel: Schlussbestimmungen
-Art. 38
+###### Art. 38 Ausführungsbestimmungen
 
-Ausführungsbestimmungen
+Der Rektor oder die Rektorin erlässt die Ausführungsbestimmungen, insbesondere über:
 
-Der Rektor oder die Rektorin erlässt die Ausführungsbestimmungen, insbesondere
-über:
-a.
+- a. die Organisation der Zulassungsprüfung;
+- b. Doktorarbeiten, die ausserhalb des ETH-Bereiches durchgeführt werden;
+- c. das Promotionsverfahren und die Doktorprüfung;
+- d. die Einreichung der Doktorarbeit und die Ablieferung der Pflichtexemplare;
+- e. die Leitung von Doktorarbeiten nach Austritt oder Emeritierung;
+- f. die Voraussetzungen für die Bezeichnung der Leiter oder Leiterinnen und der Korreferenten oder Korreferentinnen;
+- g. die Abgabe von Kurzfassungen oder Kopien der Doktorarbeit an wissenschaftliche und öffentliche Einrichtungen.
 
-die Organisation der Zulassungsprüfung;
+###### Art. 39 Aufhebung bisherigen Rechts
 
-b.
+Die Doktoratsverordnung ETH Zürich vom 16. Dezember 2000[^35] wird aufgehoben.
 
-Doktorarbeiten, die ausserhalb des ETH-Bereiches durchgeführt werden;
+###### Art. 40[^36] Übergangsbestimmungen
 
-c.
+<sup>1</sup> Doktorierende, die vor dem 1. Januar 2003 immatrikuliert wurden, haben mit der Anmeldung zur Doktorprüfung zu erklären, ob sie einen Doktortitel nach Artikel 3 Absatz 1 oder einen solchen nach früherem Recht erhalten wollen.
 
-das Promotionsverfahren und die Doktorprüfung;
+<sup>2</sup> Doktorierende, die vor dem 1. April 2001 immatrikuliert wurden, müssen bis spätestens am 1. November 2014 die Doktorprüfung erstmals abgelegt haben.
 
-d.
+<sup>3</sup> Doktorierende, die vor dem 1. Oktober 1998 immatrikuliert wurden, müssen keine Kreditpunkte aus dem Doktoratsstudium nachweisen.
 
-die Einreichung der Doktorarbeit und die Ablieferung der Pflichtexemplare;
+###### Art. 40a[^37] Übergangsbestimmungen zur Änderung vom 20. August 2013
 
-e.
+Artikel 25*a* Absatz 3 gilt nicht für Doktorierende, die vor dem 1. November 2013 immatrikuliert wurden.
 
-die Leitung von Doktorarbeiten nach Austritt oder Emeritierung;
-
-f.
-
-die Voraussetzungen für die Bezeichnung der Leiter oder Leiterinnen und
-der Korreferenten oder Korreferentinnen;
-
-g.
-
-die Abgabe von Kurzfassungen oder Kopien der Doktorarbeit an wissenschaftliche und öffentliche Einrichtungen.
-
-Art. 39
-
-Aufhebung bisherigen Rechts
-
-Die Doktoratsverordnung ETH Zürich vom 16. Dezember 20004 wird aufgehoben.
-Art. 40
-
-Übergangsbestimmungen
-
-1 Für Doktorierende, die vor dem 1. September 2008 immatrikuliert wurden, gilt das
-
-bisherige Recht.
-2 Artikel 34 Absatz 5 ist auf Doktorarbeiten anwendbar, die nach dem 1. September
-
-2008 eingereicht werden, auch wenn das Doktorat vor dem 1. September 2008
-begonnen wurde.
-
-4
-
-[AS 2001 1665, 2003 209, 2004 2963, 2005 1099]
-
-11
-
-414.133.1
-Art. 41
-
-Hochschule
-
-Inkrafttreten
+###### Art. 41 Inkrafttreten
 
 Diese Verordnung tritt am 1. September 2008 in Kraft.
 
-12
+[^1]: SR 414.110.37
+[^2]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^3]: SR 172.220.113.40
+[^4]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^5]: Ausdruck gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^6]: Ausdruck gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^7]: SR 414.20
+[^8]: Ausdruck gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^9]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^10]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^11]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^12]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^13]: Ursprünglich Art. 12.
+[^14]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^15]: Ursprünglich Art. 13.
+[^16]: Eingefügt durch Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^17]: SR 414.138.1
+[^18]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^19]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^20]: Eingefügt durch Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^21]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^22]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^23]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^24]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^25]: Eingefügt durch Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^26]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^27]: Eingefügt durch Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^28]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^29]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^30]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^31]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^32]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^33]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^34]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^35]: [AS 2001 1665, 2003 209, 2004 2963, 2005 1099]
+[^36]: Fassung gemäss Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
+[^37]: Eingefügt durch Ziff. I der V der Schulleitung ETHZ vom 20. Aug. 2013, in Kraft seit 1. Nov. 2013 (AS 2013 3369).
