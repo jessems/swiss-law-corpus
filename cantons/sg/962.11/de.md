@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.11"
 title: "Strafprozessverordnung"
 lang: "de"
-version: "2013-10-01"
-source: "https://www.lexfind.ch/tolv/181195/de"
+version: "2013-11-01"
+source: "https://www.lexfind.ch/tolv/181213/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32128"
 format: "pdf"
 ---
@@ -14,25 +14,23 @@ Gesetzessammlung des Kantons St.Gallen
 962.11
 
 Strafprozessverordnung
-vom 23. November 2010 (Stand 1. Oktober 2013)
+vom 23. November 2010 (Stand 1. November 2013)
 
 Die Regierung des Kantons St.Gallen
 erlässt
-in Ausführung von Art. 6 Abs. 3, Art. 22, Art. 30, Art. 33 Abs. 3, Art. 49 Abs. 1
-und Art. 63 des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom 3. August 20101
+in Ausführung von Art. 6 Abs. 3, Art. 22, Art. 30, Art. 33 Abs. 3, Art. 49 Abs. 1 und
+Art. 63 des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung vom 3. August 20101
 als Verordnung:2
 
-I. Staatsanwaltschaft
+I. Staatsanwaltschaf
 Art. 1
 
 (1.)
 
 Organisation
 
-1
-
 Die Staatsanwaltschaft besteht aus fünf Untersuchungsämtern und der Jugendanwaltschaft.
-2
+1
 
 Es sind zuständig:
 a) das Untersuchungsamt mit besonderen Aufgaben mit Amtssitz in St.Gallen
@@ -43,6 +41,7 @@ St.Gallen;
 c) das Untersuchungsamt Altstätten für die Gemeinden Rheineck,
 St.Margrethen, Au, Berneck, Balgach, Diepoldsau, Widnau, Rebstein, Marbach, Altstätten, Eichberg, Oberriet, Rüthi, Sennwald, Gams, Grabs, Buchs,
 Sevelen und Wartau mit Amtssitz in Altstätten;
+2
 
 1
 2
@@ -55,46 +54,46 @@ nGS 46–46
 
 962.11
 d) das Untersuchungsamt Uznach für die Gemeinden Sargans, Vilters-Wangs,
-Bad Ragaz, Pfäfers, Mels, Flums, Walenstadt, Quarten, Amden, Weesen,
-Schänis, Benken, Kaltbrunn, Rieden, Gommiswald, Ernetschwil, Uznach,
-Schmerikon, Rapperswil-Jona, Eschenbach, Goldingen, St.Gallenkappel,
-Wildhaus-Alt St.Johann, Stein, Nesslau-Krummenau, Ebnat-Kappel, Wattwil,
-Lichtensteig, Oberhelfenschwil, Hemberg und Krinau mit Amtssitz in Uznach
-und einer Zweigstelle in Flums;
+Bad Ragaz, Pfäfers, Mels, Flums, Walenstadt, Quarten, Amden, Weesen, Schänis, Benken, Kaltbrunn, Rieden, Gommiswald, Ernetschwil, Uznach, Schmerikon, Rapperswil-Jona, Eschenbach, Goldingen, St.Gallenkappel, Wildhaus-Alt
+St.Johann, Stein, Nesslau-Krummenau, Ebnat-Kappel, Wattwil, Lichtensteig,
+Oberhelfenschwil, Hemberg und Krinau mit Amtssitz in Uznach und einer
+Zweigstelle in Flums;
 e) das Untersuchungsamt Gossau für die Gemeinden Bütschwil, Lütisburg,
 Mosnang, Kirchberg, Wil, Bronschhofen, Zuzwil, Oberbüren, Niederbüren,
 Niederhelfenschwil, Neckertal, Ganterschwil, Jonschwil, Oberuzwil, Uzwil,
 Flawil, Degersheim, Gossau, Andwil, Waldkirch und Gaiserwald mit Amtssitz
 in Gossau.
-3
-
 Die Jugendanwaltschaft besteht aus den regionalen Ämtern in St.Gallen, Altstätten, Uznach und Wil. Die Zuständigkeit richtet sich nach Abs. 2 Bst. b bis e dieser
 Bestimmung.
+3
+
 Art. 2
 
 Erster Staatsanwalt
 
-1
-
-Die Erste Staatsanwältin oder der Erste Staatsanwalt kann die Untersuchung sowie die Anklageerhebung und -vertretung aus wichtigen Gründen abweichend
-von der örtlichen Zuständigkeit schriftlich und mit kurzer Begründung einem anderen Untersuchungsamt zuteilen, insbesondere wenn:
+Die Erste Staatsanwältin oder der Erste Staatsanwalt kann die Untersuchung sowie die Anklageerhebung und -vertretung aus wichtigen Gründen abweichend von
+der örtlichen Zuständigkeit schriftlich und mit kurzer Begründung einem anderen
+Untersuchungsamt zuteilen, insbesondere wenn:
 a) die Untersuchung in einem Amt angehoben wurde und sich eine neue Zuständigkeit erst im Verlauf des Verfahrens ergibt;
-b) die fallführende Mitarbeiterin oder der fallführende Mitarbeiter zu einem anderen Untersuchungsamt wechselt;
+b) die fallführende Mitarbeiterin oder der fallführende Mitarbeiter zu einem
+anderen Untersuchungsamt wechselt;
 c) es notwendig ist, um den Anschein einer Befangenheit zu entkräften;
 d) im regionenübergreifenden Gesamtinteresse ein Lastenausgleich erforderlich
 ist.
+1
+
 Art. 3
 
 Stabsdienste
 
-1
-
 Die Stabsdienste unterstehen der Ersten Staatsanwältin oder dem Ersten Staatsanwalt.
-2
+1
 
 Sie betreiben die Koordinationsstelle für das automatisierte Strafregister nach
 Art. 367 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 19373
-und die zentrale Stelle für die Meldung des Eintretens der gesetzlichen Vorausset zungen für die Löschung von DNA-Profilen. 4
+und die zentrale Stelle für die Meldung des Eintretens der gesetzlichen Voraussetzungen für die Löschung von DNA-Profilen.4
+2
+
 3
 4
 
@@ -115,41 +114,39 @@ Art. 4
 Beratungsstelle
 a) Bezeichnung
 
+Beratungsstelle nach dem eidgenössischen Opferhilfegesetz 5 ist die Beratungsstelle Opferhilfe der Stiftung für Opfer strafbarer Handlungen mit Sitz in St.Gallen.
 1
 
-Beratungsstelle nach dem eidgenössischen Opferhilfegesetz 5 ist die Beratungsstelle Opferhilfe der Stiftung für Opfer strafbarer Handlungen mit Sitz in
-St.Gallen.
 Art. 5
 
 b) Kantonsbeitrag
-
-1
 
 Der Kanton leistet der Stiftung für Opfer strafbarer Handlungen im Rahmen der
 vom Kantonsrat gewährten Kredite Beiträge für die Beratungsstelle, soweit diese:
 a) Aufgaben nach dem eidgenössischen Opferhilfegesetz 6 erfüllt;
 b) wirtschaftlich geführt wird.
-2
+1
 
 Ist die Beratungsstelle gleichzeitig für weitere Kantone tätig, so wird der Beitrag
 nach der jeweiligen Bevölkerungszahl geleistet.
+2
+
 Art. 6
 
 c) Zuständigkeit
 
-1
-
 Die Regierung setzt aufgrund von Voranschlag und Jahresrechnung der Stiftung
 für Opfer strafbarer Handlungen den Kantonsbeitrag fest.
-2
+1
 
 Das Departement des Innern vertritt den Kanton im Stiftungsrat der Stiftung für
 Opfer strafbarer Handlungen.
-3
+2
 
 Das Sicherheits- und Justizdepartement erfüllt die Aufgaben nach Art. 31 des
 Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung
 vom 3. August 2010.7
+3
 
 III. Amtliche und notwendige Verteidigung
 Art. 7
@@ -158,11 +155,8 @@ Art. 7
 
 Anwaltsliste
 
+Die Staatsanwaltschaft führt in Zusammenarbeit mit dem St.Gallischen Anwaltsverband eine Liste der im Kanton St.Gallen tätigen Rechtsanwältinnen und Rechtsanwälte, die bereit sind, notwendige und amtliche Verteidigungen auch als Anwältinnen und Anwälte der ersten Stunde zu führen.
 1
-
-Die Staatsanwaltschaft führt in Zusammenarbeit mit dem St.Gallischen Anwaltsverband eine Liste der im Kanton St.Gallen tätigen Rechtsanwältinnen und
-Rechtsanwälte, die bereit sind, notwendige und amtliche Verteidigungen auch als
-Anwältinnen und Anwälte der ersten Stunde zu führen.
 
 5
 6
@@ -175,26 +169,24 @@ sGS 962.1.
 3
 
 962.11
+Bestimmt die beschuldigte Person selber keine Verteidigung, überträgt die Verfahrensleitung die notwendige oder amtliche Verteidigung in der Regel der Rechtsanwältin oder dem Rechtsanwalt, die oder der Pikettdienst leistet.
 2
-
-Bestimmt die beschuldigte Person selber keine Verteidigung, überträgt die Verfahrensleitung die notwendige oder amtliche Verteidigung in der Regel der
-Rechtsanwältin oder dem Rechtsanwalt, die oder der Pikettdienst leistet.
 
 IV. Einbezug von Amtsstellen
 Art. 8*
-1
 
 (4.)
 
 Mitteilungspflicht
 
-Nach Art. 33 Abs. 1 und 2 des Einführungsgesetzes zur Schweizerischen Strafund Jugendstrafprozessordnung vom 3. August 2010 8 macht die Staatsanwaltschaft insbesondere Mitteilung:
+Nach Art. 33 Abs. 1 und 2 des Einführungsgesetzes zur Schweizerischen Strafund Jugendstrafprozessordnung vom 3. August 20108 macht die Staatsanwaltschaft
+insbesondere Mitteilung:
 a) dem Volkswirtschaftsdepartement bei Widerhandlungen gegen Bestimmungen über:
 1. den Tierschutz im Bereich der Landwirtschaft;
 2. die Jagd und Fischerei;
 3. den Natur- und Heimatschutz;
-4. die Bekanntgabe von Preisen und das Bundesgesetz über das Gewerbe
-der Reisenden;
+4. die Bekanntgabe von Preisen und das Bundesgesetz über das Gewerbe der
+Reisenden;
 5. die Arbeit in Industrie, Gewerbe und Handel;
 6. die Arbeitsvermittlung und den Personalverleih;
 7. die Beschäftigung von ausländischen Arbeitnehmenden;
@@ -214,7 +206,8 @@ oder gefährdet wird;
 Schulbetrieb erheblich beeinträchtigt oder gefährdet wird.
 d) dem Finanzdepartement bei Widerhandlungen gegen Bestimmungen:
 1. über Lotterien und gewerbsmässige Wetten;
-2. des Steuerrechts.
+1
+
 8
 
 4
@@ -222,8 +215,7 @@ d) dem Finanzdepartement bei Widerhandlungen gegen Bestimmungen:
 sGS 962.1.
 
 962.11
-e)
-
+2. des Steuerrechts.
 dem Baudepartement bei Widerhandlungen gegen die Bestimmungen über:
 1. den Umweltschutz;
 2. den Gewässerschutz, den Wasserbau und die Gewässernutzung;
@@ -252,17 +244,17 @@ i) der zuständigen Kindes- und Erwachsenenschutzbehörde:
 1. wenn Kindes- und Erwachsenenschutzmassnahmen notwendig erscheinen;
 2. wenn eine Person, die als Beiständin oder Beistand ernannt wurde, angeschuldigt ist wegen eines strafbaren Verhaltens, das die verbeiständete
 Person beeinträchtigen könnte.
-2
+e)
 
 Wird eine solche Widerhandlung durch Bussenerhebung auf der Stelle geahndet
 und erscheinen nichtstrafrechtliche Massnahmen als notwendig, macht die Polizei
 dem zuständigen Departement, Gemeinde- oder Schulratspräsidium Mitteilung.
-3
+2
 
 Mitteilungen an eine unzuständige Stelle werden von dieser unverzüglich an die
-zuständige Stelle übermittelt. Sind mehrere Stellen beteiligt, orientieren sie sich
-gegenseitig, soweit sie die Mitteilung für die Erfüllung ihrer gesetzlichen Aufgaben
+zuständige Stelle übermittelt. Sind mehrere Stellen beteiligt, orientieren sie sich gegenseitig, soweit sie die Mitteilung für die Erfüllung ihrer gesetzlichen Aufgaben
 benötigen.
+3
 
 5
 
@@ -275,10 +267,8 @@ Art. 9
 
 Voraussetzungen
 
-1
-
 Übertretungen nach dem Anhang zu diesem Erlass können durch Bussenerhebung auf der Stelle geahndet werden.
-2
+1
 
 Die Bussenerhebung auf der Stelle ist ausgeschlossen:
 a) wenn die fehlbare Person mit diesem vereinfachten Verfahren oder der sofortigen Einziehung verbotener Gegenstände oder von Deliktserlös nicht einverstanden ist;
@@ -288,29 +278,32 @@ die nicht im Anhang zu diesem Erlass aufgeführt ist;
 d) bei Widerhandlungen von Jugendlichen, die das 15. Altersjahr nicht vollendet
 oder eine Widerhandlung gegen das Bundesgesetz über die Betäubungsmittel
 vom 3. Oktober 19519 begangen haben.
+2
+
 Art. 10
 
 Zuständigkeit
 
+Zur Bussenerhebung auf der Stelle sind ermächtigt:10
+a) nach den eidgenössischen Vorschriften über die Ordnungsbussen im Strassenverkehr:11
+1. in der Stadt St.Gallen die kantonalen und städtischen Polizeiorgane, wenn
+sie die Dienstuniform tragen. Für die Bussenerhebung im ruhenden Verkehr ist das Tragen der Dienstuniform nicht erforderlich;
+2. im übrigen Kantonsgebiet die kantonalen und kommunalen Polizeiorgane
+sowie die Angehörigen des Grenzwachtkorps im Rahmen ihres Aufgabenbereichs. Das Tragen der Dienstuniform ist nicht erforderlich;
+b) nach dem Anhang zu diesem Erlass die Organe des Staates sowie die Angehörigen des Grenzwachtkorps im Rahmen ihres Aufgabenbereichs.
 1
 
-Zur Bussenerhebung auf der Stelle sind ermächtigt: 10
-a) nach den eidgenössischen Vorschriften über die Ordnungsbussen im Strassenverkehr:11
-1. in der Stadt St.Gallen die kantonalen und städtischen Polizeiorgane,
-wenn sie die Dienstuniform tragen. Für die Bussenerhebung im ruhenden Verkehr ist das Tragen der Dienstuniform nicht erforderlich;
-2. im übrigen Kantonsgebiet die kantonalen und kommunalen Polizeiorgane sowie die Angehörigen des Grenzwachtkorps im Rahmen ihres Aufgabenbereichs. Das Tragen der Dienstuniform ist nicht erforderlich;
-b) nach dem Anhang zu diesem Erlass die Organe des Staates sowie die Angehörigen des Grenzwachtkorps im Rahmen ihres Aufgabenbereichs.
 Art. 11
 
 Verfahren
 
-1
-
 Bezahlt die fehlbare Person die Busse sofort, erhält sie eine Quittung, die ihren
 Namen nicht nennt.
+1
+
+Bezahlt sie die Busse nicht sofort, erhält sie ein Bedenkfristformular. Zahlt sie in nert Frist, wird dieses vernichtet. Andernfalls erfolgt die Anzeige an die Staatsanwaltschaft.
 2
 
-Bezahlt sie die Busse nicht sofort, erhält sie ein Bedenkfristformular. Zahlt sie innert Frist, wird dieses vernichtet. Andernfalls erfolgt die Anzeige an die Staatsanwaltschaft.
 9
 10
 11
@@ -322,11 +315,9 @@ Eidg Ordnungsbussengesetz vom 24. Juni 1970, SR 741.03.
 Eidg Ordnungsbussengesetz vom 24. Juni 1970, SR 741.03.
 
 962.11
+Hat die fehlbare Person keinen Wohnsitz in der Schweiz und bezahlt sie die Busse
+nicht sofort, hinterlegt sie den Betrag oder leistet eine andere angemessene Sicherheit.
 3
-
-Hat die fehlbare Person keinen Wohnsitz in der Schweiz und bezahlt sie die
-Busse nicht sofort, hinterlegt sie den Betrag oder leistet eine andere angemessene
-Sicherheit.
 
 VI. Vollzug
 
@@ -340,41 +331,42 @@ Art. 12
 
 Amt für Justizvollzug
 
-1
-
 Das Amt für Justizvollzug im Sicherheits- und Justizdepartement erfüllt die ihm
 übertragenen Aufgaben im Bereich des Straf- und Massnahmenvollzugs. 12
+1
+
 Art. 13
 
 Justizvollzugskommission
 
+Die Justizvollzugskommission berät und unterstützt das Amt für Justizvollzug in
+allgemeinen Fragen des Vollzugswesens. Das Amt informiert die Kommission über
+wesentliche Entwicklungen und Planungen.
 1
 
-Die Justizvollzugskommission berät und unterstützt das Amt für Justizvollzug in
-allgemeinen Fragen des Vollzugswesens. Das Amt informiert die Kommission
-über wesentliche Entwicklungen und Planungen.
+Die Justizvollzugskommission besteht aus wenigstens sieben Mitgliedern. Die
+Mitglieder werden von der Regierung gewählt. Die Vorsteherin oder der Vorsteher
+des Sicherheits- und Justizdepartementes präsidiert die Kommission von Amtes
+wegen.
 2
 
-Die Justizvollzugskommission besteht aus wenigstens sieben Mitgliedern. Die
-Mitglieder werden von der Regierung gewählt. Die Vorsteherin oder der Vorsteher des Sicherheits- und Justizdepartementes präsidiert die Kommission von Amtes wegen.
 Art. 14
 
 Urteilszustellung
 
-1
-
-Die Gerichtskanzlei oder die Staatsanwaltschaft stellt das rechtskräftige Strafurteil oder den rechtskräftigen Strafbefehl zu:
+Die Gerichtskanzlei oder die Staatsanwaltschaft stellt das rechtskräftige Strafurteil
+oder den rechtskräftigen Strafbefehl zu:
 a) bei unbedingter gemeinnütziger Arbeit, unbedingten Freiheitsstrafen,
 freiheitsentziehenden Massnahmen und ambulanten Behandlungen dem
 Straf- und Massnahmenvollzug beim Amt für Justizvollzug;
 b) bei Anordnung von Bewährungshilfe, ambulanten Behandlungen, bei denen
-der Vollzug der Freiheitsstrafe aufgeschoben wird, und bei Weisungen der
-Bewährungshilfe.
-2
+der Vollzug der Freiheitsstrafe aufgeschoben wird, und bei Weisungen der Bewährungshilfe.
+1
 
 Sie legt eine Kopie des Strafregisterauszugs, eines allfälligen psychiatrischen Gutachtens und bei Abwesenheitsurteilen einen Empfangsschein bei. Ein Fahrverbot
 meldet sie nach Eintritt der Rechtskraft umgehend dem Strassenverkehrs- und
 Schifffahrtsamt.13
+2
 
 12
 13
@@ -391,14 +383,14 @@ Art. 15
 
 Meldung an andere Kantone
 
-1
-
 Das Amt für Justizvollzug macht der für den Vollzug zuständigen ausserkantonalen Behörde Mitteilung, wenn eine durch die Strafbehörde des anderen Kantons
 ausgesprochene Strafe vollziehbar erklärt wird.
-2
+1
 
 Es tritt die Vollzugskompetenzen ab und stellt das Gesuch um rechtshilfeweisen
 Vollzug einer Strafe.14
+2
+
 2. Freiheitsstrafen und freiheitsentziehende Massnahmen
 Art. 16
 
@@ -406,22 +398,23 @@ Art. 16
 
 Grundsatz
 
-1
-
-Das Sicherheits- und Justizdepartement vollzieht die unbedingten Freiheitsstrafen und die freiheitsentziehenden Massnahmen und erlässt die dafür notwendigen
+Das Sicherheits- und Justizdepartement vollzieht die unbedingten Freiheitsstrafen
+und die freiheitsentziehenden Massnahmen und erlässt die dafür notwendigen
 Verfügungen.
-2
+1
 
 Der Vollzug wird unter dem Vorbehalt überwiegender Sicherheitsinteressen auf
 die schrittweise Rückkehr in die Freiheit ausgerichtet. Das soziale Verhalten der
 verurteilten Person wird gefördert mit dem Ziel, eigenverantwortliches Verhalten
-unter Achtung der Rechte von Drittpersonen und der Regeln des gesellschaftlichen Zusammenlebens zu erreichen und damit Rückfälle zu vermeiden.
-3
+unter Achtung der Rechte von Drittpersonen und der Regeln des gesellschaftlichen
+Zusammenlebens zu erreichen und damit Rückfälle zu vermeiden.
+2
 
 Der Vollzug erfolgt:
 a) in einer offenen Vollzugseinrichtung zur möglichst realitätsnahen Vorbereitung auf ein Leben in Freiheit, wenn die dortigen Aufsichts- und Kontrollmöglichkeiten zur Vermeidung einer Flucht und zur Verhinderung neuer
 Straftaten als ausreichend erscheinen;
 b) in einer geschlossenen Vollzugseinrichtung oder -abteilung 15, solange Fluchtgefahr besteht oder die öffentliche Sicherheit gefährdet ist.
+3
 
 14
 15
@@ -438,37 +431,37 @@ Art. 17
 
 Vollzugsbefehl
 
+Das Sicherheits- und Justizdepartement bestimmt Antrittsort und -zeitpunkt, reserviert den Platz in der geeigneten Vollzugseinrichtung und fordert die verurteilte
+Person, die sich in Freiheit befindet, zum Antritt der Strafe oder Massnahme auf.
+Vorbehalten bleiben die Aufforderung zum Antritt einer Ersatzfreiheitsstrafe durch
+die Staatsanwaltschaft sowie der sofortige Vollzug der Sanktion bei Fluchtgefahr,
+erheblicher Gefährdung der Öffentlichkeit oder wenn die Erfüllung des Massnahmenzwecks anders nicht gewährleistet werden kann.16
 1
-
-Das Sicherheits- und Justizdepartement bestimmt Antrittsort und -zeitpunkt, reserviert den Platz in der geeigneten Vollzugseinrichtung und fordert die verurteilte Person, die sich in Freiheit befindet, zum Antritt der Strafe oder Massnahme
-auf. Vorbehalten bleiben die Aufforderung zum Antritt einer Ersatzfreiheitsstrafe
-durch die Staatsanwaltschaft sowie der sofortige Vollzug der Sanktion bei Fluchtgefahr, erheblicher Gefährdung der Öffentlichkeit oder wenn die Erfüllung des
-Massnahmenzwecks anders nicht gewährleistet werden kann. 16
-2
 
 Leistet die verurteilte Person der Aufforderung keine Folge, beauftragt es die Polizei mit der Festnahme und Zuführung. Die Polizei darf Häuser, Wohnungen und
 nicht allgemein zugängliche Räume durchsuchen, wenn zu vermuten ist, dass die
 gesuchte Person in diesen Räumen anwesend ist.17
+2
+
 Art. 18
 
 Vollzugsauftrag
-
-1
 
 Das Sicherheits- und Justizdepartement erstellt für jede zu vollziehende Strafe
 oder Massnahme einen Vollzugsauftrag, der die Vollzugsdaten sowie besondere
 Anordnungen und Hinweise enthält. Dieser wird der Vollzugseinrichtung mit den
 nötigen Vollzugsakten spätestens bei Antritt der Strafe oder Massnahme zugestellt.
+1
+
 Art. 19
 
 Gestaltung des Vollzugs
 
-1
-
 Die Vollzugsplanung, die Bewilligung von Ausgang, Urlaub, des Arbeitsexternats
 und des Wohn- und Arbeitsexternats, die Höhe des Arbeitsentgelts und dessen
-Verwendung sowie der Umgang mit gefährlichen Tätern richten sich nach den
-entsprechenden Richtlinien der Ostschweizerischen Strafvollzugskommission.
+Verwendung sowie der Umgang mit gefährlichen Tätern richten sich nach den entsprechenden Richtlinien der Ostschweizerischen Strafvollzugskommission.
+1
+
 3. Vollzugsformen
 Art. 20
 
@@ -477,11 +470,13 @@ Art. 20
 Grundsatz
 a) Tageweiser Vollzug
 
+Freiheitsstrafen bis zu vier Wochen können tageweise vollzogen werden, wenn
+die verurteilte Person beim ununterbrochenen Vollzug einen unverhältnismässigen
+Schaden erleiden würde, insbesondere den Verlust ihrer Arbeits- oder Lehrstelle
+befürchten müsste, und dem Vollzug in dieser Form keine betrieblichen Gründe
+entgegenstehen.
 1
 
-Freiheitsstrafen bis zu vier Wochen können tageweise vollzogen werden, wenn
-die verurteilte Person beim ununterbrochenen Vollzug einen unverhältnismässigen Schaden erleiden würde, insbesondere den Verlust ihrer Arbeits- oder Lehrstelle befürchten müsste, und dem Vollzug in dieser Form keine betrieblichen
-Gründe entgegenstehen.
 16
 17
 
@@ -493,27 +488,27 @@ Vgl. Art. 244 Abs. 2 Bst. a der Schweizerischen Strafprozessordnung vom 5. Oktob
 9
 
 962.11
+Die einzelnen Vollzugsabschnitte dauern wenigstens 48 Stunden. Der Vollzug der
+ganzen Strafe erfolgt innert längstens vier Monaten.
 2
 
-Die einzelnen Vollzugsabschnitte dauern wenigstens 48 Stunden. Der Vollzug
-der ganzen Strafe erfolgt innert längstens vier Monaten.
 Art. 21
 
 b) Halbgefangenschaft
 
-1
-
 Freiheitsstrafen bis zu zwölf Monaten werden in Form der Halbgefangenschaft
 vollzogen, wenn:
 a) keine Fluchtgefahr besteht;
-b) nicht zu erwarten ist, dass die verurteilte Person während des Vollzugs weitere Straftaten begeht;
+b) nicht zu erwarten ist, dass die verurteilte Person während des Vollzugs weitere
+Straftaten begeht;
 c) die verurteilte Person ein Anwesenheitsrecht in der Schweiz hat;
 d) die verurteilte Person während der Strafverbüssung ihrer bisherigen Arbeit
-oder einer anerkannten Ausbildung mit einem Beschäftigungsgrad von wenigstens 50 Prozent nachgehen kann. Haus- und Erziehungsarbeit sowie Arbeitsloseneinsatzprogramme sind gleichgestellt;
+oder einer anerkannten Ausbildung mit einem Beschäftigungsgrad von wenigstens 50 Prozent nachgehen kann. Haus- und Erziehungsarbeit sowie
+Arbeitsloseneinsatzprogramme sind gleichgestellt;
 e) die verurteilte Person Gewähr bietet, dass sie die Rahmenbedingungen der
 Halbgefangenschaft und die Hausordnung der Vollzugseinrichtung einhält;
 f) dem Vollzug in dieser Form keine betrieblichen Gründe entgegenstehen.
-2
+1
 
 Für die Zulassung ist die Dauer der vom Richter ausgesprochenen Gesamtstrafe
 massgebend. Untersuchungs- und Sicherheitshaft sowie die im vorzeitigen Strafvollzug oder wegen Anrechnung von Massnahmenvollzug erstandene Strafzeit
@@ -521,24 +516,28 @@ werden nicht abgezogen; vorbehalten bleiben Reststrafen im Sinn von
 Art. 79 Abs. 1 des Schweizerischen Strafgesetzbuches vom 21. Dezember 193718
 von weniger als sechs Monaten. Verschiedene Freiheitsstrafen werden gemeinsam
 vollzogen und deren Dauer zusammengerechnet.
-3
+2
 
 Die verurteilte Person setzt die bisherige Arbeit oder die begonnene Ausbildung
 während des Vollzugs fort und verbringt die Ruhe- und Freizeit in der Vollzugseinrichtung.
+3
+
 Art. 22
 
 Bewilligung
 
-1
-
 Das Sicherheits- und Justizdepartement entscheidet über die Bewilligung einer
-besonderen Vollzugsform. Die Bewilligung kann unter Bedingungen und Auflagen erteilt werden.
-2
+besonderen Vollzugsform. Die Bewilligung kann unter Bedingungen und Auflagen
+erteilt werden.
+1
 
 Die verurteilte Person reicht dem Amt für Justizvollzug ein begründetes Gesuch
 ein. Ersucht sie um Bewilligung der Halbgefangenschaft, legt sie eine Bestätigung
-der Arbeitgeberin oder des Arbeitgebers, einen Ausweis für eine selbständige Erwerbstätigkeit oder eine Ausbildungsbescheinigung jeweils mit Angabe von Arbeitsort oder Ausbildungsstätte und Arbeits- oder Unterrichtszeiten bei. Das Amt
-für Justizvollzug kann weitere Unterlagen einfordern.
+der Arbeitgeberin oder des Arbeitgebers, einen Ausweis für eine selbständige Erwerbstätigkeit oder eine Ausbildungsbescheinigung jeweils mit Angabe von
+Arbeitsort oder Ausbildungsstätte und Arbeits- oder Unterrichtszeiten bei. Das
+Amt für Justizvollzug kann weitere Unterlagen einfordern.
+2
+
 18
 
 10
@@ -546,28 +545,25 @@ für Justizvollzug kann weitere Unterlagen einfordern.
 SR 311.0; abgekürzt StGB.
 
 962.11
+Bei der Bestimmung des Vollzugsorts berücksichtigt das Sicherheits- und Justizdepartement den Wohn- und Arbeitsort der verurteilten Person.
 3
 
-Bei der Bestimmung des Vollzugsorts berücksichtigt das Sicherheits- und Justizdepartement den Wohn- und Arbeitsort der verurteilten Person.
 Art. 23
 
 Vollzugskosten
 
+Die verurteilte Person behält den Verdienst aus ihrem Arbeitserwerb. Sie entrichtet einen Beitrag an die Vollzugskosten und stellt diesen mit regelmässigen Barvorschüssen sicher.
 1
-
-Die verurteilte Person behält den Verdienst aus ihrem Arbeitserwerb. Sie entrichtet einen Beitrag an die Vollzugskosten und stellt diesen mit regelmässigen
-Barvorschüssen sicher.
-2
 
 Das Sicherheits- und Justizdepartement legt den Kostenbeitrag der verurteilten
 Person fest. Es kann den Kostenbeitrag ganz oder teilweise erlassen, wenn die verurteilte Person darum ersucht und ihre Notlage nachweist, insbesondere wenn die
 Erfüllung gesetzlicher Unterhalts- oder Unterstützungspflichten beeinträchtigt
 würde.
+2
+
 Art. 24
 
 Widerruf
-
-1
 
 Das Sicherheits- und Justizdepartement widerruft die Bewilligung des tageweisen
 Vollzugs oder der Halbgefangenschaft, wenn:
@@ -576,16 +572,17 @@ b) die verurteilte Person die besondere Vollzugsform missbraucht, insbesondere
 die Zeit ausserhalb der Vollzugseinrichtung zu unerlaubten Zwecken verwendet, nicht oder trotz Ermahnung verspätet einrückt, in alkoholisiertem Zustand oder unter Drogeneinfluss einrückt oder in der Vollzugseinrichtung Alkohol oder Drogen besitzt, konsumiert oder weitergibt;
 c) die verurteilte Person die Leistung des Barvorschusses oder die Zahlung des
 Kostenbeitrags verweigert.
-2
+1
 
 Von einem Widerruf der Bewilligung kann Umgang genommen werden:
 1. bei leichtem Verschulden;
 2. wenn die verurteilte Person nach unverschuldetem Verlust der Beschäftigung
 während des Strafvollzugs innerhalb von vierzehn Tagen eine andere geeignete Arbeit findet und die Betreuung und Überwachung während der Beschäftigungslosigkeit gewährleistet sind.
-3
+2
 
 Wird gegen die verurteilte Person eine Strafuntersuchung eingeleitet, kann der
 Vollzug der Halbgefangenschaft unterbrochen und bei einer Verurteilung abgebrochen werden.
+3
 
 11
 
@@ -597,44 +594,46 @@ Art. 25
 
 Grundsatz
 
-1
-
 Als gemeinnützig gilt eine Arbeit, die unentgeltlich zugunsten sozialer Einrichtungen, Werken in öffentlichem Interesse oder hilfsbedürftiger Personen geleistet
 wird. Die mit der gemeinnützigen Arbeit verbundene Belastung muss jener anderer Strafen insgesamt vergleichbar sein.
-2
+1
 
 Das Amt für Justizvollzug führt eine Liste von Institutionen, die zur Durchführung der gemeinnützigen Arbeit bereit und geeignet sind.
+2
+
 Art. 26
 
 Durchführung
 
-1
-
-Das Sicherheits- und Justizdepartement legt die Rahmenbedingungen der gemeinnützigen Arbeit fest. Es gibt der verurteilten Person Gelegenheit, eine Vereinbarung mit einer Institution abzuschliessen und einzureichen. Diese enthält:
+Das Sicherheits- und Justizdepartement legt die Rahmenbedingungen der
+gemeinnützigen Arbeit fest. Es gibt der verurteilten Person Gelegenheit, eine Vereinbarung mit einer Institution abzuschliessen und einzureichen. Diese enthält:
 a) Name der verurteilten Person;
 b) Name der arbeitgebenden Institution;
 c) Art und Dauer der gemeinnützigen Arbeit;
 d) Einsatzplan mit gewünschtem Vollzugsbeginn und Arbeitszeiten;
 e) Erklärung der verantwortlichen Leitung der Institution, die gemeinnützige
 Arbeit zu überwachen sowie die Verletzung der Arbeitspflicht und den Abschluss des Arbeitseinsatzes der Vollzugsbehörde zu melden.
+1
+
+Reicht die verurteilte Person keine Vereinbarung ein oder ist die gewünschte
+Arbeit nicht gemeinnützig, weist ihr das Sicherheits- und Justizdepartement eine
+geeignete Tätigkeit zu.
 2
 
-Reicht die verurteilte Person keine Vereinbarung ein oder ist die gewünschte Arbeit nicht gemeinnützig, weist ihr das Sicherheits- und Justizdepartement eine geeignete Tätigkeit zu.
+Es kann im Einzelfall ausnahmsweise den Einsatz zugunsten einer hilfsbedürftigen Person bewilligen, sofern die Kontrolle der Tätigkeit gewährleistet ist.
 3
 
-Es kann im Einzelfall ausnahmsweise den Einsatz zugunsten einer hilfsbedürftigen Person bewilligen, sofern die Kontrolle der Tätigkeit gewährleistet ist.
 Art. 27
 
 Arbeitsleistung
 
-1
-
 Die verurteilte Person leistet pro Woche in der Regel wenigstens acht Stunden
 gemeinnützige Arbeit.
-2
+1
 
 Sie trägt die persönlichen Aufwendungen zur Erbringung der gemeinnützigen
 Arbeit selber, namentlich die Auslagen für Arbeitsweg und Verpflegung.
+2
 
 12
 
@@ -643,37 +642,36 @@ Art. 28
 
 Versicherung
 
-1
-
 Der Kanton kommt für die Folgen von Unfällen auf, die die verurteilte Person
 während der Leistung der gemeinnützigen Arbeit erleidet, soweit keine andere
-Versicherungsdeckung besteht und der Unfall nicht vorsätzlich herbeigeführt
-worden ist. Bei grober Fahrlässigkeit können die Leistungen herabgesetzt werden.19
+Versicherungsdeckung besteht und der Unfall nicht vorsätzlich herbeigeführt worden ist. Bei grober Fahrlässigkeit können die Leistungen herabgesetzt werden. 19
+1
+
+Der Kanton haftet Dritten für Schäden, die die verurteilte Person bei Leistung der
+gemeinnützigen Arbeit verursacht, soweit keine andere Versicherungsdeckung besteht und die Institution kein Verschulden bei der Organisation der Arbeit trifft.
 2
 
-Der Kanton haftet Dritten für Schäden, die die verurteilte Person bei Leistung
-der gemeinnützigen Arbeit verursacht, soweit keine andere Versicherungsdeckung
-besteht und die Institution kein Verschulden bei der Organisation der Arbeit trifft.
+Hat der Kanton Schadenersatz geleistet, kann er auf die verurteilte Person Rückgriff nehmen, soweit diese den Schaden schuldhaft verursacht hat.
 3
 
-Hat der Kanton Schadenersatz geleistet, kann er auf die verurteilte Person Rückgriff nehmen, soweit diese den Schaden schuldhaft verursacht hat.
 Art. 29
 
 Abbruch
 
-1
-
-Das Sicherheits- und Justizdepartement bricht die gemeinnützige Arbeit ab,
-wenn die verurteilte Person:
+Das Sicherheits- und Justizdepartement bricht die gemeinnützige Arbeit ab, wenn
+die verurteilte Person:
 a) auf deren Weiterführung verzichtet;
 b) den Einsatzplan mit der Institution trotz Mahnung nicht einhält;
-c) die gemeinnützige Arbeit trotz Mahnung nicht entsprechend den Abmachungen oder Auflagen leistet, namentlich wenn die verurteilte Person zu Einsätzen unter Alkohol- oder Drogeneinfluss erscheint, anvertraute Gegenstände
-nicht sorgfältig behandelt, Sachen mutwillig beschädigt, Anordnungen missachtet oder sich gegenüber Personal der arbeitgebenden Institution oder
-Drittpersonen ungebührlich verhält, sodass eine weitere Zusammenarbeit
-nicht mehr zumutbar ist.
-2
+c) die gemeinnützige Arbeit trotz Mahnung nicht entsprechend den Abmachungen oder Auflagen leistet, namentlich wenn die verurteilte Person zu Einsätzen
+unter Alkohol- oder Drogeneinfluss erscheint, anvertraute Gegenstände nicht
+sorgfältig behandelt, Sachen mutwillig beschädigt, Anordnungen missachtet
+oder sich gegenüber Personal der arbeitgebenden Institution oder Drittpersonen ungebührlich verhält, sodass eine weitere Zusammenarbeit nicht mehr
+zumutbar ist.
+1
 
-Das Sicherheits- und Justizdepartement beantragt dem Gericht oder der Staatsanwaltschaft die Umwandlung in Geld- oder Freiheitsstrafe oder die Vollstreckung der Busse.
+Das Sicherheits- und Justizdepartement beantragt dem Gericht oder der Staatsanwaltschaft die Umwandlung in Geld- oder Freiheitsstrafe oder die Vollstreckung
+der Busse.
+2
 
 VII. Jugenstrafrechtspflege
 Art. 30
@@ -683,11 +681,11 @@ Art. 30
 Mediation
 a) Grundsatz
 
-1
-
 Die Jugendanwaltschaft holt das Einverständnis der Parteien und ihrer gesetzlichen Vertreter zur Einleitung des Mediationsverfahrens ein, wenn:
 a) begründete Aussicht auf eine erfolgreiche Konfliktlösung besteht;
 b) der Stand der Untersuchung es erlaubt.
+1
+
 19
 
 Art. 62 Abs. 2 des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstrafprozessordnung, sGS 962.1.
@@ -695,73 +693,71 @@ Art. 62 Abs. 2 des Einführungsgesetzes zur Schweizerischen Straf- und Jugendstr
 13
 
 962.11
-2
-
 Liegt das Einverständnis der Parteien und ihrer gesetzlichen Vertreter vor, beauftragt die Jugendanwaltschaft eine geeignete Organisation oder Person mit der
 Durchführung des Mediationsverfahrens. Die Jugendanwaltschaft führt eine Liste
 mit Mediatorinnen und Mediatoren, die hinsichtlich Ausbildung, Rechtskenntnissen und Unparteilichkeit Gewähr für einen fairen Verfahrensablauf bieten.
+2
+
+Anstelle einer Mediation kann die Jugendanwaltschaft mit den Parteien eine Vermittlungsverhandlung durchführen, wenn eine Vereinbarung zwischen den Parteien voraussichtlich auch auf diesem Weg erreicht werden kann.
 3
 
-Anstelle einer Mediation kann die Jugendanwaltschaft mit den Parteien eine
-Vermittlungsverhandlung durchführen, wenn eine Vereinbarung zwischen den
-Parteien voraussichtlich auch auf diesem Weg erreicht werden kann.
 Art. 31
 
 b) Mediator
-
-1
 
 Die Mediatorin oder der Mediator:
 a) bevorzugt keine Partei und darf keinen Druck ausüben, um eine Einigung zu
 erreichen;
 b) bewahrt über Tatsachen, die sie oder er in dieser Funktion wahrgenommen
 hat, Stillschweigen und gibt ohne Zustimmung der Parteien keine Informationen oder Akten weiter.
+1
+
 Art. 32
 
 c) Verfahren
-
-1
 
 Die Mediatorin oder der Mediator orientiert die Parteien über die zu verfolgenden Ziele, die Rahmenbedingungen, den geplanten Ablauf und die Tragweite des
 Mediationsverfahrens sowie über ihre Rechte, insbesondere die Freiwilligkeit der
 Mitwirkung. Auf Aussagen oder Schriftstücke, die während des Mediationsverfahrens gemacht und angefertigt wurden, können sich die Parteien in einem anderen
 Verfahren nicht berufen.
-2
+1
 
 Sie oder er führt mit den Parteien gemeinsame Gespräche. Ausnahmsweise können auch Einzelgespräche geführt werden. Die Gespräche finden unter Ausschluss
 der Öffentlichkeit statt. Den Parteien kann gestattet werden, sich von ihrer gesetzlichen Vertretung oder einer Person ihres Vertrauens begleiten zu lassen.
-3
+2
 
 Führt die Mediation zu einer Einigung, wird diese in einer schriftlichen Vereinbarung festgehalten. Die Parteien und die Mediatorin oder der Mediator unterzeichnen die Vereinbarung. Führt die Mediation zu keiner Einigung, stellt die Mediatorin oder der Mediator ihr Scheitern fest.
+3
+
 Art. 33
-1
 
 d) Dauer und Abschluss
 
 Die Jugendanwaltschaft setzt der Mediatorin oder dem Mediator eine angemessene Frist zur Durchführung der Mediation. Das Mediationsverfahren soll in der
 Regel innert drei Monaten abgeschlossen werden.
+1
 
 14
 
 962.11
-2
-
 Die Mediatorin oder der Mediator orientiert die Jugendanwaltschaft über den
 Abschluss des Verfahrens. Die Jugendanwaltschaft wird auf Anfrage jederzeit über
-den Stand der Mediation orientiert. Die Jugendanwaltschaft behält die Verfahrensleitung auch während des Mediationsverfahrens. Sie sorgt für den Vollzug der
-Mediationsvereinbarung.
+den Stand der Mediation orientiert. Die Jugendanwaltschaft behält die Verfahrensleitung auch während des Mediationsverfahrens. Sie sorgt für den Vollzug der Mediationsvereinbarung.
+2
+
 Art. 34
 
 Persönliche Leistung
 
-1
-
 Die Jugendanwaltschaft weist der oder dem Jugendlichen eine Arbeit zu. Die zugewiesene Arbeit muss dem Alter, der Leistungsfähigkeit und der Veranlagung der
 oder des Jugendlichen angepasst sein. Mit der Arbeitsleistung soll ein Beitrag zur
 Wiedergutmachung geleistet werden.
+1
+
+Die tägliche Arbeitszeit beträgt höchstens acht Stunden. Schicht- und Nachtarbeit
+sind ausgeschlossen.
 2
 
-Die tägliche Arbeitszeit beträgt höchstens acht Stunden. Schicht- und Nachtarbeit sind ausgeschlossen.
 Art. 35
 1
 
@@ -769,14 +765,12 @@ Freiheitsentzug
 
 Der Freiheitsentzug wird in einer geeigneten Einrichtung vollzogen.
 
+Der Vollzug in einem st.gallischen Gefängnis ist bei Fluchtgefahr oder wenn die
+öffentliche Sicherheit gefährdet ist, ausnahmsweise zulässig, sofern die oder der Jugendliche getrennt von erwachsenen Gefangenen untergebracht und die persönliche Betreuung durch eine Fachkraft gewährleistet sind.
 2
 
-Der Vollzug in einem st.gallischen Gefängnis ist bei Fluchtgefahr oder wenn die
-öffentliche Sicherheit gefährdet ist, ausnahmsweise zulässig, sofern die oder der
-Jugendliche getrennt von erwachsenen Gefangenen untergebracht und die persönliche Betreuung durch eine Fachkraft gewährleistet sind.
-3
-
 Die Jugendanwaltschaft kann den Vollzug des Freiheitsentzugs in einer besonderen Vollzugsform bewilligen. Art. 20 bis 24 dieses Erlasses werden sachgemäss angewendet.
+3
 
 VIII. Strafregister
 Art. 36
@@ -785,15 +779,14 @@ Art. 36
 
 Kantonale Koordinationsstelle für das automatisierte Strafregister
 
+Die Koordinationsstelle20 erfüllt alle Aufgaben im Zusammenhang mit dem automatisierten Strafregister, soweit nicht eine besondere Behörde bezeichnet ist.
 1
 
-Die Koordinationsstelle20 erfüllt alle Aufgaben im Zusammenhang mit dem automatisierten Strafregister, soweit nicht eine besondere Behörde bezeichnet ist.
-2
-
 Die Gerichte, die Untersuchungsämter, die Jugendanwaltschaft und das Amt für
-Justizvollzug melden der Koordinationsstelle alle Verfügungen und Entscheide,
-die nach Art. 3 ff. der eidgenössischen Verordnung über das Strafregister vom 29.
-September 200621 in das Register einzutragen sind, innert sieben Tagen nach Eintritt der Rechtskraft.
+Justizvollzug melden der Koordinationsstelle alle Verfügungen und Entscheide, die
+nach Art. 3 ff. der eidgenössischen Verordnung über das Strafregister vom 29. September 200621 in das Register einzutragen sind, innert sieben Tagen nach Eintritt
+der Rechtskraft.
+2
 
 20
 21
@@ -808,10 +801,9 @@ Art. 37*
 
 Verkehr mit dem automatisierten Strafregister
 
+Die Koordinationsstelle trägt eintragungspflichtige Entscheide im automatisierten
+Strafregister ein. Sie kann andere Stellen zur direkten Eintragung ermächtigen.
 1
-
-Die Koordinationsstelle trägt eintragungspflichtige Entscheide im automatisierten Strafregister ein. Sie kann andere Stellen zur direkten Eintragung ermächtigen.
-2
 
 Zur Erfüllung ihrer gesetzlichen Aufgaben können Daten aus dem automatisierten Register direkt abfragen:
 a) die Koordinationsstelle;
@@ -820,11 +812,12 @@ c) die vom Kommando bezeichneten Stellen der Kantonspolizei;
 d) das Amt für Justizvollzug;
 e) das Migrationsamt;
 f) das Strassenverkehrs- und Schifffahrtsamt.
-3
+2
 
 Die Gerichte und die nach Art. 21 der eidgenössischen Verordnung über das
 Strafregister vom 29. September 200622 berechtigten Verwaltungsbehörden des
 Staates können über die Koordinationsstelle Auszüge aus dem Strafregister einholen.
+3
 
 IX. DNA-Profil-Informationssystem
 Art. 38
@@ -833,20 +826,19 @@ Art. 38
 
 Zentrale Stelle
 
-1
-
 Die Gerichte, die Untersuchungsämter, die Jugendanwaltschaft, die Polizei sowie
 das Amt für Justizvollzug melden der zentralen Stelle 23 das Eintreten der gesetzlichen Voraussetzungen für die Löschung von DNA-Profilen und teilen ihr das
 Löschdatum mit.24
-2
+1
 
 Bei zustimmungsbedürftigen Löschungen nach Art. 17 des DNA-Profil-Gesetzes
 vom 20. Juni 200325 holen sie vor der Meldung bei der zuständigen richterlichen
 Behörde die Zustimmung ein.
-3
+2
 
 Die Meldung an die zentrale Stelle erfolgt innert zwanzig Tagen nach Eintritt des
-für die Löschung massgeblichen Ereignisses. 26
+für die Löschung massgeblichen Ereignisses.26
+3
 
 22
 23
@@ -929,42 +921,58 @@ Bestimmung
 Erlass
 Art. 8
 Art. 37
+Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 46–46
 48–47
 46–60
+2013-010
+2013-016
 
 Erlassdatum
 23.11.2010
 11.12.2012
 11.01.2011
+20.08.2013
+08.10.2013
 
 Vollzugsbeginn
 01.01.2011
 01.01.2013
 keine Angabe
+01.10.2013
+01.11.2013
 
 Änderungstyp
 Grunderlass
 geändert
 geändert
+Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
 46–46
 46–60
 48–47
+2013-010
+2013-016
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
 23.11.2010
 11.01.2011
 11.12.2012
+20.08.2013
+08.10.2013
 
 18
 
@@ -972,11 +980,15 @@ Vollzugsbeginn
 01.01.2011
 keine Angabe
 01.01.2013
+01.10.2013
+01.11.2013
 
 Bestimmung
 Erlass
 Art. 37
 Art. 8
+Anhang 1
+Anhang 1
 
 962.11
 Anhang
@@ -988,14 +1000,14 @@ Nr.
 Fr.
 
 Ordnungsbussengesetz vom 24. Juni 1970 (OBG)1
-Ordnungsbussenverordnung vom 4. März 1996 (OBV)2
+Ordnungsbussenverordnung vom 4. März 1996 (OBV) 2
 
 1.1	Übertretungen von Strassenverkehrsvorschriften, die mit Ordnungsbusse geahndet werden (Art. 1 OBV)
 Bundesgesetz über die Ausländerinnen und Ausländer vom
 23	
 16. Dezember 2005 (AuG) 4
 2.15	Verletzen der An- oder Abmeldepflichten (Art. 10 bis 16 und
-Art. 120 Abs. 1 Bst. a und Abs. 2 AuG):6
+Art. 120 Abs. 1 Bst. a und Abs. 2 AuG): 6
 2.1.1
 bis 1 Monat . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 2.1.2
@@ -1038,7 +1050,7 @@ SR 142.20.
 5
 Fassung gemäss Nachtrag vom 4. Dezember 2012, nGS 48–48.
 6	Siehe Art. 90 a der eidgV über Zulassung, Aufenthalt und Erwerbstätigkeit vom 24. Oktober
-2007 (SR 142.201).
+2007, SR 142.201.
 7
 SR 514.54.
 
@@ -1224,15 +1236,15 @@ BSO)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 
 50.–
 
-Bundesgesetz über den Umweltschutz vom 7. Oktober 19831
+Bundesgesetz über den Umweltschutz vom 7. Oktober 1983 1
 
 6.1	Vorschriftswidriges Verbrennen von Abfällen in leichten Fällen (Art. 30 c Abs. 2 und Art. 61 Abs. 1 Bst. f)  . . . . . . . . . . . . . . .
 6.2	Vorschriftswidrige Ablagerung von Abfällen in leichten Fällen (Art. 30 e Abs. 1 und Art. 61 Abs. 1 Bst. g)  . . . . . . . . . . . . . . .
 …2
-Bundesgesetz über den Wald vom 4. Oktober 1991 (WG)3/
+Bundesgesetz über den Wald vom 4. Oktober 1991 (WG) 3/
 
 Einführungsgesetz zur eidgenössischen Waldgesetzgebung
-(EGzWG)4
+(EGzWG) 4
 8.1	
 Unberechtigtes Befahren von Wald oder Waldstrassen mit
 Motorfahrzeugen (Art. 15 und 43 Bst. d WG) . . . . . . . . . . . . . . .
@@ -1269,7 +1281,7 @@ Bst. a und Art. 39 Abs. 1 Bst. b EGzWG)  . . . . . . . . . . . . . . . . . . .
 
 9	
 Bundesgesetz über die Jagd und den Schutz wild lebender
-Säugetiere und Vögel vom 20. Juni 19861
+Säugetiere und Vögel vom 20. Juni 1986 1
 9.1	Missachtung von Massnahmen zum Schutz der Tiere vor Störung in leichten Fällen, namentlich durch Nichtanleinen von
 Hunden (Art. 18 Abs. 1 Bst. e und Abs. 2 und 3)  . . . . . . . . . . . .
 
@@ -1291,7 +1303,7 @@ Abs. 2 Bst. a der Verordnung)  . . . . . . . . . . . . . . . . . . . . . . . . .
 
  undesgesetz über das Gewerbe der Reisenden vom 23. März
 B
-20014 und eidgenössische Verordnung dazu vom 4. September
+2001 4 und eidgenössische Verordnung dazu vom 4. September
 2002 5
 
 11.1	Nichtmitführen der Ausweiskarte (Art. 14 Abs. 1 Bst. f des Gesetzes; Art. 12 der Verordnung)  . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -1303,46 +1315,36 @@ Gesundheitsgesetz vom 28. Juni 1979 6
 12.1	Rauchen in allgemein zugänglichen, geschlossenen Räumen
 (Art. 52quater und Art. 55 Bst. d) . . . . . . . . . . . . . . . . . . . . . . . . .
 
-100.–
-
-13	
-Verordnung über Niederlassung und Aufenthalt vom 18. November 2008 7
-13.1	Versäumen der Melde-, Auskunfts-, Hinterlegungs- und Mitwirkungspflicht (Art. 3 bis 11):
-13.1.1 bis 3 Monate  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 1
 2
 3
 4
+5
+6
 
 SR 922.0.
 SR 941.41.
 SR 941.411.
 SR 943.1.
-
-5
-6
-7
-
 SR 943.11.
 sGS 311.1.
-sGS 453.10.
 
-50.–
+100.–
 
 962.11
 Nr.
 
 Fr.
 
+131	
+Gesetz über Niederlassung und Aufenthalt vom 29. Januar 2013 2
+13.1	Versäumen der Melde-, Auskunfts-, Hinterlegungs- und Mitwirkungspflicht (Art. 3 bis 12):
+13.1.1 bis 3 Monate  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 13.1.2 über 3 Monate . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-13.2	Unwahre Angaben machen (Art. 3 bis 6, 8 und 9) . . . . . . . . . . .
-
-100.–
-100.–
-
+13.2	Unwahre Angaben machen (Art. 3 bis 5, 8 bis 10) . . . . . . . . . . .
 14
 
-Hundegesetz vom 5. Dezember 1985 1
+Hundegesetz vom 5. Dezember 1985 3
 
 14.1	Verletzen der Meldepflicht (Art. 3 Abs. 1 und Art. 14 Abs. 2
 Ziff. 1)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
@@ -1351,38 +1353,12 @@ und Art. 14) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 14.3	Nichtbeseitigen des Hundekots (Art. 7 Abs. 2)  . . . . . . . . . . . . .
 15
 
-100.–
-200.–
-
-300.–
-
-Fischereigesetz vom 10. Juni 2008 5
-
-18.1	Fischen ohne Fischereiberechtigung in leichten Fällen (Art. 26
-und 43)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-18.2	Fischen mit unzulässigen Hilfsmitteln (Art. 25 und 43)  . . . . . .
-18.3	Nichtmitführen oder Nichtvorweisen des Identitätsausweises
-oder des Nachweises der Fischereiberechtigung (Art. 30
-und 43)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-1
-2
-3
-4
-5
-
-200.–
-
-Baugesetz vom 6. Juni 1972 4
-
-17.1	Erstellen, Verändern oder Abbrechen von unbedeutenden Bauten oder Anlagen ohne Bewilligung der zuständigen Behörde,
-wenn die Bewilligung nachträglich erteilt werden kann, oder
-geringfügiges Abweichen vom bewilligten Projekt (Art. 78
-und 132)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-18
+50.–
+50.–
 
 60.–
 
-Gastwirtschaftsgesetz vom 26. November 1995 3
+Gastwirtschaftsgesetz vom 26. November 1995 5
 
 16.1
 Durchführung eines Anlasses ohne Patent (Art. 14, 15 und 27)
@@ -1392,40 +1368,63 @@ Durchführung eines Anlasses ohne Patent (Art. 14, 15 und 27)
 17
 
 50.–
-50.–
 
-Gesetz über Ruhetag und Ladenöffnung vom 29. Juni 2004 2
+Gesetz über Ruhetag und Ladenöffnung vom 29. Juni 2004 4
 
 15.1	Ruhestörung an öffentlichen Ruhetagen und Missachtung der
 Ladenöffnungszeiten in leichten Fällen  . . . . . . . . . . . . . . . . . . .
 16
 
-50.–
+100.–
+200.–
+200.–
 
+200.–
+
+100.–
+200.–
+
+Baugesetz vom 6. Juni 1972 6
+
+17.1	Erstellen, Verändern oder Abbrechen von unbedeutenden Bauten oder Anlagen ohne Bewilligung der zuständigen Behörde,
+wenn die Bewilligung nachträglich erteilt werden kann, oder
+geringfügiges Abweichen vom bewilligten Projekt (Art. 78
+und 132)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+300.–
+
+1	Geändert durch Art. 7 der V über die kantonale Einwohnerdatenplattform vom 8. Oktober
+2013, nGS 2013-016 (sGS 453.11).
+2
+sGS 453.1
+3
 sGS 456.1.
+4
 sGS 552.1.
+5
 sGS 553.1.
+6
 sGS 731.1.
-sGS 854.1.
-
-100.–
-100.–
-
-20.–
 
 962.11
 Nr.
 
-19
+18
 
 Fr.
 
-Gesetz über den Feuerschutz vom 18. Juni 1968 1
+Fischereigesetz vom 10. Juni 2008 1
 
-19.1	Errichtung oder Änderung von Gebäuden oder Gebäudeteilen ohne Bewilligung des zuständigen Feuerschutzorgans,
-wenn die Bewilligung nachträglich erteilt werden kann
-(Art. 15 und 52)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-20
+18.1	Fischen ohne Fischereiberechtigung in leichten Fällen (Art. 26
+und 43)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+18.2	Fischen mit unzulässigen Hilfsmitteln (Art. 25 und 43)  . . .
+18.3	Nichtmitführen oder Nichtvorweisen des Identitätsausweises oder des Nachweises der Fischereiberechtigung (Art. 30
+und 43)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+19
+
+300.–
+
+Übertretungsstrafgesetz vom 13. Dezember 1984 3
 
 20.1
 Wegwerfen oder Zurücklassen von Kleinabfällen (Art. 7bis)
@@ -1435,9 +1434,9 @@ von einzelnen Kleinabfällen  . . . . . . . . . . . . . . . . . . . . . . . . . 
 von mehreren Kleinabfällen  . . . . . . . . . . . . . . . . . . . . . . . . . .
 20.2
 Mutwillige Belästigung (Art. 8)  . . . . . . . . . . . . . . . . . . . . . . .
-20.33	Missachten eines Verbots zum Schutz eines Grundstücks
+20.34	Missachten eines Verbots zum Schutz eines Grundstücks
 (Art. 10; die Ansätze gelten auch für Verbote nach Art. 258
-der Zivilprozessordnung vom 19. Dezember 2008 4):
+der Zivilprozessordnung vom 19. Dezember 2008 5):
 20.3.1	Parkieren innerhalb des signalisierten Halteverbots bis 60
 Minuten  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 20.3.2
@@ -1456,6 +1455,48 @@ mehr als 4, nicht aber mehr als 10 Stunden  . . . . . . . . . . . . .
 um bis 2 Stunden  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 20.3.4.2
 um mehr als 2, nicht aber mehr als 4 Stunden  . . . . . . . . . . .
+
+1
+2
+3
+4
+5
+
+20.–
+
+Gesetz über den Feuerschutz vom 18. Juni 1968 2
+
+19.1	Errichtung oder Änderung von Gebäuden oder Gebäudeteilen ohne Bewilligung des zuständigen Feuerschutzorgans,
+wenn die Bewilligung nachträglich erteilt werden kann
+(Art. 15 und 52)  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+20
+
+100.–
+100.–
+
+sGS 854.1.
+sGS 871.1.
+sGS 921.1.
+Fassung gemäss Nachtrag vom 4. Dezember 2012, nGS 48–48.
+SR 272.
+
+50.–
+200.–
+60.–
+
+120.–
+80.–
+40.–
+60.–
+100.–
+40.–
+60.–
+
+962.11
+Nr.
+
+Fr.
+
 20.3.4.3
 um mehr als 4, nicht aber mehr als 10 Stunden  . . . . . . . . . .
 20.3.5	
@@ -1473,41 +1514,6 @@ um mehr als 4, nicht aber mehr als 10 Stunden  . . . . . . . . . .
 Parkieren eines nicht berechtigten Fahrzeugs:
 20.3.7.1
 auf einem Gehbehindertenparkplatz bis 60 Minuten  . . . . .
-1
-2
-3
-4
-
-300.–
-
-Übertretungsstrafgesetz vom 13. Dezember 1984 2
-
-sGS 871.1.
-sGS 921.1.
-Fassung gemäss Nachtrag vom 4. Dezember 2012, nGS 48–48.
-SR 272.
-
-50.–
-200.–
-60.–
-
-120.–
-80.–
-40.–
-60.–
-100.–
-40.–
-60.–
-100.–
-40.–
-40.–
-60.–
-100.–
-120.–
-
-962.11
-Nr.
-
 20.3.7.2	auf einem Parkfeld, das grössenmässig nicht für diese Fahrzeugart bestimmt ist:
 20.3.7.2.1 bis 2 Stunden  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 20.3.7.2.2 um mehr als 2, nicht aber mehr als 4 Stunden  . . . . . . . . . . .
@@ -1519,7 +1525,12 @@ diese Fahrzeugart bestimmt ist (z. B. Arzt- und Notfallplätze):
 20.3.7.3.3 um mehr als 4, nicht aber mehr als 10 Stunden  . . . . . . . . . .
 20.3.8	Missachten eines Vorschriftssignals «Fahrverbot» oder «Einfahrt verboten»  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 
-Fr.
+100.–
+40.–
+40.–
+60.–
+100.–
+120.–
 
 40.–
 60.–
@@ -1544,10 +1555,6 @@ Kompressoren  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 
 21.6	Unberechtigtes Campieren auf öffentlichem Grund  . . . . . .
 21.7
 Unzulässige Ausübung der Prostitution (Art. 199 StGB)  . . .
-21.8
-Betteln  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-21.9	Entsorgung von Hauskehricht und Gewerbeabfall ohne Gebührenmarken . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
-21.10	Entsorgung von Hauskehricht in öffentlichen Abfallbehältern, Mulden und Spezialsammelstellen  . . . . . . . . . . . . . . . .
 
 50.–
 50.–
@@ -1557,6 +1564,17 @@ Betteln  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
 50.–
 50.–
 100.–
+
+962.11
+Nr.
+
+Fr.
+
+21.8
+Betteln  . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+21.9	Entsorgung von Hauskehricht und Gewerbeabfall ohne Gebührenmarken . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+21.10	Entsorgung von Hauskehricht in öffentlichen Abfallbehältern, Mulden und Spezialsammelstellen  . . . . . . . . . . . . . . . .
+
 40.–
 100.–
 100.–
