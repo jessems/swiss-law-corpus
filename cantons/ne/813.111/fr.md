@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "813.111"
 title: "Règlement d'organisation de la commission tripartite chargée de l'observation du marché du travail"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/57883/fr"
+version: "2013-11-01"
+source: "https://www.lexfind.ch/tolv/57885/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10954"
 format: "pdf"
 ---
@@ -15,12 +15,11 @@ juin
 2004
 
 Règlement d'organisation
-de la commission tripartite
-chargée de l'observation du marché du travail
+de la commission tripartite chargée de l'observation du
+marché du travail
 
 Etat au
-er
-1 août 2013
+1er novembre 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu l'accord entre, d'une part, la Confédération suisse et, d'autre part, la
@@ -167,14 +166,20 @@ avant la séance et contenir un ordre du jour précis.
 813.111
 Rémunération
 
-Art. 11 1Les membres de la commission, à l'exception du président et du
-président suppléant, sont indemnisés conformément à l'arrêté concernant les
-indemnités de présence et de déplacement des membres des commissions
-administratives, consultatives, d'examens ou d'experts, du 26 décembre 1972.
+Art. 117) 1Les membres de la commission sont indemnisés conformément à
+l'arrêté concernant les indemnités de présence et de déplacement des
+membres des commissions administratives, consultatives, d'examens ou
+d'experts, du 26 décembre 19728).
 2
 
-Le président et le président suppléant reçoivent une indemnité fixée par le
-Conseil d'Etat.
+Le président et le président suppléant de la commission reçoivent une
+indemnité équivalant à 200% de celle d'un membre.
+3
+
+En sus de l'indemnisation prévue par l'alinéa 1, le président et le président
+suppléant reçoivent, d'une part, une indemnité forfaitaire fixée par le Conseil
+d'Etat et, d'autre part, en cas d'accomplissement de tâches sortant de
+l'ordinaire, une indemnité complémentaire.
 Tâches
 a) libre circulation
 des personnes
@@ -224,6 +229,17 @@ L'exécution des contrôles relevant de la compétence de la commission en
 matière d'observation du marché du travail et de respect des conditions fixées
 par la loi sur les travailleurs détachés est en principe déléguée aux organes
 désignés à l'article 56, alinéa 2, LEmpl.
+7)
+8)
+
+er
+
+Teneur selon A du 16 octobre 2013 (FO 2013 N° 42) avec effet au 1 novembre 2013
+RSN 152.72
+
+3
+
+813.111
 4
 
 La commission peut commander des rapports d'experts nécessaires à
@@ -233,9 +249,6 @@ l'accomplissement de son mandat.
 Elle adopte une fois par année un rapport d'activité destiné au Secrétariat
 d’Etat à l'économie conformément à l'article 11, alinéa 1, lettre k, Odét.
 
-3
-
-813.111
 Bureau
 
 Art. 16 1Le bureau de la commission est composé du président, du président
@@ -256,7 +269,7 @@ Le secrétaire et un représentant du service juridique assistent aux séances.
 
 Financement
 
-Art. 187) 1Le financement de la commission est assuré par le Conseil d'Etat,
+Art. 189) 1Le financement de la commission est assuré par le Conseil d'Etat,
 sur la base d'un budget annuel du Département de l'économie et de l'action
 sociale (ci-après: le département).
 2
@@ -277,11 +290,11 @@ l'emploi et l'assurance-chômage, du 25 mai 2004.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-7)
+9)
 
 4
 
-Dans tout le texte. la désignation du département a été adaptée en application de l'article 12
+Dans tout le texte, la désignation du département a été adaptée en application de l'article 12
 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du
 er
 26 juillet 2013 (FO 2013 N° 31), avec effet au 1 août 2013.
