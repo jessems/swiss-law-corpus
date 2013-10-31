@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Legge federale del 21 marzo 2003 sull'ingegneria genetica nel settore non umano (Legge sull'ingegneria genetica, LIG)"
 short: "LIG"
 lang: "it"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20100801/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20100801-it-pdf-a.pdf"
+version: "2013-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20131101/it/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20131101-it-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ sull’ingegneria genetica nel settore non umano
 814.91
 
 (Legge sull’ingegneria genetica, LIG)
-del 21 marzo 2003 (Stato 1° agosto 2010)
+del 21 marzo 2003 (Stato 1° novembre 2013)
 
 L’Assemblea federale della Confederazione Svizzera,
 visti gli articoli 74 capoverso 1, 118 capoverso 2 lettera a e 120 capoverso 2
@@ -66,10 +66,6 @@ e.
 
 impedire inganni in relazione ai prodotti;
 
-f.
-
-promuovere l’informazione del pubblico;
-
 RU 2003 4803
 1
 RS 101
@@ -88,13 +84,19 @@ Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 201
 1
 
 814.91
-g.
-
-Art. 2
 
 Protezione dell'equilibrio ecologico
 
+f.
+
+promuovere l’informazione del pubblico;
+
+g.
+
 tenere conto dell’importanza che la ricerca scientifica nel settore dell’ingegneria genetica riveste per l’uomo, la fauna e l’ambiente.
+
+Art. 2
+
 Principio di prevenzione e di causalità
 
 1 A scopo di prevenzione, i pericoli e pregiudizi legati agli organismi geneticamente
@@ -378,8 +380,8 @@ prevedere deroghe o semplificazioni quanto all’obbligo di notifica o d’autor
 7
 8
 
-Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3233; FF 2009 4721).
+Introdotto dal n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010 (RU 2010 3233;
+FF 2009 4721).
 RS 172.021
 
 5
@@ -448,8 +450,7 @@ particolari.
 6
 
 Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3233; FF 2009 4721). Di detta modifica é stato tenuto conto in tutto il presente
-testo.
+(RU 2010 3233; FF 2009 4721). Di detta mod. é tenuto conto in tutto il presente testo.
 
 Legge sull’ingegneria genetica
 
@@ -765,7 +766,6 @@ prodotto migliorato.
 7 Il danno deve essersi verificato a causa:
 
 12
-
 13
 
 a.
@@ -776,20 +776,19 @@ b.
 
 della moltiplicazione o modificazione degli organismi; o
 
+c.
+
+della trasmissione del materiale genetico modificato degli organismi.
 Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3233; FF 2009 4721). Di detta modifica é stato tenuto conto in tutto il presente
-testo.
+(RU 2010 3233; FF 2009 4721). Di detta mod. é tenuto conto in tutto il presente testo.
 Nuova espr. giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
 (RU 2010 3233; FF 2009 4721).
 
 11
 
 814.91
-c.
 
 Protezione dell'equilibrio ecologico
-
-della trasmissione del materiale genetico modificato degli organismi.
 
 8 È liberato dalla responsabilità civile colui che prova che il danno è stato causato da
 
@@ -843,27 +842,25 @@ danno.
 ragionevolmente pretendere che la persona a cui le incombe la fornisca, il giudice
 può accontentarsi di un alto grado di verosimiglianza. Il giudice può inoltre ordinare
 d’ufficio l’accertamento dei fatti.
-
-14
-
-12
-
-RS 220
-
-Legge sull’ingegneria genetica
-
 Art. 34
-
-814.91
 
 Garanzia
 
 Allo scopo di proteggere il danneggiato, il Consiglio federale può:
 a.
 
+14
+
+12
+
 prescrivere che le persone soggette all’obbligo d’autorizzazione o di notifica
 forniscano garanzie, sotto forma di assicurazione o in altro modo, per coprire
 la loro responsabilità civile;
+RS 220
+
+Legge sull’ingegneria genetica
+
+814.91
 
 b.
 
@@ -881,8 +878,6 @@ prevedere che la garanzia sia sospesa o cessi soltanto 60 giorni dopo il ricevim
 Capitolo 6: Disposizioni penali15
 Art. 35
 1 Chiunque intenzionalmente:
-
-15
 
 a.
 
@@ -921,16 +916,6 @@ h.
 
 viola le prescrizioni sull’etichettatura di prodotti ottenuti da organismi geneticamente modificati (art. 17 cpv. 4);
 
-A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
-la chiave di conversione dell'art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo
-della LF del 13. dic. 2002 (RU 2006 3459; FF 19991669).
-
-13
-
-814.91
-
-Protezione dell'equilibrio ecologico
-
 i.
 
 mette in commercio organismi geneticamente modificati etichettandoli come
@@ -941,7 +926,24 @@ j.
 viola prescrizioni particolari concernenti l’utilizzazione di organismi geneticamente modificati (art. 19),
 
 è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.16
-2 ...17
+
+15
+
+16
+
+A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta
+la chiave di conversione dell’art. 333 cpv. 2 – 6 del Codice penale (RS 311.0), nel testo
+della LF del 13. dic. 2002 (RU 2006 3459; FF 19991669).
+Nuovo testo della comminatoria giusta il n. I della LF del 19 mar. 2010, in vigore dal
+1° ago. 2010 (RU 2010 3233; FF 2009 4721).
+
+13
+
+814.91
+
+Protezione dell'equilibrio ecologico
+
+2 …17
 3 Se l’autore ha agito per negligenza, la pena è una pena pecuniaria sino a 180 ali-
 
 quote giornaliere.18
@@ -964,33 +966,11 @@ Art. 37a19
 Periodo transitorio per la messa in commercio di organismi
 geneticamente modificati
 
-Fino al 27 novembre 2013 non possono essere rilasciate autorizzazioni per la messa
-in commercio di piante e parti di piante geneticamente modificate, di sementi geneticamente modificate e di altro materiale vegetale di moltiplicazione geneticamente
-modificato, nonché di animali geneticamente modificati per fini agricoli, orticoli o
-forestali. Entro tale data il Consiglio federale emana le disposizioni d’esecuzione
+Fino al 31 dicembre 2017 non possono essere rilasciate autorizzazioni per la messa
+in commercio, per fini agricoli, orticoli o forestali, di piante e parti di piante geneticamente modificate, di sementi geneticamente modificate e di altro materiale vegetale di moltiplicazione geneticamente modificato, nonché di animali geneticamente
+modificati. Entro tale data il Consiglio federale emana le disposizioni d’esecuzione
 necessarie.
-
-16
-17
-18
-19
-
-14
-
-Nuovo testo della comminatoria giusta il n. I della LF del 19 mar. 2010, in vigore dal
-1° ago. 2010 (RU 2010 3233; FF 2009 4721).
-Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° ago. 2010
-(RU 2010 3233; FF 2009 4721).
-Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
-(RU 2010 3233; FF 2009 4721).
-Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 28 nov. 2010
-(RU 2010 3233; FF 2009 4721).
-
-Legge sull’ingegneria genetica
-
 Art. 38
-
-814.91
 
 Referendum ed entrata in vigore
 
@@ -998,33 +978,49 @@ Referendum ed entrata in vigore
 2 Il Consiglio federale ne determina l’entrata in vigore.
 
 Data dell’entrata in vigore: 1° gennaio 200420
-All. n. 4, art. 54 cpv. 2 II° per. : 1° agosto 200521
-All. n. 3, art. 7a, 7c e 29 n. 1 lett. abis e aquater : 2 maggio 200622
+All. n. 4, art. 54 cpv. 2 II° per.: 1° agosto 200521
+All. n. 3, art. 7a, 7c e 29 n. 1 lett. abis e aquater: 2 maggio 200622
 All. n. 3, rimanenti modifiche: ulteriormente
+
+17
+18
+19
 
 20
 21
 22
 
+14
+
+Abrogato dal n. I della LF del 19 mar. 2010, con effetto dal 1° ago. 2010 (RU 2010 3233;
+FF 2009 4721).
+Nuovo testo giusta il n. I della LF del 19 mar. 2010, in vigore dal 1° ago. 2010
+(RU 2010 3233; FF 2009 4721).
+Introdotto dal n. I della LF del 19 mar. 2010 (RU 2010 3233; FF 2009 4721). Nuovo testo
+giusta il n. 7 dell’all. alla LF del 22 mar. 2013, in vigore dal 1° nov. 2013 (RU 2013 3463;
+FF 2012 1757).
 DCF del 19 nov. 2003.
 RU 2005 2601 2293
 RU 2006 1425
 
-15
+Legge sull’ingegneria genetica
 
 814.91
-
-Protezione dell'equilibrio ecologico
-
 Allegato
 (art. 36)
 
 Modifica del diritto vigente
 Le seguenti leggi sono modificate come segue:
-...23
+…23
 
 23
 
+Le mod. possono essere consultate alla RU 2003 4803.
+
+15
+
+814.91
+
 16
 
-Le modifiche possono essere consultate alla RU 2003 4803.
+Protezione dell'equilibrio ecologico

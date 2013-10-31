@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/705"
 title: "Bundesgesetz vom 21. März 2003 über die Gentechnik im Ausserhumanbereich (Gentechnikgesetz, GTG)"
 short: "GTG"
 lang: "de"
-version: "2010-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20100801/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20100801-de-pdf-a.pdf"
+version: "2013-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/705/20131101/de/pdf-a/fedlex-data-admin-ch-eli-cc-2003-705-20131101-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz
 814.91
 
 (Gentechnikgesetz, GTG)
-vom 21. März 2003 (Stand am 1. August 2010)
+vom 21. März 2003 (Stand am 1. November 2013)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 gestützt auf die Artikel 74 Absatz 1, 118 Absatz 2 Buchstabe a und 120 Absatz 2
@@ -735,11 +735,11 @@ veränderte Organismen wegen der Veränderung des genetischen Materials entsteht
 haftet ausschliesslich die bewilligungspflichtige Person, wenn die Organismen:
 a.
 
-in land- oder waldwirtschaftlichen Produktionsmittel12 enthalten sind; oder
+in land- oder waldwirtschaftlichen Produktionsmitteln12 enthalten sind; oder
 
 b.
 
-aus solchen Produktionsmittel stammen.
+aus solchen Produktionsmitteln stammen.
 
 3 Bei der Haftung nach Absatz 2 bleibt der Rückgriff auf Personen, die solche Orga-
 
@@ -968,11 +968,11 @@ Resistenzgene gegen in der Human- und Veterinärmedizin eingesetzte Antibiotika
 dürfen in Freisetzungsversuchen noch bis 31. Dezember 2008 verwendet werden.
 Art. 37a20
 
-Übergangsfrist für das Inverkehrbringen gentechnisch
-veränderter Organismen
+Übergangsfrist für das Inverkehrbringen gentechnisch veränderter
+Organismen
 
 Für das Inverkehrbringen von gentechnisch veränderten Pflanzen und Pflanzenteilen, gentechnisch verändertem Saatgut und anderem pflanzlichem Vermehrungsmaterial sowie gentechnisch veränderten Tieren zu landwirtschaftlichen, gartenbaulichen oder waldwirtschaftlichen Zwecken dürfen für den Zeitraum bis zum
-27. November 2013 keine Bewilligungen erteilt werden. Der Bundesrat erlässt bis zu
+31. Dezember 2017 keine Bewilligungen erteilt werden. Der Bundesrat erlässt bis zu
 diesem Zeitpunkt die nötigen Ausführungsbestimmungen.
 Art. 38
 
@@ -985,10 +985,10 @@ Datum des Inkrafttretens: 1. Januar 200421
 Anhang Ziff. 4 Art. 54 Abs. 2 zweiter Satz: 1. August 200522
 Anhang Ziff. 3 Art. 7a, 7c und 29 Ziff. 1 Bst. abis und aquater: 2. Mai 200623
 die anderen Art. des Anhangs Ziff. 3: zu einem späteren Zeitpunkt
-
 18
 19
 20
+
 21
 22
 23
@@ -999,8 +999,9 @@ Aufgehoben durch Ziff. I des BG vom 19. März 2010, mit Wirkung seit 1. Aug. 201
 (AS 2010 3233; BBl 2009 5435).
 Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Aug. 2010
 (AS 2010 3233; BBl 2009 5435).
-Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 28. Nov. 2010
-(AS 2010 3233; BBl 2009 5435).
+Eingefügt durch Ziff. I des BG vom 19. März 2010 (AS 2010 3233; BBl 2009 5435).
+Fassung gemäss Anhang Ziff. 7 des BG vom 22. März 2013, in Kraft seit 1. Nov. 2013
+(AS 2013 3463; BBl 2012 2075).
 BRB vom 19. Nov. 2003
 AS 2005 2601 2293
 AS 2006 1425
