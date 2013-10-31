@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2013-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20131001/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20131001-fr-pdf-a.pdf"
+version: "2013-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20131101/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2007-252-20131101-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -17,7 +17,7 @@ d’allégements douaniers selon leur emploi
 631.012
 
 (Ordonnance sur les allégements douaniers, OADou)
-du 4 avril 2007 (Etat le 1er octobre 2013)
+du 4 avril 2007 (Etat le 1er novembre 2013)
 
 Le Département fédéral des finances (DFF),
 vu l’art. 14, al. 1, let. b, 2 et 5 de la loi du 18 mars 2005 sur les douanes (LD)1,
@@ -142,7 +142,7 @@ Nouvelle teneur selon le ch. 2 de l’annexe 7 à l’O du 26 oct. 2011 sur les 
 agricoles, en vigueur depuis le 1er janv. 2012 (RO 2011 5325).
 RS 916.01
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 631.012
 
@@ -281,7 +281,7 @@ montant versé à tort.
 
 4
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 631.012
 
@@ -435,7 +435,7 @@ c.
 
 les documents de vente et de livraison.
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 631.012
 
@@ -580,7 +580,7 @@ l’entreprise.
 
 8
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 Section 2
 
@@ -694,7 +694,7 @@ La présente ordonnance entre en vigueur le 1er mai 2007.
 
 631.012
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 Annexe 114
 (art. 3)
@@ -779,8 +779,7 @@ du 26 sept. 2012 (RO 2012 5419), du 28 nov. 2012 (RO 2012 6799), du DFF du
 25 janv. 2013 (RO 2013 393), du 25 mars 2013 (RO 2013 941), du 24 avril 2013
 (RO 2013 1251), du 24 mai 2013 (RO 2013 1539), du 24 juin 2013 (RO 2013 2063), du
 30 juil. 2013 (RO 2013 2471), du 27 août 2013 (RO 2013 3801), du DFF du 11 sept. 2013
-(RO 2013 3169) et de la DGD du 27 sept. 2013, en vigueur depuis le 1er oct. 2013
-(RO 2013 3259).
+(RO 2013 3169), de la DGD du 27 sept. 2013 (RO 2013 3259) et du 28 oct. 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3547).
 RS 632.10 annexe
 
 11
@@ -840,9 +839,11 @@ Emploi
 pour la fabrication de
 fourrages pour animaux
 autres que de rente
-(Sont considérés comme animaux de rente:
-les animaux des espèces
-chevaline, bovine,
+(Sont considérés
+comme animaux de
+rente: les animaux des
+espèces chevaline,
+bovine,
 porcine, ovine et
 caprine, ainsi que les
 lapins et les volailles
@@ -901,7 +902,7 @@ brut
 
 631.012
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 No du tarif
 
@@ -1155,7 +1156,7 @@ brut
 
 631.012
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 No du tarif
 
@@ -1424,13 +1425,13 @@ exempt
 
 1.50
 
-5.50
+4.50
 
-5.50
+4.50
 
-5.50
+4.50
 
-5.50
+4.50
 
 20.—
 20.—
@@ -1440,7 +1441,7 @@ exempt
 
 631.012
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 No du tarif
 
@@ -1622,8 +1623,8 @@ avec résidus pour
 l’affouragement
 pour la fabrication de
 produits de mouture
-finis pour l’alimentation
-humaine
+finis pour
+l’alimentation humaine
 pour l’alimentation
 humaine sans résidus
 pour l’affouragement
@@ -1659,19 +1660,19 @@ pour l’affouragement
 
 —.35
 
-6.40
+7.60
 
 10.—
 —.20
 
 10.—
-11.40
+10.20
 
 10.—
 
 631.012
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 No du tarif
 
@@ -1934,7 +1935,7 @@ pour usages techniques
 
 631.012
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 No du tarif
 
@@ -2120,7 +2121,7 @@ désacidification, décoloration, désodorisation.)
 
 631.012
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 No du tarif
 
@@ -2178,6 +2179,10 @@ Huile d’olive et ses fractions, même
 
 Emploi
 
+Taux du droit
+Fr. par 100 kg
+brut
+
 pour raffinage subséquent et puis fabrication
 de graisses et huiles
 alimentaires
@@ -2196,15 +2201,7 @@ pour la fabrication
 de graisses et d’huiles
 alimentaire
 
-Taux du droit
-Fr. par 100 kg
-brut
-
 139.75
-
-140.90
-
-144.90
 
 pour la fabrication
 de graisses et d’huiles
@@ -2215,6 +2212,10 @@ alimentaire
 pour usages techniques
 
 1.—
+
+140.90
+
+144.90
 
 23
 
@@ -2321,7 +2322,7 @@ alimentaire
 
 631.012
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 No du tarif
 
@@ -2507,7 +2508,7 @@ brut
 
 631.012
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 No du tarif
 
@@ -2681,7 +2682,7 @@ brut
 
 631.012
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 No du tarif
 
@@ -2863,7 +2864,7 @@ désacidification, décoloration, désodorisation.)
 
 631.012
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 No du tarif
 
@@ -2907,8 +2908,7 @@ Mélanges ou préparations alimentai90 62/ res de graisses ou d’huile animales
 Mélanges d’huiles végétales non
 00 19 alimentaires
 1518.
-Mélanges non alimentaires de graisses
-00 97 animales
+Mélanges non alimentaires de grais00 97 ses animales
 1602.
 Viande de bœuf, cuite et congelée, en
 50 99 cubes d’une longueur d’arête
@@ -2983,9 +2983,8 @@ Sucre brut, à l’état solide, non travail12 00 lé, sans addition d’aromati
 13 00 colorants
 14 00
 1702.
-Glucose, à l’état solide, chimiquement
-30 29 pur ou non
-30 38
+Glucose, à l’état solide, chimique30 29 ment
+30 38 pur ou non
 1702.
 Sirop de glucose
 30 48
@@ -3091,7 +3090,7 @@ exempt
 
 631.012
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 No du tarif
 
@@ -3366,7 +3365,7 @@ panification
 
 631.012
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 No du tarif
 
@@ -3414,9 +3413,9 @@ plaques rectangulaires, imbibées
 d’eau
 3920.
 Autres plaques, feuilles et pellicules
-10 00/ en matières plastiques non alvéolaires,
-73 00 autres qu’en fibre vulcanisée, non
-79 90/ renforcées ni stratifiées ni pareille99 00 ment
+10 00/ en matières plastiques non alvéolai73 00 res,
+79 90/ autres qu’en fibre vulcanisée, non
+99 00 renforcées ni stratifiées ni pareillement
 associées à d’autres matières, sans
 support
 
@@ -3630,7 +3629,7 @@ lid/HL)
 
 631.012
 
-Ordonnance sur les allégements douaniers
+O sur les allégements douaniers
 
 No du tarif
 
@@ -3684,12 +3683,6 @@ Fils de coton, contenant au moins
 12 90 85 % en poids de coton
 24 90
 
-5206.
-
-Fils de coton, contenant moins de
-24 90 85 % en poids de coton
-44 90
-
 Emploi
 
 recouvrement de
@@ -3723,7 +3716,8 @@ fils et cordes de caoutchouc, recouverts de
 textiles du numéro du
 tarif 5604.1000 ou de
 fils, ficelles et cordages
-du numéro du tarif 5607
+du numéro du tarif
+5607
 tissus de fond pour la
 broderie chimique
 
@@ -3739,19 +3733,12 @@ fils et cordes de caoutchouc, recouverts de
 textiles du numéro du
 tarif 5604.1000 ou de
 fils, ficelles et cordages
-du numéro du tarif 5607
-pour la fabrication de
-fils et cordes de caoutchouc, recouverts de
-textiles du numéro du
-tarif 5604.1000 ou de
-fils, ficelles et cordages
-du numéro du tarif 5607
+du numéro du tarif
+5607
 
 ––.10
 
 25.—
-
-––.10
 
 37
 
@@ -3759,9 +3746,15 @@ du numéro du tarif 5607
 
 No du tarif
 
+5206.
+
 Régime général
 
 Désignation de la marchandise
+
+Fils de coton, contenant moins de
+24 90 85 % en poids de coton
+44 90
 
 5208.
 
@@ -3774,33 +3767,92 @@ Batiste, calicot, cambric, mousseline,
 11 00/ nansouk, percale et voile, tissées, de
 19 00 coton, écrus, d’un poids supérieur à
 60 g par m2, mais n’excédant pas 120
-g
-par m2
-5208.
-Tissus de coton, écrus ou crémés sur
-12 00/ écru, pesant plus de 120 g par m2
-19 00
+g par m2
 5208.
 Tissus de coton
 11 00
 22 00
 23 00
 
-5209.
-5209.
-5210.
-5211.
-5211.
-5212.
-5402.
+5208.
 
+Tissus de coton, écrus ou crémés sur
+12 00/ écru, pesant plus de 120 g par m2
+19 00
+5209.
 Tissus de coton, contenant au moins
-11 00 85 % en poids de coton
-12 00
+1100 85 % en poids de coton
+1200
+5209.
+Tissus de coton, écrus ou crémés sur
+11 00/ écru, pesant plus de 120 g par m2
+19 00
+5210.
+Batiste, calicot, cambric, mousseline,
+11 00 nansouk, percale et voile, tissées, de
+19 00 coton, écrus, d’un poids n’excédant
+pas 60 g par m2
+5210.
+Batiste, calicot, cambric, mousseline,
+11 00 nansouk, percale et voile, tissées, de
+19 00 coton, écrus, d’un poids supérieur à
+60 g par m2, mais n’excédant pas 120
+g par m2
+5210.
+Tissus de coton, écrus ou crémés sur
+11 00 écru, pesant plus de 120 g par m2
+19 00
+5211.
+Tissus de coton, contenant moins de
+1100 85 % en poids de coton
+1200
+5211.
+Tissus de coton, écrus ou crémés sur
+11 00/ écru, pesant plus de 120 g par m2
+19 00
+
+38
+
+Emploi
 
 Taux du droit
 Fr. par 100 kg
 brut
+
+pour la fabrication de
+fils et cordes de caoutchouc, recouverts de
+textiles du numéro du
+tarif 5604.1000 ou de
+fils, ficelles et cordages
+du numéro du tarif
+5607
+broderie industrielle
+
+50.—
+
+broderie industrielle
+
+10.—
+
+pour la confection de
+couvertures de lits
+(autres que les couvertures chauffantes
+électriques) du numéro
+du tarif 6301 ou de
+linge de lit du numéro
+du tarif 6302
+broderie industrielle
+
+––.10
+
+pour la fabrication de
+supports pour abrasifs
+
+––.10
+
+broderie industrielle
+
+20.—
 
 broderie industrielle
 
@@ -3814,78 +3866,57 @@ broderie industrielle
 
 20.—
 
-pour la confection de
-couvertures de lits
-(autres que les couvertures chauffantes
-électriques) du numéro
-du tarif 6301 ou de
-linge de lit du numéro
-du tarif 6302
 pour la fabrication de
 supports pour abrasifs
 
 ––.10
 
-pour la fabrication de
-supports pour abrasifs
+broderie industrielle
+
+20.—
 
 ––.10
 
-pour la fabrication de
-cordes, cordelettes,
-rubans et sangles
-pour le guipage
+20.—
 
-––.50
+631.012
 
-––.10
+O sur les allégements douaniers
 
-11 00/
-19 00
-11 00
-19 00
-Tissus de coton, contenant moins de
-11 00 85 % en poids de coton
-12 00
-11 00/
-19 00
-11 00
+No du tarif
+
+Désignation de la marchandise
+
+5212.
+
+Batiste, calicot, cambric, mousseline,
+11 00 nansouk, percale et voile, tissées, de
+coton, écrus, d’un poids n’excédant
+pas 60 g par m2
+5212.
+Batiste, calicot, cambric, mousseline,
+11 00 nansouk, percale et voile, tissées, de
+coton, écrus, d’un poids supérieur à
+60 g par m2, mais n’excédant pas 120
+g par m2
+5212.
+Tissus de coton, écrus ou crémés sur
+11 00 écru, pesant plus de 120 g par m2
 21 00
-
+5402.
 Fils de multifilaments de polyamide,
 11 00 titrant de 220 à 5500 décitex
 19 00
 5402.
 Fils de filaments synthétiques (autres
 11 00 que les fils à coudre), en polyamide,
-19 00 écrus, blanchis ou matés en blanc, non
-45 00 texturés, simples, de 16,7 décitex ou
-51 00 moins, non conditionnés pour la vente
-au détail
+19 00 écrus, blanchis ou matés en blanc,
+45 00 non texturés, simples, de 16,7 décitex
+51 00 ou moins, non conditionnés pour la
+vente au détail
 5402.
 Fils de multifilaments de polyester,
 20 00 titrant de 220 à 5500 décitex
-
-38
-
-Emploi
-
-pour la fabrication de
-cordes, cordelettes,
-rubans et sangles
-
-10.—
-
-––.50
-
-631.012
-
-Ordonnance sur les allégements douaniers
-
-No du tarif
-
-Désignation de la marchandise
-
 5402.
 
 Cordura, fils texturés de polyamide,
@@ -3915,58 +3946,60 @@ Fils à haute ténacité en rayonne
 Monofilaments (élastomères) en
 11 00 polyuréthane, écrus, blanchis ou
 matés en blanc
-5404.
-Monofilaments synthétiques, d’une
-11 00/ longueur maximale de 1,5 m, même
-19 00 en bottes ou mélangés à d’autres
-fibres
-5404.
-Lames de polypropylène fibrillées
-90 00
-5407.
-
-Tissus obtenus à partir de fils à haute
-10 00 ténacité de nylon ou d'autres polyamides ou de polyester
 
 Emploi
-
-pour le retordage ou le
-tissage
-pour le retordage ou le
-tissage
-pour le guipage
-
-pour la fabrication de
-fils et cordes de caoutchouc, recouverts de
-textiles du numéro du
-tarif 5604.1000 ou de
-fils, ficelles et cordages
-du numéro du tarif 5607
-pour la fabrication de
-fils et cordes de caoutchouc, recouverts de
-textiles du numéro du
-tarif 5604.1000 ou de
-fils, ficelles et cordages
-du numéro du tarif 5607
-pour le guipage
-pour la fabrication
-d’ouvrages de brosserie, pinceaux, balais et
-plumeaux
-pour la fabrication de
-cordes, cordelettes,
-rubans et sangles
-pour la confection de
-couvertures de lits
-(autres que les couvertures chauffantes
-électriques) du numéro
-du tarif 6301 ou de
-linge de lit du numéro
-du tarif 6302
 
 Taux du droit
 Fr. par 100 kg
 brut
 
+broderie industrielle
+
+50.—
+
+broderie industrielle
+
+10.—
+
+broderie industrielle
+
+20.—
+
+pour la fabrication de
+cordes, cordelettes,
+rubans et sangles
+pour le guipage
+
+––.50
+
+pour la fabrication de
+cordes, cordelettes,
+rubans et sangles
+pour le retordage ou le
+tissage
+pour le retordage ou le
+tissage
+pour le guipage
+
+pour la fabrication de
+fils et cordes de caoutchouc, recouverts de
+textiles du numéro du
+tarif 5604.1000 ou de
+fils, ficelles et cordages
+du numéro du tarif
+5607
+pour la fabrication de
+fils et cordes de caoutchouc, recouverts de
+textiles du numéro du
+tarif 5604.1000 ou de
+fils, ficelles et cordages
+du numéro du tarif
+5607
+pour le guipage
+
+10.—
+
+––.50
 55.—
 40.—
 10.—
@@ -3976,10 +4009,6 @@ brut
 ––.10
 
 10.—
-30.—
-
-––.50
-––.10
 
 39
 
@@ -3991,7 +4020,21 @@ Régime général
 
 Désignation de la marchandise
 
+5404.
+
+Monofilaments synthétiques, d’une
+11 00/ longueur maximale de 1,5 m, même
+19 00 en bottes ou mélangés à d’autres
+fibres
+5404.
+Lames de polypropylène fibrillées
+90 00
 5407.
+
+5407.
+
+Tissus obtenus à partir de fils à haute
+10 00 ténacité de nylon ou d'autres polyamides ou de polyester
 
 Tissus de fils de filaments synthéti41 00 ques, écrus, blanchis, matés en blanc
 42 00 ou teints
@@ -4025,35 +4068,33 @@ Fils de fibres synthétiques disconti21 00 nues
 99 10
 99 20
 
-5510.
-
-11 00
-
-5512.
-
-Fils de fibres artificielles discontinues
-
-Tissus de fibres synthétiques dis11 00 continues contenant au moins 85 % en
-poids de fibres discontinues de
-polyester, écrus ou blanchis
-5512.
-Tissus de fibres synthétiques
-11 00 discontinues, écrus, blanchis ou teints
-19 10
-21 00
-29 10
-91 00
-99 10
-
 40
 
 Emploi
+
+pour la fabrication
+d’ouvrages de brosserie, pinceaux, balais et
+plumeaux
+pour la fabrication de
+cordes, cordelettes,
+rubans et sangles
+pour la confection de
+couvertures de lits
+(autres que les couvertures chauffantes
+électriques) du numéro
+du tarif 6301 ou de
+linge de lit du numéro
+du tarif 6302
+broderie industrielle
 
 Taux du droit
 Fr. par 100 kg
 brut
 
-broderie industrielle
+30.—
+
+––.50
+––.10
 
 100.—
 
@@ -4071,13 +4112,32 @@ fils et cordes de caoutchouc, recouverts de
 textiles du numéro du
 tarif 5604.1000 ou de
 fils, ficelles et cordages
-du numéro du tarif 5607
+du numéro du tarif
+5607
+
+––.10
+
+631.012
+
+O sur les allégements douaniers
+
+No du tarif
+
+Désignation de la marchandise
+
+Emploi
+
+5510.
+
+Fils de fibres artificielles discontinues
+
 pour la fabrication de
 fils et cordes de caoutchouc, recouverts de
 textiles du numéro du
 tarif 5604.1000 ou de
 fils, ficelles et cordages
-du numéro du tarif 5607
+du numéro du tarif
+5607
 pour la fabrication de
 supports pour abrasifs
 
@@ -4085,20 +4145,30 @@ supports pour abrasifs
 
 broderie industrielle
 
-––.10
-
-––.10
-
 50.—
 
-631.012
+11 00
 
-Ordonnance sur les allégements douaniers
+5512.
 
-No du tarif
+Tissus de fibres synthétiques dis11 00 continues contenant au moins 85 %
+en poids de fibres discontinues de
+polyester, écrus ou blanchis
+5512.
+Tissus de fibres synthétiques
+11 00 discontinues, écrus, blanchis ou teints
+19 10
+21 00
 
-Désignation de la marchandise
+Taux du droit
+Fr. par 100 kg
+brut
 
+––.10
+
+29 10
+91 00
+99 10
 Tissus de fibres synthétiques
 discontinues, écrus, blanchis ou teints,
 d’un poids par m2
@@ -4114,12 +4184,6 @@ Tissus en fibres discontinues de
 29 00
 11 00/
 29 00
-
-Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
 
 broderie industrielle
 pour la confection de
@@ -4142,7 +4206,24 @@ du tarif 6302
 
 Tissus de fibres synthétiques dis11 00 continues, contenant moins de 85 %
 12 00 en poids de ces fibres
+
+pour la fabrication de
+supports pour abrasifs
+
+––.10
+
+41
+
+631.012
+
+No du tarif
+
+Régime général
+
+Désignation de la marchandise
+
 5515.
+
 Autres tissus de fibres synthétiques
 11 10 discontinues, écrus, blanchis ou teints
 11 20
@@ -4176,11 +4257,34 @@ Rubans en tissu de fibres synthétiques
 Bonneterie de jute, imprégnée de
 91 00 caoutchouc naturel par immersion, en
 pièces
+5911.
+Etoffes pour cardes, avec intercalation
+10 00 ou recouvrement de caoutchouc ou de
+matières similaires
+6006.
+Autres étoffes de bonneterie de coton
+21 00
+23 00
 
-pour la fabrication de
-supports pour abrasifs
+6006.
 
-––.10
+Autres étoffes de bonneterie de fibres
+31 00 synthétiques
+33 00
+
+6210.
+
+Vêtements en nontissés de
+10 00 polypropylène ou de polyéthylène,
+à usage unique
+
+42
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
 
 broderie industrielle
 
@@ -4195,43 +4299,10 @@ fermetures à glissière
 pour la fabrication
 d’antidérapants pour
 tapis
-
-104.––
-38.—
-
-41
-
-631.012
-
-No du tarif
-
-Régime général
-
-Désignation de la marchandise
-
-Etoffes pour cardes, avec intercalation
-10 00 ou recouvrement de caoutchouc ou de
-matières similaires
-6006.
-Autres étoffes de bonneterie de coton
-21 00
-23 00
-
-Emploi
-
-Taux du droit
-Fr. par 100 kg
-brut
-
-5911.
-
 pour la fabrication de
 garnitures de cardes
 
-5. —
-––.10
-
-6006.
+104.––
 
 pour la confection de
 couvertures de lits
@@ -4249,6 +4320,98 @@ linge de lit du numéro
 du tarif 6302
 pour utilisation dans les
 hôpitaux et cliniques
+
+––.10
+
+38.—
+5. —
+
+––.10
+
+40.––
+
+631.012
+
+O sur les allégements douaniers
+
+No du tarif
+
+Désignation de la marchandise
+
+6307.
+
+Autres articles confectionnés
+90 99 en nontissés de polypropylène ou de
+polyéthylène, à usage unique
+6307.
+Masques d’hygiène ou masques
+90 99 chirurgicaux de type II ou IIR
+(norme européenne EN14683)
+6309.
+Articles de friperie en matières
+00 00 textiles, portant des traces appréciables d’usage et présentés en vrac ou
+en balles, sacs ou conditionnements
+similaires
+6403.
+Souliers
+19 00
+7019.
+
+Sacs-filtres en nontissé de polyester
+90 90 avec couches intermédiaires en fibres
+de verre
+7106.
+Argent, sous formes mi-ouvrées
+92 90
+7108.
+7110.
+7110.
+7113.
+
+13 00
+
+Or, sous autres formes mi-ouvrées
+
+Platine, sous formes brutes ou en
+11 00 poudre
+21 00
+29 00
+
+Palladium
+
+Articles de bijouterie ou de joaillerie
+11 00 et leurs parties, en argent
+
+7113.
+
+Articles de bijouterie ou de joaillerie
+19 00 et leurs parties, en autres métaux
+précieux
+7114.
+Articles d'orfèvrerie et leurs parties,
+11 90 en argent
+7114.
+7115.
+7204.
+
+Articles d’orfèvrerie et leurs parties,
+19 90 en autres métaux précieux
+90 20
+
+Autres ouvrages en or ou en platine
+
+Véhicules automobiles, usagés, en fer
+49 00 ou en acier
+7217.
+Fils en fer ou en aciers non alliés
+10 10
+
+Emploi
+
+Taux du droit
+Fr. par 100 kg
+brut
+
 pour utilisation dans les
 hôpitaux et cliniques
 
@@ -4280,138 +4443,14 @@ pour la fonte et la
 récupération des métaux précieux
 pour la fonte et la
 récupération des métaux précieux
-
-8.––
-
-Autres étoffes de bonneterie de fibres
-31 00 synthétiques
-33 00
-
-6210.
-
-Vêtements en nontissés de
-10 00 polypropylène ou de polyéthylène,
-à usage unique
-6307.
-Autres articles confectionnés
-90 99 en nontissés de polypropylène ou de
-polyéthylène, à usage unique
-6307.
-Masques d’hygiène ou masques
-90 99 chirurgicaux de type II ou IIR
-(norme européenne EN14683)
-6309.
-Articles de friperie en matières
-00 00 textiles, portant des traces appréciables d’usage et présentés en vrac ou
-en balles, sacs ou conditionnements
-similaires
-6403.
-Souliers
-19 00
-7019.
-
-Sacs-filtres en nontissé de polyester
-90 90 avec couches intermédiaires en fibres
-de verre
-7106.
-Argent, sous formes mi-ouvrées
-92 90
-7108.
-7110.
-7110.
-
-42
-
-13 00
-
-Or, sous autres formes mi-ouvrées
-
-Platine, sous formes brutes ou en
-11 00 poudre
-21 00
-29 00
-
-Palladium
-
-––.10
-
-40.––
-
-27.—
-
-8.––
-8.––
-8.––
-
-631.012
-
-Ordonnance sur les allégements douaniers
-
-No du tarif
-
-7113.
-
-Désignation de la marchandise
-
-Articles de bijouterie ou de joaillerie
-11 00 et leurs parties, en argent
-
-7113.
-
-Articles de bijouterie ou de joaillerie
-19 00 et leurs parties, en autres métaux
-précieux
-7114.
-Articles d'orfèvrerie et leurs parties,
-11 90 en argent
-7114.
-7115.
-
-Articles d’orfèvrerie et leurs parties,
-19 90 en autres métaux précieux
-90 20
-
-Autres ouvrages en or ou en platine
-
-7204.
-
-Véhicules automobiles, usagés, en fer
-49 00 ou en acier
-7217.
-Fils en fer ou en aciers non alliés
-10 10
-7225.
-Tôles magnétiques en acier au sili11 11/ cium,
-19 90 en feuilles ou en bandes, sans égard à
-la largeur
-7226.
-11 11/
-19 90
-7601.
-Aluminium sous forme brute
-20 00
-7605.
-Fils en aluminium
-21 00
-8408.
-
-Moteurs à piston, à allumage par
-20 10 compression (moteur diesel)
-
-8408.
-
-Moteurs diesel ou semi-diesel
-20 90 des types utilisés pour la propulsion
-de véhicules du chap. 87
-
-Emploi
-
+pour la fonte et la
+récupération des
+métaux précieux
 pour la fonte et la
 récupération des métaux précieux
 pour la fonte et la
-récupération des métaux précieux
-pour la fonte et la
-récupération des métaux précieux
+récupération des
+métaux précieux
 pour la fonte et la
 récupération des métaux précieux
 pour la fonte et la
@@ -4420,9 +4459,51 @@ pour découpage au
 shredder
 pour la fabrication de
 pointes en fil de fer
+
+8.––
+
+27.—
+
+8.––
+8.––
+8.––
+8.––
+8.––
+8.––
+8.––
+8.––
+exempt
+––.10
+
+43
+
+631.012
+
+No du tarif
+
+7225.
+
+7226.
+7601.
+7605.
+
+Régime général
+
+Désignation de la marchandise
+
+Tôles magnétiques en acier au sili11 11/ cium,
+19 90 en feuilles ou en bandes, sans égard à
+la largeur
+
+Taux du droit
+Fr. par 100 kg
+brut
+
 construction de parties
 électriques de machines
 et d’appareils
+
+—.20
 
 pour matriçage,
 laminage ou étirage
@@ -4438,31 +4519,39 @@ des machines, appareils
 et engins mécaniques
 du chap. 84
 
-Taux du droit
-Fr. par 100 kg
-brut
-
-8.––
-8.––
-8.––
-8.––
-8.––
-exempt
-––.10
-—.20
-
 10.—
+
+11 11/
+19 90
+20 00
+21 00
+
+Aluminium sous forme brute
+Fils en aluminium
+
+8408.
+
+Moteurs à piston, à allumage par
+20 10 compression (moteur diesel)
+
+8408.
+
+Moteurs diesel ou semi-diesel
+20 90 des types utilisés pour la propulsion
+de véhicules du chap. 87
+
+44
+
+Emploi
+
 —.60
 21.––
 
 21.––
 
-43
+O sur les allégements douaniers
 
 631.012
-
-Régime général
-
 Annexe 2
 (art. 8, al. 1 et 17, al. 3)
 
@@ -4484,6 +4573,12 @@ caprine et porcine, ainsi que les lapins et la volaille domestique.
 
 17
 
-44
-
 Inscrire l’emploi en vue duquel la marchandise a été taxée.
+
+45
+
+631.012
+
+46
+
+Régime général
