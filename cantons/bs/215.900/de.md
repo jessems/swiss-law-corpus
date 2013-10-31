@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "215.900"
 title: "Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im Kanton Basel-Stadt"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/224743/de"
+version: "2013-11-01"
+source: "https://www.lexfind.ch/tolv/14951/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3548"
 format: "pdf"
 ---
@@ -13,71 +13,79 @@ Obligationenrecht: Spezielle Erlasse
 
 215.900
 
-Regierungsratsbeschluss betreffend Allgemeinverbindlicherklärung von
-Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe
-im Kanton Basel-Stadt
-1)
-
-Vom 10. November 2009 (Stand 1. Juli 2013)
+Regierungsratsbeschluss betreffend
+Allgemeinverbindlicherklärung von Bestimmungen des
+Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im
+Kanton Basel-Stadt 1)
+Vom 10. November 2009 (Stand 1. November 2013)
 Der Regierungsrat des Kantons Basel-Stadt,
-gestützt auf Art. 7 Abs. 2 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Ge samtarbeitsverträgen vom 28. September 1956 2),
+gestützt auf Art. 7 Abs. 2 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September
+1956 2),
 beschliesst:
-§ 1
+
+§ 1.
 
 Gegenstand
 
-Die im Anhang wiedergegebenen Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im Kanton Basel-Stadt 2010–2013, abgeschlossen am 24. Juni 2009, werden allgemeinverbindlich erklärt.
+Die im Anhang wiedergegebenen Bestimmungen des Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im Kanton Basel-Stadt
+2010–2013, abgeschlossen am 24. Juni 2009, werden allgemeinverbindlich erklärt.
 1
 
-§ 2
+§ 2.
 
 Geltungsbereich
 
-Die Allgemeinverbindlicherklärung gilt für das Gipsergewerbe auf dem Gebiet des Kantons BaselStadt.
+Die Allgemeinverbindlicherklärung gilt für das Gipsergewerbe auf
+dem Gebiet des Kantons Basel-Stadt.
 2
-Die Allgemeinverbindlicherklärung gilt für alle im räumlichen Geltungsbereich erfassten Betriebe
-und Betriebsteile, die Gipserarbeiten ausführen oder ausführen lassen und zum Berufsbild der Gipserin
-oder des Gipsers gehören. Als Gipserarbeiten gelten: Wand-, Decken- und Bodenkonstruktionen, Verkleidungen, Isolationen aller Art, Innenund Aussenputze und Stukkaturen, Sanieren von Bauten und
-Schützen, von Bauteilen sowie von Werkstücken gegen physikalische und chemische Einflüsse und
-gegen gefährliche Werkstoffe.
+Die Allgemeinverbindlicherklärung gilt für alle im räumlichen Geltungsbereich erfassten Betriebe und Betriebsteile, die Gipserarbeiten
+ausführen oder ausführen lassen und zum Berufsbild der Gipserin
+oder des Gipsers gehören. Als Gipserarbeiten gelten: Wand-, Decken- und Bodenkonstruktionen, Verkleidungen, Isolationen aller
+Art, Innenund Aussenputze und Stukkaturen, Sanieren von Bauten
+und Schützen, von Bauteilen sowie von Werkstücken gegen physikalische und chemische Einflüsse und gegen gefährliche Werkstoffe.
 3
-Mit Ausnahme des kaufmännischen Personals, der Chauffeusen oder Chauffeure, Magazinerinnen
-oder Magaziner und der Berufsangehörigen in höherer leitender Stellung gilt die Allgemeinverbindlicherklärung für sämtliche in den oben genannten Betrieben beschäftigten Arbeitnehmerinnen und
-Arbeitnehmer, einschliesslich der Gruppenführerinnen und -führer, Vorarbeiterinnen und Vorarbeiter,
-Lernenden und Attestlernenden.
-4
-Die allgemeinverbindlich erklärten Bestimmungen des GAV über die Arbeits- und Lohnbedingungen
-im Sinne von Art. 2 Abs. 1 des Bundesgesetzes über die in die Schweiz entsandten Arbeitnehmerinnen
-und Arbeitnehmer sowie Art. 1 und 2 der dazugehörigen Verordnung gelten auch für Arbeitgeberinnen
-und Arbeitgeber mit Sitz in der Schweiz, aber ausserhalb des Kantons Basel-Stadt, sowie ihre Arbeit nehmerinnen und Arbeitnehmer, sofern sie im Kanton Basel-Stadt Arbeiten ausführen.
+Mit Ausnahme des kaufmännischen Personals, der Chauffeusen
+oder Chauffeure, Magazinerinnen oder Magaziner und der Berufsangehörigen in höherer leitender Stellung gilt die Allgemeinverbindlicherklärung für sämtliche in den oben genannten Betrieben beschäftigten Arbeitnehmerinnen und Arbeitnehmer, einschliesslich der Gruppenführerinnen und -führer, Vorarbeiterinnen und Vorarbeiter, Lernenden und Attestlernenden.
 1
-
-1)
-2)
 
 Vom Eidgenössischen Volkswirtschaftsdepartement genehmigt am 8. Dezember 2009.
+2)
 SR 221.215.311.
+1)
 
 1
-
-Obligationenrecht: Spezielle Erlasse
-
-§ 3
 
 215.900
 
+Gesamtarbeitsvertrag: Gipsergewerbe
+
+Die allgemeinverbindlich erklärten Bestimmungen des GAV über
+die Arbeits- und Lohnbedingungen im Sinne von Art. 2 Abs. 1 des
+Bundesgesetzes über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer sowie Art. 1 und 2 der dazugehörigen Verordnung gelten auch für Arbeitgeberinnen und Arbeitgeber mit Sitz in
+der Schweiz, aber ausserhalb des Kantons Basel-Stadt, sowie ihre
+Arbeitnehmerinnen und Arbeitnehmer, sofern sie im Kanton BaselStadt Arbeiten ausführen.
+4
+
+§ 3.
+
 Auflagen
 
-Über den Einzug und die Verwendung der Vollzugskostenbeiträge (Art. 23 GAV) und der Lastenausgleichsbeiträge (Art. 32.6 GAV) sind dem Amt für Wirtschaft und Arbeit Basel-Stadt jährlich die Abrechnung über die vergangene Geschäftsperiode sowie das Budget für die nächste Geschäftsperiode
-zuzustellen. Den Abrechnungen ist jeweils der Bericht einer anerkannten Revisionsstelle beizulegen.
-Die Führung der entsprechenden Kassen muss nach den von der Direktion für Arbeit des Staatssekretariats für Wirtschaft (SECO) aufgestellten Grundsätzen erfolgen und über das Ende der Allgemein verbindlicherklärung (AVE) hinaus fortgesetzt werden, soweit es die Erledigung pendenter oder anderer Fälle erfordert, die in die Geltungszeit der AVE fallen. Das AWA Basel-Stadt kann weitere Auskünfte und Unterlagen zur Einsichtnahme verlangen sowie auf Kosten der Vertragsparteien Überprüfungen vornehmen lassen.
+Über den Einzug und die Verwendung der Vollzugskostenbeiträge
+(Art. 23 GAV) und der Lastenausgleichsbeiträge (Art. 32.6 GAV)
+sind dem Amt für Wirtschaft und Arbeit Basel-Stadt jährlich die Abrechnung über die vergangene Geschäftsperiode sowie das Budget für
+die nächste Geschäftsperiode zuzustellen. Den Abrechnungen ist jeweils der Bericht einer anerkannten Revisionsstelle beizulegen. Die
+Führung der entsprechenden Kassen muss nach den von der Direktion für Arbeit des Staatssekretariats für Wirtschaft (SECO) aufgestellten Grundsätzen erfolgen und über das Ende der Allgemeinverbindlicherklärung (AVE) hinaus fortgesetzt werden, soweit es die Erledigung pendenter oder anderer Fälle erfordert, die in die Geltungszeit
+der AVE fallen. Das AWA Basel-Stadt kann weitere Auskünfte und
+Unterlagen zur Einsichtnahme verlangen sowie auf Kosten der Vertragsparteien Überprüfungen vornehmen lassen.
 1
 
-§ 4
+§ 4.
 
 Geltungsdauer
 
-Dieser Beschluss wird nach der Genehmigung durch den Bund und der anschliessenden Veröffentli chung im Kantonsblatt des Kantons Basel-Stadt am (1. Januar 2010) wirksam und gilt bis zum 31. Dezember 2013.
+Dieser Beschluss wird nach der Genehmigung durch den Bund und
+der anschliessenden Veröffentlichung im Kantonsblatt des Kantons
+Basel-Stadt am (1. Januar 2010) wirksam und gilt bis zum 31. Dezember 2013.
 1
 
 2
@@ -1060,3 +1068,51 @@ Im Streitfall sind die ordentlichen Gerichte am Sitz der PK in Basel
 zuständig. Es kommt ausschliesslich Schweizerisches Recht zur Anwendung.
 
 4
+
+Obligationenrecht: Spezielle Erlasse
+
+Anhang 7 215.900
+
+Regierungsratsbeschluss betreffend die Verlängerung der
+Allgemeinverbindlicherklärung des Gesamtarbeitsvertrages (GAV) für das Gipsergewerbe im Kanton BaselStadt 2010-2013, abgeschlossen am 24. Juni 2009
+Vom 10. September 2013 1 )
+Der Regierungsrat des Kantons Basel-Stadt,
+gestützt auf Art. 7 Abs. 2 des Bundesgesetzes über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen vom 28. September
+1956 2 ),
+beschliesst:
+§ 1.
+
+Gegenstand
+
+1
+
+Die Geltungsdauer der mit Regierungsratsbeschlüssen vom 10. November 2009, 20. Dezember 2011 und 23. April 2013 allgemeinverbindlich erklärten Bestimmungen des Gesamtarbeitsvertrages (GAV) für das
+Gipsergewerbe im Kanton Basel-Stadt 2010-2013, abgeschlossen am 24.
+Juni 2009, bzw. der Bestimmungen des Nachtrages 1 vom 26. August
+2011 und Anhang 6 vom 27. April 2012 zum Gesamtarbeitsvertrag für
+das Gipsergewerbe im Kanton Basel-Stadt 2010-2013 (publiziert im
+Kantonsblatt Nr. 96 vom 19. Dezember 2009, Nr. 6 vom 21. Januar 2012
+und Nr. 47 vom 22. Juni 2013) wird in unveränderter Form mit denselben
+Auflagen verlängert.
+§ 2.
+
+Geltungsdauer
+
+1
+
+Dieser Beschluss ist zu publizieren. Er wird nach der Genehmigung
+durch den Bund 3 ) am 1. November 2013 wirksam und gilt bis zum 31.
+Dezember 2015.
+
+1)
+
+Vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung WBF
+genehmigt am 10. 10. 2013.
+2)
+SR 221.225.311.
+3)
+Bei einer Genehmigung des Bundes bis zum 15. des Monats wird er am 1. Tag
+des auf die anschliessende Veröffentlichung im Kantonsblatt des Kantons BaselStadt folgenden Monats wirksam. Erfolgt die Genehmigung des Bundes nach
+dem 15. des Monats, wird er nach der anschliessenden Veröffentlichung im Kantonsblatt des Kantons Basel-Stadt am 1. Tag des übernächsten, auf die Genehmigung folgenden Monats wirksam.
+
+1
