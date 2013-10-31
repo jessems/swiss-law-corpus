@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "837.111"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Krankenversicherung"
 lang: "de"
-version: "2012-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.111/versions/1391/show_as_json"
+version: "2013-11-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/837.111/versions/1869/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/971"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Krankenversicher
 
 (V EG KVG)
 
-Vom 20.03.1996 (Stand 01.01.2012)
+Vom 20.03.1996 (Stand 01.11.2013)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -79,6 +79,28 @@ beschliesst:
 <sup>1</sup> Die Abteilung Gesundheitsdienste entscheidet über das Vorliegen medizinischer Gründe. Der gutheissende Entscheid gilt als Kostengutsprache. Die Kostengutsprache kann befristet werden.
 
 <sup>2</sup> Über die definitive Höhe der Kostenübernahme entscheidet die Abteilung Gesundheitsdienste nach Eingang der vollständigen Abrechnungsunterlagen.
+
+###### § 8a \* Rückgriffsrecht des Kantons
+
+<sup>1</sup> Das Departement Gesundheit und Soziales macht im Rahmen der gemäss Art. 41 und 49a KVG geleisteten Vergütungen das Rückgriffsrecht des Kantons gegenüber haftpflichtigen Dritten gemäss Art. 79a KVG geltend.
+
+###### § 8b \* Übertragung der Geltendmachung und Bewirtschaftung der Regressforderungen
+
+<sup>1</sup> Das Departement Gesundheit und Soziales kann die Geltendmachung und Bewirtschaftung der gemäss Art. 79a KVG dem Kanton zustehenden Regressforderungen durch vom Regierungsrat zu genehmigende Leistungsvereinbarung an Dritte übertragen.
+
+<sup>2</sup> Personendaten sind nur soweit zu bearbeiten, als dies zur Erfüllung der übertragenen Aufgaben erforderlich ist. Die oder der mit der Ausübung dieser Funktion betraute Dritte ist zu verpflichten, den Schutz und die Sicherheit der anvertrauten Personendaten zu gewährleisten. Sie oder er ist zudem zur Vermeidung von Interessenkollisionen mit anderen Dritten zu verpflichten.
+
+<sup>3</sup> Die oder der beauftragte Dritte hat insbesondere folgende Aufgaben zu erfüllen:
+
+- a) Ermittlung des haftpflichtrechtlichen Sachverhalts,
+- b) Einholung von Auskünften und Akten bei Dritten, wenn dies zur Aufgabenerfüllung erforderlich ist,
+- c) Bewirtschaftung von Regressforderungen im Hinblick auf deren Verjährung,
+- d) Führung von Vergleichsverhandlungen und Abschluss von Vergleichsvereinbarungen mit den Schuldnerinnen und Schuldnern,
+- e) Führung von haftpflichtrechtlichen Prozessen mit Zustimmung des Departements Gesundheit und Soziales,
+- f) Inkasso, Mahnung und Vollstreckung der Regressforderungen,
+- g) Abschreibung von nicht realisierbaren Regressforderungen,
+- h) Übermittlung der Nettoregresseinnahmen an das Departement Gesundheit und Soziales,
+- i) regelmässige Berichterstattung an das Departement Gesundheit und Soziales.
 
 # 4. Prämienverbilligung
 
@@ -238,6 +260,8 @@ Gut
 | 09.11.2011 | 01.01.2012 | Titel 4<sup>bis</sup> | eingefügt | 2011/6-24 |
 | 09.11.2011 | 01.01.2012 | § 16a | eingefügt | 2011/6-24 |
 | 09.11.2011 | 01.01.2012 | § 16b | eingefügt | 2011/6-24 |
+| 26.06.2013 | 01.11.2013 | § 8a | eingefügt | 2013/6-05 |
+| 26.06.2013 | 01.11.2013 | § 8b | eingefügt | 2013/6-05 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -253,6 +277,8 @@ Gut
 | § 6 Abs. 3 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 445 |
 | § 7 Abs. 2 | 10.08.2005 | 01.09.2005 | geändert | 2005 S. 445 |
 | § 8 | 10.08.2005 | 01.09.2005 | totalrevidiert | 2005 S. 445 |
+| § 8a | 26.06.2013 | 01.11.2013 | eingefügt | 2013/6-05 |
+| § 8b | 26.06.2013 | 01.11.2013 | eingefügt | 2013/6-05 |
 | § 9 Abs. 2 | 18.02.2003 | 30.03.2003 | geändert | 2003 S. 65 |
 | § 10a | 11.01.2006 | 01.01.2006 | eingefügt | 2006 S. 13 |
 | § 10b | 11.01.2006 | 01.01.2006 | eingefügt | 2006 S. 13 |
