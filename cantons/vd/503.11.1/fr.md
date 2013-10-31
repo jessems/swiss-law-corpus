@@ -1,611 +1,292 @@
 ---
 jurisdiction: "VD"
 number: "503.11.1"
-title: "ARRÊTÉ sur les tirs"
+title: "RÈGLEMENT sur les tirs"
 lang: "fr"
-version: "1991-07-01"
-source: "https://www.lexfind.ch/tolv/94447/fr"
+version: "2013-11-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/503.11.1?id=3cbfde5c-38c8-4887-9f4e-e237144a7c71"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18734"
-format: "pdf"
+format: "portal-html"
 ---
 
-Adopté le 17.05.1946, entrée en vigueur le 01.06.1946 - Etat au 01.04.2004 (en vigueur)
+RÈGLEMENT
 
-ARRÊTÉ
 sur les tirs
-(ATirs)
 
-503.11.1
+(RTirs)
 
-du 17 mai 1946
+du 30 octobre 2013
 
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
 
-vu le préavis du Département militaire et des assurances A, désigné dans le présent arrêté par "département"
-arrête
+vu le préavis du Département de la sécurité et de l'environnement[^1]
 
-Art. 1
-1
+arrêté
 
-Le présent arrêté concerne la police des tirs, les sociétés de tir et l'application, dans le canton de Vaud, de l'ordonnance du
-Conseil fédéral du 29 novembre 1935, modifiée par l'arrêté du Conseil fédéral du 8 juin 1942 sur le tir hors du service,
-désignée dans le présent arrêté par «ordonnance fédérale» A.
+###### Art. 1
 
-Chapitre I
+<sup>1</sup> Le présent règlement concerne la police des tirs, les sociétés de tir et l'application, dans le Canton de Vaud, de l'ordonnance du Conseil fédéral du 5 décembre 2003 sur le tir hors du service[^2] et de l'ordonnance du Département fédéral de la défense, de la protection de la population et des sports (DDPS) du 11 décembre 2003 sur les officiers fédéraux de tir et les commissions cantonales de tirs, désignées dans le présent règlement par "ordonnances fédérales".
 
-Autorités et organes de surveillance
+# Chapitre I Autorités et organes de surveillance
 
-Art. 2
-1
+###### Art. 2
 
-Le Département militaire et des assurances Aest "l'autorité militaire cantonale" au sens de l'ordonnance fédérale.
+<sup>1</sup> Le service en charge des affaires militaires (ci-après : le service)[^1] est "l'autorité militaire cantonale" au sens des ordonnances fédérales.
 
-2
+<sup>2</sup> Il surveille, d'une façon générale, les tirs et les sociétés de tir et exécute les tâches définies à l'article 34 de l'ordonnance fédérale du 5 décembre 2003[^2] .
 
-Il surveille, d'une façon générale, les tirs et les sociétés de tir et exécute les tâches définies à l'article 32 de l'ordonnance
-fédérale B.
-3
+<sup>3</sup> Il dispose, à cet effet :
 
-Il dispose, à cet effet:
-a. des officiers fédéraux de tir, dans la mesure fixée par l'ordonnance fédérale;
-b. des commissions cantonales de tir;
-c. des autorités communales;
-d. des préfets.
+- a. des officiers fédéraux de tir, dans la mesure fixée par l'ordonnance fédérale ;
+- b. des commissions cantonales de tir ;
+- c. des autorités communales ;
+- d. des préfets.
 
-Art. 3
-1
+###### Art. 3
 
-Il y a, pour le canton, plusieurs commissions cantonales de tir, dont le nombre est fixé par le département, d'entente avec
-l'officier fédéral de tir.
-Art. 4
-1
+<sup>1</sup> Il y a, pour le canton, plusieurs commissions cantonales de tir, dont le nombre est fixé par le service, d'entente avec l'officier fédéral de tir.
 
-Le département fixe le nombre des membres de chacune des commissions cantonales de tir. Il nomme, d'entente avec
-l'officier fédéral de tir, le président et les membres de ces commissions. Il attribue à chacun de ces membres la surveillance
-de sociétés déterminées.
+###### Art. 4
 
-Chapitre II
+<sup>1</sup> Le service fixe le nombre des membres de chacune des commissions cantonales de tir. Il nomme, d'entente avec l'officier fédéral de tir, le président et les membres de ces commissions. Les présidents des commissions attribuent à chacun des membres la surveillance de sociétés déterminées.
 
-Tir obligatoire hors de la commune de domicile
+# Chapitre II Sociétés de tir
 
-Art. 5
-1
+###### Art. 5
 
-La demande d'autorisation d'effectuer le tir obligatoire hors de la commune de domicile doit être adressée, par le tireur
-lui-même, au département, par l'intermédiaire du membre de la commission cantonale de tir désigné pour surveiller la
-société de tir du domicile du tireur.
-Art. 6
-1
+<sup>1</sup> Les statuts des sociétés de tir, ainsi que les modifications de ces statuts, doivent être approuvés par le service.
 
-Le tir effectué sans autorisation préalable hors de la commune de domicile du tireur n'est pas considéré comme valable.
+<sup>2</sup> Les projets de statuts et de modifications des statuts sont transmis par les sociétés de tir à la Société vaudoise des carabiniers qui préavise et fait suivre le dossier au service, par le biais du membre compétent d'une commission cantonale de tir, le président de cette commission, puis l'officier fédéral de tir (voie de service).
 
-2
+<sup>3</sup> Le service transmet une copie des statuts à la Société vaudoise des carabiniers.
 
-Le chef de section militaire appelé à viser un tel tir s'y refusera et transmettra le livret de tir et le livret de service de
-l'intéressé au département.
+###### Art. 6
 
-Chapitre III
+<sup>1</sup> La dissolution d'une société de tir doit être portée à la connaissance du service dans le délai d'un mois par les soins du dernier comité.
 
-Sociétés de tir
+<sup>2</sup> En cas de dissolution d'une société de tir, le service informe la Société vaudoise des carabiniers, l'unité organisationnelle Tir et activités hors du service des Forces terrestres (SAT), l'officier fédéral de tir compétent, le membre compétent de la commission cantonale concernée et le président de cette commission.
 
-Art. 7
-1
-2
+###### Art. 7
 
-Les statuts des sociétés de tir, ainsi que les modifications de ces statuts, doivent être approuvés par le département.
+<sup>1</sup> Lorsque dans une commune le nombre des tireurs astreints au tir obligatoire est insuffisant pour qu'une société puisse être constituée (art. 19 de l'ordonnance fédérale du 5 décembre 2003[^2]), les tireurs se rattachent individuellement aux sociétés de tir des communes voisines. Ces sociétés ne peuvent en ce cas refuser l'admission de tireurs domiciliés hors de la commune que pour les justes motifs prévus à l'article 21 de l'ordonnance fédérale du 5 décembre 2003 .
 
-Les projets de statuts et de modifications des statuts sont transmis par les sociétés de tir au département par la voie du
-service, soit le membre compétent d'une commission cantonale de tir, le président de cette commission, puis l'officier
-fédéral de tir.
+# Chapitre III Police des tirs et rapports de tir
 
-503.11.1
+###### Art. 8
 
-A. tirs
+<sup>1</sup> Chaque année, avant le début des tirs, le comité de la société de tir doit procéder à une inspection minutieuse des installations de tir.
 
-Art. 8
-1
+<sup>2</sup> Le comité signale immédiatement à la commission cantonale de tir, par la voie du service, toutes les défectuosités qu'il constate ainsi que toute autre cause de danger pour la sécurité publique, celle des tireurs et des marqueurs.
 
-La dissolution d'une société de tir doit être portée à la connaissance du département dans le délai d'un mois par les soins
-du dernier comité.
-Art. 9
-1
+###### Art. 9
 
-Lorsque dans une commune le nombre des tireurs astreints au tir obligatoire est insuffisant pour qu'une société puisse être
-constituée (ordonnance fédérale, art. 6, lettre d et art. 8), les tireurs se rattachent individuellement aux sociétés de tir des
-communes voisines. Ces sociétés ne peuvent en ce cas refuser l'admission de tireurs domiciliés hors de la commune que
-pour les justes motifs prévus à l'article 12 de l'ordonnance fédérale A.
+<sup>1</sup> Le comité doit communiquer et saisir dans le système informatique de l'Administration de la fédération et des sociétés (AFS), au moins 14 jours avant le premier exercice de tir mais au plus tard avant le 10 avril tout exercice de tir (notamment tir obligatoire, concours de sections en campagne, cours de jeunes tireurs) aux instances suivantes :
 
-Chapitre IV
+- a. au membre de la commission cantonale de tir chargé de la surveillance de la société ;
+- b. au président de cette commission cantonale de tir ;
+- c. à l'officier fédéral de tir de l'arrondissement ;
+- d. à la municipalité de la commune sur le territoire de laquelle est située la place de tir.
 
-Police des tirs et rapports de tir
+<sup>2</sup> Si une saisie postérieure au 10 avril doit être modifiée, le comité l'annonce immédiatement au membre de la commission cantonale de tir pour modification dans l'AFS. Avant le rapport d'instruction de la commission cantonale de tir, les sociétés de tir ne peuvent organiser des exercices de tir qu'avec l'autorisation du président de la commission cantonale de tir concernée.
 
-Art. 10
-1
+###### Art. 10
 
-Chaque année, avant le début des tirs, le comité de la société de tir doit procéder à une inspection minutieuse des
-installations de tir.
-2
+<sup>1</sup> Avant chaque journée de tir, le comité s'assure du parfait état d'entretien et de fonctionnement des installations de tir.
 
-Le comité signale immédiatement au département, par la voie du service, toutes les défectuosités qu'il constate ainsi que
-toute autre cause de danger pour la sécurité publique, celle des tireurs et des marqueurs.
-Art. 11
-1
+<sup>2</sup> D'entente avec la municipalité, il prend les mesures nécessaires pour la fermeture des routes, chemins et sentiers situés dans la zone dangereuse. Cette fermeture s'opère au moyen de barrières, d'écriteaux, de drapeaux et de sacs rouges et blancs bien visibles.
 
-Le comité doit communiquer au moins huit jours d'avance les jours et heures fixés pour tout exercice de tir (notamment tir
-obligatoire, concours de sections en campagne, cours de jeunes tireurs) aux autorités et officiers suivants:
-1. au membre de la commission cantonale de tir chargé de la surveillance de la société;
-2. au président de cette commission cantonale de tir;
-3. à l'officier fédéral de tir de l'arrondissement;
-4. à la municipalité de la commune sur le territoire de laquelle est située la place de tir.
-2
+<sup>3</sup> Les routes cantonales ne peuvent être fermées qu'avec l'autorisation du département en charge des routes[^1] .
 
-Ces avis sont donnés au moyen d'une formule spéciale fournie par le département.
+###### Art. 11
 
-Art. 12
-1
+<sup>1</sup> Le comité prend toutes les dispositions nécessaires pour assurer la bonne marche des tirs. Il est tenu notamment :
 
-Avant chaque journée de tir, le comité s'assure du parfait état d'entretien et de fonctionnement des installations de tir.
+- a. de veiller à ce que les tirs soient dirigés par des moniteurs certifiés et inscrits dans l'AFS ;
+- b. d'assurer l'instruction des marqueurs et des secrétaires ;
+- c. de fournir des blouses rouges aux marqueurs pour les cibleries de campagne ;
+- d. de veiller, pendant les tirs, à ce que les moniteurs, les secrétaires et les personnes chargées de la gérance des munitions soient constamment présentes.
 
-2
+###### Art. 12
 
-D'entente avec la municipalité, il prend les mesures nécessaires pour la fermeture des routes, chemins et sentiers situés
-dans la zone dangereuse. Cette fermeture s'opère au moyen de barrières, d'écriteaux et de drapeaux rouges bien visibles.
-3
+<sup>1</sup> Le comité contrôle minutieusement l'emploi des cartouches et en tient un décompte.
 
-Les routes cantonales ne peuvent être fermées qu'avec l'autorisation du Département des travaux publics.
+<sup>2</sup> Il prend les mesures nécessaires pour qu'aucun tireur ne puisse en emporter.
 
-Art. 13
-1
+###### Art. 13
 
-Le comité prend toutes les dispositions nécessaires pour assurer la bonne marche des tirs. Il est tenu notamment:
-a. de veiller à ce que les tirs soient dirigés par des moniteurs capables;
-b. d'assurer l'instruction des marqueurs et des secrétaires;
-c. de fournir des blouses rouges aux marqueurs pour les cibleries de campagne;
-d. de veiller, pendant les tirs, à ce que les moniteurs, les secrétaires et les personnes chargées de la gérance des
-munitions soient constamment présentes.
+<sup>1</sup> Le comité est responsable de l'ordre et de la discipline pendant les tirs.
 
-Art. 14
-1
+<sup>2</sup> Il veille à ce que les prescriptions concernant la direction et le commandement des exercices de tir soient strictement observées.
 
-Le comité doit contrôler minutieusement l'emploi des cartouches.
+###### Art. 14
 
-2
+<sup>1</sup> Le comité prend toutes les dispositions propres à prévenir les accidents et à assurer la sécurité du tireur, des marqueurs et du public.
 
-Il prend les mesures nécessaires pour qu'aucun tireur ne puisse en emporter.
+<sup>2</sup> Ces mesures sont notamment les suivantes :
 
-Art. 15
-1
+- a. les armes sont inspectées à l'arrivée et au départ de l'installation de tir ;
+- b. les armes se trouvant dans le stand ou sur la place de tir sont sécurisées conformément aux prescriptions en vigueur ;
+- c. tout maniement d'arme anormal ou inutile est interdit ;
+- d. les personnes qui ne sont pas en train de tirer se tiennent en arrière de la ligne de feu ;
+- e. il est interdit de laisser tirer quiconque n'est pas de sang-froid ;
+- f. les marqueurs des cibleries de campagne portent leurs blouses rouges ; ils doivent être bien abrités et ils sont tenus de signaler, d'avance, leur sortie de l'abri en montrant un drapeau rouge ;
+- g. pendant toute la durée du tir, un sac rouge et blanc est hissé dans les environs de l'installation de tir selon les indications de l'officier de tir ;
+- h. sur les places de tir de campagne, les signaux : "commencez le feu" et "cessez le feu" sont donnés très distinctement et régulièrement ; si le cornet ne s'entend pas bien, des sonneries doivent être installées.
 
-Le comité est responsable de l'ordre et de la discipline pendant les tirs.
+###### Art. 15
 
-2
+<sup>1</sup> Le membre de la commission cantonale de tir chargé de la surveillance de la société, le président de cette société, le moniteur présent ou l'officier fédéral de tir peuvent interdire un tir considéré comme dangereux.
 
-Il veille à ce que les prescriptions concernant la direction et le commandement des exercices de tir soient strictement
-observées.
-Art. 16
-1
+<sup>2</sup> Dans ce cas, un rapport motivé écrit est transmis au service.
 
-Le comité prend toutes les dispositions propres à prévenir les accidents et à assurer la sécurité du tireur, des marqueurs et
-du public.
+<sup>3</sup> Si le service prononce une interdiction de tir se prolongeant au-delà du tir suivant, il en informe l'officier fédéral.
 
-Défense et protection de la population
-2
+###### Art. 16
 
-503.11.1
+<sup>1</sup> Le comité de la société de tir est tenu de signaler au service, par la voie du service :
 
-Ces mesures sont notamment les suivantes:
-a. les armes sont inspectées à l'arrivée et au départ de la place de tir;
-b. les armes se trouvant dans le stand ou sur la place de tir ont la culasse mobile retirée, l'anneau tourné
-horizontalement;
-c. tout maniement d'arme anormal ou inutile est interdit;
-d. les personnes qui ne sont pas en train de tirer se tiennent en arrière de la ligne de feu;
-e. il est interdit de laisser tirer quiconque n'est pas de sang-froid;
-f. les marqueurs des cibleries de campagne portent leurs blouses rouges; ils doivent être bien abrités et ils sont
-tenus de signaler, d'avance, leur sortie de l'abri en montrant un drapeau rouge;
-g. pendant toute la durée du tir, un drapeau rouge est hissé sur la butte ou sur une hauteur voisine;
-h. sur les places de tir de campagne, les signaux: «commencez le feu» et «cessez le feu» sont donnés très
-distinctement et régulièrement; si le cornet ne s'entend pas bien, des sonneries doivent être installées.
+- a. les cas de désordre survenus à l'occasion des tirs et notamment les coups de feu tirés en dehors des lignes de tir ;
+- b. les tirs qui n'ont pas été organisés dans les formes prévues par le présent règlement.
 
-Art. 17
-1
+<sup>2</sup> La police est tenue de faire rapport au service sur les cas désignés ci-dessus dont elle a connaissance.
 
-Le membre de la commission cantonale de tir chargé de la surveillance de la société, le président de cette société ou
-l'officier fédéral de tir peuvent interdire un tir considéré comme dangereux.
-2
+###### Art. 17
 
-Dans ce cas, un avis doit être donné immédiatement au département, par télégraphe ou téléphone. Cet avis est aussitôt
-confirmé par un rapport écrit et motivé.
-Art. 18
-1
+<sup>1</sup> Indépendamment de ce qui est prévu à l'article 72 de l'ordonnance du DDPS du 11 décembre 2003 et s'agissant des rapports sur les exercices de tir ainsi que du contrôle des tirs obligatoires, le comité est chargé d'inscrire tous les résultats du programme obligatoire et du tir en campagne dans les livrets de performance des tireurs astreints à ces tirs.
 
-Le comité de la société de tir est tenu de signaler au département, par la voie du service:
-a. les cas de désordre survenus à l'occasion des tirs et notamment les coups de feu tirés en dehors des lignes de tir;
-b. les tirs qui n'ont pas été organisés dans les formes prévues par le présent arrêté.
+# Chapitre IV Installations de tir
 
-2
+###### Art. 18
 
-La gendarmerie est tenue de faire rapport au département sur les cas désignés ci-dessus dont elle a connaissance.
+<sup>1</sup> Aucune installation de tir ne peut être utilisée sans l'autorisation du service.
 
-Art. 19
-1
+###### Art. 19
 
-Indépendamment de ce qui est prévu à l'article 18 de l'ordonnance fédérale, les rapports sur les exercices de tir ainsi que le
-contrôle des tirs obligatoires sont soumis aux règles suivantes:
-a. immédiatement après le dernier exercice de l'année, le comité de la société de tir envoie au membre de la
-commission cantonale de tir chargé de la surveillance de la société la liste des hommes astreints au tir qui n'ont
-pas rempli les conditions du programme obligatoire (restés);
-b. le comité est chargé d'inscrire tous les résultats du programme obligatoire et du tir en campagne dans les livrets
-de tir des sociétaires astreints à ces tirs; il envoie ces livrets, avec les livrets de service, au chef de section du
-domicile des tireurs, dans le délai fixé; cet envoi est accompagné d'un état nominatif établi sur une formule
-spéciale fournie par le département;
-c. le chef de section certifie, dans le livret de service, l'exécution du tir obligatoire au moyen d'un timbre fourni
-par le département;
-d. le chef de section inscrit sur l'état nominatif fourni par le comité de la société les grades et incorporations
-militaires des tireurs et il l'adresse ensuite au département;
-e. avant de renvoyer les livrets de service et de tir aux intéressés, le chef de section vérifie si l'incorporation est
-inscrite dans les deux livrets.
+<sup>1</sup> Deux ou plusieurs communes voisines peuvent, avec l'autorisation du service, utiliser la même installation de tir.
 
-Chapitre V
+###### Art. 20
 
-Places de tir
+<sup>1</sup> Lorsqu'une commune ou une société de tir veut établir une installation de tir, elle en avise le service par la voie du service ; l'avis doit être accompagné d'un plan des installations projetées.
 
-Art. 20
-1
+<sup>2</sup> Si le projet émane d'une société de tir, il doit être transmis par l'intermédiaire de la municipalité, qui l'accompagne d'un préavis motivé.
 
-Aucune place de tir ne peut être utilisée sans l'autorisation du département.
+<sup>3</sup> Les dispositions des alinéas qui précèdent sont applicables à tout projet de modification d'une installation de tir.
 
-Art. 21
-1
+###### Art. 21
 
-Deux ou plusieurs communes voisines peuvent, avec l'autorisation du département, utiliser la même place de tir.
+<sup>1</sup> Le service fait examiner l'emplacement et statue sur son admission, d'entente avec l'officier fédéral de tir, en déterminant les conditions de celle-ci ; le tout sous réserve des oppositions pouvant être formulées au cours de l'enquête prévue aux articles suivants.
 
-Art. 22
-1
+<sup>2</sup> Si l'emplacement est admis par le service, la municipalité dépose à la centrale des autorisation du canton (CAMAC) une demande d'enquête.
 
-Lorsqu'une commune ou une société de tir veut établir une place de tir, elle en avise le département par la voie du service;
-l'avis doit être accompagné d'un plan des installations projetées.
-2
+<sup>3</sup> Les dispositions légales régissant l'aménagement du territoire s'appliquent à la procédure d'enquête pour la construction des installations de tir.
 
-Si le projet émane d'une société de tir, il doit être transmis par l'intermédiaire de la municipalité, qui l'accompagne d'un
-préavis motivé.
-3
+###### Art. 22
 
-Les dispositions des alinéas qui précèdent sont applicables à tout projet de modification d'une place de tir ou de ses
-installations.
+<sup>1</sup> L'autorisation accordée par le service d'utiliser une installation de tir laisse subsister entière la responsabilité de la société de tir ou de ses membres en cas d'accident ou de dommage imputable à leur imprudence ou à leur négligence.
 
-503.11.1
+<sup>2</sup> Elle laisse intact le droit de l'administration cantonale de prescrire ultérieurement des travaux de protection complémentaires, si l'expérience en démontre la nécessité.
 
-A. tirs
+###### Art. 23
 
-Art. 23
-1
+<sup>1</sup> L'autorisation d'établir une place de tir ne porte pas atteinte au droit des tiers de s'opposer à cette installation par la voie des tribunaux pour des motifs de droit privé.
 
-Le département fait examiner l'emplacement et statue sur son admission, d'entente avec l'officier fédéral de tir, en
-déterminant les conditions de celle-ci; le tout sous réserve des oppositions pouvant être formulées au cours de l'enquête
-prévue aux articles suivants.
-Art. 24
-1
+###### Art. 24
 
-Si l'emplacement est admis, la municipalité adresse au préfet une demande d'enquête, accompagnée:
-a. d'un extrait du plan cadastral indiquant à l'échelle l'emplacement des tireurs et celui de la ciblerie;
-b. du rapport d'inspection, indiquant les installations de protection prévues.
+<sup>1</sup> Les demandes d'application de la loi fédérale du 20 juin 1930 sur l'expropriation[^3] doivent être adressées par l'intermédiaire de l'officier fédéral de tir au service qui les fait suivre au département fédéral en charge des affaires militaires[^1].
 
-2
+# Chapitre V Sociétés d'abbayes
 
-Le département peut ordonner la mise à l'enquête des projets de modification des places de tir dans les cas où il juge cette
-mesure utile.
-Art. 25
-1
+###### Art. 25
 
-L'enquête est ouverte par un avis inséré trois fois dans la «Feuille des avis officiels du canton de Vaud» et affiché dans la
-ou les communes intéressées. Le plan et le rapport d'inspection sont déposés à la préfecture à la disposition du public
-pendant trente jours à partir de l'affichage.
-2
+<sup>1</sup> Les sociétés d'abbayes sont soumises aux dispositions du présent chapitre, ainsi qu'aux articles 8 à 16, 18, 20 à 23 et 34 à 36 du présent règlement, sous les réserves suivantes :
 
-Les oppositions, qui doivent être formulées par écrit, sont reçues par la préfecture durant ce même délai.
+- a. les communications prévues aux articles 8, alinéa 2 et 16, alinéa 1 se font par l'intermédiaire du préfet et non par la voie du service ;
+- b. un tir considéré comme dangereux peut être interdit par la municipalité de la commune sur le territoire de laquelle est située l'installation de tir ou par le préfet, ainsi que par les personnes désignées à l'article 15, alinéa 1.
 
-Art. 26
-1
+<sup>2</sup> Les sociétés d'abbayes sont tenues de déposer leurs statuts auprès du service.
 
-A l'expiration du délai, le préfet transmet tout le dossier au département, qui charge la municipalité de chercher une
-entente avec les opposants, statue sur les oppositions, à défaut d'entente, et décide si, et le cas échéant, à quelles conditions
-l'usage de la place de tir est autorisé.
-2
+###### Art. 26
 
-Cette décision est communiquée à la municipalité et aux opposants, par l'intermédiaire du préfet.
+<sup>1</sup> Les sociétés d'abbayes font parvenir au service, par l'intermédiaire de la Fédération des abbayes vaudoises, leur plan de tir pour l'année en cours, en trois exemplaires, accompagné des commandes de munitions.
 
-Art. 27
-1
+<sup>2</sup> Une circulaire annuelle de la Fédération des abbayes vaudoises donne tous les détails quant à la date fixée pour le dépôt des plans, le nombre et le genre de cibles admis.
 
-L'autorisation accordée par le département d'utiliser une place de tir laisse subsister entière la responsabilité de la société
-de tir ou de ses membres en cas d'accident ou de dommage imputable à leur imprudence ou à leur négligence.
-2
+###### Art. 27
 
-Elle laisse intact le droit du département de prescrire ultérieurement des travaux de protection complémentaires, si
-l'expérience en démontre la nécessité.
-Art. 28
-1
+<sup>1</sup> En règle générale, les plans de tir doivent être établis sur la base des plans de tir types publiés par le service et la société vaudoise des carabiniers.
 
-L'autorisation d'établir une place de tir ne porte pas atteinte au droit des tiers de s'opposer à cette installation par la voie
-des tribunaux pour des motifs de droit privé.
-Art. 29
-1
+<sup>2</sup> Le service peut exiger la modification d'un plan de tir.
 
-Les demandes d'application de la loi fédérale du 20 juin 1930 sur l'expropriation doivent être adressées par l'intermédiaire
-de l'officier fédéral de tir au département qui les fait suivre au Département militaire fédéral.
+<sup>3</sup> Une fois approuvé par le service, un plan de tir ne peut plus faire l'objet d'aucune modification.
 
-Chapitre VI
+###### Art. 28
 
-Sociétés d'abbayes
+<sup>1</sup> Le comité de la société d'abbaye est responsable envers les autorités fédérales et cantonales de l'emploi réglementaire de la munition livrée et de la reddition des munitions non utilisées.
 
-Art. 30
-1
+###### Art. 29
 
-Les sociétés d'abbayes sont soumises aux dispositions du présent chapitre, ainsi qu'aux articles 10 à 18, 20, 22 à 28, 39 à
-42, 44 et 45 du présent arrêté, sous les réserves suivantes:
-a. les communications prévues aux articles 10, alinéa 2 et 18, alinéa 1 se font par l'intermédiaire du préfet et non
-par la voie du service;
-b. les jours et heures fixés pour les tirs ne sont communiqués qu'à la municipalité de la commune sur le territoire
-de laquelle est située la place de tir (art. 11);
-c. un tir considéré comme dangereux peut être interdit par la municipalité de la commune sur le territoire de
-laquelle est située la place de tir ou par le préfet, et non par les personnes désignées à l'article 17, alinéa 1.
-2
+<sup>1</sup> Le service peut exiger la restitution immédiate de la munition à l'office qui l'a livrée, si les circonstances rendent cette mesure nécessaire.
 
-Les sociétés d'abbayes sont tenues de déposer leurs statuts auprès du département.
+###### Art. 30
 
-Art. 31
-1
+<sup>1</sup> Les cibarres et secrétaires doivent être assurés contre les accidents de tir auprès de l'assurance contre les accidents des sociétés suisses de tir ou auprès d'une autre compagnie suisse d'assurance contre les accidents.
 
-Les sociétés d'abbayes font parvenir au département, par l'intermédiaire de la fédération des abbayes vaudoises, leur plan
-de tir pour l'année en cours, en deux exemplaires, accompagné des commandes de cartouches à prix réduits.
-2
+###### Art. 31
 
-Une circulaire annuelle donne tous les détails quant à la date fixée pour le dépôt des plans, le nombre et le genre de cibles
-admis ainsi que la dotation de cartouches accordée.
+<sup>1</sup> Le service peut, en cas de contravention aux dispositions du présent règlement applicables aux sociétés d'abbayes, retirer à une société l'attribution de cartouches, soit à titre temporaire, soit définitivement.
 
-Défense et protection de la population
+# Chapitre VI Sociétés de tir aux armes de petit calibre
 
-503.11.1
+###### Art. 32
 
-Art. 32
-1
+<sup>1</sup> Les sociétés de tir aux armes de petit calibre sont soumises aux dispositions du présent règlement êté dans la même mesure que les sociétés d'abbayes.
 
-En règle générale, les plans de tir doivent être établis sur la base des plans de tir types publiés par le département et la
-société vaudoise des carabiniers.
-2
+<sup>2</sup> Elles sont tenues de déposer leurs statuts auprès du service.
 
-Le département peut exiger la modification d'un plan de tir.
+###### Art. 33
 
-3
+<sup>1</sup> Exceptionnellement, des tirs aux armes portatives et de poing avec appareil réducteur ou aux armes de petit calibre peuvent être organisés par des sociétés sur des places de tir privées ou occasionnelles, moyennant une autorisation spéciale du service.
 
-Une fois approuvé par le département, un plan de tir ne peut plus faire l'objet d'aucune modification.
+<sup>2</sup> Les demandes d'autorisation doivent être accompagnées du préavis de la municipalité. Le service statue après avoir fait inspecter les installations de protection.
 
-Art. 33
-1
+# Chapitre VII Police générale des tirs
 
-Le comité de la société d'abbaye est responsable envers les autorités fédérales et cantonales de l'emploi réglementaire de
-la munition livrée à prix réduits et de la reddition des cartouches non utilisées.
-Art. 34
-1
+###### Art. 34
 
-Le département peut exiger la restitution immédiate de la munition à l'office qui l'a livrée, si les circonstances rendent
-cette mesure nécessaire.
-Art. 35
-1
+<sup>1</sup> Tout usage d'une arme à feu dans des conditions présentant un danger pour la sécurité publique est interdit. Les dispositions légales étrangères au présent règlement, notamment celles sur le service militaire, la chasse et la légitime défense, sont réservées.
 
-Les cibarres et secrétaires doivent être assurés contre les accidents de tir auprès de l'assurance contre les accidents des
-sociétés suisses de tir ou auprès d'une autre compagnie suisse d'assurance contre les accidents.
-Art. 36
-1
+###### Art. 35
 
-Indépendamment des sanctions prévues aux articles 44 et 45, le département peut, en cas de contravention aux
-dispositions du présent arrêté applicables aux sociétés d'abbayes, retirer à une société l'attribution de cartouches à prix
-réduits, soit à titre temporaire, soit définitivement.
+<sup>1</sup> Le tir au fusil d'ordonnance avec appareil réducteur ou aux armes de petit calibre (floberts, carabines de match 6 mm) est interdit dans les stands particuliers des fêtes foraines et autres manifestations publiques, où seul est toléré le tir à la carabine à air comprimé avec balles rondes d'une force de projection et de pénétration peu considérable.
 
-Chapitre VII
+###### Art. 36
 
-Sociétés de tir aux armes de petit calibre
+<sup>1</sup> Les tirs au canon à l'occasion de fêtes, cérémonies ou autres manifestations doivent être préalablement autorisés par la municipalité qui imposera les conditions suivantes :
 
-Art. 37
-1
+- a. le tir ne peut avoir lieu que sous la responsabilité d'une autorité ou d'une société ;
+- b. la pièce de canon utilisée doit être en parfait état ; l'emploi de mortiers ou autres engins est interdit ;
+- c. les servants seront désignés parmi les artilleurs qualifiés, commandés par un officier ou un sous-officier d'artillerie ;
+- d. s'il s'agit d'une pièce se chargeant par la bouche, l'autorité ou le comité de la société qui fait exécuter le tir se procurera d'avance, auprès du service, le règlement spécial sur le service de la pièce et veillera à ce que le règlement soit strictement observé par le personnel chargé du tir ;
+- e. le tir doit avoir lieu dans un endroit aussi écarté que possible, hors de la circulation du public. L'emplacement de la pièce sera entouré d'une bonne clôture jusqu'à 20 mètres en avant de la pièce ;
+- f. les organisateurs du tir prendront les mesures nécessaires pour empêcher toute circulation et tout stationnement dans la direction du tir et à proximité de la pièce ;
+- g. une couverture d'assurance doit être conclue pour le tir.
 
-Les sociétés de tir aux armes de petit calibre sont soumises aux dispositions du présent arrêté dans la même mesure que
-les sociétés d'abbayes.
-2
+# Chapitre VIII Dispositions pénales
 
-Elles sont tenues de déposer leurs statuts auprès du département.
+###### Art. 37
 
-Art. 38
-1
+<sup>1</sup> Lors des tirs militaires, les irrégularités commises dans le tir, les infractions aux prescriptions fédérales et les falsifications des résultats de tir sont réprimées conformément aux articles 49 et suivants de l'ordonnance fédérale du 5 décembre 2003[^2] .
 
-Exceptionnellement, des tirs au fusil d'ordonnance avec appareil réducteur ou aux armes de petit calibre (floberts,
-carabines de match 6 mm) peuvent être organisés par des sociétés sur des places de tir privées ou d'occasion, moyennant
-une autorisation spéciale du département.
-2
+# Chapitre IX Dispositions finales
 
-Les demandes d'autorisation doivent être accompagnées du préavis de la municipalité. Le département statue après avoir
-fait inspecter les installations de protection.
+###### Art. 38
 
-Chapitre VIII
+<sup>1</sup> L'arrêté du 17 mai 1946 sur les tirs est abrogé.
 
-Police générale des tirs
+###### Art. 39
 
-Art. 39
-1
+<sup>1</sup> Le Département de la sécurité et de l'environnement est chargé de l'exécution du présent règlement qui entre en vigueur le 1er novembre 2013.
 
-Tout usage d'une arme à feu dans des conditions présentant un danger pour la sécurité publique est interdit. Les
-dispositions légales étrangères au présent arrêté, notamment celles sur le service militaire, la chasse et la légitime défense,
-sont réservées.
-Art. 40
-1
-
-Le tir au fusil d'ordonnance avec appareil réducteur ou aux armes de petit calibre (floberts, carabines de match 6 mm) est
-interdit dans les stands particuliers des fêtes foraines et autres manifestations publiques, où seul est toléré le tir à la carabine
-à air comprimé avec balles rondes d'une force de projection et de pénétration peu considérable.
-
-503.11.1
-
-A. tirs
-
-Art. 41
-1
-
-Les tirs au canon à l'occasion de fêtes, cérémonies ou autres manifestations doivent être préalablement autorisés par la
-municipalité qui imposera les conditions suivantes:
-a. le tir ne peut avoir lieu que sous la responsabilité d'une autorité ou d'une société;
-b. la pièce de canon utilisée doit être en parfait état; l'emploi de mortiers ou autres engins est interdit;
-c. les servants seront désignés parmi les artilleurs qualifiés, commandés par un officier ou un sous-officier
-d'artillerie;
-d. s'il s'agit d'une pièce se chargeant par la bouche, l'autorité ou le comité de la société qui fait exécuter le tir se
-procurera d'avance, auprès du département, le règlement spécial sur le service de la pièce et veillera à ce que le
-règlement soit strictement observé par le personnel chargé du tir;
-e. le tir doit avoir lieu dans un endroit aussi écarté que possible, hors de la circulation du public. L'emplacement
-de la pièce sera entouré d'une bonne clôture jusqu'à 20 mètres en avant de la pièce;
-f. les organisateurs du tir prendront les mesures nécessaires pour empêcher toute circulation et tout stationnement
-dans la direction du tir et à proximité de la pièce.
-
-Chapitre IX
-Art. 42 1
-
-Recours
-
-…
-
-Chapitre X
-
-Dispositions pénales
-
-Art. 43
-1
-
-Lors des tirs militaires, les irrégularités commises dans le tir, les infractions aux prescriptions fédérales et les falsifications
-des résultats de tir sont réprimées conformément aux articles 19 et 20 de l'ordonnance fédérale.
-Art. 44
-1
-
-Les contraventions aux règles de police du présent arrêté sont punissables des arrêts ou de l'amende.
-
-2
-
-Les dénonciations doivent être adressées au département qui saisira de la cause le préfet compétent ; celui-ci procédera
-conformément à la loi du 4 février 1941 sur la répression des contraventions A.
-Art. 45 1
-1
-
-Lorsqu'une société ne se conforme pas aux prescriptions fédérales ou aux dispositions du présent arrêté, le département
-peut - indépendamment des sanctions prévues au présent chapitre et à l'article 7 de l'ordonnance fédérale A- refuser à cette
-société toute part aux subsides alloués par le Grand Conseil à titre d'encouragement au tir.
-2
-
-…
-
-Chapitre XI
-
-Dispositions finales
-
-Art. 46
-1
-
-Sont abrogés, dès l'entrée en vigueur du présent arrêté:
-1. l'arrêté du 31 août 1920 sur les sociétés de tir et la police des tirs;
-2. l'arrêté du 3 août 1931 modifiant et complétant le précédent.
-
-Art. 47
-1
-
-Le Département militaire et des assurances Aest chargé de l'exécution du présent arrêté qui entrera en vigueur le 1er
-juin 1946.
-
-Tableau des modifications ( ATirs )
-
-503.11.1
-
-en vigueur
-Etat au 01.04.2004
-
-Arrêté sur les tirs (ATirs)
-
-503.11.1-01
-
-du 17.05.1946
-
-(RA/FAO 1946 167)
-
-ev le 01.06.1946
-
-(RA/FAO 1946 167)
-
-modif. en
-
-(RA/FAO 1991 309)
-
-ev le 01.07.1991
-
-(RA/FAO 1991 309)
-
-bloc le 21.06.1991
-Art.
-42
-45
-
-Alinéa(s)
-2
-
-En vigueur le
-
-Etat
-Abrogation
-Abrogation
-
-historique
-historique
-
-Tableau des commentaires (ATirs)
-
-503.11.1
-
-en vigueur
-
-lien vers acte en vigueur
-
-Arrêté sur les tirs (ATirs)
-du 17.05.1946
-Préambule
-Comm. A : Actuellement Département de la sécurité et de l’environnement
-
-Art. 1
-
-lien vers article
-
-Comm. A : Actuellement ordonnance du 05.12.2003 sur le tir hors du service (RS 512.31)
-
-Art. 2
-
-lien vers article
-
-Comm. A : Actuellement Département de la sécurité et de l’environnement
-Comm. B : Actuellement art.34 de l'Ordonnance du 05.12.2003 sur le tir hors du service (RS 512.31)
-
-Art. 9
-
-lien vers article
-
-Comm. A : Actuellement art.21 de l'Ordonnance du 05.12.2003 sur le tir hors du service (RS 512.31)
-
-Art. 44
-
-lien vers article
-
-Comm. A : Actuellement loi du 19.05.2009 sur les contraventions (RSV 312.11)
-
-Art. 45
-
-lien vers article
-
-Comm. A : Actuellement art.51 de l'Ordonnance du 05.12.2003 sur le tir hors du service (RS 512.31)
-
-Art. 47
-
-lien vers article
-
-Comm. A : Actuellement Département de la sécurité et de l’environnement
+[^1]: Voir l'organigramme de l'Etat de Vaud
+[^2]: Ordonnance du 05.12.2003 sur le tir hors du service (RS 512.31)
+[^3]: Loi fédérale du 20.06.1930 sur l'expropriation (RS 711)
