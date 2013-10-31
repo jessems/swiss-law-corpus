@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.612"
 title: "Reglement der Justizleitung über die Anzahl der übrigen Richterinnen und Richter (nebenamtliche Richterinnen und Richter an den Bezirksgerichten; Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes; Mitglieder der Schlichtungsbehörden für Miete und Pacht; Mitglieder der Schlichtungsbehörde für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen)"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/6107/de"
+version: "2013-11-01"
+source: "https://www.lexfind.ch/tolv/6108/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1610"
 format: "pdf"
 ---
@@ -19,17 +19,15 @@ des Kindes- und Erwachsenenschutzes; Mitglieder der
 Schlichtungsbehörden für Miete und Pacht; Mitglieder der
 Schlichtungsbehörde für Gleichstellungsfragen;
 Friedensrichterinnen und Friedensrichter nach Kreisen)
-Vom 7. Juni 2012 (Stand 1. Januar 2013)
+Vom 7. Juni 2012 (Stand 1. November 2013)
 
-Die Verwaltungskommission 1),
+Die Justizleitung des Kantons Aargau,
 gestützt auf § 12 Abs. 4 des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember
-2011 2),
+2011 1), *
 beschliesst:
 
 1)
-2)
 
-Beschluss durch die Verwaltungskommission als bestehendes Leitungsorgan der Gerichte.
 SAR 155.200
 
 * Änderungstabellen am Schluss des Erlasses
@@ -129,15 +127,15 @@ Brugg, Laufenburg, Rheinfelden, Zurzach
 § 3
 Abteilung Familiengericht
 1
-Die Familiengerichte im Kanton Aargau verfügen gesamthaft über 18–22 Fachrichterinnen beziehungsweise Fachrichter KESR in Voll- und Teilpensen. Die Stellvertretung erfolgt im ganzen Kanton aufgrund eines von der Justizleitung genehmigten Vertretungsplans 1).
+Die Familiengerichte im Kanton Aargau verfügen gesamthaft über 17–25 Fachrichterinnen beziehungsweise Fachrichter KESR in Voll- und Teilpensen. Die Stellvertretung erfolgt im ganzen Kanton aufgrund eines von der Justizleitung genehmigten Vertretungsplans 1). *
 2
-Sie verfügen gesamthaft über bis zu 8 nebenamtliche Fachrichterinnen beziehungsweise Fachrichter KESR. Der Einsatz der nebenamtlichen Fachrichterinnen
-und Fachrichter KESR erfolgt im Rahmen ihrer Spezialisierung. Die Stellvertretung
-erfolgt im ganzen Kanton.
+Sie verfügen gesamthaft über bis zu 14–18 nebenamtliche Fachrichterinnen beziehungsweise Fachrichter KESR. Der Einsatz der nebenamtlichen Fachrichterinnen
+und Fachrichter KESR erfolgt im Rahmen ihres Fachgebietes. Die Stellvertretung
+erfolgt im ganzen Kanton. *
 3
-Darüber hinaus verfügen die Familiengerichte im Kanton Aargau über 4–8 weitere
+Darüber hinaus verfügen die Familiengerichte im Kanton Aargau über 3–6 weitere
 Fachrichterinnen beziehungsweise Fachrichter KESR (auf 2,5 Jahre befristet) im
-Voll- und Teilzeitpensum.
+Voll- und Teilzeitpensum. *
 
 2. Schlichtungsstellen
 2.1. Schlichtungsbehörden für Miete und Pacht
@@ -156,7 +154,8 @@ Die Anzahl der weiteren Mitglieder besteht je zur Hälfte aus Mieter- und Vermie
 
 1)
 
-Der Vertretungsplan wird zu einem späteren Zeitpunkt (nach den Wahlen der Fachrichterinnen und Fachrichter KESR) erstellt und im Reglement ergänzt.
+Die Zuständigkeit ausserhalb der normalen Arbeitszeit wird durch einen Pikettplan geregelt,
+der der Justizleitung zur Genehmigung vorgelegt wird.
 
 3
 
@@ -294,23 +293,25 @@ Kreis XV, Bezirk: Zofingen
 3–4
 
 Kreis XVI, Bezirk: Zofingen
-
-3
-
-Kreis XVII, Bezirk: Bad Zurzach
-
-3–4
+Kreis XVII, Bezirk: Zurzach
 
 1)
 
+2)
+
+3
+2)
+
+3–4
+
 Grundlage für die Anzahl pro Kreis bildet grundsätzlich die Annahme von 30–40 zu bearbeitenden Fällen pro Jahr je Friedensrichterin beziehungsweise Friedensrichter.
+Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
 
 5
 
 155.612
 § 8
 Rücktritt beziehungsweise Verzicht auf Kandidatur zur Wiederwahl
-1
 Im Zeitpunkt des Rücktritts beziehungsweise Verzichts auf Kandidatur zur Wiederwahl einer Friedensrichterin beziehungsweise eines Friedensrichters in einem
 Kreis klärt die zuständige Gerichtspräsidentin beziehungsweise der zuständige Gerichtspräsident ab, ob allenfalls aufgrund einer Fallübernahme durch die im Amt
 verbleibenden Friedensrichterinnen und Friedensrichter auf die Neubesetzung der
@@ -318,15 +319,17 @@ frei werdenden Stelle verzichtet werden kann, wenn dies aufgrund des oben festge
 2
 Die jeweilige Gerichtspräsidentin beziehungsweise der jeweilige Gerichtspräsident
 leitet die Rückmeldung an die Justizleitung weiter.
+1
+
 § 9
 Ausschreibung
+1
 Vor der Ausschreibung teilt die Justizleitung der Staatskanzlei die konkret auszuschreibende Anzahl Friedensrichterinnen beziehungsweise Friedensrichter pro Kreis
 mit.
 2
 Liegen nach Ablauf der Anmeldefrist sowie der gegebenenfalls angesetzten Nachfrist weniger Anmeldungen vor als Friedensrichterstellen ausgeschrieben wurden,
 können die in stiller Wahl gewählten Friedensrichterinnen beziehungsweise Friedensrichter dieses Kreises der Justizleitung einen Antrag auf Abweichung von der
 ausgeschriebenen Anzahl stellen. Die Justizleitung erlässt den entsprechenden Beschluss und legt die Anzahl innerhalb des Rahmens der obenstehenden Tabelle fest.
-1
 
 3. Schlussbemerkung
 § 10
@@ -350,6 +353,7 @@ Die Justizleitung legt die Ausnahmen mit separaten Beschlüssen im Einzelfall fe
 6
 
 155.612
+
 5. Inkrafttreten
 § 12
 Inkrafttreten
@@ -370,3 +374,73 @@ Leiter Justizverwaltung
 URS HODEL
 
 7
+
+155.612
+
+Änderungstabelle - Nach Beschluss
+Beschluss
+26.08.2013
+26.08.2013
+26.08.2013
+26.08.2013
+
+8
+
+Inkrafttreten
+01.11.2013
+01.11.2013
+01.11.2013
+01.11.2013
+
+Element
+Ingress
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2013/6-10
+AGS 2013/6-10
+AGS 2013/6-10
+AGS 2013/6-10
+
+155.612
+
+Änderungstabelle - Nach Paragraph
+Element
+Ingress
+§ 3 Abs. 1
+§ 3 Abs. 2
+§ 3 Abs. 3
+
+Beschluss
+26.08.2013
+26.08.2013
+26.08.2013
+26.08.2013
+
+Inkrafttreten
+01.11.2013
+01.11.2013
+01.11.2013
+01.11.2013
+
+Änderung
+geändert
+geändert
+geändert
+geändert
+
+AGS Fundstelle
+AGS 2013/6-10
+AGS 2013/6-10
+AGS 2013/6-10
+AGS 2013/6-10
+
+9
