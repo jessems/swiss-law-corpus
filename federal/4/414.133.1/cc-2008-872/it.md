@@ -4,736 +4,505 @@ sr: "414.133.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/872"
 title: "Ordinanza del 1° luglio 2008 sul dottorato conferito dal Politecnico federale di Zurigo (Ordinanza sul dottorato del PF di Zurigo)"
 lang: "it"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/872/20080901/it/pdf-a/fedlex-data-admin-ch-eli-cc-2008-872-20080901-it-pdf-a.pdf"
-format: "pdf"
+version: "2013-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/872/20131101/it/xml/fedlex-data-admin-ch-eli-cc-2008-872-20131101-it-xml-1.xml"
+format: "akn"
 ---
 
 414.133.1
-Ordinanza
-sul dottorato conferito dal Politecnico federale di Zurigo
+
+Ordinanza<br>sul dottorato conferito dal Politecnico federale di Zurigo
+
 (Ordinanza sul dottorato del PF di Zurigo)
-del 1° luglio 2008 (Stato 1° settembre 2008)
+
+del 1° luglio 2008 (Stato 1° novembre 2013)
 
 La Direzione del Politecnico federale di Zurigo,
-visto l’articolo 3 capoverso 1 lettera b dell’ordinanza PFZ-PFL
-del 13 novembre 20031,
+
+visto l’articolo 3 capoverso 1 lettera b dell’ordinanza PFZ-PFL<br>del 13 novembre 2003[^1],
+
 ordina:
 
-Capitolo 1: Disposizioni generali
-Art. 1
+# Capitolo 1: Disposizioni generali
 
-Oggetto
+###### Art. 1 Oggetto
 
-La presente ordinanza disciplina le condizioni, la procedura e le competenze per il
-conferimento del dottorato da parte del Politecnico federale di Zurigo (PF di
-Zurigo).
-Art. 2
+La presente ordinanza disciplina le condizioni, la procedura e le competenze per il conferimento del dottorato da parte del Politecnico federale di Zurigo (PF di Zurigo).
 
-Dottorati
+###### Art. 2 Dottorati
 
-1 Il PF di Zurigo conferisce:
+<sup>1</sup>
 
-a.
+Il PF di Zurigo conferisce:
 
-diplomi di dottore ordinario attestanti che i loro titolari hanno fornito un
-lavoro scientifico personale e originale e sono pertanto idonei a dedicarsi a
-lavori di ricerca di alto livello;
+- a. diplomi di dottore ordinario attestanti che i loro titolari hanno fornito un lavoro scientifico personale e originale e sono pertanto idonei a dedicarsi a lavori di ricerca di alto livello;
+- b. diplomi di dottore onorario quale riconoscimento per meriti straordinari in campo scientifico.
 
-b.
+<sup>2</sup> Il PF di Zurigo fornisce, su richiesta, informazioni in merito ai titoli di dottore conferiti.[^2]
 
-diplomi di dottore onorario quale riconoscimento per meriti straordinari in
-campo scientifico.
+###### Art. 3 Titolo di dottore
 
-2 Il PF di Zurigo pubblica i nomi delle persone a cui conferisce il titolo di dottore.
+<sup>1</sup> Il PF di Zurigo conferisce il titolo di «dottore in scienze (dr. sc. PF Zurigo)».
 
-Art. 3
+<sup>2</sup> I dottori onorari ricevono il titolo di dottore a cui è aggiunta la menzione «a titolo onorario» o «honoris causa».
 
-Titolo di dottore
+###### Art. 4 Comitato di dottorato
 
-1 Il PF di Zurigo conferisce il titolo di «dottore in scienze (dr. sc. PF Zurigo)».
-2 I dottori onorari ricevono il titolo di dottore a cui è aggiunta la menzione «a titolo
+<sup>1</sup> Ogni dipartimento istituisce un Comitato di dottorato. Quest’ultimo è composto di almeno tre professori.
 
-onorario» o «honoris causa».
+<sup>2</sup> Sono professori ai sensi della presente ordinanza i professori di cui all’articolo 1 capoverso 1 dell’ordinanza del 18 settembre 2003[^3] sul corpo professorale dei PF.[^4]
 
-RU 2008 6437
-1
-RS 414.110.37
+<sup>3</sup> I membri del Comitato di dottorato sono eletti dalla Conferenza del dipartimento per un periodo di due anni. È ammessa la rielezione.
 
-1
+<sup>4</sup> La composizione del Comitato di dottorato è notificata al rettore.
 
-414.133.1
-Art. 4
+# Capitolo 2: Dottorati ordinari
 
-Scuola universitaria
+## Sezione 1: Ammissione
 
-Comitato di dottorato
+###### Art. 5 Condizioni di base
 
-1 Ogni dipartimento istituisce un Comitato di dottorato. Quest’ultimo è composto di
+<sup>1</sup> Buone qualifiche scientifiche costituiscono la condizione per l’ammissione al dottorato.
 
-almeno tre professori.
-2 Sono professori ai sensi della presente ordinanza:
+<sup>2</sup>
 
-a.
+Possono candidarsi al dottorato conferito dal PF di Zurigo:
 
-i professori ai sensi dell’articolo 1 capoverso 1 dell’ordinanza del 18 settembre 20032 sul corpo professorale dei PF;
+- a.
+  i titolari:
+  - 1. di un diploma di master conferito da un PF,
+  - 2. del diploma federale di farmacista,
+  - 3. di un diploma di master in matematica, ingegneria o scienze naturali conferito da un’università svizzera che adempie le condizioni di cui all’articolo 11 capoverso 1 della legge dell’8 ottobre 1999[^5] sull’aiuto alle università o da una scuola superiore con cui è stata conclusa una relativa convenzione;
+- b. i titolari di un diploma universitario di livello corrispondente al master di un PF per quanto concerne il contenuto, l’ampiezza e l’importanza degli studi;
+- c. i candidati che svolgono uno studio di master al PF di Zurigo e che adempiono le condizioni per il percorso accelerato (*fast track*) di dottorato stabilite nel relativo regolamento di studio del dipartimento;
+- d. i titolari di un diploma di master conferito da una scuola universitaria riconosciuta dal PF di Zurigo in un campo di ricerca o d’insegnamento diverso da quello della matematica, dell’ingegneria o delle scienze naturali, ma che si inserisce in quello del direttore di tesi;
+- e. i titolari di un diploma di master riconosciuto dal PF di Zurigo conferito da una scuola universitaria;
+- f. i candidati con qualifiche eccellenti.
 
-b.
+###### Art. 6 Direttore di tesi
 
-i titolari di una cattedra finanziata dal Fondo nazionale svizzero (professori
-borsisti FNS).
+<sup>1</sup> Il consenso scritto di un direttore di tesi a dirigere il lavoro di dottorato costituisce la condizione per l’avvio della procedura di ammissione.
 
-3 I membri del Comitato di dottorato sono eletti dalla Conferenza del dipartimento
-per un periodo di due anni. È ammessa la rielezione.
-4 La composizione del Comitato di dottorato è notificata al rettore.
+<sup>2</sup>
 
-Capitolo 2: Dottorati ordinari
-Sezione 1: Ammissione
-Art. 5
+Può essere direttore di tesi:
 
-Condizioni di base
+- a. un professore;
+- b.
+  un professore titolare, un libero docente del PF di Zurigo a condizione che:[^6]
+  - 1.[^7] lavori principalmente per il PF di Zurigo, per un istituto di ricerca del settore dei PF o nell’ambito di una cattedra in comune con l’Università di Zurigo, e
+  - 2. il dipartimento interessato abbia dato il suo accordo.
 
-1 Buone
-
-qualifiche scientifiche costituiscono la condizione per l’ammissione al
-dottorato.
-
-2 Possono candidarsi al dottorato conferito dal PF di Zurigo:
-
-2
-3
-
-2
-
-a.
-
-i titolari:
-1. di un diploma di master conferito da un PF,
-2. del diploma federale di farmacista,
-3. di un diploma di master in matematica, ingegneria o scienze naturali
-conferito da un’università svizzera che adempie le condizioni di cui
-all’articolo 11 capoverso 1 della legge dell’8 ottobre 19993 sull’aiuto
-alle università o da una scuola superiore con cui è stata conclusa una
-relativa convenzione;
-
-b.
-
-i titolari di un diploma universitario di livello corrispondente al master di un
-PF per quanto concerne il contenuto, l’ampiezza e l’importanza degli studi;
-
-c.
-
-i candidati che svolgono uno studio di master al PF di Zurigo e che adempiono le condizioni per il percorso accelerato (fast track) di dottorato stabilite nel relativo regolamento di studio del dipartimento;
-
-d.
-
-i titolari di un diploma di master conferito da una scuola universitaria riconosciuta dal PF di Zurigo in un campo di ricerca o d’insegnamento diverso
-da quello della matematica, dell’ingegneria o delle scienze naturali, ma che
-si inserisce in quello del direttore di tesi;
-
-RS 172.220.113.40
-RS 414.20
-
-Dottorato del PF di Zurigo
-
-414.133.1
-
-e.
-
-i titolari di un diploma di master riconosciuto dal PF di Zurigo conferito da
-una scuola universitaria;
-
-f.
-
-i candidati con qualifiche eccellenti.
-
-Art. 6
-
-Direttore di tesi
-
-1 Il consenso scritto di un direttore di tesi a dirigere il lavoro di dottorato costituisce
-
-la condizione per l’avvio della procedura di ammissione.
-2 Può essere direttore di tesi:
-
-a.
-
-un professore;
-
-b.
-
-un professore titolare o un libero docente a condizione che:
-1. lavori principalmente per il PF di Zurigo, e
-2. il dipartimento interessato abbia dato il suo accordo.
-
-Art. 7
-
-Procedura di ammissione
+###### Art. 7 Procedura di ammissione
 
 La procedura di ammissione è suddivisa in due fasi:
-a.
 
-l’ammissione provvisoria (art. 8–10);
+- a. l’ammissione provvisoria (art. 8–10);
+- b.[^8] l’ammissione definitiva (art. 12).
 
-b.
+###### Art. 8 Ammissione provvisoria: principi
 
-l’ammissione definitiva (art. 13).
+<sup>1</sup> Il richiedente presenta una domanda scritta al rettorato.
 
-Art. 8
+<sup>2</sup> Il rettorato stabilisce gli allegati necessari. Trasmette la candidatura unitamente a una valutazione del prorettore responsabile dei dottorati al dipartimento designato dal direttore di tesi.
 
-Ammissione provvisoria: principi
+<sup>3</sup> Il Comitato di dottorato del dipartimento esamina le candidature e, dopo aver consultato il direttore di tesi, formula le sue proposte all’intenzione del dipartimento.
 
-1 Il richiedente presenta una domanda scritta al rettorato.
-2 Il rettorato stabilisce gli allegati necessari. Trasmette la candidatura unitamente a una
-valutazione del prorettore responsabile dei dottorati al dipartimento designato dal
-direttore di tesi.
-3 Il Comitato di dottorato del dipartimento esamina le candidature e, dopo aver
+<sup>4</sup> Il dipartimento propone al rettore di approvare o respingere la candidatura.
 
-consultato il direttore di tesi, formula le sue proposte all’intenzione del dipartimento.
-4 Il dipartimento propone al rettore di approvare o respingere la candidatura.
-5 I candidati che adempiono le condizioni di cui all’articolo 5 capoversi 1 e 2 let-
+<sup>5</sup> I candidati che adempiono le condizioni di cui all’articolo 5 capoversi 1 e 2 lettere a, b, c o d sono di norma ammessi provvisoriamente senza ulteriori condizioni.
 
-tere a, b, c o d sono di norma ammessi provvisoriamente senza ulteriori condizioni.
-Art. 9
+###### Art. 9 Ammissione provvisoria: modalità
 
-Ammissione provvisoria: modalità
+<sup>1</sup> Il prorettore responsabile dei dottorati può ammettere provvisoriamente al dottorato i candidati che adempiono le condizioni di cui all’articolo 5 capoversi 1 e 2 lettere a, b, c o d e all’articolo 6 senza consultare previamente il dipartimento. Per questa procedura abbreviata è necessaria l’approvazione generale del dipartimento.
 
-1 Il prorettore responsabile dei dottorati può ammettere provvisoriamente al dotto-
+<sup>2</sup> Il Comitato di dottorato del dipartimento interessato verifica, in base ai dossier personali, le qualifiche scientifiche dei candidati che, secondo l’avviso del prorettore responsabile dei dottorati, non adempiono le condizioni di cui all’articolo 5 capoverso 1 o che ricadono sotto l’articolo 5 capoverso 2 lettera e o f. D’intesa con il direttore di tesi propone le condizioni d’ammissione supplementari che questi candidati devono adempiere.
 
-rato i candidati che adempiono le condizioni di cui all’articolo 5 capoversi 1 e 2
-lettere a, b, c o d e all’articolo 6 senza consultare previamente il dipartimento. Per
-questa procedura abbreviata è necessaria l’approvazione generale del dipartimento.
-2 Il Comitato di dottorato del dipartimento interessato verifica, in base ai dossier
-personali, le qualifiche scientifiche dei candidati che, secondo l’avviso del prorettore
-responsabile dei dottorati, non adempiono le condizioni di cui all’articolo 5 capoverso 1 o che ricadono sotto l’articolo 5 capoverso 2 lettera e o f. D’intesa con il diret-
+<sup>3</sup> Il rettore fissa, su proposta del dipartimento, le condizioni d’ammissione supplementari.
 
-3
+###### Art. 10 Condizioni d’ammissione supplementari
 
-414.133.1
+<sup>1</sup> Per l’adempimento delle condizioni d’ammissione supplementari il dipartimento fissa un termine individuale; di norma quest’ultimo non è superiore a un anno.
 
-Scuola universitaria
+<sup>2</sup> Il rettorato controlla se sono adempiute le condizioni d’ammissione supplementari.
 
-tore di tesi propone le condizioni d’ammissione supplementari che questi candidati
-devono adempiere.
-3 Il rettore fissa, su proposta del dipartimento, le condizioni d’ammissione supple-
+<sup>3</sup> Se non superano gli esami richiesti a titolo di condizione supplementare, i candidati possono, con l’accordo del direttore di tesi, ripeterli entro sei mesi. Se entro tale termine non vengono proposti esami il rettore può, su proposta del direttore di tesi, concedere una proroga del termine.[^9]
 
-mentari.
-Art. 10
+###### Art. 11[^10] Piano di ricerca
 
-Condizioni d’ammissione supplementari
+<sup>1</sup>
 
-1 Per l’adempimento delle condizioni d’ammissione supplementari il dipartimento
+I candidati ammessi provvisoriamente elaborano un piano di ricerca. In quest’ultimo sono definiti:
 
-fissa un termine individuale; di norma quest’ultimo non è superiore a un anno.
-2 Il rettorato controlla se sono adempiute le condizioni d’ammissione supplementari.
-3 Se non superano gli esami richiesti a titolo di condizione supplementare, i candida-
+- a. gli obiettivi della tesi;
+- b. la struttura della tesi;
+- c. gli obblighi dei dottorandi.
 
-ti possono, con l’accordo del direttore di tesi, ripeterli entro sei mesi.
-Art. 11
+<sup>2</sup> Il piano di ricerca è sottoposto al direttore di tesi e, se possibile, a un correlatore.
 
-Immatricolazione e iscrizione
+<sup>3</sup> Il direttore di tesi sottopone per approvazione il piano di ricerca al Comitato di dottorato.
 
-1 Una volta pervenuto il dossier di candidatura completo e dopo che il prorettore
+<sup>4</sup> Il piano di ricerca deve essere presentato entro dodici mesi dall’ammissione provvisoria. Le proroghe del termine devono essere approvate dal Comitato di dottorato.[^11]
 
-responsabile dei dottorati ha emesso un avviso favorevole sul candidato si procede
-alla sua immatricolazione provvisoria.
-2 Dopo
+###### Art. 12[^12] Ammissione definitiva
 
-l’ammissione provvisoria al dottorato si procede all’immatricolazione e
-all’iscrizione.
-Art. 12
+<sup>1</sup>
 
-Piano di ricerca
+L’ammissione definitiva alla procedura per il conseguimento del dottorato avviene dopo che:
 
-1I
+- a. è stato approvato il piano di ricerca; e
+- b. sono state adempiute le condizioni d’ammissione supplementari imposte nel quadro dell’ammissione provvisoria.
 
-candidati ammessi provvisoriamente elaborano un piano di ricerca. In
-quest’ultimo sono definiti:
-a.
+<sup>2</sup> I candidati che seguono un percorso accelerato (*fast**track*) sono ammessi definitivamente al dottorato soltanto dopo aver conseguito il diploma di master.
 
-gli obiettivi della tesi;
+<sup>3</sup> I dipartimenti possono fissare ulteriori condizioni generali d’ammissione; queste devono essere approvate dal rettore.
 
-b.
+<sup>4</sup> Il rettore decide, su proposta del dipartimento, sull’ammissione alla procedura per il conseguimento del dottorato.
 
-la struttura della tesi;
+## Sezione 1a:[^13] Immatricolazione ed exmatricolazione
 
-c.
+###### Art. 13 Immatricolazione e iscrizione
 
-gli obblighi dei dottorandi.
+<sup>1</sup> Una volta pervenuto il dossier di candidatura completo e dopo che il prorettore responsabile dei dottorati ha emesso un avviso favorevole sul candidato si procede alla sua immatricolazione provvisoria.
 
-2 Il piano di ricerca è sottoposto al direttore di tesi e, se possibile, a un correlatore.
-3 Il direttore di tesi sottopone per approvazione il piano di ricerca al Comitato di
-dottorato.
-4 Il piano di ricerca deve essere presentato entro dodici mesi dall’iscrizione. Le
+<sup>2</sup> Dopo l’ammissione provvisoria al dottorato si procede all’immatricolazione e all’iscrizione.
 
-proroghe del termine devono essere approvate dal Comitato di dottorato.
-Art. 13
+###### Art. 13a Immatricolazioni parallele
 
-Ammissione definitiva
+<sup>1</sup> Non sono consentite immatricolazioni parallele a dottorati di diverse scuole universitarie. Fanno eccezione le immatricolazioni temporanee nell’ambito della collaborazione tra ricercatori o di un progetto di scambio o di mobilità.
 
-1 L’ammissione definitiva alla procedura per il conseguimento del dottorato avviene
+<sup>2</sup> L’immatricolazione parallela a un dottorato presso il PF di Zurigo e a un altro livello di studi del PF di Zurigo o di un’altra scuola universitaria deve essere notificata al direttore di tesi.
 
-dopo che:
-a.
+###### Art. 13b Exmatricolazione
 
-è stato approvato il piano di ricerca; e
+Con l’exmatricolazione si estinguono tutti i diritti acquisiti con l’immatricolazione.
 
-b.
+###### Art. 13c Exmatricolazione da parte dei dottorandi
 
-sono state adempiute le condizioni d’ammissione supplementari imposte nel
-quadro dell’ammissione provvisoria.
+I dottorandi che vogliono abbandonare il PF di Zurigo prima di aver concluso il dottorato trasmettono al rettorato, per scritto o oralmente, una dichiarazione di exmatricolazione.
 
-2 I candidati che seguono un percorso accelerato (fast track) sono ammessi definiti-
+###### Art. 13d Exmatricolazione da parte del PF di Zurigo
 
-vamente al dottorato soltanto dopo aver conseguito il diploma di master.
-4
+<sup>1</sup> I candidati che hanno concluso con successo il dottorato sono exmatricolati automaticamente.
 
-Dottorato del PF di Zurigo
+<sup>2</sup>
 
-414.133.1
+I dottorandi vengono inoltre exmatricolati se:
 
-3 I dipartimenti possono fissare ulteriori condizioni generali d’ammissione; queste
+- a. sono stati ammessi al dottorato fornendo indicazioni inesatte o incomplete;
+- b. non si iscrivono al semestre;
+- c. non rispettano i termini di pagamento della tassa d’iscrizione, dei contributi obbligatori per semestre e di eventuali altre tasse;
+- d. non rispettano il termine per l’esame di dottorato di cui all’articolo 27 capoverso 4;
+- e. non hanno trovato un nuovo direttore per la tesi di dottorato ai sensi dell’articolo 20 capoverso 2; o
+- f. sono oggetto di un provvedimento disciplinare secondo il regolamento disciplinare del 2 novembre 2004[^14] del PF di Zurigo.
 
-devono essere approvate dal rettore.
-4 Il rettore decide, su proposta del dipartimento, sull’ammissione alla procedura per
+###### Art. 13e Riammissione al dottorato presso il PF di Zurigo
 
-il conseguimento del dottorato.
+In caso di riammissione al dottorato presso il PF di Zurigo si applica la procedura di ammissione ordinaria secondo gli articoli 5–12.
 
-Sezione 2: Tesi di dottorato
-Art. 14
+## Sezione 2: Tesi di dottorato
 
-Soggetto
+###### Art. 14 Soggetto
 
 Il soggetto della tesi deve inserirsi in modo preponderante nel campo di specializzazione del direttore di tesi. Può essere interdisciplinare.
-Art. 15
 
-Direzione della tesi e assistenza
+###### Art. 15 Direzione della tesi e assistenza
 
-1 Se necessario, il direttore di tesi designa in aggiunta una o più persone incaricate di
+<sup>1</sup> Se necessario, il direttore di tesi designa in aggiunta una o più persone incaricate di assistere il dottorando.
 
-assistere il dottorando.
-2 Su proposta del direttore di tesi, il Comitato di dottorato designa un correlatore e
+<sup>2</sup> Su proposta del direttore di tesi, il Comitato di dottorato designa un correlatore e ne informa il rettore. La designazione deve essere effettuata entro tre anni dall’ammissione provvisoria. Il Comitato di dottorato può, autonomamente o su proposta del direttore di tesi, designare anche altri correlatori durante la procedura per il conseguimento del dottorato.[^15]
 
-ne informa il rettore. La designazione può avvenire parallelamente all’approvazione
-del piano di ricerca e deve essere effettuata entro due anni dall’ammissione provvisoria. Il Comitato di dottorato può designare anche altri esperti durante la procedura
-per il conseguimento del dottorato.
-3 I dottorandi presentano ogni anno al direttore di tesi, su richiesta di quest’ultimo o
+<sup>3</sup> I dottorandi presentano ogni anno al direttore di tesi, su richiesta di quest’ultimo o di propria iniziativa, un rapporto scritto sui progressi dei loro lavori. Il direttore di tesi si pronuncia per scritto e senza indugio sul rapporto.
 
-di propria iniziativa, un rapporto scritto sui progressi dei loro lavori. Il direttore di
-tesi si pronuncia per scritto e senza indugio sul rapporto.
-Art. 16
+###### Art. 16 Svolgimento della tesi
 
-Svolgimento della tesi
+<sup>1</sup> Di norma, la tesi deve essere svolta nel PF di Zurigo o in un altro istituto del settore dei PF.[^16]
 
-1 Di norma, la tesi deve essere svolta nel PF di Zurigo o in un istituto di ricerca del
+<sup>2</sup> La tesi può essere svolta al di fuori del settore dei PF se il soggetto lo esige e le condizioni necessarie sono adempiute; è richiesta l’autorizzazione del dipartimento.
 
-settore dei PF.
-2 La tesi può essere svolta al di fuori del settore dei PF se il soggetto lo esige e le
+<sup>3</sup> Il direttore di tesi può autorizzare brevi soggiorni di ricerca al di fuori del settore dei PF.
 
-condizioni necessarie sono adempiute; è richiesta l’autorizzazione del dipartimento.
-3 Il direttore di tesi può autorizzare brevi soggiorni di ricerca al di fuori del settore
+<sup>4</sup> In ogni caso il direttore di tesi deve avere accesso alle installazioni utilizzate e ai documenti sugli esperimenti.
 
-dei PF.
-4 In ogni caso il direttore di tesi deve avere accesso alle installazioni utilizzate e ai
+###### Art. 17 Divergenze di opinioni
 
-documenti sugli esperimenti.
-Art. 17
+<sup>1</sup> Il direttore del dipartimento o una persona da lui designata s’incarica di appianare eventuali gravi divergenze di opinioni tra il direttore di tesi e il dottorando.
 
-Divergenze di opinioni
+<sup>2</sup> Se necessario, il prorettore assume il ruolo di mediatore.
 
-1 Il direttore del dipartimento o una persona da lui designata s’incarica di appianare
+<sup>3</sup> Se gli sforzi di mediazione restano vani e il direttore di tesi intende rinunciare al suo ruolo di assistenza, il prorettore responsabile dei dottorati convoca, su richiesta del dottorando, la Commissione di conciliazione.
 
-eventuali gravi divergenze di opinioni tra il direttore di tesi e il dottorando.
-2 Se necessario, il prorettore assume il ruolo di mediatore.
+<sup>4</sup> Se non è raggiunto un accordo, la decisione spetta al rettore.
 
-5
+###### Art. 18 Composizione della Commissione di conciliazione
 
-414.133.1
+<sup>1</sup>
 
-Scuola universitaria
+La Commissione di conciliazione in materia di dottorato è composta:
 
-3 Se gli sforzi di mediazione restano vani e il direttore di tesi intende rinunciare al
+- a. dal prorettore responsabile dei dottorati (presidenza);
+- b. dal direttore o da un delegato agli studi da lui incaricato del dipartimento interessato;
+- c. da un rappresentante dell’Associazione accademica del corpo intermedio del PF di Zurigo (AVETH).
 
-suo ruolo di assistenza, il prorettore responsabile dei dottorati convoca, su richiesta
-del dottorando, la Commissione di conciliazione.
-4 Se non è raggiunto un accordo, la decisione spetta al rettore.
+<sup>2</sup> L’AVETH elegge il suo rappresentante in seno alla Commissione di conciliazione e il relativo supplente ogni due anni. La rielezione è ammessa.
 
-Art. 18
+<sup>3</sup> Nella Commissione di conciliazione non possono sedere le persone coinvolte nella tesi di dottorato in questione.
 
-Composizione della Commissione di conciliazione
+###### Art. 19 Procedura della Commissione di conciliazione
 
-1 La Commissione di conciliazione in materia di dottorato è composta:
+<sup>1</sup> La Commissione di conciliazione ascolta entrambe le parti e, se lo ritiene opportuno, sottopone loro una proposta di mediazione.
 
-a.
+<sup>2</sup> Se non è presentata nessuna proposta di mediazione o se una delle parti la rigetta, la Commissione di conciliazione chiude la procedura e comunica al rettore la sua raccomandazione.
 
-dal prorettore responsabile dei dottorati (presidenza);
+###### Art. 20 Ritiro o impedimento del direttore di tesi
 
-b.
+<sup>1</sup> Se, contrariamente all’esito della procedura di cui all’articolo 17, il direttore di tesi rinuncia o non può più dirigere la tesi senza addurre motivi sufficienti, il dipartimento fa il possibile per consentire al candidato di proseguire la tesi di dottorato.
 
-dal direttore o da un delegato agli studi da lui incaricato del dipartimento
-interessato;
+<sup>2</sup> Se gli sforzi del dipartimento restano vani, il dottorando ha la possibilità di reperire autonomamente un nuovo direttore di tesi entro un termine massimo di sei mesi.[^17]
 
-c.
+###### Art. 21 Lingua
 
-da un rappresentante dell’Associazione accademica del corpo intermedio del
-PF di Zurigo (AVETH).
+<sup>1</sup> La tesi è redatta in tedesco, francese, italiano o inglese. La redazione in più lingue non è ammessa.
 
-2 L’AVETH elegge il suo rappresentante in seno alla Commissione di conciliazione
+<sup>2</sup> Il rettore può accordare una deroga su richiesta scritta e motivata del dottorando.
 
-e il relativo supplente ogni due anni. La rielezione è ammessa.
-3 Nella Commissione di conciliazione non possono sedere le persone coinvolte nella
+<sup>3</sup> In ogni caso va redatto un compendio in tedesco, francese o italiano e in inglese.
 
-tesi di dottorato in questione.
-Art. 19
+## Sezione 3: Studi di dottorato
 
-Procedura della Commissione di conciliazione
+###### Art. 22[^18] Scopo
 
-1 La Commissione di conciliazione ascolta entrambe le parti e, se lo ritiene oppor-
+<sup>1</sup> I dottorandi hanno il diritto e l’obbligo di perfezionarsi nell’ambito degli studi di dottorato.
 
-tuno, sottopone loro una proposta di mediazione.
-2 Se non è presentata nessuna proposta di mediazione o se una delle parti la rigetta,
+<sup>2</sup>
 
-la Commissione di conciliazione chiude la procedura e comunica al rettore la sua
-raccomandazione.
-Art. 20
+Gli obiettivi degli studi di dottorato sono:
 
-Ritiro o impedimento del direttore di tesi
+- a. l’acquisizione di conoscenze e competenze nel campo in cui è svolta la tesi di dottorato, in campi affini e in campi interdisciplinari;
+- b. l’integrazione nella comunità scientifica.
 
-Se, contrariamente all’esito della procedura di cui all’articolo 17, il direttore di tesi
-rinuncia o non può più dirigere la tesi senza addurre motivi sufficienti, il dipartimento fa il possibile per consentire al candidato di proseguire la tesi di dottorato.
-Art. 21
+###### Art. 23[^19] Forma
 
-Lingua
+<sup>1</sup>
 
-1 La tesi è redatta in tedesco, francese, italiano o inglese. La redazione in più lingue
+Gli studi di dottorato si svolgono:
 
-non è ammessa.
-2 Il rettore può accordare una deroga su richiesta scritta e motivata del dottorando.
-3 In ogni caso va redatto un compendio in tedesco, francese o italiano e in inglese.
+- a. nel quadro di un programma allestito individualmente; o
+- b. all’interno di un programma di dottorato stabilito dal dipartimento.
 
-6
+<sup>2</sup> I dottorandi allestiscono il programma degli studi di dottorato dopo aver consultato il direttore di tesi.
 
-Dottorato del PF di Zurigo
+<sup>3</sup> I dipartimenti emanano le disposizioni dettagliate applicabili agli studi di dottorato individuali e ai programmi di dottorato. Le disposizioni dettagliate devono essere approvate dalla Direzione.
 
-414.133.1
+<sup>4</sup> Se la tesi di dottorato è svolta al di fuori del settore dei PF, il dipartimento fissa, su proposta del direttore di tesi, i requisiti per gli studi di dottorato.
 
-Sezione 3: Studi di dottorato
-Art. 22
+###### Art. 24[^20] Prestazioni
 
-Scopo, forma e esigenze
+<sup>1</sup> Gli studi di dottorato sono espressi in punti di credito.
 
-1 I dottorandi hanno il diritto e l’obbligo di perfezionarsi.
-2 Gli obiettivi degli studi di dottorato sono:
+<sup>2</sup> Un punto di credito corrisponde a una prestazione di 25–30 ore di lavoro.
 
-a.
+###### Art. 25[^21] Requisiti
 
-l’acquisizione di conoscenze e competenze nel campo in cui è svolta la tesi
-di dottorato, in campi affini e in campi interdisciplinari;
+<sup>1</sup> I dottorandi devono dimostrare di aver conseguito almeno dodici punti di credito.
 
-b.
+<sup>2</sup> I dottorandi devono conseguire almeno un terzo dei punti di credito richiesti in campi diversi da quello della ricerca.
 
-l’integrazione nella comunità scientifica.
+###### Art. 25a[^22] Prestazioni computabili
 
-3 Gli studi di dottorato sono espressi in punti di credito.
-4 Un punto di credito corrisponde a una prestazione di 25-30 ore di lavoro. Il credito
+<sup>1</sup> Il credito è accordato soltanto se può essere documentata una prestazione propria.
 
-è accordato soltanto se può essere documentata una prestazione propria.
-5 I dottorandi devono dimostrare di aver conseguito almeno dodici punti di credito.
-6 I dottorandi devono conseguire almeno un terzo dei punti di credito richiesti in
+<sup>2</sup> La partecipazione attiva in seno ad organi o gruppi di lavoro del PF di Zurigo può essere computata sotto forma di punti di credito.
 
-campi diversi da quello della ricerca.
-7 La partecipazione attiva in seno ad organi o gruppi di lavoro del PF di Zurigo può
+<sup>3</sup> Per gli esami che devono essere sostenuti per l’ammissione al dottorato non possono essere computati punti di credito.
 
-essere computata sotto forma di punti di credito.
-8 Gli studi di dottorato si svolgono nel quadro di un programma allestito individual-
+## Sezione 4: Procedura per il conseguimento del dottorato
 
-mente o di un programma di dottorato regolamentato.
-Art. 23
+###### Art. 26 Commissione esaminatrice
 
-Studi di dottorato individuali
+<sup>1</sup>
 
-1 I dottorandi possono, d’intesa con il direttore di tesi, allestire individualmente i
+Fanno parte della Commissione esaminatrice:
 
-loro studi di dottorato.
-2 Se la tesi di dottorato è svolta al di fuori del settore dei PF, il dipartimento fissa, su
+- a. un presidente;
+- b. il direttore di tesi che funge da relatore;
+- c. i correlatori;
+- d. un esperto indipendente in caso di rapporto di dipendenza tra il direttore di tesi e i correlatori.
 
-proposta del direttore di tesi, i requisiti per gli studi di dottorato.
-Art. 24
+<sup>2</sup> Il direttore del dipartimento designa il presidente.
 
-Programmi di dottorato
+<sup>3</sup> Se il direttore di tesi non è un professore, almeno uno dei correlatori deve essere professore.
 
-I dipartimenti possono strutturare la loro offerta di insegnamento per gli studi di
-dottorato sotto forma di programmi di dottorato.
-Art. 25
+###### Art. 27 Esame di dottorato
 
-Disposizioni di dettaglio
+<sup>1</sup> L’esame di dottorato consiste in un esame orale di almeno un’ora sul campo o sui campi oggetto della tesi.
 
-1 I dipartimenti emanano, su proposta delle commissioni d’insegnamento, le disposi-
+<sup>2</sup> L’esame si svolge davanti alla Commissione esaminatrice.
 
-zioni di dettaglio applicabili agli studi di dottorato individuali e ai programmi di
-dottorato.
-2 Le disposizioni dettagliate devono essere approvate dal rettore.
+<sup>3</sup> La Conferenza del dipartimento determina in che misura l’esame è accessibile al pubblico.
 
-7
+<sup>4</sup> L’esame si svolge entro sei anni dall’ammissione provvisoria. In casi eccezionali il rettore può, su richiesta del dipartimento, accordare una proroga.[^23]
 
-414.133.1
+###### Art. 28 Valutazione della tesi e dell’esame orale
 
-Scuola universitaria
+<sup>1</sup> Il relatore e ogni correlatore elaborano ciascuno un parere scritto sulla tesi e lo trasmettono al dipartimento prima dell’esame.
 
-Sezione 4: Procedura per il conseguimento del dottorato
-Art. 26
+<sup>2</sup> La Commissione esaminatrice giudica se la tesi di dottorato e l’esame orale sono o non sono superati. Trasmette un rapporto alla Conferenza del dipartimento interessata.
 
-Commissione esaminatrice
+###### Art. 28a[^24] Carattere confidenziale dei pareri
 
-1 Fanno parte della Commissione esaminatrice:
+<sup>1</sup> I pareri di cui all’articolo 28 capoverso 1 sono confidenziali.
 
-a.
+<sup>2</sup>
 
-un presidente;
+Hanno il diritto di consultare i pareri:
 
-b.
+- a. i membri della Commissione esaminatrice;
+- b. i membri di altri organi incaricati di valutare la tesi di dottorato.
 
-il direttore di tesi che funge da relatore;
+<sup>3</sup> I dottorandi non hanno il diritto di consultare i pareri riguardanti la propria tesi.
 
-c.
+###### Art. 29 Ripetizione
 
-i correlatori;
+<sup>1</sup> I dottorandi che non superano l’esame di dottorato possono ripeterlo una volta entro sei mesi.
 
-d.
+<sup>2</sup> In caso sia stata respinta, la tesi può essere rielaborata una volta. La Commissione esaminatrice fissa il termine entro il quale deve essere presentata la nuova versione e informa per scritto il dottorando sul seguito della procedura.[^25]
 
-un esperto indipendente in caso di rapporto di dipendenza tra il direttore di
-tesi e i correlatori.
+###### Art. 30[^26] Conferimento del diploma di dottore
 
-2 Il direttore del dipartimento designa il presidente.
-3 Se il direttore di tesi non è un professore, almeno uno dei correlatori deve essere
+In base al rapporto della Commissione esaminatrice, la Conferenza del dipartimento in cui il candidato è immatricolato decide di accordare o di negare il diploma di dottore.
 
-professore.
-Art. 27
+###### Art. 31 Diploma di dottore
 
-Esame di dottorato
+<sup>1</sup>
 
-1 L’esame di dottorato consiste in un esame orale di almeno un’ora sul campo o sui
+Il diploma di dottore riporta:
 
-campi oggetto della tesi.
-2 L’esame si svolge davanti alla Commissione esaminatrice.
-3 La Conferenza del dipartimento determina in che misura l’esame è accessibile al
+- a. il nome del diplomato;
+- b. il titolo di dottore;
+- c. il titolo della tesi di dottorato;
+- d. la data dell’esame di dottorato;
+- e. la data a partire dalla quale si ha il diritto di portare il titolo di dottore;
+- f. le firme del rettore e del direttore di dipartimento in carica nella data a partire dalla quale si ha il diritto di portare il titolo di dottore;
+- g. il sigillo del PF di Zurigo.[^27]
 
-pubblico.
-4 L’esame
+<sup>2</sup> Il diploma di dottore è conferito al titolare nel corso della cerimonia di dottorato successiva alla consegna del numero richiesto di esemplari e della versione elettronica della tesi.
 
-ha luogo entro sei anni dall’immatricolazione. In casi eccezionali, il
-rettore può, su richiesta del dipartimento, accordare una proroga.
-Art. 28
+###### Art. 32 Diritto di portare il titolo di dottore
 
-Valutazione della tesi e dell’esame orale
+Dopo la consegna del numero richiesto di esemplari e della versione elettronica della tesi, il titolare del diploma riceve un’attestazione che lo autorizza a portare il titolo di dottore.
 
-1 Il relatore e ogni correlatore elaborano ciascuno un parere scritto sulla tesi e lo
-
-trasmettono al dipartimento prima dell’esame.
-2 La Commissione esaminatrice giudica se la tesi di dottorato e l’esame orale sono o
-
-non sono superati. Trasmette un rapporto alla Conferenza del dipartimento interessata.
-Art. 29
-
-Ripetizione
-
-1 I dottorandi che non superano l’esame di dottorato possono ripeterlo una volta
-
-entro sei mesi.
-2 In caso sia stata respinta, la tesi può essere rielaborata una volta. Il dipartimento
-
-fissa, d’intesa con il direttore di tesi, il termine entro il quale deve essere presentata
-la nuova versione e informa per scritto il dottorando sul seguito della procedura.
-
-8
-
-Dottorato del PF di Zurigo
-
-Art. 30
-
-414.133.1
-
-Conferimento del diploma di dottore
-
-1 In base al rapporto della Commissione esaminatrice, la Conferenza del diparti-
-
-mento in cui il candidato è immatricolato propone alla conferenza di studio di accordare o di negare il diploma di dottore.
-2 La conferenza di studio decide sul conferimento del diploma di dottore.
-3 La conferenza di studio decide sulla base della sua valutazione della tesi e dei
-
-risultati dell’esame di dottorato.
-4 La conferenza di studio decide entro sei mesi dalla consegna della tesi di dottorato.
-
-Art. 31
-
-Diploma di dottore
-
-1 Il diploma di dottore riporta:
-
-a.
-
-il nome del diplomato;
-
-b.
-
-il titolo di dottore;
-
-c.
-
-le firme del rettore e del direttore del dipartimento;
-
-d.
-
-il sigillo del PF di Zurigo.
-
-2 Il diploma di dottore è conferito al titolare nel corso della cerimonia di dottorato
-
-successiva alla consegna del numero richiesto di esemplari e della versione elettronica della tesi.
-Art. 32
-
-Diritto di portare il titolo di dottore
-
-Dopo la consegna del numero richiesto di esemplari e della versione elettronica della
-tesi, il titolare del diploma riceve un’attestazione che lo autorizza a portare il titolo
-di dottore.
-Art. 33
-
-Tassa
+###### Art. 33 Tassa
 
 Per il dottorato ordinario è riscossa una tassa.
 
-Capitolo 3: Diritti immateriali
-Art. 34
+# Capitolo 3: Diritti immateriali
 
-Diritti d’autore
+###### Art. 34 Diritti d’autore
 
-1 Fatto salvo l’articolo 35, la tesi soggiace al diritto generale sui beni immateriali.
-2 La tesi può essere pubblicata integralmente soltanto dopo che è stata approvata
+<sup>1</sup> Fatto salvo l’articolo 35, la tesi soggiace al diritto generale sui beni immateriali.
 
-dalla conferenza di studio.
-3 I contratti con terzi, quali i contratti di ricerca, non possono contenere clausole che
+<sup>2</sup> La tesi può essere pubblicata integralmente soltanto dopo che è stata approvata dalla Conferenza del dipartimento.[^28]
 
-differiscano indebitamente la pubblicazione della tesi o che addirittura la escludano.
-4 Il PF di Zurigo può consegnare compendi o copie delle tesi a enti scientifici o
+<sup>3</sup> I contratti con terzi, quali i contratti di ricerca, non possono contenere clausole che differiscano indebitamente la pubblicazione della tesi o che addirittura la escludano.
 
-pubblici.
+<sup>4</sup> Il PF di Zurigo può consegnare compendi o copie delle tesi a enti scientifici o pubblici.
 
-9
+<sup>5</sup> Con la consegna della versione elettronica è conferito al PF di Zurigo il diritto di rendere accessibile la tesi al pubblico e di adottare misure di archiviazione. Sono fatti salvi gli interessi sensibili delle persone coinvolte, in particolare in caso di domande di brevetto o di proseguimento degli studi presso istituti di promozione della ricerca, e i diritti contrapposti di terzi.[^29]
 
-414.133.1
-
-Scuola universitaria
-
-5 Con la consegna della versione elettronica è conferito al PF di Zurigo il diritto di
-rendere accessibile la tesi al pubblico e di adottare misure di archiviazione. Sono
-fatti salvi una dichiarazione scritta contraria dell’autore o diritti contrapposti di terzi.
-
-Art. 35
-
-Invenzioni
+###### Art. 35 Invenzioni
 
 I diritti su un’invenzione fatta nell’ambito dei rapporti di servizio durante il dottorato sono retti dal diritto sul personale.
 
-Capitolo 4: Dottorati onorari
-Art. 36
-1 Il PF di Zurigo conferisce il dottorato onorario se:
+# Capitolo 4: Dottorati onorari
 
-a.
+###### Art. 36
 
-i professori ordinari e straordinari e i professori assistenti di un dipartimento
-presentano una richiesta in tal senso senza voti contrari; e
+<sup>1</sup>
 
-b.
+Il PF di Zurigo conferisce il dottorato onorario se:
 
-la conferenza dei direttori di dipartimento approva la richiesta a maggioranza semplice.
+- a. i professori ordinari e straordinari e i professori assistenti di un dipartimento presentano una richiesta in tal senso senza voti contrari; e
+- b.[^30] la richiesta viene approvata dalla maggioranza dei membri aventi diritto di voto della Conferenza dei direttori di dipartimento;
 
-2 Il voto è segreto; l’astensione è ammessa.
-3 Il rettore disciplina in dettaglio in una direttiva la procedura per il conferimento del
+<sup>2</sup> Il voto è segreto; l’astensione è ammessa.
 
-dottorato onorario.
-4 Il rettore consegna i diplomi di dottore onorario in occasione di una cerimonia
+<sup>3</sup> Il rettore disciplina in dettaglio in una direttiva la procedura per il conferimento del dottorato onorario.
 
-accademica.
+<sup>4</sup> Il rettore consegna i diplomi di dottore onorario in occasione di una cerimonia accademica.
 
-Capitolo 5: Rimedi giuridici
-Art. 37
-1 Le decisioni emanate in virtù della presente ordinanza possono essere impugnate
+# Capitolo 5: Rimedi giuridici
 
-mediante ricorso.
-2 L’autorità di ricorso è la Commissione di ricorso dei PF.
+###### Art. 37
 
-Capitolo 6: Disposizioni finali
-Art. 38
+<sup>1</sup> Le decisioni emanate in virtù della presente ordinanza possono essere impugnate mediante ricorso.
 
-Disposizioni d’esecuzione
+<sup>2</sup> L’autorità di ricorso è la Commissione di ricorso dei PF.
+
+# Capitolo 6: Disposizioni finali
+
+###### Art. 38 Disposizioni d’esecuzione
 
 Il rettore emana le disposizioni d’esecuzione concernenti in particolare:
 
-10
+- a. l’organizzazione dell’esame d’ammissione;
+- b. le tesi realizzate al di fuori del settore dei PF;
+- c. la procedura per il conseguimento del dottorato e l’esame di dottorato;
+- d. il deposito della tesi e la consegna del numero richiesto di esemplari;
+- e. la direzione di tesi da parte di professori che hanno lasciato il PF di Zurigo o emeriti;
+- f. le condizioni per la nomina dei direttori di tesi, dei relatori e dei correlatori;
+- g. la consegna di compendi o copie delle tesi a istituti scientifici e a enti pubblici.
 
-a.
+###### Art. 39 Diritto previgente: abrogazione
 
-l’organizzazione dell’esame d’ammissione;
+L’ordinanza del 16 dicembre 2000[^31] sul dottorato del PFZ è abrogata.
 
-b.
+###### Art. 40[^32] Disposizioni transitorie
 
-le tesi realizzate al di fuori del settore dei PF;
+<sup>1</sup> Al momento dell’iscrizione all’esame di dottorato i dottorandi immatricolati prima del 1° gennaio 2003 devono dichiarare se desiderano ricevere il titolo di dottore ai sensi dell’articolo 3 capoverso 1 oppure secondo il diritto previgente.
 
-c.
+<sup>2</sup> I dottorandi immatricolati prima del 1° aprile 2001 devono aver sostenuto per la prima volta l’esame di dottorato entro il 1° novembre 2014.
 
-la procedura per il conseguimento del dottorato e l’esame di dottorato;
+<sup>3</sup> I dottorandi immatricolati prima del 1° ottobre 1998 non devono documentare punti di credito conseguiti con gli studi di dottorato.
 
-d.
+###### Art. 40a[^33] Disposizioni transitorie della modifica del 20 agosto 2013
 
-il deposito della tesi e la consegna del numero richiesto di esemplari;
+L’articolo 25*a* capoverso 3 non si applica ai dottorandi immatricolati prima del 1° novembre 2013.
 
-Dottorato del PF di Zurigo
-
-414.133.1
-
-e.
-
-la direzione di tesi da parte di professori che hanno lasciato il PF di Zurigo o
-emeriti;
-
-f.
-
-le condizioni per la nomina dei direttori di tesi, dei relatori e dei correlatori;
-
-g.
-
-la consegna di compendi o copie delle tesi a istituti scientifici e a enti pubblici.
-
-Art. 39
-
-Diritto previgente: abrogazione
-
-L’ordinanza del 16 dicembre 20004 sul dottorato del PFZ è abrogata.
-Art. 40
-
-Disposizioni transitorie
-
-1 Il diritto previgente si applica ai candidati immatricolati prima del 1° settembre
-
-2008.
-2 L’articolo
-
-34 capoverso 5 si applica alle tesi di dottorato presentate dopo il
-1° settembre 2008, anche se il dottorato è iniziato prima del 1° settembre 2008.
-Art. 41
-
-Entrata in vigore
+###### Art. 41 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° settembre 2008.
 
-4
-
-[RU 2001 1665, 2003 209, 2004 2963, 2005 1099]
-
-11
-
-414.133.1
-
-12
-
-Scuola universitaria
+[^1]: RS 414.110.37
+[^2]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^3]: RS 172.220.113.40
+[^4]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^5]: RS 414.20
+[^6]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^7]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^8]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^9]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^10]: Originario art. 12.
+[^11]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^12]: Originario art. 13.
+[^13]: Introdotta dal n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^14]: RS 414.138.1
+[^15]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^16]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^17]: Introdotto dal n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^18]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^19]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^20]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^21]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^22]: Introdotto dal n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^23]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^24]: Introdotto dal n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^25]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^26]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^27]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^28]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^29]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^30]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^31]: [RU 2001 1665, 2003 209, 2004 2963, 2005 1099]
+[^32]: Nuovo testo giusta il n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).
+[^33]: Introdotto dal n. I dell’O della Direzione del PF di Zurigo del 20 ago. 2013, in vigore dal 1° nov. 2013 (RU 2013 3369).

@@ -4,779 +4,504 @@ sr: "414.133.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/872"
 title: "Ordonnance du 1<sup>er</sup> juillet 2008 sur le doctorat délivré par l'Ecole polytechnique fédérale de Zurich (Ordonnance sur le doctorat de l'EPF de Zurich)"
 lang: "fr"
-version: "2008-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/872/20080901/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2008-872-20080901-fr-pdf-a.pdf"
-format: "pdf"
+version: "2013-11-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/872/20131101/fr/xml/fedlex-data-admin-ch-eli-cc-2008-872-20131101-fr-xml-1.xml"
+format: "akn"
 ---
 
 414.133.1
-Ordonnance
-sur le doctorat délivré par l’Ecole polytechnique fédérale
-de Zurich
+
+Ordonnance<br>sur le doctorat délivré par l’Ecole polytechnique fédérale de Zurich
+
 (Ordonnance sur le doctorat de l’EPF de Zurich)
-du 1er juillet 2008 (Etat le 1er septembre 2008)
+
+du 1<sup>er</sup> juillet 2008 (Etat le 1<sup>er</sup> novembre 2013)
 
 La Direction de l’Ecole polytechnique fédérale de Zurich,
-vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ et
-l’EPFL1,
+
+vu l’art. 3, al. 1, let. b, de l’ordonnance du 13 novembre 2003 sur l’EPFZ et l’EPFL[^1],
+
 arrête:
 
-Chapitre 1
+# Chapitre 1 Généralités
 
-Généralités
+###### Art. 1 Objet
 
-Art. 1
+La présente ordonnance fixe les conditions, la procédure et les compétences pour l’octroi du doctorat par l’Ecole polytechnique fédérale de Zurich (EPF de Zurich).
 
-Objet
+###### Art. 2 Doctorats
 
-La présente ordonnance fixe les conditions, la procédure et les compétences pour
-l’octroi du doctorat par l’Ecole polytechnique fédérale de Zurich (EPF de Zurich).
-Art. 2
+<sup>1</sup>
 
-Doctorats
+L’EPF de Zurich délivre:
 
-1 L’EPF de Zurich délivre:
+- a. des doctorats ordinaires qui attestent que leurs détenteurs ont fourni un travail scientifique personnel et original et qu’ils sont, par conséquent, aptes à se livrer à des travaux de recherche de haut niveau;
+- b. des doctorats honorifiques en hommage à des personnes ayant rendu d’éminents services à la science.
 
-a.
+<sup>2</sup> Elle donne sur demande des renseignements concernant les diplômes de doctorat délivrés.[^2]
 
-des doctorats ordinaires qui attestent que leurs détenteurs ont fourni un travail scientifique personnel et original et qu’ils sont, par conséquent, aptes à
-se livrer à des travaux de recherche de haut niveau;
+###### Art. 3 Titres de docteur
 
-b.
+<sup>1</sup> L’EPF de Zurich décerne le titre de «docteur ès sciences (dr ès sc. EPF Zurich)».
 
-des doctorats honorifiques en hommage à des personnes ayant rendu
-d’éminents services à la science.
+<sup>2</sup> Les personnes auxquelles est décerné un doctorat honorifique reçoivent le titre de docteur complété par la mention «à titre honorifique» ou «honoris causa».
 
-2 Elle publie les noms des personnes auxquelles elle délivre le diplôme de doctorat.
+###### Art. 4 Comité de doctorat
 
-Art. 3
+<sup>1</sup> Chaque département institue un Comité de doctorat, qui se compose d’au moins trois professeurs.
 
-Titres de docteur
+<sup>2</sup> Sont professeurs au sens de la présente ordonnance les professeurs selon l’art. 1, al. 1, de l’ordonnance du 18 septembre 2003 sur le corps professoral des EPF[^3].[^4]
 
-1 L’EPF de Zurich décerne le titre de «docteur ès sciences (dr ès sc. EPF Zurich)».
-2 Les personnes auxquelles est décerné un doctorat honorifique reçoivent le titre de
+<sup>3</sup> Les membres du Comité de doctorat sont élus par la Conférence du département pour une période de deux ans. Ils sont rééligibles.
 
-docteur complété par la mention «à titre honorifique» ou «honoris causa».
+<sup>4</sup> La composition du Comité de doctorat doit être communiquée au recteur.
 
-RO 2008 6437
-1
-RS 414.110.37
+# Chapitre 2 Doctorats ordinaires
 
-1
+## Section 1 Admission
 
-414.133.1
-Art. 4
+###### Art. 5 Conditions de base
 
-Haute école
+<sup>1</sup> Pour être admis au doctorat, les candidats doivent justifier de bonnes qualifications scientifiques.
 
-Comité de doctorat
+<sup>2</sup>
 
-1 Chaque département institue un Comité de doctorat, qui se compose d’au moins
+Peuvent demander leur inscription comme candidat au doctorat:
 
-trois professeurs.
-2 Sont professeurs au sens de la présente ordonnance:
+- a.
+  les titulaires:
+  - 1. d’un diplôme de master délivré par une EPF,
+  - 2. du diplôme fédéral de pharmacien,
+  - 3. d’un diplôme de master en mathématiques, sciences de l’ingénieur ou sciences naturelles délivré par une université suisse remplissant les conditions définies à l’art. 11, al. 1, de la loi du 8 octobre 1999 sur l’aide aux universités[^5], ou par une haute école avec laquelle les EPF ont conclu une convention ad hoc;
+- b. les titulaires d’un diplôme universitaire dont le niveau correspond à un diplôme de master d’une EPF quant au contenu, à l’ampleur et à l’importance des études;
+- c. les candidats qui suivent des études de master dans l’EPF de Zurich et remplissent les conditions fixées par le règlement d’études du département concerné qui sont requises pour la filière accélérée (*fast track*) permettant d’obtenir le doctorat;
+- d. les titulaires d’un diplôme de master d’une haute école universitaire reconnue par l’EPF de Zurich dans un autre domaine d’enseignement et de recherche que les mathématiques, les sciences de l’ingénieur ou les sciences naturelles, mais dans celui du directeur de thèse;
+- e. les détenteurs d’un diplôme de master d’une haute école universitaire reconnue par l’EPF de Zurich;
+- f. les candidats justifiant de qualifications d’un très haut niveau scientifique.
 
-a.
+###### Art. 6 Directeurs de thèse
 
-les professeurs selon l’art. 1, al. 1, de l’ordonnance du 18 septembre 2003
-sur le corps professoral des EPF2;
+<sup>1</sup> La procédure d’admission est ouverte si une personne s’engage par écrit à diriger la thèse.
 
-b.
+<sup>2</sup>
 
-les détenteurs de chaires financées par le Fonds national suisse de la recherche scientifique (FNS; professeurs-boursiers FNS).
+Le directeur de thèse peut être:
 
-3 Les membres du Comité de doctorat sont élus par la Conférence du département
+- a. un professeur;
+- b.
+  un professeur titulaire ou un privat-docent de l’EPF de Zurich à condition:[^6]
+  - 1.[^7] qu’il exerce cette fonction à titre principal à l’EPF de Zurich, auprès d’un établissement de recherche du domaine des EPF ou dans le cadre d’une chaire commune avec l’Université de Zurich,
+  - 2. que le département concerné ait donné son accord.
 
-pour une période de deux ans. Ils sont rééligibles.
-4 La composition du Comité de doctorat doit être communiquée au recteur.
-
-Chapitre 2
-Section 1
-
-Doctorats ordinaires
-Admission
-
-Art. 5
-
-Conditions de base
-
-1 Pour être admis au doctorat, les candidats doivent justifier de bonnes qualifications
-
-scientifiques.
-2 Peuvent demander leur inscription comme candidat au doctorat:
-
-2
-3
-
-2
-
-a.
-
-les titulaires:
-1. d’un diplôme de master délivré par une EPF,
-2. du diplôme fédéral de pharmacien,
-3. d’un diplôme de master en mathématiques, sciences de l’ingénieur ou
-sciences naturelles délivré par une université suisse remplissant les
-conditions définies à l’art. 11, al. 1, de la loi du 8 octobre 1999 sur
-l’aide aux universités3, ou par une haute école avec laquelle les EPF ont
-conclu une convention ad hoc;
-
-b.
-
-les titulaires d’un diplôme universitaire dont le niveau correspond à un
-diplôme de master d’une EPF quant au contenu, à l’ampleur et à l’importance des études;
-
-c.
-
-les candidats qui suivent des études de master dans l’EPF de Zurich et remplissent les conditions fixées par le règlement d’études du département
-concerné qui sont requises pour la filière accélérée (fast track) permettant
-d’obtenir le doctorat;
-
-RS 172.220.113.40
-RS 414.20
-
-Ordonnance sur le doctorat de l'EPF de Zurich
-
-414.133.1
-
-d.
-
-les titulaires d’un diplôme de master d’une haute école universitaire reconnue par l’EPF de Zurich dans un autre domaine d’enseignement et de
-recherche que les mathématiques, les sciences de l’ingénieur ou les sciences
-naturelles, mais dans celui du directeur de thèse;
-
-e.
-
-les détenteurs d’un diplôme de master d’une haute école universitaire reconnue par l’EPF de Zurich;
-
-f.
-
-les candidats justifiant de qualifications d’un très haut niveau scientifique.
-
-Art. 6
-
-Directeurs de thèse
-
-1 La procédure d’admission est ouverte si une personne s’engage par écrit à diriger
-
-la thèse.
-2 Le directeur de thèse peut être:
-
-a.
-
-un professeur;
-
-b.
-
-un professeur titulaire ou un privat-docent à condition:
-1. qu’il exerce cette fonction à titre principal à l’EPF de Zurich, et
-2. que le département concerné ait donné son accord.
-
-Art. 7
-
-Procédure d’admission
+###### Art. 7 Procédure d’admission
 
 La procédure d’admission comprend deux étapes:
-a.
 
-l’admission provisoire (art. 8 à 10);
+- a. l’admission provisoire (art. 8 à 10);
+- b.[^8] l’admission définitive (art. 12).
 
-b.
+###### Art. 8 Admission provisoire: principes
 
-l’admission définitive (art. 13).
+<sup>1</sup> Les requérants déposent une demande écrite auprès du rectorat.
 
-Art. 8
+<sup>2</sup> Ils y joignent les pièces exigées par le rectorat, qui transmet ensuite le dossier avec préavis du prorecteur responsable des doctorats au département désigné par le directeur de thèse.
 
-Admission provisoire: principes
+<sup>3</sup> Le Comité de doctorat du département examine les demandes et formule ses propositions à l’intention du département, après avoir consulté le directeur de thèse.
 
-1 Les requérants déposent une demande écrite auprès du rectorat.
-2 Ils y joignent les pièces exigées par le rectorat, qui transmet ensuite le dossier avec
+<sup>4</sup> Le département soumet au recteur la proposition d’accepter ou de refuser l’admission.
 
-préavis du prorecteur responsable des doctorats au département désigné par le directeur de thèse.
-3 Le Comité de doctorat du département examine les demandes et formule ses pro-
+<sup>5</sup> Les candidats qui remplissent les conditions définies à l’art. 5, al. 1 et 2, let. a, b, c, ou d, sont, en règle générale, admis provisoirement sans conditions supplémentaires.
 
-positions à l’intention du département, après avoir consulté le directeur de thèse.
-4 Le département soumet au recteur la proposition d’accepter ou de refuser l’admis-
+###### Art. 9 Admission provisoire: modalités
 
-sion.
-5 Les candidats qui remplissent les conditions définies à l’art. 5, al. 1 et 2, let. a, b, c,
+<sup>1</sup> Le prorecteur responsable des doctorats peut admettre provisoirement les candidats qui satisfont aux conditions définies à l’art. 5, al. 1 et 2, let. a, b, c ou d, et à l’art. 6, sans avoir consulté le département. Cette procédure simplifiée requiert l’accord général du département.
 
-ou d, sont, en règle générale, admis provisoirement sans conditions supplémentaires.
-Art. 9
+<sup>2</sup> Le Comité de doctorat du département concerné vérifie, sur la base des dossiers personnels, les qualifications scientifiques des candidats qui, selon l’appréciation du prorecteur, ne remplissent pas les conditions définies à l’art. 5, al. 1, et de ceux visés à l’art. 5, al. 2, let. e ou f. Il propose, après s’être mis d’accord avec le directeur de thèse, les conditions d’admission supplémentaires à imposer au candidat.
 
-Admission provisoire: modalités
+<sup>3</sup> Le recteur fixe les conditions d’admission supplémentaires, sur proposition du département.
 
-1 Le prorecteur responsable des doctorats peut admettre provisoirement les candidats
+###### Art. 10 Conditions d’admission supplémentaires
 
-qui satisfont aux conditions définies à l’art. 5, al. 1 et 2, let. a, b, c ou d, et à l’art. 6,
-sans avoir consulté le département. Cette procédure simplifiée requiert l’accord
-général du département.
-3
+<sup>1</sup> Lorsque des conditions d’admission supplémentaires sont prévues, le département fixe un délai au cas par cas; en règle générale, celui-ci n’excèdera pas une année.
 
-414.133.1
+<sup>2</sup> Le rectorat contrôle si les requérants satisfont aux conditions d’admission supplémentaires qui leur ont été fixées.
 
-Haute école
+<sup>3</sup> Les requérants qui n’ont pas réussi les examens requis à titre de conditions d’admission supplémentaires peuvent, avec l’accord du directeur de thèse, les repasser une fois dans un délai de six mois. Si un examen n’est pas proposé durant ce laps de temps, le recteur peut, sur demande du directeur de thèse, autoriser une prolongation du délai.[^9]
 
-2 Le Comité de doctorat du département concerné vérifie, sur la base des dossiers
+###### Art. 11[^10] Plan de recherche
 
-personnels, les qualifications scientifiques des candidats qui, selon l’appréciation du
-prorecteur, ne remplissent pas les conditions définies à l’art. 5, al. 1, et de ceux visés
-à l’art. 5, al. 2, let. e ou f. Il propose, après s’être mis d’accord avec le directeur de
-thèse, les conditions d’admission supplémentaires à imposer au candidat.
-3 Le recteur fixe les conditions d’admission supplémentaires, sur proposition du
+<sup>1</sup>
 
-département.
-Art. 10
+Les candidats admis provisoirement établissent un plan de recherche. Ce dernier fixe:
 
-Conditions d’admission supplémentaires
+- a. les objectifs de la thèse;
+- b. les grands axes de celle-ci;
+- c. les obligations qui incombent au candidat.
 
-1 Lorsque des conditions d’admission supplémentaires sont prévues, le département
+<sup>2</sup> Le plan de recherche est soumis au directeur de thèse et, si possible, à un co‑rapporteur.
 
-fixe un délai au cas par cas; en règle générale, celui-ci n’excèdera pas une année.
-2 Le rectorat contrôle si les requérants satisfont aux conditions d’admission supplé-
+<sup>3</sup> Le directeur de thèse soumet le plan de recherche au Comité de doctorat pour approbation.
 
-mentaires qui leur ont été fixées.
-3 Les
+<sup>4</sup> Le plan de recherche doit être présenté dans un délai de douze mois à compter de la date de l’admission provisoire. Toute prolongation de ce délai doit être approuvée par le Comité de doctorat.[^11]
 
-requérants qui n’ont pas réussi les examens requis à titre de conditions
-d’admission supplémentaires peuvent, avec l’accord du directeur de thèse, les repasser une fois dans le délai de six mois.
-Art. 11
+###### Art. 12[^12] Admission définitive
 
-Immatriculation et inscription
+<sup>1</sup>
 
-1 Le requérant est immatriculé provisoirement lorsqu’il a envoyé le dossier complet
+Sont définitivement admis au doctorat les candidats:
 
-de candidature et que le prorecteur responsable des doctorats a émis un avis favorable.
-2 Lorsque le requérant a été admis provisoirement, il est immatriculé et inscrit.
+- a. dont le plan de recherche a été accepté, et
+- b. qui ont satisfait aux conditions d’admission supplémentaires qui leur ont été posées dans le cadre de la procédure d’admission provisoire.
 
-Art. 12
+<sup>2</sup> Les candidats en procédure de doctorat accélérée (*fast track*) ne sont définitivement admis que lorsqu’ils ont obtenu le diplôme de master.
 
-Plan de recherche
+<sup>3</sup> Les départements peuvent fixer des conditions d’admission supplémentaires valables pour tous les candidats; le recteur doit donner son approbation.
 
-1 Les candidats admis provisoirement établissent un plan de recherche. Ce dernier fixe:
+<sup>4</sup> Le recteur décide de l’admission au doctorat sur proposition du département.
 
-a.
+## Section 1a[^13] Immatriculation et exmatriculation
 
-les objectifs de la thèse;
+###### Art. 13 Immatriculation et inscription
 
-b.
+<sup>1</sup> Le requérant est immatriculé provisoirement lorsqu’il a envoyé le dossier complet de candidature et que le prorecteur responsable des doctorats a émis un avis favorable.
 
-les grands axes de celle-ci;
+<sup>2</sup> Lorsque le requérant a été admis provisoirement, il est immatriculé et inscrit.
 
-c.
+###### Art. 13a Immatriculations multiples
 
-les obligations qui incombent au candidat.
+<sup>1</sup> L’immatriculation simultanée dans plusieurs hautes écoles au niveau doctorat est interdite. Sont exceptées les immatriculations de durée limitée auprès d’autres hautes écoles dans le cadre d’une collaboration à des fins de recherche ou dans le cadre d’un programme de mobilité ou d’échange.
 
-2 Le
+<sup>2</sup> L’immatriculation simultanée au niveau doctorat à l’EPF de Zurich et à un autre niveau d’études à l’EPF de Zurich ou dans une autre haute école doit être communiquée au directeur de thèse.
 
-plan de recherche est soumis au directeur de thèse et, si possible, à un
-co-rapporteur.
+###### Art. 13b Exmatriculation
 
-3 Le directeur de thèse soumet le plan de recherche au Comité de doctorat pour
+L’exmatriculation entraîne la suppression de tous les droits acquis lors de l’immatriculation.
 
-approbation.
-4 Le plan de recherche doit être présenté dans un délai de douze mois à compter de la
+###### Art. 13c Exmatriculation par les doctorants
 
-date de l’inscription. Toute prolongation de ce délai doit être approuvée par le Comité
-de doctorat.
+Les doctorants qui souhaitent quitter l’EPF de Zurich avant la fin de leur doctorat font, par écrit ou lors d’un entretien personnel, une déclaration d’exmatriculation au rectorat.
 
-4
+###### Art. 13d Exmatriculation par l’EPF de Zurich
 
-Ordonnance sur le doctorat de l'EPF de Zurich
+<sup>1</sup> Les étudiants ayant achevé leur doctorat avec succès sont automatiquement exmatriculés.
 
-Art. 13
+<sup>2</sup>
 
-414.133.1
+Par ailleurs, les doctorants sont exmatriculés notamment:
 
-Admission définitive
+- a. s’ils ont été admis sur la base d’indications fausses ou incomplètes;
+- b. s’ils ne s’inscrivent pas au semestre;
+- c. s’ils ne respectent pas les délais de paiement des finances de cours, des contributions semestrielles obligatoires ou, le cas échéant, d’autres taxes;
+- d. s’ils ne respectent pas le délai imparti pour passer l’examen oral selon l’art. 27, al. 4;
+- e. s’ils n’ont pas trouvé de nouveau directeur de thèse, conformément à l’art. 20, al. 2; ou
+- f. si une mesure disciplinaire a été prononcée à leur encontre sur la base du règlement disciplinaire du 2 novembre 2004 de l’EPF de Zurich[^14].
 
-1 Sont définitivement admis au doctorat les candidats:
+###### Art. 13e Retour à l’EPF de Zurich au niveau doctorat
 
-a.
+En cas de retour à l’EPF de Zurich au niveau doctorat, la procédure d’admission ordinaire prévue aux art. 5 à 12 s’applique.
 
-dont le plan de recherche a été accepté, et
+## Section 2 Thèse de doctorat
 
-b.
+###### Art. 14 Sujet de la thèse
 
-qui ont satisfait aux conditions d’admission supplémentaires qui leur ont été
-posées dans le cadre de la procédure d’admission provisoire.
+Le sujet de la thèse doit s’inscrire d’une manière prépondérante dans la branche du directeur de thèse. Il peut être pluridisciplinaire.
 
-2 Les candidats en procédure de doctorat accélérée (fast track) ne sont définitive-
+###### Art. 15 Direction de la thèse et encadrement
 
-ment admis que lorsqu’ils ont obtenu le diplôme de master.
-3 Les départements peuvent fixer des conditions d’admission supplémentaires vala-
+<sup>1</sup> Le directeur de thèse désigne au besoin une ou plusieurs personnes supplémentaires chargées de suivre le travail du candidat.
 
-bles pour tous les candidats; le recteur doit donner son approbation.
-4 Le recteur décide de l’admission au doctorat sur proposition du département.
+<sup>2</sup> Sur proposition du directeur de thèse, le Comité de doctorat désigne un co-rapporteur et en informe le recteur. Il doit le faire au plus tard trois ans après l’admission provisoire. Il peut nommer, sur son initiative ou sur proposition du directeur de thèse, d’autres co-rapporteurs au cours de la procédure de préparation de la thèse.[^15]
 
-Section 2
+<sup>3</sup> Le candidat remet chaque année au directeur de thèse, si celui-ci le souhaite ou de son propre chef, un rapport écrit sur l’avancement de ses travaux. Celui-ci se prononce par écrit sur ce rapport dans les meilleurs délais.
 
-Thèse de doctorat
+###### Art. 16 Réalisation de la thèse
 
-Art. 14
+<sup>1</sup> En règle générale, la thèse doit être exécutée à l’EPF de Zurich ou dans une autre institution du domaine des EPF.[^16]
 
-Sujet de la thèse
+<sup>2</sup> Les travaux peuvent être exécutés en dehors du domaine des EPF si la réalisation de la thèse l’exige et que les conditions nécessaires sont réunies; le département doit donner son autorisation.
 
-Le sujet de la thèse doit s’inscrire d’une manière prépondérante dans la branche du
-directeur de thèse. Il peut être pluridisciplinaire.
-Art. 15
+<sup>3</sup> Le directeur de thèse peut autoriser de brefs séjours en dehors du domaine des EPF à des fins de recherche.
 
-Direction de la thèse et encadrement
+<sup>4</sup> Dans tous les cas, le directeur de thèse doit avoir accès aux installations utilisées et aux documents d’expériences des candidats.
 
-1 Le directeur de thèse désigne au besoin une ou plusieurs personnes supplémentai-
+###### Art. 17 Divergences de vues
 
-res chargées de suivre le travail du candidat.
-2 Sur
+<sup>1</sup> Le chef de département concerné ou une personne désignée par lui s’efforce d’aplanir d’éventuels différends sérieux entre le candidat et le directeur de thèse.
 
-proposition du directeur de thèse, le Comité de doctorat désigne un
-co-rapporteur et en informe le recteur. Il peut le faire parallèlement à l’approbation
-du plan de recherche ou au plus tard deux ans après l’admission provisoire. Le
-Comité de doctorat peut nommer d’autres experts au cours de la procédure de préparation de la thèse.
+<sup>2</sup> En cas de besoin, le prorecteur assume le rôle d’intermédiaire.
 
-3 Le candidat remet chaque année au directeur de thèse, si celui-ci le souhaite ou de
-son propre chef, un rapport écrit sur l’avancement de ses travaux. Celui-ci se prononce par écrit sur ce rapport dans les meilleurs délais.
+<sup>3</sup> Si les tentatives de conciliation restent vaines et que le directeur de thèse désire cesser d’accompagner le candidat, le prorecteur responsable des doctorats convoque, à la demande du candidat, la Commission de conciliation.
 
-Art. 16
+<sup>4</sup> Si aucun accord ne peut être trouvé, le recteur doit prendre une décision.
 
-Réalisation de la thèse
+###### Art. 18 Composition de la Commission de conciliation
 
-1 En règle générale, la thèse doit être exécutée à l’EPF de Zurich ou dans un établis-
+<sup>1</sup>
 
-sement de recherche du domaine des EPF.
-2 Les travaux peuvent être exécutés en dehors du domaine des EPF si la réalisation
+La Commission de conciliation en matière de doctorat comprend:
 
-de la thèse l’exige et que les conditions nécessaires sont réunies; le département doit
-donner son autorisation.
-3 Le directeur de thèse peut autoriser de brefs séjours en dehors du domaine des EPF
+- a. le prorecteur responsable des doctorats (présidence);
+- b. le chef du département ou un délégué aux études mandaté par lui et provenant du département concerné;
+- c. un représentant de l’Association académique du corps intermédiaire de l’EPF de Zurich (AVETH).
 
-à des fins de recherche.
-4 Dans tous les cas, le directeur de thèse doit avoir accès aux installations utilisées et
+<sup>2</sup> L’AVETH nomme ses représentants au sein de la Commission de conciliation et leurs suppléants tous les deux ans. Ils sont rééligibles.
 
-aux documents d’expériences des candidats.
-5
+<sup>3</sup> Aucune personne participant à la thèse de doctorat en question ne peut siéger au sein de cette commission.
 
-414.133.1
-Art. 17
+###### Art. 19 Procédure de la Commission de conciliation
 
-Haute école
+<sup>1</sup> La Commission de conciliation auditionne les deux parties et leur soumet une proposition de conciliation si elle le juge approprié.
 
-Divergences de vues
+<sup>2</sup> Si aucune proposition de conciliation n’est faite ou si l’une des parties la rejette, la Commission de conciliation clôt la procédure et communique sa recommandation au recteur.
 
-1 Le
+###### Art. 20 Retrait ou défaillance du directeur de thèse
 
-chef de département concerné ou une personne désignée par lui s’efforce
-d’aplanir d’éventuels différends sérieux entre le candidat et le directeur de thèse.
+<sup>1</sup> Si, contrairement au résultat de la procédure décrite à l’art. 17, le directeur de thèse ne poursuit pas son travail sans avoir de raison suffisante ou qu’il n’est plus en mesure de remplir sa fonction, le département veille dans la mesure du possible à ce que le candidat puisse continuer sa thèse.
 
-2 En cas de besoin, le prorecteur assume le rôle d’intermédiaire.
-3 Si les tentatives de conciliation restent vaines et que le directeur de thèse désire
+<sup>2</sup> Si les efforts du département n’aboutissent pas, le doctorant a la possibilité de trouver lui-même un nouveau directeur de thèse dans un délai maximal de six mois.[^17]
 
-cesser d’accompagner le candidat, le prorecteur responsable des doctorats convoque,
-à la demande du candidat, la Commission de conciliation.
-4 Si aucun accord ne peut être trouvé, le recteur doit prendre une décision.
+###### Art. 21 Langue
 
-Art. 18
+<sup>1</sup> Les candidats rédigent leur thèse en allemand, français, italien ou anglais. Le mélange de langues n’est pas autorisé.
 
-Composition de la Commission de conciliation
+<sup>2</sup> Sur demande écrite et dûment motivée du candidat, le recteur peut accorder une dérogation.
 
-1 La Commission de conciliation en matière de doctorat comprend:
+<sup>3</sup> Dans tous les cas, un résumé doit être rédigé en allemand, français ou italien et en anglais.
 
-a.
+## Section 3 Etudes doctorales
 
-le prorecteur responsable des doctorats (présidence);
+###### Art. 22[^18] But
 
-b.
+<sup>1</sup> Les candidats ont le droit et le devoir de se perfectionner dans le cadre d’études doctorales.
 
-le chef du département ou un délégué aux études mandaté par lui et provenant du département concerné;
+<sup>2</sup>
 
-c.
+Les objectifs des études doctorales sont:
 
-un représentant de l’Association académique du corps intermédiaire de
-l’EPF de Zurich (AVETH).
+- a. l’acquisition de connaissances et de savoir-faire dans le domaine sur lequel porte la thèse, dans des domaines voisins et dans des domaines transversaux;
+- b. l’intégration dans la communauté scientifique.
 
-2 L’AVETH nomme ses représentants au sein de la Commission de conciliation et
+###### Art. 23[^19] Forme
 
-leurs suppléants tous les deux ans. Ils sont rééligibles.
-3 Aucune personne participant à la thèse de doctorat en question ne peut siéger au
+<sup>1</sup>
 
-sein de cette commission.
-Art. 19
+Les études doctorales sont effectuées:
 
-Procédure de la Commission de conciliation
+- a. dans le cadre d’un programme établi individuellement; ou
+- b. dans le cadre d’un programme de doctorat déterminé par le département.
 
-1 La Commission de conciliation auditionne les deux parties et leur soumet une
+<sup>2</sup> Les candidats établissent le programme individuel d’études doctorales après consultation avec leur directeur de thèse.
 
-proposition de conciliation si elle le juge approprié.
-2 Si aucune proposition de conciliation n’est faite ou si l’une des parties la rejette, la
+<sup>3</sup> Les départements édictent les prescriptions de détail applicables aux programmes individuels d’études doctorales et aux programmes de doctorat. La Direction de l’école doit les approuver.
 
-Commission de conciliation clôt la procédure et communique sa recommandation au
-recteur.
-Art. 20
+<sup>4</sup> Si la thèse est réalisée en dehors du domaine des EPF, le département arrête, sur proposition du directeur de thèse, les exigences auxquelles doivent satisfaire les études doctorales.
 
-Retrait ou défaillance du directeur de thèse
+###### Art. 24[^20] Prestations
 
-Si, contrairement au résultat de la procédure décrite à l’art. 17, le directeur de thèse
-ne poursuit pas son travail sans avoir de raison suffisante ou qu’il n’est plus en
-mesure de remplir sa fonction, le département veille dans la mesure du possible à ce
-que le candidat puisse continuer sa thèse.
-Art. 21
+<sup>1</sup> Les études doctorales sont exprimées en points de crédit.
 
-Langue
+<sup>2</sup> Un point de crédit correspond à une prestation de 25 à 30 heures de travail.
 
-1 Les candidats rédigent leur thèse en allemand, français, italien ou anglais. Le
+###### Art. 25[^21] Exigences
 
-mélange de langues n’est pas autorisé.
-2 Sur demande écrite et dûment motivée du candidat, le recteur peut accorder une
+<sup>1</sup> Un minimum de douze points de crédit est exigé des candidats au doctorat.
 
-dérogation.
+<sup>2</sup> Les candidats doivent acquérir au moins un tiers des points de crédit exigés dans des matières étrangères au domaine sur lequel porte leur thèse.
 
-6
+###### Art. 25a[^22] Prestations prises en compte
 
-Ordonnance sur le doctorat de l'EPF de Zurich
+<sup>1</sup> Les points de crédit ne sont accordés que s’il peut être établi que le candidat a fourni lui-même les prestations nécessaires.
 
-414.133.1
+<sup>2</sup> La participation active au sein d’organes ou de groupes de travail de l’EPF de Zurich peut être prise en compte sous la forme de points de crédit.
 
-3 Dans tous les cas, un résumé doit être rédigé en allemand, français ou italien et en
+<sup>3</sup> Les examens qui doivent être passés pour l’admission au doctorat ne donnent droit à aucun point de crédit dans les études doctorales.
 
-anglais.
+## Section 4 Procédure de promotion au doctorat
 
-Section 3
+###### Art. 26 Commission d’examen
 
-Etudes doctorales
+<sup>1</sup>
 
-Art. 22
+La commission d’examen comprend:
 
-But, forme et exigences
+- a. un président;
+- b. le directeur de thèse en qualité de rapporteur;
+- c. les co-rapporteurs;
+- d. s’il existe un rapport de dépendance entre le directeur de thèse et les co‑rapporteurs: une personne neutre faisant fonction d’expert.
 
-1 Les candidats ont le droit et le devoir de se perfectionner.
-2 Les objectifs des études doctorales sont:
+<sup>2</sup> Le chef du département concerné désigne le président.
 
-a.
+<sup>3</sup> Lorsque le directeur de thèse n’est pas professeur, au moins un co-rapporteur doit l’être.
 
-l’acquisition de connaissances et de savoir-faire dans le domaine sur lequel
-porte la thèse, dans des domaines voisins et dans des domaines transversaux;
+###### Art. 27 Examen oral
 
-b.
+<sup>1</sup> L’examen oral, d’une durée minimale d’une heure, porte sur le ou les domaines auxquels a trait la thèse.
 
-l’intégration dans la communauté scientifique.
+<sup>2</sup> Il a lieu devant la commission d’examen.
 
-3 Les études doctorales sont exprimées en points de crédit.
-4 Un point de crédit correspond à une prestation de 25 à 30 heures de travail. Le
+<sup>3</sup> La Conférence du département détermine dans quelle mesure l’examen oral est public.
 
-crédit n’est accordé que s’il peut être établi que le candidat a fourni lui-même les
-prestations nécessaires.
-5 Un minimum de douze points de crédit est exigé des candidats au doctorat.
-6 Les candidats doivent acquérir au moins un tiers des points de crédit exigés dans
+<sup>4</sup> L’examen oral a lieu au plus tard six ans après l’admission provisoire du candidat. Dans des cas exceptionnels, le recteur peut accorder une prolongation de ce délai, sur demande du département.[^23]
 
-des matières étrangères au domaine sur lequel porte leur thèse.
-7 La participation active au sein d’organes ou de groupes de travail de l’EPF de
+###### Art. 28 Appréciation de la thèse et de l’examen oral
 
-Zurich peut être prise en compte sous la forme de points de crédit.
-8 Les études doctorales sont effectuées dans le cadre d’un programme établi indivi-
+<sup>1</sup> Le rapporteur et les co-rapporteurs établissent chacun un rapport dans lequel ils donnent leur avis sur la thèse et le transmettent au département avant l’examen oral.
 
-duellement ou dans celui d’un programme de doctorat réglementé.
-Art. 23
+<sup>2</sup> La commission d’examen décide si le candidat a réussi ou non la thèse et l’examen oral. Elle fait rapport à la Conférence du département concerné.
 
-Programmes individuels d’études doctorales
+###### Art. 28a[^24] Confidentialité des rapports
 
-1 Les candidats peuvent, en accord avec leur directeur de thèse, établir leur pro-
+<sup>1</sup> Les rapports au sens de l’art. 28, al. 1, sont confidentiels.
 
-gramme individuel d’études doctorales.
-2 Si la thèse est réalisée en dehors du domaine des EPF, le département arrête, sur
+<sup>2</sup>
 
-proposition du directeur de thèse, les exigences auxquelles doivent satisfaire les
-études doctorales.
-Art. 24
+Peuvent consulter les rapports:
 
-Programmes de doctorat
+- a. les membres de la commission d’examen;
+- b. les membres d’autres organes chargés d’apprécier la thèse.
 
-Les départements peuvent structurer leur offre en matière d’études doctorales sous la
-forme de programmes de doctorat.
-Art. 25
+<sup>3</sup> Les candidats ne peuvent se prévaloir du droit de consulter les rapports qui concernent leur propre thèse.
 
-Prescriptions de détail
+###### Art. 29 Répétition
 
-1 Les départements édictent les prescriptions de détail applicables aux programmes
+<sup>1</sup> Les candidats qui ont échoué à l’examen oral sont autorisés à s’y représenter une seule fois dans un délai de six mois.
 
-individuels d’études doctorales et aux programmes de doctorat, sur proposition de la
-Commission d’enseignement.
-2 Le recteur doit les approuver.
+<sup>2</sup> Si la thèse a été refusée, elle peut être remaniée une seule fois. La commission d’examen fixe le délai dans lequel la nouvelle version doit être établie et informe le candidat par écrit de la suite de la procédure.[^25]
 
-7
+###### Art. 30[^26] Octroi du doctorat
 
-414.133.1
+La Conférence du département dans lequel le candidat est inscrit décide, sur la base du rapport de la commission d’examen, d’accorder ou de refuser le doctorat.
 
-Haute école
+###### Art. 31 Etablissement du doctorat
 
-Section 4
+<sup>1</sup>
 
-Procédure de promotion au doctorat
+Le diplôme de doctorat contient:
 
-Art. 26
+- a. le nom de la personne à qui il a été délivré;
+- b. le titre de docteur;
+- c. le titre de la thèse;
+- d. la date de l’examen oral;
+- e. la date à partir de laquelle peut être porté le titre de docteur;
+- f. les signatures du recteur et du chef du département qui sont en fonction à la date à partir de laquelle le titre de docteur peut être porté;
+- g. le sceau de l’EPF de Zurich.[^27]
 
-Commission d’examen
+<sup>2</sup> Le doctorat est remis au cours de la cérémonie de doctorat qui suit la livraison du nombre d’exemplaires requis ainsi que d’une version électronique de la thèse.
 
-1 La commission d’examen comprend:
+###### Art. 32 Droit de porter le titre de docteur
 
-a.
+Une fois fourni le nombre d’exemplaires requis et une version électronique de leur thèse, les personnes à qui l’on a délivré un doctorat reçoivent une attestation qui les autorise à porter le titre de docteur.
 
-un président;
-
-b.
-
-le directeur de thèse en qualité de rapporteur;
-
-c.
-
-les co-rapporteurs;
-
-d.
-
-s’il existe un rapport de dépendance entre le directeur de thèse et les co-rapporteurs: une personne neutre faisant fonction d’expert.
-
-2 Le chef du département concerné désigne le président.
-3 Lorsque le directeur de thèse n’est pas professeur, au moins un co-rapporteur doit
-
-l’être.
-Art. 27
-
-Examen oral
-
-1 L’examen oral, d’une durée minimale d’une heure, porte sur le ou les domaines
-
-auxquels a trait la thèse.
-2 Il a lieu devant la commission d’examen.
-3 La Conférence du département détermine dans quelle mesure l’examen oral est
-
-public.
-4 L’examen oral a lieu, au plus tard, six ans après l’immatriculation du candidat.
-
-Dans des cas exceptionnels, le recteur peut accorder une prolongation de ce délai,
-sur demande du département.
-Art. 28
-
-Appréciation de la thèse et de l’examen oral
-
-1 Le rapporteur et les co-rapporteurs établissent chacun un rapport dans lequel ils
-
-donnent leur avis sur la thèse et le transmettent au département avant l’examen oral.
-2 La commission d’examen décide si le candidat a réussi ou non la thèse et l’examen
-
-oral. Elle fait rapport à la Conférence du département concerné.
-Art. 29
-
-Répétition
-
-1 Les candidats qui ont échoué à l’examen oral sont autorisés à s’y représenter une
-
-seule fois dans un délai de six mois.
-2 Si la thèse a été refusée, elle peut être remaniée une seule fois. Le département
-
-fixe, en accord avec le directeur de thèse, le délai dans lequel la nouvelle version
-doit être établie et informe le candidat par écrit de la suite de la procédure.
-
-8
-
-Ordonnance sur le doctorat de l'EPF de Zurich
-
-Art. 30
-
-414.133.1
-
-Octroi du doctorat
-
-1 La Conférence du département dans lequel le candidat est inscrit soumet à la
-
-Conférence d’enseignement la proposition d’accorder ou de refuser le doctorat, sur
-la base du rapport de la commission d’examen.
-2 La Conférence d’enseignement statue sur l’octroi du doctorat.
-3 Elle fonde sa décision sur l’appréciation de la thèse et sur les résultats de l’examen
-
-oral.
-4 Elle statue dans un délai de six mois après le dépôt de la thèse.
-
-Art. 31
-
-Etablissement du doctorat
-
-1 Le doctorat contient:
-
-a.
-
-le nom de la personne à qui il a été délivré;
-
-b.
-
-le titre de docteur;
-
-c.
-
-les signatures du recteur et du chef du département;
-
-d.
-
-le sceau de l’EPF de Zurich.
-
-2 Le doctorat est remis au cours de la cérémonie de doctorat qui suit la livraison du
-
-nombre d’exemplaires requis ainsi que d’une version électronique de la thèse.
-Art. 32
-
-Droit de porter le titre de docteur
-
-Une fois fourni le nombre d’exemplaires requis et une version électronique de leur
-thèse, les personnes à qui l’on a délivré un doctorat reçoivent une attestation qui les
-autorise à porter le titre de docteur.
-Art. 33
-
-Taxe
+###### Art. 33 Taxe
 
 Le doctorat ordinaire donne lieu à une taxe.
 
-Chapitre 3
+# Chapitre 3 Droits relevant de la propriété intellectuelle
 
-Droits relevant de la propriété intellectuelle
+###### Art. 34 Droits d’auteur
 
-Art. 34
+<sup>1</sup> Sous réserve de l’art. 35, la thèse est soumise au droit régissant la propriété intellectuelle en général.
 
-Droits d’auteur
+<sup>2</sup> La thèse ne peut être publiée *in extenso* qu’une fois qu’elle a été acceptée par la Conférence du département.[^28]
 
-1 Sous réserve de l’art. 35, la thèse est soumise au droit régissant la propriété intel-
+<sup>3</sup> Les contrats que les auteurs concluent avec des tiers, tels que les contrats de recherche, ne doivent pas contenir de clauses permettant d’ajourner indûment ni, en aucun cas, d’exclure la publication de la thèse, ni, en aucun cas, excluant la publication.
 
-lectuelle en général.
-2 La thèse ne peut être publiée in extenso qu’une fois qu’elle a été acceptée par la
+<sup>4</sup> L’EPF de Zurich peut remettre des résumés ou des copies des thèses à des institutions scientifiques ou publiques.
 
-Conférence d’enseignement.
-3 Les contrats que les auteurs concluent avec des tiers, tels que les contrats de
+<sup>5</sup> La livraison de la version électronique de la thèse donne à l’EPF de Zurich le droit de la publier et de prendre des mesures archivistiques. Demeurent réservés les intérêts dignes d’être protégés des personnes concernées, notamment en prévision de demandes de brevets et de requêtes subséquentes en cours auprès d’institutions chargées d’encourager la recherche, et les droits contraires de tiers.[^29]
 
-recherche, ne doivent pas contenir de clauses permettant d’ajourner indûment ni, en
-aucun cas, d’exclure la publication de la thèse, ni, en aucun cas, excluant la publication.
+###### Art. 35 Inventions
 
-9
+Dans le cadre de la thèse, les droits en matière d’invention sont régis par le droit du personnel, dans la mesure où l’invention en question a été faite pendant les rapports de service.
 
-414.133.1
+# Chapitre 4 Doctorat honorifique
 
-Haute école
+###### Art. 36
 
-4 L’EPF de Zurich peut remettre des résumés ou des copies des thèses à des institu-
+<sup>1</sup>
 
-tions scientifiques ou publiques.
-5 La livraison de la version électronique de la thèse donne à l’EPF de Zurich le droit
+L’EPF de Zurich décerne le doctorat honorifique lorsque:
 
-de la publier et de prendre des mesures archivistiques. Demeurent réservées les
-déclarations écrites de l’auteur en disposant autrement ou des droits contraires de
-tiers.
-Art. 35
+- a. les professeurs ordinaires et extraordinaires ainsi que les professeurs-assistants d’un département le proposent à l’unanimité, et que
+- b.[^30] la Conférence des chefs de département approuve la proposition à la majorité des participants ayant le droit de vote.
+- [tab] <sup>2</sup> Les votes sont secrets; les abstentions sont admises.
 
-Inventions
+<sup>3</sup> Le recteur règle les détails de la procédure régissant l’octroi du doctorat honorifique dans une directive.
 
-Dans le cadre de la thèse, les droits en matière d’invention sont régis par le droit du
-personnel, dans la mesure où l’invention en question a été faite pendant les rapports
-de service.
+<sup>4</sup> Le recteur remet les doctorats honorifiques au cours d’une cérémonie académique.
 
-Chapitre 4
+# Chapitre 5 Juridiction administrative
 
-Doctorat honorifique
+###### Art. 37
 
-Art. 36
-1 L’EPF de Zurich décerne le doctorat honorifique lorsque:
+<sup>1</sup> Les décisions prises en vertu de la présente ordonnance peuvent faire l’objet d’un recours.
 
-a.
+<sup>2</sup> La Commission de recours interne des EPF est l’autorité de recours.
 
-les professeurs ordinaires et extraordinaires ainsi que les professeursassistants d’un département le proposent à l’unanimité, et que
+# Chapitre 6 Dispositions finales
 
-b.
-
-la Conférence des chefs de département approuve la proposition à la majorité simple.
-
-2 Les votes sont secrets; les abstentions sont admises.
-3 Le recteur règle les détails de la procédure régissant l’octroi du doctorat honorifi-
-
-que dans une directive.
-4 Le recteur remet les doctorats honorifiques au cours d’une cérémonie académique.
-
-Chapitre 5
-
-Juridiction administrative
-
-Art. 37
-1 Les décisions prises en vertu de la présente ordonnance peuvent faire l’objet d’un
-
-recours.
-2 La Commission de recours interne des EPF est l’autorité de recours.
-
-10
-
-Ordonnance sur le doctorat de l'EPF de Zurich
-
-Chapitre 6
-
-Dispositions finales
-
-Art. 38
-
-Dispositions d’exécution
-
-414.133.1
+###### Art. 38 Dispositions d’exécution
 
 Le recteur fixe les dispositions d’exécution nécessaires, concernant notamment:
-a.
 
-l’organisation de l’examen d’admission;
+- a. l’organisation de l’examen d’admission;
+- b. les travaux de thèse réalisés en dehors du domaine des EPF;
+- c. la procédure de promotion au doctorat et l’examen oral;
+- d. le dépôt de la thèse et la remise du nombre d’exemplaires requis;
+- e. la direction de travaux de thèse par des professeurs émérites ou des professeurs qui ont quitté l’EPF de Zurich;
+- f. les conditions de désignation des directeurs de thèse et des co-rapporteurs;
+- g. la remise de résumés ou de copies des thèses à des institutions scientifiques ou publiques.
 
-b.
+###### Art. 39 Abrogation du droit en vigueur
 
-les travaux de thèse réalisés en dehors du domaine des EPF;
+L’ordonnance du 16 décembre 2000 sur le doctorat de l’EPF de Zurich[^31] est abrogée.
 
-c.
+###### Art. 40[^32] Dispositions transitoires
 
-la procédure de promotion au doctorat et l’examen oral;
+<sup>1</sup> Les doctorants immatriculés avant le 1<sup>er</sup> janvier 2003 doivent signifier lors de l’inscription à l’examen oral s’ils souhaitent obtenir un titre de docteur selon l’art. 3, al. 1, ou selon l’ancien droit.
 
-d.
+<sup>2</sup> Les doctorants immatriculés avant le 1<sup>er</sup> avril 2001 doivent avoir présenté une première fois l’examen oral le 1<sup>er</sup> novembre 2014 au plus tard.
 
-le dépôt de la thèse et la remise du nombre d’exemplaires requis;
+<sup>3</sup> Les doctorants immatriculés avant le 1<sup>er</sup> octobre 1998 ne doivent pas attester de points de crédits acquis durant les études doctorales.
 
-e.
+###### Art. 40a[^33] Disposition transitoire de la modification du 20 août 2013
 
-la direction de travaux de thèse par des professeurs émérites ou des professeurs qui ont quitté l’EPF de Zurich;
+L’art. 25*a*, al. 3, ne s’applique pas aux doctorants immatriculés avant le 1<sup>er</sup> novembre 2013.
 
-f.
+###### Art. 41 Entrée en vigueur
 
-les conditions de désignation des directeurs de thèse et des co-rapporteurs;
+La présente ordonnance entre en vigueur le 1<sup>er</sup> septembre 2008.
 
-g.
-
-la remise de résumés ou de copies des thèses à des institutions scientifiques
-ou publiques.
-
-Art. 39
-
-Abrogation du droit en vigueur
-
-L’ordonnance du 16 décembre 2000 sur le doctorat de l’EPF de Zurich4 est abrogée.
-Art. 40
-
-Dispositions transitoires
-
-1 L’ancien droit s’applique aux candidats au doctorat immatriculés avant le 1er sep-
-
-tembre 2008.
-2 L’art. 34, al. 5, s’applique aux travaux de thèse déposés après le 1er septembre
-2008, même si le doctorat a débuté avant le 1er septembre 2008.
-
-Art. 41
-
-Entrée en vigueur
-
-La présente ordonnance entre en vigueur le 1er septembre 2008.
-
-4
-
-[RO 2001 1665, 2003 209, 2004 2963, 2005 1099]
-
-11
-
-414.133.1
-
-12
-
-Haute école
+[^1]: RS 414.110.37
+[^2]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^3]: RS 172.220.113.40
+[^4]: Nouvelle teneur selon de ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^5]: RS 414.20
+[^6]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^7]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^8]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^9]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^10]: Anciennement art. 12.
+[^11]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^12]: Anciennement art. 13.
+[^13]: Introduite par le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^14]: RS 414.138.1
+[^15]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^16]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^17]: Introduit par le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^18]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^19]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^20]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^21]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^22]: Introduit par le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^23]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^24]: Introduit par le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^25]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^26]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^27]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^28]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^29]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^30]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^31]: [RO 2001 1665, 2003 209, 2004 2963, 2005 1099]
+[^32]: Nouvelle teneur selon le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
+[^33]: Introduit par le ch. I de l’O de la Direction de l’EPF de Zurich du 20 août 2013, en vigueur depuis le 1er nov. 2013 (RO 2013 3369).
