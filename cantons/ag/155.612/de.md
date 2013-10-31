@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "155.612"
 title: "Reglement der Justizleitung über die Anzahl der übrigen Richterinnen und Richter (nebenamtliche Richterinnen und Richter an den Bezirksgerichten; Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes; Mitglieder der Schlichtungsbehörden für Miete und Pacht; Mitglieder der Schlichtungsbehörde für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen)"
 lang: "de"
-version: "2013-01-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.612/versions/1640/show_as_json"
+version: "2013-11-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/155.612/versions/1875/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1610"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Reglement<br>der Justizleitung über die Anzahl der übrigen Richterinnen und Ri
 
 (nebenamtliche Richterinnen und Richter an den Bezirksgerichten; Fachrichterinnen und Fachrichter des Kindes- und Erwachsenenschutzes; Mitglieder der Schlichtungsbehörden für Miete und Pacht; Mitglieder der Schlichtungsbehörde für Gleichstellungsfragen; Friedensrichterinnen und Friedensrichter nach Kreisen)
 
-Vom 07.06.2012 (Stand 01.01.2013)
+Vom 07.06.2012 (Stand 01.11.2013)
 
-Die Verwaltungskommission[^1],
+Die Justizleitung des Kantons Aargau,
 
-gestützt auf § 12 Abs. 4 des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember 2011[^2],
+gestützt auf § 12 Abs. 4 des Gerichtsorganisationsgesetzes (GOG) vom 6. Dezember 2011[^1], \*
 
 beschliesst:
 
@@ -57,11 +57,11 @@ beschliesst:
 
 ###### § 3 Abteilung Familiengericht
 
-<sup>1</sup> Die Familiengerichte im Kanton Aargau verfügen gesamthaft über 18–22 Fachrichterinnen beziehungsweise Fachrichter KESR in Voll- und Teilpensen. Die Stellvertretung erfolgt im ganzen Kanton aufgrund eines von der Justizleitung genehmigten Vertretungsplans[^3].
+<sup>1</sup> Die Familiengerichte im Kanton Aargau verfügen gesamthaft über 17–25 Fachrichterinnen beziehungsweise Fachrichter KESR in Voll- und Teilpensen. Die Stellvertretung erfolgt im ganzen Kanton aufgrund eines von der Justizleitung genehmigten Vertretungsplans[^2]. \*
 
-<sup>2</sup> Sie verfügen gesamthaft über bis zu 8 nebenamtliche Fachrichterinnen beziehungsweise Fachrichter KESR. Der Einsatz der nebenamtlichen Fachrichterinnen und Fachrichter KESR erfolgt im Rahmen ihrer Spezialisierung. Die Stellvertretung erfolgt im ganzen Kanton.
+<sup>2</sup> Sie verfügen gesamthaft über bis zu 14–18 nebenamtliche Fachrichterinnen beziehungsweise Fachrichter KESR. Der Einsatz der nebenamtlichen Fachrichterinnen und Fachrichter KESR erfolgt im Rahmen ihres Fachgebietes. Die Stellvertretung erfolgt im ganzen Kanton. \*
 
-<sup>3</sup> Darüber hinaus verfügen die Familiengerichte im Kanton Aargau über 4–8 weitere Fachrichterinnen beziehungsweise Fachrichter KESR (auf 2,5 Jahre befristet) im Voll- und Teilzeitpensum.
+<sup>3</sup> Darüber hinaus verfügen die Familiengerichte im Kanton Aargau über 3–6 weitere Fachrichterinnen beziehungsweise Fachrichter KESR (auf 2,5 Jahre befristet) im Voll- und Teilzeitpensum. \*
 
 # 2. Schlichtungsstellen
 
@@ -105,7 +105,7 @@ beschliesst:
 
 <sup>1</sup> Die Anzahl der Friedensrichterinnen beziehungsweise Friedensrichter bestimmt sich gemäss nachfolgender Tabelle.
 
-| Kreis | Anzahl Friedensrichterinnen beziehungsweise Friedensrichter[^4] |
+| Kreis | Anzahl Friedensrichterinnen beziehungsweise Friedensrichter[^3] |
 |---|---|
 | Kreis I, Bezirk: Aarau | 3–5 |
 | Kreis II, Bezirk: Aarau | 3 |
@@ -123,7 +123,7 @@ beschliesst:
 | Kreis XIV, Bezirk: Rheinfelden | 3–6 |
 | Kreis XV, Bezirk: Zofingen | 3–4 |
 | Kreis XVI, Bezirk: Zofingen | 3 |
-| Kreis XVII, Bezirk: Bad Zurzach | 3–4 |
+| Kreis XVII, Bezirk: Zurzach[^4] | 3–4 |
 
 ###### § 8 Rücktritt beziehungsweise Verzicht auf Kandidatur zur Wiederwahl
 
@@ -178,14 +178,22 @@ Urs Hodel
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | 07.06.2012 | 01.01.2013 | Erlass | Erstfassung | 2012/6-08 |
+| 26.08.2013 | 01.11.2013 | Ingress | geändert | 2013/6-10 |
+| 26.08.2013 | 01.11.2013 | § 3 Abs. 1 | geändert | 2013/6-10 |
+| 26.08.2013 | 01.11.2013 | § 3 Abs. 2 | geändert | 2013/6-10 |
+| 26.08.2013 | 01.11.2013 | § 3 Abs. 3 | geändert | 2013/6-10 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.06.2012 | 01.01.2013 | Erstfassung | 2012/6-08 |
+| Ingress | 26.08.2013 | 01.11.2013 | geändert | 2013/6-10 |
+| § 3 Abs. 1 | 26.08.2013 | 01.11.2013 | geändert | 2013/6-10 |
+| § 3 Abs. 2 | 26.08.2013 | 01.11.2013 | geändert | 2013/6-10 |
+| § 3 Abs. 3 | 26.08.2013 | 01.11.2013 | geändert | 2013/6-10 |
 
-[^1]: Beschluss durch die Verwaltungskommission als bestehendes Leitungsorgan der Gerichte.
-[^2]: SAR 155.200
-[^3]: Der Vertretungsplan wird zu einem späteren Zeitpunkt (nach den Wahlen der Fachrichterinnen und Fachrichter KESR) erstellt und im Reglement ergänzt.
-[^4]: Grundlage für die Anzahl pro Kreis bildet grundsätzlich die Annahme von 30–40 zu bearbeitenden Fällen pro Jahr je Friedensrichterin beziehungsweise Friedensrichter.
+[^1]: SAR 155.200
+[^2]: Die Zuständigkeit ausserhalb der normalen Arbeitszeit wird durch einen Pikettplan geregelt, der der Justizleitung zur Genehmigung vorgelegt wird.
+[^3]: Grundlage für die Anzahl pro Kreis bildet grundsätzlich die Annahme von 30–40 zu bearbeitenden Fällen pro Jahr je Friedensrichterin beziehungsweise Friedensrichter.
+[^4]: Formlos berichtigt gemäss § 12 des Gesetzes über die amtlichen Publikationsorgane (Publikationsgesetz, PuG) vom 3. Mai 2011 (SAR 150.600)
