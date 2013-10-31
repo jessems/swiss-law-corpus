@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Ermächtigungsverordnung"
 lang: "de"
-version: "2013-07-01"
-source: "https://www.lexfind.ch/tolv/79335/de"
+version: "2013-11-01"
+source: "https://www.lexfind.ch/tolv/79337/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Ermächtigungsverordnung
-vom 4. Januar 2011 (Stand 1. Juli 2013)
+vom 4. Januar 2011 (Stand 1. November 2013)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -47,21 +47,22 @@ der Verwaltungsrechtspflege vertritt;
 2. wenn Verfügungen oder Entscheide des Departementes angefochten werden;
 b) schreibt Verfahren nach Art. 57 und Art. 96 Abs. 2 des Gesetzes über die Verwaltungsrechtspflege vom 16. Mai 19653 ab, wenn Kosten zu erheben oder zu
 verlegen sind;
-c) erlässt für das Departement aufsichtsrechtliche Genehmigungen und Bewilligungen nach dem Gemeindegesetz vom 21. April 20094, soweit nach dem Anhang zu diesem Erlass nicht andere Mitarbeiterinnen oder Mitarbeiter dazu
-ermächtigt sind;
+
 1
 2
 3
-4
 
 sGS 140.1.
 Abgekürzt ErmV. In Vollzug ab 1. Februar 2011.
 sGS 951.1.
-sGS 151.2.
 
 nGS 46–2
 
 141.41
+c)
+
+erlässt für das Departement aufsichtsrechtliche Genehmigungen und Bewilligungen nach dem Gemeindegesetz vom 21. April 20094, soweit nach dem Anhang zu diesem Erlass nicht andere Mitarbeiterinnen oder Mitarbeiter dazu
+ermächtigt sind;
 d) ermächtigt zur Aussage und Aktenedition nach Art. 166 Abs. 1 Bst. c der
 Schweizerischen Zivilprozessordnung vom 19. Dezember 20085 sowie
 Art. 170 Abs. 2 und 3 und Art. 194 Abs. 2 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007.6
@@ -103,7 +104,7 @@ das Departement Verfügungen nach der Verordnung über das öffentliche Beschaff
 a) Verzeichnisse über geeignete Anbieter;
 b) Ausschreibung, Auswahl und Ausschluss von Anbieterinnen und Anbietern;
 c) den Abbruch des Verfahrens.
-
+4
 5
 6
 7
@@ -111,6 +112,7 @@ c) den Abbruch des Verfahrens.
 
 2
 
+sGS 151.2.
 SR 272.
 SR 312.0.
 sGS 951.1.
@@ -5288,6 +5290,23 @@ Leiter des Amtes
 für Militär und
 Zivilschutz
 
+SJD.A.12 2
+
+Sicherheitsund Justizdepartement
+
+Entscheid
+bei Uneinigkeit
+betreffend Umfang
+der Zugriffsberechtigung
+
+Art. 3 Abs. 2 der
+Verordnung über
+die kantonale
+Einwohnerdatenplattform
+
+Leiterin oder Leiter
+des Rechtsdienstes
+
 SJD.B.01.01
 
 Migrationsamt
@@ -5365,6 +5384,25 @@ oder leitender
 Sachbearbeiter
 Verkehrstechnik
 
+2	Eingefügt durch Art. 5 der V über die kantonale Einwohnerdatenplattform vom 8. Oktober
+2013, nGS 2013-016 (sGS 453.11).
+
+141.41
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Angelegenheit
+Umschreibung
+
+Grundlage
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
 SJD.B.02.03
 
 Kantonspolizei
@@ -5378,22 +5416,6 @@ Signalisationsverordnung
 
 Sachbearbeiterin
 oder Sachbearbeiter Verkehrstechnik
-
-141.41
-Angelegenheit
-
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
-Nr.
-
-Zuständige
-Dienststelle
-
-Umschreibung
-
-Grundlage
 
 SJD.B.02.04
 
@@ -5694,7 +5716,7 @@ Abteilungsleiterin
 oder Abteilungsleiter, Fachleiterin
 oder Fachleiter
 
-SJD.B.04.01 2 Amt für Militär Disziplinar­
+SJD.B.04.01 3 Amt für Militär Disziplinar­
 und Zivilschutz strafverfügung
 
 Art. 195 Abs. 4 des
@@ -5708,7 +5730,7 @@ Zivilschutz und
 Kreiskommandantin oder
 Kreiskom­man­dant
 
-SJD.B.04.02 3 Amt für Militär Strafverfügung
+SJD.B.04.02 4 Amt für Militär Strafverfügung
 und Zivilschutz betreffend
 Kontrollwesen
 
@@ -5725,7 +5747,7 @@ Zivilschutz und
 Kreiskommandantin oder
 Kreiskom­mandant
 
-SJD.B.04.03 4 Amt für Militär Beschwerde­
+SJD.B.04.03 5 Amt für Militär Beschwerde­
 und Zivilschutz entscheide gegen
 Bussenver­fügungen
 der Sektionschefinnen und Sektionschefs
@@ -5746,9 +5768,9 @@ Kreiskom­mandant
 
 Nr.
 
-2
 3
 4
+5
 
 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
@@ -5769,7 +5791,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-SJD.B.04.04 5 Amt für Militär Umwandlung von
+SJD.B.04.04 6 Amt für Militär Umwandlung von
 und Zivilschutz Bussen in Arrest
 
 Art. 189 Abs. 6 des
@@ -5784,7 +5806,7 @@ Kreiskomman­
 dantin oder
 Kreiskommandant
 
-SJD.B.04.05 6 Amt für Militär Verfügungen
+SJD.B.04.05 7 Amt für Militär Verfügungen
 und Zivilschutz nach der Bundes­
 gesetz­gebung über
 die Wehrpflicht­
@@ -5800,7 +5822,7 @@ Leiterin oder
 Leiter
 Wehrpflichtersatz­abgabe
 
-SJD.B.04.06 7 Amt für Militär Vorzeitige
+SJD.B.04.06 8 Amt für Militär Vorzeitige
 und Zivilschutz Entlassung von
 Schutzdienst­
 pflichtigen
@@ -5814,7 +5836,7 @@ Leiterin oder
 Leiter Ausbildung
 Zivilschutz
 
-SJD.B.04.07 8 Amt für Militär Verfügung über
+SJD.B.04.07 9 Amt für Militär Verfügung über
 und Zivilschutz die Abkürzung von
 Ausbildungsgängen
 von Dienstpflich­
@@ -5832,7 +5854,7 @@ Leiterin oder
 Leiter Ausbildung
 Zivilschutz
 
-SJD.B.04.08 9 Amt für Militär Aufhebung von
+SJD.B.04.08 10 Amt für Militär Aufhebung von
 und Zivilschutz Schutzräumen
 
 Art. 49 des
@@ -5843,7 +5865,7 @@ Zivilschutz­gesetzes
 Leiterin oder
 Leiter Infrastruktur Zivilschutz
 
-SJD.B.04.09 10 Amt für Militär Festlegung von Art,
+SJD.B.04.09 11 Amt für Militär Festlegung von Art,
 und Zivilschutz Anzahl und Ort von
 Bauten
 
@@ -5856,12 +5878,12 @@ Zivilschutz
 Leiterin oder
 Leiter Infrastruktur Zivilschutz
 
-5
 6
 7
 8
 9
 10
+11
 
 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
@@ -5885,7 +5907,7 @@ Ermächtigte
 Mitarbeiterinnen
 und Mitarbeiter
 
-SJD.B.04.10 11 Amt für Militär Anordnung von
+SJD.B.04.10 12 Amt für Militär Anordnung von
 und Zivilschutz Ersatzvornahmen,
 Festlegung von
 Ausgleichsgebieten,
@@ -5902,7 +5924,7 @@ Zivilschutz
 Leiterin oder
 Leiter Infrastruktur Zivilschutz
 
-SJD.B.04.11 12 Amt für Militär Verfügung der
+SJD.B.04.11 13 Amt für Militär Verfügung der
 und Zivilschutz Gebühr für ein
 Duplikat-Dienstbüchlein
 
@@ -5916,7 +5938,7 @@ Kreiskomman­
 dantin oder
 Kreiskommandant
 
-SJD.B.04.12 13 Amt für Militär Verwendung von
+SJD.B.04.12 14 Amt für Militär Verwendung von
 und Zivilschutz Ersatzbeiträgen
 
 Art. 40bis Abs. 2
@@ -5927,7 +5949,7 @@ den Zivilschutz
 Leiterin oder
 Leiter Infrastruktur Zivilschutz
 
-SJD.B.04.13 14 Amt für Militär Zuweisung
+SJD.B.04.13 15 Amt für Militär Zuweisung
 und Zivilschutz von Schutzdienst­
 pflichtigen
 zur Personalreserve
@@ -5942,7 +5964,7 @@ Leiterin oder
 Leiter Ausbildung
 Zivilschutz
 
-SJD.B.04.14 15 Amt für Militär Freiwillige
+SJD.B.04.14 16 Amt für Militär Freiwillige
 Art. 6 Abs. 2 der
 und Zivilschutz Schutzdienst­leistung Verordnung zum
 Einführungs­gesetz
@@ -5953,11 +5975,11 @@ Leiterin oder
 Leiter Ausbildung
 Zivilschutz
 
-11
 12
 13
 14
 15
+16
 
 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
 Fassung gemäss Nachtrag vom 22. Februar 2011, nGS 46–52.
