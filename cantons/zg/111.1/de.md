@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "111.1"
 title: "Verfassung des Kantons Zug"
 lang: "de"
-version: "2013-06-15"
-source: "https://www.lexfind.ch/tolv/103727/de"
+version: "2013-11-02"
+source: "https://www.lexfind.ch/tolv/103741/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19965"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Zug
 
 Verfassung
 des Kantons Zug
-Vom 31. Januar 1894 (Stand 15. Juni 2013)
+Vom 31. Januar 1894 (Stand 2. November 2013)
 
 1. Allgemeine Grundsätze
 § 1
@@ -97,13 +97,13 @@ Heute des StGB.
 Das Eigentum der Privaten, der geistlichen und weltlichen Korporationen
 und der Gemeinden ist unverletzlich. Den Gemeinden sowie den geistlichen
 und weltlichen Korporationen wird auch die Verwaltung desselben und die
-rechtmässige, beziehungsweise stiftungsgemässe Verfügung über dessen
-Ertrag unter Oberaufsicht des Staates gewährleistet.
+rechtmässige, beziehungsweise stiftungsgemässe Verfügung über dessen Ertrag unter Oberaufsicht des Staates gewährleistet.
 2
 Die Errichtung neuer Korporationen ist an die Bewilligung des Kantonsrates geknüpft.
 3
 Die Entäusserung von Grundeigentum für öffentliche Zwecke kann nur
-aus Rücksichten der allgemeinen Wohlfahrt des Staates oder der Gemeinden und gegen volle Entschädigung verlangt werden.
+aus Rücksichten der allgemeinen Wohlfahrt des Staates oder der Gemeinden
+und gegen volle Entschädigung verlangt werden.
 § 12
 1
 Die Öffentlichkeit des gesamten Staatshaushaltes ist gewährleistet; keinem
@@ -156,8 +156,9 @@ Wahlbestechungen und Wahleinschüchterungen sind verboten. Das korrektionelle St
 § 18 *
 1
 Die vom Volk oder vom Kantonsrat gewählten kantonalen Behörden und
-Beamten sowie die vom Volk gewählten Behörden und Beamten der Gemeinden sind bei Beginn jeder Amtsdauer durch Eid oder Gelöbnis auf die
-Verfassung und die Gesetze zu verpflichten.
+Beamten sowie die vom Volk gewählten Behörden und Beamten der
+Gemeinden sind bei Beginn jeder Amtsdauer durch Eid oder Gelöbnis auf
+die Verfassung und die Gesetze zu verpflichten.
 § 19 *
 1
 Staat und Gemeinden sowie deren Behörden und Beamte haften für ihre
@@ -184,14 +185,15 @@ und des Verwaltungsgerichtes können wegen mündlicher oder schriftlicher
 Der Kantonsrat kann die Immunität aufheben, wenn sie missbraucht wird.
 § 20 *
 1
-In einer richterlichen oder verwaltenden Behörde dürfen nicht gleichzeitig
-Mitglieder sein:
+In einer richterlichen oder vollziehenden Behörde dürfen nicht gleichzeitig
+Mitglieder sein: *
 a) zwei Personen, die miteinander verheiratet sind, in eingetragener Partnerschaft leben oder eine dauernde Lebensgemeinschaft führen;
-b) Verwandte und Verschwägerte in gerader Linie oder bis zum vierten
-Grade in der Seitenlinie;
+b) * Verwandte und Verschwägerte in gerader Linie oder bis zum dritten
+Grade in Seitenlinie;
 c) zwei Personen, deren Ehegatten, eingetragene Partnerinnen oder Partner Geschwister sind.
 2
-Das Gleiche ist zu beobachten zwischen Präsident und Schreiber einer solchen Behörde.
+Das Gleiche ist zu beachten zwischen Mitgliedern und Schreiberin oder
+Schreiber einer solchen Behörde. *
 § 21 *
 1
 Die gesetzgebende, die vollziehende und die richterliche Gewalt sind getrennt. Keine Gewalt darf in den durch Verfassung oder Gesetz festgelegten
@@ -218,7 +220,8 @@ Vorschriften, das Recht freier Niederlassung in allen Gemeinden.
 111.1
 2
 
-Die Niederlassung der Schweizer Bürger richtet sich nach den Vorschriften des Bundes und jene der Ausländer nach den bestehenden Staatsverträgen.
+Die Niederlassung der Schweizer Bürger richtet sich nach den Vorschriften
+des Bundes und jene der Ausländer nach den bestehenden Staatsverträgen.
 § 23
 1
 Das Kantonsbürgerrecht kann nur solchen Personen erteilt werden, die im
@@ -243,7 +246,8 @@ c) für Gemeinde-Angelegenheiten.
 § 26
 1
 Das Stimmrecht für eidgenössische Wahlen und Abstimmungen richtet
-sich nach der eidgenössischen Gesetzgebung; es wird in derjenigen Gemeinde ausgeübt, in welcher der Betreffende wohnt, d. h. seinen ordentlichen Aufenthalt hat.
+sich nach der eidgenössischen Gesetzgebung; es wird in derjenigen
+Gemeinde ausgeübt, in welcher der Betreffende wohnt, d. h. seinen ordentlichen Aufenthalt hat.
 § 27
 1
 Das Stimmrecht für kantonale Wahlen und Abstimmungen wird ausschliesslich in der Wohngemeinde ausgeübt.
@@ -296,7 +300,8 @@ vorbehalten bleibt die Wahl ausserordentlicher Ersatzmitglieder
 durch den Kantonsrat gemäss § 41 Bst. l;
 § 32
 1
-Jede Veränderung der schweizerischen Bundesverfassung muss dem Volke zur Annahme oder Verwerfung vorgelegt werden.
+Jede Veränderung der schweizerischen Bundesverfassung muss dem Volke
+zur Annahme oder Verwerfung vorgelegt werden.
 2
 Das Ergebnis der daherigen Abstimmung gilt zugleich als Standesstimme
 der Bundesverfassung.
@@ -352,16 +357,15 @@ Monate erstrecken.
 Der Kantonsrat hat zu entscheiden, ob er einer Initiative entsprechen oder
 ob er sie ablehnen will. Entspricht er dem Begehren nicht, ist innert sechs
 Monaten seit der Schlussabstimmung eine Volksabstimmung durchzuführen. Findet innert drei Monaten nach Ablauf dieser Frist ein eidgenössischer
-oder kantonaler Urnengang statt, kann die Abstimmung mit diesem
-zusammengelegt werden.
+oder kantonaler Urnengang statt, kann die Abstimmung mit diesem zusammengelegt werden.
 6
-Lehnt der Kantonsrat die Initiative ab, hat er dem Volk die Verwerfung
-des Begehrens zu beantragen oder der Initiative einen Gegenvorschlag in
-Form der allgemeinen Anregung oder des ausgearbeiteten Entwurfs gegenüberzustellen.
+Lehnt der Kantonsrat die Initiative ab, hat er dem Volk die Verwerfung des
+Begehrens zu beantragen oder der Initiative einen Gegenvorschlag in Form
+der allgemeinen Anregung oder des ausgearbeiteten Entwurfs gegenüberzustellen.
 7
-Nimmt das Volk eine Initiative oder einen Gegenvorschlag in Form der
-allgemeinen Anregung an, ist der entsprechende Erlass innert drei Jahren
-seit der Abstimmung unter dem Vorbehalt des Referendums in Kraft zu setzen. Der Kantonsrat kann diese Frist aufgrund eines Zwischenberichts ausnahmsweise um längstens ein Jahr erstrecken.
+Nimmt das Volk eine Initiative oder einen Gegenvorschlag in Form der allgemeinen Anregung an, ist der entsprechende Erlass innert drei Jahren seit
+der Abstimmung unter dem Vorbehalt des Referendums in Kraft zu setzen.
+Der Kantonsrat kann diese Frist aufgrund eines Zwischenberichts ausnahmsweise um längstens ein Jahr erstrecken.
 § 36
 1
 Die Volksabstimmungen über Verfassung und Gesetze, Initiativ-Vorschläge und über Beschlüsse des Kantonsrates finden geheim und mittels der Urnen statt.
@@ -383,12 +387,20 @@ der Stimmberechtigung dürfen keine Gebühren bezogen werden.
 3.2. Gesetzgebende und aufsehende Gewalt
 § 38 *
 1
-Die gesetzgebende und aufsehende Gewalt übt der Kantonsrat aus. Derselbe besteht aus wenigstens 70 und höchstens 80 Mitgliedern. Die Mitglieder
-des Kantonsrates werden durch die Einwohnergemeinden nach Massgabe
-der nachgeführten kantonalen Bevölkerungsstatistik (Stand Ende Dezember
-des vorangehenden Kalenderjahres) gewählt. *
+Die gesetzgebende und aufsehende Gewalt übt der Kantonsrat aus. Derselbe besteht aus 80 Mitgliedern. *
 2
-Durch Kantonsratsbeschluss wird jeweilen festgesetzt, auf welche Bevölkerungszahl oder einen Bruchteil je ein Mitglied in den Kantonsrat zu wählen ist.
+Die Gesamterneuerungswahlen des Kantonsrats richten sich nach dem
+Grundsatz des proportionalen Wahlverfahrens. *
+3
+Wahlkreise sind die Einwohnergemeinden. Die Zahl der Kantonsratssitze
+der Wahlkreise wird durch einfachen Kantonsratsbeschluss nach Massgabe
+der nachgeführten Bevölkerungsstatistik (im Vorjahr veröffentlichte Zahlen
+des Bundes der ständigen Wohnbevölkerung) festgelegt. Jedem Wahlkreis
+werden mindestens zwei Sitze zugeteilt. *
+4
+Die Zuteilung der Sitze aufgrund der Stimmenzahlen erfolgt zuerst an die
+Parteien und politischen Gruppierungen entsprechend deren Wählerstärke
+im Kanton. Danach werden die Sitze der Parteien und politischen Gruppierungen auf die Wahlkreise nach Massgabe ihrer Sitzzahl gemäss Abs. 3 zugeteilt (doppeltproportionales Zuteilungsverfahren). *
 § 39 *
 
 …
@@ -404,17 +416,18 @@ Stimmenzähler.
 1
 Dem Kantonsrat kommen folgende Obliegenheiten zu: *
 a) die Entscheidung über die Vollmachten seiner Mitglieder;
-b) das ausschliessliche Recht der Gesetzgebung, mit Vorbehalt der Bestimmungen der §§ 33, 34 und 35;
-c) die Oberaufsicht über die Behörden sowie über die Erhaltung und
-Vollziehung der Verfassung und der Gesetze;
-d) die Oberaufsicht über den Staatshaushalt;
-e) die Festsetzung der Besoldungen und amtlichen Gebühren;
 
 10
 
 111.1
-f)
+b)
 
+das ausschliessliche Recht der Gesetzgebung, mit Vorbehalt der Bestimmungen der §§ 33, 34 und 35;
+c) die Oberaufsicht über die Behörden sowie über die Erhaltung und
+Vollziehung der Verfassung und der Gesetze;
+d) die Oberaufsicht über den Staatshaushalt;
+e) die Festsetzung der Besoldungen und amtlichen Gebühren;
+f)
 das Recht der Begnadigung und der Amnestie für politische Verbrechen und Vergehen;
 g) * die Beschlussfassung über die Amtsberichte des Regierungsrates, des
 Obergerichtes und des Verwaltungsgerichtes sowie über die vom Regierungsrat jährlich abzulegende Staatsrechnung;
@@ -446,13 +459,12 @@ ausdrücklich durch die bestehende Bundes- und Kantonsverfassung
 beschränkt sind;
 r)
 die Ausübung der den Kantonen in der Bundesverfassung eingeräumten bundesstaatlichen Mitwirkungsrechte (Einberufung der Bundesversammlung, Referendum, Standesinitiative).
-§ 42
-1
-Die Mitglieder des Kantonsrates werden vom Kanton entschädigt.
-
 11
 
 111.1
+§ 42
+1
+Die Mitglieder des Kantonsrates werden vom Kanton entschädigt.
 § 43
 1
 Der Kantonsrat versammelt sich, so oft es der Präsident für notwendig erachtet und wenn der Regierungsrat oder ein Viertel der Kantonsräte in
@@ -470,7 +482,8 @@ durchberaten worden ist. Das Nähere bestimmt das Reglement1).
 1
 Der Regierungsrat besteht aus sieben Mitgliedern. *
 2
-In den eidgenössischen Räten dürfen gleichzeitig nicht mehr als zwei Mitglieder des Regierungsrates sitzen.
+In den eidgenössischen Räten dürfen keine Mitglieder des Regierungsrates
+sitzen. *
 § 46
 1
 Aus der Mitte des Regierungsrates wählt der Kantonsrat den Landammann
@@ -479,13 +492,8 @@ Landammanns und des Statthalters führt das der Amtsdauer nach älteste
 Mitglied den Vorsitz im Regierungsrate.
 § 47
 1
-Der Regierungsrat ist mit dem Vollzug der Gesetze, Verordnungen und
-Beschlüsse und mit der Staatsverwaltung und Rechnungsführung in allen
-Teilen beauftragt. Ihm kommen insbesondere folgende Befugnisse und Verpflichtungen zu:
+Der Regierungsrat ist mit dem Vollzug der Gesetze, Verordnungen und Beschlüsse und mit der Staatsverwaltung und Rechnungsführung in allen Teilen beauftragt. Ihm kommen insbesondere folgende Befugnisse und Verpflichtungen zu:
 a) Die Besorgung der innern und äussern Angelegenheiten.
-b) Die Vorsorge für Erhaltung der öffentlichen Ordnung und Sicherheit.
-c) Die Beaufsichtigung und Leitung aller Zweige der Verwaltung.
-d) * Der Erlass der notwendigen Verordnungen.
 1)
 
 12
@@ -494,15 +502,15 @@ Vgl. § 55 des KRB vom 1. Dez. 1932 über die Geschäftsordnung des Kantonsrates
 141.1).
 
 111.1
-e)
-
-Die Einreichung von Vorschlägen zu Gesetzen und Beschlüssen an
+b) Die Vorsorge für Erhaltung der öffentlichen Ordnung und Sicherheit.
+c) Die Beaufsichtigung und Leitung aller Zweige der Verwaltung.
+d) * Der Erlass der notwendigen Verordnungen.
+e) Die Einreichung von Vorschlägen zu Gesetzen und Beschlüssen an
 den Kantonsrat.
 f)
 Die Vorlage eines Berichtes über seine Geschäftsführung, der Staatsrechnung und des Voranschlages (Budgets) des nächsten Rechnungsjahres.
 g) * Vorschläge für die vom Kantonsrat zu bestätigenden Wahlen von Behörden und Beamten.
-h) * Die Aufsicht über die untern Verwaltungsbehörden und das Entscheidungsrecht über diesbezügliche Anstände und Beschwerden unter
-Vorbehalt der Zuständigkeit des Verwaltungsgerichtes.
+h) * Die Aufsicht über die untern Verwaltungsbehörden und das Entscheidungsrecht über diesbezügliche Anstände und Beschwerden unter Vorbehalt der Zuständigkeit des Verwaltungsgerichtes.
 i) * Der Vollzug der in Rechtskraft erwachsenen Strafurteile, sofern das
 Gesetz nichts anderes bestimmt.
 k) * Die Vornahme aller dem Kanton zustehenden Wahlen, welche nicht
@@ -523,8 +531,8 @@ Ordentliche Schlichtungsbehörde ist der Friedensrichter.
 Jede Gemeinde wählt einen Friedensrichter und die vom Gesetz bestimmte
 Anzahl Ersatzleute.
 3
-Das Gesetz kann vorsehen, dass zwei oder mehrere Gemeinden einen gemeinsamen Friedensrichter einsetzen.
-
+Das Gesetz kann vorsehen, dass zwei oder mehrere Gemeinden einen
+gemeinsamen Friedensrichter einsetzen.
 1)
 
 Siehe KRB vom 25. April 1949 über die Geschäftsordnung des Regierungsrates und der Direktionen (BGS 151.1).
@@ -560,7 +568,8 @@ bestimmten Zahl von Mitgliedern und Ersatzmitgliedern. *
 Das Obergericht besteht aus dem Präsidenten und einer durch Gesetz bestimmten Anzahl von Mitgliedern und Ersatzmitgliedern. *
 2
 Es ist die oberste kantonale Gerichtsbehörde in Zivil- und Strafsachen und
-übt die Aufsicht über die gesamte Zivil- und Strafrechtspflege – mit Ausnahme des Polizeikommandos und der Übertretungsstrafbehörden der Gemeinden – sowie über das Konkursamt und die Betreibungsämter aus. *
+übt die Aufsicht über die gesamte Zivil- und Strafrechtspflege – mit Ausnahme des Polizeikommandos und der Übertretungsstrafbehörden der
+Gemeinden – sowie über das Konkursamt und die Betreibungsämter aus. *
 3
 In diesem Bereich kann es dem Kantonsrat den Erlass von Gesetzen und
 Beschlüssen vorschlagen. *
@@ -577,7 +586,9 @@ Das Verwaltungsgericht ist die oberste kantonale Gerichtsbehörde in Verwaltungs
 3
 Im Bereich der Verwaltungsgerichtsbarkeit kann es dem Kantonsrat den
 Erlass von Gesetzen und Beschlüssen vorschlagen.
-§ 55bis * …
+§ 55bis *
+
+…
 
 3.4.6. Jugendstrafrechtspflege
 § 56
@@ -611,8 +622,7 @@ Das Gesetz bestimmt die Ausnahmen.
 
 § 61
 1
-Zu einem gültigen Rechtsspruch ist die Anwesenheit der festgesetzten
-Mitgliederzahl der Gerichte oder ihrer Abteilungen erforderlich.
+Zu einem gültigen Rechtsspruch ist die Anwesenheit der festgesetzten Mitgliederzahl der Gerichte oder ihrer Abteilungen erforderlich.
 § 62 *
 
 …
@@ -657,7 +667,8 @@ Die Einwohnergemeinde umfasst alle in der Gemeinde wohnhaften Personen. *
 111.1
 2
 
-Der Gemeinderat besorgt nach Verfassung und Gesetz die Angelegenheiten der Gemeinde. *
+Der Gemeinderat besorgt nach Verfassung und Gesetz die Angelegenheiten
+der Gemeinde. *
 3
 …*
 4
@@ -736,18 +747,21 @@ Regierungsrates, des Obergerichts, des Kantonsgerichts, des Strafgerichts und de
 c) * von den Behörden der Einwohnergemeinde: die Mitglieder des
 Grossen Gemeinderates, des Gemeinderates und der Rechnungsprüfungskommission sowie deren Präsidenten, ferner der Friedensrichter.
 2
-Bei den Wahlen der Mitglieder des Kantonsrates und des Grossen Gemeinderates muss, sobald in einem Wahlkreise mehr als zwei Mitglieder in
-die gleiche Behörde zu wählen sind, der Grundsatz des proportionalen
-Wahlverfahrens zur Anwendung kommen. *
-3
-Die übrigen Wahlen werden im Majorzverfahren durchgeführt. *
+Bei den Wahlen der Mitglieder des Kantonsrates und des Grossen Gemeinderates muss, sobald in einem Wahlkreise mehr als zwei Mitglieder in die
+gleiche Behörde zu wählen sind, der Grundsatz des proportionalen Wahlverfahrens zur Anwendung kommen. *
+
 18
 
 111.1
-4
-5
+2a
 
+Die Gesamterneuerungswahlen des Kantonsrats richten sich nach dem
+Verhältniswahlrecht im Sinne von § 38. *
+3
+Die übrigen Wahlen werden im Majorzverfahren durchgeführt. *
+4
 …*
+5
 …*
 
 5. Bestimmungen betreffend Verfassungsrevision
@@ -791,8 +805,8 @@ vorgeschriebenen Verfahren und mit den ordentlichen Mitteln nicht bewältigt wer
 2
 
 In diesem Gesetz können dem Kantonsrat und dem Regierungsrat vorübergehend Befugnisse eingeräumt werden, die von der Verfassung abweichen.
-Die in Ausübung dieser Befugnisse getroffenen Anordnungen und Massnahmen sind, sofern sie nicht im ordentlichen Verfahren verlängert werden,
-aufzuheben, sobald die Voraussetzungen gemäss Absatz 1 nicht mehr gegeben sind.
+Die in Ausübung dieser Befugnisse getroffenen Anordnungen und Massnahmen sind, sofern sie nicht im ordentlichen Verfahren verlängert werden, aufzuheben, sobald die Voraussetzungen gemäss Absatz 1 nicht mehr gegeben
+sind.
 
 7. Schluss- und Übergangsbestimmungen *
 § Ueb1
@@ -845,28 +859,11 @@ Die Gemeindeschreiber, die vor Inkrafttreten der Änderung in
 § 78 Abs. 1 Bst. c) der Kantonsverfassung an der Urne gewählt wurden,
 bleiben bis zum Ablauf der laufenden Amtsperiode im Amt.
 
-Gewährleistungen:
-BB vom 11.04.1894 (BBl 1894 II 281)
-Änderung vom 28.05.1914: BB vom 02.09.1914 (BBl 1914 IV 87)
-Änderung vom 22.07.1940: BB vom 27.11.1940 (BBl 1940 1257)
-Änderung vom 03.06.1946: BB vom 19.08.1946 (BBl 1946 II 1245)
-Änderung vom 25.10.1954: BB vom 25.03.1955 (BBl 1955 I 567)
-Änderung vom 19.11.1970: BB vom 10.06.1971 (BBl 1971 I 1514)
-Änderung vom 01.04.1976: BB vom 17.12.1976 (BBl 1976 III 1547)
-Änderung vom 01.02.1979: BB vom 19.06.1980 (BBl 1980 II 650)
-Änderung vom 24.04.1980: BB vom 19.06.1981 (BBl 1981 II 612)
-Änderung vom 04.09.1980: BB vom 19.06.1981 (BBl 1981 II 612)
-Änderung vom 28.06.1990: BB vom 09.10.1992 (BBl 1992 VI 145)
-Änderung vom 01.09.1994: BB vom 14.03.1996 (BBl 1996 I 1357)
-Änderung vom 28.03.1996: BB vom 05.06.1997 (BBl 1997 III 955)
-Änderung vom 30.01.1997: BB vom 15.06.1998 (BBl 1998 IV 3597)
-Änderung vom 30.09.1999: BB vom 20.03.2001 (BBl 2001 1374)
-Änderung vom 25.05.2000: BB vom 11.12.2001 (BBl 2001 6542)
-Änderung vom 25.01.2001: BB vom 12.03.2003 (BBl 2003 2887)
-Änderung vom 28.09.2006: BB vom 06.03.2008 (BBl 2008 2493)
-Änderung vom 29.01.2009: BB vom 08.06.2010 (BBl 2010 4365)
-Änderung vom 06.05.2010: BB vom 06.03.2012 (BBl 2012 3861)
-Änderung vom 26.08.2010: BB vom 06.03.2012 (BBl 2012 3861)
+KRB vom 31. Jan. 1894, angenommen in der Volksabstimmung vom 18.
+März 1894 (GS 7, 392), gewährleistet durch BB vom 26. Juni 1894 (AS 14,
+280), in Kraft seit 28. Juli 1894 (ABl 1894, 583 f., Ziff. 1094 f.; vgl. § 1 UeB
+KV).
+
 1)
 
 Gegenstandslose UeB.
@@ -1488,18 +1485,45 @@ GS 30, 749
 Beschluss
 26.08.2010
 26.08.2010
+02.05.2013
+02.05.2013
+02.05.2013
+02.05.2013
+02.05.2013
+02.05.2013
+02.05.2013
+02.05.2013
+02.05.2013
 09.06.2013
 09.06.2013
 
 Inkrafttreten
 01.01.2011
 01.01.2011
+02.11.2013
+02.11.2013
+02.11.2013
+02.11.2013
+02.11.2013
+02.11.2013
+02.11.2013
+02.11.2013
+02.11.2013
 15.06.2013
 15.06.2013
 
 Element
 § 60
 § 77 Abs. 2
+§ 20 Abs. 1
+§ 20 Abs. 1, b)
+§ 20 Abs. 2
+§ 38 Abs. 1
+§ 38 Abs. 2
+§ 38 Abs. 3
+§ 38 Abs. 4
+§ 45 Abs. 2
+§ 78 Abs. 2a
 § 78 Abs. 2
 § 78 Abs. 3
 
@@ -1508,10 +1532,28 @@ aufgehoben
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+eingefügt
+geändert
+geändert
 
 GS Fundstelle
 GS 30, 749
 GS 30, 749
+GS 2013/061
+GS 2013/061
+GS 2013/061
+GS 2013/063
+GS 2013/063
+GS 2013/063
+GS 2013/063
+GS 2013/062
+GS 2013/063
 GS 2013/023
 GS 2013/023
 
@@ -1535,6 +1577,9 @@ Erlass
 § 19 Abs. 3
 § 19bis
 § 20
+§ 20 Abs. 1
+§ 20 Abs. 1, b)
+§ 20 Abs. 2
 § 21
 § 21 Abs. 3
 § 21 Abs. 4
@@ -1552,11 +1597,8 @@ Erlass
 § 35
 § 38
 § 38 Abs. 1
-§ 39
-§ 40 Abs. 2
-§ 41 Abs. 1
-§ 41 Abs. 1, g)
-§ 41 Abs. 1, h)
+§ 38 Abs. 1
+§ 38 Abs. 2
 
 26
 
@@ -1575,6 +1617,9 @@ Beschluss
 01.09.1994
 26.08.2010
 28.09.2006
+02.05.2013
+02.05.2013
+02.05.2013
 28.06.1990
 26.08.2010
 26.08.2010
@@ -1592,11 +1637,8 @@ Beschluss
 28.06.1990
 28.05.1914
 28.09.2006
-30.01.1997
-28.06.1990
-28.06.1990
-06.05.2010
-06.05.2010
+02.05.2013
+02.05.2013
 
 Inkrafttreten
 28.07.1894
@@ -1613,6 +1655,9 @@ Inkrafttreten
 01.01.1995
 01.01.2011
 30.06.2007
+02.11.2013
+02.11.2013
+02.11.2013
 01.01.1991
 01.01.2011
 01.01.2011
@@ -1630,11 +1675,8 @@ Inkrafttreten
 01.01.1991
 26.07.1914
 30.06.2007
-01.01.1998
-01.01.1991
-01.01.1991
-28.11.2010
-28.11.2010
+02.11.2013
+02.11.2013
 
 Änderung
 Erstfassung
@@ -1651,6 +1693,9 @@ unbekannt
 aufgehoben
 totalrevidiert
 unbekannt
+geändert
+geändert
+geändert
 unbekannt
 geändert
 geändert
@@ -1668,11 +1713,8 @@ unbekannt
 unbekannt
 unbekannt
 geändert
-aufgehoben
-aufgehoben
-unbekannt
 geändert
-aufgehoben
+geändert
 
 GS Fundstelle
 GS 7, 362 (SH I, 3)
@@ -1689,6 +1731,9 @@ GS 21, 449
 GS 24, 529
 GS 30, 743
 GS 29, 229
+GS 2013/061
+GS 2013/061
+GS 2013/061
 GS 24, 159
 GS 30, 745
 GS 30, 745
@@ -1706,14 +1751,18 @@ GS 24, 155
 GS 24, 155
 GS 10, 287
 GS 29, 227
-GS 25, 619
-GS 24, 159
-GS 24, 159
-GS 30, 739
-GS 30, 739
+GS 2013/063
+GS 2013/063
 
 111.1
 Element
+§ 38 Abs. 3
+§ 38 Abs. 4
+§ 39
+§ 40 Abs. 2
+§ 41 Abs. 1
+§ 41 Abs. 1, g)
+§ 41 Abs. 1, h)
 § 41 Abs. 1, l)
 § 41 Abs. 1, l), 1.
 § 41 Abs. 1, l), 3.
@@ -1721,6 +1770,7 @@ Element
 § 41 Abs. 1, n)
 § 41 Abs. 1, p)
 § 45 Abs. 1
+§ 45 Abs. 2
 § 47 Abs. 1, d)
 § 47 Abs. 1, g)
 § 47 Abs. 1, h)
@@ -1745,16 +1795,15 @@ Titel 3.4.5.
 Titel 3.4.7.
 § 57
 § 58 Abs. 1
-§ 58 Abs. 2
-§ 59 Abs. 1
-§ 60
-§ 62
-§ 63 Abs. 1
-§ 63 Abs. 2
-§ 64
-§ 65
 
 Beschluss
+02.05.2013
+02.05.2013
+30.01.1997
+28.06.1990
+28.06.1990
+06.05.2010
+06.05.2010
 30.09.1999
 30.09.1999
 26.08.2010
@@ -1762,6 +1811,7 @@ Beschluss
 01.09.1994
 29.01.2009
 28.06.1990
+02.05.2013
 22.07.1940
 22.07.1940
 01.04.1976
@@ -1786,16 +1836,15 @@ Beschluss
 26.08.2010
 26.08.2010
 26.08.2010
-26.08.2010
-28.06.1990
-26.08.2010
-28.06.1990
-28.06.1990
-01.09.1994
-22.07.1940
-22.07.1940
 
 Inkrafttreten
+02.11.2013
+02.11.2013
+01.01.1998
+01.01.1991
+01.01.1991
+28.11.2010
+28.11.2010
 01.01.2000
 01.01.2000
 01.01.2011
@@ -1803,6 +1852,7 @@ Inkrafttreten
 01.01.1995
 27.09.2009
 01.01.1991
+02.11.2013
 26.03.1941
 26.03.1941
 13.06.1976
@@ -1827,22 +1877,22 @@ Inkrafttreten
 01.01.2011
 01.01.2011
 01.01.2011
-01.01.2011
-01.01.1991
-01.01.2011
-01.01.1991
-01.01.1991
-01.01.1995
-26.03.1941
-26.03.1941
 
 Änderung
+eingefügt
+eingefügt
+aufgehoben
+aufgehoben
+unbekannt
+geändert
+aufgehoben
 unbekannt
 unbekannt
 geändert
 geändert
 unbekannt
 aufgehoben
+geändert
 geändert
 unbekannt
 unbekannt
@@ -1868,16 +1918,15 @@ geändert
 aufgehoben
 aufgehoben
 geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-eingefügt
-eingefügt
-aufgehoben
-aufgehoben
 
 GS Fundstelle
+GS 2013/063
+GS 2013/063
+GS 25, 619
+GS 24, 159
+GS 24, 159
+GS 30, 739
+GS 30, 739
 GS 26, 583, 585
 GS 26, 583, 585
 GS 30, 745
@@ -1885,6 +1934,7 @@ GS 30, 745
 GS 24, 533
 GS 30, 277
 GS 24, 159
+GS 2013/062
 GS 14, 379
 GS 14, 379
 GS 20, 689
@@ -1909,19 +1959,19 @@ GS 30, 749
 GS 30, 749
 GS 30, 749
 GS 30, 749
-GS 30, 749
-GS 24, 161
-GS 30, 749
-GS 24, 159
-GS 24, 161
-GS 24, 531
-GS 14, 379
-GS 14, 379
 
 27
 
 111.1
 Element
+§ 58 Abs. 2
+§ 59 Abs. 1
+§ 60
+§ 62
+§ 63 Abs. 1
+§ 63 Abs. 2
+§ 64
+§ 65
 § 66
 § 67
 § 68
@@ -1950,21 +2000,21 @@ Titel 3.5.5.
 § 78 Abs. 1, c)
 § 78 Abs. 1, c)
 § 78 Abs. 2
+§ 78 Abs. 2a
 § 78 Abs. 3
 § 78 Abs. 3
-§ 78 Abs. 4
-§ 78 Abs. 5
-§ 79
-§ 80
-§ 81
-§ 82
-§ 83
-Titel 6.
-§ 84
 
 28
 
 Beschluss
+26.08.2010
+28.06.1990
+26.08.2010
+28.06.1990
+28.06.1990
+01.09.1994
+22.07.1940
+22.07.1940
 22.07.1940
 22.07.1940
 22.07.1940
@@ -1993,19 +2043,19 @@ Beschluss
 04.09.1980
 28.09.2006
 09.06.2013
+02.05.2013
 25.01.2001
 09.06.2013
-04.09.1980
-04.09.1980
-28.06.1990
-28.06.1990
-28.06.1990
-28.06.1990
-28.06.1990
-28.06.1990
-28.06.1990
 
 Inkrafttreten
+01.01.2011
+01.01.1991
+01.01.2011
+01.01.1991
+01.01.1991
+01.01.1995
+26.03.1941
+26.03.1941
 26.03.1941
 26.03.1941
 26.03.1941
@@ -2034,60 +2084,60 @@ Inkrafttreten
 01.01.1982
 17.06.2007
 15.06.2013
+02.11.2013
 01.01.2002
 15.06.2013
-01.01.1982
-01.01.1982
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
-01.01.1991
 
 Änderung
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-unbekannt
-unbekannt
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-unbekannt
-unbekannt
-unbekannt
-aufgehoben
-aufgehoben
-aufgehoben
-unbekannt
-geändert
-unbekannt
-geändert
-aufgehoben
-aufgehoben
 geändert
 geändert
-geändert
-unbekannt
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-aufgehoben
-unbekannt
-aufgehoben
-aufgehoben
 aufgehoben
 aufgehoben
 eingefügt
 eingefügt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+unbekannt
+unbekannt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+unbekannt
+unbekannt
+unbekannt
+aufgehoben
+aufgehoben
+aufgehoben
+unbekannt
+geändert
+unbekannt
+geändert
+aufgehoben
+aufgehoben
+geändert
+geändert
+geändert
+unbekannt
+geändert
+geändert
+eingefügt
+geändert
+geändert
 
 GS Fundstelle
+GS 30, 749
+GS 24, 161
+GS 30, 749
+GS 24, 159
+GS 24, 161
+GS 24, 531
+GS 14, 379
+GS 14, 379
 GS 14, 379
 GS 14, 379
 GS 14, 379
@@ -2116,44 +2166,81 @@ GS 29, 233
 GS 22, 91
 GS 29, 235
 GS 2013/023
+GS 2013/063
 GS 27, 391
 GS 2013/023
-GS 22, 91
-GS 22, 91
-GS 24, 155
-GS 24, 155
-GS 24, 155
-GS 24, 155
-GS 24, 155
-GS 24, 177
-GS 24, 177
 
 111.1
 Element
+§ 78 Abs. 4
+§ 78 Abs. 5
+§ 79
+§ 80
+§ 81
+§ 82
+§ 83
+Titel 6.
+§ 84
 Titel 7.
 § Ueb3
 § Ueb7
 § Ueb8
 
 Beschluss
+04.09.1980
+04.09.1980
+28.06.1990
+28.06.1990
+28.06.1990
+28.06.1990
+28.06.1990
+28.06.1990
+28.06.1990
 28.06.1990
 19.11.1970
 28.09.2006
 28.09.2006
 
 Inkrafttreten
+01.01.1982
+01.01.1982
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
+01.01.1991
 01.01.1991
 07.02.1971
 30.06.2007
 30.06.2007
 
 Änderung
+aufgehoben
+aufgehoben
+unbekannt
+aufgehoben
+aufgehoben
+aufgehoben
+aufgehoben
+eingefügt
+eingefügt
 geändert
 eingefügt
 totalrevidiert
 totalrevidiert
 
 GS Fundstelle
+GS 22, 91
+GS 22, 91
+GS 24, 155
+GS 24, 155
+GS 24, 155
+GS 24, 155
+GS 24, 155
+GS 24, 177
+GS 24, 177
 GS 24, 177
 GS 20, 75
 GS 29, 235, 237
