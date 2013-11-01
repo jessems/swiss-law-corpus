@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "111.1"
 title: "Verfassung des Kantons Zug"
 lang: "de"
-version: "2013-06-15"
-source: "https://bgs.zg.ch/api/de/texts_of_law/111.1/versions/1167/show_as_json"
+version: "2013-11-02"
+source: "https://bgs.zg.ch/api/de/texts_of_law/111.1/versions/1270/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19965"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Zug
 
-Vom 31. Januar 1894 (Stand 15. Juni 2013)
+Vom 31. Januar 1894 (Stand 2. November 2013)
 
 # 1. Allgemeine Grundsätze
 
@@ -135,13 +135,13 @@ Vom 31. Januar 1894 (Stand 15. Juni 2013)
 
 ###### § 20 \*
 
-<sup>1</sup> In einer richterlichen oder verwaltenden Behörde dürfen nicht gleichzeitig Mitglieder sein:
+<sup>1</sup> In einer richterlichen oder vollziehenden Behörde dürfen nicht gleichzeitig Mitglieder sein: \*
 
 - a) zwei Personen, die miteinander verheiratet sind, in eingetragener Partnerschaft leben oder eine dauernde Lebensgemeinschaft führen;
-- b) Verwandte und Verschwägerte in gerader Linie oder bis zum vierten Grade in der Seitenlinie;
+- b) \* Verwandte und Verschwägerte in gerader Linie oder bis zum dritten Grade in Seitenlinie;
 - c) zwei Personen, deren Ehegatten, eingetragene Partnerinnen oder Partner Geschwister sind.
 
-<sup>2</sup> Das Gleiche ist zu beobachten zwischen Präsident und Schreiber einer solchen Behörde.
+<sup>2</sup> Das Gleiche ist zu beachten zwischen Mitgliedern und Schreiberin oder Schreiber einer solchen Behörde. \*
 
 ###### § 21 \*
 
@@ -278,9 +278,13 @@ Vom 31. Januar 1894 (Stand 15. Juni 2013)
 
 ###### § 38 \*
 
-<sup>1</sup> Die gesetzgebende und aufsehende Gewalt übt der Kantonsrat aus. Derselbe besteht aus wenigstens 70 und höchstens 80 Mitgliedern. Die Mitglieder des Kantonsrates werden durch die Einwohnergemeinden nach Massgabe der nachgeführten kantonalen Bevölkerungsstatistik (Stand Ende Dezember des vorangehenden Kalenderjahres) gewählt. \*
+<sup>1</sup> Die gesetzgebende und aufsehende Gewalt übt der Kantonsrat aus. Derselbe besteht aus 80 Mitgliedern. \*
 
-<sup>2</sup> Durch Kantonsratsbeschluss wird jeweilen festgesetzt, auf welche Bevölkerungszahl oder einen Bruchteil je ein Mitglied in den Kantonsrat zu wählen ist.
+<sup>2</sup> Die Gesamterneuerungswahlen des Kantonsrats richten sich nach dem Grundsatz des proportionalen Wahlverfahrens. \*
+
+<sup>3</sup> Wahlkreise sind die Einwohnergemeinden. Die Zahl der Kantonsratssitze der Wahlkreise wird durch einfachen Kantonsratsbeschluss nach Massgabe der nachgeführten Bevölkerungsstatistik (im Vorjahr veröffentlichte Zahlen des Bundes der ständigen Wohnbevölkerung) festgelegt. Jedem Wahlkreis werden mindestens zwei Sitze zugeteilt. \*
+
+<sup>4</sup> Die Zuteilung der Sitze aufgrund der Stimmenzahlen erfolgt zuerst an die Parteien und politischen Gruppierungen entsprechend deren Wählerstärke im Kanton. Danach werden die Sitze der Parteien und politischen Gruppierungen auf die Wahlkreise nach Massgabe ihrer Sitzzahl gemäss Abs. 3 zugeteilt (doppeltproportionales Zuteilungsverfahren). \*
 
 ###### § 39 \* …
 
@@ -337,7 +341,7 @@ Vom 31. Januar 1894 (Stand 15. Juni 2013)
 
 <sup>1</sup> Der Regierungsrat besteht aus sieben Mitgliedern. \*
 
-<sup>2</sup> In den eidgenössischen Räten dürfen gleichzeitig nicht mehr als zwei Mitglieder des Regierungsrates sitzen.
+<sup>2</sup> In den eidgenössischen Räten dürfen keine Mitglieder des Regierungsrates sitzen. \*
 
 ###### § 46
 
@@ -554,6 +558,8 @@ Vom 31. Januar 1894 (Stand 15. Juni 2013)
 
 <sup>2</sup> Bei den Wahlen der Mitglieder des Kantonsrates und des Grossen Gemeinderates muss, sobald in einem Wahlkreise mehr als zwei Mitglieder in die gleiche Behörde zu wählen sind, der Grundsatz des proportionalen Wahlverfahrens zur Anwendung kommen. \*
 
+<sup>2a</sup> Die Gesamterneuerungswahlen des Kantonsrats richten sich nach dem Verhältniswahlrecht im Sinne von § 38. \*
+
 <sup>3</sup> Die übrigen Wahlen werden im Majorzverfahren durchgeführt. \*
 
 <sup>4</sup> … \*
@@ -624,49 +630,7 @@ Vom 31. Januar 1894 (Stand 15. Juni 2013)
 
 <sup>1</sup> Die Gemeindeschreiber, die vor Inkrafttreten der Änderung in § 78 Abs. 1 Bst. c) der Kantonsverfassung an der Urne gewählt wurden, bleiben bis zum Ablauf der laufenden Amtsperiode im Amt.
 
-**Gewährleistungen:**
-
-BB vom 11.04.1894 (BBl 1894 II 281)
-
-Änderung vom 28.05.1914: BB vom 02.09.1914 (BBl 1914 IV 87)
-
-Änderung vom 22.07.1940: BB vom 27.11.1940 (BBl 1940 1257)
-
-Änderung vom 03.06.1946: BB vom 19.08.1946 (BBl 1946 II 1245)
-
-Änderung vom 25.10.1954: BB vom 25.03.1955 (BBl 1955 I 567)
-
-Änderung vom 19.11.1970: BB vom 10.06.1971 (BBl 1971 I 1514)
-
-Änderung vom 01.04.1976: BB vom 17.12.1976 (BBl 1976 III 1547)
-
-Änderung vom 01.02.1979: BB vom 19.06.1980 (BBl 1980 II 650)
-
-Änderung vom 24.04.1980: BB vom 19.06.1981 (BBl 1981 II 612)
-
-Änderung vom 04.09.1980: BB vom 19.06.1981 (BBl 1981 II 612)
-
-Änderung vom 28.06.1990: BB vom 09.10.1992 (BBl 1992 VI 145)
-
-Änderung vom 01.09.1994: BB vom 14.03.1996 (BBl 1996 I 1357)
-
-Änderung vom 28.03.1996: BB vom 05.06.1997 (BBl 1997 III 955)
-
-Änderung vom 30.01.1997: BB vom 15.06.1998 (BBl 1998 IV 3597)
-
-Änderung vom 30.09.1999: BB vom 20.03.2001 (BBl 2001 1374)
-
-Änderung vom 25.05.2000: BB vom 11.12.2001 (BBl 2001 6542)
-
-Änderung vom 25.01.2001: BB vom 12.03.2003 (BBl 2003 2887)
-
-Änderung vom 28.09.2006: BB vom 06.03.2008 (BBl 2008 2493)
-
-Änderung vom 29.01.2009: BB vom 08.06.2010 (BBl 2010 4365)
-
-Änderung vom 06.05.2010: BB vom 06.03.2012 (BBl 2012 3861)
-
-Änderung vom 26.08.2010: BB vom 06.03.2012 (BBl 2012 3861)
+KRB vom 31. Jan. 1894, angenommen in der Volksabstimmung vom 18. März 1894 (GS 7, 392), gewährleistet durch BB vom 26. Juni 1894 (AS 14, 280), in Kraft seit 28. Juli 1894 (ABl 1894, 583 f., Ziff. 1094 f.; vgl. § 1 UeB KV).
 
 GS 7, 362 (SH I, 3)
 
@@ -790,6 +754,15 @@ GS 7, 362 (SH I, 3)
 | 26.08.2010 | 01.01.2011 | § 58 Abs. 2 | geändert | GS 30, 749 |
 | 26.08.2010 | 01.01.2011 | § 60 | aufgehoben | GS 30, 749 |
 | 26.08.2010 | 01.01.2011 | § 77 Abs. 2 | geändert | GS 30, 749 |
+| 02.05.2013 | 02.11.2013 | § 20 Abs. 1 | geändert | GS 2013/061 |
+| 02.05.2013 | 02.11.2013 | § 20 Abs. 1, b) | geändert | GS 2013/061 |
+| 02.05.2013 | 02.11.2013 | § 20 Abs. 2 | geändert | GS 2013/061 |
+| 02.05.2013 | 02.11.2013 | § 38 Abs. 1 | geändert | GS 2013/063 |
+| 02.05.2013 | 02.11.2013 | § 38 Abs. 2 | geändert | GS 2013/063 |
+| 02.05.2013 | 02.11.2013 | § 38 Abs. 3 | eingefügt | GS 2013/063 |
+| 02.05.2013 | 02.11.2013 | § 38 Abs. 4 | eingefügt | GS 2013/063 |
+| 02.05.2013 | 02.11.2013 | § 45 Abs. 2 | geändert | GS 2013/062 |
+| 02.05.2013 | 02.11.2013 | § 78 Abs. 2a | eingefügt | GS 2013/063 |
 | 09.06.2013 | 15.06.2013 | § 78 Abs. 2 | geändert | GS 2013/023 |
 | 09.06.2013 | 15.06.2013 | § 78 Abs. 3 | geändert | GS 2013/023 |
 
@@ -811,6 +784,9 @@ GS 7, 362 (SH I, 3)
 | § 19 Abs. 3 | 01.09.1994 | 01.01.1995 | aufgehoben | GS 24, 529 |
 | § 19<sup>bis</sup> | 26.08.2010 | 01.01.2011 | totalrevidiert | GS 30, 743 |
 | § 20 | 28.09.2006 | 30.06.2007 | unbekannt | GS 29, 229 |
+| § 20 Abs. 1 | 02.05.2013 | 02.11.2013 | geändert | GS 2013/061 |
+| § 20 Abs. 1, b) | 02.05.2013 | 02.11.2013 | geändert | GS 2013/061 |
+| § 20 Abs. 2 | 02.05.2013 | 02.11.2013 | geändert | GS 2013/061 |
 | § 21 | 28.06.1990 | 01.01.1991 | unbekannt | GS 24, 159 |
 | § 21 Abs. 3 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 745 |
 | § 21 Abs. 4 | 26.08.2010 | 01.01.2011 | geändert | GS 30, 745 |
@@ -828,6 +804,10 @@ GS 7, 362 (SH I, 3)
 | § 35 | 28.06.1990 | 01.01.1991 | unbekannt | GS 24, 155 |
 | § 38 | 28.05.1914 | 26.07.1914 | unbekannt | GS 10, 287 |
 | § 38 Abs. 1 | 28.09.2006 | 30.06.2007 | geändert | GS 29, 227 |
+| § 38 Abs. 1 | 02.05.2013 | 02.11.2013 | geändert | GS 2013/063 |
+| § 38 Abs. 2 | 02.05.2013 | 02.11.2013 | geändert | GS 2013/063 |
+| § 38 Abs. 3 | 02.05.2013 | 02.11.2013 | eingefügt | GS 2013/063 |
+| § 38 Abs. 4 | 02.05.2013 | 02.11.2013 | eingefügt | GS 2013/063 |
 | § 39 | 30.01.1997 | 01.01.1998 | aufgehoben | GS 25, 619 |
 | § 40 Abs. 2 | 28.06.1990 | 01.01.1991 | aufgehoben | GS 24, 159 |
 | § 41 Abs. 1 | 28.06.1990 | 01.01.1991 | unbekannt | GS 24, 159 |
@@ -840,6 +820,7 @@ GS 7, 362 (SH I, 3)
 | § 41 Abs. 1, n) | 01.09.1994 | 01.01.1995 | unbekannt | GS 24, 533 |
 | § 41 Abs. 1, p) | 29.01.2009 | 27.09.2009 | aufgehoben | GS 30, 277 |
 | § 45 Abs. 1 | 28.06.1990 | 01.01.1991 | geändert | GS 24, 159 |
+| § 45 Abs. 2 | 02.05.2013 | 02.11.2013 | geändert | GS 2013/062 |
 | § 47 Abs. 1, d) | 22.07.1940 | 26.03.1941 | unbekannt | GS 14, 379 |
 | § 47 Abs. 1, g) | 22.07.1940 | 26.03.1941 | unbekannt | GS 14, 379 |
 | § 47 Abs. 1, h) | 01.04.1976 | 13.06.1976 | unbekannt | GS 20, 689 |
@@ -900,6 +881,7 @@ GS 7, 362 (SH I, 3)
 | § 78 Abs. 1, c) | 04.09.1980 | 01.01.1982 | unbekannt | GS 22, 91 |
 | § 78 Abs. 1, c) | 28.09.2006 | 17.06.2007 | geändert | GS 29, 235 |
 | § 78 Abs. 2 | 09.06.2013 | 15.06.2013 | geändert | GS 2013/023 |
+| § 78 Abs. 2a | 02.05.2013 | 02.11.2013 | eingefügt | GS 2013/063 |
 | § 78 Abs. 3 | 25.01.2001 | 01.01.2002 | geändert | GS 27, 391 |
 | § 78 Abs. 3 | 09.06.2013 | 15.06.2013 | geändert | GS 2013/023 |
 | § 78 Abs. 4 | 04.09.1980 | 01.01.1982 | aufgehoben | GS 22, 91 |
