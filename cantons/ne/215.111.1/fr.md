@@ -3,198 +3,110 @@ jurisdiction: "NE"
 number: "215.111.1"
 title: "Arrêté d'exécution de la loi d'introduction de la loi fédérale sur le droit foncier rural"
 lang: "fr"
-version: "2013-08-01"
-source: "https://www.lexfind.ch/tolv/54077/fr"
+version: "2013-11-04"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/215.111.1.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10166"
-format: "pdf"
+format: "portal-html"
 ---
 
-215.111.1
-13
-décembre
-1993
+13 décembre 1993
 
-Arrêté
-d'exécution de la loi d'introduction de la loi fédérale
+Arrêté<br>d'exécution de la loi d'introduction de la loi fédérale
+
 sur le droit foncier rural (AELILDFR)
 
-Etat au
-er
-1 août 2013
+[^1]
+
+Etat au<br>4 novembre 2013
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi d'introduction de la loi fédérale sur le droit foncier rural, du 4 octobre
-19931);
-sur la proposition des conseillers d'Etat, chef du Département de l'économie
-publique et chef du Département de la justice, de la santé et de la sécurité,
+
+vu la loi d'introduction de la loi fédérale sur le droit foncier rural, du 4 octobre 1993[^2];
+
+sur la proposition des conseillers d'Etat, chef du Département de l'économie publique et chef du Département de la justice, de la santé et de la sécurité,
+
 arrête:
 
-Commission
-foncière agricole
-a) composition
+###### Article premier[^3] Commission foncière agricole – a) composition
 
-Article premier2) 1La commission foncière agricole prévue à l'article 2 de la
-loi se compose de sept à onze membres.
-2
+<sup>1</sup> La commission foncière agricole prévue à l'article 2 de la loi se compose de sept à onze membres.
 
-Elle est nommée par le Conseil d'Etat, qui en désigne le président et le viceprésident.
-3
+<sup>2</sup> Elle est nommée par le Conseil d'Etat, qui en désigne le président et le vice-président.
 
-La commission peut déléguer ses compétences à trois membres au moins
-pour examiner certaines affaires.
-4
+<sup>3</sup> La commission peut déléguer ses compétences à trois membres au moins pour examiner certaines affaires.
 
-Le secrétariat de la commission est assumé par le Département du
-développement territorial et de l'environnement.
-b) tâches du
-président
+<sup>4</sup> Le secrétariat de la commission est assumé par le service de l'agriculture.
 
-Art. 2 1Le président, le cas échéant le vice-président, prend toutes les
-mesures pour que les tâches confiées par la loi soient exécutées.
-2
+###### Art. 2 b) tâches du président
 
-En particulier, il convoque la commission, fait circuler les dossiers entre les
-membres et ordonne qu'une décision soit prise, si nécessaire, par voie de
-circulation.
-c) établissement
-des faits
+<sup>1</sup> Le président, le cas échéant le vice-président, prend toutes les mesures pour que les tâches confiées par la loi soient exécutées.
 
-Art. 3 Deux membres au moins de la commission constatent les faits et
-procèdent, s'il y a lieu, à l'administration des preuves.
+<sup>2</sup> En particulier, il convoque la commission, fait circuler les dossiers entre les membres et ordonne qu'une décision soit prise, si nécessaire, par voie de circulation.
 
-d) délibérations et
-décisions
+###### Art. 3 c) établissement des faits
 
-Art. 4
+Deux membres au moins de la commission constatent les faits et procèdent, s'il y a lieu, à l'administration des preuves.
 
-1
+###### Art. 4 d) délibérations et décisions
 
-Les délibérations sont dirigées par le président.
+<sup>1</sup> Les délibérations sont dirigées par le président.
 
-2
+<sup>2</sup> Sept membres doivent être présents pour que la commission puisse délibérer et statuer valablement.
 
-Sept membres doivent être présents pour que la commission puisse délibérer
-et statuer valablement.
-3
+<sup>3</sup> La commission statue à la majorité des membres présents.
 
-La commission statue à la majorité des membres présents.
+<sup>4</sup> Le président ne vote pas, mais il départage en cas d'égalité des voix.
 
-4
+###### Art. 5 e) information
 
-Le président ne vote pas, mais il départage en cas d'égalité des voix.
+<sup>1</sup> Celui qui requiert une autorisation est tenu de délivrer à la commission une liste des tiers auxquels la décision doit être communiquée selon l'article 83 de la loi sur le droit foncier rural, du 4 octobre 1991[^4].
 
-o
+<sup>2</sup> La commission peut exiger que la liste soit authentifiée par un notaire.
 
-FO 1993 N 98
-1)
-RSN 215.111
-2)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
+###### Art. 6[^5] f) indemnité
 
-1
+<sup>1</sup> Les membres reçoivent les indemnités de présence et de déplacement prévues par l'arrêté concernant les indemnités de présence et de déplacement des membres des commissions administratives, consultatives, d'examens ou d'experts, du 26 décembre 1972.
 
-215.111.1
-e) information
+<sup>2</sup> Pour les décisions prises par voie de circulation, l'indemnité est égale au tiers de l'indemnité de présence.
 
-Art. 5 1Celui qui requiert une autorisation est tenu de délivrer à la commission
-une liste des tiers auxquels la décision doit être communiquée selon l'article 83
-de la loi sur le droit foncier rural, du 4 octobre 19913).
-2
+###### Art. 7[^6] Autorité de surveillance
 
-La commission peut exiger que la liste soit authentifiée par un notaire.
+Le Département du développement territorial et de l'environnement est l'autorité de surveillance prévue à l'article 4 de la loi.
 
-f) indemnité
+###### Art. 8[^7] Syndicats d'alpage
 
-Art. 6 4)1Les membres reçoivent les indemnités de présence et de
-déplacement prévues par l'arrêté concernant les indemnités de présence et de
-déplacement des membres des commissions administratives, consultatives,
-d'examens ou d'experts, du 26 décembre 1972.
-2
+<sup>1</sup> Les syndicats d'alpage qui ne sont pas inscrits d'office sur la liste des bénéficiaires du droit de préemption doivent présenter une requête au Département du développement territorial et de l'environnement et établir qu'ils remplissent les conditions prévues à l'article 9, alinéa 2, lettre *a*, de la loi.
 
-Pour les décisions prises par voie de circulation, l'indemnité est égale au tiers
-de l'indemnité de présence.
-Autorité de
-surveillance
+<sup>2</sup> En cas d'admission, ils sont inscrits avec effet à la date de la notification de leur requête.
 
-Art. 75) Le Département du développement territorial et de l'environnement
-est l'autorité de surveillance prévue à l'article 4 de la loi.
+<sup>3</sup> Les syndicats qui cessent de remplir les conditions légales sont rayés de la liste, avec effet à la date de la notification d'un avis préalable les informant de l'intention du Département du développement territorial et de l'environnement de prendre cette décision et leur donnant le droit d'être entendus et d'administrer des preuves.
 
-Syndicats d'alpage Art. 86)
+###### Art. 9 Modification du droit en vigueur
 
-1
+L'article 34 du règlement d'application de la loi sur les améliorations foncières, du 15 juillet 1981[^8], est abrogé et remplacé par la disposition suivante:
 
-Les syndicats d'alpage qui ne sont pas inscrits d'office sur la liste des
-bénéficiaires du droit de préemption doivent présenter une requête au
-Département de l'économie et établir qu'ils remplissent les conditions prévues
-à l'article 9, alinéa 2, lettre a, de la loi.
-2
+> Art. 34[^9]
 
-En cas d'admission, ils sont inscrits avec effet à la date de la notification de
-leur requête.
-3
+###### Art. 10 Abrogation
 
-Les syndicats qui cessent de remplir les conditions légales sont rayés de la
-liste, avec effet à la date de la notification d'un avis préalable les informant de
-l'intention du Département du développement territorial et de l'environnement
-de prendre cette décision et leur donnant le droit d'être entendus et
-d'administrer des preuves.
-Modification du
-droit en vigueur
+Sont abrogés:
 
-Art. 9 L'article 34 du règlement d'application de la loi sur les améliorations
-foncières, du 15 juillet 19817), est abrogé et remplacé par la disposition
-suivante:
-Art. 348)
+- a) l'arrêté d'exécution de la loi d'introduction de la loi fédérale sur le maintien de la propriété foncière rurale, du 27 février 1953[^10];
+- b) l'arrêté d'exécution des prescriptions fédérales et cantonales sur le désendettement des domaines agricoles, du 3 avril 1959[^11].
 
-Abrogation
+###### Art. 11[^12] Disposition finale
 
-Art. 10 Sont abrogés:
-a) l'arrêté d'exécution de la loi d'introduction de la loi fédérale sur le maintien
-de la propriété foncière rurale, du 27 février 19539);
-b) l'arrêté d'exécution des prescriptions fédérales et cantonales sur le
-désendettement des domaines agricoles, du 3 avril 195910).
-3)
+Le Département du développement territorial et de l'environnement est chargé de l'application du présent arrêté, qui entre en vigueur le 1er janvier 1994, sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-RS 211.412.11
-Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
-5)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-6)
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-7)
-RLN VIII 10; actuellement R du 19 janvier 2000 (RSN 913.10)
-8)
-Texte inséré dans ledit R
-9)
-RLN II 439
-10)
-RLN II 783
-4)
-
-2
-
-215.111.1
-Disposition finale
-
-Art. 1111) Le Département du développement territorial et de l'environnement
-est chargé de l'application du présent arrêté, qui entre en vigueur le 1er janvier
-1994, sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-11)
-
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013
-er
-(FO 2013 N° 31), avec effet au 1 août 2013.
-
-3
+[^1]: FO 1993 No 98
+[^2]: RSN 215.111
+[^3]: Teneur selon A du 4 novembre 2013 (FO 2013 N° 45) avec effet immédiat
+[^4]: RS 211.412.11
+[^5]: Teneur selon A du 14 mai 2013 (FO 2013 N° 20) avec effet au 28 mai 2013
+[^6]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1<sup>er</sup> août 2013.
+[^7]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1<sup>er</sup> août 2013. Teneur selon A du 4 novembre 2013 (FO 2013 N° 45) avec effet immédiat
+[^8]: RLN VIII 10; actuellement R du 19 janvier 2000 (RSN 913.10)
+[^9]: Texte inséré dans ledit R
+[^10]: RLN II 439
+[^11]: RLN II 783
+[^12]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'Etat, du 26 juillet 2013 (FO 2013 N° 31), avec effet au 1<sup>er</sup> août 2013.
