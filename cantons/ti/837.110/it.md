@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "837.110"
 title: "Regolamento di applicazione dell’Ordinanza federale sulla protezione da radiazioni non ionizzanti"
 lang: "it"
-version: "2006-01-01"
-source: "https://www.lexfind.ch/tolv/110274/it"
+version: "2013-11-05"
+source: "https://www.lexfind.ch/tolv/110278/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20625"
 format: "pdf"
 ---
@@ -72,29 +72,30 @@ Art. abrogato dalla sentenza 13.6.2002 del Tribunale federale; in vigore dal 13.
 5512.
 2
 
-1
-
 TITOLO III
 Impianti per la telecomunicazione mobile e fissa senza filo
 Pianificazione e coordinamento
-1La scelta dei siti per l’installazione degli impianti deve essere coordinata, per
+3
+1La scelta dei siti per l’installazione degli impianti deve essere di principio coordinata,
 Art. 5
-permettere una loro razionale distribuzione sul territorio e, se fattibile, il loro uso comune.
+per permettere una loro razionale distribuzione sul territorio e, se fattibile, il loro uso comune.
+1bisGli impianti ubicati al di fuori della zona edificabile necessitano di un’autorizzazione
+eccezionale giusta l’art. 24 della Legge federale del 22 giugno 1979 sulla pianificazione del
+territorio (LPT). In tal senso, gli operatori di una concessione federale (in seguito: operatori)
+devono fornire i dati necessari al coordinamento, in particolare la pianificazione dei siti e le
+giustificazioni delle scelte effettuate.
 2Gli impianti in zone a carattere prevalentemente residenziale o nelle vicinanze di locali dove
 soggiornano persone particolarmente sensibili (bambini, anziani, ammalati) sono, per quanto
 possibile, da evitare.
-3Gli operatori in possesso di una concessione federale (in seguito: operatori) devono fornire i dati
-necessari al coordinamento, in particolare la pianificazione dei siti e le giustificazioni delle scelte
-effettuate.
-4L’impossibilità di utilizzazione in comune di un determinato sito deve essere sufficientemente
-motivata.
+3…
+4…
 5Il coordinamento dei siti per l’installazione degli impianti, può essere regolato tramite convenzione
 tra il Dipartimento e gli operatori.
 Autorizzazione e procedura
 1Gli impianti e le modifiche che comportano un aumento dei valori d’immissione devono
 Art. 6
 essere autorizzati.
-2È applicabile la procedura ordinaria della domanda di costruzione ai sensi della legge edilizia. … 3
+2È applicabile la procedura ordinaria della domanda di costruzione ai sensi della legge edilizia. … 4
 3Gli impianti di telefonia mobile e le stazioni di radiocomunicazione con una potenza equivalente
 irradiata (ERP) inferiore a 6 W non necessitano di un’autorizzazione ai sensi del presente
 regolamento.
@@ -126,31 +127,30 @@ presentare delle proposte entro un congruo termine non inferiore a 15 giorni.
 leggi, l’autorità decisionale da queste designata tiene conto dell’avviso formulato dalla SPAA.
 TITOLO V
 Tasse e spese
-4
-
-Art. 9-10 …
 
 3
 
+Art. modificato dal R 22.10.2013; in vigore dal 5.11.2013 - BU 2013, 439.
 La seconda frase del cpv. 2 è stata abrogata dalla sentenza 13.6.2002 del Tribunale federale; in vigore
 dal 13.6.2002 - FU 2002, 5512.
 4
-Art. abrogati dal R 17.5.2005; in vigore dal 1.1.2006 - BU 2005, 341.
 
-2
+5
+
+Art. 9-10 …
 
 TITOLO VI
 Disposizioni finali e transitorie
 Art. 11
 
-5
+6
 
 …
 
 Entrata in vigore
 Art. 12
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti
-6
+7
 esecutivi ed entra immediatamente in vigore.
 
 Pubblicato nel BU 2001, 172.
@@ -158,8 +158,8 @@ Pubblicato nel BU 2001, 172.
 5
 
 Art. abrogati dal R 17.5.2005; in vigore dal 1.1.2006 - BU 2005, 341.
+Art. abrogati dal R 17.5.2005; in vigore dal 1.1.2006 - BU 2005, 341.
+7
 Entrata in vigore: 3 luglio 2001 - BU 2001, 175.
 Approvazione federale: 2 aprile 2001 - BU 2001, 175.
 6
-
-3
