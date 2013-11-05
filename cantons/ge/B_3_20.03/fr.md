@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 3 20.03"
 title: "Règlement relatif à la signature des actes authentiques et autres actes concernant le domaine immobilier"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/174841/fr"
+version: "2013-11-06"
+source: "https://www.lexfind.ch/tolv/174842/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31363"
 format: "pdf"
 ---
@@ -25,8 +25,12 @@ arrête :
 Art. 1 Compétence du Conseil d'Etat
 1 Sous réserve de l'article 2, les projets d'actes authentiques auxquels l'Etat de Genève est partie et portant sur l'acquisition, l'aliénation, l'échange ou la cession d'immeubles ou des
 parties d'immeubles sont soumis à l'approbation du Conseil d'Etat, généralement sous forme d'arrêté.(2)
-2 Le conseiller d’Etat chargé du département de l’urbanisme (5) (ci-après : département) ou, avec l'accord de ce dernier, son secrétaire général, un secrétaire général adjoint ou un
-juriste du département est délégué pour, au nom de l'Etat de Genève, signer les actes authentiques, y compris les plans.(4)
+2 Sont délégués pour, au nom de l'Etat de Genève, signer les actes authentiques, y compris les plans :
+a) le conseiller d’Etat chargé du département de l’urbanisme (ci-après : département);
+b) avec l'accord de ce dernier :
+1° le secrétaire général ou des secrétaires généraux adjoints du département,
+2° le directeur général de l'office du logement,
+3° le directeur des opérations foncières. (6)
 Art. 2 Compétence du département de l’urbanisme (5)
 1 Le département est habilité à conclure tous actes immobiliers portant sur : (4)
 a) l'acquisition et l'affectation de parcelles au domaine public cantonal;
@@ -45,15 +49,22 @@ m) l'acquisition par l'Etat de Genève d'immeubles, ensuite de l'exercice de son
 force;
 n) l’acquisition, l’aliénation, l’échange ou la cession de terrains dans le cadre de la mise en œuvre d’un plan localisé de quartier en force; (3)
 o) l’acquisition, l’aliénation, l’échange ou la cession de terrains dans le cadre de la mise en œuvre de projets dotés de la clause d’utilité publique. (3)
-2 Le conseiller d'Etat chargé du département et, dans les limites des compétences financières qui leur sont attribuées, son secrétaire général ou des secrétaires généraux adjoints, ainsi
-que le directeur général ou un directeur de l'office des bâtiments de ce département sont délégués pour, au nom de l'Etat de Genève, signer les actes réalisant les opérations visées à
-l'alinéa 1.(2)
-Art. 3 Actes authentiques relevant de la législation sur le logement
-1 Le conseiller d'Etat chargé du département et, dans les limites des compétences financières qui leur sont attribuées, son secrétaire général ou des secrétaires généraux adjoints de
-ce département sont délégués pour, au nom de l'Etat de Genève, signer les actes authentiques de constitution, modification, novation et radiation de cédules hypothécaires
-garantissant les prêts de l'Etat de Genève consentis en application de la législation cantonale sur le logement.
-2 Le directeur général ou un directeur de l'office du logement sont délégués pour, au nom de l'Etat de Genève, signer les actes authentiques modifiant l'état foncier d'immeubles grevés
-de restrictions de droit public ou d'hypothèques légales fondées sur la législation cantonale sur le logement.(2)
+2 Sont délégués pour, au nom de l'Etat de Genève, signer les actes réalisant les opérations visées à l'alinéa 1 :
+a) le conseiller d’Etat chargé du département;
+b) dans les limites des compétences financières qui leur sont attribuées :
+1° le secrétaire général ou des secrétaires généraux adjoints du département,
+2° le directeur général de l'office du logement,
+3° le directeur des opérations foncières,
+4° le directeur général de l'office des bâtiments ou un directeur de cet office. (6)
+Art. 3 (6) Actes authentiques relevant de la législation sur le logement
+Sont délégués pour, au nom de l'Etat de Genève, signer les actes authentiques de constitution, modification, novation et radiation de cédules hypothécaires garantissant les prêts de
+l'Etat de Genève consentis en application de la législation cantonale sur le logement et les actes authentiques modifiant l'état foncier d'immeubles grevés de restrictions de droit public
+ou d'hypothèques légales fondées sur la législation cantonale sur le logement :
+a) le conseiller d'Etat chargé du département;
+b) dans les limites des compétences financières qui leur sont attribuées :
+1° le secrétaire général ou des secrétaires généraux adjoints de ce département,
+2° le directeur général de l'office du logement,
+3° le directeur des opérations foncières.
 Art. 4 Actes authentiques relevant de la législation sur l'agriculture
 Le conseiller d'Etat chargé du département de l’intérieur, de la mobilité et de l’environnement (5) et, dans les limites des compétences financières qui leur sont attribuées, son secrétaire
 général ou des secrétaires généraux adjoints de ce département sont délégués pour, au nom de l'Etat de Genève, signer les actes authentiques de constitution, modification, novation
@@ -88,12 +99,14 @@ Entrée en vigueur
 03.11.2010
 25.01.2012
 03.09.2012
+30.10.2013
 
 18.05.2010
 17.06.2010
 11.11.2010
 01.02.2012
 03.09.2012
+06.11.2013
 
 Modifications :
 1. n.t. : rectification selon 7C/1, B 2 05 (4)
@@ -101,3 +114,4 @@ Modifications :
 3. n. : 2/1n, 2/1o
 4. n.t. : 1/2, 2/1 phr. 1, 6
 5. n.t. : rectification selon 7C/1, B 2 05 (1/2, 2 (note), 4)
+6. n.t. : 1/2, 2/2, 3
