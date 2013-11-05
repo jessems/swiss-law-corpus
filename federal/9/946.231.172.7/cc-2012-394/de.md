@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Verordnung vom 8. Juni 2012 über Massnahmen gegenüber Syrien"
 lang: "de"
-version: "2013-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20130508/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20130508-de-pdf-a.pdf"
+version: "2013-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20131106/de/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20131106-de-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ Verordnung
 
 946.231.172.7
 
-vom 8. Juni 2012 (Stand am 8. Mai 2013)
+vom 8. Juni 2012 (Stand am 6. November 2013)
 
 Der Schweizerische Bundesrat,
 gestützt auf Artikel 2 des Embargogesetzes vom 22. März 20021 (EmbG),
@@ -122,7 +122,7 @@ Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
 Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
 (AS 2013 55).
 
-Massnahmen gegenüber Syrien
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 
@@ -253,7 +253,7 @@ währung von Finanzmitteln im Zusammenhang mit dem Verkauf, der Lieferung, der
 Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
 (AS 2013 55).
 
-Massnahmen gegenüber Syrien
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 
@@ -381,7 +381,7 @@ den zuständigen Stellen des EDA und des Eidgenössischen Finanzdepartements
 Eingefügt durch Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
 (AS 2013 55).
 
-Massnahmen gegenüber Syrien
+Massnahmen gegenüber Syrien. V
 
 Art. 11
 
@@ -526,7 +526,7 @@ oder beeinträchtigt wurde.
 Fassung gemäss Ziff. I der V vom 19. Dez. 2012, in Kraft seit 21. Dez. 2012
 (AS 2013 55).
 
-Massnahmen gegenüber Syrien
+Massnahmen gegenüber Syrien. V
 
 Art. 17
 
@@ -631,7 +631,7 @@ Eingefügt durch Ziff. I 18 der V vom 19. Dez. 2012 über die Änd. der Veröffe
 der Anhänge von Embargoverordnungen, in Kraft seit 1. Febr. 2013 (AS 2013 255).
 [AS 2011 2193 4483 4515 6269, 2012 1209 2339 3257]
 
-Massnahmen gegenüber Syrien
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 Anhang 1
@@ -766,7 +766,7 @@ Daumenschellen.
 
 12
 
-Massnahmen gegenüber Syrien
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 
@@ -850,7 +850,7 @@ Naturbitumen, Bitumen aus Erdöl, Mineralteer oder Mineralteerpech (z.B. Asphalt
 
 14
 
-Massnahmen gegenüber Syrien
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 Anhang 3
@@ -935,7 +935,7 @@ die den «API- und ISO-Spezifikationen» für die Verwendung in Erdöl- und Erdg
 
 16
 
-Massnahmen gegenüber Syrien
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 
@@ -1021,7 +1021,7 @@ konstruierte Bestandteile hierfür.
 besonders konstruiert zur Umwandlung von Vakuumgasölen oder Vakuumrückständen, sowie besonders konstruierte Bestandteile hierfür.
 18
 
-Massnahmen gegenüber Syrien
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 
@@ -1112,7 +1112,7 @@ Dazu zählen Ethyl-Tert-Butylether (ETBE) (CAS 637-92-3) und Methyl-Tert-Butylet
 
 20
 
-Massnahmen gegenüber Syrien
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 
@@ -1159,7 +1159,7 @@ Leistung von mehr als 3 MW oder 5000 kVA
 
 22
 
-Massnahmen gegenüber Syrien
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 Anhang 5
@@ -1286,7 +1286,7 @@ DHCP: Dynamic Host Configuration Protocol
 SMTP: Simple Mail Transfer Protocol
 GTP: GPRS Tunneling Protocol
 
-Massnahmen gegenüber Syrien
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 
@@ -1344,7 +1344,7 @@ zur Wiedergewinnung von Edelmetallen verwendet werden.
 
 26
 
-Massnahmen gegenüber Syrien
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 Anhang 728
@@ -1357,10 +1357,7 @@ Finanzsanktionen richten
 
 28
 
-In der AS nicht veröffentlicht (siehe AS 2013 255 583 1369). Der Inhalt des Anhangs
-kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden
-oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos
-eingesehen werden.
+In der AS nicht veröffentlicht (siehe AS 2013 255 583 1369 3675). Der Inhalt des Anhangs kann beim SECO, Ressort Sanktionen, Holzikofenweg 36, 3003 Bern, bestellt werden oder unter www.seco.admin.ch > Themen > Aussenwirtschaft > Sanktionen/Embargos eingesehen werden.
 
 27
 
@@ -1444,7 +1441,7 @@ plattierte Bestecke
 Fassung gemäss Ziff. I Abs. 2 der V des WBF vom 16. Juli 2012, in Kraft seit
 18. Juli 2012 (AS 2012 4061).
 
-Massnahmen gegenüber Syrien
+Massnahmen gegenüber Syrien. V
 
 946.231.172.7
 

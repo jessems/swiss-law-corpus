@@ -4,15 +4,15 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordinanza dell' 8 giugno 2012 che istituisce provvedimenti nei confronti della Siria"
 lang: "it"
-version: "2013-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20130508/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20130508-it-pdf-a.pdf"
+version: "2013-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20131106/it/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20131106-it-pdf-a.pdf"
 format: "pdf"
 ---
 
 946.231.172.7
 Ordinanza
 che istituisce provvedimenti nei confronti della Siria
-dell’8 giugno 2012 (Stato 8 maggio 2013)
+dell’8 giugno 2012 (Stato 6 novembre 2013)
 
 Il Consiglio federale svizzero,
 visto l’articolo 2 della legge del 22 marzo 20021 sugli embarghi (LEmb),
@@ -68,7 +68,7 @@ RS 946.231
 946.231.172.7
 f.
 
-Commercio con l'estero
+Commercio con l’estero
 
 banca siriana:
 1. una banca con sede in Siria, inclusa la Banca centrale della Siria,
@@ -125,7 +125,7 @@ Introdotto dal n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012 (
 Nuovo testo giusta il n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012
 (RU 2013 55).
 
-Provvedimenti nei confronti della Siria
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
 
@@ -196,7 +196,7 @@ Nuovo testo giusta il n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic.
 
 946.231.172.7
 
-Commercio con l'estero
+Commercio con l’estero
 
 2 È vietato acquisire o aumentare partecipazioni a imprese siriane attive nella costru-
 
@@ -256,7 +256,7 @@ imprese e agenzie pubbliche, alla Banca centrale della Siria e a qualsiasi per-
 Nuovo testo giusta il n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012
 (RU 2013 55).
 
-Provvedimenti nei confronti della Siria
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
 
@@ -329,7 +329,7 @@ Introdotta dal n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012 (
 
 946.231.172.7
 
-Commercio con l'estero
+Commercio con l’estero
 
 da essa detenuti nonché la messa a disposizione di averi e risorse economiche alla
 Banca centrale della Siria per:
@@ -410,7 +410,7 @@ c.
 
 aprire una rappresentanza, una succursale o una filiale in Siria;
 
-Provvedimenti nei confronti della Siria
+Provvedimenti nei confronti della Siria. O
 
 d.
 
@@ -484,7 +484,7 @@ Nuovo testo giusta il n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic.
 946.231.172.7
 Art. 17
 
-Commercio con l'estero
+Commercio con l’estero
 
 Divieto d’entrata e di transito
 
@@ -550,7 +550,7 @@ può ordinare sequestri o confische.
 Nuovo testo giusta il n. I dell’O del 19 dic. lug. 2012, in vigore dal 21 dic. 2012
 (RU 2013 55).
 
-Provvedimenti nei confronti della Siria
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
 
@@ -587,7 +587,7 @@ allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255
 
 946.231.172.7
 
-Commercio con l'estero
+Commercio con l’estero
 
 Allegato 1
 (art. 2 cpv. 2)
@@ -650,7 +650,7 @@ Prodotti industriali > Leggi ed elenchi dei beni).
 
 10
 
-Provvedimenti nei confronti della Siria
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
 
@@ -727,7 +727,7 @@ manganelli e scudi a scarica elettrica, fucili con proiettili di gomma e stordit
 
 946.231.172.7
 
-Commercio con l'estero
+Commercio con l’estero
 
 Sono esclusi i dispositivi individuali per la somministrazione di scariche
 elettriche che l’utente porta con sé per autodifesa.
@@ -754,7 +754,7 @@ degli articoli di cui al presente elenco.
 
 12
 
-Provvedimenti nei confronti della Siria
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
 Allegato 2
@@ -802,7 +802,7 @@ Miscele bituminose a base di asfalto o di bitume naturali, di bitume di petrolio
 
 946.231.172.7
 
-Commercio con l'estero
+Commercio con l’estero
 
 Allegato 3
 (art. 4 cpv. 1)
@@ -841,7 +841,7 @@ e di gas, compresi sensori usati per le misurazioni durante la perforazione e at
 tali sensori.
 14
 
-Provvedimenti nei confronti della Siria
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
 
@@ -890,7 +890,7 @@ produzione sottomarina.
 
 946.231.172.7
 
-Commercio con l'estero
+Commercio con l’estero
 
 11. Pompe, solitamente ad alta capacità e/o ad alta pressione (superiore a 0,3 m3
 /min e/o 40 bar), appositamente progettate per pompare fanghi di perforazione e/o
@@ -929,7 +929,7 @@ gas.
 3. «Software» appositamente progettato per l’«utilizzazione» di impianti di produzione e trattamento del petrolio o loro specifiche sotto-unità.
 16
 
-Provvedimenti nei confronti della Siria
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
 
@@ -979,7 +979,7 @@ benzina, tagli di gasolio e kerosene e componenti appositamente progettati a tal
 
 946.231.172.7
 
-Commercio con l'estero
+Commercio con l’estero
 
 10. Impianti di reforming catalitico appositamente progettati per la conversione di
 benzina desolforata in benzina ad elevato numero di ottano, e componenti appositamente progettati a tal fine.
@@ -1027,7 +1027,7 @@ appositamente progettati a tal fine.
 
 18
 
-Provvedimenti nei confronti della Siria
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
 
@@ -1079,7 +1079,7 @@ l’«utilizzazione» di impianti di raffinazione del petrolio (e loro sotto-uni
 
 946.231.172.7
 
-Commercio con l'estero
+Commercio con l’estero
 
 4. «Tecnologia» «necessaria» per lo «sviluppo», la «produzione» o l’«utilizzazione» di navi appositamente progettate per il trasporto marittimo di gas naturale
 liquefatto.
@@ -1091,7 +1091,7 @@ liquefatto.
 
 20
 
-Provvedimenti nei confronti della Siria
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
 Allegato 4
@@ -1120,7 +1120,7 @@ o 5 000 kVA
 
 946.231.172.7
 
-Commercio con l'estero
+Commercio con l’estero
 
 Allegato 5
 (art. 6 cpv. 1)
@@ -1174,7 +1174,7 @@ apparecchiature per la propagazione a distanza di virus informatici;
 
 apparecchiature per riconoscimento/trattamento vocale;
 
-Provvedimenti nei confronti della Siria
+Provvedimenti nei confronti della Siria. O
 
 14
 
@@ -1268,7 +1268,7 @@ GTP è la sigla di «GPRS Tunneling Protocol» (protocollo di tunneling per il G
 
 946.231.172.7
 
-Commercio con l'estero
+Commercio con l’estero
 
 B. «Software» per lo «sviluppo», la «produzione» o l’«utilizzazione» delle
 apparecchiature specificate sopra in A.
@@ -1284,7 +1284,7 @@ contenuto di una chiamata o dei dati della rete.
 
 24
 
-Provvedimenti nei confronti della Siria
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
 Allegato 6
@@ -1334,7 +1334,7 @@ principalmente per il recupero dei metalli preziosi.
 
 946.231.172.7
 
-Commercio con l'estero
+Commercio con l’estero
 
 Allegato 728
 (art. 10 cpv. 1, 17 cpv. 1)
@@ -1347,12 +1347,12 @@ organizzazioni interessate dalle sanzioni finanziarie
 
 26
 
-Non pubblicato nella RU (vedi RU 2013 255 583 1369). È possibile ordinare il contenuto
-dell’allegato presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
+Non pubblicato nella RU (vedi RU 2013 255 583 1369 3675). È possibile ordinare il
+contenuto dell’all. presso il settore Sanzioni della SECO, Holzikofenweg 36, 3003 Berna
 oppure consultarlo al seguente indirizzo Internet: www.seco.admin.ch > Temi > Politica
 economica esterna > Sanzioni / Embarghi.
 
-Provvedimenti nei confronti della Siria
+Provvedimenti nei confronti della Siria. O
 
 946.231.172.7
 Allegato 829
@@ -1435,7 +1435,7 @@ Nuovo testo giusta il n. I cpv. 2 dell’O del DFE del 16 lug. 2012, in vigore d
 
 946.231.172.7
 
-Commercio con l'estero
+Commercio con l’estero
 
 Voce di tariffa
 doganale:
@@ -1518,7 +1518,7 @@ Orologi pregiati e loro parti se il prezzo unitario di vendita è superiore a
 Oggetti d’arte, da collezione o di antichità
 Articoli ed attrezzature per lo sci, il golf, gli sport subacquei ed acquatici, se il prezzo unitario di vendita è superiore a 600 CHF
 
-Provvedimenti nei confronti della Siria
+Provvedimenti nei confronti della Siria. O
 
 Voce di tariffa
 doganale:
@@ -1567,4 +1567,4 @@ unitario di vendita è superiore a 600 CHF
 
 30
 
-Commercio con l'estero
+Commercio con l’estero
