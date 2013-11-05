@@ -4,8 +4,8 @@ sr: "946.231.172.7"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/394"
 title: "Ordonnance du 8 juin 2012 instituant des mesures à l'encontre de la Syrie"
 lang: "fr"
-version: "2013-05-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20130508/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20130508-fr-pdf-a.pdf"
+version: "2013-11-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/394/20131106/fr/pdf-a/fedlex-data-admin-ch-eli-cc-2012-394-20131106-fr-pdf-a.pdf"
 format: "pdf"
 ---
 
@@ -14,7 +14,7 @@ instituant des mesures à l’encontre de la Syrie
 
 946.231.172.7
 
-du 8 juin 2012 (Etat le 8 mai 2013)
+du 8 juin 2012 (Etat le 6 novembre 2013)
 
 Le Conseil fédéral suisse,
 vu l’art. 2 de la loi du 22 mars 2002 sur les embargos (LEmb)1,
@@ -135,7 +135,7 @@ Introduit par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
 (RO 2013 55).
 
-Mesures à l’encontre de la Syrie
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
 
@@ -270,7 +270,7 @@ Banque centrale de Syrie des pièces ou des billets neufs libellés en monnaie s
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
 (RO 2013 55).
 
-Mesures à l’encontre de la Syrie
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
 
@@ -413,7 +413,7 @@ ou à une entité visée à l’al. 1.
 Introduite par le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
 (RO 2013 55).
 
-Mesures à l’encontre de la Syrie
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
 
@@ -567,7 +567,7 @@ Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 2
 Nouvelle teneur selon le ch. I de l’O du 19 déc. 2012, en vigueur depuis le 21 déc. 2012
 (RO 2013 55).
 
-Mesures à l’encontre de la Syrie
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
 
@@ -702,7 +702,7 @@ RS 946.202.1. L’annexe 3 peut être consultée sur le site Internet suivant:
 www.seco.admin.ch > Thèmes > Politique économique extérieure > Contrôles à
 l’exportation > Produits industriels > Bases légales et listes des biens.
 
-Mesures à l’encontre de la Syrie
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
 
@@ -810,7 +810,7 @@ l’utilisation des biens cités dans la présente liste.
 
 12
 
-Mesures à l’encontre de la Syrie
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
 Annexe 2
@@ -897,7 +897,7 @@ conçus ou adaptés aux fins de l’acquisition de données pour la prospection 
 
 14
 
-Mesures à l’encontre de la Syrie
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
 
@@ -990,7 +990,7 @@ destinées à déterminer le potentiel de production de pétrole ou de gaz.
 
 16
 
-Mesures à l’encontre de la Syrie
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
 
@@ -1087,7 +1087,7 @@ d’hydrocarbures et de fluides d’injection, d’eau ou de gaz, d’un diamèt
 50 mm.
 18
 
-Mesures à l’encontre de la Syrie
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
 
@@ -1161,7 +1161,7 @@ de gaz naturel liquéfié.
 
 946.231.172.7
 
-Mesures à l’encontre de la Syrie
+Mesures à l’encontre de la Syrie. O
 
 Annexe 4
 (art. 5, al. 3 et 4)
@@ -1241,7 +1241,7 @@ Equipements d’infection à distance.
 
 Equipements de reconnaissance et de traitement de la voix.
 
-Mesures à l’encontre de la Syrie
+Mesures à l’encontre de la Syrie. O
 
 14
 
@@ -1350,7 +1350,7 @@ contenu d’appels ou de données relatives à un réseau.
 
 24
 
-Mesures à l’encontre de la Syrie
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
 Annexe 6
@@ -1401,23 +1401,23 @@ ou des composés de métaux précieux du type de ceux utilisés principalement p
 
 Commerce extérieur
 
-Annexe 7
+Annexe 728
 (art. 10, al. 1 et 17, al. 1)
 
 Personnes physiques visées par les sanctions financières et par
 l’interdiction d’entrée et de transit, et entreprises et entités visées
-par les sanctions financières28
+par les sanctions financières
 
 28
 
 26
 
-Cette annexe et ses mod. ne sont pas publiées au RO (voir RO 2013 255 583 1369).
+Cette annexe et ses mod. ne sont pas publiées au RO (voir RO 2013 255 583 1369 3675).
 L’annexe peut être commandée au SECO, secteur Sanctions, Holzikofenweg 36, 3003
 Berne ou consulté sur www.seco.admin.ch > Thèmes > Politique économique
 extérieure > Sanctions/Embargos.
 
-Mesures à l’encontre de la Syrie
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
 Annexe 829
@@ -1583,7 +1583,7 @@ Objets d’art, de collection ou d’antiquité
 Articles et équipements de ski, de golf, et de sports nautiques dont le
 prix de vente unitaire est supérieur à 600 CHF
 
-Mesures à l’encontre de la Syrie
+Mesures à l’encontre de la Syrie. O
 
 946.231.172.7
 
