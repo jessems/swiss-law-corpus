@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "171.110"
 title: "Geschäftsordnung des Kantonsrates Schaffhausen"
 lang: "de"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/70803/de"
+version: "2013-11-08"
+source: "https://www.lexfind.ch/tolv/70804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14019"
 format: "pdf"
 ---
@@ -1199,9 +1199,12 @@ Eine Kleine Anfrage ist dem Regierungsrat schriftlich einzureichen. Die Staatska
 tes den Ratsmitgliedern den Wortlaut der Kleinen Anfrage zu.
 
 § 78
-Der Regierungsrat erteilt die Antwort schriftlich an die Ratsmitglie- Erledigung der
-Kleinen Anfrage
-der. Eine Diskussion findet nicht statt.
+
+24)
+
+Der Regierungsrat beantwortet die Kleine Anfrage in der Regel in- Erledigung der
+nert dreier Monate schriftlich an die Ratsmitglieder. Eine Diskussi- Kleinen Anfrage
+on findet nicht statt.
 
 6.
 
@@ -1211,19 +1214,21 @@ Petition und Beschwerde 4)
 
 4)
 
-1 Eine an den Kantonsrat gerichtete Petition oder Beschwerde ist Petition und
+1
+Eine an den Kantonsrat gerichtete Petition oder Beschwerde ist Petition und
 an das Büro des Kantonsrates zu überweisen, sofern sie nicht in Beschwerde
 die Zuständigkeit einer der übrigen ständigen Kommissionen fällt
 15)
 oder der Kantonsrat nicht eine Spezialkommission dafür wählt.
-2 Begehren, für welche die Zuständigkeit des Kantonsrates fehlt, offensichtlich abwegige oder undurchführbare Vorbringen sowie
+2
+Begehren, für welche die Zuständigkeit des Kantonsrates fehlt, offensichtlich abwegige oder undurchführbare Vorbringen sowie
 blosse Auskunftsbegehren beantwortet die zuständige Kommission
 direkt. In den übrigen Fällen erstattet sie Bericht und stellt Antrag
 auf Beantwortung.
 
 Schaffhauser Rechtsbuch 1997
 
-1/2012
+1/2014
 
 21
 
@@ -1374,6 +1379,8 @@ am 1. Januar 2009 (Amtsblatt 2008, S. 1663).
 1. Januar 2013 (Amtsblatt 2012, S. 1877).
 23) Fassung gemäss KRB vom 25. März 2013, in Kraft getreten am
 1. Januar 2013 (Amtsblatt 2013, S. 480).
+24) Fassung gemäss KRB vom 4. November 2013, in Kraft getreten am
+8. November 2013 (Amtsblatt 2013, S. 1645).
 
 24
 
