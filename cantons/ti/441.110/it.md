@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "441.110"
 title: "Regolamento della Legge delle biblioteche"
 lang: "it"
-version: "2008-09-30"
-source: "https://www.lexfind.ch/tolv/115670/it"
+version: "2013-11-08"
+source: "https://www.lexfind.ch/tolv/115672/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21170"
 format: "pdf"
 ---
@@ -68,8 +68,6 @@ Cpv. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
 6
 Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
 2
-
-1
 
 7
 
@@ -142,40 +140,39 @@ Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
 12
 Cpv. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
 
-2
-
 TITOLO V
 L’organizzazione delle biblioteche pubbliche
 Regolamento di sede
 13
+1Ogni biblioteca è dotata di un proprio regolamento che contempla:
 Art. 11
-Ogni biblioteca è dotata di un proprio regolamento che contempla:
 a) la struttura organizzativa dell’istituto;
 b) le modalità d’uso della biblioteca;
 c) gli orari d’apertura.
+2I regolamenti di sede sono approvati dal Dipartimento.14
 Organizzazione
 1L’organigramma della biblioteca, tenuto conto delle diverse tipologie e situazioni locali, di
 Art. 12
 regola comprende: un direttore, bibliotecari e documentaristi diplomati, assistenti di biblioteca,
 personale tecnico e personale amministrativo.
 2Per speciali fondi e servizi, all’istituto può essere assegnato personale qualificato ad hoc.
-3…14
+3…15
 4La responsabilità operativa di un istituto può essere affidata a un responsabile di sede, che opera
-15
+16
 sotto la direzione di un altro istituto cantonale.
 Direttore
 1Al direttore spetta la conduzione generale dell’istituto nei suoi aspetti culturale, tecnico e
 Art. 13
-16
+17
 amministrativo.
 2In particolare sono di sua competenza:
 a) la conservazione e l’accrescimento del patrimonio librario e documentario;
 b) l’informazione al pubblico;
-17
+18
 c) …
 d) la cura delle attività della biblioteca in rapporto al SBT;
 e) la promozione dell’attività culturale.
-18
+19
 
 Art. 13a Il responsabile di sede ha i seguenti compiti:
 a) garantire il funzionamento del servizio all’utenza, conformemente alle direttive del SBT;
@@ -188,34 +185,47 @@ f) sottoporre per approvazione al direttore responsabile la programmazione annua
 preventivo e un rapporto di gestione con l’indicazione delle attività svolte e della contabilizzazione
 dei crediti assegnati.
 Commissione esterna di consulenza
-19
+20
 1La Commissione esterna di consulenza, laddove è richiesta la sua istituzione, è nominata
 Art. 14
 dal Consiglio di Stato per un quadriennio; essa è composta di un numero di membri variante da 5 a 7.
 2Essa è convocata dal direttore, il quale ne presiede le sedute.
 3La Commissione presta consulenza al direttore in particolare nella politica delle acquisizioni e negli
 orientamenti dell’attività culturale.
-Commissioni speciali
-Art. 15
-Per la valorizzazione dei fondi speciali il Consiglio di Stato può istituire commissioni ad hoc.
+
 13
 
 Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
-Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
+Cpv. introdotto dal R 5.11.2013; in vigore dall’8.11.2013 - BU 2013, 443.
 15
-Cpv. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+Cpv. abrogato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
 16
-Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
+Cpv. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
 17
-Lett. abrogata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
+Cpv. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
 18
-Art. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+Lett. abrogata dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
 19
+Art. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+20
 Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
 14
 
-3
-
+Commissioni speciali
+Art. 15
+Per la valorizzazione dei fondi speciali il Consiglio di Stato può istituire commissioni ad hoc.
+Organizzazione delle attività culturali
+21
+Art. 15a 1Le biblioteche pubbliche organizzano in proprio, promuovono e ospitano attività ed eventi
+culturali.
+2Esse possono prelevare una tassa non superiore a fr. 300.-- a parziale copertura delle spese di
+promozione riguardanti le attività culturali che si svolgono nelle rispettive sedi.
+3La tassa è dovuta dagli enti o dalle persone ospitate ed è commisurata all’importanza dell’ente
+coinvolto.
+4Gli istituti possono mettere a disposizione i propri spazi per attività o riunioni di associazioni, società o
+altre organizzazioni, eccezionalmente per scopi commerciali, prelevando una tassa non superiore a fr.
+500.-- commisurata alle finalità dell’attività o riunione e alle modalità di occupazione degli spazi.
+5I regolamenti di sede definiscono i dettagli dei prelievi.
 TITOLO VI
 Donazione e scarto
 Donazioni
@@ -228,7 +238,7 @@ Scarto
 Art. 17
 Il direttore della biblioteca è delegato a provvedere al normale sfoltimento dei fondi di libri e
 di documenti non librari, mediante, vendita, donazione o di distruzione.
-20
+22
 
 Art. 17a Al Sistema bibliotecario ticinese è affidato il compito di gestione dell’area dell’informazione
 e della documentazione.
@@ -246,51 +256,45 @@ h) preavvisare all’autorità superiore le donazioni importanti.
 TITOLO VII
 Il sistema bibliotecario ticinese
 Automazione
-21
+23
 1Nell’ambito dell’automazione l’adesione al SBT comporta l’uso di un medesimo applicativo,
 Art. 18
 nonché la partecipazione al catalogo automatizzato gestito attraverso la Direzione SBT.
 2Eventuali eccezioni, se giustificate, sono regolate nell’ambito delle convenzioni di adesione.
 Documentazione regionale ticinese
+
+21
+
+Art. introdotto dal R 5.11.2013; in vigore dall’8.11.2013 - BU 2013, 443.
+Art. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+23
+Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
 22
+
+24
+
 Art. 19
 Il catalogo automatizzato della Documentazione Regionale Ticinese (DRT) è realizzato
 nell’ambito del progetto di automazione del SBT; esso contiene i riferimenti bibliografici e le
 informazioni sui contenuti e sulla reperibilità del materiale documentario che si riferisce al Ticino.
-23
+25
 
 Art. 19a 1L’archivio dei quotidiani e dei periodici è realizzato in digitale, nell’ambito del progetto di
 automazione del SBT.
 2I rapporti con gli editori e con altri enti sono regolamentati da un’apposita convenzione.
 Formazione
-24
+26
 Art. 20
 Il Consiglio di Stato può istituire corsi di formazione e di aggiornamento per il personale
 delle biblioteche.
 Direzione del SBT
-
-20
-
-Art. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
-Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
-22
-Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
-23
-Art. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
-24
-Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
-21
-
-4
-
-25
-
+27
 1Il Collegio dei direttori delle biblioteche pubbliche cantonali preavvisa all’Autorità superiore
 Art. 21
 la nomina di un Direttore SBT, avente la funzione di dirigere e coordinare l’area dell’informazione e
 della comunicazione del SBT.
 2Il Collegio dei direttori sovrintende all’operato del Direttore SBT.
-26
+28
 
 Art 21a
 Il Direttore SBT provvede a:
@@ -303,7 +307,7 @@ e) gestire i crediti assegnati al Sbt;
 f) informare il Collegio dei direttori sulla gestione dell’area dell’informazione e della documentazione;
 g) proporre eventuali modifiche di regolamento.
 Gruppi di lavoro
-27
+29
 Art. 22
 Il Consiglio di Stato istituisce i seguenti gruppi di lavoro, presieduti dal Direttore Sbt:
 a) L’Equipe centrale (Equipe SBT), composta da un bibliotecario del sistema e da un informatico,
@@ -323,22 +327,28 @@ rappresentate; il Cantone si assume i costi di segreteria.
 TITOLO VIII
 Disposizioni finali
 Entrata in vigore
+24
+
+Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+Art. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+26
+Art. modificato dal R 11.11.2003; in vigore dal 25.11.2003 - BU 2003, 368.
+27
+Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+28
+Art. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
+29
+Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569 - precedente modifica: BU 2003,
+368.
+25
+
 Art. 24
 Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi e degli atti esecutivi
-28
+30
 ed entra immediatamente in vigore.
 
 Pubblicato nel BU 1993, 207.
 
-25
+30
 
-Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
-Art. introdotto dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569.
-27
-Art. modificato dal R 24.9.2008; in vigore dal 30.9.2008 - BU 2008, 569 - precedente modifica: BU 2003,
-368.
-28
 Entrata in vigore: 25 maggio 1993 - BU 1993, 207.
-26
-
-5
