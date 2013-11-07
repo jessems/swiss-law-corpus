@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "922.250"
 title: "Regolamento per l’ottenimento del certificato d’abilitazione alla caccia"
 lang: "it"
-version: "2013-03-01"
-source: "https://www.lexfind.ch/tolv/117504/it"
+version: "2013-11-08"
+source: "https://www.lexfind.ch/tolv/117507/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21373"
 format: "pdf"
 ---
@@ -64,8 +64,6 @@ b) è cittadino svizzero oppure straniero domiciliato o dimorante (permesso B) i
 RS 922.0
 RS 922.01
 
-1
-
 c)
 
 se privato del diritto di cacciare, al momento della scadenza del termine di iscrizione deve ancora
@@ -79,15 +77,16 @@ responsabilità civile per una somma minima di fr. 2,0 mio.
 3
 teorico e l'elenco delle giornate di formazione teorica e pratica obbligatorie previste all'art. 8 cpv. 1.
 4
-4La tassa d’iscrizione è fissata a fr. 250.–, oltre al costo del materiale didattico pari a fr. 150.–.
+4La tassa d’iscrizione è fissata a fr. 400.--, oltre al costo del materiale didattico pari a fr. 150.--.
 Rimborso della tassa d’iscrizione
 1In caso di rinuncia per motivi di forza maggiore e quando ne sia fatta richiesta
 Art. 5
 documentata all’UCP entro la prima giornata di formazione, la tassa d’iscrizione è rimborsata in
-ragione di fr. 200.- (deduzione di fr. 50.- per copertura delle spese amministrative).
-2L’importo di fr. 150.– (costo del materiale) non viene rimborsato.5
+5
+ragione di fr. 350.-- (deduzione di fr. 50.-- per copertura delle spese amministrative).
+2L’importo di fr. 150.-- (costo del materiale) non viene rimborsato.6
 Ottenimento del certificato di abilitazione
-6
+7
 Art. 6
 Il certificato di abilitazione viene rilasciato a colui che:
 a) ha partecipato a tutte le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie
@@ -98,57 +97,55 @@ Giornate di formazione, di cura della selvaggina e di lavoro
 Giornate di formazione, di cura
 della selvaggina e di lavoro
 a) definizione
-7
+8
 Art. 7
 Le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie possono
 comprendere in particolare censimenti diurni e notturni, valorizzazione biotopi, aiuto ai posti di
-controllo, tiro e maneggio dell'arma, giornate teoriche.
+controllo, tiro e maneggio dell’arma, trattamento e igiene delle carni, giornate teoriche.
 b) organizzazione, numero delle giornate,
 tessera di iscrizione
-8
+9
 1Le giornate di formazione, di cura della selvaggina e di lavoro obbligatorie sono
 Art. 8
-organizzate dall'UCP.
+organizzate dall’UCP, il quale può delegarne il compito alla Federazione venatoria.
 2La Federazione e le singole società venatorie possono organizzare delle ulteriori giornate di
 formazione la cui frequenza è facoltativa.
-3L’UCP fissa sulla tessera d’iscrizione il genere e il numero di giornate obbligatorie per ogni candidato
-9
-cacciatore.
+3L’UCP fissa annualmente il genere e il numero di giornate obbligatorie per ogni candidato cacciatore,
+indicandole sulla tessera d’iscrizione.
 CAPITOLO V
 Esame di abilitazione
 Ammissione all’esame di abilitazione
+3
+
+Cpv. modificato dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+Cpv. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442; precedente modifica: BU 2013,
+120.
+5
+Cpv. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442.
+6
+Cpv. modificato dal R 27.2.2013; in vigore dal 1.3.2013 - BU 2013, 120.
+7
+Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
+8
+Art. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442; precedente modifica: BU 1997,
+157.
+9
+Art. modificato dal R 4.11.2013; in vigore dall’8.11.2013 - BU 2013, 442; precedenti modifiche: BU 1997,
+157; BU 1999, 50.
+4
+
 1È ammesso all’esame di abilitazione colui che:
 Art. 9
 a) ha compiuto 18 anni entro il 31 dicembre;
 10
 b) è in possesso di una tessera personale d’iscrizione valida;
-3
-
-Cpv. modificato dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
-Cpv. modificato dal R 27.2.2013; in vigore dal 1.3.2013 - BU 2013, 120.
-5
-Cpv. modificato dal R 27.2.2013; in vigore dal 1.3.2013 - BU 2013, 120.
-6
-Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
-7
-Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
-8
-Art. modificati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
-9
-Cpv. introdotto dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
-4
-
-2
-
-c)
-d)
-
-è cittadino svizzero oppure straniero domiciliato o dimorante (permesso B) in Svizzera;
-se privato del diritto di cacciare, la privazione scade entro il 31 dicembre dell’anno in cui viene
+c) è cittadino svizzero oppure straniero domiciliato o dimorante (permesso B) in Svizzera;
+d) se privato del diritto di cacciare, la privazione scade entro il 31 dicembre dell’anno in cui viene
 inoltrata la richiesta.
 2L’iscrizione all’esame o alle singole sessioni avviene tramite l’invio per lettera raccomandata all’UCP
 11
 della tessera d’iscrizione entro il 30 aprile di ogni anno.
+
 Validità della tessera d’iscrizione
 12
 Art. 10
@@ -193,9 +190,7 @@ d) rapporto bosco-selvaggina, riconoscimento e prevenzione dei danni alla forest
 cura dei biotopi;
 e) cani da caccia;
 f) igiene delle carni;
-g) conoscenza, maneggio, porto e manutenzione dell’arma, munizioni e balistica, stima delle
-distanze, trappole.
-Sessione di tiro
+
 10
 
 Lett. modificata dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
@@ -210,8 +205,12 @@ Art. modificato dal R 23.2.2005; in vigore dal 25.2.2005 - BU 2005, 73.
 Art. modificato dal R 27.2.2013; in vigore dal 1.3.2013 - BU 2013, 120.
 11
 
-3
+g)
 
+conoscenza, maneggio, porto e manutenzione dell’arma, munizioni e balistica, stima delle
+distanze, trappole.
+
+Sessione di tiro
 1Sono ammessi alla sessione di tiro i candidati che hanno superato la sessione orale.
 Art. 16
 2La sessione di tiro comprende una o più prove concernenti in particolare:
@@ -219,7 +218,6 @@ a) tiro con fucile a palla;
 b) tiro con fucile a pallini;
 c) maneggio e porto dell’arma.
 3Le armi e i sistemi di mira devono essere conformi alle prescrizioni vigenti in materia di caccia.
-
 Convocazione
 1La convocazione alle singole sessioni è inviata ad ogni candidato per lettera
 Art. 17
@@ -266,11 +264,6 @@ giornata.
 3In caso di ripetizione della sessione di tiro il candidato deve presentarsi a tutte le prove fissate
 quell’anno dalla Commissione.
 Presenza e comportamento durante
-la sessione d’esame
-1L’esame è considerato non superato se il candidato non si è presentato ad una sessione
-Art. 22
-d’esame senza una valida giustificazione.
-
 16
 
 Cpv. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
@@ -281,10 +274,11 @@ Art. modificato dal R 9.2.1999; in vigore dal 12.2.1999 - BU 1999, 50.
 Cpv. modificato dal R 6.2.2007; in vigore dal 9.2.2007 - BU 2007, 53.
 17
 
-4
-
+la sessione d’esame
+1L’esame è considerato non superato se il candidato non si è presentato ad una sessione
+Art. 22
+d’esame senza una valida giustificazione.
 2Essa deve essere inviata per lettera raccomandata all’UCP, di regola almeno 10 giorni prima della
-
 data prevista.
 3I candidati che denotano un comportamento scorretto durante gli esami (ad esempio sorpresi a
 copiare o a suggerire), vengono immediatamente allontanati e l’esame è considerato non superato.
@@ -316,5 +310,3 @@ Art. abrogati dal R 12.3.1997; in vigore dal 14.3.1997 - BU 1997, 157.
 22
 Entrata in vigore: 19 gennaio 1993 - BU 1993, 44.
 21
-
-5
