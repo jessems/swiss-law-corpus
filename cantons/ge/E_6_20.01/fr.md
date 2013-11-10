@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 6 20.01"
 title: "Règlement sur l’exercice de la profession d’agent d’affaires"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/176604/fr"
+version: "2013-11-11"
+source: "https://www.lexfind.ch/tolv/176605/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31526"
 format: "pdf"
 ---
@@ -49,7 +49,7 @@ a) un bref curriculum vitae, dans lequel il indique notamment, par ordre chronol
 b) un acte de naissance;
 c) un extrait de son casier judiciaire suisse; les étrangers peuvent être invités à produire en outre un extrait de leur casier judiciaire étranger;
 d) un certificat de bonne vie et mœurs délivré par l'autorité compétente de son dernier domicile;
-e) une attestation délivrée par le Tribunal tutélaire certifiant qu'il a le plein exercice des droits civils;
+e) une attestation délivrée par le Tribunal de protection de l’adulte et de l’enfant (21) certifiant qu'il a le plein exercice des droits civils;
 f) une attestation des offices compétents constatant qu'il ne tombe pas sous le coup de l'article 4, lettre g, de la loi.
 2 Si le département juge la requête recevable, le requérant doit subir avec succès un examen portant sur ses connaissances théoriques et pratiques.
 Art. 6 (13) Dispense
@@ -191,9 +191,11 @@ R sur l’exercice de la profession d’agent d’affaires
 
 01.01.2011
 03.09.2012
+11.11.2013
 
 01.01.2011
 03.09.2012
+11.11.2013
 
 Modifications :
 1. n.t. : 11/1 phr. 2
@@ -218,3 +220,4 @@ n.t. : 2°cons., 4, 5, 6, 7, 8, 9, 11/2, 12, 22
 n.t. : 4
 19. n.t. : rectification selon 7C/1, B 2 05 (3/1, 10B, 18/c, 21)
 20. n.t. : rectification selon 7C/1, B 2 05 (3/4, 4)
+21. n.t. : rectification selon 7C/1, B 2 05 (5/1e)
