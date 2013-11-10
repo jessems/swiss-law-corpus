@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 1 25.01"
 title: "Règlement sur le protocole"
 lang: "fr"
-version: "2011-11-08"
-source: "https://www.lexfind.ch/tolv/180040/fr"
+version: "2013-11-11"
+source: "https://www.lexfind.ch/tolv/180041/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31898"
 format: "pdf"
 ---
@@ -425,48 +425,36 @@ Corps consulaire
 
 1.
 
-Président du
-Conseil d’Etat
+Président du Conseil d’Etat
 
 2.
 
-Président du
-Grand Conseil
+Président du Grand Conseil
 
-Ambassadeurs accrédités auprès du
-Conseil fédéral
+Ambassadeurs accrédités auprès du Conseil fédéral
 
 3.
 
-Procureur
-général
+Procureur général
 
-Directeur général de l’Office des
-Nations Unies à Genève et secrétaires
-et directeurs généraux des
-organisations intergouvernementales
-ayant leur siège à Genève
-Chef de la Mission permanente de la
-Suisse auprès des organisations
-internationales à Genève
-Représentants permanents auprès de
-ces organisations internationales
+Directeur général de l’Office des Nations Unies à Genève et secrétaires et directeurs
+généraux des organisations intergouvernementales ayant leur siège à Genève
+Chef de la Mission permanente de la Suisse auprès des organisations internationales à
+Genève
+Représentants permanents auprès de ces organisations internationales
 
 4.
 
-Vice-président du
-Conseil d’Etat et
+Vice-président du Conseil d’Etat et
 conseillers d’Etat
 
 5.
 
-Conseillers
-nationaux
+Conseillers nationaux
 
 6.
 
-Députés au
-Conseil des Etats
+Députés au Conseil des Etats
 
 7.
 
@@ -474,208 +462,114 @@ Juges fédéraux
 
 8.
 
-Membres du
-bureau du Grand
-Conseil
+Membres du bureau du Grand Conseil
 
 9.
 
-Présidents des
-Chefs de poste consulaire :
-juridictions :
-a) consuls généraux;
-a) Cour de
-b) consuls
-justice;
+Présidents des juridictions :
+a) Cour de justice;
 b) Tribunal civil;
 c) Tribunal pénal;
-d) Tribunal
-tutélaire et
-Justice de paix;
-e) Tribunal des
-prud’hommes;
-f) Tribunal des
-mineurs;
-g) Tribunal
-administratif de
-première
-instance;
-h) Cour d’appel
-du pouvoir
-judiciaire
-
-10.
-
-Députés au
-Grand Conseil
-
-11.
-
-Chancelier d’Etat
+d) Tribunal de protection de l’adulte et
+de l’enfant(1);
 
 Eglises et
 corps enseignant
 
 Armée
 
-Secrétaire général du Conseil œcuménique des Eglises
-Conseil de la fédération des Eglises nationales protestantes
+Secrétaire général du Conseil
+œcuménique des Eglises
+Conseil de la fédération des
+Eglises nationales protestantes
 Evêques
 
-Commandants de corps
+Chefs de poste consulaire :
+a) consuls généraux;
+b) consuls
 
-12.
+Commandants de
+corps
 
-Sautier du Grand
-Conseil
-
-13.
-
-Maire de la Ville
-de Genève
-
-14.
-
-Anciens
-conseillers d’Etat
-Anciens
-présidents du
-Grand Conseil
-Anciens
-procureurs
-généraux
-Anciens
-chanceliers d’Etat
-
-15.
-
-Juges :
-a) Cour de
-justice;
-b) Procureurs;
-c) Tribunal civil;
-d) Tribunal pénal;
-e) Tribunal
-tutélaire et
-Justice de paix;
-f) Tribunal des
-mineurs;
-g) Tribunal
-administratif de
-première
+e) Tribunal des prud’hommes;
+f) Tribunal des mineurs;
+g) Tribunal administratif de première
 instance;
-h) Cour d’appel
-du pouvoir
-judiciaire;
-i) Suppléants et
-assesseurs
-
-16.
-
-Magistrats de la
-Cour des
-comptes
-
-17.
-
-Vice-président du
-Conseil
-administratif de la
-Ville de Genève
-Conseillers
-administratifs de
-la Ville de
-Genève
-Président de
-l’Association des
-communes
-genevoises
-Maires des
-communes
-genevoises
-
-18.
-
-Président du
-Fonctionnaires consulaires
-Conseil municipal
-de la Ville de
-Genève
-
-19.
-
-Conseillers
-administratifs et
-adjoints aux
-maires des
-communes
-genevoises
-
-20.
-
-Présidents des
-Conseils
-municipaux des
-communes
-genevoises
-
-21.
-
-Membres du
-bureau et
-conseillers
-municipaux de la
-Ville de Genève
-
-22.
-
-Conseillers
-municipaux des
-communes
-genevoises
-
-23.
-
-Secrétaires
-généraux
-et fonctionnaires
-de rang assimilé
-
-24.
-
-Etat-major de la
-police
-
-25.
-
-Directeurs des
-administrations
-fédérales à
-Genève
-Président des
-Services
-industriels de
-Genève
-Président des
-Transports
-publics genevois
+h) Cour d’appel du pouvoir judiciaire
+10. Députés au Grand Conseil
+11. Chancelier d’Etat
+12. Sautier du Grand Conseil
+13. Maire de la Ville de Genève
+14. Anciens conseillers d’Etat
+Anciens présidents du Grand Conseil
+Anciens procureurs généraux
+Anciens chanceliers d’Etat
 
 Divisionnaires
 
+15. Juges :
+a) Cour de justice;
+b) Procureurs;
+c) Tribunal civil;
+d) Tribunal pénal;
+e) Tribunal de protection de l’adulte et
+de l’enfant(1);
+
 Brigadiers
+
+f) Tribunal des mineurs;
+g) Tribunal administratif de première
+instance;
+h) Cour d’appel du pouvoir judiciaire;
+i) Suppléants et assesseurs
+16. Magistrats de la Cour des comptes
+17. Vice-président du Conseil administratif
+de la Ville de Genève
+Conseillers administratifs de la Ville de
+Genève
+Président de l’Association des
+communes genevoises
+Maires des communes genevoises
+
+18. Président du Conseil municipal de la
+Ville de Genève
 
 Recteur de l’Université
 Président du Consistoire
-Président du Conseil exécutif de l’Eglise nationale protestante
+Président du Conseil exécutif de
+l’Eglise nationale protestante
 Modérateur
 Vicaire épiscopal
 Prélats
-Président du synode catholique chrétien
+Président du synode catholique
+chrétien
 Grand Rabbin
+Fonctionnaires consulaires
 
-Membres du rectorat et doyens des facultés
+19. Conseillers administratifs et adjoints
+aux maires des communes genevoises
+20. Présidents des Conseils municipaux
+des communes genevoises
+21. Membres du bureau et conseillers
+municipaux de la Ville de Genève
+22. Conseillers municipaux des communes
+genevoises
+23. Secrétaires généraux
+et fonctionnaires de rang assimilé
 
-Officiers supérieurs
+Membres du rectorat et doyens
+des facultés
+
+24. Etat-major de la police
+25. Directeurs des administrations
+fédérales à Genève
+Président des Services industriels de
+Genève
+Président des Transports publics
+genevois
+
+Officiers
+supérieurs
 
 RSG
 
@@ -685,10 +579,17 @@ B 1 25.01
 
 R sur le protocole
 
-Modification : néant
-
 Date d'adoption
-02.11.2011
 
 Entrée en vigueur
+
+02.11.2011
+
 08.11.2011
+
+11.11.2013
+
+11.11.2013
+
+Modifications :
+1. n.t. : rectification selon 7C/1, B 2 05 (annexe (ch. 9d, ch. 15e))
