@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 12.01"
 title: "Règlement d’exécution de la loi sur les agents intermédiaires"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/175278/fr"
+version: "2013-11-11"
+source: "https://www.lexfind.ch/tolv/175279/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31406"
 format: "pdf"
 ---
@@ -29,7 +29,7 @@ Art. 2 (12) Demande d'autorisation
 a) un bref curriculum vitae, dans lequel il indique notamment, par ordre chronologique, ses diverses activités professionnelles antérieures;
 b) un extrait de son casier judiciaire suisse; les étrangers peuvent être invités à produire en outre un extrait de leur casier judiciaire étranger;
 c) un certificat de bonne vie et mœurs délivré par l'autorité compétente de son dernier domicile;
-d) une attestation délivrée par le Tribunal tutélaire certifiant qu'il a le plein exercice des droits civils;
+d) une attestation délivrée par le Tribunal de protection de l’adulte et de l’enfant (19) certifiant qu'il a le plein exercice des droits civils;
 e) une attestation des offices compétents constatant qu'il ne tombe pas sous le coup de l'article 3, lettre b, de la loi.
 2 Celui qui désire exercer la profession d'agent intermédiaire en fonds de commerce doit fournir, en plus des documents visés à l'alinéa 1, la preuve qu'il satisfait aux exigences de
 l'article 8 de la loi.
@@ -168,9 +168,11 @@ Entrée en vigueur
 
 01.01.2011
 03.09.2012
+11.11.2013
 
 01.01.2011
 03.09.2012
+11.11.2013
 
 Modifications :
 1. d.t. : 26 devenu sans objet
@@ -194,3 +196,4 @@ a. : 8
 n.t. : 1
 17. n.t. : rectification selon 7C/1, B 2 05 (15/2)
 18. n.t. : rectification selon 7C/1, B 2 05 (1)
+19. n.t. : rectification selon 7C/1, B 2 05 (2/1d)
