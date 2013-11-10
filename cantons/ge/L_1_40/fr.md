@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 40"
 title: "Loi sur l’extension des voies de communication et l’aménagement des quartiers ou localités"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/173515/fr"
+version: "2013-11-11"
+source: "https://www.lexfind.ch/tolv/173516/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31245"
 format: "pdf"
 ---
@@ -323,7 +323,7 @@ Art. 34(15)
 Le département est chargé d’établir les plans localisés de quartier et d’extension ainsi que tous les plans d’alignement, servant à fixer l’emplacement des constructions.
 Art. 35(28) Dispositions transitoires
 1 L’article 3, alinéa 5, de la présente loi est également applicable aux plans localisés de quartier adoptés avant l’entrée en vigueur de la loi 8953. (32)
-2 L’article 3, alinéa 5, de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(32)
+2 L’article 3, alinéa 6 (42), de la présente loi est applicable aux plans localisés de quartier adoptés après le 1 er janvier 1980.(32)
 Modifications du 29 novembre 2002
 
 3 La modification de l’article 15C survenue le 29 novembre 2002 n’est pas applicable aux plans d'utilisation du sol et leurs règlements adoptés avant cette date. (32)
@@ -448,9 +448,11 @@ Entrée en vigueur
 
 03.09.2012
 11.10.2012
+11.11.2013
 
 03.09.2012
 01.01.2013
+11.11.2013
 
 Modifications :
 1. n. : 1bis, 4/2 phr. 2; n.t. : chap. V, 33
@@ -469,8 +471,7 @@ Création du RSG
 13. n.t. : 3, 5/4
 14. n. : chap. IIA (15A-15F)
 15. n. : 15G;
-n.t. : chap. I, 1-6, 9, chap. IIA, 15A,
-15C-15D, 15F, 16, 17/1-2, 18, 19/1, 31, 33/1, 34, 39;
+n.t. : chap. I, 1-6, 9, chap. IIA, 15A, 15C-15D, 15F, 16, 17/1-2, 18, 19/1, 31, 33/1, 34, 39;
 a. : 7-8, 10
 16. n.t. : 2/1, 20/3, 23
 17. n.t. : 5/7
@@ -501,3 +502,4 @@ n.t. : 3/3, 3/11-12
 (3/6, 9)
 40. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 41. n.t. : 21/2
+42. n.t. : rectification selon 7C/1, B 2 05 (35/2)
