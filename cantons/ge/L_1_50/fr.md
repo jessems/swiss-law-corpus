@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 1 50"
 title: "Loi sur le remembrement foncier urbain"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/177038/fr"
+version: "2013-11-11"
+source: "https://www.lexfind.ch/tolv/177039/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31562"
 format: "pdf"
 ---
@@ -176,7 +176,7 @@ Par les propriétaires
 
 3 Les adhésions peuvent encore être reçues dans les 10 jours suivants.
 4 A l’échéance de ce délai, le département procède au décompte des majorités conformément aux dispositions de l’article 6 et porte les résultats à la connaissance des propriétaires.
-5 Les propriétaires peuvent en outre adhérer à l’ensemble du projet de remembrement; cette adhésion n’a pas d’autre conséquence que celle prévue à l’article 35, alinéa 3.
+5 Les propriétaires peuvent en outre adhérer à l’ensemble du projet de remembrement; cette adhésion n’a pas d’autre conséquence que celle prévue à l’article 35, alinéa 2 (15).
 Art. 32 Par le Grand Conseil
 Si le projet est adopté par les propriétaires, le Conseil d’Etat, s’il y a lieu et dans les plus brefs délais, soumet au Grand Conseil un projet de loi portant approbation du périmètre
 d’assainissement et du projet d’aménagement.
@@ -718,10 +718,8 @@ Modifications :
 a. : 35/2 (d. : 35/3 >> 35/2), 39/2, 82, 84/2, 86/2
 2. n.t. : 124/d, 126/g
 09.10.1969 01.01.1970
-3. n.t. : §2 de la section 2 du chap. II du
+3. n.t. : §2 de la section 2 du chap. II du titre II; 39, 40-41, 42/1-2, 79/1-2, §2 de la section 3 du chap. III du titre III, 86, 87/1-3, 89
 29.05.1970 21.06.1971
-titre II; 39, 40-41, 42/1-2, 79/1-2, §2 de la section 3 du chap. III du titre III, 86,
-87/1-3, 89
 4. n.t. : 66/d, 79/1
 30.04.1971 22.06.1971
 5. n. : 79/3; n.t. : 79/1, 81/1, 83
@@ -749,3 +747,5 @@ n.t. : rectification selon 7C/1, B 2 05 (paragraphe 1 de la section 2 du chap. I
 15.05.2012 15.05.2012
 14. n.t. : rectification selon 7C/1, B 2 05 (10/1)
 03.09.2012 03.09.2012
+15. n.t. : rectification selon 7C/1, B 2 05 (31/5)
+11.11.2013 11.11.2013
