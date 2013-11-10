@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 6 05"
 title: "Loi sur l’office de l’enfance et de la jeunesse"
 lang: "fr"
-version: "2013-06-03"
-source: "https://www.lexfind.ch/tolv/173244/fr"
+version: "2013-11-11"
+source: "https://www.lexfind.ch/tolv/173245/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31222"
 format: "pdf"
 ---
@@ -91,7 +91,7 @@ Art. 12(15) Service de protection des mineurs
 
 surveillance des mineurs placés hors du domicile de leurs parents.
 2 Lorsqu’il y a lieu de prendre des mesures de protection de l’enfant ou de statuer sur le sort d’enfants mineurs dans le cadre de procédures relevant du droit matrimonial, le service de
-protection des mineurs, à la demande du Tribunal tutélaire ou du Tribunal civil :
+protection des mineurs, à la demande du Tribunal de protection de l’adulte et de l’enfant(20) ou du Tribunal civil :
 a) procède à l’audition de l’enfant;
 b) établit un rapport d’évaluation qui comprend notamment les solutions proposées par les parents au sujet de l’enfant, de même que l’opinion de ce dernier à leur sujet. (18)
 3 Les personnes désignées par l'autorité tutélaire au sein du service de protection des mineurs pour exécuter les mandats n'ont pas le droit d'invoquer les motifs de dispense prévus par
@@ -100,8 +100,9 @@ l'article 383, chiffres 1, 3 et 4, du code civil.
 5 (17)
 6 Le Tribunal des mineurs peut nommer une personne du service de protection des mineurs pour l’assister dans l’application de ses décisions. (17)
 7 Le directeur du service de protection des mineurs ou son suppléant ordonne, en cas de péril, le déplacement immédiat du mineur ou s'oppose à son enlèvement. Il peut ordonner le
-retrait de la garde et la suspension d'un droit à des relations personnelles. Il demande alors au plus tôt au Tribunal tutélaire la ratification des dispositions prises. Le service de protection
-des mineurs reste compétent pour toute autre mesure à prendre en ce domaine jusqu'à la décision du Tribunal tutélaire.
+retrait de la garde et la suspension d'un droit à des relations personnelles. Il demande alors au plus tôt au Tribunal de protection de l’adulte et de l’enfant(20) la ratification des
+dispositions prises. Le service de protection des mineurs reste compétent pour toute autre mesure à prendre en ce domaine jusqu'à la décision du Tribunal de protection de l’adulte et
+de l’enfant(20).
 Art. 13(15)
 Art. 13A(8) Service des loisirs éducatifs(19)
 1 Le service des loisirs éducatifs (19) participe à l’élaboration, la promotion et l’organisation de loisirs éducatifs pour les mineurs.
@@ -171,6 +172,7 @@ L sur l’office de l’enfance et de la jeunesse
 26.09.2010
 28.11.2010
 03.06.2013
+11.11.2013
 
 14.08.1959
 22.01.1965
@@ -191,6 +193,7 @@ L sur l’office de l’enfance et de la jeunesse
 01.01.2011
 01.01.2011
 03.06.2013
+11.11.2013
 
 Modifications :
 1. n.t. : 2, 4/2; a. : 10
@@ -212,3 +215,4 @@ Modifications :
 17. n.t. : 12/6; a. : 12/5
 18. n.t. : 12/2
 19. n.t. : rectification selon 7C/1, B 2 05 (intitulé de la loi, 1, 1A phr. 1, 2/1 phr. 1, 2/1a, 2/1c, 2/2, 5/2, 8 (note), 8/1, 8/2, 13A (note), 13A/1)
+20. n.t. : rectification selon 7C/1, B 2 05 (12/2 phr. 1, 12/7)
