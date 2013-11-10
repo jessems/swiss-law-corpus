@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "E 2 40.03"
 title: "Règlement concernant les indemnités allouées à divers magistrats du pouvoir judiciaire, aux membres du Tribunal arbitral, aux membres du conseil supérieur de la magistrature et aux conciliateurs du Tribunal des prud'hommes"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/171652/fr"
+version: "2013-11-11"
+source: "https://www.lexfind.ch/tolv/171653/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31055"
 format: "pdf"
 ---
@@ -49,8 +49,8 @@ d) pour les audiences du Tribunal correctionnel ou du Tribunal criminel, délib�
 2 Il est alloué aux juges assesseurs du Tribunal criminel :
 a) pour l'étude des dossiers et la préparation des débats : 75 F par heure;
 b) pour l'audience : 100 F par heure.
-Art. 3 Tribunal tutélaire et Justice de paix
-Il est alloué aux juges suppléants du Tribunal tutélaire et Justice de paix :
+Art. 3 Tribunal de protection de l’adulte et de l’enfant (2)
+Il est alloué aux juges suppléants du Tribunal de protection de l’adulte et de l’enfant (2) :
 a) pour les audiences, délibération comprise :
 1° pour la première heure : 300 F,
 2° par heure supplémentaire : 50 F;
@@ -101,8 +101,8 @@ a) pour les audiences et les séances de délibération :
 b) pour l'étude du dossier de la cause, la préparation des débats et la rédaction des décisions : 160 F par heure.
 2 Il est alloué aux juges assesseurs de la Cour de justice :
 a) pour les audiences et les séances de délibération :
-1° pour la première heure : 200 F,
 
+1° pour la première heure : 200 F,
 2° par heure supplémentaire : 30 F;
 b) en cas d'étude du dossier de la cause lorsqu'ils ne sont pas en charge de la rédaction des décisions : 60 F par heure;
 c) pour l'étude du dossier de la cause et la rédaction des décisions lorsque celle-ci leur est confiée : 160 F par heure.
@@ -169,7 +169,9 @@ Entrée en
 d'adoption vigueur
 25.04.2012 01.07.2012
 
-Modification :
+Modifications :
 1. n. : 10A
+2. n.t. : rectification selon 7C/1, B 2 05 (3 (note), 3 phr. 1)
 
 31.10.2012 01.01.2013
+11.11.2013 11.11.2013
