@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "F 3 10.03"
 title: "Règlement concernant la tranquillité publique"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/174955/fr"
+version: "2013-11-11"
+source: "https://www.lexfind.ch/tolv/174956/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31372"
 format: "pdf"
 ---
@@ -100,7 +100,7 @@ b) le dimanche et les jours fériés;
 c) sur les chemins forestiers.
 
 3 Il peut être dérogé à titre exceptionnel et sur autorisation à la restriction d'usage prévu par l'alinéa 2. Les demandes d'autorisations doivent être déposées auprès du département de
-la sécurité(22). Celui-ci perçoit un émolument de 100 F à 250 F par autorisation délivrée. (19)
+l’intérieur, de la mobilité et de l’environnement(23). Celui-ci perçoit un émolument de 100 F à 250 F par autorisation délivrée. (19)
 Art. 10C(4) Dispositifs d’alarme
 1 L’installation de dispositifs d’alarme acoustique extérieure en cas d’agression ou de vol, pour la protection d’entreprises, est soumise à l’autorisation préalable du département de la
 sécurité(22).
@@ -193,10 +193,12 @@ Entrée en vigueur
 18.05.2010
 27.07.2011
 03.09.2012
+11.11.2013
 
 18.05.2010
 30.08.2011
 03.09.2012
+11.11.2013
 
 Modifications :
 1. n. : 10bis
@@ -224,3 +226,4 @@ a. : 4°cons., chap. II (d. : chap. III-IV >> chap. II-III), 11A, 11B, 11C, 13
 20. n.t. : rectification selon 7C/1, B 2 05 (2/d, 4/2, 7, 8/2, 8/3, 10B/3, 10C/1, 10C/2, 10C/3)
 21. a. : 4
 22. n.t. : rectification selon 7C/1, B 2 05 (2/d, 7, 8/2, 8/3, 10B/3, 10C/1, 10C/2, 10C/3, 14/2)
+23. n.t. : rectification selon 7C/1, B 2 05 (10B/3)
