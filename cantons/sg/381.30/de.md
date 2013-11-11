@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.30"
 title: "Regierungsbeschluss über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE"
 lang: "de"
-version: "2009-04-07"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.30/versions/1116/show_as_json"
+version: "2013-11-12"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.30/versions/1768/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14741"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regierungsbeschluss<br>über den Beitritt zur Interkantonalen Vereinbarung für soziale Einrichtungen IVSE
 
-vom 16.08.2005 (Stand 17.03.2009)
+vom 16.08.2005 (Stand 12.11.2013)
 
 Die Regierung des Kantons St.Gallen
 
@@ -28,6 +28,8 @@ als Beschluss:[^2]
 <sup>1</sup> Der Kanton St.Gallen tritt der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE vom 20. September 2002[^3] in den Bereichen A und B mit Wirkung ab 1. Januar 2006 bei.
 
 <sup>2</sup> Er tritt der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE für die Sonderschulen Bereich D mit Wirkung ab 1. Januar 2008 bei.
+
+<sup>3</sup> Er tritt der Interkantonalen Vereinbarung für soziale Einrichtungen IVSE für die stationären Therapie- und Rehabilitationsangebote im Suchtbereich Bereich C mit Wirkung ab 1. Januar 2015 bei.\*
 
 ###### Ziff. 1<sup>bis</sup>\*
 
@@ -49,6 +51,7 @@ nGS 45–32
 |---|---|---|---|---|
 | Erlass | Grunderlass | 45–32 | 16.08.2005 | 30.08.2005 |
 | Ziff. 1 | geändert | 45–31 | 17.03.2009 | *keine Angabe* |
+| Ziff. 1, Abs. 3 | eingefügt | 2014-071 | 08.10.2013 | 12.11.2013 |
 | Ziff. 1<sup>bis</sup> | eingefügt | 45–31 | 17.03.2009 | *keine Angabe* |
 
 # \* Änderungstabelle - Nach Erlassdatum
@@ -58,6 +61,7 @@ nGS 45–32
 | 16.08.2005 | 30.08.2005 | Erlass | Grunderlass | 45–32 |
 | 17.03.2009 | *keine Angabe* | Ziff. 1 | geändert | 45–31 |
 | 17.03.2009 | *keine Angabe* | Ziff. 1<sup>bis</sup> | eingefügt | 45–31 |
+| 08.10.2013 | 12.11.2013 | Ziff. 1, Abs. 3 | eingefügt | 2014-071 |
 
 [^1]: sGS 111.1.
 [^2]: nGS 41–29; nGS 43–20. In Vollzug ab 30. August 2005.
