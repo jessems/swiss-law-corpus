@@ -1,335 +1,171 @@
 ---
 jurisdiction: "NE"
 number: "152.100.01"
-title: "Règlement d'organisation du Département de la justice, de la sécurité et des finances"
+title: "Règlement d'organisation du Département de la justice, de la sécurité et de la culture"
 lang: "fr"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/56307/fr"
+version: "2013-11-13"
+source: "https://www.lexfind.ch/tolv/56309/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10597"
 format: "pdf"
 ---
 
 152.100.01
-20
-février
-2006
+13
+novembre
+2013
 
 Règlement
 d'organisation du Département de la justice, de la sécurité
-et des finances
+et de la culture (RO-DJSC)
 
-Etat au
-er
-1 janvier 2011
-
-Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale, du
-22 mars 19831);
+Le Conseil d’Etat de la République et Canton de Neuchâtel,
+vu la loi sur l'organisation du Conseil d'Etat et de l'administration cantonale
+(LCE), du 22 mars 19831);
 vu l'arrêté fixant les attributions et l'organisation des départements et de la
-chancellerie d'Etat, du 22 mai 20052);
+chancellerie d'Etat, du 26 juillet 20132);
 sur la proposition du conseiller d'Etat, chef du Département de la justice, de la
-sécurité et des finances,
+sécurité et de la culture,
 arrête:
 
+Section1: Dispositions générales
 Tâches
 
-Article premier3) Le Département de la justice, de la sécurité et des finances
-(ci après: le département):
-a) assume les tâches dévolues à l'Etat dans les domaines de la justice, de la
-police, des communes et de la sécurité civile et militaire;
-b) élabore les bases de la politique cantonale en matière financière et fiscale,
-ainsi qu'en matière juridique, de la gestion des ressources humaines,
-d'organisation, d'informatique et de gestion des locaux. Il dirige et
-coordonne les finances du canton;
-c) dirige la Caisse de pensions de l'Etat en collaboration avec le Conseil
-d'administration et son comité;
-d) assure les relations entre l'Etat et les Eglises.
+Article premier 1Le Département de la justice, de la sécurité et de la culture
+(ci-après: le département) assume les tâches dévolues à l'Etat dans les
+domaines de la justice, de la police, de la sécurité civile et militaire, de
+l'exécution des peines, des poursuites et faillites, de la culture et du sport, ainsi
+qu'en matière de services juridiques, de ressources humaines et de caisse de
+pensions.
+2
+
+Il assume également les relations avec les autorités judiciaires.
 
 Organisation
-générale
 
-Art. 24) Le département comprend les services suivants, auxquels certaines
-unités administratives sont rattachées:
-a) le secrétariat général
-– l'office d'organisation;
-– l'office de la politique familiale et de l'égalité;
-b) le service de la justice
-– l'office cantonal de la population;
-– le bureau des créances judiciaires;
-– le bureau des frais de justice;
+Art. 2
 
+1
+
+Le département dispose d’un secrétariat général.
+
+2
+
+Il comprend les services suivants:
+
+a) le service de la justice;
+b) le service pénitentiaire;
+c) le service de probation;
+d) le service des institutions pour adultes et mineurs;
+e) le service des poursuites et faillites;
+f) la police neuchâteloise;
+g) le service de la sécurité civile et militaire;
+h) le service de la culture;
+i) le service des sports;
+j) le service des ressources humaines;
+k) le service juridique.
+3
+
+Il est chargé des relations avec les entités suivantes:
+
+a) Etablissement cantonal de prévention et d'assurance des dommages dus à
+l'incendie et aux éléments naturels (ECAP);
+b) Caisse de pensions de la fonction publique du canton de Neuchâtel
+(Prévoyance.ne).
 o
 
-FO 2006 N 15
+FO 2013 N 46
 1)
 RSN 152.100
 2)
 RSN 152.100.0
-3)
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
-4)
-Teneur selon A du 13 août 2008 (FO 2008 N° 39), A du 9 mars 2009 (FO 2009 N° 10) et A
-er
-du 22 décembre 2010 (FO 2010 N° 51) avec effet au 1 janvier 2011
 
 1
 
 152.100.01
-c) le service pénitentiaire
-– l’office d’application des peines et mesures;
-– les établissements pénitentiaires des Montagnes neuchâteloises, soit
-l’établissement de détention La Promenade et l’établissement
-d’exécution des peines La Ronde;
-– l’établissement d’exécution des peines de Bellevue.
-d) le service de la probation
-e) la police cantonale
-– la gendarmerie;
-– la police judiciaire;
-– les services généraux;
-f) le service de la sécurité civile et militaire
-– les affaires militaires et commandant d'arrondissement;
-– la protection de la population, notamment l'organisation et l'instruction de
-la protection civile et de la police du feu;
-– la gestion des contrôles militaires et la taxe d'exemption de l'obligation de
-servir;
-g) les établissements et installations militaires du canton de Neuchâtel
-h) le service juridique
-i) le service des ressources humaines
-– l'office de la formation continue;
-j) le service informatique de l'Entité neuchâteloise
-k) le service financier
-– la comptabilité;
-– l'office du contentieux général;
-– le bureau des assurances;
-l) le service des contributions
-–
-–
-–
-–
-–
-–
-–
-–
+Rencontre des
+services
 
-l'office de taxation des personnes physiques;
-l'office de taxation des personnes physiques indépendantes;
-l'office de taxation des personnes morales et de révision;
-l'office de contrôle et des tâches spéciales;
-l'office des impôts immobiliers et de succession;
-l'office de l'impôt anticipé;
-l'office de l'impôt à la source;
-l'office de perception;
-
-m) le service des communes
-n) l'administration de la Caisse de pensions de l'Etat
-o) le service de la gérance des immeubles.
-
+Art. 3 1Le chef du département rencontre régulièrement les chefs des
+services et des autres entités, sous forme de réunion générale ou individuelle.
 2
 
-152.100.01
-Conduite des
-opérations
+Le secrétaire général participe à ces réunions et assure la liaison entre le chef
+du département et les services.
+3
 
-Art. 35) 1Les cheffes ou les chefs de service se réunissent une fois par mois
-dans un colloque présidé en principe par la cheffe ou le chef de département.
-Ces colloques sont organisés par domaine et composés comme suit:
-a) Justice:
-–
-–
-–
-–
+Le secrétariat des rencontres est assuré par le secrétariat général.
 
-la cheffe ou le chef du service de la justice;
-la cheffe ou le chef du service pénitentiaire;
-la cheffe ou le chef du service de probation;
-la ou le commandant-e de la police cantonale.
+Structures et
+compétences
 
-b) Abrogée
-c) Services généraux:
-–
-–
-–
-–
-–
+Art. 4 1Les structures et les compétences des services, des offices et des
+autres entités administratives sont fixées par le présent règlement.
+2L'attribution de tâches ou de mandats spéciaux est réservée.
 
-la cheffe ou le chef du service juridique;
-la cheffe ou le chef du service des ressources humaines;
-la cheffe ou le chef du service informatique de l'Entité neuchâteloise;
-la cheffe ou le chef de l'office de la politique familiale et de l'égalité;
-la cheffe ou le chef de l'office d'organisation.
+Section 2: Secrétariat général
+Tâches
 
-d) Finances:
-–
-–
-–
-–
-
-la cheffe ou le chef du service de l'inspection des finances;
-la cheffe ou le chef du service financier;
-la cheffe ou le chef du service des contributions;
-la cheffe ou le chef du service des communes.
-
-e) Caisse de pensions de l'Etat:
-–
-–
-–
-–
-
-la cheffe ou le chef de l'administration de la Caisse de pensions de l'Etat;
-la cheffe ou le chef du service financier;
-la cheffe ou le chef du service de la gérance des immeubles;
-la cheffe ou le chef du bureau technique de la gérance des immeubles.
-
+Art. 5 1Le secrétariat général du département est chargé des tâches de
+coordination, de planification, de conseil et d'information.
 2
 
-Le secrétariat des colloques est assuré par le secrétariat général.
+Il a notamment pour tâches:
 
-Secrétariat général Art. 4
-
-1
-
-Le secrétariat général du département est chargé des tâches de
-coordination, de planification, de conseil et d'information, conformément à
-l'arrêté fixant les attributions et l'organisation des départements et de la
-chancellerie d'Etat, du 25 mai 2005.
-2
-
-Le secrétariat général a notamment pour tâches:
-
-a) de conseiller et assister la cheffe ou le chef du département;
-b) de gérer et administrer le secrétariat de la cheffe ou du chef du
-département;
+a) de conseiller et assister le chef du département;
+b) de gérer et administrer le secrétariat du chef du département;
 c) d'assurer la coordination des activités internes au département;
 d) d'assurer la coordination interdépartementale;
-e) de coordonner et de contrôler les procédures financières;
-f) d'assumer les tâches lui incombant pour le département, en matière de
-ressources humaines;
-g) de veiller à la communication et à l'information interne et externe.
+e) de coordonner et contrôler les procédures financières;
+f) d'assumer les tâches incombant au département en matière de ressources
+humaines;
+g) de veiller à la communication et à l'information interne et externe en
+collaboration avec la chancellerie d'Etat.
 
-5)
-
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94) et A du 13 août 2008 (FO 2008
-N° 39)
-
-3
-
-152.100.01
-Office
-d'organisation
-
-Art. 5
-
-1
-
-L'office d'organisation est rattaché au secrétariat général.
-
-2
-
-Il est dirigé par la cheffe ou le chef d'office.
-
-3
-
-Il travaille en étroite collaboration avec l'ensemble des départements et des
-services de l'administration cantonale.
-4
-
-Il est chargé notamment:
-
-a) d'aider les unités administratives à améliorer leur efficience et leur efficacité;
-b) de soutenir les unités administratives dans leur organisation et leur gestion;
-c) de veiller à optimaliser
-administratives.
-Office de la
-politique familiale
-et de l'égalité
-
-les changements de
-
-locaux des
-
-unités
-
-Art. 6 1L'office de la politique familiale et de l'égalité est rattaché au
-secrétariat général.
-2
-
-Il est dirigé par la personne désignée en qualité de délégué-e à la politique
-familiale et à l'égalité.
-3
-
-Il appuie le Conseil d’Etat dans la mise en œuvre d’une politique visant à
-concrétiser les principes de la conciliation entre vie professionnelle et vie
-familiale et de l'égalité des chances entre hommes et femmes au sein de
-l'administration cantonale.
-4
-
-Ses attributions et son organisation font l’objet d’un règlement spécial.
-
+Section 3: Services
 Service de la
 justice
 
-Art. 76)
+Art. 6 1Le service de la justice exécute par délégation les tâches confiées au
+département en matière de:
+a) contrôle de l'accès à la formation des avocats et des notaires;
+b) organisation des examens du barreau et du notariat;
+c) gestion de la population par le biais de la délivrance des documents
+d'identité, de la surveillance de l'état civil, du contrôle de l'habitant, de la
+procédure de naturalisation et de la procédure de changement de nom;
+d) perception de créances judiciaires;
+e) gestion des dossiers d'assistance judiciaire;
+f) réalisation des biens définitivement dévolus à l'Etat.
+2
 
-1
-
-Abrogé
+Il appuie les autorités judiciaires dans la communication des décisions en
+matière de:
+a) casier judiciaire;
+b) effacement des profils d'ADN.
 
 2
 
-Abrogé
-
-3
-
-Le service de la justice exécute par délégation les tâches confiées au
-département:
-a) en assurant le contrôle de l'accès à la formation des avocats et des
-notaires;
-b) en participant à la gestion de la population par le biais de la délivrance des
-documents d'identité, la surveillance de l'état civil, du contrôle de l'habitant,
-de la procédure de naturalisation et de la procédure de changement de
-nom;
-c) abrogée
-d) en matière de perception de créances judiciaires.
-4
-
-Il appuie les autorités judiciaires dans la communication des décisions:
-
-a) en matière de casier judiciaire;
-b) dans l'effacement des profils d'ADN;
-c) dans l'entraide judiciaire internationale.
+152.100.01
 Service
 pénitentiaire
 
-Art. 87)
+Art. 7
+
+1
 
 Le service pénitentiaire a pour tâches:
 
 a) de mettre en œuvre la politique pénitentiaire cantonale en collaboration
-avec les autorités judiciaires et administratives compétentes, fédérales,
+avec les autorités judiciaires et administratives compétentes fédérales,
 concordataires et cantonales, et les services concernés de l'administration
 cantonale;
-6)
-
-7)
-
-4
-
-1
-
-Teneur selon A du 13 août 2008 (FO 2008 N° 39) et A du 22 décembre 2010 (FO 2010
-er
-N° 51) avec effet au 1 janvier 2011
-Teneur selon A du 13 août 2008 (FO 2008 N° 39) et A du 9 mars 2009 (FO 2009 N° 10)
-
-152.100.01
-b) d’assurer l’exécution de la détention avant jugement (détention préventive)
+b) d'assurer l'exécution de la détention avant jugement (détention préventive)
 des personnes prévenues adultes prononcées par les magistrats
 neuchâtelois, ainsi que sur délégation des autorités concordataires, nonconcordataires ou fédérales;
 c) d'assurer l'application et l'exécution des peines et mesures privatives de
-liberté des personnes adultes, à l'exception des mesures selon l'article 60
+liberté des personnes adultes à l'exception des mesures selon l'article 60
 CPS, prononcées par les autorités judiciaires neuchâteloises, ainsi que sur
 délégation des autorités concordataires, non-concordataires ou fédérales;
-d) d'administrer les établissements pénitentiaires cantonaux.
+d) d'administrer les établissements de détention cantonaux.
 2
 
 Il assume le secrétariat de la commission de dangerosité.
@@ -337,296 +173,256 @@ Il assume le secrétariat de la commission de dangerosité.
 Service de
 probation
 
-Art. 98) Le service de probation exerce, en matière de probation, toutes les
+Art. 8 Le service de probation exerce, en matière de probation, toutes les
 tâches prévues par le droit fédéral et le droit cantonal, en particulier:
-a) il garantit l’application de l’assistance de probation et le contrôle des règles
+a) il garantit l'exécution de l'assistance de probation et le contrôle des règles
 de conduite ordonnées par une autorité judiciaire ou administrative;
-b) il assure, par une assistance continue, l’encadrement psychosocial des
+b) il assure, par une assistance continue, l'encadrement psychosocial des
 personnes inscrites dans un processus pénal, prévenues, détenues,
-libérées sous mandat en vue de leur réinsertion sociale et professionnelle;
-c) il veille à prévenir la commission de nouveaux délits;
-d) il assure l’exécution des mesures ambulatoires, à l’exception des cas
-prévus par l’article 60 CPS, à moins que le juge ne prononce une mesure
-d’assistance de probation.
+libérées sous mandat dans le but de favoriser leur intégration sociale;
+c) il veille à prévenir la commission de nouvelles infractions par les personnes
+prises en charge;
+d) il assure l'exécution des mesures ambulatoires prévues par l'article 63 CP.
 
-Police cantonale
+Service des
+institutions pour
+adultes et mineurs
 
-Art. 109) La police cantonale est placée sous l'autorité de la cheffe ou du chef
-du département. Elle est régie par la loi sur la police neuchâteloise (LPol), du
-20 février 200710), et ses dispositions d'application.
-
-Sécurité civile et
-militaire
-
-Art. 1111) 1Le service de la sécurité civile et militaire est l'organe d'exécution
-cantonal chargé de l'accomplissement des tâches découlant:
-a) en matière civile:
-1. de la loi fédérale sur la protection de la population et sur la protection
-civile, du 4 octobre 200212), et de ses dispositions d'application fédérales
-et cantonales;
-2. de la loi sur la police du feu (LPF), du 7 février 199613);
-b) en matière militaire:
-1. de la loi fédérale sur l'armée et l'administration militaire (LAAM), du
-3 février 199514);
-2. de la loi fédérale sur la taxe d'exemption de l'obligation de servir (LTEO),
-du 12 juin 195915), et de ses dispositions d'application fédérales et
-cantonales.
-
-8)
-
-Teneur selon A du 13 août 2008 (FO 2008 N° 39) et A du 9 mars 2009 (FO 2009 N° 10)
-Teneur selon A du 13 août 2008 (FO 2008 N° 39)
-10)
-RSN 561.1
-11)
-Teneur selon A du 13 août 2008 (FO 2008 N° 39)
-12)
-RS 520.1
-13)
-RSN 861.10
-14)
-RS 510.10
-9)
-
-5
-
-152.100.01
+Art. 9 1Le service des institutions pour adultes et mineurs est l'organe du
+département chargé de la planification, de la surveillance et du financement
+des institutions sociales, des institutions d'éducation spécialisée et des centres
+ambulatoires du domaine des addictions.
 2
 
-Il administre le fonds des sapeurs-pompiers et le fonds de la protection civile.
+Il fonctionne comme organe de liaison avec les autres cantons et la
+Confédération pour les institutions citées à l'alinéa 1, ainsi que pour les écoles
+spécialisées dépendant du département en charge de l'éducation.
+3
 
-2bis
+Il garantit la prise en charge des personnes domiciliées dans le canton dans
+une institution, un atelier ou un centre de jour répondant à leurs besoins, cas
+échéant hors canton.
+4
+
+Il coordonne et subventionne les associations d'aide aux invalides au sens de
+la loi fédérale sur l'assurance-invalidité.
+Service des
+poursuites et
+faillites
+
+Art. 10 1Le service des poursuites et faillites est chargé notamment de fournir
+aux offices le composant toutes prestations facilitant leurs missions en matière
+d'exécution forcée.
+2
+
+Il informe et sensibilise le public sur les prestations offertes par les offices et
+les conséquences administratives, civiles ou pénales en découlant.
+3
+
+Il exerce pour le compte de l'autorité compétente la surveillance pratique de
+l'office des poursuites et de l'office des faillites.
+3
+
+152.100.01
+4
+
+Son organisation fait l'objet d'un arrêté spécial3).
+
+Police
+neuchâteloise
+
+Art. 11 1La police neuchâteloise est placée sous l'autorité du chef du
+département.
+2
+
+Elle est régie par la loi sur la police neuchâteloise (LPol), du 20 février 20074),
+et ses dispositions d'application.
+Service de la
+sécurité civile et
+militaire
+1. Défense civile
+et protection de
+la population
+
+Art. 12 1Le service de la sécurité civile et militaire est l'organe d'exécution
+cantonal chargé des tâches découlant de:
+a) la loi fédérale sur la protection de la population et sur la protection civile, du
+4 octobre 20025), et de ses dispositions d'application fédérales et
+cantonales;
+b) la loi sur la prévention et la défense contre les incendies et les éléments
+naturels, ainsi que les secours (LPDIENS), du 27 juin 20126), et de ses
+dispositions d'application, sur délégation du Conseil d'Etat qui exerce la
+haute surveillance.
+2
+
+Il exerce la surveillance des tarifs de ramonage et de leur application.
+
+3
+
+Il assume la mise en œuvre de l'organisation et la coordination des secours
+lors d'événements majeurs, de crises et de catastrophes en temps de paix, en
+application du règlement d'exécution de la loi d'application de la législation
+fédérale sur la protection de la population et sur la protection civile du 25 mai
+2005;
+4
+
+Il administre le fonds des contributions de remplacement des abris de
+protection civile ainsi que le fonds de protection civile régionale.
+2. Domaine
+militaire
+
+Art. 13
+
+1
+
+Le service est l'organe d'exécution cantonal des tâches découlant de:
+
+a) la loi fédérale sur l'armée et l'administration militaire (LAAM), du 3 février
+19957);
+b) la loi fédérale sur la taxe d'exemption de l'obligation de servir (LTEO), du 12
+juin 19598), et de ses dispositions d'application fédérales et cantonales.
+2
 
 Il exécute les tâches militaires administratives et logistiques déléguées au
 canton par la Confédération sur la base de la législation et des contrats de
 prestations.
-3
+3. Logistique et
+infrastructure
 
-Il assume la mise en œuvre de l'organisation des secours lors de catastrophe
-en temps de paix, en application du règlement d'exécution de la loi
-d'application de la législation fédérale sur la protection de la population et sur
-la protection civile, du 25 mai 200516).
-Etablissements et
-installations
-militaires du
-canton de
-Neuchâtel
-
-Art. 1217)
-
-Service financier
-
-Art. 13 1Le service financier exécute la politique financière définie par le
-Grand Conseil et le Conseil d'Etat. Il est chargé de la préparation et du suivi de
-la planification financière, du budget et des comptes.
+Art. 14 1Le service exécute les tâches d'entretien des véhicules au profit de
+services de l'Etat et d'établissements paraétatiques.
 2
 
-Il veille à l'application des principes de la gestion financière contenus dans la
-loi sur les finances, du 21 octobre 198018).
+Il gère les infrastructures et les installations militaires du canton de Neuchâtel,
+sises sur le site de Colombier et ses dépendances en fonction de la législation
+en vigueur.
 3
 
-Ses attributions et son organisation font l'objet d'un règlement spécial.
+Il gère le Musée militaire et les toiles peintes de Colombier.
 
-Service des
-contributions
+3)
+4)
+5)
+6)
+7)
+8)
 
-Art. 1419) 1Le service des contributions est chargé de la taxation et de la
-perception pour:
-a) les impôts directs fédéral, cantonal et communal sur le revenu et la fortune
-des personnes physiques et sur le bénéfice et le capital des personnes
-morales;
-b) l'impôt sur les gains immobiliers, les droits de mutation sur les transferts
-immobiliers et l'impôt foncier cantonal;
-c) l'impôt sur les successions et les donations entre vifs.
-2
-
-Il est responsable du contrôle des demandes de restitution de l'impôt anticipé
-fédéral des personnes physiques et de l'application des traités internationaux
-pour éviter les doubles impositions.
-3
-
-Il procède également à l'évaluation des titres non cotés en bourse pour l'impôt
-sur la fortune et à l'estimation cadastrale des immeubles.
 4
 
-Dans le cadre de ses attributions, il est chargé de procéder aux investigations
-et enquêtes fiscales permettant d'assurer des taxations conformes à la loi,
-d'établir les rappels d'impôts, d'infliger les amendes pour soustractions fiscales
-et de dénoncer les actes délictueux au ministère public.
-5
-
-Il collabore, en matière fiscale, avec les parlementaires fédéraux, cantonaux
-et communaux.
-Service juridique
-
-Art. 1520) 1Le service juridique a pour tâches de traiter l'ensemble des
-problèmes de droit qui se posent à l'Etat et à ses établissements. Il offre un
-soutien juridique au Grand Conseil.
-15)
-
+RSN 261.10
+RSN 561.1
+RS 520.1
+RSN 861.10
+RS 510.10
 RS 661
-RSN 521.10
-17)
-Abrogé par A du 13 août 2008 (FO 2008 N° 39)
-18)
-RSN 601
-19)
-Teneur selon A du 13 août 2008 (FO 2008 N° 39)
-16)
-
-6
 
 152.100.01
+Service de la
+culture
+
+Art. 15
+
+1
+
+Le service de la culture a pour champ d'activité:
+
+a) la création et la diffusion dans les différents secteurs de l'activité culturelle
+et artistique;
+b) la sauvegarde, la protection et la valorisation des biens culturels
+traditionnels;
+c) la médiation auprès du public.
 2
 
-Son activité s'exerce notamment sous les formes suivantes:
+Il administre le fonds pour l'encouragement des activités culturelles et
+artistiques et le fonds d'encouragement de la culture cinématographique.
+Service des sports
 
-a) conseils et avis de droits;
-b) instruction de réclamations, de plaintes et de recours, et préparation de
-décisions;
-c) élaboration et révision d'actes législatifs ou réglementaires;
-d) représentation de l'Etat devant les juridictions administratives, cas échéant
-civiles ou pénales.
-3
+Art. 16 Le service des sports a pour champ d’activité:
+a) l'encouragement, la promotion et la coordination du sport sous toutes ses
+formes et à tous les niveaux de pratique, en collaboration avec les autorités
+et organisations compétentes en la matière;
+b) la surveillance des projets de construction et du développement des
+installations sportives, en collaboration avec les communes, les écoles et
+les organisations sportives;
+c) la responsabilité et les tâches du canton en relation avec le mouvement
+Jeunesse+Sport;
+d) l’administration des fonds provenant de la Confédération, du canton ou de
+toute autre source.
 
-Son organisation fait l'objet d'un règlement spécial.
-
-4
-
-Le service juridique assure l'organisation du Recueil systématique de la
-législation neuchâteloise et sa publication; il promeut la diffusion de la
-législation cantonale.
 Service des
 ressources
 humaines
 
-Art. 16 1Le service des ressources humaines met en œuvre et exécute la
-politique de gestion des ressources humaines. Il en propose les modifications
-et les adaptations nécessaires.
+Art. 17 1Le service des ressources humaines met en œuvre une politique de
+gestion des ressources humaines qui réponde aux besoins de l'administration
+cantonale. Il en propose les modifications et les adaptations nécessaires.
 2
 
-Il comprend l'office de la formation continue.
+Il délivre les prestations administratives en matière de gestion des ressources
+humaines, telles que définies dans la législation relative au personnel de l'Etat,
+pour le personnel administratif et technique et pour des clients externes.
+3
+
+Il assure le respect de la législation, ainsi que les principes d'équité de
+traitement interne des titulaires de fonctions publiques.
+4
+
+Il offre des prestations d'expertise et de conseil ainsi que des solutions
+répondant aux besoins particuliers ou récurrents de l'administration cantonale,
+ainsi que des clients externes.
+Service juridique
+
+Art. 18 1Le service juridique a pour tâches de traiter l'ensemble des
+problèmes de droit qui se posent à l'Etat et à ses établissements.
+2
+
+Il offre un soutien juridique au Grand Conseil.
 
 3
 
-Ses attributions et son organisation font l'objet d'un règlement spécial.
+Il exerce son activité notamment sous les formes suivantes:
 
-Service
-informatique de
-l'Entité
-neuchâteloise
+a) conseils et avis de droits;
+b) instruction de recours, plaintes et réclamations, et préparation de décisions;
+c) élaboration et révision d'actes législatifs ou réglementaires;
+d) représentation de l'Etat devant les juridictions administratives, civiles ou
+pénales.
+4
 
-Art. 1721) 1Le service informatique de l'Entité neuchâteloise a la responsabilité
-de l'informatique de l'Etat.
-2
+Il assure la gestion, la mise à jour et la diffusion du Recueil systématique de la
+législation neuchâteloise.
+5
 
-Il a principalement pour tâches:
-
-a) de définir la politique informatique de l'Etat;
-b) d'étudier les besoins de l'administration et de proposer les concepts
-informatiques globaux;
-c) de soutenir les utilisateur-trice-s dans le cadre de l'utilisation des outils
-bureautiques;
-d) d’installer et de gérer le parc informatique de l’administration cantonale et
-des écoles enfantines, primaires et secondaires I;
-e) de développer, de maintenir et d'exploiter les applications informatiques;
-f) de gérer le réseau informatique cantonal et le réseau pédagogique
-neuchâtelois;
-g) Abrogée
-h) de gérer les bases de données relatives aux personnes et entreprises utiles
-à l'ensemble de l'administration;
-i) de contrôler l'application formelle de la loi cantonale sur la protection de la
-personnalité (LCPP), du 14 décembre 198222);
-j) de gérer le réseau téléphonique de l'Etat et, en collaboration avec le service
-des bâtiments, le câblage des bâtiments.
-3
-
-Il collabore, en matière informatique, avec les partenaires fédéraux,
-cantonaux et communaux.
-
-20)
-
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
-Teneur selon A du 10 décembre 2007 (FO 2007 N° 94)
-22)
-RSN 150.30
-21)
-
-7
+Il gère la bibliothèque juridique de l'Etat.
+5
 
 152.100.01
-Administration de
-la Caisse de
-pensions de l'Etat
+6
 
-Art. 18 L'administration de la Caisse de pensions de l'Etat de Neuchâtel
-exerce les tâches que lui confient la loi concernant la Caisse de pensions de
-l'Etat de Neuchâtel, du 19 mars 199023), et ses dispositions d'application.
+Son organisation fait l'objet d'un arrêté)9.
 
-Service de la
-gérance des
-immeubles
+Section 4: Dispositions finales
+Dispositions
+particulières
 
-Art. 19 Le service de la gérance des immeubles gère les immeubles
-appartenant:
-a) à l'Etat (patrimoine financier);
-b) à la Caisse de pensions de l'Etat de Neuchâtel.
+Art. 19 Le département peut arrêter des dispositions particulières concernant
+les tâches et l'organisation interne des services.
 
-Service des
-communes
+Entrée en vigueur
+et publication
 
 Art. 20
 
-1
+1Le présent règlement entre en vigueur immédiatement.
 
-Le service des communes contrôle:
+2Il sera publié
 
-a) la gestion financière des communes et des syndicats intercommunaux;
-b) la légalité des règlements de ces collectivités.
-2
+dans la Feuille officielle et inséré au Recueil de la législation
 
-Il gère la péréquation financière intercommunale et propose les aides
-financières octroyées par le fonds d'aide aux communes.
-3
-
-Il apporte un soutien technique aux collaborations intercommunales et aux
-fusions de communes.
-4
-
-Il exerce en outre des tâches d'information, de conseil et de soutien aux
-communes, en matière juridique, financière et comptable.
-Dispositions
-d'exécution
-
-Art. 21 Pour le surplus, la cheffe ou le chef du département arrête les
-dispositions nécessaires à la marche des services.
-
-Abrogation
-
-Art. 22 Le règlement d'organisation du Département de la justice, de la santé
-et de la sécurité, du 29 mai 200224), et celui du Département des finances et
-des affaires sociales, du 13 décembre 200025), sont abrogés.
-
-Dispositions
-finales
-
-Art. 23
-
-1
-
-Le présent règlement entre immédiatement en vigueur.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise.
 
-23)
+9)
 
-RSN 152.551
-FO 2002 N° 40
-25)
-FO 2000 N° 97
-24)
+6
 
-8
+RSN 152.107.10
