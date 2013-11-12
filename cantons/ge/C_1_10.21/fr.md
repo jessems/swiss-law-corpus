@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2013-09-18"
-source: "https://www.lexfind.ch/tolv/174876/fr"
+version: "2013-11-13"
+source: "https://www.lexfind.ch/tolv/174877/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -466,7 +466,7 @@ i) éducation physique.
 4 L'évaluation des apprentissages de l'élève dans les disciplines fait l'objet, selon la discipline, d'appréciations ou de notes.
 Disciplines non notées
 
-5 Les appréciations suivantes sont utilisées pour les travaux de l'élève et le bilan annuel de l'élève, dans les disciplines qui ne sont pas notées :
+5 Les appréciations suivantes sont utilisées pour le bilan annuel de l'élève, dans les disciplines qui ne sont pas notées : (29)
 a) a atteint avec aisance le niveau de connaissances et de compétences requis;
 b) a atteint le niveau de connaissances et de compétences requis;
 c) a presque atteint le niveau de connaissances et de compétences requis;
@@ -633,7 +633,8 @@ enseignant et les autres services de l’office de l'enfance et de la jeunesse (
 Art. 61 Service de protection des mineurs (12)
 1 Le service de protection des mineurs intervient sur demande de la directrice ou du directeur d'établissement scolaire, des membres du corps enseignant, des parents ou d'autres
 instances pour les enfants souffrant de difficultés sur le plan familial ou social.(12)
-2 Après examen de la situation, il prend les dispositions qui s’imposent, offre un appui éducatif ou demande au Tribunal tutélaire (2) de prononcer une mesure adéquate.
+2 Après examen de la situation, il prend les dispositions qui s’imposent, offre un appui éducatif ou demande au Tribunal de protection de l’adulte et de l’enfant (28) de prononcer une
+mesure adéquate.
 3 La directrice ou le directeur d'établissement scolaire et le corps enseignant collaborent avec le service de protection des mineurs dans les situations où l'élève fait l'objet d'un mandat
 tutélaire officiel, le service de protection des mineurs se substituant aux parents dans les cas de tutelle.(12)
 Art. 62(12)
@@ -710,7 +711,6 @@ et de la jeunesse(25);
 Excursions scolaires
 
 g) elles allouent une subvention pour les excursions, camps et promenades scolaires. Dans un souci d’harmonisation, ces subventions sont proposées par la direction générale
-
 de l’enseignement primaire d’entente avec l’Association des communes genevoises;
 Restaurants scolaires
 
@@ -832,5 +832,9 @@ n.t. : 75;
 a. : 14, 14A
 27. n. : cons., ( d. : 52/3 >> 52/4) 52/3;
 n.t. : 25, 42, 52/2b
+28. n.t. : rectification selon 7C/1, B 2 05 (61/2)
+29. n.t. : 42/5 phr. 1
 
 11.09.2013 18.09.2013
+11.11.2013 11.11.2013
+06.11.2013 13.11.2013
