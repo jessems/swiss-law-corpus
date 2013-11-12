@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "L 5 05.10"
 title: "Règlement relatif aux places de stationnement sur fonds privés"
 lang: "fr"
-version: "2012-09-03"
-source: "https://www.lexfind.ch/tolv/179281/fr"
+version: "2013-11-13"
+source: "https://www.lexfind.ch/tolv/179282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31793"
 format: "pdf"
 ---
@@ -57,10 +57,10 @@ de plancher réservée à la vente.
 7 Par cases clients, on entend les cases affectées aux clients des surfaces commerciales qui viennent en leur qualité de consommateurs,
 8 Par cases visiteurs, on entend les cases affectées aux personnes qui viennent en leur qualité de partenaire commercial lié aux activités développées sur place.
 Art. 3 Autorités compétentes
-1 Le Conseil d’Etat ou le département de l'urbanisme (2) est chargé d’appliquer le présent règlement.
+1 Le Conseil d’Etat ou le département de l’urbanisme (2) est chargé d’appliquer le présent règlement.
 2 Les modalités régissant l'aménagement de places de stationnement sur fonds privés sont fixées dans les plans d’affectation du sol spéciaux visés à l’article 13, alinéa 1, lettres a, b et
 c, de la loi d’application de la loi fédérale sur l’aménagement du territoire, du 4 juin 1987, et dans les autorisations de construire.
-3 Le département de l'urbanisme (2), en matière d’aménagement de places de stationnement sur fonds privés, ne peut délivrer une autorisation de construire qu'après consultation du
+3 Le département de l’urbanisme (2), en matière d’aménagement de places de stationnement sur fonds privés, ne peut délivrer une autorisation de construire qu'après consultation du
 département chargé de la mobilité.
 
 Chapitre II Dimensionnement des parcs de stationnement sur fonds privés
@@ -68,10 +68,7 @@ Section 1 Ratios de stationnement
 Art. 4 Notion et principes d’élaboration
 1 Les ratios de stationnement correspondent au nombre de places de stationnement qu’il convient de prévoir en fonction des caractéristiques des constructions envisagées. Ce nombre
 doit être considéré comme un minimum pour ce qui concerne le logement et comme un maximum pour ce qui concerne les activités.
-2 En ce qui concerne le logement et les activités, les ratios de stationnement dans le canton sont fixés en fonction des secteurs délimités selon la
-
-carte figurant en annexe au présent
-
+2 En ce qui concerne le logement et les activités, les ratios de stationnement dans le canton sont fixés en fonction des secteurs délimités selon la carte figurant en annexe au présent
 règlement.
 3 Les secteurs sont définis notamment selon les critères suivants :
 a) l’offre en matière de transports publics;
@@ -88,13 +85,8 @@ Cases habitants
 
 Cases visiteurs
 
-Nombre de places minimum pour 100 m 2 de SBP
-
-Nombre de places minimum pour 100 m 2 de SBP
-
+Nombre de places minimum pour 100 m 2 de SBP Nombre de places minimum pour 100 m 2 de SBP
 Secteur I
-
-0
 
 0
 
@@ -102,6 +94,7 @@ Secteur II
 
 0,5
 
+0
 0
 
 Secteur III, IV, V
@@ -151,45 +144,44 @@ Cases employés
 
 Cases visiteurs ou clients
 
-Nombre de places maximum pour 100 m 2 de SBP
+Nombre de places maximum pour Nombre de places maximum pour
+100 m 2 de SBP
+100 m 2 de SBP
+0,4
 
-Nombre de places maximum pour 100 m 2 de SBP
-
-Secteur I
+0,2
 
 0,4
 
-0,4
-
-Secteur II, III
+0,2
 
 0,6
 
 0,4
 
-Secteur IV
-
 0,8
 
 0,4
-
-Secteur V
 
 1,0
 
 0,4
 
-Secteur VI, VII
-
 1,6
 
 0,4
 
+Non limité
+
+Non limité(3)
+
+Secteur I
+Secteur II
+Secteur III
+Secteur IV
+Secteur V
+Secteur VI, VII
 Reste du canton
-
-Non limité
-
-Non limité
 
 3 Pour ce qui concerne :
 a) les magasins,
@@ -203,11 +195,10 @@ h) les établissements d'éducation et de formation,
 i) les équipements de sport et de loisirs,
 les besoins de stationnement maximums pour les employés et les visiteurs ou clients sont calculés sur la base du ratio fixé dans la norme VSS SN 640 281 du 1 er février 2006 et du
 facteur de réduction figurant pour chacun des secteurs I à VII ci-dessous :
-
 Secteurs
 
-Offre de stationnement en % des valeurs de la norme
-VSS SN 640 281 du 1 er février 2006
+Offre de stationnement en % des valeurs de la
+norme VSS SN 640 281 du 1er février 2006
 
 Secteur I
 
@@ -238,16 +229,23 @@ site en projet, le ratio du nombre de places autorisés est alors de :
 Secteurs
 
 Cases employés
-Cases visiteurs ou clients
-Places pour 10 emplois Places pour 10 emplois
 
+Cases visiteurs ou clients
+
+Places pour 10 emplois Places pour 10 emplois
 Secteur I
 
 1,0
 
+0,5
+
+Secteur II
+
 1,0
 
-Secteur II, III
+0,5
+
+Secteur III
 
 1,5
 
@@ -275,7 +273,7 @@ Reste du canton
 
 Non limité
 
-Non limité
+Non limité(3)
 
 5 Ne sont pas considérées comme places, au sens des tableaux visés aux alinéas 2 à 4, celles qui sont :
 a) destinées aux véhicules de services exclusivement réservés à un usage professionnel;
@@ -311,7 +309,6 @@ d) sur des engagements ou conventions particulières lorsque ceux-ci comportent 
 stationnement et qui lient les usagers futurs et figurent au registre foncier;
 e) sur des améliorations notables en matière d’offre en transports publics en lien avec des plans directeurs de quartier ou des plans localisés de quartier importants;
 f) dans le cadre de l'exploitation de l'entreprise, sur des besoins nouveaux justifiés par un plan de mobilité d'entreprise et sur préavis des départements chargés de l'économie, de
-
 la mobilité et de l'environnement;
 g) dans le cas de la création d’un ou de plusieurs appartements par le biais d’aménagement de combles ou de surélévation d’immeubles situés dans les secteurs I, II et III
 délimités selon la carte figurant en annexe au présent règlement. (1)
@@ -320,7 +317,7 @@ Chapitre III Dispositions finales et transitoires
 Art. 9 Dispositions transitoires
 1 Les dispositions du présent règlement s’appliquent aux avant-projets de plans d’affectation du sol visés à l’article 7, lettre a, du présent règlement et aux demandes d'autorisation de
 construire qui, au moment de l’entrée en vigueur du présent règlement, n’ont pas encore fait l’objet d’une procédure d’observations ou d’une enquête publique, parue dans la Feuille
-d’avis officielle
+d’avis officielle.
 2 Dans le cadre de l’application de l’article 3, alinéa 4, de la loi générale sur les zones de développement, du 29 juin 1957, le nombre de places de parc fixé par les autorisations de
 construire découlant d’un plan localisé de quartier visé à l'alinéa précédent ou adopté avant l’entrée en vigueur du présent règlement ne doit toutefois pas excéder le seuil à compter
 duquel une étude d’impact sur l’environnement est nécessaire.
@@ -331,9 +328,7 @@ l'objet de procédures pendantes devant la commission cantonale de recours en ma
 Art. 10 Entrée en vigueur
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle.
 
-ANNEXE
-Carte en couleur [pdf]
-Carte en noir et blanc:
+ANNEXE(3)
 Carte des secteurs
 
 RSG
@@ -354,95 +349,13 @@ Entrée en vigueur
 
 18.11.2009
 03.09.2012
+06.11.2013
 
 26.11.2009
 03.09.2012
+13.11.2013
 
 Modifications :
 1. n. : 8/2g, 9/3
 2. n.t. : rectification selon 7C/1, B 2 05 (3/1, 3/3)
-
-République et canton de Genève
-Département du Territoire
-
-Versoix
-
-Règlement relatif aux places de stationnement sur fonds privés
-(L 5 05.10) - Annexe carte des secteurs
-adopté par le Conseil d'Etat le 23 juillet 2008
-
-cases employés/habitants
-Légende
-nb places par 100m2 sbp
-
-zones stationnement
-Secteur
-
-´
-
-I (0,4/0,0)
-II (0,6/0,5)
-III (0,6/1,0)
-IV (0,8/1,0)
-V (1,0/1,0)
-VI (1,6/1,3)
-VII (1,6/1,6)
-pour le reste du canton
-activités (cases employés) : pas de limitation
-logements (cases habitants) : 1,6
-
-0
-
-0.5
-
-1
-
-2 km
-DGM/GW - 23.7.08
-
-RSG
-
-Intitulé
-
-L 5 05.08
-
-R concernant les ascenseurs et monte-charges
-
-Date d'adoption
-
-Entrée en vigueur
-
-30.04.2003
-
-08.05.2003
-
-28.02.2006
-13.12.2006
-13.11.2007
-11.11.2008
-31.08.2010
-29.06.2011
-03.09.2012
-04.03.2013
-03.06.2013
-
-28.02.2006
-01.01.2007
-13.11.2007
-11.11.2008
-31.08.2010
-07.07.2011
-03.09.2012
-04.03.2013
-03.06.2013
-
-Modifications :
-1. n.t. : rectification selon 7C/1, B 2 05 (4)
-2. n.t. : 7
-3. n.t. : rectification selon 7C/1, B 2 05 (intitulé du règlement, 2 (note), 2/2a, 9/1, 14, 15/1)
-4. n.t. : rectification selon 7C/1, B 2 05 (7)
-5. n.t. : rectification selon 7C/1, B 2 05 (7)
-6. n.t. : cons., 4, 11
-7. n.t. : rectification selon 7C/1, B 2 05 (4)
-8. n.t. : rectification selon 7C/1, B 2 05 (7)
-9. n.t. : rectification selon 7C/1, B 2 05 (4)
+3. n.t. : 6/2, 6/4, annexe
