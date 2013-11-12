@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "D 1 05.15"
 title: "Règlement sur l'établissement des états financiers"
 lang: "fr"
-version: "2013-09-25"
-source: "https://www.lexfind.ch/tolv/179881/fr"
+version: "2013-11-13"
+source: "https://www.lexfind.ch/tolv/179883/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31874"
 format: "pdf"
 ---
@@ -16,121 +16,144 @@ financiers
 D 1 05.15
 
 Tableau historique
-du 12 décembre 2012
-(Entrée en vigueur : 19 décembre 2012)
+du 6 novembre 2013
+(Entrée en vigueur : 13 novembre 2013)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993,
+vu la loi sur la gestion administrative et financière de l'Etat, du 4 octobre 2013,
 arrête :
 
 Chapitre I Dispositions générales
 Art. 1 Buts
 Le présent règlement a pour buts :
-a) de définir le référentiel comptable applicable à l'établissement des états financiers de l'administration cantonale et des entités visées par l'article 2;
+a) de définir le référentiel comptable et les autres règles applicables à l'établissement des états financiers de l'administration cantonale et des entités visées par l'article 2;
 b) d'édicter la liste des dérogations générales au référentiel comptable applicable;
 c) de définir les éléments particuliers qui doivent figurer dans les notes annexes aux états financiers;
 d) de délimiter le périmètre de consolidation des états financiers.
 Art. 2 Champ d'application
 Les entités tenues d'établir leurs états financiers selon le référentiel comptable défini par le présent règlement sont :
 a) l'administration cantonale, comprenant les 7 départements et la chancellerie d'Etat;
-b) le Grand Conseil, le pouvoir judiciaire, la Cour des comptes et l'Assemblée constituante;
+b) le Grand Conseil, le pouvoir judiciaire et la Cour des comptes;
 c) les autres entités soumises aux normes IPSAS de par la loi ou par décision du Conseil d'Etat;
 d) les entités qui ont opté volontairement pour l'application des normes IPSAS.
 
 Chapitre II Normes comptables applicables
 Art. 3 Référentiel comptable principal
 1 Le référentiel comptable au sens du présent règlement est constitué par les normes internationales pour le secteur public (IPSAS) publiées par l'IPSAS Board, à l'exception des
-dérogations édictées par le Conseil d'Etat selon l'article 6.
+dérogations édictées par le Conseil d'Etat selon l'article 7.
 2 La liste des entités publiques qui doivent présenter leurs états financiers selon les normes IPSAS, avec ou sans les dérogations édictées par le Conseil d'Etat, est définie dans
 l'annexe III, faisant partie intégrante du présent règlement.
 Art. 4 Autres normes comptables
 1 Les entités qui répondent aux critères permettant de les qualifier d'entreprises publiques doivent présenter leurs états financiers selon les normes internationales d'information
 financières (IFRS) publiées par l’« International Accounting Standards Board » (IASB).
 2 La liste des entreprises publiques qui doivent présenter leurs états financiers selon les normes IFRS est définie dans l'annexe III, faisant partie intégrante du présent règlement.
+Art. 5 Plan comptable de l'Etat
+1 A compter du 1 er janvier 2014, la classification par natures du plan comptable est établie conformément au plan comptable général figurant dans le modèle comptable harmonisé
+pour les cantons et les communes (MCH2), publié par la Conférence des directrices et directeurs cantonaux des finances.
+2 Le plan comptable de l'Etat est commun à l'ensemble des départements. Il est structuré selon une hiérarchie décimale. L'intitulé des natures doit favoriser l'utilisation de libellés
+génériques.
 
 Chapitre III Normes IPSAS et dérogations
-Art. 5 Normes IPSAS
+Art. 6 Normes IPSAS
 Normes applicables
 
-1 Les normes IPSAS applicables sont :
-a) les normes publiées et en vigueur au 1 er janvier 2012, à savoir les normes IPSAS 1 à 14, 16 à 27 et 31;
-b) les normes publiées et non entrées en vigueur au 1 er janvier 2012, mais applicables par anticipation, à savoir les normes IPSAS 28, 29 et 30.
+1 Les normes IPSAS applicables sont les normes publiées et en vigueur au 1 er janvier 2013, à savoir les normes IPSAS 1 à 14 et 16 à 31.
 Normes non applicables par anticipation
 
-2 La norme IPSAS 32, les améliorations aux normes IPSAS publiées en octobre 2011, ainsi que les normes et améliorations publiées postérieurement à l'entrée en vigueur du présent
-règlement, ne sont pas applicables par anticipation.
+2 La norme IPSAS 32 ainsi que les normes et améliorations publiées postérieurement à l'entrée en vigueur du présent règlement ne sont pas applicables par anticipation.
 Liste
 
 3 L'annexe II, qui fait partie intégrante du présent règlement, établit la liste des normes IPSAS ainsi que le régime qui leur est applicable.
-Art. 6 Dérogations aux normes IPSAS applicables à compter de l'exercice 2012
+Art. 7 Dérogations aux normes IPSAS
 1 Les dérogations aux normes IPSAS pour l'établissement des états financiers sont les suivantes :
-a) les engagements de prévoyance relatifs aux avantages postérieurs à l'emploi des institutions de prévoyance ne doivent pas être comptabilisés (IPSAS 25);
-b) le montant total des rémunérations et avantages accordés aux membres proches de la famille des principaux dirigeants ne doit pas être publié dans les états financiers (IPSAS
-20).
+a) les engagements de prévoyance relatifs aux avantages postérieurs à l'emploi portés par les institutions de prévoyance ne sont pas comptabilisés (IPSAS 25);
+b) le montant total des rémunérations et avantages accordés aux membres proches de la famille des principaux dirigeants n’est pas publié dans les états financiers (IPSAS 20).
 2 Si une entité choisit de ne pas appliquer les dérogations ci-dessus, elle doit alors faire une application intégrale des normes IPSAS.
 3 L'Etat mentionne dans l'annexe aux états financiers, de manière explicite et chiffrée, l'incidence de la dérogation à la norme IPSAS 25 en se basant sur les données produites par les
 caisses de pension (taux de couverture, capitaux de prévoyance, découvert). Les autres entités ne sont pas tenues de mentionner l'incidence de cette dérogation dans leurs états
 financiers. Elles peuvent néanmoins en faire mention, pour autant qu'elles se fondent sur des données produites par les caisses de pension et que l'information fournie n'induise pas en
 erreur l'utilisateur des états financiers.
-Art. 7 Options prévues par les normes IPSAS
-Lorsque les normes IPSAS applicables prévoient plusieurs alternatives ou options, ces choix sont effectués par le biais du manuel comptable visé à l'article 8.
-Art. 8 Directives d'exécution et manuel comptable
-En application de l'article 71, lettre a, de la loi sur la gestion administrative et financière de l'Etat de Genève, du 7 octobre 1993, le département des finances est chargé d'édicter les
-normes d'exécution du présent règlement, sous forme de directives. Ces directives prendront notamment la forme d'un manuel comptable destiné à l'administration cantonale et aux
-entités faisant partie du périmètre de consolidation.
+Art. 8 Options prévues par les normes IPSAS
+Lorsque les normes IPSAS applicables prévoient plusieurs alternatives ou options, ces choix sont effectués par le biais du manuel comptable visé à l'article 9.
+Art. 9 Directives d'exécution et manuel comptable
+Le département des finances est chargé d'édicter les directives transversales nécessaires à l'exécution du présent règlement, dont font notamment partie :
+a) le Manuel de comptabilité de l'Etat de Genève;
+b) les directives en matière de contrôle interne et de contrôle de gestion transversaux.
 
 Chapitre IV Périmètre de consolidation
 Section 1 Dispositions générales
-Art. 9 Critères de consolidation
+Art. 10 Critères de consolidation
 1 Le périmètre de consolidation est défini selon les critères cumulatifs suivants :
-a) le contrôle, qui englobe les 2 éléments cumulatifs suivants :
-1° le pouvoir, comprenant la faculté de diriger les politiques financières et opérationnelles de l'entité par les droits de vote ainsi que celle de nommer et révoquer la majorité
-des membres de l'organe de direction et d'administration,
-2° les avantages, comprenant le droit d'obtenir des distributions d'actifs de l'entité (dividendes par exemple), de pouvoir la dissoudre et d'obtenir les avantages économiques
-résiduels (dividende de liquidation), d'une part, et le devoir d'assumer des obligations significatives, d'autre part;
+a) le contrôle, le contrôle conjoint ou l’influence notable tels que définis par les normes IPSAS 6, 7 et 8;
 b) les prestations effectuées, qui doivent faire partie de l'une des politiques publiques publiées au budget.
-2 Au surplus, l'une des 2 conditions suivantes doit être remplie :
+2 Au surplus, l'une des deux conditions suivantes doit être remplie :
 a) le montant total du bilan de l'entité est supérieur à 100 millions de francs;
 b) les indemnités ou aides financières reçues de l'Etat par l'entité sont supérieures à 100 millions de francs.
 3 L'alinéa 1, lettre b, et l'alinéa 2 ne s'appliquent pas aux entités autres que l'Etat, lorsqu'elles doivent elles-mêmes consolider d'autres entités.
-Art. 10 Entités consolidées dans les comptes de l'Etat de Genève
+Art. 11 Entités consolidées dans les comptes de l'Etat de Genève
 1 La liste des entités qui font partie du périmètre de consolidation de l'Etat et la méthode de consolidation appliquée à chaque entité sont définies dans l'annexe I faisant partie
 intégrante du présent règlement.
 2 Les entités mentionnées à l'alinéa 1 soumettent à l'Etat les données nécessaires à la consolidation selon le référentiel comptable principal visé à l'article 3.
-Art. 11 Organe de révision
-1 Sous réserve des dispositions et directives fédérales, l'étendue du contrôle et du rapport de révision des entités faisant partie du périmètre de consolidation mais non soumises à la loi
+Art. 12 Subventions non monétaires
+1 Les subventions non monétaires regroupent les moyens suivants lorsqu’ils sont mis à disposition gratuitement ou à des conditions préférentielles :
+a) locaux ou terrains;
+b) prestations de services, notamment en matière de technologie de l’information, de tâches administratives et de mise à disposition de personnel;
 
+c) moyens financiers, notamment sous forme de prêts et de capitaux de dotation.
+2 A compter du 1 er janvier 2014, les subventions non monétaires ne sont pas comptabilisées dans l'état de la performance financière des entités entrant dans le champ d'application du
+présent règlement. Elles font toutefois l'objet d'une évaluation à la juste valeur et figurent à titre informatif à l'annexe aux états financiers de ces entités selon les modalités suivantes :
+a) les mises à disposition de locaux et de terrains sont évaluées selon le loyer non facturé;
+b) les prestations de services sont évaluées selon le coût non facturé;
+c) les mises à disposition de moyens financiers sont évaluées selon la somme d’argent mobilisée à des conditions différentes du marché.
+Art. 13 Organe de révision
+1 Sous réserve des dispositions et directives fédérales, l'étendue du contrôle et du rapport de révision des entités faisant partie du périmètre de consolidation mais non soumises à la loi
 sur les indemnités et les aides financières, du 15 décembre 2005, est équivalente à celle du contrôle ordinaire pour les sociétés anonymes, au sens des articles 728a et 728b du code
 des obligations, applicables par analogie à titre de droit cantonal supplétif.
 2 Une disposition cantonale ou fédérale, de même qu'une demande expresse du département de tutelle, peuvent régler la durée du mandat de l’organe de révision.
-Art. 12(1) Transmission de plan financier
-Les entités faisant partie du périmètre de consolidation transmettent chaque année au département des finances, au plus tard le 31 décembre, leur plan financier à moyen terme,
-approuvé par leurs organes compétents.
+Art. 14 Plan financier des entités consolidées
+Les entités faisant partie du périmètre de consolidation transmettent chaque année au département des finances, au plus tard le 31 juillet, leur plan financier à moyen terme, approuvé
+par leurs organes compétents.
 
 Section 2 Dispositions applicables à certaines entités
-Art. 13 Entreprises publiques
+Art. 15 Entreprises publiques
 Les actifs détenus par des entreprises publiques au sens de l'article 4 sont des actifs générateurs de trésorerie au sens des normes IPSAS et font l'objet de tests de dépréciation selon
 la méthode des flux de trésorerie actualisés.
-Art. 14 Bâtiments mis à disposition
-Les Hôpitaux universitaires de Genève et l'Université de Genève ne comptabilisent pas à l'actif de leur bilan les bâtiments mis à disposition par l'Etat.
-Art. 15 Options de bouclement
+Art. 16 Bâtiments mis à disposition
+1 Les Hôpitaux universitaires de Genève et l'Université de Genève ne comptabilisent pas à l'actif de leur bilan les bâtiments mis à disposition par l'Etat.
+2 A compter du 1 er janvier 2014, l'Etat comptabilise à l'actif de son bilan, en immobilisations corporelles, les bâtiments mis à disposition des Hôpitaux universitaires de Genève et de
+l'Université de Genève.
+Art. 17 Bouclements des comptes
+1 L'Etat et les entités du périmètre de consolidation effectuent le bouclement annuel de leurs comptes au 31 décembre.
+2 L'Etat effectue un bouclement intermédiaire de ses comptes individuels au 30 juin.
+Art. 18 Options pour le bouclement annuel
 En accord avec leur département de tutelle, les institutions mentionnées ci‑après peuvent opter pour les traitements comptables suivants :
 a) les subventions non monétaires relatives au droit du sillon des Transports publics genevois et aux bâtiments mis à disposition des Hôpitaux universitaires de Genève et de
 l'Université de Genève sont comptabilisées sur la base d'estimations transmises en fin d'année par le département des finances;
 b) les subventions d'investissement octroyées par l'Etat aux Hôpitaux universitaires de Genève sont comptabilisées sur la base de décomptes arrêtés à fin octobre.
+Art. 19 Système de contrôle interne des états financiers
+1 Les états financiers individuels et consolidés de l’Etat sont dotés d’un système de contrôle interne visant à s’assurer qu’ils sont exempts de toutes erreurs ou anomalies significatives.
+2 Les entités faisant partie du périmètre de consolidation attestent de l’existence d’un système de contrôle interne de leurs états financiers lorsqu’elles soumettent à l'Etat les données
+nécessaires à la consolidation.
+Art. 20 Approbation et publication des états financiers
+1 Le département des finances prépare les projets de loi approuvant les états financiers individuels et consolidés de l'Etat, de manière à ce qu'ils soient approuvés par le Conseil d'Etat
+avant le 31 mars. Les états financiers et le rapport de l’organe de révision sont annexés au projet de loi approuvant les états financiers.
+2 Les départements de tutelle des entités faisant partie du périmètre de consolidation préparent les projets de loi approuvant les états financiers de l’entité, de manière à ce qu'ils soient
+approuvés par le Conseil d'Etat avant le 30 avril. Les états financiers dûment approuvés par l’organe d'administration et le rapport de l'organe de révision sont annexés au projet de loi
+approuvant les états financiers.
+3 La publication des états financiers individuels et consolidés de l’Etat intervient le jour de leur présentation par le Conseil d’Etat à la commission des finances du Grand Conseil.
 
 Chapitre V Dispositions particulières
-Art. 16 Corrections d'erreurs
+Art. 21 Corrections d'erreurs
 L'Etat doit uniquement identifier et comptabiliser selon la norme IPSAS 3 les corrections d'erreurs d'un montant supérieur à 10 millions de francs.
-Art. 17 Prix de transfert et prix de cession
-L'acceptation par le Conseil général d'un transfert ou d'une cession d'actif est constitutive d'une juste valeur quant au prix de transfert.
+Art. 22 Prix de transfert et prix de cession
+L'acceptation par le corps électoral d'un transfert ou d'une cession d'actif est constitutive d'une juste valeur quant au prix de transfert.
 
 Chapitre VI Dispositions finales et transitoires
-Art. 18 Clause abrogatoire
-Le règlement sur l’établissement des états financiers, du 15 décembre 2010, est abrogé.
-Art. 19 Entrée en vigueur
-Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d’avis officielle et déploie ses effets sur l'exercice comptable débutant au 1 er janvier 2012.
-Annexe I : Périmètre de consolidation
+Art. 23 Clause abrogatoire
+Le règlement sur l’établissement des états financiers, du 12 décembre 2012, est abrogé.
+Art. 24 Entrée en vigueur
+Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
+Annexe I Périmètre de consolidation
 A. Tableau des entités consolidées
 Entités consolidées
 
@@ -158,6 +181,10 @@ Université de Genève (UNIGE)
 Intégration globale
 
 Hospice général (HG)
+
+Intégration globale
+
+Institution de maintien, d’aide et de soins à domicile (IMAD)
 
 Intégration globale
 
@@ -193,10 +220,6 @@ Fondation René et Kate Block
 Intégration globale
 
 Fondations de droit privé
-Fondation des services d'aide et de soins à domicile (FSASD)
-
-Intégration globale
-
 Fondation des immeubles pour les organisations internationales (FIPOI)
 
 Mise en équivalence
@@ -207,14 +230,15 @@ Palexpo SA
 Intégration globale
 
 B. Cas particulier : motif d'exclusion de la Banque cantonale de Genève (BCGe)
-La Banque cantonale de Genève est exclue du périmètre de consolidation du fait que ses prestations ne font pas partie de l'une des politiques publiques publiées au budget (art. 9, al.
+La Banque cantonale de Genève est exclue du périmètre de consolidation du fait que ses prestations ne font pas partie de l'une des politiques publiques publiées au budget (art. 10, al.
 1, lettre b).
-Annexe II : Tableau des normes IPSAS applicables au 1 er janvier 2012
+Annexe II Tableau des normes IPSAS applicables
+au 1 er janvier 2013
 N°
 
 Libellé
 
-Statut au 01.01.2012 / Conditions particulières
+Statut au 01.01.2013 / Conditions particulières
 
 1 Présentation des états financiers
 
@@ -294,7 +318,7 @@ Publiée, en vigueur
 
 20 Information relative aux parties liées
 
-Publiée, en vigueur (dérogation selon art. 6)
+Publiée, en vigueur (dérogation selon art. 7)
 
 21 Dépréciation d'actifs non générateurs de trésorerie
 
@@ -311,7 +335,7 @@ Publiée, en vigueur
 
 25 Avantages au personnel
 
-Publiée, non en vigueur (dérogation selon art. 6)
+Publiée, en vigueur (dérogation selon art. 7)
 
 26 Dépréciation d'actifs générateurs de trésorerie
 
@@ -323,15 +347,15 @@ Publiée, en vigueur
 
 28 Instruments financiers : présentation
 
-Publiée, non en vigueur (application anticipée)
+Publiée, en vigueur
 
 29 Instruments financiers : comptabilisation et évaluation
 
-Publiée, non en vigueur (application anticipée)
+Publiée, en vigueur
 
 30 Instruments financiers : information à fournir
 
-Publiée, non en vigueur (application anticipée)
+Publiée, en vigueur
 
 31 Immobilisations incorporelles
 
@@ -341,7 +365,7 @@ Publiée, en vigueur
 
 Publiée, non en vigueur (non applicable par anticipation)
 
-Annexe III : Référentiels comptables applicables aux entités
+Annexe III Référentiels comptables applicables aux entités
 N°
 
 Entités
@@ -373,42 +397,42 @@ IPSAS*
 
 IPSAS*
 
-Fondations de droit public
-7 Fondation des parkings (FdP)
+7 Institution de maintien, d’aide et de soins à domicile (IMAD)
 
 IPSAS*
 
-8 Fondation pour les terrains industriels de Genève (FTI)
+Fondations de droit public
+8 Fondation des parkings (FdP)
+
+IPSAS*
+
+9 Fondation pour les terrains industriels de Genève (FTI)
 
 IFRS
 
-9 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC) IPSAS*
+10 Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC) IPSAS*
 Fondations immobilières de droit public
-10 Fondation HBM Camille Martin
+11 Fondation HBM Camille Martin
 
 IPSAS*
 
-11 Fondation HBM Emma Kammacher
+12 Fondation HBM Emma Kammacher
 
 IPSAS*
 
-12 Fondation HBM Jean Dutoit
+13 Fondation HBM Jean Dutoit
 
 IPSAS*
 
-13 Fondation HBM Emile Dupont
+14 Fondation HBM Emile Dupont
 
 IPSAS*
 
-14 Fondation René et Kate Block
+15 Fondation René et Kate Block
 
 IPSAS*
 
 Fondations de droit privé
-15 Fondation des services d'aide et de soins à domicile (FSASD)
-
-IPSAS*
-
 16 Fondation des immeubles pour les organisations internationales (FIPOI)
 
 IPSAS
@@ -427,17 +451,10 @@ D 1 05.15
 
 R sur l'établissement des états financiers
 
-Modification :
-1. n.t. : 12
+Modification : néant
 
 Date d'adoption
+06.11.2013
 
 Entrée en vigueur
-
-12.12.2012
-
-19.12.2012
-
-18.09.2013
-
-25.09.2013
+13.11.2013
